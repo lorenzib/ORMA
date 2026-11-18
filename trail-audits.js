@@ -53043,8 +53043,7 @@
       desc: 'A very short loop from Pian della Sega through beech forest to the Fontanon di Goriuda, a waterfall where a karst spring of Monte Canin bursts from the rock, and back beside the stream. PromoTurismoFVG lists 0.6 km and 50 m of ascent.'
     },
     'fvg-col-dei-piais': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 2.60 (418 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 18 November 2026: the turn at km 2.60 is the summit of the Col dei Piais, where the directions go back to the saddle, declared in sideTrips; the first stretch from the Conca Verde to San Rocco is walked both ways, as the directions say, so the walk is a lollipop, not a loop. The line passes the board-walk bar (scripts/board-walk-bar.js).
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 2).
       // PromoTurismoFVG’s walk “Col dei Piais” (its verified Outdooractive account, author PromoTurismoFVG Montagna). The line is drawn
       // on 41 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -53054,10 +53053,11 @@
       distance: 4.9,
       elevation: 285,
       hours: '1.85',
-      routeShape: 'loop',
-      routeShapeNote: 'A loop from the Conca Verde in Claut past the chapel of San Rocco and up path 385 to the summit chapel of San Gualberto on the Col dei Piais, and back down the other branch of path 385 to the village.',
+      routeShape: 'lollipop',
+      routeShapeNote: 'A lollipop from the Conca Verde in Claut: through the village to the chapel of San Rocco, up path 385 to the saddle below the Col dei Piais, out to the summit chapel of San Gualberto and back to the saddle, down the other branch of path 385, and from San Rocco back the way you came.',
+      sideTrips: [{ km: 2.6, note: 'Up from the saddle to the summit of the Col dei Piais and the chapel of San Gualberto, and back to the saddle, as the directions say (“Back to the saddle”).' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -53067,7 +53067,7 @@
         mapPoints: 'Start at Conca Verde, Claut, the board’s start; drinking water none mapped.',
         elevation: 'Official 4.9 km, 285 m up and 284 m down, 1 h 50 min, highest point 873 m, lowest 592 m (PromoTurismoFVG, author PromoTurismoFVG Montagna).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 2.60 (418 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -53106,8 +53106,7 @@
       desc: 'A short loop from Claut up the wooded Col dei Piais to the little chapel of San Gualberto, with views over the village and the Friulian Dolomites. PromoTurismoFVG lists 4.9 km and 285 m of ascent.'
     },
     'fvg-raunis-cascate-belepeit': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 0.72 (251 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 18 November 2026: the turn at km 0.72 is a side trip the board describes (up to the hamlet of Raunis and back to the fork), declared in sideTrips; the board’s own line turns there too. The line passes the board-walk bar (scripts/board-walk-bar.js).
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 2).
       // PromoTurismoFVG’s walk “Borgo Raunis e le cascate del rio Belepeit” (its verified Outdooractive account, author Parco Naturale Prealpi Giulie). The line is drawn
       // on 36 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -53119,8 +53118,9 @@
       hours: '3',
       routeShape: 'loop',
       routeShapeNote: 'A loop from Chiusaforte town hall up through the woods to the hamlet of Raunis, along the slope on path CAI 425 to the waterfalls of the Belepeit stream, steeply down to the village and back along the Alpe Adria cycle path.',
+      sideTrips: [{ km: 0.72, note: 'Up to the hamlet of Raunis and its chapel of the Beata Vergine della Neve, and back to the fork, as the directions say (“Back to the fork”).' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -53130,7 +53130,7 @@
         mapPoints: 'Start at Chiusaforte town hall, the board’s start; drinking water none mapped.',
         elevation: 'Official 5.8 km, 333 m up and 333 m down, 3 h, highest point 601 m, lowest 377 m (PromoTurismoFVG, author Parco Naturale Prealpi Giulie).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 0.72 (251 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -53166,8 +53166,7 @@
       desc: 'A loop from Chiusaforte through the woods to the hamlet of Raunis and the waterfalls of the Belepeit stream, back down to the village and along the Alpe Adria cycle path. PromoTurismoFVG lists 5.8 km and 333 m of ascent.'
     },
     'fvg-venzone-anello-delle-chiesette': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): its written directions do not say where to start and which way to go.
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 18 November 2026: the directions now name the start, the historic centre of Venzone (the board’s start), and pass the board-walk bar (scripts/board-walk-bar.js).
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 2).
       // PromoTurismoFVG’s walk “Sentiero Natura - Anello delle chiesette di Venzone” (its verified Outdooractive account, author Parco Naturale Prealpi Giulie). The line is drawn
       // on 26 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -53180,17 +53179,17 @@
       routeShape: 'loop',
       routeShapeNote: 'A short loop from the walled town of Venzone out through Porta San Genesio, up a path among hazels and dry-stone walls past a shrine to Saint Anthony, and down across a meadow to the small churches of Santa Caterina and Saints James and Anna, back into the town.',
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'A small stone church in a meadow outside Venzone, on the loop, in August 2020 (Sirleonidas, CC BY-SA 4.0), 3 m from the line.',
         route: 'Official loop 2.6 km from Historic centre of Venzone, as PromoTurismoFVG publishes it; the stored line is drawn on 26 OSM ways along the published line, 2.5 km, with 99% of the published line within 25 m of it.',
-        routeNumbers: 'No route number given: through the streets of Venzone to Porta San Genesio, the pedestrian east gate in the medieval walls; across the moat and up via Santa Caterina, then left on a gentle path up the slope between dry-stone walls to the shrine of Saint Anthony; on along the level under hazels, then right on a path gently down (leaving the straight track into the Val Venzonassa), across a wide meadow to the church of Santa Caterina (15th century, rebuilt after the 1976 earthquake) and on to the church of Saints James and Anna, and back into the town.',
+        routeNumbers: 'No route number given: from the historic centre of Venzone through the streets to Porta San Genesio, the pedestrian east gate in the medieval walls; across the moat and up via Santa Caterina, then left on a gentle path up the slope between dry-stone walls to the shrine of Saint Anthony; on along the level under hazels, then right on a path gently down (leaving the straight track into the Val Venzonassa), across a wide meadow to the church of Santa Caterina (15th century, rebuilt after the 1976 earthquake) and on to the church of Saints James and Anna, and back into the town.',
         mapPoints: 'Start at Historic centre of Venzone, the board’s start; drinking water none mapped.',
         elevation: 'Official 2.6 km, 99 m up and 99 m down, 1 h, highest point 319 m, lowest 229 m (PromoTurismoFVG, author Parco Naturale Prealpi Giulie).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { routeNumbers: 'The written directions do not say where to start and which way to go.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -54696,8 +54695,7 @@
       desc: 'A short heritage loop round Ködnitz, the old centre of Kals am Großglockner, past the Gothic church of St Rupert, its fortified cemetery wall and the Glockner memorial. The board lists 1.7 km and 34 m of ascent.'
     },
     'osttirol-rundwanderung-am-staller-sattel': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): 47% of the drawn line runs over itself mid-walk.
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 18 November 2026: the board’s own line walks the stretch past the Staller Almen between Grünbichl and the path to the Obersee out and back, and ours does the same; both passes are declared in walkedTwice under the owner’s decision of 6 November 2026. The line passes the board-walk bar (scripts/board-walk-bar.js).
       // Hand audit: 28 October 2026, verified on arrival (new-trail East Tyrol batch 1, the first Austrian walks).
       // The Osttirol tourist board’s walk “Rundwanderung am Staller Sattel”, drawn on 30 OSM ways along the GPX it publishes
       // (data/board-line-routes.geojson). Commune: St. Jakob in Defereggen. Dog rules: ORMA’s Austrian standard
@@ -54707,9 +54705,13 @@
       elevation: 70,
       hours: '1.3',
       routeShape: 'loop',
-      routeShapeNote: 'A loop from the Grünbichl bus stop below the Staller Sattel up a path to the Obersee, along the lake past the Obersee inn and back by the Staller Almen huts.',
+      routeShapeNote: 'A loop from the Grünbichl bus stop below the Staller Sattel up a path to the Obersee, along the lake past the Obersee inn and back by the Staller Almen huts. About 0.9 km past the Staller Almen is walked both ways, as the board’s own line does.',
+      walkedTwice: [
+        { from: 0.85, to: 1.77, note: 'Out from Grünbichl past the Staller Almen towards the Obersee.' },
+        { from: 3.46, to: 4.37, note: 'Back the same way past the Staller Almen towards Grünbichl, as the board’s own line walks it (“wieder in Richtung Bushaltestelle Grünbichl”).' },
+      ],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -54719,7 +54721,7 @@
         mapPoints: 'Start at the board’s start; no drinking fountain is mapped on the line; places to eat and drink from OSM listed below.',
         elevation: 'Official 4.7 km, 70 m up and 70 m down, 1:20 h (Osttirol tourist board); our line runs 1,964–2,072 m.'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: '47% of the drawn line runs over itself mid-walk; it cannot be followed as drawn.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -55441,8 +55443,7 @@
       desc: 'A children’s nature trail at Kals am Großglockner from Großdorf along the Kalserbach past the old Stockmühlen water mills, with animal figures and nature boards. The board lists 4.36 km and 130 m of ascent.'
     },
     'osttirol-wassererlebnisweg-st-jakob-i-d': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 5.23 (3314 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 18 November 2026: the turn at km 5.23 is Maria Hilf, the end of the continuation of the Wassererlebnisweg that the board’s page offers after the short circuit; its own line goes there and back the same way. Declared in sideTrips, and the directions now say so. The line passes the board-walk bar (scripts/board-walk-bar.js).
       // Hand audit: 28 October 2026, verified on arrival (new-trail East Tyrol batch 2).
       // The Osttirol tourist board’s walk “Wassererlebnisweg St. Jakob i. D.”, drawn on 27 OSM ways along the GPX it publishes
       // (data/board-line-routes.geojson). Commune: St. Jakob in Defereggen. Dog rules: ORMA’s Austrian standard
@@ -55452,19 +55453,20 @@
       elevation: 41,
       hours: '2.5',
       routeShape: 'loop',
-      routeShapeNote: 'A flat walk in two loops from the eastern edge of St. Jakob: first the short circuit east along the Schwarzach past ponds, springs and boards on the river’s plants, animals and the 1966 flood, then west along the river past the village and back on the other bank.',
+      routeShapeNote: 'A flat walk in two loops from the eastern edge of St. Jakob: first the short circuit east along the Schwarzach past ponds, springs and boards on the river’s plants, animals and the 1966 flood, then the continuation west along the river below the village to Maria Hilf, and back the same way.',
+      sideTrips: [{ km: 5.23, note: 'West along the Schwarzach on the continuation of the Wassererlebnisweg to Maria Hilf, and back the same way; the board’s page offers it after the short circuit, and its own line walks it.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'The Schwarzach beside the path west of St. Jakob, in August (PantheraLeo1359531 on Wikimedia Commons, CC BY-SA 4.0), 14 m from the line.',
         route: 'Official loop 8.7 km from the eastern edge of St. Jakob in Defereggen, as the Osttirol tourist board publishes it; the stored line is drawn on 27 OSM ways along the board’s published GPX, 8.5 km.',
-        routeNumbers: 'From the eastern edge of St. Jakob east along the Schwarzach on the paths of the Wassererlebnisweg past the ponds and springs and back, then west on the farm tracks beside the river below the village to Bad Grünmoos and the Zollwirt, and back along the other bank.',
+        routeNumbers: 'From the eastern edge of St. Jakob east along the Schwarzach on the paths of the Wassererlebnisweg past the ponds and springs and back, then west on the continuation of the Wassererlebnisweg along the river below the village to Maria Hilf, and back the same way.',
         mapPoints: 'Start at the board’s start; drinking water from OSM listed below; places to eat and drink from OSM listed below.',
         elevation: 'Official 8.7 km, 41 m up and 40 m down, 2:30 h (Osttirol tourist board); our line runs 1,375–1,424 m.'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 5.23 (3314 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -55632,11 +55634,10 @@
       desc: 'An easy climb on a gravel road from the Piave springs above Sappada to the Rifugio Calvi, the highest hut in the region, below Monte Peralba. PromoTurismoFVG lists 4 km and 333 m of ascent.'
     },
     'fvg-salita-casera-canin': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 6.90 (141 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 18 November 2026: on the way down the drawn line went out and straight back at km 6.90 (141 m), which no source explains; by the owner’s decision that was cut. The line is now 7.5 km on 23 OSM ways with 97% of the board’s line within 25 m of it. The line passes the board-walk bar (scripts/board-walk-bar.js).
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 3).
       // PromoTurismoFVG’s walk “Salita a Casera Canin: balcone panoramico sulla val Resia” (its verified Outdooractive account, author Parco Naturale Prealpi Giulie). The line is drawn
-      // on 28 OSM ways along the line it publishes (data/board-line-routes.geojson).
+      // on 23 OSM ways along the line it publishes (data/board-line-routes.geojson).
       // Resia publishes no dog rule of its own, so the national dog ordinance and the regional law LR 20/2012 apply; most of the line is in the Prealpi Giulie nature park, whose regulation (Art. 10 c.3) admits only dogs on a lead.
       // About 93% of the line is in the Prealpi Giulie nature park, which has no strict reserve zone and admits leashed dogs everywhere; published under the owner’s park decision of 28 October 2026. It is also in ZSC IT3320012 and ZPS IT3321002, whose 2024 measures set no rule on walkers’ dogs.
       area: 'Malga Coot – Berdo di Sopra – Casera Canin, Resia',
@@ -55646,17 +55647,17 @@
       routeShape: 'out-and-back',
       routeShapeNote: 'Out and back from the car park below Malga Coot on CAI path 642 through woods and pastures past Berdo di Sopra to Casera Canin, and back the same way.',
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'The pastures and ruined farmhouses below Casera Canin with the Val Resia beyond, on the walk, in July 2018 (igorzo on Mapillary, CC BY-SA 4.0), 6 m from the line.',
-        route: 'Official out-and-back walk 7.9 km from Car park below Malga Coot, Val Resia, as PromoTurismoFVG publishes it; the stored line is drawn on 28 OSM ways along the published line, 7.8 km, with 100% of the published line within 25 m of it.',
+        route: 'Official out-and-back walk 7.9 km from Car park below Malga Coot, Val Resia, as PromoTurismoFVG publishes it; the stored line is drawn on 23 OSM ways along the published line, 7.5 km, with 97% of the published line within 25 m of it.',
         routeNumbers: 'CAI path 642 (the Ardito Desio path): from the car park along the cemented road to Malga Coot in about ten minutes, then on path 642 through woods and pastures at the foot of the Canin, past the ruined farmhouses of Berdo di Sopra, up to Casera Canin with its view over the Val Resia. Back the same way.',
         mapPoints: 'Start at Car park below Malga Coot, Val Resia, the board’s start; drinking water none mapped.',
         elevation: 'Official 7.9 km, 401 m up and 401 m down, 3 h, highest point 1,444 m, lowest 1,078 m (PromoTurismoFVG, author Parco Naturale Prealpi Giulie).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 6.90 (141 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -55696,8 +55697,7 @@
       desc: 'A walk in the Prealpi Giulie nature park from Malga Coot through woods and pastures at the foot of Monte Canin to Casera Canin, a balcony over the Val Resia. PromoTurismoFVG lists 7.9 km and 401 m of ascent.'
     },
     'fvg-anello-malga-confin-ungarina': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 1.59 (125 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 18 November 2026: the turn at km 1.59 is a side trip to Malga Ungarina, the board’s named destination, declared in sideTrips; the board’s own line turns at the malga too. The line passes the board-walk bar (scripts/board-walk-bar.js).
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 3).
       // PromoTurismoFVG’s walk “L'anello di malga Confin e malga Ungarina” (its verified Outdooractive account, author Parco Naturale Prealpi Giulie). The line is drawn
       // on 7 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -55709,8 +55709,9 @@
       hours: '2.15',
       routeShape: 'loop',
       routeShapeNote: 'A loop from Malga Confin on paths CAI 702a and 702 across the high meadows of Monte Plauris to Malga Ungarina and back.',
+      sideTrips: [{ km: 1.59, note: 'Over to Malga Ungarina and back to the path, as the board’s walk does: its own line turns at the malga.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -55720,7 +55721,7 @@
         mapPoints: 'Start at Malga Confin, on the southern slopes of Monte Plauris, the board’s start; drinking water none mapped.',
         elevation: 'Official 4.7 km, 401 m up and 401 m down, 2 h 10 min, highest point 1,686 m, lowest 1,285 m (PromoTurismoFVG, author Parco Naturale Prealpi Giulie).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 1.59 (125 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -55760,8 +55761,7 @@
       desc: 'A short loop over the flowery high pastures of Monte Plauris between Malga Confin and Malga Ungarina, with views of the Tagliamento valley. PromoTurismoFVG lists 4.7 km and 401 m of ascent.'
     },
     'fvg-monte-talm-da-piani-di-vas': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): 42% of the drawn line runs over itself mid-walk.
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 18 November 2026: the board’s directions climb back to the Talm saddle after the summit, go on to the Rifugio Chiampizzulon and return to Piani di Vas “lungo il percorso fatto in salita”, the way you came up; those passes are declared in walkedTwice under the owner’s decision of 6 November 2026, and the directions now say so. The line passes the board-walk bar (scripts/board-walk-bar.js).
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 3).
       // PromoTurismoFVG’s walk “Monte Talm dai Piani di Vas” (its verified Outdooractive account, author Prime Alps). The line is drawn
       // on 23 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -55772,19 +55772,24 @@
       elevation: 744,
       hours: '4.15',
       routeShape: 'loop',
-      routeShapeNote: 'A loop from Piani di Vas on the forest road and paths 227 and 228a to the Talm saddle, on path 226a past the Rifugio Chiampizzulon to the summit of Monte Talm, and back down on the southern side.',
+      routeShapeNote: 'A loop from Piani di Vas on the forest road and paths 227 and 228a to the Talm saddle and on path 226a to the summit of Monte Talm; down the southern side on path 226 to the forest road, back up it to the saddle and the Rifugio Chiampizzulon, and down to Piani di Vas the way you came up.',
+      walkedTwice: [
+        { from: 0, to: 2.35, note: 'Up from Piani di Vas on the forest road and paths 227 and 228a to the Talm saddle.' },
+        { from: 6.32, to: 6.83, note: 'Back up the forest road to the Talm saddle after the summit, as the board’s directions say (“si riprenda in salita per riguadagnare la sella di Talm”).' },
+        { from: 8.85, to: 10.62, note: 'Down to Piani di Vas the way you came up, as the board’s directions say (“lungo il percorso fatto in salita”).' },
+      ],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'A path signpost for Malga Chiampiut and the Sella di Talm in the woods below Monte Talm, on the loop, on 7 September 2021 (igorzo on Mapillary, CC BY-SA 4.0), 1 m from the line.',
         route: 'Official loop 10.6 km from Piani di Vas car park, as PromoTurismoFVG publishes it; the stored line is drawn on 23 OSM ways along the published line, 10.6 km, with 100% of the published line within 25 m of it.',
-        routeNumbers: 'CAI paths 227, 228a, 226a and 226: from the Piani di Vas car park up the forest road towards the Talm saddle, cutting the hairpins on 227 and 228a; from the saddle into the woods on 226a past the private hunters’ hut, with ups and downs, to the grassy ridge and the summit of Monte Talm with its Friendship Bell. Down the southern side on path 226 through the summit meadows and back to Piani di Vas. The climb can be stopped at the Rifugio Chiampizzulon.',
+        routeNumbers: 'CAI paths 227, 228a, 226a and 226: from the Piani di Vas car park up the forest road towards the Talm saddle, cutting the hairpins on 227 and 228a; from the saddle into the woods on 226a past the private hunters’ hut, with ups and downs, to the grassy ridge and the summit of Monte Talm with its Friendship Bell. Down the southern side on path 226 through the summit meadows to the forest road (CAI 228), back up it to the Talm saddle and on for about 500 m to the path on the left up to the Rifugio Chiampizzulon; from the hut down the forest road and back to Piani di Vas the way you came up. The climb can be stopped at the Rifugio Chiampizzulon.',
         mapPoints: 'Start at Piani di Vas car park, the board’s start; drinking water none mapped.',
         elevation: 'Official 10.6 km, 744 m up and 744 m down, 4 h 10 min, highest point 1,726 m, lowest 1,260 m (PromoTurismoFVG, author Prime Alps).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: '42% of the drawn line runs over itself mid-walk; it cannot be followed as drawn.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -55825,8 +55830,7 @@
       desc: 'A loop from Piani di Vas past the Rifugio Chiampizzulon to the panoramic summit of Monte Talm above the Val Pesarina, and back down through the summit meadows. PromoTurismoFVG lists 10.6 km and 744 m of ascent.'
     },
     'fvg-anello-casera-vas-monte-buoi': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 5.87 (404 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 18 November 2026: the turn at km 5.87 is a side trip to Casera Monte dei Buoi, the far point of the board’s walk, declared in sideTrips; the board’s own line turns at the hut too. The line passes the board-walk bar (scripts/board-walk-bar.js).
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 3).
       // PromoTurismoFVG’s walk “Anello Casera Vas - Casera Monte Buoi” (its verified Outdooractive account, author PromoTurismoFVG Montagna). The line is drawn
       // on 21 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -55838,8 +55842,9 @@
       hours: '3.9',
       routeShape: 'loop',
       routeShapeNote: 'A loop from the hamlet of Frassenetto on forest roads through dense woods up to the pasture of Casera Vas and on to Casera Monte dei Buoi, and back down to Frassenetto.',
+      sideTrips: [{ km: 5.87, note: 'Out to Casera Monte dei Buoi on its boulder-strewn pasture and back, the far point of the board’s walk; its own line turns at the hut.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -55849,7 +55854,7 @@
         mapPoints: 'Start at Frassenetto, Forni Avoltri, the board’s start; drinking water none mapped.',
         elevation: 'Official 11.1 km, 659 m up and 659 m down, 3 h 55 min, highest point 1,722 m, lowest 1,063 m (PromoTurismoFVG, author PromoTurismoFVG Montagna).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 5.87 (404 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -55953,8 +55958,7 @@
       desc: 'A panoramic climb from Passo Rest past Casera Rest to the summit of Monte Rest along a wide grassy crest, with views over the Carnic Prealps. PromoTurismoFVG lists 7.6 km and 737 m of ascent.'
     },
     'fvg-mirabila-sentiero-botanico-bila-pec': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 1.02 (203 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 18 November 2026: the turn at km 1.02 is the Bila Pec saddle, where the board’s directions turn back, declared in sideTrips. The line passes the board-walk bar (scripts/board-walk-bar.js).
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 4).
       // PromoTurismoFVG’s walk “MIRABILA - Sentiero botanico del Bila Pec” (its verified Outdooractive account, author Parco Naturale Prealpi Giulie). The line is drawn
       // on 12 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -55966,8 +55970,9 @@
       hours: '2',
       routeShape: 'loop',
       routeShapeNote: 'A short loop from the Rifugio Gilberti up path CAI 635 among boulders and flowers to the Bila Pec saddle, and back down past a debris-filled sinkhole to the hut.',
+      sideTrips: [{ km: 1.02, note: 'Up to the Bila Pec saddle (2,006 m), facing the Foran dal Mus plateau, and back down the same path, as the board’s directions say.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -55977,7 +55982,7 @@
         mapPoints: 'Start at Rifugio Gilberti, at the top of the Canin cable car from Sella Nevea, the board’s start; drinking water none mapped.',
         elevation: 'Official 2 km, 206 m up and 206 m down, 2 h, highest point 2,006 m, lowest 1,822 m (PromoTurismoFVG, author Parco Naturale Prealpi Giulie).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 1.02 (203 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -56143,8 +56148,7 @@
       desc: 'A small loop through the woods above the Tuffbad, an old spa inn at the head of a side valley above St. Lorenzen im Lesachtal. The board lists 3 km and 133 m of ascent.'
     },
     'gailtal-almkaese-sonnenalpe': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 1.93 (211 m), km 6.59 (1497 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 18 November 2026: the turns at km 1.93 and km 6.59 are the two cheese alps the board’s walk visits, the Tressdorfer Alm show dairy and the Watschiger Alm, declared in sideTrips; the board’s own line turns at both. The line passes the board-walk bar (scripts/board-walk-bar.js).
       // Hand audit: 28 October 2026, verified on arrival (new-trail Carinthia batch 1, the first Carinthian walks).
       // NLW Tourismus’s walk “Slow Food | Gailtaler Almkäse ab Sonnenalpe” (nassfeld.at), drawn on 33 OSM ways along the line it publishes on Outdooractive
       // (data/board-line-routes.geojson). Commune: Hermagor-Pressegger See. Dog rules: ORMA’s Austrian standard
@@ -56155,8 +56159,9 @@
       hours: '2.5',
       routeShape: 'loop',
       routeShapeNote: 'A loop from the Sonnenalpe Nassfeld on the Nassfeld pass road to two alpine dairies that make Gailtaler Almkäse, on alp roads, tracks and paths across the summer pastures, and back to the Sonnenalpe.',
+      sideTrips: [{ km: 1.93, note: 'In to the show dairy at the Tressdorfer Alm and back, the first of the two cheese alps the board’s walk visits (“Der Weg führt zunächst zur Schaukäserei auf der Tressdorfer Alm”).' }, { km: 6.59, note: 'Out to the Watschiger Alm dairy and back, the second cheese alp the board’s walk visits (“Weiter geht es zur Watschiger Alm”); its own line goes there and back.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -56166,7 +56171,7 @@
         mapPoints: 'Start at the board’s start; no drinking fountain is mapped on the line.',
         elevation: 'Official 8.7 km, 295 m up and 300 m down, about 2:30 h (NLW Tourismus, nassfeld.at); our line runs 1,505–1,713 m.'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 1.93 (211 m), km 6.59 (1497 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -56765,8 +56770,7 @@
       desc: 'Naturpark Weissensee’s short nature trail about water at the east end of the lake, on lakeside footways, a boardwalk and woodland paths. The board lists 2.3 km and 37 m of ascent.'
     },
     'gailtal-auernig-hoehenweg': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 1.52 (132 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 18 November 2026: the turn at km 1.52 is the summit of the Auernig, named in the board’s title, declared in sideTrips with its last stretch walked both ways (walkedTwice); the walk starts and ends on the same lanes of the Sonnenalpe, as the board’s own line does, so it is a lollipop, not a loop. The line passes the board-walk bar (scripts/board-walk-bar.js).
       // Hand audit: 28 October 2026, verified on arrival (new-trail Carinthia batch 3, the Nassfeld border walk).
       // NLW Tourismus’s walk “Auernig Höhenweg – Auernig (1825 m) – Garnitzenberg (1950 m) – Gugga (1928 m)” (nassfeld.at), drawn on 24 OSM ways along the line it publishes on Outdooractive
       // (data/board-line-routes.geojson). Commune: Hermagor-Pressegger See (Austria) and, on the ridge, Pontebba (Italy). Dog rules: ORMA’s Austrian standard
@@ -56775,10 +56779,15 @@
       distance: 5.6,
       elevation: 441,
       hours: '3',
-      routeShape: 'loop',
-      routeShapeNote: 'A loop from the Nassfeld pass east along the Auernig ridge, the border between Austria and Italy and a classic site for 300-million-year-old marine fossils, over the Garnitzen saddle towards the Garnitzenberg and the Gugga, and back down on mountain paths and the lanes of the Sonnenalpe to the pass.',
+      routeShape: 'lollipop',
+      routeShapeNote: 'A loop from the Nassfeld pass east along the Auernig ridge, the border between Austria and Italy and a classic site for 300-million-year-old marine fossils, over the Garnitzen saddle towards the Garnitzenberg and the Gugga, and back down on mountain paths and the lanes of the Sonnenalpe to the pass. The first and last few hundred metres, on the lanes of the Sonnenalpe, are the same, walked out and back.',
+      sideTrips: [{ km: 1.52, note: 'Up to the summit of the Auernig (1,825 m), named in the board’s title, and back to the ridge path.' }],
+      walkedTwice: [
+        { from: 1.39, to: 1.48, note: 'Up the last stretch to the Auernig summit.' },
+        { from: 1.57, to: 1.7, note: 'Back down the same stretch from the summit to the ridge path, as the board’s own line does.' },
+      ],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -56788,7 +56797,7 @@
         mapPoints: 'Start at the board’s start; no drinking fountain is mapped on the line.',
         elevation: 'Official 5.6 km, 441 m up and 441 m down, about 3 h (NLW Tourismus, nassfeld.at); our line runs 1,538–1,910 m.'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 1.52 (132 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -56918,8 +56927,7 @@
       desc: 'An almost level walk on the Pustertal cycle path from Olang past the Olang reservoir to Welsberg. The board lists 6.1 km, 34 m up and 30 m down.'
     },
     'kronplatz-sentiero-tematico-tru-dles-liondes': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): its written directions do not say where to start and which way to go.
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 18 November 2026: the board’s page gives only the start, so the directions are written from the board’s own line (anticlockwise, on the OSM ways it follows) and pass the board-walk bar (scripts/board-walk-bar.js).
       // Hand audit: 28 October 2026, verified on arrival (new-trail Kronplatz batch 1).
       // San Vigilio Dolomites tourist board’s walk “Sentiero tematico: Tru dles Liondes”, drawn on 21 OSM ways along the line it publishes
       // (data/board-line-routes.geojson). Figures from the board’s Outdooractive tour. Communes: Enneberg (no dog regulation found, national rule).
@@ -56932,17 +56940,17 @@
       routeShape: 'loop',
       routeShapeNote: 'A short themed loop from the Hotel Aqua Bad Cortina on the Fanes road above San Vigilio, through pine forest and meadows past boards telling the legends of the Kingdom of Fanes.',
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'The gravel path between a meadow and the pine forest on the loop, in August (mfortini on Mapillary, CC BY-SA 4.0), 2 m from the line.',
         route: 'Official loop 2.8 km from Hotel Aqua Bad Cortina, Strada Fanes, San Vigilio, as the San Vigilio Dolomites tourist board publishes it; the stored line is drawn on 21 OSM ways along the board’s published line, 2.9 km, with 100% of the board’s line within 25 m of it.',
-        routeNumbers: 'Themed path “Tru dles Liondes” (path of legends): from the Hotel Aqua Bad Cortina on the Fanes road, a short loop with boards on the legends of the Kingdom of Fanes; ask for the children’s quiz at the tourist office or the nature park visitor centre before you set off.',
+        routeNumbers: 'Themed path “Tru dles Liondes” (path of legends), with boards on the legends of the Kingdom of Fanes: from the Hotel Aqua Bad Cortina on the Fanes road (Strada Fanes) above San Vigilio, south-east on forest tracks through the pine wood for about 1.2 km, then north, and back west along the cycle path and Strada Val dai Tamersc to Strada Fanes and the hotel; the loop goes anticlockwise, as the board’s line does. Ask for the children’s quiz at the tourist office or the nature park visitor centre before you set off.',
         mapPoints: 'Start at the board’s start; drinking water at km 0.4 and at km 2.4 (OSM nodes 2452257631, 7318189201).',
         elevation: 'Official 2.8 km, 60 m up and 60 m down, 0:45 h, highest point 1,245 m, lowest 1,198 m (San Vigilio Dolomites tourist board, Outdooractive). The stored line follows the board’s own Outdooractive tour.'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { routeNumbers: 'The written directions do not say where to start and which way to go.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
