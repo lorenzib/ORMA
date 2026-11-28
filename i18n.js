@@ -838,7 +838,7 @@
     'card.locate': 'Locate on map',
     'card.routeShape': '↑ actual route shape, from real trail data',
     'card.trailRef': 'Trail {ref}',
-    'card.paid': 'Paid access',
+    'card.paid': 'Fee to reach the start',
     'page.prev': '← Previous',
     'page.next': 'Next →',
     'page.of': 'Page {a} of {b}',
@@ -2906,7 +2906,7 @@
     'card.locate': 'Trova sulla mappa',
     'card.routeShape': '↑ forma reale del percorso, da dati GPS',
     'card.trailRef': 'Sentiero {ref}',
-    'card.paid': 'Accesso a pagamento',
+    'card.paid': 'Si paga per arrivare alla partenza',
     'page.prev': '← Precedente',
     'page.next': 'Successiva →',
     'page.of': 'Pagina {a} di {b}',
@@ -4187,7 +4187,7 @@
   if (lang === 'it' && !window.ORMA_PHRASES_IT && document.readyState === 'loading') {
     const here = document.currentScript && document.currentScript.src;
     const base = here ? here.replace(/[^/]*$/, '') : '';
-    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261128-9"><\/script>');
+    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261201-1"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
 

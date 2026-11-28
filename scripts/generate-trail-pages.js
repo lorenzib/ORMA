@@ -216,6 +216,12 @@ function tr(text) {
 
 const IT_NUMBER = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 6 });
 /** A number as the page's language writes it: 5.2 in English, 5,2 in Italian. */
+// Kilometres read to one decimal: a nearby walk once showed as "9.528 km".
+function km(value) {
+  const n = Number(value);
+  return num(Number.isFinite(n) && typeof value !== 'string' ? Math.round(n * 10) / 10 : value);
+}
+
 function num(value) {
   if (LANG !== 'it') return value;
   if (typeof value === 'number' && Number.isFinite(value)) return IT_NUMBER.format(value);
@@ -933,7 +939,7 @@ function nearbySection(t, slug, all) {
   const items = picks.map((o) =>
     `<a class="sp-near" href="${rootPrefix()}trail.html?id=${encodeURIComponent(o.slug || o.id)}">
         <span class="sp-near-name">${escapeHtml(nm(o))}</span>
-        <span class="sp-near-meta"><span class="dp-badge dp-badge--${o.safetyLevel}"><span data-dp-icon="${o.safetyLevel === 'low-risk' ? 'verified' : 'warning'}" data-dp-icon-size="13" aria-hidden="true"></span><span>${displaySafetyLabel(o)}</span></span> ${L('{km} km', { km: num(o.distance) })}</span>
+        <span class="sp-near-meta"><span class="dp-badge dp-badge--${o.safetyLevel}"><span data-dp-icon="${o.safetyLevel === 'low-risk' ? 'verified' : 'warning'}" data-dp-icon-size="13" aria-hidden="true"></span><span>${displaySafetyLabel(o)}</span></span> ${L('{km} km', { km: km(o.distance) })}</span>
       </a>`
   ).join('\n      ');
   const hub = VALLEY_GUIDES[t.valley];
@@ -1068,12 +1074,11 @@ function renderTrailPage(t, slug, all) {
     const leg = !!(shown !== t && shown.oneWayOf);
     const hours = routeReturn.formatDuration(shown.hours);
     return [
-      [L('Distance'), L('{km} km', { km: num(shown.distance) })],
+      [L('Distance'), L('{km} km', { km: km(shown.distance) })],
       [back ? L('Up, same down') : L('Elevation gain'), shown.elevation != null ? `${leg ? '≈ ' : ''}${L('{m} m', { m: num(shown.elevation) })}` : null],
       [L('Highest point'), highest !== null ? L('{m} m', { m: num(highest) }) : null],
       [L('Duration'), leg ? L('Not given') : hours ? `${back ? '≈ ' : ''}${hours}` : null],
       [L('Terrain'), terrain],
-      [L('Trail rating'), displaySafetyLabel(t)],
       [L('Area'), `${t.area} · ${regionLabel}`],
     ]
       .filter(([, v]) => v != null && v !== '')
@@ -1305,7 +1310,7 @@ ${JSON.stringify(breadcrumbLd, null, 1)}
     ${seasonTagsHtml(t)}
     <span class="dp-badge dp-badge--${t.safetyLevel}"><span data-dp-icon="${t.safetyLevel === 'low-risk' ? 'verified' : 'warning'}" data-dp-icon-size="13" aria-hidden="true"></span><span>${displaySafetyLabel(t)}</span></span>
     ${badge}
-    ${t.paid ? `<span class="dp-badge dp-badge--neutral"><span>${L('Paid access')}</span></span>` : ''}
+    ${t.paid ? `<span class="dp-badge dp-badge--neutral" title="${escapeHtml(L('A toll road, paid parking or a lift ticket on the way to the start'))}"><span>${L('Fee to reach the start')}</span></span>` : ''}
     ${openChairlift ? `<span class="dp-badge dp-badge--caution"><span data-dp-icon="warning" data-dp-icon-size="13" aria-hidden="true"></span><span>${L('Chairlift-assisted · not for most dogs')}</span></span>` : ''}
   </div>
   ${openChairlift ? `<p class="sp-lift-warning">${L('<strong>This route depends on an open chairlift{lift}.</strong> A dog that is not used to one can panic and fall, which can be fatal. ORMA recommends it only for a dog of 8 kg or under that rides calmly held on a lap, harnessed and on a lead; for every other dog it is graded as not recommended.', { lift: t.liftAccess.name ? ` (${escapeHtml(t.liftAccess.name)})` : '' })}</p>` : ''}
