@@ -16,6 +16,7 @@ Laptop sessions should claim here too, by changing the status, so a pool is neve
 | 4 | Turismo Valle Camonica TCV | lombardy | | 16 tours, mostly steep. Adamello park: dogs on a lead. | screened 21 Nov (laptop session): Val Brandet built; Rifugio Bozzi and Val Malza held for the Stelvio seasonal dog rule (owner call) |
 | 5 | RivierALP | liguria | | 26 tours, Imperia hinterland (Triora, Bajardo). Liguria has no region file: screen only, and list "needs the Liguria region" in the findings. | queued |
 | 6 | be active LIGURIA | liguria | | 31 tours, the Alta Via dei Monti Liguri stages (one way, road passes at the ends). Expect few to pass. Screen only. | done 28 Nov (laptop session 4be75098): 2 of 31 pass; Tappa 08 built in this PR, Tappa 13 held (photo, owner 28 Nov) |
+| 7 | CAI SAMPIERDARENA | liguria | | 25 tours, low Genoa hills; picked for the winter quota (owner, 28 Nov). Check the publisher (a CAI section) and the Genoa commune dog rules. | claimed 28 Nov by laptop session 4be75098 |
 
 ## Claimed by laptop sessions (don't screen)
 - UM.PASUBIO (Veneto): batch 1 in lorenzib/ORMA#1554. Folds and photo holds are still to re-run.
