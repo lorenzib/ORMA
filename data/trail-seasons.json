@@ -3231,6 +3231,18 @@
         "highPoint": 1409
       }
     },
+    "liguria-arenzano-aguetta-lago-tina": {
+      "highPoint": 479,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 479
+      }
+    },
     "liguria-av-colle-di-nava-passo-di-prale": {
       "highPoint": 1241,
       "recommended": {
@@ -3253,6 +3265,18 @@
           "url": "https://www.outdooractive.com/it/r/62676760",
           "accessedAt": "2026-11-28"
         }
+      }
+    },
+    "liguria-genova-righi-trensasco": {
+      "highPoint": 463,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 463
       }
     },
     "luesen-panoramaweg": {

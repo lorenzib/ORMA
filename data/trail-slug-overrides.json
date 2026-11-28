@@ -2223,6 +2223,16 @@
       "name": "Colle di Nava to Passo di Prale",
       "slug": "colle-di-nava-passo-di-prale",
       "gloss": "an Alta Via stage on dirt roads past a lone chapel in the meadows"
+    },
+    "liguria-genova-righi-trensasco": {
+      "name": "Righi to Trensasco",
+      "slug": "righi-trensasco",
+      "gloss": "a level path along the old aqueduct above Genoa, with views over the city"
+    },
+    "liguria-arenzano-aguetta-lago-tina": {
+      "name": "Agueta and the Lago della Tina",
+      "slug": "agueta-lago-della-tina",
+      "gloss": "a loop in the Beigua park above Arenzano to a rock pool with a waterfall"
     }
   }
 }
