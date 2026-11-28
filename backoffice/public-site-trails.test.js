@@ -314,8 +314,10 @@ describe('the existing-site verification boundary',()=>{
     // Vara Inferiore to Monte Argentea, Piampaludo to Monte Rama and Vara
     // Inferiore to Monte Rama (each one way on the park's page, walked there
     // and back).
-    expect(catalogue).toHaveLength(568);
-    expect(currentSiteTrails(catalogue)).toHaveLength(566);
+    // Then 569 and 567 with the first Ticino walk from Ascona-Locarno
+    // Tourism: Val Calnègia from Foroglio, there and back.
+    expect(catalogue).toHaveLength(569);
+    expect(currentSiteTrails(catalogue)).toHaveLength(567);
   });
 
   test('requires the artwork the public trail page needs',()=>{
