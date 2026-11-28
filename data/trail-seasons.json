@@ -407,6 +407,24 @@
         "highPoint": 1901
       }
     },
+    "ascona-locarno-foroglio-calnegia-foroglio": {
+      "highPoint": 1105,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/en/r/33120527",
+          "accessedAt": "2026-11-28"
+        }
+      }
+    },
     "auronzo-proazei": {
       "highPoint": 922,
       "recommended": {
@@ -10331,6 +10349,42 @@
           "url": "https://www.outdooractive.com/it/r/293371226",
           "accessedAt": "2026-11-22"
         }
+      }
+    },
+    "liguria-beigua-piampaludo-monte-rama": {
+      "highPoint": 1134,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1134
+      }
+    },
+    "liguria-beigua-vara-monte-argentea": {
+      "highPoint": 1024,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1024
+      }
+    },
+    "liguria-beigua-vara-monte-rama": {
+      "highPoint": 1159,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1159
       }
     }
   }

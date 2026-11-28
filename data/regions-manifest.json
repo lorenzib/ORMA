@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T18:45:00.281Z",
+  "generatedAt": "2026-11-28T21:23:01.306Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
-      "trails": "data/regions/dolomites-trails.js?v=1444710701b1",
+      "trails": "data/regions/dolomites-trails.js?v=5d51319a96fe",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -62,7 +62,7 @@
         "osm-11780502": "data/trail-details/osm-11780502.js?v=6a98d52ea7d5",
         "osm-11790553": "data/trail-details/osm-11790553.js?v=73b62b446a2a",
         "osm-11792795": "data/trail-details/osm-11792795.js?v=952fa077a022",
-        "osm-11795103": "data/trail-details/osm-11795103.js?v=c601c3109e29",
+        "osm-11795103": "data/trail-details/osm-11795103.js?v=022e15727686",
         "osm-11795251": "data/trail-details/osm-11795251.js?v=d0873aacc5bf",
         "osm-11814834": "data/trail-details/osm-11814834.js?v=9ae43646f294",
         "osm-11814895": "data/trail-details/osm-11814895.js?v=da118147a24d",
@@ -481,7 +481,7 @@
     },
     "lombardy": {
       "trailCount": 24,
-      "trails": "data/regions/lombardy-trails.js?v=7a1711694946",
+      "trails": "data/regions/lombardy-trails.js?v=883f593f2c52",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -603,6 +603,19 @@
       "dogRoutes": "dog-friendly-routes.geojson",
       "optional": []
     },
+    "liguria": {
+      "trailCount": 3,
+      "trails": "data/regions/liguria-trails.js?v=523bcf37e432",
+      "details": {
+        "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=134b04a7a826",
+        "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=08a34b3a8311",
+        "liguria-beigua-vara-monte-rama": "data/trail-details/liguria-beigua-vara-monte-rama.js?v=21bfee7774d7"
+      },
+      "water": "data/regions/liguria-water.geojson",
+      "hutsBars": "data/regions/liguria-huts-bars.geojson",
+      "dogRoutes": "dog-friendly-routes.geojson",
+      "optional": []
+    },
     "tyrol": {
       "trailCount": 23,
       "trails": "data/regions/tyrol-trails.js?v=6df0ae0ae155",
@@ -637,8 +650,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 21,
-      "trails": "data/regions/switzerland-trails.js?v=3b40c3a48158",
+      "trailCount": 22,
+      "trails": "data/regions/switzerland-trails.js?v=7220b34d68e2",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -660,7 +673,8 @@
         "unterengadin-scuol-ftan": "data/trail-details/unterengadin-scuol-ftan.js?v=4bca5bc2a80f",
         "unterengadin-guarda-ardez-hike-between-two-engadin-villages": "data/trail-details/unterengadin-guarda-ardez-hike-between-two-engadin-villages.js?v=fe9d1a5c2a33",
         "unterengadin-s-charl-alp-sesvenna-return": "data/trail-details/unterengadin-s-charl-alp-sesvenna-return.js?v=818d9d9c0dbe",
-        "unterengadin-zernez-brail": "data/trail-details/unterengadin-zernez-brail.js?v=a91c0f27972b"
+        "unterengadin-zernez-brail": "data/trail-details/unterengadin-zernez-brail.js?v=a91c0f27972b",
+        "ascona-locarno-foroglio-calnegia-foroglio": "data/trail-details/ascona-locarno-foroglio-calnegia-foroglio.js?v=82d6b5f20ee2"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1190,6 +1204,9 @@
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
     "veneto-sentiero-dei-roccoli": "veneto",
+    "liguria-beigua-vara-monte-argentea": "liguria",
+    "liguria-beigua-piampaludo-monte-rama": "liguria",
+    "liguria-beigua-vara-monte-rama": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -1233,7 +1250,8 @@
     "unterengadin-scuol-ftan": "switzerland",
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": "switzerland",
     "unterengadin-s-charl-alp-sesvenna-return": "switzerland",
-    "unterengadin-zernez-brail": "switzerland"
+    "unterengadin-zernez-brail": "switzerland",
+    "ascona-locarno-foroglio-calnegia-foroglio": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -1800,6 +1818,10 @@
     "valchiusella-cima-bossola": "cima-bossola-valchiusella",
     "corio-sentiero-del-redio": "sentiero-del-redio-corio",
     "camonica-val-brandet": "val-brandet-sant-antonio-corteno-golgi",
+    "liguria-beigua-vara-monte-argentea": "vara-inferiore-monte-argentea",
+    "liguria-beigua-piampaludo-monte-rama": "piampaludo-monte-rama",
+    "liguria-beigua-vara-monte-rama": "vara-inferiore-monte-rama",
+    "ascona-locarno-foroglio-calnegia-foroglio": "val-calnegia-from-foroglio-and-back",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2367,6 +2389,10 @@
     "cima-bossola-valchiusella": "valchiusella-cima-bossola",
     "sentiero-del-redio-corio": "corio-sentiero-del-redio",
     "val-brandet-sant-antonio-corteno-golgi": "camonica-val-brandet",
+    "vara-inferiore-monte-argentea": "liguria-beigua-vara-monte-argentea",
+    "piampaludo-monte-rama": "liguria-beigua-piampaludo-monte-rama",
+    "vara-inferiore-monte-rama": "liguria-beigua-vara-monte-rama",
+    "val-calnegia-from-foroglio-and-back": "ascona-locarno-foroglio-calnegia-foroglio",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
