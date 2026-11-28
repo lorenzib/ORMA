@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:03:54.127Z",
+  "generatedAt": "2026-11-28T21:23:01.306Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -605,11 +605,11 @@
     },
     "liguria": {
       "trailCount": 3,
-      "trails": "data/regions/liguria-trails.js?v=89e6b05379ed",
+      "trails": "data/regions/liguria-trails.js?v=523bcf37e432",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=134b04a7a826",
-        "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=1bcc5b08ab4c",
-        "liguria-beigua-vara-monte-rama": "data/trail-details/liguria-beigua-vara-monte-rama.js?v=0a38cba626a4"
+        "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=08a34b3a8311",
+        "liguria-beigua-vara-monte-rama": "data/trail-details/liguria-beigua-vara-monte-rama.js?v=21bfee7774d7"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
