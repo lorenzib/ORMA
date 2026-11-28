@@ -486,7 +486,13 @@ async function main(options = {}) {
   // was 100% on the guide and still ran 400 m up a road and back. A line that
   // folds or runs over itself is refused here; whether its shape matches what
   // the page calls it is checked once the audit says (board-walk-bar.test.js).
-  const shape = require('./board-walk-bar').lineShape(drawn.line, { declared: args.thereAndBack ? 'out-and-back' : 'any' });
+  // A side trip or a stretch the board's own line walks twice (#1326) is
+  // declared by the caller, as the audit record will declare it.
+  const shape = require('./board-walk-bar').lineShape(drawn.line, {
+    declared: args.thereAndBack ? 'out-and-back' : 'any',
+    sideTrips: options.sideTrips || [],
+    walkedTwice: options.walkedTwice || [],
+  });
   say(`[board-line]   the line reads as ${shape.kind === 'out-and-back' ? 'an out-and-back' : `a ${shape.kind} line`}, ${Math.round(shape.overlap * 100)}% walked twice.`);
   if (shape.kind === 'folds' || shape.kind === 'overlaps') {
     for (const problem of shape.problems) say(`[board-line]   refused: ${problem}`);
