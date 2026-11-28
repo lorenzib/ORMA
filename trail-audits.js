@@ -75511,6 +75511,340 @@
       ],
       startPoint: { lat: 44.084807, lng: 7.872978, label: "Colle di Nava, by the Nava forts, the board’s start" },
       desc: "A stage of the Alta Via dei Monti Liguri from Colle di Nava on easy dirt roads through woods and pasture, past the lone San Bernardo chapel, to the Passo di Prale, and back the same way. The board lists 5.9 km one way; there and back it is 11.8 km with 343 m up and down, about 3 h 55."
+    },
+    'hautes-alpes-port-st-pierre': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 1, French Alps batch 3).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back.
+      // “Port St-Pierre”, published by Communauté de communes de Serre-Ponçon, drawn on 19 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17791 (CD05 aggregator), public page alpesrando.net.
+      // Commune: Le Sauze-du-Lac (no dog order found online; the 1955 national order is off-path only, so no dog line). No park, reserve or Natura 2000 site. Roads: 960 m of village streets and service lanes out and back (21%), no tertiary or bigger road. No sac_scale on the line. Geotrek "Aller-retour": the published figures include the return.
+      // The stored line follows the board’s own Geotrek line, 100% each way; it is walked out and back the same way, as the board publishes it.
+      area: "Le Sauze-du-Lac – Pied de Vière – Port Saint-Pierre (Serre-Ponçon lake)",
+      distance: 4.7,
+      elevation: 271,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the belvédère car park at Le Sauze-du-Lac through the village and down through the pines to the cove of Port Saint-Pierre on the Serre-Ponçon lake, and back up, as the board publishes it (4.7 km, 271 m up and down, 1:30 h). All the climbing comes on the way back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the belvédère car park on the left of the road at the entrance to Le Sauze-du-Lac, the board’s start.",
+        "sequence": "From the car park take the road on the left into the village. At the fountain take the street on the right and follow the Chemin des Amoureux, then go down on the left to Pied de Vière. At the bottom of the descent take the path on the right signed for the Plage de Port St-Pierre. At the next junction, by the small wooden steps, go straight on, to the left of the wooden table. Carry on down, and where you meet a track turn right to the shore and picnic area of Port Saint-Pierre. Come back up the same way to the belvédère.",
+        "switches": "Left into the village; right at the fountain along the Chemin des Amoureux; left down to Pied de Vière; right on the path signed Plage de Port St-Pierre; straight on at the wooden steps; right at the track to the shore; back the same way.",
+        "steps": [
+          {
+            "text": "The belvédère car park at the entrance to Le Sauze-du-Lac",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Right at the village fountain along the Chemin des Amoureux",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Down on the left to Pied de Vière",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The path signed Plage de Port St-Pierre, straight on at the wooden steps",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Right at the track to the shore of Port Saint-Pierre",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back up the same way to the belvédère",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Communauté de communes de Serre-Ponçon, Port St-Pierre (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17791",
+            "authority": "Communauté de communes de Serre-Ponçon",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Serre-Ponçon lake from the belvédère at Le Sauze-du-Lac (Pierre Goiffon on Wikimedia Commons, CC BY-SA 4.0), 22 October 2017, 6 m from the line.",
+        route: "Official 4.7 km there and back from Belvédère car park, Le Sauze-du-Lac, as Communauté de communes de Serre-Ponçon publishes it; the stored line is drawn on 19 OSM ways along the board’s published line, 4.6 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: from the belvédère car park through Le Sauze-du-Lac by the fountain and the Chemin des Amoureux down to Pied de Vière, then the path signed for the Plage de Port St-Pierre down to the lake, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.7 km there and back, 271 m up and 270 m down, 1:30 h, Facile, between 782 m and 1,044 m (Communauté de communes de Serre-Ponçon, Geotrek record 17791 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes de Serre-Ponçon, Port St-Pierre (Hautes-Alpes Rando, Geotrek record 17791)",
+          "Commune of Le Sauze-du-Lac: no dog order found online (searched 28 November 2026). The national order of 16 March 1955 on straying dogs concerns woods and fields off the paths only, so it sets no rule for the walk itself (owner rule: off-path rules are not walk rules)",
+          "IGN Géoplateforme protected-area layers (PatriNat: national parks, nature reserves, biotope orders, biological reserves, Natura 2000): none on the line",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 24,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 1 km of the walk, out and back, is on the streets and lanes of Le Sauze-du-Lac: keep your dog close there","All 271 m of climbing comes on the way back, up from the lake with little shade: avoid hot afternoons and carry water for your dog","Port Saint-Pierre is a bathing cove: keep your dog close by swimmers and picnics on the shore"],
+      terrainType: "Village lanes and stony paths",
+      shadeDescription: "Mostly open: about a quarter of the walk is under pines on the way down to the lake; the village and the dry slopes are in the sun.",
+      terrainDescription: "A short walk from the hilltop village of Le Sauze-du-Lac, with its belvédère over the Serre-Ponçon lake, down a balcony path over dry grassland and through the pines to the quiet cove of Port Saint-Pierre, and back up the same way.",
+      waterDescription: "No drinking water is mapped on the line: bring enough for you and your dog, above all for the climb back from the lake.",
+      dogNotes: "There is no drinking water on the way and the whole climb comes on the way back, often in full sun: carry plenty of water for your dog. On the shore at Port Saint-Pierre, keep your dog close by swimmers and picnics.",
+      tips: "Park at the belvédère car park at the entrance to Le Sauze-du-Lac: 4.7 km there and back, 271 m up and down, about 1 h 30 as the board lists. The climb comes on the way back, so keep water and energy for it; closed shoes are recommended. Best in spring and autumn.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Port St-Pierre (Communauté de communes de Serre-Ponçon)", url: "https://www.alpesrando.net/trek/17791" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.478323, lng: 6.312576, label: "Belvédère car park, Le Sauze-du-Lac, the board’s start" },
+      desc: "From the belvédère at Le Sauze-du-Lac through the village and down through the pines to the quiet cove of Port Saint-Pierre on the Serre-Ponçon lake, and back up the same way. The board lists 4.7 km there and back, 271 m up and down, 1 h 30."
+    },
+    'hautes-alpes-les-terrassettes': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 1, French Alps batch 3).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back.
+      // “Les Terrassettes”, published by Communauté de communes de Serre-Ponçon, drawn on 23 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17781 (CD05 aggregator), public page alpesrando.net.
+      // Commune: Crots (no dog order found online; the 1955 national order is off-path only, so no dog line). Écrins aire d’adhésion and the N2000 SIC Bois de Morgon – Forêt de Boscodon – Bragousse (no walker rule). Roads: 90 m unclassified at the abbey, 20 m near a tertiary road, a short forest-road stretch near Grand Clot. OSM mountain_hiking (T2) 4.5 km of 5.95 km: caution line. The page warns of the Colombier torrent ford in flood, with a bridge higher up. Geotrek "Aller-retour": the published figures include the return.
+      // The stored line follows the board’s own Geotrek line, 100% of it within 25 m and 99.7% the other way; it is walked out and back the same way, as the board publishes it.
+      area: "Boscodon Abbey – Les Terrassettes – Les Preis – Grand Clot (Crots, Boscodon forest)",
+      distance: 5.8,
+      elevation: 506,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from Boscodon Abbey across the Colombier torrent and up through the Boscodon forest, past the terraces and ruined farms of Les Terrassettes and Les Preis, to the Grand Clot car park, and back to the abbey, as the board publishes it (5.8 km, 506 m up and down, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Boscodon Abbey car park, signed from the N94 between Embrun and Savines-le-Lac, the board’s start.",
+        "sequence": "From the car park walk past Boscodon Abbey and straight on, then turn left onto the path. Cross the Colombier torrent and take the left-hand path; a little higher turn right over the earth bank, and at the top of that climb take the path on the right. Cross a stream and a few hundred metres on take the path on the left, along the stone wall and up beside the stream on your left. At the next junction go right between the stone walls; at the crossroads turn left for Les Terrassettes to the ruined farmhouses. At the ruins go left, then right at the abandoned houses, and straight on at the next junction to the forest road. Turn left along it, then right at the rock into the forest; at the junction go left to the ruined house at Les Preis. Follow the low walls, go straight across the track and just after turn left to the Grand Clot car park. Come back the same way to the abbey.",
+        "switches": "Past the abbey and left onto the path; across the Colombier torrent, left; right over the earth bank, then right; left after the stream, along the stone wall; right between the walls; left at the crossroads for Les Terrassettes; left at the ruins, right at the abandoned houses; left on the forest road, right at the rock; left to Les Preis; left to the Grand Clot car park; back the same way.",
+        "steps": [
+          {
+            "text": "The Boscodon Abbey car park",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Across the Colombier torrent (in flood, use the bridge higher up)",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Along the stone wall and up beside the stream",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Left at the crossroads for Les Terrassettes and the ruined farms",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Left on the forest road, then right at the rock to Les Preis",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The Grand Clot car park below the Pic de Morgon",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back the same way to the abbey",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Communauté de communes de Serre-Ponçon, Les Terrassettes (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17781",
+            "authority": "Communauté de communes de Serre-Ponçon",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path past Boscodon Abbey at the start (Benoît Prieur on Wikimedia Commons, CC0), 23 May 2021, 2 m from the line.",
+        route: "Official 5.8 km there and back from Boscodon Abbey car park, Crots, as Communauté de communes de Serre-Ponçon publishes it; the stored line is drawn on 23 OSM ways along the board’s published line, 6 km, with 100% of the board’s line within 25 m of it and 99.7% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: from Boscodon Abbey across the Colombier torrent, up through the forest to Les Terrassettes (signed), Les Preis and the Grand Clot car park, then back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.1, km 1.3 (OSM nodes 13119016778, 13118943772).",
+        elevation: "Official 5.8 km there and back, 506 m up and 507 m down, 3:00 h, Moyen, between 1,146 m and 1,639 m (Communauté de communes de Serre-Ponçon, Geotrek record 17781 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes de Serre-Ponçon, Les Terrassettes (Hautes-Alpes Rando, Geotrek record 17781)",
+          "Commune of Crots: no dog order found online (searched 28 November 2026); the abbey’s own no-dogs rule covers its buildings, not the paths. The national order of 16 March 1955 on straying dogs concerns woods and fields off the paths only, so it sets no rule for the walk itself (owner rule: off-path rules are not walk rules)",
+          "IGN Géoplateforme protected-area layers (PatriNat): the line lies in the outer area (aire d’adhésion) of the Écrins National Park, which has no dog rule, and partly in the Natura 2000 site Bois de Morgon – Forêt de Boscodon – Bragousse; no national park core, nature reserve or biotope order",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      waterSources: [
+        {
+          "km": 0.1,
+          "lat": 44.500355,
+          "lng": 6.4553297,
+          "osmId": "node/13119016778",
+          "label": "Drinking water mapped by Boscodon Abbey"
+        },
+        {
+          "km": 1.3,
+          "lat": 44.5013668,
+          "lng": 6.4460104,
+          "osmId": "node/13118943772",
+          "label": "Drinking water mapped in the Boscodon forest"
+        }
+      ],
+      shadeCoverage: 93,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.5 km of mountain path (T2), about 2.3 km each way: stony and steep in places, so keep your dog close and watch its footing","The path fords the Colombier torrent near the start: in flood don’t cross there, use the bridge higher up, as the board advises","Cows or sheep may graze the meadows near Grand Clot: keep your dog close and go round the herd","The Grand Clot car park, where you turn back, is on a forest road open to cars: keep your dog close there"],
+      terrainType: "Forest paths and tracks",
+      shadeDescription: "Almost all in shade: nine tenths of the walk runs under the mapped Boscodon forest; only the meadows at Grand Clot are open.",
+      terrainDescription: "A forest walk from the Romanesque Boscodon Abbey across the Colombier torrent and up through the Boscodon forest, labelled an exceptional forest, past springs, old farm terraces and ruined farmhouses to the wooded meadows of Grand Clot, with a view of the Pic de Morgon, and back the same way.",
+      waterDescription: "Drinking water is mapped by Boscodon Abbey at the start (km 0.1) and in the forest at about km 1.3; the walk also passes springs and streams.",
+      dogNotes: "Drinking water by the abbey at the start and at about km 1.3. Cows or sheep may graze the meadows near Grand Clot: keep your dog close and calm and go round the herd. In flood, cross the Colombier torrent by the bridge higher up.",
+      tips: "Park at the Boscodon Abbey car park, signed from the N94 between Embrun and Savines-le-Lac: 5.8 km there and back, 506 m up and down, about 3 h as the board lists. Best from late spring to autumn; after heavy rain, cross the Colombier torrent by the bridge higher up.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Les Terrassettes (Communauté de communes de Serre-Ponçon)", url: "https://www.alpesrando.net/trek/17781" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.499588, lng: 6.456071, label: "Boscodon Abbey car park, Crots, the board’s start" },
+      desc: "From Boscodon Abbey across the Colombier torrent and up through the Boscodon forest past springs, old terraces and ruined farms to the Grand Clot meadows below the Pic de Morgon, and back the same way. The board lists 5.8 km there and back, 506 m up and down, 3 h."
+    },
+    'hautes-alpes-lac-du-crachet': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 1, French Alps batch 3).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back.
+      // “Lac du Crachet”, published by Communauté de communes de Serre-Ponçon, drawn on 15 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17706 (CD05 aggregator), public page alpesrando.net.
+      // Commune: Crévoux (no dog order found online; the 1955 national order is off-path only, so no dog line). N2000 SIC Steppique Durancien et Queyrassin on part of the line (no walker rule). Roads: 80 m of service road at La Chalp. OSM mountain_hiking (T2) 6.0 km of 7.14 km: caution line. The page says the shallow lake often dries out in hot summers (visit in July). Geotrek "Aller-retour": the published figures include the return.
+      // The stored line follows the board’s own Geotrek line, 100% each way; it is walked out and back the same way, as the board publishes it.
+      area: "La Chalp – Crachet torrent – Lac du Crachet (Crévoux)",
+      distance: 7.2,
+      elevation: 584,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the hamlet of La Chalp above Crévoux up beside the Crachet torrent, out of the larches and past the shepherd’s hut, to the Lac du Crachet, and back to La Chalp, as the board publishes it (7.2 km, 584 m up and down, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the left at the far end of the hamlet of La Chalp, above Crévoux, the board’s start.",
+        "sequence": "From the car park take the path on the right after the earth mound and follow the signs for the Lac du Crachet. Higher up, in the forest, the path runs beside the Crachet torrent. Near the shepherd’s hut take the path on the right along the stream up to the lake. Come back the same way to La Chalp.",
+        "switches": "Path on the right after the earth mound, signed Lac du Crachet; beside the Crachet torrent through the forest; right near the shepherd’s hut along the stream to the lake; back the same way.",
+        "steps": [
+          {
+            "text": "The car park at the far end of La Chalp",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The path on the right after the earth mound, signed Lac du Crachet",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Up through the forest beside the Crachet torrent",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Right near the shepherd’s hut, along the stream to the lake",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back the same way to La Chalp",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Communauté de communes de Serre-Ponçon, Lac du Crachet (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17706",
+            "authority": "Communauté de communes de Serre-Ponçon",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path beside the Crachet torrent below the lake (etrimaille on Mapillary, CC BY-SA 4.0), 22 June 2019, 3 m from the line.",
+        route: "Official 7.2 km there and back from La Chalp, above Crévoux, as Communauté de communes de Serre-Ponçon publishes it; the stored line is drawn on 15 OSM ways along the board’s published line, 7.1 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: the path signed for the Lac du Crachet from La Chalp, beside the Crachet torrent and past the shepherd’s hut to the lake, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.2 km there and back, 584 m up and down, 4:00 h, Moyen, between 1,666 m and 2,248 m (Communauté de communes de Serre-Ponçon, Geotrek record 17706 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes de Serre-Ponçon, Lac du Crachet (Hautes-Alpes Rando, Geotrek record 17706)",
+          "Commune of Crévoux: no dog order found online (searched 28 November 2026). The national order of 16 March 1955 on straying dogs concerns woods and fields off the paths only, so it sets no rule for the walk itself (owner rule: off-path rules are not walk rules)",
+          "IGN Géoplateforme protected-area layers (PatriNat): part of the line lies in the Natura 2000 site Steppique Durancien et Queyrassin; no national park, nature reserve or biotope order",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 8,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 6 km of mountain path (T2), about 3 km each way, steep and stony up to about 2,250 m: keep your dog close and watch its footing","Sheep graze the high pastures in summer, often with guard dogs (patous): keep your dog close, go round the flock and keep away from the guard dogs","Little shade above the larches: start early on hot days and carry water for your dog","The Crachet torrent runs beside the path: keep your dog out of the current"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open: only the first stretch climbs through larches; above them the path crosses open pasture and scree.",
+      terrainDescription: "A steady climb from the hamlet of La Chalp above Crévoux, out of the larches beside the Crachet torrent into open high pasture, to a small, clear, shallow lake in a natural cirque at about 2,250 m, and back the same way. The lake often dries out in hot summers.",
+      waterDescription: "No drinking water is mapped on the line. The Crachet torrent runs beside the path and the shallow lake often dries out in hot summers: carry enough water for you and your dog.",
+      dogNotes: "No drinking water on the way: carry enough for your dog. Sheep graze the high pastures in summer with guard dogs (patous): keep your dog close and calm and go round the flock.",
+      tips: "Park on the left at the far end of La Chalp, above Crévoux: 7.2 km there and back, 584 m up and down, about 4 h as the board lists. Go in July, as the board advises: the shallow lake often dries out by August in hot summers.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Lac du Crachet (Communauté de communes de Serre-Ponçon)", url: "https://www.alpesrando.net/trek/17706" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.546624, lng: 6.631838, label: "La Chalp, above Crévoux, the board’s start" },
+      desc: "Up the Crachet torrent from the hamlet of La Chalp above Crévoux, out of the larches into high pasture, to a small, shallow lake in a cirque at about 2,250 m, and back the same way. The board lists 7.2 km there and back, 584 m up and down, 4 h; the lake often dries out in hot summers."
     }
   };
 
