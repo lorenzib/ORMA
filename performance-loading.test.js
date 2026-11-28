@@ -11,7 +11,7 @@ describe('PERF-02 asset and regional loading contract', () => {
     const homepage = read('index.html');
     const detail = read('trail.html');
     [homepage, detail].forEach(html => expect(html).not.toContain('unpkg.com/maplibre-gl@5.24.0'));
-    expect(homepage).toContain('map-runtime.js?v=20261128-2');
+    expect(homepage).toContain('map-runtime.js?v=20260826-1');
     expect(detail).toContain('trail-app.bundle.js?v=20261128-3');
     const runtime = read('map-runtime.js');
     expect(runtime).toContain('IntersectionObserver');
