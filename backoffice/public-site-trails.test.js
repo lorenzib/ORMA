@@ -310,10 +310,14 @@ describe('the existing-site verification boundary',()=>{
     // Bossola in Valchiusella and the Sentiero del Redìo at Corio.
     // Then 565 and 563 with the first Valle Camonica walk from Turismo
     // Valle Camonica: the Val Brandet from Sant'Antonio, there and back.
-    // Then 567 and 565 with the two Stelvio walks above Ponte di Legno, the
+    // Then 568 and 566 with the first Liguria walks, from the Beigua park:
+    // Vara Inferiore to Monte Argentea, Piampaludo to Monte Rama and Vara
+    // Inferiore to Monte Rama (each one way on the park's page, walked there
+    // and back).
+    // Then 570 and 568 with the two Stelvio walks above Ponte di Legno, the
     // Rifugio Bozzi and the Rifugio Val Malza, dogs only 15 July to 15 September.
-    expect(catalogue).toHaveLength(567);
-    expect(currentSiteTrails(catalogue)).toHaveLength(565);
+    expect(catalogue).toHaveLength(570);
+    expect(currentSiteTrails(catalogue)).toHaveLength(568);
   });
 
   test('requires the artwork the public trail page needs',()=>{

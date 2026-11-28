@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T19:23:12.943Z",
+  "generatedAt": "2026-11-28T19:31:18.842Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -481,7 +481,7 @@
     },
     "lombardy": {
       "trailCount": 26,
-      "trails": "data/regions/lombardy-trails.js?v=013cf093d40f",
+      "trails": "data/regions/lombardy-trails.js?v=ee50e9fd2be1",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -602,6 +602,19 @@
       },
       "water": "data/regions/veneto-water.geojson",
       "hutsBars": "data/regions/veneto-huts-bars.geojson",
+      "dogRoutes": "dog-friendly-routes.geojson",
+      "optional": []
+    },
+    "liguria": {
+      "trailCount": 3,
+      "trails": "data/regions/liguria-trails.js?v=89e6b05379ed",
+      "details": {
+        "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=134b04a7a826",
+        "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=1bcc5b08ab4c",
+        "liguria-beigua-vara-monte-rama": "data/trail-details/liguria-beigua-vara-monte-rama.js?v=0a38cba626a4"
+      },
+      "water": "data/regions/liguria-water.geojson",
+      "hutsBars": "data/regions/liguria-huts-bars.geojson",
       "dogRoutes": "dog-friendly-routes.geojson",
       "optional": []
     },
@@ -1194,6 +1207,9 @@
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
     "veneto-sentiero-dei-roccoli": "veneto",
+    "liguria-beigua-vara-monte-argentea": "liguria",
+    "liguria-beigua-piampaludo-monte-rama": "liguria",
+    "liguria-beigua-vara-monte-rama": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -1804,6 +1820,9 @@
     "valchiusella-cima-bossola": "cima-bossola-valchiusella",
     "corio-sentiero-del-redio": "sentiero-del-redio-corio",
     "camonica-val-brandet": "val-brandet-sant-antonio-corteno-golgi",
+    "liguria-beigua-vara-monte-argentea": "vara-inferiore-monte-argentea",
+    "liguria-beigua-piampaludo-monte-rama": "piampaludo-monte-rama",
+    "liguria-beigua-vara-monte-rama": "vara-inferiore-monte-rama",
     "camonica-rifugio-bozzi": "rifugio-bozzi-case-di-viso-ponte-di-legno",
     "camonica-val-malza": "rifugio-val-malza-sant-apollonia-ponte-di-legno",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
@@ -2373,6 +2392,9 @@
     "cima-bossola-valchiusella": "valchiusella-cima-bossola",
     "sentiero-del-redio-corio": "corio-sentiero-del-redio",
     "val-brandet-sant-antonio-corteno-golgi": "camonica-val-brandet",
+    "vara-inferiore-monte-argentea": "liguria-beigua-vara-monte-argentea",
+    "piampaludo-monte-rama": "liguria-beigua-piampaludo-monte-rama",
+    "vara-inferiore-monte-rama": "liguria-beigua-vara-monte-rama",
     "rifugio-bozzi-case-di-viso-ponte-di-legno": "camonica-rifugio-bozzi",
     "rifugio-val-malza-sant-apollonia-ponte-di-legno": "camonica-val-malza",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
