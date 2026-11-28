@@ -318,11 +318,14 @@ describe('the existing-site verification boundary',()=>{
     // Tourism: Val Calnègia from Foroglio, there and back.
     // Then 570 and 568 with the first Alta Via dei Monti Liguri stage, from
     // be active LIGURIA: Colle di Nava to Passo di Prale, there and back.
-    // Then 572 and 570 with two CAI Sampierdarena walks: Righi to
+    // Then 573 and 571 with the first three Hautes-Alpes walks from the
+    // Communauté de communes de Serre-Ponçon: Port Saint-Pierre, Les
+    // Terrassettes and Lac du Crachet, each there and back.
+    // Then 575 and 573 with two CAI Sampierdarena walks: Righi to
     // Trensasco on the Genoa aqueduct path, there and back, and the Agueta
     // loop to the Lago della Tina in the Beigua park.
-    expect(catalogue).toHaveLength(572);
-    expect(currentSiteTrails(catalogue)).toHaveLength(570);
+    expect(catalogue).toHaveLength(575);
+    expect(currentSiteTrails(catalogue)).toHaveLength(573);
   });
 
   test('requires the artwork the public trail page needs',()=>{
