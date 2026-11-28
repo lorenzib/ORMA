@@ -73858,6 +73858,107 @@
       ],
       startPoint: { lat: 46.373471, lng: 8.548194, label: "Foroglio, Val Bavona, the board’s start" },
       desc: "Up the stone stair beside the Foroglio waterfall into Val Calnègia, a green granite valley with old rock shelters and stone farmhouses, to the Calnègia hamlet and back the same way. The board lists 8.4 km, 466 m up and down, 3 h."
+    },
+    'liguria-av-colle-di-nava-passo-di-prale': {
+      // Hand audit: 28 November 2026, verified on arrival (Liguria batch 2, be active LIGURIA; one way on the board’s page, walked there and back, owner rule of 28 November 2026 for single stages of multi-day routes).
+      // One way on the page: distance and climb are the published one-way figures doubled (up + down); the time is measured by ORMA (DIN 33466).
+      // “AVML Tappa n. 08: Colle di Nava - Passo di Prale”, published by Agenzia Turistica Liguria (La Mia Liguria), drawn there and back on 41 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from the board’s Outdooractive tour.
+      // Communes: Pornassio and Armo, Imperia (no dog rule found online: national rule). No park or Natura 2000 site. Roads: about 5 km of quiet lanes and service roads out and back (43%, under half, including Via Martiri d’Ungheria at Nava); no tertiary or bigger road on the line. OSM marks the paths as hiking (T1). One way on the page; walked there and back (owner rule of 28 November 2026). Monte Carmo (Tappa 13) is held for its photo.
+      // The stored line follows the board’s own Outdooractive tour out and back, 100% of the published line within 25 m.
+      area: "Colle di Nava – San Bernardo d’Armo – Passo di Prale (Pornassio and Armo)",
+      distance: 11.8,
+      elevation: 343,
+      hours: '3.95',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Agenzia Turistica Liguria publishes this stage of the Alta Via dei Monti Liguri one way, from Colle di Nava to the Passo di Prale (5.9 km, 332 m up and 11 m down, 2:02 h). ORMA walks it there and back on the same path as a day walk: 11.8 km with 343 m up and down. The time, about 3 h 55, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Colle di Nava, by the Nava forts on the SS28 between Pieve di Teco and Ormea, the start the board publishes.",
+        "sequence": "Follow the red and white Alta Via (AV) waymarks from Colle di Nava up the lanes to the Colle di San Bernardo d’Armo and the lone San Bernardo chapel, rebuilt in 1947, in its meadow. Carry on along dirt roads through small woods and pasture to the Bocchino di Semola, then round the south-east side of Bric Castagnino to the Passo di Prale, with views towards the sea and the peaks of the upper Val Tanaro. Come back the same way to Colle di Nava.",
+        "switches": "Alta Via (AV) waymarks from Colle di Nava up the lanes to the Colle di San Bernardo d’Armo and the chapel; dirt roads to the Bocchino di Semola; round Bric Castagnino to the Passo di Prale; back the same way.",
+        "steps": [
+          {
+            "text": "Colle di Nava, by the Nava forts",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The lanes up to the Colle di San Bernardo d’Armo",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The San Bernardo chapel in its meadow",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Dirt roads over the Bocchino di Semola and round Bric Castagnino to the Passo di Prale",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back the same way to Colle di Nava",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Agenzia Turistica Liguria (La Mia Liguria), AVML Tappa n. 08: Colle di Nava - Passo di Prale (route description)",
+            "url": "https://www.outdooractive.com/it/r/62676760",
+            "authority": "Agenzia Turistica Liguria (La Mia Liguria)",
+            "tag": "regional tourism agency",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The San Bernardo chapel and its cedar beside the lane, San Bernardo d’Armo (N.Longo on Wikimedia Commons, CC BY-SA 4.0), 1 April 2024, 1 m from the line.",
+        route: "Official one-way stage of 5.9 km from Colle di Nava, as Agenzia Turistica Liguria (La Mia Liguria), the Liguria region’s tourism agency, publishes it on Outdooractive; ORMA walks it there and back on the same path (owner rule of 28 November 2026 for single stages of multi-day routes). The stored line is drawn on 41 OSM ways along the published line out and back, 11.7 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "Alta Via dei Monti Liguri (AV), stage 8, red and white AV waymarks: from Colle di Nava up to the Colle di San Bernardo d’Armo, past the San Bernardo chapel and the Bocchino di Semola to the Passo di Prale, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.9 km, 332 m up and 11 m down, 2:02 h, between 926 m and 1,259 m (Agenzia Turistica Liguria, Outdooractive). There and back on the same path: 11.8 km, 343 m up and 343 m down; about 3 h 57 measured by ORMA (DIN 33466), since the board times the stage one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Agenzia Turistica Liguria (La Mia Liguria), AVML Tappa n. 08: Colle di Nava - Passo di Prale (its Outdooractive tour)",
+          "Comuni di Pornassio and Armo: no dog rule found online, so the Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (OpenStreetMap protected areas and the EEA Natura 2000 layer)",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 5 km of the walk, out and back, is on quiet lanes and farm roads open to cars: keep your dog close there","Little shade: much of the walk crosses open pasture, so avoid hot afternoons and carry water for your dog","At the Passo di Prale turnaround a road passes about 65 m away: keep your dog close at the pass"],
+      terrainType: "Dirt roads, quiet lanes and short paths",
+      shadeDescription: "Mostly open: small woods along the way, but about two thirds of the walk crosses pasture and open dirt roads.",
+      terrainDescription: "A short stage of the Alta Via dei Monti Liguri from the Colle di Nava pass, with its old forts, mostly on easy dirt roads through small woods and pasture past the lone San Bernardo chapel to the Passo di Prale, with views towards the sea and the upper Val Tanaro, and back the same way.",
+      waterDescription: "No drinking water is mapped on the line, and the board says there is nowhere to eat or drink on the way: bring enough water for you and your dog.",
+      dogNotes: "Pornassio and Armo publish no dog rule of their own online, and no park or Natura 2000 site is on the line, so only the Italian national rule applies. There is no water on the way: carry enough for your dog.",
+      tips: "Start at Colle di Nava: 5.9 km one way to the Passo di Prale, 2:02 h as the board lists, and the same way back, about 3 h 55 in all by ORMA’s estimate. In mid-winter check for snow first: the walk tops out at about 1,240 m.",
+      sourceLinks: [
+        { label: "Agenzia Turistica Liguria (La Mia Liguria), AVML Tappa n. 08: Colle di Nava - Passo di Prale", url: "https://www.outdooractive.com/it/r/62676760" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.084807, lng: 7.872978, label: "Colle di Nava, by the Nava forts, the board’s start" },
+      desc: "A stage of the Alta Via dei Monti Liguri from Colle di Nava on easy dirt roads through woods and pasture, past the lone San Bernardo chapel, to the Passo di Prale, and back the same way. The board lists 5.9 km one way; there and back it is 11.8 km with 343 m up and down, about 3 h 55."
     }
   };
 
