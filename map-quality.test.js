@@ -32,12 +32,12 @@ describe('shared map quality profile', () => {
     pages.forEach(([page, mapScript]) => {
       const html = read(page);
       if(page === 'trail.html'){
-        expect(html).toContain('trail-app.bundle.js?v=20261128-8');
+        expect(html).toContain('trail-app.bundle.js?v=20261128-9');
         expect(html).not.toContain('<script src="map-runtime.js');
         return;
       }
-      expect(html).toContain('map-runtime.js?v=20261128-7');
-      expect(html.indexOf('map-runtime.js?v=20261128-7'))
+      expect(html).toContain('map-runtime.js?v=20261128-8');
+      expect(html.indexOf('map-runtime.js?v=20261128-8'))
         .toBeLessThan(html.indexOf(`src="${mapScript}`));
     });
   });
