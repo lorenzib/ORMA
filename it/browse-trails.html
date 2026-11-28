@@ -110,6 +110,8 @@
   .trail-trust-note{margin:0 0 14px;padding:11px 13px;border-left:3px solid #8a5a16;background:#f6ecdb;border-radius:0 10px 10px 0;color:#5f4a2c;font-size:12.5px;line-height:1.55;}
   .browse-results-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px;color:var(--ink-soft);font-size:12.5px;font-weight:600;flex-wrap:wrap;}
   .browse-clear{border:0;background:none;color:var(--accent);font:700 12.5px 'Inter',sans-serif;cursor:pointer;padding:4px 0;}
+  .browse-offseason{margin:2px 0 12px;font-size:13px;color:var(--ink-soft);}
+  .browse-offseason button{border:0;background:none;color:var(--accent);font:700 13px 'Inter',sans-serif;cursor:pointer;padding:2px 0;text-decoration:underline;text-underline-offset:2px;}
   .browse-empty{grid-column:1/-1;}
   .browse-empty__filters{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;margin:12px 0 4px;}
   .browse-empty__filter{padding:5px 9px;border-radius:999px;background:#F5E4C6;color:#6D4916;font:700 11.5px 'Inter',sans-serif;}
@@ -422,6 +424,7 @@
         <span class="browse-result-accessible" data-i18n="browse.trustNote">Le informazioni sui sentieri vengono dai dati della mappa e dalle fonti di ORMA.</span>
         <button type="button" id="browseClear" class="browse-clear" hidden data-i18n="browse.clearFilters">Azzera i filtri</button>
       </div>
+      <p id="browseOffSeason" class="browse-offseason" aria-live="polite" hidden></p>
       <div class="simple-grid" id="simpleTrailsList"></div>
     </div>
   </section>
@@ -1095,7 +1098,8 @@
 <script src="/auth-ui.js?v=20261030-1" defer></script>
 <script src="/discovery-state.js?v=20261125-4" defer></script>
 <script src="/trail-season-words.js?v=20261127-8" defer></script>
-<script src="/discovery-filters.js?v=20261125-4" defer></script>
+<script src="/trail-search.js?v=20261128-1" defer></script>
+<script src="/discovery-filters.js?v=20261128-1" defer></script>
 <script src="/comparison-state.js?v=20260815-4" defer></script>
 <script src="/area-dropdown.js?v=20260823-2"></script>
 <script src="/map-runtime.js?v=20260908-2"></script>
@@ -1200,6 +1204,9 @@
     let minMatchValue = '';
     let dogValue = 'medium';
     let savedOnly = false;
+    // The "Show them" line under a search: also list the walks hidden this
+    // month as out of season. In the address as season=all.
+    let seasonAll = false;
     let currentFavorites = {};
     let mapBoundsFilter = null;
     let selectedTrailId = '';
@@ -1356,6 +1363,7 @@
       exposure.value = canonical.exposure || '';
       access.value = canonical.access || '';
       minMatchValue = canonical.minMatch || '';
+      seasonAll = canonical.season === 'all';
       // A guest's dog lives on the device. Unless the URL names a dog (the
       // preset chips and the homepage search do), score for that dog, the way
       // the homepage and the trail pages already do; otherwise the banner
@@ -1383,6 +1391,7 @@
         exposure: exposure.value,
         access: access.value,
         minMatch: minMatchValue,
+        season: seasonAll ? 'all' : '',
         dog: dogValue,
         page,
       };
@@ -1530,6 +1539,7 @@
         exposure: exposure.value,
         access: access.value,
         minMatch: minMatchValue,
+        season: seasonAll ? 'all' : '',
         dog: dogValue,
         page,
       };
@@ -1551,7 +1561,7 @@
 
     function filteredTrails(){
       // Saved walks show whatever the season: the reader chose them.
-      const filtered = filterApi.filter(trails, currentFilterState(), { ...filterOptions(), includeOutOfSeason: savedOnly });
+      const filtered = filterApi.filter(trails, currentFilterState(), { ...filterOptions(), includeOutOfSeason: savedOnly || seasonAll });
       return savedOnly ? filtered.filter(trail => currentFavorites[trail.id]) : filtered;
     }
 
@@ -1582,7 +1592,40 @@
       // The walks to go on now come first; those out of season this month
       // follow, in the same order (trail-season-words.js inSeasonFirst).
       const words = window.DoloPawsTrailSeasonWords;
-      return words ? words.inSeasonFirst(ranked, trail => trail.season, new Date().getMonth() + 1) : ranked;
+      const seasoned = words ? words.inSeasonFirst(ranked, trail => trail.season, new Date().getMonth() + 1) : ranked;
+      // A walk whose name matches the search comes before one that is only in
+      // the place; walks that match alike keep the order above.
+      const finder = window.DoloPawsTrailSearch;
+      return finder && search.value.trim() ? finder.rank(seasoned, search.value) : seasoned;
+    }
+
+    // Under a search: how many more walks it finds that are hidden this month
+    // as out of season, with a button to show them; or, once shown, to hide
+    // them again. A search for Seiser Alm in November then says why it finds
+    // nothing instead of "no trails match".
+    function renderOffSeasonLine(shownCount){
+      const host = document.getElementById('browseOffSeason');
+      if(!host) return;
+      const query = search.value.trim();
+      if(!query || savedOnly){ host.hidden = true; host.innerHTML = ''; return; }
+      if(seasonAll){
+        host.innerHTML = `${esc(bt('browse.offSeason.showing', 'Showing walks that are out of season now too.'))} <button type="button" data-off-season="hide">${esc(bt('browse.offSeason.hide', 'Hide them'))}</button>`;
+        host.hidden = false;
+        return;
+      }
+      const hidden = typeof filterApi.hiddenOutOfSeason === 'function'
+        ? filterApi.hiddenOutOfSeason(trails, currentFilterState(), filterOptions()) : [];
+      if(!hidden.length){ host.hidden = true; host.innerHTML = ''; return; }
+      // "more" only when some walks are listed above it.
+      const words = shownCount
+        ? (hidden.length === 1
+          ? bt('browse.offSeason.one', '1 more walk for “{query}” is out of season now.', { query })
+          : bt('browse.offSeason.many', '{n} more walks for “{query}” are out of season now.', { n: hidden.length, query }))
+        : (hidden.length === 1
+          ? bt('browse.offSeason.onlyOne', '1 walk for “{query}” is out of season now.', { query })
+          : bt('browse.offSeason.onlyMany', '{n} walks for “{query}” are out of season now.', { n: hidden.length, query }));
+      host.innerHTML = `${esc(words)} <button type="button" data-off-season="show">${esc(bt('browse.offSeason.show', 'Show them'))}</button>`;
+      host.hidden = false;
     }
 
     const COUNTRIES = [
@@ -1879,6 +1922,7 @@
       clear.hidden = !hasFilters;
       renderAreaLabel();
       renderActiveChips(activeFilters, hasFilters);
+      renderOffSeasonLine(pool.length);
       const totalPages = Math.max(1, Math.ceil(pool.length / PER_PAGE));
       if(page > totalPages) page = totalPages;
       if(historyMode) syncBrowseUrl(historyMode);
@@ -2078,11 +2122,31 @@
       }
     }
 
-    [search, risk, distance, terrain, heat, exposure, access].forEach(control => {
-      control.addEventListener(control === search ? 'input' : 'change', () => {
+    [risk, distance, terrain, heat, exposure, access].forEach(control => {
+      control.addEventListener('change', () => {
         page = 1;
-        renderPage(control === search ? 'replace' : 'push');
+        renderPage('push');
       });
+    });
+    // The list follows the search once the typing pauses, not on every
+    // letter, so a phone is not redrawing the page mid-word.
+    let searchTimer = null;
+    search.addEventListener('input', () => {
+      page = 1;
+      seasonAll = false;
+      if(searchTimer) clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => { searchTimer = null; renderPage('replace'); }, 150);
+      // The English site finds a walk by its Italian name too (trail-search.js).
+      const finder = window.DoloPawsTrailSearch;
+      if(finder) finder.ensureItalianNames(() => { if(search.value.trim()) renderPage('replace'); });
+    });
+    const offSeasonHost = document.getElementById('browseOffSeason');
+    if(offSeasonHost) offSeasonHost.addEventListener('click', event => {
+      const button = event.target.closest('[data-off-season]');
+      if(!button) return;
+      seasonAll = button.getAttribute('data-off-season') === 'show';
+      page = 1;
+      renderPage('push');
     });
     countrySelect.addEventListener('change', () => {
       countryValue = countrySelect.value;
@@ -2142,6 +2206,7 @@
     });
     clear.addEventListener('click', () => {
       search.value = '';
+      seasonAll = false;
       risk.value = distance.value = 'all';
       countryValue = 'all';
       regionValue = 'all';
