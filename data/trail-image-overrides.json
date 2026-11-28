@@ -3334,6 +3334,23 @@
       }
     },
     {
+      "id": "liguria-av-colle-di-nava-passo-di-prale",
+      "approvedReviewId": "commons-liguria-av-colle-di-nava-passo-di-prale-on-route",
+      "approvedAt": "2026-11-28T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-av-san-bernardo-chapel.jpg",
+        "heroImage": "images/trails/liguria-av-san-bernardo-chapel.jpg",
+        "imageAlt": "A small cream-coloured chapel with a tiled roof in a green meadow, a tall cedar beside a gravel lane and wooded hills behind",
+        "imageCredit": "The San Bernardo chapel and its cedar beside the lane, San Bernardo d’Armo",
+        "imageCreditText": "The San Bernardo chapel and its cedar beside the lane, San Bernardo d’Armo by N.Longo",
+        "imageCreator": "N.Longo",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Capélla_de_Sàn_Benàrdo_(Àrmo)_-_vìsta_con_çéddro_de_l'Atlànte.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-beigua-piampaludo-monte-rama",
       "approvedReviewId": "commons-liguria-beigua-piampaludo-monte-rama-on-route",
       "approvedAt": "2026-11-21T22:00:00.000Z",

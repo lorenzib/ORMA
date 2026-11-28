@@ -187,6 +187,7 @@
     'lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza': "Monte Scioscia viewpoint loop",
     'lesachtal-spazierweg-maria-luggau-gailweg': "Gail river walk, Maria Luggau",
     'lesachtal-tuffbad': "Tuffbad loop, Lesachtal",
+    'liguria-av-colle-di-nava-passo-di-prale': "Colle di Nava to Passo di Prale",
     'liguria-beigua-piampaludo-monte-rama': "Piampaludo to Monte Rama",
     'liguria-beigua-vara-monte-argentea': "Vara Inferiore to Monte Argentea",
     'liguria-beigua-vara-monte-rama': "Vara Inferiore to Monte Rama",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T22:39:52.891Z",
+  "generatedAt": "2026-11-28T23:03:31.819Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -606,12 +606,13 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 3,
-      "trails": "data/regions/liguria-trails.js?v=523bcf37e432",
+      "trailCount": 4,
+      "trails": "data/regions/liguria-trails.js?v=9102b41c6ca7",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=134b04a7a826",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=08a34b3a8311",
-        "liguria-beigua-vara-monte-rama": "data/trail-details/liguria-beigua-vara-monte-rama.js?v=21bfee7774d7"
+        "liguria-beigua-vara-monte-rama": "data/trail-details/liguria-beigua-vara-monte-rama.js?v=21bfee7774d7",
+        "liguria-av-colle-di-nava-passo-di-prale": "data/trail-details/liguria-av-colle-di-nava-passo-di-prale.js?v=56d83c4a3972"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -1211,6 +1212,7 @@
     "liguria-beigua-vara-monte-argentea": "liguria",
     "liguria-beigua-piampaludo-monte-rama": "liguria",
     "liguria-beigua-vara-monte-rama": "liguria",
+    "liguria-av-colle-di-nava-passo-di-prale": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -1826,6 +1828,7 @@
     "liguria-beigua-piampaludo-monte-rama": "piampaludo-monte-rama",
     "liguria-beigua-vara-monte-rama": "vara-inferiore-monte-rama",
     "ascona-locarno-foroglio-calnegia-foroglio": "val-calnegia-from-foroglio-and-back",
+    "liguria-av-colle-di-nava-passo-di-prale": "colle-di-nava-passo-di-prale",
     "camonica-rifugio-bozzi": "rifugio-bozzi-case-di-viso-ponte-di-legno",
     "camonica-val-malza": "rifugio-val-malza-sant-apollonia-ponte-di-legno",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
@@ -2399,6 +2402,7 @@
     "piampaludo-monte-rama": "liguria-beigua-piampaludo-monte-rama",
     "vara-inferiore-monte-rama": "liguria-beigua-vara-monte-rama",
     "val-calnegia-from-foroglio-and-back": "ascona-locarno-foroglio-calnegia-foroglio",
+    "colle-di-nava-passo-di-prale": "liguria-av-colle-di-nava-passo-di-prale",
     "rifugio-bozzi-case-di-viso-ponte-di-legno": "camonica-rifugio-bozzi",
     "rifugio-val-malza-sant-apollonia-ponte-di-legno": "camonica-val-malza",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",

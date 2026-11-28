@@ -316,10 +316,12 @@ describe('the existing-site verification boundary',()=>{
     // and back).
     // Then 569 and 567 with the first Ticino walk from Ascona-Locarno
     // Tourism: Val Calnègia from Foroglio, there and back.
-    // Then 571 and 569 with the two Stelvio walks above Ponte di Legno, the
+    // Then 570 and 568 with the first Alta Via dei Monti Liguri stage, from
+    // be active LIGURIA: Colle di Nava to Passo di Prale, there and back.
+    // Then 572 and 570 with the two Stelvio walks above Ponte di Legno, the
     // Rifugio Bozzi and the Rifugio Val Malza, dogs only 15 July to 15 September.
-    expect(catalogue).toHaveLength(571);
-    expect(currentSiteTrails(catalogue)).toHaveLength(569);
+    expect(catalogue).toHaveLength(572);
+    expect(currentSiteTrails(catalogue)).toHaveLength(570);
   });
 
   test('requires the artwork the public trail page needs',()=>{
