@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-genova-righi-trensasco",
+  "distanceKm": 10.2,
+  "ascentM": 221,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 368
+    },
+    {
+      "km": 0.8,
+      "elev": 422
+    },
+    {
+      "km": 1.6,
+      "elev": 441
+    },
+    {
+      "km": 2.3,
+      "elev": 436
+    },
+    {
+      "km": 3.1,
+      "elev": 423
+    },
+    {
+      "km": 3.9,
+      "elev": 449
+    },
+    {
+      "km": 4.7,
+      "elev": 463
+    },
+    {
+      "km": 5.4,
+      "elev": 441
+    },
+    {
+      "km": 6.2,
+      "elev": 461
+    },
+    {
+      "km": 7,
+      "elev": 426
+    },
+    {
+      "km": 7.7,
+      "elev": 414
+    },
+    {
+      "km": 8.5,
+      "elev": 435
+    },
+    {
+      "km": 9.3,
+      "elev": 449
+    },
+    {
+      "km": 10.1,
+      "elev": 365
+    },
+    {
+      "km": 10.2,
+      "elev": 368
+    }
+  ]
+}
