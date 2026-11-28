@@ -318,8 +318,11 @@ describe('the existing-site verification boundary',()=>{
     // Tourism: Val Calnègia from Foroglio, there and back.
     // Then 570 and 568 with the first Alta Via dei Monti Liguri stage, from
     // be active LIGURIA: Colle di Nava to Passo di Prale, there and back.
-    expect(catalogue).toHaveLength(570);
-    expect(currentSiteTrails(catalogue)).toHaveLength(568);
+    // Then 573 and 571 with the first three Hautes-Alpes walks from the
+    // Communauté de communes de Serre-Ponçon: Port Saint-Pierre, Les
+    // Terrassettes and Lac du Crachet, each there and back.
+    expect(catalogue).toHaveLength(573);
+    expect(currentSiteTrails(catalogue)).toHaveLength(571);
   });
 
   test('requires the artwork the public trail page needs',()=>{
