@@ -31,6 +31,7 @@
     'aosta-strada-lombarda': "Strada Lombarda",
     'aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande': "Alpenzù Piccolo and Alpenzù Grande",
     'arabba-castello-di-andraz-passeggiata-per-famiglie': "Castello di Andraz",
+    'ascona-locarno-foroglio-calnegia-foroglio': "Val Calnègia from Foroglio and back",
     'auronzo-namos': "Santa Caterina to Pian de Namos",
     'auronzo-pian-di-barco': "Santa Caterina to Pian di Barco",
     'auronzo-proazei': "Proazei loop above Lake Auronzo",

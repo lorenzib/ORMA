@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:16:48.603Z",
+  "generatedAt": "2026-11-28T21:23:01.306Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -650,8 +650,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 21,
-      "trails": "data/regions/switzerland-trails.js?v=3b40c3a48158",
+      "trailCount": 22,
+      "trails": "data/regions/switzerland-trails.js?v=7220b34d68e2",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -673,7 +673,8 @@
         "unterengadin-scuol-ftan": "data/trail-details/unterengadin-scuol-ftan.js?v=4bca5bc2a80f",
         "unterengadin-guarda-ardez-hike-between-two-engadin-villages": "data/trail-details/unterengadin-guarda-ardez-hike-between-two-engadin-villages.js?v=fe9d1a5c2a33",
         "unterengadin-s-charl-alp-sesvenna-return": "data/trail-details/unterengadin-s-charl-alp-sesvenna-return.js?v=818d9d9c0dbe",
-        "unterengadin-zernez-brail": "data/trail-details/unterengadin-zernez-brail.js?v=a91c0f27972b"
+        "unterengadin-zernez-brail": "data/trail-details/unterengadin-zernez-brail.js?v=a91c0f27972b",
+        "ascona-locarno-foroglio-calnegia-foroglio": "data/trail-details/ascona-locarno-foroglio-calnegia-foroglio.js?v=82d6b5f20ee2"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1249,7 +1250,8 @@
     "unterengadin-scuol-ftan": "switzerland",
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": "switzerland",
     "unterengadin-s-charl-alp-sesvenna-return": "switzerland",
-    "unterengadin-zernez-brail": "switzerland"
+    "unterengadin-zernez-brail": "switzerland",
+    "ascona-locarno-foroglio-calnegia-foroglio": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -1819,6 +1821,7 @@
     "liguria-beigua-vara-monte-argentea": "vara-inferiore-monte-argentea",
     "liguria-beigua-piampaludo-monte-rama": "piampaludo-monte-rama",
     "liguria-beigua-vara-monte-rama": "vara-inferiore-monte-rama",
+    "ascona-locarno-foroglio-calnegia-foroglio": "val-calnegia-from-foroglio-and-back",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2389,6 +2392,7 @@
     "vara-inferiore-monte-argentea": "liguria-beigua-vara-monte-argentea",
     "piampaludo-monte-rama": "liguria-beigua-piampaludo-monte-rama",
     "vara-inferiore-monte-rama": "liguria-beigua-vara-monte-rama",
+    "val-calnegia-from-foroglio-and-back": "ascona-locarno-foroglio-calnegia-foroglio",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
