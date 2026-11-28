@@ -76,7 +76,7 @@ html,body{width:1080px;height:1350px;margin:0!important;padding:0!important;over
   cards[6].alt='Benedetta holding Freddy in the Dolomites';
   cards[6].position='center 38%';
   let active=0;
-  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'"':'&quot;',"'":'&#39;','&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
   function draw(){const c=cards[active];slide.dataset.number=`${active+1} / ${cards.length}`;slide.classList.toggle('has-image',Boolean(c.image));slide.classList.toggle('quote-card',Boolean(c.quote));slide.innerHTML=`<div class="eyebrow">${esc(c.e)}</div>${c.image?`<div class="photo"><img src="${esc(c.image)}" alt="${esc(c.alt)}" style="object-position:${esc(c.position||'center')}"></div>`:''}${c.intro?c.intro.map(x=>`<p class="intro">${esc(x)}</p>`).join(''):''}${c.h?`<h2>${esc(c.h)}</h2>`:''}${c.principle?`<div class="principle">${esc(c.principle)}</div>`:''}${c.p.map(x=>`<p>${esc(x)}</p>`).join('')}${c.sig?`<div class="signature">${esc(c.sig)}</div>`:''}`;root.querySelectorAll('.dot').forEach((d,i)=>d.setAttribute('aria-pressed',String(i===active)));}
   const dots=root.querySelector('.dots');cards.forEach((_,i)=>{const b=document.createElement('button');b.className='dot';b.setAttribute('aria-label',`Show card ${i+1}`);b.addEventListener('click',()=>{active=i;draw()});dots.appendChild(b)});
   root.querySelector('.prev').addEventListener('click',()=>{active=(active+cards.length-1)%cards.length;draw()});
