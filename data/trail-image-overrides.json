@@ -2604,6 +2604,57 @@
       }
     },
     {
+      "id": "hautes-alpes-lac-du-crachet",
+      "approvedReviewId": "mapillary-hautes-alpes-lac-du-crachet-on-route",
+      "approvedAt": "2026-11-28T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-crachet-torrent-path.jpg",
+        "heroImage": "images/trails/hautes-alpes-crachet-torrent-path.jpg",
+        "imageAlt": "A narrow earth path climbing a green slope beside a rushing, stony mountain torrent, with a walker ahead and bare scree slopes under a blue sky",
+        "imageCredit": "The path beside the Crachet torrent below the lake",
+        "imageCreditText": "The path beside the Crachet torrent below the lake by etrimaille",
+        "imageCreator": "etrimaille",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=374820150557781",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-les-terrassettes",
+      "approvedReviewId": "commons-hautes-alpes-les-terrassettes-on-route",
+      "approvedAt": "2026-11-28T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-terrassettes-boscodon-path.jpg",
+        "heroImage": "images/trails/hautes-alpes-terrassettes-boscodon-path.jpg",
+        "imageAlt": "A broad gravel path beside a low stone wall leading to the stone buildings and bell tower of Boscodon Abbey, with walkers ahead and green woods around",
+        "imageCredit": "The path past Boscodon Abbey at the start",
+        "imageCreditText": "The path past Boscodon Abbey at the start by Benoît Prieur",
+        "imageCreator": "Benoît Prieur",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chemin_à_Crots_et_l'abbaye_de_Boscodon_au_second_plan_(mai_2021).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-port-st-pierre",
+      "approvedReviewId": "commons-hautes-alpes-port-st-pierre-on-route",
+      "approvedAt": "2026-11-28T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-port-st-pierre-lake-view.jpg",
+        "heroImage": "images/trails/hautes-alpes-port-st-pierre-lake-view.jpg",
+        "imageAlt": "The deep blue Serre-Ponçon lake between wooded headlands and bare grey hills under a clear sky, seen from high above the shore",
+        "imageCredit": "The Serre-Ponçon lake from the belvédère at Le Sauze-du-Lac",
+        "imageCreditText": "The Serre-Ponçon lake from the belvédère at Le Sauze-du-Lac by Pierre Goiffon",
+        "imageCreator": "Pierre Goiffon",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_Serre_Ponçon_2017_1.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "iseo-colmi",
       "approvedReviewId": "mapillary-iseo-colmi-on-route",
       "approvedAt": "2026-11-19T12:00:00.000Z",
@@ -3296,6 +3347,23 @@
         "imageLicence": "CC BY-SA 3.0 AT",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lesachtal_Tuffbad_23052007_03.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-av-colle-di-nava-passo-di-prale",
+      "approvedReviewId": "commons-liguria-av-colle-di-nava-passo-di-prale-on-route",
+      "approvedAt": "2026-11-28T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-av-san-bernardo-chapel.jpg",
+        "heroImage": "images/trails/liguria-av-san-bernardo-chapel.jpg",
+        "imageAlt": "A small cream-coloured chapel with a tiled roof in a green meadow, a tall cedar beside a gravel lane and wooded hills behind",
+        "imageCredit": "The San Bernardo chapel and its cedar beside the lane, San Bernardo d’Armo",
+        "imageCreditText": "The San Bernardo chapel and its cedar beside the lane, San Bernardo d’Armo by N.Longo",
+        "imageCreator": "N.Longo",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Capélla_de_Sàn_Benàrdo_(Àrmo)_-_vìsta_con_çéddro_de_l'Atlànte.jpg",
         "imageSourceType": "licensed-source"
       }
     },
