@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-av-colle-di-nava-passo-di-prale",
+  "generatedAt": "2026-11-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.8,
+    "ascentM": 343,
+    "highestPointM": 1241,
+    "expectedDuration": "3 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 31
+  },
+  "trailhead": {
+    "lat": 44.084807,
+    "lng": 7.872978,
+    "label": "Colle di Nava, by the Nava forts, the board’s start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 5 km of the walk, out and back, is on quiet lanes and farm roads open to cars: keep your dog close there.",
+    "Little shade: much of the walk crosses open pasture, so avoid hot afternoons and carry water for your dog.",
+    "At the Passo di Prale turnaround a road passes about 65 m away: keep your dog close at the pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle di Nava to Passo di Prale": "Dal Colle di Nava al Passo di Prale",
+    "Colle di Nava, by the Nava forts, the board’s start": "Il Colle di Nava, accanto ai forti di Nava, la partenza ufficiale",
+    "About 5 km of the walk, out and back, is on quiet lanes and farm roads open to cars: keep your dog close there.": "Circa 5 km del percorso, tra andata e ritorno, sono su stradine tranquille e strade di campagna aperte alle auto: lì tieni il cane vicino.",
+    "Little shade: much of the walk crosses open pasture, so avoid hot afternoons and carry water for your dog.": "Poca ombra: buona parte del percorso attraversa pascoli aperti, quindi evita i pomeriggi caldi e porta acqua per il cane.",
+    "At the Passo di Prale turnaround a road passes about 65 m away: keep your dog close at the pass.": "Al Passo di Prale, dove si torna indietro, passa una strada a circa 65 m: al passo tieni il cane vicino."
+  }
+}
