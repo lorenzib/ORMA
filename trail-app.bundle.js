@@ -11,13 +11,18 @@
     return vars ? String(text).replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m)) : text;
   }
 
-  const VERSION = '5.24.0';
+  const VERSION = '5.24.1';
+  // Subresource integrity: the browser refuses these files if unpkg ever serves
+  // different bytes. Update the hashes together with VERSION.
+  const SCRIPT_INTEGRITY = 'sha384-nXMl9YiLoSG5KBPTFgvxVuIqQQcqIvo0bFrvoEaGJC6r7IibIzF1S36Zbf/sKBtL';
+  const STYLE_INTEGRITY = 'sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK';
   const SCRIPT_URL = `https://unpkg.com/maplibre-gl@${VERSION}/dist/maplibre-gl.js`;
   const STYLE_URL = `https://unpkg.com/maplibre-gl@${VERSION}/dist/maplibre-gl.css`;
   // maplibre-contour turns the terrarium DEM (already fetched for hillshade)
   // into vector contour lines in a worker -- the elevation detail a general
   // street basemap lacks, with no contour tile server and no API key.
   const CONTOUR_VERSION = '0.1.1';
+  const CONTOUR_INTEGRITY = 'sha384-f2gK0HoDkM64k6ZBnbv6ZuvMzDqPOwrfTaIU9iv2BN7CWHyyTQJkPC9AoRNuuV39';
   const CONTOUR_URL = `https://unpkg.com/maplibre-contour@${CONTOUR_VERSION}/dist/index.min.js`;
   let runtimePromise = null;
   let contourPromise = null;
@@ -29,6 +34,8 @@
       const link = document.createElement('link');
       link.rel = 'stylesheet';
       link.href = STYLE_URL;
+      link.integrity = STYLE_INTEGRITY;
+      link.crossOrigin = 'anonymous';
       link.dataset.dolopawsMaplibre = VERSION;
       link.onload = resolve;
       link.onerror = () => reject(new Error('Map styles could not be loaded.'));
@@ -48,6 +55,8 @@
     return new Promise((resolve, reject) => {
       const script = document.createElement('script');
       script.src = SCRIPT_URL;
+      script.integrity = SCRIPT_INTEGRITY;
+      script.crossOrigin = 'anonymous';
       script.async = true;
       script.dataset.dolopawsMaplibre = VERSION;
       script.onload = () => resolve(global.maplibregl);
@@ -80,6 +89,8 @@
         }
         const script = document.createElement('script');
         script.src = CONTOUR_URL;
+        script.integrity = CONTOUR_INTEGRITY;
+        script.crossOrigin = 'anonymous';
         script.async = true;
         script.dataset.ormaContour = CONTOUR_VERSION;
         script.onload = () => resolve(global.mlcontour);
