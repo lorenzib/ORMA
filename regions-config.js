@@ -479,6 +479,10 @@
     ['Saint-Véran', 44.7004, 6.8682, 'Queyras – Guillestrois', 'frenchalps', 'hautes-alpes'],
     ['Embrun', 44.5642, 6.4958, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
     ['Savines-le-Lac', 44.5258, 6.4050, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
+    // Serre-Ponçon communes of the first Hautes-Alpes batch (Nominatim, 28 Nov 2026).
+    ['Le Sauze-du-Lac', 44.4783, 6.3147, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
+    ['Crots', 44.5329, 6.4710, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
+    ['Crévoux', 44.5302, 6.6289, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
     ['Gap', 44.5612, 6.0821, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
     ['Saint-Bonnet-en-Champsaur', 44.6827, 6.0746, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
     ['Orcières', 44.6845, 6.3246, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],

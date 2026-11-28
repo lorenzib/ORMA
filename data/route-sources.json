@@ -4266,6 +4266,30 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-28T21:00:00.000Z"
     },
+    "hautes-alpes-port-st-pierre": {
+      "url": "https://www.alpesrando.net/trek/17791",
+      "publisher": "Communauté de communes de Serre-Ponçon (Geotrek CD05: Hautes-Alpes Rando, alpesrando.net)",
+      "name": "Port St-Pierre",
+      "quote": "4,7 km · 1h30 · +271 m / -270 m · Aller-retour · Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T22:00:00.000Z"
+    },
+    "hautes-alpes-les-terrassettes": {
+      "url": "https://www.alpesrando.net/trek/17781",
+      "publisher": "Communauté de communes de Serre-Ponçon (Geotrek CD05: Hautes-Alpes Rando, alpesrando.net)",
+      "name": "Les Terrassettes",
+      "quote": "5,8 km · 3h · +506 m / -507 m · Aller-retour · Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T22:00:00.000Z"
+    },
+    "hautes-alpes-lac-du-crachet": {
+      "url": "https://www.alpesrando.net/trek/17706",
+      "publisher": "Communauté de communes de Serre-Ponçon (Geotrek CD05: Hautes-Alpes Rando, alpesrando.net)",
+      "name": "Lac du Crachet",
+      "quote": "7,2 km · 4h · +584 m / -584 m · Aller-retour · Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T22:00:00.000Z"
+    },
     "camonica-rifugio-bozzi": {
       "url": "https://www.outdooractive.com/it/r/293430639",
       "publisher": "Turismo Valle Camonica (Outdooractive)",

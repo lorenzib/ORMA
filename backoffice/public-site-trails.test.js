@@ -318,10 +318,13 @@ describe('the existing-site verification boundary',()=>{
     // Tourism: Val Calnègia from Foroglio, there and back.
     // Then 570 and 568 with the first Alta Via dei Monti Liguri stage, from
     // be active LIGURIA: Colle di Nava to Passo di Prale, there and back.
-    // Then 572 and 570 with the two Stelvio walks above Ponte di Legno, the
+    // Then 573 and 571 with the first three Hautes-Alpes walks from the
+    // Communauté de communes de Serre-Ponçon: Port Saint-Pierre, Les
+    // Terrassettes and Lac du Crachet, each there and back.
+    // Then 575 and 573 with the two Stelvio walks above Ponte di Legno, the
     // Rifugio Bozzi and the Rifugio Val Malza, dogs only 15 July to 15 September.
-    expect(catalogue).toHaveLength(572);
-    expect(currentSiteTrails(catalogue)).toHaveLength(570);
+    expect(catalogue).toHaveLength(575);
+    expect(currentSiteTrails(catalogue)).toHaveLength(573);
   });
 
   test('requires the artwork the public trail page needs',()=>{
