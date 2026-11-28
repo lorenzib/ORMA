@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-beigua-vara-monte-rama",
   "name": "Vara Inferiore to Monte Rama",
-  "version": "2026.11.28-beta.1",
-  "generatedAt": "2026-11-28T19:30:21.450Z",
+  "version": "2026.11.28-beta.2",
+  "generatedAt": "2026-11-28T21:44:06.973Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1150733,
+  "packageBytes": 1150734,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.42437,
@@ -208,8 +208,8 @@
       "required": true,
       "label": "Vara Inferiore to Monte Rama route",
       "url": "route.geojson",
-      "bytes": 103156,
-      "sha256": "a9524c49f09a0e54cd4a8e14d95ce8de662dd0d74238611259320f1ccef82eae"
+      "bytes": 103157,
+      "sha256": "6ae1356767dd3e800d00cd725e140228bee0f7529f00366dd0e9794cebcd6710"
     },
     {
       "role": "footpath-network",
@@ -233,7 +233,7 @@
       "label": "Vara Inferiore to Monte Rama safety information",
       "url": "safety.json",
       "bytes": 2607,
-      "sha256": "d31dbf1cbbce6ac8cb0cb4f9cc1257150876b46b3f59a983c4a4974743cc58c5"
+      "sha256": "eec6ed6c082615855b1d21203ab34283648ce9e75c37fe77874cd40ffc6a53c6"
     }
   ]
 }

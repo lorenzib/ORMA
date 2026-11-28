@@ -314,10 +314,12 @@ describe('the existing-site verification boundary',()=>{
     // Vara Inferiore to Monte Argentea, Piampaludo to Monte Rama and Vara
     // Inferiore to Monte Rama (each one way on the park's page, walked there
     // and back).
-    // Then 570 and 568 with the two Stelvio walks above Ponte di Legno, the
+    // Then 569 and 567 with the first Ticino walk from Ascona-Locarno
+    // Tourism: Val Calnègia from Foroglio, there and back.
+    // Then 571 and 569 with the two Stelvio walks above Ponte di Legno, the
     // Rifugio Bozzi and the Rifugio Val Malza, dogs only 15 July to 15 September.
-    expect(catalogue).toHaveLength(570);
-    expect(currentSiteTrails(catalogue)).toHaveLength(568);
+    expect(catalogue).toHaveLength(571);
+    expect(currentSiteTrails(catalogue)).toHaveLength(569);
   });
 
   test('requires the artwork the public trail page needs',()=>{

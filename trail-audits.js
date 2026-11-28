@@ -73607,7 +73607,7 @@
       area: "Piampaludo (Sassello)",
       distance: 15,
       elevation: 407,
-      hours: '4.7',
+      hours: '4.75',
       routeShape: 'out-and-back',
       routeShapeNote: "The Beigua park publishes this itinerary one way, from Piampaludo to Monte Rama (7.5 km, 289 m of climb, 2 h 45), and gives no return. ORMA walks it there and back on the same path: 15 km with 407 m up and 407 m down, measured by ORMA from EU-DEM. The time, about 4 h 45, is measured by ORMA (DIN 33466), not the park’s.",
       routeNumberGuidance: {
@@ -73676,7 +73676,7 @@
       area: "Vara Inferiore (Urbe)",
       distance: 13,
       elevation: 666,
-      hours: '5.3',
+      hours: '5.25',
       routeShape: 'out-and-back',
       routeShapeNote: "The Beigua park publishes this itinerary one way, from Vara Inferiore to Monte Rama (6.5 km, 477 m of climb, 2 h 45), and gives no return. ORMA walks it there and back on the same path: 13 km with 666 m up and 670 m down, measured by ORMA from EU-DEM. The time, about 5 h 15, is measured by ORMA (DIN 33466), not the park’s.",
       routeNumberGuidance: {
@@ -73735,6 +73735,129 @@
       ],
       startPoint: { lat: 44.465955, lng: 8.608505, label: "The church of San Giovanni Gualberto in Vara Inferiore (Urbe), the published start" },
       desc: "A climb from the Beigua hamlet of Vara Inferiore through the woods to the Alta Via dei Monti Liguri and along the ridge to the summit of Monte Rama, and back the same way. The park lists 6.5 km one way; there and back it is 13 km, about 5 h 15."
+    },
+    'ascona-locarno-foroglio-calnegia-foroglio': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Ticino batch 1, Switzerland batch 5).
+      // “Foroglio-Calnègia-Foroglio”, published by Ascona-Locarno Tourism, drawn on 18 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from the board’s Outdooractive tour.
+      // Commune (Ticino): Cevio (no ordinance found online; the cantonal lead rule, LCani art. 7 cpv. 4, applies). No park, federal hunting reserve, wildlife rest zone or bird reserve; floodplain inventory 362 and 227. Roads: 110 m of hamlet lane in Foroglio and a 10 m crossing. OSM mountain_hiking (T2) 7.9 km of 8.25 km: caution line. First Ticino walk.
+      // The stored line follows the board’s own Outdooractive tour, 100% each way; it is walked out and back the same way, as the board describes.
+      area: "Foroglio – Puntìd – Gerra – Calnègia (Cevio, Val Bavona)",
+      distance: 8.4,
+      elevation: 466,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from Foroglio up the stone stair beside the waterfall to Puntìd, up Val Calnègia past Gerra to the Calnègia hamlet, and back to Foroglio, as the board publishes it (8.4 km, 466 m up and down, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Take the bus from Bignasco towards San Carlo to Foroglio and start by the information panel at the entrance to the hamlet, the board’s start.",
+        "sequence": "Walk through the hamlet past the Oratorio and the Ristorante La Froda to the foot of the Foroglio waterfall. Climb the steep stone stair beside the falls to Puntìd at about km 1, with its chapel and the old arched bridge, where Val Calnègia opens. Follow the white-red path up the valley through forest, meadows and boulders to the pasture plain of Gerra, then on to the stone farmhouses of Calnègia at about km 4.1, the end of the valley. Come back the same way to Foroglio.",
+        "switches": "Stone stair beside the Foroglio waterfall up to Puntìd; white-red path up Val Calnègia past Gerra to Calnègia; back the same way.",
+        "steps": [
+          {
+            "text": "The information panel at the entrance to Foroglio",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The stone stair beside the waterfall up to Puntìd and the arched bridge",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The white-red path up Val Calnègia past Gerra",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The Calnègia hamlet at the end of the valley",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back the same way to Foroglio",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Ascona-Locarno Tourism, Foroglio-Calnègia-Foroglio (route description)",
+            "url": "https://www.outdooractive.com/en/r/33120527",
+            "authority": "Ascona-Locarno Tourism",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A wooden footbridge over the Calnègia stream, Val Calnègia (Irene Grassi on Wikimedia Commons, CC BY-SA 2.0), 13 July 2014, 15 m from the line.",
+        route: "Official 8.4 km there and back from Foroglio, Val Bavona, as Ascona-Locarno Tourism publishes it; the stored line is drawn on 18 OSM ways along the board’s published line, 8.3 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: from Foroglio climb the stone stair beside the waterfall to Puntìd, follow the white-red path up Val Calnègia past Gerra to the Calnègia hamlet, then come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.1, km 1, km 4.1 (OSM nodes 1345585375, 1666571828, 13883119002).",
+        elevation: "Official 8.4 km, 466 m up and 466 m down, 3:00 h, highest point 1,110 m, lowest 683 m (Ascona-Locarno Tourism, Outdooractive). The stored line follows the board’s own Outdooractive tour."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ascona-Locarno Tourism, Foroglio-Calnègia-Foroglio (its Outdooractive tour)",
+          "Canton Ticino, Legge sui cani (RL 482.300), art. 7 cpv. 4: in places used by the public or by other animals, dogs must always be kept on a lead; the cantonal hunting law (RL 922.110, art. 37) also forbids letting dogs roam. Comune di Cevio: no dog ordinance of its own found online, so the cantonal rule applies",
+          "Federal geodata (map.geo.admin.ch: parks of national importance, federal hunting and bird reserves, wildlife rest zones): none on the line. The line crosses the federal floodplain inventory objects 362 Calnegia and 227 Sonlèrt–Sabbione; no dog clause known for them",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      waterSources: [
+        {
+          "km": 0.1,
+          "lat": 46.3737762,
+          "lng": 8.5468841,
+          "osmId": "node/1345585375",
+          "label": "Lavatoio di Foroglio, drinking water mapped in the hamlet"
+        },
+        {
+          "km": 1,
+          "lat": 46.3694686,
+          "lng": 8.5430561,
+          "osmId": "node/1666571828",
+          "label": "Drinking-water well mapped at Puntìd"
+        },
+        {
+          "km": 4.1,
+          "lat": 46.3559601,
+          "lng": 8.513166,
+          "osmId": "node/13883119002",
+          "label": "Drinking water mapped at Calnègia"
+        }
+      ],
+      shadeCoverage: 81,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 7.9 km of mountain path (T2), about 3.95 km each way, starting with a steep stone stair beside the Foroglio waterfall: rocky and uneven in places, so keep your dog close and watch its footing","Suckler cows and goats graze the Gerra pasture in summer: lead short and go round the herd","Fast, cold mountain streams beside the path: keep your dog out of the current"],
+      terrainType: "Mountain path and stone stair",
+      shadeDescription: "Mostly shaded: about four fifths runs under the mapped forest of the narrow side valley.",
+      terrainDescription: "A walk up from the Val Bavona hamlet of Foroglio, beside its 100 m waterfall, into Val Calnègia, a long green valley between granite walls, past the old rock shelters (splüi) of Puntìd and Gerra to the stone farmhouses of Calnègia, and back the same way.",
+      waterDescription: "Drinking water at the Lavatoio in Foroglio (km 0.1), a well at Puntìd (km 1) and at Calnègia (km 4.1); the Ristorante La Froda in Foroglio opens from April to October.",
+      dogNotes: "Keep your dog on a lead wherever there are people or other animals: Ticino’s dog law requires it, and Cevio publishes no rule of its own online. Never let your dog roam. Suckler cows and goats graze the Gerra pasture in summer. Keep your dog on a short lead, go round the herd, and let go of the lead if the cows come at you. A dog needs its own ticket on Swiss trains and buses.",
+      tips: "Take the bus to Foroglio and walk 8.4 km there and back into Val Calnègia, 466 m up and down, about 3 hours, as the board lists. Best from late spring to autumn; drinking water at Foroglio, Puntìd and Calnègia.",
+      sourceLinks: [
+        { label: "Ascona-Locarno Tourism, Foroglio-Calnègia-Foroglio", url: "https://www.outdooractive.com/en/r/33120527" },
+        { label: "Canton Ticino, Legge sui cani (RL 482.300)", url: "https://lexaris.de/book/version/documentflat/head/268459" },
+        { label: "map.geo.admin.ch, federal protected-area layers", url: "https://map.geo.admin.ch/?layers=ch.bafu.schutzgebiete-paerke_nationaler_bedeutung,ch.bafu.bundesinventare-jagdbanngebiete,ch.bafu.wrz-wildruhezonen_portal,ch.bafu.bundesinventare-auen" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.373471, lng: 8.548194, label: "Foroglio, Val Bavona, the board’s start" },
+      desc: "Up the stone stair beside the Foroglio waterfall into Val Calnègia, a green granite valley with old rock shelters and stone farmhouses, to the Calnègia hamlet and back the same way. The board lists 8.4 km, 466 m up and down, 3 h."
     },
     'camonica-rifugio-bozzi': {
       // Hand audit: 23 November 2026, verified on arrival (Valle Camonica batch 2, sealed summer-only on the owner's call of 23 November 2026, scouting queue row 4; owner decision of 18 November 2026 to add Northern Italy mountain walks).
