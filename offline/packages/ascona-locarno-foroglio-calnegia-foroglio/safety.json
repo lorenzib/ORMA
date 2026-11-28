@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ascona-locarno-foroglio-calnegia-foroglio",
+  "generatedAt": "2026-11-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.4,
+    "ascentM": 466,
+    "highestPointM": 1105,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 81
+  },
+  "trailhead": {
+    "lat": 46.373471,
+    "lng": 8.548194,
+    "label": "Foroglio, Val Bavona, the board’s start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3737762,
+      "lng": 8.5468841,
+      "label": "Lavatoio di Foroglio, drinking water mapped in the hamlet",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3694686,
+      "lng": 8.5430561,
+      "label": "Drinking-water well mapped at Puntìd",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3559601,
+      "lng": 8.513166,
+      "label": "Drinking water mapped at Calnègia",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 7.9 km of mountain path (T2), about 3.95 km each way, starting with a steep stone stair beside the Foroglio waterfall: rocky and uneven in places, so keep your dog close and watch its footing.",
+    "Suckler cows and goats graze the Gerra pasture in summer: lead short and go round the herd.",
+    "Fast, cold mountain streams beside the path: keep your dog out of the current.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Val Calnègia from Foroglio and back": "Val Calnègia da Foroglio, andata e ritorno",
+    "Foroglio, Val Bavona, the board’s start": "Foroglio, Val Bavona, la partenza ufficiale",
+    "About 7.9 km of mountain path (T2), about 3.95 km each way, starting with a steep stone stair beside the Foroglio waterfall: rocky and uneven in places, so keep your dog close and watch its footing.": "Circa 7,9 km di sentiero di montagna (T2), circa 3,95 km per senso, a cominciare da una ripida scalinata in pietra accanto alla cascata di Foroglio: a tratti roccioso e irregolare, quindi tieni il cane vicino e attenzione al suo appoggio.",
+    "Suckler cows and goats graze the Gerra pasture in summer: lead short and go round the herd.": "D’estate vacche nutrici e capre pascolano sul piano di Gerra: guinzaglio corto e aggira la mandria.",
+    "Fast, cold mountain streams beside the path: keep your dog out of the current.": "Torrenti di montagna rapidi e freddi accanto al sentiero: tieni il cane fuori dalla corrente."
+  }
+}

@@ -4249,6 +4249,14 @@
       "quote": "Partenza: Vara Inferiore (Urbe) · Arrivo: Monte Rama (Cogoleto) · Tempo di percorrenza: 2 ore 45 minuti · Difficoltà: E · Lunghezza: 6.5 km · Dislivello: 477 m · Segnavia: rombo giallo vuoto",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-21T22:00:00.000Z"
+    },
+    "ascona-locarno-foroglio-calnegia-foroglio": {
+      "url": "https://www.outdooractive.com/en/r/33120527",
+      "publisher": "Ascona-Locarno Tourism (Outdooractive)",
+      "name": "Foroglio-Calnègia-Foroglio",
+      "quote": "Distance 8.4 km · Duration 3:00 h · Ascent 466 m · Descent 466 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T20:00:00.000Z"
     }
   }
 }
