@@ -4257,6 +4257,14 @@
       "quote": "Distance 8.4 km · Duration 3:00 h · Ascent 466 m · Descent 466 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-28T20:00:00.000Z"
+    },
+    "liguria-av-colle-di-nava-passo-di-prale": {
+      "url": "https://www.outdooractive.com/it/r/62676760",
+      "publisher": "Agenzia Turistica Liguria (La Mia Liguria) (Outdooractive)",
+      "name": "AVML Tappa n. 08: Colle di Nava - Passo di Prale",
+      "quote": "Distanza 5,9 km · Durata 2:02 h · Salita 332 m · Discesa 11 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T21:00:00.000Z"
     }
   }
 }

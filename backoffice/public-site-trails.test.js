@@ -316,8 +316,10 @@ describe('the existing-site verification boundary',()=>{
     // and back).
     // Then 569 and 567 with the first Ticino walk from Ascona-Locarno
     // Tourism: Val Calnègia from Foroglio, there and back.
-    expect(catalogue).toHaveLength(569);
-    expect(currentSiteTrails(catalogue)).toHaveLength(567);
+    // Then 570 and 568 with the first Alta Via dei Monti Liguri stage, from
+    // be active LIGURIA: Colle di Nava to Passo di Prale, there and back.
+    expect(catalogue).toHaveLength(570);
+    expect(currentSiteTrails(catalogue)).toHaveLength(568);
   });
 
   test('requires the artwork the public trail page needs',()=>{
