@@ -2674,6 +2674,48 @@
         }
       }
     },
+    "hautes-alpes-lac-du-crachet": {
+      "highPoint": 2208,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2208
+      }
+    },
+    "hautes-alpes-les-terrassettes": {
+      "highPoint": 1605,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1605
+      }
+    },
+    "hautes-alpes-port-st-pierre": {
+      "highPoint": 1035,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1035
+      }
+    },
     "isere-boucle-du-couzon": {
       "highPoint": 1137,
       "snow": {
@@ -3229,6 +3271,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1409
+      }
+    },
+    "liguria-av-colle-di-nava-passo-di-prale": {
+      "highPoint": 1241,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/it/r/62676760",
+          "accessedAt": "2026-11-28"
+        }
       }
     },
     "luesen-panoramaweg": {

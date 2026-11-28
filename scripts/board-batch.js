@@ -484,7 +484,9 @@ function stepGenerate(spec, root, log) {
 const STAMPED = ['data/regions-manifest.json', 'regions-runtime-manifest.js', 'data/elevation-cache-board.json',
   'data/generated/trail-validation-report.json'];
 function keepIfOnlyRestamped(root, rel) {
-  const committed = run(root, 'git', ['show', `HEAD:${rel}`], { quiet: true, allowFail: true });
+  // During a merge the file to match is main's (MERGE_HEAD), not the branch's.
+  const merging = run(root, 'git', ['rev-parse', '-q', '--verify', 'MERGE_HEAD'], { quiet: true, allowFail: true }).ok;
+  const committed = run(root, 'git', ['show', `${merging ? 'MERGE_HEAD' : 'HEAD'}:${rel}`], { quiet: true, allowFail: true });
   if (!committed.ok || !fs.existsSync(path.join(root, rel))) return false;
   const now = read(root, rel);
   const bare = text => text.replace(/("generatedAt"\s*:\s*)"[^"]*"/g, '$1""');
