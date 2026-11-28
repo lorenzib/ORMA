@@ -19,6 +19,8 @@
     exposure: ['none-reviewed'],
     access: ['allowed-reviewed', 'leash-ok-reviewed'],
     minMatch: ['60', '75', '85'],
+    // The homepage's seasonal chips (seasonal-chips.js).
+    season: ['larches', 'chestnuts', 'below-snow', 'lakes', 'winter-sun', 'winter-walks', 'flowers', 'orchards'],
   });
 
   function text(value, maxLength){
@@ -56,6 +58,7 @@
       access: allowed('access', read(source, 'access')),
       shade: read(source, 'shade') === '1' || read(source, 'shade') === true,
       minMatch: allowed('minMatch', String(read(source, 'minMatch') || '')),
+      season: allowed('season', read(source, 'season')),
       page: Math.max(1, Number.parseInt(read(source, 'page'), 10) || 1),
     };
   }
@@ -80,6 +83,7 @@
     if(state.access) params.set('access', state.access);
     if(state.shade) params.set('shade', '1');
     if(state.minMatch) params.set('minMatch', state.minMatch);
+    if(state.season) params.set('season', state.season);
     if(state.page > 1) params.set('page', String(state.page));
     return params;
   }
@@ -106,7 +110,7 @@
       state.duration === 'multi' ||
       state.water || state.collection || state.difficulty || state.terrain ||
       state.heat || state.exposure || state.access ||
-      state.shade || state.minMatch);
+      state.shade || state.minMatch || state.season);
   }
 
   return Object.freeze({ normalize, toParams, browseHref, trailHref, hasFilters });
