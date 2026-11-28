@@ -20,6 +20,7 @@ describe('canonical discovery state', () => {
       access: 'leash-ok-reviewed',
       shade: true,
       minMatch: '75',
+      season: 'all',
       page: 2,
     };
 
