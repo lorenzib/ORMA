@@ -3231,6 +3231,30 @@
         "highPoint": 1409
       }
     },
+    "liguria-av-colle-di-nava-passo-di-prale": {
+      "highPoint": 1241,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/it/r/62676760",
+          "accessedAt": "2026-11-28"
+        }
+      }
+    },
     "luesen-panoramaweg": {
       "highPoint": 1258,
       "snow": {
