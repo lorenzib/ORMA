@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T23:08:29.900Z",
+  "generatedAt": "2026-11-28T22:57:08.871Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -395,7 +395,7 @@
     },
     "savoy": {
       "trailCount": 59,
-      "trails": "data/regions/savoy-trails.js?v=b774bfd65317",
+      "trails": "data/regions/savoy-trails.js?v=38c65a4a7f14",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
@@ -403,7 +403,7 @@
         "osm-10116283": "data/trail-details/osm-10116283.js?v=6796f021dbde",
         "osm-10116380": "data/trail-details/osm-10116380.js?v=a2affc16d40b",
         "osm-20347406": "data/trail-details/osm-20347406.js?v=c1a506e13289",
-        "osm-11517208": "data/trail-details/osm-11517208.js?v=547e271f28d4",
+        "osm-11517208": "data/trail-details/osm-11517208.js?v=39e39ecaa22c",
         "osm-14987412": "data/trail-details/osm-14987412.js?v=6771070fae9b",
         "osm-18055492": "data/trail-details/osm-18055492.js?v=a0a304f049db",
         "osm-14864704": "data/trail-details/osm-14864704.js?v=c150b252b183",
@@ -463,8 +463,8 @@
       "optional": []
     },
     "frenchalps": {
-      "trailCount": 7,
-      "trails": "data/regions/frenchalps-trails.js?v=361efc1baf8d",
+      "trailCount": 10,
+      "trails": "data/regions/frenchalps-trails.js?v=c6d25ce26bb5",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=b3157e8f3310",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=8ed739df2c4d",
@@ -472,7 +472,10 @@
         "isere-tour-de-chichilianne": "data/trail-details/isere-tour-de-chichilianne.js?v=ebb7589a716b",
         "isere-boucle-du-couzon": "data/trail-details/isere-boucle-du-couzon.js?v=64734028351a",
         "isere-le-plateau-de-la-moliere": "data/trail-details/isere-le-plateau-de-la-moliere.js?v=6a2fc487804f",
-        "isere-le-fort-du-murier": "data/trail-details/isere-le-fort-du-murier.js?v=0ca2a6d1290b"
+        "isere-le-fort-du-murier": "data/trail-details/isere-le-fort-du-murier.js?v=0ca2a6d1290b",
+        "hautes-alpes-port-st-pierre": "data/trail-details/hautes-alpes-port-st-pierre.js?v=58b173d77f2c",
+        "hautes-alpes-les-terrassettes": "data/trail-details/hautes-alpes-les-terrassettes.js?v=cd6f79c4759c",
+        "hautes-alpes-lac-du-crachet": "data/trail-details/hautes-alpes-lac-du-crachet.js?v=cd6b7dcfbe91"
       },
       "water": "data/regions/frenchalps-water.geojson",
       "hutsBars": "data/regions/frenchalps-huts-bars.geojson",
@@ -1131,6 +1134,9 @@
     "isere-boucle-du-couzon": "frenchalps",
     "isere-le-plateau-de-la-moliere": "frenchalps",
     "isere-le-fort-du-murier": "frenchalps",
+    "hautes-alpes-port-st-pierre": "frenchalps",
+    "hautes-alpes-les-terrassettes": "frenchalps",
+    "hautes-alpes-lac-du-crachet": "frenchalps",
     "lario-brunate-e-le-sue-chiese": "lombardy",
     "lario-pognana-lario-e-le-sculture-simposio": "lombardy",
     "lario-alla-ricerca-di-un-panorama-unico": "lombardy",
@@ -1825,6 +1831,9 @@
     "liguria-beigua-vara-monte-rama": "vara-inferiore-monte-rama",
     "ascona-locarno-foroglio-calnegia-foroglio": "val-calnegia-from-foroglio-and-back",
     "liguria-av-colle-di-nava-passo-di-prale": "colle-di-nava-passo-di-prale",
+    "hautes-alpes-port-st-pierre": "port-saint-pierre-from-le-sauze-du-lac",
+    "hautes-alpes-les-terrassettes": "les-terrassettes-from-boscodon-abbey",
+    "hautes-alpes-lac-du-crachet": "lac-du-crachet-from-crevoux",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2397,6 +2406,9 @@
     "vara-inferiore-monte-rama": "liguria-beigua-vara-monte-rama",
     "val-calnegia-from-foroglio-and-back": "ascona-locarno-foroglio-calnegia-foroglio",
     "colle-di-nava-passo-di-prale": "liguria-av-colle-di-nava-passo-di-prale",
+    "port-saint-pierre-from-le-sauze-du-lac": "hautes-alpes-port-st-pierre",
+    "les-terrassettes-from-boscodon-abbey": "hautes-alpes-les-terrassettes",
+    "lac-du-crachet-from-crevoux": "hautes-alpes-lac-du-crachet",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

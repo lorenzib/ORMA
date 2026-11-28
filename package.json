@@ -130,7 +130,7 @@
     "firebase-admin": "^14.2.0",
     "jest": "30.4.2",
     "jest-environment-jsdom": "30.4.1",
-    "maplibre-gl": "^5.24.0",
+    "maplibre-gl": "^5.24.1",
     "opentype.js": "^1.3.4",
     "puppeteer": "24.16.0"
   },
