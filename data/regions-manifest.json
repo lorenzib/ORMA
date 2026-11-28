@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T23:33:34.558Z",
+  "generatedAt": "2026-11-28T23:55:02.663Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -607,13 +607,15 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 4,
-      "trails": "data/regions/liguria-trails.js?v=9102b41c6ca7",
+      "trailCount": 6,
+      "trails": "data/regions/liguria-trails.js?v=4e8de556b029",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=134b04a7a826",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=08a34b3a8311",
         "liguria-beigua-vara-monte-rama": "data/trail-details/liguria-beigua-vara-monte-rama.js?v=21bfee7774d7",
-        "liguria-av-colle-di-nava-passo-di-prale": "data/trail-details/liguria-av-colle-di-nava-passo-di-prale.js?v=56d83c4a3972"
+        "liguria-av-colle-di-nava-passo-di-prale": "data/trail-details/liguria-av-colle-di-nava-passo-di-prale.js?v=56d83c4a3972",
+        "liguria-genova-righi-trensasco": "data/trail-details/liguria-genova-righi-trensasco.js?v=d70b626d6716",
+        "liguria-arenzano-aguetta-lago-tina": "data/trail-details/liguria-arenzano-aguetta-lago-tina.js?v=35fb0a192522"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -1215,6 +1217,8 @@
     "liguria-beigua-piampaludo-monte-rama": "liguria",
     "liguria-beigua-vara-monte-rama": "liguria",
     "liguria-av-colle-di-nava-passo-di-prale": "liguria",
+    "liguria-genova-righi-trensasco": "liguria",
+    "liguria-arenzano-aguetta-lago-tina": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -1834,6 +1838,8 @@
     "hautes-alpes-port-st-pierre": "port-saint-pierre-from-le-sauze-du-lac",
     "hautes-alpes-les-terrassettes": "les-terrassettes-from-boscodon-abbey",
     "hautes-alpes-lac-du-crachet": "lac-du-crachet-from-crevoux",
+    "liguria-genova-righi-trensasco": "righi-trensasco",
+    "liguria-arenzano-aguetta-lago-tina": "agueta-lago-della-tina",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2409,6 +2415,8 @@
     "port-saint-pierre-from-le-sauze-du-lac": "hautes-alpes-port-st-pierre",
     "les-terrassettes-from-boscodon-abbey": "hautes-alpes-les-terrassettes",
     "lac-du-crachet-from-crevoux": "hautes-alpes-lac-du-crachet",
+    "righi-trensasco": "liguria-genova-righi-trensasco",
+    "agueta-lago-della-tina": "liguria-arenzano-aguetta-lago-tina",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
