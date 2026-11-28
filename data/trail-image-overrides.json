@@ -428,6 +428,23 @@
       }
     },
     {
+      "id": "ascona-locarno-foroglio-calnegia-foroglio",
+      "approvedReviewId": "commons-ascona-locarno-foroglio-calnegia-foroglio-on-route",
+      "approvedAt": "2026-11-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/val-calnegia-footbridge.jpg",
+        "heroImage": "images/trails/val-calnegia-footbridge.jpg",
+        "imageAlt": "A rustic wooden footbridge over a clear mountain stream between granite slabs, with a green valley and peaks behind",
+        "imageCredit": "A wooden footbridge over the Calnègia stream, Val Calnègia",
+        "imageCreditText": "A wooden footbridge over the Calnègia stream, Val Calnègia by Irene Grassi",
+        "imageCreator": "Irene Grassi",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_Calneggia_(14467184708).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "auronzo-namos",
       "approvedReviewId": "commons-auronzo-namos-on-route",
       "approvedAt": "2026-11-16T12:00:00.000Z",

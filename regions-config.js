@@ -318,7 +318,14 @@
     ['Mesocco', 46.3930, 9.2330, 'Mesolcina', 'switzerland', 'graubuenden'],
     // Ticino
     ['Fusio', 46.4450, 8.6620, 'Valle Maggia', 'switzerland', 'ticino'],
+    // Val Bavona runs north-west from Bignasco towards the Ossola (Piedmont),
+    // so its hamlets need their own rows.
+    ['Foroglio', 46.3735, 8.5481, 'Valle Maggia', 'switzerland', 'ticino'],
+    ['San Carlo (Val Bavona)', 46.4040, 8.5130, 'Valle Maggia', 'switzerland', 'ticino'],
+    ['Cavergno', 46.3460, 8.6040, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Bignasco', 46.3380, 8.6080, 'Valle Maggia', 'switzerland', 'ticino'],
+    ['Avegno', 46.2040, 8.7460, 'Valle Maggia', 'switzerland', 'ticino'],
+    ['Ponte Brolla', 46.1880, 8.7530, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Cevio', 46.3170, 8.6020, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Bosco Gurin', 46.3170, 8.4910, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Maggia', 46.2470, 8.7070, 'Valle Maggia', 'switzerland', 'ticino'],
