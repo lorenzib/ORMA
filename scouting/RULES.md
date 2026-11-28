@@ -9,12 +9,13 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - The Dolomites come first.
   - Then the Northern Italy mountains: Lombardy, Piedmont, Veneto, Liguria, Aosta Valley, Trentino and Friuli.
   - Switzerland, France and Austria are paused.
-  - Liguria has no region file yet. Its walks can be screened, but building them needs a region PR first.
+  - Liguria has its region since lorenzib/ORMA#1651 (28 Nov). Add a locality row when a walk reaches a new valley.
 - **Sources:** official tourist boards, parks and public bodies only. On Outdooractive, the "Responsible for this content" publisher must be one of these.
   - Private users don't count.
   - Neither do CAI sections, unless the owner adds them.
 - **Size:** 1.5–15.5 km and at most 810 m of climb, after any there-and-back doubling.
-- **Not in scope:** multi-day stages, plain or lowland walks, seasonal village routes, and variants of another route.
+- **Not in scope:** plain or lowland walks, seasonal village routes, and variants of another route.
+- **Multi-day routes:** a single stage of a multi-day route (Alta Via dei Monti Liguri, RivierALP hut treks) is screened as a there-and-back day walk on the same path, like any one-way walk (owner, 28 Nov 2026). The size limits apply after doubling.
 
 ## The line
 - `scripts/build-board-line.js` must draw the board's own line on OSM paths. It checks two things:
