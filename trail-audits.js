@@ -73607,7 +73607,7 @@
       area: "Piampaludo (Sassello)",
       distance: 15,
       elevation: 407,
-      hours: '4.7',
+      hours: '4.75',
       routeShape: 'out-and-back',
       routeShapeNote: "The Beigua park publishes this itinerary one way, from Piampaludo to Monte Rama (7.5 km, 289 m of climb, 2 h 45), and gives no return. ORMA walks it there and back on the same path: 15 km with 407 m up and 407 m down, measured by ORMA from EU-DEM. The time, about 4 h 45, is measured by ORMA (DIN 33466), not the park’s.",
       routeNumberGuidance: {
@@ -73676,7 +73676,7 @@
       area: "Vara Inferiore (Urbe)",
       distance: 13,
       elevation: 666,
-      hours: '5.3',
+      hours: '5.25',
       routeShape: 'out-and-back',
       routeShapeNote: "The Beigua park publishes this itinerary one way, from Vara Inferiore to Monte Rama (6.5 km, 477 m of climb, 2 h 45), and gives no return. ORMA walks it there and back on the same path: 13 km with 666 m up and 670 m down, measured by ORMA from EU-DEM. The time, about 5 h 15, is measured by ORMA (DIN 33466), not the park’s.",
       routeNumberGuidance: {
