@@ -321,10 +321,13 @@ describe('the existing-site verification boundary',()=>{
     // Then 573 and 571 with the first three Hautes-Alpes walks from the
     // Communauté de communes de Serre-Ponçon: Port Saint-Pierre, Les
     // Terrassettes and Lac du Crachet, each there and back.
-    // Then 575 and 573 with the two Stelvio walks above Ponte di Legno, the
+    // Then 575 and 573 with two CAI Sampierdarena walks: Righi to
+    // Trensasco on the Genoa aqueduct path, there and back, and the Agueta
+    // loop to the Lago della Tina in the Beigua park.
+    // Then 577 and 575 with the two Stelvio walks above Ponte di Legno, the
     // Rifugio Bozzi and the Rifugio Val Malza, dogs only 15 July to 15 September.
-    expect(catalogue).toHaveLength(575);
-    expect(currentSiteTrails(catalogue)).toHaveLength(573);
+    expect(catalogue).toHaveLength(577);
+    expect(currentSiteTrails(catalogue)).toHaveLength(575);
   });
 
   test('requires the artwork the public trail page needs',()=>{
