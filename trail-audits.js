@@ -74293,6 +74293,227 @@
       ],
       startPoint: { lat: 44.546624, lng: 6.631838, label: "La Chalp, above Crévoux, the board’s start" },
       desc: "Up the Crachet torrent from the hamlet of La Chalp above Crévoux, out of the larches into high pasture, to a small, shallow lake in a cirque at about 2,250 m, and back the same way. The board lists 7.2 km there and back, 584 m up and down, 4 h; the lake often dries out in hot summers."
+    },
+    'liguria-genova-righi-trensasco': {
+      // Hand audit: 28 November 2026, verified on arrival (Liguria batch 3, CAI Sampierdarena on Outdooractive).
+      // Published there and back: the board’s distance, climb and time already include the way back.
+      // “Righi - Trensasco”, published by CAI Sampierdarena, drawn on 17 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from the board’s Outdooractive tour.
+      // Communes: Genova (Righi) and Sant’Olcese (Trensasco). Dogs: Genoa’s animal regulation, art. 18, requires a lead in places open to the public, parks and green areas (DCC 6/2011, amended DCC 49/2019); Sant’Olcese has no rule online. No park or Natura 2000 site (OSM; the EEA service timed out on 28 Nov). Roads: Via del Peralto and Via delle Baracche, about 620 m (6%); the SP80 is crossed (10 m); no tertiary road. OSM gives no T grade (T1). Published there and back; the line is 99% walked twice, as the board draws it. High point 444 m: a winter walk.
+      // The stored line follows the board’s own Outdooractive tour out and back, 100% each way.
+      area: "Righi – Sentiero dell’Acquedotto – Trensasco (Genova and Sant’Olcese)",
+      distance: 10.2,
+      elevation: 221,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI Sampierdarena publishes this walk there and back, from the Righi along the aqueduct path to Trensasco and back the same way: 10.2 km, 221 m up and 223 m down, 3:35 h. These are the board’s own figures for the whole walk.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Righi, high above Genoa, the start the board publishes; the Zecca–Righi funicular climbs there from the city.",
+        "sequence": "From the Righi follow Via del Peralto and then Via delle Baracche, quiet lanes that turn to gravel, up to the Sentiero dell’Acquedotto. Follow the aqueduct path along the hillside above Val Bisagno, with views over the city, to Trensasco. Come back the same way to the Righi.",
+        "switches": "Via del Peralto and Via delle Baracche from the Righi; the Sentiero dell’Acquedotto along the hillside to Trensasco; back the same way.",
+        "steps": [
+          {
+            "text": "The Righi, above Genoa",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Via del Peralto and Via delle Baracche up to the aqueduct path",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The Sentiero dell’Acquedotto along the hillside above Val Bisagno",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Trensasco",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back the same way to the Righi",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "CAI Sampierdarena, Righi - Trensasco (route description)",
+            "url": "https://www.outdooractive.com/it/r/47871935",
+            "authority": "CAI Sampierdarena",
+            "tag": "walking club",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The aqueduct path between the Righi and Trensasco, in January (cropped from a panorama) (Sidvics on Wikimedia Commons, CC BY-SA 4.0), 14 January 2018, 7 m from the line.",
+        route: "Official walk there and back of 10.2 km from the Righi, as CAI Sampierdarena publishes it on Outdooractive. The stored line is drawn out and back on 17 OSM ways along the published line, 10.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "No single route number covers the walk: from the Righi on Via del Peralto and Via delle Baracche, then the Sentiero dell’Acquedotto, the path along the old aqueduct, to Trensasco, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official there and back: 10.2 km, 221 m up and 223 m down, 3:35 h, between 356 m and 444 m (CAI Sampierdarena, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sampierdarena, Righi - Trensasco (its Outdooractive tour)",
+          "Comune di Genova, Regolamento per la tutela e il benessere degli animali (DCC 6/2011, amended by DCC 49/2019), art. 18: dogs must always be on a lead in urban areas, in places open to the public and in parks and green areas, with a muzzle carried",
+          "Comune di Sant’Olcese, at the Trensasco end: no dog rule found online",
+          "No park, reserve or Natura 2000 site on the line (OpenStreetMap protected areas)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Near the Righi the walk follows Via del Peralto and Via delle Baracche, quiet lanes open to cars, for about 600 m out and back: keep your dog close there","The walk crosses the SP80 road: keep your dog close at the crossing","Little shade: about two thirds of the walk is on the open hillside, so avoid hot summer middays and carry water for your dog"],
+      terrainType: "Wide dirt path, gravel track and quiet lanes",
+      shadeDescription: "Mostly open: some pines and scrub along the hillside, but about two thirds of the walk has no shade.",
+      terrainDescription: "An easy, almost level walk from the Righi, high above Genoa, along the Sentiero dell’Acquedotto, a wide dirt path that follows the old aqueduct round the hillside above Val Bisagno to Trensasco, with views over the city and the forts on the ridges, and back the same way.",
+      waterDescription: "No drinking water is mapped on the line: bring enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: Genoa’s animal regulation requires a lead in all places open to the public, including parks and green areas, and a muzzle carried. Sant’Olcese, at the Trensasco end, publishes no dog rule of its own online. Keep your dog close on the lanes near the Righi and at the road crossing.",
+      tips: "Start at the Righi, which the Zecca–Righi funicular reaches from the city centre. The walk is 10.2 km there and back, 3:35 h as the board lists, and almost level. At 444 m at most it is good in winter too; in summer go early or late, as most of the path is open.",
+      sourceLinks: [
+        { label: "CAI Sampierdarena, Righi - Trensasco", url: "https://www.outdooractive.com/it/r/47871935" },
+        { label: "Comune di Genova: Regolamento per la tutela e il benessere degli animali, art. 18 (PDF)", url: "https://smart.comune.genova.it/system/files/regolamenti/reg_tutela_animali_con_link-lrv-DCC-49-2019.pdf" },
+        { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.433848, lng: 8.932596, label: "The Righi above Genoa, the board’s start" },
+      desc: "An easy, almost level walk from the Righi above Genoa along the old aqueduct path, with wide views over the city and the hills, to Trensasco, and back the same way. The board lists 10.2 km there and back, 221 m of climb and 3:35 h."
+    },
+    'liguria-arenzano-aguetta-lago-tina': {
+      // Hand audit: 28 November 2026, verified on arrival (Liguria batch 3, CAI Sampierdarena on Outdooractive).
+      // A loop on a stem with three short side trips, as the board draws it: the distance, climb and time are the board’s own for the whole walk.
+      // “24 feb 2019 Aguetta lago Tinna”, published by CAI Sampierdarena, drawn on 29 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from the board’s Outdooractive tour.
+      // Commune: Arenzano. Park: Parco naturale regionale del Beigua (45 of 63 samples), lead everywhere in the park; Natura 2000 IT1331402 and IT1331578 (OSM). Roads: Via Pecorara, a tertiary road, 210 m at the start and end; no lanes. OSM marks about 6.1 km T2 (mountain_hiking): caution line. The board’s line walks the stem from Agueta and three side trips twice (34%): walkedTwice and sideTrips. High point 501 m: a winter walk. Photo without a geotag of the Lago della Tina, 16 m from the line (owner rule of 28 November 2026). Its twin 805602824 (Arenzano Pian del Curlo – lago Tina) is held as a duplicate.
+      // The stored line follows the board’s own Outdooractive tour, 100% each way, with the stem and side trips the board itself walks twice.
+      area: "Agueta – Passo Gua – Lago della Tina – I Ruggi (Arenzano)",
+      distance: 10,
+      elevation: 339,
+      hours: '3.63',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Agueta above Arenzano, as CAI Sampierdarena publishes and draws it: 10 km, 339 m up and 337 m down, 3:38 h. The first 1.4 km, from Agueta up towards Passo Gua, is walked back at the end, and three short side trips go out and back on the same path: to the Lago della Tina, towards the Sambuco hut and to Cianella.",
+      sideTrips: [{"km":3.56,"note":"Down to the Lago della Tina and back, about 80 m each way, as the board’s own line goes."},{"km":4.23,"note":"Out towards the Sambuco hut and back, about 225 m each way, the side trip the board’s page recommends."},{"km":7.69,"note":"Out to Cianella, by the Cianelli hut, and back, about 120 m each way, as the board’s own line goes."}],
+      walkedTwice: [
+        { from: 0.01, to: 1.37, note: "Out from Agueta on park path 119 towards Passo Gua, as the board’s own line goes." },
+        { from: 8.6, to: 9.96, note: "Back down path 119 from Passo Gua to Agueta the same way, as the board’s own line does." }
+      ],
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Agueta, a hamlet above Arenzano on Via Pecorara, the start the board publishes.",
+        "sequence": "Follow park path 119 (a red T on red and white) from Agueta up past Passo Gua to the Lago della Tina, a deep rock pool below a waterfall, and take the short path down to it. Carry on on path C5 and take the side path towards the Sambuco hut, then come back to the junction. Turn back on path 122 (red C2) through I Ruggi and over the Ponte dei Ruggi, then along the track past Cianella, where a short side path leads to the Cianelli hut, to Passo Gua. From there walk back down path 119 the way you came to Agueta.",
+        "switches": "Path 119 (red T) from Agueta past Passo Gua to the Lago della Tina; path C5 and the side path towards the Sambuco hut; path 122 (red C2) through I Ruggi and over the Ponte dei Ruggi, then the track past Cianella to Passo Gua; path 119 back down to Agueta.",
+        "steps": [
+          {
+            "text": "Agueta, above Arenzano",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Path 119 (red T) up past Passo Gua",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The Lago della Tina, a rock pool below a waterfall",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Path C5 and the side trip towards the Sambuco hut",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Path 122 (red C2) through I Ruggi and over the Ponte dei Ruggi",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The track past Cianella and the Cianelli hut to Passo Gua",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Path 119 back down to Agueta",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "CAI Sampierdarena, 24 feb 2019 Aguetta lago Tinna (route description)",
+            "url": "https://www.outdooractive.com/it/r/47872138",
+            "authority": "CAI Sampierdarena",
+            "tag": "walking club",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The waterfall and pool of the Lago della Tina, in January (Mhiv on Wikimedia Commons, CC BY-SA 4.0), 5 January 2017. The photo has no geotag; it shows the Lago della Tina, which the board’s page names and OpenStreetMap places 16 m from the line (owner rule of 28 November 2026 for photos of a named point on the line).",
+        route: "Official loop of 10 km from Agueta above Arenzano, as CAI Sampierdarena publishes it on Outdooractive. The stored line is drawn on 29 OSM ways along the published line, 10 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line. Where the board’s own line walks a stretch twice (the stem from Agueta and three short side trips, 34% of the line), ours does too (walkedTwice, owner rule of 6 November 2026).",
+        routeNumbers: "Beigua park paths: 119 (red T) from Agueta past Passo Gua to the Lago della Tina; C5 towards the Sambuco hut; 122 (red C2) back through I Ruggi to Passo Gua; then 119 back down to Agueta.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 10 km, 339 m up and 337 m down, 3:38 h, between 235 m and 501 m (CAI Sampierdarena, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sampierdarena, 24 feb 2019 Aguetta lago Tinna (its Outdooractive tour)",
+          "Ente Parco del Beigua, “Perché i cani vanno tenuti al guinzaglio nel Parco del Beigua”: dogs must always be on a lead throughout the regional park (Piano Integrato del Parco, Misure Regolamentari Gestionali art. 27.1.2 f; fines of €1,000–10,000 under LR 28/2009 art. 18 c), and in the linked Natura 2000 sites from 31 March to 31 July",
+          "Natura 2000 (OpenStreetMap; the EEA service timed out on 28 November 2026): the line crosses the special area of conservation IT1331402 Beigua – Monte Dente – Gargassa – Pavaglione and the special protection area IT1331578 Beigua – Turchino",
+          "Comune di Arenzano: no commune dog rule checked, so the park rule and the Italian national rule (a lead of at most 1.5 m in places open to the public and a muzzle carried) apply",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 6 km of the walk is a mountain path (T2) with stony, uneven ground and rock slabs: wear proper shoes and watch your dog’s paws","At the Lago della Tina the pools are deep and the rock around them is steep and slippery when wet: keep your dog out of the water and off the slabs","The first and last 100 m are on Via Pecorara, a road open to cars: keep your dog close there"],
+      terrainType: "Mountain path, gravel track and rock slabs",
+      shadeDescription: "About half in pine and mixed woods; the rocky slopes around the lake and the ridge paths are open.",
+      terrainDescription: "A loop in the Beigua park above Arenzano, on waymarked park paths from the hamlet of Agueta over Passo Gua to the Lago della Tina, a deep rock pool below a waterfall, then back through I Ruggi and along a track past the Cianelli hut.",
+      waterDescription: "No drinking water is mapped on the line: bring enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Beigua park requires a lead everywhere in the park, all year, and most of this walk is in it. Keep your dog close on the road at the start and away from the deep pools at the lake.",
+      tips: "Start at Agueta, above Arenzano: 10 km, 339 m of climb and 3:38 h as the board lists. At 501 m at most it is good in winter too; after heavy rain the rock around the lake is slippery.",
+      sourceLinks: [
+        { label: "CAI Sampierdarena, 24 feb 2019 Aguetta lago Tinna", url: "https://www.outdooractive.com/it/r/47872138" },
+        { label: "Parco del Beigua: why dogs must be on a lead in the park (PDF)", url: "https://www.parcobeigua.it/pdf/Perche.cani.guinzaglio.nel.Beigua.pdf" },
+        { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.411424, lng: 8.665745, label: "Agueta above Arenzano, the board’s start" },
+      desc: "A loop in the Beigua park above Arenzano on waymarked park paths, over Passo Gua to the Lago della Tina, a deep pool below a waterfall, then back through the woods past the Cianelli hut. The board lists 10 km, 339 m of climb and 3:38 h."
     }
   };
 
