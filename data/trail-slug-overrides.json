@@ -2248,6 +2248,16 @@
       "name": "Agueta and the Lago della Tina",
       "slug": "agueta-lago-della-tina",
       "gloss": "a loop in the Beigua park above Arenzano to a rock pool with a waterfall"
+    },
+    "camonica-rifugio-bozzi": {
+      "name": "Rifugio Bozzi from Case di Viso",
+      "slug": "rifugio-bozzi-case-di-viso-ponte-di-legno",
+      "gloss": "up the First World War military road from Case di Viso to the Rifugio Bozzi in the Stelvio National Park, and back; dogs only from 15 July to 15 September"
+    },
+    "camonica-val-malza": {
+      "name": "Rifugio Val Malza from Sant’Apollonia",
+      "slug": "rifugio-val-malza-sant-apollonia-ponte-di-legno",
+      "gloss": "up the Valle delle Messi from Sant’Apollonia to the Rifugio Val Malza in the Stelvio National Park, and back; dogs only from 15 July to 15 September"
     }
   }
 }
