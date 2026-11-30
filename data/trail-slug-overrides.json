@@ -2433,6 +2433,16 @@
       "name": "Lac d’Armancette from La Frasse",
       "slug": "lac-d-armancette-from-la-frasse",
       "gloss": "a mostly forest walk from La Frasse above Les Contamines-Montjoie up forest tracks and a path to the small Lac d’Armancette under the Dômes de Miage, and back"
+    },
+    "haute-savoie-plateau-des-pres-par-la-balme": {
+      "name": "Plateau des Prés by La Balme from Notre-Dame-de-la-Gorge",
+      "slug": "plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge",
+      "gloss": "a loop in the Contamines-Montjoie nature reserve up the Roman road from Notre-Dame-de-la-Gorge past the Refuge de la Balme, round by the Plateau des Prés and its refuge with a view of the Mont Blanc massif, and back down the same way"
+    },
+    "haute-savoie-sentier-de-lornaz-verchaix": {
+      "name": "Sentier de Lornaz loop from Verchaix",
+      "slug": "sentier-de-lornaz-loop-from-verchaix",
+      "gloss": "a short, shady loop from the church of Verchaix down through beech woods to the Valentine stream and back up by the hamlet of Lornaz"
     }
   }
 }

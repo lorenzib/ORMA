@@ -78914,6 +78914,139 @@
       ],
       startPoint: { lat: 45.823047, lng: 6.735722, label: "The La Frasse car park at the end of the road above Les Contamines-Montjoie, the published start" },
       desc: "A mostly forest walk from La Frasse above Les Contamines-Montjoie to the small Lac d’Armancette under the Dômes de Miage, and back the same way: 4.8 km, 2 h as Asters, CEN 74 lists."
+    },
+    'haute-savoie-plateau-des-pres-par-la-balme': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Haute-Savoie batch 2, Asters CEN 74, French Alps).
+      // Asters, Conservatoire d’espaces naturels de Haute-Savoie, on its Geotrek walking portal: “Le Plateau des Prés par la Balme”, drawn on 50 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek route “Aller-retour”, but the board’s text and line make a lollipop: up the GR (Roman road) past La Balme, round by the 4x4 track and the Chalet des Prés, and down the same way as the climb (36% walked twice). Commune: Les Contamines-Montjoie. About 70% of the line is inside the Réserve naturelle nationale des Contamines-Montjoie (and the Natura 2000 SIC Contamines-Montjoie – Miage – Tré la Tête), where decree 79-748 bans dogs that are not on a lead. Roads: none; the Roman road, the 4x4 track and paths. OSM mountain_hiking (T2) 3.7 km of 11.7 km: caution line. Board label “Animaux acceptés”. Board “Le long du Bon Nant : Secteur Jovet” (181) is the first half of this line and is not built separately. Dog rule: lead (reserve decree).
+      // The stored line follows the board’s own line, 100% and 97%.
+      area: "Notre-Dame-de-la-Gorge – Pont romain – La Balme – Plateau des Prés – Chalet des Prés (Les Contamines-Montjoie)",
+      distance: 11.5,
+      elevation: 780,
+      hours: '4',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from Notre-Dame-de-la-Gorge: up the Roman road past La Balme, round by the Plateau des Prés, and down the same way as the climb, as the board describes and draws it (11.5 km, 780 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the large Notre-Dame-de-la-Gorge car park at the end of the road above Les Contamines-Montjoie, the board’s start.",
+        "sequence": "Cross the footbridge over the torrent to join the route. Stay on the main route, which follows the torrent upstream on your right. Stay on the GR and take the Roman road that climbs ahead of you. Stay on the route and cross the Pont romain, then carry on up past the Refuge de la Balme. At the fork, take the right-hand way onto the 4x4 track. At the crossroads, stay on the main track as it starts to go down. At the Chalet des Prés, take the path on the right that goes down towards Notre-Dame-de-la-Gorge. Turn left to finish the descent on the same route as the way up.",
+        "switches": "Footbridge over the torrent from the car park; main route up beside the torrent; GR and the Roman road; Pont romain; on past the Refuge de la Balme; right at the fork onto the 4x4 track; main track down at the crossroads; right on the path at the Chalet des Prés towards Notre-Dame-de-la-Gorge; left to rejoin the way up and back down to the car park.",
+        "sources": [
+          {
+            "label": "Asters, CEN 74, Le Plateau des Prés par la Balme (route description, rando.nature-haute-savoie.fr)",
+            "url": "https://rando.nature-haute-savoie.fr/trek/179",
+            "authority": "Asters, Conservatoire d’espaces naturels de Haute-Savoie",
+            "tag": "nature reserve manager",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Val Montjoie from the Refuge de la Balme, on the walk (Rémih on Wikimedia Commons, CC BY-SA 4.0), 24 June 2023, 1 m from the line.",
+        route: "Official loop of 11.5 km from The large Notre-Dame-de-la-Gorge car park at the end of the road above Les Contamines-Montjoie, as Asters, Conservatoire d’espaces naturels de Haute-Savoie, on its Geotrek walking portal publishes it; the stored line is drawn on 50 OSM ways along the published line, 11.7 km, with 100% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From Notre-Dame-de-la-Gorge, the GR up the Roman road over the Pont romain past La Balme, right on the 4x4 track to the Chalet des Prés, and back down to the same route, as Asters, CEN 74 describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.3, km 0.3, km 1.9 (OSM nodes 8928988872, 7696036899, 3655673585, 4952406104).",
+        elevation: "Official 11.5 km, 780 m of climb, 4:00 h, Facile, between 1,196 m and 1,947 m (Asters, Conservatoire d’espaces naturels de Haute-Savoie, Geotrek record 179). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Asters, CEN 74, “Le Plateau des Prés par la Balme” (rando.nature-haute-savoie.fr, Geotrek record 179)",
+          "Decree 79-748 of 29 August 1979 creating the Réserve naturelle des Contamines-Montjoie (consolidated text, Préfecture de la Haute-Savoie): dogs that are not on a lead are banned in the whole reserve (“La présence des chiens non tenus en laisse est interdite sur l’ensemble du territoire de la réserve naturelle”)",
+          "Pays du Mont-Blanc tourist offices, “Guide des sites accessibles aux chiens”: dogs are allowed in the Contamines-Montjoie reserve only on a lead",
+          "OpenStreetMap ways along the board’s line (50 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 51,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.7 km is a mountain path (T2), with a long climb on the stony Roman road: wear proper shoes and give your dog rests and water","The walk is inside the Contamines-Montjoie nature reserve: keep your dog on a lead and on the path, birds nest on the ground here","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","The Roman road is part of the Tour du Mont Blanc and very busy in summer: keep your dog close when you meet walkers and mules"],
+      terrainType: "The stony Roman road, a 4x4 track and mountain paths",
+      shadeDescription: "About half shaded: forest on the lower Roman road; the pastures round La Balme and the Plateau des Prés are open.",
+      terrainDescription: "A walk through mountain forest and high pastures in the Contamines-Montjoie nature reserve: from the baroque chapel of Notre-Dame-de-la-Gorge up the stony Roman road of the Tour du Mont Blanc over the Pont romain to the Refuge de la Balme, then round by the Plateau des Prés and its refuge, a balcony with a view of the Mont Blanc massif, and back down the same way.",
+      waterDescription: "OSM marks drinking water on the line at the Fontaine sous la Balme (about km 3.7) and the Source du Bonhomme (about km 4.5), a water point on the Plateau des Prés (about km 7.9), and a drinking-water point about 40 m off the line near the start. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: dogs off the lead are banned in the Contamines-Montjoie nature reserve.",
+      tips: "Start at the Notre-Dame-de-la-Gorge car park at the end of the road above Les Contamines-Montjoie: 11.5 km with 780 m of climb, 4 h as the board lists. Start early in summer, when the Roman road is busy with Tour du Mont Blanc walkers.",
+      sourceLinks: [
+        { label: "Asters, CEN 74: Le Plateau des Prés par la Balme", url: "https://rando.nature-haute-savoie.fr/trek/179" },
+        { label: "Réserve naturelle des Contamines-Montjoie: decree 79-748, consolidated (Préfecture de la Haute-Savoie)", url: "https://www.haute-savoie.gouv.fr/contenu/telechargement/3530/17927/file/decret_79-748_consolide.pdf" },
+        { label: "Pays du Mont-Blanc tourist offices: guide to walks and sites open to dogs (Sallanches Mont-Blanc)", url: "https://sallanchesmontblanc.com/sites/default/files/Brochure%20Chien_web.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.794432, lng: 6.717493, label: "The large Notre-Dame-de-la-Gorge car park at the end of the road above Les Contamines-Montjoie, the published start" },
+      desc: "A loop in the Contamines-Montjoie nature reserve from Notre-Dame-de-la-Gorge up the Roman road past the Refuge de la Balme, round by the Plateau des Prés with a view of the Mont Blanc massif, and back down: 11.5 km, 4 h as Asters, CEN 74 lists."
+    },
+    'haute-savoie-sentier-de-lornaz-verchaix': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Haute-Savoie batch 2, Asters CEN 74, French Alps).
+      // Asters, Conservatoire d’espaces naturels de Haute-Savoie, on its Geotrek walking portal: “Sentier de Lornaz à Verchaix”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Verchaix. No reserve, biotope order, wildlife reserve or Natura 2000 site on the line (IGN WFS). Roads: 110 m beside the D154, which the board describes (“Longez la route”), and hamlet lanes (30%, under half: hamlet lanes rule); the rest is forest path. No T2. Not suitable for pushchairs (board). Board label “Animaux acceptés”. Dog rule: none restrictive found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Verchaix church – Charrière – Valentine stream – Lornaz (Verchaix)",
+      distance: 2,
+      elevation: 117,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop from the church of Verchaix that goes down first, to the Valentine stream, and climbs back by Lornaz, as the board publishes it (2 km, 117 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church in the centre of Verchaix, at 788 m, the board’s start.",
+        "sequence": "Just past the church, go down a small path on the left. Before you enter the forest, a fine view opens over the village of Morillon and Flaine. Walk beside the road for a short way, then carry on to the left at the place called Charrière. Keep straight on: the lane soon turns into a forest path. After reaching the Valentine stream, climb back to the left to the hamlet of Lornaz and on to the start.",
+        "switches": "Small path on the left just past the church; view over Morillon and Flaine; beside the road for a short way; left at Charrière; straight on as the lane becomes a forest path; down to the Valentine stream; left up to the hamlet of Lornaz and back to the church.",
+        "sources": [
+          {
+            "label": "Asters, CEN 74, Sentier de Lornaz à Verchaix (route description, rando.nature-haute-savoie.fr)",
+            "url": "https://rando.nature-haute-savoie.fr/trek/1217",
+            "authority": "Asters, Conservatoire d’espaces naturels de Haute-Savoie",
+            "tag": "nature reserve manager",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The church of Verchaix, the start of the walk (Xavier Caré on Wikimedia Commons, CC BY-SA 4.0), 13 May 2015, 2 m from the line.",
+        route: "Official loop of 2 km from The church in the centre of Verchaix, as Asters, Conservatoire d’espaces naturels de Haute-Savoie, on its Geotrek walking portal publishes it; the stored line is drawn on 14 OSM ways along the published line, 2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church of Verchaix, down the small path, by Charrière and the forest path to the Valentine stream, and back up by Lornaz, as Asters, CEN 74 describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.8 (OSM nodes 3699770081).",
+        elevation: "Official 2 km loop, 117 m of climb, 1:30 h, Facile, between 697 m and 814 m (Asters, Conservatoire d’espaces naturels de Haute-Savoie, Geotrek record 1217). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Asters, CEN 74, “Sentier de Lornaz à Verchaix” (rando.nature-haute-savoie.fr, Geotrek record 1217)",
+          "IGN Géoplateforme WFS: the line is outside every national or regional nature reserve, biotope order, wildlife reserve and Natura 2000 site",
+          "Commune de Verchaix: no municipal or prefectoral order with a dog rule on the line was found online",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["A short stretch runs beside the D154 near Charrière: keep your dog on a short lead there","The path down to the Valentine stream and back up can be slippery in the wet"],
+      terrainType: "Village lanes and a forest path",
+      shadeDescription: "Almost all in shade under the beech woods; the lanes in Verchaix and Lornaz are open.",
+      terrainDescription: "A short forest loop that, unlike most walks, goes down first and climbs back: from the church of Verchaix with a view over Morillon and Flaine, down past Charrière into the beech woods along the Valentine stream, where wagtails fly along the water, and back up by the hamlet of Lornaz.",
+      waterDescription: "OSM marks drinking water on the line at about km 1.3, by Lornaz. The path follows the Valentine stream. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead beside the road and in the village lanes.",
+      tips: "Start at the church in the centre of Verchaix: 2 km with 117 m of climb, 1 h 30 as the board lists. A good short walk for a hot day or a young dog; not suitable for pushchairs.",
+      sourceLinks: [
+        { label: "Asters, CEN 74: Sentier de Lornaz à Verchaix", url: "https://rando.nature-haute-savoie.fr/trek/1217" },
+        { label: "Pays du Mont-Blanc tourist offices: guide to walks and sites open to dogs (Sallanches Mont-Blanc)", url: "https://sallanchesmontblanc.com/sites/default/files/Brochure%20Chien_web.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.096018, lng: 6.675685, label: "The church in the centre of Verchaix, the published start" },
+      desc: "A short, shady loop from the church of Verchaix down through beech woods to the Valentine stream and back up by the hamlet of Lornaz: 2 km, 1 h 30 as Asters, CEN 74 lists."
     }
   };
 

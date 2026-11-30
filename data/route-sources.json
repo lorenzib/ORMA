@@ -4601,6 +4601,22 @@
       "quote": "Départ : Parking de la Frasse, les Contamines-Montjoie · Aller-retour · 4,8 km · Dénivelé positif : 414 m · Durée : 2 h · Difficulté : Facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T17:00:00.000Z"
+    },
+    "haute-savoie-plateau-des-pres-par-la-balme": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/179",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Le Plateau des Prés par la Balme",
+      "quote": "Départ : Parking de Notre-Dame de la Gorge, les Contamines-Montjoie · 11,5 km · Dénivelé positif : 780 m · Durée : 4 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T18:00:00.000Z"
+    },
+    "haute-savoie-sentier-de-lornaz-verchaix": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1217",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Sentier de Lornaz à Verchaix",
+      "quote": "Départ : Église de Verchaix · Boucle · 2 km · Dénivelé positif : 117 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T18:00:00.000Z"
     }
   }
 }

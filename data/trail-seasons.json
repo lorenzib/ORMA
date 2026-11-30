@@ -2752,6 +2752,21 @@
         "highPoint": 1437
       }
     },
+    "haute-savoie-plateau-des-pres-par-la-balme": {
+      "highPoint": 1946,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1946
+      }
+    },
     "haute-savoie-rochebrune-crests": {
       "highPoint": 1870,
       "snow": {
@@ -2765,6 +2780,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1870
+      }
+    },
+    "haute-savoie-sentier-de-lornaz-verchaix": {
+      "highPoint": 863,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 863
       }
     },
     "hautes-alpes-balcons-de-rambaud": {
