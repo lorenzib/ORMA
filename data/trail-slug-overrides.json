@@ -2388,6 +2388,11 @@
       "name": "Montbenoit and La Barme loop from Saint-Pierre-d’Albigny",
       "slug": "montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny",
       "gloss": "a short loop through the vineyards above Saint-Pierre-d’Albigny to the Col du Taccon and the Montbenoit plateau, with views over the Combe de Savoie"
+    },
+    "savoie-lac-des-cerces-trois-lacs": {
+      "name": "Lac des Cerces and the three lakes from Plan Lachat",
+      "slug": "lac-des-cerces-and-the-three-lakes-from-plan-lachat",
+      "gloss": "a high loop from Plan Lachat above Valloire past Les Mottets to the Lac des Cerces, over the Col des Cerces to the Lac Rond and the Lac du Grand Ban, and back by the Col des Rochilles"
     }
   }
 }

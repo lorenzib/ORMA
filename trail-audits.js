@@ -78306,6 +78306,72 @@
       ],
       startPoint: { lat: 45.57205, lng: 6.159059, label: "The gymnasium car park at La Noirat, Saint-Pierre-d’Albigny, the published start" },
       desc: "A short loop from Saint-Pierre-d’Albigny through the vineyards to the Col du Taccon and the Montbenoit plateau, with wide views over the Combe de Savoie, and back by La Barme: 4.23 km, 1 h 15 as the Bauges park lists."
+    },
+    'savoie-lac-des-cerces-trois-lacs': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Savoie batch, Rando Vanoise (Maurienne Tourisme), French Alps).
+      // Maurienne Tourisme on Rando Vanoise (the Parc national de la Vanoise’s Geotrek portal): “Le lac des Cerces et les trois lacs”, drawn on 59 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Valloire (Maurienne). Record entered by Maurienne Tourisme (structure MT) on the Parc national de la Vanoise’s Geotrek portal. Outside the national park, its reserves, any biotope order and Natura 2000 (IGN WFS). Roads: none; the old military track from Plan Lachat to Les Mottets and the Camp des Rochilles, then mountain paths and the GR57. The track between Plan Lachat and Les Mottets is walked out and back (27% of the line: a lollipop). OSM mountain_hiking (T2) 6.7 km of 13.9 km: caution line. Board difficulty Difficile for the length and the two cols at about 2,500 m. Dog rule: none restrictive found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Plan Lachat – Les Mottets – Lac des Cerces – Col des Cerces – Lac Rond – Lac du Grand Ban – Col des Rochilles (Valloire)",
+      distance: 13.9,
+      elevation: 670,
+      hours: '5.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Plan Lachat over the Col des Cerces and the Col des Rochilles past four high lakes, as the board publishes it (13.9 km, 670 m of climb, 5:30 h). The track between Plan Lachat and Les Mottets is walked both ways.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Plan Lachat car park on the road from Valloire to the Col du Galibier, the board’s start.",
+        "sequence": "From the car park, follow the old military track up the valley to the barns of Les Mottets. There take the path on the right towards the Lac des Cerces. At the lake turn left on the GR57 towards the Col des Cerces. Over the col, the path drops between the Lac Rond and the Lac du Grand Ban: go round them on the right, then carry on towards the Col des Rochilles and down to the old Camp des Rochilles. From the camp, follow the track back down to Les Mottets and on to Plan Lachat.",
+        "switches": "Military track from Plan Lachat to the Mottets barns; right on the path to the Lac des Cerces; left on the GR57 to the Col des Cerces; round the Lac Rond and the Lac du Grand Ban on the right; on to the Col des Rochilles and the Camp des Rochilles; track back down to Les Mottets and Plan Lachat.",
+        "sources": [
+          {
+            "label": "Maurienne Tourisme, Le lac des Cerces et les trois lacs (route description, Rando Vanoise)",
+            "url": "https://rando.vanoise.com/trek/42705",
+            "authority": "Maurienne Tourisme",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The high valley above Plan Lachat from the path, on the walk (Nouill on Wikimedia Commons, CC BY 4.0), 20 July 2025, 13 m from the line.",
+        route: "Official loop of 13.9 km from The Plan Lachat car park on the Galibier road above Valloire, as Maurienne Tourisme on Rando Vanoise (the Parc national de la Vanoise’s Geotrek portal) publishes it; the stored line is drawn on 59 OSM ways along the published line, 14 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Plan Lachat, the military track to Les Mottets, the path signed Lac des Cerces, then the GR57 over the Col des Cerces to the Lac Rond and the Lac du Grand Ban; back by the Col des Rochilles, the Camp des Rochilles and the track, as Rando Vanoise describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.2, km 1.2, km 1.2, km 1.6 (OSM nodes 9976459181, 9025392366, 10287673560, 11052605994).",
+        elevation: "Official 13.9 km loop, 670 m of climb, 5:30 h, Difficile, between 1,962 m and 2,559 m (Maurienne Tourisme on Rando Vanoise, Geotrek record 42705). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Maurienne Tourisme, “Le lac des Cerces et les trois lacs” (Rando Vanoise, Geotrek record 42705)",
+          "Parc national de la Vanoise: the line is outside the park’s core area, its adhesion area and the national nature reserves the park manages, where dogs are banned, and outside any biotope order, wildlife reserve or Natura 2000 site (IGN Géoplateforme WFS)",
+          "Commune de Valloire: no municipal or prefectoral order with a dog rule on the line was found online",
+          "OpenStreetMap ways along the board’s line (59 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 6.7 km is a mountain path (T2), over two cols at about 2,500 m: wear proper shoes and give your dog rests and water","Sheep graze these high pastures in summer and flocks can be guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The walk stays between 1,960 m and 2,560 m in open country: turn back in thunderstorms or mist, and expect snow on the cols until early summer"],
+      terrainType: "An old military track and mountain paths",
+      shadeDescription: "No shade: open pastures, lakes and stony slopes above the trees.",
+      terrainDescription: "A long high loop between the Grand Galibier, the Mont Thabor and the Aiguilles d’Arves: up the old military track from Plan Lachat to the barns of Les Mottets, on a path to the Lac des Cerces, over the Col des Cerces on the GR57 to the Lac Rond and the Lac du Grand Ban, and back by the Col des Rochilles and the old Camp des Rochilles.",
+      waterDescription: "OSM marks a drinking-water point about 50 m off the track near km 11.9, and springs about 60 m off the track near km 1.2; the walk passes streams and four lakes. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close near the flocks and the marmot burrows,.",
+      tips: "Start at the Plan Lachat car park on the Galibier road above Valloire: 13.9 km with 670 m of climb, 5 h 30 as Rando Vanoise lists. Go from July, when the snow has gone from the cols, and start early to be over the Col des Cerces before afternoon storms.",
+      sourceLinks: [
+        { label: "Rando Vanoise: Le lac des Cerces et les trois lacs", url: "https://rando.vanoise.com/trek/42705" },
+        { label: "Géoportail (IGN): map of protected areas", url: "https://www.geoportail.gouv.fr/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.090273, lng: 6.435479, label: "The Plan Lachat car park on the Galibier road above Valloire, the published start" },
+      desc: "A high loop from Plan Lachat above Valloire past Les Mottets to the Lac des Cerces, over the Col des Cerces to the Lac Rond and the Lac du Grand Ban, and back by the Col des Rochilles: 13.9 km, 5 h 30 as Rando Vanoise lists."
     }
   };
 
