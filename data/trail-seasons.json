@@ -2674,6 +2674,18 @@
         }
       }
     },
+    "haute-savoie-charmes-de-seythenex": {
+      "highPoint": 863,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 863
+      }
+    },
     "hautes-alpes-balcons-de-rambaud": {
       "highPoint": 994,
       "snow": {
@@ -7213,6 +7225,20 @@
         "highPoint": 2066
       }
     },
+    "savoie-boucle-de-la-fullie": {
+      "highPoint": 1691,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1691
+      }
+    },
     "savoie-boucle-du-fornet-par-la-cascade-du-fornet": {
       "highPoint": 2109,
       "snow": {
@@ -7240,6 +7266,18 @@
         }
       ]
     },
+    "savoie-croix-du-nivolet": {
+      "highPoint": 1542,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1542
+      }
+    },
     "savoie-itineraire-poussette-de-belavoine": {
       "highPoint": 1277,
       "snow": {
@@ -7262,6 +7300,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1517
+      }
+    },
+    "savoie-montbenoit-par-la-barme": {
+      "highPoint": 676,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 676
       }
     },
     "savoie-promenade-confort-lac-et-barrage-de-saint-guerin": {

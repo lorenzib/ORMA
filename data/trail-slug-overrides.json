@@ -2368,6 +2368,26 @@
       "name": "The Sentiero dell’Antica Frontiera by the Colle del Besso",
       "slug": "giaveno-sentiero-antica-frontiera",
       "gloss": "a long ridge loop above Giaveno to the Colle del Besso, where 17th-century French trenches marked the old border"
+    },
+    "savoie-boucle-de-la-fullie": {
+      "name": "Boucle de la Fullie from Praz-Gelaz",
+      "slug": "boucle-de-la-fullie-from-praz-gelaz",
+      "gloss": "a loop through old beech and fir forest and high pastures from the head of the Aillon valley to the Chalets de la Fullie and under the Col de la Cochette"
+    },
+    "savoie-croix-du-nivolet": {
+      "name": "Croix du Nivolet along the ridge from La Féclaz",
+      "slug": "croix-du-nivolet-along-the-ridge-from-la-feclaz",
+      "gloss": "a shady forest path along the cliffs of the Mont du Nivolet from La Féclaz to the great cross above Chambéry, and back"
+    },
+    "haute-savoie-charmes-de-seythenex": {
+      "name": "Les Charmes de Seythenex loop",
+      "slug": "les-charmes-de-seythenex-loop",
+      "gloss": "a loop of field paths, forest tracks and quiet hamlet lanes from Seythenex past its gorge and waterfall to Le Villaret, Frontenex and Les Combes"
+    },
+    "savoie-montbenoit-par-la-barme": {
+      "name": "Montbenoit and La Barme loop from Saint-Pierre-d’Albigny",
+      "slug": "montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny",
+      "gloss": "a short loop through the vineyards above Saint-Pierre-d’Albigny to the Col du Taccon and the Montbenoit plateau, with views over the Combe de Savoie"
     }
   }
 }

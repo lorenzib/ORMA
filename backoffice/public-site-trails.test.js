@@ -343,8 +343,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 599 and 597 with six Turin valley walks (Balme, Giaveno ×2,
     // Villar Focchiardo, Condove, Villar Dora) whose photo holds the 30 Nov
     // Commons hunt cleared.
-    expect(catalogue).toHaveLength(599);
-    expect(currentSiteTrails(catalogue)).toHaveLength(597);
+    // Then 603 and 601 with four Bauges park walks: the Boucle de la Fullie
+    // above Aillon-le-Jeune, the Croix du Nivolet from La Féclaz, the
+    // Charmes de Seythenex loop and Montbenoit above
+    // Saint-Pierre-d’Albigny.
+    expect(catalogue).toHaveLength(603);
+    expect(currentSiteTrails(catalogue)).toHaveLength(601);
   });
 
   test('requires the artwork the public trail page needs',()=>{
