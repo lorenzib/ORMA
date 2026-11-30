@@ -3273,6 +3273,18 @@
         "highPoint": 1409
       }
     },
+    "liguria-arenzano-aguetta-lago-tina": {
+      "highPoint": 479,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 479
+      }
+    },
     "liguria-av-colle-di-nava-passo-di-prale": {
       "highPoint": 1241,
       "recommended": {
@@ -3295,6 +3307,18 @@
           "url": "https://www.outdooractive.com/it/r/62676760",
           "accessedAt": "2026-11-28"
         }
+      }
+    },
+    "liguria-genova-righi-trensasco": {
+      "highPoint": 463,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 463
       }
     },
     "luesen-panoramaweg": {
@@ -10451,6 +10475,41 @@
         ],
         "likelihood": "possible",
         "highPoint": 1159
+      }
+    },
+    "camonica-rifugio-bozzi": {
+      "highPoint": 2385,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/it/r/293430639",
+          "accessedAt": "2026-11-23"
+        }
+      }
+    },
+    "camonica-val-malza": {
+      "highPoint": 1941,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/it/r/293393873",
+          "accessedAt": "2026-11-23"
+        }
       }
     }
   }
