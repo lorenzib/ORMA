@@ -330,8 +330,11 @@ describe('the existing-site verification boundary',()=>{
     // and Meugliano lakes, and the Traversella mines with its loop closed).
     // Then 581 and 579 with the Foresta della Deiva loop above Sassello,
     // from the Beigua park.
-    expect(catalogue).toHaveLength(581);
-    expect(currentSiteTrails(catalogue)).toHaveLength(579);
+    // Then 586 and 584 with five more Hautes-Alpes walks: the Balcons de
+    // Rambaud and Tour du Bois loops above Gap, the hamlets of Vallouise
+    // and Pelvoux, and the Lac de Roue and Lac de Souliers in the Queyras.
+    expect(catalogue).toHaveLength(586);
+    expect(currentSiteTrails(catalogue)).toHaveLength(584);
   });
 
   test('requires the artwork the public trail page needs',()=>{

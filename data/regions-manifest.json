@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T11:08:26.838Z",
+  "generatedAt": "2026-11-30T11:23:10.619Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -463,8 +463,8 @@
       "optional": []
     },
     "frenchalps": {
-      "trailCount": 10,
-      "trails": "data/regions/frenchalps-trails.js?v=c6d25ce26bb5",
+      "trailCount": 15,
+      "trails": "data/regions/frenchalps-trails.js?v=fde3a8d5fe81",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=b3157e8f3310",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=8ed739df2c4d",
@@ -475,7 +475,12 @@
         "isere-le-fort-du-murier": "data/trail-details/isere-le-fort-du-murier.js?v=0ca2a6d1290b",
         "hautes-alpes-port-st-pierre": "data/trail-details/hautes-alpes-port-st-pierre.js?v=58b173d77f2c",
         "hautes-alpes-les-terrassettes": "data/trail-details/hautes-alpes-les-terrassettes.js?v=cd6f79c4759c",
-        "hautes-alpes-lac-du-crachet": "data/trail-details/hautes-alpes-lac-du-crachet.js?v=cd6b7dcfbe91"
+        "hautes-alpes-lac-du-crachet": "data/trail-details/hautes-alpes-lac-du-crachet.js?v=cd6b7dcfbe91",
+        "hautes-alpes-balcons-de-rambaud": "data/trail-details/hautes-alpes-balcons-de-rambaud.js?v=d8e47b64aa42",
+        "hautes-alpes-tour-du-bois": "data/trail-details/hautes-alpes-tour-du-bois.js?v=858ab786a864",
+        "hautes-alpes-hameaux-de-vallouise": "data/trail-details/hautes-alpes-hameaux-de-vallouise.js?v=b1b2c0adef09",
+        "hautes-alpes-lac-de-roue": "data/trail-details/hautes-alpes-lac-de-roue.js?v=e49577268901",
+        "hautes-alpes-lac-de-souliers": "data/trail-details/hautes-alpes-lac-de-souliers.js?v=f4b5626f348b"
       },
       "water": "data/regions/frenchalps-water.geojson",
       "hutsBars": "data/regions/frenchalps-huts-bars.geojson",
@@ -1145,6 +1150,11 @@
     "hautes-alpes-port-st-pierre": "frenchalps",
     "hautes-alpes-les-terrassettes": "frenchalps",
     "hautes-alpes-lac-du-crachet": "frenchalps",
+    "hautes-alpes-balcons-de-rambaud": "frenchalps",
+    "hautes-alpes-tour-du-bois": "frenchalps",
+    "hautes-alpes-hameaux-de-vallouise": "frenchalps",
+    "hautes-alpes-lac-de-roue": "frenchalps",
+    "hautes-alpes-lac-de-souliers": "frenchalps",
     "lario-brunate-e-le-sue-chiese": "lombardy",
     "lario-pognana-lario-e-le-sculture-simposio": "lombardy",
     "lario-alla-ricerca-di-un-panorama-unico": "lombardy",
@@ -1858,6 +1868,11 @@
     "valchiusella-alice-laghi": "alice-meugliano-lakes-val-di-chy",
     "traversella-le-miniere": "mines-of-traversella",
     "liguria-beigua-foresta-deiva": "foresta-della-deiva-sassello",
+    "hautes-alpes-balcons-de-rambaud": "balcons-de-rambaud",
+    "hautes-alpes-tour-du-bois": "tour-du-bois-from-la-batie-vieille",
+    "hautes-alpes-hameaux-de-vallouise": "hamlets-of-vallouise-and-pelvoux",
+    "hautes-alpes-lac-de-roue": "lac-de-roue-belvederes-from-arvieux",
+    "hautes-alpes-lac-de-souliers": "lac-de-souliers-from-the-casse-deserte",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2441,6 +2456,11 @@
     "alice-meugliano-lakes-val-di-chy": "valchiusella-alice-laghi",
     "mines-of-traversella": "traversella-le-miniere",
     "foresta-della-deiva-sassello": "liguria-beigua-foresta-deiva",
+    "balcons-de-rambaud": "hautes-alpes-balcons-de-rambaud",
+    "tour-du-bois-from-la-batie-vieille": "hautes-alpes-tour-du-bois",
+    "hamlets-of-vallouise-and-pelvoux": "hautes-alpes-hameaux-de-vallouise",
+    "lac-de-roue-belvederes-from-arvieux": "hautes-alpes-lac-de-roue",
+    "lac-de-souliers-from-the-casse-deserte": "hautes-alpes-lac-de-souliers",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

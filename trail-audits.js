@@ -76586,6 +76586,562 @@
       sideTrips: [{"km":0.13,"note":"The 50 m spur from the saddle to Castello Bellavista, as the park’s line walks it."},{"km":1.51,"note":"The forest road down to the car park at the Rio del Giovo, where the walk starts: walked up at the start and down at the end, as the park’s line runs."}],
       startPoint: { lat: 44.476139, lng: 8.477393, label: "The car park by the Foresta della Deiva sign on the SP334 at Sassello, the published start" },
       desc: "A long, easy loop on the forest road of the Foresta della Deiva above Sassello, in the Beigua park: up to Castello Bellavista, round the state forest past the Passo Salmaceto and back down. About 13 km and 4 h."
+    },
+    'hautes-alpes-balcons-de-rambaud': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 2, French Alps batch 4).
+      // Geotrek “Boucle”: the published distance, climb and time are for the whole loop.
+      // “Balcons de Rambaud”, published by Communauté de communes Serre-Ponçon Val d’Avance, drawn on 19 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17865 (CD05 aggregator), public page alpesrando.net.
+      // Commune: Rambaud (no dog order found online; the 1955 national order is off-path only, so no dog line). No park, reserve or Natura 2000 site. Roads: about 450 m of village lanes (16%) and 40 m on the D106 (tertiary) in two crossings. OSM hiking 770 m; the page says the climb to the bell tower runs 100 m along a steep slope: hazard line. Geotrek "Boucle".
+      // The stored line follows the board’s own Geotrek line, 100% each way; it is a loop, as the board publishes it.
+      area: "Rambaud – Serre du Clocher – Serre de l’Aigle (Gapençais)",
+      distance: 2.8,
+      elevation: 113,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop from the town hall of Rambaud up to the bell tower on the Serre du Clocher, down through the black marls towards Les Gays, over a stream and up to the Serre de l’Aigle, then back into the village, as the board publishes it (2.8 km, 113 m up, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park beside the town hall (mairie) of Rambaud, the board’s start.",
+        "sequence": "Follow the road for 150 m to the church. Facing the church, turn left and climb to the Serre du Clocher: after about 100 m along a steep slope you reach the bell tower, the viewing scopes and the orientation table. Carry on along a small path winding down through the black marls towards marker 2, then follow the track to the left towards the hamlet of Les Gays; marker 3 is 200 m further on. Turn left up a short slope towards the Serre de l’Aigle, go down into the combe and cross the stream by the little bridge, then climb in the shade of the tall trees. Just before the road turn left and keep climbing; cross the road and take the path opposite, and right after the first bend turn left onto the climbing path. Zigzag up to the Serre de l’Aigle (picnic table), carry on past the electricity pylon and take the track back to the centre of Rambaud.",
+        "switches": "Road to the church; left up to the bell tower on the Serre du Clocher; down the marl path to marker 2; left on the track towards Les Gays, past marker 3; left up towards the Serre de l’Aigle; over the stream by the little bridge; left just before the road; across the road onto the path opposite, left after the first bend; past the pylon onto the track back into Rambaud.",
+        "steps": [
+          {
+            "text": "The car park by the town hall of Rambaud",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Left at the church, up to the bell tower on the Serre du Clocher",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Down the black-marl path to marker 2, then left on the track towards Les Gays",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Left up towards the Serre de l’Aigle, over the stream by the little bridge",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Across the road and up the zigzags to the Serre de l’Aigle",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Past the electricity pylon and down the track into Rambaud",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Communauté de communes Serre-Ponçon Val d’Avance, Balcons de Rambaud (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17865",
+            "authority": "Communauté de communes Serre-Ponçon Val d’Avance",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The bell tower on the Serre du Clocher above Rambaud (Etienne Baudon on Wikimedia Commons, CC BY-SA 4.0), 21 September 2014, 8 m from the line.",
+        route: "Official loop of 2.8 km from Town hall car park, Rambaud, as Communauté de communes Serre-Ponçon Val d’Avance publishes it; the stored line is drawn on 19 OSM ways along the board’s published line, 2.8 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: from the town hall to the church, up to the bell tower on the Serre du Clocher, down the black-marl path past markers 2 and 3 towards Les Gays, over the stream and up to the Serre de l’Aigle, then past the pylon back into Rambaud (a PDIPR route).",
+        mapPoints: "Start at the board’s start; drinking water at km 0.1 (OSM nodes 5012582054).",
+        elevation: "Official 2.8 km loop, 113 m up and 107 m down, 1:30 h, Très facile, between 901 m and 990 m (Communauté de communes Serre-Ponçon Val d’Avance, Geotrek record 17865 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes Serre-Ponçon Val d’Avance, Balcons de Rambaud (Hautes-Alpes Rando, Geotrek record 17865)",
+          "Commune of Rambaud: no dog order found online (searched 28 November 2026); the board’s advice to keep dogs on a lead near herds is advice, not a rule. The national order of 16 March 1955 on straying dogs concerns woods and fields off the paths only, so it sets no rule for the walk itself (owner rule: off-path rules are not walk rules)",
+          "IGN Géoplateforme protected-area layers (PatriNat: national parks, nature reserves, biotope orders, biological reserves, Natura 2000): none on the line",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      waterSources: [
+        {
+          "km": 0.1,
+          "lat": 44.5449093,
+          "lng": 6.132303,
+          "osmId": "node/5012582054",
+          "label": "Drinking water mapped in Rambaud village"
+        }
+      ],
+      shadeCoverage: 31,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Just past the church the path climbs about 100 m along a steep slope to the bell tower: keep your dog close there","About 450 m of the loop is on the lanes of Rambaud, and it crosses the D106 twice: keep your dog close there","Little shade on the open marl slopes and hilltops: avoid hot summer afternoons and carry water for your dog"],
+      terrainType: "Village lanes, tracks and earth paths",
+      shadeDescription: "Mostly open: about a third of the loop runs under trees, mainly the climb from the stream to the Serre de l’Aigle; the hilltops and marl slopes are in the sun.",
+      terrainDescription: "A short family loop from the village of Rambaud, on its sunny plateau above Gap, up to the white bell tower on the Serre du Clocher, with a 360° view over the Gapençais mountains, down a path through the black marls, over a wooded stream and up to the picnic table on the Serre de l’Aigle.",
+      waterDescription: "Drinking water is mapped in Rambaud village near the start (km 0.1); none on the rest of the loop.",
+      dogNotes: "Drinking water in the village at the start. Keep your dog close on the steep stretch to the bell tower and on the village lanes.",
+      tips: "Park beside the town hall in Rambaud, 6 km from Gap by the D6 and D106: 2.8 km, 113 m up, about 1 h 30 as the board lists. The bell tower has viewing scopes and an orientation table. Best in spring and autumn; avoid hot summer afternoons.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Balcons de Rambaud (Communauté de communes Serre-Ponçon Val d’Avance)", url: "https://www.alpesrando.net/trek/17865" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.544619, lng: 6.131683, label: "Town hall car park, Rambaud, the board’s start" },
+      desc: "A short loop from Rambaud above Gap: up to the white bell tower on the Serre du Clocher for a 360° view, down through the black marls, over a wooded stream and round the Serre de l’Aigle back to the village. The board lists 2.8 km, 113 m of climb, 1 h 30."
+    },
+    'hautes-alpes-tour-du-bois': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 2, French Alps batch 4).
+      // Geotrek “Boucle”: the published distance, climb and time are for the whole loop.
+      // “Tour du Bois”, published by Communauté de communes Serre-Ponçon Val d’Avance, drawn on 25 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17978 (CD05 aggregator), public page alpesrando.net.
+      // Communes: La Bâtie-Vieille and Rambaud (no dog order found online; the 1955 national order is off-path only, so no dog line). No park, reserve or Natura 2000 site. Roads: about 2.4 km of quiet tarmac lanes (28%, mostly the Route de l’Hermitage), 200 m on the D6 (Route de Gap) into La Bâtie-Vieille and 20 m on the D106 in Rambaud (250 m tertiary in all, under the 300 m cut). No sac_scale on the line. The page warns of a short, steep and slippery black-marl descent below the bell tower: route note. Shares the bell-tower stretch with the Balcons de Rambaud. Geotrek "Boucle".
+      // The stored line follows the board’s own Geotrek line, 100% each way; it is a loop, as the board publishes it.
+      area: "La Bâtie-Vieille – L’Hermitage – Rambaud – Les Gays (Gapençais)",
+      distance: 8.7,
+      elevation: 242,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from La Bâtie-Vieille up through the fields to L’Hermitage, down through the forest on the GR 653D to Rambaud and its bell tower, then back by Les Gays and the Bois des Seigneurs, as the board publishes it (8.7 km, 242 m up, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the village car park (parking du bourg) in La Bâtie-Vieille, the board’s start.",
+        "sequence": "From the car park go to the Rue de la Mairie behind the information boards and walk 150 m up the road to the left to the start. Follow the signs for Notre-Dame-du-Laus, due south, on the farm track up through the fields towards the L’Hermitage crossroads. Where the farm track meets a track, follow it to the right. At the tarmac road go straight on along it towards the Puy Maurel telecom tower, as far as L’Hermitage. Carry on towards Rambaud on the same road and after 500 m leave it for a track going down into the forest (the GR 653D, a Way of St James). Walk through Rambaud: at the crossroads go past the fountain, turn right towards Les Gays and climb to the bell tower and its orientation table. Carry on along the ridge and take the path down through the black marls (short, steep and slippery). At the foot of the marl slope take the track to the left, north towards La Bâtie-Vieille. At the hamlet of Les Gays turn right towards La Bâtie-Vieille on a track that becomes a path through the Bois des Seigneurs. Walk through the first houses of La Bâtie-Vieille to the main road and straight on along it, with a view of the tower, back to the car park.",
+        "switches": "Up the road from the Rue de la Mairie; farm track south, signed Notre-Dame-du-Laus; right on the track; straight on along the tarmac road to L’Hermitage; after 500 m towards Rambaud, the forest track down (GR 653D); through Rambaud, past the fountain, right towards Les Gays; up to the bell tower; down the marl path; left on the track north; right at Les Gays through the Bois des Seigneurs; straight on along the main road to the car park.",
+        "steps": [
+          {
+            "text": "The village car park in La Bâtie-Vieille",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The farm track south through the fields, signed Notre-Dame-du-Laus",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Along the tarmac road to L’Hermitage, then the forest track down on the GR 653D",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Through Rambaud, past the fountain, up to the bell tower",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Down the short, steep black-marl path, then left on the track north",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Right at Les Gays, through the Bois des Seigneurs back to La Bâtie-Vieille",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Communauté de communes Serre-Ponçon Val d’Avance, Tour du Bois (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17978",
+            "authority": "Communauté de communes Serre-Ponçon Val d’Avance",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Rambaud and its bell tower, on the loop (Jean-François Azens on Wikimedia Commons, CC BY-SA 4.0), 2 January 2014, 4 m from the line.",
+        route: "Official loop of 8.7 km from Village car park, La Bâtie-Vieille, as Communauté de communes Serre-Ponçon Val d’Avance publishes it; the stored line is drawn on 25 OSM ways along the board’s published line, 8.7 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: from La Bâtie-Vieille on the farm track signed Notre-Dame-du-Laus to L’Hermitage, down the GR 653D through the forest to Rambaud and up to its bell tower, then by Les Gays and the Bois des Seigneurs back to La Bâtie-Vieille (a PDIPR route).",
+        mapPoints: "Start at the board’s start; drinking water at km 4.8 (OSM nodes 5012582054).",
+        elevation: "Official 8.7 km loop, 242 m up and 238 m down, 2:30 h, Facile, between 900 m and 1,097 m (Communauté de communes Serre-Ponçon Val d’Avance, Geotrek record 17978 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes Serre-Ponçon Val d’Avance, Tour du Bois (Hautes-Alpes Rando, Geotrek record 17978)",
+          "Communes of La Bâtie-Vieille and Rambaud: no dog order found online (searched 28 November 2026). The national order of 16 March 1955 on straying dogs concerns woods and fields off the paths only, so it sets no rule for the walk itself (owner rule: off-path rules are not walk rules)",
+          "IGN Géoplateforme protected-area layers (PatriNat: national parks, nature reserves, biotope orders, biological reserves, Natura 2000): none on the line",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      waterSources: [
+        {
+          "km": 4.8,
+          "lat": 44.5449093,
+          "lng": 6.132303,
+          "osmId": "node/5012582054",
+          "label": "Drinking water mapped in Rambaud village"
+        }
+      ],
+      shadeCoverage: 20,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Below the bell tower of Rambaud the path drops down a short, steep and slippery black-marl slope, as the board warns: take it slowly, keep your dog close and avoid it after rain","About 2.4 km of the loop is on quiet tarmac lanes, and the last 200 m into La Bâtie-Vieille is on the D6: keep your dog close beside you there","Little shade on the fields and lanes: avoid hot summer afternoons and carry water for your dog"],
+      terrainType: "Farm tracks, quiet lanes and forest paths",
+      shadeDescription: "Mostly open: only about a fifth of the loop is under trees, on the forest track down to Rambaud and in the Bois des Seigneurs; the fields and lanes are in the sun.",
+      terrainDescription: "A country loop between two hill villages above Gap: up farm tracks through the fields of La Bâtie-Vieille with views of the Vieux Chaillol and the Céüse cliffs, down a forest track on the GR 653D to Rambaud and its white bell tower, down a short black-marl slope and back by the hamlet of Les Gays and the Bois des Seigneurs.",
+      waterDescription: "Drinking water is mapped in Rambaud village, about halfway round (km 4.8); none on the rest of the loop, so carry water for your dog.",
+      dogNotes: "Drinking water in Rambaud, about halfway round. Keep your dog close beside you on the D6 at the end and on the steep, slippery marl path below the bell tower.",
+      tips: "Park at the village car park in La Bâtie-Vieille, 8 km from Gap by the D6: 8.7 km, 242 m up, about 2 h 30 as the board lists. Wear shoes with a good grip for the short marl descent below Rambaud’s bell tower, and avoid it after rain. Best in spring and autumn.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Tour du Bois (Communauté de communes Serre-Ponçon Val d’Avance)", url: "https://www.alpesrando.net/trek/17978" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.554088, lng: 6.161286, label: "Village car park, La Bâtie-Vieille, the board’s start" },
+      desc: "A country loop above Gap from La Bâtie-Vieille: up through the fields to L’Hermitage, down a forest track to Rambaud and its bell tower, down a short, steep marl slope and back through the Bois des Seigneurs. The board lists 8.7 km, 242 m of climb, 2 h 30."
+    },
+    'hautes-alpes-hameaux-de-vallouise': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 2, French Alps batch 4).
+      // Geotrek “Boucle”: the published distance, climb and time are for the whole loop.
+      // “À la découverte des hameaux de Vallouise et Pelvoux”, published by Communauté de communes du Pays des Écrins, drawn on 69 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17659 (CD05 aggregator), public page alpesrando.net.
+      // Commune: Vallouise-Pelvoux (alpage lead orders not on this line; no dog line). Écrins aire d’adhésion only. Roads: about 2.2 km of village lanes and service roads (20%) and 120 m on the D994E (secondary) in two crossings the page marks “prudence”. OSM mountain_hiking (T2) 910 m of 10.9 km: caution line. The page’s advice says parts of the loop can be walked on their own (a shortcut down by Pra Peyron): the stored line is the full published loop. Geotrek "Boucle".
+      // The stored line follows the board’s own Geotrek line, 99.9% of it within 25 m and 100% the other way; it is a loop, as the board publishes it, starting about 50 m from the Maison du Parc where OSM has no way for the board’s first few metres.
+      area: "Vallouise – Les Parchers – La Casse – Rif Paulin – Le Poët (Vallouise-Pelvoux)",
+      distance: 11,
+      elevation: 351,
+      hours: '5.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Maison du Parc in Vallouise along the Gyronde to Le Grand Parcher, up through the hamlets of Le Petit Parcher and La Casse, along the canal past the Rif Paulin to Le Poët in Pelvoux, and back down the Gyr to Vallouise, as the board publishes it (11 km, 351 m up, 5:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Maison du Parc car park in Vallouise, the board’s start; the drawn line begins about 50 m from it, where the path leaves the road.",
+        "sequence": "From the Maison du Parc follow the road towards Puy-Saint-Vincent, then take the path on the left for Les Parchers and keep following that direction. The track runs above the Gyronde and reaches a bridge below the hamlet of Le Grand Parcher. Cross the bridge, then cross the D994E with care and walk up the little road into the hamlet. A little above the chapel take a path on the left to Le Petit Parcher, follow the road to the right for a short way, then take the path for La Casse. At La Casse climb to the top of the houses and take the path to the Rocher Pointu. Further on keep straight on towards Rif Paulin and Pelvoux – Le Sarret, cross the Rif Paulin torrent above a weir and carry on along the canal. Go down towards Pelvoux – Le Poët. Below the hamlet cross the Juliane torrent by a little road and go down to the D994E. Cross the D994E with care onto the track opposite, which joins the Gyr. Stay on the left bank and follow the track to Vallouise, then cross the Gyr to the right bank and keep along it past the campsite back to the Maison du Parc. Waymarks: a green dot and a white dot.",
+        "switches": "Road towards Puy-Saint-Vincent, then the path on the left for Les Parchers; over the bridge below Le Grand Parcher, across the D994E, up into the hamlet; left above the chapel to Le Petit Parcher; right on the road, then the path to La Casse; from the top of La Casse towards the Rocher Pointu; straight on for Rif Paulin and Pelvoux – Le Sarret; along the canal; down to Pelvoux – Le Poët; over the Juliane, across the D994E onto the track to the Gyr; left bank to Vallouise, over the Gyr, past the campsite to the Maison du Parc.",
+        "steps": [
+          {
+            "text": "The Maison du Parc in Vallouise, then the path on the left for Les Parchers",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Over the Gyronde bridge, across the D994E with care, up past the chapel of Le Grand Parcher",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Le Petit Parcher and La Casse, then the path towards the Rocher Pointu",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Across the Rif Paulin torrent and along the canal",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Down to Le Poët, over the Juliane and across the D994E with care",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Along the Gyr back to Vallouise and the Maison du Parc",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Communauté de communes du Pays des Écrins, À la découverte des hameaux de Vallouise et Pelvoux (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17659",
+            "authority": "Communauté de communes du Pays des Écrins",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel at Le Grand Parcher, on the loop (Malorcng on Wikimedia Commons, CC BY-SA 4.0), 18 August 2014, 8 m from the line.",
+        route: "Official loop of 11 km from the Maison du Parc in Vallouise, as the Communauté de communes du Pays des Écrins publishes it; the stored line is drawn on 69 OSM ways along the board’s published line, 10.9 km, with 99.9% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line. It begins about 50 m from the board’s start, where the path leaves the road below the Maison du Parc: OSM has no way for the board’s first few metres.",
+        routeNumbers: "No route number: the loop waymarked with a green dot and a white dot, from the Maison du Parc in Vallouise to Les Parchers, La Casse, the Rif Paulin, Le Poët and back along the Gyr.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.2 (OSM nodes 10716069831).",
+        elevation: "Official 11 km loop, 351 m up and down, 5:30 h, Facile, between 1,121 m and 1,323 m (Communauté de communes du Pays des Écrins, Geotrek record 17659 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes du Pays des Écrins, À la découverte des hameaux de Vallouise et Pelvoux (Hautes-Alpes Rando, Geotrek record 17659)",
+          "Commune of Vallouise-Pelvoux: its lead orders (2024-096, 2025-047) cover named alpages (Eychauda, Jas Lacroix, Puy-Aillaud, Coul, Ailefroide), none of them on this valley-floor line, and order 2017-91 forbids dogs roaming free in public spaces, which is no rule for a dog walked by its owner. The national order of 16 March 1955 on straying dogs concerns woods and fields off the paths only, so it sets no rule for the walk itself (owner rule: off-path rules are not walk rules)",
+          "IGN Géoplateforme protected-area layers (PatriNat): the whole line lies in the outer area (aire d’adhésion) of the Écrins National Park, which has no dog rule; no national park core, nature reserve, biotope order or Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (69 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      waterSources: [
+        {
+          "km": 3.2,
+          "lat": 44.8326209,
+          "lng": 6.5125349,
+          "osmId": "node/10716069831",
+          "label": "Drinking water mapped at Le Grand Parcher"
+        }
+      ],
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The loop crosses the D994E twice, at Le Grand Parcher and below Le Poët, as the board warns: keep your dog close beside you and cross with care","About 2.2 km of the loop is on village lanes and service roads in the hamlets: keep your dog close there","About 900 m of mountain path (T2) between La Casse and the Rif Paulin is narrower and stony: keep your dog close and watch its footing","The path follows an irrigation canal and crosses the Rif Paulin and Juliane torrents: keep your dog out of the water and the current"],
+      terrainType: "Valley tracks, hamlet lanes and paths",
+      shadeDescription: "About half in shade: the tracks along the Gyronde and the Gyr and the climb above La Casse run under trees; the hamlets and meadows are in the sun.",
+      terrainDescription: "A long, easy loop on old paths between the hamlets of the Vallouise valley below the Écrins: along the Gyronde to Le Grand Parcher and its chapel, up through Le Petit Parcher and La Casse, along an irrigation canal past the Rif Paulin to Le Poët in Pelvoux, and back down the Gyr to Vallouise.",
+      waterDescription: "Drinking water is mapped at Le Grand Parcher (km 3.2), and the walk passes several torrents; carry water for your dog on the rest of the loop.",
+      dogNotes: "Drinking water at Le Grand Parcher, about a third of the way round. Keep your dog close beside you to cross the D994E twice, and out of the canal and torrents.",
+      tips: "Park at the Maison du Parc in Vallouise, 9 km from L’Argentière-la-Bessée by the D994E: 11 km, 351 m up, about 5 h 30 as the board lists, a generous time for an easy loop. Follow the green and white dot waymarks; close every gate and keep to the path through the meadows. Best from late spring to autumn.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, À la découverte des hameaux de Vallouise et Pelvoux (Communauté de communes du Pays des Écrins)", url: "https://www.alpesrando.net/trek/17659" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.839477, lng: 6.492545, label: "Maison du Parc car park, Vallouise, the board’s start" },
+      desc: "A long, easy loop on old paths between the hamlets of Vallouise and Pelvoux below the Écrins: along the Gyronde to the chapel of Le Grand Parcher, up through La Casse, along a canal past the Rif Paulin to Le Poët and back down the Gyr. The board lists 11 km, 351 m of climb, 5 h 30."
+    },
+    'hautes-alpes-lac-de-roue': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 2, French Alps batch 4).
+      // Geotrek “Boucle”: the published distance, climb and time are for the whole loop.
+      // “Arvieux – Belvédères du lac de Roue”, published by Parc naturel régional du Queyras, drawn on 24 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 19967 (CD05 aggregator), public page alpesrando.net.
+      // Commune: Arvieux (PNR Queyras: commune orders require a lead on all alpages, régime-forestier forests and near herds, quoted on this record’s own page → lead line). N2000 SICs Rochebrune – Izoard – Vallée de la Cerveyrette and Steppique Durancien et Queyrassin (no walker rule). Roads: 240 m of lane in Les Maisons (4%), no main road. OSM hiking 580 m. The board’s own line walks the pastoral track up and down (lollipop, 73% walked twice; the drawn line 74%). The page warns of guard dogs with the herds. Geotrek "Boucle".
+      // The stored line follows the board’s own Geotrek line, 100% of it within 25 m and 99.4% the other way; like the board’s line it walks the track up and back down, with the loop round the lake and the belvederes at the top.
+      area: "Les Maisons – Lac de Roue – belvederes over Fort-Queyras (Arvieux, Queyras)",
+      distance: 5.8,
+      elevation: 196,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from the hamlet of Les Maisons in Arvieux: up the pastoral track to the Lac de Roue, round the lake and along the path to two belvederes over Fort-Queyras and the Guil valley, then back down the same track, as the board publishes it (5.8 km, 196 m up, 1:30 h). Most of the walk is the track, walked up and down.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the hamlet of Les Maisons, Arvieux, reached from the D902 by the D502, the board’s start.",
+        "sequence": "Walk through the hamlet, then take the pastoral track straight up to the lake; benches along the way look over Villargaudin. At the Lac de Roue go round it to the left and soon join the GR. Leave the GR to the right for the first belvedere, which looks down on Fort-Queyras, and carry on along the path to the second belvedere. Come back to the junction with the track and go down it to the hamlet car park.",
+        "switches": "Through the hamlet onto the pastoral track up to the lake; round the lake to the left onto the GR; right off the GR to the first belvedere over Fort-Queyras; on along the path to the second belvedere; back to the track and down to Les Maisons.",
+        "steps": [
+          {
+            "text": "The car park of Les Maisons, Arvieux",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The pastoral track up to the Lac de Roue, with benches over Villargaudin",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Round the lake to the left and onto the GR",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Right off the GR to the belvedere over Fort-Queyras, then on to the second belvedere",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back to the track and down to Les Maisons",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Parc naturel régional du Queyras, Arvieux – Belvédères du lac de Roue (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19967",
+            "authority": "Parc naturel régional du Queyras",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lac de Roue and its shore path in autumn (TouN on Wikimedia Commons, CC BY-SA 4.0), 29 October 2021, 5 m from the line.",
+        route: "Official loop of 5.8 km from Les Maisons car park, Arvieux, as Parc naturel régional du Queyras publishes it; the stored line is drawn on 24 OSM ways along the board’s published line, 5.9 km, with 100% of the board’s line within 25 m of it and 99.4% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: the pastoral track from Les Maisons to the Lac de Roue, round the lake on the left and a short stretch of the GR, the path to the two belvederes over Fort-Queyras, then back down the track.",
+        mapPoints: "Start at the board’s start; drinking water at km 5.7 (OSM nodes 3270452423).",
+        elevation: "Official 5.8 km, 196 m up and 195 m down, 1:30 h, Très facile, between 1,684 m and 1,851 m (Parc naturel régional du Queyras, Geotrek record 19967 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Queyras, Arvieux – Belvédères du lac de Roue (Hautes-Alpes Rando, Geotrek record 19967)",
+          "Parc naturel régional du Queyras, on its Geotrek records (Hautes-Alpes Rando, e.g. “Arvieux – Belvédères du lac de Roue”, record 19967): on the park’s territory dogs are regulated by municipal orders, which oblige owners to keep their dogs on a lead on all alpine pastures (alpages), in all forests under the forest regime (forêts soumises au régime forestier) and near herds",
+          "IGN Géoplateforme protected-area layers (PatriNat): the line lies in the Parc naturel régional du Queyras and crosses the Natura 2000 sites Rochebrune – Izoard – Vallée de la Cerveyrette and Steppique Durancien et Queyrassin (no walker rule); no national park, nature reserve or biotope order",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      waterSources: [
+        {
+          "km": 5.7,
+          "lat": 44.7629528,
+          "lng": 6.7494924,
+          "osmId": "node/3270452423",
+          "label": "Drinking water mapped in the hamlet of Les Maisons"
+        }
+      ],
+      shadeCoverage: 27,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["This is a pastoral area: sheep or cows graze around the lake in summer, guarded by protection dogs (patous). If they come to you, stop, keep your dog on a short lead and calm, wait, then walk on slowly round the herd","Most of the walk is a pastoral track that farm vehicles also use: keep your dog close","Little shade on the track: start early on hot days and carry water for your dog"],
+      terrainType: "Pastoral track and lakeside path",
+      shadeDescription: "Mostly open: about a quarter of the walk is under the larches round the lake and along the belvedere path; the pastoral track is in the sun.",
+      terrainDescription: "An easy family walk in the Queyras from the hamlet of Les Maisons up a pastoral track, with benches looking over Villargaudin, to the Lac de Roue in its larch wood, round the lake and along a stretch of the GR 5 to two belvederes high above Fort-Queyras and the glacial steps of the Guil valley, then back down the same track.",
+      waterDescription: "Drinking water is mapped in the hamlet of Les Maisons at the end of the walk (km 5.7); none on the way up, so carry water for your dog.",
+      dogNotes: "Keep your dog on a lead on the alpine pastures, in the public forests and near any herd: the Queyras park’s communes require it by municipal order, and this walk runs through pasture and forest almost all the way. Protection dogs (patous) guard the herds here: if they come to you, stop, keep your dog calm, wait, then walk slowly round the herd. Drinking water in Les Maisons at the end.",
+      tips: "Park at the hamlet car park of Les Maisons in Arvieux (D902, then the D502): 5.8 km, 196 m up, about 1 h 30 as the board lists. Lovely in October when the larches turn gold. Keep your dog on a lead on the pastures and in the forest.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Arvieux – Belvédères du lac de Roue (Parc naturel régional du Queyras)", url: "https://www.alpesrando.net/trek/19967" },
+        { label: "Hautes-Alpes Rando, Arvieux – Belvédères du lac de Roue: the Queyras park’s dog rule (municipal orders)", url: "https://www.alpesrando.net/trek/19967" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.763689, lng: 6.748663, label: "Les Maisons car park, Arvieux, the board’s start" },
+      desc: "An easy Queyras walk from the hamlet of Les Maisons in Arvieux up a pastoral track to the larch-ringed Lac de Roue and on to two belvederes over Fort-Queyras and the Guil valley, then back down the same track. The board lists 5.8 km, 196 m of climb, 1 h 30."
+    },
+    'hautes-alpes-lac-de-souliers': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 2, French Alps batch 4).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back.
+      // “Arvieux – Lac de Souliers”, published by Parc naturel régional du Queyras, drawn on 7 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17610 (CD05 aggregator), public page alpesrando.net.
+      // Communes: Arvieux and Château-Ville-Vieille (PNR Queyras: commune orders require a lead on all alpages, régime-forestier forests and near herds; the park’s text is on its record 19967, not on this page → lead line, cited from 19967). N2000 SIC Rochebrune – Izoard – Vallée de la Cerveyrette (no walker rule). Roads: the walk starts by crossing the D902 (Izoard road, 20 m), which the page says to cross “prudemment”: hazard line. OSM mountain_hiking (T2) 4.85 km of 4.87 km: caution line. Geotrek "Aller-retour": the published figures include the return.
+      // The stored line follows the board’s own Geotrek line, 100% each way; it is walked out and back the same way, as the board publishes it.
+      area: "Casse Déserte – Bois Noir – Le Vallon – Lac de Souliers (Arvieux, Queyras)",
+      distance: 4.8,
+      elevation: 279,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the Casse Déserte car park on the Izoard road across the D902, through the Bois Noir forest to Le Vallon and up the open pasture to the Lac de Souliers under the Pic de Rochebrune, and back, as the board publishes it (4.8 km, 279 m up and down, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Casse Déserte car park on the D902, 8 km north of Arvieux and 2 km below the Col d’Izoard, the board’s start.",
+        "sequence": "From the car park cross the D902 with care and take the path opposite, which runs into the forest for 1.4 km. At the point called Le Vallon (2,340 m) you leave the trees: keep left at the fork and follow the path on its steady climb to the Lac de Souliers (2,492 m). With your back to the lake, turn round and come back the same way.",
+        "switches": "Across the D902 onto the path opposite; 1.4 km through the forest to Le Vallon; left at the fork; up the path to the lake; back the same way.",
+        "steps": [
+          {
+            "text": "The Casse Déserte car park on the D902",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Across the D902 with care onto the path into the forest",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Le Vallon (2,340 m): out of the trees, left at the fork",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The steady climb to the Lac de Souliers (2,492 m)",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back the same way to the car park",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Parc naturel régional du Queyras, Arvieux – Lac de Souliers (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17610",
+            "authority": "Parc naturel régional du Queyras",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lac de Souliers and its shore path (beket on Mapillary, CC BY-SA 4.0), 20 July 2025, 24 m from the line.",
+        route: "Official 4.8 km there and back from Casse Déserte car park, D902 (Col d’Izoard road), as Parc naturel régional du Queyras publishes it; the stored line is drawn on 7 OSM ways along the board’s published line, 4.9 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: from the Casse Déserte car park across the D902, the path through the forest to Le Vallon, left at the fork up to the Lac de Souliers, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.8 km there and back, 279 m up and down, 2:00 h, Facile, between 2,213 m and 2,491 m (Parc naturel régional du Queyras, Geotrek record 17610 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Queyras, Arvieux – Lac de Souliers (Hautes-Alpes Rando, Geotrek record 17610)",
+          "Parc naturel régional du Queyras, on its Geotrek records (Hautes-Alpes Rando, e.g. “Arvieux – Belvédères du lac de Roue”, record 19967): on the park’s territory dogs are regulated by municipal orders, which oblige owners to keep their dogs on a lead on all alpine pastures (alpages), in all forests under the forest regime (forêts soumises au régime forestier) and near herds. The rule is the park’s and covers this walk’s communes (Arvieux, Château-Ville-Vieille); this walk’s own page does not repeat it",
+          "IGN Géoplateforme protected-area layers (PatriNat): the line lies in the Parc naturel régional du Queyras and in the Natura 2000 site Rochebrune – Izoard – Vallée de la Cerveyrette (no walker rule); no national park, nature reserve or biotope order",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk starts by crossing the D902, the Col d’Izoard road, busy with cars, motorbikes and cyclists in summer: keep your dog on a short lead and cross with care, as the board says","Almost all of it is mountain path (T2) up to about 2,490 m, stony in places: keep your dog close and watch its footing","Sheep or cows graze the pastures round the lake in summer, often with protection dogs (patous): keep your dog on a lead and calm and go round the herd","Little shade above the forest and no water on the way: start early on hot days and carry water for your dog"],
+      terrainType: "Mountain path",
+      shadeDescription: "About a third in shade: the first 1.4 km runs through the Bois Noir; above Le Vallon the path crosses open alpine pasture.",
+      terrainDescription: "A gentle high-mountain walk from the lunar screes of the Casse Déserte on the Izoard road, through the Bois Noir with its wind-twisted pines, onto the alpine meadows and up to the Lac de Souliers at about 2,490 m, under the Pic de Rochebrune, and back the same way.",
+      waterDescription: "No drinking water is mapped on the line: carry enough for you and your dog.",
+      dogNotes: "Keep your dog on a lead on the alpine pastures, in the public forests and near any herd: the Queyras park’s communes require it by municipal order, and this walk runs through pasture and forest almost all the way. Cross the D902 at the start with your dog on a short lead. No water on the way: carry enough for your dog.",
+      tips: "Park at the Casse Déserte car park on the D902, 2 km below the Col d’Izoard: 4.8 km there and back, 279 m up and down, about 2 h as the board lists. The Izoard road is closed in winter; go from June to October.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Arvieux – Lac de Souliers (Parc naturel régional du Queyras)", url: "https://www.alpesrando.net/trek/17610" },
+        { label: "Hautes-Alpes Rando, Arvieux – Belvédères du lac de Roue: the Queyras park’s dog rule (municipal orders)", url: "https://www.alpesrando.net/trek/19967" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.807346, lng: 6.736049, label: "Casse Déserte car park, D902 (Col d’Izoard road), the board’s start" },
+      desc: "From the Casse Déserte on the Izoard road through the twisted pines of the Bois Noir and up the alpine meadows to the Lac de Souliers under the Pic de Rochebrune, and back the same way. The board lists 4.8 km there and back, 279 m up and down, 2 h."
     }
   };
 
