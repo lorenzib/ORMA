@@ -2303,6 +2303,31 @@
       "name": "Lac de Souliers from the Casse Déserte",
       "slug": "lac-de-souliers-from-the-casse-deserte",
       "gloss": "through twisted pines to a high lake under the Pic de Rochebrune"
+    },
+    "hautes-alpes-lac-des-beraudes": {
+      "name": "Lac des Béraudes from Laval",
+      "slug": "lac-des-beraudes-from-laval",
+      "gloss": "a steep, zigzagging mountain path from the head of the Clarée valley up to a turquoise lake under the Béraudes ridge, and back"
+    },
+    "hautes-alpes-lac-des-chiens": {
+      "name": "Lac des Chiens from Le Bourget",
+      "slug": "lac-des-chiens-from-le-bourget",
+      "gloss": "an easy path and pasture track from the hamlet of Le Bourget above Cervières to a small high lake with open views, and back"
+    },
+    "hautes-alpes-clos-raffin": {
+      "name": "Clos Raffin loop from Le Chazelet",
+      "slug": "clos-raffin-loop-from-le-chazelet",
+      "gloss": "a short loop on wide pasture tracks from Le Chazelet above La Grave to the restored hamlet of Clos Raffin, facing the Meije"
+    },
+    "hautes-alpes-forts-dauphin-trois-tetes": {
+      "name": "Fort Dauphin and Fort des Trois Têtes from La Vachette",
+      "slug": "fort-dauphin-and-fort-des-trois-tetes-from-la-vachette",
+      "gloss": "a wide forest track through the Bois de l’Infernet from La Vachette to Briançon’s Fort Dauphin and Fort des Trois Têtes, and back"
+    },
+    "hautes-alpes-laval-drayeres": {
+      "name": "Laval to the Refuge des Drayères",
+      "slug": "laval-to-the-refuge-des-drayeres",
+      "gloss": "a gentle loop up the head of the Clarée valley on the stony track to the Drayères hut, and back on a little riverside path"
     }
   }
 }

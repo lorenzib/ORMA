@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T11:46:48.779Z",
+  "generatedAt": "2026-11-30T12:01:01.429Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -463,8 +463,8 @@
       "optional": []
     },
     "frenchalps": {
-      "trailCount": 15,
-      "trails": "data/regions/frenchalps-trails.js?v=fde3a8d5fe81",
+      "trailCount": 20,
+      "trails": "data/regions/frenchalps-trails.js?v=f11a13f04b06",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=b3157e8f3310",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=8ed739df2c4d",
@@ -480,7 +480,12 @@
         "hautes-alpes-tour-du-bois": "data/trail-details/hautes-alpes-tour-du-bois.js?v=858ab786a864",
         "hautes-alpes-hameaux-de-vallouise": "data/trail-details/hautes-alpes-hameaux-de-vallouise.js?v=b1b2c0adef09",
         "hautes-alpes-lac-de-roue": "data/trail-details/hautes-alpes-lac-de-roue.js?v=e49577268901",
-        "hautes-alpes-lac-de-souliers": "data/trail-details/hautes-alpes-lac-de-souliers.js?v=f4b5626f348b"
+        "hautes-alpes-lac-de-souliers": "data/trail-details/hautes-alpes-lac-de-souliers.js?v=f4b5626f348b",
+        "hautes-alpes-lac-des-beraudes": "data/trail-details/hautes-alpes-lac-des-beraudes.js?v=ee38a7e31bb0",
+        "hautes-alpes-lac-des-chiens": "data/trail-details/hautes-alpes-lac-des-chiens.js?v=54d5f47439d1",
+        "hautes-alpes-clos-raffin": "data/trail-details/hautes-alpes-clos-raffin.js?v=dad5ef97ff9c",
+        "hautes-alpes-forts-dauphin-trois-tetes": "data/trail-details/hautes-alpes-forts-dauphin-trois-tetes.js?v=b42b20c78d60",
+        "hautes-alpes-laval-drayeres": "data/trail-details/hautes-alpes-laval-drayeres.js?v=911245cf3e29"
       },
       "water": "data/regions/frenchalps-water.geojson",
       "hutsBars": "data/regions/frenchalps-huts-bars.geojson",
@@ -1155,6 +1160,11 @@
     "hautes-alpes-hameaux-de-vallouise": "frenchalps",
     "hautes-alpes-lac-de-roue": "frenchalps",
     "hautes-alpes-lac-de-souliers": "frenchalps",
+    "hautes-alpes-lac-des-beraudes": "frenchalps",
+    "hautes-alpes-lac-des-chiens": "frenchalps",
+    "hautes-alpes-clos-raffin": "frenchalps",
+    "hautes-alpes-forts-dauphin-trois-tetes": "frenchalps",
+    "hautes-alpes-laval-drayeres": "frenchalps",
     "lario-brunate-e-le-sue-chiese": "lombardy",
     "lario-pognana-lario-e-le-sculture-simposio": "lombardy",
     "lario-alla-ricerca-di-un-panorama-unico": "lombardy",
@@ -1873,6 +1883,11 @@
     "hautes-alpes-hameaux-de-vallouise": "hamlets-of-vallouise-and-pelvoux",
     "hautes-alpes-lac-de-roue": "lac-de-roue-belvederes-from-arvieux",
     "hautes-alpes-lac-de-souliers": "lac-de-souliers-from-the-casse-deserte",
+    "hautes-alpes-lac-des-beraudes": "lac-des-beraudes-from-laval",
+    "hautes-alpes-lac-des-chiens": "lac-des-chiens-from-le-bourget",
+    "hautes-alpes-clos-raffin": "clos-raffin-loop-from-le-chazelet",
+    "hautes-alpes-forts-dauphin-trois-tetes": "fort-dauphin-and-fort-des-trois-tetes-from-la-vachette",
+    "hautes-alpes-laval-drayeres": "laval-to-the-refuge-des-drayeres",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2461,6 +2476,11 @@
     "hamlets-of-vallouise-and-pelvoux": "hautes-alpes-hameaux-de-vallouise",
     "lac-de-roue-belvederes-from-arvieux": "hautes-alpes-lac-de-roue",
     "lac-de-souliers-from-the-casse-deserte": "hautes-alpes-lac-de-souliers",
+    "lac-des-beraudes-from-laval": "hautes-alpes-lac-des-beraudes",
+    "lac-des-chiens-from-le-bourget": "hautes-alpes-lac-des-chiens",
+    "clos-raffin-loop-from-le-chazelet": "hautes-alpes-clos-raffin",
+    "fort-dauphin-and-fort-des-trois-tetes-from-la-vachette": "hautes-alpes-forts-dauphin-trois-tetes",
+    "laval-to-the-refuge-des-drayeres": "hautes-alpes-laval-drayeres",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

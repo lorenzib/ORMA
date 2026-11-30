@@ -4393,6 +4393,46 @@
       "quote": "4,8 km · 2h · +279 m / -279 m · Aller-retour · Facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-28T23:30:00.000Z"
+    },
+    "hautes-alpes-lac-des-beraudes": {
+      "url": "https://www.alpesrando.net/trek/19679",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Lac des Beraudes",
+      "quote": "Départ : Parking de Laval · Aller-retour · Distance : 4,4 km · Dénivelé positif : 475 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T12:00:00.000Z"
+    },
+    "hautes-alpes-lac-des-chiens": {
+      "url": "https://www.alpesrando.net/trek/19820",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Lac des Chiens",
+      "quote": "Départ : Le Bourget · Aller-retour · Distance : 3,3 km · Dénivelé positif : 163 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T12:00:00.000Z"
+    },
+    "hautes-alpes-clos-raffin": {
+      "url": "https://www.alpesrando.net/trek/19727",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Petite boucle de Clos Raffin",
+      "quote": "Départ : Parking du Chazelet · Boucle · Distance : 3,6 km · Dénivelé positif : 138 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T12:00:00.000Z"
+    },
+    "hautes-alpes-forts-dauphin-trois-tetes": {
+      "url": "https://www.alpesrando.net/trek/19816",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Fort des Trois Têtes et Fort Dauphin depuis La Vachette",
+      "quote": "Départ : La Vachette · Aller-retour · Distance : 7,6 km · Dénivelé positif : 191 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T12:00:00.000Z"
+    },
+    "hautes-alpes-laval-drayeres": {
+      "url": "https://www.alpesrando.net/trek/19895",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Petite boucle de Laval aux Drayères",
+      "quote": "Départ : Laval · Boucle · Distance : 6,2 km · Dénivelé positif : 171 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T12:00:00.000Z"
     }
   }
 }
