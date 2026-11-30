@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T13:24:37.652Z",
+  "generatedAt": "2026-11-30T13:53:37.771Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -394,8 +394,8 @@
       "optional": []
     },
     "savoy": {
-      "trailCount": 63,
-      "trails": "data/regions/savoy-trails.js?v=d52bf8d8e7f1",
+      "trailCount": 64,
+      "trails": "data/regions/savoy-trails.js?v=625c0c355ccc",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
@@ -458,8 +458,9 @@
         "isere-de-st-pierre-dentremont-a-corbel": "data/trail-details/isere-de-st-pierre-dentremont-a-corbel.js?v=91ad1a479647",
         "savoie-boucle-de-la-fullie": "data/trail-details/savoie-boucle-de-la-fullie.js?v=b8a717e860c8",
         "savoie-croix-du-nivolet": "data/trail-details/savoie-croix-du-nivolet.js?v=9eeae823c750",
-        "haute-savoie-charmes-de-seythenex": "data/trail-details/haute-savoie-charmes-de-seythenex.js?v=03e4c07d07f0",
-        "savoie-montbenoit-par-la-barme": "data/trail-details/savoie-montbenoit-par-la-barme.js?v=85e4b50c0dbc"
+        "haute-savoie-charmes-de-seythenex": "data/trail-details/haute-savoie-charmes-de-seythenex.js?v=12b53dd637f3",
+        "savoie-montbenoit-par-la-barme": "data/trail-details/savoie-montbenoit-par-la-barme.js?v=85e4b50c0dbc",
+        "savoie-lac-des-cerces-trois-lacs": "data/trail-details/savoie-lac-des-cerces-trois-lacs.js?v=15a1204b105d"
       },
       "water": "data/regions/savoy-water.geojson",
       "hutsBars": "data/regions/savoy-huts-bars.geojson",
@@ -1161,6 +1162,7 @@
     "savoie-croix-du-nivolet": "savoy",
     "haute-savoie-charmes-de-seythenex": "savoy",
     "savoie-montbenoit-par-la-barme": "savoy",
+    "savoie-lac-des-cerces-trois-lacs": "savoy",
     "isere-circuit-pedestre-alpage-des-cloutons": "frenchalps",
     "isere-la-vallee-de-la-gresse": "frenchalps",
     "isere-le-canal-de-clelles": "frenchalps",
@@ -1924,6 +1926,7 @@
     "savoie-croix-du-nivolet": "croix-du-nivolet-along-the-ridge-from-la-feclaz",
     "haute-savoie-charmes-de-seythenex": "les-charmes-de-seythenex-loop",
     "savoie-montbenoit-par-la-barme": "montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny",
+    "savoie-lac-des-cerces-trois-lacs": "lac-des-cerces-and-the-three-lakes-from-plan-lachat",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2529,6 +2532,7 @@
     "croix-du-nivolet-along-the-ridge-from-la-feclaz": "savoie-croix-du-nivolet",
     "les-charmes-de-seythenex-loop": "haute-savoie-charmes-de-seythenex",
     "montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny": "savoie-montbenoit-par-la-barme",
+    "lac-des-cerces-and-the-three-lakes-from-plan-lachat": "savoie-lac-des-cerces-trois-lacs",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

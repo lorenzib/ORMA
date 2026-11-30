@@ -7302,6 +7302,22 @@
         "highPoint": 1517
       }
     },
+    "savoie-lac-des-cerces-trois-lacs": {
+      "highPoint": 2574,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2574
+      }
+    },
     "savoie-montbenoit-par-la-barme": {
       "highPoint": 676,
       "snow": {

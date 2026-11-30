@@ -7542,6 +7542,23 @@
       }
     },
     {
+      "id": "savoie-lac-des-cerces-trois-lacs",
+      "approvedReviewId": "commons-savoie-lac-des-cerces-trois-lacs-on-route",
+      "approvedAt": "2026-11-30T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-lac-des-cerces-path.jpg",
+        "heroImage": "images/trails/savoie-lac-des-cerces-path.jpg",
+        "imageAlt": "A pale gravel path along a grassy slope above a wide green valley with stony stream beds, under tall grey rock walls and a cloudy sky",
+        "imageCredit": "The high valley above Plan Lachat from the path, on the walk",
+        "imageCreditText": "The high valley above Plan Lachat from the path, on the walk by Nouill",
+        "imageCreator": "Nouill",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_la_Ponsonni%C3%A8re_4.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "savoie-montbenoit-par-la-barme",
       "approvedReviewId": "commons-savoie-montbenoit-par-la-barme-on-route",
       "approvedAt": "2026-11-30T16:00:00.000Z",

@@ -379,6 +379,7 @@
     'savoie-croix-du-nivolet': "Croix du Nivolet along the ridge from La Féclaz",
     'savoie-itineraire-poussette-de-belavoine': "Bel’Avoine road, Le Cernix to Paravy",
     'savoie-itineraire-poussette-des-chalets-brules': "Chalets Brûlés pasture track, Crest-Voland",
+    'savoie-lac-des-cerces-trois-lacs': "Lac des Cerces and the three lakes from Plan Lachat",
     'savoie-montbenoit-par-la-barme': "Montbenoit and La Barme loop from Saint-Pierre-d’Albigny",
     'savoie-promenade-confort-lac-et-barrage-de-saint-guerin': "Lac de Saint-Guérin shore path",
     'savoie-sentier-des-cretes-de-val-pelouse-refuge-de-la-perriere': "Val Pelouse crest path and Perrière refuge",

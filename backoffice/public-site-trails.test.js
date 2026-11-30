@@ -347,8 +347,10 @@ describe('the existing-site verification boundary',()=>{
     // above Aillon-le-Jeune, the Croix du Nivolet from La Féclaz, the
     // Charmes de Seythenex loop and Montbenoit above
     // Saint-Pierre-d’Albigny.
-    expect(catalogue).toHaveLength(603);
-    expect(currentSiteTrails(catalogue)).toHaveLength(601);
+    // Then 604 and 602 with one more Savoie walk from Rando Vanoise: the
+    // Lac des Cerces and three lakes loop from Plan Lachat above Valloire.
+    expect(catalogue).toHaveLength(604);
+    expect(currentSiteTrails(catalogue)).toHaveLength(602);
   });
 
   test('requires the artwork the public trail page needs',()=>{

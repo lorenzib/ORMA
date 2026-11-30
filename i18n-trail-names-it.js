@@ -451,6 +451,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "savoie-croix-du-nivolet": "Croix du Nivolet per le creste da La Féclaz",
   "savoie-itineraire-poussette-de-belavoine": "Strada di Bel’Avoine, da Le Cernix a Paravy",
   "savoie-itineraire-poussette-des-chalets-brules": "Pista d’alpeggio dei Chalets Brûlés, Crest-Voland",
+  "savoie-lac-des-cerces-trois-lacs": "Lac des Cerces e i tre laghi da Plan Lachat",
   "savoie-montbenoit-par-la-barme": "Anello di Montbenoit e La Barme da Saint-Pierre-d’Albigny",
   "savoie-promenade-confort-lac-et-barrage-de-saint-guerin": "Sentiero sulla riva del Lac de Saint-Guérin",
   "savoie-sentier-des-cretes-de-val-pelouse-refuge-de-la-perriere": "Sentiero di cresta di Val Pelouse e rifugio della Perrière",
