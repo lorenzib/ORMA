@@ -337,8 +337,11 @@ describe('the existing-site verification boundary',()=>{
     // Lac des Béraudes and Laval to the Refuge des Drayères in the Clarée,
     // Lac des Chiens above Cervières, Clos Raffin above La Grave and the
     // Fort Dauphin and Fort des Trois Têtes from La Vachette.
-    expect(catalogue).toHaveLength(591);
-    expect(currentSiteTrails(catalogue)).toHaveLength(589);
+    // Then 597 and 595 with six Turin valley walks (Balme, Giaveno ×2,
+    // Villar Focchiardo, Condove, Villar Dora) whose photo holds the 30 Nov
+    // Commons hunt cleared.
+    expect(catalogue).toHaveLength(597);
+    expect(currentSiteTrails(catalogue)).toHaveLength(595);
   });
 
   test('requires the artwork the public trail page needs',()=>{

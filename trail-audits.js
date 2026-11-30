@@ -76523,7 +76523,7 @@
       // the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website: “La foresta della Deiva”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
       // Commune: Sassello. Park: Parco naturale regionale del Beigua (Foresta Demaniale della Deiva), lead everywhere in the park. Natura 2000 (OSM, protect_class 97; listed on the park’s page): the loop crosses the special area of conservation IT1321313 Foresta della Deiva – Torrente Erro. Roads: none; the whole walk is the forest road (OSM track) and 300 m of service road. Grade T (Turistico) on the park’s page; no sac_scale on the line. The park’s GPX starts at Castello Bellavista, so the access road from the car park appears as an out-and-back at the start, and the 50 m spur to the villa as a short side trip; both are the park’s own line. Drawn 12.0 km against 13 km published (8%).
       // The stored line follows the board’s own line, 100% each way.
-      area: "Sassello",
+      area: "Sassello – Castello Bellavista – Passo Salmaceto (Foresta della Deiva)",
       distance: 13,
       elevation: 300,
       hours: '4',
@@ -77486,6 +77486,412 @@
       sideTrips: [{"km":2.92,"note":"Out to the Refuge des Drayères and back to the “Laval par la rive droite” sign, as the board’s directions say (“revenir sur vos pas”) and its own line goes."}],
       startPoint: { lat: 45.05937, lng: 6.525537, label: "The Laval car park at the head of the Clarée valley (Névache), the published start" },
       desc: "A gentle loop at the head of the Clarée valley up the stony track to the Refuge des Drayères and back on a little path beside the river: 6.2 km, 2 h as the Hautes Vallées tourist office lists."
+    },
+    'lanzo-balme-lago-afframont': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 6, Turin valleys; photo holds cleared on 30 November).
+      // Turismo Torino e Provincia on Outdooractive: “BALME Lago Afframont dal Villaggio Albaron”, drawn on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Balme (no commune dog rule found online: national rule). No park or Natura 2000 site. Roads: none; about 140 m of track and the rest path. OSM tags the whole path hiking (T1), but the board says the climb is steady and sustained all the way: steepness caution. Cows and goats graze the alp below the lake in summer. Out-and-back, as the board publishes it (6 km is the whole walk). Photo cleared by the 30 Nov Commons hunt (the lake shore is 17 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villaggio Albaron – Lago Afframont (Balme, Valli di Lanzo)",
+      distance: 6,
+      elevation: 597,
+      hours: '2.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way from Villaggio Albaron in Balme, up through beech wood and pastures to Lake Afframont, as the board publishes it (6 km in all, 597 m up, 2:55 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park in the big square opposite the Pian della Mussa bottling plant, where you turn left over the first bridge into Balme, and walk into Villaggio Albaron. The path starts to the left of the large building of the Albaron di Savoia restaurant.",
+        "sequence": "Take the wide path to the left of the restaurant building; after about 100 m turn left, cross a small stream and take the path on the right. After a small clearing the path enters a beech wood and starts to climb steadily, past the carved wooden figures of “L’agguato dei Briganti”. Higher up, ford a stream to the left, pass Alpe Roc Piat and climb through rhododendrons to the flat pasture of Alpe Pian Ciavanna and its old lake bed. A last steep pull leads to an alp and, just beyond, Lake Afframont. Come back the same way.",
+        "switches": "Wide path left of the Albaron di Savoia building; left after 100 m, over the stream, then right; beech wood and the wooden brigand figures; ford to the left; Alpe Roc Piat; Alpe Pian Ciavanna; last steep climb past the alp to Lake Afframont; back the same way.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, BALME Lago Afframont dal Villaggio Albaron (route description)",
+            "url": "https://www.outdooractive.com/it/r/805592692",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Lake Afframont, the end of the walk (Bort 83 at Italian Wikipedia on Wikimedia Commons, CC BY-SA 3.0), uploaded 29 March 2011 (summer scene), 17 m from the line.",
+        route: "Official 6 km there and back from Villaggio Albaron, Balme, as Turismo Torino e Provincia publishes it on Outdooractive (597 m up and down, 2:55 h); the stored line is drawn on the OSM ways along the board’s published line, out and back.",
+        routeNumbers: "From Villaggio Albaron in Balme, take the path left of the Albaron di Savoia restaurant building up through the beech wood, past Alpe Roc Piat and Alpe Pian Ciavanna to Lake Afframont, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km there and back, 597 m up and 597 m down, 2:55 h (Turismo Torino e Provincia, Outdooractive); from 1,406 m at Villaggio Albaron to 1,997 m at the lake."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, BALME Lago Afframont dal Villaggio Albaron (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Balme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte layers, checked 30 Nov 2026)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 43,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The climb is steady and steep the whole way up: take it slowly with older or short-legged dogs","You ford a small stream on the way up: it can run higher after rain or snowmelt","Cows and goats graze the alp just below the lake in summer: keep your dog on a short lead past them"],
+      terrainType: "Mountain path",
+      shadeDescription: "Shaded in the beech and larch wood at first; the upper half through rhododendrons and pastures is open.",
+      terrainDescription: "A short but steady climb from Balme, at the head of the Valli di Lanzo, through a beech wood with old carved wooden figures, past summer alps and the boggy flat of Alpe Pian Ciavanna, to Lake Afframont: a small triangular lake held by a moraine and ringed by rock spurs.",
+      waterDescription: "No drinking water is mapped on the route and there is nowhere to buy food or drink on the way, as the board warns: carry enough for you and your dog. The stream crossings and the lake are there for your dog to drink.",
+      dogNotes: "Balme publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Keep your dog close near the grazing cows and goats at the alp below the lake.",
+      tips: "Start in Villaggio Albaron, Balme: 6 km there and back and 597 m up, about 3 hours, as the board lists. Bus 188 from Ceres reaches Balme. A path goes right round the lake.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, BALME Lago Afframont dal Villaggio Albaron", url: "https://www.outdooractive.com/it/r/805592692" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.30166, lng: 7.223567, label: "The Albaron di Savoia restaurant building, Villaggio Albaron, Balme, the published start" },
+      desc: "A steady climb from Balme through beech wood, rhododendrons and summer pastures to Lake Afframont, a small moraine lake under rocky peaks, and back the same way. The board lists 6 km and 597 m up."
+    },
+    'valsangone-selvaggio-bagagera': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 6, Turin valleys; photo holds cleared on 30 November).
+      // Turismo Torino e Provincia on Outdooractive: “Unspoiled woods and ancient hamlets in Valsangone - Selvaggio Loop - Bagaggera”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Giaveno, Valgioie and Coazze (no commune dog rule found online: national rule). No park or Natura 2000 site. Roads: about 1.6 km of hamlet lanes (17%: Via Trieste, Borgata Selvaggio Rio); no tertiary or bigger road. About 480 m of T2 (OSM mountain_hiking): caution line. Loop with the board’s own short turn into Borgata Bagagera, declared in sideTrips. Photo cleared by the 30 Nov Commons hunt (the Selvaggio sanctuary is 19 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Selvaggio – Pian Aschiero – Bagagera (Giaveno, Val Sangone)",
+      distance: 9,
+      elevation: 426,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Santuario di Selvaggio up through the woods to Pian Aschiero and Borgata Bagagera and back down by Case Bronzino, as the board publishes it (9 km, 426 m up, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Santuario di Selvaggio above Giaveno; you can park nearby, and bus 253 from Giaveno stops here.",
+        "sequence": "Facing the sanctuary, take the road on the right through Borgata Selvaggio Sopra. At the end of the houses take the steeper path up on the right to the Prese Colonnello. After a short dirt lane, follow the signs for Prese Franca and Pian Aschiero, where Giaveno, Valgioie and Coazze meet by a wayside shrine. From Pian Aschiero follow the signs for Bagagera, a well-kept hamlet with a late-18th-century frescoed shrine and a village oven. Carry on east towards Tortorello; just before it, turn right down a dirt lane to Case Bronzino, then on to the Prese Colonnello and down the winding lane (Via Trieste) to the start.",
+        "switches": "Road right of the sanctuary through Selvaggio Sopra; path up right to the Prese Colonnello; dirt lane, then signs for Prese Franca and Pian Aschiero; signs for Bagagera; east towards Tortorello; right down to Case Bronzino; Prese Colonnello; winding Via Trieste down to the sanctuary.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, Unspoiled woods and ancient hamlets in Valsangone - Selvaggio Loop - Bagaggera (route description)",
+            "url": "https://www.outdooractive.com/it/r/804249912",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Santuario di Selvaggio, where the loop starts and ends (K.Weise on Wikimedia Commons, CC BY-SA 4.0), 6 May 2016, 19 m from the line.",
+        route: "Official loop of 9 km from The Santuario di Selvaggio (Nostra Signora di Lourdes), Giaveno, as Turismo Torino e Provincia on Outdooractive publishes it; the stored line is drawn on 23 OSM ways along the published line, 9.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Santuario di Selvaggio, through Selvaggio Sopra and up to the Prese Colonnello, then by the signs for Prese Franca, Pian Aschiero and Bagagera, east towards Tortorello, down by Case Bronzino and back by the Prese Colonnello and Via Trieste.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9 km, 426 m up and 426 m down, 3:30 h (Turismo Torino e Provincia, Outdooractive); from 670 m to 1,105 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, Unspoiled woods and ancient hamlets in Valsangone - Selvaggio Loop - Bagaggera (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Giaveno, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte layers, checked 30 Nov 2026)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 82,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The loop starts and ends on quiet hamlet lanes (Via Trieste): keep your dog close for cars","A short stretch of mountain path (T2) above the Prese Colonnello: watch your dog’s footing on roots and stones"],
+      terrainType: "Woodland path, track and hamlet lanes",
+      shadeDescription: "Mostly in chestnut and beech woods; the hamlets and Pian Aschiero are open.",
+      terrainDescription: "A quiet loop in the woods above Giaveno, past old hamlets mostly swallowed by the trees, to Pian Aschiero where three communes meet, and through Borgata Bagagera, kept up by its owners, with a frescoed wayside shrine from the late 1700s and the village bread oven. The board says it is lovely in autumn and winter too.",
+      waterDescription: "OSM maps two drinking-water points on the loop, at about km 2 and km 4. Carry water anyway, with a bowl for your dog.",
+      dogNotes: "Giaveno publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the Santuario di Selvaggio: 9 km and 426 m up, about 3½ hours, as the board lists. Bus 511 runs from Turin to Giaveno and bus 253 on to Selvaggio, about hourly.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, Unspoiled woods and ancient hamlets in Valsangone - Selvaggio Loop - Bagaggera", url: "https://www.outdooractive.com/it/r/804249912" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.73,"note":"Into Borgata Bagagera and back to the path: the board’s directions go through the hamlet, and its own line turns there."}],
+      startPoint: { lat: 45.0555, lng: 7.318174, label: "The Santuario di Selvaggio (Nostra Signora di Lourdes), Giaveno, the published start" },
+      desc: "A woodland loop above Giaveno from the twin-towered Selvaggio sanctuary, past old hamlets to Pian Aschiero and Borgata Bagagera, with its frescoed shrine and village oven. The board lists 9 km and 426 m up."
+    },
+    'valsusa-villar-focchiardo-pian-dell-orso': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 6, Turin valleys; photo holds cleared on 30 November).
+      // Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive: “VILLAR FOCCHIARDO - Pian dell’Orso”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Villar Focchiardo (no commune dog rule found online). Most of the line is in the Orsiera-Rocciavrè natural park and its ZSC/ZPS: Alpi Cozie regulation art. 23, dogs on a lead. Roads: none; about 20 m of track, the rest path. About 3.2 km of T2 (OSM mountain_hiking), T2 on the board too: caution line. Out-and-back, as the board publishes it (4 km is the whole walk). Photo cleared by the 30 Nov Commons hunt (the Madonna della Neve chapel is 20 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alpe Fumavecchia – Pian dell’Orso (Villar Focchiardo, Val di Susa)",
+      distance: 4,
+      elevation: 434,
+      hours: '2.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way from Alpe Fumavecchia Inferiore on the Sentiero dei Franchi to the chapel on Pian dell’Orso, as the board publishes it (4 km in all, 434 m up, 2:05 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up from Villar Focchiardo on the narrow, winding road towards the Certosa di Montebenedetto, carry on past the Certosa turn until the road turns to gravel, and follow it to Alpe Fumavecchia Inferiore, where you park.",
+        "sequence": "Take the Sentiero dei Franchi (wooden signs) from the alp. The path climbs very gently at first, then more steeply right below the chapel of Pian dell’Orso, and comes out on the wide, open grassy col with the Madonna della Neve chapel and views over the Susa and Sangone valleys. Come back the same way.",
+        "switches": "Sentiero dei Franchi from Alpe Fumavecchia Inferiore (wooden signs); gentle start; steeper climb below the chapel; Pian dell’Orso and the Madonna della Neve chapel; back the same way.",
+        "sources": [
+          {
+            "label": "Val Susa Outdoor (Turismo Torino e Provincia), VILLAR FOCCHIARDO - Pian dell’Orso (route description)",
+            "url": "https://www.outdooractive.com/it/r/808971309",
+            "authority": "Val Susa Outdoor (Turismo Torino e Provincia)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Madonna della Neve chapel on Pian dell’Orso, the end of the walk (Elio Pallard on Wikimedia Commons, CC BY-SA 4.0), 13 September 2012, 20 m from the line.",
+        route: "Official 4 km there and back from Alpe Fumavecchia Inferiore, as Val Susa Outdoor (Turismo Torino e Provincia) publishes it on Outdooractive (434 m up and down, 2:05 h); the stored line is drawn on the OSM ways along the board’s published line, out and back.",
+        routeNumbers: "The Sentiero dei Franchi (wooden signs) from Alpe Fumavecchia Inferiore up to the Madonna della Neve chapel on Pian dell’Orso, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4 km there and back, 434 m up and 434 m down, 2:05 h (Val Susa Outdoor, Turismo Torino e Provincia, Outdooractive); from 1,428 m at Alpe Fumavecchia to 1,862 m at Pian dell’Orso."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val Susa Outdoor (Turismo Torino e Provincia), VILLAR FOCCHIARDO - Pian dell’Orso (its Outdooractive tour)",
+          "The Orsiera-Rocciavrè natural park (and its ZSC/ZPS IT1110006) is run by the Alpi Cozie protected-areas authority, whose regulation (art. 23) allows dogs of any breed only on a lead",
+          "No dog rule found online for the Comune di Villar Focchiardo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Mountain path (T2), steeper just below the chapel: watch your dog’s footing on loose stones","The access road above the Certosa is narrow, winding and partly gravel: drive slowly"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly in larch and mixed wood on the way up; Pian dell’Orso itself is open grassland.",
+      terrainDescription: "A short climb in the Orsiera-Rocciavrè park on the old Sentiero dei Franchi, gentle at first and steeper at the end, to Pian dell’Orso: a wide, open grassy col with a recently restored chapel and a broad view over the Susa and Sangone valleys.",
+      waterDescription: "OSM maps the Fontana del Vallone a couple of hundred metres from the start. There is no water higher up: carry enough for you and your dog.",
+      dogNotes: "Keep your dog on a lead: most of the walk is in the Orsiera-Rocciavrè park, where the Alpi Cozie parks regulation allows dogs only on a lead.",
+      tips: "Start at Alpe Fumavecchia Inferiore, above Villar Focchiardo: 4 km there and back and 434 m up, about 2 hours, as the board lists. The drive up is long and narrow; the walk itself is short.",
+      sourceLinks: [
+        { label: "Val Susa Outdoor (Turismo Torino e Provincia), VILLAR FOCCHIARDO - Pian dell’Orso", url: "https://www.outdooractive.com/it/r/808971309" },
+        { label: "Ente di gestione delle aree protette delle Alpi Cozie, Regolamento delle aree protette (art. 23, dogs on a lead)", url: "https://www.servizipubblicaamministrazione.it/venere_storico_2/prcrsr597/Data/Allegati/PRAS-2021-00024-A1.PDF" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.088715, lng: 7.203823, label: "Alpe Fumavecchia Inferiore, Villar Focchiardo, the published start" },
+      desc: "A short climb in the Orsiera-Rocciavrè park on the Sentiero dei Franchi from Alpe Fumavecchia to Pian dell’Orso, a wide grassy col with a little chapel and views over the Susa Valley, and back the same way. The board lists 4 km and 434 m up."
+    },
+    'valsusa-condove-sentiero-dei-morti': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 6, Turin valleys; photo holds cleared on 30 November).
+      // Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive: “CONDOVE - Il Sentiero dei Morti”, drawn on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Condove (no commune dog rule found online: national rule). No park or Natura 2000 site. Roads: about 1 km of hamlet lanes (12%: Via Roma at Lajetto and short unclassified links); no tertiary or bigger road. About 210 m of T2 (OSM mountain_hiking), T2 on the board: caution line. A lollipop: the stem between Mocchie and Bonaudi is walked out and back, as the board describes, plus its own short turn at Lajetto, declared in sideTrips. Photo cleared by the 30 Nov Commons hunt (the San Vito church at Lajetto is 12 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mocchie – Camporossetto – Lajetto – Sigliodo (Condove, Val di Susa)",
+      distance: 8.7,
+      elevation: 351,
+      hours: '3.08',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Mocchie through Camporossetto, Lajetto and Sigliodo, with the stretch between Mocchie and Bonaudi walked out and back, as the board publishes it (8.7 km, 351 m up, 3:05 h). The name comes from the old use of the path to carry the dead from Lajetto down to Mocchie.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the roundabout on the SS24 at Condove by the Gravio picnic area, follow the signs for Mocchie all the way up and park in the square in front of the San Saturnino church.",
+        "sequence": "From Mocchie take the mule track through chestnut woods to the hamlets of Bonaudi and Camporossetto, with its fine San Martino chapel. Carry on, gently downhill through beech and downy-oak woods, to Lajetto and its pink church of San Vito. From there head to the Lajetto cemetery, with its blunt inscription “Oggi a me, domani a te”, and go down through the woods to Sigliodo, where the most open stretch begins, a balcony over the lower Susa Valley and the Sacra di San Michele. Reach Bonaudi again and walk the outward path back to Mocchie.",
+        "switches": "Mule track from Mocchie to Bonaudi and Camporossetto (San Martino chapel); gently down through the woods to Lajetto; Lajetto cemetery; down through the woods to Sigliodo; balcony path over the valley to Bonaudi; outward path back to Mocchie.",
+        "sources": [
+          {
+            "label": "Val Susa Outdoor (Turismo Torino e Provincia), CONDOVE - Il Sentiero dei Morti (route description)",
+            "url": "https://www.outdooractive.com/it/r/809220002",
+            "authority": "Val Susa Outdoor (Turismo Torino e Provincia)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The church of San Vito at Lajetto, halfway round the loop (Pmk58 on Wikimedia Commons, CC0), 16 July 2024, 12 m from the line.",
+        route: "Official loop of 8.7 km from The church square of San Saturnino, Mocchie (Condove), as Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive publishes it; the stored line is drawn on 29 OSM ways along the published line, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the San Saturnino church in Mocchie, the mule track to Bonaudi and Camporossetto, on to Lajetto and its cemetery, down to Sigliodo and along the balcony path back to Bonaudi, then the outward path to Mocchie.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.7 km, 351 m up and 351 m down, 3:05 h (Val Susa Outdoor, Turismo Torino e Provincia, Outdooractive); from 791 m to 1,048 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val Susa Outdoor (Turismo Torino e Provincia), CONDOVE - Il Sentiero dei Morti (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Condove, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte layers, checked 30 Nov 2026)",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Short stretches on hamlet lanes at Lajetto: keep your dog close for cars","Mule track and woodland path (T2 in places): watch your dog’s footing on stones and roots"],
+      terrainType: "Mule track and woodland path",
+      shadeDescription: "Mostly in chestnut, beech and downy-oak woods; the balcony stretch after Sigliodo and the hamlets are open.",
+      terrainDescription: "An old mule track above Condove that once carried the dead of Lajetto down to Mocchie for burial: through chestnut woods and stone hamlets with chapels, to Lajetto and its painted church, then along an open balcony over the lower Susa Valley facing the Sacra di San Michele.",
+      waterDescription: "OSM maps several drinking-water points: at Mocchie by the start, at about km 2.4 and km 4.3 near Lajetto, and at about km 7.6 on the way back.",
+      dogNotes: "Condove publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the San Saturnino church in Mocchie: 8.7 km and 351 m up, about 3 hours, as the board lists. Below 1,050 m and mostly in the woods, it is a good walk in spring, autumn and mild winter days.",
+      sourceLinks: [
+        { label: "Val Susa Outdoor (Turismo Torino e Provincia), CONDOVE - Il Sentiero dei Morti", url: "https://www.outdooractive.com/it/r/809220002" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.13,"note":"Into Lajetto by the San Vito church and back to the path: the board’s directions go through the village, and its own line turns there."}],
+      startPoint: { lat: 45.136071, lng: 7.291479, label: "The church square of San Saturnino, Mocchie (Condove), the published start" },
+      desc: "An old mule track above Condove through chestnut woods and stone hamlets to Lajetto and its painted church, then back along an open balcony over the lower Susa Valley. The board lists 8.7 km and 351 m up."
+    },
+    'valsusa-villar-dora-gir-dla-seja': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 6, Turin valleys; photo holds cleared on 30 November).
+      // Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive: “VILLAR DORA - Il Gir d’la Seja (Anello della Seja)”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Villar Dora (no commune dog rule found online: national rule). No park or Natura 2000 site. Roads: about 420 m of hamlet lane (13%, Via Calliero); no tertiary or bigger road. About 1.4 km of T2 (OSM mountain_hiking), T2 on the board, with a short rocky step: caution line. A clean loop. Photo cleared by the 30 Nov Commons hunt (Torre del Colle is 13 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Piazza del Rio – Collina della Seja – San Pancrazio (Villar Dora, Val di Susa)",
+      distance: 3.2,
+      elevation: 198,
+      hours: '1.25',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop round the Collina della Seja (560 m) from Piazza del Rio in Villar Dora, opened in 2003 by the village sports club, as the board publishes it (3.2 km, 198 m up, 1:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Piazza del Rio in Villar Dora (a few parking spaces), reached from the SS24 by the SP198 towards the centre of Villar Dora.",
+        "sequence": "Follow the lane to the old houses of Borgata Calliero, go through them and into the chestnut wood. At the foot of a rocky stretch, climb over it to the ridge of the hill, a short stretch of red rocks with a view of Monte Musinè, near the medieval Torre del Colle. Carry straight on along the track; past the boards about the “Ballo delle Masche” bear left, and soon reach the San Pancrazio chapel. Turn right and follow the woodland path back down into Villar Dora.",
+        "switches": "Lane to Borgata Calliero; into the chestnut wood; over the rocky stretch to the ridge and the red rocks by Torre del Colle; straight on along the track; left after the “Ballo delle Masche” boards; San Pancrazio chapel; right, woodland path down to Villar Dora.",
+        "sources": [
+          {
+            "label": "Val Susa Outdoor (Turismo Torino e Provincia), VILLAR DORA - Il Gir d’la Seja (Anello della Seja) (route description)",
+            "url": "https://www.outdooractive.com/it/r/810104447",
+            "authority": "Val Susa Outdoor (Turismo Torino e Provincia)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The medieval Torre del Colle on the Seja hill, with the Sacra di San Michele behind (Dario Prodan Istriano on Wikimedia Commons, CC BY-SA 4.0), 1 September 2023, 13 m from the line.",
+        route: "Official loop of 3.2 km from Piazza del Rio, Villar Dora, as Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive publishes it; the stored line is drawn on 17 OSM ways along the published line, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Piazza del Rio through Borgata Calliero into the chestnut wood, up over the rocky stretch to the ridge by Torre del Colle, along the track and left after the “Ballo delle Masche” boards to the San Pancrazio chapel, then right on the woodland path back to Villar Dora.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.2 km, 198 m up and 198 m down, 1:15 h (Val Susa Outdoor, Turismo Torino e Provincia, Outdooractive); from 364 m to 561 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val Susa Outdoor (Turismo Torino e Provincia), VILLAR DORA - Il Gir d’la Seja (Anello della Seja) (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Villar Dora, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte layers, checked 30 Nov 2026)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["A short rocky stretch below the ridge (T2): help your dog over it and watch its footing","The loop starts on a quiet hamlet lane (Via Calliero): keep your dog close for cars"],
+      terrainType: "Woodland path, track and hamlet lane",
+      shadeDescription: "Mostly in chestnut, ash and acacia woods; the ridge by the red rocks is open.",
+      terrainDescription: "A short loop with gentle ups and downs round the Collina della Seja above Villar Dora, in chestnut, ash and acacia woods, with views of the Sacra di San Michele, the Rocciamelone, the lower Susa Valley and Rocca Sella, past the medieval Torre del Colle and the San Pancrazio chapel.",
+      waterDescription: "OSM maps drinking water near the start in Villar Dora and at about km 1.9 and km 2.1 on the way back.",
+      dogNotes: "Villar Dora publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start in Piazza del Rio, Villar Dora: 3.2 km and 198 m up, about 1¼ hours, as the board lists. Low and mostly wooded, the board calls it ideal in winter too.",
+      sourceLinks: [
+        { label: "Val Susa Outdoor (Turismo Torino e Provincia), VILLAR DORA - Il Gir d’la Seja (Anello della Seja)", url: "https://www.outdooractive.com/it/r/810104447" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.118342, lng: 7.38092, label: "Piazza del Rio, Villar Dora, the published start" },
+      desc: "A short loop round the wooded Seja hill above Villar Dora, past the medieval Torre del Colle and the San Pancrazio chapel, with views of the Sacra di San Michele. The board lists 3.2 km and 198 m up."
+    },
+    'valsangone-sentiero-antica-frontiera': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 6, Turin valleys; photo holds cleared on 30 November).
+      // Turismo Torino e Provincia on Outdooractive: “Valsangone - Il Sentiero dell’Antica Frontiera - Giaveno”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Giaveno (no commune dog rule found online: national rule); the ridge stretch to the Colle Ceresera touches the Val Chisone side. No park or Natura 2000 site. Roads: none; about 3.8 km of track (dirt and logging roads) and the rest path. About 3.6 km of T2 (OSM mountain_hiking): caution line. Loop with the board’s own short turn near Borgata Merlera, declared in sideTrips. The board warns against entering the old gold-mine gallery near Borgata Giai. Photo cleared by the 30 Nov Commons hunt (the Colle del Besso is on the line).
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Prese Franza – Colle del Besso – Colle Ceresera – Merlera (Giaveno, Val Sangone)",
+      distance: 12.9,
+      elevation: 673,
+      hours: '4.67',
+      routeShape: 'loop',
+      routeShapeNote: "A loop round the head of the Romarolo valley from Prese Franza above Giaveno, over the Colle del Besso and the Colle Ceresera and back by Borgata Merlera and Borgata Budin, as the board publishes it (12.9 km, 673 m up, 4:40 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive from Giaveno following the signs for Ruata Sangone, Monterossino, Fusero and finally Borgata Tora; start at Prese Franza (1,018 m), a little above Tora. There is no bus.",
+        "sequence": "From Prese Franza climb the slope on the right bank of the Rio del Parco on path 407 to the faint Colle dell’Asino Superiore (1,235 m). Turn left on path 408 to the Colle del Besso (1,466 m), with the remains of 17th-century French trenches. From the col follow a dirt road on the Val Chisone side to the Colle Ceresera (1,310 m). Back in the Romarolo valley, turn left on path 450, level to the Balma du Roc Galur and down to the Colle di Ste (1,250 m) and the Cara dei Monti della Resta, then left again on a logging road down to Borgata Merlera (885 m). Take path 406 up the left side of the Romarolo, meet the old Bealera di Barbet channel, now a path, and follow it right to Borgata Budin (920 m); a dirt road leads back to Prese Franza.",
+        "switches": "Path 407 from Prese Franza to the Colle dell’Asino Superiore; left on path 408 to the Colle del Besso; dirt road on the Val Chisone side to the Colle Ceresera; left on path 450 to the Balma du Roc Galur and the Colle di Ste; left on the logging road down to Borgata Merlera; path 406 up to the Bealera di Barbet; right along it to Borgata Budin; dirt road back to Prese Franza.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, Valsangone - Il Sentiero dell’Antica Frontiera - Giaveno (route description)",
+            "url": "https://www.outdooractive.com/it/r/804342468",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The grassy saddle of the Colle del Besso, the high point of the loop (F Ceragioli on Wikimedia Commons, CC BY-SA 4.0), 20 May 2020, 0 m from the line.",
+        route: "Official loop of 12.9 km from Prese Franza, above Borgata Tora (Giaveno), as Turismo Torino e Provincia on Outdooractive publishes it; the stored line is drawn on 19 OSM ways along the published line, 12.9 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Paths 407 and 408 from Prese Franza to the Colle del Besso, the dirt road to the Colle Ceresera, path 450 to the Colle di Ste, the logging road down to Borgata Merlera, path 406 and the Bealera di Barbet to Borgata Budin, and the dirt road back to Prese Franza.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 12.9 km, 673 m up and 673 m down, 4:40 h (Turismo Torino e Provincia, Outdooractive); from 848 m to 1,463 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, Valsangone - Il Sentiero dell’Antica Frontiera - Giaveno (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Giaveno, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte layers, checked 30 Nov 2026)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 93,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Do not let your dog into the old gold-mine gallery near Borgata Giai: a deep, flooded shaft lies a few metres inside, as the board warns","Long stretches of mountain path (T2): watch your dog’s footing on stones and roots","Logging roads may carry forestry vehicles: keep your dog close when you hear one"],
+      terrainType: "Mountain path and dirt roads",
+      shadeDescription: "Mostly in beech and mixed woods; the Colle del Besso and the ridge to the Colle Ceresera are open.",
+      terrainDescription: "A long loop round the head of the Romarolo valley above Giaveno, up to the Colle del Besso, where the remains of 17th-century French trenches recall the border between the Kingdom of France and Savoy from 1631 to 1713, along the ridge to the Colle Ceresera and back down through quiet hamlets past the traces of a failed 1920s gold rush.",
+      waterDescription: "OSM maps one spring on the line, at about km 3.3. Carry enough water for the whole loop, with a bowl for your dog.",
+      dogNotes: "Giaveno publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Prese Franza, above Borgata Tora: 12.9 km and 673 m up, about 4¾ hours, as the board lists. The trattoria at Tora is the board author’s tip for afterwards.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, Valsangone - Il Sentiero dell’Antica Frontiera - Giaveno", url: "https://www.outdooractive.com/it/r/804342468" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":10.29,"note":"A short turn by the Rio Romarolo near Borgata Merlera and back: the board’s own line turns there."}],
+      startPoint: { lat: 45.008672, lng: 7.302775, label: "Prese Franza, above Borgata Tora (Giaveno), the published start" },
+      desc: "A long loop above Giaveno up to the Colle del Besso, with the traces of 17th-century French trenches on the old border, along the ridge to the Colle Ceresera and back through quiet hamlets. The board lists 12.9 km and 673 m up."
     }
   };
 
