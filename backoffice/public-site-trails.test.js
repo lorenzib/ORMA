@@ -326,8 +326,10 @@ describe('the existing-site verification boundary',()=>{
     // loop to the Lago della Tina in the Beigua park.
     // Then 577 and 575 with the two Stelvio walks above Ponte di Legno, the
     // Rifugio Bozzi and the Rifugio Val Malza, dogs only 15 July to 15 September.
-    expect(catalogue).toHaveLength(577);
-    expect(currentSiteTrails(catalogue)).toHaveLength(575);
+    // Then 578 and 576 with the Foresta della Deiva loop above Sassello,
+    // from the Beigua park.
+    expect(catalogue).toHaveLength(578);
+    expect(currentSiteTrails(catalogue)).toHaveLength(576);
   });
 
   test('requires the artwork the public trail page needs',()=>{

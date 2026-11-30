@@ -3309,6 +3309,18 @@
         }
       }
     },
+    "liguria-beigua-foresta-deiva": {
+      "highPoint": 624,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 624
+      }
+    },
     "liguria-genova-righi-trensasco": {
       "highPoint": 463,
       "snow": {

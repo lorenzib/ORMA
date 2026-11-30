@@ -207,6 +207,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "lesachtal-tuffbad": "Anello del Tuffbad, Lesachtal",
   "liguria-arenzano-aguetta-lago-tina": "Da Agueta al Lago della Tina",
   "liguria-av-colle-di-nava-passo-di-prale": "Dal Colle di Nava al Passo di Prale",
+  "liguria-beigua-foresta-deiva": "L’anello della Foresta della Deiva",
   "liguria-genova-righi-trensasco": "Dal Righi a Trensasco, andata e ritorno",
   "lombardia-bergamo-colle-maresana": "Da Bergamo al Colle della Maresana, andata e ritorno",
   "lombardia-reggetto-piani-di-artavaggio": "Da Reggetto ai Piani di Artavaggio, andata e ritorno",
