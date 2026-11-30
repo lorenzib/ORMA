@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-tre-croci-bertagnoli-passo-laghetto",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.6,
+    "ascentM": 518,
+    "highestPointM": 1526,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 45.673128,
+    "lng": 11.165119,
+    "label": "The Rifugio Bertagnoli at La Piatta (Crespadoro), the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.6728104,
+      "lng": 11.1651962,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6741653,
+      "lng": 11.165973,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.674021,
+      "lng": 11.1659519,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6717138,
+      "lng": 11.1624418,
+      "label": "Sosrgente La Piatta",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6707322,
+      "lng": 11.1551613,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6712887,
+      "lng": 11.1551844,
+      "label": "Fontanella nel tronco",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Most of the walk is a mountain path (T2) with steep, uneven zigzags: wear proper shoes and watch your dog’s paws.",
+    "The path crosses the young Chiampo stream near the start: after heavy rain the crossing can be wet and slippery.",
+    "Cows may graze around the Malghe Laghetto in summer: keep your dog close and give the herd room.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Bertagnoli to Passo Laghetto (CAI 204)": "Catena delle Tre Croci, sentiero CAI 204: dal Rifugio Bertagnoli al Passo Laghetto",
+    "The Rifugio Bertagnoli at La Piatta (Crespadoro), the published start": "Il Rifugio Bertagnoli alla Piatta (Crespadoro), la partenza indicata",
+    "Most of the walk is a mountain path (T2) with steep, uneven zigzags: wear proper shoes and watch your dog’s paws.": "Quasi tutto il percorso è un sentiero di montagna (T2) con serpentine ripide e irregolari: usa scarpe adatte e controlla le zampe del cane.",
+    "The path crosses the young Chiampo stream near the start: after heavy rain the crossing can be wet and slippery.": "Il sentiero attraversa il giovane torrente Chiampo vicino alla partenza: dopo forti piogge il guado può essere bagnato e scivoloso.",
+    "Cows may graze around the Malghe Laghetto in summer: keep your dog close and give the herd room.": "D’estate le mucche possono pascolare intorno alle Malghe Laghetto: tieni il cane vicino e lascia spazio alla mandria."
+  }
+}

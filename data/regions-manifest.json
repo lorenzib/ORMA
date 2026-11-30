@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T18:49:26.282Z",
+  "generatedAt": "2026-11-30T19:39:29.634Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -639,13 +639,15 @@
       "optional": []
     },
     "veneto": {
-      "trailCount": 4,
-      "trails": "data/regions/veneto-trails.js?v=ad0aa9adda61",
+      "trailCount": 6,
+      "trails": "data/regions/veneto-trails.js?v=0294b50cd8fb",
       "details": {
-        "veneto-archeovia-campetto-cima-marana": "data/trail-details/veneto-archeovia-campetto-cima-marana.js?v=e2bd1bee34db",
+        "veneto-archeovia-campetto-cima-marana": "data/trail-details/veneto-archeovia-campetto-cima-marana.js?v=0290eed059f7",
         "veneto-anello-del-muccion": "data/trail-details/veneto-anello-del-muccion.js?v=2ea10667fa72",
         "veneto-sentiero-forte-enna": "data/trail-details/veneto-sentiero-forte-enna.js?v=ffd585e70435",
-        "veneto-sentiero-dei-roccoli": "data/trail-details/veneto-sentiero-dei-roccoli.js?v=92e8e2f61b0c"
+        "veneto-sentiero-dei-roccoli": "data/trail-details/veneto-sentiero-dei-roccoli.js?v=92e8e2f61b0c",
+        "veneto-tre-croci-marana-passo-della-porta": "data/trail-details/veneto-tre-croci-marana-passo-della-porta.js?v=1659a25ff759",
+        "veneto-tre-croci-bertagnoli-passo-laghetto": "data/trail-details/veneto-tre-croci-bertagnoli-passo-laghetto.js?v=54cb0e0bfe03"
       },
       "water": "data/regions/veneto-water.geojson",
       "hutsBars": "data/regions/veneto-huts-bars.geojson",
@@ -1306,6 +1308,8 @@
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
     "veneto-sentiero-dei-roccoli": "veneto",
+    "veneto-tre-croci-marana-passo-della-porta": "veneto",
+    "veneto-tre-croci-bertagnoli-passo-laghetto": "veneto",
     "liguria-beigua-vara-monte-argentea": "liguria",
     "liguria-beigua-piampaludo-monte-rama": "liguria",
     "liguria-beigua-vara-monte-rama": "liguria",
@@ -1981,6 +1985,8 @@
     "alpes-maritimes-col-d-anelle": "col-d-anelle-from-saint-dalmas-le-selvage",
     "vermenagna-bric-berciassa": "bric-berciassa-loop-from-tetto-sales",
     "valle-pesio-giro-delle-borgate": "hamlets-loop-from-cappella-dell-olocco",
+    "veneto-tre-croci-marana-passo-della-porta": "marana-passo-della-porta-cai-203",
+    "veneto-tre-croci-bertagnoli-passo-laghetto": "rifugio-bertagnoli-passo-laghetto-cai-204",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2605,6 +2611,8 @@
     "col-d-anelle-from-saint-dalmas-le-selvage": "alpes-maritimes-col-d-anelle",
     "bric-berciassa-loop-from-tetto-sales": "vermenagna-bric-berciassa",
     "hamlets-loop-from-cappella-dell-olocco": "valle-pesio-giro-delle-borgate",
+    "marana-passo-della-porta-cai-203": "veneto-tre-croci-marana-passo-della-porta",
+    "rifugio-bertagnoli-passo-laghetto-cai-204": "veneto-tre-croci-bertagnoli-passo-laghetto",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

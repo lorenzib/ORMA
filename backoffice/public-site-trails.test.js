@@ -371,8 +371,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 622 and 620 with two walks from the Alpi Marittime park board:
     // the Bric Berciassa loop above Roccavione and the hamlets loop from
     // the Cappella dell’Olocco in the Pesio valley.
-    expect(catalogue).toHaveLength(622);
-    expect(currentSiteTrails(catalogue)).toHaveLength(620);
+    // Then 624 and 622 with two Veneto walks from CAI Vicenza in the Catena
+    // delle Tre Croci: Marana to the Passo della Porta and the Rifugio
+    // Bertagnoli to the Passo Laghetto (each one way on CAI's page, walked
+    // there and back).
+    expect(catalogue).toHaveLength(624);
+    expect(currentSiteTrails(catalogue)).toHaveLength(622);
   });
 
   test('requires the artwork the public trail page needs',()=>{

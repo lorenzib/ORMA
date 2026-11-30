@@ -429,6 +429,7 @@
     ['Posina', 45.7900, 11.2610, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Laghi', 45.8240, 11.2720, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Monte Novegno', 45.7700, 11.3150, 'Val Posina – Novegno', 'veneto', 'vicenza'],
+    ['Crespadoro / La Piatta', 45.6730, 11.1650, 'Piccole Dolomiti – Valle del Chiampo', 'veneto', 'vicenza'],
     // Liguria: the Beigua park above the Riviera di Ponente (Varazze to
     // Arenzano) and the Valle Stura and Orba villages behind it.
     ['Varazze', 44.3600, 8.5770, 'Beigua – Riviera', 'liguria', 'savona'],

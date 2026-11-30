@@ -3024,6 +3024,19 @@
       ],
       "highPoint": 1622
     },
+    "veneto-tre-croci-bertagnoli-passo-laghetto": {
+      "regions": [
+        "IT-34-VI-01",
+        "IT-34-VR-01"
+      ],
+      "highPoint": 1526
+    },
+    "veneto-tre-croci-marana-passo-della-porta": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1501
+    },
     "vermenagna-bric-berciassa": {
       "regions": [
         "IT-21-CN-02",

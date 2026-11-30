@@ -600,6 +600,8 @@ window.ORMA_TRAIL_NAMES_IT = {
   "valsusa-venaus-sentiero-gufi-basso": "Sentiero dei Gufi basso a Venaus, andata e ritorno",
   "valtellina-passo-di-campagneda": "Da Campo Moro al Passo di Campagneda",
   "valtellina-rifugi-porro-e-ventina": "Da Chiareggio ai rifugi Porro e Ventina",
+  "veneto-tre-croci-bertagnoli-passo-laghetto": "Catena delle Tre Croci, sentiero CAI 204: dal Rifugio Bertagnoli al Passo Laghetto",
+  "veneto-tre-croci-marana-passo-della-porta": "Catena delle Tre Croci, sentiero CAI 203: da Marana al Passo della Porta",
   "vermenagna-bric-berciassa": "Anello del Bric Berciassa da Tetto Sales",
   "villnoess-da-russis-fino-al-passo-delle-erbe": "Da Ponte Russis al Passo delle Erbe",
   "villnoess-dolorama-3a-tappa": "Dolorama tappa 3: dal Rifugio Genova al Resciesa",

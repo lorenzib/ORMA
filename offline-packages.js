@@ -527,6 +527,8 @@
     'veneto-archeovia-campetto-cima-marana': "Archeovia Campetto to Cima Marana",
     'veneto-sentiero-dei-roccoli': "Roccoli Path from the Mucciòn",
     'veneto-sentiero-forte-enna': "Forte Enna Loop above Torrebelvicino",
+    'veneto-tre-croci-bertagnoli-passo-laghetto': "Rifugio Bertagnoli to Passo Laghetto (CAI 204)",
+    'veneto-tre-croci-marana-passo-della-porta': "Marana to Passo della Porta (CAI 203)",
     'vermenagna-bric-berciassa': "Bric Berciassa loop from Tetto Sales",
     'villnoess-da-russis-fino-al-passo-delle-erbe': "Ponte Russis to Passo delle Erbe",
     'villnoess-dolorama-3a-tappa': "Dolorama stage 3: Rifugio Genova to Resciesa",

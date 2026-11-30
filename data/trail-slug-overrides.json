@@ -2483,6 +2483,16 @@
       "name": "Hamlets loop from the Cappella dell’Olocco",
       "slug": "hamlets-loop-from-cappella-dell-olocco",
       "gloss": "a loop from the Cappella dell’Olocco above the Pesio valley through chestnut woods and a string of old mountain hamlets, some restored and some in ruins, up to the Rifugio Baudinet and back through the beech wood"
+    },
+    "veneto-tre-croci-marana-passo-della-porta": {
+      "name": "Marana to Passo della Porta (CAI 203)",
+      "slug": "marana-passo-della-porta-cai-203",
+      "gloss": "a woodland CAI path across the slopes of Monte Marana and Monte Campetto from Marana, above Crespadoro, past Malga Casoline to the Passo della Porta, and back"
+    },
+    "veneto-tre-croci-bertagnoli-passo-laghetto": {
+      "name": "Rifugio Bertagnoli to Passo Laghetto (CAI 204)",
+      "slug": "rifugio-bertagnoli-passo-laghetto-cai-204",
+      "gloss": "a CAI path from the Rifugio Bertagnoli at La Piatta, above Crespadoro, across the young Chiampo stream and up past the Malghe Laghetto to the Passo Laghetto, and back"
     }
   }
 }
