@@ -3136,7 +3136,24 @@ function renderLiSearchSuggestions(profile){
   const places = liPlaceChoicesFor(query);
   liRenderPlaceOptions(suggestions, places);
   if(!matches.length){
-    if(!places.length) suggestions.innerHTML = '<div class="li-search-empty">' + tx('No trails or places found.') + '</div>';
+    if(!places.length){
+      // A misspelt place ("brais") gets the nearest spelling the walks use.
+      const better = finder && typeof finder.didYouMean === 'function' ? finder.didYouMean(search.value, trails) : '';
+      suggestions.innerHTML = '<div class="li-search-empty">' + tx('No trails or places found.') + '</div>';
+      if(better){
+        const option = document.createElement('button');
+        option.type = 'button';
+        option.className = 'li-search-option li-search-did-you-mean';
+        option.setAttribute('role', 'option');
+        option.innerHTML = `<span class="li-search-option-copy"><strong>${liEscapeHtml(tx('Did you mean “{query}”?', { query:better }))}</strong></span>`;
+        option.addEventListener('click', () => {
+          search.value = better;
+          search.dispatchEvent(new Event('input', { bubbles:true }));
+          search.focus();
+        });
+        suggestions.appendChild(option);
+      }
+    }
   } else {
     matches.forEach((trail, index) => {
       const option = document.createElement('button');
