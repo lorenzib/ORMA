@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-lac-de-gers-from-samoens",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.1,
+    "ascentM": 467,
+    "highestPointM": 1554,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 78
+  },
+  "trailhead": {
+    "lat": 46.050401,
+    "lng": 6.718682,
+    "label": "The Lédédian car park by the Pont de Lédédian above Samoëns, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.027979,
+      "lng": 6.7311329,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The first part of the forest track climbs steeply: give your dog rests and water.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "The board advises against swimming in the lake: keep your dog out of the water.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lac de Gers from the Pont de Lédédian": "Lac de Gers dal Pont de Lédédian",
+    "The Lédédian car park by the Pont de Lédédian above Samoëns, the published start": "Il parcheggio di Lédédian accanto al Pont de Lédédian sopra Samoëns, la partenza ufficiale",
+    "The first part of the forest track climbs steeply: give your dog rests and water.": "Il primo tratto della pista forestale sale ripido: concedi al cane pause e acqua.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "The board advises against swimming in the lake: keep your dog out of the water.": "Il portale sconsiglia di fare il bagno nel lago: non far entrare il cane in acqua."
+  }
+}

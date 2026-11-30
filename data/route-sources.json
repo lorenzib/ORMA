@@ -4561,6 +4561,46 @@
       "quote": "Durata/Lunghezza 4 ore 12km · Dislivello Salita: 300m · Difficoltà Media · “Prendere la direzione indicata dalla palina con segnavia n.1 per Cà Soldato”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T21:00:00.000Z"
+    },
+    "haute-savoie-pierre-fendue-from-lintre": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1299",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "La pierre Fendue depuis Lintre",
+      "quote": "Départ : Lintre, Phiterne · Boucle · 9,4 km · Dénivelé positif : 505 m · Durée : 3 h 30 · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T17:00:00.000Z"
+    },
+    "haute-savoie-rochebrune-crests": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1185",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Sur les crêtes de Rochebrune",
+      "quote": "Départ : Parking du Leutaz, Megève · Boucle · 7,9 km · Dénivelé positif : 579 m · Durée : 4 h · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T17:00:00.000Z"
+    },
+    "haute-savoie-lac-de-gers-from-samoens": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1205",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Lac de Gers depuis Samoëns",
+      "quote": "Départ : Pont de Lédédian, Samoëns · Aller-retour · 12,1 km · Dénivelé positif : 467 m · Durée : 3 h · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T17:00:00.000Z"
+    },
+    "haute-savoie-chalets-de-doran": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1118",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Chalets de Doran : les ailes du gypaète",
+      "quote": "Départ : Plan Chevallier · Boucle · 7,9 km · Dénivelé positif : 722 m · Durée : 4 h · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T17:00:00.000Z"
+    },
+    "haute-savoie-lac-d-armancette": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/149",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Balade au lac d’Armancette",
+      "quote": "Départ : Parking de la Frasse, les Contamines-Montjoie · Aller-retour · 4,8 km · Dénivelé positif : 414 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T17:00:00.000Z"
     }
   }
 }

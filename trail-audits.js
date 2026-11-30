@@ -78579,6 +78579,341 @@
       sideTrips: [{"km":2.83,"note":"Down the road to Passone and back up the stepped path by the restaurant, as the portal’s directions and line do."},{"km":3.56,"note":"The short path up to the terrace viewpoint at Cascina Butto and back, as the portal describes it (“Dal parcheggio un sentiero sale per arrivare ad una terrazza naturale”)."}],
       startPoint: { lat: 45.695714, lng: 9.396698, label: "The car park at Cernusco Lombardone station (Cernusco–Merate), the published start" },
       desc: "A loop from Cernusco Lombardone station along the wooded Curone stream, up through olive groves and terraced vineyards to the hilltop village of Montevecchia, and back through the Valle del Curone. 12 km, about 4 h."
+    },
+    'haute-savoie-pierre-fendue-from-lintre': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Haute-Savoie batch 1, Asters CEN 74, French Alps).
+      // Asters, Conservatoire d’espaces naturels de Haute-Savoie, on its Geotrek walking portal: “La pierre Fendue depuis Lintre”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sallanches. Natura 2000 SIC and ZPS Les Aravis on about a third of the line; no reserve, biotope order or wildlife reserve (IGN WFS). Roads: none; 50 m of lane at the car park, forest tracks and paths. OSM mountain_hiking (T2) 1.6 km of 9.5 km: caution line. Board label “Animaux acceptés”. Dog rule: none restrictive found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lintre – Pont de Bellecombe – Pont de la Flée – Chalets de la Charmette – Pierre Fendue – Mayères (Sallanches)",
+      distance: 9.4,
+      elevation: 505,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Lintre over the Coeur torrent to the pastures of the Pierre Fendue and back by the Mayères path, as the board publishes it (9.4 km, 505 m of climb, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the small Lintre car park at Phiterne, above Sallanches, the board’s start.",
+        "sequence": "Take the forest track in front of the car park. At the fork, go left towards the Pont de la Flée on a shady forest track. The track crosses the Pont de Bellecombe and then, after a short descent, the Pont de la Flée over the Coeur torrent. After the bridge, carry on to the right: the track climbs steeply for a short stretch (a path on the left goes to Cordon). Keep straight on along the wide, shady track, over a third bridge, to a first pasture. After a few bends and the Chalets de la Charmette you reach the second pasture and the Pierre Fendue. Take the small path on the right towards Mayères and the Cascade des Fours to close the loop. After several stream crossings, keep right on the way down to the car park.",
+        "switches": "Forest track from the Lintre car park; left at the fork towards the Pont de la Flée; Pont de Bellecombe, then Pont de la Flée over the Coeur torrent; right after the bridge, short steep climb (not the path left to Cordon); straight on over a third bridge to the first pasture; Chalets de la Charmette and the second pasture with the Pierre Fendue; right on the small path towards Mayères and the Cascade des Fours; keep right on the way down to the car park.",
+        "sources": [
+          {
+            "label": "Asters, CEN 74, La pierre Fendue depuis Lintre (route description, rando.nature-haute-savoie.fr)",
+            "url": "https://rando.nature-haute-savoie.fr/trek/1299",
+            "authority": "Asters, Conservatoire d’espaces naturels de Haute-Savoie",
+            "tag": "nature reserve manager",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path across the Plan des Ours pasture, on the walk (Guilhem Vellut on Wikimedia Commons, CC BY 2.0), 27 August 2020, 3 m from the line.",
+        route: "Official loop of 9.4 km from The small Lintre car park at Phiterne above Sallanches, as Asters, Conservatoire d’espaces naturels de Haute-Savoie, on its Geotrek walking portal publishes it; the stored line is drawn on 23 OSM ways along the published line, 9.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Lintre car park, the forest track towards the Pont de la Flée, on past the Chalets de la Charmette to the Pierre Fendue, and back on the path towards Mayères and the Cascade des Fours, as Asters, CEN 74 describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9.4 km loop, 505 m of climb, 3:30 h, Intermédiaire, between 993 m and 1,426 m (Asters, Conservatoire d’espaces naturels de Haute-Savoie, Geotrek record 1299). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Asters, CEN 74, “La pierre Fendue depuis Lintre” (rando.nature-haute-savoie.fr, Geotrek record 1299)",
+          "IGN Géoplateforme WFS: the line is outside every national or regional nature reserve, biotope order and wildlife reserve",
+          "Natura 2000: the line is partly inside the SIC and ZPS Les Aravis, which sets no dog rule",
+          "Commune de Sallanches: no municipal or prefectoral order with a dog rule on the line was found online",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 69,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.6 km is a mountain path (T2), with several stream crossings on the way down: wear proper shoes and help your dog across","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","The car park at Lintre is small: share a car if you can, as the board asks"],
+      terrainType: "Forest tracks and mountain paths",
+      shadeDescription: "Mostly shaded: the tracks run through forest; the two pastures round the Pierre Fendue are open.",
+      terrainDescription: "A walk at the foot of the Aravis above Sallanches: shady forest tracks over the Pont de Bellecombe and the renovated Pont de la Flée across the Coeur torrent, up to two pastures under the cliffs, with the Pierre Fendue, a great split boulder, and a view over the Fiz and the Mont Blanc massif, then down a small path past streams towards Mayères.",
+      waterDescription: "No drinking water is mapped on the line (OSM). The walk crosses the Coeur torrent and several streams. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close in the pastures and at the stream crossings.",
+      tips: "Start at the small Lintre car park at Phiterne above Sallanches: 9.4 km with 505 m of climb, 3 h 30 as the board lists. Share a car if you can, and check the weather before you go.",
+      sourceLinks: [
+        { label: "Asters, CEN 74: La pierre Fendue depuis Lintre", url: "https://rando.nature-haute-savoie.fr/trek/1299" },
+        { label: "Pays du Mont-Blanc tourist offices: guide to walks and sites open to dogs (Sallanches Mont-Blanc)", url: "https://sallanchesmontblanc.com/sites/default/files/Brochure%20Chien_web.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.937283, lng: 6.60252, label: "The small Lintre car park at Phiterne above Sallanches, the published start" },
+      desc: "A shady loop from Lintre above Sallanches over the Coeur torrent to the pastures of the Pierre Fendue under the Aravis, back by a path towards Mayères: 9.4 km, 3 h 30 as Asters, CEN 74 lists."
+    },
+    'haute-savoie-rochebrune-crests': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Haute-Savoie batch 1, Asters CEN 74, French Alps).
+      // Asters, Conservatoire d’espaces naturels de Haute-Savoie, on its Geotrek walking portal: “Sur les crêtes de Rochebrune”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Megève. No reserve, biotope order, wildlife reserve or Natura 2000 site on the line (IGN WFS). Roads: none; 120 m of lane, then forest tracks, the crest track through the top of the ski area, and paths. No T2. Board label “Animaux acceptés”; the board’s own text is about ticks and the impact of dogs on walks. Dog rule: the Pays du Mont-Blanc dog guide bans dogs on ski runs in winter only.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Le Leutaz – Sur les Prés – L’Alpette – Rochebrune – Les Fontanettes (Megève)",
+      distance: 7.9,
+      elevation: 579,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Le Leutaz up to Sur les Prés, along the crest to Rochebrune and back down through the forest, as the board publishes it (7.9 km, 579 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Le Leutaz car park above Megève, the board’s start.",
+        "sequence": "Follow the signs for Sur les Prés and the Pont de Rego along the valley floor, always straight on. Through two pastures, the climb in the forest ends at a fine view of the Sangle and the ridge round the Aiguille Croche: you are at Sur les Prés. Take the forest track to Rochebrune on your left: it crosses the top of the Megève ski area. At the Chalet de l’Alpette, carry on along the track to the right, dropping gently towards Rochebrune. Close the loop by following the signs for Le Leutaz, then Les Fontanettes, down through the forest.",
+        "switches": "Signs for Sur les Prés and the Pont de Rego along the valley floor; straight on through two pastures and up through the forest to Sur les Prés; left on the forest track to Rochebrune across the top of the ski area; right at the Chalet de l’Alpette towards Rochebrune; signs for Le Leutaz, then Les Fontanettes, down through the forest to the car park.",
+        "sources": [
+          {
+            "label": "Asters, CEN 74, Sur les crêtes de Rochebrune (route description, rando.nature-haute-savoie.fr)",
+            "url": "https://rando.nature-haute-savoie.fr/trek/1185",
+            "authority": "Asters, Conservatoire d’espaces naturels de Haute-Savoie",
+            "tag": "nature reserve manager",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The crest track above Megève, on the walk (Guilhem Vellut on Wikimedia Commons, CC BY 2.0), 3 September 2020, 1 m from the line.",
+        route: "Official loop of 7.9 km from The Le Leutaz car park above Megève, as Asters, Conservatoire d’espaces naturels de Haute-Savoie, on its Geotrek walking portal publishes it; the stored line is drawn on 22 OSM ways along the published line, 8 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Le Leutaz car park, the signs for Sur les Prés, then the forest track to L’Alpette and Rochebrune, and back by Le Leutaz and Les Fontanettes, as Asters, CEN 74 describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.9 km loop, 579 m of climb, 4:00 h, Intermédiaire, between 1,317 m and 1,882 m (Asters, Conservatoire d’espaces naturels de Haute-Savoie, Geotrek record 1185). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Asters, CEN 74, “Sur les crêtes de Rochebrune” (rando.nature-haute-savoie.fr, Geotrek record 1185)",
+          "IGN Géoplateforme WFS: the line is outside every national or regional nature reserve, biotope order and wildlife reserve",
+          "Pays du Mont-Blanc tourist offices, “Guide des sites accessibles aux chiens” (Sallanches Mont-Blanc): dogs are banned in the Passy, Sixt-Fer-à-Cheval and Aiguilles Rouges nature reserves and allowed only on a lead in the Contamines-Montjoie reserve; in winter dogs are banned on the ski runs (“Les chiens sont formellement interdits sur les pistes de ski”)",
+          "Commune de Megève: no municipal or prefectoral order with a summer dog rule on the line was found online",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 57,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The crest track crosses the top of the Megève ski area and is shared with mountain bikes in summer: keep your dog close","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","The climb to Sur les Prés is steady: give your dog rests and water"],
+      terrainType: "Forest tracks, the crest track and paths",
+      shadeDescription: "About half in forest on the way up and down; the crest between Sur les Prés and Rochebrune is open.",
+      terrainDescription: "A loop on the heights of Megève with a 360° view from the Mont Blanc to the Fiz and the Aravis: up through two pastures and the forest to Sur les Prés under the Aiguille Croche, along the open crest track across the top of the ski area past the Chalet de l’Alpette to Rochebrune, and back down through the forest by Les Fontanettes.",
+      waterDescription: "No drinking water is mapped on the line (OSM). A restaurant stands about 30 m off the line at Rochebrune (OSM), with hours not given. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on the track on the crest; in winter dogs are banned on the ski runs here.",
+      tips: "Start at the Le Leutaz car park above Megève: 7.9 km with 579 m of climb, 4 h as the board lists. Go on a clear day for the view of the Mont Blanc.",
+      sourceLinks: [
+        { label: "Asters, CEN 74: Sur les crêtes de Rochebrune", url: "https://rando.nature-haute-savoie.fr/trek/1185" },
+        { label: "Pays du Mont-Blanc tourist offices: guide to walks and sites open to dogs (Sallanches Mont-Blanc)", url: "https://sallanchesmontblanc.com/sites/default/files/Brochure%20Chien_web.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.822898, lng: 6.600415, label: "The Le Leutaz car park above Megève, the published start" },
+      desc: "A loop above Megève from Le Leutaz up to Sur les Prés, along the open crest track by L’Alpette to Rochebrune and back down through the forest, with a 360° view of the Mont Blanc, the Fiz and the Aravis: 7.9 km, 4 h as Asters, CEN 74 lists."
+    },
+    'haute-savoie-lac-de-gers-from-samoens': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Haute-Savoie batch 1, Asters CEN 74, French Alps).
+      // Asters, Conservatoire d’espaces naturels de Haute-Savoie, on its Geotrek walking portal: “Lac de Gers depuis Samoëns”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back. Communes: Samoëns and Sixt-Fer-à-Cheval. Outside the Sixt-Fer-à-Cheval nature reserve and every other reserve, biotope order, wildlife reserve and Natura 2000 site (IGN WFS). Roads: none; 100 m of lane at the start, then the forest track all the way. No T2. Board label “Animaux acceptés”; the board’s advice asks for dogs on a lead. Dog rule: lead (board).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pont de Lédédian – Roux – Chalets de Porte – Combe de Gers – Lac de Gers (Samoëns, Sixt-Fer-à-Cheval)",
+      distance: 12.1,
+      elevation: 467,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: up the forest track from the Pont de Lédédian past the Chalets de Porte to the Lac de Gers, and back, as the board publishes it (12.1 km, 467 m up and down, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Lédédian car park, by the Pont de Lédédian above Samoëns, and set off on foot after the bridge, the board’s start.",
+        "sequence": "Take the forest track that climbs, rather steeply, to the place called Roux. Ignore the turnings on the left and stay on the wide track towards the Chalets de Porte, the refuge and the Lac de Gers, with views of the Montagne de Criou and the Giffre valley. At the Chalets de Porte you can see the Grenier de Commune and the Mont Buet. The forest track comes out into the wide Combe de Gers and its pasture: carry on to the right to the lake. Come back the same way to the Pont de Lédédian.",
+        "switches": "Forest track up from the Pont de Lédédian to Roux; ignore the turnings on the left, wide track towards the Chalets de Porte, the refuge and the Lac de Gers; Chalets de Porte; out into the Combe de Gers, right to the lake; back the same way.",
+        "sources": [
+          {
+            "label": "Asters, CEN 74, Lac de Gers depuis Samoëns (route description, rando.nature-haute-savoie.fr)",
+            "url": "https://rando.nature-haute-savoie.fr/trek/1205",
+            "authority": "Asters, Conservatoire d’espaces naturels de Haute-Savoie",
+            "tag": "nature reserve manager",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lac de Gers at the end of the walk (overflorian on Mapillary, CC BY-SA 4.0), 20 June 2016, 23 m from the line.",
+        route: "Official 12.1 km there and back from the Pont de Lédédian above Samoëns, as Asters, CEN 74 publishes it; the stored line is drawn on the OSM ways along the board’s published line, out and back the same way.",
+        routeNumbers: "From the Pont de Lédédian, the forest track signed Chalets de Porte, Refuge and Lac de Gers up to the Combe de Gers and the lake, and back the same way, as Asters, CEN 74 describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 6 (OSM nodes 7873854923).",
+        elevation: "Official 12.1 km there and back, 467 m up and down, 3:00 h, Intermédiaire, between 1,125 m and 1,534 m (Asters, Conservatoire d’espaces naturels de Haute-Savoie, Geotrek record 1205). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Asters, CEN 74, “Lac de Gers depuis Samoëns” (rando.nature-haute-savoie.fr, Geotrek record 1205)",
+          "Asters, CEN 74, “Lac de Gers depuis Samoëns” (Geotrek record 1205), advice: keep dogs on a lead and do not swim (“Chien tenue en laisse et baignade déconseillée”)",
+          "IGN Géoplateforme WFS: the line is outside every national or regional nature reserve, biotope order and wildlife reserve, including the Sixt-Fer-à-Cheval reserve, where dogs are banned",
+          "Pays du Mont-Blanc tourist offices, “Guide des sites accessibles aux chiens” (Sallanches Mont-Blanc): dogs are banned in the Passy, Sixt-Fer-à-Cheval and Aiguilles Rouges nature reserves and allowed only on a lead in the Contamines-Montjoie reserve; in winter dogs are banned on the ski runs (“Les chiens sont formellement interdits sur les pistes de ski”)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 78,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The first part of the forest track climbs steeply: give your dog rests and water","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","The board advises against swimming in the lake: keep your dog out of the water"],
+      terrainType: "A wide forest track",
+      shadeDescription: "Mostly shaded: the track climbs through forest; the Combe de Gers and the lake are open.",
+      terrainDescription: "An easy-to-follow walk on one wide forest track above Samoëns, with views of the Montagne de Criou and the Giffre valley, the Grenier de Commune and the Mont Buet from the Chalets de Porte, out into the wide pasture of the Combe de Gers and its small mountain lake under the Tête de Véret, the Tête de Balacha and the Tête Pelouse.",
+      waterDescription: "No drinking water is mapped on the line (OSM). The board names a refuge at the Lac de Gers. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk, as the board asks, and keep it out of the lake.",
+      tips: "Start at the Lédédian car park, reached by a small, easily missed road on the left a little after the hamlet of La Plaigne on the way up to Samoëns 1600: 12.1 km there and back with 467 m of climb, 3 h as the board lists.",
+      sourceLinks: [
+        { label: "Asters, CEN 74: Lac de Gers depuis Samoëns", url: "https://rando.nature-haute-savoie.fr/trek/1205" },
+        { label: "Pays du Mont-Blanc tourist offices: guide to walks and sites open to dogs (Sallanches Mont-Blanc)", url: "https://sallanchesmontblanc.com/sites/default/files/Brochure%20Chien_web.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.050401, lng: 6.718682, label: "The Lédédian car park by the Pont de Lédédian above Samoëns, the published start" },
+      desc: "A shady forest track from the Pont de Lédédian above Samoëns past the Chalets de Porte to the Combe de Gers and its mountain lake, and back the same way: 12.1 km, 3 h as Asters, CEN 74 lists."
+    },
+    'haute-savoie-chalets-de-doran': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Haute-Savoie batch 1, Asters CEN 74, French Alps).
+      // Asters, Conservatoire d’espaces naturels de Haute-Savoie, on its Geotrek walking portal: “Chalets de Doran : les ailes du gypaète”, drawn on 30 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sallanches. Natura 2000 SIC and ZPS Les Aravis on about 60% of the line; no reserve, biotope order or wildlife reserve (IGN WFS). Roads: 320 m of lane; forest tracks, a mountain path and a 4x4 track down. OSM mountain_hiking (T2) 1.1 km of 7.8 km: caution line. The Dière footbridge is taken down in winter (October to May, depending on the weather), so the season is June to September (board advice). Board label “Animaux acceptés”. Dog rule: none restrictive found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Plan Chevallier – Outredière – Prés d’Outredière – Passerelle de Dière – Chalets de Doran – Les Planes (Sallanches)",
+      distance: 7.9,
+      elevation: 722,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Plan Chevallier up past Outredière to the Chalets de Doran and back down the 4x4 track, as the board publishes it (7.9 km, 722 m of climb, 4:00 h); the board recommends this direction for a gentler descent.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Plan Chevallier car park on the Route d’Outredière above Sallanches, the board’s start, and check the “ouvert / fermé” sign for the Dière footbridge on the yellow waymark posts.",
+        "sequence": "Follow the waymarked route towards Doran by the Sentier du Gypaète. At the first junction, turn right towards the village of Outredière. Keep left and in the same direction, Doran, up a good climb on the forest track with views of the Arve valley and the Mont Blanc massif behind. Near the chalets of the Prés d’Outredière, turn left along the edge of the field. A short traverse across the slope brings you to the footbridge over the Dière torrent. After the footbridge the path carries on to the right up a few wooden steps into the Combe de Doran and its chalets. From the Doran chalets, go back down following Plan Chevallier on the 4x4 track and the hamlet of Les Planes. After a long descent on this track, nearly at the edge of the forest, turn left towards Plan Chevallier and Outredière.",
+        "switches": "Waymarks for Doran by the Sentier du Gypaète; right at the first junction towards Outredière; keep left towards Doran up the forest track; left along the field edge by the Prés d’Outredière; traverse to the Dière footbridge; right up the wooden steps to the Doran chalets; down the 4x4 track towards Plan Chevallier and Les Planes; left near the forest edge towards Plan Chevallier and Outredière.",
+        "sources": [
+          {
+            "label": "Asters, CEN 74, Chalets de Doran : les ailes du gypaète (route description, rando.nature-haute-savoie.fr)",
+            "url": "https://rando.nature-haute-savoie.fr/trek/1118",
+            "authority": "Asters, Conservatoire d’espaces naturels de Haute-Savoie",
+            "tag": "nature reserve manager",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel of Notre-Dame-de-la-Paix-du-Monde in the Doran pasture, on the walk (Peter Potrowl on Wikimedia Commons, CC BY-SA 3.0), 20 August 2014, 26 m from the line.",
+        route: "Official loop of 7.9 km from The Plan Chevallier car park on the Route d’Outredière above Sallanches, as Asters, Conservatoire d’espaces naturels de Haute-Savoie, on its Geotrek walking portal publishes it; the stored line is drawn on 30 OSM ways along the published line, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Plan Chevallier, the yellow waymarks for Doran by the Sentier du Gypaète past Outredière and over the Dière footbridge to the Chalets de Doran, and back down the 4x4 track by Les Planes, as Asters, CEN 74 describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.9, km 4 (OSM nodes 7820713135, 4346342975).",
+        elevation: "Official 7.9 km loop, 722 m of climb, 4:00 h, Intermédiaire, between 826 m and 1,507 m (Asters, Conservatoire d’espaces naturels de Haute-Savoie, Geotrek record 1118). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Asters, CEN 74, “Chalets de Doran : les ailes du gypaète” (rando.nature-haute-savoie.fr, Geotrek record 1118)",
+          "IGN Géoplateforme WFS: the line is outside every national or regional nature reserve, biotope order and wildlife reserve",
+          "Natura 2000: the line is partly inside the SIC and ZPS Les Aravis, which sets no dog rule",
+          "Commune de Sallanches: no municipal or prefectoral order with a dog rule on the line was found online",
+          "OpenStreetMap ways along the board’s line (30 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 43,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.1 km is a mountain path (T2), with a long, steady climb on the forest track: wear proper shoes and give your dog rests and water","The footbridge over the Dière torrent is taken down in winter, from October to May depending on the weather: check the “ouvert / fermé” sign at the start","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","Bearded vultures fly over the Doran cirque: keep your dog on the path so as not to disturb them"],
+      terrainType: "Forest tracks, a mountain path and a 4x4 track",
+      shadeDescription: "Less than half shaded: the climb is in forest; the Prés d’Outredière, the Doran pasture and much of the 4x4 track are open.",
+      terrainDescription: "A forest loop to the Doran pasture, set in a great cirque of mountains under the Pointe Percée, the highest summit of the Aravis: up the forest track past Outredière with views of the Arve valley and the Mont Blanc, a short traverse over the Dière footbridge to the chalets and chapel of Doran, a good place to watch bearded vultures without disturbing them, and back down a long 4x4 track by Les Planes.",
+      waterDescription: "OSM marks a drinking-water point about 45 m off the line by the Doran chalets, at about km 4.2. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close in the Doran pasture and on the steps after the footbridge.",
+      tips: "Start at the Plan Chevallier car park on the Route d’Outredière above Sallanches: 7.9 km with 722 m of climb, 4 h as the board lists. Go from June to September, when the Dière footbridge is in place, and check the sign at the start.",
+      sourceLinks: [
+        { label: "Asters, CEN 74: Chalets de Doran : les ailes du gypaète", url: "https://rando.nature-haute-savoie.fr/trek/1118" },
+        { label: "Pays du Mont-Blanc tourist offices: guide to walks and sites open to dogs (Sallanches Mont-Blanc)", url: "https://sallanchesmontblanc.com/sites/default/files/Brochure%20Chien_web.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.968218, lng: 6.611941, label: "The Plan Chevallier car park on the Route d’Outredière above Sallanches, the published start" },
+      desc: "A forest loop from Plan Chevallier above Sallanches over the Dière footbridge to the Doran pasture and its chapel under the Pointe Percée, back down a 4x4 track: 7.9 km, 4 h as Asters, CEN 74 lists."
+    },
+    'haute-savoie-lac-d-armancette': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Haute-Savoie batch 1, Asters CEN 74, French Alps).
+      // Asters, Conservatoire d’espaces naturels de Haute-Savoie, on its Geotrek walking portal: “Balade au lac d’Armancette”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back. Commune: Les Contamines-Montjoie. Most of the line is inside the Réserve naturelle nationale des Contamines-Montjoie (and the Natura 2000 SIC Contamines-Montjoie – Miage – Tré la Tête), where decree 79-748 bans dogs that are not on a lead. Roads: none; forest tracks and a path. OSM mountain_hiking (T2) 2.2 km of 4.8 km: caution line. Board label “Animaux acceptés”. Dog rule: lead (reserve decree).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Frasse – Lac d’Armancette (Les Contamines-Montjoie)",
+      distance: 4.8,
+      elevation: 414,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: up the forest tracks and the path from La Frasse to the Lac d’Armancette, and back, as the board publishes it (4.8 km, 414 m up and down, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the La Frasse car park at the end of the road to the hamlet of La Frasse, above the centre of Les Contamines-Montjoie, the board’s start.",
+        "sequence": "From the car park, walk up the forest track to the junction. There, take the forest track on the right, on the level, towards the Lac d’Armancette. Turn left onto the forest track that climbs, and carry straight on towards the Lac d’Armancette at the next two junctions. Take the path on the left signed Lac d’Armancette up to the lake. Come back the same way.",
+        "switches": "Forest track up from the La Frasse car park to the junction; right on the level track towards the Lac d’Armancette; left on the climbing track; straight on at the next two junctions; left on the path to the lake; back the same way.",
+        "sources": [
+          {
+            "label": "Asters, CEN 74, Balade au lac d’Armancette (route description, rando.nature-haute-savoie.fr)",
+            "url": "https://rando.nature-haute-savoie.fr/trek/149",
+            "authority": "Asters, Conservatoire d’espaces naturels de Haute-Savoie",
+            "tag": "nature reserve manager",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lac d’Armancette at the top of the walk (Rémih on Wikimedia Commons, CC BY-SA 4.0), 23 June 2023, 10 m from the line.",
+        route: "Official 4.8 km there and back from the La Frasse car park, as Asters, CEN 74 publishes it; the stored line is drawn on the OSM ways along the board’s published line, out and back the same way.",
+        routeNumbers: "From the La Frasse car park, the forest tracks and the path signed Lac d’Armancette up to the lake, and back the same way, as Asters, CEN 74 describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.9 (OSM nodes 4305878189, 3033247819).",
+        elevation: "Official 4.8 km there and back, 414 m up and down, 2:00 h, Facile, between 1,269 m and 1,676 m (Asters, Conservatoire d’espaces naturels de Haute-Savoie, Geotrek record 149). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Asters, CEN 74, “Balade au lac d’Armancette” (rando.nature-haute-savoie.fr, Geotrek record 149)",
+          "Decree 79-748 of 29 August 1979 creating the Réserve naturelle des Contamines-Montjoie (consolidated text, Préfecture de la Haute-Savoie): dogs that are not on a lead are banned in the whole reserve (“La présence des chiens non tenus en laisse est interdite sur l’ensemble du territoire de la réserve naturelle”)",
+          "Pays du Mont-Blanc tourist offices, “Guide des sites accessibles aux chiens” (Sallanches Mont-Blanc): dogs are banned in the Passy, Sixt-Fer-à-Cheval and Aiguilles Rouges nature reserves and allowed only on a lead in the Contamines-Montjoie reserve; in winter dogs are banned on the ski runs (“Les chiens sont formellement interdits sur les pistes de ski”)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.2 km of the walk, counting the way back, is a mountain path (T2) up to the lake: wear proper shoes","The walk is inside the Contamines-Montjoie nature reserve: keep your dog on a lead and on the path, birds nest on the ground here"],
+      terrainType: "Forest tracks, then a mountain path",
+      shadeDescription: "Mostly shaded: forest tracks almost to the lake; the lake itself is open.",
+      terrainDescription: "An easy, mostly forest walk inside the Contamines-Montjoie nature reserve: up the forest tracks from La Frasse and a path to the Lac d’Armancette, a small lake tucked into its forest under the Dômes de Miage, with an open view of the Dômes de Miage and the Mont Joly.",
+      waterDescription: "OSM marks a drinking-water point by a wayside shrine on the line at about km 1, on the way up and on the way back. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: dogs off the lead are banned in the Contamines-Montjoie nature reserve.",
+      tips: "Start at the La Frasse car park at the end of the road above Les Contamines-Montjoie: 4.8 km there and back with 414 m of climb, 2 h as the board lists. A good short walk for a hot day, mostly in the shade.",
+      sourceLinks: [
+        { label: "Asters, CEN 74: Balade au lac d’Armancette", url: "https://rando.nature-haute-savoie.fr/trek/149" },
+        { label: "Réserve naturelle des Contamines-Montjoie: decree 79-748, consolidated (Préfecture de la Haute-Savoie)", url: "https://www.haute-savoie.gouv.fr/contenu/telechargement/3530/17927/file/decret_79-748_consolide.pdf" },
+        { label: "Pays du Mont-Blanc tourist offices: guide to walks and sites open to dogs (Sallanches Mont-Blanc)", url: "https://sallanchesmontblanc.com/sites/default/files/Brochure%20Chien_web.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.823047, lng: 6.735722, label: "The La Frasse car park at the end of the road above Les Contamines-Montjoie, the published start" },
+      desc: "A mostly forest walk from La Frasse above Les Contamines-Montjoie to the small Lac d’Armancette under the Dômes de Miage, and back the same way: 4.8 km, 2 h as Asters, CEN 74 lists."
     }
   };
 

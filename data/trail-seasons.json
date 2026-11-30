@@ -2686,6 +2686,22 @@
         }
       }
     },
+    "haute-savoie-chalets-de-doran": {
+      "highPoint": 1489,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Asters, CEN 74, “Chalets de Doran : les ailes du gypaète” (Geotrek record 1118), advice: the Dière footbridge is closed in winter, October to May depending on the weather",
+          "url": "https://rando.nature-haute-savoie.fr/trek/1118",
+          "accessedAt": "2026-11-30"
+        }
+      }
+    },
     "haute-savoie-charmes-de-seythenex": {
       "highPoint": 863,
       "snow": {
@@ -2696,6 +2712,59 @@
         ],
         "likelihood": "possible",
         "highPoint": 863
+      }
+    },
+    "haute-savoie-lac-d-armancette": {
+      "highPoint": 1642,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1642
+      }
+    },
+    "haute-savoie-lac-de-gers-from-samoens": {
+      "highPoint": 1554,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1554
+      }
+    },
+    "haute-savoie-pierre-fendue-from-lintre": {
+      "highPoint": 1437,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1437
+      }
+    },
+    "haute-savoie-rochebrune-crests": {
+      "highPoint": 1870,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1870
       }
     },
     "hautes-alpes-balcons-de-rambaud": {
