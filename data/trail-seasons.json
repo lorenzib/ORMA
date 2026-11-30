@@ -1062,6 +1062,18 @@
         "highPoint": 2248
       }
     },
+    "como-intelvi-rifugio-prabello": {
+      "highPoint": 1190,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1190
+      }
+    },
     "como-nesso-budanchen-waterfall": {
       "highPoint": 619,
       "snow": {

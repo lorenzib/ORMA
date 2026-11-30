@@ -192,6 +192,7 @@
     ['Villa di Chiavenna', 46.3310, 9.4800, 'Valchiavenna', 'lombardy', 'sondrio'],
     ['Como', 45.8081, 9.0852, 'Lake Como', 'lombardy', 'como'],
     ['Brunate', 45.8193, 9.0960, 'Lake Como', 'lombardy', 'como'],
+    ['Cerano d\'Intelvi / Val d\'Intelvi', 45.9213, 9.0723, 'Lake Como', 'lombardy', 'como'],
     ['Nesso', 45.9116, 9.1557, 'Lake Como', 'lombardy', 'como'],
     ['Canzo / Triangolo Lariano', 45.8481, 9.2722, 'Lake Como', 'lombardy', 'como'],
     ['Bellagio', 45.9870, 9.2610, 'Lake Como', 'lombardy', 'como'],

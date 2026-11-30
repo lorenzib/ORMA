@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T15:59:40.844Z",
+  "generatedAt": "2026-11-30T16:49:55.373Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -507,8 +507,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 29,
-      "trails": "data/regions/lombardy-trails.js?v=b19e32ba70f2",
+      "trailCount": 30,
+      "trails": "data/regions/lombardy-trails.js?v=eb44c62d4a37",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -538,7 +538,8 @@
         "camonica-val-malza": "data/trail-details/camonica-val-malza.js?v=a41fa5921636",
         "lecco-valgreghentino-monte-di-brianza": "data/trail-details/lecco-valgreghentino-monte-di-brianza.js?v=5650b6faa7c6",
         "como-nesso-budanchen-waterfall": "data/trail-details/como-nesso-budanchen-waterfall.js?v=85f9fe6c86f0",
-        "lecco-cernusco-montevecchia-curone": "data/trail-details/lecco-cernusco-montevecchia-curone.js?v=4f05681224fa"
+        "lecco-cernusco-montevecchia-curone": "data/trail-details/lecco-cernusco-montevecchia-curone.js?v=4f05681224fa",
+        "como-intelvi-rifugio-prabello": "data/trail-details/como-intelvi-rifugio-prabello.js?v=3f27344086b5"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -1231,6 +1232,7 @@
     "lecco-valgreghentino-monte-di-brianza": "lombardy",
     "como-nesso-budanchen-waterfall": "lombardy",
     "lecco-cernusco-montevecchia-curone": "lombardy",
+    "como-intelvi-rifugio-prabello": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -1957,6 +1959,7 @@
     "haute-savoie-lac-d-armancette": "lac-d-armancette-from-la-frasse",
     "haute-savoie-plateau-des-pres-par-la-balme": "plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge",
     "haute-savoie-sentier-de-lornaz-verchaix": "sentier-de-lornaz-loop-from-verchaix",
+    "como-intelvi-rifugio-prabello": "rifugio-prabello-swiss-border-loop",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2573,6 +2576,7 @@
     "lac-d-armancette-from-la-frasse": "haute-savoie-lac-d-armancette",
     "plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge": "haute-savoie-plateau-des-pres-par-la-balme",
     "sentier-de-lornaz-loop-from-verchaix": "haute-savoie-sentier-de-lornaz-verchaix",
+    "rifugio-prabello-swiss-border-loop": "como-intelvi-rifugio-prabello",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

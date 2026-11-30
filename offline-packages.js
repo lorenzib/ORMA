@@ -69,6 +69,7 @@
     'cembra-san-leonardo-lisignago': "San Leonardo e le campagne di Lisignago",
     'cembra-vecchi-mestieri-grumes': "Il Sentiero dei vecchi mestieri – da Grumes",
     'colle-passeggiata-intorno-al-colle': "Walk round the Colle di Santa Lucia",
+    'como-intelvi-rifugio-prabello': "Rifugio Prabello on the Swiss border",
     'como-nesso-budanchen-waterfall': "Nesso to the Budanchen waterfall",
     'corio-sentiero-del-redio': "Sentiero del Redìo, Corio",
     'cortina-anello-dei-tre-rifugi': "Three-hut loop from Malga Ra Stua",

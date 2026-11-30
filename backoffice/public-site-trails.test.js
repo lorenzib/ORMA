@@ -362,8 +362,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 614 and 612 with two more Asters (CEN 74) walks: the Plateau des
     // Prés by La Balme from Notre-Dame-de-la-Gorge, and the Sentier de
     // Lornaz at Verchaix.
-    expect(catalogue).toHaveLength(614);
-    expect(currentSiteTrails(catalogue)).toHaveLength(612);
+    // Then 615 and 613 with one Lombardy walk from the in-Lombardia
+    // re-screen: the Rifugio Prabello on the Swiss border.
+    expect(catalogue).toHaveLength(615);
+    expect(currentSiteTrails(catalogue)).toHaveLength(613);
   });
 
   test('requires the artwork the public trail page needs',()=>{

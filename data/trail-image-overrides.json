@@ -1091,6 +1091,23 @@
       }
     },
     {
+      "id": "como-intelvi-rifugio-prabello",
+      "approvedReviewId": "commons-como-intelvi-rifugio-prabello-on-route",
+      "approvedAt": "2026-11-30T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/como-intelvi-rifugio-prabello.jpg",
+        "heroImage": "images/trails/como-intelvi-rifugio-prabello.jpg",
+        "imageAlt": "A tall cream mountain hut with red shutters on a grassy ridge, picnic tables with checked cloths, walkers, a wooden fence and yellow signposts under a blue sky with big clouds",
+        "imageCredit": "The Rifugio Prabello on a September day, on the walk (cropped from a panorama)",
+        "imageCreditText": "The Rifugio Prabello on a September day, on the walk (cropped from a panorama) by Kaitu",
+        "imageCreator": "Kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Prabello_(foto_panoramica).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "como-nesso-budanchen-waterfall",
       "approvedReviewId": "commons-como-nesso-budanchen-waterfall-on-route",
       "approvedAt": "2026-11-30T21:00:00.000Z",
