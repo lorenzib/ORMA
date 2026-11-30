@@ -79575,6 +79575,278 @@
       sideTrips: [{"km":2.98,"note":"Out to Tetti Mauri and back to the path for Tetti Baudinet, about 100 m each way, as the board’s directions say (“spingersi fino a Tetti Mauri… e poi ritornare sui propri passi”) and its own line goes."}],
       startPoint: { lat: 44.284797, lng: 7.682715, label: "The Cappella dell’Olocco above Vigna, Chiusa di Pesio, the published start (a few parking spaces by the chapel)" },
       desc: "A loop from the Cappella dell’Olocco above the Pesio valley through restored and ruined hamlets up to the Rifugio Baudinet and back through the beech wood: 6.7 km, 2:25 h as the Alpi Marittime protected-areas authority lists."
+    },
+    'val-tanaro-monte-galero': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 8, Alpi Marittime park Geotrek board (second pass)).
+      // the Ente di gestione delle Aree protette delle Alpi Marittime on the Marittime-Mercantour Geotrek board: “L’anello del Monte Galero”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Garessio (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Regione Piemonte WFS). Roads: none; 1.1 km of forest track, the rest path. OSM sac_scale: 5.8 km of T2 (mountain_hiking), no T3 or harder; the board’s “slightly exposed” traverse below the west sub-summit is on T2 path: caution line. Built on the board’s own main line (owner, 30 Nov: optional extensions are not offered): the longer way by the Passo delle Caranche and the detour to the west sub-summit are left out. A loop (1% walked twice). Photo: the summit cross, Commons, 4 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bocchino delle Meraviglie – Monte Galero – Dorsale del Monte Galero – Prato del Poco – Fontana delle Meraviglie (Garessio)",
+      distance: 6.83,
+      elevation: 618,
+      hours: '3.25',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Bocchino delle Meraviglie over Monte Galero, as the board describes and draws it (6.8 km, 618 m of climb, 3:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Bocchino delle Meraviglie (1,191 m), about 3 km along the dirt road that leaves the Colle San Bernardo behind a wind turbine (ignore the side branches); a small lay-by takes a few cars.",
+        "sequence": "Where the dirt road forks into two forest tracks, take the left one, which climbs fairly steeply through the wood. A few tens of metres past the first right-hand hairpin, leave the track and take the clear path on the left, which climbs through the beech wood in long traverses. At a signed junction leave the main path towards the Passo delle Caranche and turn right. The path climbs steadily in zigzags through beech and fir to the east ridge of Monte Galero; join the path from the Passo delle Caranche and follow it right (west) along the wide, open ridge, steeper towards the end, to the foot of the grassy summit cone. A short, very steep climb leads to the summit of Monte Galero (1,709 m) and its cross, with a view all round. Carry on west along the crest, losing a little height, to a junction and turn left. After a short traverse south of the west sub-summit, easy but slightly exposed, you are back on the crest: a very steep descent between rock pinnacles on the grassy slope leads quickly to the foot of the ridge (1,507 m). There, leave the branch ahead for the Colle del Prione and turn right. The path traverses down through beech wood, crosses a logging area (follow the waymarks) and a dirt track, then follows a ridge down to the Prato del Poco. Ignore the path ahead towards Trappa and turn back sharply east (right) onto an old forest track that winds along the slope. At the Rio Bianco gully, damaged by a landslide, leave the track and go down left; after a short climb the path descends a long way through the beech wood, then climbs in tight bends to the Fontana delle Meraviglie (1,174 m). Cross the little stream, climb the few metres to a dirt track and go right, ignoring the left branch to the Pilone di Sant’Anna, back to the Bocchino delle Meraviglie.",
+        "switches": "Left fork at the Bocchino; left onto the path just past the first hairpin; right at the signed junction (not the Passo delle Caranche); right (west) along the east ridge to the summit of Monte Galero; west along the crest, left at the junction; slightly exposed traverse, then the steep descent past the pinnacles; right at the foot of the ridge (not the Colle del Prione); across the logging area and the track to the Prato del Poco; sharp right (east) on the old forest track; left down at the Rio Bianco landslide; up to the Fontana delle Meraviglie; right on the dirt track back to the Bocchino.",
+        "sources": [
+          {
+            "label": "Ente di gestione delle Aree protette delle Alpi Marittime, L’anello del Monte Galero (route description, Destination Marittime Mercantour)",
+            "url": "https://destination.marittimemercantour.eu/trek/177102",
+            "authority": "Ente di gestione delle Aree protette delle Alpi Marittime",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The summit cross of Monte Galero, with Monte Armetta behind, on the walk (F Ceragioli on Wikimedia Commons, CC BY-SA 3.0), 30 June 2014, 4 m from the line.",
+        route: "Official 6.8 km loop from the Bocchino delle Meraviglie, Garessio, as the Ente di gestione delle Aree protette delle Alpi Marittime publishes it on the Marittime-Mercantour Geotrek board (618 m up, 3:15 h, Facile); the stored line follows the board’s own Geotrek line on OSM ways.",
+        routeNumbers: "From the Bocchino delle Meraviglie, up through the beech wood to the east ridge and the summit of Monte Galero, then down past the rock pinnacles of the west ridge and back by the Prato del Poco and the Fontana delle Meraviglie, as the Ente di gestione delle Aree protette delle Alpi Marittime describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.8 km loop, 618 m of climb, 3:15 h, Facile, between 1,119 m and 1,705 m (Ente di gestione delle Aree protette delle Alpi Marittime, Geotrek record 177102). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ente di gestione delle Aree protette delle Alpi Marittime, “L’anello del Monte Galero” (destination.marittimemercantour.eu, Geotrek record 177102)",
+          "No dog rule found online for the Comune di Garessio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 30 Nov 2026)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'moderate',
+      exposure: true,
+      surfaceHazards: ["Most of the walk (5.8 km) is graded T2 (mountain path): the climb to the summit cone and the descent between the pinnacles of the west ridge are very steep, so take them slowly with older or short-legged dogs","Just past the summit a short traverse below the west sub-summit is slightly exposed: keep your dog close and on a lead, and be careful when the ground is wet","Follow the waymarks closely through the logging area below the ridge and where the Rio Bianco landslide has broken the old track","The 3 km dirt road to the start gets rougher towards the end"],
+      terrainType: "Woodland and ridge paths and old forest tracks",
+      shadeDescription: "Mostly shaded: beech and fir wood on the climb and the descent; the ridge and the summit are open.",
+      terrainDescription: "A climb to one of the last peaks of the Alps before they fall away towards Liguria, with a view from the Alpine arc to the sea. Faint woodland paths, sometimes hidden under the leaves, lead up through big beech woods to bare grassy ridges; the west ridge bristles with rock pinnacles, and the way back follows old forest tracks.",
+      waterDescription: "The Fontana delle Meraviglie, a small spring with a concrete intake, is just before the end. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead on the exposed traverse and the steep descent past the pinnacles.",
+      tips: "Start at the Bocchino delle Meraviglie, 3 km up a dirt road from the Colle San Bernardo above Garessio: 6.8 km with 618 m of climb, 3:15 h as the board lists. Leave the steep summit cone and the exposed traverse for dry days.",
+      sourceLinks: [
+        { label: "Destination Marittime Mercantour: L’anello del Monte Galero", url: "https://destination.marittimemercantour.eu/trek/177102" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.164514, lng: 8.020487, label: "The Bocchino delle Meraviglie, at the end of the dirt road from the Colle San Bernardo above Garessio, the published start" },
+      desc: "A loop from the Bocchino delle Meraviglie above Garessio through beech wood and along an open ridge to the summit of Monte Galero, and down past its rock pinnacles: 6.8 km, 3:15 h as the Alpi Marittime protected-areas authority lists."
+    },
+    'valle-gesso-colletto-della-lausa': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 8, Alpi Marittime park Geotrek board (second pass)).
+      // the Ente di gestione delle Aree protette delle Alpi Marittime on the Marittime-Mercantour Geotrek board: “L’anello del Colletto della Lausa”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Entracque (no commune dog rule found online: national rule). About three-quarters of the line is in the Natura 2000 site IT1160056 Alpi Marittime (ZSC/ZPS), outside the natural park: no general dog rule in its site-specific measures. Roads: about 270 m of village lanes in Entracque and 10 m on Corso Francia (SP273, crossed); the rest is mule track, track and path. OSM sac_scale hiking or untagged only. Built on the board’s own main line (owner, 30 Nov): the board’s two short detours (Tetti Violin, the inside of the Gorge della Reina) are not on its line, and the shorter-loop option at Tetti Stramondin is not offered. The board advises against summer days; it suits the shoulder seasons. 0% walked twice. Photo: the Gorge della Reina, Commons, 11 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Entracque – Rio Costabella – Gorge della Reina – Tetti Stramondin – Vallone di Costabella – Colletto della Lausa (Entracque)",
+      distance: 6.47,
+      elevation: 454,
+      hours: '2.83',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Entracque that crosses its own way once at the stone bridge on the Rio Costabella, as the board draws it (6.4 km, 454 m of climb, 2:50 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the chapel of Sant’Antonio in Entracque (922 m): at the entrance to the village follow the signs left for Trinità; there is parking for a few cars.",
+        "sequence": "About 50 m from the church, take Strada Spianta on the right, a small tarmac lane that soon becomes a mule track climbing into the wood. It traverses the slope and crosses the Rio Costabella on a small stone bridge, then runs almost level through the wood and over a stream on a wooden bridge. After a short climb it reaches a dirt track: keep right to the next fork and take the wide mule track on the right. It climbs through the wood and splits into two paths: keep left, go through a small beech wood and come out below tall limestone walls. Bear left over a stream and climb again, past the mouth of the narrow, deep Gorge della Reina on the right, then climb steeply to the grassy saddle with the ruins of Tetti Stramondin (1,228 m). Just down the other side, at a junction, carry straight on down the Vallone di Costabella, with a few bends through a lovely mixed wood. After a long descending traverse, a couple of turns lead to a clearing: ignore the branch on the left and keep right. A few metres lower, take the mule track to the left beside the Rio Costabella, back to the small stone bridge. Turn right onto the path that drops gently across the wooded slope, crosses a small gully and climbs again; past a second gully, on more open ground, a steeper climb in a few wide bends leads to the Colletto della Lausa (about 1,305 m). On the saddle, leave the path on the right for the Passo di Costabella and keep left. The easy path drops in tight bends through thick larch and fir wood, then in wider ones, crosses a small stream bed, turns south and leaves the wood as a grassy mule track behind the houses of Entracque. At a last bend it joins a dirt track: go left, then down the tarmac lane Via Caduti in Guerra to Corso Francia, turn left and walk up back to the chapel of Sant’Antonio.",
+        "switches": "Strada Spianta from the chapel; mule track over the stone bridge on the Rio Costabella and the wooden bridge; right on the dirt track, then right on the wide mule track; left where it splits, below the limestone walls; past the mouth of the Gorge della Reina up to Tetti Stramondin; straight on down the Vallone di Costabella; right at the clearing, then left on the mule track to the stone bridge; right on the path and up to the Colletto della Lausa; left on the saddle (not the Passo di Costabella); down through the larch wood to Entracque; left on the track, down Via Caduti in Guerra, left on Corso Francia to the chapel.",
+        "sources": [
+          {
+            "label": "Ente di gestione delle Aree protette delle Alpi Marittime, L’anello del Colletto della Lausa (route description, Destination Marittime Mercantour)",
+            "url": "https://destination.marittimemercantour.eu/trek/148507",
+            "authority": "Ente di gestione delle Aree protette delle Alpi Marittime",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The mouth of the Gorge della Reina, beside the walk (Einaz80 on Wikimedia Commons, CC BY-SA 4.0), 7 December 2016, 11 m from the line.",
+        route: "Official 6.4 km loop from the chapel of Sant’Antonio, Entracque, as the Ente di gestione delle Aree protette delle Alpi Marittime publishes it on the Marittime-Mercantour Geotrek board (454 m up, 2:50 h, Facile); the stored line follows the board’s own Geotrek line on OSM ways.",
+        routeNumbers: "From the chapel of Sant’Antonio in Entracque, by Strada Spianta and the mule tracks past the Gorge della Reina to Tetti Stramondin, down the Vallone di Costabella and up again to the Colletto della Lausa, then down through the larch wood to Entracque, as the Ente di gestione delle Aree protette delle Alpi Marittime describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.4 km loop, 454 m of climb, 2:50 h, Facile, between 896 m and 1,294 m (Ente di gestione delle Aree protette delle Alpi Marittime, Geotrek record 148507). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ente di gestione delle Aree protette delle Alpi Marittime, “L’anello del Colletto della Lausa” (destination.marittimemercantour.eu, Geotrek record 148507)",
+          "No dog rule found online for the Comune di Entracque, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Most of the line is in the Natura 2000 site IT1160056 Alpi Marittime (ZSC/ZPS) but outside the natural park; its site-specific conservation measures set no general dog rule (they ask the managing body to mark grouse breeding areas where dogs must be on a lead from 1 May to 15 August, and none is mapped online), so the national rule applies",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 54,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The slopes face the sun and the board advises against the walk on summer days: go in spring, autumn or on a cool winter day","The climb to Tetti Stramondin and the climb to the Colletto della Lausa are steep in places: take them slowly with older or short-legged dogs","The gorge holds snow and ice long after the rest of the walk has thawed: do not go into it with your dog","Keep your dog on a lead on the lanes in Entracque and where you cross Corso Francia"],
+      terrainType: "Old mule tracks, woodland paths and a few village lanes",
+      shadeDescription: "About half shaded: mixed woods in the Vallone di Costabella and larch and fir wood below the Colletto della Lausa; the climbs on the sunny slopes are open.",
+      terrainDescription: "A loop on old mule tracks above Entracque, on sunny slopes that make it a walk for the shoulder seasons: past tall limestone walls and the mouth of the narrow Gorge della Reina, over the grassy saddle of the ruined hamlet of Tetti Stramondin, down the wooded Vallone di Costabella and back over the Colletto della Lausa through a quiet larch and fir wood.",
+      waterDescription: "There is no water on the line itself. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead in Entracque and close to you near the gorge.",
+      tips: "Start at the chapel of Sant’Antonio in Entracque: 6.4 km with 454 m of climb, 2:50 h as the board lists. The sunny slopes make it a spring, autumn and winter walk; the board advises against it on summer days.",
+      sourceLinks: [
+        { label: "Destination Marittime Mercantour: L’anello del Colletto della Lausa", url: "https://destination.marittimemercantour.eu/trek/148507" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ente di gestione delle Aree protette delle Alpi Marittime, IT1160056 Alpi Marittime: site-specific conservation measures", url: "https://www.areeprotettealpimarittime.it/media/3733cfde.pdf" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.239935, lng: 7.401267, label: "The chapel of Sant’Antonio in Entracque, on the road towards Trinità, the published start (parking for a few cars)" },
+      desc: "A loop from Entracque on old mule tracks past the Gorge della Reina to Tetti Stramondin, down the Vallone di Costabella and over the Colletto della Lausa: 6.4 km, 2:50 h as the Alpi Marittime protected-areas authority lists."
+    },
+    'vermenagna-colle-della-boaria': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 8, Alpi Marittime park Geotrek board (second pass)).
+      // the Ente di gestione delle Aree protette delle Alpi Marittime on the Marittime-Mercantour Geotrek board: “Il Colle della Boaria”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the board times the walk one way only.
+      // Commune: Limone Piemonte (no commune dog rule found online: national rule); the col is on the French border (La Brigue). Most of the line is in the Natura 2000 site IT1160056 Alpi Marittime (ZSC/ZPS), outside the natural park: no general dog rule in its site-specific measures. The board’s text describes only the climb from the end of the road to the Colle della Boaria (0:35 + 1:25 h = its 2 h), so the described climb is walked there and back on the same path (owner 12 Nov one-way rule; coordinator 30 Nov); the board’s undescribed lollipop return is not drawn. The line is the board’s own Geotrek line cut at the col (8 m from the OSM saddle). Roads: none; 460 m of forest track, the rest path; no OSM T2 on the climb. Climb and time measured by ORMA (EU-DEM 25 m, DIN 33466). Photo: border stone 219 at the col, Commons, 2 m from the line.
+      // The stored line follows the board’s own line, 100% and 97%.
+      area: "Vallone di San Giovanni – Maire Valletta – Gias sottano della Perla – Vallone della Boaria – Colle della Boaria (Limone Piemonte)",
+      distance: 4.8,
+      elevation: 502,
+      hours: '3.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board describes the climb to the Colle della Boaria one way (2 h up); ORMA walks it there and back on the same path: 4.8 km with 502 m up and 496 m down, measured by ORMA from EU-DEM. The time, about 3 h 15, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the end of the dirt road in the Vallone di San Giovanni, above Limone Piemonte: from the start of the village take Corso Torino, Via Valleggia, Via Almellina and Via San Giovanni, and at the Casali Brick carry on up the dirt road to its end.",
+        "sequence": "Carry on up the forest track. Where it forks, keep left (signs for the “Via Ferrata”). The track climbs briefly through beech wood to the Maire Valletta, leaves the path to the Lago Terrasole on the right and ends a few metres further on. A path carries on south across a flat with the ruins of a few summer huts and leaves a fainter link to the Lago Terrasole on the right; turn left below the walls of the Bec Valletta, where the via ferrata starts. At about 1,590 m the path forks: ignore the path ahead for the Colletto Campanin and keep left. Drop to ford the stream, follow the left bank of a deep gorge and reach the junction by the Gias sottano della Perla (about 1,652 m): turn left for the Colle della Boaria (right goes to the Colle della Perla). The climb resumes in a few wide bends up the grassy slope, where tall grass can hide the path; the bends soon get steep on gravel and lead into a kind of gully, which you climb along its right-hand side. Out of the gully, cross to the left side and climb a steep step in many easy zigzags, then carry on a long way along the side of the valley, less steeply. A short pull in a few bends leads to a meadow plateau; cross it, then climb the last step through grass and small rocks to the Colle della Boaria (2,102 m), with its border stone and a wooden cross. Come back the same way.",
+        "switches": "Forest track from the end of the road; left at the fork (Via Ferrata); Maire Valletta, track ends; path south across the ruined huts; left below the Bec Valletta; left at about 1,590 m (not the Colletto Campanin); ford and along the gorge to the Gias sottano della Perla; left for the Colle della Boaria; grassy then steep gravel bends into the gully; across to the left side and up the zigzags; long traverse, meadow plateau, last step to the col; back the same way.",
+        "sources": [
+          {
+            "label": "Ente di gestione delle Aree protette delle Alpi Marittime, Il Colle della Boaria (route description, Destination Marittime Mercantour)",
+            "url": "https://destination.marittimemercantour.eu/trek/165107",
+            "authority": "Ente di gestione delle Aree protette delle Alpi Marittime",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Border stone 219 at the Colle della Boaria, the top of the walk (Clwacker on Wikimedia Commons, CC BY-SA 4.0), 15 September 2024, 2 m from the line.",
+        route: "The Ente di gestione delle Aree protette delle Alpi Marittime describes the climb from the end of the road in the Vallone di San Giovanni to the Colle della Boaria (2 h up, Media) on the Marittime-Mercantour Geotrek board; ORMA walks that climb there and back on the same path, 4.8 km with 502 m up and down (EU-DEM), on the board’s own Geotrek line as far as the col.",
+        routeNumbers: "From the end of the road in the Vallone di San Giovanni, by the Maire Valletta, the foot of the Bec Valletta and the Gias sottano della Perla up the Vallone della Boaria to the Colle della Boaria, as the Ente di gestione delle Aree protette delle Alpi Marittime describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official figures for the board’s whole route: 7.2 km, 669 m of climb, 2 h for the climb, Media (Ente di gestione delle Aree protette delle Alpi Marittime, Geotrek record 165107). There and back on the described climb: 4.8 km, 502 m up and 496 m down, between 1,601 m and 2,103 m on the line; about 3 h 15 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the climb only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ente di gestione delle Aree protette delle Alpi Marittime, “Il Colle della Boaria” (destination.marittimemercantour.eu, Geotrek record 165107)",
+          "No dog rule found online for the Comune di Limone Piemonte, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Most of the line is in the Natura 2000 site IT1160056 Alpi Marittime (ZSC/ZPS) but outside the natural park; its site-specific conservation measures set no general dog rule (they ask the managing body to mark grouse breeding areas where dogs must be on a lead from 1 May to 15 August, and none is mapped online), so the national rule applies",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Colle della Boaria is on the French border: the other side is the Mercantour national park, where dogs are banned, so turn back at the col","You ford the stream below the Gias sottano della Perla: it can run high after rain or snowmelt","The climb is steep, with gravel zigzags in the gully: take it slowly with older or short-legged dogs","Tall grass can hide the path above the Gias sottano della Perla in summer: check your dog for ticks and grass seeds afterwards"],
+      terrainType: "A forest track and mountain paths",
+      shadeDescription: "Almost no shade: a little beech wood at the start; the rest is open pasture and meadow.",
+      terrainDescription: "A walk in a fairly wild side valley above Limone Piemonte: pastures at first, then a narrow gorge and the Vallone della Boaria, up to a pass on karst ground on the French border. The high meadows flower beautifully in late spring.",
+      waterDescription: "You ford a stream below the Gias sottano della Perla, but carry water for the open climb. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead at the col: the French side is national park, where dogs are banned.",
+      tips: "Start at the end of the dirt road in the Vallone di San Giovanni above Limone Piemonte: 4.8 km there and back with 502 m of climb, about 3 h 15 by ORMA’s estimate (the board gives 2 h for the climb). If you walk the dirt road too, add about 200 m of climb and 45 minutes each way, as the board notes.",
+      sourceLinks: [
+        { label: "Destination Marittime Mercantour: Il Colle della Boaria", url: "https://destination.marittimemercantour.eu/trek/165107" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ente di gestione delle Aree protette delle Alpi Marittime, IT1160056 Alpi Marittime: site-specific conservation measures", url: "https://www.areeprotettealpimarittime.it/media/3733cfde.pdf" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "Parc national du Mercantour: rules (dogs are banned in the core zone)", url: "http://www.mercantour-parcnational.fr/fr/le-parc-national-du-mercantour/la-reglementation" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.174427, lng: 7.612774, label: "The end of the dirt road in the Vallone di San Giovanni above Limone Piemonte, the published start" },
+      desc: "A climb from the Vallone di San Giovanni above Limone Piemonte past pastures and a deep gorge to the Colle della Boaria on the French border, and back the same way: 4.8 km, about 3 h 15 measured by ORMA."
+    },
+    'valle-gesso-rifugio-soria-ellena': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 8, Alpi Marittime park Geotrek board (second pass)).
+      // the Ente di gestione delle Aree protette delle Alpi Marittime on the Marittime-Mercantour Geotrek board: “Il Rifugio Soria Ellena”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the board times the walk one way only.
+      // Commune: Entracque. The whole line is in the Parco naturale delle Alpi Marittime (and ZSC/ZPS IT1160056): the park allows dogs only on its listed trails, on a lead of at most 1.5 m with a muzzle carried; San Giacomo – Rifugio Ellena-Soria is on the list. Roads: 330 m of hamlet lane and 40 m of service road at San Giacomo, 30 m of road crossed; the rest is the old military dirt road (13.2 km out and back) and 100 m of path. OSM sac_scale hiking or untagged only. Published one way with no return (Geotrek route 2): walked there and back on the same path (12 Nov rule), 13.8 km, 608 m up, time measured by ORMA (EU-DEM, DIN 33466). The board’s optional path shortcuts are not offered (owner 30 Nov: board’s main line). Photo: the refuge and Monte Gelas, Commons, 4 m from the line. 95748 (Piazzale dei Cannoni, same valley) is its duplicate and stays out.
+      // The stored line follows the board’s own line, 98% and 98%.
+      area: "San Giacomo di Entracque – Vallone della Barra – Piazzale dei Cannoni – Passaggio di Peirastretta – Piano del Praiet – Rifugio Soria Ellena (Entracque)",
+      distance: 13.8,
+      elevation: 608,
+      hours: '5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The park authority publishes this walk one way, from San Giacomo di Entracque to the Rifugio Soria Ellena (6.9 km, 617 m of climb, 2:15 h), and gives no return. ORMA walks it there and back on the same path: 13.8 km with 608 m up and 599 m down, measured by ORMA from EU-DEM. The time, about 5 h, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at San Giacomo di Entracque (1,226 m), just past the park’s hikers’ refuge, where the road becomes a dirt road; there is paid parking in summer.",
+        "sequence": "Follow the dirt road as it climbs in a few hairpins into the Vallone della Barra. The beech wood soon thins out and gives way to rich pastures dotted with shrubs. The road climbs gently near the stream; leave the restored Gias Isterpis on the left and carry on along the long traverse to the Piazzale dei Cannoni, where you ignore the mule track on the left to the Gias della Siula. The road climbs in two hairpins, then alternates traverses and hairpins. Past the narrowing of the valley known as the Passaggio di Peirastretta the steepest part is over: ignore the path on the right to the Colle di Fenestrelle. At the entrance to the Piano del Praiet the dirt road fords the Torrente Gesso della Barra: on foot, cross on the wooden footbridge on the left a few metres before the ford. Just beyond it, rejoin the dirt road, which runs south across the wide pasture basin of the Piano del Praiet to another branch of the stream, at the junction on the right for the Colle di Finestra. The road fords this stream too and, turning north, climbs to the knoll of the Rifugio Soria Ellena (1,840 m). Come back the same way.",
+        "switches": "Dirt road from San Giacomo up the Vallone della Barra; past the Gias Isterpis; Piazzale dei Cannoni (not the mule track to the Gias della Siula); hairpins and traverses through the Passaggio di Peirastretta; not the path to the Colle di Fenestrelle; wooden footbridge beside the ford into the Piano del Praiet; across the plain to the second ford (not the Colle di Finestra); north up to the Rifugio Soria Ellena; back the same way.",
+        "sources": [
+          {
+            "label": "Ente di gestione delle Aree protette delle Alpi Marittime, Il Rifugio Soria Ellena (route description, Destination Marittime Mercantour)",
+            "url": "https://destination.marittimemercantour.eu/trek/148433",
+            "authority": "Ente di gestione delle Aree protette delle Alpi Marittime",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Soria Ellena below Monte Gelas, at the end of the walk (Esponenziale on Wikimedia Commons, CC BY-SA 4.0), 9 August 2017, 4 m from the line.",
+        route: "Official 6.9 km one way from San Giacomo di Entracque to the Rifugio Soria Ellena, as the Ente di gestione delle Aree protette delle Alpi Marittime publishes it on the Marittime-Mercantour Geotrek board (617 m up, 2:15 h, Media); ORMA walks it there and back on the same path, 13.8 km with 608 m up and 599 m down (EU-DEM), on the board’s own Geotrek line.",
+        routeNumbers: "From San Giacomo di Entracque, up the old dirt road through the Vallone della Barra, past the Piazzale dei Cannoni and the Passaggio di Peirastretta, across the Piano del Praiet to the Rifugio Soria Ellena, as the Ente di gestione delle Aree protette delle Alpi Marittime describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.9 km, 617 m of climb, 2:15 h, Media (Ente di gestione delle Aree protette delle Alpi Marittime, Geotrek record 148433). There and back on the same path: 13.8 km, 608 m up and 599 m down, between 1,216 m and 1,819 m on the line; about 5 h measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ente di gestione delle Aree protette delle Alpi Marittime, “Il Rifugio Soria Ellena” (destination.marittimemercantour.eu, Geotrek record 148433)",
+          "The whole line is in the Parco naturale delle Alpi Marittime (and its ZSC/ZPS IT1160056). The Ente di gestione delle Aree protette delle Alpi Marittime allows dogs in the park only in villages, on public roads and on the trails it lists, which include San Giacomo – Rifugio Ellena-Soria, always on a lead of at most 1.5 m and with a muzzle carried",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 9,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Dogs are allowed in the Alpi Marittime park only on the listed trails, this one included, always on a lead of at most 1.5 m and with a muzzle carried","Almost no shade on 13.8 km of open dirt road: start early on summer days and carry plenty of water","Beyond the Piano del Praiet the road fords a branch of the stream with no footbridge: it can run high after rain or snowmelt","Cattle and sheep graze the pastures of the Vallone della Barra and the Piano del Praiet in summer: keep your dog on a short lead past them"],
+      terrainType: "An old military dirt road",
+      shadeDescription: "Almost no shade: a short stretch of beech wood at the start; the rest crosses open pastures.",
+      terrainDescription: "A relatively easy climb on an old military dirt road up the Vallone della Barra, where the park released bearded vultures in their return to the Alps: from a cool beech wood at San Giacomo through wide, sunny pastures and the narrow Passaggio di Peirastretta to the Piano del Praiet, a broad grazing plain, and the Rifugio Soria Ellena on its knoll below Monte Gelas.",
+      waterDescription: "The road runs near the stream for much of the way and the Rifugio Soria Ellena is open in summer. Bring water and a bowl for your dog for the open climb.",
+      dogNotes: "The park requires a lead of at most 1.5 m and a muzzle carried; keep your dog on a short lead near grazing animals.",
+      tips: "Start at San Giacomo di Entracque: 6.9 km and 617 m of climb one way to the Rifugio Soria Ellena, 2:15 h as the board lists, and the same way back, about 5 h in all by ORMA’s estimate. Parking at San Giacomo is paid in summer.",
+      sourceLinks: [
+        { label: "Destination Marittime Mercantour: Il Rifugio Soria Ellena", url: "https://destination.marittimemercantour.eu/trek/148433" },
+        { label: "Aree protette Alpi Marittime: dogs always on a lead and only on the permitted trails", url: "https://www.areeprotettealpimarittime.it/visit/norme-di-comportamento/cani-sempre-al-guinzaglio-e-solo-sui-percorsi-consentiti" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.176848, lng: 7.385866, label: "San Giacomo di Entracque, just past the park’s hikers’ refuge, the published start (paid parking in summer)" },
+      desc: "A climb on an old dirt road from San Giacomo di Entracque up the Vallone della Barra to the Piano del Praiet and the Rifugio Soria Ellena below Monte Gelas, and back the same way: 13.8 km, about 5 h measured by ORMA."
     }
   };
 

@@ -371,8 +371,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 622 and 620 with two walks from the Alpi Marittime park board:
     // the Bric Berciassa loop above Roccavione and the hamlets loop from
     // the Cappella dell’Olocco in the Pesio valley.
-    expect(catalogue).toHaveLength(622);
-    expect(currentSiteTrails(catalogue)).toHaveLength(620);
+    // Then 626 and 624 with four more walks from the Alpi Marittime park
+    // board: Monte Galero above Garessio, the Colletto della Lausa loop
+    // from Entracque, the Colle della Boaria above Limone Piemonte and the
+    // Rifugio Soria Ellena from San Giacomo di Entracque.
+    expect(catalogue).toHaveLength(626);
+    expect(currentSiteTrails(catalogue)).toHaveLength(624);
   });
 
   test('requires the artwork the public trail page needs',()=>{

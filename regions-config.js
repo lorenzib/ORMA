@@ -414,7 +414,14 @@
     ['Terme di Valdieri', 44.2080, 7.2700, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
     ['Valdieri', 44.2780, 7.3910, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
     ['Entracque', 44.2400, 7.3980, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
-    ['Limone Piemonte', 44.2010, 7.5770, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
+    // Valle Vermenagna (Limone, Vernante, Roccavione) and Valle Pesio, east of
+    // the Gesso; Garessio in the Val Tanaro (Monte Galero).
+    ['Limone Piemonte', 44.2010, 7.5770, 'Valle Vermenagna', 'piedmont', 'cuneo'],
+    ['Vernante', 44.2450, 7.5340, 'Valle Vermenagna', 'piedmont', 'cuneo'],
+    ['Roccavione', 44.3140, 7.4830, 'Valle Vermenagna', 'piedmont', 'cuneo'],
+    ['Chiusa di Pesio', 44.3230, 7.6730, 'Valle Pesio', 'piedmont', 'cuneo'],
+    ['Certosa di Pesio', 44.2730, 7.6750, 'Valle Pesio', 'piedmont', 'cuneo'],
+    ['Garessio', 44.2040, 8.0150, 'Val Tanaro', 'piedmont', 'cuneo'],
     // Veneto outside the Belluno Dolomites: the Vicenza prealps (Pasubio,
     // Piccole Dolomiti, Val Leogra, Val Posina, Novegno). Belluno stays in the
     // Dolomites region.
