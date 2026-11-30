@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-montbenoit-par-la-barme",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.2,
+    "ascentM": 247,
+    "highestPointM": 676,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 29
+  },
+  "trailhead": {
+    "lat": 45.57205,
+    "lng": 6.159059,
+    "label": "The gymnasium car park at La Noirat, Saint-Pierre-d’Albigny, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.5770835,
+      "lng": 6.1602849,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 2.2 km is a steeper hill path (T2) through the woods and over the plateau: wear proper shoes.",
+    "The walk starts across the main road by the car park and follows the D101 for about 100 m at Le Molard: keep your dog close and on a short lead there.",
+    "The sunny vineyard slopes get hot in summer: go early or late and carry water for your dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Montbenoit and La Barme loop from Saint-Pierre-d’Albigny": "Anello di Montbenoit e La Barme da Saint-Pierre-d’Albigny",
+    "The gymnasium car park at La Noirat, Saint-Pierre-d’Albigny, the published start": "Il parcheggio della palestra a La Noirat, Saint-Pierre-d’Albigny, la partenza ufficiale",
+    "About 2.2 km is a steeper hill path (T2) through the woods and over the plateau: wear proper shoes.": "Circa 2,2 km sono un sentiero di collina più ripido (T2) nel bosco e sull’altopiano: porta scarpe adatte.",
+    "The walk starts across the main road by the car park and follows the D101 for about 100 m at Le Molard: keep your dog close and on a short lead there.": "Il percorso parte attraversando la strada principale accanto al parcheggio e segue la D101 per circa 100 m a Le Molard: lì tieni il cane vicino e al guinzaglio corto.",
+    "The sunny vineyard slopes get hot in summer: go early or late and carry water for your dog.": "D’estate i pendii delle vigne al sole diventano caldi: vai presto o tardi e porta acqua per il cane."
+  }
+}

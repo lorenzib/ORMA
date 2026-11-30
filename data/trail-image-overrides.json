@@ -1091,6 +1091,23 @@
       }
     },
     {
+      "id": "como-nesso-budanchen-waterfall",
+      "approvedReviewId": "commons-como-nesso-budanchen-waterfall-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/como-nesso-tuff-stream.jpg",
+        "heroImage": "images/trails/como-nesso-tuff-stream.jpg",
+        "imageAlt": "Clear water tumbles over big mossy grey boulders in a mountain stream, with green leaves at the top left",
+        "imageCredit": "The Tuff stream at the via Tofe bridge in Nesso, on the walk",
+        "imageCreditText": "The Tuff stream at the via Tofe bridge in Nesso, on the walk by Ysogo",
+        "imageCreator": "Ysogo",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Il_torrente_Tuff_a_Nesso_al_ponte_di_via_Tofe.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "corio-sentiero-del-redio",
       "approvedReviewId": "commons-corio-sentiero-del-redio-on-route",
       "approvedAt": "2026-11-21T10:00:00.000Z",
@@ -2638,6 +2655,142 @@
       }
     },
     {
+      "id": "haute-savoie-chalets-de-doran",
+      "approvedReviewId": "commons-haute-savoie-chalets-de-doran-on-route",
+      "approvedAt": "2026-11-30T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-chapelle-doran.jpg",
+        "heroImage": "images/trails/haute-savoie-chapelle-doran.jpg",
+        "imageAlt": "A small grey stone chapel with a wooden cross on its front, a tall wooden cross and two picnic tables on a green pasture below a steep grassy slope",
+        "imageCredit": "The chapel of Notre-Dame-de-la-Paix-du-Monde in the Doran pasture, on the walk",
+        "imageCreditText": "The chapel of Notre-Dame-de-la-Paix-du-Monde in the Doran pasture, on the walk by Peter Potrowl",
+        "imageCreator": "Peter Potrowl",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sallanches_-_Chapelle_Notre-Dame-de-la-Paix-du-Monde_-_6.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-charmes-de-seythenex",
+      "approvedReviewId": "commons-haute-savoie-charmes-de-seythenex-on-route",
+      "approvedAt": "2026-11-30T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-saint-ruph-villaret.jpg",
+        "heroImage": "images/trails/haute-savoie-saint-ruph-villaret.jpg",
+        "imageAlt": "A clear mountain torrent tumbling over mossy rocks in a small cascade, under bright green leafy trees",
+        "imageCredit": "The Saint-Ruph torrent at Le Villaret, on the walk",
+        "imageCreditText": "The Saint-Ruph torrent at Le Villaret, on the walk by Florian Pépellin",
+        "imageCreator": "Florian Pépellin",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Confluence_Saint-Ruph_au_Villaret_(2011).JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-lac-d-armancette",
+      "approvedReviewId": "commons-haute-savoie-lac-d-armancette-on-route",
+      "approvedAt": "2026-11-30T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-lac-d-armancette.jpg",
+        "heroImage": "images/trails/haute-savoie-lac-d-armancette.jpg",
+        "imageAlt": "A small clear green mountain pool with waterweed on its bed, ringed by grassy slopes, low shrubs and white flowers",
+        "imageCredit": "The Lac d’Armancette at the top of the walk",
+        "imageCreditText": "The Lac d’Armancette at the top of the walk by Rémih",
+        "imageCreator": "Rémih",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_d'Armancette.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-lac-de-gers-from-samoens",
+      "approvedReviewId": "mapillary-haute-savoie-lac-de-gers-from-samoens-on-route",
+      "approvedAt": "2026-11-30T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-lac-de-gers.jpg",
+        "heroImage": "images/trails/haute-savoie-lac-de-gers.jpg",
+        "imageAlt": "A still green mountain lake reflecting a wide green valley, dark fir woods and snow-streaked peaks under a pale sky",
+        "imageCredit": "The Lac de Gers at the end of the walk",
+        "imageCreditText": "The Lac de Gers at the end of the walk by overflorian",
+        "imageCreator": "overflorian",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=802628180668915",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-pierre-fendue-from-lintre",
+      "approvedReviewId": "commons-haute-savoie-pierre-fendue-from-lintre-on-route",
+      "approvedAt": "2026-11-30T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-plan-des-ours.jpg",
+        "heroImage": "images/trails/haute-savoie-plan-des-ours.jpg",
+        "imageAlt": "A narrow earth path climbing a green pasture between two thin fence wires towards two red-roofed chalets and a few trees, under a blue sky with white clouds",
+        "imageCredit": "The path across the Plan des Ours pasture, on the walk",
+        "imageCreditText": "The path across the Plan des Ours pasture, on the walk by Guilhem Vellut",
+        "imageCreator": "Guilhem Vellut",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Plan_des_Ours_%40_Sallanches_(51008905643).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-plateau-des-pres-par-la-balme",
+      "approvedReviewId": "commons-haute-savoie-plateau-des-pres-par-la-balme-on-route",
+      "approvedAt": "2026-11-30T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-val-montjoie-balme.jpg",
+        "heroImage": "images/trails/haute-savoie-val-montjoie-balme.jpg",
+        "imageAlt": "A gravel track along a fenced green pasture with a wooden hut, leading down a long valley between dark wooded mountainsides in soft evening light",
+        "imageCredit": "The Val Montjoie from the Refuge de la Balme, on the walk",
+        "imageCreditText": "The Val Montjoie from the Refuge de la Balme, on the walk by Rémih",
+        "imageCreator": "Rémih",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_Montjoie_Cha%C3%AEne_des_Fiz_%40_Refuge_de_la_Balme.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-rochebrune-crests",
+      "approvedReviewId": "commons-haute-savoie-rochebrune-crests-on-route",
+      "approvedAt": "2026-11-30T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-rochebrune-track.jpg",
+        "heroImage": "images/trails/haute-savoie-rochebrune-track.jpg",
+        "imageAlt": "A pale gravel track between pink fireweed and fir trees, with a long grey limestone ridge under a deep blue sky behind",
+        "imageCredit": "The crest track above Megève, on the walk",
+        "imageCreditText": "The crest track above Megève, on the walk by Guilhem Vellut",
+        "imageCreator": "Guilhem Vellut",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Meg%C3%A8ve_(51037175801).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-sentier-de-lornaz-verchaix",
+      "approvedReviewId": "commons-haute-savoie-sentier-de-lornaz-verchaix-on-route",
+      "approvedAt": "2026-11-30T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-verchaix-church.jpg",
+        "heroImage": "images/trails/haute-savoie-verchaix-church.jpg",
+        "imageAlt": "A small rendered church with a grey slate roof and a square bell tower topped by a cross, beside a house, with a wooded mountainside behind",
+        "imageCredit": "The church of Verchaix, the start of the walk",
+        "imageCreditText": "The church of Verchaix, the start of the walk by Xavier Caré",
+        "imageCreator": "Xavier Caré",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Verchaix_-_%C3%89glise_(avant).JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "hautes-alpes-balcons-de-rambaud",
       "approvedReviewId": "commons-hautes-alpes-balcons-de-rambaud-on-route",
       "approvedAt": "2026-11-28T23:30:00.000Z",
@@ -3368,6 +3521,23 @@
       }
     },
     {
+      "id": "lanzo-balme-lago-afframont",
+      "approvedReviewId": "commons-lanzo-balme-lago-afframont-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/balme-lago-afframont.jpg",
+        "heroImage": "images/trails/balme-lago-afframont.jpg",
+        "imageAlt": "A small blue alpine lake ringed by boulders and scattered larches, below a grey rocky peak under a clear sky",
+        "imageCredit": "Lake Afframont, the end of the walk",
+        "imageCreditText": "Lake Afframont, the end of the walk by Bort 83 at Italian Wikipedia",
+        "imageCreator": "Bort 83 at Italian Wikipedia",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:640x480-afframont_ujamondrone_leitosa.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lario-alla-ricerca-di-un-panorama-unico",
       "approvedReviewId": "commons-lario-alla-ricerca-di-un-panorama-unico-on-route",
       "approvedAt": "2026-10-27T23:00:00.000Z",
@@ -3551,6 +3721,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_from_viewpoint_of_Scioscia.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lecco-cernusco-montevecchia-curone",
+      "approvedReviewId": "commons-lecco-cernusco-montevecchia-curone-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lecco-montevecchia-butto-view.jpg",
+        "heroImage": "images/trails/lecco-montevecchia-butto-view.jpg",
+        "imageAlt": "A sunny winter hillside with a bare young tree, vine posts and curved terraced fields below, and a hazy plain stretching to the horizon",
+        "imageCredit": "The terraces below Cascina Butto in winter, looking out over the plain, on the walk",
+        "imageCreditText": "The terraces below Cascina Butto in winter, looking out over the plain, on the walk by Tompompilio",
+        "imageCreator": "Tompompilio",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vista_dalla_Cascina_Butto.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lecco-valgreghentino-monte-di-brianza",
+      "approvedReviewId": "commons-lecco-valgreghentino-monte-di-brianza-on-route",
+      "approvedAt": "2026-11-30T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lecco-consonno-panorama.jpg",
+        "heroImage": "images/trails/lecco-consonno-panorama.jpg",
+        "imageAlt": "A wide summer view from a wooded hilltop over green hills and villages in a valley, with mountains on the horizon under white clouds",
+        "imageCredit": "The view from Consonno over the Brianza hills and the Adda valley, on the walk",
+        "imageCreditText": "The view from Consonno over the Brianza hills and the Adda valley, on the walk by Joe Mauri",
+        "imageCreator": "Joe Mauri",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Panorama_da_Consonno_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -7508,6 +7712,23 @@
       }
     },
     {
+      "id": "savoie-boucle-de-la-fullie",
+      "approvedReviewId": "commons-savoie-boucle-de-la-fullie-on-route",
+      "approvedAt": "2026-11-30T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-chalets-de-la-fullie.jpg",
+        "heroImage": "images/trails/savoie-chalets-de-la-fullie.jpg",
+        "imageAlt": "A faint path across a wide green pasture towards a few wooden chalets, under a grey rocky mountain ridge and a pale blue sky",
+        "imageCredit": "The Chalets de la Fullie under the Mont Colombier, on the walk",
+        "imageCreditText": "The Chalets de la Fullie under the Mont Colombier, on the walk by Guilhem Vellut",
+        "imageCreator": "Guilhem Vellut",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chalets_de_la_Fullie_%40_%C3%89cole-en-Bauges_(51370055714).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "savoie-boucle-du-fornet-par-la-cascade-du-fornet",
       "approvedReviewId": "commons-savoie-boucle-du-fornet-par-la-cascade-du-fornet-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",
@@ -7521,6 +7742,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Isère_entre_Le_Fornet_et_Val-d'Isère_en_été_(juillet_2022).JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-croix-du-nivolet",
+      "approvedReviewId": "commons-savoie-croix-du-nivolet-on-route",
+      "approvedAt": "2026-11-30T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-nivolet-crest-cows.jpg",
+        "heroImage": "images/trails/savoie-nivolet-crest-cows.jpg",
+        "imageAlt": "A brown cow and resting calves on a green slope below forested hills and a long line of grey limestone cliffs, with a small cross on the far end of the ridge",
+        "imageCredit": "The Nivolet ridge and its cross, seen from the pasture by the start of the walk",
+        "imageCreditText": "The Nivolet ridge and its cross, seen from the pasture by the start of the walk by Florian Pépellin",
+        "imageCreator": "Florian Pépellin",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vaches_devant_la_cr%C3%AAte_du_Nivolet_(juin_2022).JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -7555,6 +7793,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=610091991463534",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-lac-des-cerces-trois-lacs",
+      "approvedReviewId": "commons-savoie-lac-des-cerces-trois-lacs-on-route",
+      "approvedAt": "2026-11-30T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-lac-des-cerces-path.jpg",
+        "heroImage": "images/trails/savoie-lac-des-cerces-path.jpg",
+        "imageAlt": "A pale gravel path along a grassy slope above a wide green valley with stony stream beds, under tall grey rock walls and a cloudy sky",
+        "imageCredit": "The high valley above Plan Lachat from the path, on the walk",
+        "imageCreditText": "The high valley above Plan Lachat from the path, on the walk by Nouill",
+        "imageCreator": "Nouill",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_de_la_Ponsonni%C3%A8re_4.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-montbenoit-par-la-barme",
+      "approvedReviewId": "commons-savoie-montbenoit-par-la-barme-on-route",
+      "approvedAt": "2026-11-30T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-balcon-de-reverdet.jpg",
+        "heroImage": "images/trails/savoie-balcon-de-reverdet.jpg",
+        "imageAlt": "A narrow earth path through dry grass on an open hilltop, between a pine and spreading oak trees, with blue mountains on the horizon",
+        "imageCredit": "The path on the dry hillside above Saint-Pierre-d’Albigny, by the walk",
+        "imageCreditText": "The path on the dry hillside above Saint-Pierre-d’Albigny, by the walk by Florian Pépellin",
+        "imageCreator": "Florian Pépellin",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Balcon_de_Reverdet_vers_Miolans_en_%C3%A9t%C3%A9_(2021).JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -9310,6 +9582,40 @@
       }
     },
     {
+      "id": "valsangone-selvaggio-bagagera",
+      "approvedReviewId": "commons-valsangone-selvaggio-bagagera-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valsangone-santuario-selvaggio.jpg",
+        "heroImage": "images/trails/valsangone-santuario-selvaggio.jpg",
+        "imageAlt": "A large stone church with two tall bell towers above a small square, with trees in full leaf and a few parked cars",
+        "imageCredit": "The Santuario di Selvaggio, where the loop starts and ends",
+        "imageCreditText": "The Santuario di Selvaggio, where the loop starts and ends by K.Weise",
+        "imageCreator": "K.Weise",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:SelvagFront2.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valsangone-sentiero-antica-frontiera",
+      "approvedReviewId": "commons-valsangone-sentiero-antica-frontiera-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valsangone-colle-del-besso.jpg",
+        "heroImage": "images/trails/valsangone-colle-del-besso.jpg",
+        "imageAlt": "A green grassy saddle in spring with a wooden information board on the left and a trail signpost on the right, below green mountain slopes",
+        "imageCredit": "The grassy saddle of the Colle del Besso, the high point of the loop",
+        "imageCreditText": "The grassy saddle of the Colle del Besso, the high point of the loop by F Ceragioli",
+        "imageCreator": "F Ceragioli",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Colle_del_Besso_lato_Val_Sangone.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valsesia-campello-monti-alpe-fornale-di-sopra",
       "approvedReviewId": "commons-valsesia-campello-monti-alpe-fornale-di-sopra-on-route",
       "approvedAt": "2026-11-03T18:00:00.000Z",
@@ -9446,6 +9752,23 @@
       }
     },
     {
+      "id": "valsusa-condove-sentiero-dei-morti",
+      "approvedReviewId": "commons-valsusa-condove-sentiero-dei-morti-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valsusa-lajetto-chiesa-san-vito.jpg",
+        "heroImage": "images/trails/valsusa-lajetto-chiesa-san-vito.jpg",
+        "imageAlt": "A pale pink church front with two painted sundials and a colourful frieze beside a tall stone bell tower, under a deep blue summer sky",
+        "imageCredit": "The church of San Vito at Lajetto, halfway round the loop",
+        "imageCreditText": "The church of San Vito at Lajetto, halfway round the loop by Pmk58",
+        "imageCreator": "Pmk58",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Santi_Vito,_Modesto_e_Crescenza_chiesa_a_Lajetto,_Condove,_Italia.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valsusa-foresto-sentiero-ginepri",
       "approvedReviewId": "commons-valsusa-foresto-sentiero-ginepri-on-route",
       "approvedAt": "2026-11-19T22:00:00.000Z",
@@ -9561,6 +9884,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cappella_del_Martirio_di_San_Giovanni.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valsusa-villar-dora-gir-dla-seja",
+      "approvedReviewId": "commons-valsusa-villar-dora-gir-dla-seja-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valsusa-villar-dora-torre-del-colle.jpg",
+        "heroImage": "images/trails/valsusa-villar-dora-torre-del-colle.jpg",
+        "imageAlt": "A round, crenellated medieval stone tower rising from green woods, with a rocky mountain topped by an abbey and the valley floor behind",
+        "imageCredit": "The medieval Torre del Colle on the Seja hill, with the Sacra di San Michele behind",
+        "imageCreditText": "The medieval Torre del Colle on the Seja hill, with the Sacra di San Michele behind by Dario Prodan Istriano",
+        "imageCreator": "Dario Prodan Istriano",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Villar_Dora_-_Torre_del_Colle_-_2023-09-01_09-23-16_001.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valsusa-villar-focchiardo-pian-dell-orso",
+      "approvedReviewId": "commons-valsusa-villar-focchiardo-pian-dell-orso-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valsusa-pian-dell-orso-cappella.jpg",
+        "heroImage": "images/trails/valsusa-pian-dell-orso-cappella.jpg",
+        "imageAlt": "A small stone chapel with two arched porches on a grassy col, with hazy mountain ranges behind",
+        "imageCredit": "The Madonna della Neve chapel on Pian dell’Orso, the end of the walk",
+        "imageCreditText": "The Madonna della Neve chapel on Pian dell’Orso, the end of the walk by Elio Pallard",
+        "imageCreator": "Elio Pallard",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Parco_Orsiera_Rocciavr%C3%A8_-_Chiesetta_di_Pian_dell'Orso.jpg",
         "imageSourceType": "licensed-source"
       }
     },

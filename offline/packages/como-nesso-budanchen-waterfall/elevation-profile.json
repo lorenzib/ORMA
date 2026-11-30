@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "como-nesso-budanchen-waterfall",
+  "distanceKm": 6.3,
+  "ascentM": 550,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 231
+    },
+    {
+      "km": 0.5,
+      "elev": 231
+    },
+    {
+      "km": 1,
+      "elev": 319
+    },
+    {
+      "km": 1.4,
+      "elev": 366
+    },
+    {
+      "km": 1.9,
+      "elev": 371
+    },
+    {
+      "km": 2.4,
+      "elev": 360
+    },
+    {
+      "km": 2.9,
+      "elev": 428
+    },
+    {
+      "km": 3.4,
+      "elev": 569
+    },
+    {
+      "km": 3.8,
+      "elev": 619
+    },
+    {
+      "km": 4.3,
+      "elev": 537
+    },
+    {
+      "km": 4.8,
+      "elev": 428
+    },
+    {
+      "km": 5.3,
+      "elev": 339
+    },
+    {
+      "km": 5.8,
+      "elev": 255
+    },
+    {
+      "km": 6.2,
+      "elev": 228
+    },
+    {
+      "km": 6.3,
+      "elev": 231
+    }
+  ]
+}

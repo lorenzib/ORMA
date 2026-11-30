@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-croix-du-nivolet",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 207,
+    "highestPointM": 1542,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 73
+  },
+  "trailhead": {
+    "lat": 45.636408,
+    "lng": 5.964638,
+    "label": "The Parking du Sire at La Féclaz (Les Déserts), the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.6364737,
+      "lng": 5.9648508,
+      "label": "Aire de bivouac 1 - véhicule",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6361773,
+      "lng": 5.9651433,
+      "label": "Aire de bivouac 2 - véhicule",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The path runs along the top of the Nivolet cliffs and the cross stands on the edge: keep your dog on a short lead, dogs fall from the Bauges cliffs every year.",
+    "Some busy stretches have polished stones that are slippery in the wet.",
+    "The track at the start is shared with mountain bikes, and cows graze the Sire pastures in summer: keep your dog close.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Croix du Nivolet along the ridge from La Féclaz": "Croix du Nivolet per le creste da La Féclaz",
+    "The Parking du Sire at La Féclaz (Les Déserts), the published start": "Il Parking du Sire a La Féclaz (Les Déserts), la partenza ufficiale",
+    "The path runs along the top of the Nivolet cliffs and the cross stands on the edge: keep your dog on a short lead, dogs fall from the Bauges cliffs every year.": "Il sentiero corre in cima alle falesie del Nivolet e la croce è sul bordo: tieni il cane al guinzaglio corto, ogni anno nelle Bauges dei cani cadono dalle falesie.",
+    "Some busy stretches have polished stones that are slippery in the wet.": "Su alcuni tratti molto frequentati le pietre sono levigate e scivolose quando è bagnato.",
+    "The track at the start is shared with mountain bikes, and cows graze the Sire pastures in summer: keep your dog close.": "La pista iniziale è condivisa con le mountain bike e d’estate sui pascoli di Le Sire pascolano mucche: tieni il cane vicino."
+  }
+}

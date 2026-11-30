@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-plateau-des-pres-par-la-balme",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.5,
+    "ascentM": 780,
+    "highestPointM": 1946,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 51
+  },
+  "trailhead": {
+    "lat": 45.794432,
+    "lng": 6.717493,
+    "label": "The large Notre-Dame-de-la-Gorge car park at the end of the road above Les Contamines-Montjoie, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7950131,
+      "lng": 6.7176673,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7920907,
+      "lng": 6.7157996,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7917839,
+      "lng": 6.7157289,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7796742,
+      "lng": 6.7146633,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7708878,
+      "lng": 6.7158318,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7641894,
+      "lng": 6.7124644,
+      "label": "Fontaine sous la Balme",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7581549,
+      "lng": 6.7109816,
+      "label": "Source du bonhomme",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7698243,
+      "lng": 6.7077112,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 3.7 km is a mountain path (T2), with a long climb on the stony Roman road: wear proper shoes and give your dog rests and water.",
+    "The walk is inside the Contamines-Montjoie nature reserve: keep your dog on a lead and on the path, birds nest on the ground here.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Plateau des Prés by La Balme from Notre-Dame-de-la-Gorge": "Plateau des Prés per La Balme da Notre-Dame-de-la-Gorge",
+    "The large Notre-Dame-de-la-Gorge car park at the end of the road above Les Contamines-Montjoie, the published start": "Il grande parcheggio di Notre-Dame-de-la-Gorge in fondo alla strada sopra Les Contamines-Montjoie, la partenza ufficiale",
+    "About 3.7 km is a mountain path (T2), with a long climb on the stony Roman road: wear proper shoes and give your dog rests and water.": "Circa 3,7 km sono un sentiero di montagna (T2), con una lunga salita sulla sassosa strada romana: porta scarpe adatte e concedi al cane pause e acqua.",
+    "The walk is inside the Contamines-Montjoie nature reserve: keep your dog on a lead and on the path, birds nest on the ground here.": "Il percorso è dentro la riserva naturale delle Contamines-Montjoie: tieni il cane al guinzaglio e sul sentiero, qui gli uccelli nidificano a terra.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma."
+  }
+}

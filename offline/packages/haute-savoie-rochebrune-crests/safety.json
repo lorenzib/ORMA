@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-rochebrune-crests",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 579,
+    "highestPointM": 1870,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 57
+  },
+  "trailhead": {
+    "lat": 45.822898,
+    "lng": 6.600415,
+    "label": "The Le Leutaz car park above Megève, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The crest track crosses the top of the Megève ski area and is shared with mountain bikes in summer: keep your dog close.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "The climb to Sur les Prés is steady: give your dog rests and water.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rochebrune crests loop from Le Leutaz": "Anello delle creste di Rochebrune da Le Leutaz",
+    "The Le Leutaz car park above Megève, the published start": "Il parcheggio di Le Leutaz sopra Megève, la partenza ufficiale",
+    "The crest track crosses the top of the Megève ski area and is shared with mountain bikes in summer: keep your dog close.": "La pista di cresta attraversa la parte alta del comprensorio sciistico di Megève e d’estate è condivisa con le mountain bike: tieni il cane vicino.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "The climb to Sur les Prés is steady: give your dog rests and water.": "La salita fino a Sur les Prés è costante: concedi al cane pause e acqua."
+  }
+}

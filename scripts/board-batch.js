@@ -109,17 +109,9 @@ async function cachedFetch(url, { json = false, pause = 1100 } = {}) {
   throw new Error(`gave up on ${url}`);
 }
 
-// A batch from one portal with several publishers (Outdooractive tours by
-// different tourist boards) gives a walk its own `source` fields; they win
-// over the batch's.
-function sourceOf(spec, w) {
-  return { ...spec.source, ...(w.source || {}) };
-}
-
 function lineArgs(spec, w, gpxFile) {
   const l = w.line;
-  const src = sourceOf(spec, w);
-  const argv = ['--id', w.id, '--name', w.name, '--operator', l.operator || src.operator || src.publisher,
+  const argv = ['--id', w.id, '--name', w.name, '--operator', l.operator || walkSource(spec, w).operator || walkSource(spec, w).publisher,
     '--source', l.source || w.page, '--guide', l.guide || w.page, '--km', String(l.km), '--ascent', String(l.ascent), '--time', l.time];
   if (gpxFile) argv.push('--guidefile', gpxFile);
   else if (l.guidefile) argv.push('--guidefile', path.resolve(path.dirname(spec.file), l.guidefile));
@@ -175,8 +167,13 @@ function coverageText(f) {
   return { both: g === 100 && l === 100, g, l };
 }
 
+// A walk may override any source field (a batch that spans two publishers of one portal).
+function walkSource(spec, w) {
+  return { ...spec.source, ...(w.source || {}) };
+}
+
 function renderRecord(spec, w, t, f) {
-  const s = sourceOf(spec, w);
+  const s = walkSource(spec, w);
   const day = spec.at.slice(0, 10);
   const ways = f.properties.osm_ways ? f.properties.osm_ways.length : t.osmWays;
   const cov = coverageText(f);
@@ -322,7 +319,7 @@ function stepRecords(spec, root, log) {
 
   const rs = JSON.parse(read(root, ROUTE_SOURCES));
   const rsKey = mapKey(rs, m => Object.values(m).some(v => v && v.foundBy));
-  for (const w of spec.walks) rs[rsKey][w.id] = { url: w.page, publisher: sourceOf(spec, w).publisher, name: w.pageName, quote: w.quote, foundBy: 'orma-hand-audit', verifiedAt: spec.at };
+  for (const w of spec.walks) rs[rsKey][w.id] = { url: w.page, publisher: walkSource(spec, w).publisher, name: w.pageName, quote: w.quote, foundBy: 'orma-hand-audit', verifiedAt: spec.at };
   if (write(root, ROUTE_SOURCES, `${JSON.stringify(rs, null, 2)}\n`)) changed.push(ROUTE_SOURCES);
 
   const sl = JSON.parse(read(root, SLUGS));
@@ -584,4 +581,4 @@ if (require.main === module) {
   main().then(code => { process.exitCode = code; }).catch(error => { console.error(`[board-batch] ${error.message}`); process.exitCode = 1; });
 }
 
-module.exports = { keepIfOnlyRestamped, sourceOf, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };
+module.exports = { keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };

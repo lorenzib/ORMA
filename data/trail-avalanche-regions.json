@@ -415,6 +415,12 @@
       ],
       "highPoint": 1460
     },
+    "como-nesso-budanchen-waterfall": {
+      "regions": [
+        "IT-25-LC-01"
+      ],
+      "highPoint": 619
+    },
     "corio-sentiero-del-redio": {
       "regions": [
         "IT-21-TO-03",
@@ -1054,6 +1060,14 @@
         "IT-21-TO-04"
       ],
       "highPoint": 749
+    },
+    "lanzo-balme-lago-afframont": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-03",
+        "IT-21-TO-05"
+      ],
+      "highPoint": 1976
     },
     "lario-alla-ricerca-di-un-panorama-unico": {
       "regions": [
@@ -2899,6 +2913,20 @@
       ],
       "highPoint": 1426
     },
+    "valsangone-selvaggio-bagagera": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1120
+    },
+    "valsangone-sentiero-antica-frontiera": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1443
+    },
     "valsesia-campello-monti-alpe-fornale-di-sopra": {
       "regions": [
         "IT-21-VC-01"
@@ -2949,6 +2977,13 @@
       ],
       "highPoint": 1098
     },
+    "valsusa-condove-sentiero-dei-morti": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1058
+    },
     "valsusa-foresto-sentiero-ginepri": {
       "regions": [
         "IT-21-TO-02",
@@ -2998,6 +3033,13 @@
         "IT-21-TO-03"
       ],
       "highPoint": 877
+    },
+    "valsusa-villar-focchiardo-pian-dell-orso": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1775
     },
     "valtellina-passo-di-campagneda": {
       "regions": [

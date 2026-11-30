@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-plateau-des-pres-par-la-balme",
+  "distanceKm": 11.7,
+  "ascentM": 780,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1204
+    },
+    {
+      "km": 0.9,
+      "elev": 1260
+    },
+    {
+      "km": 1.8,
+      "elev": 1410
+    },
+    {
+      "km": 2.7,
+      "elev": 1546
+    },
+    {
+      "km": 3.6,
+      "elev": 1582
+    },
+    {
+      "km": 4.4,
+      "elev": 1691
+    },
+    {
+      "km": 5.3,
+      "elev": 1838
+    },
+    {
+      "km": 6.2,
+      "elev": 1946
+    },
+    {
+      "km": 7.1,
+      "elev": 1922
+    },
+    {
+      "km": 8,
+      "elev": 1793
+    },
+    {
+      "km": 8.9,
+      "elev": 1604
+    },
+    {
+      "km": 9.8,
+      "elev": 1442
+    },
+    {
+      "km": 10.7,
+      "elev": 1292
+    },
+    {
+      "km": 11.6,
+      "elev": 1207
+    },
+    {
+      "km": 11.7,
+      "elev": 1204
+    }
+  ]
+}

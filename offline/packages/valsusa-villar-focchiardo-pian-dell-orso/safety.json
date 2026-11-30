@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsusa-villar-focchiardo-pian-dell-orso",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 434,
+    "highestPointM": 1775,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 91
+  },
+  "trailhead": {
+    "lat": 45.088715,
+    "lng": 7.203823,
+    "label": "Alpe Fumavecchia Inferiore, Villar Focchiardo, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Mountain path (T2), steeper just below the chapel: watch your dog’s footing on loose stones.",
+    "The access road above the Certosa is narrow, winding and partly gravel: drive slowly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pian dell’Orso from Alpe Fumavecchia": "Il Pian dell’Orso dall’Alpe Fumavecchia",
+    "Alpe Fumavecchia Inferiore, Villar Focchiardo, the published start": "Alpe Fumavecchia Inferiore, Villar Focchiardo, la partenza ufficiale",
+    "Mountain path (T2), steeper just below the chapel: watch your dog’s footing on loose stones.": "Sentiero di montagna (T2), più ripido appena sotto la cappella: attenzione all’appoggio del cane sui sassi smossi.",
+    "The access road above the Certosa is narrow, winding and partly gravel: drive slowly.": "La strada di accesso oltre la Certosa è stretta, tortuosa e in parte sterrata: guida piano."
+  }
+}

@@ -340,10 +340,32 @@ describe('the existing-site verification boundary',()=>{
     // Then 593 and 591 with two more Hautes Vallées walks above Névache:
     // the Lac Long and Lac Rond loop from Laval in the Clarée, and the Lac
     // Lavoir from the Granges de la Vallée Étroite.
-    // Then 601 and 599 with the first eight Trentino walks outside the
+    // Then 599 and 597 with six Turin valley walks (Balme, Giaveno ×2,
+    // Villar Focchiardo, Condove, Villar Dora) whose photo holds the 30 Nov
+    // Commons hunt cleared.
+    // Then 603 and 601 with four Bauges park walks: the Boucle de la Fullie
+    // above Aillon-le-Jeune, the Croix du Nivolet from La Féclaz, the
+    // Charmes de Seythenex loop and Montbenoit above
+    // Saint-Pierre-d’Albigny.
+    // Then 604 and 602 with one more Savoie walk from Rando Vanoise: the
+    // Lac des Cerces and three lakes loop from Plan Lachat above Valloire.
+    // Then 605 and 603 with a Lombardy walk from the in-Lombardia
+    // re-screen: the Monte di Brianza loop from Valgreghentino, past Dozio
+    // and Consonno.
+    // Then 607 and 605 with two Lombardy walks from the in-Lombardia
+    // re-screen: Nesso to the Budanchen waterfall and the Montevecchia
+    // hills loop from Cernusco station.
+    // Then 612 and 610 with the first Asters (CEN 74) walks in
+    // Haute-Savoie: the Pierre Fendue above Sallanches, the Rochebrune
+    // crests above Megève, the Lac de Gers above Samoëns, the Chalets de
+    // Doran and the Lac d’Armancette above Les Contamines-Montjoie.
+    // Then 614 and 612 with two more Asters (CEN 74) walks: the Plateau des
+    // Prés by La Balme from Notre-Dame-de-la-Gorge, and the Sentier de
+    // Lornaz at Verchaix.
+    // Then 622 and 620 with the first eight Trentino walks outside the
     // Dolomites box: Garda Trentino, Ledro, Valsugana, Rovereto and Storo.
-    expect(catalogue).toHaveLength(601);
-    expect(currentSiteTrails(catalogue)).toHaveLength(599);
+    expect(catalogue).toHaveLength(622);
+    expect(currentSiteTrails(catalogue)).toHaveLength(620);
   });
 
   test('requires the artwork the public trail page needs',()=>{

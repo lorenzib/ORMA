@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-sentier-de-lornaz-verchaix",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2,
+    "ascentM": 117,
+    "highestPointM": 863,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 87
+  },
+  "trailhead": {
+    "lat": 46.096018,
+    "lng": 6.675685,
+    "label": "The church in the centre of Verchaix, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0949794,
+      "lng": 6.6842671,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "A short stretch runs beside the D154 near Charrière: keep your dog on a short lead there.",
+    "The path down to the Valentine stream and back up can be slippery in the wet.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentier de Lornaz loop from Verchaix": "Anello del Sentier de Lornaz da Verchaix",
+    "The church in the centre of Verchaix, the published start": "La chiesa nel centro di Verchaix, la partenza ufficiale",
+    "A short stretch runs beside the D154 near Charrière: keep your dog on a short lead there.": "Un breve tratto corre accanto alla D154 vicino a Charrière: lì tieni il cane al guinzaglio corto.",
+    "The path down to the Valentine stream and back up can be slippery in the wet.": "Il sentiero che scende al torrente Valentine e risale può essere scivoloso quando è bagnato."
+  }
+}

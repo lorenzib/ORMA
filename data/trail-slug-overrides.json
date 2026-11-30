@@ -2339,6 +2339,111 @@
       "slug": "lac-lavoir-from-the-granges-de-la-vallee-etroite",
       "gloss": "a valley track and mountain path from the hamlet of the Vallée Étroite up past the Maison des Chamois to a lake at the foot of the Mont Thabor, and back"
     },
+    "lanzo-balme-lago-afframont": {
+      "name": "Lake Afframont from Villaggio Albaron",
+      "slug": "balme-lago-afframont",
+      "gloss": "a steady climb from Balme through beech wood and alpine pastures to a small moraine lake"
+    },
+    "valsangone-selvaggio-bagagera": {
+      "name": "The Selvaggio loop by Borgata Bagagera",
+      "slug": "giaveno-selvaggio-bagagera",
+      "gloss": "a woodland loop above Giaveno from the Selvaggio sanctuary through old hamlets to Pian Aschiero"
+    },
+    "valsusa-villar-focchiardo-pian-dell-orso": {
+      "name": "Pian dell’Orso from Alpe Fumavecchia",
+      "slug": "villar-focchiardo-pian-dell-orso",
+      "gloss": "a short climb on the Sentiero dei Franchi to a chapel on a wide grassy col above the Susa Valley"
+    },
+    "valsusa-condove-sentiero-dei-morti": {
+      "name": "The Sentiero dei Morti from Mocchie to Lajetto",
+      "slug": "condove-sentiero-dei-morti",
+      "gloss": "an old mule track above Condove through chestnut woods and hamlets to Lajetto, with a balcony view over the lower Susa Valley"
+    },
+    "valsusa-villar-dora-gir-dla-seja": {
+      "name": "The Gir d’la Seja round the Seja hill",
+      "slug": "villar-dora-gir-dla-seja",
+      "gloss": "a short loop round a wooded hill above Villar Dora, past a medieval tower and the San Pancrazio chapel"
+    },
+    "valsangone-sentiero-antica-frontiera": {
+      "name": "The Sentiero dell’Antica Frontiera by the Colle del Besso",
+      "slug": "giaveno-sentiero-antica-frontiera",
+      "gloss": "a long ridge loop above Giaveno to the Colle del Besso, where 17th-century French trenches marked the old border"
+    },
+    "savoie-boucle-de-la-fullie": {
+      "name": "Boucle de la Fullie from Praz-Gelaz",
+      "slug": "boucle-de-la-fullie-from-praz-gelaz",
+      "gloss": "a loop through old beech and fir forest and high pastures from the head of the Aillon valley to the Chalets de la Fullie and under the Col de la Cochette"
+    },
+    "savoie-croix-du-nivolet": {
+      "name": "Croix du Nivolet along the ridge from La Féclaz",
+      "slug": "croix-du-nivolet-along-the-ridge-from-la-feclaz",
+      "gloss": "a shady forest path along the cliffs of the Mont du Nivolet from La Féclaz to the great cross above Chambéry, and back"
+    },
+    "haute-savoie-charmes-de-seythenex": {
+      "name": "Les Charmes de Seythenex loop",
+      "slug": "les-charmes-de-seythenex-loop",
+      "gloss": "a loop of field paths, forest tracks and quiet hamlet lanes from Seythenex past its gorge and waterfall to Le Villaret, Frontenex and Les Combes"
+    },
+    "savoie-montbenoit-par-la-barme": {
+      "name": "Montbenoit and La Barme loop from Saint-Pierre-d’Albigny",
+      "slug": "montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny",
+      "gloss": "a short loop through the vineyards above Saint-Pierre-d’Albigny to the Col du Taccon and the Montbenoit plateau, with views over the Combe de Savoie"
+    },
+    "savoie-lac-des-cerces-trois-lacs": {
+      "name": "Lac des Cerces and the three lakes from Plan Lachat",
+      "slug": "lac-des-cerces-and-the-three-lakes-from-plan-lachat",
+      "gloss": "a high loop from Plan Lachat above Valloire past Les Mottets to the Lac des Cerces, over the Col des Cerces to the Lac Rond and the Lac du Grand Ban, and back by the Col des Rochilles"
+    },
+    "lecco-valgreghentino-monte-di-brianza": {
+      "name": "Monte di Brianza loop from Valgreghentino",
+      "slug": "monte-di-brianza-loop-valgreghentino",
+      "gloss": "old mule tracks and forest tracks round the Monte di Brianza, past the sanctuary of Dozio and the ghost village of Consonno"
+    },
+    "como-nesso-budanchen-waterfall": {
+      "name": "Nesso to the Budanchen waterfall",
+      "slug": "nesso-budanchen-waterfall-loop",
+      "gloss": "stepped lanes and the old Strada Regia from the lake at Nesso up through Vico and Scerio to a waterfall in the woods, and back down by other steps"
+    },
+    "lecco-cernusco-montevecchia-curone": {
+      "name": "Montevecchia hills loop from Cernusco station",
+      "slug": "montevecchia-hills-loop-cernusco-station",
+      "gloss": "the Curone stream, terraced vineyards and the hilltop village of Montevecchia, on park paths from Cernusco Lombardone station"
+    },
+    "haute-savoie-pierre-fendue-from-lintre": {
+      "name": "La Pierre Fendue loop from Lintre",
+      "slug": "la-pierre-fendue-loop-from-lintre",
+      "gloss": "a shady loop of forest tracks over the Coeur torrent to two pastures under the Aravis and the split boulder of the Pierre Fendue, back by a path towards Mayères and the Cascade des Fours"
+    },
+    "haute-savoie-rochebrune-crests": {
+      "name": "Rochebrune crests loop from Le Leutaz",
+      "slug": "rochebrune-crests-loop-from-le-leutaz",
+      "gloss": "a loop above Megève from Le Leutaz up through two pastures and the forest to Sur les Prés, along the open crest track by L’Alpette to Rochebrune, and down through the forest by Les Fontanettes"
+    },
+    "haute-savoie-lac-de-gers-from-samoens": {
+      "name": "Lac de Gers from the Pont de Lédédian",
+      "slug": "lac-de-gers-from-the-pont-de-lededian",
+      "gloss": "a shady forest track from the Pont de Lédédian above Samoëns past the Chalets de Porte to the Gers pasture and its mountain lake, and back"
+    },
+    "haute-savoie-chalets-de-doran": {
+      "name": "Chalets de Doran loop from Plan Chevallier",
+      "slug": "chalets-de-doran-loop-from-plan-chevallier",
+      "gloss": "a forest loop from Plan Chevallier above Sallanches up past Outredière and over the Dière footbridge to the Doran pasture under the Pointe Percée, down on a 4x4 track"
+    },
+    "haute-savoie-lac-d-armancette": {
+      "name": "Lac d’Armancette from La Frasse",
+      "slug": "lac-d-armancette-from-la-frasse",
+      "gloss": "a mostly forest walk from La Frasse above Les Contamines-Montjoie up forest tracks and a path to the small Lac d’Armancette under the Dômes de Miage, and back"
+    },
+    "haute-savoie-plateau-des-pres-par-la-balme": {
+      "name": "Plateau des Prés by La Balme from Notre-Dame-de-la-Gorge",
+      "slug": "plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge",
+      "gloss": "a loop in the Contamines-Montjoie nature reserve up the Roman road from Notre-Dame-de-la-Gorge past the Refuge de la Balme, round by the Plateau des Prés and its refuge with a view of the Mont Blanc massif, and back down the same way"
+    },
+    "haute-savoie-sentier-de-lornaz-verchaix": {
+      "name": "Sentier de Lornaz loop from Verchaix",
+      "slug": "sentier-de-lornaz-loop-from-verchaix",
+      "gloss": "a short, shady loop from the church of Verchaix down through beech woods to the Valentine stream and back up by the hamlet of Lornaz"
+    },
     "riva-bastione-santa-maria-maddalena": {
       "name": "Bastione, Santa Maria Maddalena and the Foci di San Giacomo",
       "slug": "bastione-santa-maria-maddalena-riva-del-garda",

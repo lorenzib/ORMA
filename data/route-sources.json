@@ -4450,6 +4450,174 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T14:00:00.000Z"
     },
+    "lanzo-balme-lago-afframont": {
+      "url": "https://www.outdooractive.com/it/r/805592692",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "BALME Lago Afframont dal Villaggio Albaron",
+      "quote": "Distanza 6 km · Durata 2:55 h · Salita 597 m · Discesa 597 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsangone-selvaggio-bagagera": {
+      "url": "https://www.outdooractive.com/it/r/804249912",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "Unspoiled woods and ancient hamlets in Valsangone - Selvaggio Loop - Bagaggera",
+      "quote": "Distanza 9 km · Durata 3:30 h · Salita 426 m · Discesa 426 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsusa-villar-focchiardo-pian-dell-orso": {
+      "url": "https://www.outdooractive.com/it/r/808971309",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "VILLAR FOCCHIARDO - Pian dell’Orso",
+      "quote": "Distanza 4 km · Durata 2:05 h · Salita 434 m · Discesa 434 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsusa-condove-sentiero-dei-morti": {
+      "url": "https://www.outdooractive.com/it/r/809220002",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "CONDOVE - Il Sentiero dei Morti",
+      "quote": "Distanza 8,7 km · Durata 3:05 h · Salita 351 m · Discesa 351 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsusa-villar-dora-gir-dla-seja": {
+      "url": "https://www.outdooractive.com/it/r/810104447",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "VILLAR DORA - Il Gir d’la Seja (Anello della Seja)",
+      "quote": "Distanza 3,2 km · Durata 1:15 h · Salita 198 m · Discesa 198 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsangone-sentiero-antica-frontiera": {
+      "url": "https://www.outdooractive.com/it/r/804342468",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "Valsangone - Il Sentiero dell’Antica Frontiera - Giaveno",
+      "quote": "Distanza 12,9 km · Durata 4:40 h · Salita 673 m · Discesa 673 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "savoie-boucle-de-la-fullie": {
+      "url": "https://rando.parcdesbauges.com/trek/14441",
+      "publisher": "Parc naturel régional du Massif des Bauges",
+      "name": "Boucle de la Fullie",
+      "quote": "Départ : Parking de Praz-Gelaz, Aillon-le-Jeune · Boucle · 6,95 km · Dénivelé positif : 511 m · Durée : 3 h 30 · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
+    },
+    "savoie-croix-du-nivolet": {
+      "url": "https://rando.parcdesbauges.com/trek/10702",
+      "publisher": "Parc naturel régional du Massif des Bauges",
+      "name": "La Croix du Nivolet par les crêtes",
+      "quote": "Départ : Parking du Sire, La Féclaz · Aller-retour · 6,2 km · Dénivelé positif : 207 m · Durée : 1 h 45 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
+    },
+    "haute-savoie-charmes-de-seythenex": {
+      "url": "https://rando.parcdesbauges.com/trek/21401",
+      "publisher": "Parc naturel régional du Massif des Bauges",
+      "name": "Les charmes de Seythenex",
+      "quote": "Départ : Place Bernard Pellarin, Seythenex · Boucle · 8,89 km · Dénivelé positif : 376 m · Durée : 2 h 45 · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
+    },
+    "savoie-montbenoit-par-la-barme": {
+      "url": "https://rando.parcdesbauges.com/trek/10193",
+      "publisher": "Parc naturel régional du Massif des Bauges",
+      "name": "Montbenoit par la Barme",
+      "quote": "Départ : Lieu-dit « La Noirat », Saint-Pierre-d’Albigny · Boucle · 4,23 km · Dénivelé positif : 247 m · Durée : 1 h 15 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
+    },
+    "savoie-lac-des-cerces-trois-lacs": {
+      "url": "https://rando.vanoise.com/trek/42705",
+      "publisher": "Maurienne Tourisme",
+      "name": "Le lac des Cerces et les trois lacs",
+      "quote": "Départ : Valloire, Plan Lachat · Boucle · 13,9 km · Dénivelé positif : 670 m · Durée : 5 h 30 · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
+    },
+    "lecco-valgreghentino-monte-di-brianza": {
+      "url": "https://www.in-lombardia.it/itinerari/da-valgreghentino-intorno-al-monte-di-brianza",
+      "publisher": "Regione Lombardia, in-Lombardia",
+      "name": "Da Valgreghentino intorno al Monte di Brianza",
+      "quote": "Durata/Lunghezza 2,30 ore 8km · Dislivello Salita: 380m · Difficoltà Media · “una palina sulla destra indica la direzione per Consonno, segnavia n. 9”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T18:00:00.000Z"
+    },
+    "como-nesso-budanchen-waterfall": {
+      "url": "https://www.in-lombardia.it/itinerari/nesso-avventura-tra-acqua-e-storia",
+      "publisher": "Regione Lombardia, in-Lombardia",
+      "name": "Nesso: avventura tra acqua e storia",
+      "quote": "Durata/Lunghezza 2h e 30min 6.5km · Dislivello Salita: 550m · “Il ritorno avviene inizialmente sul percorso di andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T21:00:00.000Z"
+    },
+    "lecco-cernusco-montevecchia-curone": {
+      "url": "https://www.in-lombardia.it/itinerari/itinerario-ad-anello-dalla-stazione-di-cernusco-merate",
+      "publisher": "Regione Lombardia, in-Lombardia",
+      "name": "Itinerario ad anello dalla stazione di Cernusco Merate",
+      "quote": "Durata/Lunghezza 4 ore 12km · Dislivello Salita: 300m · Difficoltà Media · “Prendere la direzione indicata dalla palina con segnavia n.1 per Cà Soldato”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T21:00:00.000Z"
+    },
+    "haute-savoie-pierre-fendue-from-lintre": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1299",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "La pierre Fendue depuis Lintre",
+      "quote": "Départ : Lintre, Phiterne · Boucle · 9,4 km · Dénivelé positif : 505 m · Durée : 3 h 30 · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T17:00:00.000Z"
+    },
+    "haute-savoie-rochebrune-crests": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1185",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Sur les crêtes de Rochebrune",
+      "quote": "Départ : Parking du Leutaz, Megève · Boucle · 7,9 km · Dénivelé positif : 579 m · Durée : 4 h · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T17:00:00.000Z"
+    },
+    "haute-savoie-lac-de-gers-from-samoens": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1205",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Lac de Gers depuis Samoëns",
+      "quote": "Départ : Pont de Lédédian, Samoëns · Aller-retour · 12,1 km · Dénivelé positif : 467 m · Durée : 3 h · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T17:00:00.000Z"
+    },
+    "haute-savoie-chalets-de-doran": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1118",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Chalets de Doran : les ailes du gypaète",
+      "quote": "Départ : Plan Chevallier · Boucle · 7,9 km · Dénivelé positif : 722 m · Durée : 4 h · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T17:00:00.000Z"
+    },
+    "haute-savoie-lac-d-armancette": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/149",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Balade au lac d’Armancette",
+      "quote": "Départ : Parking de la Frasse, les Contamines-Montjoie · Aller-retour · 4,8 km · Dénivelé positif : 414 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T17:00:00.000Z"
+    },
+    "haute-savoie-plateau-des-pres-par-la-balme": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/179",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Le Plateau des Prés par la Balme",
+      "quote": "Départ : Parking de Notre-Dame de la Gorge, les Contamines-Montjoie · 11,5 km · Dénivelé positif : 780 m · Durée : 4 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T18:00:00.000Z"
+    },
+    "haute-savoie-sentier-de-lornaz-verchaix": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1217",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Sentier de Lornaz à Verchaix",
+      "quote": "Départ : Église de Verchaix · Boucle · 2 km · Dénivelé positif : 117 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T18:00:00.000Z"
+    },
     "riva-bastione-santa-maria-maddalena": {
       "url": "https://www.outdooractive.com/it/r/45392850",
       "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",

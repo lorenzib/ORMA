@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-chalets-de-doran",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 722,
+    "highestPointM": 1489,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 43
+  },
+  "trailhead": {
+    "lat": 45.968218,
+    "lng": 6.611941,
+    "label": "The Plan Chevallier car park on the Route d’Outredière above Sallanches, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9686253,
+      "lng": 6.5874853,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.96822,
+      "lng": 6.58633,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 1.1 km is a mountain path (T2), with a long, steady climb on the forest track: wear proper shoes and give your dog rests and water.",
+    "The footbridge over the Dière torrent is taken down in winter, from October to May depending on the weather: check the “ouvert / fermé” sign at the start.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chalets de Doran loop from Plan Chevallier": "Anello degli Chalets de Doran da Plan Chevallier",
+    "The Plan Chevallier car park on the Route d’Outredière above Sallanches, the published start": "Il parcheggio di Plan Chevallier sulla Route d’Outredière sopra Sallanches, la partenza ufficiale",
+    "About 1.1 km is a mountain path (T2), with a long, steady climb on the forest track: wear proper shoes and give your dog rests and water.": "Circa 1,1 km sono un sentiero di montagna (T2), con una lunga salita costante sulla pista forestale: porta scarpe adatte e concedi al cane pause e acqua.",
+    "The footbridge over the Dière torrent is taken down in winter, from October to May depending on the weather: check the “ouvert / fermé” sign at the start.": "La passerella sul torrente Dière viene smontata d’inverno, da ottobre a maggio secondo il meteo: controlla il cartello «ouvert / fermé» alla partenza.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma."
+  }
+}
