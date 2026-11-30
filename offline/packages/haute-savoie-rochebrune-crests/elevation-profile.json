@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-rochebrune-crests",
+  "distanceKm": 8,
+  "ascentM": 579,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1315
+    },
+    {
+      "km": 0.6,
+      "elev": 1374
+    },
+    {
+      "km": 1.2,
+      "elev": 1441
+    },
+    {
+      "km": 1.8,
+      "elev": 1661
+    },
+    {
+      "km": 2.4,
+      "elev": 1822
+    },
+    {
+      "km": 3.1,
+      "elev": 1855
+    },
+    {
+      "km": 3.7,
+      "elev": 1870
+    },
+    {
+      "km": 4.3,
+      "elev": 1792
+    },
+    {
+      "km": 4.9,
+      "elev": 1750
+    },
+    {
+      "km": 5.5,
+      "elev": 1667
+    },
+    {
+      "km": 6.1,
+      "elev": 1629
+    },
+    {
+      "km": 6.7,
+      "elev": 1510
+    },
+    {
+      "km": 7.3,
+      "elev": 1415
+    },
+    {
+      "km": 7.9,
+      "elev": 1320
+    },
+    {
+      "km": 8,
+      "elev": 1315
+    }
+  ]
+}

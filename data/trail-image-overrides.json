@@ -2655,6 +2655,23 @@
       }
     },
     {
+      "id": "haute-savoie-chalets-de-doran",
+      "approvedReviewId": "commons-haute-savoie-chalets-de-doran-on-route",
+      "approvedAt": "2026-11-30T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-chapelle-doran.jpg",
+        "heroImage": "images/trails/haute-savoie-chapelle-doran.jpg",
+        "imageAlt": "A small grey stone chapel with a wooden cross on its front, a tall wooden cross and two picnic tables on a green pasture below a steep grassy slope",
+        "imageCredit": "The chapel of Notre-Dame-de-la-Paix-du-Monde in the Doran pasture, on the walk",
+        "imageCreditText": "The chapel of Notre-Dame-de-la-Paix-du-Monde in the Doran pasture, on the walk by Peter Potrowl",
+        "imageCreator": "Peter Potrowl",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sallanches_-_Chapelle_Notre-Dame-de-la-Paix-du-Monde_-_6.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "haute-savoie-charmes-de-seythenex",
       "approvedReviewId": "commons-haute-savoie-charmes-de-seythenex-on-route",
       "approvedAt": "2026-11-30T16:00:00.000Z",
@@ -2668,6 +2685,74 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Confluence_Saint-Ruph_au_Villaret_(2011).JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-lac-d-armancette",
+      "approvedReviewId": "commons-haute-savoie-lac-d-armancette-on-route",
+      "approvedAt": "2026-11-30T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-lac-d-armancette.jpg",
+        "heroImage": "images/trails/haute-savoie-lac-d-armancette.jpg",
+        "imageAlt": "A small clear green mountain pool with waterweed on its bed, ringed by grassy slopes, low shrubs and white flowers",
+        "imageCredit": "The Lac d’Armancette at the top of the walk",
+        "imageCreditText": "The Lac d’Armancette at the top of the walk by Rémih",
+        "imageCreator": "Rémih",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_d'Armancette.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-lac-de-gers-from-samoens",
+      "approvedReviewId": "mapillary-haute-savoie-lac-de-gers-from-samoens-on-route",
+      "approvedAt": "2026-11-30T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-lac-de-gers.jpg",
+        "heroImage": "images/trails/haute-savoie-lac-de-gers.jpg",
+        "imageAlt": "A still green mountain lake reflecting a wide green valley, dark fir woods and snow-streaked peaks under a pale sky",
+        "imageCredit": "The Lac de Gers at the end of the walk",
+        "imageCreditText": "The Lac de Gers at the end of the walk by overflorian",
+        "imageCreator": "overflorian",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=802628180668915",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-pierre-fendue-from-lintre",
+      "approvedReviewId": "commons-haute-savoie-pierre-fendue-from-lintre-on-route",
+      "approvedAt": "2026-11-30T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-plan-des-ours.jpg",
+        "heroImage": "images/trails/haute-savoie-plan-des-ours.jpg",
+        "imageAlt": "A narrow earth path climbing a green pasture between two thin fence wires towards two red-roofed chalets and a few trees, under a blue sky with white clouds",
+        "imageCredit": "The path across the Plan des Ours pasture, on the walk",
+        "imageCreditText": "The path across the Plan des Ours pasture, on the walk by Guilhem Vellut",
+        "imageCreator": "Guilhem Vellut",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Plan_des_Ours_%40_Sallanches_(51008905643).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-rochebrune-crests",
+      "approvedReviewId": "commons-haute-savoie-rochebrune-crests-on-route",
+      "approvedAt": "2026-11-30T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-rochebrune-track.jpg",
+        "heroImage": "images/trails/haute-savoie-rochebrune-track.jpg",
+        "imageAlt": "A pale gravel track between pink fireweed and fir trees, with a long grey limestone ridge under a deep blue sky behind",
+        "imageCredit": "The crest track above Megève, on the walk",
+        "imageCreditText": "The crest track above Megève, on the walk by Guilhem Vellut",
+        "imageCreator": "Guilhem Vellut",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Meg%C3%A8ve_(51037175801).jpg",
         "imageSourceType": "licensed-source"
       }
     },

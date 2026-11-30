@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T14:33:16.631Z",
+  "generatedAt": "2026-11-30T15:32:38.024Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -394,8 +394,8 @@
       "optional": []
     },
     "savoy": {
-      "trailCount": 64,
-      "trails": "data/regions/savoy-trails.js?v=625c0c355ccc",
+      "trailCount": 69,
+      "trails": "data/regions/savoy-trails.js?v=7c228100cb3d",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
@@ -460,7 +460,12 @@
         "savoie-croix-du-nivolet": "data/trail-details/savoie-croix-du-nivolet.js?v=9eeae823c750",
         "haute-savoie-charmes-de-seythenex": "data/trail-details/haute-savoie-charmes-de-seythenex.js?v=12b53dd637f3",
         "savoie-montbenoit-par-la-barme": "data/trail-details/savoie-montbenoit-par-la-barme.js?v=85e4b50c0dbc",
-        "savoie-lac-des-cerces-trois-lacs": "data/trail-details/savoie-lac-des-cerces-trois-lacs.js?v=15a1204b105d"
+        "savoie-lac-des-cerces-trois-lacs": "data/trail-details/savoie-lac-des-cerces-trois-lacs.js?v=15a1204b105d",
+        "haute-savoie-pierre-fendue-from-lintre": "data/trail-details/haute-savoie-pierre-fendue-from-lintre.js?v=d95e733e2324",
+        "haute-savoie-rochebrune-crests": "data/trail-details/haute-savoie-rochebrune-crests.js?v=045bfe51d534",
+        "haute-savoie-lac-de-gers-from-samoens": "data/trail-details/haute-savoie-lac-de-gers-from-samoens.js?v=09681444d1b1",
+        "haute-savoie-chalets-de-doran": "data/trail-details/haute-savoie-chalets-de-doran.js?v=8601df8cf302",
+        "haute-savoie-lac-d-armancette": "data/trail-details/haute-savoie-lac-d-armancette.js?v=068ba09ef10d"
       },
       "water": "data/regions/savoy-water.geojson",
       "hutsBars": "data/regions/savoy-huts-bars.geojson",
@@ -1166,6 +1171,11 @@
     "haute-savoie-charmes-de-seythenex": "savoy",
     "savoie-montbenoit-par-la-barme": "savoy",
     "savoie-lac-des-cerces-trois-lacs": "savoy",
+    "haute-savoie-pierre-fendue-from-lintre": "savoy",
+    "haute-savoie-rochebrune-crests": "savoy",
+    "haute-savoie-lac-de-gers-from-samoens": "savoy",
+    "haute-savoie-chalets-de-doran": "savoy",
+    "haute-savoie-lac-d-armancette": "savoy",
     "isere-circuit-pedestre-alpage-des-cloutons": "frenchalps",
     "isere-la-vallee-de-la-gresse": "frenchalps",
     "isere-le-canal-de-clelles": "frenchalps",
@@ -1936,6 +1946,11 @@
     "lecco-valgreghentino-monte-di-brianza": "monte-di-brianza-loop-valgreghentino",
     "como-nesso-budanchen-waterfall": "nesso-budanchen-waterfall-loop",
     "lecco-cernusco-montevecchia-curone": "montevecchia-hills-loop-cernusco-station",
+    "haute-savoie-pierre-fendue-from-lintre": "la-pierre-fendue-loop-from-lintre",
+    "haute-savoie-rochebrune-crests": "rochebrune-crests-loop-from-le-leutaz",
+    "haute-savoie-lac-de-gers-from-samoens": "lac-de-gers-from-the-pont-de-lededian",
+    "haute-savoie-chalets-de-doran": "chalets-de-doran-loop-from-plan-chevallier",
+    "haute-savoie-lac-d-armancette": "lac-d-armancette-from-la-frasse",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2545,6 +2560,11 @@
     "monte-di-brianza-loop-valgreghentino": "lecco-valgreghentino-monte-di-brianza",
     "nesso-budanchen-waterfall-loop": "como-nesso-budanchen-waterfall",
     "montevecchia-hills-loop-cernusco-station": "lecco-cernusco-montevecchia-curone",
+    "la-pierre-fendue-loop-from-lintre": "haute-savoie-pierre-fendue-from-lintre",
+    "rochebrune-crests-loop-from-le-leutaz": "haute-savoie-rochebrune-crests",
+    "lac-de-gers-from-the-pont-de-lededian": "haute-savoie-lac-de-gers-from-samoens",
+    "chalets-de-doran-loop-from-plan-chevallier": "haute-savoie-chalets-de-doran",
+    "lac-d-armancette-from-la-frasse": "haute-savoie-lac-d-armancette",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

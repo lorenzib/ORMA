@@ -355,8 +355,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 607 and 605 with two Lombardy walks from the in-Lombardia
     // re-screen: Nesso to the Budanchen waterfall and the Montevecchia
     // hills loop from Cernusco station.
-    expect(catalogue).toHaveLength(607);
-    expect(currentSiteTrails(catalogue)).toHaveLength(605);
+    // Then 612 and 610 with the first Asters (CEN 74) walks in
+    // Haute-Savoie: the Pierre Fendue above Sallanches, the Rochebrune
+    // crests above Megève, the Lac de Gers above Samoëns, the Chalets de
+    // Doran and the Lac d’Armancette above Les Contamines-Montjoie.
+    expect(catalogue).toHaveLength(612);
+    expect(currentSiteTrails(catalogue)).toHaveLength(610);
   });
 
   test('requires the artwork the public trail page needs',()=>{
