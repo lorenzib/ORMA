@@ -9463,6 +9463,23 @@
       }
     },
     {
+      "id": "valle-pesio-giro-delle-borgate",
+      "approvedReviewId": "commons-valle-pesio-giro-delle-borgate-on-route",
+      "approvedAt": "2026-11-30T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-pesio-rifugio-baudinet.jpg",
+        "heroImage": "images/trails/valle-pesio-rifugio-baudinet.jpg",
+        "imageAlt": "Two restored stone mountain houses with a wooden balcony full of red geraniums at the top of a sunny meadow path, below a wooded hillside",
+        "imageCredit": "The Rifugio Baudinet, on the walk",
+        "imageCreditText": "The Rifugio Baudinet, on the walk by EdoBoo",
+        "imageCreator": "EdoBoo",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Baudinet.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valley-view",
       "approvedReviewId": "commons-valley-view",
       "approvedAt": "2026-09-07T16:37:15.690Z",
@@ -9986,6 +10003,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=609192865616638",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "vermenagna-bric-berciassa",
+      "approvedReviewId": "commons-vermenagna-bric-berciassa-on-route",
+      "approvedAt": "2026-11-30T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/vermenagna-bric-berciassa.jpg",
+        "heroImage": "images/trails/vermenagna-bric-berciassa.jpg",
+        "imageAlt": "A small stone-and-brick votive pillar with two benches and a flagpole on a grassy rocky summit under a deep blue sky",
+        "imageCredit": "The votive pillar on the Bric Berciassa summit, on the walk",
+        "imageCreditText": "The votive pillar on the Bric Berciassa summit, on the walk by Pampuco",
+        "imageCreator": "Pampuco",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bric_Berciassa_002.png",
         "imageSourceType": "licensed-source"
       }
     },

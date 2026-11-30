@@ -9459,6 +9459,18 @@
         }
       }
     },
+    "valle-pesio-giro-delle-borgate": {
+      "highPoint": 1205,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1205
+      }
+    },
     "valley-view": {
       "highPoint": 1426,
       "snow": {
@@ -9908,6 +9920,18 @@
           "url": "https://www.outdooractive.com/it/r/804596740",
           "accessedAt": "2026-11-07"
         }
+      }
+    },
+    "vermenagna-bric-berciassa": {
+      "highPoint": 940,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 940
       }
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {

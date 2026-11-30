@@ -2864,6 +2864,13 @@
       ],
       "highPoint": 1374
     },
+    "valle-pesio-giro-delle-borgate": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1205
+    },
     "valley-view": {
       "regions": [
         "IT-32-BZ-18",
@@ -3016,6 +3023,14 @@
         "IT-34-VI-01"
       ],
       "highPoint": 1622
+    },
+    "vermenagna-bric-berciassa": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 940
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {
       "regions": [

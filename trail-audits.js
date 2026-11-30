@@ -79440,6 +79440,141 @@
       ],
       startPoint: { lat: 44.284146, lng: 6.864565, label: "The tourist office of Saint-Dalmas-le-Selvage (signpost 68), the published start" },
       desc: "A there-and-back from Saint-Dalmas-le-Selvage on the GR 5 track past the larch-wood barns of the Anelle plateau to the Col d’Anelle above the Tinée valley: 5.93 km, 3 h as the Parc national du Mercantour lists."
+    },
+    'vermenagna-bric-berciassa': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 7, Alpi Marittime park Geotrek board).
+      // the Ente di gestione delle Aree protette delle Alpi Marittime on the Marittime-Mercantour Geotrek board: “Anello del Bric Berciassa”, drawn on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Roccavione, Robilante and Boves (no commune dog rule found online for any of them: national rule). No park, reserve or Natura 2000 site on the line (Regione Piemonte WFS). Roads: 1.32 km of quiet asphalt lane at the end (Strada Tetti Ghigo – Giulia – Noisa, unclassified, 17%), described by the board as little used; the rest is track (2.7 km) and path. OSM sac_scale: 190 m of T2 (mountain_hiking), the rest hiking or untagged: caution line. The board calls the walk Media and says it suits snowshoes too; it lies between 640 m and 967 m. A loop, drawn on the board’s own Geotrek line (0% walked twice). Photo: the Bric Berciassa summit pillar, Commons, 3 m from the line.
+      // The stored line follows the board’s own line, 98% and 99%.
+      area: "Tetto Sales – Pilone dell’Arnostia – Bric Berciassa – Colle Bercia – Pilone della Battaglia – Tetto Cin Bianc – Tetti Noisa (Roccavione, Robilante, Boves)",
+      distance: 7.82,
+      elevation: 507,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Tetto Sales over the Bric Berciassa ridge, as the board describes and draws it (7.8 km, 507 m of climb, 4 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the hamlet of Tetto Sales, a few hundred metres from Roccavione beyond the underpass of the Val Vermenagna expressway; park along the road near the houses.",
+        "sequence": "Follow the signs for Bric Berciassa up a dirt road through a chestnut grove. At a signed junction keep left. Past Tetto Patacino the road becomes a steep path that climbs to a small saddle, where a sign points to the Pilone dell’Arnostia on a knoll with a wide view. Back at the saddle, take the path on the left along the ridge and, with a few ups and downs, reach the Bric Berciassa summit and its votive pillar to Santa Maria (961 m). Head down past the deep hole of the Garb della Reina and follow the path through hazel and maple woods; at the only junction (post N45/12) take the path on the left, uphill. Drop to the Colle Bercia and its ruined pillar, take the steep path half hidden behind it up the ridge, cross a wide saddle and climb straight up a steep replanted slope to a flat spot and, just to the left, the Pilone della Battaglia. Go down to a small saddle where paths cross, make a hairpin turn onto the faint path heading west (not the nearly parallel one signed on a tree for the Pilone San Sebastiano) and follow the red-and-white marks across the slope to a dirt road. Go left down it, keep right at a hairpin, and at a mining-area warning sign turn right, almost level, towards a hamlet. The road becomes a path through a chestnut grove to Tetto Cin Bianc; keep going down, cross the mining service road and continue down until the road turns to tarmac near Tetti Noisa. Follow the quiet lane towards Roccavione back to Tetto Sales.",
+        "switches": "Signs for Bric Berciassa up the dirt road; left at the signed junction; steep path past Tetto Patacino to the saddle and the Pilone dell’Arnostia; left along the ridge to the Bric Berciassa pillar; down past the Garb della Reina; left uphill at post N45/12; Colle Bercia, the steep path behind the pillar; straight up to the Pilone della Battaglia; hairpin onto the faint path west at the small saddle; left down the dirt road, right at the hairpin; right at the mining-area sign; Tetto Cin Bianc; across the mining road; tarmac at Tetti Noisa back to Tetto Sales.",
+        "sources": [
+          {
+            "label": "Ente di gestione delle Aree protette delle Alpi Marittime, Anello del Bric Berciassa (route description, Destination Marittime Mercantour)",
+            "url": "https://destination.marittimemercantour.eu/trek/177081",
+            "authority": "Ente di gestione delle Aree protette delle Alpi Marittime",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The votive pillar on the Bric Berciassa summit, on the walk (Pampuco on Wikimedia Commons, CC BY 4.0), 11 December 2025, 3 m from the line.",
+        route: "Official 7.8 km loop from Tetto Sales, Roccavione, as the Ente di gestione delle Aree protette delle Alpi Marittime publishes it on the Marittime-Mercantour Geotrek board (507 m up, 4 h, Media); the stored line follows the board’s own Geotrek line on OSM ways.",
+        routeNumbers: "From Tetto Sales above Roccavione, up through the chestnut groves to the Pilone dell’Arnostia and along the ridge to the Bric Berciassa, then by the Colle Bercia and the Pilone della Battaglia down to Tetto Cin Bianc and Tetti Noisa, as the Ente di gestione delle Aree protette delle Alpi Marittime describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.8 km loop, 507 m of climb, 4 h, Media, between 640 m and 967 m (Ente di gestione delle Aree protette delle Alpi Marittime, Geotrek record 177081). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ente di gestione delle Aree protette delle Alpi Marittime, “Anello del Bric Berciassa” (destination.marittimemercantour.eu, Geotrek record 177081)",
+          "No dog rule found online for the Comuni di Roccavione, Robilante and Boves, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 30 Nov 2026)",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 190 m of the ridge path is graded T2 (mountain path) and several pitches are steep, especially the climbs above the Colle Bercia and to the Pilone della Battaglia: take them slowly with older or short-legged dogs","Near the summit the path passes the deep hole of the Garb della Reina: keep your dog close and on a lead there","One short stretch below the Pilone della Battaglia is a faint, unsigned path: follow the hairpin turn west until the red-and-white marks return","Keep your dog on a lead on the last 1.3 km of lane back to Tetto Sales and where you cross the mining service road"],
+      terrainType: "Dirt roads, woodland and ridge paths, and a quiet lane",
+      shadeDescription: "Mostly shaded: chestnut groves, hazel and maple woods and conifer plantations; the ridge and its summits are open.",
+      terrainDescription: "A varied, panoramic loop in the low hills between the Vermenagna valley and Boves: chestnut groves kept like gardens, abandoned coppices, dry-stone walls and shelters, and a string of votive pillars on the ridge, with views from the Rocca dell’Abisso to Monte Rosa. Near the Colle Bercia a three-sided boundary stone marks where Roccavione, Robilante and Boves meet.",
+      waterDescription: "The board lists no water on the way. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead on the lane at the end and near the Garb della Reina.",
+      tips: "Start at Tetto Sales above Roccavione: 7.8 km with 507 m of climb, 4 h as the board lists. The walk stays below 1,000 m and the board suggests it on snowshoes too, so it works in autumn, winter and spring; after snow, check the steep pitches.",
+      sourceLinks: [
+        { label: "Destination Marittime Mercantour: Anello del Bric Berciassa", url: "https://destination.marittimemercantour.eu/trek/177081" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.312459, lng: 7.495808, label: "The hamlet of Tetto Sales above Roccavione, where the board’s walk starts (park along the road)" },
+      desc: "A loop from Tetto Sales above Roccavione through chestnut groves and along a panoramic ridge to the Bric Berciassa, the Colle Bercia and the Pilone della Battaglia: 7.8 km, 4 h as the Alpi Marittime protected-areas authority lists."
+    },
+    'valle-pesio-giro-delle-borgate': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 7, Alpi Marittime park Geotrek board).
+      // the Ente di gestione delle Aree protette delle Alpi Marittime on the Marittime-Mercantour Geotrek board: “Il giro delle borgate”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Chiusa di Pesio (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Regione Piemonte WFS; the Marguareis park starts further up the valley). Roads: 1.62 km of quiet asphalt lane (unclassified, 24%), mostly the last 1.5 km back to the chapel; the rest is path and mule track (4.86 km) and track. OSM sac_scale hiking or untagged only. A loop on the board’s own Geotrek line; the 100 m out-and-back to Tetti Mauri at km 2.98 is in the board’s text (“conviene ancora spingersi fino a Tetti Mauri… e poi ritornare sui propri passi”) and line (sideTrips). Between 855 m and 1,190 m. Photo: the Rifugio Baudinet, Commons, 3 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cappella dell’Olocco – Tetti Fuggin – Tetti Nonetta – Tetti Castel – Tetti Mauri – Tetti Baudinet – Rifugio Baudinet (Chiusa di Pesio)",
+      distance: 6.76,
+      elevation: 429,
+      hours: '2.42',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Cappella dell’Olocco through the hamlets, with the board’s short out-and-back to Tetti Mauri (6.7 km, 429 m of climb, 2:25 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Cappella dell’Olocco (985 m), reached from Vigna in the Pesio valley by a small winding lane; there are a few parking spaces by the chapel.",
+        "sequence": "Take the mule track that drops steadily south towards the Pesio valley, across two small side valleys, to the hamlet of Tetti Fuggin (fountain), where most houses have been restored. Walk down between the houses for about 150 m on the access road, then take the path on the left through chestnut woods to Tetti Nonetta. Past the ruined houses the path drops into the Vallone Porcherott and joins a dirt road: go right for a few tens of metres, then left on the path for Tetti Mauri. It passes the ruins of Tetti Biroe, crosses a narrow side valley and comes out near Tetti Castel. Ignore the path on the left to Tetti Baudinet and walk down the short access track, then left on a wider track to the houses of Tetti Rumanin. Beyond the hamlet a mule track crosses a meadow to the path for Tetti Baudinet on the left; first carry on about 100 m to Tetti Mauri and come back the same way. Take the path for Tetti Baudinet up through the wood to Tetti Barril, turn sharp right and keep climbing; ignore the branch on the right to Tetti Colletto and turn left at the next fork. Climb the fairly steep wooded ridge to the panoramic clearing of Tetti Baudinet (picnic table). Cross a dirt road and keep climbing just right of the last ruin, past a huge beech, to the Rifugio Baudinet (1,115 m). Above the refuge the path climbs along the ridge in thick beech wood, turns left (north), leaves a branch for the Gias Mascarone on the right and almost levels out, then traverses up and down to a small tarmac lane. Follow it left, downhill, for about 1.5 km back to the Cappella dell’Olocco, ignoring the mountain-bike signs beside the lane.",
+        "switches": "Mule track south from the chapel to Tetti Fuggin; down the access road, then left on the path to Tetti Nonetta; right on the dirt road, then left for Tetti Mauri past Tetti Biroe; Tetti Castel, down the access track; left on the wider track to Tetti Rumanin; out to Tetti Mauri and back; path for Tetti Baudinet to Tetti Barril, sharp right; left at the fork after the Tetti Colletto branch; up the ridge to Tetti Baudinet; across the dirt road to the Rifugio Baudinet; along the ridge, then left (north) and the traverse; left down the lane to the chapel.",
+        "sources": [
+          {
+            "label": "Ente di gestione delle Aree protette delle Alpi Marittime, Il giro delle borgate (route description, Destination Marittime Mercantour)",
+            "url": "https://destination.marittimemercantour.eu/trek/165083",
+            "authority": "Ente di gestione delle Aree protette delle Alpi Marittime",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Baudinet, on the walk (EdoBoo on Wikimedia Commons, CC BY-SA 3.0), summer (uploaded with an August date), 3 m from the line.",
+        route: "Official 6.7 km loop from the Cappella dell’Olocco, Chiusa di Pesio, as the Ente di gestione delle Aree protette delle Alpi Marittime publishes it on the Marittime-Mercantour Geotrek board (429 m up, 2:25 h, Media); the stored line follows the board’s own Geotrek line on OSM ways, with the board’s short out-and-back to Tetti Mauri.",
+        routeNumbers: "From the Cappella dell’Olocco, down by Tetti Fuggin, Tetti Nonetta and Tetti Castel to Tetti Mauri, then up by Tetti Baudinet to the Rifugio Baudinet and back through the beech wood and down the lane, as the Ente di gestione delle Aree protette delle Alpi Marittime describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.7 km loop, 429 m of climb, 2:25 h, Media, between 855 m and 1,190 m (Ente di gestione delle Aree protette delle Alpi Marittime, Geotrek record 165083). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ente di gestione delle Aree protette delle Alpi Marittime, “Il giro delle borgate” (destination.marittimemercantour.eu, Geotrek record 165083)",
+          "No dog rule found online for the Comune di Chiusa di Pesio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 30 Nov 2026)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The climb up the wooded ridge to Tetti Baudinet is fairly steep: take it slowly with older or short-legged dogs","There are many junctions between the hamlets: watch the waymarks closely, as the board advises","Keep your dog on a lead on the last 1.5 km of lane back to the chapel, which mountain bikers also use"],
+      terrainType: "Mule tracks, woodland paths and a quiet lane",
+      shadeDescription: "Almost all shaded: chestnut woods on the way down and beech wood above the Rifugio Baudinet; the clearings at the hamlets are open.",
+      terrainDescription: "A loop through the old hamlets on the slopes above the Pesio valley: some, like Tetti Fuggin, restored and used in summer, others in ruins, all a reminder of when these mountains were densely lived in. The way climbs from the chestnut woods to the meadow clearing of Tetti Baudinet and the Rifugio Baudinet, then returns through a beech wood.",
+      waterDescription: "There is a fountain at Tetti Fuggin, 20 minutes from the start. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead through the hamlets and on the lane at the end.",
+      tips: "Start at the Cappella dell’Olocco above Vigna: 6.7 km with 429 m of climb, 2:25 h as the board lists. The walk stays below 1,200 m and in shade, so it suits hot days as well as winter, but in winter the commune may close the lane up to the chapel by ordinance.",
+      sourceLinks: [
+        { label: "Destination Marittime Mercantour: Il giro delle borgate", url: "https://destination.marittimemercantour.eu/trek/165083" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.98,"note":"Out to Tetti Mauri and back to the path for Tetti Baudinet, about 100 m each way, as the board’s directions say (“spingersi fino a Tetti Mauri… e poi ritornare sui propri passi”) and its own line goes."}],
+      startPoint: { lat: 44.284797, lng: 7.682715, label: "The Cappella dell’Olocco above Vigna, Chiusa di Pesio, the published start (a few parking spaces by the chapel)" },
+      desc: "A loop from the Cappella dell’Olocco above the Pesio valley through restored and ruined hamlets up to the Rifugio Baudinet and back through the beech wood: 6.7 km, 2:25 h as the Alpi Marittime protected-areas authority lists."
     }
   };
 
