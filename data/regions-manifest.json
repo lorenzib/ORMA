@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T01:01:46.056Z",
+  "generatedAt": "2026-11-30T10:55:30.170Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -563,8 +563,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 22,
-      "trails": "data/regions/piedmont-trails.js?v=30915f647908",
+      "trailCount": 25,
+      "trails": "data/regions/piedmont-trails.js?v=1ed14d9b14dd",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -587,7 +587,10 @@
         "valsusa-giaglione-forte-santa-chiara": "data/trail-details/valsusa-giaglione-forte-santa-chiara.js?v=b91998ff7d21",
         "settimo-vittone-pergole-castagneti": "data/trail-details/settimo-vittone-pergole-castagneti.js?v=fe5c0d968dd4",
         "valchiusella-cima-bossola": "data/trail-details/valchiusella-cima-bossola.js?v=e62fbfc811de",
-        "corio-sentiero-del-redio": "data/trail-details/corio-sentiero-del-redio.js?v=557a37816a7e"
+        "corio-sentiero-del-redio": "data/trail-details/corio-sentiero-del-redio.js?v=557a37816a7e",
+        "lugnacco-antica-val-di-chy": "data/trail-details/lugnacco-antica-val-di-chy.js?v=26735e550aff",
+        "valchiusella-alice-laghi": "data/trail-details/valchiusella-alice-laghi.js?v=6f82cb3d853e",
+        "traversella-le-miniere": "data/trail-details/traversella-le-miniere.js?v=d347e2536380"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -1213,6 +1216,9 @@
     "settimo-vittone-pergole-castagneti": "piedmont",
     "valchiusella-cima-bossola": "piedmont",
     "corio-sentiero-del-redio": "piedmont",
+    "lugnacco-antica-val-di-chy": "piedmont",
+    "valchiusella-alice-laghi": "piedmont",
+    "traversella-le-miniere": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -1846,6 +1852,9 @@
     "liguria-arenzano-aguetta-lago-tina": "agueta-lago-della-tina",
     "camonica-rifugio-bozzi": "rifugio-bozzi-case-di-viso-ponte-di-legno",
     "camonica-val-malza": "rifugio-val-malza-sant-apollonia-ponte-di-legno",
+    "lugnacco-antica-val-di-chy": "old-val-di-chy-lugnacco",
+    "valchiusella-alice-laghi": "alice-meugliano-lakes-val-di-chy",
+    "traversella-le-miniere": "mines-of-traversella",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2425,6 +2434,9 @@
     "agueta-lago-della-tina": "liguria-arenzano-aguetta-lago-tina",
     "rifugio-bozzi-case-di-viso-ponte-di-legno": "camonica-rifugio-bozzi",
     "rifugio-val-malza-sant-apollonia-ponte-di-legno": "camonica-val-malza",
+    "old-val-di-chy-lugnacco": "lugnacco-antica-val-di-chy",
+    "alice-meugliano-lakes-val-di-chy": "valchiusella-alice-laghi",
+    "mines-of-traversella": "traversella-le-miniere",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

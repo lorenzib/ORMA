@@ -2364,6 +2364,13 @@
       ],
       "highPoint": 1095
     },
+    "traversella-le-miniere": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1154
+    },
     "traversella-sentiero-delle-anime": {
       "regions": [
         "IT-21-TO-03",
@@ -2556,6 +2563,13 @@
         "IT-25-SO-01"
       ],
       "highPoint": 2316
+    },
+    "valchiusella-alice-laghi": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 775
     },
     "valchiusella-cima-bossola": {
       "regions": [
