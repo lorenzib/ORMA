@@ -68,7 +68,7 @@ function filesOf(work,slice){
     stage0:readJson(path.join(work,'work','stage0.json'),[]),stage1:readJson(path.join(work,'work','stage1.json'),[]),
     stage2:readJson(path.join(work,'work','stage2.json'),[]),builds:buildsOf(work,slice.rows.map(row=>row.id)),
     roads:readJson(path.join(work,'analysis','roads_shade.json'),{}),sac:readJson(path.join(work,'analysis','sac.json'),{}),
-    natura2000:readJson(path.join(work,'analysis','n2000.json'),{}),photos:readJson(path.join(work,'photos','candidates.json'),{}),
+    natura2000:readJson(path.join(work,'analysis','n2000.json'),null),photos:readJson(path.join(work,'photos','candidates.json'),null),
   };
 }
 
