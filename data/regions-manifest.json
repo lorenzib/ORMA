@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T13:49:10.019Z",
+  "generatedAt": "2026-11-30T13:53:37.771Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -395,7 +395,7 @@
     },
     "savoy": {
       "trailCount": 64,
-      "trails": "data/regions/savoy-trails.js?v=2a82b991e45c",
+      "trails": "data/regions/savoy-trails.js?v=625c0c355ccc",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
@@ -458,7 +458,7 @@
         "isere-de-st-pierre-dentremont-a-corbel": "data/trail-details/isere-de-st-pierre-dentremont-a-corbel.js?v=91ad1a479647",
         "savoie-boucle-de-la-fullie": "data/trail-details/savoie-boucle-de-la-fullie.js?v=b8a717e860c8",
         "savoie-croix-du-nivolet": "data/trail-details/savoie-croix-du-nivolet.js?v=9eeae823c750",
-        "haute-savoie-charmes-de-seythenex": "data/trail-details/haute-savoie-charmes-de-seythenex.js?v=03e4c07d07f0",
+        "haute-savoie-charmes-de-seythenex": "data/trail-details/haute-savoie-charmes-de-seythenex.js?v=12b53dd637f3",
         "savoie-montbenoit-par-la-barme": "data/trail-details/savoie-montbenoit-par-la-barme.js?v=85e4b50c0dbc",
         "savoie-lac-des-cerces-trois-lacs": "data/trail-details/savoie-lac-des-cerces-trois-lacs.js?v=15a1204b105d"
       },

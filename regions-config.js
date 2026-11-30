@@ -153,6 +153,7 @@
     ['Chambéry', 45.5646, 5.9178, 'Chambéry – Bauges', 'savoy', 'savoie'],
     ['Aix-les-Bains', 45.6886, 5.9151, 'Chambéry – Bauges', 'savoy', 'savoie'],
     ['Arvillard / Val Pelouse', 45.4185, 6.1689, 'Chambéry – Bauges', 'savoy', 'savoie'],
+    ['Faverges-Seythenex', 45.7500, 6.2930, 'Chambéry – Bauges', 'savoy', 'haute-savoie'],
     ['Albertville', 45.6754, 6.3925, 'Beaufortain', 'savoy', 'savoie'],
     ['Beaufort / Beaufortain', 45.7192, 6.5735, 'Beaufortain', 'savoy', 'savoie'],
     ['Crest-Voland / Val d\'Arly', 45.7930, 6.5050, 'Beaufortain', 'savoy', 'savoie'],
