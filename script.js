@@ -770,16 +770,23 @@ function liPlaceChoiceDetail(choice){
   return region && choice.type === 'Valley' ? `${liPlaceTypeLabel(choice.type)} · ${liShownPlaceLabel(region)}` : liPlaceTypeLabel(choice.type);
 }
 
+// Accents and apostrophes do not matter here either: "vols" finds Völs.
+function liFoldPlace(value){
+  const finder = window.DoloPawsTrailSearch;
+  return finder ? finder.fold(value) : String(value || '').trim().toLowerCase();
+}
 function liPlaceChoicesFor(query){
-  const needle = String(query || '').trim().toLowerCase();
+  const needle = liFoldPlace(query);
   if(!needle) return [];
   return liAreaChoices
-    .filter(choice => choice.label.toLowerCase().includes(needle))
+    .map(choice => ({ choice, label: liFoldPlace(choice.label) }))
+    .filter(entry => entry.label.includes(needle))
     .sort((a, b) => {
-      const aStarts = a.label.toLowerCase().startsWith(needle) ? 0 : 1;
-      const bStarts = b.label.toLowerCase().startsWith(needle) ? 0 : 1;
-      return aStarts - bStarts || a.label.localeCompare(b.label);
+      const aStarts = a.label.startsWith(needle) ? 0 : 1;
+      const bStarts = b.label.startsWith(needle) ? 0 : 1;
+      return aStarts - bStarts || a.choice.label.localeCompare(b.choice.label);
     })
+    .map(entry => entry.choice)
     .slice(0, 4);
 }
 
@@ -1472,8 +1479,8 @@ function filterTrailsForReturningView(list){
 
   // Logged-in shell: header search + filter-panel refinements. All of these
   // read real trail fields; items arrive already scored (t.score).
-  const q = liQuery.trim().toLowerCase();
-  if(q) displayList = displayList.filter(x => liTrailSearchText(x).includes(q));
+  const q = liQuery.trim();
+  if(q) displayList = displayList.filter(x => liTrailRelevance(x, q) > 0);
   // The decision filters (duration, distance, trail rating, terrain, shade) run
   // through the one shared discovery filter, so "Under 5 km", "Multi-day" or
   // "Water on route" means exactly the same thing here as on Browse and the
@@ -1499,6 +1506,14 @@ function filterTrailsForReturningView(list){
   // season this month follow in the same order (trail-season-words.js).
   const seasonWords = window.DoloPawsTrailSeasonWords;
   if(seasonWords) displayList = seasonWords.inSeasonFirst(displayList, x => x.season, new Date().getMonth() + 1);
+  // Ranked by match, a walk whose name matches the search comes first; walks
+  // that match alike keep the order above.
+  if(q && sortKey === 'match'){
+    displayList = displayList
+      .map((x, index) => ({ x, index, relevance: liTrailRelevance(x, q) }))
+      .sort((a, b) => (b.relevance - a.relevance) || (a.index - b.index))
+      .map(entry => entry.x);
+  }
 
   return displayList;
 }
@@ -1512,6 +1527,17 @@ function liTrailSearchText(trail){
   return [trail.name, trailDisplayName(trail), trail.area, trail.valley, region && region.label, region && region.country]
     .map(value => String(value || '').toLowerCase())
     .join(' ');
+}
+
+// How well a walk matches the search box, 0 for not at all (trail-search.js).
+// The region's label and country count as its place, so "Italy" or "Lombardy"
+// still finds its walks.
+function liTrailRelevance(trail, query){
+  const finder = window.DoloPawsTrailSearch;
+  if(!finder) return liTrailSearchText(trail).includes(String(query || '').trim().toLowerCase()) ? 1 : 0;
+  const region = liRegionConfigs()[trail.region];
+  const extraPlace = [region && region.label, region && region.country].filter(Boolean).join(' ');
+  return finder.relevance(trail, query, { extraPlace });
 }
 
 // The [lng, lat] a trail is pinned at on the map, matching updateMapMarkers:
@@ -3085,12 +3111,21 @@ function renderLiSearchSuggestions(profile){
     return;
   }
   const overrides = profile ? effectiveOverrides(profile, adjustOverride) : guestOverrides();
-  const matches = filterTrailsForLocationContext(trails)
+  // The shared search (trail-search.js): accents, word order and German or
+  // Italian place names do not matter, and a walk whose name matches comes
+  // before one that is only in the place.
+  const finder = window.DoloPawsTrailSearch;
+  const found = filterTrailsForLocationContext(trails)
     .filter(trail => liTrailIsInSelectedGeography(trail, true))
-    .filter(trail => liTrailSearchText(trail).includes(query))
-    .map(trail => ({ ...trail, score:recommendTrail(trail, overrides, liConditionsFor(trail)).score }))
-    .sort((a, b) => b.score - a.score || a.distance - b.distance)
+    .map(trail => ({ trail, relevance: liTrailRelevance(trail, query) }))
+    .filter(entry => entry.relevance > 0);
+  const matches = found
+    .map(({ trail, relevance }) => ({ ...trail, relevance, score:recommendTrail(trail, overrides, liConditionsFor(trail)).score }))
+    .sort((a, b) => b.relevance - a.relevance || b.score - a.score || a.distance - b.distance)
     .slice(0, 6);
+  if(finder) finder.ensureItalianNames(() => {
+    if(!suggestions.hidden && search.value.trim()) renderLiSearchSuggestions(profile);
+  });
 
   suggestions.innerHTML = '';
   // A town, valley, region or country typed here is a place to look, not a

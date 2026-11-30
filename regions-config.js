@@ -212,6 +212,7 @@
     ['Riva di Solto / Lake Iseo', 45.7710, 10.0400, 'Lake Iseo', 'lombardy', 'bergamo'],
     ['Tignale', 45.7390, 10.7180, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     ['Corteno Golgi / Valle Camonica', 46.1670, 10.2440, 'Valle Camonica', 'lombardy', 'brescia'],
+    ['Ponte di Legno / Valle Camonica', 46.2600, 10.5100, 'Valle Camonica', 'lombardy', 'brescia'],
     ['Toscolano Maderno', 45.6400, 10.6070, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     ['Magasa / Valvestino', 45.7800, 10.6170, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     // ---- Friuli Venezia Giulia ----
@@ -441,6 +442,9 @@
     ['Pornassio', 44.0700, 7.8700, 'Alta Via – Valle Arroscia', 'liguria', 'imperia'],
     ['Armo', 44.0870, 7.9140, 'Alta Via – Valle Arroscia', 'liguria', 'imperia'],
     ['Pieve di Teco', 44.0480, 7.9160, 'Alta Via – Valle Arroscia', 'liguria', 'imperia'],
+    // The hills above Genoa: the Righi, at the top of the Zecca–Righi funicular,
+    // above Val Bisagno.
+    ['Genova – Righi', 44.4340, 8.9330, 'Genova hills – Val Bisagno', 'liguria', 'genova'],
     // The French Alps south of Savoy (#1235): Isère's massifs, the Hautes-Alpes,
     // the Ubaye and the Mercantour valleys. Village centres checked against
     // Nominatim on 4 Nov 2026.

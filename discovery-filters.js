@@ -114,17 +114,34 @@
     return words.hiddenThisMonth(trail.season, month);
   }
 
+  // The search rule every box shares (trail-search.js): accents, word order
+  // and German/Italian place names do not matter.
+  function trailSearch(){
+    if(root && root.DoloPawsTrailSearch) return root.DoloPawsTrailSearch;
+    if(typeof module === 'object' && module.exports && typeof require === 'function'){
+      try{ return require('./trail-search.js'); }catch(error){ return null; }
+    }
+    return null;
+  }
+  function searchMatches(trail, query){
+    const q = String(query || '').trim();
+    if(!q) return true;
+    const api = trailSearch();
+    if(api) return api.matches(trail, q);
+    const searchable = [trail.name, trailDisplayName(trail), trail.area, trail.valley, trail.region]
+      .filter(Boolean).join(' ').toLocaleLowerCase();
+    return searchable.includes(q.toLocaleLowerCase());
+  }
+
   function matches(trail, state, options){
     state = state || {};
     if(hiddenForSeason(trail, options)) return false;
+    // The search first: it is the cheap test, and on a keystroke it rules out
+    // most walks before any of them is read in full.
+    if(!searchMatches(trail, state.search)) return false;
     const parts = normalizedTrail(trail);
     const suitability = parts.suitability || {};
     const metrics = parts.metrics || {};
-    const q = String(state.search || '').trim().toLocaleLowerCase();
-    const searchable = [trail.name, trailDisplayName(trail), trail.area, trail.valley, trail.region]
-      .filter(Boolean).join(' ').toLocaleLowerCase();
-
-    if(q && !searchable.includes(q)) return false;
     if(state.country){
       const country = String(trail.country || '').toLocaleLowerCase();
       const expected = COUNTRY_REGIONS[state.country] || COUNTRY_REGIONS.france;
@@ -223,6 +240,17 @@
 
   function filter(trails, state, options){
     return (Array.isArray(trails) ? trails : []).filter(trail => matches(trail, state, options));
+  }
+
+  // The walks a search would find that are hidden this month because they are
+  // out of season (a ski run, a high walk under snow). A page says how many
+  // there are and offers to show them, instead of "no trails match".
+  function hiddenOutOfSeason(trails, state, options){
+    if(!String((state && state.search) || '').trim()) return [];
+    if(options && options.includeOutOfSeason) return [];
+    const all = { ...(options || {}), includeOutOfSeason: true };
+    return (Array.isArray(trails) ? trails : [])
+      .filter(trail => hiddenForSeason(trail, options) && matches(trail, state, all));
   }
 
   // The chip words, translated where a page has loaded i18n.js (which exposes
@@ -373,7 +401,7 @@
   }
 
   return Object.freeze({
-    DISTANCES, MULTI_DAY_MIN_KM, normalizedTrail, matches, filter, active, without, diagnoseZero, safeBroadenings, ridesOpenChairlift,
+    DISTANCES, MULTI_DAY_MIN_KM, normalizedTrail, matches, searchMatches, filter, hiddenOutOfSeason, active, without, diagnoseZero, safeBroadenings, ridesOpenChairlift,
     fitFilterPanel,
   });
 });
