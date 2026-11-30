@@ -4322,6 +4322,78 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-23T12:00:00.000Z"
     },
+    "lugnacco-antica-val-di-chy": {
+      "url": "https://www.outdooractive.com/it/r/305297915",
+      "publisher": "CANAVESE VILLAGE (Turismo in Canavese) (Outdooractive)",
+      "name": "Lugnacco - Antica Val di Chy",
+      "quote": "Distanza 6,8 km · Durata 2:00 h · Salita 229 m · Discesa 233 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T22:00:00.000Z"
+    },
+    "valchiusella-alice-laghi": {
+      "url": "https://www.outdooractive.com/it/r/305298218",
+      "publisher": "CANAVESE VILLAGE (Turismo in Canavese) (Outdooractive)",
+      "name": "VALCHIUSELLA Alice Superiore e i laghi",
+      "quote": "Distanza 8,8 km · Durata 2:35 h · Salita 229 m · Discesa 233 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T22:00:00.000Z"
+    },
+    "traversella-le-miniere": {
+      "url": "https://www.outdooractive.com/it/r/305298573",
+      "publisher": "CANAVESE VILLAGE (Turismo in Canavese) (Outdooractive)",
+      "name": "Traversella - Le miniere",
+      "quote": "Distanza 6,9 km · Durata 2:25 h · Salita 381 m · Discesa 308 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T22:00:00.000Z"
+    },
+    "liguria-beigua-foresta-deiva": {
+      "url": "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=3436",
+      "publisher": "Parco naturale regionale del Beigua (Ente Parco)",
+      "name": "La foresta della Deiva",
+      "quote": "Partenza: Sassello · Arrivo: Sassello · Tempo di percorrenza: 4 ore · Difficoltà: T - Turistico · Lunghezza: 13 km · Dislivello: 300 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T11:00:00.000Z"
+    },
+    "hautes-alpes-balcons-de-rambaud": {
+      "url": "https://www.alpesrando.net/trek/17865",
+      "publisher": "Communauté de communes Serre-Ponçon Val d’Avance (Geotrek CD05: Hautes-Alpes Rando, alpesrando.net)",
+      "name": "Balcons de Rambaud",
+      "quote": "2,8 km · 1h30 · +113 m / -107 m · Boucle · Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T23:30:00.000Z"
+    },
+    "hautes-alpes-tour-du-bois": {
+      "url": "https://www.alpesrando.net/trek/17978",
+      "publisher": "Communauté de communes Serre-Ponçon Val d’Avance (Geotrek CD05: Hautes-Alpes Rando, alpesrando.net)",
+      "name": "Tour du Bois",
+      "quote": "8,7 km · 2h30 · +242 m / -238 m · Boucle · Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T23:30:00.000Z"
+    },
+    "hautes-alpes-hameaux-de-vallouise": {
+      "url": "https://www.alpesrando.net/trek/17659",
+      "publisher": "Communauté de communes du Pays des Écrins (Geotrek CD05: Hautes-Alpes Rando, alpesrando.net)",
+      "name": "À la découverte des hameaux de Vallouise et Pelvoux",
+      "quote": "11 km · 5h30 · +351 m / -351 m · Boucle · Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T23:30:00.000Z"
+    },
+    "hautes-alpes-lac-de-roue": {
+      "url": "https://www.alpesrando.net/trek/19967",
+      "publisher": "Parc naturel régional du Queyras (Geotrek CD05: Hautes-Alpes Rando, alpesrando.net)",
+      "name": "Arvieux – Belvédères du lac de Roue",
+      "quote": "5,8 km · 1h30 · +196 m / -195 m · Boucle · Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T23:30:00.000Z"
+    },
+    "hautes-alpes-lac-de-souliers": {
+      "url": "https://www.alpesrando.net/trek/17610",
+      "publisher": "Parc naturel régional du Queyras (Geotrek CD05: Hautes-Alpes Rando, alpesrando.net)",
+      "name": "Arvieux – Lac de Souliers",
+      "quote": "4,8 km · 2h · +279 m / -279 m · Aller-retour · Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T23:30:00.000Z"
+    },
     "hautes-alpes-lac-des-beraudes": {
       "url": "https://www.alpesrando.net/trek/19679",
       "publisher": "Office de Tourisme des Hautes Vallées",

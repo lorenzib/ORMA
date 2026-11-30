@@ -486,6 +486,11 @@
     ['Le Sauze-du-Lac', 44.4783, 6.3147, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
     ['Crots', 44.5329, 6.4710, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
     ['Crévoux', 44.5302, 6.6289, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
+    // Communes of the second Hautes-Alpes batch (Nominatim, 28 Nov 2026); Vallouise-Pelvoux is the village, not the commune centroid.
+    ['Rambaud', 44.5455, 6.1330, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
+    ['La Bâtie-Vieille', 44.5541, 6.1621, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
+    ['Vallouise-Pelvoux', 44.8463, 6.4879, 'Vallouise – Écrins', 'frenchalps', 'hautes-alpes'],
+    ['Arvieux', 44.7681, 6.7393, 'Queyras – Guillestrois', 'frenchalps', 'hautes-alpes'],
     ['Gap', 44.5612, 6.0821, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
     ['Saint-Bonnet-en-Champsaur', 44.6827, 6.0746, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
     ['Orcières', 44.6845, 6.3246, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],

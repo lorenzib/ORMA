@@ -759,6 +759,7 @@ window.ORMA_PHRASES_IT = {
   "No trail photos yet": "Ancora nessuna foto del sentiero",
   "No trails match": "Nessun sentiero corrisponde",
   "No trails or places found.": "Nessun sentiero o luogo trovato.",
+  "Did you mean “{query}”?": "Forse cercavi “{query}”?",
   "No trails selected": "Nessun sentiero selezionato",
   "No usable water point confirmed, carry a full supply": "Nessun punto d’acqua utilizzabile confermato, porta una scorta completa",
   "No verified numbered sequence is currently recorded for this route. Follow the ORMA line on the map and local destination signs.": "Per questo percorso non è ancora registrata una sequenza di numeri verificata. Segui la traccia ORMA sulla mappa e i cartelli con le destinazioni.",

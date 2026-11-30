@@ -2259,6 +2259,51 @@
       "slug": "rifugio-val-malza-sant-apollonia-ponte-di-legno",
       "gloss": "up the Valle delle Messi from Sant’Apollonia to the Rifugio Val Malza in the Stelvio National Park, and back; dogs only from 15 July to 15 September"
     },
+    "lugnacco-antica-val-di-chy": {
+      "name": "Old Val di Chy, Lugnacco",
+      "slug": "old-val-di-chy-lugnacco",
+      "gloss": "a gentle woodland loop on the morainic ridge from a Bronze Age menhir to old chapels"
+    },
+    "valchiusella-alice-laghi": {
+      "name": "Alice and Meugliano Lakes, Val di Chy",
+      "slug": "alice-meugliano-lakes-val-di-chy",
+      "gloss": "a loop over a morainic ridge between two small glacial lakes"
+    },
+    "traversella-le-miniere": {
+      "name": "The Mines of Traversella",
+      "slug": "mines-of-traversella",
+      "gloss": "from a mountain village past its old iron mines up to high pastures"
+    },
+    "liguria-beigua-foresta-deiva": {
+      "name": "The Foresta della Deiva loop",
+      "slug": "foresta-della-deiva-sassello",
+      "gloss": "a wide forest road from Sassello up to Castello Bellavista and round the state forest of the Deiva"
+    },
+    "hautes-alpes-balcons-de-rambaud": {
+      "name": "Balcons de Rambaud",
+      "slug": "balcons-de-rambaud",
+      "gloss": "up to the bell tower on its hill and round the Serre de l’Aigle above Gap"
+    },
+    "hautes-alpes-tour-du-bois": {
+      "name": "Tour du Bois from La Bâtie-Vieille",
+      "slug": "tour-du-bois-from-la-batie-vieille",
+      "gloss": "across fields and woods between two hill villages above Gap"
+    },
+    "hautes-alpes-hameaux-de-vallouise": {
+      "name": "The hamlets of Vallouise and Pelvoux",
+      "slug": "hamlets-of-vallouise-and-pelvoux",
+      "gloss": "old paths between the hamlets of the Vallouise valley below the Écrins"
+    },
+    "hautes-alpes-lac-de-roue": {
+      "name": "Lac de Roue belvederes from Arvieux",
+      "slug": "lac-de-roue-belvederes-from-arvieux",
+      "gloss": "up a pastoral track to a larch-ringed lake and two lookouts over the Guil"
+    },
+    "hautes-alpes-lac-de-souliers": {
+      "name": "Lac de Souliers from the Casse Déserte",
+      "slug": "lac-de-souliers-from-the-casse-deserte",
+      "gloss": "through twisted pines to a high lake under the Pic de Rochebrune"
+    },
     "hautes-alpes-lac-des-beraudes": {
       "name": "Lac des Béraudes from Laval",
       "slug": "lac-des-beraudes-from-laval",

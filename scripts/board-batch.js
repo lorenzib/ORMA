@@ -47,7 +47,7 @@ const COUNT_TEST = 'backoffice/public-site-trails.test.js';
 const GENERATED = [
   'board-trails-data.js', 'osm-trails-data.js', 'osm-trails-savoy-data.js', 'browse-trails.html', 'sitemap.xml',
   'data/regions-manifest.json', 'regions-runtime-manifest.js', 'data/generated/trail-validation-report.json',
-  'data/elevation-cache-board.json',
+  'data/elevation-cache-board.json', 'trail-app.bundle.js', 'trail-routing-coverage.js',
 ];
 const GENERATED_DIRS = ['trails/', 'it/', 'data/regions/', 'data/trail-details/', 'data/trail-text-it/', 'offline/'];
 const HAND = [AUDITS, ROUTE_SOURCES, SLUGS, IMAGES, SEASONS, IT_NAMES, LINES, COUNT_TEST];

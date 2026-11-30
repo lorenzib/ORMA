@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T11:03:18.842Z",
+  "generatedAt": "2026-11-30T11:38:39.949Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -463,8 +463,8 @@
       "optional": []
     },
     "frenchalps": {
-      "trailCount": 15,
-      "trails": "data/regions/frenchalps-trails.js?v=91e717c8de0d",
+      "trailCount": 20,
+      "trails": "data/regions/frenchalps-trails.js?v=f11a13f04b06",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=b3157e8f3310",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=8ed739df2c4d",
@@ -476,6 +476,11 @@
         "hautes-alpes-port-st-pierre": "data/trail-details/hautes-alpes-port-st-pierre.js?v=58b173d77f2c",
         "hautes-alpes-les-terrassettes": "data/trail-details/hautes-alpes-les-terrassettes.js?v=cd6f79c4759c",
         "hautes-alpes-lac-du-crachet": "data/trail-details/hautes-alpes-lac-du-crachet.js?v=cd6b7dcfbe91",
+        "hautes-alpes-balcons-de-rambaud": "data/trail-details/hautes-alpes-balcons-de-rambaud.js?v=d8e47b64aa42",
+        "hautes-alpes-tour-du-bois": "data/trail-details/hautes-alpes-tour-du-bois.js?v=858ab786a864",
+        "hautes-alpes-hameaux-de-vallouise": "data/trail-details/hautes-alpes-hameaux-de-vallouise.js?v=b1b2c0adef09",
+        "hautes-alpes-lac-de-roue": "data/trail-details/hautes-alpes-lac-de-roue.js?v=e49577268901",
+        "hautes-alpes-lac-de-souliers": "data/trail-details/hautes-alpes-lac-de-souliers.js?v=f4b5626f348b",
         "hautes-alpes-lac-des-beraudes": "data/trail-details/hautes-alpes-lac-des-beraudes.js?v=ee38a7e31bb0",
         "hautes-alpes-lac-des-chiens": "data/trail-details/hautes-alpes-lac-des-chiens.js?v=54d5f47439d1",
         "hautes-alpes-clos-raffin": "data/trail-details/hautes-alpes-clos-raffin.js?v=dad5ef97ff9c",
@@ -568,8 +573,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 22,
-      "trails": "data/regions/piedmont-trails.js?v=30915f647908",
+      "trailCount": 25,
+      "trails": "data/regions/piedmont-trails.js?v=1ed14d9b14dd",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -592,7 +597,10 @@
         "valsusa-giaglione-forte-santa-chiara": "data/trail-details/valsusa-giaglione-forte-santa-chiara.js?v=b91998ff7d21",
         "settimo-vittone-pergole-castagneti": "data/trail-details/settimo-vittone-pergole-castagneti.js?v=fe5c0d968dd4",
         "valchiusella-cima-bossola": "data/trail-details/valchiusella-cima-bossola.js?v=e62fbfc811de",
-        "corio-sentiero-del-redio": "data/trail-details/corio-sentiero-del-redio.js?v=557a37816a7e"
+        "corio-sentiero-del-redio": "data/trail-details/corio-sentiero-del-redio.js?v=557a37816a7e",
+        "lugnacco-antica-val-di-chy": "data/trail-details/lugnacco-antica-val-di-chy.js?v=26735e550aff",
+        "valchiusella-alice-laghi": "data/trail-details/valchiusella-alice-laghi.js?v=6f82cb3d853e",
+        "traversella-le-miniere": "data/trail-details/traversella-le-miniere.js?v=d347e2536380"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -614,15 +622,16 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 6,
-      "trails": "data/regions/liguria-trails.js?v=4e8de556b029",
+      "trailCount": 7,
+      "trails": "data/regions/liguria-trails.js?v=444f02900f25",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=134b04a7a826",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=08a34b3a8311",
         "liguria-beigua-vara-monte-rama": "data/trail-details/liguria-beigua-vara-monte-rama.js?v=21bfee7774d7",
         "liguria-av-colle-di-nava-passo-di-prale": "data/trail-details/liguria-av-colle-di-nava-passo-di-prale.js?v=56d83c4a3972",
         "liguria-genova-righi-trensasco": "data/trail-details/liguria-genova-righi-trensasco.js?v=d70b626d6716",
-        "liguria-arenzano-aguetta-lago-tina": "data/trail-details/liguria-arenzano-aguetta-lago-tina.js?v=35fb0a192522"
+        "liguria-arenzano-aguetta-lago-tina": "data/trail-details/liguria-arenzano-aguetta-lago-tina.js?v=35fb0a192522",
+        "liguria-beigua-foresta-deiva": "data/trail-details/liguria-beigua-foresta-deiva.js?v=1af80dc14998"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -1146,6 +1155,11 @@
     "hautes-alpes-port-st-pierre": "frenchalps",
     "hautes-alpes-les-terrassettes": "frenchalps",
     "hautes-alpes-lac-du-crachet": "frenchalps",
+    "hautes-alpes-balcons-de-rambaud": "frenchalps",
+    "hautes-alpes-tour-du-bois": "frenchalps",
+    "hautes-alpes-hameaux-de-vallouise": "frenchalps",
+    "hautes-alpes-lac-de-roue": "frenchalps",
+    "hautes-alpes-lac-de-souliers": "frenchalps",
     "hautes-alpes-lac-des-beraudes": "frenchalps",
     "hautes-alpes-lac-des-chiens": "frenchalps",
     "hautes-alpes-clos-raffin": "frenchalps",
@@ -1223,6 +1237,9 @@
     "settimo-vittone-pergole-castagneti": "piedmont",
     "valchiusella-cima-bossola": "piedmont",
     "corio-sentiero-del-redio": "piedmont",
+    "lugnacco-antica-val-di-chy": "piedmont",
+    "valchiusella-alice-laghi": "piedmont",
+    "traversella-le-miniere": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -1233,6 +1250,7 @@
     "liguria-av-colle-di-nava-passo-di-prale": "liguria",
     "liguria-genova-righi-trensasco": "liguria",
     "liguria-arenzano-aguetta-lago-tina": "liguria",
+    "liguria-beigua-foresta-deiva": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -1856,6 +1874,15 @@
     "liguria-arenzano-aguetta-lago-tina": "agueta-lago-della-tina",
     "camonica-rifugio-bozzi": "rifugio-bozzi-case-di-viso-ponte-di-legno",
     "camonica-val-malza": "rifugio-val-malza-sant-apollonia-ponte-di-legno",
+    "lugnacco-antica-val-di-chy": "old-val-di-chy-lugnacco",
+    "valchiusella-alice-laghi": "alice-meugliano-lakes-val-di-chy",
+    "traversella-le-miniere": "mines-of-traversella",
+    "liguria-beigua-foresta-deiva": "foresta-della-deiva-sassello",
+    "hautes-alpes-balcons-de-rambaud": "balcons-de-rambaud",
+    "hautes-alpes-tour-du-bois": "tour-du-bois-from-la-batie-vieille",
+    "hautes-alpes-hameaux-de-vallouise": "hamlets-of-vallouise-and-pelvoux",
+    "hautes-alpes-lac-de-roue": "lac-de-roue-belvederes-from-arvieux",
+    "hautes-alpes-lac-de-souliers": "lac-de-souliers-from-the-casse-deserte",
     "hautes-alpes-lac-des-beraudes": "lac-des-beraudes-from-laval",
     "hautes-alpes-lac-des-chiens": "lac-des-chiens-from-le-bourget",
     "hautes-alpes-clos-raffin": "clos-raffin-loop-from-le-chazelet",
@@ -2440,6 +2467,15 @@
     "agueta-lago-della-tina": "liguria-arenzano-aguetta-lago-tina",
     "rifugio-bozzi-case-di-viso-ponte-di-legno": "camonica-rifugio-bozzi",
     "rifugio-val-malza-sant-apollonia-ponte-di-legno": "camonica-val-malza",
+    "old-val-di-chy-lugnacco": "lugnacco-antica-val-di-chy",
+    "alice-meugliano-lakes-val-di-chy": "valchiusella-alice-laghi",
+    "mines-of-traversella": "traversella-le-miniere",
+    "foresta-della-deiva-sassello": "liguria-beigua-foresta-deiva",
+    "balcons-de-rambaud": "hautes-alpes-balcons-de-rambaud",
+    "tour-du-bois-from-la-batie-vieille": "hautes-alpes-tour-du-bois",
+    "hamlets-of-vallouise-and-pelvoux": "hautes-alpes-hameaux-de-vallouise",
+    "lac-de-roue-belvederes-from-arvieux": "hautes-alpes-lac-de-roue",
+    "lac-de-souliers-from-the-casse-deserte": "hautes-alpes-lac-de-souliers",
     "lac-des-beraudes-from-laval": "hautes-alpes-lac-des-beraudes",
     "lac-des-chiens-from-le-bourget": "hautes-alpes-lac-des-chiens",
     "clos-raffin-loop-from-le-chazelet": "hautes-alpes-clos-raffin",

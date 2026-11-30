@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valchiusella-alice-laghi",
+  "generatedAt": "2026-11-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.8,
+    "ascentM": 229,
+    "highestPointM": 775,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 45.46283,
+    "lng": 7.792245,
+    "label": "Il Pontile on Lago di Alice, the board’s start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.4766609,
+      "lng": 7.788027,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The board grades it T2: some narrow, uneven woodland paths over the morainic ridge, so watch your dog’s footing.",
+    "Lanes and two short stretches on the SP66 and SP68: keep your dog on a short lead there.",
+    "The lakeside paths can be icy in winter.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Alice and Meugliano Lakes, Val di Chy": "I laghi di Alice e Meugliano in Val di Chy",
+    "Il Pontile on Lago di Alice, the board’s start": "Il Pontile sul lago di Alice, la partenza ufficiale",
+    "The board grades it T2: some narrow, uneven woodland paths over the morainic ridge, so watch your dog’s footing.": "Il sito ufficiale la classifica T2: alcuni sentieri stretti e irregolari nel bosco sulla serra morenica, attenzione all’appoggio del cane.",
+    "Lanes and two short stretches on the SP66 and SP68: keep your dog on a short lead there.": "Stradine e due brevi tratti sulla SP66 e sulla SP68: lì tieni il cane al guinzaglio corto.",
+    "The lakeside paths can be icy in winter.": "D’inverno i sentieri in riva ai laghi possono essere ghiacciati."
+  }
+}

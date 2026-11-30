@@ -2638,6 +2638,23 @@
       }
     },
     {
+      "id": "hautes-alpes-balcons-de-rambaud",
+      "approvedReviewId": "commons-hautes-alpes-balcons-de-rambaud-on-route",
+      "approvedAt": "2026-11-28T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-rambaud-clocher-panorama.jpg",
+        "heroImage": "images/trails/hautes-alpes-rambaud-clocher-panorama.jpg",
+        "imageAlt": "The white bell tower of Rambaud on its grassy hill, with a narrow path below it and the village roofs and green fields of the Gap basin beyond",
+        "imageCredit": "The bell tower on the Serre du Clocher above Rambaud",
+        "imageCreditText": "The bell tower on the Serre du Clocher above Rambaud by Etienne Baudon",
+        "imageCreator": "Etienne Baudon",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rambaud-serre-du-clocher.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "hautes-alpes-clos-raffin",
       "approvedReviewId": "commons-hautes-alpes-clos-raffin-on-route",
       "approvedAt": "2026-11-30T12:00:00.000Z",
@@ -2668,6 +2685,57 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Brian%C3%A7on_-_fort_Dauphin_-_2024-07-05_001.png",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-hameaux-de-vallouise",
+      "approvedReviewId": "commons-hautes-alpes-hameaux-de-vallouise-on-route",
+      "approvedAt": "2026-11-28T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-grand-parcher-chapel.jpg",
+        "heroImage": "images/trails/hautes-alpes-grand-parcher-chapel.jpg",
+        "imageAlt": "The white gable of the small chapel at Le Grand Parcher, with a painted sundial, a round window, a wrought-iron cross and a wooden door under a deep blue sky",
+        "imageCredit": "The chapel at Le Grand Parcher, on the loop",
+        "imageCreditText": "The chapel at Le Grand Parcher, on the loop by Malorcng",
+        "imageCreator": "Malorcng",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chapelle_Saint-André-et-Saint-Lucie_du_Grand-Parcher.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-lac-de-roue",
+      "approvedReviewId": "commons-hautes-alpes-lac-de-roue-on-route",
+      "approvedAt": "2026-11-28T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-lac-de-roue-larches.jpg",
+        "heroImage": "images/trails/hautes-alpes-lac-de-roue-larches.jpg",
+        "imageAlt": "The shallow Lac de Roue among golden autumn larches, with dry grass, a shore path on the right and grey mountains under a cloudy sky",
+        "imageCredit": "The Lac de Roue and its shore path in autumn",
+        "imageCreditText": "The Lac de Roue and its shore path in autumn by TouN",
+        "imageCreator": "TouN",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_Roue_automne.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-lac-de-souliers",
+      "approvedReviewId": "mapillary-hautes-alpes-lac-de-souliers-on-route",
+      "approvedAt": "2026-11-28T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-lac-de-souliers-shore-path.jpg",
+        "heroImage": "images/trails/hautes-alpes-lac-de-souliers-shore-path.jpg",
+        "imageAlt": "The green Lac de Souliers in a wide grassy basin, with a pale earth path curving round its shore, walkers resting on the grass and grey limestone peaks under white clouds",
+        "imageCredit": "The Lac de Souliers and its shore path",
+        "imageCreditText": "The Lac de Souliers and its shore path by beket",
+        "imageCreator": "beket",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1302280681413381",
         "imageSourceType": "licensed-source"
       }
     },
@@ -2770,6 +2838,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_Serre_Ponçon_2017_1.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-tour-du-bois",
+      "approvedReviewId": "commons-hautes-alpes-tour-du-bois-on-route",
+      "approvedAt": "2026-11-28T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-rambaud-village-tower.jpg",
+        "heroImage": "images/trails/hautes-alpes-rambaud-village-tower.jpg",
+        "imageAlt": "The old houses of Rambaud below its bell tower on a wooded hill in evening light, with mist over the Gap basin and snowy peaks far behind",
+        "imageCredit": "Rambaud and its bell tower, on the loop",
+        "imageCreditText": "Rambaud and its bell tower, on the loop by Jean-François Azens",
+        "imageCreator": "Jean-François Azens",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Village_de_Rambaud_Hautes-Alpes.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -3504,6 +3589,23 @@
       }
     },
     {
+      "id": "liguria-beigua-foresta-deiva",
+      "approvedReviewId": "commons-liguria-beigua-foresta-deiva-on-route",
+      "approvedAt": "2026-11-30T11:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-beigua-deiva-castello-bellavista.jpg",
+        "heroImage": "images/trails/liguria-beigua-deiva-castello-bellavista.jpg",
+        "imageAlt": "A pale nineteenth-century villa with a crenellated tower stands behind tall conifers at the edge of a sunny green meadow, under a clear blue sky",
+        "imageCredit": "Castello Bellavista in the Foresta della Deiva, where the loop starts and ends",
+        "imageCreditText": "Castello Bellavista in the Foresta della Deiva, where the loop starts and ends by Fasp13",
+        "imageCreator": "Fasp13",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sassello_-_Castello_Bellavista_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-beigua-piampaludo-monte-rama",
       "approvedReviewId": "commons-liguria-beigua-piampaludo-monte-rama-on-route",
       "approvedAt": "2026-11-21T22:00:00.000Z",
@@ -3619,6 +3721,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1020735675298906",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lugnacco-antica-val-di-chy",
+      "approvedReviewId": "commons-lugnacco-antica-val-di-chy-on-route",
+      "approvedAt": "2026-11-28T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugnacco-menhir.jpg",
+        "heroImage": "images/trails/lugnacco-menhir.jpg",
+        "imageAlt": "A tall weathered standing stone with a row of small square holes, seen from its foot against a deep blue sky",
+        "imageCredit": "The Bronze Age menhir of Lugnacco at the start",
+        "imageCreditText": "The Bronze Age menhir of Lugnacco at the start by Luca Galli",
+        "imageCreator": "Luca Galli",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Menhir_di_Lugnacco_(Piemonte,_Italy)_(28670672554).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -7610,6 +7729,23 @@
       }
     },
     {
+      "id": "traversella-le-miniere",
+      "approvedReviewId": "commons-traversella-le-miniere-on-route",
+      "approvedAt": "2026-11-28T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/traversella-miniere-impianti.jpg",
+        "heroImage": "images/trails/traversella-miniere-impianti.jpg",
+        "imageAlt": "Old grey stone mine buildings beside a stream cascading down stone steps, with a long conveyor bridge crossing the valley and green mountains behind",
+        "imageCredit": "The old iron mine plant at Traversella",
+        "imageCreditText": "The old iron mine plant at Traversella by Laurom",
+        "imageCreator": "Laurom",
+        "imageLicence": "Public domain",
+        "imageLicenceUrl": "https://commons.wikimedia.org/wiki/Help:Public_domain",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Traversella_impianti-miniere_2.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "traversella-sentiero-delle-anime",
       "approvedReviewId": "commons-traversella-sentiero-delle-anime-on-route",
       "approvedAt": "2026-11-19T21:00:00.000Z",
@@ -8201,6 +8337,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Larix_trees_and_wooden_bridge_over_ravine_Febbraro_(1487_m.a.s.l.)_-_in_Valchiavenna,_Province_of_Sondrio,_Lombardy,_Italy_-_2017-10-15.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valchiusella-alice-laghi",
+      "approvedReviewId": "commons-valchiusella-alice-laghi-on-route",
+      "approvedAt": "2026-11-28T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alice-lago-di-meugliano.jpg",
+        "heroImage": "images/trails/alice-lago-di-meugliano.jpg",
+        "imageAlt": "A calm lake mirroring a wood of larches and pines, with a small hut and a jetty on the far shore under a pale sky",
+        "imageCredit": "Lago di Meugliano in late summer",
+        "imageCreditText": "Lago di Meugliano in late summer by Pmk58",
+        "imageCreator": "Pmk58",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Veduta_estiva_Lago_di_Meugliano.JPG",
         "imageSourceType": "licensed-source"
       }
     },
