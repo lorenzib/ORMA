@@ -368,8 +368,11 @@ describe('the existing-site verification boundary',()=>{
     // Sentier de la Rochaille, Les Métairies, Les Vistes and the Canal de
     // l’Adroit (Alpes-de-Haute-Provence department) and the Col d’Anelle
     // (Parc national du Mercantour).
-    expect(catalogue).toHaveLength(620);
-    expect(currentSiteTrails(catalogue)).toHaveLength(618);
+    // Then 622 and 620 with two walks from the Alpi Marittime park board:
+    // the Bric Berciassa loop above Roccavione and the hamlets loop from
+    // the Cappella dell’Olocco in the Pesio valley.
+    expect(catalogue).toHaveLength(622);
+    expect(currentSiteTrails(catalogue)).toHaveLength(620);
   });
 
   test('requires the artwork the public trail page needs',()=>{

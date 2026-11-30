@@ -2473,6 +2473,16 @@
       "name": "Col d’Anelle from Saint-Dalmas-le-Selvage",
       "slug": "col-d-anelle-from-saint-dalmas-le-selvage",
       "gloss": "a there-and-back from the high village of Saint-Dalmas-le-Selvage on the GR 5 track, past larch-wood hay barns on the Anelle plateau, to the Col d’Anelle and its view over the Tinée valley"
+    },
+    "vermenagna-bric-berciassa": {
+      "name": "Bric Berciassa loop from Tetto Sales",
+      "slug": "bric-berciassa-loop-from-tetto-sales",
+      "gloss": "a loop from the hamlet of Tetto Sales above Roccavione through chestnut groves and along a panoramic ridge to the votive pillars of the Bric Berciassa, the Colle Bercia and the Pilone della Battaglia, with views over the Cuneo plain to Monte Rosa"
+    },
+    "valle-pesio-giro-delle-borgate": {
+      "name": "Hamlets loop from the Cappella dell’Olocco",
+      "slug": "hamlets-loop-from-cappella-dell-olocco",
+      "gloss": "a loop from the Cappella dell’Olocco above the Pesio valley through chestnut woods and a string of old mountain hamlets, some restored and some in ruins, up to the Rifugio Baudinet and back through the beech wood"
     }
   }
 }
