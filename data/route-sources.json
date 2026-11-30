@@ -4449,6 +4449,38 @@
       "quote": "Départ : Parking des Granges de la Vallée Étroite · Aller-retour · Distance : 11,2 km · Dénivelé positif : 544 m · Durée : 4 h · Difficulté : Moyen",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "savoie-boucle-de-la-fullie": {
+      "url": "https://rando.parcdesbauges.com/trek/14441",
+      "publisher": "Parc naturel régional du Massif des Bauges",
+      "name": "Boucle de la Fullie",
+      "quote": "Départ : Parking de Praz-Gelaz, Aillon-le-Jeune · Boucle · 6,95 km · Dénivelé positif : 511 m · Durée : 3 h 30 · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
+    },
+    "savoie-croix-du-nivolet": {
+      "url": "https://rando.parcdesbauges.com/trek/10702",
+      "publisher": "Parc naturel régional du Massif des Bauges",
+      "name": "La Croix du Nivolet par les crêtes",
+      "quote": "Départ : Parking du Sire, La Féclaz · Aller-retour · 6,2 km · Dénivelé positif : 207 m · Durée : 1 h 45 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
+    },
+    "haute-savoie-charmes-de-seythenex": {
+      "url": "https://rando.parcdesbauges.com/trek/21401",
+      "publisher": "Parc naturel régional du Massif des Bauges",
+      "name": "Les charmes de Seythenex",
+      "quote": "Départ : Place Bernard Pellarin, Seythenex · Boucle · 8,89 km · Dénivelé positif : 376 m · Durée : 2 h 45 · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
+    },
+    "savoie-montbenoit-par-la-barme": {
+      "url": "https://rando.parcdesbauges.com/trek/10193",
+      "publisher": "Parc naturel régional du Massif des Bauges",
+      "name": "Montbenoit par la Barme",
+      "quote": "Départ : Lieu-dit « La Noirat », Saint-Pierre-d’Albigny · Boucle · 4,23 km · Dénivelé positif : 247 m · Durée : 1 h 15 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
     }
   }
 }

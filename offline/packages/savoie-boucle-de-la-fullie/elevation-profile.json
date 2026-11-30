@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-boucle-de-la-fullie",
+  "distanceKm": 7,
+  "ascentM": 511,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1222
+    },
+    {
+      "km": 0.6,
+      "elev": 1292
+    },
+    {
+      "km": 1.1,
+      "elev": 1345
+    },
+    {
+      "km": 1.6,
+      "elev": 1402
+    },
+    {
+      "km": 2.2,
+      "elev": 1518
+    },
+    {
+      "km": 2.7,
+      "elev": 1654
+    },
+    {
+      "km": 3.2,
+      "elev": 1691
+    },
+    {
+      "km": 3.7,
+      "elev": 1597
+    },
+    {
+      "km": 4.3,
+      "elev": 1490
+    },
+    {
+      "km": 4.8,
+      "elev": 1385
+    },
+    {
+      "km": 5.4,
+      "elev": 1290
+    },
+    {
+      "km": 5.9,
+      "elev": 1224
+    },
+    {
+      "km": 6.4,
+      "elev": 1185
+    },
+    {
+      "km": 6.9,
+      "elev": 1200
+    },
+    {
+      "km": 7,
+      "elev": 1222
+    }
+  ]
+}

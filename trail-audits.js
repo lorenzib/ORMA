@@ -77624,6 +77624,282 @@
       ],
       startPoint: { lat: 45.069166, lng: 6.625402, label: "The car park at the Granges de la Vallée Étroite (Névache), the published start" },
       desc: "A walk from the Italian-style hamlet of the Granges de la Vallée Étroite up the valley track and past the Maison des Chamois to the Lac Lavoir at the foot of the Mont Thabor, and back the same way: 11.2 km, 4 h as the Hautes Vallées tourist office lists."
+    },
+    'savoie-boucle-de-la-fullie': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Savoie batch, Parc naturel régional du Massif des Bauges, French Alps).
+      // the Parc naturel régional du Massif des Bauges on its Geotrek walking site: “Boucle de la Fullie”, drawn on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Aillon-le-Jeune and École. Natura 2000 SIC and ZPS Mont Colombier on the whole line. Outside the park’s regulated zones and the RNCFS des Bauges. Roads: the last 1.3 km is a quiet forest lane back to the car park (18%); no main road. OSM mountain_hiking (T2) 4.8 km of 7 km: caution line. The board mentions an optional climb to the Mont Colombier from the Col de la Cochette; it is not part of the walk or the line. Dog rule: the Bauges general lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Praz-Gelaz – Col de la Fullie – Chalets de la Fullie – Col de la Cochette – Bois de Saint-Bruno (Aillon-le-Jeune)",
+      distance: 7,
+      elevation: 511,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Praz-Gelaz car park up through the forest to the Chalets de la Fullie, on to the pastures under the Col de la Cochette and back down through the Bois de Saint-Bruno, as the board publishes it (6.95 km, 511 m of climb, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Praz-Gelaz car park at the end of the little road past the Chartreuse d’Aillon, above Aillon-le-Jeune, the board’s start.",
+        "sequence": "Follow the track, then the path signed Col de la Fullie, first across the pasture. Beyond the second gate carry on through the forest past the forest biodiversity sign to the Col de la Fullie crossroads, by a remarkable old tree. Enter the Fullie pasture and climb left on the faint grassy path to the chalets on top of the knoll. Past the chalets, at the Chalets de la Fullie sign, climb the wide grassy ridge lined with very old trees towards Aillon-le-Jeune and the Col de la Cochette; the path drops to a small saddle. Cross a fence, leave the left-hand path to the Chalet du Muret and take the steep climb through the forest and up the pasture, following the yellow and red waymarks. At about 1,580 m a long, gentler traverse leads to the pastoral track of the Colombier under the Col de la Cochette. Follow this track down into the forest; four bends further on, leave it for a path on the left to the Bois de Saint-Bruno crossroads at 1,400 m. Don’t follow the GRP path: carry on down the track to the tarmac lane, turn left on it past the Route forestière du Muret crossroads and walk the last 1.5 km back to the car park.",
+        "switches": "Track and path signed Col de la Fullie across the pasture; second gate, forest to the Col de la Fullie crossroads; left up the grassy path to the Chalets de la Fullie; grassy ridge towards the Col de la Cochette; over the fence, not the left-hand path to the Muret; steep climb on the yellow and red waymarks; long traverse to the Colombier pastoral track; down the track, left on a path after four bends to the Bois de Saint-Bruno; down the track (not the GRP) to the lane; left on the lane back to Praz-Gelaz.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Massif des Bauges, Boucle de la Fullie (route description)",
+            "url": "https://rando.parcdesbauges.com/trek/14441",
+            "authority": "Parc naturel régional du Massif des Bauges",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Chalets de la Fullie under the Mont Colombier, on the walk (Guilhem Vellut on Wikimedia Commons, CC BY 2.0), 9 August 2021, 4 m from the line.",
+        route: "Official loop of 7 km from The Praz-Gelaz car park at the end of the road above Aillon-le-Jeune, as the Parc naturel régional du Massif des Bauges on its Geotrek walking site publishes it; the stored line is drawn on 20 OSM ways along the published line, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Praz-Gelaz car park, the path signed Col de la Fullie and the Chalets de la Fullie, then the yellow and red waymarks up towards the Col de la Cochette; down the Colombier pastoral track to the Bois de Saint-Bruno and left on the lane back to the start, as the park describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.2, km 3.8 (OSM nodes 2841907205, 12015127694).",
+        elevation: "Official 6.95 km loop, 511 m of climb, 3:30 h, Intermédiaire, between 1,172 m and 1,659 m (Parc naturel régional du Massif des Bauges, Geotrek record 14441 on the park’s walking site). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Massif des Bauges, “Boucle de la Fullie” (Geotrek record 14441)",
+          "Chambéry Montagnes tourist office, “Randonner avec un chien dans le massif des Bauges” (2025): dogs are welcome in 90% of the massif, with one general rule, keep your dog on a lead (“Une règle générale : tenir son chien en laisse”); dogs are banned in the Réserve nationale de chasse et de faune sauvage des Bauges and in some protected areas shown on the park’s map",
+          "Parc naturel régional du Massif des Bauges: the line is outside the park’s regulated zones (park map, WMS layers Zones_reglementees and arrete_zonage) and outside the Réserve nationale de chasse et de faune sauvage des Bauges, where dogs are banned even on a lead (IGN Géoplateforme WFS)",
+          "Natura 2000: the line is inside the SIC and ZPS Mont Colombier; the board asks walkers to stay on the paths in June and July, when black grouse nest on the ground",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 42,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 4.8 km is a mountain path (T2), with a steep climb through the forest and pasture towards the Col de la Cochette: wear proper shoes and give your dog rests and water","Cows graze the Fullie and Cochette pastures in summer and herds can be guarded by patou dogs: keep your dog on a short lead and walk round the herd calmly","Black grouse nest on the ground here in June and July: keep your dog on the path"],
+      terrainType: "Forest and pasture paths, a pastoral track and a forest lane",
+      shadeDescription: "About half in old beech and fir forest; the pastures round the chalets and the Cochette are open.",
+      terrainDescription: "A half-forest, half-pasture loop from the head of the Aillon valley: up through an old beech and fir forest with remarkable trees to the Chalets de la Fullie on their grassy knoll, along a ridge of very old trees and up to the pastures under the Col de la Cochette and the limestone cliffs of the Mont Colombier, then down through the Bois de Saint-Bruno, named after the Carthusian monks of Aillon.",
+      waterDescription: "OSM marks a spring by the Colombier pastoral track under the Col de la Cochette, at about km 4.1; no drinking water is mapped. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: it is the general rule for dogs in the Bauges. Close every pasture gate behind you.",
+      tips: "Start at the Praz-Gelaz car park above Aillon-le-Jeune, past the Chartreuse d’Aillon: 6.95 km with 511 m of climb, 3 h 30 as the park lists. For a shorter family walk, the Chalets de la Fullie alone make a good there-and-back.",
+      sourceLinks: [
+        { label: "Parc des Bauges walking site: Boucle de la Fullie", url: "https://rando.parcdesbauges.com/trek/14441" },
+        { label: "Chambéry Montagnes: walking with a dog in the Bauges (rules, 2025)", url: "https://www.chamberymontagnes.com/app/uploads/chambery/2025/12/Reglementation_chien_dans_les_Bauges_-_2025.pdf" },
+        { label: "Chambéry Montagnes: randonner avec son chien", url: "https://www.chamberymontagnes.com/que-faire/randonnees-balades/conseils-randonnee/randonner-avec-son-chien/" },
+        { label: "Parc des Bauges: map of regulated zones", url: "https://carto.parcdesbauges.com/lizmap/index.php/view/map?repository=conciliation&project=reglementation" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.630193, lng: 6.131969, label: "The Praz-Gelaz car park at the end of the road above Aillon-le-Jeune, the published start" },
+      desc: "A half-forest, half-pasture loop from Praz-Gelaz above Aillon-le-Jeune through old beech and fir forest to the Chalets de la Fullie and the pastures under the Col de la Cochette, back through the Bois de Saint-Bruno: 6.95 km, 3 h 30 as the Bauges park lists."
+    },
+    'savoie-croix-du-nivolet': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Savoie batch, Parc naturel régional du Massif des Bauges, French Alps).
+      // the Parc naturel régional du Massif des Bauges on its Geotrek walking site: “La Croix du Nivolet par les crêtes”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back. Commune: Les Déserts (La Féclaz). Outside the park’s regulated zones: the nearest, a commune-wide order for Verel-Pragondran below the cross, is 124 m from the line at its closest. Outside the RNCFS des Bauges and Natura 2000. Roads: none; 80 m of service road at the car park. No T2. The ski tow at Le Sire is only a landmark (liftMentions). Dog rule: the Bauges general lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Féclaz – Chalets du Sire – Mont du Nivolet – Refuge du Nivolet – Croix du Nivolet (Les Déserts)",
+      distance: 6.2,
+      elevation: 207,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from La Féclaz up the track by the ski tow and along the forest path under the cliffs of the Mont du Nivolet to the refuge and the Croix du Nivolet, and back, as the board publishes it (6.2 km, 207 m up and down, 1:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parking du Sire at La Féclaz, the board’s start.",
+        "sequence": "Take the track that climbs beside the ski tow for a little under a kilometre. At the southern paragliding take-off carry on along the track towards the Croix du Nivolet. At the Chalets du Sire turn right on the path into the forest that runs along the cliffs of the Mont du Nivolet. Pass Lunerus, then keep straight on through the forest for a long while to a crossroads in a clearing. At the Mont du Nivolet crossroads leave the path up from the Chalets de Glaise on your left and carry straight on. About a hundred metres further on you reach “la cheminée”, a fine viewpoint just below the cross; carry on straight for a few metres to the Refuge du Nivolet, and take the steps on the right up to the cross. Come back the same way.",
+        "switches": "Track beside the ski tow from the Parking du Sire; on past the southern paragliding take-off; right at the Chalets du Sire into the forest along the cliffs; past Lunerus, straight on to the clearing crossroads; straight on, not the path from the Chalets de Glaise; la cheminée viewpoint; Refuge du Nivolet; steps on the right to the cross; back the same way.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Massif des Bauges, La Croix du Nivolet par les crêtes (route description)",
+            "url": "https://rando.parcdesbauges.com/trek/10702",
+            "authority": "Parc naturel régional du Massif des Bauges",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Nivolet ridge and its cross, seen from the pasture by the start of the walk (Florian Pépellin on Wikimedia Commons, CC BY-SA 4.0), 6 June 2022, 17 m from the line.",
+        route: "Official 6.2 km there and back from the Parking du Sire at La Féclaz, as the Parc naturel régional du Massif des Bauges publishes it; the stored line is drawn on the OSM ways along the board’s published line, out and back the same way.",
+        routeNumbers: "From the Parking du Sire, the track beside the ski tow towards the Croix du Nivolet, then right at the Chalets du Sire on the forest path along the cliffs to the refuge and the cross, and back the same way, as the park describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 13031381715, 13031381716).",
+        elevation: "Official 6.2 km there and back, 207 m up and down, 1:45 h, Facile, between 1,412 m and 1,540 m (Parc naturel régional du Massif des Bauges, Geotrek record 10702 on the park’s walking site). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Massif des Bauges, “La Croix du Nivolet par les crêtes” (Geotrek record 10702)",
+          "Chambéry Montagnes tourist office, “Randonner avec un chien dans le massif des Bauges” (2025): dogs are welcome in 90% of the massif, with one general rule, keep your dog on a lead (“Une règle générale : tenir son chien en laisse”); dogs are banned in the Réserve nationale de chasse et de faune sauvage des Bauges and in some protected areas shown on the park’s map",
+          "Parc naturel régional du Massif des Bauges: the line is outside the park’s regulated zones (park map, WMS layers Zones_reglementees and arrete_zonage) and outside the Réserve nationale de chasse et de faune sauvage des Bauges, where dogs are banned even on a lead (IGN Géoplateforme WFS)",
+          "Commune des Déserts: no municipal or prefectoral order with a dog rule on the line was found on the park’s map",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The path runs along the top of the Nivolet cliffs and the cross stands on the edge: keep your dog on a short lead, dogs fall from the Bauges cliffs every year","Some busy stretches have polished stones that are slippery in the wet","The track at the start is shared with mountain bikes, and cows graze the Sire pastures in summer: keep your dog close"],
+      terrainType: "Track, then a forest path along the cliff top",
+      shadeDescription: "Mostly shaded: the path runs through the Charvettan forest; the track at the start and the cross are open.",
+      terrainDescription: "One of the best-known walks of the Bauges, walked since the 19th century: from the Nordic ski area of La Féclaz up the pastures of Le Sire and along a shady forest path under the cliffs of the Mont du Nivolet to the great cross that looks down on Chambéry, with a 360° view.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: it is the general rule for dogs in the Bauges. Keep the lead short at the cross and the viewpoints: the cliffs drop straight down.",
+      tips: "Start at the Parking du Sire at La Féclaz: 6.2 km there and back with 207 m of climb, 1 h 45 as the park lists. Go early on a clear day for the view over Chambéry; the path is busy in summer.",
+      sourceLinks: [
+        { label: "Parc des Bauges walking site: La Croix du Nivolet par les crêtes", url: "https://rando.parcdesbauges.com/trek/10702" },
+        { label: "Chambéry Montagnes: walking with a dog in the Bauges (rules, 2025)", url: "https://www.chamberymontagnes.com/app/uploads/chambery/2025/12/Reglementation_chien_dans_les_Bauges_-_2025.pdf" },
+        { label: "Chambéry Montagnes: randonner avec son chien", url: "https://www.chamberymontagnes.com/que-faire/randonnees-balades/conseils-randonnee/randonner-avec-son-chien/" },
+        { label: "Parc des Bauges: map of regulated zones", url: "https://carto.parcdesbauges.com/lizmap/index.php/view/map?repository=conciliation&project=reglementation" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.636408, lng: 5.964638, label: "The Parking du Sire at La Féclaz (Les Déserts), the published start" },
+      desc: "A shady forest path along the cliffs of the Mont du Nivolet from La Féclaz to the great Croix du Nivolet above Chambéry, and back the same way: 6.2 km, 1 h 45 as the Bauges park lists."
+    },
+    'haute-savoie-charmes-de-seythenex': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Savoie batch, Parc naturel régional du Massif des Bauges, French Alps).
+      // the Parc naturel régional du Massif des Bauges on its Geotrek walking site: “Les charmes de Seythenex”, drawn on 51 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Faverges-Seythenex (Haute-Savoie). Outside the park’s regulated zones, the RNCFS des Bauges and Natura 2000. Roads: quiet hamlet lanes, 45% of the walk (under half, hamlet lanes rule); 130 m beside or across the D12, which the board warns about. No T2. Dog rule: the Bauges general lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Seythenex – Grottes et cascade – Le Villaret – Frontenex – Les Combes – Le Parchet – La Recorbaz – Le Tertenoz (Faverges-Seythenex)",
+      distance: 8.9,
+      elevation: 376,
+      hours: '2.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the square at Seythenex down past its caves and waterfall to Le Villaret and Frontenex, round by Les Combes and Le Parchet and back by La Recorbaz and the Pont de Seythenex, as the board publishes it (8.89 km, 376 m of climb, 2:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Place Bernard Pellarin by the town hall and the church of Seythenex, the board’s start, and follow the yellow arrows.",
+        "sequence": "From the square turn left towards Seythenex – Grottes et cascades. Soon after, take a gravel path on the left, then go down the path across a meadow to the site of the caves and waterfall. There take the road on the left towards the Pont du Villaret and Frontenex. In the hamlet of Le Villaret, after the bridge, turn right towards Frontenex. In Frontenex turn right towards Les Combes and walk beside the main road for about 100 m, then turn left past an old carriage and take the Passage du Four on the right. At the bread oven keep straight on towards Seythenex by La Recorbaz. At the La Recorbaz crossroads leave the lane on the path to the left towards Les Combes. At the chapel carry on towards the Pont des Caillets; at the junction take the lane on the left to Le Parchet, then leave it on the path into the forest on the right. At Le Parchet turn right towards Seythenex to get back to the La Recorbaz crossroads, and take the Route de la Quiète on the left. At the next junction go straight on along the path across the field. At Le Tertenoz turn left towards the Pont de Seythenex, left again at the next junction, then cross the bridge and head for the church tower back to the square.",
+        "switches": "Left towards Grottes et cascades; gravel path on the left, down across the meadow to the caves and waterfall; left on the road to the Pont du Villaret; right after the bridge to Frontenex; right towards Les Combes, 100 m beside the main road, left past the old carriage, right on the Passage du Four; straight on at the bread oven to La Recorbaz; left on the path towards Les Combes; at the chapel towards the Pont des Caillets, left on the lane to Le Parchet, right into the forest; right at Le Parchet back to La Recorbaz; left on the Route de la Quiète, straight on across the field; left at Le Tertenoz to the Pont de Seythenex; over the bridge back to the church.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Massif des Bauges, Les charmes de Seythenex (route description)",
+            "url": "https://rando.parcdesbauges.com/trek/21401",
+            "authority": "Parc naturel régional du Massif des Bauges",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Saint-Ruph torrent at Le Villaret, on the walk (Florian Pépellin on Wikimedia Commons, CC BY-SA 3.0), 28 July 2011, 12 m from the line.",
+        route: "Official loop of 8.9 km from Place Bernard Pellarin by the town hall of Seythenex (Faverges-Seythenex), as the Parc naturel régional du Massif des Bauges on its Geotrek walking site publishes it; the stored line is drawn on 51 OSM ways along the published line, 8.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Place Bernard Pellarin in Seythenex, the yellow arrows past the caves and waterfall to Le Villaret and Frontenex, then towards Les Combes and Le Parchet and back by La Recorbaz and Le Tertenoz to the Pont de Seythenex, as the park describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 4.8, km 4.9 (OSM nodes 2367453814, 7726127361, 2367340343, 2367045668).",
+        elevation: "Official 8.89 km loop, 376 m of climb, 2:45 h, Intermédiaire, between 551 m and 875 m (Parc naturel régional du Massif des Bauges, Geotrek record 21401 on the park’s walking site). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Massif des Bauges, “Les charmes de Seythenex” (Geotrek record 21401)",
+          "Chambéry Montagnes tourist office, “Randonner avec un chien dans le massif des Bauges” (2025): dogs are welcome in 90% of the massif, with one general rule, keep your dog on a lead (“Une règle générale : tenir son chien en laisse”); dogs are banned in the Réserve nationale de chasse et de faune sauvage des Bauges and in some protected areas shown on the park’s map",
+          "Parc naturel régional du Massif des Bauges: the line is outside the park’s regulated zones (park map, WMS layers Zones_reglementees and arrete_zonage) and outside the Réserve nationale de chasse et de faune sauvage des Bauges, where dogs are banned even on a lead (IGN Géoplateforme WFS)",
+          "Commune de Faverges-Seythenex: no municipal or prefectoral order with a dog rule on the line was found on the park’s map",
+          "OpenStreetMap ways along the board’s line (51 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Nearly half the walk is on quiet hamlet lanes, and it runs beside or across the D12 for about 130 m: keep your dog close and on a short lead there"],
+      terrainType: "Hamlet lanes, field paths and forest tracks",
+      shadeDescription: "About a quarter in woods; the meadows and hamlet lanes are open.",
+      terrainDescription: "A gentle loop through the hamlets at the foot of the Sambuy: down past the caves and waterfall of Seythenex to the Saint-Ruph torrent at Le Villaret, through Frontenex with its bread oven and old carriage, and round by Les Combes, Le Parchet and La Recorbaz through flowery meadows and shady woods, with the high peaks of the Bauges above.",
+      waterDescription: "OSM marks drinking water by the start at Seythenex and village fountains around km 5. The Saint-Ruph torrent runs by Le Villaret. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: it is the general rule for dogs in the Bauges. Keep your dog close on the lanes through the hamlets.",
+      tips: "Start at Place Bernard Pellarin in Seythenex, above Faverges: 8.89 km with 376 m of climb, 2 h 45 as the park lists. A bus runs from Faverges to Seythenex. At under 900 m it is often walkable in winter, after a few dry days.",
+      sourceLinks: [
+        { label: "Parc des Bauges walking site: Les charmes de Seythenex", url: "https://rando.parcdesbauges.com/trek/21401" },
+        { label: "Chambéry Montagnes: walking with a dog in the Bauges (rules, 2025)", url: "https://www.chamberymontagnes.com/app/uploads/chambery/2025/12/Reglementation_chien_dans_les_Bauges_-_2025.pdf" },
+        { label: "Chambéry Montagnes: randonner avec son chien", url: "https://www.chamberymontagnes.com/que-faire/randonnees-balades/conseils-randonnee/randonner-avec-son-chien/" },
+        { label: "Parc des Bauges: map of regulated zones", url: "https://carto.parcdesbauges.com/lizmap/index.php/view/map?repository=conciliation&project=reglementation" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.727334, lng: 6.299449, label: "Place Bernard Pellarin by the town hall of Seythenex (Faverges-Seythenex), the published start" },
+      desc: "A gentle loop through the hamlets at the foot of the Sambuy, from Seythenex past its caves and waterfall to the Saint-Ruph torrent at Le Villaret and round by Frontenex and Les Combes: 8.89 km, 2 h 45 as the Bauges park lists."
+    },
+    'savoie-montbenoit-par-la-barme': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Savoie batch, Parc naturel régional du Massif des Bauges, French Alps).
+      // the Parc naturel régional du Massif des Bauges on its Geotrek walking site: “Montbenoit par la Barme”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Saint-Pierre-d’Albigny. Outside the park’s regulated zones and the RNCFS des Bauges; Natura 2000 SIC and ZPS Partie orientale du massif des Bauges on a short stretch. Roads: lanes 23%; the D101 230 m (crossed at the start and walked about 100 m at Le Molard), the D911 40 m, both under 300 m. OSM mountain_hiking (T2) 2.2 km: caution line. The first and last few hundred metres are the same lane (lollipop). Dog rule: the Bauges general lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Noirat – Col du Taccon – Montbenoit, le Chapeau – La Barme (Saint-Pierre-d’Albigny)",
+      distance: 4.2,
+      elevation: 247,
+      hours: '1.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "A short loop from La Noirat up through the vineyards to the Col du Taccon and the Montbenoit plateau and back down by La Barme, with the first and last few hundred metres on the same lane, as the board publishes it (4.23 km, 247 m of climb, 1:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the gymnasium car park by the collège at La Noirat in Saint-Pierre-d’Albigny, the board’s start.",
+        "sequence": "Cross the main road and take the Chemin de la Mappa. At its end a path climbs off to the right above the vineyards. It reaches a lane: follow it for 10 m, then take the little path on the left up to the Col du Taccon. At the col turn left, then straight away right, following the signs for Montbenoit, le Chapeau. At Le Molard follow the lane to the left for about a hundred metres, then carry on to the Montbenoit – le Chapeau signpost. Turn left there on the farm track across the plateau towards La Noirat, along the edge of the forest. Leave the track on the right on a small path waymarked yellow and green that goes down to La Noirat, and carry straight on back to the car park.",
+        "switches": "Across the main road onto the Chemin de la Mappa; path on the right above the vineyards; 10 m of lane, then the path on the left to the Col du Taccon; left and straight away right towards Montbenoit, le Chapeau; left on the lane at Le Molard for about 100 m, on to the Montbenoit – le Chapeau signpost; left on the farm track across the plateau towards La Noirat; right on the yellow and green path down to La Noirat; straight on to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Massif des Bauges, Montbenoit par la Barme (route description)",
+            "url": "https://rando.parcdesbauges.com/trek/10193",
+            "authority": "Parc naturel régional du Massif des Bauges",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path on the dry hillside above Saint-Pierre-d’Albigny, by the walk (Florian Pépellin on Wikimedia Commons, CC BY-SA 4.0), 21 August 2021, 18 m from the line.",
+        route: "Official loop of 4.2 km from The gymnasium car park at La Noirat, Saint-Pierre-d’Albigny, as the Parc naturel régional du Massif des Bauges on its Geotrek walking site publishes it; the stored line is drawn on 25 OSM ways along the published line, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the gymnasium car park at La Noirat, the Chemin de la Mappa and the path above the vineyards to the Col du Taccon, then the signs for Montbenoit, le Chapeau, and the yellow and green waymarked path back down to La Noirat, as the park describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.4 (OSM nodes 11343183734).",
+        elevation: "Official 4.23 km loop, 247 m of climb, 1:15 h, Moyen, between 436 m and 683 m (Parc naturel régional du Massif des Bauges, Geotrek record 10193 on the park’s walking site). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Massif des Bauges, “Montbenoit par la Barme” (Geotrek record 10193)",
+          "Chambéry Montagnes tourist office, “Randonner avec un chien dans le massif des Bauges” (2025): dogs are welcome in 90% of the massif, with one general rule, keep your dog on a lead (“Une règle générale : tenir son chien en laisse”); dogs are banned in the Réserve nationale de chasse et de faune sauvage des Bauges and in some protected areas shown on the park’s map",
+          "Parc naturel régional du Massif des Bauges: the line is outside the park’s regulated zones (park map, WMS layers Zones_reglementees and arrete_zonage) and outside the Réserve nationale de chasse et de faune sauvage des Bauges, where dogs are banned even on a lead (IGN Géoplateforme WFS)",
+          "Commune de Saint-Pierre-d’Albigny: no municipal or prefectoral order with a dog rule on the line was found on the park’s map",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 29,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 2.2 km is a steeper hill path (T2) through the woods and over the plateau: wear proper shoes","The walk starts across the main road by the car park and follows the D101 for about 100 m at Le Molard: keep your dog close and on a short lead there","The sunny vineyard slopes get hot in summer: go early or late and carry water for your dog"],
+      terrainType: "Vineyard lanes and hillside paths",
+      shadeDescription: "About a third in woods; the vineyards and the plateau are open and sunny.",
+      terrainDescription: "A short loop on the sunny slopes above Saint-Pierre-d’Albigny: through the vineyards of the Combe de Savoie, up to the Col du Taccon and over the Montbenoit plateau, with views over the Chartreuse, Belledonne, the Grésivaudan and, on clear days, Mont Blanc, and back down by La Barme.",
+      waterDescription: "OSM marks drinking water at La Noirat Dessus, at about km 3.6. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: it is the general rule for dogs in the Bauges. Keep your dog out of the vineyards.",
+      tips: "Start at the gymnasium car park by the collège in Saint-Pierre-d’Albigny, trains stop at Saint-Pierre-d’Albigny: 4.23 km with 247 m of climb, 1 h 15 as the park lists. Low and sunny, it is a good winter walk; in summer go early.",
+      sourceLinks: [
+        { label: "Parc des Bauges walking site: Montbenoit par la Barme", url: "https://rando.parcdesbauges.com/trek/10193" },
+        { label: "Chambéry Montagnes: walking with a dog in the Bauges (rules, 2025)", url: "https://www.chamberymontagnes.com/app/uploads/chambery/2025/12/Reglementation_chien_dans_les_Bauges_-_2025.pdf" },
+        { label: "Chambéry Montagnes: randonner avec son chien", url: "https://www.chamberymontagnes.com/que-faire/randonnees-balades/conseils-randonnee/randonner-avec-son-chien/" },
+        { label: "Parc des Bauges: map of regulated zones", url: "https://carto.parcdesbauges.com/lizmap/index.php/view/map?repository=conciliation&project=reglementation" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.57205, lng: 6.159059, label: "The gymnasium car park at La Noirat, Saint-Pierre-d’Albigny, the published start" },
+      desc: "A short loop from Saint-Pierre-d’Albigny through the vineyards to the Col du Taccon and the Montbenoit plateau, with wide views over the Combe de Savoie, and back by La Barme: 4.23 km, 1 h 15 as the Bauges park lists."
     }
   };
 

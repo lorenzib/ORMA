@@ -340,8 +340,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 593 and 591 with two more Hautes Vallées walks above Névache:
     // the Lac Long and Lac Rond loop from Laval in the Clarée, and the Lac
     // Lavoir from the Granges de la Vallée Étroite.
-    expect(catalogue).toHaveLength(593);
-    expect(currentSiteTrails(catalogue)).toHaveLength(591);
+    // Then 597 and 595 with four Bauges park walks: the Boucle de la Fullie
+    // above Aillon-le-Jeune, the Croix du Nivolet from La Féclaz, the
+    // Charmes de Seythenex loop and Montbenoit above
+    // Saint-Pierre-d’Albigny.
+    expect(catalogue).toHaveLength(597);
+    expect(currentSiteTrails(catalogue)).toHaveLength(595);
   });
 
   test('requires the artwork the public trail page needs',()=>{
