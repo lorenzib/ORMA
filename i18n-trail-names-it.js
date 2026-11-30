@@ -219,6 +219,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "lario-pognana-lario-e-le-sculture-simposio": "Passeggiata delle sculture di Pognana Lario",
   "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza": "Anello del belvedere del Monte Scioscia",
   "lecco-cernusco-montevecchia-curone": "Anello delle colline di Montevecchia dalla stazione di Cernusco",
+  "lecco-valgreghentino-monte-di-brianza": "Anello del Monte di Brianza da Valgreghentino",
   "lesachtal-spazierweg-maria-luggau-gailweg": "Passeggiata lungo il Gail, Maria Luggau",
   "lesachtal-tuffbad": "Anello del Tuffbad, Lesachtal",
   "liguria-arenzano-aguetta-lago-tina": "Da Agueta al Lago della Tina",

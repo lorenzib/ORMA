@@ -201,6 +201,7 @@
     'lario-nel-cuore-del-triangolo-lariano': "Campoè to Cassina Enco",
     'lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza': "Monte Scioscia viewpoint loop",
     'lecco-cernusco-montevecchia-curone': "Montevecchia hills loop from Cernusco station",
+    'lecco-valgreghentino-monte-di-brianza': "Monte di Brianza loop from Valgreghentino",
     'lesachtal-spazierweg-maria-luggau-gailweg': "Gail river walk, Maria Luggau",
     'lesachtal-tuffbad': "Tuffbad loop, Lesachtal",
     'liguria-arenzano-aguetta-lago-tina': "Agueta and the Lago della Tina",

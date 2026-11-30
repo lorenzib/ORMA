@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T14:28:00.406Z",
+  "generatedAt": "2026-11-30T14:33:16.631Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -500,8 +500,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 28,
-      "trails": "data/regions/lombardy-trails.js?v=14685184c2a6",
+      "trailCount": 29,
+      "trails": "data/regions/lombardy-trails.js?v=b19e32ba70f2",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -529,6 +529,7 @@
         "camonica-val-brandet": "data/trail-details/camonica-val-brandet.js?v=74071c04c406",
         "camonica-rifugio-bozzi": "data/trail-details/camonica-rifugio-bozzi.js?v=35177973b430",
         "camonica-val-malza": "data/trail-details/camonica-val-malza.js?v=a41fa5921636",
+        "lecco-valgreghentino-monte-di-brianza": "data/trail-details/lecco-valgreghentino-monte-di-brianza.js?v=5650b6faa7c6",
         "como-nesso-budanchen-waterfall": "data/trail-details/como-nesso-budanchen-waterfall.js?v=85f9fe6c86f0",
         "lecco-cernusco-montevecchia-curone": "data/trail-details/lecco-cernusco-montevecchia-curone.js?v=4f05681224fa"
       },
@@ -1213,6 +1214,7 @@
     "camonica-val-brandet": "lombardy",
     "camonica-rifugio-bozzi": "lombardy",
     "camonica-val-malza": "lombardy",
+    "lecco-valgreghentino-monte-di-brianza": "lombardy",
     "como-nesso-budanchen-waterfall": "lombardy",
     "lecco-cernusco-montevecchia-curone": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
@@ -1931,6 +1933,7 @@
     "haute-savoie-charmes-de-seythenex": "les-charmes-de-seythenex-loop",
     "savoie-montbenoit-par-la-barme": "montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny",
     "savoie-lac-des-cerces-trois-lacs": "lac-des-cerces-and-the-three-lakes-from-plan-lachat",
+    "lecco-valgreghentino-monte-di-brianza": "monte-di-brianza-loop-valgreghentino",
     "como-nesso-budanchen-waterfall": "nesso-budanchen-waterfall-loop",
     "lecco-cernusco-montevecchia-curone": "montevecchia-hills-loop-cernusco-station",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
@@ -2539,6 +2542,7 @@
     "les-charmes-de-seythenex-loop": "haute-savoie-charmes-de-seythenex",
     "montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny": "savoie-montbenoit-par-la-barme",
     "lac-des-cerces-and-the-three-lakes-from-plan-lachat": "savoie-lac-des-cerces-trois-lacs",
+    "monte-di-brianza-loop-valgreghentino": "lecco-valgreghentino-monte-di-brianza",
     "nesso-budanchen-waterfall-loop": "como-nesso-budanchen-waterfall",
     "montevecchia-hills-loop-cernusco-station": "lecco-cernusco-montevecchia-curone",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",

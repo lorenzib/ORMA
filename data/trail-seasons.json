@@ -3481,6 +3481,18 @@
         "highPoint": 454
       }
     },
+    "lecco-valgreghentino-monte-di-brianza": {
+      "highPoint": 652,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 652
+      }
+    },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
       "highPoint": 1180,
       "snow": {

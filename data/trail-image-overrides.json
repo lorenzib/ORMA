@@ -3623,6 +3623,23 @@
       }
     },
     {
+      "id": "lecco-valgreghentino-monte-di-brianza",
+      "approvedReviewId": "commons-lecco-valgreghentino-monte-di-brianza-on-route",
+      "approvedAt": "2026-11-30T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lecco-consonno-panorama.jpg",
+        "heroImage": "images/trails/lecco-consonno-panorama.jpg",
+        "imageAlt": "A wide summer view from a wooded hilltop over green hills and villages in a valley, with mountains on the horizon under white clouds",
+        "imageCredit": "The view from Consonno over the Brianza hills and the Adda valley, on the walk",
+        "imageCreditText": "The view from Consonno over the Brianza hills and the Adda valley, on the walk by Joe Mauri",
+        "imageCreator": "Joe Mauri",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Panorama_da_Consonno_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lesachtal-spazierweg-maria-luggau-gailweg",
       "approvedReviewId": "commons-lesachtal-spazierweg-maria-luggau-gailweg-on-route",
       "approvedAt": "2026-10-28T09:00:00.000Z",
