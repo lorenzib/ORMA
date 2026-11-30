@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-forts-dauphin-trois-tetes",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.6,
+    "ascentM": 191,
+    "highestPointM": 1445,
+    "expectedDuration": "4 h",
+    "difficulty": "Moderate",
+    "shadePercent": 86
+  },
+  "trailhead": {
+    "lat": 44.917145,
+    "lng": 6.676537,
+    "label": "The car park beside the N94 opposite the hamlet of La Vachette (Val-des-Prés), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The track passes the army shooting range by the Fort des Trois Têtes: stay on the track and keep your dog close.",
+    "The track is shared with mountain bikes, and the car park at the start is beside the busy N94: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Fort Dauphin and Fort des Trois Têtes from La Vachette": "Fort Dauphin e Fort des Trois Têtes da La Vachette",
+    "The car park beside the N94 opposite the hamlet of La Vachette (Val-des-Prés), the published start": "Il parcheggio lungo la N94 di fronte alla frazione di La Vachette (Val-des-Prés), la partenza ufficiale",
+    "The track passes the army shooting range by the Fort des Trois Têtes: stay on the track and keep your dog close.": "La pista passa accanto al poligono di tiro militare vicino al Fort des Trois Têtes: resta sulla pista e tieni il cane vicino.",
+    "The track is shared with mountain bikes, and the car park at the start is beside the busy N94: keep your dog close there.": "La pista è condivisa con le mountain bike, e il parcheggio alla partenza è accanto alla trafficata N94: lì tieni il cane vicino."
+  }
+}

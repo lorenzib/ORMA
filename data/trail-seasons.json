@@ -2686,6 +2686,33 @@
         "highPoint": 994
       }
     },
+    "hautes-alpes-clos-raffin": {
+      "highPoint": 1862,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1862
+      }
+    },
+    "hautes-alpes-forts-dauphin-trois-tetes": {
+      "highPoint": 1445,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1445
+      }
+    },
     "hautes-alpes-hameaux-de-vallouise": {
       "highPoint": 1299,
       "snow": {
@@ -2736,6 +2763,38 @@
         "highPoint": 2451
       }
     },
+    "hautes-alpes-lac-des-beraudes": {
+      "highPoint": 2464,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2464
+      }
+    },
+    "hautes-alpes-lac-des-chiens": {
+      "highPoint": 2048,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2048
+      }
+    },
     "hautes-alpes-lac-du-crachet": {
       "highPoint": 2208,
       "snow": {
@@ -2782,6 +2841,22 @@
         ],
         "likelihood": "likely",
         "highPoint": 2447
+      }
+    },
+    "hautes-alpes-laval-drayeres": {
+      "highPoint": 2168,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2168
       }
     },
     "hautes-alpes-les-terrassettes": {

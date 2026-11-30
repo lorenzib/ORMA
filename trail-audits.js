@@ -77143,6 +77143,350 @@
       startPoint: { lat: 44.807346, lng: 6.736049, label: "Casse Déserte car park, D902 (Col d’Izoard road), the board’s start" },
       desc: "From the Casse Déserte on the Izoard road through the twisted pines of the Bois Noir and up the alpine meadows to the Lac de Souliers under the Pic de Rochebrune, and back the same way. The board lists 4.8 km there and back, 279 m up and down, 2 h."
     },
+    'hautes-alpes-lac-des-beraudes': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 3, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Lac des Beraudes”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back. Commune: Névache. Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”). Roads: none, the walk starts on the valley track at the Laval car park. OSM mountain_hiking (T2) 3.7 km of 4.4 km: caution line. Patou label on the Geotrek record. Dog rule: the tourist office’s lead at all times.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Laval – Pont du Moutet – Lac des Béraudes (Névache)",
+      distance: 4.4,
+      elevation: 475,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the Laval car park over the Pont du Moutet and up the zigzag path to the Lac des Béraudes, and back to Laval, as the board publishes it (4.4 km, 475 m up and down, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Laval car park at the head of the Clarée valley above Névache, the board’s start.",
+        "sequence": "Walk a few metres along the stony track up the valley, then leave it on the left for the Pont du Moutet. Cross the bridge and follow the little path along the left bank across the grassy flat to the fork signed Lac des Béraudes. Take the left-hand path: it climbs steeply in zigzags up the grassy slope, over several small streams, to the outflow of the Lac des Béraudes. Come back the same way to Laval.",
+        "switches": "Track up the valley from the Laval car park; left to the Pont du Moutet and over the bridge; path along the left bank to the fork signed Lac des Béraudes; left, steep zigzags up to the lake; back the same way.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Lac des Beraudes (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19679",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lac des Béraudes at the top of the walk (remonet on Mapillary, CC BY-SA 4.0), 5 July 2019, 6 m from the line.",
+        route: "Official 4.4 km there and back from the Laval car park, as the Office de Tourisme des Hautes Vallées publishes it on Hautes-Alpes Rando; the stored line is drawn on the OSM ways along the board’s published line, out and back the same way.",
+        routeNumbers: "No route number: the path signed Lac des Béraudes from the Pont du Moutet, up the zigzags to the lake, then back the same way to Laval.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.4 km there and back, 475 m up and down, 4:00 h, Moyen, between 2,026 m and 2,500 m (Office de Tourisme des Hautes Vallées, Geotrek record 19679 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Lac des Beraudes” (Hautes-Alpes Rando, Geotrek record 19679)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), in the Clarée valley",
+          "Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”)",
+          "Commune de Névache: no municipal or prefectoral order with a dog rule was found online; the Écrins national park is not on the line",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 4,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.7 km of the walk, out and back, is a steep mountain path (T2) climbing 475 m in zigzags: wear proper shoes and give your dog rests and water","Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The lake sits at 2,500 m in a bare stony bowl: turn back in thunderstorms or mist, and expect snow on the path until early summer"],
+      terrainType: "Valley track, then a steep mountain path",
+      shadeDescription: "Almost no shade: open grass slopes and a stony bowl at the top.",
+      terrainDescription: "A short but steep climb from the head of the Clarée valley, across the river at the Pont du Moutet and up a zigzag path over grassy slopes and little streams to the Lac des Béraudes, a turquoise lake in a stony bowl under the Béraudes ridge, the Crête de Moutouze and the Pic de la Moulinière.",
+      waterDescription: "No drinking water is mapped on the line (OSM). The path crosses several small streams on the climb. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. Ibex and birds of prey live round the lake: keep your dog close and quiet.",
+      tips: "Start at the Laval car park at the head of the Clarée valley, above Névache: 4.4 km there and back with 475 m of climb, 4 h as the tourist office lists. Go in July or later, when the snow has gone from the zigzags.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Lac des Beraudes", url: "https://www.alpesrando.net/trek/19679" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "Hautes Vallées tourist office: the Clarée Natura 2000 site", url: "https://www.hautesvallees.com/la-claree/decouvrir/patrimoine-naturel/natura-2000/" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.05937, lng: 6.525537, label: "The Laval car park at the head of the Clarée valley (Névache), the published start" },
+      desc: "A steep climb from the head of the Clarée valley over the Pont du Moutet and up a zigzag path to the turquoise Lac des Béraudes, and back the same way: 4.4 km, 4 h as the Hautes Vallées tourist office lists."
+    },
+    'hautes-alpes-lac-des-chiens': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 3, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Lac des Chiens”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back. Commune: Cervières (Vallée de la Cerveyrette), outside the Écrins national park. Natura 2000 SIC FR9301502 Rochebrune – Izoard – Vallée de la Cerveyrette on a short part of the line. Roads: none. Patou label on the Geotrek record. Dog rule: the tourist office’s lead for the whole walk (Izoard section of its dog page).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Bourget – Lac des Chiens (Cervières)",
+      distance: 3.3,
+      elevation: 163,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the hamlet of Le Bourget along the marsh and up the pasture track to the Lac des Chiens, and back to Le Bourget, as the board publishes it (3.3 km, 163 m up and down, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the hamlet of Le Bourget at the edge of the marsh, above Cervières, the board’s start.",
+        "sequence": "From Le Bourget, at the edge of the marsh, take the path towards the hamlet of Les Hugues. A few metres before the Rif Tord stream, take the path on the right signed for the Lac des Chiens, and follow the pasture track up to the lake. Come back the same way to Le Bourget.",
+        "switches": "Path from Le Bourget along the edge of the marsh towards Les Hugues; right just before the Rif Tord stream, signed Lac des Chiens; pasture track up to the lake; back the same way.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Lac des Chiens (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19820",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel of Saint-Pierre at Le Bourget, at the start of the walk (Pimo69 on Wikimedia Commons, CC BY-SA 4.0), 22 September 2022, 8 m from the line.",
+        route: "Official 3.3 km there and back from Le Bourget, above Cervières, as the Office de Tourisme des Hautes Vallées publishes it on Hautes-Alpes Rando; the stored line is drawn on the OSM ways along the board’s published line, out and back the same way.",
+        routeNumbers: "No route number: the path from Le Bourget towards Les Hugues, then the path signed Lac des Chiens up to the lake, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.3 km there and back, 163 m up and down, 1:30 h, Facile, between 1,874 m and 2,029 m (Office de Tourisme des Hautes Vallées, Geotrek record 19820 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Lac des Chiens” (Hautes-Alpes Rando, Geotrek record 19820)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), and, in its Izoard section, “gardez votre chien en laisse durant toute la balade”",
+          "Natura 2000: part of the line crosses the special area of conservation FR9301502 Rochebrune – Izoard – Vallée de la Cerveyrette",
+          "Commune de Cervières: no municipal or prefectoral order with a dog rule was found online; the commune is outside the Écrins national park",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The walk is open pasture at nearly 2,000 m with no shelter: turn back in thunderstorms and bring a layer even in summer"],
+      terrainType: "Path along the marsh, then a pasture track",
+      shadeDescription: "No shade: open marsh edge and pastures.",
+      terrainDescription: "An easy short walk from Le Bourget, a hamlet of chalets and a chapel high in the Cerveyrette valley above Cervières, along the edge of the Bourget marsh and up a gentle pasture track to the little Lac des Chiens, with wide open views over the valley.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. The marsh at the start is a protected wetland: keep your dog on the path.",
+      tips: "Start at Le Bourget above Cervières, on the road from Briançon towards the Col d’Izoard: 3.3 km there and back with 163 m of climb, 1 h 30 as the tourist office lists. An easy walk for a first day at altitude.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Lac des Chiens", url: "https://www.alpesrando.net/trek/19820" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.874145, lng: 6.772953, label: "The hamlet of Le Bourget, by the marsh, above Cervières, the published start" },
+      desc: "An easy walk from the hamlet of Le Bourget above Cervières along the edge of the marsh and up a pasture track to the little Lac des Chiens, and back the same way: 3.3 km, 1 h 30 as the Hautes Vallées tourist office lists."
+    },
+    'hautes-alpes-clos-raffin': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 3, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Petite boucle de Clos Raffin”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: La Grave (Le Chazelet). Parc national des Écrins: the whole line is in the aire d’adhésion (partner area), not the core, so dogs are allowed (IGN Géoplateforme WFS). Natura 2000 SIC FR9301506 Plateau d’Emparis – Goléon on part of the line. Roads: Rue des Ronfines, a quiet village lane, 340 m (9%). No T2. Dog rule: the tourist office’s lead at all times.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Chazelet – Pont de la Mine – Clos Raffin (La Grave)",
+      distance: 3.6,
+      elevation: 138,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from the car park at Le Chazelet, with its first and last few hundred metres on the same track: over the Pont de la Mine and up to Le Querellé, across to the hamlet of Clos Raffin, and back by the bridge at the foot of the ski lifts, as the board publishes it (3.6 km, 138 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the foot of the village of Le Chazelet, above La Grave, the board’s start.",
+        "sequence": "Walk down towards the village beside the car park. At the first fork don’t go up into the village: take the hairpin on the right towards the foot of the ski lifts. At the second fork stay level on the hillside, then at the next fork go left and cross the torrent at the Pont de la Mine, by an old silver-lead mine. Climb in wide bends to the knoll of Le Querellé, turn sharp left past its alpine farmhouse and walk across the slope to the hamlet of Clos Raffin. Leaving the hamlet, take the path down to the bridge at the foot of the ski lifts and follow the wide track back up to Le Chazelet.",
+        "switches": "Down beside the car park; right at the first fork towards the foot of the lifts; level at the second fork; left and over the torrent at the Pont de la Mine; wide bends up to Le Querellé; sharp left past the farmhouse to Clos Raffin; path down to the bridge at the foot of the lifts; wide track back to Le Chazelet.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Petite boucle de Clos Raffin (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19727",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Meije and the Râteau seen from the hamlet of Clos Raffin, on the walk (Lola Rve on Wikimedia Commons, CC BY-SA 4.0), 2 August 2019, 23 m from the line.",
+        route: "Official loop of 3.6 km from The car park below the village of Le Chazelet (La Grave), as the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal) publishes it; the stored line is drawn on 23 OSM ways along the published line, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "No single route number: the pasture tracks from Le Chazelet over the Pont de la Mine to Le Querellé and the hamlet of Clos Raffin, then back by the bridge at the foot of the ski lifts, as the tourist office describes them.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.6 km loop, 138 m of climb, 1:30 h, Facile, between 1,747 m and 1,854 m (Office de Tourisme des Hautes Vallées, Geotrek record 19727 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Petite boucle de Clos Raffin” (Hautes-Alpes Rando, Geotrek record 19727)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), and dogs are allowed outside the Écrins national park’s core “tant qu’ils sont tenus en laisse”",
+          "Parc national des Écrins: the line is in the aire d’adhésion (IGN Géoplateforme WFS), outside the core, where dogs are banned even on a lead (décret 2009-448, art. 3)",
+          "Natura 2000: part of the line crosses the special area of conservation FR9301506 Plateau d’Emparis – Goléon",
+          "Commune de La Grave: no municipal or prefectoral order with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 2,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The loop crosses open summer pastures where cows and sheep graze, sometimes guarded by patou dogs: keep your dog on a short lead near the herds","The first and last few hundred metres are on Rue des Ronfines, a quiet village lane: keep your dog close"],
+      terrainType: "Village lane and wide pasture tracks",
+      shadeDescription: "Almost no shade: open alpine pastures.",
+      terrainDescription: "A short family loop on wide tracks from Le Chazelet, a mountain village above La Grave, over the torrent at the old Pont de la Mine and up through the first alpine pastures to the restored hamlet of Clos Raffin, with the Meije and its glaciers straight across the valley.",
+      waterDescription: "OSM marks drinking water at the hamlet of Clos Raffin, at about km 2.7. Bring water for your dog too.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. Stay on the tracks: the walk is on the edge of the Écrins national park, and dogs are not allowed in the park’s core zone higher up.",
+      tips: "Start at the car park below Le Chazelet, a few kilometres above La Grave: 3.6 km with 138 m of climb, 1 h 30 as the tourist office lists. Go in the evening for the Meije in the sunset light.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Petite boucle de Clos Raffin", url: "https://www.alpesrando.net/trek/19727" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "Parc national des Écrins: the rules in the core", url: "https://www.ecrins-parcnational.fr/reglementation" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.056301, lng: 6.283, label: "The car park below the village of Le Chazelet (La Grave), the published start" },
+      desc: "A short loop on wide pasture tracks from Le Chazelet above La Grave, over the Pont de la Mine to the restored hamlet of Clos Raffin, facing the Meije: 3.6 km, 1 h 30 as the Hautes Vallées tourist office lists."
+    },
+    'hautes-alpes-forts-dauphin-trois-tetes': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 3, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Fort des Trois Têtes et Fort Dauphin depuis La Vachette”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back. Communes: Val-des-Prés (La Vachette) and Briançon. No national park, nature reserve or Natura 2000 site on the line (IGN Géoplateforme WFS). Roads: none; the walk is all forest track (GR5 and the Via Domitia), starting from the car park beside the N94. No T2. Dog rule: the tourist office’s lead at all times.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Vachette – Bois de l’Infernet – Fort Dauphin – Fort des Trois Têtes (Val-des-Prés, Briançon)",
+      distance: 7.6,
+      elevation: 191,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the car park at La Vachette along the forest track through the Bois de l’Infernet to the Fort Dauphin and the Fort des Trois Têtes, and back to La Vachette, as the board publishes it (7.6 km, 191 m up and down, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park beside the N94 opposite the hamlet of La Vachette, between Briançon and Montgenèvre, the board’s start.",
+        "sequence": "From the car park take the little path into the forest by the old snack bar, along the Vallon stream for about 250 m, to a wide forest track. Turn right on it, waymarked as the GR5 towards Le Fontenil with yellow signs for the Fort des Têtes, and follow it for about 3 km through the Bois de l’Infernet, past the unfinished command post of the Batterie de la Lame, to the Fort Dauphin. Keep on the track past the shooting range to the Fort des Trois Têtes above Briançon. Come back the same way to La Vachette.",
+        "switches": "Path into the forest along the Vallon stream; right on the wide forest track (GR5, signs for the Fort des Têtes); about 3 km through the Bois de l’Infernet past the Batterie de la Lame to the Fort Dauphin; on past the shooting range to the Fort des Trois Têtes; back the same way.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Fort des Trois Têtes et Fort Dauphin depuis La Vachette (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19816",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The walls of the Fort Dauphin above Briançon, on the walk (Pampuco on Wikimedia Commons, CC BY-SA 4.0), 5 July 2024, 9 m from the line.",
+        route: "Official 7.6 km there and back from La Vachette, as the Office de Tourisme des Hautes Vallées publishes it on Hautes-Alpes Rando; the stored line is drawn on the OSM ways along the board’s published line, out and back the same way.",
+        routeNumbers: "The GR5 (red and white waymarks) on the forest track from La Vachette towards Le Fontenil, with the tourist office’s yellow signs for the Fort des Têtes, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.6 km there and back, 191 m up and down, 4:00 h, Moyen, between 1,373 m and 1,463 m (Office de Tourisme des Hautes Vallées, Geotrek record 19816 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Fort des Trois Têtes et Fort Dauphin depuis La Vachette” (Hautes-Alpes Rando, Geotrek record 19816)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), in the Hautes Vallées",
+          "No national park, nature reserve or Natura 2000 site on the line (IGN Géoplateforme WFS)",
+          "Communes de Val-des-Prés and Briançon: no municipal or prefectoral order with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 86,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The track passes the army shooting range by the Fort des Trois Têtes: stay on the track and keep your dog close","The track is shared with mountain bikes, and the car park at the start is beside the busy N94: keep your dog close there"],
+      terrainType: "Wide forest track",
+      shadeDescription: "Mostly in pine and larch forest; the forts at the far end are open.",
+      terrainDescription: "An easy, almost level walk from La Vachette at the foot of the Clarée valley, on a wide forest track through the Bois de l’Infernet to two of Briançon’s 18th-century forts, the Fort Dauphin and the Fort des Trois Têtes (UNESCO World Heritage), with views over the town and the Durance valley.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. Keep your dog close by the shooting range and at the car park beside the N94.",
+      tips: "Start at the car park on the N94 opposite La Vachette: 7.6 km there and back with 191 m of climb, 4 h as the tourist office lists. The forest track stays shady even in summer; take a picnic for the Fort des Trois Têtes.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Fort des Trois Têtes et Fort Dauphin depuis La Vachette", url: "https://www.alpesrando.net/trek/19816" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.917145, lng: 6.676537, label: "The car park beside the N94 opposite the hamlet of La Vachette (Val-des-Prés), the published start" },
+      desc: "An easy walk on a wide forest track from La Vachette through the Bois de l’Infernet to Briançon’s Fort Dauphin and Fort des Trois Têtes, and back the same way: 7.6 km, 4 h as the Hautes Vallées tourist office lists."
+    },
+    'hautes-alpes-laval-drayeres': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 3, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Petite boucle de Laval aux Drayères”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Névache. Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”). Roads: none; the outward leg is the valley’s stony track, the return a riverside path. No T2. The board’s own line makes a 450 m side trip to the Refuge des Drayères and back (declared as a side trip). Dog rule: the tourist office’s lead at all times.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Laval – Refuge des Drayères – Pont du Moutet (Névache)",
+      distance: 6.2,
+      elevation: 171,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Laval car park up the valley track to the Refuge des Drayères and back on the riverside path by the Pont du Moutet, as the board publishes it (6.2 km, 171 m of climb, 2:00 h). The last 450 m to the hut are a side trip walked there and back, as the board’s own line does.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Laval car park at the head of the Clarée valley above Névache, the board’s start.",
+        "sequence": "Follow the main stony track up the valley towards the Refuge des Drayères (the GR de Pays Tour du Mont Thabor), leaving the Pont du Moutet path on your left: that is the way back. After about 3 km, under the Cerces peaks, reach the Refuge des Drayères. Retrace your steps a short way, then leave the track on the right at the sign “Laval par la rive droite” and cross the Clarée on a small footbridge. Follow the little earth path along the river back to the Pont du Moutet and the start.",
+        "switches": "Stony valley track towards the Refuge des Drayères (Tour du Mont Thabor), past the Pont du Moutet path on the left; the Refuge des Drayères; back a short way, then right at “Laval par la rive droite” over the footbridge; riverside path to the Pont du Moutet and Laval.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Petite boucle de Laval aux Drayères (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19895",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The meadows of the upper Clarée under the Cerces peaks, on the walk (remonet on Mapillary, CC BY-SA 4.0), 5 July 2019, 4 m from the line.",
+        route: "Official loop of 6.2 km from The Laval car park at the head of the Clarée valley (Névache), as the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal) publishes it; the stored line is drawn on 23 OSM ways along the published line, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Laval car park, the GR de Pays Tour du Mont Thabor on the outward track to the Refuge des Drayères; back on the path signed “Laval par la rive droite” to the Pont du Moutet and Laval, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.2 km loop, 171 m of climb, 2:00 h, Facile, between 2,026 m and 2,181 m (Office de Tourisme des Hautes Vallées, Geotrek record 19895 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Petite boucle de Laval aux Drayères” (Hautes-Alpes Rando, Geotrek record 19895)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), in the Clarée valley",
+          "Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”)",
+          "Commune de Névache: no municipal or prefectoral order with a dog rule was found online; the Écrins national park is not on the line",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The valley track is shared with mountain bikes: keep your dog close on it"],
+      terrainType: "Stony valley track and riverside path",
+      shadeDescription: "Almost no shade: open meadows with scattered larches.",
+      terrainDescription: "A gentle family loop at the head of the Clarée valley, up the wide stony track through meadows and larches under the Cerces peaks and the Main de Crépin to the Refuge des Drayères, and back down the other bank on a little earth path beside the river.",
+      waterDescription: "OSM marks drinking water by the Refuge des Drayères, at about km 2.9; the hut serves food and drink in summer. The Clarée runs beside the return path.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. Keep your dog out of the river: the banks are fragile in the Natura 2000 site.",
+      tips: "Start at the Laval car park at the head of the Clarée valley, above Névache: 6.2 km with 171 m of climb, 2 h as the tourist office lists. Stop at the Refuge des Drayères for a drink.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Petite boucle de Laval aux Drayères", url: "https://www.alpesrando.net/trek/19895" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "Hautes Vallées tourist office: the Clarée Natura 2000 site", url: "https://www.hautesvallees.com/la-claree/decouvrir/patrimoine-naturel/natura-2000/" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.92,"note":"Out to the Refuge des Drayères and back to the “Laval par la rive droite” sign, as the board’s directions say (“revenir sur vos pas”) and its own line goes."}],
+      startPoint: { lat: 45.05937, lng: 6.525537, label: "The Laval car park at the head of the Clarée valley (Névache), the published start" },
+      desc: "A gentle loop at the head of the Clarée valley up the stony track to the Refuge des Drayères and back on a little path beside the river: 6.2 km, 2 h as the Hautes Vallées tourist office lists."
+    },
     'hautes-alpes-lacs-long-et-rond': {
       // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 4, Hautes Vallées tourist office, French Alps).
       // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Boucle du lac Long et lac Rond des Muandes”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).

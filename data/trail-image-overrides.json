@@ -2655,6 +2655,40 @@
       }
     },
     {
+      "id": "hautes-alpes-clos-raffin",
+      "approvedReviewId": "commons-hautes-alpes-clos-raffin-on-route",
+      "approvedAt": "2026-11-30T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-clos-raffin-meije-view.jpg",
+        "heroImage": "images/trails/hautes-alpes-clos-raffin-meije-view.jpg",
+        "imageAlt": "Jagged snowy peaks glowing orange in the evening sun above a dark green slope, under a clear pale blue sky, with the edge of a metal roof in the corner",
+        "imageCredit": "The Meije and the Râteau seen from the hamlet of Clos Raffin, on the walk",
+        "imageCreditText": "The Meije and the Râteau seen from the hamlet of Clos Raffin, on the walk by Lola Rve",
+        "imageCreator": "Lola Rve",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vue_sur_la_Meije_et_le_R%C3%A2teau_.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-forts-dauphin-trois-tetes",
+      "approvedReviewId": "commons-hautes-alpes-forts-dauphin-trois-tetes-on-route",
+      "approvedAt": "2026-11-30T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-fort-dauphin.jpg",
+        "heroImage": "images/trails/hautes-alpes-fort-dauphin.jpg",
+        "imageAlt": "A long stone fortress wall with young pines growing in front and on top, below a range of rocky mountains under a blue sky",
+        "imageCredit": "The walls of the Fort Dauphin above Briançon, on the walk",
+        "imageCreditText": "The walls of the Fort Dauphin above Briançon, on the walk by Pampuco",
+        "imageCreator": "Pampuco",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Brian%C3%A7on_-_fort_Dauphin_-_2024-07-05_001.png",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "hautes-alpes-hameaux-de-vallouise",
       "approvedReviewId": "commons-hautes-alpes-hameaux-de-vallouise-on-route",
       "approvedAt": "2026-11-28T23:30:00.000Z",
@@ -2706,6 +2740,40 @@
       }
     },
     {
+      "id": "hautes-alpes-lac-des-beraudes",
+      "approvedReviewId": "mapillary-hautes-alpes-lac-des-beraudes-on-route",
+      "approvedAt": "2026-11-30T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-lac-des-beraudes.jpg",
+        "heroImage": "images/trails/hautes-alpes-lac-des-beraudes.jpg",
+        "imageAlt": "A turquoise mountain lake with a few floating slabs of ice, ringed by stony slopes and pale grey rock peaks under a deep blue sky",
+        "imageCredit": "The Lac des Béraudes at the top of the walk",
+        "imageCreditText": "The Lac des Béraudes at the top of the walk by remonet",
+        "imageCreator": "remonet",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=330675408469130",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-lac-des-chiens",
+      "approvedReviewId": "commons-hautes-alpes-lac-des-chiens-on-route",
+      "approvedAt": "2026-11-30T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-le-bourget-chapel.jpg",
+        "heroImage": "images/trails/hautes-alpes-le-bourget-chapel.jpg",
+        "imageAlt": "A small old stone chapel with a two-bell stone belfry and a wooden roof, in front of dry autumn grass slopes and dark larches under a clear blue sky",
+        "imageCredit": "The chapel of Saint-Pierre at Le Bourget, at the start of the walk",
+        "imageCreditText": "The chapel of Saint-Pierre at Le Bourget, at the start of the walk by Pimo69",
+        "imageCreator": "Pimo69",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cervi%C3%A8res_-_chapelle_Saint-Pierre_du_Bourget_-_20220922160421.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "hautes-alpes-lac-du-crachet",
       "approvedReviewId": "mapillary-hautes-alpes-lac-du-crachet-on-route",
       "approvedAt": "2026-11-28T22:00:00.000Z",
@@ -2753,6 +2821,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pano_lac_long.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-laval-drayeres",
+      "approvedReviewId": "mapillary-hautes-alpes-laval-drayeres-on-route",
+      "approvedAt": "2026-11-30T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-laval-drayeres-meadow.jpg",
+        "heroImage": "images/trails/hautes-alpes-laval-drayeres-meadow.jpg",
+        "imageAlt": "A wide green alpine meadow with clumps of larches, below pale grey rocky peaks with patches of snow under a clear blue sky",
+        "imageCredit": "The meadows of the upper Clarée under the Cerces peaks, on the walk",
+        "imageCreditText": "The meadows of the upper Clarée under the Cerces peaks, on the walk by remonet",
+        "imageCreator": "remonet",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=203770434905734",
         "imageSourceType": "licensed-source"
       }
     },

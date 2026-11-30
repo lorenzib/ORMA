@@ -333,11 +333,15 @@ describe('the existing-site verification boundary',()=>{
     // Then 586 and 584 with five more Hautes-Alpes walks: the Balcons de
     // Rambaud and Tour du Bois loops above Gap, the hamlets of Vallouise
     // and Pelvoux, and the Lac de Roue and Lac de Souliers in the Queyras.
-    // Then 588 and 586 with two more Hautes Vallées walks above Névache:
+    // Then 591 and 589 with five Hautes Vallées walks in the Briançonnais:
+    // Lac des Béraudes and Laval to the Refuge des Drayères in the Clarée,
+    // Lac des Chiens above Cervières, Clos Raffin above La Grave and the
+    // Fort Dauphin and Fort des Trois Têtes from La Vachette.
+    // Then 593 and 591 with two more Hautes Vallées walks above Névache:
     // the Lac Long and Lac Rond loop from Laval in the Clarée, and the Lac
     // Lavoir from the Granges de la Vallée Étroite.
-    expect(catalogue).toHaveLength(588);
-    expect(currentSiteTrails(catalogue)).toHaveLength(586);
+    expect(catalogue).toHaveLength(593);
+    expect(currentSiteTrails(catalogue)).toHaveLength(591);
   });
 
   test('requires the artwork the public trail page needs',()=>{
