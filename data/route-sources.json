@@ -4617,6 +4617,14 @@
       "quote": "Départ : Église de Verchaix · Boucle · 2 km · Dénivelé positif : 117 m · Durée : 1 h 30 · Difficulté : Facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T18:00:00.000Z"
+    },
+    "como-intelvi-rifugio-prabello": {
+      "url": "https://www.in-lombardia.it/itinerari/al-rifugio-prabello-lungo-la-frontiera",
+      "publisher": "Regione Lombardia, in-Lombardia",
+      "name": "Al Rifugio Prabello, lungo la frontiera",
+      "quote": "Durata/Lunghezza 1,30 ore 5km · Dislivello Salita: 340m · Difficoltà Media · “Il rientro lo si effettua proseguendo sul sentiero che porta alla Località Bonello”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T23:00:00.000Z"
     }
   }
 }

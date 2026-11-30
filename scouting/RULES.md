@@ -21,6 +21,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - `scripts/build-board-line.js` must draw the board's own line on OSM paths. It checks two things:
   - guide coverage of at least 95%;
   - length within 10% of the board's figure.
+- **Rounded km (owner, 30 Nov 2026):** when the page gives a whole-km figure that is more than 10% off, but the line is within 10% of the board's own official GPX, the walk passes. Build it with the GPX length (`line.km`), show the measured km (`distance`) and quote the published figure (`km1`, `quote`).
 - **Folds:** a line that goes out and comes straight back mid-walk is refused. The exception is the walkedTwice rule: if the board's own line walks a stretch twice, the walk may do so too (dry run with `tools/run-fold.js`).
 - **Duplicates:** a walk that is 70% or more on an existing ORMA walk is a duplicate.
 

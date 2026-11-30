@@ -79047,6 +79047,73 @@
       ],
       startPoint: { lat: 46.096018, lng: 6.675685, label: "The church in the centre of Verchaix, the published start" },
       desc: "A short, shady loop from the church of Verchaix down through beech woods to the Valentine stream and back up by the hamlet of Lornaz: 2 km, 1 h 30 as Asters, CEN 74 lists."
+    },
+    'como-intelvi-rifugio-prabello': {
+      // Hand audit: 30 November 2026, verified on arrival (Lombardy, in-Lombardia re-screen of 30 November 2026 (batch 3) under the 18–30 November rules).
+      // in-Lombardia, the official tourism portal of Regione Lombardia: “Al Rifugio Prabello, lungo la frontiera”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Length: the page rounds the walk to 5 km; the portal’s own GPX measures 5.52 km and the line 5.53 km, so it is built on the GPX length under the owner’s rounded-km rule (30 November 2026) and shows the measured 5.5 km. Communes: Cerano d’Intelvi (most of the walk), Centro Valle Intelvi (Casasco side, about 1.5 km) and Schignano (about 0.8 km). Dog rule: Centro Valle Intelvi applies the ex-San Fedele Regolamento di Polizia Urbana (Del. C.C. 2/2019), art. 42: all dogs muzzled and always on a lead, art. 3: on the whole commune territory (about 2 km of the walk, in three stretches). Cerano d’Intelvi and Schignano publish no dog rule (their regolamenti lists checked 30 November 2026). No Natura 2000 site, park or PLIS (Regione Lombardia geoportal). Roads: 210 m on the SP15 di Erbonne at the start, 20 m of service road; the rest is forest track (4.2 km) and path. OSM marks about 1 km T2 (mountain_hiking): caution line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pian delle Alpi – Rifugio Prabello – Alpe Bonello, Val d’Intelvi",
+      distance: 5.5,
+      elevation: 340,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the portal describes it: up the Linea Cadorna mule track to the Rifugio Prabello, and back by the border ridge and the old border track (“Il rientro lo si effettua proseguendo sul sentiero che porta alla Località Bonello”).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pian delle Alpi, on the provincial road from Cerano d’Intelvi to Erbonne, the start the portal gives.",
+        "sequence": "Take the dirt track across the pasture into the beech wood; after about 500 m it meets the old military mule track of the Linea Cadorna. Climb on it to the junction at about 1,150 m, take the right branch and follow the walkway with its view over Pian delle Alpi to the Rifugio Prabello. From the hut go on along the path towards Alpe Bonello, through a pine wood on the border ridge with Switzerland and then an old beech wood, to the junction with the disused border track, and follow that track down to Pian delle Alpi.",
+        "switches": "Dirt track into the beech wood; the Linea Cadorna mule track up to the junction at about 1,150 m; right on the walkway to the Rifugio Prabello; the path along the border ridge towards Alpe Bonello; the disused border track down to Pian delle Alpi.",
+        "sources": [
+          {
+            "label": "in-Lombardia, Al Rifugio Prabello, lungo la frontiera (itinerary page)",
+            "url": "https://www.in-lombardia.it/itinerari/al-rifugio-prabello-lungo-la-frontiera",
+            "authority": "Regione Lombardia (in-Lombardia)",
+            "tag": "regional tourism portal",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Prabello on a September day, on the walk (cropped from a panorama) (Kaitu on Wikimedia Commons, CC BY-SA 4.0), 27 September 2020, 6 m from the line.",
+        route: "Official loop of 5 km from Pian delle Alpi on the road to Erbonne (Cerano d’Intelvi), as in-Lombardia, the official tourism portal of Regione Lombardia publishes it; the stored line is drawn on 19 OSM ways along the published line, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The portal gives no path numbers: from Pian delle Alpi, follow the signs for the Rifugio Prabello up the Linea Cadorna mule track, then the border path towards Alpe Bonello and the old border track back down.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5 km (the portal’s own GPX measures 5.5 km), 340 m of climb, 1 h 30 (in-Lombardia). The highest point is about 1,220 m on the border ridge."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "in-Lombardia (Regione Lombardia), “Al Rifugio Prabello, lungo la frontiera” (its itinerary page, with figures and GPX)",
+          "Comune di Centro Valle Intelvi: Regolamento comunale di Polizia Urbana of the former Comune di San Fedele Intelvi, art. 42 (dogs always on a lead and muzzled) and art. 3 (the whole commune territory), applied to the merged commune by Del. C.C. n. 2 of 2 March 2019; about 2 km of the walk",
+          "Comuni di Cerano d’Intelvi and Schignano: no dog rule among their published regolamenti (checked 30 November 2026)",
+          "Natura 2000, parks and PLIS (Regione Lombardia geoportal, layers Rete Natura 2000, parchi and PLIS): the line crosses none",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 76,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk starts with about 200 m on the provincial road to Erbonne: keep your dog close","About 1 km is a mountain path (T2) along the border ridge: watch your dog’s footing on roots and stones","Cows may graze around Pian delle Alpi and Alpe Bonello in summer: keep your dog close and give the herd room"],
+      terrainType: "Forest tracks, an old military mule track and woodland path",
+      shadeDescription: "Mostly shaded: about three quarters is in beech and pine woods; the pastures at Pian delle Alpi and around the hut are open.",
+      terrainDescription: "A short loop high in Val d’Intelvi: a forest track and the old Linea Cadorna mule track through beech woods up to the Rifugio Prabello, then a path along the wooded border ridge with Switzerland and an old border track back down.",
+      waterDescription: "The Rifugio Prabello, about halfway, serves food and drink when it is open. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead and carry a muzzle: the police rules in force in Centro Valle Intelvi (art. 42) require both across the commune, which the walk crosses for about 2 km. Keep your dog close on the road at the start and around grazing cows.",
+      tips: "Start at Pian delle Alpi on the road to Erbonne: about 5.5 km and 340 m of climb, 1 h 30 as the portal gives. Shady and cool in summer, with WWI trenches of the Linea Cadorna near the hut.",
+      sourceLinks: [
+        { label: "in-Lombardia, Al Rifugio Prabello, lungo la frontiera", url: "https://www.in-lombardia.it/itinerari/al-rifugio-prabello-lungo-la-frontiera" },
+        { label: "Comune di Centro Valle Intelvi: Regolamento di Polizia Urbana (ex San Fedele Intelvi)", url: "https://www.comune.centrovalleintelvi.co.it/ccntvntv/zf/index.php/atti-generali/index/dettaglio-atto/atto/62" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.92126, lng: 9.072314, label: "Pian delle Alpi on the road to Erbonne (Cerano d’Intelvi), the published start" },
+      desc: "A short, shady loop from Pian delle Alpi up the old Linea Cadorna mule track to the Rifugio Prabello, and back along the border ridge with Switzerland. 5.5 km, about 1 h 30."
     }
   };
 

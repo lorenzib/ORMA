@@ -69,6 +69,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "cembra-vecchi-mestieri-grumes": "Il Sentiero dei vecchi mestieri – da Grumes",
   "cinque-torri-assisted": "Giro dei tre rifugi alle Cinque Torri, con la seggiovia",
   "colle-passeggiata-intorno-al-colle": "Passeggiata intorno al Colle di Santa Lucia",
+  "como-intelvi-rifugio-prabello": "Al Rifugio Prabello, lungo la frontiera",
   "como-nesso-budanchen-waterfall": "Da Nesso alla cascata di Budanchen",
   "corio-sentiero-del-redio": "Il Sentiero del Redìo a Corio",
   "cortina-anello-dei-tre-rifugi": "Anello dei tre rifugi da Malga Ra Stua",
