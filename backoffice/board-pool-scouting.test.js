@@ -162,6 +162,26 @@ describe('scouted walks go through RULES.md',()=>{
     expect(result.verdict).toBe('held');expect(result.rule).toBe(rule);
   });
 
+  test('a check that did not run never reads as a clear result',()=>{
+    const result=lane.classifyWalk({stage:go,build:clean,roads:quiet,photos:photo});
+    expect(result.verdict).toBe('ready-for-review');
+    expect(result.notes.join(' ')).toMatch(/Natura 2000 check not run/);
+    expect(result.notes.join(' ')).not.toMatch(/no Natura 2000 site/);
+    const noSearch=lane.classifyWalk({stage:go,build:clean,roads:quiet,natura2000:{hits:{}}});
+    expect(noSearch).toEqual(expect.objectContaining({verdict:'held',rule:'photo-check-not-run'}));
+  });
+
+  test('a tour whose photo search did not run stays unscreened for the next run',()=>{
+    const pool={row:8,publisher:'Open Board',region:'piedmont'};
+    const rows=lane.parseCandidates(tsv([{publisher:'Open Board',id:21,lat:45.5,lon:7.5},{publisher:'Open Board',id:22,lat:45.5,lon:7.5}]));
+    const slice={pool,rows,remaining:0,exhausted:[]};
+    const stage=id=>({...go,id:String(id)});
+    const files={stage2:[stage(21),stage(22)],builds:{21:clean,22:clean},roads:{'scout-oa21':quiet,'scout-oa22':quiet},sac:{},natura2000:null,photos:{21:photo}};
+    const screening=lane.collectScreening(slice,files);
+    expect(screening.held).toEqual([expect.objectContaining({id:'oa-22',rule:'photo-check-not-run'})]);
+    expect(lane.nextState(null,slice,screening).screenedIds).toEqual(['21']);
+  });
+
   test('a walk that passes everything but the photo is a listed photo hold',()=>{
     const result=lane.classifyWalk({stage:go,build:clean,roads:quiet,sac:{mountain_hiking:900},photos:[{lic:'All rights reserved',dist:20}]});
     expect(result.verdict).toBe('photo-hold');

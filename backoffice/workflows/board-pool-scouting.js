@@ -25,6 +25,10 @@ const REGION_ORDER=Object.freeze(['dolomites','friuli']);
 // Tours screened per run. Each one is one Outdooractive page, one dry line
 // build against Overpass and, if it survives, a Commons photo search paced at
 // 5 s. Twelve keeps a run well under an hour and polite to every host.
+// Holds that say a check did not run, not that the walk broke a rule: the
+// tour stays unscreened so a later run tries it again.
+const RETRY_RULES=new Set(['photo-check-not-run','not-screened']);
+
 const DEFAULT_PER_RUN=12;
 const MAX_PER_RUN=25;
 
@@ -189,12 +193,19 @@ function classifyWalk(input){
   if(checks.t2Metres)notes.push(`T2 for ${checks.t2Metres} m: needs the caution line`);
   if(Array.isArray(page?.times)&&new Set(page.times.map(time=>time.replace(/\s/g,''))).size>1)
     notes.push(`page mentions more than one time (${page.times.slice(0,3).join('; ')}): check it gives one walk time`);
-  const sites=Object.keys(natura2000?.hits||{});
+  // A check that did not run must never read as a clear result: the EEA
+  // service is slow and sometimes down, and "no site" would wave a walk
+  // through the dog rule that a Natura 2000 site can impose.
+  const sites=natura2000?Object.keys(natura2000.hits||{}):null;
   checks.natura2000=sites;
-  notes.push(sites.length?`Natura 2000: ${sites.join('; ')}: read the site's dog measures`:'no Natura 2000 site on the line');
+  notes.push(sites===null?'Natura 2000 check not run: look up the sites on the line and their dog measures'
+    :sites.length?`Natura 2000: ${sites.join('; ')}: read the site's dog measures`:'no Natura 2000 site on the line');
   notes.push('dog rule to check: commune police/animal regulation and park rules, each with a source');
   if(stage.oneway)notes.push('one way: seal as there and back, with a measured DIN time');
-  const leads=(photos||[]).filter(photo=>OPEN_LICENCES.test(String(photo.lic||'').trim())&&Number(photo.dist)<=150);
+  // No photo search is not "no photo": the walk is retried by the next run
+  // rather than listed for the photo sheet.
+  if(!Array.isArray(photos))return held('photo-check-not-run','the Commons photo search did not run for this walk');
+  const leads=photos.filter(photo=>OPEN_LICENCES.test(String(photo.lic||'').trim())&&Number(photo.dist)<=150);
   checks.photoLeads=leads.length;
   if(!leads.length)return {verdict:'photo-hold',rule:'photo',why:'no openly licensed Commons photo within 150 m of the line',notes,checks,photoLeads:[]};
   return {verdict:'ready-for-review',rule:null,why:'passes the size, line, road, grade and variant rules; photo and dog rule need a look',
@@ -237,7 +248,8 @@ function collectScreening(slice,files,options={}){
 /** The state carried between runs: which tours were screened, and the photo holds so far. */
 function nextState(previous,slice,screening,options={}){
   const at=options.at||new Date().toISOString();
-  const screenedIds=[...new Set([...(previous?.screenedIds||[]),...slice.rows.map(row=>row.id)])];
+  const retry=new Set(screening.held.filter(item=>RETRY_RULES.has(item.rule)).map(item=>item.id.replace(/^oa-/,'')));
+  const screenedIds=[...new Set([...(previous?.screenedIds||[]),...slice.rows.map(row=>row.id).filter(id=>!retry.has(id))])];
   const holds=new Map((previous?.photoHolds||[]).map(item=>[item.id,item]));
   for(const item of screening.photoHolds)holds.set(item.id,{id:item.id,name:item.name,region:item.region,publisher:item.publisher,
     sourceUrl:item.sourceUrl,center:item.center,listedAt:holds.get(item.id)?.listedAt||at});
