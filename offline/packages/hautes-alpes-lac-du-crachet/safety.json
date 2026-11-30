@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-lac-du-crachet",
+  "generatedAt": "2026-11-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 584,
+    "highestPointM": 2208,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 8
+  },
+  "trailhead": {
+    "lat": 44.546624,
+    "lng": 6.631838,
+    "label": "La Chalp, above Crévoux, the board’s start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 6 km of mountain path (T2), about 3 km each way, steep and stony up to about 2,250 m: keep your dog close and watch its footing.",
+    "Sheep graze the high pastures in summer, often with guard dogs (patous): keep your dog close, go round the flock and keep away from the guard dogs.",
+    "Little shade above the larches: start early on hot days and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lac du Crachet from Crévoux": "Lac du Crachet da Crévoux",
+    "La Chalp, above Crévoux, the board’s start": "La Chalp, sopra Crévoux, la partenza ufficiale",
+    "About 6 km of mountain path (T2), about 3 km each way, steep and stony up to about 2,250 m: keep your dog close and watch its footing.": "Circa 6 km di sentiero di montagna (T2), circa 3 km per tratto, ripido e sassoso fino a circa 2.250 m: tieni il cane vicino e guarda dove mette le zampe.",
+    "Sheep graze the high pastures in summer, often with guard dogs (patous): keep your dog close, go round the flock and keep away from the guard dogs.": "D’estate le pecore pascolano negli alti pascoli, spesso con cani da guardiania (patou): tieni il cane vicino, aggira il gregge e stai lontano dai cani da guardiania.",
+    "Little shade above the larches: start early on hot days and carry water for your dog.": "Poca ombra sopra i larici: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}
