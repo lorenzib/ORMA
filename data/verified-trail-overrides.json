@@ -7579,7 +7579,7 @@
           "sources": [
             {
               "label": "Province of Bolzano hiking-trail register: 1 Dörferrundweg (via Open Data Hub)",
-              "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425300",
+              "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425300",
               "authority": "Autonome Provinz Bozen – Südtirol",
               "accessedAt": "2026-10-22T12:00:00.000Z",
               "reviewedAt": "2026-10-22"
@@ -11406,7 +11406,7 @@
           "sources": [
             {
               "label": "Province of Bolzano hiking-trail register: 4 Dörferrundweg (via Open Data Hub)",
-              "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428752",
+              "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428752",
               "authority": "Autonome Provinz Bozen – Südtirol",
               "accessedAt": "2026-10-22T16:00:00.000Z",
               "reviewedAt": "2026-10-22"
@@ -13076,7 +13076,7 @@
           "sources": [
             {
               "label": "Province of Bolzano hiking-trail register: 14 Panoramaweg (via Open Data Hub)",
-              "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425926",
+              "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425926",
               "authority": "Autonome Provinz Bozen – Südtirol",
               "accessedAt": "2026-10-22T18:00:00.000Z",
               "reviewedAt": "2026-10-22"
