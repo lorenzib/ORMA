@@ -4682,6 +4682,38 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T22:00:00.000Z"
     },
+    "val-tanaro-monte-galero": {
+      "url": "https://destination.marittimemercantour.eu/trek/177102",
+      "publisher": "Ente di gestione delle Aree protette delle Alpi Marittime",
+      "name": "L’anello del Monte Galero",
+      "quote": "Partenza: Bocchino delle Meraviglie (1191 m) · Anello · 6,8 km · Dislivello positivo 618 m · Durata 3 h 15 · Difficoltà: Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T23:00:00.000Z"
+    },
+    "valle-gesso-colletto-della-lausa": {
+      "url": "https://destination.marittimemercantour.eu/trek/148507",
+      "publisher": "Ente di gestione delle Aree protette delle Alpi Marittime",
+      "name": "L’anello del Colletto della Lausa",
+      "quote": "Partenza: Entracque, Cappella di Sant’Antonio (922 m) · Anello · 6,4 km · Dislivello positivo 454 m · Durata 2 h 50 · Difficoltà: Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T23:00:00.000Z"
+    },
+    "vermenagna-colle-della-boaria": {
+      "url": "https://destination.marittimemercantour.eu/trek/165107",
+      "publisher": "Ente di gestione delle Aree protette delle Alpi Marittime",
+      "name": "Il Colle della Boaria",
+      "quote": "Partenza: Vallone di San Giovanni, quota 1460 · Lunghezza 7,2 km · Dislivello positivo 669 m · Durata 2 h · Difficoltà: Media (the text describes the climb to the Colle della Boaria, 0:35 + 1:25 h)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T23:00:00.000Z"
+    },
+    "valle-gesso-rifugio-soria-ellena": {
+      "url": "https://destination.marittimemercantour.eu/trek/148433",
+      "publisher": "Ente di gestione delle Aree protette delle Alpi Marittime",
+      "name": "Il Rifugio Soria Ellena",
+      "quote": "Partenza: San Giacomo di Entracque (1226 m) · Arrivo: Rifugio Soria Ellena (1840 m) · Lunghezza 6,9 km · Dislivello positivo 617 m · Durata 2 h 15 · Difficoltà: Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T23:00:00.000Z"
+    },
     "veneto-tre-croci-marana-passo-della-porta": {
       "url": "https://www.outdooractive.com/it/r/58434731",
       "publisher": "CAI Sezione di Vicenza (on Outdooractive)",

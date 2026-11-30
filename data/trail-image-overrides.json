@@ -8732,6 +8732,23 @@
       }
     },
     {
+      "id": "val-tanaro-monte-galero",
+      "approvedReviewId": "commons-val-tanaro-monte-galero-on-route",
+      "approvedAt": "2026-11-30T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/val-tanaro-monte-galero.jpg",
+        "heroImage": "images/trails/val-tanaro-monte-galero.jpg",
+        "imageAlt": "A tall metal summit cross with faded prayer flags on a white rock, above green wooded ridges and distant blue mountains under a clear sky",
+        "imageCredit": "The summit cross of Monte Galero, with Monte Armetta behind, on the walk",
+        "imageCreditText": "The summit cross of Monte Galero, with Monte Armetta behind, on the walk by F Ceragioli",
+        "imageCreator": "F Ceragioli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Monte_galero_croce_di_vetta_sfondo_armetta.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valchiavenna-ai-laghi-del-baldiscio",
       "approvedReviewId": "commons-valchiavenna-ai-laghi-del-baldiscio-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",
@@ -9463,6 +9480,40 @@
       }
     },
     {
+      "id": "valle-gesso-colletto-della-lausa",
+      "approvedReviewId": "commons-valle-gesso-colletto-della-lausa-on-route",
+      "approvedAt": "2026-11-30T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-gesso-gorge-della-reina.jpg",
+        "heroImage": "images/trails/valle-gesso-gorge-della-reina.jpg",
+        "imageAlt": "Tall golden limestone walls rising on both sides of a narrow rocky gorge, with dry autumn grass on the slopes under a deep blue sky",
+        "imageCredit": "The mouth of the Gorge della Reina, beside the walk",
+        "imageCreditText": "The mouth of the Gorge della Reina, beside the walk by Einaz80",
+        "imageCreator": "Einaz80",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gorge_della_Reina.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valle-gesso-rifugio-soria-ellena",
+      "approvedReviewId": "commons-valle-gesso-rifugio-soria-ellena-on-route",
+      "approvedAt": "2026-11-30T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-gesso-rifugio-soria-ellena.jpg",
+        "heroImage": "images/trails/valle-gesso-rifugio-soria-ellena.jpg",
+        "imageAlt": "A small white-and-red mountain refuge on a green rocky knoll at the head of a wide valley, below a grey rock peak with patches of snow and jagged ridges under white clouds",
+        "imageCredit": "The Rifugio Soria Ellena below Monte Gelas, at the end of the walk",
+        "imageCreditText": "The Rifugio Soria Ellena below Monte Gelas, at the end of the walk by Esponenziale",
+        "imageCreator": "Esponenziale",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Soria_Ellena_e_Monte_Gelas.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valle-pesio-giro-delle-borgate",
       "approvedReviewId": "commons-valle-pesio-giro-delle-borgate-on-route",
       "approvedAt": "2026-11-30T22:00:00.000Z",
@@ -10054,6 +10105,23 @@
         "imageLicence": "CC BY 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bric_Berciassa_002.png",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "vermenagna-colle-della-boaria",
+      "approvedReviewId": "commons-vermenagna-colle-della-boaria-on-route",
+      "approvedAt": "2026-11-30T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/vermenagna-colle-della-boaria.jpg",
+        "heroImage": "images/trails/vermenagna-colle-della-boaria.jpg",
+        "imageAlt": "A granite border stone marked 219 beside a gravel track on a grassy pass, with a wooden cross and green rounded mountains behind under a blue sky",
+        "imageCredit": "Border stone 219 at the Colle della Boaria, the top of the walk",
+        "imageCreditText": "Border stone 219 at the Colle della Boaria, the top of the walk by Clwacker",
+        "imageCreator": "Clwacker",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:France-Italia.219_-01.jpg",
         "imageSourceType": "licensed-source"
       }
     },

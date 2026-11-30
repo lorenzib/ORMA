@@ -8671,6 +8671,20 @@
         "highPoint": 1729
       }
     },
+    "val-tanaro-monte-galero": {
+      "highPoint": 1657,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1657
+      }
+    },
     "valchiavenna-ai-laghi-del-baldiscio": {
       "highPoint": 2316,
       "recommended": {
@@ -9459,6 +9473,33 @@
         }
       }
     },
+    "valle-gesso-colletto-della-lausa": {
+      "highPoint": 1293,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1293
+      }
+    },
+    "valle-gesso-rifugio-soria-ellena": {
+      "highPoint": 1811,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1811
+      }
+    },
     "valle-pesio-giro-delle-borgate": {
       "highPoint": 1205,
       "snow": {
@@ -9956,6 +9997,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 940
+      }
+    },
+    "vermenagna-colle-della-boaria": {
+      "highPoint": 2052,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2052
       }
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {

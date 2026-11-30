@@ -2579,6 +2579,13 @@
       ],
       "highPoint": 1162
     },
+    "val-tanaro-monte-galero": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1657
+    },
     "valchiavenna-ai-laghi-del-baldiscio": {
       "regions": [
         "IT-25-SO-01"
@@ -2864,6 +2871,20 @@
       ],
       "highPoint": 1374
     },
+    "valle-gesso-colletto-della-lausa": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 1293
+    },
+    "valle-gesso-rifugio-soria-ellena": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 1811
+    },
     "valle-pesio-giro-delle-borgate": {
       "regions": [
         "IT-21-CN-01",
@@ -3044,6 +3065,13 @@
         "IT-21-CN-05"
       ],
       "highPoint": 940
+    },
+    "vermenagna-colle-della-boaria": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 2052
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {
       "regions": [
