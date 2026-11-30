@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T01:01:46.056Z",
+  "generatedAt": "2026-11-30T11:03:18.842Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -463,8 +463,8 @@
       "optional": []
     },
     "frenchalps": {
-      "trailCount": 10,
-      "trails": "data/regions/frenchalps-trails.js?v=c6d25ce26bb5",
+      "trailCount": 15,
+      "trails": "data/regions/frenchalps-trails.js?v=91e717c8de0d",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=b3157e8f3310",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=8ed739df2c4d",
@@ -475,7 +475,12 @@
         "isere-le-fort-du-murier": "data/trail-details/isere-le-fort-du-murier.js?v=0ca2a6d1290b",
         "hautes-alpes-port-st-pierre": "data/trail-details/hautes-alpes-port-st-pierre.js?v=58b173d77f2c",
         "hautes-alpes-les-terrassettes": "data/trail-details/hautes-alpes-les-terrassettes.js?v=cd6f79c4759c",
-        "hautes-alpes-lac-du-crachet": "data/trail-details/hautes-alpes-lac-du-crachet.js?v=cd6b7dcfbe91"
+        "hautes-alpes-lac-du-crachet": "data/trail-details/hautes-alpes-lac-du-crachet.js?v=cd6b7dcfbe91",
+        "hautes-alpes-lac-des-beraudes": "data/trail-details/hautes-alpes-lac-des-beraudes.js?v=ee38a7e31bb0",
+        "hautes-alpes-lac-des-chiens": "data/trail-details/hautes-alpes-lac-des-chiens.js?v=54d5f47439d1",
+        "hautes-alpes-clos-raffin": "data/trail-details/hautes-alpes-clos-raffin.js?v=dad5ef97ff9c",
+        "hautes-alpes-forts-dauphin-trois-tetes": "data/trail-details/hautes-alpes-forts-dauphin-trois-tetes.js?v=b42b20c78d60",
+        "hautes-alpes-laval-drayeres": "data/trail-details/hautes-alpes-laval-drayeres.js?v=911245cf3e29"
       },
       "water": "data/regions/frenchalps-water.geojson",
       "hutsBars": "data/regions/frenchalps-huts-bars.geojson",
@@ -1141,6 +1146,11 @@
     "hautes-alpes-port-st-pierre": "frenchalps",
     "hautes-alpes-les-terrassettes": "frenchalps",
     "hautes-alpes-lac-du-crachet": "frenchalps",
+    "hautes-alpes-lac-des-beraudes": "frenchalps",
+    "hautes-alpes-lac-des-chiens": "frenchalps",
+    "hautes-alpes-clos-raffin": "frenchalps",
+    "hautes-alpes-forts-dauphin-trois-tetes": "frenchalps",
+    "hautes-alpes-laval-drayeres": "frenchalps",
     "lario-brunate-e-le-sue-chiese": "lombardy",
     "lario-pognana-lario-e-le-sculture-simposio": "lombardy",
     "lario-alla-ricerca-di-un-panorama-unico": "lombardy",
@@ -1846,6 +1856,11 @@
     "liguria-arenzano-aguetta-lago-tina": "agueta-lago-della-tina",
     "camonica-rifugio-bozzi": "rifugio-bozzi-case-di-viso-ponte-di-legno",
     "camonica-val-malza": "rifugio-val-malza-sant-apollonia-ponte-di-legno",
+    "hautes-alpes-lac-des-beraudes": "lac-des-beraudes-from-laval",
+    "hautes-alpes-lac-des-chiens": "lac-des-chiens-from-le-bourget",
+    "hautes-alpes-clos-raffin": "clos-raffin-loop-from-le-chazelet",
+    "hautes-alpes-forts-dauphin-trois-tetes": "fort-dauphin-and-fort-des-trois-tetes-from-la-vachette",
+    "hautes-alpes-laval-drayeres": "laval-to-the-refuge-des-drayeres",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2425,6 +2440,11 @@
     "agueta-lago-della-tina": "liguria-arenzano-aguetta-lago-tina",
     "rifugio-bozzi-case-di-viso-ponte-di-legno": "camonica-rifugio-bozzi",
     "rifugio-val-malza-sant-apollonia-ponte-di-legno": "camonica-val-malza",
+    "lac-des-beraudes-from-laval": "hautes-alpes-lac-des-beraudes",
+    "lac-des-chiens-from-le-bourget": "hautes-alpes-lac-des-chiens",
+    "clos-raffin-loop-from-le-chazelet": "hautes-alpes-clos-raffin",
+    "fort-dauphin-and-fort-des-trois-tetes-from-la-vachette": "hautes-alpes-forts-dauphin-trois-tetes",
+    "laval-to-the-refuge-des-drayeres": "hautes-alpes-laval-drayeres",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

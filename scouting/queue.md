@@ -22,3 +22,4 @@ Laptop sessions should claim here too, by changing the status, so a pool is neve
 - UM.PASUBIO (Veneto): batch 1 in lorenzib/ORMA#1554. Folds and photo holds are still to re-run.
 - in-Lombardia mountains, Visitlakeiseo, Comunità Montana Parco Alto Garda Bresciano: session ebfbc1a1.
 - Turismo Torino e Provincia, Val Susa Outdoor: session 4be75098.
+- Hautes-Alpes Geotrek (CD05 aggregator, alpesrando.net), then Isère and Savoie/Haute-Savoie Geotrek boards: the French Alps scout session (30 Nov). OT-Hautes-Vallées screened 30 Nov: 5 built in the batch `hautes-vallees-1`, 8 photo-only holds.

@@ -326,8 +326,12 @@ describe('the existing-site verification boundary',()=>{
     // loop to the Lago della Tina in the Beigua park.
     // Then 577 and 575 with the two Stelvio walks above Ponte di Legno, the
     // Rifugio Bozzi and the Rifugio Val Malza, dogs only 15 July to 15 September.
-    expect(catalogue).toHaveLength(577);
-    expect(currentSiteTrails(catalogue)).toHaveLength(575);
+    // Then 582 and 580 with five Hautes Vallées walks in the Briançonnais:
+    // Lac des Béraudes and Laval to the Refuge des Drayères in the Clarée,
+    // Lac des Chiens above Cervières, Clos Raffin above La Grave and the
+    // Fort Dauphin and Fort des Trois Têtes from La Vachette.
+    expect(catalogue).toHaveLength(582);
+    expect(currentSiteTrails(catalogue)).toHaveLength(580);
   });
 
   test('requires the artwork the public trail page needs',()=>{
