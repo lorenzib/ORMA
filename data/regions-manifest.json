@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T18:49:26.282Z",
+  "generatedAt": "2026-11-30T19:12:11.270Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -596,8 +596,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 33,
-      "trails": "data/regions/piedmont-trails.js?v=344f92eda717",
+      "trailCount": 37,
+      "trails": "data/regions/piedmont-trails.js?v=bf1bbb95a6e6",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -630,8 +630,12 @@
         "valsusa-condove-sentiero-dei-morti": "data/trail-details/valsusa-condove-sentiero-dei-morti.js?v=05f1df779959",
         "valsusa-villar-dora-gir-dla-seja": "data/trail-details/valsusa-villar-dora-gir-dla-seja.js?v=c5f00686a51b",
         "valsangone-sentiero-antica-frontiera": "data/trail-details/valsangone-sentiero-antica-frontiera.js?v=ab6e5d43ad78",
-        "vermenagna-bric-berciassa": "data/trail-details/vermenagna-bric-berciassa.js?v=bbe40cd94481",
-        "valle-pesio-giro-delle-borgate": "data/trail-details/valle-pesio-giro-delle-borgate.js?v=2b848b75547b"
+        "vermenagna-bric-berciassa": "data/trail-details/vermenagna-bric-berciassa.js?v=38ac7ddaae4b",
+        "valle-pesio-giro-delle-borgate": "data/trail-details/valle-pesio-giro-delle-borgate.js?v=42bd8ff9d446",
+        "val-tanaro-monte-galero": "data/trail-details/val-tanaro-monte-galero.js?v=48b02549ce0a",
+        "valle-gesso-colletto-della-lausa": "data/trail-details/valle-gesso-colletto-della-lausa.js?v=150db80fedfc",
+        "vermenagna-colle-della-boaria": "data/trail-details/vermenagna-colle-della-boaria.js?v=93de71652a0e",
+        "valle-gesso-rifugio-soria-ellena": "data/trail-details/valle-gesso-rifugio-soria-ellena.js?v=22b7bfdd8dbf"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -1302,6 +1306,10 @@
     "valsangone-sentiero-antica-frontiera": "piedmont",
     "vermenagna-bric-berciassa": "piedmont",
     "valle-pesio-giro-delle-borgate": "piedmont",
+    "val-tanaro-monte-galero": "piedmont",
+    "valle-gesso-colletto-della-lausa": "piedmont",
+    "vermenagna-colle-della-boaria": "piedmont",
+    "valle-gesso-rifugio-soria-ellena": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -1981,6 +1989,10 @@
     "alpes-maritimes-col-d-anelle": "col-d-anelle-from-saint-dalmas-le-selvage",
     "vermenagna-bric-berciassa": "bric-berciassa-loop-from-tetto-sales",
     "valle-pesio-giro-delle-borgate": "hamlets-loop-from-cappella-dell-olocco",
+    "val-tanaro-monte-galero": "monte-galero-loop-from-bocchino-delle-meraviglie",
+    "valle-gesso-colletto-della-lausa": "colletto-della-lausa-loop-from-entracque",
+    "vermenagna-colle-della-boaria": "colle-della-boaria-from-vallone-di-san-giovanni",
+    "valle-gesso-rifugio-soria-ellena": "rifugio-soria-ellena-from-san-giacomo-di-entracque",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2605,6 +2617,10 @@
     "col-d-anelle-from-saint-dalmas-le-selvage": "alpes-maritimes-col-d-anelle",
     "bric-berciassa-loop-from-tetto-sales": "vermenagna-bric-berciassa",
     "hamlets-loop-from-cappella-dell-olocco": "valle-pesio-giro-delle-borgate",
+    "monte-galero-loop-from-bocchino-delle-meraviglie": "val-tanaro-monte-galero",
+    "colletto-della-lausa-loop-from-entracque": "valle-gesso-colletto-della-lausa",
+    "colle-della-boaria-from-vallone-di-san-giovanni": "vermenagna-colle-della-boaria",
+    "rifugio-soria-ellena-from-san-giacomo-di-entracque": "valle-gesso-rifugio-soria-ellena",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

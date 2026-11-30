@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "val-tanaro-monte-galero",
+  "distanceKm": 6.8,
+  "ascentM": 618,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1125
+    },
+    {
+      "km": 0.5,
+      "elev": 1223
+    },
+    {
+      "km": 1.1,
+      "elev": 1314
+    },
+    {
+      "km": 1.6,
+      "elev": 1392
+    },
+    {
+      "km": 2.1,
+      "elev": 1523
+    },
+    {
+      "km": 2.6,
+      "elev": 1597
+    },
+    {
+      "km": 3.1,
+      "elev": 1657
+    },
+    {
+      "km": 3.6,
+      "elev": 1556
+    },
+    {
+      "km": 4.2,
+      "elev": 1496
+    },
+    {
+      "km": 4.7,
+      "elev": 1373
+    },
+    {
+      "km": 5.2,
+      "elev": 1272
+    },
+    {
+      "km": 5.7,
+      "elev": 1225
+    },
+    {
+      "km": 6.2,
+      "elev": 1162
+    },
+    {
+      "km": 6.8,
+      "elev": 1125
+    }
+  ]
+}

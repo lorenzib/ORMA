@@ -2483,6 +2483,26 @@
       "name": "Hamlets loop from the Cappella dell’Olocco",
       "slug": "hamlets-loop-from-cappella-dell-olocco",
       "gloss": "a loop from the Cappella dell’Olocco above the Pesio valley through chestnut woods and a string of old mountain hamlets, some restored and some in ruins, up to the Rifugio Baudinet and back through the beech wood"
+    },
+    "val-tanaro-monte-galero": {
+      "name": "Monte Galero loop from the Bocchino delle Meraviglie",
+      "slug": "monte-galero-loop-from-bocchino-delle-meraviglie",
+      "gloss": "a loop from the Bocchino delle Meraviglie above Garessio up through beech wood and along an open ridge to the summit cross of Monte Galero, one of the last Alpine peaks before Liguria, and back down past its rock pinnacles"
+    },
+    "valle-gesso-colletto-della-lausa": {
+      "name": "Colletto della Lausa loop from Entracque",
+      "slug": "colletto-della-lausa-loop-from-entracque",
+      "gloss": "a loop from the chapel of Sant’Antonio in Entracque on old mule tracks through mixed woods, past the mouth of the Gorge della Reina gorge to the ruins of Tetti Stramondin, down the Vallone di Costabella and over the Colletto della Lausa"
+    },
+    "vermenagna-colle-della-boaria": {
+      "name": "Colle della Boaria from the Vallone di San Giovanni",
+      "slug": "colle-della-boaria-from-vallone-di-san-giovanni",
+      "gloss": "a climb from the end of the road in the Vallone di San Giovanni above Limone Piemonte, past pastures, a deep gorge and karst meadows, to the Colle della Boaria on the French border, and back the same way"
+    },
+    "valle-gesso-rifugio-soria-ellena": {
+      "name": "Rifugio Soria Ellena from San Giacomo di Entracque",
+      "slug": "rifugio-soria-ellena-from-san-giacomo-di-entracque",
+      "gloss": "a climb on an old dirt road from San Giacomo di Entracque up the Vallone della Barra, where the park released bearded vultures, to the wide pastures of the Piano del Praiet and the Rifugio Soria Ellena below Monte Gelas, and back the same way"
     }
   }
 }
