@@ -200,6 +200,7 @@
     ['Varenna', 46.0100, 9.2840, 'Lake Como – Grigne', 'lombardy', 'lecco'],
     ['Pasturo / Valsassina', 45.9520, 9.4430, 'Lake Como – Grigne', 'lombardy', 'lecco'],
     ['Colico', 46.1360, 9.3720, 'Lake Como – Grigne', 'lombardy', 'lecco'],
+    ['Valgreghentino / Monte di Brianza', 45.7737, 9.4100, 'Brianza hills', 'lombardy', 'lecco'],
     ['Darfo Boario Terme', 45.8800, 10.1820, 'Val Camonica', 'lombardy', 'brescia'],
     ['Breno', 45.9570, 10.3040, 'Val Camonica', 'lombardy', 'brescia'],
     ['Capo di Ponte', 46.0310, 10.3450, 'Val Camonica', 'lombardy', 'brescia'],
