@@ -2198,6 +2198,66 @@
       "name": "Val Brandet from Sant’Antonio",
       "slug": "val-brandet-sant-antonio-corteno-golgi",
       "gloss": "up the forest road beside the Brandet stream from the hamlet of Sant’Antonio into the Val Brandet, and back"
+    },
+    "liguria-beigua-vara-monte-argentea": {
+      "name": "Vara Inferiore to Monte Argentea",
+      "slug": "vara-inferiore-monte-argentea",
+      "gloss": "a woodland track and park path from a Beigua hamlet up to the Alta Via ridge at Monte Argentea, and back"
+    },
+    "liguria-beigua-piampaludo-monte-rama": {
+      "name": "Piampaludo to Monte Rama",
+      "slug": "piampaludo-monte-rama",
+      "gloss": "lanes and park paths from Piampaludo over the Beigua plateau to the summit of Monte Rama, and back"
+    },
+    "liguria-beigua-vara-monte-rama": {
+      "name": "Vara Inferiore to Monte Rama",
+      "slug": "vara-inferiore-monte-rama",
+      "gloss": "a quiet lane and woodland path from a Beigua hamlet up to the Alta Via and the summit of Monte Rama, and back"
+    },
+    "ascona-locarno-foroglio-calnegia-foroglio": {
+      "name": "Val Calnègia from Foroglio and back",
+      "slug": "val-calnegia-from-foroglio-and-back",
+      "gloss": "up the waterfall stair into a granite side valley"
+    },
+    "liguria-av-colle-di-nava-passo-di-prale": {
+      "name": "Colle di Nava to Passo di Prale",
+      "slug": "colle-di-nava-passo-di-prale",
+      "gloss": "an Alta Via stage on dirt roads past a lone chapel in the meadows"
+    },
+    "hautes-alpes-port-st-pierre": {
+      "name": "Port Saint-Pierre from Le Sauze-du-Lac",
+      "slug": "port-saint-pierre-from-le-sauze-du-lac",
+      "gloss": "down through the pines to a quiet cove on the Serre-Ponçon lake"
+    },
+    "hautes-alpes-les-terrassettes": {
+      "name": "Les Terrassettes from Boscodon Abbey",
+      "slug": "les-terrassettes-from-boscodon-abbey",
+      "gloss": "through the Boscodon forest past old terraces and ruined farms"
+    },
+    "hautes-alpes-lac-du-crachet": {
+      "name": "Lac du Crachet from Crévoux",
+      "slug": "lac-du-crachet-from-crevoux",
+      "gloss": "up a mountain torrent to a small lake in a high cirque"
+    },
+    "liguria-genova-righi-trensasco": {
+      "name": "Righi to Trensasco",
+      "slug": "righi-trensasco",
+      "gloss": "a level path along the old aqueduct above Genoa, with views over the city"
+    },
+    "liguria-arenzano-aguetta-lago-tina": {
+      "name": "Agueta and the Lago della Tina",
+      "slug": "agueta-lago-della-tina",
+      "gloss": "a loop in the Beigua park above Arenzano to a rock pool with a waterfall"
+    },
+    "camonica-rifugio-bozzi": {
+      "name": "Rifugio Bozzi from Case di Viso",
+      "slug": "rifugio-bozzi-case-di-viso-ponte-di-legno",
+      "gloss": "up the First World War military road from Case di Viso to the Rifugio Bozzi in the Stelvio National Park, and back; dogs only from 15 July to 15 September"
+    },
+    "camonica-val-malza": {
+      "name": "Rifugio Val Malza from Sant’Apollonia",
+      "slug": "rifugio-val-malza-sant-apollonia-ponte-di-legno",
+      "gloss": "up the Valle delle Messi from Sant’Apollonia to the Rifugio Val Malza in the Stelvio National Park, and back; dogs only from 15 July to 15 September"
     }
   }
 }

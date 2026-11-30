@@ -8,7 +8,7 @@
   function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && window.DoloPawsI18n; return i18n && typeof i18n.trailName === 'function' ? i18n.trailName(trail) : String((trail && trail.name) || ''); }
 
   // Every ORMA region in Italy; "Italy" means all of them, not the Dolomites.
-  const ITALIAN_REGIONS = ['dolomites', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto'];
+  const ITALIAN_REGIONS = ['dolomites', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria'];
   // Each country's regions and code. Austria made a third country, so the
   // filter can no longer read "not Italy" as France.
   const COUNTRY_REGIONS = {
@@ -114,17 +114,34 @@
     return words.hiddenThisMonth(trail.season, month);
   }
 
+  // The search rule every box shares (trail-search.js): accents, word order
+  // and German/Italian place names do not matter.
+  function trailSearch(){
+    if(root && root.DoloPawsTrailSearch) return root.DoloPawsTrailSearch;
+    if(typeof module === 'object' && module.exports && typeof require === 'function'){
+      try{ return require('./trail-search.js'); }catch(error){ return null; }
+    }
+    return null;
+  }
+  function searchMatches(trail, query){
+    const q = String(query || '').trim();
+    if(!q) return true;
+    const api = trailSearch();
+    if(api) return api.matches(trail, q);
+    const searchable = [trail.name, trailDisplayName(trail), trail.area, trail.valley, trail.region]
+      .filter(Boolean).join(' ').toLocaleLowerCase();
+    return searchable.includes(q.toLocaleLowerCase());
+  }
+
   function matches(trail, state, options){
     state = state || {};
     if(hiddenForSeason(trail, options)) return false;
+    // The search first: it is the cheap test, and on a keystroke it rules out
+    // most walks before any of them is read in full.
+    if(!searchMatches(trail, state.search)) return false;
     const parts = normalizedTrail(trail);
     const suitability = parts.suitability || {};
     const metrics = parts.metrics || {};
-    const q = String(state.search || '').trim().toLocaleLowerCase();
-    const searchable = [trail.name, trailDisplayName(trail), trail.area, trail.valley, trail.region]
-      .filter(Boolean).join(' ').toLocaleLowerCase();
-
-    if(q && !searchable.includes(q)) return false;
     if(state.country){
       const country = String(trail.country || '').toLocaleLowerCase();
       const expected = COUNTRY_REGIONS[state.country] || COUNTRY_REGIONS.france;
@@ -225,6 +242,17 @@
     return (Array.isArray(trails) ? trails : []).filter(trail => matches(trail, state, options));
   }
 
+  // The walks a search would find that are hidden this month because they are
+  // out of season (a ski run, a high walk under snow). A page says how many
+  // there are and offers to show them, instead of "no trails match".
+  function hiddenOutOfSeason(trails, state, options){
+    if(!String((state && state.search) || '').trim()) return [];
+    if(options && options.includeOutOfSeason) return [];
+    const all = { ...(options || {}), includeOutOfSeason: true };
+    return (Array.isArray(trails) ? trails : [])
+      .filter(trail => hiddenForSeason(trail, options) && matches(trail, state, all));
+  }
+
   // The chip words, translated where a page has loaded i18n.js (which exposes
   // `t` globally); tests and the build have no dictionary and read the English.
   function tr(key, fallback, vars){
@@ -249,6 +277,7 @@
         : state.region === 'tyrol' ? tr('filters.chip.tyrol', 'Tyrol & Carinthia region')
         : state.region === 'piedmont' ? tr('filters.chip.piedmont', 'Piedmont region')
         : state.region === 'veneto' ? tr('filters.chip.veneto', 'Veneto region')
+        : state.region === 'liguria' ? tr('filters.chip.liguria', 'Liguria region')
         : state.region === 'frenchalps' ? tr('filters.chip.frenchalps', 'French Alps region')
         : state.region === 'switzerland' ? tr('filters.chip.swissRegion', 'Switzerland region')
         : tr('filters.chip.savoy', 'Savoy region'),
@@ -372,7 +401,7 @@
   }
 
   return Object.freeze({
-    DISTANCES, MULTI_DAY_MIN_KM, normalizedTrail, matches, filter, active, without, diagnoseZero, safeBroadenings, ridesOpenChairlift,
+    DISTANCES, MULTI_DAY_MIN_KM, normalizedTrail, matches, searchMatches, filter, hiddenOutOfSeason, active, without, diagnoseZero, safeBroadenings, ridesOpenChairlift,
     fitFilterPanel,
   });
 });

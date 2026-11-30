@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T18:45:00.281Z",
+  "generatedAt": "2026-11-29T01:01:46.056Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
-      "trails": "data/regions/dolomites-trails.js?v=1444710701b1",
+      "trails": "data/regions/dolomites-trails.js?v=624358117eb0",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -44,7 +44,7 @@
         "osm-7546708": "data/trail-details/osm-7546708.js?v=4a3be926bd38",
         "osm-7547653": "data/trail-details/osm-7547653.js?v=97f6f17635c2",
         "osm-7547983": "data/trail-details/osm-7547983.js?v=d634ec2c48af",
-        "osm-7548201": "data/trail-details/osm-7548201.js?v=669daf27592c",
+        "osm-7548201": "data/trail-details/osm-7548201.js?v=f46c33a8d4b2",
         "osm-7548344": "data/trail-details/osm-7548344.js?v=5a7495895d6d",
         "osm-7548489": "data/trail-details/osm-7548489.js?v=c7900ebfe543",
         "osm-7549783": "data/trail-details/osm-7549783.js?v=8eaae5525e56",
@@ -62,7 +62,7 @@
         "osm-11780502": "data/trail-details/osm-11780502.js?v=6a98d52ea7d5",
         "osm-11790553": "data/trail-details/osm-11790553.js?v=73b62b446a2a",
         "osm-11792795": "data/trail-details/osm-11792795.js?v=952fa077a022",
-        "osm-11795103": "data/trail-details/osm-11795103.js?v=c601c3109e29",
+        "osm-11795103": "data/trail-details/osm-11795103.js?v=2e3bea73f1b9",
         "osm-11795251": "data/trail-details/osm-11795251.js?v=d0873aacc5bf",
         "osm-11814834": "data/trail-details/osm-11814834.js?v=9ae43646f294",
         "osm-11814895": "data/trail-details/osm-11814895.js?v=da118147a24d",
@@ -250,8 +250,8 @@
         "giudicarie-senter-dei-popi-madonna-del-lares": "data/trail-details/giudicarie-senter-dei-popi-madonna-del-lares.js?v=6918d0d2b0b3",
         "rendena-giro-del-belvedere-giustino": "data/trail-details/rendena-giro-del-belvedere-giustino.js?v=8d24cf35e468",
         "valdisole-monclassico-presson-meridiane": "data/trail-details/valdisole-monclassico-presson-meridiane.js?v=e436056efadd",
-        "valdisole-passo-tonale-forte-mero-forte-zaccarana": "data/trail-details/valdisole-passo-tonale-forte-mero-forte-zaccarana.js?v=1def35f96078",
-        "valdisole-passo-tonale-forte-mero": "data/trail-details/valdisole-passo-tonale-forte-mero.js?v=f41c7d82dea2",
+        "valdisole-passo-tonale-forte-mero-forte-zaccarana": "data/trail-details/valdisole-passo-tonale-forte-mero-forte-zaccarana.js?v=d82da6dea9b9",
+        "valdisole-passo-tonale-forte-mero": "data/trail-details/valdisole-passo-tonale-forte-mero.js?v=72157dbd7b33",
         "valdisole-ortise-malga-stabli": "data/trail-details/valdisole-ortise-malga-stabli.js?v=45d252e7328c",
         "paganella-andalo-tana-ermellino": "data/trail-details/paganella-andalo-tana-ermellino.js?v=2890ed97abcd",
         "paganella-giro-della-toresela": "data/trail-details/paganella-giro-della-toresela.js?v=89fea332cc43",
@@ -332,7 +332,7 @@
         "meran-escursione-alla-forst": "data/trail-details/meran-escursione-alla-forst.js?v=386aea7da5b9",
         "meran-passeggiata-alpestre-ai-piedi-del-monte-hirzer": "data/trail-details/meran-passeggiata-alpestre-ai-piedi-del-monte-hirzer.js?v=af7372a00afb",
         "meran-itinerario-raststeinweg": "data/trail-details/meran-itinerario-raststeinweg.js?v=c93a23beb33e",
-        "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": "data/trail-details/meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof.js?v=692e6c887777",
+        "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": "data/trail-details/meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof.js?v=23dccc250160",
         "meran-sull-alta-via-di-merano-da-giggelberg-a-unterstell": "data/trail-details/meran-sull-alta-via-di-merano-da-giggelberg-a-unterstell.js?v=8c6e2050fd5b",
         "meran-escursione-alle-malghe-maiser-alm-moschwaldalm": "data/trail-details/meran-escursione-alle-malghe-maiser-alm-moschwaldalm.js?v=8df694d64b3d",
         "meran-sentiero-circolare-rio-lagundo-monte-san-vigilio-rio-lagundo": "data/trail-details/meran-sentiero-circolare-rio-lagundo-monte-san-vigilio-rio-lagundo.js?v=5ff75c115809",
@@ -395,7 +395,7 @@
     },
     "savoy": {
       "trailCount": 59,
-      "trails": "data/regions/savoy-trails.js?v=38c65a4a7f14",
+      "trails": "data/regions/savoy-trails.js?v=b774bfd65317",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
@@ -403,7 +403,7 @@
         "osm-10116283": "data/trail-details/osm-10116283.js?v=6796f021dbde",
         "osm-10116380": "data/trail-details/osm-10116380.js?v=a2affc16d40b",
         "osm-20347406": "data/trail-details/osm-20347406.js?v=c1a506e13289",
-        "osm-11517208": "data/trail-details/osm-11517208.js?v=39e39ecaa22c",
+        "osm-11517208": "data/trail-details/osm-11517208.js?v=547e271f28d4",
         "osm-14987412": "data/trail-details/osm-14987412.js?v=6771070fae9b",
         "osm-18055492": "data/trail-details/osm-18055492.js?v=a0a304f049db",
         "osm-14864704": "data/trail-details/osm-14864704.js?v=c150b252b183",
@@ -463,8 +463,8 @@
       "optional": []
     },
     "frenchalps": {
-      "trailCount": 7,
-      "trails": "data/regions/frenchalps-trails.js?v=361efc1baf8d",
+      "trailCount": 10,
+      "trails": "data/regions/frenchalps-trails.js?v=c6d25ce26bb5",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=b3157e8f3310",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=8ed739df2c4d",
@@ -472,7 +472,10 @@
         "isere-tour-de-chichilianne": "data/trail-details/isere-tour-de-chichilianne.js?v=ebb7589a716b",
         "isere-boucle-du-couzon": "data/trail-details/isere-boucle-du-couzon.js?v=64734028351a",
         "isere-le-plateau-de-la-moliere": "data/trail-details/isere-le-plateau-de-la-moliere.js?v=6a2fc487804f",
-        "isere-le-fort-du-murier": "data/trail-details/isere-le-fort-du-murier.js?v=0ca2a6d1290b"
+        "isere-le-fort-du-murier": "data/trail-details/isere-le-fort-du-murier.js?v=0ca2a6d1290b",
+        "hautes-alpes-port-st-pierre": "data/trail-details/hautes-alpes-port-st-pierre.js?v=58b173d77f2c",
+        "hautes-alpes-les-terrassettes": "data/trail-details/hautes-alpes-les-terrassettes.js?v=cd6f79c4759c",
+        "hautes-alpes-lac-du-crachet": "data/trail-details/hautes-alpes-lac-du-crachet.js?v=cd6b7dcfbe91"
       },
       "water": "data/regions/frenchalps-water.geojson",
       "hutsBars": "data/regions/frenchalps-huts-bars.geojson",
@@ -480,8 +483,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 24,
-      "trails": "data/regions/lombardy-trails.js?v=7a1711694946",
+      "trailCount": 26,
+      "trails": "data/regions/lombardy-trails.js?v=ee50e9fd2be1",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -506,7 +509,9 @@
         "altogarda-nasce-formaggio-tombea": "data/trail-details/altogarda-nasce-formaggio-tombea.js?v=ebcd7810299f",
         "iseo-riva-di-solto": "data/trail-details/iseo-riva-di-solto.js?v=caf29749e8bb",
         "iseo-piramidi-zone": "data/trail-details/iseo-piramidi-zone.js?v=dd6bb346a7e0",
-        "camonica-val-brandet": "data/trail-details/camonica-val-brandet.js?v=74071c04c406"
+        "camonica-val-brandet": "data/trail-details/camonica-val-brandet.js?v=74071c04c406",
+        "camonica-rifugio-bozzi": "data/trail-details/camonica-rifugio-bozzi.js?v=35177973b430",
+        "camonica-val-malza": "data/trail-details/camonica-val-malza.js?v=a41fa5921636"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -603,6 +608,22 @@
       "dogRoutes": "dog-friendly-routes.geojson",
       "optional": []
     },
+    "liguria": {
+      "trailCount": 6,
+      "trails": "data/regions/liguria-trails.js?v=4e8de556b029",
+      "details": {
+        "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=134b04a7a826",
+        "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=08a34b3a8311",
+        "liguria-beigua-vara-monte-rama": "data/trail-details/liguria-beigua-vara-monte-rama.js?v=21bfee7774d7",
+        "liguria-av-colle-di-nava-passo-di-prale": "data/trail-details/liguria-av-colle-di-nava-passo-di-prale.js?v=56d83c4a3972",
+        "liguria-genova-righi-trensasco": "data/trail-details/liguria-genova-righi-trensasco.js?v=d70b626d6716",
+        "liguria-arenzano-aguetta-lago-tina": "data/trail-details/liguria-arenzano-aguetta-lago-tina.js?v=35fb0a192522"
+      },
+      "water": "data/regions/liguria-water.geojson",
+      "hutsBars": "data/regions/liguria-huts-bars.geojson",
+      "dogRoutes": "dog-friendly-routes.geojson",
+      "optional": []
+    },
     "tyrol": {
       "trailCount": 23,
       "trails": "data/regions/tyrol-trails.js?v=6df0ae0ae155",
@@ -637,8 +658,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 21,
-      "trails": "data/regions/switzerland-trails.js?v=3b40c3a48158",
+      "trailCount": 22,
+      "trails": "data/regions/switzerland-trails.js?v=7220b34d68e2",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -660,7 +681,8 @@
         "unterengadin-scuol-ftan": "data/trail-details/unterengadin-scuol-ftan.js?v=4bca5bc2a80f",
         "unterengadin-guarda-ardez-hike-between-two-engadin-villages": "data/trail-details/unterengadin-guarda-ardez-hike-between-two-engadin-villages.js?v=fe9d1a5c2a33",
         "unterengadin-s-charl-alp-sesvenna-return": "data/trail-details/unterengadin-s-charl-alp-sesvenna-return.js?v=818d9d9c0dbe",
-        "unterengadin-zernez-brail": "data/trail-details/unterengadin-zernez-brail.js?v=a91c0f27972b"
+        "unterengadin-zernez-brail": "data/trail-details/unterengadin-zernez-brail.js?v=a91c0f27972b",
+        "ascona-locarno-foroglio-calnegia-foroglio": "data/trail-details/ascona-locarno-foroglio-calnegia-foroglio.js?v=82d6b5f20ee2"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1116,6 +1138,9 @@
     "isere-boucle-du-couzon": "frenchalps",
     "isere-le-plateau-de-la-moliere": "frenchalps",
     "isere-le-fort-du-murier": "frenchalps",
+    "hautes-alpes-port-st-pierre": "frenchalps",
+    "hautes-alpes-les-terrassettes": "frenchalps",
+    "hautes-alpes-lac-du-crachet": "frenchalps",
     "lario-brunate-e-le-sue-chiese": "lombardy",
     "lario-pognana-lario-e-le-sculture-simposio": "lombardy",
     "lario-alla-ricerca-di-un-panorama-unico": "lombardy",
@@ -1140,6 +1165,8 @@
     "iseo-riva-di-solto": "lombardy",
     "iseo-piramidi-zone": "lombardy",
     "camonica-val-brandet": "lombardy",
+    "camonica-rifugio-bozzi": "lombardy",
+    "camonica-val-malza": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -1190,6 +1217,12 @@
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
     "veneto-sentiero-dei-roccoli": "veneto",
+    "liguria-beigua-vara-monte-argentea": "liguria",
+    "liguria-beigua-piampaludo-monte-rama": "liguria",
+    "liguria-beigua-vara-monte-rama": "liguria",
+    "liguria-av-colle-di-nava-passo-di-prale": "liguria",
+    "liguria-genova-righi-trensasco": "liguria",
+    "liguria-arenzano-aguetta-lago-tina": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -1233,7 +1266,8 @@
     "unterengadin-scuol-ftan": "switzerland",
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": "switzerland",
     "unterengadin-s-charl-alp-sesvenna-return": "switzerland",
-    "unterengadin-zernez-brail": "switzerland"
+    "unterengadin-zernez-brail": "switzerland",
+    "ascona-locarno-foroglio-calnegia-foroglio": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -1800,6 +1834,18 @@
     "valchiusella-cima-bossola": "cima-bossola-valchiusella",
     "corio-sentiero-del-redio": "sentiero-del-redio-corio",
     "camonica-val-brandet": "val-brandet-sant-antonio-corteno-golgi",
+    "liguria-beigua-vara-monte-argentea": "vara-inferiore-monte-argentea",
+    "liguria-beigua-piampaludo-monte-rama": "piampaludo-monte-rama",
+    "liguria-beigua-vara-monte-rama": "vara-inferiore-monte-rama",
+    "ascona-locarno-foroglio-calnegia-foroglio": "val-calnegia-from-foroglio-and-back",
+    "liguria-av-colle-di-nava-passo-di-prale": "colle-di-nava-passo-di-prale",
+    "hautes-alpes-port-st-pierre": "port-saint-pierre-from-le-sauze-du-lac",
+    "hautes-alpes-les-terrassettes": "les-terrassettes-from-boscodon-abbey",
+    "hautes-alpes-lac-du-crachet": "lac-du-crachet-from-crevoux",
+    "liguria-genova-righi-trensasco": "righi-trensasco",
+    "liguria-arenzano-aguetta-lago-tina": "agueta-lago-della-tina",
+    "camonica-rifugio-bozzi": "rifugio-bozzi-case-di-viso-ponte-di-legno",
+    "camonica-val-malza": "rifugio-val-malza-sant-apollonia-ponte-di-legno",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2367,6 +2413,18 @@
     "cima-bossola-valchiusella": "valchiusella-cima-bossola",
     "sentiero-del-redio-corio": "corio-sentiero-del-redio",
     "val-brandet-sant-antonio-corteno-golgi": "camonica-val-brandet",
+    "vara-inferiore-monte-argentea": "liguria-beigua-vara-monte-argentea",
+    "piampaludo-monte-rama": "liguria-beigua-piampaludo-monte-rama",
+    "vara-inferiore-monte-rama": "liguria-beigua-vara-monte-rama",
+    "val-calnegia-from-foroglio-and-back": "ascona-locarno-foroglio-calnegia-foroglio",
+    "colle-di-nava-passo-di-prale": "liguria-av-colle-di-nava-passo-di-prale",
+    "port-saint-pierre-from-le-sauze-du-lac": "hautes-alpes-port-st-pierre",
+    "les-terrassettes-from-boscodon-abbey": "hautes-alpes-les-terrassettes",
+    "lac-du-crachet-from-crevoux": "hautes-alpes-lac-du-crachet",
+    "righi-trensasco": "liguria-genova-righi-trensasco",
+    "agueta-lago-della-tina": "liguria-arenzano-aguetta-lago-tina",
+    "rifugio-bozzi-case-di-viso-ponte-di-legno": "camonica-rifugio-bozzi",
+    "rifugio-val-malza-sant-apollonia-ponte-di-legno": "camonica-val-malza",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

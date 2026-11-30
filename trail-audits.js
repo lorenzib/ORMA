@@ -10,6 +10,1566 @@
   'use strict';
 
   const audits = {
+    'osm-7548201': {
+      // Correction, 28 November 2026 (not a verification: no photograph of the walk exists within a kilometre; the nearest
+      // are dashcam frames of the SS52 valley road). Every point of the line lies in Lozzo di Cadore, not Auronzo (OSM /
+      // Nominatim at nine points); the CAI Lozzo leaflet starts it at Vara dela Scòla above Lozzo (6.5 km, 650 m).
+      area: 'Lozzo di Cadore',
+      desc: 'A 7.1 km route near Lozzo di Cadore, imported from the OpenStreetMap hiking network (trail 69). Passed automated dog-suitability screening: no via ferrata, ladders, or alpine-grade (T3+) sections on record.'
+    },
+    'osm-11795103': {
+      // Hand verification, 28 November 2026. Figures measured by ORMA (owner, 23 November 2026: no authority publishes a climb
+      // or time). Photo of the Mühlbacher Klause, 811 m from the line, on the owner's decision of 28 November 2026 to accept a
+      // nearby photograph where none was taken on the walk. The 25 October pipeline override (line, photo, text) is folded in
+      // here and deleted, so it no longer overwrites the seal. Place: Rodeneck (Nauders), not Vintl.
+      "area": "Rodengo / Rodeneck",
+      "valley": "Valle Isarco – Eisacktal",
+      "imageIcon": "images/trails/osm-11795103-muehlbacher-klause.jpg",
+      "heroImage": "images/trails/osm-11795103-muehlbacher-klause.jpg",
+      "imageAlt": "The Mühlbacher Klause, a ruined medieval fortress of grey stone towers and walls on the valley floor below the walk, with forested slopes behind.",
+      "imageCredit": "The Mühlbacher Klause",
+      "imageCreditText": "The Mühlbacher Klause by Martin Kraft",
+      "imageCreator": "Martin Kraft",
+      "imageLicence": "CC BY-SA 4.0",
+      "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "imageSourcePage": "https://commons.wikimedia.org/wiki/File:MK41196_M%C3%BChlbacher_Klause.jpg",
+      "imageSourceType": "licensed-source",
+      "path": [
+        [
+          46.794573,
+          11.6880892
+        ],
+        [
+          46.7945773,
+          11.6879534
+        ],
+        [
+          46.7945103,
+          11.6874899
+        ],
+        [
+          46.7944702,
+          11.6871544
+        ],
+        [
+          46.7944101,
+          11.6867622
+        ],
+        [
+          46.794419,
+          11.686471
+        ],
+        [
+          46.794456,
+          11.6860219
+        ],
+        [
+          46.794467,
+          11.6858524
+        ],
+        [
+          46.7944449,
+          11.6856668
+        ],
+        [
+          46.7944118,
+          11.6855216
+        ],
+        [
+          46.7943952,
+          11.6853925
+        ],
+        [
+          46.7943897,
+          11.6852956
+        ],
+        [
+          46.7944173,
+          11.6852069
+        ],
+        [
+          46.794467,
+          11.6851262
+        ],
+        [
+          46.7944947,
+          11.6850697
+        ],
+        [
+          46.7946604,
+          11.6849002
+        ],
+        [
+          46.7947598,
+          11.6848921
+        ],
+        [
+          46.7948538,
+          11.6848921
+        ],
+        [
+          46.7949477,
+          11.6849567
+        ],
+        [
+          46.7951024,
+          11.6850616
+        ],
+        [
+          46.7952681,
+          11.6851988
+        ],
+        [
+          46.7955499,
+          11.6853602
+        ],
+        [
+          46.7957322,
+          11.6854247
+        ],
+        [
+          46.7958537,
+          11.6854974
+        ],
+        [
+          46.7960029,
+          11.6856023
+        ],
+        [
+          46.7961355,
+          11.6857717
+        ],
+        [
+          46.7963123,
+          11.6859654
+        ],
+        [
+          46.7964725,
+          11.6861833
+        ],
+        [
+          46.7965443,
+          11.6863205
+        ],
+        [
+          46.7967377,
+          11.6865142
+        ],
+        [
+          46.7970912,
+          11.6867886
+        ],
+        [
+          46.7975829,
+          11.687192
+        ],
+        [
+          46.797931,
+          11.6874664
+        ],
+        [
+          46.7981409,
+          11.6876601
+        ],
+        [
+          46.7983122,
+          11.6878215
+        ],
+        [
+          46.798392,
+          11.687877
+        ],
+        [
+          46.7985442,
+          11.6879829
+        ],
+        [
+          46.7987596,
+          11.6881927
+        ],
+        [
+          46.7989033,
+          11.6884187
+        ],
+        [
+          46.7990082,
+          11.6885478
+        ],
+        [
+          46.7990856,
+          11.6886527
+        ],
+        [
+          46.7991684,
+          11.688685
+        ],
+        [
+          46.799185,
+          11.6887415
+        ],
+        [
+          46.7991961,
+          11.688798
+        ],
+        [
+          46.7991961,
+          11.6888625
+        ],
+        [
+          46.7992292,
+          11.6889594
+        ],
+        [
+          46.7992679,
+          11.6890562
+        ],
+        [
+          46.7993452,
+          11.6891692
+        ],
+        [
+          46.7994391,
+          11.6892418
+        ],
+        [
+          46.7995496,
+          11.6892822
+        ],
+        [
+          46.7996435,
+          11.6893225
+        ],
+        [
+          46.7997264,
+          11.6893467
+        ],
+        [
+          46.7998313,
+          11.6894597
+        ],
+        [
+          46.7999142,
+          11.6895727
+        ],
+        [
+          46.799975,
+          11.6896856
+        ],
+        [
+          46.8001297,
+          11.6899116
+        ],
+        [
+          46.8004335,
+          11.6903474
+        ],
+        [
+          46.8006821,
+          11.6906379
+        ],
+        [
+          46.8008257,
+          11.6908074
+        ],
+        [
+          46.8010025,
+          11.69088
+        ],
+        [
+          46.8012511,
+          11.6909849
+        ],
+        [
+          46.8013947,
+          11.6910898
+        ],
+        [
+          46.801472,
+          11.6911867
+        ],
+        [
+          46.8015936,
+          11.6912916
+        ],
+        [
+          46.8018366,
+          11.6914852
+        ],
+        [
+          46.8021846,
+          11.6917515
+        ],
+        [
+          46.802389,
+          11.6918403
+        ],
+        [
+          46.8025824,
+          11.6918968
+        ],
+        [
+          46.8030519,
+          11.692147
+        ],
+        [
+          46.8032287,
+          11.6922035
+        ],
+        [
+          46.8033668,
+          11.6922438
+        ],
+        [
+          46.8034938,
+          11.6923164
+        ],
+        [
+          46.8035988,
+          11.6924052
+        ],
+        [
+          46.8036706,
+          11.6924698
+        ],
+        [
+          46.8037534,
+          11.6925182
+        ],
+        [
+          46.8041069,
+          11.6925989
+        ],
+        [
+          46.8042782,
+          11.6926715
+        ],
+        [
+          46.8044549,
+          11.6927684
+        ],
+        [
+          46.8046041,
+          11.6928087
+        ],
+        [
+          46.8047532,
+          11.6927845
+        ],
+        [
+          46.8048527,
+          11.6927199
+        ],
+        [
+          46.8049466,
+          11.6925505
+        ],
+        [
+          46.805057,
+          11.6923568
+        ],
+        [
+          46.8051675,
+          11.6922438
+        ],
+        [
+          46.8052835,
+          11.6921954
+        ],
+        [
+          46.8055763,
+          11.6921793
+        ],
+        [
+          46.8056646,
+          11.6921631
+        ],
+        [
+          46.8058856,
+          11.6920986
+        ],
+        [
+          46.8060955,
+          11.6919856
+        ],
+        [
+          46.8062446,
+          11.6920582
+        ],
+        [
+          46.8063717,
+          11.6921712
+        ],
+        [
+          46.8064435,
+          11.6922761
+        ],
+        [
+          46.8065098,
+          11.6923729
+        ],
+        [
+          46.8065318,
+          11.6924617
+        ],
+        [
+          46.8065484,
+          11.6925505
+        ],
+        [
+          46.806565,
+          11.6926877
+        ],
+        [
+          46.8066092,
+          11.6928571
+        ],
+        [
+          46.8066755,
+          11.6929862
+        ],
+        [
+          46.8067473,
+          11.6930669
+        ],
+        [
+          46.8067804,
+          11.6930992
+        ],
+        [
+          46.8068135,
+          11.6931476
+        ],
+        [
+          46.8068633,
+          11.6931638
+        ],
+        [
+          46.8069019,
+          11.693188
+        ],
+        [
+          46.8069572,
+          11.6932364
+        ],
+        [
+          46.8070069,
+          11.6932687
+        ],
+        [
+          46.8070621,
+          11.693301
+        ],
+        [
+          46.8071173,
+          11.6933817
+        ],
+        [
+          46.807145,
+          11.6934624
+        ],
+        [
+          46.8071505,
+          11.6935673
+        ],
+        [
+          46.8071284,
+          11.6937448
+        ],
+        [
+          46.8070952,
+          11.694108
+        ],
+        [
+          46.8070345,
+          11.6944469
+        ],
+        [
+          46.806924,
+          11.69481
+        ],
+        [
+          46.8068798,
+          11.6949714
+        ],
+        [
+          46.8068577,
+          11.6950763
+        ],
+        [
+          46.8068688,
+          11.6951974
+        ],
+        [
+          46.8068964,
+          11.6952862
+        ],
+        [
+          46.8069516,
+          11.695609
+        ],
+        [
+          46.8069793,
+          11.695843
+        ],
+        [
+          46.8070345,
+          11.696077
+        ],
+        [
+          46.8070787,
+          11.6962546
+        ],
+        [
+          46.8071394,
+          11.6965451
+        ],
+        [
+          46.8071615,
+          11.6967549
+        ],
+        [
+          46.807145,
+          11.6969163
+        ],
+        [
+          46.8071229,
+          11.6970535
+        ],
+        [
+          46.8071008,
+          11.6973359
+        ],
+        [
+          46.8070952,
+          11.6978927
+        ],
+        [
+          46.8071063,
+          11.6981348
+        ],
+        [
+          46.8071284,
+          11.6983447
+        ],
+        [
+          46.8071781,
+          11.6986594
+        ],
+        [
+          46.8072996,
+          11.6989983
+        ],
+        [
+          46.8074211,
+          11.6992969
+        ],
+        [
+          46.807504,
+          11.6995067
+        ],
+        [
+          46.8075592,
+          11.6996681
+        ],
+        [
+          46.8075924,
+          11.699765
+        ],
+        [
+          46.80762,
+          11.6998699
+        ],
+        [
+          46.8076365,
+          11.6999425
+        ],
+        [
+          46.8076586,
+          11.7000555
+        ],
+        [
+          46.8076476,
+          11.7001685
+        ],
+        [
+          46.8076255,
+          11.7002492
+        ],
+        [
+          46.8076089,
+          11.7002895
+        ],
+        [
+          46.8075813,
+          11.7003137
+        ],
+        [
+          46.8075426,
+          11.7003218
+        ],
+        [
+          46.807504,
+          11.7002895
+        ],
+        [
+          46.8074653,
+          11.7002653
+        ],
+        [
+          46.8074156,
+          11.7002492
+        ],
+        [
+          46.8073659,
+          11.7002492
+        ],
+        [
+          46.8073217,
+          11.7002411
+        ],
+        [
+          46.8072444,
+          11.700225
+        ],
+        [
+          46.8072002,
+          11.700233
+        ],
+        [
+          46.8071615,
+          11.700112
+        ],
+        [
+          46.8071063,
+          11.6999264
+        ],
+        [
+          46.8070455,
+          11.699773
+        ],
+        [
+          46.8069295,
+          11.6995874
+        ],
+        [
+          46.806808,
+          11.6993776
+        ],
+        [
+          46.8067417,
+          11.699192
+        ],
+        [
+          46.806636,
+          11.6990199
+        ],
+        [
+          46.8064859,
+          11.6989187
+        ],
+        [
+          46.8064108,
+          11.6988512
+        ],
+        [
+          46.8063357,
+          11.6986909
+        ],
+        [
+          46.8062145,
+          11.6984125
+        ],
+        [
+          46.8060932,
+          11.6981594
+        ],
+        [
+          46.805995,
+          11.6978725
+        ],
+        [
+          46.805943,
+          11.6976869
+        ],
+        [
+          46.8058622,
+          11.6975604
+        ],
+        [
+          46.8057871,
+          11.6974591
+        ],
+        [
+          46.8057409,
+          11.6973916
+        ],
+        [
+          46.8056832,
+          11.6971723
+        ],
+        [
+          46.8056254,
+          11.6968432
+        ],
+        [
+          46.805585,
+          11.6966661
+        ],
+        [
+          46.8055215,
+          11.6964636
+        ],
+        [
+          46.8054522,
+          11.6962864
+        ],
+        [
+          46.8053252,
+          11.6961093
+        ],
+        [
+          46.8052039,
+          11.6960586
+        ],
+        [
+          46.8050711,
+          11.6959911
+        ],
+        [
+          46.8049729,
+          11.6959574
+        ],
+        [
+          46.8048227,
+          11.6958646
+        ],
+        [
+          46.8046899,
+          11.6957633
+        ],
+        [
+          46.804586,
+          11.6956874
+        ],
+        [
+          46.8045051,
+          11.6956115
+        ],
+        [
+          46.8044127,
+          11.6955271
+        ],
+        [
+          46.8043261,
+          11.6955018
+        ],
+        [
+          46.8041817,
+          11.6955693
+        ],
+        [
+          46.8040893,
+          11.6956199
+        ],
+        [
+          46.8039912,
+          11.6956705
+        ],
+        [
+          46.8038064,
+          11.6956959
+        ],
+        [
+          46.8036909,
+          11.6956705
+        ],
+        [
+          46.8035003,
+          11.6955777
+        ],
+        [
+          46.8033328,
+          11.6954428
+        ],
+        [
+          46.8032404,
+          11.6953331
+        ],
+        [
+          46.8031423,
+          11.6951475
+        ],
+        [
+          46.8030903,
+          11.6950547
+        ],
+        [
+          46.8028535,
+          11.69481
+        ],
+        [
+          46.8025243,
+          11.6946075
+        ],
+        [
+          46.8023453,
+          11.6944641
+        ],
+        [
+          46.8022414,
+          11.6943376
+        ],
+        [
+          46.8021663,
+          11.6943207
+        ],
+        [
+          46.8020566,
+          11.6943122
+        ],
+        [
+          46.8019757,
+          11.6942869
+        ],
+        [
+          46.8019006,
+          11.694211
+        ],
+        [
+          46.8018024,
+          11.6939832
+        ],
+        [
+          46.8017043,
+          11.6938482
+        ],
+        [
+          46.8016003,
+          11.693747
+        ],
+        [
+          46.8015021,
+          11.6936457
+        ],
+        [
+          46.8013809,
+          11.6935614
+        ],
+        [
+          46.801248,
+          11.6934939
+        ],
+        [
+          46.8011268,
+          11.6934854
+        ],
+        [
+          46.8010228,
+          11.6934939
+        ],
+        [
+          46.80089,
+          11.6935192
+        ],
+        [
+          46.8008091,
+          11.6935361
+        ],
+        [
+          46.800659,
+          11.6935192
+        ],
+        [
+          46.8004857,
+          11.6933842
+        ],
+        [
+          46.8003009,
+          11.6932661
+        ],
+        [
+          46.8001796,
+          11.6931564
+        ],
+        [
+          46.8001161,
+          11.6930889
+        ],
+        [
+          46.8000583,
+          11.6930214
+        ],
+        [
+          46.7999948,
+          11.6930383
+        ],
+        [
+          46.7999197,
+          11.6930974
+        ],
+        [
+          46.799706,
+          11.6931817
+        ],
+        [
+          46.7994404,
+          11.6934095
+        ],
+        [
+          46.7992209,
+          11.6935783
+        ],
+        [
+          46.7991343,
+          11.6936542
+        ],
+        [
+          46.7991054,
+          11.6937807
+        ],
+        [
+          46.7990361,
+          11.6939242
+        ],
+        [
+          46.7989552,
+          11.6940507
+        ],
+        [
+          46.7987762,
+          11.6943122
+        ],
+        [
+          46.7986722,
+          11.6944388
+        ],
+        [
+          46.7985452,
+          11.6945316
+        ],
+        [
+          46.798447,
+          11.6946244
+        ],
+        [
+          46.7983142,
+          11.6947509
+        ],
+        [
+          46.7982622,
+          11.6949619
+        ],
+        [
+          46.7982737,
+          11.6951475
+        ],
+        [
+          46.7982968,
+          11.6954596
+        ],
+        [
+          46.7982737,
+          11.6956874
+        ],
+        [
+          46.7982449,
+          11.6959068
+        ],
+        [
+          46.7982102,
+          11.6961008
+        ],
+        [
+          46.7981616,
+          11.6962526
+        ],
+        [
+          46.7980977,
+          11.696291
+        ],
+        [
+          46.79805,
+          11.6964782
+        ],
+        [
+          46.7980205,
+          11.6967231
+        ],
+        [
+          46.7979629,
+          11.6969056
+        ],
+        [
+          46.7978988,
+          11.6971312
+        ],
+        [
+          46.7979103,
+          11.6972392
+        ],
+        [
+          46.7979596,
+          11.6974001
+        ],
+        [
+          46.7979794,
+          11.6975897
+        ],
+        [
+          46.7979728,
+          11.6976978
+        ],
+        [
+          46.7979202,
+          11.6979738
+        ],
+        [
+          46.7979169,
+          11.6980603
+        ],
+        [
+          46.7979301,
+          11.6981347
+        ],
+        [
+          46.7978347,
+          11.6981227
+        ],
+        [
+          46.7977904,
+          11.6979498
+        ],
+        [
+          46.7977296,
+          11.6977122
+        ],
+        [
+          46.7976326,
+          11.6975249
+        ],
+        [
+          46.7976063,
+          11.6974289
+        ],
+        [
+          46.7976145,
+          11.6973137
+        ],
+        [
+          46.7977164,
+          11.6970136
+        ],
+        [
+          46.7977164,
+          11.6969464
+        ],
+        [
+          46.7976918,
+          11.6968215
+        ],
+        [
+          46.7974584,
+          11.696255
+        ],
+        [
+          46.7973697,
+          11.6959117
+        ],
+        [
+          46.7973072,
+          11.6957196
+        ],
+        [
+          46.797248,
+          11.6955972
+        ],
+        [
+          46.7971708,
+          11.6953115
+        ],
+        [
+          46.7970706,
+          11.6950138
+        ],
+        [
+          46.7969654,
+          11.6948146
+        ],
+        [
+          46.7969407,
+          11.6946681
+        ],
+        [
+          46.796875,
+          11.6944809
+        ],
+        [
+          46.7968339,
+          11.6941088
+        ],
+        [
+          46.7967731,
+          11.6938615
+        ],
+        [
+          46.7966696,
+          11.693295
+        ],
+        [
+          46.7965989,
+          11.6929133
+        ],
+        [
+          46.7965529,
+          11.692798
+        ],
+        [
+          46.7963704,
+          11.6925148
+        ],
+        [
+          46.7963573,
+          11.6924163
+        ],
+        [
+          46.7963162,
+          11.6923059
+        ],
+        [
+          46.7962669,
+          11.6922243
+        ],
+        [
+          46.7960927,
+          11.6920731
+        ],
+        [
+          46.7960302,
+          11.6920106
+        ],
+        [
+          46.7959711,
+          11.6918594
+        ],
+        [
+          46.7958971,
+          11.6917418
+        ],
+        [
+          46.7957706,
+          11.6916217
+        ],
+        [
+          46.7956966,
+          11.6915497
+        ],
+        [
+          46.7956193,
+          11.6913335
+        ],
+        [
+          46.79546,
+          11.6910624
+        ],
+        [
+          46.7953794,
+          11.690952
+        ],
+        [
+          46.7953268,
+          11.6907911
+        ],
+        [
+          46.7951921,
+          11.6906303
+        ],
+        [
+          46.7951378,
+          11.690515
+        ],
+        [
+          46.7950359,
+          11.6900709
+        ],
+        [
+          46.7949685,
+          11.6898837
+        ],
+        [
+          46.794773,
+          11.6895836
+        ],
+        [
+          46.7947401,
+          11.68955
+        ],
+        [
+          46.7946218,
+          11.689514
+        ],
+        [
+          46.7946053,
+          11.689454
+        ],
+        [
+          46.7945403,
+          11.6890736
+        ],
+        [
+          46.7945988,
+          11.6887403
+        ],
+        [
+          46.7946061,
+          11.6885335
+        ],
+        [
+          46.794594,
+          11.6882492
+        ],
+        [
+          46.794573,
+          11.6880892
+        ],
+        [
+          46.7945359,
+          11.6881175
+        ],
+        [
+          46.7943535,
+          11.6883763
+        ],
+        [
+          46.7942962,
+          11.6884844
+        ],
+        [
+          46.7942529,
+          11.688624
+        ],
+        [
+          46.7942262,
+          11.6887714
+        ],
+        [
+          46.7942182,
+          11.688894
+        ],
+        [
+          46.7942497,
+          11.6893049
+        ],
+        [
+          46.794242,
+          11.6896327
+        ],
+        [
+          46.7942104,
+          11.6897279
+        ],
+        [
+          46.7941545,
+          11.6898966
+        ],
+        [
+          46.7940688,
+          11.6902069
+        ],
+        [
+          46.7940297,
+          11.6903566
+        ],
+        [
+          46.7939496,
+          11.6906152
+        ],
+        [
+          46.7938993,
+          11.690773
+        ],
+        [
+          46.7939408,
+          11.6907439
+        ],
+        [
+          46.7939651,
+          11.6907661
+        ],
+        [
+          46.7939651,
+          11.6908237
+        ],
+        [
+          46.7939495,
+          11.6909008
+        ],
+        [
+          46.7939509,
+          11.6910289
+        ],
+        [
+          46.7939738,
+          11.6911463
+        ],
+        [
+          46.7940158,
+          11.6912439
+        ],
+        [
+          46.7945044,
+          11.6921885
+        ],
+        [
+          46.7945568,
+          11.6923023
+        ],
+        [
+          46.7946087,
+          11.6924441
+        ]
+      ],
+      "lat": 46.794573,
+      "lng": 11.6880892,
+      "distance": 5.3,
+      "elevation": 250,
+      "hours": "2",
+      "elevationProfile": [
+        {
+          "km": 0.0,
+          "elev": 1094
+        },
+        {
+          "km": 0.3,
+          "elev": 1114
+        },
+        {
+          "km": 0.6,
+          "elev": 1110
+        },
+        {
+          "km": 0.9,
+          "elev": 1138
+        },
+        {
+          "km": 1.2,
+          "elev": 1165
+        },
+        {
+          "km": 1.5,
+          "elev": 1173
+        },
+        {
+          "km": 1.8,
+          "elev": 1203
+        },
+        {
+          "km": 2.1,
+          "elev": 1231
+        },
+        {
+          "km": 2.4,
+          "elev": 1251
+        },
+        {
+          "km": 2.7,
+          "elev": 1277
+        },
+        {
+          "km": 3.0,
+          "elev": 1301
+        },
+        {
+          "km": 3.3,
+          "elev": 1294
+        },
+        {
+          "km": 3.6,
+          "elev": 1288
+        },
+        {
+          "km": 3.9,
+          "elev": 1259
+        },
+        {
+          "km": 4.2,
+          "elev": 1216
+        },
+        {
+          "km": 4.5,
+          "elev": 1164
+        },
+        {
+          "km": 4.8,
+          "elev": 1105
+        },
+        {
+          "km": 5.1,
+          "elev": 1076
+        },
+        {
+          "km": 5.3,
+          "elev": 1086
+        }
+      ],
+      "startPoint": {
+        "lat": 46.79447,
+        "lng": 11.69244,
+        "label": "Small car park at the east end of Leitlergasse, Nauders (Rodeneck)"
+      },
+      "routeNumberSource": {
+        "provider": "Autonome Provinz Bozen, hiking-trail register",
+        "name": "Kranterrunde",
+        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425666"
+      },
+      "routeNumberGuidance": {
+        "mode": "landmarks",
+        "start": "Start at the small car park at the east end of Leitlergasse in Nauders and walk 330 m west along the lane to the Leitler farms, where the loop begins.",
+        "sequence": "Up on path 3 through the forest above Leitler, then east on forest tracks with no number past the Hoadershaus and through the Jammertal to the Kranter farm on the Ahnerberg, down the Ahnerbergrunde path to Leitler, and back along Leitlergasse to the car park.",
+        "switches": "At about 1.8 km leave path 3 for the forest track heading east; below the Kranter farm, at about 4 km, take the Ahnerbergrunde path down; at Leitler turn back along Leitlergasse to the car park.",
+        "steps": [
+          {
+            "text": "From the car park, walk 330 m west along Leitlergasse to the Leitler farms and take path 3 up into the forest.",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "After about 1.8 km on path 3, leave it for the forest track heading east, which has no number.",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Follow the forest tracks past the Hoadershaus and through the Jammertal to the Kranter farm on the Ahnerberg, the highest point at about 1,310 m.",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Below the Kranter farm, take the Ahnerbergrunde path down through the forest to Leitler.",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "From Leitler, walk back east along Leitlergasse to the car park.",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "tag": "map",
+            "label": "OpenStreetMap relation 11795103 (Kranterrunde), with paths 3 and 8 and the Ahnerbergrunde",
+            "authority": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/relation/11795103",
+            "reviewedAt": "2026-11-28"
+          },
+          {
+            "tag": "register",
+            "label": "Kranterrunde",
+            "authority": "Autonome Provinz Bozen, hiking-trail register",
+            "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425666",
+            "reviewedAt": "2026-11-23"
+          }
+        ]
+      },
+      "terrainType": "Forest tracks (about 4.4 km), forest paths and village lanes",
+      "terrainRank": 2,
+      "safetyLevel": "caution",
+      "waterSources": [],
+      "curated": true,
+      "tier": "route-audited",
+      "reviewedAt": "2026-11-28",
+      "reviewedBy": "ORMA route audit",
+      "routeAudit": {
+        "photo": "Commons, Martin Kraft, CC BY-SA 4.0: the Mühlbacher Klause on the valley floor below the walk, geotagged 811 m from the line. Not a view of the walk itself: no photograph taken on the walk exists, and the owner accepted a nearby one on 28 November 2026.",
+        "route": "An open line of 5.34 km: a loop from the Leitler farms in Nauders back to Leitler, then 380 m along Leitlergasse to the car park. Every point of the province register’s Kranterrunde (routes-hikingtrails.11425666, 5.17 km, checked 23 November 2026) is within 15 m of it.",
+        "routeNumbers": "No number of its own: path 3 for the first 1.8 km, unnumbered forest tracks to the Kranter farm, the Ahnerbergrunde path down, and paths 3 and 8 along Leitlergasse (OpenStreetMap).",
+        "mapPoints": "Start at the small car park at the east end of Leitlergasse (OSM way 863743554), 21 m from the line; no drinking fountain or hut on the walk.",
+        "elevation": "No official figure. Measured by ORMA from the map: 5.34 km, about 250 m up and down between 1,066 and 1,316 m, 2 h by DIN 33466 (25 m EU-DEM heights every 100 m, 10 m threshold)."
+      },
+      "graduation": {
+        "status": "verified",
+        "required": [
+          "photo",
+          "route",
+          "routeNumbers",
+          "mapPoints",
+          "elevation",
+          "water",
+          "heat",
+          "exposure",
+          "livestock",
+          "surfaceHazards",
+          "access"
+        ],
+        "completed": [
+          "photo",
+          "route",
+          "routeNumbers",
+          "mapPoints",
+          "elevation",
+          "water",
+          "heat",
+          "exposure",
+          "livestock",
+          "surfaceHazards",
+          "access"
+        ],
+        "blockers": {}
+      },
+      "verified": {
+        "categories": [
+          "water",
+          "heat",
+          "exposure",
+          "livestock",
+          "surfaceHazards",
+          "access"
+        ],
+        "sources": [
+          "Autonome Provinz Bozen, hiking-trail register (Open Data Hub): Kranterrunde, routes-hikingtrails.11425666, 5.17 km; every register point within 15 m of the line (checked 23 November 2026)",
+          "Gemeinde Rodeneck publishes no dog regulation, so the national rule applies (Ministry of Health ordinance of 6 August 2013, extended to September 2027): a lead of at most 1.5 m and a muzzle carried",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans): no nature park, Natura 2000 site, biotope or natural monument on the line; 340 m in a landscape protection zone, which carries no dog rule; land cover about 85% forest, 7% farmland and 7% pasture",
+          "OpenStreetMap relation 11795103 and its ways: about 4.4 km of forest and farm track, 0.6 km of path and 0.35 km of village lane; no sac_scale, via ferrata or ladder; no drinking fountain on the line",
+          "Ground heights: EU-DEM 25 m via opentopodata, every 100 m, 10 m threshold; walking time by DIN 33466"
+        ],
+        "date": "2026-11-28"
+      },
+      "shadeCoverage": 85,
+      "heatRisk": "low",
+      "exposure": false,
+      "surfaceHazards": [
+        "Forest and farm tracks used by forestry and farm vehicles",
+        "About 0.7 km on village lanes in Nauders, including the walk back to the car park, with local traffic"
+      ],
+      "shadeDescription": "Mostly shaded: about 85% of the loop runs through spruce and larch forest; only short stretches cross meadow and pasture near the farms.",
+      "terrainDescription": "A forest loop at 1,070–1,320 m above Nauders on wide forest tracks and a forest path, with no exposed or equipped sections. The way down on the Ahnerbergrunde path is steeper than the climb.",
+      "waterDescription": "No drinking fountain or hut on the loop; carry water for your dog.",
+      "dogNotes": "Rodeneck publishes no dog regulation of its own, so the national rule applies: a lead of at most 1.5 m and a muzzle carried. The loop crosses no nature park or Natura 2000 site. About 360 m crosses pasture, where cattle may graze in summer.",
+      "tips": "Park at the small car park at the east end of Leitlergasse in Nauders and walk 330 m west along the lane to the Leitler farms, where path 3 climbs into the forest. Most of the loop is shaded forest track, but there is no water, so carry some for your dog. Keep your dog on a lead of at most 1.5 m and carry a muzzle, give grazing cattle room on the short pasture stretch, and watch for farm and forestry vehicles on the tracks.",
+      "sourceLinks": [
+        {
+          "label": "South Tyrol trail register, Kranterrunde (Open Data Hub)",
+          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425666"
+        },
+        {
+          "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
+          "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
+        },
+        {
+          "label": "Province of Bolzano geoservices, landscape plan layers (WFS)",
+          "url": "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities"
+        },
+        {
+          "label": "OpenStreetMap relation 11795103",
+          "url": "https://www.openstreetmap.org/relation/11795103"
+        }
+      ],
+      "desc": "A forest loop above Nauders in Rodeneck, in the Eisack valley: up on path 3 from the Leitler farms, along forest tracks past the Hoadershaus and through the Jammertal to the Kranter farm on the Ahnerberg, and down the Ahnerbergrunde path. 5.3 km, about 250 m of up and down, about 2 hours, as measured by ORMA (no official figure).\n\nRodeneck publishes no dog regulation of its own, so the national rule applies: a lead of at most 1.5 m and a muzzle carried."
+    },
     'osm-14381570': {
       // Route audit: 17 July 2026. Official route 09 record checked against
       // the stored OSM relation; mapped water coordinates checked against the
@@ -28407,7 +29967,7 @@
       // Hand audit 24 October 2026: line rebuilt on OSM ways along the Combloux tourist office's GPX (9.1 km, 3h30, 498 m); the old
       // line started at the Beauregard lift, 1.7 km from the official start, and missed half the route. Dogs: the route page accepts them
       // on a lead and warns herds may be present; no commune arrêté found; no protected area.
-      "area": "Combloux (with Demi-Quartier)",
+      "area": "Combloux / Demi-Quartier",
       "path": [
         [
           45.88864,
@@ -73520,6 +75080,1140 @@
       ],
       startPoint: { lat: 46.15172, lng: 10.209757, label: "The hamlet of Sant’Antonio, Corteno Golgi, by its church, the published start" },
       desc: "A short walk into the Val Brandet, one of the two valleys of the Valli di Sant’Antonio nature reserve above Corteno Golgi, up the forest road beside the Brandet stream from the hamlet of Sant’Antonio towards the Rifugio Brandet, and back the same way. Turismo Valle Camonica lists 1.8 km one way; there and back it is 3.6 km with 185 m up and down, about 1 h 30."
+    },
+    'liguria-beigua-vara-monte-argentea': {
+      // Hand audit: 21 November 2026, verified on arrival (Liguria batch 1, Beigua park; one way on the park’s page, walked there and back, owner rule of 12 November 2026).
+      // the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website: “Collegamento Alta Via dei Monti Liguri: Vara Inferiore – Monte Argentea”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the park gives only the net gain one way.
+      // Communes: Urbe and Arenzano. Park: Parco naturale regionale del Beigua, lead everywhere in the park. Natura 2000 (EEA): the line crosses the special areas of conservation IT1331402 Beigua – Monte Dente – Gargassa – Pavaglione and IT1331578 Beigua – Turchino. Roads: Via Dano, a quiet lane, about a fifth of the walk; 80 m on the SP40 at the start. OSM marks about 3 km of the walk (out and back) T2 (mountain_hiking): caution line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vara Inferiore (Urbe)",
+      distance: 10,
+      elevation: 414,
+      hours: '3.6',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Beigua park publishes this itinerary one way, from Vara Inferiore to Monte Argentea (5 km, 399 m of climb, 2 h 15), and gives no return. ORMA walks it there and back on the same path: 10 km with 414 m up and 418 m down, measured by ORMA from EU-DEM. The time, about 3 h 35, is measured by ORMA (DIN 33466), not the park’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start by the church of San Giovanni Gualberto and the Albergo Vara in Vara Inferiore, a hamlet of Urbe, the start the park publishes.",
+        "sequence": "Follow the park’s yellow square waymarks (path 663C) along Via Dano, a quiet lane past the little Lago del Tin, then take the path and the stony Bucastrella track up through the woods past the Rocca del Lupo and the Fonte del Lupo spring. Keep on the waymarked path as it climbs to the open ridge and the Alta Via dei Monti Liguri near the Passo Pian di Lerca, and on to Monte Argentea. Come back the same way.",
+        "switches": "Via Dano lane from the church past Lago del Tin; path and Bucastrella track up through the woods past the Rocca del Lupo and the Fonte del Lupo; waymarked path up to the Alta Via near the Passo Pian di Lerca and on to Monte Argentea; back the same way.",
+        "sources": [
+          {
+            "label": "Parco del Beigua, Collegamento Alta Via dei Monti Liguri: Vara Inferiore – Monte Argentea (itinerary page)",
+            "url": "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=4135",
+            "authority": "Ente Parco del Beigua",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path across the open ridge meadows of the Beigua park, on the walk (Superchilum on Wikimedia Commons, CC BY-SA 4.0), 16 June 2019, 3 m from the line.",
+        route: "Official one-way walk of 5 km from The church of San Giovanni Gualberto in Vara Inferiore (Urbe), as the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 10.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church in Vara Inferiore, follow the park’s yellow square waymarks (path 663C) along Via Dano and up the Bucastrella track and path to the Alta Via dei Monti Liguri near the Passo Pian di Lerca and on to Monte Argentea, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5 km, 399 m of climb, 2 h 15 (Parco del Beigua). There and back on the same path: 10 km, 414 m up and 418 m down, between 644 m and 1,042 m on the line; about 3 h 35 measured by ORMA (EU-DEM 25 m, DIN 33466), since the park times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco naturale regionale del Beigua, “Collegamento Alta Via dei Monti Liguri: Vara Inferiore – Monte Argentea” (its itinerary page, with figures and GPX)",
+          "Ente Parco del Beigua, “Perché i cani vanno tenuti al guinzaglio nel Parco del Beigua”: dogs must always be on a lead throughout the regional park (Piano Integrato del Parco, Misure Regolamentari Gestionali art. 27.1.2 f; fines of €1,000–10,000 under LR 28/2009 art. 18 c), and in the linked Natura 2000 sites from 31 March to 31 July",
+          "Natura 2000 (EEA): the line crosses the special areas of conservation IT1331402 Beigua – Monte Dente – Gargassa – Pavaglione and IT1331578 Beigua – Turchino",
+          "Comuni di Urbe and Arenzano: no police or animal regulation with a dog rule was found online, so the park rule and the Italian national rule (a lead of at most 1.5 m in places open to the public and a muzzle carried) apply",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-21'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3 km of the walk, out and back, is a mountain path (T2) with stony, uneven ground: wear proper shoes and watch your dog’s paws","The top of the walk is on the open ridge of the Alta Via dei Monti Liguri: turn back in thunderstorms, strong wind or mist","The first and last kilometre is on Via Dano, a quiet lane open to cars: keep your dog close"],
+      terrainType: "Quiet lane, stony woodland track and mountain path",
+      shadeDescription: "About half in beech, chestnut and pine woods on the climb; the lane and the ridge at the top are open.",
+      terrainDescription: "A climb from Vara Inferiore, a hamlet of Urbe on the inland side of the Beigua park, through the woods on the old Bucastrella track and a waymarked park path to the open ridge of the Alta Via dei Monti Liguri at Monte Argentea, high above the sea at Arenzano.",
+      waterDescription: "No drinking water is mapped on the line (OSM). The Fonte del Lupo spring is beside the track at about km 3 but is not marked as drinking water. The Albergo Vara at the start serves food and drink when open. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Beigua park requires a lead everywhere in the park, all year. Keep your dog close on the lane at the start and on the open ridge.",
+      tips: "Start at the church in Vara Inferiore, above Urbe: 5 km and 399 m of climb one way to Monte Argentea, 2 h 15 as the park lists, and the same way back, about 3 h 35 in all by ORMA’s estimate. On a clear day the ridge looks out over the sea; the park’s 1:25,000 map shows the yellow square waymarks.",
+      sourceLinks: [
+        { label: "Parco del Beigua, Collegamento Alta Via dei Monti Liguri: Vara Inferiore – Monte Argentea", url: "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=4135" },
+        { label: "Parco del Beigua: why dogs must be on a lead in the park (PDF)", url: "https://www.parcobeigua.it/pdf/Perche.cani.guinzaglio.nel.Beigua.pdf" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.465917, lng: 8.608384, label: "The church of San Giovanni Gualberto in Vara Inferiore (Urbe), the published start" },
+      desc: "A walk up from the Beigua hamlet of Vara Inferiore through the woods to the open ridge of the Alta Via dei Monti Liguri at Monte Argentea, and back the same way. The park lists 5 km one way; there and back it is 10 km, about 3 h 35."
+    },
+    'liguria-beigua-piampaludo-monte-rama': {
+      // Hand audit: 21 November 2026, verified on arrival (Liguria batch 1, Beigua park; one way on the park’s page, walked there and back, owner rule of 12 November 2026).
+      // the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website: “Itinerario Piampaludo – Monte Rama”, drawn there and back on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the park gives only the net gain one way.
+      // Communes: Sassello and Cogoleto. Park: Parco naturale regionale del Beigua, lead everywhere in the park. Natura 2000 (EEA): the line crosses the special areas of conservation IT1331402 Beigua – Monte Dente – Gargassa – Pavaglione and IT1331578 Beigua – Turchino. Roads: lanes out of Piampaludo, about a quarter of the walk; 140 m on the SP Urbe–Piampaludo, crossed. OSM marks about 7 km of the walk (out and back) T2 (mountain_hiking): caution line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Piampaludo (Sassello)",
+      distance: 15,
+      elevation: 407,
+      hours: '4.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Beigua park publishes this itinerary one way, from Piampaludo to Monte Rama (7.5 km, 289 m of climb, 2 h 45), and gives no return. ORMA walks it there and back on the same path: 15 km with 407 m up and 407 m down, measured by ORMA from EU-DEM. The time, about 4 h 45, is measured by ORMA (DIN 33466), not the park’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Piampaludo, a village of Sassello on the Beigua plateau, the start the park publishes.",
+        "sequence": "Follow the park’s yellow cross waymarks (path 633) along the village lanes past the Buschiazzi houses and the sports ground, cross the Urbe–Piampaludo road and keep on the quiet lane, then take the path past Moja del Gattun across the plateau. Join the Alta Via dei Monti Liguri at Prato Ferretto and follow the ridge path past Cima Fontanaccia to the summit of Monte Rama. Come back the same way.",
+        "switches": "Village lanes from Piampaludo past Buschiazzi; across the Urbe–Piampaludo road and along the quiet lane; path 633 past Moja del Gattun across the plateau; the Alta Via at Prato Ferretto; ridge path past Cima Fontanaccia to Monte Rama; back the same way.",
+        "sources": [
+          {
+            "label": "Parco del Beigua, Itinerario Piampaludo – Monte Rama (itinerary page)",
+            "url": "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=4161",
+            "authority": "Ente Parco del Beigua",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A river of grey stones across the ridge meadows near Monte Rama, on the walk (Riccardo Ortelli on Wikimedia Commons, CC BY-SA 4.0), 16 June 2019, 1 m from the line.",
+        route: "Official one-way walk of 7.5 km from The village of Piampaludo (Sassello), as the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 43 OSM ways along the published line out and back, 14.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Piampaludo, follow the park’s yellow cross waymarks (path 633) along the lanes and across the plateau to the Alta Via dei Monti Liguri at Prato Ferretto, then along the ridge to the summit of Monte Rama, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 7.5 km, 289 m of climb, 2 h 45 (Parco del Beigua). There and back on the same path: 15 km, 407 m up and 407 m down, between 841 m and 1,129 m on the line; about 4 h 45 measured by ORMA (EU-DEM 25 m, DIN 33466), since the park times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco naturale regionale del Beigua, “Itinerario Piampaludo – Monte Rama” (its itinerary page, with figures and GPX)",
+          "Ente Parco del Beigua, “Perché i cani vanno tenuti al guinzaglio nel Parco del Beigua”: dogs must always be on a lead throughout the regional park (Piano Integrato del Parco, Misure Regolamentari Gestionali art. 27.1.2 f; fines of €1,000–10,000 under LR 28/2009 art. 18 c), and in the linked Natura 2000 sites from 31 March to 31 July",
+          "Natura 2000 (EEA): the line crosses the special areas of conservation IT1331402 Beigua – Monte Dente – Gargassa – Pavaglione and IT1331578 Beigua – Turchino",
+          "Comuni di Sassello and Cogoleto: no police or animal regulation with a dog rule was found online, so the park rule and the Italian national rule (a lead of at most 1.5 m in places open to the public and a muzzle carried) apply",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-21'
+      },
+      shadeCoverage: 51,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 7 km of the walk, out and back, is a mountain path (T2) with stony, uneven ground: wear proper shoes and watch your dog’s paws","The top of the walk is on the open ridge of the Alta Via dei Monti Liguri: turn back in thunderstorms, strong wind or mist","The walk crosses the Urbe–Piampaludo road near the start and follows lanes open to cars for about 2 km each way: keep your dog close"],
+      terrainType: "Village lanes, plateau paths and ridge path",
+      shadeDescription: "About half in pine and beech woods on the plateau; the lanes and the ridge near Monte Rama are open.",
+      terrainDescription: "A long walk from Piampaludo, a village of Sassello on the high inland plateau of the Beigua park, across the plateau on waymarked paths to the Alta Via dei Monti Liguri and along the ridge, past the stone rivers of the Beigua geopark, to the summit of Monte Rama above Cogoleto and the sea.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Bring all the water you and your dog need.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Beigua park requires a lead everywhere in the park, all year. Keep your dog close on the lanes at the start and where the walk crosses the road.",
+      tips: "Start in Piampaludo above Sassello: 7.5 km and 289 m of climb one way to Monte Rama, 2 h 45 as the park lists, and the same way back, about 4 h 45 in all by ORMA’s estimate. Go on a clear day for the view to the sea from the summit; the park’s 1:25,000 map shows the yellow cross waymarks.",
+      sourceLinks: [
+        { label: "Parco del Beigua, Itinerario Piampaludo – Monte Rama", url: "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=4161" },
+        { label: "Parco del Beigua: why dogs must be on a lead in the park (PDF)", url: "https://www.parcobeigua.it/pdf/Perche.cani.guinzaglio.nel.Beigua.pdf" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.467869, lng: 8.579984, label: "The village of Piampaludo (Sassello), the published start" },
+      desc: "A long walk from the Beigua village of Piampaludo across the high plateau and along the ridge of the Alta Via dei Monti Liguri to the summit of Monte Rama, and back the same way. The park lists 7.5 km one way; there and back it is 15 km, about 4 h 45."
+    },
+    'liguria-beigua-vara-monte-rama': {
+      // Hand audit: 21 November 2026, verified on arrival (Liguria batch 1, Beigua park; one way on the park’s page, walked there and back, owner rule of 12 November 2026).
+      // the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website: “Itinerario Vara Inferiore – Monte Rama”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the park gives only the net gain one way.
+      // Communes: Urbe and Cogoleto. Park: Parco naturale regionale del Beigua, lead everywhere in the park. Natura 2000 (EEA): the line crosses the special areas of conservation IT1331402 Beigua – Monte Dente – Gargassa – Pavaglione and IT1331578 Beigua – Turchino. Roads: Via Dano, a quiet lane, about a third of the walk; 60 m on the SP40 at the start. OSM marks about 9 km of the walk (out and back) T2 (mountain_hiking): caution line. The park notes the path was changed from its printed map, so the line follows the park’s current GPX.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vara Inferiore (Urbe)",
+      distance: 13,
+      elevation: 666,
+      hours: '5.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Beigua park publishes this itinerary one way, from Vara Inferiore to Monte Rama (6.5 km, 477 m of climb, 2 h 45), and gives no return. ORMA walks it there and back on the same path: 13 km with 666 m up and 670 m down, measured by ORMA from EU-DEM. The time, about 5 h 15, is measured by ORMA (DIN 33466), not the park’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start by the church of San Giovanni Gualberto in Vara Inferiore, a hamlet of Urbe, the start the park publishes.",
+        "sequence": "Walk along Via Dano, a quiet lane past the little Lago del Tin, then follow the park’s empty yellow diamond waymarks (path 636) on the path and lane beyond it and up the long woodland path to the Piano del Bric Damè. Join the Alta Via dei Monti Liguri there and follow the ridge path past Cima Fontanaccia to the summit of Monte Rama. Come back the same way.",
+        "switches": "Via Dano lane from the church past Lago del Tin; path 636 and the lane beyond; long woodland path up to the Piano del Bric Damè; the Alta Via along the ridge past Cima Fontanaccia to Monte Rama; back the same way.",
+        "sources": [
+          {
+            "label": "Parco del Beigua, Itinerario Vara Inferiore – Monte Rama (itinerary page)",
+            "url": "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=4162",
+            "authority": "Ente Parco del Beigua",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Pines in the long grass of the ridge meadows near Monte Rama, on the walk (BelPatty86 on Wikimedia Commons, CC BY-SA 4.0), 16 June 2019, 1 m from the line.",
+        route: "Official one-way walk of 6.5 km from The church of San Giovanni Gualberto in Vara Inferiore (Urbe), as the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 13.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church in Vara Inferiore, walk along Via Dano, then follow the park’s empty yellow diamond waymarks (path 636) up through the woods to the Alta Via dei Monti Liguri at the Piano del Bric Damè and along the ridge to Monte Rama, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.5 km, 477 m of climb, 2 h 45 (Parco del Beigua). There and back on the same path: 13 km, 666 m up and 670 m down, between 644 m and 1,158 m on the line; about 5 h 15 measured by ORMA (EU-DEM 25 m, DIN 33466), since the park times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco naturale regionale del Beigua, “Itinerario Vara Inferiore – Monte Rama” (its itinerary page, with figures and GPX)",
+          "Ente Parco del Beigua, “Perché i cani vanno tenuti al guinzaglio nel Parco del Beigua”: dogs must always be on a lead throughout the regional park (Piano Integrato del Parco, Misure Regolamentari Gestionali art. 27.1.2 f; fines of €1,000–10,000 under LR 28/2009 art. 18 c), and in the linked Natura 2000 sites from 31 March to 31 July",
+          "Natura 2000 (EEA): the line crosses the special areas of conservation IT1331402 Beigua – Monte Dente – Gargassa – Pavaglione and IT1331578 Beigua – Turchino",
+          "Comuni di Urbe and Cogoleto: no police or animal regulation with a dog rule was found online, so the park rule and the Italian national rule (a lead of at most 1.5 m in places open to the public and a muzzle carried) apply",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-21'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 9 km of the walk, out and back, is a mountain path (T2) with stony, uneven ground: wear proper shoes and watch your dog’s paws","The top of the walk is on the open ridge of the Alta Via dei Monti Liguri: turn back in thunderstorms, strong wind or mist","Via Dano, the lane at the start, is open to cars for about 2 km each way: keep your dog close"],
+      terrainType: "Quiet lane, woodland path and ridge path",
+      shadeDescription: "About half in pine and beech woods on the climb; the lane and the ridge near Monte Rama are open.",
+      terrainDescription: "A steady climb from Vara Inferiore, a hamlet of Urbe on the inland side of the Beigua park, along a quiet lane and up a long woodland path to the Alta Via dei Monti Liguri, then along the open ridge past Cima Fontanaccia to the summit of Monte Rama above Cogoleto and the sea.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Bring all the water you and your dog need.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Beigua park requires a lead everywhere in the park, all year. Keep your dog close on the lane at the start and on the open ridge.",
+      tips: "Start at the church in Vara Inferiore, above Urbe: 6.5 km and 477 m of climb one way to Monte Rama, 2 h 45 as the park lists, and the same way back, about 5 h 15 in all by ORMA’s estimate. The park changed this path from its printed map, so follow the waymarks and the line rather than an old map.",
+      sourceLinks: [
+        { label: "Parco del Beigua, Itinerario Vara Inferiore – Monte Rama", url: "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=4162" },
+        { label: "Parco del Beigua: why dogs must be on a lead in the park (PDF)", url: "https://www.parcobeigua.it/pdf/Perche.cani.guinzaglio.nel.Beigua.pdf" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.465955, lng: 8.608505, label: "The church of San Giovanni Gualberto in Vara Inferiore (Urbe), the published start" },
+      desc: "A climb from the Beigua hamlet of Vara Inferiore through the woods to the Alta Via dei Monti Liguri and along the ridge to the summit of Monte Rama, and back the same way. The park lists 6.5 km one way; there and back it is 13 km, about 5 h 15."
+    },
+    'ascona-locarno-foroglio-calnegia-foroglio': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Ticino batch 1, Switzerland batch 5).
+      // “Foroglio-Calnègia-Foroglio”, published by Ascona-Locarno Tourism, drawn on 18 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from the board’s Outdooractive tour.
+      // Commune (Ticino): Cevio (no ordinance found online; the cantonal lead rule, LCani art. 7 cpv. 4, applies). No park, federal hunting reserve, wildlife rest zone or bird reserve; floodplain inventory 362 and 227. Roads: 110 m of hamlet lane in Foroglio and a 10 m crossing. OSM mountain_hiking (T2) 7.9 km of 8.25 km: caution line. First Ticino walk.
+      // The stored line follows the board’s own Outdooractive tour, 100% each way; it is walked out and back the same way, as the board describes.
+      area: "Foroglio – Puntìd – Gerra – Calnègia (Cevio, Val Bavona)",
+      distance: 8.4,
+      elevation: 466,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from Foroglio up the stone stair beside the waterfall to Puntìd, up Val Calnègia past Gerra to the Calnègia hamlet, and back to Foroglio, as the board publishes it (8.4 km, 466 m up and down, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Take the bus from Bignasco towards San Carlo to Foroglio and start by the information panel at the entrance to the hamlet, the board’s start.",
+        "sequence": "Walk through the hamlet past the Oratorio and the Ristorante La Froda to the foot of the Foroglio waterfall. Climb the steep stone stair beside the falls to Puntìd at about km 1, with its chapel and the old arched bridge, where Val Calnègia opens. Follow the white-red path up the valley through forest, meadows and boulders to the pasture plain of Gerra, then on to the stone farmhouses of Calnègia at about km 4.1, the end of the valley. Come back the same way to Foroglio.",
+        "switches": "Stone stair beside the Foroglio waterfall up to Puntìd; white-red path up Val Calnègia past Gerra to Calnègia; back the same way.",
+        "steps": [
+          {
+            "text": "The information panel at the entrance to Foroglio",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The stone stair beside the waterfall up to Puntìd and the arched bridge",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The white-red path up Val Calnègia past Gerra",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The Calnègia hamlet at the end of the valley",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back the same way to Foroglio",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Ascona-Locarno Tourism, Foroglio-Calnègia-Foroglio (route description)",
+            "url": "https://www.outdooractive.com/en/r/33120527",
+            "authority": "Ascona-Locarno Tourism",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A wooden footbridge over the Calnègia stream, Val Calnègia (Irene Grassi on Wikimedia Commons, CC BY-SA 2.0), 13 July 2014, 15 m from the line.",
+        route: "Official 8.4 km there and back from Foroglio, Val Bavona, as Ascona-Locarno Tourism publishes it; the stored line is drawn on 18 OSM ways along the board’s published line, 8.3 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: from Foroglio climb the stone stair beside the waterfall to Puntìd, follow the white-red path up Val Calnègia past Gerra to the Calnègia hamlet, then come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.1, km 1, km 4.1 (OSM nodes 1345585375, 1666571828, 13883119002).",
+        elevation: "Official 8.4 km, 466 m up and 466 m down, 3:00 h, highest point 1,110 m, lowest 683 m (Ascona-Locarno Tourism, Outdooractive). The stored line follows the board’s own Outdooractive tour."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ascona-Locarno Tourism, Foroglio-Calnègia-Foroglio (its Outdooractive tour)",
+          "Canton Ticino, Legge sui cani (RL 482.300), art. 7 cpv. 4: in places used by the public or by other animals, dogs must always be kept on a lead; the cantonal hunting law (RL 922.110, art. 37) also forbids letting dogs roam. Comune di Cevio: no dog ordinance of its own found online, so the cantonal rule applies",
+          "Federal geodata (map.geo.admin.ch: parks of national importance, federal hunting and bird reserves, wildlife rest zones): none on the line. The line crosses the federal floodplain inventory objects 362 Calnegia and 227 Sonlèrt–Sabbione; no dog clause known for them",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      waterSources: [
+        {
+          "km": 0.1,
+          "lat": 46.3737762,
+          "lng": 8.5468841,
+          "osmId": "node/1345585375",
+          "label": "Lavatoio di Foroglio, drinking water mapped in the hamlet"
+        },
+        {
+          "km": 1,
+          "lat": 46.3694686,
+          "lng": 8.5430561,
+          "osmId": "node/1666571828",
+          "label": "Drinking-water well mapped at Puntìd"
+        },
+        {
+          "km": 4.1,
+          "lat": 46.3559601,
+          "lng": 8.513166,
+          "osmId": "node/13883119002",
+          "label": "Drinking water mapped at Calnègia"
+        }
+      ],
+      shadeCoverage: 81,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 7.9 km of mountain path (T2), about 3.95 km each way, starting with a steep stone stair beside the Foroglio waterfall: rocky and uneven in places, so keep your dog close and watch its footing","Suckler cows and goats graze the Gerra pasture in summer: lead short and go round the herd","Fast, cold mountain streams beside the path: keep your dog out of the current"],
+      terrainType: "Mountain path and stone stair",
+      shadeDescription: "Mostly shaded: about four fifths runs under the mapped forest of the narrow side valley.",
+      terrainDescription: "A walk up from the Val Bavona hamlet of Foroglio, beside its 100 m waterfall, into Val Calnègia, a long green valley between granite walls, past the old rock shelters (splüi) of Puntìd and Gerra to the stone farmhouses of Calnègia, and back the same way.",
+      waterDescription: "Drinking water at the Lavatoio in Foroglio (km 0.1), a well at Puntìd (km 1) and at Calnègia (km 4.1); the Ristorante La Froda in Foroglio opens from April to October.",
+      dogNotes: "Keep your dog on a lead wherever there are people or other animals: Ticino’s dog law requires it, and Cevio publishes no rule of its own online. Never let your dog roam. Suckler cows and goats graze the Gerra pasture in summer. Keep your dog on a short lead, go round the herd, and let go of the lead if the cows come at you. A dog needs its own ticket on Swiss trains and buses.",
+      tips: "Take the bus to Foroglio and walk 8.4 km there and back into Val Calnègia, 466 m up and down, about 3 hours, as the board lists. Best from late spring to autumn; drinking water at Foroglio, Puntìd and Calnègia.",
+      sourceLinks: [
+        { label: "Ascona-Locarno Tourism, Foroglio-Calnègia-Foroglio", url: "https://www.outdooractive.com/en/r/33120527" },
+        { label: "Canton Ticino, Legge sui cani (RL 482.300)", url: "https://lexaris.de/book/version/documentflat/head/268459" },
+        { label: "map.geo.admin.ch, federal protected-area layers", url: "https://map.geo.admin.ch/?layers=ch.bafu.schutzgebiete-paerke_nationaler_bedeutung,ch.bafu.bundesinventare-jagdbanngebiete,ch.bafu.wrz-wildruhezonen_portal,ch.bafu.bundesinventare-auen" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.373471, lng: 8.548194, label: "Foroglio, Val Bavona, the board’s start" },
+      desc: "Up the stone stair beside the Foroglio waterfall into Val Calnègia, a green granite valley with old rock shelters and stone farmhouses, to the Calnègia hamlet and back the same way. The board lists 8.4 km, 466 m up and down, 3 h."
+    },
+    'liguria-av-colle-di-nava-passo-di-prale': {
+      // Hand audit: 28 November 2026, verified on arrival (Liguria batch 2, be active LIGURIA; one way on the board’s page, walked there and back, owner rule of 28 November 2026 for single stages of multi-day routes).
+      // One way on the page: distance and climb are the published one-way figures doubled (up + down); the time is measured by ORMA (DIN 33466).
+      // “AVML Tappa n. 08: Colle di Nava - Passo di Prale”, published by Agenzia Turistica Liguria (La Mia Liguria), drawn there and back on 41 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from the board’s Outdooractive tour.
+      // Communes: Pornassio and Armo, Imperia (no dog rule found online: national rule). No park or Natura 2000 site. Roads: about 5 km of quiet lanes and service roads out and back (43%, under half, including Via Martiri d’Ungheria at Nava); no tertiary or bigger road on the line. OSM marks the paths as hiking (T1). One way on the page; walked there and back (owner rule of 28 November 2026). Monte Carmo (Tappa 13) is held for its photo.
+      // The stored line follows the board’s own Outdooractive tour out and back, 100% of the published line within 25 m.
+      area: "Colle di Nava – San Bernardo d’Armo – Passo di Prale (Pornassio and Armo)",
+      distance: 11.8,
+      elevation: 343,
+      hours: '3.95',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Agenzia Turistica Liguria publishes this stage of the Alta Via dei Monti Liguri one way, from Colle di Nava to the Passo di Prale (5.9 km, 332 m up and 11 m down, 2:02 h). ORMA walks it there and back on the same path as a day walk: 11.8 km with 343 m up and down. The time, about 3 h 55, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Colle di Nava, by the Nava forts on the SS28 between Pieve di Teco and Ormea, the start the board publishes.",
+        "sequence": "Follow the red and white Alta Via (AV) waymarks from Colle di Nava up the lanes to the Colle di San Bernardo d’Armo and the lone San Bernardo chapel, rebuilt in 1947, in its meadow. Carry on along dirt roads through small woods and pasture to the Bocchino di Semola, then round the south-east side of Bric Castagnino to the Passo di Prale, with views towards the sea and the peaks of the upper Val Tanaro. Come back the same way to Colle di Nava.",
+        "switches": "Alta Via (AV) waymarks from Colle di Nava up the lanes to the Colle di San Bernardo d’Armo and the chapel; dirt roads to the Bocchino di Semola; round Bric Castagnino to the Passo di Prale; back the same way.",
+        "steps": [
+          {
+            "text": "Colle di Nava, by the Nava forts",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The lanes up to the Colle di San Bernardo d’Armo",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The San Bernardo chapel in its meadow",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Dirt roads over the Bocchino di Semola and round Bric Castagnino to the Passo di Prale",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back the same way to Colle di Nava",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Agenzia Turistica Liguria (La Mia Liguria), AVML Tappa n. 08: Colle di Nava - Passo di Prale (route description)",
+            "url": "https://www.outdooractive.com/it/r/62676760",
+            "authority": "Agenzia Turistica Liguria (La Mia Liguria)",
+            "tag": "regional tourism agency",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The San Bernardo chapel and its cedar beside the lane, San Bernardo d’Armo (N.Longo on Wikimedia Commons, CC BY-SA 4.0), 1 April 2024, 1 m from the line.",
+        route: "Official one-way stage of 5.9 km from Colle di Nava, as Agenzia Turistica Liguria (La Mia Liguria), the Liguria region’s tourism agency, publishes it on Outdooractive; ORMA walks it there and back on the same path (owner rule of 28 November 2026 for single stages of multi-day routes). The stored line is drawn on 41 OSM ways along the published line out and back, 11.7 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "Alta Via dei Monti Liguri (AV), stage 8, red and white AV waymarks: from Colle di Nava up to the Colle di San Bernardo d’Armo, past the San Bernardo chapel and the Bocchino di Semola to the Passo di Prale, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.9 km, 332 m up and 11 m down, 2:02 h, between 926 m and 1,259 m (Agenzia Turistica Liguria, Outdooractive). There and back on the same path: 11.8 km, 343 m up and 343 m down; about 3 h 57 measured by ORMA (DIN 33466), since the board times the stage one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Agenzia Turistica Liguria (La Mia Liguria), AVML Tappa n. 08: Colle di Nava - Passo di Prale (its Outdooractive tour)",
+          "Comuni di Pornassio and Armo: no dog rule found online, so the Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (OpenStreetMap protected areas and the EEA Natura 2000 layer)",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 5 km of the walk, out and back, is on quiet lanes and farm roads open to cars: keep your dog close there","Little shade: much of the walk crosses open pasture, so avoid hot afternoons and carry water for your dog","At the Passo di Prale turnaround a road passes about 65 m away: keep your dog close at the pass"],
+      terrainType: "Dirt roads, quiet lanes and short paths",
+      shadeDescription: "Mostly open: small woods along the way, but about two thirds of the walk crosses pasture and open dirt roads.",
+      terrainDescription: "A short stage of the Alta Via dei Monti Liguri from the Colle di Nava pass, with its old forts, mostly on easy dirt roads through small woods and pasture past the lone San Bernardo chapel to the Passo di Prale, with views towards the sea and the upper Val Tanaro, and back the same way.",
+      waterDescription: "No drinking water is mapped on the line, and the board says there is nowhere to eat or drink on the way: bring enough water for you and your dog.",
+      dogNotes: "Pornassio and Armo publish no dog rule of their own online, and no park or Natura 2000 site is on the line, so only the Italian national rule applies. There is no water on the way: carry enough for your dog.",
+      tips: "Start at Colle di Nava: 5.9 km one way to the Passo di Prale, 2:02 h as the board lists, and the same way back, about 3 h 55 in all by ORMA’s estimate. In mid-winter check for snow first: the walk tops out at about 1,240 m.",
+      sourceLinks: [
+        { label: "Agenzia Turistica Liguria (La Mia Liguria), AVML Tappa n. 08: Colle di Nava - Passo di Prale", url: "https://www.outdooractive.com/it/r/62676760" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.084807, lng: 7.872978, label: "Colle di Nava, by the Nava forts, the board’s start" },
+      desc: "A stage of the Alta Via dei Monti Liguri from Colle di Nava on easy dirt roads through woods and pasture, past the lone San Bernardo chapel, to the Passo di Prale, and back the same way. The board lists 5.9 km one way; there and back it is 11.8 km with 343 m up and down, about 3 h 55."
+    },
+    'hautes-alpes-port-st-pierre': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 1, French Alps batch 3).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back.
+      // “Port St-Pierre”, published by Communauté de communes de Serre-Ponçon, drawn on 19 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17791 (CD05 aggregator), public page alpesrando.net.
+      // Commune: Le Sauze-du-Lac (no dog order found online; the 1955 national order is off-path only, so no dog line). No park, reserve or Natura 2000 site. Roads: 960 m of village streets and service lanes out and back (21%), no tertiary or bigger road. No sac_scale on the line. Geotrek "Aller-retour": the published figures include the return.
+      // The stored line follows the board’s own Geotrek line, 100% each way; it is walked out and back the same way, as the board publishes it.
+      area: "Le Sauze-du-Lac – Pied de Vière – Port Saint-Pierre (Serre-Ponçon lake)",
+      distance: 4.7,
+      elevation: 271,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the belvédère car park at Le Sauze-du-Lac through the village and down through the pines to the cove of Port Saint-Pierre on the Serre-Ponçon lake, and back up, as the board publishes it (4.7 km, 271 m up and down, 1:30 h). All the climbing comes on the way back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the belvédère car park on the left of the road at the entrance to Le Sauze-du-Lac, the board’s start.",
+        "sequence": "From the car park take the road on the left into the village. At the fountain take the street on the right and follow the Chemin des Amoureux, then go down on the left to Pied de Vière. At the bottom of the descent take the path on the right signed for the Plage de Port St-Pierre. At the next junction, by the small wooden steps, go straight on, to the left of the wooden table. Carry on down, and where you meet a track turn right to the shore and picnic area of Port Saint-Pierre. Come back up the same way to the belvédère.",
+        "switches": "Left into the village; right at the fountain along the Chemin des Amoureux; left down to Pied de Vière; right on the path signed Plage de Port St-Pierre; straight on at the wooden steps; right at the track to the shore; back the same way.",
+        "steps": [
+          {
+            "text": "The belvédère car park at the entrance to Le Sauze-du-Lac",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Right at the village fountain along the Chemin des Amoureux",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Down on the left to Pied de Vière",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The path signed Plage de Port St-Pierre, straight on at the wooden steps",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Right at the track to the shore of Port Saint-Pierre",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back up the same way to the belvédère",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Communauté de communes de Serre-Ponçon, Port St-Pierre (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17791",
+            "authority": "Communauté de communes de Serre-Ponçon",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Serre-Ponçon lake from the belvédère at Le Sauze-du-Lac (Pierre Goiffon on Wikimedia Commons, CC BY-SA 4.0), 22 October 2017, 6 m from the line.",
+        route: "Official 4.7 km there and back from Belvédère car park, Le Sauze-du-Lac, as Communauté de communes de Serre-Ponçon publishes it; the stored line is drawn on 19 OSM ways along the board’s published line, 4.6 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: from the belvédère car park through Le Sauze-du-Lac by the fountain and the Chemin des Amoureux down to Pied de Vière, then the path signed for the Plage de Port St-Pierre down to the lake, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.7 km there and back, 271 m up and 270 m down, 1:30 h, Facile, between 782 m and 1,044 m (Communauté de communes de Serre-Ponçon, Geotrek record 17791 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes de Serre-Ponçon, Port St-Pierre (Hautes-Alpes Rando, Geotrek record 17791)",
+          "Commune of Le Sauze-du-Lac: no dog order found online (searched 28 November 2026). The national order of 16 March 1955 on straying dogs concerns woods and fields off the paths only, so it sets no rule for the walk itself (owner rule: off-path rules are not walk rules)",
+          "IGN Géoplateforme protected-area layers (PatriNat: national parks, nature reserves, biotope orders, biological reserves, Natura 2000): none on the line",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 24,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 1 km of the walk, out and back, is on the streets and lanes of Le Sauze-du-Lac: keep your dog close there","All 271 m of climbing comes on the way back, up from the lake with little shade: avoid hot afternoons and carry water for your dog","Port Saint-Pierre is a bathing cove: keep your dog close by swimmers and picnics on the shore"],
+      terrainType: "Village lanes and stony paths",
+      shadeDescription: "Mostly open: about a quarter of the walk is under pines on the way down to the lake; the village and the dry slopes are in the sun.",
+      terrainDescription: "A short walk from the hilltop village of Le Sauze-du-Lac, with its belvédère over the Serre-Ponçon lake, down a balcony path over dry grassland and through the pines to the quiet cove of Port Saint-Pierre, and back up the same way.",
+      waterDescription: "No drinking water is mapped on the line: bring enough for you and your dog, above all for the climb back from the lake.",
+      dogNotes: "There is no drinking water on the way and the whole climb comes on the way back, often in full sun: carry plenty of water for your dog. On the shore at Port Saint-Pierre, keep your dog close by swimmers and picnics.",
+      tips: "Park at the belvédère car park at the entrance to Le Sauze-du-Lac: 4.7 km there and back, 271 m up and down, about 1 h 30 as the board lists. The climb comes on the way back, so keep water and energy for it; closed shoes are recommended. Best in spring and autumn.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Port St-Pierre (Communauté de communes de Serre-Ponçon)", url: "https://www.alpesrando.net/trek/17791" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.478323, lng: 6.312576, label: "Belvédère car park, Le Sauze-du-Lac, the board’s start" },
+      desc: "From the belvédère at Le Sauze-du-Lac through the village and down through the pines to the quiet cove of Port Saint-Pierre on the Serre-Ponçon lake, and back up the same way. The board lists 4.7 km there and back, 271 m up and down, 1 h 30."
+    },
+    'hautes-alpes-les-terrassettes': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 1, French Alps batch 3).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back.
+      // “Les Terrassettes”, published by Communauté de communes de Serre-Ponçon, drawn on 23 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17781 (CD05 aggregator), public page alpesrando.net.
+      // Commune: Crots (no dog order found online; the 1955 national order is off-path only, so no dog line). Écrins aire d’adhésion and the N2000 SIC Bois de Morgon – Forêt de Boscodon – Bragousse (no walker rule). Roads: 90 m unclassified at the abbey, 20 m near a tertiary road, a short forest-road stretch near Grand Clot. OSM mountain_hiking (T2) 4.5 km of 5.95 km: caution line. The page warns of the Colombier torrent ford in flood, with a bridge higher up. Geotrek "Aller-retour": the published figures include the return.
+      // The stored line follows the board’s own Geotrek line, 100% of it within 25 m and 99.7% the other way; it is walked out and back the same way, as the board publishes it.
+      area: "Boscodon Abbey – Les Terrassettes – Les Preis – Grand Clot (Crots, Boscodon forest)",
+      distance: 5.8,
+      elevation: 506,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from Boscodon Abbey across the Colombier torrent and up through the Boscodon forest, past the terraces and ruined farms of Les Terrassettes and Les Preis, to the Grand Clot car park, and back to the abbey, as the board publishes it (5.8 km, 506 m up and down, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Boscodon Abbey car park, signed from the N94 between Embrun and Savines-le-Lac, the board’s start.",
+        "sequence": "From the car park walk past Boscodon Abbey and straight on, then turn left onto the path. Cross the Colombier torrent and take the left-hand path; a little higher turn right over the earth bank, and at the top of that climb take the path on the right. Cross a stream and a few hundred metres on take the path on the left, along the stone wall and up beside the stream on your left. At the next junction go right between the stone walls; at the crossroads turn left for Les Terrassettes to the ruined farmhouses. At the ruins go left, then right at the abandoned houses, and straight on at the next junction to the forest road. Turn left along it, then right at the rock into the forest; at the junction go left to the ruined house at Les Preis. Follow the low walls, go straight across the track and just after turn left to the Grand Clot car park. Come back the same way to the abbey.",
+        "switches": "Past the abbey and left onto the path; across the Colombier torrent, left; right over the earth bank, then right; left after the stream, along the stone wall; right between the walls; left at the crossroads for Les Terrassettes; left at the ruins, right at the abandoned houses; left on the forest road, right at the rock; left to Les Preis; left to the Grand Clot car park; back the same way.",
+        "steps": [
+          {
+            "text": "The Boscodon Abbey car park",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Across the Colombier torrent (in flood, use the bridge higher up)",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Along the stone wall and up beside the stream",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Left at the crossroads for Les Terrassettes and the ruined farms",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Left on the forest road, then right at the rock to Les Preis",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The Grand Clot car park below the Pic de Morgon",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back the same way to the abbey",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Communauté de communes de Serre-Ponçon, Les Terrassettes (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17781",
+            "authority": "Communauté de communes de Serre-Ponçon",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path past Boscodon Abbey at the start (Benoît Prieur on Wikimedia Commons, CC0), 23 May 2021, 2 m from the line.",
+        route: "Official 5.8 km there and back from Boscodon Abbey car park, Crots, as Communauté de communes de Serre-Ponçon publishes it; the stored line is drawn on 23 OSM ways along the board’s published line, 6 km, with 100% of the board’s line within 25 m of it and 99.7% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: from Boscodon Abbey across the Colombier torrent, up through the forest to Les Terrassettes (signed), Les Preis and the Grand Clot car park, then back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.1, km 1.3 (OSM nodes 13119016778, 13118943772).",
+        elevation: "Official 5.8 km there and back, 506 m up and 507 m down, 3:00 h, Moyen, between 1,146 m and 1,639 m (Communauté de communes de Serre-Ponçon, Geotrek record 17781 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes de Serre-Ponçon, Les Terrassettes (Hautes-Alpes Rando, Geotrek record 17781)",
+          "Commune of Crots: no dog order found online (searched 28 November 2026); the abbey’s own no-dogs rule covers its buildings, not the paths. The national order of 16 March 1955 on straying dogs concerns woods and fields off the paths only, so it sets no rule for the walk itself (owner rule: off-path rules are not walk rules)",
+          "IGN Géoplateforme protected-area layers (PatriNat): the line lies in the outer area (aire d’adhésion) of the Écrins National Park, which has no dog rule, and partly in the Natura 2000 site Bois de Morgon – Forêt de Boscodon – Bragousse; no national park core, nature reserve or biotope order",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      waterSources: [
+        {
+          "km": 0.1,
+          "lat": 44.500355,
+          "lng": 6.4553297,
+          "osmId": "node/13119016778",
+          "label": "Drinking water mapped by Boscodon Abbey"
+        },
+        {
+          "km": 1.3,
+          "lat": 44.5013668,
+          "lng": 6.4460104,
+          "osmId": "node/13118943772",
+          "label": "Drinking water mapped in the Boscodon forest"
+        }
+      ],
+      shadeCoverage: 93,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.5 km of mountain path (T2), about 2.3 km each way: stony and steep in places, so keep your dog close and watch its footing","The path fords the Colombier torrent near the start: in flood don’t cross there, use the bridge higher up, as the board advises","Cows or sheep may graze the meadows near Grand Clot: keep your dog close and go round the herd","The Grand Clot car park, where you turn back, is on a forest road open to cars: keep your dog close there"],
+      terrainType: "Forest paths and tracks",
+      shadeDescription: "Almost all in shade: nine tenths of the walk runs under the mapped Boscodon forest; only the meadows at Grand Clot are open.",
+      terrainDescription: "A forest walk from the Romanesque Boscodon Abbey across the Colombier torrent and up through the Boscodon forest, labelled an exceptional forest, past springs, old farm terraces and ruined farmhouses to the wooded meadows of Grand Clot, with a view of the Pic de Morgon, and back the same way.",
+      waterDescription: "Drinking water is mapped by Boscodon Abbey at the start (km 0.1) and in the forest at about km 1.3; the walk also passes springs and streams.",
+      dogNotes: "Drinking water by the abbey at the start and at about km 1.3. Cows or sheep may graze the meadows near Grand Clot: keep your dog close and calm and go round the herd. In flood, cross the Colombier torrent by the bridge higher up.",
+      tips: "Park at the Boscodon Abbey car park, signed from the N94 between Embrun and Savines-le-Lac: 5.8 km there and back, 506 m up and down, about 3 h as the board lists. Best from late spring to autumn; after heavy rain, cross the Colombier torrent by the bridge higher up.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Les Terrassettes (Communauté de communes de Serre-Ponçon)", url: "https://www.alpesrando.net/trek/17781" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.499588, lng: 6.456071, label: "Boscodon Abbey car park, Crots, the board’s start" },
+      desc: "From Boscodon Abbey across the Colombier torrent and up through the Boscodon forest past springs, old terraces and ruined farms to the Grand Clot meadows below the Pic de Morgon, and back the same way. The board lists 5.8 km there and back, 506 m up and down, 3 h."
+    },
+    'hautes-alpes-lac-du-crachet': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 1, French Alps batch 3).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back.
+      // “Lac du Crachet”, published by Communauté de communes de Serre-Ponçon, drawn on 15 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17706 (CD05 aggregator), public page alpesrando.net.
+      // Commune: Crévoux (no dog order found online; the 1955 national order is off-path only, so no dog line). N2000 SIC Steppique Durancien et Queyrassin on part of the line (no walker rule). Roads: 80 m of service road at La Chalp. OSM mountain_hiking (T2) 6.0 km of 7.14 km: caution line. The page says the shallow lake often dries out in hot summers (visit in July). Geotrek "Aller-retour": the published figures include the return.
+      // The stored line follows the board’s own Geotrek line, 100% each way; it is walked out and back the same way, as the board publishes it.
+      area: "La Chalp – Crachet torrent – Lac du Crachet (Crévoux)",
+      distance: 7.2,
+      elevation: 584,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the hamlet of La Chalp above Crévoux up beside the Crachet torrent, out of the larches and past the shepherd’s hut, to the Lac du Crachet, and back to La Chalp, as the board publishes it (7.2 km, 584 m up and down, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the left at the far end of the hamlet of La Chalp, above Crévoux, the board’s start.",
+        "sequence": "From the car park take the path on the right after the earth mound and follow the signs for the Lac du Crachet. Higher up, in the forest, the path runs beside the Crachet torrent. Near the shepherd’s hut take the path on the right along the stream up to the lake. Come back the same way to La Chalp.",
+        "switches": "Path on the right after the earth mound, signed Lac du Crachet; beside the Crachet torrent through the forest; right near the shepherd’s hut along the stream to the lake; back the same way.",
+        "steps": [
+          {
+            "text": "The car park at the far end of La Chalp",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The path on the right after the earth mound, signed Lac du Crachet",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Up through the forest beside the Crachet torrent",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Right near the shepherd’s hut, along the stream to the lake",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back the same way to La Chalp",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Communauté de communes de Serre-Ponçon, Lac du Crachet (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17706",
+            "authority": "Communauté de communes de Serre-Ponçon",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path beside the Crachet torrent below the lake (etrimaille on Mapillary, CC BY-SA 4.0), 22 June 2019, 3 m from the line.",
+        route: "Official 7.2 km there and back from La Chalp, above Crévoux, as Communauté de communes de Serre-Ponçon publishes it; the stored line is drawn on 15 OSM ways along the board’s published line, 7.1 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: the path signed for the Lac du Crachet from La Chalp, beside the Crachet torrent and past the shepherd’s hut to the lake, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.2 km there and back, 584 m up and down, 4:00 h, Moyen, between 1,666 m and 2,248 m (Communauté de communes de Serre-Ponçon, Geotrek record 17706 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes de Serre-Ponçon, Lac du Crachet (Hautes-Alpes Rando, Geotrek record 17706)",
+          "Commune of Crévoux: no dog order found online (searched 28 November 2026). The national order of 16 March 1955 on straying dogs concerns woods and fields off the paths only, so it sets no rule for the walk itself (owner rule: off-path rules are not walk rules)",
+          "IGN Géoplateforme protected-area layers (PatriNat): part of the line lies in the Natura 2000 site Steppique Durancien et Queyrassin; no national park, nature reserve or biotope order",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 8,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 6 km of mountain path (T2), about 3 km each way, steep and stony up to about 2,250 m: keep your dog close and watch its footing","Sheep graze the high pastures in summer, often with guard dogs (patous): keep your dog close, go round the flock and keep away from the guard dogs","Little shade above the larches: start early on hot days and carry water for your dog","The Crachet torrent runs beside the path: keep your dog out of the current"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open: only the first stretch climbs through larches; above them the path crosses open pasture and scree.",
+      terrainDescription: "A steady climb from the hamlet of La Chalp above Crévoux, out of the larches beside the Crachet torrent into open high pasture, to a small, clear, shallow lake in a natural cirque at about 2,250 m, and back the same way. The lake often dries out in hot summers.",
+      waterDescription: "No drinking water is mapped on the line. The Crachet torrent runs beside the path and the shallow lake often dries out in hot summers: carry enough water for you and your dog.",
+      dogNotes: "No drinking water on the way: carry enough for your dog. Sheep graze the high pastures in summer with guard dogs (patous): keep your dog close and calm and go round the flock.",
+      tips: "Park on the left at the far end of La Chalp, above Crévoux: 7.2 km there and back, 584 m up and down, about 4 h as the board lists. Go in July, as the board advises: the shallow lake often dries out by August in hot summers.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Lac du Crachet (Communauté de communes de Serre-Ponçon)", url: "https://www.alpesrando.net/trek/17706" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.546624, lng: 6.631838, label: "La Chalp, above Crévoux, the board’s start" },
+      desc: "Up the Crachet torrent from the hamlet of La Chalp above Crévoux, out of the larches into high pasture, to a small, shallow lake in a cirque at about 2,250 m, and back the same way. The board lists 7.2 km there and back, 584 m up and down, 4 h; the lake often dries out in hot summers."
+    },
+    'liguria-genova-righi-trensasco': {
+      // Hand audit: 28 November 2026, verified on arrival (Liguria batch 3, CAI Sampierdarena on Outdooractive).
+      // Published there and back: the board’s distance, climb and time already include the way back.
+      // “Righi - Trensasco”, published by CAI Sampierdarena, drawn on 17 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from the board’s Outdooractive tour.
+      // Communes: Genova (Righi) and Sant’Olcese (Trensasco). Dogs: Genoa’s animal regulation, art. 18, requires a lead in places open to the public, parks and green areas (DCC 6/2011, amended DCC 49/2019); Sant’Olcese has no rule online. No park or Natura 2000 site (OSM; the EEA service timed out on 28 Nov). Roads: Via del Peralto and Via delle Baracche, about 620 m (6%); the SP80 is crossed (10 m); no tertiary road. OSM gives no T grade (T1). Published there and back; the line is 99% walked twice, as the board draws it. High point 444 m: a winter walk.
+      // The stored line follows the board’s own Outdooractive tour out and back, 100% each way.
+      area: "Righi – Sentiero dell’Acquedotto – Trensasco (Genova and Sant’Olcese)",
+      distance: 10.2,
+      elevation: 221,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI Sampierdarena publishes this walk there and back, from the Righi along the aqueduct path to Trensasco and back the same way: 10.2 km, 221 m up and 223 m down, 3:35 h. These are the board’s own figures for the whole walk.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Righi, high above Genoa, the start the board publishes; the Zecca–Righi funicular climbs there from the city.",
+        "sequence": "From the Righi follow Via del Peralto and then Via delle Baracche, quiet lanes that turn to gravel, up to the Sentiero dell’Acquedotto. Follow the aqueduct path along the hillside above Val Bisagno, with views over the city, to Trensasco. Come back the same way to the Righi.",
+        "switches": "Via del Peralto and Via delle Baracche from the Righi; the Sentiero dell’Acquedotto along the hillside to Trensasco; back the same way.",
+        "steps": [
+          {
+            "text": "The Righi, above Genoa",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Via del Peralto and Via delle Baracche up to the aqueduct path",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The Sentiero dell’Acquedotto along the hillside above Val Bisagno",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Trensasco",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back the same way to the Righi",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "CAI Sampierdarena, Righi - Trensasco (route description)",
+            "url": "https://www.outdooractive.com/it/r/47871935",
+            "authority": "CAI Sampierdarena",
+            "tag": "walking club",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The aqueduct path between the Righi and Trensasco, in January (cropped from a panorama) (Sidvics on Wikimedia Commons, CC BY-SA 4.0), 14 January 2018, 7 m from the line.",
+        route: "Official walk there and back of 10.2 km from the Righi, as CAI Sampierdarena publishes it on Outdooractive. The stored line is drawn out and back on 17 OSM ways along the published line, 10.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "No single route number covers the walk: from the Righi on Via del Peralto and Via delle Baracche, then the Sentiero dell’Acquedotto, the path along the old aqueduct, to Trensasco, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official there and back: 10.2 km, 221 m up and 223 m down, 3:35 h, between 356 m and 444 m (CAI Sampierdarena, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sampierdarena, Righi - Trensasco (its Outdooractive tour)",
+          "Comune di Genova, Regolamento per la tutela e il benessere degli animali (DCC 6/2011, amended by DCC 49/2019), art. 18: dogs must always be on a lead in urban areas, in places open to the public and in parks and green areas, with a muzzle carried",
+          "Comune di Sant’Olcese, at the Trensasco end: no dog rule found online",
+          "No park, reserve or Natura 2000 site on the line (OpenStreetMap protected areas)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Near the Righi the walk follows Via del Peralto and Via delle Baracche, quiet lanes open to cars, for about 600 m out and back: keep your dog close there","The walk crosses the SP80 road: keep your dog close at the crossing","Little shade: about two thirds of the walk is on the open hillside, so avoid hot summer middays and carry water for your dog"],
+      terrainType: "Wide dirt path, gravel track and quiet lanes",
+      shadeDescription: "Mostly open: some pines and scrub along the hillside, but about two thirds of the walk has no shade.",
+      terrainDescription: "An easy, almost level walk from the Righi, high above Genoa, along the Sentiero dell’Acquedotto, a wide dirt path that follows the old aqueduct round the hillside above Val Bisagno to Trensasco, with views over the city and the forts on the ridges, and back the same way.",
+      waterDescription: "No drinking water is mapped on the line: bring enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: Genoa’s animal regulation requires a lead in all places open to the public, including parks and green areas, and a muzzle carried. Sant’Olcese, at the Trensasco end, publishes no dog rule of its own online. Keep your dog close on the lanes near the Righi and at the road crossing.",
+      tips: "Start at the Righi, which the Zecca–Righi funicular reaches from the city centre. The walk is 10.2 km there and back, 3:35 h as the board lists, and almost level. At 444 m at most it is good in winter too; in summer go early or late, as most of the path is open.",
+      sourceLinks: [
+        { label: "CAI Sampierdarena, Righi - Trensasco", url: "https://www.outdooractive.com/it/r/47871935" },
+        { label: "Comune di Genova: Regolamento per la tutela e il benessere degli animali, art. 18 (PDF)", url: "https://smart.comune.genova.it/system/files/regolamenti/reg_tutela_animali_con_link-lrv-DCC-49-2019.pdf" },
+        { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.433848, lng: 8.932596, label: "The Righi above Genoa, the board’s start" },
+      desc: "An easy, almost level walk from the Righi above Genoa along the old aqueduct path, with wide views over the city and the hills, to Trensasco, and back the same way. The board lists 10.2 km there and back, 221 m of climb and 3:35 h."
+    },
+    'liguria-arenzano-aguetta-lago-tina': {
+      // Hand audit: 28 November 2026, verified on arrival (Liguria batch 3, CAI Sampierdarena on Outdooractive).
+      // A loop on a stem with three short side trips, as the board draws it: the distance, climb and time are the board’s own for the whole walk.
+      // “24 feb 2019 Aguetta lago Tinna”, published by CAI Sampierdarena, drawn on 29 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from the board’s Outdooractive tour.
+      // Commune: Arenzano. Park: Parco naturale regionale del Beigua (45 of 63 samples), lead everywhere in the park; Natura 2000 IT1331402 and IT1331578 (OSM). Roads: Via Pecorara, a tertiary road, 210 m at the start and end; no lanes. OSM marks about 6.1 km T2 (mountain_hiking): caution line. The board’s line walks the stem from Agueta and three side trips twice (34%): walkedTwice and sideTrips. High point 501 m: a winter walk. Photo without a geotag of the Lago della Tina, 16 m from the line (owner rule of 28 November 2026). Its twin 805602824 (Arenzano Pian del Curlo – lago Tina) is held as a duplicate.
+      // The stored line follows the board’s own Outdooractive tour, 100% each way, with the stem and side trips the board itself walks twice.
+      area: "Agueta – Passo Gua – Lago della Tina – I Ruggi (Arenzano)",
+      distance: 10,
+      elevation: 339,
+      hours: '3.63',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Agueta above Arenzano, as CAI Sampierdarena publishes and draws it: 10 km, 339 m up and 337 m down, 3:38 h. The first 1.4 km, from Agueta up towards Passo Gua, is walked back at the end, and three short side trips go out and back on the same path: to the Lago della Tina, towards the Sambuco hut and to Cianella.",
+      sideTrips: [{"km":3.56,"note":"Down to the Lago della Tina and back, about 80 m each way, as the board’s own line goes."},{"km":4.23,"note":"Out towards the Sambuco hut and back, about 225 m each way, the side trip the board’s page recommends."},{"km":7.69,"note":"Out to Cianella, by the Cianelli hut, and back, about 120 m each way, as the board’s own line goes."}],
+      walkedTwice: [
+        { from: 0.01, to: 1.37, note: "Out from Agueta on park path 119 towards Passo Gua, as the board’s own line goes." },
+        { from: 8.6, to: 9.96, note: "Back down path 119 from Passo Gua to Agueta the same way, as the board’s own line does." }
+      ],
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Agueta, a hamlet above Arenzano on Via Pecorara, the start the board publishes.",
+        "sequence": "Follow park path 119 (a red T on red and white) from Agueta up past Passo Gua to the Lago della Tina, a deep rock pool below a waterfall, and take the short path down to it. Carry on on path C5 and take the side path towards the Sambuco hut, then come back to the junction. Turn back on path 122 (red C2) through I Ruggi and over the Ponte dei Ruggi, then along the track past Cianella, where a short side path leads to the Cianelli hut, to Passo Gua. From there walk back down path 119 the way you came to Agueta.",
+        "switches": "Path 119 (red T) from Agueta past Passo Gua to the Lago della Tina; path C5 and the side path towards the Sambuco hut; path 122 (red C2) through I Ruggi and over the Ponte dei Ruggi, then the track past Cianella to Passo Gua; path 119 back down to Agueta.",
+        "steps": [
+          {
+            "text": "Agueta, above Arenzano",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Path 119 (red T) up past Passo Gua",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The Lago della Tina, a rock pool below a waterfall",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Path C5 and the side trip towards the Sambuco hut",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Path 122 (red C2) through I Ruggi and over the Ponte dei Ruggi",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The track past Cianella and the Cianelli hut to Passo Gua",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Path 119 back down to Agueta",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "CAI Sampierdarena, 24 feb 2019 Aguetta lago Tinna (route description)",
+            "url": "https://www.outdooractive.com/it/r/47872138",
+            "authority": "CAI Sampierdarena",
+            "tag": "walking club",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The waterfall and pool of the Lago della Tina, in January (Mhiv on Wikimedia Commons, CC BY-SA 4.0), 5 January 2017. The photo has no geotag; it shows the Lago della Tina, which the board’s page names and OpenStreetMap places 16 m from the line (owner rule of 28 November 2026 for photos of a named point on the line).",
+        route: "Official loop of 10 km from Agueta above Arenzano, as CAI Sampierdarena publishes it on Outdooractive. The stored line is drawn on 29 OSM ways along the published line, 10 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line. Where the board’s own line walks a stretch twice (the stem from Agueta and three short side trips, 34% of the line), ours does too (walkedTwice, owner rule of 6 November 2026).",
+        routeNumbers: "Beigua park paths: 119 (red T) from Agueta past Passo Gua to the Lago della Tina; C5 towards the Sambuco hut; 122 (red C2) back through I Ruggi to Passo Gua; then 119 back down to Agueta.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 10 km, 339 m up and 337 m down, 3:38 h, between 235 m and 501 m (CAI Sampierdarena, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sampierdarena, 24 feb 2019 Aguetta lago Tinna (its Outdooractive tour)",
+          "Ente Parco del Beigua, “Perché i cani vanno tenuti al guinzaglio nel Parco del Beigua”: dogs must always be on a lead throughout the regional park (Piano Integrato del Parco, Misure Regolamentari Gestionali art. 27.1.2 f; fines of €1,000–10,000 under LR 28/2009 art. 18 c), and in the linked Natura 2000 sites from 31 March to 31 July",
+          "Natura 2000 (OpenStreetMap; the EEA service timed out on 28 November 2026): the line crosses the special area of conservation IT1331402 Beigua – Monte Dente – Gargassa – Pavaglione and the special protection area IT1331578 Beigua – Turchino",
+          "Comune di Arenzano: no commune dog rule checked, so the park rule and the Italian national rule (a lead of at most 1.5 m in places open to the public and a muzzle carried) apply",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 6 km of the walk is a mountain path (T2) with stony, uneven ground and rock slabs: wear proper shoes and watch your dog’s paws","At the Lago della Tina the pools are deep and the rock around them is steep and slippery when wet: keep your dog out of the water and off the slabs","The first and last 100 m are on Via Pecorara, a road open to cars: keep your dog close there"],
+      terrainType: "Mountain path, gravel track and rock slabs",
+      shadeDescription: "About half in pine and mixed woods; the rocky slopes around the lake and the ridge paths are open.",
+      terrainDescription: "A loop in the Beigua park above Arenzano, on waymarked park paths from the hamlet of Agueta over Passo Gua to the Lago della Tina, a deep rock pool below a waterfall, then back through I Ruggi and along a track past the Cianelli hut.",
+      waterDescription: "No drinking water is mapped on the line: bring enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Beigua park requires a lead everywhere in the park, all year, and most of this walk is in it. Keep your dog close on the road at the start and away from the deep pools at the lake.",
+      tips: "Start at Agueta, above Arenzano: 10 km, 339 m of climb and 3:38 h as the board lists. At 501 m at most it is good in winter too; after heavy rain the rock around the lake is slippery.",
+      sourceLinks: [
+        { label: "CAI Sampierdarena, 24 feb 2019 Aguetta lago Tinna", url: "https://www.outdooractive.com/it/r/47872138" },
+        { label: "Parco del Beigua: why dogs must be on a lead in the park (PDF)", url: "https://www.parcobeigua.it/pdf/Perche.cani.guinzaglio.nel.Beigua.pdf" },
+        { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.411424, lng: 8.665745, label: "Agueta above Arenzano, the board’s start" },
+      desc: "A loop in the Beigua park above Arenzano on waymarked park paths, over Passo Gua to the Lago della Tina, a deep pool below a waterfall, then back through the woods past the Cianelli hut. The board lists 10 km, 339 m of climb and 3:38 h."
+    },
+    'camonica-rifugio-bozzi': {
+      // Hand audit: 23 November 2026, verified on arrival (Valle Camonica batch 2, sealed summer-only on the owner's call of 23 November 2026, scouting queue row 4; owner decision of 18 November 2026 to add Northern Italy mountain walks).
+      // Turismo Valle Camonica: “Sentiero n. 152 – Rifugio Bozzi” on Outdooractive, drawn there and back on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance and climb are the published one-way figures doubled; the time is measured by ORMA (DIN 33466).
+      // Commune: Ponte di Legno (no dog rule found online), so the national rule applies. Parco Nazionale dello Stelvio and ZPS IT2040044 on the whole line; on the park’s zoning map (Tav. Gf, plan adopted 2020) the path climbs through zone B, with Case di Viso and the hut’s basin in zone C. D.g.r. X/5928/2016 keeps dogs out of zones A and B except on signed paths from 15 July to 15 September, on a lead: sealed summer-only on the owner’s call of 23 November 2026, with the window as a season rule (data/road-seasons.json dogRules). About 0.4 km of cobbled lane through Case di Viso each way; the rest is the gravel military road and, for the last 0.2 km, a mountain path (T2, caution line). No main road.
+      // The stored line follows the published line, 100% each way.
+      area: "Case di Viso – Rifugio Bozzi, Ponte di Legno",
+      distance: 12.8,
+      elevation: 606,
+      hours: '4.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Turismo Valle Camonica publishes the walk one way, from Case di Viso to the Rifugio Bozzi (6.4 km, 604 m up, 2 h 15), and gives no return. ORMA walks it there and back on the same road: 12.8 km with 606 m up and down. The time, about 4 h 45, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the car park at the end of the road in Case di Viso, Ponte di Legno, the published start; from Ponte di Legno take the SS300 towards the Gavia pass and turn off for Case di Viso.",
+        "sequence": "Walk through the hamlet of Case di Viso on the cobbled lane, then follow path 152, the old military road of the First World War, as it climbs the Valle di Viso in wide bends. Near the top a short mountain path (path 102) leads up to the Rifugio Bozzi in the Conca del Montozzo, by the war museum and restored trenches. Come back the same way.",
+        "switches": "The cobbled lane through Case di Viso; path 152, the gravel military road up the Valle di Viso; path 102, the last 0.2 km of mountain path to the Rifugio Bozzi; back the same way.",
+        "sources": [
+          {
+            "label": "Turismo Valle Camonica, Sentiero n. 152 – Rifugio Bozzi (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/293430639",
+            "authority": "Turismo Valle Camonica",
+            "tag": "tourist board",
+            "reviewedAt": "2026-11-23"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-23',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Case di Viso and the Valle di Viso, seen on the way down from the Rifugio Bozzi (Snowdog on Wikimedia Commons, CC BY-SA 4.0), 24 June 2017, 26 m from the line.",
+        route: "Official one-way walk of 6.4 km from The car park at the end of the road in Case di Viso, Ponte di Legno, as Turismo Valle Camonica, the tourism portal of the Valle Camonica, based at the Comunità Montana di Valle Camonica in Breno publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 45 OSM ways along the published line out and back, 12.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 152 (CAI), the First World War military road from Case di Viso up the Valle di Viso, then path 102 for the last 0.2 km to the Rifugio Bozzi; back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.4 km, 604 m up, 2 m down, 2 h 15, between 1,756 m and 2,475 m (Turismo Valle Camonica, Outdooractive). There and back on the same road: 12.8 km, 606 m up and 606 m down; about 4 h 45 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Valle Camonica, “Sentiero n. 152 – Rifugio Bozzi” (Outdooractive tour with its line and figures)",
+          "Comune di Ponte di Legno publishes no dog regulation online (searched its site and the Unione dei Comuni dell’Alta Valle Camonica pages), so the Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "Regione Lombardia, D.g.r. X/5928 of 30 November 2016, Allegato 1, section 4.9 (ZPS IT2040044 Parco Nazionale dello Stelvio): dogs are not to be brought into park zones A and B, except in the valley-floor areas and, from 15 July to 15 September, on signed paths, always on a lead",
+          "Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco adopted in 2020 (D.g.r. XI/3087), Tav. Gf zoning map: path 152 in zone B, Case di Viso and the Conca del Montozzo in zone C. Which plan’s zoning D.g.r. 5928 means (2005 or 2020) is not stated; the seal reads the path as zone B",
+          "Regione Lombardia geoportal (AreeProtette: regional, natural and national parks, regional and national reserves, PLIS, natural monuments): Parco Nazionale dello Stelvio on the line; European Environment Agency Natura 2000 service: ZPS IT2040044 Parco Nazionale dello Stelvio",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-23'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The last 0.2 km up to the Rifugio Bozzi is a mountain path (T2), rocky underfoot: keep your dog close and let it pick its footing","There is no shade and no water on the way up to 2,475 m: carry water for your dog and rest it in the hut’s basin","Storms build fast at this height in summer: check the forecast and turn back if the sky darkens"],
+      terrainType: "Gravel military road and a short mountain path",
+      shadeDescription: "No shade: above Case di Viso the road climbs through open meadows and scree, with no woodland on the line (OSM).",
+      terrainDescription: "A long mountain walk at 1,760–2,480 m in the Stelvio National Park, from the summer hamlet of Case di Viso up the gravel military road of the First World War in wide bends, then a short mountain path to the Rifugio Bozzi and its small war museum, and back the same way.",
+      waterDescription: "No drinking water is mapped on the line (OSM). The Rifugio Bozzi at the top serves food and drink in season. Bring water and a bowl for your dog.",
+      dogNotes: "The path climbs through zone B of the Stelvio National Park, inside the Natura 2000 site IT2040044. The site’s rules let dogs into zones A and B only on signed paths from 15 July to 15 September, on a lead, so bring your dog only in those weeks and keep it on a lead the whole way. Ponte di Legno publishes no dog rule of its own; the national rule adds a lead of at most 1.5 m and a muzzle carried.",
+      tips: "Come between 15 July and 15 September, the only weeks the park lets dogs on this path, and keep your dog on a lead. Park at the end of the road in Case di Viso: 6.4 km up the military road to the Rifugio Bozzi, about 2 h 15 as the board gives, and the same way back, about 4 h 45 in all by ORMA’s DIN 33466 estimate. Carry water and a muzzle.",
+      sourceLinks: [
+        { label: "Turismo Valle Camonica, Sentiero n. 152 – Rifugio Bozzi (Outdooractive)", url: "https://www.outdooractive.com/it/r/293430639" },
+        { label: "Turismo Valle Camonica (Piazza Tassara 3, Breno)", url: "https://www.turismovallecamonica.it/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lombardia, D.g.r. 30 novembre 2016 n. X/5928, Allegato 1: misure di conservazione dei siti Natura 2000 nel Parco Nazionale dello Stelvio (ZPS IT2040044)", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/dgr-5928-2016-adozione-misure-conservazione-9-siti-rete-natura-200-nel-parco-dello-stelvio.pdf" },
+        { label: "Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco (adopted 2020), Tav. Gf: zoning map Passo Gavia – Case di Viso", url: "https://lombardia.stelviopark.it/wp-content/uploads/sites/2/2020/05/PPAD_Tav.Gf_Carta-della-Zonizzazione_10000_Passo-Gavia-Case-di-Viso.pdf" },
+        { label: "Regione Lombardia geoportal, protected-area services (parks, reserves, PLIS, natural monuments)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.298912, lng: 10.549002, label: "The car park at the end of the road in Case di Viso, Ponte di Legno, the published start" },
+      desc: "A long summer walk in the Stelvio National Park above Ponte di Legno, up the First World War military road from Case di Viso to the Rifugio Bozzi in the Conca del Montozzo, with its small war museum and restored trenches, and back the same way. Turismo Valle Camonica lists 6.4 km one way; there and back it is 12.8 km with 606 m up and down, about 4 h 45. Dogs may come only from 15 July to 15 September."
+    },
+    'camonica-val-malza': {
+      // Hand audit: 23 November 2026, verified on arrival (Valle Camonica batch 2, sealed summer-only on the owner's call of 23 November 2026, scouting queue row 4; owner decision of 18 November 2026 to add Northern Italy mountain walks).
+      // Turismo Valle Camonica: “Sentiero n. 158 – S. Apollonia – Rifugio Val Malza” on Outdooractive, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance and climb are the published one-way figures doubled; the time is measured by ORMA (DIN 33466).
+      // Commune: Ponte di Legno (no dog rule found online), so the national rule applies. Parco Nazionale dello Stelvio and ZPS IT2040044 on the line; on the park’s zoning map (Tav. Gf, plan adopted 2020) the Valle delle Messi floor is zone C and the upper stretch below the hut touches zone B. D.g.r. X/5928/2016 keeps dogs out of zones A and B except on signed paths from 15 July to 15 September, on a lead: read conservatively for the whole walk and sealed summer-only on the owner’s call of 23 November 2026 (data/road-seasons.json dogRules). 40 m on the SS300 at the start, then 0.7 km of tarmac lane each way (16% of the walk); the rest is the gravel farm road. No T2.
+      // The stored line follows the published line, 100% each way.
+      area: "Sant’Apollonia – Rifugio Val Malza, Ponte di Legno",
+      distance: 9.6,
+      elevation: 401,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Turismo Valle Camonica publishes the walk one way, from Sant’Apollonia to the Rifugio Val Malza (4.8 km, 400 m up, 2 h), and gives no return. ORMA walks it there and back on the same road: 9.6 km with 401 m up and down. The time, about 3 h 30, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the car park and picnic area of the Stelvio National Park at Sant’Apollonia, Ponte di Legno, the published start, on the SS300 towards the Gavia pass.",
+        "sequence": "From the car park follow path 158 up the Valle delle Messi, first on a short tarmac lane, then on the gravel farm road that serves the old farm buildings, keeping to the left bank of the stream. After a last steeper stretch you reach the Rifugio Val Malza. Come back the same way.",
+        "switches": "Path 158 from the Sant’Apollonia car park; the tarmac lane, then the gravel farm road up the Valle delle Messi on the left bank of the stream, past the Case Pradazzo; the last steeper stretch to the Rifugio Val Malza; back the same way.",
+        "sources": [
+          {
+            "label": "Turismo Valle Camonica, Sentiero n. 158 – S. Apollonia – Rifugio Val Malza (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/293393873",
+            "authority": "Turismo Valle Camonica",
+            "tag": "tourist board",
+            "reviewedAt": "2026-11-23"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-23',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Val Malza above its stream, at the end of the walk (Denis Faustinelli on Wikimedia Commons, CC BY 3.0), 23 June 2008, 20 m from the line.",
+        route: "Official one-way walk of 4.8 km from The park car park and picnic area at Sant’Apollonia, Ponte di Legno, as Turismo Valle Camonica, the tourism portal of the Valle Camonica, based at the Comunità Montana di Valle Camonica in Breno publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 9.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 158 (CAI), from Sant’Apollonia up the Valle delle Messi on the farm road, on the left bank of the stream, to the Rifugio Val Malza; back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4.8 km, 400 m up, 1 m down, 2 h, between 1,584 m and 1,978 m (Turismo Valle Camonica, Outdooractive). There and back on the same road: 9.6 km, 401 m up and 401 m down; about 3 h 30 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Valle Camonica, “Sentiero n. 158 – S. Apollonia – Rifugio Val Malza” (Outdooractive tour with its line and figures)",
+          "Comune di Ponte di Legno publishes no dog regulation online (searched its site and the Unione dei Comuni dell’Alta Valle Camonica pages), so the Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "Regione Lombardia, D.g.r. X/5928 of 30 November 2016, Allegato 1, section 4.9 (ZPS IT2040044 Parco Nazionale dello Stelvio): dogs are not to be brought into park zones A and B, except in the valley-floor areas and, from 15 July to 15 September, on signed paths, always on a lead",
+          "Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco adopted in 2020 (D.g.r. XI/3087), Tav. Gf zoning map: the Valle delle Messi floor in zone C, the upper stretch below the Rifugio Val Malza touching zone B. Which plan’s zoning D.g.r. 5928 means (2005 or 2020) is not stated; the seal applies the zone B rule to the whole walk",
+          "Regione Lombardia geoportal (AreeProtette: regional, natural and national parks, regional and national reserves, PLIS, natural monuments): Parco Nazionale dello Stelvio on the line; European Environment Agency Natura 2000 service: ZPS IT2040044 Parco Nazionale dello Stelvio",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-23'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first 0.7 km is a tarmac lane open to cars: keep your dog on a short lead","The farm road serves summer farms and pastures: expect cows and farm vehicles, and keep your dog close","The last stretch to the hut is steeper: let your dog set the pace"],
+      terrainType: "Farm road in a mountain valley",
+      shadeDescription: "Mostly open: the farm road runs up the meadows of the valley floor, with only a few trees near the start (OSM).",
+      terrainDescription: "A mountain walk at 1,580–1,980 m in the Stelvio National Park, from Sant’Apollonia up the gentle floor of the Valle delle Messi on a farm road past old farm buildings, then a steeper last stretch to the Rifugio Val Malza, and back the same way.",
+      waterDescription: "No drinking water is mapped on the line (OSM). The Rifugio Val Malza at the top serves food and drink in season. Bring water and a bowl for your dog.",
+      dogNotes: "The walk is in the Stelvio National Park and the Natura 2000 site IT2040044, and its upper stretch touches park zone B. The site’s rules let dogs into zones A and B only on signed paths from 15 July to 15 September, on a lead, so bring your dog only in those weeks and keep it on a lead the whole way. Ponte di Legno publishes no dog rule of its own; the national rule adds a lead of at most 1.5 m and a muzzle carried.",
+      tips: "Come between 15 July and 15 September, the only weeks the park lets dogs into its zone B, and keep your dog on a lead. Park at Sant’Apollonia on the road to the Gavia pass: 4.8 km up the Valle delle Messi to the Rifugio Val Malza, about 2 h as the board gives, and the same way back, about 3 h 30 in all by ORMA’s DIN 33466 estimate. Carry water and a muzzle.",
+      sourceLinks: [
+        { label: "Turismo Valle Camonica, Sentiero n. 158 – S. Apollonia – Rifugio Val Malza (Outdooractive)", url: "https://www.outdooractive.com/it/r/293393873" },
+        { label: "Turismo Valle Camonica (Piazza Tassara 3, Breno)", url: "https://www.turismovallecamonica.it/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lombardia, D.g.r. 30 novembre 2016 n. X/5928, Allegato 1: misure di conservazione dei siti Natura 2000 nel Parco Nazionale dello Stelvio (ZPS IT2040044)", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/dgr-5928-2016-adozione-misure-conservazione-9-siti-rete-natura-200-nel-parco-dello-stelvio.pdf" },
+        { label: "Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco (adopted 2020), Tav. Gf: zoning map Passo Gavia – Case di Viso", url: "https://lombardia.stelviopark.it/wp-content/uploads/sites/2/2020/05/PPAD_Tav.Gf_Carta-della-Zonizzazione_10000_Passo-Gavia-Case-di-Viso.pdf" },
+        { label: "Regione Lombardia geoportal, protected-area services (parks, reserves, PLIS, natural monuments)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.297545, lng: 10.5063, label: "The park car park and picnic area at Sant’Apollonia, Ponte di Legno, the published start" },
+      desc: "A summer walk in the Stelvio National Park above Ponte di Legno, up the Valle delle Messi from Sant’Apollonia on a farm road past old farm buildings to the Rifugio Val Malza, and back the same way. Turismo Valle Camonica lists 4.8 km one way; there and back it is 9.6 km with 401 m up and down, about 3 h 30. Dogs may come only from 15 July to 15 September."
     }
   };
 

@@ -407,6 +407,24 @@
         "highPoint": 1901
       }
     },
+    "ascona-locarno-foroglio-calnegia-foroglio": {
+      "highPoint": 1105,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/en/r/33120527",
+          "accessedAt": "2026-11-28"
+        }
+      }
+    },
     "auronzo-proazei": {
       "highPoint": 922,
       "recommended": {
@@ -2656,6 +2674,48 @@
         }
       }
     },
+    "hautes-alpes-lac-du-crachet": {
+      "highPoint": 2208,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2208
+      }
+    },
+    "hautes-alpes-les-terrassettes": {
+      "highPoint": 1605,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1605
+      }
+    },
+    "hautes-alpes-port-st-pierre": {
+      "highPoint": 1035,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1035
+      }
+    },
     "isere-boucle-du-couzon": {
       "highPoint": 1137,
       "snow": {
@@ -3211,6 +3271,54 @@
         ],
         "likelihood": "possible",
         "highPoint": 1409
+      }
+    },
+    "liguria-arenzano-aguetta-lago-tina": {
+      "highPoint": 479,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 479
+      }
+    },
+    "liguria-av-colle-di-nava-passo-di-prale": {
+      "highPoint": 1241,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/it/r/62676760",
+          "accessedAt": "2026-11-28"
+        }
+      }
+    },
+    "liguria-genova-righi-trensasco": {
+      "highPoint": 463,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 463
       }
     },
     "luesen-panoramaweg": {
@@ -10330,6 +10438,77 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/293371226",
           "accessedAt": "2026-11-22"
+        }
+      }
+    },
+    "liguria-beigua-piampaludo-monte-rama": {
+      "highPoint": 1134,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1134
+      }
+    },
+    "liguria-beigua-vara-monte-argentea": {
+      "highPoint": 1024,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1024
+      }
+    },
+    "liguria-beigua-vara-monte-rama": {
+      "highPoint": 1159,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1159
+      }
+    },
+    "camonica-rifugio-bozzi": {
+      "highPoint": 2385,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/it/r/293430639",
+          "accessedAt": "2026-11-23"
+        }
+      }
+    },
+    "camonica-val-malza": {
+      "highPoint": 1941,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/it/r/293393873",
+          "accessedAt": "2026-11-23"
         }
       }
     }

@@ -310,8 +310,24 @@ describe('the existing-site verification boundary',()=>{
     // Bossola in Valchiusella and the Sentiero del Redìo at Corio.
     // Then 565 and 563 with the first Valle Camonica walk from Turismo
     // Valle Camonica: the Val Brandet from Sant'Antonio, there and back.
-    expect(catalogue).toHaveLength(565);
-    expect(currentSiteTrails(catalogue)).toHaveLength(563);
+    // Then 568 and 566 with the first Liguria walks, from the Beigua park:
+    // Vara Inferiore to Monte Argentea, Piampaludo to Monte Rama and Vara
+    // Inferiore to Monte Rama (each one way on the park's page, walked there
+    // and back).
+    // Then 569 and 567 with the first Ticino walk from Ascona-Locarno
+    // Tourism: Val Calnègia from Foroglio, there and back.
+    // Then 570 and 568 with the first Alta Via dei Monti Liguri stage, from
+    // be active LIGURIA: Colle di Nava to Passo di Prale, there and back.
+    // Then 573 and 571 with the first three Hautes-Alpes walks from the
+    // Communauté de communes de Serre-Ponçon: Port Saint-Pierre, Les
+    // Terrassettes and Lac du Crachet, each there and back.
+    // Then 575 and 573 with two CAI Sampierdarena walks: Righi to
+    // Trensasco on the Genoa aqueduct path, there and back, and the Agueta
+    // loop to the Lago della Tina in the Beigua park.
+    // Then 577 and 575 with the two Stelvio walks above Ponte di Legno, the
+    // Rifugio Bozzi and the Rifugio Val Malza, dogs only 15 July to 15 September.
+    expect(catalogue).toHaveLength(577);
+    expect(currentSiteTrails(catalogue)).toHaveLength(575);
   });
 
   test('requires the artwork the public trail page needs',()=>{

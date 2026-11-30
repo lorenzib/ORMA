@@ -1,0 +1,78 @@
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const batch = require('./board-batch');
+
+const ROOT = path.resolve(__dirname, '..');
+const SPEC = path.join(ROOT, 'scouting', 'batches', 'liguria-beigua-1.js');
+
+describe('board-batch', () => {
+  test('the Beigua spec is complete', () => {
+    const spec = batch.loadSpec(SPEC);
+    expect(spec.walks.map(w => w.id)).toEqual([
+      'liguria-beigua-vara-monte-argentea', 'liguria-beigua-piampaludo-monte-rama', 'liguria-beigua-vara-monte-rama']);
+  });
+
+  test('a spec with a missing field is refused, naming the field', () => {
+    const file = path.join(require('os').tmpdir(), `board-batch-bad-${process.pid}.js`);
+    fs.writeFileSync(file, "module.exports = { batch: 'x', at: '2026-11-28T00:00:00.000Z', source: { portal: 'p', publisher: 'p', authority: 'a', tag: 't' }, countNote: 'n', walks: [{ id: 'liguria-x', loop: true }] };");
+    expect(() => batch.loadSpec(file)).toThrow(/liguria-x: name is missing/);
+    fs.unlinkSync(file);
+  });
+
+  test('renders the Beigua records exactly as they are on main', () => {
+    const spec = batch.loadSpec(SPEC);
+    const src = fs.readFileSync(path.join(ROOT, 'board-trails-data.js'), 'utf8');
+    const byId = Object.fromEntries(JSON.parse(src.match(/const imported = (\[.*?\]);\n/s)[1]).map(t => [t.id, t]));
+    const lines = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'board-line-routes.geojson'), 'utf8'));
+    const audits = fs.readFileSync(path.join(ROOT, 'trail-audits.js'), 'utf8');
+    for (const w of spec.walks) {
+      const f = lines.features.find(x => x.properties.trail_id === w.id);
+      const record = batch.renderRecord(spec, w, byId[w.id], f);
+      expect(audits).toContain(`\n${record}`);
+    }
+  });
+
+  test('a record goes in place of its own one, or last', () => {
+    const text = "const a = {\n  audits: {\n    'one': {\n      x: 1\n    },\n    'two': {\n      y: 2\n    }\n  };\n";
+    const replaced = batch.upsertAudit(text, 'one', "    'one': {\n      x: 9\n    }");
+    expect(replaced).toBe(text.replace('x: 1', 'x: 9'));
+    const added = batch.upsertAudit(text, 'three', "    'three': {\n      z: 3\n    }");
+    expect(added).toContain("y: 2\n    },\n    'three': {\n      z: 3\n    }\n  };");
+    expect(batch.upsertAudit(added, 'three', "    'three': {\n      z: 3\n    }")).toBe(added);
+  });
+
+  test('Italian names and photo overrides keep their order and never repeat', () => {
+    const names = 'x = {\n  "a-walk": "A",\n  "c-walk": "C",\n};';
+    const once = batch.upsertItName(names, 'b-walk', 'B');
+    expect(once).toBe('x = {\n  "a-walk": "A",\n  "b-walk": "B",\n  "c-walk": "C",\n};');
+    expect(batch.upsertItName(once, 'b-walk', 'B')).toBe(once);
+    const list = [{ id: 'a' }, { id: 'c' }];
+    batch.upsertSorted(list, { id: 'b', v: 1 });
+    batch.upsertSorted(list, { id: 'b', v: 2 });
+    expect(list).toEqual([{ id: 'a' }, { id: 'b', v: 2 }, { id: 'c' }]);
+  });
+
+  test('the count note is added once and its numbers follow the catalogue', () => {
+    const text = '    // Then 10 and 9 with an older batch.\n    expect(catalogue).toHaveLength(10);\n    expect(currentSiteTrails(catalogue)).toHaveLength(9);\n  });';
+    const once = batch.upsertCount(text, 'with the new batch.', 12, 11);
+    expect(once).toBe('    // Then 10 and 9 with an older batch.\n    // Then 12 and 11 with the new batch.\n    expect(catalogue).toHaveLength(12);\n    expect(currentSiteTrails(catalogue)).toHaveLength(11);\n  });');
+    expect(batch.upsertCount(once, 'with the new batch.', 13, 12)).toBe(once.replace(/12/g, '13').replace(/11/g, '12'));
+  });
+
+  test('every English sentence needs its Italian', () => {
+    const spec = batch.loadSpec(SPEC);
+    const dict = batch.italianDict(spec);
+    expect(dict[spec.walks[0].desc]).toBe(spec.walks[0].it.desc);
+    const broken = { ...spec, walks: [{ ...spec.walks[0], it: { ...spec.walks[0].it, tips: undefined } }] };
+    expect(() => batch.italianDict(broken)).toThrow(/no Italian/);
+  });
+
+  test('one-way walks are drawn there and back with the board figures', () => {
+    const spec = batch.loadSpec(SPEC);
+    spec.file = SPEC;
+    const argv = batch.lineArgs(spec, spec.walks[0], '/cache/x.gpx');
+    expect(argv).toEqual(expect.arrayContaining(['--there-and-back', '--apply', '--guidefile', '/cache/x.gpx', '--km', '10', '--time', '3:37']));
+  });
+});

@@ -110,6 +110,8 @@
   .trail-trust-note{margin:0 0 14px;padding:11px 13px;border-left:3px solid #8a5a16;background:#f6ecdb;border-radius:0 10px 10px 0;color:#5f4a2c;font-size:12.5px;line-height:1.55;}
   .browse-results-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px;color:var(--ink-soft);font-size:12.5px;font-weight:600;flex-wrap:wrap;}
   .browse-clear{border:0;background:none;color:var(--accent);font:700 12.5px 'Inter',sans-serif;cursor:pointer;padding:4px 0;}
+  .browse-offseason{margin:2px 0 12px;font-size:13px;color:var(--ink-soft);}
+  .browse-offseason button{border:0;background:none;color:var(--accent);font:700 13px 'Inter',sans-serif;cursor:pointer;padding:2px 0;text-decoration:underline;text-underline-offset:2px;}
   .browse-empty{grid-column:1/-1;}
   .browse-empty__filters{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;margin:12px 0 4px;}
   .browse-empty__filter{padding:5px 9px;border-radius:999px;background:#F5E4C6;color:#6D4916;font:700 11.5px 'Inter',sans-serif;}
@@ -422,6 +424,7 @@
         <span class="browse-result-accessible" data-i18n="browse.trustNote">Le informazioni sui sentieri vengono dai dati della mappa e dalle fonti di ORMA.</span>
         <button type="button" id="browseClear" class="browse-clear" hidden data-i18n="browse.clearFilters">Azzera i filtri</button>
       </div>
+      <p id="browseOffSeason" class="browse-offseason" aria-live="polite" hidden></p>
       <div class="simple-grid" id="simpleTrailsList"></div>
     </div>
   </section>
@@ -876,7 +879,10 @@
 <a href="/it/trails/couzon-loop-saint-pierre-de-chartreuse.html" style="display:block;color:inherit;">Anello del Couzon da Saint-Pierre-de-Chartreuse</a>
 <a href="/it/trails/fort-du-murier-loop-gieres.html" style="display:block;color:inherit;">Anello del Fort du Murier sopra Gières</a>
 <a href="/it/trails/gresse-valley-loop-miribel-lanchatre.html" style="display:block;color:inherit;">Anello della valle della Gresse da Miribel-Lanchâtre</a>
+<a href="/it/trails/lac-du-crachet-from-crevoux.html" style="display:block;color:inherit;">Lac du Crachet da Crévoux</a>
+<a href="/it/trails/les-terrassettes-from-boscodon-abbey.html" style="display:block;color:inherit;">Les Terrassettes dall’abbazia di Boscodon</a>
 <a href="/it/trails/moliere-plateau-loop-autrans.html" style="display:block;color:inherit;">Anello dell’altopiano di Molière sopra Autrans</a>
+<a href="/it/trails/port-saint-pierre-from-le-sauze-du-lac.html" style="display:block;color:inherit;">Port Saint-Pierre da Le Sauze-du-Lac</a>
 <a href="/it/trails/tour-de-chichilianne-loop.html" style="display:block;color:inherit;">Tour de Chichilianne</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Lombardia, Italia</p>
 <a href="/it/trails/arnoga-rifugio-federico-val-viola.html" style="display:block;color:inherit;">Arnoga – Rifugio Federico, Val Viola</a>
@@ -896,6 +902,8 @@
 <a href="/it/trails/passo-del-giovo-rifugio-sommafiume.html" style="display:block;color:inherit;">Dal Passo del Giovo al Rifugio Sommafiume</a>
 <a href="/it/trails/pognana-lario-sculpture-walk.html" style="display:block;color:inherit;">Passeggiata delle sculture di Pognana Lario</a>
 <a href="/it/trails/piani-di-artavaggio-reggetto.html" style="display:block;color:inherit;">Da Reggetto ai Piani di Artavaggio, andata e ritorno</a>
+<a href="/it/trails/rifugio-bozzi-case-di-viso-ponte-di-legno.html" style="display:block;color:inherit;">Rifugio Bozzi da Case di Viso, andata e ritorno</a>
+<a href="/it/trails/rifugio-val-malza-sant-apollonia-ponte-di-legno.html" style="display:block;color:inherit;">Rifugio Val Malza da Sant’Apollonia, andata e ritorno</a>
 <a href="/it/trails/giro-panoramico-riva-di-solto.html" style="display:block;color:inherit;">Giro panoramico di Riva di Solto</a>
 <a href="/it/trails/i-colmi-santa-maria-del-giogo.html" style="display:block;color:inherit;">Da Santa Maria del Giogo ai Colmi, andata e ritorno</a>
 <a href="/it/trails/sentiero-del-viandante-varenna-bellano.html" style="display:block;color:inherit;">Sentiero del Viandante: Varenna – Bellano</a>
@@ -957,6 +965,13 @@
 <a href="/it/trails/forte-enna-loop-torrebelvicino.html" style="display:block;color:inherit;">Anello del Forte Enna sopra Torrebelvicino</a>
 <a href="/it/trails/muccion-loop-valdagno.html" style="display:block;color:inherit;">Anello del Mucciòn sopra Valdagno</a>
 <a href="/it/trails/roccoli-path-muccion.html" style="display:block;color:inherit;">Sentiero dei Roccoli dal Mucciòn</a>
+<p style="font-weight:700;color:var(--ink);break-inside:avoid;">Liguria, Italia</p>
+<a href="/it/trails/agueta-lago-della-tina.html" style="display:block;color:inherit;">Da Agueta al Lago della Tina</a>
+<a href="/it/trails/colle-di-nava-passo-di-prale.html" style="display:block;color:inherit;">Dal Colle di Nava al Passo di Prale</a>
+<a href="/it/trails/piampaludo-monte-rama.html" style="display:block;color:inherit;">Da Piampaludo al Monte Rama</a>
+<a href="/it/trails/righi-trensasco.html" style="display:block;color:inherit;">Dal Righi a Trensasco, andata e ritorno</a>
+<a href="/it/trails/vara-inferiore-monte-argentea.html" style="display:block;color:inherit;">Da Vara Inferiore al Monte Argentea</a>
+<a href="/it/trails/vara-inferiore-monte-rama.html" style="display:block;color:inherit;">Da Vara Inferiore al Monte Rama</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Tirolo e Carinzia, Austria</p>
 <a href="/it/trails/alpine-cheese-walk-sonnenalpe-nassfeld.html" style="display:block;color:inherit;">Passeggiata dei formaggi d’alpeggio, Sonnenalpe Nassfeld</a>
 <a href="/it/trails/auernig-ridge-walk-nassfeld.html" style="display:block;color:inherit;">Passeggiata in cresta sull’Auernig, Nassfeld</a>
@@ -999,6 +1014,7 @@
 <a href="/it/trails/sass-queder-from-diavolezza.html" style="display:block;color:inherit;">Sass Queder dalla Diavolezza</a>
 <a href="/it/trails/scuol-to-ftan.html" style="display:block;color:inherit;">Da Scuol a Ftan</a>
 <a href="/it/trails/surlej-waterfall-lake-silvaplana-loop.html" style="display:block;color:inherit;">Anello della cascata di Surlej e del Lago di Silvaplana</a>
+<a href="/it/trails/val-calnegia-from-foroglio-and-back.html" style="display:block;color:inherit;">Val Calnègia da Foroglio, andata e ritorno</a>
 <a href="/it/trails/val-susauna-from-chapella.html" style="display:block;color:inherit;">Val Susauna da Chapella</a>
 <a href="/it/trails/vna-to-ramosch-on-the-old-path.html" style="display:block;color:inherit;">Da Vnà a Ramosch sul sentiero antico</a>
 <a href="/it/trails/vna-to-val-sinestra.html" style="display:block;color:inherit;">Da Vnà alla Val Sinestra</a>
@@ -1072,7 +1088,7 @@
 </footer>
 
 <script src="/mobile-nav.js?v=20261030-1"></script>
-<script src="/i18n.js?v=20261128-1"></script>
+<script src="/i18n.js?v=20261128-3"></script>
 <script src="/trust/evidence-v1.js?v=20261006-2"></script>
 <script src="/trail-trust.js?v=20261118-1"></script>
 <script src="/scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -1090,11 +1106,12 @@
 <script src="/auth-ui.js?v=20261030-1" defer></script>
 <script src="/discovery-state.js?v=20261125-4" defer></script>
 <script src="/trail-season-words.js?v=20261127-8" defer></script>
-<script src="/discovery-filters.js?v=20261125-4" defer></script>
+<script src="/trail-search.js?v=20261128-1" defer></script>
+<script src="/discovery-filters.js?v=20261128-1" defer></script>
 <script src="/comparison-state.js?v=20260815-4" defer></script>
-<script src="/area-dropdown.js?v=20260823-2"></script>
-<script src="/map-runtime.js?v=20260908-2"></script>
-<script src="/match-verdict.js?v=20261002-1"></script>
+<script src="/area-dropdown.js?v=20261128-12"></script>
+<script src="/map-runtime.js?v=20261128-12"></script>
+<script src="/match-verdict.js?v=20261128-2"></script>
 <script src="/map-style.js?v=20261120-3"></script>
 <script src="/basemap-poi-click.js"></script>
 <script src="/dog-routes-layer.js?v=20260826-1"></script>
@@ -1195,6 +1212,9 @@
     let minMatchValue = '';
     let dogValue = 'medium';
     let savedOnly = false;
+    // The "Show them" line under a search: also list the walks hidden this
+    // month as out of season. In the address as season=all.
+    let seasonAll = false;
     let currentFavorites = {};
     let mapBoundsFilter = null;
     let selectedTrailId = '';
@@ -1274,7 +1294,7 @@
     // the trail page itself, at the moment it's actually wanted.
     const PER_PAGE = 15;
     const allowedCountries = ['all', 'italy', 'france', 'austria', 'switzerland'];
-    const allowedRegions = ['all', 'dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'tyrol', 'switzerland'];
+    const allowedRegions = ['all', 'dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland'];
     // A trail's country comes from its region's row in regions-config.js.
     const COUNTRY_VALUE = { IT:'italy', FR:'france', AT:'austria', CH:'switzerland' };
     function trailCountry(trail){
@@ -1351,6 +1371,7 @@
       exposure.value = canonical.exposure || '';
       access.value = canonical.access || '';
       minMatchValue = canonical.minMatch || '';
+      seasonAll = canonical.season === 'all';
       // A guest's dog lives on the device. Unless the URL names a dog (the
       // preset chips and the homepage search do), score for that dog, the way
       // the homepage and the trail pages already do; otherwise the banner
@@ -1378,6 +1399,7 @@
         exposure: exposure.value,
         access: access.value,
         minMatch: minMatchValue,
+        season: seasonAll ? 'all' : '',
         dog: dogValue,
         page,
       };
@@ -1501,7 +1523,7 @@
           window.ORMAScoringConditions && window.ORMAScoringConditions.forTrail(trail));
         const result = verdict ? verdict.verdictFor(recommendation)
           : { score:recommendation.score, label:'', color:'', tone:'check' };
-        return { ...result, steepness:steepnessCaution(recommendation) };
+        return { ...result, steepness:steepnessCaution(recommendation), recommendation };
       } catch(e){
         return verdict ? verdict.verdictFor(0) : { score:0, label:'', color:'', tone:'check' };
       }
@@ -1525,6 +1547,7 @@
         exposure: exposure.value,
         access: access.value,
         minMatch: minMatchValue,
+        season: seasonAll ? 'all' : '',
         dog: dogValue,
         page,
       };
@@ -1546,7 +1569,7 @@
 
     function filteredTrails(){
       // Saved walks show whatever the season: the reader chose them.
-      const filtered = filterApi.filter(trails, currentFilterState(), { ...filterOptions(), includeOutOfSeason: savedOnly });
+      const filtered = filterApi.filter(trails, currentFilterState(), { ...filterOptions(), includeOutOfSeason: savedOnly || seasonAll });
       return savedOnly ? filtered.filter(trail => currentFavorites[trail.id]) : filtered;
     }
 
@@ -1577,7 +1600,40 @@
       // The walks to go on now come first; those out of season this month
       // follow, in the same order (trail-season-words.js inSeasonFirst).
       const words = window.DoloPawsTrailSeasonWords;
-      return words ? words.inSeasonFirst(ranked, trail => trail.season, new Date().getMonth() + 1) : ranked;
+      const seasoned = words ? words.inSeasonFirst(ranked, trail => trail.season, new Date().getMonth() + 1) : ranked;
+      // A walk whose name matches the search comes before one that is only in
+      // the place; walks that match alike keep the order above.
+      const finder = window.DoloPawsTrailSearch;
+      return finder && search.value.trim() ? finder.rank(seasoned, search.value) : seasoned;
+    }
+
+    // Under a search: how many more walks it finds that are hidden this month
+    // as out of season, with a button to show them; or, once shown, to hide
+    // them again. A search for Seiser Alm in November then says why it finds
+    // nothing instead of "no trails match".
+    function renderOffSeasonLine(shownCount){
+      const host = document.getElementById('browseOffSeason');
+      if(!host) return;
+      const query = search.value.trim();
+      if(!query || savedOnly){ host.hidden = true; host.innerHTML = ''; return; }
+      if(seasonAll){
+        host.innerHTML = `${esc(bt('browse.offSeason.showing', 'Showing walks that are out of season now too.'))} <button type="button" data-off-season="hide">${esc(bt('browse.offSeason.hide', 'Hide them'))}</button>`;
+        host.hidden = false;
+        return;
+      }
+      const hidden = typeof filterApi.hiddenOutOfSeason === 'function'
+        ? filterApi.hiddenOutOfSeason(trails, currentFilterState(), filterOptions()) : [];
+      if(!hidden.length){ host.hidden = true; host.innerHTML = ''; return; }
+      // "more" only when some walks are listed above it.
+      const words = shownCount
+        ? (hidden.length === 1
+          ? bt('browse.offSeason.one', '1 more walk for “{query}” is out of season now.', { query })
+          : bt('browse.offSeason.many', '{n} more walks for “{query}” are out of season now.', { n: hidden.length, query }))
+        : (hidden.length === 1
+          ? bt('browse.offSeason.onlyOne', '1 walk for “{query}” is out of season now.', { query })
+          : bt('browse.offSeason.onlyMany', '{n} walks for “{query}” are out of season now.', { n: hidden.length, query }));
+      host.innerHTML = `${esc(words)} <button type="button" data-off-season="show">${esc(bt('browse.offSeason.show', 'Show them'))}</button>`;
+      host.hidden = false;
     }
 
     const COUNTRIES = [
@@ -1596,6 +1652,8 @@
       { value: 'friuli', label: bt('browse.geo.friuli', 'Friuli Venezia Giulia'), country:'italy', match: t => t.region === 'friuli' },
       { value: 'aosta', label: bt('browse.geo.aosta', 'Valle d’Aosta'), country:'italy', match: t => t.region === 'aosta' },
       { value: 'piedmont', label: bt('browse.geo.piedmont', 'Piedmont'), country:'italy', match: t => t.region === 'piedmont' },
+      { value: 'veneto', label: bt('browse.geo.veneto', 'Veneto'), country:'italy', match: t => t.region === 'veneto' },
+      { value: 'liguria', label: bt('browse.geo.liguria', 'Liguria'), country:'italy', match: t => t.region === 'liguria' },
       { value: 'tyrol', label: bt('browse.geo.tyrol', 'Tyrol & Carinthia'), country:'austria', match: t => t.region === 'tyrol' },
       { value: 'switzerland', label: bt('browse.geo.swissRegion', 'Switzerland'), country:'switzerland', match: t => t.region === 'switzerland' },
     ];
@@ -1872,6 +1930,7 @@
       clear.hidden = !hasFilters;
       renderAreaLabel();
       renderActiveChips(activeFilters, hasFilters);
+      renderOffSeasonLine(pool.length);
       const totalPages = Math.max(1, Math.ceil(pool.length / PER_PAGE));
       if(page > totalPages) page = totalPages;
       if(historyMode) syncBrowseUrl(historyMode);
@@ -1949,8 +2008,17 @@
           ? `<svg class="tcard__tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="${esc(provenanceLabel)}"><title>${esc(provenanceLabel)}</title><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg>`
           : '';
         const who = scoredSubjectLabel();
+        // One verdict, with its score: the trail's own risk is no longer a
+        // second coloured rating beside it, but the "Watch" reason below.
+        const pct = Number.isFinite(verdict.score) ? ` · ${Math.round(verdict.score)}%` : '';
         const pill = tier
-          ? `<span class="tcard__verdict tcard__verdict--${tierClass}">${esc(tier)} <small>${esc(who.charAt(0).toLowerCase() + who.slice(1))}</small></span>`
+          ? `<span class="tcard__verdict tcard__verdict--${tierClass}">${esc(tier)}${pct} <small>${esc(who.charAt(0).toLowerCase() + who.slice(1))}</small></span>`
+          : '';
+        const watch = window.OrmaMatchVerdict && typeof window.OrmaMatchVerdict.cardWatch === 'function'
+          ? window.OrmaMatchVerdict.cardWatch(t, verdict.recommendation, { translate: window.t, dogName: activeDogProfile() && activeDogProfile().name || '' })
+          : '';
+        const watchLine = watch
+          ? `<p class="tcard__reason tcard__watch">${ratingLink(t.safetyLevel, `<b>${esc(bt('card.watch.label', 'Watch'))}:</b>`, ratingLabel)} ${esc(watch)}</p>`
           : '';
         return `
         <article class="tcard${String(t.id) === selectedTrailId ? ' is-map-selected' : ''}" data-trail-id="${esc(t.id)}">
@@ -1959,13 +2027,10 @@
             <a class="tcard__name" href="${openHref}">${trailDisplayName(t)}${tick}</a>
             <div class="tcard__meta">${meta}</div>
             <div class="tcard__chips">
-              ${ratingLink(t.safetyLevel, icons
-                ? icons.badgeHtml(t.safetyLevel, ratingLabel)
-                : `<span class="safety-badge ${t.safetyLevel === 'low-risk' ? 'safety-low' : t.safetyLevel === 'moderate' ? 'safety-moderate' : 'safety-caution'}">${ratingLabel}</span>`, ratingLabel)}
               ${verified ? '' : provenance}
               ${seasonTags(t)}
             </div>
-            ${reason ? `<p class="tcard__reason">${esc(reason)}</p>` : ''}
+            ${watchLine || (reason ? `<p class="tcard__reason">${esc(reason)}</p>` : '')}
           </div>
           <div class="tcard__foot browse-card-actions">
             <a class="browse-card-open" href="${openHref}">${esc(bt('browse.card.view', 'View trail'))} <span aria-hidden="true">→</span></a>
@@ -2065,11 +2130,31 @@
       }
     }
 
-    [search, risk, distance, terrain, heat, exposure, access].forEach(control => {
-      control.addEventListener(control === search ? 'input' : 'change', () => {
+    [risk, distance, terrain, heat, exposure, access].forEach(control => {
+      control.addEventListener('change', () => {
         page = 1;
-        renderPage(control === search ? 'replace' : 'push');
+        renderPage('push');
       });
+    });
+    // The list follows the search once the typing pauses, not on every
+    // letter, so a phone is not redrawing the page mid-word.
+    let searchTimer = null;
+    search.addEventListener('input', () => {
+      page = 1;
+      seasonAll = false;
+      if(searchTimer) clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => { searchTimer = null; renderPage('replace'); }, 150);
+      // The English site finds a walk by its Italian name too (trail-search.js).
+      const finder = window.DoloPawsTrailSearch;
+      if(finder) finder.ensureItalianNames(() => { if(search.value.trim()) renderPage('replace'); });
+    });
+    const offSeasonHost = document.getElementById('browseOffSeason');
+    if(offSeasonHost) offSeasonHost.addEventListener('click', event => {
+      const button = event.target.closest('[data-off-season]');
+      if(!button) return;
+      seasonAll = button.getAttribute('data-off-season') === 'show';
+      page = 1;
+      renderPage('push');
     });
     countrySelect.addEventListener('change', () => {
       countryValue = countrySelect.value;
@@ -2129,6 +2214,7 @@
     });
     clear.addEventListener('click', () => {
       search.value = '';
+      seasonAll = false;
       risk.value = distance.value = 'all';
       countryValue = 'all';
       regionValue = 'all';

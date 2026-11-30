@@ -129,6 +129,7 @@
     { value:'aosta', label:'Valle d\'Aosta', countryCode:'IT' },
     { value:'piedmont', label:tx('Piedmont'), countryCode:'IT' },
     { value:'veneto', label:tx('Veneto'), countryCode:'IT' },
+    { value:'liguria', label:tx('Liguria'), countryCode:'IT' },
     { value:'frenchalps', label:tx('French Alps'), countryCode:'FR' },
     { value:'tyrol', label:tx('Tyrol & Carinthia'), countryCode:'AT' },
     { value:'switzerland', label:tx('Switzerland'), countryCode:'CH' },
@@ -308,6 +309,7 @@
       if(generation !== renderGeneration || !document.body.contains(mapEl) || typeof maplibregl === 'undefined') return null;
       const firstStart = collectionTrails.map(startCoordinates).find(Boolean) || [11.9,46.55];
       const map = new maplibregl.Map({
+        locale:window.DoloPawsMapRuntime.mapLocale && window.DoloPawsMapRuntime.mapLocale(),
         container:mapEl,
         style:'https://tiles.openfreemap.org/styles/liberty',
         center:firstStart,

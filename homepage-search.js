@@ -348,7 +348,31 @@
     }).sort(function (a, b) { return b.score - a.score; });
     // The walks to go on now first, those out of season this month after.
     var words = window.DoloPawsTrailSeasonWords;
-    return words ? words.inSeasonFirst(ranked, function (e) { return e.t.season; }, new Date().getMonth() + 1) : ranked;
+    var seasoned = words ? words.inSeasonFirst(ranked, function (e) { return e.t.season; }, new Date().getMonth() + 1) : ranked;
+    // A walk whose name matches the search comes before one that is only in
+    // the place; walks that match alike keep the order above (trail-search.js).
+    var finder = window.DoloPawsTrailSearch;
+    return finder && state.query.trim() ? finder.rank(seasoned, state.query, function (e) { return e.t; }) : seasoned;
+  }
+
+  // The walks the search would find that are hidden as out of season this
+  // month, so the box can say so instead of "no trails match".
+  function hiddenOutOfSeason() {
+    var filters = window.DoloPawsDiscoveryFilters;
+    if (!filters || typeof filters.hiddenOutOfSeason !== 'function' || !state.query.trim()) return [];
+    try { return filters.hiddenOutOfSeason(trails, discoveryState(), { chairliftSafe: chairliftSafe() }); }
+    catch (e) { return []; }
+  }
+  function offSeasonHref() {
+    var browse = canonicalBrowseState();
+    browse.season = 'all';
+    return window.DoloPawsDiscoveryState ? window.DoloPawsDiscoveryState.browseHref(browse) : 'browse-trails.html';
+  }
+  function offSeasonLine(count, none) {
+    var words = none
+      ? tr(count === 1 ? 'hp.sug.offSeasonOnlyOne' : 'hp.sug.offSeasonOnlyMany', count === 1 ? '1 walk is out of season now' : '{n} walks are out of season now', { n: count })
+      : tr(count === 1 ? 'hp.sug.offSeasonMoreOne' : 'hp.sug.offSeasonMoreMany', count === 1 ? '1 more walk is out of season now' : '{n} more walks are out of season now', { n: count });
+    return '<a class="hp-sug-offseason" href="' + esc(offSeasonHref()) + '">' + esc(words) + ' · <strong>' + esc(tr('hp.sug.offSeasonShow', 'Show them')) + '</strong></a>';
   }
 
   // ---- weekly featured collection (rotating editorial catalogue) ----
@@ -469,6 +493,15 @@
     var n = list.length;
     var countTxt = countText(n);
     var forDog = tr('hp.sug.forDog', 'for {name}', { name: esc(m.name.toLowerCase()) });
+    var hidden = hiddenOutOfSeason();
+    if (!n && hidden.length) {
+      el.suggest.innerHTML =
+        '<div class="hp-sug-empty"><div class="hp-sug-empty-h">' + tr('hp.sug.noneInSeason', 'No walks for “{query}” are in season now', { query: esc(state.query.trim()) }) + '</div>' +
+        '<p>' + offSeasonLine(hidden.length, true) + '</p></div>';
+      el.search.removeAttribute('aria-activedescendant');
+      if(el.searchStatus) el.searchStatus.textContent = tr('hp.sug.noneInSeasonStatus', 'No walks in season now; some are out of season.');
+      return;
+    }
     if (!n) {
       el.suggest.innerHTML =
         '<div class="hp-sug-empty"><div class="hp-sug-empty-h">' + tr('hp.sug.noMatch', 'No trails match “{query}”', { query: esc(state.query.trim()) }) + '</div>' +
@@ -492,6 +525,7 @@
           '<span class="hp-sug-match"><span class="verdict" style="color:' + ti.color + '">' + esc(ti.label) + '</span><span class="lab">' + forDog + '</span></span>' +
         '</button>';
       }).join('') +
+      (hidden.length ? offSeasonLine(hidden.length, false) : '') +
       '<button type="button" class="hp-sug-more" data-action="search">' +
         '<span>' + tr('hp.sug.seeAll', 'See all {count} for “{query}” →', { count: countTxt, query: esc(state.query.trim()) }) + '</span>' +
         '<span class="hp-sug-key">' + esc(tr('hp.sug.enter', '↵ Enter')) + '</span></button>';
@@ -539,13 +573,8 @@
     ].filter(Boolean).join(' · ');
   }
 
-  var RISK_KEYS = { 'low-risk':'legend.low', 'moderate':'legend.moderate', 'caution':'legend.caution' };
   function cardFacts(trail) {
     var icons = window.DoloPawsIcons, trust = window.DoloPawsTrailTrust;
-    var df = difficulty(trail);
-    var riskWords = tr(RISK_KEYS[df.value], df.label);
-    var risk = icons ? icons.badgeHtml(df.value, riskWords)
-      : '<span class="dp-badge dp-badge--' + df.value + '"><span>' + esc(riskWords) + '</span></span>';
     // An earned verification is the tick after the name (verifiedTick);
     // a reviewed or imported walk still says so in a chip.
     var provenance = '';
@@ -570,7 +599,8 @@
           return sunTag ? '<span class="browse-season browse-season--sun-' + sunTag.kind + '">' + esc(sunTag.label) + '</span>' : '';
         })();
     }
-    return risk + provenance + season;
+    // The risk is the card's "Watch" line now, not a chip beside the verdict.
+    return provenance + season;
   }
 
   // The engine's own verdict, as the Trails page asks for it: a strong option
@@ -581,7 +611,9 @@
     if (!shared) return null;
     try {
       var rec = window.DoloPawsScoring.recommendTrail(trail, effectiveOverrides(activeProfile(), null), conditionsFor(trail));
-      return shared.verdictFor(rec);
+      var result = shared.verdictFor(rec);
+      result.recommendation = rec;
+      return result;
     } catch (e) { return shared.verdictFor(scoreOf(trail)); }
   }
 
@@ -605,18 +637,31 @@
     if (!verdict || !verdict.label) return '';
     var who = subjectLabel();
     who = who.charAt(0).toLowerCase() + who.slice(1);
+    var pct = typeof verdict.score === 'number' && isFinite(verdict.score) ? ' · ' + Math.round(verdict.score) + '%' : '';
     return '<span class="tcard__verdict tcard__verdict--' + verdict.tone + '">' +
-      esc(verdict.label) + ' <small>' + esc(who) + '</small></span>';
+      esc(verdict.label) + pct + ' <small>' + esc(who) + '</small></span>';
+  }
+
+  // The trail's risk, said as the reason to watch rather than as a second
+  // rating beside the verdict (match-verdict.js cardWatch).
+  function watchLine(trail, verdict) {
+    var shared = window.OrmaMatchVerdict;
+    if (!shared || typeof shared.cardWatch !== 'function') return '';
+    var dog = state.dog === 'medium' ? '' : ((dogMeta() || {}).name || '');
+    var words = shared.cardWatch(trail, verdict && verdict.recommendation, { translate: window.t, dogName: dog });
+    return words ? '<span class="tcard__reason tcard__watch"><b>' + esc(tr('card.watch.label', 'Watch')) + ':</b> ' + esc(words) + '</span>' : '';
   }
 
   function ccardHtml(entry) {
     var trail = entry.t;
+    var verdict = verdictOf(trail);
     return '<button type="button" class="hp-ccard tcard" data-href="' + esc(trailHref(trail)) + '">' +
-      '<span class="tcard__photo">' + thumb(trail) + verdictPill(verdictOf(trail)) + '</span>' +
+      '<span class="tcard__photo">' + thumb(trail) + verdictPill(verdict) + '</span>' +
       '<span class="tcard__body">' +
         '<span class="tcard__name">' + esc(trailDisplayName(trail)) + verifiedTick(trail) + '</span>' +
         '<span class="tcard__meta">' + esc(cardMetaLine(trail)) + '</span>' +
         '<span class="tcard__chips">' + cardFacts(trail) + '</span>' +
+        watchLine(trail, verdict) +
       '</span>' +
     '</button>';
   }
@@ -1020,9 +1065,18 @@
 
   // ---- events ----
   function bind() {
+    // The suggestions follow every key; the page below them waits until the
+    // typing pauses, so a phone does not redraw it on each letter.
+    var contentTimer = null;
     el.search.addEventListener('input', function (e) {
       state.query = e.target.value; state.searched = false; state.focused = true; state.activeSuggest = -1;
-      renderSuggest(); renderContent();
+      renderSuggest();
+      if (contentTimer) clearTimeout(contentTimer);
+      contentTimer = setTimeout(function () { contentTimer = null; renderContent(); }, 150);
+      // The English site finds a walk by its Italian name too, once the names
+      // have arrived (trail-search.js).
+      var finder = window.DoloPawsTrailSearch;
+      if (finder) finder.ensureItalianNames(function () { if (showingSuggest()) renderSuggest(); });
     });
     el.search.addEventListener('focus', function () { state.focused = true; renderSuggest(); });
     el.search.addEventListener('keydown', function (e) {

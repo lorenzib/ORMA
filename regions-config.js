@@ -212,6 +212,7 @@
     ['Riva di Solto / Lake Iseo', 45.7710, 10.0400, 'Lake Iseo', 'lombardy', 'bergamo'],
     ['Tignale', 45.7390, 10.7180, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     ['Corteno Golgi / Valle Camonica', 46.1670, 10.2440, 'Valle Camonica', 'lombardy', 'brescia'],
+    ['Ponte di Legno / Valle Camonica', 46.2600, 10.5100, 'Valle Camonica', 'lombardy', 'brescia'],
     ['Toscolano Maderno', 45.6400, 10.6070, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     ['Magasa / Valvestino', 45.7800, 10.6170, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     // ---- Friuli Venezia Giulia ----
@@ -318,7 +319,14 @@
     ['Mesocco', 46.3930, 9.2330, 'Mesolcina', 'switzerland', 'graubuenden'],
     // Ticino
     ['Fusio', 46.4450, 8.6620, 'Valle Maggia', 'switzerland', 'ticino'],
+    // Val Bavona runs north-west from Bignasco towards the Ossola (Piedmont),
+    // so its hamlets need their own rows.
+    ['Foroglio', 46.3735, 8.5481, 'Valle Maggia', 'switzerland', 'ticino'],
+    ['San Carlo (Val Bavona)', 46.4040, 8.5130, 'Valle Maggia', 'switzerland', 'ticino'],
+    ['Cavergno', 46.3460, 8.6040, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Bignasco', 46.3380, 8.6080, 'Valle Maggia', 'switzerland', 'ticino'],
+    ['Avegno', 46.2040, 8.7460, 'Valle Maggia', 'switzerland', 'ticino'],
+    ['Ponte Brolla', 46.1880, 8.7530, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Cevio', 46.3170, 8.6020, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Bosco Gurin', 46.3170, 8.4910, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Maggia', 46.2470, 8.7070, 'Valle Maggia', 'switzerland', 'ticino'],
@@ -416,6 +424,27 @@
     ['Posina', 45.7900, 11.2610, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Laghi', 45.8240, 11.2720, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Monte Novegno', 45.7700, 11.3150, 'Val Posina – Novegno', 'veneto', 'vicenza'],
+    // Liguria: the Beigua park above the Riviera di Ponente (Varazze to
+    // Arenzano) and the Valle Stura and Orba villages behind it.
+    ['Varazze', 44.3600, 8.5770, 'Beigua – Riviera', 'liguria', 'savona'],
+    ['Cogoleto', 44.3890, 8.6460, 'Beigua – Riviera', 'liguria', 'genova'],
+    ['Arenzano', 44.4030, 8.6820, 'Beigua – Riviera', 'liguria', 'genova'],
+    ['Sassello', 44.4810, 8.4930, 'Beigua – Sassello and Urbe', 'liguria', 'savona'],
+    ['Piampaludo', 44.4680, 8.5800, 'Beigua – Sassello and Urbe', 'liguria', 'savona'],
+    ['Vara Inferiore (Urbe)', 44.4660, 8.6080, 'Beigua – Sassello and Urbe', 'liguria', 'savona'],
+    ['Masone', 44.5020, 8.7160, 'Beigua – Valle Stura and Orba', 'liguria', 'genova'],
+    ['Campo Ligure', 44.5360, 8.7000, 'Beigua – Valle Stura and Orba', 'liguria', 'genova'],
+    ['Rossiglione', 44.5630, 8.6690, 'Beigua – Valle Stura and Orba', 'liguria', 'genova'],
+    ['Tiglieto', 44.5230, 8.6190, 'Beigua – Valle Stura and Orba', 'liguria', 'genova'],
+    // The Alta Via dei Monti Liguri above Valle Arroscia (Imperia), at the
+    // Colle di Nava pass to the Alta Val Tanaro.
+    ['Colle di Nava', 44.0850, 7.8730, 'Alta Via – Valle Arroscia', 'liguria', 'imperia'],
+    ['Pornassio', 44.0700, 7.8700, 'Alta Via – Valle Arroscia', 'liguria', 'imperia'],
+    ['Armo', 44.0870, 7.9140, 'Alta Via – Valle Arroscia', 'liguria', 'imperia'],
+    ['Pieve di Teco', 44.0480, 7.9160, 'Alta Via – Valle Arroscia', 'liguria', 'imperia'],
+    // The hills above Genoa: the Righi, at the top of the Zecca–Righi funicular,
+    // above Val Bisagno.
+    ['Genova – Righi', 44.4340, 8.9330, 'Genova hills – Val Bisagno', 'liguria', 'genova'],
     // The French Alps south of Savoy (#1235): Isère's massifs, the Hautes-Alpes,
     // the Ubaye and the Mercantour valleys. Village centres checked against
     // Nominatim on 4 Nov 2026.
@@ -453,6 +482,10 @@
     ['Saint-Véran', 44.7004, 6.8682, 'Queyras – Guillestrois', 'frenchalps', 'hautes-alpes'],
     ['Embrun', 44.5642, 6.4958, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
     ['Savines-le-Lac', 44.5258, 6.4050, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
+    // Serre-Ponçon communes of the first Hautes-Alpes batch (Nominatim, 28 Nov 2026).
+    ['Le Sauze-du-Lac', 44.4783, 6.3147, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
+    ['Crots', 44.5329, 6.4710, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
+    ['Crévoux', 44.5302, 6.6289, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
     ['Gap', 44.5612, 6.0821, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
     ['Saint-Bonnet-en-Champsaur', 44.6827, 6.0746, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
     ['Orcières', 44.6845, 6.3246, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
@@ -482,6 +515,7 @@
     aosta: { label: 'Valle d\'Aosta', country: 'Italy', countryCode: 'IT' },
     piedmont: { label: 'Piedmont', country: 'Italy', countryCode: 'IT' },
     veneto: { label: 'Veneto', country: 'Italy', countryCode: 'IT' },
+    liguria: { label: 'Liguria', country: 'Italy', countryCode: 'IT' },
     tyrol: { label: 'Tyrol & Carinthia', country: 'Austria', countryCode: 'AT' },
     switzerland: { label: 'Switzerland', country: 'Switzerland', countryCode: 'CH' }
   };

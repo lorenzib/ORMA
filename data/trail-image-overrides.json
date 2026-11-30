@@ -428,6 +428,23 @@
       }
     },
     {
+      "id": "ascona-locarno-foroglio-calnegia-foroglio",
+      "approvedReviewId": "commons-ascona-locarno-foroglio-calnegia-foroglio-on-route",
+      "approvedAt": "2026-11-28T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/val-calnegia-footbridge.jpg",
+        "heroImage": "images/trails/val-calnegia-footbridge.jpg",
+        "imageAlt": "A rustic wooden footbridge over a clear mountain stream between granite slabs, with a green valley and peaks behind",
+        "imageCredit": "A wooden footbridge over the Calnègia stream, Val Calnègia",
+        "imageCreditText": "A wooden footbridge over the Calnègia stream, Val Calnègia by Irene Grassi",
+        "imageCreator": "Irene Grassi",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_Calneggia_(14467184708).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "auronzo-namos",
       "approvedReviewId": "commons-auronzo-namos-on-route",
       "approvedAt": "2026-11-16T12:00:00.000Z",
@@ -598,6 +615,23 @@
       }
     },
     {
+      "id": "camonica-rifugio-bozzi",
+      "approvedReviewId": "commons-camonica-rifugio-bozzi-on-route",
+      "approvedAt": "2026-11-23T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/camonica-rifugio-bozzi-case-di-viso.jpg",
+        "heroImage": "images/trails/camonica-rifugio-bozzi-case-di-viso.jpg",
+        "imageAlt": "A green alpine valley with a cluster of stone and wooden huts, a gravel road winding through the meadows, conifers on the slopes and snowy peaks in the distance",
+        "imageCredit": "Case di Viso and the Valle di Viso, seen on the way down from the Rifugio Bozzi",
+        "imageCreditText": "Case di Viso and the Valle di Viso, seen on the way down from the Rifugio Bozzi by Snowdog",
+        "imageCreator": "Snowdog",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Case_di_Viso_scendendo_dal_Rifugio_Bozzi.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "camonica-val-brandet",
       "approvedReviewId": "commons-camonica-val-brandet-on-route",
       "approvedAt": "2026-11-19T12:00:00.000Z",
@@ -611,6 +645,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ponte_in_legno_-_Sant'Antonio_-_Corteno_Golgi_(Foto_Luca_Giarelli).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "camonica-val-malza",
+      "approvedReviewId": "commons-camonica-val-malza-on-route",
+      "approvedAt": "2026-11-23T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/camonica-val-malza-rifugio.jpg",
+        "heroImage": "images/trails/camonica-val-malza-rifugio.jpg",
+        "imageAlt": "A wooden mountain hut with a long balcony stands on a grassy slope above a rocky stream, with waterfalls on the craggy hillside behind and alpenrose in flower",
+        "imageCredit": "The Rifugio Val Malza above its stream, at the end of the walk",
+        "imageCreditText": "The Rifugio Val Malza above its stream, at the end of the walk by Denis Faustinelli",
+        "imageCreator": "Denis Faustinelli",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Malga_Val_Malza_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -2587,6 +2638,57 @@
       }
     },
     {
+      "id": "hautes-alpes-lac-du-crachet",
+      "approvedReviewId": "mapillary-hautes-alpes-lac-du-crachet-on-route",
+      "approvedAt": "2026-11-28T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-crachet-torrent-path.jpg",
+        "heroImage": "images/trails/hautes-alpes-crachet-torrent-path.jpg",
+        "imageAlt": "A narrow earth path climbing a green slope beside a rushing, stony mountain torrent, with a walker ahead and bare scree slopes under a blue sky",
+        "imageCredit": "The path beside the Crachet torrent below the lake",
+        "imageCreditText": "The path beside the Crachet torrent below the lake by etrimaille",
+        "imageCreator": "etrimaille",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=374820150557781",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-les-terrassettes",
+      "approvedReviewId": "commons-hautes-alpes-les-terrassettes-on-route",
+      "approvedAt": "2026-11-28T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-terrassettes-boscodon-path.jpg",
+        "heroImage": "images/trails/hautes-alpes-terrassettes-boscodon-path.jpg",
+        "imageAlt": "A broad gravel path beside a low stone wall leading to the stone buildings and bell tower of Boscodon Abbey, with walkers ahead and green woods around",
+        "imageCredit": "The path past Boscodon Abbey at the start",
+        "imageCreditText": "The path past Boscodon Abbey at the start by Benoît Prieur",
+        "imageCreator": "Benoît Prieur",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chemin_à_Crots_et_l'abbaye_de_Boscodon_au_second_plan_(mai_2021).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-port-st-pierre",
+      "approvedReviewId": "commons-hautes-alpes-port-st-pierre-on-route",
+      "approvedAt": "2026-11-28T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-port-st-pierre-lake-view.jpg",
+        "heroImage": "images/trails/hautes-alpes-port-st-pierre-lake-view.jpg",
+        "imageAlt": "The deep blue Serre-Ponçon lake between wooded headlands and bare grey hills under a clear sky, seen from high above the shore",
+        "imageCredit": "The Serre-Ponçon lake from the belvédère at Le Sauze-du-Lac",
+        "imageCreditText": "The Serre-Ponçon lake from the belvédère at Le Sauze-du-Lac by Pierre Goiffon",
+        "imageCreator": "Pierre Goiffon",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_Serre_Ponçon_2017_1.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "iseo-colmi",
       "approvedReviewId": "mapillary-iseo-colmi-on-route",
       "approvedAt": "2026-11-19T12:00:00.000Z",
@@ -3283,6 +3385,108 @@
       }
     },
     {
+      "id": "liguria-arenzano-aguetta-lago-tina",
+      "approvedReviewId": "commons-liguria-arenzano-aguetta-lago-tina-on-route",
+      "approvedAt": "2026-11-28T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-lago-della-tina.jpg",
+        "heroImage": "images/trails/liguria-lago-della-tina.jpg",
+        "imageAlt": "A waterfall pouring between dark rock walls into a deep, still pool, with a smooth sloping slab of pale rock on the right",
+        "imageCredit": "The waterfall and pool of the Lago della Tina, in January",
+        "imageCreditText": "The waterfall and pool of the Lago della Tina, in January by Mhiv",
+        "imageCreator": "Mhiv",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_da_Tina.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-av-colle-di-nava-passo-di-prale",
+      "approvedReviewId": "commons-liguria-av-colle-di-nava-passo-di-prale-on-route",
+      "approvedAt": "2026-11-28T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-av-san-bernardo-chapel.jpg",
+        "heroImage": "images/trails/liguria-av-san-bernardo-chapel.jpg",
+        "imageAlt": "A small cream-coloured chapel with a tiled roof in a green meadow, a tall cedar beside a gravel lane and wooded hills behind",
+        "imageCredit": "The San Bernardo chapel and its cedar beside the lane, San Bernardo d’Armo",
+        "imageCreditText": "The San Bernardo chapel and its cedar beside the lane, San Bernardo d’Armo by N.Longo",
+        "imageCreator": "N.Longo",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Capélla_de_Sàn_Benàrdo_(Àrmo)_-_vìsta_con_çéddro_de_l'Atlànte.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-beigua-piampaludo-monte-rama",
+      "approvedReviewId": "commons-liguria-beigua-piampaludo-monte-rama-on-route",
+      "approvedAt": "2026-11-21T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-beigua-rama-stone-river.jpg",
+        "heroImage": "images/trails/liguria-beigua-rama-stone-river.jpg",
+        "imageAlt": "A long band of grey boulders runs across a green mountain meadow below a rounded hill with dark pines along its top, under a clear blue sky",
+        "imageCredit": "A river of grey stones across the ridge meadows near Monte Rama, on the walk",
+        "imageCreditText": "A river of grey stones across the ridge meadows near Monte Rama, on the walk by Riccardo Ortelli",
+        "imageCreator": "Riccardo Ortelli",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Parco_Beigua_-_fiume_di_pietre.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-beigua-vara-monte-argentea",
+      "approvedReviewId": "commons-liguria-beigua-vara-monte-argentea-on-route",
+      "approvedAt": "2026-11-21T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-beigua-argentea-meadow-path.jpg",
+        "heroImage": "images/trails/liguria-beigua-argentea-meadow-path.jpg",
+        "imageAlt": "A narrow path crosses a green mountain meadow towards a rounded hill with a few dark pines, under a blue sky with big white clouds",
+        "imageCredit": "The path across the open ridge meadows of the Beigua park, on the walk",
+        "imageCreditText": "The path across the open ridge meadows of the Beigua park, on the walk by Superchilum",
+        "imageCreator": "Superchilum",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gita_Parco_del_Beigua_WLE_2019_69.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-beigua-vara-monte-rama",
+      "approvedReviewId": "commons-liguria-beigua-vara-monte-rama-on-route",
+      "approvedAt": "2026-11-21T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-beigua-rama-pine-meadow.jpg",
+        "heroImage": "images/trails/liguria-beigua-rama-pine-meadow.jpg",
+        "imageAlt": "Tall pine trees stand in a sunny meadow of long green grass with scattered rocks and white flowers, under a clear blue sky",
+        "imageCredit": "Pines in the long grass of the ridge meadows near Monte Rama, on the walk",
+        "imageCreditText": "Pines in the long grass of the ridge meadows near Monte Rama, on the walk by BelPatty86",
+        "imageCreator": "BelPatty86",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pini_marittimi_parco.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-genova-righi-trensasco",
+      "approvedReviewId": "commons-liguria-genova-righi-trensasco-on-route",
+      "approvedAt": "2026-11-28T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-righi-aqueduct-path.jpg",
+        "heroImage": "images/trails/liguria-righi-aqueduct-path.jpg",
+        "imageAlt": "A wide gravel path along a grassy hillside with a few walkers ahead, scattered pines and an old fort on the ridge above",
+        "imageCredit": "The aqueduct path between the Righi and Trensasco, in January (cropped from a panorama)",
+        "imageCreditText": "The aqueduct path between the Righi and Trensasco, in January (cropped from a panorama) by Sidvics",
+        "imageCreator": "Sidvics",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Panorama_dal_percorso_Righi_-_Trensasco_-_Gennaio_2018.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lombardia-bergamo-colle-maresana",
       "approvedReviewId": "commons-lombardia-bergamo-colle-maresana-on-route",
       "approvedAt": "2026-11-19T12:00:00.000Z",
@@ -3895,18 +4099,18 @@
     },
     {
       "id": "osm-11795103",
-      "approvedReviewId": "commons-osm-11795103",
-      "approvedAt": "2026-09-08T14:40:21.781Z",
+      "approvedReviewId": "hand-audit-osm-11795103",
+      "approvedAt": "2026-11-28T00:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/osm-11795103-meransen.jpg",
-        "heroImage": "images/trails/osm-11795103-meransen.jpg",
-        "imageAlt": "Mown pasture and timber fencing above Meransen with a farm at the right, the Eisack valley below and the Dolomites along the horizon.",
-        "imageCredit": "Meransen",
-        "imageCreditText": "Meransen by Gianni Bassini",
-        "imageCreator": "Gianni Bassini",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Meransen_-_panoramio_(4).jpg",
+        "imageIcon": "images/trails/osm-11795103-muehlbacher-klause.jpg",
+        "heroImage": "images/trails/osm-11795103-muehlbacher-klause.jpg",
+        "imageAlt": "The Mühlbacher Klause, a ruined medieval fortress of grey stone towers and walls on the valley floor below the walk, with forested slopes behind.",
+        "imageCredit": "The Mühlbacher Klause",
+        "imageCreditText": "The Mühlbacher Klause by Martin Kraft",
+        "imageCreator": "Martin Kraft",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:MK41196_M%C3%BChlbacher_Klause.jpg",
         "imageSourceType": "licensed-source"
       }
     },
