@@ -337,8 +337,11 @@ describe('the existing-site verification boundary',()=>{
     // Lac des Béraudes and Laval to the Refuge des Drayères in the Clarée,
     // Lac des Chiens above Cervières, Clos Raffin above La Grave and the
     // Fort Dauphin and Fort des Trois Têtes from La Vachette.
-    expect(catalogue).toHaveLength(591);
-    expect(currentSiteTrails(catalogue)).toHaveLength(589);
+    // Then 593 and 591 with two more Hautes Vallées walks above Névache:
+    // the Lac Long and Lac Rond loop from Laval in the Clarée, and the Lac
+    // Lavoir from the Granges de la Vallée Étroite.
+    expect(catalogue).toHaveLength(593);
+    expect(currentSiteTrails(catalogue)).toHaveLength(591);
   });
 
   test('requires the artwork the public trail page needs',()=>{

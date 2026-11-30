@@ -4433,6 +4433,22 @@
       "quote": "Départ : Laval · Boucle · Distance : 6,2 km · Dénivelé positif : 171 m · Durée : 2 h · Difficulté : Facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T12:00:00.000Z"
+    },
+    "hautes-alpes-lacs-long-et-rond": {
+      "url": "https://www.alpesrando.net/trek/19591",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Boucle du lac Long et lac Rond des Muandes",
+      "quote": "Départ : Parking de Laval · Boucle · Distance : 8,6 km · Dénivelé positif : 443 m · Durée : 4 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "hautes-alpes-lac-lavoir": {
+      "url": "https://www.alpesrando.net/trek/19695",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Lac Lavoir",
+      "quote": "Départ : Parking des Granges de la Vallée Étroite · Aller-retour · Distance : 11,2 km · Dénivelé positif : 544 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
     }
   }
 }

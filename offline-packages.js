@@ -156,6 +156,8 @@
     'hautes-alpes-lac-de-souliers': "Lac de Souliers from the Casse Déserte",
     'hautes-alpes-lac-des-beraudes': "Lac des Béraudes from Laval",
     'hautes-alpes-lac-des-chiens': "Lac des Chiens from Le Bourget",
+    'hautes-alpes-lac-lavoir': "Lac Lavoir from the Granges de la Vallée Étroite",
+    'hautes-alpes-lacs-long-et-rond': "Lac Long and Lac Rond loop from Laval",
     'hautes-alpes-laval-drayeres': "Laval to the Refuge des Drayères",
     'hautes-alpes-tour-du-bois': "Tour du Bois from La Bâtie-Vieille",
     'iseo-colmi': "Santa Maria del Giogo to I Colmi",
