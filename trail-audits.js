@@ -76517,6 +76517,75 @@
       ],
       startPoint: { lat: 45.509192, lng: 7.750062, label: "Piazza Martiri 1944, Traversella, the board’s start" },
       desc: "From the mountain village of Traversella past its old iron mines and mine museum up to open pastures above Valchiusella, round them and back down the same path. About 8.3 km and 415 m up, as measured by ORMA."
+    },
+    'liguria-beigua-foresta-deiva': {
+      // Hand audit: 30 November 2026, verified on arrival (Liguria batch 2, Beigua park; the Foresta della Deiva nature trail).
+      // the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website: “La foresta della Deiva”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sassello. Park: Parco naturale regionale del Beigua (Foresta Demaniale della Deiva), lead everywhere in the park. Natura 2000 (OSM, protect_class 97; listed on the park’s page): the loop crosses the special area of conservation IT1321313 Foresta della Deiva – Torrente Erro. Roads: none; the whole walk is the forest road (OSM track) and 300 m of service road. Grade T (Turistico) on the park’s page; no sac_scale on the line. The park’s GPX starts at Castello Bellavista, so the access road from the car park appears as an out-and-back at the start, and the 50 m spur to the villa as a short side trip; both are the park’s own line. Drawn 12.0 km against 13 km published (8%).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sassello",
+      distance: 13,
+      elevation: 300,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "The Beigua park publishes this nature trail as a loop from Sassello (13 km, 300 m of climb, 4 h). Its line walks the forest road from the car park up to Castello Bellavista and back down at the end, as the drawn line does.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park in the square by the big wooden “Foresta della Deiva” sign on the SP334 del Giovo, just before the old centre of Sassello, as the park describes.",
+        "sequence": "Cross the bridge over the Rio del Giovo by the forest keeper’s house (Casa del Parco) and follow the wide forest road up through the spruce and Douglas fir to the saddle at Castello Bellavista, about 30 minutes. Take the right-hand road to walk the loop anticlockwise: across the north slopes past the turn for the Giumenta, then roughly level through the woods to the Passo Salmaceto, and back along the sunny south-east slopes to Castello Bellavista. Go back down the forest road to the car park.",
+        "switches": "Bridge over the Rio del Giovo by the Casa del Parco; forest road up to the saddle at Castello Bellavista; right-hand road, loop anticlockwise past the Giumenta turn; Passo Salmaceto; south-east slopes back to Castello Bellavista; forest road down to the car park.",
+        "sources": [
+          {
+            "label": "Parco del Beigua, La foresta della Deiva (itinerary page)",
+            "url": "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=3436",
+            "authority": "Ente Parco del Beigua",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Castello Bellavista in the Foresta della Deiva, where the loop starts and ends (Fasp13 on Wikimedia Commons, CC BY-SA 4.0), 15 September 2024, 13 m from the line.",
+        route: "Official loop of 13 km from The car park by the Foresta della Deiva sign on the SP334 at Sassello, as the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website publishes it; the stored line is drawn on 15 OSM ways along the published line, 12 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by the Foresta della Deiva sign at Sassello, cross the Rio del Giovo and follow the forest road up to Castello Bellavista, then walk the Anello Deiva (OSM 526F) anticlockwise past the Giumenta turn and the Passo Salmaceto back to the castle, and the forest road down to the car park. The loop has no paint waymarks; arrows mark the main turns.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 13 km, 300 m of climb, 4 h (Parco del Beigua). On the line from about 360 m at the Rio del Giovo to about 650 m at the Passo Salmaceto (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco naturale regionale del Beigua, “La foresta della Deiva” (its itinerary page, with figures and GPX)",
+          "Ente Parco del Beigua, “Perché i cani vanno tenuti al guinzaglio nel Parco del Beigua”: dogs must always be on a lead throughout the regional park (Piano Integrato del Parco, Misure Regolamentari Gestionali art. 27.1.2 f; fines of €1,000–10,000 under LR 28/2009 art. 18 c), and in the linked Natura 2000 sites from 31 March to 31 July",
+          "Natura 2000 (OSM, protect_class 97; listed on the park’s page): the loop crosses the special area of conservation IT1321313 Foresta della Deiva – Torrente Erro",
+          "Comune di Sassello: no police or animal regulation with a dog rule was found online, so the park rule and the Italian national rule (a lead of at most 1.5 m in places open to the public and a muzzle carried) apply",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 71,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The forest road is open to park and forestry vehicles: keep your dog close when you hear one","The loop has no paint waymarks, only arrows at the main turns: keep to the wide forest road"],
+      terrainType: "Wide forest road",
+      shadeDescription: "Mostly in conifer and mixed woods; the south-east slopes after the Passo Salmaceto are open and sunny.",
+      terrainDescription: "A long, gentle loop on the wide forest road of the Foresta Demaniale della Deiva, a state forest in the Beigua park above Sassello: up through planted spruce and Douglas fir to the nineteenth-century Castello Bellavista, round the north slopes with views over Sassello, and back over the dry serpentine slopes facing Monte Beigua.",
+      waterDescription: "OSM maps a drinking-water tap by Castello Bellavista, at the top of the access road (about km 2.8 on the line). Bring water for the loop and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Beigua park requires a lead everywhere in the park, all year. The wide road makes passing other walkers and vehicles easy.",
+      tips: "Start at the car park by the Foresta della Deiva sign on the road into Sassello: 13 km and 300 m of climb in about 4 h, as the park lists. A 500 m detour from the Giumenta turn leads to the park’s picnic area and a restored chestnut-drying hut; it is not on the line.",
+      sourceLinks: [
+        { label: "Parco del Beigua, La foresta della Deiva", url: "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=3436" },
+        { label: "Parco del Beigua: why dogs must be on a lead in the park (PDF)", url: "https://www.parcobeigua.it/pdf/Perche.cani.guinzaglio.nel.Beigua.pdf" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.13,"note":"The 50 m spur from the saddle to Castello Bellavista, as the park’s line walks it."},{"km":1.51,"note":"The forest road down to the car park at the Rio del Giovo, where the walk starts: walked up at the start and down at the end, as the park’s line runs."}],
+      startPoint: { lat: 44.476139, lng: 8.477393, label: "The car park by the Foresta della Deiva sign on the SP334 at Sassello, the published start" },
+      desc: "A long, easy loop on the forest road of the Foresta della Deiva above Sassello, in the Beigua park: up to Castello Bellavista, round the state forest past the Passo Salmaceto and back down. About 13 km and 4 h."
     }
   };
 

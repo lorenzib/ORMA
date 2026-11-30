@@ -189,6 +189,7 @@
     'lesachtal-tuffbad': "Tuffbad loop, Lesachtal",
     'liguria-arenzano-aguetta-lago-tina': "Agueta and the Lago della Tina",
     'liguria-av-colle-di-nava-passo-di-prale': "Colle di Nava to Passo di Prale",
+    'liguria-beigua-foresta-deiva': "The Foresta della Deiva loop",
     'liguria-beigua-piampaludo-monte-rama': "Piampaludo to Monte Rama",
     'liguria-beigua-vara-monte-argentea': "Vara Inferiore to Monte Argentea",
     'liguria-beigua-vara-monte-rama': "Vara Inferiore to Monte Rama",

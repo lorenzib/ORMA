@@ -3419,6 +3419,23 @@
       }
     },
     {
+      "id": "liguria-beigua-foresta-deiva",
+      "approvedReviewId": "commons-liguria-beigua-foresta-deiva-on-route",
+      "approvedAt": "2026-11-30T11:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-beigua-deiva-castello-bellavista.jpg",
+        "heroImage": "images/trails/liguria-beigua-deiva-castello-bellavista.jpg",
+        "imageAlt": "A pale nineteenth-century villa with a crenellated tower stands behind tall conifers at the edge of a sunny green meadow, under a clear blue sky",
+        "imageCredit": "Castello Bellavista in the Foresta della Deiva, where the loop starts and ends",
+        "imageCreditText": "Castello Bellavista in the Foresta della Deiva, where the loop starts and ends by Fasp13",
+        "imageCreator": "Fasp13",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sassello_-_Castello_Bellavista_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-beigua-piampaludo-monte-rama",
       "approvedReviewId": "commons-liguria-beigua-piampaludo-monte-rama-on-route",
       "approvedAt": "2026-11-21T22:00:00.000Z",
