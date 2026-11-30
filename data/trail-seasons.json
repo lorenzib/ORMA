@@ -3333,6 +3333,30 @@
         "highPoint": 1258
       }
     },
+    "lugnacco-antica-val-di-chy": {
+      "highPoint": 714,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/it/r/305297915",
+          "accessedAt": "2026-11-28"
+        }
+      }
+    },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "highPoint": 1561,
       "recommended": {
@@ -7379,6 +7403,30 @@
         }
       }
     },
+    "traversella-le-miniere": {
+      "highPoint": 1154,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/it/r/305298573",
+          "accessedAt": "2026-11-28"
+        }
+      }
+    },
     "traversella-sentiero-delle-anime": {
       "highPoint": 1379,
       "recommended": {
@@ -8147,6 +8195,30 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/812014696",
           "accessedAt": "2026-11-07"
+        }
+      }
+    },
+    "valchiusella-alice-laghi": {
+      "highPoint": 775,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/it/r/305298218",
+          "accessedAt": "2026-11-28"
         }
       }
     },
