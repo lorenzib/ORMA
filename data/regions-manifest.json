@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T15:32:38.024Z",
+  "generatedAt": "2026-11-30T15:59:40.844Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -394,8 +394,8 @@
       "optional": []
     },
     "savoy": {
-      "trailCount": 69,
-      "trails": "data/regions/savoy-trails.js?v=7c228100cb3d",
+      "trailCount": 71,
+      "trails": "data/regions/savoy-trails.js?v=b78ecdc6eb75",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
@@ -465,7 +465,9 @@
         "haute-savoie-rochebrune-crests": "data/trail-details/haute-savoie-rochebrune-crests.js?v=045bfe51d534",
         "haute-savoie-lac-de-gers-from-samoens": "data/trail-details/haute-savoie-lac-de-gers-from-samoens.js?v=09681444d1b1",
         "haute-savoie-chalets-de-doran": "data/trail-details/haute-savoie-chalets-de-doran.js?v=8601df8cf302",
-        "haute-savoie-lac-d-armancette": "data/trail-details/haute-savoie-lac-d-armancette.js?v=068ba09ef10d"
+        "haute-savoie-lac-d-armancette": "data/trail-details/haute-savoie-lac-d-armancette.js?v=068ba09ef10d",
+        "haute-savoie-plateau-des-pres-par-la-balme": "data/trail-details/haute-savoie-plateau-des-pres-par-la-balme.js?v=3886d0b86bb7",
+        "haute-savoie-sentier-de-lornaz-verchaix": "data/trail-details/haute-savoie-sentier-de-lornaz-verchaix.js?v=113b3d881f43"
       },
       "water": "data/regions/savoy-water.geojson",
       "hutsBars": "data/regions/savoy-huts-bars.geojson",
@@ -1176,6 +1178,8 @@
     "haute-savoie-lac-de-gers-from-samoens": "savoy",
     "haute-savoie-chalets-de-doran": "savoy",
     "haute-savoie-lac-d-armancette": "savoy",
+    "haute-savoie-plateau-des-pres-par-la-balme": "savoy",
+    "haute-savoie-sentier-de-lornaz-verchaix": "savoy",
     "isere-circuit-pedestre-alpage-des-cloutons": "frenchalps",
     "isere-la-vallee-de-la-gresse": "frenchalps",
     "isere-le-canal-de-clelles": "frenchalps",
@@ -1951,6 +1955,8 @@
     "haute-savoie-lac-de-gers-from-samoens": "lac-de-gers-from-the-pont-de-lededian",
     "haute-savoie-chalets-de-doran": "chalets-de-doran-loop-from-plan-chevallier",
     "haute-savoie-lac-d-armancette": "lac-d-armancette-from-la-frasse",
+    "haute-savoie-plateau-des-pres-par-la-balme": "plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge",
+    "haute-savoie-sentier-de-lornaz-verchaix": "sentier-de-lornaz-loop-from-verchaix",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2565,6 +2571,8 @@
     "lac-de-gers-from-the-pont-de-lededian": "haute-savoie-lac-de-gers-from-samoens",
     "chalets-de-doran-loop-from-plan-chevallier": "haute-savoie-chalets-de-doran",
     "lac-d-armancette-from-la-frasse": "haute-savoie-lac-d-armancette",
+    "plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge": "haute-savoie-plateau-des-pres-par-la-balme",
+    "sentier-de-lornaz-loop-from-verchaix": "haute-savoie-sentier-de-lornaz-verchaix",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

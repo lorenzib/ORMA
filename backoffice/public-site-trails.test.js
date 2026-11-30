@@ -359,8 +359,11 @@ describe('the existing-site verification boundary',()=>{
     // Haute-Savoie: the Pierre Fendue above Sallanches, the Rochebrune
     // crests above Megève, the Lac de Gers above Samoëns, the Chalets de
     // Doran and the Lac d’Armancette above Les Contamines-Montjoie.
-    expect(catalogue).toHaveLength(612);
-    expect(currentSiteTrails(catalogue)).toHaveLength(610);
+    // Then 614 and 612 with two more Asters (CEN 74) walks: the Plateau des
+    // Prés by La Balme from Notre-Dame-de-la-Gorge, and the Sentier de
+    // Lornaz at Verchaix.
+    expect(catalogue).toHaveLength(614);
+    expect(currentSiteTrails(catalogue)).toHaveLength(612);
   });
 
   test('requires the artwork the public trail page needs',()=>{

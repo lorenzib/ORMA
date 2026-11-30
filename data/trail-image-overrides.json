@@ -2740,6 +2740,23 @@
       }
     },
     {
+      "id": "haute-savoie-plateau-des-pres-par-la-balme",
+      "approvedReviewId": "commons-haute-savoie-plateau-des-pres-par-la-balme-on-route",
+      "approvedAt": "2026-11-30T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-val-montjoie-balme.jpg",
+        "heroImage": "images/trails/haute-savoie-val-montjoie-balme.jpg",
+        "imageAlt": "A gravel track along a fenced green pasture with a wooden hut, leading down a long valley between dark wooded mountainsides in soft evening light",
+        "imageCredit": "The Val Montjoie from the Refuge de la Balme, on the walk",
+        "imageCreditText": "The Val Montjoie from the Refuge de la Balme, on the walk by Rémih",
+        "imageCreator": "Rémih",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_Montjoie_Cha%C3%AEne_des_Fiz_%40_Refuge_de_la_Balme.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "haute-savoie-rochebrune-crests",
       "approvedReviewId": "commons-haute-savoie-rochebrune-crests-on-route",
       "approvedAt": "2026-11-30T17:00:00.000Z",
@@ -2753,6 +2770,23 @@
         "imageLicence": "CC BY 2.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Meg%C3%A8ve_(51037175801).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "haute-savoie-sentier-de-lornaz-verchaix",
+      "approvedReviewId": "commons-haute-savoie-sentier-de-lornaz-verchaix-on-route",
+      "approvedAt": "2026-11-30T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haute-savoie-verchaix-church.jpg",
+        "heroImage": "images/trails/haute-savoie-verchaix-church.jpg",
+        "imageAlt": "A small rendered church with a grey slate roof and a square bell tower topped by a cross, beside a house, with a wooded mountainside behind",
+        "imageCredit": "The church of Verchaix, the start of the walk",
+        "imageCreditText": "The church of Verchaix, the start of the walk by Xavier Caré",
+        "imageCreator": "Xavier Caré",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Verchaix_-_%C3%89glise_(avant).JPG",
         "imageSourceType": "licensed-source"
       }
     },
