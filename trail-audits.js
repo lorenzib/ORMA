@@ -79114,6 +79114,332 @@
       ],
       startPoint: { lat: 45.92126, lng: 9.072314, label: "Pian delle Alpi on the road to Erbonne (Cerano d’Intelvi), the published start" },
       desc: "A short, shady loop from Pian delle Alpi up the old Linea Cadorna mule track to the Rifugio Prabello, and back along the border ridge with Switzerland. 5.5 km, about 1 h 30."
+    },
+    'alpes-de-haute-provence-sentier-de-la-rochaille': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Southern French Alps batch 1, CD04 and Mercantour Geotrek boards).
+      // the Alpes-de-Haute-Provence department’s Geotrek walking portal, Rando Alpes de Haute-Provence: “Sentier de découverte de la Rochaille”, drawn on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Val d’Oronaye (Meyronnes). Line in the Mercantour national park’s outer zone (aire d’adhésion) on 100%; no core zone, reserve, biotope order or wildlife reserve (IGN WFS). Roads: 410 m of village lanes (6%) and 80 m beside the D900 at the car park; the rest is track and path. OSM sac_scale hiking only. The board’s text includes a short out-and-back to a viewpoint, which the line draws (13% walked twice). A ford over the Rochaille torrent near Les Faysses. Dog rule: none restrictive found.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Meyronnes – Les Faysses – La Rochaille – Blockhaus de Serre la Plate – Grange des Gascons – La Combe (Val d’Oronaye)",
+      distance: 7.09,
+      elevation: 456,
+      hours: '3',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Meyronnes with a short out-and-back to a viewpoint near the top and the first few hundred metres walked both ways, as the board describes and draws it (7.09 km, 456 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park in Meyronnes, beside the D900 towards the Col de Larche, the board’s start.",
+        "sequence": "Follow the signs for La Rochaille. Pass to the right of the restaurant and climb between the houses to a junction about 100 m higher. Turn left: the tarmac becomes a level track that leads to the Les Faysses junction. Turn left past the holiday centre, then take the path on the right towards La Rochaille. Ford the torrent below the check dams, then follow the path as it drops a little and climbs in steady zigzags through the replanted Rochaille forest, past its dry-stone retaining walls. Keep climbing, make the short out-and-back to the viewpoint, then traverse to a wooden hut and a blockhouse, a relic of the Alpine Maginot line, at the Blockhaus de Serre la Plate. Carry straight on: the path drops and then makes a long traverse to a junction. Turn right towards Saint-Ours on the small path, which crosses a ravine without difficulty, to the Grange des Gascons. Go round the ruin and follow the path down to the La Combe junction. Leave the Saint-Ours path on your left and head for Les Faysses on a small path with signs naming the trees, then walk back to the car park.",
+        "switches": "Signs for La Rochaille; right of the restaurant and up between the houses; left on the level track to Les Faysses; left past the holiday centre, then right on the path to La Rochaille; ford the torrent; zigzags up through the forest; short out-and-back to the viewpoint; Blockhaus de Serre la Plate; straight on and the long traverse; right towards Saint-Ours to the Grange des Gascons; down to La Combe; towards Les Faysses on the tree-sign path; back to the car park.",
+        "sources": [
+          {
+            "label": "Alpes-de-Haute-Provence department, Sentier de découverte de la Rochaille (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/207094",
+            "authority": "Conseil départemental des Alpes-de-Haute-Provence",
+            "tag": "department",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Ubayette valley from the Serre de la Plate ridge, on the walk (Berrucomons on Wikimedia Commons, CC BY-SA 3.0), November 2009 (uploaded), 3 m from the line.",
+        route: "Official loop of 7.09 km from The car park in Meyronnes (Val d’Oronaye), on the D900 towards the Col de Larche, as the Alpes-de-Haute-Provence department’s Geotrek walking portal, Rando Alpes de Haute-Provence publishes it; the stored line is drawn on 20 OSM ways along the published line, 6.8 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Meyronnes, by Les Faysses up the Rochaille discovery path to the Blockhaus de Serre la Plate, and back by the Grange des Gascons and La Combe, as the Alpes-de-Haute-Provence department describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.09 km loop, 456 m of climb, 3:00 h, Moyen, between 1,521 m and 1,945 m (Alpes-de-Haute-Provence department, Geotrek record 207094). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpes-de-Haute-Provence department, “Sentier de découverte de la Rochaille” (rando-alpes-haute-provence.fr, Geotrek record 207094)",
+          "IGN Géoplateforme WFS: the line is outside every national park core, nature reserve, biotope order and wildlife reserve",
+          "Parc national du Mercantour: the line is in the park’s outer zone (aire d’adhésion), where the core-zone dog ban does not apply",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The path fords the Rochaille torrent near Les Faysses: it can be deep after storms or snowmelt, so check it before you cross","Keep your dog on a lead in Meyronnes and beside the D900 at the car park"],
+      terrainType: "Village lanes, a forest track and mountain paths",
+      shadeDescription: "About half shaded: pine forest on the Rochaille slopes; the ridge near the blockhouse and the traverse are open.",
+      terrainDescription: "A discovery path above the Ubayette valley: from the village of Meyronnes up through the Rochaille forest, planted on a collapsing mountainside and held by long dry-stone walls, to a viewpoint and a blockhouse of the Alpine Maginot line on the Serre de la Plate, then a long traverse back by the ruined Grange des Gascons.",
+      waterDescription: "OSM marks drinking water about 30 m from the start in Meyronnes; there is none on the way. The path fords the Rochaille torrent near the start. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead in the village and beside the road at the start.",
+      tips: "Start at the Meyronnes car park on the D900 towards the Col de Larche: 7.09 km with 456 m of climb, 3 h as the board lists. The south-facing lower slopes get hot on summer afternoons, so start early.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Sentier de découverte de la Rochaille", url: "https://www.rando-alpes-haute-provence.fr/trek/207094" },
+        { label: "Parc national du Mercantour: rules (dogs are banned in the core zone only)", url: "http://www.mercantour-parcnational.fr/fr/le-parc-national-du-mercantour/la-reglementation" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.475736, lng: 6.798403, label: "The car park in Meyronnes (Val d’Oronaye), on the D900 towards the Col de Larche, the published start" },
+      desc: "A discovery loop from Meyronnes up through the replanted Rochaille forest to a Maginot-line blockhouse above the Ubayette valley, and back by the Grange des Gascons: 7.09 km, 3 h as the Alpes-de-Haute-Provence department lists."
+    },
+    'alpes-de-haute-provence-les-metairies': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Southern French Alps batch 1, CD04 and Mercantour Geotrek boards).
+      // the Alpes-de-Haute-Provence department’s Geotrek walking portal, Rando Alpes de Haute-Provence: “Les Métairies”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: La Condamine-Châtelard. No national park core, reserve, biotope order, wildlife reserve or Natura 2000 site on the line (IGN WFS). Roads: the D900 is crossed at the start and again on the way back, with 80 m beside it at each end (primary, under the 300 m limit), 240 m of lane; the rest is forest track (9.8 km) and path. No OSM sac_scale beyond hiking. A lollipop: the stem from La Condamine through Le Châtelard to the Chemin de la Chapelue is walked both ways (36%), as the board describes. One ford of a small stream. Dog rule: none restrictive found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Condamine – Le Châtelard – Chemin de la Chapelue – Le Grach Haut – Le Grach Bas – La Chapelue (La Condamine-Châtelard)",
+      distance: 12.69,
+      elevation: 656,
+      hours: '4',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from La Condamine: through Le Châtelard to the Chemin de la Chapelue, round by the summer farms of Le Grach, and back the same way, as the board describes and draws it (12.69 km, 656 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the bridge beside the D900 in La Condamine, the board’s start.",
+        "sequence": "Cross the D900 at the pedestrian crossing and follow the Parpaillon stream on its right bank for 200 m. At the Passerelle des Pompiers, turn right on the GR 69 to the D900. Cross it and take the access lane to Le Châtelard, ahead on the left. Go through the hamlet on the level lane and carry on along a track that climbs gently on the left. It crosses a ravine on a wooden bridge and reaches a junction. At the Chemin de la Combe, leave the GR 69 and keep climbing on the track to the next fork. At the Chemin de la Chapelue, leave the way back on your right and stay on the same track to a junction beside a group of houses. Turn right onto the forest road and climb it for a long way. After several bends, just before a barrier, take another track on the right that leaves the wood in a rising traverse, to the junction with the path down. Take it and ford a stream. Before the Métairies du Serre, turn right on the steep path. It joins a way that makes two bends on the right bank of the Riou du Prat and ends on a bigger track. Turn right, pass the farms of Le Grach Haut and reach those of Le Grach Bas. At Le Grach Bas, take the path on the right over a wooden footbridge to the ruined farm of La Chapelue. Keep going down to rejoin the way up at the Chemin de la Chapelue, turn left and walk back to La Condamine the way you came, through Le Châtelard.",
+        "switches": "D900 pedestrian crossing and the Parpaillon stream; right on the GR 69 at the Passerelle des Pompiers; across the D900 to Le Châtelard; track over the wooden bridge; Chemin de la Combe, leave the GR 69; Chemin de la Chapelue, stay on the track; right on the forest road; right on the track before the barrier; path down and the ford; right on the steep path before the Métairies du Serre; right on the big track past Le Grach Haut to Le Grach Bas; right on the path over the footbridge to La Chapelue; down to the Chemin de la Chapelue, left and back through Le Châtelard.",
+        "sources": [
+          {
+            "label": "Alpes-de-Haute-Provence department, Les Métairies (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/327685",
+            "authority": "Conseil départemental des Alpes-de-Haute-Provence",
+            "tag": "department",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The hamlet of Le Châtelard, on the walk (Pmau on Wikimedia Commons, CC BY-SA 4.0), 31 May 2019, 4 m from the line.",
+        route: "Official loop of 12.69 km from The bridge beside the D900 in La Condamine-Châtelard, as the Alpes-de-Haute-Provence department’s Geotrek walking portal, Rando Alpes de Haute-Provence publishes it; the stored line is drawn on 32 OSM ways along the published line, 12.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From La Condamine, the GR 69 to Le Châtelard, then the tracks up to the summer farms of Le Grach and back by La Chapelue, as the Alpes-de-Haute-Provence department describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 12.69 km loop, 656 m of climb, 4:00 h, Moyen, between 1,274 m and 1,922 m (Alpes-de-Haute-Provence department, Geotrek record 327685). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpes-de-Haute-Provence department, “Les Métairies” (rando-alpes-haute-provence.fr, Geotrek record 327685)",
+          "IGN Géoplateforme WFS: the line is outside every national park, nature reserve, biotope order, wildlife reserve and Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (32 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 33,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The walk crosses the D900, a busy main road, near the start and again on the way back: keep your dog on a short lead there","A small stream is forded on the loop: it can run high after storms","The slope faces south and is mostly open: on hot days start early and carry plenty of water for your dog"],
+      terrainType: "Forest tracks and paths, with a short lane through a hamlet",
+      shadeDescription: "About a third shaded: larch and pine woods on the forest road; the tracks past the summer farms are open.",
+      terrainDescription: "A walk up the sunny side of the Ubaye valley, where generations of farmers once worked the slopes: from La Condamine through the perched hamlet of Le Châtelard, up long forest tracks to the summer farms (métairies) of Le Grach, and down past the ruined farm of La Chapelue.",
+      waterDescription: "OSM marks drinking water and a fountain on the line in Le Châtelard (about km 1.3, passed again on the way back). Streams cross the upper loop. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead beside and across the D900 and through Le Châtelard.",
+      tips: "Start at the bridge in La Condamine on the D900: 12.69 km with 656 m of climb, 4 h as the board lists. The slope is south-facing and open, so start early on summer days.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Les Métairies", url: "https://www.rando-alpes-haute-provence.fr/trek/327685" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.457963, lng: 6.745042, label: "The bridge beside the D900 in La Condamine-Châtelard, the published start" },
+      desc: "A loop from La Condamine through the hamlet of Le Châtelard up to the old summer farms of Le Grach on the sunny side of the Ubaye valley: 12.69 km, 4 h as the Alpes-de-Haute-Provence department lists."
+    },
+    'alpes-de-haute-provence-les-vistes-fouillouse': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Southern French Alps batch 1, CD04 and Mercantour Geotrek boards).
+      // the Alpes-de-Haute-Provence department’s Geotrek walking portal, Rando Alpes de Haute-Provence: “Les Vistes”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Saint-Paul-sur-Ubaye (Fouillouse). Natura 2000 SIC Haute Ubaye – Massif du Chambeyron on 58% of the line; no national park, reserve, biotope order or wildlife reserve (IGN WFS). Roads: 620 m of the hamlet lane (Chemin du Chambeyron, 19%); the rest is path. No T2. Board label “Les chiens de protection des troupeaux” (guard dogs): caution line. Dog rule: none restrictive found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fouillouse – Les Vistes – Carrefour des Cloutasses – Chemin du Chambeyron (Saint-Paul-sur-Ubaye)",
+      distance: 3.26,
+      elevation: 172,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop from Fouillouse, up to the casemates at the Carrefour des Cloutasses and back through the hamlet, as the board publishes it (3.26 km, 172 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the hamlet of Fouillouse, at the end of the D25 above Saint-Paul-sur-Ubaye, the board’s start.",
+        "sequence": "From the car park, climb the GR 5, which goes up the bank. After a few bends, reach the Les Vistes junction. Leave the GR 5 and climb on the path to the right. Rise in zigzags and come out on a grassy shoulder near some concrete casemates, at the Carrefour des Cloutasses. Start down on the path to the right. It crosses the slopes above the hamlet of Fouillouse. After a wide bend to the right, join the way used by the GR 5 and GR 56, the Chemin du Chambeyron. Turn right and walk through Fouillouse from one end to the other back to the start.",
+        "switches": "GR 5 up the bank from the car park; right on the path at Les Vistes; zigzags up to the casemates at the Carrefour des Cloutasses; right on the path down across the slopes above Fouillouse; right on the Chemin du Chambeyron (GR 5 and GR 56); through Fouillouse to the car park.",
+        "sources": [
+          {
+            "label": "Alpes-de-Haute-Provence department, Les Vistes (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328186",
+            "authority": "Conseil départemental des Alpes-de-Haute-Provence",
+            "tag": "department",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel of Saint-Jean-Baptiste in Fouillouse, on the walk (rene boulay on Wikimedia Commons, CC BY-SA 3.0), before January 2016, 3 m from the line.",
+        route: "Official loop of 3.26 km from The car park at the hamlet of Fouillouse, at the end of the D25 above Saint-Paul-sur-Ubaye, as the Alpes-de-Haute-Provence department’s Geotrek walking portal, Rando Alpes de Haute-Provence publishes it; the stored line is drawn on 9 OSM ways along the published line, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Fouillouse, the GR 5 to Les Vistes, the path to the Carrefour des Cloutasses, and back by the Chemin du Chambeyron, as the Alpes-de-Haute-Provence department describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.26 km loop, 172 m of climb, 1:30 h, Très facile, between 1,887 m and 2,061 m (Alpes-de-Haute-Provence department, Geotrek record 328186). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpes-de-Haute-Provence department, “Les Vistes” (rando-alpes-haute-provence.fr, Geotrek record 328186)",
+          "IGN Géoplateforme WFS: the line is outside every national park, nature reserve, biotope order and wildlife reserve; partly inside the Natura 2000 site Haute Ubaye – Massif du Chambeyron, which sets no dog rule",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 34,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Guard dogs (patous) protect the sheep on the summer pastures: keep your dog on a lead, walk round the flock and stop calmly if a patou comes to check you","Fouillouse is at 1,900 m: the weather turns fast, so bring a layer and turn back if a storm builds"],
+      terrainType: "Mountain paths and the hamlet lane",
+      shadeDescription: "About a third shaded by scattered larches; the shoulder at the casemates and the slopes above the hamlet are open.",
+      terrainDescription: "A short high-mountain loop at the head of the Ubaye valley: from the high hamlet of Fouillouse up the GR 5 to a grassy shoulder with old concrete casemates, and back across the slopes above the hamlet and its chapel, under the peaks of the Chambeyron massif.",
+      waterDescription: "OSM marks drinking water about 50 m from the line in Fouillouse near the end (about km 3.1); there is none on the way. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead near the flocks and their guard dogs and in the hamlet.",
+      tips: "Start at the car park at Fouillouse, at the end of the D25: 3.26 km with 172 m of climb, 1 h 30 as the board lists. A good short walk for a hot day, at 1,900 m to 2,060 m.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Les Vistes", url: "https://www.rando-alpes-haute-provence.fr/trek/328186" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.524965, lng: 6.797706, label: "The car park at the hamlet of Fouillouse, at the end of the D25 above Saint-Paul-sur-Ubaye, the published start" },
+      desc: "A short high loop from the hamlet of Fouillouse up the GR 5 to old casemates on a grassy shoulder, and back across the slopes above the hamlet: 3.26 km, 1 h 30 as the Alpes-de-Haute-Provence department lists."
+    },
+    'alpes-de-haute-provence-canal-de-l-adroit-colmars': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Southern French Alps batch 1, CD04 and Mercantour Geotrek boards).
+      // the Alpes-de-Haute-Provence department’s Geotrek walking portal, Rando Alpes de Haute-Provence: “Canal de l’Adroit”, drawn on 28 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Colmars-les-Alpes. Line in the Mercantour national park’s outer zone (aire d’adhésion); no core zone, reserve, biotope order or wildlife reserve (IGN WFS). Roads: the board says the return is by road; the drawn line has 280 m beside the D908 (secondary) at km 3.2 and 170 m at the start (under the 300 m limit), plus 820 m of lanes (21%). No T2. Dog rule: none restrictive found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Colmars – Porte de Savoie – L’Adroit – Canal de l’Adroit – La Chapelle – Parking de la Lance (Colmars-les-Alpes)",
+      distance: 3.77,
+      elevation: 166,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the tourist office of Colmars, up to the canal on the sunny slope, along it and back down to the village, as the board publishes it (3.77 km, 166 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the tourist office of Colmars-les-Alpes, in the walled village on the D908, the board’s start.",
+        "sequence": "From the tourist office, follow the road towards the children’s playground as far as a hairpin bend, then turn left. Pass the Porte de Savoie, then turn right 20 m further on and cross the Verdon. The tarmac lane climbs to another hairpin: carry on along a path that runs behind the houses. At the next junction, stay on the right-hand path, then traverse to a meadow. Climb straight up it and, after a series of wooden steps, reach the L’Adroit junction. Keep climbing to the left and, after a bend, come out on the canal. Follow the Canal de l’Adroit to the left for 1.5 km to a viewpoint with two orientation tables naming the surrounding peaks. Leave the canal there and go down to the left on a zigzag path that meets a tarmac road lower down. At La Chapelle, turn left to the main road. Cross it, then walk beside it towards Colmars-les-Alpes. At the petrol station, turn right, then left before the bridge. From the Parking de la Lance, follow the footpath back to the tourist office.",
+        "switches": "Road towards the playground, left at the hairpin; Porte de Savoie; right 20 m on and over the Verdon; lane up, then the path behind the houses; right-hand path at the junction and across to the meadow; up the wooden steps to L’Adroit; left up to the canal; left along the canal 1.5 km to the viewpoint; left down the zigzag path to the road; left at La Chapelle to the main road; across and beside it towards Colmars; right at the petrol station, left before the bridge; footpath from the Parking de la Lance to the tourist office.",
+        "sources": [
+          {
+            "label": "Alpes-de-Haute-Provence department, Canal de l’Adroit (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/202264",
+            "authority": "Conseil départemental des Alpes-de-Haute-Provence",
+            "tag": "department",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Porte de Savoie in the walls of Colmars-les-Alpes, on the walk (rene boulay on Wikimedia Commons, CC BY-SA 3.0), 13 July 2013, 4 m from the line.",
+        route: "Official loop of 3.77 km from The tourist office of Colmars-les-Alpes, in the walled village on the D908, as the Alpes-de-Haute-Provence department’s Geotrek walking portal, Rando Alpes de Haute-Provence publishes it; the stored line is drawn on 28 OSM ways along the published line, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Colmars, through the Porte de Savoie and over the Verdon up to the Canal de l’Adroit, along it to the viewpoint, and back by La Chapelle and the Parking de la Lance, as the Alpes-de-Haute-Provence department describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.77 km loop, 166 m of climb, 2:00 h, Facile, between 1,234 m and 1,380 m (Alpes-de-Haute-Provence department, Geotrek record 202264). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpes-de-Haute-Provence department, “Canal de l’Adroit” (rando-alpes-haute-provence.fr, Geotrek record 202264)",
+          "IGN Géoplateforme WFS: the line is outside every national park core, nature reserve, biotope order and wildlife reserve",
+          "Parc national du Mercantour: the line is in the park’s outer zone (aire d’adhésion), where the core-zone dog ban does not apply",
+          "OpenStreetMap ways along the board’s line (28 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 63,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The return runs beside the D908 for about 300 m and crosses it: keep your dog on a short lead there"],
+      terrainType: "Village lanes, a canal-side path and a short stretch beside the road",
+      shadeDescription: "About two-thirds shaded: woods along the canal and on the zigzag path; the meadow and the road back are open.",
+      terrainDescription: "A short loop from Colmars-les-Alpes, a village still inside its Vauban walls: out through the Porte de Savoie, over the Verdon and up to the Canal de l’Adroit, an old irrigation canal on the sunny slope, along it to a viewpoint with two orientation tables over the Haut-Verdon peaks, and back down past La Chapelle.",
+      waterDescription: "OSM marks drinking water and a fountain on the line in Colmars near the start (about km 0.1 to 0.2) and a fountain near the end. The canal runs beside the path. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead in the village and beside the road on the way back.",
+      tips: "Start at the tourist office in Colmars-les-Alpes: 3.77 km with 166 m of climb, 2 h as the board lists. Easy and mostly shaded along the canal.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Canal de l’Adroit", url: "https://www.rando-alpes-haute-provence.fr/trek/202264" },
+        { label: "Parc national du Mercantour: rules (dogs are banned in the core zone only)", url: "http://www.mercantour-parcnational.fr/fr/le-parc-national-du-mercantour/la-reglementation" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.180863, lng: 6.62723, label: "The tourist office of Colmars-les-Alpes, in the walled village on the D908, the published start" },
+      desc: "A loop from the walled village of Colmars-les-Alpes through the Porte de Savoie, up to the old Canal de l’Adroit and along it to a viewpoint, and back to the village: 3.77 km, 2 h as the Alpes-de-Haute-Provence department lists."
+    },
+    'alpes-maritimes-col-d-anelle': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Southern French Alps batch 1, CD04 and Mercantour Geotrek boards).
+      // the Alpes-de-Haute-Provence department’s Geotrek walking portal, Rando Alpes de Haute-Provence: “Col d’Anelle”, drawn on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Saint-Dalmas-le-Selvage. Line in the Mercantour national park’s outer zone (aire d’adhésion); the core zone is not crossed (board label “En coeur de parc” absent). Natura 2000 SIC Sites à chauves-souris de la Haute Tinée on 17% of the line; no reserve, biotope order or wildlife reserve (IGN WFS). Roads: 140 m of lane; the rest is the GR 5 forest track (5.8 km) and path. No T2. Published as an Aller-retour: 5.93 km is the round trip. Dog rule: none restrictive found.
+      // The stored line follows the board’s own line, 100% and 97%.
+      area: "Saint-Dalmas-le-Selvage – Plateau d’Anelle – Col d’Anelle (Saint-Dalmas-le-Selvage)",
+      distance: 5.93,
+      elevation: 304,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back from Saint-Dalmas-le-Selvage on the GR 5 track to the Col d’Anelle, as the board describes it (5.93 km for the round trip, 304 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the tourist office of Saint-Dalmas-le-Selvage, at signpost 68, the board’s start.",
+        "sequence": "Follow the GR 5 (white and red waymarks) down past the Romanesque church, cross the bridge and carry on along the track on the left to signpost 69. Stay on the track towards the Col d’Anelle (GR 5), which climbs gradually in zigzags, with a view back over the village and its Lombard bell tower. Reach the wide plateau with its larch-wood hay barns, cross it and carry on along the track to the col (signposts 70 and 71), with its view over the Tinée valley. Come back the same way.",
+        "switches": "GR 5 down past the church from signpost 68; over the bridge and left on the track to signpost 69; track up in zigzags towards the Col d’Anelle; across the Anelle plateau and its barns; on to the col at signposts 70 and 71; back the same way.",
+        "sources": [
+          {
+            "label": "Parc national du Mercantour, Col d’Anelle (route description, Destination Marittime Mercantour)",
+            "url": "https://destination.marittimemercantour.eu/trek/121542",
+            "authority": "Parc national du Mercantour",
+            "tag": "national park",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A larch-wood hut in the Bois d’Anelle, beside the walk (Santiago Puig Vilado on Wikimedia Commons, CC BY-SA 3.0), 31 July 2010, 30 m from the line.",
+        route: "Official loop of 5.93 km from The tourist office of Saint-Dalmas-le-Selvage (signpost 68), as the Alpes-de-Haute-Provence department’s Geotrek walking portal, Rando Alpes de Haute-Provence publishes it; the stored line is drawn on 31 OSM ways along the published line, 6.2 km, with 100% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From Saint-Dalmas-le-Selvage, the GR 5 track by signposts 68, 69, 70 and 71 to the Col d’Anelle and back, as the Parc national du Mercantour describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.93 km there and back, 304 m of climb, 3:00 h, Facile, between 1,467 m and 1,731 m (Parc national du Mercantour, Geotrek record 121542). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc national du Mercantour, “Col d’Anelle” (destination.marittimemercantour.eu, Geotrek record 121542)",
+          "IGN Géoplateforme WFS: the line is outside every national park core, nature reserve, biotope order and wildlife reserve",
+          "Parc national du Mercantour: the line is in the park’s outer zone (aire d’adhésion), where the core-zone dog ban does not apply",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 39,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Sheep and their guard dogs (patous) may graze the Anelle plateau in summer: keep your dog on a lead and walk round the flock calmly","The GR 5 is busy with long-distance walkers in summer: keep your dog close when you meet them"],
+      terrainType: "A forest track (the GR 5) and a short path",
+      shadeDescription: "About 40% shaded by larch woods on the climb; the Anelle plateau and the col are open.",
+      terrainDescription: "An easy climb from the high village of Saint-Dalmas-le-Selvage, on the GR 5 track through larch woods and flowery meadows to the Anelle plateau, an old summer grazing ground dotted with larch-wood hay barns, and on to the Col d’Anelle, whose name means lamb, above the Tinée valley.",
+      waterDescription: "OSM marks drinking water at the start by the tourist office; there is none on the way. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead near flocks and their guard dogs on the plateau.",
+      tips: "Start at the tourist office in Saint-Dalmas-le-Selvage: 5.93 km there and back with 304 m of climb, 3 h as the board lists. The village is reached by road from Saint-Étienne-de-Tinée.",
+      sourceLinks: [
+        { label: "Destination Marittime Mercantour: Col d’Anelle", url: "https://destination.marittimemercantour.eu/trek/121542" },
+        { label: "Parc national du Mercantour: rules (dogs are banned in the core zone only)", url: "http://www.mercantour-parcnational.fr/fr/le-parc-national-du-mercantour/la-reglementation" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.284146, lng: 6.864565, label: "The tourist office of Saint-Dalmas-le-Selvage (signpost 68), the published start" },
+      desc: "A there-and-back from Saint-Dalmas-le-Selvage on the GR 5 track past the larch-wood barns of the Anelle plateau to the Col d’Anelle above the Tinée valley: 5.93 km, 3 h as the Parc national du Mercantour lists."
     }
   };
 

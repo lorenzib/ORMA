@@ -364,8 +364,12 @@ describe('the existing-site verification boundary',()=>{
     // Lornaz at Verchaix.
     // Then 615 and 613 with one Lombardy walk from the in-Lombardia
     // re-screen: the Rifugio Prabello on the Swiss border.
-    expect(catalogue).toHaveLength(615);
-    expect(currentSiteTrails(catalogue)).toHaveLength(613);
+    // Then 620 and 618 with five walks from the southern French Alps: the
+    // Sentier de la Rochaille, Les Métairies, Les Vistes and the Canal de
+    // l’Adroit (Alpes-de-Haute-Provence department) and the Col d’Anelle
+    // (Parc national du Mercantour).
+    expect(catalogue).toHaveLength(620);
+    expect(currentSiteTrails(catalogue)).toHaveLength(618);
   });
 
   test('requires the artwork the public trail page needs',()=>{

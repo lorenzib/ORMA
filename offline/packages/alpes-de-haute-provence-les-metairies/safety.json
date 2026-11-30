@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpes-de-haute-provence-les-metairies",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.69,
+    "ascentM": 656,
+    "highestPointM": 1956,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 33
+  },
+  "trailhead": {
+    "lat": 44.457963,
+    "lng": 6.745042,
+    "label": "The bridge beside the D900 in La Condamine-Châtelard, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The walk crosses the D900, a busy main road, near the start and again on the way back: keep your dog on a short lead there.",
+    "A small stream is forded on the loop: it can run high after storms.",
+    "The slope faces south and is mostly open: on hot days start early and carry plenty of water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Les Métairies loop from La Condamine": "Anello delle Métairies da La Condamine",
+    "The bridge beside the D900 in La Condamine-Châtelard, the published start": "Il ponte accanto alla D900 a La Condamine-Châtelard, la partenza ufficiale",
+    "The walk crosses the D900, a busy main road, near the start and again on the way back: keep your dog on a short lead there.": "Il percorso attraversa la D900, una strada principale trafficata, vicino alla partenza e di nuovo al ritorno: lì tieni il cane al guinzaglio corto.",
+    "A small stream is forded on the loop: it can run high after storms.": "Sull’anello si guada un ruscello: dopo i temporali può essere gonfio.",
+    "The slope faces south and is mostly open: on hot days start early and carry plenty of water for your dog.": "Il versante è esposto a sud e quasi tutto aperto: nelle giornate calde parti presto e porta molta acqua per il cane."
+  }
+}

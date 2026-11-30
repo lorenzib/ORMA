@@ -2448,6 +2448,31 @@
       "name": "Rifugio Prabello on the Swiss border",
       "slug": "rifugio-prabello-swiss-border-loop",
       "gloss": "a beech-wood loop from Pian delle Alpi up the old Linea Cadorna mule track to the Rifugio Prabello, and back along the border ridge with Switzerland"
+    },
+    "alpes-de-haute-provence-sentier-de-la-rochaille": {
+      "name": "Sentier de la Rochaille from Meyronnes",
+      "slug": "sentier-de-la-rochaille-from-meyronnes",
+      "gloss": "a discovery loop from Meyronnes up through the replanted Rochaille forest and its dry-stone walls to a Maginot-line blockhouse above the Ubayette valley, and back down by the Grange des Gascons"
+    },
+    "alpes-de-haute-provence-les-metairies": {
+      "name": "Les Métairies loop from La Condamine",
+      "slug": "les-metairies-loop-from-la-condamine",
+      "gloss": "a loop from La Condamine through the hamlet of Le Châtelard and up forest tracks to the old summer farms of Le Grach on the sunny side of the Ubaye valley, and back down the same way from La Chapelue"
+    },
+    "alpes-de-haute-provence-les-vistes-fouillouse": {
+      "name": "Les Vistes loop from Fouillouse",
+      "slug": "les-vistes-loop-from-fouillouse",
+      "gloss": "a short high loop from the hamlet of Fouillouse up the GR 5 to old concrete casemates on a grassy shoulder, and back across the slopes above the hamlet under the Chambeyron peaks"
+    },
+    "alpes-de-haute-provence-canal-de-l-adroit-colmars": {
+      "name": "Canal de l’Adroit loop from Colmars",
+      "slug": "canal-de-l-adroit-loop-from-colmars",
+      "gloss": "a loop from the walled village of Colmars-les-Alpes through the Porte de Savoie and over the Verdon, up to an old irrigation canal on the sunny slope, along it to a viewpoint with orientation tables, and back down to the village"
+    },
+    "alpes-maritimes-col-d-anelle": {
+      "name": "Col d’Anelle from Saint-Dalmas-le-Selvage",
+      "slug": "col-d-anelle-from-saint-dalmas-le-selvage",
+      "gloss": "a there-and-back from the high village of Saint-Dalmas-le-Selvage on the GR 5 track, past larch-wood hay barns on the Anelle plateau, to the Col d’Anelle and its view over the Tinée valley"
     }
   }
 }
