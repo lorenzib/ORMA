@@ -326,8 +326,10 @@ describe('the existing-site verification boundary',()=>{
     // loop to the Lago della Tina in the Beigua park.
     // Then 577 and 575 with the two Stelvio walks above Ponte di Legno, the
     // Rifugio Bozzi and the Rifugio Val Malza, dogs only 15 July to 15 September.
-    expect(catalogue).toHaveLength(577);
-    expect(currentSiteTrails(catalogue)).toHaveLength(575);
+    // Then 580 and 578 with three more Canavese walks (Lugnacco, the Alice
+    // and Meugliano lakes, and the Traversella mines with its loop closed).
+    expect(catalogue).toHaveLength(580);
+    expect(currentSiteTrails(catalogue)).toHaveLength(578);
   });
 
   test('requires the artwork the public trail page needs',()=>{
