@@ -4545,6 +4545,22 @@
       "quote": "Durata/Lunghezza 2,30 ore 8km · Dislivello Salita: 380m · Difficoltà Media · “una palina sulla destra indica la direzione per Consonno, segnavia n. 9”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T18:00:00.000Z"
+    },
+    "como-nesso-budanchen-waterfall": {
+      "url": "https://www.in-lombardia.it/itinerari/nesso-avventura-tra-acqua-e-storia",
+      "publisher": "Regione Lombardia, in-Lombardia",
+      "name": "Nesso: avventura tra acqua e storia",
+      "quote": "Durata/Lunghezza 2h e 30min 6.5km · Dislivello Salita: 550m · “Il ritorno avviene inizialmente sul percorso di andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T21:00:00.000Z"
+    },
+    "lecco-cernusco-montevecchia-curone": {
+      "url": "https://www.in-lombardia.it/itinerari/itinerario-ad-anello-dalla-stazione-di-cernusco-merate",
+      "publisher": "Regione Lombardia, in-Lombardia",
+      "name": "Itinerario ad anello dalla stazione di Cernusco Merate",
+      "quote": "Durata/Lunghezza 4 ore 12km · Dislivello Salita: 300m · Difficoltà Media · “Prendere la direzione indicata dalla palina con segnavia n.1 per Cà Soldato”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T21:00:00.000Z"
     }
   }
 }

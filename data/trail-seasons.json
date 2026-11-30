@@ -1062,6 +1062,18 @@
         "highPoint": 2248
       }
     },
+    "como-nesso-budanchen-waterfall": {
+      "highPoint": 619,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 619
+      }
+    },
     "corio-sentiero-del-redio": {
       "highPoint": 1268,
       "snow": {
@@ -3455,6 +3467,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 657
+      }
+    },
+    "lecco-cernusco-montevecchia-curone": {
+      "highPoint": 454,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 454
       }
     },
     "lecco-valgreghentino-monte-di-brianza": {

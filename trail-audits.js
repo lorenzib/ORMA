@@ -78441,6 +78441,144 @@
       ],
       startPoint: { lat: 45.773581, lng: 9.409738, label: "The car park on via Monsignor Gilardi in Valgreghentino, the published start" },
       desc: "A loop on the low Monte di Brianza above the Adda valley, up old mule tracks past the sanctuary of Dozio, along the hillside on path 9 to the ghost village of Consonno, and down through terraced hamlets. 8 km, about 2 h 30."
+    },
+    'como-nesso-budanchen-waterfall': {
+      // Hand audit: 30 November 2026, verified on arrival (Lombardy, in-Lombardia re-screen of 30 November 2026 (batch 2) under the 18–28 November rules).
+      // in-Lombardia, the official tourism portal of Regione Lombardia: “Nesso: avventura tra acqua e storia”, drawn on 72 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Nesso (Polizia Urbana 2024, art. 52 c.2: dogs always on a lead in the whole commune) and Veleso for about 0.6 km (Regolamento popolazione canina 2014, art. 4: muzzle or lead in public areas). No Natura 2000 site, park or PLIS (Regione Lombardia geoportal). Roads: about 2.1 km of village lanes (34%); the SP583 Lariana and the SP44 are crossed, 20 m of tertiary in all. OSM marks about 1.4 km T2 (mountain_hiking): caution line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Nesso – Vico – Scerio – Onzanigo, Lake Como",
+      distance: 6.5,
+      elevation: 550,
+      hours: '2.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop, as the portal describes it: up from the lake to Vico, Scerio and the Budanchen waterfall, back the same way to the middle of via Scerio (“Il ritorno avviene inizialmente sul percorso di andata”), then down by other steps through the village to the start.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the lakeside platform of Piazza Vecchia in Nesso, the start the portal gives.",
+        "sequence": "Climb to via Borgovecchio, turn right and go up to the Piazza della Chiesa; beside the church take the lane that runs below the Lariana road, cross the road with care and climb the long flight of steps past a votive chapel to the old Strada Regia. Follow it right (south), past a big erratic boulder, into Vico and along via Santa Maria to the little piazza Verigà and the church of Santa Maria. Cross the SP44 with care and go on along via Scerio and via Tofe through Scerio and Onzanigo to the wash-house and the bridge over the Tuff. Beyond the bridge, climb the stepped lane on the left out of the village; where it becomes a concrete and earth track, follow its bends and, about 20 m after the right-hand bend, take the level path to the gorge of the Budanchen waterfall. Come back the same way to the middle of via Scerio, then turn left down a stepped lane to the SP44, follow the Strada Regia down across the SP44 again, down the steps to via della Castagna and right, then down via Pietro Binda past the cemetery, across the SP44 and the SP583, and down via Borgovecchio to the Piazza della Chiesa.",
+        "switches": "Via Borgovecchio up to the Piazza della Chiesa; lane below the Lariana, across it and up the steps to the Strada Regia; Strada Regia south into Vico and on to Santa Maria; across the SP44, via Scerio and via Tofe to the bridge over the Tuff; stepped lane and track up to the path to the Budanchen waterfall; back to the middle of via Scerio, stepped lane and Strada Regia down across the SP44; steps to via della Castagna, via Pietro Binda past the cemetery, across the SP44 and the SP583; via Borgovecchio back to the start.",
+        "sources": [
+          {
+            "label": "in-Lombardia, Nesso: avventura tra acqua e storia (itinerary page)",
+            "url": "https://www.in-lombardia.it/itinerari/nesso-avventura-tra-acqua-e-storia",
+            "authority": "Regione Lombardia (in-Lombardia)",
+            "tag": "regional tourism portal",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Tuff stream at the via Tofe bridge in Nesso, on the walk (Ysogo on Wikimedia Commons, CC BY-SA 4.0), 25 May 2019, 5 m from the line.",
+        route: "Official loop of 6.5 km from The lakeside platform of Piazza Vecchia in Nesso, as in-Lombardia, the official tourism portal of Regione Lombardia publishes it; the stored line is drawn on 72 OSM ways along the published line, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The portal gives no path numbers: from Nesso, follow the old Strada Regia south to Vico, then village lanes to the Tuff bridge and the waymarked path to the Budanchen waterfall, and come down by the Strada Regia steps.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.5 km, 550 m of climb, 2 h 30 (in-Lombardia). Between about 205 m at the lake and 610 m on the line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "in-Lombardia (Regione Lombardia), “Nesso: avventura tra acqua e storia” (its itinerary page, with figures and GPX)",
+          "Comune di Nesso, Regolamento di Polizia Urbana (CC n. 6, 16 April 2024), art. 52 c.2: dogs must always be on a lead in the commune (off the lead only in fenced dog areas)",
+          "Comune di Veleso, Regolamento popolazione canina domestica (CC n. 20, 11 June 2014), art. 4: a muzzle or a lead in public areas, about 0.6 km of the walk",
+          "Natura 2000, parks and PLIS (Regione Lombardia geoportal, layers Rete Natura 2000 and parchi): the line crosses none",
+          "OpenStreetMap ways along the board’s line (72 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk crosses the busy SP583 Lariana lake road and the SP44 several times: keep your dog close and cross with care","About 1.4 km is a mountain path (T2), with long, steep flights of stone steps: watch your dog’s footing and take it slowly with an older dog","Keep your dog off the wet boulders at the foot of the waterfall"],
+      terrainType: "Stone steps, old mule tracks, village lanes and woodland path",
+      shadeDescription: "About half in chestnut woods on the Strada Regia and below the waterfall; the village lanes are open.",
+      terrainDescription: "A steep loop above the Lake Como village of Nesso: long flights of stone steps and the old Strada Regia mule track up to the hamlets of Vico and Scerio, a woodland path to the Budanchen waterfall, and more steps back down to the lake.",
+      waterDescription: "No drinking water is mapped on the line (OSM). There is a bar in the piazzetta Verigà at Vico, about a third of the way. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Nesso’s police rules (art. 52) require one everywhere in the commune. Keep your dog close where the walk crosses the lake road and the SP44, and off the wet boulders at the waterfall.",
+      tips: "Start at the lakeside platform of Piazza Vecchia in Nesso: 6.5 km and 550 m of climb, about 2 h 30 as the portal gives. It is low and in the woods, good from autumn to spring; the waterfall is fullest after rain.",
+      sourceLinks: [
+        { label: "in-Lombardia, Nesso: avventura tra acqua e storia", url: "https://www.in-lombardia.it/itinerari/nesso-avventura-tra-acqua-e-storia" },
+        { label: "Comune di Nesso: Regolamento di Polizia Urbana", url: "https://www.halleyweb.com/c013161/zf/index.php/atti-generali/index/dettaglio-voce/atto/78/voce/119" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.23,"note":"The short climb from the lakeside platform to via Borgovecchio and the Piazza della Chiesa, which the walk also comes down at the end, as the portal’s line does."},{"km":3.82,"note":"The walk to the Budanchen waterfall and back along the way it came, as the portal says (“Il ritorno avviene inizialmente sul percorso di andata”) and as its own line does."}],
+      startPoint: { lat: 45.91774, lng: 9.153605, label: "The lakeside platform of Piazza Vecchia in Nesso, the published start" },
+      desc: "A steep loop from the lake at Nesso up the old Strada Regia through the hamlets of Vico and Scerio to the Budanchen waterfall, and back down by stone steps. 6.5 km, about 2 h 30."
+    },
+    'lecco-cernusco-montevecchia-curone': {
+      // Hand audit: 30 November 2026, verified on arrival (Lombardy, in-Lombardia re-screen of 30 November 2026 (batch 2) under the 18–28 November rules).
+      // in-Lombardia, the official tourism portal of Regione Lombardia: “Itinerario ad anello dalla stazione di Cernusco Merate”, drawn on 108 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Cernusco Lombardone (Polizia Urbana 2016, art. 37: lead of at most 1.5 m), Montevecchia (Polizia Urbana 2015, art. 38: the same), La Valletta Brianza, Olgiate Molgora and Merate (inside the park, whose rules prevail, art. 1.3). Park: Parco regionale di Montevecchia e della Valle del Curone, about 10 of 11.3 km; ZSC IT2030006 Valle Santa Croce e Valle del Curone crossed twice, managed by the park, no separate dog measure (DGR X/1029/2013). Roads: about 4.8 km of quiet lanes (42%, unclassified and service), no tertiary road; 80 m beside the SP54 near the station. OSM marks about 0.3 km T2: caution line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cernusco Lombardone – Montevecchia – Valle del Curone",
+      distance: 12,
+      elevation: 300,
+      hours: '4',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop, as the portal describes it: from the station to Molinazzo, a ring round the hill of Montevecchia and the Valle del Curone, and back the same way from Molinazzo (“il medesimo itinerario che condurrà a ritroso alla stazione”).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of Cernusco Lombardone station (Cernusco–Merate), the start the portal gives; trains from Milan and Lecco stop here.",
+        "sequence": "Take the cycle-footpath and, at the signpost for path 2 to Butto, go on along the road past the ruins of the castle of Cernusco, across the road to the Molinazzo car park. Follow path 1 to Cà Soldato along the Curone stream through the riverside woods; at the three-way junction take path 11 to Butto, left across the Curone, and climb through Pertevano. At the road turn left down to Passone; by a restaurant take the stepped path right, up through the olive groves on the cobbled path to the car park by Montevecchia town hall and the park centre at Cascina Butto, with a short path up to its terrace viewpoint and back. From Butto go up via Donzelli and down the road to Cascina Pilastrello and Oliva, then climb path 9, a steep mule track between terraced vineyards, to the piazzetta of Montevecchia Alta below the sanctuary. Take path 10 to via Alta Collina, cross it and go right along the pavement to the cemetery, then path 8 into the woods to via Val Fredda, and path 11 left past Cascina Valfredda and its stone fountain, through the woods past a pond to Cà del Soldato. Go down the track (path 11), cross the Curone, turn right at the road on path 1 towards Molinazzo, and stay on the road through Bagaggera to the turn for Brughè. Through Brughè, take the path down beside a garden into the woods to the Curone path, turn left for Molinazzo and come back the way you came to the station.",
+        "switches": "Cycle-footpath and road past the castle ruins to the Molinazzo car park; path 1 along the Curone; path 11 across the stream and up through Pertevano; road down to Passone, stepped path up through the olive groves to Montevecchia town hall and Cascina Butto, with its terrace viewpoint; via Donzelli and the road down to Cascina Pilastrello and Oliva; path 9 up between the vineyards to Montevecchia Alta; path 10 to via Alta Collina, the pavement to the cemetery, path 8 to via Val Fredda; path 11 past Cascina Valfredda to Cà del Soldato; track down across the Curone, path 1 along the road through Bagaggera to Brughè; path down to the Curone path and back from Molinazzo to the station.",
+        "sources": [
+          {
+            "label": "in-Lombardia, Itinerario ad anello dalla stazione di Cernusco Merate (itinerary page)",
+            "url": "https://www.in-lombardia.it/itinerari/itinerario-ad-anello-dalla-stazione-di-cernusco-merate",
+            "authority": "Regione Lombardia (in-Lombardia)",
+            "tag": "regional tourism portal",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The terraces below Cascina Butto in winter, looking out over the plain, on the walk (Tompompilio on Wikimedia Commons, CC BY-SA 4.0), 14 February 2019, 14 m from the line.",
+        route: "Official loop of 12 km from The car park at Cernusco Lombardone station (Cernusco–Merate), as in-Lombardia, the official tourism portal of Regione Lombardia publishes it; the stored line is drawn on 108 OSM ways along the published line, 11.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Cernusco Lombardone station, follow the park’s paths 2 and 1 to Molinazzo and along the Curone, 11 up to Butto, 9 up to Montevecchia Alta, 10 and 8 to Val Fredda, 11 to Cà del Soldato, and 1 back along the valley to Molinazzo and the station.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 12 km, 300 m of climb, 4 h (in-Lombardia). Between about 255 m at the station and 470 m at Montevecchia Alta."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "in-Lombardia (Regione Lombardia), “Itinerario ad anello dalla stazione di Cernusco Merate” (its itinerary page, with figures and GPX)",
+          "Parco regionale di Montevecchia e della Valle del Curone, Regolamento di fruizione (in force 3 March 2022), art. 4.1: dogs must always be on a non-extendable lead of at most 1.5 m, with a muzzle carried, throughout the park; art. 4.2 keeps them out of streams, springs and ponds. About 10 of the walk’s 11.3 km are in the park (Regione Lombardia geoportal)",
+          "Comune di Cernusco Lombardone, Regolamento di Polizia Urbana (CC n. 15, 19 April 2016), art. 37 c.1a: dogs on a lead of at most 1.5 m, even small ones",
+          "Comune di Montevecchia, Regolamento di Polizia Urbana (CC n. 41, 28 November 2015), art. 38 c.1: dogs on a lead of at most 1.5 m",
+          "ZSC IT2030006 Valle Santa Croce e Valle del Curone (DGR X/1029/2013, managed by the park): no separate dog measure; the park rule applies",
+          "OpenStreetMap ways along the board’s line (108 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 47,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 4.8 km is on quiet lanes open to cars, mostly along the Curone valley and near Montevecchia: keep your dog close","Dogs may not go into streams, springs or ponds anywhere in the Montevecchia–Curone park, even on a lead","The mule track up to Montevecchia Alta is steep and stepped"],
+      terrainType: "Park paths, cobbled mule tracks, stepped paths and quiet lanes",
+      shadeDescription: "About half in riverside and chestnut woods along the Curone and in Val Fredda; the terraces and Montevecchia are open and sunny.",
+      terrainDescription: "A loop in the Montevecchia hills of the Brianza: along the wooded Curone stream, up through olive groves and terraced vineyards to the hilltop village of Montevecchia, and back through the woods and farms of the Valle del Curone.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Montevecchia Alta, about halfway, has a bar in the piazzetta, and there are restaurants at Passone. Bring water and a bowl for your dog: it may not drink from the streams in the park.",
+      dogNotes: "Keep your dog on a non-extendable lead of at most 1.5 m and carry a muzzle: the Montevecchia–Curone park requires it throughout the park, and Cernusco Lombardone and Montevecchia require a lead too. Dogs may not go into streams, springs or ponds in the park.",
+      tips: "Start at Cernusco Lombardone station, easy by train from Milan or Lecco: 12 km and 300 m of climb, about 4 h as the portal gives. Low and sunny, it is good in winter; the Cascina Butto terrace and Montevecchia Alta have the best views.",
+      sourceLinks: [
+        { label: "in-Lombardia, Itinerario ad anello dalla stazione di Cernusco Merate", url: "https://www.in-lombardia.it/itinerari/itinerario-ad-anello-dalla-stazione-di-cernusco-merate" },
+        { label: "Parco di Montevecchia e della Valle del Curone: Regolamento di fruizione (PDF)", url: "https://www.parcocurone.it/files/gestione/regolamento_fruizione/testo%20Regolamento%20Fruzione%20post%20appr.%20modifiche%20CdP24.01.2022_definitivo.pdf" },
+        { label: "Comune di Cernusco Lombardone: Regolamento di Polizia Urbana", url: "https://www.comune.cernuscolombardone.lc.it/c097020/zf/index.php/atti-generali/index/dettaglio-voce/atto/73/voce/175" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.83,"note":"Down the road to Passone and back up the stepped path by the restaurant, as the portal’s directions and line do."},{"km":3.56,"note":"The short path up to the terrace viewpoint at Cascina Butto and back, as the portal describes it (“Dal parcheggio un sentiero sale per arrivare ad una terrazza naturale”)."}],
+      startPoint: { lat: 45.695714, lng: 9.396698, label: "The car park at Cernusco Lombardone station (Cernusco–Merate), the published start" },
+      desc: "A loop from Cernusco Lombardone station along the wooded Curone stream, up through olive groves and terraced vineyards to the hilltop village of Montevecchia, and back through the Valle del Curone. 12 km, about 4 h."
     }
   };
 

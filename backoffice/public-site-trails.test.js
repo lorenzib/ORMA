@@ -352,8 +352,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 605 and 603 with a Lombardy walk from the in-Lombardia
     // re-screen: the Monte di Brianza loop from Valgreghentino, past Dozio
     // and Consonno.
-    expect(catalogue).toHaveLength(605);
-    expect(currentSiteTrails(catalogue)).toHaveLength(603);
+    // Then 607 and 605 with two Lombardy walks from the in-Lombardia
+    // re-screen: Nesso to the Budanchen waterfall and the Montevecchia
+    // hills loop from Cernusco station.
+    expect(catalogue).toHaveLength(607);
+    expect(currentSiteTrails(catalogue)).toHaveLength(605);
   });
 
   test('requires the artwork the public trail page needs',()=>{

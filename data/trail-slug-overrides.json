@@ -2398,6 +2398,16 @@
       "name": "Monte di Brianza loop from Valgreghentino",
       "slug": "monte-di-brianza-loop-valgreghentino",
       "gloss": "old mule tracks and forest tracks round the Monte di Brianza, past the sanctuary of Dozio and the ghost village of Consonno"
+    },
+    "como-nesso-budanchen-waterfall": {
+      "name": "Nesso to the Budanchen waterfall",
+      "slug": "nesso-budanchen-waterfall-loop",
+      "gloss": "stepped lanes and the old Strada Regia from the lake at Nesso up through Vico and Scerio to a waterfall in the woods, and back down by other steps"
+    },
+    "lecco-cernusco-montevecchia-curone": {
+      "name": "Montevecchia hills loop from Cernusco station",
+      "slug": "montevecchia-hills-loop-cernusco-station",
+      "gloss": "the Curone stream, terraced vineyards and the hilltop village of Montevecchia, on park paths from Cernusco Lombardone station"
     }
   }
 }
