@@ -76215,6 +76215,309 @@
       startPoint: { lat: 46.297545, lng: 10.5063, label: "The park car park and picnic area at Sant’Apollonia, Ponte di Legno, the published start" },
       desc: "A summer walk in the Stelvio National Park above Ponte di Legno, up the Valle delle Messi from Sant’Apollonia on a farm road past old farm buildings to the Rifugio Val Malza, and back the same way. Turismo Valle Camonica lists 4.8 km one way; there and back it is 9.6 km with 401 m up and down, about 3 h 30. Dogs may come only from 15 July to 15 September."
     },
+    'lugnacco-antica-val-di-chy': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Piedmont, Canavese batch 2).
+      // “Lugnacco - Antica Val di Chy”, published by CANAVESE VILLAGE (Turismo in Canavese), drawn on 50 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from the board’s own page.
+      // Commune: Val di Chy (no dog rule found online: national rule). No park or Natura 2000 site. Roads: about 2 km of village lanes (30%, under half) and a 60 m crossing of the SP65. No T2 on OSM; page grade T1. Two short spurs (Cappella di Nonani, San Michele in Pecco) are declared as side trips; the stem from Lugnacco to the ridge is walked both ways, as the board’s line does. OSM woodland is thinly mapped here (11%); shade follows the board’s text (“nel mezzo solo boschi”). Photo not geotagged: the menhir is 9 m from the line (owner, 28 Nov 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lugnacco – Cappella di Nonani – Pecco, Val di Chy (Canavese)",
+      distance: 6.8,
+      elevation: 229,
+      hours: '2',
+      routeShape: 'lollipop',
+      routeShapeNote: "From the menhir and the Purificazione church in Lugnacco through the village and up tracks to the morainic ridge, with a short spur to the Cappella di Nonani, along track 722 to Pecco, with a short spur up to the church of San Michele, and back on woodland tracks and path 722 down to Lugnacco, as the board’s line runs (6.8 km, 229 m up, 2:00 h).",
+      sideTrips: [{"km":1.32,"note":"Up to the Cappella di Nonani on the top of the morainic ridge and back, which the board’s text names (“passando dalla cappella di Nonani sulla sommità della serra morenica”), as its own line does."},{"km":3.58,"note":"Up Via della Chiesa in Pecco to the church of San Michele and back, which the board’s text names (“arrivare a Pecco dove si trova la chiesa di San Michele”), as its own line does."}],
+      walkedTwice: [{"from":0,"to":1.3,"note":"The stem out of Lugnacco up to the ridge, walked out at the start…"},{"from":5.3,"to":6.71,"note":"…and back at the end, as the board’s own line runs."}],
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church of the Purificazione in Lugnacco, by the Bronze Age menhir opposite the cemetery, the board’s start.",
+        "sequence": "Walk through Lugnacco on Via Umberto I past the Chiesa del Carmine and take the track out of the village up through the woods to the top of the morainic ridge, where a short path leads to the Cappella di Nonani and back. Follow track 722 (Alta Via dell’Anfiteatro Morenico) along the ridge through the woods to Pecco, and go up Via della Chiesa to the church of San Michele, with a view to the ruins of Arondello castle, and back down. Leave Pecco on woodland tracks and a short path back to track 722, follow it down to Lugnacco, past the SMAT water point, and back along Via Umberto I to the menhir.",
+        "switches": "Via Umberto I through Lugnacco; track up to the ridge and the spur to the Cappella di Nonani; track 722 along the ridge to Pecco; Via della Chiesa up to San Michele and back; woodland tracks back to track 722; track 722 down to Lugnacco; Via Umberto I to the menhir.",
+        "steps": [
+          {
+            "text": "The menhir and the Purificazione church, Lugnacco",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Via Umberto I and the track up to the morainic ridge",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The Cappella di Nonani",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Track 722 along the ridge to Pecco and the church of San Michele",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Woodland tracks and track 722 back down to Lugnacco",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "CANAVESE VILLAGE (Turismo in Canavese), Lugnacco - Antica Val di Chy (route description)",
+            "url": "https://www.outdooractive.com/it/r/305297915",
+            "authority": "CANAVESE VILLAGE (Turismo in Canavese)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Bronze Age menhir of Lugnacco at the start (Luca Galli on Wikimedia Commons, CC BY 2.0), 28 August 2016, not geotagged; it shows the Lugnacco menhir, which the board names and OSM places 9 m from the line at km 6.70 (node 2407685735), owner’s rule of 28 November 2026.",
+        route: "Official loop of 6.8 km from The menhir and the Purificazione church, Lugnacco, as CANAVESE VILLAGE (Turismo in Canavese) publishes it; the stored line is drawn on 50 OSM ways along the board’s published line, 6.7 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "Track 722 (Alta Via dell’Anfiteatro Morenico di Ivrea, stage 5) on the ridge. From the menhir in Lugnacco go through the village and up to the ridge and the Cappella di Nonani, along 722 to Pecco and San Michele, and back on woodland tracks and 722 to Lugnacco.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.8 km, 229 m up and 233 m down, 2:00 h (CANAVESE VILLAGE, Turismo in Canavese, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CANAVESE VILLAGE (Turismo in Canavese), Lugnacco - Antica Val di Chy (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Val di Chy, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte and EEA layers)",
+          "OpenStreetMap ways along the board’s line (50 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Village lanes in Lugnacco and Pecco and a short crossing of the SP65: keep your dog on a short lead there","Woodland tracks can be muddy and covered in leaves after rain: watch your dog’s footing"],
+      terrainType: "Woodland tracks and village lanes",
+      shadeDescription: "Woodland most of the way between the villages; open in Lugnacco and Pecco.",
+      terrainDescription: "An easy loop on the wooded morainic ridge of the Val di Chy, from the Bronze Age menhir and the tenth-century Purificazione church in Lugnacco to the Cappella di Nonani on the ridge and the eleventh-century church of San Michele in Pecco, with a view to the ruins of Arondello castle.",
+      waterDescription: "A SMAT water point is mapped in Lugnacco by the line near the end (km 6.1); carry water for your dog on the ridge.",
+      dogNotes: "Val di Chy publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the menhir in Lugnacco: 6.8 km and 229 m up, about 2 hours, as the board lists. A good walk in winter too: the ridge stays low (535–715 m).",
+      sourceLinks: [
+        { label: "CANAVESE VILLAGE (Turismo in Canavese), Lugnacco - Antica Val di Chy", url: "https://www.outdooractive.com/it/r/305297915" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.443984, lng: 7.77821, label: "The menhir and the Purificazione church, Lugnacco, the board’s start" },
+      desc: "An easy loop on the wooded morainic ridge of the Val di Chy, from the Bronze Age menhir in Lugnacco to the Cappella di Nonani and the old church of San Michele in Pecco. The board lists 6.8 km and 229 m up."
+    },
+    'valchiusella-alice-laghi': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Piedmont, Canavese batch 2).
+      // “VALCHIUSELLA Alice Superiore e i laghi”, published by CANAVESE VILLAGE (Turismo in Canavese), drawn on 33 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from the board’s own page.
+      // Communes: Val di Chy (Alice Superiore) and Valchiusa (Meugliano), no dog rule found online: national rule. In ZSC IT1110034 Laghi di Meugliano e Alice (no walker dog rule in the Piemonte general Natura 2000 measures). Roads: about 2.35 km of lanes (27%, under half), 70 m of the SP66 and about 60 m of the SP68 (separate short runs). OSM grades the paths hiking only; page grade T2: caution line. Photo not geotagged: the Lago di Meugliano shore is 6 m from the line (owner, 28 Nov 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lago di Alice – Pietra di Gioana – Lago di Meugliano, Val di Chy and Valchiusa (Canavese)",
+      distance: 8.8,
+      elevation: 229,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Il Pontile on Lago di Alice up over the morainic ridge past the Pietra di Gioana to Lago di Meugliano and its nature trail, and back on lane and track 722 and woodland paths to Lago di Alice, as the board publishes it (8.8 km, 229 m up, 2:35 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Il Pontile, the bar-restaurant on Lago di Alice, the board’s start.",
+        "sequence": "Follow lane 722 away from the lake, then a track and village lanes up to a path over the morainic ridge. Carry on along tracks past the Pietra di Gioana boulder and down a path to Lago di Meugliano, and follow its nature trail along the shore, with its information boards, past the L’Incontro restaurant. Cross the SP66 and follow lane and track 722 back across the ridge, as the board’s “rientro su strada”, then woodland paths down to Lago di Alice; cross the SP68 and take the lane back to Il Pontile.",
+        "switches": "Lane 722 from the lake; track and lanes up to the ridge path; tracks past the Pietra di Gioana; path down to Lago di Meugliano and the nature trail; across the SP66; lane and track 722 over the ridge; woodland paths down to Lago di Alice; across the SP68 to Il Pontile.",
+        "steps": [
+          {
+            "text": "Il Pontile on Lago di Alice",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Lane 722 and the path over the morainic ridge",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The tracks past the Pietra di Gioana",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Lago di Meugliano and its nature trail",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Lane and track 722 and woodland paths back to Lago di Alice",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "CANAVESE VILLAGE (Turismo in Canavese), VALCHIUSELLA Alice Superiore e i laghi (route description)",
+            "url": "https://www.outdooractive.com/it/r/305298218",
+            "authority": "CANAVESE VILLAGE (Turismo in Canavese)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Lago di Meugliano in late summer (Pmk58 on Wikimedia Commons, CC BY-SA 4.0), 8 September 2013, not geotagged; it shows Lago di Meugliano, which the board names; the line follows the lake’s nature trail and OSM puts the shore 6 m from it at km 4.17 (way 109184242), owner’s rule of 28 November 2026.",
+        route: "Official loop of 8.8 km from Il Pontile on Lago di Alice, as CANAVESE VILLAGE (Turismo in Canavese) publishes it; the stored line is drawn on 33 OSM ways along the board’s published line, 8.7 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "Partly lane and track 722 (Alta Via dell’Anfiteatro Morenico di Ivrea, stage 5) and the Lago di Meugliano nature trail. From Il Pontile on Lago di Alice go over the ridge past the Pietra di Gioana to Lago di Meugliano, round its nature trail, and back on 722 and woodland paths to Lago di Alice.",
+        mapPoints: "Start at the board’s start; drinking water at km 4 (OSM nodes 5660446051).",
+        elevation: "Official 8.8 km, 229 m up and 233 m down, 2:35 h (CANAVESE VILLAGE, Turismo in Canavese, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CANAVESE VILLAGE (Turismo in Canavese), VALCHIUSELLA Alice Superiore e i laghi (its Outdooractive tour)",
+          "No dog rule found online for the Comuni di Val di Chy and Valchiusa, and the line runs through ZSC IT1110034 Laghi di Meugliano e Alice, whose Piemonte Natura 2000 general measures set no rule for walkers with dogs, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "ZSC IT1110034 Laghi di Meugliano e Alice on the line (CSI Piemonte and EEA layers); no park or reserve",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board grades it T2: some narrow, uneven woodland paths over the morainic ridge, so watch your dog’s footing","Lanes and two short stretches on the SP66 and SP68: keep your dog on a short lead there","The lakeside paths can be icy in winter"],
+      terrainType: "Woodland paths, tracks and lanes",
+      shadeDescription: "Mostly open on the lanes and tracks; some woodland on the ridge and round Lago di Meugliano.",
+      terrainDescription: "A loop between two small glacial lakes on the morainic ridge at the mouth of Valchiusella, Lago di Alice and Lago di Meugliano, both in a Natura 2000 site, past the Pietra di Gioana boulder and along the Meugliano lake nature trail under tall larches.",
+      waterDescription: "Drinking water is mapped by Lago di Meugliano (km 4); carry water for your dog for the rest.",
+      dogNotes: "The lakes lie in the Natura 2000 site Laghi di Meugliano e Alice. Neither commune publishes a dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Il Pontile on Lago di Alice: 8.8 km and 229 m up, about 2 hours 30, as the board lists. Good in winter too (576–763 m), but the lakeside paths can ice over: take care with your dog on cold days.",
+      sourceLinks: [
+        { label: "CANAVESE VILLAGE (Turismo in Canavese), VALCHIUSELLA Alice Superiore e i laghi", url: "https://www.outdooractive.com/it/r/305298218" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.46283, lng: 7.792245, label: "Il Pontile on Lago di Alice, the board’s start" },
+      desc: "A loop between two small glacial lakes in the Val di Chy, over a wooded morainic ridge from Lago di Alice to Lago di Meugliano and its lakeside nature trail. The board lists 8.8 km and 229 m up."
+    },
+    'traversella-le-miniere': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Piedmont, Canavese batch 2).
+      // “Traversella - Le miniere”, published by CANAVESE VILLAGE (Turismo in Canavese), drawn on 36 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Closed on path 723 back to the village and measured by ORMA (owner, 28 November 2026).
+      // Commune: Traversella (no dog rule found online: national rule). No park or Natura 2000 site. Roads: about 0.7 km of village lanes, walked both ways (9%); no tertiary road. No T2 on OSM; page grade T2: caution line. The board’s line ends 726 m from its start; closed by ORMA on path 723 back to the village (owner, 28 Nov 2026), so the stem is walked both ways and km, climb and time are measured. Photo not geotagged: the Museo della Miniera is 34 m from the line (owner, 28 Nov 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Traversella – Museo della Miniera – the pastures above the mines, Traversella (Valchiusella)",
+      distance: 8.3,
+      elevation: 415,
+      hours: '3.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "From the centre of Traversella along Via delle Miniere and path 723 past the old mines and the Museo della Miniera, up track 723 to the pastures, round the board’s loop above them and back down 723. The board’s line stops on path 723 726 m short of the village although its page calls the walk a loop; ORMA closes it on the path back to the village, path 723 the way it came (owner’s decision, 28 November 2026), so km, climb and time are measured by ORMA: 8.3 km, about 415 m up and down, 3 h 15 min.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Traversella, on Piazza Martiri 1944 by the Albergo Ristorante Miniere, the board’s start.",
+        "sequence": "Walk out of the village on Via delle Miniere and follow path 723 along the stream past the Miniere car park to the old mine buildings and the Museo della Miniera, where you can see some of the old gallery entrances. Climb track 723 to the pastures above, with wider views over the upper valley, and walk the board’s loop round the pastures on tracks and paths. Back on track 723, go down the way you came, past the mines, to the village; the board’s line stops 726 m short of the village, and this last stretch is closed on the path back to the village.",
+        "switches": "Via delle Miniere out of the village; path 723 along the stream to the mines and the museum; track 723 up to the pastures; the loop round the pastures; track 723 back down past the mines; closed on the path back to the village.",
+        "steps": [
+          {
+            "text": "Piazza Martiri 1944, Traversella",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Via delle Miniere and path 723 to the Museo della Miniera",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Track 723 up to the pastures",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The loop round the pastures",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Track 723 back down past the mines to the village",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "CANAVESE VILLAGE (Turismo in Canavese), Traversella - Le miniere (route description)",
+            "url": "https://www.outdooractive.com/it/r/305298573",
+            "authority": "CANAVESE VILLAGE (Turismo in Canavese)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The old iron mine plant at Traversella (Laurom on Wikimedia Commons, Public domain), 2005, not geotagged; it shows the old mine plant of Traversella, where OSM places the Museo della Miniera 34 m from the line at km 0.98 (node 4598089378), owner’s rule of 28 November 2026.",
+        route: "The board publishes a 6.9 km line from the centre of Traversella that stops on path 723, 726 m short of the village; ORMA closes it on the path back to the village, path 723 the way it came (owner’s decision, 28 November 2026). The stored line is drawn on 36 OSM ways, 8.3 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line or of path 723 back to the start.",
+        routeNumbers: "Path 723 from the village to the pastures and back, with the board’s loop round the pastures on unnumbered tracks and paths. ORMA closes the board’s line on path 723 back down to the village.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 2392459451).",
+        elevation: "Official 6.9 km one way along the board’s line, 381 m up and 308 m down, 2:25 h (CANAVESE VILLAGE, Turismo in Canavese, Outdooractive); the line stops 726 m short of the village. Closed on path 723 back to the start (owner’s decision, 28 November 2026) and measured by ORMA from the map: 8.27 km, about 415 m up and down between 823 and 1,138 m, 3 h 15 min by DIN 33466 (25 m EU-DEM heights)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CANAVESE VILLAGE (Turismo in Canavese), Traversella - Le miniere (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Traversella, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte and EEA layers)",
+          "OpenStreetMap ways along the board’s line (36 ways), road, surface, woodland and water data",
+          "Closing stretch, km, climb and time measured by ORMA: path 723 back to the village on OSM, 25 m EU-DEM ground heights every 100 m (10 m threshold), time by DIN 33466 (owner’s decision, 28 November 2026)"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board grades it T2: some rough, steep stretches of track and path, so watch your dog’s footing","Cows may graze on the pastures in summer: keep your dog on a short lead near the herd","Village lanes and the road past the mines at the start and end: keep your dog on a short lead there"],
+      terrainType: "Mountain tracks and paths",
+      shadeDescription: "Some woodland on the climb above the mines; open on the pastures.",
+      terrainDescription: "A walk from the old mountain village of Traversella past its historic iron mines, now a museum with some of the old gallery entrances, up to open pastures with wide views over the upper Valchiusella.",
+      waterDescription: "There are drinking fountains in Traversella at the start; none are mapped on the climb, so carry water for your dog.",
+      dogNotes: "Traversella publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start in the centre of Traversella: 8.3 km and about 415 m up and down, about 3 hours 15, as measured by ORMA (the board’s own line stops short of the village). Best from spring to autumn: the pastures reach 1,138 m.",
+      sourceLinks: [
+        { label: "CANAVESE VILLAGE (Turismo in Canavese), Traversella - Le miniere", url: "https://www.outdooractive.com/it/r/305298573" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.509192, lng: 7.750062, label: "Piazza Martiri 1944, Traversella, the board’s start" },
+      desc: "From the mountain village of Traversella past its old iron mines and mine museum up to open pastures above Valchiusella, round them and back down the same path. About 8.3 km and 415 m up, as measured by ORMA."
+    },
     'liguria-beigua-foresta-deiva': {
       // Hand audit: 30 November 2026, verified on arrival (Liguria batch 2, Beigua park; the Foresta della Deiva nature trail).
       // the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website: “La foresta della Deiva”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).

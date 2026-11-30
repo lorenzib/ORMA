@@ -2259,6 +2259,21 @@
       "slug": "rifugio-val-malza-sant-apollonia-ponte-di-legno",
       "gloss": "up the Valle delle Messi from Sant’Apollonia to the Rifugio Val Malza in the Stelvio National Park, and back; dogs only from 15 July to 15 September"
     },
+    "lugnacco-antica-val-di-chy": {
+      "name": "Old Val di Chy, Lugnacco",
+      "slug": "old-val-di-chy-lugnacco",
+      "gloss": "a gentle woodland loop on the morainic ridge from a Bronze Age menhir to old chapels"
+    },
+    "valchiusella-alice-laghi": {
+      "name": "Alice and Meugliano Lakes, Val di Chy",
+      "slug": "alice-meugliano-lakes-val-di-chy",
+      "gloss": "a loop over a morainic ridge between two small glacial lakes"
+    },
+    "traversella-le-miniere": {
+      "name": "The Mines of Traversella",
+      "slug": "mines-of-traversella",
+      "gloss": "from a mountain village past its old iron mines up to high pastures"
+    },
     "liguria-beigua-foresta-deiva": {
       "name": "The Foresta della Deiva loop",
       "slug": "foresta-della-deiva-sassello",

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "traversella-le-miniere",
+  "distanceKm": 8.3,
+  "ascentM": 415,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 845
+    },
+    {
+      "km": 0.6,
+      "elev": 853
+    },
+    {
+      "km": 1.3,
+      "elev": 910
+    },
+    {
+      "km": 1.9,
+      "elev": 925
+    },
+    {
+      "km": 2.5,
+      "elev": 1016
+    },
+    {
+      "km": 3.2,
+      "elev": 966
+    },
+    {
+      "km": 3.8,
+      "elev": 1041
+    },
+    {
+      "km": 4.4,
+      "elev": 1101
+    },
+    {
+      "km": 5,
+      "elev": 1154
+    },
+    {
+      "km": 5.7,
+      "elev": 1041
+    },
+    {
+      "km": 6.3,
+      "elev": 894
+    },
+    {
+      "km": 6.9,
+      "elev": 896
+    },
+    {
+      "km": 7.5,
+      "elev": 868
+    },
+    {
+      "km": 8.2,
+      "elev": 843
+    },
+    {
+      "km": 8.3,
+      "elev": 845
+    }
+  ]
+}

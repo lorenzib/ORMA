@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lugnacco-antica-val-di-chy",
+  "distanceKm": 6.7,
+  "ascentM": 229,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 533
+    },
+    {
+      "km": 0.5,
+      "elev": 581
+    },
+    {
+      "km": 1,
+      "elev": 663
+    },
+    {
+      "km": 1.5,
+      "elev": 666
+    },
+    {
+      "km": 2,
+      "elev": 688
+    },
+    {
+      "km": 2.6,
+      "elev": 714
+    },
+    {
+      "km": 3.1,
+      "elev": 682
+    },
+    {
+      "km": 3.6,
+      "elev": 639
+    },
+    {
+      "km": 4.1,
+      "elev": 656
+    },
+    {
+      "km": 4.6,
+      "elev": 648
+    },
+    {
+      "km": 5.1,
+      "elev": 666
+    },
+    {
+      "km": 5.6,
+      "elev": 654
+    },
+    {
+      "km": 6.1,
+      "elev": 581
+    },
+    {
+      "km": 6.7,
+      "elev": 533
+    }
+  ]
+}

@@ -4322,6 +4322,30 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-23T12:00:00.000Z"
     },
+    "lugnacco-antica-val-di-chy": {
+      "url": "https://www.outdooractive.com/it/r/305297915",
+      "publisher": "CANAVESE VILLAGE (Turismo in Canavese) (Outdooractive)",
+      "name": "Lugnacco - Antica Val di Chy",
+      "quote": "Distanza 6,8 km · Durata 2:00 h · Salita 229 m · Discesa 233 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T22:00:00.000Z"
+    },
+    "valchiusella-alice-laghi": {
+      "url": "https://www.outdooractive.com/it/r/305298218",
+      "publisher": "CANAVESE VILLAGE (Turismo in Canavese) (Outdooractive)",
+      "name": "VALCHIUSELLA Alice Superiore e i laghi",
+      "quote": "Distanza 8,8 km · Durata 2:35 h · Salita 229 m · Discesa 233 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T22:00:00.000Z"
+    },
+    "traversella-le-miniere": {
+      "url": "https://www.outdooractive.com/it/r/305298573",
+      "publisher": "CANAVESE VILLAGE (Turismo in Canavese) (Outdooractive)",
+      "name": "Traversella - Le miniere",
+      "quote": "Distanza 6,9 km · Durata 2:25 h · Salita 381 m · Discesa 308 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T22:00:00.000Z"
+    },
     "liguria-beigua-foresta-deiva": {
       "url": "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=3436",
       "publisher": "Parco naturale regionale del Beigua (Ente Parco)",
