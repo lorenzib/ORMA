@@ -2811,6 +2811,38 @@
         "highPoint": 2208
       }
     },
+    "hautes-alpes-lac-lavoir": {
+      "highPoint": 2269,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2269
+      }
+    },
+    "hautes-alpes-lacs-long-et-rond": {
+      "highPoint": 2447,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2447
+      }
+    },
     "hautes-alpes-laval-drayeres": {
       "highPoint": 2168,
       "snow": {
