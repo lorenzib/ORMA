@@ -2638,6 +2638,74 @@
       }
     },
     {
+      "id": "hautes-alpes-balcons-de-rambaud",
+      "approvedReviewId": "commons-hautes-alpes-balcons-de-rambaud-on-route",
+      "approvedAt": "2026-11-28T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-rambaud-clocher-panorama.jpg",
+        "heroImage": "images/trails/hautes-alpes-rambaud-clocher-panorama.jpg",
+        "imageAlt": "The white bell tower of Rambaud on its grassy hill, with a narrow path below it and the village roofs and green fields of the Gap basin beyond",
+        "imageCredit": "The bell tower on the Serre du Clocher above Rambaud",
+        "imageCreditText": "The bell tower on the Serre du Clocher above Rambaud by Etienne Baudon",
+        "imageCreator": "Etienne Baudon",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rambaud-serre-du-clocher.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-hameaux-de-vallouise",
+      "approvedReviewId": "commons-hautes-alpes-hameaux-de-vallouise-on-route",
+      "approvedAt": "2026-11-28T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-grand-parcher-chapel.jpg",
+        "heroImage": "images/trails/hautes-alpes-grand-parcher-chapel.jpg",
+        "imageAlt": "The white gable of the small chapel at Le Grand Parcher, with a painted sundial, a round window, a wrought-iron cross and a wooden door under a deep blue sky",
+        "imageCredit": "The chapel at Le Grand Parcher, on the loop",
+        "imageCreditText": "The chapel at Le Grand Parcher, on the loop by Malorcng",
+        "imageCreator": "Malorcng",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chapelle_Saint-André-et-Saint-Lucie_du_Grand-Parcher.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-lac-de-roue",
+      "approvedReviewId": "commons-hautes-alpes-lac-de-roue-on-route",
+      "approvedAt": "2026-11-28T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-lac-de-roue-larches.jpg",
+        "heroImage": "images/trails/hautes-alpes-lac-de-roue-larches.jpg",
+        "imageAlt": "The shallow Lac de Roue among golden autumn larches, with dry grass, a shore path on the right and grey mountains under a cloudy sky",
+        "imageCredit": "The Lac de Roue and its shore path in autumn",
+        "imageCreditText": "The Lac de Roue and its shore path in autumn by TouN",
+        "imageCreator": "TouN",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_Roue_automne.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-lac-de-souliers",
+      "approvedReviewId": "mapillary-hautes-alpes-lac-de-souliers-on-route",
+      "approvedAt": "2026-11-28T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-lac-de-souliers-shore-path.jpg",
+        "heroImage": "images/trails/hautes-alpes-lac-de-souliers-shore-path.jpg",
+        "imageAlt": "The green Lac de Souliers in a wide grassy basin, with a pale earth path curving round its shore, walkers resting on the grass and grey limestone peaks under white clouds",
+        "imageCredit": "The Lac de Souliers and its shore path",
+        "imageCreditText": "The Lac de Souliers and its shore path by beket",
+        "imageCreator": "beket",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1302280681413381",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "hautes-alpes-lac-du-crachet",
       "approvedReviewId": "mapillary-hautes-alpes-lac-du-crachet-on-route",
       "approvedAt": "2026-11-28T22:00:00.000Z",
@@ -2685,6 +2753,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_Serre_Ponçon_2017_1.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-tour-du-bois",
+      "approvedReviewId": "commons-hautes-alpes-tour-du-bois-on-route",
+      "approvedAt": "2026-11-28T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-rambaud-village-tower.jpg",
+        "heroImage": "images/trails/hautes-alpes-rambaud-village-tower.jpg",
+        "imageAlt": "The old houses of Rambaud below its bell tower on a wooded hill in evening light, with mist over the Gap basin and snowy peaks far behind",
+        "imageCredit": "Rambaud and its bell tower, on the loop",
+        "imageCreditText": "Rambaud and its bell tower, on the loop by Jean-François Azens",
+        "imageCreator": "Jean-François Azens",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Village_de_Rambaud_Hautes-Alpes.jpg",
         "imageSourceType": "licensed-source"
       }
     },
