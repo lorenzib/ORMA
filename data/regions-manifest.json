@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T16:49:55.373Z",
+  "generatedAt": "2026-11-30T17:46:59.779Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -475,8 +475,8 @@
       "optional": []
     },
     "frenchalps": {
-      "trailCount": 22,
-      "trails": "data/regions/frenchalps-trails.js?v=abd0bb7f6665",
+      "trailCount": 27,
+      "trails": "data/regions/frenchalps-trails.js?v=2c045474df10",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=b3157e8f3310",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=8ed739df2c4d",
@@ -499,7 +499,12 @@
         "hautes-alpes-forts-dauphin-trois-tetes": "data/trail-details/hautes-alpes-forts-dauphin-trois-tetes.js?v=b42b20c78d60",
         "hautes-alpes-laval-drayeres": "data/trail-details/hautes-alpes-laval-drayeres.js?v=911245cf3e29",
         "hautes-alpes-lacs-long-et-rond": "data/trail-details/hautes-alpes-lacs-long-et-rond.js?v=c3285d46d795",
-        "hautes-alpes-lac-lavoir": "data/trail-details/hautes-alpes-lac-lavoir.js?v=67107664c401"
+        "hautes-alpes-lac-lavoir": "data/trail-details/hautes-alpes-lac-lavoir.js?v=67107664c401",
+        "alpes-de-haute-provence-sentier-de-la-rochaille": "data/trail-details/alpes-de-haute-provence-sentier-de-la-rochaille.js?v=f9ba06cb888e",
+        "alpes-de-haute-provence-les-metairies": "data/trail-details/alpes-de-haute-provence-les-metairies.js?v=5c9c64aaac5e",
+        "alpes-de-haute-provence-les-vistes-fouillouse": "data/trail-details/alpes-de-haute-provence-les-vistes-fouillouse.js?v=7df5d5587526",
+        "alpes-de-haute-provence-canal-de-l-adroit-colmars": "data/trail-details/alpes-de-haute-provence-canal-de-l-adroit-colmars.js?v=b252b8cbb7f6",
+        "alpes-maritimes-col-d-anelle": "data/trail-details/alpes-maritimes-col-d-anelle.js?v=22eb0ec0adb1"
       },
       "water": "data/regions/frenchalps-water.geojson",
       "hutsBars": "data/regions/frenchalps-huts-bars.geojson",
@@ -1203,6 +1208,11 @@
     "hautes-alpes-laval-drayeres": "frenchalps",
     "hautes-alpes-lacs-long-et-rond": "frenchalps",
     "hautes-alpes-lac-lavoir": "frenchalps",
+    "alpes-de-haute-provence-sentier-de-la-rochaille": "frenchalps",
+    "alpes-de-haute-provence-les-metairies": "frenchalps",
+    "alpes-de-haute-provence-les-vistes-fouillouse": "frenchalps",
+    "alpes-de-haute-provence-canal-de-l-adroit-colmars": "frenchalps",
+    "alpes-maritimes-col-d-anelle": "frenchalps",
     "lario-brunate-e-le-sue-chiese": "lombardy",
     "lario-pognana-lario-e-le-sculture-simposio": "lombardy",
     "lario-alla-ricerca-di-un-panorama-unico": "lombardy",
@@ -1960,6 +1970,11 @@
     "haute-savoie-plateau-des-pres-par-la-balme": "plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge",
     "haute-savoie-sentier-de-lornaz-verchaix": "sentier-de-lornaz-loop-from-verchaix",
     "como-intelvi-rifugio-prabello": "rifugio-prabello-swiss-border-loop",
+    "alpes-de-haute-provence-sentier-de-la-rochaille": "sentier-de-la-rochaille-from-meyronnes",
+    "alpes-de-haute-provence-les-metairies": "les-metairies-loop-from-la-condamine",
+    "alpes-de-haute-provence-les-vistes-fouillouse": "les-vistes-loop-from-fouillouse",
+    "alpes-de-haute-provence-canal-de-l-adroit-colmars": "canal-de-l-adroit-loop-from-colmars",
+    "alpes-maritimes-col-d-anelle": "col-d-anelle-from-saint-dalmas-le-selvage",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2577,6 +2592,11 @@
     "plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge": "haute-savoie-plateau-des-pres-par-la-balme",
     "sentier-de-lornaz-loop-from-verchaix": "haute-savoie-sentier-de-lornaz-verchaix",
     "rifugio-prabello-swiss-border-loop": "como-intelvi-rifugio-prabello",
+    "sentier-de-la-rochaille-from-meyronnes": "alpes-de-haute-provence-sentier-de-la-rochaille",
+    "les-metairies-loop-from-la-condamine": "alpes-de-haute-provence-les-metairies",
+    "les-vistes-loop-from-fouillouse": "alpes-de-haute-provence-les-vistes-fouillouse",
+    "canal-de-l-adroit-loop-from-colmars": "alpes-de-haute-provence-canal-de-l-adroit-colmars",
+    "col-d-anelle-from-saint-dalmas-le-selvage": "alpes-maritimes-col-d-anelle",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

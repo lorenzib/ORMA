@@ -4625,6 +4625,46 @@
       "quote": "Durata/Lunghezza 1,30 ore 5km · Dislivello Salita: 340m · Difficoltà Media · “Il rientro lo si effettua proseguendo sul sentiero che porta alla Località Bonello”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T23:00:00.000Z"
+    },
+    "alpes-de-haute-provence-sentier-de-la-rochaille": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/207094",
+      "publisher": "Conseil départemental des Alpes-de-Haute-Provence",
+      "name": "Sentier de découverte de la Rochaille",
+      "quote": "Départ : Parking de Meyronnes, Val d’Oronaye · Boucle · 7,09 km · Dénivelé positif : 456 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T21:00:00.000Z"
+    },
+    "alpes-de-haute-provence-les-metairies": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/327685",
+      "publisher": "Conseil départemental des Alpes-de-Haute-Provence",
+      "name": "Les Métairies",
+      "quote": "Départ : La Condamine-Châtelard · Boucle · 12,69 km · Dénivelé positif : 656 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T21:00:00.000Z"
+    },
+    "alpes-de-haute-provence-les-vistes-fouillouse": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328186",
+      "publisher": "Conseil départemental des Alpes-de-Haute-Provence",
+      "name": "Les Vistes",
+      "quote": "Départ : Fouillouse, Saint-Paul-sur-Ubaye · Boucle · 3,26 km · Dénivelé positif : 172 m · Durée : 1 h 30 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T21:00:00.000Z"
+    },
+    "alpes-de-haute-provence-canal-de-l-adroit-colmars": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/202264",
+      "publisher": "Conseil départemental des Alpes-de-Haute-Provence",
+      "name": "Canal de l’Adroit",
+      "quote": "Départ : Colmars-les-Alpes · Boucle · 3,77 km · Dénivelé positif : 166 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T21:00:00.000Z"
+    },
+    "alpes-maritimes-col-d-anelle": {
+      "url": "https://destination.marittimemercantour.eu/trek/121542",
+      "publisher": "Parc national du Mercantour",
+      "name": "Col d’Anelle",
+      "quote": "Départ : Office de Tourisme de St-Dalmas-le-Selvage · Aller-retour · 5,93 km · Dénivelé positif : 304 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T21:00:00.000Z"
     }
   }
 }

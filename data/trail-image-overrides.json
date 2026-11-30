@@ -88,6 +88,91 @@
       }
     },
     {
+      "id": "alpes-de-haute-provence-canal-de-l-adroit-colmars",
+      "approvedReviewId": "commons-alpes-de-haute-provence-canal-de-l-adroit-colmars-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpes-de-haute-provence-colmars-porte-de-savoie.jpg",
+        "heroImage": "images/trails/alpes-de-haute-provence-colmars-porte-de-savoie.jpg",
+        "imageAlt": "The stone ramparts of a walled village with two square towers and a gate, seen from a small square on a summer afternoon",
+        "imageCredit": "The Porte de Savoie in the walls of Colmars-les-Alpes, on the walk",
+        "imageCreditText": "The Porte de Savoie in the walls of Colmars-les-Alpes, on the walk by rene boulay",
+        "imageCreator": "rene boulay",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Alpes_Haute_Provence_Colmars_Porte_Savoie_13072013_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "alpes-de-haute-provence-les-metairies",
+      "approvedReviewId": "commons-alpes-de-haute-provence-les-metairies-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpes-de-haute-provence-le-chatelard.jpg",
+        "heroImage": "images/trails/alpes-de-haute-provence-le-chatelard.jpg",
+        "imageAlt": "A small hamlet of stone houses with grey roofs perched on a rocky spur above a deep wooded gorge, with snowy peaks behind",
+        "imageCredit": "The hamlet of Le Châtelard, on the walk",
+        "imageCreditText": "The hamlet of Le Châtelard, on the walk by Pmau",
+        "imageCreator": "Pmau",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Le_Chatelard_-_img_50344.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "alpes-de-haute-provence-les-vistes-fouillouse",
+      "approvedReviewId": "commons-alpes-de-haute-provence-les-vistes-fouillouse-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpes-de-haute-provence-fouillouse-chapel.jpg",
+        "heroImage": "images/trails/alpes-de-haute-provence-fouillouse-chapel.jpg",
+        "imageAlt": "The gable and open bell tower of a small rendered chapel in front of a grey scree-covered mountain and green pastures with larches",
+        "imageCredit": "The chapel of Saint-Jean-Baptiste in Fouillouse, on the walk",
+        "imageCreditText": "The chapel of Saint-Jean-Baptiste in Fouillouse, on the walk by rene boulay",
+        "imageCreator": "rene boulay",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Alpes-De-Haute-Provence_Saint-Paul-Sur-Ubaye_Vers_Lac_Des_Neuf_Couleurs_Eglise_Fouillouze_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "alpes-de-haute-provence-sentier-de-la-rochaille",
+      "approvedReviewId": "commons-alpes-de-haute-provence-sentier-de-la-rochaille-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpes-de-haute-provence-vallee-ubayette.jpg",
+        "heroImage": "images/trails/alpes-de-haute-provence-vallee-ubayette.jpg",
+        "imageAlt": "A long green valley between forested mountainsides seen through pine trees on a sunny day, with higher bare peaks at its head",
+        "imageCredit": "The Ubayette valley from the Serre de la Plate ridge, on the walk",
+        "imageCreditText": "The Ubayette valley from the Serre de la Plate ridge, on the walk by Berrucomons",
+        "imageCreator": "Berrucomons",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_ubayette.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "alpes-maritimes-col-d-anelle",
+      "approvedReviewId": "commons-alpes-maritimes-col-d-anelle-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpes-maritimes-bois-d-anelle.jpg",
+        "heroImage": "images/trails/alpes-maritimes-bois-d-anelle.jpg",
+        "imageAlt": "A small wooden hut with a shingle roof on a sunny grassy clearing among tall larch trees",
+        "imageCredit": "A larch-wood hut in the Bois d’Anelle, beside the walk",
+        "imageCreditText": "A larch-wood hut in the Bois d’Anelle, beside the walk by Santiago Puig Vilado",
+        "imageCreator": "Santiago Puig Vilado",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:At_Bois_d'Annelle_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "altabadia-colfosco-rifugio-puez",
       "approvedReviewId": "mapillary-altabadia-colfosco-rifugio-puez-on-route",
       "approvedAt": "2026-11-05T17:00:00.000Z",

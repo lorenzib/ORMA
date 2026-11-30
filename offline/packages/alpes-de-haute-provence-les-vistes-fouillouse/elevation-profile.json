@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpes-de-haute-provence-les-vistes-fouillouse",
+  "distanceKm": 3.2,
+  "ascentM": 172,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1882
+    },
+    {
+      "km": 0.3,
+      "elev": 1901
+    },
+    {
+      "km": 0.5,
+      "elev": 1916
+    },
+    {
+      "km": 0.8,
+      "elev": 1937
+    },
+    {
+      "km": 1,
+      "elev": 1938
+    },
+    {
+      "km": 1.2,
+      "elev": 1976
+    },
+    {
+      "km": 1.5,
+      "elev": 2012
+    },
+    {
+      "km": 1.7,
+      "elev": 2072
+    },
+    {
+      "km": 2,
+      "elev": 2053
+    },
+    {
+      "km": 2.2,
+      "elev": 2024
+    },
+    {
+      "km": 2.4,
+      "elev": 1937
+    },
+    {
+      "km": 2.7,
+      "elev": 1929
+    },
+    {
+      "km": 2.9,
+      "elev": 1906
+    },
+    {
+      "km": 3.2,
+      "elev": 1921
+    }
+  ]
+}

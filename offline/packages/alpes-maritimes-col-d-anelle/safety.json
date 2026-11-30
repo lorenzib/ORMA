@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpes-maritimes-col-d-anelle",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.93,
+    "ascentM": 304,
+    "highestPointM": 1729,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 39
+  },
+  "trailhead": {
+    "lat": 44.284146,
+    "lng": 6.864565,
+    "label": "The tourist office of Saint-Dalmas-le-Selvage (signpost 68), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Sheep and their guard dogs (patous) may graze the Anelle plateau in summer: keep your dog on a lead and walk round the flock calmly.",
+    "The GR 5 is busy with long-distance walkers in summer: keep your dog close when you meet them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Col d’Anelle from Saint-Dalmas-le-Selvage": "Col d’Anelle da Saint-Dalmas-le-Selvage",
+    "The tourist office of Saint-Dalmas-le-Selvage (signpost 68), the published start": "L’ufficio turistico di Saint-Dalmas-le-Selvage (palina 68), la partenza ufficiale",
+    "Sheep and their guard dogs (patous) may graze the Anelle plateau in summer: keep your dog on a lead and walk round the flock calmly.": "D’estate pecore e cani da guardiania (patou) possono pascolare sull’altopiano d’Anelle: tieni il cane al guinzaglio e aggira il gregge con calma.",
+    "The GR 5 is busy with long-distance walkers in summer: keep your dog close when you meet them.": "D’estate il GR 5 è frequentato da escursionisti di lunga percorrenza: tieni il cane vicino quando li incroci."
+  }
+}
