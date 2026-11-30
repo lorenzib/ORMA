@@ -78372,6 +78372,75 @@
       ],
       startPoint: { lat: 45.090273, lng: 6.435479, label: "The Plan Lachat car park on the Galibier road above Valloire, the published start" },
       desc: "A high loop from Plan Lachat above Valloire past Les Mottets to the Lac des Cerces, over the Col des Cerces to the Lac Rond and the Lac du Grand Ban, and back by the Col des Rochilles: 13.9 km, 5 h 30 as Rando Vanoise lists."
+    },
+    'lecco-valgreghentino-monte-di-brianza': {
+      // Hand audit: 30 November 2026, verified on arrival (Lombardy, in-Lombardia re-screen of 30 November 2026 under the 18–28 November rules).
+      // in-Lombardia, the official tourism portal of Regione Lombardia: “Da Valgreghentino intorno al Monte di Brianza”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Valgreghentino (no dog rule published) and Olginate (Consonno, Serigola; Polizia Urbana art. 35). Park: Parco regionale di Montevecchia e della Valle del Curone on the Valgreghentino side since L.R. 7/2024, lead everywhere in the park. No Natura 2000 site. Roads: about 2.8 km of quiet hamlet lanes (34%), 40 m on the SP57, crossed; no tertiary road over 300 m (hamlet-lanes rule of 18 November 2026). No T2 or harder on OSM.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Valgreghentino – Dozio – Consonno – Serigola",
+      distance: 8,
+      elevation: 380,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the portal describes it: up to Dozio, round the Monte di Brianza to Consonno, and down through the terraced hamlets of Serigola, Parzano and Ospedaletto back to Valgreghentino.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on via Monsignor Gilardi in Valgreghentino, below the hamlet of Molinello, the start the portal gives.",
+        "sequence": "Cross the bridge over the Greghentino stream and climb the cobbled lane to Molinello Superiore, then the old mule track on the left, past the stone plaques of the Rosary, up to the restored terraces of Ganzola and the sanctuary of the Madonna di Częstochowa. Go on left into Dozio, past its big wash-house, and up the cobbled lane to the junction where a signpost points right to Consonno on path 9. Follow the forest track along the hillside for about 2 km through the Val de’ Vai to the ruins of Consonno. At the road turn right to the church of San Maurizio, then left along the road under the rusty signs to the ruined Pavesino hotel, with its view over the Adda valley. Just past it turn right on the path down through the woods for about 2 km to Serigola. Past Serigola, by the little chapel, take the cobbled track beside the road to Bornedo; at the first houses of Molino take the narrow lane right, then the mule track among the terraces to Parzano. Turn right up to the frescoed wash-house, follow the path along a green fence to Ospedaletto and its ossuary chapel, and at the wash-house at the start of Ospedaletto turn right back to the car park.",
+        "switches": "Bridge over the Greghentino and cobbled lane to Molinello Superiore; old mule track past the Rosary plaques to Ganzola and the sanctuary of the Madonna di Częstochowa; through Dozio and up the cobbled lane to the path 9 signpost; forest track along the hillside through the Val de’ Vai to Consonno; right to San Maurizio, left along the road to the ruined Pavesino hotel; right on the path down through the woods to Serigola; cobbled track to Bornedo, lane and mule track through the terraces to Parzano; path along the fence to Ospedaletto and back to the car park.",
+        "sources": [
+          {
+            "label": "in-Lombardia, Da Valgreghentino intorno al Monte di Brianza (itinerary page)",
+            "url": "https://www.in-lombardia.it/itinerari/da-valgreghentino-intorno-al-monte-di-brianza",
+            "authority": "Regione Lombardia (in-Lombardia)",
+            "tag": "regional tourism portal",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view from Consonno over the Brianza hills and the Adda valley, on the walk (Joe Mauri on Wikimedia Commons, CC BY-SA 3.0), 21 August 2010, 25 m from the line.",
+        route: "Official loop of 8 km from The car park on via Monsignor Gilardi in Valgreghentino, as in-Lombardia, the official tourism portal of Regione Lombardia publishes it; the stored line is drawn on 41 OSM ways along the published line, 8.1 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Valgreghentino, follow the old mule track up to Dozio, then path 9 along the hillside to Consonno; from Consonno the portal’s line comes down by unnumbered paths, lanes and mule tracks through Serigola, Bornedo, Parzano and Ospedaletto back to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8 km, 380 m of climb, 2 h 30 (in-Lombardia). Between about 280 m and 650 m on the line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "in-Lombardia (Regione Lombardia), “Da Valgreghentino intorno al Monte di Brianza” (its itinerary page, with figures and GPX)",
+          "Parco regionale di Montevecchia e della Valle del Curone, Regolamento di fruizione (in force 3 March 2022), art. 1.2 and 4.1: dogs must always be on a non-extendable lead of at most 1.5 m throughout the park, and art. 4.2 keeps them out of streams, springs and ponds. Since L.R. Lombardia 29 April 2024 n. 7 (art. 3) the park takes in the former PLIS Monte di Brianza land in Valgreghentino; the park’s adopted 2026 plan names Dozio and the sanctuary of the Madonna di Częstochowa inside it and repeats the lead rule (NTA art. 22 c.5 f)",
+          "Comune di Valgreghentino: no police or animal regulation with a dog rule is published (Amministrazione trasparente, Atti generali and Atti normativi lists, checked 30 November 2026)",
+          "Comune di Olginate, Regolamento di Polizia Urbana (2008), art. 35 on dogs in public places: the published scan lists only the exemptions, so the park rule and the Italian national rule (a lead of at most 1.5 m in places open to the public and a muzzle carried) apply on the Consonno side",
+          "Natura 2000: the line crosses no special area of conservation; the park’s two ZSC (IT2030006 Valle Santa Croce e Curone, IT2030007 Lago di Sartirana) are elsewhere",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 57,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Consonno is a ruined, private ghost village: stay on the road and the path, and keep your dog out of the buildings, which are unsafe and closed","About a third of the walk is on quiet hamlet lanes open to cars, and the walk crosses the SP57 once: keep your dog close","Dogs must stay out of streams and springs in the Montevecchia–Curone park"],
+      terrainType: "Cobbled mule tracks, forest tracks, woodland paths and hamlet lanes",
+      shadeDescription: "More than half in chestnut and robinia woods along the hillside; the terraces, Dozio and Consonno are open.",
+      terrainDescription: "A loop on the low Monte di Brianza above the Adda valley: old cobbled mule tracks and terraces, a forest track along the hillside, the ruins of the 1960s pleasure town of Consonno, and terraced hamlets on the way down.",
+      waterDescription: "No drinking water is mapped on the line (OSM); the wash-houses in Dozio and Parzano are not drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a non-extendable lead of at most 1.5 m: the Montevecchia–Curone park requires one everywhere in the park, which covers the Valgreghentino and Dozio side, and keeps dogs out of streams and springs. Keep your dog close on the lanes and away from the ruins at Consonno.",
+      tips: "Start at the via Monsignor Gilardi car park in Valgreghentino: 8 km and 380 m of climb, about 2 h 30 as the portal gives. It is low enough to walk all year; go on a clear day for the view of the Resegone from above Dozio and over the Adda valley from Consonno.",
+      sourceLinks: [
+        { label: "in-Lombardia, Da Valgreghentino intorno al Monte di Brianza", url: "https://www.in-lombardia.it/itinerari/da-valgreghentino-intorno-al-monte-di-brianza" },
+        { label: "Parco di Montevecchia e della Valle del Curone: Regolamento di fruizione (PDF)", url: "https://www.parcocurone.it/files/gestione/regolamento_fruizione/testo%20Regolamento%20Fruzione%20post%20appr.%20modifiche%20CdP24.01.2022_definitivo.pdf" },
+        { label: "L.R. Lombardia 29 April 2024 n. 7 (park boundaries, PDF)", url: "https://www.parcobarro.lombardia.it/wp-content/uploads/2024/05/Lm_29042024_7.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.773581, lng: 9.409738, label: "The car park on via Monsignor Gilardi in Valgreghentino, the published start" },
+      desc: "A loop on the low Monte di Brianza above the Adda valley, up old mule tracks past the sanctuary of Dozio, along the hillside on path 9 to the ghost village of Consonno, and down through terraced hamlets. 8 km, about 2 h 30."
     }
   };
 

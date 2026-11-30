@@ -4537,6 +4537,14 @@
       "quote": "Départ : Valloire, Plan Lachat · Boucle · 13,9 km · Dénivelé positif : 670 m · Durée : 5 h 30 · Difficulté : Difficile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T16:00:00.000Z"
+    },
+    "lecco-valgreghentino-monte-di-brianza": {
+      "url": "https://www.in-lombardia.it/itinerari/da-valgreghentino-intorno-al-monte-di-brianza",
+      "publisher": "Regione Lombardia, in-Lombardia",
+      "name": "Da Valgreghentino intorno al Monte di Brianza",
+      "quote": "Durata/Lunghezza 2,30 ore 8km · Dislivello Salita: 380m · Difficoltà Media · “una palina sulla destra indica la direzione per Consonno, segnavia n. 9”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T18:00:00.000Z"
     }
   }
 }

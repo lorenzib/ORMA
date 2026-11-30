@@ -217,6 +217,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "lario-nel-cuore-del-triangolo-lariano": "Da Campoè a Cassina Enco",
   "lario-pognana-lario-e-le-sculture-simposio": "Passeggiata delle sculture di Pognana Lario",
   "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza": "Anello del belvedere del Monte Scioscia",
+  "lecco-valgreghentino-monte-di-brianza": "Anello del Monte di Brianza da Valgreghentino",
   "lesachtal-spazierweg-maria-luggau-gailweg": "Passeggiata lungo il Gail, Maria Luggau",
   "lesachtal-tuffbad": "Anello del Tuffbad, Lesachtal",
   "liguria-arenzano-aguetta-lago-tina": "Da Agueta al Lago della Tina",

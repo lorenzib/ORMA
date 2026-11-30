@@ -349,8 +349,11 @@ describe('the existing-site verification boundary',()=>{
     // Saint-Pierre-d’Albigny.
     // Then 604 and 602 with one more Savoie walk from Rando Vanoise: the
     // Lac des Cerces and three lakes loop from Plan Lachat above Valloire.
-    expect(catalogue).toHaveLength(604);
-    expect(currentSiteTrails(catalogue)).toHaveLength(602);
+    // Then 605 and 603 with a Lombardy walk from the in-Lombardia
+    // re-screen: the Monte di Brianza loop from Valgreghentino, past Dozio
+    // and Consonno.
+    expect(catalogue).toHaveLength(605);
+    expect(currentSiteTrails(catalogue)).toHaveLength(603);
   });
 
   test('requires the artwork the public trail page needs',()=>{
