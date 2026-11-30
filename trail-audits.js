@@ -1419,7 +1419,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "Kranterrunde",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425666"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425666"
       },
       "routeNumberGuidance": {
         "mode": "landmarks",
@@ -1470,7 +1470,7 @@
             "tag": "register",
             "label": "Kranterrunde",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
-            "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425666",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425666",
             "reviewedAt": "2026-11-23"
           }
         ]
@@ -1553,7 +1553,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Kranterrunde (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425666"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425666"
         },
         {
           "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
@@ -2005,7 +2005,7 @@
         },
         {
           label: 'Province hiking-trail register, Rundweg Montiggler Seen (Open Data Hub)',
-          url: 'https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428008'
+          url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428008'
         },
         {
           label: 'Gemeinde Eppan, Verordnung über die Haltung und Führung von Hunden',
@@ -10966,7 +10966,7 @@
       tips: 'Follow waymark 35 down to Ried, the Eselsteig signed Vogelweider Rundweg to Albions, and path 5 back up to Lajen: 7.7 km with 422 m of climbing, about 3 hours. Keep your dog on a short lead (1.5 m at most) and off the meadows, as Lajen requires, and take care at the two crossings of the busy Grödner Straße in Ried. There is little shade, so walk early on warm days.',
       sourceLinks: [
         { label: 'Südtirol.info, Walther von der Vogelweide Rundweg', url: 'https://www.suedtirol.info/de/de/erlebnisse-und-events/plp-erlebnisse/erlebnisse-suedtirol/pdp-erlebnisse.smgpoi520181808239e9eae0e8d1da49b742c4.walther-von-der-vogelweide-rundweg.lajen-dorf' },
-        { label: 'Province hiking-trail register, Vogelweider Rundweg (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427418' },
+        { label: 'Province hiking-trail register, Vogelweider Rundweg (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427418' },
         { label: 'Gemeinde Lajen, dog regulation', url: 'https://www.gemeinde.lajen.bz.it/de/Verwaltung/Dokumente/Haltung_und_Fuehrung_von_Hunden_im_Gemeindegebiet_von_Lajen_1' },
         { label: 'Landschaftsplan Lajen, Durchführungsbestimmungen (newPlan)', url: 'https://newplan.civis.bz.it/newplan/api/newp/api/document/3430' },
         { label: 'Waymarked Trails, OSM relation 9492594', url: 'https://hiking.waymarkedtrails.org/#route?id=9492594' },
@@ -11025,7 +11025,7 @@
       tips: 'Start at the Vahrn village car park and follow the “Naturdenkmal Schalderer Bach” signs up to the Kneipp park, where there is drinking water and shade: 3.1 km with 172 m of climbing, about an hour. Keep your dog on a short lead (1.5 m at most) and carry a muzzle, as Italian rules require in built-up and public areas. It is a low, sunny loop, so go early or late in summer and watch for hot tarmac on the village lanes.',
       sourceLinks: [
         { label: 'Südtirol.info, Carl-Toldt-Weg in Vahrn', url: 'https://www.suedtirol.info/de/de/erlebnisse-und-events/plp-erlebnisse/erlebnisse-sudtirol/pdp-erlebnisse.smgpoided61cbccffcce945596496bc2cdf7da.carl-toldt-weg-in-vahrn-bei-brixen.vahrn' },
-        { label: 'Province hiking-trail register, Carl-Toldt-Weg (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426514' },
+        { label: 'Province hiking-trail register, Carl-Toldt-Weg (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426514' },
         { label: 'Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)', url: 'https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315' },
         { label: 'Landschaftsplan Vahrn, Durchführungsbestimmungen (newPlan)', url: 'https://newplan.civis.bz.it/newplan/api/newp/api/document/4687' },
         { label: 'Waymarked Trails, OSM relation 11775760', url: 'https://hiking.waymarkedtrails.org/#route?id=11775760' },
@@ -12009,7 +12009,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, path 18 Talrundweg (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428133"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428133"
         },
         {
           "label": "Tourismusverein Sarntal, Wanderbus 2025 (PDF)",
@@ -12637,7 +12637,7 @@
         },
         {
           "label": "South Tyrol trail register, Seerundweg (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426337"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426337"
         },
         {
           "label": "Gemeinde Sarntal, dog regulation",
@@ -12715,7 +12715,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Rundweg Langfenn (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428929"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428929"
         },
         {
           "label": "suedtirol.live, Rundweg Langfenn",
@@ -15634,7 +15634,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "24 Schörgaurunde",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11429423"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429423"
       },
       "desc": "Route 24, a flat loop on the floor of the Sarntal between Bad Schörgau and Sarnthein. From the junction at Steg it runs north through meadows and farmsteads to the village, crosses the Talfer and comes back south along the lit riverside promenade. The loop is about 4.1 km; the province's line for route 24 adds a short 0.4 km link at the south end, where route 24A begins. Allow about an hour and a quarter.\n\nSarntal's dog regulation requires a lead of at most 1.5 m on all public ground, inside and outside the village, and owners must carry a muzzle. Dogs are not allowed on farmed meadows, fields and orchards, so keep to the path where it crosses the meadows.",
       "tips": "Keep your dog on a short lead (1.5 m at most) and carry a muzzle, as Sarntal requires, and stay off the meadows. About 130 m runs on the main valley road with no pavement, and the walk crosses it again further on: hold your dog close there. The valley floor is mostly open, with only about 15% shade, so go early on hot days. There is no water on the line itself; the village fountain on the Kirchplatz is just across the covered bridge."
@@ -16287,7 +16287,7 @@
       "imageCreditText": "The Unterkofl farm, Deutschnofen by Plentn",
       "imageAlt": "The Unterkofl farmhouses and barn beside a narrow farm road above Deutschnofen, forested slopes and Dolomite peaks behind",
       "imageSourceType": "licensed-source",
-      "routeNumberGuidance": {"mode":"landmarks","start":"Start on the farm road at Unterkofl above Deutschnofen, where the loop meets the road.","sequence":"Up on waymark A to the small St. Agatha chapel, on through the forest over the hilltop to the Oberkofl farm, and back down the farm road to Unterkofl.","switches":"At the Oberkofl farm, leave waymark A for the farm road back down to Unterkofl.","steps":[{"text":"From the farm road at Unterkofl, follow waymark A up into the forest to the small, remote St. Agatha chapel.","from":[0]},{"text":"Stay on waymark A through the forest over the hilltop to the Oberkofl farm, passing through the farmyard.","from":[0]},{"text":"From Oberkofl, walk back down the farm road to Unterkofl, about 500 m on asphalt where cars come and go.","from":[0]}],"sources":[{"tag":"tourist board","label":"Wanderung zum Kirchlein St. Agatha","authority":"Eggental Tourismus","url":"https://eggental.com/de/activity/wanderung-zum-kirchlein-st-agatha_45778","reviewedAt":"2026-11-12"},{"tag":"register","label":"St. Agatha Rundweg (waymark A)","authority":"Autonome Provinz Bozen, hiking-trail register","url":"https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426959","reviewedAt":"2026-11-12"}]},
+      "routeNumberGuidance": {"mode":"landmarks","start":"Start on the farm road at Unterkofl above Deutschnofen, where the loop meets the road.","sequence":"Up on waymark A to the small St. Agatha chapel, on through the forest over the hilltop to the Oberkofl farm, and back down the farm road to Unterkofl.","switches":"At the Oberkofl farm, leave waymark A for the farm road back down to Unterkofl.","steps":[{"text":"From the farm road at Unterkofl, follow waymark A up into the forest to the small, remote St. Agatha chapel.","from":[0]},{"text":"Stay on waymark A through the forest over the hilltop to the Oberkofl farm, passing through the farmyard.","from":[0]},{"text":"From Oberkofl, walk back down the farm road to Unterkofl, about 500 m on asphalt where cars come and go.","from":[0]}],"sources":[{"tag":"tourist board","label":"Wanderung zum Kirchlein St. Agatha","authority":"Eggental Tourismus","url":"https://eggental.com/de/activity/wanderung-zum-kirchlein-st-agatha_45778","reviewedAt":"2026-11-12"},{"tag":"register","label":"St. Agatha Rundweg (waymark A)","authority":"Autonome Provinz Bozen, hiking-trail register","url":"https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426959","reviewedAt":"2026-11-12"}]},
       "terrainType": "gravel (64%), paved (36%), from OSM surface data",
       "terrainRank": 2,
       "safetyLevel": "caution",
@@ -16313,7 +16313,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "St. Agatha Rundweg (waymark A)",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426959"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426959"
       },
       "desc": "A short loop on waymark A over the wooded hilltop above Deutschnofen, past the small, remote St. Agatha chapel and the Unterkofl and Oberkofl farms. It is about 1.5 km and half an hour, with some 40 m of up and down, mostly in forest, as measured by ORMA (no official figure).\n\nDeutschnofen's dog regulation requires a lead of at most 1.5 m on all public ground, inside and outside the village, and owners must carry a muzzle. Dogs are not allowed on farmed meadows, so keep to the track where it runs beside the meadows.",
       "tips": "Keep your dog on a short lead (1.5 m at most) and carry a muzzle, as Deutschnofen requires, and stay off the meadows. The loop passes through two working farmyards and uses about 500 m of the farm road, where cars come and go. There is no water on the way, so bring some. Two thirds of the loop is in forest, so it stays fairly cool.",
@@ -16341,7 +16341,7 @@
         "date": "2026-11-12"
       },
       "sourceLinks": [
-        { "label": "South Tyrol trail register, St. Agatha Rundweg (Open Data Hub)", "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426959" },
+        { "label": "South Tyrol trail register, St. Agatha Rundweg (Open Data Hub)", "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426959" },
         { "label": "Eggental Tourismus, Wanderung zum Kirchlein St. Agatha", "url": "https://eggental.com/de/activity/wanderung-zum-kirchlein-st-agatha_45778" },
         { "label": "Gemeinde Deutschnofen, dog regulation (PDF)", "url": "https://www.gemeinde.deutschnofen.bz.it/system/web/GetDocument.ashx?cts=1708335105&fileId=1001871" },
         { "label": "OpenStreetMap relation 9675994", "url": "https://www.openstreetmap.org/relation/9675994" }
@@ -16366,7 +16366,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "Flaaser Rundweg",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425436"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425436"
       },
       "desc": "A 5 km loop round the hamlet of Flaas on the Tschögglberg above Jenesien, through fenced meadows, past farmsteads and the Leitlkeller inn, and back through spruce forest. About 200 m of up and down, between 1,330 and 1,520 m, in about 1¾ hours, as measured by ORMA (no official figure).\n\nJenesien's dog regulation requires a lead of at most 1.5 m on all public ground, inside and outside the village, and owners must carry a muzzle. Dogs are not allowed on farmed meadows during the growing season, so keep to the path where it crosses them.",
       "tips": "Keep your dog on a short lead (1.5 m at most) and carry a muzzle, as Jenesien requires, and keep off the meadows; horses graze in the fenced pastures. About 1.2 km follows quiet public roads. The only tap is by Flaas church, about 160 m off the loop. The first stretch over the meadows is open; most of the second half is in forest.",
@@ -16378,7 +16378,7 @@
         "sources": [
           {
             "label": "South Tyrol trail register, Flaaser Rundweg (Open Data Hub)",
-            "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425436",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425436",
             "authority": "Autonome Provinz Bozen",
             "reviewedAt": "2026-11-06"
           },
@@ -16451,7 +16451,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Flaaser Rundweg (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425436"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425436"
         },
         {
           "label": "Gemeinde Jenesien, dog regulation",
@@ -16480,7 +16480,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "Kastelaz Promenade",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425908"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425908"
       },
       "desc": "A short promenade of about 1.3 km above Tramin, up the lane towards the hill of Kastelaz and its St. Jakob church and back on footpaths between the vineyards, with views over the village spire and the Etsch valley. About 60 m of up and down in about half an hour, as measured by ORMA (no official figure).\n\nTramin's dog regulation requires a lead of at most 1.5 m on all public ground, inside and outside the village, and owners must carry a muzzle. Dogs are not allowed on farmed land during the growing season, so keep your dog out of the vineyards.",
       "tips": "Keep your dog on a short lead (1.5 m at most) and carry a muzzle, as Tramin requires, and keep it out of the vineyards. About half the walk is on asphalt lanes where cars pass. There is almost no shade on this low, sunny vineyard slope, so avoid summer middays. Fountains are mapped in the village, 45 to 120 m off the route.",
@@ -16562,7 +16562,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Kastelaz Promenade (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425908"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425908"
         },
         {
           "label": "Gemeinde Tramin, dog regulation",
@@ -16641,7 +16641,7 @@
         },
         {
           "label": "South Tyrol trail register, Planetenweg (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426176"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426176"
         },
         {
           "label": "Gemeinde Karneid, dog regulation",
@@ -17504,7 +17504,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "Naturlehrpfad Castelfeder",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426625"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426625"
       },
       "desc": "The nature trail over Castelfeder, the low porphyry hill between Montan and Auer, signed on the ground as the Naturerlebnisweg Castelfeder. It climbs from the sports-zone car park through woodland onto the open, rocky hilltop with its ruins and the 'Heidenrutsche' rock, and comes down on the far side by the youth hostel, about 1.7 km, 45 m up and 55 m down in about half an hour, as measured by ORMA (no official figure).\n\nThe whole hill is the Castelfeder biotope, a Natura 2000 site, where dogs may not run free. Montan's dog regulation requires a lead of at most 1.5 m on all public ground, and owners must carry a muzzle; dogs are not allowed on farmed meadows during the growing season. The hill is grazed, so expect livestock and a cattle grid on the path.",
       "tips": "Keep your dog on a short lead (1.5 m at most) the whole way and carry a muzzle: this is a protected biotope, and Montan requires it. Stay on the path, as the hill is grazed and the meadows are off limits to dogs. Lift or guide your dog over the cattle grid. It is low, rocky and sunny, so avoid hot middays; taps are mapped near the start and by the ruins.",
@@ -17533,7 +17533,7 @@
         "date": "2026-11-07"
       },
       "sourceLinks": [
-        { "label": "South Tyrol trail register, Naturlehrpfad Castelfeder (Open Data Hub)", "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426625" },
+        { "label": "South Tyrol trail register, Naturlehrpfad Castelfeder (Open Data Hub)", "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426625" },
         { "label": "Südtirols Süden, Genießertour zur Ruine und Biotop Castelfeder", "url": "https://castelfeder.info/de/castelfeder/touren/rid-17277264-.html" },
         { "label": "Gemeinde Montan, dog regulation", "url": "https://www.gemeinde.montan.bz.it/de/Verwaltung/Dokumente/Verordnung_ueber_die_Haltung_und_Fuehrung_von_Hunden" },
         { "label": "OpenStreetMap relation 2179746", "url": "https://www.openstreetmap.org/relation/2179746" }
@@ -17587,7 +17587,7 @@
       tips: 'The official loop starts in Natz centre and links Viums, Schabs and Raas on “Dörferrunde” signs: about 11–12 km, 380 m of ascent, three and a half hours. Keep your dog on a short lead in the villages and through the Raier Moos and Laugen wetlands, where dogs may not run free, swim or leave the path. Carry water between Viums and Schabs, and watch traffic at the Hotel Seehof crossing and on Laugenstraße.',
       sourceLinks: [
         { label: 'Südtirol.info, Dörferrunde Natz-Schabs', url: 'https://www.suedtirol.info/de/de/erlebnisse-und-events/plp-erlebnisse/erlebnisse-suedtirol/pdp-erlebnisse.smgpoi16e4208993e3b597de62e5c389b65d33.doerferrunde-natz-schabs.natz' },
-        { label: 'Province hiking-trail register (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425309' },
+        { label: 'Province hiking-trail register (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425309' },
         { label: 'Landschaftsplan Natz-Schabs, Durchführungsbestimmungen (newPlan)', url: 'https://newplan.civis.bz.it/newplan/api/newp/api/document/10974' },
         { label: 'Landschaftsplan Brixen, Durchführungsbestimmungen (newPlan)', url: 'https://newplan.civis.bz.it/newplan/api/newp/api/document/3358' },
         { label: 'Brixen, Verordnung über die Haltung und Führung von Tieren', url: 'https://asmb.it/export/sites/asmb2/.downloads/de/umweltdienste/verordnung_haltung-20und-20fuehrung-20tiere.pdf' },
@@ -18151,7 +18151,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "Roda de Cherz",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427015"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427015"
       },
       "desc": "A gentle 2.8 km loop over the open Cherz plateau above Arabba, at about 2,050 m, through grassland and alpenrose with wide views of the surrounding Dolomites. It shares its tracks with CAI paths 22 and 45, and passes close to the Ütia Cherz hut and the ski lifts. About 45 m of up and down and under an hour, as measured by ORMA (no official figure).\n\nLivinallongo publishes no dog regulation of its own, so the national rule applies: a lead of at most 1.5 m on public ground and a muzzle carried. Arabba's tourist office asks for dogs to be kept on a lead on all paths, because grazing animals are common.",
       "tips": "Keep your dog on a lead (1.5 m at most) and carry a muzzle: the national rule requires it and the tourist office asks for a lead on every path, as animals graze on the plateau. Watch for mountain bikes and the occasional ski-area vehicle on the tracks. There is no shade and no water on the loop, so bring water and avoid hot middays; the Ütia Cherz is about 150 m off the route. If you take the Cherz chairlift up, dogs ride on a lead and muzzled, for a small fee.",
@@ -18234,7 +18234,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Roda de Cherz (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427015"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427015"
         },
         {
           "label": "Arabba Fodom Turismo, on holiday with your dog",
@@ -18278,7 +18278,7 @@
       routeNumberSource: {
         provider: 'Autonome Provinz Bozen, hiking-trail register',
         name: 'Familienrundweg',
-        url: 'https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425373'
+        url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425373'
       },
       routeNumberGuidance: {
         mode: 'numbered',
@@ -18289,7 +18289,7 @@
         sources: [
           {
             label: 'South Tyrol trail register, Familienrundweg, path 19 (Open Data Hub)',
-            url: 'https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425373',
+            url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425373',
             authority: 'Autonome Provinz Bozen, hiking-trail register',
             reviewedAt: '2026-11-06'
           },
@@ -18344,7 +18344,7 @@
       dogNotes: 'Sexten publishes no dog regulation of its own, so the national rule applies: a lead of at most 1.5 m and a muzzle carried. About a fifth of the loop is in the Drei Zinnen nature park, where dogs must be on a lead at all times. Half the loop crosses pasture, so expect grazing cattle in summer. The Rotwand gondola has closed cabins: keep your dog on a lead and carry a muzzle.',
       tips: 'Ride the Rotwand gondola up from Bad Moos and follow path 19 round the meadows back to the top station: 2.3 km, about 90 m of up and down, under an hour. Keep your dog on a lead of at most 1.5 m and carry a muzzle. Give grazing cattle room, watch for mountain bikes on the tracks, and check the gondola is running before you go.',
       sourceLinks: [
-        { label: 'South Tyrol trail register, Familienrundweg (Open Data Hub)', url: 'https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425373' },
+        { label: 'South Tyrol trail register, Familienrundweg (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425373' },
         { label: 'Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)', url: 'https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315' },
         { label: 'Province of Bolzano, code of conduct for the nature parks (dogs on a lead, DPP 19/2013)', url: 'https://nature-parks.province.bz.it/en/code-of-conduct-for-the-nature-parks' },
         { label: 'Province of Bolzano geoservices, landscape plan layers (WFS)', url: 'https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities' },
@@ -20982,7 +20982,7 @@
       tips: 'Start in Partschins and follow route 91 and the yellow “SP” waymark along the Sonnenberg to Naturns: 7.7 km, 186 m up and 295 m down, about 2½ hours, and take the train or bus back. The slope is fully open and very hot, so walk it in spring or autumn or very early, and carry water: there is none between the villages. Keep your dog on the lead through the farmyards, on the steps and rocky stretch with rails, and over the short suspension bridge.',
       sourceLinks: [
         { label: 'Tourismusverein Partschins, Sonnenberger Panoramaweg (Terrainkurweg Nr. 5)', url: 'https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/natur-kultur/wasserwelten/gsund-bleibm-salute-take-care/die-klimatische-terrainkur-gesundheit-und-fitness-fuer-herz-und-kreislauf/121155122-partschins-sonnenberger-panoramaweg-naturns-terrainkurweg-nr-5.html' },
-        { label: 'Province hiking-trail register, route 91 (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427766' },
+        { label: 'Province hiking-trail register, route 91 (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427766' },
         { label: 'Gemeinde Naturns, dog regulation (2006)', url: 'https://www.gemeinde.naturns.bz.it/system/web/GetDocument.ashx?cts=1754554283&fileId=1236043' },
         { label: 'Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)', url: 'https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315' },
         { label: 'OpenStreetMap contributors', url: 'https://www.openstreetmap.org/relation/7655311' }
@@ -68942,7 +68942,7 @@
         "sources": [
           {
             "label": "Umser Rundweg (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427825",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427825",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-16"
@@ -68983,7 +68983,7 @@
       dogNotes: "Völs requires a lead of at most 1.5 m and a muzzle carried, and keeps dogs out of cemeteries and playgrounds and off farmed meadows.",
       tips: "An easy 3.8 km loop with about 160 m of up and down, roughly an hour and a half. Keep your dog on a lead of at most 1.5 m and carry a muzzle, as Völs requires, and keep off the meadows. Water in Ums, about halfway.",
       sourceLinks: [
-        { label: "South Tyrol trail register, Umser Rundweg (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427825" },
+        { label: "South Tyrol trail register, Umser Rundweg (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427825" },
         { label: "Gemeinde Völs am Schlern, dog regulation (2015, amended 2019)", url: "https://www.gemeinde.voels.bz.it/de/Verwaltung/Dokumente/Gemeindeverordnung_ueber_die_Haltung_und_Fuehrung_von_Hunden" },
         { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -69043,7 +69043,7 @@
         "sources": [
           {
             "label": "Promenadenweg (Tiers) (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425959",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425959",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-16"
@@ -69084,7 +69084,7 @@
       dogNotes: "Tiers requires a lead of at most 1.5 m and a muzzle carried, and keeps dogs out of playgrounds and cemeteries and off farmed land in the growing season. About a quarter of the loop is in the Schlern-Rosengarten nature park, where dogs stay on a lead at all times.",
       tips: "A shady 3.7 km forest loop with about 230 m of up and down, roughly an hour and three quarters. Keep your dog on a lead of at most 1.5 m and carry a muzzle; the nature park asks for a lead throughout. Water near the end by the Ansitz Velseck.",
       sourceLinks: [
-        { label: "South Tyrol trail register, Promenadenweg (Tiers) (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425959" },
+        { label: "South Tyrol trail register, Promenadenweg (Tiers) (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425959" },
         { label: "Gemeinde Tiers, dog regulation (2015, amended 2023)", url: "https://www.gemeinde.tiers.bz.it/system/web/verordnung.aspx?detailonr=224983319" },
         { label: "South Tyrol nature parks, rules of conduct", url: "https://naturparks.provinz.bz.it/de/verhaltensregeln-im-naturpark" },
         { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
@@ -70296,7 +70296,7 @@
         "sources": [
           {
             "label": "Bunkerweg (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427150",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427150",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-17"
@@ -70313,7 +70313,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
         "name": "Bunkerweg",
-        "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427150"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427150"
       },
       "shadeCoverage": 41,
       "heatRisk": "moderate",
@@ -70334,7 +70334,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Bunkerweg (Open Data Hub)",
-          "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427150"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427150"
         },
         {
           "label": "Tourismusverein Bruneck, Bunker Trail",
@@ -71149,7 +71149,7 @@
         "sources": [
           {
             "label": "Rafeil-Rundweg, waymark 1 (province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425838",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425838",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-17"
@@ -71174,7 +71174,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Rafeil-Rundweg (Open Data Hub)",
-          "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425838"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425838"
         },
         {
           "label": "Klausen, Gemeindepolizeiordnung",
@@ -71423,7 +71423,7 @@
         "sources": [
           {
             "label": "Rundweg Reischach (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425635",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425635",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-17"
@@ -71449,7 +71449,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Rundweg Reischach (Open Data Hub)",
-          "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425635"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425635"
         },
         {
           "label": "Stadtgemeinde Bruneck, dog regulation (2008, amended 2010)",
@@ -71684,7 +71684,7 @@
         "sources": [
           {
             "label": "Lang-Erl-Weg (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11429497",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429497",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-17"
@@ -71710,7 +71710,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Lang-Erl-Weg (Open Data Hub)",
-          "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11429497"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429497"
         },
         {
           "label": "Gemeinde Niederdorf, dog regulation (2010)",
@@ -71938,7 +71938,7 @@
         "sources": [
           {
             "label": "Naturlehrpfad (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425672",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425672",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-18"
@@ -71963,7 +71963,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Naturlehrpfad (Open Data Hub)",
-          "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425672"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425672"
         },
         {
           "label": "Stadtgemeinde Bruneck, dog regulation (2008, amended 2010)",
@@ -72175,7 +72175,7 @@
         "sources": [
           {
             "label": "Pyramidenrundweg (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428309",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428309",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-18"
@@ -72216,7 +72216,7 @@
       dogNotes: "Karneid requires a lead of at most 1.5 m on all public ground and a muzzle carried, and keeps dogs off farmed meadows and out of fountains and troughs.",
       tips: "A 4.2 km loop with about 174 m of up and down, roughly an hour and a half. Keep your dog on a lead of at most 1.5 m and carry a muzzle, as Karneid requires, and keep off the meadows. Take care on the short Hauptstraße stretch and on the narrow path by the earth pyramids. No mapped water, so bring some.",
       sourceLinks: [
-        { label: "South Tyrol trail register, Pyramidenrundweg (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428309" },
+        { label: "South Tyrol trail register, Pyramidenrundweg (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428309" },
         { label: "Gemeinde Karneid, dog regulation", url: "https://www.gemeinde.karneid.bz.it/de/Verwaltung/Dokumente/Verordnung_ueber_die_Haltung_von_Hunden" },
         { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -72276,7 +72276,7 @@
         "sources": [
           {
             "label": "Panoramaweg (Lüsen) (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428248",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428248",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-18"
@@ -72317,7 +72317,7 @@
       dogNotes: "Lüsen has no dog regulation of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Keep your dog off the farmed meadows and out of the bathing pond.",
       tips: "A 5.6 km loop with about 214 m up and 224 m down, roughly two hours. About 2.5 km is mountain path, narrow and uneven in places: keep your dog close there. Keep it on a short lead on the lanes and in the village. Water in Lüsen, by the fire station, about three quarters of the way round.",
       sourceLinks: [
-        { label: "South Tyrol trail register, Panoramaweg (Lüsen) (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428248" },
+        { label: "South Tyrol trail register, Panoramaweg (Lüsen) (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428248" },
         { label: "Gemeinde Lüsen (commune website; no dog regulation listed)", url: "https://www.gemeinde.luesen.bz.it/de/suche.aspx?search=Hunde" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
@@ -72372,7 +72372,7 @@
         "sources": [
           {
             "label": "10A Troi da la Tambres (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426545",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426545",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-18"
@@ -72413,7 +72413,7 @@
       dogNotes: "Ortisei requires a lead of at most 1.5 m on all public ground and a muzzle carried (worn on the bus), and keeps dogs off farmed land.",
       tips: "An easy 3.3 km there and back with about 110 m of up and down, roughly an hour. Keep your dog on a lead of at most 1.5 m and carry a muzzle, as Ortisei requires, and stay off the meadows. The last 300 m before the turn is a narrower mountain path: keep your dog close. No mapped water, so bring some.",
       sourceLinks: [
-        { label: "South Tyrol trail register, 10A Troi da la Tambres (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426545" },
+        { label: "South Tyrol trail register, 10A Troi da la Tambres (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426545" },
         { label: "St. Ulrich / Ortisei, dog regulation (2019)", url: "https://www.comune.ortisei.bz.it/system/web/GetDocument.ashx?fileId=1093922&cts=1565705929" },
         { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }

@@ -515467,7 +515467,7 @@
     "trail_id": "seiseralm-umser-rundweg",
     "name": "Umser Rundweg",
     "operator": "Autonome Provinz Bozen, hiking-trail register",
-    "source_url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427825",
+    "source_url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427825",
     "official": {
      "distance_km": 3.84,
      "ascent_m": 160,
@@ -516409,7 +516409,7 @@
     "trail_id": "seiseralm-promenadenweg-tiers",
     "name": "Promenadenweg, Tiers",
     "operator": "Autonome Provinz Bozen, hiking-trail register",
-    "source_url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425959",
+    "source_url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425959",
     "official": {
      "distance_km": 3.75,
      "ascent_m": 232,
@@ -519463,7 +519463,7 @@
     "trail_id": "steinegg-pyramidenrundweg",
     "name": "Pyramidenrundweg, Steinegg",
     "operator": "Autonome Provinz Bozen, hiking-trail register",
-    "source_url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428309",
+    "source_url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428309",
     "official": {
      "distance_km": 4.2,
      "ascent_m": 174,
@@ -520494,7 +520494,7 @@
     "trail_id": "luesen-panoramaweg",
     "name": "Panoramaweg, Lüsen",
     "operator": "Autonome Provinz Bozen, hiking-trail register",
-    "source_url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428248",
+    "source_url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428248",
     "official": {
      "distance_km": 5.6,
      "ascent_m": 214,
@@ -521707,7 +521707,7 @@
     "trail_id": "valgardena-troi-da-la-tambres",
     "name": "Troi da la Tambres, Ortisei",
     "operator": "Autonome Provinz Bozen, hiking-trail register",
-    "source_url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426545",
+    "source_url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426545",
     "official": {
      "distance_km": 3.3,
      "ascent_m": 108,
