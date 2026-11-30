@@ -15,6 +15,8 @@ for t in main:
 T3={'T3','T4','T5','T6','EE'}
 for o in st:
   if o['step']!='go': continue
+  if not o.get('fig') or 'gap' not in o:
+    o['step']='figures'; o['why']='no figures or no board line on the page'; continue
   f=o['fig']; oneway=o['gap']>250 and 'Percorso ad anello' not in o['tags']
   o['oneway']=oneway
   km=f['km']*(2 if oneway else 1); up=f['up']+(f['down'] if oneway else 0)

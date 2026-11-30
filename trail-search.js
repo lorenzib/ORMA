@@ -12,6 +12,8 @@
 //   name (i18n-trail-names-it.js, loaded on first search on the English site).
 // - relevance() ranks a walk whose name matches above one that is only in the
 //   place, so "Braies" shows the lake walks before a village loop nearby.
+// - didYouMean() offers the nearest spelling when a search finds nothing:
+//   "brais" -> "Braies".
 //
 // Each walk's words are worked out once and kept, not on every keystroke.
 (function(root, factory){
@@ -276,6 +278,111 @@
       .map(entry => entry.item);
   }
 
+  // "Did you mean Braies?": when a search finds nothing, the closest words
+  // the walks actually use, a letter or two away ("brais" -> Braies,
+  // "seisser" -> Seiser). Short words are left alone: three letters are too
+  // easy to turn into something else.
+  let vocabulary = null;
+  let vocabularyVersion = -1;
+  let vocabularyCount = -1;
+
+  // Every word the walks use, folded, with the spelling to show and how many
+  // walks use it (a common word wins a tie).
+  function vocabularyFor(trails){
+    const list = Array.isArray(trails) ? trails : [];
+    placeNames(list);
+    if(vocabulary && vocabularyVersion === version && vocabularyCount === list.length) return vocabulary;
+    const map = new Map();
+    function addText(text, seen){
+      const found = String(text || '').match(/[\p{L}\p{N}]+/gu) || [];
+      found.forEach(original => {
+        const word = fold(original);
+        if(word.length < 3 || word.indexOf(' ') !== -1 || seen.has(word)) return;
+        seen.add(word);
+        const entry = map.get(word);
+        if(entry) entry.count += 1;
+        else map.set(word, { word, shown: original, count: 1 });
+      });
+    }
+    list.forEach(trail => {
+      if(!trail) return;
+      const seen = new Set();
+      addText([trail.name, displayName(trail), italianName(trail), trail.area, trail.valley].join(' '), seen);
+    });
+    PLACE_NAMES.forEach(group => group.forEach(name => name.split(' ').forEach(word => {
+      if(word.length >= 3 && !map.has(word)) map.set(word, { word, shown: word.charAt(0).toUpperCase() + word.slice(1), count: 1 });
+    })));
+    vocabulary = Array.from(map.values());
+    vocabularyVersion = version;
+    vocabularyCount = list.length;
+    return vocabulary;
+  }
+
+  // Letters to change, add, remove or swap to turn one word into the other
+  // (swapping two letters side by side counts once: "baries" is one from
+  // "braies"). Stops early past the limit.
+  function distance(a, b, limit){
+    if(Math.abs(a.length - b.length) > limit) return limit + 1;
+    let prevPrev = null;
+    let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+    for(let i = 1; i <= a.length; i += 1){
+      const row = [i];
+      let best = i;
+      for(let j = 1; j <= b.length; j += 1){
+        const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+        let value = Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + cost);
+        if(prevPrev && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) value = Math.min(value, prevPrev[j - 2] + 1);
+        row.push(value);
+        if(value < best) best = value;
+      }
+      if(best > limit) return limit + 1;
+      prevPrev = prev;
+      prev = row;
+    }
+    return prev[b.length];
+  }
+
+  function closestWord(token, words){
+    const limit = token.length >= 7 ? 2 : 1;
+    let best = null;
+    words.forEach(entry => {
+      if(entry.word === token) return;
+      const d = distance(token, entry.word, limit);
+      if(d > limit) return;
+      if(!best || d < best.d || (d === best.d && entry.count > best.entry.count)) best = { d, entry };
+    });
+    return best ? best.entry : null;
+  }
+
+  // The search with its misspelt words put right, or '' when there is nothing
+  // better to offer. A word is only changed when the search finds no walk as
+  // typed, and the suggestion is only offered when it finds at least one.
+  function didYouMean(query, trails){
+    const list = Array.isArray(trails) ? trails : (root && Array.isArray(root.trails) ? root.trails : []);
+    const tokens = words(query);
+    if(!tokens.length || !list.length) return '';
+    if(list.some(trail => relevance(trail, query, { trails: list }) > 0)) return '';
+    const vocab = vocabularyFor(list);
+    let changed = false;
+    const original = String(query).match(/[\p{L}\p{N}]+/gu) || [];
+    const fixed = tokens.map((token, index) => {
+      // A word that is right keeps its spelling as the walks write it
+      // ("alpe" -> "Alpe"), or as typed when the walks do not use it alone.
+      const exact = vocab.find(entry => entry.word === token);
+      if(exact) return exact.shown;
+      const typed = original.length === tokens.length ? original[index] : token;
+      if(token.length < 4) return typed;
+      if(vocab.some(entry => entry.word.startsWith(token))) return typed;
+      const entry = closestWord(token, vocab);
+      if(!entry) return typed;
+      changed = true;
+      return entry.shown;
+    });
+    if(!changed) return '';
+    const suggestion = fixed.join(' ');
+    return list.some(trail => relevance(trail, suggestion, { trails: list }) > 0) ? suggestion : '';
+  }
+
   // The Italian names are a separate file that only the Italian pages load.
   // The English search box asks for it the first time someone types, so a walk
   // is found by its Italian name too; done() runs once the names are in.
@@ -306,9 +413,10 @@
     cache = new Map();
     pairsFor = null;
     pairsTrailCount = -1;
+    vocabulary = null;
   }
 
   return Object.freeze({
-    PLACE_NAMES, fold, words, pairsWritten, relevance, matches, rank, ensureItalianNames, forget,
+    PLACE_NAMES, fold, words, pairsWritten, relevance, matches, rank, didYouMean, ensureItalianNames, forget,
   });
 });

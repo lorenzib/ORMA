@@ -1055,6 +1055,14 @@
       ],
       "highPoint": 749
     },
+    "lanzo-balme-lago-afframont": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-03",
+        "IT-21-TO-05"
+      ],
+      "highPoint": 1976
+    },
     "lario-alla-ricerca-di-un-panorama-unico": {
       "regions": [
         "IT-25-CO-01",
@@ -2364,6 +2372,13 @@
       ],
       "highPoint": 1095
     },
+    "traversella-le-miniere": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1154
+    },
     "traversella-sentiero-delle-anime": {
       "regions": [
         "IT-21-TO-03",
@@ -2556,6 +2571,13 @@
         "IT-25-SO-01"
       ],
       "highPoint": 2316
+    },
+    "valchiusella-alice-laghi": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 775
     },
     "valchiusella-cima-bossola": {
       "regions": [
@@ -2836,6 +2858,20 @@
       ],
       "highPoint": 1426
     },
+    "valsangone-selvaggio-bagagera": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1120
+    },
+    "valsangone-sentiero-antica-frontiera": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1443
+    },
     "valsesia-campello-monti-alpe-fornale-di-sopra": {
       "regions": [
         "IT-21-VC-01"
@@ -2886,6 +2922,13 @@
       ],
       "highPoint": 1098
     },
+    "valsusa-condove-sentiero-dei-morti": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1058
+    },
     "valsusa-foresto-sentiero-ginepri": {
       "regions": [
         "IT-21-TO-02",
@@ -2935,6 +2978,13 @@
         "IT-21-TO-03"
       ],
       "highPoint": 877
+    },
+    "valsusa-villar-focchiardo-pian-dell-orso": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1775
     },
     "valtellina-passo-di-campagneda": {
       "regions": [

@@ -851,7 +851,7 @@
       "verifiedAt": "2026-10-23T12:00:00.000Z"
     },
     "osm-1116675": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425373",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425373",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
       "name": "Familienrundweg",
       "quote": "CODE '19', CODE_NAME '19  Familienrundweg' (provincial hiking-trail register, routes-hikingtrails.11425373, 2,205 m)",
@@ -899,7 +899,7 @@
       "verifiedAt": "2026-10-24T23:00:00.000Z"
     },
     "osm-11774783": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425838",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425838",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
       "name": "Rafeil-Rundweg",
       "quote": "CODE '1', CODE_NAME '1  Rafeil-Rundweg' (provincial hiking-trail register, routes-hikingtrails.11425838, 1,444 m)",
@@ -947,7 +947,7 @@
       "verifiedAt": "2026-10-25T01:00:00.000Z"
     },
     "osm-11795103": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425666",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425666",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
       "name": "Kranterrunde",
       "quote": "CODE_NAME 'Kranterrunde' (provincial hiking-trail register, routes-hikingtrails.11425666, 5,173 m)",
@@ -955,7 +955,7 @@
       "verifiedAt": "2026-10-23T21:00:00.000Z"
     },
     "osm-11795251": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425300",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425300",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
       "name": "1 Dörferrundweg",
       "quote": "CODE '1', CODE_NAME '1  Dörferrundweg' (provincial hiking-trail register, feature 12163061)",
@@ -979,7 +979,7 @@
       "verifiedAt": "2026-10-23T21:00:00.000Z"
     },
     "osm-11816373": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427150",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427150",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
       "name": "Bunkerweg",
       "quote": "CODE_NAME 'Bunkerweg' (provincial hiking-trail register, routes-hikingtrails.11427150, 3,346 m)",
@@ -1019,7 +1019,7 @@
       "verifiedAt": "2026-10-22T12:00:00.000Z"
     },
     "osm-11855879": {
-      "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427015",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427015",
       "publisher": "Autonome Provinz Bozen (hiking-trail register)",
       "name": "Roda de Cherz",
       "quote": "Roda de Cherz — length 2768 m",
@@ -1043,7 +1043,7 @@
       "verifiedAt": "2026-10-23T12:00:00.000Z"
     },
     "osm-12044077": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428494",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428494",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
       "name": "Rundweg Schmieden",
       "quote": "CODE_NAME 'Rundweg Schmieden' (provincial hiking-trail register, routes-hikingtrails.11428494, 1,334 m)",
@@ -1051,7 +1051,7 @@
       "verifiedAt": "2026-10-23T21:00:00.000Z"
     },
     "osm-12047303": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11429497",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429497",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
       "name": "Lang-Erl-Weg",
       "quote": "CODE_NAME 'Lang-Erl-Weg' (provincial hiking-trail register, routes-hikingtrails.11429497, 3,768 m)",
@@ -1107,7 +1107,7 @@
       "verifiedAt": "2026-10-23T12:00:00.000Z"
     },
     "osm-12164395": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428752",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428752",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
       "name": "4 Dörferrundweg",
       "quote": "Number '4', code_name '4  Dörferrundweg' (provincial hiking-trail register, feature routes-hikingtrails.11428752)",
@@ -1115,7 +1115,7 @@
       "verifiedAt": "2026-10-22T16:00:00.000Z"
     },
     "osm-12165590": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11429218",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429218",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
       "name": "Schwalbenwandrunde",
       "quote": "CODE_NAME 'Schwalbenwandrunde' (provincial hiking-trail register, routes-hikingtrails.11429218, 8,692 m)",
@@ -1155,7 +1155,7 @@
       "verifiedAt": "2026-10-23T21:00:00.000Z"
     },
     "osm-12174210": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425635",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425635",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
       "name": "Rundweg Reischach",
       "quote": "CODE_NAME 'Rundweg Reischach' (provincial hiking-trail register, routes-hikingtrails.11425635, 10,138 m)",
@@ -1171,7 +1171,7 @@
       "verifiedAt": "2026-10-23T12:00:00.000Z"
     },
     "osm-12182936": {
-      "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11429423",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429423",
       "publisher": "Autonome Provinz Bozen (hiking-trail register)",
       "name": "24 Schörgaurunde",
       "quote": "24 Schörgaurunde — Number 24, length 4507 m",
@@ -1179,7 +1179,7 @@
       "verifiedAt": "2026-10-23T12:00:00.000Z"
     },
     "osm-12190538": {
-      "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425436",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425436",
       "publisher": "Autonome Provinz Bozen (hiking-trail register)",
       "name": "Flaaser Rundweg",
       "quote": "Flaaser Rundweg — length 4978 m",
@@ -1227,7 +1227,7 @@
       "verifiedAt": "2026-10-23T12:00:00.000Z"
     },
     "osm-12371666": {
-      "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425908",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425908",
       "publisher": "Autonome Provinz Bozen (hiking-trail register)",
       "name": "Kastelaz Promenade",
       "quote": "Kastelaz Promenade — length 1270 m",
@@ -1483,7 +1483,7 @@
       "verifiedAt": "2026-10-22T12:00:00.000Z"
     },
     "osm-19697977": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425926",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425926",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
       "name": "14 Panoramaweg",
       "quote": "Number '14', code_name '14  Panoramaweg' (provincial hiking-trail register)",
@@ -1531,7 +1531,7 @@
       "verifiedAt": "2026-10-24T21:00:00.000Z"
     },
     "osm-2179746": {
-      "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426625",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426625",
       "publisher": "Autonome Provinz Bozen (hiking-trail register)",
       "name": "Naturlehrpfad Castelfeder",
       "quote": "Naturlehrpfad Castelfeder — length 1706 m",
@@ -1683,7 +1683,7 @@
       "verifiedAt": "2026-10-25T01:00:00.000Z"
     },
     "osm-6823031": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425672",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425672",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
       "name": "Naturlehrpfad",
       "quote": "CODE_NAME 'Naturlehrpfad' (provincial hiking-trail register, routes-hikingtrails.11425672, 5,127 m)",
@@ -1787,7 +1787,7 @@
       "verifiedAt": "2026-10-24T21:00:00.000Z"
     },
     "osm-8510456": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11429378",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429378",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
       "name": "Dorfrundweg",
       "quote": "CODE_NAME 'Dorfrundweg' (provincial hiking-trail register, routes-hikingtrails.11429378, 3,868 m)",
@@ -1859,7 +1859,7 @@
       "verifiedAt": "2026-10-12T20:14:56.229Z"
     },
     "osm-9675994": {
-      "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426959",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426959",
       "publisher": "Autonome Provinz Bozen (hiking-trail register)",
       "name": "St. Agatha Rundweg (waymark A)",
       "quote": "St. Agatha Rundweg — length 1509 m",
@@ -3931,7 +3931,7 @@
       "verifiedAt": "2026-11-16T12:00:00.000Z"
     },
     "seiseralm-umser-rundweg": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427825",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427825",
       "publisher": "Autonome Provinz Bozen, hiking-trail register (via Open Data Hub)",
       "name": "Umser Rundweg",
       "quote": "CODE_NAME 'Umser Rundweg' (provincial hiking-trail register, routes-hikingtrails.11427825, 3,843 m)",
@@ -3939,7 +3939,7 @@
       "verifiedAt": "2026-11-16T18:00:00.000Z"
     },
     "seiseralm-promenadenweg-tiers": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425959",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425959",
       "publisher": "Autonome Provinz Bozen, hiking-trail register (via Open Data Hub)",
       "name": "Promenadenweg (Tiers)",
       "quote": "CODE_NAME 'Promenadenweg' (provincial hiking-trail register, routes-hikingtrails.11425959, 3,358 m; Tiers)",
@@ -3963,7 +3963,7 @@
       "verifiedAt": "2026-11-18T12:00:00.000Z"
     },
     "steinegg-pyramidenrundweg": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428309",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428309",
       "publisher": "Autonome Provinz Bozen, hiking-trail register (via Open Data Hub)",
       "name": "Pyramidenrundweg",
       "quote": "CODE_NAME 'Pyramidenrundweg' (provincial hiking-trail register, routes-hikingtrails.11428309, 4,216 m; Steinegg, Karneid)",
@@ -3971,7 +3971,7 @@
       "verifiedAt": "2026-11-18T23:00:00.000Z"
     },
     "luesen-panoramaweg": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428248",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428248",
       "publisher": "Autonome Provinz Bozen, hiking-trail register (via Open Data Hub)",
       "name": "Panoramaweg (Lüsen)",
       "quote": "CODE_NAME 'Panoramaweg' (provincial hiking-trail register, routes-hikingtrails.11428248, 5,647 m; Lüsen)",
@@ -3979,7 +3979,7 @@
       "verifiedAt": "2026-11-18T23:00:00.000Z"
     },
     "valgardena-troi-da-la-tambres": {
-      "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426545",
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426545",
       "publisher": "Autonome Provinz Bozen, hiking-trail register (via Open Data Hub)",
       "name": "10A Troi da la Tambres",
       "quote": "CODE_NAME '10A Troi da la Tambres' (provincial hiking-trail register, routes-hikingtrails.11426545, 1,646 m one way; St. Ulrich in Gröden)",
@@ -4321,6 +4321,222 @@
       "quote": "Distanza 4,8 km · Durata 2:00 h · Salita 400 m · Discesa 1 m · Punto più alto 1.978 m · Punto più basso 1.584 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-23T12:00:00.000Z"
+    },
+    "lugnacco-antica-val-di-chy": {
+      "url": "https://www.outdooractive.com/it/r/305297915",
+      "publisher": "CANAVESE VILLAGE (Turismo in Canavese) (Outdooractive)",
+      "name": "Lugnacco - Antica Val di Chy",
+      "quote": "Distanza 6,8 km · Durata 2:00 h · Salita 229 m · Discesa 233 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T22:00:00.000Z"
+    },
+    "valchiusella-alice-laghi": {
+      "url": "https://www.outdooractive.com/it/r/305298218",
+      "publisher": "CANAVESE VILLAGE (Turismo in Canavese) (Outdooractive)",
+      "name": "VALCHIUSELLA Alice Superiore e i laghi",
+      "quote": "Distanza 8,8 km · Durata 2:35 h · Salita 229 m · Discesa 233 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T22:00:00.000Z"
+    },
+    "traversella-le-miniere": {
+      "url": "https://www.outdooractive.com/it/r/305298573",
+      "publisher": "CANAVESE VILLAGE (Turismo in Canavese) (Outdooractive)",
+      "name": "Traversella - Le miniere",
+      "quote": "Distanza 6,9 km · Durata 2:25 h · Salita 381 m · Discesa 308 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T22:00:00.000Z"
+    },
+    "liguria-beigua-foresta-deiva": {
+      "url": "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=3436",
+      "publisher": "Parco naturale regionale del Beigua (Ente Parco)",
+      "name": "La foresta della Deiva",
+      "quote": "Partenza: Sassello · Arrivo: Sassello · Tempo di percorrenza: 4 ore · Difficoltà: T - Turistico · Lunghezza: 13 km · Dislivello: 300 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T11:00:00.000Z"
+    },
+    "hautes-alpes-balcons-de-rambaud": {
+      "url": "https://www.alpesrando.net/trek/17865",
+      "publisher": "Communauté de communes Serre-Ponçon Val d’Avance (Geotrek CD05: Hautes-Alpes Rando, alpesrando.net)",
+      "name": "Balcons de Rambaud",
+      "quote": "2,8 km · 1h30 · +113 m / -107 m · Boucle · Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T23:30:00.000Z"
+    },
+    "hautes-alpes-tour-du-bois": {
+      "url": "https://www.alpesrando.net/trek/17978",
+      "publisher": "Communauté de communes Serre-Ponçon Val d’Avance (Geotrek CD05: Hautes-Alpes Rando, alpesrando.net)",
+      "name": "Tour du Bois",
+      "quote": "8,7 km · 2h30 · +242 m / -238 m · Boucle · Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T23:30:00.000Z"
+    },
+    "hautes-alpes-hameaux-de-vallouise": {
+      "url": "https://www.alpesrando.net/trek/17659",
+      "publisher": "Communauté de communes du Pays des Écrins (Geotrek CD05: Hautes-Alpes Rando, alpesrando.net)",
+      "name": "À la découverte des hameaux de Vallouise et Pelvoux",
+      "quote": "11 km · 5h30 · +351 m / -351 m · Boucle · Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T23:30:00.000Z"
+    },
+    "hautes-alpes-lac-de-roue": {
+      "url": "https://www.alpesrando.net/trek/19967",
+      "publisher": "Parc naturel régional du Queyras (Geotrek CD05: Hautes-Alpes Rando, alpesrando.net)",
+      "name": "Arvieux – Belvédères du lac de Roue",
+      "quote": "5,8 km · 1h30 · +196 m / -195 m · Boucle · Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T23:30:00.000Z"
+    },
+    "hautes-alpes-lac-de-souliers": {
+      "url": "https://www.alpesrando.net/trek/17610",
+      "publisher": "Parc naturel régional du Queyras (Geotrek CD05: Hautes-Alpes Rando, alpesrando.net)",
+      "name": "Arvieux – Lac de Souliers",
+      "quote": "4,8 km · 2h · +279 m / -279 m · Aller-retour · Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-28T23:30:00.000Z"
+    },
+    "hautes-alpes-lac-des-beraudes": {
+      "url": "https://www.alpesrando.net/trek/19679",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Lac des Beraudes",
+      "quote": "Départ : Parking de Laval · Aller-retour · Distance : 4,4 km · Dénivelé positif : 475 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T12:00:00.000Z"
+    },
+    "hautes-alpes-lac-des-chiens": {
+      "url": "https://www.alpesrando.net/trek/19820",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Lac des Chiens",
+      "quote": "Départ : Le Bourget · Aller-retour · Distance : 3,3 km · Dénivelé positif : 163 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T12:00:00.000Z"
+    },
+    "hautes-alpes-clos-raffin": {
+      "url": "https://www.alpesrando.net/trek/19727",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Petite boucle de Clos Raffin",
+      "quote": "Départ : Parking du Chazelet · Boucle · Distance : 3,6 km · Dénivelé positif : 138 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T12:00:00.000Z"
+    },
+    "hautes-alpes-forts-dauphin-trois-tetes": {
+      "url": "https://www.alpesrando.net/trek/19816",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Fort des Trois Têtes et Fort Dauphin depuis La Vachette",
+      "quote": "Départ : La Vachette · Aller-retour · Distance : 7,6 km · Dénivelé positif : 191 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T12:00:00.000Z"
+    },
+    "hautes-alpes-laval-drayeres": {
+      "url": "https://www.alpesrando.net/trek/19895",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Petite boucle de Laval aux Drayères",
+      "quote": "Départ : Laval · Boucle · Distance : 6,2 km · Dénivelé positif : 171 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T12:00:00.000Z"
+    },
+    "hautes-alpes-lacs-long-et-rond": {
+      "url": "https://www.alpesrando.net/trek/19591",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Boucle du lac Long et lac Rond des Muandes",
+      "quote": "Départ : Parking de Laval · Boucle · Distance : 8,6 km · Dénivelé positif : 443 m · Durée : 4 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "hautes-alpes-lac-lavoir": {
+      "url": "https://www.alpesrando.net/trek/19695",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Lac Lavoir",
+      "quote": "Départ : Parking des Granges de la Vallée Étroite · Aller-retour · Distance : 11,2 km · Dénivelé positif : 544 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "lanzo-balme-lago-afframont": {
+      "url": "https://www.outdooractive.com/it/r/805592692",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "BALME Lago Afframont dal Villaggio Albaron",
+      "quote": "Distanza 6 km · Durata 2:55 h · Salita 597 m · Discesa 597 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsangone-selvaggio-bagagera": {
+      "url": "https://www.outdooractive.com/it/r/804249912",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "Unspoiled woods and ancient hamlets in Valsangone - Selvaggio Loop - Bagaggera",
+      "quote": "Distanza 9 km · Durata 3:30 h · Salita 426 m · Discesa 426 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsusa-villar-focchiardo-pian-dell-orso": {
+      "url": "https://www.outdooractive.com/it/r/808971309",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "VILLAR FOCCHIARDO - Pian dell’Orso",
+      "quote": "Distanza 4 km · Durata 2:05 h · Salita 434 m · Discesa 434 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsusa-condove-sentiero-dei-morti": {
+      "url": "https://www.outdooractive.com/it/r/809220002",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "CONDOVE - Il Sentiero dei Morti",
+      "quote": "Distanza 8,7 km · Durata 3:05 h · Salita 351 m · Discesa 351 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsusa-villar-dora-gir-dla-seja": {
+      "url": "https://www.outdooractive.com/it/r/810104447",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "VILLAR DORA - Il Gir d’la Seja (Anello della Seja)",
+      "quote": "Distanza 3,2 km · Durata 1:15 h · Salita 198 m · Discesa 198 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsangone-sentiero-antica-frontiera": {
+      "url": "https://www.outdooractive.com/it/r/804342468",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "Valsangone - Il Sentiero dell’Antica Frontiera - Giaveno",
+      "quote": "Distanza 12,9 km · Durata 4:40 h · Salita 673 m · Discesa 673 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "savoie-boucle-de-la-fullie": {
+      "url": "https://rando.parcdesbauges.com/trek/14441",
+      "publisher": "Parc naturel régional du Massif des Bauges",
+      "name": "Boucle de la Fullie",
+      "quote": "Départ : Parking de Praz-Gelaz, Aillon-le-Jeune · Boucle · 6,95 km · Dénivelé positif : 511 m · Durée : 3 h 30 · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
+    },
+    "savoie-croix-du-nivolet": {
+      "url": "https://rando.parcdesbauges.com/trek/10702",
+      "publisher": "Parc naturel régional du Massif des Bauges",
+      "name": "La Croix du Nivolet par les crêtes",
+      "quote": "Départ : Parking du Sire, La Féclaz · Aller-retour · 6,2 km · Dénivelé positif : 207 m · Durée : 1 h 45 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
+    },
+    "haute-savoie-charmes-de-seythenex": {
+      "url": "https://rando.parcdesbauges.com/trek/21401",
+      "publisher": "Parc naturel régional du Massif des Bauges",
+      "name": "Les charmes de Seythenex",
+      "quote": "Départ : Place Bernard Pellarin, Seythenex · Boucle · 8,89 km · Dénivelé positif : 376 m · Durée : 2 h 45 · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
+    },
+    "savoie-montbenoit-par-la-barme": {
+      "url": "https://rando.parcdesbauges.com/trek/10193",
+      "publisher": "Parc naturel régional du Massif des Bauges",
+      "name": "Montbenoit par la Barme",
+      "quote": "Départ : Lieu-dit « La Noirat », Saint-Pierre-d’Albigny · Boucle · 4,23 km · Dénivelé positif : 247 m · Durée : 1 h 15 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
+    },
+    "savoie-lac-des-cerces-trois-lacs": {
+      "url": "https://rando.vanoise.com/trek/42705",
+      "publisher": "Maurienne Tourisme",
+      "name": "Le lac des Cerces et les trois lacs",
+      "quote": "Départ : Valloire, Plan Lachat · Boucle · 13,9 km · Dénivelé positif : 670 m · Durée : 5 h 30 · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T16:00:00.000Z"
     },
     "lecco-valgreghentino-monte-di-brianza": {
       "url": "https://www.in-lombardia.it/itinerari/da-valgreghentino-intorno-al-monte-di-brianza",

@@ -326,11 +326,34 @@ describe('the existing-site verification boundary',()=>{
     // loop to the Lago della Tina in the Beigua park.
     // Then 577 and 575 with the two Stelvio walks above Ponte di Legno, the
     // Rifugio Bozzi and the Rifugio Val Malza, dogs only 15 July to 15 September.
-    // Then 578 and 576 with a Lombardy walk from the in-Lombardia
+    // Then 580 and 578 with three more Canavese walks (Lugnacco, the Alice
+    // and Meugliano lakes, and the Traversella mines with its loop closed).
+    // Then 581 and 579 with the Foresta della Deiva loop above Sassello,
+    // from the Beigua park.
+    // Then 586 and 584 with five more Hautes-Alpes walks: the Balcons de
+    // Rambaud and Tour du Bois loops above Gap, the hamlets of Vallouise
+    // and Pelvoux, and the Lac de Roue and Lac de Souliers in the Queyras.
+    // Then 591 and 589 with five Hautes Vallées walks in the Briançonnais:
+    // Lac des Béraudes and Laval to the Refuge des Drayères in the Clarée,
+    // Lac des Chiens above Cervières, Clos Raffin above La Grave and the
+    // Fort Dauphin and Fort des Trois Têtes from La Vachette.
+    // Then 593 and 591 with two more Hautes Vallées walks above Névache:
+    // the Lac Long and Lac Rond loop from Laval in the Clarée, and the Lac
+    // Lavoir from the Granges de la Vallée Étroite.
+    // Then 599 and 597 with six Turin valley walks (Balme, Giaveno ×2,
+    // Villar Focchiardo, Condove, Villar Dora) whose photo holds the 30 Nov
+    // Commons hunt cleared.
+    // Then 603 and 601 with four Bauges park walks: the Boucle de la Fullie
+    // above Aillon-le-Jeune, the Croix du Nivolet from La Féclaz, the
+    // Charmes de Seythenex loop and Montbenoit above
+    // Saint-Pierre-d’Albigny.
+    // Then 604 and 602 with one more Savoie walk from Rando Vanoise: the
+    // Lac des Cerces and three lakes loop from Plan Lachat above Valloire.
+    // Then 605 and 603 with a Lombardy walk from the in-Lombardia
     // re-screen: the Monte di Brianza loop from Valgreghentino, past Dozio
     // and Consonno.
-    expect(catalogue).toHaveLength(578);
-    expect(currentSiteTrails(catalogue)).toHaveLength(576);
+    expect(catalogue).toHaveLength(605);
+    expect(currentSiteTrails(catalogue)).toHaveLength(603);
   });
 
   test('requires the artwork the public trail page needs',()=>{

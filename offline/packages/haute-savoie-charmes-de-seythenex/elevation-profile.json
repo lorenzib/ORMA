@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-charmes-de-seythenex",
+  "distanceKm": 8.9,
+  "ascentM": 376,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 736
+    },
+    {
+      "km": 0.7,
+      "elev": 618
+    },
+    {
+      "km": 1.4,
+      "elev": 558
+    },
+    {
+      "km": 2,
+      "elev": 610
+    },
+    {
+      "km": 2.7,
+      "elev": 680
+    },
+    {
+      "km": 3.4,
+      "elev": 713
+    },
+    {
+      "km": 4.1,
+      "elev": 778
+    },
+    {
+      "km": 4.7,
+      "elev": 859
+    },
+    {
+      "km": 5.4,
+      "elev": 863
+    },
+    {
+      "km": 6.1,
+      "elev": 842
+    },
+    {
+      "km": 6.8,
+      "elev": 840
+    },
+    {
+      "km": 7.4,
+      "elev": 753
+    },
+    {
+      "km": 8.1,
+      "elev": 715
+    },
+    {
+      "km": 8.8,
+      "elev": 740
+    },
+    {
+      "km": 8.9,
+      "elev": 736
+    }
+  ]
+}

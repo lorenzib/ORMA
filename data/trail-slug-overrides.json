@@ -2259,6 +2259,141 @@
       "slug": "rifugio-val-malza-sant-apollonia-ponte-di-legno",
       "gloss": "up the Valle delle Messi from Sant’Apollonia to the Rifugio Val Malza in the Stelvio National Park, and back; dogs only from 15 July to 15 September"
     },
+    "lugnacco-antica-val-di-chy": {
+      "name": "Old Val di Chy, Lugnacco",
+      "slug": "old-val-di-chy-lugnacco",
+      "gloss": "a gentle woodland loop on the morainic ridge from a Bronze Age menhir to old chapels"
+    },
+    "valchiusella-alice-laghi": {
+      "name": "Alice and Meugliano Lakes, Val di Chy",
+      "slug": "alice-meugliano-lakes-val-di-chy",
+      "gloss": "a loop over a morainic ridge between two small glacial lakes"
+    },
+    "traversella-le-miniere": {
+      "name": "The Mines of Traversella",
+      "slug": "mines-of-traversella",
+      "gloss": "from a mountain village past its old iron mines up to high pastures"
+    },
+    "liguria-beigua-foresta-deiva": {
+      "name": "The Foresta della Deiva loop",
+      "slug": "foresta-della-deiva-sassello",
+      "gloss": "a wide forest road from Sassello up to Castello Bellavista and round the state forest of the Deiva"
+    },
+    "hautes-alpes-balcons-de-rambaud": {
+      "name": "Balcons de Rambaud",
+      "slug": "balcons-de-rambaud",
+      "gloss": "up to the bell tower on its hill and round the Serre de l’Aigle above Gap"
+    },
+    "hautes-alpes-tour-du-bois": {
+      "name": "Tour du Bois from La Bâtie-Vieille",
+      "slug": "tour-du-bois-from-la-batie-vieille",
+      "gloss": "across fields and woods between two hill villages above Gap"
+    },
+    "hautes-alpes-hameaux-de-vallouise": {
+      "name": "The hamlets of Vallouise and Pelvoux",
+      "slug": "hamlets-of-vallouise-and-pelvoux",
+      "gloss": "old paths between the hamlets of the Vallouise valley below the Écrins"
+    },
+    "hautes-alpes-lac-de-roue": {
+      "name": "Lac de Roue belvederes from Arvieux",
+      "slug": "lac-de-roue-belvederes-from-arvieux",
+      "gloss": "up a pastoral track to a larch-ringed lake and two lookouts over the Guil"
+    },
+    "hautes-alpes-lac-de-souliers": {
+      "name": "Lac de Souliers from the Casse Déserte",
+      "slug": "lac-de-souliers-from-the-casse-deserte",
+      "gloss": "through twisted pines to a high lake under the Pic de Rochebrune"
+    },
+    "hautes-alpes-lac-des-beraudes": {
+      "name": "Lac des Béraudes from Laval",
+      "slug": "lac-des-beraudes-from-laval",
+      "gloss": "a steep, zigzagging mountain path from the head of the Clarée valley up to a turquoise lake under the Béraudes ridge, and back"
+    },
+    "hautes-alpes-lac-des-chiens": {
+      "name": "Lac des Chiens from Le Bourget",
+      "slug": "lac-des-chiens-from-le-bourget",
+      "gloss": "an easy path and pasture track from the hamlet of Le Bourget above Cervières to a small high lake with open views, and back"
+    },
+    "hautes-alpes-clos-raffin": {
+      "name": "Clos Raffin loop from Le Chazelet",
+      "slug": "clos-raffin-loop-from-le-chazelet",
+      "gloss": "a short loop on wide pasture tracks from Le Chazelet above La Grave to the restored hamlet of Clos Raffin, facing the Meije"
+    },
+    "hautes-alpes-forts-dauphin-trois-tetes": {
+      "name": "Fort Dauphin and Fort des Trois Têtes from La Vachette",
+      "slug": "fort-dauphin-and-fort-des-trois-tetes-from-la-vachette",
+      "gloss": "a wide forest track through the Bois de l’Infernet from La Vachette to Briançon’s Fort Dauphin and Fort des Trois Têtes, and back"
+    },
+    "hautes-alpes-laval-drayeres": {
+      "name": "Laval to the Refuge des Drayères",
+      "slug": "laval-to-the-refuge-des-drayeres",
+      "gloss": "a gentle loop up the head of the Clarée valley on the stony track to the Drayères hut, and back on a little riverside path"
+    },
+    "hautes-alpes-lacs-long-et-rond": {
+      "name": "Lac Long and Lac Rond loop from Laval",
+      "slug": "lac-long-and-lac-rond-loop-from-laval",
+      "gloss": "a loop from the head of the Clarée valley up through pastures to two high lakes under the Cerces, and down beside the Brune torrent to the Drayères hut"
+    },
+    "hautes-alpes-lac-lavoir": {
+      "name": "Lac Lavoir from the Granges de la Vallée Étroite",
+      "slug": "lac-lavoir-from-the-granges-de-la-vallee-etroite",
+      "gloss": "a valley track and mountain path from the hamlet of the Vallée Étroite up past the Maison des Chamois to a lake at the foot of the Mont Thabor, and back"
+    },
+    "lanzo-balme-lago-afframont": {
+      "name": "Lake Afframont from Villaggio Albaron",
+      "slug": "balme-lago-afframont",
+      "gloss": "a steady climb from Balme through beech wood and alpine pastures to a small moraine lake"
+    },
+    "valsangone-selvaggio-bagagera": {
+      "name": "The Selvaggio loop by Borgata Bagagera",
+      "slug": "giaveno-selvaggio-bagagera",
+      "gloss": "a woodland loop above Giaveno from the Selvaggio sanctuary through old hamlets to Pian Aschiero"
+    },
+    "valsusa-villar-focchiardo-pian-dell-orso": {
+      "name": "Pian dell’Orso from Alpe Fumavecchia",
+      "slug": "villar-focchiardo-pian-dell-orso",
+      "gloss": "a short climb on the Sentiero dei Franchi to a chapel on a wide grassy col above the Susa Valley"
+    },
+    "valsusa-condove-sentiero-dei-morti": {
+      "name": "The Sentiero dei Morti from Mocchie to Lajetto",
+      "slug": "condove-sentiero-dei-morti",
+      "gloss": "an old mule track above Condove through chestnut woods and hamlets to Lajetto, with a balcony view over the lower Susa Valley"
+    },
+    "valsusa-villar-dora-gir-dla-seja": {
+      "name": "The Gir d’la Seja round the Seja hill",
+      "slug": "villar-dora-gir-dla-seja",
+      "gloss": "a short loop round a wooded hill above Villar Dora, past a medieval tower and the San Pancrazio chapel"
+    },
+    "valsangone-sentiero-antica-frontiera": {
+      "name": "The Sentiero dell’Antica Frontiera by the Colle del Besso",
+      "slug": "giaveno-sentiero-antica-frontiera",
+      "gloss": "a long ridge loop above Giaveno to the Colle del Besso, where 17th-century French trenches marked the old border"
+    },
+    "savoie-boucle-de-la-fullie": {
+      "name": "Boucle de la Fullie from Praz-Gelaz",
+      "slug": "boucle-de-la-fullie-from-praz-gelaz",
+      "gloss": "a loop through old beech and fir forest and high pastures from the head of the Aillon valley to the Chalets de la Fullie and under the Col de la Cochette"
+    },
+    "savoie-croix-du-nivolet": {
+      "name": "Croix du Nivolet along the ridge from La Féclaz",
+      "slug": "croix-du-nivolet-along-the-ridge-from-la-feclaz",
+      "gloss": "a shady forest path along the cliffs of the Mont du Nivolet from La Féclaz to the great cross above Chambéry, and back"
+    },
+    "haute-savoie-charmes-de-seythenex": {
+      "name": "Les Charmes de Seythenex loop",
+      "slug": "les-charmes-de-seythenex-loop",
+      "gloss": "a loop of field paths, forest tracks and quiet hamlet lanes from Seythenex past its gorge and waterfall to Le Villaret, Frontenex and Les Combes"
+    },
+    "savoie-montbenoit-par-la-barme": {
+      "name": "Montbenoit and La Barme loop from Saint-Pierre-d’Albigny",
+      "slug": "montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny",
+      "gloss": "a short loop through the vineyards above Saint-Pierre-d’Albigny to the Col du Taccon and the Montbenoit plateau, with views over the Combe de Savoie"
+    },
+    "savoie-lac-des-cerces-trois-lacs": {
+      "name": "Lac des Cerces and the three lakes from Plan Lachat",
+      "slug": "lac-des-cerces-and-the-three-lakes-from-plan-lachat",
+      "gloss": "a high loop from Plan Lachat above Valloire past Les Mottets to the Lac des Cerces, over the Col des Cerces to the Lac Rond and the Lac du Grand Ban, and back by the Col des Rochilles"
+    },
     "lecco-valgreghentino-monte-di-brianza": {
       "name": "Monte di Brianza loop from Valgreghentino",
       "slug": "monte-di-brianza-loop-valgreghentino",

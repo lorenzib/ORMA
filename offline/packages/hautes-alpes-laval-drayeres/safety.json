@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-laval-drayeres",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 171,
+    "highestPointM": 2168,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.05937,
+    "lng": 6.525537,
+    "label": "The Laval car park at the head of the Clarée valley (Névache), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "The valley track is shared with mountain bikes: keep your dog close on it.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Laval to the Refuge des Drayères": "Da Laval al Refuge des Drayères",
+    "The Laval car park at the head of the Clarée valley (Névache), the published start": "Il parcheggio di Laval in testata alla valle della Clarée (Névache), la partenza ufficiale",
+    "Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "D’estate su questi pascoli ci sono pecore sorvegliate da grandi cani patou: tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "The valley track is shared with mountain bikes: keep your dog close on it.": "La pista di fondovalle è condivisa con le mountain bike: tieni il cane vicino."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsusa-villar-dora-gir-dla-seja",
+  "distanceKm": 3.2,
+  "ascentM": 198,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 376
+    },
+    {
+      "km": 0.3,
+      "elev": 396
+    },
+    {
+      "km": 0.5,
+      "elev": 437
+    },
+    {
+      "km": 0.7,
+      "elev": 451
+    },
+    {
+      "km": 1,
+      "elev": 460
+    },
+    {
+      "km": 1.2,
+      "elev": 490
+    },
+    {
+      "km": 1.5,
+      "elev": 543
+    },
+    {
+      "km": 1.7,
+      "elev": 553
+    },
+    {
+      "km": 2,
+      "elev": 557
+    },
+    {
+      "km": 2.2,
+      "elev": 547
+    },
+    {
+      "km": 2.5,
+      "elev": 521
+    },
+    {
+      "km": 2.7,
+      "elev": 464
+    },
+    {
+      "km": 3,
+      "elev": 420
+    },
+    {
+      "km": 3.2,
+      "elev": 389
+    }
+  ]
+}

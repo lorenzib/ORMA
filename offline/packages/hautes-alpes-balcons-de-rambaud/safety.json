@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-balcons-de-rambaud",
+  "generatedAt": "2026-11-29T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.8,
+    "ascentM": 113,
+    "highestPointM": 994,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 31
+  },
+  "trailhead": {
+    "lat": 44.544619,
+    "lng": 6.131683,
+    "label": "Town hall car park, Rambaud, the board’s start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 44.5449093,
+      "lng": 6.132303,
+      "label": "Drinking water mapped in Rambaud village",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Just past the church the path climbs about 100 m along a steep slope to the bell tower: keep your dog close there.",
+    "About 450 m of the loop is on the lanes of Rambaud, and it crosses the D106 twice: keep your dog close there.",
+    "Little shade on the open marl slopes and hilltops: avoid hot summer afternoons and carry water for your dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-29",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Town hall car park, Rambaud, the board’s start": "Parcheggio del municipio, Rambaud, la partenza ufficiale",
+    "Just past the church the path climbs about 100 m along a steep slope to the bell tower: keep your dog close there.": "Subito dopo la chiesa il sentiero sale per circa 100 m lungo un pendio ripido fino al campanile: lì tieni il cane vicino.",
+    "About 450 m of the loop is on the lanes of Rambaud, and it crosses the D106 twice: keep your dog close there.": "Circa 450 m dell’anello sono sulle stradine di Rambaud, e il percorso attraversa due volte la D106: lì tieni il cane vicino.",
+    "Little shade on the open marl slopes and hilltops: avoid hot summer afternoons and carry water for your dog.": "Poca ombra sui pendii di marna aperti e sulle cime delle colline: evita i pomeriggi caldi d’estate e porta acqua per il cane."
+  }
+}

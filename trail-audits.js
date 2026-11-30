@@ -1419,7 +1419,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "Kranterrunde",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425666"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425666"
       },
       "routeNumberGuidance": {
         "mode": "landmarks",
@@ -1470,7 +1470,7 @@
             "tag": "register",
             "label": "Kranterrunde",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
-            "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425666",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425666",
             "reviewedAt": "2026-11-23"
           }
         ]
@@ -1553,7 +1553,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Kranterrunde (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425666"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425666"
         },
         {
           "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
@@ -2005,7 +2005,7 @@
         },
         {
           label: 'Province hiking-trail register, Rundweg Montiggler Seen (Open Data Hub)',
-          url: 'https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428008'
+          url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428008'
         },
         {
           label: 'Gemeinde Eppan, Verordnung über die Haltung und Führung von Hunden',
@@ -10966,7 +10966,7 @@
       tips: 'Follow waymark 35 down to Ried, the Eselsteig signed Vogelweider Rundweg to Albions, and path 5 back up to Lajen: 7.7 km with 422 m of climbing, about 3 hours. Keep your dog on a short lead (1.5 m at most) and off the meadows, as Lajen requires, and take care at the two crossings of the busy Grödner Straße in Ried. There is little shade, so walk early on warm days.',
       sourceLinks: [
         { label: 'Südtirol.info, Walther von der Vogelweide Rundweg', url: 'https://www.suedtirol.info/de/de/erlebnisse-und-events/plp-erlebnisse/erlebnisse-suedtirol/pdp-erlebnisse.smgpoi520181808239e9eae0e8d1da49b742c4.walther-von-der-vogelweide-rundweg.lajen-dorf' },
-        { label: 'Province hiking-trail register, Vogelweider Rundweg (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427418' },
+        { label: 'Province hiking-trail register, Vogelweider Rundweg (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427418' },
         { label: 'Gemeinde Lajen, dog regulation', url: 'https://www.gemeinde.lajen.bz.it/de/Verwaltung/Dokumente/Haltung_und_Fuehrung_von_Hunden_im_Gemeindegebiet_von_Lajen_1' },
         { label: 'Landschaftsplan Lajen, Durchführungsbestimmungen (newPlan)', url: 'https://newplan.civis.bz.it/newplan/api/newp/api/document/3430' },
         { label: 'Waymarked Trails, OSM relation 9492594', url: 'https://hiking.waymarkedtrails.org/#route?id=9492594' },
@@ -11025,7 +11025,7 @@
       tips: 'Start at the Vahrn village car park and follow the “Naturdenkmal Schalderer Bach” signs up to the Kneipp park, where there is drinking water and shade: 3.1 km with 172 m of climbing, about an hour. Keep your dog on a short lead (1.5 m at most) and carry a muzzle, as Italian rules require in built-up and public areas. It is a low, sunny loop, so go early or late in summer and watch for hot tarmac on the village lanes.',
       sourceLinks: [
         { label: 'Südtirol.info, Carl-Toldt-Weg in Vahrn', url: 'https://www.suedtirol.info/de/de/erlebnisse-und-events/plp-erlebnisse/erlebnisse-sudtirol/pdp-erlebnisse.smgpoided61cbccffcce945596496bc2cdf7da.carl-toldt-weg-in-vahrn-bei-brixen.vahrn' },
-        { label: 'Province hiking-trail register, Carl-Toldt-Weg (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426514' },
+        { label: 'Province hiking-trail register, Carl-Toldt-Weg (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426514' },
         { label: 'Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)', url: 'https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315' },
         { label: 'Landschaftsplan Vahrn, Durchführungsbestimmungen (newPlan)', url: 'https://newplan.civis.bz.it/newplan/api/newp/api/document/4687' },
         { label: 'Waymarked Trails, OSM relation 11775760', url: 'https://hiking.waymarkedtrails.org/#route?id=11775760' },
@@ -12009,7 +12009,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, path 18 Talrundweg (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428133"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428133"
         },
         {
           "label": "Tourismusverein Sarntal, Wanderbus 2025 (PDF)",
@@ -12637,7 +12637,7 @@
         },
         {
           "label": "South Tyrol trail register, Seerundweg (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426337"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426337"
         },
         {
           "label": "Gemeinde Sarntal, dog regulation",
@@ -12715,7 +12715,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Rundweg Langfenn (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428929"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428929"
         },
         {
           "label": "suedtirol.live, Rundweg Langfenn",
@@ -15634,7 +15634,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "24 Schörgaurunde",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11429423"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429423"
       },
       "desc": "Route 24, a flat loop on the floor of the Sarntal between Bad Schörgau and Sarnthein. From the junction at Steg it runs north through meadows and farmsteads to the village, crosses the Talfer and comes back south along the lit riverside promenade. The loop is about 4.1 km; the province's line for route 24 adds a short 0.4 km link at the south end, where route 24A begins. Allow about an hour and a quarter.\n\nSarntal's dog regulation requires a lead of at most 1.5 m on all public ground, inside and outside the village, and owners must carry a muzzle. Dogs are not allowed on farmed meadows, fields and orchards, so keep to the path where it crosses the meadows.",
       "tips": "Keep your dog on a short lead (1.5 m at most) and carry a muzzle, as Sarntal requires, and stay off the meadows. About 130 m runs on the main valley road with no pavement, and the walk crosses it again further on: hold your dog close there. The valley floor is mostly open, with only about 15% shade, so go early on hot days. There is no water on the line itself; the village fountain on the Kirchplatz is just across the covered bridge."
@@ -16287,7 +16287,7 @@
       "imageCreditText": "The Unterkofl farm, Deutschnofen by Plentn",
       "imageAlt": "The Unterkofl farmhouses and barn beside a narrow farm road above Deutschnofen, forested slopes and Dolomite peaks behind",
       "imageSourceType": "licensed-source",
-      "routeNumberGuidance": {"mode":"landmarks","start":"Start on the farm road at Unterkofl above Deutschnofen, where the loop meets the road.","sequence":"Up on waymark A to the small St. Agatha chapel, on through the forest over the hilltop to the Oberkofl farm, and back down the farm road to Unterkofl.","switches":"At the Oberkofl farm, leave waymark A for the farm road back down to Unterkofl.","steps":[{"text":"From the farm road at Unterkofl, follow waymark A up into the forest to the small, remote St. Agatha chapel.","from":[0]},{"text":"Stay on waymark A through the forest over the hilltop to the Oberkofl farm, passing through the farmyard.","from":[0]},{"text":"From Oberkofl, walk back down the farm road to Unterkofl, about 500 m on asphalt where cars come and go.","from":[0]}],"sources":[{"tag":"tourist board","label":"Wanderung zum Kirchlein St. Agatha","authority":"Eggental Tourismus","url":"https://eggental.com/de/activity/wanderung-zum-kirchlein-st-agatha_45778","reviewedAt":"2026-11-12"},{"tag":"register","label":"St. Agatha Rundweg (waymark A)","authority":"Autonome Provinz Bozen, hiking-trail register","url":"https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426959","reviewedAt":"2026-11-12"}]},
+      "routeNumberGuidance": {"mode":"landmarks","start":"Start on the farm road at Unterkofl above Deutschnofen, where the loop meets the road.","sequence":"Up on waymark A to the small St. Agatha chapel, on through the forest over the hilltop to the Oberkofl farm, and back down the farm road to Unterkofl.","switches":"At the Oberkofl farm, leave waymark A for the farm road back down to Unterkofl.","steps":[{"text":"From the farm road at Unterkofl, follow waymark A up into the forest to the small, remote St. Agatha chapel.","from":[0]},{"text":"Stay on waymark A through the forest over the hilltop to the Oberkofl farm, passing through the farmyard.","from":[0]},{"text":"From Oberkofl, walk back down the farm road to Unterkofl, about 500 m on asphalt where cars come and go.","from":[0]}],"sources":[{"tag":"tourist board","label":"Wanderung zum Kirchlein St. Agatha","authority":"Eggental Tourismus","url":"https://eggental.com/de/activity/wanderung-zum-kirchlein-st-agatha_45778","reviewedAt":"2026-11-12"},{"tag":"register","label":"St. Agatha Rundweg (waymark A)","authority":"Autonome Provinz Bozen, hiking-trail register","url":"https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426959","reviewedAt":"2026-11-12"}]},
       "terrainType": "gravel (64%), paved (36%), from OSM surface data",
       "terrainRank": 2,
       "safetyLevel": "caution",
@@ -16313,7 +16313,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "St. Agatha Rundweg (waymark A)",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426959"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426959"
       },
       "desc": "A short loop on waymark A over the wooded hilltop above Deutschnofen, past the small, remote St. Agatha chapel and the Unterkofl and Oberkofl farms. It is about 1.5 km and half an hour, with some 40 m of up and down, mostly in forest, as measured by ORMA (no official figure).\n\nDeutschnofen's dog regulation requires a lead of at most 1.5 m on all public ground, inside and outside the village, and owners must carry a muzzle. Dogs are not allowed on farmed meadows, so keep to the track where it runs beside the meadows.",
       "tips": "Keep your dog on a short lead (1.5 m at most) and carry a muzzle, as Deutschnofen requires, and stay off the meadows. The loop passes through two working farmyards and uses about 500 m of the farm road, where cars come and go. There is no water on the way, so bring some. Two thirds of the loop is in forest, so it stays fairly cool.",
@@ -16341,7 +16341,7 @@
         "date": "2026-11-12"
       },
       "sourceLinks": [
-        { "label": "South Tyrol trail register, St. Agatha Rundweg (Open Data Hub)", "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426959" },
+        { "label": "South Tyrol trail register, St. Agatha Rundweg (Open Data Hub)", "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426959" },
         { "label": "Eggental Tourismus, Wanderung zum Kirchlein St. Agatha", "url": "https://eggental.com/de/activity/wanderung-zum-kirchlein-st-agatha_45778" },
         { "label": "Gemeinde Deutschnofen, dog regulation (PDF)", "url": "https://www.gemeinde.deutschnofen.bz.it/system/web/GetDocument.ashx?cts=1708335105&fileId=1001871" },
         { "label": "OpenStreetMap relation 9675994", "url": "https://www.openstreetmap.org/relation/9675994" }
@@ -16366,7 +16366,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "Flaaser Rundweg",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425436"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425436"
       },
       "desc": "A 5 km loop round the hamlet of Flaas on the Tschögglberg above Jenesien, through fenced meadows, past farmsteads and the Leitlkeller inn, and back through spruce forest. About 200 m of up and down, between 1,330 and 1,520 m, in about 1¾ hours, as measured by ORMA (no official figure).\n\nJenesien's dog regulation requires a lead of at most 1.5 m on all public ground, inside and outside the village, and owners must carry a muzzle. Dogs are not allowed on farmed meadows during the growing season, so keep to the path where it crosses them.",
       "tips": "Keep your dog on a short lead (1.5 m at most) and carry a muzzle, as Jenesien requires, and keep off the meadows; horses graze in the fenced pastures. About 1.2 km follows quiet public roads. The only tap is by Flaas church, about 160 m off the loop. The first stretch over the meadows is open; most of the second half is in forest.",
@@ -16378,7 +16378,7 @@
         "sources": [
           {
             "label": "South Tyrol trail register, Flaaser Rundweg (Open Data Hub)",
-            "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425436",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425436",
             "authority": "Autonome Provinz Bozen",
             "reviewedAt": "2026-11-06"
           },
@@ -16451,7 +16451,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Flaaser Rundweg (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425436"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425436"
         },
         {
           "label": "Gemeinde Jenesien, dog regulation",
@@ -16480,7 +16480,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "Kastelaz Promenade",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425908"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425908"
       },
       "desc": "A short promenade of about 1.3 km above Tramin, up the lane towards the hill of Kastelaz and its St. Jakob church and back on footpaths between the vineyards, with views over the village spire and the Etsch valley. About 60 m of up and down in about half an hour, as measured by ORMA (no official figure).\n\nTramin's dog regulation requires a lead of at most 1.5 m on all public ground, inside and outside the village, and owners must carry a muzzle. Dogs are not allowed on farmed land during the growing season, so keep your dog out of the vineyards.",
       "tips": "Keep your dog on a short lead (1.5 m at most) and carry a muzzle, as Tramin requires, and keep it out of the vineyards. About half the walk is on asphalt lanes where cars pass. There is almost no shade on this low, sunny vineyard slope, so avoid summer middays. Fountains are mapped in the village, 45 to 120 m off the route.",
@@ -16562,7 +16562,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Kastelaz Promenade (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425908"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425908"
         },
         {
           "label": "Gemeinde Tramin, dog regulation",
@@ -16641,7 +16641,7 @@
         },
         {
           "label": "South Tyrol trail register, Planetenweg (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426176"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426176"
         },
         {
           "label": "Gemeinde Karneid, dog regulation",
@@ -17504,7 +17504,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "Naturlehrpfad Castelfeder",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426625"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426625"
       },
       "desc": "The nature trail over Castelfeder, the low porphyry hill between Montan and Auer, signed on the ground as the Naturerlebnisweg Castelfeder. It climbs from the sports-zone car park through woodland onto the open, rocky hilltop with its ruins and the 'Heidenrutsche' rock, and comes down on the far side by the youth hostel, about 1.7 km, 45 m up and 55 m down in about half an hour, as measured by ORMA (no official figure).\n\nThe whole hill is the Castelfeder biotope, a Natura 2000 site, where dogs may not run free. Montan's dog regulation requires a lead of at most 1.5 m on all public ground, and owners must carry a muzzle; dogs are not allowed on farmed meadows during the growing season. The hill is grazed, so expect livestock and a cattle grid on the path.",
       "tips": "Keep your dog on a short lead (1.5 m at most) the whole way and carry a muzzle: this is a protected biotope, and Montan requires it. Stay on the path, as the hill is grazed and the meadows are off limits to dogs. Lift or guide your dog over the cattle grid. It is low, rocky and sunny, so avoid hot middays; taps are mapped near the start and by the ruins.",
@@ -17533,7 +17533,7 @@
         "date": "2026-11-07"
       },
       "sourceLinks": [
-        { "label": "South Tyrol trail register, Naturlehrpfad Castelfeder (Open Data Hub)", "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426625" },
+        { "label": "South Tyrol trail register, Naturlehrpfad Castelfeder (Open Data Hub)", "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426625" },
         { "label": "Südtirols Süden, Genießertour zur Ruine und Biotop Castelfeder", "url": "https://castelfeder.info/de/castelfeder/touren/rid-17277264-.html" },
         { "label": "Gemeinde Montan, dog regulation", "url": "https://www.gemeinde.montan.bz.it/de/Verwaltung/Dokumente/Verordnung_ueber_die_Haltung_und_Fuehrung_von_Hunden" },
         { "label": "OpenStreetMap relation 2179746", "url": "https://www.openstreetmap.org/relation/2179746" }
@@ -17587,7 +17587,7 @@
       tips: 'The official loop starts in Natz centre and links Viums, Schabs and Raas on “Dörferrunde” signs: about 11–12 km, 380 m of ascent, three and a half hours. Keep your dog on a short lead in the villages and through the Raier Moos and Laugen wetlands, where dogs may not run free, swim or leave the path. Carry water between Viums and Schabs, and watch traffic at the Hotel Seehof crossing and on Laugenstraße.',
       sourceLinks: [
         { label: 'Südtirol.info, Dörferrunde Natz-Schabs', url: 'https://www.suedtirol.info/de/de/erlebnisse-und-events/plp-erlebnisse/erlebnisse-suedtirol/pdp-erlebnisse.smgpoi16e4208993e3b597de62e5c389b65d33.doerferrunde-natz-schabs.natz' },
-        { label: 'Province hiking-trail register (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425309' },
+        { label: 'Province hiking-trail register (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425309' },
         { label: 'Landschaftsplan Natz-Schabs, Durchführungsbestimmungen (newPlan)', url: 'https://newplan.civis.bz.it/newplan/api/newp/api/document/10974' },
         { label: 'Landschaftsplan Brixen, Durchführungsbestimmungen (newPlan)', url: 'https://newplan.civis.bz.it/newplan/api/newp/api/document/3358' },
         { label: 'Brixen, Verordnung über die Haltung und Führung von Tieren', url: 'https://asmb.it/export/sites/asmb2/.downloads/de/umweltdienste/verordnung_haltung-20und-20fuehrung-20tiere.pdf' },
@@ -18151,7 +18151,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen, hiking-trail register",
         "name": "Roda de Cherz",
-        "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427015"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427015"
       },
       "desc": "A gentle 2.8 km loop over the open Cherz plateau above Arabba, at about 2,050 m, through grassland and alpenrose with wide views of the surrounding Dolomites. It shares its tracks with CAI paths 22 and 45, and passes close to the Ütia Cherz hut and the ski lifts. About 45 m of up and down and under an hour, as measured by ORMA (no official figure).\n\nLivinallongo publishes no dog regulation of its own, so the national rule applies: a lead of at most 1.5 m on public ground and a muzzle carried. Arabba's tourist office asks for dogs to be kept on a lead on all paths, because grazing animals are common.",
       "tips": "Keep your dog on a lead (1.5 m at most) and carry a muzzle: the national rule requires it and the tourist office asks for a lead on every path, as animals graze on the plateau. Watch for mountain bikes and the occasional ski-area vehicle on the tracks. There is no shade and no water on the loop, so bring water and avoid hot middays; the Ütia Cherz is about 150 m off the route. If you take the Cherz chairlift up, dogs ride on a lead and muzzled, for a small fee.",
@@ -18234,7 +18234,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Roda de Cherz (Open Data Hub)",
-          "url": "https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427015"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427015"
         },
         {
           "label": "Arabba Fodom Turismo, on holiday with your dog",
@@ -18278,7 +18278,7 @@
       routeNumberSource: {
         provider: 'Autonome Provinz Bozen, hiking-trail register',
         name: 'Familienrundweg',
-        url: 'https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425373'
+        url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425373'
       },
       routeNumberGuidance: {
         mode: 'numbered',
@@ -18289,7 +18289,7 @@
         sources: [
           {
             label: 'South Tyrol trail register, Familienrundweg, path 19 (Open Data Hub)',
-            url: 'https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425373',
+            url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425373',
             authority: 'Autonome Provinz Bozen, hiking-trail register',
             reviewedAt: '2026-11-06'
           },
@@ -18344,7 +18344,7 @@
       dogNotes: 'Sexten publishes no dog regulation of its own, so the national rule applies: a lead of at most 1.5 m and a muzzle carried. About a fifth of the loop is in the Drei Zinnen nature park, where dogs must be on a lead at all times. Half the loop crosses pasture, so expect grazing cattle in summer. The Rotwand gondola has closed cabins: keep your dog on a lead and carry a muzzle.',
       tips: 'Ride the Rotwand gondola up from Bad Moos and follow path 19 round the meadows back to the top station: 2.3 km, about 90 m of up and down, under an hour. Keep your dog on a lead of at most 1.5 m and carry a muzzle. Give grazing cattle room, watch for mountain bikes on the tracks, and check the gondola is running before you go.',
       sourceLinks: [
-        { label: 'South Tyrol trail register, Familienrundweg (Open Data Hub)', url: 'https://tourism.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425373' },
+        { label: 'South Tyrol trail register, Familienrundweg (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425373' },
         { label: 'Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)', url: 'https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315' },
         { label: 'Province of Bolzano, code of conduct for the nature parks (dogs on a lead, DPP 19/2013)', url: 'https://nature-parks.province.bz.it/en/code-of-conduct-for-the-nature-parks' },
         { label: 'Province of Bolzano geoservices, landscape plan layers (WFS)', url: 'https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities' },
@@ -20982,7 +20982,7 @@
       tips: 'Start in Partschins and follow route 91 and the yellow “SP” waymark along the Sonnenberg to Naturns: 7.7 km, 186 m up and 295 m down, about 2½ hours, and take the train or bus back. The slope is fully open and very hot, so walk it in spring or autumn or very early, and carry water: there is none between the villages. Keep your dog on the lead through the farmyards, on the steps and rocky stretch with rails, and over the short suspension bridge.',
       sourceLinks: [
         { label: 'Tourismusverein Partschins, Sonnenberger Panoramaweg (Terrainkurweg Nr. 5)', url: 'https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/natur-kultur/wasserwelten/gsund-bleibm-salute-take-care/die-klimatische-terrainkur-gesundheit-und-fitness-fuer-herz-und-kreislauf/121155122-partschins-sonnenberger-panoramaweg-naturns-terrainkurweg-nr-5.html' },
-        { label: 'Province hiking-trail register, route 91 (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427766' },
+        { label: 'Province hiking-trail register, route 91 (Open Data Hub)', url: 'https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427766' },
         { label: 'Gemeinde Naturns, dog regulation (2006)', url: 'https://www.gemeinde.naturns.bz.it/system/web/GetDocument.ashx?cts=1754554283&fileId=1236043' },
         { label: 'Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)', url: 'https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315' },
         { label: 'OpenStreetMap contributors', url: 'https://www.openstreetmap.org/relation/7655311' }
@@ -68942,7 +68942,7 @@
         "sources": [
           {
             "label": "Umser Rundweg (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427825",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427825",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-16"
@@ -68983,7 +68983,7 @@
       dogNotes: "Völs requires a lead of at most 1.5 m and a muzzle carried, and keeps dogs out of cemeteries and playgrounds and off farmed meadows.",
       tips: "An easy 3.8 km loop with about 160 m of up and down, roughly an hour and a half. Keep your dog on a lead of at most 1.5 m and carry a muzzle, as Völs requires, and keep off the meadows. Water in Ums, about halfway.",
       sourceLinks: [
-        { label: "South Tyrol trail register, Umser Rundweg (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427825" },
+        { label: "South Tyrol trail register, Umser Rundweg (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427825" },
         { label: "Gemeinde Völs am Schlern, dog regulation (2015, amended 2019)", url: "https://www.gemeinde.voels.bz.it/de/Verwaltung/Dokumente/Gemeindeverordnung_ueber_die_Haltung_und_Fuehrung_von_Hunden" },
         { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -69043,7 +69043,7 @@
         "sources": [
           {
             "label": "Promenadenweg (Tiers) (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425959",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425959",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-16"
@@ -69084,7 +69084,7 @@
       dogNotes: "Tiers requires a lead of at most 1.5 m and a muzzle carried, and keeps dogs out of playgrounds and cemeteries and off farmed land in the growing season. About a quarter of the loop is in the Schlern-Rosengarten nature park, where dogs stay on a lead at all times.",
       tips: "A shady 3.7 km forest loop with about 230 m of up and down, roughly an hour and three quarters. Keep your dog on a lead of at most 1.5 m and carry a muzzle; the nature park asks for a lead throughout. Water near the end by the Ansitz Velseck.",
       sourceLinks: [
-        { label: "South Tyrol trail register, Promenadenweg (Tiers) (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425959" },
+        { label: "South Tyrol trail register, Promenadenweg (Tiers) (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425959" },
         { label: "Gemeinde Tiers, dog regulation (2015, amended 2023)", url: "https://www.gemeinde.tiers.bz.it/system/web/verordnung.aspx?detailonr=224983319" },
         { label: "South Tyrol nature parks, rules of conduct", url: "https://naturparks.provinz.bz.it/de/verhaltensregeln-im-naturpark" },
         { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
@@ -70296,7 +70296,7 @@
         "sources": [
           {
             "label": "Bunkerweg (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427150",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427150",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-17"
@@ -70313,7 +70313,7 @@
       "routeNumberSource": {
         "provider": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
         "name": "Bunkerweg",
-        "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427150"
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427150"
       },
       "shadeCoverage": 41,
       "heatRisk": "moderate",
@@ -70334,7 +70334,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Bunkerweg (Open Data Hub)",
-          "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427150"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427150"
         },
         {
           "label": "Tourismusverein Bruneck, Bunker Trail",
@@ -71149,7 +71149,7 @@
         "sources": [
           {
             "label": "Rafeil-Rundweg, waymark 1 (province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425838",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425838",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-17"
@@ -71174,7 +71174,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Rafeil-Rundweg (Open Data Hub)",
-          "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425838"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425838"
         },
         {
           "label": "Klausen, Gemeindepolizeiordnung",
@@ -71423,7 +71423,7 @@
         "sources": [
           {
             "label": "Rundweg Reischach (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425635",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425635",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-17"
@@ -71449,7 +71449,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Rundweg Reischach (Open Data Hub)",
-          "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425635"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425635"
         },
         {
           "label": "Stadtgemeinde Bruneck, dog regulation (2008, amended 2010)",
@@ -71684,7 +71684,7 @@
         "sources": [
           {
             "label": "Lang-Erl-Weg (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11429497",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429497",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-17"
@@ -71710,7 +71710,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Lang-Erl-Weg (Open Data Hub)",
-          "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11429497"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429497"
         },
         {
           "label": "Gemeinde Niederdorf, dog regulation (2010)",
@@ -71938,7 +71938,7 @@
         "sources": [
           {
             "label": "Naturlehrpfad (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425672",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425672",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-18"
@@ -71963,7 +71963,7 @@
       "sourceLinks": [
         {
           "label": "South Tyrol trail register, Naturlehrpfad (Open Data Hub)",
-          "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11425672"
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425672"
         },
         {
           "label": "Stadtgemeinde Bruneck, dog regulation (2008, amended 2010)",
@@ -72175,7 +72175,7 @@
         "sources": [
           {
             "label": "Pyramidenrundweg (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428309",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428309",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-18"
@@ -72216,7 +72216,7 @@
       dogNotes: "Karneid requires a lead of at most 1.5 m on all public ground and a muzzle carried, and keeps dogs off farmed meadows and out of fountains and troughs.",
       tips: "A 4.2 km loop with about 174 m of up and down, roughly an hour and a half. Keep your dog on a lead of at most 1.5 m and carry a muzzle, as Karneid requires, and keep off the meadows. Take care on the short Hauptstraße stretch and on the narrow path by the earth pyramids. No mapped water, so bring some.",
       sourceLinks: [
-        { label: "South Tyrol trail register, Pyramidenrundweg (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428309" },
+        { label: "South Tyrol trail register, Pyramidenrundweg (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428309" },
         { label: "Gemeinde Karneid, dog regulation", url: "https://www.gemeinde.karneid.bz.it/de/Verwaltung/Dokumente/Verordnung_ueber_die_Haltung_von_Hunden" },
         { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -72276,7 +72276,7 @@
         "sources": [
           {
             "label": "Panoramaweg (Lüsen) (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428248",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428248",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-18"
@@ -72317,7 +72317,7 @@
       dogNotes: "Lüsen has no dog regulation of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Keep your dog off the farmed meadows and out of the bathing pond.",
       tips: "A 5.6 km loop with about 214 m up and 224 m down, roughly two hours. About 2.5 km is mountain path, narrow and uneven in places: keep your dog close there. Keep it on a short lead on the lanes and in the village. Water in Lüsen, by the fire station, about three quarters of the way round.",
       sourceLinks: [
-        { label: "South Tyrol trail register, Panoramaweg (Lüsen) (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11428248" },
+        { label: "South Tyrol trail register, Panoramaweg (Lüsen) (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428248" },
         { label: "Gemeinde Lüsen (commune website; no dog regulation listed)", url: "https://www.gemeinde.luesen.bz.it/de/suche.aspx?search=Hunde" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
@@ -72372,7 +72372,7 @@
         "sources": [
           {
             "label": "10A Troi da la Tambres (waymarked loop, province trail register)",
-            "url": "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426545",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426545",
             "authority": "Autonome Provinz Bozen, hiking-trail register",
             "tag": "register",
             "reviewedAt": "2026-11-18"
@@ -72413,7 +72413,7 @@
       dogNotes: "Ortisei requires a lead of at most 1.5 m on all public ground and a muzzle carried (worn on the bus), and keeps dogs off farmed land.",
       tips: "An easy 3.3 km there and back with about 110 m of up and down, roughly an hour. Keep your dog on a lead of at most 1.5 m and carry a muzzle, as Ortisei requires, and stay off the meadows. The last 300 m before the turn is a narrower mountain path: keep your dog close. No mapped water, so bring some.",
       sourceLinks: [
-        { label: "South Tyrol trail register, 10A Troi da la Tambres (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11426545" },
+        { label: "South Tyrol trail register, 10A Troi da la Tambres (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11426545" },
         { label: "St. Ulrich / Ortisei, dog regulation (2019)", url: "https://www.comune.ortisei.bz.it/system/web/GetDocument.ashx?fileId=1093922&cts=1565705929" },
         { label: "European Environment Agency, Natura 2000 sites (map service)", url: "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -76214,6 +76214,2164 @@
       ],
       startPoint: { lat: 46.297545, lng: 10.5063, label: "The park car park and picnic area at Sant’Apollonia, Ponte di Legno, the published start" },
       desc: "A summer walk in the Stelvio National Park above Ponte di Legno, up the Valle delle Messi from Sant’Apollonia on a farm road past old farm buildings to the Rifugio Val Malza, and back the same way. Turismo Valle Camonica lists 4.8 km one way; there and back it is 9.6 km with 401 m up and down, about 3 h 30. Dogs may come only from 15 July to 15 September."
+    },
+    'lugnacco-antica-val-di-chy': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Piedmont, Canavese batch 2).
+      // “Lugnacco - Antica Val di Chy”, published by CANAVESE VILLAGE (Turismo in Canavese), drawn on 50 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from the board’s own page.
+      // Commune: Val di Chy (no dog rule found online: national rule). No park or Natura 2000 site. Roads: about 2 km of village lanes (30%, under half) and a 60 m crossing of the SP65. No T2 on OSM; page grade T1. Two short spurs (Cappella di Nonani, San Michele in Pecco) are declared as side trips; the stem from Lugnacco to the ridge is walked both ways, as the board’s line does. OSM woodland is thinly mapped here (11%); shade follows the board’s text (“nel mezzo solo boschi”). Photo not geotagged: the menhir is 9 m from the line (owner, 28 Nov 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lugnacco – Cappella di Nonani – Pecco, Val di Chy (Canavese)",
+      distance: 6.8,
+      elevation: 229,
+      hours: '2',
+      routeShape: 'lollipop',
+      routeShapeNote: "From the menhir and the Purificazione church in Lugnacco through the village and up tracks to the morainic ridge, with a short spur to the Cappella di Nonani, along track 722 to Pecco, with a short spur up to the church of San Michele, and back on woodland tracks and path 722 down to Lugnacco, as the board’s line runs (6.8 km, 229 m up, 2:00 h).",
+      sideTrips: [{"km":1.32,"note":"Up to the Cappella di Nonani on the top of the morainic ridge and back, which the board’s text names (“passando dalla cappella di Nonani sulla sommità della serra morenica”), as its own line does."},{"km":3.58,"note":"Up Via della Chiesa in Pecco to the church of San Michele and back, which the board’s text names (“arrivare a Pecco dove si trova la chiesa di San Michele”), as its own line does."}],
+      walkedTwice: [{"from":0,"to":1.3,"note":"The stem out of Lugnacco up to the ridge, walked out at the start…"},{"from":5.3,"to":6.71,"note":"…and back at the end, as the board’s own line runs."}],
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church of the Purificazione in Lugnacco, by the Bronze Age menhir opposite the cemetery, the board’s start.",
+        "sequence": "Walk through Lugnacco on Via Umberto I past the Chiesa del Carmine and take the track out of the village up through the woods to the top of the morainic ridge, where a short path leads to the Cappella di Nonani and back. Follow track 722 (Alta Via dell’Anfiteatro Morenico) along the ridge through the woods to Pecco, and go up Via della Chiesa to the church of San Michele, with a view to the ruins of Arondello castle, and back down. Leave Pecco on woodland tracks and a short path back to track 722, follow it down to Lugnacco, past the SMAT water point, and back along Via Umberto I to the menhir.",
+        "switches": "Via Umberto I through Lugnacco; track up to the ridge and the spur to the Cappella di Nonani; track 722 along the ridge to Pecco; Via della Chiesa up to San Michele and back; woodland tracks back to track 722; track 722 down to Lugnacco; Via Umberto I to the menhir.",
+        "steps": [
+          {
+            "text": "The menhir and the Purificazione church, Lugnacco",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Via Umberto I and the track up to the morainic ridge",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The Cappella di Nonani",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Track 722 along the ridge to Pecco and the church of San Michele",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Woodland tracks and track 722 back down to Lugnacco",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "CANAVESE VILLAGE (Turismo in Canavese), Lugnacco - Antica Val di Chy (route description)",
+            "url": "https://www.outdooractive.com/it/r/305297915",
+            "authority": "CANAVESE VILLAGE (Turismo in Canavese)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Bronze Age menhir of Lugnacco at the start (Luca Galli on Wikimedia Commons, CC BY 2.0), 28 August 2016, not geotagged; it shows the Lugnacco menhir, which the board names and OSM places 9 m from the line at km 6.70 (node 2407685735), owner’s rule of 28 November 2026.",
+        route: "Official loop of 6.8 km from The menhir and the Purificazione church, Lugnacco, as CANAVESE VILLAGE (Turismo in Canavese) publishes it; the stored line is drawn on 50 OSM ways along the board’s published line, 6.7 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "Track 722 (Alta Via dell’Anfiteatro Morenico di Ivrea, stage 5) on the ridge. From the menhir in Lugnacco go through the village and up to the ridge and the Cappella di Nonani, along 722 to Pecco and San Michele, and back on woodland tracks and 722 to Lugnacco.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.8 km, 229 m up and 233 m down, 2:00 h (CANAVESE VILLAGE, Turismo in Canavese, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CANAVESE VILLAGE (Turismo in Canavese), Lugnacco - Antica Val di Chy (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Val di Chy, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte and EEA layers)",
+          "OpenStreetMap ways along the board’s line (50 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Village lanes in Lugnacco and Pecco and a short crossing of the SP65: keep your dog on a short lead there","Woodland tracks can be muddy and covered in leaves after rain: watch your dog’s footing"],
+      terrainType: "Woodland tracks and village lanes",
+      shadeDescription: "Woodland most of the way between the villages; open in Lugnacco and Pecco.",
+      terrainDescription: "An easy loop on the wooded morainic ridge of the Val di Chy, from the Bronze Age menhir and the tenth-century Purificazione church in Lugnacco to the Cappella di Nonani on the ridge and the eleventh-century church of San Michele in Pecco, with a view to the ruins of Arondello castle.",
+      waterDescription: "A SMAT water point is mapped in Lugnacco by the line near the end (km 6.1); carry water for your dog on the ridge.",
+      dogNotes: "Val di Chy publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the menhir in Lugnacco: 6.8 km and 229 m up, about 2 hours, as the board lists. A good walk in winter too: the ridge stays low (535–715 m).",
+      sourceLinks: [
+        { label: "CANAVESE VILLAGE (Turismo in Canavese), Lugnacco - Antica Val di Chy", url: "https://www.outdooractive.com/it/r/305297915" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.443984, lng: 7.77821, label: "The menhir and the Purificazione church, Lugnacco, the board’s start" },
+      desc: "An easy loop on the wooded morainic ridge of the Val di Chy, from the Bronze Age menhir in Lugnacco to the Cappella di Nonani and the old church of San Michele in Pecco. The board lists 6.8 km and 229 m up."
+    },
+    'valchiusella-alice-laghi': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Piedmont, Canavese batch 2).
+      // “VALCHIUSELLA Alice Superiore e i laghi”, published by CANAVESE VILLAGE (Turismo in Canavese), drawn on 33 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from the board’s own page.
+      // Communes: Val di Chy (Alice Superiore) and Valchiusa (Meugliano), no dog rule found online: national rule. In ZSC IT1110034 Laghi di Meugliano e Alice (no walker dog rule in the Piemonte general Natura 2000 measures). Roads: about 2.35 km of lanes (27%, under half), 70 m of the SP66 and about 60 m of the SP68 (separate short runs). OSM grades the paths hiking only; page grade T2: caution line. Photo not geotagged: the Lago di Meugliano shore is 6 m from the line (owner, 28 Nov 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lago di Alice – Pietra di Gioana – Lago di Meugliano, Val di Chy and Valchiusa (Canavese)",
+      distance: 8.8,
+      elevation: 229,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Il Pontile on Lago di Alice up over the morainic ridge past the Pietra di Gioana to Lago di Meugliano and its nature trail, and back on lane and track 722 and woodland paths to Lago di Alice, as the board publishes it (8.8 km, 229 m up, 2:35 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Il Pontile, the bar-restaurant on Lago di Alice, the board’s start.",
+        "sequence": "Follow lane 722 away from the lake, then a track and village lanes up to a path over the morainic ridge. Carry on along tracks past the Pietra di Gioana boulder and down a path to Lago di Meugliano, and follow its nature trail along the shore, with its information boards, past the L’Incontro restaurant. Cross the SP66 and follow lane and track 722 back across the ridge, as the board’s “rientro su strada”, then woodland paths down to Lago di Alice; cross the SP68 and take the lane back to Il Pontile.",
+        "switches": "Lane 722 from the lake; track and lanes up to the ridge path; tracks past the Pietra di Gioana; path down to Lago di Meugliano and the nature trail; across the SP66; lane and track 722 over the ridge; woodland paths down to Lago di Alice; across the SP68 to Il Pontile.",
+        "steps": [
+          {
+            "text": "Il Pontile on Lago di Alice",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Lane 722 and the path over the morainic ridge",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The tracks past the Pietra di Gioana",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Lago di Meugliano and its nature trail",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Lane and track 722 and woodland paths back to Lago di Alice",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "CANAVESE VILLAGE (Turismo in Canavese), VALCHIUSELLA Alice Superiore e i laghi (route description)",
+            "url": "https://www.outdooractive.com/it/r/305298218",
+            "authority": "CANAVESE VILLAGE (Turismo in Canavese)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Lago di Meugliano in late summer (Pmk58 on Wikimedia Commons, CC BY-SA 4.0), 8 September 2013, not geotagged; it shows Lago di Meugliano, which the board names; the line follows the lake’s nature trail and OSM puts the shore 6 m from it at km 4.17 (way 109184242), owner’s rule of 28 November 2026.",
+        route: "Official loop of 8.8 km from Il Pontile on Lago di Alice, as CANAVESE VILLAGE (Turismo in Canavese) publishes it; the stored line is drawn on 33 OSM ways along the board’s published line, 8.7 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "Partly lane and track 722 (Alta Via dell’Anfiteatro Morenico di Ivrea, stage 5) and the Lago di Meugliano nature trail. From Il Pontile on Lago di Alice go over the ridge past the Pietra di Gioana to Lago di Meugliano, round its nature trail, and back on 722 and woodland paths to Lago di Alice.",
+        mapPoints: "Start at the board’s start; drinking water at km 4 (OSM nodes 5660446051).",
+        elevation: "Official 8.8 km, 229 m up and 233 m down, 2:35 h (CANAVESE VILLAGE, Turismo in Canavese, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CANAVESE VILLAGE (Turismo in Canavese), VALCHIUSELLA Alice Superiore e i laghi (its Outdooractive tour)",
+          "No dog rule found online for the Comuni di Val di Chy and Valchiusa, and the line runs through ZSC IT1110034 Laghi di Meugliano e Alice, whose Piemonte Natura 2000 general measures set no rule for walkers with dogs, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "ZSC IT1110034 Laghi di Meugliano e Alice on the line (CSI Piemonte and EEA layers); no park or reserve",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board grades it T2: some narrow, uneven woodland paths over the morainic ridge, so watch your dog’s footing","Lanes and two short stretches on the SP66 and SP68: keep your dog on a short lead there","The lakeside paths can be icy in winter"],
+      terrainType: "Woodland paths, tracks and lanes",
+      shadeDescription: "Mostly open on the lanes and tracks; some woodland on the ridge and round Lago di Meugliano.",
+      terrainDescription: "A loop between two small glacial lakes on the morainic ridge at the mouth of Valchiusella, Lago di Alice and Lago di Meugliano, both in a Natura 2000 site, past the Pietra di Gioana boulder and along the Meugliano lake nature trail under tall larches.",
+      waterDescription: "Drinking water is mapped by Lago di Meugliano (km 4); carry water for your dog for the rest.",
+      dogNotes: "The lakes lie in the Natura 2000 site Laghi di Meugliano e Alice. Neither commune publishes a dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Il Pontile on Lago di Alice: 8.8 km and 229 m up, about 2 hours 30, as the board lists. Good in winter too (576–763 m), but the lakeside paths can ice over: take care with your dog on cold days.",
+      sourceLinks: [
+        { label: "CANAVESE VILLAGE (Turismo in Canavese), VALCHIUSELLA Alice Superiore e i laghi", url: "https://www.outdooractive.com/it/r/305298218" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.46283, lng: 7.792245, label: "Il Pontile on Lago di Alice, the board’s start" },
+      desc: "A loop between two small glacial lakes in the Val di Chy, over a wooded morainic ridge from Lago di Alice to Lago di Meugliano and its lakeside nature trail. The board lists 8.8 km and 229 m up."
+    },
+    'traversella-le-miniere': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Piedmont, Canavese batch 2).
+      // “Traversella - Le miniere”, published by CANAVESE VILLAGE (Turismo in Canavese), drawn on 36 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Closed on path 723 back to the village and measured by ORMA (owner, 28 November 2026).
+      // Commune: Traversella (no dog rule found online: national rule). No park or Natura 2000 site. Roads: about 0.7 km of village lanes, walked both ways (9%); no tertiary road. No T2 on OSM; page grade T2: caution line. The board’s line ends 726 m from its start; closed by ORMA on path 723 back to the village (owner, 28 Nov 2026), so the stem is walked both ways and km, climb and time are measured. Photo not geotagged: the Museo della Miniera is 34 m from the line (owner, 28 Nov 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Traversella – Museo della Miniera – the pastures above the mines, Traversella (Valchiusella)",
+      distance: 8.3,
+      elevation: 415,
+      hours: '3.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "From the centre of Traversella along Via delle Miniere and path 723 past the old mines and the Museo della Miniera, up track 723 to the pastures, round the board’s loop above them and back down 723. The board’s line stops on path 723 726 m short of the village although its page calls the walk a loop; ORMA closes it on the path back to the village, path 723 the way it came (owner’s decision, 28 November 2026), so km, climb and time are measured by ORMA: 8.3 km, about 415 m up and down, 3 h 15 min.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Traversella, on Piazza Martiri 1944 by the Albergo Ristorante Miniere, the board’s start.",
+        "sequence": "Walk out of the village on Via delle Miniere and follow path 723 along the stream past the Miniere car park to the old mine buildings and the Museo della Miniera, where you can see some of the old gallery entrances. Climb track 723 to the pastures above, with wider views over the upper valley, and walk the board’s loop round the pastures on tracks and paths. Back on track 723, go down the way you came, past the mines, to the village; the board’s line stops 726 m short of the village, and this last stretch is closed on the path back to the village.",
+        "switches": "Via delle Miniere out of the village; path 723 along the stream to the mines and the museum; track 723 up to the pastures; the loop round the pastures; track 723 back down past the mines; closed on the path back to the village.",
+        "steps": [
+          {
+            "text": "Piazza Martiri 1944, Traversella",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Via delle Miniere and path 723 to the Museo della Miniera",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Track 723 up to the pastures",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The loop round the pastures",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Track 723 back down past the mines to the village",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "CANAVESE VILLAGE (Turismo in Canavese), Traversella - Le miniere (route description)",
+            "url": "https://www.outdooractive.com/it/r/305298573",
+            "authority": "CANAVESE VILLAGE (Turismo in Canavese)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The old iron mine plant at Traversella (Laurom on Wikimedia Commons, Public domain), 2005, not geotagged; it shows the old mine plant of Traversella, where OSM places the Museo della Miniera 34 m from the line at km 0.98 (node 4598089378), owner’s rule of 28 November 2026.",
+        route: "The board publishes a 6.9 km line from the centre of Traversella that stops on path 723, 726 m short of the village; ORMA closes it on the path back to the village, path 723 the way it came (owner’s decision, 28 November 2026). The stored line is drawn on 36 OSM ways, 8.3 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line or of path 723 back to the start.",
+        routeNumbers: "Path 723 from the village to the pastures and back, with the board’s loop round the pastures on unnumbered tracks and paths. ORMA closes the board’s line on path 723 back down to the village.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 2392459451).",
+        elevation: "Official 6.9 km one way along the board’s line, 381 m up and 308 m down, 2:25 h (CANAVESE VILLAGE, Turismo in Canavese, Outdooractive); the line stops 726 m short of the village. Closed on path 723 back to the start (owner’s decision, 28 November 2026) and measured by ORMA from the map: 8.27 km, about 415 m up and down between 823 and 1,138 m, 3 h 15 min by DIN 33466 (25 m EU-DEM heights)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CANAVESE VILLAGE (Turismo in Canavese), Traversella - Le miniere (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Traversella, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte and EEA layers)",
+          "OpenStreetMap ways along the board’s line (36 ways), road, surface, woodland and water data",
+          "Closing stretch, km, climb and time measured by ORMA: path 723 back to the village on OSM, 25 m EU-DEM ground heights every 100 m (10 m threshold), time by DIN 33466 (owner’s decision, 28 November 2026)"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board grades it T2: some rough, steep stretches of track and path, so watch your dog’s footing","Cows may graze on the pastures in summer: keep your dog on a short lead near the herd","Village lanes and the road past the mines at the start and end: keep your dog on a short lead there"],
+      terrainType: "Mountain tracks and paths",
+      shadeDescription: "Some woodland on the climb above the mines; open on the pastures.",
+      terrainDescription: "A walk from the old mountain village of Traversella past its historic iron mines, now a museum with some of the old gallery entrances, up to open pastures with wide views over the upper Valchiusella.",
+      waterDescription: "There are drinking fountains in Traversella at the start; none are mapped on the climb, so carry water for your dog.",
+      dogNotes: "Traversella publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start in the centre of Traversella: 8.3 km and about 415 m up and down, about 3 hours 15, as measured by ORMA (the board’s own line stops short of the village). Best from spring to autumn: the pastures reach 1,138 m.",
+      sourceLinks: [
+        { label: "CANAVESE VILLAGE (Turismo in Canavese), Traversella - Le miniere", url: "https://www.outdooractive.com/it/r/305298573" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.509192, lng: 7.750062, label: "Piazza Martiri 1944, Traversella, the board’s start" },
+      desc: "From the mountain village of Traversella past its old iron mines and mine museum up to open pastures above Valchiusella, round them and back down the same path. About 8.3 km and 415 m up, as measured by ORMA."
+    },
+    'liguria-beigua-foresta-deiva': {
+      // Hand audit: 30 November 2026, verified on arrival (Liguria batch 2, Beigua park; the Foresta della Deiva nature trail).
+      // the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website: “La foresta della Deiva”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sassello. Park: Parco naturale regionale del Beigua (Foresta Demaniale della Deiva), lead everywhere in the park. Natura 2000 (OSM, protect_class 97; listed on the park’s page): the loop crosses the special area of conservation IT1321313 Foresta della Deiva – Torrente Erro. Roads: none; the whole walk is the forest road (OSM track) and 300 m of service road. Grade T (Turistico) on the park’s page; no sac_scale on the line. The park’s GPX starts at Castello Bellavista, so the access road from the car park appears as an out-and-back at the start, and the 50 m spur to the villa as a short side trip; both are the park’s own line. Drawn 12.0 km against 13 km published (8%).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sassello – Castello Bellavista – Passo Salmaceto (Foresta della Deiva)",
+      distance: 13,
+      elevation: 300,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "The Beigua park publishes this nature trail as a loop from Sassello (13 km, 300 m of climb, 4 h). Its line walks the forest road from the car park up to Castello Bellavista and back down at the end, as the drawn line does.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park in the square by the big wooden “Foresta della Deiva” sign on the SP334 del Giovo, just before the old centre of Sassello, as the park describes.",
+        "sequence": "Cross the bridge over the Rio del Giovo by the forest keeper’s house (Casa del Parco) and follow the wide forest road up through the spruce and Douglas fir to the saddle at Castello Bellavista, about 30 minutes. Take the right-hand road to walk the loop anticlockwise: across the north slopes past the turn for the Giumenta, then roughly level through the woods to the Passo Salmaceto, and back along the sunny south-east slopes to Castello Bellavista. Go back down the forest road to the car park.",
+        "switches": "Bridge over the Rio del Giovo by the Casa del Parco; forest road up to the saddle at Castello Bellavista; right-hand road, loop anticlockwise past the Giumenta turn; Passo Salmaceto; south-east slopes back to Castello Bellavista; forest road down to the car park.",
+        "sources": [
+          {
+            "label": "Parco del Beigua, La foresta della Deiva (itinerary page)",
+            "url": "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=3436",
+            "authority": "Ente Parco del Beigua",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Castello Bellavista in the Foresta della Deiva, where the loop starts and ends (Fasp13 on Wikimedia Commons, CC BY-SA 4.0), 15 September 2024, 13 m from the line.",
+        route: "Official loop of 13 km from The car park by the Foresta della Deiva sign on the SP334 at Sassello, as the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website publishes it; the stored line is drawn on 15 OSM ways along the published line, 12 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by the Foresta della Deiva sign at Sassello, cross the Rio del Giovo and follow the forest road up to Castello Bellavista, then walk the Anello Deiva (OSM 526F) anticlockwise past the Giumenta turn and the Passo Salmaceto back to the castle, and the forest road down to the car park. The loop has no paint waymarks; arrows mark the main turns.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 13 km, 300 m of climb, 4 h (Parco del Beigua). On the line from about 360 m at the Rio del Giovo to about 650 m at the Passo Salmaceto (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco naturale regionale del Beigua, “La foresta della Deiva” (its itinerary page, with figures and GPX)",
+          "Ente Parco del Beigua, “Perché i cani vanno tenuti al guinzaglio nel Parco del Beigua”: dogs must always be on a lead throughout the regional park (Piano Integrato del Parco, Misure Regolamentari Gestionali art. 27.1.2 f; fines of €1,000–10,000 under LR 28/2009 art. 18 c), and in the linked Natura 2000 sites from 31 March to 31 July",
+          "Natura 2000 (OSM, protect_class 97; listed on the park’s page): the loop crosses the special area of conservation IT1321313 Foresta della Deiva – Torrente Erro",
+          "Comune di Sassello: no police or animal regulation with a dog rule was found online, so the park rule and the Italian national rule (a lead of at most 1.5 m in places open to the public and a muzzle carried) apply",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 71,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The forest road is open to park and forestry vehicles: keep your dog close when you hear one","The loop has no paint waymarks, only arrows at the main turns: keep to the wide forest road"],
+      terrainType: "Wide forest road",
+      shadeDescription: "Mostly in conifer and mixed woods; the south-east slopes after the Passo Salmaceto are open and sunny.",
+      terrainDescription: "A long, gentle loop on the wide forest road of the Foresta Demaniale della Deiva, a state forest in the Beigua park above Sassello: up through planted spruce and Douglas fir to the nineteenth-century Castello Bellavista, round the north slopes with views over Sassello, and back over the dry serpentine slopes facing Monte Beigua.",
+      waterDescription: "OSM maps a drinking-water tap by Castello Bellavista, at the top of the access road (about km 2.8 on the line). Bring water for the loop and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Beigua park requires a lead everywhere in the park, all year. The wide road makes passing other walkers and vehicles easy.",
+      tips: "Start at the car park by the Foresta della Deiva sign on the road into Sassello: 13 km and 300 m of climb in about 4 h, as the park lists. A 500 m detour from the Giumenta turn leads to the park’s picnic area and a restored chestnut-drying hut; it is not on the line.",
+      sourceLinks: [
+        { label: "Parco del Beigua, La foresta della Deiva", url: "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=3436" },
+        { label: "Parco del Beigua: why dogs must be on a lead in the park (PDF)", url: "https://www.parcobeigua.it/pdf/Perche.cani.guinzaglio.nel.Beigua.pdf" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.13,"note":"The 50 m spur from the saddle to Castello Bellavista, as the park’s line walks it."},{"km":1.51,"note":"The forest road down to the car park at the Rio del Giovo, where the walk starts: walked up at the start and down at the end, as the park’s line runs."}],
+      startPoint: { lat: 44.476139, lng: 8.477393, label: "The car park by the Foresta della Deiva sign on the SP334 at Sassello, the published start" },
+      desc: "A long, easy loop on the forest road of the Foresta della Deiva above Sassello, in the Beigua park: up to Castello Bellavista, round the state forest past the Passo Salmaceto and back down. About 13 km and 4 h."
+    },
+    'hautes-alpes-balcons-de-rambaud': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 2, French Alps batch 4).
+      // Geotrek “Boucle”: the published distance, climb and time are for the whole loop.
+      // “Balcons de Rambaud”, published by Communauté de communes Serre-Ponçon Val d’Avance, drawn on 19 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17865 (CD05 aggregator), public page alpesrando.net.
+      // Commune: Rambaud (no dog order found online; the 1955 national order is off-path only, so no dog line). No park, reserve or Natura 2000 site. Roads: about 450 m of village lanes (16%) and 40 m on the D106 (tertiary) in two crossings. OSM hiking 770 m; the page says the climb to the bell tower runs 100 m along a steep slope: hazard line. Geotrek "Boucle".
+      // The stored line follows the board’s own Geotrek line, 100% each way; it is a loop, as the board publishes it.
+      area: "Rambaud – Serre du Clocher – Serre de l’Aigle (Gapençais)",
+      distance: 2.8,
+      elevation: 113,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop from the town hall of Rambaud up to the bell tower on the Serre du Clocher, down through the black marls towards Les Gays, over a stream and up to the Serre de l’Aigle, then back into the village, as the board publishes it (2.8 km, 113 m up, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park beside the town hall (mairie) of Rambaud, the board’s start.",
+        "sequence": "Follow the road for 150 m to the church. Facing the church, turn left and climb to the Serre du Clocher: after about 100 m along a steep slope you reach the bell tower, the viewing scopes and the orientation table. Carry on along a small path winding down through the black marls towards marker 2, then follow the track to the left towards the hamlet of Les Gays; marker 3 is 200 m further on. Turn left up a short slope towards the Serre de l’Aigle, go down into the combe and cross the stream by the little bridge, then climb in the shade of the tall trees. Just before the road turn left and keep climbing; cross the road and take the path opposite, and right after the first bend turn left onto the climbing path. Zigzag up to the Serre de l’Aigle (picnic table), carry on past the electricity pylon and take the track back to the centre of Rambaud.",
+        "switches": "Road to the church; left up to the bell tower on the Serre du Clocher; down the marl path to marker 2; left on the track towards Les Gays, past marker 3; left up towards the Serre de l’Aigle; over the stream by the little bridge; left just before the road; across the road onto the path opposite, left after the first bend; past the pylon onto the track back into Rambaud.",
+        "steps": [
+          {
+            "text": "The car park by the town hall of Rambaud",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Left at the church, up to the bell tower on the Serre du Clocher",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Down the black-marl path to marker 2, then left on the track towards Les Gays",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Left up towards the Serre de l’Aigle, over the stream by the little bridge",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Across the road and up the zigzags to the Serre de l’Aigle",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Past the electricity pylon and down the track into Rambaud",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Communauté de communes Serre-Ponçon Val d’Avance, Balcons de Rambaud (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17865",
+            "authority": "Communauté de communes Serre-Ponçon Val d’Avance",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The bell tower on the Serre du Clocher above Rambaud (Etienne Baudon on Wikimedia Commons, CC BY-SA 4.0), 21 September 2014, 8 m from the line.",
+        route: "Official loop of 2.8 km from Town hall car park, Rambaud, as Communauté de communes Serre-Ponçon Val d’Avance publishes it; the stored line is drawn on 19 OSM ways along the board’s published line, 2.8 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: from the town hall to the church, up to the bell tower on the Serre du Clocher, down the black-marl path past markers 2 and 3 towards Les Gays, over the stream and up to the Serre de l’Aigle, then past the pylon back into Rambaud (a PDIPR route).",
+        mapPoints: "Start at the board’s start; drinking water at km 0.1 (OSM nodes 5012582054).",
+        elevation: "Official 2.8 km loop, 113 m up and 107 m down, 1:30 h, Très facile, between 901 m and 990 m (Communauté de communes Serre-Ponçon Val d’Avance, Geotrek record 17865 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes Serre-Ponçon Val d’Avance, Balcons de Rambaud (Hautes-Alpes Rando, Geotrek record 17865)",
+          "Commune of Rambaud: no dog order found online (searched 28 November 2026); the board’s advice to keep dogs on a lead near herds is advice, not a rule. The national order of 16 March 1955 on straying dogs concerns woods and fields off the paths only, so it sets no rule for the walk itself (owner rule: off-path rules are not walk rules)",
+          "IGN Géoplateforme protected-area layers (PatriNat: national parks, nature reserves, biotope orders, biological reserves, Natura 2000): none on the line",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      waterSources: [
+        {
+          "km": 0.1,
+          "lat": 44.5449093,
+          "lng": 6.132303,
+          "osmId": "node/5012582054",
+          "label": "Drinking water mapped in Rambaud village"
+        }
+      ],
+      shadeCoverage: 31,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Just past the church the path climbs about 100 m along a steep slope to the bell tower: keep your dog close there","About 450 m of the loop is on the lanes of Rambaud, and it crosses the D106 twice: keep your dog close there","Little shade on the open marl slopes and hilltops: avoid hot summer afternoons and carry water for your dog"],
+      terrainType: "Village lanes, tracks and earth paths",
+      shadeDescription: "Mostly open: about a third of the loop runs under trees, mainly the climb from the stream to the Serre de l’Aigle; the hilltops and marl slopes are in the sun.",
+      terrainDescription: "A short family loop from the village of Rambaud, on its sunny plateau above Gap, up to the white bell tower on the Serre du Clocher, with a 360° view over the Gapençais mountains, down a path through the black marls, over a wooded stream and up to the picnic table on the Serre de l’Aigle.",
+      waterDescription: "Drinking water is mapped in Rambaud village near the start (km 0.1); none on the rest of the loop.",
+      dogNotes: "Drinking water in the village at the start. Keep your dog close on the steep stretch to the bell tower and on the village lanes.",
+      tips: "Park beside the town hall in Rambaud, 6 km from Gap by the D6 and D106: 2.8 km, 113 m up, about 1 h 30 as the board lists. The bell tower has viewing scopes and an orientation table. Best in spring and autumn; avoid hot summer afternoons.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Balcons de Rambaud (Communauté de communes Serre-Ponçon Val d’Avance)", url: "https://www.alpesrando.net/trek/17865" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.544619, lng: 6.131683, label: "Town hall car park, Rambaud, the board’s start" },
+      desc: "A short loop from Rambaud above Gap: up to the white bell tower on the Serre du Clocher for a 360° view, down through the black marls, over a wooded stream and round the Serre de l’Aigle back to the village. The board lists 2.8 km, 113 m of climb, 1 h 30."
+    },
+    'hautes-alpes-tour-du-bois': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 2, French Alps batch 4).
+      // Geotrek “Boucle”: the published distance, climb and time are for the whole loop.
+      // “Tour du Bois”, published by Communauté de communes Serre-Ponçon Val d’Avance, drawn on 25 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17978 (CD05 aggregator), public page alpesrando.net.
+      // Communes: La Bâtie-Vieille and Rambaud (no dog order found online; the 1955 national order is off-path only, so no dog line). No park, reserve or Natura 2000 site. Roads: about 2.4 km of quiet tarmac lanes (28%, mostly the Route de l’Hermitage), 200 m on the D6 (Route de Gap) into La Bâtie-Vieille and 20 m on the D106 in Rambaud (250 m tertiary in all, under the 300 m cut). No sac_scale on the line. The page warns of a short, steep and slippery black-marl descent below the bell tower: route note. Shares the bell-tower stretch with the Balcons de Rambaud. Geotrek "Boucle".
+      // The stored line follows the board’s own Geotrek line, 100% each way; it is a loop, as the board publishes it.
+      area: "La Bâtie-Vieille – L’Hermitage – Rambaud – Les Gays (Gapençais)",
+      distance: 8.7,
+      elevation: 242,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from La Bâtie-Vieille up through the fields to L’Hermitage, down through the forest on the GR 653D to Rambaud and its bell tower, then back by Les Gays and the Bois des Seigneurs, as the board publishes it (8.7 km, 242 m up, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the village car park (parking du bourg) in La Bâtie-Vieille, the board’s start.",
+        "sequence": "From the car park go to the Rue de la Mairie behind the information boards and walk 150 m up the road to the left to the start. Follow the signs for Notre-Dame-du-Laus, due south, on the farm track up through the fields towards the L’Hermitage crossroads. Where the farm track meets a track, follow it to the right. At the tarmac road go straight on along it towards the Puy Maurel telecom tower, as far as L’Hermitage. Carry on towards Rambaud on the same road and after 500 m leave it for a track going down into the forest (the GR 653D, a Way of St James). Walk through Rambaud: at the crossroads go past the fountain, turn right towards Les Gays and climb to the bell tower and its orientation table. Carry on along the ridge and take the path down through the black marls (short, steep and slippery). At the foot of the marl slope take the track to the left, north towards La Bâtie-Vieille. At the hamlet of Les Gays turn right towards La Bâtie-Vieille on a track that becomes a path through the Bois des Seigneurs. Walk through the first houses of La Bâtie-Vieille to the main road and straight on along it, with a view of the tower, back to the car park.",
+        "switches": "Up the road from the Rue de la Mairie; farm track south, signed Notre-Dame-du-Laus; right on the track; straight on along the tarmac road to L’Hermitage; after 500 m towards Rambaud, the forest track down (GR 653D); through Rambaud, past the fountain, right towards Les Gays; up to the bell tower; down the marl path; left on the track north; right at Les Gays through the Bois des Seigneurs; straight on along the main road to the car park.",
+        "steps": [
+          {
+            "text": "The village car park in La Bâtie-Vieille",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The farm track south through the fields, signed Notre-Dame-du-Laus",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Along the tarmac road to L’Hermitage, then the forest track down on the GR 653D",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Through Rambaud, past the fountain, up to the bell tower",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Down the short, steep black-marl path, then left on the track north",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Right at Les Gays, through the Bois des Seigneurs back to La Bâtie-Vieille",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Communauté de communes Serre-Ponçon Val d’Avance, Tour du Bois (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17978",
+            "authority": "Communauté de communes Serre-Ponçon Val d’Avance",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Rambaud and its bell tower, on the loop (Jean-François Azens on Wikimedia Commons, CC BY-SA 4.0), 2 January 2014, 4 m from the line.",
+        route: "Official loop of 8.7 km from Village car park, La Bâtie-Vieille, as Communauté de communes Serre-Ponçon Val d’Avance publishes it; the stored line is drawn on 25 OSM ways along the board’s published line, 8.7 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: from La Bâtie-Vieille on the farm track signed Notre-Dame-du-Laus to L’Hermitage, down the GR 653D through the forest to Rambaud and up to its bell tower, then by Les Gays and the Bois des Seigneurs back to La Bâtie-Vieille (a PDIPR route).",
+        mapPoints: "Start at the board’s start; drinking water at km 4.8 (OSM nodes 5012582054).",
+        elevation: "Official 8.7 km loop, 242 m up and 238 m down, 2:30 h, Facile, between 900 m and 1,097 m (Communauté de communes Serre-Ponçon Val d’Avance, Geotrek record 17978 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes Serre-Ponçon Val d’Avance, Tour du Bois (Hautes-Alpes Rando, Geotrek record 17978)",
+          "Communes of La Bâtie-Vieille and Rambaud: no dog order found online (searched 28 November 2026). The national order of 16 March 1955 on straying dogs concerns woods and fields off the paths only, so it sets no rule for the walk itself (owner rule: off-path rules are not walk rules)",
+          "IGN Géoplateforme protected-area layers (PatriNat: national parks, nature reserves, biotope orders, biological reserves, Natura 2000): none on the line",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      waterSources: [
+        {
+          "km": 4.8,
+          "lat": 44.5449093,
+          "lng": 6.132303,
+          "osmId": "node/5012582054",
+          "label": "Drinking water mapped in Rambaud village"
+        }
+      ],
+      shadeCoverage: 20,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Below the bell tower of Rambaud the path drops down a short, steep and slippery black-marl slope, as the board warns: take it slowly, keep your dog close and avoid it after rain","About 2.4 km of the loop is on quiet tarmac lanes, and the last 200 m into La Bâtie-Vieille is on the D6: keep your dog close beside you there","Little shade on the fields and lanes: avoid hot summer afternoons and carry water for your dog"],
+      terrainType: "Farm tracks, quiet lanes and forest paths",
+      shadeDescription: "Mostly open: only about a fifth of the loop is under trees, on the forest track down to Rambaud and in the Bois des Seigneurs; the fields and lanes are in the sun.",
+      terrainDescription: "A country loop between two hill villages above Gap: up farm tracks through the fields of La Bâtie-Vieille with views of the Vieux Chaillol and the Céüse cliffs, down a forest track on the GR 653D to Rambaud and its white bell tower, down a short black-marl slope and back by the hamlet of Les Gays and the Bois des Seigneurs.",
+      waterDescription: "Drinking water is mapped in Rambaud village, about halfway round (km 4.8); none on the rest of the loop, so carry water for your dog.",
+      dogNotes: "Drinking water in Rambaud, about halfway round. Keep your dog close beside you on the D6 at the end and on the steep, slippery marl path below the bell tower.",
+      tips: "Park at the village car park in La Bâtie-Vieille, 8 km from Gap by the D6: 8.7 km, 242 m up, about 2 h 30 as the board lists. Wear shoes with a good grip for the short marl descent below Rambaud’s bell tower, and avoid it after rain. Best in spring and autumn.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Tour du Bois (Communauté de communes Serre-Ponçon Val d’Avance)", url: "https://www.alpesrando.net/trek/17978" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.554088, lng: 6.161286, label: "Village car park, La Bâtie-Vieille, the board’s start" },
+      desc: "A country loop above Gap from La Bâtie-Vieille: up through the fields to L’Hermitage, down a forest track to Rambaud and its bell tower, down a short, steep marl slope and back through the Bois des Seigneurs. The board lists 8.7 km, 242 m of climb, 2 h 30."
+    },
+    'hautes-alpes-hameaux-de-vallouise': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 2, French Alps batch 4).
+      // Geotrek “Boucle”: the published distance, climb and time are for the whole loop.
+      // “À la découverte des hameaux de Vallouise et Pelvoux”, published by Communauté de communes du Pays des Écrins, drawn on 69 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17659 (CD05 aggregator), public page alpesrando.net.
+      // Commune: Vallouise-Pelvoux (alpage lead orders not on this line; no dog line). Écrins aire d’adhésion only. Roads: about 2.2 km of village lanes and service roads (20%) and 120 m on the D994E (secondary) in two crossings the page marks “prudence”. OSM mountain_hiking (T2) 910 m of 10.9 km: caution line. The page’s advice says parts of the loop can be walked on their own (a shortcut down by Pra Peyron): the stored line is the full published loop. Geotrek "Boucle".
+      // The stored line follows the board’s own Geotrek line, 99.9% of it within 25 m and 100% the other way; it is a loop, as the board publishes it, starting about 50 m from the Maison du Parc where OSM has no way for the board’s first few metres.
+      area: "Vallouise – Les Parchers – La Casse – Rif Paulin – Le Poët (Vallouise-Pelvoux)",
+      distance: 11,
+      elevation: 351,
+      hours: '5.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Maison du Parc in Vallouise along the Gyronde to Le Grand Parcher, up through the hamlets of Le Petit Parcher and La Casse, along the canal past the Rif Paulin to Le Poët in Pelvoux, and back down the Gyr to Vallouise, as the board publishes it (11 km, 351 m up, 5:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Maison du Parc car park in Vallouise, the board’s start; the drawn line begins about 50 m from it, where the path leaves the road.",
+        "sequence": "From the Maison du Parc follow the road towards Puy-Saint-Vincent, then take the path on the left for Les Parchers and keep following that direction. The track runs above the Gyronde and reaches a bridge below the hamlet of Le Grand Parcher. Cross the bridge, then cross the D994E with care and walk up the little road into the hamlet. A little above the chapel take a path on the left to Le Petit Parcher, follow the road to the right for a short way, then take the path for La Casse. At La Casse climb to the top of the houses and take the path to the Rocher Pointu. Further on keep straight on towards Rif Paulin and Pelvoux – Le Sarret, cross the Rif Paulin torrent above a weir and carry on along the canal. Go down towards Pelvoux – Le Poët. Below the hamlet cross the Juliane torrent by a little road and go down to the D994E. Cross the D994E with care onto the track opposite, which joins the Gyr. Stay on the left bank and follow the track to Vallouise, then cross the Gyr to the right bank and keep along it past the campsite back to the Maison du Parc. Waymarks: a green dot and a white dot.",
+        "switches": "Road towards Puy-Saint-Vincent, then the path on the left for Les Parchers; over the bridge below Le Grand Parcher, across the D994E, up into the hamlet; left above the chapel to Le Petit Parcher; right on the road, then the path to La Casse; from the top of La Casse towards the Rocher Pointu; straight on for Rif Paulin and Pelvoux – Le Sarret; along the canal; down to Pelvoux – Le Poët; over the Juliane, across the D994E onto the track to the Gyr; left bank to Vallouise, over the Gyr, past the campsite to the Maison du Parc.",
+        "steps": [
+          {
+            "text": "The Maison du Parc in Vallouise, then the path on the left for Les Parchers",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Over the Gyronde bridge, across the D994E with care, up past the chapel of Le Grand Parcher",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Le Petit Parcher and La Casse, then the path towards the Rocher Pointu",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Across the Rif Paulin torrent and along the canal",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Down to Le Poët, over the Juliane and across the D994E with care",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Along the Gyr back to Vallouise and the Maison du Parc",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Communauté de communes du Pays des Écrins, À la découverte des hameaux de Vallouise et Pelvoux (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17659",
+            "authority": "Communauté de communes du Pays des Écrins",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel at Le Grand Parcher, on the loop (Malorcng on Wikimedia Commons, CC BY-SA 4.0), 18 August 2014, 8 m from the line.",
+        route: "Official loop of 11 km from the Maison du Parc in Vallouise, as the Communauté de communes du Pays des Écrins publishes it; the stored line is drawn on 69 OSM ways along the board’s published line, 10.9 km, with 99.9% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line. It begins about 50 m from the board’s start, where the path leaves the road below the Maison du Parc: OSM has no way for the board’s first few metres.",
+        routeNumbers: "No route number: the loop waymarked with a green dot and a white dot, from the Maison du Parc in Vallouise to Les Parchers, La Casse, the Rif Paulin, Le Poët and back along the Gyr.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.2 (OSM nodes 10716069831).",
+        elevation: "Official 11 km loop, 351 m up and down, 5:30 h, Facile, between 1,121 m and 1,323 m (Communauté de communes du Pays des Écrins, Geotrek record 17659 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes du Pays des Écrins, À la découverte des hameaux de Vallouise et Pelvoux (Hautes-Alpes Rando, Geotrek record 17659)",
+          "Commune of Vallouise-Pelvoux: its lead orders (2024-096, 2025-047) cover named alpages (Eychauda, Jas Lacroix, Puy-Aillaud, Coul, Ailefroide), none of them on this valley-floor line, and order 2017-91 forbids dogs roaming free in public spaces, which is no rule for a dog walked by its owner. The national order of 16 March 1955 on straying dogs concerns woods and fields off the paths only, so it sets no rule for the walk itself (owner rule: off-path rules are not walk rules)",
+          "IGN Géoplateforme protected-area layers (PatriNat): the whole line lies in the outer area (aire d’adhésion) of the Écrins National Park, which has no dog rule; no national park core, nature reserve, biotope order or Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (69 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      waterSources: [
+        {
+          "km": 3.2,
+          "lat": 44.8326209,
+          "lng": 6.5125349,
+          "osmId": "node/10716069831",
+          "label": "Drinking water mapped at Le Grand Parcher"
+        }
+      ],
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The loop crosses the D994E twice, at Le Grand Parcher and below Le Poët, as the board warns: keep your dog close beside you and cross with care","About 2.2 km of the loop is on village lanes and service roads in the hamlets: keep your dog close there","About 900 m of mountain path (T2) between La Casse and the Rif Paulin is narrower and stony: keep your dog close and watch its footing","The path follows an irrigation canal and crosses the Rif Paulin and Juliane torrents: keep your dog out of the water and the current"],
+      terrainType: "Valley tracks, hamlet lanes and paths",
+      shadeDescription: "About half in shade: the tracks along the Gyronde and the Gyr and the climb above La Casse run under trees; the hamlets and meadows are in the sun.",
+      terrainDescription: "A long, easy loop on old paths between the hamlets of the Vallouise valley below the Écrins: along the Gyronde to Le Grand Parcher and its chapel, up through Le Petit Parcher and La Casse, along an irrigation canal past the Rif Paulin to Le Poët in Pelvoux, and back down the Gyr to Vallouise.",
+      waterDescription: "Drinking water is mapped at Le Grand Parcher (km 3.2), and the walk passes several torrents; carry water for your dog on the rest of the loop.",
+      dogNotes: "Drinking water at Le Grand Parcher, about a third of the way round. Keep your dog close beside you to cross the D994E twice, and out of the canal and torrents.",
+      tips: "Park at the Maison du Parc in Vallouise, 9 km from L’Argentière-la-Bessée by the D994E: 11 km, 351 m up, about 5 h 30 as the board lists, a generous time for an easy loop. Follow the green and white dot waymarks; close every gate and keep to the path through the meadows. Best from late spring to autumn.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, À la découverte des hameaux de Vallouise et Pelvoux (Communauté de communes du Pays des Écrins)", url: "https://www.alpesrando.net/trek/17659" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.839477, lng: 6.492545, label: "Maison du Parc car park, Vallouise, the board’s start" },
+      desc: "A long, easy loop on old paths between the hamlets of Vallouise and Pelvoux below the Écrins: along the Gyronde to the chapel of Le Grand Parcher, up through La Casse, along a canal past the Rif Paulin to Le Poët and back down the Gyr. The board lists 11 km, 351 m of climb, 5 h 30."
+    },
+    'hautes-alpes-lac-de-roue': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 2, French Alps batch 4).
+      // Geotrek “Boucle”: the published distance, climb and time are for the whole loop.
+      // “Arvieux – Belvédères du lac de Roue”, published by Parc naturel régional du Queyras, drawn on 24 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 19967 (CD05 aggregator), public page alpesrando.net.
+      // Commune: Arvieux (PNR Queyras: commune orders require a lead on all alpages, régime-forestier forests and near herds, quoted on this record’s own page → lead line). N2000 SICs Rochebrune – Izoard – Vallée de la Cerveyrette and Steppique Durancien et Queyrassin (no walker rule). Roads: 240 m of lane in Les Maisons (4%), no main road. OSM hiking 580 m. The board’s own line walks the pastoral track up and down (lollipop, 73% walked twice; the drawn line 74%). The page warns of guard dogs with the herds. Geotrek "Boucle".
+      // The stored line follows the board’s own Geotrek line, 100% of it within 25 m and 99.4% the other way; like the board’s line it walks the track up and back down, with the loop round the lake and the belvederes at the top.
+      area: "Les Maisons – Lac de Roue – belvederes over Fort-Queyras (Arvieux, Queyras)",
+      distance: 5.8,
+      elevation: 196,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from the hamlet of Les Maisons in Arvieux: up the pastoral track to the Lac de Roue, round the lake and along the path to two belvederes over Fort-Queyras and the Guil valley, then back down the same track, as the board publishes it (5.8 km, 196 m up, 1:30 h). Most of the walk is the track, walked up and down.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the hamlet of Les Maisons, Arvieux, reached from the D902 by the D502, the board’s start.",
+        "sequence": "Walk through the hamlet, then take the pastoral track straight up to the lake; benches along the way look over Villargaudin. At the Lac de Roue go round it to the left and soon join the GR. Leave the GR to the right for the first belvedere, which looks down on Fort-Queyras, and carry on along the path to the second belvedere. Come back to the junction with the track and go down it to the hamlet car park.",
+        "switches": "Through the hamlet onto the pastoral track up to the lake; round the lake to the left onto the GR; right off the GR to the first belvedere over Fort-Queyras; on along the path to the second belvedere; back to the track and down to Les Maisons.",
+        "steps": [
+          {
+            "text": "The car park of Les Maisons, Arvieux",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The pastoral track up to the Lac de Roue, with benches over Villargaudin",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Round the lake to the left and onto the GR",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Right off the GR to the belvedere over Fort-Queyras, then on to the second belvedere",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back to the track and down to Les Maisons",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Parc naturel régional du Queyras, Arvieux – Belvédères du lac de Roue (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19967",
+            "authority": "Parc naturel régional du Queyras",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lac de Roue and its shore path in autumn (TouN on Wikimedia Commons, CC BY-SA 4.0), 29 October 2021, 5 m from the line.",
+        route: "Official loop of 5.8 km from Les Maisons car park, Arvieux, as Parc naturel régional du Queyras publishes it; the stored line is drawn on 24 OSM ways along the board’s published line, 5.9 km, with 100% of the board’s line within 25 m of it and 99.4% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: the pastoral track from Les Maisons to the Lac de Roue, round the lake on the left and a short stretch of the GR, the path to the two belvederes over Fort-Queyras, then back down the track.",
+        mapPoints: "Start at the board’s start; drinking water at km 5.7 (OSM nodes 3270452423).",
+        elevation: "Official 5.8 km, 196 m up and 195 m down, 1:30 h, Très facile, between 1,684 m and 1,851 m (Parc naturel régional du Queyras, Geotrek record 19967 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Queyras, Arvieux – Belvédères du lac de Roue (Hautes-Alpes Rando, Geotrek record 19967)",
+          "Parc naturel régional du Queyras, on its Geotrek records (Hautes-Alpes Rando, e.g. “Arvieux – Belvédères du lac de Roue”, record 19967): on the park’s territory dogs are regulated by municipal orders, which oblige owners to keep their dogs on a lead on all alpine pastures (alpages), in all forests under the forest regime (forêts soumises au régime forestier) and near herds",
+          "IGN Géoplateforme protected-area layers (PatriNat): the line lies in the Parc naturel régional du Queyras and crosses the Natura 2000 sites Rochebrune – Izoard – Vallée de la Cerveyrette and Steppique Durancien et Queyrassin (no walker rule); no national park, nature reserve or biotope order",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      waterSources: [
+        {
+          "km": 5.7,
+          "lat": 44.7629528,
+          "lng": 6.7494924,
+          "osmId": "node/3270452423",
+          "label": "Drinking water mapped in the hamlet of Les Maisons"
+        }
+      ],
+      shadeCoverage: 27,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["This is a pastoral area: sheep or cows graze around the lake in summer, guarded by protection dogs (patous). If they come to you, stop, keep your dog on a short lead and calm, wait, then walk on slowly round the herd","Most of the walk is a pastoral track that farm vehicles also use: keep your dog close","Little shade on the track: start early on hot days and carry water for your dog"],
+      terrainType: "Pastoral track and lakeside path",
+      shadeDescription: "Mostly open: about a quarter of the walk is under the larches round the lake and along the belvedere path; the pastoral track is in the sun.",
+      terrainDescription: "An easy family walk in the Queyras from the hamlet of Les Maisons up a pastoral track, with benches looking over Villargaudin, to the Lac de Roue in its larch wood, round the lake and along a stretch of the GR 5 to two belvederes high above Fort-Queyras and the glacial steps of the Guil valley, then back down the same track.",
+      waterDescription: "Drinking water is mapped in the hamlet of Les Maisons at the end of the walk (km 5.7); none on the way up, so carry water for your dog.",
+      dogNotes: "Keep your dog on a lead on the alpine pastures, in the public forests and near any herd: the Queyras park’s communes require it by municipal order, and this walk runs through pasture and forest almost all the way. Protection dogs (patous) guard the herds here: if they come to you, stop, keep your dog calm, wait, then walk slowly round the herd. Drinking water in Les Maisons at the end.",
+      tips: "Park at the hamlet car park of Les Maisons in Arvieux (D902, then the D502): 5.8 km, 196 m up, about 1 h 30 as the board lists. Lovely in October when the larches turn gold. Keep your dog on a lead on the pastures and in the forest.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Arvieux – Belvédères du lac de Roue (Parc naturel régional du Queyras)", url: "https://www.alpesrando.net/trek/19967" },
+        { label: "Hautes-Alpes Rando, Arvieux – Belvédères du lac de Roue: the Queyras park’s dog rule (municipal orders)", url: "https://www.alpesrando.net/trek/19967" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.763689, lng: 6.748663, label: "Les Maisons car park, Arvieux, the board’s start" },
+      desc: "An easy Queyras walk from the hamlet of Les Maisons in Arvieux up a pastoral track to the larch-ringed Lac de Roue and on to two belvederes over Fort-Queyras and the Guil valley, then back down the same track. The board lists 5.8 km, 196 m of climb, 1 h 30."
+    },
+    'hautes-alpes-lac-de-souliers': {
+      // Hand audit: 28 November 2026, verified on arrival (new-trail Hautes-Alpes batch 2, French Alps batch 4).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back.
+      // “Arvieux – Lac de Souliers”, published by Parc naturel régional du Queyras, drawn on 7 OSM ways along the line it publishes
+      // (data/board-line-routes.geojson). Figures from its Geotrek record 17610 (CD05 aggregator), public page alpesrando.net.
+      // Communes: Arvieux and Château-Ville-Vieille (PNR Queyras: commune orders require a lead on all alpages, régime-forestier forests and near herds; the park’s text is on its record 19967, not on this page → lead line, cited from 19967). N2000 SIC Rochebrune – Izoard – Vallée de la Cerveyrette (no walker rule). Roads: the walk starts by crossing the D902 (Izoard road, 20 m), which the page says to cross “prudemment”: hazard line. OSM mountain_hiking (T2) 4.85 km of 4.87 km: caution line. Geotrek "Aller-retour": the published figures include the return.
+      // The stored line follows the board’s own Geotrek line, 100% each way; it is walked out and back the same way, as the board publishes it.
+      area: "Casse Déserte – Bois Noir – Le Vallon – Lac de Souliers (Arvieux, Queyras)",
+      distance: 4.8,
+      elevation: 279,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the Casse Déserte car park on the Izoard road across the D902, through the Bois Noir forest to Le Vallon and up the open pasture to the Lac de Souliers under the Pic de Rochebrune, and back, as the board publishes it (4.8 km, 279 m up and down, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Casse Déserte car park on the D902, 8 km north of Arvieux and 2 km below the Col d’Izoard, the board’s start.",
+        "sequence": "From the car park cross the D902 with care and take the path opposite, which runs into the forest for 1.4 km. At the point called Le Vallon (2,340 m) you leave the trees: keep left at the fork and follow the path on its steady climb to the Lac de Souliers (2,492 m). With your back to the lake, turn round and come back the same way.",
+        "switches": "Across the D902 onto the path opposite; 1.4 km through the forest to Le Vallon; left at the fork; up the path to the lake; back the same way.",
+        "steps": [
+          {
+            "text": "The Casse Déserte car park on the D902",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Across the D902 with care onto the path into the forest",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Le Vallon (2,340 m): out of the trees, left at the fork",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "The steady climb to the Lac de Souliers (2,492 m)",
+            "from": [
+              0
+            ]
+          },
+          {
+            "text": "Back the same way to the car park",
+            "from": [
+              0
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Parc naturel régional du Queyras, Arvieux – Lac de Souliers (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/17610",
+            "authority": "Parc naturel régional du Queyras",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-28"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-28',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lac de Souliers and its shore path (beket on Mapillary, CC BY-SA 4.0), 20 July 2025, 24 m from the line.",
+        route: "Official 4.8 km there and back from Casse Déserte car park, D902 (Col d’Izoard road), as Parc naturel régional du Queyras publishes it; the stored line is drawn on 7 OSM ways along the board’s published line, 4.9 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.",
+        routeNumbers: "No route number: from the Casse Déserte car park across the D902, the path through the forest to Le Vallon, left at the fork up to the Lac de Souliers, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.8 km there and back, 279 m up and down, 2:00 h, Facile, between 2,213 m and 2,491 m (Parc naturel régional du Queyras, Geotrek record 17610 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Queyras, Arvieux – Lac de Souliers (Hautes-Alpes Rando, Geotrek record 17610)",
+          "Parc naturel régional du Queyras, on its Geotrek records (Hautes-Alpes Rando, e.g. “Arvieux – Belvédères du lac de Roue”, record 19967): on the park’s territory dogs are regulated by municipal orders, which oblige owners to keep their dogs on a lead on all alpine pastures (alpages), in all forests under the forest regime (forêts soumises au régime forestier) and near herds. The rule is the park’s and covers this walk’s communes (Arvieux, Château-Ville-Vieille); this walk’s own page does not repeat it",
+          "IGN Géoplateforme protected-area layers (PatriNat): the line lies in the Parc naturel régional du Queyras and in the Natura 2000 site Rochebrune – Izoard – Vallée de la Cerveyrette (no walker rule); no national park, nature reserve or biotope order",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-28'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk starts by crossing the D902, the Col d’Izoard road, busy with cars, motorbikes and cyclists in summer: keep your dog on a short lead and cross with care, as the board says","Almost all of it is mountain path (T2) up to about 2,490 m, stony in places: keep your dog close and watch its footing","Sheep or cows graze the pastures round the lake in summer, often with protection dogs (patous): keep your dog on a lead and calm and go round the herd","Little shade above the forest and no water on the way: start early on hot days and carry water for your dog"],
+      terrainType: "Mountain path",
+      shadeDescription: "About a third in shade: the first 1.4 km runs through the Bois Noir; above Le Vallon the path crosses open alpine pasture.",
+      terrainDescription: "A gentle high-mountain walk from the lunar screes of the Casse Déserte on the Izoard road, through the Bois Noir with its wind-twisted pines, onto the alpine meadows and up to the Lac de Souliers at about 2,490 m, under the Pic de Rochebrune, and back the same way.",
+      waterDescription: "No drinking water is mapped on the line: carry enough for you and your dog.",
+      dogNotes: "Keep your dog on a lead on the alpine pastures, in the public forests and near any herd: the Queyras park’s communes require it by municipal order, and this walk runs through pasture and forest almost all the way. Cross the D902 at the start with your dog on a short lead. No water on the way: carry enough for your dog.",
+      tips: "Park at the Casse Déserte car park on the D902, 2 km below the Col d’Izoard: 4.8 km there and back, 279 m up and down, about 2 h as the board lists. The Izoard road is closed in winter; go from June to October.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando, Arvieux – Lac de Souliers (Parc naturel régional du Queyras)", url: "https://www.alpesrando.net/trek/17610" },
+        { label: "Hautes-Alpes Rando, Arvieux – Belvédères du lac de Roue: the Queyras park’s dog rule (municipal orders)", url: "https://www.alpesrando.net/trek/19967" },
+        { label: "IGN Géoplateforme, PatriNat protected-area layers (WFS)", url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.807346, lng: 6.736049, label: "Casse Déserte car park, D902 (Col d’Izoard road), the board’s start" },
+      desc: "From the Casse Déserte on the Izoard road through the twisted pines of the Bois Noir and up the alpine meadows to the Lac de Souliers under the Pic de Rochebrune, and back the same way. The board lists 4.8 km there and back, 279 m up and down, 2 h."
+    },
+    'hautes-alpes-lac-des-beraudes': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 3, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Lac des Beraudes”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back. Commune: Névache. Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”). Roads: none, the walk starts on the valley track at the Laval car park. OSM mountain_hiking (T2) 3.7 km of 4.4 km: caution line. Patou label on the Geotrek record. Dog rule: the tourist office’s lead at all times.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Laval – Pont du Moutet – Lac des Béraudes (Névache)",
+      distance: 4.4,
+      elevation: 475,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the Laval car park over the Pont du Moutet and up the zigzag path to the Lac des Béraudes, and back to Laval, as the board publishes it (4.4 km, 475 m up and down, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Laval car park at the head of the Clarée valley above Névache, the board’s start.",
+        "sequence": "Walk a few metres along the stony track up the valley, then leave it on the left for the Pont du Moutet. Cross the bridge and follow the little path along the left bank across the grassy flat to the fork signed Lac des Béraudes. Take the left-hand path: it climbs steeply in zigzags up the grassy slope, over several small streams, to the outflow of the Lac des Béraudes. Come back the same way to Laval.",
+        "switches": "Track up the valley from the Laval car park; left to the Pont du Moutet and over the bridge; path along the left bank to the fork signed Lac des Béraudes; left, steep zigzags up to the lake; back the same way.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Lac des Beraudes (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19679",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lac des Béraudes at the top of the walk (remonet on Mapillary, CC BY-SA 4.0), 5 July 2019, 6 m from the line.",
+        route: "Official 4.4 km there and back from the Laval car park, as the Office de Tourisme des Hautes Vallées publishes it on Hautes-Alpes Rando; the stored line is drawn on the OSM ways along the board’s published line, out and back the same way.",
+        routeNumbers: "No route number: the path signed Lac des Béraudes from the Pont du Moutet, up the zigzags to the lake, then back the same way to Laval.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.4 km there and back, 475 m up and down, 4:00 h, Moyen, between 2,026 m and 2,500 m (Office de Tourisme des Hautes Vallées, Geotrek record 19679 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Lac des Beraudes” (Hautes-Alpes Rando, Geotrek record 19679)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), in the Clarée valley",
+          "Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”)",
+          "Commune de Névache: no municipal or prefectoral order with a dog rule was found online; the Écrins national park is not on the line",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 4,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.7 km of the walk, out and back, is a steep mountain path (T2) climbing 475 m in zigzags: wear proper shoes and give your dog rests and water","Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The lake sits at 2,500 m in a bare stony bowl: turn back in thunderstorms or mist, and expect snow on the path until early summer"],
+      terrainType: "Valley track, then a steep mountain path",
+      shadeDescription: "Almost no shade: open grass slopes and a stony bowl at the top.",
+      terrainDescription: "A short but steep climb from the head of the Clarée valley, across the river at the Pont du Moutet and up a zigzag path over grassy slopes and little streams to the Lac des Béraudes, a turquoise lake in a stony bowl under the Béraudes ridge, the Crête de Moutouze and the Pic de la Moulinière.",
+      waterDescription: "No drinking water is mapped on the line (OSM). The path crosses several small streams on the climb. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. Ibex and birds of prey live round the lake: keep your dog close and quiet.",
+      tips: "Start at the Laval car park at the head of the Clarée valley, above Névache: 4.4 km there and back with 475 m of climb, 4 h as the tourist office lists. Go in July or later, when the snow has gone from the zigzags.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Lac des Beraudes", url: "https://www.alpesrando.net/trek/19679" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "Hautes Vallées tourist office: the Clarée Natura 2000 site", url: "https://www.hautesvallees.com/la-claree/decouvrir/patrimoine-naturel/natura-2000/" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.05937, lng: 6.525537, label: "The Laval car park at the head of the Clarée valley (Névache), the published start" },
+      desc: "A steep climb from the head of the Clarée valley over the Pont du Moutet and up a zigzag path to the turquoise Lac des Béraudes, and back the same way: 4.4 km, 4 h as the Hautes Vallées tourist office lists."
+    },
+    'hautes-alpes-lac-des-chiens': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 3, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Lac des Chiens”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back. Commune: Cervières (Vallée de la Cerveyrette), outside the Écrins national park. Natura 2000 SIC FR9301502 Rochebrune – Izoard – Vallée de la Cerveyrette on a short part of the line. Roads: none. Patou label on the Geotrek record. Dog rule: the tourist office’s lead for the whole walk (Izoard section of its dog page).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Bourget – Lac des Chiens (Cervières)",
+      distance: 3.3,
+      elevation: 163,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the hamlet of Le Bourget along the marsh and up the pasture track to the Lac des Chiens, and back to Le Bourget, as the board publishes it (3.3 km, 163 m up and down, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the hamlet of Le Bourget at the edge of the marsh, above Cervières, the board’s start.",
+        "sequence": "From Le Bourget, at the edge of the marsh, take the path towards the hamlet of Les Hugues. A few metres before the Rif Tord stream, take the path on the right signed for the Lac des Chiens, and follow the pasture track up to the lake. Come back the same way to Le Bourget.",
+        "switches": "Path from Le Bourget along the edge of the marsh towards Les Hugues; right just before the Rif Tord stream, signed Lac des Chiens; pasture track up to the lake; back the same way.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Lac des Chiens (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19820",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel of Saint-Pierre at Le Bourget, at the start of the walk (Pimo69 on Wikimedia Commons, CC BY-SA 4.0), 22 September 2022, 8 m from the line.",
+        route: "Official 3.3 km there and back from Le Bourget, above Cervières, as the Office de Tourisme des Hautes Vallées publishes it on Hautes-Alpes Rando; the stored line is drawn on the OSM ways along the board’s published line, out and back the same way.",
+        routeNumbers: "No route number: the path from Le Bourget towards Les Hugues, then the path signed Lac des Chiens up to the lake, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.3 km there and back, 163 m up and down, 1:30 h, Facile, between 1,874 m and 2,029 m (Office de Tourisme des Hautes Vallées, Geotrek record 19820 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Lac des Chiens” (Hautes-Alpes Rando, Geotrek record 19820)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), and, in its Izoard section, “gardez votre chien en laisse durant toute la balade”",
+          "Natura 2000: part of the line crosses the special area of conservation FR9301502 Rochebrune – Izoard – Vallée de la Cerveyrette",
+          "Commune de Cervières: no municipal or prefectoral order with a dog rule was found online; the commune is outside the Écrins national park",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The walk is open pasture at nearly 2,000 m with no shelter: turn back in thunderstorms and bring a layer even in summer"],
+      terrainType: "Path along the marsh, then a pasture track",
+      shadeDescription: "No shade: open marsh edge and pastures.",
+      terrainDescription: "An easy short walk from Le Bourget, a hamlet of chalets and a chapel high in the Cerveyrette valley above Cervières, along the edge of the Bourget marsh and up a gentle pasture track to the little Lac des Chiens, with wide open views over the valley.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. The marsh at the start is a protected wetland: keep your dog on the path.",
+      tips: "Start at Le Bourget above Cervières, on the road from Briançon towards the Col d’Izoard: 3.3 km there and back with 163 m of climb, 1 h 30 as the tourist office lists. An easy walk for a first day at altitude.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Lac des Chiens", url: "https://www.alpesrando.net/trek/19820" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.874145, lng: 6.772953, label: "The hamlet of Le Bourget, by the marsh, above Cervières, the published start" },
+      desc: "An easy walk from the hamlet of Le Bourget above Cervières along the edge of the marsh and up a pasture track to the little Lac des Chiens, and back the same way: 3.3 km, 1 h 30 as the Hautes Vallées tourist office lists."
+    },
+    'hautes-alpes-clos-raffin': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 3, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Petite boucle de Clos Raffin”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: La Grave (Le Chazelet). Parc national des Écrins: the whole line is in the aire d’adhésion (partner area), not the core, so dogs are allowed (IGN Géoplateforme WFS). Natura 2000 SIC FR9301506 Plateau d’Emparis – Goléon on part of the line. Roads: Rue des Ronfines, a quiet village lane, 340 m (9%). No T2. Dog rule: the tourist office’s lead at all times.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Chazelet – Pont de la Mine – Clos Raffin (La Grave)",
+      distance: 3.6,
+      elevation: 138,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from the car park at Le Chazelet, with its first and last few hundred metres on the same track: over the Pont de la Mine and up to Le Querellé, across to the hamlet of Clos Raffin, and back by the bridge at the foot of the ski lifts, as the board publishes it (3.6 km, 138 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the foot of the village of Le Chazelet, above La Grave, the board’s start.",
+        "sequence": "Walk down towards the village beside the car park. At the first fork don’t go up into the village: take the hairpin on the right towards the foot of the ski lifts. At the second fork stay level on the hillside, then at the next fork go left and cross the torrent at the Pont de la Mine, by an old silver-lead mine. Climb in wide bends to the knoll of Le Querellé, turn sharp left past its alpine farmhouse and walk across the slope to the hamlet of Clos Raffin. Leaving the hamlet, take the path down to the bridge at the foot of the ski lifts and follow the wide track back up to Le Chazelet.",
+        "switches": "Down beside the car park; right at the first fork towards the foot of the lifts; level at the second fork; left and over the torrent at the Pont de la Mine; wide bends up to Le Querellé; sharp left past the farmhouse to Clos Raffin; path down to the bridge at the foot of the lifts; wide track back to Le Chazelet.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Petite boucle de Clos Raffin (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19727",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Meije and the Râteau seen from the hamlet of Clos Raffin, on the walk (Lola Rve on Wikimedia Commons, CC BY-SA 4.0), 2 August 2019, 23 m from the line.",
+        route: "Official loop of 3.6 km from The car park below the village of Le Chazelet (La Grave), as the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal) publishes it; the stored line is drawn on 23 OSM ways along the published line, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "No single route number: the pasture tracks from Le Chazelet over the Pont de la Mine to Le Querellé and the hamlet of Clos Raffin, then back by the bridge at the foot of the ski lifts, as the tourist office describes them.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.6 km loop, 138 m of climb, 1:30 h, Facile, between 1,747 m and 1,854 m (Office de Tourisme des Hautes Vallées, Geotrek record 19727 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Petite boucle de Clos Raffin” (Hautes-Alpes Rando, Geotrek record 19727)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), and dogs are allowed outside the Écrins national park’s core “tant qu’ils sont tenus en laisse”",
+          "Parc national des Écrins: the line is in the aire d’adhésion (IGN Géoplateforme WFS), outside the core, where dogs are banned even on a lead (décret 2009-448, art. 3)",
+          "Natura 2000: part of the line crosses the special area of conservation FR9301506 Plateau d’Emparis – Goléon",
+          "Commune de La Grave: no municipal or prefectoral order with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 2,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The loop crosses open summer pastures where cows and sheep graze, sometimes guarded by patou dogs: keep your dog on a short lead near the herds","The first and last few hundred metres are on Rue des Ronfines, a quiet village lane: keep your dog close"],
+      terrainType: "Village lane and wide pasture tracks",
+      shadeDescription: "Almost no shade: open alpine pastures.",
+      terrainDescription: "A short family loop on wide tracks from Le Chazelet, a mountain village above La Grave, over the torrent at the old Pont de la Mine and up through the first alpine pastures to the restored hamlet of Clos Raffin, with the Meije and its glaciers straight across the valley.",
+      waterDescription: "OSM marks drinking water at the hamlet of Clos Raffin, at about km 2.7. Bring water for your dog too.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. Stay on the tracks: the walk is on the edge of the Écrins national park, and dogs are not allowed in the park’s core zone higher up.",
+      tips: "Start at the car park below Le Chazelet, a few kilometres above La Grave: 3.6 km with 138 m of climb, 1 h 30 as the tourist office lists. Go in the evening for the Meije in the sunset light.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Petite boucle de Clos Raffin", url: "https://www.alpesrando.net/trek/19727" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "Parc national des Écrins: the rules in the core", url: "https://www.ecrins-parcnational.fr/reglementation" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.056301, lng: 6.283, label: "The car park below the village of Le Chazelet (La Grave), the published start" },
+      desc: "A short loop on wide pasture tracks from Le Chazelet above La Grave, over the Pont de la Mine to the restored hamlet of Clos Raffin, facing the Meije: 3.6 km, 1 h 30 as the Hautes Vallées tourist office lists."
+    },
+    'hautes-alpes-forts-dauphin-trois-tetes': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 3, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Fort des Trois Têtes et Fort Dauphin depuis La Vachette”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back. Communes: Val-des-Prés (La Vachette) and Briançon. No national park, nature reserve or Natura 2000 site on the line (IGN Géoplateforme WFS). Roads: none; the walk is all forest track (GR5 and the Via Domitia), starting from the car park beside the N94. No T2. Dog rule: the tourist office’s lead at all times.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Vachette – Bois de l’Infernet – Fort Dauphin – Fort des Trois Têtes (Val-des-Prés, Briançon)",
+      distance: 7.6,
+      elevation: 191,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the car park at La Vachette along the forest track through the Bois de l’Infernet to the Fort Dauphin and the Fort des Trois Têtes, and back to La Vachette, as the board publishes it (7.6 km, 191 m up and down, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park beside the N94 opposite the hamlet of La Vachette, between Briançon and Montgenèvre, the board’s start.",
+        "sequence": "From the car park take the little path into the forest by the old snack bar, along the Vallon stream for about 250 m, to a wide forest track. Turn right on it, waymarked as the GR5 towards Le Fontenil with yellow signs for the Fort des Têtes, and follow it for about 3 km through the Bois de l’Infernet, past the unfinished command post of the Batterie de la Lame, to the Fort Dauphin. Keep on the track past the shooting range to the Fort des Trois Têtes above Briançon. Come back the same way to La Vachette.",
+        "switches": "Path into the forest along the Vallon stream; right on the wide forest track (GR5, signs for the Fort des Têtes); about 3 km through the Bois de l’Infernet past the Batterie de la Lame to the Fort Dauphin; on past the shooting range to the Fort des Trois Têtes; back the same way.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Fort des Trois Têtes et Fort Dauphin depuis La Vachette (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19816",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The walls of the Fort Dauphin above Briançon, on the walk (Pampuco on Wikimedia Commons, CC BY-SA 4.0), 5 July 2024, 9 m from the line.",
+        route: "Official 7.6 km there and back from La Vachette, as the Office de Tourisme des Hautes Vallées publishes it on Hautes-Alpes Rando; the stored line is drawn on the OSM ways along the board’s published line, out and back the same way.",
+        routeNumbers: "The GR5 (red and white waymarks) on the forest track from La Vachette towards Le Fontenil, with the tourist office’s yellow signs for the Fort des Têtes, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.6 km there and back, 191 m up and down, 4:00 h, Moyen, between 1,373 m and 1,463 m (Office de Tourisme des Hautes Vallées, Geotrek record 19816 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Fort des Trois Têtes et Fort Dauphin depuis La Vachette” (Hautes-Alpes Rando, Geotrek record 19816)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), in the Hautes Vallées",
+          "No national park, nature reserve or Natura 2000 site on the line (IGN Géoplateforme WFS)",
+          "Communes de Val-des-Prés and Briançon: no municipal or prefectoral order with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 86,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The track passes the army shooting range by the Fort des Trois Têtes: stay on the track and keep your dog close","The track is shared with mountain bikes, and the car park at the start is beside the busy N94: keep your dog close there"],
+      terrainType: "Wide forest track",
+      shadeDescription: "Mostly in pine and larch forest; the forts at the far end are open.",
+      terrainDescription: "An easy, almost level walk from La Vachette at the foot of the Clarée valley, on a wide forest track through the Bois de l’Infernet to two of Briançon’s 18th-century forts, the Fort Dauphin and the Fort des Trois Têtes (UNESCO World Heritage), with views over the town and the Durance valley.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. Keep your dog close by the shooting range and at the car park beside the N94.",
+      tips: "Start at the car park on the N94 opposite La Vachette: 7.6 km there and back with 191 m of climb, 4 h as the tourist office lists. The forest track stays shady even in summer; take a picnic for the Fort des Trois Têtes.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Fort des Trois Têtes et Fort Dauphin depuis La Vachette", url: "https://www.alpesrando.net/trek/19816" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.917145, lng: 6.676537, label: "The car park beside the N94 opposite the hamlet of La Vachette (Val-des-Prés), the published start" },
+      desc: "An easy walk on a wide forest track from La Vachette through the Bois de l’Infernet to Briançon’s Fort Dauphin and Fort des Trois Têtes, and back the same way: 7.6 km, 4 h as the Hautes Vallées tourist office lists."
+    },
+    'hautes-alpes-laval-drayeres': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 3, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Petite boucle de Laval aux Drayères”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Névache. Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”). Roads: none; the outward leg is the valley’s stony track, the return a riverside path. No T2. The board’s own line makes a 450 m side trip to the Refuge des Drayères and back (declared as a side trip). Dog rule: the tourist office’s lead at all times.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Laval – Refuge des Drayères – Pont du Moutet (Névache)",
+      distance: 6.2,
+      elevation: 171,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Laval car park up the valley track to the Refuge des Drayères and back on the riverside path by the Pont du Moutet, as the board publishes it (6.2 km, 171 m of climb, 2:00 h). The last 450 m to the hut are a side trip walked there and back, as the board’s own line does.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Laval car park at the head of the Clarée valley above Névache, the board’s start.",
+        "sequence": "Follow the main stony track up the valley towards the Refuge des Drayères (the GR de Pays Tour du Mont Thabor), leaving the Pont du Moutet path on your left: that is the way back. After about 3 km, under the Cerces peaks, reach the Refuge des Drayères. Retrace your steps a short way, then leave the track on the right at the sign “Laval par la rive droite” and cross the Clarée on a small footbridge. Follow the little earth path along the river back to the Pont du Moutet and the start.",
+        "switches": "Stony valley track towards the Refuge des Drayères (Tour du Mont Thabor), past the Pont du Moutet path on the left; the Refuge des Drayères; back a short way, then right at “Laval par la rive droite” over the footbridge; riverside path to the Pont du Moutet and Laval.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Petite boucle de Laval aux Drayères (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19895",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The meadows of the upper Clarée under the Cerces peaks, on the walk (remonet on Mapillary, CC BY-SA 4.0), 5 July 2019, 4 m from the line.",
+        route: "Official loop of 6.2 km from The Laval car park at the head of the Clarée valley (Névache), as the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal) publishes it; the stored line is drawn on 23 OSM ways along the published line, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Laval car park, the GR de Pays Tour du Mont Thabor on the outward track to the Refuge des Drayères; back on the path signed “Laval par la rive droite” to the Pont du Moutet and Laval, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.2 km loop, 171 m of climb, 2:00 h, Facile, between 2,026 m and 2,181 m (Office de Tourisme des Hautes Vallées, Geotrek record 19895 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Petite boucle de Laval aux Drayères” (Hautes-Alpes Rando, Geotrek record 19895)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), in the Clarée valley",
+          "Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”)",
+          "Commune de Névache: no municipal or prefectoral order with a dog rule was found online; the Écrins national park is not on the line",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The valley track is shared with mountain bikes: keep your dog close on it"],
+      terrainType: "Stony valley track and riverside path",
+      shadeDescription: "Almost no shade: open meadows with scattered larches.",
+      terrainDescription: "A gentle family loop at the head of the Clarée valley, up the wide stony track through meadows and larches under the Cerces peaks and the Main de Crépin to the Refuge des Drayères, and back down the other bank on a little earth path beside the river.",
+      waterDescription: "OSM marks drinking water by the Refuge des Drayères, at about km 2.9; the hut serves food and drink in summer. The Clarée runs beside the return path.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. Keep your dog out of the river: the banks are fragile in the Natura 2000 site.",
+      tips: "Start at the Laval car park at the head of the Clarée valley, above Névache: 6.2 km with 171 m of climb, 2 h as the tourist office lists. Stop at the Refuge des Drayères for a drink.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Petite boucle de Laval aux Drayères", url: "https://www.alpesrando.net/trek/19895" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "Hautes Vallées tourist office: the Clarée Natura 2000 site", url: "https://www.hautesvallees.com/la-claree/decouvrir/patrimoine-naturel/natura-2000/" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.92,"note":"Out to the Refuge des Drayères and back to the “Laval par la rive droite” sign, as the board’s directions say (“revenir sur vos pas”) and its own line goes."}],
+      startPoint: { lat: 45.05937, lng: 6.525537, label: "The Laval car park at the head of the Clarée valley (Névache), the published start" },
+      desc: "A gentle loop at the head of the Clarée valley up the stony track to the Refuge des Drayères and back on a little path beside the river: 6.2 km, 2 h as the Hautes Vallées tourist office lists."
+    },
+    'hautes-alpes-lacs-long-et-rond': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 4, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Boucle du lac Long et lac Rond des Muandes”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // Owner ruling 30 Nov 2026 (“Yes, board’s line”): the board’s main route, not the alternative return by the right bank its text also mentions. Commune: Névache. Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”). Roads: none; valley track and mountain paths. The board’s own line starts at the Laval information board 210 m up the track from the Laval car park and goes out to the car park and back first; the stored line follows the same line from the car park, the start the board’s text names (“Depuis le parking de Laval”), so the first and last 210 m are the same track (a lollipop). OSM mountain_hiking (T2) 1.9 km of 8.5 km: caution line, with the boulder field above the Lac Rond. Patou label on the Geotrek record. Dog rule: the tourist office’s lead at all times.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Laval – Lac Long – Lac Rond – Torrent de Brune – Refuge des Drayères (Névache)",
+      distance: 8.6,
+      elevation: 443,
+      hours: '4.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from the Laval car park up to the Lac Long and the Lac Rond and down beside the Brune torrent to the Refuge des Drayères, back on the valley track, as the board publishes it (8.6 km, 443 m of climb, 4:30 h). The first and last 210 m, between the car park and the Laval information board, are the same track.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Laval car park at the head of the Clarée valley above Névache, the board’s start.",
+        "sequence": "Follow the wide stony track up the valley (the GR de Pays Tour du Mont Thabor) on the left bank of the Clarée for a little over a kilometre, to the sign for the Lac Long. Leave the track there on the small path to the right: it climbs gradually through the pastures and joins the Riou Sec stream up to the outflow of the Lac Long. Follow the main path along the left side of the lake, then climb again to the Lac Rond at 2,446 m. Carry on for about twenty minutes and cross a field of boulders with care, keeping to the left where the path is faint, then go down to the left to the outflow of the Lac Rond. Take the path on the left along the outflow down to the Brune torrent and follow the GR57 down its left bank, across several wet patches, to the valley floor and the Refuge des Drayères. Join the wide stony track there and follow it back down the valley to Laval.",
+        "switches": "Stony valley track (Tour du Mont Thabor) to the Lac Long sign; right on the small path up through the pastures by the Riou Sec; left side of the Lac Long; up to the Lac Rond; boulder field, keeping left; left down the outflow to the Brune torrent; GR57 down its left bank to the Refuge des Drayères; valley track back to Laval.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Boucle du lac Long et lac Rond des Muandes (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19591",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lac Long in the Clarée valley, on the walk (Berrucomons on Wikimedia Commons, CC BY-SA 3.0), 30 July 2012, 39 m from the line.",
+        route: "Official loop of 8.6 km from The Laval car park at the head of the Clarée valley (Névache), as the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal) publishes it; the stored line is drawn on 13 OSM ways along the published line, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Laval car park, the GR de Pays Tour du Mont Thabor up the valley track, then right on the path signed Lac Long; from the Lac Rond, the GR57 down the left bank of the Brune torrent to the Refuge des Drayères, and the valley track back to Laval, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.6 km loop, 443 m of climb, 4:30 h, Moyen, between 2,027 m and 2,463 m (Office de Tourisme des Hautes Vallées, Geotrek record 19591 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Boucle du lac Long et lac Rond des Muandes” (Hautes-Alpes Rando, Geotrek record 19591)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), in the Clarée valley",
+          "Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”)",
+          "Commune de Névache: no municipal or prefectoral order with a dog rule was found online; the Écrins national park is not on the line",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.9 km is a mountain path (T2), with a field of boulders above the Lac Rond where the path is faint: keep left as the board says, take care on the rocks and help your dog over them","Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The lakes sit at nearly 2,500 m in open stony country: turn back in thunderstorms or mist, and expect snow until early summer"],
+      terrainType: "Valley track and mountain paths, with a boulder field",
+      shadeDescription: "No shade: open pastures, lakes and stony slopes.",
+      terrainDescription: "A classic family loop at the head of the Clarée valley: up through pastures and rhododendrons to two small lakes under the Cerces, the Lac Long and the Lac Rond, across a field of boulders, then down beside the Brune torrent through wet meadows to the Refuge des Drayères and back on the valley track.",
+      waterDescription: "No drinking water is mapped on the line (OSM). The path follows streams and passes two lakes, and the Refuge des Drayères on the way down serves food and drink in summer. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. Stay on the main path: the board asks walkers to keep off the fragile vegetation along this busy route.",
+      tips: "Start at the Laval car park at the head of the Clarée valley, above Névache: 8.6 km with 443 m of climb, 4 h 30 as the tourist office lists. Go from July, when the snow has gone from the boulder field, and stop at the Refuge des Drayères on the way down.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Boucle du lac Long et lac Rond des Muandes", url: "https://www.alpesrando.net/trek/19591" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "Hautes Vallées tourist office: the Clarée Natura 2000 site", url: "https://www.hautesvallees.com/la-claree/decouvrir/patrimoine-naturel/natura-2000/" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.059346, lng: 6.525572, label: "The Laval car park at the head of the Clarée valley (Névache), the published start" },
+      desc: "A loop from the head of the Clarée valley up through pastures to the Lac Long and the Lac Rond, then down beside the Brune torrent to the Refuge des Drayères and back on the valley track: 8.6 km, 4 h 30 as the Hautes Vallées tourist office lists."
+    },
+    'hautes-alpes-lac-lavoir': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 4, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Lac Lavoir”, drawn on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // Owner ruling 30 Nov 2026 (“Yes, board’s line”): where the board’s text says two paths above the torrent both lead to the Prat du Plan footbridge, the stored line takes the one the board’s own line draws. Geotrek “Aller-retour”: the published distance, climb and time already include the way back. Commune: Névache (Vallée Étroite). Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”). Roads: 370 m of unclassified lane through the hamlet at the start (3%). OSM mountain_hiking (T2) 2.5 km of 11.1 km: caution line. Patou label on the Geotrek record. Dog rule: the tourist office’s lead at all times.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Granges de la Vallée Étroite – Maison des Chamois – Prat du Plan – Lac Lavoir (Névache)",
+      distance: 11.2,
+      elevation: 544,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the Granges de la Vallée Étroite up the valley track and past the Maison des Chamois to the Lac Lavoir, and back to the hamlet, as the board publishes it (11.2 km, 544 m up and down, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Granges de la Vallée Étroite, the hamlet at the foot of the valley, the board’s start.",
+        "sequence": "Take the wide track through the hamlet of the Granges de la Vallée Étroite: it is the route of the GR57 and the GR5. Follow it for about 2 km to a fork and go left towards the Mont Thabor and the Maison des Chamois, which you can see above (the right-hand track goes to the Col de la Vallée Étroite). Climb steeply to the Maison des Chamois. At the junction by the house keep on the wide track that passes just in front of it and runs along the torrent; two paths run above the torrent here and both lead to the Prat du Plan footbridge. Don’t cross the footbridge: take the small path on the left just before it and make the last climb on the right bank of the torrent to the outflow of the Lac Lavoir. Come back the same way.",
+        "switches": "Wide track through the hamlet (GR57 and GR5) for about 2 km; left at the fork towards the Mont Thabor and the Maison des Chamois; steep climb to the house; wide track past its front along the torrent to the Prat du Plan footbridge; small path on the left just before the bridge, up the right bank to the Lac Lavoir; back the same way.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Lac Lavoir (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19695",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel of San Giacomo at the Granges de la Vallée Étroite, at the start of the walk (Martj9 on Wikimedia Commons, CC BY-SA 4.0), 16 June 2024, 43 m from the line.",
+        route: "Official 11.2 km there and back from the Granges de la Vallée Étroite, as the Office de Tourisme des Hautes Vallées publishes it on Hautes-Alpes Rando; the stored line is drawn on the OSM ways along the board’s published line, out and back the same way.",
+        routeNumbers: "From the Granges de la Vallée Étroite, the GR57 and GR5 track for about 2 km, then left towards the Mont Thabor and the Maison des Chamois; on to the Prat du Plan footbridge and left on the small path up to the Lac Lavoir, then back the same way, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.2 km there and back, 544 m up and down, 4:00 h, Moyen, between 1,758 m and 2,283 m (Office de Tourisme des Hautes Vallées, Geotrek record 19695 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Lac Lavoir” (Hautes-Alpes Rando, Geotrek record 19695)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), in the Clarée valley and the Vallée Étroite",
+          "Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”)",
+          "Commune de Névache: no municipal or prefectoral order with a dog rule was found online; the Écrins national park is not on the line",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 22,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.5 km of the walk, out and back, is a mountain path (T2), with a steep climb to the Maison des Chamois: wear proper shoes and give your dog rests and water","Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The track through the hamlet is shared with cars and mountain bikes: keep your dog close there"],
+      terrainType: "Valley track, then a mountain path",
+      shadeDescription: "Some shade in the larch woods on the valley floor; the climb to the Maison des Chamois and the lake are open.",
+      terrainDescription: "A walk up the Vallée Étroite, once Italian and still with Italian-style hamlets, from the Granges along the valley track and up past the Maison des Chamois beside the torrent to the Lac Lavoir, a small lake at the foot of the Mont Thabor facing the Petit and Grand Séru.",
+      waterDescription: "OSM marks drinking water in the hamlet of the Granges de la Vallée Étroite, at about km 0.2. The path follows the torrent above the Maison des Chamois. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. Chamois and marmots live round the lake: keep your dog close and quiet.",
+      tips: "Start at the car park of the Granges de la Vallée Étroite: 11.2 km there and back with 544 m of climb, 4 h as the tourist office lists. Fill your bottle at the fountain in the hamlet before you set off.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Lac Lavoir", url: "https://www.alpesrando.net/trek/19695" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "Hautes Vallées tourist office: the Clarée Natura 2000 site", url: "https://www.hautesvallees.com/la-claree/decouvrir/patrimoine-naturel/natura-2000/" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.069166, lng: 6.625402, label: "The car park at the Granges de la Vallée Étroite (Névache), the published start" },
+      desc: "A walk from the Italian-style hamlet of the Granges de la Vallée Étroite up the valley track and past the Maison des Chamois to the Lac Lavoir at the foot of the Mont Thabor, and back the same way: 11.2 km, 4 h as the Hautes Vallées tourist office lists."
+    },
+    'lanzo-balme-lago-afframont': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 6, Turin valleys; photo holds cleared on 30 November).
+      // Turismo Torino e Provincia on Outdooractive: “BALME Lago Afframont dal Villaggio Albaron”, drawn on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Balme (no commune dog rule found online: national rule). No park or Natura 2000 site. Roads: none; about 140 m of track and the rest path. OSM tags the whole path hiking (T1), but the board says the climb is steady and sustained all the way: steepness caution. Cows and goats graze the alp below the lake in summer. Out-and-back, as the board publishes it (6 km is the whole walk). Photo cleared by the 30 Nov Commons hunt (the lake shore is 17 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villaggio Albaron – Lago Afframont (Balme, Valli di Lanzo)",
+      distance: 6,
+      elevation: 597,
+      hours: '2.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way from Villaggio Albaron in Balme, up through beech wood and pastures to Lake Afframont, as the board publishes it (6 km in all, 597 m up, 2:55 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park in the big square opposite the Pian della Mussa bottling plant, where you turn left over the first bridge into Balme, and walk into Villaggio Albaron. The path starts to the left of the large building of the Albaron di Savoia restaurant.",
+        "sequence": "Take the wide path to the left of the restaurant building; after about 100 m turn left, cross a small stream and take the path on the right. After a small clearing the path enters a beech wood and starts to climb steadily, past the carved wooden figures of “L’agguato dei Briganti”. Higher up, ford a stream to the left, pass Alpe Roc Piat and climb through rhododendrons to the flat pasture of Alpe Pian Ciavanna and its old lake bed. A last steep pull leads to an alp and, just beyond, Lake Afframont. Come back the same way.",
+        "switches": "Wide path left of the Albaron di Savoia building; left after 100 m, over the stream, then right; beech wood and the wooden brigand figures; ford to the left; Alpe Roc Piat; Alpe Pian Ciavanna; last steep climb past the alp to Lake Afframont; back the same way.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, BALME Lago Afframont dal Villaggio Albaron (route description)",
+            "url": "https://www.outdooractive.com/it/r/805592692",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Lake Afframont, the end of the walk (Bort 83 at Italian Wikipedia on Wikimedia Commons, CC BY-SA 3.0), uploaded 29 March 2011 (summer scene), 17 m from the line.",
+        route: "Official 6 km there and back from Villaggio Albaron, Balme, as Turismo Torino e Provincia publishes it on Outdooractive (597 m up and down, 2:55 h); the stored line is drawn on the OSM ways along the board’s published line, out and back.",
+        routeNumbers: "From Villaggio Albaron in Balme, take the path left of the Albaron di Savoia restaurant building up through the beech wood, past Alpe Roc Piat and Alpe Pian Ciavanna to Lake Afframont, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km there and back, 597 m up and 597 m down, 2:55 h (Turismo Torino e Provincia, Outdooractive); from 1,406 m at Villaggio Albaron to 1,997 m at the lake."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, BALME Lago Afframont dal Villaggio Albaron (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Balme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte layers, checked 30 Nov 2026)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 43,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The climb is steady and steep the whole way up: take it slowly with older or short-legged dogs","You ford a small stream on the way up: it can run higher after rain or snowmelt","Cows and goats graze the alp just below the lake in summer: keep your dog on a short lead past them"],
+      terrainType: "Mountain path",
+      shadeDescription: "Shaded in the beech and larch wood at first; the upper half through rhododendrons and pastures is open.",
+      terrainDescription: "A short but steady climb from Balme, at the head of the Valli di Lanzo, through a beech wood with old carved wooden figures, past summer alps and the boggy flat of Alpe Pian Ciavanna, to Lake Afframont: a small triangular lake held by a moraine and ringed by rock spurs.",
+      waterDescription: "No drinking water is mapped on the route and there is nowhere to buy food or drink on the way, as the board warns: carry enough for you and your dog. The stream crossings and the lake are there for your dog to drink.",
+      dogNotes: "Balme publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Keep your dog close near the grazing cows and goats at the alp below the lake.",
+      tips: "Start in Villaggio Albaron, Balme: 6 km there and back and 597 m up, about 3 hours, as the board lists. Bus 188 from Ceres reaches Balme. A path goes right round the lake.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, BALME Lago Afframont dal Villaggio Albaron", url: "https://www.outdooractive.com/it/r/805592692" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.30166, lng: 7.223567, label: "The Albaron di Savoia restaurant building, Villaggio Albaron, Balme, the published start" },
+      desc: "A steady climb from Balme through beech wood, rhododendrons and summer pastures to Lake Afframont, a small moraine lake under rocky peaks, and back the same way. The board lists 6 km and 597 m up."
+    },
+    'valsangone-selvaggio-bagagera': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 6, Turin valleys; photo holds cleared on 30 November).
+      // Turismo Torino e Provincia on Outdooractive: “Unspoiled woods and ancient hamlets in Valsangone - Selvaggio Loop - Bagaggera”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Giaveno, Valgioie and Coazze (no commune dog rule found online: national rule). No park or Natura 2000 site. Roads: about 1.6 km of hamlet lanes (17%: Via Trieste, Borgata Selvaggio Rio); no tertiary or bigger road. About 480 m of T2 (OSM mountain_hiking): caution line. Loop with the board’s own short turn into Borgata Bagagera, declared in sideTrips. Photo cleared by the 30 Nov Commons hunt (the Selvaggio sanctuary is 19 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Selvaggio – Pian Aschiero – Bagagera (Giaveno, Val Sangone)",
+      distance: 9,
+      elevation: 426,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Santuario di Selvaggio up through the woods to Pian Aschiero and Borgata Bagagera and back down by Case Bronzino, as the board publishes it (9 km, 426 m up, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Santuario di Selvaggio above Giaveno; you can park nearby, and bus 253 from Giaveno stops here.",
+        "sequence": "Facing the sanctuary, take the road on the right through Borgata Selvaggio Sopra. At the end of the houses take the steeper path up on the right to the Prese Colonnello. After a short dirt lane, follow the signs for Prese Franca and Pian Aschiero, where Giaveno, Valgioie and Coazze meet by a wayside shrine. From Pian Aschiero follow the signs for Bagagera, a well-kept hamlet with a late-18th-century frescoed shrine and a village oven. Carry on east towards Tortorello; just before it, turn right down a dirt lane to Case Bronzino, then on to the Prese Colonnello and down the winding lane (Via Trieste) to the start.",
+        "switches": "Road right of the sanctuary through Selvaggio Sopra; path up right to the Prese Colonnello; dirt lane, then signs for Prese Franca and Pian Aschiero; signs for Bagagera; east towards Tortorello; right down to Case Bronzino; Prese Colonnello; winding Via Trieste down to the sanctuary.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, Unspoiled woods and ancient hamlets in Valsangone - Selvaggio Loop - Bagaggera (route description)",
+            "url": "https://www.outdooractive.com/it/r/804249912",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Santuario di Selvaggio, where the loop starts and ends (K.Weise on Wikimedia Commons, CC BY-SA 4.0), 6 May 2016, 19 m from the line.",
+        route: "Official loop of 9 km from The Santuario di Selvaggio (Nostra Signora di Lourdes), Giaveno, as Turismo Torino e Provincia on Outdooractive publishes it; the stored line is drawn on 23 OSM ways along the published line, 9.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Santuario di Selvaggio, through Selvaggio Sopra and up to the Prese Colonnello, then by the signs for Prese Franca, Pian Aschiero and Bagagera, east towards Tortorello, down by Case Bronzino and back by the Prese Colonnello and Via Trieste.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9 km, 426 m up and 426 m down, 3:30 h (Turismo Torino e Provincia, Outdooractive); from 670 m to 1,105 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, Unspoiled woods and ancient hamlets in Valsangone - Selvaggio Loop - Bagaggera (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Giaveno, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte layers, checked 30 Nov 2026)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 82,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The loop starts and ends on quiet hamlet lanes (Via Trieste): keep your dog close for cars","A short stretch of mountain path (T2) above the Prese Colonnello: watch your dog’s footing on roots and stones"],
+      terrainType: "Woodland path, track and hamlet lanes",
+      shadeDescription: "Mostly in chestnut and beech woods; the hamlets and Pian Aschiero are open.",
+      terrainDescription: "A quiet loop in the woods above Giaveno, past old hamlets mostly swallowed by the trees, to Pian Aschiero where three communes meet, and through Borgata Bagagera, kept up by its owners, with a frescoed wayside shrine from the late 1700s and the village bread oven. The board says it is lovely in autumn and winter too.",
+      waterDescription: "OSM maps two drinking-water points on the loop, at about km 2 and km 4. Carry water anyway, with a bowl for your dog.",
+      dogNotes: "Giaveno publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the Santuario di Selvaggio: 9 km and 426 m up, about 3½ hours, as the board lists. Bus 511 runs from Turin to Giaveno and bus 253 on to Selvaggio, about hourly.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, Unspoiled woods and ancient hamlets in Valsangone - Selvaggio Loop - Bagaggera", url: "https://www.outdooractive.com/it/r/804249912" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.73,"note":"Into Borgata Bagagera and back to the path: the board’s directions go through the hamlet, and its own line turns there."}],
+      startPoint: { lat: 45.0555, lng: 7.318174, label: "The Santuario di Selvaggio (Nostra Signora di Lourdes), Giaveno, the published start" },
+      desc: "A woodland loop above Giaveno from the twin-towered Selvaggio sanctuary, past old hamlets to Pian Aschiero and Borgata Bagagera, with its frescoed shrine and village oven. The board lists 9 km and 426 m up."
+    },
+    'valsusa-villar-focchiardo-pian-dell-orso': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 6, Turin valleys; photo holds cleared on 30 November).
+      // Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive: “VILLAR FOCCHIARDO - Pian dell’Orso”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Villar Focchiardo (no commune dog rule found online). Most of the line is in the Orsiera-Rocciavrè natural park and its ZSC/ZPS: Alpi Cozie regulation art. 23, dogs on a lead. Roads: none; about 20 m of track, the rest path. About 3.2 km of T2 (OSM mountain_hiking), T2 on the board too: caution line. Out-and-back, as the board publishes it (4 km is the whole walk). Photo cleared by the 30 Nov Commons hunt (the Madonna della Neve chapel is 20 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alpe Fumavecchia – Pian dell’Orso (Villar Focchiardo, Val di Susa)",
+      distance: 4,
+      elevation: 434,
+      hours: '2.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way from Alpe Fumavecchia Inferiore on the Sentiero dei Franchi to the chapel on Pian dell’Orso, as the board publishes it (4 km in all, 434 m up, 2:05 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up from Villar Focchiardo on the narrow, winding road towards the Certosa di Montebenedetto, carry on past the Certosa turn until the road turns to gravel, and follow it to Alpe Fumavecchia Inferiore, where you park.",
+        "sequence": "Take the Sentiero dei Franchi (wooden signs) from the alp. The path climbs very gently at first, then more steeply right below the chapel of Pian dell’Orso, and comes out on the wide, open grassy col with the Madonna della Neve chapel and views over the Susa and Sangone valleys. Come back the same way.",
+        "switches": "Sentiero dei Franchi from Alpe Fumavecchia Inferiore (wooden signs); gentle start; steeper climb below the chapel; Pian dell’Orso and the Madonna della Neve chapel; back the same way.",
+        "sources": [
+          {
+            "label": "Val Susa Outdoor (Turismo Torino e Provincia), VILLAR FOCCHIARDO - Pian dell’Orso (route description)",
+            "url": "https://www.outdooractive.com/it/r/808971309",
+            "authority": "Val Susa Outdoor (Turismo Torino e Provincia)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Madonna della Neve chapel on Pian dell’Orso, the end of the walk (Elio Pallard on Wikimedia Commons, CC BY-SA 4.0), 13 September 2012, 20 m from the line.",
+        route: "Official 4 km there and back from Alpe Fumavecchia Inferiore, as Val Susa Outdoor (Turismo Torino e Provincia) publishes it on Outdooractive (434 m up and down, 2:05 h); the stored line is drawn on the OSM ways along the board’s published line, out and back.",
+        routeNumbers: "The Sentiero dei Franchi (wooden signs) from Alpe Fumavecchia Inferiore up to the Madonna della Neve chapel on Pian dell’Orso, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4 km there and back, 434 m up and 434 m down, 2:05 h (Val Susa Outdoor, Turismo Torino e Provincia, Outdooractive); from 1,428 m at Alpe Fumavecchia to 1,862 m at Pian dell’Orso."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val Susa Outdoor (Turismo Torino e Provincia), VILLAR FOCCHIARDO - Pian dell’Orso (its Outdooractive tour)",
+          "The Orsiera-Rocciavrè natural park (and its ZSC/ZPS IT1110006) is run by the Alpi Cozie protected-areas authority, whose regulation (art. 23) allows dogs of any breed only on a lead",
+          "No dog rule found online for the Comune di Villar Focchiardo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Mountain path (T2), steeper just below the chapel: watch your dog’s footing on loose stones","The access road above the Certosa is narrow, winding and partly gravel: drive slowly"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly in larch and mixed wood on the way up; Pian dell’Orso itself is open grassland.",
+      terrainDescription: "A short climb in the Orsiera-Rocciavrè park on the old Sentiero dei Franchi, gentle at first and steeper at the end, to Pian dell’Orso: a wide, open grassy col with a recently restored chapel and a broad view over the Susa and Sangone valleys.",
+      waterDescription: "OSM maps the Fontana del Vallone a couple of hundred metres from the start. There is no water higher up: carry enough for you and your dog.",
+      dogNotes: "Keep your dog on a lead: most of the walk is in the Orsiera-Rocciavrè park, where the Alpi Cozie parks regulation allows dogs only on a lead.",
+      tips: "Start at Alpe Fumavecchia Inferiore, above Villar Focchiardo: 4 km there and back and 434 m up, about 2 hours, as the board lists. The drive up is long and narrow; the walk itself is short.",
+      sourceLinks: [
+        { label: "Val Susa Outdoor (Turismo Torino e Provincia), VILLAR FOCCHIARDO - Pian dell’Orso", url: "https://www.outdooractive.com/it/r/808971309" },
+        { label: "Ente di gestione delle aree protette delle Alpi Cozie, Regolamento delle aree protette (art. 23, dogs on a lead)", url: "https://www.servizipubblicaamministrazione.it/venere_storico_2/prcrsr597/Data/Allegati/PRAS-2021-00024-A1.PDF" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.088715, lng: 7.203823, label: "Alpe Fumavecchia Inferiore, Villar Focchiardo, the published start" },
+      desc: "A short climb in the Orsiera-Rocciavrè park on the Sentiero dei Franchi from Alpe Fumavecchia to Pian dell’Orso, a wide grassy col with a little chapel and views over the Susa Valley, and back the same way. The board lists 4 km and 434 m up."
+    },
+    'valsusa-condove-sentiero-dei-morti': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 6, Turin valleys; photo holds cleared on 30 November).
+      // Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive: “CONDOVE - Il Sentiero dei Morti”, drawn on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Condove (no commune dog rule found online: national rule). No park or Natura 2000 site. Roads: about 1 km of hamlet lanes (12%: Via Roma at Lajetto and short unclassified links); no tertiary or bigger road. About 210 m of T2 (OSM mountain_hiking), T2 on the board: caution line. A lollipop: the stem between Mocchie and Bonaudi is walked out and back, as the board describes, plus its own short turn at Lajetto, declared in sideTrips. Photo cleared by the 30 Nov Commons hunt (the San Vito church at Lajetto is 12 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mocchie – Camporossetto – Lajetto – Sigliodo (Condove, Val di Susa)",
+      distance: 8.7,
+      elevation: 351,
+      hours: '3.08',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Mocchie through Camporossetto, Lajetto and Sigliodo, with the stretch between Mocchie and Bonaudi walked out and back, as the board publishes it (8.7 km, 351 m up, 3:05 h). The name comes from the old use of the path to carry the dead from Lajetto down to Mocchie.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the roundabout on the SS24 at Condove by the Gravio picnic area, follow the signs for Mocchie all the way up and park in the square in front of the San Saturnino church.",
+        "sequence": "From Mocchie take the mule track through chestnut woods to the hamlets of Bonaudi and Camporossetto, with its fine San Martino chapel. Carry on, gently downhill through beech and downy-oak woods, to Lajetto and its pink church of San Vito. From there head to the Lajetto cemetery, with its blunt inscription “Oggi a me, domani a te”, and go down through the woods to Sigliodo, where the most open stretch begins, a balcony over the lower Susa Valley and the Sacra di San Michele. Reach Bonaudi again and walk the outward path back to Mocchie.",
+        "switches": "Mule track from Mocchie to Bonaudi and Camporossetto (San Martino chapel); gently down through the woods to Lajetto; Lajetto cemetery; down through the woods to Sigliodo; balcony path over the valley to Bonaudi; outward path back to Mocchie.",
+        "sources": [
+          {
+            "label": "Val Susa Outdoor (Turismo Torino e Provincia), CONDOVE - Il Sentiero dei Morti (route description)",
+            "url": "https://www.outdooractive.com/it/r/809220002",
+            "authority": "Val Susa Outdoor (Turismo Torino e Provincia)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The church of San Vito at Lajetto, halfway round the loop (Pmk58 on Wikimedia Commons, CC0), 16 July 2024, 12 m from the line.",
+        route: "Official loop of 8.7 km from The church square of San Saturnino, Mocchie (Condove), as Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive publishes it; the stored line is drawn on 29 OSM ways along the published line, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the San Saturnino church in Mocchie, the mule track to Bonaudi and Camporossetto, on to Lajetto and its cemetery, down to Sigliodo and along the balcony path back to Bonaudi, then the outward path to Mocchie.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.7 km, 351 m up and 351 m down, 3:05 h (Val Susa Outdoor, Turismo Torino e Provincia, Outdooractive); from 791 m to 1,048 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val Susa Outdoor (Turismo Torino e Provincia), CONDOVE - Il Sentiero dei Morti (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Condove, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte layers, checked 30 Nov 2026)",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Short stretches on hamlet lanes at Lajetto: keep your dog close for cars","Mule track and woodland path (T2 in places): watch your dog’s footing on stones and roots"],
+      terrainType: "Mule track and woodland path",
+      shadeDescription: "Mostly in chestnut, beech and downy-oak woods; the balcony stretch after Sigliodo and the hamlets are open.",
+      terrainDescription: "An old mule track above Condove that once carried the dead of Lajetto down to Mocchie for burial: through chestnut woods and stone hamlets with chapels, to Lajetto and its painted church, then along an open balcony over the lower Susa Valley facing the Sacra di San Michele.",
+      waterDescription: "OSM maps several drinking-water points: at Mocchie by the start, at about km 2.4 and km 4.3 near Lajetto, and at about km 7.6 on the way back.",
+      dogNotes: "Condove publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at the San Saturnino church in Mocchie: 8.7 km and 351 m up, about 3 hours, as the board lists. Below 1,050 m and mostly in the woods, it is a good walk in spring, autumn and mild winter days.",
+      sourceLinks: [
+        { label: "Val Susa Outdoor (Turismo Torino e Provincia), CONDOVE - Il Sentiero dei Morti", url: "https://www.outdooractive.com/it/r/809220002" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.13,"note":"Into Lajetto by the San Vito church and back to the path: the board’s directions go through the village, and its own line turns there."}],
+      startPoint: { lat: 45.136071, lng: 7.291479, label: "The church square of San Saturnino, Mocchie (Condove), the published start" },
+      desc: "An old mule track above Condove through chestnut woods and stone hamlets to Lajetto and its painted church, then back along an open balcony over the lower Susa Valley. The board lists 8.7 km and 351 m up."
+    },
+    'valsusa-villar-dora-gir-dla-seja': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 6, Turin valleys; photo holds cleared on 30 November).
+      // Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive: “VILLAR DORA - Il Gir d’la Seja (Anello della Seja)”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Villar Dora (no commune dog rule found online: national rule). No park or Natura 2000 site. Roads: about 420 m of hamlet lane (13%, Via Calliero); no tertiary or bigger road. About 1.4 km of T2 (OSM mountain_hiking), T2 on the board, with a short rocky step: caution line. A clean loop. Photo cleared by the 30 Nov Commons hunt (Torre del Colle is 13 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Piazza del Rio – Collina della Seja – San Pancrazio (Villar Dora, Val di Susa)",
+      distance: 3.2,
+      elevation: 198,
+      hours: '1.25',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop round the Collina della Seja (560 m) from Piazza del Rio in Villar Dora, opened in 2003 by the village sports club, as the board publishes it (3.2 km, 198 m up, 1:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Piazza del Rio in Villar Dora (a few parking spaces), reached from the SS24 by the SP198 towards the centre of Villar Dora.",
+        "sequence": "Follow the lane to the old houses of Borgata Calliero, go through them and into the chestnut wood. At the foot of a rocky stretch, climb over it to the ridge of the hill, a short stretch of red rocks with a view of Monte Musinè, near the medieval Torre del Colle. Carry straight on along the track; past the boards about the “Ballo delle Masche” bear left, and soon reach the San Pancrazio chapel. Turn right and follow the woodland path back down into Villar Dora.",
+        "switches": "Lane to Borgata Calliero; into the chestnut wood; over the rocky stretch to the ridge and the red rocks by Torre del Colle; straight on along the track; left after the “Ballo delle Masche” boards; San Pancrazio chapel; right, woodland path down to Villar Dora.",
+        "sources": [
+          {
+            "label": "Val Susa Outdoor (Turismo Torino e Provincia), VILLAR DORA - Il Gir d’la Seja (Anello della Seja) (route description)",
+            "url": "https://www.outdooractive.com/it/r/810104447",
+            "authority": "Val Susa Outdoor (Turismo Torino e Provincia)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The medieval Torre del Colle on the Seja hill, with the Sacra di San Michele behind (Dario Prodan Istriano on Wikimedia Commons, CC BY-SA 4.0), 1 September 2023, 13 m from the line.",
+        route: "Official loop of 3.2 km from Piazza del Rio, Villar Dora, as Val Susa Outdoor (Turismo Torino e Provincia) on Outdooractive publishes it; the stored line is drawn on 17 OSM ways along the published line, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Piazza del Rio through Borgata Calliero into the chestnut wood, up over the rocky stretch to the ridge by Torre del Colle, along the track and left after the “Ballo delle Masche” boards to the San Pancrazio chapel, then right on the woodland path back to Villar Dora.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.2 km, 198 m up and 198 m down, 1:15 h (Val Susa Outdoor, Turismo Torino e Provincia, Outdooractive); from 364 m to 561 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val Susa Outdoor (Turismo Torino e Provincia), VILLAR DORA - Il Gir d’la Seja (Anello della Seja) (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Villar Dora, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte layers, checked 30 Nov 2026)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["A short rocky stretch below the ridge (T2): help your dog over it and watch its footing","The loop starts on a quiet hamlet lane (Via Calliero): keep your dog close for cars"],
+      terrainType: "Woodland path, track and hamlet lane",
+      shadeDescription: "Mostly in chestnut, ash and acacia woods; the ridge by the red rocks is open.",
+      terrainDescription: "A short loop with gentle ups and downs round the Collina della Seja above Villar Dora, in chestnut, ash and acacia woods, with views of the Sacra di San Michele, the Rocciamelone, the lower Susa Valley and Rocca Sella, past the medieval Torre del Colle and the San Pancrazio chapel.",
+      waterDescription: "OSM maps drinking water near the start in Villar Dora and at about km 1.9 and km 2.1 on the way back.",
+      dogNotes: "Villar Dora publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start in Piazza del Rio, Villar Dora: 3.2 km and 198 m up, about 1¼ hours, as the board lists. Low and mostly wooded, the board calls it ideal in winter too.",
+      sourceLinks: [
+        { label: "Val Susa Outdoor (Turismo Torino e Provincia), VILLAR DORA - Il Gir d’la Seja (Anello della Seja)", url: "https://www.outdooractive.com/it/r/810104447" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.118342, lng: 7.38092, label: "Piazza del Rio, Villar Dora, the published start" },
+      desc: "A short loop round the wooded Seja hill above Villar Dora, past the medieval Torre del Colle and the San Pancrazio chapel, with views of the Sacra di San Michele. The board lists 3.2 km and 198 m up."
+    },
+    'valsangone-sentiero-antica-frontiera': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Piedmont batch 6, Turin valleys; photo holds cleared on 30 November).
+      // Turismo Torino e Provincia on Outdooractive: “Valsangone - Il Sentiero dell’Antica Frontiera - Giaveno”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Giaveno (no commune dog rule found online: national rule); the ridge stretch to the Colle Ceresera touches the Val Chisone side. No park or Natura 2000 site. Roads: none; about 3.8 km of track (dirt and logging roads) and the rest path. About 3.6 km of T2 (OSM mountain_hiking): caution line. Loop with the board’s own short turn near Borgata Merlera, declared in sideTrips. The board warns against entering the old gold-mine gallery near Borgata Giai. Photo cleared by the 30 Nov Commons hunt (the Colle del Besso is on the line).
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Prese Franza – Colle del Besso – Colle Ceresera – Merlera (Giaveno, Val Sangone)",
+      distance: 12.9,
+      elevation: 673,
+      hours: '4.67',
+      routeShape: 'loop',
+      routeShapeNote: "A loop round the head of the Romarolo valley from Prese Franza above Giaveno, over the Colle del Besso and the Colle Ceresera and back by Borgata Merlera and Borgata Budin, as the board publishes it (12.9 km, 673 m up, 4:40 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive from Giaveno following the signs for Ruata Sangone, Monterossino, Fusero and finally Borgata Tora; start at Prese Franza (1,018 m), a little above Tora. There is no bus.",
+        "sequence": "From Prese Franza climb the slope on the right bank of the Rio del Parco on path 407 to the faint Colle dell’Asino Superiore (1,235 m). Turn left on path 408 to the Colle del Besso (1,466 m), with the remains of 17th-century French trenches. From the col follow a dirt road on the Val Chisone side to the Colle Ceresera (1,310 m). Back in the Romarolo valley, turn left on path 450, level to the Balma du Roc Galur and down to the Colle di Ste (1,250 m) and the Cara dei Monti della Resta, then left again on a logging road down to Borgata Merlera (885 m). Take path 406 up the left side of the Romarolo, meet the old Bealera di Barbet channel, now a path, and follow it right to Borgata Budin (920 m); a dirt road leads back to Prese Franza.",
+        "switches": "Path 407 from Prese Franza to the Colle dell’Asino Superiore; left on path 408 to the Colle del Besso; dirt road on the Val Chisone side to the Colle Ceresera; left on path 450 to the Balma du Roc Galur and the Colle di Ste; left on the logging road down to Borgata Merlera; path 406 up to the Bealera di Barbet; right along it to Borgata Budin; dirt road back to Prese Franza.",
+        "sources": [
+          {
+            "label": "Turismo Torino e Provincia, Valsangone - Il Sentiero dell’Antica Frontiera - Giaveno (route description)",
+            "url": "https://www.outdooractive.com/it/r/804342468",
+            "authority": "Turismo Torino e Provincia",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The grassy saddle of the Colle del Besso, the high point of the loop (F Ceragioli on Wikimedia Commons, CC BY-SA 4.0), 20 May 2020, 0 m from the line.",
+        route: "Official loop of 12.9 km from Prese Franza, above Borgata Tora (Giaveno), as Turismo Torino e Provincia on Outdooractive publishes it; the stored line is drawn on 19 OSM ways along the published line, 12.9 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Paths 407 and 408 from Prese Franza to the Colle del Besso, the dirt road to the Colle Ceresera, path 450 to the Colle di Ste, the logging road down to Borgata Merlera, path 406 and the Bealera di Barbet to Borgata Budin, and the dirt road back to Prese Franza.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 12.9 km, 673 m up and 673 m down, 4:40 h (Turismo Torino e Provincia, Outdooractive); from 848 m to 1,463 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Torino e Provincia, Valsangone - Il Sentiero dell’Antica Frontiera - Giaveno (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Giaveno, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (CSI Piemonte layers, checked 30 Nov 2026)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 93,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Do not let your dog into the old gold-mine gallery near Borgata Giai: a deep, flooded shaft lies a few metres inside, as the board warns","Long stretches of mountain path (T2): watch your dog’s footing on stones and roots","Logging roads may carry forestry vehicles: keep your dog close when you hear one"],
+      terrainType: "Mountain path and dirt roads",
+      shadeDescription: "Mostly in beech and mixed woods; the Colle del Besso and the ridge to the Colle Ceresera are open.",
+      terrainDescription: "A long loop round the head of the Romarolo valley above Giaveno, up to the Colle del Besso, where the remains of 17th-century French trenches recall the border between the Kingdom of France and Savoy from 1631 to 1713, along the ridge to the Colle Ceresera and back down through quiet hamlets past the traces of a failed 1920s gold rush.",
+      waterDescription: "OSM maps one spring on the line, at about km 3.3. Carry enough water for the whole loop, with a bowl for your dog.",
+      dogNotes: "Giaveno publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Prese Franza, above Borgata Tora: 12.9 km and 673 m up, about 4¾ hours, as the board lists. The trattoria at Tora is the board author’s tip for afterwards.",
+      sourceLinks: [
+        { label: "Turismo Torino e Provincia, Valsangone - Il Sentiero dell’Antica Frontiera - Giaveno", url: "https://www.outdooractive.com/it/r/804342468" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte (CSI Piemonte geoserver), protected areas and Natura 2000 layers (WFS)", url: "https://gisserver.territorio.csi.it/geoserver/decsiraogc_aree_protette/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":10.29,"note":"A short turn by the Rio Romarolo near Borgata Merlera and back: the board’s own line turns there."}],
+      startPoint: { lat: 45.008672, lng: 7.302775, label: "Prese Franza, above Borgata Tora (Giaveno), the published start" },
+      desc: "A long loop above Giaveno up to the Colle del Besso, with the traces of 17th-century French trenches on the old border, along the ridge to the Colle Ceresera and back through quiet hamlets. The board lists 12.9 km and 673 m up."
+    },
+    'savoie-boucle-de-la-fullie': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Savoie batch, Parc naturel régional du Massif des Bauges, French Alps).
+      // the Parc naturel régional du Massif des Bauges on its Geotrek walking site: “Boucle de la Fullie”, drawn on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Aillon-le-Jeune and École. Natura 2000 SIC and ZPS Mont Colombier on the whole line. Outside the park’s regulated zones and the RNCFS des Bauges. Roads: the last 1.3 km is a quiet forest lane back to the car park (18%); no main road. OSM mountain_hiking (T2) 4.8 km of 7 km: caution line. The board mentions an optional climb to the Mont Colombier from the Col de la Cochette; it is not part of the walk or the line. Dog rule: the Bauges general lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Praz-Gelaz – Col de la Fullie – Chalets de la Fullie – Col de la Cochette – Bois de Saint-Bruno (Aillon-le-Jeune)",
+      distance: 7,
+      elevation: 511,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Praz-Gelaz car park up through the forest to the Chalets de la Fullie, on to the pastures under the Col de la Cochette and back down through the Bois de Saint-Bruno, as the board publishes it (6.95 km, 511 m of climb, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Praz-Gelaz car park at the end of the little road past the Chartreuse d’Aillon, above Aillon-le-Jeune, the board’s start.",
+        "sequence": "Follow the track, then the path signed Col de la Fullie, first across the pasture. Beyond the second gate carry on through the forest past the forest biodiversity sign to the Col de la Fullie crossroads, by a remarkable old tree. Enter the Fullie pasture and climb left on the faint grassy path to the chalets on top of the knoll. Past the chalets, at the Chalets de la Fullie sign, climb the wide grassy ridge lined with very old trees towards Aillon-le-Jeune and the Col de la Cochette; the path drops to a small saddle. Cross a fence, leave the left-hand path to the Chalet du Muret and take the steep climb through the forest and up the pasture, following the yellow and red waymarks. At about 1,580 m a long, gentler traverse leads to the pastoral track of the Colombier under the Col de la Cochette. Follow this track down into the forest; four bends further on, leave it for a path on the left to the Bois de Saint-Bruno crossroads at 1,400 m. Don’t follow the GRP path: carry on down the track to the tarmac lane, turn left on it past the Route forestière du Muret crossroads and walk the last 1.5 km back to the car park.",
+        "switches": "Track and path signed Col de la Fullie across the pasture; second gate, forest to the Col de la Fullie crossroads; left up the grassy path to the Chalets de la Fullie; grassy ridge towards the Col de la Cochette; over the fence, not the left-hand path to the Muret; steep climb on the yellow and red waymarks; long traverse to the Colombier pastoral track; down the track, left on a path after four bends to the Bois de Saint-Bruno; down the track (not the GRP) to the lane; left on the lane back to Praz-Gelaz.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Massif des Bauges, Boucle de la Fullie (route description)",
+            "url": "https://rando.parcdesbauges.com/trek/14441",
+            "authority": "Parc naturel régional du Massif des Bauges",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Chalets de la Fullie under the Mont Colombier, on the walk (Guilhem Vellut on Wikimedia Commons, CC BY 2.0), 9 August 2021, 4 m from the line.",
+        route: "Official loop of 7 km from The Praz-Gelaz car park at the end of the road above Aillon-le-Jeune, as the Parc naturel régional du Massif des Bauges on its Geotrek walking site publishes it; the stored line is drawn on 20 OSM ways along the published line, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Praz-Gelaz car park, the path signed Col de la Fullie and the Chalets de la Fullie, then the yellow and red waymarks up towards the Col de la Cochette; down the Colombier pastoral track to the Bois de Saint-Bruno and left on the lane back to the start, as the park describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.2, km 3.8 (OSM nodes 2841907205, 12015127694).",
+        elevation: "Official 6.95 km loop, 511 m of climb, 3:30 h, Intermédiaire, between 1,172 m and 1,659 m (Parc naturel régional du Massif des Bauges, Geotrek record 14441 on the park’s walking site). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Massif des Bauges, “Boucle de la Fullie” (Geotrek record 14441)",
+          "Chambéry Montagnes tourist office, “Randonner avec un chien dans le massif des Bauges” (2025): dogs are welcome in 90% of the massif, with one general rule, keep your dog on a lead (“Une règle générale : tenir son chien en laisse”); dogs are banned in the Réserve nationale de chasse et de faune sauvage des Bauges and in some protected areas shown on the park’s map",
+          "Parc naturel régional du Massif des Bauges: the line is outside the park’s regulated zones (park map, WMS layers Zones_reglementees and arrete_zonage) and outside the Réserve nationale de chasse et de faune sauvage des Bauges, where dogs are banned even on a lead (IGN Géoplateforme WFS)",
+          "Natura 2000: the line is inside the SIC and ZPS Mont Colombier; the board asks walkers to stay on the paths in June and July, when black grouse nest on the ground",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 42,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 4.8 km is a mountain path (T2), with a steep climb through the forest and pasture towards the Col de la Cochette: wear proper shoes and give your dog rests and water","Cows graze the Fullie and Cochette pastures in summer and herds can be guarded by patou dogs: keep your dog on a short lead and walk round the herd calmly","Black grouse nest on the ground here in June and July: keep your dog on the path"],
+      terrainType: "Forest and pasture paths, a pastoral track and a forest lane",
+      shadeDescription: "About half in old beech and fir forest; the pastures round the chalets and the Cochette are open.",
+      terrainDescription: "A half-forest, half-pasture loop from the head of the Aillon valley: up through an old beech and fir forest with remarkable trees to the Chalets de la Fullie on their grassy knoll, along a ridge of very old trees and up to the pastures under the Col de la Cochette and the limestone cliffs of the Mont Colombier, then down through the Bois de Saint-Bruno, named after the Carthusian monks of Aillon.",
+      waterDescription: "OSM marks a spring by the Colombier pastoral track under the Col de la Cochette, at about km 4.1; no drinking water is mapped. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: it is the general rule for dogs in the Bauges. Close every pasture gate behind you.",
+      tips: "Start at the Praz-Gelaz car park above Aillon-le-Jeune, past the Chartreuse d’Aillon: 6.95 km with 511 m of climb, 3 h 30 as the park lists. For a shorter family walk, the Chalets de la Fullie alone make a good there-and-back.",
+      sourceLinks: [
+        { label: "Parc des Bauges walking site: Boucle de la Fullie", url: "https://rando.parcdesbauges.com/trek/14441" },
+        { label: "Chambéry Montagnes: walking with a dog in the Bauges (rules, 2025)", url: "https://www.chamberymontagnes.com/app/uploads/chambery/2025/12/Reglementation_chien_dans_les_Bauges_-_2025.pdf" },
+        { label: "Chambéry Montagnes: randonner avec son chien", url: "https://www.chamberymontagnes.com/que-faire/randonnees-balades/conseils-randonnee/randonner-avec-son-chien/" },
+        { label: "Parc des Bauges: map of regulated zones", url: "https://carto.parcdesbauges.com/lizmap/index.php/view/map?repository=conciliation&project=reglementation" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.630193, lng: 6.131969, label: "The Praz-Gelaz car park at the end of the road above Aillon-le-Jeune, the published start" },
+      desc: "A half-forest, half-pasture loop from Praz-Gelaz above Aillon-le-Jeune through old beech and fir forest to the Chalets de la Fullie and the pastures under the Col de la Cochette, back through the Bois de Saint-Bruno: 6.95 km, 3 h 30 as the Bauges park lists."
+    },
+    'savoie-croix-du-nivolet': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Savoie batch, Parc naturel régional du Massif des Bauges, French Alps).
+      // the Parc naturel régional du Massif des Bauges on its Geotrek walking site: “La Croix du Nivolet par les crêtes”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published distance, climb and time already include the way back. Commune: Les Déserts (La Féclaz). Outside the park’s regulated zones: the nearest, a commune-wide order for Verel-Pragondran below the cross, is 124 m from the line at its closest. Outside the RNCFS des Bauges and Natura 2000. Roads: none; 80 m of service road at the car park. No T2. The ski tow at Le Sire is only a landmark (liftMentions). Dog rule: the Bauges general lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Féclaz – Chalets du Sire – Mont du Nivolet – Refuge du Nivolet – Croix du Nivolet (Les Déserts)",
+      distance: 6.2,
+      elevation: 207,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from La Féclaz up the track by the ski tow and along the forest path under the cliffs of the Mont du Nivolet to the refuge and the Croix du Nivolet, and back, as the board publishes it (6.2 km, 207 m up and down, 1:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parking du Sire at La Féclaz, the board’s start.",
+        "sequence": "Take the track that climbs beside the ski tow for a little under a kilometre. At the southern paragliding take-off carry on along the track towards the Croix du Nivolet. At the Chalets du Sire turn right on the path into the forest that runs along the cliffs of the Mont du Nivolet. Pass Lunerus, then keep straight on through the forest for a long while to a crossroads in a clearing. At the Mont du Nivolet crossroads leave the path up from the Chalets de Glaise on your left and carry straight on. About a hundred metres further on you reach “la cheminée”, a fine viewpoint just below the cross; carry on straight for a few metres to the Refuge du Nivolet, and take the steps on the right up to the cross. Come back the same way.",
+        "switches": "Track beside the ski tow from the Parking du Sire; on past the southern paragliding take-off; right at the Chalets du Sire into the forest along the cliffs; past Lunerus, straight on to the clearing crossroads; straight on, not the path from the Chalets de Glaise; la cheminée viewpoint; Refuge du Nivolet; steps on the right to the cross; back the same way.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Massif des Bauges, La Croix du Nivolet par les crêtes (route description)",
+            "url": "https://rando.parcdesbauges.com/trek/10702",
+            "authority": "Parc naturel régional du Massif des Bauges",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Nivolet ridge and its cross, seen from the pasture by the start of the walk (Florian Pépellin on Wikimedia Commons, CC BY-SA 4.0), 6 June 2022, 17 m from the line.",
+        route: "Official 6.2 km there and back from the Parking du Sire at La Féclaz, as the Parc naturel régional du Massif des Bauges publishes it; the stored line is drawn on the OSM ways along the board’s published line, out and back the same way.",
+        routeNumbers: "From the Parking du Sire, the track beside the ski tow towards the Croix du Nivolet, then right at the Chalets du Sire on the forest path along the cliffs to the refuge and the cross, and back the same way, as the park describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 13031381715, 13031381716).",
+        elevation: "Official 6.2 km there and back, 207 m up and down, 1:45 h, Facile, between 1,412 m and 1,540 m (Parc naturel régional du Massif des Bauges, Geotrek record 10702 on the park’s walking site). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Massif des Bauges, “La Croix du Nivolet par les crêtes” (Geotrek record 10702)",
+          "Chambéry Montagnes tourist office, “Randonner avec un chien dans le massif des Bauges” (2025): dogs are welcome in 90% of the massif, with one general rule, keep your dog on a lead (“Une règle générale : tenir son chien en laisse”); dogs are banned in the Réserve nationale de chasse et de faune sauvage des Bauges and in some protected areas shown on the park’s map",
+          "Parc naturel régional du Massif des Bauges: the line is outside the park’s regulated zones (park map, WMS layers Zones_reglementees and arrete_zonage) and outside the Réserve nationale de chasse et de faune sauvage des Bauges, where dogs are banned even on a lead (IGN Géoplateforme WFS)",
+          "Commune des Déserts: no municipal or prefectoral order with a dog rule on the line was found on the park’s map",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The path runs along the top of the Nivolet cliffs and the cross stands on the edge: keep your dog on a short lead, dogs fall from the Bauges cliffs every year","Some busy stretches have polished stones that are slippery in the wet","The track at the start is shared with mountain bikes, and cows graze the Sire pastures in summer: keep your dog close"],
+      terrainType: "Track, then a forest path along the cliff top",
+      shadeDescription: "Mostly shaded: the path runs through the Charvettan forest; the track at the start and the cross are open.",
+      terrainDescription: "One of the best-known walks of the Bauges, walked since the 19th century: from the Nordic ski area of La Féclaz up the pastures of Le Sire and along a shady forest path under the cliffs of the Mont du Nivolet to the great cross that looks down on Chambéry, with a 360° view.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: it is the general rule for dogs in the Bauges. Keep the lead short at the cross and the viewpoints: the cliffs drop straight down.",
+      tips: "Start at the Parking du Sire at La Féclaz: 6.2 km there and back with 207 m of climb, 1 h 45 as the park lists. Go early on a clear day for the view over Chambéry; the path is busy in summer.",
+      sourceLinks: [
+        { label: "Parc des Bauges walking site: La Croix du Nivolet par les crêtes", url: "https://rando.parcdesbauges.com/trek/10702" },
+        { label: "Chambéry Montagnes: walking with a dog in the Bauges (rules, 2025)", url: "https://www.chamberymontagnes.com/app/uploads/chambery/2025/12/Reglementation_chien_dans_les_Bauges_-_2025.pdf" },
+        { label: "Chambéry Montagnes: randonner avec son chien", url: "https://www.chamberymontagnes.com/que-faire/randonnees-balades/conseils-randonnee/randonner-avec-son-chien/" },
+        { label: "Parc des Bauges: map of regulated zones", url: "https://carto.parcdesbauges.com/lizmap/index.php/view/map?repository=conciliation&project=reglementation" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.636408, lng: 5.964638, label: "The Parking du Sire at La Féclaz (Les Déserts), the published start" },
+      desc: "A shady forest path along the cliffs of the Mont du Nivolet from La Féclaz to the great Croix du Nivolet above Chambéry, and back the same way: 6.2 km, 1 h 45 as the Bauges park lists."
+    },
+    'haute-savoie-charmes-de-seythenex': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Savoie batch, Parc naturel régional du Massif des Bauges, French Alps).
+      // the Parc naturel régional du Massif des Bauges on its Geotrek walking site: “Les charmes de Seythenex”, drawn on 51 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Faverges-Seythenex (Haute-Savoie). Outside the park’s regulated zones, the RNCFS des Bauges and Natura 2000. Roads: quiet hamlet lanes, 45% of the walk (under half, hamlet lanes rule); 130 m beside or across the D12, which the board warns about. No T2. Dog rule: the Bauges general lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Seythenex – Grottes et cascade – Le Villaret – Frontenex – Les Combes – Le Parchet – La Recorbaz – Le Tertenoz (Faverges-Seythenex)",
+      distance: 8.9,
+      elevation: 376,
+      hours: '2.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the square at Seythenex down past its caves and waterfall to Le Villaret and Frontenex, round by Les Combes and Le Parchet and back by La Recorbaz and the Pont de Seythenex, as the board publishes it (8.89 km, 376 m of climb, 2:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Place Bernard Pellarin by the town hall and the church of Seythenex, the board’s start, and follow the yellow arrows.",
+        "sequence": "From the square turn left towards Seythenex – Grottes et cascades. Soon after, take a gravel path on the left, then go down the path across a meadow to the site of the caves and waterfall. There take the road on the left towards the Pont du Villaret and Frontenex. In the hamlet of Le Villaret, after the bridge, turn right towards Frontenex. In Frontenex turn right towards Les Combes and walk beside the main road for about 100 m, then turn left past an old carriage and take the Passage du Four on the right. At the bread oven keep straight on towards Seythenex by La Recorbaz. At the La Recorbaz crossroads leave the lane on the path to the left towards Les Combes. At the chapel carry on towards the Pont des Caillets; at the junction take the lane on the left to Le Parchet, then leave it on the path into the forest on the right. At Le Parchet turn right towards Seythenex to get back to the La Recorbaz crossroads, and take the Route de la Quiète on the left. At the next junction go straight on along the path across the field. At Le Tertenoz turn left towards the Pont de Seythenex, left again at the next junction, then cross the bridge and head for the church tower back to the square.",
+        "switches": "Left towards Grottes et cascades; gravel path on the left, down across the meadow to the caves and waterfall; left on the road to the Pont du Villaret; right after the bridge to Frontenex; right towards Les Combes, 100 m beside the main road, left past the old carriage, right on the Passage du Four; straight on at the bread oven to La Recorbaz; left on the path towards Les Combes; at the chapel towards the Pont des Caillets, left on the lane to Le Parchet, right into the forest; right at Le Parchet back to La Recorbaz; left on the Route de la Quiète, straight on across the field; left at Le Tertenoz to the Pont de Seythenex; over the bridge back to the church.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Massif des Bauges, Les charmes de Seythenex (route description)",
+            "url": "https://rando.parcdesbauges.com/trek/21401",
+            "authority": "Parc naturel régional du Massif des Bauges",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Saint-Ruph torrent at Le Villaret, on the walk (Florian Pépellin on Wikimedia Commons, CC BY-SA 3.0), 28 July 2011, 12 m from the line.",
+        route: "Official loop of 8.9 km from Place Bernard Pellarin by the town hall of Seythenex (Faverges-Seythenex), as the Parc naturel régional du Massif des Bauges on its Geotrek walking site publishes it; the stored line is drawn on 51 OSM ways along the published line, 8.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Place Bernard Pellarin in Seythenex, the yellow arrows past the caves and waterfall to Le Villaret and Frontenex, then towards Les Combes and Le Parchet and back by La Recorbaz and Le Tertenoz to the Pont de Seythenex, as the park describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 4.8, km 4.9 (OSM nodes 2367453814, 7726127361, 2367340343, 2367045668).",
+        elevation: "Official 8.89 km loop, 376 m of climb, 2:45 h, Intermédiaire, between 551 m and 875 m (Parc naturel régional du Massif des Bauges, Geotrek record 21401 on the park’s walking site). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Massif des Bauges, “Les charmes de Seythenex” (Geotrek record 21401)",
+          "Chambéry Montagnes tourist office, “Randonner avec un chien dans le massif des Bauges” (2025): dogs are welcome in 90% of the massif, with one general rule, keep your dog on a lead (“Une règle générale : tenir son chien en laisse”); dogs are banned in the Réserve nationale de chasse et de faune sauvage des Bauges and in some protected areas shown on the park’s map",
+          "Parc naturel régional du Massif des Bauges: the line is outside the park’s regulated zones (park map, WMS layers Zones_reglementees and arrete_zonage) and outside the Réserve nationale de chasse et de faune sauvage des Bauges, where dogs are banned even on a lead (IGN Géoplateforme WFS)",
+          "Commune de Faverges-Seythenex: no municipal or prefectoral order with a dog rule on the line was found on the park’s map",
+          "OpenStreetMap ways along the board’s line (51 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Nearly half the walk is on quiet hamlet lanes, and it runs beside or across the D12 for about 130 m: keep your dog close and on a short lead there"],
+      terrainType: "Hamlet lanes, field paths and forest tracks",
+      shadeDescription: "About a quarter in woods; the meadows and hamlet lanes are open.",
+      terrainDescription: "A gentle loop through the hamlets at the foot of the Sambuy: down past the caves and waterfall of Seythenex to the Saint-Ruph torrent at Le Villaret, through Frontenex with its bread oven and old carriage, and round by Les Combes, Le Parchet and La Recorbaz through flowery meadows and shady woods, with the high peaks of the Bauges above.",
+      waterDescription: "OSM marks drinking water by the start at Seythenex and village fountains around km 5. The Saint-Ruph torrent runs by Le Villaret. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: it is the general rule for dogs in the Bauges. Keep your dog close on the lanes through the hamlets.",
+      tips: "Start at Place Bernard Pellarin in Seythenex, above Faverges: 8.89 km with 376 m of climb, 2 h 45 as the park lists. A bus runs from Faverges to Seythenex. At under 900 m it is often walkable in winter, after a few dry days.",
+      sourceLinks: [
+        { label: "Parc des Bauges walking site: Les charmes de Seythenex", url: "https://rando.parcdesbauges.com/trek/21401" },
+        { label: "Chambéry Montagnes: walking with a dog in the Bauges (rules, 2025)", url: "https://www.chamberymontagnes.com/app/uploads/chambery/2025/12/Reglementation_chien_dans_les_Bauges_-_2025.pdf" },
+        { label: "Chambéry Montagnes: randonner avec son chien", url: "https://www.chamberymontagnes.com/que-faire/randonnees-balades/conseils-randonnee/randonner-avec-son-chien/" },
+        { label: "Parc des Bauges: map of regulated zones", url: "https://carto.parcdesbauges.com/lizmap/index.php/view/map?repository=conciliation&project=reglementation" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.727334, lng: 6.299449, label: "Place Bernard Pellarin by the town hall of Seythenex (Faverges-Seythenex), the published start" },
+      desc: "A gentle loop through the hamlets at the foot of the Sambuy, from Seythenex past its caves and waterfall to the Saint-Ruph torrent at Le Villaret and round by Frontenex and Les Combes: 8.89 km, 2 h 45 as the Bauges park lists."
+    },
+    'savoie-montbenoit-par-la-barme': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Savoie batch, Parc naturel régional du Massif des Bauges, French Alps).
+      // the Parc naturel régional du Massif des Bauges on its Geotrek walking site: “Montbenoit par la Barme”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Saint-Pierre-d’Albigny. Outside the park’s regulated zones and the RNCFS des Bauges; Natura 2000 SIC and ZPS Partie orientale du massif des Bauges on a short stretch. Roads: lanes 23%; the D101 230 m (crossed at the start and walked about 100 m at Le Molard), the D911 40 m, both under 300 m. OSM mountain_hiking (T2) 2.2 km: caution line. The first and last few hundred metres are the same lane (lollipop). Dog rule: the Bauges general lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Noirat – Col du Taccon – Montbenoit, le Chapeau – La Barme (Saint-Pierre-d’Albigny)",
+      distance: 4.2,
+      elevation: 247,
+      hours: '1.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "A short loop from La Noirat up through the vineyards to the Col du Taccon and the Montbenoit plateau and back down by La Barme, with the first and last few hundred metres on the same lane, as the board publishes it (4.23 km, 247 m of climb, 1:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the gymnasium car park by the collège at La Noirat in Saint-Pierre-d’Albigny, the board’s start.",
+        "sequence": "Cross the main road and take the Chemin de la Mappa. At its end a path climbs off to the right above the vineyards. It reaches a lane: follow it for 10 m, then take the little path on the left up to the Col du Taccon. At the col turn left, then straight away right, following the signs for Montbenoit, le Chapeau. At Le Molard follow the lane to the left for about a hundred metres, then carry on to the Montbenoit – le Chapeau signpost. Turn left there on the farm track across the plateau towards La Noirat, along the edge of the forest. Leave the track on the right on a small path waymarked yellow and green that goes down to La Noirat, and carry straight on back to the car park.",
+        "switches": "Across the main road onto the Chemin de la Mappa; path on the right above the vineyards; 10 m of lane, then the path on the left to the Col du Taccon; left and straight away right towards Montbenoit, le Chapeau; left on the lane at Le Molard for about 100 m, on to the Montbenoit – le Chapeau signpost; left on the farm track across the plateau towards La Noirat; right on the yellow and green path down to La Noirat; straight on to the car park.",
+        "sources": [
+          {
+            "label": "Parc naturel régional du Massif des Bauges, Montbenoit par la Barme (route description)",
+            "url": "https://rando.parcdesbauges.com/trek/10193",
+            "authority": "Parc naturel régional du Massif des Bauges",
+            "tag": "park authority",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path on the dry hillside above Saint-Pierre-d’Albigny, by the walk (Florian Pépellin on Wikimedia Commons, CC BY-SA 4.0), 21 August 2021, 18 m from the line.",
+        route: "Official loop of 4.2 km from The gymnasium car park at La Noirat, Saint-Pierre-d’Albigny, as the Parc naturel régional du Massif des Bauges on its Geotrek walking site publishes it; the stored line is drawn on 25 OSM ways along the published line, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the gymnasium car park at La Noirat, the Chemin de la Mappa and the path above the vineyards to the Col du Taccon, then the signs for Montbenoit, le Chapeau, and the yellow and green waymarked path back down to La Noirat, as the park describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.4 (OSM nodes 11343183734).",
+        elevation: "Official 4.23 km loop, 247 m of climb, 1:15 h, Moyen, between 436 m and 683 m (Parc naturel régional du Massif des Bauges, Geotrek record 10193 on the park’s walking site). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc naturel régional du Massif des Bauges, “Montbenoit par la Barme” (Geotrek record 10193)",
+          "Chambéry Montagnes tourist office, “Randonner avec un chien dans le massif des Bauges” (2025): dogs are welcome in 90% of the massif, with one general rule, keep your dog on a lead (“Une règle générale : tenir son chien en laisse”); dogs are banned in the Réserve nationale de chasse et de faune sauvage des Bauges and in some protected areas shown on the park’s map",
+          "Parc naturel régional du Massif des Bauges: the line is outside the park’s regulated zones (park map, WMS layers Zones_reglementees and arrete_zonage) and outside the Réserve nationale de chasse et de faune sauvage des Bauges, where dogs are banned even on a lead (IGN Géoplateforme WFS)",
+          "Commune de Saint-Pierre-d’Albigny: no municipal or prefectoral order with a dog rule on the line was found on the park’s map",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 29,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 2.2 km is a steeper hill path (T2) through the woods and over the plateau: wear proper shoes","The walk starts across the main road by the car park and follows the D101 for about 100 m at Le Molard: keep your dog close and on a short lead there","The sunny vineyard slopes get hot in summer: go early or late and carry water for your dog"],
+      terrainType: "Vineyard lanes and hillside paths",
+      shadeDescription: "About a third in woods; the vineyards and the plateau are open and sunny.",
+      terrainDescription: "A short loop on the sunny slopes above Saint-Pierre-d’Albigny: through the vineyards of the Combe de Savoie, up to the Col du Taccon and over the Montbenoit plateau, with views over the Chartreuse, Belledonne, the Grésivaudan and, on clear days, Mont Blanc, and back down by La Barme.",
+      waterDescription: "OSM marks drinking water at La Noirat Dessus, at about km 3.6. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: it is the general rule for dogs in the Bauges. Keep your dog out of the vineyards.",
+      tips: "Start at the gymnasium car park by the collège in Saint-Pierre-d’Albigny, trains stop at Saint-Pierre-d’Albigny: 4.23 km with 247 m of climb, 1 h 15 as the park lists. Low and sunny, it is a good winter walk; in summer go early.",
+      sourceLinks: [
+        { label: "Parc des Bauges walking site: Montbenoit par la Barme", url: "https://rando.parcdesbauges.com/trek/10193" },
+        { label: "Chambéry Montagnes: walking with a dog in the Bauges (rules, 2025)", url: "https://www.chamberymontagnes.com/app/uploads/chambery/2025/12/Reglementation_chien_dans_les_Bauges_-_2025.pdf" },
+        { label: "Chambéry Montagnes: randonner avec son chien", url: "https://www.chamberymontagnes.com/que-faire/randonnees-balades/conseils-randonnee/randonner-avec-son-chien/" },
+        { label: "Parc des Bauges: map of regulated zones", url: "https://carto.parcdesbauges.com/lizmap/index.php/view/map?repository=conciliation&project=reglementation" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.57205, lng: 6.159059, label: "The gymnasium car park at La Noirat, Saint-Pierre-d’Albigny, the published start" },
+      desc: "A short loop from Saint-Pierre-d’Albigny through the vineyards to the Col du Taccon and the Montbenoit plateau, with wide views over the Combe de Savoie, and back by La Barme: 4.23 km, 1 h 15 as the Bauges park lists."
+    },
+    'savoie-lac-des-cerces-trois-lacs': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Savoie batch, Rando Vanoise (Maurienne Tourisme), French Alps).
+      // Maurienne Tourisme on Rando Vanoise (the Parc national de la Vanoise’s Geotrek portal): “Le lac des Cerces et les trois lacs”, drawn on 59 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Valloire (Maurienne). Record entered by Maurienne Tourisme (structure MT) on the Parc national de la Vanoise’s Geotrek portal. Outside the national park, its reserves, any biotope order and Natura 2000 (IGN WFS). Roads: none; the old military track from Plan Lachat to Les Mottets and the Camp des Rochilles, then mountain paths and the GR57. The track between Plan Lachat and Les Mottets is walked out and back (27% of the line: a lollipop). OSM mountain_hiking (T2) 6.7 km of 13.9 km: caution line. Board difficulty Difficile for the length and the two cols at about 2,500 m. Dog rule: none restrictive found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Plan Lachat – Les Mottets – Lac des Cerces – Col des Cerces – Lac Rond – Lac du Grand Ban – Col des Rochilles (Valloire)",
+      distance: 13.9,
+      elevation: 670,
+      hours: '5.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Plan Lachat over the Col des Cerces and the Col des Rochilles past four high lakes, as the board publishes it (13.9 km, 670 m of climb, 5:30 h). The track between Plan Lachat and Les Mottets is walked both ways.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Plan Lachat car park on the road from Valloire to the Col du Galibier, the board’s start.",
+        "sequence": "From the car park, follow the old military track up the valley to the barns of Les Mottets. There take the path on the right towards the Lac des Cerces. At the lake turn left on the GR57 towards the Col des Cerces. Over the col, the path drops between the Lac Rond and the Lac du Grand Ban: go round them on the right, then carry on towards the Col des Rochilles and down to the old Camp des Rochilles. From the camp, follow the track back down to Les Mottets and on to Plan Lachat.",
+        "switches": "Military track from Plan Lachat to the Mottets barns; right on the path to the Lac des Cerces; left on the GR57 to the Col des Cerces; round the Lac Rond and the Lac du Grand Ban on the right; on to the Col des Rochilles and the Camp des Rochilles; track back down to Les Mottets and Plan Lachat.",
+        "sources": [
+          {
+            "label": "Maurienne Tourisme, Le lac des Cerces et les trois lacs (route description, Rando Vanoise)",
+            "url": "https://rando.vanoise.com/trek/42705",
+            "authority": "Maurienne Tourisme",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The high valley above Plan Lachat from the path, on the walk (Nouill on Wikimedia Commons, CC BY 4.0), 20 July 2025, 13 m from the line.",
+        route: "Official loop of 13.9 km from The Plan Lachat car park on the Galibier road above Valloire, as Maurienne Tourisme on Rando Vanoise (the Parc national de la Vanoise’s Geotrek portal) publishes it; the stored line is drawn on 59 OSM ways along the published line, 14 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Plan Lachat, the military track to Les Mottets, the path signed Lac des Cerces, then the GR57 over the Col des Cerces to the Lac Rond and the Lac du Grand Ban; back by the Col des Rochilles, the Camp des Rochilles and the track, as Rando Vanoise describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.2, km 1.2, km 1.2, km 1.6 (OSM nodes 9976459181, 9025392366, 10287673560, 11052605994).",
+        elevation: "Official 13.9 km loop, 670 m of climb, 5:30 h, Difficile, between 1,962 m and 2,559 m (Maurienne Tourisme on Rando Vanoise, Geotrek record 42705). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Maurienne Tourisme, “Le lac des Cerces et les trois lacs” (Rando Vanoise, Geotrek record 42705)",
+          "Parc national de la Vanoise: the line is outside the park’s core area, its adhesion area and the national nature reserves the park manages, where dogs are banned, and outside any biotope order, wildlife reserve or Natura 2000 site (IGN Géoplateforme WFS)",
+          "Commune de Valloire: no municipal or prefectoral order with a dog rule on the line was found online",
+          "OpenStreetMap ways along the board’s line (59 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 6.7 km is a mountain path (T2), over two cols at about 2,500 m: wear proper shoes and give your dog rests and water","Sheep graze these high pastures in summer and flocks can be guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The walk stays between 1,960 m and 2,560 m in open country: turn back in thunderstorms or mist, and expect snow on the cols until early summer"],
+      terrainType: "An old military track and mountain paths",
+      shadeDescription: "No shade: open pastures, lakes and stony slopes above the trees.",
+      terrainDescription: "A long high loop between the Grand Galibier, the Mont Thabor and the Aiguilles d’Arves: up the old military track from Plan Lachat to the barns of Les Mottets, on a path to the Lac des Cerces, over the Col des Cerces on the GR57 to the Lac Rond and the Lac du Grand Ban, and back by the Col des Rochilles and the old Camp des Rochilles.",
+      waterDescription: "OSM marks a drinking-water point about 50 m off the track near km 11.9, and springs about 60 m off the track near km 1.2; the walk passes streams and four lakes. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close near the flocks and the marmot burrows,.",
+      tips: "Start at the Plan Lachat car park on the Galibier road above Valloire: 13.9 km with 670 m of climb, 5 h 30 as Rando Vanoise lists. Go from July, when the snow has gone from the cols, and start early to be over the Col des Cerces before afternoon storms.",
+      sourceLinks: [
+        { label: "Rando Vanoise: Le lac des Cerces et les trois lacs", url: "https://rando.vanoise.com/trek/42705" },
+        { label: "Géoportail (IGN): map of protected areas", url: "https://www.geoportail.gouv.fr/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.090273, lng: 6.435479, label: "The Plan Lachat car park on the Galibier road above Valloire, the published start" },
+      desc: "A high loop from Plan Lachat above Valloire past Les Mottets to the Lac des Cerces, over the Col des Cerces to the Lac Rond and the Lac du Grand Ban, and back by the Col des Rochilles: 13.9 km, 5 h 30 as Rando Vanoise lists."
     },
     'lecco-valgreghentino-monte-di-brianza': {
       // Hand audit: 30 November 2026, verified on arrival (Lombardy, in-Lombardia re-screen of 30 November 2026 under the 18–28 November rules).

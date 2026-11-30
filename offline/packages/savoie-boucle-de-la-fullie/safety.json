@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-boucle-de-la-fullie",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7,
+    "ascentM": 511,
+    "highestPointM": 1691,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 42
+  },
+  "trailhead": {
+    "lat": 45.630193,
+    "lng": 6.131969,
+    "label": "The Praz-Gelaz car park at the end of the road above Aillon-le-Jeune, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.6367302,
+      "lng": 6.1363813,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6350944,
+      "lng": 6.1165684,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 4.8 km is a mountain path (T2), with a steep climb through the forest and pasture towards the Col de la Cochette: wear proper shoes and give your dog rests and water.",
+    "Cows graze the Fullie and Cochette pastures in summer and herds can be guarded by patou dogs: keep your dog on a short lead and walk round the herd calmly.",
+    "Black grouse nest on the ground here in June and July: keep your dog on the path.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Boucle de la Fullie from Praz-Gelaz": "Anello della Fullie da Praz-Gelaz",
+    "The Praz-Gelaz car park at the end of the road above Aillon-le-Jeune, the published start": "Il parcheggio di Praz-Gelaz in fondo alla strada sopra Aillon-le-Jeune, la partenza ufficiale",
+    "About 4.8 km is a mountain path (T2), with a steep climb through the forest and pasture towards the Col de la Cochette: wear proper shoes and give your dog rests and water.": "Circa 4,8 km sono un sentiero di montagna (T2), con una salita ripida nel bosco e nel pascolo verso il Col de la Cochette: porta scarpe adatte e concedi al cane pause e acqua.",
+    "Cows graze the Fullie and Cochette pastures in summer and herds can be guarded by patou dogs: keep your dog on a short lead and walk round the herd calmly.": "D’estate sui pascoli della Fullie e della Cochette pascolano mucche e le mandrie possono essere sorvegliate da cani patou: tieni il cane al guinzaglio corto e aggira la mandria con calma.",
+    "Black grouse nest on the ground here in June and July: keep your dog on the path.": "A giugno e luglio qui il fagiano di monte nidifica a terra: tieni il cane sul sentiero."
+  }
+}

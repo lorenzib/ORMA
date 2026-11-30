@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-lac-des-cerces-trois-lacs",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.9,
+    "ascentM": 670,
+    "highestPointM": 2574,
+    "expectedDuration": "5 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.090273,
+    "lng": 6.435479,
+    "label": "The Plan Lachat car park on the Galibier road above Valloire, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.0875035,
+      "lng": 6.4362323,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.0847494,
+      "lng": 6.4468572,
+      "label": "Source de Frédière basse",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.0848514,
+      "lng": 6.4468624,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.0833993,
+      "lng": 6.4525419,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 6.7 km is a mountain path (T2), over two cols at about 2,500 m: wear proper shoes and give your dog rests and water.",
+    "Sheep graze these high pastures in summer and flocks can be guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "The walk stays between 1,960 m and 2,560 m in open country: turn back in thunderstorms or mist, and expect snow on the cols until early summer.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lac des Cerces and the three lakes from Plan Lachat": "Lac des Cerces e i tre laghi da Plan Lachat",
+    "The Plan Lachat car park on the Galibier road above Valloire, the published start": "Il parcheggio di Plan Lachat sulla strada del Galibier sopra Valloire, la partenza ufficiale",
+    "About 6.7 km is a mountain path (T2), over two cols at about 2,500 m: wear proper shoes and give your dog rests and water.": "Circa 6,7 km sono un sentiero di montagna (T2), oltre due colli intorno ai 2.500 m: porta scarpe adatte e concedi al cane pause e acqua.",
+    "Sheep graze these high pastures in summer and flocks can be guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "D’estate su questi alti pascoli ci sono pecore e i greggi possono essere sorvegliati da grandi cani patou: tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "The walk stays between 1,960 m and 2,560 m in open country: turn back in thunderstorms or mist, and expect snow on the cols until early summer.": "Il percorso resta tra 1.960 m e 2.560 m in terreno aperto: torna indietro in caso di temporale o nebbia, e aspettati neve sui colli fino all’inizio dell’estate."
+  }
+}
