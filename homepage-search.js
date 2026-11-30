@@ -503,9 +503,14 @@
       return;
     }
     if (!n) {
+      // A misspelt place ("brais") gets the nearest spelling the walks use.
+      var finder = window.DoloPawsTrailSearch;
+      var better = finder && typeof finder.didYouMean === 'function' ? finder.didYouMean(state.query, trails) : '';
       el.suggest.innerHTML =
         '<div class="hp-sug-empty"><div class="hp-sug-empty-h">' + tr('hp.sug.noMatch', 'No trails match “{query}”', { query: esc(state.query.trim()) }) + '</div>' +
-        '<p>' + esc(tr('hp.sug.noMatchHint', 'Try a different valley, or loosen a filter.')) + '</p>' +
+        (better
+          ? '<p><button type="button" class="hp-sug-didyoumean" data-action="did-you-mean" data-query="' + esc(better) + '">' + tr('hp.sug.didYouMean', 'Did you mean “{query}”?', { query: '<strong>' + esc(better) + '</strong>' }) + '</button></p>'
+          : '<p>' + esc(tr('hp.sug.noMatchHint', 'Try a different valley, or loosen a filter.')) + '</p>') +
         '<button type="button" data-action="reset">' + esc(tr('hp.sug.reset', 'Reset filters')) + '</button></div>';
       el.search.removeAttribute('aria-activedescendant');
       if(el.searchStatus) el.searchStatus.textContent = tr('hp.sug.noneStatus', 'No trail suggestions found.');
@@ -1135,6 +1140,13 @@
       if (!act) return;
       var a = act.getAttribute('data-action');
       if (a === 'search') { runSearch(); }
+      else if (a === 'did-you-mean') {
+        state.query = act.getAttribute('data-query') || '';
+        el.search.value = state.query;
+        state.activeSuggest = -1;
+        renderSuggest();
+        el.search.focus();
+      }
       else if (a === 'reset') { resetFilters(); renderFiltersPanel(); renderFiltersButton(); renderSuggest(); }
     });
 

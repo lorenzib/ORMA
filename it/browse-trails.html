@@ -110,6 +110,9 @@
   .trail-trust-note{margin:0 0 14px;padding:11px 13px;border-left:3px solid #8a5a16;background:#f6ecdb;border-radius:0 10px 10px 0;color:#5f4a2c;font-size:12.5px;line-height:1.55;}
   .browse-results-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px;color:var(--ink-soft);font-size:12.5px;font-weight:600;flex-wrap:wrap;}
   .browse-clear{border:0;background:none;color:var(--accent);font:700 12.5px 'Inter',sans-serif;cursor:pointer;padding:4px 0;}
+  .browse-did-you-mean{margin:0 0 12px;}
+  .browse-did-you-mean button{border:0;background:none;font:600 14px 'Inter',sans-serif;color:var(--ink-soft);cursor:pointer;padding:2px 0;}
+  .browse-did-you-mean strong{color:var(--accent);text-decoration:underline;text-underline-offset:2px;}
   .browse-offseason{margin:2px 0 12px;font-size:13px;color:var(--ink-soft);}
   .browse-offseason button{border:0;background:none;color:var(--accent);font:700 13px 'Inter',sans-serif;cursor:pointer;padding:2px 0;text-decoration:underline;text-underline-offset:2px;}
   .browse-empty{grid-column:1/-1;}
@@ -1611,6 +1614,17 @@
     // as out of season, with a button to show them; or, once shown, to hide
     // them again. A search for Seiser Alm in November then says why it finds
     // nothing instead of "no trails match".
+    // A misspelt place ("brais") gets the nearest spelling the walks use, in
+    // the empty list (trail-search.js didYouMean).
+    function didYouMeanHtml(){
+      const finder = window.DoloPawsTrailSearch;
+      const query = search.value.trim();
+      const better = query && finder && typeof finder.didYouMean === 'function' ? finder.didYouMean(query, trails) : '';
+      if(!better) return '';
+      const words = esc(bt('browse.empty.didYouMean', 'Did you mean “{query}”?', { query: '\u0000' })).split('\u0000');
+      return `<p class="browse-did-you-mean"><button type="button" data-did-you-mean="${esc(better)}">${words[0]}<strong>${esc(better)}</strong>${words[1] || ''}</button></p>`;
+    }
+
     function renderOffSeasonLine(shownCount){
       const host = document.getElementById('browseOffSeason');
       if(!host) return;
@@ -1961,6 +1975,7 @@
         emptyHtml = '<div class="browse-empty empty-state">' +
           '<div class="empty-state__icon" aria-hidden="true">' + emptyIcon + '</div>' +
           `<p class="empty-state__title">${esc(bt('browse.empty.title', 'No trails match this combination'))}</p>` +
+          didYouMeanHtml() +
           `<p class="empty-state__copy">${esc(bt('browse.empty.copy', 'The highlighted choices are being applied together. Reviewed filters never assume that missing safety data is positive.'))}</p>` +
           '<div class="browse-empty__filters">' + chips + '</div>' +
           '<div class="browse-recovery">' + safeActions + removeActions +
@@ -2147,6 +2162,14 @@
       // The English site finds a walk by its Italian name too (trail-search.js).
       const finder = window.DoloPawsTrailSearch;
       if(finder) finder.ensureItalianNames(() => { if(search.value.trim()) renderPage('replace'); });
+    });
+    list.addEventListener('click', event => {
+      const button = event.target.closest('[data-did-you-mean]');
+      if(!button) return;
+      search.value = button.getAttribute('data-did-you-mean');
+      seasonAll = false;
+      page = 1;
+      renderPage('replace');
     });
     const offSeasonHost = document.getElementById('browseOffSeason');
     if(offSeasonHost) offSeasonHost.addEventListener('click', event => {
