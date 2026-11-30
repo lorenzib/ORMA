@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T13:53:37.771Z",
+  "generatedAt": "2026-11-30T14:28:00.406Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -500,8 +500,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 26,
-      "trails": "data/regions/lombardy-trails.js?v=ee50e9fd2be1",
+      "trailCount": 28,
+      "trails": "data/regions/lombardy-trails.js?v=14685184c2a6",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -528,7 +528,9 @@
         "iseo-piramidi-zone": "data/trail-details/iseo-piramidi-zone.js?v=dd6bb346a7e0",
         "camonica-val-brandet": "data/trail-details/camonica-val-brandet.js?v=74071c04c406",
         "camonica-rifugio-bozzi": "data/trail-details/camonica-rifugio-bozzi.js?v=35177973b430",
-        "camonica-val-malza": "data/trail-details/camonica-val-malza.js?v=a41fa5921636"
+        "camonica-val-malza": "data/trail-details/camonica-val-malza.js?v=a41fa5921636",
+        "como-nesso-budanchen-waterfall": "data/trail-details/como-nesso-budanchen-waterfall.js?v=85f9fe6c86f0",
+        "lecco-cernusco-montevecchia-curone": "data/trail-details/lecco-cernusco-montevecchia-curone.js?v=4f05681224fa"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -1211,6 +1213,8 @@
     "camonica-val-brandet": "lombardy",
     "camonica-rifugio-bozzi": "lombardy",
     "camonica-val-malza": "lombardy",
+    "como-nesso-budanchen-waterfall": "lombardy",
+    "lecco-cernusco-montevecchia-curone": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -1927,6 +1931,8 @@
     "haute-savoie-charmes-de-seythenex": "les-charmes-de-seythenex-loop",
     "savoie-montbenoit-par-la-barme": "montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny",
     "savoie-lac-des-cerces-trois-lacs": "lac-des-cerces-and-the-three-lakes-from-plan-lachat",
+    "como-nesso-budanchen-waterfall": "nesso-budanchen-waterfall-loop",
+    "lecco-cernusco-montevecchia-curone": "montevecchia-hills-loop-cernusco-station",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2533,6 +2539,8 @@
     "les-charmes-de-seythenex-loop": "haute-savoie-charmes-de-seythenex",
     "montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny": "savoie-montbenoit-par-la-barme",
     "lac-des-cerces-and-the-three-lakes-from-plan-lachat": "savoie-lac-des-cerces-trois-lacs",
+    "nesso-budanchen-waterfall-loop": "como-nesso-budanchen-waterfall",
+    "montevecchia-hills-loop-cernusco-station": "lecco-cernusco-montevecchia-curone",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

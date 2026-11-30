@@ -349,8 +349,11 @@ describe('the existing-site verification boundary',()=>{
     // Saint-Pierre-d’Albigny.
     // Then 604 and 602 with one more Savoie walk from Rando Vanoise: the
     // Lac des Cerces and three lakes loop from Plan Lachat above Valloire.
-    expect(catalogue).toHaveLength(604);
-    expect(currentSiteTrails(catalogue)).toHaveLength(602);
+    // Then 606 and 604 with two Lombardy walks from the in-Lombardia
+    // re-screen: Nesso to the Budanchen waterfall and the Montevecchia
+    // hills loop from Cernusco station.
+    expect(catalogue).toHaveLength(606);
+    expect(currentSiteTrails(catalogue)).toHaveLength(604);
   });
 
   test('requires the artwork the public trail page needs',()=>{

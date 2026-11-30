@@ -2393,6 +2393,16 @@
       "name": "Lac des Cerces and the three lakes from Plan Lachat",
       "slug": "lac-des-cerces-and-the-three-lakes-from-plan-lachat",
       "gloss": "a high loop from Plan Lachat above Valloire past Les Mottets to the Lac des Cerces, over the Col des Cerces to the Lac Rond and the Lac du Grand Ban, and back by the Col des Rochilles"
+    },
+    "como-nesso-budanchen-waterfall": {
+      "name": "Nesso to the Budanchen waterfall",
+      "slug": "nesso-budanchen-waterfall-loop",
+      "gloss": "stepped lanes and the old Strada Regia from the lake at Nesso up through Vico and Scerio to a waterfall in the woods, and back down by other steps"
+    },
+    "lecco-cernusco-montevecchia-curone": {
+      "name": "Montevecchia hills loop from Cernusco station",
+      "slug": "montevecchia-hills-loop-cernusco-station",
+      "gloss": "the Curone stream, terraced vineyards and the hilltop village of Montevecchia, on park paths from Cernusco Lombardone station"
     }
   }
 }

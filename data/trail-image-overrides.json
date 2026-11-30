@@ -1091,6 +1091,23 @@
       }
     },
     {
+      "id": "como-nesso-budanchen-waterfall",
+      "approvedReviewId": "commons-como-nesso-budanchen-waterfall-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/como-nesso-tuff-stream.jpg",
+        "heroImage": "images/trails/como-nesso-tuff-stream.jpg",
+        "imageAlt": "Clear water tumbles over big mossy grey boulders in a mountain stream, with green leaves at the top left",
+        "imageCredit": "The Tuff stream at the via Tofe bridge in Nesso, on the walk",
+        "imageCreditText": "The Tuff stream at the via Tofe bridge in Nesso, on the walk by Ysogo",
+        "imageCreator": "Ysogo",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Il_torrente_Tuff_a_Nesso_al_ponte_di_via_Tofe.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "corio-sentiero-del-redio",
       "approvedReviewId": "commons-corio-sentiero-del-redio-on-route",
       "approvedAt": "2026-11-21T10:00:00.000Z",
@@ -3585,6 +3602,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_from_viewpoint_of_Scioscia.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lecco-cernusco-montevecchia-curone",
+      "approvedReviewId": "commons-lecco-cernusco-montevecchia-curone-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lecco-montevecchia-butto-view.jpg",
+        "heroImage": "images/trails/lecco-montevecchia-butto-view.jpg",
+        "imageAlt": "A sunny winter hillside with a bare young tree, vine posts and curved terraced fields below, and a hazy plain stretching to the horizon",
+        "imageCredit": "The terraces below Cascina Butto in winter, looking out over the plain, on the walk",
+        "imageCreditText": "The terraces below Cascina Butto in winter, looking out over the plain, on the walk by Tompompilio",
+        "imageCreator": "Tompompilio",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vista_dalla_Cascina_Butto.jpg",
         "imageSourceType": "licensed-source"
       }
     },
