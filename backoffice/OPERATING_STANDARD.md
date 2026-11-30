@@ -317,11 +317,12 @@ still comes first, so coherent expansion continues to beat an unrelated new
 region, and proximity remains a tiebreak rather than the signal. Where the
 valley taxonomy cannot be read the order falls back exactly to what it was.
 
-The active discovery phase is Dolomites-first. Scouting is paused during the
-ORMA Verified backfill; existing candidates are preserved and
-nothing is deleted. When resumed it refreshes Monday through Saturday, ranks
-credible Dolomites candidates ahead of other regions, and preserves unresolved
-candidates between refreshes.
+The active discovery phase is Dolomites-first. New Trail scouting resumed on
+30 November 2026: it had been paused during the ORMA Verified backfill, and the
+owner answered "Yes, resume it" to scale the catalogue toward 10,000 trails.
+It refreshes Monday through Saturday, screens Dolomites pools ahead of other
+regions, and preserves unresolved candidates between refreshes; nothing is
+deleted. See "The scouting lane screens the board pools" below.
 
 CEO selection sends a candidate into the Existing Trails verification fleet.
 Selection is not publication. A New Trail becomes an Existing Trail only after
@@ -418,11 +419,13 @@ OpenAI remains in use for trail verification and for scouting additional trails.
   warning snapshot does: an automatic pull request whose own quality-gate run
   the workflow approves, merges once it passes, then validates and deploys.
   The two pilots are never rebuilt by it.
-- New Trail scouting: paused for the duration of the ORMA Verified backfill.
-  Each newly admitted trail opens a new verification gap faster than the backfill
-  closes one, so intake stays paused until the lane reaches full coverage of the
-  existing catalogue. Cadence when resumed: Monday through Saturday at 10:00 local
-  time, Dolomites first; admission remains CEO-gated.
+- New Trail scouting: Monday through Saturday at 10:00, Europe/Rome,
+  Dolomites first; admission remains CEO-gated. Resumed on 30 November 2026 by
+  the owner ("Yes, resume it") to scale toward 10,000 trails, after being
+  paused for the ORMA Verified backfill. It screens at most 12 tours a run
+  (`ORMA_BOARD_SCOUT_PER_RUN`, capped at 25) and calls no model, so it cannot
+  eat into the backfill's agent budget; see "The scouting lane screens the
+  board pools".
 The Newsletter, Social, Analyst, Product Design and website-copy lanes are
 retired. Their agents, desks, scheduled workflows and npm entry points are
 removed from the repository. Firestore review collections and existing artifacts
@@ -2653,3 +2656,55 @@ A backoffice change is not complete until:
 5. focused workflow tests and static-page checks pass; and
 6. the implementation still conforms to this standard, or this document is
    deliberately updated as part of an explicitly approved operating change.
+
+## The scouting lane screens the board pools
+
+The lane used to rank OSM relations from a region sweep. Those are not an
+official source under `scouting/RULES.md`, and the laptop scouts had stopped
+using them. It now reads the same pools they do: `scouting/queue.md` says which
+pools are open, and `scouting/pools/oa-official-candidates.tsv` lists their
+tours. A run takes the first open pool -- Dolomites and Friuli rows first, then
+queue order -- and screens the next tours no earlier run screened.
+
+**Only `queued` is open.** A row that is claimed, screening, screened, done or
+an owner call is skipped, as is any publisher the "Claimed by laptop sessions"
+list names, and a status the lane does not recognise counts as taken:
+screening a pool twice wastes a laptop day, and skipping one costs nothing.
+A row the owner gives to this lane reads `claimed by backoffice lane`, which
+the lane treats as its own and laptop sessions read as claimed. The first is
+row 8, VISITPIEMONTE outside the Cuneo/Pinerolo box already screened in row 3
+(owner, 30 November 2026: "Yes, add it"); a row's notes can name pools to
+de-duplicate against ("Dedupe against: A; B."), and a tour starting within
+300 m of one of theirs at a similar length is skipped. Tours outside the
+published size limits never take one of a run's places. Adding a pool stays
+an owner call. The scope is the owner's of 30 November
+2026: the northern Italian Alps (Dolomites, Lombardy, Veneto, Piedmont,
+Liguria, with Trentino, Friuli and Aosta) and the French Alps.
+
+**The rules are RULES.md's, applied by the laptop tools.** The run executes
+`scouting/ROUTINE.md` steps 2 to 5, dry: published size, the board page's
+figures and grade, one-way doubling, duplicates against the catalogue, the
+dry line build, roads and lanes, OSM `sac_scale`, Natura 2000 and Commons
+photos within 150 m. A walk that breaks a rule is held with the rule named. A
+walk that passes everything but the photo is a **photo hold**: it is listed in
+`board-pool-scouting-state`, not dropped, so it can join the backoffice photo
+sheet. A walk with openly licensed photo leads is a candidate awaiting the
+CEO, with what a person still has to check written on it: that the photo is on
+the path and in season, and the commune, park and Natura 2000 dog rules, each
+with a source.
+
+**A selected board walk is built, not researched.** It has no OSM relation and
+no catalogue record, so selection puts it on the intake's `boardBuildQueue`
+for the board batch tool (`scouting/batches/`) and admits nothing to the
+verification fleet. It reaches ORMA Verified through the daily campaign once it
+is a catalogue trail, under the same 15-trail capacity as every other trail.
+
+**The budget.** A run screens at most `ORMA_BOARD_SCOUT_PER_RUN` tours
+(default 12, capped at 25): 72 a week. It makes no model call. Its Firestore
+cost is three reads and three writes a run, against a daily quota the worker
+and the hazard watch measure in thousands. Its network cost is one
+Outdooractive page per tour, the dry line builds' Overpass tiles, and paced
+Commons and EEA queries; screening runs under its own concurrency group so it
+never holds the worker's lock, and only the step that collects CEO selections
+takes it.
+

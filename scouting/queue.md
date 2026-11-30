@@ -2,7 +2,7 @@
 
 Pools waiting to be screened. A run takes the **first row with status `queued`**, and changes its status on the run's branch.
 
-Laptop sessions should claim here too, by changing the status, so a pool is never screened twice. Adding a new source is an owner call: don't add rows yourself.
+Laptop sessions should claim here too, by changing the status, so a pool is never screened twice. The backoffice scouting lane (`orma-new-trail-intake.yml`, Monday to Saturday) screens `queued` rows too, a few tours a run, and skips every other status and every publisher in the claimed list below. Adding a new source is an owner call: don't add rows yourself.
 
 **Candidates file:** `pools/oa-official-candidates.tsv`, from the 19 Nov survey (`pools/survey-north-italy.md`).
 
@@ -17,6 +17,7 @@ Laptop sessions should claim here too, by changing the status, so a pool is neve
 | 5 | RivierALP | liguria | | 26 tours, Imperia hinterland (Triora, Bajardo). Liguria has no region file: screen only, and list "needs the Liguria region" in the findings. | done 30 Nov (laptop session 75de909d): 0 of 26; every stage is over 15.5 km or 810 m once doubled |
 | 6 | be active LIGURIA | liguria | | 31 tours, the Alta Via dei Monti Liguri stages (one way, road passes at the ends). Expect few to pass. Screen only. | done 28 Nov (laptop session 4be75098): 2 of 31 pass; Tappa 08 built in this PR, Tappa 13 held (photo, owner 28 Nov) |
 | 7 | CAI SAMPIERDARENA | liguria | | 25 tours, low Genoa hills; picked for the winter quota (owner, 28 Nov). Check the publisher (a CAI section) and the Genoa commune dog rules. | claimed 28 Nov by laptop session 4be75098 |
+| 8 | VISITPIEMONTE. REGIONAL MARKETING AND PROMOTION | piedmont | not 44.0,6.6,44.75,7.75 | The rest of Piedmont, outside row 3's Cuneo/Pinerolo box (399 tours, 229 within the published size limits). Owner, 30 Nov: "Yes, add it", as the backoffice lane's first pool. Row 3 passed 0 of 151, mostly one-way stages: screen stages there and back (owner, 28 Nov). Dedupe against: Turismo Torino e Provincia; Val Susa Outdoor. | claimed by backoffice lane 30 Nov (orma-new-trail-intake.yml) |
 
 ## Claimed by laptop sessions (don't screen)
 - UM.PASUBIO (Veneto): batch 1 in lorenzib/ORMA#1554. Folds and photo holds are still to re-run.
