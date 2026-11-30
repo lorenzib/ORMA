@@ -2278,6 +2278,31 @@
       "name": "The Foresta della Deiva loop",
       "slug": "foresta-della-deiva-sassello",
       "gloss": "a wide forest road from Sassello up to Castello Bellavista and round the state forest of the Deiva"
+    },
+    "hautes-alpes-balcons-de-rambaud": {
+      "name": "Balcons de Rambaud",
+      "slug": "balcons-de-rambaud",
+      "gloss": "up to the bell tower on its hill and round the Serre de l’Aigle above Gap"
+    },
+    "hautes-alpes-tour-du-bois": {
+      "name": "Tour du Bois from La Bâtie-Vieille",
+      "slug": "tour-du-bois-from-la-batie-vieille",
+      "gloss": "across fields and woods between two hill villages above Gap"
+    },
+    "hautes-alpes-hameaux-de-vallouise": {
+      "name": "The hamlets of Vallouise and Pelvoux",
+      "slug": "hamlets-of-vallouise-and-pelvoux",
+      "gloss": "old paths between the hamlets of the Vallouise valley below the Écrins"
+    },
+    "hautes-alpes-lac-de-roue": {
+      "name": "Lac de Roue belvederes from Arvieux",
+      "slug": "lac-de-roue-belvederes-from-arvieux",
+      "gloss": "up a pastoral track to a larch-ringed lake and two lookouts over the Guil"
+    },
+    "hautes-alpes-lac-de-souliers": {
+      "name": "Lac de Souliers from the Casse Déserte",
+      "slug": "lac-de-souliers-from-the-casse-deserte",
+      "gloss": "through twisted pines to a high lake under the Pic de Rochebrune"
     }
   }
 }
