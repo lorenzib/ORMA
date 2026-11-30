@@ -337,8 +337,10 @@ describe('the existing-site verification boundary',()=>{
     // Lac des Béraudes and Laval to the Refuge des Drayères in the Clarée,
     // Lac des Chiens above Cervières, Clos Raffin above La Grave and the
     // Fort Dauphin and Fort des Trois Têtes from La Vachette.
-    expect(catalogue).toHaveLength(591);
-    expect(currentSiteTrails(catalogue)).toHaveLength(589);
+    // Then 599 and 597 with the first eight Trentino walks outside the
+    // Dolomites box: Garda Trentino, Ledro, Valsugana, Rovereto and Storo.
+    expect(catalogue).toHaveLength(599);
+    expect(currentSiteTrails(catalogue)).toHaveLength(597);
   });
 
   test('requires the artwork the public trail page needs',()=>{

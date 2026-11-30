@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "storo-castagneti-di-darzo",
+  "distanceKm": 8.4,
+  "ascentM": 245,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 378
+    },
+    {
+      "km": 0.6,
+      "elev": 382
+    },
+    {
+      "km": 1.3,
+      "elev": 426
+    },
+    {
+      "km": 1.9,
+      "elev": 565
+    },
+    {
+      "km": 2.6,
+      "elev": 654
+    },
+    {
+      "km": 3.2,
+      "elev": 560
+    },
+    {
+      "km": 3.8,
+      "elev": 454
+    },
+    {
+      "km": 4.5,
+      "elev": 396
+    },
+    {
+      "km": 5.1,
+      "elev": 393
+    },
+    {
+      "km": 5.7,
+      "elev": 385
+    },
+    {
+      "km": 6.4,
+      "elev": 379
+    },
+    {
+      "km": 7.1,
+      "elev": 378
+    },
+    {
+      "km": 7.7,
+      "elev": 375
+    },
+    {
+      "km": 8.3,
+      "elev": 378
+    },
+    {
+      "km": 8.4,
+      "elev": 378
+    }
+  ]
+}

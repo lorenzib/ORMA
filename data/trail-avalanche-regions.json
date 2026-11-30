@@ -1126,6 +1126,18 @@
       ],
       "highPoint": 657
     },
+    "ledro-land-art-pur": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 763
+    },
+    "levico-strada-dei-pescatori": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 495
+    },
     "lombardia-bergamo-colle-maresana": {
       "regions": [
         "IT-25-BG-02"
@@ -1145,6 +1157,12 @@
         "IT-32-BZ-18-01"
       ],
       "highPoint": 1258
+    },
+    "madruzzo-roggia-di-calavino": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 397
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "regions": [
@@ -2258,6 +2276,18 @@
       ],
       "highPoint": 797
     },
+    "riva-bastione-santa-maria-maddalena": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 298
+    },
+    "rovereto-camminando-nella-pace": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 362
+    },
     "santa-maddalena": {
       "regions": [
         "IT-32-BZ-18",
@@ -2357,12 +2387,31 @@
       ],
       "highPoint": 983
     },
+    "storo-castagneti-di-darzo": {
+      "regions": [
+        "IT-32-TN-02",
+        "IT-32-TN-18"
+      ],
+      "highPoint": 654
+    },
     "talucco-ecomuseo-carbonaie": {
       "regions": [
         "IT-21-TO-02",
         "IT-21-TO-04"
       ],
       "highPoint": 1095
+    },
+    "tenna-anello-del-colle": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 596
+    },
+    "tenno-lago-di-tenno-canale": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 617
     },
     "traversella-le-miniere": {
       "regions": [
