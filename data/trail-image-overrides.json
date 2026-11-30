@@ -3368,6 +3368,23 @@
       }
     },
     {
+      "id": "lanzo-balme-lago-afframont",
+      "approvedReviewId": "commons-lanzo-balme-lago-afframont-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/balme-lago-afframont.jpg",
+        "heroImage": "images/trails/balme-lago-afframont.jpg",
+        "imageAlt": "A small blue alpine lake ringed by boulders and scattered larches, below a grey rocky peak under a clear sky",
+        "imageCredit": "Lake Afframont, the end of the walk",
+        "imageCreditText": "Lake Afframont, the end of the walk by Bort 83 at Italian Wikipedia",
+        "imageCreator": "Bort 83 at Italian Wikipedia",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:640x480-afframont_ujamondrone_leitosa.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lario-alla-ricerca-di-un-panorama-unico",
       "approvedReviewId": "commons-lario-alla-ricerca-di-un-panorama-unico-on-route",
       "approvedAt": "2026-10-27T23:00:00.000Z",
@@ -9174,6 +9191,40 @@
       }
     },
     {
+      "id": "valsangone-selvaggio-bagagera",
+      "approvedReviewId": "commons-valsangone-selvaggio-bagagera-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valsangone-santuario-selvaggio.jpg",
+        "heroImage": "images/trails/valsangone-santuario-selvaggio.jpg",
+        "imageAlt": "A large stone church with two tall bell towers above a small square, with trees in full leaf and a few parked cars",
+        "imageCredit": "The Santuario di Selvaggio, where the loop starts and ends",
+        "imageCreditText": "The Santuario di Selvaggio, where the loop starts and ends by K.Weise",
+        "imageCreator": "K.Weise",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:SelvagFront2.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valsangone-sentiero-antica-frontiera",
+      "approvedReviewId": "commons-valsangone-sentiero-antica-frontiera-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valsangone-colle-del-besso.jpg",
+        "heroImage": "images/trails/valsangone-colle-del-besso.jpg",
+        "imageAlt": "A green grassy saddle in spring with a wooden information board on the left and a trail signpost on the right, below green mountain slopes",
+        "imageCredit": "The grassy saddle of the Colle del Besso, the high point of the loop",
+        "imageCreditText": "The grassy saddle of the Colle del Besso, the high point of the loop by F Ceragioli",
+        "imageCreator": "F Ceragioli",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Colle_del_Besso_lato_Val_Sangone.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valsesia-campello-monti-alpe-fornale-di-sopra",
       "approvedReviewId": "commons-valsesia-campello-monti-alpe-fornale-di-sopra-on-route",
       "approvedAt": "2026-11-03T18:00:00.000Z",
@@ -9310,6 +9361,23 @@
       }
     },
     {
+      "id": "valsusa-condove-sentiero-dei-morti",
+      "approvedReviewId": "commons-valsusa-condove-sentiero-dei-morti-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valsusa-lajetto-chiesa-san-vito.jpg",
+        "heroImage": "images/trails/valsusa-lajetto-chiesa-san-vito.jpg",
+        "imageAlt": "A pale pink church front with two painted sundials and a colourful frieze beside a tall stone bell tower, under a deep blue summer sky",
+        "imageCredit": "The church of San Vito at Lajetto, halfway round the loop",
+        "imageCreditText": "The church of San Vito at Lajetto, halfway round the loop by Pmk58",
+        "imageCreator": "Pmk58",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Santi_Vito,_Modesto_e_Crescenza_chiesa_a_Lajetto,_Condove,_Italia.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valsusa-foresto-sentiero-ginepri",
       "approvedReviewId": "commons-valsusa-foresto-sentiero-ginepri-on-route",
       "approvedAt": "2026-11-19T22:00:00.000Z",
@@ -9425,6 +9493,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cappella_del_Martirio_di_San_Giovanni.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valsusa-villar-dora-gir-dla-seja",
+      "approvedReviewId": "commons-valsusa-villar-dora-gir-dla-seja-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valsusa-villar-dora-torre-del-colle.jpg",
+        "heroImage": "images/trails/valsusa-villar-dora-torre-del-colle.jpg",
+        "imageAlt": "A round, crenellated medieval stone tower rising from green woods, with a rocky mountain topped by an abbey and the valley floor behind",
+        "imageCredit": "The medieval Torre del Colle on the Seja hill, with the Sacra di San Michele behind",
+        "imageCreditText": "The medieval Torre del Colle on the Seja hill, with the Sacra di San Michele behind by Dario Prodan Istriano",
+        "imageCreator": "Dario Prodan Istriano",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Villar_Dora_-_Torre_del_Colle_-_2023-09-01_09-23-16_001.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valsusa-villar-focchiardo-pian-dell-orso",
+      "approvedReviewId": "commons-valsusa-villar-focchiardo-pian-dell-orso-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valsusa-pian-dell-orso-cappella.jpg",
+        "heroImage": "images/trails/valsusa-pian-dell-orso-cappella.jpg",
+        "imageAlt": "A small stone chapel with two arched porches on a grassy col, with hazy mountain ranges behind",
+        "imageCredit": "The Madonna della Neve chapel on Pian dell’Orso, the end of the walk",
+        "imageCreditText": "The Madonna della Neve chapel on Pian dell’Orso, the end of the walk by Elio Pallard",
+        "imageCreator": "Elio Pallard",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Parco_Orsiera_Rocciavr%C3%A8_-_Chiesetta_di_Pian_dell'Orso.jpg",
         "imageSourceType": "licensed-source"
       }
     },

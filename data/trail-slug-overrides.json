@@ -2338,6 +2338,36 @@
       "name": "Lac Lavoir from the Granges de la Vallée Étroite",
       "slug": "lac-lavoir-from-the-granges-de-la-vallee-etroite",
       "gloss": "a valley track and mountain path from the hamlet of the Vallée Étroite up past the Maison des Chamois to a lake at the foot of the Mont Thabor, and back"
+    },
+    "lanzo-balme-lago-afframont": {
+      "name": "Lake Afframont from Villaggio Albaron",
+      "slug": "balme-lago-afframont",
+      "gloss": "a steady climb from Balme through beech wood and alpine pastures to a small moraine lake"
+    },
+    "valsangone-selvaggio-bagagera": {
+      "name": "The Selvaggio loop by Borgata Bagagera",
+      "slug": "giaveno-selvaggio-bagagera",
+      "gloss": "a woodland loop above Giaveno from the Selvaggio sanctuary through old hamlets to Pian Aschiero"
+    },
+    "valsusa-villar-focchiardo-pian-dell-orso": {
+      "name": "Pian dell’Orso from Alpe Fumavecchia",
+      "slug": "villar-focchiardo-pian-dell-orso",
+      "gloss": "a short climb on the Sentiero dei Franchi to a chapel on a wide grassy col above the Susa Valley"
+    },
+    "valsusa-condove-sentiero-dei-morti": {
+      "name": "The Sentiero dei Morti from Mocchie to Lajetto",
+      "slug": "condove-sentiero-dei-morti",
+      "gloss": "an old mule track above Condove through chestnut woods and hamlets to Lajetto, with a balcony view over the lower Susa Valley"
+    },
+    "valsusa-villar-dora-gir-dla-seja": {
+      "name": "The Gir d’la Seja round the Seja hill",
+      "slug": "villar-dora-gir-dla-seja",
+      "gloss": "a short loop round a wooded hill above Villar Dora, past a medieval tower and the San Pancrazio chapel"
+    },
+    "valsangone-sentiero-antica-frontiera": {
+      "name": "The Sentiero dell’Antica Frontiera by the Colle del Besso",
+      "slug": "giaveno-sentiero-antica-frontiera",
+      "gloss": "a long ridge loop above Giaveno to the Colle del Besso, where 17th-century French trenches marked the old border"
     }
   }
 }

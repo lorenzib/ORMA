@@ -340,8 +340,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 593 and 591 with two more Hautes Vallées walks above Névache:
     // the Lac Long and Lac Rond loop from Laval in the Clarée, and the Lac
     // Lavoir from the Granges de la Vallée Étroite.
-    expect(catalogue).toHaveLength(593);
-    expect(currentSiteTrails(catalogue)).toHaveLength(591);
+    // Then 599 and 597 with six Turin valley walks (Balme, Giaveno ×2,
+    // Villar Focchiardo, Condove, Villar Dora) whose photo holds the 30 Nov
+    // Commons hunt cleared.
+    expect(catalogue).toHaveLength(599);
+    expect(currentSiteTrails(catalogue)).toHaveLength(597);
   });
 
   test('requires the artwork the public trail page needs',()=>{

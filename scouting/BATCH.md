@@ -69,6 +69,7 @@ module.exports = {
 };
 ```
 
+- `source` on a walk overrides any field of the batch's `source` for that walk, for a batch that spans two publishers (Turin batch 6: Turismo Torino e Provincia and Val Susa Outdoor).
 - `line`: the board's figures, as `build-board-line` takes them. A line comes from `guide` (a page with the line in its JSON-LD, the default is `page`), `gpx` (a GPX URL, fetched once) or `guidefile` (a local file next to the spec). One-way walks (`loop: false`) are drawn there and back unless `thereAndBack: false`.
 - `it`: every English sentence the walk shows needs its Italian, or the tool stops and names the one that is missing.
 - `routeText` or `mapPoints` replace the generated audit lines when a walk needs its own wording.

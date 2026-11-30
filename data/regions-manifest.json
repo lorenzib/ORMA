@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T12:36:28.346Z",
+  "generatedAt": "2026-11-30T13:12:11.589Z",
   "regions": {
     "dolomites": {
       "trailCount": 381,
@@ -575,8 +575,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 25,
-      "trails": "data/regions/piedmont-trails.js?v=1ed14d9b14dd",
+      "trailCount": 31,
+      "trails": "data/regions/piedmont-trails.js?v=d06f9595659d",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -602,7 +602,13 @@
         "corio-sentiero-del-redio": "data/trail-details/corio-sentiero-del-redio.js?v=557a37816a7e",
         "lugnacco-antica-val-di-chy": "data/trail-details/lugnacco-antica-val-di-chy.js?v=26735e550aff",
         "valchiusella-alice-laghi": "data/trail-details/valchiusella-alice-laghi.js?v=6f82cb3d853e",
-        "traversella-le-miniere": "data/trail-details/traversella-le-miniere.js?v=d347e2536380"
+        "traversella-le-miniere": "data/trail-details/traversella-le-miniere.js?v=d347e2536380",
+        "lanzo-balme-lago-afframont": "data/trail-details/lanzo-balme-lago-afframont.js?v=fb6926fb5573",
+        "valsangone-selvaggio-bagagera": "data/trail-details/valsangone-selvaggio-bagagera.js?v=7900bec3e1e9",
+        "valsusa-villar-focchiardo-pian-dell-orso": "data/trail-details/valsusa-villar-focchiardo-pian-dell-orso.js?v=2178b0940c71",
+        "valsusa-condove-sentiero-dei-morti": "data/trail-details/valsusa-condove-sentiero-dei-morti.js?v=05f1df779959",
+        "valsusa-villar-dora-gir-dla-seja": "data/trail-details/valsusa-villar-dora-gir-dla-seja.js?v=c5f00686a51b",
+        "valsangone-sentiero-antica-frontiera": "data/trail-details/valsangone-sentiero-antica-frontiera.js?v=ab6e5d43ad78"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -625,7 +631,7 @@
     },
     "liguria": {
       "trailCount": 7,
-      "trails": "data/regions/liguria-trails.js?v=444f02900f25",
+      "trails": "data/regions/liguria-trails.js?v=d77c7ec162d8",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=134b04a7a826",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=08a34b3a8311",
@@ -633,7 +639,7 @@
         "liguria-av-colle-di-nava-passo-di-prale": "data/trail-details/liguria-av-colle-di-nava-passo-di-prale.js?v=56d83c4a3972",
         "liguria-genova-righi-trensasco": "data/trail-details/liguria-genova-righi-trensasco.js?v=d70b626d6716",
         "liguria-arenzano-aguetta-lago-tina": "data/trail-details/liguria-arenzano-aguetta-lago-tina.js?v=35fb0a192522",
-        "liguria-beigua-foresta-deiva": "data/trail-details/liguria-beigua-foresta-deiva.js?v=1af80dc14998"
+        "liguria-beigua-foresta-deiva": "data/trail-details/liguria-beigua-foresta-deiva.js?v=bfb4c95929e2"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -1244,6 +1250,12 @@
     "lugnacco-antica-val-di-chy": "piedmont",
     "valchiusella-alice-laghi": "piedmont",
     "traversella-le-miniere": "piedmont",
+    "lanzo-balme-lago-afframont": "piedmont",
+    "valsangone-selvaggio-bagagera": "piedmont",
+    "valsusa-villar-focchiardo-pian-dell-orso": "piedmont",
+    "valsusa-condove-sentiero-dei-morti": "piedmont",
+    "valsusa-villar-dora-gir-dla-seja": "piedmont",
+    "valsangone-sentiero-antica-frontiera": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -1894,6 +1906,12 @@
     "hautes-alpes-laval-drayeres": "laval-to-the-refuge-des-drayeres",
     "hautes-alpes-lacs-long-et-rond": "lac-long-and-lac-rond-loop-from-laval",
     "hautes-alpes-lac-lavoir": "lac-lavoir-from-the-granges-de-la-vallee-etroite",
+    "lanzo-balme-lago-afframont": "balme-lago-afframont",
+    "valsangone-selvaggio-bagagera": "giaveno-selvaggio-bagagera",
+    "valsusa-villar-focchiardo-pian-dell-orso": "villar-focchiardo-pian-dell-orso",
+    "valsusa-condove-sentiero-dei-morti": "condove-sentiero-dei-morti",
+    "valsusa-villar-dora-gir-dla-seja": "villar-dora-gir-dla-seja",
+    "valsangone-sentiero-antica-frontiera": "giaveno-sentiero-antica-frontiera",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2489,6 +2507,12 @@
     "laval-to-the-refuge-des-drayeres": "hautes-alpes-laval-drayeres",
     "lac-long-and-lac-rond-loop-from-laval": "hautes-alpes-lacs-long-et-rond",
     "lac-lavoir-from-the-granges-de-la-vallee-etroite": "hautes-alpes-lac-lavoir",
+    "balme-lago-afframont": "lanzo-balme-lago-afframont",
+    "giaveno-selvaggio-bagagera": "valsangone-selvaggio-bagagera",
+    "villar-focchiardo-pian-dell-orso": "valsusa-villar-focchiardo-pian-dell-orso",
+    "condove-sentiero-dei-morti": "valsusa-condove-sentiero-dei-morti",
+    "villar-dora-gir-dla-seja": "valsusa-villar-dora-gir-dla-seja",
+    "giaveno-sentiero-antica-frontiera": "valsangone-sentiero-antica-frontiera",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
