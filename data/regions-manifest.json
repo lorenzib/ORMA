@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T12:52:54.225Z",
+  "generatedAt": "2026-11-30T13:02:17.637Z",
   "regions": {
     "dolomites": {
       "trailCount": 389,
@@ -471,8 +471,8 @@
       "optional": []
     },
     "frenchalps": {
-      "trailCount": 20,
-      "trails": "data/regions/frenchalps-trails.js?v=f11a13f04b06",
+      "trailCount": 22,
+      "trails": "data/regions/frenchalps-trails.js?v=abd0bb7f6665",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=b3157e8f3310",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=8ed739df2c4d",
@@ -493,7 +493,9 @@
         "hautes-alpes-lac-des-chiens": "data/trail-details/hautes-alpes-lac-des-chiens.js?v=54d5f47439d1",
         "hautes-alpes-clos-raffin": "data/trail-details/hautes-alpes-clos-raffin.js?v=dad5ef97ff9c",
         "hautes-alpes-forts-dauphin-trois-tetes": "data/trail-details/hautes-alpes-forts-dauphin-trois-tetes.js?v=b42b20c78d60",
-        "hautes-alpes-laval-drayeres": "data/trail-details/hautes-alpes-laval-drayeres.js?v=911245cf3e29"
+        "hautes-alpes-laval-drayeres": "data/trail-details/hautes-alpes-laval-drayeres.js?v=911245cf3e29",
+        "hautes-alpes-lacs-long-et-rond": "data/trail-details/hautes-alpes-lacs-long-et-rond.js?v=c3285d46d795",
+        "hautes-alpes-lac-lavoir": "data/trail-details/hautes-alpes-lac-lavoir.js?v=67107664c401"
       },
       "water": "data/regions/frenchalps-water.geojson",
       "hutsBars": "data/regions/frenchalps-huts-bars.geojson",
@@ -1181,6 +1183,8 @@
     "hautes-alpes-clos-raffin": "frenchalps",
     "hautes-alpes-forts-dauphin-trois-tetes": "frenchalps",
     "hautes-alpes-laval-drayeres": "frenchalps",
+    "hautes-alpes-lacs-long-et-rond": "frenchalps",
+    "hautes-alpes-lac-lavoir": "frenchalps",
     "lario-brunate-e-le-sue-chiese": "lombardy",
     "lario-pognana-lario-e-le-sculture-simposio": "lombardy",
     "lario-alla-ricerca-di-un-panorama-unico": "lombardy",
@@ -1904,6 +1908,8 @@
     "hautes-alpes-clos-raffin": "clos-raffin-loop-from-le-chazelet",
     "hautes-alpes-forts-dauphin-trois-tetes": "fort-dauphin-and-fort-des-trois-tetes-from-la-vachette",
     "hautes-alpes-laval-drayeres": "laval-to-the-refuge-des-drayeres",
+    "hautes-alpes-lacs-long-et-rond": "lac-long-and-lac-rond-loop-from-laval",
+    "hautes-alpes-lac-lavoir": "lac-lavoir-from-the-granges-de-la-vallee-etroite",
     "riva-bastione-santa-maria-maddalena": "bastione-santa-maria-maddalena-riva-del-garda",
     "rovereto-camminando-nella-pace": "camminando-nella-pace-rovereto",
     "madruzzo-roggia-di-calavino": "roggia-di-calavino",
@@ -2505,6 +2511,8 @@
     "clos-raffin-loop-from-le-chazelet": "hautes-alpes-clos-raffin",
     "fort-dauphin-and-fort-des-trois-tetes-from-la-vachette": "hautes-alpes-forts-dauphin-trois-tetes",
     "laval-to-the-refuge-des-drayeres": "hautes-alpes-laval-drayeres",
+    "lac-long-and-lac-rond-loop-from-laval": "hautes-alpes-lacs-long-et-rond",
+    "lac-lavoir-from-the-granges-de-la-vallee-etroite": "hautes-alpes-lac-lavoir",
     "bastione-santa-maria-maddalena-riva-del-garda": "riva-bastione-santa-maria-maddalena",
     "camminando-nella-pace-rovereto": "rovereto-camminando-nella-pace",
     "roggia-di-calavino": "madruzzo-roggia-di-calavino",
