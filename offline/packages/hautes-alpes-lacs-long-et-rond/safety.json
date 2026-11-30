@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-lacs-long-et-rond",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.6,
+    "ascentM": 443,
+    "highestPointM": 2447,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.059346,
+    "lng": 6.525572,
+    "label": "The Laval car park at the head of the Clarée valley (Névache), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.9 km is a mountain path (T2), with a field of boulders above the Lac Rond where the path is faint: keep left as the board says, take care on the rocks and help your dog over them.",
+    "Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "The lakes sit at nearly 2,500 m in open stony country: turn back in thunderstorms or mist, and expect snow until early summer.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lac Long and Lac Rond loop from Laval": "Anello del Lac Long e del Lac Rond da Laval",
+    "The Laval car park at the head of the Clarée valley (Névache), the published start": "Il parcheggio di Laval in testata alla valle della Clarée (Névache), la partenza ufficiale",
+    "About 1.9 km is a mountain path (T2), with a field of boulders above the Lac Rond where the path is faint: keep left as the board says, take care on the rocks and help your dog over them.": "Circa 1,9 km sono un sentiero di montagna (T2), con un campo di massi sopra il Lac Rond dove il sentiero è poco visibile: tieni la sinistra come indica l’ufficio turistico, fai attenzione sulle rocce e aiuta il cane a superarle.",
+    "Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "D’estate su questi pascoli ci sono pecore sorvegliate da grandi cani patou: tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "The lakes sit at nearly 2,500 m in open stony country: turn back in thunderstorms or mist, and expect snow until early summer.": "I laghi sono a quasi 2.500 m in un ambiente sassoso aperto: torna indietro in caso di temporale o nebbia, e aspettati neve fino all’inizio dell’estate."
+  }
+}

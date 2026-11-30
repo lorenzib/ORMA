@@ -77142,6 +77142,144 @@
       ],
       startPoint: { lat: 44.807346, lng: 6.736049, label: "Casse Déserte car park, D902 (Col d’Izoard road), the board’s start" },
       desc: "From the Casse Déserte on the Izoard road through the twisted pines of the Bois Noir and up the alpine meadows to the Lac de Souliers under the Pic de Rochebrune, and back the same way. The board lists 4.8 km there and back, 279 m up and down, 2 h."
+    },
+    'hautes-alpes-lacs-long-et-rond': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 4, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Boucle du lac Long et lac Rond des Muandes”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // Owner ruling 30 Nov 2026 (“Yes, board’s line”): the board’s main route, not the alternative return by the right bank its text also mentions. Commune: Névache. Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”). Roads: none; valley track and mountain paths. The board’s own line starts at the Laval information board 210 m up the track from the Laval car park and goes out to the car park and back first; the stored line follows the same line from the car park, the start the board’s text names (“Depuis le parking de Laval”), so the first and last 210 m are the same track (a lollipop). OSM mountain_hiking (T2) 1.9 km of 8.5 km: caution line, with the boulder field above the Lac Rond. Patou label on the Geotrek record. Dog rule: the tourist office’s lead at all times.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Laval – Lac Long – Lac Rond – Torrent de Brune – Refuge des Drayères (Névache)",
+      distance: 8.6,
+      elevation: 443,
+      hours: '4.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from the Laval car park up to the Lac Long and the Lac Rond and down beside the Brune torrent to the Refuge des Drayères, back on the valley track, as the board publishes it (8.6 km, 443 m of climb, 4:30 h). The first and last 210 m, between the car park and the Laval information board, are the same track.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Laval car park at the head of the Clarée valley above Névache, the board’s start.",
+        "sequence": "Follow the wide stony track up the valley (the GR de Pays Tour du Mont Thabor) on the left bank of the Clarée for a little over a kilometre, to the sign for the Lac Long. Leave the track there on the small path to the right: it climbs gradually through the pastures and joins the Riou Sec stream up to the outflow of the Lac Long. Follow the main path along the left side of the lake, then climb again to the Lac Rond at 2,446 m. Carry on for about twenty minutes and cross a field of boulders with care, keeping to the left where the path is faint, then go down to the left to the outflow of the Lac Rond. Take the path on the left along the outflow down to the Brune torrent and follow the GR57 down its left bank, across several wet patches, to the valley floor and the Refuge des Drayères. Join the wide stony track there and follow it back down the valley to Laval.",
+        "switches": "Stony valley track (Tour du Mont Thabor) to the Lac Long sign; right on the small path up through the pastures by the Riou Sec; left side of the Lac Long; up to the Lac Rond; boulder field, keeping left; left down the outflow to the Brune torrent; GR57 down its left bank to the Refuge des Drayères; valley track back to Laval.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Boucle du lac Long et lac Rond des Muandes (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19591",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lac Long in the Clarée valley, on the walk (Berrucomons on Wikimedia Commons, CC BY-SA 3.0), 30 July 2012, 39 m from the line.",
+        route: "Official loop of 8.6 km from The Laval car park at the head of the Clarée valley (Névache), as the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal) publishes it; the stored line is drawn on 13 OSM ways along the published line, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Laval car park, the GR de Pays Tour du Mont Thabor up the valley track, then right on the path signed Lac Long; from the Lac Rond, the GR57 down the left bank of the Brune torrent to the Refuge des Drayères, and the valley track back to Laval, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.6 km loop, 443 m of climb, 4:30 h, Moyen, between 2,027 m and 2,463 m (Office de Tourisme des Hautes Vallées, Geotrek record 19591 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Boucle du lac Long et lac Rond des Muandes” (Hautes-Alpes Rando, Geotrek record 19591)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), in the Clarée valley",
+          "Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”)",
+          "Commune de Névache: no municipal or prefectoral order with a dog rule was found online; the Écrins national park is not on the line",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.9 km is a mountain path (T2), with a field of boulders above the Lac Rond where the path is faint: keep left as the board says, take care on the rocks and help your dog over them","Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The lakes sit at nearly 2,500 m in open stony country: turn back in thunderstorms or mist, and expect snow until early summer"],
+      terrainType: "Valley track and mountain paths, with a boulder field",
+      shadeDescription: "No shade: open pastures, lakes and stony slopes.",
+      terrainDescription: "A classic family loop at the head of the Clarée valley: up through pastures and rhododendrons to two small lakes under the Cerces, the Lac Long and the Lac Rond, across a field of boulders, then down beside the Brune torrent through wet meadows to the Refuge des Drayères and back on the valley track.",
+      waterDescription: "No drinking water is mapped on the line (OSM). The path follows streams and passes two lakes, and the Refuge des Drayères on the way down serves food and drink in summer. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. Stay on the main path: the board asks walkers to keep off the fragile vegetation along this busy route.",
+      tips: "Start at the Laval car park at the head of the Clarée valley, above Névache: 8.6 km with 443 m of climb, 4 h 30 as the tourist office lists. Go from July, when the snow has gone from the boulder field, and stop at the Refuge des Drayères on the way down.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Boucle du lac Long et lac Rond des Muandes", url: "https://www.alpesrando.net/trek/19591" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "Hautes Vallées tourist office: the Clarée Natura 2000 site", url: "https://www.hautesvallees.com/la-claree/decouvrir/patrimoine-naturel/natura-2000/" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.059346, lng: 6.525572, label: "The Laval car park at the head of the Clarée valley (Névache), the published start" },
+      desc: "A loop from the head of the Clarée valley up through pastures to the Lac Long and the Lac Rond, then down beside the Brune torrent to the Refuge des Drayères and back on the valley track: 8.6 km, 4 h 30 as the Hautes Vallées tourist office lists."
+    },
+    'hautes-alpes-lac-lavoir': {
+      // Hand audit: 30 November 2026, verified on arrival (new-trail Hautes-Alpes batch 4, Hautes Vallées tourist office, French Alps).
+      // the Office de Tourisme des Hautes Vallées on Hautes-Alpes Rando (the Hautes-Alpes department’s Geotrek portal): “Lac Lavoir”, drawn on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // Owner ruling 30 Nov 2026 (“Yes, board’s line”): where the board’s text says two paths above the torrent both lead to the Prat du Plan footbridge, the stored line takes the one the board’s own line draws. Geotrek “Aller-retour”: the published distance, climb and time already include the way back. Commune: Névache (Vallée Étroite). Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”). Roads: 370 m of unclassified lane through the hamlet at the start (3%). OSM mountain_hiking (T2) 2.5 km of 11.1 km: caution line. Patou label on the Geotrek record. Dog rule: the tourist office’s lead at all times.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Granges de la Vallée Étroite – Maison des Chamois – Prat du Plan – Lac Lavoir (Névache)",
+      distance: 11.2,
+      elevation: 544,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the Granges de la Vallée Étroite up the valley track and past the Maison des Chamois to the Lac Lavoir, and back to the hamlet, as the board publishes it (11.2 km, 544 m up and down, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Granges de la Vallée Étroite, the hamlet at the foot of the valley, the board’s start.",
+        "sequence": "Take the wide track through the hamlet of the Granges de la Vallée Étroite: it is the route of the GR57 and the GR5. Follow it for about 2 km to a fork and go left towards the Mont Thabor and the Maison des Chamois, which you can see above (the right-hand track goes to the Col de la Vallée Étroite). Climb steeply to the Maison des Chamois. At the junction by the house keep on the wide track that passes just in front of it and runs along the torrent; two paths run above the torrent here and both lead to the Prat du Plan footbridge. Don’t cross the footbridge: take the small path on the left just before it and make the last climb on the right bank of the torrent to the outflow of the Lac Lavoir. Come back the same way.",
+        "switches": "Wide track through the hamlet (GR57 and GR5) for about 2 km; left at the fork towards the Mont Thabor and the Maison des Chamois; steep climb to the house; wide track past its front along the torrent to the Prat du Plan footbridge; small path on the left just before the bridge, up the right bank to the Lac Lavoir; back the same way.",
+        "sources": [
+          {
+            "label": "Office de Tourisme des Hautes Vallées, Lac Lavoir (route description, Hautes-Alpes Rando)",
+            "url": "https://www.alpesrando.net/trek/19695",
+            "authority": "Office de Tourisme des Hautes Vallées",
+            "tag": "tourist office",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel of San Giacomo at the Granges de la Vallée Étroite, at the start of the walk (Martj9 on Wikimedia Commons, CC BY-SA 4.0), 16 June 2024, 43 m from the line.",
+        route: "Official 11.2 km there and back from the Granges de la Vallée Étroite, as the Office de Tourisme des Hautes Vallées publishes it on Hautes-Alpes Rando; the stored line is drawn on the OSM ways along the board’s published line, out and back the same way.",
+        routeNumbers: "From the Granges de la Vallée Étroite, the GR57 and GR5 track for about 2 km, then left towards the Mont Thabor and the Maison des Chamois; on to the Prat du Plan footbridge and left on the small path up to the Lac Lavoir, then back the same way, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.2 km there and back, 544 m up and down, 4:00 h, Moyen, between 1,758 m and 2,283 m (Office de Tourisme des Hautes Vallées, Geotrek record 19695 on Hautes-Alpes Rando). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme des Hautes Vallées, “Lac Lavoir” (Hautes-Alpes Rando, Geotrek record 19695)",
+          "Office de Tourisme des Hautes Vallées, “Randonner avec mon chien dans les Hautes Vallées”: dogs are welcome on the walking routes but must be kept on a lead at all times (“Maintenez votre chien en laisse à tout moment”), in the Clarée valley and the Vallée Étroite",
+          "Natura 2000: the line is inside the special area of conservation FR9301499 Clarée; the tourist office’s Clarée Natura 2000 page also asks walkers to keep dogs on a lead (“Tenir en laisse votre chien”)",
+          "Commune de Névache: no municipal or prefectoral order with a dog rule was found online; the Écrins national park is not on the line",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 22,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.5 km of the walk, out and back, is a mountain path (T2), with a steep climb to the Maison des Chamois: wear proper shoes and give your dog rests and water","Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The track through the hamlet is shared with cars and mountain bikes: keep your dog close there"],
+      terrainType: "Valley track, then a mountain path",
+      shadeDescription: "Some shade in the larch woods on the valley floor; the climb to the Maison des Chamois and the lake are open.",
+      terrainDescription: "A walk up the Vallée Étroite, once Italian and still with Italian-style hamlets, from the Granges along the valley track and up past the Maison des Chamois beside the torrent to the Lac Lavoir, a small lake at the foot of the Mont Thabor facing the Petit and Grand Séru.",
+      waterDescription: "OSM marks drinking water in the hamlet of the Granges de la Vallée Étroite, at about km 0.2. The path follows the torrent above the Maison des Chamois. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Hautes Vallées tourist office asks for a lead at all times. Chamois and marmots live round the lake: keep your dog close and quiet.",
+      tips: "Start at the car park of the Granges de la Vallée Étroite: 11.2 km there and back with 544 m of climb, 4 h as the tourist office lists. Fill your bottle at the fountain in the hamlet before you set off.",
+      sourceLinks: [
+        { label: "Hautes-Alpes Rando: Lac Lavoir", url: "https://www.alpesrando.net/trek/19695" },
+        { label: "Hautes Vallées tourist office: walking with your dog in the Hautes Vallées", url: "https://www.hautesvallees.com/randonner-avec-mon-chien-dans-les-hautes-vallees/" },
+        { label: "Hautes Vallées tourist office: the Clarée Natura 2000 site", url: "https://www.hautesvallees.com/la-claree/decouvrir/patrimoine-naturel/natura-2000/" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.069166, lng: 6.625402, label: "The car park at the Granges de la Vallée Étroite (Névache), the published start" },
+      desc: "A walk from the Italian-style hamlet of the Granges de la Vallée Étroite up the valley track and past the Maison des Chamois to the Lac Lavoir at the foot of the Mont Thabor, and back the same way: 11.2 km, 4 h as the Hautes Vallées tourist office lists."
     }
   };
 

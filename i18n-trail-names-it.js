@@ -165,6 +165,8 @@ window.ORMA_TRAIL_NAMES_IT = {
   "hautes-alpes-lac-de-roue": "I belvedere del Lac de Roue da Arvieux",
   "hautes-alpes-lac-de-souliers": "Lac de Souliers dalla Casse Déserte",
   "hautes-alpes-lac-du-crachet": "Lac du Crachet da Crévoux",
+  "hautes-alpes-lac-lavoir": "Lac Lavoir dalle Granges della Vallée Étroite",
+  "hautes-alpes-lacs-long-et-rond": "Anello del Lac Long e del Lac Rond da Laval",
   "hautes-alpes-les-terrassettes": "Les Terrassettes dall’abbazia di Boscodon",
   "hautes-alpes-port-st-pierre": "Port Saint-Pierre da Le Sauze-du-Lac",
   "hautes-alpes-tour-du-bois": "Tour du Bois da La Bâtie-Vieille",

@@ -333,8 +333,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 586 and 584 with five more Hautes-Alpes walks: the Balcons de
     // Rambaud and Tour du Bois loops above Gap, the hamlets of Vallouise
     // and Pelvoux, and the Lac de Roue and Lac de Souliers in the Queyras.
-    expect(catalogue).toHaveLength(586);
-    expect(currentSiteTrails(catalogue)).toHaveLength(584);
+    // Then 588 and 586 with two more Hautes Vallées walks above Névache:
+    // the Lac Long and Lac Rond loop from Laval in the Clarée, and the Lac
+    // Lavoir from the Granges de la Vallée Étroite.
+    expect(catalogue).toHaveLength(588);
+    expect(currentSiteTrails(catalogue)).toHaveLength(586);
   });
 
   test('requires the artwork the public trail page needs',()=>{

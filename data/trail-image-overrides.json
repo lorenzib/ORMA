@@ -2723,6 +2723,40 @@
       }
     },
     {
+      "id": "hautes-alpes-lac-lavoir",
+      "approvedReviewId": "commons-hautes-alpes-lac-lavoir-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-vallee-etroite-san-giacomo.jpg",
+        "heroImage": "images/trails/hautes-alpes-vallee-etroite-san-giacomo.jpg",
+        "imageAlt": "A small rendered chapel with a wooden door, a round window and a tall wooden cross in front, with a rock peak and snowy summits behind under a clear blue sky",
+        "imageCredit": "The chapel of San Giacomo at the Granges de la Vallée Étroite, at the start of the walk",
+        "imageCreditText": "The chapel of San Giacomo at the Granges de la Vallée Étroite, at the start of the walk by Martj9",
+        "imageCreator": "Martj9",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:San_Giacomo_-_Vall%C3%A9e_%C3%89troite.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-lacs-long-et-rond",
+      "approvedReviewId": "commons-hautes-alpes-lacs-long-et-rond-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-lac-long.jpg",
+        "heroImage": "images/trails/hautes-alpes-lac-long.jpg",
+        "imageAlt": "A walker with a red backpack and a small brown dog on the grassy shore of a still green mountain lake, below a slope of grass and grey boulders under a blue sky",
+        "imageCredit": "The Lac Long in the Clarée valley, on the walk",
+        "imageCreditText": "The Lac Long in the Clarée valley, on the walk by Berrucomons",
+        "imageCreator": "Berrucomons",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pano_lac_long.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "hautes-alpes-les-terrassettes",
       "approvedReviewId": "commons-hautes-alpes-les-terrassettes-on-route",
       "approvedAt": "2026-11-28T22:00:00.000Z",

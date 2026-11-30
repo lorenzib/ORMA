@@ -152,6 +152,8 @@
     'hautes-alpes-hameaux-de-vallouise': "The hamlets of Vallouise and Pelvoux",
     'hautes-alpes-lac-de-roue': "Lac de Roue belvederes from Arvieux",
     'hautes-alpes-lac-de-souliers': "Lac de Souliers from the Casse Déserte",
+    'hautes-alpes-lac-lavoir': "Lac Lavoir from the Granges de la Vallée Étroite",
+    'hautes-alpes-lacs-long-et-rond': "Lac Long and Lac Rond loop from Laval",
     'hautes-alpes-tour-du-bois': "Tour du Bois from La Bâtie-Vieille",
     'iseo-colmi': "Santa Maria del Giogo to I Colmi",
     'iseo-piramidi-zone': "The earth pyramids of Zone",

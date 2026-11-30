@@ -2303,6 +2303,16 @@
       "name": "Lac de Souliers from the Casse Déserte",
       "slug": "lac-de-souliers-from-the-casse-deserte",
       "gloss": "through twisted pines to a high lake under the Pic de Rochebrune"
+    },
+    "hautes-alpes-lacs-long-et-rond": {
+      "name": "Lac Long and Lac Rond loop from Laval",
+      "slug": "lac-long-and-lac-rond-loop-from-laval",
+      "gloss": "a loop from the head of the Clarée valley up through pastures to two high lakes under the Cerces, and down beside the Brune torrent to the Drayères hut"
+    },
+    "hautes-alpes-lac-lavoir": {
+      "name": "Lac Lavoir from the Granges de la Vallée Étroite",
+      "slug": "lac-lavoir-from-the-granges-de-la-vallee-etroite",
+      "gloss": "a valley track and mountain path from the hamlet of the Vallée Étroite up past the Maison des Chamois to a lake at the foot of the Mont Thabor, and back"
     }
   }
 }
