@@ -328,8 +328,10 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Bozzi and the Rifugio Val Malza, dogs only 15 July to 15 September.
     // Then 580 and 578 with three more Canavese walks (Lugnacco, the Alice
     // and Meugliano lakes, and the Traversella mines with its loop closed).
-    expect(catalogue).toHaveLength(580);
-    expect(currentSiteTrails(catalogue)).toHaveLength(578);
+    // Then 581 and 579 with the Foresta della Deiva loop above Sassello,
+    // from the Beigua park.
+    expect(catalogue).toHaveLength(581);
+    expect(currentSiteTrails(catalogue)).toHaveLength(579);
   });
 
   test('requires the artwork the public trail page needs',()=>{

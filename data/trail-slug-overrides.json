@@ -2273,6 +2273,11 @@
       "name": "The Mines of Traversella",
       "slug": "mines-of-traversella",
       "gloss": "from a mountain village past its old iron mines up to high pastures"
+    },
+    "liguria-beigua-foresta-deiva": {
+      "name": "The Foresta della Deiva loop",
+      "slug": "foresta-della-deiva-sassello",
+      "gloss": "a wide forest road from Sassello up to Castello Bellavista and round the state forest of the Deiva"
     }
   }
 }
