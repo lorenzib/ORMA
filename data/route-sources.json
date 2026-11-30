@@ -4450,6 +4450,54 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T14:00:00.000Z"
     },
+    "lanzo-balme-lago-afframont": {
+      "url": "https://www.outdooractive.com/it/r/805592692",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "BALME Lago Afframont dal Villaggio Albaron",
+      "quote": "Distanza 6 km · Durata 2:55 h · Salita 597 m · Discesa 597 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsangone-selvaggio-bagagera": {
+      "url": "https://www.outdooractive.com/it/r/804249912",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "Unspoiled woods and ancient hamlets in Valsangone - Selvaggio Loop - Bagaggera",
+      "quote": "Distanza 9 km · Durata 3:30 h · Salita 426 m · Discesa 426 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsusa-villar-focchiardo-pian-dell-orso": {
+      "url": "https://www.outdooractive.com/it/r/808971309",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "VILLAR FOCCHIARDO - Pian dell’Orso",
+      "quote": "Distanza 4 km · Durata 2:05 h · Salita 434 m · Discesa 434 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsusa-condove-sentiero-dei-morti": {
+      "url": "https://www.outdooractive.com/it/r/809220002",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "CONDOVE - Il Sentiero dei Morti",
+      "quote": "Distanza 8,7 km · Durata 3:05 h · Salita 351 m · Discesa 351 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsusa-villar-dora-gir-dla-seja": {
+      "url": "https://www.outdooractive.com/it/r/810104447",
+      "publisher": "Val Susa Outdoor (Turismo Torino e Provincia) (Outdooractive)",
+      "name": "VILLAR DORA - Il Gir d’la Seja (Anello della Seja)",
+      "quote": "Distanza 3,2 km · Durata 1:15 h · Salita 198 m · Discesa 198 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "valsangone-sentiero-antica-frontiera": {
+      "url": "https://www.outdooractive.com/it/r/804342468",
+      "publisher": "Turismo Torino e Provincia (Outdooractive)",
+      "name": "Valsangone - Il Sentiero dell’Antica Frontiera - Giaveno",
+      "quote": "Distanza 12,9 km · Durata 4:40 h · Salita 673 m · Discesa 673 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
     "savoie-boucle-de-la-fullie": {
       "url": "https://rando.parcdesbauges.com/trek/14441",
       "publisher": "Parc naturel régional du Massif des Bauges",

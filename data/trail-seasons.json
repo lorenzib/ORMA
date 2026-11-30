@@ -3319,6 +3319,21 @@
         }
       }
     },
+    "lanzo-balme-lago-afframont": {
+      "highPoint": 1976,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1976
+      }
+    },
     "lario-alla-ricerca-di-un-panorama-unico": {
       "highPoint": 1049,
       "snow": {
@@ -9284,6 +9299,30 @@
         "highPoint": 994
       }
     },
+    "valsangone-selvaggio-bagagera": {
+      "highPoint": 1120,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1120
+      }
+    },
+    "valsangone-sentiero-antica-frontiera": {
+      "highPoint": 1443,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1443
+      }
+    },
     "valsesia-campello-monti-alpe-fornale-di-sopra": {
       "highPoint": 1825,
       "snow": {
@@ -9390,6 +9429,18 @@
           "url": "https://www.outdooractive.com/it/r/806631049",
           "accessedAt": "2026-11-19"
         }
+      }
+    },
+    "valsusa-condove-sentiero-dei-morti": {
+      "highPoint": 1058,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1058
       }
     },
     "valsusa-giaglione-forte-santa-chiara": {
@@ -9566,6 +9617,32 @@
           "url": "https://www.outdooractive.com/it/r/809188687",
           "accessedAt": "2026-11-19"
         }
+      }
+    },
+    "valsusa-villar-dora-gir-dla-seja": {
+      "highPoint": 557,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 557
+      }
+    },
+    "valsusa-villar-focchiardo-pian-dell-orso": {
+      "highPoint": 1775,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1775
       }
     },
     "valtellina-passo-di-campagneda": {

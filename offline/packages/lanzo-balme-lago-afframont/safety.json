@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lanzo-balme-lago-afframont",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 597,
+    "highestPointM": 1976,
+    "expectedDuration": "2 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 43
+  },
+  "trailhead": {
+    "lat": 45.30166,
+    "lng": 7.223567,
+    "label": "The Albaron di Savoia restaurant building, Villaggio Albaron, Balme, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The climb is steady and steep the whole way up: take it slowly with older or short-legged dogs.",
+    "You ford a small stream on the way up: it can run higher after rain or snowmelt.",
+    "Cows and goats graze the alp just below the lake in summer: keep your dog on a short lead past them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lake Afframont from Villaggio Albaron": "Il Lago Afframont dal Villaggio Albaron",
+    "The Albaron di Savoia restaurant building, Villaggio Albaron, Balme, the published start": "L’edificio del ristorante Albaron di Savoia, Villaggio Albaron, Balme, la partenza ufficiale",
+    "The climb is steady and steep the whole way up: take it slowly with older or short-legged dogs.": "La salita è costante e ripida per tutto il percorso: vai piano con cani anziani o di taglia piccola.",
+    "You ford a small stream on the way up: it can run higher after rain or snowmelt.": "In salita si guada un piccolo torrente: dopo la pioggia o il disgelo può portare più acqua.",
+    "Cows and goats graze the alp just below the lake in summer: keep your dog on a short lead past them.": "D’estate mucche e capre pascolano nell’alpeggio appena sotto il lago: tieni il cane al guinzaglio corto quando le incroci."
+  }
+}

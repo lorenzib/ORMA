@@ -18,7 +18,7 @@ const walks = [
     pageName: 'La foresta della Deiva',
     loop: true,
     quote: 'Partenza: Sassello · Arrivo: Sassello · Tempo di percorrenza: 4 ore · Difficoltà: T - Turistico · Lunghezza: 13 km · Dislivello: 300 m',
-    area: 'Sassello',
+    area: 'Sassello – Castello Bellavista – Passo Salmaceto (Foresta della Deiva)',
     km1: 13,
     distance: 13,
     elevation: 300,
