@@ -2629,6 +2629,21 @@
       "slug": "sentiero-dell-olivo-arco",
       "gloss": "old-town lanes from Arco’s Viale delle Palme up past the castle, a path through the olive groves at the foot of the Coste di Baone to the thousand-year-old Olif de Bòtes, down to Vigne, over the Dosso di Romarzollo and back through the Stranfora gate"
     },
+    "piedmont-san-mauro-superga": {
+      "name": "San Mauro Torinese to the Basilica di Superga",
+      "slug": "san-mauro-torinese-basilica-di-superga",
+      "gloss": "a woodland path from the old centre of San Mauro Torinese, on the Po, up the Sentiero delle Pietre and along the oak-wooded ridge of the Turin hills to the Basilica di Superga, and back"
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "name": "Gravere to Madonna della Losa (Sui passi di Tino Aime, stage 2)",
+      "slug": "gravere-madonna-della-losa-tino-aime",
+      "gloss": "stage 2 of the “Sui passi di Tino Aime” trail, named for the Val Susa painter: from Gravere above Susa by quiet lanes, forest tracks and steep paths through the hamlets of Deveys and the Case Carboneri, then the Sentiero dei Franchi to the old abbey of Madonna della Losa, and back"
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "name": "Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3)",
+      "slug": "madonna-della-losa-meana-di-susa-tino-aime",
+      "gloss": "stage 3 of the “Sui passi di Tino Aime” trail: from the old abbey of Madonna della Losa above Susa down a path and an old mule track through larch woods, broadleaf woods, old fields and the last vineyards, by Armona and Arnodera to the Case Cordola of Meana di Susa, and back"
+    },
     "winter-maranza-valle-altafossa": {
       "name": "The Altfass valley to the Wieserhütte in winter",
       "slug": "altfasstal-wieserhuette-winter",
