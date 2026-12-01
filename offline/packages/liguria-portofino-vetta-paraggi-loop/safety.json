@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-portofino-vetta-paraggi-loop",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.85,
+    "ascentM": 620,
+    "highestPointM": 489,
+    "expectedDuration": "5 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 62
+  },
+  "trailhead": {
+    "lat": 44.335623,
+    "lng": 9.170679,
+    "label": "Portofino Vetta, the car park of the Hotel Portofino Kulm above Camogli, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The whole walk is in the Portofino park, which asks for dogs on a lead on all its trails.",
+    "About 2 km is graded T2 (mountain path), with stone steps and rocky stretches on the way down to Paraggi and the steep climb from Portofino to Base Zero: take it slowly with older or short-legged dogs.",
+    "Paraggi and Portofino are busy in summer and at weekends, and the walk crosses the coast road at Paraggi: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Portofino Vetta, Paraggi and Portofino loop": "Anello da Portofino Vetta per Paraggi e Portofino",
+    "Portofino Vetta, the car park of the Hotel Portofino Kulm above Camogli, the published start": "Portofino Vetta, il parcheggio dell’Hotel Portofino Kulm sopra Camogli, la partenza indicata",
+    "The whole walk is in the Portofino park, which asks for dogs on a lead on all its trails.": "Tutto il percorso è nel Parco di Portofino, che chiede di tenere i cani al guinzaglio su tutti i sentieri.",
+    "About 2 km is graded T2 (mountain path), with stone steps and rocky stretches on the way down to Paraggi and the steep climb from Portofino to Base Zero: take it slowly with older or short-legged dogs.": "Circa 2 km sono di grado T2 (sentiero di montagna), con scalini in pietra e tratti rocciosi nella discesa verso Paraggi e la ripida salita da Portofino a Base Zero: affrontali con calma con cani anziani o dalle zampe corte.",
+    "Paraggi and Portofino are busy in summer and at weekends, and the walk crosses the coast road at Paraggi: keep your dog close.": "Paraggi e Portofino sono affollati d’estate e nei fine settimana, e a Paraggi il percorso attraversa la strada costiera: tieni il cane vicino."
+  }
+}
