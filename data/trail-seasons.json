@@ -10644,6 +10644,21 @@
         }
       }
     },
+    "zoldo-passo-duran-rifugio-carestiato": {
+      "highPoint": 1830,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1830
+      }
+    },
     "zoldo-rifugio-bosconero": {
       "highPoint": 1366,
       "snow": {
