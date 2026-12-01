@@ -598,6 +598,125 @@
       }
     },
     {
+      "id": "bern-adelboden-buetschi-hahnenmoos",
+      "approvedReviewId": "mapillary-bern-adelboden-buetschi-hahnenmoos-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-adelboden-buetschi-path.jpg",
+        "heroImage": "images/trails/bern-adelboden-buetschi-path.jpg",
+        "imageAlt": "A wide gravel track through flowering green alpine pasture, climbing towards a mountain inn on a grassy ridge under a blue sky",
+        "imageCredit": "The track over the high pastures on the way to the Hahnenmoos pass",
+        "imageCreditText": "The track over the high pastures on the way to the Hahnenmoos pass by Yha1",
+        "imageCreator": "Yha1",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1683958405680216",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bern-gasterntal-selden-gandboedeli",
+      "approvedReviewId": "commons-bern-gasterntal-selden-gandboedeli-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-gasterntal-kander-selden.jpg",
+        "heroImage": "images/trails/bern-gasterntal-kander-selden.jpg",
+        "imageAlt": "A rushing glacial river over a wide bed of grey stones between fir woods, with steep green mountains and patches of snow at the head of the valley",
+        "imageCredit": "The Kander at Selden, at the start of the walk",
+        "imageCreditText": "The Kander at Selden, at the start of the walk by Adrian Michael",
+        "imageCreator": "Adrian Michael",
+        "imageLicence": "CC BY 2.5",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kander_Selden.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bern-gsteig-chastalet",
+      "approvedReviewId": "commons-bern-gsteig-chastalet-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-gsteig-innergsteig-footbridge.jpg",
+        "heroImage": "images/trails/bern-gsteig-innergsteig-footbridge.jpg",
+        "imageAlt": "A narrow metal footbridge with railings leading into green woodland, beside a post of yellow Swiss hiking signs",
+        "imageCredit": "The Innergsteig footbridge over the Saane, on the walk",
+        "imageCreditText": "The Innergsteig footbridge over the Saane, on the walk by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Innergsteig-Steg_%C3%BCber_die_Saane,_Gsteig_BE_20220618-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bern-interlaken-harder-kulm",
+      "approvedReviewId": "commons-bern-interlaken-harder-kulm-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-harder-kulm-view.jpg",
+        "heroImage": "images/trails/bern-harder-kulm-view.jpg",
+        "imageAlt": "A view down a wooded slope to a turquoise lake and the town of Interlaken on the valley floor, below rugged mountains with spring snow on the tops",
+        "imageCredit": "Interlaken and the lake from the path up the Harder",
+        "imageCreditText": "Interlaken and the lake from the path up the Harder by Robot8A",
+        "imageCreator": "Robot8A",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Interlaken_2023_15_24_38_417000.jpeg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bern-leissigen-panoramabruecke-meielisalp",
+      "approvedReviewId": "commons-bern-leissigen-panoramabruecke-meielisalp-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-leissigen-station.jpg",
+        "heroImage": "images/trails/bern-leissigen-station.jpg",
+        "imageAlt": "A brown wooden station building with a blue Leissigen sign beside the railway, a wooded mountainside and big summer clouds behind",
+        "imageCredit": "Leissigen station, the start and end of the walk",
+        "imageCreditText": "Leissigen station, the start and end of the walk by Foto Fitti",
+        "imageCreator": "Foto Fitti",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Leissigen,_Switzerland_-_panoramio_(2).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bern-wimmis-oey-maerzenbecher",
+      "approvedReviewId": "commons-bern-wimmis-oey-maerzenbecher-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-wimmis-forest.jpg",
+        "heroImage": "images/trails/bern-wimmis-forest.jpg",
+        "imageAlt": "Dark fir trees and a larch turning orange in front of a pale limestone mountain under a blue sky",
+        "imageCredit": "Autumn woods on the walk between Wimmis and Oey",
+        "imageCreditText": "Autumn woods on the walk between Wimmis and Oey by Geri340",
+        "imageCreator": "Geri340",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Umgebung_Diemtigtal_07.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bern-zweisimmen-burgenweg",
+      "approvedReviewId": "commons-bern-zweisimmen-burgenweg-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-zweisimmen-ey-bridge.jpg",
+        "heroImage": "images/trails/bern-zweisimmen-ey-bridge.jpg",
+        "imageAlt": "A curved white steel footbridge over a fast grey-green river, with meadows, scattered farmhouses and wooded hills behind",
+        "imageCredit": "The Ey bridge over the Simme at Zweisimmen, on the walk",
+        "imageCreditText": "The Ey bridge over the Simme at Zweisimmen, on the walk by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ey-Br%C3%BCcke_%C3%BCber_die_Simme,_Zweisimmen_BE_20220604-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "bormio-da-arnoga-al-rifugio-federico",
       "approvedReviewId": "commons-bormio-da-arnoga-al-rifugio-federico-on-route",
       "approvedAt": "2026-10-28T12:00:00.000Z",

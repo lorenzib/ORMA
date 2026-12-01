@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:29:39.661Z",
+  "generatedAt": "2026-12-01T19:08:49.376Z",
   "regions": {
     "dolomites": {
       "trailCount": 390,
@@ -718,8 +718,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 22,
-      "trails": "data/regions/switzerland-trails.js?v=7220b34d68e2",
+      "trailCount": 29,
+      "trails": "data/regions/switzerland-trails.js?v=4be96db7750d",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -742,7 +742,14 @@
         "unterengadin-guarda-ardez-hike-between-two-engadin-villages": "data/trail-details/unterengadin-guarda-ardez-hike-between-two-engadin-villages.js?v=fe9d1a5c2a33",
         "unterengadin-s-charl-alp-sesvenna-return": "data/trail-details/unterengadin-s-charl-alp-sesvenna-return.js?v=818d9d9c0dbe",
         "unterengadin-zernez-brail": "data/trail-details/unterengadin-zernez-brail.js?v=a91c0f27972b",
-        "ascona-locarno-foroglio-calnegia-foroglio": "data/trail-details/ascona-locarno-foroglio-calnegia-foroglio.js?v=82d6b5f20ee2"
+        "ascona-locarno-foroglio-calnegia-foroglio": "data/trail-details/ascona-locarno-foroglio-calnegia-foroglio.js?v=82d6b5f20ee2",
+        "bern-leissigen-panoramabruecke-meielisalp": "data/trail-details/bern-leissigen-panoramabruecke-meielisalp.js?v=84a37d8d0402",
+        "bern-gsteig-chastalet": "data/trail-details/bern-gsteig-chastalet.js?v=6751cb1c72da",
+        "bern-interlaken-harder-kulm": "data/trail-details/bern-interlaken-harder-kulm.js?v=7acd8b702b08",
+        "bern-wimmis-oey-maerzenbecher": "data/trail-details/bern-wimmis-oey-maerzenbecher.js?v=3fc132c76ee0",
+        "bern-zweisimmen-burgenweg": "data/trail-details/bern-zweisimmen-burgenweg.js?v=0582bf556631",
+        "bern-adelboden-buetschi-hahnenmoos": "data/trail-details/bern-adelboden-buetschi-hahnenmoos.js?v=9be00b5545c6",
+        "bern-gasterntal-selden-gandboedeli": "data/trail-details/bern-gasterntal-selden-gandboedeli.js?v=8edde337619b"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1387,7 +1394,14 @@
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": "switzerland",
     "unterengadin-s-charl-alp-sesvenna-return": "switzerland",
     "unterengadin-zernez-brail": "switzerland",
-    "ascona-locarno-foroglio-calnegia-foroglio": "switzerland"
+    "ascona-locarno-foroglio-calnegia-foroglio": "switzerland",
+    "bern-leissigen-panoramabruecke-meielisalp": "switzerland",
+    "bern-gsteig-chastalet": "switzerland",
+    "bern-interlaken-harder-kulm": "switzerland",
+    "bern-wimmis-oey-maerzenbecher": "switzerland",
+    "bern-zweisimmen-burgenweg": "switzerland",
+    "bern-adelboden-buetschi-hahnenmoos": "switzerland",
+    "bern-gasterntal-selden-gandboedeli": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2026,6 +2040,13 @@
     "storo-castagneti-di-darzo": "castagneti-di-darzo-storo",
     "ledro-land-art-pur": "ledro-land-art-pur",
     "zoldo-passo-duran-rifugio-carestiato": "passo-duran-rifugio-carestiato",
+    "bern-leissigen-panoramabruecke-meielisalp": "leissigen-suspension-bridge-and-meielisalp-loop",
+    "bern-gsteig-chastalet": "chastalet-loop-from-gsteig",
+    "bern-interlaken-harder-kulm": "harder-kulm-from-interlaken-ost",
+    "bern-wimmis-oey-maerzenbecher": "wimmis-to-oey-and-back",
+    "bern-zweisimmen-burgenweg": "zweisimmen-castles-trail-loop",
+    "bern-adelboden-buetschi-hahnenmoos": "hahnenmoos-pass-from-berglaeger",
+    "bern-gasterntal-selden-gandboedeli": "gasterntal-loop-from-selden-to-gantboedeli",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2665,6 +2686,13 @@
     "castagneti-di-darzo-storo": "storo-castagneti-di-darzo",
     "ledro-land-art-pur": "ledro-land-art-pur",
     "passo-duran-rifugio-carestiato": "zoldo-passo-duran-rifugio-carestiato",
+    "leissigen-suspension-bridge-and-meielisalp-loop": "bern-leissigen-panoramabruecke-meielisalp",
+    "chastalet-loop-from-gsteig": "bern-gsteig-chastalet",
+    "harder-kulm-from-interlaken-ost": "bern-interlaken-harder-kulm",
+    "wimmis-to-oey-and-back": "bern-wimmis-oey-maerzenbecher",
+    "zweisimmen-castles-trail-loop": "bern-zweisimmen-burgenweg",
+    "hahnenmoos-pass-from-berglaeger": "bern-adelboden-buetschi-hahnenmoos",
+    "gasterntal-loop-from-selden-to-gantboedeli": "bern-gasterntal-selden-gandboedeli",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

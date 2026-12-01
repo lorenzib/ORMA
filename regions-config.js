@@ -352,6 +352,20 @@
     ['Olivone', 46.5300, 8.9430, 'Valle di Blenio', 'switzerland', 'ticino'],
     ['Lugano', 46.0040, 8.9510, 'Lugano', 'switzerland', 'ticino'],
     ['Mendrisio', 45.8700, 8.9810, 'Mendrisiotto', 'switzerland', 'ticino'],
+    // Bern (Bernese Oberland): village centres, so each walk lands in its own valley.
+    ['Interlaken', 46.6863, 7.8632, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Leissigen', 46.6550, 7.7749, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Spiez', 46.6880, 7.6800, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Wimmis', 46.6757, 7.6358, 'Simmental – Diemtigtal', 'switzerland', 'bern'],
+    ['Oey (Diemtigtal)', 46.6593, 7.5763, 'Simmental – Diemtigtal', 'switzerland', 'bern'],
+    ['Zweisimmen', 46.5536, 7.3745, 'Saanenland – Upper Simmental', 'switzerland', 'bern'],
+    ['Gstaad', 46.4750, 7.2860, 'Saanenland – Upper Simmental', 'switzerland', 'bern'],
+    ['Gsteig b. Gstaad', 46.3853, 7.2674, 'Saanenland – Upper Simmental', 'switzerland', 'bern'],
+    ['Frutigen', 46.5880, 7.6480, 'Adelboden – Frutigen', 'switzerland', 'bern'],
+    ['Adelboden', 46.4925, 7.5595, 'Adelboden – Frutigen', 'switzerland', 'bern'],
+    ['Bergläger (Adelboden)', 46.4688, 7.5332, 'Adelboden – Frutigen', 'switzerland', 'bern'],
+    ['Kandersteg', 46.4947, 7.6745, 'Kandersteg – Gasterntal', 'switzerland', 'bern'],
+    ['Selden (Gasterntal)', 46.4451, 7.7249, 'Kandersteg – Gasterntal', 'switzerland', 'bern'],
 
     // ---- Valle d'Aosta ----
     // Courmayeur and Chamonix are 15 km apart through the Mont Blanc tunnel,

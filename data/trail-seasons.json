@@ -533,6 +533,104 @@
         }
       }
     },
+    "bern-adelboden-buetschi-hahnenmoos": {
+      "highPoint": 2018,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2018
+      }
+    },
+    "bern-gasterntal-selden-gandboedeli": {
+      "highPoint": 1749,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Gasterntal bus Kandersteg – Selden, daily 30 May to 4 October 2026 (BLS)",
+          "url": "https://www.bls.ch/de/freizeit-und-ferien/ausfluege/kandersteg-wanderung-gasterntal",
+          "accessedAt": "2026-12-01"
+        }
+      }
+    },
+    "bern-gsteig-chastalet": {
+      "highPoint": 1491,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Gsteig wildlife rest zones Walliser Wispile and Schattflüe: no winter hiking (geo.admin.ch, layer ch.bafu.wrz-wildruhezonen_portal)",
+          "url": "https://map.geo.admin.ch/?layers=ch.bafu.wrz-wildruhezonen_portal",
+          "accessedAt": "2026-12-01"
+        }
+      }
+    },
+    "bern-interlaken-harder-kulm": {
+      "highPoint": 1245,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1245
+      }
+    },
+    "bern-leissigen-panoramabruecke-meielisalp": {
+      "highPoint": 831,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 831
+      }
+    },
+    "bern-wimmis-oey-maerzenbecher": {
+      "highPoint": 890,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 890
+      }
+    },
+    "bern-zweisimmen-burgenweg": {
+      "highPoint": 996,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 996
+      }
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "highPoint": 2131,
       "snow": {

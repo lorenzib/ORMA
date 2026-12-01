@@ -383,8 +383,14 @@ describe('the existing-site verification boundary',()=>{
     // Dolomites box: Garda Trentino, Ledro, Valsugana, Rovereto and Storo.
     // Then 637 and 635 with one Dolomites walk from the Consorzio Val di
     // Zoldo Turismo: Passo Duran to the Rifugio Carestiato.
-    expect(catalogue).toHaveLength(637);
-    expect(currentSiteTrails(catalogue)).toHaveLength(635);
+    // Then 643 and 641 with the first six Bernese Oberland walks:
+    // Leissigen, Gsteig, the Harder Kulm, Wimmis, Zweisimmen and the
+    // Hahnenmoos pass.
+    // Then 644 and 642 with the first seven Bernese Oberland walks:
+    // Leissigen, Gsteig, the Harder Kulm, Wimmis, Zweisimmen, the
+    // Hahnenmoos pass and the Gasterntal.
+    expect(catalogue).toHaveLength(644);
+    expect(currentSiteTrails(catalogue)).toHaveLength(642);
   });
 
   test('requires the artwork the public trail page needs',()=>{
