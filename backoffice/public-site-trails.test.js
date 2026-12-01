@@ -375,11 +375,17 @@ describe('the existing-site verification boundary',()=>{
     // board: Monte Galero above Garessio, the Colletto della Lausa loop
     // from Entracque, the Colle della Boaria above Limone Piemonte and the
     // Rifugio Soria Ellena from San Giacomo di Entracque.
-    // Then 628 and 626 with two more winter walks the boards keep cleared
+    // Then 628 and 626 with two Veneto walks from CAI Vicenza in the Catena
+    // delle Tre Croci: Marana to the Passo della Porta and the Rifugio
+    // Bertagnoli to the Passo Laghetto (each one way on CAI's page, walked
+    // there and back).
+    // Then 636 and 634 with the first eight Trentino walks outside the
+    // Dolomites box: Garda Trentino, Ledro, Valsugana, Rovereto and Storo.
+    // Then 638 and 636 with two more winter walks the boards keep cleared
     // or prepared: the Altfass valley above Meransen to the Wieserhütte
-    // (Gitschberg Jochtal) and the Elisabeth Promenade at Carezza (Eggental).
-    expect(catalogue).toHaveLength(628);
-    expect(currentSiteTrails(catalogue)).toHaveLength(626);
+    // (Gitschberg Jochtal)
+    expect(catalogue).toHaveLength(638);
+    expect(currentSiteTrails(catalogue)).toHaveLength(636);
   });
 
   test('requires the artwork the public trail page needs',()=>{
