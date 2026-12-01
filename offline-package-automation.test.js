@@ -150,7 +150,7 @@ describe('the publish step, run against a scratch repository', () => {
       'echo "$*" >> "$GH_LOG"',
       'case "$1 $2" in',
       '  "pr list") echo "$OPEN_PR" ;;',
-      '  "pr create") echo "https://github.com/lorenzib/ORMA/pull/77" ;;',
+      '  "pr create") echo "$GH_TOKEN" > "$GH_LOG.token"; echo "https://github.com/lorenzib/ORMA/pull/77" ;;',
       '  "pr view") case "$*" in *mergeStateStatus*) echo "MERGED CLEAN" ;; *headRefOid*) echo abc ;; *) echo MERGED ;; esac ;;',
       'esac',
     ].join('\n'), { mode:0o755 });
@@ -183,15 +183,16 @@ describe('the publish step, run against a scratch repository', () => {
     fs.writeFileSync(path.join(work, 'offline-packages.js'), 'v2\n');
   }
 
-  function run(repo, openPr = ''){
+  function run(repo, openPr = '', env = { PR_TOKEN:'pr-token', GH_TOKEN:'workflow-token' }){
     const result = spawnSync('bash', ['-c', `sleep(){ :; }\n${publish}`], {
       cwd:repo.work,
       encoding:'utf8',
-      env:{ ...process.env, PATH:`${repo.bin}:${process.env.PATH}`, GH_LOG:repo.log, OPEN_PR:openPr, GITHUB_REPOSITORY:'lorenzib/ORMA' },
+      env:{ ...process.env, PATH:`${repo.bin}:${process.env.PATH}`, GH_LOG:repo.log, OPEN_PR:openPr, GITHUB_REPOSITORY:'lorenzib/ORMA', ...env },
     });
     const calls = fs.existsSync(repo.log) ? fs.readFileSync(repo.log, 'utf8').trim().split('\n') : [];
     const pushed = spawnSync('git', ['rev-parse', '--verify', '--quiet', 'refs/heads/orma-bot/offline-packages'], { cwd:repo.origin }).status === 0;
-    return { status:result.status, out:result.stdout + result.stderr, calls, pushed };
+    const prToken = fs.existsSync(`${repo.log}.token`) ? fs.readFileSync(`${repo.log}.token`, 'utf8').trim() : null;
+    return { status:result.status, out:result.stdout + result.stderr, calls, pushed, prToken };
   }
 
   test('nothing to build and no open package PR: it does nothing', () => {
@@ -240,6 +241,19 @@ describe('the publish step, run against a scratch repository', () => {
     expect(result.calls.some(call => call.startsWith('pr create --base main --head orma-bot/offline-packages'))).toBe(true);
     expect(result.calls.some(call => call.startsWith('pr close'))).toBe(false);
     expect(result.calls).toContain('workflow run deploy-pages.yml --ref main');
+    // The workflow token may not open pull requests (repository setting off
+    // since 28 Nov 2026), so the PR is opened with ORMA_PR_TOKEN.
+    expect(result.prToken).toBe('pr-token');
+  });
+
+  test('without ORMA_PR_TOKEN: it pushes the branch, opens no PR and says which secret is missing', () => {
+    const repo = scratch();
+    addPackage(repo.work);
+    const result = run(repo, '', { PR_TOKEN:'', GH_TOKEN:'workflow-token' });
+    expect(result.status).toBe(1);
+    expect(result.pushed).toBe(true);
+    expect(result.out).toContain('ORMA_PR_TOKEN');
+    expect(result.calls.some(call => call.startsWith('pr create'))).toBe(false);
   });
 
   test('a change outside the generated files stops it before anything is pushed', () => {
