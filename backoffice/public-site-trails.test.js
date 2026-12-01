@@ -385,8 +385,11 @@ describe('the existing-site verification boundary',()=>{
     // Zoldo Turismo: Passo Duran to the Rifugio Carestiato.
     // Then 640 and 638 with three more Trentino walks: Stenico, Levico
     // Terme and Cadine above Trento.
-    expect(catalogue).toHaveLength(640);
-    expect(currentSiteTrails(catalogue)).toHaveLength(638);
+    // Then 643 and 641 with the first North Tyrol walks: around the
+    // Thiersee (Kufsteinerland), to the Obernberger See (Wipptal) and to
+    // the Hämmermoosalm (Region Seefeld).
+    expect(catalogue).toHaveLength(643);
+    expect(currentSiteTrails(catalogue)).toHaveLength(641);
   });
 
   test('requires the artwork the public trail page needs',()=>{

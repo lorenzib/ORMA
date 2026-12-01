@@ -1042,6 +1042,12 @@
       ],
       "highPoint": 1322
     },
+    "kufsteinerland-winterspaziergang-um-den-thiersee": {
+      "regions": [
+        "AT-07-05"
+      ],
+      "highPoint": 633
+    },
     "lago-braies": {
       "regions": [
         "IT-32-BZ-19"
@@ -2330,6 +2336,12 @@
       ],
       "highPoint": 2426
     },
+    "seefeld-wanderung-zur-haemmermoosalm": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1406
+    },
     "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele": {
       "regions": [
         "IT-32-BZ-18",
@@ -3242,6 +3254,12 @@
         "IT-32-BZ-18-02"
       ],
       "highPoint": 1070
+    },
+    "wipptal-zum-obernbergersee": {
+      "regions": [
+        "AT-07-22"
+      ],
+      "highPoint": 1599
     },
     "zoldo-bosco-secolare": {
       "regions": [

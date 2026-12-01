@@ -3573,6 +3573,23 @@
       }
     },
     {
+      "id": "kufsteinerland-winterspaziergang-um-den-thiersee",
+      "approvedReviewId": "commons-kufsteinerland-winterspaziergang-um-den-thiersee-on-route",
+      "approvedAt": "2026-12-01T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kufsteinerland-thiersee.jpg",
+        "heroImage": "images/trails/kufsteinerland-thiersee.jpg",
+        "imageAlt": "A calm blue lake reflecting a village of chalets and a wooded mountain with a pale rock face, under a clear blue sky, with a bare tree branch at the right edge",
+        "imageCredit": "The Thiersee and Vorderthiersee from the lakeside path",
+        "imageCreditText": "The Thiersee and Vorderthiersee from the lakeside path by Italo Greco",
+        "imageCreator": "Italo Greco",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Thiersee_-_Studio_su_di_un_lago_ghiacciato_(12661733935).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lago-carezza",
       "approvedAt": "2026-10-19T14:27:29.317Z",
       "fields": {
@@ -8001,6 +8018,23 @@
       }
     },
     {
+      "id": "seefeld-wanderung-zur-haemmermoosalm",
+      "approvedReviewId": "commons-seefeld-wanderung-zur-haemmermoosalm-on-route",
+      "approvedAt": "2026-12-01T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-haemmermoosalm.jpg",
+        "heroImage": "images/trails/seefeld-haemmermoosalm.jpg",
+        "imageAlt": "A gravel track leading through a meadow of yellow flowers to wooden alpine huts at the edge of a spruce forest, below a long pale limestone ridge under a blue sky",
+        "imageCredit": "The Hämmermoosalm under the Wetterstein, at the turn of the walk",
+        "imageCreditText": "The Hämmermoosalm under the Wetterstein, at the turn of the walk by Edelmauswaldgeist",
+        "imageCreator": "Edelmauswaldgeist",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%A4mmermoosalm.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele",
       "approvedReviewId": "mapillary-seiseralm-alla-volta-della-trappola-d-orso-a-s-michele-on-route",
       "approvedAt": "2026-10-29T20:00:00.000Z",
@@ -10700,6 +10734,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Passeggiata_con_i_fiocchi_di_neve.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "wipptal-zum-obernbergersee",
+      "approvedReviewId": "commons-wipptal-zum-obernbergersee-on-route",
+      "approvedAt": "2026-12-01T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wipptal-obernberger-see.jpg",
+        "heroImage": "images/trails/wipptal-obernberger-see.jpg",
+        "imageAlt": "A clear green mountain lake with limestone boulders in the foreground, ringed by spruce woods and grassy mountains under a cloudy sky",
+        "imageCredit": "The Obernberger See, at the turn of the walk",
+        "imageCreditText": "The Obernberger See, at the turn of the walk by Basotxerri",
+        "imageCreator": "Basotxerri",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Obernberger_See_-BT-_06.jpg",
         "imageSourceType": "licensed-source"
       }
     },

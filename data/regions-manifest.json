@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T18:20:44.977Z",
+  "generatedAt": "2026-12-01T22:51:07.307Z",
   "regions": {
     "dolomites": {
       "trailCount": 393,
-      "trails": "data/regions/dolomites-trails.js?v=f0668b9bd281",
+      "trails": "data/regions/dolomites-trails.js?v=b25522b43055",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -688,8 +688,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 23,
-      "trails": "data/regions/tyrol-trails.js?v=6df0ae0ae155",
+      "trailCount": 26,
+      "trails": "data/regions/tyrol-trails.js?v=6d20c1b0f01b",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=0bbd094e44f4",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -713,7 +713,10 @@
         "weissensee-nordic-8-naggler-alm": "data/trail-details/weissensee-nordic-8-naggler-alm.js?v=69977b7ca8b6",
         "weissensee-techendorf-tschabitscher-kreuzwirt": "data/trail-details/weissensee-techendorf-tschabitscher-kreuzwirt.js?v=a3ab1725968b",
         "weissensee-ortsee-ronacherfels": "data/trail-details/weissensee-ortsee-ronacherfels.js?v=11a99a7d55a2",
-        "gailtal-auernig-hoehenweg": "data/trail-details/gailtal-auernig-hoehenweg.js?v=dad0807cb244"
+        "gailtal-auernig-hoehenweg": "data/trail-details/gailtal-auernig-hoehenweg.js?v=dad0807cb244",
+        "kufsteinerland-winterspaziergang-um-den-thiersee": "data/trail-details/kufsteinerland-winterspaziergang-um-den-thiersee.js?v=7027827620f2",
+        "seefeld-wanderung-zur-haemmermoosalm": "data/trail-details/seefeld-wanderung-zur-haemmermoosalm.js?v=c1beaa79e019",
+        "wipptal-zum-obernbergersee": "data/trail-details/wipptal-zum-obernbergersee.js?v=a7e97bc6f891"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1372,6 +1375,9 @@
     "weissensee-techendorf-tschabitscher-kreuzwirt": "tyrol",
     "weissensee-ortsee-ronacherfels": "tyrol",
     "gailtal-auernig-hoehenweg": "tyrol",
+    "kufsteinerland-winterspaziergang-um-den-thiersee": "tyrol",
+    "seefeld-wanderung-zur-haemmermoosalm": "tyrol",
+    "wipptal-zum-obernbergersee": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2035,6 +2041,9 @@
     "stenico-cascata-rio-bianco": "cascata-rio-bianco-stenico",
     "levico-forte-delle-benne": "forte-delle-benne-levico-terme",
     "trento-cadine-sorasas": "cadine-sorasas-trento",
+    "kufsteinerland-winterspaziergang-um-den-thiersee": "winterspaziergang-um-den-thiersee",
+    "seefeld-wanderung-zur-haemmermoosalm": "wanderung-zur-haemmermoosalm",
+    "wipptal-zum-obernbergersee": "zum-obernbergersee",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2677,6 +2686,9 @@
     "cascata-rio-bianco-stenico": "stenico-cascata-rio-bianco",
     "forte-delle-benne-levico-terme": "levico-forte-delle-benne",
     "cadine-sorasas-trento": "trento-cadine-sorasas",
+    "winterspaziergang-um-den-thiersee": "kufsteinerland-winterspaziergang-um-den-thiersee",
+    "wanderung-zur-haemmermoosalm": "seefeld-wanderung-zur-haemmermoosalm",
+    "zum-obernbergersee": "wipptal-zum-obernbergersee",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

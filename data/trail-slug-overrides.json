@@ -2573,6 +2573,21 @@
       "name": "Cadine, the Sorasas and its First World War posts",
       "slug": "cadine-sorasas-trento",
       "gloss": "a forest road and an old mule track from Cadine up the Sorasas, past the restored Fuciliera and the Pontesel viewpoint high above the Adige valley, to the posts at Spazadomeneghe, and down a winding forest road"
+    },
+    "kufsteinerland-winterspaziergang-um-den-thiersee": {
+      "name": "Around the Thiersee",
+      "slug": "winterspaziergang-um-den-thiersee",
+      "gloss": "a level lakeside path all the way round the Thiersee, with views back to Vorderthiersee"
+    },
+    "wipptal-zum-obernbergersee": {
+      "name": "To the Obernberger See",
+      "slug": "zum-obernbergersee",
+      "gloss": "a forest road from the end of the Obernberg valley up to the green Obernberger See, and back the same way"
+    },
+    "seefeld-wanderung-zur-haemmermoosalm": {
+      "name": "To the Hämmermoosalm",
+      "slug": "wanderung-zur-haemmermoosalm",
+      "gloss": "a broad forest track from the Salzbach car park in the Gaistal up to the Hämmermoosalm hut, and back the same way"
     }
   }
 }
