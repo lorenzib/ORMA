@@ -2503,6 +2503,16 @@
       "name": "Rifugio Soria Ellena from San Giacomo di Entracque",
       "slug": "rifugio-soria-ellena-from-san-giacomo-di-entracque",
       "gloss": "a climb on an old dirt road from San Giacomo di Entracque up the Vallone della Barra, where the park released bearded vultures, to the wide pastures of the Piano del Praiet and the Rifugio Soria Ellena below Monte Gelas, and back the same way"
+    },
+    "winter-maranza-valle-altafossa": {
+      "name": "The Altfass valley to the Wieserhütte in winter",
+      "slug": "altfasstal-wieserhuette-winter",
+      "gloss": "a prepared winter path up the quiet Altfass valley above Meransen to the Wieserhütte, and back"
+    },
+    "winter-carezza-passeggiata-elisabetta": {
+      "name": "The Elisabeth Promenade at Carezza in winter",
+      "slug": "carezza-elisabeth-promenade-winter",
+      "gloss": "a cleared winter walk past the Grand Hotel and old farms to the Empress Elisabeth monument, and back"
     }
   }
 }

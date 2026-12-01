@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "winter-carezza-passeggiata-elisabetta",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.8,
+    "ascentM": 160,
+    "highestPointM": 1630,
+    "expectedDuration": "2 h 55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 46.407706,
+    "lng": 11.591549,
+    "label": "The Paolina car park and bus stop at Carezza, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.408249,
+      "lng": 11.589539,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4088643,
+      "lng": 11.5866188,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Icy patches on the cleared lanes and paths after a frost: spikes help.",
+    "About a fifth of the walk is on quiet asphalt lanes and hotel access roads, which may be salted: keep your dog close and rinse its paws afterwards.",
+    "Busy with skiers and walkers around Carezza at the start: keep your dog close.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Elisabeth Promenade at Carezza in winter": "La Passeggiata Elisabetta a Carezza d’inverno",
+    "The Paolina car park and bus stop at Carezza, the published start": "Il parcheggio e la fermata Paolina a Carezza, la partenza ufficiale",
+    "Icy patches on the cleared lanes and paths after a frost: spikes help.": "Tratti ghiacciati sulle stradine e sui sentieri sgomberati dopo una gelata: i ramponcini aiutano.",
+    "About a fifth of the walk is on quiet asphalt lanes and hotel access roads, which may be salted: keep your dog close and rinse its paws afterwards.": "Circa un quinto del percorso è su stradine asfaltate tranquille e strade d’accesso agli alberghi, che possono essere salate: tieni il cane vicino e sciacquagli le zampe alla fine.",
+    "Busy with skiers and walkers around Carezza at the start: keep your dog close.": "Molti sciatori ed escursionisti intorno a Carezza alla partenza: tieni il cane vicino."
+  }
+}

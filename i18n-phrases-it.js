@@ -1243,7 +1243,7 @@ window.ORMA_PHRASES_IT = {
   "Tyrol & Carinthia, Austria": "Tirolo e Carinzia, Austria",
   "Unconfirmed community report": "Segnalazione della community non confermata",
   "Under 1 year (puppy)": "Meno di 1 anno (cucciolo)",
-  "Under 250 m climb": "Sotto i 250 m di dislivello",
+  "Under 350 m climb": "Sotto i 350 m di dislivello",
   "Under 5 kg": "Meno di 5 kg",
   "Under 5 km": "Meno di 5 km",
   "Unnamed place": "Luogo senza nome",

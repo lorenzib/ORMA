@@ -3111,6 +3111,16 @@
       "noSunShare": 0.64,
       "points": 11
     },
+    "winter-carezza-passeggiata-elisabetta": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "winter-maranza-valle-altafossa": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "winter-pozza-canto-acqua": {
       "hours": 5.1,
       "noSunShare": 0,

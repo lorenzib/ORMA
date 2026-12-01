@@ -625,6 +625,8 @@ window.ORMA_TRAIL_NAMES_IT = {
   "weissensee-slow-trail": "Slow Trail Weissensee",
   "weissensee-techendorf-tschabitscher-kreuzwirt": "Da Techendorf al Kreuzwirt, Weissensee",
   "weissensee-wasserleben": "Sentiero natura Was(s)erleben, sponda est del Weissensee",
+  "winter-carezza-passeggiata-elisabetta": "La Passeggiata Elisabetta a Carezza d’inverno",
+  "winter-maranza-valle-altafossa": "La Valle Altafossa fino al Rifugio Wieser d’inverno",
   "winter-pozza-canto-acqua": "Pozza lungo l’Avisio d’inverno",
   "winter-steinegg-osservatorio": "Da Steinegg all’osservatorio di Gummer d’inverno",
   "winter-voels-voelser-weiher": "Da Völs al Völser Weiher d’inverno",

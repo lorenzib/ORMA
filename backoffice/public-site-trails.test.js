@@ -375,8 +375,11 @@ describe('the existing-site verification boundary',()=>{
     // board: Monte Galero above Garessio, the Colletto della Lausa loop
     // from Entracque, the Colle della Boaria above Limone Piemonte and the
     // Rifugio Soria Ellena from San Giacomo di Entracque.
-    expect(catalogue).toHaveLength(626);
-    expect(currentSiteTrails(catalogue)).toHaveLength(624);
+    // Then 628 and 626 with two more winter walks the boards keep cleared
+    // or prepared: the Altfass valley above Meransen to the Wieserhütte
+    // (Gitschberg Jochtal) and the Elisabeth Promenade at Carezza (Eggental).
+    expect(catalogue).toHaveLength(628);
+    expect(currentSiteTrails(catalogue)).toHaveLength(626);
   });
 
   test('requires the artwork the public trail page needs',()=>{

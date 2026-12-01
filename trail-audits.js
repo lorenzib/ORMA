@@ -79847,6 +79847,140 @@
       ],
       startPoint: { lat: 44.176848, lng: 7.385866, label: "San Giacomo di Entracque, just past the park’s hikers’ refuge, the published start (paid parking in summer)" },
       desc: "A climb on an old dirt road from San Giacomo di Entracque up the Vallone della Barra to the Piano del Praiet and the Rifugio Soria Ellena below Monte Gelas, and back the same way: 13.8 km, about 5 h measured by ORMA."
+    },
+    'winter-maranza-valle-altafossa': {
+      // Hand audit: 1 December 2026, verified on arrival (Winter walks batch 2, Gitschberg Jochtal; one way on the board’s page with the return on the same path, shown there and back).
+      // the Gitschberg Jochtal tourist board on Outdooractive: “Escursione invernale in Valle Altafossa presso Maranza”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Mühlbach (its 2010 dog regulation: lead ≤1.5 m, muzzle carried, no dogs on meadows in the growing season or on playgrounds). About 3% of the line crosses the Altfassmoos biotope and 14% the natural monument of the meandering Altfass stream; about two thirds is in the Altfasstal landscape protection zone; no Natura 2000 site or park (Province of Bolzano landscape-plan layers, WFS). Roads: 190 m of the unpaved Großbergstraße at the start; the rest is the valley’s forest track. No ski run, sled run or cross-country track along the line (OSM pistes). The board files it as a winter walk on a prepared path, published one way with the return on the same path.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Altfasstal – Großberghütte – Wieserhütte, Mühlbach (Meransen)",
+      distance: 10.2,
+      elevation: 308,
+      hours: '3.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes this winter walk one way, from the Altfass valley car park to the Wieserhütte (5.1 km, 258 m of climb, 1:36 h), and says to come back the same way. ORMA shows it there and back on the same path: 10.2 km with 308 m up and down, measured by ORMA from EU-DEM; the time, about 3 h 20, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the paid car park at the entrance to the Altfass valley, above Meransen (follow the Altfasstal signs through the village), the start the board publishes.",
+        "sequence": "Follow the prepared, almost level winter path through the snowy forest towards the Großberghütte. Out of the wood the sunny Altfass valley opens up: path 15, well signed, follows a small stream up the valley to the Wieserhütte at 1,850 m, at its head. Come back the same way to the car park.",
+        "switches": "Prepared winter path through the forest to the Großberghütte; path 15 along the stream up the valley to the Wieserhütte; back the same way.",
+        "sources": [
+          {
+            "label": "Gitschberg Jochtal tourist board, Escursione invernale in Valle Altafossa presso Maranza (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/16570956",
+            "authority": "Gitschberg Jochtal tourist board",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The forest track at the start of the walk into the Altfass valley, in summer (mischl7 on Mapillary, CC BY-SA 4.0), 3 July 2017, 0 m from the line.",
+        route: "Official one-way walk of 5.1 km from the paid car park at the entrance to the Altfass valley to the Wieserhütte, as the Gitschberg Jochtal tourist board publishes it on Outdooractive, with the return on the same path (“Il ritorno avviene sullo stesso percorso”); ORMA shows it there and back. The stored line is drawn on the OSM ways along the board’s published line, out and back, 10.2 km.",
+        routeNumbers: "Path 15: from the Altfass valley car park, the prepared winter path through the forest to the Großberghütte, then path 15 along the stream up the valley to the Wieserhütte, and back the same way, as the board describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.8, km 3.2, km 4.9 (OSM nodes 3659070289, 3659070288, 9762334487).",
+        elevation: "Official one way: 5.1 km, 258 m up and 16 m down, 1:36 h, between 1,595 m and 1,848 m (Gitschberg Jochtal tourist board, Outdooractive). There and back on the same path: 10.2 km, 308 m up and down; about 3 h 20 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Gitschberg Jochtal tourist board, Escursione invernale in Valle Altafossa presso Maranza (its Outdooractive winter tour)",
+          "Gemeinde Mühlbach / Comune di Rio di Pusteria, Verordnung über die Haltung von Hunden (Gemeinderat Nr. 4, 01.03.2010), Art. 4 and 8: a lead of at most 1.5 m on all public land, in the village and outside it, and a muzzle carried; no dogs on meadows in the growing season or on playgrounds",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas): about 3% of the line crosses the Altfassmoos biotope (a low moor) and about 14% the natural monument “Mäanderbach und Moränen im Altfasstal” (the meandering stream and moraines), both kept to the track; about two thirds is in the Altfasstal landscape protection zone, whose rules cover building and changes to the land and set no rule on dogs; no Natura 2000 site or park",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Icy patches on the prepared path after a frost: spikes help","The valley sides are steep: after heavy snowfall check the avalanche bulletin and stay on the prepared path","The first 190 m is on the Großbergstraße, an unpaved access road: keep your dog close"],
+      terrainType: "A prepared winter path on a wide forest track",
+      shadeDescription: "The first part runs through spruce forest; the upper valley is open and sunny.",
+      terrainDescription: "An easy winter walk above Meransen, through the forest and then up the open Altfass valley beside its meandering stream, past snowed-in hay barns and the Großberghütte, to the Wieserhütte at 1,850 m at the head of the valley.",
+      waterDescription: "Fountains are mapped by the Großberghütte, at about km 3 and at the Wieserhütte (OSM), but they may be turned off in winter: carry water for your dog. The Großberghütte and the Wieserhütte serve food and drink when they are open.",
+      dogNotes: "Mühlbach requires a lead of at most 1.5 m on all public land and a muzzle carried. Part of the valley floor is a protected moor and a natural monument: keep your dog on the path.",
+      tips: "Start at the paid car park at the entrance to the Altfass valley above Meransen: 5.1 km and 258 m of climb one way to the Wieserhütte, 1:36 h as the board lists, and back the same way, about 3 h 20 in all. Walk in daylight, take spikes for icy patches, and check the huts’ winter opening times.",
+      sourceLinks: [
+        { label: "Outdooractive, Escursione invernale in Valle Altafossa presso Maranza (Gitschberg Jochtal tourist board)", url: "https://www.outdooractive.com/it/r/16570956" },
+        { label: "Mühlbach, dog regulation", url: "https://www.gemeinde.muehlbach.bz.it/de/Verwaltung/Dokumente/Verordnung_-_Haltung_von_Hunden" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.824589, lng: 11.647985, label: "The paid car park at the entrance to the Altfass valley above Meransen, the published start" },
+      desc: "A winter walk on a prepared path from above Meransen, through the forest and up the sunny Altfass valley to the Wieserhütte, and back the same way. The board lists 5.1 km one way; there and back it is 10.2 km, about 3 h 20."
+    },
+    'winter-carezza-passeggiata-elisabetta': {
+      // Hand audit: 1 December 2026, verified on arrival (Winter walks batch 2, Eggental; the board’s winter tour, published there and back).
+      // the Eggental tourist board on Outdooractive: “Escursione invernale sulla Passeggiata Elisabetta a Carezza”, drawn on 53 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Welschnofen (its 2023 dog regulation: lead ≤1.5 m, muzzle carried, no dogs on farmed meadows, in playgrounds or cemeteries, or in fountains and troughs). No park, Natura 2000 site, biotope or natural monument on the line (Province of Bolzano landscape-plan layers, WFS). Roads: about 2.4 km of the 10.8 km (23%) on quiet asphalt lanes and hotel access roads (Via Bellavista, Via Re Laurino, St. Josefs-Weg), within the hamlet-lanes rule; no main road. No ski run, sled run or cross-country track along the line (OSM pistes). The board files it as a winter walk, marks the way cleared, and publishes it there and back.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Carezza – Elisabeth monument, Welschnofen",
+      distance: 10.8,
+      elevation: 160,
+      hours: '2.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: out on paths 6 and 3 to the Empress Elisabeth monument, and back, as the board publishes it (10.8 km, 160 m up and down, 2:55 h).",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the Paolina car park at Carezza (Karersee), the board’s start; buses 180, 184 and 186 stop at Paolina.",
+        "sequence": "Path 6 leads past the little church of St. Joseph and along the Grand Hotel Carezza, where Empress Elisabeth stayed, then on through the wood to the old grain mill. Stay on path 6 past the old farms of Pitschöler, Ladritscher and Sohler. At the next junction take path 3, which leads straight to the Empress Elisabeth monument. Come back the same way.",
+        "switches": "Path 6 past St. Joseph’s church, the Grand Hotel Carezza and the grain mill; path 6 on past the Pitschöler, Ladritscher and Sohler farms; path 3 at the next junction to the Elisabeth monument; back the same way.",
+        "sources": [
+          {
+            "label": "Eggental tourist board, Escursione invernale sulla Passeggiata Elisabetta a Carezza (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/810056053",
+            "authority": "Eggental tourist board",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel by the Pitschöler farm on the walk, in February (Tommes on Wikimedia Commons, CC BY-SA 4.0), 21 February 2019, 0 m from the line.",
+        route: "Official there-and-back walk of 10.8 km from the Paolina car park at Carezza, as the Eggental tourist board publishes it on Outdooractive; the stored line is drawn on the OSM ways along the board’s published line, out and back, 10.8 km.",
+        routeNumbers: "Paths 6 and 3: from the Paolina car park, path 6 past St. Joseph’s church, the Grand Hotel Carezza, the grain mill and the Pitschöler, Ladritscher and Sohler farms, then path 3 to the Empress Elisabeth monument, and back the same way, as the board describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.3 (OSM nodes 7203885121, 6721010568).",
+        elevation: "Official 10.8 km there and back, 160 m up and 160 m down, 2:55 h, between 1,527 m and 1,631 m (Eggental tourist board, Outdooractive). The stored line follows the board’s own Outdooractive tour."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Eggental tourist board, Escursione invernale sulla Passeggiata Elisabetta a Carezza (its Outdooractive winter tour)",
+          "Gemeinde Welschnofen / Comune di Nova Levante, Verordnung über die Haltung und Führung von Hunden (Gemeinderatsbeschluss Nr. 73, 19.12.2023), Art. 4 and 8: a lead of at most 1.5 m on all public ground and a muzzle carried; no dogs in cemeteries, playgrounds, kindergarten and primary-school yards, on farmed land such as meadows and fields, or in tended public green spaces and flower beds; no bathing in fountains or troughs",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas): no park, Natura 2000 site, biotope, natural monument or landscape protection zone on the line",
+          "OpenStreetMap ways along the board’s line (53 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Icy patches on the cleared lanes and paths after a frost: spikes help","About a fifth of the walk is on quiet asphalt lanes and hotel access roads, which may be salted: keep your dog close and rinse its paws afterwards","Busy with skiers and walkers around Carezza at the start: keep your dog close"],
+      terrainType: "Cleared lanes, forest roads and paths",
+      shadeDescription: "Partly shaded: stretches of spruce forest between the open farm meadows, which get the winter sun.",
+      terrainDescription: "A winter walk at 1,530–1,630 m on the Elisabeth Promenade, the path Empress Elisabeth of Austria liked to walk when she stayed at the Grand Hotel Carezza: through the forest and past old farms, with views of the Latemar, to the monument in her honour.",
+      waterDescription: "A drinking tap by the Carezza playground near the start (OSM); none further on. The Albergo Meierei on Via Bellavista serves food and drink when it is open; the Ladritscher farm is closed in winter. Bring water for your dog.",
+      dogNotes: "Welschnofen requires a lead of at most 1.5 m and a muzzle carried, and keeps dogs off farmed meadows, out of playgrounds and cemeteries, and out of fountains and troughs.",
+      tips: "Start at the Paolina car park or bus stop at Carezza (buses 180, 184 and 186): 10.8 km there and back, 160 m up and down, about 2 h 55 as the board lists. Walk in daylight, take spikes for icy patches, and rinse your dog’s paws after the salted lanes.",
+      sourceLinks: [
+        { label: "Outdooractive, Escursione invernale sulla Passeggiata Elisabetta a Carezza (Eggental tourist board)", url: "https://www.outdooractive.com/it/r/810056053" },
+        { label: "Gemeinde Welschnofen, Hundeverordnung (2023)", url: "https://www.gemeinde.welschnofen.bz.it/de/Verwaltung/Dokumente/Hundeverordnung" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.407706, lng: 11.591549, label: "The Paolina car park and bus stop at Carezza, the published start" },
+      desc: "A winter walk from Carezza on the Elisabeth Promenade, past the Grand Hotel and old farms with views of the Latemar, to the Empress Elisabeth monument, and back the same way, on a way the board keeps clear. The board lists 10.8 km and 160 m up."
     }
   };
 

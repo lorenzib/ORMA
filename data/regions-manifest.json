@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:12:11.270Z",
+  "generatedAt": "2026-12-01T17:02:44.288Z",
   "regions": {
     "dolomites": {
-      "trailCount": 381,
-      "trails": "data/regions/dolomites-trails.js?v=cd87f60b9b67",
+      "trailCount": 383,
+      "trails": "data/regions/dolomites-trails.js?v=efc7bc4b9b91",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -386,6 +386,8 @@
         "steinegg-pyramidenrundweg": "data/trail-details/steinegg-pyramidenrundweg.js?v=de2c7f7f956b",
         "luesen-panoramaweg": "data/trail-details/luesen-panoramaweg.js?v=24e4b68c8ef6",
         "valgardena-troi-da-la-tambres": "data/trail-details/valgardena-troi-da-la-tambres.js?v=3b3c0d1bea0b",
+        "winter-carezza-passeggiata-elisabetta": "data/trail-details/winter-carezza-passeggiata-elisabetta.js?v=28b13513bac3",
+        "winter-maranza-valle-altafossa": "data/trail-details/winter-maranza-valle-altafossa.js?v=df774f78178c",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1120,6 +1122,8 @@
     "steinegg-pyramidenrundweg": "dolomites",
     "luesen-panoramaweg": "dolomites",
     "valgardena-troi-da-la-tambres": "dolomites",
+    "winter-carezza-passeggiata-elisabetta": "dolomites",
+    "winter-maranza-valle-altafossa": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1993,6 +1997,8 @@
     "valle-gesso-colletto-della-lausa": "colletto-della-lausa-loop-from-entracque",
     "vermenagna-colle-della-boaria": "colle-della-boaria-from-vallone-di-san-giovanni",
     "valle-gesso-rifugio-soria-ellena": "rifugio-soria-ellena-from-san-giacomo-di-entracque",
+    "winter-carezza-passeggiata-elisabetta": "carezza-elisabeth-promenade-winter",
+    "winter-maranza-valle-altafossa": "altfasstal-wieserhuette-winter",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2621,6 +2627,8 @@
     "colletto-della-lausa-loop-from-entracque": "valle-gesso-colletto-della-lausa",
     "colle-della-boaria-from-vallone-di-san-giovanni": "vermenagna-colle-della-boaria",
     "rifugio-soria-ellena-from-san-giacomo-di-entracque": "valle-gesso-rifugio-soria-ellena",
+    "carezza-elisabeth-promenade-winter": "winter-carezza-passeggiata-elisabetta",
+    "altfasstal-wieserhuette-winter": "winter-maranza-valle-altafossa",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

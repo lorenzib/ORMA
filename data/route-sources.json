@@ -4713,6 +4713,22 @@
       "quote": "Partenza: San Giacomo di Entracque (1226 m) · Arrivo: Rifugio Soria Ellena (1840 m) · Lunghezza 6,9 km · Dislivello positivo 617 m · Durata 2 h 15 · Difficoltà: Media",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T23:00:00.000Z"
+    },
+    "winter-maranza-valle-altafossa": {
+      "url": "https://www.outdooractive.com/it/r/16570956",
+      "publisher": "Gitschberg Jochtal tourist board (Outdooractive)",
+      "name": "Escursione invernale in Valle Altafossa presso Maranza",
+      "quote": "Escursione invernale · Distanza 5,1 km · Durata 1:36 h · Salita 258 m · Discesa 16 m · Punto più alto 1.848 m · Punto più basso 1.595 m · Percorso preparato · Da punto a punto · “Il ritorno avviene sullo stesso percorso fino al parcheggio della Valle di Altafossa”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T18:00:00.000Z"
+    },
+    "winter-carezza-passeggiata-elisabetta": {
+      "url": "https://www.outdooractive.com/it/r/810056053",
+      "publisher": "Eggental tourist board (Outdooractive)",
+      "name": "Escursione invernale sulla Passeggiata Elisabetta a Carezza",
+      "quote": "Escursione invernale · Distanza 10,8 km · Durata 2:55 h · Salita 160 m · Discesa 160 m · Punto più alto 1.631 m · Punto più basso 1.527 m · Percorso sgomberato · Andata e ritorno",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T18:00:00.000Z"
     }
   }
 }
