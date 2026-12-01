@@ -322,7 +322,8 @@ function liShownPlaceLabel(label){
     'Italy':tx('Italy'), 'France':tx('France'), 'Austria':tx('Austria'),
     'Switzerland':tx('Switzerland'), 'French Alps':tx('French Alps'), 'Piedmont':tx('Piedmont'),
   };
-  return Object.prototype.hasOwnProperty.call(own, value) ? own[value] : value;
+  // A valley written in English ("Lake Como") has its Italian in the phrase list.
+  return Object.prototype.hasOwnProperty.call(own, value) ? own[value] : tx(value);
 }
 
 // The kind of place a search suggestion is. The type itself stays English,
@@ -3133,7 +3134,7 @@ function renderLiSearchSuggestions(profile){
       option.setAttribute('role', 'option');
       option.setAttribute('aria-selected', String(index === 0));
       const tier = liMatchTier(trail.score);
-      option.innerHTML = `<span class="li-search-option-copy"><strong>${liEscapeHtml(trailDisplayName(trail))}</strong><small>${liEscapeHtml([trail.valley, `${localNum(trail.distance)} km`].filter(Boolean).join(' · '))}</small></span><span class="li-search-option-match" style="color:${tier.color}">${liEscapeHtml(tier.label)}</span>`;
+      option.innerHTML = `<span class="li-search-option-copy"><strong>${liEscapeHtml(trailDisplayName(trail))}</strong><small>${liEscapeHtml([trail.valley && liShownPlaceLabel(trail.valley), `${localNum(trail.distance)} km`].filter(Boolean).join(' · '))}</small></span><span class="li-search-option-match" style="color:${tier.color}">${liEscapeHtml(tier.label)}</span>`;
       option.addEventListener('click', () => {
         search.value = trailDisplayName(trail);
         hideLiSearchSuggestions();

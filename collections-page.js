@@ -225,7 +225,7 @@
       && (region === 'all' || collection.region === region)).length;
     valleySelect.replaceChildren(
       option({ value:'all', label:tx('All valleys') }, areaCollectionCount),
-      ...valleys.map(([name, count]) => option({ value:name, label:name }, count)),
+      ...valleys.map(([name, count]) => option({ value:name, label:tx(name) }, count)),
     );
     valleySelect.value = valley;
     valleyDropdown.refresh();
@@ -294,7 +294,7 @@
     const meta = [
       difficultyLabel(trail.safetyLevel),
       Number.isFinite(trail.distance) ? `${num(trail.distance)} km` : null,
-      trail.valley || trail.area || null,
+      trail.valley ? tx(trail.valley) : (trail.area || null),
     ].filter(Boolean).join(' · ');
     return `<a class="collection-map-trail-card" href="${trailHref(trail)}">
       <span class="collection-map-trail-card__index" data-difficulty="${difficulty}">${index + 1}</span>
@@ -426,7 +426,7 @@
     const meta = [
       difficultyLabel(trail.safetyLevel),
       Number.isFinite(trail.distance) ? `${num(trail.distance)} km` : null,
-      trail.valley || trail.area || null,
+      trail.valley ? tx(trail.valley) : (trail.area || null),
     ].filter(Boolean).join(' · ');
     return `<a class="collection-inline-trail" href="${trailHref(trail)}" data-inline-map-trail="${esc(trail.id)}">
       <span class="collection-inline-trail__index" data-difficulty="${difficulty}" aria-label="${tx('Trail {n}: {difficulty}', { n:index + 1, difficulty:esc(difficultyLabel(trail.safetyLevel)) })}">${index + 1}</span>
