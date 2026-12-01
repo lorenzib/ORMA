@@ -274,7 +274,10 @@
     const render=()=>{
       const reason=note.value.trim();
       const ready=reason.length>=MIN_NOTE;
-      command.textContent=`npm run backoffice:route-shape -- --trail ${candidateId} --shape ${shape} --note "${(ready?reason:'why this shape').replace(/"/g,'\\"')}"`;
+      // Single quotes so the shell expands nothing ($, `, \); a ' inside
+      // the note closes the quote, adds an escaped ' and reopens it.
+      const quoted=`'${(ready?reason:'why this shape').replace(/'/g,`'\\''`)}'`;
+      command.textContent=`npm run backoffice:route-shape -- --trail ${candidateId} --shape ${shape} --note ${quoted}`;
       copy.disabled=!ready;
       copy.title=ready?'':`Add a note of at least ${MIN_NOTE} characters first`;
     };

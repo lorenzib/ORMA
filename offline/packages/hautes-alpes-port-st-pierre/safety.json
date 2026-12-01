@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-port-st-pierre",
+  "generatedAt": "2026-11-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.7,
+    "ascentM": 271,
+    "highestPointM": 1035,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 24
+  },
+  "trailhead": {
+    "lat": 44.478323,
+    "lng": 6.312576,
+    "label": "Belvédère car park, Le Sauze-du-Lac, the board’s start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 1 km of the walk, out and back, is on the streets and lanes of Le Sauze-du-Lac: keep your dog close there.",
+    "All 271 m of climbing comes on the way back, up from the lake with little shade: avoid hot afternoons and carry water for your dog.",
+    "Port Saint-Pierre is a bathing cove: keep your dog close by swimmers and picnics on the shore.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Port Saint-Pierre from Le Sauze-du-Lac": "Port Saint-Pierre da Le Sauze-du-Lac",
+    "Belvédère car park, Le Sauze-du-Lac, the board’s start": "Parcheggio del belvedere, Le Sauze-du-Lac, la partenza ufficiale",
+    "About 1 km of the walk, out and back, is on the streets and lanes of Le Sauze-du-Lac: keep your dog close there.": "Circa 1 km del percorso, tra andata e ritorno, è sulle vie e le stradine di Le Sauze-du-Lac: lì tieni il cane vicino.",
+    "All 271 m of climbing comes on the way back, up from the lake with little shade: avoid hot afternoons and carry water for your dog.": "Tutti i 271 m di salita arrivano al ritorno, risalendo dal lago con poca ombra: evita i pomeriggi caldi e porta acqua per il cane.",
+    "Port Saint-Pierre is a bathing cove: keep your dog close by swimmers and picnics on the shore.": "Port Saint-Pierre è una caletta balneare: sulla riva tieni il cane vicino a bagnanti e picnic."
+  }
+}

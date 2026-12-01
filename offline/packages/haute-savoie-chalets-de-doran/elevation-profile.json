@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-chalets-de-doran",
+  "distanceKm": 7.8,
+  "ascentM": 722,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 841
+    },
+    {
+      "km": 0.6,
+      "elev": 911
+    },
+    {
+      "km": 1.2,
+      "elev": 969
+    },
+    {
+      "km": 1.8,
+      "elev": 1104
+    },
+    {
+      "km": 2.4,
+      "elev": 1224
+    },
+    {
+      "km": 3,
+      "elev": 1406
+    },
+    {
+      "km": 3.5,
+      "elev": 1411
+    },
+    {
+      "km": 4.1,
+      "elev": 1489
+    },
+    {
+      "km": 4.7,
+      "elev": 1456
+    },
+    {
+      "km": 5.3,
+      "elev": 1408
+    },
+    {
+      "km": 5.9,
+      "elev": 1238
+    },
+    {
+      "km": 6.5,
+      "elev": 1126
+    },
+    {
+      "km": 7.1,
+      "elev": 997
+    },
+    {
+      "km": 7.7,
+      "elev": 867
+    },
+    {
+      "km": 7.8,
+      "elev": 841
+    }
+  ]
+}

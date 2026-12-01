@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "trailId": "stenico-cascata-rio-bianco",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.2,
+    "ascentM": 149,
+    "highestPointM": 841,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.054804,
+    "lng": 10.856218,
+    "label": "The Adamello Brenta park info point car park at Stenico, by the Rio Bianco waterfall, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0564173,
+      "lng": 10.8555647,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0545751,
+      "lng": 10.852632,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0537067,
+      "lng": 10.8515144,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0553241,
+      "lng": 10.8471148,
+      "label": "Rio Bianco",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0545911,
+      "lng": 10.8476698,
+      "label": "Rio Bianco",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0553876,
+      "lng": 10.8636839,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Garda Trentino grades the walk T2, and about 760 m of the BoscoArte path is a mountain path (T2): wear proper shoes and take the rough stretches slowly with your dog.",
+    "The traverse to the Casa della Flora is a path cut into the rock: keep your dog close and take it slowly when wet.",
+    "The way back follows the main road into Stenico on the pavement: keep your dog close.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Rio Bianco waterfall and BoscoArteStenico": "La Cascata del Rio Bianco e il BoscoArteStenico",
+    "The Adamello Brenta park info point car park at Stenico, by the Rio Bianco waterfall, the published start": "Il parcheggio del punto informativo del Parco Adamello Brenta a Stenico, presso la Cascata del Rio Bianco, la partenza ufficiale",
+    "Garda Trentino grades the walk T2, and about 760 m of the BoscoArte path is a mountain path (T2): wear proper shoes and take the rough stretches slowly with your dog.": "Garda Trentino classifica il percorso T2, e circa 760 m del sentiero del BoscoArte sono sentiero di montagna (T2): porta scarpe adatte e affronta con calma i tratti più accidentati insieme al cane.",
+    "The traverse to the Casa della Flora is a path cut into the rock: keep your dog close and take it slowly when wet.": "Il traverso fino alla Casa della Flora è un sentiero scavato nella roccia: tieni il cane vicino e procedi con calma se è bagnato.",
+    "The way back follows the main road into Stenico on the pavement: keep your dog close.": "Il ritorno segue la strada principale verso Stenico sul marciapiede: tieni il cane vicino."
+  }
+}

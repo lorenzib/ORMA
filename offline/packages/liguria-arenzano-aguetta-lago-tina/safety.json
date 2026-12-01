@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-arenzano-aguetta-lago-tina",
+  "generatedAt": "2026-11-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10,
+    "ascentM": 339,
+    "highestPointM": 479,
+    "expectedDuration": "3 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 44.411424,
+    "lng": 8.665745,
+    "label": "Agueta above Arenzano, the board’s start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 6 km of the walk is a mountain path (T2) with stony, uneven ground and rock slabs: wear proper shoes and watch your dog’s paws.",
+    "At the Lago della Tina the pools are deep and the rock around them is steep and slippery when wet: keep your dog out of the water and off the slabs.",
+    "The first and last 100 m are on Via Pecorara, a road open to cars: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Agueta and the Lago della Tina": "Da Agueta al Lago della Tina",
+    "Agueta above Arenzano, the board’s start": "Agueta sopra Arenzano, la partenza ufficiale",
+    "About 6 km of the walk is a mountain path (T2) with stony, uneven ground and rock slabs: wear proper shoes and watch your dog’s paws.": "Circa 6 km del percorso sono su sentiero di montagna (T2) con fondo sassoso e irregolare e placche di roccia: usa scarpe adatte e controlla le zampe del cane.",
+    "At the Lago della Tina the pools are deep and the rock around them is steep and slippery when wet: keep your dog out of the water and off the slabs.": "Al Lago della Tina le pozze sono profonde e la roccia attorno è ripida e scivolosa quando è bagnata: tieni il cane fuori dall’acqua e lontano dalle placche.",
+    "The first and last 100 m are on Via Pecorara, a road open to cars: keep your dog close there.": "I primi e gli ultimi 100 m sono su via Pecorara, una strada aperta alle auto: lì tieni il cane vicino."
+  }
+}

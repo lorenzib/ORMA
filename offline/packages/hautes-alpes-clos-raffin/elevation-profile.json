@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-clos-raffin",
+  "distanceKm": 3.6,
+  "ascentM": 138,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1780
+    },
+    {
+      "km": 0.3,
+      "elev": 1756
+    },
+    {
+      "km": 0.6,
+      "elev": 1743
+    },
+    {
+      "km": 0.8,
+      "elev": 1760
+    },
+    {
+      "km": 1.1,
+      "elev": 1790
+    },
+    {
+      "km": 1.4,
+      "elev": 1821
+    },
+    {
+      "km": 1.7,
+      "elev": 1862
+    },
+    {
+      "km": 1.9,
+      "elev": 1860
+    },
+    {
+      "km": 2.2,
+      "elev": 1850
+    },
+    {
+      "km": 2.5,
+      "elev": 1826
+    },
+    {
+      "km": 2.8,
+      "elev": 1820
+    },
+    {
+      "km": 3,
+      "elev": 1752
+    },
+    {
+      "km": 3.3,
+      "elev": 1756
+    },
+    {
+      "km": 3.6,
+      "elev": 1780
+    }
+  ]
+}

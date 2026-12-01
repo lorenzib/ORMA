@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsangone-sentiero-antica-frontiera",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.9,
+    "ascentM": 673,
+    "highestPointM": 1443,
+    "expectedDuration": "4 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 93
+  },
+  "trailhead": {
+    "lat": 45.008672,
+    "lng": 7.302775,
+    "label": "Prese Franza, above Borgata Tora (Giaveno), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Do not let your dog into the old gold-mine gallery near Borgata Giai: a deep, flooded shaft lies a few metres inside, as the board warns.",
+    "Long stretches of mountain path (T2): watch your dog’s footing on stones and roots.",
+    "Logging roads may carry forestry vehicles: keep your dog close when you hear one.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Sentiero dell’Antica Frontiera by the Colle del Besso": "Il Sentiero dell’Antica Frontiera per il Colle del Besso",
+    "Prese Franza, above Borgata Tora (Giaveno), the published start": "Prese Franza, sopra Borgata Tora (Giaveno), la partenza ufficiale",
+    "Do not let your dog into the old gold-mine gallery near Borgata Giai: a deep, flooded shaft lies a few metres inside, as the board warns.": "Non lasciare entrare il cane nella vecchia galleria della miniera d’oro vicino a Borgata Giai: pochi metri dentro c’è un pozzo profondo e allagato, come avverte la scheda.",
+    "Long stretches of mountain path (T2): watch your dog’s footing on stones and roots.": "Lunghi tratti di sentiero di montagna (T2): attenzione all’appoggio del cane su sassi e radici.",
+    "Logging roads may carry forestry vehicles: keep your dog close when you hear one.": "Le strade di esbosco possono essere percorse da mezzi forestali: tieni il cane vicino quando ne senti arrivare uno."
+  }
+}

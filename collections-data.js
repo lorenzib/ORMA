@@ -47,9 +47,9 @@
     {
       id:'winter-walks', title:'Winter walks with your dog', subtitle:'Cleared winter paths in the Dolomites',
       description:'Walks the tourist boards publish for winter and keep clear, away from ski runs and cross-country tracks. Paths can still be icy: take spikes, walk in daylight and check each trail page before you go.',
-      coverImage:'images/trails/winter-voels-voelser-weiher-snowy-path.jpg', chips:['Cleared winter paths','Off ski runs and ski tracks','Under 250 m climb'],
+      coverImage:'images/trails/winter-voels-voelser-weiher-snowy-path.jpg', chips:['Cleared winter paths','Off ski runs and ski tracks','Under 350 m climb'],
       countryCode:'IT', country:'Italy', region:'dolomites', regionLabel:'Dolomites', tripLength:'3–5 days',
-      trailIds:['winter-voels-voelser-weiher','winter-pozza-canto-acqua','winter-steinegg-osservatorio','fassa-moena-soraga-someda','fassa-ciajeole-malga-roncac'],
+      trailIds:['winter-voels-voelser-weiher','winter-pozza-canto-acqua','winter-steinegg-osservatorio','winter-carezza-passeggiata-elisabetta','winter-maranza-valle-altafossa','fassa-moena-soraga-someda','fassa-ciajeole-malga-roncac'],
     },
     {
       id:'savoy-lake-loops', title:'Savoy lake-loop week', subtitle:'Lake walks across a single French alpine region',

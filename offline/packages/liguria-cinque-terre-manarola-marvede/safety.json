@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-cinque-terre-manarola-marvede",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.1,
+    "ascentM": 640,
+    "highestPointM": 639,
+    "expectedDuration": "4 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 36
+  },
+  "trailhead": {
+    "lat": 44.106814,
+    "lng": 9.728489,
+    "label": "Manarola, the village centre by the church of San Lorenzo, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The whole walk is in the Cinque Terre park, which asks for dogs always on a lead.",
+    "Long flights of stone steps, up and down: hard work for older dogs and short legs, and hot stone in summer.",
+    "A few metres on the SP51 at Piè di Fiesse and a crossing at Volastra: keep your dog close on the road.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Manarola to the Sella del Monte Marvede (path 506)": "Da Manarola alla Sella del Monte Marvede (sentiero 506)",
+    "Manarola, the village centre by the church of San Lorenzo, the published start": "Manarola, il centro del paese presso la chiesa di San Lorenzo, la partenza indicata",
+    "The whole walk is in the Cinque Terre park, which asks for dogs always on a lead.": "Tutto il percorso è nel Parco delle Cinque Terre, che chiede di tenere i cani sempre al guinzaglio.",
+    "Long flights of stone steps, up and down: hard work for older dogs and short legs, and hot stone in summer.": "Lunghe scalinate in pietra, in salita e in discesa: faticose per i cani anziani o dalle zampe corte, e pietra calda d’estate.",
+    "A few metres on the SP51 at Piè di Fiesse and a crossing at Volastra: keep your dog close on the road.": "Pochi metri sulla SP51 a Piè di Fiesse e un attraversamento a Volastra: tieni il cane vicino sulla strada."
+  }
+}

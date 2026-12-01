@@ -1,0 +1,121 @@
+const search = require('./trail-search');
+const filters = require('./discovery-filters');
+
+// Walks written the way the catalogue writes them: names in English, German or
+// Italian, places with both names where the source gives them.
+const WALKS = [
+  { id: 'braies-lake', name: 'Lago di Braies Seeweg circuit', area: 'Prags Valley', valley: 'Alta Pusteria – Tre Cime', region: 'dolomites' },
+  { id: 'rossalm', name: 'Pragser Wildsee – Rossalm', area: 'Pragser Wildsee – Rossalm, Prags', valley: 'Alta Pusteria – Tre Cime', region: 'dolomites' },
+  { id: 'schmieden', name: 'Rundweg Schmieden', area: 'Braies / Prags', valley: 'Alta Pusteria – Tre Cime', region: 'dolomites' },
+  { id: 'fie', name: 'Fiè to Siusi by the Laghetto di Fiè', area: 'Völs am Schlern', valley: 'Conca di Bolzano', region: 'dolomites' },
+  { id: 'cavalese', name: 'Panoramarundweg', area: 'Cavalese', valley: 'Val di Fiemme – Latemar', region: 'dolomites' },
+  { id: 'karer', name: 'Mittlerer Rundweg am Karer See', area: 'Welschnofen / Nova Levante (Karersee)', valley: 'Val di Fiemme – Latemar', region: 'dolomites' },
+  { id: 'meadows', name: 'Alpe di Siusi Meadow Loop', area: 'Alpe di Siusi / Seiser Alm', valley: 'Alpe di Siusi – Sciliar', region: 'dolomites' },
+  { id: 'ortisei', name: 'Ortisei valley promenade', area: 'Ortisei', valley: 'Val Gardena', region: 'dolomites' },
+  { id: 'hut', name: 'Schluderbach – Dürrensteinhütte', area: 'Carbonin / Schluderbach – Dürrensteinhütte, Toblach and Prags', valley: 'Alta Pusteria – Tre Cime', region: 'dolomites' },
+];
+
+function found(query, list = WALKS){
+  return search.rank(list.filter(walk => search.matches(walk, query, { trails: list })), query, null, { trails: list })
+    .map(walk => walk.id);
+}
+
+beforeEach(() => search.forget());
+
+describe('the shared trail search', () => {
+  test('accents, case and apostrophes do not matter', () => {
+    expect(search.fold('Völs am Schlern')).toBe('vols am schlern');
+    expect(search.fold('Fiè')).toBe('fie');
+    expect(search.fold('dell’Alpe')).toBe(search.fold("dell'Alpe"));
+    expect(found('vols')).toContain('fie');
+    expect(found('FIÈ')).toContain('fie');
+  });
+
+  test('every word counts, in any order', () => {
+    expect(found('braies lago')).toEqual(expect.arrayContaining(['braies-lake']));
+    expect(found('rundweg karer')).toEqual(['karer']);
+    expect(found('braies nowhere')).toEqual([]);
+  });
+
+  test('a place finds its walks in German, Italian and English', () => {
+    const braies = found('Braies');
+    expect(braies).toEqual(expect.arrayContaining(['braies-lake', 'rossalm', 'schmieden', 'hut']));
+    expect(found('Prags')).toEqual(expect.arrayContaining(['braies-lake', 'rossalm', 'schmieden']));
+    expect(found('Lago di Braies')).toEqual(expect.arrayContaining(['braies-lake', 'rossalm']));
+    expect(found('Seiser Alm')).toContain('meadows');
+    expect(found('Grödental')).toContain('ortisei');
+    expect(found('Carezza')).toContain('karer');
+    expect(found('Völs')).toEqual(found('Fiè').filter(id => found('Völs').includes(id)));
+  });
+
+  test('pairs the walks write themselves count too', () => {
+    expect(search.pairsWritten('Carbonin / Schluderbach – Dürrensteinhütte, Toblach and Prags'))
+      .toEqual([['carbonin', 'schluderbach']]);
+    expect(found('Carbonin')).toContain('hut');
+  });
+
+  test('a walk whose name matches comes before one only in the place', () => {
+    const braies = found('Braies');
+    expect(braies.indexOf('braies-lake')).toBeLessThan(braies.indexOf('schmieden'));
+    expect(found('Lago di Braies')[0]).toBe('braies-lake');
+    // A whole word beats the start of a longer one: Fiè before Fiemme.
+    expect(found('fie')[0]).toBe('fie');
+  });
+
+  test('half-typed words and words inside German compounds are found', () => {
+    expect(found('brai')).toContain('braies-lake');
+    expect(found('hutte')).toContain('hut');
+    // Under four letters only the start of a word counts.
+    expect(found('alm')).not.toContain('cavalese');
+  });
+
+  test('walks that match alike keep the order they came in', () => {
+    const list = [WALKS[2], WALKS[0], WALKS[1]];
+    expect(search.rank(list, '')).toEqual(list);
+    expect(search.rank(list, 'braies', null, { trails: WALKS }).map(walk => walk.id)).toEqual(['braies-lake', 'rossalm', 'schmieden']);
+  });
+
+  test('the Italian name finds a walk once it has loaded', () => {
+    global.ORMA_TRAIL_NAMES_IT = { meadows: 'Anello dei prati dell’Alpe di Siusi' };
+    search.forget();
+    try {
+      expect(found("anello dei prati dell'alpe")).toEqual(['meadows']);
+    } finally {
+      delete global.ORMA_TRAIL_NAMES_IT;
+      search.forget();
+    }
+  });
+});
+
+describe('the discovery filter uses it', () => {
+  test('search state matches the same walks', () => {
+    const hits = WALKS.filter(walk => filters.searchMatches(walk, 'Seiser Alm')).map(walk => walk.id);
+    expect(hits).toEqual(['meadows']);
+  });
+
+  test('says which walks a search finds that are hidden for the season', () => {
+    const skiRun = { ...WALKS[6], id: 'ski', season: { highPoint: 2100, recommended: { months: [6, 7, 8, 9] } } };
+    expect(require('./trail-season-words').hiddenThisMonth(skiRun.season, 11)).toBe(true);
+    expect(filters.hiddenOutOfSeason([skiRun], { search: 'Seiser Alm' }, { month: 11 })).toEqual([skiRun]);
+    expect(filters.hiddenOutOfSeason([skiRun], { search: 'Seiser Alm' }, { month: 7 })).toEqual([]);
+    expect(filters.hiddenOutOfSeason([skiRun], { search: '' }, { month: 11 })).toEqual([]);
+  });
+});
+
+describe('did you mean', () => {
+  test('a misspelt place gets the spelling the walks use', () => {
+    expect(search.didYouMean('brais', WALKS)).toBe('Braies');
+    expect(search.didYouMean('baries', WALKS)).toBe('Braies');
+    expect(search.didYouMean('Lago di Brais', WALKS)).toBe('Lago di Braies');
+    expect(search.didYouMean('seisser alm', WALKS)).toBe('Seiser Alm');
+    expect(search.didYouMean('carreza', WALKS)).toBe('Carezza');
+  });
+
+  test('says nothing when the search already finds a walk or nothing is close', () => {
+    expect(search.didYouMean('braies', WALKS)).toBe('');
+    expect(search.didYouMean('zzzzzz', WALKS)).toBe('');
+    expect(search.didYouMean('', WALKS)).toBe('');
+    // Three letters are too easy to turn into something else.
+    expect(search.didYouMean('xyz', WALKS)).toBe('');
+  });
+});

@@ -33,11 +33,11 @@
     return /^[a-z0-9][a-z0-9._/-]*\.html(?:\?[^#]*)?(?:#.*)?$/i.test(value) ? value : '';
   }
   const returnTarget = safeReturnTarget(requestedNext);
-  const backHref = returnTarget || '/';
+  const backHref = returnTarget || 'browse-trails.html';
   $('backLink').href = backHref;
   $('backLink').textContent = returnTarget
     ? tKey('account.back', '← Back')
-    : tKey('account.backTrails', '← Back to trails');
+    : tKey('account.backTrails', '← Trails');
   const mobileBackLink = $('mobileBackLink');
   if(mobileBackLink) mobileBackLink.href = backHref;
 

@@ -10,16 +10,16 @@
     "regions-config.js"
   ],
   "totals": {
-    "sourceRecords": 569,
-    "canonicalRecords": 569,
-    "published": 567,
+    "sourceRecords": 661,
+    "canonicalRecords": 661,
+    "published": 659,
     "draft": 2,
     "errors": 0
   },
   "byOrigin": {
     "curated": {
-      "total": 412,
-      "published": 412,
+      "total": 504,
+      "published": 504,
       "draft": 0
     },
     "osm": {
@@ -57,16 +57,6 @@
         ],
         "detail": [
           "the walk needs Vinouve chairlift and no published running dates for it are held"
-        ]
-      },
-      {
-        "id": "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof",
-        "sealedOn": "2026-11-03",
-        "holds": [
-          "lift-dates-unpublished"
-        ],
-        "detail": [
-          "the walk needs Taser cable car up and Verdins–Tall cable car down (Schenna) and no published running dates for it are held"
         ]
       }
     ]

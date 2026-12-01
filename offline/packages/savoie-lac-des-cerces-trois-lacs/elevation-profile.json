@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-lac-des-cerces-trois-lacs",
+  "distanceKm": 14,
+  "ascentM": 670,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1957
+    },
+    {
+      "km": 1.1,
+      "elev": 2067
+    },
+    {
+      "km": 2.1,
+      "elev": 2169
+    },
+    {
+      "km": 3.2,
+      "elev": 2279
+    },
+    {
+      "km": 4.3,
+      "elev": 2417
+    },
+    {
+      "km": 5.3,
+      "elev": 2574
+    },
+    {
+      "km": 6.4,
+      "elev": 2446
+    },
+    {
+      "km": 7.4,
+      "elev": 2474
+    },
+    {
+      "km": 8.5,
+      "elev": 2444
+    },
+    {
+      "km": 9.5,
+      "elev": 2352
+    },
+    {
+      "km": 10.6,
+      "elev": 2260
+    },
+    {
+      "km": 11.7,
+      "elev": 2165
+    },
+    {
+      "km": 12.7,
+      "elev": 2089
+    },
+    {
+      "km": 13.8,
+      "elev": 1971
+    },
+    {
+      "km": 14,
+      "elev": 1957
+    }
+  ]
+}

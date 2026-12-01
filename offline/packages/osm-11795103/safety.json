@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osm-11795103",
+  "generatedAt": "2026-11-29T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 5.3,
+    "ascentM": 250,
+    "highestPointM": 1301,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 46.79447,
+    "lng": 11.69244,
+    "label": "Small car park at the east end of Leitlergasse, Nauders (Rodeneck)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Forest and farm tracks used by forestry and farm vehicles.",
+    "About 0.7 km on village lanes in Nauders, including the walk back to the car park, with local traffic.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-29",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Small car park at the east end of Leitlergasse, Nauders (Rodeneck)": "Piccolo parcheggio all'estremità est di Leitlergasse, San Benedetto (Rodengo)",
+    "Forest and farm tracks used by forestry and farm vehicles.": "Strade forestali e poderali percorse da mezzi forestali e agricoli.",
+    "About 0.7 km on village lanes in Nauders, including the walk back to the car park, with local traffic.": "Circa 0,7 km su stradine di paese a San Benedetto, compreso il ritorno al parcheggio, con traffico locale."
+  }
+}

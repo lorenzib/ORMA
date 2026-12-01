@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valle-gesso-colletto-della-lausa",
+  "distanceKm": 6.5,
+  "ascentM": 454,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 912
+    },
+    {
+      "km": 0.5,
+      "elev": 999
+    },
+    {
+      "km": 1,
+      "elev": 1043
+    },
+    {
+      "km": 1.5,
+      "elev": 1041
+    },
+    {
+      "km": 2,
+      "elev": 1079
+    },
+    {
+      "km": 2.5,
+      "elev": 1138
+    },
+    {
+      "km": 2.9,
+      "elev": 1216
+    },
+    {
+      "km": 3.5,
+      "elev": 1225
+    },
+    {
+      "km": 3.9,
+      "elev": 1205
+    },
+    {
+      "km": 4.4,
+      "elev": 1293
+    },
+    {
+      "km": 4.9,
+      "elev": 1256
+    },
+    {
+      "km": 5.4,
+      "elev": 1087
+    },
+    {
+      "km": 5.9,
+      "elev": 991
+    },
+    {
+      "km": 6.4,
+      "elev": 908
+    },
+    {
+      "km": 6.5,
+      "elev": 908
+    }
+  ]
+}

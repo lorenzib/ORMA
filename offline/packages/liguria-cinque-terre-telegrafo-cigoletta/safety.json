@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-cinque-terre-telegrafo-cigoletta",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.9,
+    "ascentM": 438,
+    "highestPointM": 756,
+    "expectedDuration": "5 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 97
+  },
+  "trailhead": {
+    "lat": 44.09297,
+    "lng": 9.766682,
+    "label": "Colle del Telegrafo (513 m), on the road from La Spezia to Riomaggiore, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The whole walk is in the Cinque Terre park, which asks for dogs always on a lead.",
+    "About 10.7 km (out and back) is graded T2 (mountain path), with a steep, stony descent to the Sella del Monte Marvede (a climb on the way back): take it slowly with older dogs.",
+    "A long walk with no water on the ridge: carry enough for you and your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle del Telegrafo to Cigoletta on the Cinque Terre ridge (AV5T)": "Dal Colle del Telegrafo alla Cigoletta sul crinale delle Cinque Terre (AV5T)",
+    "Colle del Telegrafo (513 m), on the road from La Spezia to Riomaggiore, the published start": "Colle del Telegrafo (513 m), sulla strada da La Spezia a Riomaggiore, la partenza indicata",
+    "The whole walk is in the Cinque Terre park, which asks for dogs always on a lead.": "Tutto il percorso è nel Parco delle Cinque Terre, che chiede di tenere i cani sempre al guinzaglio.",
+    "About 10.7 km (out and back) is graded T2 (mountain path), with a steep, stony descent to the Sella del Monte Marvede (a climb on the way back): take it slowly with older dogs.": "Circa 10,7 km (andata e ritorno) sono di grado T2 (sentiero di montagna), con una discesa ripida e sassosa verso la Sella del Monte Marvede (in salita al ritorno): affrontala con calma con i cani anziani.",
+    "A long walk with no water on the ridge: carry enough for you and your dog.": "Un percorso lungo senza acqua sul crinale: portane abbastanza per te e per il cane."
+  }
+}

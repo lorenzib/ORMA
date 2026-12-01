@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-lac-de-souliers",
+  "distanceKm": 4.9,
+  "ascentM": 279,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2202
+    },
+    {
+      "km": 0.4,
+      "elev": 2244
+    },
+    {
+      "km": 0.7,
+      "elev": 2271
+    },
+    {
+      "km": 1.1,
+      "elev": 2303
+    },
+    {
+      "km": 1.5,
+      "elev": 2378
+    },
+    {
+      "km": 1.9,
+      "elev": 2404
+    },
+    {
+      "km": 2.2,
+      "elev": 2451
+    },
+    {
+      "km": 2.6,
+      "elev": 2451
+    },
+    {
+      "km": 3,
+      "elev": 2404
+    },
+    {
+      "km": 3.4,
+      "elev": 2378
+    },
+    {
+      "km": 3.7,
+      "elev": 2326
+    },
+    {
+      "km": 4.1,
+      "elev": 2271
+    },
+    {
+      "km": 4.5,
+      "elev": 2244
+    },
+    {
+      "km": 4.8,
+      "elev": 2202
+    },
+    {
+      "km": 4.9,
+      "elev": 2202
+    }
+  ]
+}

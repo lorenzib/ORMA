@@ -13,9 +13,26 @@ function candidateToTrail(candidate){
   };
 }
 
-function selectedNewTrails(packet, review){
+function selectedCandidates(packet, review){
   const selected=new Set((review?.decisions||[]).filter(item=>item.action==='send-to-verification').map(item=>item.candidateId));
-  return (packet?.candidates||[]).filter(item=>selected.has(item.id)).map(candidateToTrail);
+  return (packet?.candidates||[]).filter(item=>selected.has(item.id));
+}
+
+// A board walk from the pool lane has no OSM relation and no record: the
+// board batch tool (scouting/batches/) is what draws its line and writes it
+// into the catalogue. Selecting one queues it for that build and spends no
+// agent budget; it reaches ORMA Verified through the daily campaign once it is
+// a catalogue trail, like any other.
+function isBoardWalk(candidate){return candidate?.kind==='board-walk';}
+
+function selectedNewTrails(packet, review){
+  return selectedCandidates(packet,review).filter(item=>!isBoardWalk(item)).map(candidateToTrail);
+}
+
+function selectedBoardWalks(packet, review){
+  return selectedCandidates(packet,review).filter(isBoardWalk).map(item=>({id:item.id,name:item.name,region:item.region,
+    publisher:item.publisher,sourceUrl:item.sourceUrl,oneWay:Boolean(item.oneWay),notes:item.notes||[],photoLeads:item.photoLeads||[],
+    nextStage:'board-batch-build',publicMutationAllowed:false}));
 }
 
 /**
@@ -49,19 +66,19 @@ function heldForImport(trails, catalogue){
 }
 
 async function admitNewTrailIntake(store, packet, review, options={}){
-  const trails=selectedNewTrails(packet,review);const at=options.at||new Date().toISOString();
+  const trails=selectedNewTrails(packet,review);const boardBuilds=selectedBoardWalks(packet,review);const at=options.at||new Date().toISOString();
   // Absent rather than empty: a caller that passed no catalogue is not saying
   // the catalogue is empty, and holding every candidate back on that reading
   // would turn a missing argument into a silent stop.
   const {admit,held}=heldForImport(trails,options.productionTrails);
   const artifact={contractVersion:'1.0.0',generatedAt:at,publicMutationAllowed:false,candidates:admit,
-    ...(held.length?{heldForImport:held}:{})};
+    ...(held.length?{heldForImport:held}:{}),...(boardBuilds.length?{boardBuildQueue:boardBuilds}:{})};
   await store.setArtifact('new-trail-intake',artifact,{source:'CEO New Trails review'});
-  const summary={selected:trails.length,...(held.length?{heldForImport:held.length}:{})};
+  const summary={selected:trails.length+boardBuilds.length,...(held.length?{heldForImport:held.length}:{}),...(boardBuilds.length?{boardBuilds:boardBuilds.length}:{})};
   if(!admit.length)return {artifact,jobIds:[],held,summary};
   const result=await startLiveTrailCampaign(store,admit,{at,limit:admit.length,capacity:options.capacity||5});
   return {artifact,jobIds:result.jobIds,held,
     summary:{...summary,admitted:result.jobIds.length,waiting:admit.length-result.jobIds.length}};
 }
 
-module.exports={candidateToTrail,heldForImport,selectedNewTrails,admitNewTrailIntake};
+module.exports={candidateToTrail,heldForImport,selectedNewTrails,selectedBoardWalks,isBoardWalk,admitNewTrailIntake};

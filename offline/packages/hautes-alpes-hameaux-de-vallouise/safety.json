@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-hameaux-de-vallouise",
+  "generatedAt": "2026-11-29T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11,
+    "ascentM": 351,
+    "highestPointM": 1299,
+    "expectedDuration": "5 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.839477,
+    "lng": 6.492545,
+    "label": "Maison du Parc car park, Vallouise, the board’s start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 44.8326209,
+      "lng": 6.5125349,
+      "label": "Drinking water mapped at Le Grand Parcher",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The loop crosses the D994E twice, at Le Grand Parcher and below Le Poët, as the board warns: keep your dog close beside you and cross with care.",
+    "About 2.2 km of the loop is on village lanes and service roads in the hamlets: keep your dog close there.",
+    "About 900 m of mountain path (T2) between La Casse and the Rif Paulin is narrower and stony: keep your dog close and watch its footing.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-29",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The hamlets of Vallouise and Pelvoux": "Le frazioni di Vallouise e Pelvoux",
+    "Maison du Parc car park, Vallouise, the board’s start": "Parcheggio della Maison du Parc, Vallouise, la partenza ufficiale",
+    "The loop crosses the D994E twice, at Le Grand Parcher and below Le Poët, as the board warns: keep your dog close beside you and cross with care.": "L’anello attraversa due volte la D994E, a Le Grand Parcher e sotto Le Poët, come avverte il sito ufficiale: tieni il cane vicino a te e attraversa con prudenza.",
+    "About 2.2 km of the loop is on village lanes and service roads in the hamlets: keep your dog close there.": "Circa 2,2 km dell’anello sono su stradine e strade di servizio nelle frazioni: lì tieni il cane vicino.",
+    "About 900 m of mountain path (T2) between La Casse and the Rif Paulin is narrower and stony: keep your dog close and watch its footing.": "Circa 900 m di sentiero di montagna (T2) tra La Casse e il Rif Paulin sono più stretti e sassosi: tieni il cane vicino e guarda dove mette le zampe."
+  }
+}

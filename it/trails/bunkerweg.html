@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../styles.css?v=20261126-3">
+<link rel="stylesheet" href="../../styles.css?v=20261201-13">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
@@ -53,14 +53,14 @@
   .sp-month--good{background:#BFDDB8;color:#1D4523;}
   .sp-month--off{background:rgba(0,0,0,.05);color:#777;}
   .sp-month--snow{background:#C9DAF0;color:#24456E;}
-  .sp-month--lift,.sp-month--road{background:#F1DEC4;color:#6B4416;}
+  .sp-month--lift,.sp-month--road,.sp-month--dogs{background:#F1DEC4;color:#6B4416;}
   .sp-month--now{border-color:#1F2A24;}
   .sp-month-key{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:.78rem;color:var(--ink-soft,#666);margin:0 0 10px;}
   .sp-key{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px;}
   .sp-key--good{background:#BFDDB8;}
   .sp-key--off{background:rgba(0,0,0,.08);}
   .sp-key--snow{background:#C9DAF0;}
-  .sp-key--lift,.sp-key--road{background:#F1DEC4;}
+  .sp-key--lift,.sp-key--road,.sp-key--dogs{background:#F1DEC4;}
   .sp-tag[hidden]{display:none;}
   .sp-tag--out{background:#F6E3DE;color:#7A2E1E;font-weight:700;}
   .sp-tag--dog{background:#F7EBD2;color:#6D4916;font-weight:700;}
@@ -135,7 +135,7 @@
   {
    "@type": "ListItem",
    "position": 1,
-   "name": "Tutti i sentieri",
+   "name": "Sentieri",
    "item": "https://www.app-orma.com/it/browse-trails.html"
   },
   {
@@ -168,12 +168,12 @@
 </div>
 
 <div class="wrap sp-hero">
-  <div class="sp-breadcrumb"><a href="../browse-trails.html">Tutti i sentieri</a> › Dolomiti, Italia › Val Pusteria – Pustertal</div>
+  <div class="sp-breadcrumb"><a href="../browse-trails.html">Sentieri</a> › Dolomiti, Italia › Val Pusteria – Pustertal</div>
   <h1>Bunkerweg</h1>
   <p class="sp-gloss">il sentiero dei bunker</p>
   <div class="sp-badges">
     <span class="dp-badge sp-tag sp-tag--out" data-season-out="111000000011" hidden><span>Fuori stagione · torna ad aprile</span></span>
-    <span class="dp-badge sp-tag sp-tag--best"><span>Periodo migliore: da aprile a ottobre</span></span>
+    <span class="dp-badge sp-tag sp-tag--best" data-season-out="000111111100" hidden><span>Di stagione · da aprile a ottobre</span></span>
     <span class="dp-badge sp-tag sp-tag--dog" data-season-out="001111000000" hidden><span>Stagione delle zecche</span></span>
     <span class="dp-badge sp-tag sp-tag--dog" data-season-out="110000000001" hidden><span>Strade con sale</span></span>
     
@@ -197,7 +197,6 @@
       <div class="sp-fact"><div class="sp-fact-k">Punto più alto</div><div class="sp-fact-v">999 m</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Durata</div><div class="sp-fact-v">1 h 30 min</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Terreno</div><div class="sp-fact-v">Stradine di paese, strade forestali e sentieri</div></div>
-      <div class="sp-fact"><div class="sp-fact-k">Valutazione del sentiero</div><div class="sp-fact-v">Rischio più alto</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Zona</div><div class="sp-fact-v">Montal / Mantana, St. Lorenzen · Dolomiti, Italia</div></div>
   </div>
 
@@ -256,7 +255,7 @@
     <p><b>Partenza:</b> Parti vicino alla chiesa di Santa Margherita nella frazione di Mantana, sopra San Lorenzo di Sebato; il parcheggio gratuito è alla chiesa. L’anello è segnalato “Bunkerweg” per tutto il percorso.</p>
     <style>.sp-route-badge{display:inline-block;margin:6px 0 2px;padding:3px 10px;border-radius:8px;background:#FBF1DC;color:#6B4A12;font-size:13px;}.sp-route-steps{display:grid;gap:8px;margin:10px 0;padding-left:22px;}.sp-route-steps li::marker{color:#B54835;font-weight:800;}.sp-route-step-from{color:#657369;font-size:12px;white-space:nowrap;}</style>
     <ol class="sp-route-steps"><li>Vicino alla chiesa di Santa Margherita a Mantana</li><li>Sentiero 10 lungo le stradine del paese fuori da Mantana</li><li>Il sentiero Bunkerweg nel bosco, poi stradine e strade forestali oltre i bunker</li><li>Attraversamento della strada per Onies, poi strade forestali</li><li>Una stradina che riscende a Mantana e alla chiesa</li></ol>
-    <p class="sp-route-credit">Indicazioni: <a href="https://tourism.api.opendatahub.com/v1/ODHActivityPoi/routes-hikingtrails.11427150" rel="noopener">Autonome Provinz Bozen, hiking-trail register</a>, verificato il 17 novembre 2026.</p>
+    <p class="sp-route-credit">Indicazioni: <a href="https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11427150" rel="noopener">Autonome Provinz Bozen, hiking-trail register</a>, verificato il 17 novembre 2026.</p>
     <h2><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none;vertical-align:-2.5px;margin-right:2px;"><path d="M12 3c3 3.6 4.8 6.3 4.8 8.8a4.8 4.8 0 11-9.6 0C7.2 9.3 9 6.6 12 3z" fill="#378ADD"></path></svg> Acqua sul sentiero</h2>
     <ul><li>km 0,1 · Acqua potabile</li></ul>
     

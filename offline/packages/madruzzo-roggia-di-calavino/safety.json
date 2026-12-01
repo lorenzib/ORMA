@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "trailId": "madruzzo-roggia-di-calavino",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.8,
+    "ascentM": 160,
+    "highestPointM": 397,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 25
+  },
+  "trailhead": {
+    "lat": 46.058292,
+    "lng": 10.981058,
+    "label": "The free car park on the SS45bis by the Giardino delle Spezie restaurant at La Stretta, below Calavino, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0457325,
+      "lng": 10.9803086,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0458978,
+      "lng": 10.9807719,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0470955,
+      "lng": 10.9769439,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Garda Trentino grades the walk T2: the gorge path, about 1 km of narrow path over rock and steps, needs proper shoes and sure feet, for you and your dog.",
+    "The path climbs beside waterfalls in a narrow gorge: wet rock and steps can be slippery, so keep your dog close.",
+    "The car park is on the SS45bis, a busy main road: keep your dog in the car until you are ready to walk away from the road.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Roggia di Calavino gorge": "La Roggia di Calavino",
+    "The free car park on the SS45bis by the Giardino delle Spezie restaurant at La Stretta, below Calavino, the published start": "Il parcheggio gratuito sulla SS45bis presso il ristorante Giardino delle Spezie alla Stretta, sotto Calavino, la partenza ufficiale",
+    "Garda Trentino grades the walk T2: the gorge path, about 1 km of narrow path over rock and steps, needs proper shoes and sure feet, for you and your dog.": "Garda Trentino classifica il percorso T2: il sentiero nella gola, circa 1 km stretto su roccia e gradini, richiede scarpe adatte e passo sicuro, per te e per il cane.",
+    "The path climbs beside waterfalls in a narrow gorge: wet rock and steps can be slippery, so keep your dog close.": "Il sentiero sale accanto alle cascate in una gola stretta: roccia bagnata e gradini possono essere scivolosi, tieni il cane vicino.",
+    "The car park is on the SS45bis, a busy main road: keep your dog in the car until you are ready to walk away from the road.": "Il parcheggio è sulla SS45bis, una strada statale trafficata: fai scendere il cane dall’auto solo quando sei pronto ad allontanarti dalla strada."
+  }
+}

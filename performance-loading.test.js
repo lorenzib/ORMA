@@ -10,9 +10,9 @@ describe('PERF-02 asset and regional loading contract', () => {
   test('homepage and trail detail load MapLibre on demand', () => {
     const homepage = read('index.html');
     const detail = read('trail.html');
-    [homepage, detail].forEach(html => expect(html).not.toContain('unpkg.com/maplibre-gl@5.24.0'));
-    expect(homepage).toContain('map-runtime.js?v=20260826-1');
-    expect(detail).toContain('trail-app.bundle.js?v=20261128-3');
+    [homepage, detail].forEach(html => expect(html).not.toMatch(/unpkg\.com\/maplibre-gl@/));
+    expect(homepage).toContain('map-runtime.js?v=20261128-12');
+    expect(detail).toContain('trail-app.bundle.js?v=20261201-51');
     const runtime = read('map-runtime.js');
     expect(runtime).toContain('IntersectionObserver');
     expect(runtime).toContain("rootMargin: opts.rootMargin || '320px 0px'");
@@ -131,7 +131,7 @@ describe('PERF-02 asset and regional loading contract', () => {
 
   test('trail application code ships as one ordered, reproducible request', () => {
     const page = read('trail.html');
-    expect(page).toContain('<script src="trail-app.bundle.js?v=20261128-3" defer>');
+    expect(page).toContain('<script src="trail-app.bundle.js?v=20261201-51" defer>');
     expect(page).not.toContain('<script src="map-runtime.js');
     expect(page).not.toContain('<script src="trail.js');
     expect(trailBundle.SOURCES.length).toBeGreaterThan(40);
