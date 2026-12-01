@@ -37,7 +37,7 @@
     'mobile.skip': 'Skip to main content',
     'mobile.alpinePlants': 'Alpine plants guide',
     'mobile.notifications': 'Notifications',
-    'mobile.banner.kicker': 'Personalised trail matching',
+    'mobile.banner.kicker': 'Guest mode',
     'mobile.banner.save': 'Save {name}’s profile',
     'mobile.banner.saveCopy': '{name}’s matches are ready on this device. Create a free account to keep the profile.',
     'mobile.switchDog': 'Switch dog',
@@ -838,7 +838,7 @@
     'card.locate': 'Locate on map',
     'card.routeShape': '↑ actual route shape, from real trail data',
     'card.trailRef': 'Trail {ref}',
-    'card.paid': 'Paid access',
+    'card.paid': 'Fee to reach the start',
     'page.prev': '← Previous',
     'page.next': 'Next →',
     'page.of': 'Page {a} of {b}',
@@ -906,16 +906,16 @@
     'hp.wizard.done.backTrail': 'Back to the trail without saving',
     'hp.wizard.done.note': 'Without an account, this profile stays only on this device.',
     'hp.guest.kicker': 'Guest mode',
-    'hp.guest.medium.title': 'Scores use a medium-dog profile.',
-    'hp.guest.medium.sub': 'Add your dog for personalised matches. Create a free account only when you choose to save.',
+    'hp.guest.medium.title': 'No dog added yet.',
+    'hp.guest.medium.sub': 'Scores use a medium dog until you add yours.',
     'hp.guest.addDog': 'Add your dog',
     'hp.guest.custom.title': 'Scores are personalised for {name}.',
     'hp.guest.custom.sub': 'Browse all trails to see {name}’s complete ranking.',
     'hp.guest.custom.cta': 'Browse {name}’s matches',
     'hp.guest.preview.title': 'Previewing scores for {name}.',
     'hp.guest.preview.sub': 'Add your own dog to tune every score to them.',
-    'browse.guest.title': 'Guest mode · Scores use a medium-dog profile.',
-    'browse.guest.sub': 'Add your dog for personalised matches.',
+    'browse.guest.title': 'Guest mode',
+    'browse.guest.sub': 'Scores use a medium dog until you add yours.',
     'browse.search.ph': 'Search trail, country, region or valley',
     'browse.search.aria': 'Search trails and destinations',
     'browse.search.go': 'Search',
@@ -2105,7 +2105,7 @@
     'mobile.skip': 'Vai al contenuto principale',
     'mobile.alpinePlants': 'Guida alle piante alpine',
     'mobile.notifications': 'Notifiche',
-    'mobile.banner.kicker': 'Abbinamento personalizzato dei sentieri',
+    'mobile.banner.kicker': 'Modalità ospite',
     'mobile.banner.save': 'Salva il profilo di {name}',
     'mobile.banner.saveCopy': 'Gli abbinamenti di {name} sono pronti su questo dispositivo. Crea un account gratuito per conservare il profilo.',
     'mobile.switchDog': 'Cambia cane',
@@ -2906,7 +2906,7 @@
     'card.locate': 'Trova sulla mappa',
     'card.routeShape': '↑ forma reale del percorso, da dati GPS',
     'card.trailRef': 'Sentiero {ref}',
-    'card.paid': 'Accesso a pagamento',
+    'card.paid': 'Si paga per arrivare alla partenza',
     'page.prev': '← Precedente',
     'page.next': 'Successiva →',
     'page.of': 'Pagina {a} di {b}',
@@ -2974,16 +2974,16 @@
     'hp.wizard.done.backTrail': 'Torna al sentiero senza salvare',
     'hp.wizard.done.note': 'Senza un account, questo profilo resta solo su questo dispositivo.',
     'hp.guest.kicker': 'Modalità ospite',
-    'hp.guest.medium.title': 'I punteggi usano il profilo di un cane di taglia media.',
-    'hp.guest.medium.sub': 'Aggiungi il tuo cane per abbinamenti personalizzati. Crea un account gratuito solo quando decidi di salvare.',
+    'hp.guest.medium.title': 'Nessun cane aggiunto.',
+    'hp.guest.medium.sub': 'I punteggi usano un cane di taglia media finché non aggiungi il tuo.',
     'hp.guest.addDog': 'Aggiungi il tuo cane',
     'hp.guest.custom.title': 'I punteggi sono personalizzati per {name}.',
     'hp.guest.custom.sub': 'Esplora tutti i sentieri per vedere la classifica completa di {name}.',
     'hp.guest.custom.cta': 'Vedi gli abbinamenti di {name}',
     'hp.guest.preview.title': 'Anteprima dei punteggi per {name}.',
     'hp.guest.preview.sub': 'Aggiungi il tuo cane per adattare ogni punteggio a lui.',
-    'browse.guest.title': 'Modalità ospite · I punteggi usano il profilo di un cane di taglia media.',
-    'browse.guest.sub': 'Aggiungi il tuo cane per abbinamenti personalizzati.',
+    'browse.guest.title': 'Modalità ospite',
+    'browse.guest.sub': 'I punteggi usano un cane di taglia media finché non aggiungi il tuo.',
     'browse.search.ph': 'Cerca sentiero, paese, regione o valle',
     'browse.search.aria': 'Cerca sentieri e destinazioni',
     'browse.search.go': 'Cerca',
@@ -4186,8 +4186,12 @@
   // is in place before any script after this one renders.
   if (lang === 'it' && !window.ORMA_PHRASES_IT && document.readyState === 'loading') {
     const here = document.currentScript && document.currentScript.src;
-    const base = here ? here.replace(/[^/]*$/, '') : '';
-    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261128-9"><\/script>');
+    // The folder this script came from, escaped so no character of the page's
+    // address can close the attribute written below.
+    const base = (here ? here.replace(/[^/]*$/, '') : '')
+      .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
+      .replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261201-12"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
 
