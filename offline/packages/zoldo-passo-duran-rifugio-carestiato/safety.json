@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "zoldo-passo-duran-rifugio-carestiato",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 237,
+    "highestPointM": 1830,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 89
+  },
+  "trailhead": {
+    "lat": 46.324976,
+    "lng": 12.095872,
+    "label": "The car park at Passo Duran (1,601 m), the start the board gives"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3242877,
+      "lng": 12.0950967,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3240678,
+      "lng": 12.0882073,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.321897,
+      "lng": 12.0821929,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The path from the pass and the last climb to the hut are mountain path (T2) with roots and stones: watch your dog’s footing.",
+    "Cows may graze on the Casera Duran pastures in summer: keep your dog close and give the herd room.",
+    "The gravel road to the hut is used by the hut’s service vehicles: keep your dog close when one passes.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo Duran to the Rifugio Carestiato": "Escursione al Rifugio Carestiato",
+    "The car park at Passo Duran (1,601 m), the start the board gives": "Il parcheggio del Passo Duran (1.601 m), la partenza indicata",
+    "The path from the pass and the last climb to the hut are mountain path (T2) with roots and stones: watch your dog’s footing.": "Il sentiero dal passo e l’ultima salita al rifugio sono sentiero di montagna (T2) con radici e sassi: fai attenzione all’appoggio del cane.",
+    "Cows may graze on the Casera Duran pastures in summer: keep your dog close and give the herd room.": "D’estate le mucche possono pascolare a Casera Duran: tieni il cane vicino e lascia spazio alla mandria.",
+    "The gravel road to the hut is used by the hut’s service vehicles: keep your dog close when one passes.": "La strada sterrata è percorsa dai mezzi di servizio del rifugio: tieni il cane vicino quando ne passa uno."
+  }
+}

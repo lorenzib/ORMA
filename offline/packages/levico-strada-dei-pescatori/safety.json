@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "trailId": "levico-strada-dei-pescatori",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.5,
+    "ascentM": 25,
+    "highestPointM": 495,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 74
+  },
+  "trailhead": {
+    "lat": 46.012374,
+    "lng": 11.287955,
+    "label": "The free beach at the Parco Segantini on Lake Levico, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0124486,
+      "lng": 11.2878737,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0173271,
+      "lng": 11.2808175,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The path gets very slippery during and after rain, as the board warns: keep away from its edge above the water.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Strada dei Pescatori on Lake Levico": "La Strada dei Pescatori al Lago di Levico",
+    "The free beach at the Parco Segantini on Lake Levico, the published start": "La spiaggia libera del Parco Segantini sul Lago di Levico, la partenza ufficiale",
+    "The path gets very slippery during and after rain, as the board warns: keep away from its edge above the water.": "Il sentiero diventa molto scivoloso durante e dopo la pioggia, come avverte l’APT: stai lontano dal ciglio sopra l’acqua."
+  }
+}

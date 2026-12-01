@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "zoldo-passo-duran-rifugio-carestiato",
+  "distanceKm": 5.2,
+  "ascentM": 237,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1598
+    },
+    {
+      "km": 0.4,
+      "elev": 1714
+    },
+    {
+      "km": 0.8,
+      "elev": 1754
+    },
+    {
+      "km": 1.2,
+      "elev": 1805
+    },
+    {
+      "km": 1.6,
+      "elev": 1776
+    },
+    {
+      "km": 2,
+      "elev": 1777
+    },
+    {
+      "km": 2.4,
+      "elev": 1830
+    },
+    {
+      "km": 2.8,
+      "elev": 1830
+    },
+    {
+      "km": 3.1,
+      "elev": 1783
+    },
+    {
+      "km": 3.6,
+      "elev": 1783
+    },
+    {
+      "km": 3.9,
+      "elev": 1821
+    },
+    {
+      "km": 4.3,
+      "elev": 1757
+    },
+    {
+      "km": 4.7,
+      "elev": 1722
+    },
+    {
+      "km": 5.1,
+      "elev": 1603
+    },
+    {
+      "km": 5.2,
+      "elev": 1598
+    }
+  ]
+}
