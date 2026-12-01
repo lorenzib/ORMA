@@ -9963,6 +9963,30 @@
         }
       }
     },
+    "veneto-tre-croci-bertagnoli-passo-laghetto": {
+      "highPoint": 1526,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1526
+      }
+    },
+    "veneto-tre-croci-marana-passo-della-porta": {
+      "highPoint": 1501,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1501
+      }
+    },
     "vermenagna-bric-berciassa": {
       "highPoint": 940,
       "snow": {
