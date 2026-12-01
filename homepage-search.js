@@ -452,8 +452,8 @@
       el.guestSub.textContent = t('hp.guest.custom.sub', 'Browse all trails to see {name}’s complete ranking.', custom);
       el.guestCtaLabel.textContent = t('hp.guest.custom.cta', 'Browse {name}’s matches', custom);
     } else if (state.dog === 'medium') {
-      el.guestTitle.textContent = t('hp.guest.medium.title', 'Scores use a medium-dog profile.');
-      el.guestSub.textContent = t('hp.guest.medium.sub', 'Add your dog for personalised matches. Create a free account only when you choose to save.');
+      el.guestTitle.textContent = t('hp.guest.medium.title', 'No dog added yet.');
+      el.guestSub.textContent = t('hp.guest.medium.sub', 'Scores use a medium dog until you add yours.');
       el.guestCtaLabel.textContent = t('hp.guest.addDog', 'Add your dog');
     } else {
       var preset = { name: dogMeta().name };

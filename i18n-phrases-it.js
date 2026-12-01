@@ -837,6 +837,8 @@ window.ORMA_PHRASES_IT = {
   "Package revision unavailable": "Revisione del pacchetto non disponibile",
   "Package {version}": "Pacchetto {version}",
   "Paid access": "Accesso a pagamento",
+  "Fee to reach the start": "Si paga per arrivare alla partenza",
+  "A toll road, paid parking or a lift ticket on the way to the start": "Una strada a pedaggio, un parcheggio a pagamento o un biglietto dell'impianto per arrivare alla partenza",
   "Part shade": "In parte all’ombra",
   "Passed automated dog-suitability screening: no via ferrata, no sac scale beyond mountain hiking, no explicit dog bans.": "Ha superato la verifica automatica di idoneità per i cani: nessuna via ferrata, nessuna difficoltà oltre l'escursionismo di montagna, nessun divieto esplicito per i cani.",
   "Passed close to them": "Ci sono passato vicino",
