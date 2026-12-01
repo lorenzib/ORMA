@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kufsteinerland-winterspaziergang-um-den-thiersee",
+  "distanceKm": 2.2,
+  "ascentM": 6,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 633
+    },
+    {
+      "km": 0.2,
+      "elev": 622
+    },
+    {
+      "km": 0.3,
+      "elev": 617
+    },
+    {
+      "km": 0.5,
+      "elev": 616
+    },
+    {
+      "km": 0.7,
+      "elev": 616
+    },
+    {
+      "km": 0.8,
+      "elev": 616
+    },
+    {
+      "km": 1,
+      "elev": 616
+    },
+    {
+      "km": 1.1,
+      "elev": 616
+    },
+    {
+      "km": 1.3,
+      "elev": 619
+    },
+    {
+      "km": 1.5,
+      "elev": 620
+    },
+    {
+      "km": 1.7,
+      "elev": 617
+    },
+    {
+      "km": 1.8,
+      "elev": 618
+    },
+    {
+      "km": 2,
+      "elev": 618
+    },
+    {
+      "km": 2.1,
+      "elev": 633
+    },
+    {
+      "km": 2.2,
+      "elev": 633
+    }
+  ]
+}

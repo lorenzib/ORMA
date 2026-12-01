@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wipptal-zum-obernbergersee",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.6,
+    "ascentM": 219,
+    "highestPointM": 1599,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 47.006168,
+    "lng": 11.401804,
+    "label": "The car park at the end of the Obernberg valley (1,442 m)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In winter the forest road back to the valley is also a toboggan run: keep your dog close and step aside for sledges.",
+    "Cows may graze along the road and by the lake in summer: keep your dog on a short lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "To the Obernberger See": "Al lago Obernberger See",
+    "The car park at the end of the Obernberg valley (1,442 m)": "Il parcheggio a fine valle di Obernberg (1.442 m)",
+    "In winter the forest road back to the valley is also a toboggan run: keep your dog close and step aside for sledges.": "D’inverno la strada forestale verso valle è anche una pista da slittino: tieni il cane vicino e fatti da parte per le slitte.",
+    "Cows may graze along the road and by the lake in summer: keep your dog on a short lead and give the herd room.": "D’estate le mucche possono pascolare lungo la strada e al lago: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+  }
+}
