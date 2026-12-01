@@ -80505,6 +80505,270 @@
       sideTrips: [{"km":0.71,"note":"A short spur among the artworks of the Land Art path, walked out and back as the board’s own line does."},{"km":1.4,"note":"Out along the lane to Malga Cita and back to the end of the Land Art path, as the board’s directions say (“si raggiunge Malga Cita. Si ritorna al parcheggio seguendo la strada asfaltata”) and its line does."}],
       startPoint: { lat: 45.863018, lng: 10.738134, label: "The car park at the start of the Ledro Land Art path at Pur, the published start" },
       desc: "A short walk through Ledro Land Art, the open-air art park in the pine wood of Pur, to Malga Cita and back on a quiet lane. 2.6 km, about 1 h."
+    },
+    'zoldo-passo-duran-rifugio-carestiato': {
+      // Hand audit: 30 November 2026, verified on arrival (Dolomites, Veneto Outdooractive official publishers screen of 30 November 2026; board’s drawn line and measured time, owner rules of 30 November 2026).
+      // the Consorzio Val di Zoldo Turismo on Outdooractive: “ESCURSIONE AL RIFUGIO CARESTIATO”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Val di Zoldo (the pass, about the first 200 m), then La Valle Agordina and Agordo. Outside the Dolomiti Bellunesi National Park (about 3 km away); Veneto Natura 2000 rules add no dog rule. Roads: none; about 4 km of gravel forest road and 1.2 km of path. OSM marks the path from the pass and the last climb to the hut T2 (mountain_hiking): caution line. Built as the board’s own drawn line (owner rule of 30 November 2026: of the page’s two starts, the line the board draws, from the pass by path 549); the time is ORMA’s measured one, since the page gives 0:45 one way and 2:00 in its figures.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Passo Duran – Casera Duran – Rifugio Carestiato (La Valle Agordina, under the Moiazza)",
+      distance: 5.2,
+      elevation: 237,
+      hours: '2.2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as the board’s line draws it: from Passo Duran by path 549 to the gravel road, past Casera Duran and up to the Rifugio Carestiato, and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Passo Duran (1,601 m), between Val di Zoldo and Agordo, where the Consorzio Val di Zoldo Turismo starts the walk.",
+        "sequence": "From the pass take path 549 to the gravel road towards the Rifugio Carestiato. Follow the road through woods and dwarf pines across the wide pastures of Casera Duran (1,744 m), over the stony bed of the Val de le Vie and through a stretch of dwarf mountain pines, then climb briefly over the Col dei Pass to the Rifugio Carestiato (1,834 m) under the Moiazza. Come back the same way.",
+        "switches": "Path 549 from Passo Duran to the gravel road; the road across the Casera Duran pastures and the Val de le Vie; the short climb over the Col dei Pass to the Rifugio Carestiato; back the same way.",
+        "sources": [
+          {
+            "label": "Val di Zoldo Turismo, ESCURSIONE AL RIFUGIO CARESTIATO (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/803833627",
+            "authority": "Consorzio Val di Zoldo Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Passo Duran under the San Sebastiano group, at the start of the walk (Ximonic (Simo Räsänen) on Wikimedia Commons, CC BY-SA 4.0), 28 September 2025, 9 m from the line.",
+        route: "Official one-way walk of 5.3 km from The car park at Passo Duran (1,601 m), the start the board gives, as the Consorzio Val di Zoldo Turismo on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 5.2 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Passo Duran, follow path 549 to the gravel road and the signs for the Rifugio Carestiato, past Casera Duran to the hut, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.7, km 1.3 (OSM nodes 12144350423, 2962440029, 5917156222).",
+        elevation: "Official: 5.3 km, 237 m of climb (Consorzio Val di Zoldo Turismo). The line ORMA drew from the board’s own measures 5.2 km, between 1,601 m at the pass and 1,834 m at the hut; about 2 h 10 there and back measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Val di Zoldo Turismo on Outdooractive, “ESCURSIONE AL RIFUGIO CARESTIATO” (its tour page, with figures and line)",
+          "Val di Zoldo, Regolamento comunale di igiene urbana veterinaria e per il benessere dei cani (DCC n. 25 of 28 May 2025), Art. 9(2): dogs always on a lead of at most 1.5 m in public places and places open to the public; Art. 9(3): a muzzle carried (Passo Duran, about the first 200 m)",
+          "Comuni di La Valle Agordina and Agordo: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Art. 99): no dog rule for walkers beyond the national one; the Parco Nazionale Dolomiti Bellunesi boundary is about 3 km from the line (OSM relation 7761352)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path from the pass and the last climb to the hut are mountain path (T2) with roots and stones: watch your dog’s footing","Cows may graze on the Casera Duran pastures in summer: keep your dog close and give the herd room","The gravel road to the hut is used by the hut’s service vehicles: keep your dog close when one passes"],
+      terrainType: "Gravel forest road and mountain path",
+      shadeDescription: "Mostly shaded: about nine tenths is in spruce and larch woods and among dwarf pines; the Casera Duran pastures are open.",
+      terrainDescription: "An easy walk high above Agordo, from Passo Duran along a gravel forest road across the wide Casera Duran pastures and the stony Val de le Vie to the Rifugio Carestiato, under the walls of the Moiazza.",
+      waterDescription: "The Rifugio Carestiato at the turn serves food and drink when it is open (summer). Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead and carry a muzzle at Passo Duran: Val di Zoldo’s dog regulation (2025, Art. 9) asks for both in places open to the public, and the pass is in Val di Zoldo. No local rule was found for the rest of the walk, in La Valle Agordina and Agordo; keep your dog close near cows and the hut.",
+      tips: "Start at the car park at Passo Duran: about 5.2 km there and back with 237 m of climb, about 2 h 10 by ORMA’s estimate. From the hut, a path goes on into the deep Van de Nevère towards the Forcella del Camp.",
+      sourceLinks: [
+        { label: "Val di Zoldo Turismo on Outdooractive, ESCURSIONE AL RIFUGIO CARESTIATO", url: "https://www.outdooractive.com/it/r/803833627" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.324976, lng: 12.095872, label: "The car park at Passo Duran (1,601 m), the start the board gives" },
+      desc: "An easy walk from Passo Duran along a gravel forest road across the Casera Duran pastures to the Rifugio Carestiato, under the walls of the Moiazza, and back the same way. 5.2 km, about 2 h 10."
+    },
+    'stenico-cascata-rio-bianco': {
+      // Hand audit: 1 December 2026, verified on arrival (Trentino batch 2, board walks on Outdooractive).
+      // Garda Trentino on Outdooractive: “La Cascata del Rio Bianco e il Bosco Arte Stenico”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Stenico. Park: Garda Trentino’s page places the walk in the Parco Naturale Adamello Brenta; the provincial park layer puts the line just outside it, inside the Rete di Riserve Sarca – Medio e Alto corso (46 of 67 samples). Owner call 1 Dec 2026: show the park’s lead rule (Norme di attuazione del Piano del Parco, Art. 28 c.6). Stenico’s own regulation is a scan and could not be read. Roads: OSM maps no road on the line (tracks and paths only); the board’s directions end on the pavement of the main road into Stenico. Grade T2 on the page; OSM marks about 760 m of the BoscoArte path as mountain_hiking (T2): caution line. The board’s own line goes out to the Rio Bianco springs and back (sideTrips). High point 789 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Stenico – Cascata del Rio Bianco – Casa della Flora – BoscoArteStenico",
+      distance: 4.2,
+      elevation: 149,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the park info point at Stenico, as Garda Trentino publishes it (4.2 km, 149 m up, 150 m down, 2:00 h). The board’s line goes out to the Rio Bianco springs and back before the traverse to the Casa della Flora.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Adamello Brenta Nature Park info point just outside Stenico, the way in to the botanical garden and the springs of the Rio Bianco waterfall.",
+        "sequence": "Climb the dirt track towards the Rio Bianco waterfall and its springs, then come back a short way and take the traverse on a path cut into the rock to the Casa della Flora, with its exhibition on the park’s plants. Take the path behind the Casa della Flora to the botanical garden, with its teaching panels and games, and follow the path on to BoscoArteStenico. Walk its signed loop among the artworks made only from natural materials. The loop’s way back meets the road into the centre of Stenico: follow the main road on the pavement back to the start.",
+        "switches": "Dirt track up to the Rio Bianco waterfall and springs, and back a short way; path cut into the rock to the Casa della Flora; path behind it to the botanical garden; on to BoscoArteStenico and round its signed loop; road into Stenico, then the main road on the pavement to the car park.",
+        "sources": [
+          {
+            "label": "Garda Trentino, La Cascata del Rio Bianco e il Bosco Arte Stenico (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/9849343",
+            "authority": "Garda Trentino",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Meadows by the start at Stenico, with Castel Stenico below the mountains of the Giudicarie (Giorgio Galeotti on Wikimedia Commons, CC BY-SA 4.0), 19 June 2023, 12 m from the line.",
+        route: "Official loop of 4.2 km from The Adamello Brenta park info point car park at Stenico, by the Rio Bianco waterfall, as Garda Trentino on Outdooractive publishes it; the stored line is drawn on 24 OSM ways along the published line, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the park info point car park at Stenico, the dirt track up to the Rio Bianco waterfall and back a short way, the rock-cut path to the Casa della Flora, the path behind it through the botanical garden to BoscoArteStenico, its signed loop, and the main road on the pavement back to the start.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.1, km 0.2, km 0.3, km 1.2 (OSM nodes 6241311013, 6482574714, 1357186639, 1357185949).",
+        elevation: "Official: 4.2 km, 149 m up, 150 m down, 2:00 h, T2, between 673 m and 789 m (Garda Trentino on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Garda Trentino, “La Cascata del Rio Bianco e il Bosco Arte Stenico” (Outdooractive tour 9849343, with figures, directions and line)",
+          "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco, Art. 28 c. 6: dogs must always be kept on a lead in the park, as the park’s page on its wildlife rules sets out",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Garda Trentino grades the walk T2, and about 760 m of the BoscoArte path is a mountain path (T2): wear proper shoes and take the rough stretches slowly with your dog","The traverse to the Casa della Flora is a path cut into the rock: keep your dog close and take it slowly when wet","The way back follows the main road into Stenico on the pavement: keep your dog close"],
+      terrainType: "Dirt track, rock-cut path and woodland path",
+      shadeDescription: "About half in the wood, along the Rio Bianco and in BoscoArteStenico; open in the meadows by the start and on the way back into Stenico.",
+      terrainDescription: "A varied loop above Stenico: up to the Rio Bianco waterfall, where the water springs straight out of the mountains, along a path cut into the rock to the Casa della Flora and the park’s botanical garden of mountain and medicinal plants, then through BoscoArteStenico, an open-air museum where artists have made works from wood, stone and branches in the middle of the forest.",
+      waterDescription: "OSM maps drinking water at about km 0.4, km 2.7 and km 3.4, and the Rio Bianco springs at about km 1.3. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Garda Trentino places this walk in the Adamello Brenta Nature Park, whose rules require dogs to be on a lead at all times.",
+      tips: "Park at the Adamello Brenta park info point outside Stenico, by the Rio Bianco waterfall: 4.2 km with 149 m of climb in about 2 h as Garda Trentino lists. The artworks are fragile: keep your dog off them.",
+      sourceLinks: [
+        { label: "Garda Trentino, La Cascata del Rio Bianco e il Bosco Arte Stenico (Outdooractive)", url: "https://www.outdooractive.com/it/r/9849343" },
+        { label: "Parco Naturale Adamello Brenta, rules on wildlife and dogs", url: "https://www.pnab.it/it/ente/regolamento-fauna" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.29,"note":"Out to the Rio Bianco waterfall and its springs and back, before the traverse to the Casa della Flora, as the board’s own line does (“Si sale lungo il percorso sterrato verso la cascata del Rio Bianco”)."}],
+      startPoint: { lat: 46.054804, lng: 10.856218, label: "The Adamello Brenta park info point car park at Stenico, by the Rio Bianco waterfall, the published start" },
+      desc: "A loop above Stenico to the Rio Bianco waterfall, along a rock-cut path to the Casa della Flora and the botanical garden, and through the woodland artworks of BoscoArteStenico. 4.2 km, about 2 h."
+    },
+    'levico-forte-delle-benne': {
+      // Hand audit: 1 December 2026, verified on arrival (Trentino batch 2, board walks on Outdooractive).
+      // APT Valsugana e Lagorai on Outdooractive: “Forte delle Benne”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // There and back the same way: the board’s own line goes up to the fort and back, and its 4.9 km already includes the way back (no doubling). The page also suggests going down the other side via Visintainer and the lake: a suggested other return (owner 16 Nov), not a variant. Commune: Levico Terme (Regolamento di polizia urbana 2026, Art. 32 c.2 a: a lead of at most 1.5 m in urban areas and places open to the public). No park or Natura 2000 site. Roads: Viale Roma (SP11, secondary) 160 m and Viale Vittorio Emanuele (tertiary) 60 m, both ways together, under 300 m; Via San Biagio and village lanes 22%. Grade Media on the page; OSM marks the farm track up the colle as mountain_hiking (T2), about 530 m each way: caution line. High point 647 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Levico Terme – Via San Biagio – Colle delle Benne",
+      distance: 4.9,
+      elevation: 161,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way from the centre of Levico Terme, as APT Valsugana e Lagorai publishes it (4.9 km, 161 m up and down, 1:30 h). The page also suggests going down the other side via Visintainer and the lakeshore.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on Viale Vittorio Emanuele in the centre of Levico Terme, where APT Valsugana suggests parking; the Levico bus station is close by.",
+        "sequence": "Walk up Viale Roma for about 20 m and turn left into Via San Biagio. After about 400 m, at the fork, go right up the dirt lane past the old Austrian aqueduct and, further on, keep left past the Giovannini farm. Carry on, climbing to the right, to the top of the Colle delle Benne at 653 m, where the fort stands. Come back the same way.",
+        "switches": "Viale Roma for 20 m, then left into Via San Biagio; right at the fork after 400 m onto the dirt lane past the old Austrian aqueduct; keep left past the Giovannini farm; up to the right to the fort on the Colle delle Benne; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Forte delle Benne (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/15623114",
+            "authority": "APT Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Austro-Hungarian fort on the Colle delle Benne (Humbleweed on Wikimedia Commons, CC BY-SA 3.0), 5 September 2007, 20 m from the line.",
+        route: "Official loop of 4.9 km from Viale Vittorio Emanuele in the centre of Levico Terme, as APT Valsugana e Lagorai on Outdooractive publishes it; the stored line is drawn on 21 OSM ways along the published line, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Viale Vittorio Emanuele in Levico Terme, 20 m up Viale Roma, left into Via San Biagio, right at the fork after 400 m onto the dirt lane past the old Austrian aqueduct and the Giovannini farm, up to the fort on the Colle delle Benne, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.5 (OSM nodes 5582826821, 3688492414).",
+        elevation: "Official: 4.9 km, 161 m up and down, 1:30 h, Media, between 490 m and 647 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Forte delle Benne” (Outdooractive tour 15623114, with figures, directions and line)",
+          "Comune di Levico Terme, Regolamento di polizia urbana (DCC 23 of 18 June 2026), Art. 32 “Cani”, c. 2 a: dogs must always be on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 68,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["APT Valsugana grades the walk Media, and the track up the Colle delle Benne is a mountain path (T2) for about 530 m each way: wear proper shoes and take it slowly with your dog","The start is about 160 m on Viale Roma, a busier road in Levico: keep your dog close","Via San Biagio is a village lane with local traffic: keep your dog close"],
+      terrainType: "Village lane and farm tracks",
+      shadeDescription: "Mostly in the wood on the climb up the colle; open on Via San Biagio and in the centre of Levico.",
+      terrainDescription: "An easy climb from the centre of Levico Terme on well-kept farm tracks round the Colle delle Benne, past the old Austrian aqueduct and the Giovannini farm, to the fort on the hilltop above Lake Levico. Built by Austria-Hungary in 1880–82 and also called Forte di San Biagio, it served as a lookout and depot, and the commune bought it in 1933.",
+      waterDescription: "OSM maps drinking water at about km 0.6, passed again on the way back. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Levico Terme’s police regulation requires one in urban areas and places open to the public.",
+      tips: "Park on Viale Vittorio Emanuele in Levico Terme, as APT Valsugana suggests: 4.9 km there and back with 161 m of climb in about 1:30 h. The fort’s inside can only be seen on guided visits booked ahead with APT Valsugana.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Forte delle Benne (Outdooractive)", url: "https://www.outdooractive.com/it/r/15623114" },
+        { label: "Comune di Levico Terme, Regolamento di polizia urbana 2026 (PDF), Art. 32", url: "https://www.comune.levico-terme.tn.it/content/download/1657/40714/file/20-RegolamentoPoliziaUrbana-2026.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.013862, lng: 11.296948, label: "Viale Vittorio Emanuele in the centre of Levico Terme, the published start" },
+      desc: "An easy walk from the centre of Levico Terme up farm tracks to the Austro-Hungarian fort on the Colle delle Benne, above Lake Levico, and back the same way. 4.9 km, about 1:30 h."
+    },
+    'trento-cadine-sorasas': {
+      // Hand audit: 1 December 2026, verified on arrival (Trentino batch 2, board walks on Outdooractive).
+      // Rete di Riserve Bondone on Outdooractive: “Cadine - Sorasas - Cadine”, drawn on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Trento (Regolamento di polizia urbana, Art. 42 c.1 b: dogs on a lead along streets and places open to the public, at most 1.5 m in urban areas and places open to the public). Reserves: the whole line is in the Rete di Riserve Monte Bondone–Soprasasso, the walk’s own publisher; no dog rule found. Natura 2000: 6 of 112 samples in ZSC IT3120051 Stagni della Vela – Soprasasso, and 13 in the Stagni della Vela biotope; Trentino’s conservation measures (DGP 2378/2010 and 632/2013) set no dog rule. Roads: lanes 7%, no main roads. The page’s “oppure” is about which bus stop to walk from, not a variant (owner call 1 Dec 2026: build). OSM marks about 1.8 km of the mule track as mountain_hiking (T2): caution line. The board’s own line makes two short out-and-backs (sideTrips). Shade: OSM woods are partly unassembled relations here; the page and photos show woodland on most of the climb. High point 813 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cadine (Trento) – Val Granda – Sorasas – Spazadomeneghe",
+      distance: 7,
+      elevation: 337,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Fer de Caval above Cadine, as the Rete di Riserve Bondone publishes it (7 km, 337 m up and down, 2:30 h). Its line makes two short out-and-backs: one near the Fuciliera and one from the posts at Spazadomeneghe, as the board’s directions say (“Ritornati sui propri passi”).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at località Fer de Caval above Cadine, west of Trento, where there is parking near the start; on foot it is a short way up from the Cadine or Soraval bus stops.",
+        "sequence": "Take the asphalt road east and then south, where it turns to dirt. It climbs through the wood, round a hairpin and a few more bends, to the Val Granda, where it levels out. At a fork, signs for SAT path 627 point left: climb on the mule track. It soon reaches the restored Austro-Hungarian post called the “Fuciliera”, then climbs in hairpins to the eastern edge of the Sorasas, with a view straight down on the Adige valley north of Trento. The mule track reaches some caves and the viewpoint called the “Pontesel” (the balcony), above a drop of six hundred metres to the valley floor. Two hairpins lead into the northern part of the mountain, away from the edge, and down to more defensive posts at Spazadomeneghe. Come back the same way a short distance and go on down to a wide clearing, where a winding dirt road starts that leads back to the start.",
+        "switches": "Asphalt road east then south from Fer de Caval, turning to dirt; up through the wood to the Val Granda; left at the fork on SAT 627, the mule track; the Fuciliera; hairpins to the eastern edge of the Sorasas; caves and the Pontesel viewpoint; two hairpins into the northern part, down to the posts at Spazadomeneghe; back a short way, down to the wide clearing; winding dirt road back to Fer de Caval.",
+        "sources": [
+          {
+            "label": "Rete di Riserve Bondone, Cadine - Sorasas - Cadine (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/25358361",
+            "authority": "Rete di Riserve Bondone",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A picnic table on the mule track up the Sorasas (giocomai on Mapillary, CC BY-SA 4.0), 11 September 2022, 13 m from the line.",
+        route: "Official loop of 7 km from Località Fer de Caval above Cadine, as Rete di Riserve Bondone on Outdooractive publishes it; the stored line is drawn on 20 OSM ways along the published line, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Fer de Caval above Cadine, the road east then south, becoming a forest road, to the Val Granda; left on SAT 627, the mule track past the Fuciliera and the Pontesel viewpoint to the posts at Spazadomeneghe; back a short way and down to the clearing; the winding forest road back to Fer de Caval.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7 km, 337 m up and down, 2:30 h, Media, between 510 m and 813 m (Rete di Riserve Bondone on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Rete di Riserve Bondone, “Cadine - Sorasas - Cadine” (Outdooractive tour 25358361, with figures, directions and line)",
+          "Comune di Trento, Regolamento di polizia urbana, Art. 42 “Cani”, c. 1 b: dogs are led on a lead along streets and other places that are public or open to the public; in urban areas and places open to the public the lead is at most 1.5 m",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Rete di Riserve Bondone grades the walk Media, and about 1.8 km of the mule track is a mountain path (T2): wear proper shoes and take it slowly with your dog","The Pontesel viewpoint and the eastern edge of the Sorasas stand above a drop of six hundred metres: keep your dog on a short lead there"],
+      terrainType: "Forest road and old mule track",
+      shadeDescription: "Partly in the wood on the climb and the descent; open at the viewpoints on the edge of the Sorasas.",
+      terrainDescription: "A loop on the Sorasas above Cadine, west of Trento, in a reserve rich in hornbeam, manna ash, oak and Scots pine, where black kites, sparrowhawks, goshawks and honey buzzards hunt. An old mule track climbs past the restored Austro-Hungarian Fuciliera and First World War caves to the Pontesel, a balcony high above the Adige valley north of Trento, and the posts at Spazadomeneghe, before a winding forest road leads back down.",
+      waterDescription: "OSM maps no drinking water on the walk: bring enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Trento’s police regulation requires one along streets and in places open to the public, at most 1.5 m long in urban areas.",
+      tips: "Park near the start at Fer de Caval above Cadine, or walk up from the Cadine or Soraval bus stops: 7 km with 337 m of climb in about 2:30 h. From the square in Cadine you can go down to the Forte Bus de Vela, which can be visited.",
+      sourceLinks: [
+        { label: "Rete di Riserve Bondone, Cadine - Sorasas - Cadine (Outdooractive)", url: "https://www.outdooractive.com/it/r/25358361" },
+        { label: "Comune di Trento, Regolamento di polizia urbana (PDF), Art. 42", url: "https://www.comune.trento.it/content/download/2668/43686/file/A12_Regolamento_di_Polizia_urbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.4,"note":"A short spur of about 50 m, walked out and back as the board’s own line does near the Fuciliera."},{"km":4.45,"note":"Back the same way for about 120 m from the posts at Spazadomeneghe, as the board’s directions say (“Ritornati sui propri passi”)."}],
+      startPoint: { lat: 46.094972, lng: 11.072096, label: "Località Fer de Caval above Cadine, the published start" },
+      desc: "A loop from Cadine up the Sorasas on an old mule track, past First World War posts to the Pontesel viewpoint high above the Adige valley, and back down a winding forest road. 7 km, about 2:30 h."
     }
   };
 

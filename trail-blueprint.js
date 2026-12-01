@@ -286,7 +286,7 @@
           : oneWayWalk ? tt('card.oneWay', { km: num(shown.distance) }, '{km} km one way')
           : `${num(Math.round(Number(shown.distance) * 10) / 10)} km`) : null,
         shown.elevation != null ? tt('card.climb', { m: shown.elevation }, '{m} m climb') : null,
-        shown.hours ? `${back ? '≈ ' : ''}${num(shown.hours)} h` : null,
+        shown.hours ? `${back ? '≈ ' : ''}${(routeReturn && routeReturn.formatDuration(shown.hours)) || `${num(shown.hours)} h`}` : null,
       ].filter(Boolean).join(' · ');
     };
     const nearTick = o => {

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "levico-forte-delle-benne",
+  "distanceKm": 4.8,
+  "ascentM": 161,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 492
+    },
+    {
+      "km": 0.4,
+      "elev": 505
+    },
+    {
+      "km": 0.8,
+      "elev": 544
+    },
+    {
+      "km": 1.1,
+      "elev": 619
+    },
+    {
+      "km": 1.5,
+      "elev": 605
+    },
+    {
+      "km": 1.9,
+      "elev": 602
+    },
+    {
+      "km": 2.2,
+      "elev": 628
+    },
+    {
+      "km": 2.6,
+      "elev": 628
+    },
+    {
+      "km": 3,
+      "elev": 602
+    },
+    {
+      "km": 3.3,
+      "elev": 605
+    },
+    {
+      "km": 3.7,
+      "elev": 619
+    },
+    {
+      "km": 4.1,
+      "elev": 544
+    },
+    {
+      "km": 4.4,
+      "elev": 505
+    },
+    {
+      "km": 4.8,
+      "elev": 496
+    }
+  ]
+}
