@@ -385,11 +385,17 @@ describe('the existing-site verification boundary',()=>{
     // Zoldo Turismo: Passo Duran to the Rifugio Carestiato.
     // Then 640 and 638 with three more Trentino walks: Stenico, Levico
     // Terme and Cadine above Trento.
-    // Then 642 and 640 with two more winter walks the boards keep cleared
+    // Then 647 and 645 with the first seven Bernese Oberland walks:
+    // Leissigen, Gsteig, the Harder Kulm, Wimmis, Zweisimmen, the
+    // Hahnenmoos pass and the Gasterntal.
+    // Then 650 and 648 with three more CAI Sampierdarena loops: Portofino
+    // Vetta, Paraggi and Portofino, Monte Giarolo from Volpara in Val
+    // Borbera, and the Cascata del Serpente and Forte Geremia from Masone.
+    // Then 652 and 650 with two more winter walks the boards keep cleared
     // or prepared: the Altfass valley above Meransen to the Wieserhütte
     // (Gitschberg Jochtal)
-    expect(catalogue).toHaveLength(642);
-    expect(currentSiteTrails(catalogue)).toHaveLength(640);
+    expect(catalogue).toHaveLength(652);
+    expect(currentSiteTrails(catalogue)).toHaveLength(650);
   });
 
   test('requires the artwork the public trail page needs',()=>{

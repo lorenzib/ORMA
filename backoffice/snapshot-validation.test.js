@@ -52,3 +52,13 @@ describe('what the gate asks for', () => {
       .toContain('Queue and agent work may continue; approvals stay saved');
   });
 });
+
+// The repository keeps "Allow GitHub Actions to create and approve pull
+// requests" off, so the hazard watch cannot open its own snapshot PR. It must
+// not fail every three hours over that: the shared helper opens one reminder
+// issue and the run ends green.
+test('the hazard watch asks for a hand-opened PR instead of failing', () => {
+  expect(watch).toContain('bash scripts/open-bot-pr.sh "$branch"');
+  expect(watch).not.toContain('gh pr create');
+  expect(watch).toMatch(/permissions:[\s\S]*issues: write/);
+});
