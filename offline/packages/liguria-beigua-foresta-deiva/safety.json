@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-beigua-foresta-deiva",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13,
+    "ascentM": 300,
+    "highestPointM": 624,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 44.476139,
+    "lng": 8.477393,
+    "label": "The car park by the Foresta della Deiva sign on the SP334 at Sassello, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The forest road is open to park and forestry vehicles: keep your dog close when you hear one.",
+    "The loop has no paint waymarks, only arrows at the main turns: keep to the wide forest road.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Foresta della Deiva loop": "L’anello della Foresta della Deiva",
+    "The car park by the Foresta della Deiva sign on the SP334 at Sassello, the published start": "Il parcheggio presso il cartello della Foresta della Deiva sulla SP334 a Sassello, la partenza ufficiale",
+    "The forest road is open to park and forestry vehicles: keep your dog close when you hear one.": "La strada forestale è aperta ai mezzi del parco e forestali: tieni il cane vicino quando ne senti arrivare uno.",
+    "The loop has no paint waymarks, only arrows at the main turns: keep to the wide forest road.": "L’anello non ha segnavia dipinti, solo frecce ai bivi principali: resta sull’ampia strada forestale."
+  }
+}

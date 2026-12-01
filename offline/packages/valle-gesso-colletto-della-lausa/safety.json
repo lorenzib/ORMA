@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valle-gesso-colletto-della-lausa",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 6.47,
+    "ascentM": 454,
+    "highestPointM": 1293,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 54
+  },
+  "trailhead": {
+    "lat": 44.239935,
+    "lng": 7.401267,
+    "label": "The chapel of Sant’Antonio in Entracque, on the road towards Trinità, the published start (parking for a few cars)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The slopes face the sun and the board advises against the walk on summer days: go in spring, autumn or on a cool winter day.",
+    "The climb to Tetti Stramondin and the climb to the Colletto della Lausa are steep in places: take them slowly with older or short-legged dogs.",
+    "The gorge holds snow and ice long after the rest of the walk has thawed: do not go into it with your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colletto della Lausa loop from Entracque": "Anello del Colletto della Lausa da Entracque",
+    "The chapel of Sant’Antonio in Entracque, on the road towards Trinità, the published start (parking for a few cars)": "La cappella di Sant’Antonio a Entracque, sulla strada per Trinità, la partenza ufficiale (parcheggio per alcune auto)",
+    "The slopes face the sun and the board advises against the walk on summer days: go in spring, autumn or on a cool winter day.": "I versanti sono esposti al sole e il portale sconsiglia il giro nelle giornate estive: vai in primavera, in autunno o in una fresca giornata d’inverno.",
+    "The climb to Tetti Stramondin and the climb to the Colletto della Lausa are steep in places: take them slowly with older or short-legged dogs.": "Le salite a Tetti Stramondin e al Colletto della Lausa sono ripide in alcuni tratti: affrontale con calma con cani anziani o dalle zampe corte.",
+    "The gorge holds snow and ice long after the rest of the walk has thawed: do not go into it with your dog.": "Nella gola neve e ghiaccio resistono molto più a lungo che sul resto del percorso: non entrarci con il cane."
+  }
+}

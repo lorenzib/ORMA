@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-lacs-long-et-rond",
+  "distanceKm": 8.6,
+  "ascentM": 443,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2029
+    },
+    {
+      "km": 0.7,
+      "elev": 2070
+    },
+    {
+      "km": 1.3,
+      "elev": 2171
+    },
+    {
+      "km": 2,
+      "elev": 2249
+    },
+    {
+      "km": 2.6,
+      "elev": 2392
+    },
+    {
+      "km": 3.3,
+      "elev": 2426
+    },
+    {
+      "km": 3.9,
+      "elev": 2447
+    },
+    {
+      "km": 4.6,
+      "elev": 2370
+    },
+    {
+      "km": 5.2,
+      "elev": 2277
+    },
+    {
+      "km": 5.9,
+      "elev": 2163
+    },
+    {
+      "km": 6.5,
+      "elev": 2144
+    },
+    {
+      "km": 7.2,
+      "elev": 2114
+    },
+    {
+      "km": 7.8,
+      "elev": 2092
+    },
+    {
+      "km": 8.5,
+      "elev": 2030
+    },
+    {
+      "km": 8.6,
+      "elev": 2029
+    }
+  ]
+}

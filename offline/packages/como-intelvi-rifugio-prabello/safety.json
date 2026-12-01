@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "como-intelvi-rifugio-prabello",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 340,
+    "highestPointM": 1190,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 45.92126,
+    "lng": 9.072314,
+    "label": "Pian delle Alpi on the road to Erbonne (Cerano d’Intelvi), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts with about 200 m on the provincial road to Erbonne: keep your dog close.",
+    "About 1 km is a mountain path (T2) along the border ridge: watch your dog’s footing on roots and stones.",
+    "Cows may graze around Pian delle Alpi and Alpe Bonello in summer: keep your dog close and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Prabello on the Swiss border": "Al Rifugio Prabello, lungo la frontiera",
+    "Pian delle Alpi on the road to Erbonne (Cerano d’Intelvi), the published start": "Pian delle Alpi sulla strada per Erbonne (Cerano d’Intelvi), la partenza ufficiale",
+    "The walk starts with about 200 m on the provincial road to Erbonne: keep your dog close.": "Il percorso inizia con circa 200 m sulla strada provinciale per Erbonne: tieni il cane vicino.",
+    "About 1 km is a mountain path (T2) along the border ridge: watch your dog’s footing on roots and stones.": "Circa 1 km è un sentiero di montagna (T2) lungo il crinale di confine: fai attenzione all’appoggio del cane su radici e sassi.",
+    "Cows may graze around Pian delle Alpi and Alpe Bonello in summer: keep your dog close and give the herd room.": "D’estate le mucche possono pascolare a Pian delle Alpi e all’Alpe Bonello: tieni il cane vicino e lascia spazio alla mandria."
+  }
+}

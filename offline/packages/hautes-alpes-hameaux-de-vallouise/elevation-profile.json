@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-hameaux-de-vallouise",
+  "distanceKm": 10.9,
+  "ascentM": 351,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1148
+    },
+    {
+      "km": 0.8,
+      "elev": 1151
+    },
+    {
+      "km": 1.7,
+      "elev": 1171
+    },
+    {
+      "km": 2.5,
+      "elev": 1147
+    },
+    {
+      "km": 3.3,
+      "elev": 1221
+    },
+    {
+      "km": 4.1,
+      "elev": 1185
+    },
+    {
+      "km": 5,
+      "elev": 1209
+    },
+    {
+      "km": 5.8,
+      "elev": 1282
+    },
+    {
+      "km": 6.6,
+      "elev": 1299
+    },
+    {
+      "km": 7.5,
+      "elev": 1275
+    },
+    {
+      "km": 8.3,
+      "elev": 1208
+    },
+    {
+      "km": 9.1,
+      "elev": 1197
+    },
+    {
+      "km": 9.9,
+      "elev": 1157
+    },
+    {
+      "km": 10.7,
+      "elev": 1147
+    },
+    {
+      "km": 10.9,
+      "elev": 1148
+    }
+  ]
+}
