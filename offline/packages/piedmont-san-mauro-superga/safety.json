@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-mauro-superga",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.4,
+    "ascentM": 476,
+    "highestPointM": 659,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 45.102133,
+    "lng": 7.764776,
+    "label": "Piazzale Europa, on the right bank of the Po in San Mauro Torinese, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "At the Basilica di Superga, in the City of Turin, dogs must be on a lead of at most 2 m; dogs cannot go into the church.",
+    "The track above the Tre Ri and the Sentiero delle Pietre climb steeply, with a rustic flight of steps to the ridge: take it slowly with older or short-legged dogs.",
+    "The first kilometre is on village streets in San Mauro, and the square at the Basilica is busy with cars and visitors at weekends: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "San Mauro Torinese to the Basilica di Superga": "Da San Mauro Torinese alla Basilica di Superga",
+    "Piazzale Europa, on the right bank of the Po in San Mauro Torinese, the published start": "Piazzale Europa, sulla riva destra del Po a San Mauro Torinese, la partenza indicata",
+    "At the Basilica di Superga, in the City of Turin, dogs must be on a lead of at most 2 m; dogs cannot go into the church.": "Alla Basilica di Superga, nella Città di Torino, i cani devono stare al guinzaglio di al massimo 2 m; in chiesa i cani non possono entrare.",
+    "The track above the Tre Ri and the Sentiero delle Pietre climb steeply, with a rustic flight of steps to the ridge: take it slowly with older or short-legged dogs.": "La carrareccia sopra i Tre Ri e il Sentiero delle Pietre salgono ripidi, con una rustica scalinata fino al crinale: affrontali con calma con cani anziani o dalle zampe corte.",
+    "The first kilometre is on village streets in San Mauro, and the square at the Basilica is busy with cars and visitors at weekends: keep your dog close.": "Il primo chilometro è sulle vie del paese a San Mauro, e il piazzale della Basilica è affollato di auto e visitatori nei fine settimana: tieni il cane vicino."
+  }
+}
