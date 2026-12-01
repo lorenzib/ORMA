@@ -401,8 +401,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 656 and 654 with two more winter walks the boards keep cleared
     // or prepared: the Altfass valley above Meransen to the Wieserhütte
     // (Gitschberg Jochtal)
-    expect(catalogue).toHaveLength(656);
-    expect(currentSiteTrails(catalogue)).toHaveLength(654);
+    // Then 658 and 656 with the first Cinque Terre walks, from the national
+    // park: Manarola to the Sella del Monte Marvede on path 506 and the
+    // AV5T ridge from the Colle del Telegrafo to Cigoletta (each one way on
+    // the park's page, walked there and back).
+    expect(catalogue).toHaveLength(658);
+    expect(currentSiteTrails(catalogue)).toHaveLength(656);
   });
 
   test('requires the artwork the public trail page needs',()=>{
