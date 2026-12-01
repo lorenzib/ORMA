@@ -237,6 +237,8 @@
     'liguria-beigua-piampaludo-monte-rama': "Piampaludo to Monte Rama",
     'liguria-beigua-vara-monte-argentea': "Vara Inferiore to Monte Argentea",
     'liguria-beigua-vara-monte-rama': "Vara Inferiore to Monte Rama",
+    'liguria-cinque-terre-manarola-marvede': "Manarola to the Sella del Monte Marvede (path 506)",
+    'liguria-cinque-terre-telegrafo-cigoletta': "Colle del Telegrafo to Cigoletta on the Cinque Terre ridge (AV5T)",
     'liguria-genova-righi-trensasco': "Righi to Trensasco",
     'liguria-masone-forte-geremia': "Cascata del Serpente and Forte Geremia loop from Masone",
     'liguria-portofino-vetta-paraggi-loop': "Portofino Vetta, Paraggi and Portofino loop",

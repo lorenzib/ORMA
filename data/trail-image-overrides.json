@@ -4184,6 +4184,40 @@
       }
     },
     {
+      "id": "liguria-cinque-terre-manarola-marvede",
+      "approvedReviewId": "commons-liguria-cinque-terre-manarola-marvede-on-route",
+      "approvedAt": "2026-12-01T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-manarola-volastra-stairway.jpg",
+        "heroImage": "images/trails/liguria-manarola-volastra-stairway.jpg",
+        "imageAlt": "A wide stone stairway climbs between an old dry-stone wall with a doorway and olive trees, with a walker high up the steps, on a bright summer day",
+        "imageCredit": "The stepped mule track up to Volastra, on the walk",
+        "imageCreditText": "The stepped mule track up to Volastra, on the walk by Lukas Beck",
+        "imageCreator": "Lukas Beck",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Riomaggiore_Volastra_lub_2023-06-28_img01_Aufstieg.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-cinque-terre-telegrafo-cigoletta",
+      "approvedReviewId": "commons-liguria-cinque-terre-telegrafo-cigoletta-on-route",
+      "approvedAt": "2026-12-01T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-telegrafo-ridge-volastra-mesco.jpg",
+        "heroImage": "images/trails/liguria-telegrafo-ridge-volastra-mesco.jpg",
+        "imageAlt": "A wooded ridge drops to the sea, with the small village of Volastra on its terraces below and the grey cliffs of the Punta Mesco headland across a deep blue bay",
+        "imageCredit": "The view from the ridge over Volastra to Punta Mesco, on the walk",
+        "imageCreditText": "The view from the ridge over Volastra to Punta Mesco, on the walk by Terensky",
+        "imageCreator": "Terensky",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Volastra_e_punta_Mesco_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-genova-righi-trensasco",
       "approvedReviewId": "commons-liguria-genova-righi-trensasco-on-route",
       "approvedAt": "2026-11-28T23:00:00.000Z",

@@ -3891,6 +3891,30 @@
         "highPoint": 624
       }
     },
+    "liguria-cinque-terre-manarola-marvede": {
+      "highPoint": 639,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 639
+      }
+    },
+    "liguria-cinque-terre-telegrafo-cigoletta": {
+      "highPoint": 756,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 756
+      }
+    },
     "liguria-genova-righi-trensasco": {
       "highPoint": 463,
       "snow": {

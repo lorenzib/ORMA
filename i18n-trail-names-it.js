@@ -249,6 +249,8 @@ window.ORMA_TRAIL_NAMES_IT = {
   "liguria-arenzano-aguetta-lago-tina": "Da Agueta al Lago della Tina",
   "liguria-av-colle-di-nava-passo-di-prale": "Dal Colle di Nava al Passo di Prale",
   "liguria-beigua-foresta-deiva": "L’anello della Foresta della Deiva",
+  "liguria-cinque-terre-manarola-marvede": "Da Manarola alla Sella del Monte Marvede (sentiero 506)",
+  "liguria-cinque-terre-telegrafo-cigoletta": "Dal Colle del Telegrafo alla Cigoletta sul crinale delle Cinque Terre (AV5T)",
   "liguria-genova-righi-trensasco": "Dal Righi a Trensasco, andata e ritorno",
   "liguria-masone-forte-geremia": "Anello della Cascata del Serpente e del Forte Geremia da Masone",
   "liguria-portofino-vetta-paraggi-loop": "Anello da Portofino Vetta per Paraggi e Portofino",
