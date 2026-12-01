@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "stenico-cascata-rio-bianco",
+  "distanceKm": 4.1,
+  "ascentM": 149,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 745
+    },
+    {
+      "km": 0.3,
+      "elev": 722
+    },
+    {
+      "km": 0.6,
+      "elev": 751
+    },
+    {
+      "km": 0.9,
+      "elev": 675
+    },
+    {
+      "km": 1.2,
+      "elev": 725
+    },
+    {
+      "km": 1.6,
+      "elev": 738
+    },
+    {
+      "km": 1.9,
+      "elev": 725
+    },
+    {
+      "km": 2.2,
+      "elev": 722
+    },
+    {
+      "km": 2.5,
+      "elev": 841
+    },
+    {
+      "km": 2.8,
+      "elev": 772
+    },
+    {
+      "km": 3.1,
+      "elev": 824
+    },
+    {
+      "km": 3.4,
+      "elev": 818
+    },
+    {
+      "km": 3.8,
+      "elev": 740
+    },
+    {
+      "km": 4.1,
+      "elev": 745
+    }
+  ]
+}
