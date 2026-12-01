@@ -37,6 +37,16 @@ describe('the scouting lane runs again, Monday to Saturday',()=>{
     expect(workflow).toContain('node backoffice/cli/board-pool-scouting.js');
   });
 
+  test('a run screens 25 tours by default, with time for all of them',()=>{
+    expect(lane.DEFAULT_PER_RUN).toBe(25);
+    expect(lane.DEFAULT_PER_RUN).toBeLessThanOrEqual(lane.MAX_PER_RUN);
+    expect(workflow).toContain("default: '25'");
+    expect(workflow).toContain("vars.ORMA_BOARD_SCOUT_PER_RUN || '25'");
+    // 12 tours took up to 48 minutes; leave room for twice that and slow hosts.
+    const screen=workflow.split('admit-selected-candidates:')[0];
+    expect(Number(screen.match(/timeout-minutes:\s*(\d+)/)[1])).toBeGreaterThanOrEqual(Math.ceil(48/12*lane.DEFAULT_PER_RUN*1.5));
+  });
+
   test('screening does not hold the worker lock; only collecting selections does',()=>{
     const [screen,admit]=workflow.split('admit-selected-candidates:');
     expect(screen).toContain('group: orma-board-pool-scouting');
@@ -71,6 +81,17 @@ describe('the lane skips pools a laptop session holds',()=>{
     expect(why['Listed Claim']).toBe('claimed by a laptop session');
     expect(why['Swiss Board']).toMatch(/outside the lane's scope/);
     expect(why['Owner Board']).toMatch(/owner call/);
+  });
+
+  test('every lane region is a real region id, and any spelling of it matches',()=>{
+    const manifest=JSON.parse(fs.readFileSync(path.join(root,'data/regions-manifest.json'),'utf8'));
+    const regions=manifest.regions||manifest;const ids=Array.isArray(regions)?regions.map(region=>region.id):Object.keys(regions);
+    for(const region of lane.LANE_REGIONS)expect(ids).toContain(region);
+    for(const spelling of ['frenchalps','french-alps','French Alps','FRENCH ALPS']){
+      const queue=lane.parseQueue(`| # | Pool | Region | Box | Notes | Status |\n|---|---|---|---|---|---|\n| 1 | A Board | ${spelling} | | | queued |`);
+      expect(lane.availablePools(queue)[0].skip).toBeNull();
+    }
+    expect(lane.unavailableBecause({publisher:'X',region:'switzerland',status:'queued'},[])).toMatch(/outside the lane's scope/);
   });
 
   test('a status it does not recognise counts as taken',()=>{
