@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:12:11.270Z",
+  "generatedAt": "2026-12-01T17:15:03.114Z",
   "regions": {
     "dolomites": {
-      "trailCount": 381,
-      "trails": "data/regions/dolomites-trails.js?v=cd87f60b9b67",
+      "trailCount": 384,
+      "trails": "data/regions/dolomites-trails.js?v=cb8f17b972a0",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -255,7 +255,7 @@
         "valdisole-ortise-malga-stabli": "data/trail-details/valdisole-ortise-malga-stabli.js?v=45d252e7328c",
         "paganella-andalo-tana-ermellino": "data/trail-details/paganella-andalo-tana-ermellino.js?v=2890ed97abcd",
         "paganella-giro-della-toresela": "data/trail-details/paganella-giro-della-toresela.js?v=89fea332cc43",
-        "paganella-sette-passi-sette-ville": "data/trail-details/paganella-sette-passi-sette-ville.js?v=9ca0732af11d",
+        "paganella-sette-passi-sette-ville": "data/trail-details/paganella-sette-passi-sette-ville.js?v=9c28a062d27b",
         "trecime-villabassa-lanaweg": "data/trail-details/trecime-villabassa-lanaweg.js?v=a41b3e68926a",
         "trecime-giro-delle-baite-lago-di-braies": "data/trail-details/trecime-giro-delle-baite-lago-di-braies.js?v=cf99a5b741bf",
         "valgardena-arte-e-storia": "data/trail-details/valgardena-arte-e-storia.js?v=8565baf31daf",
@@ -386,6 +386,9 @@
         "steinegg-pyramidenrundweg": "data/trail-details/steinegg-pyramidenrundweg.js?v=de2c7f7f956b",
         "luesen-panoramaweg": "data/trail-details/luesen-panoramaweg.js?v=24e4b68c8ef6",
         "valgardena-troi-da-la-tambres": "data/trail-details/valgardena-troi-da-la-tambres.js?v=3b3c0d1bea0b",
+        "stenico-cascata-rio-bianco": "data/trail-details/stenico-cascata-rio-bianco.js?v=0d1a5b04cb73",
+        "levico-forte-delle-benne": "data/trail-details/levico-forte-delle-benne.js?v=3d2584cde13e",
+        "trento-cadine-sorasas": "data/trail-details/trento-cadine-sorasas.js?v=0799991d618c",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -644,7 +647,7 @@
     },
     "veneto": {
       "trailCount": 4,
-      "trails": "data/regions/veneto-trails.js?v=ad0aa9adda61",
+      "trails": "data/regions/veneto-trails.js?v=f890b908ed60",
       "details": {
         "veneto-archeovia-campetto-cima-marana": "data/trail-details/veneto-archeovia-campetto-cima-marana.js?v=e2bd1bee34db",
         "veneto-anello-del-muccion": "data/trail-details/veneto-anello-del-muccion.js?v=2ea10667fa72",
@@ -1120,6 +1123,9 @@
     "steinegg-pyramidenrundweg": "dolomites",
     "luesen-panoramaweg": "dolomites",
     "valgardena-troi-da-la-tambres": "dolomites",
+    "stenico-cascata-rio-bianco": "dolomites",
+    "levico-forte-delle-benne": "dolomites",
+    "trento-cadine-sorasas": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1993,6 +1999,9 @@
     "valle-gesso-colletto-della-lausa": "colletto-della-lausa-loop-from-entracque",
     "vermenagna-colle-della-boaria": "colle-della-boaria-from-vallone-di-san-giovanni",
     "valle-gesso-rifugio-soria-ellena": "rifugio-soria-ellena-from-san-giacomo-di-entracque",
+    "stenico-cascata-rio-bianco": "cascata-rio-bianco-stenico",
+    "levico-forte-delle-benne": "forte-delle-benne-levico-terme",
+    "trento-cadine-sorasas": "cadine-sorasas-trento",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2621,6 +2630,9 @@
     "colletto-della-lausa-loop-from-entracque": "valle-gesso-colletto-della-lausa",
     "colle-della-boaria-from-vallone-di-san-giovanni": "vermenagna-colle-della-boaria",
     "rifugio-soria-ellena-from-san-giacomo-di-entracque": "valle-gesso-rifugio-soria-ellena",
+    "cascata-rio-bianco-stenico": "stenico-cascata-rio-bianco",
+    "forte-delle-benne-levico-terme": "levico-forte-delle-benne",
+    "cadine-sorasas-trento": "trento-cadine-sorasas",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

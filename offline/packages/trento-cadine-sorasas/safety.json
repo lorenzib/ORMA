@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trento-cadine-sorasas",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7,
+    "ascentM": 337,
+    "highestPointM": 791,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 46.094972,
+    "lng": 11.072096,
+    "label": "Località Fer de Caval above Cadine, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Rete di Riserve Bondone grades the walk Media, and about 1.8 km of the mule track is a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "The Pontesel viewpoint and the eastern edge of the Sorasas stand above a drop of six hundred metres: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cadine, the Sorasas and its First World War posts": "Cadine, il Sorasas e le sue postazioni della Grande Guerra",
+    "Località Fer de Caval above Cadine, the published start": "Località Fer de Caval sopra Cadine, la partenza ufficiale",
+    "The Rete di Riserve Bondone grades the walk Media, and about 1.8 km of the mule track is a mountain path (T2): wear proper shoes and take it slowly with your dog.": "La Rete di Riserve Bondone classifica il percorso Media, e circa 1,8 km della mulattiera sono sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane.",
+    "The Pontesel viewpoint and the eastern edge of the Sorasas stand above a drop of six hundred metres: keep your dog on a short lead there.": "Il punto panoramico del Pontesel e il bordo orientale del Sorasas si affacciano su un precipizio di seicento metri: lì tieni il cane al guinzaglio corto."
+  }
+}

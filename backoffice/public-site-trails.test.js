@@ -375,8 +375,10 @@ describe('the existing-site verification boundary',()=>{
     // board: Monte Galero above Garessio, the Colletto della Lausa loop
     // from Entracque, the Colle della Boaria above Limone Piemonte and the
     // Rifugio Soria Ellena from San Giacomo di Entracque.
-    expect(catalogue).toHaveLength(626);
-    expect(currentSiteTrails(catalogue)).toHaveLength(624);
+    // Then 629 and 627 with three more Trentino walks: Stenico, Levico
+    // Terme and Cadine above Trento.
+    expect(catalogue).toHaveLength(629);
+    expect(currentSiteTrails(catalogue)).toHaveLength(627);
   });
 
   test('requires the artwork the public trail page needs',()=>{

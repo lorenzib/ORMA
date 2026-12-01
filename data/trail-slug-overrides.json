@@ -2503,6 +2503,21 @@
       "name": "Rifugio Soria Ellena from San Giacomo di Entracque",
       "slug": "rifugio-soria-ellena-from-san-giacomo-di-entracque",
       "gloss": "a climb on an old dirt road from San Giacomo di Entracque up the Vallone della Barra, where the park released bearded vultures, to the wide pastures of the Piano del Praiet and the Rifugio Soria Ellena below Monte Gelas, and back the same way"
+    },
+    "stenico-cascata-rio-bianco": {
+      "name": "The Rio Bianco waterfall and BoscoArteStenico",
+      "slug": "cascata-rio-bianco-stenico",
+      "gloss": "a dirt track up to the Rio Bianco waterfall, a path cut into the rock to the Casa della Flora and the botanical garden, and a woodland loop among the natural artworks of BoscoArteStenico, back to Stenico"
+    },
+    "levico-forte-delle-benne": {
+      "name": "Forte delle Benne above Levico Terme",
+      "slug": "forte-delle-benne-levico-terme",
+      "gloss": "a village lane and well-kept farm tracks from the centre of Levico Terme up past the old Austrian aqueduct to the nineteenth-century fort on the Colle delle Benne, and back the same way"
+    },
+    "trento-cadine-sorasas": {
+      "name": "Cadine, the Sorasas and its First World War posts",
+      "slug": "cadine-sorasas-trento",
+      "gloss": "a forest road and an old mule track from Cadine up the Sorasas, past the restored Fuciliera and the Pontesel viewpoint high above the Adige valley, to the posts at Spazadomeneghe, and down a winding forest road"
     }
   }
 }

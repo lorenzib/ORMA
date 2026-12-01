@@ -131,6 +131,8 @@
     ['Riva del Garda', 45.8850, 10.8410, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Arco', 45.9180, 10.8860, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Pieve di Ledro', 45.8880, 10.7310, 'Garda Trentino', 'dolomites', 'trentino'],
+    ['Stenico', 46.0510, 10.8560, 'Garda Trentino', 'dolomites', 'trentino'],
+    ['Cadine (Trento)', 46.0880, 11.0700, 'Trento – Monte Bondone', 'dolomites', 'trentino'],
 
     // ---- Savoy ----
     ['Chamonix-Mont-Blanc', 45.9237, 6.8694, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],
