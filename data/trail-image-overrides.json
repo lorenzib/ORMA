@@ -3912,6 +3912,23 @@
       }
     },
     {
+      "id": "levico-forte-delle-benne",
+      "approvedReviewId": "commons-levico-forte-delle-benne-on-route",
+      "approvedAt": "2026-12-01T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-levico-forte-delle-benne.jpg",
+        "heroImage": "images/trails/trentino-levico-forte-delle-benne.jpg",
+        "imageAlt": "A low stone fort with a grass-covered roof and a grassy moat beside it, below a wooded hill under a clear blue sky",
+        "imageCredit": "The Austro-Hungarian fort on the Colle delle Benne",
+        "imageCreditText": "The Austro-Hungarian fort on the Colle delle Benne by Humbleweed",
+        "imageCreator": "Humbleweed",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Forte_Colle_delle_benne.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "levico-strada-dei-pescatori",
       "approvedReviewId": "mapillary-levico-strada-dei-pescatori-on-route",
       "approvedAt": "2026-11-30T14:00:00.000Z",
@@ -8205,6 +8222,23 @@
       }
     },
     {
+      "id": "stenico-cascata-rio-bianco",
+      "approvedReviewId": "commons-stenico-cascata-rio-bianco-on-route",
+      "approvedAt": "2026-12-01T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-stenico-cascata-rio-bianco.jpg",
+        "heroImage": "images/trails/trentino-stenico-cascata-rio-bianco.jpg",
+        "imageAlt": "A wide green meadow slopes down to a wooded hill with a castle and a few village houses, below rows of forested mountains under a cloudy evening sky",
+        "imageCredit": "Meadows by the start at Stenico, with Castel Stenico below the mountains of the Giudicarie",
+        "imageCreditText": "Meadows by the start at Stenico, with Castel Stenico below the mountains of the Giudicarie by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stenico_-_Stenico,_Trento,_Italia_-_19_Giugno_2023_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "storo-castagneti-di-darzo",
       "approvedReviewId": "mapillary-storo-castagneti-di-darzo-on-route",
       "approvedAt": "2026-11-30T14:00:00.000Z",
@@ -8762,6 +8796,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Villabassa_-_Comune_di_Villabassa_-_2023-09-10_03-11-35_001.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "trento-cadine-sorasas",
+      "approvedReviewId": "mapillary-trento-cadine-sorasas-on-route",
+      "approvedAt": "2026-12-01T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-trento-cadine-sorasas.jpg",
+        "heroImage": "images/trails/trentino-trento-cadine-sorasas.jpg",
+        "imageAlt": "A rough, stony path in dappled sunlight passes a wooden picnic table and two benches among trees, with a grassy bank on the right",
+        "imageCredit": "A picnic table on the mule track up the Sorasas",
+        "imageCreditText": "A picnic table on the mule track up the Sorasas by giocomai",
+        "imageCreator": "giocomai",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1122567858616106",
         "imageSourceType": "licensed-source"
       }
     },

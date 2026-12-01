@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trento-cadine-sorasas",
+  "distanceKm": 6.9,
+  "ascentM": 337,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 514
+    },
+    {
+      "km": 0.6,
+      "elev": 548
+    },
+    {
+      "km": 1.1,
+      "elev": 582
+    },
+    {
+      "km": 1.6,
+      "elev": 684
+    },
+    {
+      "km": 2.1,
+      "elev": 726
+    },
+    {
+      "km": 2.6,
+      "elev": 754
+    },
+    {
+      "km": 3.1,
+      "elev": 791
+    },
+    {
+      "km": 3.7,
+      "elev": 787
+    },
+    {
+      "km": 4.2,
+      "elev": 757
+    },
+    {
+      "km": 4.7,
+      "elev": 738
+    },
+    {
+      "km": 5.3,
+      "elev": 691
+    },
+    {
+      "km": 5.8,
+      "elev": 645
+    },
+    {
+      "km": 6.3,
+      "elev": 593
+    },
+    {
+      "km": 6.8,
+      "elev": 525
+    },
+    {
+      "km": 6.9,
+      "elev": 514
+    }
+  ]
+}
