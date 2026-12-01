@@ -16007,14 +16007,16 @@ function initTrailReports(map, trail){
 
   // Hours are authored as strings: "0.75", "2.5–3", "3:38". Each bound is read
   // as hours, an h:mm bound as hours and minutes.
+  // A time written in minutes ("20–30 min", no hours) is read as minutes.
   function parseHoursRange(value){
-    const text=String(value==null?'':value);
+    const text=String(value==null?'':value).replace(/(\d+)\s*h\s*(\d+)\s*min/gi,(all,h,m)=>`${h}:${m.padStart(2,'0')}`);
+    const perHour=/\bmin/i.test(text)&&!/\d\s*h\b|:/i.test(text)?60:1;
     const bounds=(text.match(/\d+:\d{2}|\d+(?:\.\d+)?/g)||[]).slice(0,2).map(part=>{
       if(part.includes(':')){
         const [h,m]=part.split(':').map(Number);
         return h+m/60;
       }
-      return Number(part);
+      return Number(part)/perHour;
     }).filter(Number.isFinite);
     return bounds.length?bounds:null;
   }
@@ -20201,7 +20203,7 @@ if(document.querySelector('.td2')){
           : oneWayWalk ? tt('card.oneWay', { km: num(shown.distance) }, '{km} km one way')
           : `${num(Math.round(Number(shown.distance) * 10) / 10)} km`) : null,
         shown.elevation != null ? tt('card.climb', { m: shown.elevation }, '{m} m climb') : null,
-        shown.hours ? `${back ? '≈ ' : ''}${num(shown.hours)} h` : null,
+        shown.hours ? `${back ? '≈ ' : ''}${(routeReturn && routeReturn.formatDuration(shown.hours)) || `${num(shown.hours)} h`}` : null,
       ].filter(Boolean).join(' · ');
     };
     const nearTick = o => {
