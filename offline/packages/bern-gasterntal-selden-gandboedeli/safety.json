@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bern-gasterntal-selden-gandboedeli",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 185,
+    "highestPointM": 1749,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Moderate",
+    "shadePercent": 23
+  },
+  "trailhead": {
+    "lat": 46.445108,
+    "lng": 7.724904,
+    "label": "Selden in the Gasterntal, by the Hotel Gasterntal-Selden and the bus stop, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Kander is a fast, cold glacial river: keep your dog out of the water and on a lead on the banks and on the suspension bridge.",
+    "The Gantbödeli suspension bridge is narrow and sways a little: some dogs need time and a calm voice to cross.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Gasterntal loop from Selden to Gantbödeli": "Anello del Gasterntal da Selden a Gantbödeli",
+    "Selden in the Gasterntal, by the Hotel Gasterntal-Selden and the bus stop, the published start": "Selden nel Gasterntal, accanto all’Hotel Gasterntal-Selden e alla fermata dell’autobus, la partenza ufficiale",
+    "The Kander is a fast, cold glacial river: keep your dog out of the water and on a lead on the banks and on the suspension bridge.": "La Kander è un fiume glaciale veloce e freddo: tieni il cane fuori dall’acqua e al guinzaglio sulle sponde e sul ponte sospeso.",
+    "The Gantbödeli suspension bridge is narrow and sways a little: some dogs need time and a calm voice to cross.": "Il ponte sospeso di Gantbödeli è stretto e oscilla un po’: alcuni cani hanno bisogno di tempo e di una voce calma per attraversarlo.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma."
+  }
+}

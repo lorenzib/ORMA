@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bern-leissigen-panoramabruecke-meielisalp",
+  "distanceKm": 4.8,
+  "ascentM": 300,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 558
+    },
+    {
+      "km": 0.4,
+      "elev": 592
+    },
+    {
+      "km": 0.7,
+      "elev": 702
+    },
+    {
+      "km": 1.1,
+      "elev": 802
+    },
+    {
+      "km": 1.5,
+      "elev": 831
+    },
+    {
+      "km": 1.9,
+      "elev": 816
+    },
+    {
+      "km": 2.2,
+      "elev": 805
+    },
+    {
+      "km": 2.6,
+      "elev": 768
+    },
+    {
+      "km": 3,
+      "elev": 730
+    },
+    {
+      "km": 3.4,
+      "elev": 687
+    },
+    {
+      "km": 3.7,
+      "elev": 605
+    },
+    {
+      "km": 4.1,
+      "elev": 596
+    },
+    {
+      "km": 4.4,
+      "elev": 583
+    },
+    {
+      "km": 4.8,
+      "elev": 568
+    }
+  ]
+}

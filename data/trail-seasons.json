@@ -479,6 +479,18 @@
         "highPoint": 1901
       }
     },
+    "arco-sentiero-dell-olivo": {
+      "highPoint": 250,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 250
+      }
+    },
     "ascona-locarno-foroglio-calnegia-foroglio": {
       "highPoint": 1105,
       "recommended": {
@@ -531,6 +543,104 @@
           "url": "https://www.outdooractive.com/it/r/812604280",
           "accessedAt": "2026-11-12"
         }
+      }
+    },
+    "bern-adelboden-buetschi-hahnenmoos": {
+      "highPoint": 2018,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2018
+      }
+    },
+    "bern-gasterntal-selden-gandboedeli": {
+      "highPoint": 1749,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Gasterntal bus Kandersteg – Selden, daily 30 May to 4 October 2026 (BLS)",
+          "url": "https://www.bls.ch/de/freizeit-und-ferien/ausfluege/kandersteg-wanderung-gasterntal",
+          "accessedAt": "2026-12-01"
+        }
+      }
+    },
+    "bern-gsteig-chastalet": {
+      "highPoint": 1491,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Gsteig wildlife rest zones Walliser Wispile and Schattflüe: no winter hiking (geo.admin.ch, layer ch.bafu.wrz-wildruhezonen_portal)",
+          "url": "https://map.geo.admin.ch/?layers=ch.bafu.wrz-wildruhezonen_portal",
+          "accessedAt": "2026-12-01"
+        }
+      }
+    },
+    "bern-interlaken-harder-kulm": {
+      "highPoint": 1245,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1245
+      }
+    },
+    "bern-leissigen-panoramabruecke-meielisalp": {
+      "highPoint": 831,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 831
+      }
+    },
+    "bern-wimmis-oey-maerzenbecher": {
+      "highPoint": 890,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 890
+      }
+    },
+    "bern-zweisimmen-burgenweg": {
+      "highPoint": 996,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 996
       }
     },
     "bormio-da-arnoga-al-rifugio-federico": {
@@ -3709,6 +3819,18 @@
         "highPoint": 1409
       }
     },
+    "levico-forte-delle-benne": {
+      "highPoint": 628,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 628
+      }
+    },
     "levico-strada-dei-pescatori": {
       "highPoint": 495,
       "snow": {
@@ -3769,6 +3891,30 @@
         "highPoint": 624
       }
     },
+    "liguria-cinque-terre-manarola-marvede": {
+      "highPoint": 639,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 639
+      }
+    },
+    "liguria-cinque-terre-telegrafo-cigoletta": {
+      "highPoint": 756,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 756
+      }
+    },
     "liguria-genova-righi-trensasco": {
       "highPoint": 463,
       "snow": {
@@ -3779,6 +3925,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 463
+      }
+    },
+    "liguria-masone-forte-geremia": {
+      "highPoint": 765,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 765
+      }
+    },
+    "liguria-portofino-vetta-paraggi-loop": {
+      "highPoint": 489,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 489
       }
     },
     "luesen-panoramaweg": {
@@ -7015,6 +7185,42 @@
         "highPoint": 1358
       }
     },
+    "piedmont-san-mauro-superga": {
+      "highPoint": 659,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 659
+      }
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "highPoint": 1332,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1332
+      }
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "highPoint": 1203,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1203
+      }
+    },
     "prato-piazza": {
       "highPoint": 2298,
       "recommended": {
@@ -7929,6 +8135,18 @@
         "highPoint": 983
       }
     },
+    "stenico-cascata-rio-bianco": {
+      "highPoint": 841,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 841
+      }
+    },
     "storo-castagneti-di-darzo": {
       "highPoint": 654,
       "snow": {
@@ -8660,6 +8878,18 @@
         }
       }
     },
+    "trento-cadine-sorasas": {
+      "highPoint": 791,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 791
+      }
+    },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
       "highPoint": 1705,
       "recommended": {
@@ -8765,6 +8995,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1729
+      }
+    },
+    "val-borbera-monte-giarolo": {
+      "highPoint": 1431,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1431
       }
     },
     "val-tanaro-monte-galero": {
@@ -10501,6 +10743,42 @@
         ],
         "likelihood": "possible",
         "highPoint": 1018
+      }
+    },
+    "winter-carezza-passeggiata-elisabetta": {
+      "highPoint": 1630,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Eggental tourist board, Escursione invernale sulla Passeggiata Elisabetta a Carezza (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/810056053",
+          "accessedAt": "2026-11-28"
+        }
+      }
+    },
+    "winter-maranza-valle-altafossa": {
+      "highPoint": 1837,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Gitschberg Jochtal tourist board, Escursione invernale in Valle Altafossa presso Maranza (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/16570956",
+          "accessedAt": "2026-11-28"
+        }
       }
     },
     "winter-pozza-canto-acqua": {

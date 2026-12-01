@@ -2558,6 +2558,111 @@
       "name": "Passo Duran to the Rifugio Carestiato",
       "slug": "passo-duran-rifugio-carestiato",
       "gloss": "a path and gravel road from Passo Duran across the Casera Duran pastures under the Moiazza to the Rifugio Carestiato, and back"
+    },
+    "stenico-cascata-rio-bianco": {
+      "name": "The Rio Bianco waterfall and BoscoArteStenico",
+      "slug": "cascata-rio-bianco-stenico",
+      "gloss": "a dirt track up to the Rio Bianco waterfall, a path cut into the rock to the Casa della Flora and the botanical garden, and a woodland loop among the natural artworks of BoscoArteStenico, back to Stenico"
+    },
+    "levico-forte-delle-benne": {
+      "name": "Forte delle Benne above Levico Terme",
+      "slug": "forte-delle-benne-levico-terme",
+      "gloss": "a village lane and well-kept farm tracks from the centre of Levico Terme up past the old Austrian aqueduct to the nineteenth-century fort on the Colle delle Benne, and back the same way"
+    },
+    "trento-cadine-sorasas": {
+      "name": "Cadine, the Sorasas and its First World War posts",
+      "slug": "cadine-sorasas-trento",
+      "gloss": "a forest road and an old mule track from Cadine up the Sorasas, past the restored Fuciliera and the Pontesel viewpoint high above the Adige valley, to the posts at Spazadomeneghe, and down a winding forest road"
+    },
+    "bern-leissigen-panoramabruecke-meielisalp": {
+      "name": "Leissigen suspension bridge and Meielisalp loop",
+      "slug": "leissigen-suspension-bridge-and-meielisalp-loop",
+      "gloss": "a short loop from Leissigen station up through pastures and woods to the Spissibach suspension bridge, along to Meielisalp and the Hodler memorial, and back down to the lake"
+    },
+    "bern-gsteig-chastalet": {
+      "name": "Chastalet loop from Gsteig",
+      "slug": "chastalet-loop-from-gsteig",
+      "gloss": "a history loop from the village of Gsteig at the head of the Saanenland, up through meadows and woods to the old castle site of Chastalet, and back by the Rotengraben and Innergsteig along the young Saane"
+    },
+    "bern-interlaken-harder-kulm": {
+      "name": "Harder Kulm from Interlaken Ost",
+      "slug": "harder-kulm-from-interlaken-ost",
+      "gloss": "a steep forest climb from Interlaken Ost station through the Bleiki woods to the Hardermandli viewpoint and the Harder Kulm, high above Interlaken and its two lakes, and back the same way"
+    },
+    "bern-wimmis-oey-maerzenbecher": {
+      "name": "Wimmis to Oey snowdrop walk",
+      "slug": "wimmis-to-oey-and-back",
+      "gloss": "a walk from Wimmis past its castle and over the Spissi meadows below the Niesen, through the Zünigwald to the chapel at Oey at the mouth of the Diemtigtal, where spring snowflakes flower in March, and back the same way"
+    },
+    "bern-zweisimmen-burgenweg": {
+      "name": "Zweisimmen castles trail",
+      "slug": "zweisimmen-castles-trail-loop",
+      "gloss": "a loop from Zweisimmen station along the Simme and up to the castle ruins on the Mannenberg, then round by the Grubenwald, the Steinegg tower ruin, Laubegg and Obegg, and back down into the village"
+    },
+    "bern-adelboden-buetschi-hahnenmoos": {
+      "name": "Hahnenmoos pass from Bergläger by Bütschi",
+      "slug": "hahnenmoos-pass-from-berglaeger",
+      "gloss": "a climb from Bergläger above Adelboden through fir woods and alpine pastures to Bütschi, the home of the legendary Vogellisi, and over Luegli to the Hahnenmoos pass between Adelboden and Lenk, and back the same way"
+    },
+    "bern-gasterntal-selden-gandboedeli": {
+      "name": "Gasterntal loop from Selden to Gantbödeli",
+      "slug": "gasterntal-loop-from-selden-to-gantboedeli",
+      "gloss": "an easy loop up the wild Gasterntal from the hamlet of Selden, past the Heimritz inn and along the rushing Kander to the little suspension bridge at Gantbödeli, and back down the other bank"
+    },
+    "liguria-portofino-vetta-paraggi-loop": {
+      "name": "Portofino Vetta, Paraggi and Portofino loop",
+      "slug": "portofino-vetta-paraggi-portofino-loop",
+      "gloss": "a loop from Portofino Vetta through the cool holm-oak woods of the Portofino park down the Valle dei Mulini to the bay of Paraggi, along the wooded coast path to Portofino and back up by Base Zero and Pietre Strette"
+    },
+    "val-borbera-monte-giarolo": {
+      "name": "Monte Giarolo loop from Volpara",
+      "slug": "monte-giarolo-loop-from-volpara",
+      "gloss": "a loop from Volpara at the head of Val Borbera through beech and fir woods to the Piani di San Lorenzo refuge and up the grassy dome of Monte Giarolo, with its statue of Christ and a view from the Po plain to the Ligurian Sea and the Alps"
+    },
+    "liguria-masone-forte-geremia": {
+      "name": "Cascata del Serpente and Forte Geremia loop from Masone",
+      "slug": "cascata-del-serpente-forte-geremia-loop-from-masone",
+      "gloss": "a loop from Masone in the Valle Stura to the viewpoint above the Cascata del Serpente waterfall, up through chestnut woods to the First World War fort of Forte Geremia with a view to Genoa and the sea, and back by the hamlet of Cappelletta"
+    },
+    "arco-sentiero-dell-olivo": {
+      "name": "The Sentiero dell’Olivo in Arco",
+      "slug": "sentiero-dell-olivo-arco",
+      "gloss": "old-town lanes from Arco’s Viale delle Palme up past the castle, a path through the olive groves at the foot of the Coste di Baone to the thousand-year-old Olif de Bòtes, down to Vigne, over the Dosso di Romarzollo and back through the Stranfora gate"
+    },
+    "piedmont-san-mauro-superga": {
+      "name": "San Mauro Torinese to the Basilica di Superga",
+      "slug": "san-mauro-torinese-basilica-di-superga",
+      "gloss": "a woodland path from the old centre of San Mauro Torinese, on the Po, up the Sentiero delle Pietre and along the oak-wooded ridge of the Turin hills to the Basilica di Superga, and back"
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "name": "Gravere to Madonna della Losa (Sui passi di Tino Aime, stage 2)",
+      "slug": "gravere-madonna-della-losa-tino-aime",
+      "gloss": "stage 2 of the “Sui passi di Tino Aime” trail, named for the Val Susa painter: from Gravere above Susa by quiet lanes, forest tracks and steep paths through the hamlets of Deveys and the Case Carboneri, then the Sentiero dei Franchi to the old abbey of Madonna della Losa, and back"
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "name": "Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3)",
+      "slug": "madonna-della-losa-meana-di-susa-tino-aime",
+      "gloss": "stage 3 of the “Sui passi di Tino Aime” trail: from the old abbey of Madonna della Losa above Susa down a path and an old mule track through larch woods, broadleaf woods, old fields and the last vineyards, by Armona and Arnodera to the Case Cordola of Meana di Susa, and back"
+    },
+    "winter-maranza-valle-altafossa": {
+      "name": "The Altfass valley to the Wieserhütte in winter",
+      "slug": "altfasstal-wieserhuette-winter",
+      "gloss": "a prepared winter path up the quiet Altfass valley above Meransen to the Wieserhütte, and back"
+    },
+    "winter-carezza-passeggiata-elisabetta": {
+      "name": "The Elisabeth Promenade at Carezza in winter",
+      "slug": "carezza-elisabeth-promenade-winter",
+      "gloss": "a cleared winter walk past the Grand Hotel and old farms to the Empress Elisabeth monument, and back"
+    },
+    "liguria-cinque-terre-manarola-marvede": {
+      "name": "Manarola to the Sella del Monte Marvede (path 506)",
+      "slug": "manarola-sella-monte-marvede-path-506",
+      "gloss": "the old stepped path from Manarola up through olive groves and vineyard terraces past Volastra to the woods and the ridge of the Cinque Terre at the Sella del Monte Marvede, and back"
+    },
+    "liguria-cinque-terre-telegrafo-cigoletta": {
+      "name": "Colle del Telegrafo to Cigoletta on the Cinque Terre ridge (AV5T)",
+      "slug": "colle-del-telegrafo-cigoletta-av5t",
+      "gloss": "the woodland ridge path of the Alta Via delle Cinque Terre from the Colle del Telegrafo past the La Croce pass, Monte Galera and the fallen menhir of Monte Capri to the clearing at Cigoletta above Corniglia, with views down to the five villages, and back"
     }
   }
 }

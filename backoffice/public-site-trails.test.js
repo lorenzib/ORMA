@@ -383,8 +383,30 @@ describe('the existing-site verification boundary',()=>{
     // Dolomites box: Garda Trentino, Ledro, Valsugana, Rovereto and Storo.
     // Then 637 and 635 with one Dolomites walk from the Consorzio Val di
     // Zoldo Turismo: Passo Duran to the Rifugio Carestiato.
-    expect(catalogue).toHaveLength(637);
-    expect(currentSiteTrails(catalogue)).toHaveLength(635);
+    // Then 640 and 638 with three more Trentino walks: Stenico, Levico
+    // Terme and Cadine above Trento.
+    // Then 647 and 645 with the first seven Bernese Oberland walks:
+    // Leissigen, Gsteig, the Harder Kulm, Wimmis, Zweisimmen, the
+    // Hahnenmoos pass and the Gasterntal.
+    // Then 650 and 648 with three more CAI Sampierdarena loops: Portofino
+    // Vetta, Paraggi and Portofino, Monte Giarolo from Volpara in Val
+    // Borbera, and the Cascata del Serpente and Forte Geremia from Masone.
+    // Then 651 and 649 with the Sentiero dell’Olivo through the olive
+    // groves of Arco.
+    // Then 654 and 652 with three Piedmont walks from Piemonte Outdoor
+    // (Regione Piemonte): San Mauro Torinese to the Basilica di Superga,
+    // and Gravere to Madonna della Losa and on to Meana di Susa on the Tino
+    // Aime trail (each one way on the region's page, walked there and
+    // back).
+    // Then 656 and 654 with two more winter walks the boards keep cleared
+    // or prepared: the Altfass valley above Meransen to the Wieserhütte
+    // (Gitschberg Jochtal)
+    // Then 658 and 656 with the first Cinque Terre walks, from the national
+    // park: Manarola to the Sella del Monte Marvede on path 506 and the
+    // AV5T ridge from the Colle del Telegrafo to Cigoletta (each one way on
+    // the park's page, walked there and back).
+    expect(catalogue).toHaveLength(658);
+    expect(currentSiteTrails(catalogue)).toHaveLength(656);
   });
 
   test('requires the artwork the public trail page needs',()=>{

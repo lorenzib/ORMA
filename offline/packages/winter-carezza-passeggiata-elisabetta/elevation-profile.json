@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "winter-carezza-passeggiata-elisabetta",
+  "distanceKm": 10.8,
+  "ascentM": 160,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1630
+    },
+    {
+      "km": 0.8,
+      "elev": 1612
+    },
+    {
+      "km": 1.6,
+      "elev": 1544
+    },
+    {
+      "km": 2.5,
+      "elev": 1534
+    },
+    {
+      "km": 3.3,
+      "elev": 1577
+    },
+    {
+      "km": 4.2,
+      "elev": 1568
+    },
+    {
+      "km": 5,
+      "elev": 1627
+    },
+    {
+      "km": 5.8,
+      "elev": 1607
+    },
+    {
+      "km": 6.6,
+      "elev": 1542
+    },
+    {
+      "km": 7.5,
+      "elev": 1577
+    },
+    {
+      "km": 8.2,
+      "elev": 1566
+    },
+    {
+      "km": 9.1,
+      "elev": 1539
+    },
+    {
+      "km": 9.9,
+      "elev": 1603
+    },
+    {
+      "km": 10.7,
+      "elev": 1629
+    },
+    {
+      "km": 10.8,
+      "elev": 1630
+    }
+  ]
+}
