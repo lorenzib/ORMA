@@ -201,7 +201,7 @@
     'account.addDog': 'Add another dog',
     'account.newDogProfile': 'New dog profile',
     'account.back': '← Back',
-    'account.backTrails': '← Back to trails',
+    'account.backTrails': '← Trails',
     'account.yourDog': 'Your dog',
     'account.thisDog': 'this dog',
     'account.thisDogTitle': 'This dog',
@@ -524,7 +524,7 @@
     'saved.nav.collections': 'Collections',
     'saved.nav.safety': 'Safety library',
     'saved.nav.journal': 'My walk journal',
-    'saved.back': '← Back to trails',
+    'saved.back': '← Trails',
     'saved.title': 'Saved trails',
     'saved.titleFor': 'Saved for {name}',
     'saved.subtitle': 'The trails you have bookmarked, ranked for your dog.',
@@ -838,7 +838,7 @@
     'card.locate': 'Locate on map',
     'card.routeShape': '↑ actual route shape, from real trail data',
     'card.trailRef': 'Trail {ref}',
-    'card.paid': 'Paid access',
+    'card.paid': 'Fee to reach the start',
     'page.prev': '← Previous',
     'page.next': 'Next →',
     'page.of': 'Page {a} of {b}',
@@ -1435,7 +1435,7 @@
     'readiness.trailhead.unavailable.detail': 'Confirm the starting point independently before setting out.',
     'readiness.emergency.title': 'Emergency information available',
     'readiness.emergency.detail': '112 works EU-wide. Save local contacts, tell someone your plan, and carry essential medication.',
-    'downloads.back': '← Back to account',
+    'downloads.back': '← Trails',
     'downloads.device': 'This device',
     'downloads.title': 'Downloaded trails',
     'downloads.subtitle': 'Open, update, or remove offline trail maps stored in this browser.',
@@ -1757,7 +1757,7 @@
     'page.collections.scenic': 'Scenic',
     'page.collections.clearAllFilters': 'Clear all filters',
     'page.collections.trailCollections': 'Trail collections',
-    'page.compare.backToTrailResults': '← Back to trail results',
+    'page.compare.backToTrailResults': '← Trails',
     'page.compare.trailDecision': 'Trail decision',
     'page.compare.putTheFactsBesideEach': 'See the trails side by side. Where a row says “Not listed”, ORMA doesn’t have that fact yet, so don’t count on it being safe.',
     'page.compare.unpersonalizedComparison': 'General comparison: no dog added',
@@ -1881,7 +1881,7 @@
     'page.routePlanner.drawARoute': 'Draw a route',
     'page.routePlanner.yourVersion': 'Your version · not Verified',
     'page.routePlanner.fitForYourDog': 'Fit for your dog',
-    'page.routePlanner.backToExplore': '← Back to Explore',
+    'page.routePlanner.backToExplore': '← Trails',
     'page.routePlanner.experimentalRouteTool': 'Experimental route tool',
     'page.routePlanner.clickTheMapToDrop': 'Click the map to drop must-pass points, ORMA joins them along footpaths. <strong>Drag any point to move it, or click the drawn line to insert one.</strong>',
     'page.routePlanner.routeShape': 'Route shape',
@@ -1908,7 +1908,7 @@
     'page.saved.draftRoutesSavedOnThis': 'Draft routes saved on this device. They are not ORMA-verified trails.',
     'page.saved.createADraftRoute': 'Create a draft route',
     'page.saved.noDraftRoutesAreSaved': 'No draft routes are saved on this device yet.',
-    'page.settings.backToTrails': '&larr; Back to trails',
+    'page.settings.backToTrails': '&larr; Trails',
     'page.settings.logInToManageYour': 'Log in to manage your account settings.',
     'page.settings.yourAccountYourDogsAnd': 'Your account, your dogs and what we send you. Everything that changes how trails are <em>scored</em> lives on the dog profile instead.',
     'page.settings.settingsSections': 'Settings sections',
@@ -2019,7 +2019,7 @@
     'page.trail.theCommunityHasNotReported': 'The community has not reported a current issue here. Conditions can still change.',
     'page.trail.similarTrails': 'Similar trails',
     'page.trail.browseAll': 'Browse all →',
-    'page.walk.back': '&larr; Back',
+    'page.walk.back': '&larr; Trails',
     'page.walk.recording': 'Recording',
     'page.walk.km': 'km',
     'page.walk.waitingForGps': 'Waiting for GPS…',
@@ -2269,7 +2269,7 @@
     'account.addDog': 'Aggiungi un altro cane',
     'account.newDogProfile': 'Nuovo profilo cane',
     'account.back': '← Indietro',
-    'account.backTrails': '← Torna ai sentieri',
+    'account.backTrails': '← Sentieri',
     'account.yourDog': 'Il tuo cane',
     'account.thisDog': 'questo cane',
     'account.thisDogTitle': 'Questo cane',
@@ -2592,7 +2592,7 @@
     'saved.nav.collections': 'Raccolte',
     'saved.nav.safety': 'Guide di sicurezza',
     'saved.nav.journal': 'Il mio diario',
-    'saved.back': '← Torna ai sentieri',
+    'saved.back': '← Sentieri',
     'saved.title': 'Sentieri salvati',
     'saved.titleFor': 'Salvati per {name}',
     'saved.subtitle': 'I sentieri che hai salvato, ordinati per il tuo cane.',
@@ -2906,7 +2906,7 @@
     'card.locate': 'Trova sulla mappa',
     'card.routeShape': '↑ forma reale del percorso, da dati GPS',
     'card.trailRef': 'Sentiero {ref}',
-    'card.paid': 'Accesso a pagamento',
+    'card.paid': 'Si paga per arrivare alla partenza',
     'page.prev': '← Precedente',
     'page.next': 'Successiva →',
     'page.of': 'Pagina {a} di {b}',
@@ -3503,7 +3503,7 @@
     'readiness.trailhead.unavailable.detail': 'Conferma autonomamente il punto di partenza prima di metterti in cammino.',
     'readiness.emergency.title': 'Informazioni di emergenza disponibili',
     'readiness.emergency.detail': 'Il 112 funziona in tutta l’UE. Salva i contatti locali, comunica il tuo itinerario e porta i farmaci essenziali.',
-    'downloads.back': '← Torna all’account',
+    'downloads.back': '← Sentieri',
     'downloads.device': 'Questo dispositivo',
     'downloads.title': 'Sentieri scaricati',
     'downloads.subtitle': 'Apri, aggiorna o rimuovi le mappe offline salvate in questo browser.',
@@ -3825,7 +3825,7 @@
     'page.collections.scenic': 'Panoramiche',
     'page.collections.clearAllFilters': 'Azzera tutti i filtri',
     'page.collections.trailCollections': 'Raccolte di sentieri',
-    'page.compare.backToTrailResults': '← Torna ai risultati',
+    'page.compare.backToTrailResults': '← Sentieri',
     'page.compare.trailDecision': 'Scelta del sentiero',
     'page.compare.putTheFactsBesideEach': 'Guarda i sentieri uno accanto all’altro. Dove una riga dice «Non indicato», ORMA non ha ancora quel dato: non darlo per sicuro.',
     'page.compare.unpersonalizedComparison': 'Confronto generale: nessun cane aggiunto',
@@ -3949,7 +3949,7 @@
     'page.routePlanner.drawARoute': 'Disegna un percorso',
     'page.routePlanner.yourVersion': 'La tua versione · non Verificata',
     'page.routePlanner.fitForYourDog': 'Per il tuo cane',
-    'page.routePlanner.backToExplore': '← Torna a Esplora',
+    'page.routePlanner.backToExplore': '← Sentieri',
     'page.routePlanner.experimentalRouteTool': 'Strumento sperimentale per i percorsi',
     'page.routePlanner.clickTheMapToDrop': 'Clicca sulla mappa per mettere i punti di passaggio: ORMA li collega lungo i sentieri. <strong>Trascina un punto per spostarlo, o clicca sulla linea per inserirne uno.</strong>',
     'page.routePlanner.routeShape': 'Forma del percorso',
@@ -3976,7 +3976,7 @@
     'page.saved.draftRoutesSavedOnThis': 'Bozze di percorso salvate su questo dispositivo. Non sono sentieri verificati da ORMA.',
     'page.saved.createADraftRoute': 'Crea una bozza di percorso',
     'page.saved.noDraftRoutesAreSaved': 'Nessuna bozza di percorso salvata su questo dispositivo.',
-    'page.settings.backToTrails': '&larr; Torna ai sentieri',
+    'page.settings.backToTrails': '&larr; Sentieri',
     'page.settings.logInToManageYour': 'Accedi per gestire le impostazioni dell’account.',
     'page.settings.yourAccountYourDogsAnd': 'Il tuo account, i tuoi cani e cosa ti inviamo. Tutto ciò che cambia il <em>punteggio</em> dei sentieri si trova invece nel profilo del cane.',
     'page.settings.settingsSections': 'Sezioni delle impostazioni',
@@ -4087,7 +4087,7 @@
     'page.trail.theCommunityHasNotReported': 'La community non ha segnalato problemi attuali qui. Le condizioni possono comunque cambiare.',
     'page.trail.similarTrails': 'Sentieri simili',
     'page.trail.browseAll': 'Vedi tutti →',
-    'page.walk.back': '&larr; Indietro',
+    'page.walk.back': '&larr; Sentieri',
     'page.walk.recording': 'Registrazione',
     'page.walk.km': 'km',
     'page.walk.waitingForGps': 'In attesa del GPS…',
@@ -4186,8 +4186,12 @@
   // is in place before any script after this one renders.
   if (lang === 'it' && !window.ORMA_PHRASES_IT && document.readyState === 'loading') {
     const here = document.currentScript && document.currentScript.src;
-    const base = here ? here.replace(/[^/]*$/, '') : '';
-    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261128-9"><\/script>');
+    // The folder this script came from, escaped so no character of the page's
+    // address can close the attribute written below.
+    const base = (here ? here.replace(/[^/]*$/, '') : '')
+      .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
+      .replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261201-12"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
 

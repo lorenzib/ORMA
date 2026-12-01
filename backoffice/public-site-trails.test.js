@@ -379,8 +379,12 @@ describe('the existing-site verification boundary',()=>{
     // delle Tre Croci: Marana to the Passo della Porta and the Rifugio
     // Bertagnoli to the Passo Laghetto (each one way on CAI's page, walked
     // there and back).
-    expect(catalogue).toHaveLength(628);
-    expect(currentSiteTrails(catalogue)).toHaveLength(626);
+    // Then 636 and 634 with the first eight Trentino walks outside the
+    // Dolomites box: Garda Trentino, Ledro, Valsugana, Rovereto and Storo.
+    // Then 637 and 635 with one Dolomites walk from the Consorzio Val di
+    // Zoldo Turismo: Passo Duran to the Rifugio Carestiato.
+    expect(catalogue).toHaveLength(637);
+    expect(currentSiteTrails(catalogue)).toHaveLength(635);
   });
 
   test('requires the artwork the public trail page needs',()=>{
