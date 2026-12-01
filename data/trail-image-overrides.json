@@ -10891,6 +10891,40 @@
       }
     },
     {
+      "id": "winter-carezza-passeggiata-elisabetta",
+      "approvedReviewId": "commons-winter-carezza-passeggiata-elisabetta-on-route",
+      "approvedAt": "2026-12-01T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/winter-carezza-pitschoeler-chapel.jpg",
+        "heroImage": "images/trails/winter-carezza-pitschoeler-chapel.jpg",
+        "imageAlt": "A small chapel with a stone bell tower and a shingled spire beside a lane with snow on the verges, above a wooded valley with snowy peaks on the horizon, under a clear blue sky",
+        "imageCredit": "The chapel by the Pitschöler farm on the walk, in February",
+        "imageCreditText": "The chapel by the Pitschöler farm on the walk, in February by Tommes",
+        "imageCreator": "Tommes",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kapelle_beim_Pitsch%C3%B6ler_(Welschnofen)_(06).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "winter-maranza-valle-altafossa",
+      "approvedReviewId": "mapillary-winter-maranza-valle-altafossa-on-route",
+      "approvedAt": "2026-12-01T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/winter-maranza-altafossa-forest-track.jpg",
+        "heroImage": "images/trails/winter-maranza-altafossa-forest-track.jpg",
+        "imageAlt": "A wide gravel forest track runs between tall spruces towards a green mountain top in sunshine at the end of the valley",
+        "imageCredit": "The forest track at the start of the walk into the Altfass valley, in summer",
+        "imageCreditText": "The forest track at the start of the walk into the Altfass valley, in summer by mischl7",
+        "imageCreator": "mischl7",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=318210066322105",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "winter-pozza-canto-acqua",
       "approvedReviewId": "mapillary-winter-pozza-canto-acqua-on-route",
       "approvedAt": "2026-11-07T21:00:00.000Z",

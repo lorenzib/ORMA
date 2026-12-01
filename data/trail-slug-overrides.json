@@ -2643,6 +2643,16 @@
       "name": "Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3)",
       "slug": "madonna-della-losa-meana-di-susa-tino-aime",
       "gloss": "stage 3 of the “Sui passi di Tino Aime” trail: from the old abbey of Madonna della Losa above Susa down a path and an old mule track through larch woods, broadleaf woods, old fields and the last vineyards, by Armona and Arnodera to the Case Cordola of Meana di Susa, and back"
+    },
+    "winter-maranza-valle-altafossa": {
+      "name": "The Altfass valley to the Wieserhütte in winter",
+      "slug": "altfasstal-wieserhuette-winter",
+      "gloss": "a prepared winter path up the quiet Altfass valley above Meransen to the Wieserhütte, and back"
+    },
+    "winter-carezza-passeggiata-elisabetta": {
+      "name": "The Elisabeth Promenade at Carezza in winter",
+      "slug": "carezza-elisabeth-promenade-winter",
+      "gloss": "a cleared winter walk past the Grand Hotel and old farms to the Empress Elisabeth monument, and back"
     }
   }
 }

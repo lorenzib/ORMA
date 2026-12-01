@@ -398,8 +398,11 @@ describe('the existing-site verification boundary',()=>{
     // and Gravere to Madonna della Losa and on to Meana di Susa on the Tino
     // Aime trail (each one way on the region's page, walked there and
     // back).
-    expect(catalogue).toHaveLength(654);
-    expect(currentSiteTrails(catalogue)).toHaveLength(652);
+    // Then 656 and 654 with two more winter walks the boards keep cleared
+    // or prepared: the Altfass valley above Meransen to the Wieserhütte
+    // (Gitschberg Jochtal)
+    expect(catalogue).toHaveLength(656);
+    expect(currentSiteTrails(catalogue)).toHaveLength(654);
   });
 
   test('requires the artwork the public trail page needs',()=>{

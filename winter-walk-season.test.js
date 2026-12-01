@@ -38,9 +38,15 @@ describe('winter walks are offered only in winter', () => {
     expect(words.nowNote(allYear, 1)).toBe('January is in this walk’s season.');
   });
 
-  test('the three live winter walks carry the flag and sit out the summer', () => {
+  test('the live winter walks carry the flag and sit out the summer', () => {
     const trails = loadProductionTrails(__dirname).filter(trail => trail.id.startsWith('winter-'));
-    expect(trails.map(trail => trail.id).sort()).toEqual(['winter-pozza-canto-acqua', 'winter-steinegg-osservatorio', 'winter-voels-voelser-weiher']);
+    expect(trails.map(trail => trail.id).sort()).toEqual([
+      'winter-carezza-passeggiata-elisabetta',
+      'winter-maranza-valle-altafossa',
+      'winter-pozza-canto-acqua',
+      'winter-steinegg-osservatorio',
+      'winter-voels-voelser-weiher',
+    ]);
     trails.forEach(trail => {
       expect(trail.season.winterWalk).toBe(true);
       expect(words.hiddenThisMonth(trail.season, 7)).toBe(true);
