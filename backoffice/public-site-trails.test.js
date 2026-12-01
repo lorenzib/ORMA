@@ -405,8 +405,13 @@ describe('the existing-site verification boundary',()=>{
     // park: Manarola to the Sella del Monte Marvede on path 506 and the
     // AV5T ridge from the Colle del Telegrafo to Cigoletta (each one way on
     // the park's page, walked there and back).
-    expect(catalogue).toHaveLength(658);
-    expect(currentSiteTrails(catalogue)).toHaveLength(656);
+    // Then 664 and 662 with six Liguria walks from be active LIGURIA
+    // (Agenzia In Liguria) and Finale Outdoor Region: Monte Antola from
+    // Casa del Romano, the Velva – Monte Alpe loop, Punta Manara above
+    // Sestri Levante, Montenero to Riomaggiore, Biassa to Monesteroli and
+    // the Balcone sul Mare above Varigotti.
+    expect(catalogue).toHaveLength(664);
+    expect(currentSiteTrails(catalogue)).toHaveLength(662);
   });
 
   test('requires the artwork the public trail page needs',()=>{

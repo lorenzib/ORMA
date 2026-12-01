@@ -3879,6 +3879,66 @@
         }
       }
     },
+    "liguria-beactive-antola-casa-del-romano": {
+      "highPoint": 1558,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1558
+      }
+    },
+    "liguria-beactive-biassa-monesteroli": {
+      "highPoint": 524,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 524
+      }
+    },
+    "liguria-beactive-montenero-riomaggiore": {
+      "highPoint": 316,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 316
+      }
+    },
+    "liguria-beactive-sestri-punta-manara": {
+      "highPoint": 190,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 190
+      }
+    },
+    "liguria-beactive-velva-monte-alpe": {
+      "highPoint": 1015,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1015
+      }
+    },
     "liguria-beigua-foresta-deiva": {
       "highPoint": 624,
       "snow": {
@@ -3913,6 +3973,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 756
+      }
+    },
+    "liguria-finale-balcone-sul-mare": {
+      "highPoint": 194,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 194
       }
     },
     "liguria-genova-righi-trensasco": {

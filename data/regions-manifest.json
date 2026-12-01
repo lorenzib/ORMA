@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T21:41:23.677Z",
+  "generatedAt": "2026-12-01T23:07:40.402Z",
   "regions": {
     "dolomites": {
       "trailCount": 396,
@@ -678,8 +678,8 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 11,
-      "trails": "data/regions/liguria-trails.js?v=ce10651e71ee",
+      "trailCount": 17,
+      "trails": "data/regions/liguria-trails.js?v=e2bfcfd799d0",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=134b04a7a826",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=08a34b3a8311",
@@ -691,7 +691,13 @@
         "liguria-portofino-vetta-paraggi-loop": "data/trail-details/liguria-portofino-vetta-paraggi-loop.js?v=b733ded8df21",
         "liguria-masone-forte-geremia": "data/trail-details/liguria-masone-forte-geremia.js?v=26e55f26ade2",
         "liguria-cinque-terre-manarola-marvede": "data/trail-details/liguria-cinque-terre-manarola-marvede.js?v=d289d8529a95",
-        "liguria-cinque-terre-telegrafo-cigoletta": "data/trail-details/liguria-cinque-terre-telegrafo-cigoletta.js?v=c08cc6d6e0e4"
+        "liguria-cinque-terre-telegrafo-cigoletta": "data/trail-details/liguria-cinque-terre-telegrafo-cigoletta.js?v=c08cc6d6e0e4",
+        "liguria-beactive-antola-casa-del-romano": "data/trail-details/liguria-beactive-antola-casa-del-romano.js?v=6f4608db4f3f",
+        "liguria-beactive-velva-monte-alpe": "data/trail-details/liguria-beactive-velva-monte-alpe.js?v=5a0935fc1e26",
+        "liguria-beactive-sestri-punta-manara": "data/trail-details/liguria-beactive-sestri-punta-manara.js?v=8100848e4311",
+        "liguria-beactive-montenero-riomaggiore": "data/trail-details/liguria-beactive-montenero-riomaggiore.js?v=8db1247da1c9",
+        "liguria-beactive-biassa-monesteroli": "data/trail-details/liguria-beactive-biassa-monesteroli.js?v=d1a5cbb24bcb",
+        "liguria-finale-balcone-sul-mare": "data/trail-details/liguria-finale-balcone-sul-mare.js?v=81c6789420a8"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -1378,6 +1384,12 @@
     "liguria-masone-forte-geremia": "liguria",
     "liguria-cinque-terre-manarola-marvede": "liguria",
     "liguria-cinque-terre-telegrafo-cigoletta": "liguria",
+    "liguria-beactive-antola-casa-del-romano": "liguria",
+    "liguria-beactive-velva-monte-alpe": "liguria",
+    "liguria-beactive-sestri-punta-manara": "liguria",
+    "liguria-beactive-montenero-riomaggiore": "liguria",
+    "liguria-beactive-biassa-monesteroli": "liguria",
+    "liguria-finale-balcone-sul-mare": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -2089,6 +2101,12 @@
     "winter-maranza-valle-altafossa": "altfasstal-wieserhuette-winter",
     "liguria-cinque-terre-manarola-marvede": "manarola-sella-monte-marvede-path-506",
     "liguria-cinque-terre-telegrafo-cigoletta": "colle-del-telegrafo-cigoletta-av5t",
+    "liguria-beactive-antola-casa-del-romano": "casa-del-romano-monte-antola",
+    "liguria-beactive-velva-monte-alpe": "velva-monte-alpe-di-maissana",
+    "liguria-beactive-sestri-punta-manara": "sestri-levante-punta-manara",
+    "liguria-beactive-montenero-riomaggiore": "montenero-sanctuary-riomaggiore",
+    "liguria-beactive-biassa-monesteroli": "biassa-sant-antonio-monesteroli",
+    "liguria-finale-balcone-sul-mare": "varigotti-balcone-sul-mare",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2749,6 +2767,12 @@
     "altfasstal-wieserhuette-winter": "winter-maranza-valle-altafossa",
     "manarola-sella-monte-marvede-path-506": "liguria-cinque-terre-manarola-marvede",
     "colle-del-telegrafo-cigoletta-av5t": "liguria-cinque-terre-telegrafo-cigoletta",
+    "casa-del-romano-monte-antola": "liguria-beactive-antola-casa-del-romano",
+    "velva-monte-alpe-di-maissana": "liguria-beactive-velva-monte-alpe",
+    "sestri-levante-punta-manara": "liguria-beactive-sestri-punta-manara",
+    "montenero-sanctuary-riomaggiore": "liguria-beactive-montenero-riomaggiore",
+    "biassa-sant-antonio-monesteroli": "liguria-beactive-biassa-monesteroli",
+    "varigotti-balcone-sul-mare": "liguria-finale-balcone-sul-mare",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

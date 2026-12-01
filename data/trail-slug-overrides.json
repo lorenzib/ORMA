@@ -2663,6 +2663,36 @@
       "name": "Colle del Telegrafo to Cigoletta on the Cinque Terre ridge (AV5T)",
       "slug": "colle-del-telegrafo-cigoletta-av5t",
       "gloss": "the woodland ridge path of the Alta Via delle Cinque Terre from the Colle del Telegrafo past the La Croce pass, Monte Galera and the fallen menhir of Monte Capri to the clearing at Cigoletta above Corniglia, with views down to the five villages, and back"
+    },
+    "liguria-beactive-antola-casa-del-romano": {
+      "name": "Casa del Romano to Monte Antola",
+      "slug": "casa-del-romano-monte-antola",
+      "gloss": "the open grassy ridge from Casa del Romano past the Antola park observatory and the Sella delle Tre Croci to the big white cross on Monte Antola, the Genoese favourite mountain, and back"
+    },
+    "liguria-beactive-velva-monte-alpe": {
+      "name": "Velva sanctuary to Monte Alpe di Maissana",
+      "slug": "velva-monte-alpe-di-maissana",
+      "gloss": "a loop from the sanctuary of Nostra Signora della Guardia at the Colle di Velva up the rocky, panoramic crest of Monte Alpe on the border of Genoa and La Spezia provinces, down by the Foce Palazzo and back on the old mule track"
+    },
+    "liguria-beactive-sestri-punta-manara": {
+      "name": "Sestri Levante to Punta Manara",
+      "slug": "sestri-levante-punta-manara",
+      "gloss": "the classic walk from the old centre of Sestri Levante up through olive groves and pine and cork-oak woods on the Punta Manara headland to the ruined watchtower of the Telegrafo, high above the sea, and back"
+    },
+    "liguria-beactive-montenero-riomaggiore": {
+      "name": "Montenero sanctuary to Riomaggiore",
+      "slug": "montenero-sanctuary-riomaggiore",
+      "gloss": "vineyard steps from the coast road up to the sanctuary of Nostra Signora di Montenero, above Riomaggiore with the whole Cinque Terre coast in view, then down a wooded valley into the village, and back"
+    },
+    "liguria-beactive-biassa-monesteroli": {
+      "name": "Biassa to Monesteroli by the great stairway",
+      "slug": "biassa-sant-antonio-monesteroli",
+      "gloss": "from the village of Biassa over the Sant’Antonio pass and past the Tramonti menhir, then down the monumental stone stairway of Monesteroli to its vineyard hamlet on the cliffs above the sea, and back up"
+    },
+    "liguria-finale-balcone-sul-mare": {
+      "name": "Balcone sul Mare above Varigotti",
+      "slug": "varigotti-balcone-sul-mare",
+      "gloss": "a short loop from Varigotti up the medieval stone-paved Strada del Boriolo through old olive terraces to the Madonnina of Sciaccanegrette and the Balcone sul Mare viewpoint, high above the Ligurian Sea"
     }
   }
 }

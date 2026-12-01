@@ -4969,6 +4969,54 @@
       "quote": "Tempo di andata: 2 ore 40 minuti · Tempo di ritorno: 2 ore 40 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.949 km · Dislivello: 239 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-01T22:00:00.000Z"
+    },
+    "liguria-beactive-antola-casa-del-romano": {
+      "url": "https://www.outdooractive.com/it/r/62676797",
+      "publisher": "be active LIGURIA – La Mia Liguria (Agenzia In Liguria, on Outdooractive)",
+      "name": "GE_40 Casa del Romano - Monte Antola",
+      "quote": "Distanza 5,4 km · Durata 1:51 h · Salita 283 m · Discesa 108 m · Punto più alto 1.580 m · Punto più basso 1.403 m · “Il rientro avviene per lo stesso percorso dell’andata.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:00:00.000Z"
+    },
+    "liguria-beactive-velva-monte-alpe": {
+      "url": "https://www.outdooractive.com/it/r/62677344",
+      "publisher": "be active LIGURIA – La Mia Liguria (Agenzia In Liguria, on Outdooractive)",
+      "name": "GE_01 Santuario di Velva – Monte Alpe di Maissana",
+      "quote": "Difficile · Distanza 14,3 km · Durata 5:09 h · Salita 556 m · Discesa 556 m · Punto più alto 1.072 m · Punto più basso 549 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:00:00.000Z"
+    },
+    "liguria-beactive-sestri-punta-manara": {
+      "url": "https://www.outdooractive.com/it/r/62677345",
+      "publisher": "be active LIGURIA – La Mia Liguria (Agenzia In Liguria, on Outdooractive)",
+      "name": "GE_02 Sestri Levante – Punta Manara",
+      "quote": "Distanza 2,3 km · Durata 0:56 h · Salita 185 m · Discesa 72 m · Punto più alto 198 m · Punto più basso 13 m · “Il ritorno avviene per lo stesso percorso dell’andata (2.45 ore totali).”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:00:00.000Z"
+    },
+    "liguria-beactive-montenero-riomaggiore": {
+      "url": "https://www.outdooractive.com/it/r/62677511",
+      "publisher": "be active LIGURIA – La Mia Liguria (Agenzia In Liguria, on Outdooractive)",
+      "name": "SP_08 N.S. Montenero - Riomaggiore",
+      "quote": "Distanza 3 km · Durata 1:06 h · Salita 81 m · Discesa 289 m · Punto più alto 343 m · Punto più basso 54 m · “Da Riomaggiore conviene tornare in treno a La Spezia”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:00:00.000Z"
+    },
+    "liguria-beactive-biassa-monesteroli": {
+      "url": "https://www.outdooractive.com/it/r/62677520",
+      "publisher": "be active LIGURIA – La Mia Liguria (Agenzia In Liguria, on Outdooractive)",
+      "name": "SP_20 Biassa – S. Antonio – Monesteroli",
+      "quote": "Andata e ritorno · Distanza 6,4 km · Durata 2:54 h · Salita 726 m · Discesa 726 m · Punto più alto 522 m · Punto più basso 0 m · “4.30 ore in totale andata e ritorno”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:00:00.000Z"
+    },
+    "liguria-finale-balcone-sul-mare": {
+      "url": "https://www.outdooractive.com/it/r/804104975",
+      "publisher": "Finale Outdoor Region – Consorzio per la promozione turistica e la tutela del territorio finalese (on Outdooractive)",
+      "name": "F - Balcone sul Mare",
+      "quote": "Aperto · Media · Distanza 2,3 km · Durata 1:00 h · Salita 177 m · Discesa 177 m · Punto più alto 186 m · Punto più basso 9 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:00:00.000Z"
     }
   }
 }

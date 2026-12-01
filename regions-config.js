@@ -486,6 +486,14 @@
     ['Portofino', 44.3036, 9.2096, 'Portofino promontory', 'liguria', 'genova'],
     ['Manarola (Riomaggiore)', 44.1068, 9.7285, 'Cinque Terre', 'liguria', 'la-spezia'],
     ['Colle del Telegrafo', 44.0930, 9.7667, 'Cinque Terre', 'liguria', 'la-spezia'],
+    // Liguria batch 5 (be active LIGURIA and Finale Outdoor Region, 1 Dec 2026):
+    // the walks' published starts.
+    ['Montenero (Riomaggiore)', 44.0945, 9.7502, 'Cinque Terre', 'liguria', 'la-spezia'],
+    ['Biassa (La Spezia)', 44.0954, 9.7753, 'Cinque Terre – Tramonti', 'liguria', 'la-spezia'],
+    ['Sestri Levante', 44.2703, 9.3952, 'Tigullio', 'liguria', 'genova'],
+    ['Colle di Velva', 44.2840, 9.5578, 'Val Petronio – Val di Vara', 'liguria', 'genova'],
+    ['Casa del Romano (Antola)', 44.5911, 9.2038, 'Antola – Val Trebbia', 'liguria', 'genova'],
+    ['Varigotti (Finale Ligure)', 44.1822, 8.4000, 'Finalese', 'liguria', 'savona'],
     // The Piedmont side of the Ligurian Apennines: Volpara at the head of Val
     // Borbera, below Monte Giarolo (Albera Ligure, province of Alessandria).
     ['Volpara (Albera Ligure)', 44.7140, 9.1226, 'Val Borbera – Monte Giarolo', 'piedmont', 'alessandria'],

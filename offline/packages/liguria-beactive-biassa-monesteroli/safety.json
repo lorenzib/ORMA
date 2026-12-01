@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-beactive-biassa-monesteroli",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 726,
+    "highestPointM": 524,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 44.095358,
+    "lng": 9.775294,
+    "label": "Biassa (312 m), the village above La Spezia, at the start of path 504, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk is in the Cinque Terre park, which asks for dogs always on a lead.",
+    "Over a thousand steep stone steps down to Monesteroli and back up (about 770 m out and back graded T2): very hard work for older or small dogs; turn back early if yours tires.",
+    "The steps are steep and open above the sea near Monesteroli: keep your dog close and on a short lead.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Biassa to Monesteroli by the great stairway": "Da Biassa a Monesteroli per la Scala grande",
+    "Biassa (312 m), the village above La Spezia, at the start of path 504, the published start": "Biassa (312 m), il borgo sopra La Spezia, all’inizio del sentiero 504, la partenza indicata",
+    "The walk is in the Cinque Terre park, which asks for dogs always on a lead.": "Il percorso è nel Parco delle Cinque Terre, che chiede di tenere i cani sempre al guinzaglio.",
+    "Over a thousand steep stone steps down to Monesteroli and back up (about 770 m out and back graded T2): very hard work for older or small dogs; turn back early if yours tires.": "Oltre mille ripidi gradini in pietra fino a Monesteroli e ritorno (circa 770 m di grado T2 tra andata e ritorno): molto faticosi per i cani anziani o piccoli; torna indietro presto se il tuo si stanca.",
+    "The steps are steep and open above the sea near Monesteroli: keep your dog close and on a short lead.": "La scalinata è ripida e aperta sul mare vicino a Monesteroli: tieni il cane vicino e al guinzaglio corto."
+  }
+}
