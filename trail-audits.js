@@ -81980,6 +81980,209 @@
       ],
       startPoint: { lat: 44.09297, lng: 9.766682, label: "Colle del Telegrafo (513 m), on the road from La Spezia to Riomaggiore, the published start" },
       desc: "The woodland ridge path of the Alta Via delle Cinque Terre from the Colle del Telegrafo past the La Croce pass, Monte Galera and the fallen menhir of Monte Capri to Cigoletta above Corniglia, with views down to the villages, and back the same way. The park lists 6.9 km one way; there and back it is 13.9 km, 5 h 20."
+    },
+    'kufsteinerland-winterspaziergang-um-den-thiersee': {
+      // Hand audit: 1 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Kufsteinerland on Outdooractive: “Winterspaziergang um den Thiersee”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Thiersee (lead order for the whole commune). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: none; 2.1 km of lakeside footway and 20 m of service lane in Vorderthiersee. Built on the board’s own line, a 2.2 km loop with the start anywhere on it; the board lists it as a winter walk, and the lakeside path is the same all year.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Thiersee – Vorderthiersee (Kufsteinerland)",
+      distance: 2.2,
+      elevation: 6,
+      hours: '0.67',
+      routeShape: 'loop',
+      routeShapeNote: "One loop round the lake on the lakeside path, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Vorderthiersee, by the lake near the Raiffeisenbank car park (paid) or the “GH Weißes Rössl” bus stop (line 4046). The board lets you start anywhere on the loop.",
+        "sequence": "Follow the lakeside path all the way round the Thiersee, keeping the water on the same side, past the bathing area and the reeds on the far shore, and back to Vorderthiersee.",
+        "switches": "The lakeside path round the Thiersee from Vorderthiersee, back to the start.",
+        "sources": [
+          {
+            "label": "Kufsteinerland, Winterspaziergang um den Thiersee (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/37867619",
+            "authority": "Tourismusverband Kufsteinerland",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Thiersee and Vorderthiersee from the lakeside path (Italo Greco on Wikimedia Commons, CC BY 2.0), 20 February 2014, 8 m from the line.",
+        route: "Official loop of 2.2 km from Vorderthiersee, by the lake near the Raiffeisenbank car park (617 m), as the Tourismusverband Kufsteinerland on Outdooractive publishes it; the stored line is drawn on 22 OSM ways along the published line, 2.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start in Vorderthiersee by the lake, near the Raiffeisenbank car park, and follow the lakeside path round the Thiersee with the water on your right, past the bathing area and the reeds on the far shore, back to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 2.2 km, 6 m of climb (Tourismusverband Kufsteinerland), between 617 m and 619 m. The line ORMA drew from the board’s own measures 2.2 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Kufsteinerland on Outdooractive, “Winterspaziergang um den Thiersee” (its tour page, with figures and line)",
+          "Gemeinde Thiersee, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Thiersee”, read 1 December 2026): dogs on a lead outside buildings and sufficiently fenced plots throughout the commune",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog out of the bathing area in summer and close to the many walkers and children on the lakeside path","In winter the lakeside path can be icy: watch your dog’s paws and your footing"],
+      terrainType: "Lakeside footpath",
+      shadeDescription: "Mostly open: the path runs along the shore with only a few trees.",
+      terrainDescription: "A short, flat walk round the Thiersee near Kufstein, on a lakeside path with changing views of the water, the village of Vorderthiersee and the wooded hills around it.",
+      waterDescription: "The lake is beside you the whole way; dogs are not allowed in the bathing area. Cafés and inns in Vorderthiersee. Bring a bowl.",
+      dogNotes: "Thiersee orders a lead for dogs everywhere in the commune outside buildings and fenced plots (commune ordinance, as Thiersee told oesterreich.gv.at), so keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start anywhere on the loop: 2.2 km and 6 m of climb, about 40 minutes. It is the board’s winter walk, and in summer the same path leads past the bathing area.",
+      sourceLinks: [
+        { label: "Kufsteinerland on Outdooractive, Winterspaziergang um den Thiersee", url: "https://www.outdooractive.com/de/r/37867619" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.593487, lng: 12.121049, label: "Vorderthiersee, by the lake near the Raiffeisenbank car park (617 m)" },
+      desc: "A short, flat lakeside walk all the way round the Thiersee near Kufstein, from Vorderthiersee and back. 2.2 km, about 40 minutes."
+    },
+    'wipptal-zum-obernbergersee': {
+      // Hand audit: 1 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Wipptal on Outdooractive: “Zum Obernbergersee”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Obernberg am Brenner (short lead on the Seeweg to the lake all year, and on farmland 15 March–31 October). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: none; 5.5 km of forest road and 160 m of service lane at the car park. Built as a there-and-back on the board’s one-way line (the page says to come back the same way, or by toboggan in winter): 5.6 km, 219 m of climb, time measured by ORMA.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Obernberg am Brenner – Obernberger See (Wipptal)",
+      distance: 5.6,
+      elevation: 219,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way: up the forest road to the lake, along it to its back part, and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the paid car park at the end of the Obernberg valley (1,442 m), past the village of Obernberg am Brenner, where the Tourismusverband Wipptal starts the walk.",
+        "sequence": "Follow the forest road up from the car park; it climbs gently in a few bends to the Obernberger See. The climb ends there, and the path runs level along the lake to its back part. Come back the same way.",
+        "switches": "The forest road from the car park up to the Obernberger See; the level path along the lake to its back part; back the same way.",
+        "sources": [
+          {
+            "label": "Wipptal, Zum Obernbergersee (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/5931066",
+            "authority": "Tourismusverband Wipptal",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Obernberger See, at the turn of the walk (Basotxerri on Wikimedia Commons, CC BY-SA 4.0), 23 July 2018, 16 m from the line.",
+        route: "Official one-way walk of 2.8 km from The car park at the end of the Obernberg valley (1,442 m), as the Tourismusverband Wipptal on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at the end of the valley, follow the forest road signed for the Obernberger See, then the path along the lake, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 2.8 km one way, 193 m of climb and 26 m of descent (Tourismusverband Wipptal), between 1,442 m and 1,619 m. Drawn there and back, the line measures 5.6 km with 219 m of climb; about 2 h there and back measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Wipptal on Outdooractive, “Zum Obernbergersee” (its tour page, with figures and line)",
+          "Gemeinde Obernberg am Brenner, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Obernberg am Brenner”, read 1 December 2026): short lead in the village, on farmland 15 March–31 October, and all year on named paths including the Seeweg (Fahrstraße zum Obernbergersee) and the Bettlersteig",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 76,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["In winter the forest road back to the valley is also a toboggan run: keep your dog close and step aside for sledges","Cows may graze along the road and by the lake in summer: keep your dog on a short lead and give the herd room"],
+      terrainType: "Gravel forest road",
+      shadeDescription: "Mostly shaded: about three quarters is in spruce wood; the lakeshore is open.",
+      terrainDescription: "An easy walk at the head of the Obernberg valley near the Brenner, up a broad forest road through spruce woods to the green Obernberger See and along its shore.",
+      waterDescription: "The lake at the turn; there is no inn at the lake, only in the valley, so bring water, a snack and a bowl.",
+      dogNotes: "Obernberg am Brenner orders a short lead all year on the Seeweg, the road to the lake that this walk follows, and on farmland from 15 March to 31 October (commune ordinance, as Obernberg told oesterreich.gv.at). Keep your dog on a short lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the car park at the end of the valley: about 5.6 km there and back with 219 m of climb, about 2 h by ORMA’s estimate. There is nowhere to eat at the lake, only in the valley.",
+      sourceLinks: [
+        { label: "Wipptal on Outdooractive, Zum Obernbergersee", url: "https://www.outdooractive.com/de/r/5931066" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.006168, lng: 11.401804, label: "The car park at the end of the Obernberg valley (1,442 m)" },
+      desc: "An easy walk up a forest road from the end of the Obernberg valley to the green Obernberger See, along the lake and back the same way. 5.6 km, about 2 h."
+    },
+    'seefeld-wanderung-zur-haemmermoosalm': {
+      // Hand audit: 1 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “Wanderung zur Hämmermoosalm”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Leutasch (lead all year on walking paths and pastures outside the village). No protected area on the line in OSM; RIS has no Tyrolean protected-area dog rule. Roads: none; 3.9 km of forest track and 50 m of lane at the car park. Built on the board’s own drawn line, from the Salzbach car park (P5) to the hut and back the same way, as its directions give it; the page’s other start, at the Gaistal info hut, and its optional extension to the Gaistalalm are not drawn and not quoted.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Leutasch – Gaistal – Hämmermoosalm (Seefeld plateau)",
+      distance: 4,
+      elevation: 180,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as the board’s line draws it: from the Salzbach car park up to the Hämmermoosalm, and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the paid Salzbach hikers’ car park (P5) at the entrance to the Gaistal in Leutasch (1,234 m), or the “Gaistal/Salzbach” bus stop, where the Tourismusverband Seefeld starts the walk.",
+        "sequence": "Take the broad forest track signed for the Hämmermoosalm; it climbs gently through the wood to the hut in its meadow at 1,417 m, under the Wetterstein. Come back the same way.",
+        "switches": "The forest track from the Salzbach car park up to the Hämmermoosalm; back the same way.",
+        "sources": [
+          {
+            "label": "Region Seefeld, Wanderung zur Hämmermoosalm (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/45212615",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Hämmermoosalm under the Wetterstein, at the turn of the walk (Edelmauswaldgeist on Wikimedia Commons, CC0), 2013, 5 m from the line.",
+        route: "Official one-way walk of 4 km from The Salzbach hikers’ car park (P5) in the Gaistal, Leutasch (1,234 m), as the Tourismusverband Seefeld on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Salzbach car park, follow the signs for the Hämmermoosalm up the forest track, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4 km, 180 m of climb (Tourismusverband Seefeld), between 1,234 m and 1,417 m. The line ORMA drew from the board’s own measures 4.0 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “Wanderung zur Hämmermoosalm” (its tour page, with figures and line)",
+          "Gemeinde Leutasch, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Leutasch”, read 1 December 2026): dogs on a lead all year on public ground in the village, on pastures and on walking, hiking and cycling paths outside it, except the south-bank path along the Ache from the Öfen footbridge to the Gaistal entrance",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows may graze in the meadow at the Hämmermoosalm in summer: keep your dog on a short lead and give the herd room","The forest track is shared with mountain bikes: keep your dog close when one passes"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded: the track runs through spruce wood; the meadow at the hut is open.",
+      terrainDescription: "An easy family walk in Leutasch, from the entrance to the Gaistal up a broad, gently rising forest track to the Hämmermoosalm and its meadow under the walls of the Wetterstein.",
+      waterDescription: "The Hämmermoosalm at the turn serves food and drink when it is open. Bring water and a bowl for your dog.",
+      dogNotes: "Leutasch orders a lead all year on walking, hiking and cycling paths and on pastures outside the village (commune ordinance, as Leutasch told oesterreich.gv.at). Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Salzbach car park (P5) in the Gaistal: about 4 km there and back with 180 m of climb, about 1 h 30. The hut has a fine view of the Wetterstein.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, Wanderung zur Hämmermoosalm", url: "https://www.outdooractive.com/de/r/45212615" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.365344, lng: 11.09365, label: "The Salzbach hikers’ car park (P5) in the Gaistal, Leutasch (1,234 m)" },
+      desc: "An easy family walk from the Gaistal in Leutasch up a broad forest track to the Hämmermoosalm, under the Wetterstein, and back the same way. 4 km, about 1 h 30."
     }
   };
 
