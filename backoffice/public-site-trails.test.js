@@ -385,8 +385,11 @@ describe('the existing-site verification boundary',()=>{
     // Zoldo Turismo: Passo Duran to the Rifugio Carestiato.
     // Then 640 and 638 with three more Trentino walks: Stenico, Levico
     // Terme and Cadine above Trento.
-    expect(catalogue).toHaveLength(640);
-    expect(currentSiteTrails(catalogue)).toHaveLength(638);
+    // Then 647 and 645 with the first seven Bernese Oberland walks:
+    // Leissigen, Gsteig, the Harder Kulm, Wimmis, Zweisimmen, the
+    // Hahnenmoos pass and the Gasterntal.
+    expect(catalogue).toHaveLength(647);
+    expect(currentSiteTrails(catalogue)).toHaveLength(645);
   });
 
   test('requires the artwork the public trail page needs',()=>{

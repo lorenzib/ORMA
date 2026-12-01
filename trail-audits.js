@@ -80769,6 +80769,474 @@
       sideTrips: [{"km":2.4,"note":"A short spur of about 50 m, walked out and back as the board’s own line does near the Fuciliera."},{"km":4.45,"note":"Back the same way for about 120 m from the posts at Spazadomeneghe, as the board’s directions say (“Ritornati sui propri passi”)."}],
       startPoint: { lat: 46.094972, lng: 11.072096, label: "Località Fer de Caval above Cadine, the published start" },
       desc: "A loop from Cadine up the Sorasas on an old mule track, past First World War posts to the Pontesel viewpoint high above the Adige valley, and back down a winding forest road. 7 km, about 2:30 h."
+    },
+    'bern-leissigen-panoramabruecke-meielisalp': {
+      // Hand audit: 1 December 2026, verified on arrival (Bern batch 1, Bernese Oberland walks from Berner Wanderwege and Tourismus Adelboden-Lenk-Kandersteg on Outdooractive).
+      // Berner Wanderwege on Outdooractive: “Volare sopra il Lago di Thun”, drawn on 57 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Leissigen. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: two short stretches of the Hauptstrasse in Leissigen (110 m, crossings and pavement), village and farm lanes 1.7 km (35%, under half: hamlet lanes rule); the rest is track and path. No T2 (OSM). The 140 m Panoramabrücke over the Spissibach is free and open to walkers. Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Leissigen station – Äbnitweid – Panoramabrücke Leissigen – Meielisalp – Hodler memorial – Leissigen (Lake Thun)",
+      distance: 4.8,
+      elevation: 300,
+      hours: '1.8',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Leissigen station over the Spissibach suspension bridge and Meielisalp, with a short stretch in the village walked both ways, as the board describes and draws it (4.8 km, 300 m of climb, 1:48 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Leissigen railway station on the south shore of Lake Thun, the board’s start.",
+        "sequence": "Cross the Hauptstrasse into the village and follow the white “Hängebrücke” signs up the Weidweg, on the hiking trail towards Brunni. Climb on farm tracks and through pastures past Chratzere and Büel to Äbnitweid, with views back over the lake. Cross the Panoramabrücke over the Spissibach gorge. Follow the track along the slope, with little height to gain, to the hamlet and hotel at Meielisalp. From Meielisalp the way goes down past Finel to the Hodler memorial, where the painter worked on his Lake Thun views. Carry on down by Buechholzweidli and Rütele on the Guetliweg and the village lanes back to Leissigen station.",
+        "switches": "Hauptstrasse into the village; “Hängebrücke” signs up the Weidweg towards Brunni; tracks and pastures to Äbnitweid; Panoramabrücke over the Spissibach; level track to Meielisalp; down past Finel to the Hodler memorial; Guetliweg and village lanes back to the station.",
+        "sources": [
+          {
+            "label": "Berner Wanderwege, Volare sopra il Lago di Thun",
+            "url": "https://www.outdooractive.com/it/r/15669374",
+            "authority": "Berner Wanderwege",
+            "tag": "cantonal hiking-trail association",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Leissigen station, the start and end of the walk (Foto Fitti on Wikimedia Commons, CC BY-SA 3.0), 28 June 2013, 7 m from the line.",
+        route: "Official loop of 4.8 km from Leissigen railway station on the south shore of Lake Thun, as Berner Wanderwege on Outdooractive publishes it; the stored line is drawn on 57 OSM ways along the published line, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Leissigen station, the yellow-signed hiking trail towards Brunni with the white “Hängebrücke” signs, over the Panoramabrücke to Meielisalp, then down past the Hodler memorial back to Leissigen, as Berner Wanderwege describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.8 km loop, 300 m of climb, 1:48 h, Facile (Berner Wanderwege, Outdooractive 15669374). The stored line follows the board’s own line, between 571 m and 849 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Berner Wanderwege, “Volare sopra il Lago di Thun”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or year-round wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (57 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 34,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Panoramabrücke is a 140 m suspension bridge about 60 m above the Spissibach gorge: it sways a little, and some dogs need time and a calm voice to cross","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","The walk starts at a station: keep your dog on a lead on the platform and while crossing the railway and the main road"],
+      terrainType: "Farm tracks, pasture paths, a suspension bridge and village lanes",
+      shadeDescription: "About a third in shade, in the woods round the Spissibach gorge; the pastures and the track to Meielisalp are open.",
+      terrainDescription: "A short loop on the sunny slope above Lake Thun: up from Leissigen through pastures and orchards to a long suspension bridge over the Spissibach gorge, along to the hamlet of Meielisalp, and down past the spot where Ferdinand Hodler painted the lake in 1904.",
+      waterDescription: "Drinking fountains in Leissigen, at the start and on the way back into the village; the fountain on the slope at about 2.4 km is marked not drinkable. The hotel at Meielisalp is open in season. Carry water for your dog on the climb.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at Leissigen station, on the line from Spiez to Interlaken: 4.8 km with 300 m of climb, 1 h 48 as the board lists. The hotel at Meielisalp, halfway round, has a terrace over the lake.",
+      sourceLinks: [
+        { label: "Berner Wanderwege, Volare sopra il Lago di Thun", url: "https://www.outdooractive.com/it/r/15669374" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.654996, lng: 7.774869, label: "Leissigen railway station on the south shore of Lake Thun, the published start" },
+      desc: "A short loop from Leissigen station up to the Spissibach suspension bridge, along to Meielisalp and down past the Hodler memorial, with views over Lake Thun: 4.8 km, 1 h 48 as Berner Wanderwege lists."
+    },
+    'bern-gsteig-chastalet': {
+      // Hand audit: 1 December 2026, verified on arrival (Bern batch 1, Bernese Oberland walks from Berner Wanderwege and Tourismus Adelboden-Lenk-Kandersteg on Outdooractive).
+      // Berner Wanderwege on Outdooractive: “Giro di Chastalet”, drawn on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Gsteig (Gsteig-Feutersoey). The line crosses two Gsteig wildlife rest zones (Walliser Wispile no. 81, Schattflüe no. 89; communal, 2011) that ban winter hiking, snowshoeing and ski touring, so the walk is listed May to October; there is no dog rule in them (geo.admin.ch). Rohr flat moor (federal inventory) beside the line. No federal hunting reserve or bird reserve. Roads: residential lanes 2.6 km (Rohrstrasse, Burgstrasse, Innergsteigstrasse; 38%, under half: hamlet lanes rule), 10 m of the Pillonstrasse at the start; the rest is path and track. OSM mountain_hiking (T2) 590 m of 6.65 km: caution line. Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gsteig – Rohr – Längmatte – Burg (Chastalet) – Rotengraben – Innergsteig – Gsteig (Saanenland)",
+      distance: 6.6,
+      elevation: 440,
+      hours: '2.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Gsteig by Längmatte, the Chastalet castle site and Innergsteig, with the first stretch out of the village walked both ways, as the board describes and draws it (6.6 km, 440 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Hotel Bären in the centre of Gsteig, by the post bus stop (Gsteig, Post), the board’s start.",
+        "sequence": "Walk out of the village on the Rohrstrasse and carry on past the houses of Rohr onto the path. Climb through meadows and woods to the hamlet of Längmatte and on up to the Burgstrasse. Follow the signs to Burg, the site of the old Chastalet castle and the highest point of the walk, where the information panels tell the story of Gsteig. Go down by the Rotengraben signpost (1,400 m) to the valley floor at Innergsteig, near the Sanetschbahn valley station. Follow the Innergsteigstrasse, cross the Saane on the Innergsteig footbridge and take the path along the river back to the Rohrstrasse and Gsteig.",
+        "switches": "Rohrstrasse out of the village; path past Rohr; meadows and woods to Längmatte; Burgstrasse to Burg (Chastalet), the top; down by the Rotengraben signpost to Innergsteig; Innergsteigstrasse and the footbridge over the Saane; path along the river back to Gsteig.",
+        "sources": [
+          {
+            "label": "Berner Wanderwege, Giro di Chastalet",
+            "url": "https://www.outdooractive.com/it/r/8878208",
+            "authority": "Berner Wanderwege",
+            "tag": "cantonal hiking-trail association",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Innergsteig footbridge over the Saane, on the walk (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 18 June 2022, 3 m from the line.",
+        route: "Official loop of 6.6 km from The Hotel Bären in the centre of Gsteig, by the post bus stop, as Berner Wanderwege on Outdooractive publishes it; the stored line is drawn on 37 OSM ways along the published line, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Gsteig, out by Rohr and up to Längmatte and the old castle site at Burg (Chastalet), down by the Rotengraben to Innergsteig and back along the Saane, as Berner Wanderwege describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.6 km loop, 440 m of climb, 2:30 h, Media (Berner Wanderwege, Outdooractive 8878208). The stored line follows the board’s own line, between 1,176 m and 1,516 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Berner Wanderwege, “Giro di Chastalet”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the Gsteig wildlife rest zones Walliser Wispile (no. 81) and Schattflüe (no. 89), communal protection of 2011, where winter hiking, snowshoeing and ski touring are not allowed; no federal hunting reserve, bird reserve or park",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 590 m of the walk is a mountain path (T2), on the way down from Burg: wear proper shoes and take it slowly with your dog","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","The Innergsteig footbridge has a metal grid floor: some dogs need a moment, or a lift, to cross it"],
+      terrainType: "Village lanes, meadow and forest paths, and a short mountain path",
+      shadeDescription: "About a third in shade, in the woods on the climb and the descent; the meadows round Rohr and Längmatte are open.",
+      terrainDescription: "A history walk at the head of the Saanenland, below the Col du Pillon: from Gsteig, first recorded as Chastalet in 1312, through flowery hay meadows and spruce woods to the old castle site at Burg, with views up to the Diablerets and the Spitzhorn, and back along the young Saane by Innergsteig.",
+      waterDescription: "A drinking fountain in the centre of Gsteig at the start; none mapped on the loop itself. The Saane runs beside the way back, but the banks are steep: carry water for your dog.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at the Hotel Bären in Gsteig, reached by post bus from Gstaad: 6.6 km with 440 m of climb, 2 h 30 as the board lists. The tourist office has a brochure on the history panels.",
+      sourceLinks: [
+        { label: "Berner Wanderwege, Giro di Chastalet", url: "https://www.outdooractive.com/it/r/8878208" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "Wildlife rest zones of Switzerland (wildruhezonen.ch)", url: "https://www.wildruhezonen.ch/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.385254, lng: 7.267362, label: "The Hotel Bären in the centre of Gsteig, by the post bus stop, the published start" },
+      desc: "A history loop from Gsteig up through meadows and woods to the old castle site of Chastalet, and back along the young Saane by Innergsteig: 6.6 km, 2 h 30 as Berner Wanderwege lists."
+    },
+    'bern-interlaken-harder-kulm': {
+      // Hand audit: 1 December 2026, verified on arrival (Bern batch 1, Bernese Oberland walks from Berner Wanderwege and Tourismus Adelboden-Lenk-Kandersteg on Outdooractive).
+      // Berner Wanderwege on Outdooractive: “Interlaken Ost - Harder Kulm”, drawn there and back on 79 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Interlaken and Unterseen. Published one way up from Interlaken Ost to the Harder Kulm, with the Harderbahn funicular as the way down; walked there and back on the same path (owner, 1 Dec 2026: a suggested bus, train or lift return is information only). No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: 870 m of lanes in Interlaken (Höheweg, Brienzstrasse; 10%); the rest is forest path. OSM mountain_hiking (T2) 1.7 km of 8.6 km (the board grades the whole walk T2): caution line. The board warns of exposed sections, with railings, round the Hardermandli. Climb and time measured by ORMA (EU-DEM 25 m, DIN 33466). Dog rule: canton of Bern lead on grazed pastures and at stations (Hundegesetz Art. 7).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Interlaken Ost – Harderbahn valley station – Bleikiwald – Hardermandli – Harder Kulm (Interlaken, Unterseen)",
+      distance: 8.6,
+      elevation: 801,
+      hours: '5.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Berner Wanderwege publishes this walk one way, from Interlaken Ost up to the Harder Kulm (4.1 km, 758 m of climb, 2:30 h), with the funicular as the way down. ORMA walks it there and back on the same path: 8.6 km with 801 m up and 796 m down, measured by ORMA from EU-DEM. The time, about 5 h 20, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Interlaken Ost railway station, the board’s start.",
+        "sequence": "Follow the Aare along the Höheweg and the Brienzstrasse to the Harderbahn valley station. Take the hiking trail into the Bleiki woods: it climbs in many zigzags, some of them very steep. Stay on the trail up to the Hardermandli viewpoint, a railed balcony above a sheer drop, with Interlaken below and the Eiger, Mönch and Jungfrau beyond. Carry on up the well-made path over the high meadow, with views of Lake Thun and the Niesen, to the terrace of the Harder Kulm restaurant and the Zwei-Seen-Steg viewpoint. Come back down the same way to Interlaken Ost.",
+        "switches": "Along the Aare to the Harderbahn valley station; hiking trail up the Bleiki woods in steep zigzags; Hardermandli viewpoint; path over the high meadow to the Harder Kulm restaurant and the Zwei-Seen-Steg; back down the same way.",
+        "sources": [
+          {
+            "label": "Berner Wanderwege, Interlaken Ost - Harder Kulm",
+            "url": "https://www.outdooractive.com/it/r/23429685",
+            "authority": "Berner Wanderwege",
+            "tag": "cantonal hiking-trail association",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Interlaken and the lake from the path up the Harder (Robot8A on Wikimedia Commons, CC BY-SA 4.0), 29 April 2023, 0 m from the line.",
+        route: "Official 4.1 km one way from Interlaken Ost up to the Harder Kulm, as Berner Wanderwege publishes it on Outdooractive (758 m up, 2:30 h, T2); ORMA walks it there and back on the same path, 8.6 km with 801 m up and 796 m down (EU-DEM), on the board’s own line.",
+        routeNumbers: "From Interlaken Ost, the yellow-signed mountain trail by the Harderbahn valley station, up through the Bleikiwald past the Hardermandli to the Harder Kulm, as Berner Wanderwege describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4.1 km, 758 m of climb, 2:30 h, T2 (Berner Wanderwege, Outdooractive 23429685). There and back on the same path: 8.6 km, 801 m up and 796 m down, between 567 m and 1,303 m on the line; about 5 h 20 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Berner Wanderwege, “Interlaken Ost - Harder Kulm”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or year-round wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (79 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The board grades the walk T2 and about 1.7 km is mapped as a mountain path, with many steep zigzags: wear proper shoes and give your dog rests and water","Round the Hardermandli the path has exposed sections with railings above sheer drops: keep your dog on a short lead there and never leave the path","The climb is 800 m both ways: a long day for a young, old or short-legged dog","The walk starts at a station: keep your dog on a lead on the platform and while crossing the railway and the main road"],
+      terrainType: "Town pavement, then a steep forest path and a meadow path",
+      shadeDescription: "Almost all in shade under the Bleiki woods; only the high meadow and the summit terrace are open.",
+      terrainDescription: "The classic climb to Interlaken’s house mountain: from the station along the Aare and up through the Bleiki woods in steep zigzags to the Hardermandli, a railed balcony with a bird’s-eye view of the town and the Eiger, Mönch and Jungfrau, then over a high meadow to the Harder Kulm with both Lake Thun and Lake Brienz below.",
+      waterDescription: "Drinking fountains in Interlaken near the start; none mapped on the climb through the Bleiki woods. The Harder Kulm restaurant is at the top in season. Carry plenty of water for your dog: the climb is long and steep.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7). Keep your dog on a lead in Interlaken, on the station forecourt and on the busy summit terrace.",
+      tips: "Start at Interlaken Ost station: about 8.6 km there and back with 801 m of climb, about 5 h 20 by ORMA’s estimate. The Harder Kulm restaurant is at the top; the forest keeps the climb cool on hot days.",
+      sourceLinks: [
+        { label: "Berner Wanderwege, Interlaken Ost - Harder Kulm", url: "https://www.outdooractive.com/it/r/23429685" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.690413, lng: 7.86943, label: "Interlaken Ost railway station, the published start" },
+      desc: "A steep forest climb from Interlaken Ost to the Hardermandli viewpoint and the Harder Kulm, high above Interlaken between Lake Thun and Lake Brienz, and back the same way: about 8.6 km, 5 h 20."
+    },
+    'bern-wimmis-oey-maerzenbecher': {
+      // Hand audit: 1 December 2026, verified on arrival (Bern batch 1, Bernese Oberland walks from Berner Wanderwege and Tourismus Adelboden-Lenk-Kandersteg on Outdooractive).
+      // Berner Wanderwege on Outdooractive: “Durchs Jahr wandern - Bucaneve di marzo vicino a Wimmis”, drawn there and back on 109 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Wimmis and Diemtigen. Published one way from Wimmis to Oey-Diemtigen station, with the train back; walked there and back on the same path (owner, 1 Dec 2026: a suggested bus or train return is information only). The Oey end is in the Diemtigtal regional nature park (no access or dog rule). No federal hunting reserve, bird reserve or wildlife rest zone on the line (geo.admin.ch identify). Roads: village and farm lanes 5.7 km of 14.3 km (40%, under half: hamlet lanes rule); 230 m of the Diemtigtalstrasse in Oey and 30 m of the main road in Wimmis, crossings and pavement (260 m, under 300 m); the rest is track and path. No T2 (OSM). The board warns of old snow in the Zünigwald in March. Climb and time measured by ORMA (EU-DEM 25 m, DIN 33466). Dog rule: canton of Bern lead on grazed pastures and at stations (Hundegesetz Art. 7).
+      // The stored line follows the board’s own line, 100% and 97%.
+      area: "Wimmis station – Wimmis castle – Spissi – Chessel – Zünigwald – Selbezen – Oey (Diemtigen)",
+      distance: 14.3,
+      elevation: 597,
+      hours: '5.15',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Berner Wanderwege publishes this walk one way, from Wimmis to Oey (7.0 km, 300 m of climb, 2:10 h), with the train back. ORMA walks it there and back on the same path: 14.3 km with 597 m up and 596 m down, measured by ORMA from EU-DEM. The time, about 5 h 10, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Wimmis railway station, on the line from Spiez to Zweisimmen, the board’s start.",
+        "sequence": "Follow the hiking trail signed Bächlen/Diemtigen up the Bahnhofstrasse and the Bachtelestrasse, past the church and the castle, and out of the old village. Cross the Spissi, the meadows between the Burgflue and the Niesen, and pass the old tank barrier. From Spissi to Chessel the path runs beside an old stone wall and a row of trees to the edge of the forest. Go through the Zünigwald on the track and on by Selbezen down to the chapel path (Kapellenweg) into Oey. Turn round at Oey and come back the same way to Wimmis.",
+        "switches": "Trail signed Bächlen/Diemtigen from Wimmis station; past the church and the castle; across the Spissi meadows by the tank barrier; along the stone wall to Chessel; track through the Zünigwald; by Selbezen and the Kapellenweg into Oey; back the same way.",
+        "sources": [
+          {
+            "label": "Berner Wanderwege, Durchs Jahr wandern - Bucaneve di marzo vicino a Wimmis",
+            "url": "https://www.outdooractive.com/it/r/37772583",
+            "authority": "Berner Wanderwege",
+            "tag": "cantonal hiking-trail association",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Autumn woods on the walk between Wimmis and Oey (Geri340 on Wikimedia Commons, CC BY-SA 4.0), 18 October 2013, 1 m from the line.",
+        route: "Official 7.0 km one way from Wimmis to Oey, as Berner Wanderwege publishes it on Outdooractive (300 m up, 250 m down, 2:10 h, Facile); ORMA walks it there and back on the same path, 14.3 km with 597 m up and 596 m down (EU-DEM), on the board’s own line.",
+        routeNumbers: "From Wimmis station, the yellow-signed hiking trail towards Bächlen/Diemtigen past the castle, over the Spissi and through the Zünigwald to Oey, as Berner Wanderwege describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 7.0 km, 300 m up and 250 m down, 2:10 h, Facile (Berner Wanderwege, Outdooractive 37772583). There and back on the same path: 14.3 km, 597 m up and 596 m down, between 631 m and 918 m on the line; about 5 h 10 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Berner Wanderwege, “Durchs Jahr wandern - Bucaneve di marzo vicino a Wimmis”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops",
+          "geo.admin.ch (Swiss federal geoportal): the Oey end of the line is in the Diemtigtal regional nature park (no access or dog rule); no federal hunting reserve, bird reserve or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (109 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 29,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In March, old snow can lie in the Zünigwald, the board warns: if in doubt, turn back","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","The walk starts at a station: keep your dog on a lead on the platform and while crossing the railway and the main road"],
+      terrainType: "Village lanes, field and forest tracks and paths",
+      shadeDescription: "About a third in shade, in the Zünigwald; the Spissi meadows and the lanes in Wimmis and Oey are open.",
+      terrainDescription: "A low walk for early spring at the foot of the Niesen: from Wimmis past its castle and church, across the Spissi meadows where spring snowflakes and snowdrops flower in March, along an old stone wall and through the Zünigwald to the chapel at Oey, in the Diemtigtal nature park.",
+      waterDescription: "No drinking fountain mapped on the line; there are cafés and fountains in Wimmis and Oey at either end. Carry water for your dog.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at Wimmis station: about 14.3 km there and back with 597 m of climb, about 5 h 10 by ORMA’s estimate. Go in March for the snowdrops; the walk is low enough for most of the year.",
+      sourceLinks: [
+        { label: "Berner Wanderwege, Durchs Jahr wandern - Bucaneve di marzo vicino a Wimmis", url: "https://www.outdooractive.com/it/r/37772583" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.675698, lng: 7.635849, label: "Wimmis railway station, the published start" },
+      desc: "A low walk from Wimmis past its castle and over the Spissi meadows below the Niesen, through the Zünigwald to the chapel at Oey, and back the same way: about 14.3 km, 5 h 10."
+    },
+    'bern-zweisimmen-burgenweg': {
+      // Hand audit: 1 December 2026, verified on arrival (Bern batch 1, Bernese Oberland walks from Berner Wanderwege and Tourismus Adelboden-Lenk-Kandersteg on Outdooractive).
+      // Berner Wanderwege on Outdooractive: “Percorso dei castelli Zweisimmen”, drawn on 71 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Zweisimmen. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: village and farm lanes 4.0 km of 9.3 km (43%, under half: hamlet lanes rule; the board lists 40% asphalt), 20 m of the main road crossed twice; the rest is track and path. No T2 (OSM). The board’s themed trail (Burgenweg, burgenweg.ch) with panels on the Mannenberg lords. Dog rule: canton of Bern lead on grazed pastures and at stations (Hundegesetz Art. 7).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Zweisimmen station – Ey bridge – Forellensee – Mannenberg castle ruins – Grubenwald – Steinegg – Laubegg – Obegg – Zweisimmen (Upper Simmental)",
+      distance: 9.3,
+      elevation: 200,
+      hours: '2.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Zweisimmen station by the Mannenberg castle ruins, the Grubenwald, Laubegg and Obegg, as the board describes and draws it (9.4 km, 200 m of climb, 2:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Zweisimmen railway station, by the Iron Knight statue where the castles trail begins, the board’s start.",
+        "sequence": "Go down the Schulstrasse and take the path along the Simme. Cross the river on the Ey bridge and follow the Ey-Gässli and the Steineren-Strasse past the Forellensee trout ponds. Climb on paths and lanes to the Mannenberg, with the ruins of the lower and upper castle and the glacier mills. Carry on through the Grubenwald, cross the main road by the Lee-Gässli and follow the Steineggstrasse past the Steinegg tower ruin to Laubegg. Come back by Obegg on the Höhenstrasse and the old Stampfi-Gässli lanes down into the village and the Bahnhofstrasse to the station.",
+        "switches": "Schulstrasse and the path along the Simme; Ey bridge; Ey-Gässli and Steineren-Strasse past the Forellensee; up to the Mannenberg castle ruins; Grubenwald; across the main road by the Lee-Gässli; Steineggstrasse past the Steinegg ruin to Laubegg; Obegg, Höhenstrasse and the Stampfi-Gässli down to the station.",
+        "sources": [
+          {
+            "label": "Berner Wanderwege, Percorso dei castelli Zweisimmen",
+            "url": "https://www.outdooractive.com/it/r/8970096",
+            "authority": "Berner Wanderwege",
+            "tag": "cantonal hiking-trail association",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Ey bridge over the Simme at Zweisimmen, on the walk (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 4 June 2022, 6 m from the line.",
+        route: "Official loop of 9.4 km from Zweisimmen railway station, by the Iron Knight statue, as Berner Wanderwege on Outdooractive publishes it; the stored line is drawn on 71 OSM ways along the published line, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Zweisimmen station, the castles trail (Burgenweg) by the Simme, the Mannenberg, the Grubenwald, Laubegg and Obegg, back to Zweisimmen, as Berner Wanderwege describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9.4 km loop, 200 m of climb, 2:45 h, Facile (Berner Wanderwege, Outdooractive 8970096). The stored line follows the board’s own line, 9.3 km between 899 m and 996 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Berner Wanderwege, “Percorso dei castelli Zweisimmen”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or year-round wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (71 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 26,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk crosses the main road through the Simmental twice: keep your dog on a short lead there","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","The walk starts at a station: keep your dog on a lead on the platform and while crossing the railway and the main road"],
+      terrainType: "Village and farm lanes, riverside and forest paths",
+      shadeDescription: "About a quarter in shade, in the Grubenwald and round the Mannenberg; the meadows and lanes are open.",
+      terrainDescription: "A gentle history walk in the Upper Simmental: from the Iron Knight at Zweisimmen station along the Simme, past the trout ponds of the Forellensee, up to the restored ruins of the two Mannenberg castles and their glacier mills, and round by farm hamlets and the Steinegg tower ruin with wide views of the valley.",
+      waterDescription: "Drinking fountains at Zweisimmen station at the start and in the village on the way back, including the Bärenbrunnen and the Schulbrunnen with spring water; one more about 1.5 km in. The Simme runs beside the first stretch.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at Zweisimmen station, on the line from Spiez or the GoldenPass line from Montreux: 9.4 km with 200 m of climb, 2 h 45 as the board lists. There is a fire pit by the Mannenberg ruins.",
+      sourceLinks: [
+        { label: "Berner Wanderwege, Percorso dei castelli Zweisimmen", url: "https://www.outdooractive.com/it/r/8970096" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "Burgenweg Zweisimmen (the castles trail)", url: "https://www.burgenweg.ch/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.553557, lng: 7.374542, label: "Zweisimmen railway station, by the Iron Knight statue, the published start" },
+      desc: "A gentle loop from Zweisimmen station along the Simme, up to the Mannenberg castle ruins and round by the Grubenwald, Laubegg and Obegg: 9.4 km, 2 h 45 as Berner Wanderwege lists."
+    },
+    'bern-adelboden-buetschi-hahnenmoos': {
+      // Hand audit: 1 December 2026, verified on arrival (Bern batch 1, Bernese Oberland walks from Berner Wanderwege and Tourismus Adelboden-Lenk-Kandersteg on Outdooractive).
+      // Tourismus Adelboden-Lenk-Kandersteg on Outdooractive: “Bergläger – Bütschi – Hahnenmoos”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Adelboden (the pass is on the border with Lenk). Published one way from Bergläger up to the Hahnenmoos pass, with the Hahnenmoos lift, the bus from Geils or the Silleren cable car as the way back; walked there and back on the same path (owner, 1 Dec 2026: a suggested bus or lift return is information only). Bergläger is on the Adelboden – Gilbach – Geils bus line, so no lift is needed to reach the start. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: 120 m of the Hahnenmoosstrasse at Bergläger; the rest is alpine track (4.0 km one way) and path. OSM mountain_hiking (T2) 3.6 km of 7.1 km one way, 7.3 km of 14.3 km there and back: caution line. The author’s tip (the Regenboldshorn from the west) is an onward option, not offered. Climb and time measured by ORMA (EU-DEM 25 m, DIN 33466). Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bergläger – Lurnigegge – Bütschi – Luegli – Hahnenmoospass (Adelboden)",
+      distance: 14.3,
+      elevation: 761,
+      hours: '5.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Tourismus Adelboden-Lenk-Kandersteg publishes this walk one way, from Bergläger up to the Hahnenmoos pass (7.3 km, 615 m of climb, 2:40 h), with a lift or bus back. ORMA walks it there and back on the same path: 14.3 km with 761 m up and 761 m down, measured by ORMA from EU-DEM. The time, about 5 h 50, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Bergläger above Adelboden, by the signpost and the fire pit near the bus stop on the Gilbach – Geils line, the board’s start.",
+        "sequence": "Leave the Hahnenmoosstrasse on the hiking trail and climb through fir woods and pastures by Lurnigegge to the Bütschiport signpost (1,775 m). Carry on to the alpine farm and mountain inn at Bütschi, the home of the legendary Vogellisi, below the Bütschi waterfall. Climb on the mountain path over the high pastures to Luegli (2,080 m), the highest point of the walk. Follow the Hahnenmoosweg along the slope to the Hahnenmoos pass and its mountain hotel, where the view opens towards Lenk. Come back the same way to Bergläger.",
+        "switches": "Hiking trail from Bergläger; fir woods and pastures by Lurnigegge to the Bütschiport signpost; Bütschi inn and waterfall; mountain path up to Luegli, the top; Hahnenmoosweg to the Hahnenmoos pass; back the same way.",
+        "sources": [
+          {
+            "label": "Tourismus Adelboden-Lenk-Kandersteg, Bergläger – Bütschi – Hahnenmoos",
+            "url": "https://www.outdooractive.com/it/r/57926346",
+            "authority": "Tourismus Adelboden-Lenk-Kandersteg",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The track over the high pastures on the way to the Hahnenmoos pass (Yha1 on Mapillary, CC BY-SA 4.0), 14 July 2024, 2 m from the line.",
+        route: "Official 7.3 km one way from Bergläger up to the Hahnenmoos pass, as Tourismus Adelboden-Lenk-Kandersteg publishes it on Outdooractive (615 m up, 150 m down, 2:40 h, Media); ORMA walks it there and back on the same path, 14.3 km with 761 m up and 761 m down (EU-DEM), on the board’s own line.",
+        routeNumbers: "From Bergläger, the yellow-signed hiking trail by Lurnigegge and Bütschi, then the mountain trail over Luegli to the Hahnenmoos pass, as Tourismus Adelboden-Lenk-Kandersteg describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 7.3 km, 615 m up and 150 m down, 2:40 h, Media (Tourismus Adelboden-Lenk-Kandersteg, Outdooractive 57926346). There and back on the same path: 14.3 km, 761 m up and 761 m down, between 1,489 m and 2,081 m on the line; about 5 h 50 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismus Adelboden-Lenk-Kandersteg, “Bergläger – Bütschi – Hahnenmoos”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or year-round wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 4,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About half the walk, out and back, is a mountain path (T2) over open pastures up to 2,080 m: wear proper shoes and give your dog rests and water","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","There is almost no shade: avoid hot afternoons, and turn back in thunderstorms or mist on the open ridge"],
+      terrainType: "Alpine tracks and mountain paths over open pastures",
+      shadeDescription: "Almost no shade: a little fir wood near Bergläger, then open pastures to the pass.",
+      terrainDescription: "A summer climb above Adelboden through fir woods and wide alpine pastures to Bütschi, the farm of the legendary Vogellisi below its waterfall, and on over the Luegli ridge at 2,080 m to the Hahnenmoos pass, the old crossing to Lenk, with views of the Wildstrubel and the Engstligen valley.",
+      waterDescription: "No drinking fountain mapped on the line. The Bütschi inn and the Hahnenmoos hotel serve drinks in summer, and streams cross the pastures. Carry plenty of water for your dog: there is almost no shade.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at Bergläger, by bus from Adelboden via Gilbach: about 14.3 km there and back with 761 m of climb, about 5 h 50 by ORMA’s estimate. The Bütschi inn and the Hahnenmoos hotel serve food in summer.",
+      sourceLinks: [
+        { label: "Tourismus Adelboden-Lenk-Kandersteg, Bergläger – Bütschi – Hahnenmoos", url: "https://www.outdooractive.com/it/r/57926346" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.468792, lng: 7.533215, label: "Bergläger, above Adelboden, by the fire pit and the bus stop on the Gilbach – Geils line, the published start" },
+      desc: "A summer climb from Bergläger above Adelboden by the Bütschi inn and the Luegli ridge to the Hahnenmoos pass between Adelboden and Lenk, and back the same way: about 14.3 km, 5 h 50."
+    },
+    'bern-gasterntal-selden-gandboedeli': {
+      // Hand audit: 1 December 2026, verified on arrival (Bern batch 1, Bernese Oberland walks from Berner Wanderwege and Tourismus Adelboden-Lenk-Kandersteg on Outdooractive).
+      // Tourismus Adelboden-Lenk-Kandersteg on Outdooractive: “Percorso ad anello Selden - Gandbödeli”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Kandersteg. The board notes a hiking trail on both banks of the Kander and asks walkers to cross “at the latest” on the Gantbödeli suspension bridge; built on the board’s own drawn line, the other bank is not offered (owner, 30 Nov 2026: board’s line). The line crosses two federal alluvial zones (Auen: Kanderfirn glacier forefield no. 1121, Gastere bei Selden no. 325) and the BLN landscape 1507 (Berner Hochalpen), none with an access or dog rule; no hunting reserve, bird reserve or wildlife rest zone (geo.admin.ch identify). Roads: the Gasterntal valley road (unclassified, restricted gravel road with little traffic) 1.53 km and 80 m service road (31%, under half: hamlet lanes rule); the rest is path and track. No T2 (OSM). Season: the Gasterntal bus from Kandersteg runs 30 May to 4 October 2026 and the valley road is closed in winter, so listed June to September. Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Selden – Heimritz – Gantbödeli – Heimritz – Selden (Gasterntal, Kandersteg)",
+      distance: 5.2,
+      elevation: 185,
+      hours: '1.83',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Selden up one bank of the Kander to the Gantbödeli suspension bridge and back down the other, with the first stretch at Selden walked both ways, as the board draws it (5.4 km, 185 m of climb, 1:50 h). The board notes a trail on both banks; ORMA follows the board’s drawn line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Selden in the Gasterntal, by the Hotel Gasterntal-Selden and the bus stop of the Gasterntal bus from Kandersteg, the board’s start.",
+        "sequence": "Follow the valley up towards Heimritz: a short way on the gravel valley road past the hotel, then on the path beside the Kander to the Berggasthaus Heimritz. Carry on up the valley on the hiking trail towards the Kanderfirn, with the river rushing over the gravel beside you. Cross the Kander on the little suspension bridge at Gantbödeli, the turning point. Come back down the other bank on the trail towards Heimritz and follow the valley road back to Selden.",
+        "switches": "Valley road from Selden past the hotel; path beside the Kander to the Heimritz inn; trail up the valley towards the Kanderfirn; suspension bridge over the Kander at Gantbödeli; trail down the other bank; valley road back to Selden.",
+        "sources": [
+          {
+            "label": "Tourismus Adelboden-Lenk-Kandersteg, Percorso ad anello Selden - Gandbödeli",
+            "url": "https://www.outdooractive.com/it/r/803622340",
+            "authority": "Tourismus Adelboden-Lenk-Kandersteg",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Kander at Selden, at the start of the walk (Adrian Michael on Wikimedia Commons, CC BY 2.5), July 2022, 1 m from the line.",
+        route: "Official loop of 5.4 km from Selden in the Gasterntal, by the Hotel Gasterntal-Selden and the bus stop, as Tourismus Adelboden-Lenk-Kandersteg on Outdooractive publishes it; the stored line is drawn on 17 OSM ways along the published line, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Selden, the hiking trail up the Gasterntal by Heimritz towards the Kanderfirn, over the Kander on the Gantbödeli suspension bridge and back down the other bank to Selden, as Tourismus Adelboden-Lenk-Kandersteg describes and draws it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.4 km loop, 185 m of climb, 1:50 h, Facile (Tourismus Adelboden-Lenk-Kandersteg, Outdooractive 803622340). The stored line follows the board’s own line, 5.2 km between 1,549 m and 1,741 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismus Adelboden-Lenk-Kandersteg, “Percorso ad anello Selden - Gandbödeli”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the federal alluvial zones Kanderfirn (no. 1121) and Gastere bei Selden (no. 325) and the BLN landscape 1507, none with an access or dog rule; no hunting reserve, bird reserve or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 23,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Kander is a fast, cold glacial river: keep your dog out of the water and on a lead on the banks and on the suspension bridge","The Gantbödeli suspension bridge is narrow and sways a little: some dogs need time and a calm voice to cross","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly"],
+      terrainType: "A gravel valley road, riverside paths and a suspension bridge",
+      shadeDescription: "About a quarter in shade, in the larch and fir woods by the river; the gravel flats up the valley are open.",
+      terrainDescription: "An easy loop in the Gasterntal, a wild, roadless-feeling valley below the Kanderfirn glacier: from the hamlet of Selden past the Heimritz inn and up the gravel flats of the rushing Kander, over a little suspension bridge at Gantbödeli and back down the other bank, with steep walls and waterfalls on both sides.",
+      waterDescription: "No drinking fountain mapped on the line. The Hotel Gasterntal-Selden and the Berggasthaus Heimritz serve drinks in summer. Do not let your dog drink or swim in the Kander: it is fast and very cold.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at Selden, reached by the Gasterntal bus from Kandersteg station (June to early October, booking by phone required) or on foot up the valley: 5.4 km with 185 m of climb, 1 h 50 as the board lists.",
+      sourceLinks: [
+        { label: "Tourismus Adelboden-Lenk-Kandersteg, Percorso ad anello Selden - Gandbödeli", url: "https://www.outdooractive.com/it/r/803622340" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "Gasterntal bus from Kandersteg (BLS)", url: "https://www.bls.ch/de/freizeit-und-ferien/ausfluege/kandersteg-wanderung-gasterntal" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.445108, lng: 7.724904, label: "Selden in the Gasterntal, by the Hotel Gasterntal-Selden and the bus stop, the published start" },
+      desc: "An easy loop from Selden up the wild Gasterntal along the Kander to the Gantbödeli suspension bridge and back down the other bank: 5.4 km, 1 h 50 as Tourismus Adelboden-Lenk-Kandersteg lists."
     }
   };
 

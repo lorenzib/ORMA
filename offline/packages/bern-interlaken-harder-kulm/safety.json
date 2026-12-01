@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bern-interlaken-harder-kulm",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.6,
+    "ascentM": 801,
+    "highestPointM": 1245,
+    "expectedDuration": "5 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 87
+  },
+  "trailhead": {
+    "lat": 46.690413,
+    "lng": 7.86943,
+    "label": "Interlaken Ost railway station, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The board grades the walk T2 and about 1.7 km is mapped as a mountain path, with many steep zigzags: wear proper shoes and give your dog rests and water.",
+    "Round the Hardermandli the path has exposed sections with railings above sheer drops: keep your dog on a short lead there and never leave the path.",
+    "The climb is 800 m both ways: a long day for a young, old or short-legged dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Harder Kulm from Interlaken Ost": "Harder Kulm da Interlaken Ost",
+    "Interlaken Ost railway station, the published start": "La stazione ferroviaria di Interlaken Ost, la partenza ufficiale",
+    "The board grades the walk T2 and about 1.7 km is mapped as a mountain path, with many steep zigzags: wear proper shoes and give your dog rests and water.": "Il portale classifica il percorso T2 e circa 1,7 km sono segnati come sentiero di montagna, con molti tornanti ripidi: porta scarpe adatte e concedi al cane pause e acqua.",
+    "Round the Hardermandli the path has exposed sections with railings above sheer drops: keep your dog on a short lead there and never leave the path.": "Intorno all’Hardermandli il sentiero ha tratti esposti con ringhiere sopra salti di roccia: lì tieni il cane al guinzaglio corto e non lasciare mai il sentiero.",
+    "The climb is 800 m both ways: a long day for a young, old or short-legged dog.": "La salita è di 800 m tra andata e ritorno: una giornata lunga per un cane giovane, anziano o con le zampe corte."
+  }
+}

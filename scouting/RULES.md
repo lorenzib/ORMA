@@ -8,7 +8,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - **Where:**
   - The Dolomites come first.
   - Then the Northern Italy mountains: Lombardy, Piedmont, Veneto, Liguria, Aosta Valley, Trentino and Friuli.
-  - Switzerland, France and Austria are paused.
+  - Switzerland, France and Austria reopened (owner, 20 Nov 2026).
   - Liguria has its region since lorenzib/ORMA#1651 (28 Nov). Add a locality row when a walk reaches a new valley.
 - **Sources:** official tourist boards, parks and public bodies only. On Outdooractive, the "Responsible for this content" publisher must be one of these.
   - Private users don't count.
@@ -34,13 +34,14 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - OSM `sac_scale=mountain_hiking` (T2) is allowed. The walk gets a caution line giving the T2 length.
 - T3 or harder (`demanding_mountain_hiking` and above) holds the walk. So does a published grade of T3+ or EE.
 
-## One way (12 and 16 Nov)
+## One way (12 and 16 Nov, 1 Dec)
 - A walk the board publishes one way, with no return given, is sealed there and back on the same path:
   - km ×2;
   - climb = up + down;
   - the time is measured (DIN 33466 from EU-DEM, `tools/elev.py`), not doubled.
 - A page that only suggests another way back is fine.
-- Variants, extensions, two-car returns, and bus or lift returns are held.
+- **Bus or train back (owner, 1 Dec 2026):** a one-way walk whose page suggests a bus or train back (the usual Swiss “Ritorno: con l’autobus da …” box) is built there and back on the same path, like any one-way walk. The transport line is information only and is never offered as the route. Size, roads, grade and photo are checked on the whole doubled line.
+- Variants, extensions and two-car returns are held. So is a walk that needs a lift to reach its start, or a lift on the route.
 - So is a walk that ends on a main road.
 
 ## Variant wording

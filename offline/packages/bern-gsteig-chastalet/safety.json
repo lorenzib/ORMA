@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bern-gsteig-chastalet",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 440,
+    "highestPointM": 1491,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 46.385254,
+    "lng": 7.267362,
+    "label": "The Hotel Bären in the centre of Gsteig, by the post bus stop, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 590 m of the walk is a mountain path (T2), on the way down from Burg: wear proper shoes and take it slowly with your dog.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "The Innergsteig footbridge has a metal grid floor: some dogs need a moment, or a lift, to cross it.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chastalet loop from Gsteig": "Giro di Chastalet da Gsteig",
+    "The Hotel Bären in the centre of Gsteig, by the post bus stop, the published start": "L’Hotel Bären nel centro di Gsteig, accanto alla fermata dell’autopostale, la partenza ufficiale",
+    "About 590 m of the walk is a mountain path (T2), on the way down from Burg: wear proper shoes and take it slowly with your dog.": "Circa 590 m del percorso sono un sentiero di montagna (T2), nella discesa da Burg: porta scarpe adatte e procedi con calma con il cane.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "The Innergsteig footbridge has a metal grid floor: some dogs need a moment, or a lift, to cross it.": "La passerella di Innergsteig ha il fondo a griglia di metallo: alcuni cani hanno bisogno di un momento, o di essere presi in braccio, per attraversarla."
+  }
+}

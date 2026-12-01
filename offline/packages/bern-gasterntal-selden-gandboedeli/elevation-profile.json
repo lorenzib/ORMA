@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bern-gasterntal-selden-gandboedeli",
+  "distanceKm": 5.2,
+  "ascentM": 185,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1558
+    },
+    {
+      "km": 0.4,
+      "elev": 1569
+    },
+    {
+      "km": 0.8,
+      "elev": 1686
+    },
+    {
+      "km": 1.2,
+      "elev": 1655
+    },
+    {
+      "km": 1.6,
+      "elev": 1693
+    },
+    {
+      "km": 2,
+      "elev": 1749
+    },
+    {
+      "km": 2.4,
+      "elev": 1738
+    },
+    {
+      "km": 2.8,
+      "elev": 1734
+    },
+    {
+      "km": 3.2,
+      "elev": 1688
+    },
+    {
+      "km": 3.6,
+      "elev": 1637
+    },
+    {
+      "km": 4,
+      "elev": 1628
+    },
+    {
+      "km": 4.4,
+      "elev": 1606
+    },
+    {
+      "km": 4.7,
+      "elev": 1569
+    },
+    {
+      "km": 5.1,
+      "elev": 1560
+    },
+    {
+      "km": 5.2,
+      "elev": 1558
+    }
+  ]
+}
