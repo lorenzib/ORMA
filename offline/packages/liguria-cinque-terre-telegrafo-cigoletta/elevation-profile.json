@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-cinque-terre-telegrafo-cigoletta",
+  "distanceKm": 14.1,
+  "ascentM": 438,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 525
+    },
+    {
+      "km": 1.1,
+      "elev": 629
+    },
+    {
+      "km": 2.2,
+      "elev": 647
+    },
+    {
+      "km": 3.2,
+      "elev": 703
+    },
+    {
+      "km": 4.3,
+      "elev": 735
+    },
+    {
+      "km": 5.4,
+      "elev": 756
+    },
+    {
+      "km": 6.5,
+      "elev": 620
+    },
+    {
+      "km": 7.5,
+      "elev": 626
+    },
+    {
+      "km": 8.6,
+      "elev": 727
+    },
+    {
+      "km": 9.7,
+      "elev": 756
+    },
+    {
+      "km": 10.7,
+      "elev": 695
+    },
+    {
+      "km": 11.8,
+      "elev": 650
+    },
+    {
+      "km": 12.9,
+      "elev": 642
+    },
+    {
+      "km": 14,
+      "elev": 532
+    },
+    {
+      "km": 14.1,
+      "elev": 525
+    }
+  ]
+}

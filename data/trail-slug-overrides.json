@@ -2653,6 +2653,16 @@
       "name": "The Elisabeth Promenade at Carezza in winter",
       "slug": "carezza-elisabeth-promenade-winter",
       "gloss": "a cleared winter walk past the Grand Hotel and old farms to the Empress Elisabeth monument, and back"
+    },
+    "liguria-cinque-terre-manarola-marvede": {
+      "name": "Manarola to the Sella del Monte Marvede (path 506)",
+      "slug": "manarola-sella-monte-marvede-path-506",
+      "gloss": "the old stepped path from Manarola up through olive groves and vineyard terraces past Volastra to the woods and the ridge of the Cinque Terre at the Sella del Monte Marvede, and back"
+    },
+    "liguria-cinque-terre-telegrafo-cigoletta": {
+      "name": "Colle del Telegrafo to Cigoletta on the Cinque Terre ridge (AV5T)",
+      "slug": "colle-del-telegrafo-cigoletta-av5t",
+      "gloss": "the woodland ridge path of the Alta Via delle Cinque Terre from the Colle del Telegrafo past the La Croce pass, Monte Galera and the fallen menhir of Monte Capri to the clearing at Cigoletta above Corniglia, with views down to the five villages, and back"
     }
   }
 }

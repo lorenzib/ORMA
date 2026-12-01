@@ -4953,6 +4953,22 @@
       "quote": "Escursione invernale · Distanza 10,8 km · Durata 2:55 h · Salita 160 m · Discesa 160 m · Punto più alto 1.631 m · Punto più basso 1.527 m · Percorso sgomberato · Andata e ritorno",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-01T18:00:00.000Z"
+    },
+    "liguria-cinque-terre-manarola-marvede": {
+      "url": "https://www.parconazionale5terre.it/iti_dettaglio.php?id_iti=3451",
+      "publisher": "Parco Nazionale delle Cinque Terre (Ente Parco)",
+      "name": "506 (ex n. 6) Manarola - Bivio AV5T (Sella di Monte Marvede)",
+      "quote": "Tempo di andata: 2 ore 40 minuti · Tempo di ritorno: 2 ore 15 minuti · Difficoltà: E - Escursionistico · Lunghezza: 4.031 km · Dislivello: 635 m · Comuni interessati: Riomaggiore",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T22:00:00.000Z"
+    },
+    "liguria-cinque-terre-telegrafo-cigoletta": {
+      "url": "https://www.parconazionale5terre.it/iti_dettaglio.php?id_iti=3583",
+      "publisher": "Parco Nazionale delle Cinque Terre (Ente Parco)",
+      "name": "598-2 (AV5T 1) Telegrafo - Cigoletta",
+      "quote": "Tempo di andata: 2 ore 40 minuti · Tempo di ritorno: 2 ore 40 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.949 km · Dislivello: 239 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T22:00:00.000Z"
     }
   }
 }

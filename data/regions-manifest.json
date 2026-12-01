@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T20:55:16.987Z",
+  "generatedAt": "2026-12-01T21:41:23.677Z",
   "regions": {
     "dolomites": {
       "trailCount": 396,
@@ -678,8 +678,8 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 9,
-      "trails": "data/regions/liguria-trails.js?v=f12ebf2d77eb",
+      "trailCount": 11,
+      "trails": "data/regions/liguria-trails.js?v=ce10651e71ee",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=134b04a7a826",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=08a34b3a8311",
@@ -689,7 +689,9 @@
         "liguria-arenzano-aguetta-lago-tina": "data/trail-details/liguria-arenzano-aguetta-lago-tina.js?v=35fb0a192522",
         "liguria-beigua-foresta-deiva": "data/trail-details/liguria-beigua-foresta-deiva.js?v=bfb4c95929e2",
         "liguria-portofino-vetta-paraggi-loop": "data/trail-details/liguria-portofino-vetta-paraggi-loop.js?v=b733ded8df21",
-        "liguria-masone-forte-geremia": "data/trail-details/liguria-masone-forte-geremia.js?v=26e55f26ade2"
+        "liguria-masone-forte-geremia": "data/trail-details/liguria-masone-forte-geremia.js?v=26e55f26ade2",
+        "liguria-cinque-terre-manarola-marvede": "data/trail-details/liguria-cinque-terre-manarola-marvede.js?v=d289d8529a95",
+        "liguria-cinque-terre-telegrafo-cigoletta": "data/trail-details/liguria-cinque-terre-telegrafo-cigoletta.js?v=c08cc6d6e0e4"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -1374,6 +1376,8 @@
     "liguria-beigua-foresta-deiva": "liguria",
     "liguria-portofino-vetta-paraggi-loop": "liguria",
     "liguria-masone-forte-geremia": "liguria",
+    "liguria-cinque-terre-manarola-marvede": "liguria",
+    "liguria-cinque-terre-telegrafo-cigoletta": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -2083,6 +2087,8 @@
     "piedmont-tino-aime-losa-meana": "madonna-della-losa-meana-di-susa-tino-aime",
     "winter-carezza-passeggiata-elisabetta": "carezza-elisabeth-promenade-winter",
     "winter-maranza-valle-altafossa": "altfasstal-wieserhuette-winter",
+    "liguria-cinque-terre-manarola-marvede": "manarola-sella-monte-marvede-path-506",
+    "liguria-cinque-terre-telegrafo-cigoletta": "colle-del-telegrafo-cigoletta-av5t",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2741,6 +2747,8 @@
     "madonna-della-losa-meana-di-susa-tino-aime": "piedmont-tino-aime-losa-meana",
     "carezza-elisabeth-promenade-winter": "winter-carezza-passeggiata-elisabetta",
     "altfasstal-wieserhuette-winter": "winter-maranza-valle-altafossa",
+    "manarola-sella-monte-marvede-path-506": "liguria-cinque-terre-manarola-marvede",
+    "colle-del-telegrafo-cigoletta-av5t": "liguria-cinque-terre-telegrafo-cigoletta",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

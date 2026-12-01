@@ -81844,6 +81844,142 @@
       ],
       startPoint: { lat: 46.407706, lng: 11.591549, label: "The Paolina car park and bus stop at Carezza, the published start" },
       desc: "A winter walk from Carezza on the Elisabeth Promenade, past the Grand Hotel and old farms with views of the Latemar, to the Empress Elisabeth monument, and back the same way, on a way the board keeps clear. The board lists 10.8 km and 160 m up."
+    },
+    'liguria-cinque-terre-manarola-marvede': {
+      // Hand audit: 1 December 2026, verified on arrival (Liguria batch 4, Parco Nazionale delle Cinque Terre; one way on the park’s page with its times out and back, walked there and back, owner rules of 12 and 28 November 2026).
+      // the Parco Nazionale delle Cinque Terre (Ente Parco) on its own website: “506 (ex n. 6) Manarola - Bivio AV5T (Sella di Monte Marvede)”, drawn there and back on 63 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the park gives one height-gain figure only.
+      // Commune: Riomaggiore (Manarola, Volastra). The whole walk is in the Parco Nazionale delle Cinque Terre: dogs always on a lead (park FAQ 17). Free path (only the Sentiero Verde Azzurro needs the Cinque Terre Card). Roads: about 1.4 km of village street and lane out and back (18%: Via Discovolo in Manarola, Volastra), 230 m on or beside the SP51 (the few metres the page names at Piè di Fiesse and the crossing at Volastra); the rest steps and path. OSM sac_scale: hiking or untagged only. Climb measured (EU-DEM): 640 m up and down there and back (the park gives 635 m one way). Below 700 m: a winter walk. Photo: the stepped mule track up to Volastra, Commons, 4 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Manarola – Piè di Fiesse – Volastra – Case Bovera – Sella del Monte Marvede (Riomaggiore, Cinque Terre)",
+      distance: 8.1,
+      elevation: 640,
+      hours: '4.9',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Cinque Terre park publishes path 506 one way, from Manarola up to the AV5T at the Sella del Monte Marvede (4 km, 635 m of climb), with its own times out (2 h 40) and back (2 h 15). ORMA walks it there and back on the same path: 8.1 km, 4 h 55 as the park times it, with 640 m up and 640 m down measured by ORMA from EU-DEM.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Manarola, in the village centre below the church of San Lorenzo, the start the park gives; Manarola has a station on the Cinque Terre railway.",
+        "sequence": "Follow path 506 up the valley on the right of the Groppo stream. At Piè di Fiesse, where paths 506V and 502 leave on the right, walk a few metres along the SP51 towards Groppo, then leave the tarmac and climb on the left through olive groves, past a shrine to San Michele. An easy flight of steps climbs the slope to the village of Volastra (fountain); cross the SP51 there and keep climbing on the tarmac lane (the last stretch of path 530, the Via dei Santuari). Take the narrow lane on the left along an olive grove to the junction with path 506V coming up from Groppo, and climb to Case Bovera, where the vineyard terraces end and the woods begin (path 585 leaves on the right). Path 506 climbs on through the woods to the south-east saddle of Monte Marvede, above Corniglia, where it crosses the AV5T ridge path. Come back the same way.",
+        "switches": "Path 506 up the Groppo valley from Manarola; a few metres on the SP51 at Piè di Fiesse, then left through the olive groves; steps up to Volastra; across the SP51 and up the lane (path 530); left on the narrow lane to the 506V junction; up to Case Bovera; through the woods to the Sella del Monte Marvede and the AV5T; back the same way.",
+        "sources": [
+          {
+            "label": "Parco Nazionale delle Cinque Terre, 506 (ex n. 6) Manarola - Bivio AV5T (Sella di Monte Marvede) (itinerary page)",
+            "url": "https://www.parconazionale5terre.it/iti_dettaglio.php?id_iti=3451",
+            "authority": "Ente Parco Nazionale delle Cinque Terre",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The stepped mule track up to Volastra, on the walk (Lukas Beck on Wikimedia Commons, CC BY-SA 4.0), 28 June 2023, 4 m from the line.",
+        route: "Official one-way walk of 4 km from Manarola, the village centre by the church of San Lorenzo, as the Parco Nazionale delle Cinque Terre (Ente Parco) on its own website publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 63 OSM ways along the published line out and back, 8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Park path 506 (ex 6) from Manarola by Volastra and Case Bovera to the Sella del Monte Marvede on the AV5T, as the Parco Nazionale delle Cinque Terre describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4 km, 635 m of climb; 2 h 40 up and 2 h 15 down (Parco Nazionale delle Cinque Terre). There and back on the same path: 8.1 km, 4 h 55, with 640 m up and 640 m down measured by ORMA (EU-DEM 25 m), between 44 m at Manarola and 673 m on the ridge."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale delle Cinque Terre, “506 (ex n. 6) Manarola - Bivio AV5T (Sella di Monte Marvede)” (its itinerary page, with figures, times and KMZ track)",
+          "The whole walk is in the Parco Nazionale delle Cinque Terre, which asks for dogs always on a lead in the park (“I cani possono essere condotti sempre al guinzaglio”; park FAQ, item 17), for the wildlife and for safety on narrow, steep paths",
+          "The park charges for the Sentiero Verde Azzurro (the coast path between the villages) only, with the Cinque Terre Card; this path is part of the free network (park FAQ, item 7)",
+          "OpenStreetMap ways along the board’s line (63 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 36,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The whole walk is in the Cinque Terre park, which asks for dogs always on a lead","Long flights of stone steps, up and down: hard work for older dogs and short legs, and hot stone in summer","A few metres on the SP51 at Piè di Fiesse and a crossing at Volastra: keep your dog close on the road","The terraces below Volastra are open and sunny: in summer start early and carry plenty of water"],
+      terrainType: "Stone steps, terrace paths and a woodland path",
+      shadeDescription: "Mostly open on the terraces between Manarola and Case Bovera; shaded in the woods above, to the ridge.",
+      terrainDescription: "The old mule track from Manarola to the ridge: stone steps up the Groppo valley and the terraced slopes of olive groves and vineyards to the village of Volastra and Case Bovera, then a path through maritime pine, chestnut and Mediterranean scrub to the Sella del Monte Marvede on the AV5T.",
+      waterDescription: "The park lists a fountain at the junction of paths 502 and 506V, at Piè di Fiesse, and one at Volastra; bring water and a bowl for your dog all the same.",
+      dogNotes: "The Cinque Terre park asks for dogs always on a lead; keep yours close on the steps and where the path is narrow.",
+      tips: "Start in Manarola, reachable by train: 4 km and 635 m of climb one way to the ridge, as the park lists, and the same way back, 4 h 55 in all on the park’s own times. A good winter walk; in summer start early, as the terraces are hot.",
+      sourceLinks: [
+        { label: "Parco Nazionale delle Cinque Terre, 506 (ex n. 6) Manarola - Bivio AV5T (Sella di Monte Marvede)", url: "https://www.parconazionale5terre.it/iti_dettaglio.php?id_iti=3451" },
+        { label: "Parco Nazionale delle Cinque Terre, FAQ (item 17: dogs always on a lead)", url: "https://www.parconazionale5terre.it/pagina.php?id=334" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.106814, lng: 9.728489, label: "Manarola, the village centre by the church of San Lorenzo, the published start" },
+      desc: "The old stepped path from Manarola up through olive groves and vineyard terraces past Volastra to the woods and the Cinque Terre ridge at the Sella del Monte Marvede, and back the same way. The park lists 4 km one way; there and back it is 8.1 km, 4 h 55."
+    },
+    'liguria-cinque-terre-telegrafo-cigoletta': {
+      // Hand audit: 1 December 2026, verified on arrival (Liguria batch 4, Parco Nazionale delle Cinque Terre; one way on the park’s page with its times out and back, walked there and back, owner rules of 12 and 28 November 2026).
+      // the Parco Nazionale delle Cinque Terre (Ente Parco) on its own website: “598-2 (AV5T 1) Telegrafo - Cigoletta”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the park gives one height-gain figure only.
+      // Communes: Riomaggiore and the La Spezia side of the ridge (no commune dog rule found online beyond the park’s). The whole walk is in or on the edge of the Parco Nazionale delle Cinque Terre: dogs always on a lead (park FAQ 17). Free path. Roads: 30 m at the Colle del Telegrafo, the rest wide dirt track (3.4 km out and back) and path. OSM sac_scale: about 10.7 km (out and back) T2 (mountain_hiking): caution line. A single stage of the AV5T (owner, 28 Nov 2026: stages of multi-day routes in scope). The page also mentions an unmarked path to the summit of Monte Le Croci: not part of this walk. Climb measured (EU-DEM): 438 m up and down there and back (the park gives 239 m one way). Between 515 m and 743 m: a winter walk. Photo: the view from the ridge over Volastra to Punta Mesco, Commons, 7 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Colle del Telegrafo – Lo Spaccato – Valico La Croce – Costa Galera – Monte Capri – Sella del Monte Marvede – Cigoletta (Riomaggiore, Cinque Terre)",
+      distance: 13.9,
+      elevation: 438,
+      hours: '5.35',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Cinque Terre park publishes this stretch of the AV5T one way, from the Colle del Telegrafo to Cigoletta (6.9 km, 239 m of climb), with its own times out (2 h 40) and back (2 h 40). ORMA walks it there and back on the same path: 13.9 km, 5 h 20 as the park times it, with 438 m up and 438 m down measured by ORMA from EU-DEM along the ridge’s ups and downs.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Colle del Telegrafo (513 m), the pass on the road from La Spezia to Riomaggiore, where the AV5T crosses it, the start the park gives.",
+        "sequence": "Follow the AV5T up from the Telegrafo to the notch between Monte Verrugoli and Monte Bramapane, at “lo Spaccato”, near the remains of a large military fort. The path becomes a wide dirt track, almost level, with wide views over the Cinque Terre, to the La Croce pass, where path 501 goes down to Riomaggiore. From here the path narrows and climbs towards Monte Galera; on the level Costa Galera it passes path 502 down to Manarola, near a small natural cave, and reaches the little saddle of Monte Capri and its fallen menhir. Stay on the level path, first on the sea side under Monte Capri, then on the Val di Vara side on Monte Cuna, and come back to the Cinque Terre side with a steep descent to the east saddle of Monte Marvede. Between the east and west saddles of Monte Marvede you cross paths 506 and 587, down to Manarola and Corniglia, and a short level stretch through holm oak, Turkey oak and broom brings you to the clearing at Cigoletta (611 m). Come back the same way.",
+        "switches": "AV5T up from the Colle del Telegrafo to lo Spaccato; level dirt track to the La Croce pass (path 501); up towards Monte Galera; along the Costa Galera past path 502 to the Monte Capri saddle; level path round Monte Capri and Monte Cuna; steep descent to the Sella del Monte Marvede (paths 506 and 587); level to Cigoletta; back the same way.",
+        "sources": [
+          {
+            "label": "Parco Nazionale delle Cinque Terre, 598-2 (AV5T 1) Telegrafo - Cigoletta (itinerary page)",
+            "url": "https://www.parconazionale5terre.it/iti_dettaglio.php?id_iti=3583",
+            "authority": "Ente Parco Nazionale delle Cinque Terre",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view from the ridge over Volastra to Punta Mesco, on the walk (Terensky on Wikimedia Commons, CC BY 3.0), 20 July 2011, 7 m from the line.",
+        route: "Official one-way walk of 6.9 km from Colle del Telegrafo (513 m), on the road from La Spezia to Riomaggiore, as the Parco Nazionale delle Cinque Terre (Ente Parco) on its own website publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 29 OSM ways along the published line out and back, 14.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Park path 598 (AV5T, stage 1) from the Colle del Telegrafo by lo Spaccato, the La Croce pass, the Costa Galera and the Sella del Monte Marvede to Cigoletta, along the Alta Via delle Cinque Terre, as the Parco Nazionale delle Cinque Terre describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.9 km, 239 m of climb; 2 h 40 each way (Parco Nazionale delle Cinque Terre). There and back on the same path: 13.9 km, 5 h 20, with 438 m up and 438 m down measured by ORMA (EU-DEM 25 m), between 515 m at the Telegrafo and 743 m on the ridge."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale delle Cinque Terre, “598-2 (AV5T 1) Telegrafo - Cigoletta” (its itinerary page, with figures, times and KMZ track)",
+          "The whole walk is in the Parco Nazionale delle Cinque Terre, which asks for dogs always on a lead in the park (“I cani possono essere condotti sempre al guinzaglio”; park FAQ, item 17), for the wildlife and for safety on narrow, steep paths",
+          "The park charges for the Sentiero Verde Azzurro (the coast path between the villages) only, with the Cinque Terre Card; this path is part of the free network (park FAQ, item 7)",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 97,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The whole walk is in the Cinque Terre park, which asks for dogs always on a lead","About 10.7 km (out and back) is graded T2 (mountain path), with a steep, stony descent to the Sella del Monte Marvede (a climb on the way back): take it slowly with older dogs","A long walk with no water on the ridge: carry enough for you and your dog","The start at the Colle del Telegrafo is on a through road: keep your dog close there"],
+      terrainType: "Ridge path and wide dirt track",
+      shadeDescription: "Almost all shaded: maritime pine, holm oak and chestnut woods along the ridge, with open viewpoints over the sea.",
+      terrainDescription: "The first stage of the Alta Via delle Cinque Terre: the wooded ridge between the sea and the Val di Vara, from the Colle del Telegrafo past an old fort, the La Croce pass, Monte Galera and the fallen menhir of Monte Capri to Cigoletta above Corniglia, with the five villages far below.",
+      waterDescription: "The park lists no water on the ridge: bring plenty for you and your dog.",
+      dogNotes: "The Cinque Terre park asks for dogs always on a lead; keep yours close on the steps and where the path is narrow.",
+      tips: "Start at the Colle del Telegrafo above Riomaggiore: 6.9 km one way to Cigoletta, as the park lists, and the same way back, 5 h 20 in all on the park’s own times. A good winter walk, shaded in summer.",
+      sourceLinks: [
+        { label: "Parco Nazionale delle Cinque Terre, 598-2 (AV5T 1) Telegrafo - Cigoletta", url: "https://www.parconazionale5terre.it/iti_dettaglio.php?id_iti=3583" },
+        { label: "Parco Nazionale delle Cinque Terre, FAQ (item 17: dogs always on a lead)", url: "https://www.parconazionale5terre.it/pagina.php?id=334" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.09297, lng: 9.766682, label: "Colle del Telegrafo (513 m), on the road from La Spezia to Riomaggiore, the published start" },
+      desc: "The woodland ridge path of the Alta Via delle Cinque Terre from the Colle del Telegrafo past the La Croce pass, Monte Galera and the fallen menhir of Monte Capri to Cigoletta above Corniglia, with views down to the villages, and back the same way. The park lists 6.9 km one way; there and back it is 13.9 km, 5 h 20."
     }
   };
 
