@@ -76,9 +76,16 @@ jobs:
       # new run) if main moved meanwhile, and dispatches the website deploy,
       # which the merge alone would not start. Auto-merge stays armed as the
       # fallback if the gate outlasts the wait.
+      # The PR is opened with ORMA_PR_TOKEN when that secret exists: the
+      # repository setting that lets the workflow token open pull requests
+      # stays off (owner, 30 Nov 2026). The secret is a fine-grained token for
+      # this repository only (Pull requests: read and write, Contents: read).
+      # Everything else in this step uses the workflow token. Without the
+      # secret, open-bot-pr.sh falls back to a reminder issue.
       - name: Publish the public warning snapshot
         env:
           GH_TOKEN: ${{ github.token }}
+          PR_TOKEN: ${{ secrets.ORMA_PR_TOKEN }}
         shell: bash
         run: |
           set -o pipefail
