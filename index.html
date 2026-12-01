@@ -28,7 +28,7 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
    Firebase resolves. The homepage controller clears the class once real
    auth answers. */
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
-<link rel="stylesheet" href="styles.css?v=20261126-3">
+<link rel="stylesheet" href="styles.css?v=20261201-13">
 <link rel="stylesheet" href="homepage-mobile.css?v=20260916-1">
   <link rel="stylesheet" href="homepage-editorial.css?v=20261123-7">
 <link rel="stylesheet" href="geo-filters.css?v=20260904-1">
@@ -55,8 +55,8 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
   <div class="hp-guestbar hp-guestbar--homepage">
     <div class="hp-guestbar-copy">
       <span class="hp-guestbar-kicker" data-i18n="hp.guest.kicker">Guest mode</span>
-      <b id="hpGuestTitle" data-i18n="hp.guest.medium.title">Scores use a medium-dog profile.</b>
-      <span id="hpGuestSub" data-i18n="hp.guest.medium.sub">Add your dog for personalised matches. Create a free account only when you choose to save.</span>
+      <b id="hpGuestTitle" data-i18n="hp.guest.medium.title">No dog added yet.</b>
+      <span id="hpGuestSub" data-i18n="hp.guest.medium.sub">Scores use a medium dog until you add yours.</span>
     </div>
     <button type="button" class="hp-guestbar-cta hp-dog-profile-cta" id="hpGuestCta">
       <span id="hpGuestCtaLabel" data-i18n="hp.guest.addDog">Add your dog</span>
@@ -560,7 +560,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 
 <script src="mobile-nav.js?v=20261030-1"></script>
 <script src="accessibility-runtime.js?v=20260815-4" defer></script>
-<script src="i18n.js?v=20261201-12"></script>
+<script src="i18n.js?v=20261201-13"></script>
 <script type="module" src="firebase-init.js?v=20261107-1"></script>
 <script src="icon-system.js?v=20260901-1" defer></script>
 <script src="trail-card-visual.js?v=20260902-1" defer></script>
@@ -601,7 +601,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="script.js?v=20261127-8" defer></script>
 <script src="dog-wizard.js?v=20260917-1" defer></script>
 <script src="collections-data.js?v=20260909-1" defer></script>
-<script src="trail-weather-window.js?v=20261106-2"></script><script src="homepage-conditions.js?v=20260908-2"></script><script src="homepage-search.js?v=20261127-2" defer></script>
+<script src="trail-weather-window.js?v=20261106-2"></script><script src="homepage-conditions.js?v=20260908-2"></script><script src="homepage-search.js?v=20261201-13" defer></script>
 <script src="homepage-mobile.js?v=20261120-om1" defer></script>
 </body>
 </html>
