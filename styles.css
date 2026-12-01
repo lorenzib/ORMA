@@ -2601,6 +2601,8 @@ body.map-fs-open{overflow:hidden;}
 /* --- shared dog-profile prompt directly below the site navigation --- */
 .dog-profile-banner{width:100%;box-sizing:border-box;background:linear-gradient(135deg,#E5EDE2 0%,#EEF3EB 100%);border-bottom:1px solid rgba(47,73,56,.08);color:var(--ink);}
 .dog-profile-banner[hidden]{display:none!important;}
+/* Audit 2: only where scores are shown. Pages with nothing scored opt out. */
+body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}
 .dog-profile-banner__inner{width:100%;box-sizing:border-box;margin:0;padding:16px var(--wrap-gutter);display:flex;align-items:center;justify-content:space-between;gap:24px;}
 .dog-profile-banner__copy{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;row-gap:3px;align-items:center;min-width:0;}
 .dog-profile-banner__kicker{grid-column:1/-1;margin:0;color:var(--ink-soft);font:700 10.5px/1.45 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;}
@@ -2691,11 +2693,12 @@ body.map-fs-open{overflow:hidden;}
   .hp-guestbar--homepage .hp-guestbar-copy b{font-size:18px;width:100%;}
   .hp-guestbar--homepage .hp-guestbar-cta{width:100%;}
   .hp-guestbar--compact .hp-guestbar-copy span{display:none;}
-  .dog-profile-banner__inner{padding:14px 18px;align-items:stretch;flex-direction:column;gap:10px;}
-  .dog-profile-banner__copy{display:flex;align-items:flex-start;gap:4px;flex-wrap:wrap;}
-  .dog-profile-banner__kicker,.dog-profile-banner h2,.dog-profile-banner__copy>p:last-child{width:100%;}
-  .dog-profile-banner h2{font-size:18px;}
-  .dog-profile-banner .hp-dog-profile-cta{width:100%;}
+  /* Audit 2: one slim line on a phone, so the walk's name stays near the top. */
+  .dog-profile-banner__inner{padding:8px 16px;flex-direction:row;align-items:center;gap:10px;}
+  .dog-profile-banner__copy{display:block;flex:1 1 auto;}
+  .dog-profile-banner__kicker,.dog-profile-banner h2{display:none;}
+  .dog-profile-banner__copy>p:last-child{font-size:12.5px;line-height:1.35;}
+  .dog-profile-banner .hp-dog-profile-cta{width:auto;min-height:34px;padding:6px 12px;font-size:12.5px;border-radius:10px;}
   .hp-footer{padding-inline:20px;}
   .hp-footer-grid{grid-template-columns:1fr 1fr;}
   .hp-footer-grid>div:first-child{grid-column:1/-1;}

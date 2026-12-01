@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T18:04:10.496Z",
+  "generatedAt": "2026-12-01T19:34:31.425Z",
   "regions": {
     "dolomites": {
-      "trailCount": 391,
-      "trails": "data/regions/dolomites-trails.js?v=c71172e131c5",
+      "trailCount": 394,
+      "trails": "data/regions/dolomites-trails.js?v=00321e8f4b01",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -255,7 +255,7 @@
         "valdisole-ortise-malga-stabli": "data/trail-details/valdisole-ortise-malga-stabli.js?v=45d252e7328c",
         "paganella-andalo-tana-ermellino": "data/trail-details/paganella-andalo-tana-ermellino.js?v=2890ed97abcd",
         "paganella-giro-della-toresela": "data/trail-details/paganella-giro-della-toresela.js?v=89fea332cc43",
-        "paganella-sette-passi-sette-ville": "data/trail-details/paganella-sette-passi-sette-ville.js?v=9ca0732af11d",
+        "paganella-sette-passi-sette-ville": "data/trail-details/paganella-sette-passi-sette-ville.js?v=9c28a062d27b",
         "trecime-villabassa-lanaweg": "data/trail-details/trecime-villabassa-lanaweg.js?v=a41b3e68926a",
         "trecime-giro-delle-baite-lago-di-braies": "data/trail-details/trecime-giro-delle-baite-lago-di-braies.js?v=cf99a5b741bf",
         "valgardena-arte-e-storia": "data/trail-details/valgardena-arte-e-storia.js?v=8565baf31daf",
@@ -395,6 +395,9 @@
         "storo-castagneti-di-darzo": "data/trail-details/storo-castagneti-di-darzo.js?v=9737efb33456",
         "ledro-land-art-pur": "data/trail-details/ledro-land-art-pur.js?v=3c99f06e9ce2",
         "zoldo-passo-duran-rifugio-carestiato": "data/trail-details/zoldo-passo-duran-rifugio-carestiato.js?v=bfc71377f454",
+        "stenico-cascata-rio-bianco": "data/trail-details/stenico-cascata-rio-bianco.js?v=0d1a5b04cb73",
+        "levico-forte-delle-benne": "data/trail-details/levico-forte-delle-benne.js?v=3d2584cde13e",
+        "trento-cadine-sorasas": "data/trail-details/trento-cadine-sorasas.js?v=0799991d618c",
         "arco-sentiero-dell-olivo": "data/trail-details/arco-sentiero-dell-olivo.js?v=066641687831",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
@@ -1141,6 +1144,9 @@
     "storo-castagneti-di-darzo": "dolomites",
     "ledro-land-art-pur": "dolomites",
     "zoldo-passo-duran-rifugio-carestiato": "dolomites",
+    "stenico-cascata-rio-bianco": "dolomites",
+    "levico-forte-delle-benne": "dolomites",
+    "trento-cadine-sorasas": "dolomites",
     "arco-sentiero-dell-olivo": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
@@ -2028,6 +2034,9 @@
     "storo-castagneti-di-darzo": "castagneti-di-darzo-storo",
     "ledro-land-art-pur": "ledro-land-art-pur",
     "zoldo-passo-duran-rifugio-carestiato": "passo-duran-rifugio-carestiato",
+    "stenico-cascata-rio-bianco": "cascata-rio-bianco-stenico",
+    "levico-forte-delle-benne": "forte-delle-benne-levico-terme",
+    "trento-cadine-sorasas": "cadine-sorasas-trento",
     "arco-sentiero-dell-olivo": "sentiero-dell-olivo-arco",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
@@ -2668,6 +2677,9 @@
     "castagneti-di-darzo-storo": "storo-castagneti-di-darzo",
     "ledro-land-art-pur": "ledro-land-art-pur",
     "passo-duran-rifugio-carestiato": "zoldo-passo-duran-rifugio-carestiato",
+    "cascata-rio-bianco-stenico": "stenico-cascata-rio-bianco",
+    "forte-delle-benne-levico-terme": "levico-forte-delle-benne",
+    "cadine-sorasas-trento": "trento-cadine-sorasas",
     "sentiero-dell-olivo-arco": "arco-sentiero-dell-olivo",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",

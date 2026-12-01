@@ -3721,6 +3721,18 @@
         "highPoint": 1409
       }
     },
+    "levico-forte-delle-benne": {
+      "highPoint": 628,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 628
+      }
+    },
     "levico-strada-dei-pescatori": {
       "highPoint": 495,
       "snow": {
@@ -7941,6 +7953,18 @@
         "highPoint": 983
       }
     },
+    "stenico-cascata-rio-bianco": {
+      "highPoint": 841,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 841
+      }
+    },
     "storo-castagneti-di-darzo": {
       "highPoint": 654,
       "snow": {
@@ -8670,6 +8694,18 @@
           "url": "https://www.dreizinnen.com/it/activity/passeggiata-per-famiglie-villabassa-giro-del-bosco-mooskirche-villabassa_606",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "trento-cadine-sorasas": {
+      "highPoint": 791,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 791
       }
     },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {

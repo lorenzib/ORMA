@@ -1159,6 +1159,12 @@
       ],
       "highPoint": 763
     },
+    "levico-forte-delle-benne": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 628
+    },
     "levico-strada-dei-pescatori": {
       "regions": [
         "IT-32-TN-10"
@@ -2414,6 +2420,12 @@
       ],
       "highPoint": 983
     },
+    "stenico-cascata-rio-bianco": {
+      "regions": [
+        "IT-32-TN-05"
+      ],
+      "highPoint": 841
+    },
     "storo-castagneti-di-darzo": {
       "regions": [
         "IT-32-TN-02",
@@ -2633,6 +2645,13 @@
         "IT-32-BZ-19"
       ],
       "highPoint": 1162
+    },
+    "trento-cadine-sorasas": {
+      "regions": [
+        "IT-32-TN-03",
+        "IT-32-TN-11"
+      ],
+      "highPoint": 791
     },
     "val-tanaro-monte-galero": {
       "regions": [

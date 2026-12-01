@@ -383,10 +383,12 @@ describe('the existing-site verification boundary',()=>{
     // Dolomites box: Garda Trentino, Ledro, Valsugana, Rovereto and Storo.
     // Then 637 and 635 with one Dolomites walk from the Consorzio Val di
     // Zoldo Turismo: Passo Duran to the Rifugio Carestiato.
-    // Then 638 and 636 with the Sentiero dell’Olivo through the olive
+    // Then 640 and 638 with three more Trentino walks: Stenico, Levico
+    // Terme and Cadine above Trento.
+    // Then 641 and 639 with the Sentiero dell’Olivo through the olive
     // groves of Arco.
-    expect(catalogue).toHaveLength(638);
-    expect(currentSiteTrails(catalogue)).toHaveLength(636);
+    expect(catalogue).toHaveLength(641);
+    expect(currentSiteTrails(catalogue)).toHaveLength(639);
   });
 
   test('requires the artwork the public trail page needs',()=>{
