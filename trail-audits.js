@@ -80506,6 +80506,73 @@
       startPoint: { lat: 45.863018, lng: 10.738134, label: "The car park at the start of the Ledro Land Art path at Pur, the published start" },
       desc: "A short walk through Ledro Land Art, the open-air art park in the pine wood of Pur, to Malga Cita and back on a quiet lane. 2.6 km, about 1 h."
     },
+    'zoldo-passo-duran-rifugio-carestiato': {
+      // Hand audit: 30 November 2026, verified on arrival (Dolomites, Veneto Outdooractive official publishers screen of 30 November 2026; board’s drawn line and measured time, owner rules of 30 November 2026).
+      // the Consorzio Val di Zoldo Turismo on Outdooractive: “ESCURSIONE AL RIFUGIO CARESTIATO”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Val di Zoldo (the pass, about the first 200 m), then La Valle Agordina and Agordo. Outside the Dolomiti Bellunesi National Park (about 3 km away); Veneto Natura 2000 rules add no dog rule. Roads: none; about 4 km of gravel forest road and 1.2 km of path. OSM marks the path from the pass and the last climb to the hut T2 (mountain_hiking): caution line. Built as the board’s own drawn line (owner rule of 30 November 2026: of the page’s two starts, the line the board draws, from the pass by path 549); the time is ORMA’s measured one, since the page gives 0:45 one way and 2:00 in its figures.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Passo Duran – Casera Duran – Rifugio Carestiato (La Valle Agordina, under the Moiazza)",
+      distance: 5.2,
+      elevation: 237,
+      hours: '2.2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as the board’s line draws it: from Passo Duran by path 549 to the gravel road, past Casera Duran and up to the Rifugio Carestiato, and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Passo Duran (1,601 m), between Val di Zoldo and Agordo, where the Consorzio Val di Zoldo Turismo starts the walk.",
+        "sequence": "From the pass take path 549 to the gravel road towards the Rifugio Carestiato. Follow the road through woods and dwarf pines across the wide pastures of Casera Duran (1,744 m), over the stony bed of the Val de le Vie and through a stretch of dwarf mountain pines, then climb briefly over the Col dei Pass to the Rifugio Carestiato (1,834 m) under the Moiazza. Come back the same way.",
+        "switches": "Path 549 from Passo Duran to the gravel road; the road across the Casera Duran pastures and the Val de le Vie; the short climb over the Col dei Pass to the Rifugio Carestiato; back the same way.",
+        "sources": [
+          {
+            "label": "Val di Zoldo Turismo, ESCURSIONE AL RIFUGIO CARESTIATO (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/803833627",
+            "authority": "Consorzio Val di Zoldo Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Passo Duran under the San Sebastiano group, at the start of the walk (Ximonic (Simo Räsänen) on Wikimedia Commons, CC BY-SA 4.0), 28 September 2025, 9 m from the line.",
+        route: "Official one-way walk of 5.3 km from The car park at Passo Duran (1,601 m), the start the board gives, as the Consorzio Val di Zoldo Turismo on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 5.2 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Passo Duran, follow path 549 to the gravel road and the signs for the Rifugio Carestiato, past Casera Duran to the hut, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.7, km 1.3 (OSM nodes 12144350423, 2962440029, 5917156222).",
+        elevation: "Official: 5.3 km, 237 m of climb (Consorzio Val di Zoldo Turismo). The line ORMA drew from the board’s own measures 5.2 km, between 1,601 m at the pass and 1,834 m at the hut; about 2 h 10 there and back measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Val di Zoldo Turismo on Outdooractive, “ESCURSIONE AL RIFUGIO CARESTIATO” (its tour page, with figures and line)",
+          "Val di Zoldo, Regolamento comunale di igiene urbana veterinaria e per il benessere dei cani (DCC n. 25 of 28 May 2025), Art. 9(2): dogs always on a lead of at most 1.5 m in public places and places open to the public; Art. 9(3): a muzzle carried (Passo Duran, about the first 200 m)",
+          "Comuni di La Valle Agordina and Agordo: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Art. 99): no dog rule for walkers beyond the national one; the Parco Nazionale Dolomiti Bellunesi boundary is about 3 km from the line (OSM relation 7761352)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path from the pass and the last climb to the hut are mountain path (T2) with roots and stones: watch your dog’s footing","Cows may graze on the Casera Duran pastures in summer: keep your dog close and give the herd room","The gravel road to the hut is used by the hut’s service vehicles: keep your dog close when one passes"],
+      terrainType: "Gravel forest road and mountain path",
+      shadeDescription: "Mostly shaded: about nine tenths is in spruce and larch woods and among dwarf pines; the Casera Duran pastures are open.",
+      terrainDescription: "An easy walk high above Agordo, from Passo Duran along a gravel forest road across the wide Casera Duran pastures and the stony Val de le Vie to the Rifugio Carestiato, under the walls of the Moiazza.",
+      waterDescription: "The Rifugio Carestiato at the turn serves food and drink when it is open (summer). Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead and carry a muzzle at Passo Duran: Val di Zoldo’s dog regulation (2025, Art. 9) asks for both in places open to the public, and the pass is in Val di Zoldo. No local rule was found for the rest of the walk, in La Valle Agordina and Agordo; keep your dog close near cows and the hut.",
+      tips: "Start at the car park at Passo Duran: about 5.2 km there and back with 237 m of climb, about 2 h 10 by ORMA’s estimate. From the hut, a path goes on into the deep Van de Nevère towards the Forcella del Camp.",
+      sourceLinks: [
+        { label: "Val di Zoldo Turismo on Outdooractive, ESCURSIONE AL RIFUGIO CARESTIATO", url: "https://www.outdooractive.com/it/r/803833627" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.324976, lng: 12.095872, label: "The car park at Passo Duran (1,601 m), the start the board gives" },
+      desc: "An easy walk from Passo Duran along a gravel forest road across the Casera Duran pastures to the Rifugio Carestiato, under the walls of the Moiazza, and back the same way. 5.2 km, about 2 h 10."
+    },
     'stenico-cascata-rio-bianco': {
       // Hand audit: 1 December 2026, verified on arrival (Trentino batch 2, board walks on Outdooractive).
       // Garda Trentino on Outdooractive: “La Cascata del Rio Bianco e il Bosco Arte Stenico”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
