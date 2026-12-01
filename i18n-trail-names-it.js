@@ -34,6 +34,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "aosta-strada-lombarda": "Strada Lombarda",
   "aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande": "Alpenzù Piccolo e Alpenzù Grande",
   "arabba-castello-di-andraz-passeggiata-per-famiglie": "Al Castello di Andraz, andata e ritorno",
+  "arco-sentiero-dell-olivo": "Il Sentiero dell’Olivo ad Arco",
   "ascona-locarno-foroglio-calnegia-foroglio": "Val Calnègia da Foroglio, andata e ritorno",
   "auronzo-namos": "Da Santa Caterina a Pian de Namos, andata e ritorno",
   "auronzo-pian-di-barco": "Da Santa Caterina a Pian di Barco, andata e ritorno",

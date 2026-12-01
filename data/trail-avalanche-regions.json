@@ -177,6 +177,12 @@
       ],
       "highPoint": 1805
     },
+    "arco-sentiero-dell-olivo": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 250
+    },
     "auronzo-namos": {
       "regions": [
         "IT-34-BL-03"

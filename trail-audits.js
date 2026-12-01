@@ -80572,6 +80572,70 @@
       ],
       startPoint: { lat: 46.324976, lng: 12.095872, label: "The car park at Passo Duran (1,601 m), the start the board gives" },
       desc: "An easy walk from Passo Duran along a gravel forest road across the Casera Duran pastures to the Rifugio Carestiato, under the walls of the Moiazza, and back the same way. 5.2 km, about 2 h 10."
+    },
+    'arco-sentiero-dell-olivo': {
+      // Hand audit: 1 December 2026, verified on arrival (Trentino batch 3, board walk on Outdooractive).
+      // Garda Trentino on Outdooractive: “Sentiero dell’Olivo”, drawn on 91 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Arco; no dog line (owner call 1 Dec 2026: Arco’s own regulation is not online). No park, reserve or Natura 2000 site. Roads: Strada Varignano Padaro, a tertiary road, about 100 m on the line (130 m near it), under 300 m; village lanes, Via Lomego and the pedestrian streets of the old town together under half the walk. Grade T1. The page offers a signed shortcut after point 8 (5 km, 175 m): by the owner’s 30 Nov rule the walk is built as the board’s own drawn line, and the shortcut is not offered. The line keeps off the Coste di Baone walk’s steep OSM T4 pitch, which stays held. High point 230 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Arco – Castello – Coste di Baone – Vigne – Dosso di Romarzollo",
+      distance: 7.2,
+      elevation: 300,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Viale delle Palme in Arco, as Garda Trentino publishes it (7.2 km, 300 m up and down, 3:00 h), with its fourteen installations on olive growing. The page’s signed shortcut is not drawn.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the info point on Viale delle Palme in Arco, by the Art Nouveau Casinò; Garda Trentino suggests parking at Caneve, five minutes’ walk from the centre, or in one of the town’s paid car parks.",
+        "sequence": "Walk towards the centre, past the collegiate church of Santa Maria Assunta, and take the climb towards Arco castle. From here the olive groves of Arco begin. Where the road climbs towards Laghel, take the path that winds along the foot of the Coste di Baone among scree, dry-stone walls and olive trees, with viewpoints on the way. After about 3 km the path meets the asphalt road to Padaro: go down it a few hundred metres to the Olif de Bòtes, an olive tree thought to be 900 to 1,000 years old, then come back up and take the path down on the right to the village of Vigne. Pass the church and climb again over the Dosso di Romarzollo, an olive-covered hill between Vigne and Arco. Walk along Via Lomego past the Arboreto, the archduke’s old villa park, go through the Stranfora arch, the old town gate, into the medieval centre, and follow Via Vergolano back to the start.",
+        "switches": "Viale delle Palme towards the centre; past the collegiate church; the climb towards the castle; at the road to Laghel, the path along the foot of the Coste di Baone; after about 3 km, the asphalt road to Padaro down to the Olif de Bòtes and back; the path down on the right to Vigne, past the church; over the Dosso di Romarzollo; Via Lomego past the Arboreto; the Stranfora arch into the old town; Via Vergolano back to Viale delle Palme.",
+        "sources": [
+          {
+            "label": "Garda Trentino, Sentiero dell’Olivo (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/805823235",
+            "authority": "Garda Trentino",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path through the olive groves of Arco, below the Coste di Baone (mich74 on Mapillary, CC BY-SA 4.0), 29 November 2023, 0 m from the line.",
+        route: "Official loop of 7.2 km from The Garda Trentino info point on Viale delle Palme in Arco, as Garda Trentino on Outdooractive publishes it; the stored line is drawn on 91 OSM ways along the published line, 7.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the info point on Viale delle Palme in Arco, through the centre and up towards the castle, the path along the foot of the Coste di Baone, the road to Padaro down to the Olif de Bòtes and back, the path down to Vigne, over the Dosso di Romarzollo, Via Lomego past the Arboreto, the Stranfora arch and Via Vergolano back to the start.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 0.1 (OSM nodes 2496660412, 6745703895, 2328388685, 938432739).",
+        elevation: "Official: 7.2 km, 300 m up and down, 3:00 h, T1, between 88 m and 230 m (Garda Trentino on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Garda Trentino, “Sentiero dell’Olivo” (Outdooractive tour 805823235, with figures, directions and line)",
+          "Comune di Arco: no police or animal regulation with a dog rule is published online; no park, reserve or Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (91 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Little shade among the olive groves and below the rock faces: in summer go early or late, and carry water for your dog","About 100 m on Strada Varignano Padaro and a few hundred metres on the road down to the Olif de Bòtes: keep your dog close for traffic","The start and end are in the lanes and pedestrian streets of Arco’s old town: keep your dog close"],
+      terrainType: "Old-town lanes, gravel paths and quiet roads through olive groves",
+      shadeDescription: "Mostly open among the olive trees and below the Coste di Baone; some shade in the old town and the Arboreto.",
+      terrainDescription: "A loop through the olive groves of Arco, with more than 40,000 olive trees between the town and the rock faces of the Coste di Baone. Fourteen installations along the way tell the story of olive growing on Lake Garda: history, soils, the local Casaliva variety, the harvest and the oil mill. The path passes dry-stone walls, scree and viewpoints over the valley to the Olif de Bòtes, one of the oldest olive trees on Lake Garda, then goes through the village of Vigne and over the Dosso di Romarzollo back into the medieval centre.",
+      waterDescription: "OSM maps drinking water in Arco at the start, among them the Fontana del Mosè at about km 0.3, at about km 0.8, km 2.5 and km 4.2 on the way, and several more between km 6.3 and km 6.7 back in town. Bring a bowl for your dog.",
+      dogNotes: "The path runs through working olive groves: keep your dog on the path and out of the trees, especially at harvest time in October and November.",
+      tips: "Park at Caneve or in one of Arco’s paid car parks, as Garda Trentino suggests: 7.2 km with 300 m of climb in about 3 h. Best from autumn to spring: in summer the olive groves are hot and open.",
+      sourceLinks: [
+        { label: "Garda Trentino, Sentiero dell’Olivo (Outdooractive)", url: "https://www.outdooractive.com/it/r/805823235" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.917925, lng: 10.883783, label: "The Garda Trentino info point on Viale delle Palme in Arco, the published start" },
+      desc: "A loop through the olive groves of Arco, past the castle and along the foot of the Coste di Baone to the thousand-year-old Olif de Bòtes, through Vigne and back into the medieval centre. 7.2 km, about 3 h."
     }
   };
 

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:29:39.661Z",
+  "generatedAt": "2026-12-01T18:04:10.496Z",
   "regions": {
     "dolomites": {
-      "trailCount": 390,
-      "trails": "data/regions/dolomites-trails.js?v=ba704c06b708",
+      "trailCount": 391,
+      "trails": "data/regions/dolomites-trails.js?v=c71172e131c5",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -395,6 +395,7 @@
         "storo-castagneti-di-darzo": "data/trail-details/storo-castagneti-di-darzo.js?v=9737efb33456",
         "ledro-land-art-pur": "data/trail-details/ledro-land-art-pur.js?v=3c99f06e9ce2",
         "zoldo-passo-duran-rifugio-carestiato": "data/trail-details/zoldo-passo-duran-rifugio-carestiato.js?v=bfc71377f454",
+        "arco-sentiero-dell-olivo": "data/trail-details/arco-sentiero-dell-olivo.js?v=066641687831",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1140,6 +1141,7 @@
     "storo-castagneti-di-darzo": "dolomites",
     "ledro-land-art-pur": "dolomites",
     "zoldo-passo-duran-rifugio-carestiato": "dolomites",
+    "arco-sentiero-dell-olivo": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2026,6 +2028,7 @@
     "storo-castagneti-di-darzo": "castagneti-di-darzo-storo",
     "ledro-land-art-pur": "ledro-land-art-pur",
     "zoldo-passo-duran-rifugio-carestiato": "passo-duran-rifugio-carestiato",
+    "arco-sentiero-dell-olivo": "sentiero-dell-olivo-arco",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2665,6 +2668,7 @@
     "castagneti-di-darzo-storo": "storo-castagneti-di-darzo",
     "ledro-land-art-pur": "ledro-land-art-pur",
     "passo-duran-rifugio-carestiato": "zoldo-passo-duran-rifugio-carestiato",
+    "sentiero-dell-olivo-arco": "arco-sentiero-dell-olivo",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

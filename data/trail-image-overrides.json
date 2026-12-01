@@ -513,6 +513,23 @@
       }
     },
     {
+      "id": "arco-sentiero-dell-olivo",
+      "approvedReviewId": "mapillary-arco-sentiero-dell-olivo-on-route",
+      "approvedAt": "2026-12-01T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-arco-sentiero-dell-olivo.jpg",
+        "heroImage": "images/trails/trentino-arco-sentiero-dell-olivo.jpg",
+        "imageAlt": "A gravel path runs past a low dry-stone wall and a signpost, between grassy olive groves and a pale scree slope with autumn trees, in low sunshine",
+        "imageCredit": "The path through the olive groves of Arco, below the Coste di Baone",
+        "imageCreditText": "The path through the olive groves of Arco, below the Coste di Baone by mich74",
+        "imageCreator": "mich74",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=7208102252575590",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "ascona-locarno-foroglio-calnegia-foroglio",
       "approvedReviewId": "commons-ascona-locarno-foroglio-calnegia-foroglio-on-route",
       "approvedAt": "2026-11-28T20:00:00.000Z",

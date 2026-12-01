@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "arco-sentiero-dell-olivo",
+  "distanceKm": 7.1,
+  "ascentM": 300,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 93
+    },
+    {
+      "km": 0.5,
+      "elev": 107
+    },
+    {
+      "km": 1.1,
+      "elev": 183
+    },
+    {
+      "km": 1.6,
+      "elev": 250
+    },
+    {
+      "km": 2.2,
+      "elev": 205
+    },
+    {
+      "km": 2.7,
+      "elev": 197
+    },
+    {
+      "km": 3.3,
+      "elev": 237
+    },
+    {
+      "km": 3.8,
+      "elev": 193
+    },
+    {
+      "km": 4.4,
+      "elev": 117
+    },
+    {
+      "km": 4.9,
+      "elev": 187
+    },
+    {
+      "km": 5.4,
+      "elev": 148
+    },
+    {
+      "km": 6,
+      "elev": 159
+    },
+    {
+      "km": 6.5,
+      "elev": 107
+    },
+    {
+      "km": 7,
+      "elev": 96
+    },
+    {
+      "km": 7.1,
+      "elev": 93
+    }
+  ]
+}
