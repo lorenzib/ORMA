@@ -391,8 +391,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 650 and 648 with three more CAI Sampierdarena loops: Portofino
     // Vetta, Paraggi and Portofino, Monte Giarolo from Volpara in Val
     // Borbera, and the Cascata del Serpente and Forte Geremia from Masone.
-    expect(catalogue).toHaveLength(650);
-    expect(currentSiteTrails(catalogue)).toHaveLength(648);
+    // Then 651 and 649 with the Sentiero dell’Olivo through the olive
+    // groves of Arco.
+    expect(catalogue).toHaveLength(651);
+    expect(currentSiteTrails(catalogue)).toHaveLength(649);
   });
 
   test('requires the artwork the public trail page needs',()=>{
