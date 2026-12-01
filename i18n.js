@@ -4292,9 +4292,11 @@
   // ---- Static HTML translation ----------------------------------------------
   // Comparable text: markup, spacing and curly/straight apostrophes ignored.
   function plainText(html){
-    const box = document.createElement('div');
+    // A <template> parses without running anything (no image loads, no
+    // handlers), unlike a detached <div>.
+    const box = document.createElement('template');
     box.innerHTML = html;
-    return (box.textContent || '').replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim();
+    return (box.content.textContent || '').replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim();
   }
 
   function applyTranslations(){
