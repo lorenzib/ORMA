@@ -24,7 +24,11 @@ for region in $regions; do
   extract="$(node -p "require('$HERE/build-hiking-routes').REGIONS['$region'].extract")"
   pbf="$WORK/$region.osm.pbf"
   if [ ! -s "$pbf" ]; then
-    curl -fsSL --retry 3 -A "ORMA hiking route tiles (github.com/lorenzib/ORMA)" \
+    # --retry alone skips "failed to connect", which is how Geofabrik's
+    # blips arrive: the 23 Nov build died on one at the first byte (#1599).
+    # --retry-all-errors covers it, and the delay gives the mirror a minute.
+    curl -fsSL --retry 6 --retry-all-errors --retry-delay 20 --connect-timeout 30 \
+      -A "ORMA hiking route tiles (github.com/lorenzib/ORMA)" \
       -o "$pbf" "https://download.geofabrik.de/$extract-latest.osm.pbf"
   fi
   osmium extract --bbox "$bbox" --strategy complete_ways "$pbf" -o "$WORK/$region-area.osm.pbf" --overwrite
