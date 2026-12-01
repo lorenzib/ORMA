@@ -32,7 +32,7 @@ describe('shared map quality profile', () => {
     pages.forEach(([page, mapScript]) => {
       const html = read(page);
       if(page === 'trail.html'){
-        expect(html).toContain('trail-app.bundle.js?v=20261201-10');
+        expect(html).toContain('trail-app.bundle.js?v=20261201-20');
         expect(html).not.toContain('<script src="map-runtime.js');
         return;
       }
