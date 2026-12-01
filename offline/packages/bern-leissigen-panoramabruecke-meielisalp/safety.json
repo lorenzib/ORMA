@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bern-leissigen-panoramabruecke-meielisalp",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 300,
+    "highestPointM": 831,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 34
+  },
+  "trailhead": {
+    "lat": 46.654996,
+    "lng": 7.774869,
+    "label": "Leissigen railway station on the south shore of Lake Thun, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Panoramabrücke is a 140 m suspension bridge about 60 m above the Spissibach gorge: it sways a little, and some dogs need time and a calm voice to cross.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "The walk starts at a station: keep your dog on a lead on the platform and while crossing the railway and the main road.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Leissigen suspension bridge and Meielisalp loop": "Anello del ponte sospeso di Leissigen e della Meielisalp",
+    "Leissigen railway station on the south shore of Lake Thun, the published start": "La stazione ferroviaria di Leissigen sulla riva sud del lago di Thun, la partenza ufficiale",
+    "The Panoramabrücke is a 140 m suspension bridge about 60 m above the Spissibach gorge: it sways a little, and some dogs need time and a calm voice to cross.": "La Panoramabrücke è un ponte sospeso di 140 m a circa 60 m sopra la gola dello Spissibach: oscilla un po’, e alcuni cani hanno bisogno di tempo e di una voce calma per attraversarlo.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "The walk starts at a station: keep your dog on a lead on the platform and while crossing the railway and the main road.": "Il percorso parte da una stazione: tieni il cane al guinzaglio sul marciapiede e quando attraversi la ferrovia e la strada principale."
+  }
+}

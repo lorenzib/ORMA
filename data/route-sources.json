@@ -4826,6 +4826,86 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-01T17:00:00.000Z"
     },
+    "bern-leissigen-panoramabruecke-meielisalp": {
+      "url": "https://www.outdooractive.com/it/r/15669374",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Volare sopra il Lago di Thun",
+      "quote": "Distanza 4,8 km · Durata 1:48 h · Salita 300 m · Discesa 300 m · Facile · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "bern-gsteig-chastalet": {
+      "url": "https://www.outdooractive.com/it/r/8878208",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Giro di Chastalet",
+      "quote": "Distanza 6,6 km · Durata 2:30 h · Salita 440 m · Discesa 440 m · Media · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "bern-interlaken-harder-kulm": {
+      "url": "https://www.outdooractive.com/it/r/23429685",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Interlaken Ost - Harder Kulm",
+      "quote": "Distanza 4,1 km · Durata 2:30 h · Salita 758 m · Discesa 1 m · T2, Media · “il sentiero segue l’Aare fino alla stazione a valle della Harderbahn e attraverso la foresta di Bleiki in molte svolte, alcune molto ripide”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "bern-wimmis-oey-maerzenbecher": {
+      "url": "https://www.outdooractive.com/it/r/37772583",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Durchs Jahr wandern - Bucaneve di marzo vicino a Wimmis",
+      "quote": "Distanza 7,0 km · Durata 2:10 h · Salita 300 m · Discesa 250 m · Facile · “Dalla stazione di Wimmis si segue il sentiero escursionistico in direzione Bächlen/Diemtigen”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "bern-zweisimmen-burgenweg": {
+      "url": "https://www.outdooractive.com/it/r/8970096",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Percorso dei castelli Zweisimmen",
+      "quote": "Distanza 9,4 km · Durata 2:45 h · Salita 200 m · Facile · Percorso ad anello · “Zweisimmen - Mannenberg - Grubenwald - Laubegg - Obegg - Zweisimmen”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "bern-adelboden-buetschi-hahnenmoos": {
+      "url": "https://www.outdooractive.com/it/r/57926346",
+      "publisher": "Tourismus Adelboden-Lenk-Kandersteg (on Outdooractive)",
+      "name": "Bergläger – Bütschi – Hahnenmoos",
+      "quote": "Distanza 7,3 km · Durata 2:40 h · Salita 615 m · Discesa 150 m · Media · “Dopo due ore si apre infine l’orizzonte al valico tra Adelboden e la Lenk”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "bern-gasterntal-selden-gandboedeli": {
+      "url": "https://www.outdooractive.com/it/r/803622340",
+      "publisher": "Tourismus Adelboden-Lenk-Kandersteg (on Outdooractive)",
+      "name": "Percorso ad anello Selden - Gandbödeli",
+      "quote": "Distanza 5,4 km · Durata 1:50 h · Salita 185 m · Discesa 184 m · Facile · “Semplice percorso ad anello a Gandbödeli lungo il fiume impetuoso Kander.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "liguria-portofino-vetta-paraggi-loop": {
+      "url": "https://www.outdooractive.com/it/r/801722744",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "Portofino Vetta - Mulini-Paraggi-Portofino Mare-Base zero-Portofino Vetta",
+      "quote": "Distanza 14 km · Durata 5:15 h · Salita 620 m · Discesa 620 m · Punto più alto 473 m · Punto più basso 12 m · Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "val-borbera-monte-giarolo": {
+      "url": "https://www.outdooractive.com/it/r/801944978",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "Volpara - Rifugio Piani di San Lorenzo - M.te Giarolo - Volpara",
+      "quote": "Distanza 11,5 km · Durata 4:15 h · Salita 704 m · Discesa 702 m · Punto più alto 1.472 m · Punto più basso 865 m · Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "liguria-masone-forte-geremia": {
+      "url": "https://www.outdooractive.com/it/r/802672849",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "Masone - Cascata del Serpente - Forte Geremia - Cappelletta - Masone",
+      "quote": "Distanza 10,3 km · Durata 3:25 h · Salita 398 m · Discesa 410 m · Punto più alto 803 m · Punto più basso 395 m · Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
     "arco-sentiero-dell-olivo": {
       "url": "https://www.outdooractive.com/it/r/805823235",
       "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
