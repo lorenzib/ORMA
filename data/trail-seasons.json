@@ -3673,6 +3673,18 @@
         "highPoint": 652
       }
     },
+    "ledro-land-art-pur": {
+      "highPoint": 763,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 763
+      }
+    },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
       "highPoint": 1180,
       "snow": {
@@ -3707,6 +3719,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 628
+      }
+    },
+    "levico-strada-dei-pescatori": {
+      "highPoint": 495,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 495
       }
     },
     "liguria-arenzano-aguetta-lago-tina": {
@@ -3803,6 +3827,18 @@
           "url": "https://www.outdooractive.com/it/r/305297915",
           "accessedAt": "2026-11-28"
         }
+      }
+    },
+    "madruzzo-roggia-di-calavino": {
+      "highPoint": 397,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 397
       }
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
@@ -7409,6 +7445,30 @@
         }
       }
     },
+    "riva-bastione-santa-maria-maddalena": {
+      "highPoint": 298,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 298
+      }
+    },
+    "rovereto-camminando-nella-pace": {
+      "highPoint": 362,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 362
+      }
+    },
     "santa-maddalena": {
       "highPoint": 1352,
       "snow": {
@@ -7893,6 +7953,18 @@
         "highPoint": 841
       }
     },
+    "storo-castagneti-di-darzo": {
+      "highPoint": 654,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 654
+      }
+    },
     "talucco-ecomuseo-carbonaie": {
       "highPoint": 1095,
       "recommended": {
@@ -7915,6 +7987,30 @@
           "url": "https://www.outdooractive.com/it/r/804474829",
           "accessedAt": "2026-11-19"
         }
+      }
+    },
+    "tenna-anello-del-colle": {
+      "highPoint": 596,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 596
+      }
+    },
+    "tenno-lago-di-tenno-canale": {
+      "highPoint": 617,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 617
       }
     },
     "traversella-le-miniere": {
@@ -9997,6 +10093,30 @@
           "url": "https://www.outdooractive.com/it/r/804596740",
           "accessedAt": "2026-11-07"
         }
+      }
+    },
+    "veneto-tre-croci-bertagnoli-passo-laghetto": {
+      "highPoint": 1526,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1526
+      }
+    },
+    "veneto-tre-croci-marana-passo-della-porta": {
+      "highPoint": 1501,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1501
       }
     },
     "vermenagna-bric-berciassa": {

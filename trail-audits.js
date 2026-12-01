@@ -79848,6 +79848,664 @@
       startPoint: { lat: 44.176848, lng: 7.385866, label: "San Giacomo di Entracque, just past the park’s hikers’ refuge, the published start (paid parking in summer)" },
       desc: "A climb on an old dirt road from San Giacomo di Entracque up the Vallone della Barra to the Piano del Praiet and the Rifugio Soria Ellena below Monte Gelas, and back the same way: 13.8 km, about 5 h measured by ORMA."
     },
+    'veneto-tre-croci-marana-passo-della-porta': {
+      // Hand audit: 30 November 2026, verified on arrival (Veneto, Outdooractive official publishers screen of 30 November 2026 (batch 1); one way on CAI’s page, walked there and back, owner rule of 12 November 2026).
+      // the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive: “CATENA TRE CROCI sentiero CAI 203”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as CAI gives the path one way only.
+      // Communes: Crespadoro (start and most of the walk) and Recoaro Terme (around Malga Casoline). No park; Veneto Natura 2000 rules add no dog rule. Roads: none; about 0.9 km of forest track, the rest CAI path. OSM marks most of the path T2 (mountain_hiking): caution line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Marana – Malga Casoline – Passo della Porta (Crespadoro and Recoaro Terme, Piccole Dolomiti)",
+      distance: 8.4,
+      elevation: 669,
+      hours: '4.6',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI Vicenza publishes this path one way on Outdooractive, from Marana to the Passo della Porta (4.2 km, 634 m up and 35 m down, 2 h 06), and gives no return. ORMA walks it there and back on the same path: 8.4 km with 669 m up and 669 m down (the published up and down added). The time, about 4 h 35, is measured by ORMA (DIN 33466), not CAI’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Marana, above Crespadoro, where CAI path 202 begins, the start CAI Vicenza gives.",
+        "sequence": "Follow path 202 for about 10 minutes to the junction at signpost 31, and take the left branch, path 203, leaving path 202 on the right. The path crosses the south-west slopes of Monte Marana and Monte Campetto through the woods, passes close to Malga Casoline (1,236 m, with a corner stone carved 1894), crosses path 214 coming up from Campodalbero in a beech wood and reaches the Passo della Porta (1,531 m), where it meets path 202 again. Come back the same way.",
+        "switches": "Path 202 from Marana for about 10 minutes; left on path 203 at signpost 31; past Malga Casoline; across path 214 in the beech wood; up to the Passo della Porta; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Vicenza, CATENA TRE CROCI sentiero CAI 203 (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/58434731",
+            "authority": "CAI Sezione di Vicenza",
+            "tag": "CAI section",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "CAI path 203 on a late-autumn morning, on the walk (Gianfranco Graizzaro on Wikimedia Commons, CC BY-SA 4.0), 18 November 2017, 3 m from the line.",
+        route: "Official one-way walk of 4.2 km from Marana (Crespadoro), where CAI path 202 begins, as the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Marana, take CAI path 202 for about 10 minutes, then CAI path 203 to the left at signpost 31, all the way to the Passo della Porta, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.9 (OSM nodes 1426800771, 10816009999).",
+        elevation: "Official one way: 4.2 km, 634 m up and 35 m down, 2 h 06 (CAI Vicenza on Outdooractive). There and back on the same path: 8.4 km, 669 m up and 669 m down, between about 915 m at Marana and 1,531 m at the Passo della Porta; about 4 h 35 measured by ORMA (DIN 33466), since CAI times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Vicenza on Outdooractive, “CATENA TRE CROCI sentiero CAI 203” (its tour page, with figures and line)",
+          "Comuni di Crespadoro and Recoaro Terme: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Piccole Dolomiti lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is a mountain path (T2) with stony, uneven stretches: wear proper shoes and watch your dog’s paws","It is a steady climb of about 630 m to the pass: allow the whole day’s light for the return in autumn","Cows may graze around Malga Casoline in summer: keep your dog close and give the herd room"],
+      terrainType: "CAI mountain path and short forest track",
+      shadeDescription: "Mostly shaded: about four fifths is in beech and mixed woods; the slopes near Malga Casoline and the pass are open.",
+      terrainDescription: "A diagonal climb across the south-west slopes of Monte Marana and Monte Campetto in the Catena delle Tre Croci, above the upper Valle del Chiampo: a woodland CAI path past the old Malga Casoline to the Passo della Porta on the ridge.",
+      waterDescription: "OSM marks a spring right on the path, with its water only conditionally drinkable, and there is no hut on the way: bring water and a bowl for your dog.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and on a lead near grazing cows and other walkers.",
+      tips: "Start at Marana, above Crespadoro: 4.2 km and 634 m of climb one way to the Passo della Porta, as CAI Vicenza lists, and the same way back, about 4 h 35 in all by ORMA’s estimate. CAI’s Pasubio–Carega booklet and the red and white waymarks numbered 203 show the way.",
+      sourceLinks: [
+        { label: "CAI Vicenza on Outdooractive, CATENA TRE CROCI sentiero CAI 203", url: "https://www.outdooractive.com/it/r/58434731" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.644022, lng: 11.216096, label: "Marana (Crespadoro), where CAI path 202 begins, the published start" },
+      desc: "A woodland CAI path from Marana above Crespadoro, across the slopes of Monte Marana and Monte Campetto past Malga Casoline, up to the Passo della Porta on the Tre Croci ridge, and back the same way. CAI lists 4.2 km one way; there and back it is 8.4 km, about 4 h 35."
+    },
+    'veneto-tre-croci-bertagnoli-passo-laghetto': {
+      // Hand audit: 30 November 2026, verified on arrival (Veneto, Outdooractive official publishers screen of 30 November 2026 (batch 1); one way on CAI’s page, walked there and back, owner rule of 12 November 2026).
+      // the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive: “CATENA TRE CROCI sentiero CAI 204”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as CAI gives the path one way only.
+      // Commune: Crespadoro. No park; Veneto Natura 2000 rules add no dog rule. Roads: 110 m of Via La Piatta, a quiet lane, at the start; the rest CAI path. OSM marks most of the path T2 (mountain_hiking): caution line.
+      // The stored line follows the board’s own line, 97% and 100%.
+      area: "Rifugio Bertagnoli (La Piatta) – Malga Laghetto – Passo Laghetto (Crespadoro, Piccole Dolomiti)",
+      distance: 4.6,
+      elevation: 518,
+      hours: '3.3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI Vicenza publishes this path one way on Outdooractive, from the Rifugio Bertagnoli to the Passo Laghetto (2.3 km, 418 m up and 100 m down, 1 h 30), and gives no return. ORMA walks it there and back on the same path: 4.6 km with 518 m up and 518 m down (the published up and down added). The time, about 3 h 20, is measured by ORMA (DIN 33466), not CAI’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Bertagnoli (1,250 m) at La Piatta, above Campodalbero (Crespadoro), the start CAI Vicenza gives.",
+        "sequence": "Take the path heading south-west that starts opposite the La Piatta environmental education centre, by the little chapel of the Madonna, and go down to cross the Chiampo stream (1,110 m). From the valley floor climb south-west through the woods to Malga Laghetto di Sotto (1,296 m), where path 209 comes up from Casarola di Durlo. There turn north-west and climb in wide zigzags past Malga Laghetto di Sopra (1,419 m) and a spring to the Passo Laghetto (1,528 m), where path 204 meets path 205. Come back the same way.",
+        "switches": "Path opposite the La Piatta centre, down across the Chiampo stream; up through the woods to Malga Laghetto di Sotto (path 209 joins); north-west in zigzags past Malga Laghetto di Sopra and the spring to the Passo Laghetto; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Vicenza, CATENA TRE CROCI sentiero CAI 204 (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/58434781",
+            "authority": "CAI Sezione di Vicenza",
+            "tag": "CAI section",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel of the Madonna at La Piatta, at the start of the walk (Gianfranco Graizzaro on Wikimedia Commons, CC BY-SA 4.0), 22 August 2015, 30 m from the line.",
+        route: "Official one-way walk of 2.3 km from The Rifugio Bertagnoli at La Piatta (Crespadoro), as the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 4.2 km, with 97% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Rifugio Bertagnoli, follow CAI path 204 across the Chiampo stream and up past the Malghe Laghetto to the Passo Laghetto, where it meets path 205, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 0.4 (OSM nodes 2313351358, 2315234241, 3716128215, 2315234205).",
+        elevation: "Official one way: 2.3 km, 418 m up and 100 m down, 1 h 30 (CAI Vicenza on Outdooractive). There and back on the same path: 4.6 km, 518 m up and 518 m down, between 1,110 m at the Chiampo stream and 1,528 m at the Passo Laghetto; about 3 h 20 measured by ORMA (DIN 33466), since CAI times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Vicenza on Outdooractive, “CATENA TRE CROCI sentiero CAI 204” (its tour page, with figures and line)",
+          "Comune di Crespadoro: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Piccole Dolomiti lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is a mountain path (T2) with steep, uneven zigzags: wear proper shoes and watch your dog’s paws","The path crosses the young Chiampo stream near the start: after heavy rain the crossing can be wet and slippery","Cows may graze around the Malghe Laghetto in summer: keep your dog close and give the herd room"],
+      terrainType: "CAI mountain path in the woods",
+      shadeDescription: "Shaded almost all the way, in beech and fir woods; the pastures at the Malghe Laghetto and the pass are open.",
+      terrainDescription: "A short, steep climb up the south-east side of the upper Valle del Chiampo, in the Catena delle Tre Croci: down across the Chiampo stream from La Piatta, then up through beech and fir woods past the two Malghe Laghetto to the Passo Laghetto.",
+      waterDescription: "At La Piatta, by the start, OSM marks a drinking fountain (the Fontanella nel tronco), and the Rifugio Bertagnoli serves food and drink when it is open. CAI notes a spring above Malga Laghetto di Sopra; it is not marked as drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and on a lead near grazing cows and other walkers.",
+      tips: "Start at the Rifugio Bertagnoli at La Piatta: 2.3 km and 418 m of climb one way to the Passo Laghetto, 1 h 30 as CAI Vicenza lists, and the same way back, about 3 h 20 in all by ORMA’s estimate. From the pass, path 205 goes on to the Passo della Scagina.",
+      sourceLinks: [
+        { label: "CAI Vicenza on Outdooractive, CATENA TRE CROCI sentiero CAI 204", url: "https://www.outdooractive.com/it/r/58434781" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.673128, lng: 11.165119, label: "The Rifugio Bertagnoli at La Piatta (Crespadoro), the published start" },
+      desc: "A short, steep CAI path from the Rifugio Bertagnoli at La Piatta, above Crespadoro, across the young Chiampo stream and up through the woods past the Malghe Laghetto to the Passo Laghetto, and back the same way. CAI lists 2.3 km one way; there and back it is 4.6 km, about 3 h 20."
+    },
+    'riva-bastione-santa-maria-maddalena': {
+      // Hand audit: 30 November 2026, verified on arrival (Trentino batch 1, tourist-board walks on Outdooractive).
+      // Garda Trentino on Outdooractive: “Bastione - S. Maria Maddalena - Foci San Giacomo”, drawn on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Riva del Garda (Regolamento di Polizia urbana, Art. 28: a lead of at most 1.5 m in urban areas and places open to the public). No park, reserve or Natura 2000 site. Roads: Via Monte Oro, a secondary road, 150 m on the line (Viale Canella runs beside it for 270 m, under 300 m); village lanes 34%. Grade T2 on the page; OSM marks about 90 m of the woodland path and steps as mountain_hiking (T2): caution line. The board’s directions go out to the Bastione and back to the fork (sideTrips). High point 269 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Riva del Garda – Bastione – Santa Maria Maddalena – Foci di San Giacomo",
+      distance: 4.3,
+      elevation: 215,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Riva del Garda, as Garda Trentino publishes it (4.3 km, 215 m up, 219 m down, 1:30 h). The short spur to the Bastione is walked out and back to the fork, as the board’s directions say.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the foot of the paved path up to the Bastione in Riva del Garda; Garda Trentino suggests parking by the old hospital in Via Rosmini or in one of the town’s paid car parks.",
+        "sequence": "Climb the paved path signed for the Bastione, SAT path 404. At the fork at about 245 m, go left to the Bastione, the sixteenth-century tower above the town, then come back to the fork. Follow the dirt road signed for Campi and Rifugio Pernici, SAT path 402. After about 600 m take the turn for Foci/San Giacomo; 100 m on is the chapel of Santa Maria Maddalena. Carry on along the level path to a clearing with a noticeboard, go down the stepped path to the Foci di San Giacomo, and walk back into Riva del Garda along Via Ardaro.",
+        "switches": "Paved path SAT 404 towards the Bastione; left at the fork at 245 m to the Bastione and back; dirt road SAT 402 signed Campi and Rifugio Pernici; after 600 m the turn for Foci/San Giacomo; chapel of Santa Maria Maddalena; level path to the clearing with a noticeboard; steps down to the Foci di San Giacomo; Via Ardaro back into Riva.",
+        "sources": [
+          {
+            "label": "Garda Trentino, Bastione - S. Maria Maddalena - Foci San Giacomo (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/45392850",
+            "authority": "Garda Trentino",
+            "tag": "tourist board",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A leaf-strewn stretch of the path above Riva del Garda in autumn (mich74 on Mapillary, CC BY-SA 4.0), 15 November 2018, 6 m from the line.",
+        route: "Official loop of 4.3 km from The foot of the paved path to the Bastione in Riva del Garda, as Garda Trentino on Outdooractive publishes it; the stored line is drawn on 45 OSM ways along the published line, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the foot of the paved path in Riva del Garda, SAT 404 up to the fork below the Bastione (left to the Bastione and back), then SAT 402 towards Campi and Rifugio Pernici as far as the turn for Foci/San Giacomo, past the chapel of Santa Maria Maddalena and down the steps to the Foci di San Giacomo, and Via Ardaro back into Riva.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 1.9 (OSM nodes 318610389, 7881411798, 8357697465, 568459976).",
+        elevation: "Official: 4.3 km, 215 m up, 219 m down, 1:30 h, T2, between 82 m in Riva and 269 m at Santa Maria Maddalena (Garda Trentino on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Garda Trentino, “Bastione - S. Maria Maddalena - Foci San Giacomo” (Outdooractive tour 45392850, with figures, directions and line)",
+          "Comune di Riva del Garda, Regolamento di Polizia urbana, Art. 28 “Cani”: dogs must always be on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 56,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Garda Trentino grades the walk T2, and about 90 m of the woodland path and its steps is a mountain path (T2): wear proper shoes and take the steps slowly with your dog","The stepped path down to the Foci di San Giacomo is steep and slippery when wet: take it slowly with your dog","About 150 m of the walk is on Via Monte Oro, a busier road at the edge of Riva: keep your dog close"],
+      terrainType: "Paved path, dirt road and woodland path with steps",
+      shadeDescription: "Shaded in the holm-oak wood round Santa Maria Maddalena; open on the paved climb to the Bastione and on the lanes back into Riva.",
+      terrainDescription: "A short loop above Riva del Garda: up the paved old path to the Bastione, the round tower that looks over the town and the lake, along a quiet dirt road and a woodland path through holm oaks to the little chapel of Santa Maria Maddalena with what is left of its portico and hermitage, then down a stepped path to the Foci di San Giacomo, where the Albola stream comes down towards the lake, and back through the edge of town.",
+      waterDescription: "OSM maps drinking fountains at the start in Riva, among them an old wash-house, and more along the way: at about km 1.9 and between km 2.6 and 3.2 on the way down into town. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Riva del Garda’s police regulation requires one in urban areas and places open to the public.",
+      tips: "Park by the old hospital in Via Rosmini or in one of Riva’s paid car parks, as Garda Trentino suggests: 4.3 km with 215 m of climb in about 1:30 h. In summer go early or late, as the climb to the Bastione is in the sun.",
+      sourceLinks: [
+        { label: "Garda Trentino, Bastione - S. Maria Maddalena - Foci San Giacomo (Outdooractive)", url: "https://www.outdooractive.com/it/r/45392850" },
+        { label: "Comune di Riva del Garda, Regolamento di Polizia urbana (PDF), Art. 28", url: "https://www.comune.rivadelgarda.tn.it/content/download/20713/472542/file/Regolamento_di_Polizia_urbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.2,"note":"Out to the Bastione, the sixteenth-century tower above Riva, and back to the fork, as the board’s directions say (“Ritornare al bivio”)."}],
+      startPoint: { lat: 45.885953, lng: 10.837909, label: "The foot of the paved path to the Bastione in Riva del Garda, the published start" },
+      desc: "A short loop above Riva del Garda: up to the Bastione for the view over the town and the lake, through the holm oaks to the old hermitage chapel of Santa Maria Maddalena and down steps to the Foci di San Giacomo. 4.3 km, 1:30 h as Garda Trentino lists."
+    },
+    'rovereto-camminando-nella-pace': {
+      // Hand audit: 30 November 2026, verified on arrival (Trentino batch 1, tourist-board walks on Outdooractive).
+      // APT Rovereto Vallagarina Monte Baldo on Outdooractive: “Camminando nella Pace - sentiero dei Premi Nobel per la Pace”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Rovereto. Dog rule: the town requires a lead; L’Adige reports the town police’s fines for dogs off the lead (the regulation’s article number was not found online). Natura 2000: 4 of 27 samples in ZSC IT3120114 Monte Zugna; Trentino’s conservation measures (DGP 2378/2010 and 632/2013) set no dog rule. Roads: lanes 30%, no main roads. High point 359 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Castel Dante – Colle di Miravalle – Campana dei Caduti (Rovereto)",
+      distance: 1.6,
+      elevation: 83,
+      hours: '0.58',
+      routeShape: 'loop',
+      routeShapeNote: "A small loop from the Castel Dante ossuary, as APT Rovereto Vallagarina Monte Baldo publishes it: 1.6 km, 83 m up and down, 0:35 h.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the north side of the Castel Dante ossuary car park above Rovereto, where a wayside shrine and two noticeboards mark the path, with a white-and-red sign for the Campana dei Caduti and “Camminando nella Pace”.",
+        "sequence": "Climb the path up the slope of the Colle di Miravalle, first through a cleared area, then over a few limestone steps, after which the path levels out. It enters the wood below two overgrown rock faces, passes an old lime kiln and comes out on the square in front of the Campana dei Caduti visitor centre. To go back, walk north from the bell’s car park towards the road from Rovereto; after about 100 m a noticeboard on the left marks the way down to the ossuary. Follow the dirt road down through the wood, round two hairpins and a wide right-hand bend; at the fork turn left onto a small dirt path that comes out on Via Madonna del Monte, and go straight on to the ossuary.",
+        "switches": "Path from the north side of the Castel Dante car park; up the Colle di Miravalle over limestone steps; through the wood past the lime kiln to the Campana dei Caduti; north from the bell’s car park, 100 m to the noticeboard on the left; dirt road down, two hairpins and a right-hand bend; left at the fork onto the small path; Via Madonna del Monte straight on to the ossuary.",
+        "sources": [
+          {
+            "label": "APT Rovereto Vallagarina Monte Baldo, Camminando nella Pace - sentiero dei Premi Nobel per la Pace (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/804511141",
+            "authority": "APT Rovereto Vallagarina Monte Baldo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The woodland path up the Colle di Miravalle (zonta72 on Mapillary, CC BY-SA 4.0), 18 September 2016, 8 m from the line.",
+        route: "Official loop of 1.6 km from The Castel Dante ossuary car park above Rovereto, as APT Rovereto Vallagarina Monte Baldo on Outdooractive publishes it; the stored line is drawn on 7 OSM ways along the published line, 1.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Castel Dante ossuary car park, the path signed Campana dei Caduti and “Camminando nella Pace” up the Colle di Miravalle to the Campana Maria Dolens; back by the dirt road that starts 100 m north of the bell’s car park, left at the fork onto the small path, and Via Madonna del Monte to the ossuary.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.2 (OSM nodes 13197905089).",
+        elevation: "Official: 1.6 km, 83 m up and down, 0:35 h, Facile, between 276 m and 359 m (APT Rovereto Vallagarina Monte Baldo on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Rovereto Vallagarina Monte Baldo, “Camminando nella Pace - sentiero dei Premi Nobel per la Pace” (Outdooractive tour 804511141, with figures, directions and line)",
+          "Comune di Rovereto: dogs must be kept on a lead; L’Adige reports the town police’s checks and fines for dogs without a lead (the article of the town’s police regulation was not found online)",
+          "Natura 2000: part of the line is in the special area of conservation IT3120114 Monte Zugna; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 97,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Limestone steps and stony stretches on the climb: watch your footing when they are wet","The way back ends on Via Madonna del Monte, the road up to the ossuary: keep your dog close on the road"],
+      terrainType: "Woodland path and dirt road",
+      shadeDescription: "Mostly in the wood; open at the start by the ossuary and on the square by the bell.",
+      terrainDescription: "A short walk of remembrance above Rovereto: from the First World War ossuary of Castel Dante up through the wood on the Colle di Miravalle, past panels on Gandhi, Mandela, Martin Luther King and other Nobel Peace Prize winners, to the Campana dei Caduti, the great bell that rings every evening for the fallen of all wars, and back down a dirt road through the wood.",
+      waterDescription: "OSM maps a drinking fountain at about km 0.2. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead: Rovereto requires one, and its town police fine owners whose dogs are off the lead.",
+      tips: "Start at the Castel Dante ossuary car park above Rovereto: 1.6 km and 83 m of climb, about 35 minutes as the tourist board lists. The bell rings 100 times every evening at dusk.",
+      sourceLinks: [
+        { label: "APT Rovereto Vallagarina Monte Baldo, Camminando nella Pace - sentiero dei Premi Nobel per la Pace (Outdooractive)", url: "https://www.outdooractive.com/it/r/804511141" },
+        { label: "L’Adige: Rovereto, fines for dogs without a lead", url: "https://www.ladige.it/territori/rovereto/cani-fioccano-le-multe-per-i-guinzagli-mancanti-quasi-1700-interventi-dei-vigili-urbani-apbz9h9w" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.872597, lng: 11.035657, label: "The Castel Dante ossuary car park above Rovereto, the published start" },
+      desc: "A short loop above Rovereto from the Castel Dante war ossuary through the wood to the Campana dei Caduti, the peace bell, along panels on the Nobel Peace Prize winners. 1.6 km, about 35 minutes."
+    },
+    'madruzzo-roggia-di-calavino': {
+      // Hand audit: 30 November 2026, verified on arrival (Trentino batch 1, tourist-board walks on Outdooractive).
+      // Garda Trentino on Outdooractive: “La Roggia di Calavino”, drawn on 30 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Madruzzo (Calavino); no restrictive dog rule. The line touches the ZSC IT3120055 / Riserva Lago di Toblino at 1 of 64 samples and the Rete di Riserve Basso Sarca at 6 of 64; neither sets a dog rule on the path. Roads: lanes 36%, no main roads (the car park is on the SS45bis). Grade T2 on the page; OSM marks no T2 on the line (the gorge path is sac_scale hiking, about 1 km with rock and steps): caution line from the page’s grade. Lollipop: the stem along the fish farm is walked out and back. High point 404 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Stretta – Gola dei Canevai – Calavino (Madruzzo)",
+      distance: 3.8,
+      elevation: 160,
+      hours: '1.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from La Stretta below Calavino, as Garda Trentino publishes it (3.8 km, 160 m up and down, 1:15 h): the path along the fish farm is walked out and back, and the loop goes up the gorge and back down through the vineyards.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park in the free car park along the SS45bis by the restaurant “Il Giardino delle Spezie” at La Stretta, below Calavino, as Garda Trentino suggests; the path starts behind the car park.",
+        "sequence": "Take the path behind the car park along the fish farm to the signs for the Roggia di Calavino, then climb the narrow Canevai gorge between the Dosfolòn and the Casai, beside the stream’s waterfalls, up to Calavino. From the church of Santi Mauro, Grato e Giocondo at Corgnon, go down through the Nosiola vineyards back to the fish farm at La Stretta, and along it to the car park.",
+        "switches": "Path behind the car park along the fish farm; signs for the Roggia di Calavino; up the Canevai gorge beside the waterfalls to Calavino; church of Santi Mauro, Grato e Giocondo at Corgnon; down through the Nosiola vineyards to the fish farm at La Stretta; back along the fish farm to the car park.",
+        "sources": [
+          {
+            "label": "Garda Trentino, La Roggia di Calavino (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/65866798",
+            "authority": "Garda Trentino",
+            "tag": "tourist board",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The gravel path on the walk at Calavino, in spring (giocomai on Mapillary, CC BY-SA 4.0), 11 May 2024, 5 m from the line.",
+        route: "Official loop of 3.8 km from The free car park on the SS45bis by the Giardino delle Spezie restaurant at La Stretta, below Calavino, as Garda Trentino on Outdooractive publishes it; the stored line is drawn on 30 OSM ways along the published line, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at La Stretta on the SS45bis, the path past the fish farm and up the gorge signed Roggia di Calavino to Calavino, then from the church at Corgnon down through the vineyards back to the fish farm and the car park.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.5, km 1.5, km 1.9 (OSM nodes 2107595145, 5550969325, 891702019).",
+        elevation: "Official: 3.8 km, 160 m up and down, 1:15 h, T2, between 247 m and 404 m (Garda Trentino on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Garda Trentino, “La Roggia di Calavino” (Outdooractive tour 65866798, with figures, directions and line)",
+          "Comune di Madruzzo: no police or animal regulation with a dog rule for Calavino is published; the reserve and Natura 2000 site the line touches at La Stretta set no dog rule on the path",
+          "OpenStreetMap ways along the board’s line (30 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Garda Trentino grades the walk T2: the gorge path, about 1 km of narrow path over rock and steps, needs proper shoes and sure feet, for you and your dog","The path climbs beside waterfalls in a narrow gorge: wet rock and steps can be slippery, so keep your dog close","The car park is on the SS45bis, a busy main road: keep your dog in the car until you are ready to walk away from the road"],
+      terrainType: "Gorge path, farm track and village lanes",
+      shadeDescription: "Shaded and cool in the gorge; open on the lanes of Calavino and in the vineyards on the way down.",
+      terrainDescription: "A short loop through the gorge of the Roggia di Calavino, the stream that has shaped the village for centuries: up the narrow Canevai gorge between the Dosfolòn and the Casai, opened to walkers at the end of the 1990s, beside a chain of waterfalls to Calavino, and back down through the Nosiola vineyards to the fish farm at La Stretta.",
+      waterDescription: "OSM maps drinking fountains in Calavino at about km 1.5 and km 1.9, halfway round. The stream runs beside the path up the gorge.",
+      dogNotes: "The gorge path is narrow and wet in places: keep your dog close on the steps and by the waterfalls. The stream gives water on the climb.",
+      tips: "Park at La Stretta on the SS45bis below Calavino, by the Giardino delle Spezie: 3.8 km and 160 m of climb in about 1:15 h. The waterfalls are at their best in spring.",
+      sourceLinks: [
+        { label: "Garda Trentino, La Roggia di Calavino (Outdooractive)", url: "https://www.outdooractive.com/it/r/65866798" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.058292, lng: 10.981058, label: "The free car park on the SS45bis by the Giardino delle Spezie restaurant at La Stretta, below Calavino, the published start" },
+      desc: "A short loop up the gorge of the Roggia di Calavino beside its waterfalls to the village of Calavino, and back through the Nosiola vineyards. 3.8 km, 1:15 h as Garda Trentino lists."
+    },
+    'levico-strada-dei-pescatori': {
+      // Hand audit: 30 November 2026, verified on arrival (Trentino batch 1, tourist-board walks on Outdooractive).
+      // APT Valsugana e Lagorai on Outdooractive: “Passeggiata - Strada dei pescatori al Lago di Levico”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // There and back the same way: the board’s own line goes out along the shore and back, and its 4.5 km already includes the way back (no doubling). The page’s “si può poi proseguire” round the lake is an onward option, not a variant. Commune: Levico Terme (Regolamento di polizia urbana 2026, Art. 32 c.2 a: a lead of at most 1.5 m in urban areas and places open to the public). No park or Natura 2000 site. Roads: lanes 6%, no main roads. High point 465 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parco Segantini – Strada dei Pescatori (Lago di Levico)",
+      distance: 4.5,
+      elevation: 25,
+      hours: '1',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way along the lakeshore, as the board publishes and draws it (4.5 km, 25 m up and 27 m down, 1:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the free beach in the Parco Segantini on the shore of Lake Levico, below Levico Terme, the board’s start.",
+        "sequence": "Follow the gravel Strada dei Pescatori along the shore on the mountain side of the lake, past benches and fitness panels, to the narrowest point of the lake. Come back the same way to the Parco Segantini.",
+        "switches": "Parco Segantini beach; Strada dei Pescatori along the mountain-side shore to the narrowest point of the lake; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Passeggiata - Strada dei pescatori al Lago di Levico (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/13133707",
+            "authority": "APT Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Lake Levico from the bathing jetty at the start of the walk (marcuscalabresus on Mapillary, CC BY-SA 4.0), 7 October 2023, 8 m from the line.",
+        route: "Official 4.5 km there and back from the Parco Segantini beach on Lake Levico, as APT Valsugana e Lagorai publishes it on Outdooractive; its own line goes out along the shore and back the same way, and the stored line is drawn on the OSM ways along it, out and back.",
+        routeNumbers: "No route number: the lakeside Strada dei Pescatori from the Parco Segantini to the narrowest point of Lake Levico, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.9 (OSM nodes 1418092600, 12691485733).",
+        elevation: "Official: 4.5 km there and back, 25 m up, 27 m down, 1:00 h, Facile, between 439 m and 465 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Passeggiata - Strada dei pescatori al Lago di Levico” (Outdooractive tour 13133707, with figures, directions and line)",
+          "Comune di Levico Terme, Regolamento di polizia urbana (DCC 23 of 18 June 2026), Art. 32 “Cani”, c. 2 a: dogs must always be on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks; c. 4: dogs on a lead may use public areas, parks and beaches",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The path gets very slippery during and after rain, as the board warns: keep away from its edge above the water"],
+      terrainType: "Level gravel lakeside path",
+      shadeDescription: "Partly shaded by the trees along the shore; open by the beach at the start.",
+      terrainDescription: "An easy, level walk on the old fishermen’s path along the wooded mountain-side shore of Lake Levico, with benches for a rest, panels with simple exercises and changing green reflections on the water, out to the narrowest point of the lake and back.",
+      waterDescription: "OSM maps drinking water at the start by the Parco Segantini beach and at about km 0.9. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Levico Terme’s police regulation requires one in urban areas and places open to the public, beaches and parks included.",
+      tips: "Start at the free beach in the Parco Segantini: 4.5 km there and back, almost flat, about 1 h as the board lists. The path is fine all year, also with a pushchair.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Passeggiata - Strada dei pescatori al Lago di Levico (Outdooractive)", url: "https://www.outdooractive.com/it/r/13133707" },
+        { label: "Comune di Levico Terme, Regolamento di polizia urbana 2026 (PDF), Art. 32", url: "https://www.comune.levico-terme.tn.it/content/download/1657/40714/file/20-RegolamentoPoliziaUrbana-2026.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.012374, lng: 11.287955, label: "The free beach at the Parco Segantini on Lake Levico, the published start" },
+      desc: "An easy, level lakeside walk on the Strada dei Pescatori along the shore of Lake Levico, from the Parco Segantini beach to the narrowest point of the lake and back. 4.5 km, about 1 h."
+    },
+    'tenna-anello-del-colle': {
+      // Hand audit: 30 November 2026, verified on arrival (Trentino batch 1, tourist-board walks on Outdooractive).
+      // APT Valsugana e Lagorai on Outdooractive: “Passeggiata - ANELLO DEL COLLE DI TENNA”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Tenna; no restrictive dog rule. No park, reserve or Natura 2000 site. Roads: lanes 25%, no main roads. Grade E (Media) on the page; no T2 on the line. The board’s line goes 85 m out along a dead-end path near the start and back (sideTrips). High point 607 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Brenta – San Valentino – Forte di Tenna (Tenna)",
+      distance: 4.2,
+      elevation: 146,
+      hours: '1.25',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from località Brenta, as APT Valsugana e Lagorai publishes it (4.2 km, 146 m up, 147 m down, 1:15 h); its line makes one short out-and-back on a dead-end path near the start.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at località Brenta, below the village of Tenna on the hill between Lakes Levico and Caldonazzo, the board’s start.",
+        "sequence": "From Brenta take the dirt road on the right that climbs gently up the hill through terraced vineyards to the little wood on the east ridge of the hill. Follow the road on to the medieval chapel of San Valentino, with views over both lakes in places, then on towards Tenna to the restored Forte di Tenna. Walk into the centre of the village, take Via al Lago and after a few metres turn left onto a farm lane that leads back to the start.",
+        "switches": "Dirt road on the right from Brenta, up through the vineyards; wood on the east ridge; chapel of San Valentino; on towards Tenna to the Forte di Tenna; village centre, Via al Lago, then left onto the farm lane back to Brenta.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Passeggiata - ANELLO DEL COLLE DI TENNA (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/13063972",
+            "authority": "APT Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Lake Levico and Levico Terme from the Colle di Tenna (Slaunger on Wikimedia Commons, CC BY-SA 3.0), 16 July 2013, 13 m from the line.",
+        route: "Official loop of 4.2 km from Località Brenta below Tenna, as APT Valsugana e Lagorai on Outdooractive publishes it; the stored line is drawn on 21 OSM ways along the published line, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From località Brenta, the dirt road up through the vineyards to the chapel of San Valentino and the Forte di Tenna, through the centre of Tenna to Via al Lago, and left on the farm lane back to Brenta.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 2.3, km 2.6, km 2.6 (OSM nodes 4585114914, 8401804637, 7749858320, 6587068002).",
+        elevation: "Official: 4.2 km, 146 m up, 147 m down, 1:15 h, Media (E), between 460 m and 607 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Passeggiata - ANELLO DEL COLLE DI TENNA” (Outdooractive tour 13063972, with figures, directions and line)",
+          "Comune di Tenna: no police or animal regulation with a dog rule is published; no park, reserve or Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 43,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk back goes through the lanes of Tenna, about a quarter of the walk: keep your dog close for local traffic"],
+      terrainType: "Dirt road and farm lanes",
+      shadeDescription: "Mostly open among the vineyards and orchards, with shade in the little wood on the ridge.",
+      terrainDescription: "A gentle loop on the south side of the Colle di Tenna, the hill between Lakes Levico and Caldonazzo: up a dirt road through terraced vineyards and orchards to the medieval chapel of San Valentino, with views over both lakes, on to the restored Forte di Tenna, a First World War fort that watched the road up to the Lavarone and Vezzena plateaus, and back through the village.",
+      waterDescription: "OSM maps drinking water at the start at Brenta and several fountains in Tenna, between about km 2.3 and km 2.8. Bring a bowl for your dog.",
+      dogNotes: "Vineyards and orchards line the road: keep your dog out of the rows.",
+      tips: "Start at località Brenta below Tenna: 4.2 km and 146 m of climb in about 1:15 h. The board notes you can also start in the square at Tenna, in either direction.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Passeggiata - ANELLO DEL COLLE DI TENNA (Outdooractive)", url: "https://www.outdooractive.com/it/r/13063972" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.92,"note":"An 85 m dead-end path walked out and back, as the board’s own line does."}],
+      startPoint: { lat: 46.005893, lng: 11.272878, label: "Località Brenta below Tenna, the published start" },
+      desc: "A gentle loop on the Colle di Tenna, through vineyards to the chapel of San Valentino and the Forte di Tenna, with views over Lakes Levico and Caldonazzo. 4.2 km, 1:15 h as the tourist board lists."
+    },
+    'tenno-lago-di-tenno-canale': {
+      // Hand audit: 30 November 2026, verified on arrival (Trentino batch 1, tourist-board walks on Outdooractive).
+      // Garda Trentino on Outdooractive: “Dal lago di Tenno a Canale, una passeggiata nel verde”, drawn on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Tenno (Regolamento di polizia urbana, DCC 37 of 8 October 2026, Art. 28: a lead of at most 1.5 m in urban areas and places open to the public). In the UNESCO biosphere reserve Alpi Ledrensi e Judicaria, which sets no dog rule. Roads: lanes 14%, no main roads. The board’s directions walk the road to Canale back to the fork at Frioc (sideTrips). High point 616 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lago di Tenno – Canale (Tenno)",
+      distance: 4.5,
+      elevation: 60,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop round the Lago di Tenno with an out-and-back to Canale, as Garda Trentino publishes it (4.5 km, 60 m up and down, 1:30 h): from Canale the way back follows the same road to the fork at Frioc.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the paid car park at the Lago di Tenno, about 12 km from Riva del Garda, as Garda Trentino describes.",
+        "sequence": "Go down the steps towards the beach and take the path on the left, which runs all the way round the lake. Near the little island, climb up to the kiosk (open in summer, with toilets) and carry on behind it to the dirt road. Keep right to the next fork, then go left following the signs for the village of Canale, which you soon reach. For the way back, return along the same road to the last fork, at località Frioc, go straight on there towards località Mattoni and back to the start.",
+        "switches": "Steps down towards the beach; path on the left round the lake; up to the kiosk by the island; dirt road, keep right; left at the next fork, signed Canale; the same road back to the fork at Frioc; straight on towards Mattoni to the car park.",
+        "sources": [
+          {
+            "label": "Garda Trentino, Dal lago di Tenno a Canale, una passeggiata nel verde (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/10496474",
+            "authority": "Garda Trentino",
+            "tag": "tourist board",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The turquoise Lago di Tenno from the lakeshore path (uwekoch on Mapillary, CC BY-SA 4.0), 14 July 2019, 3 m from the line.",
+        route: "Official loop of 4.5 km from The paid car park at the Lago di Tenno, as Garda Trentino on Outdooractive publishes it; the stored line is drawn on 33 OSM ways along the published line, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at the Lago di Tenno, the lakeshore path round the lake, the dirt road behind the kiosk and the road signed Canale to the village; back the same way to the fork at Frioc, then straight on via Mattoni to the car park.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 1.2, km 2.7 (OSM nodes 299945560, 301505012, 6202092423, 467693886).",
+        elevation: "Official: 4.5 km, 60 m up and down, 1:30 h, T1, between 571 m at Canale and 616 m at the lake (Garda Trentino on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Garda Trentino, “Dal lago di Tenno a Canale, una passeggiata nel verde” (Outdooractive tour 10496474, with figures, directions and line)",
+          "Comune di Tenno, Regolamento di Polizia urbana (DCC 37 of 8 October 2026), Art. 28 “Cani”: dogs must always be on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 26,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The lakeshore path has steps and roots, and the lake is busy with bathers in summer: keep your dog close"],
+      terrainType: "Lakeshore path, dirt road and village lanes",
+      shadeDescription: "Partly shaded by the trees round the lake and on the way to Canale; open on the beaches and in the village.",
+      terrainDescription: "An easy walk round the Lago di Tenno, whose water turns from turquoise to emerald green with the seasons, and through the woods to Canale, a medieval village of stone houses and arches among the most beautiful in Italy, with its Casa degli Artisti and a small museum of old farm tools, and back.",
+      waterDescription: "OSM maps drinking water at the car park by the lake, at about km 1.2 and in Canale, around km 2.7 to 2.9. The kiosk by the island is open in summer.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Tenno’s police regulation requires one in urban areas and places open to the public.",
+      tips: "Park at the paid car park at the Lago di Tenno: 4.5 km and 60 m of climb in about 1:30 h. In August Canale holds its Rustico Medioevo festival; in summer the lake is busy, so go early.",
+      sourceLinks: [
+        { label: "Garda Trentino, Dal lago di Tenno a Canale, una passeggiata nel verde (Outdooractive)", url: "https://www.outdooractive.com/it/r/10496474" },
+        { label: "Comune di Tenno, Regolamento di polizia urbana (PDF), Art. 28", url: "https://www.comune.tenno.tn.it/content/download/2687/37862/file/REGOLAMENTO_POLIZIA_URBANA_F.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.93,"note":"Out to the village of Canale and back along the same road to the fork at località Frioc, as the board’s directions say (“si ripercorre la stessa strada fino all’ultimo bivio”)."}],
+      startPoint: { lat: 45.935562, lng: 10.812396, label: "The paid car park at the Lago di Tenno, the published start" },
+      desc: "An easy walk round the turquoise Lago di Tenno and through the woods to the medieval village of Canale, and back. 4.5 km, 1:30 h as Garda Trentino lists."
+    },
+    'storo-castagneti-di-darzo': {
+      // Hand audit: 30 November 2026, verified on arrival (Trentino batch 1, tourist-board walks on Outdooractive).
+      // Madonna di Campiglio Azienda per il Turismo on Outdooractive: “I castagneti di Darzo (strada dei borei) e l’oro giallo di Storo”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Storo (Darzo); no restrictive dog rule. Protected areas: the Chiese river park (parco fluviale) at 51 of 121 samples and ZSC IT3120120 Bassa Valle del Chiese at 1 of 121; neither sets a dog rule on the path. Roads: the SS237 del Caffaro is crossed and followed in pieces, 250 m in all, the longest run 190 m (under 300 m); lanes 22%; the rest track and cycle path. High point 621 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Darzo – Strada dei Borei – Faserno (Storo)",
+      distance: 8.3,
+      elevation: 245,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Darzo sports ground, as Madonna di Campiglio APT publishes it: 8.3 km, 245 m up and down, 2:30 h.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the sports ground at Darzo, in the lower Valle del Chiese, the board’s start.",
+        "sequence": "Walk north and take Via delle Pozze, staying on it as far as the SS237 del Caffaro. Cross the road with care and walk up through the lanes of Darzo towards the mountain until you are beside the Rio Carbonare; follow it upstream to the bridge where the Strada dei Borei begins. Follow the Strada dei Borei through the chestnut woods, past the monumental chestnut of Villò di Sotto, to the hamlet of Faserno. Carry on towards Storo, through the underpass, to the Cà Rossa crossroads. Cross the bridge in front, turn right at once onto the cycle path, and stay on it until you see the start on the far bank of the Chiese, reached over the bridge a little further on.",
+        "switches": "Via delle Pozze north to the SS237; across the road and up through the lanes of Darzo; along the Rio Carbonare to the bridge; Strada dei Borei through the chestnut woods past the Villò di Sotto chestnut; Faserno; towards Storo through the underpass to the Cà Rossa crossroads; over the bridge, right onto the cycle path along the Chiese; over the bridge to the start.",
+        "sources": [
+          {
+            "label": "Madonna di Campiglio Azienda per il Turismo, I castagneti di Darzo (strada dei borei) e l’oro giallo di Storo (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/805956478",
+            "authority": "Madonna di Campiglio Azienda per il Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The track through the chestnut woods above Darzo, in autumn (zonta72 on Mapillary, CC BY-SA 4.0), 10 October 2015, 7 m from the line.",
+        route: "Official loop of 8.3 km from The car park by the Darzo sports ground, as Madonna di Campiglio Azienda per il Turismo on Outdooractive publishes it; the stored line is drawn on 41 OSM ways along the published line, 8.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Darzo sports ground, Via delle Pozze to the SS237, through Darzo to the Rio Carbonare bridge, the Strada dei Borei to Faserno, the underpass to the Cà Rossa crossroads, and the cycle path along the Chiese back to the sports ground.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.7, km 0.8, km 0.8, km 0.8 (OSM nodes 13013680340, 755814031, 755814029, 2427821785).",
+        elevation: "Official: 8.3 km, 245 m up and down, 2:30 h, T1, between 377 m at the Darzo sports ground and 621 m in the chestnut woods (Madonna di Campiglio Azienda per il Turismo on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Madonna di Campiglio Azienda per il Turismo, “I castagneti di Darzo (strada dei borei) e l’oro giallo di Storo” (Outdooractive tour 805956478, with figures, directions and line)",
+          "Comune di Storo: no police or animal regulation with a dog rule is published; the Chiese river park and the Natura 2000 site IT3120120 set no dog rule on the path",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 24,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The walk crosses the SS237 del Caffaro, a main road, and runs beside it for about 190 m: keep your dog close and cross with care","The cycle path along the Chiese is shared with bikes: keep your dog to the side"],
+      terrainType: "Village lanes, chestnut-wood track and cycle path",
+      shadeDescription: "Shaded in the chestnut woods on the Strada dei Borei; open in the maize fields and on the cycle path by the river.",
+      terrainDescription: "A loop through the farmland of the lower Valle del Chiese: flat at the start and end, through the fields of Storo maize, the yellow gold ground for the famous polenta flour, and in the middle a gently rolling climb from Darzo to the Strada dei Borei, under the old chestnut groves of the Lodron counts, past the 19-metre monumental chestnut of Villò di Sotto, and back along the Chiese.",
+      waterDescription: "OSM maps fountains in Darzo between about km 0.7 and 1.4, near Faserno at about km 4.2 to 4.4, and at about km 5.6. Bring water for the cycle path back along the Chiese.",
+      dogNotes: "The maize fields and chestnut groves are farmed: keep your dog out of them, and to the side of the cycle path when bikes pass.",
+      tips: "Start at the car park by the Darzo sports ground: 8.3 km and 245 m of climb in about 2:30 h. In October the chestnuts are ripe; in Darzo, look for the big mural of the miners in Piazza XVI Reggimento Artiglieria.",
+      sourceLinks: [
+        { label: "Madonna di Campiglio Azienda per il Turismo, I castagneti di Darzo (strada dei borei) e l’oro giallo di Storo (Outdooractive)", url: "https://www.outdooractive.com/it/r/805956478" },
+        { label: "Natura 2000 viewer (EEA)", url: "https://natura2000.eea.europa.eu/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.836642, lng: 10.552423, label: "The car park by the Darzo sports ground, the published start" },
+      desc: "A loop through the maize fields of Storo and the chestnut woods of Darzo on the old Strada dei Borei, past a monumental chestnut tree, and back along the Chiese. 8.3 km, 2:30 h as the tourist board lists."
+    },
+    'ledro-land-art-pur': {
+      // Hand audit: 30 November 2026, verified on arrival (Trentino batch 1, tourist-board walks on Outdooractive).
+      // Garda Trentino on Outdooractive: “Alla scoperta di Ledro Land Art”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Ledro (Regolamento di Polizia Urbana of 3 February 2025, Art. 28: a lead of at most 1.5 m in urban areas and places open to the public). About two thirds of the line is in the Rete di Riserve Alpi Ledrensi, which sets no dog rule of its own. Roads: the way back is 680 m on an unclassified asphalt lane (lanes 29%); no main roads. The board’s line walks a short spur among the artworks and the lane to Malga Cita out and back (sideTrips). High point 760 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pur – Ledro Land Art – Malga Cita (Ledro)",
+      distance: 2.6,
+      elevation: 67,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "A small loop from the car park at Pur, as Garda Trentino publishes it (2.6 km, 67 m up and down, 1:00 h): the Land Art path out, the asphalt lane to Malga Cita and back, and the lane to the car park; its line walks a short spur among the artworks and the lane to Malga Cita out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the beginning of the Ledro Land Art path, reached from Molina di Ledro by the road to Pur, as Garda Trentino describes.",
+        "sequence": "Follow the Ledro Land Art path through the Pur pine wood beside the Assat stream, past the outdoor artworks made here each summer, with a short spur among them. At the end of the path you meet the asphalt lane: follow it to Malga Cita, with its picnic area, then walk back to the car park along the asphalt lane.",
+        "switches": "Ledro Land Art path from the car park through the Pur pine wood; short spur among the artworks; end of the path, onto the asphalt lane; Malga Cita; the asphalt lane back to the car park.",
+        "sources": [
+          {
+            "label": "Garda Trentino, Alla scoperta di Ledro Land Art (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/28721425",
+            "authority": "Garda Trentino",
+            "tag": "tourist board",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The meadow by the Ledro Land Art path, below the mountains of the Valle di Ledro (Bultro on Wikimedia Commons, CC BY-SA 4.0), 19 June 2022, 10 m from the line.",
+        route: "Official loop of 2.6 km from The car park at the start of the Ledro Land Art path at Pur, as Garda Trentino on Outdooractive publishes it; the stored line is drawn on 12 OSM ways along the published line, 2.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at Pur, the Ledro Land Art path through the pine wood to its end, the asphalt lane to Malga Cita, and the same lane back to the car park.",
+        mapPoints: "Start at the board’s start; drinking water at km 1, km 1, km 1.2 (OSM nodes 300010332, 12703095171, 4407329849).",
+        elevation: "Official: 2.6 km, 67 m up and down, 1:00 h, Facile, between 693 m and 760 m (Garda Trentino on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Garda Trentino, “Alla scoperta di Ledro Land Art” (Outdooractive tour 28721425, with figures, directions and line)",
+          "Comune di Ledro, Regolamento di Polizia urbana (of 3 February 2025), Art. 28 “Cani”: dogs must always be on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 23,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The way back is about 700 m on a quiet asphalt lane: keep your dog close for the odd car"],
+      terrainType: "Woodland path and quiet asphalt lane",
+      shadeDescription: "Partly shaded in the pine wood; open in the meadows and on the lane back.",
+      terrainDescription: "A short, easy walk through Ledro Land Art, an open-air art park in the pine wood of Pur beside the Assat stream, where artists make new site-specific works every summer: trees in love, stone cows, giant violins, hands rising from the ground, a wood of swings. On to the pastures of Malga Cita and back on a quiet lane.",
+      waterDescription: "OSM maps drinking water at about km 1 and km 1.2, on the way to Malga Cita. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Ledro’s police regulation requires one in urban areas and places open to the public. The artworks are fragile: keep your dog off them.",
+      tips: "Start at the car park at the beginning of the Land Art path above Pur: 2.6 km and 67 m of climb in about 1 h. Malga Cita has a picnic area with barbecues.",
+      sourceLinks: [
+        { label: "Garda Trentino, Alla scoperta di Ledro Land Art (Outdooractive)", url: "https://www.outdooractive.com/it/r/28721425" },
+        { label: "Comune di Ledro, Regolamento di Polizia Urbana (PDF), Art. 28", url: "https://www.comune.ledro.tn.it/content/download/2660/37254/file/Regolamento_di_Polizia_Urbana_03.02.2025.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.71,"note":"A short spur among the artworks of the Land Art path, walked out and back as the board’s own line does."},{"km":1.4,"note":"Out along the lane to Malga Cita and back to the end of the Land Art path, as the board’s directions say (“si raggiunge Malga Cita. Si ritorna al parcheggio seguendo la strada asfaltata”) and its line does."}],
+      startPoint: { lat: 45.863018, lng: 10.738134, label: "The car park at the start of the Ledro Land Art path at Pur, the published start" },
+      desc: "A short walk through Ledro Land Art, the open-air art park in the pine wood of Pur, to Malga Cita and back on a quiet lane. 2.6 km, about 1 h."
+    },
     'stenico-cascata-rio-bianco': {
       // Hand audit: 1 December 2026, verified on arrival (Trentino batch 2, board walks on Outdooractive).
       // Garda Trentino on Outdooractive: “La Cascata del Rio Bianco e il Bosco Arte Stenico”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
