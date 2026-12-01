@@ -659,13 +659,16 @@
     return salt;
   }
 
+  // A guest can save a map too (audit finding 12). Its marker names this
+  // phone's guest, not a person, so a later sign-in sees "on this phone".
+  const GUEST_OWNER = 'guest';
   async function ownerMarkerFor(user){
-    if(!(user && user.uid)) throw new Error(tr('offlinePanel.error.login', 'Log in to download this offline map.'));
+    const owner = user && user.uid ? user.uid : GUEST_OWNER;
     if(!(window.crypto && window.crypto.subtle && window.crypto.getRandomValues)){
       throw new Error(tr('offlinePanel.error.ownerMetadata', 'This browser cannot create private offline ownership metadata.'));
     }
     const input = new TextEncoder().encode(
-      `dolopaws-owner-v1:${deviceOwnerSalt()}:${user.uid}`
+      `dolopaws-owner-v1:${deviceOwnerSalt()}:${owner}`
     );
     return `v1:${await sha256(input)}`;
   }
@@ -775,6 +778,7 @@
 
   async function ownershipState(metadata, user){
     if(!(metadata && metadata.ownerMarker)) return 'legacy-owner-unknown';
+    if(metadata.ownerMarker === await ownerMarkerFor(null)) return 'this-phone-guest';
     if(!(user && user.uid)) return 'signed-out-owner-retained';
     return metadata.ownerMarker === await ownerMarkerFor(user)
       ? 'current-account'
@@ -786,6 +790,7 @@
       'current-account': tx('downloaded by this account'),
       'another-account': tx('downloaded by another account on this device'),
       'signed-out-owner-retained': tx('downloaded account retained on this device'),
+      'this-phone-guest': tx('downloaded on this phone'),
       'legacy-owner-unknown': tx('download owner not recorded'),
     };
     return labels[state] || labels['legacy-owner-unknown'];
@@ -1326,11 +1331,9 @@
         inspection.state === 'stale'
       ) && !updateAvailable && !failureMessage;
       if(failureMessage){
-        downloadButton.textContent = signedIn()
-          ? (manifest
-            ? tr('offlinePanel.action.retryUpdate', 'Retry update')
-            : tr('offlinePanel.action.retryDownload', 'Retry download'))
-          : tr('offlinePanel.action.loginRetry', 'Log in to retry');
+        downloadButton.textContent = manifest
+          ? tr('offlinePanel.action.retryUpdate', 'Retry update')
+          : tr('offlinePanel.action.retryDownload', 'Retry download');
         setStatus(
           `${failureMessage} ${
             manifest
@@ -1340,25 +1343,19 @@
           'failed'
         );
       }else if(removed){
-        downloadButton.textContent = signedIn()
-          ? tr('offlinePanel.action.downloadAgain', 'Download again')
-          : tr('offlinePanel.action.loginDownload', 'Log in to download');
+        downloadButton.textContent = tr('offlinePanel.action.downloadAgain', 'Download again');
         setStatus(tr('offlinePanel.removed', 'Removed from this device. No offline package remains.'), 'removed');
       }else if(inspection.state === 'failed'){
-        downloadButton.textContent = signedIn()
-          ? tr('downloads.action.repair', 'Repair download')
-          : tr('downloads.action.loginRepair', 'Log in to repair');
+        downloadButton.textContent = tr('downloads.action.repair', 'Repair download');
         setStatus(
           `${inspection.message || tr('offlinePanel.failed.verification', 'The stored package failed verification.')} ` +
           tr('offlinePanel.failed.recovery', 'It is not ready offline. Repair or remove it.'),
           'failed'
         );
       }else if(inspection.state === 'incomplete'){
-        downloadButton.textContent = signedIn()
-          ? (manifest
-            ? tr('downloads.action.restartUpdate', 'Restart update')
-            : tr('downloads.action.restartDownload', 'Restart download'))
-          : tr('offlinePanel.action.loginRetry', 'Log in to retry');
+        downloadButton.textContent = manifest
+          ? tr('downloads.action.restartUpdate', 'Restart update')
+          : tr('downloads.action.restartDownload', 'Restart download');
         setStatus(
           `${manifest
             ? tr('offlinePanel.interrupted.update', 'A previous update was interrupted.')
@@ -1370,9 +1367,7 @@
           'incomplete'
         );
       }else if(updateAvailable){
-        downloadButton.textContent = signedIn()
-          ? tr('offlinePanel.action.update', 'Update offline map')
-          : tr('downloads.action.loginUpdate', 'Log in to update');
+        downloadButton.textContent = tr('offlinePanel.action.update', 'Update offline map');
         setStatus(
           tr('offlinePanel.updateAvailable', 'Update available · current package {size} · downloaded {date} · {owner}. Your existing package remains usable offline.', {
             size:formatBytes(manifest.packageBytes),
@@ -1400,27 +1395,17 @@
           }),
           'ready'
         );
-      }else if(signedIn()){
+      }else{
+        // No account needed: a guest saves the map to this phone too.
         setStatus(
           `${tr('offlinePanel.notDownloaded.signedIn', 'Offline map not downloaded.')}${sameRouteNote(available)}`,
           'not-downloaded'
         );
         downloadButton.textContent = tr('offlinePanel.action.download', 'Download offline map');
-      }else{
-        setStatus(
-          `${tr('offlinePanel.notDownloaded.signedOut', 'Offline map not downloaded.')}${sameRouteNote(available)}`,
-          'not-downloaded'
-        );
-        downloadButton.textContent = tr('offlinePanel.action.loginDownload', 'Log in to download');
       }
     }
 
     async function download(){
-      if(!signedIn()){
-        if(window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('download');
-        else if(window.DoloPawsAuthUI) window.DoloPawsAuthUI.openLogin();
-        return;
-      }
       downloadButton.disabled = true;
       setStatus(tr('offlinePanel.download.preparing', 'Preparing a verified offline download…'), 'downloading');
       let failureMessage = null;
@@ -1432,7 +1417,7 @@
               current, total, resource:resource.label || resource.url,
             }), 'downloading');
           },
-          window.DoloPawsAuth.currentUser
+          window.DoloPawsAuth && window.DoloPawsAuth.currentUser
         );
         setStatus(
           tr('offlinePanel.download.verified', 'Verified {count} required resources.', {
