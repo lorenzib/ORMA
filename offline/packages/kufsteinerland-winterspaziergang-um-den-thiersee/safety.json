@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kufsteinerland-winterspaziergang-um-den-thiersee",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.2,
+    "ascentM": 6,
+    "highestPointM": 633,
+    "expectedDuration": "40 min",
+    "difficulty": "Easy",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 47.593487,
+    "lng": 12.121049,
+    "label": "Vorderthiersee, by the lake near the Raiffeisenbank car park (617 m)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog out of the bathing area in summer and close to the many walkers and children on the lakeside path.",
+    "In winter the lakeside path can be icy: watch your dog’s paws and your footing.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Around the Thiersee": "Passeggiata intorno al Thiersee",
+    "Vorderthiersee, by the lake near the Raiffeisenbank car park (617 m)": "Vorderthiersee, sul lago vicino al parcheggio della Raiffeisenbank (617 m)",
+    "Keep your dog out of the bathing area in summer and close to the many walkers and children on the lakeside path.": "D’estate tieni il cane fuori dalla zona balneare e vicino a te tra i molti escursionisti e bambini sul sentiero.",
+    "In winter the lakeside path can be icy: watch your dog’s paws and your footing.": "D’inverno il sentiero lungo la riva può essere ghiacciato: fai attenzione alle zampe del cane e a dove metti i piedi."
+  }
+}

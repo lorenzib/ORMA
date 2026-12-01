@@ -4969,6 +4969,30 @@
       "quote": "Tempo di andata: 2 ore 40 minuti · Tempo di ritorno: 2 ore 40 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.949 km · Dislivello: 239 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-01T22:00:00.000Z"
+    },
+    "kufsteinerland-winterspaziergang-um-den-thiersee": {
+      "url": "https://www.outdooractive.com/de/r/37867619",
+      "publisher": "Tourismusverband Kufsteinerland (on Outdooractive)",
+      "name": "Winterspaziergang um den Thiersee",
+      "quote": "Leicht · Strecke 2,2 km · Dauer 0:40 h · Aufstieg 6 hm · Abstieg 6 hm · “Der Start ist hier frei wählbar, da die schöne Runde einmal komplett um den Thiersee herum geht.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:30:00.000Z"
+    },
+    "wipptal-zum-obernbergersee": {
+      "url": "https://www.outdooractive.com/de/r/5931066",
+      "publisher": "Tourismusverband Wipptal (on Outdooractive)",
+      "name": "Zum Obernbergersee",
+      "quote": "Mittel · Strecke 2,8 km · Dauer 0:59 h · Aufstieg 193 hm · Abstieg 26 hm · “Leichte Wanderung … Unbedingt Jause mitnehmen - es gibt nur am Talboden die Möglichkeit der Einkehr - nicht am See.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:30:00.000Z"
+    },
+    "seefeld-wanderung-zur-haemmermoosalm": {
+      "url": "https://www.outdooractive.com/de/r/45212615",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "Wanderung zur Hämmermoosalm",
+      "quote": "Leicht · Strecke 4 km · Dauer 1:30 h · Aufstieg 180 hm · Abstieg 180 hm · “Leichte Wanderung ab Leutasch zur gemütlichen Hämmermoosalm (1.417 m) über einen breiten, allmählich ansteigenden Weg, ideal für Familien.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:30:00.000Z"
     }
   }
 }

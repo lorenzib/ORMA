@@ -405,8 +405,11 @@ describe('the existing-site verification boundary',()=>{
     // park: Manarola to the Sella del Monte Marvede on path 506 and the
     // AV5T ridge from the Colle del Telegrafo to Cigoletta (each one way on
     // the park's page, walked there and back).
-    expect(catalogue).toHaveLength(658);
-    expect(currentSiteTrails(catalogue)).toHaveLength(656);
+    // Then 661 and 659 with the first North Tyrol walks: around the
+    // Thiersee (Kufsteinerland), to the Obernberger See (Wipptal) and to
+    // the Hämmermoosalm (Region Seefeld).
+    expect(catalogue).toHaveLength(661);
+    expect(currentSiteTrails(catalogue)).toHaveLength(659);
   });
 
   test('requires the artwork the public trail page needs',()=>{
