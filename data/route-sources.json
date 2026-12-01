@@ -4801,6 +4801,30 @@
       "quote": "Facile · Distanza 5,3 km · Salita 237 m · Discesa 237 m · “si attraversano gli ampi pascoli di Casera Duràn (1744 m) … Infine si risale brevemente il Col dei Pass e si raggiunge il Rifugio (1834 m)”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T23:30:00.000Z"
+    },
+    "liguria-portofino-vetta-paraggi-loop": {
+      "url": "https://www.outdooractive.com/it/r/801722744",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "Portofino Vetta - Mulini-Paraggi-Portofino Mare-Base zero-Portofino Vetta",
+      "quote": "Distanza 14 km · Durata 5:15 h · Salita 620 m · Discesa 620 m · Punto più alto 473 m · Punto più basso 12 m · Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "val-borbera-monte-giarolo": {
+      "url": "https://www.outdooractive.com/it/r/801944978",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "Volpara - Rifugio Piani di San Lorenzo - M.te Giarolo - Volpara",
+      "quote": "Distanza 11,5 km · Durata 4:15 h · Salita 704 m · Discesa 702 m · Punto più alto 1.472 m · Punto più basso 865 m · Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "liguria-masone-forte-geremia": {
+      "url": "https://www.outdooractive.com/it/r/802672849",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "Masone - Cascata del Serpente - Forte Geremia - Cappelletta - Masone",
+      "quote": "Distanza 10,3 km · Durata 3:25 h · Salita 398 m · Discesa 410 m · Punto più alto 803 m · Punto più basso 395 m · Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
     }
   }
 }

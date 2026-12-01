@@ -4048,6 +4048,40 @@
       }
     },
     {
+      "id": "liguria-masone-forte-geremia",
+      "approvedReviewId": "commons-liguria-masone-forte-geremia-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-masone-view-to-the-sea.jpg",
+        "heroImage": "images/trails/liguria-masone-view-to-the-sea.jpg",
+        "imageAlt": "Rolling green wooded hills falling towards a calm hazy sea, with a single wind turbine and a small coastal town on the shore, under a pale evening sky",
+        "imageCredit": "The view over the wooded hills to the sea from the walk above Masone",
+        "imageCreditText": "The view over the wooded hills to the sea from the walk above Masone by Terensky",
+        "imageCreator": "Terensky",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vista_verso_il_mare_-_panoramio_(3).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-portofino-vetta-paraggi-loop",
+      "approvedReviewId": "mapillary-liguria-portofino-vetta-paraggi-loop-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-portofino-vetta-woodland-track.jpg",
+        "heroImage": "images/trails/liguria-portofino-vetta-woodland-track.jpg",
+        "imageAlt": "A wide earth track running through a sunny spring wood of slender trees, with fresh green grass on the bank above it",
+        "imageCredit": "The woodland track below Portofino Vetta, on the walk",
+        "imageCreditText": "The woodland track below Portofino Vetta, on the walk by poto",
+        "imageCreator": "poto",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=480659856696662",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lombardia-bergamo-colle-maresana",
       "approvedReviewId": "commons-lombardia-bergamo-colle-maresana-on-route",
       "approvedAt": "2026-11-19T12:00:00.000Z",
@@ -8864,6 +8898,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:BfZernezTotal.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "val-borbera-monte-giarolo",
+      "approvedReviewId": "commons-val-borbera-monte-giarolo-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/val-borbera-monte-giarolo.jpg",
+        "heroImage": "images/trails/val-borbera-monte-giarolo.jpg",
+        "imageAlt": "A rutted track climbing a bare, straw-coloured grassy dome to a small statue on the summit, beside a tall radio mast with white dishes, under a deep blue sky",
+        "imageCredit": "The last 200 m to the summit of Monte Giarolo and its statue of Christ, on the walk",
+        "imageCreditText": "The last 200 m to the summit of Monte Giarolo and its statue of Christ, on the walk by Terensky",
+        "imageCreator": "Terensky",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:200_metri_alla_cima_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },

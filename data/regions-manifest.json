@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:29:39.661Z",
+  "generatedAt": "2026-12-01T18:57:07.714Z",
   "regions": {
     "dolomites": {
       "trailCount": 390,
@@ -605,8 +605,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 37,
-      "trails": "data/regions/piedmont-trails.js?v=bf1bbb95a6e6",
+      "trailCount": 38,
+      "trails": "data/regions/piedmont-trails.js?v=388581e9da67",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -644,7 +644,8 @@
         "val-tanaro-monte-galero": "data/trail-details/val-tanaro-monte-galero.js?v=48b02549ce0a",
         "valle-gesso-colletto-della-lausa": "data/trail-details/valle-gesso-colletto-della-lausa.js?v=150db80fedfc",
         "vermenagna-colle-della-boaria": "data/trail-details/vermenagna-colle-della-boaria.js?v=93de71652a0e",
-        "valle-gesso-rifugio-soria-ellena": "data/trail-details/valle-gesso-rifugio-soria-ellena.js?v=22b7bfdd8dbf"
+        "valle-gesso-rifugio-soria-ellena": "data/trail-details/valle-gesso-rifugio-soria-ellena.js?v=22b7bfdd8dbf",
+        "val-borbera-monte-giarolo": "data/trail-details/val-borbera-monte-giarolo.js?v=f60c59da5d30"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -668,8 +669,8 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 7,
-      "trails": "data/regions/liguria-trails.js?v=d77c7ec162d8",
+      "trailCount": 9,
+      "trails": "data/regions/liguria-trails.js?v=f12ebf2d77eb",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=134b04a7a826",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=08a34b3a8311",
@@ -677,7 +678,9 @@
         "liguria-av-colle-di-nava-passo-di-prale": "data/trail-details/liguria-av-colle-di-nava-passo-di-prale.js?v=56d83c4a3972",
         "liguria-genova-righi-trensasco": "data/trail-details/liguria-genova-righi-trensasco.js?v=d70b626d6716",
         "liguria-arenzano-aguetta-lago-tina": "data/trail-details/liguria-arenzano-aguetta-lago-tina.js?v=35fb0a192522",
-        "liguria-beigua-foresta-deiva": "data/trail-details/liguria-beigua-foresta-deiva.js?v=bfb4c95929e2"
+        "liguria-beigua-foresta-deiva": "data/trail-details/liguria-beigua-foresta-deiva.js?v=bfb4c95929e2",
+        "liguria-portofino-vetta-paraggi-loop": "data/trail-details/liguria-portofino-vetta-paraggi-loop.js?v=b733ded8df21",
+        "liguria-masone-forte-geremia": "data/trail-details/liguria-masone-forte-geremia.js?v=26e55f26ade2"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -1330,6 +1333,7 @@
     "valle-gesso-colletto-della-lausa": "piedmont",
     "vermenagna-colle-della-boaria": "piedmont",
     "valle-gesso-rifugio-soria-ellena": "piedmont",
+    "val-borbera-monte-giarolo": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -1343,6 +1347,8 @@
     "liguria-genova-righi-trensasco": "liguria",
     "liguria-arenzano-aguetta-lago-tina": "liguria",
     "liguria-beigua-foresta-deiva": "liguria",
+    "liguria-portofino-vetta-paraggi-loop": "liguria",
+    "liguria-masone-forte-geremia": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -2026,6 +2032,9 @@
     "storo-castagneti-di-darzo": "castagneti-di-darzo-storo",
     "ledro-land-art-pur": "ledro-land-art-pur",
     "zoldo-passo-duran-rifugio-carestiato": "passo-duran-rifugio-carestiato",
+    "liguria-portofino-vetta-paraggi-loop": "portofino-vetta-paraggi-portofino-loop",
+    "val-borbera-monte-giarolo": "monte-giarolo-loop-from-volpara",
+    "liguria-masone-forte-geremia": "cascata-del-serpente-forte-geremia-loop-from-masone",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2665,6 +2674,9 @@
     "castagneti-di-darzo-storo": "storo-castagneti-di-darzo",
     "ledro-land-art-pur": "ledro-land-art-pur",
     "passo-duran-rifugio-carestiato": "zoldo-passo-duran-rifugio-carestiato",
+    "portofino-vetta-paraggi-portofino-loop": "liguria-portofino-vetta-paraggi-loop",
+    "monte-giarolo-loop-from-volpara": "val-borbera-monte-giarolo",
+    "cascata-del-serpente-forte-geremia-loop-from-masone": "liguria-masone-forte-geremia",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

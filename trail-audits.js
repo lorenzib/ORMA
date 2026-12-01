@@ -80572,6 +80572,209 @@
       ],
       startPoint: { lat: 46.324976, lng: 12.095872, label: "The car park at Passo Duran (1,601 m), the start the board gives" },
       desc: "An easy walk from Passo Duran along a gravel forest road across the Casera Duran pastures to the Rifugio Carestiato, under the walls of the Moiazza, and back the same way. 5.2 km, about 2 h 10."
+    },
+    'liguria-portofino-vetta-paraggi-loop': {
+      // Hand audit: 1 December 2026, verified on arrival (new-trail Liguria batch 3, CAI Sampierdarena Outdooractive tours (second pool)).
+      // the CAI Sezione di Sampierdarena on Outdooractive: “Portofino Vetta - Mulini-Paraggi-Portofino Mare-Base zero-Portofino Vetta”, drawn on 74 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Camogli (start), Santa Margherita Ligure and Portofino. The whole line is in the Parco Naturale Regionale di Portofino: dogs on a lead on the park’s trails (park rules of behaviour). Roads: 210 m on secondary roads in short pieces (Via Duca degli Abruzzi in Portofino, the crossing of the SP227 at Paraggi), about 1.6 km of lanes and village streets, the rest path, footway, steps and track. OSM sac_scale: 2.0 km of T2 (mountain_hiking), no T3 or harder: caution line. A lollipop: the Pietre Strette – Portofino Vetta stretch is walked twice (25%, as the page draws it). Owner, 1 Dec 2026: Riviera walks that climb the coastal hills are in scope. Photo: the woodland track below Portofino Vetta, Mapillary, 6 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Portofino Vetta – Gaixella – Pietre Strette – Crocetta – Mulino del Gassetta – Paraggi – Portofino – Base Zero – Pietre Strette (Camogli, Santa Margherita Ligure, Portofino)",
+      distance: 13.85,
+      elevation: 620,
+      hours: '5.25',
+      routeShape: 'loop',
+      routeShapeNote: "A lollipop from Portofino Vetta: the stretch to Pietre Strette is walked out and back, as the page draws it (14 km, 620 m of climb, 5:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Portofino Vetta (about 450 m), from the square of the Hotel Portofino Kulm, at the end of the road up from Ruta di Camogli, with a view over the Golfo Paradiso and the Tigullio.",
+        "sequence": "Take the park path towards the Gaixella, through a cool, damp mixed wood of holm oak, hop hornbeam and downy oak where the ground turns red on the conglomerate, and follow it through the shady Fogliacci area to Pietre Strette, the walkers’ crossroads at the heart of the park. Just past Pietre Strette the path keeps close to the main ridge: turn left for Portofino Mare. At the Crocetta, turn off for the Mulini and go down the Valle dell’Acqua Viva past the restored Mulino del Gassetta (park information point and refreshments), with views over the coast from Punta Pedale to the abbey on Punta Cervara and the Golfo del Tigullio, down to the bay of Paraggi. Cross the coast road and take the pedestrian path past Villa Beatrice and the junction for the Valle Niasca: it rises and falls gently through a green tunnel of holm oak, Aleppo pine, manna ash, hop hornbeam and chestnut, a few metres above the sea, to Portofino. From the harbour, climb back up to Base Zero and, with a last steep pull, to Pietre Strette; from there return the way you came to Portofino Vetta.",
+        "switches": "From Portofino Vetta on the path to the Gaixella and Pietre Strette; left for Portofino Mare just past Pietre Strette; at the Crocetta, down towards the Mulini past the Mulino del Gassetta to Paraggi; across the coast road and along the wooded pedestrian path to Portofino; up to Base Zero and Pietre Strette; back to Portofino Vetta the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Sampierdarena, Portofino Vetta - Mulini-Paraggi-Portofino Mare-Base zero-Portofino Vetta (route description, Outdooractive)",
+            "url": "https://www.outdooractive.com/it/r/801722744",
+            "authority": "CAI Sezione di Sampierdarena",
+            "tag": "CAI section",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The woodland track below Portofino Vetta, on the walk (poto on Mapillary, CC BY-SA 4.0), 10 April 2016, 6 m from the line.",
+        route: "CAI Sezione di Sampierdarena loop from Portofino Vetta, as it publishes it on Outdooractive (14 km, 620 m up and down, 5:15 h, Media); the stored line follows the page’s own track on OSM ways.",
+        routeNumbers: "From Portofino Vetta by the Gaixella to Pietre Strette, down by the Crocetta and the Mulini to Paraggi, along the coast path to Portofino and back up by Base Zero to Pietre Strette and Portofino Vetta, as the CAI Sezione di Sampierdarena describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI Sampierdarena’s 14 km loop, 620 m up and down, 5:15 h, Media, between 12 m and 473 m (Outdooractive tour 801722744). The stored line follows the page’s own track."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Sampierdarena, “Portofino Vetta - Mulini-Paraggi-Portofino Mare-Base zero-Portofino Vetta” (Outdooractive, tour 801722744)",
+          "The whole line is in the Parco Naturale Regionale di Portofino (OSM boundary, 27 of 27 sample points). The park asks walkers to keep dogs on a lead on all its trails (\"Tenere i cani al guinzaglio durante la percorrenza dei sentieri del Parco\"; Ente Parco di Portofino, rules of behaviour), with a €50 fine",
+          "OpenStreetMap ways along the board’s line (74 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 62,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The whole walk is in the Portofino park, which asks for dogs on a lead on all its trails","About 2 km is graded T2 (mountain path), with stone steps and rocky stretches on the way down to Paraggi and the steep climb from Portofino to Base Zero: take it slowly with older or short-legged dogs","Paraggi and Portofino are busy in summer and at weekends, and the walk crosses the coast road at Paraggi: keep your dog close","The sunny stretches above the sea get hot from late spring: in summer start early and carry plenty of water"],
+      terrainType: "Park paths, stone steps and a coastal footpath",
+      shadeDescription: "Mostly shaded: holm-oak and mixed woods on the north side of the promontory and on the coast path; the slopes above the sea are sunnier.",
+      terrainDescription: "A walk round the eastern half of the Portofino promontory, from the cool, ivy-covered woods below Portofino Vetta to the sea at Paraggi and Portofino and back. Paths and old stepped mule tracks lead past the mills of the Valle dell’Acqua Viva to the coast, then a gentle footpath winds through a green tunnel of Mediterranean wood above the bays.",
+      waterDescription: "There are fountains and cafés at Paraggi and Portofino, and the Mulino del Gassetta has a refreshment point; still, bring water and a bowl for your dog for the climbs.",
+      dogNotes: "The Portofino park asks for dogs on a lead on all its trails; keep your dog close in Paraggi and Portofino, which are busy.",
+      tips: "Start at Portofino Vetta above Camogli: 14 km with 620 m of climb, 5:15 h as CAI Sampierdarena lists. A good walk from autumn to spring; in summer start early, as the stretches above the sea get hot.",
+      sourceLinks: [
+        { label: "Outdooractive (CAI Sampierdarena): Portofino Vetta - Mulini-Paraggi-Portofino Mare-Base zero-Portofino Vetta", url: "https://www.outdooractive.com/it/r/801722744" },
+        { label: "Ente Parco di Portofino: rules of behaviour in the park (dogs on a lead on the trails)", url: "https://www.parcoportofino.it/enparprtfn/zf/index.php/servizi-aggiuntivi/index/index/idtesto/8" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 1.74, note: "Portofino Vetta to Pietre Strette on the way out, as the page’s directions and its own track go." },
+        { from: 12.07, to: 13.82, note: "Pietre Strette back to Portofino Vetta, the same path as the way out (“con ultimo strappo torniamo a Pietre Strette ed in fine a Portofino vetta”)." }
+      ],
+      startPoint: { lat: 44.335623, lng: 9.170679, label: "Portofino Vetta, the car park of the Hotel Portofino Kulm above Camogli, the published start" },
+      desc: "A loop from Portofino Vetta through the woods of the Portofino park down to the bay of Paraggi, along the coast path to Portofino and back up by Base Zero: 14 km, 5:15 h as CAI Sampierdarena lists."
+    },
+    'val-borbera-monte-giarolo': {
+      // Hand audit: 1 December 2026, verified on arrival (new-trail Liguria batch 3, CAI Sampierdarena Outdooractive tours (second pool)).
+      // the CAI Sezione di Sampierdarena on Outdooractive: “Volpara - Rifugio Piani di San Lorenzo - M.te Giarolo - Volpara”, drawn on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Albera Ligure (start, Volpara) and Cantalupo Ligure (the refuge), Val Borbera, province of Alessandria (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (OSM). Roads: about 1 km of lanes at Volpara and near the summit masts, the rest track and path; no tertiary or bigger road. OSM sac_scale: hiking or untagged only. A loop (0% walked twice). Above 1,400 m: out of season in winter. Photo: the summit of Monte Giarolo with its statue of Christ, Commons, 5 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Volpara – Rifugio Piani di San Lorenzo – Monte Giarolo – Monte Panà – Volpara (Albera Ligure, Cantalupo Ligure)",
+      distance: 11.53,
+      elevation: 704,
+      hours: '4.25',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Volpara over Monte Giarolo, as the page draws it (11.5 km, 704 m of climb, 4:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the large car park at Volpara (about 870 m), above Albera Ligure at the head of Val Borbera.",
+        "sequence": "Take the path that climbs gently from the car park to the junction signed for the Rifugio escursionistico Piani di San Lorenzo, and follow it to the refuge (1,101 m) on the north-west side of Monte Giarolo: a wide clearing of old terraced fields ringed by beech and fir woods, with a bar and a small dormitory. From the refuge, climb on to Monte Giarolo (1,473 m), a grassy dome between Val Borbera and Val Curone crowned by a statue of Christ and a cluster of radio masts, with a view, on clear days, over the Po plain, the Ligurian Sea and the distant arc of the Alps. Carry on along the ridge towards Monte Panà and, a little before it, take the path down on the right, which leads back to Volpara.",
+        "switches": "Gentle path from the Volpara car park; at the junction, towards the Rifugio Piani di San Lorenzo; up from the refuge to the summit of Monte Giarolo; along the ridge towards Monte Panà; right on the path down, shortly before Monte Panà, back to Volpara.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Sampierdarena, Volpara - Rifugio Piani di San Lorenzo - M.te Giarolo - Volpara (route description, Outdooractive)",
+            "url": "https://www.outdooractive.com/it/r/801944978",
+            "authority": "CAI Sezione di Sampierdarena",
+            "tag": "CAI section",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The last 200 m to the summit of Monte Giarolo and its statue of Christ, on the walk (Terensky on Wikimedia Commons, CC BY 3.0), 24 March 2011, 5 m from the line.",
+        route: "CAI Sezione di Sampierdarena loop from Volpara over Monte Giarolo, as it publishes it on Outdooractive (11.5 km, 704 m up, 4:15 h, Media); the stored line follows the page’s own track on OSM ways.",
+        routeNumbers: "From Volpara to the Rifugio Piani di San Lorenzo, up to Monte Giarolo and along the ridge towards Monte Panà, then down on the right back to Volpara, as the CAI Sezione di Sampierdarena describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI Sampierdarena’s 11.5 km loop, 704 m up, 4:15 h, Media, between 865 m and 1,472 m (Outdooractive tour 801944978). The stored line follows the page’s own track."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Sampierdarena, “Volpara - Rifugio Piani di San Lorenzo - M.te Giarolo - Volpara” (Outdooractive, tour 801944978)",
+          "No dog rule found online for the Comune di Albera Ligure and the Comune di Cantalupo Ligure, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (OSM protected areas at 20 points along the line, checked 1 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The grassy summit dome of Monte Giarolo is open and exposed to wind and sun, with no shade","Above 1,400 m: from late autumn to spring the summit can carry snow and ice","Cows may graze on the open meadows round the refuge and the summit in summer: keep your dog on a short lead when you pass them"],
+      terrainType: "Woodland paths and grassy ridges",
+      shadeDescription: "Mostly shaded: beech and fir woods up to the refuge and on the way down; the summit dome and the ridge are open.",
+      terrainDescription: "A walk to one of the last high tops of the Ligurian Apennines before the Po plain, at the head of Val Borbera. Paths climb through big beech and fir woods to the old terraced fields of the Piani di San Lorenzo, then up an open grassy dome with a view from the plain to the sea and the Alps.",
+      waterDescription: "The Rifugio Piani di San Lorenzo has a bar when it is open; otherwise there is no reliable water on the way. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a short lead near grazing cows on the meadows round the refuge and the summit.",
+      tips: "Start at Volpara above Albera Ligure, at the head of Val Borbera: 11.5 km with 704 m of climb, 4:15 h as CAI Sampierdarena lists. Best from late spring to autumn; check the Rifugio Piani di San Lorenzo’s opening days if you want a break there.",
+      sourceLinks: [
+        { label: "Outdooractive (CAI Sampierdarena): Volpara - Rifugio Piani di San Lorenzo - M.te Giarolo - Volpara", url: "https://www.outdooractive.com/it/r/801944978" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.714049, lng: 9.122637, label: "The large car park at Volpara, Albera Ligure, at the head of Val Borbera, the published start" },
+      desc: "A loop from Volpara through beech and fir woods to the Piani di San Lorenzo refuge and up the grassy dome of Monte Giarolo, with a view from the Po plain to the sea: 11.5 km, 4:15 h as CAI Sampierdarena lists."
+    },
+    'liguria-masone-forte-geremia': {
+      // Hand audit: 1 December 2026, verified on arrival (new-trail Liguria batch 3, CAI Sampierdarena Outdooractive tours (second pool)).
+      // the CAI Sezione di Sampierdarena on Outdooractive: “Masone - Cascata del Serpente - Forte Geremia - Cappelletta - Masone”, drawn on 42 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Masone (no commune dog rule found online: national rule). About a third of the line is in the Natura 2000 sites IT1331402 (ZSC) and IT1331578 (ZPS), outside the Parco del Beigua: no dog rule in the Ligurian conservation measures (DGR 537/2017). Roads: about 4.9 km of lanes (48%: Via Cascata del Serpente 1.6 km, Via Cappelletta 1.3 km and unnamed lanes; the page itself counts 46% tarmac), 150 m of Via Cappelletta (tertiary) and 80 m on the SP73 (Faiallo road): under half the walk and under 300 m of bigger roads. OSM sac_scale: 2.3 km of T2 (mountain_hiking), no T3 or harder: caution line. Two short out-and-backs, to the waterfall viewpoint (km 1.69) and up to Forte Geremia (km 6.14), as the page draws them (8% walked twice; sideTrips). Photo: the view to the sea above Masone, Commons, 14 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Masone – Via Cascata del Serpente – Cascata del Serpente – Forte Geremia – Cappelletta – Masone (Masone)",
+      distance: 10.25,
+      elevation: 398,
+      hours: '3.42',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Masone with two short out-and-backs, to the waterfall viewpoint and up to Forte Geremia, as the page draws it (10.3 km, 398 m of climb, 3:25 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the parish church in Masone (about 400 m), in the Valle Stura.",
+        "sequence": "Walk round behind the Casa di Riposo G.V.M. Macciò onto Via Cascata del Serpente and follow it towards the Cascata del Serpente: a gentle first stretch, then a short botanical path, leads to a viewpoint above the drop of the waterfall and its green pool. Go back a few metres, before the waterfall, and take the path waymarked with two empty yellow diamonds, which climbs in about an hour through lovely chestnut woods to Forte Geremia (806 m), a First World War fort owned by the commune, with a wide view towards Genoa and the sea (lunch at weekends by booking). From the fort, go down by an easy path to the old hamlet of Cappelletta, and follow its lane back down to Masone.",
+        "switches": "Behind the Casa di Riposo Macciò onto Via Cascata del Serpente; to the viewpoint over the waterfall and back a few metres; path with two empty yellow diamonds up to Forte Geremia; easy path down to Cappelletta; lane back to Masone.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Sampierdarena, Masone - Cascata del Serpente - Forte Geremia - Cappelletta - Masone (route description, Outdooractive)",
+            "url": "https://www.outdooractive.com/it/r/802672849",
+            "authority": "CAI Sezione di Sampierdarena",
+            "tag": "CAI section",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view over the wooded hills to the sea from the walk above Masone (Terensky on Wikimedia Commons, CC BY 3.0), 1 June 2014, 14 m from the line.",
+        route: "CAI Sezione di Sampierdarena loop from Masone, as it publishes it on Outdooractive (10.3 km, 398 m up, 3:25 h, Media); the stored line follows the page’s own track on OSM ways.",
+        routeNumbers: "From Masone along Via Cascata del Serpente to the waterfall viewpoint, on the path with two empty yellow diamonds up to Forte Geremia, then down to Cappelletta and back to Masone, as the CAI Sezione di Sampierdarena describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI Sampierdarena’s 10.3 km loop, 398 m up, 3:25 h, Media, between 395 m and 803 m (Outdooractive tour 802672849). The stored line follows the page’s own track."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Sampierdarena, “Masone - Cascata del Serpente - Forte Geremia - Cappelletta - Masone” (Outdooractive, tour 802672849)",
+          "No dog rule found online for the Comune di Masone, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "About a third of the line (the woods between the Cascata del Serpente and Forte Geremia) is in the Natura 2000 sites IT1331402 Beigua – Monte Dente – Gargassa – Pavaglione (ZSC) and IT1331578 Beigua – Turchino (ZPS), outside the Parco del Beigua; the Ligurian conservation measures (DGR 537/2017) set no dog rule",
+          "OpenStreetMap ways along the board’s line (42 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 52,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.3 km is graded T2 (mountain path), on the climb through the chestnut woods to Forte Geremia: take it slowly with older or short-legged dogs","Almost half the walk is on quiet tarmac lanes (Via Cascata del Serpente and the lane down from Cappelletta), with the odd car: keep your dog close","The viewpoint looks down a sheer drop over the Cascata del Serpente: keep your dog on a lead there"],
+      terrainType: "Quiet lanes, woodland paths and a fort road",
+      shadeDescription: "Half shaded: chestnut woods on the climb to Forte Geremia; the lanes and the fort are mostly open.",
+      terrainDescription: "An easy loop above Masone in the Valle Stura, behind Genoa. Quiet lanes lead to a viewpoint over the Cascata del Serpente, then a path climbs through chestnut woods carpeted with husks to an old fort on a hilltop with a view to the sea, and back down through the stone hamlet of Cappelletta.",
+      waterDescription: "There are fountains in Masone; Forte Geremia serves food at weekends by booking. Bring water and a bowl for your dog for the climb.",
+      dogNotes: "Keep your dog on a lead at the viewpoint over the waterfall, which looks down a sheer drop.",
+      tips: "Start at the parish church in Masone: 10.3 km with 398 m of climb, 3:25 h as CAI Sampierdarena lists. Lunch at Forte Geremia is by booking at weekends.",
+      sourceLinks: [
+        { label: "Outdooractive (CAI Sampierdarena): Masone - Cascata del Serpente - Forte Geremia - Cappelletta - Masone", url: "https://www.outdooractive.com/it/r/802672849" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Liguria, conservation measures for the Natura 2000 sites (DGR 4 July 2017 n. 537, consolidated text)", url: "https://www.provincia.savona.it/sites/default/files/allegati/zsc/MDC_IT1325624.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.69,"note":"Out to the viewpoint over the Cascata del Serpente and back a few metres to the path with two empty yellow diamonds, about 130 m each way, as the page’s directions say (“tornando leggermente indietro prima della cascata”) and its own track goes."},{"km":6.14,"note":"Up to Forte Geremia on its hilltop and back to the path down to Cappelletta, about 300 m each way, as the page’s own track goes."}],
+      startPoint: { lat: 44.50435, lng: 8.71202, label: "The car park by the parish church of Masone, Valle Stura, the published start" },
+      desc: "A loop from Masone to the viewpoint over the Cascata del Serpente, up through chestnut woods to Forte Geremia with a view to the sea, and back by Cappelletta: 10.3 km, 3:25 h as CAI Sampierdarena lists."
     }
   };
 
