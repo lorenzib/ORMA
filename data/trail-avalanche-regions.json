@@ -3242,6 +3242,20 @@
       ],
       "highPoint": 772
     },
+    "winter-carezza-passeggiata-elisabetta": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 1630
+    },
+    "winter-maranza-valle-altafossa": {
+      "regions": [
+        "IT-32-BZ-09"
+      ],
+      "highPoint": 1837
+    },
     "winter-pozza-canto-acqua": {
       "regions": [
         "IT-32-TN-16"

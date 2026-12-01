@@ -577,6 +577,8 @@
     'weissensee-ortsee-ronacherfels': "Neusach to the east shore by the Kleine Steinwand, Weissensee",
     'weissensee-slow-trail': "Slow Trail Weissensee",
     'weissensee-techendorf-tschabitscher-kreuzwirt': "Techendorf to the Kreuzwirt, Weissensee",
+    'winter-carezza-passeggiata-elisabetta': "The Elisabeth Promenade at Carezza in winter",
+    'winter-maranza-valle-altafossa': "The Altfass valley to the Wieserhütte in winter",
     'winter-pozza-canto-acqua': "Pozza along the Avisio in winter",
     'winter-steinegg-osservatorio': "Steinegg to the Gummer observatory in winter",
     'winter-voels-voelser-weiher': "Völs to the Völser Weiher in winter",
