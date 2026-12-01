@@ -4186,7 +4186,11 @@
   // is in place before any script after this one renders.
   if (lang === 'it' && !window.ORMA_PHRASES_IT && document.readyState === 'loading') {
     const here = document.currentScript && document.currentScript.src;
-    const base = here ? here.replace(/[^/]*$/, '') : '';
+    // The folder this script came from, escaped so no character of the page's
+    // address can close the attribute written below.
+    const base = (here ? here.replace(/[^/]*$/, '') : '')
+      .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
+      .replace(/</g, '&lt;').replace(/>/g, '&gt;');
     document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261201-1"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
