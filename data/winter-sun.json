@@ -1191,9 +1191,29 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-cinque-terre-manarola-marvede": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-cinque-terre-telegrafo-cigoletta": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-genova-righi-trensasco": {
       "hours": 7.5,
       "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-masone-forte-geremia": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-portofino-vetta-paraggi-loop": {
+      "hours": 6.7,
+      "noSunShare": 0.05,
       "points": 20
     },
     "lombardia-bergamo-colle-maresana": {
@@ -2196,6 +2216,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "piedmont-san-mauro-superga": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "hours": 2.2,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "hours": 0.4,
+      "noSunShare": 0.6,
+      "points": 20
+    },
     "prato-piazza": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -2608,6 +2643,11 @@
     },
     "unterengadin-zernez-brail": {
       "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "val-borbera-monte-giarolo": {
+      "hours": 7.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -3110,6 +3150,16 @@
       "hours": 0.5,
       "noSunShare": 0.64,
       "points": 11
+    },
+    "winter-carezza-passeggiata-elisabetta": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "winter-maranza-valle-altafossa": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
     },
     "winter-pozza-canto-acqua": {
       "hours": 5.1,

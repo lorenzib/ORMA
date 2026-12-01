@@ -4826,6 +4826,150 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-01T17:00:00.000Z"
     },
+    "bern-leissigen-panoramabruecke-meielisalp": {
+      "url": "https://www.outdooractive.com/it/r/15669374",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Volare sopra il Lago di Thun",
+      "quote": "Distanza 4,8 km · Durata 1:48 h · Salita 300 m · Discesa 300 m · Facile · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "bern-gsteig-chastalet": {
+      "url": "https://www.outdooractive.com/it/r/8878208",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Giro di Chastalet",
+      "quote": "Distanza 6,6 km · Durata 2:30 h · Salita 440 m · Discesa 440 m · Media · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "bern-interlaken-harder-kulm": {
+      "url": "https://www.outdooractive.com/it/r/23429685",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Interlaken Ost - Harder Kulm",
+      "quote": "Distanza 4,1 km · Durata 2:30 h · Salita 758 m · Discesa 1 m · T2, Media · “il sentiero segue l’Aare fino alla stazione a valle della Harderbahn e attraverso la foresta di Bleiki in molte svolte, alcune molto ripide”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "bern-wimmis-oey-maerzenbecher": {
+      "url": "https://www.outdooractive.com/it/r/37772583",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Durchs Jahr wandern - Bucaneve di marzo vicino a Wimmis",
+      "quote": "Distanza 7,0 km · Durata 2:10 h · Salita 300 m · Discesa 250 m · Facile · “Dalla stazione di Wimmis si segue il sentiero escursionistico in direzione Bächlen/Diemtigen”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "bern-zweisimmen-burgenweg": {
+      "url": "https://www.outdooractive.com/it/r/8970096",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Percorso dei castelli Zweisimmen",
+      "quote": "Distanza 9,4 km · Durata 2:45 h · Salita 200 m · Facile · Percorso ad anello · “Zweisimmen - Mannenberg - Grubenwald - Laubegg - Obegg - Zweisimmen”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "bern-adelboden-buetschi-hahnenmoos": {
+      "url": "https://www.outdooractive.com/it/r/57926346",
+      "publisher": "Tourismus Adelboden-Lenk-Kandersteg (on Outdooractive)",
+      "name": "Bergläger – Bütschi – Hahnenmoos",
+      "quote": "Distanza 7,3 km · Durata 2:40 h · Salita 615 m · Discesa 150 m · Media · “Dopo due ore si apre infine l’orizzonte al valico tra Adelboden e la Lenk”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "bern-gasterntal-selden-gandboedeli": {
+      "url": "https://www.outdooractive.com/it/r/803622340",
+      "publisher": "Tourismus Adelboden-Lenk-Kandersteg (on Outdooractive)",
+      "name": "Percorso ad anello Selden - Gandbödeli",
+      "quote": "Distanza 5,4 km · Durata 1:50 h · Salita 185 m · Discesa 184 m · Facile · “Semplice percorso ad anello a Gandbödeli lungo il fiume impetuoso Kander.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "liguria-portofino-vetta-paraggi-loop": {
+      "url": "https://www.outdooractive.com/it/r/801722744",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "Portofino Vetta - Mulini-Paraggi-Portofino Mare-Base zero-Portofino Vetta",
+      "quote": "Distanza 14 km · Durata 5:15 h · Salita 620 m · Discesa 620 m · Punto più alto 473 m · Punto più basso 12 m · Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "val-borbera-monte-giarolo": {
+      "url": "https://www.outdooractive.com/it/r/801944978",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "Volpara - Rifugio Piani di San Lorenzo - M.te Giarolo - Volpara",
+      "quote": "Distanza 11,5 km · Durata 4:15 h · Salita 704 m · Discesa 702 m · Punto più alto 1.472 m · Punto più basso 865 m · Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "liguria-masone-forte-geremia": {
+      "url": "https://www.outdooractive.com/it/r/802672849",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "Masone - Cascata del Serpente - Forte Geremia - Cappelletta - Masone",
+      "quote": "Distanza 10,3 km · Durata 3:25 h · Salita 398 m · Discesa 410 m · Punto più alto 803 m · Punto più basso 395 m · Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "arco-sentiero-dell-olivo": {
+      "url": "https://www.outdooractive.com/it/r/805823235",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "Sentiero dell’Olivo",
+      "quote": "Distanza 7,2 km · Durata 3:00 h · Salita 300 m · Discesa 300 m · Difficoltà T1",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T18:00:00.000Z"
+    },
+    "piedmont-san-mauro-superga": {
+      "url": "https://www.outdooractive.com/it/r/58209062",
+      "publisher": "Piemonte Outdoor – Regione Piemonte (on Outdooractive)",
+      "name": "San Mauro - Superga",
+      "quote": "Media · Distanza 3,7 km · Durata 1:44 h · Salita 463 m · Discesa 13 m · Punto più alto 669 m · Punto più basso 206 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T21:00:00.000Z"
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "url": "https://www.outdooractive.com/it/r/58209337",
+      "publisher": "Piemonte Outdoor – Regione Piemonte (on Outdooractive)",
+      "name": "Sui passi di Tino Aime - Tappa 2 - da Gravere a Madonna della Losa",
+      "quote": "Media · Distanza 6,1 km · Durata 2:23 h · Salita 510 m · Discesa 126 m · Punto più alto 1.326 m · Punto più basso 816 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T21:00:00.000Z"
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "url": "https://www.outdooractive.com/it/r/58209341",
+      "publisher": "Piemonte Outdoor – Regione Piemonte (on Outdooractive)",
+      "name": "Sui passi di Tino Aime - Tappa 3 - da Madonna della Losa a Meana di Susa",
+      "quote": "Media · Distanza 4,8 km · Durata 1:33 h · Salita 66 m · Discesa 570 m · Punto più alto 1.200 m · Punto più basso 674 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T21:00:00.000Z"
+    },
+    "winter-maranza-valle-altafossa": {
+      "url": "https://www.outdooractive.com/it/r/16570956",
+      "publisher": "Gitschberg Jochtal tourist board (Outdooractive)",
+      "name": "Escursione invernale in Valle Altafossa presso Maranza",
+      "quote": "Escursione invernale · Distanza 5,1 km · Durata 1:36 h · Salita 258 m · Discesa 16 m · Punto più alto 1.848 m · Punto più basso 1.595 m · Percorso preparato · Da punto a punto · “Il ritorno avviene sullo stesso percorso fino al parcheggio della Valle di Altafossa”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T18:00:00.000Z"
+    },
+    "winter-carezza-passeggiata-elisabetta": {
+      "url": "https://www.outdooractive.com/it/r/810056053",
+      "publisher": "Eggental tourist board (Outdooractive)",
+      "name": "Escursione invernale sulla Passeggiata Elisabetta a Carezza",
+      "quote": "Escursione invernale · Distanza 10,8 km · Durata 2:55 h · Salita 160 m · Discesa 160 m · Punto più alto 1.631 m · Punto più basso 1.527 m · Percorso sgomberato · Andata e ritorno",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T18:00:00.000Z"
+    },
+    "liguria-cinque-terre-manarola-marvede": {
+      "url": "https://www.parconazionale5terre.it/iti_dettaglio.php?id_iti=3451",
+      "publisher": "Parco Nazionale delle Cinque Terre (Ente Parco)",
+      "name": "506 (ex n. 6) Manarola - Bivio AV5T (Sella di Monte Marvede)",
+      "quote": "Tempo di andata: 2 ore 40 minuti · Tempo di ritorno: 2 ore 15 minuti · Difficoltà: E - Escursionistico · Lunghezza: 4.031 km · Dislivello: 635 m · Comuni interessati: Riomaggiore",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T22:00:00.000Z"
+    },
+    "liguria-cinque-terre-telegrafo-cigoletta": {
+      "url": "https://www.parconazionale5terre.it/iti_dettaglio.php?id_iti=3583",
+      "publisher": "Parco Nazionale delle Cinque Terre (Ente Parco)",
+      "name": "598-2 (AV5T 1) Telegrafo - Cigoletta",
+      "quote": "Tempo di andata: 2 ore 40 minuti · Tempo di ritorno: 2 ore 40 minuti · Difficoltà: E - Escursionistico · Lunghezza: 6.949 km · Dislivello: 239 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T22:00:00.000Z"
+    },
     "kufsteinerland-winterspaziergang-um-den-thiersee": {
       "url": "https://www.outdooractive.com/de/r/37867619",
       "publisher": "Tourismusverband Kufsteinerland (on Outdooractive)",

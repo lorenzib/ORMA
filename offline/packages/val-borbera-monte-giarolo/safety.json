@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "val-borbera-monte-giarolo",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.53,
+    "ascentM": 704,
+    "highestPointM": 1431,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 44.714049,
+    "lng": 9.122637,
+    "label": "The large car park at Volpara, Albera Ligure, at the head of Val Borbera, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The grassy summit dome of Monte Giarolo is open and exposed to wind and sun, with no shade.",
+    "Above 1,400 m: from late autumn to spring the summit can carry snow and ice.",
+    "Cows may graze on the open meadows round the refuge and the summit in summer: keep your dog on a short lead when you pass them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Giarolo loop from Volpara": "Anello del Monte Giarolo da Volpara",
+    "The large car park at Volpara, Albera Ligure, at the head of Val Borbera, the published start": "L’ampio parcheggio di Volpara, Albera Ligure, in testa alla Val Borbera, la partenza indicata",
+    "The grassy summit dome of Monte Giarolo is open and exposed to wind and sun, with no shade.": "La cupola sommitale del Monte Giarolo è aperta ed esposta al vento e al sole, senza ombra.",
+    "Above 1,400 m: from late autumn to spring the summit can carry snow and ice.": "Sopra i 1.400 m: dal tardo autunno alla primavera la vetta può essere coperta di neve e ghiaccio.",
+    "Cows may graze on the open meadows round the refuge and the summit in summer: keep your dog on a short lead when you pass them.": "D’estate le mucche possono pascolare sui prati aperti intorno al rifugio e alla vetta: tieni il cane a guinzaglio corto quando passi."
+  }
+}
