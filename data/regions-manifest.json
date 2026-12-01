@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:28:27.558Z",
+  "generatedAt": "2026-12-01T17:58:59.030Z",
   "regions": {
     "dolomites": {
-      "trailCount": 391,
-      "trails": "data/regions/dolomites-trails.js?v=0694fcdfcf03",
+      "trailCount": 392,
+      "trails": "data/regions/dolomites-trails.js?v=95b580ff216c",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -394,6 +394,7 @@
         "tenno-lago-di-tenno-canale": "data/trail-details/tenno-lago-di-tenno-canale.js?v=161e786d0ad5",
         "storo-castagneti-di-darzo": "data/trail-details/storo-castagneti-di-darzo.js?v=9737efb33456",
         "ledro-land-art-pur": "data/trail-details/ledro-land-art-pur.js?v=3c99f06e9ce2",
+        "zoldo-passo-duran-rifugio-carestiato": "data/trail-details/zoldo-passo-duran-rifugio-carestiato.js?v=bfc71377f454",
         "winter-carezza-passeggiata-elisabetta": "data/trail-details/winter-carezza-passeggiata-elisabetta.js?v=28b13513bac3",
         "winter-maranza-valle-altafossa": "data/trail-details/winter-maranza-valle-altafossa.js?v=df774f78178c",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
@@ -1140,6 +1141,7 @@
     "tenno-lago-di-tenno-canale": "dolomites",
     "storo-castagneti-di-darzo": "dolomites",
     "ledro-land-art-pur": "dolomites",
+    "zoldo-passo-duran-rifugio-carestiato": "dolomites",
     "winter-carezza-passeggiata-elisabetta": "dolomites",
     "winter-maranza-valle-altafossa": "dolomites",
     "cinque-torri-assisted": "dolomites",
@@ -2027,6 +2029,7 @@
     "tenno-lago-di-tenno-canale": "lago-di-tenno-canale",
     "storo-castagneti-di-darzo": "castagneti-di-darzo-storo",
     "ledro-land-art-pur": "ledro-land-art-pur",
+    "zoldo-passo-duran-rifugio-carestiato": "passo-duran-rifugio-carestiato",
     "winter-carezza-passeggiata-elisabetta": "carezza-elisabeth-promenade-winter",
     "winter-maranza-valle-altafossa": "altfasstal-wieserhuette-winter",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
@@ -2667,6 +2670,7 @@
     "lago-di-tenno-canale": "tenno-lago-di-tenno-canale",
     "castagneti-di-darzo-storo": "storo-castagneti-di-darzo",
     "ledro-land-art-pur": "ledro-land-art-pur",
+    "passo-duran-rifugio-carestiato": "zoldo-passo-duran-rifugio-carestiato",
     "carezza-elisabeth-promenade-winter": "winter-carezza-passeggiata-elisabetta",
     "altfasstal-wieserhuette-winter": "winter-maranza-valle-altafossa",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",

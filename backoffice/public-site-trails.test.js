@@ -381,11 +381,13 @@ describe('the existing-site verification boundary',()=>{
     // there and back).
     // Then 636 and 634 with the first eight Trentino walks outside the
     // Dolomites box: Garda Trentino, Ledro, Valsugana, Rovereto and Storo.
-    // Then 638 and 636 with two more winter walks the boards keep cleared
+    // Then 637 and 635 with one Dolomites walk from the Consorzio Val di
+    // Zoldo Turismo: Passo Duran to the Rifugio Carestiato.
+    // Then 639 and 637 with two more winter walks the boards keep cleared
     // or prepared: the Altfass valley above Meransen to the Wieserhütte
     // (Gitschberg Jochtal)
-    expect(catalogue).toHaveLength(638);
-    expect(currentSiteTrails(catalogue)).toHaveLength(636);
+    expect(catalogue).toHaveLength(639);
+    expect(currentSiteTrails(catalogue)).toHaveLength(637);
   });
 
   test('requires the artwork the public trail page needs',()=>{

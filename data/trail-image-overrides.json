@@ -10704,6 +10704,23 @@
       }
     },
     {
+      "id": "zoldo-passo-duran-rifugio-carestiato",
+      "approvedReviewId": "commons-zoldo-passo-duran-rifugio-carestiato-on-route",
+      "approvedAt": "2026-11-30T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/zoldo-passo-duran-carestiato.jpg",
+        "heroImage": "images/trails/zoldo-passo-duran-carestiato.jpg",
+        "imageAlt": "A small white chapel with a red roof in a sunny meadow at the edge of a spruce and larch wood, below a long pale limestone mountain wall, under a clear blue sky",
+        "imageCredit": "Passo Duran under the San Sebastiano group, at the start of the walk",
+        "imageCreditText": "Passo Duran under the San Sebastiano group, at the start of the walk by Ximonic (Simo Räsänen)",
+        "imageCreator": "Ximonic (Simo Räsänen)",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Passo_Duran_in_La_Valle_Agordina,_Val_di_Zoldo,_Belluno,_Veneto,_Italy,_2025_September.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "zoldo-rifugio-bosconero",
       "approvedReviewId": "commons-zoldo-rifugio-bosconero-on-route",
       "approvedAt": "2026-11-09T21:00:00.000Z",
