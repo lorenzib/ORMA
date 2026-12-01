@@ -388,13 +388,18 @@ describe('the existing-site verification boundary',()=>{
     // Then 647 and 645 with the first seven Bernese Oberland walks:
     // Leissigen, Gsteig, the Harder Kulm, Wimmis, Zweisimmen, the
     // Hahnenmoos pass and the Gasterntal.
-    // Then 650 and 648 with three Piedmont walks from Piemonte Outdoor
+    // Then 650 and 648 with three more CAI Sampierdarena loops: Portofino
+    // Vetta, Paraggi and Portofino, Monte Giarolo from Volpara in Val
+    // Borbera, and the Cascata del Serpente and Forte Geremia from Masone.
+    // Then 651 and 649 with the Sentiero dell’Olivo through the olive
+    // groves of Arco.
+    // Then 654 and 652 with three Piedmont walks from Piemonte Outdoor
     // (Regione Piemonte): San Mauro Torinese to the Basilica di Superga,
     // and Gravere to Madonna della Losa and on to Meana di Susa on the Tino
     // Aime trail (each one way on the region's page, walked there and
     // back).
-    expect(catalogue).toHaveLength(650);
-    expect(currentSiteTrails(catalogue)).toHaveLength(648);
+    expect(catalogue).toHaveLength(654);
+    expect(currentSiteTrails(catalogue)).toHaveLength(652);
   });
 
   test('requires the artwork the public trail page needs',()=>{

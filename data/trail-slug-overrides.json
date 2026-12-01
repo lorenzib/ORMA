@@ -2609,6 +2609,26 @@
       "slug": "gasterntal-loop-from-selden-to-gantboedeli",
       "gloss": "an easy loop up the wild Gasterntal from the hamlet of Selden, past the Heimritz inn and along the rushing Kander to the little suspension bridge at Gantbödeli, and back down the other bank"
     },
+    "liguria-portofino-vetta-paraggi-loop": {
+      "name": "Portofino Vetta, Paraggi and Portofino loop",
+      "slug": "portofino-vetta-paraggi-portofino-loop",
+      "gloss": "a loop from Portofino Vetta through the cool holm-oak woods of the Portofino park down the Valle dei Mulini to the bay of Paraggi, along the wooded coast path to Portofino and back up by Base Zero and Pietre Strette"
+    },
+    "val-borbera-monte-giarolo": {
+      "name": "Monte Giarolo loop from Volpara",
+      "slug": "monte-giarolo-loop-from-volpara",
+      "gloss": "a loop from Volpara at the head of Val Borbera through beech and fir woods to the Piani di San Lorenzo refuge and up the grassy dome of Monte Giarolo, with its statue of Christ and a view from the Po plain to the Ligurian Sea and the Alps"
+    },
+    "liguria-masone-forte-geremia": {
+      "name": "Cascata del Serpente and Forte Geremia loop from Masone",
+      "slug": "cascata-del-serpente-forte-geremia-loop-from-masone",
+      "gloss": "a loop from Masone in the Valle Stura to the viewpoint above the Cascata del Serpente waterfall, up through chestnut woods to the First World War fort of Forte Geremia with a view to Genoa and the sea, and back by the hamlet of Cappelletta"
+    },
+    "arco-sentiero-dell-olivo": {
+      "name": "The Sentiero dell’Olivo in Arco",
+      "slug": "sentiero-dell-olivo-arco",
+      "gloss": "old-town lanes from Arco’s Viale delle Palme up past the castle, a path through the olive groves at the foot of the Coste di Baone to the thousand-year-old Olif de Bòtes, down to Vigne, over the Dosso di Romarzollo and back through the Stranfora gate"
+    },
     "piedmont-san-mauro-superga": {
       "name": "San Mauro Torinese to the Basilica di Superga",
       "slug": "san-mauro-torinese-basilica-di-superga",
