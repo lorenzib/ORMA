@@ -203,10 +203,15 @@ function classifyWalk(input){
   // A check that did not run must never read as a clear result: the EEA
   // service is slow and sometimes down, and "no site" would wave a walk
   // through the dog rule that a Natura 2000 site can impose.
-  const sites=natura2000?Object.keys(natura2000.hits||{}):null;
+  // Points the EEA service never answered are unchecked: with no site found
+  // they make the whole check "not run", never an all-clear.
+  const failed=Number(natura2000?.failed)||0;
+  const found=natura2000?Object.keys(natura2000.hits||{}):[];
+  const sites=natura2000&&(found.length||!failed)?found:null;
   checks.natura2000=sites;
+  const partial=failed&&sites?` (${failed} of ${natura2000.points} points not checked)`:'';
   notes.push(sites===null?'Natura 2000 check not run: look up the sites on the line and their dog measures'
-    :sites.length?`Natura 2000: ${sites.join('; ')}: read the site's dog measures`:'no Natura 2000 site on the line');
+    :sites.length?`Natura 2000: ${sites.join('; ')}: read the site's dog measures${partial}`:'no Natura 2000 site on the line');
   notes.push('dog rule to check: commune police/animal regulation and park rules, each with a source');
   if(stage.oneway)notes.push('one way: seal as there and back, with a measured DIN time');
   // No photo search is not "no photo": the walk is retried by the next run
