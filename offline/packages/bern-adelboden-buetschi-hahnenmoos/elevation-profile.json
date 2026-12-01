@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bern-adelboden-buetschi-hahnenmoos",
+  "distanceKm": 14.3,
+  "ascentM": 761,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1512
+    },
+    {
+      "km": 1.1,
+      "elev": 1684
+    },
+    {
+      "km": 2.2,
+      "elev": 1783
+    },
+    {
+      "km": 3.3,
+      "elev": 1827
+    },
+    {
+      "km": 4.4,
+      "elev": 1976
+    },
+    {
+      "km": 5.5,
+      "elev": 1997
+    },
+    {
+      "km": 6.5,
+      "elev": 1954
+    },
+    {
+      "km": 7.6,
+      "elev": 1963
+    },
+    {
+      "km": 8.7,
+      "elev": 2018
+    },
+    {
+      "km": 9.8,
+      "elev": 1997
+    },
+    {
+      "km": 10.9,
+      "elev": 1833
+    },
+    {
+      "km": 12,
+      "elev": 1781
+    },
+    {
+      "km": 13.1,
+      "elev": 1679
+    },
+    {
+      "km": 14.2,
+      "elev": 1489
+    },
+    {
+      "km": 14.3,
+      "elev": 1512
+    }
+  ]
+}
