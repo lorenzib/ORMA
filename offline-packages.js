@@ -1305,10 +1305,6 @@
         : '';
     }
 
-    function signedIn(){
-      return !!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser);
-    }
-
     async function refresh(options){
       const failureMessage = options && options.failureMessage;
       const removed = options && options.removed;
@@ -1442,11 +1438,9 @@
       await refresh({ removed: true });
     });
 
+    // Labels and the owner line follow the account; downloading needs none.
     function authChanged(){
       refresh();
-      if(signedIn() && window.DoloPawsTrailAction && window.DoloPawsTrailAction.consume('download')){
-        download();
-      }
     }
     if(window.DoloPawsAuth) window.DoloPawsAuth.onChange(authChanged);
     else window.addEventListener('dolopaws-auth-ready', () => window.DoloPawsAuth.onChange(authChanged), { once: true });
