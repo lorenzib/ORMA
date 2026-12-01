@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tenno-lago-di-tenno-canale",
+  "distanceKm": 4.5,
+  "ascentM": 60,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 603
+    },
+    {
+      "km": 0.4,
+      "elev": 592
+    },
+    {
+      "km": 0.7,
+      "elev": 587
+    },
+    {
+      "km": 1,
+      "elev": 581
+    },
+    {
+      "km": 1.4,
+      "elev": 617
+    },
+    {
+      "km": 1.7,
+      "elev": 578
+    },
+    {
+      "km": 2,
+      "elev": 586
+    },
+    {
+      "km": 2.4,
+      "elev": 615
+    },
+    {
+      "km": 2.7,
+      "elev": 600
+    },
+    {
+      "km": 3,
+      "elev": 606
+    },
+    {
+      "km": 3.4,
+      "elev": 615
+    },
+    {
+      "km": 3.7,
+      "elev": 607
+    },
+    {
+      "km": 4.1,
+      "elev": 612
+    },
+    {
+      "km": 4.4,
+      "elev": 603
+    },
+    {
+      "km": 4.5,
+      "elev": 603
+    }
+  ]
+}
