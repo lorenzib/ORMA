@@ -796,6 +796,17 @@ function renderNearbyWalkList(currentTrail){
     </li>`;
   }).join('');
   wrap.hidden = false;
+  // Audit 10: one list of neighbours. The photo gallery further down named
+  // the same walks again, so it stands down while this list is shown, and its
+  // "See all in the valley" link moves here.
+  const gallery = document.getElementById('nearbyTrails');
+  if(gallery) gallery.hidden = true;
+  const all = document.getElementById('nearbyWalksAll');
+  const place = currentTrail.valley || currentTrail.area;
+  if(all && place){
+    all.textContent = tx('See all in {place}', { place }) + ' \u2192';
+    all.hidden = false;
+  }
 }
 
 // Finds the real point along an actual GPS path at a given fraction of its

@@ -337,8 +337,8 @@ describe('trail page map controls', () => {
     const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
 
-    expect(html).toContain('i18n.js?v=20261201-30');
-    expect(html).toContain('trail-app.bundle.js?v=20261201-10');
+    expect(html).toContain('i18n.js?v=20261201-52');
+    expect(html).toContain('trail-app.bundle.js?v=20261201-51');
     expect(html).toContain('trail-mobile.css?v=20261127-1');
     [
       'trail-photo-provenance.js', 'trail-weather-window.js', 'hike-mode.js',
@@ -929,5 +929,20 @@ describe('trail page for a trail that does not exist', () => {
     expect(target).toBeTruthy();
     expect(target.querySelector('#trailName')).not.toBeNull();
     expect(block).toContain("window.t('trail.notFound')");
+  });
+});
+
+// Audit 10: the trail page names its neighbours once.
+describe('one list of nearby walks',()=>{
+  const fs=require('fs'); const path=require('path');
+  const read=f=>fs.readFileSync(path.join(__dirname,f),'utf8');
+  test('the list under the map stands the photo gallery down and carries its link',()=>{
+    const script=read('trail.js');
+    expect(script).toContain("const gallery = document.getElementById('nearbyTrails');");
+    expect(script).toContain("if(gallery) gallery.hidden = true;");
+    expect(read('trail.html')).toContain('id="nearbyWalksAll"');
+  });
+  test('the gallery only draws when the list is empty',()=>{
+    expect(read('trail-blueprint.js')).toContain("if (nearbyList && !nearbyList.hidden) { wrapEl.hidden = true; return; }");
   });
 });

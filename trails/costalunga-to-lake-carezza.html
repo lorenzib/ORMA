@@ -1034,6 +1034,8 @@ body{background:#EFECE2;}
 .td2-nearby-walks[hidden]{display:none!important;}
 .td2-nearby-walks h2{margin:0 0 6px;}
 .td2-nearby-walks-list{list-style:none;margin:0;padding:0;}
+.td2-nearby-walks-all{display:inline-block;margin:8px 0 6px;font-size:13px;font-weight:600;}
+.td2-nearby-walks-all[hidden]{display:none;}
 .td2-nearby-walk{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid #ECE8DF;}
 .td2-nearby-walk:first-child{border-top:0;}
 .td2-nearby-walk-link{display:flex;align-items:flex-start;gap:10px;flex:1;min-width:0;text-decoration:none;color:inherit;}
@@ -1503,6 +1505,7 @@ body.trail-photo-viewer-open{overflow:hidden;}
     <section class="td2-card td2-nearby-walks" id="nearbyWalks" aria-labelledby="nearbyWalksTitle" hidden>
       <h2 class="td2-kick" id="nearbyWalksTitle" data-i18n="page.trail.walksNearby">Walks nearby</h2>
       <ul class="td2-nearby-walks-list" id="nearbyWalksList"></ul>
+      <a class="td2-nearby-walks-all" id="nearbyWalksAll" href="browse-trails.html" hidden></a>
     </section>
 
     <div id="mobileWeatherSlot" aria-label="Trail weather" data-i18n-aria-label="page.trail.trailWeather"></div>
@@ -1672,8 +1675,8 @@ body.trail-photo-viewer-open{overflow:hidden;}
 </footer>
 
 <script src="device-handoff.js?v=20260904-1"></script>
-<script src="mobile-nav.js?v=20261201-30"></script>
-<script src="i18n.js?v=20261201-30"></script>
+<script src="mobile-nav.js?v=20261030-1"></script>
+<script src="i18n.js?v=20261201-52"></script>
 <script>
   // Account services are useful after the page is interactive, but loading
   // the Firebase app/auth/Firestore graph during navigation keeps mobile
@@ -1759,6 +1762,6 @@ body.trail-photo-viewer-open{overflow:hidden;}
     if(window.performance && performance.mark) performance.mark('orma-trail-critical-render');
   })();
 </script>
-<script src="trail-app.bundle.js?v=20261201-10" defer></script>
+<script src="trail-app.bundle.js?v=20261201-51" defer></script>
 </body>
 </html>

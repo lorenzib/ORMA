@@ -16754,6 +16754,18 @@ function initTrailReports(map, trail){
     return tx('Out of season · back in {month}', { month: name });
   }
 
+  // Audit 6: the one season chip every card and trail page shows. In season:
+  // "In season · Jun–Oct" ("Good all year" when every month suits). Out of
+  // season: "Out of season · back in June". null without a season record.
+  function seasonChip(season, month, short) {
+    const range = bestRange(season, short);
+    if (!range) return null;
+    const out = outOfSeasonTag(season, month, short);
+    if (out) return { out: true, label: out };
+    if (range === ALL_YEAR) return { out: false, label: tx('Good all year') };
+    return { out: false, label: tx('In season · {range}', { range }) };
+  }
+
   // A list in the order it came, with the walks out of season this month moved
   // to the end: the walks to go on now come first.
   function inSeasonFirst(items, seasonOf, month) {
@@ -16763,7 +16775,7 @@ function initTrailReports(map, trail){
     return now.concat(later);
   }
 
-  const api = { MONTH_NAMES, WINTER_SPORT_MONTHS, WINTER_WALK_MONTHS, HIGH_MOUNTAIN_M, monthName, monthRange, dayMonth, liftLine, roadLine, hutLine, describe, nowNote, bestMonths, outOfSeason, hiddenThisMonth, bestTime, bestRange, seasonFit, backInSeason, cameBackThisMonth, outOfSeasonTag, inSeasonFirst, DOG_SEASON_TAGS, dogSeasonsNow, WINTER_SUN_MONTHS, SUNNY_WINTER_HOURS, SHADY_WINTER_HOURS, winterSunTag, winterSunLine };
+  const api = { MONTH_NAMES, WINTER_SPORT_MONTHS, WINTER_WALK_MONTHS, HIGH_MOUNTAIN_M, monthName, monthRange, dayMonth, liftLine, roadLine, hutLine, describe, nowNote, bestMonths, outOfSeason, hiddenThisMonth, bestTime, bestRange, seasonFit, backInSeason, cameBackThisMonth, outOfSeasonTag, seasonChip, inSeasonFirst, DOG_SEASON_TAGS, dogSeasonsNow, WINTER_SUN_MONTHS, SUNNY_WINTER_HOURS, SHADY_WINTER_HOURS, winterSunTag, winterSunLine };
   global.DoloPawsTrailSeasonWords = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -17668,6 +17680,17 @@ function renderNearbyWalkList(currentTrail){
     </li>`;
   }).join('');
   wrap.hidden = false;
+  // Audit 10: one list of neighbours. The photo gallery further down named
+  // the same walks again, so it stands down while this list is shown, and its
+  // "See all in the valley" link moves here.
+  const gallery = document.getElementById('nearbyTrails');
+  if(gallery) gallery.hidden = true;
+  const all = document.getElementById('nearbyWalksAll');
+  const place = currentTrail.valley || currentTrail.area;
+  if(all && place){
+    all.textContent = tx('See all in {place}', { place }) + ' \u2192';
+    all.hidden = false;
+  }
 }
 
 // Finds the real point along an actual GPS path at a given fraction of its
@@ -20230,6 +20253,10 @@ if(document.querySelector('.td2')){
     const picks = sameValley.slice(0, 4);
     for (const o of sameRegion) { if (picks.length >= 4) break; picks.push(o); }
     if (!picks.length) return;
+    // Audit 10: the "Walks nearby" list under the map already names the
+    // neighbours; this gallery is only the fallback when that list is empty.
+    const nearbyList = $('nearbyWalks');
+    if (nearbyList && !nearbyList.hidden) { wrapEl.hidden = true; return; }
     // The one trail card (styles.css .tcard), small: photo, name with the
     // verified tick, the walk's figures. The verdict pill on the photo is
     // filled in for a signed-in dog below; a guest gets none, as on the rest
@@ -20355,18 +20382,15 @@ if(document.querySelector('.td2')){
     // The season at a glance (trail-season-words.js): "Out of season" this
     // month, and the walk's best months, beside the other tags.
     const seasonWords = window.DoloPawsTrailSeasonWords;
-    const best = seasonWords ? seasonWords.bestTime(t.season) : '';
-    if (best && tags && !tags.querySelector('.trail-season-tag')) {
-      const outLabel = seasonWords.outOfSeasonTag(t.season, new Date().getMonth() + 1);
-      const out = outLabel
-        ? `<span class="dp-badge trail-season-tag trail-season-tag--out"><span>${esc(outLabel)}</span></span>` : '';
+    const chip = seasonWords && seasonWords.seasonChip ? seasonWords.seasonChip(t.season, new Date().getMonth() + 1) : null;
+    if (chip && tags && !tags.querySelector('.trail-season-tag')) {
       // Seasonal risks to dogs, only in the months they apply.
       const dog = seasonWords.dogSeasonsNow(t.season, new Date().getMonth() + 1)
         .map(risk => `<span class="dp-badge trail-season-tag trail-season-tag--dog"><span>${esc(risk.label)}</span></span>`).join('');
       // "Sunny in winter" or "Little winter sun", November to February.
       const sunTag = seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, new Date().getMonth() + 1) : null;
       const sun = sunTag ? `<span class="dp-badge trail-season-tag trail-season-tag--sun-${sunTag.kind}"><span>${esc(sunTag.label)}</span></span>` : '';
-      tags.insertAdjacentHTML('beforeend', `${out}<span class="dp-badge trail-season-tag trail-season-tag--best"><span>${esc(best)}</span></span>${dog}${sun}`);
+      tags.insertAdjacentHTML('beforeend', `<span class="dp-badge trail-season-tag trail-season-tag--${chip.out ? 'out' : 'best'}"><span>${esc(chip.label)}</span></span>${dog}${sun}`);
     }
 
     // Elevation figures under the real chart; hide the block honestly
