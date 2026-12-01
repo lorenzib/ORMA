@@ -3540,6 +3540,18 @@
         }
       }
     },
+    "kufsteinerland-winterspaziergang-um-den-thiersee": {
+      "highPoint": 633,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 633
+      }
+    },
     "lago-braies": {
       "highPoint": 1500,
       "recommended": {
@@ -7939,6 +7951,18 @@
         }
       ]
     },
+    "seefeld-wanderung-zur-haemmermoosalm": {
+      "highPoint": 1406,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1406
+      }
+    },
     "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele": {
       "highPoint": 1476,
       "recommended": {
@@ -10992,6 +11016,18 @@
           "url": "https://www.outdooractive.com/it/r/58070348",
           "accessedAt": "2026-11-09"
         }
+      }
+    },
+    "wipptal-zum-obernbergersee": {
+      "highPoint": 1599,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1599
       }
     },
     "zoldo-passo-duran-rifugio-carestiato": {

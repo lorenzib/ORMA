@@ -405,13 +405,16 @@ describe('the existing-site verification boundary',()=>{
     // park: Manarola to the Sella del Monte Marvede on path 506 and the
     // AV5T ridge from the Colle del Telegrafo to Cigoletta (each one way on
     // the park's page, walked there and back).
-    // Then 664 and 662 with six Liguria walks from be active LIGURIA
+    // Then 661 and 659 with the first North Tyrol walks: around the
+    // Thiersee (Kufsteinerland), to the Obernberger See (Wipptal) and to
+    // the Hämmermoosalm (Region Seefeld).
+    // Then 667 and 665 with six Liguria walks from be active LIGURIA
     // (Agenzia In Liguria) and Finale Outdoor Region: Monte Antola from
     // Casa del Romano, the Velva – Monte Alpe loop, Punta Manara above
     // Sestri Levante, Montenero to Riomaggiore, Biassa to Monesteroli and
     // the Balcone sul Mare above Varigotti.
-    expect(catalogue).toHaveLength(664);
-    expect(currentSiteTrails(catalogue)).toHaveLength(662);
+    expect(catalogue).toHaveLength(667);
+    expect(currentSiteTrails(catalogue)).toHaveLength(665);
   });
 
   test('requires the artwork the public trail page needs',()=>{

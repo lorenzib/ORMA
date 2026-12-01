@@ -2664,6 +2664,21 @@
       "slug": "colle-del-telegrafo-cigoletta-av5t",
       "gloss": "the woodland ridge path of the Alta Via delle Cinque Terre from the Colle del Telegrafo past the La Croce pass, Monte Galera and the fallen menhir of Monte Capri to the clearing at Cigoletta above Corniglia, with views down to the five villages, and back"
     },
+    "kufsteinerland-winterspaziergang-um-den-thiersee": {
+      "name": "Around the Thiersee",
+      "slug": "winterspaziergang-um-den-thiersee",
+      "gloss": "a level lakeside path all the way round the Thiersee, with views back to Vorderthiersee"
+    },
+    "wipptal-zum-obernbergersee": {
+      "name": "To the Obernberger See",
+      "slug": "zum-obernbergersee",
+      "gloss": "a forest road from the end of the Obernberg valley up to the green Obernberger See, and back the same way"
+    },
+    "seefeld-wanderung-zur-haemmermoosalm": {
+      "name": "To the Hämmermoosalm",
+      "slug": "wanderung-zur-haemmermoosalm",
+      "gloss": "a broad forest track from the Salzbach car park in the Gaistal up to the Hämmermoosalm hut, and back the same way"
+    },
     "liguria-beactive-antola-casa-del-romano": {
       "name": "Casa del Romano to Monte Antola",
       "slug": "casa-del-romano-monte-antola",

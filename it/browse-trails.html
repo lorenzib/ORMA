@@ -1057,6 +1057,7 @@
 <a href="/it/trails/velva-monte-alpe-di-maissana.html" style="display:block;color:inherit;">Dal Santuario di Velva al Monte Alpe di Maissana</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Tirolo e Carinzia, Austria</p>
 <a href="/it/trails/alpine-cheese-walk-sonnenalpe-nassfeld.html" style="display:block;color:inherit;">Passeggiata dei formaggi d’alpeggio, Sonnenalpe Nassfeld</a>
+<a href="/it/trails/winterspaziergang-um-den-thiersee.html" style="display:block;color:inherit;">Passeggiata intorno al Thiersee</a>
 <a href="/it/trails/auernig-ridge-walk-nassfeld.html" style="display:block;color:inherit;">Passeggiata in cresta sull’Auernig, Nassfeld</a>
 <a href="/it/trails/kals-childrens-nature-trail.html" style="display:block;color:inherit;">Sentiero natura per bambini, Kals</a>
 <a href="/it/trails/naggler-alm-climb-weissensee.html" style="display:block;color:inherit;">Salita alla Naggler Alm, Weissensee</a>
@@ -1073,6 +1074,8 @@
 <a href="/it/trails/slow-trail-weissensee.html" style="display:block;color:inherit;">Slow Trail Weissensee</a>
 <a href="/it/trails/st-nikolaus-church-walk-matrei.html" style="display:block;color:inherit;">Passeggiata alla chiesa di St. Nikolaus, Matrei</a>
 <a href="/it/trails/techendorf-kreuzwirt-walk-weissensee.html" style="display:block;color:inherit;">Da Techendorf al Kreuzwirt, Weissensee</a>
+<a href="/it/trails/wanderung-zur-haemmermoosalm.html" style="display:block;color:inherit;">Escursione alla Hämmermoosalm</a>
+<a href="/it/trails/zum-obernbergersee.html" style="display:block;color:inherit;">Al lago Obernberger See</a>
 <a href="/it/trails/tuffbad-loop-lesachtal.html" style="display:block;color:inherit;">Anello del Tuffbad, Lesachtal</a>
 <a href="/it/trails/umbal-falls-nature-walk.html" style="display:block;color:inherit;">Sentiero natura delle cascate dell’Umbal</a>
 <a href="/it/trails/urschitz-loop-weissensee.html" style="display:block;color:inherit;">Anello dell’Urschitz, Weissensee</a>
@@ -1178,7 +1181,7 @@
 </footer>
 
 <script src="/mobile-nav.js?v=20261030-1"></script>
-<script src="/i18n.js?v=20261201-13"></script>
+<script src="/i18n.js?v=20261201-51"></script>
 <script src="/trust/evidence-v1.js?v=20261006-2"></script>
 <script src="/trail-trust.js?v=20261118-1"></script>
 <script src="/scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -1195,7 +1198,7 @@
 <script src="/guest-context.js?v=20261030-1" defer></script>
 <script src="/auth-ui.js?v=20261030-1" defer></script>
 <script src="/discovery-state.js?v=20261125-4" defer></script>
-<script src="/trail-season-words.js?v=20261127-8" defer></script>
+<script src="/trail-season-words.js?v=20261201-51" defer></script>
 <script src="/trail-search.js?v=20261128-1" defer></script>
 <script src="/discovery-filters.js?v=20261128-1" defer></script>
 <script src="/comparison-state.js?v=20260815-4" defer></script>
@@ -1276,18 +1279,15 @@
     function seasonTags(trail){
       const words = window.DoloPawsTrailSeasonWords;
       if(!words) return '';
-      const best = words.bestTime(trail.season, true);
-      if(!best) return '';
-      const outLabel = words.outOfSeasonTag(trail.season, new Date().getMonth() + 1, true);
-      const out = outLabel
-        ? `<span class="browse-season browse-season--out">${esc(outLabel)}</span>` : '';
+      const chip = words.seasonChip(trail.season, new Date().getMonth() + 1, true);
+      if(!chip) return '';
       // Seasonal risks to dogs, only in the months they apply.
       const dog = (words.dogSeasonsNow ? words.dogSeasonsNow(trail.season, new Date().getMonth() + 1) : [])
         .map(risk => `<span class="browse-season browse-season--dog">${esc(risk.label)}</span>`).join('');
       // "Sunny in winter" or "Little winter sun", November to February.
       const sunTag = words.winterSunTag ? words.winterSunTag(trail.season, new Date().getMonth() + 1) : null;
       const sun = sunTag ? `<span class="browse-season browse-season--sun-${sunTag.kind}">${esc(sunTag.label)}</span>` : '';
-      return `${out}<span class="browse-season browse-season--best">${esc(best)}</span>${dog}${sun}`;
+      return `<span class="browse-season browse-season--${chip.out ? 'out' : 'best'}">${esc(chip.label)}</span>${dog}${sun}`;
     }
     const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, char => ({
       '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;',

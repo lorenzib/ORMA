@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T23:07:40.402Z",
+  "generatedAt": "2026-12-01T23:25:25.558Z",
   "regions": {
     "dolomites": {
       "trailCount": 396,
-      "trails": "data/regions/dolomites-trails.js?v=aeee178c6e80",
+      "trails": "data/regions/dolomites-trails.js?v=22ee3fe6c558",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -705,8 +705,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 23,
-      "trails": "data/regions/tyrol-trails.js?v=6df0ae0ae155",
+      "trailCount": 26,
+      "trails": "data/regions/tyrol-trails.js?v=6d20c1b0f01b",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=0bbd094e44f4",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -730,7 +730,10 @@
         "weissensee-nordic-8-naggler-alm": "data/trail-details/weissensee-nordic-8-naggler-alm.js?v=69977b7ca8b6",
         "weissensee-techendorf-tschabitscher-kreuzwirt": "data/trail-details/weissensee-techendorf-tschabitscher-kreuzwirt.js?v=a3ab1725968b",
         "weissensee-ortsee-ronacherfels": "data/trail-details/weissensee-ortsee-ronacherfels.js?v=11a99a7d55a2",
-        "gailtal-auernig-hoehenweg": "data/trail-details/gailtal-auernig-hoehenweg.js?v=dad0807cb244"
+        "gailtal-auernig-hoehenweg": "data/trail-details/gailtal-auernig-hoehenweg.js?v=dad0807cb244",
+        "kufsteinerland-winterspaziergang-um-den-thiersee": "data/trail-details/kufsteinerland-winterspaziergang-um-den-thiersee.js?v=7027827620f2",
+        "seefeld-wanderung-zur-haemmermoosalm": "data/trail-details/seefeld-wanderung-zur-haemmermoosalm.js?v=c1beaa79e019",
+        "wipptal-zum-obernbergersee": "data/trail-details/wipptal-zum-obernbergersee.js?v=a7e97bc6f891"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1413,6 +1416,9 @@
     "weissensee-techendorf-tschabitscher-kreuzwirt": "tyrol",
     "weissensee-ortsee-ronacherfels": "tyrol",
     "gailtal-auernig-hoehenweg": "tyrol",
+    "kufsteinerland-winterspaziergang-um-den-thiersee": "tyrol",
+    "seefeld-wanderung-zur-haemmermoosalm": "tyrol",
+    "wipptal-zum-obernbergersee": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2101,6 +2107,9 @@
     "winter-maranza-valle-altafossa": "altfasstal-wieserhuette-winter",
     "liguria-cinque-terre-manarola-marvede": "manarola-sella-monte-marvede-path-506",
     "liguria-cinque-terre-telegrafo-cigoletta": "colle-del-telegrafo-cigoletta-av5t",
+    "kufsteinerland-winterspaziergang-um-den-thiersee": "winterspaziergang-um-den-thiersee",
+    "seefeld-wanderung-zur-haemmermoosalm": "wanderung-zur-haemmermoosalm",
+    "wipptal-zum-obernbergersee": "zum-obernbergersee",
     "liguria-beactive-antola-casa-del-romano": "casa-del-romano-monte-antola",
     "liguria-beactive-velva-monte-alpe": "velva-monte-alpe-di-maissana",
     "liguria-beactive-sestri-punta-manara": "sestri-levante-punta-manara",
@@ -2767,6 +2776,9 @@
     "altfasstal-wieserhuette-winter": "winter-maranza-valle-altafossa",
     "manarola-sella-monte-marvede-path-506": "liguria-cinque-terre-manarola-marvede",
     "colle-del-telegrafo-cigoletta-av5t": "liguria-cinque-terre-telegrafo-cigoletta",
+    "winterspaziergang-um-den-thiersee": "kufsteinerland-winterspaziergang-um-den-thiersee",
+    "wanderung-zur-haemmermoosalm": "seefeld-wanderung-zur-haemmermoosalm",
+    "zum-obernbergersee": "wipptal-zum-obernbergersee",
     "casa-del-romano-monte-antola": "liguria-beactive-antola-casa-del-romano",
     "velva-monte-alpe-di-maissana": "liguria-beactive-velva-monte-alpe",
     "sestri-levante-punta-manara": "liguria-beactive-sestri-punta-manara",

@@ -110,7 +110,7 @@ describe('guest homepage editorial structure', () => {
     expect(js).not.toContain('MATCH FOR YOUR DOG');
     expect(js).toContain('class="hp-ccard tcard"');
     expect(js).toContain('tcard__chips');
-    expect(js).toContain('browse-season--best');
+    expect(js).toContain("browse-season--' + (chip.out ? 'out' : 'best')");
     expect(js).toContain("tr('browse.card.forDog', 'For {name}'");
     expect(js).toContain('shared.verdictFor(rec)');
     // The verdict sits on the photo, coloured by its tone.
@@ -149,7 +149,7 @@ describe('guest homepage editorial structure', () => {
     const css = read('homepage-editorial.css');
     expect(css).toContain('.hp-content{max-width:1440px;padding:50px clamp(28px,4vw,52px) 44px;}');
     expect(read('index.html')).toContain('homepage-editorial.css?v=20261123-7');
-    expect(read('index.html')).toContain('homepage-search.js?v=20261201-13');
+    expect(read('index.html')).toContain('homepage-search.js?v=20261201-51');
   });
   test('opens the phone filters as a full panel along the bottom, not a squashed drop-down', () => {
     const css = read('homepage-editorial.css');
