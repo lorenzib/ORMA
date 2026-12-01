@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "trailId": "arco-sentiero-dell-olivo",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 300,
+    "highestPointM": 250,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 45.917925,
+    "lng": 10.883783,
+    "label": "The Garda Trentino info point on Viale delle Palme in Arco, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.917916,
+      "lng": 10.8846699,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9185126,
+      "lng": 10.885261,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.918393,
+      "lng": 10.885778,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9192818,
+      "lng": 10.8856432,
+      "label": "Fontana del Mosé",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9196075,
+      "lng": 10.8842383,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9200516,
+      "lng": 10.8842054,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9184389,
+      "lng": 10.8871044,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.920661,
+      "lng": 10.8843461,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9209284,
+      "lng": 10.8862306,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9189323,
+      "lng": 10.8877225,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.919658,
+      "lng": 10.8880097,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.922074,
+      "lng": 10.8846252,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9223493,
+      "lng": 10.8862045,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9219851,
+      "lng": 10.8874706,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.923194,
+      "lng": 10.886513,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9239171,
+      "lng": 10.8715819,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9241349,
+      "lng": 10.8713868,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9237383,
+      "lng": 10.8673663,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.922961,
+      "lng": 10.8651304,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9225686,
+      "lng": 10.865227,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9224645,
+      "lng": 10.8651985,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9217627,
+      "lng": 10.8708235,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Little shade among the olive groves and below the rock faces: in summer go early or late, and carry water for your dog.",
+    "About 100 m on Strada Varignano Padaro and a few hundred metres on the road down to the Olif de Bòtes: keep your dog close for traffic.",
+    "The start and end are in the lanes and pedestrian streets of Arco’s old town: keep your dog close.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Sentiero dell’Olivo in Arco": "Il Sentiero dell’Olivo ad Arco",
+    "The Garda Trentino info point on Viale delle Palme in Arco, the published start": "Il punto info di Garda Trentino in viale delle Palme ad Arco, la partenza ufficiale",
+    "Little shade among the olive groves and below the rock faces: in summer go early or late, and carry water for your dog.": "Poca ombra tra gli olivi e sotto le pareti di roccia: d’estate parti presto o tardi e porta acqua per il cane.",
+    "About 100 m on Strada Varignano Padaro and a few hundred metres on the road down to the Olif de Bòtes: keep your dog close for traffic.": "Circa 100 m sulla strada Varignano–Padaro e qualche centinaio di metri sulla strada che scende all’Olif de Bòtes: tieni il cane vicino per il traffico.",
+    "The start and end are in the lanes and pedestrian streets of Arco’s old town: keep your dog close.": "La partenza e l’arrivo sono nei vicoli e nelle vie pedonali del centro storico di Arco: tieni il cane vicino."
+  }
+}

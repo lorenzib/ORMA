@@ -391,11 +391,13 @@ describe('the existing-site verification boundary',()=>{
     // Then 650 and 648 with three more CAI Sampierdarena loops: Portofino
     // Vetta, Paraggi and Portofino, Monte Giarolo from Volpara in Val
     // Borbera, and the Cascata del Serpente and Forte Geremia from Masone.
-    // Then 652 and 650 with two more winter walks the boards keep cleared
+    // Then 651 and 649 with the Sentiero dell’Olivo through the olive
+    // groves of Arco.
+    // Then 653 and 651 with two more winter walks the boards keep cleared
     // or prepared: the Altfass valley above Meransen to the Wieserhütte
     // (Gitschberg Jochtal)
-    expect(catalogue).toHaveLength(652);
-    expect(currentSiteTrails(catalogue)).toHaveLength(650);
+    expect(catalogue).toHaveLength(653);
+    expect(currentSiteTrails(catalogue)).toHaveLength(651);
   });
 
   test('requires the artwork the public trail page needs',()=>{

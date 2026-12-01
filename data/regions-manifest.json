@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T20:24:14.755Z",
+  "generatedAt": "2026-12-01T20:40:37.680Z",
   "regions": {
     "dolomites": {
-      "trailCount": 395,
-      "trails": "data/regions/dolomites-trails.js?v=d5465ac9b765",
+      "trailCount": 396,
+      "trails": "data/regions/dolomites-trails.js?v=aeee178c6e80",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -398,6 +398,7 @@
         "stenico-cascata-rio-bianco": "data/trail-details/stenico-cascata-rio-bianco.js?v=0d1a5b04cb73",
         "levico-forte-delle-benne": "data/trail-details/levico-forte-delle-benne.js?v=3d2584cde13e",
         "trento-cadine-sorasas": "data/trail-details/trento-cadine-sorasas.js?v=0799991d618c",
+        "arco-sentiero-dell-olivo": "data/trail-details/arco-sentiero-dell-olivo.js?v=066641687831",
         "winter-carezza-passeggiata-elisabetta": "data/trail-details/winter-carezza-passeggiata-elisabetta.js?v=28b13513bac3",
         "winter-maranza-valle-altafossa": "data/trail-details/winter-maranza-valle-altafossa.js?v=df774f78178c",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
@@ -1158,6 +1159,7 @@
     "stenico-cascata-rio-bianco": "dolomites",
     "levico-forte-delle-benne": "dolomites",
     "trento-cadine-sorasas": "dolomites",
+    "arco-sentiero-dell-olivo": "dolomites",
     "winter-carezza-passeggiata-elisabetta": "dolomites",
     "winter-maranza-valle-altafossa": "dolomites",
     "cinque-torri-assisted": "dolomites",
@@ -2069,6 +2071,7 @@
     "liguria-portofino-vetta-paraggi-loop": "portofino-vetta-paraggi-portofino-loop",
     "val-borbera-monte-giarolo": "monte-giarolo-loop-from-volpara",
     "liguria-masone-forte-geremia": "cascata-del-serpente-forte-geremia-loop-from-masone",
+    "arco-sentiero-dell-olivo": "sentiero-dell-olivo-arco",
     "winter-carezza-passeggiata-elisabetta": "carezza-elisabeth-promenade-winter",
     "winter-maranza-valle-altafossa": "altfasstal-wieserhuette-winter",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
@@ -2723,6 +2726,7 @@
     "portofino-vetta-paraggi-portofino-loop": "liguria-portofino-vetta-paraggi-loop",
     "monte-giarolo-loop-from-volpara": "val-borbera-monte-giarolo",
     "cascata-del-serpente-forte-geremia-loop-from-masone": "liguria-masone-forte-geremia",
+    "sentiero-dell-olivo-arco": "arco-sentiero-dell-olivo",
     "carezza-elisabeth-promenade-winter": "winter-carezza-passeggiata-elisabetta",
     "altfasstal-wieserhuette-winter": "winter-maranza-valle-altafossa",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",

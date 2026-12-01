@@ -479,6 +479,18 @@
         "highPoint": 1901
       }
     },
+    "arco-sentiero-dell-olivo": {
+      "highPoint": 250,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 250
+      }
+    },
     "ascona-locarno-foroglio-calnegia-foroglio": {
       "highPoint": 1105,
       "recommended": {
