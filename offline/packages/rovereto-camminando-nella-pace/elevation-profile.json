@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rovereto-camminando-nella-pace",
+  "distanceKm": 1.6,
+  "ascentM": 83,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 253
+    },
+    {
+      "km": 0.1,
+      "elev": 294
+    },
+    {
+      "km": 0.3,
+      "elev": 341
+    },
+    {
+      "km": 0.4,
+      "elev": 354
+    },
+    {
+      "km": 0.5,
+      "elev": 360
+    },
+    {
+      "km": 0.6,
+      "elev": 362
+    },
+    {
+      "km": 0.8,
+      "elev": 354
+    },
+    {
+      "km": 0.9,
+      "elev": 334
+    },
+    {
+      "km": 1,
+      "elev": 318
+    },
+    {
+      "km": 1.1,
+      "elev": 291
+    },
+    {
+      "km": 1.3,
+      "elev": 274
+    },
+    {
+      "km": 1.5,
+      "elev": 258
+    },
+    {
+      "km": 1.6,
+      "elev": 253
+    }
+  ]
+}

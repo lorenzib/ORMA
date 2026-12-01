@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ledro-land-art-pur",
+  "distanceKm": 2.5,
+  "ascentM": 67,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 696
+    },
+    {
+      "km": 0.2,
+      "elev": 699
+    },
+    {
+      "km": 0.4,
+      "elev": 708
+    },
+    {
+      "km": 0.6,
+      "elev": 725
+    },
+    {
+      "km": 0.8,
+      "elev": 715
+    },
+    {
+      "km": 1,
+      "elev": 722
+    },
+    {
+      "km": 1.2,
+      "elev": 748
+    },
+    {
+      "km": 1.3,
+      "elev": 763
+    },
+    {
+      "km": 1.5,
+      "elev": 757
+    },
+    {
+      "km": 1.7,
+      "elev": 734
+    },
+    {
+      "km": 1.9,
+      "elev": 723
+    },
+    {
+      "km": 2.1,
+      "elev": 712
+    },
+    {
+      "km": 2.3,
+      "elev": 705
+    },
+    {
+      "km": 2.5,
+      "elev": 696
+    }
+  ]
+}

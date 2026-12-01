@@ -3861,6 +3861,23 @@
       }
     },
     {
+      "id": "ledro-land-art-pur",
+      "approvedReviewId": "commons-ledro-land-art-pur-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-ledro-land-art-pur.jpg",
+        "heroImage": "images/trails/trentino-ledro-land-art-pur.jpg",
+        "imageAlt": "A sunny summer meadow with a wooden fence post in the foreground, a few houses at the edge of a pine wood and green mountains with pale rock faces under a clear blue sky",
+        "imageCredit": "The meadow by the Ledro Land Art path, below the mountains of the Valle di Ledro",
+        "imageCreditText": "The meadow by the Ledro Land Art path, below the mountains of the Valle di Ledro by Bultro",
+        "imageCreator": "Bultro",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ledro_Land_Art_1.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lesachtal-spazierweg-maria-luggau-gailweg",
       "approvedReviewId": "commons-lesachtal-spazierweg-maria-luggau-gailweg-on-route",
       "approvedAt": "2026-10-28T09:00:00.000Z",
@@ -3891,6 +3908,23 @@
         "imageLicence": "CC BY-SA 3.0 AT",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lesachtal_Tuffbad_23052007_03.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "levico-strada-dei-pescatori",
+      "approvedReviewId": "mapillary-levico-strada-dei-pescatori-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-levico-strada-dei-pescatori.jpg",
+        "heroImage": "images/trails/trentino-levico-strada-dei-pescatori.jpg",
+        "imageAlt": "Calm blue water mirrors a wooded hillside under a clear sky, seen from the end of a wooden bathing jetty with a metal ladder",
+        "imageCredit": "Lake Levico from the bathing jetty at the start of the walk",
+        "imageCreditText": "Lake Levico from the bathing jetty at the start of the walk by marcuscalabresus",
+        "imageCreator": "marcuscalabresus",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=311918814921485",
         "imageSourceType": "licensed-source"
       }
     },
@@ -4078,6 +4112,23 @@
         "imageLicence": "CC BY 2.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Menhir_di_Lugnacco_(Piemonte,_Italy)_(28670672554).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "madruzzo-roggia-di-calavino",
+      "approvedReviewId": "mapillary-madruzzo-roggia-di-calavino-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-madruzzo-roggia-di-calavino.jpg",
+        "heroImage": "images/trails/trentino-madruzzo-roggia-di-calavino.jpg",
+        "imageAlt": "A gravel path runs between a bank of tall fresh grass and a wooded slope in spring sunshine",
+        "imageCredit": "The gravel path on the walk at Calavino, in spring",
+        "imageCreditText": "The gravel path on the walk at Calavino, in spring by giocomai",
+        "imageCreator": "giocomai",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1035408897995068",
         "imageSourceType": "licensed-source"
       }
     },
@@ -7678,6 +7729,40 @@
       }
     },
     {
+      "id": "riva-bastione-santa-maria-maddalena",
+      "approvedReviewId": "mapillary-riva-bastione-santa-maria-maddalena-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-riva-bastione-santa-maria-maddalena.jpg",
+        "heroImage": "images/trails/trentino-riva-bastione-santa-maria-maddalena.jpg",
+        "imageAlt": "A narrow path covered in fallen orange leaves runs beside a wire fence under autumn trees, with the corner of a pale old building on the right",
+        "imageCredit": "A leaf-strewn stretch of the path above Riva del Garda in autumn",
+        "imageCreditText": "A leaf-strewn stretch of the path above Riva del Garda in autumn by mich74",
+        "imageCreator": "mich74",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=111605574324348",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "rovereto-camminando-nella-pace",
+      "approvedReviewId": "mapillary-rovereto-camminando-nella-pace-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-rovereto-camminando-nella-pace.jpg",
+        "heroImage": "images/trails/trentino-rovereto-camminando-nella-pace.jpg",
+        "imageAlt": "A dirt path strewn with leaves and pale stones climbs gently through a thin wood of slender trees, with green ground cover on both sides",
+        "imageCredit": "The woodland path up the Colle di Miravalle",
+        "imageCreditText": "The woodland path up the Colle di Miravalle by zonta72",
+        "imageCreator": "zonta72",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=5675647702475886",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "santa-maddalena",
       "approvedReviewId": "commons-santa-maddalena",
       "approvedAt": "2026-09-06T14:27:06.592Z",
@@ -8120,6 +8205,23 @@
       }
     },
     {
+      "id": "storo-castagneti-di-darzo",
+      "approvedReviewId": "mapillary-storo-castagneti-di-darzo-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-storo-castagneti-di-darzo.jpg",
+        "heroImage": "images/trails/trentino-storo-castagneti-di-darzo.jpg",
+        "imageAlt": "A wide gravel track strewn with fallen chestnut leaves runs beside a mesh fence through green woods, with puddles at the edge",
+        "imageCredit": "The track through the chestnut woods above Darzo, in autumn",
+        "imageCreditText": "The track through the chestnut woods above Darzo, in autumn by zonta72",
+        "imageCreator": "zonta72",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=174514484538385",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "talucco-ecomuseo-carbonaie",
       "approvedReviewId": "commons-talucco-ecomuseo-carbonaie-on-route",
       "approvedAt": "2026-11-19T21:00:00.000Z",
@@ -8133,6 +8235,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Casa_Canada_e_Rocca_Sbarua.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tenna-anello-del-colle",
+      "approvedReviewId": "commons-tenna-anello-del-colle-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-tenna-anello-del-colle.jpg",
+        "heroImage": "images/trails/trentino-tenna-anello-del-colle.jpg",
+        "imageAlt": "From a wooded hillside, a view down to a blue lake with the town of Levico Terme spread along its far shore, below forested mountains and pale rocky peaks",
+        "imageCredit": "Lake Levico and Levico Terme from the Colle di Tenna",
+        "imageCreditText": "Lake Levico and Levico Terme from the Colle di Tenna by Slaunger",
+        "imageCreator": "Slaunger",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Levico_Terme_from_near_Tenna_by_Slaunger_2013-07-16_cropped.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tenno-lago-di-tenno-canale",
+      "approvedReviewId": "mapillary-tenno-lago-di-tenno-canale-on-route",
+      "approvedAt": "2026-11-30T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-tenno-lago-di-tenno-canale.jpg",
+        "heroImage": "images/trails/trentino-tenno-lago-di-tenno-canale.jpg",
+        "imageAlt": "A turquoise lake below a steep wooded mountain with pale rock outcrops, under a blue sky with white clouds",
+        "imageCredit": "The turquoise Lago di Tenno from the lakeshore path",
+        "imageCreditText": "The turquoise Lago di Tenno from the lakeshore path by uwekoch",
+        "imageCreator": "uwekoch",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=494148464969798",
         "imageSourceType": "licensed-source"
       }
     },

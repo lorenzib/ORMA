@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:47:25.879Z",
+  "generatedAt": "2026-12-01T16:57:31.860Z",
   "regions": {
     "dolomites": {
-      "trailCount": 381,
-      "trails": "data/regions/dolomites-trails.js?v=cd87f60b9b67",
+      "trailCount": 389,
+      "trails": "data/regions/dolomites-trails.js?v=e28a5fbb47e1",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -386,6 +386,14 @@
         "steinegg-pyramidenrundweg": "data/trail-details/steinegg-pyramidenrundweg.js?v=de2c7f7f956b",
         "luesen-panoramaweg": "data/trail-details/luesen-panoramaweg.js?v=24e4b68c8ef6",
         "valgardena-troi-da-la-tambres": "data/trail-details/valgardena-troi-da-la-tambres.js?v=3b3c0d1bea0b",
+        "riva-bastione-santa-maria-maddalena": "data/trail-details/riva-bastione-santa-maria-maddalena.js?v=c397b1ac6278",
+        "rovereto-camminando-nella-pace": "data/trail-details/rovereto-camminando-nella-pace.js?v=0b7b70e7c35d",
+        "madruzzo-roggia-di-calavino": "data/trail-details/madruzzo-roggia-di-calavino.js?v=a73b9a9a6191",
+        "levico-strada-dei-pescatori": "data/trail-details/levico-strada-dei-pescatori.js?v=f0a8f6d5ac4f",
+        "tenna-anello-del-colle": "data/trail-details/tenna-anello-del-colle.js?v=452065a54b86",
+        "tenno-lago-di-tenno-canale": "data/trail-details/tenno-lago-di-tenno-canale.js?v=161e786d0ad5",
+        "storo-castagneti-di-darzo": "data/trail-details/storo-castagneti-di-darzo.js?v=9737efb33456",
+        "ledro-land-art-pur": "data/trail-details/ledro-land-art-pur.js?v=3c99f06e9ce2",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -513,7 +521,7 @@
     },
     "lombardy": {
       "trailCount": 30,
-      "trails": "data/regions/lombardy-trails.js?v=eb44c62d4a37",
+      "trails": "data/regions/lombardy-trails.js?v=ef8042269602",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -644,7 +652,7 @@
     },
     "veneto": {
       "trailCount": 6,
-      "trails": "data/regions/veneto-trails.js?v=0294b50cd8fb",
+      "trails": "data/regions/veneto-trails.js?v=36251e45c364",
       "details": {
         "veneto-archeovia-campetto-cima-marana": "data/trail-details/veneto-archeovia-campetto-cima-marana.js?v=0290eed059f7",
         "veneto-anello-del-muccion": "data/trail-details/veneto-anello-del-muccion.js?v=2ea10667fa72",
@@ -1122,6 +1130,14 @@
     "steinegg-pyramidenrundweg": "dolomites",
     "luesen-panoramaweg": "dolomites",
     "valgardena-troi-da-la-tambres": "dolomites",
+    "riva-bastione-santa-maria-maddalena": "dolomites",
+    "rovereto-camminando-nella-pace": "dolomites",
+    "madruzzo-roggia-di-calavino": "dolomites",
+    "levico-strada-dei-pescatori": "dolomites",
+    "tenna-anello-del-colle": "dolomites",
+    "tenno-lago-di-tenno-canale": "dolomites",
+    "storo-castagneti-di-darzo": "dolomites",
+    "ledro-land-art-pur": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1999,6 +2015,14 @@
     "valle-gesso-rifugio-soria-ellena": "rifugio-soria-ellena-from-san-giacomo-di-entracque",
     "veneto-tre-croci-marana-passo-della-porta": "marana-passo-della-porta-cai-203",
     "veneto-tre-croci-bertagnoli-passo-laghetto": "rifugio-bertagnoli-passo-laghetto-cai-204",
+    "riva-bastione-santa-maria-maddalena": "bastione-santa-maria-maddalena-riva-del-garda",
+    "rovereto-camminando-nella-pace": "camminando-nella-pace-rovereto",
+    "madruzzo-roggia-di-calavino": "roggia-di-calavino",
+    "levico-strada-dei-pescatori": "strada-dei-pescatori-lago-di-levico",
+    "tenna-anello-del-colle": "anello-del-colle-di-tenna",
+    "tenno-lago-di-tenno-canale": "lago-di-tenno-canale",
+    "storo-castagneti-di-darzo": "castagneti-di-darzo-storo",
+    "ledro-land-art-pur": "ledro-land-art-pur",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2629,6 +2653,14 @@
     "rifugio-soria-ellena-from-san-giacomo-di-entracque": "valle-gesso-rifugio-soria-ellena",
     "marana-passo-della-porta-cai-203": "veneto-tre-croci-marana-passo-della-porta",
     "rifugio-bertagnoli-passo-laghetto-cai-204": "veneto-tre-croci-bertagnoli-passo-laghetto",
+    "bastione-santa-maria-maddalena-riva-del-garda": "riva-bastione-santa-maria-maddalena",
+    "camminando-nella-pace-rovereto": "rovereto-camminando-nella-pace",
+    "roggia-di-calavino": "madruzzo-roggia-di-calavino",
+    "strada-dei-pescatori-lago-di-levico": "levico-strada-dei-pescatori",
+    "anello-del-colle-di-tenna": "tenna-anello-del-colle",
+    "lago-di-tenno-canale": "tenno-lago-di-tenno-canale",
+    "castagneti-di-darzo-storo": "storo-castagneti-di-darzo",
+    "ledro-land-art-pur": "ledro-land-art-pur",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
