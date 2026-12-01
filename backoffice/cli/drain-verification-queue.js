@@ -30,7 +30,7 @@ function summaryMarkdown(ledger){
       '',
       '| failures | error |','|---|---|',
       ...ledger.failureReasons.slice(0,8).map(entry=>
-        `| ${entry.count} | ${String(entry.message).replace(/\|/g,'\\|').slice(0,220)} |`),
+        `| ${entry.count} | ${String(entry.message).replace(/\\/g,'\\\\').replace(/\|/g,'\\|').slice(0,220)} |`),
       '',
     ]:[]),
     '| pass | outcome | done/attempted | reads | writes | duration |','|---|---|---|---|---|---|',...rows,

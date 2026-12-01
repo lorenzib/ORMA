@@ -84,8 +84,13 @@ describe('the desk hands over the route-shape command', () => {
     expect(source).toContain('copy.disabled=!ready;');
   });
 
-  test('a note carrying a quote does not break the command', () => {
-    expect(source).toContain(".replace(/\"/g,'\\\\\"')");
+  test('a note is single-quoted so the shell expands nothing in it', () => {
+    // Inside double quotes the shell still runs $(...) and backticks, so a
+    // note pasted from anywhere could run a command when the line is copied.
+    expect(source).toContain(".replace(/'/g,`'\\\\''`)");
+    expect(source).toContain('--note ${quoted}');
+    const quote = note => `'${note.replace(/'/g, `'\\''`)}'`;
+    expect(quote("it's $(whoami)")).toBe("'it'\\''s $(whoami)'");
   });
 
   test('the control is styled', () => {
