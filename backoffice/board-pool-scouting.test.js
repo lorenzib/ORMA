@@ -73,6 +73,17 @@ describe('the lane skips pools a laptop session holds',()=>{
     expect(why['Owner Board']).toMatch(/owner call/);
   });
 
+  test('every lane region is a real region id, and any spelling of it matches',()=>{
+    const manifest=JSON.parse(fs.readFileSync(path.join(root,'data/regions-manifest.json'),'utf8'));
+    const regions=manifest.regions||manifest;const ids=Array.isArray(regions)?regions.map(region=>region.id):Object.keys(regions);
+    for(const region of lane.LANE_REGIONS)expect(ids).toContain(region);
+    for(const spelling of ['frenchalps','french-alps','French Alps','FRENCH ALPS']){
+      const queue=lane.parseQueue(`| # | Pool | Region | Box | Notes | Status |\n|---|---|---|---|---|---|\n| 1 | A Board | ${spelling} | | | queued |`);
+      expect(lane.availablePools(queue)[0].skip).toBeNull();
+    }
+    expect(lane.unavailableBecause({publisher:'X',region:'switzerland',status:'queued'},[])).toMatch(/outside the lane's scope/);
+  });
+
   test('a status it does not recognise counts as taken',()=>{
     expect(lane.unavailableBecause({publisher:'X',region:'piedmont',status:'paused by owner'},[])).toMatch(/^status/);
     expect(lane.unavailableBecause({publisher:'X',region:'piedmont',status:'queued (screening 30 Nov)'},[])).toMatch(/^status/);

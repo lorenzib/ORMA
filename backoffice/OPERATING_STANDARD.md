@@ -2679,7 +2679,7 @@ de-duplicate against ("Dedupe against: A; B."), and a tour starting within
 published size limits never take one of a run's places. Adding a pool stays
 an owner call. The scope is the owner's of 30 November
 2026: the northern Italian Alps (Dolomites, Lombardy, Veneto, Piedmont,
-Liguria, with Trentino, Friuli and Aosta) and the French Alps.
+Liguria, with Friuli and Aosta) and the French Alps (`savoy`, `frenchalps`). A row's region is the id of the region file its walks go into; case, spaces and hyphens are ignored.
 
 **The rules are RULES.md's, applied by the laptop tools.** The run executes
 `scouting/ROUTINE.md` steps 2 to 5, dry: published size, the board page's
