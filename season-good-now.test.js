@@ -55,8 +55,10 @@ describe('where it is used', () => {
   });
 
   test('the tags say when the walk is back', () => {
-    expect(read('trail-blueprint.js')).toContain('outOfSeasonTag(');
-    expect(read('browse-trails.html')).toContain('outOfSeasonTag(');
+    // Audit 6: both go through the one season chip, which says when it is back.
+    expect(read('trail-blueprint.js')).toContain('seasonChip(');
+    expect(read('browse-trails.html')).toContain('seasonChip(');
+    expect(read('homepage-search.js')).toContain('seasonChip(');
     expect(read('scripts/generate-trail-pages.js')).toContain("L('Out of season · back in {month}'");
   });
 });
@@ -69,5 +71,20 @@ describe('featured this week', () => {
     const featured = collections.filter(c => !['FR', 'CH', 'AT'].includes(c.countryCode));
     expect(featured.length).toBeGreaterThan(0);
     expect(featured.some(c => c.id === 'savoy-hot-day')).toBe(false);
+  });
+});
+
+// Audit 6: one season chip, the same words on every card and trail page.
+describe('the one season chip',()=>{
+  test('in season it names the months',()=>{
+    const chip=words.seasonChip(summer,7,true);
+    expect(chip).toEqual({out:false,label:'In season · Jun–Oct'});
+  });
+  test('out of season it says when the walk is back',()=>{
+    const chip=words.seasonChip(summer,11,true);
+    expect(chip).toEqual({out:true,label:'Out of season · back in Jun'});
+  });
+  test('nothing without a record',()=>{
+    expect(words.seasonChip(null,7)).toBeNull();
   });
 });
