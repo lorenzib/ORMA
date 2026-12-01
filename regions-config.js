@@ -354,6 +354,20 @@
     ['Olivone', 46.5300, 8.9430, 'Valle di Blenio', 'switzerland', 'ticino'],
     ['Lugano', 46.0040, 8.9510, 'Lugano', 'switzerland', 'ticino'],
     ['Mendrisio', 45.8700, 8.9810, 'Mendrisiotto', 'switzerland', 'ticino'],
+    // Bern (Bernese Oberland): village centres, so each walk lands in its own valley.
+    ['Interlaken', 46.6863, 7.8632, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Leissigen', 46.6550, 7.7749, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Spiez', 46.6880, 7.6800, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Wimmis', 46.6757, 7.6358, 'Simmental – Diemtigtal', 'switzerland', 'bern'],
+    ['Oey (Diemtigtal)', 46.6593, 7.5763, 'Simmental – Diemtigtal', 'switzerland', 'bern'],
+    ['Zweisimmen', 46.5536, 7.3745, 'Saanenland – Upper Simmental', 'switzerland', 'bern'],
+    ['Gstaad', 46.4750, 7.2860, 'Saanenland – Upper Simmental', 'switzerland', 'bern'],
+    ['Gsteig b. Gstaad', 46.3853, 7.2674, 'Saanenland – Upper Simmental', 'switzerland', 'bern'],
+    ['Frutigen', 46.5880, 7.6480, 'Adelboden – Frutigen', 'switzerland', 'bern'],
+    ['Adelboden', 46.4925, 7.5595, 'Adelboden – Frutigen', 'switzerland', 'bern'],
+    ['Bergläger (Adelboden)', 46.4688, 7.5332, 'Adelboden – Frutigen', 'switzerland', 'bern'],
+    ['Kandersteg', 46.4947, 7.6745, 'Kandersteg – Gasterntal', 'switzerland', 'bern'],
+    ['Selden (Gasterntal)', 46.4451, 7.7249, 'Kandersteg – Gasterntal', 'switzerland', 'bern'],
 
     // ---- Valle d'Aosta ----
     // Courmayeur and Chamonix are 15 km apart through the Mont Blanc tunnel,
@@ -407,6 +421,7 @@
     ['Sauze d\'Oulx', 45.0270, 6.8590, 'Val di Susa', 'piedmont', 'torino'],
     ['Cesana / Claviere', 44.9540, 6.7520, 'Val di Susa', 'piedmont', 'torino'],
     ['Susa', 45.1370, 7.0500, 'Val di Susa', 'piedmont', 'torino'],
+    ['San Mauro Torinese / Superga', 45.1021, 7.7648, 'Turin hills', 'piedmont', 'torino'],
     ['Pragelato', 45.0145, 6.9415, 'Val Chisone – Pellice', 'piedmont', 'torino'],
     ['Fenestrelle', 45.0360, 7.0500, 'Val Chisone – Pellice', 'piedmont', 'torino'],
     ['Bobbio Pellice', 44.8080, 7.1170, 'Val Chisone – Pellice', 'piedmont', 'torino'],
@@ -465,6 +480,13 @@
     // The hills above Genoa: the Righi, at the top of the Zecca–Righi funicular,
     // above Val Bisagno.
     ['Genova – Righi', 44.4340, 8.9330, 'Genova hills – Val Bisagno', 'liguria', 'genova'],
+    // The Portofino promontory: Portofino Vetta above Camogli and the village
+    // of Portofino (Nominatim, 1 Dec 2026).
+    ['Portofino Vetta', 44.3356, 9.1707, 'Portofino promontory', 'liguria', 'genova'],
+    ['Portofino', 44.3036, 9.2096, 'Portofino promontory', 'liguria', 'genova'],
+    // The Piedmont side of the Ligurian Apennines: Volpara at the head of Val
+    // Borbera, below Monte Giarolo (Albera Ligure, province of Alessandria).
+    ['Volpara (Albera Ligure)', 44.7140, 9.1226, 'Val Borbera – Monte Giarolo', 'piedmont', 'alessandria'],
     // The French Alps south of Savoy (#1235): Isère's massifs, the Hautes-Alpes,
     // the Ubaye and the Mercantour valleys. Village centres checked against
     // Nominatim on 4 Nov 2026.

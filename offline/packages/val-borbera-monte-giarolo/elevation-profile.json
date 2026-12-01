@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "val-borbera-monte-giarolo",
+  "distanceKm": 11.5,
+  "ascentM": 704,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 942
+    },
+    {
+      "km": 0.9,
+      "elev": 913
+    },
+    {
+      "km": 1.8,
+      "elev": 957
+    },
+    {
+      "km": 2.6,
+      "elev": 974
+    },
+    {
+      "km": 3.5,
+      "elev": 1091
+    },
+    {
+      "km": 4.4,
+      "elev": 1088
+    },
+    {
+      "km": 5.3,
+      "elev": 1118
+    },
+    {
+      "km": 6.1,
+      "elev": 1187
+    },
+    {
+      "km": 7,
+      "elev": 1314
+    },
+    {
+      "km": 7.9,
+      "elev": 1431
+    },
+    {
+      "km": 8.8,
+      "elev": 1410
+    },
+    {
+      "km": 9.6,
+      "elev": 1297
+    },
+    {
+      "km": 10.5,
+      "elev": 1125
+    },
+    {
+      "km": 11.4,
+      "elev": 979
+    },
+    {
+      "km": 11.5,
+      "elev": 942
+    }
+  ]
+}

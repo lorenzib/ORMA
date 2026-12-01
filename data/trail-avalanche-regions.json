@@ -177,6 +177,12 @@
       ],
       "highPoint": 1805
     },
+    "arco-sentiero-dell-olivo": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 250
+    },
     "auronzo-namos": {
       "regions": [
         "IT-34-BL-03"
@@ -2180,6 +2186,20 @@
         "IT-36-PN-01"
       ],
       "highPoint": 1358
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1332
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1203
     },
     "prato-piazza": {
       "regions": [

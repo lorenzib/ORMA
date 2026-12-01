@@ -1196,6 +1196,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-masone-forte-geremia": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-portofino-vetta-paraggi-loop": {
+      "hours": 6.7,
+      "noSunShare": 0.05,
+      "points": 20
+    },
     "lombardia-bergamo-colle-maresana": {
       "hours": 8.2,
       "noSunShare": 0,
@@ -2196,6 +2206,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "piedmont-san-mauro-superga": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "hours": 2.2,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "hours": 0.4,
+      "noSunShare": 0.6,
+      "points": 20
+    },
     "prato-piazza": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -2608,6 +2633,11 @@
     },
     "unterengadin-zernez-brail": {
       "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "val-borbera-monte-giarolo": {
+      "hours": 7.2,
       "noSunShare": 0,
       "points": 20
     },

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T18:20:44.977Z",
+  "generatedAt": "2026-12-01T20:37:40.488Z",
   "regions": {
     "dolomites": {
-      "trailCount": 393,
-      "trails": "data/regions/dolomites-trails.js?v=f0668b9bd281",
+      "trailCount": 394,
+      "trails": "data/regions/dolomites-trails.js?v=00321e8f4b01",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -398,6 +398,7 @@
         "stenico-cascata-rio-bianco": "data/trail-details/stenico-cascata-rio-bianco.js?v=0d1a5b04cb73",
         "levico-forte-delle-benne": "data/trail-details/levico-forte-delle-benne.js?v=3d2584cde13e",
         "trento-cadine-sorasas": "data/trail-details/trento-cadine-sorasas.js?v=0799991d618c",
+        "arco-sentiero-dell-olivo": "data/trail-details/arco-sentiero-dell-olivo.js?v=066641687831",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -608,8 +609,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 37,
-      "trails": "data/regions/piedmont-trails.js?v=bf1bbb95a6e6",
+      "trailCount": 41,
+      "trails": "data/regions/piedmont-trails.js?v=4b956e561f62",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -647,7 +648,11 @@
         "val-tanaro-monte-galero": "data/trail-details/val-tanaro-monte-galero.js?v=48b02549ce0a",
         "valle-gesso-colletto-della-lausa": "data/trail-details/valle-gesso-colletto-della-lausa.js?v=150db80fedfc",
         "vermenagna-colle-della-boaria": "data/trail-details/vermenagna-colle-della-boaria.js?v=93de71652a0e",
-        "valle-gesso-rifugio-soria-ellena": "data/trail-details/valle-gesso-rifugio-soria-ellena.js?v=22b7bfdd8dbf"
+        "valle-gesso-rifugio-soria-ellena": "data/trail-details/valle-gesso-rifugio-soria-ellena.js?v=22b7bfdd8dbf",
+        "val-borbera-monte-giarolo": "data/trail-details/val-borbera-monte-giarolo.js?v=f60c59da5d30",
+        "piedmont-san-mauro-superga": "data/trail-details/piedmont-san-mauro-superga.js?v=c124cff18a90",
+        "piedmont-tino-aime-gravere-losa": "data/trail-details/piedmont-tino-aime-gravere-losa.js?v=164e752861dd",
+        "piedmont-tino-aime-losa-meana": "data/trail-details/piedmont-tino-aime-losa-meana.js?v=2a61f9a5c234"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -671,8 +676,8 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 7,
-      "trails": "data/regions/liguria-trails.js?v=d77c7ec162d8",
+      "trailCount": 9,
+      "trails": "data/regions/liguria-trails.js?v=f12ebf2d77eb",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=134b04a7a826",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=08a34b3a8311",
@@ -680,7 +685,9 @@
         "liguria-av-colle-di-nava-passo-di-prale": "data/trail-details/liguria-av-colle-di-nava-passo-di-prale.js?v=56d83c4a3972",
         "liguria-genova-righi-trensasco": "data/trail-details/liguria-genova-righi-trensasco.js?v=d70b626d6716",
         "liguria-arenzano-aguetta-lago-tina": "data/trail-details/liguria-arenzano-aguetta-lago-tina.js?v=35fb0a192522",
-        "liguria-beigua-foresta-deiva": "data/trail-details/liguria-beigua-foresta-deiva.js?v=bfb4c95929e2"
+        "liguria-beigua-foresta-deiva": "data/trail-details/liguria-beigua-foresta-deiva.js?v=bfb4c95929e2",
+        "liguria-portofino-vetta-paraggi-loop": "data/trail-details/liguria-portofino-vetta-paraggi-loop.js?v=b733ded8df21",
+        "liguria-masone-forte-geremia": "data/trail-details/liguria-masone-forte-geremia.js?v=26e55f26ade2"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -721,8 +728,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 22,
-      "trails": "data/regions/switzerland-trails.js?v=7220b34d68e2",
+      "trailCount": 29,
+      "trails": "data/regions/switzerland-trails.js?v=4be96db7750d",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -745,7 +752,14 @@
         "unterengadin-guarda-ardez-hike-between-two-engadin-villages": "data/trail-details/unterengadin-guarda-ardez-hike-between-two-engadin-villages.js?v=fe9d1a5c2a33",
         "unterengadin-s-charl-alp-sesvenna-return": "data/trail-details/unterengadin-s-charl-alp-sesvenna-return.js?v=818d9d9c0dbe",
         "unterengadin-zernez-brail": "data/trail-details/unterengadin-zernez-brail.js?v=a91c0f27972b",
-        "ascona-locarno-foroglio-calnegia-foroglio": "data/trail-details/ascona-locarno-foroglio-calnegia-foroglio.js?v=82d6b5f20ee2"
+        "ascona-locarno-foroglio-calnegia-foroglio": "data/trail-details/ascona-locarno-foroglio-calnegia-foroglio.js?v=82d6b5f20ee2",
+        "bern-leissigen-panoramabruecke-meielisalp": "data/trail-details/bern-leissigen-panoramabruecke-meielisalp.js?v=84a37d8d0402",
+        "bern-gsteig-chastalet": "data/trail-details/bern-gsteig-chastalet.js?v=6751cb1c72da",
+        "bern-interlaken-harder-kulm": "data/trail-details/bern-interlaken-harder-kulm.js?v=7acd8b702b08",
+        "bern-wimmis-oey-maerzenbecher": "data/trail-details/bern-wimmis-oey-maerzenbecher.js?v=3fc132c76ee0",
+        "bern-zweisimmen-burgenweg": "data/trail-details/bern-zweisimmen-burgenweg.js?v=0582bf556631",
+        "bern-adelboden-buetschi-hahnenmoos": "data/trail-details/bern-adelboden-buetschi-hahnenmoos.js?v=9be00b5545c6",
+        "bern-gasterntal-selden-gandboedeli": "data/trail-details/bern-gasterntal-selden-gandboedeli.js?v=8edde337619b"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1146,6 +1160,7 @@
     "stenico-cascata-rio-bianco": "dolomites",
     "levico-forte-delle-benne": "dolomites",
     "trento-cadine-sorasas": "dolomites",
+    "arco-sentiero-dell-olivo": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1336,6 +1351,10 @@
     "valle-gesso-colletto-della-lausa": "piedmont",
     "vermenagna-colle-della-boaria": "piedmont",
     "valle-gesso-rifugio-soria-ellena": "piedmont",
+    "val-borbera-monte-giarolo": "piedmont",
+    "piedmont-san-mauro-superga": "piedmont",
+    "piedmont-tino-aime-gravere-losa": "piedmont",
+    "piedmont-tino-aime-losa-meana": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -1349,6 +1368,8 @@
     "liguria-genova-righi-trensasco": "liguria",
     "liguria-arenzano-aguetta-lago-tina": "liguria",
     "liguria-beigua-foresta-deiva": "liguria",
+    "liguria-portofino-vetta-paraggi-loop": "liguria",
+    "liguria-masone-forte-geremia": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -1393,7 +1414,14 @@
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": "switzerland",
     "unterengadin-s-charl-alp-sesvenna-return": "switzerland",
     "unterengadin-zernez-brail": "switzerland",
-    "ascona-locarno-foroglio-calnegia-foroglio": "switzerland"
+    "ascona-locarno-foroglio-calnegia-foroglio": "switzerland",
+    "bern-leissigen-panoramabruecke-meielisalp": "switzerland",
+    "bern-gsteig-chastalet": "switzerland",
+    "bern-interlaken-harder-kulm": "switzerland",
+    "bern-wimmis-oey-maerzenbecher": "switzerland",
+    "bern-zweisimmen-burgenweg": "switzerland",
+    "bern-adelboden-buetschi-hahnenmoos": "switzerland",
+    "bern-gasterntal-selden-gandboedeli": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2035,6 +2063,20 @@
     "stenico-cascata-rio-bianco": "cascata-rio-bianco-stenico",
     "levico-forte-delle-benne": "forte-delle-benne-levico-terme",
     "trento-cadine-sorasas": "cadine-sorasas-trento",
+    "bern-leissigen-panoramabruecke-meielisalp": "leissigen-suspension-bridge-and-meielisalp-loop",
+    "bern-gsteig-chastalet": "chastalet-loop-from-gsteig",
+    "bern-interlaken-harder-kulm": "harder-kulm-from-interlaken-ost",
+    "bern-wimmis-oey-maerzenbecher": "wimmis-to-oey-and-back",
+    "bern-zweisimmen-burgenweg": "zweisimmen-castles-trail-loop",
+    "bern-adelboden-buetschi-hahnenmoos": "hahnenmoos-pass-from-berglaeger",
+    "bern-gasterntal-selden-gandboedeli": "gasterntal-loop-from-selden-to-gantboedeli",
+    "liguria-portofino-vetta-paraggi-loop": "portofino-vetta-paraggi-portofino-loop",
+    "val-borbera-monte-giarolo": "monte-giarolo-loop-from-volpara",
+    "liguria-masone-forte-geremia": "cascata-del-serpente-forte-geremia-loop-from-masone",
+    "arco-sentiero-dell-olivo": "sentiero-dell-olivo-arco",
+    "piedmont-san-mauro-superga": "san-mauro-torinese-basilica-di-superga",
+    "piedmont-tino-aime-gravere-losa": "gravere-madonna-della-losa-tino-aime",
+    "piedmont-tino-aime-losa-meana": "madonna-della-losa-meana-di-susa-tino-aime",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2677,6 +2719,20 @@
     "cascata-rio-bianco-stenico": "stenico-cascata-rio-bianco",
     "forte-delle-benne-levico-terme": "levico-forte-delle-benne",
     "cadine-sorasas-trento": "trento-cadine-sorasas",
+    "leissigen-suspension-bridge-and-meielisalp-loop": "bern-leissigen-panoramabruecke-meielisalp",
+    "chastalet-loop-from-gsteig": "bern-gsteig-chastalet",
+    "harder-kulm-from-interlaken-ost": "bern-interlaken-harder-kulm",
+    "wimmis-to-oey-and-back": "bern-wimmis-oey-maerzenbecher",
+    "zweisimmen-castles-trail-loop": "bern-zweisimmen-burgenweg",
+    "hahnenmoos-pass-from-berglaeger": "bern-adelboden-buetschi-hahnenmoos",
+    "gasterntal-loop-from-selden-to-gantboedeli": "bern-gasterntal-selden-gandboedeli",
+    "portofino-vetta-paraggi-portofino-loop": "liguria-portofino-vetta-paraggi-loop",
+    "monte-giarolo-loop-from-volpara": "val-borbera-monte-giarolo",
+    "cascata-del-serpente-forte-geremia-loop-from-masone": "liguria-masone-forte-geremia",
+    "sentiero-dell-olivo-arco": "arco-sentiero-dell-olivo",
+    "san-mauro-torinese-basilica-di-superga": "piedmont-san-mauro-superga",
+    "gravere-madonna-della-losa-tino-aime": "piedmont-tino-aime-gravere-losa",
+    "madonna-della-losa-meana-di-susa-tino-aime": "piedmont-tino-aime-losa-meana",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
