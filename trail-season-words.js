@@ -522,6 +522,18 @@
     return tx('Out of season · back in {month}', { month: name });
   }
 
+  // Audit 6: the one season chip every card and trail page shows. In season:
+  // "In season · Jun–Oct" ("Good all year" when every month suits). Out of
+  // season: "Out of season · back in June". null without a season record.
+  function seasonChip(season, month, short) {
+    const range = bestRange(season, short);
+    if (!range) return null;
+    const out = outOfSeasonTag(season, month, short);
+    if (out) return { out: true, label: out };
+    if (range === ALL_YEAR) return { out: false, label: tx('Good all year') };
+    return { out: false, label: tx('In season · {range}', { range }) };
+  }
+
   // A list in the order it came, with the walks out of season this month moved
   // to the end: the walks to go on now come first.
   function inSeasonFirst(items, seasonOf, month) {
@@ -531,7 +543,7 @@
     return now.concat(later);
   }
 
-  const api = { MONTH_NAMES, WINTER_SPORT_MONTHS, WINTER_WALK_MONTHS, HIGH_MOUNTAIN_M, monthName, monthRange, dayMonth, liftLine, roadLine, hutLine, describe, nowNote, bestMonths, outOfSeason, hiddenThisMonth, bestTime, bestRange, seasonFit, backInSeason, cameBackThisMonth, outOfSeasonTag, inSeasonFirst, DOG_SEASON_TAGS, dogSeasonsNow, WINTER_SUN_MONTHS, SUNNY_WINTER_HOURS, SHADY_WINTER_HOURS, winterSunTag, winterSunLine };
+  const api = { MONTH_NAMES, WINTER_SPORT_MONTHS, WINTER_WALK_MONTHS, HIGH_MOUNTAIN_M, monthName, monthRange, dayMonth, liftLine, roadLine, hutLine, describe, nowNote, bestMonths, outOfSeason, hiddenThisMonth, bestTime, bestRange, seasonFit, backInSeason, cameBackThisMonth, outOfSeasonTag, seasonChip, inSeasonFirst, DOG_SEASON_TAGS, dogSeasonsNow, WINTER_SUN_MONTHS, SUNNY_WINTER_HOURS, SHADY_WINTER_HOURS, winterSunTag, winterSunLine };
   global.DoloPawsTrailSeasonWords = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

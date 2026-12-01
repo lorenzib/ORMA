@@ -1763,6 +1763,7 @@ window.ORMA_PHRASES_IT = {
   "Out of season": "Fuori stagione",
   "Out of season · back in {month}": "Fuori stagione · torna a {month}",
   "Good all year": "Adatto tutto l’anno",
+  "In season · {range}": "Di stagione · {range}",
   "Best time: {range}": "Periodo migliore: {range}",
   "In season now": "In stagione ora",
   "best {range}": "meglio {range}",

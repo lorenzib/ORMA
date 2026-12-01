@@ -1172,7 +1172,7 @@
 </footer>
 
 <script src="/mobile-nav.js?v=20261030-1"></script>
-<script src="/i18n.js?v=20261201-21"></script>
+<script src="/i18n.js?v=20261201-51"></script>
 <script src="/trust/evidence-v1.js?v=20261006-2"></script>
 <script src="/trail-trust.js?v=20261118-1"></script>
 <script src="/scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -1189,7 +1189,7 @@
 <script src="/guest-context.js?v=20261030-1" defer></script>
 <script src="/auth-ui.js?v=20261030-1" defer></script>
 <script src="/discovery-state.js?v=20261125-4" defer></script>
-<script src="/trail-season-words.js?v=20261127-19" defer></script>
+<script src="/trail-season-words.js?v=20261201-51" defer></script>
 <script src="/trail-search.js?v=20261128-1" defer></script>
 <script src="/discovery-filters.js?v=20261128-1" defer></script>
 <script src="/comparison-state.js?v=20260815-4" defer></script>
@@ -1270,18 +1270,15 @@
     function seasonTags(trail){
       const words = window.DoloPawsTrailSeasonWords;
       if(!words) return '';
-      const best = words.bestTime(trail.season, true);
-      if(!best) return '';
-      const outLabel = words.outOfSeasonTag(trail.season, new Date().getMonth() + 1, true);
-      const out = outLabel
-        ? `<span class="browse-season browse-season--out">${esc(outLabel)}</span>` : '';
+      const chip = words.seasonChip(trail.season, new Date().getMonth() + 1, true);
+      if(!chip) return '';
       // Seasonal risks to dogs, only in the months they apply.
       const dog = (words.dogSeasonsNow ? words.dogSeasonsNow(trail.season, new Date().getMonth() + 1) : [])
         .map(risk => `<span class="browse-season browse-season--dog">${esc(risk.label)}</span>`).join('');
       // "Sunny in winter" or "Little winter sun", November to February.
       const sunTag = words.winterSunTag ? words.winterSunTag(trail.season, new Date().getMonth() + 1) : null;
       const sun = sunTag ? `<span class="browse-season browse-season--sun-${sunTag.kind}">${esc(sunTag.label)}</span>` : '';
-      return `${out}<span class="browse-season browse-season--best">${esc(best)}</span>${dog}${sun}`;
+      return `<span class="browse-season browse-season--${chip.out ? 'out' : 'best'}">${esc(chip.label)}</span>${dog}${sun}`;
     }
     const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, char => ({
       '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;',

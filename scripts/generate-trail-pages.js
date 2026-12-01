@@ -787,8 +787,16 @@ function seasonTagsHtml(t) {
   const sun = sunTag
     ? `<span class="dp-badge sp-tag sp-tag--sun sp-tag--sun-${sunTag.kind}" data-season-out="${sunMonths}" hidden><span>${escapeHtml(L(sunTag.kind === 'sunny' ? 'Sunny in winter' : 'Little winter sun'))}</span></span>`
     : '';
+  // Audit 6: one season chip. In season it reads "In season · June to
+  // October", shown only in those months; out of season the tag above says
+  // when the walk is back. A walk good all year says so all year.
+  const range = seasonWords.bestRange(t.season);
+  const inMonths = seasonWords.MONTH_NAMES.map((_, i) => (seasonWords.outOfSeason(t.season, i + 1) ? 0 : 1)).join('');
+  const bestChip = range === 'all-year'
+    ? `<span class="dp-badge sp-tag sp-tag--best"><span>${escapeHtml(L('Good all year'))}</span></span>`
+    : `<span class="dp-badge sp-tag sp-tag--best" data-season-out="${inMonths}" hidden><span>${escapeHtml(L('In season · {range}', { range }))}</span></span>`;
   return `${out}
-    <span class="dp-badge sp-tag sp-tag--best"><span>${escapeHtml(best)}</span></span>
+    ${bestChip}
     ${dog}
     ${sun}
     <script>(function(){var m=new Date().getMonth();document.querySelectorAll('.sp-tag[data-season-out]').forEach(function(tag){if(tag.getAttribute('data-season-out').charAt(m)==='1')tag.hidden=false;});})();</script>`;
