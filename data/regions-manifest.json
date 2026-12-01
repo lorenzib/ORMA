@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:47:25.879Z",
+  "generatedAt": "2026-12-01T16:58:09.554Z",
   "regions": {
     "dolomites": {
-      "trailCount": 381,
-      "trails": "data/regions/dolomites-trails.js?v=cd87f60b9b67",
+      "trailCount": 382,
+      "trails": "data/regions/dolomites-trails.js?v=78547da74dc2",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -386,6 +386,7 @@
         "steinegg-pyramidenrundweg": "data/trail-details/steinegg-pyramidenrundweg.js?v=de2c7f7f956b",
         "luesen-panoramaweg": "data/trail-details/luesen-panoramaweg.js?v=24e4b68c8ef6",
         "valgardena-troi-da-la-tambres": "data/trail-details/valgardena-troi-da-la-tambres.js?v=3b3c0d1bea0b",
+        "zoldo-passo-duran-rifugio-carestiato": "data/trail-details/zoldo-passo-duran-rifugio-carestiato.js?v=bfc71377f454",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1122,6 +1123,7 @@
     "steinegg-pyramidenrundweg": "dolomites",
     "luesen-panoramaweg": "dolomites",
     "valgardena-troi-da-la-tambres": "dolomites",
+    "zoldo-passo-duran-rifugio-carestiato": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1999,6 +2001,7 @@
     "valle-gesso-rifugio-soria-ellena": "rifugio-soria-ellena-from-san-giacomo-di-entracque",
     "veneto-tre-croci-marana-passo-della-porta": "marana-passo-della-porta-cai-203",
     "veneto-tre-croci-bertagnoli-passo-laghetto": "rifugio-bertagnoli-passo-laghetto-cai-204",
+    "zoldo-passo-duran-rifugio-carestiato": "passo-duran-rifugio-carestiato",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2629,6 +2632,7 @@
     "rifugio-soria-ellena-from-san-giacomo-di-entracque": "valle-gesso-rifugio-soria-ellena",
     "marana-passo-della-porta-cai-203": "veneto-tre-croci-marana-passo-della-porta",
     "rifugio-bertagnoli-passo-laghetto-cai-204": "veneto-tre-croci-bertagnoli-passo-laghetto",
+    "passo-duran-rifugio-carestiato": "zoldo-passo-duran-rifugio-carestiato",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

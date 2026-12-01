@@ -379,8 +379,10 @@ describe('the existing-site verification boundary',()=>{
     // delle Tre Croci: Marana to the Passo della Porta and the Rifugio
     // Bertagnoli to the Passo Laghetto (each one way on CAI's page, walked
     // there and back).
-    expect(catalogue).toHaveLength(628);
-    expect(currentSiteTrails(catalogue)).toHaveLength(626);
+    // Then 629 and 627 with one Dolomites walk from the Consorzio Val di
+    // Zoldo Turismo: Passo Duran to the Rifugio Carestiato.
+    expect(catalogue).toHaveLength(629);
+    expect(currentSiteTrails(catalogue)).toHaveLength(627);
   });
 
   test('requires the artwork the public trail page needs',()=>{

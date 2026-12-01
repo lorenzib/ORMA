@@ -631,5 +631,6 @@ window.ORMA_TRAIL_NAMES_IT = {
   "winter-steinegg-osservatorio": "Da Steinegg all’osservatorio di Gummer d’inverno",
   "winter-voels-voelser-weiher": "Da Völs al Völser Weiher d’inverno",
   "zoldo-bosco-secolare": "Da Astragal a Villa attraverso il bosco antico",
+  "zoldo-passo-duran-rifugio-carestiato": "Escursione al Rifugio Carestiato",
   "zoldo-rifugio-bosconero": "Da Pontesei al Rifugio Bosconero",
 };

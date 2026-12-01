@@ -2513,6 +2513,11 @@
       "name": "Rifugio Bertagnoli to Passo Laghetto (CAI 204)",
       "slug": "rifugio-bertagnoli-passo-laghetto-cai-204",
       "gloss": "a CAI path from the Rifugio Bertagnoli at La Piatta, above Crespadoro, across the young Chiampo stream and up past the Malghe Laghetto to the Passo Laghetto, and back"
+    },
+    "zoldo-passo-duran-rifugio-carestiato": {
+      "name": "Passo Duran to the Rifugio Carestiato",
+      "slug": "passo-duran-rifugio-carestiato",
+      "gloss": "a path and gravel road from Passo Duran across the Casera Duran pastures under the Moiazza to the Rifugio Carestiato, and back"
     }
   }
 }
