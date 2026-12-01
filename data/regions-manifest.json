@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T16:39:28.375Z",
+  "generatedAt": "2026-12-01T16:38:48.562Z",
   "regions": {
     "dolomites": {
       "trailCount": 389,
@@ -483,8 +483,8 @@
       "optional": []
     },
     "frenchalps": {
-      "trailCount": 22,
-      "trails": "data/regions/frenchalps-trails.js?v=abd0bb7f6665",
+      "trailCount": 27,
+      "trails": "data/regions/frenchalps-trails.js?v=2c045474df10",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=b3157e8f3310",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=8ed739df2c4d",
@@ -507,7 +507,12 @@
         "hautes-alpes-forts-dauphin-trois-tetes": "data/trail-details/hautes-alpes-forts-dauphin-trois-tetes.js?v=b42b20c78d60",
         "hautes-alpes-laval-drayeres": "data/trail-details/hautes-alpes-laval-drayeres.js?v=911245cf3e29",
         "hautes-alpes-lacs-long-et-rond": "data/trail-details/hautes-alpes-lacs-long-et-rond.js?v=c3285d46d795",
-        "hautes-alpes-lac-lavoir": "data/trail-details/hautes-alpes-lac-lavoir.js?v=67107664c401"
+        "hautes-alpes-lac-lavoir": "data/trail-details/hautes-alpes-lac-lavoir.js?v=67107664c401",
+        "alpes-de-haute-provence-sentier-de-la-rochaille": "data/trail-details/alpes-de-haute-provence-sentier-de-la-rochaille.js?v=f9ba06cb888e",
+        "alpes-de-haute-provence-les-metairies": "data/trail-details/alpes-de-haute-provence-les-metairies.js?v=5c9c64aaac5e",
+        "alpes-de-haute-provence-les-vistes-fouillouse": "data/trail-details/alpes-de-haute-provence-les-vistes-fouillouse.js?v=7df5d5587526",
+        "alpes-de-haute-provence-canal-de-l-adroit-colmars": "data/trail-details/alpes-de-haute-provence-canal-de-l-adroit-colmars.js?v=b252b8cbb7f6",
+        "alpes-maritimes-col-d-anelle": "data/trail-details/alpes-maritimes-col-d-anelle.js?v=22eb0ec0adb1"
       },
       "water": "data/regions/frenchalps-water.geojson",
       "hutsBars": "data/regions/frenchalps-huts-bars.geojson",
@@ -515,8 +520,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 29,
-      "trails": "data/regions/lombardy-trails.js?v=af3aa0e3485f",
+      "trailCount": 30,
+      "trails": "data/regions/lombardy-trails.js?v=ef8042269602",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -546,7 +551,8 @@
         "camonica-val-malza": "data/trail-details/camonica-val-malza.js?v=a41fa5921636",
         "lecco-valgreghentino-monte-di-brianza": "data/trail-details/lecco-valgreghentino-monte-di-brianza.js?v=5650b6faa7c6",
         "como-nesso-budanchen-waterfall": "data/trail-details/como-nesso-budanchen-waterfall.js?v=85f9fe6c86f0",
-        "lecco-cernusco-montevecchia-curone": "data/trail-details/lecco-cernusco-montevecchia-curone.js?v=4f05681224fa"
+        "lecco-cernusco-montevecchia-curone": "data/trail-details/lecco-cernusco-montevecchia-curone.js?v=4f05681224fa",
+        "como-intelvi-rifugio-prabello": "data/trail-details/como-intelvi-rifugio-prabello.js?v=3f27344086b5"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -598,8 +604,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 31,
-      "trails": "data/regions/piedmont-trails.js?v=d06f9595659d",
+      "trailCount": 37,
+      "trails": "data/regions/piedmont-trails.js?v=bf1bbb95a6e6",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -631,7 +637,13 @@
         "valsusa-villar-focchiardo-pian-dell-orso": "data/trail-details/valsusa-villar-focchiardo-pian-dell-orso.js?v=2178b0940c71",
         "valsusa-condove-sentiero-dei-morti": "data/trail-details/valsusa-condove-sentiero-dei-morti.js?v=05f1df779959",
         "valsusa-villar-dora-gir-dla-seja": "data/trail-details/valsusa-villar-dora-gir-dla-seja.js?v=c5f00686a51b",
-        "valsangone-sentiero-antica-frontiera": "data/trail-details/valsangone-sentiero-antica-frontiera.js?v=ab6e5d43ad78"
+        "valsangone-sentiero-antica-frontiera": "data/trail-details/valsangone-sentiero-antica-frontiera.js?v=ab6e5d43ad78",
+        "vermenagna-bric-berciassa": "data/trail-details/vermenagna-bric-berciassa.js?v=38ac7ddaae4b",
+        "valle-pesio-giro-delle-borgate": "data/trail-details/valle-pesio-giro-delle-borgate.js?v=42bd8ff9d446",
+        "val-tanaro-monte-galero": "data/trail-details/val-tanaro-monte-galero.js?v=48b02549ce0a",
+        "valle-gesso-colletto-della-lausa": "data/trail-details/valle-gesso-colletto-della-lausa.js?v=150db80fedfc",
+        "vermenagna-colle-della-boaria": "data/trail-details/vermenagna-colle-della-boaria.js?v=93de71652a0e",
+        "valle-gesso-rifugio-soria-ellena": "data/trail-details/valle-gesso-rifugio-soria-ellena.js?v=22b7bfdd8dbf"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -1218,6 +1230,11 @@
     "hautes-alpes-laval-drayeres": "frenchalps",
     "hautes-alpes-lacs-long-et-rond": "frenchalps",
     "hautes-alpes-lac-lavoir": "frenchalps",
+    "alpes-de-haute-provence-sentier-de-la-rochaille": "frenchalps",
+    "alpes-de-haute-provence-les-metairies": "frenchalps",
+    "alpes-de-haute-provence-les-vistes-fouillouse": "frenchalps",
+    "alpes-de-haute-provence-canal-de-l-adroit-colmars": "frenchalps",
+    "alpes-maritimes-col-d-anelle": "frenchalps",
     "lario-brunate-e-le-sue-chiese": "lombardy",
     "lario-pognana-lario-e-le-sculture-simposio": "lombardy",
     "lario-alla-ricerca-di-un-panorama-unico": "lombardy",
@@ -1247,6 +1264,7 @@
     "lecco-valgreghentino-monte-di-brianza": "lombardy",
     "como-nesso-budanchen-waterfall": "lombardy",
     "lecco-cernusco-montevecchia-curone": "lombardy",
+    "como-intelvi-rifugio-prabello": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -1302,6 +1320,12 @@
     "valsusa-condove-sentiero-dei-morti": "piedmont",
     "valsusa-villar-dora-gir-dla-seja": "piedmont",
     "valsangone-sentiero-antica-frontiera": "piedmont",
+    "vermenagna-bric-berciassa": "piedmont",
+    "valle-pesio-giro-delle-borgate": "piedmont",
+    "val-tanaro-monte-galero": "piedmont",
+    "valle-gesso-colletto-della-lausa": "piedmont",
+    "vermenagna-colle-della-boaria": "piedmont",
+    "valle-gesso-rifugio-soria-ellena": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -1973,6 +1997,18 @@
     "haute-savoie-lac-d-armancette": "lac-d-armancette-from-la-frasse",
     "haute-savoie-plateau-des-pres-par-la-balme": "plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge",
     "haute-savoie-sentier-de-lornaz-verchaix": "sentier-de-lornaz-loop-from-verchaix",
+    "como-intelvi-rifugio-prabello": "rifugio-prabello-swiss-border-loop",
+    "alpes-de-haute-provence-sentier-de-la-rochaille": "sentier-de-la-rochaille-from-meyronnes",
+    "alpes-de-haute-provence-les-metairies": "les-metairies-loop-from-la-condamine",
+    "alpes-de-haute-provence-les-vistes-fouillouse": "les-vistes-loop-from-fouillouse",
+    "alpes-de-haute-provence-canal-de-l-adroit-colmars": "canal-de-l-adroit-loop-from-colmars",
+    "alpes-maritimes-col-d-anelle": "col-d-anelle-from-saint-dalmas-le-selvage",
+    "vermenagna-bric-berciassa": "bric-berciassa-loop-from-tetto-sales",
+    "valle-pesio-giro-delle-borgate": "hamlets-loop-from-cappella-dell-olocco",
+    "val-tanaro-monte-galero": "monte-galero-loop-from-bocchino-delle-meraviglie",
+    "valle-gesso-colletto-della-lausa": "colletto-della-lausa-loop-from-entracque",
+    "vermenagna-colle-della-boaria": "colle-della-boaria-from-vallone-di-san-giovanni",
+    "valle-gesso-rifugio-soria-ellena": "rifugio-soria-ellena-from-san-giacomo-di-entracque",
     "riva-bastione-santa-maria-maddalena": "bastione-santa-maria-maddalena-riva-del-garda",
     "rovereto-camminando-nella-pace": "camminando-nella-pace-rovereto",
     "madruzzo-roggia-di-calavino": "roggia-di-calavino",
@@ -2597,6 +2633,18 @@
     "lac-d-armancette-from-la-frasse": "haute-savoie-lac-d-armancette",
     "plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge": "haute-savoie-plateau-des-pres-par-la-balme",
     "sentier-de-lornaz-loop-from-verchaix": "haute-savoie-sentier-de-lornaz-verchaix",
+    "rifugio-prabello-swiss-border-loop": "como-intelvi-rifugio-prabello",
+    "sentier-de-la-rochaille-from-meyronnes": "alpes-de-haute-provence-sentier-de-la-rochaille",
+    "les-metairies-loop-from-la-condamine": "alpes-de-haute-provence-les-metairies",
+    "les-vistes-loop-from-fouillouse": "alpes-de-haute-provence-les-vistes-fouillouse",
+    "canal-de-l-adroit-loop-from-colmars": "alpes-de-haute-provence-canal-de-l-adroit-colmars",
+    "col-d-anelle-from-saint-dalmas-le-selvage": "alpes-maritimes-col-d-anelle",
+    "bric-berciassa-loop-from-tetto-sales": "vermenagna-bric-berciassa",
+    "hamlets-loop-from-cappella-dell-olocco": "valle-pesio-giro-delle-borgate",
+    "monte-galero-loop-from-bocchino-delle-meraviglie": "val-tanaro-monte-galero",
+    "colletto-della-lausa-loop-from-entracque": "valle-gesso-colletto-della-lausa",
+    "colle-della-boaria-from-vallone-di-san-giovanni": "vermenagna-colle-della-boaria",
+    "rifugio-soria-ellena-from-san-giacomo-di-entracque": "valle-gesso-rifugio-soria-ellena",
     "bastione-santa-maria-maddalena-riva-del-garda": "riva-bastione-santa-maria-maddalena",
     "camminando-nella-pace-rovereto": "rovereto-camminando-nella-pace",
     "roggia-di-calavino": "madruzzo-roggia-di-calavino",

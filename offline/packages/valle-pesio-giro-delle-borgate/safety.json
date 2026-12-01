@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valle-pesio-giro-delle-borgate",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.76,
+    "ascentM": 429,
+    "highestPointM": 1205,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 94
+  },
+  "trailhead": {
+    "lat": 44.284797,
+    "lng": 7.682715,
+    "label": "The Cappella dell’Olocco above Vigna, Chiusa di Pesio, the published start (a few parking spaces by the chapel)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The climb up the wooded ridge to Tetti Baudinet is fairly steep: take it slowly with older or short-legged dogs.",
+    "There are many junctions between the hamlets: watch the waymarks closely, as the board advises.",
+    "Keep your dog on a lead on the last 1.5 km of lane back to the chapel, which mountain bikers also use.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Hamlets loop from the Cappella dell’Olocco": "Il giro delle borgate dalla Cappella dell’Olocco",
+    "The Cappella dell’Olocco above Vigna, Chiusa di Pesio, the published start (a few parking spaces by the chapel)": "La Cappella dell’Olocco sopra Vigna, Chiusa di Pesio, la partenza ufficiale (alcuni posti auto vicino alla cappella)",
+    "The climb up the wooded ridge to Tetti Baudinet is fairly steep: take it slowly with older or short-legged dogs.": "La salita lungo il crinale boscoso fino a Tetti Baudinet è abbastanza ripida: affrontala con calma con cani anziani o dalle zampe corte.",
+    "There are many junctions between the hamlets: watch the waymarks closely, as the board advises.": "Tra le borgate ci sono molti bivi: segui con attenzione i segnavia, come consiglia il portale.",
+    "Keep your dog on a lead on the last 1.5 km of lane back to the chapel, which mountain bikers also use.": "Tieni il cane al guinzaglio sull’ultimo 1,5 km di stradina fino alla cappella, usata anche dalle mountain bike."
+  }
+}

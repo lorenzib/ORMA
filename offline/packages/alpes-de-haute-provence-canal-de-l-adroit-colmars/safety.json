@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpes-de-haute-provence-canal-de-l-adroit-colmars",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.77,
+    "ascentM": 166,
+    "highestPointM": 1420,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 63
+  },
+  "trailhead": {
+    "lat": 44.180863,
+    "lng": 6.62723,
+    "label": "The tourist office of Colmars-les-Alpes, in the walled village on the D908, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The return runs beside the D908 for about 300 m and crosses it: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Canal de l’Adroit loop from Colmars": "Anello del Canal de l’Adroit da Colmars",
+    "The tourist office of Colmars-les-Alpes, in the walled village on the D908, the published start": "L’ufficio turistico di Colmars-les-Alpes, nel borgo fortificato sulla D908, la partenza ufficiale",
+    "The return runs beside the D908 for about 300 m and crosses it: keep your dog on a short lead there.": "Il ritorno costeggia la D908 per circa 300 m e la attraversa: lì tieni il cane al guinzaglio corto."
+  }
+}

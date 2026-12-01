@@ -2444,6 +2444,66 @@
       "slug": "sentier-de-lornaz-loop-from-verchaix",
       "gloss": "a short, shady loop from the church of Verchaix down through beech woods to the Valentine stream and back up by the hamlet of Lornaz"
     },
+    "como-intelvi-rifugio-prabello": {
+      "name": "Rifugio Prabello on the Swiss border",
+      "slug": "rifugio-prabello-swiss-border-loop",
+      "gloss": "a beech-wood loop from Pian delle Alpi up the old Linea Cadorna mule track to the Rifugio Prabello, and back along the border ridge with Switzerland"
+    },
+    "alpes-de-haute-provence-sentier-de-la-rochaille": {
+      "name": "Sentier de la Rochaille from Meyronnes",
+      "slug": "sentier-de-la-rochaille-from-meyronnes",
+      "gloss": "a discovery loop from Meyronnes up through the replanted Rochaille forest and its dry-stone walls to a Maginot-line blockhouse above the Ubayette valley, and back down by the Grange des Gascons"
+    },
+    "alpes-de-haute-provence-les-metairies": {
+      "name": "Les Métairies loop from La Condamine",
+      "slug": "les-metairies-loop-from-la-condamine",
+      "gloss": "a loop from La Condamine through the hamlet of Le Châtelard and up forest tracks to the old summer farms of Le Grach on the sunny side of the Ubaye valley, and back down the same way from La Chapelue"
+    },
+    "alpes-de-haute-provence-les-vistes-fouillouse": {
+      "name": "Les Vistes loop from Fouillouse",
+      "slug": "les-vistes-loop-from-fouillouse",
+      "gloss": "a short high loop from the hamlet of Fouillouse up the GR 5 to old concrete casemates on a grassy shoulder, and back across the slopes above the hamlet under the Chambeyron peaks"
+    },
+    "alpes-de-haute-provence-canal-de-l-adroit-colmars": {
+      "name": "Canal de l’Adroit loop from Colmars",
+      "slug": "canal-de-l-adroit-loop-from-colmars",
+      "gloss": "a loop from the walled village of Colmars-les-Alpes through the Porte de Savoie and over the Verdon, up to an old irrigation canal on the sunny slope, along it to a viewpoint with orientation tables, and back down to the village"
+    },
+    "alpes-maritimes-col-d-anelle": {
+      "name": "Col d’Anelle from Saint-Dalmas-le-Selvage",
+      "slug": "col-d-anelle-from-saint-dalmas-le-selvage",
+      "gloss": "a there-and-back from the high village of Saint-Dalmas-le-Selvage on the GR 5 track, past larch-wood hay barns on the Anelle plateau, to the Col d’Anelle and its view over the Tinée valley"
+    },
+    "vermenagna-bric-berciassa": {
+      "name": "Bric Berciassa loop from Tetto Sales",
+      "slug": "bric-berciassa-loop-from-tetto-sales",
+      "gloss": "a loop from the hamlet of Tetto Sales above Roccavione through chestnut groves and along a panoramic ridge to the votive pillars of the Bric Berciassa, the Colle Bercia and the Pilone della Battaglia, with views over the Cuneo plain to Monte Rosa"
+    },
+    "valle-pesio-giro-delle-borgate": {
+      "name": "Hamlets loop from the Cappella dell’Olocco",
+      "slug": "hamlets-loop-from-cappella-dell-olocco",
+      "gloss": "a loop from the Cappella dell’Olocco above the Pesio valley through chestnut woods and a string of old mountain hamlets, some restored and some in ruins, up to the Rifugio Baudinet and back through the beech wood"
+    },
+    "val-tanaro-monte-galero": {
+      "name": "Monte Galero loop from the Bocchino delle Meraviglie",
+      "slug": "monte-galero-loop-from-bocchino-delle-meraviglie",
+      "gloss": "a loop from the Bocchino delle Meraviglie above Garessio up through beech wood and along an open ridge to the summit cross of Monte Galero, one of the last Alpine peaks before Liguria, and back down past its rock pinnacles"
+    },
+    "valle-gesso-colletto-della-lausa": {
+      "name": "Colletto della Lausa loop from Entracque",
+      "slug": "colletto-della-lausa-loop-from-entracque",
+      "gloss": "a loop from the chapel of Sant’Antonio in Entracque on old mule tracks through mixed woods, past the mouth of the Gorge della Reina gorge to the ruins of Tetti Stramondin, down the Vallone di Costabella and over the Colletto della Lausa"
+    },
+    "vermenagna-colle-della-boaria": {
+      "name": "Colle della Boaria from the Vallone di San Giovanni",
+      "slug": "colle-della-boaria-from-vallone-di-san-giovanni",
+      "gloss": "a climb from the end of the road in the Vallone di San Giovanni above Limone Piemonte, past pastures, a deep gorge and karst meadows, to the Colle della Boaria on the French border, and back the same way"
+    },
+    "valle-gesso-rifugio-soria-ellena": {
+      "name": "Rifugio Soria Ellena from San Giacomo di Entracque",
+      "slug": "rifugio-soria-ellena-from-san-giacomo-di-entracque",
+      "gloss": "a climb on an old dirt road from San Giacomo di Entracque up the Vallone della Barra, where the park released bearded vultures, to the wide pastures of the Piano del Praiet and the Rifugio Soria Ellena below Monte Gelas, and back the same way"
+    },
     "riva-bastione-santa-maria-maddalena": {
       "name": "Bastione, Santa Maria Maddalena and the Foci di San Giacomo",
       "slug": "bastione-santa-maria-maddalena-riva-del-garda",

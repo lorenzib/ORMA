@@ -88,6 +88,91 @@
       }
     },
     {
+      "id": "alpes-de-haute-provence-canal-de-l-adroit-colmars",
+      "approvedReviewId": "commons-alpes-de-haute-provence-canal-de-l-adroit-colmars-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpes-de-haute-provence-colmars-porte-de-savoie.jpg",
+        "heroImage": "images/trails/alpes-de-haute-provence-colmars-porte-de-savoie.jpg",
+        "imageAlt": "The stone ramparts of a walled village with two square towers and a gate, seen from a small square on a summer afternoon",
+        "imageCredit": "The Porte de Savoie in the walls of Colmars-les-Alpes, on the walk",
+        "imageCreditText": "The Porte de Savoie in the walls of Colmars-les-Alpes, on the walk by rene boulay",
+        "imageCreator": "rene boulay",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Alpes_Haute_Provence_Colmars_Porte_Savoie_13072013_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "alpes-de-haute-provence-les-metairies",
+      "approvedReviewId": "commons-alpes-de-haute-provence-les-metairies-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpes-de-haute-provence-le-chatelard.jpg",
+        "heroImage": "images/trails/alpes-de-haute-provence-le-chatelard.jpg",
+        "imageAlt": "A small hamlet of stone houses with grey roofs perched on a rocky spur above a deep wooded gorge, with snowy peaks behind",
+        "imageCredit": "The hamlet of Le Châtelard, on the walk",
+        "imageCreditText": "The hamlet of Le Châtelard, on the walk by Pmau",
+        "imageCreator": "Pmau",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Le_Chatelard_-_img_50344.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "alpes-de-haute-provence-les-vistes-fouillouse",
+      "approvedReviewId": "commons-alpes-de-haute-provence-les-vistes-fouillouse-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpes-de-haute-provence-fouillouse-chapel.jpg",
+        "heroImage": "images/trails/alpes-de-haute-provence-fouillouse-chapel.jpg",
+        "imageAlt": "The gable and open bell tower of a small rendered chapel in front of a grey scree-covered mountain and green pastures with larches",
+        "imageCredit": "The chapel of Saint-Jean-Baptiste in Fouillouse, on the walk",
+        "imageCreditText": "The chapel of Saint-Jean-Baptiste in Fouillouse, on the walk by rene boulay",
+        "imageCreator": "rene boulay",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Alpes-De-Haute-Provence_Saint-Paul-Sur-Ubaye_Vers_Lac_Des_Neuf_Couleurs_Eglise_Fouillouze_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "alpes-de-haute-provence-sentier-de-la-rochaille",
+      "approvedReviewId": "commons-alpes-de-haute-provence-sentier-de-la-rochaille-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpes-de-haute-provence-vallee-ubayette.jpg",
+        "heroImage": "images/trails/alpes-de-haute-provence-vallee-ubayette.jpg",
+        "imageAlt": "A long green valley between forested mountainsides seen through pine trees on a sunny day, with higher bare peaks at its head",
+        "imageCredit": "The Ubayette valley from the Serre de la Plate ridge, on the walk",
+        "imageCreditText": "The Ubayette valley from the Serre de la Plate ridge, on the walk by Berrucomons",
+        "imageCreator": "Berrucomons",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_ubayette.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "alpes-maritimes-col-d-anelle",
+      "approvedReviewId": "commons-alpes-maritimes-col-d-anelle-on-route",
+      "approvedAt": "2026-11-30T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpes-maritimes-bois-d-anelle.jpg",
+        "heroImage": "images/trails/alpes-maritimes-bois-d-anelle.jpg",
+        "imageAlt": "A small wooden hut with a shingle roof on a sunny grassy clearing among tall larch trees",
+        "imageCredit": "A larch-wood hut in the Bois d’Anelle, beside the walk",
+        "imageCreditText": "A larch-wood hut in the Bois d’Anelle, beside the walk by Santiago Puig Vilado",
+        "imageCreator": "Santiago Puig Vilado",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:At_Bois_d'Annelle_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "altabadia-colfosco-rifugio-puez",
       "approvedReviewId": "mapillary-altabadia-colfosco-rifugio-puez-on-route",
       "approvedAt": "2026-11-05T17:00:00.000Z",
@@ -1087,6 +1172,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Colle_Santa_Lucia_in_Belluno,_Veneto,_Italy,_2025_September.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "como-intelvi-rifugio-prabello",
+      "approvedReviewId": "commons-como-intelvi-rifugio-prabello-on-route",
+      "approvedAt": "2026-11-30T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/como-intelvi-rifugio-prabello.jpg",
+        "heroImage": "images/trails/como-intelvi-rifugio-prabello.jpg",
+        "imageAlt": "A tall cream mountain hut with red shutters on a grassy ridge, picnic tables with checked cloths, walkers, a wooden fence and yellow signposts under a blue sky with big clouds",
+        "imageCredit": "The Rifugio Prabello on a September day, on the walk (cropped from a panorama)",
+        "imageCreditText": "The Rifugio Prabello on a September day, on the walk (cropped from a panorama) by Kaitu",
+        "imageCreator": "Kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Prabello_(foto_panoramica).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -8766,6 +8868,23 @@
       }
     },
     {
+      "id": "val-tanaro-monte-galero",
+      "approvedReviewId": "commons-val-tanaro-monte-galero-on-route",
+      "approvedAt": "2026-11-30T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/val-tanaro-monte-galero.jpg",
+        "heroImage": "images/trails/val-tanaro-monte-galero.jpg",
+        "imageAlt": "A tall metal summit cross with faded prayer flags on a white rock, above green wooded ridges and distant blue mountains under a clear sky",
+        "imageCredit": "The summit cross of Monte Galero, with Monte Armetta behind, on the walk",
+        "imageCreditText": "The summit cross of Monte Galero, with Monte Armetta behind, on the walk by F Ceragioli",
+        "imageCreator": "F Ceragioli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Monte_galero_croce_di_vetta_sfondo_armetta.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valchiavenna-ai-laghi-del-baldiscio",
       "approvedReviewId": "commons-valchiavenna-ai-laghi-del-baldiscio-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",
@@ -9497,6 +9616,57 @@
       }
     },
     {
+      "id": "valle-gesso-colletto-della-lausa",
+      "approvedReviewId": "commons-valle-gesso-colletto-della-lausa-on-route",
+      "approvedAt": "2026-11-30T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-gesso-gorge-della-reina.jpg",
+        "heroImage": "images/trails/valle-gesso-gorge-della-reina.jpg",
+        "imageAlt": "Tall golden limestone walls rising on both sides of a narrow rocky gorge, with dry autumn grass on the slopes under a deep blue sky",
+        "imageCredit": "The mouth of the Gorge della Reina, beside the walk",
+        "imageCreditText": "The mouth of the Gorge della Reina, beside the walk by Einaz80",
+        "imageCreator": "Einaz80",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gorge_della_Reina.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valle-gesso-rifugio-soria-ellena",
+      "approvedReviewId": "commons-valle-gesso-rifugio-soria-ellena-on-route",
+      "approvedAt": "2026-11-30T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-gesso-rifugio-soria-ellena.jpg",
+        "heroImage": "images/trails/valle-gesso-rifugio-soria-ellena.jpg",
+        "imageAlt": "A small white-and-red mountain refuge on a green rocky knoll at the head of a wide valley, below a grey rock peak with patches of snow and jagged ridges under white clouds",
+        "imageCredit": "The Rifugio Soria Ellena below Monte Gelas, at the end of the walk",
+        "imageCreditText": "The Rifugio Soria Ellena below Monte Gelas, at the end of the walk by Esponenziale",
+        "imageCreator": "Esponenziale",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Soria_Ellena_e_Monte_Gelas.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valle-pesio-giro-delle-borgate",
+      "approvedReviewId": "commons-valle-pesio-giro-delle-borgate-on-route",
+      "approvedAt": "2026-11-30T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-pesio-rifugio-baudinet.jpg",
+        "heroImage": "images/trails/valle-pesio-rifugio-baudinet.jpg",
+        "imageAlt": "Two restored stone mountain houses with a wooden balcony full of red geraniums at the top of a sunny meadow path, below a wooded hillside",
+        "imageCredit": "The Rifugio Baudinet, on the walk",
+        "imageCreditText": "The Rifugio Baudinet, on the walk by EdoBoo",
+        "imageCreator": "EdoBoo",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Baudinet.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valley-view",
       "approvedReviewId": "commons-valley-view",
       "approvedAt": "2026-09-07T16:37:15.690Z",
@@ -10020,6 +10190,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=609192865616638",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "vermenagna-bric-berciassa",
+      "approvedReviewId": "commons-vermenagna-bric-berciassa-on-route",
+      "approvedAt": "2026-11-30T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/vermenagna-bric-berciassa.jpg",
+        "heroImage": "images/trails/vermenagna-bric-berciassa.jpg",
+        "imageAlt": "A small stone-and-brick votive pillar with two benches and a flagpole on a grassy rocky summit under a deep blue sky",
+        "imageCredit": "The votive pillar on the Bric Berciassa summit, on the walk",
+        "imageCreditText": "The votive pillar on the Bric Berciassa summit, on the walk by Pampuco",
+        "imageCreator": "Pampuco",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bric_Berciassa_002.png",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "vermenagna-colle-della-boaria",
+      "approvedReviewId": "commons-vermenagna-colle-della-boaria-on-route",
+      "approvedAt": "2026-11-30T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/vermenagna-colle-della-boaria.jpg",
+        "heroImage": "images/trails/vermenagna-colle-della-boaria.jpg",
+        "imageAlt": "A granite border stone marked 219 beside a gravel track on a grassy pass, with a wooden cross and green rounded mountains behind under a blue sky",
+        "imageCredit": "Border stone 219 at the Colle della Boaria, the top of the walk",
+        "imageCreditText": "Border stone 219 at the Colle della Boaria, the top of the walk by Clwacker",
+        "imageCreator": "Clwacker",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:France-Italia.219_-01.jpg",
         "imageSourceType": "licensed-source"
       }
     },

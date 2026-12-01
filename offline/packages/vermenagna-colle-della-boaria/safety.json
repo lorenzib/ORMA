@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vermenagna-colle-della-boaria",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 502,
+    "highestPointM": 2052,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 44.174427,
+    "lng": 7.612774,
+    "label": "The end of the dirt road in the Vallone di San Giovanni above Limone Piemonte, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Colle della Boaria is on the French border: the other side is the Mercantour national park, where dogs are banned, so turn back at the col.",
+    "You ford the stream below the Gias sottano della Perla: it can run high after rain or snowmelt.",
+    "The climb is steep, with gravel zigzags in the gully: take it slowly with older or short-legged dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle della Boaria from the Vallone di San Giovanni": "Colle della Boaria dal Vallone di San Giovanni",
+    "The end of the dirt road in the Vallone di San Giovanni above Limone Piemonte, the published start": "Il termine della sterrata nel Vallone di San Giovanni sopra Limone Piemonte, la partenza ufficiale",
+    "The Colle della Boaria is on the French border: the other side is the Mercantour national park, where dogs are banned, so turn back at the col.": "Il Colle della Boaria è sul confine francese: dall’altra parte c’è il parco nazionale del Mercantour, dove i cani sono vietati, quindi torna indietro al colle.",
+    "You ford the stream below the Gias sottano della Perla: it can run high after rain or snowmelt.": "Sotto il Gias sottano della Perla guadi il torrente: dopo la pioggia o lo scioglimento della neve può essere alto.",
+    "The climb is steep, with gravel zigzags in the gully: take it slowly with older or short-legged dogs.": "La salita è ripida, con tornanti ghiaiosi nella gola: affrontala con calma con cani anziani o dalle zampe corte."
+  }
+}

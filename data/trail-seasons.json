@@ -99,6 +99,78 @@
         "highPoint": 1950
       }
     },
+    "alpes-de-haute-provence-canal-de-l-adroit-colmars": {
+      "highPoint": 1420,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1420
+      }
+    },
+    "alpes-de-haute-provence-les-metairies": {
+      "highPoint": 1956,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1956
+      }
+    },
+    "alpes-de-haute-provence-les-vistes-fouillouse": {
+      "highPoint": 2072,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2072
+      }
+    },
+    "alpes-de-haute-provence-sentier-de-la-rochaille": {
+      "highPoint": 1971,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1971
+      }
+    },
+    "alpes-maritimes-col-d-anelle": {
+      "highPoint": 1729,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1729
+      }
+    },
     "altabadia-colfosco-rifugio-puez": {
       "highPoint": 2485,
       "recommended": {
@@ -1060,6 +1132,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2248
+      }
+    },
+    "como-intelvi-rifugio-prabello": {
+      "highPoint": 1190,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1190
       }
     },
     "como-nesso-budanchen-waterfall": {
@@ -8683,6 +8767,20 @@
         "highPoint": 1729
       }
     },
+    "val-tanaro-monte-galero": {
+      "highPoint": 1657,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1657
+      }
+    },
     "valchiavenna-ai-laghi-del-baldiscio": {
       "highPoint": 2316,
       "recommended": {
@@ -9471,6 +9569,45 @@
         }
       }
     },
+    "valle-gesso-colletto-della-lausa": {
+      "highPoint": 1293,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1293
+      }
+    },
+    "valle-gesso-rifugio-soria-ellena": {
+      "highPoint": 1811,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1811
+      }
+    },
+    "valle-pesio-giro-delle-borgate": {
+      "highPoint": 1205,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1205
+      }
+    },
     "valley-view": {
       "highPoint": 1426,
       "snow": {
@@ -9920,6 +10057,34 @@
           "url": "https://www.outdooractive.com/it/r/804596740",
           "accessedAt": "2026-11-07"
         }
+      }
+    },
+    "vermenagna-bric-berciassa": {
+      "highPoint": 940,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 940
+      }
+    },
+    "vermenagna-colle-della-boaria": {
+      "highPoint": 2052,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2052
       }
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {

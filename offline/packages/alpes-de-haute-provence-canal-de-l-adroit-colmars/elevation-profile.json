@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpes-de-haute-provence-canal-de-l-adroit-colmars",
+  "distanceKm": 3.8,
+  "ascentM": 166,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1250
+    },
+    {
+      "km": 0.3,
+      "elev": 1274
+    },
+    {
+      "km": 0.6,
+      "elev": 1293
+    },
+    {
+      "km": 0.9,
+      "elev": 1393
+    },
+    {
+      "km": 1.2,
+      "elev": 1395
+    },
+    {
+      "km": 1.5,
+      "elev": 1405
+    },
+    {
+      "km": 1.8,
+      "elev": 1392
+    },
+    {
+      "km": 2,
+      "elev": 1396
+    },
+    {
+      "km": 2.3,
+      "elev": 1420
+    },
+    {
+      "km": 2.6,
+      "elev": 1360
+    },
+    {
+      "km": 2.9,
+      "elev": 1275
+    },
+    {
+      "km": 3.2,
+      "elev": 1252
+    },
+    {
+      "km": 3.5,
+      "elev": 1245
+    },
+    {
+      "km": 3.8,
+      "elev": 1248
+    }
+  ]
+}

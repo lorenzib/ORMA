@@ -362,10 +362,23 @@ describe('the existing-site verification boundary',()=>{
     // Then 614 and 612 with two more Asters (CEN 74) walks: the Plateau des
     // Prés by La Balme from Notre-Dame-de-la-Gorge, and the Sentier de
     // Lornaz at Verchaix.
-    // Then 622 and 620 with the first eight Trentino walks outside the
+    // Then 615 and 613 with one Lombardy walk from the in-Lombardia
+    // re-screen: the Rifugio Prabello on the Swiss border.
+    // Then 620 and 618 with five walks from the southern French Alps: the
+    // Sentier de la Rochaille, Les Métairies, Les Vistes and the Canal de
+    // l’Adroit (Alpes-de-Haute-Provence department) and the Col d’Anelle
+    // (Parc national du Mercantour).
+    // Then 622 and 620 with two walks from the Alpi Marittime park board:
+    // the Bric Berciassa loop above Roccavione and the hamlets loop from
+    // the Cappella dell’Olocco in the Pesio valley.
+    // Then 626 and 624 with four more walks from the Alpi Marittime park
+    // board: Monte Galero above Garessio, the Colletto della Lausa loop
+    // from Entracque, the Colle della Boaria above Limone Piemonte and the
+    // Rifugio Soria Ellena from San Giacomo di Entracque.
+    // Then 634 and 632 with the first eight Trentino walks outside the
     // Dolomites box: Garda Trentino, Ledro, Valsugana, Rovereto and Storo.
-    expect(catalogue).toHaveLength(622);
-    expect(currentSiteTrails(catalogue)).toHaveLength(620);
+    expect(catalogue).toHaveLength(634);
+    expect(currentSiteTrails(catalogue)).toHaveLength(632);
   });
 
   test('requires the artwork the public trail page needs',()=>{
