@@ -513,6 +513,23 @@
       }
     },
     {
+      "id": "arco-sentiero-dell-olivo",
+      "approvedReviewId": "mapillary-arco-sentiero-dell-olivo-on-route",
+      "approvedAt": "2026-12-01T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-arco-sentiero-dell-olivo.jpg",
+        "heroImage": "images/trails/trentino-arco-sentiero-dell-olivo.jpg",
+        "imageAlt": "A gravel path runs past a low dry-stone wall and a signpost, between grassy olive groves and a pale scree slope with autumn trees, in low sunshine",
+        "imageCredit": "The path through the olive groves of Arco, below the Coste di Baone",
+        "imageCreditText": "The path through the olive groves of Arco, below the Coste di Baone by mich74",
+        "imageCreator": "mich74",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=7208102252575590",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "ascona-locarno-foroglio-calnegia-foroglio",
       "approvedReviewId": "commons-ascona-locarno-foroglio-calnegia-foroglio-on-route",
       "approvedAt": "2026-11-28T20:00:00.000Z",
@@ -594,6 +611,125 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cumulo_legna_auronzo.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bern-adelboden-buetschi-hahnenmoos",
+      "approvedReviewId": "mapillary-bern-adelboden-buetschi-hahnenmoos-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-adelboden-buetschi-path.jpg",
+        "heroImage": "images/trails/bern-adelboden-buetschi-path.jpg",
+        "imageAlt": "A wide gravel track through flowering green alpine pasture, climbing towards a mountain inn on a grassy ridge under a blue sky",
+        "imageCredit": "The track over the high pastures on the way to the Hahnenmoos pass",
+        "imageCreditText": "The track over the high pastures on the way to the Hahnenmoos pass by Yha1",
+        "imageCreator": "Yha1",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1683958405680216",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bern-gasterntal-selden-gandboedeli",
+      "approvedReviewId": "commons-bern-gasterntal-selden-gandboedeli-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-gasterntal-kander-selden.jpg",
+        "heroImage": "images/trails/bern-gasterntal-kander-selden.jpg",
+        "imageAlt": "A rushing glacial river over a wide bed of grey stones between fir woods, with steep green mountains and patches of snow at the head of the valley",
+        "imageCredit": "The Kander at Selden, at the start of the walk",
+        "imageCreditText": "The Kander at Selden, at the start of the walk by Adrian Michael",
+        "imageCreator": "Adrian Michael",
+        "imageLicence": "CC BY 2.5",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kander_Selden.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bern-gsteig-chastalet",
+      "approvedReviewId": "commons-bern-gsteig-chastalet-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-gsteig-innergsteig-footbridge.jpg",
+        "heroImage": "images/trails/bern-gsteig-innergsteig-footbridge.jpg",
+        "imageAlt": "A narrow metal footbridge with railings leading into green woodland, beside a post of yellow Swiss hiking signs",
+        "imageCredit": "The Innergsteig footbridge over the Saane, on the walk",
+        "imageCreditText": "The Innergsteig footbridge over the Saane, on the walk by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Innergsteig-Steg_%C3%BCber_die_Saane,_Gsteig_BE_20220618-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bern-interlaken-harder-kulm",
+      "approvedReviewId": "commons-bern-interlaken-harder-kulm-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-harder-kulm-view.jpg",
+        "heroImage": "images/trails/bern-harder-kulm-view.jpg",
+        "imageAlt": "A view down a wooded slope to a turquoise lake and the town of Interlaken on the valley floor, below rugged mountains with spring snow on the tops",
+        "imageCredit": "Interlaken and the lake from the path up the Harder",
+        "imageCreditText": "Interlaken and the lake from the path up the Harder by Robot8A",
+        "imageCreator": "Robot8A",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Interlaken_2023_15_24_38_417000.jpeg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bern-leissigen-panoramabruecke-meielisalp",
+      "approvedReviewId": "commons-bern-leissigen-panoramabruecke-meielisalp-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-leissigen-station.jpg",
+        "heroImage": "images/trails/bern-leissigen-station.jpg",
+        "imageAlt": "A brown wooden station building with a blue Leissigen sign beside the railway, a wooded mountainside and big summer clouds behind",
+        "imageCredit": "Leissigen station, the start and end of the walk",
+        "imageCreditText": "Leissigen station, the start and end of the walk by Foto Fitti",
+        "imageCreator": "Foto Fitti",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Leissigen,_Switzerland_-_panoramio_(2).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bern-wimmis-oey-maerzenbecher",
+      "approvedReviewId": "commons-bern-wimmis-oey-maerzenbecher-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-wimmis-forest.jpg",
+        "heroImage": "images/trails/bern-wimmis-forest.jpg",
+        "imageAlt": "Dark fir trees and a larch turning orange in front of a pale limestone mountain under a blue sky",
+        "imageCredit": "Autumn woods on the walk between Wimmis and Oey",
+        "imageCreditText": "Autumn woods on the walk between Wimmis and Oey by Geri340",
+        "imageCreator": "Geri340",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Umgebung_Diemtigtal_07.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bern-zweisimmen-burgenweg",
+      "approvedReviewId": "commons-bern-zweisimmen-burgenweg-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bern-zweisimmen-ey-bridge.jpg",
+        "heroImage": "images/trails/bern-zweisimmen-ey-bridge.jpg",
+        "imageAlt": "A curved white steel footbridge over a fast grey-green river, with meadows, scattered farmhouses and wooded hills behind",
+        "imageCredit": "The Ey bridge over the Simme at Zweisimmen, on the walk",
+        "imageCreditText": "The Ey bridge over the Simme at Zweisimmen, on the walk by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ey-Br%C3%BCcke_%C3%BCber_die_Simme,_Zweisimmen_BE_20220604-jag9889.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -4048,6 +4184,40 @@
       }
     },
     {
+      "id": "liguria-cinque-terre-manarola-marvede",
+      "approvedReviewId": "commons-liguria-cinque-terre-manarola-marvede-on-route",
+      "approvedAt": "2026-12-01T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-manarola-volastra-stairway.jpg",
+        "heroImage": "images/trails/liguria-manarola-volastra-stairway.jpg",
+        "imageAlt": "A wide stone stairway climbs between an old dry-stone wall with a doorway and olive trees, with a walker high up the steps, on a bright summer day",
+        "imageCredit": "The stepped mule track up to Volastra, on the walk",
+        "imageCreditText": "The stepped mule track up to Volastra, on the walk by Lukas Beck",
+        "imageCreator": "Lukas Beck",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Riomaggiore_Volastra_lub_2023-06-28_img01_Aufstieg.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-cinque-terre-telegrafo-cigoletta",
+      "approvedReviewId": "commons-liguria-cinque-terre-telegrafo-cigoletta-on-route",
+      "approvedAt": "2026-12-01T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-telegrafo-ridge-volastra-mesco.jpg",
+        "heroImage": "images/trails/liguria-telegrafo-ridge-volastra-mesco.jpg",
+        "imageAlt": "A wooded ridge drops to the sea, with the small village of Volastra on its terraces below and the grey cliffs of the Punta Mesco headland across a deep blue bay",
+        "imageCredit": "The view from the ridge over Volastra to Punta Mesco, on the walk",
+        "imageCreditText": "The view from the ridge over Volastra to Punta Mesco, on the walk by Terensky",
+        "imageCreator": "Terensky",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Volastra_e_punta_Mesco_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-genova-righi-trensasco",
       "approvedReviewId": "commons-liguria-genova-righi-trensasco-on-route",
       "approvedAt": "2026-11-28T23:00:00.000Z",
@@ -4061,6 +4231,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Panorama_dal_percorso_Righi_-_Trensasco_-_Gennaio_2018.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-masone-forte-geremia",
+      "approvedReviewId": "commons-liguria-masone-forte-geremia-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-masone-view-to-the-sea.jpg",
+        "heroImage": "images/trails/liguria-masone-view-to-the-sea.jpg",
+        "imageAlt": "Rolling green wooded hills falling towards a calm hazy sea, with a single wind turbine and a small coastal town on the shore, under a pale evening sky",
+        "imageCredit": "The view over the wooded hills to the sea from the walk above Masone",
+        "imageCreditText": "The view over the wooded hills to the sea from the walk above Masone by Terensky",
+        "imageCreator": "Terensky",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vista_verso_il_mare_-_panoramio_(3).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-portofino-vetta-paraggi-loop",
+      "approvedReviewId": "mapillary-liguria-portofino-vetta-paraggi-loop-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-portofino-vetta-woodland-track.jpg",
+        "heroImage": "images/trails/liguria-portofino-vetta-woodland-track.jpg",
+        "imageAlt": "A wide earth track running through a sunny spring wood of slender trees, with fresh green grass on the bank above it",
+        "imageCredit": "The woodland track below Portofino Vetta, on the walk",
+        "imageCreditText": "The woodland track below Portofino Vetta, on the walk by poto",
+        "imageCreator": "poto",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=480659856696662",
         "imageSourceType": "licensed-source"
       }
     },
@@ -7406,6 +7610,57 @@
       }
     },
     {
+      "id": "piedmont-san-mauro-superga",
+      "approvedReviewId": "commons-piedmont-san-mauro-superga-on-route",
+      "approvedAt": "2026-12-01T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-superga-basilica.jpg",
+        "heroImage": "images/trails/piedmont-superga-basilica.jpg",
+        "imageAlt": "The pale yellow Baroque Basilica di Superga with its columned portico, great dome and a bell tower, under a blue spring sky with light clouds",
+        "imageCredit": "The Basilica di Superga, the turning point of the walk",
+        "imageCreditText": "The Basilica di Superga, the turning point of the walk by Incola",
+        "imageCreator": "Incola",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Basilica_di_Superga_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "piedmont-tino-aime-gravere-losa",
+      "approvedReviewId": "commons-piedmont-tino-aime-gravere-losa-on-route",
+      "approvedAt": "2026-12-01T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-gravere-case-carboneri.jpg",
+        "heroImage": "images/trails/piedmont-gravere-case-carboneri.jpg",
+        "imageAlt": "Two small stone houses and a white cottage at the edge of a flowering meadow, with tall firs and a leafy tree behind and a wooden fence in front, under a summer sky with white clouds",
+        "imageCredit": "The hamlet of the Case Carboneri, on the walk",
+        "imageCreditText": "The hamlet of the Case Carboneri, on the walk by Martj9",
+        "imageCreator": "Martj9",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Case_Carboneri_-_Gravere.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "piedmont-tino-aime-losa-meana",
+      "approvedReviewId": "commons-piedmont-tino-aime-losa-meana-on-route",
+      "approvedAt": "2026-12-01T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-armona-cappella-annunziata.jpg",
+        "heroImage": "images/trails/piedmont-armona-cappella-annunziata.jpg",
+        "imageAlt": "A small yellow chapel with a stone roof, a little bell gable and pots of red geraniums by its door, on a cobbled lane beside a wooded slope under a blue sky",
+        "imageCredit": "The Cappella dell’Annunziata at Armona, on the walk",
+        "imageCreditText": "The Cappella dell’Annunziata at Armona, on the walk by Martj9",
+        "imageCreator": "Martj9",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cappella_dell'Annunziata_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "prato-piazza",
       "approvedReviewId": "VFbeAfQdaIwz5AswUWlH",
       "approvedAt": "2026-09-05T14:54:28.997Z",
@@ -8915,6 +9170,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:BfZernezTotal.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "val-borbera-monte-giarolo",
+      "approvedReviewId": "commons-val-borbera-monte-giarolo-on-route",
+      "approvedAt": "2026-12-01T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/val-borbera-monte-giarolo.jpg",
+        "heroImage": "images/trails/val-borbera-monte-giarolo.jpg",
+        "imageAlt": "A rutted track climbing a bare, straw-coloured grassy dome to a small statue on the summit, beside a tall radio mast with white dishes, under a deep blue sky",
+        "imageCredit": "The last 200 m to the summit of Monte Giarolo and its statue of Christ, on the walk",
+        "imageCreditText": "The last 200 m to the summit of Monte Giarolo and its statue of Christ, on the walk by Terensky",
+        "imageCreator": "Terensky",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:200_metri_alla_cima_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -10649,6 +10921,40 @@
         "imageLicence": "CC BY-SA 3.0 AT",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Weißensee_Kärnten_(2).JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "winter-carezza-passeggiata-elisabetta",
+      "approvedReviewId": "commons-winter-carezza-passeggiata-elisabetta-on-route",
+      "approvedAt": "2026-12-01T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/winter-carezza-pitschoeler-chapel.jpg",
+        "heroImage": "images/trails/winter-carezza-pitschoeler-chapel.jpg",
+        "imageAlt": "A small chapel with a stone bell tower and a shingled spire beside a lane with snow on the verges, above a wooded valley with snowy peaks on the horizon, under a clear blue sky",
+        "imageCredit": "The chapel by the Pitschöler farm on the walk, in February",
+        "imageCreditText": "The chapel by the Pitschöler farm on the walk, in February by Tommes",
+        "imageCreator": "Tommes",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kapelle_beim_Pitsch%C3%B6ler_(Welschnofen)_(06).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "winter-maranza-valle-altafossa",
+      "approvedReviewId": "mapillary-winter-maranza-valle-altafossa-on-route",
+      "approvedAt": "2026-12-01T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/winter-maranza-altafossa-forest-track.jpg",
+        "heroImage": "images/trails/winter-maranza-altafossa-forest-track.jpg",
+        "imageAlt": "A wide gravel forest track runs between tall spruces towards a green mountain top in sunshine at the end of the valley",
+        "imageCredit": "The forest track at the start of the walk into the Altfass valley, in summer",
+        "imageCreditText": "The forest track at the start of the walk into the Altfass valley, in summer by mischl7",
+        "imageCreator": "mischl7",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=318210066322105",
         "imageSourceType": "licensed-source"
       }
     },

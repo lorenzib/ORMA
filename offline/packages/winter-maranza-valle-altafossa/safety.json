@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "winter-maranza-valle-altafossa",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.2,
+    "ascentM": 308,
+    "highestPointM": 1837,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 46.824589,
+    "lng": 11.647985,
+    "label": "The paid car park at the entrance to the Altfass valley above Meransen, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.8409921,
+      "lng": 11.6505444,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.8519575,
+      "lng": 11.6608823,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.8660087,
+      "lng": 11.6635411,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Icy patches on the prepared path after a frost: spikes help.",
+    "The valley sides are steep: after heavy snowfall check the avalanche bulletin and stay on the prepared path.",
+    "The first 190 m is on the Großbergstraße, an unpaved access road: keep your dog close.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Altfass valley to the Wieserhütte in winter": "La Valle Altafossa fino al Rifugio Wieser d’inverno",
+    "The paid car park at the entrance to the Altfass valley above Meransen, the published start": "Il parcheggio a pagamento all’ingresso della Valle Altafossa sopra Maranza, la partenza ufficiale",
+    "Icy patches on the prepared path after a frost: spikes help.": "Tratti ghiacciati sul sentiero preparato dopo una gelata: i ramponcini aiutano.",
+    "The valley sides are steep: after heavy snowfall check the avalanche bulletin and stay on the prepared path.": "I fianchi della valle sono ripidi: dopo forti nevicate consulta il bollettino valanghe e resta sul sentiero preparato.",
+    "The first 190 m is on the Großbergstraße, an unpaved access road: keep your dog close.": "I primi 190 m sono sulla Großbergstraße, una strada d’accesso sterrata: tieni il cane vicino."
+  }
+}

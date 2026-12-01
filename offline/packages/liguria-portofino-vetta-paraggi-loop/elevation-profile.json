@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-portofino-vetta-paraggi-loop",
+  "distanceKm": 13.9,
+  "ascentM": 620,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 382
+    },
+    {
+      "km": 1.1,
+      "elev": 429
+    },
+    {
+      "km": 2.1,
+      "elev": 489
+    },
+    {
+      "km": 3.2,
+      "elev": 390
+    },
+    {
+      "km": 4.2,
+      "elev": 225
+    },
+    {
+      "km": 5.3,
+      "elev": 24
+    },
+    {
+      "km": 6.3,
+      "elev": 41
+    },
+    {
+      "km": 7.4,
+      "elev": 118
+    },
+    {
+      "km": 8.4,
+      "elev": 241
+    },
+    {
+      "km": 9.5,
+      "elev": 294
+    },
+    {
+      "km": 10.5,
+      "elev": 316
+    },
+    {
+      "km": 11.6,
+      "elev": 468
+    },
+    {
+      "km": 12.6,
+      "elev": 441
+    },
+    {
+      "km": 13.7,
+      "elev": 408
+    },
+    {
+      "km": 13.9,
+      "elev": 382
+    }
+  ]
+}

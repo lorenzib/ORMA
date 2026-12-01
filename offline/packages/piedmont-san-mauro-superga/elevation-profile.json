@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-mauro-superga",
+  "distanceKm": 7.6,
+  "ascentM": 476,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 201
+    },
+    {
+      "km": 0.6,
+      "elev": 241
+    },
+    {
+      "km": 1.2,
+      "elev": 291
+    },
+    {
+      "km": 1.7,
+      "elev": 367
+    },
+    {
+      "km": 2.3,
+      "elev": 433
+    },
+    {
+      "km": 2.9,
+      "elev": 579
+    },
+    {
+      "km": 3.5,
+      "elev": 659
+    },
+    {
+      "km": 4.1,
+      "elev": 648
+    },
+    {
+      "km": 4.7,
+      "elev": 579
+    },
+    {
+      "km": 5.2,
+      "elev": 474
+    },
+    {
+      "km": 5.8,
+      "elev": 367
+    },
+    {
+      "km": 6.4,
+      "elev": 327
+    },
+    {
+      "km": 7,
+      "elev": 245
+    },
+    {
+      "km": 7.6,
+      "elev": 208
+    }
+  ]
+}

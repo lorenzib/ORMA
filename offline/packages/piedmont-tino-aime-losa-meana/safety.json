@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tino-aime-losa-meana",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.6,
+    "ascentM": 636,
+    "highestPointM": 1203,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 45.114359,
+    "lng": 7.034467,
+    "label": "Madonna della Losa (Gravere), by the old abbey, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.3 km (out and back) is graded T2 (mountain path), with a steep, stony descent on the path and the old mule track: take it slowly with older or short-legged dogs.",
+    "All the climbing, about 570 m, comes on the way back up to Madonna della Losa: keep enough energy and water for it.",
+    "The walk crosses and briefly follows the Pian del Frais road (SP254), used by cars and cyclists heading for the Colle delle Finestre in summer: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3)": "Sui passi di Tino Aime, tappa 3: da Madonna della Losa a Meana di Susa",
+    "Madonna della Losa (Gravere), by the old abbey, the published start": "Madonna della Losa (Gravere), accanto all’antica abbazia, la partenza indicata",
+    "About 3.3 km (out and back) is graded T2 (mountain path), with a steep, stony descent on the path and the old mule track: take it slowly with older or short-legged dogs.": "Circa 3,3 km (andata e ritorno) sono di grado T2 (sentiero di montagna), con una discesa ripida e sassosa sul sentiero e sulla vecchia mulattiera: affrontala con calma con cani anziani o dalle zampe corte.",
+    "All the climbing, about 570 m, comes on the way back up to Madonna della Losa: keep enough energy and water for it.": "Tutta la salita, circa 570 m, è al ritorno verso Madonna della Losa: tieni energie e acqua per affrontarla.",
+    "The walk crosses and briefly follows the Pian del Frais road (SP254), used by cars and cyclists heading for the Colle delle Finestre in summer: keep your dog on a short lead there.": "Il percorso attraversa e segue per un breve tratto la strada del Pian del Frais (SP254), percorsa d’estate da auto e ciclisti diretti al Colle delle Finestre: lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -177,6 +177,12 @@
       ],
       "highPoint": 1805
     },
+    "arco-sentiero-dell-olivo": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 250
+    },
     "auronzo-namos": {
       "regions": [
         "IT-34-BL-03"
@@ -2181,6 +2187,20 @@
       ],
       "highPoint": 1358
     },
+    "piedmont-tino-aime-gravere-losa": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1332
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1203
+    },
     "prato-piazza": {
       "regions": [
         "IT-32-BZ-19"
@@ -3221,6 +3241,20 @@
         "IT-32-BZ-15"
       ],
       "highPoint": 772
+    },
+    "winter-carezza-passeggiata-elisabetta": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 1630
+    },
+    "winter-maranza-valle-altafossa": {
+      "regions": [
+        "IT-32-BZ-09"
+      ],
+      "highPoint": 1837
     },
     "winter-pozza-canto-acqua": {
       "regions": [
