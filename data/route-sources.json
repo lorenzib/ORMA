@@ -4730,6 +4730,70 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-11-30T23:00:00.000Z"
     },
+    "riva-bastione-santa-maria-maddalena": {
+      "url": "https://www.outdooractive.com/it/r/45392850",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "Bastione - S. Maria Maddalena - Foci San Giacomo",
+      "quote": "Distanza 4,3 km · Durata 1:30 h · Salita 215 m · Discesa 219 m · Difficoltà T2",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "rovereto-camminando-nella-pace": {
+      "url": "https://www.outdooractive.com/it/r/804511141",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Camminando nella Pace - sentiero dei Premi Nobel per la Pace",
+      "quote": "Distanza 1,6 km · Durata 0:35 h · Salita 83 m · Discesa 83 m · Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "madruzzo-roggia-di-calavino": {
+      "url": "https://www.outdooractive.com/it/r/65866798",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "La Roggia di Calavino",
+      "quote": "Distanza 3,8 km · Durata 1:15 h · Salita 160 m · Discesa 160 m · Difficoltà T2",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "levico-strada-dei-pescatori": {
+      "url": "https://www.outdooractive.com/it/r/13133707",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Passeggiata - Strada dei pescatori al Lago di Levico",
+      "quote": "Distanza 4,5 km · Durata 1:00 h · Salita 25 m · Discesa 27 m · Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "tenna-anello-del-colle": {
+      "url": "https://www.outdooractive.com/it/r/13063972",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Passeggiata - ANELLO DEL COLLE DI TENNA",
+      "quote": "Distanza 4,2 km · Durata 1:15 h · Salita 146 m · Discesa 147 m · Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "tenno-lago-di-tenno-canale": {
+      "url": "https://www.outdooractive.com/it/r/10496474",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "Dal lago di Tenno a Canale, una passeggiata nel verde",
+      "quote": "Distanza 4,5 km · Durata 1:30 h · Salita 60 m · Discesa 60 m · Difficoltà T1",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "storo-castagneti-di-darzo": {
+      "url": "https://www.outdooractive.com/it/r/805956478",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "I castagneti di Darzo (strada dei borei) e l’oro giallo di Storo",
+      "quote": "Distanza 8,3 km · Durata 2:30 h · Salita 245 m · Discesa 245 m · Difficoltà T1",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
+    "ledro-land-art-pur": {
+      "url": "https://www.outdooractive.com/it/r/28721425",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "Alla scoperta di Ledro Land Art",
+      "quote": "Distanza 2,6 km · Durata 1:00 h · Salita 67 m · Discesa 67 m · Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-11-30T14:00:00.000Z"
+    },
     "zoldo-passo-duran-rifugio-carestiato": {
       "url": "https://www.outdooractive.com/it/r/803833627",
       "publisher": "Consorzio Val di Zoldo Turismo (on Outdooractive)",

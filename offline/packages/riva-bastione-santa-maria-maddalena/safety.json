@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "trailId": "riva-bastione-santa-maria-maddalena",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.3,
+    "ascentM": 215,
+    "highestPointM": 298,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 56
+  },
+  "trailhead": {
+    "lat": 45.885953,
+    "lng": 10.837909,
+    "label": "The foot of the paved path to the Bastione in Riva del Garda, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8861605,
+      "lng": 10.839213,
+      "label": "Antico lavatoio",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8860689,
+      "lng": 10.8396857,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8848751,
+      "lng": 10.8387205,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8918348,
+      "lng": 10.8345708,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8968229,
+      "lng": 10.8317205,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8959366,
+      "lng": 10.8346021,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8949133,
+      "lng": 10.8359095,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8947278,
+      "lng": 10.8368724,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Garda Trentino grades the walk T2, and about 90 m of the woodland path and its steps is a mountain path (T2): wear proper shoes and take the steps slowly with your dog.",
+    "The stepped path down to the Foci di San Giacomo is steep and slippery when wet: take it slowly with your dog.",
+    "About 150 m of the walk is on Via Monte Oro, a busier road at the edge of Riva: keep your dog close.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bastione, Santa Maria Maddalena and the Foci di San Giacomo": "Bastione, Santa Maria Maddalena e Foci di San Giacomo",
+    "The foot of the paved path to the Bastione in Riva del Garda, the published start": "L’inizio del sentiero lastricato per il Bastione a Riva del Garda, la partenza ufficiale",
+    "Garda Trentino grades the walk T2, and about 90 m of the woodland path and its steps is a mountain path (T2): wear proper shoes and take the steps slowly with your dog.": "Garda Trentino classifica il percorso T2, e circa 90 m del sentiero nel bosco e dei suoi gradini sono sentiero di montagna (T2): porta scarpe adatte e affronta i gradini con calma insieme al cane.",
+    "The stepped path down to the Foci di San Giacomo is steep and slippery when wet: take it slowly with your dog.": "Il sentiero a gradini che scende alle Foci di San Giacomo è ripido e scivoloso se bagnato: affrontalo con calma insieme al cane.",
+    "About 150 m of the walk is on Via Monte Oro, a busier road at the edge of Riva: keep your dog close.": "Circa 150 m del percorso sono su via Monte Oro, una strada più trafficata ai margini di Riva: tieni il cane vicino."
+  }
+}

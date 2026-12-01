@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tenna-anello-del-colle",
+  "distanceKm": 4.3,
+  "ascentM": 146,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 479
+    },
+    {
+      "km": 0.3,
+      "elev": 523
+    },
+    {
+      "km": 0.7,
+      "elev": 555
+    },
+    {
+      "km": 1,
+      "elev": 552
+    },
+    {
+      "km": 1.3,
+      "elev": 581
+    },
+    {
+      "km": 1.7,
+      "elev": 595
+    },
+    {
+      "km": 2,
+      "elev": 596
+    },
+    {
+      "km": 2.3,
+      "elev": 570
+    },
+    {
+      "km": 2.6,
+      "elev": 556
+    },
+    {
+      "km": 2.9,
+      "elev": 536
+    },
+    {
+      "km": 3.3,
+      "elev": 490
+    },
+    {
+      "km": 3.6,
+      "elev": 531
+    },
+    {
+      "km": 3.9,
+      "elev": 503
+    },
+    {
+      "km": 4.3,
+      "elev": 479
+    }
+  ]
+}

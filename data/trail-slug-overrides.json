@@ -2514,6 +2514,46 @@
       "slug": "rifugio-bertagnoli-passo-laghetto-cai-204",
       "gloss": "a CAI path from the Rifugio Bertagnoli at La Piatta, above Crespadoro, across the young Chiampo stream and up past the Malghe Laghetto to the Passo Laghetto, and back"
     },
+    "riva-bastione-santa-maria-maddalena": {
+      "name": "Bastione, Santa Maria Maddalena and the Foci di San Giacomo",
+      "slug": "bastione-santa-maria-maddalena-riva-del-garda",
+      "gloss": "a paved path up to Riva’s Bastione, a woodland path past the old hermitage chapel of Santa Maria Maddalena and steps down to the Foci di San Giacomo, back through the edge of Riva"
+    },
+    "rovereto-camminando-nella-pace": {
+      "name": "Camminando nella Pace, Castel Dante to the Campana dei Caduti",
+      "slug": "camminando-nella-pace-rovereto",
+      "gloss": "a short woodland path from the Castel Dante war ossuary up the Colle di Miravalle to the Campana dei Caduti peace bell, past panels on the Nobel Peace Prize winners"
+    },
+    "madruzzo-roggia-di-calavino": {
+      "name": "The Roggia di Calavino gorge",
+      "slug": "roggia-di-calavino",
+      "gloss": "a path up the narrow Canevai gorge beside the waterfalls of the Roggia di Calavino, and back down through the Nosiola vineyards"
+    },
+    "levico-strada-dei-pescatori": {
+      "name": "The Strada dei Pescatori on Lake Levico",
+      "slug": "strada-dei-pescatori-lago-di-levico",
+      "gloss": "a level gravel lakeside path from the Parco Segantini beach along the shore of Lake Levico to its narrowest point, and back"
+    },
+    "tenna-anello-del-colle": {
+      "name": "The Colle di Tenna loop",
+      "slug": "anello-del-colle-di-tenna",
+      "gloss": "a dirt road through vineyards and a little wood on the hill between Lakes Levico and Caldonazzo, past the chapel of San Valentino and the Forte di Tenna"
+    },
+    "tenno-lago-di-tenno-canale": {
+      "name": "Lago di Tenno to Canale",
+      "slug": "lago-di-tenno-canale",
+      "gloss": "a path round the turquoise Lago di Tenno and a track through the woods to the medieval village of Canale, and back"
+    },
+    "storo-castagneti-di-darzo": {
+      "name": "The chestnut woods of Darzo",
+      "slug": "castagneti-di-darzo-storo",
+      "gloss": "flat lanes through the maize fields of Storo, the old chestnut road of the Borei above Darzo, and the cycle path back along the Chiese"
+    },
+    "ledro-land-art-pur": {
+      "name": "Ledro Land Art in the Pur pine wood",
+      "slug": "ledro-land-art-pur",
+      "gloss": "a woodland path past outdoor artworks in the pine wood of Pur beside the Assat stream, to Malga Cita and back on a quiet lane"
+    },
     "zoldo-passo-duran-rifugio-carestiato": {
       "name": "Passo Duran to the Rifugio Carestiato",
       "slug": "passo-duran-rifugio-carestiato",

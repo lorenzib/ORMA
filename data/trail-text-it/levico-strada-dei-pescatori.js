@@ -1,0 +1,16 @@
+// levico-strada-dei-pescatori in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "a level gravel lakeside path from the Parco Segantini beach along the shore of Lake Levico to its narrowest point, and back": "un sentiero pianeggiante in ghiaia dalla spiaggia del Parco Segantini lungo la riva del Lago di Levico fino al suo punto più stretto, e ritorno",
+  "An easy, level lakeside walk on the Strada dei Pescatori along the shore of Lake Levico, from the Parco Segantini beach to the narrowest point of the lake and back. 4.5 km, about 1 h.": "Una facile passeggiata in piano sulla Strada dei Pescatori lungo la riva del Lago di Levico, dalla spiaggia del Parco Segantini fino al punto più stretto del lago e ritorno. 4,5 km, circa 1 h.",
+  "Start at the free beach in the Parco Segantini: 4.5 km there and back, almost flat, about 1 h as the board lists. The path is fine all year, also with a pushchair.": "Parti dalla spiaggia libera del Parco Segantini: 4,5 km andata e ritorno, quasi in piano, circa 1 h come indica l’APT. Il percorso è adatto tutto l’anno, anche con il passeggino.",
+  "The path gets very slippery during and after rain, as the board warns: keep away from its edge above the water": "Il sentiero diventa molto scivoloso durante e dopo la pioggia, come avverte l’APT: stai lontano dal ciglio sopra l’acqua",
+  "Level gravel lakeside path": "Sentiero pianeggiante in ghiaia lungo il lago",
+  "The free beach at the Parco Segantini on Lake Levico, the published start": "La spiaggia libera del Parco Segantini sul Lago di Levico, la partenza ufficiale",
+  "Calm blue water mirrors a wooded hillside under a clear sky, seen from the end of a wooden bathing jetty with a metal ladder": "Acqua azzurra e calma riflette una collina boscosa sotto un cielo limpido, vista dalla punta di un pontile in legno con una scaletta di metallo",
+  "Partly shaded by the trees along the shore; open by the beach at the start.": "In parte all’ombra degli alberi lungo la riva; scoperto presso la spiaggia alla partenza.",
+  "Start at the free beach in the Parco Segantini on the shore of Lake Levico, below Levico Terme, the board’s start.": "Parti dalla spiaggia libera del Parco Segantini sulla riva del Lago di Levico, sotto Levico Terme, la partenza indicata dall’APT.",
+  "Follow the gravel Strada dei Pescatori along the shore on the mountain side of the lake, past benches and fitness panels, to the narrowest point of the lake. Come back the same way to the Parco Segantini.": "Segui la Strada dei Pescatori in ghiaia lungo la sponda a monte del lago, oltre panchine e cartelli con esercizi, fino al punto più stretto del lago. Torna per la stessa via al Parco Segantini.",
+  "Parco Segantini beach; Strada dei Pescatori along the mountain-side shore to the narrowest point of the lake; back the same way.": "Spiaggia del Parco Segantini; Strada dei Pescatori lungo la sponda a monte fino al punto più stretto del lago; ritorno per la stessa via.",
+  "Drinking water": "Acqua potabile",
+  "Lake Levico from the bathing jetty at the start of the walk": "Il Lago di Levico dal pontile alla partenza del percorso"
+});
