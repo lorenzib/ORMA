@@ -30,12 +30,13 @@ const REGION_ORDER=Object.freeze(['dolomites','friuli']);
 
 // Tours screened per run. Each one is one Outdooractive page, one dry line
 // build against Overpass and, if it survives, a Commons photo search paced at
-// 5 s. Twelve keeps a run well under an hour and polite to every host.
+// 5 s. A run of 12 took 40-48 minutes; the owner raised the default to the
+// cap of 25 on 1 Dec 2026, about 90-100 minutes and still polite to every host.
 // Holds that say a check did not run, not that the walk broke a rule: the
 // tour stays unscreened so a later run tries it again.
 const RETRY_RULES=new Set(['photo-check-not-run','not-screened']);
 
-const DEFAULT_PER_RUN=12;
+const DEFAULT_PER_RUN=25;
 const MAX_PER_RUN=25;
 
 const OPEN_LICENCES=/^(cc[ -]?by(-sa)?([ -]\d(\.\d)?)?|cc0|public domain|pd)/i;
