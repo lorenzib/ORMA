@@ -81505,6 +81505,212 @@
       startPoint: { lat: 45.917925, lng: 10.883783, label: "The Garda Trentino info point on Viale delle Palme in Arco, the published start" },
       desc: "A loop through the olive groves of Arco, past the castle and along the foot of the Coste di Baone to the thousand-year-old Olif de Bòtes, through Vigne and back into the medieval centre. 7.2 km, about 3 h."
     },
+    'piedmont-san-mauro-superga': {
+      // Hand audit: 1 December 2026, verified on arrival (Piedmont, Piemonte Outdoor (Regione Piemonte) on Outdooractive, screen of 1 December 2026 (batch 1); one way on the region’s page, walked there and back, owner rule of 12 November 2026).
+      // Piemonte Outdoor (Regione Piemonte) on Outdooractive: “San Mauro - Superga”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the region gives the route one way only.
+      // Communes: San Mauro Torinese (start and most of the walk; no commune dog rule found online: national rule) and Torino (the Basilica di Superga at the top: lead of at most 2 m in public areas, Reg. 320 Art. 21). About a third of the line is in the Parco naturale della Collina di Superga, whose use regulation is adopted but not yet approved: no park dog rule in force. Roads: about 2.1 km of village street and lane out and back (Via Matteotti and Via del Rivo, 27%), 20 m beside the SP590 at the start, the rest track and path. OSM sac_scale: hiking or untagged only. Owner, 28 Nov 2026: foothill walks are in scope. Photo: the Basilica di Superga, the turning point, Commons, 17 m from the line.
+      // The stored line follows the board’s own line, 100% and 96%.
+      area: "San Mauro Torinese – Rio Ciumiss – Sentiero delle Pietre – Bric Giardin – Basilica di Superga (San Mauro Torinese and Torino, Turin hills)",
+      distance: 7.4,
+      elevation: 476,
+      hours: '3.4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Piemonte Outdoor (Regione Piemonte) publishes this walk one way on Outdooractive, from San Mauro Torinese to the Basilica di Superga (3.7 km, 463 m up and 13 m down, 1 h 44), and gives no return. ORMA walks it there and back on the same path: 7.4 km with 476 m up and 476 m down (the published up and down added). The time, about 3 h 25, is measured by ORMA (DIN 33466), not the region’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Piazzale Europa, on the right bank of the Po in San Mauro Torinese, the start the region gives; San Mauro is served by GTT urban and regional buses.",
+        "sequence": "Walk into the old centre of San Mauro and up Via Matteotti beside the Rio Ciumiss. Past the last houses you reach the clearing of the “Tre Ri”, where the tarmac ends. Cross the stream on a footbridge: the track climbs steeply in bends through a fine oak and ash wood to the Cascina Ciabot. Keep climbing, and at the bend where the track turns right for the Cascina Feissola, take the path up on the left: this is the Sentiero delle Pietre, named for the boulders that erosion has freed from the old sea-floor sediments of the hill. After a steep stretch in the wood (primroses, dog’s-tooth violets and anemones in spring) the path levels out, with the cliff of the Bric Rocca and the hamlet of Tetti Bertoglio across the deep valley on the left. At a junction leave path 61 on the left and carry on past a bend and another level stretch to a second junction; keep left, up a rustic flight of steps to the ridge. Through a wood of downy oak you reach the Bric Giardin (550 m) and its five-trunked downy oak. Follow the ridge with a few ups and downs, go straight on uphill past the junction with the GTC (Grande Traversata della Collina), bear slightly right along a fence on the ridge, and at a junction leave the level path on the right: you come out on the square behind the Basilica di Superga, a few steps from where the “Grande Torino” football team’s plane crashed on 4 May 1949. The avenue on the left leads to the front of the Basilica, with a wide view over Turin and the arc of the Alps. Come back the same way.",
+        "switches": "Via Matteotti beside the Rio Ciumiss to the Tre Ri clearing; footbridge and steep track to the Cascina Ciabot; left on the Sentiero delle Pietre at the bend for the Cascina Feissola; path 61 left behind at the first junction; left up the steps at the second; along the ridge past the Bric Giardin and the GTC junction; the level path left behind on the right; to the square behind the Basilica and along the avenue to its front; back the same way.",
+        "sources": [
+          {
+            "label": "Piemonte Outdoor, San Mauro - Superga (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/58209062",
+            "authority": "Ente di gestione delle Aree protette del Po piemontese (author of the route, for Piemonte Outdoor)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Basilica di Superga, the turning point of the walk (Incola on Wikimedia Commons, CC BY-SA 3.0), 12 April 2014, 17 m from the line.",
+        route: "Official one-way walk of 3.7 km from Piazzale Europa, on the right bank of the Po in San Mauro Torinese, as Piemonte Outdoor (Regione Piemonte) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 7.6 km, with 100% of the published line within 25 m of it and 96% of it within 25 m of the published line.",
+        routeNumbers: "From Piazzale Europa in San Mauro Torinese, up Via Matteotti and the Rio Ciumiss track, the Sentiero delle Pietre and the ridge by the Bric Giardin to the Basilica di Superga, as the region describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.7 km, 463 m up and 13 m down, 1 h 44 (Piemonte Outdoor on Outdooractive). There and back on the same path: 7.4 km, 476 m up and 476 m down, between 206 m at San Mauro and 669 m at Superga; about 3 h 25 measured by ORMA (EU-DEM 25 m, DIN 33466), since the region times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Piemonte Outdoor (Regione Piemonte) on Outdooractive, “San Mauro - Superga” (its tour page, with figures and line)",
+          "The top of the walk, the Basilica di Superga and its square, is in the City of Turin, whose animal regulation (n. 320, Art. 21) asks for dogs on a lead of at most 2 m in all public areas, parks and green areas included",
+          "Comune di San Mauro Torinese: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "About a third of the line, near the top, is in the Parco naturale della Collina di Superga (OSM boundary, 5 of 14 sample points); its managing body, the Ente di gestione delle Aree protette del Po piemontese, has adopted a use regulation (Delibera 101/2023) that is not yet approved, so no park dog rule is in force",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 71,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["At the Basilica di Superga, in the City of Turin, dogs must be on a lead of at most 2 m; dogs cannot go into the church","The track above the Tre Ri and the Sentiero delle Pietre climb steeply, with a rustic flight of steps to the ridge: take it slowly with older or short-legged dogs","The first kilometre is on village streets in San Mauro, and the square at the Basilica is busy with cars and visitors at weekends: keep your dog close","A low walk that gets hot and humid in summer: go early, and carry water"],
+      terrainType: "Village street, woodland track and hill path",
+      shadeDescription: "Mostly shaded: oak, ash and downy-oak woods on the climb and along the ridge; the village streets at the start and the square at Superga are open.",
+      terrainDescription: "A climb from the Po at San Mauro Torinese to the top of the Turin hills: a village street and a steep track up the Rio Ciumiss valley, then the Sentiero delle Pietre, a woodland path past boulders freed from the hill’s old sea-floor sediments, and the oak-wooded ridge by the Bric Giardin to the Basilica di Superga.",
+      waterDescription: "The page lists no fountain on the path; there are bars at San Mauro and at Superga. Bring water and a bowl for your dog for the climb.",
+      dogNotes: "Keep your dog on a lead of at most 2 m at the Basilica di Superga (City of Turin rule) and close on the village streets of San Mauro; on the woodland path keep it under control, as the national rule asks.",
+      tips: "Start at Piazzale Europa in San Mauro Torinese, reachable by GTT bus from Turin: 3.7 km and 463 m of climb one way to Superga, as the region lists, and the same way back, about 3 h 25 in all by ORMA’s estimate. A good walk from autumn to spring, when the view from Superga to the snowy Alps is clearest.",
+      sourceLinks: [
+        { label: "Piemonte Outdoor on Outdooractive, San Mauro - Superga", url: "https://www.outdooractive.com/it/r/58209062" },
+        { label: "Città di Torino, Regolamento n. 320 per la tutela e il benessere degli animali in città (Art. 21)", url: "https://www.comune.torino.it/amministrazione/documenti-dati/documenti/n-320-regolamento-per-tutela-benessere-degli-animali-citta" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.102133, lng: 7.764776, label: "Piazzale Europa, on the right bank of the Po in San Mauro Torinese, the published start" },
+      desc: "A woodland path from San Mauro Torinese, on the Po, up the Sentiero delle Pietre and along the oak-wooded ridge of the Turin hills to the Basilica di Superga, with its view over Turin and the Alps, and back the same way. The region lists 3.7 km one way; there and back it is 7.4 km, about 3 h 25."
+    },
+    'piedmont-tino-aime-gravere-losa': {
+      // Hand audit: 1 December 2026, verified on arrival (Piedmont, Piemonte Outdoor (Regione Piemonte) on Outdooractive, screen of 1 December 2026 (batch 1); one way on the region’s page, walked there and back, owner rule of 12 November 2026).
+      // Piemonte Outdoor (Regione Piemonte) on Outdooractive: “Sui passi di Tino Aime - Tappa 2 - da Gravere a Madonna della Losa”, drawn there and back on 65 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the region gives the route one way only.
+      // Commune: Gravere (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (OSM). Roads: about 3.4 km of lanes out and back (29%: Via Europa in Gravere, the Deveys road and the unsurfaced Strada della Solliera), no tertiary or bigger road; the rest forest track and path. OSM sac_scale: about 1.8 km (out and back) T2 (mountain_hiking): caution line. Above 1,300 m at the top: out of season in winter. Photo: the Case Carboneri hamlet on the walk, Commons, 6 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gravere – Campo Allardo – Bernarda Alta – Deveys – Case Carboneri – Madonna della Losa (Gravere, Val di Susa)",
+      distance: 12.2,
+      elevation: 636,
+      hours: '4.85',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Piemonte Outdoor (Regione Piemonte) publishes this stage one way on Outdooractive, from Gravere to Madonna della Losa (6.1 km, 510 m up and 126 m down, 2 h 23), and gives no return. ORMA walks it there and back on the same path: 12.2 km with 636 m up and 636 m down (the published up and down added). The time, about 4 h 50, is measured by ORMA (DIN 33466), not the region’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Gravere, above Susa, where the road to Deveys leaves Via Europa, the start the region gives; Gravere is served by SADEM buses. A Tino Aime panel stands at the town hall.",
+        "sequence": "Climb the Deveys road through three wide bends. Past the hamlet of Campo Allardo, take a forest road and, after a while, turn off on a path that climbs steeply until it meets the road again, now unsurfaced, and follow it. At the next bend take a forest track and, soon after, the path that climbs to Bernarda Alta and Deveys, where a second Tino Aime panel stands. Follow a forest track and, just past the Case Carboneri, turn onto the Sentiero dei Franchi, which leads to Madonna della Losa and its old abbey, with the third panel. Come back the same way.",
+        "switches": "Deveys road up three wide bends from Via Europa; forest road past Campo Allardo; steep path up to the road again; forest track at the next bend; path up to Bernarda Alta and Deveys; forest track past the Case Carboneri; Sentiero dei Franchi to Madonna della Losa; back the same way.",
+        "sources": [
+          {
+            "label": "Piemonte Outdoor, Sui passi di Tino Aime - Tappa 2 - da Gravere a Madonna della Losa (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/58209337",
+            "authority": "Comune di Gravere and Consorzio Forestale Alta Valle Susa (authors of the route, for Piemonte Outdoor)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The hamlet of the Case Carboneri, on the walk (Martj9 on Wikimedia Commons, CC BY-SA 4.0), 11 June 2023, 6 m from the line.",
+        route: "Official one-way walk of 6.1 km from Gravere, Via Europa at the turn for the Deveys road, as Piemonte Outdoor (Regione Piemonte) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 65 OSM ways along the published line out and back, 11.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Gravere up the Deveys road, forest tracks and paths by Campo Allardo, Bernarda Alta and Deveys, then the Sentiero dei Franchi past the Case Carboneri to Madonna della Losa, as the region describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.1 km, 510 m up and 126 m down, 2 h 23 (Piemonte Outdoor on Outdooractive). There and back on the same path: 12.2 km, 636 m up and 636 m down, between 816 m and 1,326 m; about 4 h 50 measured by ORMA (EU-DEM 25 m, DIN 33466), since the region times the stage one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Piemonte Outdoor (Regione Piemonte) on Outdooractive, “Sui passi di Tino Aime - Tappa 2 - da Gravere a Madonna della Losa” (its tour page, with figures and line)",
+          "Comune di Gravere: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "No park, reserve or Natura 2000 site on the line (OSM protected areas at sample points every 400 m, checked 1 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (65 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 86,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km (out and back) is graded T2 (mountain path), with steep shortcuts between the bends of the forest roads: take it slowly with older or short-legged dogs","The forest roads and the Deveys road carry the odd car and forestry vehicle: keep your dog close on them","The top is above 1,300 m: from late autumn to spring it can carry snow and ice"],
+      terrainType: "Mountain lanes, forest tracks and steep paths",
+      shadeDescription: "Mostly shaded: larch and broadleaf woods for most of the way; the hamlets and the meadows around Deveys and the Losa are open.",
+      terrainDescription: "A climb from Gravere, above Susa, to the old abbey of Madonna della Losa: quiet lanes and forest roads with steep path shortcuts through the hamlets of Campo Allardo, Bernarda Alta and Deveys, then the Sentiero dei Franchi through the woods. Panels along the way show works by the Val Susa painter Tino Aime.",
+      waterDescription: "The page lists no fountain on the way: bring water and a bowl for your dog.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and close on the lanes and in the hamlets.",
+      tips: "Start in Gravere, above Susa, reachable by SADEM bus: 6.1 km and 510 m of climb one way to Madonna della Losa, as the region lists, and the same way back, about 4 h 50 in all by ORMA’s estimate. Best from late spring to autumn.",
+      sourceLinks: [
+        { label: "Piemonte Outdoor on Outdooractive, Sui passi di Tino Aime - Tappa 2 - da Gravere a Madonna della Losa", url: "https://www.outdooractive.com/it/r/58209337" },
+        { label: "Comune di Gravere – Sui passi di Tino Aime (the itinerary page)", url: "https://www.comune.gravere.to.it/it-it/vivere-il-comune/itinerari/sui-passi-di-tino-aime-45627-1-eae52467ade4fddb78740bee3c7d9d4a" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.123264, lng: 7.020532, label: "Gravere, Via Europa at the turn for the Deveys road, the published start" },
+      desc: "Stage 2 of the “Sui passi di Tino Aime” trail: from Gravere above Susa by lanes, forest tracks and steep paths through Deveys and the Case Carboneri, then the Sentiero dei Franchi to the old abbey of Madonna della Losa, and back the same way. The region lists 6.1 km one way; there and back it is 12.2 km, about 4 h 50."
+    },
+    'piedmont-tino-aime-losa-meana': {
+      // Hand audit: 1 December 2026, verified on arrival (Piedmont, Piemonte Outdoor (Regione Piemonte) on Outdooractive, screen of 1 December 2026 (batch 1); one way on the region’s page, walked there and back, owner rule of 12 November 2026).
+      // Piemonte Outdoor (Regione Piemonte) on Outdooractive: “Sui passi di Tino Aime - Tappa 3 - da Madonna della Losa a Meana di Susa”, drawn there and back on 99 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the region gives the route one way only.
+      // Communes: Gravere (Madonna della Losa, Armona) and Meana di Susa (Case Cordola); no commune dog rule found online: national rule. No park, reserve or Natura 2000 site on the line (OSM). Roads: about 2.7 km of village street and lane out and back (27%: Via Gravere, Via della Losa), 80 m (40 m each way) on the Pian del Frais road (SP254, Via Colle delle Finestre), as the page says; the rest path and mule track. OSM sac_scale: about 3.3 km (out and back) T2 (mountain_hiking): caution line. The page’s track steps about 35 m off the path to the signposts at Armona and back (side trip). The top is at 1,200 m: out of season in winter. Photo: the Cappella dell’Annunziata at Armona, on the walk, Commons, 3 m from the line.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Madonna della Losa – Armona – Arnodera – Case Cordola (Gravere and Meana di Susa, Val di Susa)",
+      distance: 9.6,
+      elevation: 636,
+      hours: '4.6',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Piemonte Outdoor (Regione Piemonte) publishes this stage one way on Outdooractive, downhill from Madonna della Losa to Meana di Susa (4.8 km, 66 m up and 570 m down, 1 h 33), and gives no return. ORMA walks it there and back on the same path: 9.6 km with 636 m up and 636 m down (the published up and down added), the climb on the way back. The time, about 4 h 35, is measured by ORMA (DIN 33466), not the region’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Madonna della Losa (about 1,200 m), above Susa, by the old abbey, the start the region gives; it is reached by car on the Pian del Frais road (SP254).",
+        "sequence": "Take the path that drops quickly towards Armona, cutting the bends of the provincial road, past the yellow Cappella dell’Annunziata. From Armona the old mule track goes down to Arnodera, through larch woods, broadleaf woods, old fields and the last vineyards. It comes out on the Pian del Frais road: walk a few metres down it towards Susa, then take the mule track that reaches, in about 20 minutes, the Case Cordola of Meana di Susa, the end of the “Sui passi di Tino Aime” trail. Come back up the same way.",
+        "switches": "Path down from Madonna della Losa, cutting the road’s bends, to Armona; old mule track down to Arnodera; a few metres down the Pian del Frais road towards Susa; mule track to the Case Cordola of Meana di Susa; back up the same way.",
+        "sources": [
+          {
+            "label": "Piemonte Outdoor, Sui passi di Tino Aime - Tappa 3 - da Madonna della Losa a Meana di Susa (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/58209341",
+            "authority": "Comune di Gravere and Consorzio Forestale Alta Valle Susa (authors of the route, for Piemonte Outdoor)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Cappella dell’Annunziata at Armona, on the walk (Martj9 on Wikimedia Commons, CC BY-SA 4.0), 14 October 2023, 3 m from the line.",
+        route: "Official one-way walk of 4.8 km from Madonna della Losa (Gravere), by the old abbey, as Piemonte Outdoor (Regione Piemonte) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 99 OSM ways along the published line out and back, 10.2 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Madonna della Losa down the path to Armona, the old mule track to Arnodera, a few metres of the Pian del Frais road and the mule track to the Case Cordola of Meana di Susa, as the region describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4.8 km, 66 m up and 570 m down, 1 h 33 (Piemonte Outdoor on Outdooractive). There and back on the same path: 9.6 km, 636 m up and 636 m down, between 674 m at the Case Cordola and 1,200 m at Madonna della Losa; about 4 h 35 measured by ORMA (EU-DEM 25 m, DIN 33466), since the region times the stage one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Piemonte Outdoor (Regione Piemonte) on Outdooractive, “Sui passi di Tino Aime - Tappa 3 - da Madonna della Losa a Meana di Susa” (its tour page, with figures and line)",
+          "Comuni di Gravere and Meana di Susa: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "No park, reserve or Natura 2000 site on the line (OSM protected areas at sample points every 400 m, checked 1 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (99 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.3 km (out and back) is graded T2 (mountain path), with a steep, stony descent on the path and the old mule track: take it slowly with older or short-legged dogs","All the climbing, about 570 m, comes on the way back up to Madonna della Losa: keep enough energy and water for it","The walk crosses and briefly follows the Pian del Frais road (SP254), used by cars and cyclists heading for the Colle delle Finestre in summer: keep your dog on a short lead there"],
+      terrainType: "Mountain path, old mule track and village lanes",
+      shadeDescription: "Partly shaded: larch and broadleaf woods for much of the way; the old fields, the vineyards and the hamlets are open.",
+      terrainDescription: "A walk down the sunny side of the Val di Susa from the old abbey of Madonna della Losa to Meana di Susa and back: a path cutting the bends of the provincial road, then an old mule track through larch woods, broadleaf woods, old fields and the last vineyards, by the hamlets of Armona and Arnodera.",
+      waterDescription: "The page lists no fountain on the way: bring water and a bowl for your dog, especially for the climb back.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and on a short lead on and beside the Pian del Frais road.",
+      tips: "Start at Madonna della Losa above Susa: 4.8 km and 570 m of descent one way to Meana di Susa, as the region lists, and the same way back up, about 4 h 35 in all by ORMA’s estimate. Meana di Susa is on the SFM3 train line from Turin. Best in spring and autumn, when the vineyards are green or golden.",
+      sourceLinks: [
+        { label: "Piemonte Outdoor on Outdooractive, Sui passi di Tino Aime - Tappa 3 - da Madonna della Losa a Meana di Susa", url: "https://www.outdooractive.com/it/r/58209341" },
+        { label: "Comune di Gravere – Sui passi di Tino Aime (the itinerary page)", url: "https://www.comune.gravere.to.it/it-it/vivere-il-comune/itinerari/sui-passi-di-tino-aime-45627-1-eae52467ade4fddb78740bee3c7d9d4a" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.19,"note":"The page’s own track steps about 35 m off the path to the signposts at Armona and back, on the way down."},{"km":8.99,"note":"The same step to the Armona signposts and back, on the way up."}],
+      startPoint: { lat: 45.114359, lng: 7.034467, label: "Madonna della Losa (Gravere), by the old abbey, the published start" },
+      desc: "Stage 3 of the “Sui passi di Tino Aime” trail: from the old abbey of Madonna della Losa above Susa down a path and an old mule track through woods, old fields and the last vineyards to the Case Cordola of Meana di Susa, and back up the same way. The region lists 4.8 km one way; there and back it is 9.6 km, about 4 h 35."
+    },
     'liguria-cinque-terre-manarola-marvede': {
       // Hand audit: 1 December 2026, verified on arrival (Liguria batch 4, Parco Nazionale delle Cinque Terre; one way on the park’s page with its times out and back, walked there and back, owner rules of 12 and 28 November 2026).
       // the Parco Nazionale delle Cinque Terre (Ente Parco) on its own website: “506 (ex n. 6) Manarola - Bivio AV5T (Sella di Monte Marvede)”, drawn there and back on 63 OSM ways along its published line (data/board-line-routes.geojson).

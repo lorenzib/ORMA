@@ -421,6 +421,7 @@
     ['Sauze d\'Oulx', 45.0270, 6.8590, 'Val di Susa', 'piedmont', 'torino'],
     ['Cesana / Claviere', 44.9540, 6.7520, 'Val di Susa', 'piedmont', 'torino'],
     ['Susa', 45.1370, 7.0500, 'Val di Susa', 'piedmont', 'torino'],
+    ['San Mauro Torinese / Superga', 45.1021, 7.7648, 'Turin hills', 'piedmont', 'torino'],
     ['Pragelato', 45.0145, 6.9415, 'Val Chisone – Pellice', 'piedmont', 'torino'],
     ['Fenestrelle', 45.0360, 7.0500, 'Val Chisone – Pellice', 'piedmont', 'torino'],
     ['Bobbio Pellice', 44.8080, 7.1170, 'Val Chisone – Pellice', 'piedmont', 'torino'],

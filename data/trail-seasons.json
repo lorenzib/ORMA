@@ -7185,6 +7185,42 @@
         "highPoint": 1358
       }
     },
+    "piedmont-san-mauro-superga": {
+      "highPoint": 659,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 659
+      }
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "highPoint": 1332,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1332
+      }
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "highPoint": 1203,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1203
+      }
+    },
     "prato-piazza": {
       "highPoint": 2298,
       "recommended": {

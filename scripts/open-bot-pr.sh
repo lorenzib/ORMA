@@ -10,6 +10,11 @@
 # branch is pushed and waiting, and the run is not a failure (a red run every
 # three hours mailed the owner without saying what to do). Once someone opens
 # the PR, the next run finds it and closes the reminder.
+#
+# With PR_TOKEN set (the ORMA_PR_TOKEN secret, a fine-grained token for this
+# repository with Pull requests: read and write and Contents: read), the PR is
+# opened with that token instead, so the bot opens its own PRs while the
+# setting stays off. Every other call uses the workflow token in GH_TOKEN.
 set -o pipefail
 branch="$1"
 title="$2"
@@ -32,7 +37,7 @@ if [ -n "$pr" ]; then
   exit 0
 fi
 
-if out="$(gh pr create --base main --head "$branch" --title "$title" --body "$body" 2>&1)"; then
+if out="$(GH_TOKEN="${PR_TOKEN:-$GH_TOKEN}" gh pr create --base main --head "$branch" --title "$title" --body "$body" 2>&1)"; then
   echo "$out" | grep -oE '[0-9]+$'
   exit 0
 fi
@@ -44,7 +49,7 @@ fi
 
 echo "::warning::GitHub Actions may not open pull requests in this repository; ${branch} is pushed and waits for one opened by hand." >&2
 if [ -z "$(reminder_issue || true)" ]; then
-  gh issue create --title "$reminder" --body "$(printf '%s\n\nThe branch `%s` is pushed and ready, but GitHub Actions is not allowed to open pull requests here, so it needs one opened by hand:\n\n```\ngh pr create --base main --head %s --title "%s" --fill\ngh pr merge --auto --squash %s\n```\n\nCompare: https://github.com/%s/compare/main...%s\n\nThe workflow closes this issue on its next run once the pull request is open.\n' \
+  gh issue create --title "$reminder" --body "$(printf '%s\n\nThe branch `%s` is pushed and ready, but GitHub Actions is not allowed to open pull requests here, so it needs one opened by hand:\n\n```\ngh pr create --base main --head %s --title "%s" --fill\ngh pr merge --auto --squash %s\n```\n\nCompare: https://github.com/%s/compare/main...%s\n\nThe workflow closes this issue on its next run once the pull request is open. To let it open its own pull requests, add the repository secret `ORMA_PR_TOKEN` (a fine-grained token for this repository with Pull requests: read and write and Contents: read).\n' \
     "$title" "$branch" "$branch" "$title" "$branch" "$repo" "$branch")" >/dev/null \
     && echo "Opened a reminder issue: ${reminder}." >&2
 else

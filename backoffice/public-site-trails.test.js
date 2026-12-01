@@ -393,12 +393,17 @@ describe('the existing-site verification boundary',()=>{
     // Borbera, and the Cascata del Serpente and Forte Geremia from Masone.
     // Then 651 and 649 with the Sentiero dell’Olivo through the olive
     // groves of Arco.
-    // Then 653 and 651 with the first Cinque Terre walks, from the national
+    // Then 654 and 652 with three Piedmont walks from Piemonte Outdoor
+    // (Regione Piemonte): San Mauro Torinese to the Basilica di Superga,
+    // and Gravere to Madonna della Losa and on to Meana di Susa on the Tino
+    // Aime trail (each one way on the region's page, walked there and
+    // back).
+    // Then 656 and 654 with the first Cinque Terre walks, from the national
     // park: Manarola to the Sella del Monte Marvede on path 506 and the
     // AV5T ridge from the Colle del Telegrafo to Cigoletta (each one way on
     // the park's page, walked there and back).
-    expect(catalogue).toHaveLength(653);
-    expect(currentSiteTrails(catalogue)).toHaveLength(651);
+    expect(catalogue).toHaveLength(656);
+    expect(currentSiteTrails(catalogue)).toHaveLength(654);
   });
 
   test('requires the artwork the public trail page needs',()=>{

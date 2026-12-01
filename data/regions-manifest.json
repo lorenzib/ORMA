@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T21:12:56.940Z",
+  "generatedAt": "2026-12-01T21:18:48.913Z",
   "regions": {
     "dolomites": {
       "trailCount": 394,
@@ -609,8 +609,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 38,
-      "trails": "data/regions/piedmont-trails.js?v=388581e9da67",
+      "trailCount": 41,
+      "trails": "data/regions/piedmont-trails.js?v=4b956e561f62",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -649,7 +649,10 @@
         "valle-gesso-colletto-della-lausa": "data/trail-details/valle-gesso-colletto-della-lausa.js?v=150db80fedfc",
         "vermenagna-colle-della-boaria": "data/trail-details/vermenagna-colle-della-boaria.js?v=93de71652a0e",
         "valle-gesso-rifugio-soria-ellena": "data/trail-details/valle-gesso-rifugio-soria-ellena.js?v=22b7bfdd8dbf",
-        "val-borbera-monte-giarolo": "data/trail-details/val-borbera-monte-giarolo.js?v=f60c59da5d30"
+        "val-borbera-monte-giarolo": "data/trail-details/val-borbera-monte-giarolo.js?v=f60c59da5d30",
+        "piedmont-san-mauro-superga": "data/trail-details/piedmont-san-mauro-superga.js?v=c124cff18a90",
+        "piedmont-tino-aime-gravere-losa": "data/trail-details/piedmont-tino-aime-gravere-losa.js?v=164e752861dd",
+        "piedmont-tino-aime-losa-meana": "data/trail-details/piedmont-tino-aime-losa-meana.js?v=2a61f9a5c234"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -1351,6 +1354,9 @@
     "vermenagna-colle-della-boaria": "piedmont",
     "valle-gesso-rifugio-soria-ellena": "piedmont",
     "val-borbera-monte-giarolo": "piedmont",
+    "piedmont-san-mauro-superga": "piedmont",
+    "piedmont-tino-aime-gravere-losa": "piedmont",
+    "piedmont-tino-aime-losa-meana": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -2072,6 +2078,9 @@
     "val-borbera-monte-giarolo": "monte-giarolo-loop-from-volpara",
     "liguria-masone-forte-geremia": "cascata-del-serpente-forte-geremia-loop-from-masone",
     "arco-sentiero-dell-olivo": "sentiero-dell-olivo-arco",
+    "piedmont-san-mauro-superga": "san-mauro-torinese-basilica-di-superga",
+    "piedmont-tino-aime-gravere-losa": "gravere-madonna-della-losa-tino-aime",
+    "piedmont-tino-aime-losa-meana": "madonna-della-losa-meana-di-susa-tino-aime",
     "liguria-cinque-terre-manarola-marvede": "manarola-sella-monte-marvede-path-506",
     "liguria-cinque-terre-telegrafo-cigoletta": "colle-del-telegrafo-cigoletta-av5t",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
@@ -2727,6 +2736,9 @@
     "monte-giarolo-loop-from-volpara": "val-borbera-monte-giarolo",
     "cascata-del-serpente-forte-geremia-loop-from-masone": "liguria-masone-forte-geremia",
     "sentiero-dell-olivo-arco": "arco-sentiero-dell-olivo",
+    "san-mauro-torinese-basilica-di-superga": "piedmont-san-mauro-superga",
+    "gravere-madonna-della-losa-tino-aime": "piedmont-tino-aime-gravere-losa",
+    "madonna-della-losa-meana-di-susa-tino-aime": "piedmont-tino-aime-losa-meana",
     "manarola-sella-monte-marvede-path-506": "liguria-cinque-terre-manarola-marvede",
     "colle-del-telegrafo-cigoletta-av5t": "liguria-cinque-terre-telegrafo-cigoletta",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
