@@ -388,8 +388,13 @@ describe('the existing-site verification boundary',()=>{
     // Then 647 and 645 with the first seven Bernese Oberland walks:
     // Leissigen, Gsteig, the Harder Kulm, Wimmis, Zweisimmen, the
     // Hahnenmoos pass and the Gasterntal.
-    expect(catalogue).toHaveLength(647);
-    expect(currentSiteTrails(catalogue)).toHaveLength(645);
+    // Then 650 and 648 with three Piedmont walks from Piemonte Outdoor
+    // (Regione Piemonte): San Mauro Torinese to the Basilica di Superga,
+    // and Gravere to Madonna della Losa and on to Meana di Susa on the Tino
+    // Aime trail (each one way on the region's page, walked there and
+    // back).
+    expect(catalogue).toHaveLength(650);
+    expect(currentSiteTrails(catalogue)).toHaveLength(648);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -7525,6 +7525,57 @@
       }
     },
     {
+      "id": "piedmont-san-mauro-superga",
+      "approvedReviewId": "commons-piedmont-san-mauro-superga-on-route",
+      "approvedAt": "2026-12-01T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-superga-basilica.jpg",
+        "heroImage": "images/trails/piedmont-superga-basilica.jpg",
+        "imageAlt": "The pale yellow Baroque Basilica di Superga with its columned portico, great dome and a bell tower, under a blue spring sky with light clouds",
+        "imageCredit": "The Basilica di Superga, the turning point of the walk",
+        "imageCreditText": "The Basilica di Superga, the turning point of the walk by Incola",
+        "imageCreator": "Incola",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Basilica_di_Superga_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "piedmont-tino-aime-gravere-losa",
+      "approvedReviewId": "commons-piedmont-tino-aime-gravere-losa-on-route",
+      "approvedAt": "2026-12-01T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-gravere-case-carboneri.jpg",
+        "heroImage": "images/trails/piedmont-gravere-case-carboneri.jpg",
+        "imageAlt": "Two small stone houses and a white cottage at the edge of a flowering meadow, with tall firs and a leafy tree behind and a wooden fence in front, under a summer sky with white clouds",
+        "imageCredit": "The hamlet of the Case Carboneri, on the walk",
+        "imageCreditText": "The hamlet of the Case Carboneri, on the walk by Martj9",
+        "imageCreator": "Martj9",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Case_Carboneri_-_Gravere.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "piedmont-tino-aime-losa-meana",
+      "approvedReviewId": "commons-piedmont-tino-aime-losa-meana-on-route",
+      "approvedAt": "2026-12-01T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-armona-cappella-annunziata.jpg",
+        "heroImage": "images/trails/piedmont-armona-cappella-annunziata.jpg",
+        "imageAlt": "A small yellow chapel with a stone roof, a little bell gable and pots of red geraniums by its door, on a cobbled lane beside a wooded slope under a blue sky",
+        "imageCredit": "The Cappella dell’Annunziata at Armona, on the walk",
+        "imageCreditText": "The Cappella dell’Annunziata at Armona, on the walk by Martj9",
+        "imageCreator": "Martj9",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cappella_dell'Annunziata_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "prato-piazza",
       "approvedReviewId": "VFbeAfQdaIwz5AswUWlH",
       "approvedAt": "2026-09-05T14:54:28.997Z",

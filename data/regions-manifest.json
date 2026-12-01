@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T19:38:51.218Z",
+  "generatedAt": "2026-12-01T20:31:46.325Z",
   "regions": {
     "dolomites": {
       "trailCount": 393,
@@ -608,8 +608,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 37,
-      "trails": "data/regions/piedmont-trails.js?v=bf1bbb95a6e6",
+      "trailCount": 40,
+      "trails": "data/regions/piedmont-trails.js?v=d4a4e34d7861",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -647,7 +647,10 @@
         "val-tanaro-monte-galero": "data/trail-details/val-tanaro-monte-galero.js?v=48b02549ce0a",
         "valle-gesso-colletto-della-lausa": "data/trail-details/valle-gesso-colletto-della-lausa.js?v=150db80fedfc",
         "vermenagna-colle-della-boaria": "data/trail-details/vermenagna-colle-della-boaria.js?v=93de71652a0e",
-        "valle-gesso-rifugio-soria-ellena": "data/trail-details/valle-gesso-rifugio-soria-ellena.js?v=22b7bfdd8dbf"
+        "valle-gesso-rifugio-soria-ellena": "data/trail-details/valle-gesso-rifugio-soria-ellena.js?v=22b7bfdd8dbf",
+        "piedmont-san-mauro-superga": "data/trail-details/piedmont-san-mauro-superga.js?v=c124cff18a90",
+        "piedmont-tino-aime-gravere-losa": "data/trail-details/piedmont-tino-aime-gravere-losa.js?v=164e752861dd",
+        "piedmont-tino-aime-losa-meana": "data/trail-details/piedmont-tino-aime-losa-meana.js?v=2a61f9a5c234"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -1343,6 +1346,9 @@
     "valle-gesso-colletto-della-lausa": "piedmont",
     "vermenagna-colle-della-boaria": "piedmont",
     "valle-gesso-rifugio-soria-ellena": "piedmont",
+    "piedmont-san-mauro-superga": "piedmont",
+    "piedmont-tino-aime-gravere-losa": "piedmont",
+    "piedmont-tino-aime-losa-meana": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -2056,6 +2062,9 @@
     "bern-zweisimmen-burgenweg": "zweisimmen-castles-trail-loop",
     "bern-adelboden-buetschi-hahnenmoos": "hahnenmoos-pass-from-berglaeger",
     "bern-gasterntal-selden-gandboedeli": "gasterntal-loop-from-selden-to-gantboedeli",
+    "piedmont-san-mauro-superga": "san-mauro-torinese-basilica-di-superga",
+    "piedmont-tino-aime-gravere-losa": "gravere-madonna-della-losa-tino-aime",
+    "piedmont-tino-aime-losa-meana": "madonna-della-losa-meana-di-susa-tino-aime",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2705,6 +2714,9 @@
     "zweisimmen-castles-trail-loop": "bern-zweisimmen-burgenweg",
     "hahnenmoos-pass-from-berglaeger": "bern-adelboden-buetschi-hahnenmoos",
     "gasterntal-loop-from-selden-to-gantboedeli": "bern-gasterntal-selden-gandboedeli",
+    "san-mauro-torinese-basilica-di-superga": "piedmont-san-mauro-superga",
+    "gravere-madonna-della-losa-tino-aime": "piedmont-tino-aime-gravere-losa",
+    "madonna-della-losa-meana-di-susa-tino-aime": "piedmont-tino-aime-losa-meana",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

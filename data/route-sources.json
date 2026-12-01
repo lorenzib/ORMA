@@ -4881,6 +4881,30 @@
       "quote": "Distanza 5,4 km · Durata 1:50 h · Salita 185 m · Discesa 184 m · Facile · “Semplice percorso ad anello a Gandbödeli lungo il fiume impetuoso Kander.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-01T20:00:00.000Z"
+    },
+    "piedmont-san-mauro-superga": {
+      "url": "https://www.outdooractive.com/it/r/58209062",
+      "publisher": "Piemonte Outdoor – Regione Piemonte (on Outdooractive)",
+      "name": "San Mauro - Superga",
+      "quote": "Media · Distanza 3,7 km · Durata 1:44 h · Salita 463 m · Discesa 13 m · Punto più alto 669 m · Punto più basso 206 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T21:00:00.000Z"
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "url": "https://www.outdooractive.com/it/r/58209337",
+      "publisher": "Piemonte Outdoor – Regione Piemonte (on Outdooractive)",
+      "name": "Sui passi di Tino Aime - Tappa 2 - da Gravere a Madonna della Losa",
+      "quote": "Media · Distanza 6,1 km · Durata 2:23 h · Salita 510 m · Discesa 126 m · Punto più alto 1.326 m · Punto più basso 816 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T21:00:00.000Z"
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "url": "https://www.outdooractive.com/it/r/58209341",
+      "publisher": "Piemonte Outdoor – Regione Piemonte (on Outdooractive)",
+      "name": "Sui passi di Tino Aime - Tappa 3 - da Madonna della Losa a Meana di Susa",
+      "quote": "Media · Distanza 4,8 km · Durata 1:33 h · Salita 66 m · Discesa 570 m · Punto più alto 1.200 m · Punto più basso 674 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T21:00:00.000Z"
     }
   }
 }

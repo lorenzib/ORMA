@@ -2608,6 +2608,21 @@
       "name": "Gasterntal loop from Selden to Gantbödeli",
       "slug": "gasterntal-loop-from-selden-to-gantboedeli",
       "gloss": "an easy loop up the wild Gasterntal from the hamlet of Selden, past the Heimritz inn and along the rushing Kander to the little suspension bridge at Gantbödeli, and back down the other bank"
+    },
+    "piedmont-san-mauro-superga": {
+      "name": "San Mauro Torinese to the Basilica di Superga",
+      "slug": "san-mauro-torinese-basilica-di-superga",
+      "gloss": "a woodland path from the old centre of San Mauro Torinese, on the Po, up the Sentiero delle Pietre and along the oak-wooded ridge of the Turin hills to the Basilica di Superga, and back"
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "name": "Gravere to Madonna della Losa (Sui passi di Tino Aime, stage 2)",
+      "slug": "gravere-madonna-della-losa-tino-aime",
+      "gloss": "stage 2 of the “Sui passi di Tino Aime” trail, named for the Val Susa painter: from Gravere above Susa by quiet lanes, forest tracks and steep paths through the hamlets of Deveys and the Case Carboneri, then the Sentiero dei Franchi to the old abbey of Madonna della Losa, and back"
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "name": "Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3)",
+      "slug": "madonna-della-losa-meana-di-susa-tino-aime",
+      "gloss": "stage 3 of the “Sui passi di Tino Aime” trail: from the old abbey of Madonna della Losa above Susa down a path and an old mule track through larch woods, broadleaf woods, old fields and the last vineyards, by Armona and Arnodera to the Case Cordola of Meana di Susa, and back"
     }
   }
 }
