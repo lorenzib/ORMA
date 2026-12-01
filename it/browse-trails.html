@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261126-3">
+<link rel="stylesheet" href="/styles.css?v=20261201-13">
 <style>
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
@@ -265,7 +265,7 @@
 
 <!-- Same guest bar as the homepage, for continuity; hidden once logged in. -->
 <div class="hp-guestbar hp-guestbar--compact" id="browseGuestBar">
-  <div class="hp-guestbar-copy"><b data-i18n="browse.guest.title">Modalità ospite · I punteggi usano il profilo di un cane di taglia media.</b> <span data-i18n="browse.guest.sub">Aggiungi il tuo cane per abbinamenti personalizzati.</span></div>
+  <div class="hp-guestbar-copy"><b data-i18n="browse.guest.title">Modalità ospite</b> · <span data-i18n="browse.guest.sub">I punteggi usano un cane di taglia media finché non aggiungi il tuo.</span></div>
   <a class="hp-guestbar-cta" href="/it/?wizard=1" data-i18n="hp.guest.addDog">Aggiungi il tuo cane</a>
 </div>
 
@@ -662,6 +662,7 @@
 <a href="/it/trails/ciajeole-malga-roncac-moena.html" style="display:block;color:inherit;">Passi nella storia: da Ciajeole a Malga Roncac</a>
 <a href="/it/trails/cimabanche-forcella-lerosa.html" style="display:block;color:inherit;">Da Passo Cimabanche a Forcella Lerosa</a>
 <a href="/it/trails/costalunga-to-lake-carezza.html" style="display:block;color:inherit;">Da Passo Costalunga al Lago di Carezza</a>
+<a href="/it/trails/passo-duran-rifugio-carestiato.html" style="display:block;color:inherit;">Escursione al Rifugio Carestiato</a>
 <a href="/it/trails/passo-giau-to-rifugio-nuvolau.html" style="display:block;color:inherit;">Da Passo Giau al Rifugio Nuvolau</a>
 <a href="/it/trails/malga-costa-passo-lavaze.html" style="display:block;color:inherit;">Da Passo Lavazè a Malga Costa, andata e ritorno</a>
 <a href="/it/trails/passo-nigra-baita-messnerjoch.html" style="display:block;color:inherit;">Da Passo Nigra alla Baita Messnerjoch</a>
@@ -1150,13 +1151,13 @@
 </footer>
 
 <script src="/mobile-nav.js?v=20261030-1"></script>
-<script src="/i18n.js?v=20261128-3"></script>
+<script src="/i18n.js?v=20261201-13"></script>
 <script src="/trust/evidence-v1.js?v=20261006-2"></script>
 <script src="/trail-trust.js?v=20261118-1"></script>
 <script src="/scoring/recommendation-v1.js?v=20261126-3"></script>
 <script src="/scoring/recommendation-adapters-v1.js?v=20261126-3"></script>
 <script src="/scoring-conditions.js?v=1"></script>
-<script src="/route-return.js?v=20261106-2"></script>
+<script src="/route-return.js?v=20261201-10"></script>
 <script src="/scoring.js?v=20260815-4"></script>
 <script type="module" src="/firebase-init.js?v=20261107-1"></script>
 <script src="/icon-system.js?v=20260815-4" defer></script>
@@ -2061,7 +2062,7 @@
         const oneWayWalk = !!(routeReturn && routeReturn.isOneWay(t));
         const shown = oneWayWalk ? routeReturn.forView(t) : t;
         const back = shown !== t;
-        const meta = [shown.distance ? (back ? bt('card.thereAndBack', '{km} km there and back', { km: shown.distance }) : oneWayWalk ? bt('card.oneWay', '{km} km one way', { km: num(shown.distance) }) : `${num(shown.distance)} km`) : null, shown.elevation != null ? bt('card.climb', '{m} m climb', { m: shown.elevation }) : null, shown.hours ? `${back ? '≈ ' : ''}${num(shown.hours)} h` : null, t.area]
+        const meta = [shown.distance ? (back ? bt('card.thereAndBack', '{km} km there and back', { km: shown.distance }) : oneWayWalk ? bt('card.oneWay', '{km} km one way', { km: num(shown.distance) }) : `${num(shown.distance)} km`) : null, shown.elevation != null ? bt('card.climb', '{m} m climb', { m: shown.elevation }) : null, shown.hours ? `${back ? '≈ ' : ''}${(routeReturn && routeReturn.formatDuration(shown.hours)) || `${num(shown.hours)} h`}` : null, t.area]
           .filter(Boolean).join(' · ');
         const verdict = matchVerdict(t);
         const tier = verdict.label;

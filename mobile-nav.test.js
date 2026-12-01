@@ -431,3 +431,20 @@ describe('menu wording written after translation', () => {
     expect(literal).toEqual([]);
   });
 });
+
+// Audit 2: the dog prompt shows only where something is scored.
+describe('the dog prompt stays off pages that score nothing',()=>{
+  const fs=require('fs'); const path=require('path');
+  const read=f=>fs.readFileSync(path.join(__dirname,f),'utf8');
+  test.each(['account.html','downloads.html','journal.html','settings.html','safety-guide.html','privacy.html','guides/paw-protection.html'])('%s opts out',file=>{
+    expect(read(file)).toMatch(/<body data-dog-banner="off"/);
+  });
+  test.each(['index.html','browse-trails.html','trail.html','compare.html','saved.html','guides/dog-friendly-hikes-lago-di-braies.html'])('%s keeps it',file=>{
+    expect(read(file)).not.toContain('data-dog-banner="off"');
+  });
+  test('the stylesheet hides it there and keeps it to one line on a phone',()=>{
+    const css=read('styles.css');
+    expect(css).toContain('body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}');
+    expect(css).toContain('.dog-profile-banner__kicker,.dog-profile-banner h2{display:none;}');
+  });
+});

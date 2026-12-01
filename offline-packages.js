@@ -564,6 +564,7 @@
     'winter-steinegg-osservatorio': "Steinegg to the Gummer observatory in winter",
     'winter-voels-voelser-weiher': "Völs to the Völser Weiher in winter",
     'zoldo-bosco-secolare': "Astragal to Villa through the old forest",
+    'zoldo-passo-duran-rifugio-carestiato': "Passo Duran to the Rifugio Carestiato",
     'zoldo-rifugio-bosconero': "Pontesei to the Rifugio Bosconero",
   };
   // </offline-package-registry>

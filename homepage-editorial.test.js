@@ -20,8 +20,9 @@ describe('guest homepage editorial structure', () => {
 
     expect(guestCard).toBeGreaterThan(-1);
     expect(hero).toBeGreaterThan(guestCard);
-    expect(html).toContain('Scores use a medium-dog profile.');
-    expect(html).toContain('Create a free account only when you choose to save.');
+    // Audit 2: one wording for the no-dog state on every page.
+    expect(html).toContain('No dog added yet.');
+    expect(html).toContain('Scores use a medium dog until you add yours.');
     expect(controller).toContain("el.guestCtaLabel.textContent = t('hp.guest.custom.cta', 'Browse {name}’s matches', custom)");
   });
 
@@ -29,8 +30,8 @@ describe('guest homepage editorial structure', () => {
     const html = read('index.html');
     const controller = read('homepage-search.js');
     const css = read('styles.css');
-    const title = html.indexOf('Scores use a medium-dog profile.');
-    const explanation = html.indexOf('Add your dog for personalised matches. Create a free account only when you choose to save.');
+    const title = html.indexOf('No dog added yet.');
+    const explanation = html.indexOf('Scores use a medium dog until you add yours.');
 
     expect(explanation).toBeGreaterThan(title);
     expect(html).toContain('class="hp-guestbar-cta hp-dog-profile-cta"');
@@ -59,7 +60,7 @@ describe('guest homepage editorial structure', () => {
     const browse = read('browse-trails.html');
 
     expect(browse).toContain('hp-guestbar--compact');
-    expect(browse).toContain('Guest mode · Scores use a medium-dog profile.');
+    expect(browse).toContain('<b data-i18n="browse.guest.title">Guest mode</b> · <span data-i18n="browse.guest.sub">Scores use a medium dog until you add yours.</span>');
     expect(browse).toContain('href="/?wizard=1" data-i18n="hp.guest.addDog">Add your dog</a>');
     expect(browse).not.toContain('hp-guestbar--homepage');
   });
@@ -148,7 +149,7 @@ describe('guest homepage editorial structure', () => {
     const css = read('homepage-editorial.css');
     expect(css).toContain('.hp-content{max-width:1440px;padding:50px clamp(28px,4vw,52px) 44px;}');
     expect(read('index.html')).toContain('homepage-editorial.css?v=20261123-7');
-    expect(read('index.html')).toContain('homepage-search.js?v=20261127-2');
+    expect(read('index.html')).toContain('homepage-search.js?v=20261201-13');
   });
   test('opens the phone filters as a full panel along the bottom, not a squashed drop-down', () => {
     const css = read('homepage-editorial.css');

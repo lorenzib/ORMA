@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T16:57:31.860Z",
+  "generatedAt": "2026-12-01T17:29:39.661Z",
   "regions": {
     "dolomites": {
-      "trailCount": 389,
-      "trails": "data/regions/dolomites-trails.js?v=e28a5fbb47e1",
+      "trailCount": 390,
+      "trails": "data/regions/dolomites-trails.js?v=ba704c06b708",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -394,6 +394,7 @@
         "tenno-lago-di-tenno-canale": "data/trail-details/tenno-lago-di-tenno-canale.js?v=161e786d0ad5",
         "storo-castagneti-di-darzo": "data/trail-details/storo-castagneti-di-darzo.js?v=9737efb33456",
         "ledro-land-art-pur": "data/trail-details/ledro-land-art-pur.js?v=3c99f06e9ce2",
+        "zoldo-passo-duran-rifugio-carestiato": "data/trail-details/zoldo-passo-duran-rifugio-carestiato.js?v=bfc71377f454",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1138,6 +1139,7 @@
     "tenno-lago-di-tenno-canale": "dolomites",
     "storo-castagneti-di-darzo": "dolomites",
     "ledro-land-art-pur": "dolomites",
+    "zoldo-passo-duran-rifugio-carestiato": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2023,6 +2025,7 @@
     "tenno-lago-di-tenno-canale": "lago-di-tenno-canale",
     "storo-castagneti-di-darzo": "castagneti-di-darzo-storo",
     "ledro-land-art-pur": "ledro-land-art-pur",
+    "zoldo-passo-duran-rifugio-carestiato": "passo-duran-rifugio-carestiato",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2661,6 +2664,7 @@
     "lago-di-tenno-canale": "tenno-lago-di-tenno-canale",
     "castagneti-di-darzo-storo": "storo-castagneti-di-darzo",
     "ledro-land-art-pur": "ledro-land-art-pur",
+    "passo-duran-rifugio-carestiato": "zoldo-passo-duran-rifugio-carestiato",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
