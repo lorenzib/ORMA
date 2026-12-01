@@ -8,18 +8,22 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - **Where:**
   - The Dolomites come first.
   - Then the Northern Italy mountains: Lombardy, Piedmont, Veneto, Liguria, Aosta Valley, Trentino and Friuli.
-  - Switzerland, France and Austria are paused.
-  - Liguria has no region file yet. Its walks can be screened, but building them needs a region PR first.
+  - Switzerland, France and Austria reopened (owner, 20 Nov 2026).
+  - Liguria has its region since lorenzib/ORMA#1651 (28 Nov). Add a locality row when a walk reaches a new valley.
+  - Riviera walks that start on the coast and climb the coastal hills (Portofino, Palmaria, Cinque Terre and Levanto, Finale, Chiavari, Celle Ligure, Deiva Marina) are in scope (owner, 1 Dec 2026: "Yes, coastal hills too"). All the usual rules apply: check the park and commune dog rules (summer beach bans are not walk bans), and the roads rule in the coastal villages.
+  - The Monferrato hills (Sacro Monte di Crea and the like) are in scope like the Piedmont foothills (owner, 1 Dec 2026).
 - **Sources:** official tourist boards, parks and public bodies only. On Outdooractive, the "Responsible for this content" publisher must be one of these.
   - Private users don't count.
-  - Neither do CAI sections, unless the owner adds them.
+  - Neither do CAI sections, unless the owner adds them. Added so far: CAI Sampierdarena (Genoa) on Outdooractive (owner, 28 Nov 2026).
 - **Size:** 1.5–15.5 km and at most 810 m of climb, after any there-and-back doubling.
-- **Not in scope:** multi-day stages, plain or lowland walks, seasonal village routes, and variants of another route.
+- **Not in scope:** plain or lowland walks, seasonal village routes, and variants of another route.
+- **Multi-day routes:** a single stage of a multi-day route (Alta Via dei Monti Liguri, RivierALP hut treks) is screened as a there-and-back day walk on the same path, like any one-way walk (owner, 28 Nov 2026). The size limits apply after doubling.
 
 ## The line
 - `scripts/build-board-line.js` must draw the board's own line on OSM paths. It checks two things:
   - guide coverage of at least 95%;
   - length within 10% of the board's figure.
+- **Rounded km (owner, 30 Nov 2026):** when the page gives a whole-km figure that is more than 10% off, but the line is within 10% of the board's own official GPX, the walk passes. Build it with the GPX length (`line.km`), show the measured km (`distance`) and quote the published figure (`km1`, `quote`).
 - **Folds:** a line that goes out and comes straight back mid-walk is refused. The exception is the walkedTwice rule: if the board's own line walks a stretch twice, the walk may do so too (dry run with `tools/run-fold.js`).
 - **Duplicates:** a walk that is 70% or more on an existing ORMA walk is a duplicate.
 
@@ -32,13 +36,14 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - OSM `sac_scale=mountain_hiking` (T2) is allowed. The walk gets a caution line giving the T2 length.
 - T3 or harder (`demanding_mountain_hiking` and above) holds the walk. So does a published grade of T3+ or EE.
 
-## One way (12 and 16 Nov)
+## One way (12 and 16 Nov, 1 Dec)
 - A walk the board publishes one way, with no return given, is sealed there and back on the same path:
   - km ×2;
   - climb = up + down;
   - the time is measured (DIN 33466 from EU-DEM, `tools/elev.py`), not doubled.
 - A page that only suggests another way back is fine.
-- Variants, extensions, two-car returns, and bus or lift returns are held.
+- **Bus or train back (owner, 1 Dec 2026):** a one-way walk whose page suggests a bus or train back (the usual Swiss “Ritorno: con l’autobus da …” box) is built there and back on the same path, like any one-way walk. The transport line is information only and is never offered as the route. Size, roads, grade and photo are checked on the whole doubled line.
+- Variants, extensions and two-car returns are held. So is a walk that needs a lift to reach its start, or a lift on the route.
 - So is a walk that ends on a main road.
 
 ## Variant wording

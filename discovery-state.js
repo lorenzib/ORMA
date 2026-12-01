@@ -19,6 +19,9 @@
     exposure: ['none-reviewed'],
     access: ['allowed-reviewed', 'leash-ok-reviewed'],
     minMatch: ['60', '75', '85'],
+    // 'all' also shows the walks hidden this month as out of season, from the
+    // "show them" line under a search.
+    season: ['all'],
   });
 
   function text(value, maxLength){
@@ -56,6 +59,7 @@
       access: allowed('access', read(source, 'access')),
       shade: read(source, 'shade') === '1' || read(source, 'shade') === true,
       minMatch: allowed('minMatch', String(read(source, 'minMatch') || '')),
+      season: allowed('season', read(source, 'season')),
       page: Math.max(1, Number.parseInt(read(source, 'page'), 10) || 1),
     };
   }
@@ -80,6 +84,7 @@
     if(state.access) params.set('access', state.access);
     if(state.shade) params.set('shade', '1');
     if(state.minMatch) params.set('minMatch', state.minMatch);
+    if(state.season) params.set('season', state.season);
     if(state.page > 1) params.set('page', String(state.page));
     return params;
   }

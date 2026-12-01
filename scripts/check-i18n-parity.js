@@ -22,7 +22,7 @@ function dictionarySlices(source){
 
 function entries(source){
   const result = new Map();
-  const pattern = /^\s*'([^']+)'\s*:\s*((?:'(?:\\.|[^'])*')|(?:"(?:\\.|[^"])*"))\s*,?\s*$/gm;
+  const pattern = /^\s*'([^']+)'\s*:\s*((?:'(?:\\.|[^'\\])*')|(?:"(?:\\.|[^"\\])*"))\s*,?\s*$/gm;
   for(const match of source.matchAll(pattern)){
     // The dictionary is repository-owned source; evaluating only the matched
     // string literal preserves escaped apostrophes and markup accurately.

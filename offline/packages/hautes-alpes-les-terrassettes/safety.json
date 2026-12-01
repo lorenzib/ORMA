@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-les-terrassettes",
+  "generatedAt": "2026-11-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 506,
+    "highestPointM": 1605,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 93
+  },
+  "trailhead": {
+    "lat": 44.499588,
+    "lng": 6.456071,
+    "label": "Boscodon Abbey car park, Crots, the board’s start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 44.500355,
+      "lng": 6.4553297,
+      "label": "Drinking water mapped by Boscodon Abbey",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 44.5013668,
+      "lng": 6.4460104,
+      "label": "Drinking water mapped in the Boscodon forest",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 4.5 km of mountain path (T2), about 2.3 km each way: stony and steep in places, so keep your dog close and watch its footing.",
+    "The path fords the Colombier torrent near the start: in flood don’t cross there, use the bridge higher up, as the board advises.",
+    "Cows or sheep may graze the meadows near Grand Clot: keep your dog close and go round the herd.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Les Terrassettes from Boscodon Abbey": "Les Terrassettes dall’abbazia di Boscodon",
+    "Boscodon Abbey car park, Crots, the board’s start": "Parcheggio dell’abbazia di Boscodon, Crots, la partenza ufficiale",
+    "About 4.5 km of mountain path (T2), about 2.3 km each way: stony and steep in places, so keep your dog close and watch its footing.": "Circa 4,5 km di sentiero di montagna (T2), circa 2,3 km per tratto: sassoso e ripido in alcuni punti, quindi tieni il cane vicino e guarda dove mette le zampe.",
+    "The path fords the Colombier torrent near the start: in flood don’t cross there, use the bridge higher up, as the board advises.": "Vicino alla partenza il sentiero guada il torrente Colombier: in piena non attraversare lì, usa il ponte più a monte, come consiglia il sito ufficiale.",
+    "Cows or sheep may graze the meadows near Grand Clot: keep your dog close and go round the herd.": "Mucche o pecore possono pascolare nei prati vicino al Grand Clot: tieni il cane vicino e aggira la mandria."
+  }
+}

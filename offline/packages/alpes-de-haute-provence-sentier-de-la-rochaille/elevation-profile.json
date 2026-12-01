@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpes-de-haute-provence-sentier-de-la-rochaille",
+  "distanceKm": 6.8,
+  "ascentM": 456,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1528
+    },
+    {
+      "km": 0.5,
+      "elev": 1534
+    },
+    {
+      "km": 1.1,
+      "elev": 1547
+    },
+    {
+      "km": 1.6,
+      "elev": 1678
+    },
+    {
+      "km": 2.1,
+      "elev": 1782
+    },
+    {
+      "km": 2.6,
+      "elev": 1910
+    },
+    {
+      "km": 3.1,
+      "elev": 1971
+    },
+    {
+      "km": 3.6,
+      "elev": 1924
+    },
+    {
+      "km": 4.1,
+      "elev": 1867
+    },
+    {
+      "km": 4.7,
+      "elev": 1784
+    },
+    {
+      "km": 5.2,
+      "elev": 1729
+    },
+    {
+      "km": 5.7,
+      "elev": 1635
+    },
+    {
+      "km": 6.2,
+      "elev": 1587
+    },
+    {
+      "km": 6.7,
+      "elev": 1543
+    },
+    {
+      "km": 6.8,
+      "elev": 1528
+    }
+  ]
+}

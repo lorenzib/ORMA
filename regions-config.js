@@ -131,12 +131,20 @@
     ['Riva del Garda', 45.8850, 10.8410, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Arco', 45.9180, 10.8860, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Pieve di Ledro', 45.8880, 10.7310, 'Garda Trentino', 'dolomites', 'trentino'],
+    ['Stenico', 46.0510, 10.8560, 'Garda Trentino', 'dolomites', 'trentino'],
+    ['Cadine (Trento)', 46.0880, 11.0700, 'Trento – Monte Bondone', 'dolomites', 'trentino'],
+    ['Tenno', 45.9190, 10.8320, 'Garda Trentino', 'dolomites', 'trentino'],
+    ['Calavino (Madruzzo)', 46.0450, 10.9800, 'Valle dei Laghi', 'dolomites', 'trentino'],
+    ['Rovereto', 45.8900, 11.0400, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Levico Terme', 46.0120, 11.3030, 'Valsugana', 'dolomites', 'trentino'],
+    ['Tenna', 46.0150, 11.2640, 'Valsugana', 'dolomites', 'trentino'],
 
     // ---- Savoy ----
     ['Chamonix-Mont-Blanc', 45.9237, 6.8694, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],
     ['Les Houches', 45.8906, 6.7986, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],
     ['Saint-Gervais-les-Bains', 45.8926, 6.7130, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],
     ['Passy', 45.9236, 6.6980, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],
+    ['Les Contamines-Montjoie', 45.8217, 6.7270, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],
     ['Megève', 45.8567, 6.6176, 'Aravis – Annecy', 'savoy', 'haute-savoie'],
     ['Annecy', 45.8992, 6.1294, 'Aravis – Annecy', 'savoy', 'haute-savoie'],
     ['Arbusigny', 46.0860, 6.2080, 'Aravis – Annecy', 'savoy', 'haute-savoie'],
@@ -153,6 +161,7 @@
     ['Chambéry', 45.5646, 5.9178, 'Chambéry – Bauges', 'savoy', 'savoie'],
     ['Aix-les-Bains', 45.6886, 5.9151, 'Chambéry – Bauges', 'savoy', 'savoie'],
     ['Arvillard / Val Pelouse', 45.4185, 6.1689, 'Chambéry – Bauges', 'savoy', 'savoie'],
+    ['Faverges-Seythenex', 45.7500, 6.2930, 'Chambéry – Bauges', 'savoy', 'haute-savoie'],
     ['Albertville', 45.6754, 6.3925, 'Beaufortain', 'savoy', 'savoie'],
     ['Beaufort / Beaufortain', 45.7192, 6.5735, 'Beaufortain', 'savoy', 'savoie'],
     ['Crest-Voland / Val d\'Arly', 45.7930, 6.5050, 'Beaufortain', 'savoy', 'savoie'],
@@ -190,6 +199,7 @@
     ['Villa di Chiavenna', 46.3310, 9.4800, 'Valchiavenna', 'lombardy', 'sondrio'],
     ['Como', 45.8081, 9.0852, 'Lake Como', 'lombardy', 'como'],
     ['Brunate', 45.8193, 9.0960, 'Lake Como', 'lombardy', 'como'],
+    ['Cerano d\'Intelvi / Val d\'Intelvi', 45.9213, 9.0723, 'Lake Como', 'lombardy', 'como'],
     ['Nesso', 45.9116, 9.1557, 'Lake Como', 'lombardy', 'como'],
     ['Canzo / Triangolo Lariano', 45.8481, 9.2722, 'Lake Como', 'lombardy', 'como'],
     ['Bellagio', 45.9870, 9.2610, 'Lake Como', 'lombardy', 'como'],
@@ -200,6 +210,7 @@
     ['Varenna', 46.0100, 9.2840, 'Lake Como – Grigne', 'lombardy', 'lecco'],
     ['Pasturo / Valsassina', 45.9520, 9.4430, 'Lake Como – Grigne', 'lombardy', 'lecco'],
     ['Colico', 46.1360, 9.3720, 'Lake Como – Grigne', 'lombardy', 'lecco'],
+    ['Valgreghentino / Monte di Brianza', 45.7737, 9.4100, 'Brianza hills', 'lombardy', 'lecco'],
     ['Darfo Boario Terme', 45.8800, 10.1820, 'Val Camonica', 'lombardy', 'brescia'],
     ['Breno', 45.9570, 10.3040, 'Val Camonica', 'lombardy', 'brescia'],
     ['Capo di Ponte', 46.0310, 10.3450, 'Val Camonica', 'lombardy', 'brescia'],
@@ -207,11 +218,13 @@
     ['Ponte di Legno', 46.2590, 10.5100, 'Val Camonica', 'lombardy', 'brescia'],
     ['Vedeseta / Val Taleggio', 45.8920, 9.5390, 'Val Taleggio', 'lombardy', 'bergamo'],
     ['Bergamo', 45.6983, 9.6773, 'Bergamo hills', 'lombardy', 'bergamo'],
+    ['Montevecchia / Cernusco Lombardone', 45.7050, 9.3800, 'Brianza hills', 'lombardy', 'lecco'],
     ['Sulzano / Lake Iseo', 45.6890, 10.1000, 'Lake Iseo', 'lombardy', 'brescia'],
     ['Zone / Lake Iseo', 45.7630, 10.1160, 'Lake Iseo', 'lombardy', 'brescia'],
     ['Riva di Solto / Lake Iseo', 45.7710, 10.0400, 'Lake Iseo', 'lombardy', 'bergamo'],
     ['Tignale', 45.7390, 10.7180, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     ['Corteno Golgi / Valle Camonica', 46.1670, 10.2440, 'Valle Camonica', 'lombardy', 'brescia'],
+    ['Ponte di Legno / Valle Camonica', 46.2600, 10.5100, 'Valle Camonica', 'lombardy', 'brescia'],
     ['Toscolano Maderno', 45.6400, 10.6070, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     ['Magasa / Valvestino', 45.7800, 10.6170, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     // ---- Friuli Venezia Giulia ----
@@ -277,6 +290,9 @@
     ['Hermagor', 46.6268, 13.3702, 'Gailtal', 'tyrol', 'hermagor'],
     ['Techendorf / Weissensee', 46.7140, 13.2950, 'Weissensee', 'tyrol', 'spittal'],
     ['Neusach / Weissensee', 46.7085, 13.3480, 'Weissensee', 'tyrol', 'spittal'],
+    ['Vorderthiersee', 47.5935, 12.1210, 'Kufsteinerland – Thiersee', 'tyrol', 'kufstein'],
+    ['Obernberg am Brenner', 47.0136, 11.4207, 'Wipptal – Obernbergtal', 'tyrol', 'innsbruck-land'],
+    ['Leutasch', 47.3713, 11.1386, 'Seefeld plateau – Leutasch', 'tyrol', 'innsbruck-land'],
     // ---- Switzerland ----
     // Graubünden: the Engadin, Val Poschiavo and Val Bregaglia lie beside
     // Livigno and Valchiavenna, so these are village centres, not commune
@@ -341,6 +357,20 @@
     ['Olivone', 46.5300, 8.9430, 'Valle di Blenio', 'switzerland', 'ticino'],
     ['Lugano', 46.0040, 8.9510, 'Lugano', 'switzerland', 'ticino'],
     ['Mendrisio', 45.8700, 8.9810, 'Mendrisiotto', 'switzerland', 'ticino'],
+    // Bern (Bernese Oberland): village centres, so each walk lands in its own valley.
+    ['Interlaken', 46.6863, 7.8632, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Leissigen', 46.6550, 7.7749, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Spiez', 46.6880, 7.6800, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Wimmis', 46.6757, 7.6358, 'Simmental – Diemtigtal', 'switzerland', 'bern'],
+    ['Oey (Diemtigtal)', 46.6593, 7.5763, 'Simmental – Diemtigtal', 'switzerland', 'bern'],
+    ['Zweisimmen', 46.5536, 7.3745, 'Saanenland – Upper Simmental', 'switzerland', 'bern'],
+    ['Gstaad', 46.4750, 7.2860, 'Saanenland – Upper Simmental', 'switzerland', 'bern'],
+    ['Gsteig b. Gstaad', 46.3853, 7.2674, 'Saanenland – Upper Simmental', 'switzerland', 'bern'],
+    ['Frutigen', 46.5880, 7.6480, 'Adelboden – Frutigen', 'switzerland', 'bern'],
+    ['Adelboden', 46.4925, 7.5595, 'Adelboden – Frutigen', 'switzerland', 'bern'],
+    ['Bergläger (Adelboden)', 46.4688, 7.5332, 'Adelboden – Frutigen', 'switzerland', 'bern'],
+    ['Kandersteg', 46.4947, 7.6745, 'Kandersteg – Gasterntal', 'switzerland', 'bern'],
+    ['Selden (Gasterntal)', 46.4451, 7.7249, 'Kandersteg – Gasterntal', 'switzerland', 'bern'],
 
     // ---- Valle d'Aosta ----
     // Courmayeur and Chamonix are 15 km apart through the Mont Blanc tunnel,
@@ -394,6 +424,7 @@
     ['Sauze d\'Oulx', 45.0270, 6.8590, 'Val di Susa', 'piedmont', 'torino'],
     ['Cesana / Claviere', 44.9540, 6.7520, 'Val di Susa', 'piedmont', 'torino'],
     ['Susa', 45.1370, 7.0500, 'Val di Susa', 'piedmont', 'torino'],
+    ['San Mauro Torinese / Superga', 45.1021, 7.7648, 'Turin hills', 'piedmont', 'torino'],
     ['Pragelato', 45.0145, 6.9415, 'Val Chisone – Pellice', 'piedmont', 'torino'],
     ['Fenestrelle', 45.0360, 7.0500, 'Val Chisone – Pellice', 'piedmont', 'torino'],
     ['Bobbio Pellice', 44.8080, 7.1170, 'Val Chisone – Pellice', 'piedmont', 'torino'],
@@ -408,7 +439,14 @@
     ['Terme di Valdieri', 44.2080, 7.2700, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
     ['Valdieri', 44.2780, 7.3910, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
     ['Entracque', 44.2400, 7.3980, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
-    ['Limone Piemonte', 44.2010, 7.5770, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
+    // Valle Vermenagna (Limone, Vernante, Roccavione) and Valle Pesio, east of
+    // the Gesso; Garessio in the Val Tanaro (Monte Galero).
+    ['Limone Piemonte', 44.2010, 7.5770, 'Valle Vermenagna', 'piedmont', 'cuneo'],
+    ['Vernante', 44.2450, 7.5340, 'Valle Vermenagna', 'piedmont', 'cuneo'],
+    ['Roccavione', 44.3140, 7.4830, 'Valle Vermenagna', 'piedmont', 'cuneo'],
+    ['Chiusa di Pesio', 44.3230, 7.6730, 'Valle Pesio', 'piedmont', 'cuneo'],
+    ['Certosa di Pesio', 44.2730, 7.6750, 'Valle Pesio', 'piedmont', 'cuneo'],
+    ['Garessio', 44.2040, 8.0150, 'Val Tanaro', 'piedmont', 'cuneo'],
     // Veneto outside the Belluno Dolomites: the Vicenza prealps (Pasubio,
     // Piccole Dolomiti, Val Leogra, Val Posina, Novegno). Belluno stays in the
     // Dolomites region.
@@ -423,6 +461,7 @@
     ['Posina', 45.7900, 11.2610, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Laghi', 45.8240, 11.2720, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Monte Novegno', 45.7700, 11.3150, 'Val Posina – Novegno', 'veneto', 'vicenza'],
+    ['Crespadoro / La Piatta', 45.6730, 11.1650, 'Piccole Dolomiti – Valle del Chiampo', 'veneto', 'vicenza'],
     // Liguria: the Beigua park above the Riviera di Ponente (Varazze to
     // Arenzano) and the Valle Stura and Orba villages behind it.
     ['Varazze', 44.3600, 8.5770, 'Beigua – Riviera', 'liguria', 'savona'],
@@ -435,6 +474,24 @@
     ['Campo Ligure', 44.5360, 8.7000, 'Beigua – Valle Stura and Orba', 'liguria', 'genova'],
     ['Rossiglione', 44.5630, 8.6690, 'Beigua – Valle Stura and Orba', 'liguria', 'genova'],
     ['Tiglieto', 44.5230, 8.6190, 'Beigua – Valle Stura and Orba', 'liguria', 'genova'],
+    // The Alta Via dei Monti Liguri above Valle Arroscia (Imperia), at the
+    // Colle di Nava pass to the Alta Val Tanaro.
+    ['Colle di Nava', 44.0850, 7.8730, 'Alta Via – Valle Arroscia', 'liguria', 'imperia'],
+    ['Pornassio', 44.0700, 7.8700, 'Alta Via – Valle Arroscia', 'liguria', 'imperia'],
+    ['Armo', 44.0870, 7.9140, 'Alta Via – Valle Arroscia', 'liguria', 'imperia'],
+    ['Pieve di Teco', 44.0480, 7.9160, 'Alta Via – Valle Arroscia', 'liguria', 'imperia'],
+    // The hills above Genoa: the Righi, at the top of the Zecca–Righi funicular,
+    // above Val Bisagno.
+    ['Genova – Righi', 44.4340, 8.9330, 'Genova hills – Val Bisagno', 'liguria', 'genova'],
+    // The Portofino promontory: Portofino Vetta above Camogli and the village
+    // of Portofino (Nominatim, 1 Dec 2026).
+    ['Portofino Vetta', 44.3356, 9.1707, 'Portofino promontory', 'liguria', 'genova'],
+    ['Portofino', 44.3036, 9.2096, 'Portofino promontory', 'liguria', 'genova'],
+    ['Manarola (Riomaggiore)', 44.1068, 9.7285, 'Cinque Terre', 'liguria', 'la-spezia'],
+    ['Colle del Telegrafo', 44.0930, 9.7667, 'Cinque Terre', 'liguria', 'la-spezia'],
+    // The Piedmont side of the Ligurian Apennines: Volpara at the head of Val
+    // Borbera, below Monte Giarolo (Albera Ligure, province of Alessandria).
+    ['Volpara (Albera Ligure)', 44.7140, 9.1226, 'Val Borbera – Monte Giarolo', 'piedmont', 'alessandria'],
     // The French Alps south of Savoy (#1235): Isère's massifs, the Hautes-Alpes,
     // the Ubaye and the Mercantour valleys. Village centres checked against
     // Nominatim on 4 Nov 2026.
@@ -472,6 +529,15 @@
     ['Saint-Véran', 44.7004, 6.8682, 'Queyras – Guillestrois', 'frenchalps', 'hautes-alpes'],
     ['Embrun', 44.5642, 6.4958, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
     ['Savines-le-Lac', 44.5258, 6.4050, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
+    // Serre-Ponçon communes of the first Hautes-Alpes batch (Nominatim, 28 Nov 2026).
+    ['Le Sauze-du-Lac', 44.4783, 6.3147, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
+    ['Crots', 44.5329, 6.4710, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
+    ['Crévoux', 44.5302, 6.6289, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
+    // Communes of the second Hautes-Alpes batch (Nominatim, 28 Nov 2026); Vallouise-Pelvoux is the village, not the commune centroid.
+    ['Rambaud', 44.5455, 6.1330, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
+    ['La Bâtie-Vieille', 44.5541, 6.1621, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
+    ['Vallouise-Pelvoux', 44.8463, 6.4879, 'Vallouise – Écrins', 'frenchalps', 'hautes-alpes'],
+    ['Arvieux', 44.7681, 6.7393, 'Queyras – Guillestrois', 'frenchalps', 'hautes-alpes'],
     ['Gap', 44.5612, 6.0821, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
     ['Saint-Bonnet-en-Champsaur', 44.6827, 6.0746, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
     ['Orcières', 44.6845, 6.3246, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],

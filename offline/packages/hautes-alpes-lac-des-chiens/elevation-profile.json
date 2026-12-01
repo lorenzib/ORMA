@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-lac-des-chiens",
+  "distanceKm": 3.3,
+  "ascentM": 163,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1873
+    },
+    {
+      "km": 0.2,
+      "elev": 1885
+    },
+    {
+      "km": 0.5,
+      "elev": 1898
+    },
+    {
+      "km": 0.7,
+      "elev": 1934
+    },
+    {
+      "km": 1,
+      "elev": 1956
+    },
+    {
+      "km": 1.2,
+      "elev": 1986
+    },
+    {
+      "km": 1.5,
+      "elev": 2048
+    },
+    {
+      "km": 1.7,
+      "elev": 2036
+    },
+    {
+      "km": 2,
+      "elev": 1986
+    },
+    {
+      "km": 2.2,
+      "elev": 1956
+    },
+    {
+      "km": 2.5,
+      "elev": 1924
+    },
+    {
+      "km": 2.7,
+      "elev": 1898
+    },
+    {
+      "km": 3,
+      "elev": 1885
+    },
+    {
+      "km": 3.2,
+      "elev": 1876
+    },
+    {
+      "km": 3.3,
+      "elev": 1873
+    }
+  ]
+}

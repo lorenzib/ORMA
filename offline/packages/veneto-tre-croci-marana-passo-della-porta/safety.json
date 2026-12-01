@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-tre-croci-marana-passo-della-porta",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.4,
+    "ascentM": 669,
+    "highestPointM": 1501,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 81
+  },
+  "trailhead": {
+    "lat": 45.644022,
+    "lng": 11.216096,
+    "label": "Marana (Crespadoro), where CAI path 202 begins, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.6446232,
+      "lng": 11.2177461,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6582344,
+      "lng": 11.2072919,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Most of the walk is a mountain path (T2) with stony, uneven stretches: wear proper shoes and watch your dog’s paws.",
+    "It is a steady climb of about 630 m to the pass: allow the whole day’s light for the return in autumn.",
+    "Cows may graze around Malga Casoline in summer: keep your dog close and give the herd room.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Marana to Passo della Porta (CAI 203)": "Catena delle Tre Croci, sentiero CAI 203: da Marana al Passo della Porta",
+    "Marana (Crespadoro), where CAI path 202 begins, the published start": "Marana (Crespadoro), dove inizia il sentiero CAI 202, la partenza indicata",
+    "Most of the walk is a mountain path (T2) with stony, uneven stretches: wear proper shoes and watch your dog’s paws.": "Quasi tutto il percorso è un sentiero di montagna (T2) con tratti sassosi e irregolari: usa scarpe adatte e controlla le zampe del cane.",
+    "It is a steady climb of about 630 m to the pass: allow the whole day’s light for the return in autumn.": "È una salita costante di circa 630 m fino al passo: in autunno tieni conto delle ore di luce per il ritorno.",
+    "Cows may graze around Malga Casoline in summer: keep your dog close and give the herd room.": "D’estate le mucche possono pascolare intorno alla Malga Casoline: tieni il cane vicino e lascia spazio alla mandria."
+  }
+}

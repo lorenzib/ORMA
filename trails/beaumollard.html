@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261126-3">
+<link rel="stylesheet" href="../styles.css?v=20261201-13">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
@@ -53,14 +53,14 @@
   .sp-month--good{background:#BFDDB8;color:#1D4523;}
   .sp-month--off{background:rgba(0,0,0,.05);color:#777;}
   .sp-month--snow{background:#C9DAF0;color:#24456E;}
-  .sp-month--lift,.sp-month--road{background:#F1DEC4;color:#6B4416;}
+  .sp-month--lift,.sp-month--road,.sp-month--dogs{background:#F1DEC4;color:#6B4416;}
   .sp-month--now{border-color:#1F2A24;}
   .sp-month-key{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:.78rem;color:var(--ink-soft,#666);margin:0 0 10px;}
   .sp-key{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px;}
   .sp-key--good{background:#BFDDB8;}
   .sp-key--off{background:rgba(0,0,0,.08);}
   .sp-key--snow{background:#C9DAF0;}
-  .sp-key--lift,.sp-key--road{background:#F1DEC4;}
+  .sp-key--lift,.sp-key--road,.sp-key--dogs{background:#F1DEC4;}
   .sp-tag[hidden]{display:none;}
   .sp-tag--out{background:#F6E3DE;color:#7A2E1E;font-weight:700;}
   .sp-tag--dog{background:#F7EBD2;color:#6D4916;font-weight:700;}
@@ -134,7 +134,7 @@
   {
    "@type": "ListItem",
    "position": 1,
-   "name": "All trails",
+   "name": "Trails",
    "item": "https://www.app-orma.com/browse-trails.html"
   },
   {
@@ -167,12 +167,12 @@
 </div>
 
 <div class="wrap sp-hero">
-  <div class="sp-breadcrumb"><a href="../browse-trails.html">All trails</a> › Savoy, France › Maurienne</div>
+  <div class="sp-breadcrumb"><a href="../browse-trails.html">Trails</a> › Savoy, France › Maurienne</div>
   <h1>Beaumollard</h1>
   
   <div class="sp-badges">
     <span class="dp-badge sp-tag sp-tag--out" data-season-out="111100000001" hidden><span>Out of season · back in May</span></span>
-    <span class="dp-badge sp-tag sp-tag--best"><span>Best time: May to November</span></span>
+    <span class="dp-badge sp-tag sp-tag--best" data-season-out="000011111110" hidden><span>In season · May to November</span></span>
     
     
     <script>(function(){var m=new Date().getMonth();document.querySelectorAll('.sp-tag[data-season-out]').forEach(function(tag){if(tag.getAttribute('data-season-out').charAt(m)==='1')tag.hidden=false;});})();</script>
@@ -196,7 +196,6 @@
       <div class="sp-fact"><div class="sp-fact-k">Highest point</div><div class="sp-fact-v">1637 m</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Duration</div><div class="sp-fact-v">2 h – 2 h 30 min</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Terrain</div><div class="sp-fact-v">Sparsely mapped: paved (50%), grass (50%), compacted gravel (0%), from OSM surface data</div></div>
-      <div class="sp-fact"><div class="sp-fact-k">Trail rating</div><div class="sp-fact-v">Higher risk</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Area</div><div class="sp-fact-v">Les Karellis, Montricher-Albanne · Savoy, France</div></div>
   </div>
 

@@ -31,6 +31,31 @@
       "noSunShare": 0,
       "points": 20
     },
+    "alpes-de-haute-provence-canal-de-l-adroit-colmars": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "alpes-de-haute-provence-les-metairies": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "alpes-de-haute-provence-les-vistes-fouillouse": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "alpes-de-haute-provence-sentier-de-la-rochaille": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "alpes-maritimes-col-d-anelle": {
+      "hours": 1.1,
+      "noSunShare": 0.8,
+      "points": 20
+    },
     "altabadia-colfosco-rifugio-puez": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -131,6 +156,11 @@
       "noSunShare": 0,
       "points": 10
     },
+    "ascona-locarno-foroglio-calnegia-foroglio": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 20
+    },
     "auronzo-namos": {
       "hours": 3.3,
       "noSunShare": 0.12,
@@ -180,6 +210,21 @@
       "hours": 7,
       "noSunShare": 0,
       "points": 8
+    },
+    "camonica-rifugio-bozzi": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "camonica-val-brandet": {
+      "hours": 1.8,
+      "noSunShare": 0.13,
+      "points": 16
+    },
+    "camonica-val-malza": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 20
     },
     "campiglio-carisolo-centro-storico": {
       "hours": 4.6,
@@ -310,6 +355,16 @@
       "hours": 5.5,
       "noSunShare": 0,
       "points": 6
+    },
+    "como-intelvi-rifugio-prabello": {
+      "hours": 2.7,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "como-nesso-budanchen-waterfall": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
     },
     "corio-sentiero-del-redio": {
       "hours": 7.1,
@@ -766,6 +821,121 @@
       "noSunShare": 0.07,
       "points": 14
     },
+    "haute-savoie-chalets-de-doran": {
+      "hours": 4.6,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "haute-savoie-charmes-de-seythenex": {
+      "hours": 4.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "haute-savoie-lac-d-armancette": {
+      "hours": 3.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "haute-savoie-lac-de-gers-from-samoens": {
+      "hours": 2.5,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "haute-savoie-pierre-fendue-from-lintre": {
+      "hours": 5.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "haute-savoie-plateau-des-pres-par-la-balme": {
+      "hours": 2.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "haute-savoie-rochebrune-crests": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "haute-savoie-sentier-de-lornaz-verchaix": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "hautes-alpes-balcons-de-rambaud": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "hautes-alpes-clos-raffin": {
+      "hours": 4.2,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "hautes-alpes-forts-dauphin-trois-tetes": {
+      "hours": 3.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "hautes-alpes-hameaux-de-vallouise": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautes-alpes-lac-de-roue": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautes-alpes-lac-de-souliers": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautes-alpes-lac-des-beraudes": {
+      "hours": 4,
+      "noSunShare": 0.05,
+      "points": 19
+    },
+    "hautes-alpes-lac-des-chiens": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "hautes-alpes-lac-du-crachet": {
+      "hours": 4.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautes-alpes-lac-lavoir": {
+      "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautes-alpes-lacs-long-et-rond": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautes-alpes-laval-drayeres": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautes-alpes-les-terrassettes": {
+      "hours": 4.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautes-alpes-port-st-pierre": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautes-alpes-tour-du-bois": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "iseo-colmi": {
       "hours": 8.3,
       "noSunShare": 0,
@@ -911,6 +1081,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lanzo-balme-lago-afframont": {
+      "hours": 0.5,
+      "noSunShare": 0.6,
+      "points": 20
+    },
     "lario-alla-ricerca-di-un-panorama-unico": {
       "hours": 6.3,
       "noSunShare": 0,
@@ -966,6 +1141,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lecco-cernusco-montevecchia-curone": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lecco-valgreghentino-monte-di-brianza": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
       "hours": 4.9,
       "noSunShare": 0,
@@ -975,6 +1160,61 @@
       "hours": 5.2,
       "noSunShare": 0,
       "points": 14
+    },
+    "liguria-arenzano-aguetta-lago-tina": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-av-colle-di-nava-passo-di-prale": {
+      "hours": 6.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "liguria-beigua-foresta-deiva": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-beigua-piampaludo-monte-rama": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-beigua-vara-monte-argentea": {
+      "hours": 5.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "liguria-beigua-vara-monte-rama": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-cinque-terre-manarola-marvede": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-cinque-terre-telegrafo-cigoletta": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-genova-righi-trensasco": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-masone-forte-geremia": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-portofino-vetta-paraggi-loop": {
+      "hours": 6.7,
+      "noSunShare": 0.05,
+      "points": 20
     },
     "lombardia-bergamo-colle-maresana": {
       "hours": 8.2,
@@ -989,6 +1229,11 @@
     "luesen-panoramaweg": {
       "hours": 3.2,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "lugnacco-antica-val-di-chy": {
+      "hours": 8,
+      "noSunShare": 0,
       "points": 20
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
@@ -1971,6 +2216,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "piedmont-san-mauro-superga": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "hours": 2.2,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "hours": 0.4,
+      "noSunShare": 0.6,
+      "points": 20
+    },
     "prato-piazza": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -2086,10 +2346,20 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "savoie-boucle-de-la-fullie": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "savoie-boucle-du-fornet-par-la-cascade-du-fornet": {
       "hours": 0.2,
       "noSunShare": 0.81,
       "points": 16
+    },
+    "savoie-croix-du-nivolet": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
     },
     "savoie-itineraire-poussette-de-belavoine": {
       "hours": 6.3,
@@ -2100,6 +2370,16 @@
       "hours": 6,
       "noSunShare": 0,
       "points": 8
+    },
+    "savoie-lac-des-cerces-trois-lacs": {
+      "hours": 3.8,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "savoie-montbenoit-par-la-barme": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 19
     },
     "savoie-promenade-confort-lac-et-barrage-de-saint-guerin": {
       "hours": 3,
@@ -2183,6 +2463,11 @@
     },
     "talucco-ecomuseo-carbonaie": {
       "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "traversella-le-miniere": {
+      "hours": 6.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -2361,9 +2646,24 @@
       "noSunShare": 0,
       "points": 20
     },
+    "val-borbera-monte-giarolo": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "val-tanaro-monte-galero": {
+      "hours": 4.2,
+      "noSunShare": 0.25,
+      "points": 20
+    },
     "valchiavenna-ai-laghi-del-baldiscio": {
       "hours": 2.7,
       "noSunShare": 0.35,
+      "points": 20
+    },
+    "valchiusella-alice-laghi": {
+      "hours": 8,
+      "noSunShare": 0,
       "points": 20
     },
     "valchiusella-cima-bossola": {
@@ -2571,6 +2871,21 @@
       "noSunShare": 0,
       "points": 6
     },
+    "valle-gesso-colletto-della-lausa": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "valle-gesso-rifugio-soria-ellena": {
+      "hours": 2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "valle-pesio-giro-delle-borgate": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "valley-view": {
       "hours": 5,
       "noSunShare": 0,
@@ -2594,6 +2909,16 @@
     "valposchiavo-lake-tour": {
       "hours": 2.3,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "valsangone-selvaggio-bagagera": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "valsangone-sentiero-antica-frontiera": {
+      "hours": 5.8,
+      "noSunShare": 0,
       "points": 20
     },
     "valsesia-campello-monti-alpe-fornale-di-sopra": {
@@ -2626,8 +2951,18 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "valsusa-bruzolo-anello-chiotetti": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "valsusa-chianocco-orrido-chouque": {
       "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "valsusa-condove-sentiero-dei-morti": {
+      "hours": 7.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -2636,10 +2971,25 @@
       "noSunShare": 0,
       "points": 19
     },
+    "valsusa-giaglione-forte-santa-chiara": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "valsusa-giaglione-vigne-mandorli": {
       "hours": 6.1,
       "noSunShare": 0,
       "points": 20
+    },
+    "valsusa-mattie-alpe-toglie": {
+      "hours": 0.9,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "valsusa-mompantero-sentier8": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 17
     },
     "valsusa-san-giorio-geat-montebenedetto": {
       "hours": 3.3,
@@ -2650,6 +3000,16 @@
       "hours": 4.2,
       "noSunShare": 0,
       "points": 20
+    },
+    "valsusa-villar-dora-gir-dla-seja": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "valsusa-villar-focchiardo-pian-dell-orso": {
+      "hours": 1.5,
+      "noSunShare": 0.59,
+      "points": 17
     },
     "valtellina-passo-di-campagneda": {
       "hours": 5.9,
@@ -2679,6 +3039,16 @@
     "veneto-sentiero-forte-enna": {
       "hours": 6.3,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "vermenagna-bric-berciassa": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "vermenagna-colle-della-boaria": {
+      "hours": 2.5,
+      "noSunShare": 0.3,
       "points": 20
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {
@@ -2780,6 +3150,16 @@
       "hours": 0.5,
       "noSunShare": 0.64,
       "points": 11
+    },
+    "winter-carezza-passeggiata-elisabetta": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "winter-maranza-valle-altafossa": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
     },
     "winter-pozza-canto-acqua": {
       "hours": 5.1,

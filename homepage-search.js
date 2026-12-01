@@ -348,7 +348,31 @@
     }).sort(function (a, b) { return b.score - a.score; });
     // The walks to go on now first, those out of season this month after.
     var words = window.DoloPawsTrailSeasonWords;
-    return words ? words.inSeasonFirst(ranked, function (e) { return e.t.season; }, new Date().getMonth() + 1) : ranked;
+    var seasoned = words ? words.inSeasonFirst(ranked, function (e) { return e.t.season; }, new Date().getMonth() + 1) : ranked;
+    // A walk whose name matches the search comes before one that is only in
+    // the place; walks that match alike keep the order above (trail-search.js).
+    var finder = window.DoloPawsTrailSearch;
+    return finder && state.query.trim() ? finder.rank(seasoned, state.query, function (e) { return e.t; }) : seasoned;
+  }
+
+  // The walks the search would find that are hidden as out of season this
+  // month, so the box can say so instead of "no trails match".
+  function hiddenOutOfSeason() {
+    var filters = window.DoloPawsDiscoveryFilters;
+    if (!filters || typeof filters.hiddenOutOfSeason !== 'function' || !state.query.trim()) return [];
+    try { return filters.hiddenOutOfSeason(trails, discoveryState(), { chairliftSafe: chairliftSafe() }); }
+    catch (e) { return []; }
+  }
+  function offSeasonHref() {
+    var browse = canonicalBrowseState();
+    browse.season = 'all';
+    return window.DoloPawsDiscoveryState ? window.DoloPawsDiscoveryState.browseHref(browse) : 'browse-trails.html';
+  }
+  function offSeasonLine(count, none) {
+    var words = none
+      ? tr(count === 1 ? 'hp.sug.offSeasonOnlyOne' : 'hp.sug.offSeasonOnlyMany', count === 1 ? '1 walk is out of season now' : '{n} walks are out of season now', { n: count })
+      : tr(count === 1 ? 'hp.sug.offSeasonMoreOne' : 'hp.sug.offSeasonMoreMany', count === 1 ? '1 more walk is out of season now' : '{n} more walks are out of season now', { n: count });
+    return '<a class="hp-sug-offseason" href="' + esc(offSeasonHref()) + '">' + esc(words) + ' · <strong>' + esc(tr('hp.sug.offSeasonShow', 'Show them')) + '</strong></a>';
   }
 
   // ---- weekly featured collection (rotating editorial catalogue) ----
@@ -428,8 +452,8 @@
       el.guestSub.textContent = t('hp.guest.custom.sub', 'Browse all trails to see {name}’s complete ranking.', custom);
       el.guestCtaLabel.textContent = t('hp.guest.custom.cta', 'Browse {name}’s matches', custom);
     } else if (state.dog === 'medium') {
-      el.guestTitle.textContent = t('hp.guest.medium.title', 'Scores use a medium-dog profile.');
-      el.guestSub.textContent = t('hp.guest.medium.sub', 'Add your dog for personalised matches. Create a free account only when you choose to save.');
+      el.guestTitle.textContent = t('hp.guest.medium.title', 'No dog added yet.');
+      el.guestSub.textContent = t('hp.guest.medium.sub', 'Scores use a medium dog until you add yours.');
       el.guestCtaLabel.textContent = t('hp.guest.addDog', 'Add your dog');
     } else {
       var preset = { name: dogMeta().name };
@@ -469,10 +493,24 @@
     var n = list.length;
     var countTxt = countText(n);
     var forDog = tr('hp.sug.forDog', 'for {name}', { name: esc(m.name.toLowerCase()) });
+    var hidden = hiddenOutOfSeason();
+    if (!n && hidden.length) {
+      el.suggest.innerHTML =
+        '<div class="hp-sug-empty"><div class="hp-sug-empty-h">' + tr('hp.sug.noneInSeason', 'No walks for “{query}” are in season now', { query: esc(state.query.trim()) }) + '</div>' +
+        '<p>' + offSeasonLine(hidden.length, true) + '</p></div>';
+      el.search.removeAttribute('aria-activedescendant');
+      if(el.searchStatus) el.searchStatus.textContent = tr('hp.sug.noneInSeasonStatus', 'No walks in season now; some are out of season.');
+      return;
+    }
     if (!n) {
+      // A misspelt place ("brais") gets the nearest spelling the walks use.
+      var finder = window.DoloPawsTrailSearch;
+      var better = finder && typeof finder.didYouMean === 'function' ? finder.didYouMean(state.query, trails) : '';
       el.suggest.innerHTML =
         '<div class="hp-sug-empty"><div class="hp-sug-empty-h">' + tr('hp.sug.noMatch', 'No trails match “{query}”', { query: esc(state.query.trim()) }) + '</div>' +
-        '<p>' + esc(tr('hp.sug.noMatchHint', 'Try a different valley, or loosen a filter.')) + '</p>' +
+        (better
+          ? '<p><button type="button" class="hp-sug-didyoumean" data-action="did-you-mean" data-query="' + esc(better) + '">' + tr('hp.sug.didYouMean', 'Did you mean “{query}”?', { query: '<strong>' + esc(better) + '</strong>' }) + '</button></p>'
+          : '<p>' + esc(tr('hp.sug.noMatchHint', 'Try a different valley, or loosen a filter.')) + '</p>') +
         '<button type="button" data-action="reset">' + esc(tr('hp.sug.reset', 'Reset filters')) + '</button></div>';
       el.search.removeAttribute('aria-activedescendant');
       if(el.searchStatus) el.searchStatus.textContent = tr('hp.sug.noneStatus', 'No trail suggestions found.');
@@ -492,6 +530,7 @@
           '<span class="hp-sug-match"><span class="verdict" style="color:' + ti.color + '">' + esc(ti.label) + '</span><span class="lab">' + forDog + '</span></span>' +
         '</button>';
       }).join('') +
+      (hidden.length ? offSeasonLine(hidden.length, false) : '') +
       '<button type="button" class="hp-sug-more" data-action="search">' +
         '<span>' + tr('hp.sug.seeAll', 'See all {count} for “{query}” →', { count: countTxt, query: esc(state.query.trim()) }) + '</span>' +
         '<span class="hp-sug-key">' + esc(tr('hp.sug.enter', '↵ Enter')) + '</span></button>';
@@ -550,12 +589,10 @@
     }
     var season = '';
     var words = window.DoloPawsTrailSeasonWords;
-    var best = words ? words.bestTime(trail.season, true) : '';
-    if (best) {
-      var month = new Date().getMonth() + 1;
-      var outLabel = words.outOfSeasonTag(trail.season, month, true);
-      season = (outLabel ? '<span class="browse-season browse-season--out">' + esc(outLabel) + '</span>' : '') +
-        '<span class="browse-season browse-season--best">' + esc(best) + '</span>' +
+    var month = new Date().getMonth() + 1;
+    var chip = words && words.seasonChip ? words.seasonChip(trail.season, month, true) : null;
+    if (chip) {
+      season = '<span class="browse-season browse-season--' + (chip.out ? 'out' : 'best') + '">' + esc(chip.label) + '</span>' +
         (words.dogSeasonsNow ? words.dogSeasonsNow(trail.season, month) : []).map(function (r) {
           return '<span class="browse-season browse-season--dog">' + esc(r.label) + '</span>';
         }).join('') +
@@ -750,6 +787,37 @@
     }
   }
 
+  // ---- the map: every walk, for guests too (owner, 28 Nov 2026) ----
+  // The Trails page's map (browse-map.js), coloured for the dog being
+  // previewed and narrowed by the same filters as the list. It is created
+  // once and only redrawn, so changing dog or filter keeps the view.
+  var guestMap = null;
+
+  function setupMap() {
+    if (guestMap || !window.DoloPawsBrowseMap || !document.getElementById('hpMap')) return;
+    guestMap = window.DoloPawsBrowseMap.create({
+      containerId: 'hpMap',
+      expandButtonId: 'hpMapExpandBtn',
+      drawLinkIds: ['hpMapDrawBtn'],
+      scoreFor: scoreOf,
+      verdictFor: verdictOf,
+      subjectLabel: subjectLabel,
+    });
+  }
+
+  function renderMap() {
+    if (!guestMap) return;
+    var keyTitle = document.getElementById('hpMapKeyTitle');
+    if (keyTitle) keyTitle.textContent = subjectLabel();
+    if (window.OrmaMatchVerdict) root.querySelectorAll('#hpMapKey [data-category]').forEach(function (label) {
+      label.textContent = window.OrmaMatchVerdict.categoryLabel(label.dataset.category, window.t);
+    });
+    if (window.ORMAMapStyle) root.querySelectorAll('#hpMapKey .browse-map-key__dot[data-fit]').forEach(function (dot) {
+      dot.style.background = window.ORMAMapStyle.MATCH_COLOURS[dot.dataset.fit] || '';
+    });
+    guestMap.update(rankedList().map(function (entry) { return entry.t; }), { fit: false });
+  }
+
   function renderAll() {
     renderDogPill();
     renderDogMenu();
@@ -758,6 +826,7 @@
     renderGuestBar();
     renderSuggest();
     renderContent();
+    renderMap();
   }
 
   function resetFilters() {
@@ -999,9 +1068,18 @@
 
   // ---- events ----
   function bind() {
+    // The suggestions follow every key; the page below them waits until the
+    // typing pauses, so a phone does not redraw it on each letter.
+    var contentTimer = null;
     el.search.addEventListener('input', function (e) {
       state.query = e.target.value; state.searched = false; state.focused = true; state.activeSuggest = -1;
-      renderSuggest(); renderContent();
+      renderSuggest();
+      if (contentTimer) clearTimeout(contentTimer);
+      contentTimer = setTimeout(function () { contentTimer = null; renderContent(); }, 150);
+      // The English site finds a walk by its Italian name too, once the names
+      // have arrived (trail-search.js).
+      var finder = window.DoloPawsTrailSearch;
+      if (finder) finder.ensureItalianNames(function () { if (showingSuggest()) renderSuggest(); });
     });
     el.search.addEventListener('focus', function () { state.focused = true; renderSuggest(); });
     el.search.addEventListener('keydown', function (e) {
@@ -1060,6 +1138,13 @@
       if (!act) return;
       var a = act.getAttribute('data-action');
       if (a === 'search') { runSearch(); }
+      else if (a === 'did-you-mean') {
+        state.query = act.getAttribute('data-query') || '';
+        el.search.value = state.query;
+        state.activeSuggest = -1;
+        renderSuggest();
+        el.search.focus();
+      }
       else if (a === 'reset') { resetFilters(); renderFiltersPanel(); renderFiltersButton(); renderSuggest(); }
     });
 
@@ -1142,6 +1227,7 @@
     if (!ready()) return;
     setupStatic();
     bind();
+    setupMap();
     restoreDeviceDog();
     renderAll();
     loadToday();

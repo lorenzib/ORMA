@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "como-intelvi-rifugio-prabello",
+  "distanceKm": 5.5,
+  "ascentM": 340,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 974
+    },
+    {
+      "km": 0.4,
+      "elev": 987
+    },
+    {
+      "km": 0.9,
+      "elev": 997
+    },
+    {
+      "km": 1.3,
+      "elev": 1079
+    },
+    {
+      "km": 1.7,
+      "elev": 1131
+    },
+    {
+      "km": 2.1,
+      "elev": 1145
+    },
+    {
+      "km": 2.5,
+      "elev": 1190
+    },
+    {
+      "km": 2.9,
+      "elev": 1179
+    },
+    {
+      "km": 3.4,
+      "elev": 1183
+    },
+    {
+      "km": 3.8,
+      "elev": 1116
+    },
+    {
+      "km": 4.2,
+      "elev": 1096
+    },
+    {
+      "km": 4.6,
+      "elev": 1031
+    },
+    {
+      "km": 5.1,
+      "elev": 982
+    },
+    {
+      "km": 5.5,
+      "elev": 974
+    }
+  ]
+}
