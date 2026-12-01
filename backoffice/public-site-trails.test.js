@@ -375,10 +375,14 @@ describe('the existing-site verification boundary',()=>{
     // board: Monte Galero above Garessio, the Colletto della Lausa loop
     // from Entracque, the Colle della Boaria above Limone Piemonte and the
     // Rifugio Soria Ellena from San Giacomo di Entracque.
-    // Then 634 and 632 with the first eight Trentino walks outside the
+    // Then 628 and 626 with two Veneto walks from CAI Vicenza in the Catena
+    // delle Tre Croci: Marana to the Passo della Porta and the Rifugio
+    // Bertagnoli to the Passo Laghetto (each one way on CAI's page, walked
+    // there and back).
+    // Then 636 and 634 with the first eight Trentino walks outside the
     // Dolomites box: Garda Trentino, Ledro, Valsugana, Rovereto and Storo.
-    expect(catalogue).toHaveLength(634);
-    expect(currentSiteTrails(catalogue)).toHaveLength(632);
+    expect(catalogue).toHaveLength(636);
+    expect(currentSiteTrails(catalogue)).toHaveLength(634);
   });
 
   test('requires the artwork the public trail page needs',()=>{

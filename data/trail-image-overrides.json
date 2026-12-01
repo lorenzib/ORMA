@@ -10194,6 +10194,40 @@
       }
     },
     {
+      "id": "veneto-tre-croci-bertagnoli-passo-laghetto",
+      "approvedReviewId": "commons-veneto-tre-croci-bertagnoli-passo-laghetto-on-route",
+      "approvedAt": "2026-11-30T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veneto-tre-croci-204.jpg",
+        "heroImage": "images/trails/veneto-tre-croci-204.jpg",
+        "imageAlt": "A small stone and timber chapel with a glass front and a little bell tower on a stone terrace, with picnic benches, red and white CAI signposts and wooded mountains with a grey cliff behind",
+        "imageCredit": "The chapel of the Madonna at La Piatta, at the start of the walk",
+        "imageCreditText": "The chapel of the Madonna at La Piatta, at the start of the walk by Gianfranco Graizzaro",
+        "imageCreator": "Gianfranco Graizzaro",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chiesetta_Madonna_alla_Piatta.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "veneto-tre-croci-marana-passo-della-porta",
+      "approvedReviewId": "commons-veneto-tre-croci-marana-passo-della-porta-on-route",
+      "approvedAt": "2026-11-30T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veneto-tre-croci-203.jpg",
+        "heroImage": "images/trails/veneto-tre-croci-203.jpg",
+        "imageAlt": "A stony path climbs across a grassy slope below grey rocks, one of them painted with a red and white CAI mark numbered 203, among bare autumn bushes",
+        "imageCredit": "CAI path 203 on a late-autumn morning, on the walk",
+        "imageCreditText": "CAI path 203 on a late-autumn morning, on the walk by Gianfranco Graizzaro",
+        "imageCreator": "Gianfranco Graizzaro",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hiking_trails_Vicenza_203_(4).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "vermenagna-bric-berciassa",
       "approvedReviewId": "commons-vermenagna-bric-berciassa-on-route",
       "approvedAt": "2026-11-30T22:00:00.000Z",

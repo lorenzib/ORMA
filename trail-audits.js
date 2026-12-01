@@ -79848,6 +79848,140 @@
       startPoint: { lat: 44.176848, lng: 7.385866, label: "San Giacomo di Entracque, just past the park’s hikers’ refuge, the published start (paid parking in summer)" },
       desc: "A climb on an old dirt road from San Giacomo di Entracque up the Vallone della Barra to the Piano del Praiet and the Rifugio Soria Ellena below Monte Gelas, and back the same way: 13.8 km, about 5 h measured by ORMA."
     },
+    'veneto-tre-croci-marana-passo-della-porta': {
+      // Hand audit: 30 November 2026, verified on arrival (Veneto, Outdooractive official publishers screen of 30 November 2026 (batch 1); one way on CAI’s page, walked there and back, owner rule of 12 November 2026).
+      // the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive: “CATENA TRE CROCI sentiero CAI 203”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as CAI gives the path one way only.
+      // Communes: Crespadoro (start and most of the walk) and Recoaro Terme (around Malga Casoline). No park; Veneto Natura 2000 rules add no dog rule. Roads: none; about 0.9 km of forest track, the rest CAI path. OSM marks most of the path T2 (mountain_hiking): caution line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Marana – Malga Casoline – Passo della Porta (Crespadoro and Recoaro Terme, Piccole Dolomiti)",
+      distance: 8.4,
+      elevation: 669,
+      hours: '4.6',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI Vicenza publishes this path one way on Outdooractive, from Marana to the Passo della Porta (4.2 km, 634 m up and 35 m down, 2 h 06), and gives no return. ORMA walks it there and back on the same path: 8.4 km with 669 m up and 669 m down (the published up and down added). The time, about 4 h 35, is measured by ORMA (DIN 33466), not CAI’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Marana, above Crespadoro, where CAI path 202 begins, the start CAI Vicenza gives.",
+        "sequence": "Follow path 202 for about 10 minutes to the junction at signpost 31, and take the left branch, path 203, leaving path 202 on the right. The path crosses the south-west slopes of Monte Marana and Monte Campetto through the woods, passes close to Malga Casoline (1,236 m, with a corner stone carved 1894), crosses path 214 coming up from Campodalbero in a beech wood and reaches the Passo della Porta (1,531 m), where it meets path 202 again. Come back the same way.",
+        "switches": "Path 202 from Marana for about 10 minutes; left on path 203 at signpost 31; past Malga Casoline; across path 214 in the beech wood; up to the Passo della Porta; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Vicenza, CATENA TRE CROCI sentiero CAI 203 (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/58434731",
+            "authority": "CAI Sezione di Vicenza",
+            "tag": "CAI section",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "CAI path 203 on a late-autumn morning, on the walk (Gianfranco Graizzaro on Wikimedia Commons, CC BY-SA 4.0), 18 November 2017, 3 m from the line.",
+        route: "Official one-way walk of 4.2 km from Marana (Crespadoro), where CAI path 202 begins, as the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Marana, take CAI path 202 for about 10 minutes, then CAI path 203 to the left at signpost 31, all the way to the Passo della Porta, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.9 (OSM nodes 1426800771, 10816009999).",
+        elevation: "Official one way: 4.2 km, 634 m up and 35 m down, 2 h 06 (CAI Vicenza on Outdooractive). There and back on the same path: 8.4 km, 669 m up and 669 m down, between about 915 m at Marana and 1,531 m at the Passo della Porta; about 4 h 35 measured by ORMA (DIN 33466), since CAI times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Vicenza on Outdooractive, “CATENA TRE CROCI sentiero CAI 203” (its tour page, with figures and line)",
+          "Comuni di Crespadoro and Recoaro Terme: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Piccole Dolomiti lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is a mountain path (T2) with stony, uneven stretches: wear proper shoes and watch your dog’s paws","It is a steady climb of about 630 m to the pass: allow the whole day’s light for the return in autumn","Cows may graze around Malga Casoline in summer: keep your dog close and give the herd room"],
+      terrainType: "CAI mountain path and short forest track",
+      shadeDescription: "Mostly shaded: about four fifths is in beech and mixed woods; the slopes near Malga Casoline and the pass are open.",
+      terrainDescription: "A diagonal climb across the south-west slopes of Monte Marana and Monte Campetto in the Catena delle Tre Croci, above the upper Valle del Chiampo: a woodland CAI path past the old Malga Casoline to the Passo della Porta on the ridge.",
+      waterDescription: "OSM marks a spring right on the path, with its water only conditionally drinkable, and there is no hut on the way: bring water and a bowl for your dog.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and on a lead near grazing cows and other walkers.",
+      tips: "Start at Marana, above Crespadoro: 4.2 km and 634 m of climb one way to the Passo della Porta, as CAI Vicenza lists, and the same way back, about 4 h 35 in all by ORMA’s estimate. CAI’s Pasubio–Carega booklet and the red and white waymarks numbered 203 show the way.",
+      sourceLinks: [
+        { label: "CAI Vicenza on Outdooractive, CATENA TRE CROCI sentiero CAI 203", url: "https://www.outdooractive.com/it/r/58434731" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.644022, lng: 11.216096, label: "Marana (Crespadoro), where CAI path 202 begins, the published start" },
+      desc: "A woodland CAI path from Marana above Crespadoro, across the slopes of Monte Marana and Monte Campetto past Malga Casoline, up to the Passo della Porta on the Tre Croci ridge, and back the same way. CAI lists 4.2 km one way; there and back it is 8.4 km, about 4 h 35."
+    },
+    'veneto-tre-croci-bertagnoli-passo-laghetto': {
+      // Hand audit: 30 November 2026, verified on arrival (Veneto, Outdooractive official publishers screen of 30 November 2026 (batch 1); one way on CAI’s page, walked there and back, owner rule of 12 November 2026).
+      // the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive: “CATENA TRE CROCI sentiero CAI 204”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as CAI gives the path one way only.
+      // Commune: Crespadoro. No park; Veneto Natura 2000 rules add no dog rule. Roads: 110 m of Via La Piatta, a quiet lane, at the start; the rest CAI path. OSM marks most of the path T2 (mountain_hiking): caution line.
+      // The stored line follows the board’s own line, 97% and 100%.
+      area: "Rifugio Bertagnoli (La Piatta) – Malga Laghetto – Passo Laghetto (Crespadoro, Piccole Dolomiti)",
+      distance: 4.6,
+      elevation: 518,
+      hours: '3.3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI Vicenza publishes this path one way on Outdooractive, from the Rifugio Bertagnoli to the Passo Laghetto (2.3 km, 418 m up and 100 m down, 1 h 30), and gives no return. ORMA walks it there and back on the same path: 4.6 km with 518 m up and 518 m down (the published up and down added). The time, about 3 h 20, is measured by ORMA (DIN 33466), not CAI’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Bertagnoli (1,250 m) at La Piatta, above Campodalbero (Crespadoro), the start CAI Vicenza gives.",
+        "sequence": "Take the path heading south-west that starts opposite the La Piatta environmental education centre, by the little chapel of the Madonna, and go down to cross the Chiampo stream (1,110 m). From the valley floor climb south-west through the woods to Malga Laghetto di Sotto (1,296 m), where path 209 comes up from Casarola di Durlo. There turn north-west and climb in wide zigzags past Malga Laghetto di Sopra (1,419 m) and a spring to the Passo Laghetto (1,528 m), where path 204 meets path 205. Come back the same way.",
+        "switches": "Path opposite the La Piatta centre, down across the Chiampo stream; up through the woods to Malga Laghetto di Sotto (path 209 joins); north-west in zigzags past Malga Laghetto di Sopra and the spring to the Passo Laghetto; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Vicenza, CATENA TRE CROCI sentiero CAI 204 (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/58434781",
+            "authority": "CAI Sezione di Vicenza",
+            "tag": "CAI section",
+            "reviewedAt": "2026-11-30"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-11-30',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel of the Madonna at La Piatta, at the start of the walk (Gianfranco Graizzaro on Wikimedia Commons, CC BY-SA 4.0), 22 August 2015, 30 m from the line.",
+        route: "Official one-way walk of 2.3 km from The Rifugio Bertagnoli at La Piatta (Crespadoro), as the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 4.2 km, with 97% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Rifugio Bertagnoli, follow CAI path 204 across the Chiampo stream and up past the Malghe Laghetto to the Passo Laghetto, where it meets path 205, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 0.4 (OSM nodes 2313351358, 2315234241, 3716128215, 2315234205).",
+        elevation: "Official one way: 2.3 km, 418 m up and 100 m down, 1 h 30 (CAI Vicenza on Outdooractive). There and back on the same path: 4.6 km, 518 m up and 518 m down, between 1,110 m at the Chiampo stream and 1,528 m at the Passo Laghetto; about 3 h 20 measured by ORMA (DIN 33466), since CAI times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Vicenza on Outdooractive, “CATENA TRE CROCI sentiero CAI 204” (its tour page, with figures and line)",
+          "Comune di Crespadoro: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Piccole Dolomiti lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-11-30'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is a mountain path (T2) with steep, uneven zigzags: wear proper shoes and watch your dog’s paws","The path crosses the young Chiampo stream near the start: after heavy rain the crossing can be wet and slippery","Cows may graze around the Malghe Laghetto in summer: keep your dog close and give the herd room"],
+      terrainType: "CAI mountain path in the woods",
+      shadeDescription: "Shaded almost all the way, in beech and fir woods; the pastures at the Malghe Laghetto and the pass are open.",
+      terrainDescription: "A short, steep climb up the south-east side of the upper Valle del Chiampo, in the Catena delle Tre Croci: down across the Chiampo stream from La Piatta, then up through beech and fir woods past the two Malghe Laghetto to the Passo Laghetto.",
+      waterDescription: "At La Piatta, by the start, OSM marks a drinking fountain (the Fontanella nel tronco), and the Rifugio Bertagnoli serves food and drink when it is open. CAI notes a spring above Malga Laghetto di Sopra; it is not marked as drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and on a lead near grazing cows and other walkers.",
+      tips: "Start at the Rifugio Bertagnoli at La Piatta: 2.3 km and 418 m of climb one way to the Passo Laghetto, 1 h 30 as CAI Vicenza lists, and the same way back, about 3 h 20 in all by ORMA’s estimate. From the pass, path 205 goes on to the Passo della Scagina.",
+      sourceLinks: [
+        { label: "CAI Vicenza on Outdooractive, CATENA TRE CROCI sentiero CAI 204", url: "https://www.outdooractive.com/it/r/58434781" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.673128, lng: 11.165119, label: "The Rifugio Bertagnoli at La Piatta (Crespadoro), the published start" },
+      desc: "A short, steep CAI path from the Rifugio Bertagnoli at La Piatta, above Crespadoro, across the young Chiampo stream and up through the woods past the Malghe Laghetto to the Passo Laghetto, and back the same way. CAI lists 2.3 km one way; there and back it is 4.6 km, about 3 h 20."
+    },
     'riva-bastione-santa-maria-maddalena': {
       // Hand audit: 30 November 2026, verified on arrival (Trentino batch 1, tourist-board walks on Outdooractive).
       // Garda Trentino on Outdooractive: “Bastione - S. Maria Maddalena - Foci San Giacomo”, drawn on 45 OSM ways along its published line (data/board-line-routes.geojson).
