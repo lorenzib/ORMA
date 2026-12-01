@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsusa-villar-dora-gir-dla-seja",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.2,
+    "ascentM": 198,
+    "highestPointM": 557,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 84
+  },
+  "trailhead": {
+    "lat": 45.118342,
+    "lng": 7.38092,
+    "label": "Piazza del Rio, Villar Dora, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A short rocky stretch below the ridge (T2): help your dog over it and watch its footing.",
+    "The loop starts on a quiet hamlet lane (Via Calliero): keep your dog close for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Gir d’la Seja round the Seja hill": "Il Gir d’la Seja intorno alla collina della Seja",
+    "Piazza del Rio, Villar Dora, the published start": "Piazza del Rio, Villar Dora, la partenza ufficiale",
+    "A short rocky stretch below the ridge (T2): help your dog over it and watch its footing.": "Un breve tratto roccioso sotto lo spartiacque (T2): aiuta il cane a superarlo e attenzione al suo appoggio.",
+    "The loop starts on a quiet hamlet lane (Via Calliero): keep your dog close for cars.": "L’anello parte su una tranquilla strada di borgata (Via Calliero): tieni il cane vicino per le auto."
+  }
+}

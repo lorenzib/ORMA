@@ -99,6 +99,78 @@
         "highPoint": 1950
       }
     },
+    "alpes-de-haute-provence-canal-de-l-adroit-colmars": {
+      "highPoint": 1420,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1420
+      }
+    },
+    "alpes-de-haute-provence-les-metairies": {
+      "highPoint": 1956,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1956
+      }
+    },
+    "alpes-de-haute-provence-les-vistes-fouillouse": {
+      "highPoint": 2072,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2072
+      }
+    },
+    "alpes-de-haute-provence-sentier-de-la-rochaille": {
+      "highPoint": 1971,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1971
+      }
+    },
+    "alpes-maritimes-col-d-anelle": {
+      "highPoint": 1729,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1729
+      }
+    },
     "altabadia-colfosco-rifugio-puez": {
       "highPoint": 2485,
       "recommended": {
@@ -1060,6 +1132,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 2248
+      }
+    },
+    "como-intelvi-rifugio-prabello": {
+      "highPoint": 1190,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1190
+      }
+    },
+    "como-nesso-budanchen-waterfall": {
+      "highPoint": 619,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 619
       }
     },
     "corio-sentiero-del-redio": {
@@ -2674,6 +2770,235 @@
         }
       }
     },
+    "haute-savoie-chalets-de-doran": {
+      "highPoint": 1489,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Asters, CEN 74, “Chalets de Doran : les ailes du gypaète” (Geotrek record 1118), advice: the Dière footbridge is closed in winter, October to May depending on the weather",
+          "url": "https://rando.nature-haute-savoie.fr/trek/1118",
+          "accessedAt": "2026-11-30"
+        }
+      }
+    },
+    "haute-savoie-charmes-de-seythenex": {
+      "highPoint": 863,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 863
+      }
+    },
+    "haute-savoie-lac-d-armancette": {
+      "highPoint": 1642,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1642
+      }
+    },
+    "haute-savoie-lac-de-gers-from-samoens": {
+      "highPoint": 1554,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1554
+      }
+    },
+    "haute-savoie-pierre-fendue-from-lintre": {
+      "highPoint": 1437,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1437
+      }
+    },
+    "haute-savoie-plateau-des-pres-par-la-balme": {
+      "highPoint": 1946,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1946
+      }
+    },
+    "haute-savoie-rochebrune-crests": {
+      "highPoint": 1870,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1870
+      }
+    },
+    "haute-savoie-sentier-de-lornaz-verchaix": {
+      "highPoint": 863,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 863
+      }
+    },
+    "hautes-alpes-balcons-de-rambaud": {
+      "highPoint": 994,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 994
+      }
+    },
+    "hautes-alpes-clos-raffin": {
+      "highPoint": 1862,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1862
+      }
+    },
+    "hautes-alpes-forts-dauphin-trois-tetes": {
+      "highPoint": 1445,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1445
+      }
+    },
+    "hautes-alpes-hameaux-de-vallouise": {
+      "highPoint": 1299,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1299
+      }
+    },
+    "hautes-alpes-lac-de-roue": {
+      "highPoint": 1869,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1869
+      },
+      "winterUse": [
+        {
+          "kind": "nordic",
+          "km": 1,
+          "names": []
+        }
+      ]
+    },
+    "hautes-alpes-lac-de-souliers": {
+      "highPoint": 2451,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2451
+      }
+    },
+    "hautes-alpes-lac-des-beraudes": {
+      "highPoint": 2464,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2464
+      }
+    },
+    "hautes-alpes-lac-des-chiens": {
+      "highPoint": 2048,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2048
+      }
+    },
     "hautes-alpes-lac-du-crachet": {
       "highPoint": 2208,
       "snow": {
@@ -2688,6 +3013,54 @@
         ],
         "likelihood": "likely",
         "highPoint": 2208
+      }
+    },
+    "hautes-alpes-lac-lavoir": {
+      "highPoint": 2269,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2269
+      }
+    },
+    "hautes-alpes-lacs-long-et-rond": {
+      "highPoint": 2447,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2447
+      }
+    },
+    "hautes-alpes-laval-drayeres": {
+      "highPoint": 2168,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2168
       }
     },
     "hautes-alpes-les-terrassettes": {
@@ -2714,6 +3087,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1035
+      }
+    },
+    "hautes-alpes-tour-du-bois": {
+      "highPoint": 1099,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1099
       }
     },
     "isere-boucle-du-couzon": {
@@ -3126,6 +3511,21 @@
         }
       }
     },
+    "lanzo-balme-lago-afframont": {
+      "highPoint": 1976,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1976
+      }
+    },
     "lario-alla-ricerca-di-un-panorama-unico": {
       "highPoint": 1049,
       "snow": {
@@ -3249,6 +3649,30 @@
         "highPoint": 657
       }
     },
+    "lecco-cernusco-montevecchia-curone": {
+      "highPoint": 454,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 454
+      }
+    },
+    "lecco-valgreghentino-monte-di-brianza": {
+      "highPoint": 652,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 652
+      }
+    },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
       "highPoint": 1180,
       "snow": {
@@ -3309,6 +3733,18 @@
         }
       }
     },
+    "liguria-beigua-foresta-deiva": {
+      "highPoint": 624,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 624
+      }
+    },
     "liguria-genova-righi-trensasco": {
       "highPoint": 463,
       "snow": {
@@ -3331,6 +3767,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1258
+      }
+    },
+    "lugnacco-antica-val-di-chy": {
+      "highPoint": 714,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/it/r/305297915",
+          "accessedAt": "2026-11-28"
+        }
       }
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
@@ -6981,6 +7441,20 @@
         "highPoint": 2066
       }
     },
+    "savoie-boucle-de-la-fullie": {
+      "highPoint": 1691,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1691
+      }
+    },
     "savoie-boucle-du-fornet-par-la-cascade-du-fornet": {
       "highPoint": 2109,
       "snow": {
@@ -7008,6 +7482,18 @@
         }
       ]
     },
+    "savoie-croix-du-nivolet": {
+      "highPoint": 1542,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1542
+      }
+    },
     "savoie-itineraire-poussette-de-belavoine": {
       "highPoint": 1277,
       "snow": {
@@ -7030,6 +7516,34 @@
         ],
         "likelihood": "possible",
         "highPoint": 1517
+      }
+    },
+    "savoie-lac-des-cerces-trois-lacs": {
+      "highPoint": 2574,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2574
+      }
+    },
+    "savoie-montbenoit-par-la-barme": {
+      "highPoint": 676,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 676
       }
     },
     "savoie-promenade-confort-lac-et-barrage-de-saint-guerin": {
@@ -7376,6 +7890,30 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/804474829",
           "accessedAt": "2026-11-19"
+        }
+      }
+    },
+    "traversella-le-miniere": {
+      "highPoint": 1154,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/it/r/305298573",
+          "accessedAt": "2026-11-28"
         }
       }
     },
@@ -8133,6 +8671,20 @@
         "highPoint": 1729
       }
     },
+    "val-tanaro-monte-galero": {
+      "highPoint": 1657,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1657
+      }
+    },
     "valchiavenna-ai-laghi-del-baldiscio": {
       "highPoint": 2316,
       "recommended": {
@@ -8147,6 +8699,30 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/812014696",
           "accessedAt": "2026-11-07"
+        }
+      }
+    },
+    "valchiusella-alice-laghi": {
+      "highPoint": 775,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Outdooractive",
+          "url": "https://www.outdooractive.com/it/r/305298218",
+          "accessedAt": "2026-11-28"
         }
       }
     },
@@ -8897,6 +9473,45 @@
         }
       }
     },
+    "valle-gesso-colletto-della-lausa": {
+      "highPoint": 1293,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1293
+      }
+    },
+    "valle-gesso-rifugio-soria-ellena": {
+      "highPoint": 1811,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1811
+      }
+    },
+    "valle-pesio-giro-delle-borgate": {
+      "highPoint": 1205,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1205
+      }
+    },
     "valley-view": {
       "highPoint": 1426,
       "snow": {
@@ -8967,6 +9582,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 994
+      }
+    },
+    "valsangone-selvaggio-bagagera": {
+      "highPoint": 1120,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1120
+      }
+    },
+    "valsangone-sentiero-antica-frontiera": {
+      "highPoint": 1443,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1443
       }
     },
     "valsesia-campello-monti-alpe-fornale-di-sopra": {
@@ -9075,6 +9714,18 @@
           "url": "https://www.outdooractive.com/it/r/806631049",
           "accessedAt": "2026-11-19"
         }
+      }
+    },
+    "valsusa-condove-sentiero-dei-morti": {
+      "highPoint": 1058,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1058
       }
     },
     "valsusa-giaglione-forte-santa-chiara": {
@@ -9253,6 +9904,32 @@
         }
       }
     },
+    "valsusa-villar-dora-gir-dla-seja": {
+      "highPoint": 557,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 557
+      }
+    },
+    "valsusa-villar-focchiardo-pian-dell-orso": {
+      "highPoint": 1775,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1775
+      }
+    },
     "valtellina-passo-di-campagneda": {
       "highPoint": 2595,
       "recommended": {
@@ -9284,6 +9961,34 @@
           "url": "https://www.outdooractive.com/it/r/804596740",
           "accessedAt": "2026-11-07"
         }
+      }
+    },
+    "vermenagna-bric-berciassa": {
+      "highPoint": 940,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 940
+      }
+    },
+    "vermenagna-colle-della-boaria": {
+      "highPoint": 2052,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2052
       }
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {

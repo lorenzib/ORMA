@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-lac-du-crachet",
+  "distanceKm": 7.1,
+  "ascentM": 584,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1666
+    },
+    {
+      "km": 0.5,
+      "elev": 1701
+    },
+    {
+      "km": 1.1,
+      "elev": 1860
+    },
+    {
+      "km": 1.6,
+      "elev": 1958
+    },
+    {
+      "km": 2.2,
+      "elev": 2061
+    },
+    {
+      "km": 2.7,
+      "elev": 2105
+    },
+    {
+      "km": 3.3,
+      "elev": 2187
+    },
+    {
+      "km": 3.8,
+      "elev": 2208
+    },
+    {
+      "km": 4.3,
+      "elev": 2117
+    },
+    {
+      "km": 4.9,
+      "elev": 2100
+    },
+    {
+      "km": 5.4,
+      "elev": 1991
+    },
+    {
+      "km": 6,
+      "elev": 1842
+    },
+    {
+      "km": 6.5,
+      "elev": 1727
+    },
+    {
+      "km": 7.1,
+      "elev": 1674
+    }
+  ]
+}

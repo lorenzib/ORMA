@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpes-de-haute-provence-les-vistes-fouillouse",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.26,
+    "ascentM": 172,
+    "highestPointM": 2072,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 34
+  },
+  "trailhead": {
+    "lat": 44.524965,
+    "lng": 6.797706,
+    "label": "The car park at the hamlet of Fouillouse, at the end of the D25 above Saint-Paul-sur-Ubaye, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Guard dogs (patous) protect the sheep on the summer pastures: keep your dog on a lead, walk round the flock and stop calmly if a patou comes to check you.",
+    "Fouillouse is at 1,900 m: the weather turns fast, so bring a layer and turn back if a storm builds.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Les Vistes loop from Fouillouse": "Anello delle Vistes da Fouillouse",
+    "The car park at the hamlet of Fouillouse, at the end of the D25 above Saint-Paul-sur-Ubaye, the published start": "Il parcheggio della frazione di Fouillouse, in fondo alla D25 sopra Saint-Paul-sur-Ubaye, la partenza ufficiale",
+    "Guard dogs (patous) protect the sheep on the summer pastures: keep your dog on a lead, walk round the flock and stop calmly if a patou comes to check you.": "Sui pascoli estivi le greggi sono protette da cani da guardiania (patou): tieni il cane al guinzaglio, aggira il gregge e fermati con calma se un patou si avvicina a controllarti.",
+    "Fouillouse is at 1,900 m: the weather turns fast, so bring a layer and turn back if a storm builds.": "Fouillouse è a 1.900 m: il tempo cambia in fretta, porta uno strato in più e torna indietro se si forma un temporale."
+  }
+}

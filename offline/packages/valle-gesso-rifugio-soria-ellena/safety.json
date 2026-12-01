@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valle-gesso-rifugio-soria-ellena",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.8,
+    "ascentM": 608,
+    "highestPointM": 1811,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 9
+  },
+  "trailhead": {
+    "lat": 44.176848,
+    "lng": 7.385866,
+    "label": "San Giacomo di Entracque, just past the park’s hikers’ refuge, the published start (paid parking in summer)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Dogs are allowed in the Alpi Marittime park only on the listed trails, this one included, always on a lead of at most 1.5 m and with a muzzle carried.",
+    "Almost no shade on 13.8 km of open dirt road: start early on summer days and carry plenty of water.",
+    "Beyond the Piano del Praiet the road fords a branch of the stream with no footbridge: it can run high after rain or snowmelt.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Soria Ellena from San Giacomo di Entracque": "Rifugio Soria Ellena da San Giacomo di Entracque",
+    "San Giacomo di Entracque, just past the park’s hikers’ refuge, the published start (paid parking in summer)": "San Giacomo di Entracque, poco oltre il rifugio escursionistico del parco, la partenza ufficiale (parcheggio a pagamento d’estate)",
+    "Dogs are allowed in the Alpi Marittime park only on the listed trails, this one included, always on a lead of at most 1.5 m and with a muzzle carried.": "Nel parco delle Alpi Marittime i cani sono ammessi solo sui sentieri elencati, compreso questo, sempre al guinzaglio di al massimo 1,5 m e con la museruola al seguito.",
+    "Almost no shade on 13.8 km of open dirt road: start early on summer days and carry plenty of water.": "Quasi niente ombra su 13,8 km di sterrata aperta: d’estate parti presto e porta molta acqua.",
+    "Beyond the Piano del Praiet the road fords a branch of the stream with no footbridge: it can run high after rain or snowmelt.": "Oltre il Piano del Praiet la strada guada un ramo del torrente senza passerella: dopo la pioggia o lo scioglimento della neve può essere alto."
+  }
+}

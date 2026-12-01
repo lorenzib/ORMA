@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "val-tanaro-monte-galero",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.83,
+    "ascentM": 618,
+    "highestPointM": 1657,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 74
+  },
+  "trailhead": {
+    "lat": 44.164514,
+    "lng": 8.020487,
+    "label": "The Bocchino delle Meraviglie, at the end of the dirt road from the Colle San Bernardo above Garessio, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Parts of this walk are exposed; keep your dog close and on a short lead.",
+    "Most of the walk (5.8 km) is graded T2 (mountain path): the climb to the summit cone and the descent between the pinnacles of the west ridge are very steep, so take them slowly with older or short-legged dogs.",
+    "Just past the summit a short traverse below the west sub-summit is slightly exposed: keep your dog close and on a lead, and be careful when the ground is wet.",
+    "Follow the waymarks closely through the logging area below the ridge and where the Rio Bianco landslide has broken the old track.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Galero loop from the Bocchino delle Meraviglie": "Anello del Monte Galero dal Bocchino delle Meraviglie",
+    "The Bocchino delle Meraviglie, at the end of the dirt road from the Colle San Bernardo above Garessio, the published start": "Il Bocchino delle Meraviglie, in fondo alla sterrata dal Colle San Bernardo sopra Garessio, la partenza ufficiale",
+    "Most of the walk (5.8 km) is graded T2 (mountain path): the climb to the summit cone and the descent between the pinnacles of the west ridge are very steep, so take them slowly with older or short-legged dogs.": "Gran parte del percorso (5,8 km) è di grado T2 (sentiero di montagna): la salita al cono sommitale e la discesa tra i pinnacoli della dorsale ovest sono molto ripide, quindi affrontale con calma con cani anziani o dalle zampe corte.",
+    "Just past the summit a short traverse below the west sub-summit is slightly exposed: keep your dog close and on a lead, and be careful when the ground is wet.": "Subito dopo la vetta un breve traverso sotto l’anticima ovest è leggermente esposto: tieni il cane vicino e al guinzaglio, e fai attenzione con il terreno bagnato.",
+    "Follow the waymarks closely through the logging area below the ridge and where the Rio Bianco landslide has broken the old track.": "Segui con attenzione i segnavia nella zona di esbosco sotto il crinale e dove la frana del Rio Bianco ha interrotto la vecchia pista."
+  }
+}

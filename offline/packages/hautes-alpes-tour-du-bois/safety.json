@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-tour-du-bois",
+  "generatedAt": "2026-11-29T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.7,
+    "ascentM": 242,
+    "highestPointM": 1099,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 20
+  },
+  "trailhead": {
+    "lat": 44.554088,
+    "lng": 6.161286,
+    "label": "Village car park, La Bâtie-Vieille, the board’s start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 44.5449093,
+      "lng": 6.132303,
+      "label": "Drinking water mapped in Rambaud village",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Below the bell tower of Rambaud the path drops down a short, steep and slippery black-marl slope, as the board warns: take it slowly, keep your dog close and avoid it after rain.",
+    "About 2.4 km of the loop is on quiet tarmac lanes, and the last 200 m into La Bâtie-Vieille is on the D6: keep your dog close beside you there.",
+    "Little shade on the fields and lanes: avoid hot summer afternoons and carry water for your dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-29",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Tour du Bois from La Bâtie-Vieille": "Tour du Bois da La Bâtie-Vieille",
+    "Village car park, La Bâtie-Vieille, the board’s start": "Parcheggio del paese, La Bâtie-Vieille, la partenza ufficiale",
+    "Below the bell tower of Rambaud the path drops down a short, steep and slippery black-marl slope, as the board warns: take it slowly, keep your dog close and avoid it after rain.": "Sotto il campanile di Rambaud il sentiero scende per un breve pendio di marna nera, ripido e scivoloso, come avverte il sito ufficiale: vai piano, tieni il cane vicino ed evitalo dopo la pioggia.",
+    "About 2.4 km of the loop is on quiet tarmac lanes, and the last 200 m into La Bâtie-Vieille is on the D6: keep your dog close beside you there.": "Circa 2,4 km dell’anello sono su tranquille stradine asfaltate, e gli ultimi 200 m fino a La Bâtie-Vieille sono sulla D6: lì tieni il cane vicino a te.",
+    "Little shade on the fields and lanes: avoid hot summer afternoons and carry water for your dog.": "Poca ombra tra campi e stradine: evita i pomeriggi caldi d’estate e porta acqua per il cane."
+  }
+}
