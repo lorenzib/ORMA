@@ -1,24 +1,66 @@
 name: ORMA Dolomites-first trail scouting
 
+# Resumed on 30 Nov 2026 (owner: "Yes, resume it", to scale toward 10,000
+# trails). It screens the official board pools in scouting/queue.md that no
+# laptop session has claimed, with the laptop scouts' own tools and
+# scouting/RULES.md, and records candidates and photo holds for the CEO. It
+# never builds a walk and calls no model. ORMA_NEW_TRAIL_AUTOMATION_ENABLED
+# stays the off switch.
+
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      per_run:
+        description: 'Tours to screen in this run (1-25)'
+        required: false
+        default: '12'
   schedule:
     - cron: '0 10 * * 1-6'
       timezone: Europe/Rome
-
-concurrency:
-  group: orma-backoffice-worker
-  cancel-in-progress: false
 
 permissions:
   contents: read
 
 jobs:
-  scout-and-admit-selected-candidates:
-    # Paused during the image and verification backfill: new trails add gaps to both
-    # lanes faster than they close. Re-enable by setting ORMA_NEW_TRAIL_INTAKE_RESUMED.
-    if: github.event_name == 'workflow_dispatch' || (vars.ORMA_NEW_TRAIL_AUTOMATION_ENABLED == 'true' && vars.ORMA_NEW_TRAIL_INTAKE_RESUMED == 'true')
+  screen-board-pools:
+    if: github.event_name == 'workflow_dispatch' || vars.ORMA_NEW_TRAIL_AUTOMATION_ENABLED == 'true'
     runs-on: ubuntu-latest
+    # Screening only talks to Outdooractive, Overpass, Commons and the EEA, so
+    # it does not hold the worker's lock while it waits on them.
+    concurrency:
+      group: orma-board-pool-scouting
+      cancel-in-progress: false
+    timeout-minutes: 90
+    env:
+      FIREBASE_PROJECT_ID: dolopaws
+      FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+      ORMA_BOARD_SCOUT_PER_RUN: ${{ inputs.per_run || vars.ORMA_BOARD_SCOUT_PER_RUN || '12' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - name: Check worker secrets
+        run: test -n "$FIREBASE_SERVICE_ACCOUNT_JSON" || { echo "Missing FIREBASE_SERVICE_ACCOUNT"; exit 1; }
+      - run: npm ci
+      - name: Screen the next open board pool
+        run: node backoffice/cli/board-pool-scouting.js --per-run "$ORMA_BOARD_SCOUT_PER_RUN" --work "$RUNNER_TEMP/board-scout"
+      - name: Keep the screening report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: board-pool-scouting
+          path: ${{ runner.temp }}/board-scout/report.json
+          if-no-files-found: ignore
+
+  admit-selected-candidates:
+    needs: screen-board-pools
+    if: always() && (github.event_name == 'workflow_dispatch' || vars.ORMA_NEW_TRAIL_AUTOMATION_ENABLED == 'true')
+    runs-on: ubuntu-latest
+    concurrency:
+      group: orma-backoffice-worker
+      cancel-in-progress: false
     timeout-minutes: 20
     env:
       FIREBASE_PROJECT_ID: dolopaws
@@ -36,7 +78,5 @@ jobs:
           test -n "$FIREBASE_SERVICE_ACCOUNT_JSON" || { echo "Missing FIREBASE_SERVICE_ACCOUNT"; exit 1; }
           test -n "$OPENAI_API_KEY" || { echo "Missing OPENAI_API_KEY"; exit 1; }
       - run: npm ci
-      - name: Refresh protected Dolomites-first trail candidates
-        run: npm run backoffice:new-trail-scouting:live
       - name: Collect moderator selections and continue verification agents
         run: npm run backoffice:worker:new-trails

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-croix-du-nivolet",
+  "distanceKm": 6.2,
+  "ascentM": 207,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1413
+    },
+    {
+      "km": 0.5,
+      "elev": 1448
+    },
+    {
+      "km": 0.9,
+      "elev": 1513
+    },
+    {
+      "km": 1.5,
+      "elev": 1534
+    },
+    {
+      "km": 1.9,
+      "elev": 1520
+    },
+    {
+      "km": 2.4,
+      "elev": 1542
+    },
+    {
+      "km": 2.8,
+      "elev": 1461
+    },
+    {
+      "km": 3.4,
+      "elev": 1461
+    },
+    {
+      "km": 3.8,
+      "elev": 1530
+    },
+    {
+      "km": 4.3,
+      "elev": 1520
+    },
+    {
+      "km": 4.8,
+      "elev": 1534
+    },
+    {
+      "km": 5.2,
+      "elev": 1521
+    },
+    {
+      "km": 5.7,
+      "elev": 1459
+    },
+    {
+      "km": 6.2,
+      "elev": 1411
+    }
+  ]
+}

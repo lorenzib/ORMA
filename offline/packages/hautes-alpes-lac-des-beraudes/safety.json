@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-lac-des-beraudes",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.4,
+    "ascentM": 475,
+    "highestPointM": 2464,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 4
+  },
+  "trailhead": {
+    "lat": 45.05937,
+    "lng": 6.525537,
+    "label": "The Laval car park at the head of the Clarée valley (Névache), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.7 km of the walk, out and back, is a steep mountain path (T2) climbing 475 m in zigzags: wear proper shoes and give your dog rests and water.",
+    "Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "The lake sits at 2,500 m in a bare stony bowl: turn back in thunderstorms or mist, and expect snow on the path until early summer.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lac des Béraudes from Laval": "Lac des Béraudes da Laval",
+    "The Laval car park at the head of the Clarée valley (Névache), the published start": "Il parcheggio di Laval in testata alla valle della Clarée (Névache), la partenza ufficiale",
+    "About 3.7 km of the walk, out and back, is a steep mountain path (T2) climbing 475 m in zigzags: wear proper shoes and give your dog rests and water.": "Circa 3,7 km del percorso, tra andata e ritorno, sono un ripido sentiero di montagna (T2) che sale 475 m a tornanti: porta scarpe adatte e concedi al cane pause e acqua.",
+    "Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "D’estate su questi pascoli ci sono pecore sorvegliate da grandi cani patou: tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "The lake sits at 2,500 m in a bare stony bowl: turn back in thunderstorms or mist, and expect snow on the path until early summer.": "Il lago è a 2.500 m in una conca di sassi senza riparo: torna indietro in caso di temporale o nebbia, e aspettati neve sul sentiero fino all’inizio dell’estate."
+  }
+}

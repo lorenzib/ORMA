@@ -145,7 +145,7 @@ function applyNewTrailReview(packet,review,input,options={}){
   const at=options.at||new Date().toISOString();const decision={candidateId:candidate.id,action:input.action,note:String(input.note||'').trim().slice(0,1200),reviewedAt:at,reviewedBy:options.reviewedBy||'local-editor',publicMutationAllowed:false};
   const decisions=[...(review?.decisions||[]).filter(item=>item.candidateId!==candidate.id),decision];
   const intake=(review?.intake||[]).filter(item=>item.candidateId!==candidate.id);
-  if(input.action==='send-to-verification')intake.push({candidateId:candidate.id,trailName:candidate.name,sourceUrl:candidate.sourceUrl,osmRelation:candidate.osmRelation,region:candidate.region,status:'queued',queuedAt:at,nextAgent:'cartographer',nextStage:'route-identity-and-geometry',publicMutationAllowed:false});
+  if(input.action==='send-to-verification')intake.push({candidateId:candidate.id,trailName:candidate.name,sourceUrl:candidate.sourceUrl,osmRelation:candidate.osmRelation,region:candidate.region,status:'queued',queuedAt:at,nextAgent:candidate.kind==='board-walk'?null:'cartographer',nextStage:candidate.kind==='board-walk'?'board-batch-build':'route-identity-and-geometry',publicMutationAllowed:false});
   return {contractVersion:'1.0.0',updatedAt:at,decisions,intake};
 }
 

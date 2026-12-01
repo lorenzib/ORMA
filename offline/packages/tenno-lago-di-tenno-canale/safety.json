@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tenno-lago-di-tenno-canale",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.5,
+    "ascentM": 60,
+    "highestPointM": 617,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 26
+  },
+  "trailhead": {
+    "lat": 45.935562,
+    "lng": 10.812396,
+    "label": "The paid car park at the Lago di Tenno, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9357506,
+      "lng": 10.8123262,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9357374,
+      "lng": 10.8112349,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9409656,
+      "lng": 10.8178693,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9303213,
+      "lng": 10.8258166,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9296385,
+      "lng": 10.8267322,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.929291,
+      "lng": 10.8270392,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9290001,
+      "lng": 10.8263921,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9320604,
+      "lng": 10.8187524,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9331297,
+      "lng": 10.8176248,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The lakeshore path has steps and roots, and the lake is busy with bathers in summer: keep your dog close.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago di Tenno to Canale": "Dal Lago di Tenno a Canale",
+    "The paid car park at the Lago di Tenno, the published start": "Il parcheggio a pagamento del Lago di Tenno, la partenza ufficiale",
+    "The lakeshore path has steps and roots, and the lake is busy with bathers in summer: keep your dog close.": "Il sentiero lungo il lago ha gradini e radici, e d’estate il lago è pieno di bagnanti: tieni il cane vicino."
+  }
+}

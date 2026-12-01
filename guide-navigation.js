@@ -101,8 +101,19 @@
     nav.className = 'guide-page-nav';
     nav.dataset.generated = 'true';
     nav.setAttribute('aria-label', isItalian ? 'In questa pagina' : tx('On this page'));
-    nav.innerHTML = `<span class="guide-page-nav__label">${isItalian ? 'In questa pagina' : tx('On this page')}</span>` +
-      `<div class="guide-page-nav__links">${headings.map(h => `<a href="#${h.id}">${h.textContent.trim()}</a>`).join('')}</div>`;
+    // Built as nodes, not an HTML string: heading text goes back in as text.
+    const label = document.createElement('span');
+    label.className = 'guide-page-nav__label';
+    label.textContent = isItalian ? 'In questa pagina' : tx('On this page');
+    const links = document.createElement('div');
+    links.className = 'guide-page-nav__links';
+    headings.forEach(h => {
+      const link = document.createElement('a');
+      link.href = '#' + h.id;
+      link.textContent = h.textContent.trim();
+      links.appendChild(link);
+    });
+    nav.append(label, links);
     const back = body.querySelector(':scope > .guide-context-return');
     body.insertBefore(nav, back ? back.nextSibling : body.firstChild);
   }

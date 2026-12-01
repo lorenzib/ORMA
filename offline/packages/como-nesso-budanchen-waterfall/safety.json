@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "como-nesso-budanchen-waterfall",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.5,
+    "ascentM": 550,
+    "highestPointM": 619,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 53
+  },
+  "trailhead": {
+    "lat": 45.91774,
+    "lng": 9.153605,
+    "label": "The lakeside platform of Piazza Vecchia in Nesso, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk crosses the busy SP583 Lariana lake road and the SP44 several times: keep your dog close and cross with care.",
+    "About 1.4 km is a mountain path (T2), with long, steep flights of stone steps: watch your dog’s footing and take it slowly with an older dog.",
+    "Keep your dog off the wet boulders at the foot of the waterfall.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Nesso to the Budanchen waterfall": "Da Nesso alla cascata di Budanchen",
+    "The lakeside platform of Piazza Vecchia in Nesso, the published start": "La piattaforma sul lago di Piazza Vecchia a Nesso, la partenza ufficiale",
+    "The walk crosses the busy SP583 Lariana lake road and the SP44 several times: keep your dog close and cross with care.": "Il percorso attraversa più volte la trafficata SP583 Lariana e la SP44: tieni il cane vicino e attraversa con attenzione.",
+    "About 1.4 km is a mountain path (T2), with long, steep flights of stone steps: watch your dog’s footing and take it slowly with an older dog.": "Circa 1,4 km sono un sentiero di montagna (T2), con lunghe e ripide scalinate di pietra: fai attenzione all’appoggio del cane e vai piano con un cane anziano.",
+    "Keep your dog off the wet boulders at the foot of the waterfall.": "Tieni il cane lontano dai massi bagnati ai piedi della cascata."
+  }
+}

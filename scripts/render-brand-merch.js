@@ -24,7 +24,9 @@
 const fs = require('fs');
 const path = require('path');
 const opentype = require('opentype.js');
-const puppeteer = require('puppeteer');
+// puppeteer 25 is ESM-only: load it when a render runs, so requiring this
+// file (tests, other scripts) never pulls it in.
+const loadPuppeteer = () => import('puppeteer').then(m => m.default);
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT = path.join(ROOT, 'images', 'brand', 'merch');
@@ -208,7 +210,7 @@ async function renderLogoAndPaw(page) {
 
 async function main() {
   fs.mkdirSync(OUT, { recursive: true });
-  const browser = await puppeteer.launch();
+  const browser = await (await loadPuppeteer()).launch();
   try {
     const page = await browser.newPage();
     await renderPieces(page);

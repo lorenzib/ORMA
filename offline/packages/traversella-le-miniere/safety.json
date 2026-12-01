@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "traversella-le-miniere",
+  "generatedAt": "2026-11-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.3,
+    "ascentM": 415,
+    "highestPointM": 1154,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 25
+  },
+  "trailhead": {
+    "lat": 45.509192,
+    "lng": 7.750062,
+    "label": "Piazza Martiri 1944, Traversella, the board’s start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.5096712,
+      "lng": 7.7487344,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.5100891,
+      "lng": 7.7494063,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The board grades it T2: some rough, steep stretches of track and path, so watch your dog’s footing.",
+    "Cows may graze on the pastures in summer: keep your dog on a short lead near the herd.",
+    "Village lanes and the road past the mines at the start and end: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Mines of Traversella": "Le miniere di Traversella",
+    "Piazza Martiri 1944, Traversella, the board’s start": "Piazza Martiri 1944, Traversella, la partenza ufficiale",
+    "The board grades it T2: some rough, steep stretches of track and path, so watch your dog’s footing.": "Il sito ufficiale la classifica T2: alcuni tratti ripidi e sconnessi di carrareccia e sentiero, attenzione all’appoggio del cane.",
+    "Cows may graze on the pastures in summer: keep your dog on a short lead near the herd.": "D’estate sui pascoli possono esserci mucche: vicino alla mandria tieni il cane al guinzaglio corto.",
+    "Village lanes and the road past the mines at the start and end: keep your dog on a short lead there.": "Stradine del paese e la strada davanti alle miniere all’inizio e alla fine: lì tieni il cane al guinzaglio corto."
+  }
+}

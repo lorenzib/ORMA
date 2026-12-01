@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpes-de-haute-provence-sentier-de-la-rochaille",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.09,
+    "ascentM": 456,
+    "highestPointM": 1971,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 44.475736,
+    "lng": 6.798403,
+    "label": "The car park in Meyronnes (Val d’Oronaye), on the D900 towards the Col de Larche, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path fords the Rochaille torrent near Les Faysses: it can be deep after storms or snowmelt, so check it before you cross.",
+    "Keep your dog on a lead in Meyronnes and beside the D900 at the car park.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentier de la Rochaille from Meyronnes": "Sentier de la Rochaille da Meyronnes",
+    "The car park in Meyronnes (Val d’Oronaye), on the D900 towards the Col de Larche, the published start": "Il parcheggio di Meyronnes (Val d’Oronaye), sulla D900 verso il Colle della Maddalena, la partenza ufficiale",
+    "The path fords the Rochaille torrent near Les Faysses: it can be deep after storms or snowmelt, so check it before you cross.": "Il sentiero guada il torrente della Rochaille vicino a Les Faysses: dopo i temporali o lo scioglimento della neve può essere profondo, controllalo prima di attraversare.",
+    "Keep your dog on a lead in Meyronnes and beside the D900 at the car park.": "Tieni il cane al guinzaglio a Meyronnes e lungo la D900 al parcheggio."
+  }
+}

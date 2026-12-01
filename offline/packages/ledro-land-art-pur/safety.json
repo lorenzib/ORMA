@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ledro-land-art-pur",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.6,
+    "ascentM": 67,
+    "highestPointM": 763,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 23
+  },
+  "trailhead": {
+    "lat": 45.863018,
+    "lng": 10.738134,
+    "label": "The car park at the start of the Ledro Land Art path at Pur, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8600076,
+      "lng": 10.7295457,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.86,
+      "lng": 10.7295556,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8577665,
+      "lng": 10.7273416,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The way back is about 700 m on a quiet asphalt lane: keep your dog close for the odd car.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Ledro Land Art in the Pur pine wood": "Alla scoperta di Ledro Land Art",
+    "The car park at the start of the Ledro Land Art path at Pur, the published start": "Il parcheggio all’inizio del percorso Ledro Land Art a Pur, la partenza ufficiale",
+    "The way back is about 700 m on a quiet asphalt lane: keep your dog close for the odd car.": "Il ritorno è di circa 700 m su una stradina asfaltata tranquilla: tieni il cane vicino per qualche auto."
+  }
+}

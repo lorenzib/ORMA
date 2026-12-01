@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-lac-des-chiens",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.3,
+    "ascentM": 163,
+    "highestPointM": 2048,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 44.874145,
+    "lng": 6.772953,
+    "label": "The hamlet of Le Bourget, by the marsh, above Cervières, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "The walk is open pasture at nearly 2,000 m with no shelter: turn back in thunderstorms and bring a layer even in summer.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-11-30",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lac des Chiens from Le Bourget": "Lac des Chiens da Le Bourget",
+    "The hamlet of Le Bourget, by the marsh, above Cervières, the published start": "La frazione di Le Bourget, accanto alla palude, sopra Cervières, la partenza ufficiale",
+    "Sheep graze these pastures in summer, guarded by large patou dogs: keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "D’estate su questi pascoli ci sono pecore sorvegliate da grandi cani patou: tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "The walk is open pasture at nearly 2,000 m with no shelter: turn back in thunderstorms and bring a layer even in summer.": "Il percorso è tutto su pascoli aperti a quasi 2.000 m senza riparo: torna indietro in caso di temporale e porta uno strato in più anche d’estate."
+  }
+}

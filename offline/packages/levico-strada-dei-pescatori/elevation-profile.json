@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "levico-strada-dei-pescatori",
+  "distanceKm": 4.5,
+  "ascentM": 25,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 443
+    },
+    {
+      "km": 0.4,
+      "elev": 443
+    },
+    {
+      "km": 0.7,
+      "elev": 453
+    },
+    {
+      "km": 1,
+      "elev": 495
+    },
+    {
+      "km": 1.4,
+      "elev": 454
+    },
+    {
+      "km": 1.7,
+      "elev": 439
+    },
+    {
+      "km": 2,
+      "elev": 470
+    },
+    {
+      "km": 2.4,
+      "elev": 439
+    },
+    {
+      "km": 2.8,
+      "elev": 439
+    },
+    {
+      "km": 3.1,
+      "elev": 439
+    },
+    {
+      "km": 3.4,
+      "elev": 470
+    },
+    {
+      "km": 3.8,
+      "elev": 439
+    },
+    {
+      "km": 4.1,
+      "elev": 492
+    },
+    {
+      "km": 4.4,
+      "elev": 439
+    },
+    {
+      "km": 4.5,
+      "elev": 439
+    }
+  ]
+}

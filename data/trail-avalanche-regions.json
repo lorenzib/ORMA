@@ -415,6 +415,19 @@
       ],
       "highPoint": 1460
     },
+    "como-intelvi-rifugio-prabello": {
+      "regions": [
+        "IT-25-CO-01",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1190
+    },
+    "como-nesso-budanchen-waterfall": {
+      "regions": [
+        "IT-25-LC-01"
+      ],
+      "highPoint": 619
+    },
     "corio-sentiero-del-redio": {
       "regions": [
         "IT-21-TO-03",
@@ -1055,6 +1068,14 @@
       ],
       "highPoint": 749
     },
+    "lanzo-balme-lago-afframont": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-03",
+        "IT-21-TO-05"
+      ],
+      "highPoint": 1976
+    },
     "lario-alla-ricerca-di-un-panorama-unico": {
       "regions": [
         "IT-25-CO-01",
@@ -1126,6 +1147,18 @@
       ],
       "highPoint": 657
     },
+    "ledro-land-art-pur": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 763
+    },
+    "levico-strada-dei-pescatori": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 495
+    },
     "lombardia-bergamo-colle-maresana": {
       "regions": [
         "IT-25-BG-02"
@@ -1145,6 +1178,12 @@
         "IT-32-BZ-18-01"
       ],
       "highPoint": 1258
+    },
+    "madruzzo-roggia-di-calavino": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 397
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "regions": [
@@ -2258,6 +2297,18 @@
       ],
       "highPoint": 797
     },
+    "riva-bastione-santa-maria-maddalena": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 298
+    },
+    "rovereto-camminando-nella-pace": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 362
+    },
     "santa-maddalena": {
       "regions": [
         "IT-32-BZ-18",
@@ -2357,12 +2408,38 @@
       ],
       "highPoint": 983
     },
+    "storo-castagneti-di-darzo": {
+      "regions": [
+        "IT-32-TN-02",
+        "IT-32-TN-18"
+      ],
+      "highPoint": 654
+    },
     "talucco-ecomuseo-carbonaie": {
       "regions": [
         "IT-21-TO-02",
         "IT-21-TO-04"
       ],
       "highPoint": 1095
+    },
+    "tenna-anello-del-colle": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 596
+    },
+    "tenno-lago-di-tenno-canale": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 617
+    },
+    "traversella-le-miniere": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1154
     },
     "traversella-sentiero-delle-anime": {
       "regions": [
@@ -2551,11 +2628,25 @@
       ],
       "highPoint": 1162
     },
+    "val-tanaro-monte-galero": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1657
+    },
     "valchiavenna-ai-laghi-del-baldiscio": {
       "regions": [
         "IT-25-SO-01"
       ],
       "highPoint": 2316
+    },
+    "valchiusella-alice-laghi": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 775
     },
     "valchiusella-cima-bossola": {
       "regions": [
@@ -2829,12 +2920,47 @@
       ],
       "highPoint": 1374
     },
+    "valle-gesso-colletto-della-lausa": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 1293
+    },
+    "valle-gesso-rifugio-soria-ellena": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 1811
+    },
+    "valle-pesio-giro-delle-borgate": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1205
+    },
     "valley-view": {
       "regions": [
         "IT-32-BZ-18",
         "IT-32-BZ-18-01"
       ],
       "highPoint": 1426
+    },
+    "valsangone-selvaggio-bagagera": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1120
+    },
+    "valsangone-sentiero-antica-frontiera": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1443
     },
     "valsesia-campello-monti-alpe-fornale-di-sopra": {
       "regions": [
@@ -2886,6 +3012,13 @@
       ],
       "highPoint": 1098
     },
+    "valsusa-condove-sentiero-dei-morti": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1058
+    },
     "valsusa-foresto-sentiero-ginepri": {
       "regions": [
         "IT-21-TO-02",
@@ -2936,6 +3069,13 @@
       ],
       "highPoint": 877
     },
+    "valsusa-villar-focchiardo-pian-dell-orso": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1775
+    },
     "valtellina-passo-di-campagneda": {
       "regions": [
         "IT-25-SO-02"
@@ -2953,6 +3093,34 @@
         "IT-34-VI-01"
       ],
       "highPoint": 1622
+    },
+    "veneto-tre-croci-bertagnoli-passo-laghetto": {
+      "regions": [
+        "IT-34-VI-01",
+        "IT-34-VR-01"
+      ],
+      "highPoint": 1526
+    },
+    "veneto-tre-croci-marana-passo-della-porta": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1501
+    },
+    "vermenagna-bric-berciassa": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 940
+    },
+    "vermenagna-colle-della-boaria": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 2052
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {
       "regions": [

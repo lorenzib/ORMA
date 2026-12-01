@@ -2044,12 +2044,24 @@ function renderDogProfileCard(profile){
   if(fitness) chips.push(tx('{level} fitness', { level:fitness.charAt(0).toUpperCase() + fitness.slice(1) }));
   if(age != null && age < 1) chips.push(tx('Puppy'));
   else if(age != null && age >= 8) chips.push(tx('Senior'));
-  chipsEl.innerHTML = chips.slice(0, 3).map(c => `<span class="companion-chip">${c}</span>`).join('');
+  // Chips and the avatar carry profile text (name, fitness), so they are
+  // written as nodes, never as an HTML string.
+  chipsEl.replaceChildren(...chips.slice(0, 3).map(c => {
+    const chip = document.createElement('span');
+    chip.className = 'companion-chip';
+    chip.textContent = c;
+    return chip;
+  }));
 
   const photo = profile && profile.photo;
-  avatarEl.innerHTML = (typeof photo === 'string' && photo.startsWith('data:image/'))
-    ? `<img src="${photo}" alt="${name}">`
-    : (window.DoloPawsIcons ? window.DoloPawsIcons.renderIconSvg('dog', { mode:'inline', color:'currentColor', size:24 }) : '');
+  if(typeof photo === 'string' && photo.startsWith('data:image/')){
+    const img = document.createElement('img');
+    img.src = photo;
+    img.alt = name;
+    avatarEl.replaceChildren(img);
+  } else {
+    avatarEl.innerHTML = window.DoloPawsIcons ? window.DoloPawsIcons.renderIconSvg('dog', { mode:'inline', color:'currentColor', size:24 }) : '';
+  }
 
   // Greeting-avatar switcher panel mirrors the same identity.
   const greetName = document.getElementById('liGreetRowName');
@@ -3124,7 +3136,24 @@ function renderLiSearchSuggestions(profile){
   const places = liPlaceChoicesFor(query);
   liRenderPlaceOptions(suggestions, places);
   if(!matches.length){
-    if(!places.length) suggestions.innerHTML = '<div class="li-search-empty">' + tx('No trails or places found.') + '</div>';
+    if(!places.length){
+      // A misspelt place ("brais") gets the nearest spelling the walks use.
+      const better = finder && typeof finder.didYouMean === 'function' ? finder.didYouMean(search.value, trails) : '';
+      suggestions.innerHTML = '<div class="li-search-empty">' + tx('No trails or places found.') + '</div>';
+      if(better){
+        const option = document.createElement('button');
+        option.type = 'button';
+        option.className = 'li-search-option li-search-did-you-mean';
+        option.setAttribute('role', 'option');
+        option.innerHTML = `<span class="li-search-option-copy"><strong>${liEscapeHtml(tx('Did you mean “{query}”?', { query:better }))}</strong></span>`;
+        option.addEventListener('click', () => {
+          search.value = better;
+          search.dispatchEvent(new Event('input', { bubbles:true }));
+          search.focus();
+        });
+        suggestions.appendChild(option);
+      }
+    }
   } else {
     matches.forEach((trail, index) => {
       const option = document.createElement('button');

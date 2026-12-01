@@ -326,8 +326,63 @@ describe('the existing-site verification boundary',()=>{
     // loop to the Lago della Tina in the Beigua park.
     // Then 577 and 575 with the two Stelvio walks above Ponte di Legno, the
     // Rifugio Bozzi and the Rifugio Val Malza, dogs only 15 July to 15 September.
-    expect(catalogue).toHaveLength(577);
-    expect(currentSiteTrails(catalogue)).toHaveLength(575);
+    // Then 580 and 578 with three more Canavese walks (Lugnacco, the Alice
+    // and Meugliano lakes, and the Traversella mines with its loop closed).
+    // Then 581 and 579 with the Foresta della Deiva loop above Sassello,
+    // from the Beigua park.
+    // Then 586 and 584 with five more Hautes-Alpes walks: the Balcons de
+    // Rambaud and Tour du Bois loops above Gap, the hamlets of Vallouise
+    // and Pelvoux, and the Lac de Roue and Lac de Souliers in the Queyras.
+    // Then 591 and 589 with five Hautes Vallées walks in the Briançonnais:
+    // Lac des Béraudes and Laval to the Refuge des Drayères in the Clarée,
+    // Lac des Chiens above Cervières, Clos Raffin above La Grave and the
+    // Fort Dauphin and Fort des Trois Têtes from La Vachette.
+    // Then 593 and 591 with two more Hautes Vallées walks above Névache:
+    // the Lac Long and Lac Rond loop from Laval in the Clarée, and the Lac
+    // Lavoir from the Granges de la Vallée Étroite.
+    // Then 599 and 597 with six Turin valley walks (Balme, Giaveno ×2,
+    // Villar Focchiardo, Condove, Villar Dora) whose photo holds the 30 Nov
+    // Commons hunt cleared.
+    // Then 603 and 601 with four Bauges park walks: the Boucle de la Fullie
+    // above Aillon-le-Jeune, the Croix du Nivolet from La Féclaz, the
+    // Charmes de Seythenex loop and Montbenoit above
+    // Saint-Pierre-d’Albigny.
+    // Then 604 and 602 with one more Savoie walk from Rando Vanoise: the
+    // Lac des Cerces and three lakes loop from Plan Lachat above Valloire.
+    // Then 605 and 603 with a Lombardy walk from the in-Lombardia
+    // re-screen: the Monte di Brianza loop from Valgreghentino, past Dozio
+    // and Consonno.
+    // Then 607 and 605 with two Lombardy walks from the in-Lombardia
+    // re-screen: Nesso to the Budanchen waterfall and the Montevecchia
+    // hills loop from Cernusco station.
+    // Then 612 and 610 with the first Asters (CEN 74) walks in
+    // Haute-Savoie: the Pierre Fendue above Sallanches, the Rochebrune
+    // crests above Megève, the Lac de Gers above Samoëns, the Chalets de
+    // Doran and the Lac d’Armancette above Les Contamines-Montjoie.
+    // Then 614 and 612 with two more Asters (CEN 74) walks: the Plateau des
+    // Prés by La Balme from Notre-Dame-de-la-Gorge, and the Sentier de
+    // Lornaz at Verchaix.
+    // Then 615 and 613 with one Lombardy walk from the in-Lombardia
+    // re-screen: the Rifugio Prabello on the Swiss border.
+    // Then 620 and 618 with five walks from the southern French Alps: the
+    // Sentier de la Rochaille, Les Métairies, Les Vistes and the Canal de
+    // l’Adroit (Alpes-de-Haute-Provence department) and the Col d’Anelle
+    // (Parc national du Mercantour).
+    // Then 622 and 620 with two walks from the Alpi Marittime park board:
+    // the Bric Berciassa loop above Roccavione and the hamlets loop from
+    // the Cappella dell’Olocco in the Pesio valley.
+    // Then 626 and 624 with four more walks from the Alpi Marittime park
+    // board: Monte Galero above Garessio, the Colletto della Lausa loop
+    // from Entracque, the Colle della Boaria above Limone Piemonte and the
+    // Rifugio Soria Ellena from San Giacomo di Entracque.
+    // Then 628 and 626 with two Veneto walks from CAI Vicenza in the Catena
+    // delle Tre Croci: Marana to the Passo della Porta and the Rifugio
+    // Bertagnoli to the Passo Laghetto (each one way on CAI's page, walked
+    // there and back).
+    // Then 636 and 634 with the first eight Trentino walks outside the
+    // Dolomites box: Garda Trentino, Ledro, Valsugana, Rovereto and Storo.
+    expect(catalogue).toHaveLength(636);
+    expect(currentSiteTrails(catalogue)).toHaveLength(634);
   });
 
   test('requires the artwork the public trail page needs',()=>{

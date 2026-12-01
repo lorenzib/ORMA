@@ -997,6 +997,7 @@
     'browse.offSeason.one': '1 more walk for “{query}” is out of season now.',
     'browse.offSeason.many': '{n} more walks for “{query}” are out of season now.',
     'browse.offSeason.show': 'Show them',
+    'browse.empty.didYouMean': 'Did you mean “{query}”?',
     'browse.offSeason.onlyOne': '1 walk for “{query}” is out of season now.',
     'browse.offSeason.onlyMany': '{n} walks for “{query}” are out of season now.',
     'browse.offSeason.showing': 'Showing walks that are out of season now too.',
@@ -1031,6 +1032,9 @@
     'browse.coll.gentle.title': 'Gentle short loops',
     'browse.coll.gentle.blurb': 'Easy, low-climb walks under 4 km',
     'hp.mission.kick': 'Our mission',
+    'hp.map.kick': 'On the map',
+    'hp.map.title': 'Every walk, coloured for your dog',
+    'hp.map.browse': 'Browse them as a list →',
     'hp.mission.title': 'The route must adapt to the dog, never the other way around.',
     'hp.mission.copy': 'Every dog moves differently. ORMA helps you choose trails with their needs, pace and limits in mind.',
     'hp.mission.quote': '“A walk is never just a walk when shared with a dog. It is an act of partnership, curiosity, and joy.”',
@@ -1082,6 +1086,7 @@
     'hp.sug.offSeasonMoreOne': '1 more walk is out of season now',
     'hp.sug.offSeasonMoreMany': '{n} more walks are out of season now',
     'hp.sug.offSeasonShow': 'Show them',
+    'hp.sug.didYouMean': 'Did you mean “{query}”?',
     'hp.sug.noMatchHint': 'Try a different valley, or loosen a filter.',
     'hp.sug.reset': 'Reset filters',
     'hp.sug.noneStatus': 'No trail suggestions found.',
@@ -3060,6 +3065,7 @@
     'browse.offSeason.one': 'Un altro percorso per “{query}” è fuori stagione ora.',
     'browse.offSeason.many': 'Altri {n} percorsi per “{query}” sono fuori stagione ora.',
     'browse.offSeason.show': 'Mostrali',
+    'browse.empty.didYouMean': 'Forse cercavi “{query}”?',
     'browse.offSeason.onlyOne': '1 percorso per “{query}” è fuori stagione ora.',
     'browse.offSeason.onlyMany': '{n} percorsi per “{query}” sono fuori stagione ora.',
     'browse.offSeason.showing': 'Sono mostrati anche i percorsi fuori stagione ora.',
@@ -3094,6 +3100,9 @@
     'browse.coll.gentle.title': 'Anelli brevi e dolci',
     'browse.coll.gentle.blurb': 'Passeggiate facili con poco dislivello, sotto i 4 km',
     'hp.mission.kick': 'La nostra missione',
+    'hp.map.kick': 'Sulla mappa',
+    'hp.map.title': 'Tutti i sentieri, colorati per il tuo cane',
+    'hp.map.browse': 'Sfogliali come elenco →',
     'hp.mission.title': 'Il percorso deve adattarsi al cane, mai il contrario.',
     'hp.mission.copy': 'Ogni cane si muove in modo diverso. ORMA ti aiuta a scegliere i sentieri tenendo conto delle sue esigenze, del suo passo e dei suoi limiti.',
     'hp.mission.quote': '“Una passeggiata non è mai solo una passeggiata quando la condividi con un cane. È un atto di complicità, curiosità e gioia.”',
@@ -3145,6 +3154,7 @@
     'hp.sug.offSeasonMoreOne': 'Un altro percorso è fuori stagione ora',
     'hp.sug.offSeasonMoreMany': 'Altri {n} percorsi sono fuori stagione ora',
     'hp.sug.offSeasonShow': 'Mostrali',
+    'hp.sug.didYouMean': 'Forse cercavi “{query}”?',
     'hp.sug.noMatchHint': 'Prova un’altra valle o allenta un filtro.',
     'hp.sug.reset': 'Azzera i filtri',
     'hp.sug.noneStatus': 'Nessun suggerimento trovato.',
@@ -4282,9 +4292,11 @@
   // ---- Static HTML translation ----------------------------------------------
   // Comparable text: markup, spacing and curly/straight apostrophes ignored.
   function plainText(html){
-    const box = document.createElement('div');
+    // A <template> parses without running anything (no image loads, no
+    // handlers), unlike a detached <div>.
+    const box = document.createElement('template');
     box.innerHTML = html;
-    return (box.textContent || '').replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim();
+    return (box.content.textContent || '').replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim();
   }
 
   function applyTranslations(){

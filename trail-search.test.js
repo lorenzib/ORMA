@@ -101,3 +101,21 @@ describe('the discovery filter uses it', () => {
     expect(filters.hiddenOutOfSeason([skiRun], { search: '' }, { month: 11 })).toEqual([]);
   });
 });
+
+describe('did you mean', () => {
+  test('a misspelt place gets the spelling the walks use', () => {
+    expect(search.didYouMean('brais', WALKS)).toBe('Braies');
+    expect(search.didYouMean('baries', WALKS)).toBe('Braies');
+    expect(search.didYouMean('Lago di Brais', WALKS)).toBe('Lago di Braies');
+    expect(search.didYouMean('seisser alm', WALKS)).toBe('Seiser Alm');
+    expect(search.didYouMean('carreza', WALKS)).toBe('Carezza');
+  });
+
+  test('says nothing when the search already finds a walk or nothing is close', () => {
+    expect(search.didYouMean('braies', WALKS)).toBe('');
+    expect(search.didYouMean('zzzzzz', WALKS)).toBe('');
+    expect(search.didYouMean('', WALKS)).toBe('');
+    // Three letters are too easy to turn into something else.
+    expect(search.didYouMean('xyz', WALKS)).toBe('');
+  });
+});
