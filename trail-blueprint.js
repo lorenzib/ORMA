@@ -391,18 +391,15 @@
     // The season at a glance (trail-season-words.js): "Out of season" this
     // month, and the walk's best months, beside the other tags.
     const seasonWords = window.DoloPawsTrailSeasonWords;
-    const best = seasonWords ? seasonWords.bestTime(t.season) : '';
-    if (best && tags && !tags.querySelector('.trail-season-tag')) {
-      const outLabel = seasonWords.outOfSeasonTag(t.season, new Date().getMonth() + 1);
-      const out = outLabel
-        ? `<span class="dp-badge trail-season-tag trail-season-tag--out"><span>${esc(outLabel)}</span></span>` : '';
+    const chip = seasonWords && seasonWords.seasonChip ? seasonWords.seasonChip(t.season, new Date().getMonth() + 1) : null;
+    if (chip && tags && !tags.querySelector('.trail-season-tag')) {
       // Seasonal risks to dogs, only in the months they apply.
       const dog = seasonWords.dogSeasonsNow(t.season, new Date().getMonth() + 1)
         .map(risk => `<span class="dp-badge trail-season-tag trail-season-tag--dog"><span>${esc(risk.label)}</span></span>`).join('');
       // "Sunny in winter" or "Little winter sun", November to February.
       const sunTag = seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, new Date().getMonth() + 1) : null;
       const sun = sunTag ? `<span class="dp-badge trail-season-tag trail-season-tag--sun-${sunTag.kind}"><span>${esc(sunTag.label)}</span></span>` : '';
-      tags.insertAdjacentHTML('beforeend', `${out}<span class="dp-badge trail-season-tag trail-season-tag--best"><span>${esc(best)}</span></span>${dog}${sun}`);
+      tags.insertAdjacentHTML('beforeend', `<span class="dp-badge trail-season-tag trail-season-tag--${chip.out ? 'out' : 'best'}"><span>${esc(chip.label)}</span></span>${dog}${sun}`);
     }
 
     // Elevation figures under the real chart; hide the block honestly
