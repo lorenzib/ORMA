@@ -3891,6 +3891,30 @@
         "highPoint": 463
       }
     },
+    "liguria-masone-forte-geremia": {
+      "highPoint": 765,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 765
+      }
+    },
+    "liguria-portofino-vetta-paraggi-loop": {
+      "highPoint": 489,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 489
+      }
+    },
     "luesen-panoramaweg": {
       "highPoint": 1258,
       "snow": {
@@ -8899,6 +8923,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1729
+      }
+    },
+    "val-borbera-monte-giarolo": {
+      "highPoint": 1431,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1431
       }
     },
     "val-tanaro-monte-galero": {

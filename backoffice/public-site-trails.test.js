@@ -388,8 +388,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 647 and 645 with the first seven Bernese Oberland walks:
     // Leissigen, Gsteig, the Harder Kulm, Wimmis, Zweisimmen, the
     // Hahnenmoos pass and the Gasterntal.
-    expect(catalogue).toHaveLength(647);
-    expect(currentSiteTrails(catalogue)).toHaveLength(645);
+    // Then 650 and 648 with three more CAI Sampierdarena loops: Portofino
+    // Vetta, Paraggi and Portofino, Monte Giarolo from Volpara in Val
+    // Borbera, and the Cascata del Serpente and Forte Geremia from Masone.
+    expect(catalogue).toHaveLength(650);
+    expect(currentSiteTrails(catalogue)).toHaveLength(648);
   });
 
   test('requires the artwork the public trail page needs',()=>{

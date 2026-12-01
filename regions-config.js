@@ -479,6 +479,13 @@
     // The hills above Genoa: the Righi, at the top of the Zecca–Righi funicular,
     // above Val Bisagno.
     ['Genova – Righi', 44.4340, 8.9330, 'Genova hills – Val Bisagno', 'liguria', 'genova'],
+    // The Portofino promontory: Portofino Vetta above Camogli and the village
+    // of Portofino (Nominatim, 1 Dec 2026).
+    ['Portofino Vetta', 44.3356, 9.1707, 'Portofino promontory', 'liguria', 'genova'],
+    ['Portofino', 44.3036, 9.2096, 'Portofino promontory', 'liguria', 'genova'],
+    // The Piedmont side of the Ligurian Apennines: Volpara at the head of Val
+    // Borbera, below Monte Giarolo (Albera Ligure, province of Alessandria).
+    ['Volpara (Albera Ligure)', 44.7140, 9.1226, 'Val Borbera – Monte Giarolo', 'piedmont', 'alessandria'],
     // The French Alps south of Savoy (#1235): Isère's massifs, the Hautes-Alpes,
     // the Ubaye and the Mercantour valleys. Village centres checked against
     // Nominatim on 4 Nov 2026.
