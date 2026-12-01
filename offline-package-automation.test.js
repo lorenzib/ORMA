@@ -150,7 +150,7 @@ describe('the publish step, run against a scratch repository', () => {
       'echo "$*" >> "$GH_LOG"',
       'case "$1 $2" in',
       '  "pr list") echo "$OPEN_PR" ;;',
-      '  "pr create") if [ -n "$REFUSE_PR" ]; then echo "pull request create failed: GraphQL: GitHub Actions is not permitted to create or approve pull requests (createPullRequest)" >&2; exit 1; fi; echo "https://github.com/lorenzib/ORMA/pull/77" ;;',
+      '  "pr create") echo "$GH_TOKEN" > "$GH_LOG.token"; if [ -n "$REFUSE_PR" ]; then echo "pull request create failed: GraphQL: GitHub Actions is not permitted to create or approve pull requests (createPullRequest)" >&2; exit 1; fi; echo "https://github.com/lorenzib/ORMA/pull/77" ;;',
       '  "issue list") echo "$OPEN_ISSUE" ;;',
       '  "pr view") case "$*" in *mergeStateStatus*) echo "MERGED CLEAN" ;; *headRefOid*) echo abc ;; *) echo MERGED ;; esac ;;',
       'esac',
@@ -194,7 +194,8 @@ describe('the publish step, run against a scratch repository', () => {
     });
     const calls = fs.existsSync(repo.log) ? fs.readFileSync(repo.log, 'utf8').trim().split('\n') : [];
     const pushed = spawnSync('git', ['rev-parse', '--verify', '--quiet', 'refs/heads/orma-bot/offline-packages'], { cwd:repo.origin }).status === 0;
-    return { status:result.status, out:result.stdout + result.stderr, calls, pushed };
+    const prToken = fs.existsSync(`${repo.log}.token`) ? fs.readFileSync(`${repo.log}.token`, 'utf8').trim() : null;
+    return { status:result.status, out:result.stdout + result.stderr, calls, pushed, prToken };
   }
 
   test('nothing to build and no open package PR: it does nothing', () => {
@@ -257,6 +258,26 @@ describe('the publish step, run against a scratch repository', () => {
     expect(result.calls.some(call => call.startsWith('issue create --title Open the pull request for orma-bot/offline-packages'))).toBe(true);
     expect(result.calls.some(call => call.startsWith('pr merge'))).toBe(false);
     expect(result.calls).not.toContain('workflow run deploy-pages.yml --ref main');
+  });
+
+  // With the ORMA_PR_TOKEN secret the bot opens its own PR with that token,
+  // and every other call keeps the workflow token.
+  test('with ORMA_PR_TOKEN: the PR is opened with that token, merges and deploys', () => {
+    const repo = scratch();
+    addPackage(repo.work);
+    const result = run(repo, '', { GH_TOKEN:'workflow-token', PR_TOKEN:'pr-token' });
+    expect(result.status).toBe(0);
+    expect(result.prToken).toBe('pr-token');
+    expect(result.calls.some(call => call.startsWith('issue create'))).toBe(false);
+    expect(result.calls).toContain('workflow run deploy-pages.yml --ref main');
+  });
+
+  test('without ORMA_PR_TOKEN: the PR is tried with the workflow token', () => {
+    const repo = scratch();
+    addPackage(repo.work);
+    const result = run(repo, '', { GH_TOKEN:'workflow-token', PR_TOKEN:'' });
+    expect(result.status).toBe(0);
+    expect(result.prToken).toBe('workflow-token');
   });
 
   test('a reminder is already open: it does not open a second one', () => {
