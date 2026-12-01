@@ -339,7 +339,7 @@ describe('trail page map controls', () => {
 
     expect(html).toContain('i18n.js?v=20261201-51');
     expect(html).toContain('trail-app.bundle.js?v=20261201-51');
-    expect(html).toContain('trail-mobile.css?v=20261127-1');
+    expect(html).toContain('trail-mobile.css?v=20261201-1');
     [
       'trail-photo-provenance.js', 'trail-weather-window.js', 'hike-mode.js',
       'detail-pois.js', 'trail-access-directions.js', 'footpath-router.js',
@@ -354,10 +354,11 @@ describe('trail page map controls', () => {
     const mobile = fs.readFileSync(path.join(__dirname, 'trail-mobile.js'), 'utf8');
     const mobileCss = fs.readFileSync(path.join(__dirname, 'trail-mobile.css'), 'utf8');
 
-    expect(html).toContain('id="offlineOpenBtn" class="offline-package-open td2-btn-g"');
-    expect(html).toContain('id="offlineRemoveBtn" class="td2-btn-g" data-i18n="offlinePanel.action.remove"');
-    expect(mobileCss).toContain('#offlineRemoveBtn{order:7;grid-column:auto;white-space:normal;}');
-    expect(mobileCss).toContain('.td2-hero-in{padding:16px 16px 30px;}');
+    // The offline map lives in More at every width (21 Nov review).
+    expect(html).toContain('id="offlineOpenBtn" class="offline-package-open td2-btn-g td2-more-item"');
+    expect(html).toContain('id="offlineRemoveBtn" class="td2-btn-g td2-more-item" data-i18n="offlinePanel.action.remove"');
+    expect(mobile).not.toContain('placeDownloadAction');
+    expect(mobileCss).toContain('.td2-hero-in{padding:12px 16px 20px;}');
     expect(html).toContain('.td2-btn-g:disabled{cursor:not-allowed;opacity:.68;}');
     expect(mobile).not.toContain('mtrailTabs');
     expect(mobileCss).not.toContain('.mtrail-tabs');
@@ -368,9 +369,9 @@ describe('trail page map controls', () => {
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
     document.body.innerHTML = html;
 
-    expect(document.getElementById('tdHeroCredit')).not.toBeNull();
-    expect(document.querySelector('#tdHeroCredit > summary').textContent.trim()).toBe('C');
-    expect(document.querySelector('#tdHeroCredit > summary').getAttribute('aria-label')).toBe('Show photo credit');
+    // The credit is a caption under the photo, not a round "C" to open.
+    expect(document.getElementById('tdHeroCredit').tagName).toBe('P');
+    expect(document.querySelector('#tdHeroCredit > summary')).toBeNull();
     expect(document.getElementById('tdHeroCreditText')).not.toBeNull();
     expect(bundle.indexOf('// ---- trail-photo-provenance.js ----')).toBeLessThan(bundle.indexOf('// ---- trail-reports.js ----'));
     expect(bundle.indexOf('// ---- trail-photo-provenance.js ----')).toBeLessThan(bundle.indexOf('// ---- trail.js ----'));
@@ -568,20 +569,19 @@ describe('trail page map controls', () => {
     document.body.innerHTML = html;
 
     const copy = document.querySelector('.td2-hero-copy');
-    expect(copy.querySelector('#trailName').nextElementSibling.id).toBe('heroVerdict');
+    // The Save heart sits beside the name; the verdict follows the pair.
+    expect(copy.querySelector('#trailName').nextElementSibling.id).toBe('detailSaveBtn');
+    expect(copy.querySelector('.td2-title-row').nextElementSibling.id).toBe('heroVerdict');
     expect(copy.querySelector('#trailFacts')).not.toBeNull();
     expect(copy.querySelector('.td2-hero-weather')).not.toBeNull();
     const actionIds = Array.from(copy.querySelector('.td2-actrow').children)
       .map(node => node.id)
       .filter(Boolean);
-    expect(actionIds.slice(0, 2)).toEqual(['heroStartHike', 'detailSaveBtn']);
-    // Three things stay in view (Save, Directions, the offline map); the
-    // rarer actions sit behind More.
-    expect(actionIds).toEqual(expect.arrayContaining([
-      'detailSaveBtn', 'heroStartHike', 'getDirectionsBtn', 'offlinePackagePanel', 'tdMoreActions'
-    ]));
+    // Two actions in view (Record, or Save for June out of season, and
+    // Directions); everything else sits behind More.
+    expect(actionIds).toEqual(['heroStartHike', 'tdSaveForSeason', 'getDirectionsBtn', 'tdMoreActions', 'tdSharePop']);
     const moreIds = Array.from(copy.querySelectorAll('#tdMoreActions .td2-more-menu > [id]')).map(node => node.id);
-    expect(moreIds).toEqual(['adjustWalkBtn', 'detailShareBtn', 'exportGpxBtn', 'logWalkBtn']);
+    expect(moreIds).toEqual(['tdMoreRecord', 'detailShareBtn', 'exportGpxBtn', 'logWalkBtn', 'adjustWalkBtn', 'offlinePackagePanel']);
     expect(copy.querySelector('#offlineDownloadBtn')).not.toBeNull();
     expect(document.getElementById('tdHeroPhoto')).not.toBeNull();
     expect(html).toContain('grid-template-columns:minmax(0,1.65fr) minmax(340px,.85fr);grid-template-areas:"tags weather"');
@@ -619,9 +619,8 @@ describe('trail page map controls', () => {
     expect(mobile).toContain("recommendation.insertAdjacentElement('afterend', about)");
     expect(mobile).toContain('restoreAbout();');
     expect(mobile).not.toContain('bar.appendChild(save)');
-    expect(mobileCss).toContain('body.mtrail-active .td2-actrow{');
-    expect(mobileCss).toContain('display:grid;width:100%;grid-template-columns:repeat(3,minmax(0,1fr));');
-    expect(mobileCss).toContain('body.mtrail-active .td2-actrow>#heroStartHike{order:1;grid-column:span 2;}');
+    // Actions follow trail.html's one phone row; no separate logged-in grid.
+    expect(mobileCss).not.toContain('body.mtrail-active .td2-actrow{');
     expect(mobileCss).not.toContain('body.mtrail-active .td2-actrow{display:none;}');
   });
 
