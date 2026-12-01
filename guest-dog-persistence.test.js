@@ -76,7 +76,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(controller).toContain("t('hp.guest.custom.title', 'Scores are personalised for {name}.', custom)");
     expect(controller).toContain("t('hp.mission.title', 'The route must adapt to the dog, never the other way around.')");
     expect(read('index.html')).toContain('<span class="hp-guestbar-kicker" data-i18n="hp.guest.kicker">Guest mode</span>');
-    expect(read('browse-trails.html')).toContain('<b data-i18n="browse.guest.title">Guest mode · Scores use a medium-dog profile.</b>');
+    expect(read('browse-trails.html')).toContain('<b data-i18n="browse.guest.title">Guest mode</b>');
   });
 
   test('the search card, filter panel and suggestions carry Italian copy', () => {
@@ -146,7 +146,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
 
   test('the homepage ships the new controller and guest-context versions', () => {
     const html = read('index.html');
-    expect(html).toContain('homepage-search.js?v=20261127-2');
+    expect(html).toContain('homepage-search.js?v=20261201-4');
     expect(html).toContain('guest-context.js?v=20261030-1');
     expect(read('browse-trails.html')).toContain('guest-context.js?v=20261030-1');
   });
