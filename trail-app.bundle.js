@@ -17668,6 +17668,17 @@ function renderNearbyWalkList(currentTrail){
     </li>`;
   }).join('');
   wrap.hidden = false;
+  // Audit 10: one list of neighbours. The photo gallery further down named
+  // the same walks again, so it stands down while this list is shown, and its
+  // "See all in the valley" link moves here.
+  const gallery = document.getElementById('nearbyTrails');
+  if(gallery) gallery.hidden = true;
+  const all = document.getElementById('nearbyWalksAll');
+  const place = currentTrail.valley || currentTrail.area;
+  if(all && place){
+    all.textContent = tx('See all in {place}', { place }) + ' \u2192';
+    all.hidden = false;
+  }
 }
 
 // Finds the real point along an actual GPS path at a given fraction of its
@@ -20230,6 +20241,10 @@ if(document.querySelector('.td2')){
     const picks = sameValley.slice(0, 4);
     for (const o of sameRegion) { if (picks.length >= 4) break; picks.push(o); }
     if (!picks.length) return;
+    // Audit 10: the "Walks nearby" list under the map already names the
+    // neighbours; this gallery is only the fallback when that list is empty.
+    const nearbyList = $('nearbyWalks');
+    if (nearbyList && !nearbyList.hidden) { wrapEl.hidden = true; return; }
     // The one trail card (styles.css .tcard), small: photo, name with the
     // verified tick, the walk's figures. The verdict pill on the photo is
     // filled in for a signed-in dog below; a guest gets none, as on the rest
