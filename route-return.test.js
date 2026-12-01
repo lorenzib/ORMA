@@ -178,3 +178,27 @@ describe('walking time as hours and minutes', () => {
     expect(routeReturn.formatDuration(null)).toBe('');
   });
 });
+
+// Audit 6: one way to write a walking time, whatever way it was authored.
+describe('walking times read the same everywhere',()=>{
+  const {formatDuration}=require('./route-return.js');
+  test.each([
+    ['1.5–2','1 h 30 min – 2 h'],
+    ['1.8','1 h 50 min'],
+    ['0.5','30 min'],
+    ['20–30 min','20–30 min'],
+    ['45 min','45 min'],
+    ['1 h 30 min','1 h 30 min'],
+    ['3:38','3 h 40 min'],
+  ])('%s reads as %s',(authored,shown)=>{
+    expect(formatDuration(authored)).toBe(shown);
+  });
+
+  test('the trail page and the Trails cards no longer print raw hours',()=>{
+    const fs=require('fs');
+    for(const file of ['trail-blueprint.js','browse-trails.html']){
+      expect(fs.readFileSync(require('path').join(__dirname,file),'utf8'))
+        .not.toContain("${num(shown.hours)} h` : null");
+    }
+  });
+});
