@@ -266,6 +266,10 @@
     const picks = sameValley.slice(0, 4);
     for (const o of sameRegion) { if (picks.length >= 4) break; picks.push(o); }
     if (!picks.length) return;
+    // Audit 10: the "Walks nearby" list under the map already names the
+    // neighbours; this gallery is only the fallback when that list is empty.
+    const nearbyList = $('nearbyWalks');
+    if (nearbyList && !nearbyList.hidden) { wrapEl.hidden = true; return; }
     // The one trail card (styles.css .tcard), small: photo, name with the
     // verified tick, the walk's figures. The verdict pill on the photo is
     // filled in for a signed-in dog below; a guest gets none, as on the rest
