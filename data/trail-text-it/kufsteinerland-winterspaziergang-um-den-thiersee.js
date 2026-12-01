@@ -1,0 +1,16 @@
+// kufsteinerland-winterspaziergang-um-den-thiersee in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "a level lakeside path all the way round the Thiersee, with views back to Vorderthiersee": "un sentiero pianeggiante lungo la riva tutto intorno al Thiersee, con vista su Vorderthiersee",
+  "A short, flat lakeside walk all the way round the Thiersee near Kufstein, from Vorderthiersee and back. 2.2 km, about 40 minutes.": "Una breve passeggiata pianeggiante lungo la riva, tutto intorno al Thiersee vicino a Kufstein, da Vorderthiersee e ritorno. 2,2 km, circa 40 minuti.",
+  "Start anywhere on the loop: 2.2 km and 6 m of climb, about 40 minutes. It is the board’s winter walk, and in summer the same path leads past the bathing area.": "Parti da qualsiasi punto dell’anello: 2,2 km e 6 m di dislivello, circa 40 minuti. È la passeggiata invernale dell’ente turistico, e d’estate lo stesso sentiero passa accanto alla zona balneare.",
+  "Keep your dog out of the bathing area in summer and close to the many walkers and children on the lakeside path": "D’estate tieni il cane fuori dalla zona balneare e vicino a te tra i molti escursionisti e bambini sul sentiero",
+  "In winter the lakeside path can be icy: watch your dog’s paws and your footing": "D’inverno il sentiero lungo la riva può essere ghiacciato: fai attenzione alle zampe del cane e a dove metti i piedi",
+  "Lakeside footpath": "Sentiero lungo la riva del lago",
+  "Vorderthiersee, by the lake near the Raiffeisenbank car park (617 m)": "Vorderthiersee, sul lago vicino al parcheggio della Raiffeisenbank (617 m)",
+  "A calm blue lake reflecting a village of chalets and a wooded mountain with a pale rock face, under a clear blue sky, with a bare tree branch at the right edge": "Un lago azzurro e calmo che riflette un paese di chalet e una montagna boscosa con una parete di roccia chiara, sotto un cielo azzurro, con un ramo spoglio sul bordo destro",
+  "Mostly open: the path runs along the shore with only a few trees.": "Quasi tutto al sole: il sentiero corre lungo la riva con pochi alberi.",
+  "Start in Vorderthiersee, by the lake near the Raiffeisenbank car park (paid) or the “GH Weißes Rössl” bus stop (line 4046). The board lets you start anywhere on the loop.": "Parti da Vorderthiersee, sul lago vicino al parcheggio (a pagamento) della Raiffeisenbank o alla fermata dell’autobus “GH Weißes Rössl” (linea 4046). L’ente turistico ti lascia partire da qualsiasi punto dell’anello.",
+  "Follow the lakeside path all the way round the Thiersee, keeping the water on the same side, past the bathing area and the reeds on the far shore, and back to Vorderthiersee.": "Segui il sentiero lungo la riva tutto intorno al Thiersee, tenendo l’acqua sempre dallo stesso lato, oltre la zona balneare e il canneto sulla riva opposta, e torna a Vorderthiersee.",
+  "The lakeside path round the Thiersee from Vorderthiersee, back to the start.": "Il sentiero lungo la riva intorno al Thiersee da Vorderthiersee, fino al punto di partenza.",
+  "The Thiersee and Vorderthiersee from the lakeside path": "Il Thiersee e Vorderthiersee dal sentiero lungo la riva"
+});
