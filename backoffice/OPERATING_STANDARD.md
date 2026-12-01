@@ -422,8 +422,8 @@ OpenAI remains in use for trail verification and for scouting additional trails.
 - New Trail scouting: Monday through Saturday at 10:00, Europe/Rome,
   Dolomites first; admission remains CEO-gated. Resumed on 30 November 2026 by
   the owner ("Yes, resume it") to scale toward 10,000 trails, after being
-  paused for the ORMA Verified backfill. It screens at most 12 tours a run
-  (`ORMA_BOARD_SCOUT_PER_RUN`, capped at 25) and calls no model, so it cannot
+  paused for the ORMA Verified backfill. It screens at most 25 tours a run
+  (`ORMA_BOARD_SCOUT_PER_RUN`, the cap, since the owner raised it on 1 December 2026) and calls no model, so it cannot
   eat into the backfill's agent budget; see "The scouting lane screens the
   board pools".
 The Newsletter, Social, Analyst, Product Design and website-copy lanes are
@@ -2679,7 +2679,7 @@ de-duplicate against ("Dedupe against: A; B."), and a tour starting within
 published size limits never take one of a run's places. Adding a pool stays
 an owner call. The scope is the owner's of 30 November
 2026: the northern Italian Alps (Dolomites, Lombardy, Veneto, Piedmont,
-Liguria, with Trentino, Friuli and Aosta) and the French Alps.
+Liguria, with Friuli and Aosta) and the French Alps (`savoy`, `frenchalps`). A row's region is the id of the region file its walks go into; case, spaces and hyphens are ignored.
 
 **The rules are RULES.md's, applied by the laptop tools.** The run executes
 `scouting/ROUTINE.md` steps 2 to 5, dry: published size, the board page's
@@ -2700,7 +2700,9 @@ verification fleet. It reaches ORMA Verified through the daily campaign once it
 is a catalogue trail, under the same 15-trail capacity as every other trail.
 
 **The budget.** A run screens at most `ORMA_BOARD_SCOUT_PER_RUN` tours
-(default 12, capped at 25): 72 a week. It makes no model call. Its Firestore
+(default and cap 25, raised from 12 by the owner on 1 December 2026): 150 a
+week. A 12-tour run took 40 to 48 minutes, so a full run takes about 90 to 100
+minutes, inside the job's 180-minute limit. It makes no model call. Its Firestore
 cost is three reads and three writes a run, against a daily quota the worker
 and the hazard watch measure in thousands. Its network cost is one
 Outdooractive page per tour, the dry line builds' Overpass tiles, and paced

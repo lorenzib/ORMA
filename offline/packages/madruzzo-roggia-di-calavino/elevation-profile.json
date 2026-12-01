@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "madruzzo-roggia-di-calavino",
+  "distanceKm": 3.8,
+  "ascentM": 160,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 250
+    },
+    {
+      "km": 0.3,
+      "elev": 268
+    },
+    {
+      "km": 0.6,
+      "elev": 290
+    },
+    {
+      "km": 0.9,
+      "elev": 325
+    },
+    {
+      "km": 1.2,
+      "elev": 320
+    },
+    {
+      "km": 1.5,
+      "elev": 380
+    },
+    {
+      "km": 1.8,
+      "elev": 386
+    },
+    {
+      "km": 2.1,
+      "elev": 397
+    },
+    {
+      "km": 2.3,
+      "elev": 374
+    },
+    {
+      "km": 2.6,
+      "elev": 367
+    },
+    {
+      "km": 2.9,
+      "elev": 322
+    },
+    {
+      "km": 3.2,
+      "elev": 296
+    },
+    {
+      "km": 3.5,
+      "elev": 274
+    },
+    {
+      "km": 3.8,
+      "elev": 248
+    }
+  ]
+}

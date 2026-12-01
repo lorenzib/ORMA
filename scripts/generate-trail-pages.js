@@ -1161,7 +1161,7 @@ function renderTrailPage(t, slug, all) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: L('All trails'), item: browseUrl },
+      { '@type': 'ListItem', position: 1, name: L('Trails'), item: browseUrl },
       { '@type': 'ListItem', position: 2, name: regionLabel, item: browseUrl },
       { '@type': 'ListItem', position: 3, name: nm(t), item: canonical },
     ],
@@ -1303,7 +1303,7 @@ ${JSON.stringify(breadcrumbLd, null, 1)}
 </div>
 
 <div class="wrap sp-hero">
-  <div class="sp-breadcrumb"><a href="${sitePageHref('browse-trails.html')}">${L('All trails')}</a> › ${escapeHtml(regionLabel)} › ${escapeHtml(t.valley || t.area)}</div>
+  <div class="sp-breadcrumb"><a href="${sitePageHref('browse-trails.html')}">${L('Trails')}</a> › ${escapeHtml(regionLabel)} › ${escapeHtml(t.valley || t.area)}</div>
   <h1>${escapeHtml(nm(t))}</h1>
   ${t.nameGloss ? `<p class="sp-gloss">${escapeHtml(tr(t.nameGloss))}</p>` : ''}
   <div class="sp-badges">
