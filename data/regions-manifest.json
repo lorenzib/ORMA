@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T21:18:48.913Z",
+  "generatedAt": "2026-12-01T21:41:23.677Z",
   "regions": {
     "dolomites": {
-      "trailCount": 394,
-      "trails": "data/regions/dolomites-trails.js?v=00321e8f4b01",
+      "trailCount": 396,
+      "trails": "data/regions/dolomites-trails.js?v=aeee178c6e80",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -399,6 +399,8 @@
         "levico-forte-delle-benne": "data/trail-details/levico-forte-delle-benne.js?v=3d2584cde13e",
         "trento-cadine-sorasas": "data/trail-details/trento-cadine-sorasas.js?v=0799991d618c",
         "arco-sentiero-dell-olivo": "data/trail-details/arco-sentiero-dell-olivo.js?v=066641687831",
+        "winter-carezza-passeggiata-elisabetta": "data/trail-details/winter-carezza-passeggiata-elisabetta.js?v=28b13513bac3",
+        "winter-maranza-valle-altafossa": "data/trail-details/winter-maranza-valle-altafossa.js?v=df774f78178c",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1163,6 +1165,8 @@
     "levico-forte-delle-benne": "dolomites",
     "trento-cadine-sorasas": "dolomites",
     "arco-sentiero-dell-olivo": "dolomites",
+    "winter-carezza-passeggiata-elisabetta": "dolomites",
+    "winter-maranza-valle-altafossa": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2081,6 +2085,8 @@
     "piedmont-san-mauro-superga": "san-mauro-torinese-basilica-di-superga",
     "piedmont-tino-aime-gravere-losa": "gravere-madonna-della-losa-tino-aime",
     "piedmont-tino-aime-losa-meana": "madonna-della-losa-meana-di-susa-tino-aime",
+    "winter-carezza-passeggiata-elisabetta": "carezza-elisabeth-promenade-winter",
+    "winter-maranza-valle-altafossa": "altfasstal-wieserhuette-winter",
     "liguria-cinque-terre-manarola-marvede": "manarola-sella-monte-marvede-path-506",
     "liguria-cinque-terre-telegrafo-cigoletta": "colle-del-telegrafo-cigoletta-av5t",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
@@ -2739,6 +2745,8 @@
     "san-mauro-torinese-basilica-di-superga": "piedmont-san-mauro-superga",
     "gravere-madonna-della-losa-tino-aime": "piedmont-tino-aime-gravere-losa",
     "madonna-della-losa-meana-di-susa-tino-aime": "piedmont-tino-aime-losa-meana",
+    "carezza-elisabeth-promenade-winter": "winter-carezza-passeggiata-elisabetta",
+    "altfasstal-wieserhuette-winter": "winter-maranza-valle-altafossa",
     "manarola-sella-monte-marvede-path-506": "liguria-cinque-terre-manarola-marvede",
     "colle-del-telegrafo-cigoletta-av5t": "liguria-cinque-terre-telegrafo-cigoletta",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",

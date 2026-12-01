@@ -10745,6 +10745,42 @@
         "highPoint": 1018
       }
     },
+    "winter-carezza-passeggiata-elisabetta": {
+      "highPoint": 1630,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Eggental tourist board, Escursione invernale sulla Passeggiata Elisabetta a Carezza (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/810056053",
+          "accessedAt": "2026-11-28"
+        }
+      }
+    },
+    "winter-maranza-valle-altafossa": {
+      "highPoint": 1837,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Gitschberg Jochtal tourist board, Escursione invernale in Valle Altafossa presso Maranza (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/16570956",
+          "accessedAt": "2026-11-28"
+        }
+      }
+    },
     "winter-pozza-canto-acqua": {
       "highPoint": 1328,
       "recommended": {
