@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T16:01:41.468Z",
+  "generatedAt": "2026-12-02T17:21:55.030Z",
   "regions": {
     "dolomites": {
       "trailCount": 414,
@@ -630,8 +630,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 44,
-      "trails": "data/regions/piedmont-trails.js?v=3c89e93842c5",
+      "trailCount": 47,
+      "trails": "data/regions/piedmont-trails.js?v=ef1f6d75b06e",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -676,7 +676,10 @@
         "piedmont-tino-aime-losa-meana": "data/trail-details/piedmont-tino-aime-losa-meana.js?v=2a61f9a5c234",
         "valle-po-alpetto-bule-loop": "data/trail-details/valle-po-alpetto-bule-loop.js?v=7eb75165a922",
         "piedmont-tino-aime-gravere-losa-direct": "data/trail-details/piedmont-tino-aime-gravere-losa-direct.js?v=94df014c2446",
-        "piedmont-tino-aime-carboneri-frais": "data/trail-details/piedmont-tino-aime-carboneri-frais.js?v=b72bb40e9e58"
+        "piedmont-tino-aime-carboneri-frais": "data/trail-details/piedmont-tino-aime-carboneri-frais.js?v=b72bb40e9e58",
+        "monferrato-rocchetta-tanaro-parco": "data/trail-details/monferrato-rocchetta-tanaro-parco.js?v=b996bcf15b89",
+        "laghi-mergozzo-montorfano": "data/trail-details/laghi-mergozzo-montorfano.js?v=afb5f8617f52",
+        "laghi-ameno-anello-azzurro": "data/trail-details/laghi-ameno-anello-azzurro.js?v=fb5a8ff70623"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -1427,6 +1430,9 @@
     "valle-po-alpetto-bule-loop": "piedmont",
     "piedmont-tino-aime-gravere-losa-direct": "piedmont",
     "piedmont-tino-aime-carboneri-frais": "piedmont",
+    "monferrato-rocchetta-tanaro-parco": "piedmont",
+    "laghi-mergozzo-montorfano": "piedmont",
+    "laghi-ameno-anello-azzurro": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -2221,6 +2227,9 @@
     "ledro-trek-low-pieve-mezzolago": "ledro-trek-low-pieve-mezzolago-loop",
     "biacesa-san-giovanni-bivacco-arcioni": "san-giovanni-bivacco-arcioni-biacesa",
     "pregasina-punta-larici": "punta-larici-pregasina",
+    "monferrato-rocchetta-tanaro-parco": "rocchetta-tanaro-natural-park-loop",
+    "laghi-mergozzo-montorfano": "mergozzo-to-montorfano-sentiero-azzurro",
+    "laghi-ameno-anello-azzurro": "ameno-anello-azzurro-mills-of-the-agogna",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2925,6 +2934,9 @@
     "ledro-trek-low-pieve-mezzolago-loop": "ledro-trek-low-pieve-mezzolago",
     "san-giovanni-bivacco-arcioni-biacesa": "biacesa-san-giovanni-bivacco-arcioni",
     "punta-larici-pregasina": "pregasina-punta-larici",
+    "rocchetta-tanaro-natural-park-loop": "monferrato-rocchetta-tanaro-parco",
+    "mergozzo-to-montorfano-sentiero-azzurro": "laghi-mergozzo-montorfano",
+    "ameno-anello-azzurro-mills-of-the-agogna": "laghi-ameno-anello-azzurro",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

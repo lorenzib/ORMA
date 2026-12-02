@@ -2883,6 +2883,21 @@
       "name": "San Giovanni and the Bivacco Arcioni above Biacesa",
       "slug": "san-giovanni-bivacco-arcioni-biacesa",
       "gloss": "a steep there-and-back walk from Biacesa in the Valle di Ledro up an old farm road in the Val Vasotina to the little chapel of San Giovanni and the Bivacco Arcioni, a balcony facing Cima Capi"
+    },
+    "monferrato-rocchetta-tanaro-parco": {
+      "name": "Rocchetta Tanaro natural park loop",
+      "slug": "rocchetta-tanaro-natural-park-loop",
+      "gloss": "a loop through the old oak and beech woods of the Rocchetta Tanaro natural park in the Monferrato Astigiano, down the Rio Rabengo ravine, up to the ridge above Sant’Emiliano and back past the park’s two-hundred-year-old monumental beech and its visitor house"
+    },
+    "laghi-mergozzo-montorfano": {
+      "name": "Mergozzo to Montorfano along the Sentiero Azzurro",
+      "slug": "mergozzo-to-montorfano-sentiero-azzurro",
+      "gloss": "from the lakefront of Mergozzo up a stepped mule track and along the Sentiero Azzurro above the clear Lago di Mergozzo, on the flank of the white-granite Montorfano, to the Romanesque church of San Giovanni and the belvedere over Lake Maggiore, and back the same way"
+    },
+    "laghi-ameno-anello-azzurro": {
+      "name": "Ameno Anello Azzurro, the mills of the Agogna",
+      "slug": "ameno-anello-azzurro-mills-of-the-agogna",
+      "gloss": "a loop in the hills above Lake Orta from Ameno, through the neo-Gothic park of Palazzo Tornielli, down to the old mills and farms of the Agogna valley and the hamlet of Pisogno, back past a Roman bridge and the farms of Pezzasco and up the old Santa Caterina mule track"
     }
   }
 }

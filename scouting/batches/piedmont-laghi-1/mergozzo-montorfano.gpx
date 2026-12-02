@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="GPS Visualizer Sandbox http://www.gpsvisualizer.com/draw/" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+	<wpt lat="45.9603091" lon="8.4487438">
+		<name>Mergozzo</name>
+	</wpt>
+	<wpt lat="45.9447267" lon="8.4658563">
+		<name>Montorfano</name>
+	</wpt>
+	<wpt lat="45.9434212" lon="8.4671438">
+		<name>belvedere</name>
+	</wpt>
+	<trk>
+		<name>Lago di Mergozzo</name>
+		<desc>Length: 2.856 km (1.775 mi)</desc>
+		<trkseg>
+			<trkpt lat="45.9600425" lon="8.4487412"></trkpt>
+			<trkpt lat="45.9600677" lon="8.448485"></trkpt>
+			<trkpt lat="45.9598062" lon="8.4484303"></trkpt>
+			<trkpt lat="45.9597685" lon="8.4481181"></trkpt>
+			<trkpt lat="45.959723" lon="8.4481481"></trkpt>
+			<trkpt lat="45.9596003" lon="8.4476145"></trkpt>
+			<trkpt lat="45.9594587" lon="8.4476628"></trkpt>
+			<trkpt lat="45.959347" lon="8.4479151"></trkpt>
+			<trkpt lat="45.95881" lon="8.4482597"></trkpt>
+			<trkpt lat="45.9585676" lon="8.4483355"></trkpt>
+			<trkpt lat="45.9581872" lon="8.4481645"></trkpt>
+			<trkpt lat="45.9580399" lon="8.4483415"></trkpt>
+			<trkpt lat="45.9578553" lon="8.4490871"></trkpt>
+			<trkpt lat="45.9575794" lon="8.4493554"></trkpt>
+			<trkpt lat="45.9574526" lon="8.4498274"></trkpt>
+			<trkpt lat="45.9562741" lon="8.4517479"></trkpt>
+			<trkpt lat="45.9555208" lon="8.4523702"></trkpt>
+			<trkpt lat="45.9546331" lon="8.4554279"></trkpt>
+			<trkpt lat="45.9538723" lon="8.4576595"></trkpt>
+			<trkpt lat="45.9530966" lon="8.4589899"></trkpt>
+			<trkpt lat="45.9520374" lon="8.4598374"></trkpt>
+			<trkpt lat="45.9507767" lon="8.4608889"></trkpt>
+			<trkpt lat="45.9501277" lon="8.4617472"></trkpt>
+			<trkpt lat="45.9498816" lon="8.4622622"></trkpt>
+			<trkpt lat="45.9487999" lon="8.4631419"></trkpt>
+			<trkpt lat="45.9480763" lon="8.4648156"></trkpt>
+			<trkpt lat="45.9452266" lon="8.4672403"></trkpt>
+			<trkpt lat="45.9452714" lon="8.4665966"></trkpt>
+			<trkpt lat="45.9450028" lon="8.4656096"></trkpt>
+			<trkpt lat="45.9444134" lon="8.4658778"></trkpt>
+			<trkpt lat="45.9434659" lon="8.4656954"></trkpt>
+			<trkpt lat="45.9433764" lon="8.4670901"></trkpt>
+		</trkseg>
+	</trk>
+</gpx>
