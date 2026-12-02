@@ -25,7 +25,7 @@
   const MULTI_DAY_MIN_KM = 25;
   const FILTER_ORDER = [
     'search', 'country', 'region', 'valley', 'risk', 'distance', 'duration', 'difficulty', 'terrain', 'water', 'heat',
-    'exposure', 'access', 'collection', 'minMatch', 'lifts',
+    'exposure', 'access', 'collection', 'theme', 'minMatch', 'lifts',
   ];
 
   function legacyCategoryState(trail, category){
@@ -99,6 +99,15 @@
   // A walk along a ski or sled run is not offered while it is out of season
   // (trail-season-words.js hiddenThisMonth). Saved walks and direct links still
   // reach it: a caller passes includeOutOfSeason for those.
+  // The homepage's seasonal chips: "Chestnuts & vineyards" and the rest.
+  function seasonalChips(){
+    if(root && root.OrmaSeasonalChips) return root.OrmaSeasonalChips;
+    if(typeof module === 'object' && module.exports && typeof require === 'function'){
+      try{ return require('./seasonal-chips.js'); }catch(error){ return null; }
+    }
+    return null;
+  }
+
   function seasonWords(){
     if(root && root.DoloPawsTrailSeasonWords) return root.DoloPawsTrailSeasonWords;
     if(typeof module === 'object' && module.exports && typeof require === 'function'){
@@ -233,6 +242,10 @@
 
     if(state.collection && options && options.collections && options.collections[state.collection]
       && !options.collections[state.collection](trail)) return false;
+    if(state.theme){
+      const chips = seasonalChips();
+      if(chips && !chips.matches(state.theme, trail, options && options.month)) return false;
+    }
     if(state.minMatch && options && typeof options.score === 'function'
       && options.score(trail) < Number(state.minMatch)) return false;
     return true;
@@ -302,6 +315,7 @@
       access: state.access === 'allowed-reviewed' ? tr('filters.chip.accessPermitted', 'Dogs permitted') : tr('filters.chip.accessLeash', 'Dogs allowed, lead is okay'),
       duration: tr('filters.chip.multiDay', 'Multi-day routes'),
       collection: tr('filters.chip.collection', '{collection} collection', { collection: state.collection }),
+      theme: (seasonalChips() && seasonalChips().themeLabel(state.theme)) || state.theme,
       minMatch: tr('filters.chip.minMatch', '{pct}%+ dog match', { pct: state.minMatch }),
       lifts: tr('filters.chip.lifts', 'Chairlift-assisted routes included'),
     };
