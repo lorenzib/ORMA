@@ -2883,6 +2883,71 @@
       "name": "San Giovanni and the Bivacco Arcioni above Biacesa",
       "slug": "san-giovanni-bivacco-arcioni-biacesa",
       "gloss": "a steep there-and-back walk from Biacesa in the Valle di Ledro up an old farm road in the Val Vasotina to the little chapel of San Giovanni and the Bivacco Arcioni, a balcony facing Cima Capi"
+    },
+    "monferrato-rocchetta-tanaro-parco": {
+      "name": "Rocchetta Tanaro natural park loop",
+      "slug": "rocchetta-tanaro-natural-park-loop",
+      "gloss": "a loop through the old oak and beech woods of the Rocchetta Tanaro natural park in the Monferrato Astigiano, down the Rio Rabengo ravine, up to the ridge above Sant’Emiliano and back past the park’s two-hundred-year-old monumental beech and its visitor house"
+    },
+    "laghi-mergozzo-montorfano": {
+      "name": "Mergozzo to Montorfano along the Sentiero Azzurro",
+      "slug": "mergozzo-to-montorfano-sentiero-azzurro",
+      "gloss": "from the lakefront of Mergozzo up a stepped mule track and along the Sentiero Azzurro above the clear Lago di Mergozzo, on the flank of the white-granite Montorfano, to the Romanesque church of San Giovanni and the belvedere over Lake Maggiore, and back the same way"
+    },
+    "laghi-ameno-anello-azzurro": {
+      "name": "Ameno Anello Azzurro, the mills of the Agogna",
+      "slug": "ameno-anello-azzurro-mills-of-the-agogna",
+      "gloss": "a loop in the hills above Lake Orta from Ameno, through the neo-Gothic park of Palazzo Tornielli, down to the old mills and farms of the Agogna valley and the hamlet of Pisogno, back past a Roman bridge and the farms of Pezzasco and up the old Santa Caterina mule track"
+    },
+    "malga-bissina-val-di-fumo": {
+      "name": "Val di Fumo: from the Malga Bissina dam to the Rifugio Val di Fumo",
+      "slug": "val-di-fumo-malga-bissina-rifugio",
+      "gloss": "a level gravel road along the Lago di Malga Bissina and a path beside the young Chiese river up the Val di Fumo to the Rifugio Val di Fumo, below the Carè Alto in the Adamello, and back the same way"
+    },
+    "mezzolombardo-giro-dei-ponti": {
+      "name": "Giro dei Ponti along the Noce",
+      "slug": "giro-dei-ponti-noce-mezzolombardo",
+      "gloss": "a flat paved loop along both banks of the Noce river between Mezzolombardo and Mezzocorona, from the Ponte della Fosina to the Ponte della Retta and back up the other bank, below the cliffs of the Piana Rotaliana"
+    },
+    "interlaken-sigriswil-blueme": {
+      "name": "Blueme lookout tower from Sigriswil",
+      "slug": "blueme-tower-from-sigriswil-and-back",
+      "gloss": "a walk from Sigriswil over the Panoramabrücke above the Gummischlucht gorge and up through the Aeschlen pastures and the Margelsattel to the wooden lookout tower on the Blueme, high above Lake Thun, and back the same way"
+    },
+    "interlaken-iseltwald-panorama": {
+      "name": "Iseltwald panorama loop",
+      "slug": "iseltwald-panorama-loop",
+      "gloss": "a loop from the village square of Iseltwald on Lake Brienz, along the shore by Schloss Seeburg and up through the woods and meadows of Hagweid and Bärlouena to the hamlet of Isch, and back down by Muoschbach, Fura and Sengg to the village"
+    },
+    "interlaken-iseltwald-muoschbachweg": {
+      "name": "Muoschbachweg from Iseltwald",
+      "slug": "muoschbachweg-iseltwald",
+      "gloss": "a short loop from the village square of Iseltwald up past the Mülibach waterfall to the hamlets of Fura and Muoschbach and the Louberli farm, and back down to the shore of Lake Brienz"
+    },
+    "interlaken-iseltwald-senggflueweg": {
+      "name": "Senggflueweg from Iseltwald",
+      "slug": "senggflueweg-iseltwald",
+      "gloss": "a short loop from the village square of Iseltwald up through the woods to the Senggflue lookout and its fire place above Lake Brienz, and back by Sengg, Fura and the Mülibach waterfall"
+    },
+    "ascona-locarno-arcegno-energy-places": {
+      "name": "Energy places of Arcegno",
+      "slug": "arcegno-energy-places-loop",
+      "gloss": "a short loop from the church of Arcegno above Losone along the old Strada dei Polacchi to the Pozz di Butt pond, the rocky top of the Barbescio hill and the Grotta dei Pagani, and back by the Bollettina Lunga pond"
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "name": "Treville loop, a balcony on the Alps",
+      "slug": "treville-loop-balcony-on-the-alps",
+      "gloss": "a loop through the vineyards, hazel groves and quiet valley floors of the Monferrato below Treville, past the 12th-century country church of San Quirico, up to the church of Sant’Ambrogio and its terrace looking over the UNESCO wine hills to the Alps"
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "name": "Cassinelle to Monte del Ratto",
+      "slug": "cassinelle-to-monte-del-ratto",
+      "gloss": "from the village square of Cassinelle in the Alto Monferrato down past the green serpentine rocks of the Pietre Verdi, up through the woods with views over Cassinelle and Bandita to the wooded top of Monte del Ratto, and back"
+    },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "name": "I Colli Pietrosi loop from Alfiano Natta",
+      "slug": "colli-pietrosi-loop-alfiano-natta",
+      "gloss": "a loop from the Piazza del Gatto in Alfiano Natta up to a panoramic terrace, between rock walls, broom and thyme past the old quarries of Alfiano and Cardona, to the hamlet of Cardona and back along a country lane lined with great hackberry trees"
     }
   }
 }

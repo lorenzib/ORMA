@@ -151,6 +151,7 @@
     ['Bosentino (Altopiano della Vigolana)', 46.0047, 11.2126, 'Altopiano della Vigolana', 'dolomites', 'trentino'],
     ['Mezzolombardo', 46.2100, 11.0908, 'Piana Rotaliana', 'dolomites', 'trentino'],
     ['Albiano', 46.1403, 11.1939, 'Val di Cembra', 'dolomites', 'trentino'],
+    ['Malga Bissina (Valdaone)', 46.0517, 10.5131, 'Giudicarie', 'dolomites', 'trentino'],
 
     // ---- Savoy ----
     ['Chamonix-Mont-Blanc', 45.9237, 6.8694, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],
@@ -373,6 +374,7 @@
     ['Lavertezzo', 46.2590, 8.8380, 'Valle Verzasca', 'switzerland', 'ticino'],
     ['Locarno', 46.1690, 8.7950, 'Locarno – Lake Maggiore', 'switzerland', 'ticino'],
     ['Ascona', 46.1570, 8.7710, 'Locarno – Lake Maggiore', 'switzerland', 'ticino'],
+    ['Arcegno', 46.1626, 8.7429, 'Locarno – Lake Maggiore', 'switzerland', 'ticino'],
     ['Intragna', 46.1770, 8.7000, 'Centovalli – Onsernone', 'switzerland', 'ticino'],
     ['Bellinzona', 46.1950, 9.0230, 'Bellinzona', 'switzerland', 'ticino'],
     ['Airolo', 46.5280, 8.6100, 'Leventina', 'switzerland', 'ticino'],
@@ -384,6 +386,8 @@
     ['Interlaken', 46.6863, 7.8632, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Leissigen', 46.6550, 7.7749, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Spiez', 46.6880, 7.6800, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Sigriswil', 46.7170, 7.7110, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Iseltwald', 46.7115, 7.9640, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Wimmis', 46.6757, 7.6358, 'Simmental – Diemtigtal', 'switzerland', 'bern'],
     ['Oey (Diemtigtal)', 46.6593, 7.5763, 'Simmental – Diemtigtal', 'switzerland', 'bern'],
     ['Zweisimmen', 46.5536, 7.3745, 'Saanenland – Upper Simmental', 'switzerland', 'bern'],
@@ -422,6 +426,10 @@
     ['Alpe Devero', 46.3080, 8.2560, 'Val Formazza – Antigorio', 'piedmont', 'verbano-cusio-ossola'],
     ['Formazza', 46.3760, 8.4260, 'Val Formazza – Antigorio', 'piedmont', 'verbano-cusio-ossola'],
     ['Santa Maria Maggiore', 46.1340, 8.4610, 'Valle Vigezzo', 'piedmont', 'verbano-cusio-ossola'],
+    // Lake Mergozzo and the hills above Lake Orta (Distretto Turistico dei Laghi
+    // walks, 2 Dec 2026; village centres from OSM).
+    ['Mergozzo', 45.9617, 8.4434, 'Lago di Mergozzo – Lake Maggiore', 'piedmont', 'verbano-cusio-ossola'],
+    ['Ameno', 45.7889, 8.4395, 'Lago d\'Orta', 'piedmont', 'novara'],
     ['Re / Valle Vigezzo', 46.1280, 8.5480, 'Valle Vigezzo', 'piedmont', 'verbano-cusio-ossola'],
     ['Macugnaga', 45.9690, 7.9660, 'Macugnaga – Valle Anzasca', 'piedmont', 'verbano-cusio-ossola'],
     ['Bannio Anzino', 46.0020, 8.1520, 'Macugnaga – Valle Anzasca', 'piedmont', 'verbano-cusio-ossola'],
@@ -523,9 +531,17 @@
     ['Colle di Velva', 44.2840, 9.5578, 'Val Petronio – Val di Vara', 'liguria', 'genova'],
     ['Casa del Romano (Antola)', 44.5911, 9.2038, 'Antola – Val Trebbia', 'liguria', 'genova'],
     ['Varigotti (Finale Ligure)', 44.1822, 8.4000, 'Finalese', 'liguria', 'savona'],
+    // The Monferrato Astigiano: the village of Rocchetta Tanaro, beside its
+    // natural park (Nominatim, 2 Dec 2026).
+    ['Rocchetta Tanaro', 44.8587, 8.3457, 'Monferrato Astigiano', 'piedmont', 'asti'],
     // The Piedmont side of the Ligurian Apennines: Volpara at the head of Val
     // Borbera, below Monte Giarolo (Albera Ligure, province of Alessandria).
     ['Volpara (Albera Ligure)', 44.7140, 9.1226, 'Val Borbera – Monte Giarolo', 'piedmont', 'alessandria'],
+    // The Monferrato wine hills (owner, 1 Dec 2026: in scope), Piedmont batch 10
+    // (2 Dec 2026): the walks' published starts.
+    ['Treville (Monferrato)', 45.0972, 8.3614, 'Monferrato Casalese', 'piedmont', 'alessandria'],
+    ['Alfiano Natta', 45.0496, 8.2063, 'Monferrato Casalese', 'piedmont', 'alessandria'],
+    ['Cassinelle', 44.6022, 8.5639, 'Alto Monferrato – Ovadese', 'piedmont', 'alessandria'],
     // The French Alps south of Savoy (#1235): Isère's massifs, the Hautes-Alpes,
     // the Ubaye and the Mercantour valleys. Village centres checked against
     // Nominatim on 4 Nov 2026.

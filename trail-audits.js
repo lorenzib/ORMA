@@ -84935,6 +84935,881 @@
       ],
       startPoint: { lat: 45.86563, lng: 10.806843, label: "The car park by the sports field in Biacesa, the published start" },
       desc: "A steep there-and-back walk from Biacesa in the Valle di Ledro up an old farm road to the little chapel of San Giovanni and the Bivacco Arcioni, with a view down on the village and across to Cima Capi. 4.7 km, about 2 h 30."
+    },
+    'monferrato-rocchetta-tanaro-parco': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont batch 11 (Monferrato Astigiano: Visit LMR)).
+      // Visit LMR, the Langhe Monferrato Roero tourism board, on its own website: “Parco naturale di Rocchetta Tanaro”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Rocchetta Tanaro (no police or animal regulation found online). About three quarters of the line is in the Parco naturale di Rocchetta Tanaro and ZSC IT1170001 (Regione Piemonte WFS); the Ente di gestione del Parco paleontologico astigiano allows dogs only on a lead. Roads: none on tertiary or bigger; 18% quiet asphalt lanes (through Sant’Emiliano, as the page says), the rest forest tracks and woodland path. OSM sac_scale: hiking or untagged only. A loop on the board’s own GPX, 0% walked twice; line 5.71 km against 6 km published. Between 122 m and 215 m (EU-DEM): a low wooded hill walk, good all winter as the board says. Photo: the park’s memorial apple orchard by the Casa Parco, Commons, 13 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sant’Emiliano car park – Rio Rabengo – crinale – Sant’Emiliano – Grande Faggio – Casa Parco (Rocchetta Tanaro, Monferrato Astigiano)",
+      distance: 5.71,
+      elevation: 200,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the central car park in the park, as Visit LMR describes and draws it in its GPX (6 km, 200 m up, 2 h 30).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the central car park on the road that crosses the park, with picnic tables and a fountain.",
+        "sequence": "Walk to the far end of the car park and take the lane going down on the right (green sign “Rio Rabengo – Fondovalle”): the wide track drops gently into the wood and becomes a path. At the ravine there is one clear junction: go right (sign “Rocchetta Tanaro 804B”) on a broad, level track beside a stream, often dry, as far as a barrier. Carry on a short way past it to a dirt road and go right (sign “204”). After about 800 m watch for a track on the right marked by an old wooden board: cross the stream on a footbridge and climb through thick wood. At the top of the climb go right, and right again at the next fork, still climbing, to the crest where several ways meet. Go left, dropping slightly, to the tarmac road and follow it right, on the grass verge where there is one, through the hamlet of Sant’Emiliano and on past the houses. Just after a lone farmhouse on the right, look left for a path marked by a wooden bar (if it is overgrown, take the parallel path a little further on, also marked by a bar: both meet). The path climbs, then drops steeply along the Sentiero Natura, no longer signed: keep right, downhill, at each fork. At the third fork a sign points to the park’s monumental beech, a two-hundred-year-old tree among the others, up on the left. Carry on to a wide dirt road at the lowest point of the walk and follow it right (sign “Casa Parco”). At a wooden board take the little road up on the right, then right again on the wider, cleaner way uphill (no-horses sign). It narrows to a path and comes out beside the park building with the hostel; go on to the dirt road, turn left and you are soon back at the car park.",
+        "switches": "Right down at the far end of the car park (Rio Rabengo – Fondovalle); right at the ravine junction (804B); past the barrier, right on the dirt road (204); after about 800 m right over the footbridge and up through the wood; right, right again, then left at the crest; right on the tarmac through Sant’Emiliano; left on the path after the lone farmhouse; keep right downhill on the Sentiero Natura, past the monumental beech; right on the wide dirt road (Casa Parco); right up the little road, right again on the wider way; past the Casa Parco, left on the dirt road to the car park.",
+        "sources": [
+          {
+            "label": "Visit LMR, Parco naturale di Rocchetta Tanaro (route description and GPX, visitlmr.it)",
+            "url": "https://www.visitlmr.it/it/itinerari/outdoor-e-natura/escursioni-in-famiglia/trekking/parco-naturale-di-rocchetta-tanaro",
+            "authority": "Ente Turismo Langhe Monferrato Roero",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The park’s memorial apple orchard near the Casa Parco, with the wooded hills of the Rocchetta Tanaro park behind (Ste.caneva on Wikimedia Commons, CC BY-SA 4.0), 29 July 2013, 13 m from the line.",
+        route: "Official 6 km loop in the Rocchetta Tanaro natural park, as Visit LMR (the Langhe Monferrato Roero tourism board) publishes it with its GPX (200 m up, 2 h 30); the stored line follows the board’s own GPX on OSM ways.",
+        routeNumbers: "From the central car park in the Rocchetta Tanaro park down the Rio Rabengo (804B, then 204), up to the crest, right through Sant’Emiliano and back down the Sentiero Natura past the monumental beech and the Casa Parco, as Visit LMR describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km loop, 200 m of climb, 2 h 30, from 220 m at the start to 140 m at the lowest point (Visit LMR). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit LMR, “Parco naturale di Rocchetta Tanaro” (visitlmr.it, with GPX)",
+          "About three quarters of the line is in the Parco naturale di Rocchetta Tanaro and its Natura 2000 site ZSC IT1170001 Rocchetta Tanaro (Regione Piemonte protected areas and ZSC layers, checked 2 Dec 2026). The managing body, the Ente di gestione del Parco paleontologico astigiano, allows dogs of any breed in its protected areas only on a lead (“E’ consentita l’introduzione di cani di qualsiasi razza, purché al guinzaglio”)",
+          "Commune: Rocchetta Tanaro (no police or animal regulation found online; the park rule above is the stricter one on the walk)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 62,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the Rocchetta Tanaro natural park, where dogs must be on a lead","Not every junction is signed and the signs are sparse, as the board warns: follow the directions and the line on the map","Avoid it after rain: some stretches turn into muddy streams, and the steep drop along the Sentiero Natura gets slippery","About a fifth of the walk is on a quiet tarmac road through Sant’Emiliano: keep your dog close and use the grass verge"],
+      terrainType: "Forest tracks, woodland paths and a quiet country road",
+      shadeDescription: "Mostly shaded: old oak and beech woods, with an open stretch on the road through Sant’Emiliano.",
+      terrainDescription: "A loop through the old woods of a small natural park in the Monferrato hills: down a stream ravine on broad tracks, up a steep woodland path to the ridge, along a quiet road through the hamlet of Sant’Emiliano, and back down the Sentiero Natura past a two-hundred-year-old monumental beech to the park house.",
+      waterDescription: "There is a fountain at the start car park. The streams are often dry: bring water and a bowl for your dog.",
+      dogNotes: "Dogs must be on a lead in the Rocchetta Tanaro park.",
+      tips: "Start at the central car park on the road through the park: about 6 km and 2 h 30, as Visit LMR lists. Good all year, also in winter when there is no snow; skip it after heavy rain.",
+      sourceLinks: [
+        { label: "Visit LMR: Parco naturale di Rocchetta Tanaro", url: "https://www.visitlmr.it/it/itinerari/outdoor-e-natura/escursioni-in-famiglia/trekking/parco-naturale-di-rocchetta-tanaro" },
+        { label: "Parco Paleontologico Astigiano, Come comportarsi nel Parco (dogs only on a lead)", url: "https://www.astipaleontologico.it/aree-protette/come-comportarsi-nel-parco/" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.857106, lng: 8.317866, label: "The central car park on the road through the park (Sant’Emiliano car park), the published start" },
+      desc: "A shady loop through the old oak and beech woods of the Rocchetta Tanaro natural park, down the Rio Rabengo ravine, up to the ridge above Sant’Emiliano and back past the park’s monumental beech. About 6 km and 200 m of climb, 2 h 30."
+    },
+    'laghi-mergozzo-montorfano': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont batch 12 (Lake Maggiore and Orta hills: Distretto Turistico dei Laghi)).
+      // the Distretto Turistico dei Laghi, the tourism board of Lake Maggiore, Lake Orta and the Ossola valleys, on its own website: “Percorso Slow Trek – Mergozzo/Montorfano”, drawn there and back on 61 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the board describes the walk out to Montorfano and back the same way.
+      // Commune: Mergozzo (no police or animal regulation found online: national rule). About two thirds of the line is in the ZPS IT1140013 Lago di Mergozzo e Mont’Orfano (Regione Piemonte WFS); no site-specific measures, and the regional Natura 2000 measures (DGR 55-7222/2023) set no rule on walking dogs: national rule. Roads: none on tertiary or bigger; 17% quiet lanes (Via Montorfano and the lane past the cemetery), the rest stepped mule track, paved path and track. OSM sac_scale: hiking or untagged only. The board publishes the walk one way (3 km, 150 m, 1 h) and says the return is the same way: there and back on the same path, 6.05 km on the line, climb and time measured by ORMA (EU-DEM 25 m: 224 m up and down, DIN 33466 about 2 h 05). Between 198 m and 338 m: good all winter, as the board says (“tutto l’anno”). Photo: the lakefront of Mergozzo at the start, Mapillary, 12 m from the line.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Mergozzo lungolago – Oratorio di Santa Elisabetta – Sentiero Azzurro – San Giovanni di Montorfano – belvedere (Mergozzo, Lago di Mergozzo)",
+      distance: 6.05,
+      elevation: 224,
+      hours: '2.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Distretto Turistico dei Laghi publishes this walk one way, from Mergozzo to Montorfano (3 km, 150 m, 1 h), and says the return is the same way. ORMA shows it there and back on the same path: 6.05 km on the line, with 224 m up and 224 m down and about 2 h 05, both measured by ORMA (EU-DEM 25 m, DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the lakefront of Mergozzo, by the benches and the old elm; there is parking along the SP54 and a railway station in the village.",
+        "sequence": "Facing the water, go right to Via Borzoni (brown sign “Sentiero Azzurro”), then straight away left and up the cobbled stairway. At the top go left along Via Maffioli to the Oratorio di Santa Elisabetta of 1623, with a fountain. Behind the oratory go briefly left on Via Nostrani, then right up Via Montorfano on wide, deep steps (signs “Sentiero Azzurro”). The way turns to tarmac between small villas, then to a dirt track with many waymarks; once it becomes a proper paved mule track between dry-stone walls there is no more doubt. After a climb, join a wider paved way and go left (signs), then left again, gently down, to a viewpoint over the Lago di Mergozzo with benches and fountains. The path runs along the north side of Montorfano, a single block of white granite, gently and almost always in sight of the lake. A steeper climb brings you to a tarmac road: go left, uphill, past the small cemetery to a car park, then follow the track on the right across the meadows to the Romanesque church of San Giovanni di Montorfano (fountain and tables). From the church climb between the houses of the hamlet to a passage lined with stones and bear left onto the grassy track up to the belvedere over Lake Maggiore. Come back the same way.",
+        "switches": "Right along the lake to Via Borzoni, then left up the stairway; left on Via Maffioli to Santa Elisabetta; briefly left on Via Nostrani, then right up Via Montorfano; left, and left again, on the paved mule track to the viewpoint over the Lago di Mergozzo; along the Sentiero Azzurro to the tarmac road; left past the cemetery, then right on the track to San Giovanni; up through the hamlet and left on the grassy track to the belvedere; back the same way.",
+        "sources": [
+          {
+            "label": "Distretto Turistico dei Laghi, Percorso Slow Trek – Mergozzo/Montorfano (route description and GPX, distrettolaghi.it)",
+            "url": "https://www.distrettolaghi.it/it/esperienze/outdoor-natura/trekking/percorso-slow-trek-mergozzo/montorfano",
+            "authority": "Distretto Turistico dei Laghi, Monti e Valli dell’Ossola",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The lakefront of Mergozzo where the walk starts, below the wooded slopes of the mountains (mapeadora on Mapillary, CC BY-SA 4.0), 4 August 2018, 12 m from the line.",
+        route: "Official walk from Mergozzo to Montorfano along the Sentiero Azzurro (3 km one way, 150 m, 1 h), as the Distretto Turistico dei Laghi publishes it with its GPX, walked there and back on the same path as the board describes; the stored line follows the board’s own GPX on OSM ways.",
+        routeNumbers: "From the lakefront of Mergozzo up Via Borzoni and Via Montorfano onto the Sentiero Azzurro, along the north side of Montorfano to the church of San Giovanni and the belvedere over Lake Maggiore, as the Distretto Turistico dei Laghi describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3 km, about 150 m up, 1 h, from 200 m at Mergozzo to 335 m at Montorfano (Distretto Turistico dei Laghi). There and back on the same path: 6.05 km on the line, 224 m up and 224 m down, about 2 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Distretto Turistico dei Laghi, “Percorso Slow Trek – Mergozzo/Montorfano” (distrettolaghi.it, with GPX)",
+          "About two thirds of the line is in the Natura 2000 site IT1140013 Lago di Mergozzo e Mont’Orfano (ZPS; Regione Piemonte WFS, checked 2 Dec 2026). No site-specific measures are published for it, and the regional conservation measures for every Natura 2000 site (DGR 55-7222 of 12 July 2023) regulate dog training and hunting with dogs but not walking with a dog, so the national rule applies",
+          "No dog rule found online for the Comune di Mergozzo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (61 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 69,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The way up from Mergozzo climbs long cobbled stairways and deep steps: take them slowly with older or short-legged dogs","There are a few short stretches of quiet tarmac lane, in the village, near the cemetery and in Montorfano: keep your dog close there"],
+      terrainType: "Stepped mule track, paved path and short quiet lanes",
+      shadeDescription: "Mostly shaded by chestnut woods and dry-stone walls on the Sentiero Azzurro; open at the lakefront and in the meadows of Montorfano.",
+      terrainDescription: "A short there-and-back walk from the lakefront of Mergozzo up old cobbled stairways and a paved mule track between dry-stone walls, along the wooded flank of the white-granite Montorfano high above the clear Lago di Mergozzo, to the Romanesque church of San Giovanni and a belvedere over Lake Maggiore.",
+      waterDescription: "Fountains in Mergozzo, at the Oratorio di Santa Elisabetta, at the viewpoint over the lake and at San Giovanni di Montorfano.",
+      dogNotes: "Keep your dog on a lead in the village and on the stairways; the lake path is shady and has fountains on the way.",
+      tips: "Start on the lakefront of Mergozzo: about 6 km there and back, 2 h. Good all year, as the board says; from the top you can also go down to the Verbania-Pallanza station and take the train back.",
+      sourceLinks: [
+        { label: "Distretto Turistico dei Laghi: Percorso Slow Trek – Mergozzo/Montorfano", url: "https://www.distrettolaghi.it/it/esperienze/outdoor-natura/trekking/percorso-slow-trek-mergozzo/montorfano" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 (DGR 55-7222/2023, amended text)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.960009, lng: 8.44875, label: "The lakefront (lungolago) of Mergozzo, the published start" },
+      desc: "From the lakefront of Mergozzo up cobbled stairways onto the Sentiero Azzurro, along the wooded flank of the white-granite Montorfano above the Lago di Mergozzo to the Romanesque church of San Giovanni and a belvedere over Lake Maggiore, and back the same way. About 6 km and 224 m of climb, 2 h."
+    },
+    'laghi-ameno-anello-azzurro': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont batch 12 (Lake Maggiore and Orta hills: Distretto Turistico dei Laghi)).
+      // the Distretto Turistico dei Laghi, the tourism board of Lake Maggiore, Lake Orta and the Ossola valleys, on its own website: “Percorsi “Il Quadrifoglio” di Ameno – Anello Azzurro”, drawn on 49 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Ameno and Miasino (no police or animal regulation found online for either: national rule). No park, reserve or Natura 2000 site on the line (Regione Piemonte WFS). Roads: 190 m on a tertiary road (Via Parrocchiale in Ameno, under 300 m); 47% quiet lanes (the Pezzasco lane, Via della Vittoria, Via Cavour and the village streets), under half the walk; the rest farm tracks, mule track and path. OSM sac_scale: untagged only. A loop on the board’s own GPX, 0% walked twice; line 6.19 km against 6.2 km published. Between 440 m and 541 m: good all winter. Photo: the church of San Gottardo in Pisogno, on the walk, Commons, 5 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ameno – Parco di Palazzo Tornielli – Molino di Mezzo – Pisogno – ponticello romano – Cascine Pezzasco – mulattiera di Santa Caterina (Ameno and Miasino, Lago d’Orta)",
+      distance: 6.19,
+      elevation: 154,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Ameno, as the Distretto Turistico dei Laghi describes and draws it in its GPX (6.2 km, 154 m up, 2 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Ameno, in the hills east of Lake Orta, by Palazzo Tornielli; follow the waymarks “2” or “AA” of the Anello Azzurro.",
+        "sequence": "From the centre of Ameno walk through the neo-Gothic park of Palazzo Tornielli and go down to the farmland of the Agogna valley floor. Follow the tracks north between old mills and farms, meadows and woods, past the Molino di Mezzo, to the hamlet of Pisogno (commune of Miasino) and its church of San Gottardo. Walk through the centre of Pisogno, then turn back south along the Agogna stream. Back in the commune of Ameno you pass a small Roman bridge; carry on between the farms of Pezzasco and finally climb back into the centre of Ameno on the old mule track of Santa Caterina.",
+        "switches": "Through the park of Palazzo Tornielli and down to the Agogna valley floor; north past the Molino di Mezzo to Pisogno; through Pisogno and back south along the Agogna; past the Roman bridge and through the farms of Pezzasco; up the Santa Caterina mule track to Ameno.",
+        "sources": [
+          {
+            "label": "Distretto Turistico dei Laghi, Percorsi “Il Quadrifoglio” di Ameno – Anello Azzurro (route description and GPX, distrettolaghi.it)",
+            "url": "https://www.distrettolaghi.it/it/esperienze/outdoor-natura/trekking/percorsi-il-quadrifoglio-di-ameno-anello-azzurro",
+            "authority": "Distretto Turistico dei Laghi, Monti e Valli dell’Ossola",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The church of San Gottardo in the hamlet of Pisogno, halfway round the loop (Francoerbi on Wikimedia Commons, CC BY-SA 4.0), 27 May 2012, 5 m from the line.",
+        route: "Official 6.2 km Anello Azzurro (waymarks 2 or AA) from Ameno, one of the four loops of “Il Quadrifoglio di Ameno”, as the Distretto Turistico dei Laghi publishes it with its GPX (154 m up, 2 h); the stored line follows the board’s own GPX on OSM ways.",
+        routeNumbers: "From the centre of Ameno through the park of Palazzo Tornielli, north along the Agogna past the Molino di Mezzo to Pisogno, back south past the Roman bridge and the farms of Pezzasco and up the Santa Caterina mule track, on the Anello Azzurro waymarks (2 or AA), as the Distretto Turistico dei Laghi describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.2 km loop, 154 m up, 2 h, highest point 538 m (Distretto Turistico dei Laghi, Il Quadrifoglio di Ameno, Anello Azzurro). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Distretto Turistico dei Laghi, “Percorsi “Il Quadrifoglio” di Ameno – Anello Azzurro” (distrettolaghi.it, with GPX)",
+          "No dog rule found online for the Comune di Ameno and the Comune di Miasino, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC, ZPS and SIR layers, checked 2 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (49 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Almost half of the walk is on quiet tarmac lanes, in Ameno, Pisogno and through the farms of Pezzasco, with a short stretch on the road in Ameno: keep your dog close there","The loop passes farms and pastures: keep your dog close near livestock"],
+      terrainType: "Farm tracks, an old mule track and quiet country lanes",
+      shadeDescription: "Mostly open, across fields and pastures; some shade in the woods along the Agogna and on the Santa Caterina mule track.",
+      terrainDescription: "A gentle loop in the green hills above Lake Orta, from the village of Ameno through the neo-Gothic park of Palazzo Tornielli down to the farmland of the Agogna valley, past old water mills and farms to the hamlet of Pisogno, and back past a small Roman bridge and the farms of Pezzasco on an old mule track.",
+      waterDescription: "The page lists no water on the way; Ameno and Pisogno have village fountains. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the village lanes and near the farms and pastures.",
+      tips: "Start in the centre of Ameno and follow the Anello Azzurro waymarks (2 or AA): about 6 km and 2 h. Good all year, a gentle walk in the hills above Lake Orta.",
+      sourceLinks: [
+        { label: "Distretto Turistico dei Laghi: Percorsi “Il Quadrifoglio” di Ameno – Anello Azzurro", url: "https://www.distrettolaghi.it/it/esperienze/outdoor-natura/trekking/percorsi-il-quadrifoglio-di-ameno-anello-azzurro" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.788957, lng: 8.439525, label: "The centre of Ameno, by Palazzo Tornielli, the published start" },
+      desc: "A gentle loop from Ameno in the hills above Lake Orta, through the park of Palazzo Tornielli, down past the old mills and farms of the Agogna valley to the hamlet of Pisogno and back past a Roman bridge and the farms of Pezzasco. About 6 km and 154 m of climb, 2 h."
+    },
+    'malga-bissina-val-di-fumo': {
+      // Hand audit: 2 December 2026, verified on arrival (Trentino batch 7, board walks on Outdooractive).
+      // Madonna di Campiglio APT on Outdooractive: “Trekking in val di Fumo: diga di Malga Bissina - Rifugio Val di Fumo”, drawn there and back on 55 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes to the Rifugio Val di Fumo and back, and its 12.0 km already includes the return (“Si ritorna lungo il tragitto di andata”; no doubling). The page also offers the path on the other bank of the Chiese for the return: not built. Park: Parco Naturale Adamello Brenta (Norme di attuazione del Piano del Parco, Art. 28 c.6 c: dogs always on a lead anywhere in the park); Natura 2000 ZSC IT3120175 Adamello and ZPS IT3120158 Adamello Presanella. Commune: Valdaone (no regulation of its own online; the former Comune di Daone’s 2001 animal regulation, Art. 9, asks for a lead only in the village). Roads: none on the line (the service road along the lake is a gravel track; one 110 m stretch of the dam road at the start; lanes 0%). Grade Media; OSM marks about 2 km of path mountain_hiking (T2): caution line. High point 1,885 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% and 98%.
+      area: "Malga Bissina – Val di Fumo (Valdaone, Adamello)",
+      distance: 12,
+      elevation: 160,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as Madonna di Campiglio APT draws it: along the lake and up the valley to the Rifugio Val di Fumo and back (12.0 km in all, 3:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Daone in the Valli Giudicarie drive up the Val di Daone to the car park (1,800 m) above the Malga Bissina dam.",
+        "sequence": "From the car park walk down to the first hairpin of the access road and turn left at the SAT 240 sign on a path that cuts a corner. It drops to the road from the dam turning area to the Malga Breguzzo. Follow this long road beside the big Lago di Malga Bissina: it is almost level to the end of the lake, with a gentle climb just before the Malga Breguzzo (1,826 m). From the malga take the path on the left, which follows the Chiese river up the valley, up and down and on the level, to the foot of the Rifugio Val di Fumo, visible from halfway. A last short climb leads to the hut at 1,887 m. Come back the same way.",
+        "switches": "The SAT 240 path from the first hairpin below the car park; the road beside the Lago di Malga Bissina; the Malga Breguzzo; the path along the Chiese; the short climb to the Rifugio Val di Fumo; back the same way.",
+        "sources": [
+          {
+            "label": "Madonna di Campiglio APT, Trekking in val di Fumo: diga di Malga Bissina - Rifugio Val di Fumo (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/2808334",
+            "authority": "Madonna di Campiglio Azienda per il Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Val di Fumo meadows below the Carè Alto, beside the path (NadiaZig on Wikimedia Commons, CC BY-SA 4.0), 16 June 2018, 16 m from the line.",
+        route: "Official one-way walk of 12 km from The car park above the Malga Bissina dam, as Madonna di Campiglio APT on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 55 OSM ways along the published line out and back, 12.1 km, with 100% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "SAT 240 from the Malga Bissina car park along the lake to the Malga Breguzzo and up the Val di Fumo beside the Chiese to the Rifugio Val di Fumo, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 6.1 (OSM nodes 5000770906).",
+        elevation: "Official: 12.0 km there and back, 160 m up and down, 3:45 h, Media, between 1,798 m and 1,885 m (Madonna di Campiglio APT on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Madonna di Campiglio APT, “Trekking in val di Fumo: diga di Malga Bissina - Rifugio Val di Fumo” (Outdooractive tour 2808334, with figures, directions and line)",
+          "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (Variante 2018, Giunta provinciale deliberation 2029 of 13 December 2019), Art. 28 c.6 c: dogs must always be kept on a lead in the park",
+          "Comune di Valdaone: no police or animal regulation is published online; the former Comune di Daone’s Regolamento per la detenzione e circolazione di animali (DCC 29 of 10 May 2001), Art. 9, asks for a lead only in the village",
+          "OpenStreetMap ways along the board’s line (55 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Madonna di Campiglio APT grades the walk Media, and parts of the path up the valley are a mountain path (T2): wear proper shoes and take it slowly with your dog","The path follows the Chiese, a cold, fast mountain river: keep your dog on its lead and out of the water"],
+      terrainType: "Gravel road beside the lake and valley path",
+      shadeDescription: "Mostly open: the lakeside road and the valley floor have few trees; short wooded stretches on the path.",
+      terrainDescription: "A high-level walk in the Adamello part of the Parco Naturale Adamello Brenta. A nearly level gravel road follows the whole length of the big Lago di Malga Bissina, then a path climbs gently up the Val di Fumo beside the young Chiese river, through meadows and sparse larches, to the Rifugio Val di Fumo. The snowy Carè Alto and the Adamello glaciers close the valley.",
+      waterDescription: "The Chiese runs beside the path up the Val di Fumo, with a waterfall near the Malga Breguzzo; OSM maps no drinking fountain. The Rifugio Val di Fumo is the place to stop. Bring water and a bowl for your dog, and keep it out of the fast water.",
+      dogNotes: "Keep your dog on a lead all the way: the Parco Naturale Adamello Brenta requires dogs on a lead at all times anywhere in the park.",
+      tips: "Park above the Malga Bissina dam: 12 km there and back with 160 m of climb, about 3 h 45. The road to Malga Bissina and the Rifugio Val di Fumo are open in summer only; check before you go. The lakeside road is long and open: avoid the hottest hours.",
+      sourceLinks: [
+        { label: "Madonna di Campiglio APT, Trekking in val di Fumo: diga di Malga Bissina - Rifugio Val di Fumo (Outdooractive)", url: "https://www.outdooractive.com/it/r/2808334" },
+        { label: "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (PDF), Art. 28", url: "https://www.pnab.it/getFile?type=allegato&id=2464&code=e2d7b13498a021db381eaf04ded24d58" },
+        { label: "Parco Naturale Adamello Brenta, rules on wildlife and dogs", url: "https://www.pnab.it/it/ente/regolamento-fauna" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.051675, lng: 10.513595, label: "The car park above the Malga Bissina dam, the published start" },
+      desc: "A high valley walk in the Adamello Brenta park from the Malga Bissina dam along the lake and up the Val di Fumo beside the Chiese to the Rifugio Val di Fumo, and back the same way. 12 km, about 3 h 45."
+    },
+    'mezzolombardo-giro-dei-ponti': {
+      // Hand audit: 2 December 2026, verified on arrival (Trentino batch 7, board walks on Outdooractive).
+      // Visit Paganella on Outdooractive: “Giro dei Ponti”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Mezzolombardo on the right bank (no police or animal regulation with a dog rule is published online) and Mezzocorona on the left bank (Regolamento di polizia rurale, Art. 20: dogs must not be left to roam in other people’s fields; no lead rule). Protected: the Noce river park (parco fluviale) along the banks; no dog rule found. Roads: the cycle path on the embankments (asphalt 98%, lanes 1%); the crossing of the Ponte della Retta runs beside the SS43 for about 90 m: hazard line. Grade Facile, flat. High point 225 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ponte della Fosina – Ponte della Retta (Piana Rotaliana)",
+      distance: 3,
+      elevation: 10,
+      hours: '0.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as Visit Paganella draws it: down one bank of the Noce and back up the other (3.0 km, 0:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Ponte della Fosina, the bridge over the Noce between Mezzolombardo and Mezzocorona in the Piana Rotaliana.",
+        "sequence": "Walk along the right bank of the Noce, on the Mezzolombardo side, to the Ponte della Retta. Cross the bridge and come back upstream along the Mezzocorona bank to the Ponte della Fosina.",
+        "switches": "Downstream on the Mezzolombardo bank from the Ponte della Fosina; across the Ponte della Retta; upstream on the Mezzocorona bank back to the start.",
+        "sources": [
+          {
+            "label": "Visit Paganella, Giro dei Ponti (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/806441657",
+            "authority": "Visit Paganella",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Noce near Mezzolombardo, beside the walk (Haneburger on Wikimedia Commons, Public domain), 14 April 2010, 22 m from the line.",
+        route: "Official loop of 3 km from The Ponte della Fosina on the Noce, as Visit Paganella on Outdooractive publishes it; the stored line is drawn on 22 OSM ways along the published line, 3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Ponte della Fosina, down the right bank of the Noce to the Ponte della Retta and back up the left bank, on the Valle dell’Adige cycle path (Rotaliana branch).",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.3 (OSM nodes 1550658887, 2444602971).",
+        elevation: "Official: 3.0 km loop, 10 m up and 11 m down, 0:45 h, Facile (Visit Paganella on Outdooractive). High point 225 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit Paganella, “Giro dei Ponti” (Outdooractive tour 806441657, with figures, directions and line)",
+          "Comune di Mezzolombardo: no police or animal regulation with a dog rule is published online",
+          "Comune di Mezzocorona, Regolamento di polizia rurale, Art. 20: animals such as dogs must not be left to roam in other people’s fields; no lead rule",
+          "Noce river park (parco fluviale): no dog rule found",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The path is a busy cycle path: keep your dog on a short lead and to the side when bikes pass","The crossing of the Ponte della Retta runs beside the SS43 for about 90 m: keep your dog close on the bridge","The Noce is fast and cold: keep your dog out of the water"],
+      terrainType: "Paved cycle path on the river embankments",
+      shadeDescription: "Almost no shade: the embankments are open.",
+      terrainDescription: "A short, flat stroll in the Piana Rotaliana, the wine plain of the Teroldego, along both banks of the Noce between Mezzolombardo and Mezzocorona. It follows the paved cycle path on the embankments from one bridge to the next and back, with views of the limestone cliffs above Mezzocorona and the vineyards of the plain.",
+      waterDescription: "OSM maps a drinking fountain on the path at about km 0.3 and another near the start. The Noce runs beside the whole walk, but it is fast and cold. Bring a bowl for your dog.",
+      dogNotes: "The path is shared with cyclists: keep your dog on a short lead and to the side when bikes pass.",
+      tips: "Start at the Ponte della Fosina: 3 km round, flat and paved, about 45 minutes. Good all year, and pleasant on sunny winter days; in summer go early, as there is no shade. Visit Paganella suggests pairing it with a visit to a Teroldego winery in Mezzocorona or Mezzolombardo.",
+      sourceLinks: [
+        { label: "Visit Paganella, Giro dei Ponti (Outdooractive)", url: "https://www.outdooractive.com/it/r/806441657" },
+        { label: "Comune di Mezzocorona, Regolamento di polizia rurale (PDF), Art. 20", url: "https://www.comune.mezzocorona.tn.it/content/download/1202/23823/file/regolamento+polizia+rurale.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.219165, lng: 11.102606, label: "The Ponte della Fosina on the Noce, the published start" },
+      desc: "A short, flat loop on the paved cycle path along both banks of the Noce between Mezzolombardo and Mezzocorona, from the Ponte della Fosina to the Ponte della Retta and back. 3 km, about 45 minutes."
+    },
+    'interlaken-sigriswil-blueme': {
+      // Hand audit: 2 December 2026, verified on arrival (Interlaken + Locarno batch 1, walks from Interlaken Tourismus and Ascona-Locarno Tourism on Outdooractive).
+      // Interlaken Tourismus on Outdooractive: “Escursione di piacere alla torre panoramica Blueme”, drawn there and back on 51 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Sigriswil. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Published one way (6.4 km) up to the Blueme tower; the author’s tip gives a path down to Schwanden and its bus, so the walk is a bus-return one way, walked there and back on the same path (owner, 1 Dec 2026). Roads: the Emmitweg (unclassified, asphalt) 1 km each way and 300 m of service lanes, 20% of the line; two crossings of the Aeschlenstrasse and the Ringoldswilstrasse (tertiary, 40 m each). The rest is farm track and path. No T2 (OSM). Climb is the board’s up plus down; time measured by ORMA (EU-DEM 25 m, DIN 33466). Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7); Sigriswil has no rule of its own online.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sigriswil (Raft car park) – Panoramabrücke – Aeschlen – Aeschlenallmend – Margelsattel – Tschingelallmi – Blueme lookout tower (Sigriswil)",
+      distance: 12.8,
+      elevation: 635,
+      hours: '5.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Interlaken Tourismus publishes this walk one way, from Sigriswil up to the Blueme tower (6.4 km, 618 m up, 17 m down, 2:27 h), with a path on down to the bus in Schwanden. ORMA walks it there and back on the same path: 12.8 km with 635 m of climb. The time, about 5 h 50, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Raft car park in Sigriswil, five minutes on from the Sigriswil Dorf bus stop, the board’s start.",
+        "sequence": "Cross the Panoramabrücke, the long suspension bridge over the Gummischlucht gorge, to Aeschlen. Follow the Emmitweg lane up past the farms, then the Holzgasse farm track to the Aeschlenallmend pastures. Farm tracks and a forest path climb on by Äbes Moos and Margel to the Margelsattel saddle, then across the Tschingelallmi to the Schwendiblueme and the wooden lookout tower on the Blueme, with a fire place and picnic tables. Come back the same way to Sigriswil.",
+        "switches": "Panoramabrücke over the Gummischlucht; Emmitweg up through Aeschlen; Holzgasse to the Aeschlenallmend; tracks by Äbes Moos and Margel to the Margelsattel; Tschingelallmi to the Blueme tower, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Escursione di piacere alla torre panoramica Blueme",
+            "url": "https://www.outdooractive.com/it/r/36195388",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Panoramabrücke over the Gummischlucht at Sigriswil (Theo Lauber on Wikimedia Commons, CC BY 3.0), 14 October 2012, 2 m from the line.",
+        route: "Official 6.4 km one way from the Raft car park in Sigriswil over the Panoramabrücke, through Aeschlen and over the Margelsattel to the Blueme lookout tower, as Interlaken Tourismus publishes it on Outdooractive (618 m up, 17 m down, 2:27 h); ORMA walks it there and back on the same path, 12.8 km with 635 m of climb, on the board’s own line.",
+        routeNumbers: "From the Raft car park in Sigriswil, the yellow-signed paths over the Panoramabrücke, through Aeschlen and over the Margelsattel to the Blueme lookout tower, as Interlaken Tourismus describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.4 km, 618 m up and 17 m down, 2:27 h, Facile (Interlaken Tourismus, Outdooractive 36195388). There and back on the same path: 12.8 km with 635 m of climb, between 774 m and 1,392 m; about 5 h 50 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Escursione di piacere alla torre panoramica Blueme”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Sigriswil publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (51 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Panoramabrücke has a see-through metal deck high over the gorge: some dogs balk at it, so give yours time and keep it on a short lead","Cows graze the Aeschlenallmend and the Tschingelallmi in summer: lead short near the herd, go round it, and let go of the lead if the cows come at you"],
+      terrainType: "A suspension bridge, a quiet asphalt lane, farm tracks and forest paths",
+      shadeDescription: "About half in shade, in the woods between Margel and the Blueme; the Aeschlen lane and the Aeschlenallmend pastures are open.",
+      terrainDescription: "A steady climb from Sigriswil above Lake Thun: over the 340 m Panoramabrücke across the Gummischlucht gorge, up through the farming hamlet of Aeschlen and its common pastures, over the Margelsattel saddle and on to the Blueme, a wooded hilltop with a wooden lookout tower and a wide view over Lake Thun and the Bernese Alps.",
+      waterDescription: "Drinking-water fountains in Sigriswil at the start and in Aeschlen, about 0.8 km out; nothing further up. Carry water for your dog for the climb to the tower and back.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7). The Panoramabrücke is open to dogs.",
+      tips: "Start at the Raft car park in Sigriswil: 12.8 km there and back with 635 m of climb, about 5 h 50 by ORMA’s estimate. The Panoramabrücke charges a crossing fee for adults. For a shorter day, take the path from the tower down to Schwanden (about 45 min, by the board) and the bus back to Sigriswil.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Escursione di piacere alla torre panoramica Blueme", url: "https://www.outdooractive.com/it/r/36195388" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.71778, lng: 7.709083, label: "The Raft car park in Sigriswil, by the Panoramabrücke, the published start" },
+      desc: "From Sigriswil over the Panoramabrücke and up through the Aeschlen pastures to the wooden lookout tower on the Blueme, high above Lake Thun, and back the same way: about 12.8 km, 5 h 50."
+    },
+    'interlaken-iseltwald-panorama': {
+      // Hand audit: 2 December 2026, verified on arrival (Interlaken + Locarno batch 1, walks from Interlaken Tourismus and Ascona-Locarno Tourism on Outdooractive).
+      // Interlaken Tourismus on Outdooractive: “Percorso panoramico Iseltwald”, drawn on 44 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Iseltwald. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: village and farm lanes (residential, unclassified, service) 5.1 km, 44% of the line, under half (hamlet lanes rule); it passes under the A8 twice (30 m within 6 m, no walking on it). The rest is farm track and path. No T2 (OSM). Signed in the village as route 4, green. Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7); Iseltwald has no rule of its own online.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Iseltwald village square – Schoren – Brand – Hagweid – Bärlouena – Isch – Muoschbach – Fura – Sengg – Iseltwald (Iseltwald)",
+      distance: 11.4,
+      elevation: 353,
+      hours: '3.42',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Iseltwald village square along the lake, up over Hagweid, Bärlouena and Isch and back by Muoschbach and Sengg, as the board describes and draws it (11.5 km, 353 m of climb, 3:25 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the village square of Iseltwald (bus 103 from Interlaken Ost to Iseltwald Dorf), the board’s start, and follow the green signs for route 4, «Panoramaweg».",
+        "sequence": "Walk west along the lake on the Schoren lane, past the hotels and the lido, with Schloss Seeburg on its little peninsula. Leave the shore on a farm lane that climbs under the motorway to Brand, then follow farm tracks and paths through the woods and meadows of Büel, Hagweid, Hag and Bärlouena, high above the lake. Carry on by Obere Hagweid and Geeren to the hamlet of Isch, and drop on quiet lanes by Twerweg and Muoschbach to Fura and Sengg. A forest path leads down by Blatteschopf and Müligrund to the Glashütte lane and the square.",
+        "switches": "Schoren lane west along the lake; farm lane up to Brand; tracks by Hagweid and Bärlouena; Obere Hagweid and Geeren to Isch; lanes by Twerweg and Muoschbach to Fura and Sengg; forest path by Blatteschopf and Müligrund; Glashütte lane back to the square.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Percorso panoramico Iseltwald",
+            "url": "https://www.outdooractive.com/it/r/66883754",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Schloss Seeburg on Lake Brienz, from the shore lane in Iseltwald (qwesy qwesy on Wikimedia Commons, CC BY 3.0), 24 May 2015, 6 m from the line.",
+        route: "Official loop of 11.5 km from The village square of Iseltwald, by the post bus stop, as Interlaken Tourismus on Outdooractive publishes it; the stored line is drawn on 44 OSM ways along the published line, 11.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Iseltwald village square, the green-signed local route 4, «Panoramaweg», west along the lake by Schoren, up to Brand, Hagweid, Bärlouena and Isch, and back down by Muoschbach, Fura and Sengg to the square, as Interlaken Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.5 km loop, 353 m up and down, 3:25 h, Media (Interlaken Tourismus, Outdooractive 66883754). The stored line follows the board’s own line, between 562 m and 912 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Percorso panoramico Iseltwald”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Iseltwald publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (44 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first stretch follows the village lanes along the lake, busy with visitors in summer: keep your dog close there","Cows graze the Hagweid and Bärlouena meadows in summer: lead short near the herd and go round it calmly"],
+      terrainType: "Village and farm lanes, farm tracks and forest paths",
+      shadeDescription: "About half in shade, in the woods above the lake; the lakeside lanes and the meadows round Isch are open.",
+      terrainDescription: "A panoramic loop above Lake Brienz from the old fishing village of Iseltwald, with its castle on a wooded point. Farm tracks and woodland paths climb to the scattered farms of Hagweid and Bärlouena, with views across the turquoise lake to the Brienzer Rothorn, before quiet lanes bring you down past the hamlets of Isch, Muoschbach and Sengg.",
+      waterDescription: "Fountains in Iseltwald at the start and the end, and two more by Fura and Sengg, about 9.7 and 10 km round. Little water in between: carry some for your dog.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start on the Iseltwald village square: an 11.5 km loop with 353 m of climb, 3:25 h as the board lists. Follow the green route 4 signs. In summer the lakeside lanes in the village are busy; go early.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Percorso panoramico Iseltwald", url: "https://www.outdooractive.com/it/r/66883754" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.711544, lng: 7.964479, label: "The village square of Iseltwald, by the post bus stop, the published start" },
+      desc: "A panoramic loop from Iseltwald on Lake Brienz, past Schloss Seeburg and up through the woods and meadows of Hagweid and Bärlouena to Isch, and back by Muoschbach and Sengg: 11.5 km, 3:25 h."
+    },
+    'interlaken-iseltwald-muoschbachweg': {
+      // Hand audit: 2 December 2026, verified on arrival (Interlaken + Locarno batch 1, walks from Interlaken Tourismus and Ascona-Locarno Tourism on Outdooractive).
+      // Interlaken Tourismus on Outdooractive: “Muoschbachweg”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Iseltwald. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: village and farm lanes 1.7 km, 35% of the line, under half (hamlet lanes rule); it passes under the A8 (20 m within 6 m, no walking on it). The rest is path and track. No T2 (OSM). Signed in the village as route 1, purple. Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7); Iseltwald has no rule of its own online.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Iseltwald village square – Tenn – Mülibach waterfall – Müli – Fura – Muoschbach – Louberli farm – Schoren – Iseltwald (Iseltwald)",
+      distance: 5,
+      elevation: 312,
+      hours: '1.83',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Iseltwald village square by the Mülibach waterfall, Fura and Muoschbach, as the board describes and draws it (4.9 km, 312 m of climb, 1:50 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the village square of Iseltwald (bus 103 from Interlaken Ost to Iseltwald Dorf), the board’s start, and follow the purple signs for route 1, «Muoschbachweg».",
+        "sequence": "Walk up the Schönbühl and Tenn lanes out of the village, and take the path into the woods to the Mülibach waterfall. Climb on by the Müli to the open meadows and the hamlet of Fura, then follow the quiet farm lane and the path along the slope to Muoschbach. The way turns back by the Louberli farm, a sanctuary for retired farm animals, and a forest path drops to the Gässli and the lakeside lanes Schoren and Mätteli back to the square.",
+        "switches": "Schönbühl and Tenn lanes up; path to the Mülibach waterfall; Müli and Fura; lane and path to Muoschbach; back by the Louberli farm; forest path down to the Gässli; Schoren and Mätteli lanes along the lake to the square.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Muoschbachweg",
+            "url": "https://www.outdooractive.com/it/r/802741958",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Lake Brienz from the shore at Iseltwald (Patrick Nouhailler on Wikimedia Commons, CC BY-SA 3.0), 25 October 2015, 9 m from the line.",
+        route: "Official loop of 4.9 km from The village square of Iseltwald, by the post bus stop, as Interlaken Tourismus on Outdooractive publishes it; the stored line is drawn on 41 OSM ways along the published line, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Iseltwald village square, the purple-signed local route 1, «Muoschbachweg», up past the Mülibach waterfall to Fura and Muoschbach, and back by the Louberli farm and the lakeside lanes to the square, as Interlaken Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.9 km loop, 312 m up and down, 1:50 h, Facile (Interlaken Tourismus, Outdooractive 802741958). The stored line follows the board’s own line, between 562 m and 875 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Muoschbachweg”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Iseltwald publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path by the Mülibach waterfall is wet and slippery: keep your dog close and out of the stream","The walk ends on the village lanes along the lake, busy with visitors in summer: keep your dog close there"],
+      terrainType: "Village and farm lanes, forest paths and a short farm track",
+      shadeDescription: "Mostly in shade: three quarters of the way runs through the woods above Iseltwald; the meadows at Fura are open.",
+      terrainDescription: "A short, shady loop above Iseltwald: up through the woods to the Mülibach waterfall, out over the meadows of Fura with views over Lake Brienz, along the slope to the hamlet of Muoschbach and back by the Louberli farm, where rescued farm animals live out their lives.",
+      waterDescription: "Fountains in Iseltwald at the start and the end. The Mülibach and the Muoschbach cross the path, but carry water for your dog all the same.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start on the Iseltwald village square: a 4.9 km loop with 312 m of climb, 1:50 h as the board lists. Follow the purple route 1 signs. The Louberli farm keeps its own opening hours.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Muoschbachweg", url: "https://www.outdooractive.com/it/r/802741958" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.711917, lng: 7.963931, label: "The village square of Iseltwald, by the post bus stop, the published start" },
+      desc: "A short loop from Iseltwald up past the Mülibach waterfall to the hamlets of Fura and Muoschbach and back by the Louberli farm to Lake Brienz: 4.9 km, 1:50 h."
+    },
+    'interlaken-iseltwald-senggflueweg': {
+      // Hand audit: 2 December 2026, verified on arrival (Interlaken + Locarno batch 1, walks from Interlaken Tourismus and Ascona-Locarno Tourism on Outdooractive).
+      // Interlaken Tourismus on Outdooractive: “Senggflueweg”, drawn on 40 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Iseltwald. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: village and farm lanes 1.4 km, 30% of the line, under half (hamlet lanes rule); it passes under the A8 (40 m within 6 m, no walking on it). The rest is path and track. No T2 (OSM). The board’s own line makes a side trip up to the Senggflue lookout and back (319 m). Signed in the village as route 2, yellow. Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7); Iseltwald has no rule of its own online.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Iseltwald village square – Glashütte – Müligrund – Blatteschopf – Senggflue lookout – Sengg – Fura – Mülibach waterfall – Iseltwald (Iseltwald)",
+      distance: 4.7,
+      elevation: 170,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Iseltwald village square up to the Senggflue lookout and back by Fura and the Mülibach waterfall, as the board describes and draws it (4.8 km, 170 m up, 195 m down, 2:00 h); the short path up to the lookout is walked there and back, as the board’s own line does.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the village square of Iseltwald (bus 103 from Interlaken Ost to Iseltwald Dorf), the board’s start, and follow the yellow signs for route 2, «Senggflueweg».",
+        "sequence": "Walk up the Schönbühl lane and take the path to the Glashütte lane, then the forest path up by Müligrund and Blatteschopf, with a short flight of steps. Cross the Sengg lane and take the path up to the Senggflue, a rocky lookout over Lake Brienz with a fire place and benches, and come back the same few hundred metres to the lane. Follow the Senegg and Fuhren lanes to Fura, then the path down past the Müli to the Mülibach waterfall, and the forest path to the Gässli and the lakeside lanes Schoren and Mätteli back to the square.",
+        "switches": "Schönbühl lane; path to the Glashütte lane; forest path by Müligrund and Blatteschopf; Sengg lane; path up to the Senggflue lookout and back; Senegg and Fuhren lanes to Fura; path down to the Mülibach waterfall; Gässli; Schoren and Mätteli lanes to the square.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Senggflueweg",
+            "url": "https://www.outdooractive.com/it/r/802742046",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Wooden chalets in Iseltwald, on the way up to the woods (Patrick Nouhailler on Wikimedia Commons, CC BY-SA 3.0), 25 October 2015, 9 m from the line.",
+        route: "Official loop of 4.8 km from The village square of Iseltwald, by the post bus stop, as Interlaken Tourismus on Outdooractive publishes it; the stored line is drawn on 40 OSM ways along the published line, 4.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Iseltwald village square, the yellow-signed local route 2, «Senggflueweg», up through the woods by Müligrund to the Senggflue lookout, then by Sengg and Fura down past the Mülibach waterfall to the square, as Interlaken Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.8 km loop, 170 m up and 195 m down, 2:00 h, Facile (Interlaken Tourismus, Outdooractive 802742046). The stored line follows the board’s own line, between 562 m and 726 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Senggflueweg”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Iseltwald publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (40 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The Senggflue lookout is a rocky edge above the lake: keep your dog on a short lead there","The path by the Mülibach waterfall is wet and slippery: keep your dog close and out of the stream"],
+      terrainType: "Village and farm lanes, forest paths and a few steps",
+      shadeDescription: "About half in shade, in the woods below the Senggflue and by the Mülibach; the lanes at Sengg and Fura are open.",
+      terrainDescription: "A short loop above Iseltwald, the easiest of the village’s three signed walks: through the woods to the Senggflue, a rocky lookout with a fire place and a wide view over Lake Brienz, across the meadows of Sengg and Fura and down past the Mülibach waterfall to the lake.",
+      waterDescription: "Fountains in Iseltwald at the start and the end, and at Sengg and Fura, about 2.2 and 2.5 km round.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start on the Iseltwald village square: a 4.8 km loop with 170 m of climb, 2 h as the board lists. Follow the yellow route 2 signs. The fire place at the Senggflue is good for a picnic; it stays low enough to walk in most winters.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Senggflueweg", url: "https://www.outdooractive.com/it/r/802742046" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.81,"note":"Up the path to the Senggflue lookout and fire place and back down to the Sengg lane, as the board’s own line goes (“Grillstelle und Aussichtspunkt Senggflue”)."}],
+      startPoint: { lat: 46.711541, lng: 7.964288, label: "The village square of Iseltwald, by the post bus stop, the published start" },
+      desc: "A short loop from Iseltwald through the woods to the Senggflue lookout over Lake Brienz and back by Fura and the Mülibach waterfall: 4.8 km, 2 h."
+    },
+    'ascona-locarno-arcegno-energy-places': {
+      // Hand audit: 2 December 2026, verified on arrival (Interlaken + Locarno batch 1, walks from Interlaken Tourismus and Ascona-Locarno Tourism on Outdooractive).
+      // Ascona-Locarno Tourism on Outdooractive: “I luoghi energetici di Arcegno”, drawn on 36 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Losone (Arcegno). The line crosses three federal inventory sites: the BLN landscape Ponte Brolla – Arcegno, the amphibian breeding site Barbescio – Bolletina Lunga (TI153) and the Barbescio fen, none with an access or dog rule of its own (geo.admin.ch identify); no hunting reserve, bird reserve or wildlife rest zone. Roads: the Via E. Pestalozzi (residential and unclassified, asphalt) and the Vicolo S. Antonio 1.7 km, 46% of the line, under half (hamlet lanes rule); 20 m of the Via Cantonale (tertiary) within 6 m at the start. The rest is path. T1 (board), no T2 (OSM). The board’s own line makes two short side trips, to the Grotta dei Pagani (“Tornando sui propri passi”) and to the top of the Barbescio hill. Shade: OSM maps no woodland here; the board describes the walk as in the woods, so it is estimated at about half. Dog rule: Ticino lead in places used by the public or by other animals (Legge sui cani art. 7 cpv. 4); Losone has no rule of its own online.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Arcegno church – Vicolo S. Antonio – Campo Pestalozzi – Strada dei Polacchi – Pozz di Butt – Barbescio – Grotta dei Pagani – Bollettina Lunga – Arcegno (Losone)",
+      distance: 3.6,
+      elevation: 119,
+      hours: '1.08',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the church of Arcegno by the Strada dei Polacchi, the Pozz di Butt and the Bollettina Lunga, as the board describes and draws it (3.6 km, 119 m of climb, 1:05 h), with two short side trips the board’s own line makes, to the Grotta dei Pagani and the top of the Barbescio hill.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church of Arcegno (bus 314 from Locarno to Arcegno Posta), the board’s start.",
+        "sequence": "Walk towards the old village core and take the Vicolo S. Antonio, where a stair is cut in the rock and a first cup-marked stone lies at the top. Follow the Via E. Pestalozzi, the Strada dei Polacchi built by interned Polish soldiers in the Second World War, through the Pestalozzi holiday camp; a short path on the left leads to a carved boulder by a stream. Carry on to the Pozz di Butt pond, with its chapel and wooden bridge, cross the bridge and climb gently to the rocky top of the Barbescio hill, with a view towards Locarno, and back. Take the path up through the woods to the Grotta dei Pagani, under 60 m, and back, then the path that runs beside the Strada dei Polacchi by the Bollettina Lunga pond and up a last hundred steps to Arcegno.",
+        "switches": "Vicolo S. Antonio and the rock-cut stair; Via E. Pestalozzi (Strada dei Polacchi) through the Pestalozzi camp; Pozz di Butt pond and wooden bridge; Barbescio hilltop and back; Grotta dei Pagani and back; path by the Bollettina Lunga; last steps up to the church.",
+        "sources": [
+          {
+            "label": "Ascona-Locarno Tourism, I luoghi energetici di Arcegno",
+            "url": "https://www.outdooractive.com/it/r/26088375",
+            "authority": "Ascona-Locarno Tourism",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Polish eagle painted on the rock beside the Strada dei Polacchi (NAC on Wikimedia Commons, CC BY-SA 4.0), 11 June 2015, 8 m from the line.",
+        route: "Official loop of 3.6 km from The church of Sant’Antonio abate in Arcegno, by the Arcegno Posta bus stop, as Ascona-Locarno Tourism on Outdooractive publishes it; the stored line is drawn on 36 OSM ways along the published line, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church of Arcegno, the Strada dei Polacchi to the Pozz di Butt, the Barbescio hill and the Grotta dei Pagani, and back by the Bollettina Lunga, as Ascona-Locarno Tourism describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.6 km loop, 119 m up and down, 1:05 h, T1 Facile (Ascona-Locarno Tourism, Outdooractive 26088375). The stored line follows the board’s own line, between 392 m and 446 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ascona-Locarno Tourism, “I luoghi energetici di Arcegno”",
+          "Canton Ticino, Legge sui cani (RL 482.300), art. 7 cpv. 4: in places used by the public or by other animals, dogs must always be kept on a lead (“nei luoghi frequentati dal pubblico o da altri animali, i cani vanno sempre tenuti al guinzaglio”); Comune di Losone (Arcegno): no dog ordinance of its own found online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the BLN landscape Ponte Brolla – Arcegno, the amphibian breeding site Barbescio – Bolletina Lunga (TI153) and the Barbescio fen, none with an access or dog rule of its own; no hunting reserve, bird reserve or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (36 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Pozz di Butt and Bollettina Lunga ponds are protected amphibian breeding sites: keep your dog out of the water","The short path to the Grotta dei Pagani is a slippery trace: keep your dog close there","The Via E. Pestalozzi is a narrow lane with the odd car: keep your dog close on it"],
+      terrainType: "A quiet asphalt lane and woodland paths, with some steps",
+      shadeDescription: "About half in shade, in the chestnut and oak woods round the Barbescio and the Grotta dei Pagani; the Strada dei Polacchi and the village are more open.",
+      terrainDescription: "A short walk among the woods, ponds and smooth glacier-polished hills above Losone, on the Insubric Line where the European and African plates meet. Rock-cut stairs, cup-marked stones and a cave once used for worship line the way, along the Strada dei Polacchi, built by interned Polish soldiers, past the Pozz di Butt and Bollettina Lunga ponds.",
+      waterDescription: "Fountains in Arcegno at the start and in the village core, within the first 0.4 km. The ponds are protected: keep your dog out of them, and carry water for it.",
+      dogNotes: "Keep your dog on a lead wherever there are people or other animals: Ticino’s dog law requires it, and Losone publishes no rule of its own online. Keep it out of the ponds, which are protected amphibian breeding sites.",
+      tips: "Start at the church in Arcegno, reached by bus 314 from Locarno: a 3.6 km loop with 119 m of climb, 1:05 h as the board lists. Low and sheltered, it can be walked all year.",
+      sourceLinks: [
+        { label: "Ascona-Locarno Tourism, I luoghi energetici di Arcegno", url: "https://www.outdooractive.com/it/r/26088375" },
+        { label: "Canton Ticino, Legge sui cani (RL 482.300)", url: "https://lexaris.de/book/version/documentflat/head/268459" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.38,"note":"Up the slippery trace to the Grotta dei Pagani, under 60 m, and back (“Tornando sui propri passi si prosegue fino allo stagno Pozz di Butt”)."},{"km":1.9,"note":"Up to the rocky top of the Barbescio hill, with its view towards Locarno, and back down (“Da qui si ridiscende fino alla Strada dei Polacchi”)."}],
+      startPoint: { lat: 46.16256, lng: 8.742874, label: "The church of Sant’Antonio abate in Arcegno, by the Arcegno Posta bus stop, the published start" },
+      desc: "A short loop from Arcegno above Losone along the Strada dei Polacchi to the Pozz di Butt pond, the Barbescio hill and the Grotta dei Pagani, and back by the Bollettina Lunga: 3.6 km, 1:05 h."
+    },
+    'monferrato-treville-balcone-sulle-alpi': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont batch 10 (Monferrato: Alexala and Provincia di Alessandria)).
+      // Alexala, the Alessandria tourism board, on its own website: “Un balcone sulle Alpi”, drawn on 30 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Treville (Regolamento di Polizia Rurale, DCC 21/2019, Art. 14 c. 7: dogs on a lead in public places). No park, reserve or Natura 2000 site on the line (Regione Piemonte WFS). Roads: 130 m on tertiary roads (SP33 and the road into the village, crossings and a few metres along the provincial road as the page says), 22% quiet asphalt lanes, the rest farm and dirt tracks. OSM sac_scale: hiking or untagged only. A loop, 0% walked twice; line 8.17 km against 8.14 km published. Between 143 m and 311 m: good all winter. Photo: the church of Sant’Ambrogio at the end of the walk, Commons, 2 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Treville – San Quirico – Regione Crosietta – Fonte Sulfurea – Cascina Sortina – Sant’Ambrogio (Treville, Monferrato Casalese)",
+      distance: 8.17,
+      elevation: 210,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Treville, as Alexala describes and draws it in its GPX (8.14 km, 210 m up, 2 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on Via Circonvallazione in Treville, reached in a few kilometres from the former SS457.",
+        "sequence": "From the car park take the little road going down towards Località Palude – Parese; after a short stretch of tarmac carry on along a dirt track, halfway up the slope between small woods, vineyards and hazel groves, until you come out on a small tarmac lane: turn left, following CAI waymark 713. Soon after, a small hill beside the road carries the lovely 12th-century country church of San Quirico. Carry on between vineyards and wooded stretches to a crossroads at Regione Crosietta: take the way down on the left, then the lane on the right that runs out between the fields. Follow the valley-floor lane through fields and meadows to a fork and go left; in the long grass you can still make out the “bolli”, round pits once dug to soak the hemp grown here. Keep straight on along the valley floor to the tarmac road and turn left (waymark 713A); on the right, a short way off, stand the remains of the old Fonte Sulfurea, the sulphur spring. Follow the tarmac for a few hundred metres, then take the dirt lane on the right to the edge of the woods; climb the lane along the wood to the ridge, with a fine view of Treville. Past some vineyards, follow the provincial road for a few metres, then take the lane on the left that winds along the slope; past the Cascina Sortina you reach the main road: go left into Treville. Follow Via Roma, then take the ramp up to the parish church of Sant’Ambrogio, whose little square looks out over the Monferrato villages among woods and vineyards and, on clear days, the arc of the Alps.",
+        "switches": "Down towards Palude – Parese from the car park; left on the lane at waymark 713; past San Quirico; left at the Crosietta crossroads, then right between the fields; left at the fork on the valley floor; left on the tarmac at waymark 713A, past the Fonte Sulfurea; right on the dirt lane up to the ridge; a few metres along the provincial road, then left; left on the main road into Treville; Via Roma and the ramp to Sant’Ambrogio.",
+        "sources": [
+          {
+            "label": "Alexala, Un balcone sulle Alpi (route description and GPX, alexala.it)",
+            "url": "https://www.alexala.it/it/risorsa/un-balcone-sulle-alpi/c3d03b8f7909f30e17b2ec30e047e487/7681928cd0d6a3feace11eb73f090fda/c64f6bb4aa03291b95e5179d3459ffe4",
+            "authority": "Alexala (ATL della Provincia di Alessandria)",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The church of Sant’Ambrogio in Treville, at the end of the walk, with the terrace over the Monferrato on the left (Andrea Musuruane on Wikimedia Commons, CC BY-SA 4.0), 15 February 2025, 2 m from the line.",
+        route: "Official 8.14 km loop from Treville, as Alexala (the Alessandria tourism board) publishes it with its GPX (210 m up, 2 h, route EALA713, waymarks CAI 713 and 713A); the stored line follows the board’s own GPX on OSM ways.",
+        routeNumbers: "From the car park on Via Circonvallazione in Treville down towards Palude – Parese, then left on CAI waymark 713 past San Quirico, along the valley floor, left on 713A past the Fonte Sulfurea and back up to the church of Sant’Ambrogio, as Alexala describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.14 km loop, 210 m up and 210 m down, 2 h, highest point 305 m (Alexala, route EALA713). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alexala, “Un balcone sulle Alpi” (alexala.it, with GPX)",
+          "The whole walk is in Treville, whose rural police regulation (Regolamento di Polizia Rurale, DCC 21 of 13 December 2019, Art. 14 c. 7) asks for dogs on a lead in public places used by people (“I cani portati a passeggio in luoghi pubblici frequentati da persone, devono essere tenuti al guinzaglio”), with a muzzle for large or aggressive dogs",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC, ZPS and SIR layers, checked 2 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (30 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Treville’s rural police regulation asks for dogs on a lead in public places used by people","About a fifth of the walk is on quiet tarmac lanes, with a few metres along the provincial road and a crossing of the main road into the village: keep your dog close there","Open vineyards with no shade: hot in summer, so walk it early or in the cooler months"],
+      terrainType: "Farm tracks, dirt lanes and quiet country lanes",
+      shadeDescription: "No real shade: open vineyards and fields, with a short stretch along a wood.",
+      terrainDescription: "A gentle loop on farm tracks and dirt lanes through the vineyards, hazel groves and quiet valley floors of the UNESCO Monferrato wine hills, past the 12th-century church of San Quirico and the old sulphur spring, back up to Treville and the panoramic terrace of Sant’Ambrogio.",
+      waterDescription: "The page lists no water on the way; Treville has a hostaria and a cantina with food. Bring water and a bowl for your dog.",
+      dogNotes: "Treville asks for dogs on a lead in public places; keep yours close on the lanes and near the farms.",
+      tips: "Start at the car park on Via Circonvallazione in Treville: about 8 km and 2 h, as Alexala lists. Good all year; on clear winter days the terrace of Sant’Ambrogio shows the whole arc of the Alps.",
+      sourceLinks: [
+        { label: "Alexala: Un balcone sulle Alpi", url: "https://www.alexala.it/it/risorsa/un-balcone-sulle-alpi/c3d03b8f7909f30e17b2ec30e047e487/7681928cd0d6a3feace11eb73f090fda/c64f6bb4aa03291b95e5179d3459ffe4" },
+        { label: "Comune di Treville, Regolamento di Polizia Rurale (DCC 21/2019; Art. 14: dogs on a lead in public places)", url: "https://www.comune.treville.al.it/portals/2177/SiscomArchivio/7/Regolamento_Polizia_Rurale_Treville_su_schema_tipo_Prov_AT%20ed%20adeguamento%20Regionale.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.097189, lng: 8.361392, label: "The car park on Via Circonvallazione in Treville, the published start" },
+      desc: "A gentle loop through the vineyards and quiet valley floors below Treville, past the 12th-century church of San Quirico, back up to the church of Sant’Ambrogio and its terrace over the Monferrato wine hills to the Alps. About 8 km and 210 m of climb, 2 h."
+    },
+    'monferrato-cassinelle-monte-del-ratto': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont batch 10 (Monferrato: Alexala and Provincia di Alessandria)).
+      // the Provincia di Alessandria trail office (Ufficio Sentieristica) on its own website: “Sentiero 561A Cassinelle – Monte del Ratto”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the province gives the route one way only.
+      // Commune: Cassinelle (no police or animal regulation online: national rule). No park, reserve or Natura 2000 site on the line (Regione Piemonte WFS). Roads: none on tertiary or bigger (10 m crossing of the SP208); 44% quiet lanes (Via Rapallo, the valley-floor lane and the Bandita road), the rest gravel tracks, mule track and woodland path. OSM sac_scale: 240 m of T2 (mountain_hiking, the rocky mule track up Monte del Ratto), the rest hiking or untagged: caution line. The province publishes the walk one way (5.57 km, 1 h 30) with no climb: there and back on the same path, 10.98 km on the line, climb and time measured by ORMA (EU-DEM 25 m: 456 m up and down, DIN 33466 3 h 55), owner rule of 2 Dec 2026 for missing figures. Between 295 m and 670 m: good all winter. Photo: the parish church of San Defendente on the start square, Commons, 9 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cassinelle – Le Pietre Verdi – Cascina Libia – Bandita road – Monte del Ratto (Cassinelle, Alto Monferrato)",
+      distance: 10.98,
+      elevation: 456,
+      hours: '3.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Provincia di Alessandria publishes this walk one way, from Cassinelle to Monte del Ratto (5.57 km, 1 h 30), with no climb figure. ORMA walks it there and back on the same path: 10.98 km on the line, with 456 m up and 456 m down and about 3 h 55, both measured by ORMA (EU-DEM 25 m, DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the church square of Cassinelle, reached from Molare on the SP205, where the school and the parish church stand.",
+        "sequence": "From the square take Via Rapallo, to the right of the church, keeping right at the fork just after; past a picnic area the way starts down, with a few hairpins, among the rock formations called “le Pietre Verdi”. On the valley floor carry straight on, first on tarmac and then on a gravel road, past the Cascina Libia, and just after turn right onto the path that climbs into the wood. It winds steadily up through the trees, with glimpses back over Cassinelle and the hills around. At the tarmac road, with a fine view of the hamlet of Bandita, turn left onto path 561 (right leads to Bandita in 15 minutes) and after a few metres take the farm lane on the right, through a small wood and a meadow; back on the tarmac, carry on along the country lane, which soon turns to gravel and also carries path 559 (the San Luca loop). Past a hairpin and two houses you reach a three-way junction: leave the cart track and turn left up the rocky mule track, leaving path 561, to the wooded top of Monte del Ratto. Come back the same way.",
+        "switches": "Via Rapallo to the right of the church, right at the fork; down past the Pietre Verdi; straight on along the valley floor past the Cascina Libia; right onto the path up through the wood; left on the tarmac road (path 561), then right on the farm lane; on along the lane that turns to gravel (paths 561 and 559); left at the three-way junction up the rocky mule track to Monte del Ratto; back the same way.",
+        "sources": [
+          {
+            "label": "Provincia di Alessandria, Sentiero 561A Cassinelle – Monte del Ratto (route description and GPX)",
+            "url": "https://int.provincia.alessandria.it/sentieri/index.php?whattodo=sentieri&file=singola&id=234",
+            "authority": "Provincia di Alessandria (Ufficio Sentieristica)",
+            "tag": "provincial trail office",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The parish church of San Defendente on the square of Cassinelle, where the walk starts (Alessio Sbarbaro on Wikimedia Commons, CC BY-SA 3.0), 23 August 2008, 9 m from the line.",
+        route: "Official path 561A from Cassinelle to Monte del Ratto (5.57 km one way, 1 h 30, Escursionistico), as the Provincia di Alessandria trail office publishes it with its GPX, walked there and back on the same path; the stored line follows the province’s own GPX on OSM ways.",
+        routeNumbers: "Path 561A from the church square of Cassinelle by the Pietre Verdi and the Bandita road to the top of Monte del Ratto, as the Provincia di Alessandria describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.57 km, 1 h 30, Escursionistico (Provincia di Alessandria, path 561A); the province gives no climb. There and back on the same path: 10.98 km on the line, 456 m up and 456 m down, about 3 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466), between 295 m and 670 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provincia di Alessandria, Ufficio Sentieristica, “Sentiero 561A Cassinelle – Monte del Ratto” (with GPX)",
+          "No dog rule found online for the Comune di Cassinelle (the commune lists no police or animal regulation), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC, ZPS and SIR layers, checked 2 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 63,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The last climb to Monte del Ratto is a rocky mule track (T2, about 240 m): watch your footing and keep your dog close","Almost half of the walk is on quiet lanes, tarmac or gravel, in and out of Cassinelle and along the Bandita road: keep your dog close there"],
+      terrainType: "Woodland path, gravel tracks and quiet lanes",
+      shadeDescription: "Shady in the woods on the climb and on the top; open on the lanes near Cassinelle and Bandita.",
+      terrainDescription: "A there-and-back walk in the Alto Monferrato hills from the church square of Cassinelle, down past the green serpentine rocks of the Pietre Verdi, along the valley floor and up through the woods to the Bandita road, then up a rocky mule track to the wooded top of Monte del Ratto.",
+      waterDescription: "The page lists no water on the way. Bring water and a bowl for your dog.",
+      dogNotes: "No local rule found beyond the national one; keep your dog close on the lanes and on the rocky last climb.",
+      tips: "Start in the church square of Cassinelle: 5.6 km one way to Monte del Ratto, as the province lists, and the same way back, about 11 km and 3 h 55 in all. Good all year; in winter the bare woods open the views.",
+      sourceLinks: [
+        { label: "Provincia di Alessandria: Sentiero 561A Cassinelle – Monte del Ratto", url: "https://int.provincia.alessandria.it/sentieri/index.php?whattodo=sentieri&file=singola&id=234" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.602217, lng: 8.563884, label: "The church square of Cassinelle, by the school and the parish church, the published start" },
+      desc: "From the church square of Cassinelle down past the green rocks of the Pietre Verdi and up through the woods to the top of Monte del Ratto, and back the same way. About 11 km and 456 m of climb there and back, 3 h 55."
+    },
+    'monferrato-alfiano-natta-colli-pietrosi': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont batch 10 (Monferrato: Alexala and Provincia di Alessandria)).
+      // the Provincia di Alessandria trail office (Ufficio Sentieristica) on its own website: “Sentiero 737 I Colli Pietrosi”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Alfiano Natta (no police or animal regulation online: national rule). No park, reserve or Natura 2000 site on the line (Regione Piemonte WFS). Roads: none on tertiary or bigger; 38% quiet lanes (village streets and the asphalt end of the return), the rest gravel and farm tracks. OSM sac_scale: hiking only. A loop, 0% walked twice; line 6.52 km against 6.54 km published. The province gives no climb: 178 m measured by ORMA (EU-DEM 25 m), owner rule of 2 Dec 2026 for missing figures; time the page’s own 2 h. Between 283 m and 425 m: good all winter. Photo: sunset over Monviso from the hills of the walk, Commons, 22 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alfiano Natta – Via Castello terrace – Strada Santo Stefano – cava di Alfiano – cava di Cardona – Cardona – Sant’Agata (Alfiano Natta, Monferrato Casalese)",
+      distance: 6.52,
+      elevation: 178,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Alfiano Natta, as the Provincia di Alessandria describes and draws it in its GPX (6.54 km, 2 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Piazza Vittorio Emanuele III in Alfiano Natta, known as the “Piazza del Gatto” after its fountain, where you can park.",
+        "sequence": "Take Via Montubaldo, pass the church and climb between the houses along Via Castello to a panoramic terrace with a fine view over the hills. At the end of the tarmac carry on along Strada Santo Stefano, climbing gently between two rock walls among broom and thyme; on the left you glimpse the pit of the old Alfiano quarry, abandoned about fifty years ago and now reclaimed by wild vegetation. Past the quarry keep climbing and turn left onto a hill with a meadow and a small vineyard, another fine viewpoint. Carry on along a lane through small woods of oak and ash among rock outcrops, following the waymarks towards the Cardona quarry. At a left-hand bend a view opens over the Monferrato hills; follow the easy gravel road past a small picnic area to the hamlet of Cardona. By the little church of Sant’Agata turn left and, past the last houses of Via Troglio, follow the country lane lined with three great hackberry trees (Celtis australis). Keep to the easy lane, which turns to tarmac again, keep right at a fork and you are soon back at the Piazza del Gatto.",
+        "switches": "Via Montubaldo past the church; up Via Castello to the terrace; Strada Santo Stefano between the rock walls past the Alfiano quarry; left onto the hill with the meadow and vineyard; on along the waymarked lane towards the Cardona quarry; the gravel road past the picnic area to Cardona; left at Sant’Agata, along Via Troglio and the lane with the hackberries; right at the fork back to the Piazza del Gatto.",
+        "sources": [
+          {
+            "label": "Provincia di Alessandria, Sentiero 737 I Colli Pietrosi (route description and GPX)",
+            "url": "https://int.provincia.alessandria.it/sentieri/index.php?whattodo=sentieri&file=singola&id=66",
+            "authority": "Provincia di Alessandria (Ufficio Sentieristica)",
+            "tag": "provincial trail office",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A winter sunset over Monviso and the Alps, seen from the hills of Alfiano Natta on the walk (Livio Avalle on Wikimedia Commons, CC BY-SA 4.0), 4 January 2013, 22 m from the line.",
+        route: "Official 6.54 km loop from Alfiano Natta (path 737, 2 h, Turistico), as the Provincia di Alessandria trail office publishes it with its GPX; the stored line follows the province’s own GPX on OSM ways. The climb is measured by ORMA.",
+        routeNumbers: "From the Piazza del Gatto in Alfiano Natta up Via Castello and Strada Santo Stefano past the Alfiano quarry, on towards the Cardona quarry to the hamlet of Cardona, left at Sant’Agata and back along the hackberry lane (path 737), as the Provincia di Alessandria describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.54 km loop, 2 h, Turistico (Provincia di Alessandria, path 737); the province gives no climb. 178 m up and down measured by ORMA (EU-DEM 25 m), between 283 m and 425 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provincia di Alessandria, Ufficio Sentieristica, “Sentiero 737 I Colli Pietrosi” (with GPX)",
+          "No dog rule found online for the Comune di Alfiano Natta (the commune lists no police or animal regulation), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC, ZPS and SIR layers, checked 2 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 49,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The old quarries of Alfiano and Cardona lie beside the walk: keep your dog close and stay on the track near their edges","Over a third of the walk is on quiet lanes and village streets in Alfiano Natta and Cardona: keep your dog close there"],
+      terrainType: "Gravel lanes, farm tracks and village streets",
+      shadeDescription: "Half in the open between rock walls, meadows and vineyards, half in the shade of small oak and ash woods.",
+      terrainDescription: "An easy loop on gravel lanes and farm tracks over the stony hills of Alfiano Natta, between rock walls with broom and thyme, past two old quarries reclaimed by wild vegetation, with wide views over the Monferrato hills, to the hamlet of Cardona and back along a lane lined with great hackberry trees.",
+      waterDescription: "The Fontana del Gatto on the start square; the page lists no other water. Bring water and a bowl for your dog.",
+      dogNotes: "No local rule found beyond the national one; keep your dog close near the quarry edges and in the villages.",
+      tips: "Start at the Piazza del Gatto in Alfiano Natta: 6.5 km and 2 h, as the province lists. Good all year; on clear winter evenings the hills look across to Monviso and the Alps.",
+      sourceLinks: [
+        { label: "Provincia di Alessandria: Sentiero 737 I Colli Pietrosi", url: "https://int.provincia.alessandria.it/sentieri/index.php?whattodo=sentieri&file=singola&id=66" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.049596, lng: 8.20631, label: "Piazza Vittorio Emanuele III in Alfiano Natta, the “Piazza del Gatto” with its fountain, the published start" },
+      desc: "An easy loop over the stony hills of Alfiano Natta, between rock walls with broom and thyme past two old quarries, to the hamlet of Cardona and back along a lane of great hackberry trees, with wide views over the Monferrato. About 6.5 km and 178 m of climb, 2 h."
     }
   };
 
