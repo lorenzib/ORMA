@@ -152,6 +152,7 @@ window.ORMA_PHRASES_IT = {
   "An ORMA account can store up to five dogs.": "Un account ORMA può contenere fino a cinque cani.",
   "An account profile now exists, so the device draft was not copied.": "Ora esiste un profilo nell'account, quindi la bozza del dispositivo non è stata copiata.",
   "An unfinished walk was found. Continue it?": "C'è una passeggiata non finita. Vuoi continuarla?",
+  "Leave this recording? It stops counting while you are away. It is kept on this phone and you can continue it when you come back.": "Lasciare questa registrazione? Mentre sei via non conta. Resta su questo telefono e puoi continuarla quando torni.",
   "Any": "Tutti",
   "Any material hazard we should account for?": "C'è qualche pericolo concreto di cui dovremmo tenere conto?",
   "Any time": "Qualsiasi periodo",

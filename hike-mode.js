@@ -1748,6 +1748,9 @@ function initHikeMode(map, trail, options){
     else if(window.ORMADeviceHandoff&&window.ORMADeviceHandoff.shouldHandoff()){
       const phoneUrl=new URL(window.location.href);
       phoneUrl.searchParams.delete('from');
+      // A guest's Save click leaves ?action=save behind; the phone must not
+      // open on a save prompt.
+      phoneUrl.searchParams.delete('action');
       phoneUrl.searchParams.set('hike','1');
       phoneUrl.hash='start-hike';
       window.ORMADeviceHandoff.open({
