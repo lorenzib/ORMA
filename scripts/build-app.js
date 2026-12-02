@@ -57,6 +57,7 @@ const RUNTIME_FILES = [
   'app-tabbar.js',
   // Linked into the app's Explore, Saved, trail and account pages only, below.
   'app-explore.js',
+  'app-screens.js',
   'app-saved.js',
   'app-trail.js',
   'app-you.js',
@@ -126,6 +127,8 @@ const APP_TABBAR_TAG = '<script src="/app-tabbar.js" defer></script>';
 const APP_TRAIL_TAG = '<script src="/app-trail.js" defer></script>';
 // Explore keeps Layers and Terrain together at the top of the map (app-explore.js).
 const APP_EXPLORE_TAG = '<script src="/app-explore.js" defer></script>';
+// Explore and Trails get the app title bar and the Where sheet (app-screens.js).
+const APP_SCREENS_TAG = '<script src="/app-screens.js" defer></script>';
 const APP_YOU_TAG = '<script src="/app-you.js" defer></script>';
 const APP_SAVED_TAG = '<script src="/app-saved.js" defer></script>';
 // One short Walk finished screen for both ways a walk ends (app-walk-done.js).
@@ -309,7 +312,7 @@ function rewriteRemoteRefs(){
       .replace(MANIFEST_TAG, APP_MANIFEST_TAG);
     // The app carries no /it/ copies, so its pages keep their own language.
     const page = /\.html$/.test(r)
-      ? after.split(`${ITALIAN_COPY_BANNER}\n`).join('').replace(VIEWPORT_TAG, APP_VIEWPORT_TAG).replace('</head>', `${APP_FLAG_TAG}\n${APP_SHELL_TAG}\n${APP_TABBAR_TAG}\n${r === 'trail.html' ? `${APP_TRAIL_TAG}\n` : ''}${r === 'index.html' ? `${APP_EXPLORE_TAG}\n` : ''}${r === 'index.html' ? `${APP_WELCOME_TAG}\n` : ''}${r === 'account.html' ? `${APP_YOU_TAG}\n` : ''}${r === 'saved.html' ? `${APP_SAVED_TAG}\n` : ''}${r === 'journal.html' ? `${APP_WALK_DONE_TAG}\n` : ''}${r === 'journal.html' ? `${APP_HEALTH_TAG}\n` : ''}</head>`)
+      ? after.split(`${ITALIAN_COPY_BANNER}\n`).join('').replace(VIEWPORT_TAG, APP_VIEWPORT_TAG).replace('</head>', `${APP_FLAG_TAG}\n${APP_SHELL_TAG}\n${APP_TABBAR_TAG}\n${r === 'trail.html' ? `${APP_TRAIL_TAG}\n` : ''}${r === 'index.html' ? `${APP_EXPLORE_TAG}\n` : ''}${r === 'index.html' ? `${APP_WELCOME_TAG}\n` : ''}${r === 'index.html' || r === 'browse-trails.html' ? `${APP_SCREENS_TAG}\n` : ''}${r === 'account.html' ? `${APP_YOU_TAG}\n` : ''}${r === 'saved.html' ? `${APP_SAVED_TAG}\n` : ''}${r === 'journal.html' ? `${APP_WALK_DONE_TAG}\n` : ''}${r === 'journal.html' ? `${APP_HEALTH_TAG}\n` : ''}</head>`)
       : after;
     if(page !== before){ fs.writeFileSync(dest, page); rewritten += 1; }
   }
@@ -337,4 +340,4 @@ function build(){
 if(require.main === module) build();
 
 module.exports = { collectAppFiles, ENTRY_PAGES, RUNTIME_DIRS, HIKING_ORIGIN_LINE, SITE_ORIGIN, REMOTE_REF, MANIFEST_TAG, APP_MANIFEST_TAG,
-  VIEWPORT_TAG, APP_VIEWPORT_TAG, APP_SHELL_TAG, APP_TABBAR_TAG, APP_TRAIL_TAG, APP_EXPLORE_TAG, APP_YOU_TAG, APP_SAVED_TAG, APP_WELCOME_TAG, APP_WALK_DONE_TAG, APP_HEALTH_TAG, APP_FLAG_TAG };
+  VIEWPORT_TAG, APP_VIEWPORT_TAG, APP_SHELL_TAG, APP_TABBAR_TAG, APP_TRAIL_TAG, APP_EXPLORE_TAG, APP_SCREENS_TAG, APP_YOU_TAG, APP_SAVED_TAG, APP_WELCOME_TAG, APP_WALK_DONE_TAG, APP_HEALTH_TAG, APP_FLAG_TAG };
