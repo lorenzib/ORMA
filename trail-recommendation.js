@@ -217,11 +217,16 @@
     // scrolling past the map; the full card stays one tap away.
     const hero = document.getElementById('heroVerdict');
     if(hero){
-      const score = Number.isFinite(view.score) ? Math.round(view.score) : null;
+      // The verdict in words, no percentage (21 Nov review): "Strong option
+      // for Rufus". The score and its breakdown stay in the card behind Why.
+      const forWhom = view.dogName
+        ? tr('recommendation.hero.forDog', 'for {name}', { name:view.dogName })
+        : tr('recommendation.hero.forGuest', 'for a typical dog');
       hero.innerHTML =
-        (score === null ? '' :
-          `<span class="td2-verdict-score" data-tone="${esc(view.tone || 'unknown')}" aria-label="${esc(tr('recommendation.hero.scoreLabel', 'Dog match {score} out of 100', { score }))}">${score}%</span> `) +
-        `<span class="td2-verdict-text">${esc(view.heroSummary)}</span> ` +
+        (Number.isFinite(view.score)
+          ? `<span class="td2-verdict-pill" data-tone="${esc(view.tone || 'unknown')}">${esc(view.conclusion)}</span> ` +
+            `<span class="td2-verdict-text">${esc(forWhom)}</span> `
+          : `<span class="td2-verdict-text">${esc(view.heroSummary)}</span> `) +
         `<a class="td2-verdict-why" href="#recommendationDecision">${esc(tr('recommendation.hero.why', 'Why'))} <span aria-hidden="true">→</span></a>`;
       hero.dataset.scored = 'true';
       hero.hidden = false;
