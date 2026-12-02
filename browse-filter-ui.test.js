@@ -64,6 +64,7 @@ function setup(url, trailOverrides = {}, prepare = null){
   [
     'trust/evidence-v1.js',
     'scoring/recommendation-adapters-v1.js',
+    'trail-level.js',
     'discovery-state.js',
     'discovery-filters.js',
     'comparison-state.js',
@@ -194,28 +195,30 @@ describe('Browse filter UI', () => {
     expect(source('browse-trails.html')).not.toContain('.browse-card-open{display:none;}');
   });
 
-  test('a risky trail says what to watch, linked to what its rating means', () => {
+  test('a moderate or demanding trail says what to watch, linked to what its level means', () => {
     [
-      ['moderate', 'rating-moderate', 'Moderate risk'],
-      ['caution', 'rating-caution', 'Higher risk'],
-    ].forEach(([safetyLevel, anchor, label]) => {
-      const window = setup('https://www.app-orma.com/browse-trails.html?region=dolomites', { safetyLevel }, win => {
+      [{ terrainRank:1, safetyLevel:'moderate' }, 'level-moderate', 'Moderate'],
+      [{ terrainRank:2, exposure:true, safetyLevel:'caution' }, 'level-demanding', 'Demanding'],
+    ].forEach(([overrides, anchor, label]) => {
+      const window = setup('https://www.app-orma.com/browse-trails.html?region=dolomites', overrides, win => {
         const runInPage = code => win.eval(code);
         evaluateInto(runInPage, 'browse-trails.html', ['match-verdict.js']);
       });
       const link = window.document.querySelector('.tcard__watch .browse-rating-link');
       expect(link.getAttribute('href')).toBe(`how-scoring-works.html#${anchor}`);
-      expect(link.getAttribute('aria-label')).toBe(`${label}: what this rating means`);
+      expect(link.getAttribute('aria-label')).toBe(`Trail level ${label}: what it means`);
       expect(link.textContent).toContain('Watch');
     });
-    // A low-risk trail has nothing to watch, and no second rating chip.
+    // An Easy trail has nothing to watch, and no second rating chip.
     const low = setup('https://www.app-orma.com/browse-trails.html?region=dolomites', { safetyLevel:'low-risk' });
     expect(low.document.querySelector('.tcard__watch')).toBeNull();
     expect(low.document.querySelector('.tcard__chips').textContent).not.toContain('Low risk');
 
     // The scoring page answers each of those anchors in both languages.
     const scoring = source('how-scoring-works.html');
-    expect(scoring).toContain("var RATINGS = { 'rating-low-risk':'low', 'rating-moderate':'moderate', 'rating-caution':'caution' };");
+    expect(scoring).toContain("var RATINGS = { 'level-easy':'low', 'level-moderate':'moderate', 'level-demanding':'caution',");
+    // Old links to the retired rating still open the matching level.
+    expect(scoring).toContain("'rating-low-risk':'low', 'rating-moderate':'moderate', 'rating-caution':'caution' };");
     ['low', 'moderate', 'caution'].forEach(level => {
       expect(scoring.match(new RegExp(`sc-score-option--${level}"`, 'g'))).toHaveLength(2);
     });

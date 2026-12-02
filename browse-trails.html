@@ -322,13 +322,11 @@
           <div class="browse-filter-group">
             <div class="li-fsec" data-i18n="browse.filters.distance">Distance</div>
             <div class="li-seg" id="brDistSeg"></div>
-            <div class="li-fsec" data-i18n="browse.filters.rating">Trail rating</div>
-            <div class="li-seg" id="brRiskSeg"></div>
             <div class="li-fsec" data-i18n="browse.filters.minMatch">Minimum match</div>
             <div class="li-seg" id="brMatchSeg"></div>
           </div>
           <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.terrain">Steepness</div>
+            <div class="li-fsec" data-i18n="browse.filters.terrain">Trail level</div>
             <div class="li-seg" id="brTerrainSeg"></div>
           </div>
           <button type="button" class="li-apply" id="browseFiltersApply" data-i18n="browse.filters.show">Show trails</button>
@@ -359,12 +357,12 @@
           <option value="caution" data-i18n="hp.filters.caution">Higher risk</option>
         </select>
       </label>
-      <label class="browse-field browse-field--advanced"><span data-i18n="browse.filters.terrain">Steepness</span>
+      <label class="browse-field browse-field--advanced"><span data-i18n="browse.filters.terrain">Trail level</span>
         <select id="browseTerrain" aria-label="Filter by steepness" data-i18n-aria-label="browse.filters.filterTerrain">
-          <option value="" data-i18n="browse.filters.anySteepness">Any steepness</option>
-          <option value="soft" data-i18n="filters.chip.terrainSoft">Gentle slopes only</option>
-          <option value="mixed" data-i18n="filters.chip.terrainMixed">Up to moderately steep</option>
-          <option value="rocky" data-i18n="filters.chip.terrainRocky">Steep slopes are okay</option>
+          <option value="" data-i18n="browse.filters.anySteepness">Any level</option>
+          <option value="soft" data-i18n="filters.chip.terrainSoft">Easy walks only</option>
+          <option value="mixed" data-i18n="filters.chip.terrainMixed">Up to moderate</option>
+          <option value="rocky" data-i18n="filters.chip.terrainRocky">Demanding is okay</option>
         </select>
       </label>
       <label class="browse-field browse-field--advanced"><span data-i18n="page.browseTrails.shadeHeat">Shade &amp; heat</span>
@@ -528,6 +526,7 @@
 <a href="trail.html?id=forte-delle-benne-levico-terme" style="display:block;color:inherit;">Forte delle Benne above Levico Terme</a>
 <a href="trail.html?id=forte-strino-malga-verniana-saviana" style="display:block;color:inherit;">Forte Strino to Malga Verniana and Malga Saviana</a>
 <a href="trail.html?id=nosellari-lago-di-lavarone" style="display:block;color:inherit;">From Nosellari to the Lago di Lavarone</a>
+<a href="trail.html?id=forte-sommo-alto-passo-sommo" style="display:block;color:inherit;">From Passo Sommo to Forte Sommo Alto</a>
 <a href="trail.html?id=castel-thun-ton" style="display:block;color:inherit;">From Vigo di Ton to Castel Thun</a>
 <a href="trail.html?id=furnacia-la-crusc" style="display:block;color:inherit;">Furnacia – La Crusc</a>
 <a href="trail.html?id=percorso-geologico-val-di-rabbi" style="display:block;color:inherit;">Geology trail in the Val di Rabbi</a>
@@ -745,6 +744,7 @@
 <a href="trail.html?id=santa-cristina-farms-path" style="display:block;color:inherit;">Santa Cristina farms path</a>
 <a href="trail.html?id=santa-croce-brogles" style="display:block;color:inherit;">Santa Croce – Brogles</a>
 <a href="trail.html?id=val-del-ri-mezzolombardo-fai" style="display:block;color:inherit;">SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella</a>
+<a href="trail.html?id=sentiero-del-rio-torto-monterovere" style="display:block;color:inherit;">SAT E299 down the Rio Torto from Monterovere</a>
 <a href="trail.html?id=schluderbach-duerrensteinhuette" style="display:block;color:inherit;">Schluderbach – Dürrensteinhütte</a>
 <a href="trail.html?id=schnalswaal-kastelbell-to-staben" style="display:block;color:inherit;">Schnalswaal, Kastelbell to Staben</a>
 <a href="trail.html?id=schorgaurunde" style="display:block;color:inherit;">Schörgaurunde</a>
@@ -825,6 +825,7 @@
 <a href="trail.html?id=albiano-lago-di-santa-colomba" style="display:block;color:inherit;">Up to the Lago di Santa Colomba from Albiano</a>
 <a href="trail.html?id=val-d-anna" style="display:block;color:inherit;">Val d’Anna</a>
 <a href="trail.html?id=val-di-funes-panorama-trail" style="display:block;color:inherit;">Val di Funes Panorama Trail</a>
+<a href="trail.html?id=val-genova-cascate-nardis-lares" style="display:block;color:inherit;">Val Genova: from the Cascata Nardis to the Lares waterfalls</a>
 <a href="trail.html?id=val-san-nicolo-cascate-jonta" style="display:block;color:inherit;">Val San Nicolò to the Jonta waterfalls</a>
 <a href="trail.html?id=oberolang-alte-goste" style="display:block;color:inherit;">Valdaora di Sopra to the Alte Goste</a>
 <a href="trail.html?id=niederolang-bad-bergfall" style="display:block;color:inherit;">Valdaora di Sotto to Bad Bergfall</a>
@@ -1085,7 +1086,10 @@
 <a href="trail.html?id=kreuzweg-maria-schnee-virgen" style="display:block;color:inherit;">Kreuzweg to Maria Schnee, Virgen</a>
 <a href="trail.html?id=neusach-east-shore-lakeside-walk-weissensee" style="display:block;color:inherit;">Neusach to the east shore by the Kleine Steinwand, Weissensee</a>
 <a href="trail.html?id=obersee-staller-sattel-loop" style="display:block;color:inherit;">Obersee loop at the Staller Sattel</a>
+<a href="trail.html?id=rundwanderung-gleirschhoehe" style="display:block;color:inherit;">Over the Gleirschhöhe from Scharnitz</a>
 <a href="trail.html?id=rothns-bichl-loop-weissensee" style="display:block;color:inherit;">Rothn’s Bichl loop, Weissensee</a>
+<a href="trail.html?id=reintalersee-kramsach" style="display:block;color:inherit;">Round the Reintaler See</a>
+<a href="trail.html?id=rundwanderung-um-den-weidachsee" style="display:block;color:inherit;">Round the Weidachsee</a>
 <a href="trail.html?id=schloss-weissenstein-matrei" style="display:block;color:inherit;">Schloss Weißenstein loop, Matrei</a>
 <a href="trail.html?id=slow-trail-weissensee" style="display:block;color:inherit;">Slow Trail Weissensee</a>
 <a href="trail.html?id=st-nikolaus-church-walk-matrei" style="display:block;color:inherit;">St. Nikolaus church walk, Matrei</a>
@@ -1094,13 +1098,16 @@
 <a href="trail.html?id=zum-obernbergersee" style="display:block;color:inherit;">To the Obernberger See</a>
 <a href="trail.html?id=tuffbad-loop-lesachtal" style="display:block;color:inherit;">Tuffbad loop, Lesachtal</a>
 <a href="trail.html?id=umbal-falls-nature-walk" style="display:block;color:inherit;">Umbal Falls nature walk</a>
+<a href="trail.html?id=berglsteiner-see-leichter-lernen-wanderweg" style="display:block;color:inherit;">Up to the Berglsteiner See</a>
 <a href="trail.html?id=urschitz-loop-weissensee" style="display:block;color:inherit;">Urschitz loop, Weissensee</a>
 <a href="trail.html?id=wasserleben-nature-trail-weissensee" style="display:block;color:inherit;">Was(s)erleben nature trail, Weissensee east shore</a>
 <a href="trail.html?id=water-trail-st-jakob-defereggen" style="display:block;color:inherit;">Water trail, St. Jakob in Defereggen</a>
 <a href="trail.html?id=weg-der-sinne-virgen" style="display:block;color:inherit;">Weg der Sinne, Virgen</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Switzerland</p>
+<a href="trail.html?id=alix-puzzle-trail-valendas" style="display:block;color:inherit;">Alix puzzle trail at Valendas</a>
 <a href="trail.html?id=alp-grum-to-cavaglia-via-lagh-da-palu" style="display:block;color:inherit;">Alp Grüm to Cavaglia via Lagh da Palü</a>
 <a href="trail.html?id=alp-grum-to-cavaglia-via-stablini" style="display:block;color:inherit;">Alp Grüm to Cavaglia via Stablini</a>
+<a href="trail.html?id=brigels-lake-loop" style="display:block;color:inherit;">Brigels lake loop</a>
 <a href="trail.html?id=chastalet-loop-from-gsteig" style="display:block;color:inherit;">Chastalet loop from Gsteig</a>
 <a href="trail.html?id=chaste-peninsula-loop-sils" style="display:block;color:inherit;">Chastè peninsula loop from Sils</a>
 <a href="trail.html?id=eulalia-gian-plaiv-trail-zuoz" style="display:block;color:inherit;">Eulalia and Gian Plaiv trail, Zuoz</a>
@@ -1110,19 +1117,25 @@
 <a href="trail.html?id=hahnenmoos-pass-from-berglaeger" style="display:block;color:inherit;">Hahnenmoos pass from Bergläger by Bütschi</a>
 <a href="trail.html?id=hahnensee-from-murtel-to-st-moritz" style="display:block;color:inherit;">Hahnensee from Murtèl to St. Moritz</a>
 <a href="trail.html?id=harder-kulm-from-interlaken-ost" style="display:block;color:inherit;">Harder Kulm from Interlaken Ost</a>
+<a href="trail.html?id=la-cuorta-loop-brigels-waltensburg" style="display:block;color:inherit;">La Cuorta loop from Brigels to Waltensburg</a>
 <a href="trail.html?id=la-senda-nature-trail-samedan" style="display:block;color:inherit;">La Senda nature trail, Samedan</a>
 <a href="trail.html?id=lago-bianco-loop-from-ospizio-bernina" style="display:block;color:inherit;">Lago Bianco loop from Ospizio Bernina</a>
 <a href="trail.html?id=lago-di-poschiavo-loop-from-le-prese" style="display:block;color:inherit;">Lago di Poschiavo loop from Le Prese</a>
 <a href="trail.html?id=lake-st-moritz-shore-loop" style="display:block;color:inherit;">Lake St. Moritz shore loop</a>
 <a href="trail.html?id=leissigen-suspension-bridge-and-meielisalp-loop" style="display:block;color:inherit;">Leissigen suspension bridge and Meielisalp loop</a>
+<a href="trail.html?id=meierhof-miraniga-pifal-loop" style="display:block;color:inherit;">Meierhof, Miraniga and Pifal loop</a>
 <a href="trail.html?id=morteratsch-glacier-path" style="display:block;color:inherit;">Morteratsch glacier path</a>
 <a href="trail.html?id=murtel-to-surlej-via-alpetta" style="display:block;color:inherit;">Murtèl to Surlej via Alpetta</a>
+<a href="trail.html?id=naul-walk-from-brigels-and-back" style="display:block;color:inherit;">Naul walk from Brigels</a>
+<a href="trail.html?id=plaun-da-plaids-from-brigels-and-back" style="display:block;color:inherit;">Plaun da Plaids from Brigels</a>
 <a href="trail.html?id=s-charl-to-alp-sesvenna-and-back" style="display:block;color:inherit;">S-charl to Alp Sesvenna and back</a>
 <a href="trail.html?id=sass-queder-from-diavolezza" style="display:block;color:inherit;">Sass Queder from Diavolezza</a>
 <a href="trail.html?id=scuol-to-ftan" style="display:block;color:inherit;">Scuol to Ftan</a>
 <a href="trail.html?id=surlej-waterfall-lake-silvaplana-loop" style="display:block;color:inherit;">Surlej waterfall and Lake Silvaplana loop</a>
+<a href="trail.html?id=survitg-history-path-from-brigels-and-back" style="display:block;color:inherit;">Survitg history path from Brigels</a>
 <a href="trail.html?id=val-calnegia-from-foroglio-and-back" style="display:block;color:inherit;">Val Calnègia from Foroglio and back</a>
 <a href="trail.html?id=val-susauna-from-chapella" style="display:block;color:inherit;">Val Susauna from Chapella</a>
+<a href="trail.html?id=vella-triel-loop" style="display:block;color:inherit;">Vella to Triel loop</a>
 <a href="trail.html?id=vna-to-ramosch-on-the-old-path" style="display:block;color:inherit;">Vnà to Ramosch on the old path</a>
 <a href="trail.html?id=vna-to-val-sinestra" style="display:block;color:inherit;">Vnà to Val Sinestra</a>
 <a href="trail.html?id=wimmis-to-oey-and-back" style="display:block;color:inherit;">Wimmis to Oey snowdrop walk</a>
@@ -1202,6 +1215,7 @@
 <script src="trail-trust.js?v=20261118-1"></script>
 <script src="scoring/recommendation-v1.js?v=20261126-3"></script>
 <script src="scoring/recommendation-adapters-v1.js?v=20261126-3"></script>
+<script src="trail-level.js?v=20261202-1"></script>
 <script src="scoring-conditions.js?v=1"></script>
 <script src="route-return.js?v=20261201-10"></script>
 <script src="scoring.js?v=20260815-4"></script>
@@ -1380,21 +1394,15 @@
       if(searchButton) searchButton.click();
     });
 
-    // A trail rating is a word with a definition. Each chip opens How our
-    // scoring works at that rating, already explained (see its #rating-*
-    // handler). Unknown ratings stay plain text.
-    const RATING_ANCHORS = { 'low-risk':'rating-low-risk', moderate:'rating-moderate', caution:'rating-caution' };
-    function ratingLink(level, badge, label){
-      const anchor = RATING_ANCHORS[level];
-      if(!anchor) return badge;
-      return `<a class="browse-rating-link" href="how-scoring-works.html#${anchor}" aria-label="${esc(bt('browse.card.ratingLink', '{label}: what this rating means', { label }))}" title="${esc(bt('browse.card.ratingMeans', 'What {label} means', { label }))}">${badge}</a>`;
+    // A trail level is a word with a definition (trail-level.js). The Watch
+    // line opens How our scoring works at that level, already explained (see
+    // its #level-* handler). A walk with no level stays plain text.
+    function ratingLink(trail, badge){
+      const assessed = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(trail);
+      if(!assessed) return badge;
+      const label = bt(`level.${assessed.level}`, assessed.label);
+      return `<a class="browse-rating-link" href="how-scoring-works.html#level-${assessed.level}" aria-label="${esc(bt('browse.card.levelLink', 'Trail level {label}: what it means', { label }))}" title="${esc(bt('browse.card.levelMeans', 'What a {label} trail level means', { label }))}">${badge}</a>`;
     }
-
-    const SAFETY = {
-      'low-risk': [window.t('legend.low'), '#E4EADF', '#2C5C34'],
-      'moderate': [window.t('legend.moderate'), '#F6EAD5', '#8A5A16'],
-      'caution':  [window.t('legend.caution'), '#FBEAE6', '#9C3A25'],
-    };
 
     // The full catalog and every trail page are open to everyone.
     // What stays personal (match %, saving, reporting) prompts login on
@@ -1897,11 +1905,8 @@
       brSeg('brDistSeg', [
         { label:bt('hp.filters.any', 'Any'), v:'all' }, { label:bt('hp.filters.under5', 'Under 5 km'), v:'u5' }, { label:bt('hp.filters.5to10', '5–10 km'), v:'5to10' }, { label:bt('hp.filters.10plus', '10 km+'), v:'10p' },
       ], distance.value, v => { distance.value = v; });
-      brSeg('brRiskSeg', [
-        { label:bt('hp.filters.any', 'Any'), v:'all' }, { label:bt('hp.filters.lowRisk', 'Low risk'), v:'low-risk' }, { label:bt('hp.filters.moderate', 'Moderate risk'), v:'moderate' }, { label:bt('hp.filters.caution', 'Higher risk'), v:'caution' },
-      ], risk.value, v => { risk.value = v; });
       brSeg('brTerrainSeg', [
-        { label:bt('hp.filters.any', 'Any'), v:'' }, { label:bt('hp.filters.gentle', 'Gentle only'), v:'soft' }, { label:bt('hp.filters.mixed', 'Up to moderate'), v:'mixed' }, { label:bt('hp.filters.rocky', 'Steep is okay'), v:'rocky' },
+        { label:bt('hp.filters.any', 'Any'), v:'' }, { label:bt('hp.filters.gentle', 'Easy only'), v:'soft' }, { label:bt('hp.filters.mixed', 'Up to moderate'), v:'mixed' }, { label:bt('hp.filters.rocky', 'Demanding is okay'), v:'rocky' },
       ], terrain.value, v => { terrain.value = v; });
       brSeg('brMatchSeg', [
         { label:bt('hp.filters.any', 'Any'), v:'' }, { label:'60%+', v:'60' }, { label:'75%+', v:'75' }, { label:'85%+', v:'85' },
@@ -2096,12 +2101,10 @@
         const thumb = window.DoloPawsTrailVisual
           ? window.DoloPawsTrailVisual.render(t, { className:'photo' })
           : `<div class="trail-visual trail-visual--placeholder photo" role="img" aria-label="${esc(bt('browse.card.photoSoonAria', '{name}: photo coming soon', { name: trailDisplayName(t) }))}"><span class="trail-visual-placeholder-label">${esc(bt('browse.card.photoSoon', 'Photo coming soon'))}</span></div>`;
-        const s = SAFETY[t.safetyLevel] || SAFETY['moderate'];
         const icons = window.DoloPawsIcons;
         const trust = window.DoloPawsTrailTrust;
         const provenanceLabel = trust ? trust.tierLabel(t) : window.t(t.curated === false ? 'badge.importedS' : 'badge.verifiedS');
         const provStyle = trust ? trust.tierBadgeStyle(t) : (t.curated === false ? 'imported' : 'verified');
-        const ratingLabel = trust ? trust.riskLabel(t, s[0]) : s[0];
         const provenance = icons
           ? icons.badgeHtml(provStyle, provenanceLabel)
           : `<span class="badge-pill badge-${provStyle}">${provenanceLabel}</span>`;
@@ -2142,7 +2145,7 @@
           ? window.OrmaMatchVerdict.cardWatch(t, verdict.recommendation, { translate: window.t, dogName: activeDogProfile() && activeDogProfile().name || '' })
           : '';
         const watchLine = watch
-          ? `<p class="tcard__reason tcard__watch">${ratingLink(t.safetyLevel, `<b>${esc(bt('card.watch.label', 'Watch'))}:</b>`, ratingLabel)} ${esc(watch)}</p>`
+          ? `<p class="tcard__reason tcard__watch">${ratingLink(t, `<b>${esc(bt('card.watch.label', 'Watch'))}:</b>`)} ${esc(watch)}</p>`
           : '';
         return `
         <article class="tcard${String(t.id) === selectedTrailId ? ' is-map-selected' : ''}" data-trail-id="${esc(t.id)}">

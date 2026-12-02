@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "surselva-brigels-lake-loop",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.7,
+    "ascentM": 47,
+    "highestPointM": 1297,
+    "expectedDuration": "45 min",
+    "difficulty": "Easy",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.767456,
+    "lng": 9.062653,
+    "label": "The post office square in the centre of Brigels, by the post bus stop, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Brigels’ dog rules keep dogs out of open-air bathing places: keep your dog off the lido at the lake in summer.",
+    "Part of the loop is on village lanes with some traffic: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Brigels lake loop": "Anello del lago di Brigels",
+    "The post office square in the centre of Brigels, by the post bus stop, the published start": "La piazza della posta nel centro di Brigels, presso la fermata dell’autopostale, la partenza ufficiale",
+    "Brigels’ dog rules keep dogs out of open-air bathing places: keep your dog off the lido at the lake in summer.": "Il regolamento sui cani di Brigels vieta i cani nei bagni all’aperto: d’estate tieni il cane fuori dal lido del lago.",
+    "Part of the loop is on village lanes with some traffic: keep your dog close there.": "Parte dell’anello è su stradine di paese con un po’ di traffico: lì tieni il cane vicino."
+  }
+}

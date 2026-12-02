@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T13:59:26.384Z",
+  "generatedAt": "2026-12-02T15:35:03.591Z",
   "regions": {
     "dolomites": {
-      "trailCount": 407,
-      "trails": "data/regions/dolomites-trails.js?v=7eb2a2cd89da",
+      "trailCount": 410,
+      "trails": "data/regions/dolomites-trails.js?v=ff00054d3bdf",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -412,6 +412,9 @@
         "mezzolombardo-val-del-ri": "data/trail-details/mezzolombardo-val-del-ri.js?v=e914521a5d36",
         "bosentino-madonna-del-feles": "data/trail-details/bosentino-madonna-del-feles.js?v=ef40c8a915b0",
         "albiano-lago-di-santa-colomba": "data/trail-details/albiano-lago-di-santa-colomba.js?v=2912e634b4a1",
+        "passo-sommo-forte-sommo-alto": "data/trail-details/passo-sommo-forte-sommo-alto.js?v=1e41e97126a9",
+        "val-genova-nardis-lares": "data/trail-details/val-genova-nardis-lares.js?v=d8bc0d5110df",
+        "monterovere-rio-torto": "data/trail-details/monterovere-rio-torto.js?v=f5af7856853b",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -678,7 +681,7 @@
     },
     "veneto": {
       "trailCount": 7,
-      "trails": "data/regions/veneto-trails.js?v=a57e50801682",
+      "trails": "data/regions/veneto-trails.js?v=6075bdd1e64f",
       "details": {
         "veneto-archeovia-campetto-cima-marana": "data/trail-details/veneto-archeovia-campetto-cima-marana.js?v=0290eed059f7",
         "veneto-anello-del-muccion": "data/trail-details/veneto-anello-del-muccion.js?v=2ea10667fa72",
@@ -721,8 +724,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 26,
-      "trails": "data/regions/tyrol-trails.js?v=6d20c1b0f01b",
+      "trailCount": 30,
+      "trails": "data/regions/tyrol-trails.js?v=65361ae9aa5c",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=0bbd094e44f4",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -749,7 +752,11 @@
         "gailtal-auernig-hoehenweg": "data/trail-details/gailtal-auernig-hoehenweg.js?v=dad0807cb244",
         "kufsteinerland-winterspaziergang-um-den-thiersee": "data/trail-details/kufsteinerland-winterspaziergang-um-den-thiersee.js?v=7027827620f2",
         "seefeld-wanderung-zur-haemmermoosalm": "data/trail-details/seefeld-wanderung-zur-haemmermoosalm.js?v=c1beaa79e019",
-        "wipptal-zum-obernbergersee": "data/trail-details/wipptal-zum-obernbergersee.js?v=a7e97bc6f891"
+        "wipptal-zum-obernbergersee": "data/trail-details/wipptal-zum-obernbergersee.js?v=a7e97bc6f891",
+        "alpbachtal-berglsteiner-see": "data/trail-details/alpbachtal-berglsteiner-see.js?v=eb80f8679f26",
+        "alpbachtal-reintalersee-kramsach": "data/trail-details/alpbachtal-reintalersee-kramsach.js?v=4f8bbb0e4b98",
+        "seefeld-rundwanderung-um-den-weidachsee": "data/trail-details/seefeld-rundwanderung-um-den-weidachsee.js?v=1c0abfe94c4f",
+        "seefeld-rundwanderung-gleirschhoehe": "data/trail-details/seefeld-rundwanderung-gleirschhoehe.js?v=9e47218a05d4"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -757,8 +764,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 29,
-      "trails": "data/regions/switzerland-trails.js?v=4be96db7750d",
+      "trailCount": 37,
+      "trails": "data/regions/switzerland-trails.js?v=ee9f37dbb4f3",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -788,7 +795,15 @@
         "bern-wimmis-oey-maerzenbecher": "data/trail-details/bern-wimmis-oey-maerzenbecher.js?v=3fc132c76ee0",
         "bern-zweisimmen-burgenweg": "data/trail-details/bern-zweisimmen-burgenweg.js?v=0582bf556631",
         "bern-adelboden-buetschi-hahnenmoos": "data/trail-details/bern-adelboden-buetschi-hahnenmoos.js?v=9be00b5545c6",
-        "bern-gasterntal-selden-gandboedeli": "data/trail-details/bern-gasterntal-selden-gandboedeli.js?v=8edde337619b"
+        "bern-gasterntal-selden-gandboedeli": "data/trail-details/bern-gasterntal-selden-gandboedeli.js?v=8edde337619b",
+        "surselva-brigels-survitg": "data/trail-details/surselva-brigels-survitg.js?v=0a7e463e3de1",
+        "surselva-brigels-la-cuorta": "data/trail-details/surselva-brigels-la-cuorta.js?v=b97f04ea2dad",
+        "surselva-vella-triel": "data/trail-details/surselva-vella-triel.js?v=09df5904617b",
+        "surselva-brigels-naul": "data/trail-details/surselva-brigels-naul.js?v=deb6405951ce",
+        "surselva-brigels-lake-loop": "data/trail-details/surselva-brigels-lake-loop.js?v=0c31aa518c6b",
+        "surselva-obersaxen-meierhof-pifal": "data/trail-details/surselva-obersaxen-meierhof-pifal.js?v=aeabbaf62c4c",
+        "surselva-brigels-plaun-da-plaids": "data/trail-details/surselva-brigels-plaun-da-plaids.js?v=41b9e3062e64",
+        "surselva-valendas-alix": "data/trail-details/surselva-valendas-alix.js?v=081620c993c9"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1203,6 +1218,9 @@
     "mezzolombardo-val-del-ri": "dolomites",
     "bosentino-madonna-del-feles": "dolomites",
     "albiano-lago-di-santa-colomba": "dolomites",
+    "passo-sommo-forte-sommo-alto": "dolomites",
+    "val-genova-nardis-lares": "dolomites",
+    "monterovere-rio-torto": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1451,6 +1469,10 @@
     "kufsteinerland-winterspaziergang-um-den-thiersee": "tyrol",
     "seefeld-wanderung-zur-haemmermoosalm": "tyrol",
     "wipptal-zum-obernbergersee": "tyrol",
+    "alpbachtal-berglsteiner-see": "tyrol",
+    "alpbachtal-reintalersee-kramsach": "tyrol",
+    "seefeld-rundwanderung-um-den-weidachsee": "tyrol",
+    "seefeld-rundwanderung-gleirschhoehe": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -1479,7 +1501,15 @@
     "bern-wimmis-oey-maerzenbecher": "switzerland",
     "bern-zweisimmen-burgenweg": "switzerland",
     "bern-adelboden-buetschi-hahnenmoos": "switzerland",
-    "bern-gasterntal-selden-gandboedeli": "switzerland"
+    "bern-gasterntal-selden-gandboedeli": "switzerland",
+    "surselva-brigels-survitg": "switzerland",
+    "surselva-brigels-la-cuorta": "switzerland",
+    "surselva-vella-triel": "switzerland",
+    "surselva-brigels-naul": "switzerland",
+    "surselva-brigels-lake-loop": "switzerland",
+    "surselva-obersaxen-meierhof-pifal": "switzerland",
+    "surselva-brigels-plaun-da-plaids": "switzerland",
+    "surselva-valendas-alix": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2164,6 +2194,21 @@
     "valle-po-alpetto-bule-loop": "rifugio-alpetto-vallone-bule-loop-meire-dacant",
     "piedmont-tino-aime-gravere-losa-direct": "gravere-madonna-della-losa-direct-path-tino-aime",
     "piedmont-tino-aime-carboneri-frais": "carboneri-frais-sentiero-dei-franchi-tino-aime",
+    "surselva-brigels-survitg": "survitg-history-path-from-brigels-and-back",
+    "surselva-brigels-la-cuorta": "la-cuorta-loop-brigels-waltensburg",
+    "surselva-vella-triel": "vella-triel-loop",
+    "surselva-brigels-naul": "naul-walk-from-brigels-and-back",
+    "surselva-brigels-lake-loop": "brigels-lake-loop",
+    "surselva-obersaxen-meierhof-pifal": "meierhof-miraniga-pifal-loop",
+    "surselva-brigels-plaun-da-plaids": "plaun-da-plaids-from-brigels-and-back",
+    "surselva-valendas-alix": "alix-puzzle-trail-valendas",
+    "passo-sommo-forte-sommo-alto": "forte-sommo-alto-passo-sommo",
+    "val-genova-nardis-lares": "val-genova-cascate-nardis-lares",
+    "monterovere-rio-torto": "sentiero-del-rio-torto-monterovere",
+    "alpbachtal-berglsteiner-see": "berglsteiner-see-leichter-lernen-wanderweg",
+    "alpbachtal-reintalersee-kramsach": "reintalersee-kramsach",
+    "seefeld-rundwanderung-um-den-weidachsee": "rundwanderung-um-den-weidachsee",
+    "seefeld-rundwanderung-gleirschhoehe": "rundwanderung-gleirschhoehe",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2849,6 +2894,21 @@
     "rifugio-alpetto-vallone-bule-loop-meire-dacant": "valle-po-alpetto-bule-loop",
     "gravere-madonna-della-losa-direct-path-tino-aime": "piedmont-tino-aime-gravere-losa-direct",
     "carboneri-frais-sentiero-dei-franchi-tino-aime": "piedmont-tino-aime-carboneri-frais",
+    "survitg-history-path-from-brigels-and-back": "surselva-brigels-survitg",
+    "la-cuorta-loop-brigels-waltensburg": "surselva-brigels-la-cuorta",
+    "vella-triel-loop": "surselva-vella-triel",
+    "naul-walk-from-brigels-and-back": "surselva-brigels-naul",
+    "brigels-lake-loop": "surselva-brigels-lake-loop",
+    "meierhof-miraniga-pifal-loop": "surselva-obersaxen-meierhof-pifal",
+    "plaun-da-plaids-from-brigels-and-back": "surselva-brigels-plaun-da-plaids",
+    "alix-puzzle-trail-valendas": "surselva-valendas-alix",
+    "forte-sommo-alto-passo-sommo": "passo-sommo-forte-sommo-alto",
+    "val-genova-cascate-nardis-lares": "val-genova-nardis-lares",
+    "sentiero-del-rio-torto-monterovere": "monterovere-rio-torto",
+    "berglsteiner-see-leichter-lernen-wanderweg": "alpbachtal-berglsteiner-see",
+    "reintalersee-kramsach": "alpbachtal-reintalersee-kramsach",
+    "rundwanderung-um-den-weidachsee": "seefeld-rundwanderung-um-den-weidachsee",
+    "rundwanderung-gleirschhoehe": "seefeld-rundwanderung-gleirschhoehe",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
