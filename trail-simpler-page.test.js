@@ -1,0 +1,63 @@
+/**
+ * The simpler trail page (21 Nov review, approved mock-ups): the Save heart
+ * beside the name, the verdict in words, four facts, two actions plus More,
+ * the photo credit as a caption and one Layers icon.
+ */
+const fs = require('fs');
+const path = require('path');
+
+const read = (file) => fs.readFileSync(path.join(__dirname, file), 'utf8');
+
+describe('the simpler trail page', () => {
+  const html = read('trail.html');
+  const trail = read('trail.js');
+  const blueprint = read('trail-blueprint.js');
+  const recommendation = read('trail-recommendation.js');
+  const phrasesIt = read('i18n-phrases-it.js');
+
+  test('four facts: Distance, Time, Climb and Steepness', () => {
+    expect(trail).toContain("[tx('Gentle'), tx('Moderately steep'), tx('Steep')][Number(t.terrainRank)]");
+    expect(trail).toContain("tx('Time')");
+    expect(trail).toContain("tx('Climb')");
+    expect(trail).toContain("tx('Steepness')");
+    expect(trail).not.toContain("window.t('trail.fact.difficulty')");
+    expect(trail).not.toContain("window.t('trail.fact.high')");
+  });
+
+  test('the time fits a quarter of the row', () => {
+    expect(trail).toContain('function compactHours(value)');
+    expect(trail).toContain("+ ' h'");
+  });
+
+  test('the verdict is words, not a percentage', () => {
+    expect(recommendation).toContain('td2-verdict-pill');
+    expect(recommendation).not.toContain('td2-verdict-score');
+  });
+
+  test('out of season, Save for the month leads and Record moves into More', () => {
+    expect(html).toContain('id="tdSaveForSeason"');
+    expect(html).toContain('id="tdMoreRecord"');
+    expect(blueprint).toContain("seasonForActions.backInSeason(t.season, new Date().getMonth() + 1)");
+    expect(blueprint).toContain("tx('Save for {month}', { month })");
+    expect(html).toContain('html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{display:none;}');
+    expect(phrasesIt).toContain('"Save for {month}": "Salva per {month}"');
+    expect(phrasesIt).toContain('"Saved for {month}": "Salvato per {month}"');
+  });
+
+  test('More is a bottom sheet on phones', () => {
+    expect(html).toContain('.td2-hero .td2-more-menu{position:fixed;top:auto;left:0;right:0;bottom:0;');
+    expect(html).toContain('.td2-hero:has(.td2-more[open]){z-index:95;}');
+  });
+
+  test('Save is a heart icon with its words in the label', () => {
+    expect(html).toContain('<button id="detailSaveBtn" class="td2-save-icon"');
+    expect(trail).toContain("saveBtn.setAttribute('aria-label', saveLabel);");
+    expect(trail).toContain("saveBtn.setAttribute('aria-pressed', String(!!isFav));");
+  });
+
+  test('Layers stays an icon when opened and closed', () => {
+    expect(html).toContain('class="map-btn map-btn--icon"');
+    expect(trail).not.toContain("tx('Close') + ' ✕'");
+    expect(trail).toContain('layersBtn.innerHTML = open ? closeIcon : layersIcon;');
+  });
+});

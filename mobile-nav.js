@@ -704,8 +704,12 @@
         // ships a plain homepage-login anchor, load the auth stack on
         // demand instead of navigating away.
         let authLoading = null;
-        function lazyOpenLogin(control){
-          if(window.DoloPawsAuthUI){ window.DoloPawsAuthUI.openLogin(); return; }
+        function openAuth(mode){
+          if(mode === 'signup' && window.DoloPawsAuthUI.openSignup) window.DoloPawsAuthUI.openSignup();
+          else window.DoloPawsAuthUI.openLogin();
+        }
+        function lazyOpenLogin(control, mode){
+          if(window.DoloPawsAuthUI){ openAuth(mode); return; }
           if(authLoading) return;
           if('disabled' in control) control.disabled = true;
           function loadScript(src){
@@ -727,14 +731,17 @@
           authLoading = Promise.all([import(firebaseUrl), script])
             .then(() => {
               if('disabled' in control) control.disabled = false;
-              if(window.DoloPawsAuthUI) window.DoloPawsAuthUI.openLogin();
+              if(window.DoloPawsAuthUI) openAuth(mode);
             })
             .catch((err) => {
               // Offline or blocked: fall back to the homepage flow.
               console.warn('ORMA lazy login failed:', err);
-              window.location.href = '/?view=login&next=' + encodeURIComponent(pagePath);
+              window.location.href = '/?view=' + (mode === 'signup' ? 'signup' : 'login') + '&next=' + encodeURIComponent(pagePath);
             });
         }
+        // A page's own "Log in" / "Create a free account" buttons (the
+        // Account page's logged-out card) open the same dialog in place.
+        window.DoloPawsNavAuth = { open(mode, control){ lazyOpenLogin(control || {}, mode); } };
         if(loginEl){
           linksEl.appendChild(loginEl);
           // Reused static anchors would still bounce, intercept them.
@@ -745,7 +752,7 @@
               lazyOpenLogin(loginEl);
             });
           }
-        } else if(pageFile.toLowerCase() !== 'account.html'){
+        } else {
           const login = document.createElement('button');
           login.type = 'button';
           login.id = 'accountBtn';

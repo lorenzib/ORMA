@@ -14,6 +14,7 @@
       description:'A three-day Dolomites shortlist built around Lago di Braies, Lago di Carezza and Montiggler Seen. Use each trail page to compare the drive, climb, water and terrain before choosing the order.',
       coverImage:'images/lago-di-carezza.webp', chips:['Circular routes','Lakeside scenery','Compare distance and climb'],
       countryCode:'IT', country:'Italy', region:'dolomites', regionLabel:'Dolomites', tripLength:'3 days',
+      months:[5,6,7,8,9,10],
       trailIds:['lago-braies','lago-carezza','osm-3202880'],
     },
     {
@@ -21,6 +22,7 @@
       description:'A Dolomites week built around routes where a rifugio or mountain stop is part of the day. Opening dates and dog rules can change, so confirm them directly before relying on a stop.',
       coverImage:'images/trails/nuvolau-commons.jpg', chips:['Mapped mountain stops','Long-lunch potential','Check current opening'],
       countryCode:'IT', country:'Italy', region:'dolomites', regionLabel:'Dolomites', tripLength:'5 days',
+      months:[6,7,8,9],
       trailIds:['tre-cime','lago-braies','geotrail-bulla','giro-del-bulacia','sentiero-hans-e-paula-steger'],
     },
     {
@@ -28,6 +30,7 @@
       description:'A Dolomites base for easier days: the selected routes are under 5 km, use gentle or mixed terrain and keep recorded ascent modest. Choose four to seven according to weather and recovery.',
       coverImage:'images/trails/alpe-siusi-awdy0ikcoo8dud0tseoi.jpg', chips:['Under 5 km','Up to 200 m climb','Gentle or mixed terrain'],
       countryCode:'IT', country:'Italy', region:'dolomites', regionLabel:'Dolomites', tripLength:'4–7 days',
+      months:[4,5,6,9,10,11],
       trailIds:['santa-maddalena','lago-braies','lago-carezza','valley-view','osm-3202880','osm-6244965','osm-6404633','osm-7546708'],
     },
     {
@@ -35,6 +38,7 @@
       description:'A Dolomites shortlist with recorded shade and at least one mapped water point. This is a planning aid, not a heat-safety guarantee: carry water and adjust every day for the forecast and your dog.',
       coverImage:'images/lago-di-carezza.webp', chips:['Recorded shade','Mapped water','Early starts still recommended'],
       countryCode:'IT', country:'Italy', region:'dolomites', regionLabel:'Dolomites', tripLength:'3–5 days',
+      months:[6,7,8],
       trailIds:['prato-piazza','lago-braies','lago-carezza','lago-sorapis','piancavallo'],
     },
     {
@@ -42,6 +46,7 @@
       description:'A Dolomites week of walks that can begin with a cable car, gondola or lift. Services and dog policies are seasonal, so use each trail’s access notes and verify the operator timetable.',
       coverImage:'images/trails/giro-del-sasso-lungo-friedrich-august-weg.jpg', chips:['Lift-assisted access','High-level starts','Verify dog policy'],
       countryCode:'IT', country:'Italy', region:'dolomites', regionLabel:'Dolomites', tripLength:'4–7 days',
+      months:[6,7,8,9],
       trailIds:['alpe-siusi','seceda','sentiero-hans-e-paula-steger','osm-1116675','osm-11828233','osm-11855879','osm-19697977'],
     },
     {
@@ -49,6 +54,7 @@
       description:'Walks the tourist boards publish for winter and keep clear, away from ski runs and cross-country tracks. Paths can still be icy: take spikes, walk in daylight and check each trail page before you go.',
       coverImage:'images/trails/winter-voels-voelser-weiher-snowy-path.jpg', chips:['Cleared winter paths','Off ski runs and ski tracks','Under 350 m climb'],
       countryCode:'IT', country:'Italy', region:'dolomites', regionLabel:'Dolomites', tripLength:'3–5 days',
+      months:[12,1,2,3],
       trailIds:['winter-voels-voelser-weiher','winter-pozza-canto-acqua','winter-steinegg-osservatorio','winter-carezza-passeggiata-elisabetta','winter-maranza-valle-altafossa','fassa-moena-soraga-someda','fassa-ciajeole-malga-roncac'],
     },
     {
@@ -56,6 +62,7 @@
       description:'A Savoy week of lakeside circuits, from short outings to longer mountain loops. Use the individual trail pages to group nearby valleys and balance distance and climb across the stay.',
       coverImage:'images/boucle-du-lac-vert.webp', chips:['Circular routes','Lakeside scenery','Week-long shortlist'],
       countryCode:'FR', country:'France', region:'savoy', regionLabel:'Savoy', tripLength:'5–7 days',
+      months:[5,6,7,8,9,10],
       trailIds:['osm-6250300','osm-9933643','osm-16395076','osm-13338113','osm-14377007','osm-14378946','osm-19541366'],
     },
     {
@@ -63,6 +70,7 @@
       description:'A two-day Savoy pairing for times when exposed ground is less appealing. Shade changes with season and time of day, so check each trail and the forecast before setting out.',
       coverImage:'images/trails/osm-3982382-guiers-les-echelles.jpg', chips:['Recorded shade','Woodland character','Weekend pairing'],
       countryCode:'FR', country:'France', region:'savoy', regionLabel:'Savoy', tripLength:'2 days',
+      months:[6,7,8,9],
       trailIds:['osm-3982382','osm-6250300'],
     },
     {
@@ -70,6 +78,7 @@
       description:'A Savoy shortlist where a hut or mountain stop can anchor the day. Opening dates and dog rules can change, so confirm them directly before relying on a stop.',
       coverImage:'images/trails/osm-18055492-pointe-percee.jpg', chips:['Mapped mountain stops','Long-lunch potential','Check current opening'],
       countryCode:'FR', country:'France', region:'savoy', regionLabel:'Savoy', tripLength:'3–5 days',
+      months:[6,7,8,9],
       trailIds:['osm-6250300','osm-9933643','osm-18055492','osm-14864704','osm-16322228'],
     },
     {
@@ -77,6 +86,7 @@
       description:'A Savoy base for easier days: each route is under 5 km, uses gentle or mixed terrain and keeps recorded ascent modest. Pick the nearest options rather than crossing the whole region each day.',
       coverImage:'images/boucle-du-marais-des-chassettes.webp', chips:['Under 5 km','Up to 200 m climb','Gentle or mixed terrain'],
       countryCode:'FR', country:'France', region:'savoy', regionLabel:'Savoy', tripLength:'4–6 days',
+      months:[4,5,6,9,10,11],
       trailIds:['osm-3982382','osm-6250300','osm-10116283','osm-10116380','osm-16322228','osm-16395076'],
     },
     {
@@ -84,6 +94,7 @@
       description:'A Savoy shortlist with recorded shade and at least one mapped water point. This is a planning aid, not a heat-safety guarantee: carry water and adjust every day for the forecast and your dog.',
       coverImage:'images/trails/osm-14864704-lac-annecy-taillefer.jpg', chips:['Recorded shade','Mapped water','Early starts still recommended'],
       countryCode:'FR', country:'France', region:'savoy', regionLabel:'Savoy', tripLength:'3–4 days',
+      months:[6,7,8],
       trailIds:['osm-3982382','osm-6250300','osm-11517208','osm-14864704'],
     },
     {
@@ -91,6 +102,7 @@
       description:'A Savoy shortlist of walks that can begin with a cable car, gondola or lift. Services and dog policies are seasonal, so use each trail’s access notes and verify the operator timetable.',
       coverImage:'images/trails/osm-11517208-beauregard-track.jpg', chips:['Lift-assisted access','High-level starts','Verify dog policy'],
       countryCode:'FR', country:'France', region:'savoy', regionLabel:'Savoy', tripLength:'3–5 days',
+      months:[6,7,8,9],
       trailIds:['osm-11517208','osm-9937537','osm-12745924','osm-14375158','osm-14376573'],
     },
   ];
@@ -113,6 +125,13 @@
   }
 
   function all(){ return COLLECTIONS.map(shown); }
+  // A collection's months are when its idea fits the year: lake loops while
+  // the lakes are open, warm-day shade in summer, cleared paths in winter
+  // (audit finding 6: "Warmer Savoy days" was featured in November). Months
+  // are 1–12; a collection without months fits any time.
+  function fitsMonth(collection, month){
+    return !!collection && (!Array.isArray(collection.months) || collection.months.indexOf(month) !== -1);
+  }
   function get(id){ return shown(COLLECTIONS.find(collection => collection.id === id) || null); }
   function trailsFor(collectionOrId, trails){
     const collection = typeof collectionOrId === 'string' ? get(collectionOrId) : collectionOrId;
@@ -121,5 +140,5 @@
     return collection.trailIds.map(id => byId.get(id)).filter(Boolean);
   }
 
-  return Object.freeze({ all, get, trailsFor });
+  return Object.freeze({ all, get, trailsFor, fitsMonth });
 });

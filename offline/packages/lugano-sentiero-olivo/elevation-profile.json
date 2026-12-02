@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lugano-sentiero-olivo",
+  "distanceKm": 6.3,
+  "ascentM": 222,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 338
+    },
+    {
+      "km": 0.5,
+      "elev": 344
+    },
+    {
+      "km": 1,
+      "elev": 325
+    },
+    {
+      "km": 1.4,
+      "elev": 316
+    },
+    {
+      "km": 1.9,
+      "elev": 313
+    },
+    {
+      "km": 2.4,
+      "elev": 307
+    },
+    {
+      "km": 2.9,
+      "elev": 378
+    },
+    {
+      "km": 3.3,
+      "elev": 346
+    },
+    {
+      "km": 3.8,
+      "elev": 346
+    },
+    {
+      "km": 4.3,
+      "elev": 403
+    },
+    {
+      "km": 4.8,
+      "elev": 294
+    },
+    {
+      "km": 5.2,
+      "elev": 310
+    },
+    {
+      "km": 5.7,
+      "elev": 348
+    },
+    {
+      "km": 6.2,
+      "elev": 339
+    },
+    {
+      "km": 6.3,
+      "elev": 338
+    }
+  ]
+}

@@ -209,3 +209,30 @@ describe('collection cover captions in Italian', () => {
     expect(missing).toEqual([]);
   });
 });
+
+// Audit finding 6: the homepage featured "Warmer Savoy days" in November.
+describe('collections follow the month', () => {
+  test('every collection names the months it suits', () => {
+    collections.all().forEach(collection => {
+      expect(Array.isArray(collection.months)).toBe(true);
+      expect(collection.months.length).toBeGreaterThan(0);
+      collection.months.forEach(month => expect(month >= 1 && month <= 12).toBe(true));
+    });
+  });
+
+  test('warm-day shade is a summer idea and cleared paths a winter one', () => {
+    const hot = collections.get('hot-day');
+    const winter = collections.get('winter-walks');
+    expect(collections.fitsMonth(hot, 11)).toBe(false);
+    expect(collections.fitsMonth(hot, 7)).toBe(true);
+    expect(collections.fitsMonth(winter, 1)).toBe(true);
+    expect(collections.fitsMonth(winter, 7)).toBe(false);
+  });
+
+  test('every month has an Italian collection to feature', () => {
+    const italian = collections.all().filter(c => c.countryCode === 'IT');
+    for(let month = 1; month <= 12; month++){
+      expect(italian.some(c => collections.fitsMonth(c, month))).toBe(true);
+    }
+  });
+});
