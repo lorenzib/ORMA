@@ -4993,6 +4993,22 @@
       "quote": "Leicht · Strecke 4 km · Dauer 1:30 h · Aufstieg 180 hm · Abstieg 180 hm · “Leichte Wanderung ab Leutasch zur gemütlichen Hämmermoosalm (1.417 m) über einen breiten, allmählich ansteigenden Weg, ideal für Familien.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-01T23:30:00.000Z"
+    },
+    "tremosine-monte-bestone-panorami": {
+      "url": "https://www.outdooractive.com/it/r/811002368",
+      "publisher": "Comunità Montana Parco Alto Garda Bresciano (Outdooractive)",
+      "name": "Bestone – Panorami sul Garda",
+      "quote": "Distanza 3,6 km · Durata 1:25 h · Salita 214 m · Discesa 228 m · Difficoltà T2 · “Il percorso è percorribile in tutte le stagioni”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T12:00:00.000Z"
+    },
+    "malcesine-faigo-san-michele": {
+      "url": "https://www.outdooractive.com/it/r/53073019",
+      "publisher": "Regione del Veneto (Outdooractive; text by the Comune di Malcesine – Visit Malcesine)",
+      "name": "A Faigo e a San Michele sul sentiero della Salute",
+      "quote": "Distanza 9,3 km · Durata 3:28 h · Salita 568 m · Discesa 571 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T12:00:00.000Z"
     }
   }
 }

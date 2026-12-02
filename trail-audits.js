@@ -82183,6 +82183,142 @@
       ],
       startPoint: { lat: 47.365344, lng: 11.09365, label: "The Salzbach hikers’ car park (P5) in the Gaistal, Leutasch (1,234 m)" },
       desc: "An easy family walk from the Gaistal in Leutasch up a broad forest track to the Hämmermoosalm, under the Wetterstein, and back the same way. 4 km, about 1 h 30."
+    },
+    'tremosine-monte-bestone-panorami': {
+      // Hand audit: 2 December 2026, verified on arrival (Lake Garda batch 1, board walk on Outdooractive).
+      // the Comunità Montana Parco Alto Garda Bresciano, the public body that runs the Alto Garda Bresciano regional park, on Outdooractive: “Bestone – Panorami sul Garda”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Tremosine sul Garda (no dog rule of its own online: its regulations list on the Municipium site, the Halley atti generali and ordinances were checked 2 Dec 2026), so the national rule applies. Park: no visitor rule with a dog clause found; the park’s Regolamento faunistico (2019) art. 9 only bans dog training and hunting use in the Parco Naturale. Alto Garda Bresciano regional park on the whole line; no Natura 2000 site (Regione Lombardia geoportal, Rete Natura 2000 and AreeProtette services; national PCN Natura 2000 WMS). Roads: no tertiary or bigger road; about 1.2 km of quiet asphalt lanes (Via delle Balze, Via Gardarama and the communal road back from Fornaci), about a third of the walk. OSM marks about 1.2 km as T2 (mountain_hiking), and the park grades the walk T2: caution line. High point 910 m; the park recommends every month (“percorribile in tutte le stagioni”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Campi (Voltino) – Bocchetta Rocca – Monte Bestone – Fornaci, Tremosine sul Garda",
+      distance: 3.6,
+      elevation: 214,
+      hours: '1.42',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Località Campi, as the park publishes it (3.6 km, 214 m up, 228 m down, 1:25 h, T2): up the ridge to Monte Bestone and down the old military path to Fornaci.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Località Campi above Voltino in Tremosine sul Garda, where the park says you can park near the start; you can also leave the car at Pertica near Vesio and walk up the communal road.",
+        "sequence": "From Campi follow the signs for the Hotel Le Balze. Past the hotel, keep north to the end of the asphalt, where the signed path of the Bassa Via del Garda (110, BVG) starts on the left. Climb along the ridge to the Bocchetta Rocca saddle, then make the last climb to the top of Monte Bestone, with its bell and the view over the whole lake. From the bell the descent starts: the first stretch is steep, so go carefully. Soon after, turn left onto the old military path, which zigzags down more gently to the meadows of Fornaci. From Fornaci follow the white road south and then the communal road back to Campi.",
+        "switches": "Signs for the Hotel Le Balze; at the end of the asphalt, left onto the 110 BVG path; along the ridge to the Bocchetta Rocca; up to the bell on Monte Bestone; steep descent, then left onto the old military path; down to the meadows of Fornaci; the white road south and the communal road back to Campi.",
+        "sources": [
+          {
+            "label": "Parco Alto Garda Bresciano, Bestone – Panorami sul Garda (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/811002368",
+            "authority": "Comunità Montana Parco Alto Garda Bresciano",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Lake Garda and Monte Baldo from the Monte Bestone ridge (kalehmann on Mapillary, CC BY-SA 4.0), 17 October 2019, 27 m from the line.",
+        route: "Official loop of 3.6 km from Località Campi above Voltino, Tremosine sul Garda, as the Comunità Montana Parco Alto Garda Bresciano, the public body that runs the Alto Garda Bresciano regional park, on Outdooractive publishes it; the stored line is drawn on 19 OSM ways along the published line, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Campi past the Hotel Le Balze to the end of the asphalt, then the signed Bassa Via del Garda path (110 BVG) along the ridge to the Bocchetta Rocca and Monte Bestone; down the old military path to Fornaci and back to Campi on the white road and the communal road.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.6 km, 214 m up and 228 m down, 1:25 h, T2, between 696 m and 910 m (Comunità Montana Parco Alto Garda Bresciano, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Alto Garda Bresciano, “Bestone – Panorami sul Garda” (Outdooractive tour 811002368, with figures, directions and line)",
+          "Comune di Tremosine sul Garda publishes no dog regulation online (checked its regulations list, the Halley atti generali and ordinances on 2 December 2026), so the Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "Parco Alto Garda Bresciano: no visitor regulation with a dog clause published online; the Regolamento faunistico (Assemblea n. 11 of 1 July 2019) art. 9 only bans dog training and hunting use in the Parco Naturale",
+          "Regione Lombardia geoportal (Rete Natura 2000 and AreeProtette services) and the national PCN Natura 2000 service: Parco Alto Garda Bresciano on the line, no Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 1.2 km of mountain path (T2) on the ridge and the summit: stony and steep in places, sure footing needed","The first stretch of the descent from the summit bell is steep and can be slippery after rain: keep your dog close and go slowly","Little shade on the open ridge: in summer go early or late, and carry water for your dog","About 1.2 km on quiet asphalt lanes at the start and the end: keep your dog close for cars"],
+      terrainType: "Quiet lanes, a stony ridge path and an old military path",
+      shadeDescription: "Mostly open: low pines and scrub on the ridge, some trees on the military path down to Fornaci.",
+      terrainDescription: "A short loop on Monte Bestone, one of the classic viewpoints of Tremosine on its terrace high above Lake Garda. The signed Bassa Via del Garda, the path that crosses the Alto Garda Bresciano park from Salò to Limone, climbs a narrow ridge to the Bocchetta Rocca and the summit bell, with the lake and Monte Baldo opening below. An old military path zigzags down to the meadows of Fornaci.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Hotels and restaurants at Campi and Voltino near the start. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the steep summit descent and on the lanes at the start and the end, and carry a lead and a muzzle, as the national rule asks.",
+      tips: "Park at Campi above Voltino: 3.6 km with 214 m of climb, about 1 h 25 as the park gives. Good all year on a clear day; in summer go early, as the ridge has little shade.",
+      sourceLinks: [
+        { label: "Parco Alto Garda Bresciano, Bestone – Panorami sul Garda (Outdooractive)", url: "https://www.outdooractive.com/it/r/811002368" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lombardia geoportal, protected-area and Natura 2000 services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.789589, lng: 10.761624, label: "Località Campi above Voltino, Tremosine sul Garda, the published start" },
+      desc: "A short loop above Tremosine up a ridge of the Bassa Via del Garda to the bell on Monte Bestone, with one of the widest views over Lake Garda, and down an old military path. The park lists 3.6 km, 214 m up, 1 h 25."
+    },
+    'malcesine-faigo-san-michele': {
+      // Hand audit: 2 December 2026, verified on arrival (Lake Garda batch 1, board walk on Outdooractive).
+      // the Regione del Veneto on Outdooractive, with the Comune di Malcesine’s route text: “A Faigo e a San Michele sul sentiero della Salute”, drawn on 56 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Malcesine. Dogs: Malcesine Regolamento di decoro urbano (DCC 16 of 28 April 2025) art. 25 c.2, dogs always on a lead outside areas set aside for them, muzzle if dangerous; €50 fine (c.11). Natura 2000: ZSC/ZPS IT3210039 Monte Baldo Ovest on the upper part of the loop (about 1.5 km, 6 of 35 samples; national PCN Natura 2000 WMS). Roads: about 240 m on the SR249 Via Gardesana (primary) at the start and end in Malcesine, under 300 m, plus crossings of the Via Panoramica; lanes (Via Navene Vecchia, Via Bassinel, Via Fubia, Via del Vaas and others) about 44%, under half. OSM marks about 270 m as T2 (mountain_hiking) above Via Fubia: caution line. The page text gives “9,5 km su 780 m di dislivello”; its figure box, used here, gives 9.3 km and 568 m, which the drawn line (9.12 km) matches. One time only (3:28 h). The loop passes near the middle station of the Malcesine – Monte Baldo cable car, which it does not need. High point 656 m; the Regione recommends every month.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malcesine – Via Navene Vecchia – Faigo – San Michele – Val di Goa, Monte Baldo",
+      distance: 9.3,
+      elevation: 568,
+      hours: '3.47',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the centre of Malcesine, as the Regione del Veneto publishes the Comune di Malcesine’s route (9.3 km, 568 m up, 571 m down, 3:28 h): up to Faigo by the mule track and path 4, back by San Michele, the Sentiero della Salute and the Val di Goa.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the tourist information office on Via Gardesana in the centre of Malcesine. The page lists car parks at Campogrande behind the information office, Piazza Statuto by the harbour (closed on Saturday mornings for the market), Paina north of the castle and the Ex Colonie Milano on Via Navene Vecchia just past the cable-car station.",
+        "sequence": "From Malcesine take Via Navene Vecchia and, at the top of the climb, the road climbing on the right. Carry on along the mule track: keep left at the first fork and right at the second. Cross the Via Panoramica and keep climbing, following the signs for Monte Fubia – San Michele. After a steep climb the concrete ends and the path begins. At the fork keep right and climb on path 4 for Faigo and San Michele. At Faigo there is a large meadow and a level stretch of white road. Where it meets the road, climb left for five minutes on the concrete road of the Prai, then take the first road on the right, downhill, towards the middle station of the Malcesine – Monte Baldo cable car. Just before the station take the path on the left into the wood, signed for San Maggiore. At the chapel of San Michele stay on the upper path and go down through the wood on the Sentiero della Salute. Out of the wood, go on downhill to the left and turn right after the concrete descent. At the wayside shrine keep going down on Via del Vaas, the road on the left. Cross the Via Panoramica on a short mule track that cuts the bend, come out on the Via Panoramica again just above a hotel, take the shortcut on the right just after the hotel and the first descent on the left, which leads from the Val di Goa to Via Monti. In the Val di Goa a small stream may need crossing in a couple of places on rainy days. From Via Monti keep straight on downhill back to Malcesine.",
+        "switches": "Via Navene Vecchia, then the road climbing on the right; the mule track, left at the first fork and right at the second; across the Via Panoramica, signs for Monte Fubia – San Michele; right at the fork onto path 4 for Faigo and San Michele; the meadow of Faigo; left for five minutes on the concrete road of the Prai, then the first road right towards the cable-car middle station; the path left into the wood for San Maggiore; at San Michele the upper path, down the Sentiero della Salute; left downhill out of the wood, right after the concrete descent; Via del Vaas from the shrine; across the Via Panoramica, the shortcut right after the hotel and the first descent left through the Val di Goa; Via Monti straight down to Malcesine.",
+        "sources": [
+          {
+            "label": "Regione del Veneto, A Faigo e a San Michele sul sentiero della Salute (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/53073019",
+            "authority": "Regione del Veneto",
+            "tag": "regional government",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Cherry trees in blossom in the meadows between Faigo and San Michele, on the walk (Allie_Caulfield on Wikimedia Commons, CC BY 2.0), 11 April 2017, 4 m from the line.",
+        route: "Official loop of 9.3 km from The tourist information office on Via Gardesana in Malcesine, as the Regione del Veneto on Outdooractive, with the Comune di Malcesine’s route text publishes it; the stored line is drawn on 56 OSM ways along the published line, 9.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the information office in Malcesine up Via Navene Vecchia and the mule track, across the Via Panoramica and on path 4 (signs Monte Fubia – San Michele, then Faigo and San Michele) to Faigo; the road of the Prai, the path for San Maggiore to the chapel of San Michele; down the Sentiero della Salute, Via del Vaas and the Val di Goa to Via Monti and back into Malcesine.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, the start (OSM nodes 3649259738, 4315393994, 11238508701, 13007145801).",
+        elevation: "Official: 9.3 km, 568 m up and 571 m down, 3:28 h, Media, between 85 m and 656 m (Regione del Veneto, Outdooractive; the page’s own text rounds the walk to 9.5 km and 780 m)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, “A Faigo e a San Michele sul sentiero della Salute” (Outdooractive tour 53073019, with figures, directions and line)",
+          "Comune di Malcesine, Regolamento comunale di decoro urbano (DCC n. 16 of 28 April 2025), art. 25 c.2: dogs must always be on a lead except in places set aside for them, and muzzled if dangerous; art. 25 c.8: no dogs in play areas; €50 fine (art. 25 c.11)",
+          "Regione del Veneto, DGR 786/2016 Allegato A (Natura 2000 conservation measures, Alpine region), for ZSC/ZPS IT3210039 Monte Baldo Ovest: no dog ban; art. 99 restates the national lead rule; art. 278 asks walkers to stay on paths near black-grouse display grounds from 1 April to 30 May, 04:00–08:00",
+          "National PCN Natura 2000 service (SP.SITIPROTETTI.SIC_ZSC_ZPS): IT3210039 Monte Baldo Ovest on the upper part of the loop",
+          "OpenStreetMap ways along the board’s line (56 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 240 m on the Via Gardesana (SR249) in the centre of Malcesine at the start and the end, and crossings of the Via Panoramica: keep your dog on a short lead there","Steep concrete and cobbled climbs above Malcesine, and about 270 m of mountain path (T2) above Via Fubia: sure footing needed","In the Val di Goa a small stream may need crossing in a couple of places after rain","Grazing animals are possible in the meadows of Faigo and the Prai: keep your dog close and give them room"],
+      terrainType: "Village lanes, old mule tracks, woodland paths and meadow tracks",
+      shadeDescription: "About half in woods of oak and chestnut on the climb and on the Sentiero della Salute; the olive groves above the town and the meadows of Faigo are open.",
+      terrainDescription: "A loop up the lower slopes of Monte Baldo from Malcesine, the old lakeside town under its Scaliger castle. Old mule tracks paved in stone and a woodland path climb between olive groves to the open meadows of Faigo, with the lake below. The way back passes the small chapel of San Michele and runs down the Sentiero della Salute, a wooded path, and the quiet Val di Goa into town.",
+      waterDescription: "OSM maps drinking water at about km 8.1, near the end in Malcesine; bars and restaurants at the start and near the cable-car middle station at San Michele. Bring water and a bowl for your dog for the climb.",
+      dogNotes: "Keep your dog on a lead for the whole walk: Malcesine requires dogs on a lead everywhere outside dog areas, with a muzzle for dangerous dogs. No dogs in play areas. The upper part of the loop is in the Monte Baldo Natura 2000 site: stay on the path.",
+      tips: "Park in one of Malcesine’s car parks the page lists, or come by boat or bus: 9.3 km with 568 m of climb, about 3 h 30 as the page gives. Good all year; in summer start early, as the olive groves above the town are hot.",
+      sourceLinks: [
+        { label: "Regione del Veneto, A Faigo e a San Michele sul sentiero della Salute (Outdooractive)", url: "https://www.outdooractive.com/it/r/53073019" },
+        { label: "Comune di Malcesine, Regolamento di decoro urbano 2025 (PDF), art. 25", url: "https://www.comunemalcesine.it/media/2843/regolamento-malcesine-decoro-urbano-dc-n-16-del-28042025.pdf" },
+        { label: "Regione del Veneto, DGR 786/2016 Allegato A, Natura 2000 conservation measures (PDF)", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.763786, lng: 10.809872, label: "The tourist information office on Via Gardesana in Malcesine, the published start" },
+      desc: "A hill loop from the centre of Malcesine up old mule tracks and path 4 to the meadows of Faigo and the chapel of San Michele on Monte Baldo, and back down the Sentiero della Salute and the Val di Goa. 9.3 km, 568 m up, about 3 h 30."
     }
   };
 

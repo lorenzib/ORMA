@@ -2678,6 +2678,16 @@
       "name": "To the Hämmermoosalm",
       "slug": "wanderung-zur-haemmermoosalm",
       "gloss": "a broad forest track from the Salzbach car park in the Gaistal up to the Hämmermoosalm hut, and back the same way"
+    },
+    "tremosine-monte-bestone-panorami": {
+      "name": "Monte Bestone above Tremosine",
+      "slug": "monte-bestone-tremosine-loop",
+      "gloss": "a short ridge loop from Campi above Tremosine up the Bassa Via del Garda to the Bocchetta Rocca and the bell on top of Monte Bestone, with all of Lake Garda below, and down an old military path to the meadows of Fornaci"
+    },
+    "malcesine-faigo-san-michele": {
+      "name": "Faigo and San Michele above Malcesine",
+      "slug": "faigo-san-michele-malcesine-loop",
+      "gloss": "a hill loop from the lakeside centre of Malcesine up old mule tracks and path 4 through olive groves and woods to the meadows of Faigo and the chapel of San Michele on the slopes of Monte Baldo, and back down the Sentiero della Salute and the Val di Goa"
     }
   }
 }

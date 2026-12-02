@@ -1203,6 +1203,12 @@
       ],
       "highPoint": 397
     },
+    "malcesine-faigo-san-michele": {
+      "regions": [
+        "IT-34-VR-01"
+      ],
+      "highPoint": 583
+    },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "regions": [
         "IT-32-BZ-08",
@@ -2671,6 +2677,12 @@
         "IT-32-BZ-19"
       ],
       "highPoint": 1162
+    },
+    "tremosine-monte-bestone-panorami": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 891
     },
     "trento-cadine-sorasas": {
       "regions": [

@@ -4371,6 +4371,23 @@
       }
     },
     {
+      "id": "malcesine-faigo-san-michele",
+      "approvedReviewId": "commons-malcesine-faigo-san-michele-on-route",
+      "approvedAt": "2026-12-02T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/malcesine-faigo-san-michele.jpg",
+        "heroImage": "images/trails/malcesine-faigo-san-michele.jpg",
+        "imageAlt": "Two cherry trees in full white blossom stand in a bright green sloping meadow, with more blossoming trees, a wooden fence and wooded hills behind under a pale sky",
+        "imageCredit": "Cherry trees in blossom in the meadows between Faigo and San Michele, on the walk",
+        "imageCreditText": "Cherry trees in blossom in the meadows between Faigo and San Michele, on the walk by Allie_Caulfield",
+        "imageCreator": "Allie_Caulfield",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2017-04-10_04-14_Gardasee_067_Malcesine,_Monte_Baldo_(34208134942).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof",
       "approvedReviewId": "commons-meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",
@@ -9085,6 +9102,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Villabassa_-_Comune_di_Villabassa_-_2023-09-10_03-11-35_001.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tremosine-monte-bestone-panorami",
+      "approvedReviewId": "mapillary-tremosine-monte-bestone-panorami-on-route",
+      "approvedAt": "2026-12-02T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tremosine-bestone-panorami.jpg",
+        "heroImage": "images/trails/tremosine-bestone-panorami.jpg",
+        "imageAlt": "Pine branches frame a wide view down to the blue lake, with the hamlets and hotels of Tremosine on a wooded slope and the long grey ridge of Monte Baldo across the water under white clouds",
+        "imageCredit": "Lake Garda and Monte Baldo from the Monte Bestone ridge",
+        "imageCreditText": "Lake Garda and Monte Baldo from the Monte Bestone ridge by kalehmann",
+        "imageCreator": "kalehmann",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=307354710973745",
         "imageSourceType": "licensed-source"
       }
     },

@@ -408,8 +408,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 661 and 659 with the first North Tyrol walks: around the
     // Thiersee (Kufsteinerland), to the Obernberger See (Wipptal) and to
     // the Hämmermoosalm (Region Seefeld).
-    expect(catalogue).toHaveLength(661);
-    expect(currentSiteTrails(catalogue)).toHaveLength(659);
+    // Then 663 and 661 with the first Lake Garda hill walks: Monte Bestone
+    // above Tremosine and Faigo above Malcesine.
+    expect(catalogue).toHaveLength(663);
+    expect(currentSiteTrails(catalogue)).toHaveLength(661);
   });
 
   test('requires the artwork the public trail page needs',()=>{

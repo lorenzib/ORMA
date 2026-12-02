@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "trailId": "malcesine-faigo-san-michele",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 9.3,
+    "ascentM": 568,
+    "highestPointM": 583,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 45.763786,
+    "lng": 10.809872,
+    "label": "The tourist information office on Via Gardesana in Malcesine, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7648847,
+      "lng": 10.8097672,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7633123,
+      "lng": 10.8084028,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7631051,
+      "lng": 10.808626,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7642278,
+      "lng": 10.809453,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7658379,
+      "lng": 10.8102264,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7617042,
+      "lng": 10.8212545,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7599125,
+      "lng": 10.8148136,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 240 m on the Via Gardesana (SR249) in the centre of Malcesine at the start and the end, and crossings of the Via Panoramica: keep your dog on a short lead there.",
+    "Steep concrete and cobbled climbs above Malcesine, and about 270 m of mountain path (T2) above Via Fubia: sure footing needed.",
+    "In the Val di Goa a small stream may need crossing in a couple of places after rain.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Faigo and San Michele above Malcesine": "Faigo e San Michele sopra Malcesine",
+    "The tourist information office on Via Gardesana in Malcesine, the published start": "L’ufficio informazioni turistiche in via Gardesana a Malcesine, la partenza ufficiale",
+    "About 240 m on the Via Gardesana (SR249) in the centre of Malcesine at the start and the end, and crossings of the Via Panoramica: keep your dog on a short lead there.": "Circa 240 m sulla via Gardesana (SR249) nel centro di Malcesine alla partenza e all’arrivo, e attraversamenti della via Panoramica: tieni il cane al guinzaglio corto.",
+    "Steep concrete and cobbled climbs above Malcesine, and about 270 m of mountain path (T2) above Via Fubia: sure footing needed.": "Salite ripide su cemento e acciottolato sopra Malcesine e circa 270 m di sentiero di montagna (T2) sopra via Fubia: serve passo sicuro.",
+    "In the Val di Goa a small stream may need crossing in a couple of places after rain.": "Nella Val di Goa, dopo la pioggia, un piccolo corso d’acqua va attraversato in un paio di punti."
+  }
+}

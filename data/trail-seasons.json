@@ -4011,6 +4011,30 @@
         "highPoint": 397
       }
     },
+    "malcesine-faigo-san-michele": {
+      "highPoint": 583,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Regione del Veneto / Comune di Malcesine, A Faigo e a San Michele sul sentiero della Salute (Outdooractive, recommended months: all year)",
+          "url": "https://www.outdooractive.com/it/r/53073019",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "highPoint": 1561,
       "recommended": {
@@ -8899,6 +8923,30 @@
           "label": "Dolomites 3 Zinnen tourist board",
           "url": "https://www.dreizinnen.com/it/activity/passeggiata-per-famiglie-villabassa-giro-del-bosco-mooskirche-villabassa_606",
           "accessedAt": "2026-11-06"
+        }
+      }
+    },
+    "tremosine-monte-bestone-panorami": {
+      "highPoint": 891,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Comunità Montana Parco Alto Garda Bresciano, Bestone – Panorami sul Garda (Outdooractive, recommended months: all year; “percorribile in tutte le stagioni”)",
+          "url": "https://www.outdooractive.com/it/r/811002368",
+          "accessedAt": "2026-12-02"
         }
       }
     },

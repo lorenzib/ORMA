@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T22:58:27.324Z",
+  "generatedAt": "2026-12-02T11:35:40.666Z",
   "regions": {
     "dolomites": {
       "trailCount": 396,
-      "trails": "data/regions/dolomites-trails.js?v=22ee3fe6c558",
+      "trails": "data/regions/dolomites-trails.js?v=1c4d18b6030e",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -527,8 +527,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 30,
-      "trails": "data/regions/lombardy-trails.js?v=ef8042269602",
+      "trailCount": 31,
+      "trails": "data/regions/lombardy-trails.js?v=a38aeb568528",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -559,7 +559,8 @@
         "lecco-valgreghentino-monte-di-brianza": "data/trail-details/lecco-valgreghentino-monte-di-brianza.js?v=5650b6faa7c6",
         "como-nesso-budanchen-waterfall": "data/trail-details/como-nesso-budanchen-waterfall.js?v=85f9fe6c86f0",
         "lecco-cernusco-montevecchia-curone": "data/trail-details/lecco-cernusco-montevecchia-curone.js?v=4f05681224fa",
-        "como-intelvi-rifugio-prabello": "data/trail-details/como-intelvi-rifugio-prabello.js?v=3f27344086b5"
+        "como-intelvi-rifugio-prabello": "data/trail-details/como-intelvi-rifugio-prabello.js?v=3f27344086b5",
+        "tremosine-monte-bestone-panorami": "data/trail-details/tremosine-monte-bestone-panorami.js?v=4e8440c93fc9"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -662,15 +663,16 @@
       "optional": []
     },
     "veneto": {
-      "trailCount": 6,
-      "trails": "data/regions/veneto-trails.js?v=36251e45c364",
+      "trailCount": 7,
+      "trails": "data/regions/veneto-trails.js?v=3a1d3700c39f",
       "details": {
         "veneto-archeovia-campetto-cima-marana": "data/trail-details/veneto-archeovia-campetto-cima-marana.js?v=0290eed059f7",
         "veneto-anello-del-muccion": "data/trail-details/veneto-anello-del-muccion.js?v=2ea10667fa72",
         "veneto-sentiero-forte-enna": "data/trail-details/veneto-sentiero-forte-enna.js?v=ffd585e70435",
         "veneto-sentiero-dei-roccoli": "data/trail-details/veneto-sentiero-dei-roccoli.js?v=92e8e2f61b0c",
         "veneto-tre-croci-marana-passo-della-porta": "data/trail-details/veneto-tre-croci-marana-passo-della-porta.js?v=1659a25ff759",
-        "veneto-tre-croci-bertagnoli-passo-laghetto": "data/trail-details/veneto-tre-croci-bertagnoli-passo-laghetto.js?v=54cb0e0bfe03"
+        "veneto-tre-croci-bertagnoli-passo-laghetto": "data/trail-details/veneto-tre-croci-bertagnoli-passo-laghetto.js?v=54cb0e0bfe03",
+        "malcesine-faigo-san-michele": "data/trail-details/malcesine-faigo-san-michele.js?v=5789dcd5336c"
       },
       "water": "data/regions/veneto-water.geojson",
       "hutsBars": "data/regions/veneto-huts-bars.geojson",
@@ -1299,6 +1301,7 @@
     "como-nesso-budanchen-waterfall": "lombardy",
     "lecco-cernusco-montevecchia-curone": "lombardy",
     "como-intelvi-rifugio-prabello": "lombardy",
+    "tremosine-monte-bestone-panorami": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -1370,6 +1373,7 @@
     "veneto-sentiero-dei-roccoli": "veneto",
     "veneto-tre-croci-marana-passo-della-porta": "veneto",
     "veneto-tre-croci-bertagnoli-passo-laghetto": "veneto",
+    "malcesine-faigo-san-michele": "veneto",
     "liguria-beigua-vara-monte-argentea": "liguria",
     "liguria-beigua-piampaludo-monte-rama": "liguria",
     "liguria-beigua-vara-monte-rama": "liguria",
@@ -2098,6 +2102,8 @@
     "kufsteinerland-winterspaziergang-um-den-thiersee": "winterspaziergang-um-den-thiersee",
     "seefeld-wanderung-zur-haemmermoosalm": "wanderung-zur-haemmermoosalm",
     "wipptal-zum-obernbergersee": "zum-obernbergersee",
+    "tremosine-monte-bestone-panorami": "monte-bestone-tremosine-loop",
+    "malcesine-faigo-san-michele": "faigo-san-michele-malcesine-loop",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2761,6 +2767,8 @@
     "winterspaziergang-um-den-thiersee": "kufsteinerland-winterspaziergang-um-den-thiersee",
     "wanderung-zur-haemmermoosalm": "seefeld-wanderung-zur-haemmermoosalm",
     "zum-obernbergersee": "wipptal-zum-obernbergersee",
+    "monte-bestone-tremosine-loop": "tremosine-monte-bestone-panorami",
+    "faigo-san-michele-malcesine-loop": "malcesine-faigo-san-michele",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
