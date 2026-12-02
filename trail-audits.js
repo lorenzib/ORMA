@@ -82183,6 +82183,400 @@
       ],
       startPoint: { lat: 47.365344, lng: 11.09365, label: "The Salzbach hikers’ car park (P5) in the Gaistal, Leutasch (1,234 m)" },
       desc: "An easy family walk from the Gaistal in Leutasch up a broad forest track to the Hämmermoosalm, under the Wetterstein, and back the same way. 4 km, about 1 h 30."
+    },
+    'pomarolo-savignano': {
+      // Hand audit: 1 December 2026, verified on arrival (Trentino batch 4, board walks on Outdooractive).
+      // APT Rovereto Vallagarina Monte Baldo on Outdooractive: “Anello Pomarolo - Savignano”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Pomarolo; no dog line (no police or animal regulation with a dog rule is published online). No park, reserve or Natura 2000 site on the line (provincial WFS layers). Roads: Via Borgo (tertiary) in Savignano about 30 m, under 300 m; the page counts 49% asphalt (village lanes and the paved farm road to Savignano), OSM lanes 22%, under half. Grade Media on the page, which files it under Outdooractive’s “alpine trail” type; OSM marks about 800 m of path as mountain_hiking (T2) and nothing harder: caution line. High point 475 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pomarolo – Savignano (Vallagarina)",
+      distance: 5.3,
+      elevation: 307,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Pomarolo to Savignano and back along the slope, as APT Rovereto Vallagarina Monte Baldo publishes it (5.3 km, 307 m up and down, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Pomarolo, in the Vallagarina on the right bank of the Adige, where APT Rovereto Vallagarina Monte Baldo starts the loop.",
+        "sequence": "Leave the village on the path that climbs above Pomarolo, then follow forest roads along the slope, with views over the roofs of the villages on the right bank of the Adige, and the paved Via Castelbarco to the village of Savignano and its church of the Annunciation. From Savignano a gravel forest road and then a path along the slope lead back towards Pomarolo, past the little church of the Madonna de la Salette and its viewpoint. Come down Via Case Sparse and Via Roma into the village, past the church of San Cristoforo, back to the start.",
+        "switches": "The path up out of Pomarolo; the forest roads along the slope; Via Castelbarco to Savignano and its church; the gravel forest road out of Savignano; the path along the slope past the Madonna de la Salette; Via Case Sparse and Via Roma back into Pomarolo, past San Cristoforo.",
+        "sources": [
+          {
+            "label": "APT Rovereto Vallagarina Monte Baldo, Anello Pomarolo - Savignano (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/804149964",
+            "authority": "APT Rovereto Vallagarina Monte Baldo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The little church of the Madonna de la Salette above Pomarolo, on the way back (Syrio on Wikimedia Commons, CC BY-SA 4.0), 15 November 2020, 28 m from the line.",
+        route: "Official loop of 5.3 km from The centre of Pomarolo, as APT Rovereto Vallagarina Monte Baldo on Outdooractive publishes it; the stored line is drawn on 27 OSM ways along the published line, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the centre of Pomarolo up to the forest roads above the village, along Via Castelbarco to Savignano, then the forest road and the path along the slope past the Madonna de la Salette, and down Via Case Sparse and Via Roma back to the start.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.9, km 1.9, km 2 (OSM nodes 12693515749, 370117027, 370117028, 1487300321).",
+        elevation: "Official: 5.3 km, 307 m up and down, 2:00 h, Media, between 205 m and 475 m (APT Rovereto Vallagarina Monte Baldo on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Rovereto Vallagarina Monte Baldo, “Anello Pomarolo - Savignano” (Outdooractive tour 804149964, with figures, directions and line)",
+          "Comune di Pomarolo: no police or animal regulation with a dog rule is published online; no park, reserve or Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["APT Rovereto Vallagarina Monte Baldo grades the walk Media, and about 800 m of path is a mountain path (T2): wear proper shoes and take the rough stretches slowly with your dog","About half the walk is on paved lanes and farm roads, with a short stretch on Via Borgo in Savignano: keep your dog close for traffic"],
+      terrainType: "Forest roads, paved farm roads, paths and village lanes",
+      shadeDescription: "About half in the wood, on the forest roads and the path along the slope; open on the paved road to Savignano and in the villages.",
+      terrainDescription: "A panoramic loop on forest roads and easy paths above Pomarolo in the Vallagarina, looking out over the roofs of the villages on the right bank of the Adige. It goes from the old centre of Pomarolo to the village of Savignano and comes back on a path along the slope, past the little church of the Madonna de la Salette.",
+      waterDescription: "OSM maps drinking water in Savignano at about km 2.1, by the church, and four more points back in Pomarolo between km 4.7 and km 5.2. Bring a bowl for your dog.",
+      dogNotes: "The forest roads and farm roads are also used by farm and forestry vehicles: keep your dog close when one comes.",
+      tips: "Park in the centre of Pomarolo: 5.3 km with 307 m of climb, about 2 h. A good walk from autumn to spring; in summer go early, as the paved road to Savignano is open.",
+      sourceLinks: [
+        { label: "APT Rovereto Vallagarina Monte Baldo, Anello Pomarolo - Savignano (Outdooractive)", url: "https://www.outdooractive.com/it/r/804149964" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.926603, lng: 11.045924, label: "The centre of Pomarolo, the published start" },
+      desc: "A loop from Pomarolo in the Vallagarina on forest roads and paths to the village of Savignano, and back along the slope past the little church of the Madonna de la Salette. 5.3 km, about 2 h."
+    },
+    'levico-rio-maggiore': {
+      // Hand audit: 1 December 2026, verified on arrival (Trentino batch 4, board walks on Outdooractive).
+      // APT Valsugana e Lagorai on Outdooractive: “Rio Maggiore”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes down to the lake and back, and its 1.7 km already includes the way back (“10 minuti per andata e 10 minuti x il ritorno”; no doubling). Commune: Levico Terme (Regolamento di polizia urbana 2026, Art. 32 c.2 a: a lead of at most 1.5 m in urban areas and places open to the public). No park or Natura 2000 site. Roads: none on the line (footways and cycle paths along the stream); the SP228 runs within 6 m for about 20 m near the lake. Grade Facile, T1. High point 494 m: a winter walk.
+      // The stored line follows the board’s own line, 97% and 95%.
+      area: "Levico Terme – Lago di Levico (Valsugana)",
+      distance: 1.7,
+      elevation: 50,
+      hours: '0.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as APT Valsugana e Lagorai draws it: down along the Rio Maggiore to the lake and back (1.7 km in all, 0:20 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on Via Vittorio Emanuele in the old centre of Levico Terme, by the Rio Maggiore; APT Valsugana suggests parking by the lake or by the swimming pool.",
+        "sequence": "Follow the path beside the Rio Maggiore, a stream that rises near Vetriolo Terme and runs through the town, down through Levico to the shore of the Lago di Levico, about ten minutes away. Come back the same way.",
+        "switches": "The path along the Rio Maggiore from Via Vittorio Emanuele down to the Lago di Levico; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Rio Maggiore (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/17169729",
+            "authority": "APT Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rio Maggiore in Levico Terme, along the walk (CristianNX on Wikimedia Commons, CC BY-SA 4.0), 17 July 2018, 35 m from the line.",
+        route: "Official one-way walk of 1.7 km from Via Vittorio Emanuele in Levico Terme, by the Rio Maggiore, as APT Valsugana e Lagorai on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 1.8 km, with 97% of the published line within 25 m of it and 95% of it within 25 m of the published line.",
+        routeNumbers: "From Via Vittorio Emanuele in Levico Terme, the path along the Rio Maggiore down to the Lago di Levico, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 0.4, km 0.7 (OSM nodes 799244577, 5582826821, 8829310885, 1418092600).",
+        elevation: "Official: 1.7 km there and back, 50 m up and down, 0:20 h, Facile, between 443 m and 494 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Rio Maggiore” (Outdooractive tour 17169729, with figures, directions and line)",
+          "Comune di Levico Terme, Regolamento di polizia urbana (DCC 23 of 18 June 2026), Art. 32 “Cani”, c. 2 a: dogs must always be on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Part of the path is a cycle path shared with bikes: keep your dog close","The stream runs in a stone channel through the town: keep your dog out of it"],
+      terrainType: "Gravel footpath and paved cycle path",
+      shadeDescription: "Mostly open, between the houses and gardens of Levico; a few trees along the stream.",
+      terrainDescription: "A short, easy walk along the Rio Maggiore, the stream that rises near Vetriolo Terme, crosses the old spa town of Levico Terme and flows into the Lago di Levico. A gravel path and a cycle path follow it from the centre down to the lakeshore.",
+      waterDescription: "OSM maps drinking water at the start and a tap by the lake, at the turn. The stream runs beside the path. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Levico Terme’s police regulation requires one in urban areas and places open to the public.",
+      tips: "Park by the lake or by the swimming pool, as APT Valsugana suggests: 1.7 km there and back, about 20 minutes. Easy to add to a stroll round the lake.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Rio Maggiore (Outdooractive)", url: "https://www.outdooractive.com/it/r/17169729" },
+        { label: "Comune di Levico Terme, Regolamento di polizia urbana 2026 (PDF), Art. 32", url: "https://www.comune.levico-terme.tn.it/content/download/1657/40714/file/20-RegolamentoPoliziaUrbana-2026.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.01331, lng: 11.297406, label: "Via Vittorio Emanuele in Levico Terme, by the Rio Maggiore, the published start" },
+      desc: "A short, easy walk along the Rio Maggiore stream from the centre of Levico Terme down to the Lago di Levico, and back the same way. 1.7 km, about 20 minutes."
+    },
+    'ton-castel-thun': {
+      // Hand audit: 1 December 2026, verified on arrival (Trentino batch 4, board walks on Outdooractive).
+      // APT Val di Non on Outdooractive: “Castel Thun”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Ton (Regolamento per la detenzione, conduzione e circolazione dei cani, 2012, Art. 2 a: a lead of at most 1.5 m on streets and in public places; dogs are barred from public parks, gardens and cemeteries, which the walk does not enter). No park or Natura 2000 site. Roads: the SP124 (tertiary) through Piazza Francesco Guardi, about 115 m each way, 230 m both ways, under 300 m; Via Al Doss and Via Valle lanes 23%. Built as a there-and-back on the board’s one-way line (owner rule: one-way walks as same-path there-and-back): 5.6 km, 298 m of climb, time measured by ORMA. OSM marks about 710 m of the track each way as mountain_hiking (T2): caution line. High point 645 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vigo di Ton – Castel Thun (Val di Non)",
+      distance: 5.6,
+      elevation: 298,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way: APT Val di Non publishes the walk one way up to the castle (2.8 km, 224 m up, 74 m down); ORMA draws the same line back to Vigo di Ton.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Vigo di Ton in the lower Val di Non, by Via Valle and Piazza Francesco Guardi, where APT Val di Non starts the walk.",
+        "sequence": "Walk out of the village past the little church of San Vigilio and follow Via Al Doss to a farm track. The track crosses the Torrente Rinassico and climbs through a cool wood; this first stretch is the steepest. Higher up, the Pignolè road runs between neatly ordered apple orchards with Castel Thun ahead on its hill. Walk up to the castle, built in the middle of the thirteenth century and the seat of the Thun family, with its walls, towers and drawbridge gate. Come back the same way.",
+        "switches": "Past the church of San Vigilio; Via Al Doss to the farm track; over the Torrente Rinassico and up through the wood; the Pignolè road between the orchards; up to Castel Thun; back the same way.",
+        "sources": [
+          {
+            "label": "APT Val di Non, Castel Thun (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/802743991",
+            "authority": "APT Val di Non",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Castel Thun, at the turn of the walk (Viaggiamocela on Wikimedia Commons, CC BY-SA 4.0), 9 September 2021, 6 m from the line.",
+        route: "Official one-way walk of 2.8 km from Vigo di Ton, by Via Valle and Piazza Francesco Guardi, as APT Val di Non on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Vigo di Ton, Via Al Doss and the farm track over the Torrente Rinassico, then the Pignolè road between the orchards up to Castel Thun, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, the start (OSM nodes 848797247, 850214869, 1305785336, 1305785491).",
+        elevation: "Official: 2.8 km one way, 224 m of climb and 74 m of descent, 1:00 h, Facile, between 451 m and 645 m (APT Val di Non on Outdooractive). Drawn there and back, the line measures 5.6 km with 298 m of climb; about 2 h 15 there and back measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Val di Non, “Castel Thun” (Outdooractive tour 802743991, with figures, directions and line)",
+          "Comune di Ton, Regolamento per la detenzione, conduzione e circolazione dei cani (2012), Art. 2 a: a lead is compulsory in public places for walking and in crowded places, and the lead is at most 1.5 m long on streets and in public places; dogs are barred from public parks and gardens, flower beds, cemeteries and children’s play areas",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["APT Val di Non grades the walk Facile, but about 710 m of the track each way is a mountain path (T2): wear proper shoes and take it slowly with your dog","About 115 m each way runs through Piazza Francesco Guardi on the SP124 in Vigo di Ton: keep your dog close for traffic"],
+      terrainType: "Village lanes, farm tracks and orchard roads",
+      shadeDescription: "About a third in the wood on the first climb; open between the orchards and at the castle.",
+      terrainDescription: "A walk in the lower Val di Non that passes from a cool wood to a wide view over neatly ordered apple orchards, up to Castel Thun on its hill. Built in the middle of the thirteenth century as the seat of the Thun family, the castle is well preserved, with its walls, towers and drawbridge gate, and has a bistro. It is also a starting point for other walks in the commune of Ton.",
+      waterDescription: "OSM maps drinking water in Vigo di Ton at the start, a fountain by Castel Thun and drinking water just past it, at the turn. The track crosses the Torrente Rinassico at about km 0.9 each way. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m in Vigo di Ton and by the castle: Ton’s dog regulation requires one on streets and in public places. The orchards are sprayed in season: keep your dog on the track and out of the rows.",
+      tips: "Start in Vigo di Ton: about 5.6 km there and back with 298 m of climb, about 2 h 15 by ORMA’s estimate. The first stretch climbs, then the way to the castle is pleasant; the Bistrò Castel Thun is at the turn.",
+      sourceLinks: [
+        { label: "APT Val di Non, Castel Thun (Outdooractive)", url: "https://www.outdooractive.com/it/r/802743991" },
+        { label: "Comune di Ton, Regolamento per la detenzione, conduzione e circolazione dei cani (PDF), Art. 2", url: "https://www.comune.ton.tn.it/content/download/906/15823/1/Regolamento%2Bconduzione%2Bcani.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.265341, lng: 11.087837, label: "Vigo di Ton, by Via Valle and Piazza Francesco Guardi, the published start" },
+      desc: "A walk from Vigo di Ton in the Val di Non through a wood and between apple orchards up to Castel Thun, and back the same way. 5.6 km, about 2 h 15."
+    },
+    'nago-monte-corno': {
+      // Hand audit: 1 December 2026, verified on arrival (Trentino batch 4, board walks on Outdooractive).
+      // Garda Trentino on Outdooractive: “Grande Guerra: Monte Corno e la “Busa dei Capitani””, drawn on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Nago-Torbole; no dog line (no police or animal regulation with a dog rule for this area is published online). No park, reserve or Natura 2000 site on the line (the Rete di Riserve Basso Sarca lies nearby, off the line). Roads: the line crosses the SS240 (primary) at the roundabout by the car park, about 20 m; Via Dosse, Via al Coel and Via del Trenim lanes 15%. Grade Facile; OSM marks about 1.1 km of path as mountain_hiking (T2): caution line. The page’s text walks on to the Busa dei Capitani and back the same way; the board’s drawn line turns back just short of it (OSM’s Busa dei Capitani sign is 66 m off the line) and is built as drawn. High point 531 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Nago – Castagneto – Monte Corno – Busa dei Capitani",
+      distance: 3.4,
+      elevation: 317,
+      hours: '1.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Nago over Monte Corno, as Garda Trentino draws it (3.4 km, 317 m up and down, 1:45 h). The page walks on to the Busa dei Capitani and back on the same path; the board’s line turns just short of it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Al Coel car park in Nago, reached from the roundabout; Garda Trentino’s buses link Nago with Riva del Garda, Arco and Torbole.",
+        "sequence": "From the car park go round the roundabout and take the road to the Nido d’Aquila apartments, where white-and-red waymarks show the way. Follow the road to a junction with a board of the local walks and take the mule track on the right. It climbs through the wood to the ridge and becomes a mule track again near the Castagneto di Nago, the chestnut grove with First World War remains: a rock store, walls and trenches, and a signed detour to a rifle post above Nago. Carry on along the forest road past the Castagneto sign and the cistern to a junction, keep right towards the car park, then take the mule track towards the Busa dei Capitani, turning right on the path to the Stützpunkt Perlone, with its long rock tunnel, gun posts over the valley and restored stairway. Go on to the stony SAT path 637; a short detour leads to the Salina trench. Back on the path north through the wood, past a clearing with the hunters’ hut, follow the sign for Prà delle Cornale down past the ruins of barracks to the rockfall of the Paleofrana and on to the Busa dei Capitani, restored, whose ruined building held two carved busts of the emperor Franz Joseph and the archduke Karl. Turn back the same way towards Prà delle Cornale, then take SAT path 637 down past the Ago trenches into Nago, and follow Via Stazione and Via del Trenim back to the car park.",
+        "switches": "Round the roundabout to the Nido d’Aquila road; the mule track on the right at the board; up through the wood to the Castagneto di Nago; the forest road past the cistern, right towards the car park; the mule track towards the Busa dei Capitani, right to the Stützpunkt Perlone; SAT path 637, with the detour to the Salina trench; north through the wood, then Prà delle Cornale; past the Paleofrana to the Busa dei Capitani; back towards Prà delle Cornale; SAT path 637 down past the Ago trenches to Nago; Via Stazione and Via del Trenim to the car park.",
+        "sources": [
+          {
+            "label": "Garda Trentino, Grande Guerra: Monte Corno e la “Busa dei Capitani” (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/60522491",
+            "authority": "Garda Trentino",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path through the woods of Monte Corno above Nago (qwesy qwesy on Wikimedia Commons, CC BY 3.0), 29 June 2013, 1 m from the line.",
+        route: "Official loop of 3.4 km from The Al Coel car park in Nago, by the roundabout, as Garda Trentino on Outdooractive publishes it; the stored line is drawn on 31 OSM ways along the published line, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Al Coel car park in Nago, the mule track up to the Castagneto di Nago, the path to the Stützpunkt Perlone, SAT path 637, Prà delle Cornale and the Busa dei Capitani, then SAT path 637 down past the Ago trenches and Via del Trenim back to the start.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 0.9 (OSM nodes 307692158, 11525236529, 300804440, 6241385705).",
+        elevation: "Official: 3.4 km, 317 m up, 316 m down, 1:45 h, Facile, between 215 m at Nago and 531 m at the Busa dei Capitani (Garda Trentino on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Garda Trentino, “Grande Guerra: Monte Corno e la “Busa dei Capitani”” (Outdooractive tour 60522491, with figures, directions and line)",
+          "Comune di Nago-Torbole: no police or animal regulation with a dog rule for this area is published online; no park, reserve or Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Garda Trentino grades the walk Facile, but about 1.1 km of path is a mountain path (T2): wear proper shoes and take the stony stretches slowly with your dog","At the start the walk crosses the SS240, a main road, at the roundabout by the car park: keep your dog on a short lead","The Stützpunkt Perlone has a long, dark rock tunnel and a steep restored stairway, and the trenches have drops at their edges: keep your dog close, and bring a torch for the tunnel"],
+      terrainType: "Mule tracks, woodland paths and a short forest road",
+      shadeDescription: "Mostly shaded: most of the walk is in chestnut, hazel and broadleaf woods; open at the viewpoints and in Nago.",
+      terrainDescription: "Through olive groves and chestnut woods up to the top of Monte Corno above Nago, where the Austro-Hungarian front line of the First World War held a commanding view of the passage below: trenches, communication trenches, tunnels, gun posts and rifle posts, restored by the volunteers of the association “Un territorio due fronti”. The Busa dei Capitani is named after two carved busts found in the ruins of a military building, identified as the emperor Franz Joseph and the archduke Karl, who often visited this front. From the Perlone the view over Lake Garda is breathtaking: on very clear days you can see Sirmione at the far end of the lake.",
+      waterDescription: "No drinking water on the way: OSM marks the tap at the Castagneto picnic area as not drinkable. Bring water and a bowl for your dog.",
+      dogNotes: "The trenches, tunnel and caves are First World War remains restored by volunteers: keep your dog on the path and out of the dugouts and walls.",
+      tips: "Park at the Al Coel car park in Nago, or come by bus from Riva del Garda, Arco or Torbole: 3.4 km with 317 m of climb, about 1 h 45 with time for the trenches. Bring a torch for the Perlone tunnel.",
+      sourceLinks: [
+        { label: "Garda Trentino, Grande Guerra: Monte Corno e la “Busa dei Capitani” (Outdooractive)", url: "https://www.outdooractive.com/it/r/60522491" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.878702, lng: 10.889328, label: "The Al Coel car park in Nago, by the roundabout, the published start" },
+      desc: "A loop from Nago through olive groves and chestnut woods up to the First World War trenches and tunnels of Monte Corno, with wide views over Lake Garda. 3.4 km, about 1 h 45."
+    },
+    'brentonico-cazzano': {
+      // Hand audit: 1 December 2026, verified on arrival (Trentino batch 4, board walks on Outdooractive).
+      // APT Rovereto Vallagarina Monte Baldo on Outdooractive: “Brentonico - Cazzano”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Brentonico (Regolamento per la detenzione e circolazione di animali, 14 May 2009, Art. 9 c.1: dogs on a lead in squares, streets and places open to public transit; Art. 11: on a lead in places reserved for walking). Park: the page places the walk in the Parco del Monte Baldo; the province’s map of the Parco Naturale Locale Monte Baldo does not cover the line, and the ZSC Talpina–Brentonico and Monte Baldo di Brentonico lie off it; no park dog rule found. Roads: the line crosses the SP22 (tertiary) at the hairpin, about 40 m near it; village streets of Brentonico and Cazzano and paved farm lanes 44%, under half. Grade Media; OSM marks about 230 m of the mule track as mountain_hiking (T2): caution line. High point 698 m: a winter walk.
+      // The stored line follows the board’s own line, 100% and 98%.
+      area: "Brentonico – Cazzano (Monte Baldo)",
+      distance: 4.2,
+      elevation: 178,
+      hours: '1.33',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Brentonico to Cazzano and back, as APT Rovereto Vallagarina Monte Baldo publishes it (4.2 km, 178 m up and down, 1:20 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the old centre of Brentonico, by the church of Santi Pietro e Paolo; there are several car parks in the centre, and buses run to Brentonico all year.",
+        "sequence": "From the centre follow the signs for the “Al Zengio” sports centre. From there carry on downhill towards the fields, past the cemetery. At the end of the fields the road drops quickly to the asphalt road below, at a hairpin. Here follow the signs for Cazzano and take the mule track down on the right, which leads to a house. Keep left on the farm road into the fields; through the vineyards and the typical terraces, after about 1.5 km, you reach the village of Cazzano. From its main square walk up Via Alcide De Gasperi for about 350 m to the sign that marks the end of the village. At the junction there, take the lane up on the left, which soon brings you back to the old centre of Brentonico.",
+        "switches": "The signs for the Al Zengio sports centre; downhill past the cemetery; at the hairpin on the road below, the mule track down on the right towards Cazzano; left on the farm road through the vineyards; Cazzano’s main square; Via Alcide De Gasperi up about 350 m to the end of the village; the lane up on the left back to Brentonico.",
+        "sources": [
+          {
+            "label": "APT Rovereto Vallagarina Monte Baldo, Brentonico - Cazzano (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/55298998",
+            "authority": "APT Rovereto Vallagarina Monte Baldo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The church of Santi Pietro e Paolo in Brentonico, by the start (Adert on Wikimedia Commons, CC BY-SA 3.0), 7 October 2014, 9 m from the line.",
+        route: "Official loop of 4.2 km from The old centre of Brentonico, as APT Rovereto Vallagarina Monte Baldo on Outdooractive publishes it; the stored line is drawn on 41 OSM ways along the published line, 4.2 km, with 100% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the centre of Brentonico past the Al Zengio sports centre and the cemetery, down to the hairpin, the mule track towards Cazzano and the farm road through the vineyards, then Via Alcide De Gasperi and the lane back up to Brentonico.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 0.2 (OSM nodes 690739169, 928523752, 12208572375, 12198845679).",
+        elevation: "Official: 4.2 km, 178 m up and down, 1:20 h, Media, between 520 m and 698 m (APT Rovereto Vallagarina Monte Baldo on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Rovereto Vallagarina Monte Baldo, “Brentonico - Cazzano” (Outdooractive tour 55298998, with figures, directions and line)",
+          "Comune di Brentonico, Regolamento per la detenzione e circolazione di animali (14 May 2009), Art. 9 c. 1: in squares, streets and places open to public transit dogs must always be kept on a lead; Art. 11: in places reserved for walking and pedestrian transit dogs must always be led on a lead",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["APT Rovereto Vallagarina Monte Baldo grades the walk Media, and about 230 m of the mule track is a mountain path (T2): wear proper shoes and take it slowly with your dog","The walk crosses the SP22 at a hairpin below the fields: keep your dog on a short lead","Little shade among the vineyards: in summer go early or late, and carry water for your dog"],
+      terrainType: "Village streets, farm lanes and a mule track through vineyards",
+      shadeDescription: "Almost all open, among the vineyards and terraces; a little shade on the mule track below the hairpin.",
+      terrainDescription: "A walk among the vineyards and terraces around Brentonico, on the plateau of Monte Baldo. It leaves the old centre of the alpine village and goes down towards the valley of the Sorna stream, an area of particular natural interest in the Monte Baldo park, crosses the wide green fields farmed as vineyards by local growers to the hamlet of Cazzano, and climbs back to the start.",
+      waterDescription: "OSM maps a fountain by the church at the start, drinking water in Cazzano at about km 2.5 to km 2.7, and drinking water back in Brentonico near the end. The Rio Fontechel is crossed at about km 1.1. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead in the streets of Brentonico and Cazzano and on the walkways: Brentonico’s animal regulation requires one in squares, streets and places open to the public and in places reserved for walking. Keep your dog out of the vineyard rows.",
+      tips: "Park in one of the car parks in the centre of Brentonico: 4.2 km with 178 m of climb, about 1 h 20. Best from autumn to spring; in summer the vineyards are hot and open.",
+      sourceLinks: [
+        { label: "APT Rovereto Vallagarina Monte Baldo, Brentonico - Cazzano (Outdooractive)", url: "https://www.outdooractive.com/it/r/55298998" },
+        { label: "Comune di Brentonico, Regolamento per la detenzione e circolazione di animali (PDF), Art. 9 and 11", url: "https://www.comune.brentonico.tn.it/content/download/1402/27696/1/Regolamento+per+la+detenzione+e+circolazione+di+animali+14.05.2009.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.817605, lng: 10.95547, label: "The old centre of Brentonico, the published start" },
+      desc: "A loop from the old centre of Brentonico down through the vineyards and terraces to the village of Cazzano, and back up. 4.2 km, about 1 h 20."
+    },
+    'mori-nagia-grom': {
+      // Hand audit: 1 December 2026, verified on arrival (Trentino batch 4, board walks on Outdooractive).
+      // Garda Trentino on Outdooractive: “Campo trincerato del Nagià Grom”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Mori (Regolamento per la detenzione e circolazione di animali, DCC 15 of 21 May 2014, Art. 9: dogs on a lead in squares, streets, cycle paths and places open to public transit; Art. 11: on a lead in places reserved for walking). No park, reserve or Natura 2000 site on the line. Roads: the SP45 (tertiary) at the start, about 20 m. Grade Facile; OSM marks the paths T1 (hiking). The page offers to walk through the caves or round them outside (“oppure”): two ways round the same knoll, built as the board’s drawn line. The line is a lollipop, 19% walked twice. The board’s 1:45 h includes time to look round the site. High point 784 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Manzano (Mori) – Nagià Grom",
+      distance: 1.5,
+      elevation: 81,
+      hours: '1.75',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop through the trenches from Manzano, as Garda Trentino draws it (1.5 km, 81 m up and down; the board allows 1:45 h to look round the site).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the wide meadow by the bus stop at the start of Manzano, coming from Valle San Felice, where you can park.",
+        "sequence": "Take the dirt road that climbs beside the car park, then turn left up a steep mule track with signs, which after two bends and a cobbled stretch reaches a level area by the water cistern called the Busa delle Anime. Turn right past cave entrances and concrete works on your left, and enter a trench. It winds to a first junction by the cross for the boys killed by old explosives; turn right to the kitchens, with information boards, then climb a narrow stairway on the right and follow the trench to the rest area, a wide meadow with a view of Lake Garda. Head east to the lane behind the meadow and go down right a short way to see the covered rifle post, then come back. By a low cave entrance, a narrow winding trench cut into the rock comes out in a meadow: turn right, then follow the trench left to a viewpoint fenced with barbed wire, and on left to the caves. Walk through them, or climb outside on the right of the knoll, to the searchlight post. Opposite it another winding trench looks out over Nomesino and Manzano; at a junction climb left to the wooden memorial cross, past the meadow of the artillery observatory, and follow the trench down to the mule track and right to the rest area. To finish, go down right on the clear mule track past the entrances of the store caves, which joins the way up.",
+        "switches": "The dirt road beside the car park; left up the signed mule track to the Busa delle Anime; right into the trench; at the cross, right to the kitchens; the stairway on the right to the rest area; the short detour to the covered rifle post; the rock-cut trench, right, then left to the barbed-wire viewpoint and the caves; through the caves or outside on the right to the searchlight post; the trench opposite, left at the junction to the wooden cross; down to the mule track, right to the rest area; down right past the store caves to the way up.",
+        "sources": [
+          {
+            "label": "Garda Trentino, Campo trincerato del Nagià Grom (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/14430335",
+            "authority": "Garda Trentino",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The memorial cross on the Nagià Grom, with the terraced Vallagarina behind (zonta72 on Mapillary, CC BY-SA 4.0), 15 April 2018, 4 m from the line.",
+        route: "Official loop of 1.5 km from The meadow by the bus stop at the start of Manzano, as Garda Trentino on Outdooractive publishes it; the stored line is drawn on 18 OSM ways along the published line, 1.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the meadow at the start of Manzano, the signed mule track up to the Busa delle Anime, the trenches past the kitchens, the rest area, the caves, the searchlight post and the memorial cross, and down the mule track past the store caves.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 1.5 km, 81 m up and down, 1:45 h, Facile, between 703 m and 784 m (Garda Trentino on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Garda Trentino, “Campo trincerato del Nagià Grom” (Outdooractive tour 14430335, with figures, directions and line)",
+          "Comune di Mori, Regolamento per la detenzione e circolazione di animali (DCC 15 of 21 May 2014), Art. 9: in squares, streets, cycle paths and places open to public transit dogs are kept on a lead; Art. 11: in places reserved for walking and pedestrian transit dogs are led on a lead",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 95,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The site has narrow trenches, a rock-cut passage, caves and a viewpoint fenced with barbed wire: keep your dog close, and on a short lead by the wire","The first climb is a steep mule track with a cobbled stretch, and there is a narrow stairway in the trenches: take them slowly"],
+      terrainType: "Woodland paths, trenches and a mule track",
+      shadeDescription: "Almost all in the wood; open at the rest-area meadow and the viewpoints.",
+      terrainDescription: "A themed walk through a large, well-preserved entrenched camp of the Austro-Hungarian fortifications that guarded the land between the Vallagarina and the upper Lake Garda in the First World War. On the Nagià Grom you can walk long stretches of trench and see observation posts, gun posts, kitchens and caves used to store ammunition and shelter the troops. The site was restored and made safe by the Alpini group “Remo Rizzardi” of Mori.",
+      waterDescription: "No drinking water on the way: the Busa delle Anime is an old war cistern. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead in Manzano and on the walkways: Mori’s animal regulation requires one in squares, streets and places open to public transit and in places reserved for walking. Keep your dog out of the caves and dugouts.",
+      tips: "Park at the meadow at the start of Manzano: 1.5 km with 81 m of climb. Allow about 1 h 45 as the board does, to look round the trenches and caves.",
+      sourceLinks: [
+        { label: "Garda Trentino, Campo trincerato del Nagià Grom (Outdooractive)", url: "https://www.outdooractive.com/it/r/14430335" },
+        { label: "Comune di Mori, Regolamento per la detenzione e circolazione di animali (PDF), Art. 9 and 11", url: "https://www.comune.mori.tn.it/content/download/878/14308/5/regolamento%2Bdetenzione%2Be%2Bcircolazione%2Banimali%2B-%2BDCC_%2B15-2014.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.2, note: "The dirt road and mule track from the meadow up towards the Busa delle Anime, on the way out." },
+        { from: 1.3, to: 1.5, note: "The same mule track back down to the meadow: the page’s way down “si ricollega al percorso effettuato per la salita”." }
+      ],
+      startPoint: { lat: 45.864732, lng: 10.94991, label: "The meadow by the bus stop at the start of Manzano, the published start" },
+      desc: "A short loop from Manzano through the restored First World War trenches, caves and gun posts of the Nagià Grom, with views of Lake Garda. 1.5 km, about 1 h 45 with time to look round."
     }
   };
 

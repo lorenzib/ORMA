@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "trailId": "levico-rio-maggiore",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.7,
+    "ascentM": 50,
+    "highestPointM": 490,
+    "expectedDuration": "20 min",
+    "difficulty": "Easy",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 46.01331,
+    "lng": 11.297406,
+    "label": "Via Vittorio Emanuele in Levico Terme, by the Rio Maggiore, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0139591,
+      "lng": 11.2990266,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.013239,
+      "lng": 11.297271,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.010853,
+      "lng": 11.2921201,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0124486,
+      "lng": 11.2878737,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Part of the path is a cycle path shared with bikes: keep your dog close.",
+    "The stream runs in a stone channel through the town: keep your dog out of it.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Along the Rio Maggiore in Levico Terme": "Lungo il Rio Maggiore a Levico Terme",
+    "Via Vittorio Emanuele in Levico Terme, by the Rio Maggiore, the published start": "Via Vittorio Emanuele a Levico Terme, lungo il Rio Maggiore, la partenza ufficiale",
+    "Part of the path is a cycle path shared with bikes: keep your dog close.": "Parte del sentiero è una pista ciclabile condivisa con le bici: tieni il cane vicino.",
+    "The stream runs in a stone channel through the town: keep your dog out of it.": "Il rio scorre in un canale di pietra attraverso il paese: tieni il cane fuori dall’acqua."
+  }
+}

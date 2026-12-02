@@ -213,6 +213,12 @@
       ],
       "highPoint": 2131
     },
+    "brentonico-cazzano": {
+      "regions": [
+        "IT-32-TN-12"
+      ],
+      "highPoint": 698
+    },
     "brixen-alto-sentiero-di-lazfons": {
       "regions": [
         "IT-32-BZ-08",
@@ -1171,6 +1177,12 @@
       ],
       "highPoint": 628
     },
+    "levico-rio-maggiore": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 490
+    },
     "levico-strada-dei-pescatori": {
       "regions": [
         "IT-32-TN-10"
@@ -1307,6 +1319,18 @@
         "IT-32-BZ-07-02"
       ],
       "highPoint": 1629
+    },
+    "mori-nagia-grom": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 776
+    },
+    "nago-monte-corno": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 500
     },
     "nuvolau": {
       "regions": [
@@ -2207,6 +2231,12 @@
       ],
       "highPoint": 1203
     },
+    "pomarolo-savignano": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 507
+    },
     "prato-piazza": {
       "regions": [
         "IT-32-BZ-19"
@@ -2477,6 +2507,12 @@
         "IT-32-TN-18"
       ],
       "highPoint": 617
+    },
+    "ton-castel-thun": {
+      "regions": [
+        "IT-32-TN-17"
+      ],
+      "highPoint": 643
     },
     "traversella-le-miniere": {
       "regions": [
