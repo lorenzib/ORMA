@@ -1250,6 +1250,7 @@ function initHikeMode(map, trail, options){
           <button type="button" class="hk-ghost" id="hkDiscardBtn">${esc(window.t('hike.discard'))}</button>
           <button type="button" class="hk-save" id="hkSaveBtn">${esc(window.t('hike.saveJournal'))}</button>
         </div>
+        <button type="button" class="hk-ghost" id="hkGuestLater" style="width:100%;margin-top:8px;" hidden>${esc(window.t('hike.notNow'))}</button>
         <input type="file" accept="image/*" multiple id="hkPhotoInput" hidden>
       </div>`;
     document.body.appendChild(overlay);
@@ -1447,6 +1448,7 @@ function initHikeMode(map, trail, options){
       if(releaseCompletionFocus){ releaseCompletionFocus(); releaseCompletionFocus = null; }
     }
 
+    q('#hkGuestLater').addEventListener('click', closeOverlay);
     q('#hkDiscardBtn').addEventListener('click', () => {
       q('#hkDiscardNote').hidden = false;
       q('#hkActions').hidden = true;
@@ -1472,10 +1474,16 @@ function initHikeMode(map, trail, options){
     q('#hkSaveBtn').addEventListener('click', () => {
       const user = window.DoloPawsAuth && window.DoloPawsAuth.currentUser;
       if (!user){
-        // Guests fall back to the journal's pending-walk flow, which asks
-        // them to log in first (photos can't follow it).
-        const returnToTrail = `trail.html?id=${encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(trail.id) : (trail.id)))}`;
-        window.location.href = `journal.html?trail=${encodeURIComponent(trail.id)}&duration=${elapsedMinutes}&completion=${encodeURIComponent(completion.completionId)}&from=${encodeURIComponent(returnToTrail)}`;
+        // A guest's walk is already kept on this phone (below). The account
+        // is offered now; signing up moves the walk into the journal, which
+        // opens on it. Photos can't follow a guest walk.
+        const next = savedEntryId ? `journal.html?saved=${encodeURIComponent(savedEntryId)}` : 'journal.html';
+        if(window.DoloPawsAuthUI && window.DoloPawsAuthUI.openSignup){
+          closeOverlay();
+          window.DoloPawsAuthUI.openSignup({ next });
+        } else {
+          window.location.href = `/?view=signup&next=${encodeURIComponent(next)}`;
+        }
         return;
       }
       // Already saved when the walk ended; Done keeps what was chosen here
@@ -1521,7 +1529,10 @@ function initHikeMode(map, trail, options){
     // as soon as this screen opens, and Discard is what takes it back.
     let savedEntryId = null;
     const startedAt = new Date().toISOString();
-    function journalKey(user){ return `dolopaws-journal-${user.uid}`; }
+    // A guest's walks sit under the guest key the walk recorder uses; the
+    // journal moves them into the account at the next log in.
+    const GUEST_ID = (window.DoloPawsJournalStore && window.DoloPawsJournalStore.GUEST_ID) || 'guest';
+    function journalKey(user){ return `dolopaws-journal-${user ? user.uid : GUEST_ID}`; }
     function buildJournalEntry(id, savedAt){
       return {
         // A unique id per walk: journal entries now sync to the account, where
@@ -1559,7 +1570,6 @@ function initHikeMode(map, trail, options){
     }
     function removeJournalEntry(id){
       const user = window.DoloPawsAuth && window.DoloPawsAuth.currentUser;
-      if(!user) return;
       try {
         const key = journalKey(user);
         const entries = JSON.parse(localStorage.getItem(key) || '[]').filter(item => item && item.id !== id);
@@ -1571,18 +1581,23 @@ function initHikeMode(map, trail, options){
       const savedAt = Date.now();
       const id = journalStore ? journalStore.newId(savedAt) : ('w' + savedAt);
       if(!writeJournalEntry(user, buildJournalEntry(id, savedAt))) return null;
-      if(window.DoloPawsHikeCompletions){
+      if(window.DoloPawsHikeCompletions && typeof window.DoloPawsHikeCompletions.markFollowUp === 'function'){
         window.DoloPawsHikeCompletions.markFollowUp(completion.completionId, 'journal-saved');
       }
       return id;
     }
     {
       const user = window.DoloPawsAuth && window.DoloPawsAuth.currentUser;
-      if(user){
-        savedEntryId = saveWalkNow(user);
-        if(savedEntryId){
-          q('#hkSavedNote').hidden = false;
+      savedEntryId = saveWalkNow(user);
+      if(savedEntryId){
+        q('#hkSavedNote').hidden = false;
+        if(user){
           q('#hkSaveBtn').textContent = window.t('hike.done');
+        } else {
+          // Kept on this phone; the button offers the account that keeps it.
+          q('#hkSavedNote').textContent = '✓ ' + window.t('hike.savedOnPhone');
+          q('#hkSaveBtn').textContent = window.t('hike.createAccount');
+          q('#hkGuestLater').hidden = false;
         }
       }
     }

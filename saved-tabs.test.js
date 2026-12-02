@@ -42,7 +42,7 @@ describe('Saved tabs', () => {
   test('#drafts and the older #my-routes open Drafts', () => {
     const page = read('saved.html');
     expect(page).toContain("window.location.hash === '#drafts' || window.location.hash === '#my-routes'");
-    expect(read('route-planner.html')).toContain('href="saved.html#my-routes"');
+    expect(read('route-planner.html')).toContain('href="saved.html#drafts"');
   });
 
   test('every tab word has Italian', () => {
