@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T19:29:02.054Z",
+  "generatedAt": "2026-12-02T19:09:25.089Z",
   "regions": {
     "dolomites": {
       "trailCount": 416,
@@ -632,8 +632,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 51,
-      "trails": "data/regions/piedmont-trails.js?v=75f4381650e0",
+      "trailCount": 50,
+      "trails": "data/regions/piedmont-trails.js?v=39374b983431",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -684,8 +684,7 @@
         "laghi-ameno-anello-azzurro": "data/trail-details/laghi-ameno-anello-azzurro.js?v=fb5a8ff70623",
         "monferrato-treville-balcone-sulle-alpi": "data/trail-details/monferrato-treville-balcone-sulle-alpi.js?v=fd51aca4aeac",
         "monferrato-cassinelle-monte-del-ratto": "data/trail-details/monferrato-cassinelle-monte-del-ratto.js?v=b4d3abf065a6",
-        "monferrato-alfiano-natta-colli-pietrosi": "data/trail-details/monferrato-alfiano-natta-colli-pietrosi.js?v=ba82eed72ac9",
-        "roero-sentiero-del-gioco": "data/trail-details/roero-sentiero-del-gioco.js?v=0e2190ed02eb"
+        "monferrato-alfiano-natta-colli-pietrosi": "data/trail-details/monferrato-alfiano-natta-colli-pietrosi.js?v=ba82eed72ac9"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -1449,7 +1448,6 @@
     "monferrato-treville-balcone-sulle-alpi": "piedmont",
     "monferrato-cassinelle-monte-del-ratto": "piedmont",
     "monferrato-alfiano-natta-colli-pietrosi": "piedmont",
-    "roero-sentiero-del-gioco": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -2262,7 +2260,6 @@
     "monferrato-treville-balcone-sulle-alpi": "treville-loop-balcony-on-the-alps",
     "monferrato-cassinelle-monte-del-ratto": "cassinelle-to-monte-del-ratto",
     "monferrato-alfiano-natta-colli-pietrosi": "colli-pietrosi-loop-alfiano-natta",
-    "roero-sentiero-del-gioco": "sentiero-del-gioco-santo-stefano-roero",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2980,7 +2977,6 @@
     "treville-loop-balcony-on-the-alps": "monferrato-treville-balcone-sulle-alpi",
     "cassinelle-to-monte-del-ratto": "monferrato-cassinelle-monte-del-ratto",
     "colli-pietrosi-loop-alfiano-natta": "monferrato-alfiano-natta-colli-pietrosi",
-    "sentiero-del-gioco-santo-stefano-roero": "roero-sentiero-del-gioco",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

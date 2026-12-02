@@ -56,6 +56,13 @@ describe('guest homepage editorial structure', () => {
     expect(controller).toContain("openSignup({ next: wizardReturn() || 'browse-trails.html' })");
   });
 
+  // Audit finding 6: the featured collection follows the month.
+  test('features only a collection that suits this month', () => {
+    const controller = read('homepage-search.js');
+    expect(controller).toContain('catalogue.fitsMonth(c, month)');
+    expect(controller).toContain('var month = now.getMonth() + 1;');
+  });
+
   test('uses the compact guest notice only on the ranking catalogue', () => {
     const browse = read('browse-trails.html');
 
@@ -149,7 +156,7 @@ describe('guest homepage editorial structure', () => {
     const css = read('homepage-editorial.css');
     expect(css).toContain('.hp-content{max-width:1440px;padding:50px clamp(28px,4vw,52px) 44px;}');
     expect(read('index.html')).toContain('homepage-editorial.css?v=20261123-7');
-    expect(read('index.html')).toContain('homepage-search.js?v=20261201-51');
+    expect(read('index.html')).toContain('homepage-search.js?v=20261202-60');
   });
   test('opens the phone filters as a full panel along the bottom, not a squashed drop-down', () => {
     const css = read('homepage-editorial.css');
