@@ -1,7 +1,6 @@
-// The app's own location, screen and sign-in (app-device.js, auth-ui.js, the
-// native projects). The app could not get a GPS position on either phone, let
-// the screen lock mid-walk, and offered a Google sign-in that Google refuses
-// inside an app.
+// The app's screen and sign-in (app-device.js, auth-ui.js, the native
+// projects). The app let the screen lock mid-walk and offered a Google sign-in
+// that Google refuses inside an app. Location: app-geolocation.test.js.
 const fs = require('fs');
 const path = require('path');
 
@@ -15,9 +14,6 @@ function fakeCapacitor(platform){
   let nextId = 0;
   const answers = {
     keepAwake: () => Promise.resolve({}),
-    getPosition: () => Promise.resolve({ timestamp: 1000, coords: { latitude: 46.5, longitude: 11.6, accuracy: 8, altitude: 1800, altitudeAccuracy: 4 } }),
-    clearWatch: () => Promise.resolve({}),
-    locationPermission: () => Promise.resolve({ state: 'granted' }),
   };
   const cap = {
     getPlatform: () => platform,
@@ -34,17 +30,14 @@ function fakeCapacitor(platform){
 
 function load(platform){
   const fake = fakeCapacitor(platform);
-  const realGeo = navigator.geolocation;
   window.Capacitor = fake.cap;
   window.eval(deviceScript);
-  return { ...fake, realGeo };
+  return fake;
 }
 
 afterEach(() => {
   delete window.Capacitor;
   delete navigator.wakeLock;
-  delete navigator.geolocation;
-  delete navigator.permissions;
 });
 
 describe('the screen stays on in the app', () => {
@@ -79,59 +72,21 @@ describe('the screen stays on in the app', () => {
   });
 });
 
-describe('location on the iPhone goes through the app', () => {
-  test('getCurrentPosition answers with a browser-shaped position', async () => {
+describe('location is left to app-geolocation.js', () => {
+  test('app-device.js does not touch navigator.geolocation', () => {
+    const before = navigator.geolocation;
     load('ios');
-    const position = await new Promise((resolve, reject) => navigator.geolocation.getCurrentPosition(resolve, reject, { timeout: 1000 }));
-    expect(position.coords).toMatchObject({ latitude: 46.5, longitude: 11.6, accuracy: 8, altitude: 1800, heading: null, speed: null });
-    expect(position.timestamp).toBe(1000);
-  });
-
-  test('a refusal reads as PERMISSION_DENIED', async () => {
-    const { answers } = load('ios');
-    answers.getPosition = () => Promise.reject(Object.assign(new Error('Location permission denied'), { code: 'denied' }));
-    const error = await new Promise((resolve) => navigator.geolocation.getCurrentPosition(() => {}, resolve));
-    expect(error.code).toBe(error.PERMISSION_DENIED);
-  });
-
-  test('no answer in time reads as TIMEOUT', async () => {
-    const { answers } = load('ios');
-    answers.getPosition = () => new Promise(() => {});
-    const error = await new Promise((resolve) => navigator.geolocation.getCurrentPosition(() => {}, resolve, { timeout: 5 }));
-    expect(error.code).toBe(error.TIMEOUT);
-  });
-
-  test('watchPosition streams fixes until it is cleared', () => {
-    const { calls, watchers } = load('ios');
-    const fixes = [];
-    const id = navigator.geolocation.watchPosition((p) => fixes.push(p.coords.latitude));
-    const nativeId = Object.keys(watchers)[0];
-    watchers[nativeId]({ timestamp: 1, coords: { latitude: 1, longitude: 2, accuracy: 5 } });
-    watchers[nativeId]({ timestamp: 2, coords: { latitude: 3, longitude: 4, accuracy: 5 } });
-    navigator.geolocation.clearWatch(id);
-    watchers[nativeId]({ timestamp: 3, coords: { latitude: 9, longitude: 9, accuracy: 5 } });
-    expect(fixes).toEqual([1, 3]);
-    expect(calls.find(c => c[1] === 'clearWatch')[2]).toEqual({ id: nativeId });
-  });
-
-  test('the permission question reads the phone, not the web view', async () => {
-    load('ios');
-    const status = await navigator.permissions.query({ name: 'geolocation' });
-    expect(status.state).toBe('granted');
-  });
-
-  test('Android keeps its web view location, which asks Android itself', () => {
-    const { realGeo } = load('android');
-    expect(navigator.geolocation).toBe(realGeo);
+    expect(navigator.geolocation).toBe(before);
   });
 });
 
-describe('the native projects can ask for location', () => {
-  test('the iPhone app says why it wants location, while open only', () => {
+describe('the native projects keep the screen on', () => {
+  test('the iPhone app asks for location while open only, in English and Italian', () => {
     const plist = read('ios/App/App/Info.plist');
-    expect(plist).toMatch(/<key>NSLocationWhenInUseUsageDescription<\/key>\s*<string>ORMA uses your location while the app is open/);
+    expect(plist.match(/NSLocationWhenInUseUsageDescription/g)).toHaveLength(1);
     expect(plist).not.toMatch(/NSLocationAlways/);
     expect(plist).not.toMatch(/<string>armv7<\/string>/);
+    expect(read('ios/App/App/it.lproj/InfoPlist.strings')).toContain('"NSLocationWhenInUseUsageDescription" = "ORMA usa la tua posizione');
   });
 
   test('the iPhone plugin is built and registered', () => {
@@ -139,17 +94,14 @@ describe('the native projects can ask for location', () => {
     expect(project).toMatch(/OrmaDevicePlugin\.swift in Sources \*\/,/);
     expect(read('ios/App/App/AppViewController.swift')).toContain('registerPluginInstance(OrmaDevicePlugin())');
     const swift = read('ios/App/App/OrmaDevicePlugin.swift');
-    for(const method of ['getPosition', 'watchPosition', 'clearWatch', 'locationPermission', 'keepAwake']){
-      expect(swift).toContain(`CAPPluginMethod(name: "${method}"`);
-    }
-    expect(swift).toContain('requestWhenInUseAuthorization');
-    expect(swift).not.toContain('allowsBackgroundLocationUpdates');
+    expect(swift).toContain('CAPPluginMethod(name: "keepAwake"');
+    expect(swift).toContain('isIdleTimerDisabled');
   });
 
-  test('the Android app declares location and registers its plugin', () => {
+  test('the Android app declares location once and registers its plugin', () => {
     const manifest = read('android/app/src/main/AndroidManifest.xml');
-    expect(manifest).toContain('android.permission.ACCESS_FINE_LOCATION');
-    expect(manifest).toContain('android.permission.ACCESS_COARSE_LOCATION');
+    expect(manifest.match(/android\.permission\.ACCESS_FINE_LOCATION/g)).toHaveLength(1);
+    expect(manifest.match(/android\.permission\.ACCESS_COARSE_LOCATION/g)).toHaveLength(1);
     expect(manifest).not.toContain('ACCESS_BACKGROUND_LOCATION');
     expect(read('android/app/src/main/java/com/apporma/orma/MainActivity.java')).toContain('registerPlugin(OrmaDevicePlugin.class)');
     expect(read('android/app/src/main/java/com/apporma/orma/OrmaDevicePlugin.java')).toContain('@CapacitorPlugin(name = "OrmaDevice")');

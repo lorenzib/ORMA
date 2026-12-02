@@ -34,7 +34,7 @@ describe('every Verified walk shows directions on its page',()=>{
   test('a walk withdrawn for want of directions says so in its blocker',()=>{
     const withdrawn=trails.filter(trail=>trail.graduation&&trail.graduation.blockers
       &&/page shows no directions/.test(String(trail.graduation.blockers.routeNumbers||'')));
-    expect(withdrawn.length).toBeGreaterThan(0);
+    // The last of them had its directions written on 2 December 2026, so the list may be empty.
     for(const trail of withdrawn){
       expect(bar.isVerified(trail)).toBe(false);
     }
@@ -44,9 +44,9 @@ describe('every Verified walk shows directions on its page',()=>{
     // materialize-approved-publications.js refuses a publication over a
     // walk marked sealWithdrawn, as it does over a Verified one. The 78
     // withdrawn on 29 October lose the mark as their directions are written
-    // and their seal comes back, so the count only falls.
+    // and their seal comes back, so the count only falls (to none on
+    // 2 December 2026, when the last four got sourced directions).
     const marked=trails.filter(trail=>trail.sealWithdrawn);
-    expect(marked.length).toBeGreaterThan(0);
     expect(marked.length).toBeLessThanOrEqual(78);
     for(const trail of marked) expect(trail.sealWithdrawn.reason).toBe('no-directions-on-page');
   });

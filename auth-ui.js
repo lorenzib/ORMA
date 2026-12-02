@@ -303,7 +303,7 @@
     }
     closeModal();
     const target = safeReturnTarget(activeReturnTarget);
-    if(!target) return;
+    if(!target) return false;
     // Wait (briefly) for the account's dogs and saved count to be cached
     // before leaving. The next page paints its header from that cache, and
     // navigating first used to cancel the read, so it showed no dogs.
@@ -311,6 +311,7 @@
       try { await window.DoloPawsAuth.profileSummaryReady(); } catch(err){}
     }
     window.location.replace(target);
+    return true;
   }
 
   function openModal(){
@@ -492,7 +493,14 @@
     submitBtn.disabled = false;
     setMode(mode);
     if(result.ok){
-      await finishAuth();
+      // A new account gets a verification email; nothing used to say so.
+      // The note is shown by mobile-nav.js, on this page or on the one the
+      // reader is sent to next.
+      if(mode === 'signup' && result.verificationSent){
+        try { sessionStorage.setItem('orma-verify-notice', email); } catch(err){}
+      }
+      const leaving = await finishAuth();
+      if(!leaving) window.dispatchEvent(new Event('orma-verify-notice'));
     } else {
       errorBox.textContent = resultMessage(result);
       errorBox.hidden = false;

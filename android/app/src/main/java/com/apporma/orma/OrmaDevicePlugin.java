@@ -7,10 +7,9 @@ import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
 
-// The Android twin of OrmaDevicePlugin.swift, for app-device.js. Only the
-// screen lives here: Android's web view already turns navigator.geolocation
-// into Android's own location question (Capacitor's BridgeWebChromeClient,
-// using the permissions in AndroidManifest.xml), so location needs no plugin.
+// The Android twin of OrmaDevicePlugin.swift, for app-device.js: keeps the
+// screen on. Location goes through Capacitor's Geolocation plugin
+// (app-geolocation.js).
 //
 // keepAwake stops the screen locking while a walk is recorded or hike mode is
 // on, as the website's screen wake lock does in a browser.

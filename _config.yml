@@ -95,4 +95,5 @@ exclude:
   - app-walk-done.js
   - app-welcome.js
   - app-health.js
+  - app-geolocation.js
   - app-device.js

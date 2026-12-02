@@ -400,6 +400,12 @@
     if (!collections.length) collections = all;
     if (!collections.length) return null;
     var now = new Date();
+    // Only collections that suit this month take a week (audit finding 6).
+    if (typeof catalogue.fitsMonth === 'function') {
+      var month = now.getMonth() + 1;
+      var seasonal = collections.filter(function (c) { return catalogue.fitsMonth(c, month); });
+      if (seasonal.length) collections = seasonal;
+    }
     var wk = Math.floor((now - new Date(now.getFullYear(), 0, 1)) / (7 * 86400000));
     return collections[wk % collections.length];
   }
@@ -929,6 +935,7 @@
         .sort(function (a, b) { return b.score - a.score; });
       var dogName = state.custom ? state.custom.meta.name : ((w.name || '').trim() || yourDog());
       var backToTrail = /^(?:trail\.html|trails\/)/.test(wizardReturn());
+      var backToPage = !backToTrail && !!wizardReturn() && !/^browse-trails\.html/.test(wizardReturn());
       el.wizStepLabel.textContent = t('hp.wizard.done.step', 'Your matches');
       el.wizTitle.textContent = t('hp.wizard.done.title', '{name}’s profile is ready', { name: dogName });
       el.wizBars.forEach(function (b) { if (b) b.className = 'on'; });
@@ -942,8 +949,8 @@
             '<strong style="color:' + ti.color + '">' + entry.score + '%</strong></a>';
         }).join('') + '</div>' +
         '<div class="hp-wiz-payoff-actions">' +
-          '<button type="button" id="hpSaveAndBrowseBtn" class="hp-search-btn">' + esc(backToTrail ? t('hp.wizard.done.saveTrail', 'Save profile and go back to the trail') : t('hp.wizard.done.save', 'Save profile and see all matches')) + '</button>' +
-          '<button type="button" id="hpBrowseWithoutSavingBtn" class="hp-wiz-secondary">' + esc(backToTrail ? t('hp.wizard.done.backTrail', 'Back to the trail without saving') : t('hp.wizard.done.browse', 'See all matches without saving')) + '</button>' +
+          '<button type="button" id="hpSaveAndBrowseBtn" class="hp-search-btn">' + esc(backToTrail ? t('hp.wizard.done.saveTrail', 'Save profile and go back to the trail') : backToPage ? t('hp.wizard.done.savePage', 'Save profile and go back') : t('hp.wizard.done.save', 'Save profile and see all matches')) + '</button>' +
+          '<button type="button" id="hpBrowseWithoutSavingBtn" class="hp-wiz-secondary">' + esc(backToTrail ? t('hp.wizard.done.backTrail', 'Back to the trail without saving') : backToPage ? t('hp.wizard.done.backPage', 'Go back without saving') : t('hp.wizard.done.browse', 'See all matches without saving')) + '</button>' +
         '</div>' +
         '<p class="hp-wiz-device-note">' + esc(t('hp.wizard.done.note', 'Without an account, this profile stays only on this device.')) + '</p>' +
       '</div>';
@@ -990,7 +997,7 @@
   function wizardReturn() {
     var next = new URLSearchParams(window.location.search).get('next') || '';
     if (/^(?:[a-z]+:|\/\/|\/)/i.test(next)) return '';
-    return /^(?:(?:trail|browse-trails|compare|saved|journal|collections|safety-guide)\.html|(?:trails|guides)\/[a-z0-9-]+\.html)(?:\?[^#]*)?(?:#.*)?$/i.test(next) ? next : '';
+    return /^(?:(?:trail|browse-trails|compare|saved|journal|collections|collection|safety-guide|route-planner|downloads|how-scoring-works)\.html|(?:trails|guides)\/[a-z0-9-]+\.html)(?:\?[^#]*)?(?:#.*)?$/i.test(next) ? next : '';
   }
   function summaryRow(k, v) { return '<div class="hp-wiz-summary-row"><span>' + esc(k) + '</span><b>' + esc(v) + '</b></div>'; }
 
