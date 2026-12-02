@@ -61,6 +61,10 @@
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Recording a walk and the blue dot on trail maps read the position in the
+         web view; Capacitor asks for this when the page asks for location. -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 
     <!-- Add from Health Connect on the journal (HealthWalksPlugin.kt): read
          walking and hiking sessions and their distance. ORMA writes nothing.
