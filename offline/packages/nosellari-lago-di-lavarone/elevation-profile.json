@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "nosellari-lago-di-lavarone",
+  "distanceKm": 4.4,
+  "ascentM": 114,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1027
+    },
+    {
+      "km": 0.3,
+      "elev": 1075
+    },
+    {
+      "km": 0.7,
+      "elev": 1082
+    },
+    {
+      "km": 1,
+      "elev": 1108
+    },
+    {
+      "km": 1.4,
+      "elev": 1152
+    },
+    {
+      "km": 1.7,
+      "elev": 1120
+    },
+    {
+      "km": 2,
+      "elev": 1118
+    },
+    {
+      "km": 2.4,
+      "elev": 1166
+    },
+    {
+      "km": 2.7,
+      "elev": 1115
+    },
+    {
+      "km": 3,
+      "elev": 1152
+    },
+    {
+      "km": 3.4,
+      "elev": 1111
+    },
+    {
+      "km": 3.7,
+      "elev": 1093
+    },
+    {
+      "km": 4,
+      "elev": 1056
+    },
+    {
+      "km": 4.4,
+      "elev": 1038
+    }
+  ]
+}

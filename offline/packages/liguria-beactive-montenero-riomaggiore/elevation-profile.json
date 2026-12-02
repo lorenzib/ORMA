@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-beactive-montenero-riomaggiore",
+  "distanceKm": 5.8,
+  "ascentM": 370,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 293
+    },
+    {
+      "km": 0.5,
+      "elev": 316
+    },
+    {
+      "km": 0.9,
+      "elev": 296
+    },
+    {
+      "km": 1.3,
+      "elev": 270
+    },
+    {
+      "km": 1.8,
+      "elev": 222
+    },
+    {
+      "km": 2.2,
+      "elev": 144
+    },
+    {
+      "km": 2.7,
+      "elev": 86
+    },
+    {
+      "km": 3.1,
+      "elev": 86
+    },
+    {
+      "km": 3.5,
+      "elev": 164
+    },
+    {
+      "km": 4,
+      "elev": 199
+    },
+    {
+      "km": 4.4,
+      "elev": 270
+    },
+    {
+      "km": 4.9,
+      "elev": 296
+    },
+    {
+      "km": 5.3,
+      "elev": 312
+    },
+    {
+      "km": 5.7,
+      "elev": 308
+    },
+    {
+      "km": 5.8,
+      "elev": 293
+    }
+  ]
+}

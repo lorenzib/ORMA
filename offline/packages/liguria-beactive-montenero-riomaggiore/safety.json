@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-beactive-montenero-riomaggiore",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 370,
+    "highestPointM": 316,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 34
+  },
+  "trailhead": {
+    "lat": 44.094541,
+    "lng": 9.75022,
+    "label": "The lay-by at the bottom of the Montenero monorail, on the SP370 coast road 9.7 km from La Spezia, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The whole walk is in the Cinque Terre park, which asks for dogs always on a lead.",
+    "Long flights of steps through the vineyards: hard work for older dogs, and hot stone in summer.",
+    "The start is on the SP370 coast road, and the path crosses a tarmac road above Riomaggiore: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Montenero sanctuary to Riomaggiore": "Dal Santuario di Montenero a Riomaggiore",
+    "The lay-by at the bottom of the Montenero monorail, on the SP370 coast road 9.7 km from La Spezia, the published start": "Lo slargo alla partenza della monorotaia di Montenero, sulla litoranea SP370 a 9,7 km dalla Spezia, la partenza indicata",
+    "The whole walk is in the Cinque Terre park, which asks for dogs always on a lead.": "Tutto il percorso è nel Parco delle Cinque Terre, che chiede di tenere i cani sempre al guinzaglio.",
+    "Long flights of steps through the vineyards: hard work for older dogs, and hot stone in summer.": "Lunghe rampe di scale tra i vigneti: faticose per i cani anziani, e pietra calda d’estate.",
+    "The start is on the SP370 coast road, and the path crosses a tarmac road above Riomaggiore: keep your dog close there.": "La partenza è sulla litoranea SP370 e il sentiero attraversa una strada asfaltata sopra Riomaggiore: lì tieni il cane vicino."
+  }
+}

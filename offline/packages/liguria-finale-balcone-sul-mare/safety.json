@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-finale-balcone-sul-mare",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.3,
+    "ascentM": 177,
+    "highestPointM": 194,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 44.182245,
+    "lng": 8.399983,
+    "label": "Varigotti, at the bottom of the Strada Vecchia, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Finale Ligure asks for dogs on a lead in all areas open to the public.",
+    "About 1.1 km is graded T2 (mountain path), with uneven old stone paving: watch your dog’s paws on the stones.",
+    "No shade at all: in summer go early or late, and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Balcone sul Mare above Varigotti": "Il Balcone sul Mare sopra Varigotti",
+    "Varigotti, at the bottom of the Strada Vecchia, the published start": "Varigotti, alla base della Strada Vecchia, la partenza indicata",
+    "Finale Ligure asks for dogs on a lead in all areas open to the public.": "Finale Ligure chiede di tenere i cani al guinzaglio in tutte le aree aperte al pubblico.",
+    "About 1.1 km is graded T2 (mountain path), with uneven old stone paving: watch your dog’s paws on the stones.": "Circa 1,1 km è di grado T2 (sentiero di montagna), con un vecchio selciato irregolare: attenzione alle zampe del cane sulle pietre.",
+    "No shade at all: in summer go early or late, and carry water for your dog.": "Nessuna ombra: d’estate vai presto o tardi, e porta acqua per il cane."
+  }
+}

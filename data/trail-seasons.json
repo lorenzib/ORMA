@@ -65,6 +65,18 @@
         }
       }
     },
+    "albiano-lago-di-santa-colomba": {
+      "highPoint": 948,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 948
+      }
+    },
     "alleghe-dolomiti-in-miniatura": {
       "highPoint": 1385,
       "recommended": {
@@ -657,6 +669,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 2131
+      }
+    },
+    "bosentino-madonna-del-feles": {
+      "highPoint": 897,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 897
+      }
+    },
+    "brentonico-cazzano": {
+      "highPoint": 698,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 698
       }
     },
     "brixen-alto-sentiero-di-lazfons": {
@@ -3843,6 +3879,18 @@
         "highPoint": 628
       }
     },
+    "levico-rio-maggiore": {
+      "highPoint": 490,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 490
+      }
+    },
     "levico-strada-dei-pescatori": {
       "highPoint": 495,
       "snow": {
@@ -3891,6 +3939,66 @@
         }
       }
     },
+    "liguria-beactive-antola-casa-del-romano": {
+      "highPoint": 1558,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1558
+      }
+    },
+    "liguria-beactive-biassa-monesteroli": {
+      "highPoint": 524,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 524
+      }
+    },
+    "liguria-beactive-montenero-riomaggiore": {
+      "highPoint": 316,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 316
+      }
+    },
+    "liguria-beactive-sestri-punta-manara": {
+      "highPoint": 190,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 190
+      }
+    },
+    "liguria-beactive-velva-monte-alpe": {
+      "highPoint": 1015,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1015
+      }
+    },
     "liguria-beigua-foresta-deiva": {
       "highPoint": 624,
       "snow": {
@@ -3925,6 +4033,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 756
+      }
+    },
+    "liguria-finale-balcone-sul-mare": {
+      "highPoint": 194,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 194
       }
     },
     "liguria-genova-righi-trensasco": {
@@ -4367,6 +4487,54 @@
           "url": "https://www.outdooractive.com/it/r/54554380",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "mezzolombardo-val-del-ri": {
+      "highPoint": 984,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 984
+      }
+    },
+    "mori-nagia-grom": {
+      "highPoint": 776,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 776
+      }
+    },
+    "nago-monte-corno": {
+      "highPoint": 500,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 500
+      }
+    },
+    "nosellari-lago-di-lavarone": {
+      "highPoint": 1166,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1166
       }
     },
     "nuvolau": {
@@ -7257,6 +7425,18 @@
         "highPoint": 1203
       }
     },
+    "pomarolo-savignano": {
+      "highPoint": 507,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 507
+      }
+    },
     "prato-piazza": {
       "highPoint": 2298,
       "recommended": {
@@ -8255,6 +8435,18 @@
         "highPoint": 617
       }
     },
+    "ton-castel-thun": {
+      "highPoint": 643,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 643
+      }
+    },
     "traversella-le-miniere": {
       "highPoint": 1154,
       "recommended": {
@@ -8960,6 +9152,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 791
+      }
+    },
+    "tret-cascata-punto-panoramico": {
+      "highPoint": 1167,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1167
       }
     },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {

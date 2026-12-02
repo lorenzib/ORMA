@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ton-castel-thun",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.6,
+    "ascentM": 298,
+    "highestPointM": 643,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 46.265341,
+    "lng": 11.087837,
+    "label": "Vigo di Ton, by Via Valle and Piazza Francesco Guardi, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2654248,
+      "lng": 11.0862799,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2652596,
+      "lng": 11.0875265,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2658491,
+      "lng": 11.0869666,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2656347,
+      "lng": 11.0892492,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2646927,
+      "lng": 11.0845744,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2725992,
+      "lng": 11.0900839,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2729528,
+      "lng": 11.0903536,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2736105,
+      "lng": 11.0907071,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2743259,
+      "lng": 11.0903593,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2746,
+      "lng": 11.090097,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2754398,
+      "lng": 11.0914378,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "APT Val di Non grades the walk Facile, but about 710 m of the track each way is a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "About 115 m each way runs through Piazza Francesco Guardi on the SP124 in Vigo di Ton: keep your dog close for traffic.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Vigo di Ton to Castel Thun": "Da Vigo di Ton a Castel Thun",
+    "Vigo di Ton, by Via Valle and Piazza Francesco Guardi, the published start": "Vigo di Ton, tra via Valle e piazza Francesco Guardi, la partenza ufficiale",
+    "APT Val di Non grades the walk Facile, but about 710 m of the track each way is a mountain path (T2): wear proper shoes and take it slowly with your dog.": "L’APT Val di Non classifica il percorso Facile, ma circa 710 m della strada, all’andata e al ritorno, sono sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane.",
+    "About 115 m each way runs through Piazza Francesco Guardi on the SP124 in Vigo di Ton: keep your dog close for traffic.": "Circa 115 m, all’andata e al ritorno, passano per piazza Francesco Guardi sulla SP124 a Vigo di Ton: tieni il cane vicino per il traffico."
+  }
+}

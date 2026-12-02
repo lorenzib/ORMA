@@ -2679,6 +2679,91 @@
       "slug": "wanderung-zur-haemmermoosalm",
       "gloss": "a broad forest track from the Salzbach car park in the Gaistal up to the Hämmermoosalm hut, and back the same way"
     },
+    "pomarolo-savignano": {
+      "name": "The Pomarolo–Savignano loop",
+      "slug": "anello-pomarolo-savignano",
+      "gloss": "forest roads and paths from Pomarolo above the Adige valley to the village of Savignano, and a path along the slope back past the little church of the Madonna de la Salette"
+    },
+    "levico-rio-maggiore": {
+      "name": "Along the Rio Maggiore in Levico Terme",
+      "slug": "rio-maggiore-levico-terme",
+      "gloss": "a short path along the Rio Maggiore stream from the old centre of Levico Terme down to the Lago di Levico, and back the same way"
+    },
+    "ton-castel-thun": {
+      "name": "From Vigo di Ton to Castel Thun",
+      "slug": "castel-thun-ton",
+      "gloss": "a farm track from Vigo di Ton through the woods and between ordered apple orchards up to Castel Thun, the thirteenth-century castle of the Thun family, and back the same way"
+    },
+    "nago-monte-corno": {
+      "name": "Monte Corno and the Busa dei Capitani above Nago",
+      "slug": "monte-corno-busa-dei-capitani-nago",
+      "gloss": "paths through olive groves and chestnut woods from Nago up to the First World War trenches, tunnel and gun posts of Monte Corno and the Stützpunkt Perlone, towards the Busa dei Capitani, and down past the Ago trenches"
+    },
+    "brentonico-cazzano": {
+      "name": "Brentonico to Cazzano through the vineyards",
+      "slug": "brentonico-cazzano",
+      "gloss": "from the old centre of Brentonico down towards the Sorna valley, through the vineyards and terraces to the village of Cazzano, and back up to Brentonico"
+    },
+    "mori-nagia-grom": {
+      "name": "The First World War trenches of the Nagià Grom",
+      "slug": "trincee-nagia-grom-mori",
+      "gloss": "a short loop from Manzano through the restored Austro-Hungarian trenches, caves, kitchens and gun posts of the Nagià Grom, between the Vallagarina and Lake Garda"
+    },
+    "nosellari-lago-di-lavarone": {
+      "name": "From Nosellari to the Lago di Lavarone",
+      "slug": "nosellari-lago-di-lavarone",
+      "gloss": "the old cattle lane from Nosellari through the hamlet of Pra’ di Sopra to the Lago di Lavarone, round the lake on the footpath and back"
+    },
+    "tret-cascata-punto-panoramico": {
+      "name": "To the Tret waterfall viewpoint",
+      "slug": "cascata-di-tret-punto-panoramico",
+      "gloss": "a level gravel road from Tret across wide meadows to a fenced viewpoint high above the Cascata di Tret, and back the same way"
+    },
+    "mezzolombardo-val-del-ri": {
+      "name": "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella",
+      "slug": "val-del-ri-mezzolombardo-fai",
+      "gloss": "SAT path 602B from the church of San Pietro above Mezzolombardo steeply up the Val del Ri to the edge of Fai della Paganella, and back the same way"
+    },
+    "bosentino-madonna-del-feles": {
+      "name": "The Madonna del Feles walk in the Parco delle Fratte",
+      "slug": "madonna-del-feles-parco-delle-fratte",
+      "gloss": "a quiet walk from the sanctuary of the Madonna del Feles above Bosentino through the woods and clearings of the Parco delle Fratte to a view over the Lago di Caldonazzo, and back"
+    },
+    "albiano-lago-di-santa-colomba": {
+      "name": "Up to the Lago di Santa Colomba from Albiano",
+      "slug": "albiano-lago-di-santa-colomba",
+      "gloss": "a gentle climb from Albiano up a wooded side valley past the Palù Acquadiva reed marsh to the Lago di Santa Colomba, round the lake and back the same way"
+    },
+    "liguria-beactive-antola-casa-del-romano": {
+      "name": "Casa del Romano to Monte Antola",
+      "slug": "casa-del-romano-monte-antola",
+      "gloss": "the open grassy ridge from Casa del Romano past the Antola park observatory and the Sella delle Tre Croci to the big white cross on Monte Antola, the Genoese favourite mountain, and back"
+    },
+    "liguria-beactive-velva-monte-alpe": {
+      "name": "Velva sanctuary to Monte Alpe di Maissana",
+      "slug": "velva-monte-alpe-di-maissana",
+      "gloss": "a loop from the sanctuary of Nostra Signora della Guardia at the Colle di Velva up the rocky, panoramic crest of Monte Alpe on the border of Genoa and La Spezia provinces, down by the Foce Palazzo and back on the old mule track"
+    },
+    "liguria-beactive-sestri-punta-manara": {
+      "name": "Sestri Levante to Punta Manara",
+      "slug": "sestri-levante-punta-manara",
+      "gloss": "the classic walk from the old centre of Sestri Levante up through olive groves and pine and cork-oak woods on the Punta Manara headland to the ruined watchtower of the Telegrafo, high above the sea, and back"
+    },
+    "liguria-beactive-montenero-riomaggiore": {
+      "name": "Montenero sanctuary to Riomaggiore",
+      "slug": "montenero-sanctuary-riomaggiore",
+      "gloss": "vineyard steps from the coast road up to the sanctuary of Nostra Signora di Montenero, above Riomaggiore with the whole Cinque Terre coast in view, then down a wooded valley into the village, and back"
+    },
+    "liguria-beactive-biassa-monesteroli": {
+      "name": "Biassa to Monesteroli by the great stairway",
+      "slug": "biassa-sant-antonio-monesteroli",
+      "gloss": "from the village of Biassa over the Sant’Antonio pass and past the Tramonti menhir, then down the monumental stone stairway of Monesteroli to its vineyard hamlet on the cliffs above the sea, and back up"
+    },
+    "liguria-finale-balcone-sul-mare": {
+      "name": "Balcone sul Mare above Varigotti",
+      "slug": "varigotti-balcone-sul-mare",
+      "gloss": "a short loop from Varigotti up the medieval stone-paved Strada del Boriolo through old olive terraces to the Madonnina of Sciaccanegrette and the Balcone sul Mare viewpoint, high above the Ligurian Sea"
+    },
     "tremosine-monte-bestone-panorami": {
       "name": "Monte Bestone above Tremosine",
       "slug": "monte-bestone-tremosine-loop",

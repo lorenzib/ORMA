@@ -408,10 +408,22 @@ describe('the existing-site verification boundary',()=>{
     // Then 661 and 659 with the first North Tyrol walks: around the
     // Thiersee (Kufsteinerland), to the Obernberger See (Wipptal) and to
     // the Hämmermoosalm (Region Seefeld).
-    // Then 663 and 661 with the first Lake Garda hill walks: Monte Bestone
+    // Then 667 and 665 with six Trentino winter walks: Pomarolo–Savignano,
+    // the Rio Maggiore in Levico, Castel Thun, Monte Corno above Nago,
+    // Brentonico–Cazzano and the Nagià Grom trenches.
+    // Then 672 and 670 with five Trentino walks: Nosellari to the Lago di
+    // Lavarone, the Tret waterfall viewpoint, SAT 602B in the Val del Ri,
+    // the Madonna del Feles in the Parco delle Fratte and the Lago di Santa
+    // Colomba.
+    // Then 678 and 676 with six Liguria walks from be active LIGURIA
+    // (Agenzia In Liguria) and Finale Outdoor Region: Monte Antola from
+    // Casa del Romano, the Velva – Monte Alpe loop, Punta Manara above
+    // Sestri Levante, Montenero to Riomaggiore, Biassa to Monesteroli and
+    // the Balcone sul Mare above Varigotti.
+    // Then 680 and 678 with the first Lake Garda hill walks: Monte Bestone
     // above Tremosine and Faigo above Malcesine.
-    expect(catalogue).toHaveLength(663);
-    expect(currentSiteTrails(catalogue)).toHaveLength(661);
+    expect(catalogue).toHaveLength(680);
+    expect(currentSiteTrails(catalogue)).toHaveLength(678);
   });
 
   test('requires the artwork the public trail page needs',()=>{

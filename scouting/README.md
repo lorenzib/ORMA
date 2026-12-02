@@ -11,6 +11,7 @@ Tools and notes for finding new walks on official tourist-board sites. Nothing h
 | `findings/` | One report per screened pool: walks ready to build, holds, owner calls. |
 | `pools/` | The candidate lists from the source surveys. |
 | `tools/` | The screening scripts. They are dry: they never write the site's data. |
+| `tools/discover.js` | Pool discovery: reads Outdooractive's tour sitemap, finds every official board's walks within 30 km of an ORMA locality, adds them to `pools/oa-official-candidates.tsv` and proposes each new publisher in `queue.md`. Run it with `sitemap`, `slugs`, `tours`, then `pools --write`; each stage resumes where it stopped. |
 | `BATCH.md` | How to build a screened batch with `scripts/board-batch.js`, and the spec it reads. |
 | `batches/` | One spec per built batch, so it can be rebuilt after a merge. |
 

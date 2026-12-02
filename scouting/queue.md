@@ -2,7 +2,7 @@
 
 Pools waiting to be screened. A run takes the **first row with status `queued`**, and changes its status on the run's branch.
 
-Laptop sessions should claim here too, by changing the status, so a pool is never screened twice. The backoffice scouting lane (`orma-new-trail-intake.yml`, Monday to Saturday) screens `queued` rows too, a few tours a run, and skips every other status and every publisher in the claimed list below. Adding a new source is an owner call: don't add rows yourself.
+Laptop sessions should claim here too, by changing the status, so a pool is never screened twice. The backoffice scouting lane (`orma-new-trail-intake.yml`, Monday to Saturday) screens `queued` rows too, a few tours a run, and skips every other status and every publisher in the claimed list below. Adding a new source is an owner call: don't add rows yourself. Pool discovery (`tools/discover.js`) adds rows with status `proposed (discovery <date>)`: the lanes skip them until the owner changes the status to `queued`.
 
 **Candidates file:** `pools/oa-official-candidates.tsv`, from the 19 Nov survey (`pools/survey-north-italy.md`).
 
