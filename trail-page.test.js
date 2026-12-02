@@ -278,6 +278,75 @@ describe('trail page map controls', () => {
     expect(result.map(item => item.trail.id)).toEqual(['open']);
   });
 
+  test('Similar means the same valley, a length within half again, and a close climb', () => {
+    const context = loadTrailScript();
+    const here = { valley:'Val di Fassa', distance:6, elevation:300 };
+    expect(context.isSimilarWalk(here, { valley:'Val di Fassa', distance:8, elevation:420 })).toBe(true);
+    expect(context.isSimilarWalk(here, { valley:'Val di Fassa', distance:9.5, elevation:300 })).toBe(false);
+    expect(context.isSimilarWalk(here, { valley:'Val di Fassa', distance:6, elevation:700 })).toBe(false);
+    expect(context.isSimilarWalk(here, { valley:'Val Gardena', distance:6, elevation:300 })).toBe(false);
+    expect(context.isSimilarWalk({ area:'Alpe di Siusi', distance:5, elevation:100 },
+      { area:'Alpe di Siusi', distance:4, elevation:200 })).toBe(true);
+    expect(context.isSimilarWalk({ distance:6, elevation:300 }, { distance:6, elevation:300 })).toBe(false);
+  });
+
+  // Six neighbours in a row going east, every one closer than the next.
+  function neighbourhood(){
+    const at = (id, lon, extra) => ({ id, valley:'Val di Fassa', distance:6, elevation:300,
+      path:[[46.4, lon], [46.401, lon + 0.001]], ...extra });
+    const current = at('here', 11.70);
+    const others = [
+      at('n1', 11.71, { distance:15 }),
+      at('n2', 11.72, { elevation:900 }),
+      at('n3', 11.73, { valley:'Val Gardena' }),
+      at('n4', 11.74, { distance:2 }),
+      at('n5', 11.75, { distance:14 }),
+      at('n6', 11.76),
+      at('n7', 11.77, { distance:7 }),
+    ];
+    return { current, others };
+  }
+
+  test('the Similar list can reach past the five nearest, and the map pins every walk either list shows', () => {
+    const context = loadTrailScript();
+    const { current, others } = neighbourhood();
+    const sets = context.nearbyWalkSets(current, [current, ...others]);
+    expect(sets.all.map(item => item.trail.id)).toEqual(['n1', 'n2', 'n3', 'n4', 'n5']);
+    expect(sets.similar.map(item => item.trail.id)).toEqual(['n6', 'n7']);
+    expect(sets.pinned.map(item => item.trail.id)).toEqual(['n1', 'n2', 'n3', 'n4', 'n5', 'n6', 'n7']);
+    expect(fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8'))
+      .toContain("const nearbyTrails = nearbyWalkSets(t, typeof trails !== 'undefined' ? trails : []).pinned;");
+  });
+
+  test('the nearby list switches between all walks and similar ones, and offers Similar only when it changes the list', () => {
+    document.body.innerHTML = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const { current, others } = neighbourhood();
+    const context = loadTrailScript({ document, trails:[current, ...others] });
+    // Loading the script swaps in the page's loading shell: put the page back.
+    document.body.innerHTML = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const filter = document.getElementById('nearbyWalksFilter');
+    const names = () => Array.from(document.querySelectorAll('#nearbyWalksList [data-nearby-show]'))
+      .map(button => button.getAttribute('data-nearby-show'));
+
+    context.renderNearbyWalkList(current);
+    expect(filter.hidden).toBe(false);
+    expect(names()).toEqual(['n1', 'n2', 'n3', 'n4', 'n5']);
+    expect(document.getElementById('nearbyWalksNote').hidden).toBe(true);
+
+    context._dolopawsNearbyView = 'similar';
+    context.renderNearbyWalkList(current);
+    expect(names()).toEqual(['n6', 'n7']);
+    expect(document.getElementById('nearbyWalksNote').hidden).toBe(false);
+    expect(filter.querySelector('[data-nearby-view="similar"]').getAttribute('aria-pressed')).toBe('true');
+    expect(filter.querySelector('[data-nearby-view="all"]').getAttribute('aria-pressed')).toBe('false');
+
+    // Nothing similar nearby: no filter, and back to every walk.
+    context.trails = [current, ...others.filter(o => o.id !== 'n6' && o.id !== 'n7')];
+    context.renderNearbyWalkList(current);
+    expect(filter.hidden).toBe(true);
+    expect(names()).toEqual(['n1', 'n2', 'n3', 'n4', 'n5']);
+  });
+
   test('nearby walks show on the map from the start and are listed under it', () => {
     const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
     const trail = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
@@ -337,8 +406,8 @@ describe('trail page map controls', () => {
     const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
 
-    expect(html).toContain('i18n.js?v=20261202-74');
-    expect(html).toContain('trail-app.bundle.js?v=20261201-53');
+    expect(html).toContain('i18n.js?v=20261202-91');
+    expect(html).toContain('trail-app.bundle.js?v=20261202-91');
     expect(html).toContain('trail-mobile.css?v=20261201-1');
     [
       'trail-photo-provenance.js', 'trail-weather-window.js', 'hike-mode.js',
