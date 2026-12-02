@@ -5289,6 +5289,30 @@
       "quote": "Leicht · Strecke 8,7 km · Dauer 2:45 h · Aufstieg 210 hm · Abstieg 210 hm · “Mittelschwere Rundwanderung ab Scharnitz über den Isarsteig zur Gleirschhöhe (1.074 m), vorbei an der Scharnitzer Alm, mit herrlichen Ausblicken auf das Hinterautal.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "malga-bissina-val-di-fumo": {
+      "url": "https://www.outdooractive.com/it/r/2808334",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Trekking in val di Fumo: diga di Malga Bissina - Rifugio Val di Fumo",
+      "quote": "Distanza 12,0 km · Durata 3:45 h · Salita 160 m · Discesa 160 m · Difficoltà Media · “Si ritorna lungo il tragitto di andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
+    },
+    "trento-sentiero-degli-aquiloni": {
+      "url": "https://www.outdooractive.com/it/r/16852678",
+      "publisher": "APT Trento, Monte Bondone, Valle dei Laghi (on Outdooractive)",
+      "name": "Sentiero degli Aquiloni",
+      "quote": "Distanza 4,9 km · Durata 2:00 h · Salita 280 m · Discesa 280 m · Difficoltà Facile · “impegnativo a causa di pendenze che variano dal 8% al 39,5%”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
+    },
+    "mezzolombardo-giro-dei-ponti": {
+      "url": "https://www.outdooractive.com/it/r/806441657",
+      "publisher": "Visit Paganella (on Outdooractive)",
+      "name": "Giro dei Ponti",
+      "quote": "Distanza 3,0 km · Durata 0:45 h · Salita 10 m · Discesa 11 m · Difficoltà Facile · “Percorso ad anello pianeggiante e interamente pavimentato”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
     }
   }
 }

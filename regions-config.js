@@ -151,6 +151,8 @@
     ['Bosentino (Altopiano della Vigolana)', 46.0047, 11.2126, 'Altopiano della Vigolana', 'dolomites', 'trentino'],
     ['Mezzolombardo', 46.2100, 11.0908, 'Piana Rotaliana', 'dolomites', 'trentino'],
     ['Albiano', 46.1403, 11.1939, 'Val di Cembra', 'dolomites', 'trentino'],
+    ['Malga Bissina (Valdaone)', 46.0517, 10.5131, 'Giudicarie', 'dolomites', 'trentino'],
+    ['San Rocco di Villazzano (Trento)', 46.0362, 11.1464, 'Trento – Monte Bondone', 'dolomites', 'trentino'],
 
     // ---- Savoy ----
     ['Chamonix-Mont-Blanc', 45.9237, 6.8694, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],

@@ -2863,6 +2863,21 @@
       "name": "Over the Gleirschhöhe from Scharnitz",
       "slug": "rundwanderung-gleirschhoehe",
       "gloss": "a loop from Scharnitz along the young Isar on the Isarsteig, past the Scharnitzer Alm, up to the Gleirschhöhe lookout and back down a forest road"
+    },
+    "malga-bissina-val-di-fumo": {
+      "name": "Val di Fumo: from the Malga Bissina dam to the Rifugio Val di Fumo",
+      "slug": "val-di-fumo-malga-bissina-rifugio",
+      "gloss": "a level gravel road along the Lago di Malga Bissina and a path beside the young Chiese river up the Val di Fumo to the Rifugio Val di Fumo, below the Carè Alto in the Adamello, and back the same way"
+    },
+    "trento-sentiero-degli-aquiloni": {
+      "name": "Sentiero degli Aquiloni from San Rocco to the Rifugio Bindesi",
+      "slug": "sentiero-degli-aquiloni-bindesi-trento",
+      "gloss": "a lane from San Rocco di Villazzano above Trento and then the Sentiero degli Aquiloni, a path built for blind and partially sighted walkers with a wooden handrail and tactile signs, up through the woods to the Rifugio Bindesi, and back the same way"
+    },
+    "mezzolombardo-giro-dei-ponti": {
+      "name": "Giro dei Ponti along the Noce",
+      "slug": "giro-dei-ponti-noce-mezzolombardo",
+      "gloss": "a flat paved loop along both banks of the Noce river between Mezzolombardo and Mezzocorona, from the Ponte della Fosina to the Ponte della Retta and back up the other bank, below the cliffs of the Piana Rotaliana"
     }
   }
 }

@@ -438,8 +438,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 698 and 696 with two lake walks above Kramsach (to the
     // Berglsteiner See, round the Reintaler See) and two from the Region
     // Seefeld (round the Weidachsee, over the Gleirschhöhe from Scharnitz).
-    expect(catalogue).toHaveLength(698);
-    expect(currentSiteTrails(catalogue)).toHaveLength(696);
+    // Then 701 and 699 with three Trentino walks: the Val di Fumo from
+    // Malga Bissina, the Sentiero degli Aquiloni above Trento and the Giro
+    // dei Ponti along the Noce.
+    expect(catalogue).toHaveLength(701);
+    expect(currentSiteTrails(catalogue)).toHaveLength(699);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -4179,6 +4179,21 @@
         }
       }
     },
+    "malga-bissina-val-di-fumo": {
+      "highPoint": 1882,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1882
+      }
+    },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "highPoint": 1561,
       "recommended": {
@@ -4511,6 +4526,18 @@
           "url": "https://www.outdooractive.com/it/r/54554380",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "mezzolombardo-giro-dei-ponti": {
+      "highPoint": 223,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 223
       }
     },
     "mezzolombardo-val-del-ri": {
@@ -9346,6 +9373,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 791
+      }
+    },
+    "trento-sentiero-degli-aquiloni": {
+      "highPoint": 623,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 623
       }
     },
     "tret-cascata-punto-panoramico": {

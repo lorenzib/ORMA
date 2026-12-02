@@ -1246,6 +1246,12 @@
       ],
       "highPoint": 583
     },
+    "malga-bissina-val-di-fumo": {
+      "regions": [
+        "IT-32-TN-02"
+      ],
+      "highPoint": 1882
+    },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "regions": [
         "IT-32-BZ-08",
@@ -1350,6 +1356,13 @@
         "IT-32-BZ-07-02"
       ],
       "highPoint": 1629
+    },
+    "mezzolombardo-giro-dei-ponti": {
+      "regions": [
+        "IT-32-TN-11",
+        "IT-32-TN-15"
+      ],
+      "highPoint": 223
     },
     "mezzolombardo-val-del-ri": {
       "regions": [
@@ -2803,6 +2816,12 @@
         "IT-32-TN-11"
       ],
       "highPoint": 791
+    },
+    "trento-sentiero-degli-aquiloni": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 623
     },
     "tret-cascata-punto-panoramico": {
       "regions": [

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trento-sentiero-degli-aquiloni",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.9,
+    "ascentM": 280,
+    "highestPointM": 623,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.036243,
+    "lng": 11.146431,
+    "label": "Piazza San Rocco at Villazzano, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0370878,
+      "lng": 11.1460223,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.036652,
+      "lng": 11.1460695,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0360373,
+      "lng": 11.1470084,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0375918,
+      "lng": 11.1457803,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0407002,
+      "lng": 11.1473417,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "APT Trento warns that the path is demanding for its gradients, from 8% to 39.5%, with flights of steps: take it slowly with your dog, especially on the way down.",
+    "The first and last 600 m are on Via Torricelle, a narrow village lane with some cars: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentiero degli Aquiloni from San Rocco to the Rifugio Bindesi": "Sentiero degli Aquiloni da San Rocco al Rifugio Bindesi",
+    "Piazza San Rocco at Villazzano, the published start": "Piazza San Rocco a Villazzano, la partenza ufficiale",
+    "APT Trento warns that the path is demanding for its gradients, from 8% to 39.5%, with flights of steps: take it slowly with your dog, especially on the way down.": "L’APT Trento avverte che il sentiero è impegnativo per le pendenze, dall’8% al 39,5%, con rampe di gradini: procedi con calma insieme al cane, soprattutto in discesa.",
+    "The first and last 600 m are on Via Torricelle, a narrow village lane with some cars: keep your dog on a short lead there.": "Il primo e l’ultimo tratto di 600 m sono su via Torricelle, una stretta stradina di paese con qualche auto: tieni il cane al guinzaglio corto."
+  }
+}

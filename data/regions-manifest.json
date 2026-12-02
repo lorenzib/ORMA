@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T15:35:03.591Z",
+  "generatedAt": "2026-12-02T16:19:58.504Z",
   "regions": {
     "dolomites": {
-      "trailCount": 410,
-      "trails": "data/regions/dolomites-trails.js?v=ff00054d3bdf",
+      "trailCount": 413,
+      "trails": "data/regions/dolomites-trails.js?v=d09a6dfd9092",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -415,6 +415,9 @@
         "passo-sommo-forte-sommo-alto": "data/trail-details/passo-sommo-forte-sommo-alto.js?v=1e41e97126a9",
         "val-genova-nardis-lares": "data/trail-details/val-genova-nardis-lares.js?v=d8bc0d5110df",
         "monterovere-rio-torto": "data/trail-details/monterovere-rio-torto.js?v=f5af7856853b",
+        "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
+        "trento-sentiero-degli-aquiloni": "data/trail-details/trento-sentiero-degli-aquiloni.js?v=b02b8a7f22bf",
+        "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1221,6 +1224,9 @@
     "passo-sommo-forte-sommo-alto": "dolomites",
     "val-genova-nardis-lares": "dolomites",
     "monterovere-rio-torto": "dolomites",
+    "malga-bissina-val-di-fumo": "dolomites",
+    "trento-sentiero-degli-aquiloni": "dolomites",
+    "mezzolombardo-giro-dei-ponti": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2209,6 +2215,9 @@
     "alpbachtal-reintalersee-kramsach": "reintalersee-kramsach",
     "seefeld-rundwanderung-um-den-weidachsee": "rundwanderung-um-den-weidachsee",
     "seefeld-rundwanderung-gleirschhoehe": "rundwanderung-gleirschhoehe",
+    "malga-bissina-val-di-fumo": "val-di-fumo-malga-bissina-rifugio",
+    "trento-sentiero-degli-aquiloni": "sentiero-degli-aquiloni-bindesi-trento",
+    "mezzolombardo-giro-dei-ponti": "giro-dei-ponti-noce-mezzolombardo",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2909,6 +2918,9 @@
     "reintalersee-kramsach": "alpbachtal-reintalersee-kramsach",
     "rundwanderung-um-den-weidachsee": "seefeld-rundwanderung-um-den-weidachsee",
     "rundwanderung-gleirschhoehe": "seefeld-rundwanderung-gleirschhoehe",
+    "val-di-fumo-malga-bissina-rifugio": "malga-bissina-val-di-fumo",
+    "sentiero-degli-aquiloni-bindesi-trento": "trento-sentiero-degli-aquiloni",
+    "giro-dei-ponti-noce-mezzolombardo": "mezzolombardo-giro-dei-ponti",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
