@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-beactive-sestri-punta-manara",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.6,
+    "ascentM": 257,
+    "highestPointM": 190,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 52
+  },
+  "trailhead": {
+    "lat": 44.270333,
+    "lng": 9.395232,
+    "label": "Via XXV Aprile in the pedestrian centre of Sestri Levante, five minutes from the station, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A stretch of stepped rock and a steep stone stairway before the Telegrafo (graded T2 for about 250 m out and back): help small or older dogs.",
+    "The Telegrafo clearing ends at cliffs high above the sea: keep your dog close at the top.",
+    "The start is in a busy pedestrian town centre: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sestri Levante to Punta Manara": "Da Sestri Levante a Punta Manara",
+    "Via XXV Aprile in the pedestrian centre of Sestri Levante, five minutes from the station, the published start": "Via XXV Aprile nel centro pedonale di Sestri Levante, a cinque minuti dalla stazione, la partenza indicata",
+    "A stretch of stepped rock and a steep stone stairway before the Telegrafo (graded T2 for about 250 m out and back): help small or older dogs.": "Un tratto di rocce a gradini e una ripida scalinata in pietra prima del Telegrafo (circa 250 m di grado T2 tra andata e ritorno): aiuta i cani piccoli o anziani.",
+    "The Telegrafo clearing ends at cliffs high above the sea: keep your dog close at the top.": "La spianata del Telegrafo finisce su falesie a picco sul mare: in cima tieni il cane vicino.",
+    "The start is in a busy pedestrian town centre: keep your dog close there.": "La partenza è nel centro pedonale, spesso affollato: lì tieni il cane vicino."
+  }
+}

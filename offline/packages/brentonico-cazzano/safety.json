@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "trailId": "brentonico-cazzano",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.2,
+    "ascentM": 178,
+    "highestPointM": 698,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 45.817605,
+    "lng": 10.95547,
+    "label": "The old centre of Brentonico, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8185513,
+      "lng": 10.9551421,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.816795,
+      "lng": 10.9543422,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8174615,
+      "lng": 10.956089,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.815954,
+      "lng": 10.9565556,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.812789,
+      "lng": 10.9519074,
+      "label": "Sorgente Pradarc",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8159891,
+      "lng": 10.9683409,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.816778,
+      "lng": 10.9696091,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8173102,
+      "lng": 10.9693578,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8180587,
+      "lng": 10.95969,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8187712,
+      "lng": 10.9587037,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8185043,
+      "lng": 10.9570875,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "APT Rovereto Vallagarina Monte Baldo grades the walk Media, and about 230 m of the mule track is a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "The walk crosses the SP22 at a hairpin below the fields: keep your dog on a short lead.",
+    "Little shade among the vineyards: in summer go early or late, and carry water for your dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Brentonico to Cazzano through the vineyards": "Da Brentonico a Cazzano tra i vigneti",
+    "The old centre of Brentonico, the published start": "Il centro storico di Brentonico, la partenza ufficiale",
+    "APT Rovereto Vallagarina Monte Baldo grades the walk Media, and about 230 m of the mule track is a mountain path (T2): wear proper shoes and take it slowly with your dog.": "L’APT Rovereto Vallagarina Monte Baldo classifica il percorso Media, e circa 230 m della mulattiera sono sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane.",
+    "The walk crosses the SP22 at a hairpin below the fields: keep your dog on a short lead.": "Il percorso attraversa la SP22 a un tornante sotto le campagne: tieni il cane al guinzaglio corto.",
+    "Little shade among the vineyards: in summer go early or late, and carry water for your dog.": "Poca ombra tra i vigneti: d’estate parti presto o tardi e porta acqua per il cane."
+  }
+}

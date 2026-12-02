@@ -17,6 +17,11 @@ on:
   schedule:
     - cron: '0 10 * * 1-6'
       timezone: Europe/Rome
+    # Extra screening runs every three hours (owner, 2 Dec 2026: "add as many
+    # walks as possible"). They only screen: admitting the CEO's selections,
+    # which can call a model, stays with the 10:00 run.
+    - cron: '0 1,4,7,13,16,19,22 * * *'
+      timezone: Europe/Rome
 
 permissions:
   contents: read
@@ -58,7 +63,7 @@ jobs:
 
   admit-selected-candidates:
     needs: screen-board-pools
-    if: always() && (github.event_name == 'workflow_dispatch' || vars.ORMA_NEW_TRAIL_AUTOMATION_ENABLED == 'true')
+    if: always() && github.event.schedule != '0 1,4,7,13,16,19,22 * * *' && (github.event_name == 'workflow_dispatch' || vars.ORMA_NEW_TRAIL_AUTOMATION_ENABLED == 'true')
     runs-on: ubuntu-latest
     concurrency:
       group: orma-backoffice-worker
