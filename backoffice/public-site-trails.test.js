@@ -446,8 +446,13 @@ describe('the existing-site verification boundary',()=>{
     // Then 705 and 703 with two winter walks from the lakes of northern
     // Piedmont: Mergozzo to Montorfano along the Sentiero Azzurro and the
     // Anello Azzurro of Ameno (Distretto Turistico dei Laghi).
-    expect(catalogue).toHaveLength(705);
-    expect(currentSiteTrails(catalogue)).toHaveLength(703);
+    // Then 707 and 705 with two Trentino walks: the Val di Fumo from Malga
+    // Bissina and the Giro dei Ponti along the Noce.
+    // Then 712 and 710 with the Interlaken and Locarno walks: the Blueme
+    // tower, the Iseltwald panorama loop, the Muoschbachweg, the
+    // Senggflueweg and the energy places of Arcegno.
+    expect(catalogue).toHaveLength(712);
+    expect(currentSiteTrails(catalogue)).toHaveLength(710);
   });
 
   test('requires the artwork the public trail page needs',()=>{
