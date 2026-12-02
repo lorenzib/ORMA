@@ -43,6 +43,7 @@ node scripts/merge-train.js                   # build and open the train PR
 node scripts/merge-train.js --update=<PR>     # main moved under the train: rebuild it
 node scripts/merge-train.js --finish=<PR>     # after it merged: close any rider left open
 node scripts/merge-train.js --prs=<n,n> --resume[=count,checks]   # the rebuild failed: finish it from the worktree
+node scripts/merge-train.js --update=<PR> --resume                 # same, for a train PR already open (keeps its PR)
 ```
 
 A PR rides when its quality-gate is not failing and it changes exactly one spec here; the train PR's own gate checks them all together. The train stacks the riders in its own worktree (`~/orma-wt/merge-train`), oldest first. Each rider's own head merges the train so far, and `--resolve` settles its lines, seasons and records. Pages, Italian text and offline maps are rebuilt once for all the walks (`board-batch.js <spec> <spec>… --steps=generate,count,checks`), and the checks run once. The train PR merges as a merge commit that holds every rider's head, so GitHub marks the riders merged with it. Don't push to a rider while it is on the train. A rider that can't be stacked is left out, with the reason in the train PR.
