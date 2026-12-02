@@ -170,3 +170,37 @@ describe('slug samples', () => {
     expect(discover.WALK_CATEGORIES.has('mountain-biking')).toBe(false);
   });
 });
+
+describe('publisher pages size the pools', () => {
+  const html = `<html><head><title>APT Valsugana e Lagorai &bull; Outdooractive</title></head><body>
+<div>271 routes</div>
+<a href="https://www.outdooractive.com/en/route/hiking-trail/borgo-valsugana/walk-onea/39618204/">a</a>
+<a href="https://www.outdooractive.com/en/route/hiking-trail/borgo-valsugana/walk-onea/39618204/">again</a>
+<a href="https://www.outdooractive.com/en/route/mountain-hike/levico/lago/1234/">b</a>
+<a href="https://www.outdooractive.com/de/route/wanderung/levico/lago/1234/">German copy</a></body></html>`;
+
+  test('name, route count and the listed routes, once each', () => {
+    expect(discover.parseSourcePage(html, 4909192)).toEqual({
+      sourceId: '4909192', name: 'APT Valsugana e Lagorai', routes: 271,
+      listed: ['https://www.outdooractive.com/en/route/hiking-trail/borgo-valsugana/walk-onea/39618204/', 'https://www.outdooractive.com/en/route/mountain-hike/levico/lago/1234/'],
+    });
+  });
+
+  test('only official and borderline publishers are sized, once each', () => {
+    const t = (sourceId, publisher, verifiedPartner = true) => ({ status: 200, sourceId, publisher, verifiedPartner });
+    const list = discover.sourcesToSize([t('1', 'APT Trento'), t('1', 'APT Trento'), t('2', 'Benečija'), t('3', 'Rifugio Lagazuoi'), t('4', 'APT Trento', false)]);
+    expect(list.map(s => [s.sourceId, s.kind])).toEqual([['1', 'official'], ['2', 'review']]);
+  });
+
+  test('tours are read in order: listed by an official publisher, official slugs, borderline, the rest', () => {
+    const sampled = [
+      { status: 200, slug: 'levico', publisher: 'APT Trento', verifiedPartner: true },
+      { status: 200, slug: 'tarvisio', publisher: 'Benečija', verifiedPartner: true },
+      { status: 200, slug: 'elsewhere', publisher: 'Some User', verifiedPartner: false },
+    ];
+    const sources = { 9: { kind: 'official', listed: ['https://www.outdooractive.com/en/route/hiking-trail/elsewhere/x/555/'] } };
+    const rank = discover.tourRanker(sampled, sources);
+    const item = (slug, id) => ({ parts: { slug, id } });
+    expect([rank(item('elsewhere', '555')), rank(item('levico', '1')), rank(item('tarvisio', '2')), rank(item('elsewhere', '3')), rank(item('nowhere', '4'))]).toEqual([0, 1, 2, 3, 3]);
+  });
+});
