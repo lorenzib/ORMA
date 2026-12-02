@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "levico-rio-maggiore",
+  "distanceKm": 1.8,
+  "ascentM": 50,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 490
+    },
+    {
+      "km": 0.2,
+      "elev": 481
+    },
+    {
+      "km": 0.3,
+      "elev": 467
+    },
+    {
+      "km": 0.4,
+      "elev": 460
+    },
+    {
+      "km": 0.6,
+      "elev": 450
+    },
+    {
+      "km": 0.7,
+      "elev": 447
+    },
+    {
+      "km": 0.8,
+      "elev": 443
+    },
+    {
+      "km": 1,
+      "elev": 443
+    },
+    {
+      "km": 1.1,
+      "elev": 447
+    },
+    {
+      "km": 1.3,
+      "elev": 455
+    },
+    {
+      "km": 1.4,
+      "elev": 460
+    },
+    {
+      "km": 1.5,
+      "elev": 467
+    },
+    {
+      "km": 1.7,
+      "elev": 481
+    },
+    {
+      "km": 1.8,
+      "elev": 490
+    }
+  ]
+}

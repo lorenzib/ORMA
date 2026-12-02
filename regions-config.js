@@ -121,7 +121,9 @@
     ['San Bernardo (Rabbi)', 46.4010, 10.8480, 'Val di Sole', 'dolomites', 'trentino'],
     ['Cles', 46.3640, 11.0350, 'Val di Non', 'dolomites', 'trentino'],
     ['Coredo (Predaia)', 46.3480, 11.0910, 'Val di Non', 'dolomites', 'trentino'],
+    ['Vigo di Ton (Ton)', 46.2653, 11.0879, 'Val di Non', 'dolomites', 'trentino'],
     ['Fondo (Borgo d\'Anaunia)', 46.4370, 11.1380, 'Val di Non', 'dolomites', 'trentino'],
+    ['Tret (Borgo d\'Anaunia)', 46.4786, 11.1368, 'Val di Non', 'dolomites', 'trentino'],
     ['Pinzolo', 46.1600, 10.7650, 'Val Rendena', 'dolomites', 'trentino'],
     ['Villa Rendena (Porte di Rendena)', 46.0640, 10.7120, 'Val Rendena', 'dolomites', 'trentino'],
     ['Tione di Trento', 46.0360, 10.7260, 'Giudicarie', 'dolomites', 'trentino'],
@@ -136,8 +138,16 @@
     ['Tenno', 45.9190, 10.8320, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Calavino (Madruzzo)', 46.0450, 10.9800, 'Valle dei Laghi', 'dolomites', 'trentino'],
     ['Rovereto', 45.8900, 11.0400, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Pomarolo', 45.9266, 11.0460, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Brentonico', 45.8176, 10.9555, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Manzano (Mori)', 45.8647, 10.9499, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Nago (Nago-Torbole)', 45.8787, 10.8893, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Levico Terme', 46.0120, 11.3030, 'Valsugana', 'dolomites', 'trentino'],
     ['Tenna', 46.0150, 11.2640, 'Valsugana', 'dolomites', 'trentino'],
+    ['Nosellari (Folgaria)', 45.9296, 11.2498, 'Alpe Cimbra', 'dolomites', 'trentino'],
+    ['Bosentino (Altopiano della Vigolana)', 46.0047, 11.2126, 'Altopiano della Vigolana', 'dolomites', 'trentino'],
+    ['Mezzolombardo', 46.2100, 11.0908, 'Piana Rotaliana', 'dolomites', 'trentino'],
+    ['Albiano', 46.1403, 11.1939, 'Val di Cembra', 'dolomites', 'trentino'],
 
     // ---- Savoy ----
     ['Chamonix-Mont-Blanc', 45.9237, 6.8694, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],
@@ -223,6 +233,7 @@
     ['Zone / Lake Iseo', 45.7630, 10.1160, 'Lake Iseo', 'lombardy', 'brescia'],
     ['Riva di Solto / Lake Iseo', 45.7710, 10.0400, 'Lake Iseo', 'lombardy', 'bergamo'],
     ['Tignale', 45.7390, 10.7180, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
+    ['Tremosine sul Garda', 45.7730, 10.7560, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     ['Corteno Golgi / Valle Camonica', 46.1670, 10.2440, 'Valle Camonica', 'lombardy', 'brescia'],
     ['Ponte di Legno / Valle Camonica', 46.2600, 10.5100, 'Valle Camonica', 'lombardy', 'brescia'],
     ['Toscolano Maderno', 45.6400, 10.6070, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
@@ -462,6 +473,9 @@
     ['Laghi', 45.8240, 11.2720, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Monte Novegno', 45.7700, 11.3150, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Crespadoro / La Piatta', 45.6730, 11.1650, 'Piccole Dolomiti – Valle del Chiampo', 'veneto', 'vicenza'],
+    // Lake Garda, Verona shore: Monte Baldo and its foothills. Without it Malcesine fell
+    // across the lake to Tignale (Lombardy).
+    ['Malcesine', 45.7640, 10.8090, 'Lake Garda – Monte Baldo', 'veneto', 'verona'],
     // Liguria: the Beigua park above the Riviera di Ponente (Varazze to
     // Arenzano) and the Valle Stura and Orba villages behind it.
     ['Varazze', 44.3600, 8.5770, 'Beigua – Riviera', 'liguria', 'savona'],
@@ -489,6 +503,14 @@
     ['Portofino', 44.3036, 9.2096, 'Portofino promontory', 'liguria', 'genova'],
     ['Manarola (Riomaggiore)', 44.1068, 9.7285, 'Cinque Terre', 'liguria', 'la-spezia'],
     ['Colle del Telegrafo', 44.0930, 9.7667, 'Cinque Terre', 'liguria', 'la-spezia'],
+    // Liguria batch 5 (be active LIGURIA and Finale Outdoor Region, 1 Dec 2026):
+    // the walks' published starts.
+    ['Montenero (Riomaggiore)', 44.0945, 9.7502, 'Cinque Terre', 'liguria', 'la-spezia'],
+    ['Biassa (La Spezia)', 44.0954, 9.7753, 'Cinque Terre – Tramonti', 'liguria', 'la-spezia'],
+    ['Sestri Levante', 44.2703, 9.3952, 'Tigullio', 'liguria', 'genova'],
+    ['Colle di Velva', 44.2840, 9.5578, 'Val Petronio – Val di Vara', 'liguria', 'genova'],
+    ['Casa del Romano (Antola)', 44.5911, 9.2038, 'Antola – Val Trebbia', 'liguria', 'genova'],
+    ['Varigotti (Finale Ligure)', 44.1822, 8.4000, 'Finalese', 'liguria', 'savona'],
     // The Piedmont side of the Ligurian Apennines: Volpara at the head of Val
     // Borbera, below Monte Giarolo (Albera Ligure, province of Alessandria).
     ['Volpara (Albera Ligure)', 44.7140, 9.1226, 'Val Borbera – Monte Giarolo', 'piedmont', 'alessandria'],

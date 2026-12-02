@@ -51,6 +51,9 @@ const GENERATED = [
 ];
 const GENERATED_DIRS = ['trails/', 'it/', 'data/regions/', 'data/trail-details/', 'data/trail-text-it/', 'offline/'];
 const HAND = [AUDITS, ROUTE_SOURCES, SLUGS, IMAGES, SEASONS, IT_NAMES, LINES, COUNT_TEST];
+// Hand-kept JSON that batches only add to: two batches that each add an entry
+// at the end of the same list conflict in git though nothing really clashes.
+const ADD_ONLY_JSON = ['data/seal-season-review.json', 'data/lift-seasons.json', 'data/board-decisions.json', 'data/lift-access.json'];
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const longDay = iso => { const d = new Date(`${iso.slice(0, 10)}T12:00:00Z`); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
@@ -518,6 +521,22 @@ function stepChecks(spec, root, log) {
 
 // ---------------------------------------------------------------- merges
 
+// Main's side, plus whatever the batch added: keys main lacks (recursively)
+// and array items main lacks (by id, else by value). Main wins where both set one.
+function unionJson(main, mine) {
+  if (Array.isArray(main) && Array.isArray(mine)) {
+    const keyOf = item => (item && typeof item === 'object' && item.id !== undefined ? `id:${item.id}` : JSON.stringify(item));
+    const have = new Set(main.map(keyOf));
+    return [...main, ...mine.filter(item => !have.has(keyOf(item)))];
+  }
+  if (main && mine && typeof main === 'object' && typeof mine === 'object' && !Array.isArray(main) && !Array.isArray(mine)) {
+    const out = { ...main };
+    for (const [k, v] of Object.entries(mine)) out[k] = k in main ? unionJson(main[k], v) : v;
+    return out;
+  }
+  return main;
+}
+
 // After `git merge origin/main` stops: takes main's side of every generated file
 // and of each hand file in conflict, keeps the batch's own lines, heights and
 // season entries from the branch, and lets the steps write the batch again.
@@ -530,9 +549,15 @@ function resolveMerge(spec, root, log) {
   const mineSeasons = JSON.parse(show(SEASONS)).trails;
   const conflicted = run(root, 'git', ['diff', '--name-only', '--diff-filter=U'], { quiet: true }).output.split('\n').filter(Boolean);
   const take = new Set([...GENERATED, ...conflicted.filter(f => HAND.includes(f) || GENERATED_DIRS.some(d => f.startsWith(d)))]);
-  const left = conflicted.filter(f => !take.has(f));
+  const union = conflicted.filter(f => ADD_ONLY_JSON.includes(f));
+  const left = conflicted.filter(f => !take.has(f) && !union.includes(f));
   if (left.length) throw new Error(`These conflicts are not the batch tool's to settle; resolve them by hand, then rerun:\n  ${left.join('\n  ')}`);
   for (const f of take) run(root, 'git', ['checkout', 'MERGE_HEAD', '--', f], { quiet: true, allowFail: true });
+  for (const f of union) {
+    const main = JSON.parse(run(root, 'git', ['show', `MERGE_HEAD:${f}`], { quiet: true }).output);
+    write(root, f, `${JSON.stringify(unionJson(main, JSON.parse(show(f))), null, 2)}\n`);
+    run(root, 'git', ['add', '--', f], { quiet: true });
+  }
   for (const d of GENERATED_DIRS) if (conflicted.some(f => f.startsWith(d))) run(root, 'git', ['checkout', 'MERGE_HEAD', '--', d], { quiet: true, allowFail: true });
   const lines = JSON.parse(read(root, LINES));
   for (const f of mineLines) if (!lines.features.some(x => x.properties.trail_id === f.properties.trail_id)) lines.features.push(f);
@@ -540,7 +565,7 @@ function resolveMerge(spec, root, log) {
   const heights = JSON.parse(read(root, 'data/elevation-cache-board.json'));
   for (const k of Object.keys(mineHeights)) if (!(k in heights.points)) heights.points[k] = mineHeights[k];
   write(root, 'data/elevation-cache-board.json', JSON.stringify(heights));
-  log(`[board-batch] merge: took main's side of ${take.size} files; kept ${mineLines.length} lines of this batch`);
+  log(`[board-batch] merge: took main's side of ${take.size} files${union.length ? `, joined ${union.join(', ')}` : ''}; kept ${mineLines.length} lines of this batch`);
   const keep = {};
   for (const id of ids) if (mineSeasons[id]) keep[id] = mineSeasons[id];
   return { keep };
@@ -548,16 +573,27 @@ function resolveMerge(spec, root, log) {
 
 // ---------------------------------------------------------------- main
 
+// The merge train (scripts/merge-train.js) settles each batch's own files one
+// PR at a time, then rebuilds the pages and runs the checks once for them all.
+const TRAIN_STEPS = ['generate', 'count', 'checks'];
+function combineSpecs(specs) {
+  return { batch: specs.map(s => s.batch).join(' + '), walks: specs.flatMap(s => s.walks), countNote: specs[specs.length - 1].countNote };
+}
+
 async function main(argv = process.argv.slice(2), { root = ROOT, log = console.log } = {}) {
-  const specPath = argv.find(a => !a.startsWith('--'));
-  if (!specPath) { log('Usage: node scripts/board-batch.js <spec.js> [--resolve] [--steps=a,b] [--no-checks]'); return 1; }
-  const spec = loadSpec(specPath);
-  spec.file = path.resolve(specPath);
+  const specPaths = argv.filter(a => !a.startsWith('--'));
+  if (!specPaths.length) { log('Usage: node scripts/board-batch.js <spec.js> [more specs…] [--resolve] [--steps=a,b] [--no-checks]'); return 1; }
   const stepsArg = argv.find(a => a.startsWith('--steps='));
   let steps = stepsArg ? stepsArg.slice(8).split(',') : [...STEPS];
   const unknown = steps.filter(s => !STEPS.includes(s));
   if (unknown.length) throw new Error(`unknown steps: ${unknown.join(', ')} (steps are ${STEPS.join(', ')})`);
   if (argv.includes('--no-checks')) steps = steps.filter(s => s !== 'checks');
+  const specs = specPaths.map(p => Object.assign(loadSpec(p), { file: path.resolve(p) }));
+  if (specs.length > 1) {
+    const perBatch = steps.filter(s => !TRAIN_STEPS.includes(s));
+    if (perBatch.length || argv.includes('--resolve')) throw new Error(`several specs at once run only ${TRAIN_STEPS.join(', ')}, without --resolve (the merge train)`);
+  }
+  const spec = specs.length > 1 ? combineSpecs(specs) : specs[0];
   let seasonKeep = {};
   if (argv.includes('--resolve')) ({ keep: seasonKeep } = resolveMerge(spec, root, log));
   log(`[board-batch] ${spec.batch}: ${spec.walks.length} walks; steps ${steps.join(', ')}`);
@@ -581,4 +617,4 @@ if (require.main === module) {
   main().then(code => { process.exitCode = code; }).catch(error => { console.error(`[board-batch] ${error.message}`); process.exitCode = 1; });
 }
 
-module.exports = { keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };
+module.exports = { unionJson, ADD_ONLY_JSON, combineSpecs, TRAIN_STEPS, keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };
