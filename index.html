@@ -104,9 +104,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
               <div class="hp-seg" id="hpDurationSeg"></div>
               <div class="hp-fsec" data-i18n="hp.filters.distance">Distance</div>
               <div class="hp-seg" id="hpDistSeg"></div>
-              <div class="hp-fsec" data-i18n="hp.filters.rating">Trail rating</div>
-              <div class="hp-seg" id="hpDiffSeg"></div>
-              <div class="hp-fsec" data-i18n="hp.filters.terrain">Steepness</div>
+              <div class="hp-fsec" data-i18n="hp.filters.terrain">Trail level</div>
               <div class="hp-seg" id="hpTerrainSeg"></div>
               <div class="hp-fsec" id="hpMatchLabel" data-i18n="hp.filters.minMatch">Minimum match</div>
               <div class="hp-seg" id="hpMatchSeg"></div>
@@ -291,6 +289,17 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
           <a class="li-menu-item li-plan-route" href="route-planner.html"><span class="li-menu-title" data-i18n="page.index.drawYourOwnRouteNew">Draw your own route <span class="li-menu-badge">New</span></span><small data-i18n="page.index.loopOnewayOrOutAnd">Loop, one-way or out and back · experimental</small></a>
         </div>
       </div>
+      <!-- Opened from the place in the headline ("in the Dolomites"): the
+           same Country, Region and Valley pickers as Trails and Collections,
+           in one menu instead of three dropdowns beside the search. -->
+      <div class="li-menu li-head-menu li-area-menu" id="liAreaMenu" role="dialog" aria-label="Where to look" hidden data-i18n-aria-label="page.index.whereToLook">
+        <div class="li-menu-kick" data-i18n="page.index.whereToLook">Where to look</div>
+        <div class="li-area-pickers" id="liAreaPickers" role="group" aria-label="Where to look" data-i18n-aria-label="page.index.whereToLook">
+          <span class="li-area-picker area-select-shell geo-filter-control"><select id="liCountrySelect" data-compact-label data-control-kicker="Country" data-kicker-until-selected aria-label="Country" data-i18n-aria-label="browse.geo.country"></select></span>
+          <span class="li-area-picker area-select-shell geo-filter-control"><select id="liRegionSelect" data-compact-label data-control-kicker="Region" data-kicker-until-selected aria-label="Region" data-i18n-aria-label="browse.geo.region"></select></span>
+          <span class="li-area-picker area-select-shell geo-filter-control"><select id="liValleySelect" data-compact-label data-control-kicker="Valley" data-kicker-until-selected aria-label="Valley" data-i18n-aria-label="browse.geo.valley"></select></span>
+        </div>
+      </div>
       <!-- Opened from "today" in the headline. -->
       <div class="li-menu li-head-menu" id="liDayMenu" role="dialog" aria-label="When you are walking" hidden data-i18n-aria-label="page.index.whenYouAreWalking">
         <button type="button" class="li-head-option" data-li-day="0" data-i18n="page.index.today">Today</button>
@@ -319,13 +328,6 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
       <kbd class="li-search-shortcut" aria-hidden="true">⌘K</kbd>
       <div class="li-search-suggest" id="liSearchSuggest" role="listbox" aria-label="Recommended routes" hidden data-i18n-aria-label="page.index.recommendedRoutes"></div>
     </div>
-    <!-- Where to look: the same Country, Region and Valley pickers as Trails
-         and Collections. The headline reads the place they set. -->
-    <div class="li-area-pickers" id="liAreaPickers" role="group" aria-label="Where to look" data-i18n-aria-label="page.index.whereToLook">
-      <span class="li-area-picker area-select-shell geo-filter-control"><select id="liCountrySelect" data-compact-label data-control-kicker="Country" data-kicker-until-selected aria-label="Country" data-i18n-aria-label="browse.geo.country"></select></span>
-      <span class="li-area-picker area-select-shell geo-filter-control"><select id="liRegionSelect" data-compact-label data-control-kicker="Region" data-kicker-until-selected aria-label="Region" data-i18n-aria-label="browse.geo.region"></select></span>
-      <span class="li-area-picker area-select-shell geo-filter-control"><select id="liValleySelect" data-compact-label data-control-kicker="Valley" data-kicker-until-selected aria-label="Valley" data-i18n-aria-label="browse.geo.valley"></select></span>
-    </div>
     <div class="li-mobile-actions" aria-label="Trail actions" data-i18n-aria-label="page.index.trailActions">
     <div class="li-menuwrap" id="liFiltersWrap">
       <button type="button" id="liFiltersBtn" class="li-filt discovery-filter-trigger" aria-haspopup="true" aria-expanded="false">
@@ -344,12 +346,13 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         </div>
         <div class="li-fsec" data-i18n="browse.filters.distance">Distance</div>
         <div class="li-seg" id="liDistSeg"></div>
-        <div class="li-fsec" data-i18n="browse.filters.rating">Trail rating</div>
-        <div class="li-seg" id="liRiskSeg"></div>
-        <div class="li-fsec" data-i18n="browse.filters.terrain">Steepness</div>
+        <div class="li-fsec" data-i18n="browse.filters.terrain">Trail level</div>
         <div class="li-seg" id="liTerrainSeg"></div>
         <div class="li-fsec" id="liMatchSecLabel" data-i18n="browse.filters.minMatch">Minimum match</div>
         <div class="li-seg" id="liMatchSeg"></div>
+        <!-- How the cards look, not which walks show: kept with the filters
+             so the list header only holds what narrows the list. -->
+        <button type="button" id="liReasonsToggle" class="li-reasons-toggle" aria-pressed="false"><span class="li-reasons-word" data-i18n="page.index.hideReasons">Hide reasons</span></button>
         <button type="button" class="li-apply" id="liFiltersApply" data-i18n="browse.filters.show">Show trails</button>
       </div>
     </div>
@@ -401,7 +404,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
           <a class="li-row-name" id="mapCalloutName" href="#"></a>
           <div class="li-row-meta" id="mapCalloutMeta"></div>
           <div class="map-callout-info-row">
-            <div class="li-rating-row"><span class="li-rating-kick" data-i18n="browse.filters.rating">Trail rating</span><span id="mapCalloutRating"></span></div>
+            <span id="mapCalloutRating"></span>
           </div>
           <div class="map-callout-actions">
             <a class="map-callout-open" id="mapCalloutOpen" href="#" data-i18n="page.index.openTrail">Open trail →</a>
@@ -429,9 +432,6 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <div class="li-list-title-row">
           <h2 class="li-list-title" id="companionListTitle" data-i18n="account.nav.browse">Trails</h2>
           <span class="li-list-count" id="companionListCount"></span>
-          <!-- Out of the area and filters into the whole catalogue, still ranked
-               for the dog; once there it offers the way back. -->
-          <button type="button" class="li-list-showall" id="liShowAllTrails" hidden data-i18n="browse.saved.showAll">Show all trails</button>
           <div class="li-list-tools">
             <!-- ORMA's own menu, like Filters and the headline's: a native
                  select opened the system's grey popup inside a pill. -->
@@ -444,10 +444,17 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
                 <button type="button" class="li-head-option li-sort-option" role="menuitemradio" data-li-sort="today" aria-checked="false" data-i18n="page.index.forToday">For today</button>
               </div>
             </div>
-            <button type="button" id="liInSeason" class="li-saved-toggle li-season-toggle" aria-pressed="false" title="Only walks in season this month" data-i18n-title="page.index.inSeasonTitle"><span data-i18n="page.index.inSeason">In season</span></button>
-            <button type="button" id="liReasonsToggle" class="li-saved-toggle li-reasons-toggle" aria-pressed="false"><span class="li-reasons-word" data-i18n="page.index.hideReasons">Hide reasons</span></button>
             <button type="button" id="liViewSaved" class="li-saved-toggle" aria-pressed="false" aria-label="Saved trails" data-i18n-aria-label="mobile.savedTrails"><span class="orma-saved-heart" aria-hidden="true">♥</span><span class="li-saved-word" data-i18n="card.saved">Saved</span><span class="li-saved-count" id="liSavedOnlyCount">0</span></button>
           </div>
+        </div>
+        <!-- What is narrowing the list, each with its own ×: In season, then
+             every filter that is on, then the way out to the whole catalogue. -->
+        <div class="li-active-row" id="liActiveRow">
+          <button type="button" id="liInSeason" class="li-active-chip li-season-toggle" aria-pressed="false" title="Only walks in season this month" data-i18n-title="page.index.inSeasonTitle"><span data-i18n="page.index.inSeason">In season</span></button>
+          <span class="li-active-chips" id="liActiveChips"></span>
+          <!-- Out of the area and filters into the whole catalogue, still ranked
+               for the dog; once there it offers the way back. -->
+          <button type="button" class="li-list-showall" id="liShowAllTrails" hidden data-i18n="browse.saved.showAll">Show all trails</button>
         </div>
       </div>
       <div class="li-rows" id="returningTrailList"></div>
@@ -568,6 +575,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="trust/evidence-v1.js?v=20261006-2" defer></script>
 <script src="scoring/recommendation-v1.js?v=20261126-3" defer></script>
 <script src="scoring/recommendation-adapters-v1.js?v=20261126-3" defer></script>
+<script src="trail-level.js?v=20261202-1" defer></script>
 <script src="scoring-conditions.js?v=1" defer></script>
 <script src="route-return.js?v=20261201-10" defer></script>
 <script src="scoring.js?v=20260815-4" defer></script>

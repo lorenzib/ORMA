@@ -322,13 +322,11 @@
           <div class="browse-filter-group">
             <div class="li-fsec" data-i18n="browse.filters.distance">Distance</div>
             <div class="li-seg" id="brDistSeg"></div>
-            <div class="li-fsec" data-i18n="browse.filters.rating">Trail rating</div>
-            <div class="li-seg" id="brRiskSeg"></div>
             <div class="li-fsec" data-i18n="browse.filters.minMatch">Minimum match</div>
             <div class="li-seg" id="brMatchSeg"></div>
           </div>
           <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.terrain">Steepness</div>
+            <div class="li-fsec" data-i18n="browse.filters.terrain">Trail level</div>
             <div class="li-seg" id="brTerrainSeg"></div>
           </div>
           <button type="button" class="li-apply" id="browseFiltersApply" data-i18n="browse.filters.show">Show trails</button>
@@ -359,12 +357,12 @@
           <option value="caution" data-i18n="hp.filters.caution">Higher risk</option>
         </select>
       </label>
-      <label class="browse-field browse-field--advanced"><span data-i18n="browse.filters.terrain">Steepness</span>
+      <label class="browse-field browse-field--advanced"><span data-i18n="browse.filters.terrain">Trail level</span>
         <select id="browseTerrain" aria-label="Filter by steepness" data-i18n-aria-label="browse.filters.filterTerrain">
-          <option value="" data-i18n="browse.filters.anySteepness">Any steepness</option>
-          <option value="soft" data-i18n="filters.chip.terrainSoft">Gentle slopes only</option>
-          <option value="mixed" data-i18n="filters.chip.terrainMixed">Up to moderately steep</option>
-          <option value="rocky" data-i18n="filters.chip.terrainRocky">Steep slopes are okay</option>
+          <option value="" data-i18n="browse.filters.anySteepness">Any level</option>
+          <option value="soft" data-i18n="filters.chip.terrainSoft">Easy walks only</option>
+          <option value="mixed" data-i18n="filters.chip.terrainMixed">Up to moderate</option>
+          <option value="rocky" data-i18n="filters.chip.terrainRocky">Demanding is okay</option>
         </select>
       </label>
       <label class="browse-field browse-field--advanced"><span data-i18n="page.browseTrails.shadeHeat">Shade &amp; heat</span>
@@ -1180,6 +1178,7 @@
 <script src="trail-trust.js?v=20261118-1"></script>
 <script src="scoring/recommendation-v1.js?v=20261126-3"></script>
 <script src="scoring/recommendation-adapters-v1.js?v=20261126-3"></script>
+<script src="trail-level.js?v=20261202-1"></script>
 <script src="scoring-conditions.js?v=1"></script>
 <script src="route-return.js?v=20261201-10"></script>
 <script src="scoring.js?v=20260815-4"></script>
@@ -1358,21 +1357,15 @@
       if(searchButton) searchButton.click();
     });
 
-    // A trail rating is a word with a definition. Each chip opens How our
-    // scoring works at that rating, already explained (see its #rating-*
-    // handler). Unknown ratings stay plain text.
-    const RATING_ANCHORS = { 'low-risk':'rating-low-risk', moderate:'rating-moderate', caution:'rating-caution' };
-    function ratingLink(level, badge, label){
-      const anchor = RATING_ANCHORS[level];
-      if(!anchor) return badge;
-      return `<a class="browse-rating-link" href="how-scoring-works.html#${anchor}" aria-label="${esc(bt('browse.card.ratingLink', '{label}: what this rating means', { label }))}" title="${esc(bt('browse.card.ratingMeans', 'What {label} means', { label }))}">${badge}</a>`;
+    // A trail level is a word with a definition (trail-level.js). The Watch
+    // line opens How our scoring works at that level, already explained (see
+    // its #level-* handler). A walk with no level stays plain text.
+    function ratingLink(trail, badge){
+      const assessed = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(trail);
+      if(!assessed) return badge;
+      const label = bt(`level.${assessed.level}`, assessed.label);
+      return `<a class="browse-rating-link" href="how-scoring-works.html#level-${assessed.level}" aria-label="${esc(bt('browse.card.levelLink', 'Trail level {label}: what it means', { label }))}" title="${esc(bt('browse.card.levelMeans', 'What a {label} trail level means', { label }))}">${badge}</a>`;
     }
-
-    const SAFETY = {
-      'low-risk': [window.t('legend.low'), '#E4EADF', '#2C5C34'],
-      'moderate': [window.t('legend.moderate'), '#F6EAD5', '#8A5A16'],
-      'caution':  [window.t('legend.caution'), '#FBEAE6', '#9C3A25'],
-    };
 
     // The full catalog and every trail page are open to everyone.
     // What stays personal (match %, saving, reporting) prompts login on
@@ -1875,11 +1868,8 @@
       brSeg('brDistSeg', [
         { label:bt('hp.filters.any', 'Any'), v:'all' }, { label:bt('hp.filters.under5', 'Under 5 km'), v:'u5' }, { label:bt('hp.filters.5to10', '5–10 km'), v:'5to10' }, { label:bt('hp.filters.10plus', '10 km+'), v:'10p' },
       ], distance.value, v => { distance.value = v; });
-      brSeg('brRiskSeg', [
-        { label:bt('hp.filters.any', 'Any'), v:'all' }, { label:bt('hp.filters.lowRisk', 'Low risk'), v:'low-risk' }, { label:bt('hp.filters.moderate', 'Moderate risk'), v:'moderate' }, { label:bt('hp.filters.caution', 'Higher risk'), v:'caution' },
-      ], risk.value, v => { risk.value = v; });
       brSeg('brTerrainSeg', [
-        { label:bt('hp.filters.any', 'Any'), v:'' }, { label:bt('hp.filters.gentle', 'Gentle only'), v:'soft' }, { label:bt('hp.filters.mixed', 'Up to moderate'), v:'mixed' }, { label:bt('hp.filters.rocky', 'Steep is okay'), v:'rocky' },
+        { label:bt('hp.filters.any', 'Any'), v:'' }, { label:bt('hp.filters.gentle', 'Easy only'), v:'soft' }, { label:bt('hp.filters.mixed', 'Up to moderate'), v:'mixed' }, { label:bt('hp.filters.rocky', 'Demanding is okay'), v:'rocky' },
       ], terrain.value, v => { terrain.value = v; });
       brSeg('brMatchSeg', [
         { label:bt('hp.filters.any', 'Any'), v:'' }, { label:'60%+', v:'60' }, { label:'75%+', v:'75' }, { label:'85%+', v:'85' },
@@ -2074,12 +2064,10 @@
         const thumb = window.DoloPawsTrailVisual
           ? window.DoloPawsTrailVisual.render(t, { className:'photo' })
           : `<div class="trail-visual trail-visual--placeholder photo" role="img" aria-label="${esc(bt('browse.card.photoSoonAria', '{name}: photo coming soon', { name: trailDisplayName(t) }))}"><span class="trail-visual-placeholder-label">${esc(bt('browse.card.photoSoon', 'Photo coming soon'))}</span></div>`;
-        const s = SAFETY[t.safetyLevel] || SAFETY['moderate'];
         const icons = window.DoloPawsIcons;
         const trust = window.DoloPawsTrailTrust;
         const provenanceLabel = trust ? trust.tierLabel(t) : window.t(t.curated === false ? 'badge.importedS' : 'badge.verifiedS');
         const provStyle = trust ? trust.tierBadgeStyle(t) : (t.curated === false ? 'imported' : 'verified');
-        const ratingLabel = trust ? trust.riskLabel(t, s[0]) : s[0];
         const provenance = icons
           ? icons.badgeHtml(provStyle, provenanceLabel)
           : `<span class="badge-pill badge-${provStyle}">${provenanceLabel}</span>`;
@@ -2120,7 +2108,7 @@
           ? window.OrmaMatchVerdict.cardWatch(t, verdict.recommendation, { translate: window.t, dogName: activeDogProfile() && activeDogProfile().name || '' })
           : '';
         const watchLine = watch
-          ? `<p class="tcard__reason tcard__watch">${ratingLink(t.safetyLevel, `<b>${esc(bt('card.watch.label', 'Watch'))}:</b>`, ratingLabel)} ${esc(watch)}</p>`
+          ? `<p class="tcard__reason tcard__watch">${ratingLink(t, `<b>${esc(bt('card.watch.label', 'Watch'))}:</b>`)} ${esc(watch)}</p>`
           : '';
         return `
         <article class="tcard${String(t.id) === selectedTrailId ? ' is-map-selected' : ''}" data-trail-id="${esc(t.id)}">
