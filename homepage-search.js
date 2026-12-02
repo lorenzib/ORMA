@@ -400,6 +400,12 @@
     if (!collections.length) collections = all;
     if (!collections.length) return null;
     var now = new Date();
+    // Only collections that suit this month take a week (audit finding 6).
+    if (typeof catalogue.fitsMonth === 'function') {
+      var month = now.getMonth() + 1;
+      var seasonal = collections.filter(function (c) { return catalogue.fitsMonth(c, month); });
+      if (seasonal.length) collections = seasonal;
+    }
     var wk = Math.floor((now - new Date(now.getFullYear(), 0, 1)) / (7 * 86400000));
     return collections[wk % collections.length];
   }
