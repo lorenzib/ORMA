@@ -45,13 +45,7 @@
         : tr('downloads.action.update', 'Update');
     const updateButton = ['update-available', 'incomplete', 'failed'].includes(record.state)
       ? `<button type="button" class="od-btn od-btn--primary" data-action="update">${
-        signedIn
-          ? updateLabel
-          : record.state === 'failed'
-            ? tr('downloads.action.loginRepair', 'Log in to repair')
-            : record.state === 'incomplete'
-              ? tr('downloads.action.loginRestart', 'Log in to restart')
-              : tr('downloads.action.loginUpdate', 'Log in to update')
+        updateLabel
       }</button>`
       : '';
     const openButton = record.usable
@@ -192,10 +186,7 @@
     }
 
     async function update(card, trailId, button){
-      if(!currentUser()){
-        requestLogin();
-        return;
-      }
+      // No account needed: a guest updates the maps on this phone too.
       button.disabled = true;
       cardStatus(card, tr('downloads.update.preparing', 'Preparing a verified update…'));
       try{
