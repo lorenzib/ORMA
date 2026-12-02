@@ -697,6 +697,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "veneto-tre-croci-marana-passo-della-porta": "Catena delle Tre Croci, sentiero CAI 203: da Marana al Passo della Porta",
   "vermenagna-bric-berciassa": "Anello del Bric Berciassa da Tetto Sales",
   "vermenagna-colle-della-boaria": "Colle della Boaria dal Vallone di San Giovanni",
+  "viamala-lueschersee-glaspass": "Anello del lago Lüscher e del Glaspass",
   "villnoess-da-russis-fino-al-passo-delle-erbe": "Da Ponte Russis al Passo delle Erbe",
   "villnoess-dolorama-3a-tappa": "Dolorama tappa 3: dal Rifugio Genova al Resciesa",
   "villnoess-ranui-zannes": "Da Ranui a Zannes",

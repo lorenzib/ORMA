@@ -624,6 +624,7 @@
     'veneto-tre-croci-marana-passo-della-porta': "Marana to Passo della Porta (CAI 203)",
     'vermenagna-bric-berciassa': "Bric Berciassa loop from Tetto Sales",
     'vermenagna-colle-della-boaria': "Colle della Boaria from the Vallone di San Giovanni",
+    'viamala-lueschersee-glaspass': "Lüschersee and Glaspass loop",
     'villnoess-da-russis-fino-al-passo-delle-erbe': "Ponte Russis to Passo delle Erbe",
     'villnoess-dolorama-3a-tappa': "Dolorama stage 3: Rifugio Genova to Resciesa",
     'villnoess-ranui-zannes': "Ranui to Zannes",

@@ -86273,6 +86273,72 @@
       sideTrips: [{"km":6.24,"note":"A short side trip the board’s own line makes near Vaglio, about 140 m out and back."},{"km":7.88,"note":"A short side trip the board’s own line makes by Sala Capriasca, about 95 m out and back."}],
       startPoint: { lat: 46.066111, lng: 8.966093, label: "Tesserete, by the bus terminal and the Lugano Region office, the published start" },
       desc: "A long loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, up to the Capuchin convent of Bigorio and back: about 11.2 km, 3 h 25."
+    },
+    'viamala-lueschersee-glaspass': {
+      // Hand audit: 3 December 2026, verified on arrival (Viamala batch 1, a walk from Viamala Tourismus on Outdooractive).
+      // Viamala Tourismus on Outdooractive: “Escursione ad anello lago Lüscher”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Tschappina. The line runs through the Naturpark Beverin, a regional nature park with no dog rule of its own (geo.admin.ch identify); no hunting reserve, wildlife rest zone, moor or bird reserve. Neither Graubünden (Veterinärgesetz art. 64: communes regulate) nor Tschappina (laws, ordinances and regulations read 2 Dec 2026: Alp and forest ordinances, no dog clause) has a dog rule for these paths. Loop with a short stem from Obergmeind to Brandegga, walked both ways (26% of the line). Roads: the Glaserstrasse (unclassified, 640 m) and other farm lanes, 1 km of the 5.75 km line, 17%; no main road. Board Facile; OSM marks 500 m of mountain path (T2) above the lake.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tschappina, Obergmeind – Brandegga – Lüschersee – Bruchalp – Glaspass – Glaserstrasse – Brandegga – Obergmeind (Tschappina)",
+      distance: 5.9,
+      elevation: 221,
+      hours: '2',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop on a short stem, as the board describes and draws it: from Obergmeind up to Brandegga, walked both ways, then the loop by the Lüschersee and the Glaspass (5.9 km, 221 m of climb, 2:00 h in all).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Obergmeind in Tschappina, by the free car park at Obergmeind (postbus from Thusis), the board’s start.",
+        "sequence": "Climb through Brandegga to the Lüschersee, a small mountain lake on the Heinzenberg that was drained in 1910 and filled again in 2022. Go on over the Bruchalp to the Glaspass and the Berggasthaus Beverin. Come back along the Glaserstrasse to the Tschappina Oberbutzweg bus stop, then through the woods on forest paths to Brandegga, and down the way you came to Obergmeind.",
+        "switches": "Up from Obergmeind to Brandegga; Lüschersee; over the Bruchalp to the Glaspass; down the Glaserstrasse to the Oberbutzweg bus stop; forest paths back to Brandegga; the same path down to Obergmeind.",
+        "sources": [
+          {
+            "label": "Viamala Tourismus, Escursione ad anello lago Lüscher",
+            "url": "https://www.outdooractive.com/it/r/801602338",
+            "authority": "Viamala Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Meadows on the Glaspass, from the Berggasthaus Beverin (MEausK on Wikimedia Commons, CC BY-SA 3.0), June 2008, 9 m from the line.",
+        route: "Official 5.9 km loop from Obergmeind in Tschappina to the Lüschersee and the Glaspass, as Viamala Tourismus publishes it on Outdooractive (221 m up and down, 2:00 h, Facile), on the board’s own line.",
+        routeNumbers: "From Obergmeind in Tschappina to the Lüschersee and the Glaspass and back by the Glaserstrasse and the woods, as Viamala Tourismus describes the loop.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 5.9 km, 221 m up and 221 m down, 2:00 h, Facile, between 1,773 m and 1,942 m (Viamala Tourismus, Outdooractive 801602338)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Viamala Tourismus, “Escursione ad anello lago Lüscher”",
+          "Graubünden, Veterinärgesetz (BR 914.000), art. 64 cpv. 2: the communes make any further rules on keeping dogs; no cantonal lead rule on hiking paths",
+          "Commune of Tschappina, laws, ordinances and regulations (tschappina.ch, read 2 Dec 2026): the Alp Tschappina ordinance (2017) and the forest ordinance (2000) have no dog clause; no dog regulation",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the Naturpark Beverin, which has no dog rule of its own; no hunting reserve, bird reserve, wildlife rest zone or moor",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 20,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The return follows the Glaserstrasse, a narrow road to the Glaspass with some cars: keep your dog on a short lead there","Cows graze the alps of the Heinzenberg in summer: keep your dog on a short lead near the herds and walk round them calmly","About half a kilometre above the lake is mountain path (T2): take it slowly with old dogs"],
+      terrainType: "Mountain paths, forest paths and farm lanes on high alpine meadows",
+      shadeDescription: "Mostly open, on high meadows and pastures; some shade in the woods between Brandegga and the Glaserstrasse.",
+      terrainDescription: "A gentle loop on the sunny Heinzenberg, high above the Domleschg and Thusis, in the Beverin nature park. The Lüschersee was drained in 1910 for fear it fed the landslides on the Heinzenberg; geologists later found it played only a small part, and since 2022 it holds water again. From the Glaspass the view opens over the Safiental and the mountains of the Beverin.",
+      waterDescription: "The Lüschersee and alpine streams on the way, and the Berggasthaus Beverin on the Glaspass. Carry water for your dog on warm days: much of the loop is in the open sun.",
+      dogNotes: "Cows graze the alps in summer: keep your dog on a short lead near the herds and on the Glaserstrasse.",
+      tips: "Start at Obergmeind in Tschappina, postbus from Thusis: a 5.9 km loop with 221 m of climb, 2:00 h as the board lists. Best from June to October; the Berggasthaus Beverin on the Glaspass is a good place to stop.",
+      sourceLinks: [
+        { label: "Viamala Tourismus, Escursione ad anello lago Lüscher", url: "https://www.outdooractive.com/it/r/801602338" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.69176, lng: 9.359533, label: "Tschappina, Obergmeind car park, the published start" },
+      desc: "A loop on the Heinzenberg above Thusis, from Tschappina up to the Lüschersee mountain lake and the Glaspass, and back through the woods: about 5.9 km, 2 h."
     }
   };
 

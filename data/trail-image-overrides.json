@@ -11656,6 +11656,23 @@
       }
     },
     {
+      "id": "viamala-lueschersee-glaspass",
+      "approvedReviewId": "commons-viamala-lueschersee-glaspass-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/heinzenberg-glaspass-meadow.jpg",
+        "heroImage": "images/trails/heinzenberg-glaspass-meadow.jpg",
+        "imageAlt": "A freshly mown green meadow rolling down from a pass, with rows of blue mountain ridges under a pale pink dawn sky",
+        "imageCredit": "Meadows on the Glaspass, from the Berggasthaus Beverin",
+        "imageCreditText": "Meadows on the Glaspass, from the Berggasthaus Beverin by MEausK",
+        "imageCreator": "MEausK",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_from_%22Berggasthaus_Beverin%22_in_the_morning_to_the_Alps..._weather_excellent_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "villnoess-da-russis-fino-al-passo-delle-erbe",
       "approvedReviewId": "commons-villnoess-da-russis-fino-al-passo-delle-erbe-on-route",
       "approvedAt": "2026-10-29T20:00:00.000Z",

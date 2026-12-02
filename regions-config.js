@@ -355,6 +355,7 @@
     ['Vella (Val Lumnezia)', 46.7170, 9.1720, 'Surselva', 'switzerland', 'graubuenden'],
     ['Valendas', 46.7880, 9.2830, 'Surselva', 'switzerland', 'graubuenden'],
     ['Splügen', 46.5510, 9.3220, 'Rheinwald – Splügen', 'switzerland', 'graubuenden'],
+    ['Tschappina', 46.6900, 9.3650, 'Heinzenberg – Glaspass', 'switzerland', 'graubuenden'],
     ['Mesocco', 46.3930, 9.2330, 'Mesolcina', 'switzerland', 'graubuenden'],
     // Ticino
     ['Fusio', 46.4450, 8.6620, 'Valle Maggia', 'switzerland', 'ticino'],

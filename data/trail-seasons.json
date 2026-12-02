@@ -11182,6 +11182,21 @@
         "highPoint": 2052
       }
     },
+    "viamala-lueschersee-glaspass": {
+      "highPoint": 1938,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1938
+      }
+    },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {
       "highPoint": 2099,
       "recommended": {

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "viamala-lueschersee-glaspass",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.9,
+    "ascentM": 221,
+    "highestPointM": 1938,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 20
+  },
+  "trailhead": {
+    "lat": 46.69176,
+    "lng": 9.359533,
+    "label": "Tschappina, Obergmeind car park, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The return follows the Glaserstrasse, a narrow road to the Glaspass with some cars: keep your dog on a short lead there.",
+    "Cows graze the alps of the Heinzenberg in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "About half a kilometre above the lake is mountain path (T2): take it slowly with old dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lüschersee and Glaspass loop": "Anello del lago Lüscher e del Glaspass",
+    "Tschappina, Obergmeind car park, the published start": "Tschappina, parcheggio di Obergmeind, la partenza ufficiale",
+    "The return follows the Glaserstrasse, a narrow road to the Glaspass with some cars: keep your dog on a short lead there.": "Il ritorno segue la Glaserstrasse, una stretta strada verso il Glaspass con qualche auto: lì tieni il cane al guinzaglio corto.",
+    "Cows graze the alps of the Heinzenberg in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sugli alpeggi dell’Heinzenberg pascolano le mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "About half a kilometre above the lake is mountain path (T2): take it slowly with old dogs.": "Circa mezzo chilometro sopra il lago è sentiero di montagna (T2): vai piano con i cani anziani."
+  }
+}

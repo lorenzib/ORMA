@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T21:48:40.555Z",
+  "generatedAt": "2026-12-02T22:48:22.063Z",
   "regions": {
     "dolomites": {
       "trailCount": 416,
@@ -777,8 +777,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 48,
-      "trails": "data/regions/switzerland-trails.js?v=07ac63907a62",
+      "trailCount": 49,
+      "trails": "data/regions/switzerland-trails.js?v=71791bdfe954",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -827,7 +827,8 @@
         "lugano-vico-morcote-sentiero-sensi": "data/trail-details/lugano-vico-morcote-sentiero-sensi.js?v=6f0fa32a5964",
         "lugano-novaggio-sentiero-meraviglie": "data/trail-details/lugano-novaggio-sentiero-meraviglie.js?v=85208c52c1a5",
         "lugano-passeggiare-in-capriasca": "data/trail-details/lugano-passeggiare-in-capriasca.js?v=6a90246cccec",
-        "lugano-carona-san-grato-botanico": "data/trail-details/lugano-carona-san-grato-botanico.js?v=6239ba1bf929"
+        "lugano-carona-san-grato-botanico": "data/trail-details/lugano-carona-san-grato-botanico.js?v=6239ba1bf929",
+        "viamala-lueschersee-glaspass": "data/trail-details/viamala-lueschersee-glaspass.js?v=482a9486abea"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1557,7 +1558,8 @@
     "lugano-vico-morcote-sentiero-sensi": "switzerland",
     "lugano-novaggio-sentiero-meraviglie": "switzerland",
     "lugano-passeggiare-in-capriasca": "switzerland",
-    "lugano-carona-san-grato-botanico": "switzerland"
+    "lugano-carona-san-grato-botanico": "switzerland",
+    "viamala-lueschersee-glaspass": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2281,6 +2283,7 @@
     "lugano-novaggio-sentiero-meraviglie": "sentiero-delle-meraviglie-novaggio",
     "lugano-passeggiare-in-capriasca": "passeggiare-in-capriasca-tesserete-loop",
     "lugano-carona-san-grato-botanico": "san-grato-botanical-path-carona",
+    "viamala-lueschersee-glaspass": "lueschersee-glaspass-loop-tschappina",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3005,6 +3008,7 @@
     "sentiero-delle-meraviglie-novaggio": "lugano-novaggio-sentiero-meraviglie",
     "passeggiare-in-capriasca-tesserete-loop": "lugano-passeggiare-in-capriasca",
     "san-grato-botanical-path-carona": "lugano-carona-san-grato-botanico",
+    "lueschersee-glaspass-loop-tschappina": "viamala-lueschersee-glaspass",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

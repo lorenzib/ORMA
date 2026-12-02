@@ -2983,6 +2983,11 @@
       "name": "Passeggiare in Capriasca from Tesserete",
       "slug": "passeggiare-in-capriasca-tesserete-loop",
       "gloss": "a loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, by Cagiallo, Sarone and Lugaggia, the Vorio wetlands, Vaglio and Sala Capriasca, up to the Capuchin convent of Bigorio and back down to Tesserete"
+    },
+    "viamala-lueschersee-glaspass": {
+      "name": "Lüschersee and Glaspass loop",
+      "slug": "lueschersee-glaspass-loop-tschappina",
+      "gloss": "a short loop on the Heinzenberg above Thusis, from Obergmeind in Tschappina up through the woods to the Lüschersee, a little mountain lake, over the Bruchalp to the Glaspass and back through the woods"
     }
   }
 }
