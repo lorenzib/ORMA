@@ -234,14 +234,16 @@ describe('Lago di Carezza offline package', () => {
     }
   });
 
-  test('the trail page loads the account-gated package controller', () => {
+  // Audit finding 12: a guest downloads without an account.
+  test('the trail page loads the package controller, open to guests', () => {
     const trailPage = fs.readFileSync(path.join(root, 'trail.html'), 'utf8');
     const controller = fs.readFileSync(path.join(root, 'offline-packages.js'), 'utf8');
     expect(trailPage).toContain('id="offlineDownloadBtn"');
     expectTrailBundleLoaded();
     expectBundled('offline-packages.js');
     expect(controller).toContain('window.DoloPawsAuth.currentUser');
-    expect(controller).toContain("request('download')");
+    expect(controller).not.toContain("request('download')");
+    expect(controller).not.toContain('Log in to download');
   });
 
   test('the trail-detail package panel localizes lifecycle and recovery states', () => {
