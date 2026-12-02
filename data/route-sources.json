@@ -5401,6 +5401,30 @@
       "quote": "Distanza 3,6 km · Durata 1:05 h · Salita 119 m · Discesa 119 m · T1, Facile · “Dalla chiesa di Arcegno, camminando verso il vecchio nucleo, si prende la via Sant’Antonio”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "url": "https://www.alexala.it/it/risorsa/un-balcone-sulle-alpi/c3d03b8f7909f30e17b2ec30e047e487/7681928cd0d6a3feace11eb73f090fda/c64f6bb4aa03291b95e5179d3459ffe4",
+      "publisher": "Alexala (Agenzia di Accoglienza e Promozione Turistica Locale della Provincia di Alessandria)",
+      "name": "Un balcone sulle Alpi",
+      "quote": "Partenza: Treville · Arrivo: Treville · Distanza: 8,14 km · Tempo di percorrenza: 2 ore · Dislivello salita: 210 m · Dislivello discesa: 210 m · Quota massima: 305 m · Codice itinerario: EALA7130000",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "url": "https://int.provincia.alessandria.it/sentieri/index.php?whattodo=sentieri&file=singola&id=234",
+      "publisher": "Provincia di Alessandria, Ufficio Sentieristica",
+      "name": "Sentiero 561A Cassinelle – Monte del Ratto",
+      "quote": "Zona Settore 5 – Acqui Terme e le sue valli · Difficoltà Escursionistico · Lunghezza 5,57 km · Tempo 1 Ora 30 Minuti (one way)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "url": "https://int.provincia.alessandria.it/sentieri/index.php?whattodo=sentieri&file=singola&id=66",
+      "publisher": "Provincia di Alessandria, Ufficio Sentieristica",
+      "name": "Sentiero 737 I Colli Pietrosi",
+      "quote": "Zona Settore 7 – Casale e il Monferrato · Difficoltà Turistico · Lunghezza 6,54 km · Tempo 2 Ore",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
     }
   }
 }

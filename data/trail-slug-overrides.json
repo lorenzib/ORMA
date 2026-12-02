@@ -2933,6 +2933,21 @@
       "name": "Energy places of Arcegno",
       "slug": "arcegno-energy-places-loop",
       "gloss": "a short loop from the church of Arcegno above Losone along the old Strada dei Polacchi to the Pozz di Butt pond, the rocky top of the Barbescio hill and the Grotta dei Pagani, and back by the Bollettina Lunga pond"
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "name": "Treville loop, a balcony on the Alps",
+      "slug": "treville-loop-balcony-on-the-alps",
+      "gloss": "a loop through the vineyards, hazel groves and quiet valley floors of the Monferrato below Treville, past the 12th-century country church of San Quirico, up to the church of Sant’Ambrogio and its terrace looking over the UNESCO wine hills to the Alps"
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "name": "Cassinelle to Monte del Ratto",
+      "slug": "cassinelle-to-monte-del-ratto",
+      "gloss": "from the village square of Cassinelle in the Alto Monferrato down past the green serpentine rocks of the Pietre Verdi, up through the woods with views over Cassinelle and Bandita to the wooded top of Monte del Ratto, and back"
+    },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "name": "I Colli Pietrosi loop from Alfiano Natta",
+      "slug": "colli-pietrosi-loop-alfiano-natta",
+      "gloss": "a loop from the Piazza del Gatto in Alfiano Natta up to a panoramic terrace, between rock walls, broom and thyme past the old quarries of Alfiano and Cardona, to the hamlet of Cardona and back along a country lane lined with great hackberry trees"
     }
   }
 }

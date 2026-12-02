@@ -4679,6 +4679,30 @@
         "highPoint": 984
       }
     },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "highPoint": 442,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 442
+      }
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "highPoint": 658,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 658
+      }
+    },
     "monferrato-rocchetta-tanaro-parco": {
       "highPoint": 219,
       "snow": {
@@ -4689,6 +4713,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 219
+      }
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "highPoint": 300,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 300
       }
     },
     "monterovere-rio-torto": {
