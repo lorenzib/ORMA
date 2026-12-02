@@ -5321,6 +5321,46 @@
       "quote": "Distanza 4,7 km · Durata 2:30 h · Salita 553 m · Discesa 551 m · Difficoltà Facile · “Ritorno lungo l’itinerario percorso all’andata”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T15:00:00.000Z"
+    },
+    "interlaken-sigriswil-blueme": {
+      "url": "https://www.outdooractive.com/it/r/36195388",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Escursione di piacere alla torre panoramica Blueme",
+      "quote": "Distanza 6,4 km · Durata 2:27 h · Salita 618 m · Discesa 17 m · Facile · “Sigriswil Parcheggio Raft – ponte panoramico – Aeschlen – Allmid – Äbes Moos – Margel – passo Margelsattel – Tschingelallmi – Schwendiblueme – torre panoramica Blueme”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "interlaken-iseltwald-panorama": {
+      "url": "https://www.outdooractive.com/it/r/66883754",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Percorso panoramico Iseltwald",
+      "quote": "Distanza 11,5 km · Durata 3:25 h · Salita 353 m · Discesa 353 m · Media · “Dalla piazza del villaggio di Iseltwald segui il segnavia verde n. 4 «Percorso panoramico»”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "interlaken-iseltwald-muoschbachweg": {
+      "url": "https://www.outdooractive.com/it/r/802741958",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Muoschbachweg",
+      "quote": "Distanza 4,9 km · Durata 1:50 h · Salita 312 m · Discesa 312 m · Facile · “Piazza del villaggio di Iseltwald – cascata Mülibach – frazione Fura – Muoschbach – fattoria «Louberli» – piazza del villaggio di Iseltwald”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "interlaken-iseltwald-senggflueweg": {
+      "url": "https://www.outdooractive.com/it/r/802742046",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Senggflueweg",
+      "quote": "Distanza 4,8 km · Durata 2:00 h · Salita 170 m · Discesa 195 m · Facile · “Iseltwald piazza del villaggio – Sengg – cascata Mühlibach – Iseltwald piazza del villaggio”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "ascona-locarno-arcegno-energy-places": {
+      "url": "https://www.outdooractive.com/it/r/26088375",
+      "publisher": "Ascona-Locarno Tourism (the Lago Maggiore and valleys regional tourist board, on Outdooractive)",
+      "name": "I luoghi energetici di Arcegno",
+      "quote": "Distanza 3,6 km · Durata 1:05 h · Salita 119 m · Discesa 119 m · T1, Facile · “Dalla chiesa di Arcegno, camminando verso il vecchio nucleo, si prende la via Sant’Antonio”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
     }
   }
 }

@@ -2883,6 +2883,31 @@
       "name": "San Giovanni and the Bivacco Arcioni above Biacesa",
       "slug": "san-giovanni-bivacco-arcioni-biacesa",
       "gloss": "a steep there-and-back walk from Biacesa in the Valle di Ledro up an old farm road in the Val Vasotina to the little chapel of San Giovanni and the Bivacco Arcioni, a balcony facing Cima Capi"
+    },
+    "interlaken-sigriswil-blueme": {
+      "name": "Blueme lookout tower from Sigriswil",
+      "slug": "blueme-tower-from-sigriswil-and-back",
+      "gloss": "a walk from Sigriswil over the Panoramabrücke above the Gummischlucht gorge and up through the Aeschlen pastures and the Margelsattel to the wooden lookout tower on the Blueme, high above Lake Thun, and back the same way"
+    },
+    "interlaken-iseltwald-panorama": {
+      "name": "Iseltwald panorama loop",
+      "slug": "iseltwald-panorama-loop",
+      "gloss": "a loop from the village square of Iseltwald on Lake Brienz, along the shore by Schloss Seeburg and up through the woods and meadows of Hagweid and Bärlouena to the hamlet of Isch, and back down by Muoschbach, Fura and Sengg to the village"
+    },
+    "interlaken-iseltwald-muoschbachweg": {
+      "name": "Muoschbachweg from Iseltwald",
+      "slug": "muoschbachweg-iseltwald",
+      "gloss": "a short loop from the village square of Iseltwald up past the Mülibach waterfall to the hamlets of Fura and Muoschbach and the Louberli farm, and back down to the shore of Lake Brienz"
+    },
+    "interlaken-iseltwald-senggflueweg": {
+      "name": "Senggflueweg from Iseltwald",
+      "slug": "senggflueweg-iseltwald",
+      "gloss": "a short loop from the village square of Iseltwald up through the woods to the Senggflue lookout and its fire place above Lake Brienz, and back by Sengg, Fura and the Mülibach waterfall"
+    },
+    "ascona-locarno-arcegno-energy-places": {
+      "name": "Energy places of Arcegno",
+      "slug": "arcegno-energy-places-loop",
+      "gloss": "a short loop from the church of Arcegno above Losone along the old Strada dei Polacchi to the Pozz di Butt pond, the rocky top of the Barbescio hill and the Grotta dei Pagani, and back by the Bollettina Lunga pond"
     }
   }
 }

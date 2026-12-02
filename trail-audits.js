@@ -84935,6 +84935,339 @@
       ],
       startPoint: { lat: 45.86563, lng: 10.806843, label: "The car park by the sports field in Biacesa, the published start" },
       desc: "A steep there-and-back walk from Biacesa in the Valle di Ledro up an old farm road to the little chapel of San Giovanni and the Bivacco Arcioni, with a view down on the village and across to Cima Capi. 4.7 km, about 2 h 30."
+    },
+    'interlaken-sigriswil-blueme': {
+      // Hand audit: 2 December 2026, verified on arrival (Interlaken + Locarno batch 1, walks from Interlaken Tourismus and Ascona-Locarno Tourism on Outdooractive).
+      // Interlaken Tourismus on Outdooractive: “Escursione di piacere alla torre panoramica Blueme”, drawn there and back on 51 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Sigriswil. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Published one way (6.4 km) up to the Blueme tower; the author’s tip gives a path down to Schwanden and its bus, so the walk is a bus-return one way, walked there and back on the same path (owner, 1 Dec 2026). Roads: the Emmitweg (unclassified, asphalt) 1 km each way and 300 m of service lanes, 20% of the line; two crossings of the Aeschlenstrasse and the Ringoldswilstrasse (tertiary, 40 m each). The rest is farm track and path. No T2 (OSM). Climb is the board’s up plus down; time measured by ORMA (EU-DEM 25 m, DIN 33466). Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7); Sigriswil has no rule of its own online.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sigriswil (Raft car park) – Panoramabrücke – Aeschlen – Aeschlenallmend – Margelsattel – Tschingelallmi – Blueme lookout tower (Sigriswil)",
+      distance: 12.8,
+      elevation: 635,
+      hours: '5.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Interlaken Tourismus publishes this walk one way, from Sigriswil up to the Blueme tower (6.4 km, 618 m up, 17 m down, 2:27 h), with a path on down to the bus in Schwanden. ORMA walks it there and back on the same path: 12.8 km with 635 m of climb. The time, about 5 h 50, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Raft car park in Sigriswil, five minutes on from the Sigriswil Dorf bus stop, the board’s start.",
+        "sequence": "Cross the Panoramabrücke, the long suspension bridge over the Gummischlucht gorge, to Aeschlen. Follow the Emmitweg lane up past the farms, then the Holzgasse farm track to the Aeschlenallmend pastures. Farm tracks and a forest path climb on by Äbes Moos and Margel to the Margelsattel saddle, then across the Tschingelallmi to the Schwendiblueme and the wooden lookout tower on the Blueme, with a fire place and picnic tables. Come back the same way to Sigriswil.",
+        "switches": "Panoramabrücke over the Gummischlucht; Emmitweg up through Aeschlen; Holzgasse to the Aeschlenallmend; tracks by Äbes Moos and Margel to the Margelsattel; Tschingelallmi to the Blueme tower, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Escursione di piacere alla torre panoramica Blueme",
+            "url": "https://www.outdooractive.com/it/r/36195388",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Panoramabrücke over the Gummischlucht at Sigriswil (Theo Lauber on Wikimedia Commons, CC BY 3.0), 14 October 2012, 2 m from the line.",
+        route: "Official 6.4 km one way from the Raft car park in Sigriswil over the Panoramabrücke, through Aeschlen and over the Margelsattel to the Blueme lookout tower, as Interlaken Tourismus publishes it on Outdooractive (618 m up, 17 m down, 2:27 h); ORMA walks it there and back on the same path, 12.8 km with 635 m of climb, on the board’s own line.",
+        routeNumbers: "From the Raft car park in Sigriswil, the yellow-signed paths over the Panoramabrücke, through Aeschlen and over the Margelsattel to the Blueme lookout tower, as Interlaken Tourismus describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.4 km, 618 m up and 17 m down, 2:27 h, Facile (Interlaken Tourismus, Outdooractive 36195388). There and back on the same path: 12.8 km with 635 m of climb, between 774 m and 1,392 m; about 5 h 50 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Escursione di piacere alla torre panoramica Blueme”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Sigriswil publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (51 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Panoramabrücke has a see-through metal deck high over the gorge: some dogs balk at it, so give yours time and keep it on a short lead","Cows graze the Aeschlenallmend and the Tschingelallmi in summer: lead short near the herd, go round it, and let go of the lead if the cows come at you"],
+      terrainType: "A suspension bridge, a quiet asphalt lane, farm tracks and forest paths",
+      shadeDescription: "About half in shade, in the woods between Margel and the Blueme; the Aeschlen lane and the Aeschlenallmend pastures are open.",
+      terrainDescription: "A steady climb from Sigriswil above Lake Thun: over the 340 m Panoramabrücke across the Gummischlucht gorge, up through the farming hamlet of Aeschlen and its common pastures, over the Margelsattel saddle and on to the Blueme, a wooded hilltop with a wooden lookout tower and a wide view over Lake Thun and the Bernese Alps.",
+      waterDescription: "Drinking-water fountains in Sigriswil at the start and in Aeschlen, about 0.8 km out; nothing further up. Carry water for your dog for the climb to the tower and back.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7). The Panoramabrücke is open to dogs.",
+      tips: "Start at the Raft car park in Sigriswil: 12.8 km there and back with 635 m of climb, about 5 h 50 by ORMA’s estimate. The Panoramabrücke charges a crossing fee for adults. For a shorter day, take the path from the tower down to Schwanden (about 45 min, by the board) and the bus back to Sigriswil.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Escursione di piacere alla torre panoramica Blueme", url: "https://www.outdooractive.com/it/r/36195388" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.71778, lng: 7.709083, label: "The Raft car park in Sigriswil, by the Panoramabrücke, the published start" },
+      desc: "From Sigriswil over the Panoramabrücke and up through the Aeschlen pastures to the wooden lookout tower on the Blueme, high above Lake Thun, and back the same way: about 12.8 km, 5 h 50."
+    },
+    'interlaken-iseltwald-panorama': {
+      // Hand audit: 2 December 2026, verified on arrival (Interlaken + Locarno batch 1, walks from Interlaken Tourismus and Ascona-Locarno Tourism on Outdooractive).
+      // Interlaken Tourismus on Outdooractive: “Percorso panoramico Iseltwald”, drawn on 44 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Iseltwald. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: village and farm lanes (residential, unclassified, service) 5.1 km, 44% of the line, under half (hamlet lanes rule); it passes under the A8 twice (30 m within 6 m, no walking on it). The rest is farm track and path. No T2 (OSM). Signed in the village as route 4, green. Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7); Iseltwald has no rule of its own online.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Iseltwald village square – Schoren – Brand – Hagweid – Bärlouena – Isch – Muoschbach – Fura – Sengg – Iseltwald (Iseltwald)",
+      distance: 11.4,
+      elevation: 353,
+      hours: '3.42',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Iseltwald village square along the lake, up over Hagweid, Bärlouena and Isch and back by Muoschbach and Sengg, as the board describes and draws it (11.5 km, 353 m of climb, 3:25 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the village square of Iseltwald (bus 103 from Interlaken Ost to Iseltwald Dorf), the board’s start, and follow the green signs for route 4, «Panoramaweg».",
+        "sequence": "Walk west along the lake on the Schoren lane, past the hotels and the lido, with Schloss Seeburg on its little peninsula. Leave the shore on a farm lane that climbs under the motorway to Brand, then follow farm tracks and paths through the woods and meadows of Büel, Hagweid, Hag and Bärlouena, high above the lake. Carry on by Obere Hagweid and Geeren to the hamlet of Isch, and drop on quiet lanes by Twerweg and Muoschbach to Fura and Sengg. A forest path leads down by Blatteschopf and Müligrund to the Glashütte lane and the square.",
+        "switches": "Schoren lane west along the lake; farm lane up to Brand; tracks by Hagweid and Bärlouena; Obere Hagweid and Geeren to Isch; lanes by Twerweg and Muoschbach to Fura and Sengg; forest path by Blatteschopf and Müligrund; Glashütte lane back to the square.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Percorso panoramico Iseltwald",
+            "url": "https://www.outdooractive.com/it/r/66883754",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Schloss Seeburg on Lake Brienz, from the shore lane in Iseltwald (qwesy qwesy on Wikimedia Commons, CC BY 3.0), 24 May 2015, 6 m from the line.",
+        route: "Official loop of 11.5 km from The village square of Iseltwald, by the post bus stop, as Interlaken Tourismus on Outdooractive publishes it; the stored line is drawn on 44 OSM ways along the published line, 11.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Iseltwald village square, the green-signed local route 4, «Panoramaweg», west along the lake by Schoren, up to Brand, Hagweid, Bärlouena and Isch, and back down by Muoschbach, Fura and Sengg to the square, as Interlaken Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.5 km loop, 353 m up and down, 3:25 h, Media (Interlaken Tourismus, Outdooractive 66883754). The stored line follows the board’s own line, between 562 m and 912 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Percorso panoramico Iseltwald”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Iseltwald publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (44 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first stretch follows the village lanes along the lake, busy with visitors in summer: keep your dog close there","Cows graze the Hagweid and Bärlouena meadows in summer: lead short near the herd and go round it calmly"],
+      terrainType: "Village and farm lanes, farm tracks and forest paths",
+      shadeDescription: "About half in shade, in the woods above the lake; the lakeside lanes and the meadows round Isch are open.",
+      terrainDescription: "A panoramic loop above Lake Brienz from the old fishing village of Iseltwald, with its castle on a wooded point. Farm tracks and woodland paths climb to the scattered farms of Hagweid and Bärlouena, with views across the turquoise lake to the Brienzer Rothorn, before quiet lanes bring you down past the hamlets of Isch, Muoschbach and Sengg.",
+      waterDescription: "Fountains in Iseltwald at the start and the end, and two more by Fura and Sengg, about 9.7 and 10 km round. Little water in between: carry some for your dog.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start on the Iseltwald village square: an 11.5 km loop with 353 m of climb, 3:25 h as the board lists. Follow the green route 4 signs. In summer the lakeside lanes in the village are busy; go early.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Percorso panoramico Iseltwald", url: "https://www.outdooractive.com/it/r/66883754" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.711544, lng: 7.964479, label: "The village square of Iseltwald, by the post bus stop, the published start" },
+      desc: "A panoramic loop from Iseltwald on Lake Brienz, past Schloss Seeburg and up through the woods and meadows of Hagweid and Bärlouena to Isch, and back by Muoschbach and Sengg: 11.5 km, 3:25 h."
+    },
+    'interlaken-iseltwald-muoschbachweg': {
+      // Hand audit: 2 December 2026, verified on arrival (Interlaken + Locarno batch 1, walks from Interlaken Tourismus and Ascona-Locarno Tourism on Outdooractive).
+      // Interlaken Tourismus on Outdooractive: “Muoschbachweg”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Iseltwald. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: village and farm lanes 1.7 km, 35% of the line, under half (hamlet lanes rule); it passes under the A8 (20 m within 6 m, no walking on it). The rest is path and track. No T2 (OSM). Signed in the village as route 1, purple. Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7); Iseltwald has no rule of its own online.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Iseltwald village square – Tenn – Mülibach waterfall – Müli – Fura – Muoschbach – Louberli farm – Schoren – Iseltwald (Iseltwald)",
+      distance: 5,
+      elevation: 312,
+      hours: '1.83',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Iseltwald village square by the Mülibach waterfall, Fura and Muoschbach, as the board describes and draws it (4.9 km, 312 m of climb, 1:50 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the village square of Iseltwald (bus 103 from Interlaken Ost to Iseltwald Dorf), the board’s start, and follow the purple signs for route 1, «Muoschbachweg».",
+        "sequence": "Walk up the Schönbühl and Tenn lanes out of the village, and take the path into the woods to the Mülibach waterfall. Climb on by the Müli to the open meadows and the hamlet of Fura, then follow the quiet farm lane and the path along the slope to Muoschbach. The way turns back by the Louberli farm, a sanctuary for retired farm animals, and a forest path drops to the Gässli and the lakeside lanes Schoren and Mätteli back to the square.",
+        "switches": "Schönbühl and Tenn lanes up; path to the Mülibach waterfall; Müli and Fura; lane and path to Muoschbach; back by the Louberli farm; forest path down to the Gässli; Schoren and Mätteli lanes along the lake to the square.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Muoschbachweg",
+            "url": "https://www.outdooractive.com/it/r/802741958",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Lake Brienz from the shore at Iseltwald (Patrick Nouhailler on Wikimedia Commons, CC BY-SA 3.0), 25 October 2015, 9 m from the line.",
+        route: "Official loop of 4.9 km from The village square of Iseltwald, by the post bus stop, as Interlaken Tourismus on Outdooractive publishes it; the stored line is drawn on 41 OSM ways along the published line, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Iseltwald village square, the purple-signed local route 1, «Muoschbachweg», up past the Mülibach waterfall to Fura and Muoschbach, and back by the Louberli farm and the lakeside lanes to the square, as Interlaken Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.9 km loop, 312 m up and down, 1:50 h, Facile (Interlaken Tourismus, Outdooractive 802741958). The stored line follows the board’s own line, between 562 m and 875 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Muoschbachweg”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Iseltwald publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path by the Mülibach waterfall is wet and slippery: keep your dog close and out of the stream","The walk ends on the village lanes along the lake, busy with visitors in summer: keep your dog close there"],
+      terrainType: "Village and farm lanes, forest paths and a short farm track",
+      shadeDescription: "Mostly in shade: three quarters of the way runs through the woods above Iseltwald; the meadows at Fura are open.",
+      terrainDescription: "A short, shady loop above Iseltwald: up through the woods to the Mülibach waterfall, out over the meadows of Fura with views over Lake Brienz, along the slope to the hamlet of Muoschbach and back by the Louberli farm, where rescued farm animals live out their lives.",
+      waterDescription: "Fountains in Iseltwald at the start and the end. The Mülibach and the Muoschbach cross the path, but carry water for your dog all the same.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start on the Iseltwald village square: a 4.9 km loop with 312 m of climb, 1:50 h as the board lists. Follow the purple route 1 signs. The Louberli farm keeps its own opening hours.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Muoschbachweg", url: "https://www.outdooractive.com/it/r/802741958" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.711917, lng: 7.963931, label: "The village square of Iseltwald, by the post bus stop, the published start" },
+      desc: "A short loop from Iseltwald up past the Mülibach waterfall to the hamlets of Fura and Muoschbach and back by the Louberli farm to Lake Brienz: 4.9 km, 1:50 h."
+    },
+    'interlaken-iseltwald-senggflueweg': {
+      // Hand audit: 2 December 2026, verified on arrival (Interlaken + Locarno batch 1, walks from Interlaken Tourismus and Ascona-Locarno Tourism on Outdooractive).
+      // Interlaken Tourismus on Outdooractive: “Senggflueweg”, drawn on 40 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Iseltwald. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: village and farm lanes 1.4 km, 30% of the line, under half (hamlet lanes rule); it passes under the A8 (40 m within 6 m, no walking on it). The rest is path and track. No T2 (OSM). The board’s own line makes a side trip up to the Senggflue lookout and back (319 m). Signed in the village as route 2, yellow. Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7); Iseltwald has no rule of its own online.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Iseltwald village square – Glashütte – Müligrund – Blatteschopf – Senggflue lookout – Sengg – Fura – Mülibach waterfall – Iseltwald (Iseltwald)",
+      distance: 4.7,
+      elevation: 170,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Iseltwald village square up to the Senggflue lookout and back by Fura and the Mülibach waterfall, as the board describes and draws it (4.8 km, 170 m up, 195 m down, 2:00 h); the short path up to the lookout is walked there and back, as the board’s own line does.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the village square of Iseltwald (bus 103 from Interlaken Ost to Iseltwald Dorf), the board’s start, and follow the yellow signs for route 2, «Senggflueweg».",
+        "sequence": "Walk up the Schönbühl lane and take the path to the Glashütte lane, then the forest path up by Müligrund and Blatteschopf, with a short flight of steps. Cross the Sengg lane and take the path up to the Senggflue, a rocky lookout over Lake Brienz with a fire place and benches, and come back the same few hundred metres to the lane. Follow the Senegg and Fuhren lanes to Fura, then the path down past the Müli to the Mülibach waterfall, and the forest path to the Gässli and the lakeside lanes Schoren and Mätteli back to the square.",
+        "switches": "Schönbühl lane; path to the Glashütte lane; forest path by Müligrund and Blatteschopf; Sengg lane; path up to the Senggflue lookout and back; Senegg and Fuhren lanes to Fura; path down to the Mülibach waterfall; Gässli; Schoren and Mätteli lanes to the square.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Senggflueweg",
+            "url": "https://www.outdooractive.com/it/r/802742046",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Wooden chalets in Iseltwald, on the way up to the woods (Patrick Nouhailler on Wikimedia Commons, CC BY-SA 3.0), 25 October 2015, 9 m from the line.",
+        route: "Official loop of 4.8 km from The village square of Iseltwald, by the post bus stop, as Interlaken Tourismus on Outdooractive publishes it; the stored line is drawn on 40 OSM ways along the published line, 4.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Iseltwald village square, the yellow-signed local route 2, «Senggflueweg», up through the woods by Müligrund to the Senggflue lookout, then by Sengg and Fura down past the Mülibach waterfall to the square, as Interlaken Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.8 km loop, 170 m up and 195 m down, 2:00 h, Facile (Interlaken Tourismus, Outdooractive 802742046). The stored line follows the board’s own line, between 562 m and 726 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Senggflueweg”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Iseltwald publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (40 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The Senggflue lookout is a rocky edge above the lake: keep your dog on a short lead there","The path by the Mülibach waterfall is wet and slippery: keep your dog close and out of the stream"],
+      terrainType: "Village and farm lanes, forest paths and a few steps",
+      shadeDescription: "About half in shade, in the woods below the Senggflue and by the Mülibach; the lanes at Sengg and Fura are open.",
+      terrainDescription: "A short loop above Iseltwald, the easiest of the village’s three signed walks: through the woods to the Senggflue, a rocky lookout with a fire place and a wide view over Lake Brienz, across the meadows of Sengg and Fura and down past the Mülibach waterfall to the lake.",
+      waterDescription: "Fountains in Iseltwald at the start and the end, and at Sengg and Fura, about 2.2 and 2.5 km round.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start on the Iseltwald village square: a 4.8 km loop with 170 m of climb, 2 h as the board lists. Follow the yellow route 2 signs. The fire place at the Senggflue is good for a picnic; it stays low enough to walk in most winters.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Senggflueweg", url: "https://www.outdooractive.com/it/r/802742046" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.81,"note":"Up the path to the Senggflue lookout and fire place and back down to the Sengg lane, as the board’s own line goes (“Grillstelle und Aussichtspunkt Senggflue”)."}],
+      startPoint: { lat: 46.711541, lng: 7.964288, label: "The village square of Iseltwald, by the post bus stop, the published start" },
+      desc: "A short loop from Iseltwald through the woods to the Senggflue lookout over Lake Brienz and back by Fura and the Mülibach waterfall: 4.8 km, 2 h."
+    },
+    'ascona-locarno-arcegno-energy-places': {
+      // Hand audit: 2 December 2026, verified on arrival (Interlaken + Locarno batch 1, walks from Interlaken Tourismus and Ascona-Locarno Tourism on Outdooractive).
+      // Ascona-Locarno Tourism on Outdooractive: “I luoghi energetici di Arcegno”, drawn on 36 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Losone (Arcegno). The line crosses three federal inventory sites: the BLN landscape Ponte Brolla – Arcegno, the amphibian breeding site Barbescio – Bolletina Lunga (TI153) and the Barbescio fen, none with an access or dog rule of its own (geo.admin.ch identify); no hunting reserve, bird reserve or wildlife rest zone. Roads: the Via E. Pestalozzi (residential and unclassified, asphalt) and the Vicolo S. Antonio 1.7 km, 46% of the line, under half (hamlet lanes rule); 20 m of the Via Cantonale (tertiary) within 6 m at the start. The rest is path. T1 (board), no T2 (OSM). The board’s own line makes two short side trips, to the Grotta dei Pagani (“Tornando sui propri passi”) and to the top of the Barbescio hill. Shade: OSM maps no woodland here; the board describes the walk as in the woods, so it is estimated at about half. Dog rule: Ticino lead in places used by the public or by other animals (Legge sui cani art. 7 cpv. 4); Losone has no rule of its own online.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Arcegno church – Vicolo S. Antonio – Campo Pestalozzi – Strada dei Polacchi – Pozz di Butt – Barbescio – Grotta dei Pagani – Bollettina Lunga – Arcegno (Losone)",
+      distance: 3.6,
+      elevation: 119,
+      hours: '1.08',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the church of Arcegno by the Strada dei Polacchi, the Pozz di Butt and the Bollettina Lunga, as the board describes and draws it (3.6 km, 119 m of climb, 1:05 h), with two short side trips the board’s own line makes, to the Grotta dei Pagani and the top of the Barbescio hill.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church of Arcegno (bus 314 from Locarno to Arcegno Posta), the board’s start.",
+        "sequence": "Walk towards the old village core and take the Vicolo S. Antonio, where a stair is cut in the rock and a first cup-marked stone lies at the top. Follow the Via E. Pestalozzi, the Strada dei Polacchi built by interned Polish soldiers in the Second World War, through the Pestalozzi holiday camp; a short path on the left leads to a carved boulder by a stream. Carry on to the Pozz di Butt pond, with its chapel and wooden bridge, cross the bridge and climb gently to the rocky top of the Barbescio hill, with a view towards Locarno, and back. Take the path up through the woods to the Grotta dei Pagani, under 60 m, and back, then the path that runs beside the Strada dei Polacchi by the Bollettina Lunga pond and up a last hundred steps to Arcegno.",
+        "switches": "Vicolo S. Antonio and the rock-cut stair; Via E. Pestalozzi (Strada dei Polacchi) through the Pestalozzi camp; Pozz di Butt pond and wooden bridge; Barbescio hilltop and back; Grotta dei Pagani and back; path by the Bollettina Lunga; last steps up to the church.",
+        "sources": [
+          {
+            "label": "Ascona-Locarno Tourism, I luoghi energetici di Arcegno",
+            "url": "https://www.outdooractive.com/it/r/26088375",
+            "authority": "Ascona-Locarno Tourism",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Polish eagle painted on the rock beside the Strada dei Polacchi (NAC on Wikimedia Commons, CC BY-SA 4.0), 11 June 2015, 8 m from the line.",
+        route: "Official loop of 3.6 km from The church of Sant’Antonio abate in Arcegno, by the Arcegno Posta bus stop, as Ascona-Locarno Tourism on Outdooractive publishes it; the stored line is drawn on 36 OSM ways along the published line, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church of Arcegno, the Strada dei Polacchi to the Pozz di Butt, the Barbescio hill and the Grotta dei Pagani, and back by the Bollettina Lunga, as Ascona-Locarno Tourism describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.6 km loop, 119 m up and down, 1:05 h, T1 Facile (Ascona-Locarno Tourism, Outdooractive 26088375). The stored line follows the board’s own line, between 392 m and 446 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ascona-Locarno Tourism, “I luoghi energetici di Arcegno”",
+          "Canton Ticino, Legge sui cani (RL 482.300), art. 7 cpv. 4: in places used by the public or by other animals, dogs must always be kept on a lead (“nei luoghi frequentati dal pubblico o da altri animali, i cani vanno sempre tenuti al guinzaglio”); Comune di Losone (Arcegno): no dog ordinance of its own found online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the BLN landscape Ponte Brolla – Arcegno, the amphibian breeding site Barbescio – Bolletina Lunga (TI153) and the Barbescio fen, none with an access or dog rule of its own; no hunting reserve, bird reserve or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (36 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Pozz di Butt and Bollettina Lunga ponds are protected amphibian breeding sites: keep your dog out of the water","The short path to the Grotta dei Pagani is a slippery trace: keep your dog close there","The Via E. Pestalozzi is a narrow lane with the odd car: keep your dog close on it"],
+      terrainType: "A quiet asphalt lane and woodland paths, with some steps",
+      shadeDescription: "About half in shade, in the chestnut and oak woods round the Barbescio and the Grotta dei Pagani; the Strada dei Polacchi and the village are more open.",
+      terrainDescription: "A short walk among the woods, ponds and smooth glacier-polished hills above Losone, on the Insubric Line where the European and African plates meet. Rock-cut stairs, cup-marked stones and a cave once used for worship line the way, along the Strada dei Polacchi, built by interned Polish soldiers, past the Pozz di Butt and Bollettina Lunga ponds.",
+      waterDescription: "Fountains in Arcegno at the start and in the village core, within the first 0.4 km. The ponds are protected: keep your dog out of them, and carry water for it.",
+      dogNotes: "Keep your dog on a lead wherever there are people or other animals: Ticino’s dog law requires it, and Losone publishes no rule of its own online. Keep it out of the ponds, which are protected amphibian breeding sites.",
+      tips: "Start at the church in Arcegno, reached by bus 314 from Locarno: a 3.6 km loop with 119 m of climb, 1:05 h as the board lists. Low and sheltered, it can be walked all year.",
+      sourceLinks: [
+        { label: "Ascona-Locarno Tourism, I luoghi energetici di Arcegno", url: "https://www.outdooractive.com/it/r/26088375" },
+        { label: "Canton Ticino, Legge sui cani (RL 482.300)", url: "https://lexaris.de/book/version/documentflat/head/268459" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.38,"note":"Up the slippery trace to the Grotta dei Pagani, under 60 m, and back (“Tornando sui propri passi si prosegue fino allo stagno Pozz di Butt”)."},{"km":1.9,"note":"Up to the rocky top of the Barbescio hill, with its view towards Locarno, and back down (“Da qui si ridiscende fino alla Strada dei Polacchi”)."}],
+      startPoint: { lat: 46.16256, lng: 8.742874, label: "The church of Sant’Antonio abate in Arcegno, by the Arcegno Posta bus stop, the published start" },
+      desc: "A short loop from Arcegno above Losone along the Strada dei Polacchi to the Pozz di Butt pond, the Barbescio hill and the Grotta dei Pagani, and back by the Bollettina Lunga: 3.6 km, 1:05 h."
     }
   };
 

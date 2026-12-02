@@ -441,8 +441,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 702 and 700 with four north-shore Lake Garda walks: Monte Brione
     // above Riva, the Ledro Trek Low, Punta Larici and San Giovanni above
     // Biacesa.
-    expect(catalogue).toHaveLength(702);
-    expect(currentSiteTrails(catalogue)).toHaveLength(700);
+    // Then 707 and 705 with the Interlaken and Locarno walks: the Blueme
+    // tower, the Iseltwald panorama loop, the Muoschbachweg, the
+    // Senggflueweg and the energy places of Arcegno.
+    expect(catalogue).toHaveLength(707);
+    expect(currentSiteTrails(catalogue)).toHaveLength(705);
   });
 
   test('requires the artwork the public trail page needs',()=>{
