@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lugano-sentiero-olivo",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 222,
+    "highestPointM": 403,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Moderate",
+    "shadePercent": 17
+  },
+  "trailhead": {
+    "lat": 46.001263,
+    "lng": 8.977107,
+    "label": "Castagnola, by the Contrada Vecchio Municipio off the Strada di Gandria, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 1.4 km of the walk is stone steps, up and down: hard going for old dogs or dogs with sore joints.",
+    "The start is beside the Strada di Gandria, a busy main road: keep your dog on a short lead until you are on the steps.",
+    "The path runs along a steep shore above the lake, with low walls in places: keep your dog close and away from the edge.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Olive path from Castagnola to Gandria": "Sentiero dell’olivo da Castagnola a Gandria",
+    "Castagnola, by the Contrada Vecchio Municipio off the Strada di Gandria, the published start": "Castagnola, presso la Contrada Vecchio Municipio sulla Strada di Gandria, la partenza ufficiale",
+    "About 1.4 km of the walk is stone steps, up and down: hard going for old dogs or dogs with sore joints.": "Circa 1,4 km del percorso sono scalinate in pietra, in salita e in discesa: faticose per i cani anziani o con articolazioni doloranti.",
+    "The start is beside the Strada di Gandria, a busy main road: keep your dog on a short lead until you are on the steps.": "La partenza è accanto alla Strada di Gandria, una strada principale trafficata: tieni il cane al guinzaglio corto fino alle scale.",
+    "The path runs along a steep shore above the lake, with low walls in places: keep your dog close and away from the edge.": "Il sentiero corre lungo una riva ripida sopra il lago, a tratti con muretti bassi: tieni il cane vicino e lontano dal bordo."
+  }
+}
