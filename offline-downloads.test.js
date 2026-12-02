@@ -78,7 +78,8 @@ describe('OFF-03 downloaded-trail management surface', () => {
     expect(controller).toContain('currentVerificationStatus: available && available.verificationStatus || null');
   });
 
-  test('requires login for updates while retaining local open and remove actions', () => {
+  // Audit finding 12: a guest updates the maps on this phone too.
+  test('offers updates without an account, with open and remove kept', () => {
     const markup = window.DoloPawsOfflineDownloads.packageCard({
       trailId: 'lago-carezza',
       name: 'Lago di Carezza Loop',
@@ -97,7 +98,7 @@ describe('OFF-03 downloaded-trail management surface', () => {
 
     document.body.innerHTML = markup;
     expect(document.querySelector('[data-action="update"]').textContent)
-      .toBe('Log in to update');
+      .toBe('Update');
     expect(document.querySelector('a[href^="/offline/trail.html"]')).not.toBeNull();
     expect(document.querySelector('[data-action="request-remove"]')).not.toBeNull();
   });
@@ -105,7 +106,7 @@ describe('OFF-03 downloaded-trail management surface', () => {
   test('renders lifecycle actions through the active language dictionary', () => {
     const translations = {
       'downloads.state.updateAvailable':'Aggiornamento disponibile',
-      'downloads.action.loginUpdate':'Accedi per aggiornare',
+      'downloads.action.update':'Aggiorna',
       'downloads.action.openMap':'Apri mappa',
       'downloads.action.remove':'Rimuovi',
       'downloads.action.details':'Dettagli sentiero',
@@ -139,7 +140,7 @@ describe('OFF-03 downloaded-trail management surface', () => {
     document.body.innerHTML = markup;
     expect(document.querySelector('.od-kicker').textContent).toBe('Mappa offline del sentiero');
     expect(document.querySelector('.od-state').textContent).toBe('Aggiornamento disponibile');
-    expect(document.querySelector('[data-action="update"]').textContent).toBe('Accedi per aggiornare');
+    expect(document.querySelector('[data-action="update"]').textContent).toBe('Aggiorna');
     expect(document.querySelector('a[href^="/offline/trail.html"]').textContent).toBe('Apri mappa');
     expect(document.querySelector('.od-meta').textContent).toContain('Pacchetto old');
     expect(document.querySelector('.od-owner').textContent).toBe('Account conservato su questo dispositivo');

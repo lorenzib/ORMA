@@ -3188,9 +3188,13 @@
   // Arriving from a modal-less page that asked for login? Open it now.
   // (`?view=login` is the design-handoff spelling; `?login=1` predates it.)
   const arrivalParams = new URLSearchParams(window.location.search);
-  if(arrivalParams.get('login') === '1' || arrivalParams.get('view') === 'login'){
+  // `?view=signup` opens it on the sign-up form (a guest's walk offers this).
+  const arrivalView = arrivalParams.get('view');
+  if(arrivalParams.get('login') === '1' || arrivalView === 'login' || arrivalView === 'signup'){
     const openRequestedLogin = () => {
-      if(!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser)) openModal();
+      if(window.DoloPawsAuth && window.DoloPawsAuth.currentUser) return;
+      if(arrivalView === 'signup') setMode('signup');
+      openModal();
     };
     if(window.DoloPawsAuthReady) openRequestedLogin();
     else window.addEventListener('dolopaws-auth-ready', openRequestedLogin, { once: true });
@@ -4009,13 +4013,16 @@ ${points}
     return salt;
   }
 
+  // A guest can save a map too (audit finding 12). Its marker names this
+  // phone's guest, not a person, so a later sign-in sees "on this phone".
+  const GUEST_OWNER = 'guest';
   async function ownerMarkerFor(user){
-    if(!(user && user.uid)) throw new Error(tr('offlinePanel.error.login', 'Log in to download this offline map.'));
+    const owner = user && user.uid ? user.uid : GUEST_OWNER;
     if(!(window.crypto && window.crypto.subtle && window.crypto.getRandomValues)){
       throw new Error(tr('offlinePanel.error.ownerMetadata', 'This browser cannot create private offline ownership metadata.'));
     }
     const input = new TextEncoder().encode(
-      `dolopaws-owner-v1:${deviceOwnerSalt()}:${user.uid}`
+      `dolopaws-owner-v1:${deviceOwnerSalt()}:${owner}`
     );
     return `v1:${await sha256(input)}`;
   }
@@ -4125,6 +4132,7 @@ ${points}
 
   async function ownershipState(metadata, user){
     if(!(metadata && metadata.ownerMarker)) return 'legacy-owner-unknown';
+    if(metadata.ownerMarker === await ownerMarkerFor(null)) return 'this-phone-guest';
     if(!(user && user.uid)) return 'signed-out-owner-retained';
     return metadata.ownerMarker === await ownerMarkerFor(user)
       ? 'current-account'
@@ -4136,6 +4144,7 @@ ${points}
       'current-account': tx('downloaded by this account'),
       'another-account': tx('downloaded by another account on this device'),
       'signed-out-owner-retained': tx('downloaded account retained on this device'),
+      'this-phone-guest': tx('downloaded on this phone'),
       'legacy-owner-unknown': tx('download owner not recorded'),
     };
     return labels[state] || labels['legacy-owner-unknown'];
@@ -4650,10 +4659,6 @@ ${points}
         : '';
     }
 
-    function signedIn(){
-      return !!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser);
-    }
-
     async function refresh(options){
       const failureMessage = options && options.failureMessage;
       const removed = options && options.removed;
@@ -4676,11 +4681,9 @@ ${points}
         inspection.state === 'stale'
       ) && !updateAvailable && !failureMessage;
       if(failureMessage){
-        downloadButton.textContent = signedIn()
-          ? (manifest
-            ? tr('offlinePanel.action.retryUpdate', 'Retry update')
-            : tr('offlinePanel.action.retryDownload', 'Retry download'))
-          : tr('offlinePanel.action.loginRetry', 'Log in to retry');
+        downloadButton.textContent = manifest
+          ? tr('offlinePanel.action.retryUpdate', 'Retry update')
+          : tr('offlinePanel.action.retryDownload', 'Retry download');
         setStatus(
           `${failureMessage} ${
             manifest
@@ -4690,25 +4693,19 @@ ${points}
           'failed'
         );
       }else if(removed){
-        downloadButton.textContent = signedIn()
-          ? tr('offlinePanel.action.downloadAgain', 'Download again')
-          : tr('offlinePanel.action.loginDownload', 'Log in to download');
+        downloadButton.textContent = tr('offlinePanel.action.downloadAgain', 'Download again');
         setStatus(tr('offlinePanel.removed', 'Removed from this device. No offline package remains.'), 'removed');
       }else if(inspection.state === 'failed'){
-        downloadButton.textContent = signedIn()
-          ? tr('downloads.action.repair', 'Repair download')
-          : tr('downloads.action.loginRepair', 'Log in to repair');
+        downloadButton.textContent = tr('downloads.action.repair', 'Repair download');
         setStatus(
           `${inspection.message || tr('offlinePanel.failed.verification', 'The stored package failed verification.')} ` +
           tr('offlinePanel.failed.recovery', 'It is not ready offline. Repair or remove it.'),
           'failed'
         );
       }else if(inspection.state === 'incomplete'){
-        downloadButton.textContent = signedIn()
-          ? (manifest
-            ? tr('downloads.action.restartUpdate', 'Restart update')
-            : tr('downloads.action.restartDownload', 'Restart download'))
-          : tr('offlinePanel.action.loginRetry', 'Log in to retry');
+        downloadButton.textContent = manifest
+          ? tr('downloads.action.restartUpdate', 'Restart update')
+          : tr('downloads.action.restartDownload', 'Restart download');
         setStatus(
           `${manifest
             ? tr('offlinePanel.interrupted.update', 'A previous update was interrupted.')
@@ -4720,9 +4717,7 @@ ${points}
           'incomplete'
         );
       }else if(updateAvailable){
-        downloadButton.textContent = signedIn()
-          ? tr('offlinePanel.action.update', 'Update offline map')
-          : tr('downloads.action.loginUpdate', 'Log in to update');
+        downloadButton.textContent = tr('offlinePanel.action.update', 'Update offline map');
         setStatus(
           tr('offlinePanel.updateAvailable', 'Update available · current package {size} · downloaded {date} · {owner}. Your existing package remains usable offline.', {
             size:formatBytes(manifest.packageBytes),
@@ -4750,27 +4745,17 @@ ${points}
           }),
           'ready'
         );
-      }else if(signedIn()){
+      }else{
+        // No account needed: a guest saves the map to this phone too.
         setStatus(
           `${tr('offlinePanel.notDownloaded.signedIn', 'Offline map not downloaded.')}${sameRouteNote(available)}`,
           'not-downloaded'
         );
         downloadButton.textContent = tr('offlinePanel.action.download', 'Download offline map');
-      }else{
-        setStatus(
-          `${tr('offlinePanel.notDownloaded.signedOut', 'Offline map not downloaded.')}${sameRouteNote(available)}`,
-          'not-downloaded'
-        );
-        downloadButton.textContent = tr('offlinePanel.action.loginDownload', 'Log in to download');
       }
     }
 
     async function download(){
-      if(!signedIn()){
-        if(window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('download');
-        else if(window.DoloPawsAuthUI) window.DoloPawsAuthUI.openLogin();
-        return;
-      }
       downloadButton.disabled = true;
       setStatus(tr('offlinePanel.download.preparing', 'Preparing a verified offline download…'), 'downloading');
       let failureMessage = null;
@@ -4782,7 +4767,7 @@ ${points}
               current, total, resource:resource.label || resource.url,
             }), 'downloading');
           },
-          window.DoloPawsAuth.currentUser
+          window.DoloPawsAuth && window.DoloPawsAuth.currentUser
         );
         setStatus(
           tr('offlinePanel.download.verified', 'Verified {count} required resources.', {
@@ -4807,11 +4792,9 @@ ${points}
       await refresh({ removed: true });
     });
 
+    // Labels and the owner line follow the account; downloading needs none.
     function authChanged(){
       refresh();
-      if(signedIn() && window.DoloPawsTrailAction && window.DoloPawsTrailAction.consume('download')){
-        download();
-      }
     }
     if(window.DoloPawsAuth) window.DoloPawsAuth.onChange(authChanged);
     else window.addEventListener('dolopaws-auth-ready', () => window.DoloPawsAuth.onChange(authChanged), { once: true });
@@ -11194,7 +11177,42 @@ window.DoloPawsTrailRoutingCoverage=Object.freeze({"schemaVersion":1,"maxWalking
     return Object.assign({}, entry, { updatedAt: finite(now) || 0 });
   }
 
+  // A guest can record a walk before having an account. It is kept on this
+  // phone under the guest key; the first account to sign in here takes it
+  // into its own journal, and the journal page then sends it up as new.
+  var GUEST_ID = 'guest';
+  function readList(storage, key){
+    try {
+      var list = JSON.parse(storage.getItem(key) || '[]');
+      return Array.isArray(list) ? list : [];
+    } catch(e){ return []; }
+  }
+  function adoptGuestWalks(storage, uid){
+    if(!storage || !uid || uid === GUEST_ID) return 0;
+    try {
+      var guestKey = 'dolopaws-journal-' + GUEST_ID;
+      var guestDraft = 'dolopaws-walk-draft-' + GUEST_ID;
+      var memberDraft = 'dolopaws-walk-draft-' + uid;
+      var draft = storage.getItem(guestDraft);
+      if(draft && !storage.getItem(memberDraft)) storage.setItem(memberDraft, draft);
+      if(draft) storage.removeItem(guestDraft);
+      var guest = readList(storage, guestKey);
+      if(!guest.length){ storage.removeItem(guestKey); return 0; }
+      var key = 'dolopaws-journal-' + uid;
+      var own = readList(storage, key);
+      var known = {};
+      own.forEach(function(entry){ if(entry && entry.id) known[entry.id] = true; });
+      var added = guest.filter(function(entry){ return entry && entry.id && !known[entry.id]; });
+      var merged = added.concat(own).sort(function(a, b){ return new Date(b.date) - new Date(a.date); });
+      storage.setItem(key, JSON.stringify(merged.slice(0, MAX_ENTRIES)));
+      storage.removeItem(guestKey);
+      return added.length;
+    } catch(e){ return 0; }
+  }
+
   var api = {
+    GUEST_ID: GUEST_ID,
+    adoptGuestWalks: adoptGuestWalks,
     MAX_ENTRIES: MAX_ENTRIES,
     MAX_TRACK_CHARS: MAX_TRACK_CHARS,
     MAX_PHOTO_CHARS: MAX_PHOTO_CHARS,

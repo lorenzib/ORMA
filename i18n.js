@@ -1452,9 +1452,9 @@
     'downloads.device': 'This device',
     'downloads.title': 'Downloaded trails',
     'downloads.subtitle': 'Open, update, or remove offline trail maps stored in this browser.',
-    'downloads.signedOut.before': 'You are signed out. Existing maps remain available on this device, but you must',
-    'downloads.signedOut.login': 'log in',
-    'downloads.signedOut.after': 'before downloading an update.',
+    'downloads.signedOut.before': 'Maps save to this phone without an account.',
+    'downloads.signedOut.login': 'Log in',
+    'downloads.signedOut.after': 'to keep your walks in a journal too.',
     'downloads.loading': 'Checking this device for downloaded trails…',
     'downloads.empty.title': 'No downloaded trails on this device',
     'downloads.empty.copy': 'Open a supported trail while online and choose its offline download option.',
@@ -1490,6 +1490,7 @@
     'downloads.owner.current-account': 'Downloaded by this account',
     'downloads.owner.another-account': 'Downloaded by another account on this device',
     'downloads.owner.signed-out-owner-retained': 'Downloaded account retained on this device',
+    'downloads.owner.this-phone-guest': 'Downloaded on this phone',
     'downloads.owner.legacy-owner-unknown': 'Download owner not recorded',
     'downloads.remove.confirm': 'Remove this offline map from this device?',
     'downloads.remove.keep': 'Keep map',
@@ -2040,9 +2041,9 @@
     'page.walk.startWalk': 'Start recording',
     'page.walk.drawRoute': 'Draw a route',
     'page.walk.finishSave': 'Finish &amp; save',
-    'page.walk.recordAWalk': 'Record a walk',
-    'page.walk.walksAreSavedToYour': 'Walks are saved to your journal, so recording needs your account. Log in and press start, any walk, anywhere, not just catalogued trails.',
-    'page.walk.signInOnTheHomepage': 'Log in',
+    'page.walk.savedOnThisPhone': 'Walk saved on this phone',
+    'page.walk.keepItInYourJournal': 'Keep it in your journal, with photos and who came along, on any phone. Create a free account and this walk moves in.',
+    'page.walk.createAFreeAccount': 'Create a free account',
     'page.walk.notNow': 'Not now',
     // Shared footer, translated by its English text (see translateFooter).
     'footer.blurb': 'The personalised trail guide for dogs and their humans: what each walk asks of your dog, so you can choose well.',
@@ -3533,9 +3534,9 @@
     'downloads.device': 'Questo dispositivo',
     'downloads.title': 'Sentieri scaricati',
     'downloads.subtitle': 'Apri, aggiorna o rimuovi le mappe offline salvate in questo browser.',
-    'downloads.signedOut.before': 'Hai effettuato il logout. Le mappe esistenti restano disponibili su questo dispositivo, ma devi',
-    'downloads.signedOut.login': 'accedere',
-    'downloads.signedOut.after': 'prima di scaricare un aggiornamento.',
+    'downloads.signedOut.before': 'Le mappe si salvano su questo telefono anche senza account.',
+    'downloads.signedOut.login': 'Accedi',
+    'downloads.signedOut.after': 'per tenere anche le tue passeggiate in un diario.',
     'downloads.loading': 'Controllo dei sentieri scaricati su questo dispositivo…',
     'downloads.empty.title': 'Nessun sentiero scaricato su questo dispositivo',
     'downloads.empty.copy': 'Apri online un sentiero supportato e scegli l’opzione per scaricarlo offline.',
@@ -3571,6 +3572,7 @@
     'downloads.owner.current-account': 'Scaricata da questo account',
     'downloads.owner.another-account': 'Scaricata da un altro account su questo dispositivo',
     'downloads.owner.signed-out-owner-retained': 'Account del download conservato su questo dispositivo',
+    'downloads.owner.this-phone-guest': 'Scaricata su questo telefono',
     'downloads.owner.legacy-owner-unknown': 'Proprietario del download non registrato',
     'downloads.remove.confirm': 'Rimuovere questa mappa offline dal dispositivo?',
     'downloads.remove.keep': 'Mantieni mappa',
@@ -4121,9 +4123,9 @@
     'page.walk.startWalk': 'Inizia a registrare',
     'page.walk.drawRoute': 'Disegna un percorso',
     'page.walk.finishSave': 'Termina e salva',
-    'page.walk.recordAWalk': 'Registra una passeggiata',
-    'page.walk.walksAreSavedToYour': 'Le passeggiate vengono salvate nel tuo diario, quindi per registrarle serve un account. Accedi e premi avvio: qualsiasi passeggiata, ovunque, non solo i sentieri in catalogo.',
-    'page.walk.signInOnTheHomepage': 'Accedi',
+    'page.walk.savedOnThisPhone': 'Passeggiata salvata su questo telefono',
+    'page.walk.keepItInYourJournal': 'Tienila nel tuo diario, con foto e compagni di passeggiata, su qualsiasi telefono. Crea un account gratuito e la passeggiata ti segue.',
+    'page.walk.createAFreeAccount': 'Crea un account gratuito',
     'page.walk.notNow': 'Non ora',
     // Shared footer, translated by its English text (see translateFooter).
     'footer.blurb': 'La guida ai sentieri personalizzata per i cani e i loro umani: cosa chiede ogni percorso al tuo cane, per scegliere bene.',
@@ -4217,7 +4219,7 @@
     const base = (here ? here.replace(/[^/]*$/, '') : '')
       .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
       .replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261201-52"><\/script>');
+    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261201-53"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
 
