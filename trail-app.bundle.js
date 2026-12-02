@@ -1682,6 +1682,8 @@
     switch: '#D6A038',
     toilets: '#5B7A99',
     verified: '#2C5C34',
+    shield: '#2C5C34',
+    settings: '#2E4034',
     imported: '#28736B',
     new: '#8A5A16',
     heat: '#9C3A25',
@@ -1821,6 +1823,13 @@
     heat: `
       <path d="M10 5a2 2 0 0 1 4 0v8.2a4 4 0 1 1-4 0z"></path>
       <path d="M12 9v6"></path>
+    `,
+    shield: `
+      <path d="M12 3.5 19 6.5v5c0 4.4-3 7.9-7 9.5-4-1.6-7-5.1-7-9.5v-5z"></path>
+    `,
+    settings: `
+      <circle cx="12" cy="12" r="3"></circle>
+      <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path>
     `,
     warning: `
       <path d="M12 4 20 19H4z"></path>
@@ -1992,7 +2001,8 @@
 
     const color = normalizeColor(options.color || getCategoryColor(normalizedKey), normalizedKey);
     const stroke = badge ? '#ffffff' : color;
-    const strokeWidth = badge ? 1.8 : 1.9;
+    // One stroke weight across the site (21 Nov review): 1.8.
+    const strokeWidth = 1.8;
     const background = badge ? `<circle cx="12" cy="12" r="9" fill="${color}" stroke="#ffffff" stroke-width="1.5"></circle>` : '';
     return `<svg xmlns="http://www.w3.org/2000/svg" class="dp-icon-svg dp-icon-svg--${escapeHtml(mode)}" viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" aria-hidden="true">
       ${background}
@@ -2024,7 +2034,8 @@
     verified: { icon: 'verified' },
     imported: { icon: 'imported' },
     new: { icon: 'new' },
-    'low-risk': { icon: 'verified' },
+    // The tick means "Verified by ORMA"; Low risk gets its own shield.
+    'low-risk': { icon: 'shield' },
     moderate: { icon: 'warning' },
     caution: { icon: 'warning' },
     'heat-low': { icon: 'heat' },
