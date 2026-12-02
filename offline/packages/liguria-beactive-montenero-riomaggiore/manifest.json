@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-beactive-montenero-riomaggiore",
   "name": "Montenero sanctuary to Riomaggiore",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T22:50:15.197Z",
+  "version": "2026.12.02-beta.2",
+  "generatedAt": "2026-12-02T13:41:02.296Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 499327,
@@ -217,7 +217,7 @@
       "label": "Montenero sanctuary to Riomaggiore routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 112552,
-      "sha256": "0fc2ddf5d4b11fdeac529c2867d6a4db3ce374ce5932e522d3ebc4adf0dc2b96"
+      "sha256": "017397d9bb29350fc65053999743366b6758dd68a6589d8f8766de7bb8321895"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Montenero sanctuary to Riomaggiore safety information",
       "url": "safety.json",
       "bytes": 2593,
-      "sha256": "b0332f80f58047e896bcb3379340d1a1d2f40ec48fc0366f4d89fb64ceaa3599"
+      "sha256": "e6cf6c4c570513c4e361a8c90596b8198a685f7492cefd6ea8f85a138f92b384"
     }
   ]
 }
