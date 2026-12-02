@@ -1234,6 +1234,14 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-10-23T12:00:00.000Z"
     },
+    "osm-12371689": {
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425452",
+      "publisher": "Autonome Provinz Bozen (hiking-trail register)",
+      "name": "Kirchensteig",
+      "quote": "Kirchensteig — register line routes-hikingtrails.11425452",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T23:00:00.000Z"
+    },
     "osm-12736753": {
       "url": "https://www.bzgeisacktal.it/de/Rundweg_Albeins-Klerant-Milland-Albeins",
       "publisher": "Bezirksgemeinschaft Eisacktal (district community, public body)",

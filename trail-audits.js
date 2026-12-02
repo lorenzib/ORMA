@@ -16568,6 +16568,174 @@
         }
       ]
     },
+    'osm-12371689': {
+      // Hand verification, 3 December 2026 (owner, 3 Dec: build it as a loop of about 1.5 km). The province trail register's
+      // 'Kirchensteig' (routes-hikingtrails.11425452, 1.38 km) is drawn on OSM, with the 150 m between its two ends joined
+      // through the village. Figures measured by ORMA (no authority publishes them). Dogs: Tramin dog regulation Art. 4 and 8,
+      // as for the Kastelaz Promenade next to it. No Natura 2000 site, park or biotope on the line.
+      "path": [[46.341548,11.240128],[46.341358,11.239827],[46.341258,11.239734],[46.341357,11.239705],[46.341443,11.239697],[46.341473,11.239681],[46.341493,11.239642],[46.34152,11.239552],[46.341507,11.239257],[46.341483,11.239082],[46.34152,11.238985],[46.341574,11.238873],[46.341641,11.23874],[46.341666,11.238766],[46.341755,11.238853],[46.341943,11.239034],[46.342042,11.239112],[46.342154,11.239201],[46.342216,11.239253],[46.342246,11.239308],[46.342271,11.239376],[46.342293,11.239425],[46.342464,11.239612],[46.342544,11.239725],[46.342624,11.23984],[46.342648,11.23986],[46.34268,11.239872],[46.34272,11.23988],[46.342933,11.239725],[46.342999,11.239639],[46.343036,11.239619],[46.343074,11.239602],[46.343272,11.239571],[46.34328,11.239543],[46.343251,11.239463],[46.343282,11.239445],[46.343521,11.239937],[46.3436,11.240083],[46.343639,11.240156],[46.343727,11.240299],[46.343778,11.240365],[46.343819,11.240402],[46.343871,11.240436],[46.343919,11.24046],[46.343954,11.240476],[46.343991,11.240486],[46.344014,11.240488],[46.344086,11.240494],[46.344258,11.240507],[46.344362,11.240511],[46.344399,11.240512],[46.344398,11.240534],[46.344289,11.240867],[46.344245,11.241053],[46.344279,11.241005],[46.344308,11.240977],[46.344349,11.241022],[46.34438,11.241086],[46.344398,11.241124],[46.344416,11.241153],[46.344477,11.241289],[46.344574,11.241477],[46.344618,11.241583],[46.344684,11.241669],[46.344726,11.241725],[46.344778,11.241761],[46.344892,11.241847],[46.344899,11.241826],[46.344902,11.241795],[46.344894,11.241751],[46.344895,11.241719],[46.344904,11.241718],[46.344915,11.241743],[46.344937,11.241804],[46.344954,11.241855],[46.344971,11.241884],[46.344997,11.241899],[46.345027,11.241908],[46.345063,11.241909],[46.345096,11.241902],[46.345131,11.24189],[46.345168,11.241873],[46.345215,11.241845],[46.345271,11.241688],[46.345285,11.241678],[46.345462,11.24173],[46.345285,11.241678],[46.345271,11.241688],[46.345215,11.241845],[46.345168,11.241873],[46.345131,11.24189],[46.345096,11.241902],[46.345063,11.241909],[46.345027,11.241908],[46.344997,11.241899],[46.344971,11.241884],[46.344954,11.241855],[46.344937,11.241804],[46.344915,11.241743],[46.344904,11.241718],[46.344895,11.241719],[46.344894,11.241751],[46.344902,11.241795],[46.344899,11.241826],[46.344892,11.241847],[46.344778,11.241761],[46.344726,11.241725],[46.344684,11.241669],[46.344618,11.241583],[46.344574,11.241477],[46.344477,11.241289],[46.344416,11.241153],[46.344398,11.241124],[46.34438,11.241086],[46.344349,11.241022],[46.344308,11.240977],[46.344279,11.241005],[46.344245,11.241053],[46.344199,11.241116],[46.344169,11.241115],[46.344161,11.241114],[46.344017,11.241374],[46.343934,11.241573],[46.343807,11.241918],[46.343734,11.242185],[46.343675,11.242465],[46.34359,11.24271],[46.34358,11.24283],[46.343606,11.243051],[46.343617,11.243111],[46.343628,11.243173],[46.343572,11.243205],[46.34354,11.24321],[46.343452,11.243183],[46.34338,11.243133],[46.343309,11.243068],[46.34304,11.243124],[46.343024,11.243126],[46.342984,11.243129],[46.342931,11.243133],[46.342905,11.243135],[46.34287,11.243137],[46.342839,11.24314],[46.342827,11.243169],[46.342671,11.243056],[46.342622,11.242995],[46.342563,11.242889],[46.342474,11.242694],[46.342416,11.242411],[46.342296,11.241899],[46.342239,11.241748],[46.342198,11.241641],[46.342151,11.241549],[46.342077,11.24136],[46.341849,11.240914],[46.341824,11.240848],[46.341788,11.240745],[46.341663,11.240431],[46.341647,11.240383],[46.341548,11.240128]],
+      "lat": 46.341548,
+      "lng": 11.240128,
+      "distance": 1.5,
+      "elevation": 86,
+      "hours": "0.5–0.75",
+      "elevationProfile": [{"km":0,"elev":289},{"km":0.1,"elev":296},{"km":0.2,"elev":302},{"km":0.3,"elev":324},{"km":0.4,"elev":345},{"km":0.5,"elev":347},{"km":0.6,"elev":339},{"km":0.7,"elev":322},{"km":0.8,"elev":319},{"km":0.9,"elev":328},{"km":1,"elev":335},{"km":1.1,"elev":310},{"km":1.2,"elev":289},{"km":1.3,"elev":281},{"km":1.4,"elev":282},{"km":1.5,"elev":286}],
+      "routeShape": "lollipop",
+      "routeShapeNote": "The province register's Kirchensteig line goes up from the village by one branch of the path and steps and comes down by another, sharing the stretch to the St. Jakob lane; it ends 150 m from where it starts, at the Rathausplatz, so ORMA joins the two ends through the village lanes.",
+      "shadeCoverage": 10,
+      "heatRisk": "high",
+      "exposure": false,
+      "surfaceHazards": [
+        "Steep stone steps on both branches of the Kirchensteig",
+        "About 580 m on village lanes, 200 m of them asphalt on the St. Jakob lane where cars pass"
+      ],
+      "routeNumberSource": {
+        "provider": "Autonome Provinz Bozen, hiking-trail register",
+        "name": "Kirchensteig",
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425452"
+      },
+      "desc": "A short loop of about 1.5 km on Tramin's old church path: from the Rathausplatz up the Kirchensteig, a stepped path between vineyards and old walls, to the St. Jakob lane above the village, and back down by the other branch of the steps past the parish church and its tall Gothic spire. About 86 m of up and down in about 40 minutes, as measured by ORMA (no official figure).\n\nTramin's dog regulation requires a lead of at most 1.5 m on all public ground, inside and outside the village, and owners must carry a muzzle. Dogs are not allowed on farmed land during the growing season, so keep your dog out of the vineyards.",
+      "tips": "Keep your dog on a short lead (1.5 m at most) and carry a muzzle, as Tramin requires, and keep it out of the vineyards. The steps are steep and uneven in places, so take them slowly with an older dog. There is little shade on this sunny slope, so avoid summer middays. Fountains are mapped on the route at the start, by the church and back in the village.",
+      "imageIcon": "images/trails/osm-12371666-tramin-spire.jpg",
+      "heroImage": "images/trails/osm-12371666-tramin-spire.jpg",
+      "imageCredit": "Tramin parish church and the Etsch valley",
+      "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Quiricus_Julitta_Tramin_2021.jpg",
+      "imageCreator": "Plentn",
+      "imageLicence": "CC BY-SA 4.0",
+      "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageCreditText": "Tramin parish church and the Etsch valley by Plentn",
+      "imageAlt": "The tall Gothic spire of Tramin parish church above red roofs, with the Etsch valley floor and the mountains across the valley behind",
+      "imageSourceType": "licensed-source",
+      "routeNumberGuidance": {
+        "mode": "landmarks",
+        "start": "Start at the Rathausplatz in the centre of Tramin, where the loop begins and ends.",
+        "status": "Signposted as the Kirchensteig, without a number, in the province trail register.",
+        "sequence": "From the Rathausplatz take the Kirchensteig path and steps up to the St. Jakob lane and follow the lane a short way up; turn back down by the other branch of the Kirchensteig, its footpath and steps, into Sankt Julitta Gasse past the parish church, then along Hans-Feur-Straße back to the Rathausplatz.",
+        "switches": "The two branches of the Kirchensteig share the short stretch below the St. Jakob lane; at its foot keep to the branch you did not come up by.",
+        "establishedBy": {
+          "start": "orma-record",
+          "status": "route-relations",
+          "sequence": "route-relations",
+          "switches": "route-relations"
+        },
+        "sources": [
+          {
+            "label": "South Tyrol trail register, Kirchensteig (Open Data Hub)",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425452",
+            "authority": "Autonome Provinz Bozen",
+            "accessedAt": "2026-12-03T00:00:00.000Z",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      "waterSources": [
+        {
+          "km": 0.6,
+          "lat": 46.3442182,
+          "lng": 11.2410776,
+          "osmId": "node/5530105313",
+          "label": "Drinking water (OSM-verified location)"
+        },
+        {
+          "km": 1.1,
+          "lat": 46.343847,
+          "lng": 11.242018,
+          "osmId": "node/9855080620",
+          "label": "Drinking water (OSM-verified location)"
+        },
+        {
+          "km": 0.1,
+          "lat": 46.3414141,
+          "lng": 11.2397129,
+          "osmId": "node/330498194",
+          "label": "Drinking water (OSM-verified location)"
+        },
+        {
+          "km": 1.4,
+          "lat": 46.342002,
+          "lng": 11.241417,
+          "osmId": "node/9855080317",
+          "label": "Drinking water (OSM-verified location)"
+        }
+      ],
+      "startPoint": {
+        "lat": 46.341548,
+        "lng": 11.240128,
+        "label": "Start here — Rathausplatz, Tramin village centre (on the route)"
+      },
+      "curated": true,
+      "tier": "route-audited",
+      "reviewedAt": "2026-12-03",
+      "reviewedBy": "ORMA route audit",
+      "routeAudit": {
+        "photo": "Commons, Plentn, CC BY-SA 4.0: the Tramin parish spire, 7 m from the line (the same photo as the Kastelaz Promenade; no other photo was taken on this loop).",
+        "route": "The province register's Kirchensteig (routes-hikingtrails.11425452, 1.38 km) is drawn on 24 OSM ways: 99% of the register line lies on the drawn line and all of the drawn line on it; ORMA adds the 150 m through the village between its two ends.",
+        "routeNumbers": "The register names the Kirchensteig without a number.",
+        "mapPoints": "Start and finish at the Rathausplatz; fountains on the route at km 0.1, 0.6, 1.1 and 1.4.",
+        "elevation": "No official figure. Measured by ORMA from the map: 1.53 km, about 86 m up and down between 282 and 346 m, 39 min by DIN 33466 (25 m EU-DEM heights)."
+      },
+      "graduation": {
+        "status": "verified",
+        "required": [
+          "photo",
+          "route",
+          "routeNumbers",
+          "mapPoints",
+          "elevation",
+          "water",
+          "heat",
+          "exposure",
+          "livestock",
+          "surfaceHazards",
+          "access"
+        ],
+        "completed": [
+          "photo",
+          "route",
+          "routeNumbers",
+          "mapPoints",
+          "elevation",
+          "water",
+          "heat",
+          "exposure",
+          "livestock",
+          "surfaceHazards",
+          "access"
+        ],
+        "blockers": {}
+      },
+      "verified": {
+        "categories": [
+          "water",
+          "heat",
+          "exposure",
+          "livestock",
+          "surfaceHazards",
+          "access"
+        ],
+        "sources": [
+          "Autonome Provinz Bozen, hiking-trail register (Open Data Hub): 'Kirchensteig', line routes-hikingtrails.11425452, 1,378 m; 99% of it within the drawn line",
+          "Gemeinde Tramin, Gemeindeverordnung über die Haltung und Führung von Hunden (GR 7/2010): Art. 4 (lead on all public ground, at most 1.5 m; muzzle carried), Art. 8 (no dogs on farmed land in the growing season), Art. 12 (applies outside built-up areas)",
+          "Tramin landscape plan (newPlan PPC-21098): no biotope or natural monument on the line and no dog rule; no Natura 2000 site on the line (EEA)",
+          "OpenStreetMap: road classes, surfaces, steps, vineyards and water along the line"
+        ],
+        "date": "2026-12-03"
+      },
+      "sourceLinks": [
+        {
+          "label": "South Tyrol trail register, Kirchensteig (Open Data Hub)",
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425452"
+        },
+        {
+          "label": "Gemeinde Tramin, dog regulation",
+          "url": "https://www.gemeinde.tramin.bz.it/de/Verwaltung/Dokumente/Haltung_und_Fuehrung_von_Hunden"
+        },
+        {
+          "label": "OpenStreetMap relation 12371689",
+          "url": "https://www.openstreetmap.org/relation/12371689"
+        }
+      ]
+    },
     'osm-123162': {
       // Hand audit 23 October 2026: route, waymarks and figures from the official Planetenweg description (suedtirol.info / Eggental
       // Tourismus, LTS 'Planetenweg in Gummer'; Max Valier observatory); the line matches the province trail register's 'Planetenweg'
