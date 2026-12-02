@@ -2916,6 +2916,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "valle-po-alpetto-bule-loop": {
+      "hours": 4.9,
+      "noSunShare": 0.05,
+      "points": 20
+    },
     "valley-view": {
       "hours": 5,
       "noSunShare": 0,

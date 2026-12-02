@@ -7899,6 +7899,23 @@
       }
     },
     {
+      "id": "piedmont-tino-aime-carboneri-frais",
+      "approvedReviewId": "commons-piedmont-tino-aime-carboneri-frais-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-chiomonte-case-la-croce.jpg",
+        "heroImage": "images/trails/piedmont-chiomonte-case-la-croce.jpg",
+        "imageAlt": "Old stone houses with wooden shutters and a pink-walled house above a green spring meadow, with larches behind them under a deep blue sky",
+        "imageCredit": "The hamlet of La Croce, on the walk",
+        "imageCreditText": "The hamlet of La Croce, on the walk by Martj9",
+        "imageCreator": "Martj9",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Case_La_Croce_-_Chiomonte.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "piedmont-tino-aime-gravere-losa",
       "approvedReviewId": "commons-piedmont-tino-aime-gravere-losa-on-route",
       "approvedAt": "2026-12-01T21:00:00.000Z",
@@ -7912,6 +7929,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Case_Carboneri_-_Gravere.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "piedmont-tino-aime-gravere-losa-direct",
+      "approvedReviewId": "commons-piedmont-tino-aime-gravere-losa-direct-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-gravere-case-moranda.jpg",
+        "heroImage": "images/trails/piedmont-gravere-case-moranda.jpg",
+        "imageAlt": "The roofless stone walls of an old house among young trees in a sunlit summer wood, with a small brown sign reading Case Moranda on a post",
+        "imageCredit": "The ruined Case Moranda, in the woods on the walk",
+        "imageCreditText": "The ruined Case Moranda, in the woods on the walk by Martj9",
+        "imageCreator": "Martj9",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Case_Moranda_-_Gravere.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -10343,6 +10377,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Baudinet.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valle-po-alpetto-bule-loop",
+      "approvedReviewId": "commons-valle-po-alpetto-bule-loop-on-route",
+      "approvedAt": "2026-12-02T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-po-alpetto-bule-loop.jpg",
+        "heroImage": "images/trails/valle-po-alpetto-bule-loop.jpg",
+        "imageAlt": "A still mountain lake with grassy banks and boulders reflects rocky slopes streaked with the last patches of snow under a blue sky with white clouds",
+        "imageCredit": "The Lago dell’Alpetto in early summer, by the Rifugio Alpetto on the walk",
+        "imageCreditText": "The Lago dell’Alpetto in early summer, by the Rifugio Alpetto on the walk by Elena cischino",
+        "imageCreator": "Elena cischino",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Il_lago_dell'Alpetto_e_l'ultima_neve.jpg",
         "imageSourceType": "licensed-source"
       }
     },
