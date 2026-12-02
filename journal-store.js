@@ -280,7 +280,42 @@
     return Object.assign({}, entry, { updatedAt: finite(now) || 0 });
   }
 
+  // A guest can record a walk before having an account. It is kept on this
+  // phone under the guest key; the first account to sign in here takes it
+  // into its own journal, and the journal page then sends it up as new.
+  var GUEST_ID = 'guest';
+  function readList(storage, key){
+    try {
+      var list = JSON.parse(storage.getItem(key) || '[]');
+      return Array.isArray(list) ? list : [];
+    } catch(e){ return []; }
+  }
+  function adoptGuestWalks(storage, uid){
+    if(!storage || !uid || uid === GUEST_ID) return 0;
+    try {
+      var guestKey = 'dolopaws-journal-' + GUEST_ID;
+      var guestDraft = 'dolopaws-walk-draft-' + GUEST_ID;
+      var memberDraft = 'dolopaws-walk-draft-' + uid;
+      var draft = storage.getItem(guestDraft);
+      if(draft && !storage.getItem(memberDraft)) storage.setItem(memberDraft, draft);
+      if(draft) storage.removeItem(guestDraft);
+      var guest = readList(storage, guestKey);
+      if(!guest.length){ storage.removeItem(guestKey); return 0; }
+      var key = 'dolopaws-journal-' + uid;
+      var own = readList(storage, key);
+      var known = {};
+      own.forEach(function(entry){ if(entry && entry.id) known[entry.id] = true; });
+      var added = guest.filter(function(entry){ return entry && entry.id && !known[entry.id]; });
+      var merged = added.concat(own).sort(function(a, b){ return new Date(b.date) - new Date(a.date); });
+      storage.setItem(key, JSON.stringify(merged.slice(0, MAX_ENTRIES)));
+      storage.removeItem(guestKey);
+      return added.length;
+    } catch(e){ return 0; }
+  }
+
   var api = {
+    GUEST_ID: GUEST_ID,
+    adoptGuestWalks: adoptGuestWalks,
     MAX_ENTRIES: MAX_ENTRIES,
     MAX_TRACK_CHARS: MAX_TRACK_CHARS,
     MAX_PHOTO_CHARS: MAX_PHOTO_CHARS,

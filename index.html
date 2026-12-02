@@ -83,7 +83,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
       <div class="hp-searchcard">
         <div class="hp-search-row">
           <svg class="hp-search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-          <input id="hpSearch" type="text" placeholder="Search a valley, lake or trail, e.g. Braies, Carezza" data-i18n-ph="hp.search.ph" aria-label="Search trails" data-i18n-aria-label="hp.search.aria" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hpSuggest" autocomplete="off">
+          <input id="hpSearch" type="text" placeholder="Search a valley or trail" data-i18n-ph="hp.search.ph" aria-label="Search trails" data-i18n-aria-label="hp.search.aria" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hpSuggest" autocomplete="off">
           <div class="hp-menuwrap">
             <button type="button" id="hpDogPill" class="hp-dogpill" aria-haspopup="true" aria-expanded="false"><span class="hp-dog-emoji">🐾</span><span id="hpDogLabel" data-i18n="hp.preset.medium.name">Medium dog</span> ▾</button>
             <div class="hp-menu hp-menu-right" id="hpDogMenu" hidden>
@@ -115,7 +115,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
               <button type="button" class="hp-fapply" id="hpFiltersApply" data-i18n="hp.filters.show">Show trails</button>
             </div>
           </div>
-          <button type="button" class="hp-search-btn" id="hpSearchBtn" data-i18n="hp.search.go">Search →</button>
+          <button type="button" class="hp-search-btn" id="hpSearchBtn" data-i18n="hp.search.go">Search</button>
         </div>
         <div class="hp-suggest" id="hpSuggest" role="listbox" aria-label="Trail suggestions" data-i18n-aria-label="hp.search.suggestionsAria" hidden></div>
         <span id="hpSearchStatus" class="sr-only" role="status" aria-live="polite"></span>
@@ -444,7 +444,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
                 <button type="button" class="li-head-option li-sort-option" role="menuitemradio" data-li-sort="today" aria-checked="false" data-i18n="page.index.forToday">For today</button>
               </div>
             </div>
-            <button type="button" id="liViewSaved" class="li-saved-toggle" aria-pressed="false" aria-label="Saved trails" data-i18n-aria-label="mobile.savedTrails"><span class="orma-saved-heart" aria-hidden="true">♥</span><span class="li-saved-word" data-i18n="card.saved">Saved</span><span class="li-saved-count" id="liSavedOnlyCount">0</span></button>
+            <button type="button" id="liViewSaved" class="li-saved-toggle" aria-pressed="false" aria-label="Saved trails" data-i18n-aria-label="mobile.savedTrails"><span class="orma-saved-heart" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 19.6 4.9 12.5a4.2 4.2 0 0 1 6-6l1.1 1.1 1.1-1.1a4.2 4.2 0 0 1 6 6z"/></svg></span><span class="li-saved-word" data-i18n="card.saved">Saved</span><span class="li-saved-count" id="liSavedOnlyCount">0</span></button>
           </div>
         </div>
         <!-- What is narrowing the list, each with its own ×: In season, then
@@ -565,9 +565,9 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
   </div>
 </footer>
 
-<script src="mobile-nav.js?v=20261201-30"></script>
+<script src="mobile-nav.js?v=20261201-53"></script>
 <script src="accessibility-runtime.js?v=20260815-4" defer></script>
-<script src="i18n.js?v=20261201-52"></script>
+<script src="i18n.js?v=20261201-53"></script>
 <script type="module" src="firebase-init.js?v=20261107-1"></script>
 <script src="icon-system.js?v=20260901-1" defer></script>
 <script src="trail-card-visual.js?v=20260902-1" defer></script>
@@ -596,7 +596,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="notifications-feed.js?v=20261023-1" defer></script>
 <script src="regions-config.js?v=20261125-4" defer></script>
 <script src="guest-context.js?v=20261030-1" defer></script>
-<script src="auth-ui.js?v=20261030-1" defer></script>
+<script src="auth-ui.js?v=20261201-53" defer></script>
 <script src="discovery-state.js?v=20261125-4" defer></script>
 <script src="map-runtime.js?v=20261128-12" defer></script>
 <script src="map-style.js?v=20261120-3" defer></script>

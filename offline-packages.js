@@ -9,6 +9,7 @@
     'ahrntal-escursione-rifugio-ponte-di-ghiaccio': "Lake Neves to the Ponte di Ghiaccio hut",
     'ahrntal-sentiero-del-conte-cadipietra': "Count’s path above Steinhaus",
     'ahrntal-sentiero-panoramico-cadipietra': "Steinhaus panoramic path",
+    'albiano-lago-di-santa-colomba': "Up to the Lago di Santa Colomba from Albiano",
     'alleghe-dolomiti-in-miniatura': "Dolomites in Miniature, San Tomaso Agordino",
     'alpe-siusi': "Alpe di Siusi Meadow Loop",
     'alpes-de-haute-provence-canal-de-l-adroit-colmars': "Canal de l’Adroit loop from Colmars",
@@ -50,6 +51,8 @@
     'bern-wimmis-oey-maerzenbecher': "Wimmis to Oey snowdrop walk",
     'bern-zweisimmen-burgenweg': "Zweisimmen castles trail",
     'bormio-da-arnoga-al-rifugio-federico': "Arnoga – Rifugio Federico, Val Viola",
+    'bosentino-madonna-del-feles': "The Madonna del Feles walk in the Parco delle Fratte",
+    'brentonico-cazzano': "Brentonico to Cazzano through the vineyards",
     'brixen-alto-sentiero-di-lazfons': "Latzfons high trail",
     'brixen-da-rio-di-pusteria-al-bunker-di-spinga-escursione-per-famigl': "Mühlbach to Spinges",
     'brixen-escursione-al-rifugio-bressanone': "Fane Alm to the Brixner Hütte",
@@ -231,15 +234,22 @@
     'lesachtal-spazierweg-maria-luggau-gailweg': "Gail river walk, Maria Luggau",
     'lesachtal-tuffbad': "Tuffbad loop, Lesachtal",
     'levico-forte-delle-benne': "Forte delle Benne above Levico Terme",
+    'levico-rio-maggiore': "Along the Rio Maggiore in Levico Terme",
     'levico-strada-dei-pescatori': "The Strada dei Pescatori on Lake Levico",
     'liguria-arenzano-aguetta-lago-tina': "Agueta and the Lago della Tina",
     'liguria-av-colle-di-nava-passo-di-prale': "Colle di Nava to Passo di Prale",
+    'liguria-beactive-antola-casa-del-romano': "Casa del Romano to Monte Antola",
+    'liguria-beactive-biassa-monesteroli': "Biassa to Monesteroli by the great stairway",
+    'liguria-beactive-montenero-riomaggiore': "Montenero sanctuary to Riomaggiore",
+    'liguria-beactive-sestri-punta-manara': "Sestri Levante to Punta Manara",
+    'liguria-beactive-velva-monte-alpe': "Velva sanctuary to Monte Alpe di Maissana",
     'liguria-beigua-foresta-deiva': "The Foresta della Deiva loop",
     'liguria-beigua-piampaludo-monte-rama': "Piampaludo to Monte Rama",
     'liguria-beigua-vara-monte-argentea': "Vara Inferiore to Monte Argentea",
     'liguria-beigua-vara-monte-rama': "Vara Inferiore to Monte Rama",
     'liguria-cinque-terre-manarola-marvede': "Manarola to the Sella del Monte Marvede (path 506)",
     'liguria-cinque-terre-telegrafo-cigoletta': "Colle del Telegrafo to Cigoletta on the Cinque Terre ridge (AV5T)",
+    'liguria-finale-balcone-sul-mare': "Balcone sul Mare above Varigotti",
     'liguria-genova-righi-trensasco': "Righi to Trensasco",
     'liguria-masone-forte-geremia': "Cascata del Serpente and Forte Geremia loop from Masone",
     'liguria-portofino-vetta-paraggi-loop': "Portofino Vetta, Paraggi and Portofino loop",
@@ -248,6 +258,7 @@
     'luesen-panoramaweg': "Panoramaweg, Lüsen",
     'lugnacco-antica-val-di-chy': "Old Val di Chy, Lugnacco",
     'madruzzo-roggia-di-calavino': "The Roggia di Calavino gorge",
+    'malcesine-faigo-san-michele': "Faigo and San Michele above Malcesine",
     'meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof': "Taser Höhenweg to the Haashof, Schenna",
     'meran-da-oberkirn-a-verdins-passando-per-prenn-e-talle-di-sotto': "Oberkirn to Verdins via Prenn and Untertall",
     'meran-escursione-ad-anello-da-scena-sul-sentiero-blosegg': "Bloseggweg loop from Schenna",
@@ -263,6 +274,10 @@
     'meran-sentiero-della-roggia-brandis-a-lana': "Brandis-Waalweg, Lana to the Brandis waterfall",
     'meran-sull-alta-via-di-merano-da-giggelberg-a-unterstell': "Meraner Höhenweg from the Texelbahn to Unterstell",
     'meran-sull-alta-via-di-merano-ovest-ai-masi-storici-del-monte-sole': "Meraner Höhenweg west and the Sonnenberg farms, Partschins",
+    'mezzolombardo-val-del-ri': "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella",
+    'mori-nagia-grom': "The First World War trenches of the Nagià Grom",
+    'nago-monte-corno': "Monte Corno and the Busa dei Capitani above Nago",
+    'nosellari-lago-di-lavarone': "From Nosellari to the Lago di Lavarone",
     'nuvolau': "Passo Giau to Rifugio Nuvolau",
     'osm-10220399': "Martinsweg",
     'osm-1116675': "Familienrundweg",
@@ -390,8 +405,11 @@
     'paganella-passeggiata-del-ciclamino': "Passeggiata del Ciclamino",
     'paganella-sette-passi-sette-ville': "Sette passi per sette Ville",
     'piedmont-san-mauro-superga': "San Mauro Torinese to the Basilica di Superga",
+    'piedmont-tino-aime-carboneri-frais': "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)",
     'piedmont-tino-aime-gravere-losa': "Gravere to Madonna della Losa (Sui passi di Tino Aime, stage 2)",
+    'piedmont-tino-aime-gravere-losa-direct': "Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A)",
     'piedmont-tino-aime-losa-meana': "Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3)",
+    'pomarolo-savignano': "The Pomarolo–Savignano loop",
     'prato-piazza': "Prato Piazza (Plätzwiese)",
     'primiero-anello-di-valpiana': "Anello di Valpiana",
     'primiero-anello-molaren-via-nova-marine': "Anello Molaren - Via Nova - Marine",
@@ -444,6 +462,7 @@
     'talucco-ecomuseo-carbonaie': "Charcoal Kilns Path, Talucco",
     'tenna-anello-del-colle': "The Colle di Tenna loop",
     'tenno-lago-di-tenno-canale': "Lago di Tenno to Canale",
+    'ton-castel-thun': "From Vigo di Ton to Castel Thun",
     'traversella-le-miniere': "The Mines of Traversella",
     'traversella-sentiero-delle-anime': "Sentiero delle Anime, Traversella",
     'tre-cime': "Tre Cime di Lavaredo classic circuit",
@@ -474,7 +493,9 @@
     'trecime-sesto-san-candido': "Sexten – Innichen and back",
     'trecime-villabassa-lanaweg': "Niederdorf – Lanaweg loop",
     'trecime-villabassa-mooskirche': "Niederdorf – Mooskirche",
+    'tremosine-monte-bestone-panorami': "Monte Bestone above Tremosine",
     'trento-cadine-sorasas': "Cadine, the Sorasas and its First World War posts",
+    'tret-cascata-punto-panoramico': "To the Tret waterfall viewpoint",
     'unterengadin-guarda-ardez-hike-between-two-engadin-villages': "Guarda to Ardez",
     'unterengadin-s-charl-alp-sesvenna-return': "S-charl to Alp Sesvenna and back",
     'unterengadin-scuol-ftan': "Scuol to Ftan",
@@ -528,6 +549,7 @@
     'valle-gesso-colletto-della-lausa': "Colletto della Lausa loop from Entracque",
     'valle-gesso-rifugio-soria-ellena': "Rifugio Soria Ellena from San Giacomo di Entracque",
     'valle-pesio-giro-delle-borgate': "Hamlets loop from the Cappella dell’Olocco",
+    'valle-po-alpetto-bule-loop': "Rifugio Alpetto and Vallone Bulé loop from Meire Dacant",
     'valley-view': "Val di Funes Panorama Trail",
     'valposchiavo-alp-grum-cavaglia-via-palu': "Alp Grüm to Cavaglia via Lagh da Palü",
     'valposchiavo-alp-grum-cavaglia-via-stablini': "Alp Grüm to Cavaglia via Stablini",
@@ -662,13 +684,16 @@
     return salt;
   }
 
+  // A guest can save a map too (audit finding 12). Its marker names this
+  // phone's guest, not a person, so a later sign-in sees "on this phone".
+  const GUEST_OWNER = 'guest';
   async function ownerMarkerFor(user){
-    if(!(user && user.uid)) throw new Error(tr('offlinePanel.error.login', 'Log in to download this offline map.'));
+    const owner = user && user.uid ? user.uid : GUEST_OWNER;
     if(!(window.crypto && window.crypto.subtle && window.crypto.getRandomValues)){
       throw new Error(tr('offlinePanel.error.ownerMetadata', 'This browser cannot create private offline ownership metadata.'));
     }
     const input = new TextEncoder().encode(
-      `dolopaws-owner-v1:${deviceOwnerSalt()}:${user.uid}`
+      `dolopaws-owner-v1:${deviceOwnerSalt()}:${owner}`
     );
     return `v1:${await sha256(input)}`;
   }
@@ -778,6 +803,7 @@
 
   async function ownershipState(metadata, user){
     if(!(metadata && metadata.ownerMarker)) return 'legacy-owner-unknown';
+    if(metadata.ownerMarker === await ownerMarkerFor(null)) return 'this-phone-guest';
     if(!(user && user.uid)) return 'signed-out-owner-retained';
     return metadata.ownerMarker === await ownerMarkerFor(user)
       ? 'current-account'
@@ -789,6 +815,7 @@
       'current-account': tx('downloaded by this account'),
       'another-account': tx('downloaded by another account on this device'),
       'signed-out-owner-retained': tx('downloaded account retained on this device'),
+      'this-phone-guest': tx('downloaded on this phone'),
       'legacy-owner-unknown': tx('download owner not recorded'),
     };
     return labels[state] || labels['legacy-owner-unknown'];
@@ -1303,10 +1330,6 @@
         : '';
     }
 
-    function signedIn(){
-      return !!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser);
-    }
-
     async function refresh(options){
       const failureMessage = options && options.failureMessage;
       const removed = options && options.removed;
@@ -1329,11 +1352,9 @@
         inspection.state === 'stale'
       ) && !updateAvailable && !failureMessage;
       if(failureMessage){
-        downloadButton.textContent = signedIn()
-          ? (manifest
-            ? tr('offlinePanel.action.retryUpdate', 'Retry update')
-            : tr('offlinePanel.action.retryDownload', 'Retry download'))
-          : tr('offlinePanel.action.loginRetry', 'Log in to retry');
+        downloadButton.textContent = manifest
+          ? tr('offlinePanel.action.retryUpdate', 'Retry update')
+          : tr('offlinePanel.action.retryDownload', 'Retry download');
         setStatus(
           `${failureMessage} ${
             manifest
@@ -1343,25 +1364,19 @@
           'failed'
         );
       }else if(removed){
-        downloadButton.textContent = signedIn()
-          ? tr('offlinePanel.action.downloadAgain', 'Download again')
-          : tr('offlinePanel.action.loginDownload', 'Log in to download');
+        downloadButton.textContent = tr('offlinePanel.action.downloadAgain', 'Download again');
         setStatus(tr('offlinePanel.removed', 'Removed from this device. No offline package remains.'), 'removed');
       }else if(inspection.state === 'failed'){
-        downloadButton.textContent = signedIn()
-          ? tr('downloads.action.repair', 'Repair download')
-          : tr('downloads.action.loginRepair', 'Log in to repair');
+        downloadButton.textContent = tr('downloads.action.repair', 'Repair download');
         setStatus(
           `${inspection.message || tr('offlinePanel.failed.verification', 'The stored package failed verification.')} ` +
           tr('offlinePanel.failed.recovery', 'It is not ready offline. Repair or remove it.'),
           'failed'
         );
       }else if(inspection.state === 'incomplete'){
-        downloadButton.textContent = signedIn()
-          ? (manifest
-            ? tr('downloads.action.restartUpdate', 'Restart update')
-            : tr('downloads.action.restartDownload', 'Restart download'))
-          : tr('offlinePanel.action.loginRetry', 'Log in to retry');
+        downloadButton.textContent = manifest
+          ? tr('downloads.action.restartUpdate', 'Restart update')
+          : tr('downloads.action.restartDownload', 'Restart download');
         setStatus(
           `${manifest
             ? tr('offlinePanel.interrupted.update', 'A previous update was interrupted.')
@@ -1373,9 +1388,7 @@
           'incomplete'
         );
       }else if(updateAvailable){
-        downloadButton.textContent = signedIn()
-          ? tr('offlinePanel.action.update', 'Update offline map')
-          : tr('downloads.action.loginUpdate', 'Log in to update');
+        downloadButton.textContent = tr('offlinePanel.action.update', 'Update offline map');
         setStatus(
           tr('offlinePanel.updateAvailable', 'Update available · current package {size} · downloaded {date} · {owner}. Your existing package remains usable offline.', {
             size:formatBytes(manifest.packageBytes),
@@ -1403,27 +1416,17 @@
           }),
           'ready'
         );
-      }else if(signedIn()){
+      }else{
+        // No account needed: a guest saves the map to this phone too.
         setStatus(
           `${tr('offlinePanel.notDownloaded.signedIn', 'Offline map not downloaded.')}${sameRouteNote(available)}`,
           'not-downloaded'
         );
         downloadButton.textContent = tr('offlinePanel.action.download', 'Download offline map');
-      }else{
-        setStatus(
-          `${tr('offlinePanel.notDownloaded.signedOut', 'Offline map not downloaded.')}${sameRouteNote(available)}`,
-          'not-downloaded'
-        );
-        downloadButton.textContent = tr('offlinePanel.action.loginDownload', 'Log in to download');
       }
     }
 
     async function download(){
-      if(!signedIn()){
-        if(window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('download');
-        else if(window.DoloPawsAuthUI) window.DoloPawsAuthUI.openLogin();
-        return;
-      }
       downloadButton.disabled = true;
       setStatus(tr('offlinePanel.download.preparing', 'Preparing a verified offline download…'), 'downloading');
       let failureMessage = null;
@@ -1435,7 +1438,7 @@
               current, total, resource:resource.label || resource.url,
             }), 'downloading');
           },
-          window.DoloPawsAuth.currentUser
+          window.DoloPawsAuth && window.DoloPawsAuth.currentUser
         );
         setStatus(
           tr('offlinePanel.download.verified', 'Verified {count} required resources.', {
@@ -1460,11 +1463,9 @@
       await refresh({ removed: true });
     });
 
+    // Labels and the owner line follow the account; downloading needs none.
     function authChanged(){
       refresh();
-      if(signedIn() && window.DoloPawsTrailAction && window.DoloPawsTrailAction.consume('download')){
-        download();
-      }
     }
     if(window.DoloPawsAuth) window.DoloPawsAuth.onChange(authChanged);
     else window.addEventListener('dolopaws-auth-ready', () => window.DoloPawsAuth.onChange(authChanged), { once: true });

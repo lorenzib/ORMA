@@ -39,10 +39,10 @@ describe('UX-05 guest context integration', () => {
     expect(source).toContain('get pending(){ return pendingTrailAction; }');
   });
 
-  test('save and download share the resumable trail-action controller', () => {
+  test('save resumes after log-in; download needs no account at all', () => {
     expect(read('trail.js')).toContain("window.DoloPawsTrailAction.request('save')");
     expect(read('trail.js')).toContain("window.DoloPawsTrailAction.consume('save')");
-    expect(read('offline-packages.js')).toContain("window.DoloPawsTrailAction.request('download')");
-    expect(read('offline-packages.js')).toContain("window.DoloPawsTrailAction.consume('download')");
+    // Audit finding 12: a guest saves the offline map straight to this phone.
+    expect(read('offline-packages.js')).not.toContain("DoloPawsTrailAction.request('download')");
   });
 });

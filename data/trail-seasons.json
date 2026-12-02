@@ -65,6 +65,18 @@
         }
       }
     },
+    "albiano-lago-di-santa-colomba": {
+      "highPoint": 948,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 948
+      }
+    },
     "alleghe-dolomiti-in-miniatura": {
       "highPoint": 1385,
       "recommended": {
@@ -657,6 +669,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 2131
+      }
+    },
+    "bosentino-madonna-del-feles": {
+      "highPoint": 897,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 897
+      }
+    },
+    "brentonico-cazzano": {
+      "highPoint": 698,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 698
       }
     },
     "brixen-alto-sentiero-di-lazfons": {
@@ -3843,6 +3879,18 @@
         "highPoint": 628
       }
     },
+    "levico-rio-maggiore": {
+      "highPoint": 490,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 490
+      }
+    },
     "levico-strada-dei-pescatori": {
       "highPoint": 495,
       "snow": {
@@ -3891,6 +3939,66 @@
         }
       }
     },
+    "liguria-beactive-antola-casa-del-romano": {
+      "highPoint": 1558,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1558
+      }
+    },
+    "liguria-beactive-biassa-monesteroli": {
+      "highPoint": 524,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 524
+      }
+    },
+    "liguria-beactive-montenero-riomaggiore": {
+      "highPoint": 316,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 316
+      }
+    },
+    "liguria-beactive-sestri-punta-manara": {
+      "highPoint": 190,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 190
+      }
+    },
+    "liguria-beactive-velva-monte-alpe": {
+      "highPoint": 1015,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1015
+      }
+    },
     "liguria-beigua-foresta-deiva": {
       "highPoint": 624,
       "snow": {
@@ -3925,6 +4033,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 756
+      }
+    },
+    "liguria-finale-balcone-sul-mare": {
+      "highPoint": 194,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 194
       }
     },
     "liguria-genova-righi-trensasco": {
@@ -4009,6 +4129,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 397
+      }
+    },
+    "malcesine-faigo-san-michele": {
+      "highPoint": 583,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Regione del Veneto / Comune di Malcesine, A Faigo e a San Michele sul sentiero della Salute (Outdooractive, recommended months: all year)",
+          "url": "https://www.outdooractive.com/it/r/53073019",
+          "accessedAt": "2026-12-02"
+        }
       }
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
@@ -4343,6 +4487,54 @@
           "url": "https://www.outdooractive.com/it/r/54554380",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "mezzolombardo-val-del-ri": {
+      "highPoint": 984,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 984
+      }
+    },
+    "mori-nagia-grom": {
+      "highPoint": 776,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 776
+      }
+    },
+    "nago-monte-corno": {
+      "highPoint": 500,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 500
+      }
+    },
+    "nosellari-lago-di-lavarone": {
+      "highPoint": 1166,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1166
       }
     },
     "nuvolau": {
@@ -7209,6 +7401,18 @@
         "highPoint": 659
       }
     },
+    "piedmont-tino-aime-carboneri-frais": {
+      "highPoint": 1481,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1481
+      }
+    },
     "piedmont-tino-aime-gravere-losa": {
       "highPoint": 1332,
       "snow": {
@@ -7221,6 +7425,18 @@
         "highPoint": 1332
       }
     },
+    "piedmont-tino-aime-gravere-losa-direct": {
+      "highPoint": 1177,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1177
+      }
+    },
     "piedmont-tino-aime-losa-meana": {
       "highPoint": 1203,
       "snow": {
@@ -7231,6 +7447,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1203
+      }
+    },
+    "pomarolo-savignano": {
+      "highPoint": 507,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 507
       }
     },
     "prato-piazza": {
@@ -8231,6 +8459,18 @@
         "highPoint": 617
       }
     },
+    "ton-castel-thun": {
+      "highPoint": 643,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 643
+      }
+    },
     "traversella-le-miniere": {
       "highPoint": 1154,
       "recommended": {
@@ -8902,6 +9142,30 @@
         }
       }
     },
+    "tremosine-monte-bestone-panorami": {
+      "highPoint": 891,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Comunità Montana Parco Alto Garda Bresciano, Bestone – Panorami sul Garda (Outdooractive, recommended months: all year; “percorribile in tutte le stagioni”)",
+          "url": "https://www.outdooractive.com/it/r/811002368",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "trento-cadine-sorasas": {
       "highPoint": 791,
       "snow": {
@@ -8912,6 +9176,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 791
+      }
+    },
+    "tret-cascata-punto-panoramico": {
+      "highPoint": 1167,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1167
       }
     },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
@@ -9872,6 +10148,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 1205
+      }
+    },
+    "valle-po-alpetto-bule-loop": {
+      "highPoint": 2372,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2372
       }
     },
     "valley-view": {
