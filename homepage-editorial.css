@@ -15,7 +15,7 @@
 #returningCustomerHomepage #liToolbar{
   display:grid;
   grid-template-columns:minmax(0,1fr) auto auto;
-  grid-template-areas:"greet greet greet" "today today today" "nudge nudge nudge" "search areas filters";
+  grid-template-areas:"greet greet greet" "today today today" "nudge nudge nudge" "search filters filters";
   grid-template-rows:none;
   align-items:center;
   gap:10px;
@@ -35,19 +35,20 @@
   grid-column:auto;grid-row:auto;grid-area:search;display:flex;width:100%;max-width:none;min-width:0;
 }
 #returningCustomerHomepage #liToolbar .li-mobile-actions{display:contents;}
-/* Country, Region and Valley, beside the search as on Trails and Collections. */
-#returningCustomerHomepage #liToolbar .li-area-pickers{grid-area:areas;display:grid;grid-template-columns:repeat(3,minmax(0,190px));gap:8px;min-width:0;}
+/* Country, Region and Valley, stacked in the menu the headline's place opens
+   ("in the Dolomites"): one control for where, instead of three dropdowns
+   beside the search. */
+#returningCustomerHomepage #liToolbar .li-area-pickers{grid-area:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0;}
 #returningCustomerHomepage #liToolbar .li-area-picker{display:block;width:auto;min-width:0;flex:none;}
 #returningCustomerHomepage #liToolbar .li-area-picker .area-select-shell,
 #returningCustomerHomepage #liToolbar .li-area-picker .area-select-trigger{width:100%;}
-/* The place in the headline is read, not pressed: it follows the pickers. */
-.li-head-place{color:var(--accent);}
+#returningCustomerHomepage #liToolbar .li-area-menu{width:300px;padding:10px;}
+#returningCustomerHomepage #liToolbar .li-area-menu .li-menu-kick{padding:2px 4px 8px;}
 @media (max-width:1180px){
   #returningCustomerHomepage #liToolbar{
     grid-template-columns:minmax(0,1fr) auto;
-    grid-template-areas:"greet greet" "today today" "nudge nudge" "search filters" "areas areas";
+    grid-template-areas:"greet greet" "today today" "nudge nudge" "search filters";
   }
-  #returningCustomerHomepage #liToolbar .li-area-pickers{grid-template-columns:repeat(3,minmax(0,1fr));}
 }
 #returningCustomerHomepage #liToolbar #liFiltersWrap{grid-column:auto;grid-row:auto;grid-area:filters;display:block;width:auto;}
 #returningCustomerHomepage #liToolbar .li-chiprow{display:none;}
@@ -103,7 +104,7 @@
      width, and Record a walk joins search and Filters on the row under it. */
   body.mhome-active #returningCustomerHomepage #liToolbar{
     grid-template-columns:minmax(0,1fr) auto auto;
-    grid-template-areas:"greet greet greet" "today today today" "search filters new" "areas areas areas" "nudge nudge nudge";
+    grid-template-areas:"greet greet greet" "today today today" "search filters new" "nudge nudge nudge";
     gap:8px 6px;
   }
   body.mhome-active #returningCustomerHomepage #liToolbar .li-toolbar-greet{display:contents;}
@@ -125,7 +126,7 @@
   body.mhome-active #returningCustomerHomepage #liToolbar .li-filt{width:auto;min-width:40px;height:40px;padding:0 11px;gap:3px;}
   body.mhome-active #returningCustomerHomepage #liToolbar .li-search{height:40px;}
   /* With the greeting row taken apart, its menus open under the toolbar. */
-  body.mhome-active #returningCustomerHomepage #liToolbar .li-head-menu{top:calc(100% - 4px);width:min(260px,calc(100vw - 20px));}
+  body.mhome-active #returningCustomerHomepage #liToolbar .li-head-menu{top:calc(100% - 4px);width:min(300px,calc(100vw - 20px));}
   body.mhome-active #returningCustomerHomepage #liToolbar #liFiltersWrap .li-menu{left:auto;right:0;}
   /* Filters is too long for a drop-down: on a phone it opens as a panel along
      the bottom of the screen. The drop-down placement above squashed it to a
@@ -356,12 +357,23 @@
   body.mhome-active #returningCustomerHomepage .li-saved-toggle .li-saved-word{display:none;}
 }
 
-/* "In season": pressed, the list keeps only the walks in season this month. */
+/* Under the count, what is narrowing the list: In season, each filter that
+   is on, and Show all trails. A chip that is on is filled and has its ×;
+   In season, off, is an outlined chip that turns it on. */
+#returningCustomerHomepage .li-active-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:10px;}
+.li-active-chips{display:contents;}
+.li-active-chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border:1px solid var(--paper-line);border-radius:999px;background:#fff;color:var(--ink);font:700 12px 'Inter',sans-serif;white-space:nowrap;cursor:pointer;}
+.li-active-chip:hover{border-color:#C9CEC3;}
+.li-active-chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.li-active-chip[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:#fff;}
+.li-active-chip[aria-pressed="true"]::after{content:'×';font-size:15px;line-height:1;opacity:.8;}
+.li-active-chip[aria-pressed="true"]:hover{background:#22302A;}
 .li-season-toggle{white-space:nowrap;}
-.li-season-toggle[aria-pressed="true"]{border-color:#9FC4B0;background:#EAF3EC;color:#24462E;}
 
-/* "Hide reasons" sits with Sort and Saved. Pressed means reasons are hidden. */
-.li-reasons-toggle[aria-pressed="true"]{border-color:#C9CEC3;background:#F4F2EA;}
+/* "Hide reasons" is in the Filters panel: how the cards look, not which
+   walks show. Pressed means reasons are hidden. */
+.li-filters-menu .li-reasons-toggle{display:flex;align-items:center;justify-content:center;width:100%;min-height:36px;margin:12px 0 0;padding:0 12px;border:1px solid var(--paper-line);border-radius:10px;background:#fff;color:var(--ink);font:700 12.5px 'Inter',sans-serif;cursor:pointer;}
+.li-filters-menu .li-reasons-toggle[aria-pressed="true"]{border-color:#C9CEC3;background:#F4F2EA;}
 
 /* An open card's reasons, tightened: they made the top cards very tall. Two
    short columns, less padding and line spacing, and View trail details as a
@@ -373,10 +385,6 @@
 #returningCustomerHomepage .li-answer-actions{grid-column:1/-1;margin:2px 0 0;}
 #returningCustomerHomepage .li-answer-open{min-height:30px;padding:0 12px;border-radius:8px;font-size:11.5px;}
 #returningCustomerHomepage .li-answer-new,#returningCustomerHomepage .li-answer-gap{margin:0;}
-@media (max-width:700px){
-  /* Words, not an icon: a lone glyph here read as an equals sign. */
-  body.mhome-active #returningCustomerHomepage .li-reasons-toggle{padding:0 11px;}
-}
 
 /* The list header on one row: "131 trails · best fit first", then Sort,
    Show reasons and Saved, with the collapse button's corner kept clear. The
@@ -438,3 +446,74 @@
   .hp-map-h2{font-size:24px;}
   .hp-map-pane{height:clamp(380px,62dvh,560px);border-radius:18px;}
 }
+
+/* The ranked card (owner, 2 Dec 2026: mock-up option 2). The dog's verdict
+   is a solid pill on the photo -- "Strong option for Teo" -- the same place
+   as the verdict on the Trails page cards (.tcard__verdict), and the only
+   thing on the card in match colours. The heart sits in the photo's corner,
+   so the right-hand match column is gone and the name and figures get the
+   width. How steep the route is sits in the body as a grey meter (.li-level). */
+#returningCustomerHomepage .li-row,
+#returningCustomerHomepage .li-row--answer{
+  display:grid;
+  grid-template-columns:172px minmax(0,1fr);
+  grid-template-rows:auto auto auto;
+  align-items:start;
+  column-gap:16px;
+  padding:12px;
+}
+#returningCustomerHomepage .li-row .li-thumb,
+#returningCustomerHomepage .li-row--answer .li-thumb{grid-column:1;grid-row:1;width:172px;height:129px;border-radius:10px;}
+#returningCustomerHomepage .li-row .li-row-body{grid-column:2;grid-row:1;padding-top:2px;}
+#returningCustomerHomepage .li-row .li-heart{grid-column:1;grid-row:1;justify-self:end;align-self:start;z-index:2;margin:8px 8px 0 0;width:32px;height:32px;box-shadow:0 2px 8px rgba(20,30,22,.2);}
+#returningCustomerHomepage .li-row .li-match{
+  grid-column:1;grid-row:1;justify-self:start;align-self:end;z-index:2;
+  display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:5px;row-gap:0;
+  max-width:calc(100% - 16px);box-sizing:border-box;min-width:0;margin:0 0 8px 8px;padding:5px 10px 5px 8px;
+  border:0;border-radius:12px;background:var(--li-verdict,#2C5C34);color:#fff;
+  box-shadow:0 4px 14px rgba(20,30,22,.3);pointer-events:none;
+}
+#returningCustomerHomepage .li-row .li-match b{max-width:none;font:700 12.5px/1.25 'Inter',sans-serif;color:#fff;text-align:left;}
+#returningCustomerHomepage .li-row .li-match .li-match-lbl{display:inline;font:600 12.5px/1.25 'Inter',sans-serif;letter-spacing:0;text-transform:none;color:#fff;opacity:.92;white-space:normal;}
+#returningCustomerHomepage .li-row .li-match-paw{flex:none;}
+#returningCustomerHomepage .li-row .li-row-bar{grid-column:1/-1;grid-row:2;margin:12px -12px -12px;}
+#returningCustomerHomepage .li-row.is-why-open .li-row-bar{margin-bottom:0;}
+#returningCustomerHomepage .li-row .li-answer-explanation{grid-column:1/-1;grid-row:3;margin:0 -12px -12px;}
+#returningCustomerHomepage .li-row .li-row-name{font-size:17px;}
+/* Phones: the photo across the card, the verdict and heart on it. */
+@media (max-width:640px){
+  #returningCustomerHomepage .li-row,
+  #returningCustomerHomepage .li-row--answer{grid-template-columns:minmax(0,1fr);row-gap:10px;}
+  #returningCustomerHomepage .li-row .li-thumb,
+  #returningCustomerHomepage .li-row--answer .li-thumb{width:100%;height:150px;}
+  #returningCustomerHomepage .li-row .li-row-body{grid-column:1;grid-row:2;}
+  #returningCustomerHomepage .li-row .li-row-bar{grid-row:3;margin-top:0;}
+  #returningCustomerHomepage .li-row .li-answer-explanation{grid-row:4;}
+  #returningCustomerHomepage .li-row .li-match{border-top:0;}
+}
+
+/* "Steepness ▮▮▮ Steep": how steep the route is, for any dog, in ink and
+   grey so it cannot be read as the dog's verdict. A button, so hovering,
+   focusing or tapping it shows what it is measured against. */
+.li-level{position:relative;display:inline-flex;align-items:center;flex-wrap:wrap;gap:7px;margin:7px 0 0;padding:2px 0;border:0;background:none;font:600 12.5px/1.3 'Inter',sans-serif;color:var(--ink-soft);text-align:left;cursor:help;}
+.li-level-kick{text-decoration:underline dotted;text-decoration-color:#AAB5AA;text-underline-offset:3px;}
+.li-level-bars{display:inline-flex;gap:2px;}
+.li-level-bars i{display:block;width:6px;height:12px;border-radius:2px;background:var(--paper-line);}
+.li-level-bars i.on{background:var(--ink);}
+.li-level b{color:var(--ink);font-weight:700;}
+.li-level:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.li-level-tip{position:absolute;left:0;top:calc(100% + 6px);z-index:20;display:block;width:max-content;max-width:min(290px,72vw);padding:9px 11px;border-radius:8px;background:var(--ink);color:#fff;font:500 12px/1.4 'Inter',sans-serif;box-shadow:0 8px 20px -8px rgba(23,42,28,.5);opacity:0;visibility:hidden;transition:opacity .12s;pointer-events:none;}
+.li-level-tip-head{display:block;font-weight:700;margin-bottom:5px;}
+.li-level-tip ul{margin:0;padding:0;list-style:none;}
+.li-level-tip li{position:relative;padding-left:14px;color:rgba(255,255,255,.72);}
+.li-level-tip li::before{content:'';position:absolute;left:2px;top:6px;width:6px;height:6px;border-radius:50%;border:1px solid rgba(255,255,255,.6);}
+.li-level-tip li.on{color:#fff;}
+.li-level-tip li.on::before{background:#fff;border-color:#fff;}
+.li-level-tip-foot{display:block;margin-top:6px;color:rgba(255,255,255,.72);font-size:11.5px;}
+.li-level:hover .li-level-tip,.li-level:focus .li-level-tip{opacity:1;visibility:visible;}
+.map-callout-info-row .li-level{margin-top:0;}
+.map-callout-info-row .li-level-tip{top:auto;bottom:calc(100% + 6px);}
+/* The map's preview card says the verdict the same way: a solid pill. */
+.map-callout #mapCalloutMatch .li-match{width:auto;max-width:170px;box-sizing:border-box;align-self:center;flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 5px;min-height:0;margin:0 12px;padding:7px 12px;border:0;border-radius:12px;background:var(--li-verdict,#2C5C34);color:#fff;text-align:center;}
+.map-callout #mapCalloutMatch .li-match b{max-width:none;color:#fff;font:700 13px/1.25 'Inter',sans-serif;}
+.map-callout #mapCalloutMatch .li-match .li-match-lbl{display:inline;color:#fff;opacity:.92;font:600 12.5px/1.25 'Inter',sans-serif;letter-spacing:0;text-transform:none;white-space:normal;}

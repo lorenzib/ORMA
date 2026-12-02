@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "passo-sommo-forte-sommo-alto",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9,
+    "ascentM": 350,
+    "highestPointM": 1581,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 45.918767,
+    "lng": 11.204001,
+    "label": "The car park at Passo Sommo, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The ruins of Forte Sommo Alto have walls and ditches with drops: keep your dog on a lead around the fort.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Passo Sommo to Forte Sommo Alto": "Da Passo Sommo al Forte Sommo Alto",
+    "The car park at Passo Sommo, the published start": "Il parcheggio di Passo Sommo, la partenza ufficiale",
+    "The ruins of Forte Sommo Alto have walls and ditches with drops: keep your dog on a lead around the fort.": "I resti del Forte Sommo Alto hanno muri e fossati con salti: tieni il cane al guinzaglio intorno al forte."
+  }
+}
