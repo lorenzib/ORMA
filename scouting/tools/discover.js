@@ -112,13 +112,37 @@ function scopeOf(start, localities, scopeKm = SCOPE_KM) {
   return { inScope: best.km <= scopeKm, region: best.place.region, valley: best.place.valley, km: Math.round(best.km * 10) / 10 };
 }
 
+/** Repeats a replacement until nothing changes, so no nested tag survives. */
+function replaceUntilStable(text, pattern, replacement) {
+  let previous;
+  let current = text;
+  do {
+    previous = current;
+    current = current.replace(pattern, replacement);
+  } while (current !== previous);
+  return current;
+}
+
+/**
+ * A page as plain text cells for reading figures. Only used to read facts;
+ * nothing here is ever shown as HTML. &amp; is decoded last, so no entity is
+ * decoded twice.
+ */
 function pageText(html) {
-  const stripped = String(html)
-    .replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '')
-    .replace(/<[^>]+>/g, ' | ')
-    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&bull;/g, '•')
+  let text = replaceUntilStable(String(html), /<(script|style)\b[^>]*>[\s\S]*?<\/\1[^>]*>/gi, ' ');
+  text = replaceUntilStable(text, /<[^<>]*>/g, ' | ');
+  text = text.replace(/[<>]/g, ' ')
+    .replace(/&nbsp;/gi, ' ').replace(/&bull;/gi, '•').replace(/&amp;/gi, '&')
     .replace(/\s+/g, ' ');
-  return stripped.replace(/(\s*\|\s*)+/g, ' | ');
+  return text.replace(/(\s*\|\s*)+/g, ' | ');
+}
+
+/** The JSON inside each ld+json script block. */
+function ldJsonBlocks(html) {
+  const blocks = [];
+  const pattern = /<script\b[^>]*type\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script[^>]*>/gi;
+  for (const match of String(html).matchAll(pattern)) blocks.push(match[1]);
+  return blocks;
 }
 
 function number(value) {
@@ -132,9 +156,9 @@ function parseTourPage(html, url) {
   const out = { id: parts.id || tourId(url), url, slug: parts.slug || null, category: parts.category || null };
   const title = String(html).match(/<title>([\s\S]*?)(?: &bull;| •|<\/title>)/);
   out.title = title ? title[1].trim() : null;
-  for (const block of String(html).match(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g) || []) {
+  for (const block of ldJsonBlocks(html)) {
     let data;
-    try { data = JSON.parse(block.replace(/^<script[^>]*>|<\/script>$/g, '')); } catch { continue; }
+    try { data = JSON.parse(block); } catch { continue; }
     for (const item of Array.isArray(data) ? data : [data]) {
       if (item && item.publisher && item.publisher.name && !out.publisher) out.publisher = String(item.publisher.name).trim();
       const line = item && item.geo && item.geo.line;
