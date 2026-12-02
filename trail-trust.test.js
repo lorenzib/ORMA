@@ -212,7 +212,7 @@ describe('trail data trust states', () => {
     const home = fs.readFileSync(path.join(__dirname, 'script.js'), 'utf8');
 
     expect(browse).toContain('browse.trustNote');
-    expect(browse).toContain('trust.riskLabel(t, s[0])');
+    expect(browse).toContain('window.DoloPawsTrailLevel.assess(trail)');
     expect(detail).toContain('trust.exposureAssessment(t)');
     expect(detail).toContain('trust.livestockAssessment(t, text)');
     // The logged-in homepage now states confidence and provenance directly
@@ -220,7 +220,9 @@ describe('trail data trust states', () => {
     expect(home).toContain('function liRecommendationPresentation');
     expect(home).toContain('window.DoloPawsEvidenceV1.tierLabel');
     expect(home).toContain('function liProvenanceHtml');
-    expect(home).toContain('trailSafetyLabel(t)');
+    // The trail level, on each card and on the map preview (the old trail
+    // rating was the steepest stretch under another name; owner, 2 Dec 2026).
+    expect(home).toContain('function liTrailLevelHtml');
     expect(detail).not.toContain('No livestock noted in our field data');
 
     const productionTrails = loadProductionTrails(__dirname);

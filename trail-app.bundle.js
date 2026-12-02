@@ -7724,7 +7724,11 @@ function effectiveOverrides(profile, adjustOverride){
   }
   function cardWatch(trail,recommendation,options){
     const opts=options||{};
-    const level=trail&&trail.safetyLevel;
+    // An Easy walk has nothing to watch. The trail level (trail-level.js)
+    // decides, where loaded; the old rating stands in where it is not.
+    const levels=typeof globalThis!=='undefined'&&globalThis.DoloPawsTrailLevel;
+    const rank=levels?levels.rankOf(trail):null;
+    const level=rank===2?'caution':rank===1?'moderate':rank===0?'low-risk':trail&&trail.safetyLevel;
     if(level!=='caution'&&level!=='moderate')return '';
     const decision=opts.decision||(typeof globalThis!=='undefined'&&globalThis.DoloPawsRecommendationDecision);
     if(recommendation&&decision&&typeof decision.present==='function'){

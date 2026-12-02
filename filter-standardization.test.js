@@ -7,7 +7,7 @@ describe('shared trail-filter experience', () => {
   const vocabulary = [
     'Under 5 km', '5–10 km', '10 km+',
     'Low risk', 'Moderate risk', 'Higher risk',
-    'Gentle only', 'Up to moderate', 'Steep is okay',
+    'Easy only', 'Up to moderate', 'Demanding is okay',
     '60%+', '75%+', '85%+',
   ];
 
@@ -73,12 +73,17 @@ describe('shared trail-filter experience', () => {
     const homepage = read('index.html');
     const browse = read('browse-trails.html');
 
-    ['Distance', 'Trail rating', 'Steepness', 'Minimum match']
+    ['Distance', 'Trail level', 'Minimum match']
       .forEach(label => {
         expect(homepage).toContain(label);
         expect(browse).toContain(label);
       });
-    expect(homepage).toContain('id="liRiskSeg"');
+    // The old trail rating was the steepest stretch under another name; the
+    // trail level (trail-level.js) is the one filter for the ground now
+    // (owner, 2 Dec 2026).
+    expect(homepage).not.toContain('id="liRiskSeg"');
+    expect(homepage).not.toContain('id="hpDiffSeg"');
+    expect(browse).not.toContain('id="brRiskSeg"');
     expect(homepage).not.toContain('id="liShadeSeg"');
     expect(homepage).not.toContain('id="hpShadeSeg"');
     expect(browse).not.toContain('id="brShadeSeg"');
