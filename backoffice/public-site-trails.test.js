@@ -454,8 +454,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 715 and 713 with three walks from the Monferrato wine hills: the
     // Treville loop (Alexala), Cassinelle to Monte del Ratto and the Colli
     // Pietrosi loop from Alfiano Natta (Provincia di Alessandria).
-    expect(catalogue).toHaveLength(715);
-    expect(currentSiteTrails(catalogue)).toHaveLength(713);
+    // Then 716 and 714 with the Sigriswil suspension bridge and Gummi gorge
+    // loop on Lake Thun.
+    expect(catalogue).toHaveLength(716);
+    expect(currentSiteTrails(catalogue)).toHaveLength(714);
   });
 
   test('requires the artwork the public trail page needs',()=>{

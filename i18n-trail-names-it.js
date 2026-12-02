@@ -562,6 +562,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "talucco-ecomuseo-carbonaie": "Sentiero delle Carbonaie al Talucco",
   "tenna-anello-del-colle": "Anello del Colle di Tenna",
   "tenno-lago-di-tenno-canale": "Dal Lago di Tenno a Canale",
+  "thun-sigriswil-panoramabruecke-gumischlucht": "Ponte panoramico di Sigriswil e gola di Gumi",
   "ton-castel-thun": "Da Vigo di Ton a Castel Thun",
   "traversella-le-miniere": "Le miniere di Traversella",
   "tremosine-monte-bestone-panorami": "Il Monte Bestone sopra Tremosine",

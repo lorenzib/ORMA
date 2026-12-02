@@ -493,6 +493,7 @@
     'talucco-ecomuseo-carbonaie': "Charcoal Kilns Path, Talucco",
     'tenna-anello-del-colle': "The Colle di Tenna loop",
     'tenno-lago-di-tenno-canale': "Lago di Tenno to Canale",
+    'thun-sigriswil-panoramabruecke-gumischlucht': "Sigriswil suspension bridge and Gummi gorge",
     'ton-castel-thun': "From Vigo di Ton to Castel Thun",
     'traversella-le-miniere': "The Mines of Traversella",
     'traversella-sentiero-delle-anime': "Sentiero delle Anime, Traversella",

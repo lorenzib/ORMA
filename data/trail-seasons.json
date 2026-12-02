@@ -8876,6 +8876,18 @@
         "highPoint": 617
       }
     },
+    "thun-sigriswil-panoramabruecke-gumischlucht": {
+      "highPoint": 798,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 798
+      }
+    },
     "ton-castel-thun": {
       "highPoint": 643,
       "snow": {

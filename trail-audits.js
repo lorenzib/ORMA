@@ -85810,6 +85810,74 @@
       ],
       startPoint: { lat: 45.049596, lng: 8.20631, label: "Piazza Vittorio Emanuele III in Alfiano Natta, the “Piazza del Gatto” with its fountain, the published start" },
       desc: "An easy loop over the stony hills of Alfiano Natta, between rock walls with broom and thyme past two old quarries, to the hamlet of Cardona and back along a lane of great hackberry trees, with wide views over the Monferrato. About 6.5 km and 178 m of climb, 2 h."
+    },
+    'thun-sigriswil-panoramabruecke-gumischlucht': {
+      // Hand audit: 3 December 2026, verified on arrival (Lake Thun batch 1, walks from Interlaken Tourismus on Outdooractive).
+      // Interlaken Tourismus on Outdooractive: “Sigriswil: ponte panoramico – gola di Gumi”, drawn on 28 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sigriswil. No federal hunting reserve, bird reserve, park, BLN landscape or wildlife rest zone on the line (geo.admin.ch identify). Loop as published. Roads: village lanes in Sigriswil at the start and end (residential and service) 270 m, 13% of the line; no main road. The bridge is a 340 m suspension bridge with a metal deck; crossing it costs CHF 8 for adults (free under 16 and for Sigriswil residents), paid to a ranger on site; dogs are allowed (brueckenweg.ch, Interlaken Tourismus). The gorge path is OSM hiking (340 m), board Facile. Board figures and time. Dog rule: Bern lead on grazed pastures (Hundegesetz Art. 7 lit. d); Sigriswil publishes no dog rule of its own (only a dog-tax ordinance, 2012).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sigriswil Dorf – Räftlistrasse – Panoramabrücke Sigriswil – Gummi gorge – Gumisteg – Sigriswil (Sigriswil)",
+      distance: 2.1,
+      elevation: 98,
+      hours: '0.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop as Interlaken Tourismus publishes it: out over the Panoramabrücke and back through the Gummi gorge, never on the same path twice.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Sigriswil, Dorf bus stop in the village centre (buses from Thun and Gunten), the board’s start.",
+        "sequence": "Walk past the church on the Vikar-Kuhn-Weg and down the Räftlistrasse, then take the footpath below the school to the Panoramabrücke Sigriswil. Pay at the ranger’s post and cross the bridge, 340 m long and 180 m above the Gummi gorge, with Lake Thun and the Niesen below. On the far side, do not come back over the bridge: follow the nature trail down into the Gummi gorge, with panels on its nature, rock and protected forest, then cross the stream on the Gumisteg footbridge and climb the Gumiweg and the Raftstrasse back to the village centre.",
+        "switches": "Vikar-Kuhn-Weg past the church; Räftlistrasse; footpath below the school to the bridge; Panoramabrücke across the gorge; nature trail down through the Gummi gorge; Gumisteg footbridge; Gumiweg and Raftstrasse back to Sigriswil, Dorf.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Sigriswil: ponte panoramico – gola di Gumi",
+            "url": "https://www.outdooractive.com/it/r/256311963",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Lake Thun and the Niesen from the Panoramabrücke Sigriswil (beat on Mapillary, CC BY-SA 4.0), 27 July 2017, 14 m from the line.",
+        route: "Official 2.1 km loop from Sigriswil over the Panoramabrücke and back through the Gummi gorge, as Interlaken Tourismus publishes it on Outdooractive (98 m up and down, 0:45 h, Facile), on the board’s own line.",
+        routeNumbers: "From Sigriswil over the Panoramabrücke and back through the Gummi gorge on the yellow-signed Bernese hiking paths, as Interlaken Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 2.1 km, 98 m up and 98 m down, 0:45 h, Facile, between 700 m and 798 m (Interlaken Tourismus, Outdooractive 256311963)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Sigriswil: ponte panoramico – gola di Gumi”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Sigriswil publishes no dog rule of its own online (only a dog-tax ordinance, 10 Dec 2012), so the cantonal rule applies",
+          "Panoramabrücke Sigriswil (Verein Panorama-Rundweg Thunersee, brueckenweg.ch): crossing costs CHF 8 for adults, free under 16 and for Sigriswil residents (“Die Überquerung der Panoramabrücke Sigriswil ist kostenpflichtig”); suitable for pets (“auch für Haustiere … gut geeignet”); Interlaken Tourismus lists the bridge as pets allowed",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, park, BLN landscape or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (28 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 52,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The suspension bridge has a see-through metal deck high above the gorge and sways a little: some dogs find it frightening, so keep yours on a short lead and turn back by the gorge path if it will not cross","Crossing the bridge costs CHF 8 for adults (free under 16), paid to a ranger on site; the gorge path is free","The gorge path is narrow and steep in places, slippery when wet or icy: take it slowly with your dog close"],
+      terrainType: "A suspension bridge, a narrow gorge path with steps, and village lanes",
+      shadeDescription: "About half in shade, in the forest of the Gummi gorge; the bridge and the village are open, with wide views of the lake.",
+      terrainDescription: "A short walk to one of the best-known sights of Lake Thun: the Panoramabrücke at Sigriswil, a suspension bridge 340 m long hanging 180 m above the Gummi gorge, with Lake Thun, the Niesen and the Bernese Alps beyond. The way back drops into the gorge itself, on a nature trail through protected forest, and crosses the stream on the Gumisteg footbridge.",
+      waterDescription: "Drinking water in Sigriswil at the start, by the bus stop. Nothing on the loop itself apart from the stream in the gorge: bring water for your dog.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7). Dogs are allowed on the Panoramabrücke.",
+      tips: "Start at the Sigriswil, Dorf bus stop: a 2.1 km loop with 98 m of climb, 0:45 h as the board gives it. Bring CHF 8 per adult for the bridge. Low and recommended by the board in every month, it is a short winter outing; take care on the gorge path after frost.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Sigriswil: ponte panoramico – gola di Gumi", url: "https://www.outdooractive.com/it/r/256311963" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "Panoramabrücke Sigriswil: tickets and prices", url: "https://brueckenweg.ch/panoramabruecke-sigriswil/tickets-und-preise" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.717166, lng: 7.711708, label: "Sigriswil, Dorf bus stop, the published start" },
+      desc: "From Sigriswil across the Panoramabrücke, 180 m above the Gummi gorge with Lake Thun below, and back through the gorge: about 2.1 km, 45 minutes."
     }
   };
 

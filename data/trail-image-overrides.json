@@ -9429,6 +9429,23 @@
       }
     },
     {
+      "id": "thun-sigriswil-panoramabruecke-gumischlucht",
+      "approvedReviewId": "mapillary-thun-sigriswil-panoramabruecke-gumischlucht-on-route",
+      "approvedAt": "2026-12-03T11:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/thun-sigriswil-bridge-lake.jpg",
+        "heroImage": "images/trails/thun-sigriswil-bridge-lake.jpg",
+        "imageAlt": "A turquoise lake seen from high above, between steep wooded slopes, with a pointed mountain and a row of peaks across the water under white clouds",
+        "imageCredit": "Lake Thun and the Niesen from the Panoramabrücke Sigriswil",
+        "imageCreditText": "Lake Thun and the Niesen from the Panoramabrücke Sigriswil by beat",
+        "imageCreator": "beat",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=960098728128683",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "ton-castel-thun",
       "approvedReviewId": "commons-ton-castel-thun-on-route",
       "approvedAt": "2026-12-01T22:30:00.000Z",
