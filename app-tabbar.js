@@ -12,12 +12,12 @@
   const file = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
   if(file === 'walk.html') return;
 
-  const stroke = (paths) => '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" '
-    + 'stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + paths + '</svg>';
-  const paw = '<svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">'
-    + '<ellipse cx="12" cy="15" rx="3.7" ry="3.1"/><ellipse cx="7.4" cy="10.6" rx="1.4" ry="1.9"/>'
-    + '<ellipse cx="10.7" cy="8.7" rx="1.4" ry="1.9"/><ellipse cx="13.9" cy="8.7" rx="1.4" ry="1.9"/>'
-    + '<ellipse cx="17" cy="10.6" rx="1.4" ry="1.9"/></svg>';
+  // One family (21 Nov review): outlined at 24 px with a 1.8 stroke, and the
+  // shape marked "app-tab-fill" fills in only on the tab you are on
+  // (app-shell.css). Record is a red dot in a ring, never a lit pill, so only
+  // one tab ever looks selected.
+  const stroke = (paths) => '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" '
+    + 'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + paths + '</svg>';
 
   const label = (key, fallback) => {
     const text = typeof window.t === 'function' ? window.t(key) : '';
@@ -33,11 +33,13 @@
 
   const tabs = [
     { key:'explore', href:'/index.html', text:label('appTabs.explore', 'Explore'),
-      icon:stroke('<path d="m5 6 4-2 6 2 4-2v14l-4 2-6-2-4 2z"/><path d="M9 4v14"/><path d="M15 6v14"/>') },
+      icon:stroke('<circle class="app-tab-fill" cx="12" cy="12" r="9"/><path class="app-tab-cut" d="m15.5 8.5-2 5-5 2 2-5z"/>') },
     { key:'saved', href:'/saved.html', text:label('appTabs.saved', 'Saved'),
-      icon:stroke('<path d="M12 19.6 4.9 12.5a4.2 4.2 0 0 1 6-6l1.1 1.1 1.1-1.1a4.2 4.2 0 0 1 6 6z"/>') },
-    { key:'record', href:'/walk.html', text:label('appTabs.record', 'Record'), icon:'<span class="app-tab-record" aria-hidden="true"></span>' },
-    { key:'you', href:'/account.html', text:label('appTabs.you', 'You'), icon:paw },
+      icon:stroke('<path class="app-tab-fill" d="M12 19.6 4.9 12.5a4.2 4.2 0 0 1 6-6l1.1 1.1 1.1-1.1a4.2 4.2 0 0 1 6 6z"/>') },
+    { key:'record', href:'/walk.html', text:label('appTabs.record', 'Record'),
+      icon:stroke('<circle cx="12" cy="12" r="9"/><circle class="app-tab-dot" cx="12" cy="12" r="4.5"/>') },
+    { key:'you', href:'/account.html', text:label('appTabs.you', 'You'),
+      icon:stroke('<circle class="app-tab-fill" cx="12" cy="8" r="4"/><path class="app-tab-fill" d="M4 21c0-4 3.6-7 8-7s8 3 8 7z"/>') },
   ];
 
   function mount(){

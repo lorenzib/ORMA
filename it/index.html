@@ -84,7 +84,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
       <div class="hp-searchcard">
         <div class="hp-search-row">
           <svg class="hp-search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-          <input id="hpSearch" type="text" placeholder="Cerca una valle, un lago o un sentiero, es. Braies, Carezza" data-i18n-ph="hp.search.ph" aria-label="Cerca sentieri" data-i18n-aria-label="hp.search.aria" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hpSuggest" autocomplete="off">
+          <input id="hpSearch" type="text" placeholder="Cerca una valle o un sentiero" data-i18n-ph="hp.search.ph" aria-label="Cerca sentieri" data-i18n-aria-label="hp.search.aria" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hpSuggest" autocomplete="off">
           <div class="hp-menuwrap">
             <button type="button" id="hpDogPill" class="hp-dogpill" aria-haspopup="true" aria-expanded="false"><span class="hp-dog-emoji">🐾</span><span id="hpDogLabel" data-i18n="hp.preset.medium.name">Cane di taglia media</span> ▾</button>
             <div class="hp-menu hp-menu-right" id="hpDogMenu" hidden>
@@ -118,7 +118,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
               <button type="button" class="hp-fapply" id="hpFiltersApply" data-i18n="hp.filters.show">Mostra sentieri</button>
             </div>
           </div>
-          <button type="button" class="hp-search-btn" id="hpSearchBtn" data-i18n="hp.search.go">Cerca →</button>
+          <button type="button" class="hp-search-btn" id="hpSearchBtn" data-i18n="hp.search.go">Cerca</button>
         </div>
         <div class="hp-suggest" id="hpSuggest" role="listbox" aria-label="Suggerimenti di sentieri" data-i18n-aria-label="hp.search.suggestionsAria" hidden></div>
         <span id="hpSearchStatus" class="sr-only" role="status" aria-live="polite"></span>
@@ -447,7 +447,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
             </div>
             <button type="button" id="liInSeason" class="li-saved-toggle li-season-toggle" aria-pressed="false" title="Solo le passeggiate di stagione questo mese" data-i18n-title="page.index.inSeasonTitle"><span data-i18n="page.index.inSeason">Di stagione</span></button>
             <button type="button" id="liReasonsToggle" class="li-saved-toggle li-reasons-toggle" aria-pressed="false"><span class="li-reasons-word" data-i18n="page.index.hideReasons">Nascondi i motivi</span></button>
-            <button type="button" id="liViewSaved" class="li-saved-toggle" aria-pressed="false" aria-label="Sentieri salvati" data-i18n-aria-label="mobile.savedTrails"><span class="orma-saved-heart" aria-hidden="true">♥</span><span class="li-saved-word" data-i18n="card.saved">Salvato</span><span class="li-saved-count" id="liSavedOnlyCount">0</span></button>
+            <button type="button" id="liViewSaved" class="li-saved-toggle" aria-pressed="false" aria-label="Sentieri salvati" data-i18n-aria-label="mobile.savedTrails"><span class="orma-saved-heart" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 19.6 4.9 12.5a4.2 4.2 0 0 1 6-6l1.1 1.1 1.1-1.1a4.2 4.2 0 0 1 6 6z"/></svg></span><span class="li-saved-word" data-i18n="card.saved">Salvato</span><span class="li-saved-count" id="liSavedOnlyCount">0</span></button>
           </div>
         </div>
       </div>
