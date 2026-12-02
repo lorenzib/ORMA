@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lugano-carona-san-grato-botanico",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2,
+    "ascentM": 82,
+    "highestPointM": 778,
+    "expectedDuration": "35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 45.951427,
+    "lng": 8.933226,
+    "label": "The entrance of the San Grato botanical park above Carona, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Azaleas and rhododendrons line the path: they are poisonous to dogs, so do not let yours chew the leaves or flowers.",
+    "The park is busy with families at weekends and has a playground and picnic areas: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Botanical path in the San Grato park": "Il sentiero botanico del Parco San Grato",
+    "The entrance of the San Grato botanical park above Carona, the published start": "L’ingresso del parco botanico di San Grato sopra Carona, la partenza ufficiale",
+    "Azaleas and rhododendrons line the path: they are poisonous to dogs, so do not let yours chew the leaves or flowers.": "Azalee e rododendri fiancheggiano il sentiero: sono velenosi per i cani, quindi non lasciare che il tuo ne mastichi foglie o fiori.",
+    "The park is busy with families at weekends and has a playground and picnic areas: keep your dog close.": "Nei fine settimana il parco è frequentato da famiglie, con un parco giochi e aree picnic: tieni il cane vicino."
+  }
+}

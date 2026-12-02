@@ -2949,6 +2949,41 @@
       "slug": "colli-pietrosi-loop-alfiano-natta",
       "gloss": "a loop from the Piazza del Gatto in Alfiano Natta up to a panoramic terrace, between rock walls, broom and thyme past the old quarries of Alfiano and Cardona, to the hamlet of Cardona and back along a country lane lined with great hackberry trees"
     },
+    "roero-sentiero-del-gioco": {
+      "name": "Sentiero del Gioco, Santo Stefano Roero",
+      "slug": "sentiero-del-gioco-santo-stefano-roero",
+      "gloss": "a loop from the village square of Santo Stefano Roero, which looks straight out over the sandstone gullies of the Rocche del Roero, up to the old water tower on the Bricco Bissoca, to a railed viewpoint over the Rocche and the chapels of the Sacro Monte dei Piloni, then down into the Rocche and back up through the vineyards of Borgata Sant’Antonio"
+    },
+    "lugano-sentiero-olivo": {
+      "name": "Olive path from Castagnola to Gandria",
+      "slug": "olive-path-castagnola-gandria-and-back",
+      "gloss": "a lakeside walk from Castagnola on the edge of Lugano along the Sentiero dell’olivo, through terraced olive groves on the foot of Monte Brè, to the old fishing village of Gandria, and back the same way"
+    },
+    "lugano-melide-carona": {
+      "name": "Old path from Melide to Carona",
+      "slug": "melide-carona-old-path-and-back",
+      "gloss": "a climb from the lakeside village of Melide up the old cobbled “path of the dead” through chestnut woods and past glacier-carried boulders to the hill village of Carona, and back the same way"
+    },
+    "lugano-vico-morcote-sentiero-sensi": {
+      "name": "Path of the senses at Vico Morcote",
+      "slug": "path-of-the-senses-vico-morcote",
+      "gloss": "a short loop from Vico Morcote on the Sentée du Botin and the Sentiero dei sensi, among erratic boulders, oaks and chestnuts above Lake Lugano, with some twenty stations that invite you to use all five senses"
+    },
+    "lugano-carona-san-grato-botanico": {
+      "name": "Botanical path in the San Grato park",
+      "slug": "san-grato-botanical-path-carona",
+      "gloss": "a short loop through the San Grato botanical park above Carona, among labelled conifers, azaleas and rhododendrons, out to the heath and the woods at its edge and back past the sculptures to the restaurant"
+    },
+    "lugano-novaggio-sentiero-meraviglie": {
+      "name": "Sentiero delle meraviglie from Novaggio",
+      "slug": "sentiero-delle-meraviglie-novaggio",
+      "gloss": "a loop from Novaggio in the Malcantone down the Magliasina valley, past a chapel, an old grain and chestnut mill, the remains of old mines and the old forge of the Maglio di Aranno by its waterfall, and back up through the riverside woods"
+    },
+    "lugano-passeggiare-in-capriasca": {
+      "name": "Passeggiare in Capriasca from Tesserete",
+      "slug": "passeggiare-in-capriasca-tesserete-loop",
+      "gloss": "a loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, by Cagiallo, Sarone and Lugaggia, the Vorio wetlands, Vaglio and Sala Capriasca, up to the Capuchin convent of Bigorio and back down to Tesserete"
+    },
     "lavaux-cully-epesses-rivaz": {
       "name": "Lavaux vineyards from Cully to Rivaz",
       "slug": "lavaux-vineyards-cully-epesses-rivaz-and-back",

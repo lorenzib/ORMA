@@ -194,7 +194,7 @@
   }
 
   function formatDistance(metres){
-    if(!Number.isFinite(metres)) return ', ';
+    if(!Number.isFinite(metres)) return '–';
     return metres < 1000 ? `${Math.round(metres / 10) * 10} m` : `${(metres / 1000).toFixed(1)} km`;
   }
 
@@ -689,10 +689,10 @@
 
   function render(){
     const config = shapeConfig();
-    distance.textContent = preview ? num(formatDistance(preview.distanceM)) : ', ';
+    distance.textContent = preview ? num(formatDistance(preview.distanceM)) : '–';
     if(ascent){
       ascent.textContent = preview && Number.isFinite(preview.ascentM)
-        ? `${num(Math.round(preview.ascentM))} m` : ', ';
+        ? `${num(Math.round(preview.ascentM))} m` : '–';
     }
     pointCount.textContent = `${points.length} / ${MAX_POINTS}`;
     shapeButtons.forEach(button => {
@@ -937,7 +937,7 @@
     });
     if(record){
       editingId = record.id;
-      status.textContent = tx('Draft saved on this device. You can reopen it from Saved → My routes.');
+      status.textContent = tx('Draft saved on this device. You can walk it, rename it or reopen it from Saved → Drafts.');
       savedLink.hidden = false;
     }else status.textContent = tx('This browser could not save the draft.');
   });

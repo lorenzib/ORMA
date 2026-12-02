@@ -4711,6 +4711,108 @@
       }
     },
     {
+      "id": "lugano-carona-san-grato-botanico",
+      "approvedReviewId": "mapillary-lugano-carona-san-grato-botanico-on-route",
+      "approvedAt": "2026-12-03T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-carona-san-grato-park.jpg",
+        "heroImage": "images/trails/lugano-carona-san-grato-park.jpg",
+        "imageAlt": "Dark conifers and rounded rhododendron bushes beside stone steps on a hilltop park under a clear blue sky, with hazy mountains on the horizon",
+        "imageCredit": "Conifers and rhododendrons in the San Grato park, with the mountains beyond Lake Lugano",
+        "imageCreditText": "Conifers and rhododendrons in the San Grato park, with the mountains beyond Lake Lugano by kaitu",
+        "imageCreator": "kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=149949080416019",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lugano-melide-carona",
+      "approvedReviewId": "mapillary-lugano-melide-carona-on-route",
+      "approvedAt": "2026-12-03T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-melide-carona-path.jpg",
+        "heroImage": "images/trails/lugano-melide-carona-path.jpg",
+        "imageAlt": "An old cobbled path with a stone gutter along one side climbing between dry leaves and green bushes in dappled sunlight",
+        "imageCredit": "The old cobbled path between Melide and Carona",
+        "imageCreditText": "The old cobbled path between Melide and Carona by santon",
+        "imageCreator": "santon",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=824972665526340",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lugano-novaggio-sentiero-meraviglie",
+      "approvedReviewId": "mapillary-lugano-novaggio-sentiero-meraviglie-on-route",
+      "approvedAt": "2026-12-03T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-novaggio-meraviglie-meadow.jpg",
+        "heroImage": "images/trails/lugano-novaggio-meraviglie-meadow.jpg",
+        "imageAlt": "A gravel track beside a green clearing of long grass with a big leafy tree and woods behind",
+        "imageCredit": "A clearing on the Sentiero delle meraviglie in the Magliasina valley",
+        "imageCreditText": "A clearing on the Sentiero delle meraviglie in the Magliasina valley by kaitu",
+        "imageCreator": "kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=815171906097439",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lugano-passeggiare-in-capriasca",
+      "approvedReviewId": "commons-lugano-passeggiare-in-capriasca-on-route",
+      "approvedAt": "2026-12-03T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-capriasca-san-clemente-woods.jpg",
+        "heroImage": "images/trails/lugano-capriasca-san-clemente-woods.jpg",
+        "imageAlt": "Tall straight trunks of beech and chestnut trees in a sunlit wood, the ground covered in brown leaves",
+        "imageCredit": "The woods of San Clemente in the Capriasca",
+        "imageCreditText": "The woods of San Clemente in the Capriasca by marco mini",
+        "imageCreator": "marco mini",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bosco_san_clemente_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lugano-sentiero-olivo",
+      "approvedReviewId": "commons-lugano-sentiero-olivo-on-route",
+      "approvedAt": "2026-12-03T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-gandria-shore.jpg",
+        "heroImage": "images/trails/lugano-gandria-shore.jpg",
+        "imageAlt": "Old houses with terraces and palms rising straight out of turquoise lake water, a wooden jetty below and a pointed wooded mountain across the lake under white clouds",
+        "imageCredit": "Gandria on Lake Lugano, with Monte San Salvatore across the water",
+        "imageCreditText": "Gandria on Lake Lugano, with Monte San Salvatore across the water by JoachimKohler-HB",
+        "imageCreator": "JoachimKohler-HB",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gandria,_Lago_di_Lugano_%26_Monte_San_Salvatore_(Ticino,_2013).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lugano-vico-morcote-sentiero-sensi",
+      "approvedReviewId": "mapillary-lugano-vico-morcote-sentiero-sensi-on-route",
+      "approvedAt": "2026-12-03T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-vico-morcote-sensi-woods.jpg",
+        "heroImage": "images/trails/lugano-vico-morcote-sensi-woods.jpg",
+        "imageAlt": "A small wooden sign on two posts beside a stony path through a light spring wood of young oaks and chestnuts on a slope",
+        "imageCredit": "A station of the Sentiero dei sensi in the woods above Vico Morcote",
+        "imageCreditText": "A station of the Sentiero dei sensi in the woods above Vico Morcote by santon",
+        "imageCreator": "santon",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1069228157394327",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lugnacco-antica-val-di-chy",
       "approvedReviewId": "commons-lugnacco-antica-val-di-chy-on-route",
       "approvedAt": "2026-11-28T22:00:00.000Z",
@@ -8711,6 +8813,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1516915859304674",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "roero-sentiero-del-gioco",
+      "approvedReviewId": "commons-roero-sentiero-del-gioco-on-route",
+      "approvedAt": "2026-12-02T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/roero-sentiero-del-gioco.jpg",
+        "heroImage": "images/trails/roero-sentiero-del-gioco.jpg",
+        "imageAlt": "Steep wooded hills cut by pale sandstone gullies, a ruined tower on the highest wooded top and snowy Alps faint on the horizon, with tall grass in the foreground",
+        "imageCredit": "The Rocche del Roero seen from Santo Stefano Roero, where the walk starts",
+        "imageCreditText": "The Rocche del Roero seen from Santo Stefano Roero, where the walk starts by Virginia Scarsi",
+        "imageCreator": "Virginia Scarsi",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Le_rocche_di_Santo_Stefano_Roero_(The_Rocche_of_Santo_Stefano_Roero)_-_panoramio_-_Virginia_Scarsi.jpg",
         "imageSourceType": "licensed-source"
       }
     },

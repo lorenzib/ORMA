@@ -5426,6 +5426,62 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T18:00:00.000Z"
     },
+    "roero-sentiero-del-gioco": {
+      "url": "https://www.visitlmr.it/it/itinerari/outdoor-e-natura/trekking/roero/il-sentiero-del-gioco-santo-stefano-roero",
+      "publisher": "Ente Turismo Langhe Monferrato Roero (Visit LMR)",
+      "name": "Il Sentiero del Gioco – Santo Stefano Roero",
+      "quote": "“Il Sentiero del Gioco, un anello di poco più di 5 km […] è uno dei percorsi con i migliori affacci sul fenomeno geologico delle Rocche del Roero.” · lunghezza sentiero: 5,2 km · quando: primavera, autunno e inverno poco nevosi · “Il Sentiero è palinato ed ha un senso di percorrenza”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T23:00:00.000Z"
+    },
+    "lugano-sentiero-olivo": {
+      "url": "https://www.outdooractive.com/it/r/58645146",
+      "publisher": "Lugano Region (the Lugano regional tourist board, on Outdooractive)",
+      "name": "Sentiero dell’olivo",
+      "quote": "Distanza 3,2 km · Durata 1:10 h · Salita 121 m · Discesa 101 m · T1, Facile · “Chi inizia il percorso a Castagnola, vi ritorna da Gandria con il bus”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T09:00:00.000Z"
+    },
+    "lugano-melide-carona": {
+      "url": "https://www.outdooractive.com/it/r/800859534",
+      "publisher": "Lugano Region (the Lugano regional tourist board, on Outdooractive)",
+      "name": "Un sentiero del passato: Melide – Carona",
+      "quote": "Distanza 1,8 km · Durata 0:55 h · Salita 325 m · T2, Media · “Il tracciato segue un antico collegamento storico, noto anche come ‘sentiero dei morti’”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T09:00:00.000Z"
+    },
+    "lugano-vico-morcote-sentiero-sensi": {
+      "url": "https://www.outdooractive.com/it/r/800792426",
+      "publisher": "Lugano Region (the Lugano regional tourist board, on Outdooractive)",
+      "name": "Il sentiero dei sensi",
+      "quote": "Distanza 2,1 km · Durata 0:45 h · Salita 90 m · Discesa 90 m · T1, Facile · “Il circuito, affacciato sul lago Ceresio, si snoda attraverso un paesaggio molto variegato”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T09:00:00.000Z"
+    },
+    "lugano-carona-san-grato-botanico": {
+      "url": "https://www.outdooractive.com/it/r/801172045",
+      "publisher": "Lugano Region (the Lugano regional tourist board, on Outdooractive)",
+      "name": "Sentiero tematico Parco San Grato – Sentiero botanico",
+      "quote": "Distanza 2,0 km · Durata 0:35 h · Salita 82 m · Discesa 82 m · T1, Facile · “45 conifere e 19 latifoglie sparse lungo il percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T09:00:00.000Z"
+    },
+    "lugano-novaggio-sentiero-meraviglie": {
+      "url": "https://www.outdooractive.com/it/r/58834559",
+      "publisher": "Lugano Region (the Lugano regional tourist board, on Outdooractive)",
+      "name": "Sentiero delle Meraviglie (SvizzeraMobile 634)",
+      "quote": "Distanza 6,9 km · Durata 2:30 h · Salita 365 m · Discesa 359 m · T2, Media · “un percorso circolare di poco più di 6 chilometri (circa 2 ore di cammino) particolarmente adatto alle famiglie”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T09:00:00.000Z"
+    },
+    "lugano-passeggiare-in-capriasca": {
+      "url": "https://www.outdooractive.com/it/r/801178527",
+      "publisher": "Lugano Region (the Lugano regional tourist board, on Outdooractive)",
+      "name": "Passeggiare in Capriasca",
+      "quote": "Distanza 11,2 km · Durata 3:25 h · Salita 355 m · Discesa 355 m · T1, Media · “Attraversa i villaggi, le campagne, le selve e zone naturalistiche”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T09:00:00.000Z"
+    },
     "lavaux-cully-epesses-rivaz": {
       "url": "https://www.outdooractive.com/it/r/163327254",
       "publisher": "Montreux-Vevey Tourisme (the Montreux Riviera tourist board, on Outdooractive)",

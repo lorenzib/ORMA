@@ -4258,6 +4258,78 @@
         "highPoint": 1258
       }
     },
+    "lugano-carona-san-grato-botanico": {
+      "highPoint": 778,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 778
+      }
+    },
+    "lugano-melide-carona": {
+      "highPoint": 589,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 589
+      }
+    },
+    "lugano-novaggio-sentiero-meraviglie": {
+      "highPoint": 648,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 648
+      }
+    },
+    "lugano-passeggiare-in-capriasca": {
+      "highPoint": 747,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 747
+      }
+    },
+    "lugano-sentiero-olivo": {
+      "highPoint": 403,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 403
+      }
+    },
+    "lugano-vico-morcote-sentiero-sensi": {
+      "highPoint": 599,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 599
+      }
+    },
     "lugnacco-antica-val-di-chy": {
       "highPoint": 714,
       "recommended": {
@@ -8196,6 +8268,18 @@
           "url": "https://www.outdooractive.com/it/r/1522644",
           "accessedAt": "2026-12-02"
         }
+      }
+    },
+    "roero-sentiero-del-gioco": {
+      "highPoint": 387,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 387
       }
     },
     "rovereto-camminando-nella-pace": {
