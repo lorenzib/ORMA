@@ -2773,6 +2773,21 @@
       "name": "Faigo and San Michele above Malcesine",
       "slug": "faigo-san-michele-malcesine-loop",
       "gloss": "a hill loop from the lakeside centre of Malcesine up old mule tracks and path 4 through olive groves and woods to the meadows of Faigo and the chapel of San Michele on the slopes of Monte Baldo, and back down the Sentiero della Salute and the Val di Goa"
+    },
+    "passo-sommo-forte-sommo-alto": {
+      "name": "From Passo Sommo to Forte Sommo Alto",
+      "slug": "forte-sommo-alto-passo-sommo",
+      "gloss": "a gravel road from Passo Sommo above Folgaria up to the Rifugio Stella d’Italia and on to the ruins of Forte Sommo Alto, a First World War fort, and back the same way"
+    },
+    "val-genova-nardis-lares": {
+      "name": "Val Genova: from the Cascata Nardis to the Lares waterfalls",
+      "slug": "val-genova-cascate-nardis-lares",
+      "gloss": "a path along the Sarca river in the Val Genova from the Cascata Nardis, through conifer woods and over small bridges, to the foot of the Lares waterfalls, and back the same way"
+    },
+    "monterovere-rio-torto": {
+      "name": "SAT E299 down the Rio Torto from Monterovere",
+      "slug": "sentiero-del-rio-torto-monterovere",
+      "gloss": "the old border path from Monterovere past a giant silver fir and the Palù di Monte Rovere biotope, down the wild Rio Torto valley to the old Austro-Italian frontier, and back the same way"
     }
   }
 }

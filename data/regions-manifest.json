@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T13:41:06.151Z",
+  "generatedAt": "2026-12-02T14:09:29.762Z",
   "regions": {
     "dolomites": {
-      "trailCount": 407,
-      "trails": "data/regions/dolomites-trails.js?v=7eb2a2cd89da",
+      "trailCount": 410,
+      "trails": "data/regions/dolomites-trails.js?v=ff00054d3bdf",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -412,6 +412,9 @@
         "mezzolombardo-val-del-ri": "data/trail-details/mezzolombardo-val-del-ri.js?v=e914521a5d36",
         "bosentino-madonna-del-feles": "data/trail-details/bosentino-madonna-del-feles.js?v=ef40c8a915b0",
         "albiano-lago-di-santa-colomba": "data/trail-details/albiano-lago-di-santa-colomba.js?v=2912e634b4a1",
+        "passo-sommo-forte-sommo-alto": "data/trail-details/passo-sommo-forte-sommo-alto.js?v=1e41e97126a9",
+        "val-genova-nardis-lares": "data/trail-details/val-genova-nardis-lares.js?v=d8bc0d5110df",
+        "monterovere-rio-torto": "data/trail-details/monterovere-rio-torto.js?v=f5af7856853b",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -675,7 +678,7 @@
     },
     "veneto": {
       "trailCount": 7,
-      "trails": "data/regions/veneto-trails.js?v=a57e50801682",
+      "trails": "data/regions/veneto-trails.js?v=6075bdd1e64f",
       "details": {
         "veneto-archeovia-campetto-cima-marana": "data/trail-details/veneto-archeovia-campetto-cima-marana.js?v=0290eed059f7",
         "veneto-anello-del-muccion": "data/trail-details/veneto-anello-del-muccion.js?v=2ea10667fa72",
@@ -1200,6 +1203,9 @@
     "mezzolombardo-val-del-ri": "dolomites",
     "bosentino-madonna-del-feles": "dolomites",
     "albiano-lago-di-santa-colomba": "dolomites",
+    "passo-sommo-forte-sommo-alto": "dolomites",
+    "val-genova-nardis-lares": "dolomites",
+    "monterovere-rio-torto": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2155,6 +2161,9 @@
     "liguria-finale-balcone-sul-mare": "varigotti-balcone-sul-mare",
     "tremosine-monte-bestone-panorami": "monte-bestone-tremosine-loop",
     "malcesine-faigo-san-michele": "faigo-san-michele-malcesine-loop",
+    "passo-sommo-forte-sommo-alto": "forte-sommo-alto-passo-sommo",
+    "val-genova-nardis-lares": "val-genova-cascate-nardis-lares",
+    "monterovere-rio-torto": "sentiero-del-rio-torto-monterovere",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2837,6 +2846,9 @@
     "varigotti-balcone-sul-mare": "liguria-finale-balcone-sul-mare",
     "monte-bestone-tremosine-loop": "tremosine-monte-bestone-panorami",
     "faigo-san-michele-malcesine-loop": "malcesine-faigo-san-michele",
+    "forte-sommo-alto-passo-sommo": "passo-sommo-forte-sommo-alto",
+    "val-genova-cascate-nardis-lares": "val-genova-nardis-lares",
+    "sentiero-del-rio-torto-monterovere": "monterovere-rio-torto",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

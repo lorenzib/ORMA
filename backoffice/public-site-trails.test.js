@@ -422,8 +422,11 @@ describe('the existing-site verification boundary',()=>{
     // the Balcone sul Mare above Varigotti.
     // Then 680 and 678 with the first Lake Garda hill walks: Monte Bestone
     // above Tremosine and Faigo above Malcesine.
-    expect(catalogue).toHaveLength(680);
-    expect(currentSiteTrails(catalogue)).toHaveLength(678);
+    // Then 683 and 681 with three Trentino walks: Passo Sommo to Forte
+    // Sommo Alto, the Val Genova from the Cascata Nardis to the Lares
+    // waterfalls, and SAT E299 down the Rio Torto.
+    expect(catalogue).toHaveLength(683);
+    expect(currentSiteTrails(catalogue)).toHaveLength(681);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -4501,6 +4501,18 @@
         "highPoint": 984
       }
     },
+    "monterovere-rio-torto": {
+      "highPoint": 1255,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1255
+      }
+    },
     "mori-nagia-grom": {
       "highPoint": 776,
       "snow": {
@@ -7377,6 +7389,18 @@
         "highPoint": 832
       }
     },
+    "passo-sommo-forte-sommo-alto": {
+      "highPoint": 1581,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1581
+      }
+    },
     "piancavallo": {
       "highPoint": 1358,
       "snow": {
@@ -9283,6 +9307,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1431
+      }
+    },
+    "val-genova-nardis-lares": {
+      "highPoint": 1133,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1133
       }
     },
     "val-tanaro-monte-galero": {

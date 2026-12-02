@@ -5145,6 +5145,30 @@
       "quote": "Distanza 9,3 km · Durata 3:28 h · Salita 568 m · Discesa 571 m · Difficoltà Media",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T12:00:00.000Z"
+    },
+    "passo-sommo-forte-sommo-alto": {
+      "url": "https://www.outdooractive.com/it/r/18295630",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "13 - Salita al Forte - variante",
+      "quote": "Distanza 4,5 km · Durata 1:28 h · Salita 296 m · Discesa 54 m · Difficoltà Media · “Consigliato a: famiglie, bambini + 6 anni”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "val-genova-nardis-lares": {
+      "url": "https://www.outdooractive.com/it/r/37901963",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Cascate Nardis, Val Genova la valle delle Cascate",
+      "quote": "Distanza 9,6 km · Durata 3:30 h · Salita 330 m · Discesa 330 m · Difficoltà Media · “Ripercorrere a ritroso l’itinerario fino al punto di partenza”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "monterovere-rio-torto": {
+      "url": "https://www.outdooractive.com/it/r/24373514",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "SAT / E299 - Sentiero del Rio Torto",
+      "quote": "Distanza 4,9 km · Durata 1:36 h · Salita 29 m · Discesa 460 m · Difficoltà Media · “In caso di forti piogge è sconsigliato il guado del torrente”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
     }
   }
 }

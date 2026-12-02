@@ -4830,6 +4830,23 @@
       }
     },
     {
+      "id": "monterovere-rio-torto",
+      "approvedReviewId": "commons-monterovere-rio-torto-on-route",
+      "approvedAt": "2026-12-02T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-24373514.jpg",
+        "heroImage": "images/trails/trentino-24373514.jpg",
+        "imageAlt": "A gravel path with a wooden picnic table and a rail fence runs under tall firs beside a marshy meadow",
+        "imageCredit": "The path beside the Palù di Monte Rovere biotope, on the walk",
+        "imageCreditText": "The path beside the Palù di Monte Rovere biotope, on the walk by FranTN",
+        "imageCreator": "FranTN",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lavarone,_Palu'_Monte_Rovere,_percorso_di_visita.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "mori-nagia-grom",
       "approvedReviewId": "mapillary-mori-nagia-grom-on-route",
       "approvedAt": "2026-12-01T22:30:00.000Z",
@@ -7865,6 +7882,23 @@
       }
     },
     {
+      "id": "passo-sommo-forte-sommo-alto",
+      "approvedReviewId": "mapillary-passo-sommo-forte-sommo-alto-on-route",
+      "approvedAt": "2026-12-02T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-18295630.jpg",
+        "heroImage": "images/trails/trentino-18295630.jpg",
+        "imageAlt": "A wide pale gravel track curves across a green clearing between spruce woods, with two walkers on it and the Folgaria valley and mountains behind",
+        "imageCredit": "The gravel road across a clearing below Forte Sommo Alto, on the walk",
+        "imageCreditText": "The gravel road across a clearing below Forte Sommo Alto, on the walk by aliasatp",
+        "imageCreator": "aliasatp",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=527744374907161",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "piancavallo",
       "approvedReviewId": "commons-piancavallo",
       "approvedAt": "2026-09-05T21:14:34.033Z",
@@ -9544,6 +9578,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:200_metri_alla_cima_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "val-genova-nardis-lares",
+      "approvedReviewId": "commons-val-genova-nardis-lares-on-route",
+      "approvedAt": "2026-12-02T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-37901963.jpg",
+        "heroImage": "images/trails/trentino-37901963.jpg",
+        "imageAlt": "Two white waterfalls pour down a grey rock face into a boulder-strewn stream, with a wooden footbridge and green woods below",
+        "imageCredit": "The Cascata Nardis and the bridge at the start of the walk",
+        "imageCreditText": "The Cascata Nardis and the bridge at the start of the walk by Xavier Caré",
+        "imageCreator": "Xavier Caré",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cascades_Nardi_Italia.jpg",
         "imageSourceType": "licensed-source"
       }
     },

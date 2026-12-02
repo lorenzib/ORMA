@@ -1345,6 +1345,13 @@
       ],
       "highPoint": 984
     },
+    "monterovere-rio-torto": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1255
+    },
     "mori-nagia-grom": {
       "regions": [
         "IT-32-TN-03"
@@ -2242,6 +2249,12 @@
       ],
       "highPoint": 832
     },
+    "passo-sommo-forte-sommo-alto": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 1581
+    },
     "piancavallo": {
       "regions": [
         "IT-36-PN-01"
@@ -2758,6 +2771,12 @@
         "IT-32-TN-17"
       ],
       "highPoint": 1167
+    },
+    "val-genova-nardis-lares": {
+      "regions": [
+        "IT-32-TN-01"
+      ],
+      "highPoint": 1133
     },
     "val-tanaro-monte-galero": {
       "regions": [

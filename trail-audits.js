@@ -83460,6 +83460,211 @@
       ],
       startPoint: { lat: 45.763786, lng: 10.809872, label: "The tourist information office on Via Gardesana in Malcesine, the published start" },
       desc: "A hill loop from the centre of Malcesine up old mule tracks and path 4 to the meadows of Faigo and the chapel of San Michele on Monte Baldo, and back down the Sentiero della Salute and the Val di Goa. 9.3 km, 568 m up, about 3 h 30."
+    },
+    'passo-sommo-forte-sommo-alto': {
+      // Hand audit: 2 December 2026, verified on arrival (Trentino batch 6, board walks on Outdooractive).
+      // APT Alpe Cimbra on Outdooractive: “13 - Salita al Forte - variante”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Folgaria (Regolamento di polizia urbana 2019, Art. 36 c.1 b: a lead on streets and in public places or places open to the public, at most 1.5 m in urban areas). No park, reserve or Natura 2000 site. Roads: none on the line (gravel and earth tracks throughout, lanes 0%); the SS350 runs within 6 m for about 20 m at the Passo Sommo car park, not walked. Built as a there-and-back on the board’s one-way line (owner rule: one-way walks as same-path there-and-back): 9.0 km, 350 m up and down (296 + 54), about 3 h 10 measured by ORMA (DIN 33466). The “variante” in the page name is the board’s own label for this route; it offers no alternative. Grade Media, OSM all track (T1). High point 1,597 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo Sommo – Rifugio Stella d’Italia – Forte Sommo Alto (Alpe Cimbra)",
+      distance: 9,
+      elevation: 350,
+      hours: '3.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way: APT Alpe Cimbra publishes the walk one way up to the fort (4.5 km, 296 m up, 54 m down); ORMA draws the same line back to Passo Sommo.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Passo Sommo, on the road between Folgaria and Serrada on the Alpe Cimbra.",
+        "sequence": "Take the gravel road that climbs from the car park through spruce woods and open clearings, with views over Folgaria. In about an hour it reaches the Rifugio Stella d’Italia. Carry on for another quarter of an hour to Forte Sommo Alto, an Austro-Hungarian fort of the 1914–1918 war. Come back the same way.",
+        "switches": "The gravel road up from the Passo Sommo car park; the Rifugio Stella d’Italia after about an hour; on to Forte Sommo Alto; back the same way.",
+        "sources": [
+          {
+            "label": "APT Alpe Cimbra, 13 - Salita al Forte - variante (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/18295630",
+            "authority": "Azienda per il Turismo Alpe Cimbra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The gravel road across a clearing below Forte Sommo Alto, on the walk (aliasatp on Mapillary, CC BY-SA 4.0), 5 August 2019, 13 m from the line.",
+        route: "Official one-way walk of 4.5 km from The car park at Passo Sommo, as APT Alpe Cimbra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at Passo Sommo, the gravel road up past the Rifugio Stella d’Italia to Forte Sommo Alto, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.5 km one way, 296 m of climb and 54 m of descent, 1:28 h, Media, between 1,339 m and 1,597 m (APT Alpe Cimbra on Outdooractive). Drawn there and back, the line measures 9.0 km with 350 m up and down; about 3 h 10 there and back measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Alpe Cimbra, “13 - Salita al Forte - variante” (Outdooractive tour 18295630, with figures, directions and line)",
+          "Comune di Folgaria, Regolamento comunale in materia di polizia urbana (Commissario straordinario, deliberation 21 of 24 May 2019), Art. 36 c.1 b: dogs on a lead along streets and in other public places or places open to the public, at most 1.5 m in urban areas and places open to the public",
+          "No park, reserve or Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The ruins of Forte Sommo Alto have walls and ditches with drops: keep your dog on a lead around the fort"],
+      terrainType: "Gravel and earth forest roads",
+      shadeDescription: "About half in spruce woods; the clearings and the area round the fort are open.",
+      terrainDescription: "A family walk on the Alpe Cimbra above Folgaria, on a comfortable gravel road from Passo Sommo up through spruce woods and clearings with wide views over Folgaria. It passes the Rifugio Stella d’Italia and ends at Forte Sommo Alto, one of the Austro-Hungarian forts built on the plateau before the First World War. APT Alpe Cimbra suggests it for families with children over six.",
+      waterDescription: "OSM maps no drinking water on the line. The Rifugio Stella d’Italia, at about km 3.5, is the only place to stop. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Folgaria’s police regulation requires one along streets and in places open to the public, at most 1.5 m in urban areas.",
+      tips: "Park at Passo Sommo: 9 km there and back with 350 m of climb, about 3 h 10 by ORMA’s estimate. The Rifugio Stella d’Italia is a good stop on the way; check its opening days out of season.",
+      sourceLinks: [
+        { label: "APT Alpe Cimbra, 13 - Salita al Forte - variante (Outdooractive)", url: "https://www.outdooractive.com/it/r/18295630" },
+        { label: "Comune di Folgaria, Regolamento di polizia urbana (PDF), Art. 36", url: "https://www.comune.folgaria.tn.it/content/download/572/8142/2/21%2B-%2BRegolamento%2BPolizia%2BUrbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.918767, lng: 11.204001, label: "The car park at Passo Sommo, the published start" },
+      desc: "A family walk from Passo Sommo above Folgaria on a gravel road past the Rifugio Stella d’Italia to the First World War fort of Forte Sommo Alto, and back the same way. 9 km, about 3 h 10."
+    },
+    'val-genova-nardis-lares': {
+      // Hand audit: 2 December 2026, verified on arrival (Trentino batch 6, board walks on Outdooractive).
+      // Madonna di Campiglio APT on Outdooractive: “Cascate Nardis, Val Genova la valle delle Cascate”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes to the Lares waterfalls and back, and its 9.6 km already includes the return (“Ripercorrere a ritroso l’itinerario fino al punto di partenza”; no doubling). Park: Parco Naturale Adamello Brenta (Norme di attuazione del Piano del Parco, Art. 28 c.6 c: dogs always on a lead anywhere in the park); the Val Genova is RSA7, a reserve with no access, season or dog rules of its own (Art. 17), not an RSP, so the 1 April–15 July stay-on-path rule (Art. 16 c.5) does not apply; Natura 2000 ZSC IT3120175 and ZPS IT3120158 Adamello over the whole line. Communes: Caderzone Terme at Nardis (lead, at most 1.5 m in places open to the public), Giustino (lead in public places) and Massimeno at Lares (no rule online). Roads: none on the line (path 97%, lanes 0%). The page offers a shorter walk from Ponte Rosso: not built. Grade Media; OSM marks about half the path mountain_hiking (T2): caution line. High point 1,251 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val Genova – Cascata Nardis – Cascate di Lares (Val Rendena)",
+      distance: 9.6,
+      elevation: 330,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as Madonna di Campiglio APT draws it: up the valley to the Lares waterfalls and back (9.6 km in all, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Carisolo, 2 km north of Pinzolo, take the road into the Val Genova and drive (or take the park’s summer shuttle bus) to the Cascata Nardis. Park opposite the Rifugio Cascate Nardis; parking is free only out of season.",
+        "sequence": "Cross the bridge in front of the Cascata Nardis, which falls more than 130 m in one spectacular drop. Take the path signed by the Parco Naturale Adamello Brenta on the right of the Rifugio Cascate Nardis. Follow it along the Sarca river through conifer woods, gently up and down. Cross the stream coming down from the Cascata di Siniciaga and carry on, almost level, to the Valle di Lares. From there the last stretch, SAT path 214, climbs gently to the foot of the Lares waterfalls. Come back the same way.",
+        "switches": "Over the bridge at the Cascata Nardis; the park path on the right of the Rifugio Cascate Nardis; along the Sarca through the woods; across the stream below the Cascata di Siniciaga; on to the Valle di Lares; SAT 214 up to the Lares waterfalls; back the same way.",
+        "sources": [
+          {
+            "label": "Madonna di Campiglio APT, Cascate Nardis, Val Genova la valle delle Cascate (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/37901963",
+            "authority": "Madonna di Campiglio Azienda per il Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Cascata Nardis and the bridge at the start of the walk (Xavier Caré on Wikimedia Commons, CC BY-SA 3.0), 18 July 2008, 27 m from the line.",
+        route: "Official one-way walk of 9.6 km from The bridge in front of the Cascata Nardis, by the Rifugio Cascate Nardis, as Madonna di Campiglio APT on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 9.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Cascata Nardis, the park path along the Sarca to the Valle di Lares and SAT 214 to the Lares waterfalls, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 9.6 km there and back, 330 m up and down, 3:30 h, Media, between 924 m and 1,251 m (Madonna di Campiglio APT on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Madonna di Campiglio APT, “Cascate Nardis, Val Genova la valle delle Cascate” (Outdooractive tour 37901963, with figures, directions and line)",
+          "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (Variante 2018, Giunta provinciale deliberation 2029 of 13 December 2019), Art. 28 c.6 c: dogs must always be kept on a lead in the park; the Val Genova is RSA7 (Art. 17), with no access, season or dog rule of its own",
+          "Parco Naturale Adamello Brenta, mobility FAQ: dogs may ride the park’s shuttle buses on a lead and with a muzzle",
+          "Comune di Caderzone Terme, Regolamento di polizia urbana (DCC 5 of 20 March 2003), Art. 30 c.2–3: dogs on a lead, at most 1.5 m in places open to the public; Comune di Giustino, Regolamento di polizia urbana (DCC 24 of 15 September 2014), Art. 31 c.1 b: a lead along streets and in public places; Comune di Massimeno: no dog rule is published online",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Madonna di Campiglio APT grades the walk Media, and about half the path is a mountain path (T2): wear proper shoes and take it slowly with your dog","The path runs beside the Sarca, a fast mountain river, and crosses side streams: keep your dog on its lead and out of the water"],
+      terrainType: "Woodland path and short stretches of forest road",
+      shadeDescription: "Mostly in conifer woods along the river; open at the Malga Genova meadows and at the waterfalls.",
+      terrainDescription: "A walk in the Val Genova, “the valley of the waterfalls”, in the Parco Naturale Adamello Brenta and its Geopark. A park path follows the Sarca river through conifer woods and over small bridges, gently up and down, from the Cascata Nardis, which drops more than 130 m, past the Cascata di Siniciaga to the roaring Lares waterfalls. The Malga Genova meadows on the way are good for a rest and a picnic.",
+      waterDescription: "The Sarca river runs beside the path all the way, and side streams cross it below the waterfalls; OSM maps no drinking fountain. Bring water and a bowl for your dog, and keep it out of the fast water.",
+      dogNotes: "Keep your dog on a lead all the way: the Parco Naturale Adamello Brenta requires dogs on a lead at all times anywhere in the park. On the park’s shuttle buses dogs need a lead and a muzzle.",
+      tips: "Park at the Cascata Nardis (paid in season) or take the park’s summer shuttle bus: 9.6 km there and back, about 3 h 30. Out of season some huts are closed and the shuttle does not run. The Malga Genova meadows are a good picnic spot.",
+      sourceLinks: [
+        { label: "Madonna di Campiglio APT, Cascate Nardis, Val Genova la valle delle Cascate (Outdooractive)", url: "https://www.outdooractive.com/it/r/37901963" },
+        { label: "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (PDF), Art. 28", url: "https://www.pnab.it/getFile?type=allegato&id=2464&code=e2d7b13498a021db381eaf04ded24d58" },
+        { label: "Parco Naturale Adamello Brenta, rules on wildlife and dogs", url: "https://www.pnab.it/it/ente/regolamento-fauna" },
+        { label: "Parco Naturale Adamello Brenta, mobility FAQ (dogs on the shuttle buses)", url: "https://www.pnab.it/it/utilita/faq-mobility" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.168227, lng: 10.713863, label: "The bridge in front of the Cascata Nardis, by the Rifugio Cascate Nardis, the published start" },
+      desc: "A walk along the Sarca river in the Val Genova, in the Adamello Brenta park, from the Cascata Nardis through the woods to the Lares waterfalls, and back the same way. 9.6 km, about 3 h 30."
+    },
+    'monterovere-rio-torto': {
+      // Hand audit: 2 December 2026, verified on arrival (Trentino batch 6, board walks on Outdooractive).
+      // APT Alpe Cimbra on Outdooractive: “SAT / E299 - Sentiero del Rio Torto”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Caldonazzo at Monterovere (Regolamento cani 2016, Art. 9 c.2 a: a lead of at most 1.5 m in urban areas and places open to the public; Art. 10: large dogs always on a lead) and Lavarone for the rest of the line (no police or animal regulation with a dog rule is published online). Protected: ZSC IT3120088 Palù di Monte Rovere and the riserva locale Laghetto, about 9% of the line, beside the path; the province’s conservation measures set no dog rule. Roads: the start crosses the SS349 and Via Trento at Monterovere (under 100 m); lanes 24% (the lane to the water works and service tracks). Built as a there-and-back on the board’s one-way line (owner rule): 9.8 km, 489 m up and down (29 + 460), about 3 h 50 measured by ORMA (DIN 33466). Grade Media; OSM marks about 3 km of path mountain_hiking (T2): caution line; the page advises against the fords after heavy rain: hazard line. High point 1,260 m: not a winter walk.
+      // The stored line follows the board’s own line, 96% and 97%.
+      area: "Monterovere – Malga Laghetto – Rio Torto (Alpe Cimbra)",
+      distance: 9.8,
+      elevation: 489,
+      hours: '3.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way: APT Alpe Cimbra publishes the walk one way down the valley (4.9 km, 29 m up, 460 m down); ORMA draws the same line back up to Monterovere.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the little chapel of San Rocco at Monterovere, built in 1844 by the community of Caldonazzo, on the saddle 6 km from Lavarone where the road for Luserna branches off. There is parking near the start.",
+        "sequence": "Take the path that drops into the fir wood and soon reaches the Avéz del Prinzep, a monumental silver fir more than 54 m tall. A comfortable path runs beside the Malga Laghetto biotope to the old Malga Laghetto holiday complex. Skirt the built-up area and take the small paved lane down to the water works, where the Rio Torto forest road begins, once an Austrian military road. It winds down the valley almost to the old border; near its end a path drops gradually to the stream bed, usually dry here. Ford the stream several times in a wild, untouched setting between steep slopes, past La Stretta, La Parada and La Stala to Le Trincee, where CAI path 598 climbs off towards Forte Belvedere. Ford the stream one last time to the Sella del Cavallo, at the fork for path 298 to Masetti. Turn here and come back the same way, uphill all the way to Monterovere.",
+        "switches": "Into the fir wood from the chapel of San Rocco; the Avéz del Prinzep; beside the Malga Laghetto biotope; round Malga Laghetto and down the lane to the water works; the Rio Torto forest road down the valley; the path down to the stream bed; the fords past La Stretta, La Parada and La Stala to Le Trincee; the last ford to the Sella del Cavallo; back the same way.",
+        "sources": [
+          {
+            "label": "APT Alpe Cimbra, SAT / E299 - Sentiero del Rio Torto (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/24373514",
+            "authority": "Azienda per il Turismo Alpe Cimbra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path beside the Palù di Monte Rovere biotope, on the walk (FranTN on Wikimedia Commons, CC BY-SA 4.0), 5 June 2018, 7 m from the line.",
+        route: "Official one-way walk of 4.9 km from The chapel of San Rocco at Monterovere, as APT Alpe Cimbra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 9.6 km, with 96% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "SAT E299 from the chapel of San Rocco at Monterovere, past the Avéz del Prinzep and Malga Laghetto, down the Rio Torto forest road and the stream-bed path to the Sella del Cavallo, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.9 km one way, 29 m of climb and 460 m of descent, 1:36 h, Media, between 800 m and 1,260 m (APT Alpe Cimbra on Outdooractive). Drawn there and back, the line measures 9.6 km with 489 m up and down; about 3 h 50 there and back measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Alpe Cimbra, “SAT / E299 - Sentiero del Rio Torto” (Outdooractive tour 24373514, with figures, directions and line)",
+          "Comune di Caldonazzo, Regolamento per la detenzione, possesso, conduzione e circolazione dei cani (DCC 21 of 28 April 2016, Art. 18 amended 2019), Art. 9 c.2 a: a lead of at most 1.5 m in urban areas and places open to the public; Art. 10: large dogs must be kept on a lead",
+          "Comune di Lavarone: no police or animal regulation with a dog rule is published online",
+          "Provincia autonoma di Trento, conservation measures for ZSC IT3120088 Palù di Monte Rovere: no dog rule",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The path fords the Rio Torto several times: APT Alpe Cimbra advises against the fords after heavy rain","About 3 km of the path is a mountain path (T2) in a wild, steep-sided valley: wear proper shoes and take it slowly with your dog","The whole 460 m descent has to be climbed again on the way back: keep some energy for your dog","The start crosses the SS349 at Monterovere: keep your dog on a lead at the road"],
+      terrainType: "Woodland path, forest road and stream-bed path",
+      shadeDescription: "Fir wood at the start and woods on the valley sides; the stream bed and the biotope are more open.",
+      terrainDescription: "A historic path down the Rio Torto valley, the old link between the Val d’Astico and the upper Valsugana, used by emigrants, smugglers and, around the First World War, by patrols guarding the border between Austria-Hungary and Italy. It starts at the 1844 chapel of San Rocco at Monterovere, passes the Avéz del Prinzep, a monumental silver fir over 54 m tall, and the Palù di Monte Rovere biotope, then follows an old Austrian military road and a path down the wild stream bed to the old frontier.",
+      waterDescription: "The Rio Torto runs down the valley, but its bed is usually dry in this part; OSM maps no drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m at Monterovere: Caldonazzo’s dog regulation requires one in urban areas and places open to the public, and large dogs on a lead everywhere in the commune.",
+      tips: "Park near the chapel at Monterovere: 9.8 km there and back with 489 m of climb, about 3 h 50 by ORMA’s estimate. The way down is easy; save energy for the climb back. Skip it after heavy rain, when the fords are not advised.",
+      sourceLinks: [
+        { label: "APT Alpe Cimbra, SAT / E299 - Sentiero del Rio Torto (Outdooractive)", url: "https://www.outdooractive.com/it/r/24373514" },
+        { label: "Comune di Caldonazzo, Regolamento cani (PDF), Art. 9–10", url: "https://www.comune.caldonazzo.tn.it/content/download/671/11457/2/Regolamento%2Bcani.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.961427, lng: 11.297405, label: "The chapel of San Rocco at Monterovere, the published start" },
+      desc: "A historic border path from Monterovere past a giant silver fir and the Palù di Monte Rovere down the wild Rio Torto valley to the old frontier, and back the same way. 9.8 km, about 3 h 50."
     }
   };
 
