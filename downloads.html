@@ -15,6 +15,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261201-13">
 <style>
+.saved-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;border-bottom:1px solid var(--paper-line);}
+.saved-tabs a{padding:9px 14px;margin-bottom:-1px;border-bottom:2px solid transparent;color:var(--ink-soft);font:700 14px 'Inter',sans-serif;text-decoration:none;}
+.saved-tabs a:hover{color:var(--ink);}
+.saved-tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent);}
+.saved-tabs a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px;}
+</style>
+<style>
   .od-wrap{max-width:900px;margin:0 auto;padding:30px 34px 64px;}
   .od-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:16px;}
   .od-heading h1{font-size:clamp(28px,5vw,38px);margin:0;}
@@ -73,11 +80,15 @@
   <a href="browse-trails.html" data-i18n="downloads.back" style="font-size:13px;font-weight:700;color:var(--accent);text-decoration:none;">&larr; Trails</a>
   <div class="od-heading">
     <div>
-      <div class="od-kicker" data-i18n="downloads.device">This device</div>
-      <h1 class="serif" data-i18n="downloads.title">Downloaded trails</h1>
+      <h1 class="serif" data-i18n="saved.title">Saved</h1>
     </div>
     <div id="downloadsSummary" class="od-summary" hidden></div>
   </div>
+  <nav class="saved-tabs" aria-label="Saved" data-i18n-aria-label="saved.tabs.label">
+    <a href="saved.html" data-saved-tab="trails" data-i18n="saved.tabs.trails">Trails</a>
+    <a href="saved.html#drafts" data-saved-tab="drafts" data-i18n="saved.tabs.drafts">Drafts</a>
+    <a href="downloads.html" data-saved-tab="phone" aria-current="page" data-i18n="saved.tabs.phone">On this phone</a>
+  </nav>
   <p data-i18n="downloads.subtitle" style="margin:9px 0 0;color:var(--ink-soft);font-size:14px;line-height:1.55;">Open, update, or remove offline trail maps stored in this browser.</p>
 
   <div id="downloadsSignedOut" class="od-note" hidden>
@@ -167,8 +178,8 @@
   </div>
 </footer>
 
-<script src="mobile-nav.js?v=20261201-53"></script>
-<script src="i18n.js?v=20261201-55"></script>
+<script src="mobile-nav.js?v=20261202-70"></script>
+<script src="i18n.js?v=20261202-70"></script>
 <script type="module" src="firebase-init.js"></script>
 <script src="icon-system.js?v=20260815-4" defer></script>
 <script src="auth-ui.js?v=20261201-53" defer></script>

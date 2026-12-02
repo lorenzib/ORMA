@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tremosine-monte-bestone-panorami",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 214,
+    "highestPointM": 891,
+    "expectedDuration": "1 h 25 min",
+    "difficulty": "Moderate",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 45.789589,
+    "lng": 10.761624,
+    "label": "Località Campi above Voltino, Tremosine sul Garda, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 1.2 km of mountain path (T2) on the ridge and the summit: stony and steep in places, sure footing needed.",
+    "The first stretch of the descent from the summit bell is steep and can be slippery after rain: keep your dog close and go slowly.",
+    "Little shade on the open ridge: in summer go early or late, and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Bestone above Tremosine": "Il Monte Bestone sopra Tremosine",
+    "Località Campi above Voltino, Tremosine sul Garda, the published start": "Località Campi sopra Voltino, Tremosine sul Garda, la partenza ufficiale",
+    "About 1.2 km of mountain path (T2) on the ridge and the summit: stony and steep in places, sure footing needed.": "Circa 1,2 km di sentiero di montagna (T2) in cresta e in vetta: sassoso e ripido in alcuni punti, serve passo sicuro.",
+    "The first stretch of the descent from the summit bell is steep and can be slippery after rain: keep your dog close and go slowly.": "Il primo tratto della discesa dalla campana di vetta è ripido e può essere scivoloso dopo la pioggia: tieni il cane vicino e scendi piano.",
+    "Little shade on the open ridge: in summer go early or late, and carry water for your dog.": "Poca ombra sulla cresta scoperta: d’estate parti presto o tardi e porta acqua per il cane."
+  }
+}

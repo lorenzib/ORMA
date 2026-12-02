@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpbachtal-reintalersee-kramsach",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 15,
+    "highestPointM": 597,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 47.459694,
+    "lng": 11.888344,
+    "label": "Reintaler See car park, Kramsach (579 m)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Dogs are not allowed in the lake: keep your dog on a lead and out of the water, above all at the bathing areas in summer.",
+    "Only step on the ice in winter where signs say it has been checked and opened.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Round the Reintaler See": "Giro del Reintaler See",
+    "Reintaler See car park, Kramsach (579 m)": "Parcheggio del Reintaler See, Kramsach (579 m)",
+    "Dogs are not allowed in the lake: keep your dog on a lead and out of the water, above all at the bathing areas in summer.": "I cani non possono entrare nel lago: tieni il cane al guinzaglio e fuori dall’acqua, soprattutto vicino alle zone balneari d’estate.",
+    "Only step on the ice in winter where signs say it has been checked and opened.": "D’inverno sali sul ghiaccio solo dove i cartelli dicono che è stato controllato e aperto."
+  }
+}

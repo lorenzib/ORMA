@@ -64,10 +64,11 @@ html.orma-app #returningCustomerHomepage[hidden]{display:flex !important;}
 html.orma-app #liNewWrap{display:none !important;}
 /* Every area the homepage places a toolbar item in needs a row here, or the
    grid invents extra columns and squeezes the headline into a narrow strip.
-   "areas" holds the Country / Region / Valley pickers (homepage-editorial.css). */
+   Country / Region / Valley open from the place in the headline now, so
+   they need no row (homepage-editorial.css). */
 html.orma-app body.mhome-active #returningCustomerHomepage #liToolbar{
   grid-template-columns:minmax(0,1fr) auto;
-  grid-template-areas:"greet greet" "today today" "search filters" "areas areas" "nudge nudge";
+  grid-template-areas:"greet greet" "today today" "search filters" "nudge nudge";
 }
 /* "Show all trails" already heads the list; its footer link repeated it and
    took a row of the sheet away from the trails. */
@@ -145,7 +146,7 @@ html.orma-app .li-rating-kick{display:none;}
   html.orma-app body .td2-actrow>#getDirectionsBtn,
   html.orma-app body .td2-actrow>#heroStartHike{position:fixed;z-index:55;bottom:calc(var(--app-tab) + 10px);height:44px;min-height:44px;box-sizing:border-box;border-radius:12px;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;}
   html.orma-app body .td2-actrow>#getDirectionsBtn{left:16px;width:calc(42% - 20px);padding:0 10px;background:#FFFFFF;color:#2E4034;border:1px solid #DEDDD0;}
-  html.orma-app body .td2-actrow>#heroStartHike{right:16px;width:calc(58% - 20px);padding:0 12px;background:#3E7A91;color:#FFFFFF;border:0;}
+  html.orma-app body .td2-actrow>#heroStartHike{right:16px;width:calc(58% - 20px);padding:0 12px;background:#2E4034;color:#FFFFFF;border:0;}
   html.orma-app body .td2-actrow>#heroStartHike[hidden]{display:none;}
   html.orma-app body .td2-actrow>#heroStartHike.recording{background:#9C3A25;}
 

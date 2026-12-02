@@ -14,8 +14,13 @@
  *   node scouting/tools/discover.js slugs --work <dir> [--min 3]
  *       Reads one sample tour per area slug (five for big slugs) and keeps the
  *       slugs with a sample near an ORMA locality -> <dir>/slugs.json.
- *   node scouting/tools/discover.js tours --work <dir> [--budget 2000]
- *       Reads every walking tour of the kept slugs, resumably
+ *   node scouting/tools/discover.js sources --work <dir>
+ *       One page per official or borderline publisher seen in the samples:
+ *       its route count and the 50 routes it lists -> <dir>/sources.json.
+ *   node scouting/tools/discover.js tours --work <dir> [--budget 2000] [--max-rank 2]
+ *       Reads the walking tours of the kept slugs, resumably, most promising
+ *       first: routes an official publisher lists (rank 0), slugs whose sample
+ *       was official (1), borderline (2); the rest (3) only with --max-rank 3
  *       -> <dir>/tours.jsonl (one parsed page a line; pages are not kept).
  *   node scouting/tools/discover.js pools --work <dir> [--write] [--date YYYY-MM-DD]
  *       Groups the official publishers' in-scope tours into pools. Prints the
@@ -341,15 +346,21 @@ function knownIds(root = ROOT) {
   return ids;
 }
 
-async function stageTours(work, { budget = 2000, ...options } = {}) {
+async function stageTours(work, { budget = 2000, maxRank = 2, ...options } = {}) {
   const slugs = JSON.parse(fs.readFileSync(path.join(work, 'slugs.json'), 'utf8'));
   const toursFile = path.join(work, 'tours.jsonl');
-  const seen = new Set(readJsonl(toursFile).map(tour => tour.id));
+  const read = readJsonl(toursFile);
+  const seen = new Set(read.map(tour => tour.id));
   const known = knownIds();
+  const sourcesFile = path.join(work, 'sources.json');
+  const rank = tourRanker(read, fs.existsSync(sourcesFile) ? JSON.parse(fs.readFileSync(sourcesFile, 'utf8')) : {});
   const todo = walkingUrls(work).filter(item => slugs[item.parts.slug] && slugs[item.parts.slug].inScope)
     .filter(item => !seen.has(item.parts.id) && !known.has(item.parts.id))
-    .filter(item => !TITLE_OUT.test(item.parts.name.replace(/-/g, ' ')));
-  console.log(`[discover] ${todo.length} walking tours left to read in ${Object.values(slugs).filter(s => s.inScope).length} slugs; reading up to ${budget}`);
+    .filter(item => !TITLE_OUT.test(item.parts.name.replace(/-/g, ' ')))
+    .map(item => ({ ...item, rank: rank(item) })).filter(item => item.rank <= maxRank)
+    .sort((a, b) => a.rank - b.rank);
+  const byRank = [0, 1, 2, 3].map(r => todo.filter(item => item.rank === r).length);
+  console.log(`[discover] ${todo.length} walking tours left to read (listed by an official publisher ${byRank[0]}, official slugs ${byRank[1]}, borderline ${byRank[2]}${maxRank >= 3 ? `, the rest ${byRank[3]}` : ''}); reading up to ${budget}`);
   let done = 0;
   await inParallel(todo.slice(0, budget), WORKERS, async item => {
     const tour = await fetchTour(item.url, options);
@@ -358,6 +369,69 @@ async function stageTours(work, { budget = 2000, ...options } = {}) {
     if (done % 100 === 0) console.log(`[discover] read ${done} of ${Math.min(budget, todo.length)}`);
   });
   console.log(`[discover] read ${done}; ${Math.max(0, todo.length - done)} left for the next run`);
+}
+
+// ---------------------------------------------------------------- publishers
+
+const SOURCE = id => `https://www.outdooractive.com/en/source/x/${id}/`;
+
+/** A publisher's page: its name, how many routes it has, and the first 50 it lists. */
+function parseSourcePage(html, sourceId) {
+  // The count is only in the meta description ("… · 271 routes · 2 authors").
+  const description = (String(html).match(/<meta\s+name="description"\s+content="([^"]*)"/i) || [])[1] || '';
+  const routes = number((description.match(/([\d.,]+)\s+routes?\b/i) || [])[1]);
+  const title = (String(html).match(/<title>([^<]*)<\/title>/i) || [])[1] || '';
+  const name = title.split(/\s+[•|–-]\s+|&bull;/)[0].replace(/&amp;/g, '&').trim();
+  const listed = [...new Set((String(html).match(/https:\/\/www\.outdooractive\.com\/en\/route\/[a-z-]+\/[^"'\s<>]+?\/\d+\//g) || []))];
+  return { sourceId: String(sourceId), name, routes: routes === null ? null : routes, listed };
+}
+
+const rankOfKind = kind => (kind === 'official' ? 0 : kind === 'review' ? 1 : 2);
+
+/** The publishers worth sizing: official or borderline ones seen in the samples. */
+function sourcesToSize(tours) {
+  const out = new Map();
+  for (const tour of tours) {
+    if (!tour || tour.status !== 200 || !tour.sourceId) continue;
+    const kind = classifyPublisher(tour.publisher || '', tour.verifiedPartner);
+    if (kind === 'no') continue;
+    if (!out.has(tour.sourceId)) out.set(tour.sourceId, { sourceId: tour.sourceId, publisher: tour.publisher, kind });
+  }
+  return [...out.values()];
+}
+
+async function stageSources(work, options = {}) {
+  const file = path.join(work, 'sources.json');
+  const sources = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
+  const todo = sourcesToSize(readJsonl(path.join(work, 'tours.jsonl'))).filter(s => !sources[s.sourceId]);
+  console.log(`[discover] sizing ${todo.length} publishers (${Object.keys(sources).length} done before)`);
+  await inParallel(todo, WORKERS, async s => {
+    const { status, body } = await politeGet(SOURCE(s.sourceId), options);
+    sources[s.sourceId] = status === 200 ? { ...parseSourcePage(body, s.sourceId), publisher: s.publisher, kind: s.kind } : { sourceId: s.sourceId, publisher: s.publisher, kind: s.kind, status };
+    fs.writeFileSync(file, JSON.stringify(sources, null, 1));
+  });
+  console.log(`[discover] ${Object.keys(sources).length} publishers sized: ${file}`);
+  return sources;
+}
+
+/**
+ * Which tours to read first: the routes an official publisher lists on its own
+ * page, then tours in slugs whose sample was official, then borderline ones.
+ * Everything else is rank 3, read only with --max-rank 3.
+ */
+function tourRanker(tours, sources) {
+  const listed = new Map();
+  for (const s of Object.values(sources || {})) for (const url of s.listed || []) {
+    const id = tourId(url);
+    listed.set(id, Math.min(listed.has(id) ? listed.get(id) : 9, s.kind === 'official' ? 0 : 2));
+  }
+  const slugRank = {};
+  for (const tour of tours) {
+    if (!tour || tour.status !== 200 || !tour.slug) continue;
+    const r = rankOfKind(classifyPublisher(tour.publisher || '', tour.verifiedPartner)) + 1;
+    slugRank[tour.slug] = Math.min(slugRank[tour.slug] || 3, r);
+  }
+  return item => Math.min(listed.has(item.parts.id) ? listed.get(item.parts.id) : 3, slugRank[item.parts.slug] || 3);
 }
 
 /** Official in-scope tours, grouped by publisher, minus what is known already. */
@@ -376,7 +450,7 @@ function buildPools(tours, { localities, known = new Set(), queuedPublishers = n
     if (!target.has(tour.publisher)) target.set(tour.publisher, { publisher: tour.publisher, sourceId: tour.sourceId, regions: {}, tours: [] });
     const pool = target.get(tour.publisher);
     pool.regions[scope.region] = (pool.regions[scope.region] || 0) + 1;
-    pool.tours.push({ ...tour, region: scope.region, valley: scope.valley, known: known.has(tour.id) });
+    pool.tours.push({ ...tour, region: scope.region, valley: scope.valley, nearKm: scope.km, known: known.has(tour.id) });
   }
   const finish = pool => {
     const region = Object.entries(pool.regions).sort((a, b) => b[1] - a[1])[0][0];
@@ -393,11 +467,21 @@ function tsvRow(tour) {
   return cells.join('\t');
 }
 
-function queueRow(number, pool, date) {
+// A pool whose walks start well away from every site locality is probably in
+// a valley the site does not cover yet (another country or region): the
+// region is then only the nearest one, and the row says so.
+const OUTSIDE_KM = 12;
+
+function queueRow(number, pool, date, sources = {}) {
   const valleys = [...new Set(pool.fresh.map(tour => tour.valley).filter(Boolean))].slice(0, 4).join(', ');
-  const notes = `${pool.fresh.length} tours found by pool discovery on ${date}, ${pool.withinSize} within the published size limits${valleys ? ` (${valleys})` : ''}. `
+  const near = pool.fresh.map(tour => tour.nearKm).filter(km => typeof km === 'number').sort((a, b) => a - b);
+  const medianKm = near.length ? near[Math.floor(near.length / 2)] : null;
+  const outside = medianKm !== null && medianKm > OUTSIDE_KM;
+  const size = sources[pool.sourceId] && typeof sources[pool.sourceId].routes === 'number' ? `${sources[pool.sourceId].routes} routes on Outdooractive in all sports; ` : '';
+  const notes = `${size}${pool.fresh.length} new walks found by pool discovery on ${date}, ${pool.withinSize} within the published size limits${valleys ? ` (nearest site localities: ${valleys})` : ''}. `
+    + (outside ? `The walks start a median ${Math.round(medianKm)} km from the nearest site locality, so this is probably a valley or country the site does not cover yet: owner, in scope? ` : '')
     + `Publisher page: https://www.outdooractive.com/en/source/x/${pool.sourceId}/. Confirm it is official on one page before screening.`;
-  return `| ${number} | ${pool.publisher.replace(/\|/g, '/')} | ${pool.region} | | ${notes} | proposed (discovery ${date}) |`;
+  return `| ${number} | ${pool.publisher.replace(/\|/g, '/')} | ${pool.region}${outside ? ' (nearest)' : ''} | | ${notes} | proposed (discovery ${date}) |`;
 }
 
 function queuedPublishersOf(queueMarkdown) {
@@ -412,16 +496,18 @@ function queuedPublishersOf(queueMarkdown) {
   return names;
 }
 
-function poolsReport(result, date, minFresh) {
+function poolsReport(result, date, minFresh, sources = {}) {
   const lines = [`# Pool discovery, ${date}`, '',
     'Made by `scouting/tools/discover.js` from Outdooractive\'s tour sitemap. A tour counts when its start is within 30 km of an ORMA locality (regions-config.js) and its publisher is a verified partner with an authority name (RULES.md, "Sources"). "New" leaves out tours already in the candidates file or on the site.', '',
-    '## Official pools', '', '| Publisher | Region | New tours | Within size | In the queue |', '|---|---|---|---|---|'];
+    '"Routes on OA" is the count on the publisher\'s own page (every sport); "new tours" are the walks read so far.', '',
+    '## Official pools', '', '| Publisher | Region | Routes on OA | New tours | Within size | In the queue |', '|---|---|---|---|---|---|'];
+  const routes = pool => { const s = sources[pool.sourceId]; return s && s.routes !== null && s.routes !== undefined ? s.routes : '?'; };
   for (const pool of result.official.filter(p => p.fresh.length >= minFresh)) {
-    lines.push(`| ${pool.publisher.replace(/\|/g, '/')} | ${pool.region} | ${pool.fresh.length} | ${pool.withinSize} | ${pool.alreadyQueued ? 'yes' : 'no'} |`);
+    lines.push(`| ${pool.publisher.replace(/\|/g, '/')} | ${pool.region} | ${routes(pool)} | ${pool.fresh.length} | ${pool.withinSize} | ${pool.alreadyQueued ? 'yes' : 'no'} |`);
   }
-  lines.push('', '## Verified partners to check (owner call: official or not?)', '', '| Publisher | Region | New tours | Within size |', '|---|---|---|---|');
+  lines.push('', '## Verified partners to check (owner call: official or not?)', '', '| Publisher | Region | Routes on OA | New tours | Within size | In the queue |', '|---|---|---|---|---|---|');
   for (const pool of result.review.filter(p => p.fresh.length >= minFresh)) {
-    lines.push(`| ${pool.publisher.replace(/\|/g, '/')} | ${pool.region} | ${pool.fresh.length} | ${pool.withinSize} |`);
+    lines.push(`| ${pool.publisher.replace(/\|/g, '/')} | ${pool.region} | ${routes(pool)} | ${pool.fresh.length} | ${pool.withinSize} | ${pool.alreadyQueued ? 'yes' : 'no'} |`);
   }
   return `${lines.join('\n')}\n`;
 }
@@ -432,7 +518,8 @@ function stagePools(work, { write = false, date = new Date().toISOString().slice
   const result = buildPools(readJsonl(path.join(work, 'tours.jsonl')), {
     localities: loadLocalities(root), known: knownIds(root), queuedPublishers: queuedPublishersOf(queue),
   });
-  const report = poolsReport(result, date, minFresh);
+  const sourcesFile = path.join(work, 'sources.json');
+  const report = poolsReport(result, date, minFresh, fs.existsSync(sourcesFile) ? JSON.parse(fs.readFileSync(sourcesFile, 'utf8')) : {});
   fs.writeFileSync(path.join(work, 'pools.md'), report);
   const official = result.official.filter(pool => pool.fresh.length >= minFresh);
   const fresh = official.reduce((sum, pool) => sum + pool.fresh.length, 0);
@@ -446,7 +533,8 @@ function stagePools(work, { write = false, date = new Date().toISOString().slice
   fs.writeFileSync(path.join(root, 'scouting', 'pools', `discovered-${date}.md`), report);
   const tableEnd = queue.split('\n').reduce((last, line, index) => (/^\| \d+ \|/.test(line) ? index : last), -1);
   const lastNumber = Math.max(0, ...queue.split('\n').map(line => (line.match(/^\| (\d+) \|/) || [])[1]).filter(Boolean).map(Number));
-  const newRows = official.filter(pool => !pool.alreadyQueued).map((pool, index) => queueRow(lastNumber + index + 1, pool, date));
+  const sizes = fs.existsSync(sourcesFile) ? JSON.parse(fs.readFileSync(sourcesFile, 'utf8')) : {};
+  const newRows = official.filter(pool => !pool.alreadyQueued).map((pool, index) => queueRow(lastNumber + index + 1, pool, date, sizes));
   if (newRows.length && tableEnd >= 0) {
     const lines = queue.split('\n');
     lines.splice(tableEnd + 1, 0, ...newRows);
@@ -462,9 +550,10 @@ async function main(argv = process.argv.slice(2)) {
   fs.mkdirSync(work, { recursive: true });
   if (stage === 'sitemap') return stageSitemap(work);
   if (stage === 'slugs') return stageSlugs(work, { min: Number(arg(argv, '--min', 3)) });
-  if (stage === 'tours') return stageTours(work, { budget: Number(arg(argv, '--budget', 2000)) });
+  if (stage === 'sources') return stageSources(work);
+  if (stage === 'tours') return stageTours(work, { budget: Number(arg(argv, '--budget', 2000)), maxRank: Number(arg(argv, '--max-rank', 2)) });
   if (stage === 'pools') return stagePools(work, { write: argv.includes('--write'), date: arg(argv, '--date') || undefined, minFresh: Number(arg(argv, '--min-new', 5)) });
-  console.error('usage: discover.js sitemap|slugs|tours|pools --work <dir> (see the header)');
+  console.error('usage: discover.js sitemap|slugs|sources|tours|pools --work <dir> (see the header)');
   process.exitCode = 2;
   return null;
 }
@@ -473,5 +562,5 @@ if (require.main === module) main().catch(error => { console.error(`[discover] $
 
 module.exports = {
   WALK_CATEGORIES, TITLE_OUT, urlParts, tourId, scopeOf, loadLocalities, parseTourPage, classifyPublisher, withinPublishedSize,
-  buildPools, tsvRow, queueRow, queuedPublishersOf, poolsReport, politeGet, samplesOf, reserveSlot, inParallel, PACE_MS,
+  buildPools, tsvRow, queueRow, parseSourcePage, sourcesToSize, tourRanker, queuedPublishersOf, poolsReport, politeGet, samplesOf, reserveSlot, inParallel, PACE_MS,
 };

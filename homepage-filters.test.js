@@ -603,7 +603,8 @@ describe('returning homepage region + valley filters', () => {
     await vm.runInContext('renderReturningHomepage(null);', context);
     expect(document.getElementById('liAccountName').textContent).toBe('Teo');
     expect(document.getElementById('liDogCtxName').textContent).toBe('Teo');
-    expect(document.querySelector('.li-match-lbl').textContent).toBe('For Teo');
+    // "Strong option for Teo", one line on the photo.
+    expect(document.querySelector('.li-match-lbl').textContent).toBe('for Teo');
     // The reasons are the card's own "Why it fits" list, not a tooltip of the
     // engine's sentences.
     expect(document.querySelector('.li-match').hasAttribute('title')).toBe(false);
@@ -841,7 +842,8 @@ describe('returning homepage region + valley filters', () => {
     expect(country.value).toBe('FR');
     await vm.runInContext('renderReturningHomepage({ name:"Teo" });', context);
     const place = document.querySelector('#liToolbarGreeting [data-li-head="area"]');
-    expect(place.tagName).toBe('SPAN');
+    // The place is pressed to open Where to look (Country, Region, Valley).
+    expect(place.tagName).toBe('BUTTON');
     expect(place.textContent).toBe('in Savoy');
     expect(document.querySelectorAll('#returningTrailList .li-row')).toHaveLength(3);
 

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tino-aime-gravere-losa-direct",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.4,
+    "ascentM": 380,
+    "highestPointM": 1177,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 81
+  },
+  "trailhead": {
+    "lat": 45.122488,
+    "lng": 7.019593,
+    "label": "Gravere, Via Europa, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.6 km (out and back) is graded T2 (mountain path): the old mule track to the Losa is steep and stony, so take it slowly with older or short-legged dogs.",
+    "All 380 m of climbing comes in the first 2 km: keep a steady pace and give your dog breaks and water.",
+    "The road out of Gravere and the white road to Alteretto carry the odd car: keep your dog close on them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A)": "Sui passi di Tino Aime, tappa 2A: da Gravere a Madonna della Losa per la via diretta",
+    "Gravere, Via Europa, the published start": "Gravere, via Europa, la partenza indicata",
+    "About 1.6 km (out and back) is graded T2 (mountain path): the old mule track to the Losa is steep and stony, so take it slowly with older or short-legged dogs.": "Circa 1,6 km (andata e ritorno) sono di grado T2 (sentiero di montagna): la vecchia mulattiera per la Losa è ripida e sassosa, affrontala con calma con cani anziani o dalle zampe corte.",
+    "All 380 m of climbing comes in the first 2 km: keep a steady pace and give your dog breaks and water.": "Tutti i 380 m di salita sono nei primi 2 km: tieni un passo regolare e fai fare pause al cane, con acqua.",
+    "The road out of Gravere and the white road to Alteretto carry the odd car: keep your dog close on them.": "Sulla strada da Gravere e sulla strada bianca per Alteretto passa qualche auto: tieni il cane vicino."
+  }
+}

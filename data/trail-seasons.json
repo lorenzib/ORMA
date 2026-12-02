@@ -65,6 +65,18 @@
         }
       }
     },
+    "albiano-lago-di-santa-colomba": {
+      "highPoint": 948,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 948
+      }
+    },
     "alleghe-dolomiti-in-miniatura": {
       "highPoint": 1385,
       "recommended": {
@@ -82,6 +94,30 @@
           "url": "https://www.outdooractive.com/it/r/802959689",
           "accessedAt": "2026-11-16"
         }
+      }
+    },
+    "alpbachtal-berglsteiner-see": {
+      "highPoint": 762,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 762
+      }
+    },
+    "alpbachtal-reintalersee-kramsach": {
+      "highPoint": 597,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 597
       }
     },
     "alpe-siusi": {
@@ -491,6 +527,18 @@
         "highPoint": 250
       }
     },
+    "ascona-locarno-arcegno-energy-places": {
+      "highPoint": 445,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 445
+      }
+    },
     "ascona-locarno-foroglio-calnegia-foroglio": {
       "highPoint": 1105,
       "recommended": {
@@ -643,6 +691,25 @@
         "highPoint": 996
       }
     },
+    "biacesa-san-giovanni-bivacco-arcioni": {
+      "highPoint": 845,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Garda Trentino, Chiesa di San Giovanni – Bivacco Arcioni (Outdooractive, recommended months: May to November)",
+          "url": "https://www.outdooractive.com/it/r/2807320",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "highPoint": 2131,
       "snow": {
@@ -657,6 +724,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2131
+      }
+    },
+    "bosentino-madonna-del-feles": {
+      "highPoint": 897,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 897
       }
     },
     "brentonico-cazzano": {
@@ -3223,6 +3302,54 @@
         "highPoint": 1099
       }
     },
+    "interlaken-iseltwald-muoschbachweg": {
+      "highPoint": 815,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 815
+      }
+    },
+    "interlaken-iseltwald-panorama": {
+      "highPoint": 916,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 916
+      }
+    },
+    "interlaken-iseltwald-senggflueweg": {
+      "highPoint": 707,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 707
+      }
+    },
+    "interlaken-sigriswil-blueme": {
+      "highPoint": 1372,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1372
+      }
+    },
     "isere-boucle-du-couzon": {
       "highPoint": 1137,
       "snow": {
@@ -3564,6 +3691,30 @@
         "highPoint": 633
       }
     },
+    "laghi-ameno-anello-azzurro": {
+      "highPoint": 536,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 536
+      }
+    },
+    "laghi-mergozzo-montorfano": {
+      "highPoint": 344,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 344
+      }
+    },
     "lago-braies": {
       "highPoint": 1500,
       "recommended": {
@@ -3819,6 +3970,30 @@
         "highPoint": 763
       }
     },
+    "ledro-trek-low-pieve-mezzolago": {
+      "highPoint": 851,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Garda Trentino, Ledro Trek Low short (Outdooractive, recommended months: all year)",
+          "url": "https://www.outdooractive.com/it/r/813081575",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
       "highPoint": 1180,
       "snow": {
@@ -3915,6 +4090,66 @@
         }
       }
     },
+    "liguria-beactive-antola-casa-del-romano": {
+      "highPoint": 1558,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1558
+      }
+    },
+    "liguria-beactive-biassa-monesteroli": {
+      "highPoint": 524,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 524
+      }
+    },
+    "liguria-beactive-montenero-riomaggiore": {
+      "highPoint": 316,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 316
+      }
+    },
+    "liguria-beactive-sestri-punta-manara": {
+      "highPoint": 190,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 190
+      }
+    },
+    "liguria-beactive-velva-monte-alpe": {
+      "highPoint": 1015,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1015
+      }
+    },
     "liguria-beigua-foresta-deiva": {
       "highPoint": 624,
       "snow": {
@@ -3949,6 +4184,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 756
+      }
+    },
+    "liguria-finale-balcone-sul-mare": {
+      "highPoint": 194,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 194
       }
     },
     "liguria-genova-righi-trensasco": {
@@ -4033,6 +4280,45 @@
         ],
         "likelihood": "occasional",
         "highPoint": 397
+      }
+    },
+    "malcesine-faigo-san-michele": {
+      "highPoint": 583,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Regione del Veneto / Comune di Malcesine, A Faigo e a San Michele sul sentiero della Salute (Outdooractive, recommended months: all year)",
+          "url": "https://www.outdooractive.com/it/r/53073019",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
+    "malga-bissina-val-di-fumo": {
+      "highPoint": 1882,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1882
       }
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
@@ -4369,6 +4655,90 @@
         }
       }
     },
+    "mezzolombardo-giro-dei-ponti": {
+      "highPoint": 223,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 223
+      }
+    },
+    "mezzolombardo-val-del-ri": {
+      "highPoint": 984,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 984
+      }
+    },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "highPoint": 442,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 442
+      }
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "highPoint": 658,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 658
+      }
+    },
+    "monferrato-rocchetta-tanaro-parco": {
+      "highPoint": 219,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 219
+      }
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "highPoint": 300,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 300
+      }
+    },
+    "monterovere-rio-torto": {
+      "highPoint": 1255,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1255
+      }
+    },
     "mori-nagia-grom": {
       "highPoint": 776,
       "snow": {
@@ -4391,6 +4761,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 500
+      }
+    },
+    "nosellari-lago-di-lavarone": {
+      "highPoint": 1166,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1166
       }
     },
     "nuvolau": {
@@ -7233,6 +7615,18 @@
         "highPoint": 832
       }
     },
+    "passo-sommo-forte-sommo-alto": {
+      "highPoint": 1581,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1581
+      }
+    },
     "piancavallo": {
       "highPoint": 1358,
       "snow": {
@@ -7257,6 +7651,18 @@
         "highPoint": 659
       }
     },
+    "piedmont-tino-aime-carboneri-frais": {
+      "highPoint": 1481,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1481
+      }
+    },
     "piedmont-tino-aime-gravere-losa": {
       "highPoint": 1332,
       "snow": {
@@ -7267,6 +7673,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1332
+      }
+    },
+    "piedmont-tino-aime-gravere-losa-direct": {
+      "highPoint": 1177,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1177
       }
     },
     "piedmont-tino-aime-losa-meana": {
@@ -7308,6 +7726,27 @@
           "label": "Dolomites 3 Zinnen tourist board",
           "url": "https://www.dreizinnen.com/de/activity/sommerwanderung-parkplatz-pl-tzwiese-strudelkopf_50065",
           "accessedAt": "2026-11-06"
+        }
+      }
+    },
+    "pregasina-punta-larici": {
+      "highPoint": 860,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Garda Trentino, Punta Larici (Outdooractive, recommended months: March to November)",
+          "url": "https://www.outdooractive.com/it/r/28287877",
+          "accessedAt": "2026-12-02"
         }
       }
     },
@@ -7723,6 +8162,30 @@
         "highPoint": 298
       }
     },
+    "riva-monte-brione-forti": {
+      "highPoint": 306,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Garda Trentino, I Forti del Monte Brione (Outdooractive, recommended months: all year)",
+          "url": "https://www.outdooractive.com/it/r/1522644",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "rovereto-camminando-nella-pace": {
       "highPoint": 362,
       "snow": {
@@ -7938,6 +8401,30 @@
           ]
         }
       ]
+    },
+    "seefeld-rundwanderung-gleirschhoehe": {
+      "highPoint": 1094,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1094
+      }
+    },
+    "seefeld-rundwanderung-um-den-weidachsee": {
+      "highPoint": 1170,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1170
+      }
     },
     "seefeld-wanderung-zur-haemmermoosalm": {
       "highPoint": 1406,
@@ -8241,6 +8728,104 @@
         ],
         "likelihood": "occasional",
         "highPoint": 654
+      }
+    },
+    "surselva-brigels-la-cuorta": {
+      "highPoint": 1275,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1275
+      }
+    },
+    "surselva-brigels-lake-loop": {
+      "highPoint": 1297,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1297
+      }
+    },
+    "surselva-brigels-naul": {
+      "highPoint": 1368,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1368
+      }
+    },
+    "surselva-brigels-plaun-da-plaids": {
+      "highPoint": 1559,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1559
+      }
+    },
+    "surselva-brigels-survitg": {
+      "highPoint": 1517,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1517
+      }
+    },
+    "surselva-obersaxen-meierhof-pifal": {
+      "highPoint": 1430,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1430
+      }
+    },
+    "surselva-valendas-alix": {
+      "highPoint": 830,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 830
+      }
+    },
+    "surselva-vella-triel": {
+      "highPoint": 1617,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1617
       }
     },
     "talucco-ecomuseo-carbonaie": {
@@ -8974,6 +9559,30 @@
         }
       }
     },
+    "tremosine-monte-bestone-panorami": {
+      "highPoint": 891,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Comunità Montana Parco Alto Garda Bresciano, Bestone – Panorami sul Garda (Outdooractive, recommended months: all year; “percorribile in tutte le stagioni”)",
+          "url": "https://www.outdooractive.com/it/r/811002368",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "trento-cadine-sorasas": {
       "highPoint": 791,
       "snow": {
@@ -8984,6 +9593,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 791
+      }
+    },
+    "tret-cascata-punto-panoramico": {
+      "highPoint": 1167,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1167
       }
     },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
@@ -9103,6 +9724,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1431
+      }
+    },
+    "val-genova-nardis-lares": {
+      "highPoint": 1133,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1133
       }
     },
     "val-tanaro-monte-galero": {
@@ -9944,6 +10577,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 1205
+      }
+    },
+    "valle-po-alpetto-bule-loop": {
+      "highPoint": 2372,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2372
       }
     },
     "valley-view": {

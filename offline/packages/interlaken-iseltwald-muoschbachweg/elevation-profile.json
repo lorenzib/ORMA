@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "interlaken-iseltwald-muoschbachweg",
+  "distanceKm": 5,
+  "ascentM": 312,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 566
+    },
+    {
+      "km": 0.4,
+      "elev": 568
+    },
+    {
+      "km": 0.8,
+      "elev": 605
+    },
+    {
+      "km": 1.1,
+      "elev": 653
+    },
+    {
+      "km": 1.5,
+      "elev": 635
+    },
+    {
+      "km": 1.9,
+      "elev": 694
+    },
+    {
+      "km": 2.3,
+      "elev": 704
+    },
+    {
+      "km": 2.7,
+      "elev": 796
+    },
+    {
+      "km": 3.1,
+      "elev": 815
+    },
+    {
+      "km": 3.4,
+      "elev": 804
+    },
+    {
+      "km": 3.8,
+      "elev": 683
+    },
+    {
+      "km": 4.2,
+      "elev": 637
+    },
+    {
+      "km": 4.6,
+      "elev": 578
+    },
+    {
+      "km": 5,
+      "elev": 568
+    }
+  ]
+}

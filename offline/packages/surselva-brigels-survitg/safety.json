@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "surselva-brigels-survitg",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.3,
+    "ascentM": 375,
+    "highestPointM": 1517,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 46
+  },
+  "trailhead": {
+    "lat": 46.768812,
+    "lng": 9.055527,
+    "label": "The chapel of Sogn Giacun (St. James) on the Via Sogn Giacun above Brigels, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows and sheep graze the meadows round Brigels in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "The Via Alp Quader is a farm road with the odd car and tractor: keep your dog close on it.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Survitg history path from Brigels": "Percorso storico di Survitg da Brigels",
+    "The chapel of Sogn Giacun (St. James) on the Via Sogn Giacun above Brigels, the published start": "La cappella di Sogn Giacun (San Giacomo) sulla Via Sogn Giacun sopra Brigels, la partenza ufficiale",
+    "Cows and sheep graze the meadows round Brigels in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui prati intorno a Brigels pascolano mucche e pecore: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "The Via Alp Quader is a farm road with the odd car and tractor: keep your dog close on it.": "La Via Alp Quader è una strada agricola con qualche auto e trattore: lì tieni il cane vicino."
+  }
+}

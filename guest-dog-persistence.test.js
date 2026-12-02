@@ -108,7 +108,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(dictionary).toContain("'browse.empty.title': 'Nessun sentiero corrisponde a questa combinazione'");
     expect(browse).toContain('data-i18n-ph="browse.search.ph"');
     expect(browse).toContain('<span data-i18n="browse.filters.button">Filters</span>');
-    for(const key of ['browse.filters.quick','browse.area.all','browse.chips.remove','browse.chips.clear','browse.card.view','browse.card.ratingMeans','browse.card.ratingLink']){
+    for(const key of ['browse.filters.quick','browse.area.all','browse.chips.remove','browse.chips.clear','browse.card.view','browse.card.levelMeans','browse.card.levelLink','level.easy','level.moderate','level.demanding']){
       expect((dictionary.match(new RegExp(`'${key.replace(/\./g,'\\.')}':`, 'g')) || []).length).toBe(2);
     }
     expect(browse).toContain('data-browse-view="list" aria-pressed="true" data-i18n="browse.view.list">List</button>');
@@ -116,7 +116,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(browse).toContain("bt('browse.results.ofTotal', '{n} of {total} trails', { n: pool.length, total: trails.length })");
     expect(browse).toContain("bt('browse.card.forDog', 'For {name}', { name: scoredSubjectName() })");
     // Segment options reuse the homepage vocabulary keys so both panels say the same thing.
-    expect(browse).toContain("{ label:bt('hp.filters.rocky', 'Steep is okay'), v:'rocky' }");
+    expect(browse).toContain("{ label:bt('hp.filters.rocky', 'Demanding is okay'), v:'rocky' }");
   });
 
   test('a declared small dog sees chairlift-assisted routes on the guest homepage', () => {
@@ -147,7 +147,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
 
   test('the homepage ships the new controller and guest-context versions', () => {
     const html = read('index.html');
-    expect(html).toContain('homepage-search.js?v=20261201-51');
+    expect(html).toContain('homepage-search.js?v=20261202-60');
     expect(html).toContain('guest-context.js?v=20261030-1');
     expect(read('browse-trails.html')).toContain('guest-context.js?v=20261030-1');
   });

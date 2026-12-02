@@ -70,7 +70,7 @@
   var DURATION_SEG = [{ label: t('hp.filters.dayHikes', 'Day hikes'), v: 'day' }, { label: t('hp.filters.multiDay', 'Multi-day'), v: 'multi' }];
   var DIST_SEG = [{ label: t('hp.filters.any', 'Any'), v: 'any' }, { label: t('hp.filters.under5', 'Under 5 km'), v: 'u5' }, { label: t('hp.filters.5to10', '5–10 km'), v: '5to10' }, { label: t('hp.filters.10plus', '10 km+'), v: '10p' }];
   var DIFF_SEG = [{ label: t('hp.filters.any', 'Any'), v: 'any' }, { label: t('hp.filters.lowRisk', 'Low risk'), v: 'low-risk' }, { label: t('hp.filters.moderate', 'Moderate risk'), v: 'moderate' }, { label: t('hp.filters.caution', 'Higher risk'), v: 'caution' }];
-  var TERRAIN_SEG = [{ label: t('hp.filters.any', 'Any'), v: 'any' }, { label: t('hp.filters.gentle', 'Gentle only'), v: 'soft' }, { label: t('hp.filters.mixed', 'Up to moderate'), v: 'mixed' }, { label: t('hp.filters.rocky', 'Steep is okay'), v: 'rocky' }];
+  var TERRAIN_SEG = [{ label: t('hp.filters.any', 'Any'), v: 'any' }, { label: t('hp.filters.gentle', 'Easy only'), v: 'soft' }, { label: t('hp.filters.mixed', 'Up to moderate'), v: 'mixed' }, { label: t('hp.filters.rocky', 'Demanding is okay'), v: 'rocky' }];
   var MATCH_SEG = [{ label: t('hp.filters.any', 'Any'), v: 0 }, { label: '60%+', v: 60 }, { label: '75%+', v: 75 }, { label: '85%+', v: 85 }];
 
   // The chips under the search box follow the season (seasonal-chips.js):
@@ -327,7 +327,8 @@
     if (fstate.heat === 'shade-40' && (t.shadeCoverage || 0) < 40) return false;
     if (fstate.heat === 'shade-60' && (t.shadeCoverage || 0) < 60) return false;
     if (fstate.terrain) {
-      var rank = typeof t.terrainRank === 'number' ? t.terrainRank : 1;
+      var rank = window.DoloPawsTrailLevel ? window.DoloPawsTrailLevel.rankOf(t)
+        : typeof t.terrainRank === 'number' ? t.terrainRank : 1;
       if (fstate.terrain === 'soft' && rank > 0) return false;
       if (fstate.terrain === 'mixed' && rank > 1) return false;
       if (fstate.terrain === 'rocky' && rank > 2) return false;
@@ -399,6 +400,12 @@
     if (!collections.length) collections = all;
     if (!collections.length) return null;
     var now = new Date();
+    // Only collections that suit this month take a week (audit finding 6).
+    if (typeof catalogue.fitsMonth === 'function') {
+      var month = now.getMonth() + 1;
+      var seasonal = collections.filter(function (c) { return catalogue.fitsMonth(c, month); });
+      if (seasonal.length) collections = seasonal;
+    }
     var wk = Math.floor((now - new Date(now.getFullYear(), 0, 1)) / (7 * 86400000));
     return collections[wk % collections.length];
   }
@@ -441,7 +448,9 @@
   function renderFiltersPanel() {
     el.durationSeg.innerHTML = segHtml(DURATION_SEG, state.duration, 'duration');
     el.distSeg.innerHTML = segHtml(DIST_SEG, state.dist, 'dist');
-    el.diffSeg.innerHTML = segHtml(DIFF_SEG, state.diff, 'diff');
+    // The trail rating was the steepest stretch under another name; Steepness
+    // is the one filter for it now (owner, 2 Dec 2026).
+    if (el.diffSeg) el.diffSeg.innerHTML = segHtml(DIFF_SEG, state.diff, 'diff');
     el.terrainSeg.innerHTML = segHtml(TERRAIN_SEG, state.terrain, 'terrain');
     el.matchSeg.innerHTML = segHtml(MATCH_SEG, state.minMatch, 'minMatch');
     el.matchLabel.textContent = tr('hp.filters.minMatchFor', 'Minimum match for {name}', { name: dogMeta().name });

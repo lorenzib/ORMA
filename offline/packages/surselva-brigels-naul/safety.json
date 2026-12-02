@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "surselva-brigels-naul",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.2,
+    "ascentM": 71,
+    "highestPointM": 1368,
+    "expectedDuration": "1 h 5 min",
+    "difficulty": "Moderate",
+    "shadePercent": 61
+  },
+  "trailhead": {
+    "lat": 46.768794,
+    "lng": 9.055736,
+    "label": "The chapel of Sogn Giacun (St. James) on the Via Sogn Giacun above Brigels, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Donkeys and sheep graze the paddock beside the track at the start: keep your dog on a short lead and away from the fence.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Naul walk from Brigels": "Passeggiata di Naul da Brigels",
+    "The chapel of Sogn Giacun (St. James) on the Via Sogn Giacun above Brigels, the published start": "La cappella di Sogn Giacun (San Giacomo) sulla Via Sogn Giacun sopra Brigels, la partenza ufficiale",
+    "Donkeys and sheep graze the paddock beside the track at the start: keep your dog on a short lead and away from the fence.": "Nel recinto accanto alla strada, alla partenza, pascolano asini e pecore: tieni il cane al guinzaglio corto e lontano dalla recinzione."
+  }
+}

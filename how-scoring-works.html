@@ -26,9 +26,8 @@
   .sc-score-option{appearance:none;cursor:pointer;border:1px solid transparent;border-radius:999px;padding:7px 11px;font:700 10.5px/1 'Inter',sans-serif;transition:transform .15s,box-shadow .15s;}
   .sc-score-option:hover,.sc-score-option:focus-visible{transform:translateY(-1px);outline:none;box-shadow:0 4px 12px rgba(34,49,42,.15);}
   .sc-score-option[aria-pressed="true"]{box-shadow:0 0 0 2px #22312A;}
-  .sc-score-option--low{color:#2C5C34;background:#DCEBDD;}
-  .sc-score-option--moderate{color:#8A5A16;background:#F5E4C6;}
-  .sc-score-option--caution{color:#9C3A25;background:#F3D9D2;}
+  /* The trail level is grey everywhere: colour belongs to the dog's match. */
+  .sc-score-option--low,.sc-score-option--moderate,.sc-score-option--caution{color:#2B3A2E;background:#2B3A2E14;}
   .sc-js .sc-score-primer{display:none;}
   .sc-band-chip{justify-self:start;border-radius:999px;padding:6px 10px;font:700 10.5px/1 'Inter',sans-serif;white-space:nowrap;}
   .sc-band-chip--great{color:#2C5C34;background:#DCEBDD;}
@@ -168,12 +167,12 @@
       <p>Every trail carries two separate judgements, and we never mix them.</p>
       <div class="sc-cards">
         <div class="sc-card">
-          <h4>Trail rating · the mountain</h4>
-          <p>Terrain, exposure, hazards. The same for every dog.</p>
+          <h4>Trail level · the mountain</h4>
+          <p>Steepness, rough ground and drops. The same for every dog.</p>
           <div class="sc-pills">
-            <span class="sc-pill" style="color:#2C5C34;background:#2C5C341f;">Low risk</span>
-            <span class="sc-pill" style="color:#8A5A16;background:#8A5A161f;">Moderate risk</span>
-            <span class="sc-pill" style="color:#9C3A25;background:#9C3A251f;">Higher risk</span>
+            <span class="sc-pill" style="color:#2B3A2E;background:#2B3A2E14;">Easy</span>
+            <span class="sc-pill" style="color:#2B3A2E;background:#2B3A2E14;">Moderate</span>
+            <span class="sc-pill" style="color:#2B3A2E;background:#2B3A2E14;">Demanding</span>
           </div>
         </div>
         <div class="sc-card">
@@ -189,16 +188,17 @@
       </div>
 
       <h3>Step 1 · We assess the trail</h3>
-      <p>First we describe the mountain, before any dog is involved. This is what becomes the trail rating, and it reads the same for a chihuahua and a husky.</p>
+      <p>First we describe the mountain, before any dog is involved. This is what becomes the trail level, and it reads the same for a chihuahua and a husky.</p>
       <div class="sc-inline-score" data-score-card>
-        <span>Trail rating</span>
-        <div class="sc-score-options" aria-label="Possible trail ratings">
-          <button type="button" class="sc-score-option sc-score-option--low" data-score-option data-explanation="Lower objective trail risk, with fewer demanding terrain, exposure or hazard factors." aria-pressed="false">Low risk</button>
-          <button type="button" class="sc-score-option sc-score-option--moderate" data-score-option data-explanation="Some terrain, exposure or hazard factors deserve extra preparation and attention." aria-pressed="false">Moderate risk</button>
-          <button type="button" class="sc-score-option sc-score-option--caution" data-score-option data-explanation="Important trail risks are present. Review the trail facts carefully before deciding." aria-pressed="false">Higher risk</button>
+        <span>Trail level</span>
+        <div class="sc-score-options" aria-label="Possible trail levels">
+          <button type="button" class="sc-score-option sc-score-option--low" data-score-option data-explanation="Gentle all the way: the steepest stretch held for 300 m is under 10%, with no rough ground and no drops beside the path." aria-pressed="false">Easy</button>
+          <button type="button" class="sc-score-option sc-score-option--moderate" data-score-option data-explanation="Steeper stretches (10% or more), or some rough ground on an otherwise gentle walk, but no drops beside the path." aria-pressed="false">Moderate</button>
+          <button type="button" class="sc-score-option sc-score-option--caution" data-score-option data-explanation="Drops beside the path, a very steep stretch (25% or more, held for 300 m), or rough ground such as scree, rock steps or chains on a route that is also steep." aria-pressed="false">Demanding</button>
         </div>
-        <p class="scoring-card-copy" data-score-explanation aria-live="polite">Choose a rating to see what it means.</p>
+        <p class="scoring-card-copy" data-score-explanation aria-live="polite">Choose a level to see what it means.</p>
       </div>
+      <p>Distance and climb are not part of the trail level: they depend on the dog, so the match weighs them against yours. Roads, cattle, crowds and bikes are about the day rather than the ground, so they appear as Watch notes on each trail.</p>
       <figure class="sc-terrain-figure">
         <img src="images/editorial/scoring-step-trail.jpg?v=20260821-1" alt="A rocky forest trail descending through the Dolomites" loading="lazy">
         <div class="sc-cards">
@@ -328,12 +328,12 @@
       <p>Ogni sentiero porta con sé due giudizi separati, e non li mescoliamo mai.</p>
       <div class="sc-cards">
         <div class="sc-card">
-          <h4>Classificazione · la montagna</h4>
-          <p>Terreno, esposizione, pericoli. Uguale per tutti i cani.</p>
+          <h4>Livello del percorso · la montagna</h4>
+          <p>Pendenza, fondo difficile e salti. Uguale per tutti i cani.</p>
           <div class="sc-pills">
-            <span class="sc-pill" style="color:#2C5C34;background:#2C5C341f;">Basso rischio</span>
-            <span class="sc-pill" style="color:#8A5A16;background:#8A5A161f;">Rischio moderato</span>
-            <span class="sc-pill" style="color:#9C3A25;background:#9C3A251f;">Rischio più alto</span>
+            <span class="sc-pill" style="color:#2B3A2E;background:#2B3A2E14;">Facile</span>
+            <span class="sc-pill" style="color:#2B3A2E;background:#2B3A2E14;">Moderato</span>
+            <span class="sc-pill" style="color:#2B3A2E;background:#2B3A2E14;">Impegnativo</span>
           </div>
         </div>
         <div class="sc-card">
@@ -349,16 +349,17 @@
       </div>
 
       <h3>Passo 1 · Valutiamo il sentiero</h3>
-      <p>Prima descriviamo la montagna, senza ancora considerare nessun cane. È questo che diventa la classificazione del sentiero, ed è identica per un chihuahua e per un husky.</p>
+      <p>Prima descriviamo la montagna, senza ancora considerare nessun cane. È questo che diventa il livello del percorso, ed è identico per un chihuahua e per un husky.</p>
       <div class="sc-inline-score" data-score-card>
-        <span>Classificazione del sentiero</span>
-        <div class="sc-score-options" aria-label="Possibili classificazioni del sentiero">
-          <button type="button" class="sc-score-option sc-score-option--low" data-score-option data-explanation="Rischio oggettivo più basso, con meno fattori impegnativi legati a terreno, esposizione o pericoli." aria-pressed="false">Basso rischio</button>
-          <button type="button" class="sc-score-option sc-score-option--moderate" data-score-option data-explanation="Alcuni fattori di terreno, esposizione o pericolo richiedono più preparazione e attenzione." aria-pressed="false">Rischio moderato</button>
-          <button type="button" class="sc-score-option sc-score-option--caution" data-score-option data-explanation="Sono presenti rischi importanti. Controlla con attenzione i dati del sentiero prima di decidere." aria-pressed="false">Rischio più alto</button>
+        <span>Livello del percorso</span>
+        <div class="sc-score-options" aria-label="Possibili livelli del percorso">
+          <button type="button" class="sc-score-option sc-score-option--low" data-score-option data-explanation="Dolce per tutto il percorso: il tratto più ripido su 300 m resta sotto il 10%, senza fondo difficile e senza salti accanto al sentiero." aria-pressed="false">Facile</button>
+          <button type="button" class="sc-score-option sc-score-option--moderate" data-score-option data-explanation="Tratti più ripidi (dal 10%), oppure un po’ di fondo difficile su un percorso altrimenti dolce, ma senza salti accanto al sentiero." aria-pressed="false">Moderato</button>
+          <button type="button" class="sc-score-option sc-score-option--caution" data-score-option data-explanation="Salti accanto al sentiero, un tratto molto ripido (25% o più su 300 m), oppure fondo difficile come ghiaioni, gradini di roccia o catene su un percorso anche ripido." aria-pressed="false">Impegnativo</button>
         </div>
-        <p class="scoring-card-copy" data-score-explanation aria-live="polite">Scegli una classificazione per scoprirne il significato.</p>
+        <p class="scoring-card-copy" data-score-explanation aria-live="polite">Scegli un livello per scoprirne il significato.</p>
       </div>
+      <p>Distanza e dislivello non fanno parte del livello del percorso: dipendono dal cane, quindi la compatibilità li confronta con il tuo. Strade, bestiame, folla e bici riguardano la giornata più che il terreno, quindi compaiono come note di attenzione su ogni sentiero.</p>
       <figure class="sc-terrain-figure">
         <img src="images/editorial/scoring-step-trail.jpg?v=20260821-1" alt="Un sentiero roccioso nel bosco che scende tra le Dolomiti" loading="lazy">
         <div class="sc-cards">
@@ -545,7 +546,7 @@
   </div>
 </footer>
 
-<script src="mobile-nav.js?v=20261201-53"></script>
+<script src="mobile-nav.js?v=20261202-70"></script>
 <script src="i18n.js"></script>
 <script type="module" src="firebase-init.js"></script>
 <script src="auth-ui.js?v=20261201-53" defer></script>
@@ -653,12 +654,13 @@ document.documentElement.classList.add('sc-js');
 })();
 
 
-/* A trail rating linked from elsewhere (#rating-low-risk, #rating-moderate,
-   #rating-caution) opens here already explained: that rating is pressed in
-   the trail-rating picker of each language, and the visible one is brought
-   into view. */
+/* A trail level linked from elsewhere (#level-easy, #level-moderate,
+   #level-demanding; the old #rating-* links still work) opens here already
+   explained: that level is pressed in the picker of each language, and the
+   visible one is brought into view. */
 (function(){
-  var RATINGS = { 'rating-low-risk':'low', 'rating-moderate':'moderate', 'rating-caution':'caution' };
+  var RATINGS = { 'level-easy':'low', 'level-moderate':'moderate', 'level-demanding':'caution',
+    'rating-low-risk':'low', 'rating-moderate':'moderate', 'rating-caution':'caution' };
   function showRating(){
     var level = RATINGS[(location.hash || '').slice(1)];
     if(!level) return;
