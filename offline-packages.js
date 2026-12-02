@@ -486,6 +486,7 @@
     'sentiero-del-trenino': "Sentiero del Trenino",
     'sentiero-hans-e-paula-steger': "Sentiero Hans e Paula Steger",
     'settimo-vittone-pergole-castagneti': "Pergolas and Chestnut Woods, Settimo Vittone",
+    'sierre-miege-bisse-neuf-venthone': "Bisse-Neuf loop from Miège by Venthône",
     'steinegg-pyramidenrundweg': "Pyramidenrundweg, Steinegg",
     'stenico-cascata-rio-bianco': "The Rio Bianco waterfall and BoscoArteStenico",
     'storo-castagneti-di-darzo': "The chestnut woods of Darzo",

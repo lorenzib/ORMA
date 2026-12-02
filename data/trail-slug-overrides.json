@@ -2983,6 +2983,11 @@
       "name": "Passeggiare in Capriasca from Tesserete",
       "slug": "passeggiare-in-capriasca-tesserete-loop",
       "gloss": "a loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, by Cagiallo, Sarone and Lugaggia, the Vorio wetlands, Vaglio and Sala Capriasca, up to the Capuchin convent of Bigorio and back down to Tesserete"
+    },
+    "sierre-miege-bisse-neuf-venthone": {
+      "name": "Bisse-Neuf loop from Miège by Venthône",
+      "slug": "miege-bisse-neuf-venthone-loop",
+      "gloss": "a loop above Sierre from the wine village of Miège, up through the vineyards and the Planige pine forest to the chapel of Proprija, along the old Bisse-Neuf water channel to the medieval village of Venthône and back through the castle vineyard"
     }
   }
 }

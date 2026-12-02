@@ -86273,6 +86273,73 @@
       sideTrips: [{"km":6.24,"note":"A short side trip the board’s own line makes near Vaglio, about 140 m out and back."},{"km":7.88,"note":"A short side trip the board’s own line makes by Sala Capriasca, about 95 m out and back."}],
       startPoint: { lat: 46.066111, lng: 8.966093, label: "Tesserete, by the bus terminal and the Lugano Region office, the published start" },
       desc: "A long loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, up to the Capuchin convent of Bigorio and back: about 11.2 km, 3 h 25."
+    },
+    'sierre-miege-bisse-neuf-venthone': {
+      // Hand audit: 3 December 2026, verified on arrival (Miège batch 1, a walk from Sierre Tourisme on Outdooractive).
+      // Sierre Tourisme on Outdooractive: “Miège – Bisse-Neuf (Bénou) – Venthône – Miège”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Noble-Contrée (Miège and Venthône). No federal protected area on the line (geo.admin.ch identify: no BLN landscape, park, floodplain, amphibian site, dry meadow, moor, hunting reserve or wildlife rest zone). Dog rule: Noble-Contrée police regulation art. 34 al. 1, lead inside the villages and in the places of LALPA art. 30 al. 1 (near livestock among them), under control elsewhere. Roads: village and vineyard lanes in Miège and Venthône (unclassified 1.42 km, residential 1.01 km, service 280 m), 2.7 km of the 8.52 km line, 32%; 30 m on tertiary roads, crossings only. No SAC grade (OSM), board Media. The board calls it a fine-season walk, from April after a mild winter.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Miège church – Route de la Rotse – Planige forest – Proprija chapel – Bisse-Neuf – Venthône castle – vineyards – Miège (Noble-Contrée)",
+      distance: 8.5,
+      elevation: 306,
+      hours: '2.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board describes and draws it: up through the vineyards and the forest, along the Bisse-Neuf to Venthône and back to Miège (8.5 km, 306 m of climb, 2:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church of Miège, a wine village above Sierre (bus from Sierre station), the board’s start.",
+        "sequence": "Take the Route de la Rotse north and climb through the vineyards to their top. At the edge of the forest go right on the level, then left up past the reservoir into the Planige pine forest, and keep climbing to the chapel of Proprija by the Raspille stream, the highest point. Do not cross the stream: turn left along the Bisse-Neuf (Bénou), the old irrigation channel, towards Venthône, through clearings and broadleaf woods. Above Venthône go down by the Route de Planige and the Obabao car park into the village, past the church of Saint-Sébastien and the castle, then down through the castle vineyard. Cross two roads, go left on the level through the vines to the Miège road, cross the Sinièse and come back into Miège.",
+        "switches": "Route de la Rotse up through the vineyards; past the reservoir into the Planige forest; chapel of Proprija by the Raspille; left along the Bisse-Neuf towards Venthône; down the Route de Planige into Venthône past the castle; through the castle vineyard and across the Sinièse back to Miège.",
+        "sources": [
+          {
+            "label": "Sierre Tourisme, Miège – Bisse-Neuf (Bénou) – Venthône – Miège",
+            "url": "https://www.outdooractive.com/it/r/67981605",
+            "authority": "Sierre Tourisme",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Venthône, its castle and church above the vineyard (Albins on Wikimedia Commons, CC BY-SA 3.0), 29 August 2013, 13 m from the line.",
+        route: "Official 8.5 km loop from Miège by the Bisse-Neuf and Venthône, as Sierre Tourisme publishes it on Outdooractive (306 m up and down, 2:45 h, Media), on the board’s own line.",
+        routeNumbers: "From the church of Miège up through the vineyards and the Planige forest to Proprija, along the Bisse-Neuf to Venthône and back through the vineyards, as Sierre Tourisme describes the loop.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 8.5 km, 306 m up and 306 m down, 2:45 h, Media, between 695 m (bridge on the Sinièse) and 1,005 m (bridge on the Raspille) (Sierre Tourisme, Outdooractive 67981605)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Sierre Tourisme, “Miège – Bisse-Neuf (Bénou) – Venthône – Miège”",
+          "Commune of Noble-Contrée, Règlement communal de police, art. 34 al. 1 (as amended): dogs on a lead inside the villages and in the places of LALPA art. 30 al. 1, under control everywhere else",
+          "Valais LALPA (SGS 455.1), art. 30: dogs on a lead in villages, by schools and near livestock, under control elsewhere",
+          "geo.admin.ch (Swiss federal geoportal): no BLN landscape, park, floodplain, amphibian site, dry meadow, moor, hunting reserve, bird reserve or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 24,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The vineyards face south and are hot and dry in summer, with no water on the loop outside Venthône: walk early and carry water for your dog","The Planige pine forest is at high risk of fire, the board warns: no fires, and take care with anything that could start one","Short stretches on village and vineyard lanes in Miège and Venthône, with some cars: keep your dog on a short lead there"],
+      terrainType: "Vineyard lanes, forest paths and the path along an old water channel",
+      shadeDescription: "Open in the vineyards and the villages; shade in the Planige pine forest and the broadleaf woods along the Bisse-Neuf.",
+      terrainDescription: "A loop on the sunny slopes above Sierre, in the wine villages of the Noble-Contrée. The climb goes up through the vines and a pine forest to the chapel of Proprija; then the path follows the Bisse-Neuf, one of the old channels that carried water to the dry fields of the Valais, on the level to Venthône, a medieval village with its castle and the church of Saint-Sébastien, before coming back through the castle vineyard.",
+      waterDescription: "No fountain or refreshment on the loop except in the village of Venthône, the board says: carry water for your dog. Outside summer the bisse is likely to be dry.",
+      dogNotes: "Keep your dog on a lead through the villages of Miège and Venthône, and near livestock; elsewhere keep it under control (Noble-Contrée police regulation, art. 34, and Valais dog law).",
+      tips: "Start at the church of Miège, bus from Sierre: an 8.5 km loop with 306 m of climb, 2:45 h as the board lists. A fine-season walk, possible from April after a mild winter; it can be walked either way, and the Espace Terroirs in Miège is the place for a glass of wine at the end.",
+      sourceLinks: [
+        { label: "Sierre Tourisme, Miège – Bisse-Neuf (Bénou) – Venthône – Miège", url: "https://www.outdooractive.com/it/r/67981605" },
+        { label: "Noble-Contrée police regulation (art. 34, dogs)", url: "https://www.miege.ch/data/documents/administration/reglements/Rglementcommunaldepolice_Noble-Contre_vdef_SIGNE.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.312032, lng: 7.547352, label: "Miège, by the church, the published start" },
+      desc: "A loop from the wine village of Miège above Sierre, through vineyards and a pine forest, along the Bisse-Neuf water channel to medieval Venthône and back: about 8.5 km, 2 h 45."
     }
   };
 

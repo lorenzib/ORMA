@@ -555,6 +555,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "sentiero-del-trenino": "Sentiero del Trenino",
   "sentiero-hans-e-paula-steger": "Sentiero Hans e Paula Steger",
   "settimo-vittone-pergole-castagneti": "Tra pergole e castagneti a Settimo Vittone",
+  "sierre-miege-bisse-neuf-venthone": "Anello del Bisse-Neuf da Miège per Venthône",
   "steinegg-pyramidenrundweg": "Giro delle piramidi di terra a Collepietra",
   "stenico-cascata-rio-bianco": "La Cascata del Rio Bianco e il BoscoArteStenico",
   "storo-castagneti-di-darzo": "I castagneti di Darzo",

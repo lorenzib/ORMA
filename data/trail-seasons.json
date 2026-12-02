@@ -8778,6 +8778,25 @@
         }
       }
     },
+    "sierre-miege-bisse-neuf-venthone": {
+      "highPoint": 1032,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Sierre Tourisme, Outdooractive 67981605: a fine-season walk, possible from April after a mild winter",
+          "url": "https://www.outdooractive.com/it/r/67981605",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "steinegg-pyramidenrundweg": {
       "highPoint": 983,
       "snow": {

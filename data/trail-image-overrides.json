@@ -9310,6 +9310,23 @@
       }
     },
     {
+      "id": "sierre-miege-bisse-neuf-venthone",
+      "approvedReviewId": "commons-sierre-miege-bisse-neuf-venthone-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/miege-venthone-castle-vineyard.jpg",
+        "heroImage": "images/trails/miege-venthone-castle-vineyard.jpg",
+        "imageAlt": "A stone castle tower and a white church with a pointed spire above rows of green vines, with old village houses and a steep wooded mountainside behind",
+        "imageCredit": "Venthône, its castle and church above the vineyard",
+        "imageCreditText": "Venthône, its castle and church above the vineyard by Albins",
+        "imageCreator": "Albins",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Venth%C3%B4ne-ch%C3%A2teaux-eglise.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "steinegg-pyramidenrundweg",
       "approvedReviewId": "commons-steinegg-pyramidenrundweg-on-route",
       "approvedAt": "2026-11-18T23:00:00.000Z",

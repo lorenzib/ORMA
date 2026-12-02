@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sierre-miege-bisse-neuf-venthone",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.5,
+    "ascentM": 306,
+    "highestPointM": 1032,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 24
+  },
+  "trailhead": {
+    "lat": 46.312032,
+    "lng": 7.547352,
+    "label": "Miège, by the church, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The vineyards face south and are hot and dry in summer, with no water on the loop outside Venthône: walk early and carry water for your dog.",
+    "The Planige pine forest is at high risk of fire, the board warns: no fires, and take care with anything that could start one.",
+    "Short stretches on village and vineyard lanes in Miège and Venthône, with some cars: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bisse-Neuf loop from Miège by Venthône": "Anello del Bisse-Neuf da Miège per Venthône",
+    "Miège, by the church, the published start": "Miège, presso la chiesa, la partenza ufficiale",
+    "The vineyards face south and are hot and dry in summer, with no water on the loop outside Venthône: walk early and carry water for your dog.": "Le vigne sono esposte a sud, calde e secche d’estate, e sull’anello non c’è acqua fuori da Venthône: parti presto e porta acqua per il cane.",
+    "The Planige pine forest is at high risk of fire, the board warns: no fires, and take care with anything that could start one.": "La pineta di Planige è ad alto rischio d’incendio, avverte il portale: niente fuochi, e attenzione a tutto ciò che potrebbe accenderne uno.",
+    "Short stretches on village and vineyard lanes in Miège and Venthône, with some cars: keep your dog on a short lead there.": "Brevi tratti su stradine di paese e tra le vigne a Miège e Venthône, con qualche auto: lì tieni il cane al guinzaglio corto."
+  }
+}
