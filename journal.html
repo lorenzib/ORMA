@@ -1537,7 +1537,7 @@ document.addEventListener('DOMContentLoaded', function(){
 
   function allTrails(){ return typeof trails !== 'undefined' ? trails : []; }
   function trailById(id){ return allTrails().find(function(t){ return t.id === id; }) || null; }
-  function trailMeta(t){ return [t.valley || t.area || '', t.distance ? num(t.distance) + ' km' : ''].filter(Boolean).join(' · '); }
+  function trailMeta(t){ return [t.valley ? tx(t.valley) : (t.area || ''), t.distance ? num(t.distance) + ' km' : ''].filter(Boolean).join(' · '); }
   function estimatedMinutes(t){
     var hours = parseFloat(String(t.hours || '').replace(',', '.'));
     return Number.isFinite(hours) ? String(Math.round(hours * 60)) : '';

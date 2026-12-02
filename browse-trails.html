@@ -1458,6 +1458,8 @@
       && parts.verification.categories[category] === 'verified';
     // Dictionary lookup with the English literal as fallback; i18n.js is loaded
     // before this script, so a translated page gets its words here too.
+    // A valley written in English ("Lake Como") is shown in the reader's language.
+    const placeName = name => (window.DoloPawsI18n && typeof window.DoloPawsI18n.phrase === 'function') ? window.DoloPawsI18n.phrase(String(name)) : name;
     const bt = (key, fallback, vars) => {
       let s = (typeof window.t === 'function') ? window.t(key, vars) : key;
       if(s === key){ s = fallback; if(vars) for(const k in vars) s = s.split('{' + k + '}').join(vars[k]); }
@@ -1822,7 +1824,7 @@
       const region = REGIONS.find(item => item.value === regionValue);
       if(country && country.value !== 'all') parts.push(country.label);
       if(region && region.value !== 'all') parts.push(region.label);
-      if(valleyValue !== 'all') parts.push(valleyValue);
+      if(valleyValue !== 'all') parts.push(placeName(valleyValue));
       breadcrumb.textContent = parts.join('  ›  ');
     }
     function option(item, count){
@@ -1884,7 +1886,7 @@
       if(valleyValue !== 'all' && !entries.some(([valley]) => valley === valleyValue)) valleyValue = 'all';
       const total = entries.reduce((sum, [, count]) => sum + count, 0);
       const items = [option({ value:'all', label:bt('browse.geo.allValleys', 'All valleys') }, total)]
-        .concat(entries.map(([valley, count]) => option({ value:valley, label:valley }, count)));
+        .concat(entries.map(([valley, count]) => option({ value:valley, label:placeName(valley) }, count)));
       valleySelect.replaceChildren(...items);
       valleySelect.value = valleyValue;
       valleyDropdown.refresh();
