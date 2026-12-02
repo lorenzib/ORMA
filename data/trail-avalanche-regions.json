@@ -46,6 +46,18 @@
       ],
       "highPoint": 1385
     },
+    "alpbachtal-berglsteiner-see": {
+      "regions": [
+        "AT-07-05"
+      ],
+      "highPoint": 762
+    },
+    "alpbachtal-reintalersee-kramsach": {
+      "regions": [
+        "AT-07-05"
+      ],
+      "highPoint": 597
+    },
     "alpe-siusi": {
       "regions": [
         "IT-32-BZ-18",
@@ -1345,6 +1357,13 @@
       ],
       "highPoint": 984
     },
+    "monterovere-rio-torto": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1255
+    },
     "mori-nagia-grom": {
       "regions": [
         "IT-32-TN-03"
@@ -2242,6 +2261,12 @@
       ],
       "highPoint": 832
     },
+    "passo-sommo-forte-sommo-alto": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 1581
+    },
     "piancavallo": {
       "regions": [
         "IT-36-PN-01"
@@ -2430,6 +2455,19 @@
         "IT-32-BZ-18-02"
       ],
       "highPoint": 2426
+    },
+    "seefeld-rundwanderung-gleirschhoehe": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 1094
+    },
+    "seefeld-rundwanderung-um-den-weidachsee": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1170
     },
     "seefeld-wanderung-zur-haemmermoosalm": {
       "regions": [
@@ -2772,6 +2810,12 @@
         "IT-32-TN-17"
       ],
       "highPoint": 1167
+    },
+    "val-genova-nardis-lares": {
+      "regions": [
+        "IT-32-TN-01"
+      ],
+      "highPoint": 1133
     },
     "val-tanaro-monte-galero": {
       "regions": [

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "val-genova-nardis-lares",
+  "distanceKm": 9.2,
+  "ascentM": 330,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 924
+    },
+    {
+      "km": 0.7,
+      "elev": 956
+    },
+    {
+      "km": 1.4,
+      "elev": 1028
+    },
+    {
+      "km": 2.1,
+      "elev": 1081
+    },
+    {
+      "km": 2.8,
+      "elev": 1097
+    },
+    {
+      "km": 3.5,
+      "elev": 1111
+    },
+    {
+      "km": 4.2,
+      "elev": 1133
+    },
+    {
+      "km": 4.9,
+      "elev": 1133
+    },
+    {
+      "km": 5.6,
+      "elev": 1109
+    },
+    {
+      "km": 6.3,
+      "elev": 1106
+    },
+    {
+      "km": 7,
+      "elev": 1094
+    },
+    {
+      "km": 7.7,
+      "elev": 999
+    },
+    {
+      "km": 8.4,
+      "elev": 965
+    },
+    {
+      "km": 9.1,
+      "elev": 926
+    },
+    {
+      "km": 9.2,
+      "elev": 924
+    }
+  ]
+}

@@ -125,6 +125,7 @@
     ['Fondo (Borgo d\'Anaunia)', 46.4370, 11.1380, 'Val di Non', 'dolomites', 'trentino'],
     ['Tret (Borgo d\'Anaunia)', 46.4786, 11.1368, 'Val di Non', 'dolomites', 'trentino'],
     ['Pinzolo', 46.1600, 10.7650, 'Val Rendena', 'dolomites', 'trentino'],
+    ['Val Genova – Cascata Nardis', 46.1682, 10.7139, 'Val Rendena', 'dolomites', 'trentino'],
     ['Villa Rendena (Porte di Rendena)', 46.0640, 10.7120, 'Val Rendena', 'dolomites', 'trentino'],
     ['Tione di Trento', 46.0360, 10.7260, 'Giudicarie', 'dolomites', 'trentino'],
     ['Ponte Arche (Comano Terme)', 46.0360, 10.8730, 'Giudicarie', 'dolomites', 'trentino'],
@@ -145,6 +146,8 @@
     ['Levico Terme', 46.0120, 11.3030, 'Valsugana', 'dolomites', 'trentino'],
     ['Tenna', 46.0150, 11.2640, 'Valsugana', 'dolomites', 'trentino'],
     ['Nosellari (Folgaria)', 45.9296, 11.2498, 'Alpe Cimbra', 'dolomites', 'trentino'],
+    ['Passo Sommo (Folgaria)', 45.9188, 11.2040, 'Alpe Cimbra', 'dolomites', 'trentino'],
+    ['Monterovere (Caldonazzo)', 45.9614, 11.2974, 'Alpe Cimbra', 'dolomites', 'trentino'],
     ['Bosentino (Altopiano della Vigolana)', 46.0047, 11.2126, 'Altopiano della Vigolana', 'dolomites', 'trentino'],
     ['Mezzolombardo', 46.2100, 11.0908, 'Piana Rotaliana', 'dolomites', 'trentino'],
     ['Albiano', 46.1403, 11.1939, 'Val di Cembra', 'dolomites', 'trentino'],
@@ -304,6 +307,8 @@
     ['Vorderthiersee', 47.5935, 12.1210, 'Kufsteinerland – Thiersee', 'tyrol', 'kufstein'],
     ['Obernberg am Brenner', 47.0136, 11.4207, 'Wipptal – Obernbergtal', 'tyrol', 'innsbruck-land'],
     ['Leutasch', 47.3713, 11.1386, 'Seefeld plateau – Leutasch', 'tyrol', 'innsbruck-land'],
+    ['Kramsach', 47.4597, 11.8884, 'Alpbachtal – Kramsach lakes', 'tyrol', 'kufstein'],
+    ['Scharnitz', 47.3880, 11.2640, 'Seefeld plateau – Scharnitz', 'tyrol', 'innsbruck-land'],
     // ---- Switzerland ----
     // Graubünden: the Engadin, Val Poschiavo and Val Bregaglia lie beside
     // Livigno and Valchiavenna, so these are village centres, not commune
@@ -341,6 +346,13 @@
     ['Flims', 46.8350, 9.2840, 'Flims – Laax', 'switzerland', 'graubuenden'],
     ['Laax', 46.8070, 9.2580, 'Flims – Laax', 'switzerland', 'graubuenden'],
     ['Disentis', 46.7030, 8.8520, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Breil/Brigels', 46.7690, 9.0640, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Trun', 46.7420, 8.9880, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Rueun', 46.7770, 9.1460, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Surcuolm', 46.7570, 9.1480, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Obersaxen Meierhof', 46.7480, 9.1020, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Vella (Val Lumnezia)', 46.7170, 9.1720, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Valendas', 46.7880, 9.2830, 'Surselva', 'switzerland', 'graubuenden'],
     ['Splügen', 46.5510, 9.3220, 'Rheinwald – Splügen', 'switzerland', 'graubuenden'],
     ['Mesocco', 46.3930, 9.2330, 'Mesolcina', 'switzerland', 'graubuenden'],
     // Ticino

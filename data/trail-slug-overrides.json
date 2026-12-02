@@ -2788,6 +2788,81 @@
       "name": "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)",
       "slug": "carboneri-frais-sentiero-dei-franchi-tino-aime",
       "gloss": "stage 2B of the “Sui passi di Tino Aime” trail: from the Sentiero dei Franchi junction by the Case Carboneri above Susa, west on the Sentiero dei Franchi through the hamlets of Comba and La Croce to Frais, the small ski village of Chiomonte, and back"
+    },
+    "surselva-brigels-survitg": {
+      "name": "Survitg history path from Brigels",
+      "slug": "survitg-history-path-from-brigels-and-back",
+      "gloss": "a gentle walk on farm tracks from the chapel of Sogn Giacun above Brigels by Artugl and Sur Acla to the mouth of the Val Frisal at Alp da Stiarls, round by Rumasal and down the Via Alp Quader to the top of the village, and back the same way"
+    },
+    "surselva-brigels-la-cuorta": {
+      "name": "La Cuorta loop from Brigels to Waltensburg",
+      "slug": "la-cuorta-loop-brigels-waltensburg",
+      "gloss": "a short loop from Brigels down along the Flem through the Schetga woods to the Flem bridge and the hamlet of Curtginet below Waltensburg, and back up by Migliè"
+    },
+    "surselva-vella-triel": {
+      "name": "Vella to Triel loop",
+      "slug": "vella-triel-loop",
+      "gloss": "a loop from Vella in Val Lumnezia up through the Uaul Quader woods and an alpine meadow with marmots to the Triel middle station, and back down by the Treis aclas huts, the Maiensäss and Trutg"
+    },
+    "surselva-brigels-naul": {
+      "name": "Naul walk from Brigels",
+      "slug": "naul-walk-from-brigels-and-back",
+      "gloss": "a very short, flat walk from the chapel of Sogn Giacun above Brigels past a donkey and sheep paddock into the Naul woods to two benches, and back the same way"
+    },
+    "surselva-brigels-lake-loop": {
+      "name": "Brigels lake loop",
+      "slug": "brigels-lake-loop",
+      "gloss": "a short family loop from the post office square in Brigels past the Stretga playground, minigolf and dog park to the Brigels lake, and back into the village"
+    },
+    "surselva-obersaxen-meierhof-pifal": {
+      "name": "Meierhof, Miraniga and Pifal loop",
+      "slug": "meierhof-miraniga-pifal-loop",
+      "gloss": "a family loop from Meierhof, the main village of Obersaxen, up to Miraniga, the highest point, down through the scattered hamlets to Affeier, and back through the Pifal woods with their playground and fire place"
+    },
+    "surselva-brigels-plaun-da-plaids": {
+      "name": "Plaun da Plaids from Brigels",
+      "slug": "plaun-da-plaids-from-brigels-and-back",
+      "gloss": "a family walk from the Brigels valley station up through the village past the chapel of Sogn Giacun and Artugl on farm tracks to the high meadow and fire place of Plaun da Plaids, and back the same way"
+    },
+    "surselva-valendas-alix": {
+      "name": "Alix puzzle trail at Valendas",
+      "slug": "alix-puzzle-trail-valendas",
+      "gloss": "a short puzzle trail from the great wooden fountain of Valendas through a warm pine wood to the Alix viewing platform over the Rhine gorge, round the Altaun hill and back into the village"
+    },
+    "passo-sommo-forte-sommo-alto": {
+      "name": "From Passo Sommo to Forte Sommo Alto",
+      "slug": "forte-sommo-alto-passo-sommo",
+      "gloss": "a gravel road from Passo Sommo above Folgaria up to the Rifugio Stella d’Italia and on to the ruins of Forte Sommo Alto, a First World War fort, and back the same way"
+    },
+    "val-genova-nardis-lares": {
+      "name": "Val Genova: from the Cascata Nardis to the Lares waterfalls",
+      "slug": "val-genova-cascate-nardis-lares",
+      "gloss": "a path along the Sarca river in the Val Genova from the Cascata Nardis, through conifer woods and over small bridges, to the foot of the Lares waterfalls, and back the same way"
+    },
+    "monterovere-rio-torto": {
+      "name": "SAT E299 down the Rio Torto from Monterovere",
+      "slug": "sentiero-del-rio-torto-monterovere",
+      "gloss": "the old border path from Monterovere past a giant silver fir and the Palù di Monte Rovere biotope, down the wild Rio Torto valley to the old Austro-Italian frontier, and back the same way"
+    },
+    "alpbachtal-berglsteiner-see": {
+      "name": "Up to the Berglsteiner See",
+      "slug": "berglsteiner-see-leichter-lernen-wanderweg",
+      "gloss": "a forest road up from the Reintaler See to the quiet Berglsteiner See, a rooty path round it, and back down the same road"
+    },
+    "alpbachtal-reintalersee-kramsach": {
+      "name": "Round the Reintaler See",
+      "slug": "reintalersee-kramsach",
+      "gloss": "the signed “Seerundweg” all the way round the Reintaler See above Kramsach, mostly on a lakeside path"
+    },
+    "seefeld-rundwanderung-um-den-weidachsee": {
+      "name": "Round the Weidachsee",
+      "slug": "rundwanderung-um-den-weidachsee",
+      "gloss": "from the bandstand in Weidach to the Weidachsee in Leutasch, round it on the lake promenade, and back the same way"
+    },
+    "seefeld-rundwanderung-gleirschhoehe": {
+      "name": "Over the Gleirschhöhe from Scharnitz",
+      "slug": "rundwanderung-gleirschhoehe",
+      "gloss": "a loop from Scharnitz along the young Isar on the Isarsteig, past the Scharnitzer Alm, up to the Gleirschhöhe lookout and back down a forest road"
     }
   }
 }

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "trailId": "surselva-valendas-alix",
+  "distanceKm": 1.8,
+  "ascentM": 46,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 819
+    },
+    {
+      "km": 0.1,
+      "elev": 815
+    },
+    {
+      "km": 0.3,
+      "elev": 819
+    },
+    {
+      "km": 0.4,
+      "elev": 806
+    },
+    {
+      "km": 0.6,
+      "elev": 827
+    },
+    {
+      "km": 0.7,
+      "elev": 780
+    },
+    {
+      "km": 0.8,
+      "elev": 797
+    },
+    {
+      "km": 1,
+      "elev": 802
+    },
+    {
+      "km": 1.2,
+      "elev": 818
+    },
+    {
+      "km": 1.3,
+      "elev": 800
+    },
+    {
+      "km": 1.5,
+      "elev": 830
+    },
+    {
+      "km": 1.7,
+      "elev": 824
+    },
+    {
+      "km": 1.8,
+      "elev": 819
+    }
+  ]
+}
