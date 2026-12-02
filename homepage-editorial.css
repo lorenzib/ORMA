@@ -582,7 +582,7 @@ html:not(.orma-app) #returningCustomerHomepage #liToolbar{
 html:not(.orma-app) #returningCustomerHomepage #liToolbar #liFiltersWrap,
 html:not(.orma-app) #returningCustomerHomepage #liInSeason,
 html:not(.orma-app) #returningCustomerHomepage #liActiveChips{display:none;}
-html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chiprow{
+html:not(.orma-app) #returningCustomerHomepage #liChips.li-chiprow{
   grid-area:chips;display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0;padding:0;
 }
 html.orma-app #returningCustomerHomepage .li-chipmenu-host{display:none;}
