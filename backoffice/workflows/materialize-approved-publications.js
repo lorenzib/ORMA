@@ -79,12 +79,30 @@ function materializeApprovedPublications({ requests, staging, routesByCandidate,
 
   for(const request of approved){
     const item = staging?.items?.find(candidate => candidate.candidateId === request.candidateId);
+    // An approval whose dossier is no longer ready, or whose line is gone, is
+    // refused, not thrown. On 2 December one stale approval (sassolungo,
+    // retired as a duplicate) threw here, the run died, and all thirteen sound
+    // approvals in the same batch were marked "Publication failed" with it.
     if(!item || item.state !== 'ready-for-publication-preview' || !item.proposedWebsiteFields){
-      throw new Error(`Approved publication is not ready for ${request.candidateId}`);
+      refused.push({
+        candidateId:request.candidateId,
+        trailId:item?.targetTrailId || request.candidateId,
+        requestId:request.id,
+        reason:'not-ready-for-publication',
+        message:`Approved publication is not ready for ${request.candidateId} (staging state: ${item?.state || 'missing'})`,
+      });
+      continue;
     }
     const route = routesByCandidate?.[request.candidateId];
     if(!route?.geometry?.coordinates?.length){
-      throw new Error(`Approved route geometry missing for ${request.candidateId}`);
+      refused.push({
+        candidateId:request.candidateId,
+        trailId:item.targetTrailId || request.candidateId,
+        requestId:request.id,
+        reason:'route-geometry-missing',
+        message:`Approved route geometry missing for ${request.candidateId}`,
+      });
+      continue;
     }
     // A walk verified or re-lined by hand is changed by hand. Its seal lives in
     // trail-audits.js and its official line in a routeLine entry, so neither is
