@@ -5041,6 +5041,38 @@
       "quote": "Distanza 1,5 km · Durata 1:45 h · Salita 81 m · Discesa 81 m · Difficoltà Facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-01T22:30:00.000Z"
+    },
+    "alpbachtal-berglsteiner-see": {
+      "url": "https://www.outdooractive.com/de/r/35343745",
+      "publisher": "Alpbachtal Tourismus (on Outdooractive)",
+      "name": "Berglsteiner See - Leichter Lernen Wanderweg",
+      "quote": "Leicht · Strecke 4,3 km · Dauer 1:30 h · Aufstieg 155 hm · Abstieg 155 hm · “Um den See führt ein schöner Rundweg. Der Retourweg führt dann wieder über die Forststraße abwärts zurück zum Ausgangspunkt.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "alpbachtal-reintalersee-kramsach": {
+      "url": "https://www.outdooractive.com/de/r/35343578",
+      "publisher": "Alpbachtal Tourismus (on Outdooractive)",
+      "name": "Reintalersee - Kramsach",
+      "quote": "Leicht · Strecke 4 km · Dauer 1:02 h · Aufstieg 15 hm · Abstieg 15 hm · “Vom Parkplatz am Reintalersee abwärts zum See und am Seeuferweg Beschilderung „Seerundweg“ den See umrunden.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "seefeld-rundwanderung-um-den-weidachsee": {
+      "url": "https://www.outdooractive.com/de/r/45212693",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "Rundwanderung um den Weidachsee",
+      "quote": "Leicht · Strecke 3,8 km · Dauer 1:00 h · Aufstieg 40 hm · Abstieg 40 hm · “Leichte Rundwanderung ab Leutasch um den idyllischen Weidachsee mit malerischen Ausblicken auf Wasser und Berge.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "seefeld-rundwanderung-gleirschhoehe": {
+      "url": "https://www.outdooractive.com/de/r/45212676",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "Rundwanderung Gleirschhöhe",
+      "quote": "Leicht · Strecke 8,7 km · Dauer 2:45 h · Aufstieg 210 hm · Abstieg 210 hm · “Mittelschwere Rundwanderung ab Scharnitz über den Isarsteig zur Gleirschhöhe (1.074 m), vorbei an der Scharnitzer Alm, mit herrlichen Ausblicken auf das Hinterautal.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
     }
   }
 }

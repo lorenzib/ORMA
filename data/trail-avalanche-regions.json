@@ -39,6 +39,18 @@
       ],
       "highPoint": 1385
     },
+    "alpbachtal-berglsteiner-see": {
+      "regions": [
+        "AT-07-05"
+      ],
+      "highPoint": 762
+    },
+    "alpbachtal-reintalersee-kramsach": {
+      "regions": [
+        "AT-07-05"
+      ],
+      "highPoint": 597
+    },
     "alpe-siusi": {
       "regions": [
         "IT-32-BZ-18",
@@ -2385,6 +2397,19 @@
         "IT-32-BZ-18-02"
       ],
       "highPoint": 2426
+    },
+    "seefeld-rundwanderung-gleirschhoehe": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 1094
+    },
+    "seefeld-rundwanderung-um-den-weidachsee": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1170
     },
     "seefeld-wanderung-zur-haemmermoosalm": {
       "regions": [

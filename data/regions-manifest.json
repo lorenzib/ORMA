@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T09:20:20.736Z",
+  "generatedAt": "2026-12-02T14:20:22.744Z",
   "regions": {
     "dolomites": {
       "trailCount": 402,
@@ -705,8 +705,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 26,
-      "trails": "data/regions/tyrol-trails.js?v=6d20c1b0f01b",
+      "trailCount": 30,
+      "trails": "data/regions/tyrol-trails.js?v=65361ae9aa5c",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=0bbd094e44f4",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -733,7 +733,11 @@
         "gailtal-auernig-hoehenweg": "data/trail-details/gailtal-auernig-hoehenweg.js?v=dad0807cb244",
         "kufsteinerland-winterspaziergang-um-den-thiersee": "data/trail-details/kufsteinerland-winterspaziergang-um-den-thiersee.js?v=7027827620f2",
         "seefeld-wanderung-zur-haemmermoosalm": "data/trail-details/seefeld-wanderung-zur-haemmermoosalm.js?v=c1beaa79e019",
-        "wipptal-zum-obernbergersee": "data/trail-details/wipptal-zum-obernbergersee.js?v=a7e97bc6f891"
+        "wipptal-zum-obernbergersee": "data/trail-details/wipptal-zum-obernbergersee.js?v=a7e97bc6f891",
+        "alpbachtal-berglsteiner-see": "data/trail-details/alpbachtal-berglsteiner-see.js?v=eb80f8679f26",
+        "alpbachtal-reintalersee-kramsach": "data/trail-details/alpbachtal-reintalersee-kramsach.js?v=4f8bbb0e4b98",
+        "seefeld-rundwanderung-um-den-weidachsee": "data/trail-details/seefeld-rundwanderung-um-den-weidachsee.js?v=1c0abfe94c4f",
+        "seefeld-rundwanderung-gleirschhoehe": "data/trail-details/seefeld-rundwanderung-gleirschhoehe.js?v=9e47218a05d4"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1419,6 +1423,10 @@
     "kufsteinerland-winterspaziergang-um-den-thiersee": "tyrol",
     "seefeld-wanderung-zur-haemmermoosalm": "tyrol",
     "wipptal-zum-obernbergersee": "tyrol",
+    "alpbachtal-berglsteiner-see": "tyrol",
+    "alpbachtal-reintalersee-kramsach": "tyrol",
+    "seefeld-rundwanderung-um-den-weidachsee": "tyrol",
+    "seefeld-rundwanderung-gleirschhoehe": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2116,6 +2124,10 @@
     "nago-monte-corno": "monte-corno-busa-dei-capitani-nago",
     "brentonico-cazzano": "brentonico-cazzano",
     "mori-nagia-grom": "trincee-nagia-grom-mori",
+    "alpbachtal-berglsteiner-see": "berglsteiner-see-leichter-lernen-wanderweg",
+    "alpbachtal-reintalersee-kramsach": "reintalersee-kramsach",
+    "seefeld-rundwanderung-um-den-weidachsee": "rundwanderung-um-den-weidachsee",
+    "seefeld-rundwanderung-gleirschhoehe": "rundwanderung-gleirschhoehe",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2785,6 +2797,10 @@
     "monte-corno-busa-dei-capitani-nago": "nago-monte-corno",
     "brentonico-cazzano": "brentonico-cazzano",
     "trincee-nagia-grom-mori": "mori-nagia-grom",
+    "berglsteiner-see-leichter-lernen-wanderweg": "alpbachtal-berglsteiner-see",
+    "reintalersee-kramsach": "alpbachtal-reintalersee-kramsach",
+    "rundwanderung-um-den-weidachsee": "seefeld-rundwanderung-um-den-weidachsee",
+    "rundwanderung-gleirschhoehe": "seefeld-rundwanderung-gleirschhoehe",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

@@ -411,8 +411,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 667 and 665 with six Trentino winter walks: Pomarolo–Savignano,
     // the Rio Maggiore in Levico, Castel Thun, Monte Corno above Nago,
     // Brentonico–Cazzano and the Nagià Grom trenches.
-    expect(catalogue).toHaveLength(667);
-    expect(currentSiteTrails(catalogue)).toHaveLength(665);
+    // Then 671 and 669 with two lake walks above Kramsach (to the
+    // Berglsteiner See, round the Reintaler See) and two from the Region
+    // Seefeld (round the Weidachsee, over the Gleirschhöhe from Scharnitz).
+    expect(catalogue).toHaveLength(671);
+    expect(currentSiteTrails(catalogue)).toHaveLength(669);
   });
 
   test('requires the artwork the public trail page needs',()=>{

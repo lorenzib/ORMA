@@ -82577,6 +82577,277 @@
       ],
       startPoint: { lat: 45.864732, lng: 10.94991, label: "The meadow by the bus stop at the start of Manzano, the published start" },
       desc: "A short loop from Manzano through the restored First World War trenches, caves and gun posts of the Nagià Grom, with views of Lake Garda. 1.5 km, about 1 h 45 with time to look round."
+    },
+    'alpbachtal-berglsteiner-see': {
+      // Hand audit: 2 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–2 December 2026; Austrian dog standard of 27 October 2026).
+      // Alpbachtal Tourismus on Outdooractive: “Berglsteiner See - Leichter Lernen Wanderweg”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Kramsach (no commune lead order on oesterreich.gv.at; Tyrol default). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: the walk crosses and briefly follows the Seen road (L211) by the Reintaler See car park, 70 m; 260 m of service lane; the rest is forest road and lake path. Built on the board’s own line: up the forest road, round the lake, and back down the same road, 4.2 km drawn against 4.3 km published.
+      // The stored line follows the board’s own line, 98% and 99%.
+      area: "Kramsach – Reintaler See – Berglsteiner See (Alpbachtal)",
+      distance: 4.3,
+      elevation: 155,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "Up the forest road, once round the lake, and back down the same road, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Reintaler See east car park (Parkplatz Reintalersee Ost) above Kramsach, by the “Reintalersee Halbinsel” regional bus stop (line 621), where Alpbachtal Tourismus starts the walk.",
+        "sequence": "Walk past the panorama board and follow the forest road uphill to the Berglsteiner See, past the twelve exercise boards of the “Leichter Lernen” trail. Walk round the lake on the path along its shore, then go back down the same forest road to the car park.",
+        "switches": "The forest road from the Reintaler See east car park up to the Berglsteiner See; the path round the lake; back down the same forest road.",
+        "sources": [
+          {
+            "label": "Alpbachtal, Berglsteiner See - Leichter Lernen Wanderweg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/35343745",
+            "authority": "Alpbachtal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Berglsteiner See from the path round the lake (Hermann Hammer on Wikimedia Commons, CC0), 29 August 2012, 3 m from the line.",
+        route: "Official one-way walk of 4.3 km from Reintaler See east car park, Kramsach (582 m), as Alpbachtal Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 4.2 km, with 98% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Reintaler See east car park, walk past the panorama board and follow the forest road uphill to the Berglsteiner See. Go once round the lake on the shore path, then back down the same forest road to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.3 km, 155 m of climb (Alpbachtal Tourismus), between 582 m and 737 m. The line ORMA drew from the board’s own measures 4.2 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpbachtal Tourismus on Outdooractive, “Berglsteiner See - Leichter Lernen Wanderweg” (its tour page, with figures and line)",
+          "Kramsach: no commune lead or muzzle order listed on oesterreich.gv.at (checked 2 December 2026)",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["By the car park the walk crosses and briefly follows the Seen road: keep your dog on a short lead there","The path round the lake is rooty and can be slippery when wet or icy: watch your footing and your dog’s paws"],
+      terrainType: "Forest road and lake path",
+      shadeDescription: "Mostly shaded: the forest road and the lake path run through beech and spruce wood.",
+      terrainDescription: "A family walk above Kramsach in the Alpbachtal, up a forest road from the Reintaler See to the quiet Berglsteiner See under its limestone cliff, and once round it on a rooty lakeshore path.",
+      waterDescription: "The Berglsteiner See at the top, with a restaurant by the lake (the 712er Lounge) when it is open; more inns at the Reintaler See by the start. Bring water and a bowl.",
+      dogNotes: "Kramsach has no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Reintaler See east car park: about 4.3 km with 155 m of climb, about 1 h 30. The forest road is steady but not steep; the lake path is rooty.",
+      sourceLinks: [
+        { label: "Alpbachtal on Outdooractive, Berglsteiner See - Leichter Lernen Wanderweg", url: "https://www.outdooractive.com/de/r/35343745" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.464099, lng: 11.897733, label: "Reintaler See east car park, Kramsach (582 m)" },
+      desc: "A family walk from the Reintaler See above Kramsach up a forest road to the Berglsteiner See, once round it on a lakeshore path, and back down the same road. 4.3 km, about 1 h 30."
+    },
+    'alpbachtal-reintalersee-kramsach': {
+      // Hand audit: 2 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–2 December 2026; Austrian dog standard of 27 October 2026).
+      // Alpbachtal Tourismus on Outdooractive: “Reintalersee - Kramsach”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Kramsach (no commune lead order on oesterreich.gv.at; Tyrol default). The Reintaler See is a listed bathing water: dogs banned from the water, lead on the shore (Land Tirol bathing-water profile). No protected area on the line (OSM). Roads: none; 330 m of quiet lane at Moosen, the rest lakeside path and gravel track. Built on the board’s own line (its winter page; the same signed lake path all year), 3.9 km drawn against 4 km published.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Kramsach – Reintaler See (Alpbachtal)",
+      distance: 4,
+      elevation: 15,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "One loop round the lake on the signed lake path, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park above the west end of the Reintaler See, Kramsach (the board names the east and west car parks), where Alpbachtal Tourismus starts the walk.",
+        "sequence": "Walk down to the lake and follow the lakeside path signed “Seerundweg” all the way round the Reintaler See, keeping the water on your left, past the campsites, the bathing areas and the inns, and back to the car park.",
+        "switches": "Down to the lake; the signed Seerundweg round the Reintaler See; back up to the car park.",
+        "sources": [
+          {
+            "label": "Alpbachtal, Reintalersee - Kramsach (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/35343578",
+            "authority": "Alpbachtal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Reintaler See from a jetty on the lake path (The wub on Wikimedia Commons, CC BY-SA 4.0), 11 July 2025, 4 m from the line.",
+        route: "Official loop of 4 km from Reintaler See car park, Kramsach (579 m), as Alpbachtal Tourismus on Outdooractive publishes it; the stored line is drawn on 32 OSM ways along the published line, 3.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park, walk down to the Reintaler See and follow the signs “Seerundweg” round the lake with the water on your left, back to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4 km, 15 m of climb (Alpbachtal Tourismus), between 564 m and 579 m. The line ORMA drew from the board’s own measures 3.9 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpbachtal Tourismus on Outdooractive, “Reintalersee - Kramsach” (its tour page, with figures and line)",
+          "Land Tirol, Badegewässerkurzprofil Reintaler See (Kramsach), bathing season 2026, linked from tirol.gv.at (read 2 December 2026): “Hunde sind im Badegewässer verboten. Außerhalb des Wassers besteht Leinenpflicht.”",
+          "Kramsach: no commune lead or muzzle order listed on oesterreich.gv.at (checked 2 December 2026)",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (32 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Dogs are not allowed in the lake: keep your dog on a lead and out of the water, above all at the bathing areas in summer","Only step on the ice in winter where signs say it has been checked and opened"],
+      terrainType: "Lakeside path",
+      shadeDescription: "Partly shaded: about a third of the path runs under trees; the rest is open along the shore.",
+      terrainDescription: "A flat walk all the way round the Reintaler See above Kramsach, one of the warmest bathing lakes in Tyrol, on a signed lakeside path past campsites, jetties and reeds, with wooded hills all round.",
+      waterDescription: "Several inns and cafés round the lake. Dogs may not go in the water, so bring water and a bowl.",
+      dogNotes: "The Reintaler See is a bathing water where dogs are banned from the water and must be on a lead on the shore (Land Tirol, bathing-water profile), so keep your dog on a lead for the whole walk. Kramsach has no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the car park by the lake: about 4 km and 15 m of climb, about 1 h. It is the board’s winter walk, and in summer the same path leads past the bathing areas.",
+      sourceLinks: [
+        { label: "Alpbachtal on Outdooractive, Reintalersee - Kramsach", url: "https://www.outdooractive.com/de/r/35343578" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.459694, lng: 11.888344, label: "Reintaler See car park, Kramsach (579 m)" },
+      desc: "A flat walk all the way round the Reintaler See above Kramsach, on the signed lakeside path. 4 km, about 1 h."
+    },
+    'seefeld-rundwanderung-um-den-weidachsee': {
+      // Hand audit: 2 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–2 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “Rundwanderung um den Weidachsee”, drawn there and back on 28 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Leutasch (lead all year on public ground in the village and on paths and pastures outside it). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: none; 990 m of residential street in Weidach and 440 m of service lane (37% of the walk, under half), the rest the lake promenade. Built on the board’s own line: from the bandstand to the lake, once round it, and back the same way, 3.8 km drawn against 3.8 km published.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Leutasch – Weidach – Weidachsee (Seefeld plateau)",
+      distance: 3.8,
+      elevation: 40,
+      hours: '1',
+      routeShape: 'lollipop',
+      routeShapeNote: "From the bandstand to the lake, once round it, and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the bandstand (Musikpavillon) in Weidach, Leutasch, by its car park (P15) and near the “Leutasch Weidach Zentrum” bus stop, where the Tourismusverband Seefeld starts the walk.",
+        "sequence": "Follow the village street, keeping slightly left, to the Katzner chapel; at the “Weidach Quellenhof” bus stop turn left down to the Weidachsee. Walk past the lake café and fish farm and once round the lake on the promenade, then back the same way to the bandstand.",
+        "switches": "The village street from the bandstand to the Katzner chapel; left at the Quellenhof bus stop to the Weidachsee; the promenade round the lake; back the same way.",
+        "sources": [
+          {
+            "label": "Region Seefeld, Rundwanderung um den Weidachsee (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/45212693",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Weidachsee and its promenade (Ricardalovesmonuments on Wikimedia Commons, CC BY 4.0), 1 October 2024, 7 m from the line.",
+        route: "Official one-way walk of 3.8 km from The bandstand (Musikpavillon) in Weidach, Leutasch (1,130 m), as the Tourismusverband Seefeld on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 28 OSM ways along the published line out and back, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the bandstand in Weidach, follow the street, keeping slightly left, to the Katzner chapel, turn left at the Quellenhof bus stop to the Weidachsee, go once round the lake on the promenade, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.8 km, 40 m of climb (Tourismusverband Seefeld), between 1,105 m and 1,156 m. The line ORMA drew from the board’s own measures 3.8 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “Rundwanderung um den Weidachsee” (its tour page, with figures and line)",
+          "Gemeinde Leutasch, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Leutasch”, read 1 December 2026): dogs on a lead all year on public ground in the village, on pastures and on walking, hiking and cycling paths outside it, except the south-bank path along the Ache from the Öfen footbridge to the Gaistal entrance",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (28 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 37,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first part follows a village street in Weidach: keep your dog on a short lead there","The board calls it a summer walk: in winter the lake promenade may be snowy or icy"],
+      terrainType: "Village street and lake promenade",
+      shadeDescription: "Partly shaded: the lake promenade runs past spruce wood on one side; the village street is open.",
+      terrainDescription: "A short, easy walk in Leutasch on the Seefeld plateau, from the village of Weidach to the clear green Weidachsee and once round it on a promenade and boardwalk, with views of the forest and the mountains.",
+      waterDescription: "The lake café with its fish smokehouse is by the lake, and inns in Weidach. Bring water and a bowl.",
+      dogNotes: "Leutasch orders a lead all year on public ground in the village and on walking paths and pastures outside it (commune ordinance, as Leutasch told oesterreich.gv.at), so keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the bandstand in Weidach: about 3.8 km with 40 m of climb, about 1 h. Stop at the lake café on the way back for fresh trout.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, Rundwanderung um den Weidachsee", url: "https://www.outdooractive.com/de/r/45212693" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.370312, lng: 11.165643, label: "The bandstand (Musikpavillon) in Weidach, Leutasch (1,130 m)" },
+      desc: "A short, easy walk in Leutasch from the village of Weidach to the clear green Weidachsee, once round it on the promenade, and back the same way. 3.8 km, about 1 h."
+    },
+    'seefeld-rundwanderung-gleirschhoehe': {
+      // Hand audit: 2 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–2 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “Rundwanderung Gleirschhöhe”, drawn on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Scharnitz (lead all year on public ground in the village, except the Hinterautalstraße from no. 106 to the Kreidenbrücke). Naturpark Karwendel (OSM; no dog rule in its RIS order). Roads: none; 2.5 km of quiet asphalt on the Hinterautalstraße (28%), the rest path and forest road; 50 m graded T2 on the short climb to the Gleirschhöhe, which gets a caution line. Built on the board’s own loop, 8.7 km drawn against 8.7 km published.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Scharnitz – Hinterautal – Gleirschhöhe (Seefeld plateau)",
+      distance: 8.7,
+      elevation: 210,
+      hours: '2.75',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it: out along the Isar, up to the Gleirschhöhe, and back down a forest road.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Karwendel nature park information centre (Naturpark-Infozentrum) at car park P2 “Karwendelparkplatz Länd” on the Hinterautalstraße in Scharnitz, ten minutes’ walk from Scharnitz station, where the Tourismusverband Seefeld starts the walk.",
+        "sequence": "Follow the Hinterautalstraße about 500 m up the valley, then turn right onto the Isarsteig, a narrow path along the Isar, to its end at the Nederweg. Go straight on past the Scharnitzer Alm to the entrance of the Gleirschklamm gorge; opposite it, a well-marked path climbs left to the Gleirschhöhe lookout. From there go down the forest road, keeping left down the valley, back to the car park.",
+        "switches": "The Hinterautalstraße for 500 m; right onto the Isarsteig along the Isar; straight on along the Nederweg past the Scharnitzer Alm to the Gleirschklamm entrance; left up the marked path to the Gleirschhöhe; down the forest road, keeping left, back to the start.",
+        "sources": [
+          {
+            "label": "Region Seefeld, Rundwanderung Gleirschhöhe (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/45212676",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Isar in the Hinterautal from the Gleirschhöhe (Harke on Wikimedia Commons, CC BY-SA 4.0), 30 July 2020, 2 m from the line.",
+        route: "Official loop of 8.7 km from Naturpark information centre at car park P2, Scharnitz (964 m), as the Tourismusverband Seefeld on Outdooractive publishes it; the stored line is drawn on 43 OSM ways along the published line, 8.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the information centre at car park P2, follow the Hinterautalstraße 500 m up the valley, turn right onto the Isarsteig along the Isar, go straight on along the Nederweg past the Scharnitzer Alm to the Gleirschklamm entrance, climb left on the marked path to the Gleirschhöhe, and come down the forest road, keeping left, back to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8.7 km, 210 m of climb (Tourismusverband Seefeld), between 964 m and 1,075 m. The line ORMA drew from the board’s own measures 8.7 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “Rundwanderung Gleirschhöhe” (its tour page, with figures and line)",
+          "Gemeinde Scharnitz, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Scharnitz”, read 1 December 2026): dogs on a lead all year in public places and on public ground in the village, except the Mühlbergweg towards the Gießenbach and the Hinterautalstraße from no. 106 to the Kreidenbrücke",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 78,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The short climb to the Gleirschhöhe is a marked mountain path (T2), and the lookout is above a steep drop: keep your dog on a short lead there","The first 500 m and parts of the return follow the quiet asphalt Hinterautalstraße, shared with cyclists and the odd vehicle: keep your dog close","The Isarsteig is a narrow path above the river: keep your dog on the path"],
+      terrainType: "Riverside path, mountain path and forest road",
+      shadeDescription: "Mostly shaded: about three quarters is in spruce and larch wood; the valley road is open.",
+      terrainDescription: "A loop in the Karwendel nature park from Scharnitz, along the young Isar on a narrow riverside path, past the Scharnitzer Alm to the mouth of the Gleirschklamm, up to a lookout over the Hinterautal, and back down a forest road.",
+      waterDescription: "The Isar runs beside the Isarsteig, and the Scharnitzer Alm serves food and drink when it is open. Bring water and a bowl for the climb.",
+      dogNotes: "Scharnitz orders a lead all year on public ground in the village, so keep your dog on a lead at the start and on the way back into Scharnitz, and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the nature park information centre in Scharnitz: about 8.7 km with 210 m of climb, about 2 h 45. The board rates it moderate for children; the lookout climb is short but steep.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, Rundwanderung Gleirschhöhe", url: "https://www.outdooractive.com/de/r/45212676" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.385893, lng: 11.26635, label: "Naturpark information centre at car park P2, Scharnitz (964 m)" },
+      desc: "A loop in the Karwendel nature park from Scharnitz, along the Isar on the Isarsteig, past the Scharnitzer Alm, up to the Gleirschhöhe lookout and back down a forest road. 8.7 km, about 2 h 45."
     }
   };
 

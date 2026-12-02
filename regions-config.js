@@ -298,6 +298,8 @@
     ['Vorderthiersee', 47.5935, 12.1210, 'Kufsteinerland – Thiersee', 'tyrol', 'kufstein'],
     ['Obernberg am Brenner', 47.0136, 11.4207, 'Wipptal – Obernbergtal', 'tyrol', 'innsbruck-land'],
     ['Leutasch', 47.3713, 11.1386, 'Seefeld plateau – Leutasch', 'tyrol', 'innsbruck-land'],
+    ['Kramsach', 47.4597, 11.8884, 'Alpbachtal – Kramsach lakes', 'tyrol', 'kufstein'],
+    ['Scharnitz', 47.3880, 11.2640, 'Seefeld plateau – Scharnitz', 'tyrol', 'innsbruck-land'],
     // ---- Switzerland ----
     // Graubünden: the Engadin, Val Poschiavo and Val Bregaglia lie beside
     // Livigno and Valchiavenna, so these are village centres, not commune

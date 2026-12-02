@@ -71,6 +71,40 @@
       }
     },
     {
+      "id": "alpbachtal-berglsteiner-see",
+      "approvedReviewId": "commons-alpbachtal-berglsteiner-see-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpbachtal-berglsteiner-see.jpg",
+        "heroImage": "images/trails/alpbachtal-berglsteiner-see.jpg",
+        "imageAlt": "A still lake reflecting a wooded slope under a pale limestone cliff, with a wooden rowing boat in the foreground and a clear blue sky",
+        "imageCredit": "The Berglsteiner See from the path round the lake",
+        "imageCreditText": "The Berglsteiner See from the path round the lake by Hermann Hammer",
+        "imageCreator": "Hermann Hammer",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Berglsteiner_See_from_SW.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "alpbachtal-reintalersee-kramsach",
+      "approvedReviewId": "commons-alpbachtal-reintalersee-kramsach-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpbachtal-reintaler-see.jpg",
+        "heroImage": "images/trails/alpbachtal-reintaler-see.jpg",
+        "imageAlt": "A wide grey-green lake seen from a wooden jetty, with wooded shores and mountains on both sides under a heavy cloudy sky",
+        "imageCredit": "The Reintaler See from a jetty on the lake path",
+        "imageCreditText": "The Reintaler See from a jetty on the lake path by The wub",
+        "imageCreator": "The wub",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Reintaler_See,_Austria_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "alpe-siusi",
       "approvedReviewId": "aWdy0ikCoO8Dud0tseoI",
       "approvedAt": "2026-09-03T21:24:03.637Z",
@@ -8354,6 +8388,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Dal_Seceda_vista_sulle_Odle.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-rundwanderung-gleirschhoehe",
+      "approvedReviewId": "commons-seefeld-rundwanderung-gleirschhoehe-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-gleirschhoehe.jpg",
+        "heroImage": "images/trails/seefeld-gleirschhoehe.jpg",
+        "imageAlt": "Looking down from a rocky outcrop onto a pale gravel river bed with turquoise water and a small footbridge, between steep slopes of spruce and larch",
+        "imageCredit": "The Isar in the Hinterautal from the Gleirschhöhe",
+        "imageCreditText": "The Isar in the Hinterautal from the Gleirschhöhe by Harke",
+        "imageCreator": "Harke",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hinterautal_-_Isar_von_der_Gleirschh%C3%B6he.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-rundwanderung-um-den-weidachsee",
+      "approvedReviewId": "commons-seefeld-rundwanderung-um-den-weidachsee-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-weidachsee.jpg",
+        "heroImage": "images/trails/seefeld-weidachsee.jpg",
+        "imageAlt": "A clear green lake with reeds in the foreground and walkers on a boardwalk across the far side, below a spruce forest and a snow-dusted mountain under a grey sky",
+        "imageCredit": "The Weidachsee and its promenade",
+        "imageCreditText": "The Weidachsee and its promenade by Ricardalovesmonuments",
+        "imageCreator": "Ricardalovesmonuments",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Weidachsee_(nahezu)_Gesamtansicht_v_OSO.jpg",
         "imageSourceType": "licensed-source"
       }
     },

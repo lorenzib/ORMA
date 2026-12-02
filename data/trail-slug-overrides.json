@@ -2708,6 +2708,26 @@
       "name": "The First World War trenches of the Nagià Grom",
       "slug": "trincee-nagia-grom-mori",
       "gloss": "a short loop from Manzano through the restored Austro-Hungarian trenches, caves, kitchens and gun posts of the Nagià Grom, between the Vallagarina and Lake Garda"
+    },
+    "alpbachtal-berglsteiner-see": {
+      "name": "Up to the Berglsteiner See",
+      "slug": "berglsteiner-see-leichter-lernen-wanderweg",
+      "gloss": "a forest road up from the Reintaler See to the quiet Berglsteiner See, a rooty path round it, and back down the same road"
+    },
+    "alpbachtal-reintalersee-kramsach": {
+      "name": "Round the Reintaler See",
+      "slug": "reintalersee-kramsach",
+      "gloss": "the signed “Seerundweg” all the way round the Reintaler See above Kramsach, mostly on a lakeside path"
+    },
+    "seefeld-rundwanderung-um-den-weidachsee": {
+      "name": "Round the Weidachsee",
+      "slug": "rundwanderung-um-den-weidachsee",
+      "gloss": "from the bandstand in Weidach to the Weidachsee in Leutasch, round it on the lake promenade, and back the same way"
+    },
+    "seefeld-rundwanderung-gleirschhoehe": {
+      "name": "Over the Gleirschhöhe from Scharnitz",
+      "slug": "rundwanderung-gleirschhoehe",
+      "gloss": "a loop from Scharnitz along the young Isar on the Isarsteig, past the Scharnitzer Alm, up to the Gleirschhöhe lookout and back down a forest road"
     }
   }
 }

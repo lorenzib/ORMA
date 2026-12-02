@@ -84,6 +84,30 @@
         }
       }
     },
+    "alpbachtal-berglsteiner-see": {
+      "highPoint": 762,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 762
+      }
+    },
+    "alpbachtal-reintalersee-kramsach": {
+      "highPoint": 597,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 597
+      }
+    },
     "alpe-siusi": {
       "highPoint": 1950,
       "snow": {
@@ -7938,6 +7962,30 @@
           ]
         }
       ]
+    },
+    "seefeld-rundwanderung-gleirschhoehe": {
+      "highPoint": 1094,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1094
+      }
+    },
+    "seefeld-rundwanderung-um-den-weidachsee": {
+      "highPoint": 1170,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1170
+      }
     },
     "seefeld-wanderung-zur-haemmermoosalm": {
       "highPoint": 1406,
