@@ -10024,6 +10024,23 @@
       }
     },
     {
+      "id": "valle-po-alpetto-bule-loop",
+      "approvedReviewId": "commons-valle-po-alpetto-bule-loop-on-route",
+      "approvedAt": "2026-12-02T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-po-alpetto-bule-loop.jpg",
+        "heroImage": "images/trails/valle-po-alpetto-bule-loop.jpg",
+        "imageAlt": "A still mountain lake with grassy banks and boulders reflects rocky slopes streaked with the last patches of snow under a blue sky with white clouds",
+        "imageCredit": "The Lago dell’Alpetto in early summer, by the Rifugio Alpetto on the walk",
+        "imageCreditText": "The Lago dell’Alpetto in early summer, by the Rifugio Alpetto on the walk by Elena cischino",
+        "imageCreator": "Elena cischino",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Il_lago_dell'Alpetto_e_l'ultima_neve.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valley-view",
       "approvedReviewId": "commons-valley-view",
       "approvedAt": "2026-09-07T16:37:15.690Z",

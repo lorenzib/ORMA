@@ -9874,6 +9874,22 @@
         "highPoint": 1205
       }
     },
+    "valle-po-alpetto-bule-loop": {
+      "highPoint": 2372,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2372
+      }
+    },
     "valley-view": {
       "highPoint": 1426,
       "snow": {

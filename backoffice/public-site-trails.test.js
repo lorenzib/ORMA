@@ -408,8 +408,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 661 and 659 with the first North Tyrol walks: around the
     // Thiersee (Kufsteinerland), to the Obernberger See (Wipptal) and to
     // the Hämmermoosalm (Region Seefeld).
-    expect(catalogue).toHaveLength(661);
-    expect(currentSiteTrails(catalogue)).toHaveLength(659);
+    // Then 662 and 660 with one walk from the Monviso park website: the
+    // Rifugio Alpetto and Vallone Bulé loop from Meire Dacant above Oncino.
+    expect(catalogue).toHaveLength(662);
+    expect(currentSiteTrails(catalogue)).toHaveLength(660);
   });
 
   test('requires the artwork the public trail page needs',()=>{

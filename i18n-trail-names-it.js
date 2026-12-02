@@ -522,6 +522,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "valle-gesso-colletto-della-lausa": "Anello del Colletto della Lausa da Entracque",
   "valle-gesso-rifugio-soria-ellena": "Rifugio Soria Ellena da San Giacomo di Entracque",
   "valle-pesio-giro-delle-borgate": "Il giro delle borgate dalla Cappella dell’Olocco",
+  "valle-po-alpetto-bule-loop": "Anello del Rifugio Alpetto e del Vallone Bulé da Meire Dacant",
   "valsangone-selvaggio-bagagera": "L’anello di Selvaggio per Borgata Bagagera",
   "valsangone-sentiero-antica-frontiera": "Il Sentiero dell’Antica Frontiera per il Colle del Besso",
   "valsusa-bruzolo-anello-chiotetti": "Anello dei Chiotetti a Bruzolo",
