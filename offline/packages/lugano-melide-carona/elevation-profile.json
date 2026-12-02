@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lugano-melide-carona",
+  "distanceKm": 3.6,
+  "ascentM": 325,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 277
+    },
+    {
+      "km": 0.3,
+      "elev": 319
+    },
+    {
+      "km": 0.6,
+      "elev": 417
+    },
+    {
+      "km": 0.8,
+      "elev": 448
+    },
+    {
+      "km": 1.1,
+      "elev": 527
+    },
+    {
+      "km": 1.4,
+      "elev": 552
+    },
+    {
+      "km": 1.7,
+      "elev": 589
+    },
+    {
+      "km": 1.9,
+      "elev": 589
+    },
+    {
+      "km": 2.2,
+      "elev": 552
+    },
+    {
+      "km": 2.5,
+      "elev": 527
+    },
+    {
+      "km": 2.8,
+      "elev": 448
+    },
+    {
+      "km": 3,
+      "elev": 406
+    },
+    {
+      "km": 3.3,
+      "elev": 302
+    },
+    {
+      "km": 3.6,
+      "elev": 277
+    }
+  ]
+}
