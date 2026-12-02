@@ -705,6 +705,16 @@
   document.addEventListener('visibilitychange', function(){
     if(document.visibilityState === 'visible' && recorder.status === 'recording') requestWakeLock();
   });
+  // "← Trails" used to leave a live recording without a word.
+  var backLink = document.getElementById('wrBack');
+  if(backLink) backLink.addEventListener('click', function(event){
+    if(recorder.status !== 'recording' && recorder.status !== 'paused') return;
+    if(window.confirm(tx('Leave this recording? It stops counting while you are away. It is kept on this phone and you can continue it when you come back.'))){
+      saveDraft();
+      return;
+    }
+    event.preventDefault();
+  });
   window.addEventListener('beforeunload', function(){
     if(recorder.status === 'recording' || recorder.status === 'paused') saveDraft();
   });
