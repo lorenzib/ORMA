@@ -5289,6 +5289,38 @@
       "quote": "Leicht · Strecke 8,7 km · Dauer 2:45 h · Aufstieg 210 hm · Abstieg 210 hm · “Mittelschwere Rundwanderung ab Scharnitz über den Isarsteig zur Gleirschhöhe (1.074 m), vorbei an der Scharnitzer Alm, mit herrlichen Ausblicken auf das Hinterautal.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "riva-monte-brione-forti": {
+      "url": "https://www.outdooractive.com/it/r/1522644",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "I Forti del Monte Brione",
+      "quote": "Distanza 6,1 km · Durata 3:00 h · Salita 375 m · Discesa 375 m · Difficoltà T1",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T15:00:00.000Z"
+    },
+    "ledro-trek-low-pieve-mezzolago": {
+      "url": "https://www.outdooractive.com/it/r/813081575",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "Ledro Trek Low short",
+      "quote": "Distanza 6,8 km · Durata 2:15 h · Salita 226 m · Discesa 228 m · Difficoltà T2",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T15:00:00.000Z"
+    },
+    "pregasina-punta-larici": {
+      "url": "https://www.outdooractive.com/it/r/28287877",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "Punta Larici",
+      "quote": "Distanza 7 km · Durata 2:45 h · Salita 406 m · Discesa 405 m · Difficoltà T2 · “Rientro dallo stesso percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T15:00:00.000Z"
+    },
+    "biacesa-san-giovanni-bivacco-arcioni": {
+      "url": "https://www.outdooractive.com/it/r/2807320",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "Chiesa di San Giovanni – Bivacco Arcioni",
+      "quote": "Distanza 4,7 km · Durata 2:30 h · Salita 553 m · Discesa 551 m · Difficoltà Facile · “Ritorno lungo l’itinerario percorso all’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T15:00:00.000Z"
     }
   }
 }

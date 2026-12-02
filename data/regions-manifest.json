@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T15:35:03.591Z",
+  "generatedAt": "2026-12-02T16:01:41.468Z",
   "regions": {
     "dolomites": {
-      "trailCount": 410,
-      "trails": "data/regions/dolomites-trails.js?v=ff00054d3bdf",
+      "trailCount": 414,
+      "trails": "data/regions/dolomites-trails.js?v=5ceccb975239",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -415,6 +415,10 @@
         "passo-sommo-forte-sommo-alto": "data/trail-details/passo-sommo-forte-sommo-alto.js?v=1e41e97126a9",
         "val-genova-nardis-lares": "data/trail-details/val-genova-nardis-lares.js?v=d8bc0d5110df",
         "monterovere-rio-torto": "data/trail-details/monterovere-rio-torto.js?v=f5af7856853b",
+        "riva-monte-brione-forti": "data/trail-details/riva-monte-brione-forti.js?v=71c7d586aeae",
+        "ledro-trek-low-pieve-mezzolago": "data/trail-details/ledro-trek-low-pieve-mezzolago.js?v=d35ab4c165da",
+        "biacesa-san-giovanni-bivacco-arcioni": "data/trail-details/biacesa-san-giovanni-bivacco-arcioni.js?v=151e4d2f9d12",
+        "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1221,6 +1225,10 @@
     "passo-sommo-forte-sommo-alto": "dolomites",
     "val-genova-nardis-lares": "dolomites",
     "monterovere-rio-torto": "dolomites",
+    "riva-monte-brione-forti": "dolomites",
+    "ledro-trek-low-pieve-mezzolago": "dolomites",
+    "biacesa-san-giovanni-bivacco-arcioni": "dolomites",
+    "pregasina-punta-larici": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2209,6 +2217,10 @@
     "alpbachtal-reintalersee-kramsach": "reintalersee-kramsach",
     "seefeld-rundwanderung-um-den-weidachsee": "rundwanderung-um-den-weidachsee",
     "seefeld-rundwanderung-gleirschhoehe": "rundwanderung-gleirschhoehe",
+    "riva-monte-brione-forti": "monte-brione-forts-riva-del-garda",
+    "ledro-trek-low-pieve-mezzolago": "ledro-trek-low-pieve-mezzolago-loop",
+    "biacesa-san-giovanni-bivacco-arcioni": "san-giovanni-bivacco-arcioni-biacesa",
+    "pregasina-punta-larici": "punta-larici-pregasina",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2909,6 +2921,10 @@
     "reintalersee-kramsach": "alpbachtal-reintalersee-kramsach",
     "rundwanderung-um-den-weidachsee": "seefeld-rundwanderung-um-den-weidachsee",
     "rundwanderung-gleirschhoehe": "seefeld-rundwanderung-gleirschhoehe",
+    "monte-brione-forts-riva-del-garda": "riva-monte-brione-forti",
+    "ledro-trek-low-pieve-mezzolago-loop": "ledro-trek-low-pieve-mezzolago",
+    "san-giovanni-bivacco-arcioni-biacesa": "biacesa-san-giovanni-bivacco-arcioni",
+    "punta-larici-pregasina": "pregasina-punta-larici",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pregasina-punta-larici",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7,
+    "ascentM": 406,
+    "highestPointM": 860,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 45.851286,
+    "lng": 10.824458,
+    "label": "The car park by the church of Pregasina, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8509652,
+      "lng": 10.8236663,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.851374,
+      "lng": 10.8244737,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8499278,
+      "lng": 10.8238334,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8499559,
+      "lng": 10.8232104,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The last stretch up to Punta Larici is quite exposed, as Garda Trentino warns, with steep drops to the lake: keep your dog on a short lead and turn back if in doubt.",
+    "About 0.8 km of mountain path (T2) near the top: stony, sure footing needed.",
+    "About 200 m on the Pregasina road at the start and the end: keep your dog close for cars.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Punta Larici above Pregasina": "Punta Larici sopra Pregasina",
+    "The car park by the church of Pregasina, the published start": "Il parcheggio vicino alla chiesa di Pregasina, la partenza ufficiale",
+    "The last stretch up to Punta Larici is quite exposed, as Garda Trentino warns, with steep drops to the lake: keep your dog on a short lead and turn back if in doubt.": "L’ultimo tratto fino a Punta Larici è piuttosto esposto, come avverte Garda Trentino, con salti ripidi verso il lago: tieni il cane al guinzaglio corto e torna indietro se hai dubbi.",
+    "About 0.8 km of mountain path (T2) near the top: stony, sure footing needed.": "Circa 0,8 km di sentiero di montagna (T2) vicino alla cima: sassoso, serve passo sicuro.",
+    "About 200 m on the Pregasina road at the start and the end: keep your dog close for cars.": "Circa 200 m sulla strada di Pregasina alla partenza e all’arrivo: tieni il cane vicino per le auto."
+  }
+}
