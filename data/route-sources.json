@@ -5345,6 +5345,86 @@
       "quote": "Anello azzurro – nella segnaletica 2 o AA · Ameno – Molino di Mezzo – Pisogno – Cascine Pezzasco – Ameno · 6.2 Km · 2 ore tempo medio percorrenza · 154 m dislivello salita · 538 m altezza massima",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "malga-bissina-val-di-fumo": {
+      "url": "https://www.outdooractive.com/it/r/2808334",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Trekking in val di Fumo: diga di Malga Bissina - Rifugio Val di Fumo",
+      "quote": "Distanza 12,0 km · Durata 3:45 h · Salita 160 m · Discesa 160 m · Difficoltà Media · “Si ritorna lungo il tragitto di andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
+    },
+    "mezzolombardo-giro-dei-ponti": {
+      "url": "https://www.outdooractive.com/it/r/806441657",
+      "publisher": "Visit Paganella (on Outdooractive)",
+      "name": "Giro dei Ponti",
+      "quote": "Distanza 3,0 km · Durata 0:45 h · Salita 10 m · Discesa 11 m · Difficoltà Facile · “Percorso ad anello pianeggiante e interamente pavimentato”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
+    },
+    "interlaken-sigriswil-blueme": {
+      "url": "https://www.outdooractive.com/it/r/36195388",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Escursione di piacere alla torre panoramica Blueme",
+      "quote": "Distanza 6,4 km · Durata 2:27 h · Salita 618 m · Discesa 17 m · Facile · “Sigriswil Parcheggio Raft – ponte panoramico – Aeschlen – Allmid – Äbes Moos – Margel – passo Margelsattel – Tschingelallmi – Schwendiblueme – torre panoramica Blueme”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "interlaken-iseltwald-panorama": {
+      "url": "https://www.outdooractive.com/it/r/66883754",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Percorso panoramico Iseltwald",
+      "quote": "Distanza 11,5 km · Durata 3:25 h · Salita 353 m · Discesa 353 m · Media · “Dalla piazza del villaggio di Iseltwald segui il segnavia verde n. 4 «Percorso panoramico»”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "interlaken-iseltwald-muoschbachweg": {
+      "url": "https://www.outdooractive.com/it/r/802741958",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Muoschbachweg",
+      "quote": "Distanza 4,9 km · Durata 1:50 h · Salita 312 m · Discesa 312 m · Facile · “Piazza del villaggio di Iseltwald – cascata Mülibach – frazione Fura – Muoschbach – fattoria «Louberli» – piazza del villaggio di Iseltwald”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "interlaken-iseltwald-senggflueweg": {
+      "url": "https://www.outdooractive.com/it/r/802742046",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Senggflueweg",
+      "quote": "Distanza 4,8 km · Durata 2:00 h · Salita 170 m · Discesa 195 m · Facile · “Iseltwald piazza del villaggio – Sengg – cascata Mühlibach – Iseltwald piazza del villaggio”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "ascona-locarno-arcegno-energy-places": {
+      "url": "https://www.outdooractive.com/it/r/26088375",
+      "publisher": "Ascona-Locarno Tourism (the Lago Maggiore and valleys regional tourist board, on Outdooractive)",
+      "name": "I luoghi energetici di Arcegno",
+      "quote": "Distanza 3,6 km · Durata 1:05 h · Salita 119 m · Discesa 119 m · T1, Facile · “Dalla chiesa di Arcegno, camminando verso il vecchio nucleo, si prende la via Sant’Antonio”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "url": "https://www.alexala.it/it/risorsa/un-balcone-sulle-alpi/c3d03b8f7909f30e17b2ec30e047e487/7681928cd0d6a3feace11eb73f090fda/c64f6bb4aa03291b95e5179d3459ffe4",
+      "publisher": "Alexala (Agenzia di Accoglienza e Promozione Turistica Locale della Provincia di Alessandria)",
+      "name": "Un balcone sulle Alpi",
+      "quote": "Partenza: Treville · Arrivo: Treville · Distanza: 8,14 km · Tempo di percorrenza: 2 ore · Dislivello salita: 210 m · Dislivello discesa: 210 m · Quota massima: 305 m · Codice itinerario: EALA7130000",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "url": "https://int.provincia.alessandria.it/sentieri/index.php?whattodo=sentieri&file=singola&id=234",
+      "publisher": "Provincia di Alessandria, Ufficio Sentieristica",
+      "name": "Sentiero 561A Cassinelle – Monte del Ratto",
+      "quote": "Zona Settore 5 – Acqui Terme e le sue valli · Difficoltà Escursionistico · Lunghezza 5,57 km · Tempo 1 Ora 30 Minuti (one way)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "url": "https://int.provincia.alessandria.it/sentieri/index.php?whattodo=sentieri&file=singola&id=66",
+      "publisher": "Provincia di Alessandria, Ufficio Sentieristica",
+      "name": "Sentiero 737 I Colli Pietrosi",
+      "quote": "Zona Settore 7 – Casale e il Monferrato · Difficoltà Turistico · Lunghezza 6,54 km · Tempo 2 Ore",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
     }
   }
 }

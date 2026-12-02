@@ -90,6 +90,13 @@ describe('add-only JSON lists are joined on a merge', () => {
     expect(batch.unionJson(main, mine).trails).toEqual([{ id: 'x', v: 1 }, { id: 'y', v: 1 }, { id: 'z', v: 2 }]);
   });
 
+  test('winter sun hours of two batches are joined, main keeping its own', () => {
+    expect(batch.ADD_ONLY_JSON).toContain('data/winter-sun.json');
+    const main = { contractVersion: '1.0.0', trails: { a: { hours: 3 }, b: { hours: 5 } } };
+    const mine = { contractVersion: '1.0.0', trails: { a: { hours: 4 }, c: { hours: 1 } } };
+    expect(batch.unionJson(main, mine).trails).toEqual({ a: { hours: 3 }, b: { hours: 5 }, c: { hours: 1 } });
+  });
+
   test('the files it may join are real and hold JSON', () => {
     for (const f of batch.ADD_ONLY_JSON) expect(() => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'))).not.toThrow();
   });
