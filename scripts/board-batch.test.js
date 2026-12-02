@@ -76,3 +76,22 @@ describe('board-batch', () => {
     expect(argv).toEqual(expect.arrayContaining(['--there-and-back', '--apply', '--guidefile', '/cache/x.gpx', '--km', '10', '--time', '3:37']));
   });
 });
+
+describe('add-only JSON lists are joined on a merge', () => {
+  test('main keeps its entries and gains the batch\'s', () => {
+    const main = { contractVersion: '1', liftMentions: { a: 'main', b: 'main' } };
+    const mine = { contractVersion: '0', liftMentions: { a: 'mine', c: 'mine' } };
+    expect(batch.unionJson(main, mine)).toEqual({ contractVersion: '1', liftMentions: { a: 'main', b: 'main', c: 'mine' } });
+  });
+
+  test('arrays gain the items main lacks, by id', () => {
+    const main = { trails: [{ id: 'x', v: 1 }, { id: 'y', v: 1 }] };
+    const mine = { trails: [{ id: 'x', v: 2 }, { id: 'z', v: 2 }] };
+    expect(batch.unionJson(main, mine).trails).toEqual([{ id: 'x', v: 1 }, { id: 'y', v: 1 }, { id: 'z', v: 2 }]);
+  });
+
+  test('the files it may join are real and hold JSON', () => {
+    for (const f of batch.ADD_ONLY_JSON) expect(() => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'))).not.toThrow();
+  });
+});
+
