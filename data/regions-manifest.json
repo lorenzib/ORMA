@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:43:13.307Z",
+  "generatedAt": "2026-12-02T19:29:02.054Z",
   "regions": {
     "dolomites": {
-      "trailCount": 414,
-      "trails": "data/regions/dolomites-trails.js?v=5ceccb975239",
+      "trailCount": 416,
+      "trails": "data/regions/dolomites-trails.js?v=ca2186097437",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -419,6 +419,8 @@
         "ledro-trek-low-pieve-mezzolago": "data/trail-details/ledro-trek-low-pieve-mezzolago.js?v=d35ab4c165da",
         "biacesa-san-giovanni-bivacco-arcioni": "data/trail-details/biacesa-san-giovanni-bivacco-arcioni.js?v=151e4d2f9d12",
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
+        "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
+        "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -630,8 +632,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 45,
-      "trails": "data/regions/piedmont-trails.js?v=756de480ca4e",
+      "trailCount": 51,
+      "trails": "data/regions/piedmont-trails.js?v=75f4381650e0",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -677,6 +679,12 @@
         "valle-po-alpetto-bule-loop": "data/trail-details/valle-po-alpetto-bule-loop.js?v=7eb75165a922",
         "piedmont-tino-aime-gravere-losa-direct": "data/trail-details/piedmont-tino-aime-gravere-losa-direct.js?v=94df014c2446",
         "piedmont-tino-aime-carboneri-frais": "data/trail-details/piedmont-tino-aime-carboneri-frais.js?v=b72bb40e9e58",
+        "monferrato-rocchetta-tanaro-parco": "data/trail-details/monferrato-rocchetta-tanaro-parco.js?v=b996bcf15b89",
+        "laghi-mergozzo-montorfano": "data/trail-details/laghi-mergozzo-montorfano.js?v=afb5f8617f52",
+        "laghi-ameno-anello-azzurro": "data/trail-details/laghi-ameno-anello-azzurro.js?v=fb5a8ff70623",
+        "monferrato-treville-balcone-sulle-alpi": "data/trail-details/monferrato-treville-balcone-sulle-alpi.js?v=fd51aca4aeac",
+        "monferrato-cassinelle-monte-del-ratto": "data/trail-details/monferrato-cassinelle-monte-del-ratto.js?v=b4d3abf065a6",
+        "monferrato-alfiano-natta-colli-pietrosi": "data/trail-details/monferrato-alfiano-natta-colli-pietrosi.js?v=ba82eed72ac9",
         "roero-sentiero-del-gioco": "data/trail-details/roero-sentiero-del-gioco.js?v=0e2190ed02eb"
       },
       "water": "data/regions/piedmont-water.geojson",
@@ -769,8 +777,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 37,
-      "trails": "data/regions/switzerland-trails.js?v=ee9f37dbb4f3",
+      "trailCount": 42,
+      "trails": "data/regions/switzerland-trails.js?v=856976f5e2e1",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -808,7 +816,12 @@
         "surselva-brigels-lake-loop": "data/trail-details/surselva-brigels-lake-loop.js?v=0c31aa518c6b",
         "surselva-obersaxen-meierhof-pifal": "data/trail-details/surselva-obersaxen-meierhof-pifal.js?v=aeabbaf62c4c",
         "surselva-brigels-plaun-da-plaids": "data/trail-details/surselva-brigels-plaun-da-plaids.js?v=41b9e3062e64",
-        "surselva-valendas-alix": "data/trail-details/surselva-valendas-alix.js?v=081620c993c9"
+        "surselva-valendas-alix": "data/trail-details/surselva-valendas-alix.js?v=081620c993c9",
+        "interlaken-sigriswil-blueme": "data/trail-details/interlaken-sigriswil-blueme.js?v=3da71fba1936",
+        "interlaken-iseltwald-panorama": "data/trail-details/interlaken-iseltwald-panorama.js?v=b3a53b819362",
+        "interlaken-iseltwald-muoschbachweg": "data/trail-details/interlaken-iseltwald-muoschbachweg.js?v=87646226b92e",
+        "ascona-locarno-arcegno-energy-places": "data/trail-details/ascona-locarno-arcegno-energy-places.js?v=7afef76e1d19",
+        "interlaken-iseltwald-senggflueweg": "data/trail-details/interlaken-iseltwald-senggflueweg.js?v=b3dc66d3a2c3"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1230,6 +1243,8 @@
     "ledro-trek-low-pieve-mezzolago": "dolomites",
     "biacesa-san-giovanni-bivacco-arcioni": "dolomites",
     "pregasina-punta-larici": "dolomites",
+    "malga-bissina-val-di-fumo": "dolomites",
+    "mezzolombardo-giro-dei-ponti": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1428,6 +1443,12 @@
     "valle-po-alpetto-bule-loop": "piedmont",
     "piedmont-tino-aime-gravere-losa-direct": "piedmont",
     "piedmont-tino-aime-carboneri-frais": "piedmont",
+    "monferrato-rocchetta-tanaro-parco": "piedmont",
+    "laghi-mergozzo-montorfano": "piedmont",
+    "laghi-ameno-anello-azzurro": "piedmont",
+    "monferrato-treville-balcone-sulle-alpi": "piedmont",
+    "monferrato-cassinelle-monte-del-ratto": "piedmont",
+    "monferrato-alfiano-natta-colli-pietrosi": "piedmont",
     "roero-sentiero-del-gioco": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
@@ -1519,7 +1540,12 @@
     "surselva-brigels-lake-loop": "switzerland",
     "surselva-obersaxen-meierhof-pifal": "switzerland",
     "surselva-brigels-plaun-da-plaids": "switzerland",
-    "surselva-valendas-alix": "switzerland"
+    "surselva-valendas-alix": "switzerland",
+    "interlaken-sigriswil-blueme": "switzerland",
+    "interlaken-iseltwald-panorama": "switzerland",
+    "interlaken-iseltwald-muoschbachweg": "switzerland",
+    "ascona-locarno-arcegno-energy-places": "switzerland",
+    "interlaken-iseltwald-senggflueweg": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2223,6 +2249,19 @@
     "ledro-trek-low-pieve-mezzolago": "ledro-trek-low-pieve-mezzolago-loop",
     "biacesa-san-giovanni-bivacco-arcioni": "san-giovanni-bivacco-arcioni-biacesa",
     "pregasina-punta-larici": "punta-larici-pregasina",
+    "monferrato-rocchetta-tanaro-parco": "rocchetta-tanaro-natural-park-loop",
+    "laghi-mergozzo-montorfano": "mergozzo-to-montorfano-sentiero-azzurro",
+    "laghi-ameno-anello-azzurro": "ameno-anello-azzurro-mills-of-the-agogna",
+    "malga-bissina-val-di-fumo": "val-di-fumo-malga-bissina-rifugio",
+    "mezzolombardo-giro-dei-ponti": "giro-dei-ponti-noce-mezzolombardo",
+    "interlaken-sigriswil-blueme": "blueme-tower-from-sigriswil-and-back",
+    "interlaken-iseltwald-panorama": "iseltwald-panorama-loop",
+    "interlaken-iseltwald-muoschbachweg": "muoschbachweg-iseltwald",
+    "ascona-locarno-arcegno-energy-places": "arcegno-energy-places-loop",
+    "interlaken-iseltwald-senggflueweg": "senggflueweg-iseltwald",
+    "monferrato-treville-balcone-sulle-alpi": "treville-loop-balcony-on-the-alps",
+    "monferrato-cassinelle-monte-del-ratto": "cassinelle-to-monte-del-ratto",
+    "monferrato-alfiano-natta-colli-pietrosi": "colli-pietrosi-loop-alfiano-natta",
     "roero-sentiero-del-gioco": "sentiero-del-gioco-santo-stefano-roero",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
@@ -2928,6 +2967,19 @@
     "ledro-trek-low-pieve-mezzolago-loop": "ledro-trek-low-pieve-mezzolago",
     "san-giovanni-bivacco-arcioni-biacesa": "biacesa-san-giovanni-bivacco-arcioni",
     "punta-larici-pregasina": "pregasina-punta-larici",
+    "rocchetta-tanaro-natural-park-loop": "monferrato-rocchetta-tanaro-parco",
+    "mergozzo-to-montorfano-sentiero-azzurro": "laghi-mergozzo-montorfano",
+    "ameno-anello-azzurro-mills-of-the-agogna": "laghi-ameno-anello-azzurro",
+    "val-di-fumo-malga-bissina-rifugio": "malga-bissina-val-di-fumo",
+    "giro-dei-ponti-noce-mezzolombardo": "mezzolombardo-giro-dei-ponti",
+    "blueme-tower-from-sigriswil-and-back": "interlaken-sigriswil-blueme",
+    "iseltwald-panorama-loop": "interlaken-iseltwald-panorama",
+    "muoschbachweg-iseltwald": "interlaken-iseltwald-muoschbachweg",
+    "arcegno-energy-places-loop": "ascona-locarno-arcegno-energy-places",
+    "senggflueweg-iseltwald": "interlaken-iseltwald-senggflueweg",
+    "treville-loop-balcony-on-the-alps": "monferrato-treville-balcone-sulle-alpi",
+    "cassinelle-to-monte-del-ratto": "monferrato-cassinelle-monte-del-ratto",
+    "colli-pietrosi-loop-alfiano-natta": "monferrato-alfiano-natta-colli-pietrosi",
     "sentiero-del-gioco-santo-stefano-roero": "roero-sentiero-del-gioco",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",

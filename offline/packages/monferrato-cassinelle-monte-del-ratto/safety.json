@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "monferrato-cassinelle-monte-del-ratto",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.98,
+    "ascentM": 456,
+    "highestPointM": 658,
+    "expectedDuration": "3 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 63
+  },
+  "trailhead": {
+    "lat": 44.602217,
+    "lng": 8.563884,
+    "label": "The church square of Cassinelle, by the school and the parish church, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The last climb to Monte del Ratto is a rocky mule track (T2, about 240 m): watch your footing and keep your dog close.",
+    "Almost half of the walk is on quiet lanes, tarmac or gravel, in and out of Cassinelle and along the Bandita road: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cassinelle to Monte del Ratto": "Da Cassinelle al Monte del Ratto",
+    "The church square of Cassinelle, by the school and the parish church, the published start": "La piazza della chiesa di Cassinelle, davanti alla scuola e alla parrocchiale, la partenza indicata",
+    "The last climb to Monte del Ratto is a rocky mule track (T2, about 240 m): watch your footing and keep your dog close.": "L’ultima salita al Monte del Ratto è una mulattiera rocciosa (T2, circa 240 m): attenzione a dove metti i piedi e tieni il cane vicino.",
+    "Almost half of the walk is on quiet lanes, tarmac or gravel, in and out of Cassinelle and along the Bandita road: keep your dog close there.": "Quasi metà del percorso è su stradine poco trafficate, asfaltate o inghiaiate, intorno a Cassinelle e lungo la strada per Bandita: tieni il cane vicino."
+  }
+}

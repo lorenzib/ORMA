@@ -1061,6 +1061,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "laghi-ameno-anello-azzurro": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "laghi-mergozzo-montorfano": {
+      "hours": 4.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "lago-braies": {
       "hours": 1,
       "noSunShare": 0.27,
@@ -1338,6 +1348,11 @@
     },
     "meran-sull-alta-via-di-merano-ovest-ai-masi-storici-del-monte-sole": {
       "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "monferrato-rocchetta-tanaro-parco": {
+      "hours": 7.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -3224,6 +3239,21 @@
     "zoldo-rifugio-bosconero": {
       "hours": 3.7,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "hours": 6.4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "hours": 7.6,
+      "noSunShare": 0,
       "points": 20
     }
   }
