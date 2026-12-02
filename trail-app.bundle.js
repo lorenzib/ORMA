@@ -17797,6 +17797,34 @@ function nearbyTrailCandidates(currentTrail, allTrails, radiusKm = 25, limit = 5
     .slice(0, limit);
 }
 
+// Audit 10: "Similar" narrows the nearby list to walks in the same valley
+// that ask about as much of the dog: a length within half again of this one,
+// and a climb close to it (150 m, or 40% of the bigger climb, whichever is
+// more).
+function similarEffort(a, b){
+  const da = Number(a && a.distance), db = Number(b && b.distance);
+  if(!(da > 0) || !(db > 0)) return false;
+  if(Math.max(da, db) / Math.min(da, db) > 1.5) return false;
+  const ea = Number(a.elevation) || 0, eb = Number(b.elevation) || 0;
+  return Math.abs(ea - eb) <= Math.max(150, 0.4 * Math.max(ea, eb));
+}
+
+function isSimilarWalk(currentTrail, other){
+  const place = currentTrail && (currentTrail.valley || currentTrail.area);
+  if(!place || !other || (other.valley || other.area) !== place) return false;
+  return similarEffort(currentTrail, other);
+}
+
+// The nearby list and its Similar filter, and every walk either shows, so the
+// map pins each walk a reader can ask to see on it.
+function nearbyWalkSets(currentTrail, allTrails){
+  const pool = nearbyTrailCandidates(currentTrail, allTrails, 25, Infinity);
+  const all = pool.slice(0, 5);
+  const similar = pool.filter(item => isSimilarWalk(currentTrail, item.trail)).slice(0, 5);
+  const pinned = all.concat(similar.filter(item => !all.includes(item)));
+  return { all, similar, pinned };
+}
+
 // How a neighbour suits the dog: the signed-in dog once its profile is in
 // (paintMatch sets the subject), else the medium-dog guest profile the page
 // already scores against. The engine's category, not a rebuilt one.
@@ -17844,8 +17872,24 @@ function renderNearbyWalkList(currentTrail){
   const wrap = document.getElementById('nearbyWalks');
   const list = document.getElementById('nearbyWalksList');
   if(!wrap || !list || !currentTrail) return;
-  const items = nearbyTrailCandidates(currentTrail, typeof trails !== 'undefined' ? trails : []);
-  if(!items.length){ wrap.hidden = true; return; }
+  const sets = nearbyWalkSets(currentTrail, typeof trails !== 'undefined' ? trails : []);
+  if(!sets.all.length){ wrap.hidden = true; return; }
+  // The Similar filter is offered only when it would change the list.
+  const sameList = sets.similar.length === sets.all.length
+    && sets.similar.every((item, i) => item === sets.all[i]);
+  const offerSimilar = sets.similar.length > 0 && !sameList;
+  if(!offerSimilar) window._dolopawsNearbyView = 'all';
+  const view = window._dolopawsNearbyView === 'similar' ? 'similar' : 'all';
+  const filter = document.getElementById('nearbyWalksFilter');
+  if(filter){
+    filter.hidden = !offerSimilar;
+    filter.querySelectorAll('[data-nearby-view]').forEach(button => {
+      button.setAttribute('aria-pressed', String(button.getAttribute('data-nearby-view') === view));
+    });
+  }
+  const note = document.getElementById('nearbyWalksNote');
+  if(note) note.hidden = view !== 'similar';
+  const items = view === 'similar' ? sets.similar : sets.all;
   list.innerHTML = items.map(item => {
     const trail = item.trail;
     const match = nearbyWalkMatch(trail);
@@ -19536,7 +19580,7 @@ function renderTrail(t){
         // directly. A call driven by a late region may genuinely arrive before
         // the style can take a layer, so that failure is caught and retried on
         // the next styledata rather than predicted.
-        const nearbyTrails = nearbyTrailCandidates(t, typeof trails !== 'undefined' ? trails : []);
+        const nearbyTrails = nearbyWalkSets(t, typeof trails !== 'undefined' ? trails : []).pinned;
         const otherTrails = nearbyTrails.map(item => item.trail);
         const nearbyToggleBtn = document.getElementById('nearbyToggle');
         const nearbyMapBtn = document.getElementById('nearbyMapBtn');
@@ -20018,6 +20062,15 @@ function renderTrail(t){
   // walk somewhere else nearby can see the choice without hunting the map.
   renderNearbyWalkList(t);
   window.addEventListener('dolopaws-region-loaded', () => renderNearbyWalkList(t));
+  const nearbyWalksFilter = document.getElementById('nearbyWalksFilter');
+  if(nearbyWalksFilter){
+    nearbyWalksFilter.addEventListener('click', event => {
+      const button = event.target.closest('[data-nearby-view]');
+      if(!button) return;
+      window._dolopawsNearbyView = button.getAttribute('data-nearby-view');
+      renderNearbyWalkList(t);
+    });
+  }
   const nearbyWalksList = document.getElementById('nearbyWalksList');
   if(nearbyWalksList){
     nearbyWalksList.addEventListener('click', async event => {
