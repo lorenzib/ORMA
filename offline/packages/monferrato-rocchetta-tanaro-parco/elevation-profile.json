@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "monferrato-rocchetta-tanaro-parco",
+  "distanceKm": 5.7,
+  "ascentM": 200,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 219
+    },
+    {
+      "km": 0.5,
+      "elev": 158
+    },
+    {
+      "km": 0.9,
+      "elev": 129
+    },
+    {
+      "km": 1.3,
+      "elev": 129
+    },
+    {
+      "km": 1.8,
+      "elev": 117
+    },
+    {
+      "km": 2.2,
+      "elev": 137
+    },
+    {
+      "km": 2.6,
+      "elev": 189
+    },
+    {
+      "km": 3.1,
+      "elev": 182
+    },
+    {
+      "km": 3.5,
+      "elev": 205
+    },
+    {
+      "km": 3.9,
+      "elev": 205
+    },
+    {
+      "km": 4.3,
+      "elev": 163
+    },
+    {
+      "km": 4.8,
+      "elev": 145
+    },
+    {
+      "km": 5.2,
+      "elev": 198
+    },
+    {
+      "km": 5.6,
+      "elev": 218
+    },
+    {
+      "km": 5.7,
+      "elev": 219
+    }
+  ]
+}

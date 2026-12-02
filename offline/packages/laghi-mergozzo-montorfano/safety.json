@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "laghi-mergozzo-montorfano",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.05,
+    "ascentM": 224,
+    "highestPointM": 344,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Moderate",
+    "shadePercent": 69
+  },
+  "trailhead": {
+    "lat": 45.960009,
+    "lng": 8.44875,
+    "label": "The lakefront (lungolago) of Mergozzo, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The way up from Mergozzo climbs long cobbled stairways and deep steps: take them slowly with older or short-legged dogs.",
+    "There are a few short stretches of quiet tarmac lane, in the village, near the cemetery and in Montorfano: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Mergozzo to Montorfano along the Sentiero Azzurro": "Da Mergozzo a Montorfano lungo il Sentiero Azzurro",
+    "The lakefront (lungolago) of Mergozzo, the published start": "Il lungolago di Mergozzo, la partenza indicata",
+    "The way up from Mergozzo climbs long cobbled stairways and deep steps: take them slowly with older or short-legged dogs.": "La salita da Mergozzo segue lunghe scalinate acciottolate e gradini profondi: affrontale con calma con cani anziani o dalle zampe corte.",
+    "There are a few short stretches of quiet tarmac lane, in the village, near the cemetery and in Montorfano: keep your dog close there.": "Ci sono alcuni brevi tratti di stradina asfaltata poco trafficata, in paese, vicino al cimitero e a Montorfano: tieni il cane vicino."
+  }
+}
