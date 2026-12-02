@@ -91,8 +91,8 @@ describe('the app Explore filters ask three questions', () => {
     expect(script).toMatch(/if\(document\.documentElement\.classList\.contains\('orma-app'\)\)\{\s*renderLiAppFilterQuestions\(\);\s*\} else \{/);
   });
 
-  test('how long, ground for paws and must have use the existing filter values', () => {
-    ['How long?', 'Ground for paws', 'Must have', 'What kind of walk?'].forEach(label => expect(body).toContain(`tx('${label}')`));
+  test('how long, trail level and must have use the existing filter values', () => {
+    ['How long?', 'Trail level', 'Must have', 'What kind of walk?'].forEach(label => expect(body).toContain(`tx('${label}')`));
     ["v: 'u5'", "v: '5to10'", "v: '10p'", "v: 'soft'", "v: 'mixed'", "v: 'any'"].forEach(value => expect(body).toContain(value));
     // A second tap on the chosen length goes back to any length.
     expect(body).toContain("liFilters.dist = v; }, 'any');");

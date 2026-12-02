@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tino-aime-carboneri-frais",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 273,
+    "highestPointM": 1481,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 42
+  },
+  "trailhead": {
+    "lat": 45.10845,
+    "lng": 7.018574,
+    "label": "The Sentiero dei Franchi junction by the Case Carboneri (Gravere), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 870 m (out and back) is graded T2 (mountain path): take the steeper stretches slowly with older or short-legged dogs.",
+    "About a quarter of the walk is on minor roads, with Via Partigiani del Monte Assietta into Frais: keep your dog on a short lead there.",
+    "Frais is a small ski village and the top is near 1,500 m: from late autumn to spring expect snow, ice and ski slopes.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)": "Sui passi di Tino Aime, tappa 2B: dalle Case Carboneri al Frais sul Sentiero dei Franchi",
+    "The Sentiero dei Franchi junction by the Case Carboneri (Gravere), the published start": "Il bivio del Sentiero dei Franchi presso le Case Carboneri (Gravere), la partenza indicata",
+    "About 870 m (out and back) is graded T2 (mountain path): take the steeper stretches slowly with older or short-legged dogs.": "Circa 870 m (andata e ritorno) sono di grado T2 (sentiero di montagna): affronta con calma i tratti più ripidi con cani anziani o dalle zampe corte.",
+    "About a quarter of the walk is on minor roads, with Via Partigiani del Monte Assietta into Frais: keep your dog on a short lead there.": "Circa un quarto del percorso è su strade secondarie, con via Partigiani del Monte Assietta verso il Frais: lì tieni il cane al guinzaglio corto.",
+    "Frais is a small ski village and the top is near 1,500 m: from late autumn to spring expect snow, ice and ski slopes.": "Il Frais è una piccola località sciistica e la parte alta è vicina ai 1.500 m: dal tardo autunno alla primavera aspettati neve, ghiaccio e piste da sci."
+  }
+}

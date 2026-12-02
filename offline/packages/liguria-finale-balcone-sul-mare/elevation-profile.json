@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-finale-balcone-sul-mare",
+  "distanceKm": 2.3,
+  "ascentM": 177,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 17
+    },
+    {
+      "km": 0.2,
+      "elev": 65
+    },
+    {
+      "km": 0.4,
+      "elev": 124
+    },
+    {
+      "km": 0.5,
+      "elev": 126
+    },
+    {
+      "km": 0.7,
+      "elev": 154
+    },
+    {
+      "km": 0.9,
+      "elev": 190
+    },
+    {
+      "km": 1.1,
+      "elev": 194
+    },
+    {
+      "km": 1.2,
+      "elev": 183
+    },
+    {
+      "km": 1.4,
+      "elev": 193
+    },
+    {
+      "km": 1.6,
+      "elev": 132
+    },
+    {
+      "km": 1.8,
+      "elev": 96
+    },
+    {
+      "km": 2,
+      "elev": 77
+    },
+    {
+      "km": 2.1,
+      "elev": 26
+    },
+    {
+      "km": 2.3,
+      "elev": 17
+    }
+  ]
+}

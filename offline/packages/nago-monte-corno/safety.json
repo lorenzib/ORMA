@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "trailId": "nago-monte-corno",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.4,
+    "ascentM": 317,
+    "highestPointM": 500,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 45.878702,
+    "lng": 10.889328,
+    "label": "The Al Coel car park in Nago, by the roundabout, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8775545,
+      "lng": 10.8897358,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8778672,
+      "lng": 10.8889251,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8777972,
+      "lng": 10.8907387,
+      "label": "Fonte Sperone",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8845518,
+      "lng": 10.8917132,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8780604,
+      "lng": 10.8920329,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8774243,
+      "lng": 10.8919301,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Garda Trentino grades the walk Facile, but about 1.1 km of path is a mountain path (T2): wear proper shoes and take the stony stretches slowly with your dog.",
+    "At the start the walk crosses the SS240, a main road, at the roundabout by the car park: keep your dog on a short lead.",
+    "The Stützpunkt Perlone has a long, dark rock tunnel and a steep restored stairway, and the trenches have drops at their edges: keep your dog close, and bring a torch for the tunnel.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Corno and the Busa dei Capitani above Nago": "Monte Corno e la Busa dei Capitani sopra Nago",
+    "The Al Coel car park in Nago, by the roundabout, the published start": "Il parcheggio Al Coel di Nago, vicino alla rotonda, la partenza ufficiale",
+    "Garda Trentino grades the walk Facile, but about 1.1 km of path is a mountain path (T2): wear proper shoes and take the stony stretches slowly with your dog.": "Garda Trentino classifica il percorso Facile, ma circa 1,1 km di sentiero è sentiero di montagna (T2): porta scarpe adatte e affronta con calma i tratti sassosi insieme al cane.",
+    "At the start the walk crosses the SS240, a main road, at the roundabout by the car park: keep your dog on a short lead.": "Alla partenza si attraversa la SS240, una strada principale, alla rotonda vicino al parcheggio: tieni il cane al guinzaglio corto.",
+    "The Stützpunkt Perlone has a long, dark rock tunnel and a steep restored stairway, and the trenches have drops at their edges: keep your dog close, and bring a torch for the tunnel.": "Lo Stützpunkt Perlone ha una lunga galleria in roccia buia e una ripida scalinata, e le trincee hanno bordi a strapiombo: tieni il cane vicino e porta una torcia per la galleria."
+  }
+}

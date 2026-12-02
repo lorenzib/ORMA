@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "nosellari-lago-di-lavarone",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.3,
+    "ascentM": 114,
+    "highestPointM": 1166,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Easy",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 45.929611,
+    "lng": 11.249821,
+    "label": "Nosellari, just above the church, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.929766,
+      "lng": 11.2486364,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9295351,
+      "lng": 11.250495,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9337293,
+      "lng": 11.2472569,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The footpath round the lake is busy in summer: keep your dog close.",
+    "A short stretch follows the lakeside road before the footpath: keep your dog close for traffic.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Nosellari to the Lago di Lavarone": "Da Nosellari al Lago di Lavarone",
+    "Nosellari, just above the church, the published start": "Nosellari, poco a monte della chiesa, la partenza ufficiale",
+    "The footpath round the lake is busy in summer: keep your dog close.": "Il percorso pedonale intorno al lago è frequentato d’estate: tieni il cane vicino.",
+    "A short stretch follows the lakeside road before the footpath: keep your dog close for traffic.": "Un breve tratto segue la strada lungo il lago prima del percorso pedonale: tieni il cane vicino per il traffico."
+  }
+}

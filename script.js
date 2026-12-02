@@ -1452,9 +1452,10 @@ function liMatchesRefineFilters(x){
   if(liFilters.dist === '5to10' && !(x.distance >= 5 && x.distance <= 10)) return false;
   if(liFilters.dist === '10p' && !(x.distance > 10)) return false;
   if(liFilters.risk !== 'any' && x.safetyLevel !== liFilters.risk) return false;
-  if(liFilters.terrain === 'soft' && !(Number(x.terrainRank) <= 0)) return false;
-  if(liFilters.terrain === 'mixed' && !(Number(x.terrainRank) <= 1)) return false;
-  if(liFilters.terrain === 'rocky' && !(Number(x.terrainRank) <= 2)) return false;
+  const level = window.DoloPawsTrailLevel ? window.DoloPawsTrailLevel.rankOf(x) : Number(x.terrainRank);
+  if(liFilters.terrain === 'soft' && !(level <= 0)) return false;
+  if(liFilters.terrain === 'mixed' && !(level <= 1)) return false;
+  if(liFilters.terrain === 'rocky' && !(level <= 2)) return false;
   if(liFilters.shade === '40' && !((x.shadeCoverage || 0) >= 40)) return false;
   if(liFilters.shade === '60' && !((x.shadeCoverage || 0) >= 60)) return false;
   if(liFilters.water && !(Array.isArray(x.waterSources) && x.waterSources.length > 0)) return false;
@@ -2222,12 +2223,10 @@ function liRenderHeadline(profile, locationPhrase, dayLabel){
     button.textContent = text;
     return button;
   };
-  // The place is chosen with Country, Region and Valley beside the search,
-  // so in the headline it is plain words; only the day is pressed here.
-  const place = document.createElement('span');
-  place.className = 'li-head-place';
-  place.dataset.liHead = 'area';
-  place.textContent = locationPhrase || tx('across all trails');
+  // The place is pressed here too: it opens "Where to look" with Country,
+  // Region and Valley, which used to sit as three dropdowns by the search.
+  const place = token('area', locationPhrase || tx('across all trails'));
+  place.classList.add('li-head-place');
   host.textContent = `${profile && profile.name ? tx('Best walk for {name}', { name:profile.name }) : tx('Best walk')} `;
   host.append(
     place,
@@ -2444,7 +2443,7 @@ function renderLiAppFilterQuestions(){
     const next = sec.nextElementSibling;
     const id = next && next.id;
     if(id === 'liDistSeg') relabel(sec, tx('How long?'));
-    else if(id === 'liTerrainSeg') relabel(sec, tx('Ground for paws'));
+    else if(id === 'liTerrainSeg') relabel(sec, tx('Trail level'));
     else if(next && next.classList.contains('li-quick-filters')) relabel(sec, tx('Must have'));
     else if(id === 'liRiskSeg' || id === 'liMatchSeg') sec.hidden = true;
   });
@@ -2488,9 +2487,9 @@ function renderLiAppFilterQuestions(){
     { label: tx('Long'), note: '10 km+', v: '10p' },
   ], liFilters.dist, v => { liFilters.dist = v; }, 'any');
   question('liTerrainSeg', [
-    { label: tx('Soft'), note: tx('gentle only'), v: 'soft' },
-    { label: tx('Mixed'), note: tx('some stones'), v: 'mixed' },
-    { label: tx('Any'), note: tx('rocky is ok'), v: 'any' },
+    { label: tx('Easy'), note: tx('gentle, no rough ground'), v: 'soft' },
+    { label: tx('Moderate'), note: tx('or easier'), v: 'mixed' },
+    { label: tx('Any'), note: tx('demanding is ok'), v: 'any' },
   ], liFilters.terrain, v => { liFilters.terrain = v; });
 }
 
@@ -2518,11 +2517,8 @@ function renderLiControls(){
     seg('liDistSeg', [
       { label: tx('Any'), v: 'any' }, { label: tx('Under 5 km'), v: 'u5' }, { label: '5–10 km', v: '5to10' }, { label: '10 km+', v: '10p' },
     ], liFilters.dist, v => { liFilters.dist = v; });
-    seg('liRiskSeg', [
-      { label: tx('Any'), v: 'any' }, { label: tx('Low risk'), v: 'low-risk' }, { label: tx('Moderate risk'), v: 'moderate' }, { label: tx('Higher risk'), v: 'caution' },
-    ], liFilters.risk, v => { liFilters.risk = v; });
     seg('liTerrainSeg', [
-      { label: tx('Any'), v: 'any' }, { label: tx('Gentle only'), v: 'soft' }, { label: tx('Up to moderate'), v: 'mixed' }, { label: tx('Steep is okay'), v: 'rocky' },
+      { label: tx('Any'), v: 'any' }, { label: tx('Easy only'), v: 'soft' }, { label: tx('Up to moderate'), v: 'mixed' }, { label: tx('Demanding is okay'), v: 'rocky' },
     ], liFilters.terrain, v => { liFilters.terrain = v; });
     seg('liMatchSeg', [
       { label: tx('Any'), v: 0 }, { label: '60%+', v: 60 }, { label: '75%+', v: 75 }, { label: '85%+', v: 85 },
@@ -2548,6 +2544,43 @@ function renderLiControls(){
   });
 
   renderLiChips();
+  renderLiActiveChips();
+}
+
+// ---- What is narrowing the list, under the count: one chip per filter
+// that is on, each with its own × to take just that one off. The Filters
+// badge says how many; these say which. In season has its own chip in the
+// row (#liInSeason), so it is not repeated here. ----
+function renderLiActiveChips(){
+  const wrap = document.getElementById('liActiveChips');
+  if(!wrap) return;
+  const DIST = { u5:tx('Under 5 km'), '5to10':'5–10 km', '10p':'10 km+' };
+  const TERRAIN = { soft:tx('Easy only'), mixed:tx('Up to moderate'), rocky:tx('Demanding is okay') };
+  const RISK = { 'low-risk':tx('Low risk'), moderate:tx('Moderate risk'), caution:tx('Higher risk') };
+  const SHADE = { '40':tx('Over 40%'), '60':tx('Over 60%') };
+  const chips = [];
+  if(DIST[liFilters.dist]) chips.push({ label:DIST[liFilters.dist], clear(){ liFilters.dist = 'any'; } });
+  if(TERRAIN[liFilters.terrain]) chips.push({ label:TERRAIN[liFilters.terrain], clear(){ liFilters.terrain = 'any'; } });
+  if(RISK[liFilters.risk]) chips.push({ label:RISK[liFilters.risk], clear(){ liFilters.risk = 'any'; } });
+  if(SHADE[liFilters.shade]) chips.push({ label:tx('{value} shade', { value:SHADE[liFilters.shade] }), clear(){ liFilters.shade = 'any'; } });
+  if(liFilters.water) chips.push({ label:tx('Water on route'), clear(){ liFilters.water = false; } });
+  if(liFilters.duration === 'multi') chips.push({ label:tx('Multi-day'), clear(){ liFilters.duration = 'day'; } });
+  if(liFilters.minMatch > 0) chips.push({ label:`${liFilters.minMatch}%+`, clear(){ liFilters.minMatch = 0; } });
+  wrap.innerHTML = '';
+  chips.forEach(chip => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'li-active-chip';
+    button.setAttribute('aria-pressed', 'true');
+    button.setAttribute('aria-label', tx('Remove filter: {label}', { label:chip.label }));
+    button.textContent = chip.label;
+    button.addEventListener('click', event => {
+      event.stopPropagation();
+      chip.clear();
+      renderReturningHomepage(currentProfileForAdjust);
+    });
+    wrap.appendChild(button);
+  });
 }
 
 // ---- Inline filter chips (design FilterBar): Any area · Distance ·
@@ -2561,7 +2594,7 @@ function renderLiChips(){
   if(!wrap || typeof trails === 'undefined') return;
 
   const DIST_OPTS = [['any',tx('Any')], ['u5',tx('Under 5 km')], ['5to10','5–10 km'], ['10p','10 km+']];
-  const TERRAIN_OPTS = [['any',tx('Any')], ['soft',tx('Gentle only')], ['mixed',tx('Up to moderate')], ['rocky',tx('Steep is okay')]];
+  const TERRAIN_OPTS = [['any',tx('Any')], ['soft',tx('Easy only')], ['mixed',tx('Up to moderate')], ['rocky',tx('Demanding is okay')]];
   const SHADE_OPTS = [['any',tx('Any')], ['40',tx('Over 40%')], ['60',tx('Over 60%')]];
   const RISK_OPTS = [['any',tx('Any')], ['low-risk',tx('Low risk')], ['moderate',tx('Moderate risk')], ['caution',tx('Higher risk')]];
   const MATCH_OPTS = [[0,tx('Any')], [60,'60%+'], [75,'75%+'], [85,'85%+']];
@@ -2582,8 +2615,8 @@ function renderLiChips(){
       display: liFilters.dist === 'any' ? tx('Distance') : label(DIST_OPTS, liFilters.dist),
       on: liFilters.dist !== 'any',
       options: DIST_OPTS.map(([k, l]) => ({ label: l, selected: liFilters.dist === k, pick(){ liFilters.dist = k; } })) },
-    { key: 'terrain', title: tx('Difficulty'),
-      display: liFilters.terrain === 'any' ? tx('Difficulty') : label(TERRAIN_OPTS, liFilters.terrain),
+    { key: 'terrain', title: tx('Trail level'),
+      display: liFilters.terrain === 'any' ? tx('Trail level') : label(TERRAIN_OPTS, liFilters.terrain),
       on: liFilters.terrain !== 'any',
       options: TERRAIN_OPTS.map(([k, l]) => ({ label: l, selected: liFilters.terrain === k, pick(){ liFilters.terrain = k; } })) },
     { key: 'shade', title: tx('Shade'),
@@ -2601,7 +2634,6 @@ function renderLiChips(){
       display: moreCount > 0 ? tx('More filters ({n})', { n:moreCount }) : tx('More filters'),
       on: moreCount > 0,
       groups: [
-        { title: tx('Trail rating'), options: RISK_OPTS.map(([k, l]) => ({ label: l, selected: liFilters.risk === k, pick(){ liFilters.risk = k; } })) },
         { title: tx('Minimum match'), options: MATCH_OPTS.map(([k, l]) => ({ label: l, selected: liFilters.minMatch === k, pick(){ liFilters.minMatch = k; } })) },
       ] },
   ];
@@ -3313,6 +3345,10 @@ function liTrailHref(trailId){
   return `trail.html?${query.join('&')}`;
 }
 
+// The verdict is drawn as a solid pill on the photo, so it needs a fill that
+// carries white text: the deeper shade of each match colour.
+const LI_VERDICT_FILL = { great:'#2C5C34', good:'#8A5A16', check:'#9C3A25' };
+
 function liMatchColHtml(t, profile, overrides){
   const presentation = liRecommendationPresentation(t, profile);
   // Spoken, not shown: the level is a key, so the words come from its owner.
@@ -3327,10 +3363,46 @@ function liMatchColHtml(t, profile, overrides){
   // fits" list, which every card with a verdict now carries.
   const spoken = [tx('{label} for {name}', { label:presentation.label, name:presentation.dogName }), spokenConfidence]
     .filter(Boolean).join('. ');
-  return `<div class="li-match" aria-label="${liPersonalisationText(`${spoken}.`)}">
-      <b style="color:${presentation.color};">${presentation.label}</b>
-      <span class="li-match-lbl">${tx('For {name}', { name:liPersonalisationText(presentation.dogName) })}</span>
+  // One line, "Strong option for Teo", on the photo: the dog's verdict is the
+  // first thing the card says, and the only thing on it in match colours.
+  const fill = LI_VERDICT_FILL[presentation.tone] || presentation.color;
+  return `<div class="li-match" aria-label="${liPersonalisationText(`${spoken}.`)}" style="--li-verdict:${fill};">
+      <svg class="li-match-paw" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6.5" cy="9" r="2"/><circle cx="17.5" cy="9" r="2"/><circle cx="10" cy="5" r="1.8"/><circle cx="14" cy="5" r="1.8"/><path d="M12 11.5c-3.2 0-5.5 3.6-5.5 5.8 0 1.8 2 2.7 5.5 2.7s5.5-.9 5.5-2.7c0-2.2-2.3-5.8-5.5-5.8z"/></svg>
+      <b>${presentation.label}</b>
+      <span class="li-match-lbl">${tx('for {name}', { name:liPersonalisationText(presentation.dogName) })}</span>
     </div>`;
+}
+
+// The trail level, for any dog: a grey three-step meter beside the distance
+// and climb, "Trail level ▮▮▯ Moderate". It used to be a red or amber "TRAIL
+// RATING: Higher risk" pill that was only the steepest stretch under another
+// name, in the same colours as the dog's verdict. Owner, 2 Dec 2026: rate the
+// ground the way How scoring works promises (steepness, rough ground, drops;
+// trail-level.js), and say on hover or tap why. Colour on the card is the dog's.
+function liTrailLevelHtml(trail){
+  const levels = window.DoloPawsTrailLevel;
+  const a = levels && levels.assess(trail);
+  if(!a) return '';
+  const bars = [0, 1, 2].map(n => `<i${n <= a.rank ? ' class="on"' : ''}></i>`).join('');
+  const STEEP = ['Gentle', 'Moderately steep', 'Steep'];
+  const steep = a.steepestPercent != null
+    ? tx('Steepest stretch: {percent}% over 300 m', { percent:localNum(a.steepestPercent) })
+    : tx('Steepness: {word}', { word:tx(STEEP[a.steepRank]).toLowerCase() });
+  const rows = [
+    [steep, a.steepRank >= 1],
+    [a.rough !== null ? tx('Rough ground: scree, rocks or steps') : tx('No rough ground noted'), a.rough !== null],
+    [a.drops !== null ? tx('Drops beside the path') : tx('No drops noted'), a.drops !== null],
+  ].map(([text, on]) => `<li${on ? ' class="on"' : ''}>${text}</li>`).join('');
+  return `<button type="button" class="li-level li-level--${a.level}">
+          <span class="li-level-kick">${tx('Trail level')}</span>
+          <span class="li-level-bars" aria-hidden="true">${bars}</span>
+          <b>${tx(a.label)}</b>
+          <span class="li-level-tip" role="tooltip">
+            <span class="li-level-tip-head">${tx('What the ground asks of any dog')}</span>
+            <ul>${rows}</ul>
+            <span class="li-level-tip-foot">${tx('Distance and climb are weighed for your dog in the match.')}</span>
+          </span>
+        </button>`;
 }
 
 // One line for how well a verdict is known: where the evidence came from, any
@@ -3707,7 +3779,7 @@ async function renderReturningHomepage(profile, options = {}){
         <div class="li-row-meta">${liRowMeta(t)}</div>
         ${newBadge ? `<div class="li-row-badges">${newBadge}</div>` : ''}
         ${liProvenanceHtml(t, profile)}
-        <div class="li-rating-row"><span class="li-rating-kick">${tx('Trail rating')}</span><span class="safety-badge ${safetyClass(t.safetyLevel)}">${trailSafetyLabel(t)}</span></div>
+        ${liTrailLevelHtml(t)}
       </div>
       ${liMatchColHtml(t, profile, overrides)}
       <button type="button" class="li-heart save-btn" data-id="${t.id}" aria-pressed="${isFav}" aria-label="${isFav ? tx('Remove {name} from saved trails', { name:trailDisplayName(t) }) : tx('Save {name}', { name:trailDisplayName(t) })}">${isFav ? '♥' : '♡'}</button>
@@ -4061,7 +4133,7 @@ function showMapCallout(t){
   const metaEl = document.getElementById('mapCalloutMeta');
   if(metaEl) metaEl.textContent = liRowMeta(t);
   const ratingEl = document.getElementById('mapCalloutRating');
-  if(ratingEl) ratingEl.innerHTML = `<span class="safety-badge ${safetyClass(t.safetyLevel)}">${trailSafetyLabel(t)}</span>`;
+  if(ratingEl) ratingEl.innerHTML = liTrailLevelHtml(t);
   const openEl = document.getElementById('mapCalloutOpen');
   if(openEl) openEl.href = trailUrl;
   // Directions is a destination-only handoff, same as the list rows: straight

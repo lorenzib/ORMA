@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "brentonico-cazzano",
+  "distanceKm": 4.2,
+  "ascentM": 178,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 697
+    },
+    {
+      "km": 0.3,
+      "elev": 684
+    },
+    {
+      "km": 0.6,
+      "elev": 670
+    },
+    {
+      "km": 1,
+      "elev": 589
+    },
+    {
+      "km": 1.3,
+      "elev": 554
+    },
+    {
+      "km": 1.6,
+      "elev": 548
+    },
+    {
+      "km": 1.9,
+      "elev": 557
+    },
+    {
+      "km": 2.2,
+      "elev": 539
+    },
+    {
+      "km": 2.6,
+      "elev": 559
+    },
+    {
+      "km": 2.9,
+      "elev": 576
+    },
+    {
+      "km": 3.2,
+      "elev": 624
+    },
+    {
+      "km": 3.5,
+      "elev": 654
+    },
+    {
+      "km": 3.8,
+      "elev": 695
+    },
+    {
+      "km": 4.2,
+      "elev": 698
+    }
+  ]
+}
