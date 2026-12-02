@@ -454,10 +454,19 @@ describe('the existing-site verification boundary',()=>{
     // Then 715 and 713 with three walks from the Monferrato wine hills: the
     // Treville loop (Alexala), Cassinelle to Monte del Ratto and the Colli
     // Pietrosi loop from Alfiano Natta (Provincia di Alessandria).
-    // Then 716 and 714 with the Sigriswil suspension bridge and Gummi gorge
+    // Then 716 and 714 with a winter loop in the Roero hills: the Sentiero
+    // del Gioco of Santo Stefano Roero over the Rocche del Roero (Visit
+    // LMR).
+    // Then 722 and 720 with the first Lugano walks: the olive path to
+    // Gandria, the old path from Melide to Carona, the path of the senses
+    // at Vico Morcote, the San Grato botanical path, the Sentiero delle
+    // meraviglie at Novaggio and Passeggiare in Capriasca.
+    // Then 723 and 721 with the first Lavaux walk: the vineyards from Cully
+    // by Epesses and the Dézaley to Rivaz.
+    // Then 724 and 722 with the Sigriswil suspension bridge and Gummi gorge
     // loop on Lake Thun.
-    expect(catalogue).toHaveLength(716);
-    expect(currentSiteTrails(catalogue)).toHaveLength(714);
+    expect(catalogue).toHaveLength(724);
+    expect(currentSiteTrails(catalogue)).toHaveLength(722);
   });
 
   test('requires the artwork the public trail page needs',()=>{

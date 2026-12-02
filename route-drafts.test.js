@@ -18,6 +18,21 @@ describe('route draft storage', () => {
     expect(store.read()).toEqual([]);
   });
 
+  test('a draft can be given a name of its own', () => {
+    const store = window.DoloPawsRouteDrafts;
+    store.save({
+      id:'loop-2', name:'Draft loop · 1.2 km', distanceM:1234,
+      points:[{lat:46,lng:11},{lat:46.01,lng:11.01}],
+      path:[[46,11],[46.01,11.01],[46,11]],
+    });
+    expect(store.rename('loop-2', '  Evening   loop  ').name).toBe('Evening loop');
+    expect(store.find('loop-2').name).toBe('Evening loop');
+    // An empty name keeps the old one; an unknown draft is not invented.
+    expect(store.rename('loop-2', '   ')).toBeNull();
+    expect(store.find('loop-2').name).toBe('Evening loop');
+    expect(store.rename('nope', 'Name')).toBeNull();
+  });
+
   test('rejects incomplete route records', () => {
     expect(window.DoloPawsRouteDrafts.save({ id:'bad', points:[], path:[] })).toBeNull();
     expect(window.DoloPawsRouteDrafts.save({ id:'one', points:[{lat:46,lng:11}], path:[[46,11],[46.01,11.01]] })).toBeNull();
