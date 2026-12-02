@@ -253,6 +253,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "lario-nel-cuore-del-triangolo-lariano": "Da Campoè a Cassina Enco",
   "lario-pognana-lario-e-le-sculture-simposio": "Passeggiata delle sculture di Pognana Lario",
   "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza": "Anello del belvedere del Monte Scioscia",
+  "lavaux-cully-epesses-rivaz": "Vigneti del Lavaux da Cully a Rivaz",
   "lecco-cernusco-montevecchia-curone": "Anello delle colline di Montevecchia dalla stazione di Cernusco",
   "lecco-valgreghentino-monte-di-brianza": "Anello del Monte di Brianza da Valgreghentino",
   "ledro-land-art-pur": "Alla scoperta di Ledro Land Art",

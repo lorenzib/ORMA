@@ -3934,6 +3934,18 @@
         "highPoint": 657
       }
     },
+    "lavaux-cully-epesses-rivaz": {
+      "highPoint": 488,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 488
+      }
+    },
     "lecco-cernusco-montevecchia-curone": {
       "highPoint": 454,
       "snow": {

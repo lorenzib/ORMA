@@ -238,6 +238,7 @@
     'lario-il-sentiero-del-viandante': "Sentiero del Viandante: Varenna – Bellano",
     'lario-nel-cuore-del-triangolo-lariano': "Campoè to Cassina Enco",
     'lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza': "Monte Scioscia viewpoint loop",
+    'lavaux-cully-epesses-rivaz': "Lavaux vineyards from Cully to Rivaz",
     'lecco-cernusco-montevecchia-curone': "Montevecchia hills loop from Cernusco station",
     'lecco-valgreghentino-monte-di-brianza': "Monte di Brianza loop from Valgreghentino",
     'ledro-land-art-pur': "Ledro Land Art in the Pur pine wood",

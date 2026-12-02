@@ -85810,6 +85810,77 @@
       ],
       startPoint: { lat: 45.049596, lng: 8.20631, label: "Piazza Vittorio Emanuele III in Alfiano Natta, the “Piazza del Gatto” with its fountain, the published start" },
       desc: "An easy loop over the stony hills of Alfiano Natta, between rock walls with broom and thyme past two old quarries, to the hamlet of Cardona and back along a lane of great hackberry trees, with wide views over the Monferrato. About 6.5 km and 178 m of climb, 2 h."
+    },
+    'lavaux-cully-epesses-rivaz': {
+      // Hand audit: 3 December 2026, verified on arrival (Lavaux batch 1, walks from Montreux-Vevey Tourisme on Outdooractive).
+      // Montreux-Vevey Tourisme on Outdooractive: “Cully, Epesses, Rivaz”, drawn there and back on 113 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Bourg-en-Lavaux (Cully, Epesses) to km 2.6, Puidoux (the Dézaley) to km 5.0, then Rivaz (geo.admin.ch). The line runs through the BLN landscape Lavaux, which has no access or dog rule of its own; no hunting reserve, bird reserve, park or wildlife rest zone (geo.admin.ch identify). Published one way (5.7 km), Cully to Rivaz, with the train back from Rivaz station on the Lausanne – Vevey line, so the walk is a train-return one way, walked there and back on the same path (owner, 1 Dec 2026). Roads: crossings of the Route de la Gare and the cantonal road at Cully, 100 m; village and vineyard lanes (residential, living street, unclassified, service) 29% of the line; the rest is the concrete vineyard tracks of the Dézaley, footways and steps. No SAC grade above hiking (OSM), board Media. Climb is the board’s up plus down; time measured by ORMA (EU-DEM 25 m, DIN 33466). Dog rules: lead on public land and no dogs on vineyard land in all three communes (police regulations, art. 98, art. 98 and art. 30); the walk keeps to the public lanes and tracks, so the vineyard ban is an off-path rule, not a walk ban.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cully – Chemin du Vigny – Epesses – Chemin des Grands Crus Dézaley – Chemin de la Dame – Rivaz station (Bourg-en-Lavaux, Puidoux, Rivaz)",
+      distance: 11.4,
+      elevation: 175,
+      hours: '3.2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Montreux-Vevey Tourisme publishes this walk one way, from Cully to Rivaz (5.7 km, 89 m up, 86 m down, 1:36 h); Rivaz has a railway station for the way back. ORMA walks it there and back on the same path: 11.4 km with 175 m of climb. The time, about 3 h 10, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Cully, by the Maison de Commune on the Rue Davel (trains from Lausanne to Cully station, five minutes away), the board’s start.",
+        "sequence": "Walk through the old town on the Rue Davel and the Rue du Temple, then climb out of Cully on the Chemin du Vigny and the Chemin du Champaflon into the vines. Concrete vineyard tracks and the Chemin de Plan-Perey lead east to Epesses; go down the steps of the Ruelle Borgne through the village. Past Epesses, the Chemin des Grands Crus Dézaley runs level along the terraces for more than two kilometres, high above the lake and the railway. At its end, the Chemin de la Dame and the Chemin du Forestay lead down into Rivaz, and the Route de Sallaz and the Chemin de la Gare take you to Rivaz station, the turning point. Come back the same way to Cully.",
+        "switches": "Rue Davel and Rue du Temple through Cully; Chemin du Vigny and Chemin du Champaflon up into the vines; vineyard tracks and Chemin de Plan-Perey to Epesses; steps of the Ruelle Borgne; Chemin des Grands Crus Dézaley along the terraces; Chemin de la Dame and Chemin du Forestay down to Rivaz; Route de Sallaz and Chemin de la Gare to Rivaz station, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Montreux-Vevey Tourisme, Cully, Epesses, Rivaz",
+            "url": "https://www.outdooractive.com/it/r/163327254",
+            "authority": "Montreux-Vevey Tourisme",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The terraced vineyards of Lavaux above Lake Geneva (Patrick Nouhailler on Wikimedia Commons, CC BY-SA 3.0), 8 August 2012, 1 m from the line.",
+        route: "Official 5.7 km one way from Cully through Epesses and the Dézaley to Rivaz, as Montreux-Vevey Tourisme publishes it on Outdooractive (89 m up, 86 m down, 1:36 h), with the train back; ORMA walks it there and back on the same path, 11.4 km with 175 m of climb, on the board’s own line.",
+        routeNumbers: "From Cully, through Epesses and along the Dézaley to Rivaz, with the yellow signposts of Swiss hiking routes 3 and 70 for most of the way, as Montreux-Vevey Tourisme describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.7 km, 89 m up and 86 m down, 1:36 h, Media (Montreux-Vevey Tourisme, Outdooractive 163327254). There and back on the same path: 11.4 km with 175 m of climb, between 374 m and 463 m (board); about 3 h 10 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Montreux-Vevey Tourisme, “Cully, Epesses, Rivaz”",
+          "Bourg-en-Lavaux, Règlement de police (7 Oct 2019), art. 98: dogs on a lead on public land and in places open to the public (“doit le tenir en laisse sur le domaine public et dans les lieux accessibles au public”); dogs not allowed on vineyard land (“Les chiens sont interdits sur les terrains viticoles”)",
+          "Puidoux, Règlement de police (2019), art. 98: dogs on a lead on public land and in places open to the public; dogs not allowed on vineyard land, on farmland during the growing season or on grazed fields",
+          "Rivaz, Règlement de police (18 Aug 1986), art. 30: dogs on a lead on public roads and in public places unless trained well enough; dogs not to roam free in the vines (“La libre circulation des chiens est interdite dans les vignes”)",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the BLN landscape Lavaux, which has no access or dog rule of its own; no hunting reserve, bird reserve, park or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (113 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Tractors and vineyard vans use the concrete tracks through the vines: keep your dog close and step aside when one comes","There is no shade at all on the south-facing terraces: on warm days go early or late and carry water","Dogs are not allowed into the vines in any of the three communes: keep to the tracks and lanes"],
+      terrainType: "Concrete vineyard tracks, paved lanes and old-town streets, with some steps",
+      shadeDescription: "No shade: the whole walk is on open, south-facing vineyard terraces above the lake, with warm sun in winter.",
+      terrainDescription: "A walk through Lavaux, the UNESCO World Heritage vineyard terraces that climb straight out of Lake Geneva between Lausanne and Vevey. From the wine town of Cully it rises gently to the village of Epesses, then runs level along the stone-walled terraces of the Dézaley, home of some of the best-known wines of Vaud, with the lake, the Savoy Alps and the Dents du Midi across the water, before dropping to the old village of Rivaz.",
+      waterDescription: "Fountains in Cully at the start, in Epesses at about 1.8 km and in Rivaz at about 5.3 km, with drinking water near Rivaz station at the turning point. Nothing on the Dézaley terraces between Epesses and Rivaz: carry water for your dog in summer.",
+      dogNotes: "Keep your dog on a lead all the way and out of the vines: the police rules of Bourg-en-Lavaux, Puidoux and Rivaz ask for a lead in public places and keep dogs off vineyard land.",
+      tips: "Start in Cully, by train from Lausanne: 11.4 km there and back with 175 m of climb, about 3 h 10 by ORMA’s estimate. For a one-way walk of 5.7 km, take the train back from Rivaz. Low and sunny, it is a fine winter walk; in summer the terraces are very hot, so go early.",
+      sourceLinks: [
+        { label: "Montreux-Vevey Tourisme, Cully, Epesses, Rivaz", url: "https://www.outdooractive.com/it/r/163327254" },
+        { label: "Bourg-en-Lavaux, Règlement de police (2019)", url: "https://www.b-e-l.ch/media/documents/11.02-R%C3%A8glement-de-police-d%C3%A9finitif-Bourg-en-Lavaux-FINAL.pdf" },
+        { label: "Puidoux, Règlement de police (2019)", url: "https://www.puidoux.ch/_doc/2653322" },
+        { label: "Rivaz, Règlement de police (1986)", url: "https://www.rivaz.ch/files/1795802651-reglement-de-police-1986-4028.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.487464, lng: 6.731604, label: "Cully, by the Maison de Commune on the Rue Davel, the published start" },
+      desc: "From Cully through the terraced vineyards of Lavaux, by Epesses and the Dézaley, to Rivaz above Lake Geneva, and back the same way: about 11.4 km, 3 h 10."
     }
   };
 

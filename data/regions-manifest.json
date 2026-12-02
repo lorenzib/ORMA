@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T19:09:25.089Z",
+  "generatedAt": "2026-12-02T21:23:42.389Z",
   "regions": {
     "dolomites": {
       "trailCount": 416,
@@ -776,8 +776,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 42,
-      "trails": "data/regions/switzerland-trails.js?v=856976f5e2e1",
+      "trailCount": 43,
+      "trails": "data/regions/switzerland-trails.js?v=50ad1d99a516",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -820,7 +820,8 @@
         "interlaken-iseltwald-panorama": "data/trail-details/interlaken-iseltwald-panorama.js?v=b3a53b819362",
         "interlaken-iseltwald-muoschbachweg": "data/trail-details/interlaken-iseltwald-muoschbachweg.js?v=87646226b92e",
         "ascona-locarno-arcegno-energy-places": "data/trail-details/ascona-locarno-arcegno-energy-places.js?v=7afef76e1d19",
-        "interlaken-iseltwald-senggflueweg": "data/trail-details/interlaken-iseltwald-senggflueweg.js?v=b3dc66d3a2c3"
+        "interlaken-iseltwald-senggflueweg": "data/trail-details/interlaken-iseltwald-senggflueweg.js?v=b3dc66d3a2c3",
+        "lavaux-cully-epesses-rivaz": "data/trail-details/lavaux-cully-epesses-rivaz.js?v=a876ac8f6930"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1543,7 +1544,8 @@
     "interlaken-iseltwald-panorama": "switzerland",
     "interlaken-iseltwald-muoschbachweg": "switzerland",
     "ascona-locarno-arcegno-energy-places": "switzerland",
-    "interlaken-iseltwald-senggflueweg": "switzerland"
+    "interlaken-iseltwald-senggflueweg": "switzerland",
+    "lavaux-cully-epesses-rivaz": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2260,6 +2262,7 @@
     "monferrato-treville-balcone-sulle-alpi": "treville-loop-balcony-on-the-alps",
     "monferrato-cassinelle-monte-del-ratto": "cassinelle-to-monte-del-ratto",
     "monferrato-alfiano-natta-colli-pietrosi": "colli-pietrosi-loop-alfiano-natta",
+    "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2977,6 +2980,7 @@
     "treville-loop-balcony-on-the-alps": "monferrato-treville-balcone-sulle-alpi",
     "cassinelle-to-monte-del-ratto": "monferrato-cassinelle-monte-del-ratto",
     "colli-pietrosi-loop-alfiano-natta": "monferrato-alfiano-natta-colli-pietrosi",
+    "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

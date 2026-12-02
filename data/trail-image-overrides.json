@@ -4201,6 +4201,23 @@
       }
     },
     {
+      "id": "lavaux-cully-epesses-rivaz",
+      "approvedReviewId": "commons-lavaux-cully-epesses-rivaz-on-route",
+      "approvedAt": "2026-12-03T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lavaux-cully-dezaley-terraces.jpg",
+        "heroImage": "images/trails/lavaux-cully-dezaley-terraces.jpg",
+        "imageAlt": "Rows of green vines on a steep terraced slope falling to a blue lake, with an old stone house with shuttered windows at the top and mountains across the water",
+        "imageCredit": "The terraced vineyards of Lavaux above Lake Geneva",
+        "imageCreditText": "The terraced vineyards of Lavaux above Lake Geneva by Patrick Nouhailler",
+        "imageCreator": "Patrick Nouhailler",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Terrasses_de_Lavaux_-_panoramio_(69).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lecco-cernusco-montevecchia-curone",
       "approvedReviewId": "commons-lecco-cernusco-montevecchia-curone-on-route",
       "approvedAt": "2026-11-30T21:00:00.000Z",
