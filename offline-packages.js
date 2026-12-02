@@ -429,7 +429,6 @@
     'paganella-passeggiata-del-ciclamino': "Passeggiata del Ciclamino",
     'paganella-sette-passi-sette-ville': "Sette passi per sette Ville",
     'passo-sommo-forte-sommo-alto': "From Passo Sommo to Forte Sommo Alto",
-    'pfyn-finges-huegelweg': "Hills of the Bois de Finges",
     'piedmont-san-mauro-superga': "San Mauro Torinese to the Basilica di Superga",
     'piedmont-tino-aime-carboneri-frais': "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)",
     'piedmont-tino-aime-gravere-losa': "Gravere to Madonna della Losa (Sui passi di Tino Aime, stage 2)",

@@ -400,6 +400,9 @@
     ['Bergläger (Adelboden)', 46.4688, 7.5332, 'Adelboden – Frutigen', 'switzerland', 'bern'],
     ['Kandersteg', 46.4947, 7.6745, 'Kandersteg – Gasterntal', 'switzerland', 'bern'],
     ['Selden (Gasterntal)', 46.4451, 7.7249, 'Kandersteg – Gasterntal', 'switzerland', 'bern'],
+    ['Cully', 46.4888, 6.7298, 'Lavaux', 'switzerland', 'vaud'],
+    ['Epesses', 46.4911, 6.7484, 'Lavaux', 'switzerland', 'vaud'],
+    ['Rivaz', 46.4767, 6.7787, 'Lavaux', 'switzerland', 'vaud'],
 
     // ---- Valle d'Aosta ----
     // Courmayeur and Chamonix are 15 km apart through the Mont Blanc tunnel,

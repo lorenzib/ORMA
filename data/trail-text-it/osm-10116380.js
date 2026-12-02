@@ -7,5 +7,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Meadow paths, a gravel farm track, a short boardwalk and a few concrete steps": "Sentieri nei prati, una strada agricola sterrata, una breve passerella e alcuni gradini in cemento",
   "Col des Glières car park, Route des Glières (official start)": "Parcheggio del col des Glières, Route des Glières (partenza ufficiale)",
   "Sunrise over the Plateau des Glières with mist on the meadows, a lone chalet and forested slopes and peaks behind": "Alba sul Plateau des Glières con la nebbia sui prati, uno chalet isolato e pendii boscosi e cime sullo sfondo",
+  "Start at the col des Glières car park and walk past the historic monument of the Plateau des Glières (the national monument to the Resistance) into the forest on a winding path, then come back along the wide stony track lined with panels on the history of the maquis to the car park. No path number: yellow waymarks.": "Partenza dal parcheggio del col des Glières: si passa accanto al monumento storico del Plateau des Glières (il monumento nazionale alla Resistenza) e si entra nel bosco su un sentiero sinuoso, per tornare al parcheggio lungo l’ampia pista sassosa con i pannelli sulla storia del maquis. Nessun numero di sentiero: segnavia gialli.",
   "Sunrise on the Plateau des Glières": "Alba sul Plateau des Glières"
 });
