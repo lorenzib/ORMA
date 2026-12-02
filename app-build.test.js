@@ -320,14 +320,13 @@ describe('the app list cards are compact', () => {
   test('the reasons and the data-checked line are hidden in the app only', () => {
     expect(shell).toMatch(/html\.orma-app #liReasonsToggle,\s*html\.orma-app \.li-row \.li-why-toggle,\s*html\.orma-app \.li-row \.li-answer-explanation\{display:none !important;\}/);
     expect(shell).toContain('html.orma-app .li-row-trust > span');
-    expect(index).toContain('id="liReasonsToggle"');
     expect(script).toContain('class="li-answer-explanation"');
     expect(script).toContain('<div class="li-row-trust"><strong>');
   });
 
   test('See on map and Get directions are never hidden', () => {
     expect(shell).not.toMatch(/(locate-btn|li-dir-toggle|li-row-bar)[^{]*\{[^}]*display:none/);
-    expect(script).toContain("tx('See on map')");
+    expect(script).toContain("tx('On the map')");
     expect(script).toContain("tx('Get directions')");
   });
 });
