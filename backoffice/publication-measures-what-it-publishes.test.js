@@ -62,7 +62,7 @@ function publish(trail,options={}){
   const staging=buildPublicationStaging(handoff.queue,execution,reviewQueue,
     {at:AT,productionTrails:[{...trail,id:trail.trailId}]});
   const requests={requests:[{id:`pub-${trail.candidateId}`,candidateId:trail.candidateId,
-    status:'approved-for-pr-creation',approvedBy:'benedetta',approvedAt:AT}]};
+    status:'approved-for-pr-creation',approvedBy:'benedetta',approvedAt:AT},...(options.extraRequests||[])]};
   return materializeApprovedPublications({requests,staging,
     routesByCandidate:{[trail.candidateId]:{geometry:result.geometry}},
     overrides:{contractVersion:'1.0.0',trails:options.declared||[]},
@@ -172,5 +172,19 @@ describe('a walk verified or re-lined by hand is not republished by the pipeline
     const result=publish(trail,{declared:[line]});
     expect(result.overrides.trails).toEqual([line]);
     expect(result.refused.map(r=>r.reason)).toEqual(['line-set-by-hand']);
+  });
+});
+
+describe('one stale approval does not sink the batch',()=>{
+  // 2 December: an approval left over for a retired walk had no ready dossier,
+  // the materializer threw on it, and thirteen sound approvals failed with it.
+  test('a not-ready approval is refused and the sound one still publishes',()=>{
+    const trail=record('osm-11839597');
+    const result=publish(trail,{extraRequests:[
+      {id:'pub-sassolungo',candidateId:'sassolungo',status:'approved-for-pr-creation',approvedBy:'benedetta',approvedAt:AT}]});
+    expect(result.materialized).toBe(1);
+    expect(result.entries[0].id).toBe(trail.trailId);
+    expect(result.refused).toEqual([expect.objectContaining({
+      candidateId:'sassolungo',reason:'not-ready-for-publication',requestId:'pub-sassolungo'})]);
   });
 });

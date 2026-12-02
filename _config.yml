@@ -97,3 +97,4 @@ exclude:
   - app-welcome.js
   - app-health.js
   - app-geolocation.js
+  - app-device.js
