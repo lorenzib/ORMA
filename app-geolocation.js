@@ -78,13 +78,36 @@
     var plugin = findPlugin(cap);
     if(!plugin || !win.navigator) return false;
 
+    // Ask for precise location, once, before the first request. Left to itself
+    // the plugin asks Android for approximate location only when the first
+    // page to ask (Explore's "near you") does not want high accuracy, and a
+    // walk recorded on approximate location has no usable route.
+    var permission = null;
+    function ensurePermission(){
+      if(!permission){
+        permission = Promise.resolve()
+          .then(function(){ return typeof plugin.checkPermissions === 'function' ? plugin.checkPermissions() : null; })
+          .then(function(status){
+            if(!status || status.location === 'granted' || typeof plugin.requestPermissions !== 'function') return status;
+            return plugin.requestPermissions({ permissions:['location', 'coarseLocation'] });
+          })
+          .then(function(status){
+            permission = null;
+            if(status && status.location === 'denied' && status.coarseLocation === 'denied'){
+              throw { code:'OS-PLUG-GLOC-0003', message:'Location permission request was denied.' };
+            }
+          }, function(err){ permission = null; throw err; });
+      }
+      return permission;
+    }
+
     // watchPosition answers at once with a number; the plugin's id comes later.
     var nextId = 1;
     var watches = {};
 
     var geolocation = {
       getCurrentPosition:function(success, failure, options){
-        Promise.resolve()
+        ensurePermission()
           .then(function(){ return plugin.getCurrentPosition(pluginOptions(options)); })
           .then(function(pos){ if(typeof success === 'function') success(browserPosition(pos)); },
             function(err){ if(typeof failure === 'function') failure(positionError(err)); });
@@ -92,8 +115,9 @@
       watchPosition:function(success, failure, options){
         var id = nextId++;
         watches[id] = { pluginId:null, cleared:false };
-        Promise.resolve()
+        ensurePermission()
           .then(function(){
+            if(!watches[id] || watches[id].cleared){ delete watches[id]; return null; }
             return plugin.watchPosition(pluginOptions(options), function(pos, err){
               if(!watches[id] || watches[id].cleared) return;
               if(err){ if(typeof failure === 'function') failure(positionError(err)); return; }

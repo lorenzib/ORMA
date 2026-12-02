@@ -93,13 +93,62 @@ describe('app-geolocation.js sends the pages\' location requests to the native p
   });
 
   test('a watch cleared before the plugin answers is still stopped', async () => {
+    let answer;
+    const plugin = {
+      watchPosition:jest.fn(() => new Promise(resolve => { answer = resolve; })),
+      clearWatch:jest.fn(async () => {}),
+    };
+    const win = fakeWindow(plugin);
+    install(win);
+    const id = win.navigator.geolocation.watchPosition(() => {});
+    await flush();
+    expect(plugin.watchPosition).toHaveBeenCalled();
+    win.navigator.geolocation.clearWatch(id);
+    answer('native-9');
+    await flush();
+    expect(plugin.clearWatch).toHaveBeenCalledWith({ id:'native-9' });
+  });
+
+  test('a watch cleared before permission is settled never starts', async () => {
     const plugin = { watchPosition:jest.fn(async () => 'native-9'), clearWatch:jest.fn(async () => {}) };
     const win = fakeWindow(plugin);
     install(win);
     const id = win.navigator.geolocation.watchPosition(() => {});
     win.navigator.geolocation.clearWatch(id);
-    await flush();
-    expect(plugin.clearWatch).toHaveBeenCalledWith({ id:'native-9' });
+    await flush(); await flush();
+    expect(plugin.watchPosition).not.toHaveBeenCalled();
+    expect(plugin.clearWatch).not.toHaveBeenCalled();
+  });
+
+  test('it asks for precise location once before the first request, not approximate only', async () => {
+    const plugin = {
+      checkPermissions:jest.fn(async () => ({ location:'prompt', coarseLocation:'prompt' })),
+      requestPermissions:jest.fn(async () => ({ location:'granted', coarseLocation:'granted' })),
+      getCurrentPosition:jest.fn(async () => ({ timestamp:1, coords:{ latitude:1, longitude:2 } })),
+    };
+    const win = fakeWindow(plugin);
+    install(win);
+    const success = jest.fn();
+    win.navigator.geolocation.getCurrentPosition(success, null, { enableHighAccuracy:false });
+    await flush(); await flush();
+    expect(plugin.requestPermissions).toHaveBeenCalledWith({ permissions:['location', 'coarseLocation'] });
+    expect(plugin.requestPermissions.mock.invocationCallOrder[0]).toBeLessThan(plugin.getCurrentPosition.mock.invocationCallOrder[0]);
+    expect(success).toHaveBeenCalled();
+  });
+
+  test('when the walker refuses both, the page hears PERMISSION_DENIED and the plugin is not asked for a position', async () => {
+    const plugin = {
+      checkPermissions:jest.fn(async () => ({ location:'prompt', coarseLocation:'prompt' })),
+      requestPermissions:jest.fn(async () => ({ location:'denied', coarseLocation:'denied' })),
+      getCurrentPosition:jest.fn(),
+    };
+    const win = fakeWindow(plugin);
+    install(win);
+    const failure = jest.fn();
+    win.navigator.geolocation.getCurrentPosition(null, failure);
+    await flush(); await flush();
+    expect(failure.mock.calls[0][0].code).toBe(1);
+    expect(plugin.getCurrentPosition).not.toHaveBeenCalled();
   });
 
   test('every app page loads it first in <head>, and the website never does', () => {
