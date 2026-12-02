@@ -30,9 +30,8 @@
   var about = document.getElementById('td2AboutCard');
   var aboutHome = about && about.parentElement;
   var aboutNext = about && about.nextSibling;
-  var offlinePanel = document.getElementById('offlinePackagePanel');
-  var offlineHome = offlinePanel && offlinePanel.parentElement;
-  var offlineNext = offlinePanel && offlinePanel.nextSibling;
+  // The offline map stays in More at every width (21 Nov review), so it
+  // is no longer moved into the action row on phones.
 
   function placeWeather(){
     var slot = document.getElementById('mobileWeatherSlot');
@@ -40,17 +39,6 @@
     if(mq.matches && weather.parentElement !== slot) slot.appendChild(weather);
     if(!mq.matches && weather.parentElement !== weatherHome){
       weatherHome.insertBefore(weather, weatherNext);
-    }
-  }
-
-  function placeDownloadAction(){
-    var row = document.querySelector('.td2-actrow');
-    if(!offlinePanel || !offlineHome || !row) return;
-    if(mq.matches && offlinePanel.parentElement !== row){
-      row.insertBefore(offlinePanel, row.firstChild);
-    }
-    if(!mq.matches && offlinePanel.parentElement !== offlineHome){
-      offlineHome.insertBefore(offlinePanel, offlineNext);
     }
   }
 
@@ -157,7 +145,6 @@
   function update(){
     initMobileDisclosures();
     placeWeather();
-    placeDownloadAction();
     if(mq.matches && signedIn()) activate();
     else deactivate();
   }

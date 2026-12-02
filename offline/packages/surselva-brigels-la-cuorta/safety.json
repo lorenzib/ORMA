@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "surselva-brigels-la-cuorta",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.3,
+    "ascentM": 207,
+    "highestPointM": 1275,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 36
+  },
+  "trailhead": {
+    "lat": 46.771371,
+    "lng": 9.067079,
+    "label": "The car park at the Brigels lift valley station, by the lake, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 390 m is a mountain path (T2), on the way down to Curtginet: wear proper shoes and take it slowly with your dog.",
+    "The Flem is a fast mountain stream: keep your dog out of the water and on a lead by the banks and on the footbridge.",
+    "Young deer and other animals are often seen in the Schetga woods: the board asks you to keep your dog on a lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Cuorta loop from Brigels to Waltensburg": "Anello La Cuorta da Brigels a Waltensburg",
+    "The car park at the Brigels lift valley station, by the lake, the published start": "Il parcheggio della stazione a valle degli impianti di Brigels, vicino al lago, la partenza ufficiale",
+    "About 390 m is a mountain path (T2), on the way down to Curtginet: wear proper shoes and take it slowly with your dog.": "Circa 390 m sono un sentiero di montagna (T2), nella discesa verso Curtginet: porta scarpe adatte e procedi con calma con il cane.",
+    "The Flem is a fast mountain stream: keep your dog out of the water and on a lead by the banks and on the footbridge.": "Il Flem è un torrente di montagna veloce: tieni il cane fuori dall’acqua e al guinzaglio sulle sponde e sulla passerella.",
+    "Young deer and other animals are often seen in the Schetga woods: the board asks you to keep your dog on a lead there.": "Nel bosco di Schetga si vedono spesso caprioli giovani e altri animali: il portale chiede di tenere lì il cane al guinzaglio."
+  }
+}
