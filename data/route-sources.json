@@ -5321,6 +5321,86 @@
       "quote": "Distanza 4,7 km · Durata 2:30 h · Salita 553 m · Discesa 551 m · Difficoltà Facile · “Ritorno lungo l’itinerario percorso all’andata”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T15:00:00.000Z"
+    },
+    "monferrato-rocchetta-tanaro-parco": {
+      "url": "https://www.visitlmr.it/it/itinerari/outdoor-e-natura/escursioni-in-famiglia/trekking/parco-naturale-di-rocchetta-tanaro",
+      "publisher": "Ente Turismo Langhe Monferrato Roero (Visit LMR)",
+      "name": "Parco naturale di Rocchetta Tanaro",
+      "quote": "dislivello: +200 metri totali · distanza: 6 km totali · tempo necessario: 2,30 ore totali · tipo di percorso: anello su sterrata, asfalto, sentiero · quota di partenza: 220 metri · quota minima: 140 metri · quando: tutto l’anno, d’inverno in assenza di neve",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
+    },
+    "laghi-mergozzo-montorfano": {
+      "url": "https://www.distrettolaghi.it/it/esperienze/outdoor-natura/trekking/percorso-slow-trek-mergozzo/montorfano",
+      "publisher": "Distretto Turistico dei Laghi, Monti e Valli dell’Ossola",
+      "name": "Percorso Slow Trek – Mergozzo/Montorfano",
+      "quote": "località di partenza: Mergozzo lungolago (200 m) · località di arrivo: Montorfano (335 m) · dislivello: 150 m circa solo andata · distanza: 3 km solo andata · tempo di percorrenza: 1 ora solo andata · periodo consigliato: tutto l’anno · “Il ritorno avviene sulla medesima via dell’andata.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "laghi-ameno-anello-azzurro": {
+      "url": "https://www.distrettolaghi.it/it/esperienze/outdoor-natura/trekking/percorsi-il-quadrifoglio-di-ameno-anello-azzurro",
+      "publisher": "Distretto Turistico dei Laghi, Monti e Valli dell’Ossola",
+      "name": "Percorsi “Il Quadrifoglio” di Ameno – Anello Azzurro",
+      "quote": "Anello azzurro – nella segnaletica 2 o AA · Ameno – Molino di Mezzo – Pisogno – Cascine Pezzasco – Ameno · 6.2 Km · 2 ore tempo medio percorrenza · 154 m dislivello salita · 538 m altezza massima",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "malga-bissina-val-di-fumo": {
+      "url": "https://www.outdooractive.com/it/r/2808334",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Trekking in val di Fumo: diga di Malga Bissina - Rifugio Val di Fumo",
+      "quote": "Distanza 12,0 km · Durata 3:45 h · Salita 160 m · Discesa 160 m · Difficoltà Media · “Si ritorna lungo il tragitto di andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
+    },
+    "mezzolombardo-giro-dei-ponti": {
+      "url": "https://www.outdooractive.com/it/r/806441657",
+      "publisher": "Visit Paganella (on Outdooractive)",
+      "name": "Giro dei Ponti",
+      "quote": "Distanza 3,0 km · Durata 0:45 h · Salita 10 m · Discesa 11 m · Difficoltà Facile · “Percorso ad anello pianeggiante e interamente pavimentato”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
+    },
+    "interlaken-sigriswil-blueme": {
+      "url": "https://www.outdooractive.com/it/r/36195388",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Escursione di piacere alla torre panoramica Blueme",
+      "quote": "Distanza 6,4 km · Durata 2:27 h · Salita 618 m · Discesa 17 m · Facile · “Sigriswil Parcheggio Raft – ponte panoramico – Aeschlen – Allmid – Äbes Moos – Margel – passo Margelsattel – Tschingelallmi – Schwendiblueme – torre panoramica Blueme”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "interlaken-iseltwald-panorama": {
+      "url": "https://www.outdooractive.com/it/r/66883754",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Percorso panoramico Iseltwald",
+      "quote": "Distanza 11,5 km · Durata 3:25 h · Salita 353 m · Discesa 353 m · Media · “Dalla piazza del villaggio di Iseltwald segui il segnavia verde n. 4 «Percorso panoramico»”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "interlaken-iseltwald-muoschbachweg": {
+      "url": "https://www.outdooractive.com/it/r/802741958",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Muoschbachweg",
+      "quote": "Distanza 4,9 km · Durata 1:50 h · Salita 312 m · Discesa 312 m · Facile · “Piazza del villaggio di Iseltwald – cascata Mülibach – frazione Fura – Muoschbach – fattoria «Louberli» – piazza del villaggio di Iseltwald”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "interlaken-iseltwald-senggflueweg": {
+      "url": "https://www.outdooractive.com/it/r/802742046",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Senggflueweg",
+      "quote": "Distanza 4,8 km · Durata 2:00 h · Salita 170 m · Discesa 195 m · Facile · “Iseltwald piazza del villaggio – Sengg – cascata Mühlibach – Iseltwald piazza del villaggio”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "ascona-locarno-arcegno-energy-places": {
+      "url": "https://www.outdooractive.com/it/r/26088375",
+      "publisher": "Ascona-Locarno Tourism (the Lago Maggiore and valleys regional tourist board, on Outdooractive)",
+      "name": "I luoghi energetici di Arcegno",
+      "quote": "Distanza 3,6 km · Durata 1:05 h · Salita 119 m · Discesa 119 m · T1, Facile · “Dalla chiesa di Arcegno, camminando verso il vecchio nucleo, si prende la via Sant’Antonio”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
     }
   }
 }

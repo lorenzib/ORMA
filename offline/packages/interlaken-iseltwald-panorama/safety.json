@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "interlaken-iseltwald-panorama",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.4,
+    "ascentM": 353,
+    "highestPointM": 916,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 46
+  },
+  "trailhead": {
+    "lat": 46.711544,
+    "lng": 7.964479,
+    "label": "The village square of Iseltwald, by the post bus stop, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first stretch follows the village lanes along the lake, busy with visitors in summer: keep your dog close there.",
+    "Cows graze the Hagweid and Bärlouena meadows in summer: lead short near the herd and go round it calmly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Iseltwald panorama loop": "Anello panoramico di Iseltwald",
+    "The village square of Iseltwald, by the post bus stop, the published start": "La piazza del villaggio di Iseltwald, presso la fermata dell’autobus, la partenza ufficiale",
+    "The first stretch follows the village lanes along the lake, busy with visitors in summer: keep your dog close there.": "Il primo tratto segue le stradine del paese lungo il lago, d’estate piene di visitatori: lì tieni il cane vicino.",
+    "Cows graze the Hagweid and Bärlouena meadows in summer: lead short near the herd and go round it calmly.": "D’estate sui prati di Hagweid e Bärlouena pascolano mucche: guinzaglio corto vicino alla mandria e aggirala con calma."
+  }
+}

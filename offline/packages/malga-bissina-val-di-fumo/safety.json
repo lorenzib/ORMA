@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "malga-bissina-val-di-fumo",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12,
+    "ascentM": 160,
+    "highestPointM": 1882,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 46.051675,
+    "lng": 10.513595,
+    "label": "The car park above the Malga Bissina dam, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0844344,
+      "lng": 10.562667,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Madonna di Campiglio APT grades the walk Media, and parts of the path up the valley are a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "The path follows the Chiese, a cold, fast mountain river: keep your dog on its lead and out of the water.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Val di Fumo: from the Malga Bissina dam to the Rifugio Val di Fumo": "Val di Fumo: dalla diga di Malga Bissina al Rifugio Val di Fumo",
+    "The car park above the Malga Bissina dam, the published start": "Il parcheggio sopra la diga di Malga Bissina, la partenza ufficiale",
+    "Madonna di Campiglio APT grades the walk Media, and parts of the path up the valley are a mountain path (T2): wear proper shoes and take it slowly with your dog.": "L’APT Madonna di Campiglio classifica il percorso Media, e parte del sentiero in valle è sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane.",
+    "The path follows the Chiese, a cold, fast mountain river: keep your dog on its lead and out of the water.": "Il sentiero segue il Chiese, un torrente di montagna freddo e veloce: tieni il cane al guinzaglio e fuori dall’acqua."
+  }
+}
