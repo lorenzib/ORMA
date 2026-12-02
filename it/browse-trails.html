@@ -1786,7 +1786,7 @@
         return;
       }
       const hidden = typeof filterApi.hiddenOutOfSeason === 'function'
-        ? filterApi.hiddenOutOfSeason(trails, currentFilterState(), filterOptions()) : [];
+        ? filterApi.hiddenOutOfSeason(trails, currentFilterState(), { ...filterOptions(), anyQuery: true }) : [];
       if(!hidden.length){ host.hidden = true; host.innerHTML = ''; return; }
       // "more" only when some walks are listed above it.
       const words = !query
