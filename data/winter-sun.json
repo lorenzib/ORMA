@@ -2376,6 +2376,11 @@
       "noSunShare": 0,
       "points": 9
     },
+    "roero-sentiero-del-gioco": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "santa-maddalena": {
       "hours": 4.5,
       "noSunShare": 0,
@@ -3234,6 +3239,21 @@
     "zoldo-rifugio-bosconero": {
       "hours": 3.7,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "hours": 6.4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "hours": 7.6,
+      "noSunShare": 0,
       "points": 20
     }
   }

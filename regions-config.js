@@ -478,6 +478,7 @@
     ['Chiusa di Pesio', 44.3230, 7.6730, 'Valle Pesio', 'piedmont', 'cuneo'],
     ['Certosa di Pesio', 44.2730, 7.6750, 'Valle Pesio', 'piedmont', 'cuneo'],
     ['Garessio', 44.2040, 8.0150, 'Val Tanaro', 'piedmont', 'cuneo'],
+    ['Santo Stefano Roero', 44.7901, 7.9388, 'Roero', 'piedmont', 'cuneo'],
     // Veneto outside the Belluno Dolomites: the Vicenza prealps (Pasubio,
     // Piccole Dolomiti, Val Leogra, Val Posina, Novegno). Belluno stays in the
     // Dolomites region.
@@ -537,6 +538,11 @@
     // The Piedmont side of the Ligurian Apennines: Volpara at the head of Val
     // Borbera, below Monte Giarolo (Albera Ligure, province of Alessandria).
     ['Volpara (Albera Ligure)', 44.7140, 9.1226, 'Val Borbera – Monte Giarolo', 'piedmont', 'alessandria'],
+    // The Monferrato wine hills (owner, 1 Dec 2026: in scope), Piedmont batch 10
+    // (2 Dec 2026): the walks' published starts.
+    ['Treville (Monferrato)', 45.0972, 8.3614, 'Monferrato Casalese', 'piedmont', 'alessandria'],
+    ['Alfiano Natta', 45.0496, 8.2063, 'Monferrato Casalese', 'piedmont', 'alessandria'],
+    ['Cassinelle', 44.6022, 8.5639, 'Alto Monferrato – Ovadese', 'piedmont', 'alessandria'],
     // The French Alps south of Savoy (#1235): Isère's massifs, the Hautes-Alpes,
     // the Ubaye and the Mercantour valleys. Village centres checked against
     // Nominatim on 4 Nov 2026.
