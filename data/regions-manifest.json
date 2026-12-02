@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:47:44.176Z",
+  "generatedAt": "2026-12-02T22:46:26.487Z",
   "regions": {
     "dolomites": {
       "trailCount": 416,
-      "trails": "data/regions/dolomites-trails.js?v=2e3e39fe6350",
+      "trails": "data/regions/dolomites-trails.js?v=ba89fa80e1a4",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -37,7 +37,7 @@
         "osm-6404634": "data/trail-details/osm-6404634.js?v=51b4a1d2f69a",
         "osm-6410700": "data/trail-details/osm-6410700.js?v=9c62ccaef263",
         "osm-6529356": "data/trail-details/osm-6529356.js?v=2e7f423381aa",
-        "osm-6823031": "data/trail-details/osm-6823031.js?v=99a8f5600e86",
+        "osm-6823031": "data/trail-details/osm-6823031.js?v=b06b67e3007a",
         "osm-7045225": "data/trail-details/osm-7045225.js?v=f8faafd3be82",
         "osm-7388748": "data/trail-details/osm-7388748.js?v=befbccfdfa31",
         "osm-7446701": "data/trail-details/osm-7446701.js?v=ab75db0a8391",
@@ -113,7 +113,7 @@
         "osm-7655311": "data/trail-details/osm-7655311.js?v=d81b3f5faf50",
         "osm-7426648": "data/trail-details/osm-7426648.js?v=a90c7bb78f10",
         "osm-7426666": "data/trail-details/osm-7426666.js?v=f86f35ed104f",
-        "osm-7424683": "data/trail-details/osm-7424683.js?v=f1c586d4ab61",
+        "osm-7424683": "data/trail-details/osm-7424683.js?v=dda2d39341ef",
         "osm-6453504": "data/trail-details/osm-6453504.js?v=04c541665ec2",
         "osm-1671736": "data/trail-details/osm-1671736.js?v=fe38612323be",
         "osm-5597577": "data/trail-details/osm-5597577.js?v=c92d0f1e7c91",
@@ -315,7 +315,7 @@
         "vinschgau-sentiero-della-roggia-leitenwaal-e-berkwaal": "data/trail-details/vinschgau-sentiero-della-roggia-leitenwaal-e-berkwaal.js?v=9faf2dad676c",
         "vinschgau-sentiero-della-roggia-schnalswaal": "data/trail-details/vinschgau-sentiero-della-roggia-schnalswaal.js?v=584855aab948",
         "vinschgau-piani-di-annenberg": "data/trail-details/vinschgau-piani-di-annenberg.js?v=324664003ec2",
-        "brixen-alto-sentiero-di-lazfons": "data/trail-details/brixen-alto-sentiero-di-lazfons.js?v=d3e0df1f2f68",
+        "brixen-alto-sentiero-di-lazfons": "data/trail-details/brixen-alto-sentiero-di-lazfons.js?v=2fc72041c2ff",
         "brixen-da-rio-di-pusteria-al-bunker-di-spinga-escursione-per-famigl": "data/trail-details/brixen-da-rio-di-pusteria-al-bunker-di-spinga-escursione-per-famigl.js?v=54239e74bf5a",
         "brixen-la-valle-daltafossa-unescursione-per-tutta-la-famiglia": "data/trail-details/brixen-la-valle-daltafossa-unescursione-per-tutta-la-famiglia.js?v=b724e27c3e42",
         "brixen-escursione-al-rifugio-bressanone": "data/trail-details/brixen-escursione-al-rifugio-bressanone.js?v=f5983e2bbfb3",
@@ -777,8 +777,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 48,
-      "trails": "data/regions/switzerland-trails.js?v=07ac63907a62",
+      "trailCount": 51,
+      "trails": "data/regions/switzerland-trails.js?v=209fb224bdbd",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -827,7 +827,10 @@
         "lugano-vico-morcote-sentiero-sensi": "data/trail-details/lugano-vico-morcote-sentiero-sensi.js?v=6f0fa32a5964",
         "lugano-novaggio-sentiero-meraviglie": "data/trail-details/lugano-novaggio-sentiero-meraviglie.js?v=85208c52c1a5",
         "lugano-passeggiare-in-capriasca": "data/trail-details/lugano-passeggiare-in-capriasca.js?v=6a90246cccec",
-        "lugano-carona-san-grato-botanico": "data/trail-details/lugano-carona-san-grato-botanico.js?v=6239ba1bf929"
+        "lugano-carona-san-grato-botanico": "data/trail-details/lugano-carona-san-grato-botanico.js?v=6239ba1bf929",
+        "lavaux-cully-epesses-rivaz": "data/trail-details/lavaux-cully-epesses-rivaz.js?v=a876ac8f6930",
+        "thun-sigriswil-panoramabruecke-gumischlucht": "data/trail-details/thun-sigriswil-panoramabruecke-gumischlucht.js?v=28870140ad41",
+        "pfyn-finges-huegelweg": "data/trail-details/pfyn-finges-huegelweg.js?v=b60dbd96e955"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1557,7 +1560,10 @@
     "lugano-vico-morcote-sentiero-sensi": "switzerland",
     "lugano-novaggio-sentiero-meraviglie": "switzerland",
     "lugano-passeggiare-in-capriasca": "switzerland",
-    "lugano-carona-san-grato-botanico": "switzerland"
+    "lugano-carona-san-grato-botanico": "switzerland",
+    "lavaux-cully-epesses-rivaz": "switzerland",
+    "thun-sigriswil-panoramabruecke-gumischlucht": "switzerland",
+    "pfyn-finges-huegelweg": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2281,6 +2287,9 @@
     "lugano-novaggio-sentiero-meraviglie": "sentiero-delle-meraviglie-novaggio",
     "lugano-passeggiare-in-capriasca": "passeggiare-in-capriasca-tesserete-loop",
     "lugano-carona-san-grato-botanico": "san-grato-botanical-path-carona",
+    "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
+    "thun-sigriswil-panoramabruecke-gumischlucht": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
+    "pfyn-finges-huegelweg": "bois-de-finges-hills-loop-sierre",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3005,6 +3014,9 @@
     "sentiero-delle-meraviglie-novaggio": "lugano-novaggio-sentiero-meraviglie",
     "passeggiare-in-capriasca-tesserete-loop": "lugano-passeggiare-in-capriasca",
     "san-grato-botanical-path-carona": "lugano-carona-san-grato-botanico",
+    "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
+    "sigriswil-suspension-bridge-and-gummi-gorge-loop": "thun-sigriswil-panoramabruecke-gumischlucht",
+    "bois-de-finges-hills-loop-sierre": "pfyn-finges-huegelweg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
