@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T21:48:40.555Z",
+  "generatedAt": "2026-12-02T23:09:04.494Z",
   "regions": {
     "dolomites": {
-      "trailCount": 416,
-      "trails": "data/regions/dolomites-trails.js?v=ba89fa80e1a4",
+      "trailCount": 418,
+      "trails": "data/regions/dolomites-trails.js?v=81ef5734683f",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -250,8 +250,8 @@
         "giudicarie-senter-dei-popi-madonna-del-lares": "data/trail-details/giudicarie-senter-dei-popi-madonna-del-lares.js?v=6918d0d2b0b3",
         "rendena-giro-del-belvedere-giustino": "data/trail-details/rendena-giro-del-belvedere-giustino.js?v=8d24cf35e468",
         "valdisole-monclassico-presson-meridiane": "data/trail-details/valdisole-monclassico-presson-meridiane.js?v=e436056efadd",
-        "valdisole-passo-tonale-forte-mero-forte-zaccarana": "data/trail-details/valdisole-passo-tonale-forte-mero-forte-zaccarana.js?v=d82da6dea9b9",
-        "valdisole-passo-tonale-forte-mero": "data/trail-details/valdisole-passo-tonale-forte-mero.js?v=72157dbd7b33",
+        "valdisole-passo-tonale-forte-mero-forte-zaccarana": "data/trail-details/valdisole-passo-tonale-forte-mero-forte-zaccarana.js?v=331617b492b5",
+        "valdisole-passo-tonale-forte-mero": "data/trail-details/valdisole-passo-tonale-forte-mero.js?v=1d8d84d4cfb2",
         "valdisole-ortise-malga-stabli": "data/trail-details/valdisole-ortise-malga-stabli.js?v=45d252e7328c",
         "paganella-andalo-tana-ermellino": "data/trail-details/paganella-andalo-tana-ermellino.js?v=2890ed97abcd",
         "paganella-giro-della-toresela": "data/trail-details/paganella-giro-della-toresela.js?v=1c7b155df4b9",
@@ -421,6 +421,8 @@
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
         "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
+        "kronplatz-erdpyramiden-platten": "data/trail-details/kronplatz-erdpyramiden-platten.js?v=e1b50e0078a0",
+        "kronplatz-talbodenweg-gais": "data/trail-details/kronplatz-talbodenweg-gais.js?v=b490bfd3cd8a",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -547,8 +549,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 31,
-      "trails": "data/regions/lombardy-trails.js?v=a38aeb568528",
+      "trailCount": 32,
+      "trails": "data/regions/lombardy-trails.js?v=9b5ebb3ee4c9",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -574,13 +576,14 @@
         "iseo-riva-di-solto": "data/trail-details/iseo-riva-di-solto.js?v=caf29749e8bb",
         "iseo-piramidi-zone": "data/trail-details/iseo-piramidi-zone.js?v=dd6bb346a7e0",
         "camonica-val-brandet": "data/trail-details/camonica-val-brandet.js?v=74071c04c406",
-        "camonica-rifugio-bozzi": "data/trail-details/camonica-rifugio-bozzi.js?v=35177973b430",
-        "camonica-val-malza": "data/trail-details/camonica-val-malza.js?v=a41fa5921636",
+        "camonica-rifugio-bozzi": "data/trail-details/camonica-rifugio-bozzi.js?v=2ff475e71215",
+        "camonica-val-malza": "data/trail-details/camonica-val-malza.js?v=cb896845311d",
         "lecco-valgreghentino-monte-di-brianza": "data/trail-details/lecco-valgreghentino-monte-di-brianza.js?v=5650b6faa7c6",
         "como-nesso-budanchen-waterfall": "data/trail-details/como-nesso-budanchen-waterfall.js?v=85f9fe6c86f0",
         "lecco-cernusco-montevecchia-curone": "data/trail-details/lecco-cernusco-montevecchia-curone.js?v=4f05681224fa",
         "como-intelvi-rifugio-prabello": "data/trail-details/como-intelvi-rifugio-prabello.js?v=3f27344086b5",
-        "tremosine-monte-bestone-panorami": "data/trail-details/tremosine-monte-bestone-panorami.js?v=4e8440c93fc9"
+        "tremosine-monte-bestone-panorami": "data/trail-details/tremosine-monte-bestone-panorami.js?v=4e8440c93fc9",
+        "pontedilegno-case-di-viso-scursai": "data/trail-details/pontedilegno-case-di-viso-scursai.js?v=bc44fd56d31a"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -1251,6 +1254,8 @@
     "pregasina-punta-larici": "dolomites",
     "malga-bissina-val-di-fumo": "dolomites",
     "mezzolombardo-giro-dei-ponti": "dolomites",
+    "kronplatz-erdpyramiden-platten": "dolomites",
+    "kronplatz-talbodenweg-gais": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1381,6 +1386,7 @@
     "lecco-cernusco-montevecchia-curone": "lombardy",
     "como-intelvi-rifugio-prabello": "lombardy",
     "tremosine-monte-bestone-panorami": "lombardy",
+    "pontedilegno-case-di-viso-scursai": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -2281,6 +2287,9 @@
     "lugano-novaggio-sentiero-meraviglie": "sentiero-delle-meraviglie-novaggio",
     "lugano-passeggiare-in-capriasca": "passeggiare-in-capriasca-tesserete-loop",
     "lugano-carona-san-grato-botanico": "san-grato-botanical-path-carona",
+    "kronplatz-erdpyramiden-platten": "earth-pyramids-platten-percha",
+    "kronplatz-talbodenweg-gais": "valley-floor-path-gais-uttenheim-and-back",
+    "pontedilegno-case-di-viso-scursai": "case-di-viso-scursai-loop-pezzo",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3005,6 +3014,9 @@
     "sentiero-delle-meraviglie-novaggio": "lugano-novaggio-sentiero-meraviglie",
     "passeggiare-in-capriasca-tesserete-loop": "lugano-passeggiare-in-capriasca",
     "san-grato-botanical-path-carona": "lugano-carona-san-grato-botanico",
+    "earth-pyramids-platten-percha": "kronplatz-erdpyramiden-platten",
+    "valley-floor-path-gais-uttenheim-and-back": "kronplatz-talbodenweg-gais",
+    "case-di-viso-scursai-loop-pezzo": "pontedilegno-case-di-viso-scursai",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

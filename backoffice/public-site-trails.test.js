@@ -461,8 +461,12 @@ describe('the existing-site verification boundary',()=>{
     // Gandria, the old path from Melide to Carona, the path of the senses
     // at Vico Morcote, the San Grato botanical path, the Sentiero delle
     // meraviglie at Novaggio and Passeggiare in Capriasca.
-    expect(catalogue).toHaveLength(722);
-    expect(currentSiteTrails(catalogue)).toHaveLength(720);
+    // Then 725 and 723 with the earth pyramids of Platten and the
+    // valley-floor path from Gais (Bruneck Kronplatz Tourismus), and the
+    // Case di Viso loop from Pezzo above Ponte di Legno (Consorzio
+    // Pontedilegno-Tonale).
+    expect(catalogue).toHaveLength(725);
+    expect(currentSiteTrails(catalogue)).toHaveLength(723);
   });
 
   test('requires the artwork the public trail page needs',()=>{

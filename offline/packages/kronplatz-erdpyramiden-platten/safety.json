@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kronplatz-erdpyramiden-platten",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.07,
+    "ascentM": 152,
+    "highestPointM": 1568,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 46.811931,
+    "lng": 12.006371,
+    "label": "The P2 “Pyramiden” car park between Oberwielenbach and Platten, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.8052932,
+      "lng": 12.0179555,
+      "label": "Was tust du mit der Zeit? – Che ne fai del tuo Tempo?",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Most of the path is a mountain path (T2), with roots, wooden steps and short steeper bits: wear proper shoes and take it slowly with your dog.",
+    "At the balcony the ground drops away into the crumbling clay of the pyramids: keep your dog on a short lead and behind the rail.",
+    "About 350 m is on the asphalt Via delle piramidi, a quiet lane with a few cars: keep your dog close.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Earth pyramids of Platten": "Piramidi di terra di Plata",
+    "The P2 “Pyramiden” car park between Oberwielenbach and Platten, the published start": "Il parcheggio P2 “Piramidi” tra Vila di Sopra e Plata, la partenza ufficiale",
+    "Most of the path is a mountain path (T2), with roots, wooden steps and short steeper bits: wear proper shoes and take it slowly with your dog.": "Gran parte del percorso è sentiero di montagna (T2), con radici, gradini di legno e brevi tratti più ripidi: porta scarpe adatte e procedi con calma insieme al cane.",
+    "At the balcony the ground drops away into the crumbling clay of the pyramids: keep your dog on a short lead and behind the rail.": "Al balconcino il terreno precipita nell’argilla franosa delle piramidi: tieni il cane al guinzaglio corto e dietro la ringhiera.",
+    "About 350 m is on the asphalt Via delle piramidi, a quiet lane with a few cars: keep your dog close.": "Circa 350 m sono sulla Via delle piramidi asfaltata, una stradina tranquilla con poche auto: tieni il cane vicino."
+  }
+}

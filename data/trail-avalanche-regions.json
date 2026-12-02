@@ -1001,6 +1001,12 @@
       ],
       "highPoint": 1052
     },
+    "kronplatz-erdpyramiden-platten": {
+      "regions": [
+        "IT-32-BZ-12"
+      ],
+      "highPoint": 1568
+    },
     "kronplatz-escursione-da-antermoia-attraverso-colac-val-a-rina": {
       "regions": [
         "IT-32-BZ-18",
@@ -1071,6 +1077,12 @@
         "IT-32-BZ-19"
       ],
       "highPoint": 1205
+    },
+    "kronplatz-talbodenweg-gais": {
+      "regions": [
+        "IT-32-BZ-10"
+      ],
+      "highPoint": 948
     },
     "kronplatz-valdaora-di-sopra-goste": {
       "regions": [
@@ -2331,6 +2343,13 @@
         "IT-32-TN-03"
       ],
       "highPoint": 507
+    },
+    "pontedilegno-case-di-viso-scursai": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1878
     },
     "prato-piazza": {
       "regions": [
