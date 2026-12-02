@@ -3811,6 +3811,40 @@
       }
     },
     {
+      "id": "laghi-ameno-anello-azzurro",
+      "approvedReviewId": "commons-laghi-ameno-anello-azzurro-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/laghi-ameno-anello-azzurro.jpg",
+        "heroImage": "images/trails/laghi-ameno-anello-azzurro.jpg",
+        "imageAlt": "The weathered stone façade of a small baroque church with an arched portico, seen from the lane below a grassy bank, with trees and a fir under a pale blue sky",
+        "imageCredit": "The church of San Gottardo in the hamlet of Pisogno, halfway round the loop",
+        "imageCreditText": "The church of San Gottardo in the hamlet of Pisogno, halfway round the loop by Francoerbi",
+        "imageCreator": "Francoerbi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pisogno_Chiesa_di_San_Gottardo.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "laghi-mergozzo-montorfano",
+      "approvedReviewId": "mapillary-laghi-mergozzo-montorfano-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/laghi-mergozzo-montorfano.jpg",
+        "heroImage": "images/trails/laghi-mergozzo-montorfano.jpg",
+        "imageAlt": "A wide cobbled lakeside promenade with lamp posts and an orange villa, people strolling in the distance and green wooded mountains behind under a grey summer sky",
+        "imageCredit": "The lakefront of Mergozzo where the walk starts, below the wooded slopes of the mountains",
+        "imageCreditText": "The lakefront of Mergozzo where the walk starts, below the wooded slopes of the mountains by mapeadora",
+        "imageCreator": "mapeadora",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=137757738328216",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lago-carezza",
       "approvedAt": "2026-10-19T14:27:29.317Z",
       "fields": {

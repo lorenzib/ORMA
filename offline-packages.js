@@ -216,6 +216,8 @@
     'kronplatz-valdaora-di-sopra-goste': "Valdaora di Sopra to the Alte Goste",
     'kronplatz-valdaora-di-sotto-casola-bagni-di-pervalle': "Valdaora di Sotto to Bad Bergfall",
     'kufsteinerland-winterspaziergang-um-den-thiersee': "Around the Thiersee",
+    'laghi-ameno-anello-azzurro': "Ameno Anello Azzurro, the mills of the Agogna",
+    'laghi-mergozzo-montorfano': "Mergozzo to Montorfano along the Sentiero Azzurro",
     'lago-braies': "Lago di Braies Seeweg circuit",
     'lago-carezza': "Lago di Carezza Loop",
     'lanzo-anello-mulino-turcin': "Mulino Turcin Loop, Lanzo Torinese",

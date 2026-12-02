@@ -438,8 +438,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 698 and 696 with two lake walks above Kramsach (to the
     // Berglsteiner See, round the Reintaler See) and two from the Region
     // Seefeld (round the Weidachsee, over the Gleirschhöhe from Scharnitz).
-    expect(catalogue).toHaveLength(698);
-    expect(currentSiteTrails(catalogue)).toHaveLength(696);
+    // Then 700 and 698 with two winter walks from the lakes of northern
+    // Piedmont: Mergozzo to Montorfano along the Sentiero Azzurro and the
+    // Anello Azzurro of Ameno (Distretto Turistico dei Laghi).
+    expect(catalogue).toHaveLength(700);
+    expect(currentSiteTrails(catalogue)).toHaveLength(698);
   });
 
   test('requires the artwork the public trail page needs',()=>{

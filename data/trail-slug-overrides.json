@@ -2863,6 +2863,16 @@
       "name": "Over the Gleirschhöhe from Scharnitz",
       "slug": "rundwanderung-gleirschhoehe",
       "gloss": "a loop from Scharnitz along the young Isar on the Isarsteig, past the Scharnitzer Alm, up to the Gleirschhöhe lookout and back down a forest road"
+    },
+    "laghi-mergozzo-montorfano": {
+      "name": "Mergozzo to Montorfano along the Sentiero Azzurro",
+      "slug": "mergozzo-to-montorfano-sentiero-azzurro",
+      "gloss": "from the lakefront of Mergozzo up a stepped mule track and along the Sentiero Azzurro above the clear Lago di Mergozzo, on the flank of the white-granite Montorfano, to the Romanesque church of San Giovanni and the belvedere over Lake Maggiore, and back the same way"
+    },
+    "laghi-ameno-anello-azzurro": {
+      "name": "Ameno Anello Azzurro, the mills of the Agogna",
+      "slug": "ameno-anello-azzurro-mills-of-the-agogna",
+      "gloss": "a loop in the hills above Lake Orta from Ameno, through the neo-Gothic park of Palazzo Tornielli, down to the old mills and farms of the Agogna valley and the hamlet of Pisogno, back past a Roman bridge and the farms of Pezzasco and up the old Santa Caterina mule track"
     }
   }
 }

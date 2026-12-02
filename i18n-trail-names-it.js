@@ -229,6 +229,8 @@ window.ORMA_TRAIL_NAMES_IT = {
   "kronplatz-valdaora-di-sopra-goste": "Da Valdaora di Sopra all’Alte Goste",
   "kronplatz-valdaora-di-sotto-casola-bagni-di-pervalle": "Da Valdaora di Sotto a Bad Bergfall",
   "kufsteinerland-winterspaziergang-um-den-thiersee": "Passeggiata intorno al Thiersee",
+  "laghi-ameno-anello-azzurro": "Anello Azzurro di Ameno, i mulini dell’Agogna",
+  "laghi-mergozzo-montorfano": "Da Mergozzo a Montorfano lungo il Sentiero Azzurro",
   "lago-braies": "Giro del Lago di Braies (Seeweg)",
   "lago-carezza": "Anello del Lago di Carezza",
   "lago-sorapis": "Sentiero del Lago di Sorapis",

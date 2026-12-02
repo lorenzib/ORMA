@@ -5289,6 +5289,22 @@
       "quote": "Leicht · Strecke 8,7 km · Dauer 2:45 h · Aufstieg 210 hm · Abstieg 210 hm · “Mittelschwere Rundwanderung ab Scharnitz über den Isarsteig zur Gleirschhöhe (1.074 m), vorbei an der Scharnitzer Alm, mit herrlichen Ausblicken auf das Hinterautal.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "laghi-mergozzo-montorfano": {
+      "url": "https://www.distrettolaghi.it/it/esperienze/outdoor-natura/trekking/percorso-slow-trek-mergozzo/montorfano",
+      "publisher": "Distretto Turistico dei Laghi, Monti e Valli dell’Ossola",
+      "name": "Percorso Slow Trek – Mergozzo/Montorfano",
+      "quote": "località di partenza: Mergozzo lungolago (200 m) · località di arrivo: Montorfano (335 m) · dislivello: 150 m circa solo andata · distanza: 3 km solo andata · tempo di percorrenza: 1 ora solo andata · periodo consigliato: tutto l’anno · “Il ritorno avviene sulla medesima via dell’andata.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "laghi-ameno-anello-azzurro": {
+      "url": "https://www.distrettolaghi.it/it/esperienze/outdoor-natura/trekking/percorsi-il-quadrifoglio-di-ameno-anello-azzurro",
+      "publisher": "Distretto Turistico dei Laghi, Monti e Valli dell’Ossola",
+      "name": "Percorsi “Il Quadrifoglio” di Ameno – Anello Azzurro",
+      "quote": "Anello azzurro – nella segnaletica 2 o AA · Ameno – Molino di Mezzo – Pisogno – Cascine Pezzasco – Ameno · 6.2 Km · 2 ore tempo medio percorrenza · 154 m dislivello salita · 538 m altezza massima",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
     }
   }
 }

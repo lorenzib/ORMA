@@ -422,6 +422,10 @@
     ['Alpe Devero', 46.3080, 8.2560, 'Val Formazza – Antigorio', 'piedmont', 'verbano-cusio-ossola'],
     ['Formazza', 46.3760, 8.4260, 'Val Formazza – Antigorio', 'piedmont', 'verbano-cusio-ossola'],
     ['Santa Maria Maggiore', 46.1340, 8.4610, 'Valle Vigezzo', 'piedmont', 'verbano-cusio-ossola'],
+    // Lake Mergozzo and the hills above Lake Orta (Distretto Turistico dei Laghi
+    // walks, 2 Dec 2026; village centres from OSM).
+    ['Mergozzo', 45.9617, 8.4434, 'Lago di Mergozzo – Lake Maggiore', 'piedmont', 'verbano-cusio-ossola'],
+    ['Ameno', 45.7889, 8.4395, 'Lago d\'Orta', 'piedmont', 'novara'],
     ['Re / Valle Vigezzo', 46.1280, 8.5480, 'Valle Vigezzo', 'piedmont', 'verbano-cusio-ossola'],
     ['Macugnaga', 45.9690, 7.9660, 'Macugnaga – Valle Anzasca', 'piedmont', 'verbano-cusio-ossola'],
     ['Bannio Anzino', 46.0020, 8.1520, 'Macugnaga – Valle Anzasca', 'piedmont', 'verbano-cusio-ossola'],
