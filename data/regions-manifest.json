@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T23:02:54.692Z",
+  "generatedAt": "2026-12-02T22:46:26.487Z",
   "regions": {
     "dolomites": {
       "trailCount": 416,
-      "trails": "data/regions/dolomites-trails.js?v=c615307e7ad6",
+      "trails": "data/regions/dolomites-trails.js?v=ba89fa80e1a4",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -105,7 +105,7 @@
         "osm-14058632": "data/trail-details/osm-14058632.js?v=9a06cfcd4fe0",
         "osm-15791408": "data/trail-details/osm-15791408.js?v=026483122e15",
         "osm-19330972": "data/trail-details/osm-19330972.js?v=0f503f007925",
-        "osm-19697977": "data/trail-details/osm-19697977.js?v=118c720be067",
+        "osm-19697977": "data/trail-details/osm-19697977.js?v=2963f95d9606",
         "osm-19703479": "data/trail-details/osm-19703479.js?v=d854dd716139",
         "osm-19974724": "data/trail-details/osm-19974724.js?v=4d79ffbe2860",
         "osm-19974725": "data/trail-details/osm-19974725.js?v=8dc4dda99535",
@@ -430,12 +430,12 @@
     },
     "savoy": {
       "trailCount": 71,
-      "trails": "data/regions/savoy-trails.js?v=346aacae2b86",
+      "trails": "data/regions/savoy-trails.js?v=343b48245672",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
         "osm-9933643": "data/trail-details/osm-9933643.js?v=5e8fd913f743",
-        "osm-10116283": "data/trail-details/osm-10116283.js?v=4311f212b6ff",
+        "osm-10116283": "data/trail-details/osm-10116283.js?v=6796f021dbde",
         "osm-10116380": "data/trail-details/osm-10116380.js?v=f877e6f102e7",
         "osm-20347406": "data/trail-details/osm-20347406.js?v=c1a506e13289",
         "osm-11517208": "data/trail-details/osm-11517208.js?v=547e271f28d4",
@@ -470,7 +470,7 @@
         "osm-14381584": "data/trail-details/osm-14381584.js?v=5cd32a605b2e",
         "osm-14381788": "data/trail-details/osm-14381788.js?v=3d242a6d7094",
         "osm-14381930": "data/trail-details/osm-14381930.js?v=9ceb93a3ec60",
-        "osm-15321049": "data/trail-details/osm-15321049.js?v=cfbee8b30c22",
+        "osm-15321049": "data/trail-details/osm-15321049.js?v=ce5909e9c68b",
         "osm-15321786": "data/trail-details/osm-15321786.js?v=8cd0624b6a69",
         "osm-15535697": "data/trail-details/osm-15535697.js?v=11dfb05fe6e5",
         "osm-16180587": "data/trail-details/osm-16180587.js?v=d2a4c5ccef17",
@@ -777,8 +777,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 48,
-      "trails": "data/regions/switzerland-trails.js?v=07ac63907a62",
+      "trailCount": 51,
+      "trails": "data/regions/switzerland-trails.js?v=209fb224bdbd",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -827,7 +827,10 @@
         "lugano-vico-morcote-sentiero-sensi": "data/trail-details/lugano-vico-morcote-sentiero-sensi.js?v=6f0fa32a5964",
         "lugano-novaggio-sentiero-meraviglie": "data/trail-details/lugano-novaggio-sentiero-meraviglie.js?v=85208c52c1a5",
         "lugano-passeggiare-in-capriasca": "data/trail-details/lugano-passeggiare-in-capriasca.js?v=6a90246cccec",
-        "lugano-carona-san-grato-botanico": "data/trail-details/lugano-carona-san-grato-botanico.js?v=6239ba1bf929"
+        "lugano-carona-san-grato-botanico": "data/trail-details/lugano-carona-san-grato-botanico.js?v=6239ba1bf929",
+        "lavaux-cully-epesses-rivaz": "data/trail-details/lavaux-cully-epesses-rivaz.js?v=a876ac8f6930",
+        "thun-sigriswil-panoramabruecke-gumischlucht": "data/trail-details/thun-sigriswil-panoramabruecke-gumischlucht.js?v=28870140ad41",
+        "pfyn-finges-huegelweg": "data/trail-details/pfyn-finges-huegelweg.js?v=b60dbd96e955"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1557,7 +1560,10 @@
     "lugano-vico-morcote-sentiero-sensi": "switzerland",
     "lugano-novaggio-sentiero-meraviglie": "switzerland",
     "lugano-passeggiare-in-capriasca": "switzerland",
-    "lugano-carona-san-grato-botanico": "switzerland"
+    "lugano-carona-san-grato-botanico": "switzerland",
+    "lavaux-cully-epesses-rivaz": "switzerland",
+    "thun-sigriswil-panoramabruecke-gumischlucht": "switzerland",
+    "pfyn-finges-huegelweg": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2281,6 +2287,9 @@
     "lugano-novaggio-sentiero-meraviglie": "sentiero-delle-meraviglie-novaggio",
     "lugano-passeggiare-in-capriasca": "passeggiare-in-capriasca-tesserete-loop",
     "lugano-carona-san-grato-botanico": "san-grato-botanical-path-carona",
+    "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
+    "thun-sigriswil-panoramabruecke-gumischlucht": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
+    "pfyn-finges-huegelweg": "bois-de-finges-hills-loop-sierre",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3005,6 +3014,9 @@
     "sentiero-delle-meraviglie-novaggio": "lugano-novaggio-sentiero-meraviglie",
     "passeggiare-in-capriasca-tesserete-loop": "lugano-passeggiare-in-capriasca",
     "san-grato-botanical-path-carona": "lugano-carona-san-grato-botanico",
+    "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
+    "sigriswil-suspension-bridge-and-gummi-gorge-loop": "thun-sigriswil-panoramabruecke-gumischlucht",
+    "bois-de-finges-hills-loop-sierre": "pfyn-finges-huegelweg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
