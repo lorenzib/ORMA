@@ -136,6 +136,6 @@ describe('a failing child is named', () => {
   });
 
   test('--resume needs the riders', async () => {
-    await expect(train.main(['--resume'], { log: () => {} }).catch(e => { throw e; })).rejects.toThrow(/--prs/);
+    await expect(train.main(['--resume'], { log: () => {} })).rejects.toThrow(/--prs=<n,n>, or --update=<PR>/);
   });
 });
