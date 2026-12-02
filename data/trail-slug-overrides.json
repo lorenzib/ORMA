@@ -2983,6 +2983,21 @@
       "name": "Passeggiare in Capriasca from Tesserete",
       "slug": "passeggiare-in-capriasca-tesserete-loop",
       "gloss": "a loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, by Cagiallo, Sarone and Lugaggia, the Vorio wetlands, Vaglio and Sala Capriasca, up to the Capuchin convent of Bigorio and back down to Tesserete"
+    },
+    "kronplatz-erdpyramiden-platten": {
+      "name": "Earth pyramids of Platten",
+      "slug": "earth-pyramids-platten-percha",
+      "gloss": "a short forest path from the P2 car park above Percha to the balcony that looks onto the earth pyramids of Platten, clay columns capped with boulders, and back the same way"
+    },
+    "kronplatz-talbodenweg-gais": {
+      "name": "Valley-floor path from Gais towards Mühlen",
+      "slug": "valley-floor-path-gais-uttenheim-and-back",
+      "gloss": "a valley walk from Gais past Neuhaus castle and through the village of Uttenheim on path 7, along the forest edge of the Tauferer valley towards Mühlen, and back the same way"
+    },
+    "pontedilegno-case-di-viso-scursai": {
+      "name": "Case di Viso and the Scursai loop from Pezzo",
+      "slug": "case-di-viso-scursai-loop-pezzo",
+      "gloss": "a loop from the village of Pezzo above Ponte di Legno up through the forest and the pastures of Caglianec to the huts of Pirli, the Laghetto di Viso and the summer hamlet of Case di Viso, and back down through the rhododendrons, in the Stelvio National Park"
     }
   }
 }

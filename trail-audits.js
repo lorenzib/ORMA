@@ -86273,6 +86273,213 @@
       sideTrips: [{"km":6.24,"note":"A short side trip the board’s own line makes near Vaglio, about 140 m out and back."},{"km":7.88,"note":"A short side trip the board’s own line makes by Sala Capriasca, about 95 m out and back."}],
       startPoint: { lat: 46.066111, lng: 8.966093, label: "Tesserete, by the bus terminal and the Lugano Region office, the published start" },
       desc: "A long loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, up to the Capuchin convent of Bigorio and back: about 11.2 km, 3 h 25."
+    },
+    'kronplatz-erdpyramiden-platten': {
+      // Hand audit: 3 December 2026, verified on arrival (Bruneck + Pontedilegno batch 1, walks from Bruneck Kronplatz Tourismus and the Consorzio Pontedilegno-Tonale on Outdooractive).
+      // Bruneck Kronplatz Tourismus on Outdooractive: “Escursione alle Piramidi di terra”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Percha (its 2010 dog regulation, Ratsbeschluss 08/10: lead ≤1.5 m on all public land, muzzle carried, no dogs on farmed meadows in the growing season). About 60% of the line is inside the Naturpark Rieserferner-Ahrn, whose decree has no dog clause; the natural monument “Erdpyramiden bei Platten” is seen from the balcony, 39 m away, and not entered; no Natura 2000 rule on dogs (Province of Bolzano layers). Roads: 350 m of the asphalt Pyramidenweg lane and 40 m of the Plattner Straße (unclassified), 11% of the line; no bigger road. The board’s own line goes to the balcony and back (out and back, 98% walked twice) and its 3.2 km, 152 m and 1:30 h are for the round trip. OSM marks 2.6 km of the path mountain_hiking (T2): caution line. Board grade Facile. The board recommends it in every month (crampons on icy paths in winter): good all winter. Photo: the pyramids from the path by the balcony, Commons, geotag 49 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "P2 Pyramiden car park – Pyramidenweg – viewing balcony over the Erdpyramiden bei Platten (Percha)",
+      distance: 3.07,
+      elevation: 152,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: Bruneck Kronplatz Tourismus publishes the walk from the P2 car park to the balcony over the earth pyramids and back, 3.2 km with 152 m up and down, 1:30 h, for the round trip.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the P2 “Pyramiden” car park on the road between Oberwielenbach and Platten, above Percha (citybus 432 from Bruneck to the Poligono stop in Oberwielenbach, then about 10 minutes on foot; in summer a shuttle runs up from Percha), the start the board publishes.",
+        "sequence": "Follow the signs “Pyramidenweg” and climb the wooden steps to the themed path. It winds through the forest, almost level in places and gently uphill in others, joined for a stretch by path 16A. After about 45 minutes it reaches an asphalt lane, the Via delle piramidi: follow it a short way uphill and, at the hairpin, take the narrower path on the right down to the wooden balcony that looks straight onto the earth pyramids, with an information panel and a drinking fountain nearby. Come back the same way to the car park.",
+        "switches": "Wooden steps up from the P2 car park; Pyramidenweg through the forest (with path 16A for a stretch); up the asphalt Via delle piramidi to the hairpin; right on the narrow path to the balcony over the pyramids; back the same way.",
+        "sources": [
+          {
+            "label": "Bruneck Kronplatz Tourismus, Escursione alle Piramidi di terra (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/17276237",
+            "authority": "Bruneck Kronplatz Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The earth pyramids of Platten from the path by the viewing balcony (Benreis on Wikimedia Commons, CC BY-SA 4.0), 30 October 2014, 49 m from the line.",
+        route: "Official walk of 3.2 km from the P2 car park between Oberwielenbach and Platten to the viewing balcony over the earth pyramids and back the same way, as Bruneck Kronplatz Tourismus publishes it on Outdooractive (152 m up and down, 1:30 h); the stored line is drawn on the OSM ways along the board’s own out-and-back line.",
+        routeNumbers: "The signed Pyramidenweg (partly path 16A) from the P2 car park through the forest, a short way up the Via delle piramidi, then the narrow path to the viewing balcony, and back the same way, as Bruneck Kronplatz Tourismus describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.4 (OSM nodes 4396284729).",
+        elevation: "Official round trip: 3.2 km, 152 m up and down, 1:30 h, between 1,430 m and 1,558 m (Bruneck Kronplatz Tourismus, Outdooractive 17276237)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Bruneck Kronplatz Tourismus, “Escursione alle Piramidi di terra” (its Outdooractive tour)",
+          "Gemeinde Percha / Comune di Perca, Gemeindeverordnung über die Haltung und Führung von Hunden (Ratsbeschluss Nr. 08/10, 17.02.2010), Art. 4: a lead of at most 1.5 m on all public or publicly accessible land, except marked dog areas, and a muzzle carried; Art. 8: no dogs in cemeteries, playgrounds or school yards, or on farmed land in the growing season, and no bathing in public fountains",
+          "Naturpark Rieserferner-Ahrn, park decree (consolidated 20 Feb 2026): no dog clause",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Biotopes, NaturalMonuments, ProtectedAreas, WFS, checked 2 Dec 2026): about 60% of the line inside the Naturpark Rieserferner-Ahrn; the natural monument “Erdpyramiden bei Platten” 39 m from the line, seen from the balcony; no biotope on the line",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the path is a mountain path (T2), with roots, wooden steps and short steeper bits: wear proper shoes and take it slowly with your dog","At the balcony the ground drops away into the crumbling clay of the pyramids: keep your dog on a short lead and behind the rail","About 350 m is on the asphalt Via delle piramidi, a quiet lane with a few cars: keep your dog close","In winter the path can be icy: the board advises spikes"],
+      terrainType: "A forest mountain path with wooden steps and a short asphalt lane",
+      shadeDescription: "Mostly in spruce and larch forest; open at the lane and at the balcony.",
+      terrainDescription: "A short themed walk at about 1,450–1,560 m above Percha, through the forest on the edge of the Rieserferner-Ahrn nature park to a balcony over the earth pyramids of Platten: slender columns of moraine clay, many still wearing the boulder that protects them from the rain, the best-known earth pyramids in the Puster valley.",
+      waterDescription: "A drinking fountain is mapped at the balcony, at the turning point (OSM). Carry water for your dog on the way up.",
+      dogNotes: "Percha requires a lead of at most 1.5 m on all public land and a muzzle carried, and keeps dogs off farmed meadows in the growing season. Keep your dog on the path and behind the rail at the pyramids.",
+      tips: "Start at the P2 car park between Oberwielenbach and Platten: 3.2 km there and back with 152 m of climb, about 1 h 30 as the board gives. The board recommends it all year; in winter take spikes for icy stretches.",
+      sourceLinks: [
+        { label: "Outdooractive, Escursione alle Piramidi di terra (Bruneck Kronplatz Tourismus)", url: "https://www.outdooractive.com/it/r/17276237" },
+        { label: "Gemeinde Percha, dog regulation (2010)", url: "https://www.gemeinde.percha.bz.it/de/Verwaltung/Dokumente/Gemeindeverordnung_ueber_die_Haltung_und_Fuehrung_von_Hunden" },
+        { label: "Naturpark Rieserferner-Ahrn, park decree (2026)", url: "https://assets-eu-01.kc-usercontent.com/35feaa56-a701-013e-eaec-7624d40e92a9/98256087-e8fa-47a3-83b5-dacbcf63239b/Dekret%20NP%20RFA%2020.02.2026.pdf" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.811931, lng: 12.006371, label: "The P2 “Pyramiden” car park between Oberwielenbach and Platten, the published start" },
+      desc: "A short forest walk above Percha to a wooden balcony looking straight onto the earth pyramids of Platten, and back the same way: 3.2 km, 152 m of climb, about 1 h 30."
+    },
+    'kronplatz-talbodenweg-gais': {
+      // Hand audit: 3 December 2026, verified on arrival (Bruneck + Pontedilegno batch 1, walks from Bruneck Kronplatz Tourismus and the Consorzio Pontedilegno-Tonale on Outdooractive).
+      // Bruneck Kronplatz Tourismus on Outdooractive: “Sentiero di fondovalle da Gais a Molini passando per Villa Ottone (Sentieri degli elementi)”, drawn there and back on 47 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Gais (no dog regulation found on its website: national rule). No park, biotope or Natura 2000 site on the line; it passes landscape protection zones around Schloss Neuhaus (rules on building only) and runs 85 m from the Kematner Ahrauen biotope without entering it (Province of Bolzano layers). Roads: one 20 m crossing of the SS621 at the castle; village lanes in Gais and Uttenheim (residential and service) 2.7 km of 11.6, 23%; the rest path and forest track. OSM sac_scale: untagged. Published one way (5.9 km) with no return given, so walked there and back on the same path: 11.6 km, climb the board’s up plus down (282 m), time measured by ORMA (EU-DEM 25 m, DIN 33466: about 4 h 05). Between 831 m and 950 m, but the board recommends May to October: a summer walk. Photo: Schloss Neuhaus, which the walk passes (Commons, no geotag; a named point on the line, seen from the air).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gais – Schloss Neuhaus – Uttenheim – path 7 towards Mühlen in Taufers (Gais)",
+      distance: 11.68,
+      elevation: 282,
+      hours: '4.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Bruneck Kronplatz Tourismus publishes this walk one way, from Gais towards Mühlen in Taufers (5.9 km, 150 m up, 132 m down, 1:45 h), with no return given. ORMA walks it there and back on the same path: 11.6 km with 282 m of climb. The time, about 4 h 05, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start in Gais, at the Bacherweg by the roundabout at the village entrance (bus 450 from Bruneck to the Gais Rotatoria stop), the start the board publishes.",
+        "sequence": "Path 7, signed “Talbodenweg” and “Sentieri degli elementi”, climbs gently through the wood of the Gais culture path, past a viewpoint pavilion, to Schloss Neuhaus and its chapel. It goes on north as a path and forest track along the edge of the Gais alluvial fan to Uttenheim, crosses the village on quiet streets past the school, and leaves it on the Griesbergweg. Path 7 then follows tracks and paths through the forest on the valley side towards Mühlen in Taufers, to the end of the board’s line. Come back the same way to Gais.",
+        "switches": "Path 7 from Gais through the wood to Schloss Neuhaus; path and forest track north to Uttenheim; village streets through Uttenheim and out on the Griesbergweg; path 7 through the forest towards Mühlen to the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Bruneck Kronplatz Tourismus, Sentiero di fondovalle da Gais a Molini passando per Villa Ottone (Sentieri degli elementi) (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/810055620",
+            "authority": "Bruneck Kronplatz Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Schloss Neuhaus above Gais, which the walk passes, seen from the air (Wolkenkratzer on Wikimedia Commons, CC BY-SA 4.0), 10 June 2018, 0 m from the line.",
+        route: "Official one-way walk of 5.9 km from Gais through Uttenheim towards Mühlen in Taufers, as Bruneck Kronplatz Tourismus publishes it on Outdooractive (150 m up, 132 m down, 1:45 h), with no return given; ORMA walks it there and back on the same path, 11.6 km with 282 m of climb, on the OSM ways along the board’s own line.",
+        routeNumbers: "Path 7, the valley-floor path of the Gais element trails: from Gais past Schloss Neuhaus and through Uttenheim towards Mühlen in Taufers, as Bruneck Kronplatz Tourismus describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.9 km, 150 m up and 132 m down, 1:45 h, between 831 m and 928 m (Bruneck Kronplatz Tourismus, Outdooractive 810055620). There and back on the same path: 11.6 km with 282 m of climb; about 4 h 05 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Bruneck Kronplatz Tourismus, “Sentiero di fondovalle da Gais a Molini passando per Villa Ottone (Sentieri degli elementi)” (its Outdooractive tour)",
+          "No dog rule found online for the Gemeinde Gais (its documents list no dog regulation), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Biotopes, NaturalMonuments, ProtectedAreas, WFS, checked 2 Dec 2026): no park, biotope or Natura 2000 site on the line; landscape protection zones around Schloss Neuhaus (rules on building only); the Kematner Ahrauen biotope 85 m away, not entered",
+          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 54,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About a quarter of the walk is on village streets in Gais and Uttenheim, and it crosses the main road SS621 once by Schloss Neuhaus: keep your dog on a short lead there","Bikes use the forest tracks along the valley: keep your dog close"],
+      terrainType: "Forest paths and tracks, with village streets in Gais and Uttenheim",
+      shadeDescription: "About half in the woods along the valley side; open in the villages and on the alluvial fan.",
+      terrainDescription: "An easy valley walk on the floor of the lower Tauferer valley, from Gais past the medieval Schloss Neuhaus and through the village of Uttenheim, then along the forest edge towards Mühlen in Taufers, with panels on how earth, water, air and fire shaped the valley.",
+      waterDescription: "No drinking water is mapped on the line itself (OSM); there are inns at Schloss Neuhaus and in Uttenheim. Carry water for your dog.",
+      dogNotes: "Gais publishes no dog rule of its own, so the Italian national rule applies: a lead of at most 1.5 m and a muzzle carried in villages and public places. Keep your dog on the lead in Gais and Uttenheim and at the road crossing.",
+      tips: "Start at the roundabout in Gais, bus 450 from Bruneck: 5.9 km one way as the board lists, 11.6 km there and back with 282 m of climb, about 4 h by ORMA’s estimate. For a shorter day, turn back in Uttenheim.",
+      sourceLinks: [
+        { label: "Outdooractive, Sentiero di fondovalle da Gais a Molini passando per Villa Ottone (Sentieri degli elementi) (Bruneck Kronplatz Tourismus)", url: "https://www.outdooractive.com/it/r/810055620" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.837982, lng: 11.944583, label: "Gais, at the Bacherweg by the village roundabout, the published start" },
+      desc: "From Gais past Schloss Neuhaus and through Uttenheim on path 7, along the forest edge of the Tauferer valley towards Mühlen, and back the same way: 11.6 km, 282 m of climb, about 4 h."
+    },
+    'pontedilegno-case-di-viso-scursai': {
+      // Hand audit: 3 December 2026, verified on arrival (Bruneck + Pontedilegno batch 1, walks from Bruneck Kronplatz Tourismus and the Consorzio Pontedilegno-Tonale on Outdooractive).
+      // the Consorzio Pontedilegno-Tonale on Outdooractive: “Case di Viso - Scursai (Walking n.6)”, drawn on 67 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Ponte di Legno (no dog rule found online, national rule). The whole loop is in the Parco Nazionale dello Stelvio (Lombardy sector) and ZPS IT2040044; on the park’s zoning map (Tav. Gf, plan adopted 2020) the valley floor of the Val di Viso is zone C, but the climb through the forest and pastures of Caglianec and the Bosco Sacro runs in zone B. D.g.r. X/5928/2016 keeps dogs out of zones A and B except in the valley-floor areas and, from 15 July to 15 September, on signed paths, on a lead: built with the park’s seasonal dog window (dogRules stelvio-zones-a-b), like the Rifugio Bozzi and Val Malza walks (owner, 23 Nov 2026). Roads: the asphalt road to Case di Viso and the village lanes of Pezzo (unclassified and residential) 810 m, 9%; no bigger road. OSM sac_scale: hiking or untagged only. A loop on the board’s line, 0% walked twice; 8.58 km against 8.4 km published. Between 1,580 m and 1,881 m: a summer walk (board May to October). Photo: the huts of Pirli, which the walk passes (Commons, geotag 2 m from the line).
+      // The stored line follows the board’s own line, 98% and 97%.
+      area: "Pezzo – Caglianec – Bosco Sacro – Pirli – Laghetto di Viso – Case di Viso – Pezzo (Ponte di Legno)",
+      distance: 8.58,
+      elevation: 400,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Pezzo, as the Consorzio Pontedilegno-Tonale publishes it on Outdooractive: 8.4 km, 400 m up and down, 3:30 h.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Pezzo (1,565 m), the village above Ponte di Legno at the mouth of the Val di Viso, the start the Consorzio Pontedilegno-Tonale publishes for its walk n. 6.",
+        "sequence": "Climb through the village to the left, cross the asphalt road to Case di Viso and take the mule track that climbs steeply into the forest. Past the ruin of the Ca del Pis it levels out; turn right to the clearing on the Dosso di Caglianec. Climb the pasture until a path on the right crosses the Bosco Sacro, the old protected forest, and reaches a dirt road down to the huts of Pirli. Near the turn-off for Case di Viso keep left on the mule track above the asphalt road to the Laghetto di Viso. Cross the footbridge over the Arcanello and the picnic area of Prà del Rum, and follow the dirt road down to the summer hamlet of Case di Viso. By the Ristorante Ercavallo leave the main road and go straight on along the dirt road that descends the other side of the valley among pastures and rhododendron bushes (scursai); after about 1 km take the mule track on the right and cross the footbridge back into Pezzo.",
+        "switches": "Mule track up from Pezzo into the forest; past the Ca del Pis, right to the Dosso di Caglianec; path through the Bosco Sacro and dirt road down to Pirli; left on the mule track to the Laghetto di Viso; over the Arcanello to Case di Viso; dirt road down the other side of the valley; right on the mule track and over the footbridge to Pezzo.",
+        "sources": [
+          {
+            "label": "Consorzio Pontedilegno-Tonale, Case di Viso - Scursai (Walking n.6) (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/803136742",
+            "authority": "Consorzio Pontedilegno-Tonale",
+            "tag": "tourist consortium",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The summer huts of Pirli in the Val di Viso, which the walk passes (Denis Faustinelli on Wikimedia Commons, CC BY 3.0), 24 June 2007, 2 m from the line.",
+        route: "Official loop of 8.4 km from The centre of Pezzo above Ponte di Legno, as the Consorzio Pontedilegno-Tonale on Outdooractive publishes it; the stored line is drawn on 67 OSM ways along the published line, 8.6 km, with 98% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "The Consorzio Pontedilegno-Tonale’s walk n. 6, Case di Viso - Scursai: from Pezzo up through the forest to Caglianec, the Bosco Sacro, Pirli and the Laghetto di Viso, to Case di Viso, and back down the other side of the valley to Pezzo, as the consortium describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 8.4 km, 400 m up and down, 3:30 h, between 1,580 m and 1,881 m (Consorzio Pontedilegno-Tonale, Outdooractive 803136742)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Pontedilegno-Tonale, “Case di Viso - Scursai (Walking n.6)” (its Outdooractive tour)",
+          "Comune di Ponte di Legno publishes no dog regulation online (searched its site and the Unione dei Comuni dell’Alta Valle Camonica pages), so the Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "Regione Lombardia, D.g.r. X/5928 of 30 November 2016, Allegato 1, section 4.9 (ZPS IT2040044 Parco Nazionale dello Stelvio): dogs are not to be brought into park zones A and B, except in the valley-floor areas and, from 15 July to 15 September, on signed paths, always on a lead",
+          "Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco adopted in 2020 (D.g.r. XI/3087), Tav. Gf zoning map: the Val di Viso floor around Case di Viso in zone C, the forest and pastures between Pezzo, Caglianec and Pirli in zone B. Which plan’s zoning D.g.r. 5928 means (2005 or 2020) is not stated; the seal reads the climb as zone B",
+          "OpenStreetMap protected-area boundaries (Overpass is_in, 2 Dec 2026): Parco Nazionale dello Stelvio along the whole line",
+          "OpenStreetMap ways along the board’s line (67 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 24,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Dogs may come only between 15 July and 15 September, the weeks the Stelvio National Park allows them on signed paths in zone B, and always on a lead","Cattle graze the pastures of Pirli, Case di Viso and the valley in summer: keep your dog on a short lead and give the herds a wide berth","The mule track out of Pezzo climbs steeply through the forest","Short stretches follow or cross the asphalt road to Case di Viso: keep your dog close"],
+      terrainType: "Mule tracks, forest and pasture paths and dirt roads",
+      shadeDescription: "Shaded in the forest on the climb from Pezzo and through the Bosco Sacro; the pastures of the Val di Viso are open.",
+      terrainDescription: "A varied loop at 1,580–1,880 m in the Stelvio National Park above Ponte di Legno, from the village of Pezzo through larch and spruce forest and high pastures to the stone huts of Pirli, the small Laghetto di Viso and the summer hamlet of Case di Viso, then down the other side of the valley among rhododendron bushes, the scursai of the local dialect.",
+      waterDescription: "No drinking water is mapped on the line (OSM). The Arcanello stream runs beside the valley road, and the Ristorante Ercavallo at Case di Viso is open in summer. Carry water for your dog.",
+      dogNotes: "The climb runs through zone B of the Stelvio National Park, inside the Natura 2000 site IT2040044. The site’s rules let dogs into zones A and B only on signed paths from 15 July to 15 September, on a lead, so bring your dog only in those weeks and keep it on a lead the whole way. Ponte di Legno publishes no dog rule of its own; the national rule adds a lead of at most 1.5 m and a muzzle carried in public places.",
+      tips: "Come between 15 July and 15 September, the only weeks the park lets dogs on these paths, and keep your dog on a lead. Start in Pezzo above Ponte di Legno: 8.4 km and 400 m of climb, about 3 h 30 as the consortium gives.",
+      sourceLinks: [
+        { label: "Outdooractive, Case di Viso - Scursai (Walking n.6) (Consorzio Pontedilegno-Tonale)", url: "https://www.outdooractive.com/it/r/803136742" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lombardia, D.g.r. 30 novembre 2016 n. X/5928, Allegato 1: misure di conservazione dei siti Natura 2000 nel Parco Nazionale dello Stelvio (ZPS IT2040044)", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/dgr-5928-2016-adozione-misure-conservazione-9-siti-rete-natura-200-nel-parco-dello-stelvio.pdf" },
+        { label: "Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco (adopted 2020), Tav. Gf: zoning map Passo Gavia – Case di Viso", url: "https://lombardia.stelviopark.it/wp-content/uploads/sites/2/2020/05/PPAD_Tav.Gf_Carta-della-Zonizzazione_10000_Passo-Gavia-Case-di-Viso.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.288513, lng: 10.522651, label: "The centre of Pezzo above Ponte di Legno, the published start" },
+      desc: "A loop from Pezzo above Ponte di Legno, up through the forest and pastures to the huts of Pirli, the Laghetto di Viso and Case di Viso, and back down the other side of the Val di Viso: 8.4 km, 400 m of climb, about 3 h 30."
     }
   };
 

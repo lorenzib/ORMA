@@ -5481,6 +5481,30 @@
       "quote": "Distanza 11,2 km · Durata 3:25 h · Salita 355 m · Discesa 355 m · T1, Media · “Attraversa i villaggi, le campagne, le selve e zone naturalistiche”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T09:00:00.000Z"
+    },
+    "kronplatz-erdpyramiden-platten": {
+      "url": "https://www.outdooractive.com/it/r/17276237",
+      "publisher": "Bruneck Kronplatz Tourismus (the Bruneck tourism association, on Outdooractive)",
+      "name": "Escursione alle Piramidi di terra",
+      "quote": "Distanza 3,2 km · Durata 1:30 h · Salita 152 m · Discesa 152 m · Punto più alto 1.558 m · Facile · Andata e ritorno · Periodo consigliato: gen–dic · “Dopo circa 45 minuti raggiungete una strada asfaltata, seguitela per un breve tratto in salita e arrivati al tornante, prendete il sentiero più stretto che si dirama a destra”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T10:00:00.000Z"
+    },
+    "kronplatz-talbodenweg-gais": {
+      "url": "https://www.outdooractive.com/it/r/810055620",
+      "publisher": "Bruneck Kronplatz Tourismus (the Bruneck tourism association, on Outdooractive)",
+      "name": "Sentiero di fondovalle da Gais a Molini passando per Villa Ottone (Sentieri degli elementi)",
+      "quote": "Distanza 5,9 km · Durata 1:45 h · Salita 150 m · Discesa 132 m · Punto più alto 928 m · Media · Da punto a punto · Periodo consigliato: mag–ott · “Chi desidera esplorare la Valle di Tures, deve seguire il sentiero verso nord, che si snoda inizialmente lungo un conoide alluvionale e poi attraversa un bosco ombreggiato fino a Molini di Tures”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T10:00:00.000Z"
+    },
+    "pontedilegno-case-di-viso-scursai": {
+      "url": "https://www.outdooractive.com/it/r/803136742",
+      "publisher": "Consorzio Pontedilegno-Tonale (the Pontedilegno-Tonale tourist consortium, on Outdooractive)",
+      "name": "Case di Viso - Scursai (Walking n.6)",
+      "quote": "Distanza 8,4 km · Durata 3:30 h · Salita 400 m · Discesa 400 m · Punto più alto 1.881 m · Media · Percorso ad anello · Periodo consigliato: mag–ott · “Percorso variegato, tra boschi, cespugli di rododendro e l’incanto di Case di Viso.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T10:00:00.000Z"
     }
   }
 }

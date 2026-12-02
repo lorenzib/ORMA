@@ -3476,6 +3476,30 @@
         }
       }
     },
+    "kronplatz-erdpyramiden-platten": {
+      "highPoint": 1568,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Bruneck Kronplatz Tourismus, Escursione alle Piramidi di terra (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/17276237",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "kronplatz-escursione-da-antermoia-attraverso-colac-val-a-rina": {
       "highPoint": 1610,
       "recommended": {
@@ -3629,6 +3653,24 @@
         ],
         "likelihood": "possible",
         "highPoint": 1245
+      }
+    },
+    "kronplatz-talbodenweg-gais": {
+      "highPoint": 948,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Bruneck Kronplatz Tourismus, Sentiero di fondovalle da Gais a Molini (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/810055620",
+          "accessedAt": "2026-12-02"
+        }
       }
     },
     "kronplatz-valdaora-di-sopra-goste": {
@@ -7781,6 +7823,24 @@
         ],
         "likelihood": "occasional",
         "highPoint": 507
+      }
+    },
+    "pontedilegno-case-di-viso-scursai": {
+      "highPoint": 1878,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Pontedilegno-Tonale, Case di Viso - Scursai (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/803136742",
+          "accessedAt": "2026-12-02"
+        }
       }
     },
     "prato-piazza": {
