@@ -192,6 +192,16 @@ describe('scouted walks go through RULES.md',()=>{
     expect(noSearch).toEqual(expect.objectContaining({verdict:'held',rule:'photo-check-not-run'}));
   });
 
+  test('Natura 2000 points the EEA service never answered are not an all-clear',()=>{
+    const notes=n2000=>lane.classifyWalk({stage:go,build:clean,roads:quiet,photos:photo,natura2000:n2000}).notes.join(' ');
+    expect(notes({points:12,hits:{},failed:12})).toMatch(/Natura 2000 check not run/);
+    expect(notes({points:12,hits:{},failed:1})).toMatch(/Natura 2000 check not run/);
+    expect(notes({points:12,hits:{},failed:1})).not.toMatch(/no Natura 2000 site/);
+    expect(notes({points:12,hits:{'IT1110080 Val Troncea (layer 0)':3},failed:2}))
+      .toMatch(/IT1110080 Val Troncea.*2 of 12 points not checked/);
+    expect(notes({points:12,hits:{},failed:0})).toMatch(/no Natura 2000 site on the line/);
+  });
+
   test('a tour whose photo search did not run stays unscreened for the next run',()=>{
     const pool={row:8,publisher:'Open Board',region:'piedmont'};
     const rows=lane.parseCandidates(tsv([{publisher:'Open Board',id:21,lat:45.5,lon:7.5},{publisher:'Open Board',id:22,lat:45.5,lon:7.5}]));
