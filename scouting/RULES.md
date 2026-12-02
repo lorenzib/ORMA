@@ -31,10 +31,12 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - Quiet asphalt lanes (OSM `unclassified`, `residential`, `service`) are fine for up to half the walk.
 - A walk with 300 m or more on tertiary or bigger roads is held. Crossings are fine.
 - An all-asphalt walk is held.
+- Held under this rule on 2 Dec 2026: Tegna (Locarno), 300 m on a secondary road; Via del Ceneri (Lugano), lanes 51% of the walk.
 
 ## Grade (T2 rule, 18 Nov)
 - OSM `sac_scale=mountain_hiking` (T2) is allowed. The walk gets a caution line giving the T2 length.
 - T3 or harder (`demanding_mountain_hiking` and above) holds the walk. So does a published grade of T3+ or EE.
+- Iron ladders or chains on the route hold the walk like T3 (Valle del Salto, Locarno, 2 Dec 2026).
 
 ## One way (12 and 16 Nov, 1 Dec)
 - A walk the board publishes one way, with no return given, is sealed there and back on the same path:
@@ -45,6 +47,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - **Bus or train back (owner, 1 Dec 2026):** a one-way walk whose page suggests a bus or train back (the usual Swiss “Ritorno: con l’autobus da …” box) is built there and back on the same path, like any one-way walk. The transport line is information only and is never offered as the route. Size, roads, grade and photo are checked on the whole doubled line.
 - Variants, extensions and two-car returns are held. So is a walk that needs a lift to reach its start, or a lift on the route.
 - So is a walk that ends on a main road.
+- A walk whose start can only be reached by boat is held like a lift start (Caprino and Cantine di Gandria on Lake Lugano, 2 Dec 2026).
 
 ## Variant wording
 - Hold the walk if its page offers a variant of the walk itself. Examples: "variante", "a seconda della variante scelta", an optional ending, "consigliato anche il giro ad anello".

@@ -451,8 +451,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 712 and 710 with the Interlaken and Locarno walks: the Blueme
     // tower, the Iseltwald panorama loop, the Muoschbachweg, the
     // Senggflueweg and the energy places of Arcegno.
-    expect(catalogue).toHaveLength(712);
-    expect(currentSiteTrails(catalogue)).toHaveLength(710);
+    // Then 718 and 716 with the first Lugano walks: the olive path to
+    // Gandria, the old path from Melide to Carona, the path of the senses
+    // at Vico Morcote, the San Grato botanical path, the Sentiero delle
+    // meraviglie at Novaggio and Passeggiare in Capriasca.
+    expect(catalogue).toHaveLength(718);
+    expect(currentSiteTrails(catalogue)).toHaveLength(716);
   });
 
   test('requires the artwork the public trail page needs',()=>{
