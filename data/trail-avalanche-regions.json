@@ -46,6 +46,18 @@
       ],
       "highPoint": 1385
     },
+    "alpbachtal-berglsteiner-see": {
+      "regions": [
+        "AT-07-05"
+      ],
+      "highPoint": 762
+    },
+    "alpbachtal-reintalersee-kramsach": {
+      "regions": [
+        "AT-07-05"
+      ],
+      "highPoint": 597
+    },
     "alpe-siusi": {
       "regions": [
         "IT-32-BZ-18",
@@ -213,6 +225,12 @@
         "IT-34-BL-03"
       ],
       "highPoint": 1279
+    },
+    "biacesa-san-giovanni-bivacco-arcioni": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 845
     },
     "bormio-da-arnoga-al-rifugio-federico": {
       "regions": [
@@ -1184,6 +1202,12 @@
       ],
       "highPoint": 763
     },
+    "ledro-trek-low-pieve-mezzolago": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 851
+    },
     "levico-forte-delle-benne": {
       "regions": [
         "IT-32-TN-10"
@@ -1233,6 +1257,12 @@
         "IT-34-VR-01"
       ],
       "highPoint": 583
+    },
+    "malga-bissina-val-di-fumo": {
+      "regions": [
+        "IT-32-TN-02"
+      ],
+      "highPoint": 1882
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "regions": [
@@ -1339,11 +1369,25 @@
       ],
       "highPoint": 1629
     },
+    "mezzolombardo-giro-dei-ponti": {
+      "regions": [
+        "IT-32-TN-11",
+        "IT-32-TN-15"
+      ],
+      "highPoint": 223
+    },
     "mezzolombardo-val-del-ri": {
       "regions": [
         "IT-32-TN-11"
       ],
       "highPoint": 984
+    },
+    "monterovere-rio-torto": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1255
     },
     "mori-nagia-grom": {
       "regions": [
@@ -2242,6 +2286,12 @@
       ],
       "highPoint": 832
     },
+    "passo-sommo-forte-sommo-alto": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 1581
+    },
     "piancavallo": {
       "regions": [
         "IT-36-PN-01"
@@ -2287,6 +2337,13 @@
         "IT-32-BZ-19"
       ],
       "highPoint": 2298
+    },
+    "pregasina-punta-larici": {
+      "regions": [
+        "IT-25-BS-02",
+        "IT-32-TN-18"
+      ],
+      "highPoint": 860
     },
     "primiero-anello-di-valpiana": {
       "regions": [
@@ -2410,6 +2467,12 @@
       ],
       "highPoint": 298
     },
+    "riva-monte-brione-forti": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 306
+    },
     "rovereto-camminando-nella-pace": {
       "regions": [
         "IT-32-TN-14"
@@ -2430,6 +2493,19 @@
         "IT-32-BZ-18-02"
       ],
       "highPoint": 2426
+    },
+    "seefeld-rundwanderung-gleirschhoehe": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 1094
+    },
+    "seefeld-rundwanderung-um-den-weidachsee": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1170
     },
     "seefeld-wanderung-zur-haemmermoosalm": {
       "regions": [
@@ -2772,6 +2848,12 @@
         "IT-32-TN-17"
       ],
       "highPoint": 1167
+    },
+    "val-genova-nardis-lares": {
+      "regions": [
+        "IT-32-TN-01"
+      ],
+      "highPoint": 1133
     },
     "val-tanaro-monte-galero": {
       "regions": [

@@ -21,6 +21,8 @@
 //   node scripts/merge-train.js                   build and open the train
 //   node scripts/merge-train.js --prs=1720,1725   only these PRs
 //   node scripts/merge-train.js --update=<PR>     rebuild a train on today's main (main moved)
+//   node scripts/merge-train.js --prs=… --resume[=count,checks]   finish a run whose rebuild failed
+//   node scripts/merge-train.js --update=<PR> --resume              the same for a train PR already open
 //   node scripts/merge-train.js --finish=<PR>     after it merged: close riders GitHub left open
 //
 // The build runs in its own worktree (default ~/orma-wt/merge-train). See scouting/BATCH.md.
@@ -36,6 +38,7 @@ const LABEL = 'train';
 const GATE = 'quality-gate';
 const SPEC_RE = /^scouting\/batches\/[^/]+\.js$/;
 const SETTLE_STEPS = 'lines,images,promote,seasons,records,count';
+const REBUILD_STEPS = ['generate', 'count', 'checks'];
 const MARK = /<!--\s*merge-train:\s*([\d,\s]+)-->/;
 const CO_AUTHOR = 'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>';
 
@@ -115,7 +118,9 @@ function ridersOfBody(body) {
 function sh(cwd, command, args, { allowFail = false, input } = {}) {
   const res = spawnSync(command, args, { cwd, encoding: 'utf8', maxBuffer: 1e9, input,
     env: { ...process.env, PATH: `/Library/Developer/CommandLineTools/usr/bin:${process.env.PATH}` } });
-  const output = `${res.stdout || ''}${res.stderr || ''}`;
+  // A child killed by a signal or out of buffer says nothing on stderr: name it.
+  const died = res.status === 0 ? '' : `\n[exit ${res.status}${res.signal ? `, signal ${res.signal}` : ''}${res.error ? `, ${res.error.message}` : ''}]`;
+  const output = `${res.stdout || ''}${res.stderr || ''}${died}`;
   if (res.status !== 0 && !allowFail) throw new Error(`${command} ${args.join(' ')} failed:\n${output.slice(-4000)}`);
   return { ok: res.status === 0, out: (res.stdout || '').trim(), output };
 }
@@ -176,16 +181,35 @@ function buildTrain(riders, { work, log }) {
   }
   if (!aboard.length) return { aboard, left, walks: 0 };
   git('checkout', '-q', '--detach', tip);
+  return { ...rebuild(aboard, { work, log }), left };
+}
+
+// Pages, Italian text and offline maps once for every rider, then the checks.
+// `--resume[=steps]` reruns this on the worktree as a failed run left it.
+function rebuild(aboard, { work, log, steps = REBUILD_STEPS }) {
+  const git = (...args) => sh(work, 'git', args);
   const specs = aboard.map(r => r.spec);
-  log(`[train] rebuilding pages, Italian text and offline maps for ${specs.length} batches, then the checks`);
-  const build = sh(work, process.execPath, ['scripts/board-batch.js', ...specs, '--steps=generate,count,checks'], { allowFail: true });
-  if (!build.ok) throw new Error(`The rebuild or its checks failed; nothing was pushed. The worktree ${work} keeps the state.\n${build.output.slice(-4000)}`);
+  log(`[train] ${steps.join(', ')} for ${specs.length} batches`);
+  const build = sh(work, process.execPath, ['scripts/board-batch.js', ...specs, `--steps=${steps.join(',')}`], { allowFail: true });
+  if (!build.ok) {
+    const resume = `node scripts/merge-train.js --prs=${aboard.map(r => r.number).join(',')} --resume`;
+    throw new Error(`The rebuild or its checks failed; nothing was pushed. The worktree ${work} keeps the state; fix it, then \`${resume}\`.\n${build.output.slice(-4000)}`);
+  }
   git('add', '-A');
   if (!sh(work, 'git', ['diff', '--cached', '--quiet'], { allowFail: true }).ok) {
     git('commit', '-q', '-m', `Merge train: pages, Italian text and offline maps for ${aboard.map(r => `#${r.number}`).join(', ')}\n\n${CO_AUTHOR}`);
   }
   const walks = specs.reduce((n, s) => n + require(path.join(work, s)).walks.length, 0);
-  return { aboard, left, walks, head: git('rev-parse', 'HEAD').out };
+  return { aboard, left: [], walks, head: git('rev-parse', 'HEAD').out };
+}
+
+function resumeTrain(riders, { work, log, steps }) {
+  for (const r of riders) {
+    if (!sh(work, 'git', ['merge-base', '--is-ancestor', r.sha, 'HEAD'], { allowFail: true }).ok) {
+      throw new Error(`#${r.number} (${r.sha.slice(0, 7)}) is not in the worktree's train; run the train again without --resume`);
+    }
+  }
+  return rebuild(riders, { work, log, steps });
 }
 
 // ---------------------------------------------------------------- publishing
@@ -241,6 +265,10 @@ async function main(argv = process.argv.slice(2), { log = console.log } = {}) {
   const work = path.resolve((arg('work') || path.join(os.homedir(), 'orma-wt', 'merge-train')).replace(/^~/, os.homedir()));
   if (arg('finish')) return finish(+arg('finish'), log);
   let only = arg('prs') ? arg('prs').split(',').map(Number) : null;
+  const resume = argv.find(a => a === '--resume' || a.startsWith('--resume='));
+  if (resume && !only && !arg('update')) throw new Error('--resume needs the riders: --prs=<n,n>, or --update=<PR> to finish that train');
+  const steps = resume && resume.includes('=') ? resume.split('=')[1].split(',') : REBUILD_STEPS;
+  if (steps.some(x => !REBUILD_STEPS.includes(x))) throw new Error(`--resume takes ${REBUILD_STEPS.join(', ')}`);
   let number = null;
   let branch = `merge-train/${new Date().toISOString().slice(0, 16).replace(/[-:]/g, '').replace('T', '-')}`;
   if (arg('update')) {
@@ -254,7 +282,7 @@ async function main(argv = process.argv.slice(2), { log = console.log } = {}) {
   for (const r of riders) log(`[train] ready  #${r.number} ${r.title} (${r.spec})`);
   for (const w of waiting) log(`[train] waits  #${w.number} ${w.title || ''}: ${w.reason}`);
   if (argv.includes('--dry-run') || !riders.length) { if (!riders.length) log('[train] nobody is ready to ride'); return 0; }
-  const train = { ...buildTrain(riders, { work, log }), work };
+  const train = { ...(resume ? resumeTrain(riders, { work, log, steps }) : buildTrain(riders, { work, log })), work };
   if (!train.aboard.length) { log('[train] no rider could be stacked; nothing pushed'); return 1; }
   publish(train, { branch, number, waiting, log });
   return 0;
@@ -264,4 +292,4 @@ if (require.main === module) {
   main().then(code => { process.exitCode = code; }).catch(error => { console.error(`[train] ${error.message}`); process.exitCode = 1; });
 }
 
-module.exports = { batchSpecOf, gateOf, pickRiders, trainTitle, trainBody, ridersOfBody, SETTLE_STEPS, main };
+module.exports = { batchSpecOf, gateOf, pickRiders, trainTitle, trainBody, ridersOfBody, sh, SETTLE_STEPS, REBUILD_STEPS, main };

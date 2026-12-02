@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "trailId": "biacesa-san-giovanni-bivacco-arcioni",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.7,
+    "ascentM": 553,
+    "highestPointM": 845,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 45.86563,
+    "lng": 10.806843,
+    "label": "The car park by the sports field in Biacesa, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8650929,
+      "lng": 10.8082919,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8658626,
+      "lng": 10.8072165,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8655903,
+      "lng": 10.8055342,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8665351,
+      "lng": 10.8068014,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8651582,
+      "lng": 10.8054686,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8658449,
+      "lng": 10.8047246,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8666516,
+      "lng": 10.8096083,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8669793,
+      "lng": 10.8113649,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8659671,
+      "lng": 10.8123793,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.86982,
+      "lng": 10.8201233,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "A steep climb all the way, as Garda Trentino warns: 553 m in about 2.4 km on a farm road that narrows as it climbs.",
+    "About 0.9 km of the farm road is mountain path (T2) by OSM: stony, sure footing needed.",
+    "No water after the village: carry enough for your dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "San Giovanni and the Bivacco Arcioni above Biacesa": "San Giovanni e il Bivacco Arcioni sopra Biacesa",
+    "The car park by the sports field in Biacesa, the published start": "Il parcheggio al campo sportivo di Biacesa, la partenza ufficiale",
+    "A steep climb all the way, as Garda Trentino warns: 553 m in about 2.4 km on a farm road that narrows as it climbs.": "Salita ripida per tutto il percorso, come avverte Garda Trentino: 553 m in circa 2,4 km su una strada poderale che si stringe salendo.",
+    "About 0.9 km of the farm road is mountain path (T2) by OSM: stony, sure footing needed.": "Circa 0,9 km della strada poderale sono sentiero di montagna (T2) secondo OSM: sassoso, serve passo sicuro.",
+    "No water after the village: carry enough for your dog.": "Dopo il paese non c’è acqua: portane abbastanza per il cane."
+  }
+}

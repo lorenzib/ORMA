@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "surselva-vella-triel",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 368,
+    "highestPointM": 1617,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 9
+  },
+  "trailhead": {
+    "lat": 46.717509,
+    "lng": 9.173084,
+    "label": "The post office bus stop in Vella, Val Lumnezia, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The board grades the walk T2 and about 650 m is mapped as a mountain path, in the woods and down the pastures: wear proper shoes and take it slowly with your dog.",
+    "Marmots live on the alpine meadow below Triel: keep your dog on a lead there and do not let it dig or chase.",
+    "Cows graze the pastures between Triel and Trutg in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Vella to Triel loop": "Anello da Vella a Triel",
+    "The post office bus stop in Vella, Val Lumnezia, the published start": "La fermata dell’autopostale presso l’ufficio postale di Vella, in Val Lumnezia, la partenza ufficiale",
+    "The board grades the walk T2 and about 650 m is mapped as a mountain path, in the woods and down the pastures: wear proper shoes and take it slowly with your dog.": "Il portale classifica il percorso T2 e circa 650 m sono segnati come sentiero di montagna, nel bosco e giù per i pascoli: porta scarpe adatte e procedi con calma con il cane.",
+    "Marmots live on the alpine meadow below Triel: keep your dog on a lead there and do not let it dig or chase.": "Sul prato alpino sotto Triel vivono le marmotte: lì tieni il cane al guinzaglio e non lasciarlo scavare o inseguire.",
+    "Cows graze the pastures between Triel and Trutg in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli tra Triel e Trutg pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma."
+  }
+}
