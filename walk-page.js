@@ -17,6 +17,15 @@
   // maths; this file owns geolocation, the map trace, the draft snapshot
   // and the hand-off into the journal.
 
+  // In the app the screen stays on by itself (app-device.js). What still stops
+  // a recording there is leaving ORMA, so the note under the buttons says that.
+  (function(){
+    var note = document.getElementById('wrNote');
+    if(!note || !document.documentElement.classList.contains('orma-app')) return;
+    note.removeAttribute('data-i18n');
+    note.textContent = tx('The screen stays on while you record. Keep ORMA open: if you lock the phone or switch apps, your walk isn’t followed until you come back.');
+  })();
+
   var recorder = window.DoloPawsWalkRecorder.createRecorder();
   var uid = null;
   // No account yet: the walk is recorded and kept on this phone, and an

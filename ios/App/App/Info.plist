@@ -24,6 +24,8 @@
 	<string>$(CURRENT_PROJECT_VERSION)</string>
 	<key>NSHealthShareUsageDescription</key>
 	<string>ORMA reads your walks and hikes, and their GPS routes, so you can add one to your walk journal. ORMA never writes to Health.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>ORMA uses your location while the app is open: to show where you are on the map, to record a walk you start, and to guide you back if you leave the route.</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>
@@ -51,7 +53,7 @@
 	<string>Main</string>
 	<key>UIRequiredDeviceCapabilities</key>
 	<array>
-		<string>armv7</string>
+		<string>arm64</string>
 	</array>
 	<key>UISupportedInterfaceOrientations</key>
 	<array>

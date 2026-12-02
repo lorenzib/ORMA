@@ -1,0 +1,3 @@
+/* Italian for the questions iOS asks on ORMA's behalf (English: Info.plist). */
+"NSLocationWhenInUseUsageDescription" = "ORMA usa la tua posizione mentre l’app è aperta: per mostrarti dove sei sulla mappa, per registrare una camminata che avvii e per riportarti sul percorso se te ne allontani.";
+"NSHealthShareUsageDescription" = "ORMA legge le tue camminate ed escursioni, con i loro percorsi GPS, così puoi aggiungerne una al tuo diario. ORMA non scrive mai in Salute.";
