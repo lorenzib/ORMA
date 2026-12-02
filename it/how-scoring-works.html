@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261126-3">
+<link rel="stylesheet" href="/styles.css?v=20261201-13">
 <style>
   .sc-inline-score{width:100%;max-width:none;margin:16px 0 20px;padding:13px 15px;border:1px solid #DED8CA;border-radius:15px;background:#F8F5EC;display:grid;grid-template-columns:auto minmax(220px,1fr);column-gap:20px;align-items:center;}
   .sc-inline-score>span{grid-column:1;display:block;font:700 10px/1.2 'Inter',sans-serif;text-transform:uppercase;letter-spacing:.08em;color:#5F665E;}
@@ -28,9 +28,8 @@
   .sc-score-option{appearance:none;cursor:pointer;border:1px solid transparent;border-radius:999px;padding:7px 11px;font:700 10.5px/1 'Inter',sans-serif;transition:transform .15s,box-shadow .15s;}
   .sc-score-option:hover,.sc-score-option:focus-visible{transform:translateY(-1px);outline:none;box-shadow:0 4px 12px rgba(34,49,42,.15);}
   .sc-score-option[aria-pressed="true"]{box-shadow:0 0 0 2px #22312A;}
-  .sc-score-option--low{color:#2C5C34;background:#DCEBDD;}
-  .sc-score-option--moderate{color:#8A5A16;background:#F5E4C6;}
-  .sc-score-option--caution{color:#9C3A25;background:#F3D9D2;}
+  /* The trail level is grey everywhere: colour belongs to the dog's match. */
+  .sc-score-option--low,.sc-score-option--moderate,.sc-score-option--caution{color:#2B3A2E;background:#2B3A2E14;}
   .sc-js .sc-score-primer{display:none;}
   .sc-band-chip{justify-self:start;border-radius:999px;padding:6px 10px;font:700 10.5px/1 'Inter',sans-serif;white-space:nowrap;}
   .sc-band-chip--great{color:#2C5C34;background:#DCEBDD;}
@@ -143,15 +142,15 @@
   }
 </style>
 </head>
-<body>
+<body data-dog-banner="off">
 
 <div class="topnav">
   <a class="brand" href="/it/"><img src="/logo.svg?v=5" alt="">ORMA</a><span class="topnav-page" data-i18n="account.footer.scoring">Come funziona il punteggio</span>
   <div class="links">
     <a href="/it/browse-trails.html" data-i18n="account.nav.browse">Sentieri</a>
     <a href="/collections.html" data-i18n="account.nav.collections">Raccolte</a>
-    <a href="/it/safety-guide.html" data-i18n="account.nav.safety">Guide di sicurezza</a>
-    <a href="/journal.html" data-i18n="account.nav.journal">Il mio diario delle passeggiate</a>
+    <a href="/it/safety-guide.html" data-i18n="account.nav.safety">Sicurezza del cane</a>
+    <a href="/journal.html" data-i18n="account.nav.journal">Le mie passeggiate</a>
     <button id="accountBtn" class="account-btn" data-i18n="nav.login">Accedi</button>
   </div>
 </div>
@@ -170,12 +169,12 @@
       <p>Ogni sentiero porta con sé due giudizi separati, e non li mescoliamo mai.</p>
       <div class="sc-cards">
         <div class="sc-card">
-          <h4>Classificazione · la montagna</h4>
-          <p>Terreno, esposizione, pericoli. Uguale per tutti i cani.</p>
+          <h4>Livello del percorso · la montagna</h4>
+          <p>Pendenza, fondo difficile e salti. Uguale per tutti i cani.</p>
           <div class="sc-pills">
-            <span class="sc-pill" style="color:#2C5C34;background:#2C5C341f;">Basso rischio</span>
-            <span class="sc-pill" style="color:#8A5A16;background:#8A5A161f;">Rischio moderato</span>
-            <span class="sc-pill" style="color:#9C3A25;background:#9C3A251f;">Rischio più alto</span>
+            <span class="sc-pill" style="color:#2B3A2E;background:#2B3A2E14;">Facile</span>
+            <span class="sc-pill" style="color:#2B3A2E;background:#2B3A2E14;">Moderato</span>
+            <span class="sc-pill" style="color:#2B3A2E;background:#2B3A2E14;">Impegnativo</span>
           </div>
         </div>
         <div class="sc-card">
@@ -191,16 +190,17 @@
       </div>
 
       <h3>Passo 1 · Valutiamo il sentiero</h3>
-      <p>Prima descriviamo la montagna, senza ancora considerare nessun cane. È questo che diventa la classificazione del sentiero, ed è identica per un chihuahua e per un husky.</p>
+      <p>Prima descriviamo la montagna, senza ancora considerare nessun cane. È questo che diventa il livello del percorso, ed è identico per un chihuahua e per un husky.</p>
       <div class="sc-inline-score" data-score-card>
-        <span>Classificazione del sentiero</span>
-        <div class="sc-score-options" aria-label="Possibili classificazioni del sentiero">
-          <button type="button" class="sc-score-option sc-score-option--low" data-score-option data-explanation="Rischio oggettivo più basso, con meno fattori impegnativi legati a terreno, esposizione o pericoli." aria-pressed="false">Basso rischio</button>
-          <button type="button" class="sc-score-option sc-score-option--moderate" data-score-option data-explanation="Alcuni fattori di terreno, esposizione o pericolo richiedono più preparazione e attenzione." aria-pressed="false">Rischio moderato</button>
-          <button type="button" class="sc-score-option sc-score-option--caution" data-score-option data-explanation="Sono presenti rischi importanti. Controlla con attenzione i dati del sentiero prima di decidere." aria-pressed="false">Rischio più alto</button>
+        <span>Livello del percorso</span>
+        <div class="sc-score-options" aria-label="Possibili livelli del percorso">
+          <button type="button" class="sc-score-option sc-score-option--low" data-score-option data-explanation="Dolce per tutto il percorso: il tratto più ripido su 300 m resta sotto il 10%, senza fondo difficile e senza salti accanto al sentiero." aria-pressed="false">Facile</button>
+          <button type="button" class="sc-score-option sc-score-option--moderate" data-score-option data-explanation="Tratti più ripidi (dal 10%), oppure un po’ di fondo difficile su un percorso altrimenti dolce, ma senza salti accanto al sentiero." aria-pressed="false">Moderato</button>
+          <button type="button" class="sc-score-option sc-score-option--caution" data-score-option data-explanation="Salti accanto al sentiero, un tratto molto ripido (25% o più su 300 m), oppure fondo difficile come ghiaioni, gradini di roccia o catene su un percorso anche ripido." aria-pressed="false">Impegnativo</button>
         </div>
-        <p class="scoring-card-copy" data-score-explanation aria-live="polite">Scegli una classificazione per scoprirne il significato.</p>
+        <p class="scoring-card-copy" data-score-explanation aria-live="polite">Scegli un livello per scoprirne il significato.</p>
       </div>
+      <p>Distanza e dislivello non fanno parte del livello del percorso: dipendono dal cane, quindi la compatibilità li confronta con il tuo. Strade, bestiame, folla e bici riguardano la giornata più che il terreno, quindi compaiono come note di attenzione su ogni sentiero.</p>
       <figure class="sc-terrain-figure">
         <img src="/images/editorial/scoring-step-trail.jpg?v=20260821-1" alt="Un sentiero roccioso nel bosco che scende tra le Dolomiti" loading="lazy">
         <div class="sc-cards">
@@ -347,7 +347,7 @@
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">Prendersi cura del cane</div>
+      <div class="hp-footer-h">Sicurezza del cane</div>
       <div class="hp-footer-links">
         <a href="/it/guides/heat-overheating.html">Il caldo e il tuo cane</a>
         <a href="/it/guides/paw-protection.html">Proteggere le zampe</a>
@@ -356,9 +356,9 @@
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">Le tue passeggiate</div>
+      <div class="hp-footer-h">Le mie passeggiate</div>
       <div class="hp-footer-links">
-        <a href="/journal.html">Il mio diario delle passeggiate</a>
+        <a href="/journal.html">Le mie passeggiate</a>
         <a href="/saved.html">Sentieri salvati</a>
         <a href="/downloads.html">Sentieri scaricati</a>
         <a href="/walk.html">Registra una passeggiata</a>
@@ -387,10 +387,10 @@
   </div>
 </footer>
 
-<script src="/mobile-nav.js?v=20261030-1"></script>
+<script src="/mobile-nav.js?v=20261202-70"></script>
 <script src="/i18n.js"></script>
 <script type="module" src="/firebase-init.js"></script>
-<script src="/auth-ui.js?v=20261030-1" defer></script>
+<script src="/auth-ui.js?v=20261201-53" defer></script>
 <script src="/guide-navigation.js?v=20260815-3"></script>
 <script>
 document.documentElement.classList.add('sc-js');
@@ -495,12 +495,13 @@ document.documentElement.classList.add('sc-js');
 })();
 
 
-/* A trail rating linked from elsewhere (#rating-low-risk, #rating-moderate,
-   #rating-caution) opens here already explained: that rating is pressed in
-   the trail-rating picker of each language, and the visible one is brought
-   into view. */
+/* A trail level linked from elsewhere (#level-easy, #level-moderate,
+   #level-demanding; the old #rating-* links still work) opens here already
+   explained: that level is pressed in the picker of each language, and the
+   visible one is brought into view. */
 (function(){
-  var RATINGS = { 'rating-low-risk':'low', 'rating-moderate':'moderate', 'rating-caution':'caution' };
+  var RATINGS = { 'level-easy':'low', 'level-moderate':'moderate', 'level-demanding':'caution',
+    'rating-low-risk':'low', 'rating-moderate':'moderate', 'rating-caution':'caution' };
   function showRating(){
     var level = RATINGS[(location.hash || '').slice(1)];
     if(!level) return;

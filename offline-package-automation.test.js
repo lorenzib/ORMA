@@ -92,7 +92,7 @@ describe('the offline-package workflow runs without anyone remembering (OFF-07)'
     expect(runText).toContain('gh pr merge "$pr" --auto --squash');
     expect(runText).toContain('gh workflow run validate.yml --ref main');
     expect(runText).toContain('gh workflow run deploy-pages.yml --ref main');
-    expect(workflow.permissions).toEqual({ contents:'write', 'pull-requests':'write', actions:'write' });
+    expect(workflow.permissions).toEqual({ contents:'write', 'pull-requests':'write', actions:'write', issues:'write' });
   });
 });
 
@@ -150,7 +150,8 @@ describe('the publish step, run against a scratch repository', () => {
       'echo "$*" >> "$GH_LOG"',
       'case "$1 $2" in',
       '  "pr list") echo "$OPEN_PR" ;;',
-      '  "pr create") echo "https://github.com/lorenzib/ORMA/pull/77" ;;',
+      '  "pr create") echo "$GH_TOKEN" > "$GH_LOG.token"; if [ -n "$REFUSE_PR" ]; then echo "pull request create failed: GraphQL: GitHub Actions is not permitted to create or approve pull requests (createPullRequest)" >&2; exit 1; fi; echo "https://github.com/lorenzib/ORMA/pull/77" ;;',
+      '  "issue list") echo "$OPEN_ISSUE" ;;',
       '  "pr view") case "$*" in *mergeStateStatus*) echo "MERGED CLEAN" ;; *headRefOid*) echo abc ;; *) echo MERGED ;; esac ;;',
       'esac',
     ].join('\n'), { mode:0o755 });
@@ -174,6 +175,8 @@ describe('the publish step, run against a scratch repository', () => {
     git(work, 'commit', '--quiet', '-m', 'main');
     git(work, 'push', '--quiet', 'origin', 'HEAD:main');
     fs.writeFileSync(path.join(work, 'changes.log'), '[stale] osm-2: no package\n');
+    fs.mkdirSync(path.join(work, 'scripts'));
+    fs.copyFileSync(path.join(root, 'scripts', 'open-bot-pr.sh'), path.join(work, 'scripts', 'open-bot-pr.sh'));
     return { dir, origin, work, log:path.join(dir, 'gh.log'), bin:fakeGh(dir) };
   }
 
@@ -183,15 +186,16 @@ describe('the publish step, run against a scratch repository', () => {
     fs.writeFileSync(path.join(work, 'offline-packages.js'), 'v2\n');
   }
 
-  function run(repo, openPr = ''){
+  function run(repo, openPr = '', extraEnv = {}){
     const result = spawnSync('bash', ['-c', `sleep(){ :; }\n${publish}`], {
       cwd:repo.work,
       encoding:'utf8',
-      env:{ ...process.env, PATH:`${repo.bin}:${process.env.PATH}`, GH_LOG:repo.log, OPEN_PR:openPr, GITHUB_REPOSITORY:'lorenzib/ORMA' },
+      env:{ ...process.env, PATH:`${repo.bin}:${process.env.PATH}`, GH_LOG:repo.log, OPEN_PR:openPr, GITHUB_REPOSITORY:'lorenzib/ORMA', ...extraEnv },
     });
     const calls = fs.existsSync(repo.log) ? fs.readFileSync(repo.log, 'utf8').trim().split('\n') : [];
     const pushed = spawnSync('git', ['rev-parse', '--verify', '--quiet', 'refs/heads/orma-bot/offline-packages'], { cwd:repo.origin }).status === 0;
-    return { status:result.status, out:result.stdout + result.stderr, calls, pushed };
+    const prToken = fs.existsSync(`${repo.log}.token`) ? fs.readFileSync(`${repo.log}.token`, 'utf8').trim() : null;
+    return { status:result.status, out:result.stdout + result.stderr, calls, pushed, prToken };
   }
 
   test('nothing to build and no open package PR: it does nothing', () => {
@@ -239,6 +243,58 @@ describe('the publish step, run against a scratch repository', () => {
       .toEqual(['offline-packages.js', 'offline/packages/osm-2/manifest.json']);
     expect(result.calls.some(call => call.startsWith('pr create --base main --head orma-bot/offline-packages'))).toBe(true);
     expect(result.calls.some(call => call.startsWith('pr close'))).toBe(false);
+    expect(result.calls).toContain('workflow run deploy-pages.yml --ref main');
+  });
+
+  // The repository keeps "Allow GitHub Actions to create and approve pull
+  // requests" off, so the bot cannot open its PR. That is not a failed run:
+  // the branch is pushed and one reminder issue says how to open it by hand.
+  test('GitHub refuses the bot its PR: the branch waits, one reminder issue, a green run', () => {
+    const repo = scratch();
+    addPackage(repo.work);
+    const result = run(repo, '', { REFUSE_PR:'1' });
+    expect(result.status).toBe(0);
+    expect(result.pushed).toBe(true);
+    expect(result.calls.some(call => call.startsWith('issue create --title Open the pull request for orma-bot/offline-packages'))).toBe(true);
+    expect(result.calls.some(call => call.startsWith('pr merge'))).toBe(false);
+    expect(result.calls).not.toContain('workflow run deploy-pages.yml --ref main');
+  });
+
+  // With the ORMA_PR_TOKEN secret the bot opens its own PR with that token,
+  // and every other call keeps the workflow token.
+  test('with ORMA_PR_TOKEN: the PR is opened with that token, merges and deploys', () => {
+    const repo = scratch();
+    addPackage(repo.work);
+    const result = run(repo, '', { GH_TOKEN:'workflow-token', PR_TOKEN:'pr-token' });
+    expect(result.status).toBe(0);
+    expect(result.prToken).toBe('pr-token');
+    expect(result.calls.some(call => call.startsWith('issue create'))).toBe(false);
+    expect(result.calls).toContain('workflow run deploy-pages.yml --ref main');
+  });
+
+  test('without ORMA_PR_TOKEN: the PR is tried with the workflow token', () => {
+    const repo = scratch();
+    addPackage(repo.work);
+    const result = run(repo, '', { GH_TOKEN:'workflow-token', PR_TOKEN:'' });
+    expect(result.status).toBe(0);
+    expect(result.prToken).toBe('workflow-token');
+  });
+
+  test('a reminder is already open: it does not open a second one', () => {
+    const repo = scratch();
+    addPackage(repo.work);
+    const result = run(repo, '', { REFUSE_PR:'1', OPEN_ISSUE:'1700' });
+    expect(result.status).toBe(0);
+    expect(result.calls.some(call => call.startsWith('issue create'))).toBe(false);
+  });
+
+  test('the PR was opened by hand: it closes the reminder and carries on', () => {
+    const repo = scratch();
+    addPackage(repo.work);
+    const result = run(repo, '1701', { OPEN_ISSUE:'1700' });
+    expect(result.status).toBe(0);
+    expect(result.calls.some(call => call.startsWith('issue close 1700'))).toBe(true);
+    expect(result.calls.some(call => call.startsWith('pr edit 1701'))).toBe(true);
     expect(result.calls).toContain('workflow run deploy-pages.yml --ref main');
   });
 

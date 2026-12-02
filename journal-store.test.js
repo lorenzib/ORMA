@@ -148,3 +148,41 @@ describe('JOURNAL-02 account journal store', () => {
     }
   });
 });
+
+// Audit finding 12: a guest records first, signs up after.
+describe('a guest walk moves into the account that signs in', () => {
+  function memoryStorage(seed = {}){
+    const data = { ...seed };
+    return {
+      data,
+      getItem: key => (key in data ? data[key] : null),
+      setItem: (key, value) => { data[key] = String(value); },
+      removeItem: key => { delete data[key]; },
+    };
+  }
+
+  test('the guest walk joins the journal once, newest first', () => {
+    const guestWalk = recordedWalk();
+    const older = { ...recordedWalk(), id: store.newId(T0 - 1), date: '2020-01-01' };
+    const storage = memoryStorage({
+      'dolopaws-journal-guest': JSON.stringify([guestWalk]),
+      'dolopaws-journal-u1': JSON.stringify([older]),
+      'dolopaws-walk-draft-guest': '{"points":[1]}',
+    });
+    expect(store.adoptGuestWalks(storage, 'u1')).toBe(1);
+    const own = JSON.parse(storage.getItem('dolopaws-journal-u1'));
+    expect(own.map(e => e.id)).toEqual([guestWalk.id, older.id]);
+    expect(storage.getItem('dolopaws-journal-guest')).toBeNull();
+    expect(storage.getItem('dolopaws-walk-draft-guest')).toBeNull();
+    expect(storage.getItem('dolopaws-walk-draft-u1')).toBe('{"points":[1]}');
+    // Running again moves nothing twice.
+    expect(store.adoptGuestWalks(storage, 'u1')).toBe(0);
+  });
+
+  test('a guest never adopts into the guest journal itself', () => {
+    const storage = memoryStorage({ 'dolopaws-journal-guest': JSON.stringify([recordedWalk()]) });
+    expect(store.adoptGuestWalks(storage, store.GUEST_ID)).toBe(0);
+    expect(store.adoptGuestWalks(storage, '')).toBe(0);
+    expect(storage.getItem('dolopaws-journal-guest')).not.toBeNull();
+  });
+});

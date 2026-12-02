@@ -18,18 +18,25 @@
 
 // The owner's scope on 30 Nov 2026: the northern Italian Alps and the French
 // Alps. Dolomites first, as the lane has always been.
-const LANE_REGIONS=Object.freeze(['dolomites','friuli','trentino','lombardy','veneto','piedmont','liguria','aosta',
-  'savoy','isere','hautes-alpes','french-alps']);
+// These are region ids from data/regions-manifest.json, so a row's region names
+// the region file its walks would go into. Trentino walks go into dolomites,
+// lombardy and veneto; Isère and Hautes-Alpes walks go into savoy and frenchalps.
+const LANE_REGIONS=Object.freeze(['dolomites','friuli','lombardy','veneto','piedmont','liguria','aosta','savoy','frenchalps']);
+
+// "French Alps", "french-alps" and "frenchalps" are one region: the queue is
+// written by hand, and a spelling must never quietly put a pool out of scope.
+function regionKey(region){return String(region||'').toLowerCase().replace(/[^a-z]/g,'');}
 const REGION_ORDER=Object.freeze(['dolomites','friuli']);
 
 // Tours screened per run. Each one is one Outdooractive page, one dry line
 // build against Overpass and, if it survives, a Commons photo search paced at
-// 5 s. Twelve keeps a run well under an hour and polite to every host.
+// 5 s. A run of 12 took 40-48 minutes; the owner raised the default to the
+// cap of 25 on 1 Dec 2026, about 90-100 minutes and still polite to every host.
 // Holds that say a check did not run, not that the walk broke a rule: the
 // tour stays unscreened so a later run tries it again.
 const RETRY_RULES=new Set(['photo-check-not-run','not-screened']);
 
-const DEFAULT_PER_RUN=12;
+const DEFAULT_PER_RUN=25;
 const MAX_PER_RUN=25;
 
 const OPEN_LICENCES=/^(cc[ -]?by(-sa)?([ -]\d(\.\d)?)?|cc0|public domain|pd)/i;
@@ -50,7 +57,7 @@ function parseQueue(markdown){
     if(/^#+\s/.test(line))inClaims=/claimed by laptop/i.test(line);
     if(/^\|\s*\d+\s*\|/.test(line)){
       const [n,publisher,region,box,notes,status]=cells(line);
-      rows.push({row:Number(n),publisher,region:String(region||'').toLowerCase(),box:box||'',notes:notes||'',status:status||''});
+      rows.push({row:Number(n),publisher,region:regionKey(region),box:box||'',notes:notes||'',status:status||''});
     }else if(inClaims&&/^\s*-\s+/.test(line)){
       const head=line.replace(/^\s*-\s+/,'').split(':')[0];
       for(const name of head.split(','))claimedPublishers.push(name.replace(/\([^)]*\)/g,'').trim());
@@ -77,7 +84,7 @@ function unavailableBecause(row,claimedPublishers=[],regions=LANE_REGIONS){
   if(!ours&&/claim|screening|laptop/.test(status))return `status: ${row.status}`;
   const claimed=claimedPublishers.map(normal);
   if(claimed.some(name=>name&&(name===normal(row.publisher)||normal(row.publisher).startsWith(name))))return 'claimed by a laptop session';
-  if(!regions.includes(row.region))return `region ${row.region||'blank'} is outside the lane's scope`;
+  if(!regions.map(regionKey).includes(regionKey(row.region)))return `region ${row.region||'blank'} is outside the lane's scope`;
   return null;
 }
 
@@ -196,10 +203,15 @@ function classifyWalk(input){
   // A check that did not run must never read as a clear result: the EEA
   // service is slow and sometimes down, and "no site" would wave a walk
   // through the dog rule that a Natura 2000 site can impose.
-  const sites=natura2000?Object.keys(natura2000.hits||{}):null;
+  // Points the EEA service never answered are unchecked: with no site found
+  // they make the whole check "not run", never an all-clear.
+  const failed=Number(natura2000?.failed)||0;
+  const found=natura2000?Object.keys(natura2000.hits||{}):[];
+  const sites=natura2000&&(found.length||!failed)?found:null;
   checks.natura2000=sites;
+  const partial=failed&&sites?` (${failed} of ${natura2000.points} points not checked)`:'';
   notes.push(sites===null?'Natura 2000 check not run: look up the sites on the line and their dog measures'
-    :sites.length?`Natura 2000: ${sites.join('; ')}: read the site's dog measures`:'no Natura 2000 site on the line');
+    :sites.length?`Natura 2000: ${sites.join('; ')}: read the site's dog measures${partial}`:'no Natura 2000 site on the line');
   notes.push('dog rule to check: commune police/animal regulation and park rules, each with a source');
   if(stage.oneway)notes.push('one way: seal as there and back, with a measured DIN time');
   // No photo search is not "no photo": the walk is retried by the next run
@@ -259,5 +271,5 @@ function nextState(previous,slice,screening,options={}){
     exhaustedPools:[...new Set([...(previous?.exhaustedPools||[]),...slice.exhausted])],recentRuns:runs,publicMutationAllowed:false};
 }
 
-module.exports={LANE_REGIONS,DEFAULT_PER_RUN,MAX_PER_RUN,parseQueue,unavailableBecause,availablePools,parseCandidates,parseBox,inBox,dedupePublishers,sameWalk,
+module.exports={LANE_REGIONS,regionKey,DEFAULT_PER_RUN,MAX_PER_RUN,parseQueue,unavailableBecause,availablePools,parseCandidates,parseBox,inBox,dedupePublishers,sameWalk,
   nextSlice,withinPublishedSize,classifyWalk,collectScreening,nextState,boardCandidate};

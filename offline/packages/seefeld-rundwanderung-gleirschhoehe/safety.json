@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-rundwanderung-gleirschhoehe",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.7,
+    "ascentM": 210,
+    "highestPointM": 1094,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 78
+  },
+  "trailhead": {
+    "lat": 47.385893,
+    "lng": 11.26635,
+    "label": "Naturpark information centre at car park P2, Scharnitz (964 m)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The short climb to the Gleirschhöhe is a marked mountain path (T2), and the lookout is above a steep drop: keep your dog on a short lead there.",
+    "The first 500 m and parts of the return follow the quiet asphalt Hinterautalstraße, shared with cyclists and the odd vehicle: keep your dog close.",
+    "The Isarsteig is a narrow path above the river: keep your dog on the path.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Over the Gleirschhöhe from Scharnitz": "Giro della Gleirschhöhe da Scharnitz",
+    "Naturpark information centre at car park P2, Scharnitz (964 m)": "Centro visite del parco naturale al parcheggio P2, Scharnitz (964 m)",
+    "The short climb to the Gleirschhöhe is a marked mountain path (T2), and the lookout is above a steep drop: keep your dog on a short lead there.": "La breve salita alla Gleirschhöhe è un sentiero di montagna segnato (T2) e il belvedere è sopra un salto ripido: tieni il cane al guinzaglio corto.",
+    "The first 500 m and parts of the return follow the quiet asphalt Hinterautalstraße, shared with cyclists and the odd vehicle: keep your dog close.": "I primi 500 m e parte del ritorno seguono la tranquilla Hinterautalstraße asfaltata, percorsa da ciclisti e da qualche veicolo: tieni il cane vicino.",
+    "The Isarsteig is a narrow path above the river: keep your dog on the path.": "L’Isarsteig è uno stretto sentiero sopra il fiume: tieni il cane sul sentiero."
+  }
+}

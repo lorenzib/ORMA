@@ -1061,6 +1061,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "laghi-ameno-anello-azzurro": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "laghi-mergozzo-montorfano": {
+      "hours": 4.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "lago-braies": {
       "hours": 1,
       "noSunShare": 0.27,
@@ -1171,6 +1181,31 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "liguria-beactive-antola-casa-del-romano": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-beactive-biassa-monesteroli": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-beactive-montenero-riomaggiore": {
+      "hours": 4.8,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "liguria-beactive-sestri-punta-manara": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "liguria-beactive-velva-monte-alpe": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-beigua-foresta-deiva": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -1191,9 +1226,34 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-cinque-terre-manarola-marvede": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-cinque-terre-telegrafo-cigoletta": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-finale-balcone-sul-mare": {
+      "hours": 8.6,
+      "noSunShare": 0,
+      "points": 11
+    },
     "liguria-genova-righi-trensasco": {
       "hours": 7.5,
       "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-masone-forte-geremia": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-portofino-vetta-paraggi-loop": {
+      "hours": 6.7,
+      "noSunShare": 0.05,
       "points": 20
     },
     "lombardia-bergamo-colle-maresana": {
@@ -1288,6 +1348,11 @@
     },
     "meran-sull-alta-via-di-merano-ovest-ai-masi-storici-del-monte-sole": {
       "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "monferrato-rocchetta-tanaro-parco": {
+      "hours": 7.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -2196,6 +2261,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "piedmont-san-mauro-superga": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "hours": 2.2,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "hours": 0.4,
+      "noSunShare": 0.6,
+      "points": 20
+    },
     "prato-piazza": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -2611,6 +2691,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "val-borbera-monte-giarolo": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "val-tanaro-monte-galero": {
       "hours": 4.2,
       "noSunShare": 0.25,
@@ -2844,6 +2929,11 @@
     "valle-pesio-giro-delle-borgate": {
       "hours": 5.4,
       "noSunShare": 0,
+      "points": 20
+    },
+    "valle-po-alpetto-bule-loop": {
+      "hours": 4.9,
+      "noSunShare": 0.05,
       "points": 20
     },
     "valley-view": {
@@ -3111,6 +3201,16 @@
       "noSunShare": 0.64,
       "points": 11
     },
+    "winter-carezza-passeggiata-elisabetta": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "winter-maranza-valle-altafossa": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "winter-pozza-canto-acqua": {
       "hours": 5.1,
       "noSunShare": 0,
@@ -3134,6 +3234,21 @@
     "zoldo-rifugio-bosconero": {
       "hours": 3.7,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "hours": 6.4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "hours": 7.6,
+      "noSunShare": 0,
       "points": 20
     }
   }

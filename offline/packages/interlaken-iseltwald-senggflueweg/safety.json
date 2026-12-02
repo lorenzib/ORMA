@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "interlaken-iseltwald-senggflueweg",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.7,
+    "ascentM": 170,
+    "highestPointM": 707,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 46
+  },
+  "trailhead": {
+    "lat": 46.711541,
+    "lng": 7.964288,
+    "label": "The village square of Iseltwald, by the post bus stop, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Senggflue lookout is a rocky edge above the lake: keep your dog on a short lead there.",
+    "The path by the Mülibach waterfall is wet and slippery: keep your dog close and out of the stream.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Senggflueweg from Iseltwald": "Senggflueweg da Iseltwald",
+    "The village square of Iseltwald, by the post bus stop, the published start": "La piazza del villaggio di Iseltwald, presso la fermata dell’autobus, la partenza ufficiale",
+    "The Senggflue lookout is a rocky edge above the lake: keep your dog on a short lead there.": "Il belvedere della Senggflue è un bordo roccioso sopra il lago: lì tieni il cane al guinzaglio corto.",
+    "The path by the Mülibach waterfall is wet and slippery: keep your dog close and out of the stream.": "Il sentiero presso la cascata del Mülibach è bagnato e scivoloso: tieni il cane vicino e fuori dal torrente."
+  }
+}

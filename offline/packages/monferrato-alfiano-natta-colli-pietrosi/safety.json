@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "monferrato-alfiano-natta-colli-pietrosi",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.52,
+    "ascentM": 178,
+    "highestPointM": 442,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 49
+  },
+  "trailhead": {
+    "lat": 45.049596,
+    "lng": 8.20631,
+    "label": "Piazza Vittorio Emanuele III in Alfiano Natta, the “Piazza del Gatto” with its fountain, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The old quarries of Alfiano and Cardona lie beside the walk: keep your dog close and stay on the track near their edges.",
+    "Over a third of the walk is on quiet lanes and village streets in Alfiano Natta and Cardona: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "I Colli Pietrosi loop from Alfiano Natta": "Anello dei Colli Pietrosi da Alfiano Natta",
+    "Piazza Vittorio Emanuele III in Alfiano Natta, the “Piazza del Gatto” with its fountain, the published start": "Piazza Vittorio Emanuele III ad Alfiano Natta, la “Piazza del Gatto” con la sua fontana, la partenza indicata",
+    "The old quarries of Alfiano and Cardona lie beside the walk: keep your dog close and stay on the track near their edges.": "Le vecchie cave di Alfiano e di Cardona sono accanto al percorso: tieni il cane vicino e resta sulla strada vicino ai bordi.",
+    "Over a third of the walk is on quiet lanes and village streets in Alfiano Natta and Cardona: keep your dog close there.": "Più di un terzo del percorso è su stradine poco trafficate e vie di paese ad Alfiano Natta e a Cardona: tieni il cane vicino."
+  }
+}

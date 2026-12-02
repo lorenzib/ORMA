@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-wanderung-zur-haemmermoosalm",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 180,
+    "highestPointM": 1406,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 47.365344,
+    "lng": 11.09365,
+    "label": "The Salzbach hikers’ car park (P5) in the Gaistal, Leutasch (1,234 m)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows may graze in the meadow at the Hämmermoosalm in summer: keep your dog on a short lead and give the herd room.",
+    "The forest track is shared with mountain bikes: keep your dog close when one passes.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "To the Hämmermoosalm": "Escursione alla Hämmermoosalm",
+    "The Salzbach hikers’ car park (P5) in the Gaistal, Leutasch (1,234 m)": "Il parcheggio escursionisti Salzbach (P5) nella Gaistal, Leutasch (1.234 m)",
+    "Cows may graze in the meadow at the Hämmermoosalm in summer: keep your dog on a short lead and give the herd room.": "D’estate le mucche possono pascolare nel prato della Hämmermoosalm: tieni il cane al guinzaglio corto e lascia spazio alla mandria.",
+    "The forest track is shared with mountain bikes: keep your dog close when one passes.": "La strada forestale è percorsa anche dalle mountain bike: tieni il cane vicino quando ne passa una."
+  }
+}

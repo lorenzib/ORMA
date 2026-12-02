@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tino-aime-gravere-losa",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.2,
+    "ascentM": 636,
+    "highestPointM": 1332,
+    "expectedDuration": "4 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 86
+  },
+  "trailhead": {
+    "lat": 45.123264,
+    "lng": 7.020532,
+    "label": "Gravere, Via Europa at the turn for the Deveys road, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.8 km (out and back) is graded T2 (mountain path), with steep shortcuts between the bends of the forest roads: take it slowly with older or short-legged dogs.",
+    "The forest roads and the Deveys road carry the odd car and forestry vehicle: keep your dog close on them.",
+    "The top is above 1,300 m: from late autumn to spring it can carry snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Gravere to Madonna della Losa (Sui passi di Tino Aime, stage 2)": "Sui passi di Tino Aime, tappa 2: da Gravere a Madonna della Losa",
+    "Gravere, Via Europa at the turn for the Deveys road, the published start": "Gravere, via Europa al bivio per la strada di Deveys, la partenza indicata",
+    "About 1.8 km (out and back) is graded T2 (mountain path), with steep shortcuts between the bends of the forest roads: take it slowly with older or short-legged dogs.": "Circa 1,8 km (andata e ritorno) sono di grado T2 (sentiero di montagna), con ripide scorciatoie tra i tornanti delle strade forestali: affrontali con calma con cani anziani o dalle zampe corte.",
+    "The forest roads and the Deveys road carry the odd car and forestry vehicle: keep your dog close on them.": "Sulle strade forestali e sulla strada di Deveys passa qualche auto e mezzo forestale: tieni il cane vicino.",
+    "The top is above 1,300 m: from late autumn to spring it can carry snow and ice.": "La parte alta supera i 1.300 m: dal tardo autunno alla primavera può esserci neve o ghiaccio."
+  }
+}

@@ -33,11 +33,30 @@
       ],
       "highPoint": 1134
     },
+    "albiano-lago-di-santa-colomba": {
+      "regions": [
+        "IT-32-TN-03",
+        "IT-32-TN-15"
+      ],
+      "highPoint": 948
+    },
     "alleghe-dolomiti-in-miniatura": {
       "regions": [
         "IT-34-BL-01"
       ],
       "highPoint": 1385
+    },
+    "alpbachtal-berglsteiner-see": {
+      "regions": [
+        "AT-07-05"
+      ],
+      "highPoint": 762
+    },
+    "alpbachtal-reintalersee-kramsach": {
+      "regions": [
+        "AT-07-05"
+      ],
+      "highPoint": 597
     },
     "alpe-siusi": {
       "regions": [
@@ -177,6 +196,12 @@
       ],
       "highPoint": 1805
     },
+    "arco-sentiero-dell-olivo": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 250
+    },
     "auronzo-namos": {
       "regions": [
         "IT-34-BL-03"
@@ -201,11 +226,29 @@
       ],
       "highPoint": 1279
     },
+    "biacesa-san-giovanni-bivacco-arcioni": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 845
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "regions": [
         "IT-25-SO-03"
       ],
       "highPoint": 2131
+    },
+    "bosentino-madonna-del-feles": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 897
+    },
+    "brentonico-cazzano": {
+      "regions": [
+        "IT-32-TN-12"
+      ],
+      "highPoint": 698
     },
     "brixen-alto-sentiero-di-lazfons": {
       "regions": [
@@ -1042,6 +1085,12 @@
       ],
       "highPoint": 1322
     },
+    "kufsteinerland-winterspaziergang-um-den-thiersee": {
+      "regions": [
+        "AT-07-05"
+      ],
+      "highPoint": 633
+    },
     "lago-braies": {
       "regions": [
         "IT-32-BZ-19"
@@ -1147,6 +1196,36 @@
       ],
       "highPoint": 657
     },
+    "ledro-land-art-pur": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 763
+    },
+    "ledro-trek-low-pieve-mezzolago": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 851
+    },
+    "levico-forte-delle-benne": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 628
+    },
+    "levico-rio-maggiore": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 490
+    },
+    "levico-strada-dei-pescatori": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 495
+    },
     "lombardia-bergamo-colle-maresana": {
       "regions": [
         "IT-25-BG-02"
@@ -1166,6 +1245,24 @@
         "IT-32-BZ-18-01"
       ],
       "highPoint": 1258
+    },
+    "madruzzo-roggia-di-calavino": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 397
+    },
+    "malcesine-faigo-san-michele": {
+      "regions": [
+        "IT-34-VR-01"
+      ],
+      "highPoint": 583
+    },
+    "malga-bissina-val-di-fumo": {
+      "regions": [
+        "IT-32-TN-02"
+      ],
+      "highPoint": 1882
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "regions": [
@@ -1271,6 +1368,44 @@
         "IT-32-BZ-07-02"
       ],
       "highPoint": 1629
+    },
+    "mezzolombardo-giro-dei-ponti": {
+      "regions": [
+        "IT-32-TN-11",
+        "IT-32-TN-15"
+      ],
+      "highPoint": 223
+    },
+    "mezzolombardo-val-del-ri": {
+      "regions": [
+        "IT-32-TN-11"
+      ],
+      "highPoint": 984
+    },
+    "monterovere-rio-torto": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1255
+    },
+    "mori-nagia-grom": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 776
+    },
+    "nago-monte-corno": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 500
+    },
+    "nosellari-lago-di-lavarone": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 1166
     },
     "nuvolau": {
       "regions": [
@@ -2151,17 +2286,64 @@
       ],
       "highPoint": 832
     },
+    "passo-sommo-forte-sommo-alto": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 1581
+    },
     "piancavallo": {
       "regions": [
         "IT-36-PN-01"
       ],
       "highPoint": 1358
     },
+    "piedmont-tino-aime-carboneri-frais": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1481
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1332
+    },
+    "piedmont-tino-aime-gravere-losa-direct": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1177
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1203
+    },
+    "pomarolo-savignano": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 507
+    },
     "prato-piazza": {
       "regions": [
         "IT-32-BZ-19"
       ],
       "highPoint": 2298
+    },
+    "pregasina-punta-larici": {
+      "regions": [
+        "IT-25-BS-02",
+        "IT-32-TN-18"
+      ],
+      "highPoint": 860
     },
     "primiero-anello-di-valpiana": {
       "regions": [
@@ -2279,6 +2461,24 @@
       ],
       "highPoint": 797
     },
+    "riva-bastione-santa-maria-maddalena": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 298
+    },
+    "riva-monte-brione-forti": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 306
+    },
+    "rovereto-camminando-nella-pace": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 362
+    },
     "santa-maddalena": {
       "regions": [
         "IT-32-BZ-18",
@@ -2293,6 +2493,25 @@
         "IT-32-BZ-18-02"
       ],
       "highPoint": 2426
+    },
+    "seefeld-rundwanderung-gleirschhoehe": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 1094
+    },
+    "seefeld-rundwanderung-um-den-weidachsee": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1170
+    },
+    "seefeld-wanderung-zur-haemmermoosalm": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1406
     },
     "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele": {
       "regions": [
@@ -2378,12 +2597,43 @@
       ],
       "highPoint": 983
     },
+    "stenico-cascata-rio-bianco": {
+      "regions": [
+        "IT-32-TN-05"
+      ],
+      "highPoint": 841
+    },
+    "storo-castagneti-di-darzo": {
+      "regions": [
+        "IT-32-TN-02",
+        "IT-32-TN-18"
+      ],
+      "highPoint": 654
+    },
     "talucco-ecomuseo-carbonaie": {
       "regions": [
         "IT-21-TO-02",
         "IT-21-TO-04"
       ],
       "highPoint": 1095
+    },
+    "tenna-anello-del-colle": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 596
+    },
+    "tenno-lago-di-tenno-canale": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 617
+    },
+    "ton-castel-thun": {
+      "regions": [
+        "IT-32-TN-17"
+      ],
+      "highPoint": 643
     },
     "traversella-le-miniere": {
       "regions": [
@@ -2578,6 +2828,32 @@
         "IT-32-BZ-19"
       ],
       "highPoint": 1162
+    },
+    "tremosine-monte-bestone-panorami": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 891
+    },
+    "trento-cadine-sorasas": {
+      "regions": [
+        "IT-32-TN-03",
+        "IT-32-TN-11"
+      ],
+      "highPoint": 791
+    },
+    "tret-cascata-punto-panoramico": {
+      "regions": [
+        "IT-32-BZ-16",
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1167
+    },
+    "val-genova-nardis-lares": {
+      "regions": [
+        "IT-32-TN-01"
+      ],
+      "highPoint": 1133
     },
     "val-tanaro-monte-galero": {
       "regions": [
@@ -2892,6 +3168,13 @@
       ],
       "highPoint": 1205
     },
+    "valle-po-alpetto-bule-loop": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 2372
+    },
     "valley-view": {
       "regions": [
         "IT-32-BZ-18",
@@ -3045,6 +3328,19 @@
       ],
       "highPoint": 1622
     },
+    "veneto-tre-croci-bertagnoli-passo-laghetto": {
+      "regions": [
+        "IT-34-VI-01",
+        "IT-34-VR-01"
+      ],
+      "highPoint": 1526
+    },
+    "veneto-tre-croci-marana-passo-della-porta": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 1501
+    },
     "vermenagna-bric-berciassa": {
       "regions": [
         "IT-21-CN-02",
@@ -3141,6 +3437,20 @@
       ],
       "highPoint": 772
     },
+    "winter-carezza-passeggiata-elisabetta": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 1630
+    },
+    "winter-maranza-valle-altafossa": {
+      "regions": [
+        "IT-32-BZ-09"
+      ],
+      "highPoint": 1837
+    },
     "winter-pozza-canto-acqua": {
       "regions": [
         "IT-32-TN-16"
@@ -3162,11 +3472,23 @@
       ],
       "highPoint": 1070
     },
+    "wipptal-zum-obernbergersee": {
+      "regions": [
+        "AT-07-22"
+      ],
+      "highPoint": 1599
+    },
     "zoldo-bosco-secolare": {
       "regions": [
         "IT-34-BL-01"
       ],
       "highPoint": 1116
+    },
+    "zoldo-passo-duran-rifugio-carestiato": {
+      "regions": [
+        "IT-34-BL-01"
+      ],
+      "highPoint": 1830
     },
     "zoldo-rifugio-bosconero": {
       "regions": [

@@ -9,7 +9,10 @@
     'ahrntal-escursione-rifugio-ponte-di-ghiaccio': "Lake Neves to the Ponte di Ghiaccio hut",
     'ahrntal-sentiero-del-conte-cadipietra': "Count’s path above Steinhaus",
     'ahrntal-sentiero-panoramico-cadipietra': "Steinhaus panoramic path",
+    'albiano-lago-di-santa-colomba': "Up to the Lago di Santa Colomba from Albiano",
     'alleghe-dolomiti-in-miniatura': "Dolomites in Miniature, San Tomaso Agordino",
+    'alpbachtal-berglsteiner-see': "Up to the Berglsteiner See",
+    'alpbachtal-reintalersee-kramsach': "Round the Reintaler See",
     'alpe-siusi': "Alpe di Siusi Meadow Loop",
     'alpes-de-haute-provence-canal-de-l-adroit-colmars': "Canal de l’Adroit loop from Colmars",
     'alpes-de-haute-provence-les-metairies': "Les Métairies loop from La Condamine",
@@ -36,12 +39,24 @@
     'aosta-strada-lombarda': "Strada Lombarda",
     'aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande': "Alpenzù Piccolo and Alpenzù Grande",
     'arabba-castello-di-andraz-passeggiata-per-famiglie': "Castello di Andraz",
+    'arco-sentiero-dell-olivo': "The Sentiero dell’Olivo in Arco",
+    'ascona-locarno-arcegno-energy-places': "Energy places of Arcegno",
     'ascona-locarno-foroglio-calnegia-foroglio': "Val Calnègia from Foroglio and back",
     'auronzo-namos': "Santa Caterina to Pian de Namos",
     'auronzo-pian-di-barco': "Santa Caterina to Pian di Barco",
     'auronzo-proazei': "Proazei loop above Lake Auronzo",
     'auronzo-zamberlan': "Cima Gogna to Zamberlan",
+    'bern-adelboden-buetschi-hahnenmoos': "Hahnenmoos pass from Bergläger by Bütschi",
+    'bern-gasterntal-selden-gandboedeli': "Gasterntal loop from Selden to Gantbödeli",
+    'bern-gsteig-chastalet': "Chastalet loop from Gsteig",
+    'bern-interlaken-harder-kulm': "Harder Kulm from Interlaken Ost",
+    'bern-leissigen-panoramabruecke-meielisalp': "Leissigen suspension bridge and Meielisalp loop",
+    'bern-wimmis-oey-maerzenbecher': "Wimmis to Oey snowdrop walk",
+    'bern-zweisimmen-burgenweg': "Zweisimmen castles trail",
+    'biacesa-san-giovanni-bivacco-arcioni': "San Giovanni and the Bivacco Arcioni above Biacesa",
     'bormio-da-arnoga-al-rifugio-federico': "Arnoga – Rifugio Federico, Val Viola",
+    'bosentino-madonna-del-feles': "The Madonna del Feles walk in the Parco delle Fratte",
+    'brentonico-cazzano': "Brentonico to Cazzano through the vineyards",
     'brixen-alto-sentiero-di-lazfons': "Latzfons high trail",
     'brixen-da-rio-di-pusteria-al-bunker-di-spinga-escursione-per-famigl': "Mühlbach to Spinges",
     'brixen-escursione-al-rifugio-bressanone': "Fane Alm to the Brixner Hütte",
@@ -178,6 +193,10 @@
     'hautes-alpes-les-terrassettes': "Les Terrassettes from Boscodon Abbey",
     'hautes-alpes-port-st-pierre': "Port Saint-Pierre from Le Sauze-du-Lac",
     'hautes-alpes-tour-du-bois': "Tour du Bois from La Bâtie-Vieille",
+    'interlaken-iseltwald-muoschbachweg': "Muoschbachweg from Iseltwald",
+    'interlaken-iseltwald-panorama': "Iseltwald panorama loop",
+    'interlaken-iseltwald-senggflueweg': "Senggflueweg from Iseltwald",
+    'interlaken-sigriswil-blueme': "Blueme lookout tower from Sigriswil",
     'iseo-colmi': "Santa Maria del Giogo to I Colmi",
     'iseo-piramidi-zone': "The earth pyramids of Zone",
     'iseo-riva-di-solto': "Riva di Solto panoramic loop",
@@ -202,6 +221,9 @@
     'kronplatz-sulle-tracce-della-lacerta-prima': "Lacerta Prima theme trail at Valdaora di Sopra",
     'kronplatz-valdaora-di-sopra-goste': "Valdaora di Sopra to the Alte Goste",
     'kronplatz-valdaora-di-sotto-casola-bagni-di-pervalle': "Valdaora di Sotto to Bad Bergfall",
+    'kufsteinerland-winterspaziergang-um-den-thiersee': "Around the Thiersee",
+    'laghi-ameno-anello-azzurro': "Ameno Anello Azzurro, the mills of the Agogna",
+    'laghi-mergozzo-montorfano': "Mergozzo to Montorfano along the Sentiero Azzurro",
     'lago-braies': "Lago di Braies Seeweg circuit",
     'lago-carezza': "Lago di Carezza Loop",
     'lanzo-anello-mulino-turcin': "Mulino Turcin Loop, Lanzo Torinese",
@@ -218,19 +240,37 @@
     'lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza': "Monte Scioscia viewpoint loop",
     'lecco-cernusco-montevecchia-curone': "Montevecchia hills loop from Cernusco station",
     'lecco-valgreghentino-monte-di-brianza': "Monte di Brianza loop from Valgreghentino",
+    'ledro-land-art-pur': "Ledro Land Art in the Pur pine wood",
+    'ledro-trek-low-pieve-mezzolago': "The Ledro Trek Low from Pieve to Mezzolago",
     'lesachtal-spazierweg-maria-luggau-gailweg': "Gail river walk, Maria Luggau",
     'lesachtal-tuffbad': "Tuffbad loop, Lesachtal",
+    'levico-forte-delle-benne': "Forte delle Benne above Levico Terme",
+    'levico-rio-maggiore': "Along the Rio Maggiore in Levico Terme",
+    'levico-strada-dei-pescatori': "The Strada dei Pescatori on Lake Levico",
     'liguria-arenzano-aguetta-lago-tina': "Agueta and the Lago della Tina",
     'liguria-av-colle-di-nava-passo-di-prale': "Colle di Nava to Passo di Prale",
+    'liguria-beactive-antola-casa-del-romano': "Casa del Romano to Monte Antola",
+    'liguria-beactive-biassa-monesteroli': "Biassa to Monesteroli by the great stairway",
+    'liguria-beactive-montenero-riomaggiore': "Montenero sanctuary to Riomaggiore",
+    'liguria-beactive-sestri-punta-manara': "Sestri Levante to Punta Manara",
+    'liguria-beactive-velva-monte-alpe': "Velva sanctuary to Monte Alpe di Maissana",
     'liguria-beigua-foresta-deiva': "The Foresta della Deiva loop",
     'liguria-beigua-piampaludo-monte-rama': "Piampaludo to Monte Rama",
     'liguria-beigua-vara-monte-argentea': "Vara Inferiore to Monte Argentea",
     'liguria-beigua-vara-monte-rama': "Vara Inferiore to Monte Rama",
+    'liguria-cinque-terre-manarola-marvede': "Manarola to the Sella del Monte Marvede (path 506)",
+    'liguria-cinque-terre-telegrafo-cigoletta': "Colle del Telegrafo to Cigoletta on the Cinque Terre ridge (AV5T)",
+    'liguria-finale-balcone-sul-mare': "Balcone sul Mare above Varigotti",
     'liguria-genova-righi-trensasco': "Righi to Trensasco",
+    'liguria-masone-forte-geremia': "Cascata del Serpente and Forte Geremia loop from Masone",
+    'liguria-portofino-vetta-paraggi-loop': "Portofino Vetta, Paraggi and Portofino loop",
     'lombardia-bergamo-colle-maresana': "Bergamo to the Colle della Maresana",
     'lombardia-reggetto-piani-di-artavaggio': "Reggetto to the Piani di Artavaggio",
     'luesen-panoramaweg': "Panoramaweg, Lüsen",
     'lugnacco-antica-val-di-chy': "Old Val di Chy, Lugnacco",
+    'madruzzo-roggia-di-calavino': "The Roggia di Calavino gorge",
+    'malcesine-faigo-san-michele': "Faigo and San Michele above Malcesine",
+    'malga-bissina-val-di-fumo': "Val di Fumo: from the Malga Bissina dam to the Rifugio Val di Fumo",
     'meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof': "Taser Höhenweg to the Haashof, Schenna",
     'meran-da-oberkirn-a-verdins-passando-per-prenn-e-talle-di-sotto': "Oberkirn to Verdins via Prenn and Untertall",
     'meran-escursione-ad-anello-da-scena-sul-sentiero-blosegg': "Bloseggweg loop from Schenna",
@@ -246,6 +286,16 @@
     'meran-sentiero-della-roggia-brandis-a-lana': "Brandis-Waalweg, Lana to the Brandis waterfall",
     'meran-sull-alta-via-di-merano-da-giggelberg-a-unterstell': "Meraner Höhenweg from the Texelbahn to Unterstell",
     'meran-sull-alta-via-di-merano-ovest-ai-masi-storici-del-monte-sole': "Meraner Höhenweg west and the Sonnenberg farms, Partschins",
+    'mezzolombardo-giro-dei-ponti': "Giro dei Ponti along the Noce",
+    'mezzolombardo-val-del-ri': "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella",
+    'monferrato-alfiano-natta-colli-pietrosi': "I Colli Pietrosi loop from Alfiano Natta",
+    'monferrato-cassinelle-monte-del-ratto': "Cassinelle to Monte del Ratto",
+    'monferrato-rocchetta-tanaro-parco': "Rocchetta Tanaro natural park loop",
+    'monferrato-treville-balcone-sulle-alpi': "Treville loop, a balcony on the Alps",
+    'monterovere-rio-torto': "SAT E299 down the Rio Torto from Monterovere",
+    'mori-nagia-grom': "The First World War trenches of the Nagià Grom",
+    'nago-monte-corno': "Monte Corno and the Busa dei Capitani above Nago",
+    'nosellari-lago-di-lavarone': "From Nosellari to the Lago di Lavarone",
     'nuvolau': "Passo Giau to Rifugio Nuvolau",
     'osm-10220399': "Martinsweg",
     'osm-1116675': "Familienrundweg",
@@ -372,7 +422,15 @@
     'paganella-giro-della-toresela': "Giro della Toresela",
     'paganella-passeggiata-del-ciclamino': "Passeggiata del Ciclamino",
     'paganella-sette-passi-sette-ville': "Sette passi per sette Ville",
+    'passo-sommo-forte-sommo-alto': "From Passo Sommo to Forte Sommo Alto",
+    'piedmont-san-mauro-superga': "San Mauro Torinese to the Basilica di Superga",
+    'piedmont-tino-aime-carboneri-frais': "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)",
+    'piedmont-tino-aime-gravere-losa': "Gravere to Madonna della Losa (Sui passi di Tino Aime, stage 2)",
+    'piedmont-tino-aime-gravere-losa-direct': "Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A)",
+    'piedmont-tino-aime-losa-meana': "Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3)",
+    'pomarolo-savignano': "The Pomarolo–Savignano loop",
     'prato-piazza': "Prato Piazza (Plätzwiese)",
+    'pregasina-punta-larici': "Punta Larici above Pregasina",
     'primiero-anello-di-valpiana': "Anello di Valpiana",
     'primiero-anello-molaren-via-nova-marine': "Anello Molaren - Via Nova - Marine",
     'primiero-anello-poit-cordogne-san-giovanni': "Anello Poit - Cordognè - San Giovanni",
@@ -391,6 +449,9 @@
     'primiero-via-della-frutta-antica': "La via della frutta antica",
     'rendena-ciclabile-javre-dare-vigo-pelugo': "Javrè – Pelugo cycle path loop",
     'rendena-giro-del-belvedere-giustino': "Giro del Belvedere",
+    'riva-bastione-santa-maria-maddalena': "Bastione, Santa Maria Maddalena and the Foci di San Giacomo",
+    'riva-monte-brione-forti': "The forts of Monte Brione above Riva del Garda",
+    'rovereto-camminando-nella-pace': "Camminando nella Pace, Castel Dante to the Campana dei Caduti",
     'santa-maddalena': "Rundweg St. Magdalena",
     'savoie-areches-beaufort-croix-du-berger-et-lac-des-fees': "Croix du Berger from the Lac des Fées",
     'savoie-areches-beaufort-la-grande-berge': "La Grande Berge from the Plan de la Lai",
@@ -403,6 +464,9 @@
     'savoie-montbenoit-par-la-barme': "Montbenoit and La Barme loop from Saint-Pierre-d’Albigny",
     'savoie-promenade-confort-lac-et-barrage-de-saint-guerin': "Lac de Saint-Guérin shore path",
     'savoie-sentier-des-cretes-de-val-pelouse-refuge-de-la-perriere': "Val Pelouse crest path and Perrière refuge",
+    'seefeld-rundwanderung-gleirschhoehe': "Over the Gleirschhöhe from Scharnitz",
+    'seefeld-rundwanderung-um-den-weidachsee': "Round the Weidachsee",
+    'seefeld-wanderung-zur-haemmermoosalm': "To the Hämmermoosalm",
     'seiseralm-alla-volta-della-trappola-d-orso-a-s-michele': "Kastelruth bear-trap loop",
     'seiseralm-compatsch-wiedner-eck': "Compatsch – Wiedner Eck loop",
     'seiseralm-dal-passo-nigra-al-maso-jocher-e-attraverso-la-forcella-del': "Passo Nigra to Tiers by the Jocher farm",
@@ -416,7 +480,20 @@
     'sentiero-hans-e-paula-steger': "Sentiero Hans e Paula Steger",
     'settimo-vittone-pergole-castagneti': "Pergolas and Chestnut Woods, Settimo Vittone",
     'steinegg-pyramidenrundweg': "Pyramidenrundweg, Steinegg",
+    'stenico-cascata-rio-bianco': "The Rio Bianco waterfall and BoscoArteStenico",
+    'storo-castagneti-di-darzo': "The chestnut woods of Darzo",
+    'surselva-brigels-la-cuorta': "La Cuorta loop from Brigels to Waltensburg",
+    'surselva-brigels-lake-loop': "Brigels lake loop",
+    'surselva-brigels-naul': "Naul walk from Brigels",
+    'surselva-brigels-plaun-da-plaids': "Plaun da Plaids from Brigels",
+    'surselva-brigels-survitg': "Survitg history path from Brigels",
+    'surselva-obersaxen-meierhof-pifal': "Meierhof, Miraniga and Pifal loop",
+    'surselva-valendas-alix': "Alix puzzle trail at Valendas",
+    'surselva-vella-triel': "Vella to Triel loop",
     'talucco-ecomuseo-carbonaie': "Charcoal Kilns Path, Talucco",
+    'tenna-anello-del-colle': "The Colle di Tenna loop",
+    'tenno-lago-di-tenno-canale': "Lago di Tenno to Canale",
+    'ton-castel-thun': "From Vigo di Ton to Castel Thun",
     'traversella-le-miniere': "The Mines of Traversella",
     'traversella-sentiero-delle-anime': "Sentiero delle Anime, Traversella",
     'tre-cime': "Tre Cime di Lavaredo classic circuit",
@@ -447,12 +524,17 @@
     'trecime-sesto-san-candido': "Sexten – Innichen and back",
     'trecime-villabassa-lanaweg': "Niederdorf – Lanaweg loop",
     'trecime-villabassa-mooskirche': "Niederdorf – Mooskirche",
+    'tremosine-monte-bestone-panorami': "Monte Bestone above Tremosine",
+    'trento-cadine-sorasas': "Cadine, the Sorasas and its First World War posts",
+    'tret-cascata-punto-panoramico': "To the Tret waterfall viewpoint",
     'unterengadin-guarda-ardez-hike-between-two-engadin-villages': "Guarda to Ardez",
     'unterengadin-s-charl-alp-sesvenna-return': "S-charl to Alp Sesvenna and back",
     'unterengadin-scuol-ftan': "Scuol to Ftan",
     'unterengadin-vna-ramosch-via-veglia': "Vnà to Ramosch on the old path",
     'unterengadin-vna-sinestra': "Vnà to Val Sinestra",
     'unterengadin-zernez-brail': "Zernez to Brail",
+    'val-borbera-monte-giarolo': "Monte Giarolo loop from Volpara",
+    'val-genova-nardis-lares': "Val Genova: from the Cascata Nardis to the Lares waterfalls",
     'val-tanaro-monte-galero': "Monte Galero loop from the Bocchino delle Meraviglie",
     'valchiavenna-ai-laghi-del-baldiscio': "Isola to the Baldiscio lakes",
     'valchiusella-alice-laghi': "Alice and Meugliano Lakes, Val di Chy",
@@ -499,6 +581,7 @@
     'valle-gesso-colletto-della-lausa': "Colletto della Lausa loop from Entracque",
     'valle-gesso-rifugio-soria-ellena': "Rifugio Soria Ellena from San Giacomo di Entracque",
     'valle-pesio-giro-delle-borgate': "Hamlets loop from the Cappella dell’Olocco",
+    'valle-po-alpetto-bule-loop': "Rifugio Alpetto and Vallone Bulé loop from Meire Dacant",
     'valley-view': "Val di Funes Panorama Trail",
     'valposchiavo-alp-grum-cavaglia-via-palu': "Alp Grüm to Cavaglia via Lagh da Palü",
     'valposchiavo-alp-grum-cavaglia-via-stablini': "Alp Grüm to Cavaglia via Stablini",
@@ -530,6 +613,8 @@
     'veneto-archeovia-campetto-cima-marana': "Archeovia Campetto to Cima Marana",
     'veneto-sentiero-dei-roccoli': "Roccoli Path from the Mucciòn",
     'veneto-sentiero-forte-enna': "Forte Enna Loop above Torrebelvicino",
+    'veneto-tre-croci-bertagnoli-passo-laghetto': "Rifugio Bertagnoli to Passo Laghetto (CAI 204)",
+    'veneto-tre-croci-marana-passo-della-porta': "Marana to Passo della Porta (CAI 203)",
     'vermenagna-bric-berciassa': "Bric Berciassa loop from Tetto Sales",
     'vermenagna-colle-della-boaria': "Colle della Boaria from the Vallone di San Giovanni",
     'villnoess-da-russis-fino-al-passo-delle-erbe': "Ponte Russis to Passo delle Erbe",
@@ -550,10 +635,14 @@
     'weissensee-ortsee-ronacherfels': "Neusach to the east shore by the Kleine Steinwand, Weissensee",
     'weissensee-slow-trail': "Slow Trail Weissensee",
     'weissensee-techendorf-tschabitscher-kreuzwirt': "Techendorf to the Kreuzwirt, Weissensee",
+    'winter-carezza-passeggiata-elisabetta': "The Elisabeth Promenade at Carezza in winter",
+    'winter-maranza-valle-altafossa': "The Altfass valley to the Wieserhütte in winter",
     'winter-pozza-canto-acqua': "Pozza along the Avisio in winter",
     'winter-steinegg-osservatorio': "Steinegg to the Gummer observatory in winter",
     'winter-voels-voelser-weiher': "Völs to the Völser Weiher in winter",
+    'wipptal-zum-obernbergersee': "To the Obernberger See",
     'zoldo-bosco-secolare': "Astragal to Villa through the old forest",
+    'zoldo-passo-duran-rifugio-carestiato': "Passo Duran to the Rifugio Carestiato",
     'zoldo-rifugio-bosconero': "Pontesei to the Rifugio Bosconero",
   };
   // </offline-package-registry>
@@ -627,13 +716,16 @@
     return salt;
   }
 
+  // A guest can save a map too (audit finding 12). Its marker names this
+  // phone's guest, not a person, so a later sign-in sees "on this phone".
+  const GUEST_OWNER = 'guest';
   async function ownerMarkerFor(user){
-    if(!(user && user.uid)) throw new Error(tr('offlinePanel.error.login', 'Log in to download this offline map.'));
+    const owner = user && user.uid ? user.uid : GUEST_OWNER;
     if(!(window.crypto && window.crypto.subtle && window.crypto.getRandomValues)){
       throw new Error(tr('offlinePanel.error.ownerMetadata', 'This browser cannot create private offline ownership metadata.'));
     }
     const input = new TextEncoder().encode(
-      `dolopaws-owner-v1:${deviceOwnerSalt()}:${user.uid}`
+      `dolopaws-owner-v1:${deviceOwnerSalt()}:${owner}`
     );
     return `v1:${await sha256(input)}`;
   }
@@ -743,6 +835,7 @@
 
   async function ownershipState(metadata, user){
     if(!(metadata && metadata.ownerMarker)) return 'legacy-owner-unknown';
+    if(metadata.ownerMarker === await ownerMarkerFor(null)) return 'this-phone-guest';
     if(!(user && user.uid)) return 'signed-out-owner-retained';
     return metadata.ownerMarker === await ownerMarkerFor(user)
       ? 'current-account'
@@ -754,6 +847,7 @@
       'current-account': tx('downloaded by this account'),
       'another-account': tx('downloaded by another account on this device'),
       'signed-out-owner-retained': tx('downloaded account retained on this device'),
+      'this-phone-guest': tx('downloaded on this phone'),
       'legacy-owner-unknown': tx('download owner not recorded'),
     };
     return labels[state] || labels['legacy-owner-unknown'];
@@ -1268,10 +1362,6 @@
         : '';
     }
 
-    function signedIn(){
-      return !!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser);
-    }
-
     async function refresh(options){
       const failureMessage = options && options.failureMessage;
       const removed = options && options.removed;
@@ -1294,11 +1384,9 @@
         inspection.state === 'stale'
       ) && !updateAvailable && !failureMessage;
       if(failureMessage){
-        downloadButton.textContent = signedIn()
-          ? (manifest
-            ? tr('offlinePanel.action.retryUpdate', 'Retry update')
-            : tr('offlinePanel.action.retryDownload', 'Retry download'))
-          : tr('offlinePanel.action.loginRetry', 'Log in to retry');
+        downloadButton.textContent = manifest
+          ? tr('offlinePanel.action.retryUpdate', 'Retry update')
+          : tr('offlinePanel.action.retryDownload', 'Retry download');
         setStatus(
           `${failureMessage} ${
             manifest
@@ -1308,25 +1396,19 @@
           'failed'
         );
       }else if(removed){
-        downloadButton.textContent = signedIn()
-          ? tr('offlinePanel.action.downloadAgain', 'Download again')
-          : tr('offlinePanel.action.loginDownload', 'Log in to download');
+        downloadButton.textContent = tr('offlinePanel.action.downloadAgain', 'Download again');
         setStatus(tr('offlinePanel.removed', 'Removed from this device. No offline package remains.'), 'removed');
       }else if(inspection.state === 'failed'){
-        downloadButton.textContent = signedIn()
-          ? tr('downloads.action.repair', 'Repair download')
-          : tr('downloads.action.loginRepair', 'Log in to repair');
+        downloadButton.textContent = tr('downloads.action.repair', 'Repair download');
         setStatus(
           `${inspection.message || tr('offlinePanel.failed.verification', 'The stored package failed verification.')} ` +
           tr('offlinePanel.failed.recovery', 'It is not ready offline. Repair or remove it.'),
           'failed'
         );
       }else if(inspection.state === 'incomplete'){
-        downloadButton.textContent = signedIn()
-          ? (manifest
-            ? tr('downloads.action.restartUpdate', 'Restart update')
-            : tr('downloads.action.restartDownload', 'Restart download'))
-          : tr('offlinePanel.action.loginRetry', 'Log in to retry');
+        downloadButton.textContent = manifest
+          ? tr('downloads.action.restartUpdate', 'Restart update')
+          : tr('downloads.action.restartDownload', 'Restart download');
         setStatus(
           `${manifest
             ? tr('offlinePanel.interrupted.update', 'A previous update was interrupted.')
@@ -1338,9 +1420,7 @@
           'incomplete'
         );
       }else if(updateAvailable){
-        downloadButton.textContent = signedIn()
-          ? tr('offlinePanel.action.update', 'Update offline map')
-          : tr('downloads.action.loginUpdate', 'Log in to update');
+        downloadButton.textContent = tr('offlinePanel.action.update', 'Update offline map');
         setStatus(
           tr('offlinePanel.updateAvailable', 'Update available · current package {size} · downloaded {date} · {owner}. Your existing package remains usable offline.', {
             size:formatBytes(manifest.packageBytes),
@@ -1368,27 +1448,17 @@
           }),
           'ready'
         );
-      }else if(signedIn()){
+      }else{
+        // No account needed: a guest saves the map to this phone too.
         setStatus(
           `${tr('offlinePanel.notDownloaded.signedIn', 'Offline map not downloaded.')}${sameRouteNote(available)}`,
           'not-downloaded'
         );
         downloadButton.textContent = tr('offlinePanel.action.download', 'Download offline map');
-      }else{
-        setStatus(
-          `${tr('offlinePanel.notDownloaded.signedOut', 'Offline map not downloaded.')}${sameRouteNote(available)}`,
-          'not-downloaded'
-        );
-        downloadButton.textContent = tr('offlinePanel.action.loginDownload', 'Log in to download');
       }
     }
 
     async function download(){
-      if(!signedIn()){
-        if(window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('download');
-        else if(window.DoloPawsAuthUI) window.DoloPawsAuthUI.openLogin();
-        return;
-      }
       downloadButton.disabled = true;
       setStatus(tr('offlinePanel.download.preparing', 'Preparing a verified offline download…'), 'downloading');
       let failureMessage = null;
@@ -1400,7 +1470,7 @@
               current, total, resource:resource.label || resource.url,
             }), 'downloading');
           },
-          window.DoloPawsAuth.currentUser
+          window.DoloPawsAuth && window.DoloPawsAuth.currentUser
         );
         setStatus(
           tr('offlinePanel.download.verified', 'Verified {count} required resources.', {
@@ -1425,11 +1495,9 @@
       await refresh({ removed: true });
     });
 
+    // Labels and the owner line follow the account; downloading needs none.
     function authChanged(){
       refresh();
-      if(signedIn() && window.DoloPawsTrailAction && window.DoloPawsTrailAction.consume('download')){
-        download();
-      }
     }
     if(window.DoloPawsAuth) window.DoloPawsAuth.onChange(authChanged);
     else window.addEventListener('dolopaws-auth-ready', () => window.DoloPawsAuth.onChange(authChanged), { once: true });

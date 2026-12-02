@@ -197,7 +197,7 @@ describe('shared navigation hardening', () => {
     const links = isolated.document.querySelector('.topnav .links');
     expect(links.querySelector('.nav-explore')).toBeNull();
     expect([...links.querySelectorAll(':scope > a')].map(a => a.textContent))
-      .toEqual(['Trails','Collections','Safety library','My walk journal']);
+      .toEqual(['Trails','Collections','Dog safety','My walks']);
 
     // Saved, Downloaded and Recently viewed are this dog's things, under the
     // dog pill. Saved was built but never appended for a fortnight.
@@ -311,7 +311,7 @@ describe('shared navigation hardening', () => {
     expect(pages.length).toBeGreaterThan(150);
     pages.forEach(file => {
       expect(fs.readFileSync(file, 'utf8')).toMatch(
-        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1)"/
+        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261202-70|20261201-30|20261201-53)"/
       );
     });
   });
@@ -333,7 +333,7 @@ describe('shared navigation hardening', () => {
     window.eval(mobileNav);
 
     expect([...footer.querySelectorAll('.hp-footer-grid > div > .hp-footer-h')].map(item => item.textContent))
-      .toEqual(['Explore','Dog care','Your walks','ORMA']);
+      .toEqual(['Trails','Dog safety','My walks','ORMA']);
     expect(footer.querySelector('.hp-footer-appnote').textContent).toMatch(/Add ORMA to your home screen/);
     // No store listing exists, so there is nothing to link to. The install
     // button stays hidden until a browser offers a real prompt.
@@ -429,5 +429,22 @@ describe('menu wording written after translation', () => {
     const literal = [...mobileNav.matchAll(/\.textContent\s*=\s*(['"`])([^'"`]*[A-Za-z]{2}[^'"`]*)\1/g)]
       .map(match => match[2]);
     expect(literal).toEqual([]);
+  });
+});
+
+// Audit 2: the dog prompt shows only where something is scored.
+describe('the dog prompt stays off pages that score nothing',()=>{
+  const fs=require('fs'); const path=require('path');
+  const read=f=>fs.readFileSync(path.join(__dirname,f),'utf8');
+  test.each(['account.html','downloads.html','journal.html','settings.html','safety-guide.html','privacy.html','guides/paw-protection.html'])('%s opts out',file=>{
+    expect(read(file)).toMatch(/<body data-dog-banner="off"/);
+  });
+  test.each(['index.html','browse-trails.html','trail.html','compare.html','saved.html','guides/dog-friendly-hikes-lago-di-braies.html'])('%s keeps it',file=>{
+    expect(read(file)).not.toContain('data-dog-banner="off"');
+  });
+  test('the stylesheet hides it there and keeps it to one line on a phone',()=>{
+    const css=read('styles.css');
+    expect(css).toContain('body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}');
+    expect(css).toContain('.dog-profile-banner__kicker,.dog-profile-banner h2{display:none;}');
   });
 });

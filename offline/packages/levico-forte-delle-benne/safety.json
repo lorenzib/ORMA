@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "levico-forte-delle-benne",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.9,
+    "ascentM": 161,
+    "highestPointM": 628,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 68
+  },
+  "trailhead": {
+    "lat": 46.013862,
+    "lng": 11.296948,
+    "label": "Viale Vittorio Emanuele in the centre of Levico Terme, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.013239,
+      "lng": 11.297271,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0181477,
+      "lng": 11.2917927,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "APT Valsugana grades the walk Media, and the track up the Colle delle Benne is a mountain path (T2) for about 530 m each way: wear proper shoes and take it slowly with your dog.",
+    "The start is about 160 m on Viale Roma, a busier road in Levico: keep your dog close.",
+    "Via San Biagio is a village lane with local traffic: keep your dog close.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forte delle Benne above Levico Terme": "Forte delle Benne sopra Levico Terme",
+    "Viale Vittorio Emanuele in the centre of Levico Terme, the published start": "Viale Vittorio Emanuele nel centro di Levico Terme, la partenza ufficiale",
+    "APT Valsugana grades the walk Media, and the track up the Colle delle Benne is a mountain path (T2) for about 530 m each way: wear proper shoes and take it slowly with your dog.": "L’APT Valsugana classifica il percorso Media, e la strada che sale al Colle delle Benne è sentiero di montagna (T2) per circa 530 m all’andata e al ritorno: porta scarpe adatte e procedi con calma insieme al cane.",
+    "The start is about 160 m on Viale Roma, a busier road in Levico: keep your dog close.": "La partenza è di circa 160 m su viale Roma, una strada più trafficata di Levico: tieni il cane vicino.",
+    "Via San Biagio is a village lane with local traffic: keep your dog close.": "Via San Biagio è una stradina di paese con traffico locale: tieni il cane vicino."
+  }
+}

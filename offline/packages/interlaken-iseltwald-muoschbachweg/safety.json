@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "interlaken-iseltwald-muoschbachweg",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 312,
+    "highestPointM": 815,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 74
+  },
+  "trailhead": {
+    "lat": 46.711917,
+    "lng": 7.963931,
+    "label": "The village square of Iseltwald, by the post bus stop, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path by the Mülibach waterfall is wet and slippery: keep your dog close and out of the stream.",
+    "The walk ends on the village lanes along the lake, busy with visitors in summer: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Muoschbachweg from Iseltwald": "Muoschbachweg da Iseltwald",
+    "The village square of Iseltwald, by the post bus stop, the published start": "La piazza del villaggio di Iseltwald, presso la fermata dell’autobus, la partenza ufficiale",
+    "The path by the Mülibach waterfall is wet and slippery: keep your dog close and out of the stream.": "Il sentiero presso la cascata del Mülibach è bagnato e scivoloso: tieni il cane vicino e fuori dal torrente.",
+    "The walk ends on the village lanes along the lake, busy with visitors in summer: keep your dog close there.": "Il percorso finisce sulle stradine del paese lungo il lago, d’estate piene di visitatori: lì tieni il cane vicino."
+  }
+}

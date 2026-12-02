@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-beactive-sestri-punta-manara",
+  "distanceKm": 4.4,
+  "ascentM": 257,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 11
+    },
+    {
+      "km": 0.3,
+      "elev": 77
+    },
+    {
+      "km": 0.7,
+      "elev": 85
+    },
+    {
+      "km": 1,
+      "elev": 98
+    },
+    {
+      "km": 1.4,
+      "elev": 152
+    },
+    {
+      "km": 1.7,
+      "elev": 190
+    },
+    {
+      "km": 2,
+      "elev": 156
+    },
+    {
+      "km": 2.4,
+      "elev": 173
+    },
+    {
+      "km": 2.7,
+      "elev": 143
+    },
+    {
+      "km": 3,
+      "elev": 174
+    },
+    {
+      "km": 3.4,
+      "elev": 106
+    },
+    {
+      "km": 3.7,
+      "elev": 77
+    },
+    {
+      "km": 4.1,
+      "elev": 77
+    },
+    {
+      "km": 4.4,
+      "elev": 9
+    }
+  ]
+}

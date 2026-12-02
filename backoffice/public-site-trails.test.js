@@ -375,8 +375,87 @@ describe('the existing-site verification boundary',()=>{
     // board: Monte Galero above Garessio, the Colletto della Lausa loop
     // from Entracque, the Colle della Boaria above Limone Piemonte and the
     // Rifugio Soria Ellena from San Giacomo di Entracque.
-    expect(catalogue).toHaveLength(626);
-    expect(currentSiteTrails(catalogue)).toHaveLength(624);
+    // Then 628 and 626 with two Veneto walks from CAI Vicenza in the Catena
+    // delle Tre Croci: Marana to the Passo della Porta and the Rifugio
+    // Bertagnoli to the Passo Laghetto (each one way on CAI's page, walked
+    // there and back).
+    // Then 636 and 634 with the first eight Trentino walks outside the
+    // Dolomites box: Garda Trentino, Ledro, Valsugana, Rovereto and Storo.
+    // Then 637 and 635 with one Dolomites walk from the Consorzio Val di
+    // Zoldo Turismo: Passo Duran to the Rifugio Carestiato.
+    // Then 640 and 638 with three more Trentino walks: Stenico, Levico
+    // Terme and Cadine above Trento.
+    // Then 647 and 645 with the first seven Bernese Oberland walks:
+    // Leissigen, Gsteig, the Harder Kulm, Wimmis, Zweisimmen, the
+    // Hahnenmoos pass and the Gasterntal.
+    // Then 650 and 648 with three more CAI Sampierdarena loops: Portofino
+    // Vetta, Paraggi and Portofino, Monte Giarolo from Volpara in Val
+    // Borbera, and the Cascata del Serpente and Forte Geremia from Masone.
+    // Then 651 and 649 with the Sentiero dell’Olivo through the olive
+    // groves of Arco.
+    // Then 654 and 652 with three Piedmont walks from Piemonte Outdoor
+    // (Regione Piemonte): San Mauro Torinese to the Basilica di Superga,
+    // and Gravere to Madonna della Losa and on to Meana di Susa on the Tino
+    // Aime trail (each one way on the region's page, walked there and
+    // back).
+    // Then 656 and 654 with two more winter walks the boards keep cleared
+    // or prepared: the Altfass valley above Meransen to the Wieserhütte
+    // (Gitschberg Jochtal)
+    // Then 658 and 656 with the first Cinque Terre walks, from the national
+    // park: Manarola to the Sella del Monte Marvede on path 506 and the
+    // AV5T ridge from the Colle del Telegrafo to Cigoletta (each one way on
+    // the park's page, walked there and back).
+    // Then 661 and 659 with the first North Tyrol walks: around the
+    // Thiersee (Kufsteinerland), to the Obernberger See (Wipptal) and to
+    // the Hämmermoosalm (Region Seefeld).
+    // Then 667 and 665 with six Trentino winter walks: Pomarolo–Savignano,
+    // the Rio Maggiore in Levico, Castel Thun, Monte Corno above Nago,
+    // Brentonico–Cazzano and the Nagià Grom trenches.
+    // Then 672 and 670 with five Trentino walks: Nosellari to the Lago di
+    // Lavarone, the Tret waterfall viewpoint, SAT 602B in the Val del Ri,
+    // the Madonna del Feles in the Parco delle Fratte and the Lago di Santa
+    // Colomba.
+    // Then 678 and 676 with six Liguria walks from be active LIGURIA
+    // (Agenzia In Liguria) and Finale Outdoor Region: Monte Antola from
+    // Casa del Romano, the Velva – Monte Alpe loop, Punta Manara above
+    // Sestri Levante, Montenero to Riomaggiore, Biassa to Monesteroli and
+    // the Balcone sul Mare above Varigotti.
+    // Then 680 and 678 with the first Lake Garda hill walks: Monte Bestone
+    // above Tremosine and Faigo above Malcesine.
+    // Then 681 and 679 with one walk from the Monviso park website: the
+    // Rifugio Alpetto and Vallone Bulé loop from Meire Dacant above Oncino.
+    // Then 683 and 681 with two Piedmont walks from VISITPIEMONTE (the
+    // Region's tourism agency): Gravere to Madonna della Losa by the direct
+    // path and the Case Carboneri to Frais on the Sentiero dei Franchi,
+    // stages 2A and 2B of the Tino Aime trail (each one way on the region's
+    // page, walked there and back).
+    // Then 691 and 689 with the first eight Surselva walks: the Survitg
+    // path, La Cuorta, Vella–Triel, Naul, the Brigels lake, Obersaxen,
+    // Plaun da Plaids and Valendas.
+    // Then 694 and 692 with three Trentino walks: Passo Sommo to Forte
+    // Sommo Alto, the Val Genova from the Cascata Nardis to the Lares
+    // waterfalls, and SAT E299 down the Rio Torto.
+    // Then 698 and 696 with two lake walks above Kramsach (to the
+    // Berglsteiner See, round the Reintaler See) and two from the Region
+    // Seefeld (round the Weidachsee, over the Gleirschhöhe from Scharnitz).
+    // Then 702 and 700 with four north-shore Lake Garda walks: Monte Brione
+    // above Riva, the Ledro Trek Low, Punta Larici and San Giovanni above
+    // Biacesa.
+    // Then 703 and 701 with one walk from the Monferrato Astigiano: the
+    // Rocchetta Tanaro natural park loop (Visit LMR).
+    // Then 705 and 703 with two winter walks from the lakes of northern
+    // Piedmont: Mergozzo to Montorfano along the Sentiero Azzurro and the
+    // Anello Azzurro of Ameno (Distretto Turistico dei Laghi).
+    // Then 707 and 705 with two Trentino walks: the Val di Fumo from Malga
+    // Bissina and the Giro dei Ponti along the Noce.
+    // Then 712 and 710 with the Interlaken and Locarno walks: the Blueme
+    // tower, the Iseltwald panorama loop, the Muoschbachweg, the
+    // Senggflueweg and the energy places of Arcegno.
+    // Then 715 and 713 with three walks from the Monferrato wine hills: the
+    // Treville loop (Alexala), Cassinelle to Monte del Ratto and the Colli
+    // Pietrosi loop from Alfiano Natta (Provincia di Alessandria).
+    expect(catalogue).toHaveLength(715);
+    expect(currentSiteTrails(catalogue)).toHaveLength(713);
   });
 
   test('requires the artwork the public trail page needs',()=>{

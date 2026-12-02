@@ -50,6 +50,32 @@ Tyrol and Carinthia.
   with 100% coverage both ways. `build-board-line.js` now reads a GPX guide as
   well as an Outdooractive page.
 
+### North Tyrol tourism boards on Outdooractive — usable (added 1 December 2026)
+
+North Tyrol is the same Land as East Tyrol, so the same law and the same dog
+standard (section 3) apply. Salzburg and Vorarlberg have their own Land laws
+and need their own note before any walk is built there.
+
+- **Publishers:** the official tourism boards (Tourismusverbände) publish their
+  tours on Outdooractive, signed "Verantwortlich für diesen Inhalt" with a
+  verified-partner badge. Screened on 1 December 2026 from the Outdooractive
+  tour sitemap: 4,239 hiking and winter-hiking tours in North Tyrol regions,
+  of which these boards publish 830: Alpbachtal, Seefeld, Paznaun – Ischgl,
+  Wilder Kaiser, Region Hall-Wattens, Kitzbühel Tourismus, Naturparkregion
+  Reutte, Kufsteinerland, Ötztal, Tannheimer Tal, Wipptal, Naturpark
+  Karwendel, St. Anton am Arlberg, Zillertal Tourismus, Stubai, Ferienregion
+  TirolWest, Silberregion Karwendel and Wildschönau. Private authors, hotels,
+  guidebook publishers and Alpine Club sections are left out.
+- **Figures and line:** each page gives Strecke, Dauer, Aufstieg and Abstieg,
+  and carries its line in JSON-LD, which `build-board-line.js` reads. No API
+  key is used.
+- **Licence:** as for Osttirol: cite the figures, draw our own line on OSM,
+  copy no text or photos.
+- **Traps:** winter-hiking pages are groomed winter walks; build one only
+  where the line is a year-round path or forest road. Some gorges (Kundler
+  Klamm) close in winter and in heavy rain; hold them until the closure months
+  are known. Many tours start at a lift top; the lift rule applies.
+
 ### Land Tirol open data (data.gv.at, tiris) — reference layers, not walks
 
 There is **no walk list with figures** in Tirol's open data. What exists is
@@ -151,6 +177,27 @@ named.
 | Dölsach | 2010 lead order repealed in December 2024; dog-waste rules only | doelsach.at |
 | Nußdorf-Debant, Virgen | State law only | oesterreich.gv.at |
 | Matrei, Kals, St. Jakob i. D., Obertilliach, Kartitsch, Amlach | Nothing published online | checked commune sites, oesterreich.gv.at, RIS |
+
+### North Tyrol communes (added 1 December 2026)
+
+oesterreich.gv.at has a "Leben in der Gemeinde" page for 92 Tyrolean
+communes; 43 of them give their own lead order there. Each walk states its
+commune's rule where one is published, and the Tyrol default otherwise. RIS
+full-text search (1 December 2026) finds no Tyrolean nature-protection order
+with a dog rule; the Almschutzverordnung and the Landes-Polizeigesetz are the
+Land rules that mention dogs.
+
+| Commune | Rule found (oesterreich.gv.at, read 1 December 2026) |
+|---|---|
+| Thiersee | Lead everywhere outside buildings and fenced plots |
+| Obernberg am Brenner | Short lead in the village, on farmland 15 March–31 October, and all year on named paths incl. the Seeweg to the lake |
+| Leutasch | Lead all year in the village, on pastures and on walking, hiking and cycling paths outside it (except the south-bank Ache path, Öfen–Gaistal) |
+| Telfs | Lead (2 m) on field, walking, hiking and cycle paths outside the village and on grazed pasture |
+| Neustift im Stubaital | Short lead in villages, on the Kampl–Neustift–Milders riverside paths and named commune paths |
+| Wattens, Volders | Lead (5 m) everywhere outside buildings (Wattens: not Vögelsberg; not the open east 1 Nov–31 Mar) |
+| Absam | Lead on map-marked areas (map at the commune office): state "lead throughout" |
+| Kufstein | Lead round the Hechtsee and in named parks |
+| Scharnitz | Lead in the village and public grounds |
 
 ### Carinthia (Gailtal, Lesachtal)
 

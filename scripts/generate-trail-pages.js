@@ -216,6 +216,12 @@ function tr(text) {
 
 const IT_NUMBER = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 6 });
 /** A number as the page's language writes it: 5.2 in English, 5,2 in Italian. */
+// Kilometres read to one decimal: a nearby walk once showed as "9.528 km".
+function km(value) {
+  const n = Number(value);
+  return num(Number.isFinite(n) && typeof value !== 'string' ? Math.round(n * 10) / 10 : value);
+}
+
 function num(value) {
   if (LANG !== 'it') return value;
   if (typeof value === 'number' && Number.isFinite(value)) return IT_NUMBER.format(value);
@@ -781,8 +787,16 @@ function seasonTagsHtml(t) {
   const sun = sunTag
     ? `<span class="dp-badge sp-tag sp-tag--sun sp-tag--sun-${sunTag.kind}" data-season-out="${sunMonths}" hidden><span>${escapeHtml(L(sunTag.kind === 'sunny' ? 'Sunny in winter' : 'Little winter sun'))}</span></span>`
     : '';
+  // Audit 6: one season chip. In season it reads "In season · June to
+  // October", shown only in those months; out of season the tag above says
+  // when the walk is back. A walk good all year says so all year.
+  const range = seasonWords.bestRange(t.season);
+  const inMonths = seasonWords.MONTH_NAMES.map((_, i) => (seasonWords.outOfSeason(t.season, i + 1) ? 0 : 1)).join('');
+  const bestChip = range === 'all-year'
+    ? `<span class="dp-badge sp-tag sp-tag--best"><span>${escapeHtml(L('Good all year'))}</span></span>`
+    : `<span class="dp-badge sp-tag sp-tag--best" data-season-out="${inMonths}" hidden><span>${escapeHtml(L('In season · {range}', { range }))}</span></span>`;
   return `${out}
-    <span class="dp-badge sp-tag sp-tag--best"><span>${escapeHtml(best)}</span></span>
+    ${bestChip}
     ${dog}
     ${sun}
     <script>(function(){var m=new Date().getMonth();document.querySelectorAll('.sp-tag[data-season-out]').forEach(function(tag){if(tag.getAttribute('data-season-out').charAt(m)==='1')tag.hidden=false;});})();</script>`;
@@ -933,7 +947,7 @@ function nearbySection(t, slug, all) {
   const items = picks.map((o) =>
     `<a class="sp-near" href="${rootPrefix()}trail.html?id=${encodeURIComponent(o.slug || o.id)}">
         <span class="sp-near-name">${escapeHtml(nm(o))}</span>
-        <span class="sp-near-meta"><span class="dp-badge dp-badge--${o.safetyLevel}"><span data-dp-icon="${o.safetyLevel === 'low-risk' ? 'verified' : 'warning'}" data-dp-icon-size="13" aria-hidden="true"></span><span>${displaySafetyLabel(o)}</span></span> ${L('{km} km', { km: num(o.distance) })}</span>
+        <span class="sp-near-meta"><span class="dp-badge dp-badge--${o.safetyLevel}"><span data-dp-icon="${o.safetyLevel === 'low-risk' ? 'verified' : 'warning'}" data-dp-icon-size="13" aria-hidden="true"></span><span>${displaySafetyLabel(o)}</span></span> ${L('{km} km', { km: km(o.distance) })}</span>
       </a>`
   ).join('\n      ');
   const hub = VALLEY_GUIDES[t.valley];
@@ -1068,12 +1082,11 @@ function renderTrailPage(t, slug, all) {
     const leg = !!(shown !== t && shown.oneWayOf);
     const hours = routeReturn.formatDuration(shown.hours);
     return [
-      [L('Distance'), L('{km} km', { km: num(shown.distance) })],
+      [L('Distance'), L('{km} km', { km: km(shown.distance) })],
       [back ? L('Up, same down') : L('Elevation gain'), shown.elevation != null ? `${leg ? '≈ ' : ''}${L('{m} m', { m: num(shown.elevation) })}` : null],
       [L('Highest point'), highest !== null ? L('{m} m', { m: num(highest) }) : null],
       [L('Duration'), leg ? L('Not given') : hours ? `${back ? '≈ ' : ''}${hours}` : null],
       [L('Terrain'), terrain],
-      [L('Trail rating'), displaySafetyLabel(t)],
       [L('Area'), `${t.area} · ${regionLabel}`],
     ]
       .filter(([, v]) => v != null && v !== '')
@@ -1156,7 +1169,7 @@ function renderTrailPage(t, slug, all) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: L('All trails'), item: browseUrl },
+      { '@type': 'ListItem', position: 1, name: L('Trails'), item: browseUrl },
       { '@type': 'ListItem', position: 2, name: regionLabel, item: browseUrl },
       { '@type': 'ListItem', position: 3, name: nm(t), item: canonical },
     ],
@@ -1193,7 +1206,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${up}styles.css?v=20261126-3">
+<link rel="stylesheet" href="${up}styles.css?v=20261201-13">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
@@ -1291,21 +1304,21 @@ ${JSON.stringify(breadcrumbLd, null, 1)}
   <div class="links">
     <a href="${sitePageHref('browse-trails.html')}" class="active">${L('Trails')}</a>
     <a href="${sitePageHref('browse-trails.html')}#collections">${L('Collections')}</a>
-    <a href="../safety-guide.html">${L('Safety library')}</a>
-    <a href="${sitePageHref('journal.html')}">${L('My walk journal')}</a>
+    <a href="../safety-guide.html">${L('Dog safety')}</a>
+    <a href="${sitePageHref('journal.html')}">${L('My walks')}</a>
     <a class="account-btn" href="/?view=login&amp;next=${it ? `${IT_DIR}/` : ''}trails/${slug}.html" data-i18n="nav.login">${L('Log in')}</a>
   </div>
 </div>
 
 <div class="wrap sp-hero">
-  <div class="sp-breadcrumb"><a href="${sitePageHref('browse-trails.html')}">${L('All trails')}</a> › ${escapeHtml(regionLabel)} › ${escapeHtml(t.valley || t.area)}</div>
+  <div class="sp-breadcrumb"><a href="${sitePageHref('browse-trails.html')}">${L('Trails')}</a> › ${escapeHtml(regionLabel)} › ${escapeHtml(t.valley || t.area)}</div>
   <h1>${escapeHtml(nm(t))}</h1>
   ${t.nameGloss ? `<p class="sp-gloss">${escapeHtml(tr(t.nameGloss))}</p>` : ''}
   <div class="sp-badges">
     ${seasonTagsHtml(t)}
     <span class="dp-badge dp-badge--${t.safetyLevel}"><span data-dp-icon="${t.safetyLevel === 'low-risk' ? 'verified' : 'warning'}" data-dp-icon-size="13" aria-hidden="true"></span><span>${displaySafetyLabel(t)}</span></span>
     ${badge}
-    ${t.paid ? `<span class="dp-badge dp-badge--neutral"><span>${L('Paid access')}</span></span>` : ''}
+    ${t.paid ? `<span class="dp-badge dp-badge--neutral" title="${escapeHtml(L('A toll road, paid parking or a lift ticket on the way to the start'))}"><span>${L('Fee to reach the start')}</span></span>` : ''}
     ${openChairlift ? `<span class="dp-badge dp-badge--caution"><span data-dp-icon="warning" data-dp-icon-size="13" aria-hidden="true"></span><span>${L('Chairlift-assisted · not for most dogs')}</span></span>` : ''}
   </div>
   ${openChairlift ? `<p class="sp-lift-warning">${L('<strong>This route depends on an open chairlift{lift}.</strong> A dog that is not used to one can panic and fall, which can be fatal. ORMA recommends it only for a dog of 8 kg or under that rides calmly held on a lap, harnessed and on a lead; for every other dog it is graded as not recommended.', { lift: t.liftAccess.name ? ` (${escapeHtml(t.liftAccess.name)})` : '' })}</p>` : ''}
@@ -1392,7 +1405,7 @@ ${reviewRecord}
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">${L('Caring for your dog')}</div>
+      <div class="hp-footer-h">${L('Dog safety')}</div>
       <div class="hp-footer-links">
         <a href="../guides/heat-overheating.html">${L('Heat and your dog')}</a>
         <a href="../guides/paw-protection.html">${L('Paw protection')}</a>
@@ -1401,9 +1414,9 @@ ${reviewRecord}
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">${L('Your walks')}</div>
+      <div class="hp-footer-h">${L('My walks')}</div>
       <div class="hp-footer-links">
-        <a href="${sitePageHref('journal.html')}">${L('My walk journal')}</a>
+        <a href="${sitePageHref('journal.html')}">${L('My walks')}</a>
         <a href="${sitePageHref('saved.html')}">${L('Saved trails')}</a>
         <a href="${sitePageHref('downloads.html')}">${L('Downloaded trails')}</a>
         <a href="${sitePageHref('walk.html')}">${L('Record a walk')}</a>
@@ -1434,7 +1447,7 @@ ${reviewRecord}
 
 <script src="${up}icon-system.js?v=20260717" defer></script>
 <script src="${up}daylight.js?v=20261126-1" defer></script>
-${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261030-1"></script>
+${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261202-70"></script>
 </body>
 </html>
 `;

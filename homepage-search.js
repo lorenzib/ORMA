@@ -56,7 +56,7 @@
   var state = {
     query: '', dog: 'medium',
     duration: 'day', dist: 'any', diff: 'any', terrain: 'any', shade: 'any', minMatch: 0, hasWater: false,
-    searched: false, focused: false, menu: null, custom: null, activeSuggest: -1,
+    theme: '', searched: false, focused: false, menu: null, custom: null, activeSuggest: -1,
     wizOpen: false, wizStep: 0,
     wiz: { name: '', size: 'medium', energy: 'medium', terrainTol: 'any', heat: false, chairlift: '' },
   };
@@ -70,15 +70,24 @@
   var DURATION_SEG = [{ label: t('hp.filters.dayHikes', 'Day hikes'), v: 'day' }, { label: t('hp.filters.multiDay', 'Multi-day'), v: 'multi' }];
   var DIST_SEG = [{ label: t('hp.filters.any', 'Any'), v: 'any' }, { label: t('hp.filters.under5', 'Under 5 km'), v: 'u5' }, { label: t('hp.filters.5to10', '5–10 km'), v: '5to10' }, { label: t('hp.filters.10plus', '10 km+'), v: '10p' }];
   var DIFF_SEG = [{ label: t('hp.filters.any', 'Any'), v: 'any' }, { label: t('hp.filters.lowRisk', 'Low risk'), v: 'low-risk' }, { label: t('hp.filters.moderate', 'Moderate risk'), v: 'moderate' }, { label: t('hp.filters.caution', 'Higher risk'), v: 'caution' }];
-  var TERRAIN_SEG = [{ label: t('hp.filters.any', 'Any'), v: 'any' }, { label: t('hp.filters.gentle', 'Gentle only'), v: 'soft' }, { label: t('hp.filters.mixed', 'Up to moderate'), v: 'mixed' }, { label: t('hp.filters.rocky', 'Steep is okay'), v: 'rocky' }];
+  var TERRAIN_SEG = [{ label: t('hp.filters.any', 'Any'), v: 'any' }, { label: t('hp.filters.gentle', 'Easy only'), v: 'soft' }, { label: t('hp.filters.mixed', 'Up to moderate'), v: 'mixed' }, { label: t('hp.filters.rocky', 'Demanding is okay'), v: 'rocky' }];
   var MATCH_SEG = [{ label: t('hp.filters.any', 'Any'), v: 0 }, { label: '60%+', v: 60 }, { label: '75%+', v: 75 }, { label: '85%+', v: 85 }];
 
-  var POPULAR = [
-    { label: 'Lago di Braies', apply: function () { state.query = 'Braies'; state.searched = true; } },
-    { label: 'Alpe di Siusi', apply: function () { state.query = 'Alpe di Siusi'; state.searched = true; } },
-    { label: t('hp.popular.shadyShort', 'Shady & short'), apply: function () { state.query = ''; state.shade = '40'; state.dist = 'u5'; state.searched = true; } },
-    { label: t('hp.popular.nearWater', 'Near water'), apply: function () { state.query = 'Carezza'; state.searched = true; } },
-  ];
+  // The chips under the search box follow the season (seasonal-chips.js):
+  // "This autumn: Chestnuts & vineyards" in November, the summer lakes in July.
+  var SEASON_ICONS = {
+    autumn: '<path d="M5 19c0-8 5-14 14-14 0 9-6 14-14 14z"></path><path d="M5 19l8-8"></path>',
+    winter: '<path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"></path><path d="M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5"></path>',
+    spring: '<path d="M12 21v-8"></path><path d="M12 13c0-4 3-7 7-7 0 4-3 7-7 7z"></path><path d="M12 15c0-3-2.5-5.5-6-5.5 0 3 2.5 5.5 6 5.5z"></path>',
+    summer: '<circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"></path>',
+  };
+  var seasonChips = { id: 'summer', label: '', chips: [] };
+  function applyChip(chip) {
+    state.query = ''; state.theme = ''; state.searched = true;
+    if (chip.theme) state.theme = chip.theme;
+    else if (chip.shadyShort) { state.shade = '40'; state.dist = 'u5'; }
+    else if (chip.query) state.query = chip.query;
+  }
 
   // ---- element refs ----
   var el = {
@@ -104,6 +113,7 @@
     searchStatus: document.getElementById('hpSearchStatus'),
     searchBtn: document.getElementById('hpSearchBtn'),
     popular: document.getElementById('hpPopular'),
+    popularLabel: document.getElementById('hpPopularLabel'),
     guestTitle: document.getElementById('hpGuestTitle'),
     guestSub: document.getElementById('hpGuestSub'),
     guestCta: document.getElementById('hpGuestCta'),
@@ -261,6 +271,7 @@
       terrain: state.terrain === 'any' ? '' : state.terrain,
       heat: state.shade === '40' ? 'shade-40' : state.shade === '60' ? 'shade-60' : '',
       minMatch: state.minMatch ? String(state.minMatch) : '',
+      theme: state.theme,
     };
   }
 
@@ -296,6 +307,7 @@
       terrain: state.terrain === 'any' ? '' : state.terrain,
       heat: state.shade === '40' ? 'shade-40' : state.shade === '60' ? 'shade-60' : '',
       water: state.hasWater,
+      theme: state.theme,
     };
   }
 
@@ -315,7 +327,8 @@
     if (fstate.heat === 'shade-40' && (t.shadeCoverage || 0) < 40) return false;
     if (fstate.heat === 'shade-60' && (t.shadeCoverage || 0) < 60) return false;
     if (fstate.terrain) {
-      var rank = typeof t.terrainRank === 'number' ? t.terrainRank : 1;
+      var rank = window.DoloPawsTrailLevel ? window.DoloPawsTrailLevel.rankOf(t)
+        : typeof t.terrainRank === 'number' ? t.terrainRank : 1;
       if (fstate.terrain === 'soft' && rank > 0) return false;
       if (fstate.terrain === 'mixed' && rank > 1) return false;
       if (fstate.terrain === 'rocky' && rank > 2) return false;
@@ -429,7 +442,9 @@
   function renderFiltersPanel() {
     el.durationSeg.innerHTML = segHtml(DURATION_SEG, state.duration, 'duration');
     el.distSeg.innerHTML = segHtml(DIST_SEG, state.dist, 'dist');
-    el.diffSeg.innerHTML = segHtml(DIFF_SEG, state.diff, 'diff');
+    // The trail rating was the steepest stretch under another name; Steepness
+    // is the one filter for it now (owner, 2 Dec 2026).
+    if (el.diffSeg) el.diffSeg.innerHTML = segHtml(DIFF_SEG, state.diff, 'diff');
     el.terrainSeg.innerHTML = segHtml(TERRAIN_SEG, state.terrain, 'terrain');
     el.matchSeg.innerHTML = segHtml(MATCH_SEG, state.minMatch, 'minMatch');
     el.matchLabel.textContent = tr('hp.filters.minMatchFor', 'Minimum match for {name}', { name: dogMeta().name });
@@ -452,8 +467,8 @@
       el.guestSub.textContent = t('hp.guest.custom.sub', 'Browse all trails to see {name}’s complete ranking.', custom);
       el.guestCtaLabel.textContent = t('hp.guest.custom.cta', 'Browse {name}’s matches', custom);
     } else if (state.dog === 'medium') {
-      el.guestTitle.textContent = t('hp.guest.medium.title', 'Scores use a medium-dog profile.');
-      el.guestSub.textContent = t('hp.guest.medium.sub', 'Add your dog for personalised matches. Create a free account only when you choose to save.');
+      el.guestTitle.textContent = t('hp.guest.medium.title', 'No dog added yet.');
+      el.guestSub.textContent = t('hp.guest.medium.sub', 'Scores use a medium dog until you add yours.');
       el.guestCtaLabel.textContent = t('hp.guest.addDog', 'Add your dog');
     } else {
       var preset = { name: dogMeta().name };
@@ -589,12 +604,10 @@
     }
     var season = '';
     var words = window.DoloPawsTrailSeasonWords;
-    var best = words ? words.bestTime(trail.season, true) : '';
-    if (best) {
-      var month = new Date().getMonth() + 1;
-      var outLabel = words.outOfSeasonTag(trail.season, month, true);
-      season = (outLabel ? '<span class="browse-season browse-season--out">' + esc(outLabel) + '</span>' : '') +
-        '<span class="browse-season browse-season--best">' + esc(best) + '</span>' +
+    var month = new Date().getMonth() + 1;
+    var chip = words && words.seasonChip ? words.seasonChip(trail.season, month, true) : null;
+    if (chip) {
+      season = '<span class="browse-season browse-season--' + (chip.out ? 'out' : 'best') + '">' + esc(chip.label) + '</span>' +
         (words.dogSeasonsNow ? words.dogSeasonsNow(trail.season, month) : []).map(function (r) {
           return '<span class="browse-season browse-season--dog">' + esc(r.label) + '</span>';
         }).join('') +
@@ -835,6 +848,7 @@
     state.duration = 'day';
     state.dist = 'any'; state.diff = 'any'; state.terrain = 'any';
     state.shade = 'any'; state.minMatch = 0; state.hasWater = false;
+    state.theme = '';
   }
 
   function runSearch() {
@@ -843,8 +857,15 @@
 
   // ---- static one-time setup ----
   function setupStatic() {
-    el.popular.innerHTML = POPULAR.map(function (p, i) {
-      return '<button type="button" class="hp-chip" data-pop="' + i + '">' + esc(p.label) + '</button>';
+    var chips = window.OrmaSeasonalChips;
+    if (chips) seasonChips = chips.chipsFor(new Date(), trails);
+    if (el.popularLabel && seasonChips.label) {
+      el.popularLabel.innerHTML = '<svg class="hp-popular-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+        (SEASON_ICONS[seasonChips.id] || '') + '</svg>' + esc(seasonChips.label);
+      el.popularLabel.setAttribute('data-season', seasonChips.id);
+    }
+    el.popular.innerHTML = seasonChips.chips.map(function (p, i) {
+      return '<button type="button" class="hp-chip" data-pop="' + i + '">' + esc(p.text) + '</button>';
     }).join('');
   }
 
@@ -1152,7 +1173,7 @@
 
     el.popular.addEventListener('click', function (e) {
       var b = e.target.closest('[data-pop]'); if (!b) return;
-      POPULAR[parseInt(b.getAttribute('data-pop'), 10)].apply();
+      applyChip(seasonChips.chips[parseInt(b.getAttribute('data-pop'), 10)]);
       if (el.search) el.search.value = state.query;
       runSearch();
     });

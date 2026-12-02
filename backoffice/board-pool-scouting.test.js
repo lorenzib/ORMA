@@ -37,6 +37,21 @@ describe('the scouting lane runs again, Monday to Saturday',()=>{
     expect(workflow).toContain('node backoffice/cli/board-pool-scouting.js');
   });
 
+  test('extra screening runs every three hours; only the 10:00 run admits selections',()=>{
+    expect(workflow).toContain("cron: '0 1,4,7,13,16,19,22 * * *'");
+    expect(workflow).toContain("github.event.schedule != '0 1,4,7,13,16,19,22 * * *'");
+  });
+
+  test('a run screens 25 tours by default, with time for all of them',()=>{
+    expect(lane.DEFAULT_PER_RUN).toBe(25);
+    expect(lane.DEFAULT_PER_RUN).toBeLessThanOrEqual(lane.MAX_PER_RUN);
+    expect(workflow).toContain("default: '25'");
+    expect(workflow).toContain("vars.ORMA_BOARD_SCOUT_PER_RUN || '25'");
+    // 12 tours took up to 48 minutes; leave room for twice that and slow hosts.
+    const screen=workflow.split('admit-selected-candidates:')[0];
+    expect(Number(screen.match(/timeout-minutes:\s*(\d+)/)[1])).toBeGreaterThanOrEqual(Math.ceil(48/12*lane.DEFAULT_PER_RUN*1.5));
+  });
+
   test('screening does not hold the worker lock; only collecting selections does',()=>{
     const [screen,admit]=workflow.split('admit-selected-candidates:');
     expect(screen).toContain('group: orma-board-pool-scouting');
@@ -71,6 +86,17 @@ describe('the lane skips pools a laptop session holds',()=>{
     expect(why['Listed Claim']).toBe('claimed by a laptop session');
     expect(why['Swiss Board']).toMatch(/outside the lane's scope/);
     expect(why['Owner Board']).toMatch(/owner call/);
+  });
+
+  test('every lane region is a real region id, and any spelling of it matches',()=>{
+    const manifest=JSON.parse(fs.readFileSync(path.join(root,'data/regions-manifest.json'),'utf8'));
+    const regions=manifest.regions||manifest;const ids=Array.isArray(regions)?regions.map(region=>region.id):Object.keys(regions);
+    for(const region of lane.LANE_REGIONS)expect(ids).toContain(region);
+    for(const spelling of ['frenchalps','french-alps','French Alps','FRENCH ALPS']){
+      const queue=lane.parseQueue(`| # | Pool | Region | Box | Notes | Status |\n|---|---|---|---|---|---|\n| 1 | A Board | ${spelling} | | | queued |`);
+      expect(lane.availablePools(queue)[0].skip).toBeNull();
+    }
+    expect(lane.unavailableBecause({publisher:'X',region:'switzerland',status:'queued'},[])).toMatch(/outside the lane's scope/);
   });
 
   test('a status it does not recognise counts as taken',()=>{
@@ -169,6 +195,16 @@ describe('scouted walks go through RULES.md',()=>{
     expect(result.notes.join(' ')).not.toMatch(/no Natura 2000 site/);
     const noSearch=lane.classifyWalk({stage:go,build:clean,roads:quiet,natura2000:{hits:{}}});
     expect(noSearch).toEqual(expect.objectContaining({verdict:'held',rule:'photo-check-not-run'}));
+  });
+
+  test('Natura 2000 points the EEA service never answered are not an all-clear',()=>{
+    const notes=n2000=>lane.classifyWalk({stage:go,build:clean,roads:quiet,photos:photo,natura2000:n2000}).notes.join(' ');
+    expect(notes({points:12,hits:{},failed:12})).toMatch(/Natura 2000 check not run/);
+    expect(notes({points:12,hits:{},failed:1})).toMatch(/Natura 2000 check not run/);
+    expect(notes({points:12,hits:{},failed:1})).not.toMatch(/no Natura 2000 site/);
+    expect(notes({points:12,hits:{'IT1110080 Val Troncea (layer 0)':3},failed:2}))
+      .toMatch(/IT1110080 Val Troncea.*2 of 12 points not checked/);
+    expect(notes({points:12,hits:{},failed:0})).toMatch(/no Natura 2000 site on the line/);
   });
 
   test('a tour whose photo search did not run stays unscreened for the next run',()=>{

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mori-nagia-grom",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.5,
+    "ascentM": 81,
+    "highestPointM": 776,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 95
+  },
+  "trailhead": {
+    "lat": 45.864732,
+    "lng": 10.94991,
+    "label": "The meadow by the bus stop at the start of Manzano, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The site has narrow trenches, a rock-cut passage, caves and a viewpoint fenced with barbed wire: keep your dog close, and on a short lead by the wire.",
+    "The first climb is a steep mule track with a cobbled stretch, and there is a narrow stairway in the trenches: take them slowly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The First World War trenches of the Nagià Grom": "Le trincee della Grande Guerra sul Nagià Grom",
+    "The meadow by the bus stop at the start of Manzano, the published start": "Il prato vicino alla fermata dell’autobus all’inizio di Manzano, la partenza ufficiale",
+    "The site has narrow trenches, a rock-cut passage, caves and a viewpoint fenced with barbed wire: keep your dog close, and on a short lead by the wire.": "Il sito ha trincee strette, un passaggio scavato nella roccia, caverne e un punto panoramico delimitato da filo spinato: tieni il cane vicino, e al guinzaglio corto vicino al filo.",
+    "The first climb is a steep mule track with a cobbled stretch, and there is a narrow stairway in the trenches: take them slowly.": "La prima salita è una ripida mulattiera con un tratto selciato, e nelle trincee c’è una stretta scalinata: affrontale con calma."
+  }
+}

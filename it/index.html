@@ -29,7 +29,7 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
    Firebase resolves. The homepage controller clears the class once real
    auth answers. */
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
-<link rel="stylesheet" href="/styles.css?v=20261126-3">
+<link rel="stylesheet" href="/styles.css?v=20261201-13">
 <link rel="stylesheet" href="/homepage-mobile.css?v=20260916-1">
   <link rel="stylesheet" href="/homepage-editorial.css?v=20261123-7">
 <link rel="stylesheet" href="/geo-filters.css?v=20260904-1">
@@ -42,8 +42,8 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
   <div class="links">
     <a href="/it/browse-trails.html" data-i18n="account.nav.browse">Sentieri</a>
     <a href="/collections.html" data-i18n="account.nav.collections">Raccolte</a>
-    <a href="/it/safety-guide.html" data-i18n="account.nav.safety">Guide di sicurezza</a>
-    <a href="/journal.html" data-i18n="account.nav.journal">Il mio diario delle passeggiate</a>
+    <a href="/it/safety-guide.html" data-i18n="account.nav.safety">Sicurezza del cane</a>
+    <a href="/journal.html" data-i18n="account.nav.journal">Le mie passeggiate</a>
     <button id="accountBtn" class="account-btn" data-i18n="nav.login">Accedi</button>
   </div>
 </div>
@@ -56,8 +56,8 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
   <div class="hp-guestbar hp-guestbar--homepage">
     <div class="hp-guestbar-copy">
       <span class="hp-guestbar-kicker" data-i18n="hp.guest.kicker">Modalità ospite</span>
-      <b id="hpGuestTitle" data-i18n="hp.guest.medium.title">I punteggi usano il profilo di un cane di taglia media.</b>
-      <span id="hpGuestSub" data-i18n="hp.guest.medium.sub">Aggiungi il tuo cane per abbinamenti personalizzati. Crea un account gratuito solo quando decidi di salvare.</span>
+      <b id="hpGuestTitle" data-i18n="hp.guest.medium.title">Nessun cane aggiunto.</b>
+      <span id="hpGuestSub" data-i18n="hp.guest.medium.sub">I punteggi usano un cane di taglia media finché non aggiungi il tuo.</span>
     </div>
     <button type="button" class="hp-guestbar-cta hp-dog-profile-cta" id="hpGuestCta">
       <span id="hpGuestCtaLabel" data-i18n="hp.guest.addDog">Aggiungi il tuo cane</span>
@@ -84,7 +84,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
       <div class="hp-searchcard">
         <div class="hp-search-row">
           <svg class="hp-search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-          <input id="hpSearch" type="text" placeholder="Cerca una valle, un lago o un sentiero, es. Braies, Carezza" data-i18n-ph="hp.search.ph" aria-label="Cerca sentieri" data-i18n-aria-label="hp.search.aria" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hpSuggest" autocomplete="off">
+          <input id="hpSearch" type="text" placeholder="Cerca una valle o un sentiero" data-i18n-ph="hp.search.ph" aria-label="Cerca sentieri" data-i18n-aria-label="hp.search.aria" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hpSuggest" autocomplete="off">
           <div class="hp-menuwrap">
             <button type="button" id="hpDogPill" class="hp-dogpill" aria-haspopup="true" aria-expanded="false"><span class="hp-dog-emoji">🐾</span><span id="hpDogLabel" data-i18n="hp.preset.medium.name">Cane di taglia media</span> ▾</button>
             <div class="hp-menu hp-menu-right" id="hpDogMenu" hidden>
@@ -105,9 +105,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
               <div class="hp-seg" id="hpDurationSeg"></div>
               <div class="hp-fsec" data-i18n="hp.filters.distance">Distanza</div>
               <div class="hp-seg" id="hpDistSeg"></div>
-              <div class="hp-fsec" data-i18n="hp.filters.rating">Valutazione del sentiero</div>
-              <div class="hp-seg" id="hpDiffSeg"></div>
-              <div class="hp-fsec" data-i18n="hp.filters.terrain">Pendenza</div>
+              <div class="hp-fsec" data-i18n="hp.filters.terrain">Livello del percorso</div>
               <div class="hp-seg" id="hpTerrainSeg"></div>
               <div class="hp-fsec" id="hpMatchLabel" data-i18n="hp.filters.minMatch">Abbinamento minimo</div>
               <div class="hp-seg" id="hpMatchSeg"></div>
@@ -118,14 +116,14 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
               <button type="button" class="hp-fapply" id="hpFiltersApply" data-i18n="hp.filters.show">Mostra sentieri</button>
             </div>
           </div>
-          <button type="button" class="hp-search-btn" id="hpSearchBtn" data-i18n="hp.search.go">Cerca →</button>
+          <button type="button" class="hp-search-btn" id="hpSearchBtn" data-i18n="hp.search.go">Cerca</button>
         </div>
         <div class="hp-suggest" id="hpSuggest" role="listbox" aria-label="Suggerimenti di sentieri" data-i18n-aria-label="hp.search.suggestionsAria" hidden></div>
         <span id="hpSearchStatus" class="sr-only" role="status" aria-live="polite"></span>
       </div>
 
       <div class="hp-popular">
-        <span class="hp-popular-label" data-i18n="hp.popular.label">Popolari:</span>
+        <span class="hp-popular-label" id="hpPopularLabel">Popolari:</span>
         <span id="hpPopular"></span>
       </div>
     </div>
@@ -172,8 +170,8 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
     <nav class="li-nav" aria-label="Sito" data-i18n-aria-label="page.index.site">
       <a href="/it/browse-trails.html" data-i18n="account.nav.browse">Sentieri</a>
       <a href="/collections.html" data-i18n="account.nav.collections">Raccolte</a>
-      <a href="/it/safety-guide.html" data-i18n="account.nav.safety">Guide di sicurezza</a>
-      <a href="/journal.html" data-i18n="account.nav.journal">Il mio diario delle passeggiate</a>
+      <a href="/it/safety-guide.html" data-i18n="account.nav.safety">Sicurezza del cane</a>
+      <a href="/journal.html" data-i18n="account.nav.journal">Le mie passeggiate</a>
     </nav>
     <div class="li-top-spacer"></div>
     <div class="li-top-actions">
@@ -292,6 +290,17 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
           <a class="li-menu-item li-plan-route" href="/route-planner.html"><span class="li-menu-title" data-i18n="page.index.drawYourOwnRouteNew">Disegna il tuo percorso <span class="li-menu-badge">Nuovo</span></span><small data-i18n="page.index.loopOnewayOrOutAnd">Anello, solo andata o andata e ritorno · sperimentale</small></a>
         </div>
       </div>
+      <!-- Opened from the place in the headline ("in the Dolomites"): the
+           same Country, Region and Valley pickers as Trails and Collections,
+           in one menu instead of three dropdowns beside the search. -->
+      <div class="li-menu li-head-menu li-area-menu" id="liAreaMenu" role="dialog" aria-label="Dove cercare" hidden data-i18n-aria-label="page.index.whereToLook">
+        <div class="li-menu-kick" data-i18n="page.index.whereToLook">Dove cercare</div>
+        <div class="li-area-pickers" id="liAreaPickers" role="group" aria-label="Dove cercare" data-i18n-aria-label="page.index.whereToLook">
+          <span class="li-area-picker area-select-shell geo-filter-control"><select id="liCountrySelect" data-compact-label data-control-kicker="Country" data-kicker-until-selected aria-label="Paese" data-i18n-aria-label="browse.geo.country"></select></span>
+          <span class="li-area-picker area-select-shell geo-filter-control"><select id="liRegionSelect" data-compact-label data-control-kicker="Region" data-kicker-until-selected aria-label="Regione" data-i18n-aria-label="browse.geo.region"></select></span>
+          <span class="li-area-picker area-select-shell geo-filter-control"><select id="liValleySelect" data-compact-label data-control-kicker="Valley" data-kicker-until-selected aria-label="Valle" data-i18n-aria-label="browse.geo.valley"></select></span>
+        </div>
+      </div>
       <!-- Opened from "today" in the headline. -->
       <div class="li-menu li-head-menu" id="liDayMenu" role="dialog" aria-label="Quando cammini" hidden data-i18n-aria-label="page.index.whenYouAreWalking">
         <button type="button" class="li-head-option" data-li-day="0" data-i18n="page.index.today">Oggi</button>
@@ -320,13 +329,6 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
       <kbd class="li-search-shortcut" aria-hidden="true">⌘K</kbd>
       <div class="li-search-suggest" id="liSearchSuggest" role="listbox" aria-label="Percorsi consigliati" hidden data-i18n-aria-label="page.index.recommendedRoutes"></div>
     </div>
-    <!-- Where to look: the same Country, Region and Valley pickers as Trails
-         and Collections. The headline reads the place they set. -->
-    <div class="li-area-pickers" id="liAreaPickers" role="group" aria-label="Dove cercare" data-i18n-aria-label="page.index.whereToLook">
-      <span class="li-area-picker area-select-shell geo-filter-control"><select id="liCountrySelect" data-compact-label data-control-kicker="Country" data-kicker-until-selected aria-label="Paese" data-i18n-aria-label="browse.geo.country"></select></span>
-      <span class="li-area-picker area-select-shell geo-filter-control"><select id="liRegionSelect" data-compact-label data-control-kicker="Region" data-kicker-until-selected aria-label="Regione" data-i18n-aria-label="browse.geo.region"></select></span>
-      <span class="li-area-picker area-select-shell geo-filter-control"><select id="liValleySelect" data-compact-label data-control-kicker="Valley" data-kicker-until-selected aria-label="Valle" data-i18n-aria-label="browse.geo.valley"></select></span>
-    </div>
     <div class="li-mobile-actions" aria-label="Azioni sul sentiero" data-i18n-aria-label="page.index.trailActions">
     <div class="li-menuwrap" id="liFiltersWrap">
       <button type="button" id="liFiltersBtn" class="li-filt discovery-filter-trigger" aria-haspopup="true" aria-expanded="false">
@@ -345,12 +347,13 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         </div>
         <div class="li-fsec" data-i18n="browse.filters.distance">Distanza</div>
         <div class="li-seg" id="liDistSeg"></div>
-        <div class="li-fsec" data-i18n="browse.filters.rating">Valutazione del sentiero</div>
-        <div class="li-seg" id="liRiskSeg"></div>
-        <div class="li-fsec" data-i18n="browse.filters.terrain">Pendenza</div>
+        <div class="li-fsec" data-i18n="browse.filters.terrain">Livello del percorso</div>
         <div class="li-seg" id="liTerrainSeg"></div>
         <div class="li-fsec" id="liMatchSecLabel" data-i18n="browse.filters.minMatch">Abbinamento minimo</div>
         <div class="li-seg" id="liMatchSeg"></div>
+        <!-- How the cards look, not which walks show: kept with the filters
+             so the list header only holds what narrows the list. -->
+        <button type="button" id="liReasonsToggle" class="li-reasons-toggle" aria-pressed="false"><span class="li-reasons-word" data-i18n="page.index.hideReasons">Nascondi i motivi</span></button>
         <button type="button" class="li-apply" id="liFiltersApply" data-i18n="browse.filters.show">Mostra sentieri</button>
       </div>
     </div>
@@ -402,7 +405,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
           <a class="li-row-name" id="mapCalloutName" href="/it/#"></a>
           <div class="li-row-meta" id="mapCalloutMeta"></div>
           <div class="map-callout-info-row">
-            <div class="li-rating-row"><span class="li-rating-kick" data-i18n="browse.filters.rating">Valutazione del sentiero</span><span id="mapCalloutRating"></span></div>
+            <span id="mapCalloutRating"></span>
           </div>
           <div class="map-callout-actions">
             <a class="map-callout-open" id="mapCalloutOpen" href="/it/#" data-i18n="page.index.openTrail">Apri il sentiero →</a>
@@ -430,9 +433,6 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <div class="li-list-title-row">
           <h2 class="li-list-title" id="companionListTitle" data-i18n="account.nav.browse">Sentieri</h2>
           <span class="li-list-count" id="companionListCount"></span>
-          <!-- Out of the area and filters into the whole catalogue, still ranked
-               for the dog; once there it offers the way back. -->
-          <button type="button" class="li-list-showall" id="liShowAllTrails" hidden data-i18n="browse.saved.showAll">Mostra tutti i sentieri</button>
           <div class="li-list-tools">
             <!-- ORMA's own menu, like Filters and the headline's: a native
                  select opened the system's grey popup inside a pill. -->
@@ -445,10 +445,17 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
                 <button type="button" class="li-head-option li-sort-option" role="menuitemradio" data-li-sort="today" aria-checked="false" data-i18n="page.index.forToday">Per oggi</button>
               </div>
             </div>
-            <button type="button" id="liInSeason" class="li-saved-toggle li-season-toggle" aria-pressed="false" title="Solo le passeggiate di stagione questo mese" data-i18n-title="page.index.inSeasonTitle"><span data-i18n="page.index.inSeason">Di stagione</span></button>
-            <button type="button" id="liReasonsToggle" class="li-saved-toggle li-reasons-toggle" aria-pressed="false"><span class="li-reasons-word" data-i18n="page.index.hideReasons">Nascondi i motivi</span></button>
-            <button type="button" id="liViewSaved" class="li-saved-toggle" aria-pressed="false" aria-label="Sentieri salvati" data-i18n-aria-label="mobile.savedTrails"><span class="orma-saved-heart" aria-hidden="true">♥</span><span class="li-saved-word" data-i18n="card.saved">Salvato</span><span class="li-saved-count" id="liSavedOnlyCount">0</span></button>
+            <button type="button" id="liViewSaved" class="li-saved-toggle" aria-pressed="false" aria-label="Sentieri salvati" data-i18n-aria-label="mobile.savedTrails"><span class="orma-saved-heart" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 19.6 4.9 12.5a4.2 4.2 0 0 1 6-6l1.1 1.1 1.1-1.1a4.2 4.2 0 0 1 6 6z"/></svg></span><span class="li-saved-word" data-i18n="card.saved">Salvato</span><span class="li-saved-count" id="liSavedOnlyCount">0</span></button>
           </div>
+        </div>
+        <!-- What is narrowing the list, each with its own ×: In season, then
+             every filter that is on, then the way out to the whole catalogue. -->
+        <div class="li-active-row" id="liActiveRow">
+          <button type="button" id="liInSeason" class="li-active-chip li-season-toggle" aria-pressed="false" title="Solo le passeggiate di stagione questo mese" data-i18n-title="page.index.inSeasonTitle"><span data-i18n="page.index.inSeason">Di stagione</span></button>
+          <span class="li-active-chips" id="liActiveChips"></span>
+          <!-- Out of the area and filters into the whole catalogue, still ranked
+               for the dog; once there it offers the way back. -->
+          <button type="button" class="li-list-showall" id="liShowAllTrails" hidden data-i18n="browse.saved.showAll">Mostra tutti i sentieri</button>
         </div>
       </div>
       <div class="li-rows" id="returningTrailList"></div>
@@ -519,7 +526,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">Prendersi cura del cane</div>
+      <div class="hp-footer-h">Sicurezza del cane</div>
       <div class="hp-footer-links">
         <a href="/it/guides/heat-overheating.html">Il caldo e il tuo cane</a>
         <a href="/it/guides/paw-protection.html">Proteggere le zampe</a>
@@ -528,9 +535,9 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">Le tue passeggiate</div>
+      <div class="hp-footer-h">Le mie passeggiate</div>
       <div class="hp-footer-links">
-        <a href="/journal.html">Il mio diario delle passeggiate</a>
+        <a href="/journal.html">Le mie passeggiate</a>
         <a href="/saved.html">Sentieri salvati</a>
         <a href="/downloads.html">Sentieri scaricati</a>
         <a href="/walk.html">Registra una passeggiata</a>
@@ -559,9 +566,9 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
   </div>
 </footer>
 
-<script src="/mobile-nav.js?v=20261030-1"></script>
+<script src="/mobile-nav.js?v=20261202-70"></script>
 <script src="/accessibility-runtime.js?v=20260815-4" defer></script>
-<script src="/i18n.js?v=20261128-11"></script>
+<script src="/i18n.js?v=20261202-70"></script>
 <script type="module" src="/firebase-init.js?v=20261107-1"></script>
 <script src="/icon-system.js?v=20260901-1" defer></script>
 <script src="/trail-card-visual.js?v=20260902-1" defer></script>
@@ -569,8 +576,9 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="/trust/evidence-v1.js?v=20261006-2" defer></script>
 <script src="/scoring/recommendation-v1.js?v=20261126-3" defer></script>
 <script src="/scoring/recommendation-adapters-v1.js?v=20261126-3" defer></script>
+<script src="/trail-level.js?v=20261202-1" defer></script>
 <script src="/scoring-conditions.js?v=1" defer></script>
-<script src="/route-return.js?v=20261106-2" defer></script>
+<script src="/route-return.js?v=20261201-10" defer></script>
 <script src="/scoring.js?v=20260815-4" defer></script>
 <!-- Translates each scored factor by its code and folds the costless positives
      into one line, so a card says "Fine for Eddie: the terrain, the 3.6 km
@@ -580,15 +588,16 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="/trail-trust.js?v=20261118-1" defer></script>
 <!-- Shared discovery filter, so the guest homepage filters through the same
      logic and thresholds as Browse and the logged-in map. -->
-<script src="/trail-season-words.js?v=20261127-8" defer></script>
-<script src="/trail-search.js?v=20261128-3" defer></script>
+<script src="/trail-season-words.js?v=20261201-51" defer></script>
+<script src="/seasonal-chips.js?v=20261130-1" defer></script>
+<script src="/trail-search.js?v=20261128-1" defer></script>
 <script src="/discovery-filters.js?v=20261128-1" defer></script>
 <script src="/regions-runtime-manifest.js?v=20261121-7"></script>
 <script src="/regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
 <script src="/notifications-feed.js?v=20261023-1" defer></script>
 <script src="/regions-config.js?v=20261125-4" defer></script>
 <script src="/guest-context.js?v=20261030-1" defer></script>
-<script src="/auth-ui.js?v=20261030-1" defer></script>
+<script src="/auth-ui.js?v=20261201-53" defer></script>
 <script src="/discovery-state.js?v=20261125-4" defer></script>
 <script src="/map-runtime.js?v=20261128-12" defer></script>
 <script src="/map-style.js?v=20261120-3" defer></script>
@@ -599,10 +608,10 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="/trail-access-directions.js?v=20260815-4" defer></script>
 <script src="/trail-route-refs.js?v=20261119-5" defer></script>
 <script src="/area-dropdown.js" defer></script>
-<script src="/script.js?v=20261127-10" defer></script>
+<script src="/script.js?v=20261127-8" defer></script>
 <script src="/dog-wizard.js?v=20260917-1" defer></script>
 <script src="/collections-data.js?v=20260909-1" defer></script>
-<script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261127-4" defer></script>
+<script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261201-51" defer></script>
 <script src="/homepage-mobile.js?v=20261120-om1" defer></script>
 </body>
 </html>

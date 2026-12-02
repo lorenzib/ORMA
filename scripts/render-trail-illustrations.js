@@ -19,7 +19,9 @@
 
 const fs = require('fs');
 const path = require('path');
-const puppeteer = require('puppeteer');
+// puppeteer 25 is ESM-only: load it when a render runs, so requiring this
+// file (tests, other scripts) never pulls it in.
+const loadPuppeteer = () => import('puppeteer').then(m => m.default);
 const { loadProductionTrails } = require('./load-production-trails');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -119,7 +121,7 @@ async function main(){
   const list = JSON.parse(fs.readFileSync(LIST, 'utf8')).trails.filter(entry => !only || entry.id === only);
   const catalogue = new Map(loadProductionTrails(ROOT).map(trail => [trail.id, trail]));
   const overrides = JSON.parse(fs.readFileSync(OVERRIDES, 'utf8'));
-  const browser = await puppeteer.launch();
+  const browser = await (await loadPuppeteer()).launch();
   try {
     const page = await browser.newPage();
     await page.setViewport({ width: 1040, height: 650, deviceScaleFactor: 1.6 });

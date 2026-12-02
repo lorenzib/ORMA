@@ -67,17 +67,20 @@ describe('the pages', () => {
   test('a trail page carries both tags, the month shown by the reader’s clock', () => {
     const html = fs.readFileSync(path.join(__dirname, 'trails', 'col-raiser-seceda.html'), 'utf8');
     expect(html).toContain('data-season-out="111110000011"');
-    expect(html).toContain('<span>Best time: June to October</span>');
+    // Audit 6: one chip. In season it reads "In season · June to October" and
+    // shows only in those months; out of season the back-in tag shows instead.
+    expect(html).toContain('data-season-out="000001111100" hidden><span>In season · June to October</span>');
+    expect(html).not.toContain('<span>Best time: June to October</span>');
     expect(html).not.toContain('sp-plan-month');
     const it = fs.readFileSync(path.join(__dirname, 'it', 'trails', 'col-raiser-seceda.html'), 'utf8');
     expect(it).toContain('Fuori stagione');
-    expect(it).toContain('Periodo migliore: da giugno a ottobre');
+    expect(it).toContain('Di stagione · da giugno a ottobre');
   });
 
   test('the trail list and the app show the tags', () => {
     const list = fs.readFileSync(path.join(__dirname, 'browse-trails.html'), 'utf8');
     expect(list).toContain('${seasonTags(t)}');
     expect(list.indexOf('trail-season-words.js')).toBeGreaterThan(-1);
-    expect(fs.readFileSync(path.join(__dirname, 'trail-blueprint.js'), 'utf8')).toContain('trail-season-tag--best');
+    expect(fs.readFileSync(path.join(__dirname, 'trail-blueprint.js'), 'utf8')).toContain("trail-season-tag--${chip.out ? 'out' : 'best'}");
   });
 });

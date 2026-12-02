@@ -13,9 +13,14 @@ on:
       per_run:
         description: 'Tours to screen in this run (1-25)'
         required: false
-        default: '12'
+        default: '25'
   schedule:
     - cron: '0 10 * * 1-6'
+      timezone: Europe/Rome
+    # Extra screening runs every three hours (owner, 2 Dec 2026: "add as many
+    # walks as possible"). They only screen: admitting the CEO's selections,
+    # which can call a model, stays with the 10:00 run.
+    - cron: '0 1,4,7,13,16,19,22 * * *'
       timezone: Europe/Rome
 
 permissions:
@@ -30,11 +35,13 @@ jobs:
     concurrency:
       group: orma-board-pool-scouting
       cancel-in-progress: false
-    timeout-minutes: 90
+    # A 12-tour run took 40-48 minutes, most of it paced Commons and EEA
+    # queries; 25 tours take about twice that, so the limit leaves room.
+    timeout-minutes: 180
     env:
       FIREBASE_PROJECT_ID: dolopaws
       FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
-      ORMA_BOARD_SCOUT_PER_RUN: ${{ inputs.per_run || vars.ORMA_BOARD_SCOUT_PER_RUN || '12' }}
+      ORMA_BOARD_SCOUT_PER_RUN: ${{ inputs.per_run || vars.ORMA_BOARD_SCOUT_PER_RUN || '25' }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -56,7 +63,7 @@ jobs:
 
   admit-selected-candidates:
     needs: screen-board-pools
-    if: always() && (github.event_name == 'workflow_dispatch' || vars.ORMA_NEW_TRAIL_AUTOMATION_ENABLED == 'true')
+    if: always() && github.event.schedule != '0 1,4,7,13,16,19,22 * * *' && (github.event_name == 'workflow_dispatch' || vars.ORMA_NEW_TRAIL_AUTOMATION_ENABLED == 'true')
     runs-on: ubuntu-latest
     concurrency:
       group: orma-backoffice-worker

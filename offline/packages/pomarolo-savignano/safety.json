@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pomarolo-savignano",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.3,
+    "ascentM": 307,
+    "highestPointM": 507,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 45.926603,
+    "lng": 11.045924,
+    "label": "The centre of Pomarolo, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9269431,
+      "lng": 11.0452294,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.938565,
+      "lng": 11.056138,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9380521,
+      "lng": 11.0557102,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9384151,
+      "lng": 11.0551801,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9377621,
+      "lng": 11.0544739,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9290259,
+      "lng": 11.0419325,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9281547,
+      "lng": 11.042189,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9281475,
+      "lng": 11.0440904,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "APT Rovereto Vallagarina Monte Baldo grades the walk Media, and about 800 m of path is a mountain path (T2): wear proper shoes and take the rough stretches slowly with your dog.",
+    "About half the walk is on paved lanes and farm roads, with a short stretch on Via Borgo in Savignano: keep your dog close for traffic.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Pomarolo–Savignano loop": "L’anello Pomarolo–Savignano",
+    "The centre of Pomarolo, the published start": "Il centro di Pomarolo, la partenza ufficiale",
+    "APT Rovereto Vallagarina Monte Baldo grades the walk Media, and about 800 m of path is a mountain path (T2): wear proper shoes and take the rough stretches slowly with your dog.": "L’APT Rovereto Vallagarina Monte Baldo classifica il percorso Media, e circa 800 m di sentiero sono sentiero di montagna (T2): porta scarpe adatte e affronta con calma i tratti più accidentati insieme al cane.",
+    "About half the walk is on paved lanes and farm roads, with a short stretch on Via Borgo in Savignano: keep your dog close for traffic.": "Circa metà del percorso è su vie asfaltate e strade di campagna, con un breve tratto su via Borgo a Savignano: tieni il cane vicino per il traffico."
+  }
+}

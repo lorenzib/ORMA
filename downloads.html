@@ -13,7 +13,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261126-3">
+<link rel="stylesheet" href="styles.css?v=20261201-13">
+<style>
+.saved-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;border-bottom:1px solid var(--paper-line);}
+.saved-tabs a{padding:9px 14px;margin-bottom:-1px;border-bottom:2px solid transparent;color:var(--ink-soft);font:700 14px 'Inter',sans-serif;text-decoration:none;}
+.saved-tabs a:hover{color:var(--ink);}
+.saved-tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent);}
+.saved-tabs a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px;}
+</style>
 <style>
   .od-wrap{max-width:900px;margin:0 auto;padding:30px 34px 64px;}
   .od-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:16px;}
@@ -56,34 +63,38 @@
   }
 </style>
 </head>
-<body>
+<body data-dog-banner="off">
 
 <div class="topnav">
   <a class="brand" href="/"><img src="logo.svg?v=5" alt="">ORMA</a><span class="topnav-page" data-i18n="mobile.downloads">Downloaded trails</span>
   <div class="links">
     <a href="browse-trails.html" data-i18n="account.nav.browse">Trails</a>
     <a href="collections.html" data-i18n="account.nav.collections">Collections</a>
-    <a href="safety-guide.html" data-i18n="account.nav.safety">Safety library</a>
-    <a href="journal.html" data-i18n="account.nav.journal">My walk journal</a>
+    <a href="safety-guide.html" data-i18n="account.nav.safety">Dog safety</a>
+    <a href="journal.html" data-i18n="account.nav.journal">My walks</a>
     <button id="accountBtn" class="account-btn" data-i18n="nav.login">Log in</button>
   </div>
 </div>
 
 <main class="od-wrap">
-  <a href="account.html" data-i18n="downloads.back" style="font-size:13px;font-weight:700;color:var(--accent);text-decoration:none;">&larr; Back to account</a>
+  <a href="browse-trails.html" data-i18n="downloads.back" style="font-size:13px;font-weight:700;color:var(--accent);text-decoration:none;">&larr; Trails</a>
   <div class="od-heading">
     <div>
-      <div class="od-kicker" data-i18n="downloads.device">This device</div>
-      <h1 class="serif" data-i18n="downloads.title">Downloaded trails</h1>
+      <h1 class="serif" data-i18n="saved.title">Saved</h1>
     </div>
     <div id="downloadsSummary" class="od-summary" hidden></div>
   </div>
+  <nav class="saved-tabs" aria-label="Saved" data-i18n-aria-label="saved.tabs.label">
+    <a href="saved.html" data-saved-tab="trails" data-i18n="saved.tabs.trails">Trails</a>
+    <a href="saved.html#drafts" data-saved-tab="drafts" data-i18n="saved.tabs.drafts">Drafts</a>
+    <a href="downloads.html" data-saved-tab="phone" aria-current="page" data-i18n="saved.tabs.phone">On this phone</a>
+  </nav>
   <p data-i18n="downloads.subtitle" style="margin:9px 0 0;color:var(--ink-soft);font-size:14px;line-height:1.55;">Open, update, or remove offline trail maps stored in this browser.</p>
 
   <div id="downloadsSignedOut" class="od-note" hidden>
-    <span data-i18n="downloads.signedOut.before">You are signed out. Existing maps remain available on this device, but you must</span>
-    <button id="downloadsLoginBtn" type="button" data-i18n="downloads.signedOut.login" style="border:0;background:none;padding:0;color:var(--accent);font:inherit;font-weight:800;cursor:pointer;text-decoration:underline;">log in</button>
-    <span data-i18n="downloads.signedOut.after">before downloading an update.</span>
+    <span data-i18n="downloads.signedOut.before">Maps save to this phone without an account.</span>
+    <button id="downloadsLoginBtn" type="button" data-i18n="downloads.signedOut.login" style="border:0;background:none;padding:0;color:var(--accent);font:inherit;font-weight:800;cursor:pointer;text-decoration:underline;">Log in</button>
+    <span data-i18n="downloads.signedOut.after">to keep your walks in a journal too.</span>
   </div>
 
   <div id="downloadsLoading" class="od-loading" role="status" data-i18n="downloads.loading">Checking this device for downloaded trails…</div>
@@ -127,7 +138,7 @@
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">Caring for your dog</div>
+      <div class="hp-footer-h">Dog safety</div>
       <div class="hp-footer-links">
         <a href="guides/heat-overheating.html">Heat and your dog</a>
         <a href="guides/paw-protection.html">Paw protection</a>
@@ -136,9 +147,9 @@
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">Your walks</div>
+      <div class="hp-footer-h">My walks</div>
       <div class="hp-footer-links">
-        <a href="journal.html">My walk journal</a>
+        <a href="journal.html">My walks</a>
         <a href="saved.html">Saved trails</a>
         <a href="downloads.html">Downloaded trails</a>
         <a href="walk.html">Record a walk</a>
@@ -167,12 +178,12 @@
   </div>
 </footer>
 
-<script src="mobile-nav.js?v=20261030-1"></script>
-<script src="i18n.js?v=20261128-11"></script>
+<script src="mobile-nav.js?v=20261202-70"></script>
+<script src="i18n.js?v=20261202-70"></script>
 <script type="module" src="firebase-init.js"></script>
 <script src="icon-system.js?v=20260815-4" defer></script>
-<script src="auth-ui.js?v=20261030-1" defer></script>
-<script src="offline-packages.js?v=20261123-2" defer></script>
-<script src="offline-downloads.js?v=20260815-4" defer></script>
+<script src="auth-ui.js?v=20261201-53" defer></script>
+<script src="offline-packages.js?v=20261201-53" defer></script>
+<script src="offline-downloads.js?v=20261201-53" defer></script>
 </body>
 </html>

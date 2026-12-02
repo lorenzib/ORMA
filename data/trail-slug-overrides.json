@@ -2503,6 +2503,451 @@
       "name": "Rifugio Soria Ellena from San Giacomo di Entracque",
       "slug": "rifugio-soria-ellena-from-san-giacomo-di-entracque",
       "gloss": "a climb on an old dirt road from San Giacomo di Entracque up the Vallone della Barra, where the park released bearded vultures, to the wide pastures of the Piano del Praiet and the Rifugio Soria Ellena below Monte Gelas, and back the same way"
+    },
+    "veneto-tre-croci-marana-passo-della-porta": {
+      "name": "Marana to Passo della Porta (CAI 203)",
+      "slug": "marana-passo-della-porta-cai-203",
+      "gloss": "a woodland CAI path across the slopes of Monte Marana and Monte Campetto from Marana, above Crespadoro, past Malga Casoline to the Passo della Porta, and back"
+    },
+    "veneto-tre-croci-bertagnoli-passo-laghetto": {
+      "name": "Rifugio Bertagnoli to Passo Laghetto (CAI 204)",
+      "slug": "rifugio-bertagnoli-passo-laghetto-cai-204",
+      "gloss": "a CAI path from the Rifugio Bertagnoli at La Piatta, above Crespadoro, across the young Chiampo stream and up past the Malghe Laghetto to the Passo Laghetto, and back"
+    },
+    "riva-bastione-santa-maria-maddalena": {
+      "name": "Bastione, Santa Maria Maddalena and the Foci di San Giacomo",
+      "slug": "bastione-santa-maria-maddalena-riva-del-garda",
+      "gloss": "a paved path up to Riva’s Bastione, a woodland path past the old hermitage chapel of Santa Maria Maddalena and steps down to the Foci di San Giacomo, back through the edge of Riva"
+    },
+    "rovereto-camminando-nella-pace": {
+      "name": "Camminando nella Pace, Castel Dante to the Campana dei Caduti",
+      "slug": "camminando-nella-pace-rovereto",
+      "gloss": "a short woodland path from the Castel Dante war ossuary up the Colle di Miravalle to the Campana dei Caduti peace bell, past panels on the Nobel Peace Prize winners"
+    },
+    "madruzzo-roggia-di-calavino": {
+      "name": "The Roggia di Calavino gorge",
+      "slug": "roggia-di-calavino",
+      "gloss": "a path up the narrow Canevai gorge beside the waterfalls of the Roggia di Calavino, and back down through the Nosiola vineyards"
+    },
+    "levico-strada-dei-pescatori": {
+      "name": "The Strada dei Pescatori on Lake Levico",
+      "slug": "strada-dei-pescatori-lago-di-levico",
+      "gloss": "a level gravel lakeside path from the Parco Segantini beach along the shore of Lake Levico to its narrowest point, and back"
+    },
+    "tenna-anello-del-colle": {
+      "name": "The Colle di Tenna loop",
+      "slug": "anello-del-colle-di-tenna",
+      "gloss": "a dirt road through vineyards and a little wood on the hill between Lakes Levico and Caldonazzo, past the chapel of San Valentino and the Forte di Tenna"
+    },
+    "tenno-lago-di-tenno-canale": {
+      "name": "Lago di Tenno to Canale",
+      "slug": "lago-di-tenno-canale",
+      "gloss": "a path round the turquoise Lago di Tenno and a track through the woods to the medieval village of Canale, and back"
+    },
+    "storo-castagneti-di-darzo": {
+      "name": "The chestnut woods of Darzo",
+      "slug": "castagneti-di-darzo-storo",
+      "gloss": "flat lanes through the maize fields of Storo, the old chestnut road of the Borei above Darzo, and the cycle path back along the Chiese"
+    },
+    "ledro-land-art-pur": {
+      "name": "Ledro Land Art in the Pur pine wood",
+      "slug": "ledro-land-art-pur",
+      "gloss": "a woodland path past outdoor artworks in the pine wood of Pur beside the Assat stream, to Malga Cita and back on a quiet lane"
+    },
+    "zoldo-passo-duran-rifugio-carestiato": {
+      "name": "Passo Duran to the Rifugio Carestiato",
+      "slug": "passo-duran-rifugio-carestiato",
+      "gloss": "a path and gravel road from Passo Duran across the Casera Duran pastures under the Moiazza to the Rifugio Carestiato, and back"
+    },
+    "stenico-cascata-rio-bianco": {
+      "name": "The Rio Bianco waterfall and BoscoArteStenico",
+      "slug": "cascata-rio-bianco-stenico",
+      "gloss": "a dirt track up to the Rio Bianco waterfall, a path cut into the rock to the Casa della Flora and the botanical garden, and a woodland loop among the natural artworks of BoscoArteStenico, back to Stenico"
+    },
+    "levico-forte-delle-benne": {
+      "name": "Forte delle Benne above Levico Terme",
+      "slug": "forte-delle-benne-levico-terme",
+      "gloss": "a village lane and well-kept farm tracks from the centre of Levico Terme up past the old Austrian aqueduct to the nineteenth-century fort on the Colle delle Benne, and back the same way"
+    },
+    "trento-cadine-sorasas": {
+      "name": "Cadine, the Sorasas and its First World War posts",
+      "slug": "cadine-sorasas-trento",
+      "gloss": "a forest road and an old mule track from Cadine up the Sorasas, past the restored Fuciliera and the Pontesel viewpoint high above the Adige valley, to the posts at Spazadomeneghe, and down a winding forest road"
+    },
+    "bern-leissigen-panoramabruecke-meielisalp": {
+      "name": "Leissigen suspension bridge and Meielisalp loop",
+      "slug": "leissigen-suspension-bridge-and-meielisalp-loop",
+      "gloss": "a short loop from Leissigen station up through pastures and woods to the Spissibach suspension bridge, along to Meielisalp and the Hodler memorial, and back down to the lake"
+    },
+    "bern-gsteig-chastalet": {
+      "name": "Chastalet loop from Gsteig",
+      "slug": "chastalet-loop-from-gsteig",
+      "gloss": "a history loop from the village of Gsteig at the head of the Saanenland, up through meadows and woods to the old castle site of Chastalet, and back by the Rotengraben and Innergsteig along the young Saane"
+    },
+    "bern-interlaken-harder-kulm": {
+      "name": "Harder Kulm from Interlaken Ost",
+      "slug": "harder-kulm-from-interlaken-ost",
+      "gloss": "a steep forest climb from Interlaken Ost station through the Bleiki woods to the Hardermandli viewpoint and the Harder Kulm, high above Interlaken and its two lakes, and back the same way"
+    },
+    "bern-wimmis-oey-maerzenbecher": {
+      "name": "Wimmis to Oey snowdrop walk",
+      "slug": "wimmis-to-oey-and-back",
+      "gloss": "a walk from Wimmis past its castle and over the Spissi meadows below the Niesen, through the Zünigwald to the chapel at Oey at the mouth of the Diemtigtal, where spring snowflakes flower in March, and back the same way"
+    },
+    "bern-zweisimmen-burgenweg": {
+      "name": "Zweisimmen castles trail",
+      "slug": "zweisimmen-castles-trail-loop",
+      "gloss": "a loop from Zweisimmen station along the Simme and up to the castle ruins on the Mannenberg, then round by the Grubenwald, the Steinegg tower ruin, Laubegg and Obegg, and back down into the village"
+    },
+    "bern-adelboden-buetschi-hahnenmoos": {
+      "name": "Hahnenmoos pass from Bergläger by Bütschi",
+      "slug": "hahnenmoos-pass-from-berglaeger",
+      "gloss": "a climb from Bergläger above Adelboden through fir woods and alpine pastures to Bütschi, the home of the legendary Vogellisi, and over Luegli to the Hahnenmoos pass between Adelboden and Lenk, and back the same way"
+    },
+    "bern-gasterntal-selden-gandboedeli": {
+      "name": "Gasterntal loop from Selden to Gantbödeli",
+      "slug": "gasterntal-loop-from-selden-to-gantboedeli",
+      "gloss": "an easy loop up the wild Gasterntal from the hamlet of Selden, past the Heimritz inn and along the rushing Kander to the little suspension bridge at Gantbödeli, and back down the other bank"
+    },
+    "liguria-portofino-vetta-paraggi-loop": {
+      "name": "Portofino Vetta, Paraggi and Portofino loop",
+      "slug": "portofino-vetta-paraggi-portofino-loop",
+      "gloss": "a loop from Portofino Vetta through the cool holm-oak woods of the Portofino park down the Valle dei Mulini to the bay of Paraggi, along the wooded coast path to Portofino and back up by Base Zero and Pietre Strette"
+    },
+    "val-borbera-monte-giarolo": {
+      "name": "Monte Giarolo loop from Volpara",
+      "slug": "monte-giarolo-loop-from-volpara",
+      "gloss": "a loop from Volpara at the head of Val Borbera through beech and fir woods to the Piani di San Lorenzo refuge and up the grassy dome of Monte Giarolo, with its statue of Christ and a view from the Po plain to the Ligurian Sea and the Alps"
+    },
+    "liguria-masone-forte-geremia": {
+      "name": "Cascata del Serpente and Forte Geremia loop from Masone",
+      "slug": "cascata-del-serpente-forte-geremia-loop-from-masone",
+      "gloss": "a loop from Masone in the Valle Stura to the viewpoint above the Cascata del Serpente waterfall, up through chestnut woods to the First World War fort of Forte Geremia with a view to Genoa and the sea, and back by the hamlet of Cappelletta"
+    },
+    "arco-sentiero-dell-olivo": {
+      "name": "The Sentiero dell’Olivo in Arco",
+      "slug": "sentiero-dell-olivo-arco",
+      "gloss": "old-town lanes from Arco’s Viale delle Palme up past the castle, a path through the olive groves at the foot of the Coste di Baone to the thousand-year-old Olif de Bòtes, down to Vigne, over the Dosso di Romarzollo and back through the Stranfora gate"
+    },
+    "piedmont-san-mauro-superga": {
+      "name": "San Mauro Torinese to the Basilica di Superga",
+      "slug": "san-mauro-torinese-basilica-di-superga",
+      "gloss": "a woodland path from the old centre of San Mauro Torinese, on the Po, up the Sentiero delle Pietre and along the oak-wooded ridge of the Turin hills to the Basilica di Superga, and back"
+    },
+    "piedmont-tino-aime-gravere-losa": {
+      "name": "Gravere to Madonna della Losa (Sui passi di Tino Aime, stage 2)",
+      "slug": "gravere-madonna-della-losa-tino-aime",
+      "gloss": "stage 2 of the “Sui passi di Tino Aime” trail, named for the Val Susa painter: from Gravere above Susa by quiet lanes, forest tracks and steep paths through the hamlets of Deveys and the Case Carboneri, then the Sentiero dei Franchi to the old abbey of Madonna della Losa, and back"
+    },
+    "piedmont-tino-aime-losa-meana": {
+      "name": "Madonna della Losa to Meana di Susa (Sui passi di Tino Aime, stage 3)",
+      "slug": "madonna-della-losa-meana-di-susa-tino-aime",
+      "gloss": "stage 3 of the “Sui passi di Tino Aime” trail: from the old abbey of Madonna della Losa above Susa down a path and an old mule track through larch woods, broadleaf woods, old fields and the last vineyards, by Armona and Arnodera to the Case Cordola of Meana di Susa, and back"
+    },
+    "winter-maranza-valle-altafossa": {
+      "name": "The Altfass valley to the Wieserhütte in winter",
+      "slug": "altfasstal-wieserhuette-winter",
+      "gloss": "a prepared winter path up the quiet Altfass valley above Meransen to the Wieserhütte, and back"
+    },
+    "winter-carezza-passeggiata-elisabetta": {
+      "name": "The Elisabeth Promenade at Carezza in winter",
+      "slug": "carezza-elisabeth-promenade-winter",
+      "gloss": "a cleared winter walk past the Grand Hotel and old farms to the Empress Elisabeth monument, and back"
+    },
+    "liguria-cinque-terre-manarola-marvede": {
+      "name": "Manarola to the Sella del Monte Marvede (path 506)",
+      "slug": "manarola-sella-monte-marvede-path-506",
+      "gloss": "the old stepped path from Manarola up through olive groves and vineyard terraces past Volastra to the woods and the ridge of the Cinque Terre at the Sella del Monte Marvede, and back"
+    },
+    "liguria-cinque-terre-telegrafo-cigoletta": {
+      "name": "Colle del Telegrafo to Cigoletta on the Cinque Terre ridge (AV5T)",
+      "slug": "colle-del-telegrafo-cigoletta-av5t",
+      "gloss": "the woodland ridge path of the Alta Via delle Cinque Terre from the Colle del Telegrafo past the La Croce pass, Monte Galera and the fallen menhir of Monte Capri to the clearing at Cigoletta above Corniglia, with views down to the five villages, and back"
+    },
+    "kufsteinerland-winterspaziergang-um-den-thiersee": {
+      "name": "Around the Thiersee",
+      "slug": "winterspaziergang-um-den-thiersee",
+      "gloss": "a level lakeside path all the way round the Thiersee, with views back to Vorderthiersee"
+    },
+    "wipptal-zum-obernbergersee": {
+      "name": "To the Obernberger See",
+      "slug": "zum-obernbergersee",
+      "gloss": "a forest road from the end of the Obernberg valley up to the green Obernberger See, and back the same way"
+    },
+    "seefeld-wanderung-zur-haemmermoosalm": {
+      "name": "To the Hämmermoosalm",
+      "slug": "wanderung-zur-haemmermoosalm",
+      "gloss": "a broad forest track from the Salzbach car park in the Gaistal up to the Hämmermoosalm hut, and back the same way"
+    },
+    "pomarolo-savignano": {
+      "name": "The Pomarolo–Savignano loop",
+      "slug": "anello-pomarolo-savignano",
+      "gloss": "forest roads and paths from Pomarolo above the Adige valley to the village of Savignano, and a path along the slope back past the little church of the Madonna de la Salette"
+    },
+    "levico-rio-maggiore": {
+      "name": "Along the Rio Maggiore in Levico Terme",
+      "slug": "rio-maggiore-levico-terme",
+      "gloss": "a short path along the Rio Maggiore stream from the old centre of Levico Terme down to the Lago di Levico, and back the same way"
+    },
+    "ton-castel-thun": {
+      "name": "From Vigo di Ton to Castel Thun",
+      "slug": "castel-thun-ton",
+      "gloss": "a farm track from Vigo di Ton through the woods and between ordered apple orchards up to Castel Thun, the thirteenth-century castle of the Thun family, and back the same way"
+    },
+    "nago-monte-corno": {
+      "name": "Monte Corno and the Busa dei Capitani above Nago",
+      "slug": "monte-corno-busa-dei-capitani-nago",
+      "gloss": "paths through olive groves and chestnut woods from Nago up to the First World War trenches, tunnel and gun posts of Monte Corno and the Stützpunkt Perlone, towards the Busa dei Capitani, and down past the Ago trenches"
+    },
+    "brentonico-cazzano": {
+      "name": "Brentonico to Cazzano through the vineyards",
+      "slug": "brentonico-cazzano",
+      "gloss": "from the old centre of Brentonico down towards the Sorna valley, through the vineyards and terraces to the village of Cazzano, and back up to Brentonico"
+    },
+    "mori-nagia-grom": {
+      "name": "The First World War trenches of the Nagià Grom",
+      "slug": "trincee-nagia-grom-mori",
+      "gloss": "a short loop from Manzano through the restored Austro-Hungarian trenches, caves, kitchens and gun posts of the Nagià Grom, between the Vallagarina and Lake Garda"
+    },
+    "nosellari-lago-di-lavarone": {
+      "name": "From Nosellari to the Lago di Lavarone",
+      "slug": "nosellari-lago-di-lavarone",
+      "gloss": "the old cattle lane from Nosellari through the hamlet of Pra’ di Sopra to the Lago di Lavarone, round the lake on the footpath and back"
+    },
+    "tret-cascata-punto-panoramico": {
+      "name": "To the Tret waterfall viewpoint",
+      "slug": "cascata-di-tret-punto-panoramico",
+      "gloss": "a level gravel road from Tret across wide meadows to a fenced viewpoint high above the Cascata di Tret, and back the same way"
+    },
+    "mezzolombardo-val-del-ri": {
+      "name": "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella",
+      "slug": "val-del-ri-mezzolombardo-fai",
+      "gloss": "SAT path 602B from the church of San Pietro above Mezzolombardo steeply up the Val del Ri to the edge of Fai della Paganella, and back the same way"
+    },
+    "bosentino-madonna-del-feles": {
+      "name": "The Madonna del Feles walk in the Parco delle Fratte",
+      "slug": "madonna-del-feles-parco-delle-fratte",
+      "gloss": "a quiet walk from the sanctuary of the Madonna del Feles above Bosentino through the woods and clearings of the Parco delle Fratte to a view over the Lago di Caldonazzo, and back"
+    },
+    "albiano-lago-di-santa-colomba": {
+      "name": "Up to the Lago di Santa Colomba from Albiano",
+      "slug": "albiano-lago-di-santa-colomba",
+      "gloss": "a gentle climb from Albiano up a wooded side valley past the Palù Acquadiva reed marsh to the Lago di Santa Colomba, round the lake and back the same way"
+    },
+    "liguria-beactive-antola-casa-del-romano": {
+      "name": "Casa del Romano to Monte Antola",
+      "slug": "casa-del-romano-monte-antola",
+      "gloss": "the open grassy ridge from Casa del Romano past the Antola park observatory and the Sella delle Tre Croci to the big white cross on Monte Antola, the Genoese favourite mountain, and back"
+    },
+    "liguria-beactive-velva-monte-alpe": {
+      "name": "Velva sanctuary to Monte Alpe di Maissana",
+      "slug": "velva-monte-alpe-di-maissana",
+      "gloss": "a loop from the sanctuary of Nostra Signora della Guardia at the Colle di Velva up the rocky, panoramic crest of Monte Alpe on the border of Genoa and La Spezia provinces, down by the Foce Palazzo and back on the old mule track"
+    },
+    "liguria-beactive-sestri-punta-manara": {
+      "name": "Sestri Levante to Punta Manara",
+      "slug": "sestri-levante-punta-manara",
+      "gloss": "the classic walk from the old centre of Sestri Levante up through olive groves and pine and cork-oak woods on the Punta Manara headland to the ruined watchtower of the Telegrafo, high above the sea, and back"
+    },
+    "liguria-beactive-montenero-riomaggiore": {
+      "name": "Montenero sanctuary to Riomaggiore",
+      "slug": "montenero-sanctuary-riomaggiore",
+      "gloss": "vineyard steps from the coast road up to the sanctuary of Nostra Signora di Montenero, above Riomaggiore with the whole Cinque Terre coast in view, then down a wooded valley into the village, and back"
+    },
+    "liguria-beactive-biassa-monesteroli": {
+      "name": "Biassa to Monesteroli by the great stairway",
+      "slug": "biassa-sant-antonio-monesteroli",
+      "gloss": "from the village of Biassa over the Sant’Antonio pass and past the Tramonti menhir, then down the monumental stone stairway of Monesteroli to its vineyard hamlet on the cliffs above the sea, and back up"
+    },
+    "liguria-finale-balcone-sul-mare": {
+      "name": "Balcone sul Mare above Varigotti",
+      "slug": "varigotti-balcone-sul-mare",
+      "gloss": "a short loop from Varigotti up the medieval stone-paved Strada del Boriolo through old olive terraces to the Madonnina of Sciaccanegrette and the Balcone sul Mare viewpoint, high above the Ligurian Sea"
+    },
+    "tremosine-monte-bestone-panorami": {
+      "name": "Monte Bestone above Tremosine",
+      "slug": "monte-bestone-tremosine-loop",
+      "gloss": "a short ridge loop from Campi above Tremosine up the Bassa Via del Garda to the Bocchetta Rocca and the bell on top of Monte Bestone, with all of Lake Garda below, and down an old military path to the meadows of Fornaci"
+    },
+    "malcesine-faigo-san-michele": {
+      "name": "Faigo and San Michele above Malcesine",
+      "slug": "faigo-san-michele-malcesine-loop",
+      "gloss": "a hill loop from the lakeside centre of Malcesine up old mule tracks and path 4 through olive groves and woods to the meadows of Faigo and the chapel of San Michele on the slopes of Monte Baldo, and back down the Sentiero della Salute and the Val di Goa"
+    },
+    "valle-po-alpetto-bule-loop": {
+      "name": "Rifugio Alpetto and Vallone Bulé loop from Meire Dacant",
+      "slug": "rifugio-alpetto-vallone-bule-loop-meire-dacant",
+      "gloss": "a high loop above Oncino from the Meire Dacant pastures up the Vallone dell’Alpetto to the Rifugio Alpetto and its lake under the east face of Monviso, over two grassy cols into the flowering Vallone Bulé and back by the Croce Bulé"
+    },
+    "piedmont-tino-aime-gravere-losa-direct": {
+      "name": "Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A)",
+      "slug": "gravere-madonna-della-losa-direct-path-tino-aime",
+      "gloss": "stage 2A of the “Sui passi di Tino Aime” trail, the short, steep way up from Gravere above Susa: by Bastia, the hamlet where the Val Susa painter lived, and a white road to Alteretto, then an old mule track through the woods to the sanctuary of Madonna della Losa, and back"
+    },
+    "piedmont-tino-aime-carboneri-frais": {
+      "name": "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)",
+      "slug": "carboneri-frais-sentiero-dei-franchi-tino-aime",
+      "gloss": "stage 2B of the “Sui passi di Tino Aime” trail: from the Sentiero dei Franchi junction by the Case Carboneri above Susa, west on the Sentiero dei Franchi through the hamlets of Comba and La Croce to Frais, the small ski village of Chiomonte, and back"
+    },
+    "surselva-brigels-survitg": {
+      "name": "Survitg history path from Brigels",
+      "slug": "survitg-history-path-from-brigels-and-back",
+      "gloss": "a gentle walk on farm tracks from the chapel of Sogn Giacun above Brigels by Artugl and Sur Acla to the mouth of the Val Frisal at Alp da Stiarls, round by Rumasal and down the Via Alp Quader to the top of the village, and back the same way"
+    },
+    "surselva-brigels-la-cuorta": {
+      "name": "La Cuorta loop from Brigels to Waltensburg",
+      "slug": "la-cuorta-loop-brigels-waltensburg",
+      "gloss": "a short loop from Brigels down along the Flem through the Schetga woods to the Flem bridge and the hamlet of Curtginet below Waltensburg, and back up by Migliè"
+    },
+    "surselva-vella-triel": {
+      "name": "Vella to Triel loop",
+      "slug": "vella-triel-loop",
+      "gloss": "a loop from Vella in Val Lumnezia up through the Uaul Quader woods and an alpine meadow with marmots to the Triel middle station, and back down by the Treis aclas huts, the Maiensäss and Trutg"
+    },
+    "surselva-brigels-naul": {
+      "name": "Naul walk from Brigels",
+      "slug": "naul-walk-from-brigels-and-back",
+      "gloss": "a very short, flat walk from the chapel of Sogn Giacun above Brigels past a donkey and sheep paddock into the Naul woods to two benches, and back the same way"
+    },
+    "surselva-brigels-lake-loop": {
+      "name": "Brigels lake loop",
+      "slug": "brigels-lake-loop",
+      "gloss": "a short family loop from the post office square in Brigels past the Stretga playground, minigolf and dog park to the Brigels lake, and back into the village"
+    },
+    "surselva-obersaxen-meierhof-pifal": {
+      "name": "Meierhof, Miraniga and Pifal loop",
+      "slug": "meierhof-miraniga-pifal-loop",
+      "gloss": "a family loop from Meierhof, the main village of Obersaxen, up to Miraniga, the highest point, down through the scattered hamlets to Affeier, and back through the Pifal woods with their playground and fire place"
+    },
+    "surselva-brigels-plaun-da-plaids": {
+      "name": "Plaun da Plaids from Brigels",
+      "slug": "plaun-da-plaids-from-brigels-and-back",
+      "gloss": "a family walk from the Brigels valley station up through the village past the chapel of Sogn Giacun and Artugl on farm tracks to the high meadow and fire place of Plaun da Plaids, and back the same way"
+    },
+    "surselva-valendas-alix": {
+      "name": "Alix puzzle trail at Valendas",
+      "slug": "alix-puzzle-trail-valendas",
+      "gloss": "a short puzzle trail from the great wooden fountain of Valendas through a warm pine wood to the Alix viewing platform over the Rhine gorge, round the Altaun hill and back into the village"
+    },
+    "passo-sommo-forte-sommo-alto": {
+      "name": "From Passo Sommo to Forte Sommo Alto",
+      "slug": "forte-sommo-alto-passo-sommo",
+      "gloss": "a gravel road from Passo Sommo above Folgaria up to the Rifugio Stella d’Italia and on to the ruins of Forte Sommo Alto, a First World War fort, and back the same way"
+    },
+    "val-genova-nardis-lares": {
+      "name": "Val Genova: from the Cascata Nardis to the Lares waterfalls",
+      "slug": "val-genova-cascate-nardis-lares",
+      "gloss": "a path along the Sarca river in the Val Genova from the Cascata Nardis, through conifer woods and over small bridges, to the foot of the Lares waterfalls, and back the same way"
+    },
+    "monterovere-rio-torto": {
+      "name": "SAT E299 down the Rio Torto from Monterovere",
+      "slug": "sentiero-del-rio-torto-monterovere",
+      "gloss": "the old border path from Monterovere past a giant silver fir and the Palù di Monte Rovere biotope, down the wild Rio Torto valley to the old Austro-Italian frontier, and back the same way"
+    },
+    "alpbachtal-berglsteiner-see": {
+      "name": "Up to the Berglsteiner See",
+      "slug": "berglsteiner-see-leichter-lernen-wanderweg",
+      "gloss": "a forest road up from the Reintaler See to the quiet Berglsteiner See, a rooty path round it, and back down the same road"
+    },
+    "alpbachtal-reintalersee-kramsach": {
+      "name": "Round the Reintaler See",
+      "slug": "reintalersee-kramsach",
+      "gloss": "the signed “Seerundweg” all the way round the Reintaler See above Kramsach, mostly on a lakeside path"
+    },
+    "seefeld-rundwanderung-um-den-weidachsee": {
+      "name": "Round the Weidachsee",
+      "slug": "rundwanderung-um-den-weidachsee",
+      "gloss": "from the bandstand in Weidach to the Weidachsee in Leutasch, round it on the lake promenade, and back the same way"
+    },
+    "seefeld-rundwanderung-gleirschhoehe": {
+      "name": "Over the Gleirschhöhe from Scharnitz",
+      "slug": "rundwanderung-gleirschhoehe",
+      "gloss": "a loop from Scharnitz along the young Isar on the Isarsteig, past the Scharnitzer Alm, up to the Gleirschhöhe lookout and back down a forest road"
+    },
+    "riva-monte-brione-forti": {
+      "name": "The forts of Monte Brione above Riva del Garda",
+      "slug": "monte-brione-forts-riva-del-garda",
+      "gloss": "a loop from Porto San Nicolò at Riva del Garda up the ridge of Monte Brione past four Austro-Hungarian forts, with Lake Garda on both sides, and down the Sentiero della Pace and the lanes of Sant’Alessandro through the olive groves"
+    },
+    "ledro-trek-low-pieve-mezzolago": {
+      "name": "The Ledro Trek Low from Pieve to Mezzolago",
+      "slug": "ledro-trek-low-pieve-mezzolago-loop",
+      "gloss": "a loop from Pieve di Ledro up through the Val dei Molini and along the sunny slope above Lago di Ledro on the Ledro Trek Low, past a Games of Cubes land-art viewpoint, down to Mezzolago and back along the lakeshore"
+    },
+    "pregasina-punta-larici": {
+      "name": "Punta Larici above Pregasina",
+      "slug": "punta-larici-pregasina",
+      "gloss": "a there-and-back walk from the church of Pregasina, high above Lake Garda, along the forest road towards Malga Palaer and up SAT path 422B to Punta Larici, a balcony more than 800 m above the water"
+    },
+    "biacesa-san-giovanni-bivacco-arcioni": {
+      "name": "San Giovanni and the Bivacco Arcioni above Biacesa",
+      "slug": "san-giovanni-bivacco-arcioni-biacesa",
+      "gloss": "a steep there-and-back walk from Biacesa in the Valle di Ledro up an old farm road in the Val Vasotina to the little chapel of San Giovanni and the Bivacco Arcioni, a balcony facing Cima Capi"
+    },
+    "monferrato-rocchetta-tanaro-parco": {
+      "name": "Rocchetta Tanaro natural park loop",
+      "slug": "rocchetta-tanaro-natural-park-loop",
+      "gloss": "a loop through the old oak and beech woods of the Rocchetta Tanaro natural park in the Monferrato Astigiano, down the Rio Rabengo ravine, up to the ridge above Sant’Emiliano and back past the park’s two-hundred-year-old monumental beech and its visitor house"
+    },
+    "laghi-mergozzo-montorfano": {
+      "name": "Mergozzo to Montorfano along the Sentiero Azzurro",
+      "slug": "mergozzo-to-montorfano-sentiero-azzurro",
+      "gloss": "from the lakefront of Mergozzo up a stepped mule track and along the Sentiero Azzurro above the clear Lago di Mergozzo, on the flank of the white-granite Montorfano, to the Romanesque church of San Giovanni and the belvedere over Lake Maggiore, and back the same way"
+    },
+    "laghi-ameno-anello-azzurro": {
+      "name": "Ameno Anello Azzurro, the mills of the Agogna",
+      "slug": "ameno-anello-azzurro-mills-of-the-agogna",
+      "gloss": "a loop in the hills above Lake Orta from Ameno, through the neo-Gothic park of Palazzo Tornielli, down to the old mills and farms of the Agogna valley and the hamlet of Pisogno, back past a Roman bridge and the farms of Pezzasco and up the old Santa Caterina mule track"
+    },
+    "malga-bissina-val-di-fumo": {
+      "name": "Val di Fumo: from the Malga Bissina dam to the Rifugio Val di Fumo",
+      "slug": "val-di-fumo-malga-bissina-rifugio",
+      "gloss": "a level gravel road along the Lago di Malga Bissina and a path beside the young Chiese river up the Val di Fumo to the Rifugio Val di Fumo, below the Carè Alto in the Adamello, and back the same way"
+    },
+    "mezzolombardo-giro-dei-ponti": {
+      "name": "Giro dei Ponti along the Noce",
+      "slug": "giro-dei-ponti-noce-mezzolombardo",
+      "gloss": "a flat paved loop along both banks of the Noce river between Mezzolombardo and Mezzocorona, from the Ponte della Fosina to the Ponte della Retta and back up the other bank, below the cliffs of the Piana Rotaliana"
+    },
+    "interlaken-sigriswil-blueme": {
+      "name": "Blueme lookout tower from Sigriswil",
+      "slug": "blueme-tower-from-sigriswil-and-back",
+      "gloss": "a walk from Sigriswil over the Panoramabrücke above the Gummischlucht gorge and up through the Aeschlen pastures and the Margelsattel to the wooden lookout tower on the Blueme, high above Lake Thun, and back the same way"
+    },
+    "interlaken-iseltwald-panorama": {
+      "name": "Iseltwald panorama loop",
+      "slug": "iseltwald-panorama-loop",
+      "gloss": "a loop from the village square of Iseltwald on Lake Brienz, along the shore by Schloss Seeburg and up through the woods and meadows of Hagweid and Bärlouena to the hamlet of Isch, and back down by Muoschbach, Fura and Sengg to the village"
+    },
+    "interlaken-iseltwald-muoschbachweg": {
+      "name": "Muoschbachweg from Iseltwald",
+      "slug": "muoschbachweg-iseltwald",
+      "gloss": "a short loop from the village square of Iseltwald up past the Mülibach waterfall to the hamlets of Fura and Muoschbach and the Louberli farm, and back down to the shore of Lake Brienz"
+    },
+    "interlaken-iseltwald-senggflueweg": {
+      "name": "Senggflueweg from Iseltwald",
+      "slug": "senggflueweg-iseltwald",
+      "gloss": "a short loop from the village square of Iseltwald up through the woods to the Senggflue lookout and its fire place above Lake Brienz, and back by Sengg, Fura and the Mülibach waterfall"
+    },
+    "ascona-locarno-arcegno-energy-places": {
+      "name": "Energy places of Arcegno",
+      "slug": "arcegno-energy-places-loop",
+      "gloss": "a short loop from the church of Arcegno above Losone along the old Strada dei Polacchi to the Pozz di Butt pond, the rocky top of the Barbescio hill and the Grotta dei Pagani, and back by the Bollettina Lunga pond"
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "name": "Treville loop, a balcony on the Alps",
+      "slug": "treville-loop-balcony-on-the-alps",
+      "gloss": "a loop through the vineyards, hazel groves and quiet valley floors of the Monferrato below Treville, past the 12th-century country church of San Quirico, up to the church of Sant’Ambrogio and its terrace looking over the UNESCO wine hills to the Alps"
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "name": "Cassinelle to Monte del Ratto",
+      "slug": "cassinelle-to-monte-del-ratto",
+      "gloss": "from the village square of Cassinelle in the Alto Monferrato down past the green serpentine rocks of the Pietre Verdi, up through the woods with views over Cassinelle and Bandita to the wooded top of Monte del Ratto, and back"
+    },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "name": "I Colli Pietrosi loop from Alfiano Natta",
+      "slug": "colli-pietrosi-loop-alfiano-natta",
+      "gloss": "a loop from the Piazza del Gatto in Alfiano Natta up to a panoramic terrace, between rock walls, broom and thyme past the old quarries of Alfiano and Cardona, to the hamlet of Cardona and back along a country lane lined with great hackberry trees"
     }
   }
 }

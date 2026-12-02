@@ -1,0 +1,197 @@
+// Piedmont batch 12 (Lake Maggiore, Mergozzo and Orta hills; screen of 2 December 2026): two winter walks from
+// the Distretto Turistico dei Laghi (the official tourism board of the lakes, mountains and Ossola valleys of
+// northern Piedmont), "Outdoor & Natura – Trekking": 54 walks, 26 with a GPX, 22 day walks in scope.
+// 7 drew cleanly; Ameno Blu (760 m on a secondary road) and Quarna (1.1 km on a tertiary road) held on roads,
+// Pettenasco – Legro over 15.5 km once walked there and back, Cannobio – Cannero held for 40 m tagged T3 in OSM,
+// Laghi di Muino held (its start is reached by the Prestinone cable car), Sass del Pizz held (the page offers
+// a steep short cut and a second way up: variant wording). 2 passed.
+// Both walks are below 800 m and good all winter.
+// The spec node scripts/board-batch.js builds from; scouting/BATCH.md explains every field.
+'use strict';
+
+const PAGE = slug => `https://www.distrettolaghi.it/it/esperienze/outdoor-natura/trekking/${slug}`;
+const NATIONAL = communes => `No dog rule found online for the ${communes}, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried`;
+const NO_PARK = 'No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC, ZPS and SIR layers, checked 2 Dec 2026)';
+const ZPS_MERGOZZO = 'About two thirds of the line is in the Natura 2000 site IT1140013 Lago di Mergozzo e Mont’Orfano (ZPS; Regione Piemonte WFS, checked 2 Dec 2026). No site-specific measures are published for it, and the regional conservation measures for every Natura 2000 site (DGR 55-7222 of 12 July 2023) regulate dog training and hunting with dogs but not walking with a dog, so the national rule applies';
+const NATIONAL_LINK = { label: 'Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)', url: 'https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315' };
+const PIEMONTE_LINK = { label: 'Regione Piemonte, protected areas and Natura 2000 layers (WFS)', url: 'https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities' };
+const N2000_LINK = { label: 'Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 (DGR 55-7222/2023, amended text)', url: 'https://www.regione.piemonte.it/web/media/51214/download' };
+const IMG = 'piedmont-laghi-1/img/';
+
+const DTL = {
+  portal: 'the Distretto Turistico dei Laghi, the tourism board of Lake Maggiore, Lake Orta and the Ossola valleys, on its own website',
+  publisher: 'Distretto Turistico dei Laghi, Monti e Valli dell’Ossola',
+  operator: 'Distretto Turistico dei Laghi',
+  authority: 'Distretto Turistico dei Laghi, Monti e Valli dell’Ossola',
+  tag: 'local tourism board',
+  name: 'Distretto Turistico dei Laghi',
+  pageLabel: w => `Distretto Turistico dei Laghi, “${w.pageName}” (distrettolaghi.it, with GPX)`,
+  guideLabel: w => `Distretto Turistico dei Laghi, ${w.pageName} (route description and GPX, distrettolaghi.it)`,
+  linkLabel: w => `Distretto Turistico dei Laghi: ${w.pageName}`,
+  oneWayNote: 'as the board describes the walk out to Montorfano and back the same way',
+};
+
+const walks = [
+  {
+    id: 'laghi-mergozzo-montorfano',
+    page: PAGE('percorso-slow-trek-mergozzo/montorfano'),
+    name: 'Mergozzo to Montorfano along the Sentiero Azzurro',
+    slug: 'mergozzo-to-montorfano-sentiero-azzurro',
+    gloss: 'from the lakefront of Mergozzo up a stepped mule track and along the Sentiero Azzurro above the clear Lago di Mergozzo, on the flank of the white-granite Montorfano, to the Romanesque church of San Giovanni and the belvedere over Lake Maggiore, and back the same way',
+    pageName: 'Percorso Slow Trek – Mergozzo/Montorfano',
+    loop: false,
+    quote: 'località di partenza: Mergozzo lungolago (200 m) · località di arrivo: Montorfano (335 m) · dislivello: 150 m circa solo andata · distanza: 3 km solo andata · tempo di percorrenza: 1 ora solo andata · periodo consigliato: tutto l’anno · “Il ritorno avviene sulla medesima via dell’andata.”',
+    area: 'Mergozzo lungolago – Oratorio di Santa Elisabetta – Sentiero Azzurro – San Giovanni di Montorfano – belvedere (Mergozzo, Lago di Mergozzo)',
+    km1: 3,
+    distance: 6.05,
+    elevation: 224,
+    hours: '2.08',
+    comment: 'Commune: Mergozzo (no police or animal regulation found online: national rule). About two thirds of the line is in the ZPS IT1140013 Lago di Mergozzo e Mont’Orfano (Regione Piemonte WFS); no site-specific measures, and the regional Natura 2000 measures (DGR 55-7222/2023) set no rule on walking dogs: national rule. Roads: none on tertiary or bigger; 17% quiet lanes (Via Montorfano and the lane past the cemetery), the rest stepped mule track, paved path and track. OSM sac_scale: hiking or untagged only. The board publishes the walk one way (3 km, 150 m, 1 h) and says the return is the same way: there and back on the same path, 6.05 km on the line, climb and time measured by ORMA (EU-DEM 25 m: 224 m up and down, DIN 33466 about 2 h 05). Between 198 m and 338 m: good all winter, as the board says (“tutto l’anno”). Photo: the lakefront of Mergozzo at the start, Mapillary, 12 m from the line.',
+    routeText: 'Official walk from Mergozzo to Montorfano along the Sentiero Azzurro (3 km one way, 150 m, 1 h), as the Distretto Turistico dei Laghi publishes it with its GPX, walked there and back on the same path as the board describes; the stored line follows the board’s own GPX on OSM ways.',
+    startLabel: 'The lakefront (lungolago) of Mergozzo, the published start',
+    guidance: {
+      mode: 'landmarks',
+      start: 'Start on the lakefront of Mergozzo, by the benches and the old elm; there is parking along the SP54 and a railway station in the village.',
+      sequence: 'Facing the water, go right to Via Borzoni (brown sign “Sentiero Azzurro”), then straight away left and up the cobbled stairway. At the top go left along Via Maffioli to the Oratorio di Santa Elisabetta of 1623, with a fountain. Behind the oratory go briefly left on Via Nostrani, then right up Via Montorfano on wide, deep steps (signs “Sentiero Azzurro”). The way turns to tarmac between small villas, then to a dirt track with many waymarks; once it becomes a proper paved mule track between dry-stone walls there is no more doubt. After a climb, join a wider paved way and go left (signs), then left again, gently down, to a viewpoint over the Lago di Mergozzo with benches and fountains. The path runs along the north side of Montorfano, a single block of white granite, gently and almost always in sight of the lake. A steeper climb brings you to a tarmac road: go left, uphill, past the small cemetery to a car park, then follow the track on the right across the meadows to the Romanesque church of San Giovanni di Montorfano (fountain and tables). From the church climb between the houses of the hamlet to a passage lined with stones and bear left onto the grassy track up to the belvedere over Lake Maggiore. Come back the same way.',
+      switches: 'Right along the lake to Via Borzoni, then left up the stairway; left on Via Maffioli to Santa Elisabetta; briefly left on Via Nostrani, then right up Via Montorfano; left, and left again, on the paved mule track to the viewpoint over the Lago di Mergozzo; along the Sentiero Azzurro to the tarmac road; left past the cemetery, then right on the track to San Giovanni; up through the hamlet and left on the grassy track to the belvedere; back the same way.',
+    },
+    routeNumbers: 'From the lakefront of Mergozzo up Via Borzoni and Via Montorfano onto the Sentiero Azzurro, along the north side of Montorfano to the church of San Giovanni and the belvedere over Lake Maggiore, as the Distretto Turistico dei Laghi describes it, and back the same way.',
+    shapeNote: 'The Distretto Turistico dei Laghi publishes this walk one way, from Mergozzo to Montorfano (3 km, 150 m, 1 h), and says the return is the same way. ORMA shows it there and back on the same path: 6.05 km on the line, with 224 m up and 224 m down and about 2 h 05, both measured by ORMA (EU-DEM 25 m, DIN 33466).',
+    elevationText: 'Official one way: 3 km, about 150 m up, 1 h, from 200 m at Mergozzo to 335 m at Montorfano (Distretto Turistico dei Laghi). There and back on the same path: 6.05 km on the line, 224 m up and 224 m down, about 2 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466).',
+    photo: {
+      platform: 'mapillary',
+      key: '137757738328216',
+      local: 'laghi-mergozzo-montorfano.jpg',
+      src: IMG + 'mergozzo-lungolago.jpg',
+      creator: 'mapeadora',
+      licence: 'CC BY-SA 4.0',
+      licenceUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+      date: '4 August 2018',
+      distance: 12,
+      credit: 'The lakefront of Mergozzo where the walk starts, below the wooded slopes of the mountains',
+      alt: 'A wide cobbled lakeside promenade with lamp posts and an orange villa, people strolling in the distance and green wooded mountains behind under a grey summer sky',
+    },
+    shade: 69,
+    heat: 'moderate',
+    hazards: [
+      'The way up from Mergozzo climbs long cobbled stairways and deep steps: take them slowly with older or short-legged dogs',
+      'There are a few short stretches of quiet tarmac lane, in the village, near the cemetery and in Montorfano: keep your dog close there',
+    ],
+    terrainType: 'Stepped mule track, paved path and short quiet lanes',
+    shadeDesc: 'Mostly shaded by chestnut woods and dry-stone walls on the Sentiero Azzurro; open at the lakefront and in the meadows of Montorfano.',
+    terrainDesc: 'A short there-and-back walk from the lakefront of Mergozzo up old cobbled stairways and a paved mule track between dry-stone walls, along the wooded flank of the white-granite Montorfano high above the clear Lago di Mergozzo, to the Romanesque church of San Giovanni and a belvedere over Lake Maggiore.',
+    waterDesc: 'Fountains in Mergozzo, at the Oratorio di Santa Elisabetta, at the viewpoint over the lake and at San Giovanni di Montorfano.',
+    dogNotes: 'Keep your dog on a lead in the village and on the stairways; the lake path is shady and has fountains on the way.',
+    tips: 'Start on the lakefront of Mergozzo: about 6 km there and back, 2 h. Good all year, as the board says; from the top you can also go down to the Verbania-Pallanza station and take the train back.',
+    desc: 'From the lakefront of Mergozzo up cobbled stairways onto the Sentiero Azzurro, along the wooded flank of the white-granite Montorfano above the Lago di Mergozzo to the Romanesque church of San Giovanni and a belvedere over Lake Maggiore, and back the same way. About 6 km and 224 m of climb, 2 h.',
+    sources: [ZPS_MERGOZZO, NATIONAL('Comune di Mergozzo')],
+    links: [PIEMONTE_LINK, N2000_LINK, NATIONAL_LINK],
+    line: { guidefile: 'piedmont-laghi-1/mergozzo-montorfano.gpx', km: 6, ascent: 224, time: '2:05', thereAndBack: true },
+    itName: 'Da Mergozzo a Montorfano lungo il Sentiero Azzurro',
+    it: {
+      gloss: 'dal lungolago di Mergozzo su per una mulattiera a gradini e lungo il Sentiero Azzurro sopra le acque limpide del Lago di Mergozzo, sul fianco del Montorfano di granito bianco, fino alla chiesa romanica di San Giovanni e al belvedere sul Lago Maggiore, e ritorno per la stessa via',
+      desc: 'Dal lungolago di Mergozzo su per scalinate acciottolate fino al Sentiero Azzurro, lungo il fianco boscoso del Montorfano di granito bianco sopra il Lago di Mergozzo, fino alla chiesa romanica di San Giovanni e a un belvedere sul Lago Maggiore, e ritorno per la stessa via. Circa 6 km e 224 m di dislivello, 2 h.',
+      tips: 'Parti dal lungolago di Mergozzo: circa 6 km andata e ritorno, 2 h. Adatto tutto l’anno, come indica il Distretto; dalla cima puoi anche scendere alla stazione di Verbania-Pallanza e tornare in treno.',
+      terrainType: 'Mulattiera a gradini, sentiero selciato e brevi stradine tranquille',
+      shadeDesc: 'Quasi tutto all’ombra di castagneti e muretti a secco sul Sentiero Azzurro; aperto sul lungolago e sui prati di Montorfano.',
+      terrainDesc: 'Una breve passeggiata di andata e ritorno dal lungolago di Mergozzo su per antiche scalinate acciottolate e una mulattiera selciata tra muretti a secco, lungo il fianco boscoso del Montorfano di granito bianco, alto sopra le acque limpide del Lago di Mergozzo, fino alla chiesa romanica di San Giovanni e a un belvedere sul Lago Maggiore.',
+      waterDesc: 'Fontane a Mergozzo, all’Oratorio di Santa Elisabetta, al belvedere sul lago e a San Giovanni di Montorfano.',
+      dogNotes: 'Tieni il cane al guinzaglio in paese e sulle scalinate; il sentiero sul lago è ombreggiato e ha fontane lungo la via.',
+      startLabel: 'Il lungolago di Mergozzo, la partenza indicata',
+      alt: 'Un ampio lungolago acciottolato con lampioni e una villa arancione, persone a passeggio in lontananza e verdi montagne boscose sullo sfondo sotto un cielo grigio d’estate',
+      credit: 'Il lungolago di Mergozzo da dove parte la passeggiata, sotto i pendii boscosi delle montagne',
+      start: 'Parti dal lungolago di Mergozzo, vicino alle panchine e al vecchio olmo; si parcheggia lungo la SP54 e in paese c’è la stazione ferroviaria.',
+      sequence: 'Di fronte all’acqua vai a destra fino a via Borzoni (cartello marrone “Sentiero Azzurro”), poi subito a sinistra e su per la scalinata selciata. In cima prendi a sinistra per via Maffioli fino all’Oratorio di Santa Elisabetta del 1623, con una fontana. Dietro l’oratorio vai per un momento a sinistra in via Nostrani, poi a destra su per via Montorfano lungo larghi e profondi gradini (cartelli “Sentiero Azzurro”). Si passa su asfalto tra le villette, poi su sterrato con molti segni; quando il tracciato diventa una vera mulattiera selciata tra muretti a secco non ci sono più dubbi. Dopo una salita ti raccordi su una selciata più ampia e prosegui a sinistra (cartelli), poi subito di nuovo a sinistra in leggera discesa fino all’affaccio sul Lago di Mergozzo, con panchine e fontane. Il sentiero percorre il versante nord del Montorfano, un unico blocco di granito bianco, con andamento graduale e quasi sempre a vista sul lago. Con una salita più netta arrivi a una strada asfaltata: prendi a sinistra in salita, oltre il piccolo cimitero, fino a un parcheggio, poi segui la sterrata a destra tra i prati fino alla chiesa romanica di San Giovanni di Montorfano (fontana e tavolini). Dalla chiesa sali tra le case della frazione fino a un passaggio delimitato da pietre e devia a sinistra sulla pista erbosa che sale al belvedere sul Lago Maggiore. Il ritorno è per la stessa via.',
+      switches: 'A destra lungo il lago fino a via Borzoni, poi a sinistra su per la scalinata; a sinistra in via Maffioli fino a Santa Elisabetta; per un momento a sinistra in via Nostrani, poi a destra su per via Montorfano; a sinistra, e ancora a sinistra, sulla mulattiera selciata fino all’affaccio sul Lago di Mergozzo; lungo il Sentiero Azzurro fino alla strada asfaltata; a sinistra oltre il cimitero, poi a destra sulla sterrata fino a San Giovanni; su per la frazione e a sinistra sulla pista erbosa fino al belvedere; ritorno per la stessa via.',
+      hazards: [
+        'La salita da Mergozzo segue lunghe scalinate acciottolate e gradini profondi: affrontale con calma con cani anziani o dalle zampe corte',
+        'Ci sono alcuni brevi tratti di stradina asfaltata poco trafficata, in paese, vicino al cimitero e a Montorfano: tieni il cane vicino',
+      ],
+    },
+  },
+  {
+    id: 'laghi-ameno-anello-azzurro',
+    page: PAGE('percorsi-il-quadrifoglio-di-ameno-anello-azzurro'),
+    name: 'Ameno Anello Azzurro, the mills of the Agogna',
+    slug: 'ameno-anello-azzurro-mills-of-the-agogna',
+    gloss: 'a loop in the hills above Lake Orta from Ameno, through the neo-Gothic park of Palazzo Tornielli, down to the old mills and farms of the Agogna valley and the hamlet of Pisogno, back past a Roman bridge and the farms of Pezzasco and up the old Santa Caterina mule track',
+    pageName: 'Percorsi “Il Quadrifoglio” di Ameno – Anello Azzurro',
+    loop: true,
+    quote: 'Anello azzurro – nella segnaletica 2 o AA · Ameno – Molino di Mezzo – Pisogno – Cascine Pezzasco – Ameno · 6.2 Km · 2 ore tempo medio percorrenza · 154 m dislivello salita · 538 m altezza massima',
+    area: 'Ameno – Parco di Palazzo Tornielli – Molino di Mezzo – Pisogno – ponticello romano – Cascine Pezzasco – mulattiera di Santa Caterina (Ameno and Miasino, Lago d’Orta)',
+    km1: 6.2,
+    distance: 6.19,
+    elevation: 154,
+    hours: '2',
+    comment: 'Communes: Ameno and Miasino (no police or animal regulation found online for either: national rule). No park, reserve or Natura 2000 site on the line (Regione Piemonte WFS). Roads: 190 m on a tertiary road (Via Parrocchiale in Ameno, under 300 m); 47% quiet lanes (the Pezzasco lane, Via della Vittoria, Via Cavour and the village streets), under half the walk; the rest farm tracks, mule track and path. OSM sac_scale: untagged only. A loop on the board’s own GPX, 0% walked twice; line 6.19 km against 6.2 km published. Between 440 m and 541 m: good all winter. Photo: the church of San Gottardo in Pisogno, on the walk, Commons, 5 m from the line.',
+    routeText: 'Official 6.2 km Anello Azzurro (waymarks 2 or AA) from Ameno, one of the four loops of “Il Quadrifoglio di Ameno”, as the Distretto Turistico dei Laghi publishes it with its GPX (154 m up, 2 h); the stored line follows the board’s own GPX on OSM ways.',
+    startLabel: 'The centre of Ameno, by Palazzo Tornielli, the published start',
+    guidance: {
+      mode: 'landmarks',
+      start: 'Start in the centre of Ameno, in the hills east of Lake Orta, by Palazzo Tornielli; follow the waymarks “2” or “AA” of the Anello Azzurro.',
+      sequence: 'From the centre of Ameno walk through the neo-Gothic park of Palazzo Tornielli and go down to the farmland of the Agogna valley floor. Follow the tracks north between old mills and farms, meadows and woods, past the Molino di Mezzo, to the hamlet of Pisogno (commune of Miasino) and its church of San Gottardo. Walk through the centre of Pisogno, then turn back south along the Agogna stream. Back in the commune of Ameno you pass a small Roman bridge; carry on between the farms of Pezzasco and finally climb back into the centre of Ameno on the old mule track of Santa Caterina.',
+      switches: 'Through the park of Palazzo Tornielli and down to the Agogna valley floor; north past the Molino di Mezzo to Pisogno; through Pisogno and back south along the Agogna; past the Roman bridge and through the farms of Pezzasco; up the Santa Caterina mule track to Ameno.',
+    },
+    routeNumbers: 'From the centre of Ameno through the park of Palazzo Tornielli, north along the Agogna past the Molino di Mezzo to Pisogno, back south past the Roman bridge and the farms of Pezzasco and up the Santa Caterina mule track, on the Anello Azzurro waymarks (2 or AA), as the Distretto Turistico dei Laghi describes it.',
+    shapeNote: 'A loop from Ameno, as the Distretto Turistico dei Laghi describes and draws it in its GPX (6.2 km, 154 m up, 2 h).',
+    elevationText: 'Official 6.2 km loop, 154 m up, 2 h, highest point 538 m (Distretto Turistico dei Laghi, Il Quadrifoglio di Ameno, Anello Azzurro). The stored line follows the board’s own GPX.',
+    photo: {
+      platform: 'commons',
+      file: 'Pisogno Chiesa di San Gottardo.jpg',
+      local: 'laghi-ameno-anello-azzurro.jpg',
+      src: IMG + 'pisogno-san-gottardo.jpg',
+      creator: 'Francoerbi',
+      licence: 'CC BY-SA 4.0',
+      licenceUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+      date: '27 May 2012',
+      distance: 5,
+      credit: 'The church of San Gottardo in the hamlet of Pisogno, halfway round the loop',
+      alt: 'The weathered stone façade of a small baroque church with an arched portico, seen from the lane below a grassy bank, with trees and a fir under a pale blue sky',
+    },
+    shade: 30,
+    heat: 'moderate',
+    hazards: [
+      'Almost half of the walk is on quiet tarmac lanes, in Ameno, Pisogno and through the farms of Pezzasco, with a short stretch on the road in Ameno: keep your dog close there',
+      'The loop passes farms and pastures: keep your dog close near livestock',
+    ],
+    terrainType: 'Farm tracks, an old mule track and quiet country lanes',
+    shadeDesc: 'Mostly open, across fields and pastures; some shade in the woods along the Agogna and on the Santa Caterina mule track.',
+    terrainDesc: 'A gentle loop in the green hills above Lake Orta, from the village of Ameno through the neo-Gothic park of Palazzo Tornielli down to the farmland of the Agogna valley, past old water mills and farms to the hamlet of Pisogno, and back past a small Roman bridge and the farms of Pezzasco on an old mule track.',
+    waterDesc: 'The page lists no water on the way; Ameno and Pisogno have village fountains. Bring water and a bowl for your dog.',
+    dogNotes: 'Keep your dog close on the village lanes and near the farms and pastures.',
+    tips: 'Start in the centre of Ameno and follow the Anello Azzurro waymarks (2 or AA): about 6 km and 2 h. Good all year, a gentle walk in the hills above Lake Orta.',
+    desc: 'A gentle loop from Ameno in the hills above Lake Orta, through the park of Palazzo Tornielli, down past the old mills and farms of the Agogna valley to the hamlet of Pisogno and back past a Roman bridge and the farms of Pezzasco. About 6 km and 154 m of climb, 2 h.',
+    sources: [NATIONAL('Comune di Ameno and the Comune di Miasino'), NO_PARK],
+    links: [NATIONAL_LINK, PIEMONTE_LINK],
+    line: { guidefile: 'piedmont-laghi-1/ameno-anello-azzurro.gpx', km: 6.2, ascent: 154, time: '2:00' },
+    itName: 'Anello Azzurro di Ameno, i mulini dell’Agogna',
+    it: {
+      gloss: 'un anello sulle colline sopra il Lago d’Orta da Ameno, attraverso il parco neogotico di Palazzo Tornielli, giù fino agli antichi mulini e alle cascine della valle dell’Agogna e alla frazione di Pisogno, e ritorno oltre un ponticello romano e le cascine di Pezzasco su per l’antica mulattiera di Santa Caterina',
+      desc: 'Un anello facile da Ameno sulle colline sopra il Lago d’Orta, attraverso il parco di Palazzo Tornielli, giù tra gli antichi mulini e le cascine della valle dell’Agogna fino alla frazione di Pisogno, e ritorno oltre un ponticello romano e le cascine di Pezzasco. Circa 6 km e 154 m di dislivello, 2 h.',
+      tips: 'Parti dal centro di Ameno e segui i segnavia dell’Anello Azzurro (2 o AA): circa 6 km e 2 h. Adatto tutto l’anno, una passeggiata facile sulle colline sopra il Lago d’Orta.',
+      terrainType: 'Strade campestri, un’antica mulattiera e stradine di campagna poco trafficate',
+      shadeDesc: 'Quasi tutto aperto, tra campi e pascoli; un po’ d’ombra nei boschi lungo l’Agogna e sulla mulattiera di Santa Caterina.',
+      terrainDesc: 'Un anello facile sulle verdi colline sopra il Lago d’Orta, dal paese di Ameno attraverso il parco neogotico di Palazzo Tornielli fino alla piana agricola dell’Agogna, tra antichi mulini ad acqua e cascine fino alla frazione di Pisogno, e ritorno oltre un ponticello romano e le cascine di Pezzasco su un’antica mulattiera.',
+      waterDesc: 'La pagina non segnala acqua lungo il percorso; ad Ameno e a Pisogno ci sono fontane in paese. Porta acqua e una ciotola per il cane.',
+      dogNotes: 'Tieni il cane vicino sulle stradine dei paesi e vicino alle cascine e ai pascoli.',
+      startLabel: 'Il centro di Ameno, vicino a Palazzo Tornielli, la partenza indicata',
+      alt: 'La facciata in pietra consumata di una piccola chiesa barocca con un portico ad archi, vista dalla stradina sotto una scarpata erbosa, con alberi e un abete sotto un cielo azzurro chiaro',
+      credit: 'La chiesa di San Gottardo nella frazione di Pisogno, a metà dell’anello',
+      start: 'Parti dal centro di Ameno, sulle colline a est del Lago d’Orta, vicino a Palazzo Tornielli; segui i segnavia “2” o “AA” dell’Anello Azzurro.',
+      sequence: 'Dal centro di Ameno attraversa il parco neogotico di Palazzo Tornielli e scendi alla piana agricola dell’Agogna. Segui le strade campestri verso nord tra antichi mulini e cascine, pascoli e boschi, oltre il Molino di Mezzo, fino alla frazione di Pisogno (comune di Miasino) e alla sua chiesa di San Gottardo. Attraversa il centro di Pisogno, poi torna verso sud lungo il torrente Agogna. Di nuovo nel comune di Ameno incontri un ponticello romano; prosegui tra le cascine di Pezzasco e sali infine al centro di Ameno sull’antica mulattiera di Santa Caterina.',
+      switches: 'Attraverso il parco di Palazzo Tornielli e giù fino alla piana dell’Agogna; verso nord oltre il Molino di Mezzo fino a Pisogno; attraverso Pisogno e di nuovo a sud lungo l’Agogna; oltre il ponticello romano e tra le cascine di Pezzasco; su per la mulattiera di Santa Caterina fino ad Ameno.',
+      hazards: [
+        'Quasi metà del percorso è su stradine asfaltate poco trafficate, ad Ameno, a Pisogno e tra le cascine di Pezzasco, con un breve tratto sulla strada ad Ameno: tieni il cane vicino',
+        'L’anello passa vicino a cascine e pascoli: tieni il cane vicino in presenza di animali',
+      ],
+    },
+  },
+];
+
+module.exports = {
+  batch: 'Piedmont batch 12 (Lake Maggiore and Orta hills: Distretto Turistico dei Laghi)',
+  at: '2026-12-02T21:00:00.000Z',
+  source: DTL,
+  countNote: 'with two winter walks from the lakes of northern Piedmont: Mergozzo to Montorfano along the Sentiero Azzurro and the Anello Azzurro of Ameno (Distretto Turistico dei Laghi).',
+  walks,
+};

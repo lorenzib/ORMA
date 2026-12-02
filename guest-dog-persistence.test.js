@@ -76,7 +76,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(controller).toContain("t('hp.guest.custom.title', 'Scores are personalised for {name}.', custom)");
     expect(controller).toContain("t('hp.mission.title', 'The route must adapt to the dog, never the other way around.')");
     expect(read('index.html')).toContain('<span class="hp-guestbar-kicker" data-i18n="hp.guest.kicker">Guest mode</span>');
-    expect(read('browse-trails.html')).toContain('<b data-i18n="browse.guest.title">Guest mode · Scores use a medium-dog profile.</b>');
+    expect(read('browse-trails.html')).toContain('<b data-i18n="browse.guest.title">Guest mode</b>');
   });
 
   test('the search card, filter panel and suggestions carry Italian copy', () => {
@@ -90,8 +90,9 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(html).toContain('data-i18n-ph="hp.search.ph"');
     expect(html).toContain('<span id="hpDogLabel" data-i18n="hp.preset.medium.name">Medium dog</span>');
     expect(html).toContain('<span data-i18n="hp.filters.button">Filter trails</span>');
-    expect(html).toContain('id="hpSearchBtn" data-i18n="hp.search.go">Search →</button>');
-    expect(html).toContain('<span class="hp-popular-label" data-i18n="hp.popular.label">Popular:</span>');
+    expect(html).toContain('id="hpSearchBtn" data-i18n="hp.search.go">Search</button>');
+    // The label is the season ("This autumn"), set by homepage-search.js from seasonal-chips.js.
+    expect(html).toContain('<span class="hp-popular-label" id="hpPopularLabel">Popular:</span>');
     // The trail-shadowed renderers use the `tr` alias, never a bare `t(` that would resolve to the trail.
     expect(controller).toContain('var tr = t;');
     expect(controller).toContain("tr('hp.sug.topFor', 'Top matches for {name}', { name: esc(m.name) })");
@@ -107,7 +108,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(dictionary).toContain("'browse.empty.title': 'Nessun sentiero corrisponde a questa combinazione'");
     expect(browse).toContain('data-i18n-ph="browse.search.ph"');
     expect(browse).toContain('<span data-i18n="browse.filters.button">Filters</span>');
-    for(const key of ['browse.filters.quick','browse.area.all','browse.chips.remove','browse.chips.clear','browse.card.view','browse.card.ratingMeans','browse.card.ratingLink']){
+    for(const key of ['browse.filters.quick','browse.area.all','browse.chips.remove','browse.chips.clear','browse.card.view','browse.card.levelMeans','browse.card.levelLink','level.easy','level.moderate','level.demanding']){
       expect((dictionary.match(new RegExp(`'${key.replace(/\./g,'\\.')}':`, 'g')) || []).length).toBe(2);
     }
     expect(browse).toContain('data-browse-view="list" aria-pressed="true" data-i18n="browse.view.list">List</button>');
@@ -115,7 +116,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(browse).toContain("bt('browse.results.ofTotal', '{n} of {total} trails', { n: pool.length, total: trails.length })");
     expect(browse).toContain("bt('browse.card.forDog', 'For {name}', { name: scoredSubjectName() })");
     // Segment options reuse the homepage vocabulary keys so both panels say the same thing.
-    expect(browse).toContain("{ label:bt('hp.filters.rocky', 'Steep is okay'), v:'rocky' }");
+    expect(browse).toContain("{ label:bt('hp.filters.rocky', 'Demanding is okay'), v:'rocky' }");
   });
 
   test('a declared small dog sees chairlift-assisted routes on the guest homepage', () => {
@@ -141,12 +142,12 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     const page = read('collections-page.js');
     expect(page).toMatch(/if\(!auth \|\| !auth\.currentUser[^\n]*\)\{\s*const device = deviceDogProfile\(\);\s*if\(device\) applyMatchSubject\(subjectFor\(device\)\);/);
     expect(page).toContain('matchSubject || scoring.GUEST_SUBJECT');
-    expect(read('collections.html')).toContain('collections-page.js?v=20261128-14');
+    expect(read('collections.html')).toContain('collections-page.js?v=20261128-12');
   });
 
   test('the homepage ships the new controller and guest-context versions', () => {
     const html = read('index.html');
-    expect(html).toContain('homepage-search.js?v=20261127-4');
+    expect(html).toContain('homepage-search.js?v=20261201-51');
     expect(html).toContain('guest-context.js?v=20261030-1');
     expect(read('browse-trails.html')).toContain('guest-context.js?v=20261030-1');
   });

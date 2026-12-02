@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bern-wimmis-oey-maerzenbecher",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.3,
+    "ascentM": 597,
+    "highestPointM": 890,
+    "expectedDuration": "5 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 29
+  },
+  "trailhead": {
+    "lat": 46.675698,
+    "lng": 7.635849,
+    "label": "Wimmis railway station, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In March, old snow can lie in the Zünigwald, the board warns: if in doubt, turn back.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "The walk starts at a station: keep your dog on a lead on the platform and while crossing the railway and the main road.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-01",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Wimmis to Oey snowdrop walk": "Da Wimmis a Oey, la passeggiata dei bucaneve",
+    "Wimmis railway station, the published start": "La stazione ferroviaria di Wimmis, la partenza ufficiale",
+    "In March, old snow can lie in the Zünigwald, the board warns: if in doubt, turn back.": "A marzo nel bosco di Zünigwald possono esserci ancora lastre di neve vecchia, avverte il portale: nel dubbio torna indietro.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "The walk starts at a station: keep your dog on a lead on the platform and while crossing the railway and the main road.": "Il percorso parte da una stazione: tieni il cane al guinzaglio sul marciapiede e quando attraversi la ferrovia e la strada principale."
+  }
+}
