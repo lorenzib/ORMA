@@ -45,6 +45,18 @@
   if(accountLoginLink){
     const accountReturn = 'account.html' + (returnTarget ? '?next=' + encodeURIComponent(returnTarget) : '');
     accountLoginLink.href = '/?login=1&next=' + encodeURIComponent(accountReturn);
+    const accountSignupLink = $('accountSignupLink');
+    if(accountSignupLink) accountSignupLink.href = '/?view=signup&next=' + encodeURIComponent(accountReturn);
+    // The dialog opens on this page (mobile-nav.js loads it on demand); the
+    // links above stay as the fallback when that script is not there.
+    [[accountLoginLink, 'login'], [accountSignupLink, 'signup']].forEach(([link, mode]) => {
+      if(!link) return;
+      link.addEventListener('click', event => {
+        if(!window.DoloPawsNavAuth) return;
+        event.preventDefault();
+        window.DoloPawsNavAuth.open(mode, link);
+      });
+    });
   }
 
   function tKey(key, fallback, vars){

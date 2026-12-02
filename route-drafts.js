@@ -85,5 +85,19 @@
     return read(storage).find(record => record.id === String(id)) || null;
   }
 
-  root.DoloPawsRouteDrafts = Object.freeze({ STORAGE_KEY, read, save, remove, find });
+  // The planner names a draft by shape and length; the owner can give it a
+  // name of their own. Only the name changes: the date still says when the
+  // line was last drawn.
+  function rename(id, name, storage){
+    const clean = String(name == null ? '' : name).replace(/\s+/g, ' ').trim().slice(0, 80);
+    if(!clean) return null;
+    const records = read(storage);
+    const record = records.find(item => item.id === String(id));
+    if(!record) return null;
+    record.name = clean;
+    write(records, storage);
+    return record;
+  }
+
+  root.DoloPawsRouteDrafts = Object.freeze({ STORAGE_KEY, read, save, remove, find, rename });
 })(typeof window !== 'undefined' ? window : globalThis);

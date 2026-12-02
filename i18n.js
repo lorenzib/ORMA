@@ -198,6 +198,7 @@
     'account.delete.receipt.mapsRetained': 'Account deleted. Private server data was removed. Downloaded public maps remain on this device; community and moderation records may also be retained.',
     'account.delete.receipt.cleanupIncomplete': 'Account deleted, but device cleanup did not finish. Clear ORMA site data in your browser settings before sharing this device.',
     'account.signedOut': 'You’re not logged in.',
+    'account.signedOutHint': 'Log in or create a free account to add your dog and keep your saved trails and walks.',
     'account.addDog': 'Add another dog',
     'account.newDogProfile': 'New dog profile',
     'account.back': '← Back',
@@ -687,6 +688,9 @@
     'journal.trackLive': 'Record it live instead',
     'journal.signedOut.title': 'Keep your walks together',
     'journal.signedOut.copy': 'Log in to build a private journal of the trails you and your dog have walked.',
+    'journal.signedOut.guestOne': '1 walk saved on this phone',
+    'journal.signedOut.guestMany': '{n} walks saved on this phone',
+    'journal.signedOut.guestCopy': 'Log in or create a free account and they move into your journal.',
     'journal.signedOut.action': 'Log in',
     'journal.storage': 'Journal entries are saved to your ORMA account and kept on this device, so they follow you to another phone.',
     'journal.storageUnsent': 'Saved on this device. Your walks reach your ORMA account the next time you are online.',
@@ -908,6 +912,8 @@
     'hp.wizard.done.browse': 'See all matches without saving',
     'hp.wizard.done.saveTrail': 'Save profile and go back to the trail',
     'hp.wizard.done.backTrail': 'Back to the trail without saving',
+    'hp.wizard.done.savePage': 'Save profile and go back',
+    'hp.wizard.done.backPage': 'Go back without saving',
     'hp.wizard.done.note': 'Without an account, this profile stays only on this device.',
     'hp.guest.kicker': 'Guest mode',
     'hp.guest.medium.title': 'No dog added yet.',
@@ -1206,6 +1212,9 @@
     'hike.shareSub': 'Helps other owners see current conditions. You can remove them later.',
     'hike.saveJournal': 'Save to journal',
     'hike.savedAuto': 'Saved to your journal',
+    'hike.savedOnPhone': 'Walk saved on this phone. Create a free account and it moves into your journal.',
+    'hike.createAccount': 'Create a free account',
+    'hike.notNow': 'Not now',
     'hike.done': 'Done',
     'hike.discard': 'Discard',
     'hike.discardConfirm': "Discard this walk? It won't be added to the journal and this can't be undone.",
@@ -1917,7 +1926,7 @@
     'page.routePlanner.startAgain': 'Start again',
     'page.routePlanner.closeLoop': 'Close loop',
     'page.routePlanner.saveDraft': 'Save draft',
-    'page.routePlanner.viewMyRoutes': 'View my routes',
+    'page.routePlanner.viewMyRoutes': 'View my drafts',
     'page.routePlanner.thisIsNotAnOrmaverified': '<strong>This is not an ORMA-verified trail.</strong> A route calculated from OpenStreetMap data does not confirm legal access, signs, surface, hazards, weather or suitability for your dog. Check locally before walking.',
     'page.routePlanner.draftRouteMap': 'Draft route map',
     'page.routePlanner.click': 'Click',
@@ -1929,7 +1938,7 @@
     'page.routePlanner.barsRestaurants': 'Bars &amp; restaurants',
     'page.saved.myRoutes': 'Drafts',
     'page.saved.draftRoutesSavedOnThis': 'Draft routes saved on this device. They are not ORMA-verified trails.',
-    'page.saved.createADraftRoute': 'Create a draft route',
+    'page.saved.createADraftRoute': 'Draw a route',
     'page.saved.noDraftRoutesAreSaved': 'No draft routes are saved on this device yet.',
     'page.settings.backToTrails': '&larr; Trails',
     'page.settings.logInToManageYour': 'Log in to manage your account settings.',
@@ -2292,6 +2301,7 @@
     'account.delete.receipt.mapsRetained': 'Account eliminato. I dati privati sul server sono stati rimossi. Le mappe pubbliche scaricate restano su questo dispositivo; anche i contenuti della community e i dati di moderazione possono essere conservati.',
     'account.delete.receipt.cleanupIncomplete': 'Account eliminato, ma la pulizia del dispositivo non è stata completata. Prima di condividere questo dispositivo, cancella i dati del sito ORMA dalle impostazioni del browser.',
     'account.signedOut': 'Non hai effettuato l’accesso.',
+    'account.signedOutHint': 'Accedi o crea un account gratuito per aggiungere il tuo cane e conservare sentieri salvati e passeggiate.',
     'account.addDog': 'Aggiungi un altro cane',
     'account.newDogProfile': 'Nuovo profilo cane',
     'account.back': '← Indietro',
@@ -2781,6 +2791,9 @@
     'journal.trackLive': 'Registrala in diretta',
     'journal.signedOut.title': 'Tieni insieme le tue passeggiate',
     'journal.signedOut.copy': 'Accedi per creare un diario privato dei sentieri percorsi da te e dal tuo cane.',
+    'journal.signedOut.guestOne': '1 passeggiata salvata su questo telefono',
+    'journal.signedOut.guestMany': '{n} passeggiate salvate su questo telefono',
+    'journal.signedOut.guestCopy': 'Accedi o crea un account gratuito e passano nel tuo diario.',
     'journal.signedOut.action': 'Accedi',
     'journal.storage': 'Le voci del diario sono salvate nel tuo account ORMA e su questo dispositivo, così ti seguono su un altro telefono.',
     'journal.storageUnsent': 'Salvato su questo dispositivo. Le tue camminate arrivano nel tuo account ORMA la prossima volta che sei online.',
@@ -3002,6 +3015,8 @@
     'hp.wizard.done.browse': 'Vedi tutti gli abbinamenti senza salvare',
     'hp.wizard.done.saveTrail': 'Salva il profilo e torna al sentiero',
     'hp.wizard.done.backTrail': 'Torna al sentiero senza salvare',
+    'hp.wizard.done.savePage': 'Salva il profilo e torna indietro',
+    'hp.wizard.done.backPage': 'Torna indietro senza salvare',
     'hp.wizard.done.note': 'Senza un account, questo profilo resta solo su questo dispositivo.',
     'hp.guest.kicker': 'Modalità ospite',
     'hp.guest.medium.title': 'Nessun cane aggiunto.',
@@ -3300,6 +3315,9 @@
     'hike.shareSub': 'Aiuta gli altri proprietari a vedere le condizioni attuali. Puoi rimuoverle in seguito.',
     'hike.saveJournal': 'Salva nel diario',
     'hike.savedAuto': 'Salvata nel tuo diario',
+    'hike.savedOnPhone': 'Passeggiata salvata su questo telefono. Crea un account gratuito e passa nel tuo diario.',
+    'hike.createAccount': 'Crea un account gratuito',
+    'hike.notNow': 'Non ora',
     'hike.done': 'Fatto',
     'hike.discard': 'Scarta',
     'hike.discardConfirm': 'Scartare questa passeggiata? Non verrà aggiunta al diario e non si può annullare.',
@@ -4011,7 +4029,7 @@
     'page.routePlanner.startAgain': 'Ricomincia',
     'page.routePlanner.closeLoop': 'Chiudi l’anello',
     'page.routePlanner.saveDraft': 'Salva bozza',
-    'page.routePlanner.viewMyRoutes': 'Vedi i miei percorsi',
+    'page.routePlanner.viewMyRoutes': 'Vedi le mie bozze',
     'page.routePlanner.thisIsNotAnOrmaverified': '<strong>Questo non è un sentiero verificato da ORMA.</strong> Un percorso calcolato dai dati di OpenStreetMap non conferma accesso consentito, segnaletica, fondo, pericoli, meteo né l’idoneità per il tuo cane. Verifica sul posto prima di partire.',
     'page.routePlanner.draftRouteMap': 'Mappa della bozza di percorso',
     'page.routePlanner.click': 'Clicca',
@@ -4023,7 +4041,7 @@
     'page.routePlanner.barsRestaurants': 'Bar e ristoranti',
     'page.saved.myRoutes': 'Bozze',
     'page.saved.draftRoutesSavedOnThis': 'Bozze di percorso salvate su questo dispositivo. Non sono sentieri verificati da ORMA.',
-    'page.saved.createADraftRoute': 'Crea una bozza di percorso',
+    'page.saved.createADraftRoute': 'Disegna un percorso',
     'page.saved.noDraftRoutesAreSaved': 'Nessuna bozza di percorso salvata su questo dispositivo.',
     'page.settings.backToTrails': '&larr; Sentieri',
     'page.settings.logInToManageYour': 'Accedi per gestire le impostazioni dell’account.',
@@ -4486,9 +4504,47 @@
     }, true);
   }
 
+  // ---- Language switch in the footer ----------------------------------------
+  // The header has no language toggle (2026-07 design pass) and Account
+  // settings needs a login, so a guest who opened an Italian link had no way
+  // back to English. Every page's footer now ends with the other language.
+  function switchLanguage(next){
+    try { localStorage.setItem(STORAGE_KEY, next); } catch (e) {}
+    const path = location.pathname;
+    // An /it/ page is Italian whatever is saved: English is its twin page.
+    if (next === 'en' && /^\/it\//.test(path)) {
+      location.href = path.replace(/^\/it\//, '/') + location.search + location.hash;
+      return;
+    }
+    if (next === 'it') {
+      const match = ITALIAN_COPY.exec(path);
+      if (match) {
+        location.href = '/it/' + match[1].replace(/^index\.html$/, '') + location.search + location.hash;
+        return;
+      }
+    }
+    location.reload();
+  }
+  function injectFooterLanguage(){
+    const base = document.querySelector('footer.site-footer .hp-footer-base');
+    if (!base || base.querySelector('.footer-lang')) return;
+    const other = lang === 'it' ? 'en' : 'it';
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'footer-lang';
+    btn.lang = other;
+    btn.textContent = other === 'it' ? 'Italiano' : 'English';
+    btn.setAttribute('aria-label', other === 'it' ? 'Leggi ORMA in italiano' : 'Read ORMA in English');
+    btn.style.cssText = 'background:none;border:0;padding:0;font:inherit;font-size:12px;color:#D4DED3;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:24px;';
+    btn.addEventListener('click', () => switchLanguage(other));
+    // Beside Privacy and Terms where the footer has them.
+    (base.querySelector('.hp-footer-legal') || base).appendChild(btn);
+  }
+
   function init(){
     applyTranslations();
     routeToItalianCopies();
+    injectFooterLanguage();
     window.dispatchEvent(new CustomEvent('dolopaws-i18n-ready', { detail:{ lang } }));
     // 2026-07 design pass: no language toggle in the header. Language now
     // changes from Account settings (settings.html → Units & language);

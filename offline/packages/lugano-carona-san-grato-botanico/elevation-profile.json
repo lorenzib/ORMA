@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lugano-carona-san-grato-botanico",
+  "distanceKm": 2,
+  "ascentM": 82,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 682
+    },
+    {
+      "km": 0.2,
+      "elev": 693
+    },
+    {
+      "km": 0.3,
+      "elev": 682
+    },
+    {
+      "km": 0.5,
+      "elev": 712
+    },
+    {
+      "km": 0.6,
+      "elev": 720
+    },
+    {
+      "km": 0.8,
+      "elev": 735
+    },
+    {
+      "km": 0.9,
+      "elev": 735
+    },
+    {
+      "km": 1.1,
+      "elev": 778
+    },
+    {
+      "km": 1.2,
+      "elev": 762
+    },
+    {
+      "km": 1.4,
+      "elev": 734
+    },
+    {
+      "km": 1.6,
+      "elev": 713
+    },
+    {
+      "km": 1.7,
+      "elev": 701
+    },
+    {
+      "km": 1.9,
+      "elev": 679
+    },
+    {
+      "km": 2,
+      "elev": 682
+    }
+  ]
+}

@@ -153,8 +153,12 @@
   <p id="accountSubline" data-auth-loading aria-busy="true" style="font-size:13.5px;color:var(--ink-soft);"><span class="skeleton" style="width:230px;height:13px;display:inline-block;" aria-label="Checking your login status" data-i18n-aria-label="page.account.checkingYourLoginStatus"></span></p>
 
   <div id="loggedOutState" hidden style="text-align:center;padding:40px 20px;">
-    <p style="font-size:15px;color:var(--ink-soft);margin-bottom:16px;" data-i18n="account.signedOut">You're not logged in.</p>
-    <a id="accountLoginLink" href="/?login=1&amp;next=account.html" class="auth-submit" style="display:inline-block;width:auto;padding:11px 24px;text-decoration:none;" data-i18n="nav.login">Log in</a>
+    <p style="font-size:15px;color:var(--ink-soft);margin-bottom:6px;" data-i18n="account.signedOut">You're not logged in.</p>
+    <p style="font-size:13.5px;color:var(--ink-soft);margin:0 auto 16px;max-width:420px;" data-i18n="account.signedOutHint">Log in or create a free account to add your dog and keep your saved trails and walks.</p>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+      <a id="accountLoginLink" href="/?login=1&amp;next=account.html" class="auth-submit" style="display:inline-block;width:auto;padding:11px 24px;text-decoration:none;" data-i18n="nav.login">Log in</a>
+      <a id="accountSignupLink" href="/?view=signup&amp;next=account.html" class="auth-submit" style="display:inline-block;width:auto;padding:11px 24px;text-decoration:none;background:none;color:var(--ink);border:1.5px solid var(--paper-line);" data-i18n="auth.signup">Create a free account</a>
+    </div>
   </div>
 
   <div id="loggedInState" hidden>
