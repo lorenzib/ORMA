@@ -322,7 +322,9 @@ The active discovery phase is Dolomites-first. New Trail scouting resumed on
 owner answered "Yes, resume it" to scale the catalogue toward 10,000 trails.
 It refreshes Monday through Saturday, screens Dolomites pools ahead of other
 regions, and preserves unresolved candidates between refreshes; nothing is
-deleted. See "The scouting lane screens the board pools" below.
+deleted. From 2 December 2026 it also screens every three hours (owner: "add
+as many walks as possible"); those extra runs only screen, and admitting the
+CEO's selections stays with the 10:00 run. See "The scouting lane screens the board pools" below.
 
 CEO selection sends a candidate into the Existing Trails verification fleet.
 Selection is not publication. A New Trail becomes an Existing Trail only after
@@ -2677,7 +2679,11 @@ row 8, VISITPIEMONTE outside the Cuneo/Pinerolo box already screened in row 3
 de-duplicate against ("Dedupe against: A; B."), and a tour starting within
 300 m of one of theirs at a similar length is skipped. Tours outside the
 published size limits never take one of a run's places. Adding a pool stays
-an owner call. The scope is the owner's of 30 November
+an owner call. `scouting/tools/discover.js` finds the pools: it reads
+Outdooractive's tour sitemap, keeps walks that start within 30 km of an ORMA
+locality and whose publisher is a verified partner with an authority name, and
+adds each new publisher to the queue as `proposed`, which the lane skips until
+the owner queues it. The scope is the owner's of 30 November
 2026: the northern Italian Alps (Dolomites, Lombardy, Veneto, Piedmont,
 Liguria, with Friuli and Aosta) and the French Alps (`savoy`, `frenchalps`). A row's region is the id of the region file its walks go into; case, spaces and hyphens are ignored.
 
