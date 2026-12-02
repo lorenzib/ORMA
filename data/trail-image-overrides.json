@@ -7065,19 +7065,23 @@
     },
     {
       "id": "osm-19697977",
-      "approvedReviewId": "hTq57tVg3snv1E5D6TkV",
-      "approvedAt": "2026-09-04T20:28:24.015Z",
+      "approvedReviewId": "hand-audit-osm-19697977",
+      "approvedAt": "2026-12-02T00:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/osm-19697977-htq57tvg3snv1e5d6tkv.jpg",
-        "heroImage": "images/trails/osm-19697977-htq57tvg3snv1e5d6tkv.jpg",
-        "imageAlt": "Panoramaweg trail",
-        "imageCredit": "ORMA original",
-        "imageCreditText": "ORMA original",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageLicenceUrl": null,
-        "imageSourcePage": null,
-        "imageSourceType": "moderator-upload"
+        "imageIcon": "images/trails/osm-19697977-kesselberg-mittager.jpg",
+        "heroImage": "images/trails/osm-19697977-kesselberg-mittager.jpg",
+        "imageAlt": "The route 14 track by the Kesselberghütte above Meran 2000, with two walkers on it and the stony slopes of the Großer Mittager and the Windspitz behind, with late snow patches.",
+        "imageCredit": "Großer Mittager and Windspitz from the Kesselberg",
+        "imageCreditText": "Großer Mittager and Windspitz from the Kesselberg by Steffen 962",
+        "imageCreator": "Steffen 962",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2016_Meraner_Land_0651_Grosser_Mittager_Windspitz.jpg",
+        "imageSourceType": "licensed-source",
+        "imageGeotag": {
+          "lat": 46.69027778,
+          "lng": 11.30333333
+        }
       }
     },
     {
