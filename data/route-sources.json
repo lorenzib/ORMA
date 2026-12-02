@@ -4994,6 +4994,94 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-01T23:30:00.000Z"
     },
+    "pomarolo-savignano": {
+      "url": "https://www.outdooractive.com/it/r/804149964",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Anello Pomarolo - Savignano",
+      "quote": "Distanza 5,3 km · Durata 2:00 h · Salita 307 m · Discesa 307 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T22:30:00.000Z"
+    },
+    "levico-rio-maggiore": {
+      "url": "https://www.outdooractive.com/it/r/17169729",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Rio Maggiore",
+      "quote": "Distanza 1,7 km · Durata 0:20 h · Salita 50 m · Discesa 50 m · Difficoltà Facile · “10 minuti per andata e 10 minuti x il ritorno”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T22:30:00.000Z"
+    },
+    "ton-castel-thun": {
+      "url": "https://www.outdooractive.com/it/r/802743991",
+      "publisher": "APT Val di Non (on Outdooractive)",
+      "name": "Castel Thun",
+      "quote": "Distanza 2,8 km · Durata 1:00 h · Salita 224 m · Discesa 74 m · Difficoltà Facile · “Bella passeggiata che sale fra i meleti fino all’imponente Castel Thun”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T22:30:00.000Z"
+    },
+    "nago-monte-corno": {
+      "url": "https://www.outdooractive.com/it/r/60522491",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "Grande Guerra: Monte Corno e la “Busa dei Capitani”",
+      "quote": "Distanza 3,4 km · Durata 1:45 h · Salita 317 m · Discesa 316 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T22:30:00.000Z"
+    },
+    "brentonico-cazzano": {
+      "url": "https://www.outdooractive.com/it/r/55298998",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Brentonico - Cazzano",
+      "quote": "Distanza 4,2 km · Durata 1:20 h · Salita 178 m · Discesa 178 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T22:30:00.000Z"
+    },
+    "mori-nagia-grom": {
+      "url": "https://www.outdooractive.com/it/r/14430335",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "Campo trincerato del Nagià Grom",
+      "quote": "Distanza 1,5 km · Durata 1:45 h · Salita 81 m · Discesa 81 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T22:30:00.000Z"
+    },
+    "nosellari-lago-di-lavarone": {
+      "url": "https://www.outdooractive.com/it/r/18620673",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "Nosellari – Lago di Lavarone",
+      "quote": "Distanza 4,3 km · Durata 1:18 h · Salita 114 m · Discesa 114 m · Difficoltà Media · “l’antica via di collegamento che un tempo veniva utilizzata dagli abitanti locali per condurre le mucche al pascolo”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "tret-cascata-punto-panoramico": {
+      "url": "https://www.outdooractive.com/it/r/802194328",
+      "publisher": "APT Val di Non (on Outdooractive)",
+      "name": "Cascata di Tret passeggiata al punto panoramico",
+      "quote": "Distanza 1,5 km · Durata 0:30 h · Salita 5 m · Discesa 5 m · Difficoltà Facile · “Il rientro avviene lungo lo stesso tragitto fatto per l’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "mezzolombardo-val-del-ri": {
+      "url": "https://www.outdooractive.com/it/r/10854032",
+      "publisher": "Visit Paganella (on Outdooractive)",
+      "name": "SAT 602B. Val del Ri",
+      "quote": "Distanza 4,7 km · Durata 2:30 h · Salita 715 m · Discesa 0 m · Difficoltà Media (E) · “fare rientro al punto di partenza per lo stesso percorso (1.50 h)”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "bosentino-madonna-del-feles": {
+      "url": "https://www.outdooractive.com/it/r/810515607",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "I Luoghi del silenzio – Santuario Madonna del Fele",
+      "quote": "Distanza 2,8 km · Durata 0:50 h · Salita 91 m · Discesa 91 m · Difficoltà Facile (T1) · “Andata e ritorno (con tratto ad anello)”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "albiano-lago-di-santa-colomba": {
+      "url": "https://www.outdooractive.com/it/r/811024816",
+      "publisher": "Rete di Riserve Val di Cembra Avisio (on Outdooractive)",
+      "name": "Salendo al Lago di Santa Colomba",
+      "quote": "Distanza 6,9 km · Durata 2:05 h · Salita 261 m · Discesa 261 m · Difficoltà Facile (T1) · “Dove il bosco incontra l’acqua: la magia del Lago dell’Argentario”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
     "liguria-beactive-antola-casa-del-romano": {
       "url": "https://www.outdooractive.com/it/r/62676797",
       "publisher": "be active LIGURIA – La Mia Liguria (Agenzia In Liguria, on Outdooractive)",

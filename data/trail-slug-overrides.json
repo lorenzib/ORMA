@@ -2679,6 +2679,61 @@
       "slug": "wanderung-zur-haemmermoosalm",
       "gloss": "a broad forest track from the Salzbach car park in the Gaistal up to the Hämmermoosalm hut, and back the same way"
     },
+    "pomarolo-savignano": {
+      "name": "The Pomarolo–Savignano loop",
+      "slug": "anello-pomarolo-savignano",
+      "gloss": "forest roads and paths from Pomarolo above the Adige valley to the village of Savignano, and a path along the slope back past the little church of the Madonna de la Salette"
+    },
+    "levico-rio-maggiore": {
+      "name": "Along the Rio Maggiore in Levico Terme",
+      "slug": "rio-maggiore-levico-terme",
+      "gloss": "a short path along the Rio Maggiore stream from the old centre of Levico Terme down to the Lago di Levico, and back the same way"
+    },
+    "ton-castel-thun": {
+      "name": "From Vigo di Ton to Castel Thun",
+      "slug": "castel-thun-ton",
+      "gloss": "a farm track from Vigo di Ton through the woods and between ordered apple orchards up to Castel Thun, the thirteenth-century castle of the Thun family, and back the same way"
+    },
+    "nago-monte-corno": {
+      "name": "Monte Corno and the Busa dei Capitani above Nago",
+      "slug": "monte-corno-busa-dei-capitani-nago",
+      "gloss": "paths through olive groves and chestnut woods from Nago up to the First World War trenches, tunnel and gun posts of Monte Corno and the Stützpunkt Perlone, towards the Busa dei Capitani, and down past the Ago trenches"
+    },
+    "brentonico-cazzano": {
+      "name": "Brentonico to Cazzano through the vineyards",
+      "slug": "brentonico-cazzano",
+      "gloss": "from the old centre of Brentonico down towards the Sorna valley, through the vineyards and terraces to the village of Cazzano, and back up to Brentonico"
+    },
+    "mori-nagia-grom": {
+      "name": "The First World War trenches of the Nagià Grom",
+      "slug": "trincee-nagia-grom-mori",
+      "gloss": "a short loop from Manzano through the restored Austro-Hungarian trenches, caves, kitchens and gun posts of the Nagià Grom, between the Vallagarina and Lake Garda"
+    },
+    "nosellari-lago-di-lavarone": {
+      "name": "From Nosellari to the Lago di Lavarone",
+      "slug": "nosellari-lago-di-lavarone",
+      "gloss": "the old cattle lane from Nosellari through the hamlet of Pra’ di Sopra to the Lago di Lavarone, round the lake on the footpath and back"
+    },
+    "tret-cascata-punto-panoramico": {
+      "name": "To the Tret waterfall viewpoint",
+      "slug": "cascata-di-tret-punto-panoramico",
+      "gloss": "a level gravel road from Tret across wide meadows to a fenced viewpoint high above the Cascata di Tret, and back the same way"
+    },
+    "mezzolombardo-val-del-ri": {
+      "name": "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella",
+      "slug": "val-del-ri-mezzolombardo-fai",
+      "gloss": "SAT path 602B from the church of San Pietro above Mezzolombardo steeply up the Val del Ri to the edge of Fai della Paganella, and back the same way"
+    },
+    "bosentino-madonna-del-feles": {
+      "name": "The Madonna del Feles walk in the Parco delle Fratte",
+      "slug": "madonna-del-feles-parco-delle-fratte",
+      "gloss": "a quiet walk from the sanctuary of the Madonna del Feles above Bosentino through the woods and clearings of the Parco delle Fratte to a view over the Lago di Caldonazzo, and back"
+    },
+    "albiano-lago-di-santa-colomba": {
+      "name": "Up to the Lago di Santa Colomba from Albiano",
+      "slug": "albiano-lago-di-santa-colomba",
+      "gloss": "a gentle climb from Albiano up a wooded side valley past the Palù Acquadiva reed marsh to the Lago di Santa Colomba, round the lake and back the same way"
+    },
     "liguria-beactive-antola-casa-del-romano": {
       "name": "Casa del Romano to Monte Antola",
       "slug": "casa-del-romano-monte-antola",
