@@ -184,6 +184,15 @@ function thereAndBack(line) {
   return line.concat(line.slice(0, -1).reverse());
 }
 
+// A forest road closed to traffic is often tagged access=no with foot=yes:
+// walkers may use it. The foot tag, when it allows walking, wins over access.
+const FOOT_ALLOWED = new Set(['yes', 'designated', 'permissive']);
+function walkersAllowed(tags) {
+  if (tags.foot === 'no') return false;
+  if (FOOT_ALLOWED.has(tags.foot)) return true;
+  return tags.access !== 'no' && tags.access !== 'private';
+}
+
 /** The walkable OSM network in a set of OSM API map answers. */
 function buildGraph(answers) {
   const nodes = new Map();
@@ -193,7 +202,7 @@ function buildGraph(answers) {
       if (element.type === 'node') nodes.set(element.id, [element.lat, element.lon]);
       else if (element.type === 'way' && element.tags && element.tags.highway
         && !NOT_WALKABLE.test(element.tags.highway)
-        && element.tags.foot !== 'no' && element.tags.access !== 'no' && element.tags.access !== 'private') {
+        && walkersAllowed(element.tags)) {
         ways.set(element.id, element);
       }
     }

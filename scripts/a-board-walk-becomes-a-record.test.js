@@ -150,6 +150,18 @@ describe('the line is drawn on OSM ways along the guide', () => {
     expect(drawn.ways).toEqual([910]);
   });
 
+  test('a forest road closed to traffic but open on foot is walked; one closed to walkers is not', () => {
+    // The Candaglia forest road in the Cansiglio is tagged access=no, foot=yes:
+    // the Alpago Natura walk follows it, so dropping it made the walk undrawable.
+    const node = (id, k) => ({ type: 'node', id, lat: BASE[0] + k * 0.0009, lon: BASE[1] });
+    const elements = [node(1, 0), node(2, 1), node(3, 2),
+      { type: 'way', id: 1, nodes: [1, 2], tags: { highway: 'track', access: 'no', foot: 'yes' } },
+      { type: 'way', id: 2, nodes: [2, 3], tags: { highway: 'track', access: 'no' } },
+      { type: 'way', id: 3, nodes: [1, 3], tags: { highway: 'path', access: 'yes', foot: 'no' } }];
+    const graph = buildGraph([{ elements }]);
+    expect([...graph.ways.keys()]).toEqual([1]);
+  });
+
   test('and nothing drawn is never a walk', () => {
     expect(judge(GUIDE, [], lengthKm)).toMatchObject({ keep: false, reasons: ['nothing was drawn'] });
   });
