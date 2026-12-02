@@ -1046,6 +1046,17 @@
       editingId = record.id;
       status.textContent = tx('Draft saved on this device. You can walk it, rename it or reopen it from Saved → Drafts.');
       savedLink.hidden = false;
+      // Logged in, the draft also goes to the account. Say so once it has
+      // arrived there, or that it is waiting for a connection.
+      if(drafts.inAccount()){
+        const savedId = record.id;
+        (drafts.pending() || drafts.sync()).then(result => {
+          if(editingId !== savedId || !result || result.guest) return;
+          status.textContent = result.ok
+            ? tx('Draft saved to your account. You can walk it on your phone, rename it or reopen it from Saved → Drafts.')
+            : tx('Draft saved on this device. It will reach your account the next time you are online.');
+        });
+      }
     }else status.textContent = tx('This browser could not save the draft.');
   });
 
@@ -1440,7 +1451,18 @@
     const id = startParams.get('route');
     const record = id ? drafts.find(id) : null;
     if(record) restore(record);
-    else if(trailRequest){
+    else if(id && !trailRequest){
+      // Not on this device: it may be in the account, drawn elsewhere. Open
+      // it when the account answers, unless a route has been started since.
+      render();
+      const openFromAccount = () => {
+        const found = drafts.find(id);
+        if(!found || points.length || editingId) return;
+        window.removeEventListener('orma-drafts-synced', openFromAccount);
+        restore(found);
+      };
+      window.addEventListener('orma-drafts-synced', openFromAccount);
+    }else if(trailRequest){
       render();
       trailRequest.then(trail => {
         if(trail) startFromTrail(trail);

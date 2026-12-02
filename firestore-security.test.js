@@ -47,6 +47,7 @@ describe('SEC-01 Firestore configuration contract', () => {
       'users',
       'outcomes',
       'journal',
+      'routeDrafts',
       'hikeEvents',
       'trailWalks',
       'flags',
@@ -249,6 +250,30 @@ describe('SEC-01 Firestore configuration contract', () => {
     for(let index = 0; index < 6; index += 1){
       expect(rules).toContain(`journalPhotoIdAt(data.photoIds, ${index})`);
     }
+  });
+
+  test('drawn-route drafts are private owner data with a closed field list', () => {
+    expect(rules).toContain('function validRouteDraft(data, draftId)');
+    const start = rules.indexOf('match /users/{uid}/routeDrafts/{draftId}');
+    expect(start).toBeGreaterThan(-1);
+    const block = rules.slice(start, rules.indexOf('match /contributionBlocks'));
+    // The owner alone, and only through the validator.
+    expect(block).toContain('allow get, list, delete: if isOwner(uid);');
+    expect(block).toContain('allow create, update: if isOwner(uid)\n        && validRouteDraft(request.resource.data, draftId);');
+    expect(block).not.toMatch(/allow .*: if true/);
+    // The rule allows exactly the fields the client sends, no more, no fewer.
+    const sent = Object.keys(require('./route-drafts.js').toRemote({
+      id:'loop-1', points:[{ lat:46, lng:11 }, { lat:46.01, lng:11.01 }], path:[[46, 11], [46.01, 11.01]],
+    })).sort();
+    const validator = rules.slice(rules.indexOf('function validRouteDraft'), rules.indexOf('// One private document per account.'));
+    const lists = validator.match(/has(?:All|Only)\(\[([^\]]+)\]\)/g).map(list => list.match(/'([^']+)'/g).map(key => key.slice(1, -1)).sort());
+    expect(lists).toEqual([sent, sent]);
+    // Bounds exist for everything a draft can carry a lot of.
+    expect(validator).toContain('data.path.size() <= 400000');
+    expect(validator).toContain('data.heights.size() <= 150000');
+    expect(validator).toContain('data.points.size() <= 2000');
+    // The client reads and writes there, and an account deletion clears it.
+    expect(client.match(/"users", (?:currentUser\.)?uid, "routeDrafts"/g)).toHaveLength(4);
   });
 
   test('walk photos in Storage are private to their owner and bounded', () => {
