@@ -733,6 +733,13 @@
         placeBell(activeBell);
         setTimeout(() => placeBell(activeBell), 0);
       } else {
+        // On a phone the guest has no account menu, so the two things a
+        // member finds there get a line each in the open menu.
+        [['Record a walk', 'walk.html', 'footer.record'], ['Draw a route', 'route-planner.html', 'footer.drawRoute']].forEach(row => {
+          const link = navItem(row[0], row[1], pageFile.toLowerCase() === row[1], row[2]);
+          link.classList.add('nav-phone-only');
+          linksEl.appendChild(link);
+        });
         // Login must open IN PLACE everywhere (desktop and mobile): pages
         // without auth-ui, the static trail/guide pages, whose markup
         // ships a plain homepage-login anchor, load the auth stack on
