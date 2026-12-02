@@ -422,11 +422,21 @@ describe('the existing-site verification boundary',()=>{
     // the Balcone sul Mare above Varigotti.
     // Then 680 and 678 with the first Lake Garda hill walks: Monte Bestone
     // above Tremosine and Faigo above Malcesine.
-    // Then 683 and 681 with three Trentino walks: Passo Sommo to Forte
+    // Then 681 and 679 with one walk from the Monviso park website: the
+    // Rifugio Alpetto and Vallone Bulé loop from Meire Dacant above Oncino.
+    // Then 683 and 681 with two Piedmont walks from VISITPIEMONTE (the
+    // Region's tourism agency): Gravere to Madonna della Losa by the direct
+    // path and the Case Carboneri to Frais on the Sentiero dei Franchi,
+    // stages 2A and 2B of the Tino Aime trail (each one way on the region's
+    // page, walked there and back).
+    // Then 691 and 689 with the first eight Surselva walks: the Survitg
+    // path, La Cuorta, Vella–Triel, Naul, the Brigels lake, Obersaxen,
+    // Plaun da Plaids and Valendas.
+    // Then 694 and 692 with three Trentino walks: Passo Sommo to Forte
     // Sommo Alto, the Val Genova from the Cascata Nardis to the Lares
     // waterfalls, and SAT E299 down the Rio Torto.
-    expect(catalogue).toHaveLength(683);
-    expect(currentSiteTrails(catalogue)).toHaveLength(681);
+    expect(catalogue).toHaveLength(694);
+    expect(currentSiteTrails(catalogue)).toHaveLength(692);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -83461,6 +83461,736 @@
       startPoint: { lat: 45.763786, lng: 10.809872, label: "The tourist information office on Via Gardesana in Malcesine, the published start" },
       desc: "A hill loop from the centre of Malcesine up old mule tracks and path 4 to the meadows of Faigo and the chapel of San Michele on Monte Baldo, and back down the Sentiero della Salute and the Val di Goa. 9.3 km, 568 m up, about 3 h 30."
     },
+    'valle-po-alpetto-bule-loop': {
+      // Hand audit: 2 December 2026, verified on arrival (new-trail Piedmont batch 9, Monviso park website (parcomonviso.eu)).
+      // the Ente di gestione delle Aree protette del Monviso on its own website: “L’itinerario del mese – luglio: Un anello tra Vallone dell’Alpetto e Vallone Bulé”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Oncino. Most of the line is in the Parco naturale del Monviso and its ZSC/ZPS IT1160058 (Regione Piemonte WFS; OSM protected areas 18 of 23 points): dogs on a lead (Regolamento delle aree protette del Monviso, Art. 4, DPGR 76/2021). Roads: none; the last stretch from the Croce Bulé to Meire Dacant is a forest and dirt track. OSM sac_scale: 3.9 km of T2 (mountain_hiking: the steep zigzags through the Gruppo dell’Alpetto barrier and the at-times faint path from the lake to the Vallone Bulé), the rest hiking or untagged, no T3 or harder: caution line. The page gives no length: 12.04 km is the park’s own GPX (12.05 km on 16 OSM ways). A loop, 0% walked twice. Between 1,620 m and 2,380 m: a summer walk. Photo: the Lago dell’Alpetto, Commons, 28 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Meire Dacant – Vallone dell’Alpetto – Rifugio Alpetto – Lago dell’Alpetto – Vallone Bulé – Alpe Bulé – Croce Bulé (Oncino, Valle Po)",
+      distance: 12.04,
+      elevation: 760,
+      hours: '6',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Meire Dacant by the Rifugio Alpetto and the Vallone Bulé, as the park describes it and draws it in its GPX (12.04 km, 760 m of climb, 6 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of Meire Dacant (1,620 m): drive to Oncino, go left past the main square towards Meire Bigorie, keep left at the first junction, then after a few kilometres turn right up the hairpins of the tarmac road to Meire Dacant.",
+        "sequence": "Take the signed path on the right at the hairpin above the car park. It climbs through scrub into the wide meadows of the Vallone dell’Alpetto, crosses the Rio dell’Alpetto and follows the left side of the valley. In about an hour you reach the foot of the Gruppo dell’Alpetto (1,900 m), a rock barrier across the valley: the path climbs to the foot of the walls and slips through a narrow gap in steep, tight zigzags to the wide grassy flat below the hut (2,190 m). Follow the stream and, after a short climb, reach the Rifugio Alpetto (2,270 m), with its small museum of the first bivouac under Monviso; a short detour leads to the shore of the Lago dell’Alpetto. From the lake’s outlet take the path towards the Vallone Bulé, at times faint but well waymarked: level at first, then up a wide slope to a col (2,380 m) under the wall of the Rocca del Lu. Go down a little, cross a peat bog and traverse to a second col (2,350 m), then descend through wide meadows, flowery in July, to the bottom of the valley; ford the stream and reach the hollow of the Alpe Bulé (2,060 m). Follow the stream north-east, cross the path coming down from the Colle di Luca and carry on down the main valley beside the Rio Bulé, past a rocky stretch, then down steep zigzags to grassy flats among green alder. Keep going down to the bridge (1,790 m) and cross to the left bank of the Rio Bulé. A long, gently rising traverse leads to the little col of the Croce Bulé (1,810 m), with a view over Rocca Bianca and the Meire Dacant flat; a last descent on a forest track brings you to the Meire Dacant pastures and, along the dirt road, back to the car park.",
+        "switches": "Right onto the path at the hairpin above the car park; up the Vallone dell’Alpetto on its left side; steep zigzags through the gap in the Gruppo dell’Alpetto; along the stream to the Rifugio Alpetto; from the lake’s outlet on the waymarked path to the Vallone Bulé; over the col under the Rocca del Lu and the second col; down the meadows and across the ford to the Alpe Bulé; north-east down the Rio Bulé, across the path from the Colle di Luca; over the bridge at 1,790 m; the traverse to the Croce Bulé; down the forest track to Meire Dacant.",
+        "sources": [
+          {
+            "label": "Ente di gestione delle Aree protette del Monviso, L’itinerario del mese – luglio: Un anello tra Vallone dell’Alpetto e Vallone Bulé (route description and GPX, parcomonviso.eu)",
+            "url": "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/l-itinerario-del-mese-luglio",
+            "authority": "Ente di gestione delle Aree protette del Monviso",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lago dell’Alpetto in early summer, by the Rifugio Alpetto on the walk (Elena cischino on Wikimedia Commons, CC BY-SA 4.0), 10 June 2017, 28 m from the line.",
+        route: "Official loop from Meire Dacant (Oncino) by the Rifugio Alpetto and the Vallone Bulé, as the Ente di gestione delle Aree protette del Monviso publishes it on parcomonviso.eu (760 m of climb, 6 h, E, waymarks V6 – V5); the stored line follows the park’s own GPX (12.04 km) on OSM ways.",
+        routeNumbers: "From Meire Dacant up the Vallone dell’Alpetto to the Rifugio Alpetto (V6), over the cols under the Rocca del Lu into the Vallone Bulé and down by the Alpe Bulé and the Croce Bulé (V5) back to Meire Dacant, as the Ente di gestione delle Aree protette del Monviso describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop, 760 m of climb, 6 h, Escursionistico (E), between 1,620 m and 2,380 m (Ente di gestione delle Aree protette del Monviso). The page gives no length; the park’s GPX measures 12.04 km, and the stored line follows it."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ente di gestione delle Aree protette del Monviso, “L’itinerario del mese – luglio: Un anello tra Vallone dell’Alpetto e Vallone Bulé” (parcomonviso.eu, with GPX)",
+          "Most of the line is in the Parco naturale del Monviso (and its ZSC/ZPS IT1160058 Gruppo del Monviso e Bosco dell’Alevè). The regulation of the Monviso protected areas (Regolamento delle aree protette del Monviso, Art. 4; approved by Decreto del Presidente della Giunta Regionale 16 September 2021, n. 76) allows dogs only on a lead (“E’ consentita l’introduzione di cani di qualsiasi razza purché al guinzaglio”)",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 1,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the Monviso park, whose regulation asks for dogs on a lead","T2 mountain path: steep zigzags through the rock barrier below the Rifugio Alpetto, and a path that is at times faint (but waymarked) from the lake to the Vallone Bulé; take care in fog","Open ground between 1,620 m and 2,380 m with no shade: exposed to sun, wind and summer storms; carry water and a layer","A stream to ford at the bottom of the Vallone Bulé, higher after rain or snowmelt","Cattle and sheep graze the summer pastures of the Alpetto and Bulé valleys: keep your dog close near the animals","Snow lies on the cols into early summer: a walk for July to early autumn"],
+      terrainType: "Mountain path, alpine meadows and forest track",
+      shadeDescription: "No shade: open meadows and rock all the way.",
+      terrainDescription: "A high loop on mountain paths through the wide pastures of the Vallone dell’Alpetto, through a gap in a rock barrier to the Rifugio Alpetto (2,270 m) and its lake under the east face of Monviso, over two grassy cols into the Vallone Bulé, flowery in July, and back down a forest track from the Croce Bulé.",
+      waterDescription: "A fountain at the Meire Dacant car park; the Rio dell’Alpetto, the lake and the Rio Bulé along the way. The Rifugio Alpetto serves food and drink when it is open in summer.",
+      dogNotes: "The Monviso park asks for dogs on a lead; keep yours close on the zigzags through the rock barrier, at the ford and near grazing animals.",
+      tips: "Start at Meire Dacant above Oncino: about 12 km and 6 h in all, as the park lists. Best from July to early autumn, when the cols are free of snow; set off early to be off the cols before afternoon storms.",
+      sourceLinks: [
+        { label: "Parco del Monviso: L’itinerario del mese – luglio: Un anello tra Vallone dell’Alpetto e Vallone Bulé", url: "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/l-itinerario-del-mese-luglio" },
+        { label: "Ente di gestione delle Aree protette del Monviso, Regolamento delle aree protette del Monviso (DPGR 16 settembre 2021, n. 76; Art. 4: dogs on a lead)", url: "https://www.parcomonviso.eu/media/2aa447c2.pdf" },
+        { label: "Parco del Monviso, “Istruzioni per l’uso” (dogs allowed in the park on a lead)", url: "https://www.parcomonviso.eu/visite/parco-naturale-del-monviso-istruzioni-per-l-uso" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.665298, lng: 7.166062, label: "The car park at Meire Dacant (1,620 m) above Oncino, with picnic tables and a fountain, the published start" },
+      desc: "A high loop from the Meire Dacant pastures above Oncino up the Vallone dell’Alpetto to the Rifugio Alpetto and its lake under Monviso, over two cols into the flowering Vallone Bulé and back by the Croce Bulé. About 12 km and 760 m of climb, 6 h."
+    },
+    'piedmont-tino-aime-gravere-losa-direct': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont, VISITPIEMONTE (Regional Marketing and Promotion) on Outdooractive, backoffice scouting lane, runs of 1–2 December 2026 (batch 1); one way on the region’s page, walked there and back, owner rule of 12 November 2026).
+      // VISITPIEMONTE (the Region’s tourism agency) on Outdooractive: “Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa”, drawn there and back on 46 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the region gives the route one way only.
+      // Commune: Gravere (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (OSM; the Arnodera – Colle Montabone site lies east of it). Roads: about 430 m of village street out and back (10%: Via Europa and Via Rubella in Gravere), no tertiary or bigger road; the rest white road, forest track and mule track. OSM sac_scale: about 1.6 km (out and back) T2 (mountain_hiking): caution line. Not the live stage 2 (piedmont-tino-aime-gravere-losa): 4% of the one-way line is shared. Top at 1,200 m: out of season in winter. Photo: the ruined Case Moranda in the woods on the walk, Commons, 9 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gravere – Bastia – Alteretto – Madonna della Losa (Gravere, Val di Susa)",
+      distance: 4.4,
+      elevation: 380,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "VISITPIEMONTE (the Region’s tourism agency) publishes this stage one way on Outdooractive, uphill from Gravere to Madonna della Losa (2.2 km, 380 m up, 1 h 12), and gives no return. ORMA walks it there and back on the same path: 4.4 km with 380 m up and 380 m down. The time, about 2 h 30, is measured by ORMA (DIN 33466), not the region’s. It is a shorter, steeper way to the Losa than stage 2 of the same trail, which ORMA also lists.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Gravere, above Susa, on Via Europa, the start the region gives; Gravere is served by SADEM buses.",
+        "sequence": "Walk out of Gravere along the road to Bastia, the hamlet where the painter Tino Aime lived. From Bastia climb to Alteretto on a white road in good condition, where a Tino Aime panel stands. From Alteretto an old mule track climbs quickly through the woods, past the ruined Case Moranda, to Madonna della Losa, its sanctuary and the old charterhouse, with another panel and a wide view from Susa to the Rocciamelone. Come back the same way.",
+        "switches": "Road from Gravere to Bastia; white road up to Alteretto; old mule track through the woods to Madonna della Losa; back the same way.",
+        "sources": [
+          {
+            "label": "VISITPIEMONTE, Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/802961886",
+            "authority": "VISITPIEMONTE (Regional Marketing and Promotion, Regione Piemonte)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The ruined Case Moranda, in the woods on the walk (Martj9 on Wikimedia Commons, CC BY-SA 4.0), 11 June 2023, 9 m from the line.",
+        route: "Official one-way walk of 2.2 km from Gravere, Via Europa, as VISITPIEMONTE (the Region’s tourism agency) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 46 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Gravere along the road to Bastia, the white road to Alteretto and the old mule track to Madonna della Losa, as the region describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.2 km, 380 m up and 0 m down, 1 h 12 (VISITPIEMONTE on Outdooractive). There and back on the same path: 4.4 km, 380 m up and 380 m down, between 820 m in Gravere and 1,200 m at Madonna della Losa; about 2 h 30 measured by ORMA (EU-DEM 25 m, DIN 33466), since the region times the stage one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "VISITPIEMONTE on Outdooractive, “Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa” (its tour page, with figures and line)",
+          "Comune di Gravere: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "No park, reserve or Natura 2000 site on the line (OSM protected areas around the line, checked 2 Dec 2026: the nearest, the Arnodera – Colle Montabone site, lies entirely east of it)",
+          "OpenStreetMap ways along the board’s line (46 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.6 km (out and back) is graded T2 (mountain path): the old mule track to the Losa is steep and stony, so take it slowly with older or short-legged dogs","All 380 m of climbing comes in the first 2 km: keep a steady pace and give your dog breaks and water","The road out of Gravere and the white road to Alteretto carry the odd car: keep your dog close on them"],
+      terrainType: "Village road, white road and old mule track",
+      shadeDescription: "Mostly shaded: broadleaf woods on the mule track; the road to Bastia and the meadows at Alteretto and the Losa are open.",
+      terrainDescription: "A short, steep climb from Gravere, above Susa, to the sanctuary of Madonna della Losa: the road to Bastia, the hamlet where the painter Tino Aime lived, a white road to Alteretto, then an old mule track through the woods. Panels along the way show works by Tino Aime.",
+      waterDescription: "The page lists no fountain on the way: bring water and a bowl for your dog for the climb.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and close on the roads and in the hamlets.",
+      tips: "Start in Gravere, above Susa, reachable by SADEM bus: 2.2 km and 380 m of climb one way to Madonna della Losa, as the region lists, and the same way back, about 2 h 30 in all by ORMA’s estimate. Best from spring to autumn.",
+      sourceLinks: [
+        { label: "VISITPIEMONTE on Outdooractive, Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa", url: "https://www.outdooractive.com/it/r/802961886" },
+        { label: "Comune di Gravere – Sui passi di Tino Aime (the itinerary page)", url: "https://www.comune.gravere.to.it/it-it/vivere-il-comune/itinerari/sui-passi-di-tino-aime-45627-1-eae52467ade4fddb78740bee3c7d9d4a" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.122488, lng: 7.019593, label: "Gravere, Via Europa, the published start" },
+      desc: "Stage 2A of the “Sui passi di Tino Aime” trail: the short, steep way from Gravere above Susa by Bastia and Alteretto, then an old mule track through the woods to the sanctuary of Madonna della Losa, and back the same way. The region lists 2.2 km one way; there and back it is 4.4 km, about 2 h 30."
+    },
+    'piedmont-tino-aime-carboneri-frais': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont, VISITPIEMONTE (Regional Marketing and Promotion) on Outdooractive, backoffice scouting lane, runs of 1–2 December 2026 (batch 1); one way on the region’s page, walked there and back, owner rule of 12 November 2026).
+      // VISITPIEMONTE (the Region’s tourism agency) on Outdooractive: “Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the region gives the route one way only.
+      // Communes: Gravere (Case Carboneri) and Chiomonte (Frais); no commune dog rule found online: national rule. No park, reserve or Natura 2000 site on the line (OSM; the Arnodera – Colle Montabone site lies east of it). Roads: about 1.3 km out and back (25%): 710 m of an unnamed minor road and 630 m of Via Partigiani del Monte Assietta at Frais; no tertiary or bigger road; the rest forest track and path. OSM sac_scale: about 870 m (out and back) T2 (mountain_hiking): caution line. Not the live stage 2 (piedmont-tino-aime-gravere-losa): 2% of the one-way line is shared, a side branch west from the Case Carboneri. Top at 1,489 m: out of season in winter. Photo: the hamlet of La Croce on the walk, Commons, 31 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Case Carboneri – Comba – La Croce – Frais (Gravere and Chiomonte, Val di Susa)",
+      distance: 5.4,
+      elevation: 273,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "VISITPIEMONTE (the Region’s tourism agency) publishes this stage one way on Outdooractive, from the Case Carboneri to Frais (2.7 km, 245 m up and 28 m down, 1 h 01), and gives no return. ORMA walks it there and back on the same path: 5.4 km with 273 m up and 273 m down (the published up and down added). The time, about 2 h, is measured by ORMA (DIN 33466), not the region’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Sentiero dei Franchi junction by the Case Carboneri, above Gravere, the start the region gives; it is reached by car on the Pian del Frais road and then a dirt road in good condition.",
+        "sequence": "At the junction by the Case Carboneri take the Sentiero dei Franchi heading west. It crosses the hamlets of Comba and La Croce and reaches Frais, a small ski village in the commune of Chiomonte, where paths start for the Colle delle Vallette and the Colle dell’Assietta. Come back the same way.",
+        "switches": "Sentiero dei Franchi west from the junction by the Case Carboneri; through Comba and La Croce; into Frais; back the same way.",
+        "sources": [
+          {
+            "label": "VISITPIEMONTE, Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/802961889",
+            "authority": "VISITPIEMONTE (Regional Marketing and Promotion, Regione Piemonte)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The hamlet of La Croce, on the walk (Martj9 on Wikimedia Commons, CC BY-SA 4.0), 19 May 2024, 31 m from the line.",
+        route: "Official one-way walk of 2.7 km from The Sentiero dei Franchi junction by the Case Carboneri (Gravere), as VISITPIEMONTE (the Region’s tourism agency) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the junction by the Case Carboneri west on the Sentiero dei Franchi through Comba and La Croce to Frais, as the region describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.7 km, 245 m up and 28 m down, 1 h 01 (VISITPIEMONTE on Outdooractive). There and back on the same path: 5.4 km, 273 m up and 273 m down, between 1,257 m and 1,489 m at Frais; about 2 h measured by ORMA (EU-DEM 25 m, DIN 33466), since the region times the stage one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "VISITPIEMONTE on Outdooractive, “Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais” (its tour page, with figures and line)",
+          "Comuni di Gravere and Chiomonte: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "No park, reserve or Natura 2000 site on the line (OSM protected areas around the line, checked 2 Dec 2026: the nearest, the Arnodera – Colle Montabone site, lies entirely east of it)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 42,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 870 m (out and back) is graded T2 (mountain path): take the steeper stretches slowly with older or short-legged dogs","About a quarter of the walk is on minor roads, with Via Partigiani del Monte Assietta into Frais: keep your dog on a short lead there","Frais is a small ski village and the top is near 1,500 m: from late autumn to spring expect snow, ice and ski slopes"],
+      terrainType: "Forest track, mountain path and minor roads",
+      shadeDescription: "Partly shaded: larch woods on parts of the Sentiero dei Franchi; the hamlets and their meadows and the roads into Frais are open.",
+      terrainDescription: "A walk west along the Sentiero dei Franchi on the sunny side of the Val di Susa, from the Case Carboneri above Gravere through the old stone hamlets of Comba and La Croce to Frais, a small ski village of Chiomonte at about 1,490 m, and back: forest track, path and short stretches of minor road.",
+      waterDescription: "The page lists no fountain on the way; Frais has a bar and a restaurant in season. Bring water and a bowl for your dog.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and on a short lead on the roads into Frais.",
+      tips: "Start at the Sentiero dei Franchi junction by the Case Carboneri, reached by car on the Pian del Frais road and a dirt road: 2.7 km and 245 m of climb one way to Frais, as the region lists, and the same way back, about 2 h in all by ORMA’s estimate. Best from late spring to autumn.",
+      sourceLinks: [
+        { label: "VISITPIEMONTE on Outdooractive, Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais", url: "https://www.outdooractive.com/it/r/802961889" },
+        { label: "Comune di Gravere – Sui passi di Tino Aime (the itinerary page)", url: "https://www.comune.gravere.to.it/it-it/vivere-il-comune/itinerari/sui-passi-di-tino-aime-45627-1-eae52467ade4fddb78740bee3c7d9d4a" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.10845, lng: 7.018574, label: "The Sentiero dei Franchi junction by the Case Carboneri (Gravere), the published start" },
+      desc: "Stage 2B of the “Sui passi di Tino Aime” trail: west on the Sentiero dei Franchi from the Case Carboneri above Gravere, through the hamlets of Comba and La Croce, to Frais, the small ski village of Chiomonte, and back the same way. The region lists 2.7 km one way; there and back it is 5.4 km, about 2 h."
+    },
+    'surselva-brigels-survitg': {
+      // Hand audit: 2 December 2026, verified on arrival (Surselva batch 1, Graubünden walks from Surselva Tourismus AG on Outdooractive).
+      // Surselva Tourismus AG on Outdooractive: “Percorso storico - Brigels Survitg (adatto ai passeggini)”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Breil/Brigels. Published one way (5.6 km) from the Sogn Giacun chapel round to the top of Brigels, 670 m from the start, with no return given; walked there and back on the same path (owner, 12 Nov 2026: one-way board walks with no return). No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: the Via Alp Quader and Via Cuort (unclassified, asphalt) 1.3 km and 140 m of the Via Sogn Giacun, 25% of the line; the rest is farm track. No T2 (OSM). Climb is the board’s up plus down; time measured by ORMA (EU-DEM 25 m, DIN 33466). Dog rule: Breil/Brigels lead on footpaths and forest roads (Art. 7).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sogn Giacun chapel (Brigels) – Artugl – Sur Acla – Alp da Stiarls (Val Frisal) – Rumasal – Via Alp Quader – Brigels (Breil/Brigels)",
+      distance: 11.3,
+      elevation: 375,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Surselva Tourismus AG publishes this walk one way, from the Sogn Giacun chapel round to the top of Brigels (5.6 km, 176 m up, 199 m down, 1:35 h). ORMA walks it there and back on the same path: 11.3 km with 375 m of climb. The time, about 4 h, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the chapel of Sogn Giacun (St. James) on the Via Sogn Giacun, at the top of Brigels, the board’s start.",
+        "sequence": "Take the Via Tschegn farm track up past the houses to Artugl, and carry on along the Via Survitg towards Sur Acla, with Brigels below to the south. The track runs into the mouth of the Val Frisal, where the Flem roars below; at Alp da Stiarls there is a picnic and fire place with a drinking-water tap. Turn onto the Via Rumasal, past the Rumasal fire place, and drop to the Via Alp Quader, a quiet asphalt farm road. Follow it down past Crap Gries and Muntatsch to the Via Cuort at the top of the village, the turning point. Come back the same way to the chapel.",
+        "switches": "Via Tschegn up to Artugl; Via Survitg to Sur Acla and the mouth of the Val Frisal; Alp da Stiarls fire place; Via Rumasal; Via Alp Quader down past Crap Gries and Muntatsch to the Via Cuort, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Surselva Tourismus AG, Percorso storico - Brigels Survitg (adatto ai passeggini)",
+            "url": "https://www.outdooractive.com/it/r/23437893",
+            "authority": "Surselva Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A hill chapel above Brigels, from the history path (Adrian Michael on Wikimedia Commons, CC BY-SA 3.0), 27 November 2020, 17 m from the line.",
+        route: "Official 5.6 km one way from the Sogn Giacun chapel by Artugl, Sur Acla, Alp da Stiarls and Rumasal to the top of Brigels, as Surselva Tourismus AG publishes it on Outdooractive (176 m up, 199 m down, 1:35 h); ORMA walks it there and back on the same path, 11.3 km with 375 m of climb, on the board’s own line.",
+        routeNumbers: "From the Sogn Giacun chapel, the yellow-signed farm tracks by Artugl and Sur Acla to Alp da Stiarls at the mouth of the Val Frisal, round by Rumasal and down the Via Alp Quader to the top of Brigels, as Surselva Tourismus AG describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.6 km, 176 m up and 199 m down, 1:35 h, T1 Facile (Surselva Tourismus AG, Outdooractive 23437893). There and back on the same path: 11.3 km with 375 m of climb, between 1,289 m and 1,497 m on the line; about 4 h measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Surselva Tourismus AG, “Percorso storico - Brigels Survitg (adatto ai passeggini)”",
+          "Commune of Breil/Brigels, Ordinaziun davart il tener tgauns 800.8 (2018), Art. 7: dogs must always be led on a lead “atras vischnaunca, sin vias d’uaul e sper igl uaul sco era sin vias da spassegiar” (in the village, on forest roads and along the forest, and on footpaths); Art. 10 keeps dogs out of open-air baths, playgrounds and churchyards",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows and sheep graze the meadows round Brigels in summer: keep your dog on a short lead near the herds and walk round them calmly","The Via Alp Quader is a farm road with the odd car and tractor: keep your dog close on it"],
+      terrainType: "Farm tracks and a quiet asphalt farm road",
+      shadeDescription: "About half in shade, in the spruce woods at the mouth of the Val Frisal; the meadows round Artugl and the Via Alp Quader are open.",
+      terrainDescription: "An easy history walk above Brigels on wide farm tracks, from the chapel of Sogn Giacun out to the mouth of the Val Frisal, where steep slopes and rock walls close in round the clear Flem, and back by the Rumasal fire place and the meadows of Crap Gries and Muntatsch, where goats were once taken up every day.",
+      waterDescription: "Fountains in Brigels near the start; a drinking-water tap at the Alp da Stiarls picnic place, about 3.4 km out. Carry water for your dog on the way back.",
+      dogNotes: "In the commune of Breil/Brigels dogs must be on a lead at all times in the village, on forest roads and on footpaths (communal dog regulation, Art. 7).",
+      tips: "Start at the Sogn Giacun chapel at the top of Brigels: about 11.3 km there and back with 375 m of climb, about 4 h by ORMA’s estimate. The fire places at Alp da Stiarls and Rumasal are good for a picnic; the key to the chapel is at the Brigels information office.",
+      sourceLinks: [
+        { label: "Surselva Tourismus AG, Percorso storico - Brigels Survitg (adatto ai passeggini)", url: "https://www.outdooractive.com/it/r/23437893" },
+        { label: "Breil/Brigels dog regulation (Ordinaziun davart il tener tgauns 800.8), Art. 7: lead in the village, on forest roads and on footpaths", url: "https://www.breil.ch/media/3606/8008-ordinaziun-davart-tener-tgauns_corr.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.768812, lng: 9.055527, label: "The chapel of Sogn Giacun (St. James) on the Via Sogn Giacun above Brigels, the published start" },
+      desc: "A gentle history walk on farm tracks from the Sogn Giacun chapel above Brigels to the mouth of the Val Frisal and round by Rumasal, then back the same way: about 11.3 km, 4 h."
+    },
+    'surselva-brigels-la-cuorta': {
+      // Hand audit: 2 December 2026, verified on arrival (Surselva batch 1, Graubünden walks from Surselva Tourismus AG on Outdooractive).
+      // Surselva Tourismus AG on Outdooractive: “La Cuorta”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Breil/Brigels (Brigels and Waltensburg/Vuorz). No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: 240 m of lanes at the start and end, 10 m of the Darums road (tertiary) crossed at Curtginet, and the asphalt farm road Via Alp Dado (track, 0.8 km); the rest is track and path. OSM mountain_hiking (T2) 390 m of 6.3 km, the path down to Curtginet: caution line. The board asks for a lead in the Schetga woods for the young wildlife. Dog rule: Breil/Brigels lead on footpaths and forest roads (Art. 7).
+      // The stored line follows the board’s own line, 97% and 97%.
+      area: "Brigels valley station – Lag da Breil – Flem – Schetga woods – Flem bridge – Curtginet (Waltensburg/Vuorz) – Migliè – Brigels (Breil/Brigels)",
+      distance: 6.3,
+      elevation: 207,
+      hours: '2.25',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Brigels down the Flem to Curtginet below Waltensburg and back by Migliè, as the board describes and draws it (6.3 km, 207 m of climb, 2:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Brigels lift valley station (Crest Falla), near the Brigels lake, the board’s start; the post bus stops at Brigels Posta, a short walk away.",
+        "sequence": "Walk down the lane past the Brigelserstübli and take the Via Plaun Rueun track towards the lake. Leave it on the track along the Flem and follow the stream down through the Schetga woods to Schetgas. Cross the Flem on the footbridge and take the mountain path down to the hamlet of Curtginet, by the Waltensburg lift valley station and the Ustria Curtginet. Cross the Darums road and follow the Via Alp Dado, then the Via Migliè track, back up across the meadows by Migliè to the valley station in Brigels.",
+        "switches": "Lane past the Brigelserstübli; Via Plaun Rueun towards the lake; track along the Flem through the Schetga woods; footbridge over the Flem; path down to Curtginet; Via Alp Dado; Via Migliè back up to the Brigels valley station.",
+        "sources": [
+          {
+            "label": "Surselva Tourismus AG, La Cuorta",
+            "url": "https://www.outdooractive.com/it/r/23438351",
+            "authority": "Surselva Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Flem by the Brigels lake, at the start of the loop (Agnes Monkelbaan on Wikimedia Commons, CC BY-SA 4.0), 23 September 2022, 2 m from the line.",
+        route: "Official loop of 6.3 km from The car park at the Brigels lift valley station, by the lake, as Surselva Tourismus AG on Outdooractive publishes it; the stored line is drawn on 25 OSM ways along the published line, 6.3 km, with 97% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From the Brigels valley station, the yellow-signed paths along the Flem through the Schetga woods, over the Flem bridge to the Waltensburg valley station at Curtginet, and back by Migliè, as Surselva Tourismus AG describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.3 km loop, 207 m up and 187 m down, 2:15 h, T1 Facile (Surselva Tourismus AG, Outdooractive 23438351). The stored line follows the board’s own line, between 1,101 m and 1,266 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Surselva Tourismus AG, “La Cuorta”",
+          "Commune of Breil/Brigels, Ordinaziun davart il tener tgauns 800.8 (2018), Art. 7: dogs must always be led on a lead “atras vischnaunca, sin vias d’uaul e sper igl uaul sco era sin vias da spassegiar” (in the village, on forest roads and along the forest, and on footpaths); Art. 10 keeps dogs out of open-air baths, playgrounds and churchyards",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "Surselva Tourismus AG, La Cuorta (Outdooractive 23438351): “Tieni il tuo cane al guinzaglio nella foresta di Schetga”",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 36,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 390 m is a mountain path (T2), on the way down to Curtginet: wear proper shoes and take it slowly with your dog","The Flem is a fast mountain stream: keep your dog out of the water and on a lead by the banks and on the footbridge","Young deer and other animals are often seen in the Schetga woods: the board asks you to keep your dog on a lead there"],
+      terrainType: "Forest tracks and paths, a short mountain path and farm tracks",
+      shadeDescription: "About a third in shade, in the Schetga woods along the Flem; the meadows by Migliè are open.",
+      terrainDescription: "A short loop on the terrace between Brigels and Waltensburg: down beside the clear, rushing Flem through the Schetga woods, over the stream to the old hamlet of Curtginet with its inn, and back up across the open meadows of Migliè with views over the Rhine valley.",
+      waterDescription: "Fountains near the start by the lake; a drinking-water tap on the line at about 4.8 km, on the way back by Migliè. The Ustria Curtginet and the Hotel Ucliva at Waltensburg are halfway round.",
+      dogNotes: "In the commune of Breil/Brigels dogs must be on a lead at all times in the village, on forest roads and on footpaths (communal dog regulation, Art. 7). The board also asks for a lead in the Schetga woods.",
+      tips: "Start at the Brigels valley station by the lake: 6.3 km with 207 m of climb, 2 h 15 as the board lists. The Ustria Curtginet below Waltensburg is halfway round; the Brigels bathing lake is by the start.",
+      sourceLinks: [
+        { label: "Surselva Tourismus AG, La Cuorta", url: "https://www.outdooractive.com/it/r/23438351" },
+        { label: "Breil/Brigels dog regulation (Ordinaziun davart il tener tgauns 800.8), Art. 7: lead in the village, on forest roads and on footpaths", url: "https://www.breil.ch/media/3606/8008-ordinaziun-davart-tener-tgauns_corr.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.771371, lng: 9.067079, label: "The car park at the Brigels lift valley station, by the lake, the published start" },
+      desc: "A short loop from Brigels along the Flem through the Schetga woods to Curtginet below Waltensburg, and back by the meadows of Migliè: 6.3 km, 2 h 15 as Surselva Tourismus AG lists."
+    },
+    'surselva-vella-triel': {
+      // Hand audit: 2 December 2026, verified on arrival (Surselva batch 1, Graubünden walks from Surselva Tourismus AG on Outdooractive).
+      // Surselva Tourismus AG on Outdooractive: “Escursione circolare Vella - Triel - Vella”, drawn on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Lumnezia. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: 180 m of the Via Lumneziana in Vella (secondary, crossing and pavement, under 300 m), village and farm lanes 1.4 km (27%, under half: hamlet lanes rule); the rest is track and path. The board grades the walk T2; OSM mountain_hiking 650 m of 6.0 km: caution line. Triel is a ski-lift middle station; the walk does not use the lift. Lumnezia has no lead rule on paths (Lescha davart igl uorden public 111.100, Art. 8: lead at schools, playgrounds, sports grounds, parks and restaurants only), so no dog rule line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vella post office – Sogn Roc chapel – Nulens – Uaul Quader – Triel middle station – Treis aclas – Maiensäss – Trutg – Vella (Lumnezia)",
+      distance: 6,
+      elevation: 368,
+      hours: '2.17',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Vella up to the Triel middle station and back by Treis aclas and Trutg, with the first stretch through the village walked both ways, as the board describes and draws it (6 km, 368 m of climb, 2:10 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the post office bus stop in Vella (Vella, Posta), on the post bus line from Ilanz, the board’s start.",
+        "sequence": "Walk up past the chapel of Sogn Roc to the top of the village. Just after the last farm, take the dirt road that branches off towards Triel. At Nulens the way enters the woods and goes on as a hiking path up through the Uaul Quader. Leave the woods carefully at the tree line: with luck you will see marmots on the alpine meadow. Carry on to the Triel middle station (1,609 m), with a view over the whole of Val Lumnezia. The way back starts with a short stretch on the asphalt road towards Crusch. The hiking path turns off on the left at the huts called Treis aclas, “three huts”. After a few minutes it meets a dirt road: follow it left to the Maiensäss huts below the middle station. From there a hiking path goes down through the pastures to Trutg and back to Vella.",
+        "switches": "Past Sogn Roc to the top of Vella; dirt road towards Triel; path up through the Uaul Quader from Nulens; alpine meadow to the Triel middle station; asphalt road towards Crusch; path left at Treis aclas; dirt road left to the Maiensäss huts; path down through the pastures by Trutg to Vella.",
+        "sources": [
+          {
+            "label": "Surselva Tourismus AG, Escursione circolare Vella - Triel - Vella",
+            "url": "https://www.outdooractive.com/it/r/25437589",
+            "authority": "Surselva Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Val Lumnezia from the slope above Vella (Roman Schurte on Wikimedia Commons, CC0), summer 2017, 13 m from the line.",
+        route: "Official loop of 6 km from The post office bus stop in Vella, Val Lumnezia, as Surselva Tourismus AG on Outdooractive publishes it; the stored line is drawn on 31 OSM ways along the published line, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Vella post office, the yellow-signed hiking trail by Nulens and the Uaul Quader up to the Triel middle station, then down by Treis aclas, the Maiensäss and Trutg back to Vella, as Surselva Tourismus AG describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km loop, 368 m of climb, 2:10 h, T2 Media (Surselva Tourismus AG, Outdooractive 25437589). The stored line follows the board’s own line, between 1,245 m and 1,611 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Surselva Tourismus AG, “Escursione circolare Vella - Triel - Vella”",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "Commune of Lumnezia, Lescha davart igl uorden public 111.100, Art. 8: dogs may not roam unsupervised; a short lead only at schools, playgrounds, sports grounds, parks and restaurants (https://lumnezia.ch/sites/default/files/2025-01/111.100%20Lescha%20davart%20igl%20uorden%20public.pdf)",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 9,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board grades the walk T2 and about 650 m is mapped as a mountain path, in the woods and down the pastures: wear proper shoes and take it slowly with your dog","Marmots live on the alpine meadow below Triel: keep your dog on a lead there and do not let it dig or chase","Cows graze the pastures between Triel and Trutg in summer: keep your dog on a short lead near the herds and walk round them calmly"],
+      terrainType: "Village lanes, dirt roads, forest and meadow paths",
+      shadeDescription: "Mostly open: only the climb through the Uaul Quader woods is in shade; the meadows round Triel and the pastures back to Vella are in full sun.",
+      terrainDescription: "A short climb from the sunny village of Vella through the Uaul Quader woods to the open alpine meadow and the Triel middle station, with a view over the whole of Val Lumnezia, the “valley of light”, and down again past old huts and summer pastures.",
+      waterDescription: "A fountain and a drinking-water tap in Vella at the start; a drinking-water tap near the Triel middle station at about 2.8 km; a fountain on the way back at about 4.9 km. The Triel mountain restaurant opens in July and August only.",
+      dogNotes: "Keep your dog on a lead on the alpine meadow below Triel, where the marmots live, and near the cows on the pastures.",
+      tips: "Start at the post office stop in Vella, on the post bus from Ilanz: 6 km with 368 m of climb, 2 h 10 as the board lists. The Triel mountain restaurant at the top is open in July and August.",
+      sourceLinks: [
+        { label: "Surselva Tourismus AG, Escursione circolare Vella - Triel - Vella", url: "https://www.outdooractive.com/it/r/25437589" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.717509, lng: 9.173084, label: "The post office bus stop in Vella, Val Lumnezia, the published start" },
+      desc: "A short loop from Vella in Val Lumnezia up through the woods and a marmot meadow to the Triel middle station, with a view over the whole valley, and back by old huts and pastures: 6 km, 2 h 10 as Surselva Tourismus AG lists."
+    },
+    'surselva-brigels-naul': {
+      // Hand audit: 2 December 2026, verified on arrival (Surselva batch 1, Graubünden walks from Surselva Tourismus AG on Outdooractive).
+      // Surselva Tourismus AG on Outdooractive: “Passeggiata Naul (adatta per passeggini)”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Breil/Brigels. Published one way (1.6 km) from the Sogn Giacun chapel into the Naul woods, with no return given; walked there and back on the same path (owner, 12 Nov 2026: one-way board walks with no return). No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: none; all farm track (Via Ignius) and forest track. No T2 (OSM). Climb is the board’s up plus down; time measured by ORMA (EU-DEM 25 m, DIN 33466). Dog rule: Breil/Brigels lead on footpaths and forest roads (Art. 7).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sogn Giacun chapel (Brigels) – donkey and sheep paddock – Via Ignius – Naul woods (Breil/Brigels)",
+      distance: 3.2,
+      elevation: 71,
+      hours: '1.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Surselva Tourismus AG publishes this walk one way, from the Sogn Giacun chapel into the Naul woods (1.6 km, 34 m up, 37 m down, 0:30 h). ORMA walks it there and back on the same path: 3.2 km with 71 m of climb. The time, about 1 h 05, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the chapel of Sogn Giacun (St. James) at the top of Brigels, the board’s start: the walk sets off with the chapel on your left.",
+        "sequence": "Follow the Via Ignius farm track: after a few metres there is a paddock on the left, where donkeys and sheep graze. After the paddock, take the track to the right into the woods, where squirrels play in the trees. Just before you leave the woods, two benches invite a rest: this is the turning point. Come back the same way to the chapel.",
+        "switches": "Via Ignius past the donkey and sheep paddock; track right into the Naul woods; two benches before the edge of the woods, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Surselva Tourismus AG, Passeggiata Naul (adatta per passeggini)",
+            "url": "https://www.outdooractive.com/it/r/39097748",
+            "authority": "Surselva Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel of Sogn Giacun, the start of the walk (Agnes Monkelbaan on Wikimedia Commons, CC BY-SA 4.0), 19 September 2022, 13 m from the line.",
+        route: "Official 1.6 km one way from the Sogn Giacun chapel into the Naul woods, as Surselva Tourismus AG publishes it on Outdooractive (34 m up, 37 m down, 0:30 h); ORMA walks it there and back on the same path, 3.2 km with 71 m of climb, on the board’s own line.",
+        routeNumbers: "From the Sogn Giacun chapel, the Via Ignius past the paddock and into the Naul woods to the two benches, as Surselva Tourismus AG describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1.6 km, 34 m up and 37 m down, 0:30 h, T1 Facile (Surselva Tourismus AG, Outdooractive 39097748). There and back on the same path: 3.2 km with 71 m of climb, between 1,279 m and 1,312 m on the line; about 1 h 05 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Surselva Tourismus AG, “Passeggiata Naul (adatta per passeggini)”",
+          "Commune of Breil/Brigels, Ordinaziun davart il tener tgauns 800.8 (2018), Art. 7: dogs must always be led on a lead “atras vischnaunca, sin vias d’uaul e sper igl uaul sco era sin vias da spassegiar” (in the village, on forest roads and along the forest, and on footpaths); Art. 10 keeps dogs out of open-air baths, playgrounds and churchyards",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 61,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Donkeys and sheep graze the paddock beside the track at the start: keep your dog on a short lead and away from the fence"],
+      terrainType: "A wide farm track and a forest track",
+      shadeDescription: "More than half in shade, in the Naul woods; the start by the chapel and the paddock is open.",
+      terrainDescription: "A very short, almost level walk at the top of Brigels, made for a pause: past a paddock of donkeys and sheep and into quiet woods full of squirrels, to two benches at the edge of the trees.",
+      waterDescription: "No water mapped on the walk; fountains in Brigels below the chapel. Bring a little water for your dog.",
+      dogNotes: "In the commune of Breil/Brigels dogs must be on a lead at all times in the village, on forest roads and on footpaths (communal dog regulation, Art. 7).",
+      tips: "Start at the Sogn Giacun chapel at the top of Brigels: about 3.2 km there and back, almost flat, about 1 h by ORMA’s estimate. The key to the chapel is at the Brigels information office or the Hotel Alpina.",
+      sourceLinks: [
+        { label: "Surselva Tourismus AG, Passeggiata Naul (adatta per passeggini)", url: "https://www.outdooractive.com/it/r/39097748" },
+        { label: "Breil/Brigels dog regulation (Ordinaziun davart il tener tgauns 800.8), Art. 7: lead in the village, on forest roads and on footpaths", url: "https://www.breil.ch/media/3606/8008-ordinaziun-davart-tener-tgauns_corr.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.768794, lng: 9.055736, label: "The chapel of Sogn Giacun (St. James) on the Via Sogn Giacun above Brigels, the published start" },
+      desc: "A very short, almost flat walk from the Sogn Giacun chapel above Brigels past a donkey paddock into the Naul woods, and back the same way: about 3.2 km, 1 h."
+    },
+    'surselva-brigels-lake-loop': {
+      // Hand audit: 2 December 2026, verified on arrival (Surselva batch 1, Graubünden walks from Surselva Tourismus AG on Outdooractive).
+      // Surselva Tourismus AG on Outdooractive: “Lago Brigelser (adatto a passeggini)”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Breil/Brigels. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: village lanes 1.2 km (43%, under half: hamlet lanes rule), no tertiary or bigger road; the rest is track. No T2 (OSM). The board lists the Stretga dog park on the way. Brigels’ dog regulation (Art. 10) keeps dogs out of open-air baths: the lake’s lido. Dog rule: Breil/Brigels lead on footpaths and forest roads (Art. 7).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Brigels post office square – Via Tschuppina – Stretga playground and dog park – Brigels lake – lift valley station – Via Principala (Breil/Brigels)",
+      distance: 2.7,
+      elevation: 47,
+      hours: '0.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Brigels post office square by the Stretga playground and the Brigels lake, as the board describes and draws it (2.7 km, 47 m of climb, 0:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the post office square in the centre of Brigels, by the Brigels Posta bus stop, the board’s start.",
+        "sequence": "Walk from the square towards the golf course on the Via Tschuppina. At the first turning on the left, before the Tödi restaurant, follow the signs to the Stretga playground, minigolf and dog park, with a barbecue place. The hiking path then runs along the Via Vals and the Via Lag da Breil to the Brigels lake. Walk round by the lake and past the lift valley station, then back into the village on the Via Plaun Rueun, the Via Pundual and the Via Principala to the square.",
+        "switches": "Via Tschuppina towards the golf course; left before the Tödi restaurant to the Stretga playground and dog park; Via Vals and Via Lag da Breil to the lake; past the lift valley station; Via Plaun Rueun, Via Pundual and Via Principala back to the square.",
+        "sources": [
+          {
+            "label": "Surselva Tourismus AG, Lago Brigelser (adatto a passeggini)",
+            "url": "https://www.outdooractive.com/it/r/39428570",
+            "authority": "Surselva Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Meadows and old barns on the edge of Brigels, on the lake loop (Agnes Monkelbaan on Wikimedia Commons, CC BY-SA 4.0), 23 September 2022, 11 m from the line.",
+        route: "Official loop of 2.7 km from The post office square in the centre of Brigels, by the post bus stop, as Surselva Tourismus AG on Outdooractive publishes it; the stored line is drawn on 23 OSM ways along the published line, 2.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Brigels post office square, the signed path past the Stretga playground to the Brigels lake and back to the village, as Surselva Tourismus AG describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 2.7 km loop, 47 m of climb, 0:45 h, T1 Facile (Surselva Tourismus AG, Outdooractive 39428570). The stored line follows the board’s own line, between 1,256 m and 1,301 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Surselva Tourismus AG, “Lago Brigelser (adatto a passeggini)”",
+          "Commune of Breil/Brigels, Ordinaziun davart il tener tgauns 800.8 (2018), Art. 7: dogs must always be led on a lead “atras vischnaunca, sin vias d’uaul e sper igl uaul sco era sin vias da spassegiar” (in the village, on forest roads and along the forest, and on footpaths); Art. 10 keeps dogs out of open-air baths, playgrounds and churchyards",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Brigels’ dog rules keep dogs out of open-air bathing places: keep your dog off the lido at the lake in summer","Part of the loop is on village lanes with some traffic: keep your dog close there"],
+      terrainType: "Village lanes and gravel tracks",
+      shadeDescription: "No shade: the whole loop is in the open, round the village and the lake.",
+      terrainDescription: "A short, easy family loop round the edge of Brigels, on its sunny plateau above the Rhine valley: past the Stretga playground, minigolf and dog park, along the meadows and old barns to the Brigels lake, and back through the old village.",
+      waterDescription: "Plenty of water: drinking fountains on the square at the start, near the Stretga playground, by the lake and back in the village.",
+      dogNotes: "In the commune of Breil/Brigels dogs must be on a lead at all times in the village, on forest roads and on footpaths (communal dog regulation, Art. 7). The Stretga dog park, on the way, is a fenced place for your dog to run.",
+      tips: "Start on the post office square in Brigels: 2.7 km with 47 m of climb, 45 min as the board lists. The Stretga dog park and the lake kiosk are on the way.",
+      sourceLinks: [
+        { label: "Surselva Tourismus AG, Lago Brigelser (adatto a passeggini)", url: "https://www.outdooractive.com/it/r/39428570" },
+        { label: "Breil/Brigels dog regulation (Ordinaziun davart il tener tgauns 800.8), Art. 7: lead in the village, on forest roads and on footpaths", url: "https://www.breil.ch/media/3606/8008-ordinaziun-davart-tener-tgauns_corr.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.767456, lng: 9.062653, label: "The post office square in the centre of Brigels, by the post bus stop, the published start" },
+      desc: "A short family loop from the centre of Brigels past the Stretga playground and dog park to the Brigels lake and back through the village: 2.7 km, 45 min as Surselva Tourismus AG lists."
+    },
+    'surselva-obersaxen-meierhof-pifal': {
+      // Hand audit: 2 December 2026, verified on arrival (Surselva batch 1, Graubünden walks from Surselva Tourismus AG on Outdooractive).
+      // Surselva Tourismus AG on Outdooractive: “Percorso ad anello Meierhof - Miraniga - Pifal - Meierhof”, drawn on 42 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Obersaxen Mundaun. The Pifal woods stretch passes the Affeier/Pifal moors (federal inventories of flat moors no. 1040 and raised bogs no. 222), with no access or dog rule (geo.admin.ch identify); no federal hunting reserve, bird reserve, park or wildlife rest zone. Roads: hamlet lanes 2.9 km of 5.8 km (50%, at the hamlet lanes limit: Obersaxen is a scattered settlement), 30 m of the Affeier road and 40 m in Meierhof (tertiary, crossings); the rest is track and path. No T2 (OSM). No communal dog rule found online for Obersaxen Mundaun, so no dog rule line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Meierhof – Punt – Stai – Miraniga – Misanenga – Cresta – Affeier – Pifal woods – Markal – Meierhof (Obersaxen Mundaun)",
+      distance: 5.9,
+      elevation: 202,
+      hours: '1.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Meierhof by Miraniga, Affeier and the Pifal woods, as the board describes and draws it (5.9 km, 202 m of climb, 1:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Meierhof, the main village of Obersaxen, near the church of St. Peter and Paul and the tourist information, the board’s start.",
+        "sequence": "Walk out of the village by Schnaggabial and follow the lane and the farm track up past Punt and Stai to Miraniga, the highest point of the loop (1,435 m), with a view over the scattered villages of Obersaxen and the mountains across the valley. Go down on the hamlet lanes through Ober and Under Misanenga, Cresta and Quadra to Affeier. Cross the road and take the track and the path into the Pifal woods, with a big playground and fire place, past the edge of the protected moor. Come back by Markal and Vorstadt to Meierhof.",
+        "switches": "Schnaggabial out of Meierhof; lane and track up by Punt and Stai to Miraniga, the top; hamlet lanes down through Misanenga, Cresta and Quadra to Affeier; track and path through the Pifal woods; Markal and Vorstadt back to Meierhof.",
+        "sources": [
+          {
+            "label": "Surselva Tourismus AG, Percorso ad anello Meierhof - Miraniga - Pifal - Meierhof",
+            "url": "https://www.outdooractive.com/it/r/46931130",
+            "authority": "Surselva Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A chapel on the loop at Obersaxen (Agnes Monkelbaan on Wikimedia Commons, CC BY-SA 4.0), 28 September 2025, 3 m from the line.",
+        route: "Official loop of 5.9 km from Meierhof, the main village of Obersaxen, by the church of St. Peter and Paul, as Surselva Tourismus AG on Outdooractive publishes it; the stored line is drawn on 42 OSM ways along the published line, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Meierhof, the yellow-signed hiking trails up to Miraniga, down by Misanenga to Affeier and back through the Pifal woods, as Surselva Tourismus AG describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.9 km loop, 202 m of climb, 1:45 h, T1 Facile (Surselva Tourismus AG, Outdooractive 46931130). The stored line follows the board’s own line, between 1,267 m and 1,436 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Surselva Tourismus AG, “Percorso ad anello Meierhof - Miraniga - Pifal - Meierhof”",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line; the Affeier/Pifal flat moor (no. 1040) and raised bog (no. 222) lie beside the path",
+          "OpenStreetMap ways along the board’s line (42 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Half the loop is on quiet hamlet lanes with the odd car: keep your dog close there","In the Pifal woods the path passes a protected moor: keep your dog on the path"],
+      terrainType: "Hamlet lanes, farm tracks and a forest path",
+      shadeDescription: "Mostly open: only the Pifal woods give shade; the climb to Miraniga and the hamlets are in the sun.",
+      terrainDescription: "A varied family loop through Obersaxen, a scattered settlement of old Walser hamlets on a sunny terrace above the Rhine valley: up to the view from Miraniga, down through the hamlets to Affeier, and back through the Pifal woods, with a big playground and fire place for a picnic.",
+      waterDescription: "A drinking-water tap at Meierhof near the end, at about 5.6 km; the board also lists the Rufalipark bathing lake on the way. Carry water for your dog.",
+      dogNotes: "Keep your dog close on the hamlet lanes and on the path through the protected moor in the Pifal woods.",
+      tips: "Start in Meierhof: 5.9 km with 202 m of climb, 1 h 45 as the board lists. Miraniga, the highest point, has the best view; the Pifal woods have a playground and a fire place for a picnic.",
+      sourceLinks: [
+        { label: "Surselva Tourismus AG, Percorso ad anello Meierhof - Miraniga - Pifal - Meierhof", url: "https://www.outdooractive.com/it/r/46931130" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.748578, lng: 9.102379, label: "Meierhof, the main village of Obersaxen, by the church of St. Peter and Paul, the published start" },
+      desc: "A family loop from Meierhof up to the view at Miraniga, down through the scattered hamlets of Obersaxen and back through the Pifal woods: 5.9 km, 1 h 45 as Surselva Tourismus AG lists."
+    },
+    'surselva-brigels-plaun-da-plaids': {
+      // Hand audit: 2 December 2026, verified on arrival (Surselva batch 1, Graubünden walks from Surselva Tourismus AG on Outdooractive).
+      // Surselva Tourismus AG on Outdooractive: “Plaun da Plaids (adatto a passeggini)”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Breil/Brigels. Published one way up (4.3 km) to the Plaun da Plaids fire place; the page says the return is on the same path, so walked there and back. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: village lanes 1.3 km each way (Via Plaun Rueun, Via Palius, Via Sogn Giacun; 30%, under half: hamlet lanes rule); the rest is farm track. No T2 (OSM). Climb is the board’s; time measured by ORMA (EU-DEM 25 m, DIN 33466). Dog rule: Breil/Brigels lead on footpaths and forest roads (Art. 7).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Brigels valley station – Via Palius – Sogn Giacun chapel – Artugl – Via Plaids – Plaun da Steilas – Plaun da Plaids (Breil/Brigels)",
+      distance: 8.7,
+      elevation: 288,
+      hours: '3.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Surselva Tourismus AG publishes this walk one way up to the Plaun da Plaids (4.3 km, 288 m of climb, 1:25 h) and says the return is on the same path: 8.7 km there and back. The time, about 3 h 05, is measured by ORMA (DIN 33466), since the board times the walk one way only.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Brigels lift valley station (Crest Falla), the board’s start; the post bus stops at Brigels Posta, a short walk away.",
+        "sequence": "Walk up through the village on the Via Plaun Rueun, the Via Palius and the Via Sogn Giacun to the chapel of Sogn Giacun at the top of Brigels. Take the Via Tschegn farm track up to Artugl, then the Via Plaids track, which climbs steadily through meadows and woods by the Plaun da Steilas to the Plaun da Plaids, a high meadow with a fire place and wide views, the turning point. Come back down the same way.",
+        "switches": "Via Plaun Rueun, Via Palius and Via Sogn Giacun up through the village to the chapel; Via Tschegn to Artugl; Via Plaids up by the Plaun da Steilas to the Plaun da Plaids fire place, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Surselva Tourismus AG, Plaun da Plaids (adatto a passeggini)",
+            "url": "https://www.outdooractive.com/it/r/50150322",
+            "authority": "Surselva Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel of Sogn Giacun, passed at about 1.1 km (Agnes Monkelbaan on Wikimedia Commons, CC BY-SA 4.0), 13 September 2018, 7 m from the line.",
+        route: "Official 4.3 km one way from the Brigels valley station up to the Plaun da Plaids, with the return on the same path, as Surselva Tourismus AG publishes it on Outdooractive (288 m up, 1:25 h one way); 8.7 km there and back with 288 m of climb, on the board’s own line.",
+        routeNumbers: "From the Brigels valley station, by the Sogn Giacun chapel and Artugl on the farm track up to the Plaun da Plaids, as Surselva Tourismus AG describes it, and back on the same path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4.3 km, 288 m up, 1:25 h, T1 Facile (Surselva Tourismus AG, Outdooractive 50150322), back on the same path. There and back: 8.7 km with 288 m of climb, between 1,257 m and 1,563 m on the line; about 3 h 05 measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Surselva Tourismus AG, “Plaun da Plaids (adatto a passeggini)”",
+          "Commune of Breil/Brigels, Ordinaziun davart il tener tgauns 800.8 (2018), Art. 7: dogs must always be led on a lead “atras vischnaunca, sin vias d’uaul e sper igl uaul sco era sin vias da spassegiar” (in the village, on forest roads and along the forest, and on footpaths); Art. 10 keeps dogs out of open-air baths, playgrounds and churchyards",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 22,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows and sheep graze the meadows round Brigels in summer: keep your dog on a short lead near the herds and walk round them calmly","The first stretch is on village lanes with some traffic: keep your dog close there"],
+      terrainType: "Village lanes and wide farm tracks",
+      shadeDescription: "Mostly open: some shade in the woods on the Via Plaids; the village and the high meadow are in the sun.",
+      terrainDescription: "A steady family climb from Brigels on wide farm tracks to the Plaun da Plaids, a high meadow plateau with alpine plants, a fire place and wide views over the Surselva, and back down the same way.",
+      waterDescription: "Fountains in Brigels near the start; none mapped on the climb or at the Plaun da Plaids. Carry water for your dog.",
+      dogNotes: "In the commune of Breil/Brigels dogs must be on a lead at all times in the village, on forest roads and on footpaths (communal dog regulation, Art. 7).",
+      tips: "Start at the Brigels valley station: about 8.7 km there and back with 288 m of climb, about 3 h by ORMA’s estimate. Bring something for the fire place at the top; in summer and autumn the board runs guided llama walks for families here.",
+      sourceLinks: [
+        { label: "Surselva Tourismus AG, Plaun da Plaids (adatto a passeggini)", url: "https://www.outdooractive.com/it/r/50150322" },
+        { label: "Breil/Brigels dog regulation (Ordinaziun davart il tener tgauns 800.8), Art. 7: lead in the village, on forest roads and on footpaths", url: "https://www.breil.ch/media/3606/8008-ordinaziun-davart-tener-tgauns_corr.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.771371, lng: 9.067079, label: "The car park at the Brigels lift valley station, the published start" },
+      desc: "A family walk from Brigels on wide farm tracks up to the high meadow and fire place of Plaun da Plaids, and back the same way: about 8.7 km, 3 h."
+    },
+    'surselva-valendas-alix': {
+      // Hand audit: 2 December 2026, verified on arrival (Surselva batch 1, Graubünden walks from Surselva Tourismus AG on Outdooractive).
+      // Surselva Tourismus AG on Outdooractive: “Percorso enigmi Alix”, drawn on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Safiental (Valendas). The line is in the BLN landscape Ruinaulta (federal inventory) and the Beverin regional nature park, neither with an access or dog rule; no federal hunting reserve, bird reserve or wildlife rest zone (geo.admin.ch identify). Roads: 140 m of village streets on the square, the Hauptstrasse and the Oberdorf (tertiary, under 300 m), lanes 300 m (28% in all, under half: hamlet lanes rule); the rest is track and path. No T2 (OSM). No communal dog rule found online for Safiental, so no dog rule line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Valendas village square (wooden fountain) – Freissen – pine wood – Alix platform – Altaun – Paltaira – Oberdorf – Valendas (Safiental)",
+      distance: 1.8,
+      elevation: 46,
+      hours: '0.67',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop from the Valendas fountain by the Alix platform and the Altaun hill, as the board describes and draws it (1.8 km, 46 m of climb, 0:40 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the wooden fountain on the village square in Valendas, the board’s start; the post bus stops at Valendas, Dorf.",
+        "sequence": "Walk along the main street towards Ilanz and take the first turning on the right, along the stone wall of an inner courtyard planted with old fruit trees. After the last house, the path crosses a warm pine wood and runs along a meadow to the Alix viewing platform, with a magnificent view over the Rhine gorge. Carry on round the Altaun hill, rich in plants thanks to its dry, sheltered slope, on the Altaunstrasse track. Come back into the village by Paltaira, Winkel and the Oberdorf to the square.",
+        "switches": "Main street towards Ilanz; first right along the courtyard wall; pine wood and meadow to the Alix platform; round the Altaun hill; Paltaira, Winkel and the Oberdorf back to the square.",
+        "sources": [
+          {
+            "label": "Surselva Tourismus AG, Percorso enigmi Alix",
+            "url": "https://www.outdooractive.com/it/r/800105416",
+            "authority": "Surselva Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Alix viewing platform over the Rhine gorge (Adrian Michael on Wikimedia Commons, CC BY-SA 3.0), July 2013, 8 m from the line.",
+        route: "Official loop of 1.8 km from The great wooden fountain on the village square in Valendas, as Surselva Tourismus AG on Outdooractive publishes it; the stored line is drawn on 20 OSM ways along the published line, 1.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the wooden fountain in Valendas, the signed puzzle trail through the pine wood to the Alix platform and round the Altaun back to the village, as Surselva Tourismus AG describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 1.8 km loop, 46 m of climb, 0:40 h, Facile (Surselva Tourismus AG, Outdooractive 800105416). The stored line follows the board’s own line, between 806 m and 828 m (EU-DEM)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Surselva Tourismus AG, “Percorso enigmi Alix”",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line; it lies in the BLN landscape Ruinaulta and the Beverin regional nature park, neither with an access or dog rule",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 23,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Alix platform stands on the edge of the Rhine gorge: keep your dog on a short lead there","The trail starts and ends on the village streets of Valendas: keep your dog close there"],
+      terrainType: "Village streets, a forest path, a meadow path and a farm track",
+      shadeDescription: "Some shade in the pine wood before the platform; the meadow, the Altaun hill and the village are open and warm.",
+      terrainDescription: "A very short puzzle trail from the old village of Valendas, with Europe’s largest wooden fountain, through a warm pine wood to the Alix platform above the Ruinaulta, the Rhine gorge, and round the dry, flowery slopes of the Altaun hill. Children follow a treasure map to solve the riddle of the vanished fountain nymph.",
+      waterDescription: "Drinking water at the start and the end: the great wooden fountain on the square is drinkable, and there is a tap at about 1.7 km in the Oberdorf.",
+      dogNotes: "Keep your dog on a short lead at the Alix platform, on the edge of the Rhine gorge, and on the village streets.",
+      tips: "Start at the wooden fountain in Valendas: 1.8 km with 46 m of climb, 40 min as the board lists. The treasure map is at the fascinatur room in the old school on the square, at the information points in Valendas and Versam, and at Safiental Tourismus.",
+      sourceLinks: [
+        { label: "Surselva Tourismus AG, Percorso enigmi Alix", url: "https://www.outdooractive.com/it/r/800105416" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.787762, lng: 9.282672, label: "The great wooden fountain on the village square in Valendas, the published start" },
+      desc: "A very short puzzle trail from the great wooden fountain of Valendas to the Alix platform over the Rhine gorge and round the Altaun hill: 1.8 km, 40 min as Surselva Tourismus AG lists."
+    },
     'passo-sommo-forte-sommo-alto': {
       // Hand audit: 2 December 2026, verified on arrival (Trentino batch 6, board walks on Outdooractive).
       // APT Alpe Cimbra on Outdooractive: “13 - Salita al Forte - variante”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).

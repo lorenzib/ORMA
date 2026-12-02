@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "surselva-brigels-naul",
+  "distanceKm": 3.2,
+  "ascentM": 71,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1308
+    },
+    {
+      "km": 0.3,
+      "elev": 1299
+    },
+    {
+      "km": 0.5,
+      "elev": 1281
+    },
+    {
+      "km": 0.7,
+      "elev": 1368
+    },
+    {
+      "km": 1,
+      "elev": 1279
+    },
+    {
+      "km": 1.2,
+      "elev": 1293
+    },
+    {
+      "km": 1.5,
+      "elev": 1320
+    },
+    {
+      "km": 1.7,
+      "elev": 1320
+    },
+    {
+      "km": 1.9,
+      "elev": 1293
+    },
+    {
+      "km": 2.2,
+      "elev": 1285
+    },
+    {
+      "km": 2.4,
+      "elev": 1368
+    },
+    {
+      "km": 2.7,
+      "elev": 1281
+    },
+    {
+      "km": 2.9,
+      "elev": 1299
+    },
+    {
+      "km": 3.2,
+      "elev": 1308
+    }
+  ]
+}

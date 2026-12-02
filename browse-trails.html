@@ -322,13 +322,11 @@
           <div class="browse-filter-group">
             <div class="li-fsec" data-i18n="browse.filters.distance">Distance</div>
             <div class="li-seg" id="brDistSeg"></div>
-            <div class="li-fsec" data-i18n="browse.filters.rating">Trail rating</div>
-            <div class="li-seg" id="brRiskSeg"></div>
             <div class="li-fsec" data-i18n="browse.filters.minMatch">Minimum match</div>
             <div class="li-seg" id="brMatchSeg"></div>
           </div>
           <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.terrain">Steepness</div>
+            <div class="li-fsec" data-i18n="browse.filters.terrain">Trail level</div>
             <div class="li-seg" id="brTerrainSeg"></div>
           </div>
           <button type="button" class="li-apply" id="browseFiltersApply" data-i18n="browse.filters.show">Show trails</button>
@@ -359,12 +357,12 @@
           <option value="caution" data-i18n="hp.filters.caution">Higher risk</option>
         </select>
       </label>
-      <label class="browse-field browse-field--advanced"><span data-i18n="browse.filters.terrain">Steepness</span>
+      <label class="browse-field browse-field--advanced"><span data-i18n="browse.filters.terrain">Trail level</span>
         <select id="browseTerrain" aria-label="Filter by steepness" data-i18n-aria-label="browse.filters.filterTerrain">
-          <option value="" data-i18n="browse.filters.anySteepness">Any steepness</option>
-          <option value="soft" data-i18n="filters.chip.terrainSoft">Gentle slopes only</option>
-          <option value="mixed" data-i18n="filters.chip.terrainMixed">Up to moderately steep</option>
-          <option value="rocky" data-i18n="filters.chip.terrainRocky">Steep slopes are okay</option>
+          <option value="" data-i18n="browse.filters.anySteepness">Any level</option>
+          <option value="soft" data-i18n="filters.chip.terrainSoft">Easy walks only</option>
+          <option value="mixed" data-i18n="filters.chip.terrainMixed">Up to moderate</option>
+          <option value="rocky" data-i18n="filters.chip.terrainRocky">Demanding is okay</option>
         </select>
       </label>
       <label class="browse-field browse-field--advanced"><span data-i18n="page.browseTrails.shadeHeat">Shade &amp; heat</span>
@@ -528,7 +526,6 @@
 <a href="trail.html?id=forte-delle-benne-levico-terme" style="display:block;color:inherit;">Forte delle Benne above Levico Terme</a>
 <a href="trail.html?id=forte-strino-malga-verniana-saviana" style="display:block;color:inherit;">Forte Strino to Malga Verniana and Malga Saviana</a>
 <a href="trail.html?id=nosellari-lago-di-lavarone" style="display:block;color:inherit;">From Nosellari to the Lago di Lavarone</a>
-<a href="trail.html?id=forte-sommo-alto-passo-sommo" style="display:block;color:inherit;">From Passo Sommo to Forte Sommo Alto</a>
 <a href="trail.html?id=castel-thun-ton" style="display:block;color:inherit;">From Vigo di Ton to Castel Thun</a>
 <a href="trail.html?id=furnacia-la-crusc" style="display:block;color:inherit;">Furnacia – La Crusc</a>
 <a href="trail.html?id=percorso-geologico-val-di-rabbi" style="display:block;color:inherit;">Geology trail in the Val di Rabbi</a>
@@ -746,7 +743,6 @@
 <a href="trail.html?id=santa-cristina-farms-path" style="display:block;color:inherit;">Santa Cristina farms path</a>
 <a href="trail.html?id=santa-croce-brogles" style="display:block;color:inherit;">Santa Croce – Brogles</a>
 <a href="trail.html?id=val-del-ri-mezzolombardo-fai" style="display:block;color:inherit;">SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella</a>
-<a href="trail.html?id=sentiero-del-rio-torto-monterovere" style="display:block;color:inherit;">SAT E299 down the Rio Torto from Monterovere</a>
 <a href="trail.html?id=schluderbach-duerrensteinhuette" style="display:block;color:inherit;">Schluderbach – Dürrensteinhütte</a>
 <a href="trail.html?id=schnalswaal-kastelbell-to-staben" style="display:block;color:inherit;">Schnalswaal, Kastelbell to Staben</a>
 <a href="trail.html?id=schorgaurunde" style="display:block;color:inherit;">Schörgaurunde</a>
@@ -827,7 +823,6 @@
 <a href="trail.html?id=albiano-lago-di-santa-colomba" style="display:block;color:inherit;">Up to the Lago di Santa Colomba from Albiano</a>
 <a href="trail.html?id=val-d-anna" style="display:block;color:inherit;">Val d’Anna</a>
 <a href="trail.html?id=val-di-funes-panorama-trail" style="display:block;color:inherit;">Val di Funes Panorama Trail</a>
-<a href="trail.html?id=val-genova-cascate-nardis-lares" style="display:block;color:inherit;">Val Genova: from the Cascata Nardis to the Lares waterfalls</a>
 <a href="trail.html?id=val-san-nicolo-cascate-jonta" style="display:block;color:inherit;">Val San Nicolò to the Jonta waterfalls</a>
 <a href="trail.html?id=oberolang-alte-goste" style="display:block;color:inherit;">Valdaora di Sopra to the Alte Goste</a>
 <a href="trail.html?id=niederolang-bad-bergfall" style="display:block;color:inherit;">Valdaora di Sotto to Bad Bergfall</a>
@@ -1011,6 +1006,7 @@
 <a href="trail.html?id=campello-monti-alpe-fornale" style="display:block;color:inherit;">Campello Monti to the Alpe Fornale di Sopra</a>
 <a href="trail.html?id=campello-monti-colle-usciolo" style="display:block;color:inherit;">Campello Monti to the Colle dell’Usciolo</a>
 <a href="trail.html?id=campello-monti-lago-capezzone" style="display:block;color:inherit;">Campello Monti to the Lago del Capezzone</a>
+<a href="trail.html?id=carboneri-frais-sentiero-dei-franchi-tino-aime" style="display:block;color:inherit;">Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)</a>
 <a href="trail.html?id=cervatto-madonna-del-balmone" style="display:block;color:inherit;">Cervatto to the Madonna del Balmone</a>
 <a href="trail.html?id=carbonaie-path-talucco" style="display:block;color:inherit;">Charcoal Kilns Path, Talucco</a>
 <a href="trail.html?id=chiotetti-loop-bruzolo" style="display:block;color:inherit;">Chiotetti Loop, Bruzolo</a>
@@ -1021,6 +1017,7 @@
 <a href="trail.html?id=forte-santa-chiara-giaglione" style="display:block;color:inherit;">Forte di Santa Chiara, Giaglione</a>
 <a href="trail.html?id=giro-del-ginepro-carcoforo" style="display:block;color:inherit;">Giro del Ginepro from Carcoforo</a>
 <a href="trail.html?id=gravere-madonna-della-losa-tino-aime" style="display:block;color:inherit;">Gravere to Madonna della Losa (Sui passi di Tino Aime, stage 2)</a>
+<a href="trail.html?id=gravere-madonna-della-losa-direct-path-tino-aime" style="display:block;color:inherit;">Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A)</a>
 <a href="trail.html?id=hamlets-loop-from-cappella-dell-olocco" style="display:block;color:inherit;">Hamlets loop from the Cappella dell’Olocco</a>
 <a href="trail.html?id=juniper-trail-foresto" style="display:block;color:inherit;">Juniper Trail, Foresto</a>
 <a href="trail.html?id=balme-lago-afframont" style="display:block;color:inherit;">Lake Afframont from Villaggio Albaron</a>
@@ -1033,6 +1030,7 @@
 <a href="trail.html?id=orrido-chouque-margrit-chianocco" style="display:block;color:inherit;">Orrido and Chouqué di Margrit, Chianocco</a>
 <a href="trail.html?id=pergolas-chestnut-woods-settimo-vittone" style="display:block;color:inherit;">Pergolas and Chestnut Woods, Settimo Vittone</a>
 <a href="trail.html?id=villar-focchiardo-pian-dell-orso" style="display:block;color:inherit;">Pian dell’Orso from Alpe Fumavecchia</a>
+<a href="trail.html?id=rifugio-alpetto-vallone-bule-loop-meire-dacant" style="display:block;color:inherit;">Rifugio Alpetto and Vallone Bulé loop from Meire Dacant</a>
 <a href="trail.html?id=geat-montebenedetto-loop-san-giorio" style="display:block;color:inherit;">Rifugio GEAT and Certosa di Montebenedetto Loop, San Giorio</a>
 <a href="trail.html?id=rifugio-soria-ellena-from-san-giacomo-di-entracque" style="display:block;color:inherit;">Rifugio Soria Ellena from San Giacomo di Entracque</a>
 <a href="trail.html?id=san-mauro-torinese-basilica-di-superga" style="display:block;color:inherit;">San Mauro Torinese to the Basilica di Superga</a>
@@ -1202,6 +1200,7 @@
 <script src="trail-trust.js?v=20261118-1"></script>
 <script src="scoring/recommendation-v1.js?v=20261126-3"></script>
 <script src="scoring/recommendation-adapters-v1.js?v=20261126-3"></script>
+<script src="trail-level.js?v=20261202-1"></script>
 <script src="scoring-conditions.js?v=1"></script>
 <script src="route-return.js?v=20261201-10"></script>
 <script src="scoring.js?v=20260815-4"></script>
@@ -1380,21 +1379,15 @@
       if(searchButton) searchButton.click();
     });
 
-    // A trail rating is a word with a definition. Each chip opens How our
-    // scoring works at that rating, already explained (see its #rating-*
-    // handler). Unknown ratings stay plain text.
-    const RATING_ANCHORS = { 'low-risk':'rating-low-risk', moderate:'rating-moderate', caution:'rating-caution' };
-    function ratingLink(level, badge, label){
-      const anchor = RATING_ANCHORS[level];
-      if(!anchor) return badge;
-      return `<a class="browse-rating-link" href="how-scoring-works.html#${anchor}" aria-label="${esc(bt('browse.card.ratingLink', '{label}: what this rating means', { label }))}" title="${esc(bt('browse.card.ratingMeans', 'What {label} means', { label }))}">${badge}</a>`;
+    // A trail level is a word with a definition (trail-level.js). The Watch
+    // line opens How our scoring works at that level, already explained (see
+    // its #level-* handler). A walk with no level stays plain text.
+    function ratingLink(trail, badge){
+      const assessed = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(trail);
+      if(!assessed) return badge;
+      const label = bt(`level.${assessed.level}`, assessed.label);
+      return `<a class="browse-rating-link" href="how-scoring-works.html#level-${assessed.level}" aria-label="${esc(bt('browse.card.levelLink', 'Trail level {label}: what it means', { label }))}" title="${esc(bt('browse.card.levelMeans', 'What a {label} trail level means', { label }))}">${badge}</a>`;
     }
-
-    const SAFETY = {
-      'low-risk': [window.t('legend.low'), '#E4EADF', '#2C5C34'],
-      'moderate': [window.t('legend.moderate'), '#F6EAD5', '#8A5A16'],
-      'caution':  [window.t('legend.caution'), '#FBEAE6', '#9C3A25'],
-    };
 
     // The full catalog and every trail page are open to everyone.
     // What stays personal (match %, saving, reporting) prompts login on
@@ -1897,11 +1890,8 @@
       brSeg('brDistSeg', [
         { label:bt('hp.filters.any', 'Any'), v:'all' }, { label:bt('hp.filters.under5', 'Under 5 km'), v:'u5' }, { label:bt('hp.filters.5to10', '5–10 km'), v:'5to10' }, { label:bt('hp.filters.10plus', '10 km+'), v:'10p' },
       ], distance.value, v => { distance.value = v; });
-      brSeg('brRiskSeg', [
-        { label:bt('hp.filters.any', 'Any'), v:'all' }, { label:bt('hp.filters.lowRisk', 'Low risk'), v:'low-risk' }, { label:bt('hp.filters.moderate', 'Moderate risk'), v:'moderate' }, { label:bt('hp.filters.caution', 'Higher risk'), v:'caution' },
-      ], risk.value, v => { risk.value = v; });
       brSeg('brTerrainSeg', [
-        { label:bt('hp.filters.any', 'Any'), v:'' }, { label:bt('hp.filters.gentle', 'Gentle only'), v:'soft' }, { label:bt('hp.filters.mixed', 'Up to moderate'), v:'mixed' }, { label:bt('hp.filters.rocky', 'Steep is okay'), v:'rocky' },
+        { label:bt('hp.filters.any', 'Any'), v:'' }, { label:bt('hp.filters.gentle', 'Easy only'), v:'soft' }, { label:bt('hp.filters.mixed', 'Up to moderate'), v:'mixed' }, { label:bt('hp.filters.rocky', 'Demanding is okay'), v:'rocky' },
       ], terrain.value, v => { terrain.value = v; });
       brSeg('brMatchSeg', [
         { label:bt('hp.filters.any', 'Any'), v:'' }, { label:'60%+', v:'60' }, { label:'75%+', v:'75' }, { label:'85%+', v:'85' },
@@ -2096,12 +2086,10 @@
         const thumb = window.DoloPawsTrailVisual
           ? window.DoloPawsTrailVisual.render(t, { className:'photo' })
           : `<div class="trail-visual trail-visual--placeholder photo" role="img" aria-label="${esc(bt('browse.card.photoSoonAria', '{name}: photo coming soon', { name: trailDisplayName(t) }))}"><span class="trail-visual-placeholder-label">${esc(bt('browse.card.photoSoon', 'Photo coming soon'))}</span></div>`;
-        const s = SAFETY[t.safetyLevel] || SAFETY['moderate'];
         const icons = window.DoloPawsIcons;
         const trust = window.DoloPawsTrailTrust;
         const provenanceLabel = trust ? trust.tierLabel(t) : window.t(t.curated === false ? 'badge.importedS' : 'badge.verifiedS');
         const provStyle = trust ? trust.tierBadgeStyle(t) : (t.curated === false ? 'imported' : 'verified');
-        const ratingLabel = trust ? trust.riskLabel(t, s[0]) : s[0];
         const provenance = icons
           ? icons.badgeHtml(provStyle, provenanceLabel)
           : `<span class="badge-pill badge-${provStyle}">${provenanceLabel}</span>`;
@@ -2142,7 +2130,7 @@
           ? window.OrmaMatchVerdict.cardWatch(t, verdict.recommendation, { translate: window.t, dogName: activeDogProfile() && activeDogProfile().name || '' })
           : '';
         const watchLine = watch
-          ? `<p class="tcard__reason tcard__watch">${ratingLink(t.safetyLevel, `<b>${esc(bt('card.watch.label', 'Watch'))}:</b>`, ratingLabel)} ${esc(watch)}</p>`
+          ? `<p class="tcard__reason tcard__watch">${ratingLink(t, `<b>${esc(bt('card.watch.label', 'Watch'))}:</b>`)} ${esc(watch)}</p>`
           : '';
         return `
         <article class="tcard${String(t.id) === selectedTrailId ? ' is-map-selected' : ''}" data-trail-id="${esc(t.id)}">

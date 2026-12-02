@@ -8,11 +8,12 @@ describe('logged-in discovery workspace layout', () => {
     expect(html).toContain('class="li-toolbar-greet"');
     expect(html).not.toContain('id="liToolbarSummary"');
     expect(html).toContain('id="liRecommendationDate"');
-    // The day is a word in the headline that opens its menu; the place is
-    // chosen with the Country, Region and Valley pickers beside the search.
-    // Nothing waits behind "Adjust recommendation" any more.
+    // The place and the day are words in the headline that open their menus
+    // (owner, 2 Dec 2026: Country, Region and Valley moved from three
+    // dropdowns beside the search into the place's menu). Nothing waits
+    // behind "Adjust recommendation" any more.
     expect(html).not.toContain('liAdjustRecommendationBtn');
-    expect(html).not.toContain('id="liAreaMenu"');
+    expect(html).toContain('id="liAreaMenu"');
     expect(html).toContain('id="liAreaPickers"');
     expect(html).toContain('id="liDayMenu"');
     expect(css).toMatch(/\.li-toolbar-greet\s*\{[^}]*display:flex;/s);
@@ -29,19 +30,21 @@ describe('logged-in discovery workspace layout', () => {
     expect(html.indexOf('id="liLocationNudge"')).toBeLessThan(html.indexOf('id="liSearch"'));
     expect(html).toContain('id="liLocationNudgeBtn"');
     expect(html).toContain('Your position stays in this browser session and is not added to your profile.');
-    // Scope lives in one place: Country, Region and Valley sit together under
-    // the search, as on Trails and Collections, instead of a menu in the
-    // headline or behind an Explore button.
+    // Scope lives in one place: Country, Region and Valley sit together in
+    // the menu the headline's place opens, not behind an Explore button.
     expect(html).not.toContain('id="liShowAllBtn"');
     expect(html).not.toContain('data-li-region=');
     expect(html).not.toContain('id="liNearMeBtn"');
     expect(html).not.toContain('id="liChangeLocationBtn"');
     expect(html).not.toContain('id="liExploreBtn"');
     expect(html).not.toContain('id="liExploreMenu"');
-    const pickers = html.slice(html.indexOf('id="liAreaPickers"'), html.indexOf('id="liFiltersWrap"'));
+    const areaMenu = html.slice(html.indexOf('id="liAreaMenu"'), html.indexOf('id="liDayMenu"'));
+    const pickers = areaMenu.slice(areaMenu.indexOf('id="liAreaPickers"'));
     ['liCountrySelect', 'liRegionSelect', 'liValleySelect'].forEach(id => expect(pickers).toContain(`id="${id}"`));
     expect(pickers.match(/data-kicker-until-selected/g)).toHaveLength(3);
-    expect(html.indexOf('id="liSearch"')).toBeLessThan(html.indexOf('id="liAreaPickers"'));
+    // Nothing but the search and Filters between the nudge and the list.
+    const row = html.slice(html.indexOf('id="liSearch"'), html.indexOf('id="liMapList"'));
+    expect(row).not.toContain('<select');
     expect(css).toContain('.li-toolbar[hidden],.li-body[hidden]{display:none!important;}');
     expect(css).not.toContain('.li-location-gate');
   });
@@ -79,7 +82,8 @@ describe('logged-in discovery workspace layout', () => {
     expect(html).toContain('>Draw<span class="li-new-label-rest"> a route</span><');
     expect(html.indexOf('id="liDrawRouteBtn"')).toBeLessThan(html.indexOf('id="liRecordBtn"'));
     // The list header is one line: title, count, a Sort dropdown and a Saved
-    // toggle. The kicker, the news line and the fold-out of tabs are gone.
+    // toggle, with what narrows the list (In season, each filter that is on,
+    // Show all trails) as chips under it. Hide reasons is in Filters.
     const head = html.slice(html.indexOf('class="li-list-head"'), html.indexOf('id="returningTrailList"'));
     expect(head).toContain('<h2 class="li-list-title" id="companionListTitle" data-i18n="account.nav.browse">');
     // Not "Best matches for Teo": the headline above already says "Best walk for Teo".
@@ -93,8 +97,14 @@ describe('logged-in discovery workspace layout', () => {
       expect(head).toContain(`>${label}</button>`);
     }
     expect(head).toContain('id="liViewSaved" class="li-saved-toggle" aria-pressed="false"');
-    expect(head.indexOf('id="liSortBtn"')).toBeLessThan(head.indexOf('id="liReasonsToggle"'));
-    expect(head.indexOf('id="liReasonsToggle"')).toBeLessThan(head.indexOf('id="liViewSaved"'));
+    expect(head.indexOf('id="liSortBtn"')).toBeLessThan(head.indexOf('id="liViewSaved"'));
+    expect(head).not.toContain('id="liReasonsToggle"');
+    const chips = head.slice(head.indexOf('id="liActiveRow"'));
+    expect(chips).toContain('id="liInSeason" class="li-active-chip li-season-toggle" aria-pressed="false"');
+    expect(chips).toContain('id="liActiveChips"');
+    expect(chips).toContain('id="liShowAllTrails"');
+    const filtersPanel = html.slice(html.indexOf('id="liFiltersMenu"'), html.indexOf('id="liFiltersApply"'));
+    expect(filtersPanel).toContain('id="liReasonsToggle"');
     for(const gone of ['companionKicker', 'returningSubline', 'li-list-options', 'liViewAll', 'companionSortGroup', 'li-explore-all']){
       expect(html).not.toContain(gone);
     }
@@ -112,7 +122,7 @@ describe('logged-in discovery workspace layout', () => {
     const greet = html.slice(html.indexOf('class="li-toolbar-greet"'), html.indexOf('id="liToday"'));
     expect(greet).toContain('id="liRecordBtn"');
     expect(greet).toContain('id="liDayMenu"');
-    expect(greet).not.toContain('id="liAreaPickers"');
+    expect(greet).toContain('id="liAreaMenu"');
     // Shade and water are inside Filters, with the rest of the narrowing.
     const filters = html.slice(html.indexOf('id="liFiltersMenu"'), html.indexOf('id="liFiltersApply"'));
     expect(filters).toContain('id="liQuickShade"');
@@ -136,12 +146,12 @@ describe('logged-in discovery workspace layout', () => {
 
   test('lays the toolbar out the same way at every width', () => {
     const editorialCss = fs.readFileSync('homepage-editorial.css', 'utf8');
-    // Wide: search, the three pickers and Filters on one row.
-    expect(editorialCss).toContain('grid-template-areas:"greet greet greet" "today today today" "nudge nudge nudge" "search areas filters";');
-    // Narrower: the pickers take their own row under search and Filters.
-    expect(editorialCss).toContain('grid-template-areas:"greet greet" "today today" "nudge nudge" "search filters" "areas areas";');
-    // Phones: headline, then search, Filters and Record, then the pickers.
-    expect(editorialCss).toContain('grid-template-areas:"greet greet greet" "today today today" "search filters new" "areas areas areas" "nudge nudge nudge";');
+    // Wide: search and Filters on one row; the place is in the headline.
+    expect(editorialCss).toContain('grid-template-areas:"greet greet greet" "today today today" "nudge nudge nudge" "search filters filters";');
+    expect(editorialCss).toContain('grid-template-areas:"greet greet" "today today" "nudge nudge" "search filters";');
+    // Phones: headline, then search, Filters and Record.
+    expect(editorialCss).toContain('grid-template-areas:"greet greet greet" "today today today" "search filters new" "nudge nudge nudge";');
+    expect(editorialCss).not.toContain('"areas');
   });
 
   test('contains the quick shade and water filters in white outlined controls', () => {
