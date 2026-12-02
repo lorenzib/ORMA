@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "monferrato-treville-balcone-sulle-alpi",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 8.17,
+    "ascentM": 210,
+    "highestPointM": 300,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.097189,
+    "lng": 8.361392,
+    "label": "The car park on Via Circonvallazione in Treville, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Treville’s rural police regulation asks for dogs on a lead in public places used by people.",
+    "About a fifth of the walk is on quiet tarmac lanes, with a few metres along the provincial road and a crossing of the main road into the village: keep your dog close there.",
+    "Open vineyards with no shade: hot in summer, so walk it early or in the cooler months.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Treville loop, a balcony on the Alps": "Anello di Treville, un balcone sulle Alpi",
+    "The car park on Via Circonvallazione in Treville, the published start": "Il parcheggio di via Circonvallazione a Treville, la partenza indicata",
+    "Treville’s rural police regulation asks for dogs on a lead in public places used by people.": "Il regolamento di polizia rurale di Treville chiede i cani al guinzaglio nei luoghi pubblici frequentati.",
+    "About a fifth of the walk is on quiet tarmac lanes, with a few metres along the provincial road and a crossing of the main road into the village: keep your dog close there.": "Circa un quinto del percorso è su stradine asfaltate poco trafficate, con pochi metri sulla provinciale e l’attraversamento della strada principale in paese: tieni il cane vicino.",
+    "Open vineyards with no shade: hot in summer, so walk it early or in the cooler months.": "Vigneti aperti senza ombra: caldo d’estate, meglio partire presto o camminare nei mesi più freschi."
+  }
+}

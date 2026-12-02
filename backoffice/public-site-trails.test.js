@@ -429,8 +429,11 @@ describe('the existing-site verification boundary',()=>{
     // path and the Case Carboneri to Frais on the Sentiero dei Franchi,
     // stages 2A and 2B of the Tino Aime trail (each one way on the region's
     // page, walked there and back).
-    expect(catalogue).toHaveLength(683);
-    expect(currentSiteTrails(catalogue)).toHaveLength(681);
+    // Then 686 and 684 with three walks from the Monferrato wine hills: the
+    // Treville loop (Alexala), Cassinelle to Monte del Ratto and the Colli
+    // Pietrosi loop from Alfiano Natta (Provincia di Alessandria).
+    expect(catalogue).toHaveLength(686);
+    expect(currentSiteTrails(catalogue)).toHaveLength(684);
   });
 
   test('requires the artwork the public trail page needs',()=>{

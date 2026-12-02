@@ -83663,6 +83663,209 @@
       ],
       startPoint: { lat: 45.10845, lng: 7.018574, label: "The Sentiero dei Franchi junction by the Case Carboneri (Gravere), the published start" },
       desc: "Stage 2B of the “Sui passi di Tino Aime” trail: west on the Sentiero dei Franchi from the Case Carboneri above Gravere, through the hamlets of Comba and La Croce, to Frais, the small ski village of Chiomonte, and back the same way. The region lists 2.7 km one way; there and back it is 5.4 km, about 2 h."
+    },
+    'monferrato-treville-balcone-sulle-alpi': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont batch 10 (Monferrato: Alexala and Provincia di Alessandria)).
+      // Alexala, the Alessandria tourism board, on its own website: “Un balcone sulle Alpi”, drawn on 30 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Treville (Regolamento di Polizia Rurale, DCC 21/2019, Art. 14 c. 7: dogs on a lead in public places). No park, reserve or Natura 2000 site on the line (Regione Piemonte WFS). Roads: 130 m on tertiary roads (SP33 and the road into the village, crossings and a few metres along the provincial road as the page says), 22% quiet asphalt lanes, the rest farm and dirt tracks. OSM sac_scale: hiking or untagged only. A loop, 0% walked twice; line 8.17 km against 8.14 km published. Between 143 m and 311 m: good all winter. Photo: the church of Sant’Ambrogio at the end of the walk, Commons, 2 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Treville – San Quirico – Regione Crosietta – Fonte Sulfurea – Cascina Sortina – Sant’Ambrogio (Treville, Monferrato Casalese)",
+      distance: 8.17,
+      elevation: 210,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Treville, as Alexala describes and draws it in its GPX (8.14 km, 210 m up, 2 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on Via Circonvallazione in Treville, reached in a few kilometres from the former SS457.",
+        "sequence": "From the car park take the little road going down towards Località Palude – Parese; after a short stretch of tarmac carry on along a dirt track, halfway up the slope between small woods, vineyards and hazel groves, until you come out on a small tarmac lane: turn left, following CAI waymark 713. Soon after, a small hill beside the road carries the lovely 12th-century country church of San Quirico. Carry on between vineyards and wooded stretches to a crossroads at Regione Crosietta: take the way down on the left, then the lane on the right that runs out between the fields. Follow the valley-floor lane through fields and meadows to a fork and go left; in the long grass you can still make out the “bolli”, round pits once dug to soak the hemp grown here. Keep straight on along the valley floor to the tarmac road and turn left (waymark 713A); on the right, a short way off, stand the remains of the old Fonte Sulfurea, the sulphur spring. Follow the tarmac for a few hundred metres, then take the dirt lane on the right to the edge of the woods; climb the lane along the wood to the ridge, with a fine view of Treville. Past some vineyards, follow the provincial road for a few metres, then take the lane on the left that winds along the slope; past the Cascina Sortina you reach the main road: go left into Treville. Follow Via Roma, then take the ramp up to the parish church of Sant’Ambrogio, whose little square looks out over the Monferrato villages among woods and vineyards and, on clear days, the arc of the Alps.",
+        "switches": "Down towards Palude – Parese from the car park; left on the lane at waymark 713; past San Quirico; left at the Crosietta crossroads, then right between the fields; left at the fork on the valley floor; left on the tarmac at waymark 713A, past the Fonte Sulfurea; right on the dirt lane up to the ridge; a few metres along the provincial road, then left; left on the main road into Treville; Via Roma and the ramp to Sant’Ambrogio.",
+        "sources": [
+          {
+            "label": "Alexala, Un balcone sulle Alpi (route description and GPX, alexala.it)",
+            "url": "https://www.alexala.it/it/risorsa/un-balcone-sulle-alpi/c3d03b8f7909f30e17b2ec30e047e487/7681928cd0d6a3feace11eb73f090fda/c64f6bb4aa03291b95e5179d3459ffe4",
+            "authority": "Alexala (ATL della Provincia di Alessandria)",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The church of Sant’Ambrogio in Treville, at the end of the walk, with the terrace over the Monferrato on the left (Andrea Musuruane on Wikimedia Commons, CC BY-SA 4.0), 15 February 2025, 2 m from the line.",
+        route: "Official 8.14 km loop from Treville, as Alexala (the Alessandria tourism board) publishes it with its GPX (210 m up, 2 h, route EALA713, waymarks CAI 713 and 713A); the stored line follows the board’s own GPX on OSM ways.",
+        routeNumbers: "From the car park on Via Circonvallazione in Treville down towards Palude – Parese, then left on CAI waymark 713 past San Quirico, along the valley floor, left on 713A past the Fonte Sulfurea and back up to the church of Sant’Ambrogio, as Alexala describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.14 km loop, 210 m up and 210 m down, 2 h, highest point 305 m (Alexala, route EALA713). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alexala, “Un balcone sulle Alpi” (alexala.it, with GPX)",
+          "The whole walk is in Treville, whose rural police regulation (Regolamento di Polizia Rurale, DCC 21 of 13 December 2019, Art. 14 c. 7) asks for dogs on a lead in public places used by people (“I cani portati a passeggio in luoghi pubblici frequentati da persone, devono essere tenuti al guinzaglio”), with a muzzle for large or aggressive dogs",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC, ZPS and SIR layers, checked 2 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (30 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Treville’s rural police regulation asks for dogs on a lead in public places used by people","About a fifth of the walk is on quiet tarmac lanes, with a few metres along the provincial road and a crossing of the main road into the village: keep your dog close there","Open vineyards with no shade: hot in summer, so walk it early or in the cooler months"],
+      terrainType: "Farm tracks, dirt lanes and quiet country lanes",
+      shadeDescription: "No real shade: open vineyards and fields, with a short stretch along a wood.",
+      terrainDescription: "A gentle loop on farm tracks and dirt lanes through the vineyards, hazel groves and quiet valley floors of the UNESCO Monferrato wine hills, past the 12th-century church of San Quirico and the old sulphur spring, back up to Treville and the panoramic terrace of Sant’Ambrogio.",
+      waterDescription: "The page lists no water on the way; Treville has a hostaria and a cantina with food. Bring water and a bowl for your dog.",
+      dogNotes: "Treville asks for dogs on a lead in public places; keep yours close on the lanes and near the farms.",
+      tips: "Start at the car park on Via Circonvallazione in Treville: about 8 km and 2 h, as Alexala lists. Good all year; on clear winter days the terrace of Sant’Ambrogio shows the whole arc of the Alps.",
+      sourceLinks: [
+        { label: "Alexala: Un balcone sulle Alpi", url: "https://www.alexala.it/it/risorsa/un-balcone-sulle-alpi/c3d03b8f7909f30e17b2ec30e047e487/7681928cd0d6a3feace11eb73f090fda/c64f6bb4aa03291b95e5179d3459ffe4" },
+        { label: "Comune di Treville, Regolamento di Polizia Rurale (DCC 21/2019; Art. 14: dogs on a lead in public places)", url: "https://www.comune.treville.al.it/portals/2177/SiscomArchivio/7/Regolamento_Polizia_Rurale_Treville_su_schema_tipo_Prov_AT%20ed%20adeguamento%20Regionale.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.097189, lng: 8.361392, label: "The car park on Via Circonvallazione in Treville, the published start" },
+      desc: "A gentle loop through the vineyards and quiet valley floors below Treville, past the 12th-century church of San Quirico, back up to the church of Sant’Ambrogio and its terrace over the Monferrato wine hills to the Alps. About 8 km and 210 m of climb, 2 h."
+    },
+    'monferrato-cassinelle-monte-del-ratto': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont batch 10 (Monferrato: Alexala and Provincia di Alessandria)).
+      // the Provincia di Alessandria trail office (Ufficio Sentieristica) on its own website: “Sentiero 561A Cassinelle – Monte del Ratto”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the province gives the route one way only.
+      // Commune: Cassinelle (no police or animal regulation online: national rule). No park, reserve or Natura 2000 site on the line (Regione Piemonte WFS). Roads: none on tertiary or bigger (10 m crossing of the SP208); 44% quiet lanes (Via Rapallo, the valley-floor lane and the Bandita road), the rest gravel tracks, mule track and woodland path. OSM sac_scale: 240 m of T2 (mountain_hiking, the rocky mule track up Monte del Ratto), the rest hiking or untagged: caution line. The province publishes the walk one way (5.57 km, 1 h 30) with no climb: there and back on the same path, 10.98 km on the line, climb and time measured by ORMA (EU-DEM 25 m: 456 m up and down, DIN 33466 3 h 55), owner rule of 2 Dec 2026 for missing figures. Between 295 m and 670 m: good all winter. Photo: the parish church of San Defendente on the start square, Commons, 9 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cassinelle – Le Pietre Verdi – Cascina Libia – Bandita road – Monte del Ratto (Cassinelle, Alto Monferrato)",
+      distance: 10.98,
+      elevation: 456,
+      hours: '3.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Provincia di Alessandria publishes this walk one way, from Cassinelle to Monte del Ratto (5.57 km, 1 h 30), with no climb figure. ORMA walks it there and back on the same path: 10.98 km on the line, with 456 m up and 456 m down and about 3 h 55, both measured by ORMA (EU-DEM 25 m, DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the church square of Cassinelle, reached from Molare on the SP205, where the school and the parish church stand.",
+        "sequence": "From the square take Via Rapallo, to the right of the church, keeping right at the fork just after; past a picnic area the way starts down, with a few hairpins, among the rock formations called “le Pietre Verdi”. On the valley floor carry straight on, first on tarmac and then on a gravel road, past the Cascina Libia, and just after turn right onto the path that climbs into the wood. It winds steadily up through the trees, with glimpses back over Cassinelle and the hills around. At the tarmac road, with a fine view of the hamlet of Bandita, turn left onto path 561 (right leads to Bandita in 15 minutes) and after a few metres take the farm lane on the right, through a small wood and a meadow; back on the tarmac, carry on along the country lane, which soon turns to gravel and also carries path 559 (the San Luca loop). Past a hairpin and two houses you reach a three-way junction: leave the cart track and turn left up the rocky mule track, leaving path 561, to the wooded top of Monte del Ratto. Come back the same way.",
+        "switches": "Via Rapallo to the right of the church, right at the fork; down past the Pietre Verdi; straight on along the valley floor past the Cascina Libia; right onto the path up through the wood; left on the tarmac road (path 561), then right on the farm lane; on along the lane that turns to gravel (paths 561 and 559); left at the three-way junction up the rocky mule track to Monte del Ratto; back the same way.",
+        "sources": [
+          {
+            "label": "Provincia di Alessandria, Sentiero 561A Cassinelle – Monte del Ratto (route description and GPX)",
+            "url": "https://int.provincia.alessandria.it/sentieri/index.php?whattodo=sentieri&file=singola&id=234",
+            "authority": "Provincia di Alessandria (Ufficio Sentieristica)",
+            "tag": "provincial trail office",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The parish church of San Defendente on the square of Cassinelle, where the walk starts (Alessio Sbarbaro on Wikimedia Commons, CC BY-SA 3.0), 23 August 2008, 9 m from the line.",
+        route: "Official path 561A from Cassinelle to Monte del Ratto (5.57 km one way, 1 h 30, Escursionistico), as the Provincia di Alessandria trail office publishes it with its GPX, walked there and back on the same path; the stored line follows the province’s own GPX on OSM ways.",
+        routeNumbers: "Path 561A from the church square of Cassinelle by the Pietre Verdi and the Bandita road to the top of Monte del Ratto, as the Provincia di Alessandria describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.57 km, 1 h 30, Escursionistico (Provincia di Alessandria, path 561A); the province gives no climb. There and back on the same path: 10.98 km on the line, 456 m up and 456 m down, about 3 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466), between 295 m and 670 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provincia di Alessandria, Ufficio Sentieristica, “Sentiero 561A Cassinelle – Monte del Ratto” (with GPX)",
+          "No dog rule found online for the Comune di Cassinelle (the commune lists no police or animal regulation), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC, ZPS and SIR layers, checked 2 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 63,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The last climb to Monte del Ratto is a rocky mule track (T2, about 240 m): watch your footing and keep your dog close","Almost half of the walk is on quiet lanes, tarmac or gravel, in and out of Cassinelle and along the Bandita road: keep your dog close there"],
+      terrainType: "Woodland path, gravel tracks and quiet lanes",
+      shadeDescription: "Shady in the woods on the climb and on the top; open on the lanes near Cassinelle and Bandita.",
+      terrainDescription: "A there-and-back walk in the Alto Monferrato hills from the church square of Cassinelle, down past the green serpentine rocks of the Pietre Verdi, along the valley floor and up through the woods to the Bandita road, then up a rocky mule track to the wooded top of Monte del Ratto.",
+      waterDescription: "The page lists no water on the way. Bring water and a bowl for your dog.",
+      dogNotes: "No local rule found beyond the national one; keep your dog close on the lanes and on the rocky last climb.",
+      tips: "Start in the church square of Cassinelle: 5.6 km one way to Monte del Ratto, as the province lists, and the same way back, about 11 km and 3 h 55 in all. Good all year; in winter the bare woods open the views.",
+      sourceLinks: [
+        { label: "Provincia di Alessandria: Sentiero 561A Cassinelle – Monte del Ratto", url: "https://int.provincia.alessandria.it/sentieri/index.php?whattodo=sentieri&file=singola&id=234" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.602217, lng: 8.563884, label: "The church square of Cassinelle, by the school and the parish church, the published start" },
+      desc: "From the church square of Cassinelle down past the green rocks of the Pietre Verdi and up through the woods to the top of Monte del Ratto, and back the same way. About 11 km and 456 m of climb there and back, 3 h 55."
+    },
+    'monferrato-alfiano-natta-colli-pietrosi': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont batch 10 (Monferrato: Alexala and Provincia di Alessandria)).
+      // the Provincia di Alessandria trail office (Ufficio Sentieristica) on its own website: “Sentiero 737 I Colli Pietrosi”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Alfiano Natta (no police or animal regulation online: national rule). No park, reserve or Natura 2000 site on the line (Regione Piemonte WFS). Roads: none on tertiary or bigger; 38% quiet lanes (village streets and the asphalt end of the return), the rest gravel and farm tracks. OSM sac_scale: hiking only. A loop, 0% walked twice; line 6.52 km against 6.54 km published. The province gives no climb: 178 m measured by ORMA (EU-DEM 25 m), owner rule of 2 Dec 2026 for missing figures; time the page’s own 2 h. Between 283 m and 425 m: good all winter. Photo: sunset over Monviso from the hills of the walk, Commons, 22 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alfiano Natta – Via Castello terrace – Strada Santo Stefano – cava di Alfiano – cava di Cardona – Cardona – Sant’Agata (Alfiano Natta, Monferrato Casalese)",
+      distance: 6.52,
+      elevation: 178,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Alfiano Natta, as the Provincia di Alessandria describes and draws it in its GPX (6.54 km, 2 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Piazza Vittorio Emanuele III in Alfiano Natta, known as the “Piazza del Gatto” after its fountain, where you can park.",
+        "sequence": "Take Via Montubaldo, pass the church and climb between the houses along Via Castello to a panoramic terrace with a fine view over the hills. At the end of the tarmac carry on along Strada Santo Stefano, climbing gently between two rock walls among broom and thyme; on the left you glimpse the pit of the old Alfiano quarry, abandoned about fifty years ago and now reclaimed by wild vegetation. Past the quarry keep climbing and turn left onto a hill with a meadow and a small vineyard, another fine viewpoint. Carry on along a lane through small woods of oak and ash among rock outcrops, following the waymarks towards the Cardona quarry. At a left-hand bend a view opens over the Monferrato hills; follow the easy gravel road past a small picnic area to the hamlet of Cardona. By the little church of Sant’Agata turn left and, past the last houses of Via Troglio, follow the country lane lined with three great hackberry trees (Celtis australis). Keep to the easy lane, which turns to tarmac again, keep right at a fork and you are soon back at the Piazza del Gatto.",
+        "switches": "Via Montubaldo past the church; up Via Castello to the terrace; Strada Santo Stefano between the rock walls past the Alfiano quarry; left onto the hill with the meadow and vineyard; on along the waymarked lane towards the Cardona quarry; the gravel road past the picnic area to Cardona; left at Sant’Agata, along Via Troglio and the lane with the hackberries; right at the fork back to the Piazza del Gatto.",
+        "sources": [
+          {
+            "label": "Provincia di Alessandria, Sentiero 737 I Colli Pietrosi (route description and GPX)",
+            "url": "https://int.provincia.alessandria.it/sentieri/index.php?whattodo=sentieri&file=singola&id=66",
+            "authority": "Provincia di Alessandria (Ufficio Sentieristica)",
+            "tag": "provincial trail office",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A winter sunset over Monviso and the Alps, seen from the hills of Alfiano Natta on the walk (Livio Avalle on Wikimedia Commons, CC BY-SA 4.0), 4 January 2013, 22 m from the line.",
+        route: "Official 6.54 km loop from Alfiano Natta (path 737, 2 h, Turistico), as the Provincia di Alessandria trail office publishes it with its GPX; the stored line follows the province’s own GPX on OSM ways. The climb is measured by ORMA.",
+        routeNumbers: "From the Piazza del Gatto in Alfiano Natta up Via Castello and Strada Santo Stefano past the Alfiano quarry, on towards the Cardona quarry to the hamlet of Cardona, left at Sant’Agata and back along the hackberry lane (path 737), as the Provincia di Alessandria describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.54 km loop, 2 h, Turistico (Provincia di Alessandria, path 737); the province gives no climb. 178 m up and down measured by ORMA (EU-DEM 25 m), between 283 m and 425 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provincia di Alessandria, Ufficio Sentieristica, “Sentiero 737 I Colli Pietrosi” (with GPX)",
+          "No dog rule found online for the Comune di Alfiano Natta (the commune lists no police or animal regulation), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC, ZPS and SIR layers, checked 2 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 49,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The old quarries of Alfiano and Cardona lie beside the walk: keep your dog close and stay on the track near their edges","Over a third of the walk is on quiet lanes and village streets in Alfiano Natta and Cardona: keep your dog close there"],
+      terrainType: "Gravel lanes, farm tracks and village streets",
+      shadeDescription: "Half in the open between rock walls, meadows and vineyards, half in the shade of small oak and ash woods.",
+      terrainDescription: "An easy loop on gravel lanes and farm tracks over the stony hills of Alfiano Natta, between rock walls with broom and thyme, past two old quarries reclaimed by wild vegetation, with wide views over the Monferrato hills, to the hamlet of Cardona and back along a lane lined with great hackberry trees.",
+      waterDescription: "The Fontana del Gatto on the start square; the page lists no other water. Bring water and a bowl for your dog.",
+      dogNotes: "No local rule found beyond the national one; keep your dog close near the quarry edges and in the villages.",
+      tips: "Start at the Piazza del Gatto in Alfiano Natta: 6.5 km and 2 h, as the province lists. Good all year; on clear winter evenings the hills look across to Monviso and the Alps.",
+      sourceLinks: [
+        { label: "Provincia di Alessandria: Sentiero 737 I Colli Pietrosi", url: "https://int.provincia.alessandria.it/sentieri/index.php?whattodo=sentieri&file=singola&id=66" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.049596, lng: 8.20631, label: "Piazza Vittorio Emanuele III in Alfiano Natta, the “Piazza del Gatto” with its fountain, the published start" },
+      desc: "An easy loop over the stony hills of Alfiano Natta, between rock walls with broom and thyme past two old quarries, to the hamlet of Cardona and back along a lane of great hackberry trees, with wide views over the Monferrato. About 6.5 km and 178 m of climb, 2 h."
     }
   };
 

@@ -4501,6 +4501,42 @@
         "highPoint": 984
       }
     },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "highPoint": 442,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 442
+      }
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "highPoint": 658,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 658
+      }
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "highPoint": 300,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 300
+      }
+    },
     "mori-nagia-grom": {
       "highPoint": 776,
       "snow": {
