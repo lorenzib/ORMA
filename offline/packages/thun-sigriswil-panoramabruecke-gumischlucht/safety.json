@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "thun-sigriswil-panoramabruecke-gumischlucht",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.1,
+    "ascentM": 98,
+    "highestPointM": 798,
+    "expectedDuration": "45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 52
+  },
+  "trailhead": {
+    "lat": 46.717166,
+    "lng": 7.711708,
+    "label": "Sigriswil, Dorf bus stop, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The suspension bridge has a see-through metal deck high above the gorge and sways a little: some dogs find it frightening, so keep yours on a short lead and turn back by the gorge path if it will not cross.",
+    "Crossing the bridge costs CHF 8 for adults (free under 16), paid to a ranger on site; the gorge path is free.",
+    "The gorge path is narrow and steep in places, slippery when wet or icy: take it slowly with your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sigriswil suspension bridge and Gummi gorge": "Ponte panoramico di Sigriswil e gola di Gumi",
+    "Sigriswil, Dorf bus stop, the published start": "Sigriswil, fermata dell’autobus Dorf, la partenza ufficiale",
+    "The suspension bridge has a see-through metal deck high above the gorge and sways a little: some dogs find it frightening, so keep yours on a short lead and turn back by the gorge path if it will not cross.": "Il ponte sospeso ha un piano in metallo traforato alto sopra la gola e oscilla un po’: alcuni cani hanno paura, quindi tieni il tuo al guinzaglio corto e, se non vuole attraversare, torna per il sentiero della gola.",
+    "Crossing the bridge costs CHF 8 for adults (free under 16), paid to a ranger on site; the gorge path is free.": "L’attraversamento del ponte costa 8 franchi per gli adulti (gratis sotto i 16 anni), da pagare al ranger sul posto; il sentiero della gola è gratuito.",
+    "The gorge path is narrow and steep in places, slippery when wet or icy: take it slowly with your dog close.": "Il sentiero della gola è stretto e a tratti ripido, scivoloso se bagnato o ghiacciato: procedi piano con il cane vicino."
+  }
+}
