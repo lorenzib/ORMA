@@ -84935,6 +84935,73 @@
       ],
       startPoint: { lat: 45.86563, lng: 10.806843, label: "The car park by the sports field in Biacesa, the published start" },
       desc: "A steep there-and-back walk from Biacesa in the Valle di Ledro up an old farm road to the little chapel of San Giovanni and the Bivacco Arcioni, with a view down on the village and across to Cima Capi. 4.7 km, about 2 h 30."
+    },
+    'roero-sentiero-del-gioco': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont batch 13 (Langhe and Roero: Visit LMR)).
+      // Visit LMR, the Langhe Monferrato Roero tourism board, on its own website: “Il Sentiero del Gioco – Santo Stefano Roero”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Santo Stefano Roero (no police or animal regulation found online: national rule). No park, reserve or Natura 2000 site on the line (Regione Piemonte WFS). Roads: 70 m on the SP110 (tertiary) at the start, under 300 m; 32% quiet lanes, the rest track and path. OSM sac_scale: hiking or untagged only. A loop on the board’s own GPX, 0% walked twice; line 5.14 km against 5.2 km published. The board gives no climb or time: both measured by ORMA (EU-DEM 25 m: 149 m up, DIN 33466 about 1 h 40). Between 255 m and 385 m: good all winter (“inverno poco nevosi”). Photo: the Rocche seen from Piazza Maiolo, where the walk starts, Commons, 24 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Piazza Maiolo – Bricco Bissoca – belvedere sulle Rocche – Sacro Monte dei Piloni – Borgata Sant’Antonio (Santo Stefano Roero, Roero)",
+      distance: 5.14,
+      elevation: 149,
+      hours: '1.68',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Santo Stefano Roero, as Visit LMR describes and draws it in its GPX (about 5.2 km). The board gives no climb or time: 149 m up and about 1 h 40 are measured by ORMA (EU-DEM 25 m, DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Piazza Maiolo in Santo Stefano Roero, where you can park, with information panels and a fountain, looking straight out over the Rocche. The trail is signed and meant to be walked in one direction: follow the signs “Sentiero del Gioco”.",
+        "sequence": "Walk past the village hall and along a short stretch of the provincial road to the picnic area. Opposite it, take the small tarmac lane on the right, uphill (white and red sign “Santuario dei Piloni” and “Sentiero del Gioco”); the panels along the way are about the games of the past. Climb steadily to the Bricco Bissoca, the highest point, with an old round water tower, then start down to a fork and keep right (signs), still downhill. At the next fork go straight on up a short climb to a viewpoint over the Rocche, edged by a wooden handrail. Down again, then up to the chapels of the Sacro Monte dei Piloni on a panoramic knoll (fountain). A descent into the heart of the Rocche and a gradual climb back through the vineyards of Borgata Sant’Antonio close the loop in Piazza Maiolo.",
+        "switches": "Along the provincial road to the picnic area, then right up the tarmac lane; up to the water tower on the Bricco Bissoca; down and right at the fork; straight on at the next fork to the railed viewpoint over the Rocche; up to the Sacro Monte dei Piloni; down into the Rocche and up through Borgata Sant’Antonio to Piazza Maiolo.",
+        "sources": [
+          {
+            "label": "Visit LMR, Il Sentiero del Gioco – Santo Stefano Roero (route description and GPX, visitlmr.it)",
+            "url": "https://www.visitlmr.it/it/itinerari/outdoor-e-natura/trekking/roero/il-sentiero-del-gioco-santo-stefano-roero",
+            "authority": "Ente Turismo Langhe Monferrato Roero",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rocche del Roero seen from Santo Stefano Roero, where the walk starts (Virginia Scarsi on Wikimedia Commons, CC BY-SA 3.0), January 2010 or earlier (Panoramio upload), 24 m from the line.",
+        route: "Official Sentiero del Gioco, a signed loop of about 5.2 km from Santo Stefano Roero over the Rocche del Roero, as Visit LMR publishes it with its GPX; the stored line follows the board’s own GPX on OSM ways.",
+        routeNumbers: "From Piazza Maiolo up to the Bricco Bissoca, to the viewpoint over the Rocche and the Sacro Monte dei Piloni, down into the Rocche and back through Borgata Sant’Antonio, on the signed Sentiero del Gioco, as Visit LMR describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop of about 5.2 km (Visit LMR); the board gives no climb or time. Measured by ORMA on the line: 5.14 km, 149 m up and down, about 1 h 40, between 255 m and 385 m (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit LMR, “Il Sentiero del Gioco – Santo Stefano Roero” (visitlmr.it, with GPX)",
+          "No dog rule found online for the Comune di Santo Stefano Roero, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC, ZPS and SIR layers, checked 2 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The trail runs along the edge of the Rocche, deep sandstone gullies with sheer drops: keep your dog close at the viewpoints and on the descent into the Rocche","The walk starts with a short stretch on the provincial road and climbs a quiet tarmac lane: keep your dog on a lead there"],
+      terrainType: "Woodland paths, farm tracks and short quiet lanes",
+      shadeDescription: "About half in the shade of the chestnut and acacia woods of the Rocche; open on the Bricco Bissoca, at the Sacro Monte and in the vineyards.",
+      terrainDescription: "A short signed loop in the Roero hills from the village square of Santo Stefano Roero, up to the Bricco Bissoca and along the edge of the Rocche, the deep sandstone gullies of the Roero, to the chapels of the Sacro Monte dei Piloni, then down into the woods of the Rocche and back up through the vineyards, with panels about the games of the past along the way.",
+      waterDescription: "Fountains in Piazza Maiolo at the start and at the Sacro Monte dei Piloni, halfway round.",
+      dogNotes: "Keep your dog close along the edge of the Rocche and on the lane and road at the start.",
+      tips: "Start in Piazza Maiolo in Santo Stefano Roero and follow the signs in the marked direction: about 5 km and 1 h 40. Good all year, as the board says, outside snowy spells.",
+      sourceLinks: [
+        { label: "Visit LMR: Il Sentiero del Gioco – Santo Stefano Roero", url: "https://www.visitlmr.it/it/itinerari/outdoor-e-natura/trekking/roero/il-sentiero-del-gioco-santo-stefano-roero" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.790078, lng: 7.938826, label: "Piazza Maiolo in Santo Stefano Roero, the published start" },
+      desc: "A short signed loop from Santo Stefano Roero in the Roero hills, up to the water tower on the Bricco Bissoca, along the edge of the Rocche del Roero to a railed viewpoint and the chapels of the Sacro Monte dei Piloni, then down into the Rocche and back through the vineyards. About 5 km and 149 m of climb, 1 h 40."
     }
   };
 

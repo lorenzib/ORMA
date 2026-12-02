@@ -506,6 +506,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "rendena-giro-del-belvedere-giustino": "Giro del Belvedere",
   "riva-bastione-santa-maria-maddalena": "Bastione, Santa Maria Maddalena e Foci di San Giacomo",
   "riva-monte-brione-forti": "I forti del Monte Brione sopra Riva del Garda",
+  "roero-sentiero-del-gioco": "Sentiero del Gioco, Santo Stefano Roero",
   "rovereto-camminando-nella-pace": "Camminando nella Pace, da Castel Dante alla Campana dei Caduti",
   "santa-maddalena": "Rundweg St. Magdalena",
   "savoie-areches-beaufort-croix-du-berger-et-lac-des-fees": "Croix du Berger dal Lac des Fées",

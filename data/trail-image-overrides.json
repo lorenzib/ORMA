@@ -8477,6 +8477,23 @@
       }
     },
     {
+      "id": "roero-sentiero-del-gioco",
+      "approvedReviewId": "commons-roero-sentiero-del-gioco-on-route",
+      "approvedAt": "2026-12-02T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/roero-sentiero-del-gioco.jpg",
+        "heroImage": "images/trails/roero-sentiero-del-gioco.jpg",
+        "imageAlt": "Steep wooded hills cut by pale sandstone gullies, a ruined tower on the highest wooded top and snowy Alps faint on the horizon, with tall grass in the foreground",
+        "imageCredit": "The Rocche del Roero seen from Santo Stefano Roero, where the walk starts",
+        "imageCreditText": "The Rocche del Roero seen from Santo Stefano Roero, where the walk starts by Virginia Scarsi",
+        "imageCreator": "Virginia Scarsi",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Le_rocche_di_Santo_Stefano_Roero_(The_Rocche_of_Santo_Stefano_Roero)_-_panoramio_-_Virginia_Scarsi.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "rovereto-camminando-nella-pace",
       "approvedReviewId": "mapillary-rovereto-camminando-nella-pace-on-route",
       "approvedAt": "2026-11-30T14:00:00.000Z",

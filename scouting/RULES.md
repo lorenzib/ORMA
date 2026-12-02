@@ -12,6 +12,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - Liguria has its region since lorenzib/ORMA#1651 (28 Nov). Add a locality row when a walk reaches a new valley.
   - Riviera walks that start on the coast and climb the coastal hills (Portofino, Palmaria, Cinque Terre and Levanto, Finale, Chiavari, Celle Ligure, Deiva Marina) are in scope (owner, 1 Dec 2026: "Yes, coastal hills too"). All the usual rules apply: check the park and commune dog rules (summer beach bans are not walk bans), and the roads rule in the coastal villages.
   - The Monferrato hills (Sacro Monte di Crea and the like) are in scope like the Piedmont foothills (owner, 1 Dec 2026).
+  - The Langhe and Roero wine hills are in scope like the Monferrato (owner, 2 Dec 2026): official lines and the usual checks; Gran Traversata delle Langhe (GTL) and Bar-to-Bar stages are walked there and back like other multi-day stages.
 - **Sources:** official tourist boards, parks and public bodies only. On Outdooractive, the "Responsible for this content" publisher must be one of these.
   - Private users don't count.
   - Neither do CAI sections, unless the owner adds them. Added so far: CAI Sampierdarena (Genoa) on Outdooractive (owner, 28 Nov 2026).

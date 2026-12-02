@@ -470,6 +470,7 @@
     ['Chiusa di Pesio', 44.3230, 7.6730, 'Valle Pesio', 'piedmont', 'cuneo'],
     ['Certosa di Pesio', 44.2730, 7.6750, 'Valle Pesio', 'piedmont', 'cuneo'],
     ['Garessio', 44.2040, 8.0150, 'Val Tanaro', 'piedmont', 'cuneo'],
+    ['Santo Stefano Roero', 44.7901, 7.9388, 'Roero', 'piedmont', 'cuneo'],
     // Veneto outside the Belluno Dolomites: the Vicenza prealps (Pasubio,
     // Piccole Dolomiti, Val Leogra, Val Posina, Novegno). Belluno stays in the
     // Dolomites region.

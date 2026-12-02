@@ -8027,6 +8027,18 @@
         }
       }
     },
+    "roero-sentiero-del-gioco": {
+      "highPoint": 387,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 387
+      }
+    },
     "rovereto-camminando-nella-pace": {
       "highPoint": 362,
       "snow": {
