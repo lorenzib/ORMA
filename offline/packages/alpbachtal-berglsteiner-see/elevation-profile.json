@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpbachtal-berglsteiner-see",
+  "distanceKm": 4.2,
+  "ascentM": 155,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 596
+    },
+    {
+      "km": 0.3,
+      "elev": 646
+    },
+    {
+      "km": 0.6,
+      "elev": 682
+    },
+    {
+      "km": 1,
+      "elev": 706
+    },
+    {
+      "km": 1.3,
+      "elev": 753
+    },
+    {
+      "km": 1.6,
+      "elev": 762
+    },
+    {
+      "km": 1.9,
+      "elev": 722
+    },
+    {
+      "km": 2.2,
+      "elev": 761
+    },
+    {
+      "km": 2.6,
+      "elev": 743
+    },
+    {
+      "km": 2.9,
+      "elev": 729
+    },
+    {
+      "km": 3.2,
+      "elev": 706
+    },
+    {
+      "km": 3.5,
+      "elev": 682
+    },
+    {
+      "km": 3.8,
+      "elev": 646
+    },
+    {
+      "km": 4.1,
+      "elev": 653
+    },
+    {
+      "km": 4.2,
+      "elev": 596
+    }
+  ]
+}

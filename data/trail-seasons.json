@@ -96,6 +96,30 @@
         }
       }
     },
+    "alpbachtal-berglsteiner-see": {
+      "highPoint": 762,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 762
+      }
+    },
+    "alpbachtal-reintalersee-kramsach": {
+      "highPoint": 597,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 597
+      }
+    },
     "alpe-siusi": {
       "highPoint": 1950,
       "snow": {
@@ -4501,6 +4525,18 @@
         "highPoint": 984
       }
     },
+    "monterovere-rio-torto": {
+      "highPoint": 1255,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1255
+      }
+    },
     "mori-nagia-grom": {
       "highPoint": 776,
       "snow": {
@@ -7377,6 +7413,18 @@
         "highPoint": 832
       }
     },
+    "passo-sommo-forte-sommo-alto": {
+      "highPoint": 1581,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1581
+      }
+    },
     "piancavallo": {
       "highPoint": 1358,
       "snow": {
@@ -8107,6 +8155,30 @@
         }
       ]
     },
+    "seefeld-rundwanderung-gleirschhoehe": {
+      "highPoint": 1094,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1094
+      }
+    },
+    "seefeld-rundwanderung-um-den-weidachsee": {
+      "highPoint": 1170,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1170
+      }
+    },
     "seefeld-wanderung-zur-haemmermoosalm": {
       "highPoint": 1406,
       "snow": {
@@ -8409,6 +8481,104 @@
         ],
         "likelihood": "occasional",
         "highPoint": 654
+      }
+    },
+    "surselva-brigels-la-cuorta": {
+      "highPoint": 1275,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1275
+      }
+    },
+    "surselva-brigels-lake-loop": {
+      "highPoint": 1297,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1297
+      }
+    },
+    "surselva-brigels-naul": {
+      "highPoint": 1368,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1368
+      }
+    },
+    "surselva-brigels-plaun-da-plaids": {
+      "highPoint": 1559,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1559
+      }
+    },
+    "surselva-brigels-survitg": {
+      "highPoint": 1517,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1517
+      }
+    },
+    "surselva-obersaxen-meierhof-pifal": {
+      "highPoint": 1430,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1430
+      }
+    },
+    "surselva-valendas-alix": {
+      "highPoint": 830,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 830
+      }
+    },
+    "surselva-vella-triel": {
+      "highPoint": 1617,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1617
       }
     },
     "talucco-ecomuseo-carbonaie": {
@@ -9307,6 +9477,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1431
+      }
+    },
+    "val-genova-nardis-lares": {
+      "highPoint": 1133,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1133
       }
     },
     "val-tanaro-monte-galero": {

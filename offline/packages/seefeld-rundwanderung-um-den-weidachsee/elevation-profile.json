@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-rundwanderung-um-den-weidachsee",
+  "distanceKm": 3.8,
+  "ascentM": 40,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1115
+    },
+    {
+      "km": 0.3,
+      "elev": 1113
+    },
+    {
+      "km": 0.6,
+      "elev": 1118
+    },
+    {
+      "km": 0.9,
+      "elev": 1128
+    },
+    {
+      "km": 1.2,
+      "elev": 1139
+    },
+    {
+      "km": 1.5,
+      "elev": 1157
+    },
+    {
+      "km": 1.7,
+      "elev": 1170
+    },
+    {
+      "km": 2,
+      "elev": 1167
+    },
+    {
+      "km": 2.3,
+      "elev": 1155
+    },
+    {
+      "km": 2.7,
+      "elev": 1117
+    },
+    {
+      "km": 2.9,
+      "elev": 1119
+    },
+    {
+      "km": 3.2,
+      "elev": 1118
+    },
+    {
+      "km": 3.5,
+      "elev": 1113
+    },
+    {
+      "km": 3.8,
+      "elev": 1115
+    }
+  ]
+}
