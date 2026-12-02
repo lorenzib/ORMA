@@ -197,7 +197,12 @@ describe('shared navigation hardening', () => {
     const links = isolated.document.querySelector('.topnav .links');
     expect(links.querySelector('.nav-explore')).toBeNull();
     expect([...links.querySelectorAll(':scope > a')].map(a => a.textContent))
-      .toEqual(['Trails','Collections','Dog safety','My walks']);
+      .toEqual(['Trails','Collections','Dog safety','Saved','My walks']);
+
+    // Record a walk and Draw a route are reachable from the menu, and log
+    // out goes through the one dialog on the Account page.
+    expect([...isolated.document.querySelectorAll('.nav-dogmenu a')].map(a => a.getAttribute('href')))
+      .toEqual(expect.arrayContaining(['walk.html', 'route-planner.html']));
 
     // Saved, Downloaded and Recently viewed are this dog's things, under the
     // dog pill. Saved was built but never appended for a fortnight.
