@@ -4895,20 +4895,18 @@
         "url": "https://www.la-norma.fr/en/equipement/les-escaliers-walking-trail-la-norma/"
       },
       "curated": true,
-      // Seal withdrawn 29 October 2026 by the owner's decision: a Verified walk must show directions on its page.
-      // The research below stands; the walk reads Reviewed until sourced directions are written and shown.
-      "tier": "under-review",
-      "sealWithdrawn": { "on": "2026-10-29", "reason": "no-directions-on-page" },
+      // Seal restored 2 December 2026: sourced directions written from the Haute Maurienne Vanoise route sheet “Circuit des Escaliers” (start at the Base de loisirs, chemin des Tufs; its map names Le Périmètre, Piste de la forêt and La Pyramide, signposted on the line in that order).
+      "tier": "route-audited",
       "reviewedAt": "2026-10-23",
       "reviewedBy": "ORMA route audit",
       "routeAudit": {
         "photo": "Commons, phase3 (Panoramio), CC BY 3.0, the Avenières pond at the start and finish, 49 m from the line (replaces a village photo 1.1 km away).",
         "route": "Line rebuilt on OSM ways along the official GPX: 2.93 km, closed; official 3.1 km; every GPX point within 21 m of the line.",
-        "routeNumbers": "No number of its own: mixed PR and GR waymarking, as the official page states; no switch is named.",
+        "routeNumbers": "Start at the Base de loisirs des Avenières (chemin des Tufs, La Norma) by the pond and follow the signposts up through the forest to Le Périmètre, then on to Piste de la forêt and La Pyramide, and from there back down to the Base de loisirs; no number of its own, mixed PR and GR waymarking.",
         "mapPoints": "Start at the Avenières leisure base named by the official page; taps and springs traced to OSM along the new line.",
         "elevation": "Official 180 m of climb; profile recomputed for the new line."
       },
-      "graduation": { "status": "in-progress", "required": [
+      "graduation": { "status": "verified", "required": [
           "photo",
           "route",
           "routeNumbers",
@@ -4920,7 +4918,7 @@
           "livestock",
           "surfaceHazards",
           "access"
-        ], "completed": ["photo", "route", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"], "blockers": { "routeNumbers": "The page shows no directions a walker can follow: no trail numbers and no landmark turns, only \"No verified numbered sequence is currently recorded\". Write sourced directions (start, path numbers or named turns, where to turn) and show them on the page." } },
+        ], "completed": ["photo", "route", "routeNumbers", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"], "blockers": {} },
       "verified": {
         "categories": [
           "water",
@@ -4972,23 +4970,21 @@
       "routeNumberSource": {
         "provider": "Valloire Tourisme (Apidae)",
         "name": "Le sentier écosylve de Valloire",
-        "url": "https://www.valloire.net/sit/le-sentier-ecosylve-de-valloire-5841280/"
+        "url": "https://www.cirkwi.com/en/circuit/381158-the-valloire-ecosylve-trail"
       },
       "curated": true,
-      // Seal withdrawn 29 October 2026 by the owner's decision: a Verified walk must show directions on its page.
-      // The research below stands; the walk reads Reviewed until sourced directions are written and shown.
-      "tier": "under-review",
-      "sealWithdrawn": { "on": "2026-10-29", "reason": "no-directions-on-page" },
+      // Seal restored 2 December 2026: sourced directions written from the Office de Tourisme de Valloire’s step-by-step text (published on Cirkwi under its name; its own valloire.net page now returns 404).
+      "tier": "route-audited",
       "reviewedAt": "2026-10-23",
       "reviewedBy": "ORMA route audit",
       "routeAudit": {
         "photo": "Commons, Florian Pépellin, CC BY-SA 3.0, the lower Valloirette valley, 6 m from the line.",
         "route": "Published line 3.91 km; official GPX 3.79 km, every GPX point within 10 m of the line. The page's 6.96 km is a longer version from the campsite, stated in the text.",
-        "routeNumbers": "No number: the ONF eco-forestry trail, waymarked with its own panels and arrows; the official text names no switch.",
+        "routeNumbers": "Start at La Borgé in Valloire and walk through the village and along the Route des Villards past the tennis courts and the Sainte-Thècle campsite, towards the hamlet of Poingt-Ravier; take the Ecosylve path on the left, a signposted trail with panels on the local flora, up through the forest to Poingt-Ravier (picnic tables, view over Valloire), then back down to La Borgé.",
         "mapPoints": "Start at La Borgé on the line; taps traced to OSM.",
         "elevation": "305 m of climb on the line; the page's 387 m is for the longer version."
       },
-      "graduation": { "status": "in-progress", "required": [
+      "graduation": { "status": "verified", "required": [
           "photo",
           "route",
           "routeNumbers",
@@ -5000,7 +4996,7 @@
           "livestock",
           "surfaceHazards",
           "access"
-        ], "completed": ["photo", "route", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"], "blockers": { "routeNumbers": "The page shows no directions a walker can follow: no trail numbers and no landmark turns, only \"No verified numbered sequence is currently recorded\". Write sourced directions (start, path numbers or named turns, where to turn) and show them on the page." } },
+        ], "completed": ["photo", "route", "routeNumbers", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"], "blockers": {} },
       "verified": {
         "categories": [
           "water",
@@ -8383,20 +8379,18 @@
         "url": "https://hautesavoiemontblanc-tourisme.com/offres/ombres-sur-lalpage-parcours-de-decouverte-lullin-fr-5867320/"
       },
       "curated": true,
-      // Seal withdrawn 29 October 2026 by the owner's decision: a Verified walk must show directions on its page.
-      // The research below stands; the walk reads Reviewed until sourced directions are written and shown.
-      "tier": "under-review",
-      "sealWithdrawn": { "on": "2026-10-29", "reason": "no-directions-on-page" },
+      // Seal restored 2 December 2026: sourced directions written from the Haute-Savoie Mont-Blanc tourism pages for the trail (summer start at the Très-le-Mont car park at the end of the road; played out on the Très-le-Mont alpage and at the summit of Mont Forchat), under the owner’s rule of 6 November 2026 (start, signed name and places passed).
+      "tier": "route-audited",
       "reviewedAt": "2026-10-23",
       "reviewedBy": "ORMA route audit",
       "routeAudit": {
         "photo": "Flickr, Guilhem Vellut, CC BY 2.0, a grass track across the Très-le-Mont alpage, 3 m from the line (replaces a photo of the Mont Forchat ridge).",
         "route": "Line rebuilt on OSM ways along the official GPX: 5.28 km, closed; official 5.0 km (GPX 5.43 km); 96% of GPX points within 25 m.",
-        "routeNumbers": "No number: red numbered markers 1 to 10 along the discovery trail; the official text names no switch.",
+        "routeNumbers": "Start at the Très-le-Mont car park at the end of the road above Lullin and follow the Ombres sur l’Alpage discovery trail up to the summit of Mont Forchat, then back down across the Très-le-Mont alpage to the car park.",
         "mapPoints": "Start at the official summer car park (Apidae point); no tap on the line.",
         "elevation": "Official 250 m of climb; profile recomputed for the new line."
       },
-      "graduation": { "status": "in-progress", "required": [
+      "graduation": { "status": "verified", "required": [
           "photo",
           "route",
           "routeNumbers",
@@ -8408,7 +8402,7 @@
           "livestock",
           "surfaceHazards",
           "access"
-        ], "completed": ["photo", "route", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"], "blockers": { "routeNumbers": "The page shows no directions a walker can follow: no trail numbers and no landmark turns, only \"No verified numbered sequence is currently recorded\". Write sourced directions (start, path numbers or named turns, where to turn) and show them on the page." } },
+        ], "completed": ["photo", "route", "routeNumbers", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"], "blockers": {} },
       "verified": {
         "categories": [
           "water",
@@ -40658,20 +40652,18 @@
       "desc": "The nature discovery trail on the Plateau des Glières, a very easy waymarked loop with twelve information panels across the high meadows, wetland and forest of the plateau, from the col des Glières car park past the Mémoire du Maquis. The tourist office gives 4 km, 2 hours 30 and 100 m of climb, at about 1,400 m.\n\nDogs must be kept on a lead: the plateau's brochure asks it because herds and working dogs graze the alpages in summer, and the plateau is a Natura 2000 site whose charter asks the same.",
       "tips": "Keep your dog on a lead throughout: cattle and their working dogs graze the plateau in summer, and the Département's alpage notices ask walkers to respect the herds. There is no drinking water on the loop, so bring some; there is a restaurant near the car park. Part of the loop follows a gravel farm track where vehicles may pass. The meadows are open, but about 40% of the walk is in the forest.",
       "curated": true,
-      // Seal withdrawn 29 October 2026 by the owner's decision: a Verified walk must show directions on its page.
-      // The research below stands; the walk reads Reviewed until sourced directions are written and shown.
-      "tier": "under-review",
-      "sealWithdrawn": { "on": "2026-10-29", "reason": "no-directions-on-page" },
+      // Seal restored 2 December 2026: sourced directions written from the Office de Tourisme du Lac d’Annecy’s page (the monument, the forest path and the track with the maquis history panels), in the direction the stored line runs.
+      "tier": "route-audited",
       "reviewedAt": "2026-10-24",
       "reviewedBy": "ORMA route audit",
       "routeAudit": {
         "photo": "Commons, Ylliab Photo, CC BY 2.0 (cropped): sunrise over the plateau meadows with a chalet and mist, 85 m from the line (replaces a plateau view 1.8 km away).",
         "route": "Line rebuilt on OSM ways along the official GPX: 3.9 km against the GPX's 3.92 km and the page's 4 km. The old line had a 480 m gap.",
-        "routeNumbers": "Waymarked nature trail with twelve panels (yellow waymarks), as the tourist office states.",
+        "routeNumbers": "Start at the col des Glières car park and walk past the historic monument of the Plateau des Glières (the national monument to the Resistance) into the forest on a winding path, then come back along the wide stony track lined with panels on the history of the maquis to the car park. No path number: yellow waymarks.",
         "mapPoints": "Start at the col des Glières car park, the official start; no drinking water on the loop.",
         "elevation": "Official 100 m of climb and 2h30."
       },
-      "graduation": { "status": "in-progress", "required": [
+      "graduation": { "status": "verified", "required": [
           "photo",
           "route",
           "routeNumbers",
@@ -40683,7 +40675,7 @@
           "livestock",
           "surfaceHazards",
           "access"
-        ], "completed": ["photo", "route", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"], "blockers": { "routeNumbers": "The page shows no directions a walker can follow: no trail numbers and no landmark turns, only \"No verified numbered sequence is currently recorded\". Write sourced directions (start, path numbers or named turns, where to turn) and show them on the page." } },
+        ], "completed": ["photo", "route", "routeNumbers", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"], "blockers": {} },
       "verified": {
         "categories": [
           "water",
@@ -54613,8 +54605,7 @@
       desc: 'A very short loop from Pian della Sega through beech forest to the Fontanon di Goriuda, a waterfall where a karst spring of Monte Canin bursts from the rock, and back beside the stream. PromoTurismoFVG lists 0.6 km and 50 m of ascent.'
     },
     'fvg-col-dei-piais': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 2.60 (418 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 2 December 2026: the drawn line went out and straight back at km 2.60 (418 m). That is the climb from the saddle to the summit chapel of San Gualberto and back, which PromoTurismoFVG’s own line makes and its directions describe (“back to the saddle”), so it is declared a side trip. The walk back into Claut from San Rocco is the way you came, so the walk is a lollipop; it passes the board-walk bar.
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 2).
       // PromoTurismoFVG’s walk “Col dei Piais” (its verified Outdooractive account, author PromoTurismoFVG Montagna). The line is drawn
       // on 41 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -54624,10 +54615,11 @@
       distance: 4.9,
       elevation: 285,
       hours: '1.85',
-      routeShape: 'loop',
-      routeShapeNote: 'A loop from the Conca Verde in Claut past the chapel of San Rocco and up path 385 to the summit chapel of San Gualberto on the Col dei Piais, and back down the other branch of path 385 to the village.',
+      routeShape: 'lollipop',
+      routeShapeNote: 'From the Conca Verde in Claut to the chapel of San Rocco, round path 385 over the summit chapel of San Gualberto on the Col dei Piais, and from San Rocco back the way you came.',
+      sideTrips: [{ km: 2.6, note: 'Up from the saddle to the summit chapel of San Gualberto and back to the saddle, as the directions say; PromoTurismoFVG’s own line turns at the summit.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -54637,7 +54629,7 @@
         mapPoints: 'Start at Conca Verde, Claut, the board’s start; drinking water none mapped.',
         elevation: 'Official 4.9 km, 285 m up and 284 m down, 1 h 50 min, highest point 873 m, lowest 592 m (PromoTurismoFVG, author PromoTurismoFVG Montagna).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 2.60 (418 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -54676,8 +54668,7 @@
       desc: 'A short loop from Claut up the wooded Col dei Piais to the little chapel of San Gualberto, with views over the village and the Friulian Dolomites. PromoTurismoFVG lists 4.9 km and 285 m of ascent.'
     },
     'fvg-raunis-cascate-belepeit': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 0.72 (251 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 2 December 2026: the drawn line went out and straight back at km 0.72 (251 m). That is the detour from the fork to the hamlet of Raunis and back, which PromoTurismoFVG’s own line makes and its directions describe (“back to the fork”), so it is declared a side trip; the walk passes the board-walk bar.
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 2).
       // PromoTurismoFVG’s walk “Borgo Raunis e le cascate del rio Belepeit” (its verified Outdooractive account, author Parco Naturale Prealpi Giulie). The line is drawn
       // on 36 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -54689,8 +54680,9 @@
       hours: '3',
       routeShape: 'loop',
       routeShapeNote: 'A loop from Chiusaforte town hall up through the woods to the hamlet of Raunis, along the slope on path CAI 425 to the waterfalls of the Belepeit stream, steeply down to the village and back along the Alpe Adria cycle path.',
+      sideTrips: [{ km: 0.72, note: 'Right at the fork to the hamlet of Raunis and back to the fork, as the directions say; PromoTurismoFVG’s own line turns at Raunis.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -54700,7 +54692,7 @@
         mapPoints: 'Start at Chiusaforte town hall, the board’s start; drinking water none mapped.',
         elevation: 'Official 5.8 km, 333 m up and 333 m down, 3 h, highest point 601 m, lowest 377 m (PromoTurismoFVG, author Parco Naturale Prealpi Giulie).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 0.72 (251 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -54736,8 +54728,7 @@
       desc: 'A loop from Chiusaforte through the woods to the hamlet of Raunis and the waterfalls of the Belepeit stream, back down to the village and along the Alpe Adria cycle path. PromoTurismoFVG lists 5.8 km and 333 m of ascent.'
     },
     'fvg-venzone-anello-delle-chiesette': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): its written directions do not say where to start and which way to go.
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 2 December 2026: the directions now say where to start (Piazza del Municipio) and which way to go, from the park’s own turn-by-turn description on PromoTurismoFVG’s Outdooractive tour.
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 2).
       // PromoTurismoFVG’s walk “Sentiero Natura - Anello delle chiesette di Venzone” (its verified Outdooractive account, author Parco Naturale Prealpi Giulie). The line is drawn
       // on 26 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -54750,17 +54741,17 @@
       routeShape: 'loop',
       routeShapeNote: 'A short loop from the walled town of Venzone out through Porta San Genesio, up a path among hazels and dry-stone walls past a shrine to Saint Anthony, and down across a meadow to the small churches of Santa Caterina and Saints James and Anna, back into the town.',
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'A small stone church in a meadow outside Venzone, on the loop, in August 2020 (Sirleonidas, CC BY-SA 4.0), 3 m from the line.',
         route: 'Official loop 2.6 km from Historic centre of Venzone, as PromoTurismoFVG publishes it; the stored line is drawn on 26 OSM ways along the published line, 2.5 km, with 99% of the published line within 25 m of it.',
-        routeNumbers: 'No route number given: through the streets of Venzone to Porta San Genesio, the pedestrian east gate in the medieval walls; across the moat and up via Santa Caterina, then left on a gentle path up the slope between dry-stone walls to the shrine of Saint Anthony; on along the level under hazels, then right on a path gently down (leaving the straight track into the Val Venzonassa), across a wide meadow to the church of Santa Caterina (15th century, rebuilt after the 1976 earthquake) and on to the church of Saints James and Anna, and back into the town.',
+        routeNumbers: 'No route number given. Start in Piazza del Municipio in Venzone and head east through the streets to Porta San Genesio, the pedestrian east gate in the walls; across the moat and up via Santa Caterina, then leave the tarred road left on a path that climbs between dry-stone walls to the small shrine of Saint Anthony; on along the level under hazels, then right on a path gently down (leaving the straight track into the Val Venzonassa) across a wide meadow to the church of Santa Caterina; behind it a path leads down to the church of Saints James and Anna. Turn right on via Cjampiscjel, right again on via degli Alpini, and back into Venzone through the south gate along via Gemona and via Roma.',
         mapPoints: 'Start at Historic centre of Venzone, the board’s start; drinking water none mapped.',
         elevation: 'Official 2.6 km, 99 m up and 99 m down, 1 h, highest point 319 m, lowest 229 m (PromoTurismoFVG, author Parco Naturale Prealpi Giulie).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { routeNumbers: 'The written directions do not say where to start and which way to go.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -56205,8 +56196,7 @@
       desc: 'A loop at the head of the Virgental from Ströden up the glacier-fed Isel to the Umbal Falls, with viewing platforms above the gorge and by the water. The board lists 6 km and 257 m of ascent.'
     },
     'osttirol-kulturweg-koednitz': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 0.27 (66 m), km 0.47 (95 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 2 December 2026: the drawn line went out and straight back at km 0.27 (66 m) and km 0.47 (95 m), to the Glocknerhaus and to the parish church of St Rupert, two of the sights the culture walk is made of; the tourist board’s own line turns at both, so they are declared side trips. The walk passes the board-walk bar.
       // Hand audit: 28 October 2026, verified on arrival (new-trail East Tyrol batch 1, the first Austrian walks).
       // The Osttirol tourist board’s walk “Kulturweg Ködnitz”, drawn on 17 OSM ways along the GPX it publishes
       // (data/board-line-routes.geojson). Commune: Kals am Großglockner. Dog rules: ORMA’s Austrian standard
@@ -56217,8 +56207,9 @@
       hours: '1',
       routeShape: 'loop',
       routeShapeNote: 'A short heritage loop round Ködnitz, the centre of Kals: the Gothic parish church of St Rupert inside its fortified cemetery wall with the Glockner memorial, the late-Gothic rectory of 1481, the Glocknerhaus and the new village and culture halls.',
+      sideTrips: [{ km: 0.27, note: 'To the door of the Glocknerhaus and back, one of the walk’s sights; the board’s own line turns there.' }, { km: 0.47, note: 'Up to the parish church of St Rupert and back, one of the walk’s sights; the board’s own line turns there.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -56228,7 +56219,7 @@
         mapPoints: 'Start at the board’s start; no drinking fountain is mapped on the line; places to eat and drink from OSM listed below.',
         elevation: 'Official 1.7 km, 34 m up and 33 m down, 1 h (Osttirol tourist board); our line runs 1,308–1,360 m and measures 1.8 km.'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 0.27 (66 m), km 0.47 (95 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -57267,8 +57258,7 @@
       desc: 'A walk in the Prealpi Giulie nature park from Malga Coot through woods and pastures at the foot of Monte Canin to Casera Canin, a balcony over the Val Resia. PromoTurismoFVG lists 7.9 km and 401 m of ascent.'
     },
     'fvg-anello-malga-confin-ungarina': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 1.59 (125 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 2 December 2026: the drawn line went out and straight back at km 1.59 (125 m). That is the last stretch to Malga Ungarina, one of the two malghe the walk is named for, and back, which PromoTurismoFVG’s own line makes, so it is declared a side trip; the walk passes the board-walk bar.
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 3).
       // PromoTurismoFVG’s walk “L'anello di malga Confin e malga Ungarina” (its verified Outdooractive account, author Parco Naturale Prealpi Giulie). The line is drawn
       // on 7 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -57280,8 +57270,9 @@
       hours: '2.15',
       routeShape: 'loop',
       routeShapeNote: 'A loop from Malga Confin on paths CAI 702a and 702 across the high meadows of Monte Plauris to Malga Ungarina and back.',
+      sideTrips: [{ km: 1.59, note: 'Up to Malga Ungarina and back to the path, the malga the walk is named for; PromoTurismoFVG’s own line turns there.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -57291,7 +57282,7 @@
         mapPoints: 'Start at Malga Confin, on the southern slopes of Monte Plauris, the board’s start; drinking water none mapped.',
         elevation: 'Official 4.7 km, 401 m up and 401 m down, 2 h 10 min, highest point 1,686 m, lowest 1,285 m (PromoTurismoFVG, author Parco Naturale Prealpi Giulie).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 1.59 (125 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -57396,8 +57387,7 @@
       desc: 'A loop from Piani di Vas past the Rifugio Chiampizzulon to the panoramic summit of Monte Talm above the Val Pesarina, and back down through the summit meadows. PromoTurismoFVG lists 10.6 km and 744 m of ascent.'
     },
     'fvg-anello-casera-vas-monte-buoi': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 5.87 (404 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 2 December 2026: the drawn line went out and straight back at km 5.87 (404 m). That is the continuation from Casera Vas to the pasture of Casera Monte dei Buoi and back, which PromoTurismoFVG’s own line makes and its notes name (“la prosecuzione fino a Casera Monte dei Buoi”), so it is declared a side trip; the walk passes the board-walk bar.
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 3).
       // PromoTurismoFVG’s walk “Anello Casera Vas - Casera Monte Buoi” (its verified Outdooractive account, author PromoTurismoFVG Montagna). The line is drawn
       // on 21 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -57409,8 +57399,9 @@
       hours: '3.9',
       routeShape: 'loop',
       routeShapeNote: 'A loop from the hamlet of Frassenetto on forest roads through dense woods up to the pasture of Casera Vas and on to Casera Monte dei Buoi, and back down to Frassenetto.',
+      sideTrips: [{ km: 5.87, note: 'On to the pasture of Casera Monte dei Buoi and back, the continuation PromoTurismoFVG names; its own line turns there.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -57420,7 +57411,7 @@
         mapPoints: 'Start at Frassenetto, Forni Avoltri, the board’s start; drinking water none mapped.',
         elevation: 'Official 11.1 km, 659 m up and 659 m down, 3 h 55 min, highest point 1,722 m, lowest 1,063 m (PromoTurismoFVG, author PromoTurismoFVG Montagna).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 5.87 (404 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -57524,8 +57515,7 @@
       desc: 'A panoramic climb from Passo Rest past Casera Rest to the summit of Monte Rest along a wide grassy crest, with views over the Carnic Prealps. PromoTurismoFVG lists 7.6 km and 737 m of ascent.'
     },
     'fvg-mirabila-sentiero-botanico-bila-pec': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 1.02 (203 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 2 December 2026: the drawn line went out and straight back at km 1.02 (203 m). That is the last climb to the Bila Pec saddle (2,006 m) and back down the same path, which PromoTurismoFVG’s own line makes and its directions describe, so it is declared a side trip; the walk passes the board-walk bar.
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 4).
       // PromoTurismoFVG’s walk “MIRABILA - Sentiero botanico del Bila Pec” (its verified Outdooractive account, author Parco Naturale Prealpi Giulie). The line is drawn
       // on 12 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -57537,8 +57527,9 @@
       hours: '2',
       routeShape: 'loop',
       routeShapeNote: 'A short loop from the Rifugio Gilberti up path CAI 635 among boulders and flowers to the Bila Pec saddle, and back down past a debris-filled sinkhole to the hut.',
+      sideTrips: [{ km: 1.02, note: 'Up to the Bila Pec saddle (2,006 m) facing the Foran dal Mus and back down the same path, as the directions say; PromoTurismoFVG’s own line turns at the saddle.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -57548,7 +57539,7 @@
         mapPoints: 'Start at Rifugio Gilberti, at the top of the Canin cable car from Sella Nevea, the board’s start; drinking water none mapped.',
         elevation: 'Official 2 km, 206 m up and 206 m down, 2 h, highest point 2,006 m, lowest 1,822 m (PromoTurismoFVG, author Parco Naturale Prealpi Giulie).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 1.02 (203 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -57714,8 +57705,7 @@
       desc: 'A small loop through the woods above the Tuffbad, an old spa inn at the head of a side valley above St. Lorenzen im Lesachtal. The board lists 3 km and 133 m of ascent.'
     },
     'gailtal-almkaese-sonnenalpe': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 1.93 (211 m), km 6.59 (1497 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 2 December 2026: the drawn line went out and straight back at km 1.93 (211 m) and km 6.59 (1497 m). The first is the Tressdorfer Alm show dairy, the second the Watschiger Alm, the two cheese alps the board’s directions stop at; the board’s own line turns at both, so they are declared side trips. The walk passes the board-walk bar.
       // Hand audit: 28 October 2026, verified on arrival (new-trail Carinthia batch 1, the first Carinthian walks).
       // NLW Tourismus’s walk “Slow Food | Gailtaler Almkäse ab Sonnenalpe” (nassfeld.at), drawn on 33 OSM ways along the line it publishes on Outdooractive
       // (data/board-line-routes.geojson). Commune: Hermagor-Pressegger See. Dog rules: ORMA’s Austrian standard
@@ -57726,8 +57716,9 @@
       hours: '2.5',
       routeShape: 'loop',
       routeShapeNote: 'A loop from the Sonnenalpe Nassfeld on the Nassfeld pass road to two alpine dairies that make Gailtaler Almkäse, on alp roads, tracks and paths across the summer pastures, and back to the Sonnenalpe.',
+      sideTrips: [{ km: 1.93, note: 'Up to the Tressdorfer Alm show dairy and back to the alp track, the board’s first stop; its own line turns there.' }, { km: 6.59, note: 'Out along the alp track to the Watschiger Alm and back the same way, the board’s second cheese alp; its own line turns there.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
@@ -57737,7 +57728,7 @@
         mapPoints: 'Start at the board’s start; no drinking fountain is mapped on the line.',
         elevation: 'Official 8.7 km, 295 m up and 300 m down, about 2:30 h (NLW Tourismus, nassfeld.at); our line runs 1,505–1,713 m.'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 1.93 (211 m), km 6.59 (1497 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -58489,8 +58480,7 @@
       desc: 'An almost level walk on the Pustertal cycle path from Olang past the Olang reservoir to Welsberg. The board lists 6.1 km, 34 m up and 30 m down.'
     },
     'kronplatz-sentiero-tematico-tru-dles-liondes': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): its written directions do not say where to start and which way to go.
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 2 December 2026: the directions now say which way to go, from the San Vigilio tourist board’s “Summer activities 2022” brochure (start at the Aqua Bad Cortina hotel, paths Tres la Val and 25) and its Outdooractive tour (the nature park visitor centre on the line).
       // Hand audit: 28 October 2026, verified on arrival (new-trail Kronplatz batch 1).
       // San Vigilio Dolomites tourist board’s walk “Sentiero tematico: Tru dles Liondes”, drawn on 21 OSM ways along the line it publishes
       // (data/board-line-routes.geojson). Figures from the board’s Outdooractive tour. Communes: Enneberg (no dog regulation found, national rule).
@@ -58503,21 +58493,22 @@
       routeShape: 'loop',
       routeShapeNote: 'A short themed loop from the Hotel Aqua Bad Cortina on the Fanes road above San Vigilio, through pine forest and meadows past boards telling the legends of the Kingdom of Fanes.',
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'The gravel path between a meadow and the pine forest on the loop, in August (mfortini on Mapillary, CC BY-SA 4.0), 2 m from the line.',
         route: 'Official loop 2.8 km from Hotel Aqua Bad Cortina, Strada Fanes, San Vigilio, as the San Vigilio Dolomites tourist board publishes it; the stored line is drawn on 21 OSM ways along the board’s published line, 2.9 km, with 100% of the board’s line within 25 m of it.',
-        routeNumbers: 'Themed path “Tru dles Liondes” (path of legends): from the Hotel Aqua Bad Cortina on the Fanes road, a short loop with boards on the legends of the Kingdom of Fanes; ask for the children’s quiz at the tourist office or the nature park visitor centre before you set off.',
+        routeNumbers: 'Start at the Hotel Aqua Bad Cortina on Strada Fanes in San Vigilio and follow the themed path Tru dles Liondes, with boards on the legends of the Kingdom of Fanes: out along the Tres la Val valley path, then back on path 25 past the Fanes-Senes-Braies nature park visitor centre to the hotel.',
         mapPoints: 'Start at the board’s start; drinking water at km 0.4 and at km 2.4 (OSM nodes 2452257631, 7318189201).',
         elevation: 'Official 2.8 km, 60 m up and 60 m down, 0:45 h, highest point 1,245 m, lowest 1,198 m (San Vigilio Dolomites tourist board, Outdooractive). The stored line follows the board’s own Outdooractive tour.'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { routeNumbers: 'The written directions do not say where to start and which way to go.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           'San Vigilio Dolomites tourist board, Sentiero tematico: Tru dles Liondes (its Outdooractive tour, also listed on suedtirol.info)',
+          'San Vigilio Dolomites tourist board, Summer activities 2022 brochure: Tru dles Liondes from the Aqua Bad Cortina hotel, paths Tres la Val and 25 (sanvigilio.com)',
           'Gemeinde Enneberg: no dog regulation found on its website (the commune’s document search does not list one). Neighbouring communes use the same 2010 provincial template, so one probably exists; until it is found the national rule applies (Ministry of Health ordinance of 6 August 2013, extended to September 2027): a lead of at most 1.5 m and a muzzle carried',
           'Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: Natura2000, NationalAndNaturalParks, ProtectedAreas, NaturalMonuments): no Natura 2000 site, park or natural monument on the line; about 12% is in landscape protection zones, whose rules cover building and changes to the land and set no rule on dogs',
           'OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data'

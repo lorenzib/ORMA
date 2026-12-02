@@ -7,5 +7,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Grassy alpage tracks and forest paths, a short lane at the start": "Sterrate erbose d'alpeggio e sentieri nel bosco, una breve stradina alla partenza",
   "Très-le-Mont car park at the end of the road, Lullin (official summer start)": "Parcheggio di Très-le-Mont alla fine della strada, Lullin (partenza ufficiale estiva)",
   "A grass track crossing the green alpage of Très-le-Mont above Lullin, a wooded knoll on the right and the valley opening on the left": "Una traccia erbosa che attraversa il verde alpeggio di Très-le-Mont sopra Lullin, con un poggio boscoso a destra e la valle che si apre a sinistra",
+  "Start at the Très-le-Mont car park at the end of the road above Lullin and follow the Ombres sur l’Alpage discovery trail up to the summit of Mont Forchat, then back down across the Très-le-Mont alpage to the car park.": "Partenza dal parcheggio di Très-le-Mont, in fondo alla strada sopra Lullin: si segue il percorso di scoperta Ombres sur l’Alpage fino alla vetta del Mont Forchat, poi si scende attraverso l’alpeggio di Très-le-Mont fino al parcheggio.",
   "Grass track across the Très-le-Mont alpage": "Sentiero erboso attraverso l'alpeggio di Très-le-Mont"
 });
