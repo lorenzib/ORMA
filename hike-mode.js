@@ -1748,11 +1748,14 @@ function initHikeMode(map, trail, options){
     else if(window.ORMADeviceHandoff&&window.ORMADeviceHandoff.shouldHandoff()){
       const phoneUrl=new URL(window.location.href);
       phoneUrl.searchParams.delete('from');
+      // A guest's Save click leaves ?action=save behind; the phone must not
+      // open on a save prompt.
+      phoneUrl.searchParams.delete('action');
       phoneUrl.searchParams.set('hike','1');
       phoneUrl.hash='start-hike';
       window.ORMADeviceHandoff.open({
-        title:tx('Start this hike on your phone'),
-        description:tx('Live hike guidance needs the phone you will carry on the trail.'),
+        title:tx('Record this walk on your phone'),
+        description:tx('Recording follows the phone you will carry on the trail.'),
         url:phoneUrl.href,
       });
     }
@@ -1776,8 +1779,8 @@ function initHikeMode(map, trail, options){
     setTimeout(async () => {
       if(window.ORMADeviceHandoff&&window.ORMADeviceHandoff.shouldHandoff()){
         window.ORMADeviceHandoff.open({
-          title:tx('Start this hike on your phone'),
-          description:tx('Live hike guidance needs the phone you will carry on the trail.'),
+          title:tx('Record this walk on your phone'),
+          description:tx('Recording follows the phone you will carry on the trail.'),
           url:window.location.href,
         });
         return;
