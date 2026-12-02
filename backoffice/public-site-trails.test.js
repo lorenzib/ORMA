@@ -411,8 +411,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 667 and 665 with six Trentino winter walks: Pomarolo–Savignano,
     // the Rio Maggiore in Levico, Castel Thun, Monte Corno above Nago,
     // Brentonico–Cazzano and the Nagià Grom trenches.
-    expect(catalogue).toHaveLength(667);
-    expect(currentSiteTrails(catalogue)).toHaveLength(665);
+    // Then 672 and 670 with five Trentino walks: Nosellari to the Lago di
+    // Lavarone, the Tret waterfall viewpoint, SAT 602B in the Val del Ri,
+    // the Madonna del Feles in the Parco delle Fratte and the Lago di Santa
+    // Colomba.
+    expect(catalogue).toHaveLength(672);
+    expect(currentSiteTrails(catalogue)).toHaveLength(670);
   });
 
   test('requires the artwork the public trail page needs',()=>{

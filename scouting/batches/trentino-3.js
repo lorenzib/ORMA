@@ -1,7 +1,7 @@
 // Trentino batch 3 (outside the Dolomites box), from the 30 November 2026 screen of Outdooractive tours
 // published by Garda Trentino. Sentiero dell’Olivo, Arco: the page offers a signed “Shortcut” after
 // point 8; by the owner’s 30 Nov rule (“Yes, board’s line”) a parallel path is built as the board’s own
-// drawn line, without offering the shortcut. Arco: no dog line (owner call 1 Dec 2026).
+// drawn line, without offering the shortcut. Arco: lead line from the Regolamento intercomunale di polizia urbana (DCC 50 of 30 Dec 2024), found 2 Dec 2026.
 // The spec node scripts/board-batch.js builds from; scouting/BATCH.md explains every field.
 'use strict';
 
@@ -33,7 +33,7 @@ const walks = [
     distance: 7.2,
     elevation: 300,
     hours: '3',
-    comment: 'Commune: Arco; no dog line (owner call 1 Dec 2026: Arco’s own regulation is not online). No park, reserve or Natura 2000 site. Roads: Strada Varignano Padaro, a tertiary road, about 100 m on the line (130 m near it), under 300 m; village lanes, Via Lomego and the pedestrian streets of the old town together under half the walk. Grade T1. The page offers a signed shortcut after point 8 (5 km, 175 m): by the owner’s 30 Nov rule the walk is built as the board’s own drawn line, and the shortcut is not offered. The line keeps off the Coste di Baone walk’s steep OSM T4 pitch, which stays held. High point 230 m: a winter walk.',
+    comment: 'Commune: Arco (Regolamento intercomunale di polizia urbana, DCC 50 of 30 Dec 2024, Art. 28 c.1: dogs on a lead of at most 1.5 m; the regulation covers the whole commune, Art. 1; c.2: dogs may not drink straight from public fountains). No park, reserve or Natura 2000 site. Roads: Strada Varignano Padaro, a tertiary road, about 100 m on the line (130 m near it), under 300 m; village lanes, Via Lomego and the pedestrian streets of the old town together under half the walk. Grade T1. The page offers a signed shortcut after point 8 (5 km, 175 m): by the owner’s 30 Nov rule the walk is built as the board’s own drawn line, and the shortcut is not offered. The line keeps off the Coste di Baone walk’s steep OSM T4 pitch, which stays held. High point 230 m: a winter walk.',
     startLabel: 'The Garda Trentino info point on Viale delle Palme in Arco, the published start',
     guidance: {
       mode: 'landmarks',
@@ -66,9 +66,9 @@ const walks = [
     waterDesc: 'OSM maps drinking water in Arco at the start, among them the Fontana del Mosè at about km 0.3, at about km 0.8, km 2.5 and km 4.2 on the way, and several more between km 6.3 and km 6.7 back in town. Bring a bowl for your dog.',
     tips: 'Park at Caneve or in one of Arco’s paid car parks, as Garda Trentino suggests: 7.2 km with 300 m of climb in about 3 h. Best from autumn to spring: in summer the olive groves are hot and open.',
     desc: 'A loop through the olive groves of Arco, past the castle and along the foot of the Coste di Baone to the thousand-year-old Olif de Bòtes, through Vigne and back into the medieval centre. 7.2 km, about 3 h.',
-    dogNotes: 'The path runs through working olive groves: keep your dog on the path and out of the trees, especially at harvest time in October and November.',
-    sources: ['Comune di Arco: no police or animal regulation with a dog rule is published online; no park, reserve or Natura 2000 site on the line'],
-    links: [],
+    dogNotes: 'Keep your dog on a lead of at most 1.5 m: Arco’s police regulation requires one, and dogs may not drink straight from the public fountains, so bring a bowl. The path runs through working olive groves: keep your dog out of the trees, especially at harvest time in October and November.',
+    sources: ['Comune di Arco, Regolamento intercomunale di polizia urbana (DCC 50 of 30 December 2024), Art. 28 c.1: dogs must be kept on a lead of at most 1.5 m; c.2: dogs may not drink straight from public fountains; Art. 1: the regulation applies to the whole commune', 'No park, reserve or Natura 2000 site on the line'],
+    links: [{ label: 'Comune di Arco, Regolamento intercomunale di polizia urbana (PDF), Art. 28', url: 'https://www.comune.arco.tn.it/content/download/5638/122700/5/Regolamento_intercomunale_polizia_urbana.pdf' }],
     line: { km: 7.2, ascent: 300, time: '3:00' },
     itName: 'Il Sentiero dell’Olivo ad Arco',
     it: {
@@ -80,7 +80,7 @@ const walks = [
       shadeDesc: 'Per lo più scoperto tra gli olivi e sotto le Coste di Baone; un po’ d’ombra nel centro storico e all’Arboreto.',
       terrainDesc: 'Un anello nell’olivaia di Arco, con oltre 40.000 olivi tra la città e le pareti rocciose delle Coste di Baone. Quattordici installazioni lungo il percorso raccontano la coltivazione dell’olivo nel Garda Trentino: storia, terreni, la varietà autoctona Casaliva, la raccolta e il frantoio. Il sentiero passa tra muretti a secco, pietraie e punti panoramici sulla valle fino all’Olif de Bòtes, uno degli olivi più antichi del Garda, poi attraversa il paese di Vigne e il Dosso di Romarzollo per tornare nel centro medievale.',
       waterDesc: 'OSM segna acqua potabile ad Arco alla partenza, tra cui la Fontana del Mosè verso il km 0,3, verso il km 0,8, il km 2,5 e il km 4,2 lungo il percorso, e diverse altre tra il km 6,3 e il km 6,7 al rientro in città. Porta una ciotola per il cane.',
-      dogNotes: 'Il sentiero attraversa oliveti coltivati: tieni il cane sul sentiero e lontano dagli alberi, soprattutto durante la raccolta di ottobre e novembre.',
+      dogNotes: 'Tieni il cane al guinzaglio, lungo al massimo 1,5 m: il regolamento di polizia urbana di Arco lo richiede, e i cani non possono bere direttamente dalle fontane pubbliche, quindi porta una ciotola. Il sentiero attraversa oliveti coltivati: tieni il cane lontano dagli alberi, soprattutto durante la raccolta di ottobre e novembre.',
       startLabel: 'Il punto info di Garda Trentino in viale delle Palme ad Arco, la partenza ufficiale',
       alt: 'Un sentiero in ghiaia passa accanto a un basso muretto a secco e a un cartello, tra oliveti erbosi e una chiara pietraia con alberi autunnali, nel sole basso',
       credit: 'Il sentiero tra gli olivi di Arco, sotto le Coste di Baone',

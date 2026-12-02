@@ -65,6 +65,18 @@
         }
       }
     },
+    "albiano-lago-di-santa-colomba": {
+      "highPoint": 948,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 948
+      }
+    },
     "alleghe-dolomiti-in-miniatura": {
       "highPoint": 1385,
       "recommended": {
@@ -657,6 +669,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2131
+      }
+    },
+    "bosentino-madonna-del-feles": {
+      "highPoint": 897,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 897
       }
     },
     "brentonico-cazzano": {
@@ -4369,6 +4393,18 @@
         }
       }
     },
+    "mezzolombardo-val-del-ri": {
+      "highPoint": 984,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 984
+      }
+    },
     "mori-nagia-grom": {
       "highPoint": 776,
       "snow": {
@@ -4391,6 +4427,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 500
+      }
+    },
+    "nosellari-lago-di-lavarone": {
+      "highPoint": 1166,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1166
       }
     },
     "nuvolau": {
@@ -8984,6 +9032,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 791
+      }
+    },
+    "tret-cascata-punto-panoramico": {
+      "highPoint": 1167,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1167
       }
     },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
