@@ -387,6 +387,8 @@
     ['Leissigen', 46.6550, 7.7749, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Spiez', 46.6880, 7.6800, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Sigriswil', 46.7170, 7.7110, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Sierre', 46.2920, 7.5350, 'Sierre – Pfyn-Finges', 'switzerland', 'valais'],
+    ['Salgesch', 46.3110, 7.5710, 'Sierre – Pfyn-Finges', 'switzerland', 'valais'],
     ['Iseltwald', 46.7115, 7.9640, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Wimmis', 46.6757, 7.6358, 'Simmental – Diemtigtal', 'switzerland', 'bern'],
     ['Oey (Diemtigtal)', 46.6593, 7.5763, 'Simmental – Diemtigtal', 'switzerland', 'bern'],

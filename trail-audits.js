@@ -86282,6 +86282,80 @@
       sideTrips: [{"km":6.24,"note":"A short side trip the board’s own line makes near Vaglio, about 140 m out and back."},{"km":7.88,"note":"A short side trip the board’s own line makes by Sala Capriasca, about 95 m out and back."}],
       startPoint: { lat: 46.066111, lng: 8.966093, label: "Tesserete, by the bus terminal and the Lugano Region office, the published start" },
       desc: "A long loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, up to the Capuchin convent of Bigorio and back: about 11.2 km, 3 h 25."
+    },
+    'pfyn-finges-huegelweg': {
+      // Hand audit: 3 December 2026, verified on arrival (Pfyn-Finges batch 1, walks from the Pfyn-Finges nature park on Outdooractive).
+      // Naturpark Pfyn-Finges on Outdooractive: “Percorso circolare colline”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sierre. The line runs through the Naturpark Pfyn-Finges, the federal floodplain Pfynwald (133), the amphibian site Pfyn West (VS26) and the BLN landscape Pfynwald – Illgraben (geo.admin.ch identify), and the cantonal protected site of Finges, where letting dogs run free is not allowed (SGS 451.120, art. 3 al. 2 g). Loop with a 0.54 km stem from the bus stop, walked both ways. The page gives two sets of figures: header 3.6 km, 1:30 h, 106 m up and down; description 3 km, 1 h, 150 m. Built with the header set, which the line matches (3.57 km), as the owner asked (2 Dec 2026). Roads: 60 m of service road; the rest is forest path (2.4 km) and track (1.2 km). No SAC grade (OSM), board Facile.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Sierre, Parc de Finges – Bois de Finges hills – Sierre, Parc de Finges (Sierre)",
+      distance: 3.6,
+      elevation: 106,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop on a short stem, as the park describes and draws it: about 0.5 km from the bus stop to the loop, walked both ways, then the loop over the hills (3.6 km, 106 m of climb, 1:30 h in all).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Sierre, Parc de Finges bus stop (bus from Sierre station towards Vissoie), by the start of the Sierre fitness trail, the board’s start.",
+        "sequence": "Follow the signs “Hügelweg / Percorso circolare colline” into the pine forest of the Bois de Finges, past a drinking fountain at the start of the fitness trail. After about half a kilometre the path splits into the loop: it climbs over the low wooded hills of the reserve, past a viewpoint, and comes back on forest tracks through the pines and oaks to the same fork. Return to the bus stop by the path you came in on.",
+        "switches": "From the bus stop into the forest on the fitness-trail path; fork into the loop after 0.5 km; over the wooded hills past a viewpoint; back on forest tracks to the fork; the same path back to the bus stop.",
+        "sources": [
+          {
+            "label": "Naturpark Pfyn-Finges, Percorso circolare colline",
+            "url": "https://www.outdooractive.com/it/r/113636391",
+            "authority": "Naturpark Pfyn-Finges",
+            "tag": "nature park",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Pines in the Bois de Finges (Arkelin on Wikimedia Commons, CC BY 4.0), 1 August 2025, 5 m from the line.",
+        route: "Official 3.6 km loop from the Sierre, Parc de Finges bus stop over the hills of the Bois de Finges, as the Pfyn-Finges nature park publishes it on Outdooractive (106 m up and down, 1:30 h, Facile), on the board’s own line.",
+        routeNumbers: "The signed Hügelweg loop of the Pfyn-Finges nature park, from the Sierre, Parc de Finges bus stop over the hills of the Bois de Finges and back, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 3.6 km, 106 m up and 106 m down, 1:30 h, Facile, between 543 m and 599 m (Naturpark Pfyn-Finges, Outdooractive 113636391). The page’s description also gives 3 km, 1 h and 150 m; ORMA uses the header figures, which the line matches."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Naturpark Pfyn-Finges, “Percorso circolare colline”",
+          "Valais, Décision concernant la protection du site de Finges à Sierre, Salquenen, Varone et Loèche (SGS 451.120, 17 Dec 1997), art. 3 al. 2 g: letting dogs run free (“laisser courir des chiens en liberté”) only where the plans allow it",
+          "Naturpark Pfyn-Finges, Site protégé du Bois de Finges: visitors are asked to keep dogs on a lead (“tenir les chiens en laisse”)",
+          "Valais LALPA (SGS 455.1), art. 30: dogs on a lead in villages, by schools and near livestock, under control elsewhere; Sierre, Règlement communal de police (2007), art. 29: lead within the town",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the Naturpark Pfyn-Finges, the federal floodplain Pfynwald, the amphibian site Pfyn West and the BLN landscape Pfynwald – Illgraben",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Bois de Finges is a protected nature reserve with ponds and amphibians: keep your dog on the path and out of the water"],
+      terrainType: "Forest paths and tracks over low wooded hills",
+      shadeDescription: "Mostly in the shade of pines and oaks, with sunny clearings on the hilltops.",
+      terrainDescription: "A short, quiet loop in the Bois de Finges, one of the great pine forests of the Alps, on the floor of the dry Rhône valley between Sierre and Leuk. The path winds over small wooded hills, among Scots pines, downy oaks and dry meadows, in the heart of the Pfyn-Finges nature park.",
+      waterDescription: "A drinking fountain at the start of the fitness trail, by the bus stop. Nothing on the loop itself: bring water for your dog in summer, when the valley is hot and dry.",
+      dogNotes: "Keep your dog on a lead: the Bois de Finges is a protected site where dogs may not run free (Valais, protection of the Finges site, art. 3).",
+      tips: "Start at the Sierre, Parc de Finges bus stop: a 3.6 km loop with 106 m of climb, 1:30 h as the park gives it. Low and sheltered, the park recommends it in every month; in winter the Valais sun often reaches the hilltops.",
+      sourceLinks: [
+        { label: "Naturpark Pfyn-Finges, Percorso circolare colline", url: "https://www.outdooractive.com/it/r/113636391" },
+        { label: "Valais, protection of the Finges site (SGS 451.120)", url: "https://lex.vs.ch/app/fr/texts_of_law/451.120" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.54, note: "The path from the bus stop to the loop, on the way out, as the board’s own line goes." },
+        { from: 1.35, to: 1.4, note: "A short stretch of forest track the loop crosses twice, as the board’s own line goes." },
+        { from: 2.5, to: 2.55, note: "The same short stretch of forest track, the second time across." },
+        { from: 3.03, to: 3.57, note: "The same path back from the loop to the bus stop, as the board’s own line goes." }
+      ],
+      startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
+      desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
     }
   };
 

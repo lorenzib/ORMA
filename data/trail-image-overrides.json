@@ -8290,6 +8290,23 @@
       }
     },
     {
+      "id": "pfyn-finges-huegelweg",
+      "approvedReviewId": "commons-pfyn-finges-huegelweg-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pfyn-finges-pines-path.jpg",
+        "heroImage": "images/trails/pfyn-finges-pines-path.jpg",
+        "imageAlt": "Tall pines with twisted crowns and bushes on a sunny slope, with a gravel path along the bottom of the picture under a blue sky",
+        "imageCredit": "Pines in the Bois de Finges",
+        "imageCreditText": "Pines in the Bois de Finges by Arkelin",
+        "imageCreator": "Arkelin",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pins_dans_le_Bois_de_Finges_(2025).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "piancavallo",
       "approvedReviewId": "commons-piancavallo",
       "approvedAt": "2026-09-05T21:14:34.033Z",

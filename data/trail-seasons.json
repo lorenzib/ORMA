@@ -7699,6 +7699,18 @@
         "highPoint": 1581
       }
     },
+    "pfyn-finges-huegelweg": {
+      "highPoint": 594,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 594
+      }
+    },
     "piancavallo": {
       "highPoint": 1358,
       "snow": {

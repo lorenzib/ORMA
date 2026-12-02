@@ -495,6 +495,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "paganella-passeggiata-del-ciclamino": "Passeggiata del Ciclamino",
   "paganella-sette-passi-sette-ville": "Sette passi per sette Ville",
   "passo-sommo-forte-sommo-alto": "Da Passo Sommo al Forte Sommo Alto",
+  "pfyn-finges-huegelweg": "Le colline del Bois de Finges",
   "piancavallo": "Anello delle malghe di Piancavallo",
   "piedmont-san-mauro-superga": "Da San Mauro Torinese alla Basilica di Superga",
   "piedmont-tino-aime-carboneri-frais": "Sui passi di Tino Aime, tappa 2B: dalle Case Carboneri al Frais sul Sentiero dei Franchi",
