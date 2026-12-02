@@ -2773,6 +2773,21 @@
       "name": "Faigo and San Michele above Malcesine",
       "slug": "faigo-san-michele-malcesine-loop",
       "gloss": "a hill loop from the lakeside centre of Malcesine up old mule tracks and path 4 through olive groves and woods to the meadows of Faigo and the chapel of San Michele on the slopes of Monte Baldo, and back down the Sentiero della Salute and the Val di Goa"
+    },
+    "valle-po-alpetto-bule-loop": {
+      "name": "Rifugio Alpetto and Vallone Bulé loop from Meire Dacant",
+      "slug": "rifugio-alpetto-vallone-bule-loop-meire-dacant",
+      "gloss": "a high loop above Oncino from the Meire Dacant pastures up the Vallone dell’Alpetto to the Rifugio Alpetto and its lake under the east face of Monviso, over two grassy cols into the flowering Vallone Bulé and back by the Croce Bulé"
+    },
+    "piedmont-tino-aime-gravere-losa-direct": {
+      "name": "Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A)",
+      "slug": "gravere-madonna-della-losa-direct-path-tino-aime",
+      "gloss": "stage 2A of the “Sui passi di Tino Aime” trail, the short, steep way up from Gravere above Susa: by Bastia, the hamlet where the Val Susa painter lived, and a white road to Alteretto, then an old mule track through the woods to the sanctuary of Madonna della Losa, and back"
+    },
+    "piedmont-tino-aime-carboneri-frais": {
+      "name": "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)",
+      "slug": "carboneri-frais-sentiero-dei-franchi-tino-aime",
+      "gloss": "stage 2B of the “Sui passi di Tino Aime” trail: from the Sentiero dei Franchi junction by the Case Carboneri above Susa, west on the Sentiero dei Franchi through the hamlets of Comba and La Croce to Frais, the small ski village of Chiomonte, and back"
     }
   }
 }

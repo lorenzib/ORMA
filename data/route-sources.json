@@ -5145,6 +5145,30 @@
       "quote": "Distanza 9,3 km · Durata 3:28 h · Salita 568 m · Discesa 571 m · Difficoltà Media",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T12:00:00.000Z"
+    },
+    "valle-po-alpetto-bule-loop": {
+      "url": "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/l-itinerario-del-mese-luglio",
+      "publisher": "Ente di gestione delle Aree protette del Monviso",
+      "name": "L’itinerario del mese – luglio: Un anello tra Vallone dell’Alpetto e Vallone Bulé",
+      "quote": "Meire Dacant, Oncino – Rifugio Alpetto – Alpe Bulé – Meire Dacant · Quota minima: 1620 m · Quota massima: 2380 m · Dislivello: 760 m · Tempo di percorrenza: 6 h · Segnavia: V6 – V5 · Difficoltà: Escursionistico (E)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T12:00:00.000Z"
+    },
+    "piedmont-tino-aime-gravere-losa-direct": {
+      "url": "https://www.outdooractive.com/it/r/802961886",
+      "publisher": "VISITPIEMONTE – Regional Marketing and Promotion (on Outdooractive)",
+      "name": "Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa",
+      "quote": "Media · Distanza 2,2 km · Durata 1:12 h · Salita 380 m · Discesa 0 m · Punto più alto 1.200 m · Punto più basso 820 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "piedmont-tino-aime-carboneri-frais": {
+      "url": "https://www.outdooractive.com/it/r/802961889",
+      "publisher": "VISITPIEMONTE – Regional Marketing and Promotion (on Outdooractive)",
+      "name": "Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais",
+      "quote": "Media · Distanza 2,7 km · Durata 1:01 h · Salita 245 m · Discesa 28 m · Punto più alto 1.489 m · Punto più basso 1.257 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
     }
   }
 }

@@ -83460,6 +83460,209 @@
       ],
       startPoint: { lat: 45.763786, lng: 10.809872, label: "The tourist information office on Via Gardesana in Malcesine, the published start" },
       desc: "A hill loop from the centre of Malcesine up old mule tracks and path 4 to the meadows of Faigo and the chapel of San Michele on Monte Baldo, and back down the Sentiero della Salute and the Val di Goa. 9.3 km, 568 m up, about 3 h 30."
+    },
+    'valle-po-alpetto-bule-loop': {
+      // Hand audit: 2 December 2026, verified on arrival (new-trail Piedmont batch 9, Monviso park website (parcomonviso.eu)).
+      // the Ente di gestione delle Aree protette del Monviso on its own website: “L’itinerario del mese – luglio: Un anello tra Vallone dell’Alpetto e Vallone Bulé”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Oncino. Most of the line is in the Parco naturale del Monviso and its ZSC/ZPS IT1160058 (Regione Piemonte WFS; OSM protected areas 18 of 23 points): dogs on a lead (Regolamento delle aree protette del Monviso, Art. 4, DPGR 76/2021). Roads: none; the last stretch from the Croce Bulé to Meire Dacant is a forest and dirt track. OSM sac_scale: 3.9 km of T2 (mountain_hiking: the steep zigzags through the Gruppo dell’Alpetto barrier and the at-times faint path from the lake to the Vallone Bulé), the rest hiking or untagged, no T3 or harder: caution line. The page gives no length: 12.04 km is the park’s own GPX (12.05 km on 16 OSM ways). A loop, 0% walked twice. Between 1,620 m and 2,380 m: a summer walk. Photo: the Lago dell’Alpetto, Commons, 28 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Meire Dacant – Vallone dell’Alpetto – Rifugio Alpetto – Lago dell’Alpetto – Vallone Bulé – Alpe Bulé – Croce Bulé (Oncino, Valle Po)",
+      distance: 12.04,
+      elevation: 760,
+      hours: '6',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Meire Dacant by the Rifugio Alpetto and the Vallone Bulé, as the park describes it and draws it in its GPX (12.04 km, 760 m of climb, 6 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of Meire Dacant (1,620 m): drive to Oncino, go left past the main square towards Meire Bigorie, keep left at the first junction, then after a few kilometres turn right up the hairpins of the tarmac road to Meire Dacant.",
+        "sequence": "Take the signed path on the right at the hairpin above the car park. It climbs through scrub into the wide meadows of the Vallone dell’Alpetto, crosses the Rio dell’Alpetto and follows the left side of the valley. In about an hour you reach the foot of the Gruppo dell’Alpetto (1,900 m), a rock barrier across the valley: the path climbs to the foot of the walls and slips through a narrow gap in steep, tight zigzags to the wide grassy flat below the hut (2,190 m). Follow the stream and, after a short climb, reach the Rifugio Alpetto (2,270 m), with its small museum of the first bivouac under Monviso; a short detour leads to the shore of the Lago dell’Alpetto. From the lake’s outlet take the path towards the Vallone Bulé, at times faint but well waymarked: level at first, then up a wide slope to a col (2,380 m) under the wall of the Rocca del Lu. Go down a little, cross a peat bog and traverse to a second col (2,350 m), then descend through wide meadows, flowery in July, to the bottom of the valley; ford the stream and reach the hollow of the Alpe Bulé (2,060 m). Follow the stream north-east, cross the path coming down from the Colle di Luca and carry on down the main valley beside the Rio Bulé, past a rocky stretch, then down steep zigzags to grassy flats among green alder. Keep going down to the bridge (1,790 m) and cross to the left bank of the Rio Bulé. A long, gently rising traverse leads to the little col of the Croce Bulé (1,810 m), with a view over Rocca Bianca and the Meire Dacant flat; a last descent on a forest track brings you to the Meire Dacant pastures and, along the dirt road, back to the car park.",
+        "switches": "Right onto the path at the hairpin above the car park; up the Vallone dell’Alpetto on its left side; steep zigzags through the gap in the Gruppo dell’Alpetto; along the stream to the Rifugio Alpetto; from the lake’s outlet on the waymarked path to the Vallone Bulé; over the col under the Rocca del Lu and the second col; down the meadows and across the ford to the Alpe Bulé; north-east down the Rio Bulé, across the path from the Colle di Luca; over the bridge at 1,790 m; the traverse to the Croce Bulé; down the forest track to Meire Dacant.",
+        "sources": [
+          {
+            "label": "Ente di gestione delle Aree protette del Monviso, L’itinerario del mese – luglio: Un anello tra Vallone dell’Alpetto e Vallone Bulé (route description and GPX, parcomonviso.eu)",
+            "url": "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/l-itinerario-del-mese-luglio",
+            "authority": "Ente di gestione delle Aree protette del Monviso",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lago dell’Alpetto in early summer, by the Rifugio Alpetto on the walk (Elena cischino on Wikimedia Commons, CC BY-SA 4.0), 10 June 2017, 28 m from the line.",
+        route: "Official loop from Meire Dacant (Oncino) by the Rifugio Alpetto and the Vallone Bulé, as the Ente di gestione delle Aree protette del Monviso publishes it on parcomonviso.eu (760 m of climb, 6 h, E, waymarks V6 – V5); the stored line follows the park’s own GPX (12.04 km) on OSM ways.",
+        routeNumbers: "From Meire Dacant up the Vallone dell’Alpetto to the Rifugio Alpetto (V6), over the cols under the Rocca del Lu into the Vallone Bulé and down by the Alpe Bulé and the Croce Bulé (V5) back to Meire Dacant, as the Ente di gestione delle Aree protette del Monviso describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop, 760 m of climb, 6 h, Escursionistico (E), between 1,620 m and 2,380 m (Ente di gestione delle Aree protette del Monviso). The page gives no length; the park’s GPX measures 12.04 km, and the stored line follows it."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ente di gestione delle Aree protette del Monviso, “L’itinerario del mese – luglio: Un anello tra Vallone dell’Alpetto e Vallone Bulé” (parcomonviso.eu, with GPX)",
+          "Most of the line is in the Parco naturale del Monviso (and its ZSC/ZPS IT1160058 Gruppo del Monviso e Bosco dell’Alevè). The regulation of the Monviso protected areas (Regolamento delle aree protette del Monviso, Art. 4; approved by Decreto del Presidente della Giunta Regionale 16 September 2021, n. 76) allows dogs only on a lead (“E’ consentita l’introduzione di cani di qualsiasi razza purché al guinzaglio”)",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 1,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the Monviso park, whose regulation asks for dogs on a lead","T2 mountain path: steep zigzags through the rock barrier below the Rifugio Alpetto, and a path that is at times faint (but waymarked) from the lake to the Vallone Bulé; take care in fog","Open ground between 1,620 m and 2,380 m with no shade: exposed to sun, wind and summer storms; carry water and a layer","A stream to ford at the bottom of the Vallone Bulé, higher after rain or snowmelt","Cattle and sheep graze the summer pastures of the Alpetto and Bulé valleys: keep your dog close near the animals","Snow lies on the cols into early summer: a walk for July to early autumn"],
+      terrainType: "Mountain path, alpine meadows and forest track",
+      shadeDescription: "No shade: open meadows and rock all the way.",
+      terrainDescription: "A high loop on mountain paths through the wide pastures of the Vallone dell’Alpetto, through a gap in a rock barrier to the Rifugio Alpetto (2,270 m) and its lake under the east face of Monviso, over two grassy cols into the Vallone Bulé, flowery in July, and back down a forest track from the Croce Bulé.",
+      waterDescription: "A fountain at the Meire Dacant car park; the Rio dell’Alpetto, the lake and the Rio Bulé along the way. The Rifugio Alpetto serves food and drink when it is open in summer.",
+      dogNotes: "The Monviso park asks for dogs on a lead; keep yours close on the zigzags through the rock barrier, at the ford and near grazing animals.",
+      tips: "Start at Meire Dacant above Oncino: about 12 km and 6 h in all, as the park lists. Best from July to early autumn, when the cols are free of snow; set off early to be off the cols before afternoon storms.",
+      sourceLinks: [
+        { label: "Parco del Monviso: L’itinerario del mese – luglio: Un anello tra Vallone dell’Alpetto e Vallone Bulé", url: "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/l-itinerario-del-mese-luglio" },
+        { label: "Ente di gestione delle Aree protette del Monviso, Regolamento delle aree protette del Monviso (DPGR 16 settembre 2021, n. 76; Art. 4: dogs on a lead)", url: "https://www.parcomonviso.eu/media/2aa447c2.pdf" },
+        { label: "Parco del Monviso, “Istruzioni per l’uso” (dogs allowed in the park on a lead)", url: "https://www.parcomonviso.eu/visite/parco-naturale-del-monviso-istruzioni-per-l-uso" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.665298, lng: 7.166062, label: "The car park at Meire Dacant (1,620 m) above Oncino, with picnic tables and a fountain, the published start" },
+      desc: "A high loop from the Meire Dacant pastures above Oncino up the Vallone dell’Alpetto to the Rifugio Alpetto and its lake under Monviso, over two cols into the flowering Vallone Bulé and back by the Croce Bulé. About 12 km and 760 m of climb, 6 h."
+    },
+    'piedmont-tino-aime-gravere-losa-direct': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont, VISITPIEMONTE (Regional Marketing and Promotion) on Outdooractive, backoffice scouting lane, runs of 1–2 December 2026 (batch 1); one way on the region’s page, walked there and back, owner rule of 12 November 2026).
+      // VISITPIEMONTE (the Region’s tourism agency) on Outdooractive: “Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa”, drawn there and back on 46 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the region gives the route one way only.
+      // Commune: Gravere (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (OSM; the Arnodera – Colle Montabone site lies east of it). Roads: about 430 m of village street out and back (10%: Via Europa and Via Rubella in Gravere), no tertiary or bigger road; the rest white road, forest track and mule track. OSM sac_scale: about 1.6 km (out and back) T2 (mountain_hiking): caution line. Not the live stage 2 (piedmont-tino-aime-gravere-losa): 4% of the one-way line is shared. Top at 1,200 m: out of season in winter. Photo: the ruined Case Moranda in the woods on the walk, Commons, 9 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gravere – Bastia – Alteretto – Madonna della Losa (Gravere, Val di Susa)",
+      distance: 4.4,
+      elevation: 380,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "VISITPIEMONTE (the Region’s tourism agency) publishes this stage one way on Outdooractive, uphill from Gravere to Madonna della Losa (2.2 km, 380 m up, 1 h 12), and gives no return. ORMA walks it there and back on the same path: 4.4 km with 380 m up and 380 m down. The time, about 2 h 30, is measured by ORMA (DIN 33466), not the region’s. It is a shorter, steeper way to the Losa than stage 2 of the same trail, which ORMA also lists.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Gravere, above Susa, on Via Europa, the start the region gives; Gravere is served by SADEM buses.",
+        "sequence": "Walk out of Gravere along the road to Bastia, the hamlet where the painter Tino Aime lived. From Bastia climb to Alteretto on a white road in good condition, where a Tino Aime panel stands. From Alteretto an old mule track climbs quickly through the woods, past the ruined Case Moranda, to Madonna della Losa, its sanctuary and the old charterhouse, with another panel and a wide view from Susa to the Rocciamelone. Come back the same way.",
+        "switches": "Road from Gravere to Bastia; white road up to Alteretto; old mule track through the woods to Madonna della Losa; back the same way.",
+        "sources": [
+          {
+            "label": "VISITPIEMONTE, Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/802961886",
+            "authority": "VISITPIEMONTE (Regional Marketing and Promotion, Regione Piemonte)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The ruined Case Moranda, in the woods on the walk (Martj9 on Wikimedia Commons, CC BY-SA 4.0), 11 June 2023, 9 m from the line.",
+        route: "Official one-way walk of 2.2 km from Gravere, Via Europa, as VISITPIEMONTE (the Region’s tourism agency) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 46 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Gravere along the road to Bastia, the white road to Alteretto and the old mule track to Madonna della Losa, as the region describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.2 km, 380 m up and 0 m down, 1 h 12 (VISITPIEMONTE on Outdooractive). There and back on the same path: 4.4 km, 380 m up and 380 m down, between 820 m in Gravere and 1,200 m at Madonna della Losa; about 2 h 30 measured by ORMA (EU-DEM 25 m, DIN 33466), since the region times the stage one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "VISITPIEMONTE on Outdooractive, “Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa” (its tour page, with figures and line)",
+          "Comune di Gravere: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "No park, reserve or Natura 2000 site on the line (OSM protected areas around the line, checked 2 Dec 2026: the nearest, the Arnodera – Colle Montabone site, lies entirely east of it)",
+          "OpenStreetMap ways along the board’s line (46 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.6 km (out and back) is graded T2 (mountain path): the old mule track to the Losa is steep and stony, so take it slowly with older or short-legged dogs","All 380 m of climbing comes in the first 2 km: keep a steady pace and give your dog breaks and water","The road out of Gravere and the white road to Alteretto carry the odd car: keep your dog close on them"],
+      terrainType: "Village road, white road and old mule track",
+      shadeDescription: "Mostly shaded: broadleaf woods on the mule track; the road to Bastia and the meadows at Alteretto and the Losa are open.",
+      terrainDescription: "A short, steep climb from Gravere, above Susa, to the sanctuary of Madonna della Losa: the road to Bastia, the hamlet where the painter Tino Aime lived, a white road to Alteretto, then an old mule track through the woods. Panels along the way show works by Tino Aime.",
+      waterDescription: "The page lists no fountain on the way: bring water and a bowl for your dog for the climb.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and close on the roads and in the hamlets.",
+      tips: "Start in Gravere, above Susa, reachable by SADEM bus: 2.2 km and 380 m of climb one way to Madonna della Losa, as the region lists, and the same way back, about 2 h 30 in all by ORMA’s estimate. Best from spring to autumn.",
+      sourceLinks: [
+        { label: "VISITPIEMONTE on Outdooractive, Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa", url: "https://www.outdooractive.com/it/r/802961886" },
+        { label: "Comune di Gravere – Sui passi di Tino Aime (the itinerary page)", url: "https://www.comune.gravere.to.it/it-it/vivere-il-comune/itinerari/sui-passi-di-tino-aime-45627-1-eae52467ade4fddb78740bee3c7d9d4a" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.122488, lng: 7.019593, label: "Gravere, Via Europa, the published start" },
+      desc: "Stage 2A of the “Sui passi di Tino Aime” trail: the short, steep way from Gravere above Susa by Bastia and Alteretto, then an old mule track through the woods to the sanctuary of Madonna della Losa, and back the same way. The region lists 2.2 km one way; there and back it is 4.4 km, about 2 h 30."
+    },
+    'piedmont-tino-aime-carboneri-frais': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont, VISITPIEMONTE (Regional Marketing and Promotion) on Outdooractive, backoffice scouting lane, runs of 1–2 December 2026 (batch 1); one way on the region’s page, walked there and back, owner rule of 12 November 2026).
+      // VISITPIEMONTE (the Region’s tourism agency) on Outdooractive: “Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the region gives the route one way only.
+      // Communes: Gravere (Case Carboneri) and Chiomonte (Frais); no commune dog rule found online: national rule. No park, reserve or Natura 2000 site on the line (OSM; the Arnodera – Colle Montabone site lies east of it). Roads: about 1.3 km out and back (25%): 710 m of an unnamed minor road and 630 m of Via Partigiani del Monte Assietta at Frais; no tertiary or bigger road; the rest forest track and path. OSM sac_scale: about 870 m (out and back) T2 (mountain_hiking): caution line. Not the live stage 2 (piedmont-tino-aime-gravere-losa): 2% of the one-way line is shared, a side branch west from the Case Carboneri. Top at 1,489 m: out of season in winter. Photo: the hamlet of La Croce on the walk, Commons, 31 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Case Carboneri – Comba – La Croce – Frais (Gravere and Chiomonte, Val di Susa)",
+      distance: 5.4,
+      elevation: 273,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "VISITPIEMONTE (the Region’s tourism agency) publishes this stage one way on Outdooractive, from the Case Carboneri to Frais (2.7 km, 245 m up and 28 m down, 1 h 01), and gives no return. ORMA walks it there and back on the same path: 5.4 km with 273 m up and 273 m down (the published up and down added). The time, about 2 h, is measured by ORMA (DIN 33466), not the region’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Sentiero dei Franchi junction by the Case Carboneri, above Gravere, the start the region gives; it is reached by car on the Pian del Frais road and then a dirt road in good condition.",
+        "sequence": "At the junction by the Case Carboneri take the Sentiero dei Franchi heading west. It crosses the hamlets of Comba and La Croce and reaches Frais, a small ski village in the commune of Chiomonte, where paths start for the Colle delle Vallette and the Colle dell’Assietta. Come back the same way.",
+        "switches": "Sentiero dei Franchi west from the junction by the Case Carboneri; through Comba and La Croce; into Frais; back the same way.",
+        "sources": [
+          {
+            "label": "VISITPIEMONTE, Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/802961889",
+            "authority": "VISITPIEMONTE (Regional Marketing and Promotion, Regione Piemonte)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The hamlet of La Croce, on the walk (Martj9 on Wikimedia Commons, CC BY-SA 4.0), 19 May 2024, 31 m from the line.",
+        route: "Official one-way walk of 2.7 km from The Sentiero dei Franchi junction by the Case Carboneri (Gravere), as VISITPIEMONTE (the Region’s tourism agency) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the junction by the Case Carboneri west on the Sentiero dei Franchi through Comba and La Croce to Frais, as the region describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.7 km, 245 m up and 28 m down, 1 h 01 (VISITPIEMONTE on Outdooractive). There and back on the same path: 5.4 km, 273 m up and 273 m down, between 1,257 m and 1,489 m at Frais; about 2 h measured by ORMA (EU-DEM 25 m, DIN 33466), since the region times the stage one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "VISITPIEMONTE on Outdooractive, “Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais” (its tour page, with figures and line)",
+          "Comuni di Gravere and Chiomonte: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "No park, reserve or Natura 2000 site on the line (OSM protected areas around the line, checked 2 Dec 2026: the nearest, the Arnodera – Colle Montabone site, lies entirely east of it)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 42,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 870 m (out and back) is graded T2 (mountain path): take the steeper stretches slowly with older or short-legged dogs","About a quarter of the walk is on minor roads, with Via Partigiani del Monte Assietta into Frais: keep your dog on a short lead there","Frais is a small ski village and the top is near 1,500 m: from late autumn to spring expect snow, ice and ski slopes"],
+      terrainType: "Forest track, mountain path and minor roads",
+      shadeDescription: "Partly shaded: larch woods on parts of the Sentiero dei Franchi; the hamlets and their meadows and the roads into Frais are open.",
+      terrainDescription: "A walk west along the Sentiero dei Franchi on the sunny side of the Val di Susa, from the Case Carboneri above Gravere through the old stone hamlets of Comba and La Croce to Frais, a small ski village of Chiomonte at about 1,490 m, and back: forest track, path and short stretches of minor road.",
+      waterDescription: "The page lists no fountain on the way; Frais has a bar and a restaurant in season. Bring water and a bowl for your dog.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and on a short lead on the roads into Frais.",
+      tips: "Start at the Sentiero dei Franchi junction by the Case Carboneri, reached by car on the Pian del Frais road and a dirt road: 2.7 km and 245 m of climb one way to Frais, as the region lists, and the same way back, about 2 h in all by ORMA’s estimate. Best from late spring to autumn.",
+      sourceLinks: [
+        { label: "VISITPIEMONTE on Outdooractive, Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais", url: "https://www.outdooractive.com/it/r/802961889" },
+        { label: "Comune di Gravere – Sui passi di Tino Aime (the itinerary page)", url: "https://www.comune.gravere.to.it/it-it/vivere-il-comune/itinerari/sui-passi-di-tino-aime-45627-1-eae52467ade4fddb78740bee3c7d9d4a" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.10845, lng: 7.018574, label: "The Sentiero dei Franchi junction by the Case Carboneri (Gravere), the published start" },
+      desc: "Stage 2B of the “Sui passi di Tino Aime” trail: west on the Sentiero dei Franchi from the Case Carboneri above Gravere, through the hamlets of Comba and La Croce, to Frais, the small ski village of Chiomonte, and back the same way. The region lists 2.7 km one way; there and back it is 5.4 km, about 2 h."
     }
   };
 

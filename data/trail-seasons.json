@@ -7401,6 +7401,18 @@
         "highPoint": 659
       }
     },
+    "piedmont-tino-aime-carboneri-frais": {
+      "highPoint": 1481,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1481
+      }
+    },
     "piedmont-tino-aime-gravere-losa": {
       "highPoint": 1332,
       "snow": {
@@ -7411,6 +7423,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1332
+      }
+    },
+    "piedmont-tino-aime-gravere-losa-direct": {
+      "highPoint": 1177,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1177
       }
     },
     "piedmont-tino-aime-losa-meana": {
@@ -10124,6 +10148,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 1205
+      }
+    },
+    "valle-po-alpetto-bule-loop": {
+      "highPoint": 2372,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2372
       }
     },
     "valley-view": {

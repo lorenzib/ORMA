@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valle-po-alpetto-bule-loop",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.04,
+    "ascentM": 760,
+    "highestPointM": 2372,
+    "expectedDuration": "6 h",
+    "difficulty": "Hard",
+    "shadePercent": 1
+  },
+  "trailhead": {
+    "lat": 44.665298,
+    "lng": 7.166062,
+    "label": "The car park at Meire Dacant (1,620 m) above Oncino, with picnic tables and a fountain, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Most of the walk is in the Monviso park, whose regulation asks for dogs on a lead.",
+    "T2 mountain path: steep zigzags through the rock barrier below the Rifugio Alpetto, and a path that is at times faint (but waymarked) from the lake to the Vallone Bulé; take care in fog.",
+    "Open ground between 1,620 m and 2,380 m with no shade: exposed to sun, wind and summer storms; carry water and a layer.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Alpetto and Vallone Bulé loop from Meire Dacant": "Anello del Rifugio Alpetto e del Vallone Bulé da Meire Dacant",
+    "The car park at Meire Dacant (1,620 m) above Oncino, with picnic tables and a fountain, the published start": "Il parcheggio di Meire Dacant (1.620 m) sopra Oncino, con tavolini e fontana, la partenza indicata",
+    "Most of the walk is in the Monviso park, whose regulation asks for dogs on a lead.": "Gran parte del percorso è nel Parco del Monviso, il cui regolamento chiede i cani al guinzaglio.",
+    "T2 mountain path: steep zigzags through the rock barrier below the Rifugio Alpetto, and a path that is at times faint (but waymarked) from the lake to the Vallone Bulé; take care in fog.": "Sentiero di montagna T2: ripidi tornantini nella barriera rocciosa sotto il Rifugio Alpetto e un sentiero a tratti poco evidente (ma segnalato) dal lago al Vallone Bulé; attenzione con la nebbia.",
+    "Open ground between 1,620 m and 2,380 m with no shade: exposed to sun, wind and summer storms; carry water and a layer.": "Terreno aperto tra 1.620 e 2.380 m senza ombra: esposto al sole, al vento e ai temporali estivi; porta acqua e uno strato in più."
+  }
+}
