@@ -37,30 +37,49 @@ const KEEP_TAGS = [
 
 // Same Overpass etiquette as the routes pipeline: real User-Agent,
 // exponential backoff, mirror fallback for 429/5xx from shared IPs.
+// Network failures (refused connection, a server that never answers)
+// are retried on the next mirror too: on 2 Dec 2026 overpass-api.de
+// refused connections and kumi.systems hung, and the job died on the
+// first throw because only HTTP status codes were retried.
 const ENDPOINTS = [
   'https://overpass-api.de/api/interpreter',
   'https://overpass.kumi.systems/api/interpreter',
+  'https://overpass.private.coffee/api/interpreter',
 ];
+const MAX_ATTEMPTS = 6;
+// The query asks Overpass for at most 180 s; give the answer a little
+// longer to arrive, then move on instead of waiting on a hung server.
+const REQUEST_TIMEOUT_MS = 210 * 1000;
+const RETRY_STATUSES = new Set([429, 500, 502, 503, 504]);
 
 async function overpass(query, attempt = 0){
   const endpoint = ENDPOINTS[attempt % ENDPOINTS.length];
-  const res = await fetch(endpoint, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/x-www-form-urlencoded',
-      'User-Agent': 'ORMA/1.0 (https://www.app-orma.com; POI refresh pipeline)',
-    },
-    body: 'data=' + encodeURIComponent(query),
-  });
-  if (res.status === 429 || res.status === 502 || res.status === 504) {
-    if (attempt >= 5) throw new Error(`Overpass gave ${res.status} after ${attempt + 1} tries`);
-    const wait = Math.pow(2, attempt) * 5000;
-    console.log(`  ${res.status} from ${endpoint}, retrying in ${wait / 1000}s...`);
-    await new Promise(r => setTimeout(r, wait));
-    return overpass(query, attempt + 1);
+  let res;
+  let problem;
+  try {
+    res = await fetch(endpoint, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/x-www-form-urlencoded',
+        'User-Agent': 'ORMA/1.0 (https://www.app-orma.com; POI refresh pipeline)',
+      },
+      body: 'data=' + encodeURIComponent(query),
+      signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+    });
+    if (RETRY_STATUSES.has(res.status)) problem = String(res.status);
+    else if (!res.ok) throw new Error(`HTTP ${res.status}: ${res.statusText}`);
+    else return await res.json();
+  } catch (err) {
+    if (err.message && err.message.startsWith('HTTP ')) throw err;
+    problem = (err.cause && (err.cause.code || err.cause.name)) || err.name || err.message;
   }
-  if (!res.ok) throw new Error(`HTTP ${res.status}: ${res.statusText}`);
-  return res.json();
+  if (attempt + 1 >= MAX_ATTEMPTS) {
+    throw new Error(`Overpass failed after ${attempt + 1} tries (last: ${problem} from ${endpoint})`);
+  }
+  const wait = Math.pow(2, attempt) * 5000;
+  console.log(`  ${problem} from ${endpoint}, trying the next server in ${wait / 1000}s...`);
+  await new Promise(r => setTimeout(r, wait));
+  return overpass(query, attempt + 1);
 }
 
 function toFeatures(osm){

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "roero-sentiero-del-gioco",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.14,
+    "ascentM": 149,
+    "highestPointM": 387,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 58
+  },
+  "trailhead": {
+    "lat": 44.790078,
+    "lng": 7.938826,
+    "label": "Piazza Maiolo in Santo Stefano Roero, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The trail runs along the edge of the Rocche, deep sandstone gullies with sheer drops: keep your dog close at the viewpoints and on the descent into the Rocche.",
+    "The walk starts with a short stretch on the provincial road and climbs a quiet tarmac lane: keep your dog on a lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Piazza Maiolo in Santo Stefano Roero, the published start": "Piazza Maiolo a Santo Stefano Roero, la partenza indicata",
+    "The trail runs along the edge of the Rocche, deep sandstone gullies with sheer drops: keep your dog close at the viewpoints and on the descent into the Rocche.": "Il sentiero corre lungo il bordo delle Rocche, profondi calanchi di arenaria con salti verticali: tieni il cane vicino ai belvedere e nella discesa nelle Rocche.",
+    "The walk starts with a short stretch on the provincial road and climbs a quiet tarmac lane: keep your dog on a lead there.": "All’inizio si percorre un breve tratto di strada provinciale e si sale su una stradina asfaltata poco trafficata: tieni il cane al guinzaglio."
+  }
+}

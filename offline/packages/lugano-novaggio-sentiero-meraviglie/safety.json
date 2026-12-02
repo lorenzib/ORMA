@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lugano-novaggio-sentiero-meraviglie",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 6.7,
+    "ascentM": 365,
+    "highestPointM": 648,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 83
+  },
+  "trailhead": {
+    "lat": 46.009887,
+    "lng": 8.857089,
+    "label": "The square by the church of San Siro in Novaggio, by the bus stop, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The board rates the walk T2, a mountain path: the paths down to the forge and along the river are narrow, rooty and slippery when wet, so keep your dog close there.",
+    "The Maglio sits by a waterfall and the Magliasina runs fast after rain: keep your dog out of the river and away from the old mine entrances.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentiero delle meraviglie from Novaggio": "Il Sentiero delle meraviglie da Novaggio",
+    "The square by the church of San Siro in Novaggio, by the bus stop, the published start": "La piazza presso la chiesa di San Siro a Novaggio, alla fermata dell’autopostale, la partenza ufficiale",
+    "The board rates the walk T2, a mountain path: the paths down to the forge and along the river are narrow, rooty and slippery when wet, so keep your dog close there.": "Il portale classifica il percorso T2, sentiero di montagna: i sentieri verso il maglio e lungo il fiume sono stretti, con radici e scivolosi quando sono bagnati, quindi lì tieni il cane vicino.",
+    "The Maglio sits by a waterfall and the Magliasina runs fast after rain: keep your dog out of the river and away from the old mine entrances.": "Il maglio si trova presso una cascata e la Magliasina dopo la pioggia è impetuosa: tieni il cane fuori dal fiume e lontano dagli imbocchi delle vecchie miniere."
+  }
+}

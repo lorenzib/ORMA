@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lugano-melide-carona",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 325,
+    "highestPointM": 589,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 45.955624,
+    "lng": 8.948116,
+    "label": "Melide railway station, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The board rates the path T2, a mountain path: it is steep and cobbled, slippery when wet or under fallen leaves, so take it slowly on the way down.",
+    "The start crosses the cantonal road by Melide station: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Old path from Melide to Carona": "Il sentiero dei morti da Melide a Carona",
+    "Melide railway station, the published start": "La stazione ferroviaria di Melide, la partenza ufficiale",
+    "The board rates the path T2, a mountain path: it is steep and cobbled, slippery when wet or under fallen leaves, so take it slowly on the way down.": "Il portale classifica il sentiero T2, sentiero di montagna: è ripido e acciottolato, scivoloso quando è bagnato o coperto di foglie, quindi scendi con calma.",
+    "The start crosses the cantonal road by Melide station: keep your dog on a short lead there.": "La partenza attraversa la strada cantonale presso la stazione di Melide: lì tieni il cane al guinzaglio corto."
+  }
+}

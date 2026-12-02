@@ -81,8 +81,8 @@
 
   <section id="my-routes" hidden style="margin-top:24px;">
     <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
-      <div><h2 style="margin:0;font:700 25px 'Bricolage Grotesque',sans-serif;" data-i18n="page.saved.myRoutes">Drafts</h2><p style="margin:6px 0 0;color:var(--ink-soft);font-size:13px;" data-i18n="page.saved.draftRoutesSavedOnThis">Draft routes saved on this device. They are not ORMA-verified trails.</p></div>
-      <a href="route-planner.html" class="empty-state__action" data-i18n="page.saved.createADraftRoute">Create a draft route</a>
+      <div><h2 style="margin:0;font:700 25px 'Bricolage Grotesque',sans-serif;" data-i18n="page.saved.myRoutes">Drafts</h2><p id="savedRouteWhere" style="margin:6px 0 0;color:var(--ink-soft);font-size:13px;" data-i18n="page.saved.draftRoutesSavedOnThis">Draft routes saved on this device. They are not ORMA-verified trails.</p></div>
+      <a href="route-planner.html" class="empty-state__action" data-i18n="page.saved.createADraftRoute">Draw a route</a>
     </div>
     <div id="savedRouteList" style="display:grid;gap:12px;margin-top:18px;"></div>
     <div id="savedRouteEmpty" style="margin-top:16px;padding:18px;border:1px dashed var(--paper-line);border-radius:14px;color:var(--ink-soft);font-size:13px;" data-i18n="page.saved.noDraftRoutesAreSaved">No draft routes are saved on this device yet.</div>
@@ -172,7 +172,8 @@
 <script src="regions-runtime-manifest.js?v=20261121-7"></script>
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
 <script src="regions-config.js" defer></script>
-<script src="route-drafts.js?v=20261118-1"></script>
+<script src="route-drafts.js?v=20261202-1"></script>
+<script src="gpx-export.js"></script>
 <script>
   // A walk's name as the reader sees it (i18n.js); search also keeps the English one.
   function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && window.DoloPawsI18n; return i18n && typeof i18n.trailName === 'function' ? i18n.trailName(trail) : String((trail && trail.name) || ''); }
@@ -207,6 +208,16 @@ document.addEventListener('DOMContentLoaded', function(){
     if(!routeList || !window.DoloPawsRouteDrafts) return;
     var records = window.DoloPawsRouteDrafts.read();
     routeEmpty.hidden = records.length > 0;
+    // Logged in, drafts are kept in the account and follow it to another
+    // device; a guest's stay on this one. The two lines say which.
+    var inAccount = window.DoloPawsRouteDrafts.inAccount();
+    [[document.getElementById('savedRouteWhere'), inAccount ? 'page.saved.draftRoutesInAccount' : 'page.saved.draftRoutesSavedOnThis'],
+     [routeEmpty, inAccount ? 'page.saved.noDraftRoutesInAccount' : 'page.saved.noDraftRoutesAreSaved']].forEach(function(pair){
+      if(!pair[0] || pair[0].getAttribute('data-i18n') === pair[1]) return;
+      pair[0].setAttribute('data-i18n', pair[1]);
+      if(typeof window.t === 'function') pair[0].textContent = window.t(pair[1]);
+    });
+    var ghost = "display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1.5px solid var(--paper-line);border-radius:10px;background:none;color:var(--ink);font:700 12.5px 'Inter',sans-serif;text-decoration:none;cursor:pointer;";
     routeList.innerHTML = records.map(function(record){
       var distance = record.distanceM < 1000
         ? Math.round(record.distanceM / 10) * 10 + ' m'
@@ -215,8 +226,36 @@ document.addEventListener('DOMContentLoaded', function(){
       var dateLabel = Number.isNaN(date.getTime()) ? '' : date.toLocaleDateString();
       return '<article style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px;border:1px solid var(--paper-line);border-radius:14px;background:var(--card);">' +
         '<div><strong style="display:block;font-size:15px;">' + esc(record.name) + '</strong><span style="display:block;margin-top:5px;color:var(--ink-soft);font-size:12px;">' + esc(distance + (dateLabel ? ' · ' + tx('Saved {date}', { date: dateLabel }) : '')) + '</span></div>' +
-        '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end;"><a href="route-planner.html?route=' + encodeURIComponent(record.id) + '" class="empty-state__action">' + tx('Open') + '</a><button type="button" data-remove-route="' + esc(record.id) + '" class="save save-btn">' + tx('Delete') + '</button></div></article>';
+        '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end;">' +
+        '<a href="walk.html?route=' + encodeURIComponent(record.id) + '" class="empty-state__action">' + tx('Walk it') + '</a>' +
+        '<a href="route-planner.html?route=' + encodeURIComponent(record.id) + '" style="' + ghost + '">' + tx('Edit') + '</a>' +
+        '<button type="button" data-rename-route="' + esc(record.id) + '" style="' + ghost + '">' + tx('Rename') + '</button>' +
+        '<button type="button" data-gpx-route="' + esc(record.id) + '" style="' + ghost + '">GPX</button>' +
+        '<button type="button" data-remove-route="' + esc(record.id) + '" style="' + ghost + '">' + tx('Delete') + '</button></div></article>';
     }).join('');
+    routeList.querySelectorAll('[data-rename-route]').forEach(function(button){
+      button.addEventListener('click', function(){
+        var record = window.DoloPawsRouteDrafts.find(button.dataset.renameRoute);
+        if(!record) return;
+        var name = window.prompt(tx('Name this route'), record.name);
+        if(name === null) return;
+        window.DoloPawsRouteDrafts.rename(record.id, name);
+        renderDraftRoutes();
+      });
+    });
+    routeList.querySelectorAll('[data-gpx-route]').forEach(function(button){
+      button.addEventListener('click', function(){
+        var record = window.DoloPawsRouteDrafts.find(button.dataset.gpxRoute);
+        if(!record || !window.DoloPawsGpxExport) return;
+        try {
+          window.DoloPawsGpxExport.download({
+            name: record.name,
+            path: record.path,
+            startPoint: { lat: record.path[0][0], lng: record.path[0][1], label: tx('Start') },
+          });
+        } catch(error){ window.alert(error && error.message ? error.message : tx('File downloads are unavailable in this browser.')); }
+      });
+    });
     routeList.querySelectorAll('[data-remove-route]').forEach(function(button){
       button.addEventListener('click', function(){
         window.DoloPawsRouteDrafts.remove(button.dataset.removeRoute);
@@ -225,6 +264,8 @@ document.addEventListener('DOMContentLoaded', function(){
     });
   }
   renderDraftRoutes();
+  // Drafts drawn on another device arrive once the account has answered.
+  window.addEventListener('orma-drafts-synced', renderDraftRoutes);
 
   // Saved has three tabs: Trails and Drafts on this page, On this phone on
   // downloads.html. #drafts (or the older #my-routes) opens Drafts.

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lugano-vico-morcote-sentiero-sensi",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.1,
+    "ascentM": 90,
+    "highestPointM": 599,
+    "expectedDuration": "45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 72
+  },
+  "trailhead": {
+    "lat": 45.929782,
+    "lng": 8.921226,
+    "label": "Vico Morcote, by the Al Böcc restaurant on the Strada da Carona, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Part of the Sentiero dei sensi is rough, rocky ground (T2 on OSM): keep your dog close on the uneven bits.",
+    "The loop starts and ends on the Strada da Carona, a narrow road with traffic: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Path of the senses at Vico Morcote": "Il sentiero dei sensi a Vico Morcote",
+    "Vico Morcote, by the Al Böcc restaurant on the Strada da Carona, the published start": "Vico Morcote, presso il ristorante Al Böcc sulla Strada da Carona, la partenza ufficiale",
+    "Part of the Sentiero dei sensi is rough, rocky ground (T2 on OSM): keep your dog close on the uneven bits.": "Parte del Sentiero dei sensi è su terreno sassoso e irregolare (T2 su OSM): nei tratti accidentati tieni il cane vicino.",
+    "The loop starts and ends on the Strada da Carona, a narrow road with traffic: keep your dog on a short lead there.": "L’anello parte e arriva sulla Strada da Carona, una strada stretta con traffico: lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -509,6 +509,37 @@
         if (moreMenu.open && !moreMenu.contains(e.target)) moreMenu.open = false;
       });
     }
+    // Out of season (21 Nov review): the first action is "Save for June",
+    // which saves the walk, and Record moves into More. In season, Record
+    // stays first. Same backInSeason rule as the season tag.
+    const seasonForActions = window.DoloPawsTrailSeasonWords;
+    const backMonth = seasonForActions && seasonForActions.backInSeason
+      ? seasonForActions.backInSeason(t.season, new Date().getMonth() + 1) : null;
+    const saveForSeason = $('tdSaveForSeason');
+    const saveHeart = $('detailSaveBtn');
+    const heroRecord = $('heroStartHike');
+    const moreRecord = $('tdMoreRecord');
+    if (backMonth && saveForSeason && saveHeart) {
+      const month = seasonForActions.monthName(backMonth);
+      const heartIcon = (filled) => '<svg width="20" height="20" viewBox="0 0 24 24" fill="' + (filled ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>';
+      const paintSaveForSeason = () => {
+        const saved = saveHeart.classList.contains('saved');
+        saveForSeason.innerHTML = heartIcon(saved) + ' ' + esc(saved ? tx('Saved for {month}', { month }) : tx('Save for {month}', { month }));
+        saveForSeason.setAttribute('aria-pressed', String(saved));
+      };
+      paintSaveForSeason();
+      new MutationObserver(paintSaveForSeason).observe(saveHeart, { attributes: true, attributeFilter: ['class'] });
+      saveForSeason.addEventListener('click', () => saveHeart.click());
+      saveForSeason.hidden = false;
+      document.documentElement.classList.add('td-out-of-season');
+      if (heroRecord && moreRecord) {
+        // Record shows in More whenever the page offers it.
+        const syncMoreRecord = () => { moreRecord.hidden = !document.getElementById('mapStartHikeBtn'); };
+        syncMoreRecord();
+        new MutationObserver(syncMoreRecord).observe(heroRecord, { attributes: true, attributeFilter: ['hidden'] });
+        moreRecord.addEventListener('click', () => heroRecord.click());
+      }
+    }
     const shareBtn = $('detailShareBtn');
     const sharePop = $('tdSharePop');
     if (shareBtn && sharePop) {

@@ -94,7 +94,10 @@
     document.getElementById('obImage').src = step.image;
     document.getElementById('obTitle').textContent = step.title;
     document.getElementById('obBody').textContent = step.body;
-    document.getElementById('obBack').hidden = i === 0;
+    // A reader sent here from a trail goes back to it after the wizard.
+  var returnTo = new URLSearchParams(window.location.search).get('next') || '';
+  var returnQuery = /^[a-z0-9][a-z0-9._\/-]*\.html(?:\?[^#]*)?$/i.test(returnTo) ? '&next=' + encodeURIComponent(returnTo) : '';
+  document.getElementById('obBack').hidden = i === 0;
     document.getElementById('obNext').textContent = last ? tx('Create your dog’s profile →') : tx('Next');
     dashes.innerHTML = '';
     STEPS.forEach(function(_, idx){
@@ -105,7 +108,7 @@
   }
   document.getElementById('obBack').addEventListener('click', function(){ if(i > 0){ i--; render(); } });
   document.getElementById('obNext').addEventListener('click', function(){
-    if(i === STEPS.length - 1){ window.location.href = '/?wizard=1'; return; }
+    if(i === STEPS.length - 1){ window.location.href = '/?wizard=1' + returnQuery; return; }
     i++;
     render();
   });
