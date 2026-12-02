@@ -19,6 +19,9 @@
 
   var recorder = window.DoloPawsWalkRecorder.createRecorder();
   var uid = null;
+  // No account yet: the walk is recorded and kept on this phone, and an
+  // account is offered once it is saved (audit finding 12).
+  var GUEST_UID = 'guest';
   var watchId = null;
   var tickTimer = null;
   var draftTimer = null;
@@ -575,6 +578,8 @@
   function clearDraft(){ try { localStorage.removeItem(draftKey()); } catch(e){} }
 
   function tryRestoreDraft(){
+    // A walk already under way (a guest who signs in mid-walk) keeps going.
+    if(recorder.status !== 'idle') return;
     var snap = null;
     try { snap = JSON.parse(localStorage.getItem(draftKey()) || 'null'); } catch(e){}
     if(!snap || !Array.isArray(snap.points) || !snap.points.length) return;
@@ -599,6 +604,7 @@
     // is new. The journal page pushes it up on its next sync, which is also
     // how a walk recorded offline or on a restored session reaches the account.
     entry.updatedAt = now;
+    var guest = uid === GUEST_UID;
     try {
       var entries = [];
       try { entries = JSON.parse(localStorage.getItem(journalKey())) || []; } catch(e){}
@@ -607,13 +613,21 @@
       localStorage.setItem(journalKey(), JSON.stringify(entries));
     } catch(e){}
     clearDraft();
+    if(guest){ showGuestSaved(); return; }
     // The journal opens on this walk, asking for a photo and who came along.
     window.location.href = 'journal.html?saved=' + encodeURIComponent(entry.id);
   }
 
+  // A guest's walk stays on this phone. The account is offered now, once
+  // there is something worth keeping; signing up moves the walk in.
+  function showGuestSaved(){
+    if(els.gate) els.gate.hidden = false;
+    else window.location.href = '/';
+  }
+
   // ---- Controls ------------------------------------------------------
   els.start.addEventListener('click', function(){
-    if(!uid){ els.gate.hidden = false; return; }
+    if(!uid) enterMember(GUEST_UID, null);
     // Ask for the screen lock here, in the tap itself. Asked later, from the
     // geolocation callback, the request has lost its user gesture; a browser
     // that refuses it lets the screen sleep, the page freeze, and the walk
@@ -653,7 +667,7 @@
     if(recorder.status === 'recording' || recorder.status === 'paused') saveDraft();
   });
 
-  // ---- Boot: needs an account so the walk lands in the right journal --
+  // ---- Boot: an account's journal, or a guest's walk on this phone ----
   function cachedMember(){
     try {
       var summary = JSON.parse(localStorage.getItem('dolopaws-profile-summary') || 'null');
@@ -664,10 +678,16 @@
   function enterMember(memberUid, summary){
     if(!memberUid) return false;
     els.gate.hidden = true;
+    // Mid-walk sign-in keeps recording; the walk is saved to the account.
     uid = memberUid;
-    if(summary && summary.name) els.dog.textContent = tx('Walking with {name}', { name: summary.name });
+    if(memberUid === GUEST_UID) els.dog.textContent = tx('Recording on this phone');
+    else if(summary && summary.name) els.dog.textContent = tx('Walking with {name}', { name: summary.name });
     if(bootedUid === memberUid) return true;
     bootedUid = memberUid;
+    var store = window.DoloPawsJournalStore;
+    if(memberUid !== GUEST_UID && store && store.adoptGuestWalks){
+      try { store.adoptGuestWalks(localStorage, memberUid); } catch(e){}
+    }
     tryRestoreDraft();
     // Prime the map and the live-position dot even before Start.
     requestCurrentPosition();
@@ -686,9 +706,8 @@
       enterMember(summary.uid, summary);
       return;
     }
-    uid = null;
-    bootedUid = null;
-    els.gate.hidden = false;
+    // No account: record as a guest, on this phone.
+    enterMember(GUEST_UID, null);
   }
 
   // onChange is firebase-init's own registry, it fires for every auth

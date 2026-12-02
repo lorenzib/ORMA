@@ -93,6 +93,19 @@ describe('OFF-03 offline package ownership metadata', () => {
       .resolves.toBe('legacy-owner-unknown');
   });
 
+  // Audit finding 12: a guest can save a map, marked as this phone's guest.
+  test('a guest saves a map on this phone without naming anyone', async () => {
+    const guest = await window.DoloPawsOffline.ownerMarkerFor(null);
+    const member = await window.DoloPawsOffline.ownerMarkerFor({ uid: 'firebase-user-1' });
+    expect(guest).toMatch(/^v1:[a-f0-9]{64}$/);
+    expect(guest).not.toBe(member);
+    for(const user of [null, { uid: 'firebase-user-1' }]){
+      await expect(window.DoloPawsOffline.ownershipState({ ownerMarker: guest }, user))
+        .resolves.toBe('this-phone-guest');
+    }
+    expect(window.DoloPawsOffline.ownershipLabel('this-phone-guest')).toBe('downloaded on this phone');
+  });
+
   test('migrates legacy package metadata into IndexedDB without losing ownership', async () => {
     const legacy = {
       cacheName:'dolopaws-trail-lago-carezza-beta',
@@ -175,6 +188,7 @@ describe('OFF-03 offline package ownership metadata', () => {
       'current-account',
       'another-account',
       'signed-out-owner-retained',
+      'this-phone-guest',
       'legacy-owner-unknown',
     ].map(window.DoloPawsOffline.ownershipLabel);
 
