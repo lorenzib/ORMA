@@ -424,6 +424,10 @@
     ['Alpe Devero', 46.3080, 8.2560, 'Val Formazza – Antigorio', 'piedmont', 'verbano-cusio-ossola'],
     ['Formazza', 46.3760, 8.4260, 'Val Formazza – Antigorio', 'piedmont', 'verbano-cusio-ossola'],
     ['Santa Maria Maggiore', 46.1340, 8.4610, 'Valle Vigezzo', 'piedmont', 'verbano-cusio-ossola'],
+    // Lake Mergozzo and the hills above Lake Orta (Distretto Turistico dei Laghi
+    // walks, 2 Dec 2026; village centres from OSM).
+    ['Mergozzo', 45.9617, 8.4434, 'Lago di Mergozzo – Lake Maggiore', 'piedmont', 'verbano-cusio-ossola'],
+    ['Ameno', 45.7889, 8.4395, 'Lago d\'Orta', 'piedmont', 'novara'],
     ['Re / Valle Vigezzo', 46.1280, 8.5480, 'Valle Vigezzo', 'piedmont', 'verbano-cusio-ossola'],
     ['Macugnaga', 45.9690, 7.9660, 'Macugnaga – Valle Anzasca', 'piedmont', 'verbano-cusio-ossola'],
     ['Bannio Anzino', 46.0020, 8.1520, 'Macugnaga – Valle Anzasca', 'piedmont', 'verbano-cusio-ossola'],
@@ -525,6 +529,9 @@
     ['Colle di Velva', 44.2840, 9.5578, 'Val Petronio – Val di Vara', 'liguria', 'genova'],
     ['Casa del Romano (Antola)', 44.5911, 9.2038, 'Antola – Val Trebbia', 'liguria', 'genova'],
     ['Varigotti (Finale Ligure)', 44.1822, 8.4000, 'Finalese', 'liguria', 'savona'],
+    // The Monferrato Astigiano: the village of Rocchetta Tanaro, beside its
+    // natural park (Nominatim, 2 Dec 2026).
+    ['Rocchetta Tanaro', 44.8587, 8.3457, 'Monferrato Astigiano', 'piedmont', 'asti'],
     // The Piedmont side of the Ligurian Apennines: Volpara at the head of Val
     // Borbera, below Monte Giarolo (Albera Ligure, province of Alessandria).
     ['Volpara (Albera Ligure)', 44.7140, 9.1226, 'Val Borbera – Monte Giarolo', 'piedmont', 'alessandria'],

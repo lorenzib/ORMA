@@ -48,6 +48,8 @@ const GENERATED = [
   'board-trails-data.js', 'osm-trails-data.js', 'osm-trails-savoy-data.js', 'browse-trails.html', 'sitemap.xml',
   'data/regions-manifest.json', 'regions-runtime-manifest.js', 'data/generated/trail-validation-report.json',
   'data/elevation-cache-board.json', 'trail-app.bundle.js', 'trail-routing-coverage.js',
+  // build-offline-packages.js rewrites the whole registry from offline/packages/.
+  'offline-packages.js',
 ];
 const GENERATED_DIRS = ['trails/', 'it/', 'data/regions/', 'data/trail-details/', 'data/trail-text-it/', 'offline/'];
 const HAND = [AUDITS, ROUTE_SOURCES, SLUGS, IMAGES, SEASONS, IT_NAMES, LINES, COUNT_TEST];
@@ -617,4 +619,4 @@ if (require.main === module) {
   main().then(code => { process.exitCode = code; }).catch(error => { console.error(`[board-batch] ${error.message}`); process.exitCode = 1; });
 }
 
-module.exports = { unionJson, ADD_ONLY_JSON, combineSpecs, TRAIN_STEPS, keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };
+module.exports = { GENERATED, unionJson, ADD_ONLY_JSON, combineSpecs, TRAIN_STEPS, keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };
