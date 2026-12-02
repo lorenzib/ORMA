@@ -167,7 +167,7 @@
   function recent(list, uid){
     const section = el('section', 'app-you-section');
     const head = el('div', 'app-you-hrow');
-    head.appendChild(el('h2', 'app-you-h', label('appYou.yourWalks', 'Your walks')));
+    head.appendChild(el('h2', 'app-you-h', label('appYou.yourWalks', 'My walks')));
     if(list.length){
       const all = el('a', 'app-you-all', label('appYou.all', 'All'));
       all.href = '/journal.html';

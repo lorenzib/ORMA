@@ -13,7 +13,7 @@ const { generatedDirectoryPattern } = require('./scripts/generated-directories')
 // The Italian copies under it/ name each place once too, in Italian.
 const NAMES = [
   { file:'browse-trails.html', label:'Trails', labelIt:'Sentieri' },
-  { file:'safety-guide.html', label:'Safety library', labelIt:'Guide di sicurezza' },
+  { file:'safety-guide.html', label:'Dog safety', labelIt:'Sicurezza del cane' },
 ];
 
 // One shared list of what a build writes, so this walker cannot go stale on
@@ -72,8 +72,8 @@ describe('one place, one name', () => {
     expect(browse).toContain('<h1 id="trailCountHeading" data-i18n="account.nav.browse">Trails</h1>');
 
     const safety = fs.readFileSync('safety-guide.html', 'utf8');
-    expect(safety).toContain('<span class="topnav-page">Safety library</span>');
-    expect(safety).toContain('<h1>Safety library</h1>');
+    expect(safety).toContain('<span class="topnav-page">Dog safety</span>');
+    expect(safety).toContain('<h1>Dog safety</h1>');
   });
 
   test('and so does every dictionary that has a word for it', () => {
@@ -82,7 +82,7 @@ describe('one place, one name', () => {
     // label depended on which page you were reading it from.
     const english = i18n.slice(0, i18n.indexOf("'nav.browse': 'Esplora"));
     for(const key of ['saved.nav.safety', 'account.nav.safety']){
-      expect(english).toContain(`'${key}': 'Safety library',`);
+      expect(english).toContain(`'${key}': 'Dog safety',`);
     }
     for(const key of ['saved.nav.browse', 'account.nav.browse']){
       expect(english).toContain(`'${key}': 'Trails',`);
@@ -93,7 +93,7 @@ describe('one place, one name', () => {
   test('the generator writes the same names, or regeneration undoes this', () => {
     const generator = fs.readFileSync(path.join('scripts', 'generate-trail-pages.js'), 'utf8');
     expect(generator).toContain(">${L('Trails')}</a>");
-    expect(generator).toContain(">${L('Safety library')}</a>");
+    expect(generator).toContain(">${L('Dog safety')}</a>");
     expect(generator).not.toContain('>Safety guide</a>');
     expect(generator).not.toContain('>Browse all Trails</a>');
   });
