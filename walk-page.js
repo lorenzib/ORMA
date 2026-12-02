@@ -124,6 +124,7 @@
       map.addLayer({ id: 'base-hillshade', type: 'hillshade', source: 'terrain-dem',
         paint: { 'hillshade-exaggeration': 0.25, 'hillshade-shadow-color': '#5A5548', 'hillshade-method': 'igor' } },
         style.networkLayerId(map));
+      addPlannedRoute(style);
       map.addSource('walk', { type: 'geojson', data: routeGeo() });
       map.addLayer({ id: 'walk-line', type: 'line', source: 'walk',
         paint: { 'line-color': '#C4652F', 'line-width': 4 },
@@ -139,6 +140,47 @@
       installMapControls();
       updatePositionSource();
     });
+  }
+
+  // "Walk it" on a saved draft opens the recorder with ?route=<id>: the
+  // drawn line sits under the recording so the walker can follow it. Drafts
+  // live on the device they were drawn on, so a phone that does not have
+  // this one says so instead of showing an empty map without a word.
+  function plannedRoute(){
+    var id = new URLSearchParams(window.location.search).get('route');
+    if(!id) return null;
+    var drafts = window.DoloPawsRouteDrafts;
+    return { draft: drafts && drafts.find ? drafts.find(id) : null };
+  }
+  // Said as soon as the page opens, map or no map.
+  (function notePlannedRoute(){
+    var planned = plannedRoute();
+    var note = document.getElementById('wrNote');
+    if(!planned || !note) return;
+    var say = function(){
+      note.removeAttribute('data-i18n');
+      note.textContent = planned.draft
+        ? tx('Your drawn route is on the map.') + ' ' + (window.t ? window.t('page.walk.keepTheScreenOnWhile') : 'Keep the screen on while recording, background tracking needs the page open.')
+        : tx('This route is not saved on this phone. Open Saved → Drafts on the device where you drew it and download its GPX.');
+    };
+    say();
+    window.addEventListener('dolopaws-i18n-ready', say, { once: true });
+  })();
+  function addPlannedRoute(style){
+    var planned = plannedRoute();
+    var draft = planned && planned.draft;
+    if(!draft) return;
+    var line = draft.path.map(function(p){ return [p[1], p[0]]; });
+    map.addSource('walk-planned', { type: 'geojson', data: { type: 'Feature', geometry: { type: 'LineString', coordinates: line } } });
+    map.addLayer({ id: 'walk-planned-line', type: 'line', source: 'walk-planned',
+      paint: { 'line-color': '#5B4A8A', 'line-width': 3, 'line-opacity': .75 },
+      layout: { 'line-cap': 'round', 'line-join': 'round' } }, style.walkLineBeforeId(map));
+    // Before the first GPS fix the map shows the whole drawn route.
+    if(!latestFix){
+      var west = Infinity, south = Infinity, east = -Infinity, north = -Infinity;
+      line.forEach(function(c){ west = Math.min(west, c[0]); east = Math.max(east, c[0]); south = Math.min(south, c[1]); north = Math.max(north, c[1]); });
+      try { map.fitBounds([[west, south], [east, north]], { padding: 48, duration: 0, maxZoom: 16 }); } catch(e){}
+    }
   }
 
   function routeGeo(){
