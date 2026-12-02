@@ -47,7 +47,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',sans-ser
       <button type="button" class="planner-shape" data-planner-shape="out-and-back" aria-pressed="false" data-i18n="page.routePlanner.outBack">Out &amp; back</button>
     </div>
     <p id="plannerStatus" class="planner-status" role="status" aria-live="polite" data-i18n="page.routePlanner.tapTheMapToChoose">Tap the map to choose your start. Pick somewhere you can reach easily: a car park, bus stop, village or lift station.</p>
-    <div class="planner-summary"><span>Distance<strong id="plannerDistance">, </strong></span><span>Ascent<strong id="plannerAscent">, </strong></span><span>Points<strong id="plannerPointCount">0 / 25</strong></span></div>
+    <div class="planner-summary"><span>Distance<strong id="plannerDistance">–</strong></span><span>Ascent<strong id="plannerAscent">–</strong></span><span>Points<strong id="plannerPointCount">0 / 25</strong></span></div>
     <section id="plannerFit" class="planner-fit" aria-live="polite" aria-label="Fit for your dog" data-i18n-aria-label="page.routePlanner.fitForYourDog" hidden></section>
     <div id="plannerAdjust" class="planner-adjust" hidden>
       <span class="planner-adjust-tag" data-i18n="page.routePlanner.yourVersion">Your version · not Verified</span>
@@ -58,7 +58,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',sans-ser
     <div class="planner-actions">
       <button id="plannerUndo" type="button" disabled data-i18n="page.routePlanner.undo">Undo</button><button id="plannerReset" type="button" disabled data-i18n="page.routePlanner.startAgain">Start again</button>
       <button id="plannerFinish" type="button" class="primary" disabled data-i18n="page.routePlanner.closeLoop">Close loop</button><button id="plannerSave" type="button" class="primary" disabled data-i18n="page.routePlanner.saveDraft">Save draft</button>
-      <a id="plannerSavedLink" href="saved.html#my-routes" hidden data-i18n="page.routePlanner.viewMyRoutes">View my routes</a>
+      <a id="plannerSavedLink" href="saved.html#drafts" hidden data-i18n="page.routePlanner.viewMyRoutes">View my drafts</a>
     </div>
     <p class="planner-note" data-i18n="page.routePlanner.thisIsNotAnOrmaverified"><strong>This is not an ORMA-verified trail.</strong> A route calculated from OpenStreetMap data does not confirm legal access, signs, surface, hazards, weather or suitability for your dog. Check locally before walking.</p>
   </section>
