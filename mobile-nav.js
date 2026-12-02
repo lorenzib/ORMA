@@ -377,6 +377,28 @@
     } catch(e){ return null; }
   }
 
+  // "We sent you a verification link", once, after a new account is made.
+  function showVerifyNotice(){
+    let email = '';
+    try {
+      email = sessionStorage.getItem('orma-verify-notice') || '';
+      sessionStorage.removeItem('orma-verify-notice');
+    } catch(err){}
+    if(!email || !document.body) return;
+    const note = document.createElement('div');
+    note.className = 'dw-toast dw-toast--in';
+    note.setAttribute('role', 'status');
+    note.style.maxWidth = 'min(440px, calc(100vw - 32px))';
+    note.style.textAlign = 'center';
+    note.style.lineHeight = '1.45';
+    note.textContent = copy('auth.verifySent', 'We sent a verification link to {email}. Open it to confirm your address.').replace('{email}', email);
+    document.body.appendChild(note);
+    setTimeout(() => note.remove(), 9000);
+  }
+  window.addEventListener('orma-verify-notice', showVerifyNotice);
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', showVerifyNotice, { once:true });
+  else showVerifyNotice();
+
   if(navEl && linksEl){
     const brand = navEl.querySelector('.brand');
     const brandHref = (brand && brand.getAttribute('href')) || '/';
@@ -763,7 +785,7 @@
             });
           }
           // i18n first, auth-ui's modal copy calls window.t().
-          const script = loadScript('i18n.js?v=20261202-70')
+          const script = loadScript('i18n.js?v=20261202-91')
             .then(() => loadScript('auth-ui.js?v=20261201-53'));
           // import() inside a classic script resolves against THIS script's
           // URL (the site root), not the page, resolve explicitly against
