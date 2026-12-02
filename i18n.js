@@ -4486,9 +4486,47 @@
     }, true);
   }
 
+  // ---- Language switch in the footer ----------------------------------------
+  // The header has no language toggle (2026-07 design pass) and Account
+  // settings needs a login, so a guest who opened an Italian link had no way
+  // back to English. Every page's footer now ends with the other language.
+  function switchLanguage(next){
+    try { localStorage.setItem(STORAGE_KEY, next); } catch (e) {}
+    const path = location.pathname;
+    // An /it/ page is Italian whatever is saved: English is its twin page.
+    if (next === 'en' && /^\/it\//.test(path)) {
+      location.href = path.replace(/^\/it\//, '/') + location.search + location.hash;
+      return;
+    }
+    if (next === 'it') {
+      const match = ITALIAN_COPY.exec(path);
+      if (match) {
+        location.href = '/it/' + match[1].replace(/^index\.html$/, '') + location.search + location.hash;
+        return;
+      }
+    }
+    location.reload();
+  }
+  function injectFooterLanguage(){
+    const base = document.querySelector('footer.site-footer .hp-footer-base');
+    if (!base || base.querySelector('.footer-lang')) return;
+    const other = lang === 'it' ? 'en' : 'it';
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'footer-lang';
+    btn.lang = other;
+    btn.textContent = other === 'it' ? 'Italiano' : 'English';
+    btn.setAttribute('aria-label', other === 'it' ? 'Leggi ORMA in italiano' : 'Read ORMA in English');
+    btn.style.cssText = 'background:none;border:0;padding:0;font:inherit;font-size:12px;color:#D4DED3;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:24px;';
+    btn.addEventListener('click', () => switchLanguage(other));
+    // Beside Privacy and Terms where the footer has them.
+    (base.querySelector('.hp-footer-legal') || base).appendChild(btn);
+  }
+
   function init(){
     applyTranslations();
     routeToItalianCopies();
+    injectFooterLanguage();
     window.dispatchEvent(new CustomEvent('dolopaws-i18n-ready', { detail:{ lang } }));
     // 2026-07 design pass: no language toggle in the header. Language now
     // changes from Account settings (settings.html → Units & language);
