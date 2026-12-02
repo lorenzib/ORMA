@@ -3691,6 +3691,30 @@
         "highPoint": 633
       }
     },
+    "laghi-ameno-anello-azzurro": {
+      "highPoint": 536,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 536
+      }
+    },
+    "laghi-mergozzo-montorfano": {
+      "highPoint": 344,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 344
+      }
+    },
     "lago-braies": {
       "highPoint": 1500,
       "recommended": {
@@ -4282,6 +4306,21 @@
         }
       }
     },
+    "malga-bissina-val-di-fumo": {
+      "highPoint": 1882,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1882
+      }
+    },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "highPoint": 1561,
       "recommended": {
@@ -4616,6 +4655,18 @@
         }
       }
     },
+    "mezzolombardo-giro-dei-ponti": {
+      "highPoint": 223,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 223
+      }
+    },
     "mezzolombardo-val-del-ri": {
       "highPoint": 984,
       "snow": {
@@ -4626,6 +4677,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 984
+      }
+    },
+    "monferrato-rocchetta-tanaro-parco": {
+      "highPoint": 219,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 219
       }
     },
     "monterovere-rio-torto": {

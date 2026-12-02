@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mezzolombardo-giro-dei-ponti",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3,
+    "ascentM": 10,
+    "highestPointM": 223,
+    "expectedDuration": "45 min",
+    "difficulty": "Easy",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 46.219165,
+    "lng": 11.102606,
+    "label": "The Ponte della Fosina on the Noce, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2191987,
+      "lng": 11.1031506,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2170324,
+      "lng": 11.1033109,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The path is a busy cycle path: keep your dog on a short lead and to the side when bikes pass.",
+    "The crossing of the Ponte della Retta runs beside the SS43 for about 90 m: keep your dog close on the bridge.",
+    "The Noce is fast and cold: keep your dog out of the water.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Giro dei Ponti along the Noce": "Giro dei Ponti lungo il Noce",
+    "The Ponte della Fosina on the Noce, the published start": "Il Ponte della Fosina sul Noce, la partenza ufficiale",
+    "The path is a busy cycle path: keep your dog on a short lead and to the side when bikes pass.": "Il percorso è una pista ciclabile frequentata: tieni il cane al guinzaglio corto e di lato quando passano le bici.",
+    "The crossing of the Ponte della Retta runs beside the SS43 for about 90 m: keep your dog close on the bridge.": "L’attraversamento del Ponte della Retta corre accanto alla SS43 per circa 90 m: tieni il cane vicino sul ponte.",
+    "The Noce is fast and cold: keep your dog out of the water.": "Il Noce è veloce e freddo: tieni il cane fuori dall’acqua."
+  }
+}
