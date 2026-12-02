@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "trailId": "albiano-lago-di-santa-colomba",
+  "name": "Up to the Lago di Santa Colomba from Albiano",
+  "version": "2026.12.02-beta.1",
+  "generatedAt": "2026-12-02T12:50:33.509Z",
+  "scoringVersion": "1.10.0",
+  "verificationStatus": "source-verified",
+  "packageBytes": 561992,
+  "packageBudgetBytes": 5242880,
+  "bounds": {
+    "south": 46.11917,
+    "west": 11.1743,
+    "north": 46.14386,
+    "east": 11.20102
+  },
+  "image": {
+    "width": 1200,
+    "height": 1600
+  },
+  "mapCorridor": {
+    "strategy": "fixed-bounds-svg-v1",
+    "scaleLevels": [
+      1
+    ],
+    "width": 1200,
+    "height": 1600
+  },
+  "routingGraph": {
+    "strategy": "osm-walking-graph-v1",
+    "nodeCount": 2881,
+    "edgeCount": 2937,
+    "trailNodeCount": 237,
+    "maxRejoinRouteM": 1500
+  },
+  "elevationProfile": {
+    "strategy": "route-profile-v1",
+    "pointCount": 14,
+    "distanceKm": 6.9,
+    "ascentM": 261,
+    "source": "ORMA route profile",
+    "demPackaged": false
+  },
+  "evidence": {
+    "version": "1.0.0",
+    "tier": "mapped",
+    "tierLabel": "Mapped route",
+    "categories": {
+      "route": {
+        "sourceState": "mapped",
+        "sourceLabel": "Mapped data",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      },
+      "water": {
+        "sourceState": "mapped",
+        "sourceLabel": "Mapped data",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      },
+      "heat": {
+        "sourceState": "unknown",
+        "sourceLabel": "Evidence unknown",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      },
+      "exposure": {
+        "sourceState": "unknown",
+        "sourceLabel": "Evidence unknown",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      },
+      "livestock": {
+        "sourceState": "unknown",
+        "sourceLabel": "Evidence unknown",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      },
+      "surfaceHazards": {
+        "sourceState": "unknown",
+        "sourceLabel": "Evidence unknown",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      },
+      "access": {
+        "sourceState": "unknown",
+        "sourceLabel": "Evidence unknown",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      }
+    }
+  },
+  "attribution": "Route data © ORMA; © OpenStreetMap contributors where applicable",
+  "licenceUrl": "https://www.openstreetmap.org/copyright",
+  "resources": [
+    {
+      "role": "shell",
+      "required": true,
+      "label": "Offline trail page",
+      "url": "/offline/trail.html",
+      "bytes": 8882,
+      "sha256": "dd318d4d668e40f5960f4f2aeb5fd3137d713746aaf06fd99a69424e69e8e5a3"
+    },
+    {
+      "role": "style",
+      "required": true,
+      "label": "Offline trail styles",
+      "url": "/offline/offline.css",
+      "bytes": 10613,
+      "sha256": "d9404017fdccc0b8d9e69f71622fa70e8d213793bfe1eeccc512d3175b601851"
+    },
+    {
+      "role": "app",
+      "required": true,
+      "label": "Offline trail application",
+      "url": "/offline/offline-app.js",
+      "bytes": 52799,
+      "sha256": "5b0765e79c80d976357c0c2c7c3184f3b4464ebcc781ac9aa90ea10d881183e8"
+    },
+    {
+      "role": "gps-policy",
+      "required": true,
+      "label": "GPS safety policy",
+      "url": "/hike-gps-policy.js",
+      "bytes": 3987,
+      "sha256": "752e25b27a0843cfb7c3dd38958a220ea86d045564bd6d0e956e788d62f9d23a"
+    },
+    {
+      "role": "route-rejoin",
+      "required": true,
+      "label": "Offline route rejoin guidance",
+      "url": "/route-rejoin.js",
+      "bytes": 2981,
+      "sha256": "da9f712e32f9abc39071092a88c5876d297a831b75a7e0d6392c0dbde7e34c96"
+    },
+    {
+      "role": "hike-distance",
+      "required": true,
+      "label": "Direction-neutral walked distance",
+      "url": "/hike-distance.js",
+      "bytes": 2828,
+      "sha256": "d320ca20b3b59a7961834da24ca3367ba898f6850ec7206d051f9bbb9c614175"
+    },
+    {
+      "role": "footpath-router",
+      "required": true,
+      "label": "Offline mapped footpath router",
+      "url": "/footpath-router.js",
+      "bytes": 12815,
+      "sha256": "6d1aa1e1d9de371505d1bb4f006f38c2c0978abeaacb0436b27af5c4e696ad61"
+    },
+    {
+      "role": "elevation-engine",
+      "required": true,
+      "label": "Offline route elevation engine",
+      "url": "/offline-elevation.js",
+      "bytes": 2575,
+      "sha256": "6200f5e716264112ff69d82cade64f1c9df0b96674e76d9b83ae388360de77ec"
+    },
+    {
+      "role": "session",
+      "required": true,
+      "label": "Durable hike session",
+      "url": "/hike-session.js",
+      "bytes": 6484,
+      "sha256": "825cf5b9e27acc260f408e224ec2d5c3d84c27373ff2f6c98ac06fc07c01f72d"
+    },
+    {
+      "role": "completion",
+      "required": true,
+      "label": "Durable hike completion",
+      "url": "/hike-completions.js",
+      "bytes": 6065,
+      "sha256": "0abbaafe655171cc19251c14888c94e1f5c99e9c1e5c428bd8a632ee69f1fc00"
+    },
+    {
+      "role": "outcome",
+      "required": true,
+      "label": "Private post-hike outcome",
+      "url": "/post-hike-outcomes.js",
+      "bytes": 11204,
+      "sha256": "2c851a286d24d2c832075864e267e0f8714d78ee68076ae9ded5c71aabdf3c00"
+    },
+    {
+      "role": "map",
+      "required": true,
+      "label": "Up to the Lago di Santa Colomba from Albiano OSM offline map",
+      "url": "map.svg",
+      "bytes": 272329,
+      "sha256": "22c5409144bc75977713a525ccd9e0a7ca6cbad4044f6dedce2a1b931a540018"
+    },
+    {
+      "role": "route",
+      "required": true,
+      "label": "Up to the Lago di Santa Colomba from Albiano route",
+      "url": "route.geojson",
+      "bytes": 24910,
+      "sha256": "05af753e2ee7e2df15a022e50847f3aec8845c2b806f1319d6e7b7391b6828c4"
+    },
+    {
+      "role": "footpath-network",
+      "required": true,
+      "label": "Up to the Lago di Santa Colomba from Albiano routable footpath corridor",
+      "url": "footpath-network.json",
+      "bytes": 140937,
+      "sha256": "87f1b7b3de85730beb0112563993d1bf54aae0ff1b14652303d069a3a1fb6171"
+    },
+    {
+      "role": "elevation-profile",
+      "required": true,
+      "label": "Up to the Lago di Santa Colomba from Albiano stored route elevation profile",
+      "url": "elevation-profile.json",
+      "bytes": 832,
+      "sha256": "8ad1a02b93f2de0039b8fca8e12ea93d42ce3e8f822e3cd1d8be52e84302290b"
+    },
+    {
+      "role": "safety",
+      "required": true,
+      "label": "Up to the Lago di Santa Colomba from Albiano safety information",
+      "url": "safety.json",
+      "bytes": 1751,
+      "sha256": "c11ff9ff33e2f7d4253d48936067c99b3a113abe8b625f226ee1ee323c288a38"
+    }
+  ]
+}

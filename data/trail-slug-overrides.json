@@ -2708,6 +2708,31 @@
       "name": "The First World War trenches of the Nagià Grom",
       "slug": "trincee-nagia-grom-mori",
       "gloss": "a short loop from Manzano through the restored Austro-Hungarian trenches, caves, kitchens and gun posts of the Nagià Grom, between the Vallagarina and Lake Garda"
+    },
+    "nosellari-lago-di-lavarone": {
+      "name": "From Nosellari to the Lago di Lavarone",
+      "slug": "nosellari-lago-di-lavarone",
+      "gloss": "the old cattle lane from Nosellari through the hamlet of Pra’ di Sopra to the Lago di Lavarone, round the lake on the footpath and back"
+    },
+    "tret-cascata-punto-panoramico": {
+      "name": "To the Tret waterfall viewpoint",
+      "slug": "cascata-di-tret-punto-panoramico",
+      "gloss": "a level gravel road from Tret across wide meadows to a fenced viewpoint high above the Cascata di Tret, and back the same way"
+    },
+    "mezzolombardo-val-del-ri": {
+      "name": "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella",
+      "slug": "val-del-ri-mezzolombardo-fai",
+      "gloss": "SAT path 602B from the church of San Pietro above Mezzolombardo steeply up the Val del Ri to the edge of Fai della Paganella, and back the same way"
+    },
+    "bosentino-madonna-del-feles": {
+      "name": "The Madonna del Feles walk in the Parco delle Fratte",
+      "slug": "madonna-del-feles-parco-delle-fratte",
+      "gloss": "a quiet walk from the sanctuary of the Madonna del Feles above Bosentino through the woods and clearings of the Parco delle Fratte to a view over the Lago di Caldonazzo, and back"
+    },
+    "albiano-lago-di-santa-colomba": {
+      "name": "Up to the Lago di Santa Colomba from Albiano",
+      "slug": "albiano-lago-di-santa-colomba",
+      "gloss": "a gentle climb from Albiano up a wooded side valley past the Palù Acquadiva reed marsh to the Lago di Santa Colomba, round the lake and back the same way"
     }
   }
 }

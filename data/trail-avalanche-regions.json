@@ -33,6 +33,13 @@
       ],
       "highPoint": 1134
     },
+    "albiano-lago-di-santa-colomba": {
+      "regions": [
+        "IT-32-TN-03",
+        "IT-32-TN-15"
+      ],
+      "highPoint": 948
+    },
     "alleghe-dolomiti-in-miniatura": {
       "regions": [
         "IT-34-BL-01"
@@ -212,6 +219,12 @@
         "IT-25-SO-03"
       ],
       "highPoint": 2131
+    },
+    "bosentino-madonna-del-feles": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 897
     },
     "brentonico-cazzano": {
       "regions": [
@@ -1320,6 +1333,12 @@
       ],
       "highPoint": 1629
     },
+    "mezzolombardo-val-del-ri": {
+      "regions": [
+        "IT-32-TN-11"
+      ],
+      "highPoint": 984
+    },
     "mori-nagia-grom": {
       "regions": [
         "IT-32-TN-03"
@@ -1331,6 +1350,12 @@
         "IT-32-TN-03"
       ],
       "highPoint": 500
+    },
+    "nosellari-lago-di-lavarone": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 1166
     },
     "nuvolau": {
       "regions": [
@@ -2714,6 +2739,13 @@
         "IT-32-TN-11"
       ],
       "highPoint": 791
+    },
+    "tret-cascata-punto-panoramico": {
+      "regions": [
+        "IT-32-BZ-16",
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1167
     },
     "val-tanaro-monte-galero": {
       "regions": [

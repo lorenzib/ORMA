@@ -54,6 +54,23 @@
       }
     },
     {
+      "id": "albiano-lago-di-santa-colomba",
+      "approvedReviewId": "commons-albiano-lago-di-santa-colomba-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-811024816.jpg",
+        "heroImage": "images/trails/trentino-811024816.jpg",
+        "imageAlt": "A still lake reflects the sky and a ring of dark conifer woods, framed by reeds and overhanging branches",
+        "imageCredit": "The Lago di Santa Colomba from its shore path, on the walk",
+        "imageCreditText": "The Lago di Santa Colomba from its shore path, on the walk by Matteo Ianeselli",
+        "imageCreator": "Matteo Ianeselli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Civezzano-lake_Santa_Colomba_4.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "alleghe-dolomiti-in-miniatura",
       "approvedReviewId": "commons-alleghe-dolomiti-in-miniatura-on-route",
       "approvedAt": "2026-11-16T10:00:00.000Z",
@@ -747,6 +764,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_direction_Bormio_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bosentino-madonna-del-feles",
+      "approvedReviewId": "mapillary-bosentino-madonna-del-feles-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-810515607.jpg",
+        "heroImage": "images/trails/trentino-810515607.jpg",
+        "imageAlt": "A gravel path runs beside a wooden rail fence under tall trees, with a small wooden shrine and a sunny lawn beyond",
+        "imageCredit": "The gravel path beside a wooden fence under the trees, on the walk",
+        "imageCreditText": "The gravel path beside a wooden fence under the trees, on the walk by giubar",
+        "imageCreator": "giubar",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1040341247674523",
         "imageSourceType": "licensed-source"
       }
     },
@@ -4660,6 +4694,23 @@
       }
     },
     {
+      "id": "mezzolombardo-val-del-ri",
+      "approvedReviewId": "commons-mezzolombardo-val-del-ri-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-10854032.jpg",
+        "heroImage": "images/trails/trentino-10854032.jpg",
+        "imageAlt": "A pale stone bell tower with a grey spire beside a small church roof, in front of steep wooded slopes and grey cliffs",
+        "imageCredit": "The church of San Pietro above Mezzolombardo, where path 602B starts",
+        "imageCreditText": "The church of San Pietro above Mezzolombardo, where path 602B starts by Montepiana",
+        "imageCreator": "Montepiana",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mezzolombardo_-_Chiesa_di_San_Pietro_-_2023-09-22_23-15-58_001.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "mori-nagia-grom",
       "approvedReviewId": "mapillary-mori-nagia-grom-on-route",
       "approvedAt": "2026-12-01T22:30:00.000Z",
@@ -4690,6 +4741,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Anaconda_Supertrail_am_Gardasee_-_panoramio_(7).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "nosellari-lago-di-lavarone",
+      "approvedReviewId": "commons-nosellari-lago-di-lavarone-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-18620673.jpg",
+        "heroImage": "images/trails/trentino-18620673.jpg",
+        "imageAlt": "A gravel footpath runs along the reedy shore of a calm blue lake, with walkers, a large old hotel and wooded hills on the far side",
+        "imageCredit": "The Lago di Lavarone and its lakeside footpath, on the walk",
+        "imageCreditText": "The Lago di Lavarone and its lakeside footpath, on the walk by Matteo Ianeselli",
+        "imageCreator": "Matteo Ianeselli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lavarone-lake_Lavarone_2.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -9204,6 +9272,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1122567858616106",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tret-cascata-punto-panoramico",
+      "approvedReviewId": "mapillary-tret-cascata-punto-panoramico-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-802194328.jpg",
+        "heroImage": "images/trails/trentino-802194328.jpg",
+        "imageAlt": "A worn grassy path leads across a sunny meadow into the shade of leafy trees, with a wooded rock face behind",
+        "imageCredit": "The grassy way across the meadows towards the waterfall, on the walk",
+        "imageCreditText": "The grassy way across the meadows towards the waterfall, on the walk by mikki65",
+        "imageCreator": "mikki65",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=4002528503156869",
         "imageSourceType": "licensed-source"
       }
     },

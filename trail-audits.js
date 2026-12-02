@@ -81444,7 +81444,7 @@
     'arco-sentiero-dell-olivo': {
       // Hand audit: 1 December 2026, verified on arrival (Trentino batch 3, board walk on Outdooractive).
       // Garda Trentino on Outdooractive: “Sentiero dell’Olivo”, drawn on 91 OSM ways along its published line (data/board-line-routes.geojson).
-      // Commune: Arco; no dog line (owner call 1 Dec 2026: Arco’s own regulation is not online). No park, reserve or Natura 2000 site. Roads: Strada Varignano Padaro, a tertiary road, about 100 m on the line (130 m near it), under 300 m; village lanes, Via Lomego and the pedestrian streets of the old town together under half the walk. Grade T1. The page offers a signed shortcut after point 8 (5 km, 175 m): by the owner’s 30 Nov rule the walk is built as the board’s own drawn line, and the shortcut is not offered. The line keeps off the Coste di Baone walk’s steep OSM T4 pitch, which stays held. High point 230 m: a winter walk.
+      // Commune: Arco (Regolamento intercomunale di polizia urbana, DCC 50 of 30 Dec 2024, Art. 28 c.1: dogs on a lead of at most 1.5 m; the regulation covers the whole commune, Art. 1; c.2: dogs may not drink straight from public fountains). No park, reserve or Natura 2000 site. Roads: Strada Varignano Padaro, a tertiary road, about 100 m on the line (130 m near it), under 300 m; village lanes, Via Lomego and the pedestrian streets of the old town together under half the walk. Grade T1. The page offers a signed shortcut after point 8 (5 km, 175 m): by the owner’s 30 Nov rule the walk is built as the board’s own drawn line, and the shortcut is not offered. The line keeps off the Coste di Baone walk’s steep OSM T4 pitch, which stays held. High point 230 m: a winter walk.
       // The stored line follows the board’s own line, 100% each way.
       area: "Arco – Castello – Coste di Baone – Vigne – Dosso di Romarzollo",
       distance: 7.2,
@@ -81483,7 +81483,8 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "Garda Trentino, “Sentiero dell’Olivo” (Outdooractive tour 805823235, with figures, directions and line)",
-          "Comune di Arco: no police or animal regulation with a dog rule is published online; no park, reserve or Natura 2000 site on the line",
+          "Comune di Arco, Regolamento intercomunale di polizia urbana (DCC 50 of 30 December 2024), Art. 28 c.1: dogs must be kept on a lead of at most 1.5 m; c.2: dogs may not drink straight from public fountains; Art. 1: the regulation applies to the whole commune",
+          "No park, reserve or Natura 2000 site on the line",
           "OpenStreetMap ways along the board’s line (91 ways), road, surface, woodland and water data"
         ],
         date: '2026-12-01'
@@ -81496,10 +81497,11 @@
       shadeDescription: "Mostly open among the olive trees and below the Coste di Baone; some shade in the old town and the Arboreto.",
       terrainDescription: "A loop through the olive groves of Arco, with more than 40,000 olive trees between the town and the rock faces of the Coste di Baone. Fourteen installations along the way tell the story of olive growing on Lake Garda: history, soils, the local Casaliva variety, the harvest and the oil mill. The path passes dry-stone walls, scree and viewpoints over the valley to the Olif de Bòtes, one of the oldest olive trees on Lake Garda, then goes through the village of Vigne and over the Dosso di Romarzollo back into the medieval centre.",
       waterDescription: "OSM maps drinking water in Arco at the start, among them the Fontana del Mosè at about km 0.3, at about km 0.8, km 2.5 and km 4.2 on the way, and several more between km 6.3 and km 6.7 back in town. Bring a bowl for your dog.",
-      dogNotes: "The path runs through working olive groves: keep your dog on the path and out of the trees, especially at harvest time in October and November.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Arco’s police regulation requires one, and dogs may not drink straight from the public fountains, so bring a bowl. The path runs through working olive groves: keep your dog out of the trees, especially at harvest time in October and November.",
       tips: "Park at Caneve or in one of Arco’s paid car parks, as Garda Trentino suggests: 7.2 km with 300 m of climb in about 3 h. Best from autumn to spring: in summer the olive groves are hot and open.",
       sourceLinks: [
         { label: "Garda Trentino, Sentiero dell’Olivo (Outdooractive)", url: "https://www.outdooractive.com/it/r/805823235" },
+        { label: "Comune di Arco, Regolamento intercomunale di polizia urbana (PDF), Art. 28", url: "https://www.comune.arco.tn.it/content/download/5638/122700/5/Regolamento_intercomunale_polizia_urbana.pdf" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.917925, lng: 10.883783, label: "The Garda Trentino info point on Viale delle Palme in Arco, the published start" },
@@ -82577,6 +82579,348 @@
       ],
       startPoint: { lat: 45.864732, lng: 10.94991, label: "The meadow by the bus stop at the start of Manzano, the published start" },
       desc: "A short loop from Manzano through the restored First World War trenches, caves and gun posts of the Nagià Grom, with views of Lake Garda. 1.5 km, about 1 h 45 with time to look round."
+    },
+    'nosellari-lago-di-lavarone': {
+      // Hand audit: 2 December 2026, verified on arrival (Trentino batch 5, board walks on Outdooractive).
+      // APT Alpe Cimbra on Outdooractive: “Nosellari – Lago di Lavarone”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Folgaria for Nosellari and Pra’ di Sopra (Regolamento di polizia urbana 2019, Art. 36 c.1 b: a lead on streets and in places open to the public, at most 1.5 m in urban areas) and Lavarone for the lake (no police or animal regulation with a dog rule is published online). No park, reserve or Natura 2000 site on the line. Roads: no main road on the line; lanes 36% (the paved lane to Pra’ di Sopra and the lakeside road), under half; Via Giovanni Prati (secondary) runs within 6 m for about 50 m by the lake, not walked. Grade Media on the page, OSM all T1 or unmarked. High point 1,134 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% and 97%.
+      area: "Nosellari – Lago di Lavarone (Alpe Cimbra)",
+      distance: 4.3,
+      elevation: 114,
+      hours: '1.3',
+      routeShape: 'loop',
+      routeShapeNote: "A lollipop, as APT Alpe Cimbra draws it: out to the lake through Pra’ di Sopra, round the lake, and back the same way, with a short different path down from Pra’ di Sopra at the end.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Nosellari on the Alpe Cimbra, on the east side of the village just above the church. Trentino Trasporti buses link Nosellari with Folgaria and Lavarone.",
+        "sequence": "Walk up the little paved lane: after a couple of bends it comes out on the road to the nearby hamlet of Pra’ di Sopra. In the small square, look in at the chapel of San Rocco, then follow the signs gently up the slope and over the brow to the south shore of the Lago di Lavarone. Turn right on the road and you soon join the footpath that goes all the way round the lake. Back where you joined it, retrace the way out to Pra’ di Sopra. There, instead of the same lane, turn right below the long row of terraced houses, and after the fountain take the path on the left down to Nosellari, which it reaches from the west.",
+        "switches": "The paved lane up from Nosellari; the road to Pra’ di Sopra and its chapel of San Rocco; over the brow to the south shore; right on the road onto the lakeside footpath, round the lake; back to Pra’ di Sopra; right below the terraced houses, past the fountain, the path left down to Nosellari.",
+        "sources": [
+          {
+            "label": "APT Alpe Cimbra, Nosellari – Lago di Lavarone (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/18620673",
+            "authority": "Azienda per il Turismo Alpe Cimbra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lago di Lavarone and its lakeside footpath, on the walk (Matteo Ianeselli on Wikimedia Commons, CC BY-SA 3.0), 6 June 2010, 20 m from the line.",
+        route: "Official loop of 4.3 km from Nosellari, just above the church, as APT Alpe Cimbra on Outdooractive publishes it; the stored line is drawn on 23 OSM ways along the published line, 4.4 km, with 100% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From Nosellari, the old lane through Pra’ di Sopra to the Lago di Lavarone, the footpath round the lake, and back through Pra’ di Sopra to Nosellari.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 1 (OSM nodes 1385993836, 4332502998, 1346814157).",
+        elevation: "Official: 4.3 km, 114 m up and down, 1:18 h, Media, between 1,020 m and 1,134 m (APT Alpe Cimbra on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Alpe Cimbra, “Nosellari – Lago di Lavarone” (Outdooractive tour 18620673, with figures, directions and line)",
+          "Comune di Folgaria, Regolamento comunale in materia di polizia urbana (Commissario straordinario, deliberation 21 of 24 May 2019), Art. 36 c.1 b: dogs on a lead along streets and in other public places or places open to the public, at most 1.5 m in urban areas and places open to the public",
+          "Comune di Lavarone: no police or animal regulation with a dog rule is published online; no park, reserve or Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The footpath round the lake is busy in summer: keep your dog close","A short stretch follows the lakeside road before the footpath: keep your dog close for traffic"],
+      terrainType: "Paved lanes, gravel tracks and a lakeside footpath",
+      shadeDescription: "Mostly open, across hay meadows and along the lake; a few trees by the shore.",
+      terrainDescription: "An easy walk on the Alpe Cimbra plateau from Nosellari to the Lago di Lavarone, on the nineteenth-century lane that local people once used to take their cows to graze the meadows round the lake. The lake is one of the best-known places on the plateau: Sigmund Freud spent several holidays here in the early twentieth century, when it was still part of the Austrian Tyrol. A footpath goes all the way round it.",
+      waterDescription: "OSM maps drinking water in Nosellari near the start and in Pra’ di Sopra at about km 1, and there is a fountain below the terraced houses on the way back. The lake is half-way round. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m in Nosellari and Pra’ di Sopra: Folgaria’s police regulation requires one on streets and in places open to the public.",
+      tips: "Park in Nosellari or come by bus from Folgaria or Lavarone: 4.3 km, about 1 h 20. The Lido Marzari, the Bazzario Bistrò and the Ristorante Al Lago are on the lake.",
+      sourceLinks: [
+        { label: "APT Alpe Cimbra, Nosellari – Lago di Lavarone (Outdooractive)", url: "https://www.outdooractive.com/it/r/18620673" },
+        { label: "Comune di Folgaria, Regolamento di polizia urbana (PDF), Art. 36", url: "https://www.comune.folgaria.tn.it/content/download/572/8142/2/21%2B-%2BRegolamento%2BPolizia%2BUrbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 1.56, note: "The lane from Nosellari through Pra’ di Sopra to the south shore of the lake, on the way out." },
+        { from: 2.86, to: 4.41, note: "The same way back to Pra’ di Sopra and Nosellari: the page says “ripercorriamo all’incontrario il percorso fatto all’andata”." }
+      ],
+      startPoint: { lat: 45.929611, lng: 11.249821, label: "Nosellari, just above the church, the published start" },
+      desc: "An easy walk from Nosellari on the Alpe Cimbra along an old cattle lane to the Lago di Lavarone, where Freud spent his holidays, round the lake and back. 4.3 km, about 1 h 20."
+    },
+    'tret-cascata-punto-panoramico': {
+      // Hand audit: 2 December 2026, verified on arrival (Trentino batch 5, board walks on Outdooractive).
+      // APT Val di Non on Outdooractive: “Cascata di Tret passeggiata al punto panoramico”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes to the viewpoint and back, and its 1.5 km already includes the return (“Il rientro avviene lungo lo stesso tragitto”; no doubling). Commune: Borgo d’Anaunia (Regolamento di polizia urbana 2022, Art. 27 c.1 b: a lead of at most 1.5 m in urban areas and places open to the public). No park, reserve or Natura 2000 site on the line. Roads: none on the line beyond Via Cantone, the village lane at the start (lanes 18%). Grade Facile, T1. High point 1,158 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tret – Cascata di Tret (Val di Non)",
+      distance: 1.5,
+      elevation: 5,
+      hours: '0.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as APT Val di Non draws it: out to the viewpoint and back (1.5 km in all, 0:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start by the Albergo Aurora in Tret, a hamlet of Fondo in the upper Val di Non. Park in the picnic lay-by on the SS43 just before the turn for Tret, or take SAD bus 246 (Fondo–Merano) to the Tret turn, seven minutes from Fondo.",
+        "sequence": "From the Albergo Aurora go straight on along the forest road, ignoring path 541, which drops to the foot of the waterfall. The road crosses wide, open meadows. At a small bridge, a path protected by a wooden fence leaves on the left: it leads to the viewpoint right above the Cascata di Tret. Come back the same way.",
+        "switches": "Straight on along the forest road from the Albergo Aurora; past path 541 (not taken); across the meadows to the small bridge; the fenced path left to the viewpoint; back the same way.",
+        "sources": [
+          {
+            "label": "APT Val di Non, Cascata di Tret passeggiata al punto panoramico (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/802194328",
+            "authority": "APT Val di Non",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The grassy way across the meadows towards the waterfall, on the walk (mikki65 on Mapillary, CC BY-SA 4.0), 31 July 2020, 32 m from the line.",
+        route: "Official one-way walk of 1.5 km from Albergo Aurora in Tret, as APT Val di Non on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 1.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Albergo Aurora in Tret, the forest road across the meadows and the fenced path to the viewpoint above the Cascata di Tret, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 2351683105, 5036783852).",
+        elevation: "Official: 1.5 km there and back, 5 m up and down, 0:30 h, Facile, between 1,146 m and 1,158 m (APT Val di Non on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Val di Non, “Cascata di Tret passeggiata al punto panoramico” (Outdooractive tour 802194328, with figures, directions and line)",
+          "Comune di Borgo d’Anaunia, Regolamento di polizia urbana (DCC 19 of 16 May 2022), Art. 27 c.1 b: dogs on a lead of at most 1.5 m in urban areas and places open to the public",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The viewpoint is right above the drop of the waterfall: keep your dog on a short lead on the fenced path and at the viewpoint"],
+      terrainType: "Gravel forest road and a short fenced path",
+      shadeDescription: "Mostly open across the meadows; some trees by the bridge and the viewpoint.",
+      terrainDescription: "A short, almost level walk in the upper Val di Non, from the hamlet of Tret near Fondo along a comfortable gravel road across wide meadows to a viewpoint right above the Cascata di Tret. A steeper path, not part of this walk, goes down to the foot of the falls.",
+      waterDescription: "OSM maps drinking water in Tret at the start. The road crosses the stream above the falls at the small bridge. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m in Tret: Borgo d’Anaunia’s police regulation requires one in urban areas and places open to the public.",
+      tips: "An easy half hour, 1.5 km there and back. Park in the picnic lay-by on the SS43 before the Tret turn. The road goes on to San Felice in South Tyrol if you want a longer walk; that part is not drawn here.",
+      sourceLinks: [
+        { label: "APT Val di Non, Cascata di Tret passeggiata al punto panoramico (Outdooractive)", url: "https://www.outdooractive.com/it/r/802194328" },
+        { label: "Comune di Borgo d’Anaunia, Regolamento di polizia urbana (PDF), Art. 27", url: "https://www.comune.borgodanaunia.tn.it/content/download/1287/24103/2/Regolamento+di+Polizia+Urbana+Comune+di+Borgo+d%27Anaunia+approvato+con+delibera+del+Consiglio+Comunale+n.+19+del+16.05.2022.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.47861, lng: 11.136795, label: "Albergo Aurora in Tret, the published start" },
+      desc: "A short, level walk from Tret in the upper Val di Non along a gravel road across the meadows to a viewpoint above the Cascata di Tret, and back the same way. 1.5 km, about half an hour."
+    },
+    'mezzolombardo-val-del-ri': {
+      // Hand audit: 2 December 2026, verified on arrival (Trentino batch 5, board walks on Outdooractive).
+      // Visit Paganella on Outdooractive: “SAT 602B. Val del Ri”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Mezzolombardo (no police regulation: the mayor wrote in 2021 that the commune has none; no dog rule online) and Fai della Paganella (Ordinanza sindacale 023/2026: a lead in public areas and areas of public use; dogs barred from parks, gardens, stream beds and public green areas where signs say so). No park, reserve or Natura 2000 site on the line. Roads: the SP64 is crossed once each way at 810 m (it runs within 6 m for about 70 m at the crossing); lanes 11%. Built as a there-and-back on the board’s one-way line (owner rule: one-way walks as same-path there-and-back): 9.4 km, 715 m up and down; the time is the board’s own, 2:30 up and 1:50 back (“fare rientro al punto di partenza per lo stesso percorso (1.50 h)”). Grade Media, SAT E; OSM marks the path sac hiking (T1). High point 941 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mezzolombardo – Val del Ri – Fai della Paganella (Piana Rotaliana)",
+      distance: 9.4,
+      elevation: 715,
+      hours: '4.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way: Visit Paganella publishes the walk one way up to Fai della Paganella (4.7 km, 715 m up) and gives 1:50 h for the way back the same way; ORMA draws the same line back to Mezzolombardo.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park in the marked spaces near the Ristorante Pizzeria Al Duomo on Via Devigili in Mezzolombardo. Back at the roundabout of Piazza Cesare Battisti, walk up the lane beside the car park, almost opposite the Bar Stella; at the top turn left and walk uphill to the cemetery and church of San Pietro on the Colle San Pietro.",
+        "sequence": "At the cemetery take SAT path 602B, well marked and clear. It climbs steeply, with views over Mezzolombardo, to the picnic area at Al Monte in the Val del Ri (fork with 602C, 620 m, about 1 h 20). Carry on along the forest road, cross the SP64 (810 m, half an hour), and take the new path to the first houses of Fai della Paganella (fork with 603, 941 m, 40 minutes). Come back the same way, about 1 h 50.",
+        "switches": "Up to the cemetery on the Colle San Pietro; SAT 602B steeply up to the picnic area at Al Monte (fork 602C); the forest road; across the SP64; the new path to the edge of Fai della Paganella (fork 603); back the same way.",
+        "sources": [
+          {
+            "label": "Visit Paganella, SAT 602B. Val del Ri (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/10854032",
+            "authority": "Visit Paganella",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The church of San Pietro above Mezzolombardo, where path 602B starts (Montepiana on Wikimedia Commons, CC BY-SA 4.0), 6 June 2021, 15 m from the line.",
+        route: "Official one-way walk of 4.7 km from The cemetery and church of San Pietro above Mezzolombardo, as Visit Paganella on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 9.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "SAT 602B from the cemetery of San Pietro above Mezzolombardo up the Val del Ri, past the 602C fork and across the SP64, to the 603 fork at the edge of Fai della Paganella, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.7, km 4.3 (OSM nodes 12828395458, 4508560141, 1249154508).",
+        elevation: "Official: 4.7 km one way, 715 m of climb, 2:30 h up, Media (SAT grade E), between 226 m and 941 m (Visit Paganella on Outdooractive). Drawn there and back, the line measures 9.4 km with 715 m up and down; about 4 h 20 in all, with the board’s 1:50 h for the way back."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit Paganella, “SAT 602B. Val del Ri” (Outdooractive tour 10854032, with figures, directions and line)",
+          "Comune di Fai della Paganella, Ordinanza sindacale 023/2026 of 12 March 2026 on dogs: dogs on a lead in public areas and areas of public use; dogs may not be taken or left to roam in public parks, gardens, flower beds, stream beds or any public green area, where signs say so",
+          "Comune di Mezzolombardo: no police or animal regulation with a dog rule is published online (the mayor’s reply of 12 May 2021 says the commune has no police regulation); no park, reserve or Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The path climbs steeply from Mezzolombardo, 715 m in under 5 km: take it slowly with your dog and turn back if it tires","The low part faces the hot Piana Rotaliana: avoid summer afternoons and carry water","The path crosses the SP64 at 810 m, once each way: keep your dog on a lead at the crossing"],
+      terrainType: "Mountain path and forest road",
+      shadeDescription: "About a third in woodland; the steep lower part above Mezzolombardo is largely open.",
+      terrainDescription: "A well-marked SAT path from the old church of San Pietro above Mezzolombardo, on the floor of the Piana Rotaliana, up the Val del Ri to the edge of Fai della Paganella on its terrace high above the Adige valley. The first stretch climbs hard with views back over Mezzolombardo; above the picnic area at Al Monte a forest road and a newer path ease the gradient.",
+      waterDescription: "OSM maps drinking water at the picnic area at Al Monte (about km 1.9) and the Fontana bianca near the top (about km 4.4). The Rio Fai runs near the start. There are no refreshment points on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead in Fai della Paganella at the top: a 2026 mayor’s ordinance requires one in public areas, and bars dogs from stream beds and public green areas where signs say so.",
+      tips: "Start early in summer: the lower slopes catch the sun. 9.4 km there and back with 715 m of climb, about 4 h 20 by the board’s own times. The picnic area at Al Monte is a good place to rest, or to turn back for a shorter walk.",
+      sourceLinks: [
+        { label: "Visit Paganella, SAT 602B. Val del Ri (Outdooractive)", url: "https://www.outdooractive.com/it/r/10854032" },
+        { label: "Comune di Fai della Paganella, Ordinanza sindacale 023/2026 on dogs (PDF)", url: "https://www.comune.faidellapaganella.tn.it/ocmultibinary/download/2504/38792/1/39ad2cdf6a1fe98b640328eecd61c085.pdf/file/Divieto%2Bcani.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.209958, lng: 11.090757, label: "The cemetery and church of San Pietro above Mezzolombardo, the published start" },
+      desc: "A steady climb on SAT path 602B from the church of San Pietro above Mezzolombardo up the Val del Ri to the edge of Fai della Paganella, and back the same way. 9.4 km, 715 m of climb, about 4 h 20."
+    },
+    'bosentino-madonna-del-feles': {
+      // Hand audit: 2 December 2026, verified on arrival (Trentino batch 5, board walks on Outdooractive).
+      // APT Alpe Cimbra on Outdooractive: “I Luoghi del silenzio – Santuario Madonna del Fele”, drawn on 10 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Altopiano della Vigolana (Regolamento cani, DCC 24 of 8 June 2017, Art. 6 c.2 a: a lead on streets and public places, at most 1.5 m in urban areas and places open to the public; dogs barred from play and sports areas). The Parco delle Fratte is a commune park, not a protected area: dogs on a lead are allowed in public parks (c.3). No Natura 2000 site on the line. Roads: a short asphalt stretch (unclassified 90 m) and the service lane by the sanctuary; lanes 23%. Grade Facile, T1. High point 847 m: not a winter walk (just over the 800 m line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bosentino – Madonna del Feles (Altopiano della Vigolana)",
+      distance: 2.8,
+      elevation: 91,
+      hours: '0.83',
+      routeShape: 'loop',
+      routeShapeNote: "A lollipop, as APT Alpe Cimbra draws it: out from the sanctuary, a loop in the Parco delle Fratte, and back on the outward road (“Andata e ritorno (con tratto ad anello)”).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the sanctuary of the Madonna del Feles, above Bosentino on the Altopiano della Vigolana.",
+        "sequence": "Walk uphill towards Castel Vigolo. At the first fork take the path on the right to a short stretch of asphalt road. Carry on to the next fork, keep right and go a few metres downhill, then turn left onto a forest road into the Parco delle Fratte. In the park the way makes a loop among trees, clearings and farmed fields, to an open view over the Lago di Caldonazzo. Finish the loop past the vegetable gardens and the “Castagni dei Bambini di Bosentino” chestnut grove, rejoin the road you came on and walk back to the sanctuary.",
+        "switches": "Uphill towards Castel Vigolo; right on the path at the first fork; the short asphalt stretch; right and a few metres down at the next fork, then left on the forest road into the Parco delle Fratte; the loop to the view over the Lago di Caldonazzo; past the vegetable gardens and the children’s chestnut grove; back on the outward road to the sanctuary.",
+        "sources": [
+          {
+            "label": "APT Alpe Cimbra, I Luoghi del silenzio – Santuario Madonna del Fele (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/810515607",
+            "authority": "Azienda per il Turismo Alpe Cimbra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The gravel path beside a wooden fence under the trees, on the walk (giubar on Mapillary, CC BY-SA 4.0), 1 June 2025, 12 m from the line.",
+        route: "Official loop of 2.8 km from The car park of the sanctuary of the Madonna del Feles, as APT Alpe Cimbra on Outdooractive publishes it; the stored line is drawn on 10 OSM ways along the published line, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the sanctuary of the Madonna del Feles towards Castel Vigolo, the forest road into the Parco delle Fratte, the loop in the park, and back the same way to the sanctuary.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 2412292845).",
+        elevation: "Official: 2.8 km, 91 m up and down, 0:50 h (the page also says about 1 h 20 in all at an easy pace), Facile, T1, between 756 m and 847 m (APT Alpe Cimbra on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Alpe Cimbra, “I Luoghi del silenzio – Santuario Madonna del Fele” (Outdooractive tour 810515607, with figures, directions and line)",
+          "Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (DCC 24 of 8 June 2017), Art. 6 c.2 a: dogs on a lead along streets and other public places, at most 1.5 m in urban areas and places open to the public; dogs barred from children’s play areas and sports areas",
+          "OpenStreetMap ways along the board’s line (10 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 20,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The loop passes vegetable gardens and farmed fields: keep your dog on the path"],
+      terrainType: "Woodland paths, forest roads and a short asphalt stretch",
+      shadeDescription: "Woods and clearings in turn; about a fifth under trees, more in the park.",
+      terrainDescription: "One of the “Places of silence” of the Alpe Cimbra and the Vigolana: an easy walk from the little sanctuary of the Madonna del Feles above Bosentino, through woods, clearings and fields in the Parco delle Fratte, to an open view over the Lago di Caldonazzo among the green. On the way back it passes the vegetable gardens and the chestnut trees planted for the children of Bosentino.",
+      waterDescription: "OSM maps drinking water about 100 m from the start, by the sanctuary. No water on the loop: bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the Altopiano della Vigolana’s dog regulation requires one on streets and in public places, at most 1.5 m in urban areas and places open to the public.",
+      tips: "A gentle 2.8 km, under an hour (the board suggests 1 h 20 at an easy pace); good all year when there is no snow. Combine it with a look at Castel Vigolo.",
+      sourceLinks: [
+        { label: "APT Alpe Cimbra, I Luoghi del silenzio – Santuario Madonna del Fele (Outdooractive)", url: "https://www.outdooractive.com/it/r/810515607" },
+        { label: "Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (PDF), Art. 6", url: "https://www.comune.vigolana.tn.it/content/download/1288/26896/1/Regolamento%2Bdetenzione%2B%2C%2Bconduz.%2Be%2Bcirc.%2BCANI.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.74, note: "From the sanctuary towards Castel Vigolo and on to the Parco delle Fratte, on the way out." },
+        { from: 2.12, to: 2.88, note: "Back on the outward road to the sanctuary: the page says the loop rejoins “la strada dell’andata”." }
+      ],
+      startPoint: { lat: 46.004698, lng: 11.212601, label: "The car park of the sanctuary of the Madonna del Feles, the published start" },
+      desc: "A quiet, easy walk from the sanctuary of the Madonna del Feles above Bosentino through the Parco delle Fratte to a view over the Lago di Caldonazzo, and back. 2.8 km, under an hour."
+    },
+    'albiano-lago-di-santa-colomba': {
+      // Hand audit: 2 December 2026, verified on arrival (Trentino batch 5, board walks on Outdooractive).
+      // Rete di Riserve Val di Cembra Avisio on Outdooractive: “Salendo al Lago di Santa Colomba”, drawn on 36 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Albiano (Regolamento di polizia urbana 2003/2007, Art. 32: dogs always on a lead of at most 2 m on public land); the lake shore is shared with Civezzano. Protected: the ZSC IT3120102 Lago di Santa Colomba (about 16% of the line) and the Riserva locale Palù Acquadiva (A); the Rete di Riserve Val di Cembra Avisio publishes no dog rule for them. Roads: Via Piana at the start and end (residential and unclassified, 390 m in all); lanes 6%; the SP225 runs within 6 m for about 30 m, not walked. Grade Facile, T1. High point 937 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Albiano – Palù Acquadiva – Lago di Santa Colomba (Val di Cembra)",
+      distance: 6.9,
+      elevation: 261,
+      hours: '2.08',
+      routeShape: 'loop',
+      routeShapeNote: "A lollipop, as the Rete di Riserve Val di Cembra Avisio draws it: up the valley to the lake, round the lake, and back the same way.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Palazzetto dello Sport in Albiano, in the lower Val di Cembra, where there is parking.",
+        "sequence": "Take the lane, paved at first and then unsurfaced, that climbs gently along the left side of the small valley running south from Albiano, through woods of maple, lime, pine and beech, with spruce higher up, and hay meadows in between. Where the slope levels out you reach the Palù Acquadiva, a wetland now filled with a dense reed bed. Here leave the forest road for SAT path E473, which rounds the Dosso dei Brusadi and in about a quarter of an hour reaches the northern shore of the Lago di Santa Colomba, by three large wooden platforms beside a great spur of porphyry. Follow the footpath round the lake, then come back the same way to Albiano.",
+        "switches": "The lane up the left side of the valley from the Palazzetto dello Sport; at the Palù Acquadiva, SAT path E473 round the Dosso dei Brusadi; the wooden platforms on the north shore; the footpath round the Lago di Santa Colomba; back the same way.",
+        "sources": [
+          {
+            "label": "Rete di Riserve Val di Cembra Avisio, Salendo al Lago di Santa Colomba (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/811024816",
+            "authority": "Rete di Riserve Val di Cembra Avisio",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lago di Santa Colomba from its shore path, on the walk (Matteo Ianeselli on Wikimedia Commons, CC BY-SA 3.0), 4 July 2010, 5 m from the line.",
+        route: "Official loop of 6.9 km from The Palazzetto dello Sport in Albiano, as Rete di Riserve Val di Cembra Avisio on Outdooractive publishes it; the stored line is drawn on 36 OSM ways along the published line, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Palazzetto dello Sport in Albiano, the lane up the valley to the Palù Acquadiva, SAT path E473 to the Lago di Santa Colomba, round the lake, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.9 km, 261 m up and down, 2:05 h, Facile, T1, between 677 m and 937 m (Rete di Riserve Val di Cembra Avisio on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Rete di Riserve Val di Cembra Avisio, “Salendo al Lago di Santa Colomba” (Outdooractive tour 811024816, with figures, directions and line)",
+          "Comune di Albiano, Regolamento comunale di polizia urbana (DCC 12 of 26 March 2003, amended 2007), Art. 32 c.1–2: on public land dogs must always be on a lead, at most 2 m long",
+          "Rete di Riserve Val di Cembra Avisio, ZSC IT3120102 Lago di Santa Colomba and Riserva locale Palù Acquadiva: no dog rule is published online",
+          "OpenStreetMap ways along the board’s line (36 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Palù Acquadiva and the lake are protected wetlands: keep your dog on the path and out of the reeds and the water"],
+      terrainType: "Lanes, forest roads and woodland paths",
+      shadeDescription: "Woods of broadleaves, pine and spruce for much of the way, broken by open hay meadows; shaded paths round the lake.",
+      terrainDescription: "A gentle climb from Albiano, the porphyry village of the Val di Cembra, up a wide, soft side valley to the Lago di Santa Colomba on the Argentario plateau. On the way it passes the Palù Acquadiva, a reed marsh where the rare marsh celery grows, now very scarce in Trentino, with the interrupted clubmoss in the cool woods around it. The lake lies among pines, with a footpath along its shores and a restaurant. In early spring common frogs and toads come to breed in the water, and a legend says the lake hides a farm, or a whole village, drowned as a punishment for its people’s selfishness.",
+      waterDescription: "The Lago di Santa Colomba is at the turn, with the restaurant by the shore; OSM maps no drinking fountain on the line. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 2 m: Albiano’s police regulation requires one on public land.",
+      tips: "Park at the Palazzetto dello Sport in Albiano: 6.9 km, about 2 hours. The restaurant by the lake is a good stop. In early spring, look for frogs and toads in the shallows, but keep your dog out of the water.",
+      sourceLinks: [
+        { label: "Rete di Riserve Val di Cembra Avisio, Salendo al Lago di Santa Colomba (Outdooractive)", url: "https://www.outdooractive.com/it/r/811024816" },
+        { label: "Comune di Albiano, Regolamento di polizia urbana (Word), Art. 32", url: "https://www.comune.albiano.tn.it/content/download/949/16992/1/polizia%2Burbana.doc" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 3.05, note: "Up the valley from Albiano past the Palù Acquadiva to the lake, on the way out." },
+        { from: 3.88, to: 6.93, note: "The same way back down to Albiano after the loop round the lake." }
+      ],
+      startPoint: { lat: 46.140267, lng: 11.193904, label: "The Palazzetto dello Sport in Albiano, the published start" },
+      desc: "A gentle walk from Albiano up a wooded side valley past the Palù Acquadiva reed marsh to the Lago di Santa Colomba, round the lake and back the same way. 6.9 km, about 2 hours."
     }
   };
 
