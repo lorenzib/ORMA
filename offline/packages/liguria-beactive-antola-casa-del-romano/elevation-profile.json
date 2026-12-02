@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-beactive-antola-casa-del-romano",
+  "distanceKm": 10.8,
+  "ascentM": 391,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1421
+    },
+    {
+      "km": 0.8,
+      "elev": 1418
+    },
+    {
+      "km": 1.7,
+      "elev": 1434
+    },
+    {
+      "km": 2.5,
+      "elev": 1527
+    },
+    {
+      "km": 3.3,
+      "elev": 1493
+    },
+    {
+      "km": 4.1,
+      "elev": 1501
+    },
+    {
+      "km": 4.9,
+      "elev": 1534
+    },
+    {
+      "km": 5.8,
+      "elev": 1558
+    },
+    {
+      "km": 6.6,
+      "elev": 1496
+    },
+    {
+      "km": 7.4,
+      "elev": 1480
+    },
+    {
+      "km": 8.2,
+      "elev": 1541
+    },
+    {
+      "km": 9,
+      "elev": 1486
+    },
+    {
+      "km": 9.9,
+      "elev": 1435
+    },
+    {
+      "km": 10.7,
+      "elev": 1440
+    },
+    {
+      "km": 10.8,
+      "elev": 1421
+    }
+  ]
+}

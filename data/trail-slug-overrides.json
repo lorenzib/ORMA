@@ -2708,6 +2708,86 @@
       "name": "The First World War trenches of the Nagià Grom",
       "slug": "trincee-nagia-grom-mori",
       "gloss": "a short loop from Manzano through the restored Austro-Hungarian trenches, caves, kitchens and gun posts of the Nagià Grom, between the Vallagarina and Lake Garda"
+    },
+    "nosellari-lago-di-lavarone": {
+      "name": "From Nosellari to the Lago di Lavarone",
+      "slug": "nosellari-lago-di-lavarone",
+      "gloss": "the old cattle lane from Nosellari through the hamlet of Pra’ di Sopra to the Lago di Lavarone, round the lake on the footpath and back"
+    },
+    "tret-cascata-punto-panoramico": {
+      "name": "To the Tret waterfall viewpoint",
+      "slug": "cascata-di-tret-punto-panoramico",
+      "gloss": "a level gravel road from Tret across wide meadows to a fenced viewpoint high above the Cascata di Tret, and back the same way"
+    },
+    "mezzolombardo-val-del-ri": {
+      "name": "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella",
+      "slug": "val-del-ri-mezzolombardo-fai",
+      "gloss": "SAT path 602B from the church of San Pietro above Mezzolombardo steeply up the Val del Ri to the edge of Fai della Paganella, and back the same way"
+    },
+    "bosentino-madonna-del-feles": {
+      "name": "The Madonna del Feles walk in the Parco delle Fratte",
+      "slug": "madonna-del-feles-parco-delle-fratte",
+      "gloss": "a quiet walk from the sanctuary of the Madonna del Feles above Bosentino through the woods and clearings of the Parco delle Fratte to a view over the Lago di Caldonazzo, and back"
+    },
+    "albiano-lago-di-santa-colomba": {
+      "name": "Up to the Lago di Santa Colomba from Albiano",
+      "slug": "albiano-lago-di-santa-colomba",
+      "gloss": "a gentle climb from Albiano up a wooded side valley past the Palù Acquadiva reed marsh to the Lago di Santa Colomba, round the lake and back the same way"
+    },
+    "liguria-beactive-antola-casa-del-romano": {
+      "name": "Casa del Romano to Monte Antola",
+      "slug": "casa-del-romano-monte-antola",
+      "gloss": "the open grassy ridge from Casa del Romano past the Antola park observatory and the Sella delle Tre Croci to the big white cross on Monte Antola, the Genoese favourite mountain, and back"
+    },
+    "liguria-beactive-velva-monte-alpe": {
+      "name": "Velva sanctuary to Monte Alpe di Maissana",
+      "slug": "velva-monte-alpe-di-maissana",
+      "gloss": "a loop from the sanctuary of Nostra Signora della Guardia at the Colle di Velva up the rocky, panoramic crest of Monte Alpe on the border of Genoa and La Spezia provinces, down by the Foce Palazzo and back on the old mule track"
+    },
+    "liguria-beactive-sestri-punta-manara": {
+      "name": "Sestri Levante to Punta Manara",
+      "slug": "sestri-levante-punta-manara",
+      "gloss": "the classic walk from the old centre of Sestri Levante up through olive groves and pine and cork-oak woods on the Punta Manara headland to the ruined watchtower of the Telegrafo, high above the sea, and back"
+    },
+    "liguria-beactive-montenero-riomaggiore": {
+      "name": "Montenero sanctuary to Riomaggiore",
+      "slug": "montenero-sanctuary-riomaggiore",
+      "gloss": "vineyard steps from the coast road up to the sanctuary of Nostra Signora di Montenero, above Riomaggiore with the whole Cinque Terre coast in view, then down a wooded valley into the village, and back"
+    },
+    "liguria-beactive-biassa-monesteroli": {
+      "name": "Biassa to Monesteroli by the great stairway",
+      "slug": "biassa-sant-antonio-monesteroli",
+      "gloss": "from the village of Biassa over the Sant’Antonio pass and past the Tramonti menhir, then down the monumental stone stairway of Monesteroli to its vineyard hamlet on the cliffs above the sea, and back up"
+    },
+    "liguria-finale-balcone-sul-mare": {
+      "name": "Balcone sul Mare above Varigotti",
+      "slug": "varigotti-balcone-sul-mare",
+      "gloss": "a short loop from Varigotti up the medieval stone-paved Strada del Boriolo through old olive terraces to the Madonnina of Sciaccanegrette and the Balcone sul Mare viewpoint, high above the Ligurian Sea"
+    },
+    "tremosine-monte-bestone-panorami": {
+      "name": "Monte Bestone above Tremosine",
+      "slug": "monte-bestone-tremosine-loop",
+      "gloss": "a short ridge loop from Campi above Tremosine up the Bassa Via del Garda to the Bocchetta Rocca and the bell on top of Monte Bestone, with all of Lake Garda below, and down an old military path to the meadows of Fornaci"
+    },
+    "malcesine-faigo-san-michele": {
+      "name": "Faigo and San Michele above Malcesine",
+      "slug": "faigo-san-michele-malcesine-loop",
+      "gloss": "a hill loop from the lakeside centre of Malcesine up old mule tracks and path 4 through olive groves and woods to the meadows of Faigo and the chapel of San Michele on the slopes of Monte Baldo, and back down the Sentiero della Salute and the Val di Goa"
+    },
+    "valle-po-alpetto-bule-loop": {
+      "name": "Rifugio Alpetto and Vallone Bulé loop from Meire Dacant",
+      "slug": "rifugio-alpetto-vallone-bule-loop-meire-dacant",
+      "gloss": "a high loop above Oncino from the Meire Dacant pastures up the Vallone dell’Alpetto to the Rifugio Alpetto and its lake under the east face of Monviso, over two grassy cols into the flowering Vallone Bulé and back by the Croce Bulé"
+    },
+    "piedmont-tino-aime-gravere-losa-direct": {
+      "name": "Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A)",
+      "slug": "gravere-madonna-della-losa-direct-path-tino-aime",
+      "gloss": "stage 2A of the “Sui passi di Tino Aime” trail, the short, steep way up from Gravere above Susa: by Bastia, the hamlet where the Val Susa painter lived, and a white road to Alteretto, then an old mule track through the woods to the sanctuary of Madonna della Losa, and back"
+    },
+    "piedmont-tino-aime-carboneri-frais": {
+      "name": "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)",
+      "slug": "carboneri-frais-sentiero-dei-franchi-tino-aime",
+      "gloss": "stage 2B of the “Sui passi di Tino Aime” trail: from the Sentiero dei Franchi junction by the Case Carboneri above Susa, west on the Sentiero dei Franchi through the hamlets of Comba and La Croce to Frais, the small ski village of Chiomonte, and back"
     }
   }
 }

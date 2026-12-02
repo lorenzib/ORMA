@@ -54,6 +54,23 @@
       }
     },
     {
+      "id": "albiano-lago-di-santa-colomba",
+      "approvedReviewId": "commons-albiano-lago-di-santa-colomba-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-811024816.jpg",
+        "heroImage": "images/trails/trentino-811024816.jpg",
+        "imageAlt": "A still lake reflects the sky and a ring of dark conifer woods, framed by reeds and overhanging branches",
+        "imageCredit": "The Lago di Santa Colomba from its shore path, on the walk",
+        "imageCreditText": "The Lago di Santa Colomba from its shore path, on the walk by Matteo Ianeselli",
+        "imageCreator": "Matteo Ianeselli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Civezzano-lake_Santa_Colomba_4.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "alleghe-dolomiti-in-miniatura",
       "approvedReviewId": "commons-alleghe-dolomiti-in-miniatura-on-route",
       "approvedAt": "2026-11-16T10:00:00.000Z",
@@ -747,6 +764,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_direction_Bormio_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bosentino-madonna-del-feles",
+      "approvedReviewId": "mapillary-bosentino-madonna-del-feles-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-810515607.jpg",
+        "heroImage": "images/trails/trentino-810515607.jpg",
+        "imageAlt": "A gravel path runs beside a wooden rail fence under tall trees, with a small wooden shrine and a sunny lawn beyond",
+        "imageCredit": "The gravel path beside a wooden fence under the trees, on the walk",
+        "imageCreditText": "The gravel path beside a wooden fence under the trees, on the walk by giubar",
+        "imageCreator": "giubar",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1040341247674523",
         "imageSourceType": "licensed-source"
       }
     },
@@ -4167,6 +4201,91 @@
       }
     },
     {
+      "id": "liguria-beactive-antola-casa-del-romano",
+      "approvedReviewId": "commons-liguria-beactive-antola-casa-del-romano-on-route",
+      "approvedAt": "2026-12-01T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-antola-ridge-meadows.jpg",
+        "heroImage": "images/trails/liguria-antola-ridge-meadows.jpg",
+        "imageAlt": "A sunny grassy slope in the foreground looks out over rolling wooded ridges and green hilltops fading into haze under a clear blue sky",
+        "imageCredit": "The grassy ridge of the Antola, looking south, on the walk",
+        "imageCreditText": "The grassy ridge of the Antola, looking south, on the walk by Terensky",
+        "imageCreator": "Terensky",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vista_verso_sud_-_panoramio_(8).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-beactive-biassa-monesteroli",
+      "approvedReviewId": "commons-liguria-beactive-biassa-monesteroli-on-route",
+      "approvedAt": "2026-12-01T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-monesteroli-stairway.jpg",
+        "heroImage": "images/trails/liguria-monesteroli-stairway.jpg",
+        "imageAlt": "A long flight of worn stone steps with an iron handrail drops steeply through green scrub towards the red roofs of a tiny hamlet perched above a deep blue sea",
+        "imageCredit": "The stone stairway of Monesteroli above the hamlet, on the walk",
+        "imageCreditText": "The stone stairway of Monesteroli above the hamlet, on the walk by Naioli",
+        "imageCreator": "Naioli",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:La_Spezia,_Monesteroli_dall'alto_e_scalinata.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-beactive-montenero-riomaggiore",
+      "approvedReviewId": "commons-liguria-beactive-montenero-riomaggiore-on-route",
+      "approvedAt": "2026-12-01T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-montenero-view-riomaggiore.jpg",
+        "heroImage": "images/trails/liguria-montenero-view-riomaggiore.jpg",
+        "imageAlt": "From a green hillside with a metal railing, the houses of Riomaggiore cluster above the sea far below, with terraced slopes and headlands stretching away along a deep blue coast",
+        "imageCredit": "Riomaggiore and the Cinque Terre coast from the Montenero sanctuary, on the walk",
+        "imageCreditText": "Riomaggiore and the Cinque Terre coast from the Montenero sanctuary, on the walk by Davide Mauro",
+        "imageCreator": "Davide Mauro",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Riomaggiore_dal_Santuario_di_Nostra_Signora_di_Montenero.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-beactive-sestri-punta-manara",
+      "approvedReviewId": "commons-liguria-beactive-sestri-punta-manara-on-route",
+      "approvedAt": "2026-12-01T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-punta-manara-view-sestri.jpg",
+        "heroImage": "images/trails/liguria-punta-manara-view-sestri.jpg",
+        "imageAlt": "Through maritime pines and green scrub, the wooded peninsula of Sestri Levante with its colourful houses juts into a calm blue sea, with hazy mountains beyond",
+        "imageCredit": "The view back to Sestri Levante from the Punta Manara path",
+        "imageCreditText": "The view back to Sestri Levante from the Punta Manara path by Photo2023",
+        "imageCreator": "Photo2023",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Punta_Manara_2018.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-beactive-velva-monte-alpe",
+      "approvedReviewId": "commons-liguria-beactive-velva-monte-alpe-on-route",
+      "approvedAt": "2026-12-01T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-velva-sanctuary.jpg",
+        "heroImage": "images/trails/liguria-velva-sanctuary.jpg",
+        "imageAlt": "The white neoclassical front of a church with a three-arched porch, a painted pediment and a bell tower with a clock, under a deep blue sky",
+        "imageCredit": "The sanctuary of Nostra Signora della Guardia at the Colle di Velva, the start of the walk",
+        "imageCreditText": "The sanctuary of Nostra Signora della Guardia at the Colle di Velva, the start of the walk by Terensky",
+        "imageCreator": "Terensky",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Nostra_Signora_della_Guardia,_facciata_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-beigua-foresta-deiva",
       "approvedReviewId": "commons-liguria-beigua-foresta-deiva-on-route",
       "approvedAt": "2026-11-30T11:00:00.000Z",
@@ -4265,6 +4384,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Volastra_e_punta_Mesco_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-finale-balcone-sul-mare",
+      "approvedReviewId": "commons-liguria-finale-balcone-sul-mare-on-route",
+      "approvedAt": "2026-12-01T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-varigotti-from-above.jpg",
+        "heroImage": "images/trails/liguria-varigotti-from-above.jpg",
+        "imageAlt": "From a scrubby hillside, the pastel houses of Varigotti line a curving beach below a wooded headland with an old tower, beside a vast turquoise and deep blue sea",
+        "imageCredit": "Varigotti and the sea from the path, on the walk",
+        "imageCreditText": "Varigotti and the sea from the path, on the walk by Terensky",
+        "imageCreator": "Terensky",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Varigotti_dall'alto_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -4401,6 +4537,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1035408897995068",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "malcesine-faigo-san-michele",
+      "approvedReviewId": "commons-malcesine-faigo-san-michele-on-route",
+      "approvedAt": "2026-12-02T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/malcesine-faigo-san-michele.jpg",
+        "heroImage": "images/trails/malcesine-faigo-san-michele.jpg",
+        "imageAlt": "Two cherry trees in full white blossom stand in a bright green sloping meadow, with more blossoming trees, a wooden fence and wooded hills behind under a pale sky",
+        "imageCredit": "Cherry trees in blossom in the meadows between Faigo and San Michele, on the walk",
+        "imageCreditText": "Cherry trees in blossom in the meadows between Faigo and San Michele, on the walk by Allie_Caulfield",
+        "imageCreator": "Allie_Caulfield",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2017-04-10_04-14_Gardasee_067_Malcesine,_Monte_Baldo_(34208134942).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -4660,6 +4813,23 @@
       }
     },
     {
+      "id": "mezzolombardo-val-del-ri",
+      "approvedReviewId": "commons-mezzolombardo-val-del-ri-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-10854032.jpg",
+        "heroImage": "images/trails/trentino-10854032.jpg",
+        "imageAlt": "A pale stone bell tower with a grey spire beside a small church roof, in front of steep wooded slopes and grey cliffs",
+        "imageCredit": "The church of San Pietro above Mezzolombardo, where path 602B starts",
+        "imageCreditText": "The church of San Pietro above Mezzolombardo, where path 602B starts by Montepiana",
+        "imageCreator": "Montepiana",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mezzolombardo_-_Chiesa_di_San_Pietro_-_2023-09-22_23-15-58_001.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "mori-nagia-grom",
       "approvedReviewId": "mapillary-mori-nagia-grom-on-route",
       "approvedAt": "2026-12-01T22:30:00.000Z",
@@ -4690,6 +4860,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Anaconda_Supertrail_am_Gardasee_-_panoramio_(7).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "nosellari-lago-di-lavarone",
+      "approvedReviewId": "commons-nosellari-lago-di-lavarone-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-18620673.jpg",
+        "heroImage": "images/trails/trentino-18620673.jpg",
+        "imageAlt": "A gravel footpath runs along the reedy shore of a calm blue lake, with walkers, a large old hotel and wooded hills on the far side",
+        "imageCredit": "The Lago di Lavarone and its lakeside footpath, on the walk",
+        "imageCreditText": "The Lago di Lavarone and its lakeside footpath, on the walk by Matteo Ianeselli",
+        "imageCreator": "Matteo Ianeselli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lavarone-lake_Lavarone_2.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -7712,6 +7899,23 @@
       }
     },
     {
+      "id": "piedmont-tino-aime-carboneri-frais",
+      "approvedReviewId": "commons-piedmont-tino-aime-carboneri-frais-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-chiomonte-case-la-croce.jpg",
+        "heroImage": "images/trails/piedmont-chiomonte-case-la-croce.jpg",
+        "imageAlt": "Old stone houses with wooden shutters and a pink-walled house above a green spring meadow, with larches behind them under a deep blue sky",
+        "imageCredit": "The hamlet of La Croce, on the walk",
+        "imageCreditText": "The hamlet of La Croce, on the walk by Martj9",
+        "imageCreator": "Martj9",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Case_La_Croce_-_Chiomonte.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "piedmont-tino-aime-gravere-losa",
       "approvedReviewId": "commons-piedmont-tino-aime-gravere-losa-on-route",
       "approvedAt": "2026-12-01T21:00:00.000Z",
@@ -7725,6 +7929,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Case_Carboneri_-_Gravere.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "piedmont-tino-aime-gravere-losa-direct",
+      "approvedReviewId": "commons-piedmont-tino-aime-gravere-losa-direct-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-gravere-case-moranda.jpg",
+        "heroImage": "images/trails/piedmont-gravere-case-moranda.jpg",
+        "imageAlt": "The roofless stone walls of an old house among young trees in a sunlit summer wood, with a small brown sign reading Case Moranda on a post",
+        "imageCredit": "The ruined Case Moranda, in the woods on the walk",
+        "imageCreditText": "The ruined Case Moranda, in the woods on the walk by Martj9",
+        "imageCreator": "Martj9",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Case_Moranda_-_Gravere.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -9191,6 +9412,23 @@
       }
     },
     {
+      "id": "tremosine-monte-bestone-panorami",
+      "approvedReviewId": "mapillary-tremosine-monte-bestone-panorami-on-route",
+      "approvedAt": "2026-12-02T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tremosine-bestone-panorami.jpg",
+        "heroImage": "images/trails/tremosine-bestone-panorami.jpg",
+        "imageAlt": "Pine branches frame a wide view down to the blue lake, with the hamlets and hotels of Tremosine on a wooded slope and the long grey ridge of Monte Baldo across the water under white clouds",
+        "imageCredit": "Lake Garda and Monte Baldo from the Monte Bestone ridge",
+        "imageCreditText": "Lake Garda and Monte Baldo from the Monte Bestone ridge by kalehmann",
+        "imageCreator": "kalehmann",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=307354710973745",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "trento-cadine-sorasas",
       "approvedReviewId": "mapillary-trento-cadine-sorasas-on-route",
       "approvedAt": "2026-12-01T17:00:00.000Z",
@@ -9204,6 +9442,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1122567858616106",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tret-cascata-punto-panoramico",
+      "approvedReviewId": "mapillary-tret-cascata-punto-panoramico-on-route",
+      "approvedAt": "2026-12-02T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-802194328.jpg",
+        "heroImage": "images/trails/trentino-802194328.jpg",
+        "imageAlt": "A worn grassy path leads across a sunny meadow into the shade of leafy trees, with a wooded rock face behind",
+        "imageCredit": "The grassy way across the meadows towards the waterfall, on the walk",
+        "imageCreditText": "The grassy way across the meadows towards the waterfall, on the walk by mikki65",
+        "imageCreator": "mikki65",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=4002528503156869",
         "imageSourceType": "licensed-source"
       }
     },
@@ -10122,6 +10377,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Baudinet.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valle-po-alpetto-bule-loop",
+      "approvedReviewId": "commons-valle-po-alpetto-bule-loop-on-route",
+      "approvedAt": "2026-12-02T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-po-alpetto-bule-loop.jpg",
+        "heroImage": "images/trails/valle-po-alpetto-bule-loop.jpg",
+        "imageAlt": "A still mountain lake with grassy banks and boulders reflects rocky slopes streaked with the last patches of snow under a blue sky with white clouds",
+        "imageCredit": "The Lago dell’Alpetto in early summer, by the Rifugio Alpetto on the walk",
+        "imageCreditText": "The Lago dell’Alpetto in early summer, by the Rifugio Alpetto on the walk by Elena cischino",
+        "imageCreator": "Elena cischino",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Il_lago_dell'Alpetto_e_l'ultima_neve.jpg",
         "imageSourceType": "licensed-source"
       }
     },

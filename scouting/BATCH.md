@@ -31,7 +31,7 @@ node scripts/board-batch.js scouting/batches/<batch>.js --resolve
 git commit --no-edit
 ```
 
-`--resolve` takes main's side of every generated file and of every hand file in conflict (audits, sources, slugs, photos, seasons, Italian names, line routes, count test). It keeps this batch's lines, heights and season entries from the branch, then runs every step, which writes the batch again on top of main. If anything else is in conflict, it stops and names the file.
+`--resolve` takes main's side of every generated file and of every hand file in conflict (audits, sources, slugs, photos, seasons, Italian names, line routes, count test). It keeps this batch's lines, heights and season entries from the branch, then runs every step, which writes the batch again on top of main. Lists that batches only add to (seal-season-review, lift-seasons, lift-access, board-decisions) are joined: main's entries plus the batch's new ones. If anything else is in conflict, it stops and names the file.
 
 ## The merge train
 
