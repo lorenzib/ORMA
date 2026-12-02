@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "surselva-brigels-survitg",
+  "distanceKm": 11.3,
+  "ascentM": 375,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1308
+    },
+    {
+      "km": 0.9,
+      "elev": 1420
+    },
+    {
+      "km": 1.7,
+      "elev": 1517
+    },
+    {
+      "km": 2.6,
+      "elev": 1485
+    },
+    {
+      "km": 3.4,
+      "elev": 1443
+    },
+    {
+      "km": 4.3,
+      "elev": 1411
+    },
+    {
+      "km": 5.1,
+      "elev": 1336
+    },
+    {
+      "km": 6,
+      "elev": 1323
+    },
+    {
+      "km": 6.9,
+      "elev": 1414
+    },
+    {
+      "km": 7.7,
+      "elev": 1420
+    },
+    {
+      "km": 8.6,
+      "elev": 1472
+    },
+    {
+      "km": 9.4,
+      "elev": 1512
+    },
+    {
+      "km": 10.3,
+      "elev": 1402
+    },
+    {
+      "km": 11.1,
+      "elev": 1328
+    },
+    {
+      "km": 11.3,
+      "elev": 1308
+    }
+  ]
+}

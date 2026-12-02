@@ -31,17 +31,18 @@ node scripts/board-batch.js scouting/batches/<batch>.js --resolve
 git commit --no-edit
 ```
 
-`--resolve` takes main's side of every generated file and of every hand file in conflict (audits, sources, slugs, photos, seasons, Italian names, line routes, count test). It keeps this batch's lines, heights and season entries from the branch, then runs every step, which writes the batch again on top of main. If anything else is in conflict, it stops and names the file.
+`--resolve` takes main's side of every generated file and of every hand file in conflict (audits, sources, slugs, photos, seasons, Italian names, line routes, count test). It keeps this batch's lines, heights and season entries from the branch, then runs every step, which writes the batch again on top of main. Lists that batches only add to (seal-season-review, lift-seasons, lift-access, board-decisions) are joined: main's entries plus the batch's new ones. If anything else is in conflict, it stops and names the file.
 
 ## The merge train
 
-Every batch rewrites the same generated files, so when one merges the others fall behind and need `--resolve` again. Instead of chasing main, open the PR and turn on auto-merge (or add the `train` label). Then stop: the train lands it.
+Every batch rewrites the same generated files, so when one merges the others fall behind and need `--resolve` again. Instead of chasing main, open the PR with the `train` label and leave auto-merge off: a PR with auto-merge on merges by itself whenever it happens to be up to date, which can land mid-train and leave the train behind. Then stop: the train lands it.
 
 ```bash
 node scripts/merge-train.js --dry-run         # who is ready, and why the others wait
 node scripts/merge-train.js                   # build and open the train PR
 node scripts/merge-train.js --update=<PR>     # main moved under the train: rebuild it
 node scripts/merge-train.js --finish=<PR>     # after it merged: close any rider left open
+node scripts/merge-train.js --prs=<n,n> --resume[=count,checks]   # the rebuild failed: finish it from the worktree
 ```
 
 A PR rides when its quality-gate is not failing and it changes exactly one spec here; the train PR's own gate checks them all together. The train stacks the riders in its own worktree (`~/orma-wt/merge-train`), oldest first. Each rider's own head merges the train so far, and `--resolve` settles its lines, seasons and records. Pages, Italian text and offline maps are rebuilt once for all the walks (`board-batch.js <spec> <spec>… --steps=generate,count,checks`), and the checks run once. The train PR merges as a merge commit that holds every rider's head, so GitHub marks the riders merged with it. Don't push to a rider while it is on the train. A rider that can't be stacked is left out, with the reason in the train PR.

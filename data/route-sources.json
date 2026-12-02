@@ -5082,6 +5082,214 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T14:00:00.000Z"
     },
+    "liguria-beactive-antola-casa-del-romano": {
+      "url": "https://www.outdooractive.com/it/r/62676797",
+      "publisher": "be active LIGURIA – La Mia Liguria (Agenzia In Liguria, on Outdooractive)",
+      "name": "GE_40 Casa del Romano - Monte Antola",
+      "quote": "Distanza 5,4 km · Durata 1:51 h · Salita 283 m · Discesa 108 m · Punto più alto 1.580 m · Punto più basso 1.403 m · “Il rientro avviene per lo stesso percorso dell’andata.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:00:00.000Z"
+    },
+    "liguria-beactive-velva-monte-alpe": {
+      "url": "https://www.outdooractive.com/it/r/62677344",
+      "publisher": "be active LIGURIA – La Mia Liguria (Agenzia In Liguria, on Outdooractive)",
+      "name": "GE_01 Santuario di Velva – Monte Alpe di Maissana",
+      "quote": "Difficile · Distanza 14,3 km · Durata 5:09 h · Salita 556 m · Discesa 556 m · Punto più alto 1.072 m · Punto più basso 549 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:00:00.000Z"
+    },
+    "liguria-beactive-sestri-punta-manara": {
+      "url": "https://www.outdooractive.com/it/r/62677345",
+      "publisher": "be active LIGURIA – La Mia Liguria (Agenzia In Liguria, on Outdooractive)",
+      "name": "GE_02 Sestri Levante – Punta Manara",
+      "quote": "Distanza 2,3 km · Durata 0:56 h · Salita 185 m · Discesa 72 m · Punto più alto 198 m · Punto più basso 13 m · “Il ritorno avviene per lo stesso percorso dell’andata (2.45 ore totali).”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:00:00.000Z"
+    },
+    "liguria-beactive-montenero-riomaggiore": {
+      "url": "https://www.outdooractive.com/it/r/62677511",
+      "publisher": "be active LIGURIA – La Mia Liguria (Agenzia In Liguria, on Outdooractive)",
+      "name": "SP_08 N.S. Montenero - Riomaggiore",
+      "quote": "Distanza 3 km · Durata 1:06 h · Salita 81 m · Discesa 289 m · Punto più alto 343 m · Punto più basso 54 m · “Da Riomaggiore conviene tornare in treno a La Spezia”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:00:00.000Z"
+    },
+    "liguria-beactive-biassa-monesteroli": {
+      "url": "https://www.outdooractive.com/it/r/62677520",
+      "publisher": "be active LIGURIA – La Mia Liguria (Agenzia In Liguria, on Outdooractive)",
+      "name": "SP_20 Biassa – S. Antonio – Monesteroli",
+      "quote": "Andata e ritorno · Distanza 6,4 km · Durata 2:54 h · Salita 726 m · Discesa 726 m · Punto più alto 522 m · Punto più basso 0 m · “4.30 ore in totale andata e ritorno”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:00:00.000Z"
+    },
+    "liguria-finale-balcone-sul-mare": {
+      "url": "https://www.outdooractive.com/it/r/804104975",
+      "publisher": "Finale Outdoor Region – Consorzio per la promozione turistica e la tutela del territorio finalese (on Outdooractive)",
+      "name": "F - Balcone sul Mare",
+      "quote": "Aperto · Media · Distanza 2,3 km · Durata 1:00 h · Salita 177 m · Discesa 177 m · Punto più alto 186 m · Punto più basso 9 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-01T23:00:00.000Z"
+    },
+    "tremosine-monte-bestone-panorami": {
+      "url": "https://www.outdooractive.com/it/r/811002368",
+      "publisher": "Comunità Montana Parco Alto Garda Bresciano (Outdooractive)",
+      "name": "Bestone – Panorami sul Garda",
+      "quote": "Distanza 3,6 km · Durata 1:25 h · Salita 214 m · Discesa 228 m · Difficoltà T2 · “Il percorso è percorribile in tutte le stagioni”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T12:00:00.000Z"
+    },
+    "malcesine-faigo-san-michele": {
+      "url": "https://www.outdooractive.com/it/r/53073019",
+      "publisher": "Regione del Veneto (Outdooractive; text by the Comune di Malcesine – Visit Malcesine)",
+      "name": "A Faigo e a San Michele sul sentiero della Salute",
+      "quote": "Distanza 9,3 km · Durata 3:28 h · Salita 568 m · Discesa 571 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T12:00:00.000Z"
+    },
+    "valle-po-alpetto-bule-loop": {
+      "url": "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/l-itinerario-del-mese-luglio",
+      "publisher": "Ente di gestione delle Aree protette del Monviso",
+      "name": "L’itinerario del mese – luglio: Un anello tra Vallone dell’Alpetto e Vallone Bulé",
+      "quote": "Meire Dacant, Oncino – Rifugio Alpetto – Alpe Bulé – Meire Dacant · Quota minima: 1620 m · Quota massima: 2380 m · Dislivello: 760 m · Tempo di percorrenza: 6 h · Segnavia: V6 – V5 · Difficoltà: Escursionistico (E)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T12:00:00.000Z"
+    },
+    "piedmont-tino-aime-gravere-losa-direct": {
+      "url": "https://www.outdooractive.com/it/r/802961886",
+      "publisher": "VISITPIEMONTE – Regional Marketing and Promotion (on Outdooractive)",
+      "name": "Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa",
+      "quote": "Media · Distanza 2,2 km · Durata 1:12 h · Salita 380 m · Discesa 0 m · Punto più alto 1.200 m · Punto più basso 820 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "piedmont-tino-aime-carboneri-frais": {
+      "url": "https://www.outdooractive.com/it/r/802961889",
+      "publisher": "VISITPIEMONTE – Regional Marketing and Promotion (on Outdooractive)",
+      "name": "Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais",
+      "quote": "Media · Distanza 2,7 km · Durata 1:01 h · Salita 245 m · Discesa 28 m · Punto più alto 1.489 m · Punto più basso 1.257 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "surselva-brigels-survitg": {
+      "url": "https://www.outdooractive.com/it/r/23437893",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Percorso storico - Brigels Survitg (adatto ai passeggini)",
+      "quote": "Distanza 5,6 km · Durata 1:35 h · Salita 176 m · Discesa 199 m · T1, Facile · “Inizi l’escursione alla Cappella San Giacomo/S. Giacun. Il percorso prosegue da Artugl verso Sur Acla”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-brigels-la-cuorta": {
+      "url": "https://www.outdooractive.com/it/r/23438351",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "La Cuorta",
+      "quote": "Distanza 6,3 km · Durata 2:15 h · Salita 207 m · Discesa 187 m · T1, Facile · “Il percorso prosegue in parte lungo il torrente Flem fino a Schetgas, passando sul ponte di Flem Bach”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-vella-triel": {
+      "url": "https://www.outdooractive.com/it/r/25437589",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Escursione circolare Vella - Triel - Vella",
+      "quote": "Distanza 6 km · Durata 2:10 h · Salita 368 m · Discesa 368 m · T2, Media · “Facile escursione circolare fino alla stazione intermedia di Triel e ritorno”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-brigels-naul": {
+      "url": "https://www.outdooractive.com/it/r/39097748",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Passeggiata Naul (adatta per passeggini)",
+      "quote": "Distanza 1,6 km · Durata 0:30 h · Salita 34 m · Discesa 37 m · T1, Facile · “Dopo il recinto, seguite il sentiero a destra nel bosco”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-brigels-lake-loop": {
+      "url": "https://www.outdooractive.com/it/r/39428570",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Lago Brigelser (adatto a passeggini)",
+      "quote": "Distanza 2,7 km · Durata 0:45 h · Salita 47 m · Discesa 47 m · T1, Facile · “Il sentiero escursionistico prosegue poi passando accanto al pittoresco lago Brigelser tornando verso Brigels”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-obersaxen-meierhof-pifal": {
+      "url": "https://www.outdooractive.com/it/r/46931130",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Percorso ad anello Meierhof - Miraniga - Pifal - Meierhof",
+      "quote": "Distanza 5,9 km · Durata 1:45 h · Salita 202 m · Discesa 202 m · T1, Facile · “Questo vario percorso ad anello passa accanto al Rufalipark”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-brigels-plaun-da-plaids": {
+      "url": "https://www.outdooractive.com/it/r/50150322",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Plaun da Plaids (adatto a passeggini)",
+      "quote": "Distanza 4,3 km · Durata 1:25 h · Salita 288 m · Discesa 0 m · T1, Facile · “Una piacevole escursione di famiglia verso il Plaun da Plaids con zona fuoco. Il ritorno avviene sullo stesso percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-valendas-alix": {
+      "url": "https://www.outdooractive.com/it/r/800105416",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Percorso enigmi Alix",
+      "quote": "Distanza 1,8 km · Durata 0:40 h · Salita 46 m · Discesa 46 m · Facile · “si prosegue lungo un prato fino alla piattaforma panoramica «Alix» con una vista magnifica sulla gola del Reno”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "passo-sommo-forte-sommo-alto": {
+      "url": "https://www.outdooractive.com/it/r/18295630",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "13 - Salita al Forte - variante",
+      "quote": "Distanza 4,5 km · Durata 1:28 h · Salita 296 m · Discesa 54 m · Difficoltà Media · “Consigliato a: famiglie, bambini + 6 anni”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "val-genova-nardis-lares": {
+      "url": "https://www.outdooractive.com/it/r/37901963",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Cascate Nardis, Val Genova la valle delle Cascate",
+      "quote": "Distanza 9,6 km · Durata 3:30 h · Salita 330 m · Discesa 330 m · Difficoltà Media · “Ripercorrere a ritroso l’itinerario fino al punto di partenza”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "monterovere-rio-torto": {
+      "url": "https://www.outdooractive.com/it/r/24373514",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "SAT / E299 - Sentiero del Rio Torto",
+      "quote": "Distanza 4,9 km · Durata 1:36 h · Salita 29 m · Discesa 460 m · Difficoltà Media · “In caso di forti piogge è sconsigliato il guado del torrente”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "alpbachtal-berglsteiner-see": {
+      "url": "https://www.outdooractive.com/de/r/35343745",
+      "publisher": "Alpbachtal Tourismus (on Outdooractive)",
+      "name": "Berglsteiner See - Leichter Lernen Wanderweg",
+      "quote": "Leicht · Strecke 4,3 km · Dauer 1:30 h · Aufstieg 155 hm · Abstieg 155 hm · “Um den See führt ein schöner Rundweg. Der Retourweg führt dann wieder über die Forststraße abwärts zurück zum Ausgangspunkt.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "alpbachtal-reintalersee-kramsach": {
+      "url": "https://www.outdooractive.com/de/r/35343578",
+      "publisher": "Alpbachtal Tourismus (on Outdooractive)",
+      "name": "Reintalersee - Kramsach",
+      "quote": "Leicht · Strecke 4 km · Dauer 1:02 h · Aufstieg 15 hm · Abstieg 15 hm · “Vom Parkplatz am Reintalersee abwärts zum See und am Seeuferweg Beschilderung „Seerundweg“ den See umrunden.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "seefeld-rundwanderung-um-den-weidachsee": {
+      "url": "https://www.outdooractive.com/de/r/45212693",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "Rundwanderung um den Weidachsee",
+      "quote": "Leicht · Strecke 3,8 km · Dauer 1:00 h · Aufstieg 40 hm · Abstieg 40 hm · “Leichte Rundwanderung ab Leutasch um den idyllischen Weidachsee mit malerischen Ausblicken auf Wasser und Berge.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "seefeld-rundwanderung-gleirschhoehe": {
+      "url": "https://www.outdooractive.com/de/r/45212676",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "Rundwanderung Gleirschhöhe",
+      "quote": "Leicht · Strecke 8,7 km · Dauer 2:45 h · Aufstieg 210 hm · Abstieg 210 hm · “Mittelschwere Rundwanderung ab Scharnitz über den Isarsteig zur Gleirschhöhe (1.074 m), vorbei an der Scharnitzer Alm, mit herrlichen Ausblicken auf das Hinterautal.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
     "riva-monte-brione-forti": {
       "url": "https://www.outdooractive.com/it/r/1522644",
       "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",

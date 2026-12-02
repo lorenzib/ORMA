@@ -324,13 +324,11 @@
           <div class="browse-filter-group">
             <div class="li-fsec" data-i18n="browse.filters.distance">Distanza</div>
             <div class="li-seg" id="brDistSeg"></div>
-            <div class="li-fsec" data-i18n="browse.filters.rating">Valutazione del sentiero</div>
-            <div class="li-seg" id="brRiskSeg"></div>
             <div class="li-fsec" data-i18n="browse.filters.minMatch">Abbinamento minimo</div>
             <div class="li-seg" id="brMatchSeg"></div>
           </div>
           <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.terrain">Pendenza</div>
+            <div class="li-fsec" data-i18n="browse.filters.terrain">Livello del percorso</div>
             <div class="li-seg" id="brTerrainSeg"></div>
           </div>
           <button type="button" class="li-apply" id="browseFiltersApply" data-i18n="browse.filters.show">Mostra sentieri</button>
@@ -361,12 +359,12 @@
           <option value="caution" data-i18n="hp.filters.caution">Rischio più alto</option>
         </select>
       </label>
-      <label class="browse-field browse-field--advanced"><span data-i18n="browse.filters.terrain">Pendenza</span>
+      <label class="browse-field browse-field--advanced"><span data-i18n="browse.filters.terrain">Livello del percorso</span>
         <select id="browseTerrain" aria-label="Filtra per pendenza" data-i18n-aria-label="browse.filters.filterTerrain">
-          <option value="" data-i18n="browse.filters.anySteepness">Qualsiasi pendenza</option>
-          <option value="soft" data-i18n="filters.chip.terrainSoft">Solo pendenze dolci</option>
-          <option value="mixed" data-i18n="filters.chip.terrainMixed">Fino a pendenze moderate</option>
-          <option value="rocky" data-i18n="filters.chip.terrainRocky">Anche pendenze ripide</option>
+          <option value="" data-i18n="browse.filters.anySteepness">Qualsiasi livello</option>
+          <option value="soft" data-i18n="filters.chip.terrainSoft">Solo percorsi facili</option>
+          <option value="mixed" data-i18n="filters.chip.terrainMixed">Fino a moderati</option>
+          <option value="rocky" data-i18n="filters.chip.terrainRocky">Anche impegnativi</option>
         </select>
       </label>
       <label class="browse-field browse-field--advanced"><span data-i18n="page.browseTrails.shadeHeat">Ombra e caldo</span>
@@ -528,6 +526,7 @@
 <a href="/it/trails/forte-delle-benne-levico-terme.html" style="display:block;color:inherit;">Forte delle Benne sopra Levico Terme</a>
 <a href="/it/trails/forte-strino-malga-verniana-saviana.html" style="display:block;color:inherit;">Da Forte Strino a Malga Verniana e Malga Saviana</a>
 <a href="/it/trails/nosellari-lago-di-lavarone.html" style="display:block;color:inherit;">Da Nosellari al Lago di Lavarone</a>
+<a href="/it/trails/forte-sommo-alto-passo-sommo.html" style="display:block;color:inherit;">Da Passo Sommo al Forte Sommo Alto</a>
 <a href="/it/trails/castel-thun-ton.html" style="display:block;color:inherit;">Da Vigo di Ton a Castel Thun</a>
 <a href="/it/trails/furnacia-la-crusc.html" style="display:block;color:inherit;">Furnacia – La Crusc</a>
 <a href="/it/trails/percorso-geologico-val-di-rabbi.html" style="display:block;color:inherit;">Percorso geologico in Val di Rabbi</a>
@@ -747,6 +746,7 @@
 <a href="/it/trails/santa-cristina-farms-path.html" style="display:block;color:inherit;">Sentiero dei masi di Santa Cristina</a>
 <a href="/it/trails/santa-croce-brogles.html" style="display:block;color:inherit;">Santa Croce – Brogles</a>
 <a href="/it/trails/val-del-ri-mezzolombardo-fai.html" style="display:block;color:inherit;">SAT 602B in Val del Ri, da Mezzolombardo verso Fai della Paganella</a>
+<a href="/it/trails/sentiero-del-rio-torto-monterovere.html" style="display:block;color:inherit;">SAT E299 lungo il Rio Torto da Monterovere</a>
 <a href="/it/trails/schluderbach-duerrensteinhuette.html" style="display:block;color:inherit;">Schluderbach – Dürrensteinhütte</a>
 <a href="/it/trails/schnalswaal-kastelbell-to-staben.html" style="display:block;color:inherit;">Schnalswaal, da Kastelbell a Staben</a>
 <a href="/it/trails/schorgaurunde.html" style="display:block;color:inherit;">Schörgaurunde</a>
@@ -829,6 +829,7 @@
 <a href="/it/trails/albiano-lago-di-santa-colomba.html" style="display:block;color:inherit;">Salendo al Lago di Santa Colomba da Albiano</a>
 <a href="/it/trails/val-d-anna.html" style="display:block;color:inherit;">Val d’Anna</a>
 <a href="/it/trails/val-di-funes-panorama-trail.html" style="display:block;color:inherit;">Sentiero panoramico della Val di Funes</a>
+<a href="/it/trails/val-genova-cascate-nardis-lares.html" style="display:block;color:inherit;">Val Genova: dalla Cascata Nardis alle Cascate di Lares</a>
 <a href="/it/trails/val-san-nicolo-cascate-jonta.html" style="display:block;color:inherit;">Val San Nicolò fino alle cascate di Jonta, andata e ritorno</a>
 <a href="/it/trails/oberolang-alte-goste.html" style="display:block;color:inherit;">Da Valdaora di Sopra all’Alte Goste</a>
 <a href="/it/trails/niederolang-bad-bergfall.html" style="display:block;color:inherit;">Da Valdaora di Sotto a Bad Bergfall</a>
@@ -960,6 +961,7 @@
 <a href="/it/trails/eupilio-madonna-della-neve.html" style="display:block;color:inherit;">Eupilio e la Madonna della Neve</a>
 <a href="/it/trails/isola-laghi-del-baldiscio.html" style="display:block;color:inherit;">Da Isola ai laghi del Baldiscio</a>
 <a href="/it/trails/lasnigo-barni-crezzo-lake.html" style="display:block;color:inherit;">Lasnigo, Barni e il lago di Crezzo</a>
+<a href="/it/trails/monte-bestone-tremosine-loop.html" style="display:block;color:inherit;">Il Monte Bestone sopra Tremosine</a>
 <a href="/it/trails/monte-di-brianza-loop-valgreghentino.html" style="display:block;color:inherit;">Anello del Monte di Brianza da Valgreghentino</a>
 <a href="/it/trails/monte-scioscia-viewpoint-loop.html" style="display:block;color:inherit;">Anello del belvedere del Monte Scioscia</a>
 <a href="/it/trails/montevecchia-hills-loop-cernusco-station.html" style="display:block;color:inherit;">Anello delle colline di Montevecchia dalla stazione di Cernusco</a>
@@ -1011,6 +1013,7 @@
 <a href="/it/trails/campello-monti-alpe-fornale.html" style="display:block;color:inherit;">Da Campello Monti all’Alpe Fornale di Sopra</a>
 <a href="/it/trails/campello-monti-colle-usciolo.html" style="display:block;color:inherit;">Da Campello Monti al Colle dell’Usciolo</a>
 <a href="/it/trails/campello-monti-lago-capezzone.html" style="display:block;color:inherit;">Da Campello Monti al Lago del Capezzone</a>
+<a href="/it/trails/carboneri-frais-sentiero-dei-franchi-tino-aime.html" style="display:block;color:inherit;">Sui passi di Tino Aime, tappa 2B: dalle Case Carboneri al Frais sul Sentiero dei Franchi</a>
 <a href="/it/trails/cervatto-madonna-del-balmone.html" style="display:block;color:inherit;">Da Cervatto alla Madonna del Balmone</a>
 <a href="/it/trails/carbonaie-path-talucco.html" style="display:block;color:inherit;">Sentiero delle Carbonaie al Talucco</a>
 <a href="/it/trails/chiotetti-loop-bruzolo.html" style="display:block;color:inherit;">Anello dei Chiotetti a Bruzolo</a>
@@ -1021,6 +1024,7 @@
 <a href="/it/trails/forte-santa-chiara-giaglione.html" style="display:block;color:inherit;">Forte di Santa Chiara da Giaglione, andata e ritorno</a>
 <a href="/it/trails/giro-del-ginepro-carcoforo.html" style="display:block;color:inherit;">Giro del Ginepro da Carcoforo</a>
 <a href="/it/trails/gravere-madonna-della-losa-tino-aime.html" style="display:block;color:inherit;">Sui passi di Tino Aime, tappa 2: da Gravere a Madonna della Losa</a>
+<a href="/it/trails/gravere-madonna-della-losa-direct-path-tino-aime.html" style="display:block;color:inherit;">Sui passi di Tino Aime, tappa 2A: da Gravere a Madonna della Losa per la via diretta</a>
 <a href="/it/trails/hamlets-loop-from-cappella-dell-olocco.html" style="display:block;color:inherit;">Il giro delle borgate dalla Cappella dell’Olocco</a>
 <a href="/it/trails/juniper-trail-foresto.html" style="display:block;color:inherit;">Sentiero dei Ginepri a Foresto</a>
 <a href="/it/trails/balme-lago-afframont.html" style="display:block;color:inherit;">Il Lago Afframont dal Villaggio Albaron</a>
@@ -1033,6 +1037,7 @@
 <a href="/it/trails/orrido-chouque-margrit-chianocco.html" style="display:block;color:inherit;">L’Orrido e il Chouqué di Margrit a Chianocco</a>
 <a href="/it/trails/pergolas-chestnut-woods-settimo-vittone.html" style="display:block;color:inherit;">Tra pergole e castagneti a Settimo Vittone</a>
 <a href="/it/trails/villar-focchiardo-pian-dell-orso.html" style="display:block;color:inherit;">Il Pian dell’Orso dall’Alpe Fumavecchia</a>
+<a href="/it/trails/rifugio-alpetto-vallone-bule-loop-meire-dacant.html" style="display:block;color:inherit;">Anello del Rifugio Alpetto e del Vallone Bulé da Meire Dacant</a>
 <a href="/it/trails/geat-montebenedetto-loop-san-giorio.html" style="display:block;color:inherit;">Anello del Rifugio GEAT e della Certosa di Montebenedetto</a>
 <a href="/it/trails/rifugio-soria-ellena-from-san-giacomo-di-entracque.html" style="display:block;color:inherit;">Rifugio Soria Ellena da San Giacomo di Entracque</a>
 <a href="/it/trails/san-mauro-torinese-basilica-di-superga.html" style="display:block;color:inherit;">Da San Mauro Torinese alla Basilica di Superga</a>
@@ -1047,6 +1052,7 @@
 <a href="/it/trails/vineyards-almond-trees-loop-giaglione.html" style="display:block;color:inherit;">Le alture delle viti e dei mandorli a Giaglione</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Veneto, Italia</p>
 <a href="/it/trails/archeovia-campetto-cima-marana.html" style="display:block;color:inherit;">Archeovia dal Campetto a Cima Marana, andata e ritorno</a>
+<a href="/it/trails/faigo-san-michele-malcesine-loop.html" style="display:block;color:inherit;">Faigo e San Michele sopra Malcesine</a>
 <a href="/it/trails/forte-enna-loop-torrebelvicino.html" style="display:block;color:inherit;">Anello del Forte Enna sopra Torrebelvicino</a>
 <a href="/it/trails/marana-passo-della-porta-cai-203.html" style="display:block;color:inherit;">Catena delle Tre Croci, sentiero CAI 203: da Marana al Passo della Porta</a>
 <a href="/it/trails/muccion-loop-valdagno.html" style="display:block;color:inherit;">Anello del Mucciòn sopra Valdagno</a>
@@ -1054,16 +1060,22 @@
 <a href="/it/trails/roccoli-path-muccion.html" style="display:block;color:inherit;">Sentiero dei Roccoli dal Mucciòn</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Liguria, Italia</p>
 <a href="/it/trails/agueta-lago-della-tina.html" style="display:block;color:inherit;">Da Agueta al Lago della Tina</a>
+<a href="/it/trails/varigotti-balcone-sul-mare.html" style="display:block;color:inherit;">Il Balcone sul Mare sopra Varigotti</a>
+<a href="/it/trails/biassa-sant-antonio-monesteroli.html" style="display:block;color:inherit;">Da Biassa a Monesteroli per la Scala grande</a>
+<a href="/it/trails/casa-del-romano-monte-antola.html" style="display:block;color:inherit;">Da Casa del Romano al Monte Antola</a>
 <a href="/it/trails/cascata-del-serpente-forte-geremia-loop-from-masone.html" style="display:block;color:inherit;">Anello della Cascata del Serpente e del Forte Geremia da Masone</a>
 <a href="/it/trails/colle-del-telegrafo-cigoletta-av5t.html" style="display:block;color:inherit;">Dal Colle del Telegrafo alla Cigoletta sul crinale delle Cinque Terre (AV5T)</a>
 <a href="/it/trails/colle-di-nava-passo-di-prale.html" style="display:block;color:inherit;">Dal Colle di Nava al Passo di Prale</a>
 <a href="/it/trails/manarola-sella-monte-marvede-path-506.html" style="display:block;color:inherit;">Da Manarola alla Sella del Monte Marvede (sentiero 506)</a>
+<a href="/it/trails/montenero-sanctuary-riomaggiore.html" style="display:block;color:inherit;">Dal Santuario di Montenero a Riomaggiore</a>
 <a href="/it/trails/piampaludo-monte-rama.html" style="display:block;color:inherit;">Da Piampaludo al Monte Rama</a>
 <a href="/it/trails/portofino-vetta-paraggi-portofino-loop.html" style="display:block;color:inherit;">Anello da Portofino Vetta per Paraggi e Portofino</a>
 <a href="/it/trails/righi-trensasco.html" style="display:block;color:inherit;">Dal Righi a Trensasco, andata e ritorno</a>
+<a href="/it/trails/sestri-levante-punta-manara.html" style="display:block;color:inherit;">Da Sestri Levante a Punta Manara</a>
 <a href="/it/trails/foresta-della-deiva-sassello.html" style="display:block;color:inherit;">L’anello della Foresta della Deiva</a>
 <a href="/it/trails/vara-inferiore-monte-argentea.html" style="display:block;color:inherit;">Da Vara Inferiore al Monte Argentea</a>
 <a href="/it/trails/vara-inferiore-monte-rama.html" style="display:block;color:inherit;">Da Vara Inferiore al Monte Rama</a>
+<a href="/it/trails/velva-monte-alpe-di-maissana.html" style="display:block;color:inherit;">Dal Santuario di Velva al Monte Alpe di Maissana</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Tirolo e Carinzia, Austria</p>
 <a href="/it/trails/alpine-cheese-walk-sonnenalpe-nassfeld.html" style="display:block;color:inherit;">Passeggiata dei formaggi d’alpeggio, Sonnenalpe Nassfeld</a>
 <a href="/it/trails/winterspaziergang-um-den-thiersee.html" style="display:block;color:inherit;">Passeggiata intorno al Thiersee</a>
@@ -1078,7 +1090,10 @@
 <a href="/it/trails/kreuzweg-maria-schnee-virgen.html" style="display:block;color:inherit;">Kreuzweg fino a Maria Schnee, Virgen</a>
 <a href="/it/trails/neusach-east-shore-lakeside-walk-weissensee.html" style="display:block;color:inherit;">Da Neusach alla sponda est per la Kleine Steinwand, Weissensee</a>
 <a href="/it/trails/obersee-staller-sattel-loop.html" style="display:block;color:inherit;">Anello dell’Obersee allo Staller Sattel</a>
+<a href="/it/trails/rundwanderung-gleirschhoehe.html" style="display:block;color:inherit;">Giro della Gleirschhöhe da Scharnitz</a>
 <a href="/it/trails/rothns-bichl-loop-weissensee.html" style="display:block;color:inherit;">Anello del Rothn’s Bichl, Weissensee</a>
+<a href="/it/trails/reintalersee-kramsach.html" style="display:block;color:inherit;">Giro del Reintaler See</a>
+<a href="/it/trails/rundwanderung-um-den-weidachsee.html" style="display:block;color:inherit;">Giro del Weidachsee</a>
 <a href="/it/trails/schloss-weissenstein-matrei.html" style="display:block;color:inherit;">Anello dello Schloss Weißenstein, Matrei</a>
 <a href="/it/trails/slow-trail-weissensee.html" style="display:block;color:inherit;">Slow Trail Weissensee</a>
 <a href="/it/trails/st-nikolaus-church-walk-matrei.html" style="display:block;color:inherit;">Passeggiata alla chiesa di St. Nikolaus, Matrei</a>
@@ -1087,13 +1102,16 @@
 <a href="/it/trails/zum-obernbergersee.html" style="display:block;color:inherit;">Al lago Obernberger See</a>
 <a href="/it/trails/tuffbad-loop-lesachtal.html" style="display:block;color:inherit;">Anello del Tuffbad, Lesachtal</a>
 <a href="/it/trails/umbal-falls-nature-walk.html" style="display:block;color:inherit;">Sentiero natura delle cascate dell’Umbal</a>
+<a href="/it/trails/berglsteiner-see-leichter-lernen-wanderweg.html" style="display:block;color:inherit;">Al lago Berglsteiner See</a>
 <a href="/it/trails/urschitz-loop-weissensee.html" style="display:block;color:inherit;">Anello dell’Urschitz, Weissensee</a>
 <a href="/it/trails/wasserleben-nature-trail-weissensee.html" style="display:block;color:inherit;">Sentiero natura Was(s)erleben, sponda est del Weissensee</a>
 <a href="/it/trails/water-trail-st-jakob-defereggen.html" style="display:block;color:inherit;">Sentiero dell’acqua, St. Jakob in Defereggen</a>
 <a href="/it/trails/weg-der-sinne-virgen.html" style="display:block;color:inherit;">Weg der Sinne, Virgen</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Svizzera</p>
+<a href="/it/trails/alix-puzzle-trail-valendas.html" style="display:block;color:inherit;">Percorso enigmi Alix a Valendas</a>
 <a href="/it/trails/alp-grum-to-cavaglia-via-lagh-da-palu.html" style="display:block;color:inherit;">Da Alp Grüm a Cavaglia per il Lagh da Palü</a>
 <a href="/it/trails/alp-grum-to-cavaglia-via-stablini.html" style="display:block;color:inherit;">Da Alp Grüm a Cavaglia per Stablini</a>
+<a href="/it/trails/brigels-lake-loop.html" style="display:block;color:inherit;">Anello del lago di Brigels</a>
 <a href="/it/trails/chastalet-loop-from-gsteig.html" style="display:block;color:inherit;">Giro di Chastalet da Gsteig</a>
 <a href="/it/trails/chaste-peninsula-loop-sils.html" style="display:block;color:inherit;">Anello della penisola di Chastè da Sils</a>
 <a href="/it/trails/eulalia-gian-plaiv-trail-zuoz.html" style="display:block;color:inherit;">Sentiero Eulalia e Gian Plaiv, Zuoz</a>
@@ -1103,19 +1121,25 @@
 <a href="/it/trails/hahnenmoos-pass-from-berglaeger.html" style="display:block;color:inherit;">Passo Hahnenmoos da Bergläger per Bütschi</a>
 <a href="/it/trails/hahnensee-from-murtel-to-st-moritz.html" style="display:block;color:inherit;">Hahnensee, da Murtèl a St. Moritz</a>
 <a href="/it/trails/harder-kulm-from-interlaken-ost.html" style="display:block;color:inherit;">Harder Kulm da Interlaken Ost</a>
+<a href="/it/trails/la-cuorta-loop-brigels-waltensburg.html" style="display:block;color:inherit;">Anello La Cuorta da Brigels a Waltensburg</a>
 <a href="/it/trails/la-senda-nature-trail-samedan.html" style="display:block;color:inherit;">Sentiero natura La Senda, Samedan</a>
 <a href="/it/trails/lago-bianco-loop-from-ospizio-bernina.html" style="display:block;color:inherit;">Anello del Lago Bianco dall’Ospizio Bernina</a>
 <a href="/it/trails/lago-di-poschiavo-loop-from-le-prese.html" style="display:block;color:inherit;">Anello del Lago di Poschiavo da Le Prese</a>
 <a href="/it/trails/lake-st-moritz-shore-loop.html" style="display:block;color:inherit;">Anello sulla riva del Lago di St. Moritz</a>
 <a href="/it/trails/leissigen-suspension-bridge-and-meielisalp-loop.html" style="display:block;color:inherit;">Anello del ponte sospeso di Leissigen e della Meielisalp</a>
+<a href="/it/trails/meierhof-miraniga-pifal-loop.html" style="display:block;color:inherit;">Anello di Meierhof, Miraniga e Pifal</a>
 <a href="/it/trails/morteratsch-glacier-path.html" style="display:block;color:inherit;">Sentiero del ghiacciaio del Morteratsch</a>
 <a href="/it/trails/murtel-to-surlej-via-alpetta.html" style="display:block;color:inherit;">Da Murtèl a Surlej per Alpetta</a>
+<a href="/it/trails/naul-walk-from-brigels-and-back.html" style="display:block;color:inherit;">Passeggiata di Naul da Brigels</a>
+<a href="/it/trails/plaun-da-plaids-from-brigels-and-back.html" style="display:block;color:inherit;">Plaun da Plaids da Brigels</a>
 <a href="/it/trails/s-charl-to-alp-sesvenna-and-back.html" style="display:block;color:inherit;">Da S-charl all’Alp Sesvenna, andata e ritorno</a>
 <a href="/it/trails/sass-queder-from-diavolezza.html" style="display:block;color:inherit;">Sass Queder dalla Diavolezza</a>
 <a href="/it/trails/scuol-to-ftan.html" style="display:block;color:inherit;">Da Scuol a Ftan</a>
 <a href="/it/trails/surlej-waterfall-lake-silvaplana-loop.html" style="display:block;color:inherit;">Anello della cascata di Surlej e del Lago di Silvaplana</a>
+<a href="/it/trails/survitg-history-path-from-brigels-and-back.html" style="display:block;color:inherit;">Percorso storico di Survitg da Brigels</a>
 <a href="/it/trails/val-calnegia-from-foroglio-and-back.html" style="display:block;color:inherit;">Val Calnègia da Foroglio, andata e ritorno</a>
 <a href="/it/trails/val-susauna-from-chapella.html" style="display:block;color:inherit;">Val Susauna da Chapella</a>
+<a href="/it/trails/vella-triel-loop.html" style="display:block;color:inherit;">Anello da Vella a Triel</a>
 <a href="/it/trails/vna-to-ramosch-on-the-old-path.html" style="display:block;color:inherit;">Da Vnà a Ramosch sul sentiero antico</a>
 <a href="/it/trails/vna-to-val-sinestra.html" style="display:block;color:inherit;">Da Vnà alla Val Sinestra</a>
 <a href="/it/trails/wimmis-to-oey-and-back.html" style="display:block;color:inherit;">Da Wimmis a Oey, la passeggiata dei bucaneve</a>
@@ -1195,6 +1219,7 @@
 <script src="/trail-trust.js?v=20261118-1"></script>
 <script src="/scoring/recommendation-v1.js?v=20261126-3"></script>
 <script src="/scoring/recommendation-adapters-v1.js?v=20261126-3"></script>
+<script src="/trail-level.js?v=20261202-1"></script>
 <script src="/scoring-conditions.js?v=1"></script>
 <script src="/route-return.js?v=20261201-10"></script>
 <script src="/scoring.js?v=20260815-4"></script>
@@ -1373,21 +1398,15 @@
       if(searchButton) searchButton.click();
     });
 
-    // A trail rating is a word with a definition. Each chip opens How our
-    // scoring works at that rating, already explained (see its #rating-*
-    // handler). Unknown ratings stay plain text.
-    const RATING_ANCHORS = { 'low-risk':'rating-low-risk', moderate:'rating-moderate', caution:'rating-caution' };
-    function ratingLink(level, badge, label){
-      const anchor = RATING_ANCHORS[level];
-      if(!anchor) return badge;
-      return `<a class="browse-rating-link" href="how-scoring-works.html#${anchor}" aria-label="${esc(bt('browse.card.ratingLink', '{label}: what this rating means', { label }))}" title="${esc(bt('browse.card.ratingMeans', 'What {label} means', { label }))}">${badge}</a>`;
+    // A trail level is a word with a definition (trail-level.js). The Watch
+    // line opens How our scoring works at that level, already explained (see
+    // its #level-* handler). A walk with no level stays plain text.
+    function ratingLink(trail, badge){
+      const assessed = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(trail);
+      if(!assessed) return badge;
+      const label = bt(`level.${assessed.level}`, assessed.label);
+      return `<a class="browse-rating-link" href="how-scoring-works.html#level-${assessed.level}" aria-label="${esc(bt('browse.card.levelLink', 'Trail level {label}: what it means', { label }))}" title="${esc(bt('browse.card.levelMeans', 'What a {label} trail level means', { label }))}">${badge}</a>`;
     }
-
-    const SAFETY = {
-      'low-risk': [window.t('legend.low'), '#E4EADF', '#2C5C34'],
-      'moderate': [window.t('legend.moderate'), '#F6EAD5', '#8A5A16'],
-      'caution':  [window.t('legend.caution'), '#FBEAE6', '#9C3A25'],
-    };
 
     // The full catalog and every trail page are open to everyone.
     // What stays personal (match %, saving, reporting) prompts login on
@@ -1890,11 +1909,8 @@
       brSeg('brDistSeg', [
         { label:bt('hp.filters.any', 'Any'), v:'all' }, { label:bt('hp.filters.under5', 'Under 5 km'), v:'u5' }, { label:bt('hp.filters.5to10', '5–10 km'), v:'5to10' }, { label:bt('hp.filters.10plus', '10 km+'), v:'10p' },
       ], distance.value, v => { distance.value = v; });
-      brSeg('brRiskSeg', [
-        { label:bt('hp.filters.any', 'Any'), v:'all' }, { label:bt('hp.filters.lowRisk', 'Low risk'), v:'low-risk' }, { label:bt('hp.filters.moderate', 'Moderate risk'), v:'moderate' }, { label:bt('hp.filters.caution', 'Higher risk'), v:'caution' },
-      ], risk.value, v => { risk.value = v; });
       brSeg('brTerrainSeg', [
-        { label:bt('hp.filters.any', 'Any'), v:'' }, { label:bt('hp.filters.gentle', 'Gentle only'), v:'soft' }, { label:bt('hp.filters.mixed', 'Up to moderate'), v:'mixed' }, { label:bt('hp.filters.rocky', 'Steep is okay'), v:'rocky' },
+        { label:bt('hp.filters.any', 'Any'), v:'' }, { label:bt('hp.filters.gentle', 'Easy only'), v:'soft' }, { label:bt('hp.filters.mixed', 'Up to moderate'), v:'mixed' }, { label:bt('hp.filters.rocky', 'Demanding is okay'), v:'rocky' },
       ], terrain.value, v => { terrain.value = v; });
       brSeg('brMatchSeg', [
         { label:bt('hp.filters.any', 'Any'), v:'' }, { label:'60%+', v:'60' }, { label:'75%+', v:'75' }, { label:'85%+', v:'85' },
@@ -2089,12 +2105,10 @@
         const thumb = window.DoloPawsTrailVisual
           ? window.DoloPawsTrailVisual.render(t, { className:'photo' })
           : `<div class="trail-visual trail-visual--placeholder photo" role="img" aria-label="${esc(bt('browse.card.photoSoonAria', '{name}: photo coming soon', { name: trailDisplayName(t) }))}"><span class="trail-visual-placeholder-label">${esc(bt('browse.card.photoSoon', 'Photo coming soon'))}</span></div>`;
-        const s = SAFETY[t.safetyLevel] || SAFETY['moderate'];
         const icons = window.DoloPawsIcons;
         const trust = window.DoloPawsTrailTrust;
         const provenanceLabel = trust ? trust.tierLabel(t) : window.t(t.curated === false ? 'badge.importedS' : 'badge.verifiedS');
         const provStyle = trust ? trust.tierBadgeStyle(t) : (t.curated === false ? 'imported' : 'verified');
-        const ratingLabel = trust ? trust.riskLabel(t, s[0]) : s[0];
         const provenance = icons
           ? icons.badgeHtml(provStyle, provenanceLabel)
           : `<span class="badge-pill badge-${provStyle}">${provenanceLabel}</span>`;
@@ -2135,7 +2149,7 @@
           ? window.OrmaMatchVerdict.cardWatch(t, verdict.recommendation, { translate: window.t, dogName: activeDogProfile() && activeDogProfile().name || '' })
           : '';
         const watchLine = watch
-          ? `<p class="tcard__reason tcard__watch">${ratingLink(t.safetyLevel, `<b>${esc(bt('card.watch.label', 'Watch'))}:</b>`, ratingLabel)} ${esc(watch)}</p>`
+          ? `<p class="tcard__reason tcard__watch">${ratingLink(t, `<b>${esc(bt('card.watch.label', 'Watch'))}:</b>`)} ${esc(watch)}</p>`
           : '';
         return `
         <article class="tcard${String(t.id) === selectedTrailId ? ' is-map-selected' : ''}" data-trail-id="${esc(t.id)}">

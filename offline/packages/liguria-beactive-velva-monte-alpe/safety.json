@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-beactive-velva-monte-alpe",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.3,
+    "ascentM": 556,
+    "highestPointM": 1015,
+    "expectedDuration": "5 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 42
+  },
+  "trailhead": {
+    "lat": 44.284019,
+    "lng": 9.557835,
+    "label": "Colle di Velva (547 m), by the sanctuary of Nostra Signora della Guardia on the SS523, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Castiglione Chiavarese asks for dogs on a lead or muzzled on its public paths.",
+    "About 4.7 km is graded T2 (mountain path), with a rocky crest and a fairly steep descent to the Foce Palazzo: take it slowly with older dogs.",
+    "The first stretch is on a quiet road and a dirt road: keep your dog close if a car comes.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Velva sanctuary to Monte Alpe di Maissana": "Dal Santuario di Velva al Monte Alpe di Maissana",
+    "Colle di Velva (547 m), by the sanctuary of Nostra Signora della Guardia on the SS523, the published start": "Colle di Velva (547 m), presso il santuario di Nostra Signora della Guardia sulla SS523, la partenza indicata",
+    "Castiglione Chiavarese asks for dogs on a lead or muzzled on its public paths.": "Castiglione Chiavarese chiede cani al guinzaglio o con la museruola sui suoi percorsi pubblici.",
+    "About 4.7 km is graded T2 (mountain path), with a rocky crest and a fairly steep descent to the Foce Palazzo: take it slowly with older dogs.": "Circa 4,7 km sono di grado T2 (sentiero di montagna), con una cresta rocciosa e una discesa piuttosto ripida verso la Foce Palazzo: affrontali con calma con i cani anziani.",
+    "The first stretch is on a quiet road and a dirt road: keep your dog close if a car comes.": "Il primo tratto è su una strada tranquilla e su una sterrata: tieni il cane vicino se arriva un’auto."
+  }
+}

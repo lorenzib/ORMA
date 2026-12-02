@@ -119,10 +119,23 @@ describe('board-batch rebuilds several batches at once for the train', () => {
 
   test('the train settles each rider with every per-batch step and leaves the rest to one rebuild', () => {
     expect([...new Set([...train.SETTLE_STEPS.split(','), ...batch.TRAIN_STEPS])].sort()).toEqual([...batch.STEPS].sort());
+    expect(train.REBUILD_STEPS).toEqual(batch.TRAIN_STEPS);
   });
 });
 
 test('the script is documented in BATCH.md', () => {
   const doc = fs.readFileSync(path.join(__dirname, '..', 'scouting', 'BATCH.md'), 'utf8');
   expect(doc).toMatch(/merge-train\.js/);
+});
+
+describe('a failing child is named', () => {
+  test('a signal shows in the output', () => {
+    const r = train.sh(__dirname, process.execPath, ['-e', 'process.kill(process.pid, "SIGTERM")'], { allowFail: true });
+    expect(r.ok).toBe(false);
+    expect(r.output).toMatch(/signal SIGTERM/);
+  });
+
+  test('--resume needs the riders', async () => {
+    await expect(train.main(['--resume'], { log: () => {} }).catch(e => { throw e; })).rejects.toThrow(/--prs/);
+  });
 });
