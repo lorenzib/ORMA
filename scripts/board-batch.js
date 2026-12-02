@@ -55,7 +55,7 @@ const GENERATED_DIRS = ['trails/', 'it/', 'data/regions/', 'data/trail-details/'
 const HAND = [AUDITS, ROUTE_SOURCES, SLUGS, IMAGES, SEASONS, IT_NAMES, LINES, COUNT_TEST];
 // Hand-kept JSON that batches only add to: two batches that each add an entry
 // at the end of the same list conflict in git though nothing really clashes.
-const ADD_ONLY_JSON = ['data/seal-season-review.json', 'data/lift-seasons.json', 'data/board-decisions.json', 'data/lift-access.json'];
+const ADD_ONLY_JSON = ['data/seal-season-review.json', 'data/lift-seasons.json', 'data/board-decisions.json', 'data/lift-access.json', 'data/winter-sun.json'];
 // Hand-written rule books that batches add owner lines to: on a conflict both
 // sides' lines are kept (git merge-file --union).
 const ADD_ONLY_TEXT = ['scouting/RULES.md'];
