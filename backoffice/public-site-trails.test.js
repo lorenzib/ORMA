@@ -429,10 +429,22 @@ describe('the existing-site verification boundary',()=>{
     // path and the Case Carboneri to Frais on the Sentiero dei Franchi,
     // stages 2A and 2B of the Tino Aime trail (each one way on the region's
     // page, walked there and back).
-    // Then 684 and 682 with one walk from the Monferrato Astigiano: the
+    // Then 691 and 689 with the first eight Surselva walks: the Survitg
+    // path, La Cuorta, Vella–Triel, Naul, the Brigels lake, Obersaxen,
+    // Plaun da Plaids and Valendas.
+    // Then 694 and 692 with three Trentino walks: Passo Sommo to Forte
+    // Sommo Alto, the Val Genova from the Cascata Nardis to the Lares
+    // waterfalls, and SAT E299 down the Rio Torto.
+    // Then 698 and 696 with two lake walks above Kramsach (to the
+    // Berglsteiner See, round the Reintaler See) and two from the Region
+    // Seefeld (round the Weidachsee, over the Gleirschhöhe from Scharnitz).
+    // Then 702 and 700 with four north-shore Lake Garda walks: Monte Brione
+    // above Riva, the Ledro Trek Low, Punta Larici and San Giovanni above
+    // Biacesa.
+    // Then 703 and 701 with one walk from the Monferrato Astigiano: the
     // Rocchetta Tanaro natural park loop (Visit LMR).
-    expect(catalogue).toHaveLength(684);
-    expect(currentSiteTrails(catalogue)).toHaveLength(682);
+    expect(catalogue).toHaveLength(703);
+    expect(currentSiteTrails(catalogue)).toHaveLength(701);
   });
 
   test('requires the artwork the public trail page needs',()=>{

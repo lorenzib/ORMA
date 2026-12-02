@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "surselva-valendas-alix",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.8,
+    "ascentM": 46,
+    "highestPointM": 830,
+    "expectedDuration": "40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 23
+  },
+  "trailhead": {
+    "lat": 46.787762,
+    "lng": 9.282672,
+    "label": "The great wooden fountain on the village square in Valendas, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Alix platform stands on the edge of the Rhine gorge: keep your dog on a short lead there.",
+    "The trail starts and ends on the village streets of Valendas: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Alix puzzle trail at Valendas": "Percorso enigmi Alix a Valendas",
+    "The great wooden fountain on the village square in Valendas, the published start": "La grande fontana di legno sulla piazza di Valendas, la partenza ufficiale",
+    "The Alix platform stands on the edge of the Rhine gorge: keep your dog on a short lead there.": "La piattaforma Alix si trova sul bordo della gola del Reno: lì tieni il cane al guinzaglio corto.",
+    "The trail starts and ends on the village streets of Valendas: keep your dog close there.": "Il percorso parte e arriva sulle strade del paese di Valendas: lì tieni il cane vicino."
+  }
+}

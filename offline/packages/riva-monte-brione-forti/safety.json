@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "trailId": "riva-monte-brione-forti",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.1,
+    "ascentM": 375,
+    "highestPointM": 306,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 45.878435,
+    "lng": 10.857317,
+    "label": "Porto San Nicolò on Viale Rovereto in Riva del Garda, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8777363,
+      "lng": 10.8575695,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8774789,
+      "lng": 10.8612442,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8933979,
+      "lng": 10.8669555,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8896779,
+      "lng": 10.8625056,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8891045,
+      "lng": 10.8615129,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8894089,
+      "lng": 10.8617702,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8870748,
+      "lng": 10.8613007,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 0.8 km of the Sentiero della Pace is mountain path (T2) on the descent: stony and steep in places, sure footing needed.",
+    "The forts are old military ruins with drops, tunnels and steps: keep your dog on the lead and out of them.",
+    "Little shade on the south ridge: in summer go early or late, and carry water for your dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The forts of Monte Brione above Riva del Garda": "I forti del Monte Brione sopra Riva del Garda",
+    "Porto San Nicolò on Viale Rovereto in Riva del Garda, the published start": "Porto San Nicolò in viale Rovereto a Riva del Garda, la partenza ufficiale",
+    "About 0.8 km of the Sentiero della Pace is mountain path (T2) on the descent: stony and steep in places, sure footing needed.": "Circa 0,8 km del sentiero della Pace sono sentiero di montagna (T2) in discesa: sassoso e ripido in alcuni punti, serve passo sicuro.",
+    "The forts are old military ruins with drops, tunnels and steps: keep your dog on the lead and out of them.": "I forti sono vecchie rovine militari con salti, gallerie e scale: tieni il cane al guinzaglio e fuori dalle strutture.",
+    "Little shade on the south ridge: in summer go early or late, and carry water for your dog.": "Poca ombra sulla cresta sud: d’estate parti presto o tardi e porta acqua per il cane."
+  }
+}

@@ -377,8 +377,9 @@ const SOURCE = id => `https://www.outdooractive.com/en/source/x/${id}/`;
 
 /** A publisher's page: its name, how many routes it has, and the first 50 it lists. */
 function parseSourcePage(html, sourceId) {
-  const text = pageText(html);
-  const routes = number((text.match(/([\d.,]+)\s+routes\b/i) || [])[1]);
+  // The count is only in the meta description ("… · 271 routes · 2 authors").
+  const description = (String(html).match(/<meta\s+name="description"\s+content="([^"]*)"/i) || [])[1] || '';
+  const routes = number((description.match(/([\d.,]+)\s+routes?\b/i) || [])[1]);
   const title = (String(html).match(/<title>([^<]*)<\/title>/i) || [])[1] || '';
   const name = title.split(/\s+[•|–-]\s+|&bull;/)[0].replace(/&amp;/g, '&').trim();
   const listed = [...new Set((String(html).match(/https:\/\/www\.outdooractive\.com\/en\/route\/[a-z-]+\/[^"'\s<>]+?\/\d+\//g) || []))];
@@ -449,7 +450,7 @@ function buildPools(tours, { localities, known = new Set(), queuedPublishers = n
     if (!target.has(tour.publisher)) target.set(tour.publisher, { publisher: tour.publisher, sourceId: tour.sourceId, regions: {}, tours: [] });
     const pool = target.get(tour.publisher);
     pool.regions[scope.region] = (pool.regions[scope.region] || 0) + 1;
-    pool.tours.push({ ...tour, region: scope.region, valley: scope.valley, known: known.has(tour.id) });
+    pool.tours.push({ ...tour, region: scope.region, valley: scope.valley, nearKm: scope.km, known: known.has(tour.id) });
   }
   const finish = pool => {
     const region = Object.entries(pool.regions).sort((a, b) => b[1] - a[1])[0][0];
@@ -466,11 +467,21 @@ function tsvRow(tour) {
   return cells.join('\t');
 }
 
-function queueRow(number, pool, date) {
+// A pool whose walks start well away from every site locality is probably in
+// a valley the site does not cover yet (another country or region): the
+// region is then only the nearest one, and the row says so.
+const OUTSIDE_KM = 12;
+
+function queueRow(number, pool, date, sources = {}) {
   const valleys = [...new Set(pool.fresh.map(tour => tour.valley).filter(Boolean))].slice(0, 4).join(', ');
-  const notes = `${pool.fresh.length} tours found by pool discovery on ${date}, ${pool.withinSize} within the published size limits${valleys ? ` (${valleys})` : ''}. `
+  const near = pool.fresh.map(tour => tour.nearKm).filter(km => typeof km === 'number').sort((a, b) => a - b);
+  const medianKm = near.length ? near[Math.floor(near.length / 2)] : null;
+  const outside = medianKm !== null && medianKm > OUTSIDE_KM;
+  const size = sources[pool.sourceId] && typeof sources[pool.sourceId].routes === 'number' ? `${sources[pool.sourceId].routes} routes on Outdooractive in all sports; ` : '';
+  const notes = `${size}${pool.fresh.length} new walks found by pool discovery on ${date}, ${pool.withinSize} within the published size limits${valleys ? ` (nearest site localities: ${valleys})` : ''}. `
+    + (outside ? `The walks start a median ${Math.round(medianKm)} km from the nearest site locality, so this is probably a valley or country the site does not cover yet: owner, in scope? ` : '')
     + `Publisher page: https://www.outdooractive.com/en/source/x/${pool.sourceId}/. Confirm it is official on one page before screening.`;
-  return `| ${number} | ${pool.publisher.replace(/\|/g, '/')} | ${pool.region} | | ${notes} | proposed (discovery ${date}) |`;
+  return `| ${number} | ${pool.publisher.replace(/\|/g, '/')} | ${pool.region}${outside ? ' (nearest)' : ''} | | ${notes} | proposed (discovery ${date}) |`;
 }
 
 function queuedPublishersOf(queueMarkdown) {
@@ -522,7 +533,8 @@ function stagePools(work, { write = false, date = new Date().toISOString().slice
   fs.writeFileSync(path.join(root, 'scouting', 'pools', `discovered-${date}.md`), report);
   const tableEnd = queue.split('\n').reduce((last, line, index) => (/^\| \d+ \|/.test(line) ? index : last), -1);
   const lastNumber = Math.max(0, ...queue.split('\n').map(line => (line.match(/^\| (\d+) \|/) || [])[1]).filter(Boolean).map(Number));
-  const newRows = official.filter(pool => !pool.alreadyQueued).map((pool, index) => queueRow(lastNumber + index + 1, pool, date));
+  const sizes = fs.existsSync(sourcesFile) ? JSON.parse(fs.readFileSync(sourcesFile, 'utf8')) : {};
+  const newRows = official.filter(pool => !pool.alreadyQueued).map((pool, index) => queueRow(lastNumber + index + 1, pool, date, sizes));
   if (newRows.length && tableEnd >= 0) {
     const lines = queue.split('\n');
     lines.splice(tableEnd + 1, 0, ...newRows);
