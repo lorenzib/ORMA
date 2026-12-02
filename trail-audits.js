@@ -82183,6 +82183,142 @@
       ],
       startPoint: { lat: 47.365344, lng: 11.09365, label: "The Salzbach hikers’ car park (P5) in the Gaistal, Leutasch (1,234 m)" },
       desc: "An easy family walk from the Gaistal in Leutasch up a broad forest track to the Hämmermoosalm, under the Wetterstein, and back the same way. 4 km, about 1 h 30."
+    },
+    'piedmont-tino-aime-gravere-losa-direct': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont, VISITPIEMONTE (Regional Marketing and Promotion) on Outdooractive, backoffice scouting lane, runs of 1–2 December 2026 (batch 1); one way on the region’s page, walked there and back, owner rule of 12 November 2026).
+      // VISITPIEMONTE (the Region’s tourism agency) on Outdooractive: “Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa”, drawn there and back on 46 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the region gives the route one way only.
+      // Commune: Gravere (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (OSM; the Arnodera – Colle Montabone site lies east of it). Roads: about 430 m of village street out and back (10%: Via Europa and Via Rubella in Gravere), no tertiary or bigger road; the rest white road, forest track and mule track. OSM sac_scale: about 1.6 km (out and back) T2 (mountain_hiking): caution line. Not the live stage 2 (piedmont-tino-aime-gravere-losa): 4% of the one-way line is shared. Top at 1,200 m: out of season in winter. Photo: the ruined Case Moranda in the woods on the walk, Commons, 9 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gravere – Bastia – Alteretto – Madonna della Losa (Gravere, Val di Susa)",
+      distance: 4.4,
+      elevation: 380,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "VISITPIEMONTE (the Region’s tourism agency) publishes this stage one way on Outdooractive, uphill from Gravere to Madonna della Losa (2.2 km, 380 m up, 1 h 12), and gives no return. ORMA walks it there and back on the same path: 4.4 km with 380 m up and 380 m down. The time, about 2 h 30, is measured by ORMA (DIN 33466), not the region’s. It is a shorter, steeper way to the Losa than stage 2 of the same trail, which ORMA also lists.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Gravere, above Susa, on Via Europa, the start the region gives; Gravere is served by SADEM buses.",
+        "sequence": "Walk out of Gravere along the road to Bastia, the hamlet where the painter Tino Aime lived. From Bastia climb to Alteretto on a white road in good condition, where a Tino Aime panel stands. From Alteretto an old mule track climbs quickly through the woods, past the ruined Case Moranda, to Madonna della Losa, its sanctuary and the old charterhouse, with another panel and a wide view from Susa to the Rocciamelone. Come back the same way.",
+        "switches": "Road from Gravere to Bastia; white road up to Alteretto; old mule track through the woods to Madonna della Losa; back the same way.",
+        "sources": [
+          {
+            "label": "VISITPIEMONTE, Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/802961886",
+            "authority": "VISITPIEMONTE (Regional Marketing and Promotion, Regione Piemonte)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The ruined Case Moranda, in the woods on the walk (Martj9 on Wikimedia Commons, CC BY-SA 4.0), 11 June 2023, 9 m from the line.",
+        route: "Official one-way walk of 2.2 km from Gravere, Via Europa, as VISITPIEMONTE (the Region’s tourism agency) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 46 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Gravere along the road to Bastia, the white road to Alteretto and the old mule track to Madonna della Losa, as the region describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.2 km, 380 m up and 0 m down, 1 h 12 (VISITPIEMONTE on Outdooractive). There and back on the same path: 4.4 km, 380 m up and 380 m down, between 820 m in Gravere and 1,200 m at Madonna della Losa; about 2 h 30 measured by ORMA (EU-DEM 25 m, DIN 33466), since the region times the stage one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "VISITPIEMONTE on Outdooractive, “Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa” (its tour page, with figures and line)",
+          "Comune di Gravere: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "No park, reserve or Natura 2000 site on the line (OSM protected areas around the line, checked 2 Dec 2026: the nearest, the Arnodera – Colle Montabone site, lies entirely east of it)",
+          "OpenStreetMap ways along the board’s line (46 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.6 km (out and back) is graded T2 (mountain path): the old mule track to the Losa is steep and stony, so take it slowly with older or short-legged dogs","All 380 m of climbing comes in the first 2 km: keep a steady pace and give your dog breaks and water","The road out of Gravere and the white road to Alteretto carry the odd car: keep your dog close on them"],
+      terrainType: "Village road, white road and old mule track",
+      shadeDescription: "Mostly shaded: broadleaf woods on the mule track; the road to Bastia and the meadows at Alteretto and the Losa are open.",
+      terrainDescription: "A short, steep climb from Gravere, above Susa, to the sanctuary of Madonna della Losa: the road to Bastia, the hamlet where the painter Tino Aime lived, a white road to Alteretto, then an old mule track through the woods. Panels along the way show works by Tino Aime.",
+      waterDescription: "The page lists no fountain on the way: bring water and a bowl for your dog for the climb.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and close on the roads and in the hamlets.",
+      tips: "Start in Gravere, above Susa, reachable by SADEM bus: 2.2 km and 380 m of climb one way to Madonna della Losa, as the region lists, and the same way back, about 2 h 30 in all by ORMA’s estimate. Best from spring to autumn.",
+      sourceLinks: [
+        { label: "VISITPIEMONTE on Outdooractive, Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa", url: "https://www.outdooractive.com/it/r/802961886" },
+        { label: "Comune di Gravere – Sui passi di Tino Aime (the itinerary page)", url: "https://www.comune.gravere.to.it/it-it/vivere-il-comune/itinerari/sui-passi-di-tino-aime-45627-1-eae52467ade4fddb78740bee3c7d9d4a" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.122488, lng: 7.019593, label: "Gravere, Via Europa, the published start" },
+      desc: "Stage 2A of the “Sui passi di Tino Aime” trail: the short, steep way from Gravere above Susa by Bastia and Alteretto, then an old mule track through the woods to the sanctuary of Madonna della Losa, and back the same way. The region lists 2.2 km one way; there and back it is 4.4 km, about 2 h 30."
+    },
+    'piedmont-tino-aime-carboneri-frais': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont, VISITPIEMONTE (Regional Marketing and Promotion) on Outdooractive, backoffice scouting lane, runs of 1–2 December 2026 (batch 1); one way on the region’s page, walked there and back, owner rule of 12 November 2026).
+      // VISITPIEMONTE (the Region’s tourism agency) on Outdooractive: “Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the region gives the route one way only.
+      // Communes: Gravere (Case Carboneri) and Chiomonte (Frais); no commune dog rule found online: national rule. No park, reserve or Natura 2000 site on the line (OSM; the Arnodera – Colle Montabone site lies east of it). Roads: about 1.3 km out and back (25%): 710 m of an unnamed minor road and 630 m of Via Partigiani del Monte Assietta at Frais; no tertiary or bigger road; the rest forest track and path. OSM sac_scale: about 870 m (out and back) T2 (mountain_hiking): caution line. Not the live stage 2 (piedmont-tino-aime-gravere-losa): 2% of the one-way line is shared, a side branch west from the Case Carboneri. Top at 1,489 m: out of season in winter. Photo: the hamlet of La Croce on the walk, Commons, 31 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Case Carboneri – Comba – La Croce – Frais (Gravere and Chiomonte, Val di Susa)",
+      distance: 5.4,
+      elevation: 273,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "VISITPIEMONTE (the Region’s tourism agency) publishes this stage one way on Outdooractive, from the Case Carboneri to Frais (2.7 km, 245 m up and 28 m down, 1 h 01), and gives no return. ORMA walks it there and back on the same path: 5.4 km with 273 m up and 273 m down (the published up and down added). The time, about 2 h, is measured by ORMA (DIN 33466), not the region’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Sentiero dei Franchi junction by the Case Carboneri, above Gravere, the start the region gives; it is reached by car on the Pian del Frais road and then a dirt road in good condition.",
+        "sequence": "At the junction by the Case Carboneri take the Sentiero dei Franchi heading west. It crosses the hamlets of Comba and La Croce and reaches Frais, a small ski village in the commune of Chiomonte, where paths start for the Colle delle Vallette and the Colle dell’Assietta. Come back the same way.",
+        "switches": "Sentiero dei Franchi west from the junction by the Case Carboneri; through Comba and La Croce; into Frais; back the same way.",
+        "sources": [
+          {
+            "label": "VISITPIEMONTE, Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/802961889",
+            "authority": "VISITPIEMONTE (Regional Marketing and Promotion, Regione Piemonte)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The hamlet of La Croce, on the walk (Martj9 on Wikimedia Commons, CC BY-SA 4.0), 19 May 2024, 31 m from the line.",
+        route: "Official one-way walk of 2.7 km from The Sentiero dei Franchi junction by the Case Carboneri (Gravere), as VISITPIEMONTE (the Region’s tourism agency) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the junction by the Case Carboneri west on the Sentiero dei Franchi through Comba and La Croce to Frais, as the region describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.7 km, 245 m up and 28 m down, 1 h 01 (VISITPIEMONTE on Outdooractive). There and back on the same path: 5.4 km, 273 m up and 273 m down, between 1,257 m and 1,489 m at Frais; about 2 h measured by ORMA (EU-DEM 25 m, DIN 33466), since the region times the stage one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "VISITPIEMONTE on Outdooractive, “Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais” (its tour page, with figures and line)",
+          "Comuni di Gravere and Chiomonte: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "No park, reserve or Natura 2000 site on the line (OSM protected areas around the line, checked 2 Dec 2026: the nearest, the Arnodera – Colle Montabone site, lies entirely east of it)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 42,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 870 m (out and back) is graded T2 (mountain path): take the steeper stretches slowly with older or short-legged dogs","About a quarter of the walk is on minor roads, with Via Partigiani del Monte Assietta into Frais: keep your dog on a short lead there","Frais is a small ski village and the top is near 1,500 m: from late autumn to spring expect snow, ice and ski slopes"],
+      terrainType: "Forest track, mountain path and minor roads",
+      shadeDescription: "Partly shaded: larch woods on parts of the Sentiero dei Franchi; the hamlets and their meadows and the roads into Frais are open.",
+      terrainDescription: "A walk west along the Sentiero dei Franchi on the sunny side of the Val di Susa, from the Case Carboneri above Gravere through the old stone hamlets of Comba and La Croce to Frais, a small ski village of Chiomonte at about 1,490 m, and back: forest track, path and short stretches of minor road.",
+      waterDescription: "The page lists no fountain on the way; Frais has a bar and a restaurant in season. Bring water and a bowl for your dog.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and on a short lead on the roads into Frais.",
+      tips: "Start at the Sentiero dei Franchi junction by the Case Carboneri, reached by car on the Pian del Frais road and a dirt road: 2.7 km and 245 m of climb one way to Frais, as the region lists, and the same way back, about 2 h in all by ORMA’s estimate. Best from late spring to autumn.",
+      sourceLinks: [
+        { label: "VISITPIEMONTE on Outdooractive, Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais", url: "https://www.outdooractive.com/it/r/802961889" },
+        { label: "Comune di Gravere – Sui passi di Tino Aime (the itinerary page)", url: "https://www.comune.gravere.to.it/it-it/vivere-il-comune/itinerari/sui-passi-di-tino-aime-45627-1-eae52467ade4fddb78740bee3c7d9d4a" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.10845, lng: 7.018574, label: "The Sentiero dei Franchi junction by the Case Carboneri (Gravere), the published start" },
+      desc: "Stage 2B of the “Sui passi di Tino Aime” trail: west on the Sentiero dei Franchi from the Case Carboneri above Gravere, through the hamlets of Comba and La Croce, to Frais, the small ski village of Chiomonte, and back the same way. The region lists 2.7 km one way; there and back it is 5.4 km, about 2 h."
     }
   };
 

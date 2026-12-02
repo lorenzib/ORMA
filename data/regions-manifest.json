@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T22:58:27.324Z",
+  "generatedAt": "2026-12-02T13:26:42.131Z",
   "regions": {
     "dolomites": {
       "trailCount": 396,
@@ -611,8 +611,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 41,
-      "trails": "data/regions/piedmont-trails.js?v=4b956e561f62",
+      "trailCount": 43,
+      "trails": "data/regions/piedmont-trails.js?v=6625d792d6ee",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -654,7 +654,9 @@
         "val-borbera-monte-giarolo": "data/trail-details/val-borbera-monte-giarolo.js?v=f60c59da5d30",
         "piedmont-san-mauro-superga": "data/trail-details/piedmont-san-mauro-superga.js?v=c124cff18a90",
         "piedmont-tino-aime-gravere-losa": "data/trail-details/piedmont-tino-aime-gravere-losa.js?v=164e752861dd",
-        "piedmont-tino-aime-losa-meana": "data/trail-details/piedmont-tino-aime-losa-meana.js?v=2a61f9a5c234"
+        "piedmont-tino-aime-losa-meana": "data/trail-details/piedmont-tino-aime-losa-meana.js?v=2a61f9a5c234",
+        "piedmont-tino-aime-gravere-losa-direct": "data/trail-details/piedmont-tino-aime-gravere-losa-direct.js?v=94df014c2446",
+        "piedmont-tino-aime-carboneri-frais": "data/trail-details/piedmont-tino-aime-carboneri-frais.js?v=b72bb40e9e58"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -1364,6 +1366,8 @@
     "piedmont-san-mauro-superga": "piedmont",
     "piedmont-tino-aime-gravere-losa": "piedmont",
     "piedmont-tino-aime-losa-meana": "piedmont",
+    "piedmont-tino-aime-gravere-losa-direct": "piedmont",
+    "piedmont-tino-aime-carboneri-frais": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -2098,6 +2102,8 @@
     "kufsteinerland-winterspaziergang-um-den-thiersee": "winterspaziergang-um-den-thiersee",
     "seefeld-wanderung-zur-haemmermoosalm": "wanderung-zur-haemmermoosalm",
     "wipptal-zum-obernbergersee": "zum-obernbergersee",
+    "piedmont-tino-aime-gravere-losa-direct": "gravere-madonna-della-losa-direct-path-tino-aime",
+    "piedmont-tino-aime-carboneri-frais": "carboneri-frais-sentiero-dei-franchi-tino-aime",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2761,6 +2767,8 @@
     "winterspaziergang-um-den-thiersee": "kufsteinerland-winterspaziergang-um-den-thiersee",
     "wanderung-zur-haemmermoosalm": "seefeld-wanderung-zur-haemmermoosalm",
     "zum-obernbergersee": "wipptal-zum-obernbergersee",
+    "gravere-madonna-della-losa-direct-path-tino-aime": "piedmont-tino-aime-gravere-losa-direct",
+    "carboneri-frais-sentiero-dei-franchi-tino-aime": "piedmont-tino-aime-carboneri-frais",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

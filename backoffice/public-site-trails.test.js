@@ -408,8 +408,13 @@ describe('the existing-site verification boundary',()=>{
     // Then 661 and 659 with the first North Tyrol walks: around the
     // Thiersee (Kufsteinerland), to the Obernberger See (Wipptal) and to
     // the Hämmermoosalm (Region Seefeld).
-    expect(catalogue).toHaveLength(661);
-    expect(currentSiteTrails(catalogue)).toHaveLength(659);
+    // Then 663 and 661 with two Piedmont walks from VISITPIEMONTE (the
+    // Region's tourism agency): Gravere to Madonna della Losa by the direct
+    // path and the Case Carboneri to Frais on the Sentiero dei Franchi,
+    // stages 2A and 2B of the Tino Aime trail (each one way on the region's
+    // page, walked there and back).
+    expect(catalogue).toHaveLength(663);
+    expect(currentSiteTrails(catalogue)).toHaveLength(661);
   });
 
   test('requires the artwork the public trail page needs',()=>{

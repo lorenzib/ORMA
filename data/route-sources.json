@@ -4993,6 +4993,22 @@
       "quote": "Leicht · Strecke 4 km · Dauer 1:30 h · Aufstieg 180 hm · Abstieg 180 hm · “Leichte Wanderung ab Leutasch zur gemütlichen Hämmermoosalm (1.417 m) über einen breiten, allmählich ansteigenden Weg, ideal für Familien.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-01T23:30:00.000Z"
+    },
+    "piedmont-tino-aime-gravere-losa-direct": {
+      "url": "https://www.outdooractive.com/it/r/802961886",
+      "publisher": "VISITPIEMONTE – Regional Marketing and Promotion (on Outdooractive)",
+      "name": "Sui passi di Tino Aime | Tappa 2A da Gravere a Madonna della Losa",
+      "quote": "Media · Distanza 2,2 km · Durata 1:12 h · Salita 380 m · Discesa 0 m · Punto più alto 1.200 m · Punto più basso 820 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "piedmont-tino-aime-carboneri-frais": {
+      "url": "https://www.outdooractive.com/it/r/802961889",
+      "publisher": "VISITPIEMONTE – Regional Marketing and Promotion (on Outdooractive)",
+      "name": "Sui passi di Tino Aime | Tappa 2B da Carboneri (bivio Sentiero dei Franchi) al Frais",
+      "quote": "Media · Distanza 2,7 km · Durata 1:01 h · Salita 245 m · Discesa 28 m · Punto più alto 1.489 m · Punto più basso 1.257 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T14:00:00.000Z"
     }
   }
 }

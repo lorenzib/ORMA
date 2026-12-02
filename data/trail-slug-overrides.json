@@ -2678,6 +2678,16 @@
       "name": "To the Hämmermoosalm",
       "slug": "wanderung-zur-haemmermoosalm",
       "gloss": "a broad forest track from the Salzbach car park in the Gaistal up to the Hämmermoosalm hut, and back the same way"
+    },
+    "piedmont-tino-aime-gravere-losa-direct": {
+      "name": "Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A)",
+      "slug": "gravere-madonna-della-losa-direct-path-tino-aime",
+      "gloss": "stage 2A of the “Sui passi di Tino Aime” trail, the short, steep way up from Gravere above Susa: by Bastia, the hamlet where the Val Susa painter lived, and a white road to Alteretto, then an old mule track through the woods to the sanctuary of Madonna della Losa, and back"
+    },
+    "piedmont-tino-aime-carboneri-frais": {
+      "name": "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)",
+      "slug": "carboneri-frais-sentiero-dei-franchi-tino-aime",
+      "gloss": "stage 2B of the “Sui passi di Tino Aime” trail: from the Sentiero dei Franchi junction by the Case Carboneri above Susa, west on the Sentiero dei Franchi through the hamlets of Comba and La Croce to Frais, the small ski village of Chiomonte, and back"
     }
   }
 }
