@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bosentino-madonna-del-feles",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.8,
+    "ascentM": 91,
+    "highestPointM": 897,
+    "expectedDuration": "50 min",
+    "difficulty": "Moderate",
+    "shadePercent": 20
+  },
+  "trailhead": {
+    "lat": 46.004698,
+    "lng": 11.212601,
+    "label": "The car park of the sanctuary of the Madonna del Feles, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0055757,
+      "lng": 11.2121451,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The loop passes vegetable gardens and farmed fields: keep your dog on the path.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Madonna del Feles walk in the Parco delle Fratte": "Il percorso della Madonna del Feles nel Parco delle Fratte",
+    "The car park of the sanctuary of the Madonna del Feles, the published start": "Il parcheggio del santuario della Madonna del Feles, la partenza ufficiale",
+    "The loop passes vegetable gardens and farmed fields: keep your dog on the path.": "L’anello passa accanto a orti e campi coltivati: tieni il cane sul sentiero."
+  }
+}

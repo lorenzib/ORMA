@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "arco-sentiero-dell-olivo",
   "name": "The Sentiero dell’Olivo in Arco",
-  "version": "2026.12.01-beta.1",
-  "generatedAt": "2026-12-01T18:04:06.006Z",
+  "version": "2026.12.02-beta.2",
+  "generatedAt": "2026-12-02T12:58:03.615Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 2129242,
@@ -217,7 +217,7 @@
       "label": "The Sentiero dell’Olivo in Arco routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 544399,
-      "sha256": "c4975bbcc5ee49f3823e39c45fcfb78ae45c3bb3b725cd86f5279cbbe5af5379"
+      "sha256": "dff995d8c38fb569e51aa265c25b72d85d8debfb38f24c990c5a2905293f2b48"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "The Sentiero dell’Olivo in Arco safety information",
       "url": "safety.json",
       "bytes": 6586,
-      "sha256": "19d1fe6e888e29c02a686c1c6382b2b36168777d627f5ace500a19fb56299bd0"
+      "sha256": "dcd2cba06a896fe30312960491a5cc8057b471003a429a991a0c3c4d1b30cbbe"
     }
   ]
 }

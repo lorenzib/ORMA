@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tret-cascata-punto-panoramico",
+  "distanceKm": 1.4,
+  "ascentM": 5,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1160
+    },
+    {
+      "km": 0.1,
+      "elev": 1159
+    },
+    {
+      "km": 0.2,
+      "elev": 1147
+    },
+    {
+      "km": 0.3,
+      "elev": 1157
+    },
+    {
+      "km": 0.4,
+      "elev": 1147
+    },
+    {
+      "km": 0.6,
+      "elev": 1151
+    },
+    {
+      "km": 0.7,
+      "elev": 1167
+    },
+    {
+      "km": 0.8,
+      "elev": 1167
+    },
+    {
+      "km": 0.9,
+      "elev": 1151
+    },
+    {
+      "km": 1,
+      "elev": 1148
+    },
+    {
+      "km": 1.1,
+      "elev": 1157
+    },
+    {
+      "km": 1.2,
+      "elev": 1147
+    },
+    {
+      "km": 1.3,
+      "elev": 1159
+    },
+    {
+      "km": 1.4,
+      "elev": 1159
+    }
+  ]
+}

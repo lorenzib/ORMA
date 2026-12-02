@@ -33,6 +33,13 @@
       ],
       "highPoint": 1134
     },
+    "albiano-lago-di-santa-colomba": {
+      "regions": [
+        "IT-32-TN-03",
+        "IT-32-TN-15"
+      ],
+      "highPoint": 948
+    },
     "alleghe-dolomiti-in-miniatura": {
       "regions": [
         "IT-34-BL-01"
@@ -212,6 +219,18 @@
         "IT-25-SO-03"
       ],
       "highPoint": 2131
+    },
+    "bosentino-madonna-del-feles": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 897
+    },
+    "brentonico-cazzano": {
+      "regions": [
+        "IT-32-TN-12"
+      ],
+      "highPoint": 698
     },
     "brixen-alto-sentiero-di-lazfons": {
       "regions": [
@@ -1171,6 +1190,12 @@
       ],
       "highPoint": 628
     },
+    "levico-rio-maggiore": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 490
+    },
     "levico-strada-dei-pescatori": {
       "regions": [
         "IT-32-TN-10"
@@ -1202,6 +1227,12 @@
         "IT-32-TN-03"
       ],
       "highPoint": 397
+    },
+    "malcesine-faigo-san-michele": {
+      "regions": [
+        "IT-34-VR-01"
+      ],
+      "highPoint": 583
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "regions": [
@@ -1307,6 +1338,30 @@
         "IT-32-BZ-07-02"
       ],
       "highPoint": 1629
+    },
+    "mezzolombardo-val-del-ri": {
+      "regions": [
+        "IT-32-TN-11"
+      ],
+      "highPoint": 984
+    },
+    "mori-nagia-grom": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 776
+    },
+    "nago-monte-corno": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 500
+    },
+    "nosellari-lago-di-lavarone": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 1166
     },
     "nuvolau": {
       "regions": [
@@ -2221,6 +2276,12 @@
       ],
       "highPoint": 1203
     },
+    "pomarolo-savignano": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 507
+    },
     "prato-piazza": {
       "regions": [
         "IT-32-BZ-19"
@@ -2492,6 +2553,12 @@
       ],
       "highPoint": 617
     },
+    "ton-castel-thun": {
+      "regions": [
+        "IT-32-TN-17"
+      ],
+      "highPoint": 643
+    },
     "traversella-le-miniere": {
       "regions": [
         "IT-21-TO-03",
@@ -2686,12 +2753,25 @@
       ],
       "highPoint": 1162
     },
+    "tremosine-monte-bestone-panorami": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 891
+    },
     "trento-cadine-sorasas": {
       "regions": [
         "IT-32-TN-03",
         "IT-32-TN-11"
       ],
       "highPoint": 791
+    },
+    "tret-cascata-punto-panoramico": {
+      "regions": [
+        "IT-32-BZ-16",
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1167
     },
     "val-tanaro-monte-galero": {
       "regions": [
@@ -3005,6 +3085,13 @@
         "IT-21-CN-05"
       ],
       "highPoint": 1205
+    },
+    "valle-po-alpetto-bule-loop": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 2372
     },
     "valley-view": {
       "regions": [

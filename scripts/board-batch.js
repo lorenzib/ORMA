@@ -548,16 +548,27 @@ function resolveMerge(spec, root, log) {
 
 // ---------------------------------------------------------------- main
 
+// The merge train (scripts/merge-train.js) settles each batch's own files one
+// PR at a time, then rebuilds the pages and runs the checks once for them all.
+const TRAIN_STEPS = ['generate', 'count', 'checks'];
+function combineSpecs(specs) {
+  return { batch: specs.map(s => s.batch).join(' + '), walks: specs.flatMap(s => s.walks), countNote: specs[specs.length - 1].countNote };
+}
+
 async function main(argv = process.argv.slice(2), { root = ROOT, log = console.log } = {}) {
-  const specPath = argv.find(a => !a.startsWith('--'));
-  if (!specPath) { log('Usage: node scripts/board-batch.js <spec.js> [--resolve] [--steps=a,b] [--no-checks]'); return 1; }
-  const spec = loadSpec(specPath);
-  spec.file = path.resolve(specPath);
+  const specPaths = argv.filter(a => !a.startsWith('--'));
+  if (!specPaths.length) { log('Usage: node scripts/board-batch.js <spec.js> [more specs…] [--resolve] [--steps=a,b] [--no-checks]'); return 1; }
   const stepsArg = argv.find(a => a.startsWith('--steps='));
   let steps = stepsArg ? stepsArg.slice(8).split(',') : [...STEPS];
   const unknown = steps.filter(s => !STEPS.includes(s));
   if (unknown.length) throw new Error(`unknown steps: ${unknown.join(', ')} (steps are ${STEPS.join(', ')})`);
   if (argv.includes('--no-checks')) steps = steps.filter(s => s !== 'checks');
+  const specs = specPaths.map(p => Object.assign(loadSpec(p), { file: path.resolve(p) }));
+  if (specs.length > 1) {
+    const perBatch = steps.filter(s => !TRAIN_STEPS.includes(s));
+    if (perBatch.length || argv.includes('--resolve')) throw new Error(`several specs at once run only ${TRAIN_STEPS.join(', ')}, without --resolve (the merge train)`);
+  }
+  const spec = specs.length > 1 ? combineSpecs(specs) : specs[0];
   let seasonKeep = {};
   if (argv.includes('--resolve')) ({ keep: seasonKeep } = resolveMerge(spec, root, log));
   log(`[board-batch] ${spec.batch}: ${spec.walks.length} walks; steps ${steps.join(', ')}`);
@@ -581,4 +592,4 @@ if (require.main === module) {
   main().then(code => { process.exitCode = code; }).catch(error => { console.error(`[board-batch] ${error.message}`); process.exitCode = 1; });
 }
 
-module.exports = { keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };
+module.exports = { combineSpecs, TRAIN_STEPS, keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };

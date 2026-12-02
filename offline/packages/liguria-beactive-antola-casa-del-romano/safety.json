@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-beactive-antola-casa-del-romano",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.8,
+    "ascentM": 391,
+    "highestPointM": 1558,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 34
+  },
+  "trailhead": {
+    "lat": 44.591099,
+    "lng": 9.203849,
+    "label": "Casa del Romano (about 1,400 m), on the road over the Val Trebbia – Val Borbera watershed above Fascia, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The whole walk is in the Antola park, whose rules ask for dogs on a lead.",
+    "Open ridge above 1,400 m: exposed to sun and wind, and cold out of summer; carry water and a layer.",
+    "Cattle and sheep may graze the summer meadows: keep your dog close near the animals.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casa del Romano to Monte Antola": "Da Casa del Romano al Monte Antola",
+    "Casa del Romano (about 1,400 m), on the road over the Val Trebbia – Val Borbera watershed above Fascia, the published start": "Casa del Romano (circa 1.400 m), sulla strada di spartiacque tra Val Trebbia e Val Borbera sopra Fascia, la partenza indicata",
+    "The whole walk is in the Antola park, whose rules ask for dogs on a lead.": "Tutto il percorso è nel Parco dell’Antola, le cui regole chiedono i cani al guinzaglio.",
+    "Open ridge above 1,400 m: exposed to sun and wind, and cold out of summer; carry water and a layer.": "Crinale aperto sopra i 1.400 m: esposto al sole e al vento, e freddo fuori dall’estate; porta acqua e uno strato in più.",
+    "Cattle and sheep may graze the summer meadows: keep your dog close near the animals.": "D’estate sui prati possono pascolare bovini e ovini: tieni il cane vicino agli animali."
+  }
+}
