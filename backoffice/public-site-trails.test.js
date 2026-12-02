@@ -461,8 +461,14 @@ describe('the existing-site verification boundary',()=>{
     // Gandria, the old path from Melide to Carona, the path of the senses
     // at Vico Morcote, the San Grato botanical path, the Sentiero delle
     // meraviglie at Novaggio and Passeggiare in Capriasca.
-    expect(catalogue).toHaveLength(722);
-    expect(currentSiteTrails(catalogue)).toHaveLength(720);
+    // Then 723 and 721 with the first Lavaux walk: the vineyards from Cully
+    // by Epesses and the Dézaley to Rivaz.
+    // Then 724 and 722 with the Sigriswil suspension bridge and Gummi gorge
+    // loop on Lake Thun.
+    // Then 725 and 723 with the hills loop in the Bois de Finges near
+    // Sierre.
+    expect(catalogue).toHaveLength(725);
+    expect(currentSiteTrails(catalogue)).toHaveLength(723);
   });
 
   test('requires the artwork the public trail page needs',()=>{
