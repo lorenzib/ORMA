@@ -975,6 +975,8 @@ window.ORMA_PHRASES_IT = {
   "Safe to pass, not to eat": "Si può passare, non mangiare",
   "Safe to walk past": "Si può passare accanto",
   "Safety library": "Guide di sicurezza",
+  "Dog safety": "Sicurezza del cane",
+  "My walks": "Le mie passeggiate",
   "Satellite": "Satellite",
   "Save": "Salva",
   "Save changes": "Salva le modifiche",
