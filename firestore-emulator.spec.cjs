@@ -154,6 +154,24 @@ function validJournalEntry(overrides = {}){
   };
 }
 
+// A drawn-route draft, built by the code that writes the real document.
+const routeDrafts = require('./route-drafts.js');
+
+function validRouteDraft(overrides = {}){
+  return {
+    ...routeDrafts.toRemote({
+      id:'loop-1770000000000', name:'Draft loop · 1.2 km', shape:'loop', distanceM:1234, ascentM:80,
+      createdAt:'2026-12-01T10:00:00.000Z', updatedAt:'2026-12-01T10:00:00.000Z', changedAt:1770000000000,
+      graphUrl:'data/graphs/eggental.json', coverageId:'eggental', source:'openstreetmap',
+      basedOn:{ id:'lago-carezza', name:'Lago di Carezza' }, onLineShare:0.75,
+      heights:[1500, 1510, 1520, 1500],
+      points:[{ lat:46.5, lng:11.6 }, { lat:46.51, lng:11.61 }, { lat:46.5, lng:11.62 }],
+      path:[[46.5, 11.6], [46.51, 11.61], [46.5, 11.62], [46.5, 11.6]],
+    }),
+    ...overrides,
+  };
+}
+
 function validModerationAudit(overrides = {}){
   return {
     contentType: 'review',
@@ -300,6 +318,57 @@ describe('anonymous hike counter', () => {
       collection(guest, 'hikeEvents/lago-carezza/events'),
       where('startedAt', '>', Timestamp.fromMillis(Date.now() - 604800000))
     )));
+  });
+});
+
+describe('drawn-route drafts belong to their account', () => {
+  const path = 'users/owner-1/routeDrafts/loop-1770000000000';
+
+  test('only the owner may read, write, list and remove their drafts', async () => {
+    const owner = ordinaryDb('owner-1');
+    const other = ordinaryDb('other-1');
+    const guest = testEnv.unauthenticatedContext().firestore();
+    const ref = doc(owner, path);
+
+    await assertSucceeds(setDoc(ref, validRouteDraft()));
+    await assertSucceeds(getDoc(ref));
+    await assertSucceeds(getDocs(collection(owner, 'users/owner-1/routeDrafts')));
+    // A rename on another device replaces the account's copy.
+    await assertSucceeds(setDoc(ref, validRouteDraft({ name:'Evening loop', changedAt:1770000005000 })));
+    // A draft drawn freehand has no walk behind it, no climb and no heights.
+    await assertSucceeds(setDoc(ref, validRouteDraft({
+      basedOnId:null, basedOnName:'', onLineShare:null, ascentM:null, heights:'',
+    })));
+
+    await assertFails(getDoc(doc(other, path)));
+    await assertFails(getDocs(collection(other, 'users/owner-1/routeDrafts')));
+    await assertFails(getDoc(doc(guest, path)));
+    await assertFails(getDocs(collection(guest, 'users/owner-1/routeDrafts')));
+    await assertFails(setDoc(doc(other, path), validRouteDraft()));
+    await assertFails(setDoc(doc(guest, path), validRouteDraft()));
+    await assertFails(deleteDoc(doc(other, path)));
+    await assertSucceeds(deleteDoc(ref));
+  });
+
+  test('rejects a spoofed id, an unbounded line, a stray field and a wrong shape', async () => {
+    const owner = ordinaryDb('owner-1');
+    const base = 'users/owner-1/routeDrafts';
+
+    await assertFails(setDoc(doc(owner, `${base}/someone-elses-id`), validRouteDraft()));
+    await assertFails(setDoc(doc(owner, path), validRouteDraft({ path:'4'.repeat(400001) })));
+    await assertFails(setDoc(doc(owner, path), validRouteDraft({ path:'' })));
+    await assertFails(setDoc(doc(owner, path), validRouteDraft({ path:[[46.5, 11.6]].map(String) })));
+    await assertFails(setDoc(doc(owner, path), validRouteDraft({ heights:'1'.repeat(150001) })));
+    await assertFails(setDoc(doc(owner, path), validRouteDraft({ points:'1'.repeat(2001) })));
+    await assertFails(setDoc(doc(owner, path), validRouteDraft({ name:'x'.repeat(121) })));
+    await assertFails(setDoc(doc(owner, path), validRouteDraft({ homeAddress:'Via Roma 1' })));
+    await assertFails(setDoc(doc(owner, path), validRouteDraft({ shape:'figure-of-eight' })));
+    await assertFails(setDoc(doc(owner, path), validRouteDraft({ distanceM:-1 })));
+    await assertFails(setDoc(doc(owner, path), validRouteDraft({ onLineShare:2 })));
+    await assertFails(setDoc(doc(owner, path), validRouteDraft({ schemaVersion:2 })));
+    await assertFails(setDoc(doc(owner, path), validRouteDraft({ changedAt:'yesterday' })));
+    const { changedAt, ...missing } = validRouteDraft();
+    await assertFails(setDoc(doc(owner, path), missing));
   });
 });
 

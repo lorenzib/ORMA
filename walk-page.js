@@ -143,38 +143,60 @@
   }
 
   // "Walk it" on a saved draft opens the recorder with ?route=<id>: the
-  // drawn line sits under the recording so the walker can follow it. Drafts
-  // live on the device they were drawn on, so a phone that does not have
-  // this one says so instead of showing an empty map without a word.
+  // drawn line sits under the recording so the walker can follow it. A
+  // guest's drafts live on the device they were drawn on; an account's
+  // follow it, so a route drawn on the laptop may arrive a moment after the
+  // page opens, once the account has answered. A phone that cannot find the
+  // route says why instead of showing an empty map without a word.
   function plannedRoute(){
     var id = new URLSearchParams(window.location.search).get('route');
     if(!id) return null;
     var drafts = window.DoloPawsRouteDrafts;
     return { draft: drafts && drafts.find ? drafts.find(id) : null };
   }
-  // Said as soon as the page opens, map or no map.
+  // Said as soon as the page opens, map or no map. `account` is what the
+  // account said about drafts: nothing yet, or the last sync result.
   (function notePlannedRoute(){
-    var planned = plannedRoute();
     var note = document.getElementById('wrNote');
-    if(!planned || !note) return;
+    if(!plannedRoute() || !note) return;
+    var account = null;
     var say = function(){
+      var planned = plannedRoute();
       note.removeAttribute('data-i18n');
-      note.textContent = planned.draft
-        ? tx('Your drawn route is on the map.') + ' ' + (window.t ? window.t('page.walk.keepTheScreenOnWhile') : 'Keep the screen on while recording, background tracking needs the page open.')
-        : tx('This route is not saved on this phone. Open Saved → Drafts on the device where you drew it and download its GPX.');
+      if(planned.draft){
+        note.textContent = tx('Your drawn route is on the map.') + ' ' + (window.t ? window.t('page.walk.keepTheScreenOnWhile') : 'Keep the screen on while recording, background tracking needs the page open.');
+      }else if(!account){
+        note.textContent = tx('Looking for your drawn route…');
+      }else if(account.guest){
+        note.textContent = tx('This route is not saved on this phone. Log in on both devices and your drafts follow you, or download its GPX from Saved → Drafts on the device where you drew it.');
+      }else if(account.ok){
+        note.textContent = tx('This route is not in your account. It may have been deleted, or drawn on another device while logged out.');
+      }else{
+        note.textContent = tx('Your account could not be reached, so this route could not be loaded. Check your connection and reload.');
+      }
     };
     say();
     window.addEventListener('dolopaws-i18n-ready', say, { once: true });
+    window.addEventListener('orma-drafts-synced', function(event){
+      account = event.detail || { ok: false, guest: true };
+      say();
+      // The map may already be up: draw the route that has just arrived.
+      if(map && map.getSource && map.getSource('walk')) addPlannedRoute(window.ORMAMapStyle);
+    });
+    // No word from the account at all (offline, or it never loaded).
+    setTimeout(function(){ if(!account){ account = { ok: false, guest: !(window.DoloPawsAuth && window.DoloPawsAuth.currentUser) }; say(); } }, 8000);
   })();
   function addPlannedRoute(style){
     var planned = plannedRoute();
     var draft = planned && planned.draft;
-    if(!draft) return;
+    if(!draft || !style || map.getSource('walk-planned')) return;
     var line = draft.path.map(function(p){ return [p[1], p[0]]; });
     map.addSource('walk-planned', { type: 'geojson', data: { type: 'Feature', geometry: { type: 'LineString', coordinates: line } } });
     map.addLayer({ id: 'walk-planned-line', type: 'line', source: 'walk-planned',
       paint: { 'line-color': '#5B4A8A', 'line-width': 3, 'line-opacity': .75 },
-      layout: { 'line-cap': 'round', 'line-join': 'round' } }, style.walkLineBeforeId(map));
+      layout: { 'line-cap': 'round', 'line-join': 'round' } },
+      // Always under the recorded line, also when it arrives after it.
+      map.getLayer('walk-line') ? 'walk-line' : style.walkLineBeforeId(map));
     // Before the first GPS fix the map shows the whole drawn route.
     if(!latestFix){
       var west = Infinity, south = Infinity, east = -Infinity, north = -Infinity;
