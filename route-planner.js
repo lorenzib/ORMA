@@ -149,6 +149,108 @@
     fitBoundsOptions:{ maxZoom:15.5 },
   }), 'top-right');
 
+  // Find a place: a button with the map's other controls, which opens a small
+  // search box. Before it, the only way to reach another valley was to drag
+  // the map there from the whole-Dolomites view.
+  (function placeSearch(){
+    const api = window.ORMAPlannerPlaces;
+    const wrap = mapElement.parentNode;
+    if(!api || !wrap) return;
+    const word = (key, fallback) => {
+      const value = typeof window.t === 'function' ? window.t(key) : '';
+      return value && value !== key ? value : fallback;
+    };
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'planner-place-open';
+    button.setAttribute('aria-expanded', 'false');
+    button.setAttribute('aria-label', word('planner.place.open', 'Find a place'));
+    button.title = word('planner.place.open', 'Find a place');
+    button.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>';
+    const group = document.createElement('div');
+    group.className = 'maplibregl-ctrl maplibregl-ctrl-group';
+    group.appendChild(button);
+    map.addControl({ onAdd(){ return group; }, onRemove(){ group.remove(); } }, 'top-right');
+
+    const box = document.createElement('div');
+    box.className = 'planner-place';
+    box.hidden = true;
+    const input = document.createElement('input');
+    input.type = 'search';
+    input.autocomplete = 'off';
+    input.placeholder = word('planner.place.placeholder', 'Valley, village or walk');
+    input.setAttribute('aria-label', word('planner.place.open', 'Find a place'));
+    const results = document.createElement('div');
+    results.className = 'planner-place-results';
+    results.setAttribute('aria-live', 'polite');
+    box.appendChild(input);
+    box.appendChild(results);
+    wrap.appendChild(box);
+
+    let places = null;
+    let loading = null;
+    // The page starts with one region; a search should reach all of them.
+    function loadEverything(){
+      if(loading) return loading;
+      const regional = window.DoloPawsRegionalData;
+      const regions = regional && regional.manifest && regional.manifest.regions ? Object.keys(regional.manifest.regions) : [];
+      loading = Promise.all(regions.map(region => regional.loadRegion(region).catch(() => null)))
+        .then(() => { places = null; render(); });
+      return loading;
+    }
+    function all(){
+      if(!places) places = api.build(Array.isArray(window.trails) ? window.trails : []);
+      return places;
+    }
+    function setOpen(open){
+      box.hidden = !open;
+      button.setAttribute('aria-expanded', String(open));
+      if(open){ loadEverything(); input.focus(); render(); }
+    }
+    function go(place){
+      setOpen(false);
+      input.value = '';
+      map.flyTo({ center:[place.lng, place.lat], zoom:place.zoom, duration:900 });
+    }
+    function render(){
+      results.textContent = '';
+      const query = input.value;
+      if(api.fold(query).length < 2) return;
+      const found = api.find(query, all(), 6);
+      if(!found.length){
+        const none = document.createElement('p');
+        none.className = 'planner-place-none';
+        none.textContent = word('planner.place.none', 'No place with that name among ORMA’s walks. Move the map there instead.');
+        results.appendChild(none);
+        return;
+      }
+      found.forEach(place => {
+        const row = document.createElement('button');
+        row.type = 'button';
+        row.className = 'planner-place-row';
+        const name = document.createElement('strong');
+        name.textContent = place.label;
+        row.appendChild(name);
+        if(place.detail){
+          const detail = document.createElement('small');
+          detail.textContent = place.detail;
+          row.appendChild(detail);
+        }
+        row.addEventListener('click', () => go(place));
+        results.appendChild(row);
+      });
+    }
+    button.addEventListener('click', () => setOpen(box.hidden));
+    input.addEventListener('input', render);
+    input.addEventListener('keydown', event => {
+      if(event.key === 'Escape'){ setOpen(false); button.focus(); }
+      if(event.key === 'Enter'){
+        const first = results.querySelector('.planner-place-row');
+        if(first) first.click();
+      }
+    });
+  })();
+
   function collapseAttribution(){
     const attribution = mapElement.querySelector('.maplibregl-ctrl-attrib');
     if(!attribution) return;
@@ -854,7 +956,12 @@
     });
   }
 
+  // A double click used to zoom the map and drop two points on one spot.
+  // Here it is one point and no zoom; the + and - buttons and pinch still zoom.
+  if(map.doubleClickZoom) map.doubleClickZoom.disable();
   map.on('click', event => {
+    // The second click of a double click (the browser counts them).
+    if(event.originalEvent && event.originalEvent.detail > 1) return;
     // With a point's menu open, a click on the map just closes it.
     if(selectedIndex >= 0){ clearSelection(); return; }
     if(busy || points.length >= MAX_POINTS) return;
