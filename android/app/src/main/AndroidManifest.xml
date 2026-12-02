@@ -66,6 +66,8 @@
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 
+    <uses-feature android:name="android.hardware.location.gps" android:required="false" />
+
     <!-- Add from Health Connect on the journal (HealthWalksPlugin.kt): read
          walking and hiking sessions and their distance. ORMA writes nothing.
          READ_EXERCISE_ROUTES is declared but never asked for up front:
