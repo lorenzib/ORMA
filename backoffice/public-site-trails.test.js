@@ -415,8 +415,15 @@ describe('the existing-site verification boundary',()=>{
     // Lavarone, the Tret waterfall viewpoint, SAT 602B in the Val del Ri,
     // the Madonna del Feles in the Parco delle Fratte and the Lago di Santa
     // Colomba.
-    expect(catalogue).toHaveLength(672);
-    expect(currentSiteTrails(catalogue)).toHaveLength(670);
+    // Then 678 and 676 with six Liguria walks from be active LIGURIA
+    // (Agenzia In Liguria) and Finale Outdoor Region: Monte Antola from
+    // Casa del Romano, the Velva – Monte Alpe loop, Punta Manara above
+    // Sestri Levante, Montenero to Riomaggiore, Biassa to Monesteroli and
+    // the Balcone sul Mare above Varigotti.
+    // Then 680 and 678 with the first Lake Garda hill walks: Monte Bestone
+    // above Tremosine and Faigo above Malcesine.
+    expect(catalogue).toHaveLength(680);
+    expect(currentSiteTrails(catalogue)).toHaveLength(678);
   });
 
   test('requires the artwork the public trail page needs',()=>{

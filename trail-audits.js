@@ -82921,6 +82921,545 @@
       ],
       startPoint: { lat: 46.140267, lng: 11.193904, label: "The Palazzetto dello Sport in Albiano, the published start" },
       desc: "A gentle walk from Albiano up a wooded side valley past the Palù Acquadiva reed marsh to the Lago di Santa Colomba, round the lake and back the same way. 6.9 km, about 2 hours."
+    },
+    'liguria-beactive-antola-casa-del-romano': {
+      // Hand audit: 1 December 2026, verified on arrival (Liguria batch 5, be active LIGURIA (Agenzia In Liguria) on Outdooractive, screen of 1 December 2026).
+      // be active LIGURIA (Agenzia In Liguria, the Region’s tourism agency) on Outdooractive: “GE_40 Casa del Romano - Monte Antola”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Fascia (Casa del Romano), Propata and Torriglia (Monte Antola). The whole walk is in the Parco naturale regionale dell’Antola: dogs on a lead (park rules, Art. 27 c. 2 h, DCR 8/2019). Roads: none, path only. OSM sac_scale: hiking or untagged only. The page gives the walk one way (5.4 km, 283 m up, 108 m down) and says the return is the same way: there and back 10.8 km, climb = 283 + 108 m, time measured (the page gives none for the return). Between 1,400 m and 1,600 m: out of season in winter. Photo: the grassy ridge looking south, Commons, 30 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Casa del Romano – Sella delle Tre Croci – Monte Antola (Fascia, Propata and Torriglia, Parco dell’Antola)",
+      distance: 10.8,
+      elevation: 391,
+      hours: '3.6',
+      routeShape: 'out-and-back',
+      routeShapeNote: "be active LIGURIA publishes this walk one way, from Casa del Romano to Monte Antola (5.4 km, 283 m up and 108 m down), and says the return is the same way. ORMA walks it there and back on the same path: 10.8 km, with 391 m up and 391 m down (283 + 108 m), about 3 h 35 measured by ORMA (DIN 33466), as the page gives no time for the return.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Casa del Romano (about 1,400 m), on the ridge road above Fascia, the start the page gives.",
+        "sequence": "From Casa del Romano climb on the right past the Antola park’s astronomical observatory, up the steep mown meadows. Past a wooden fence the path eases and the path from Capanne di Carrega joins from the right. Walk on along the ridge between the Val Trebbia and the Val Borbera, now on one side, now on the other, to the Sella delle Tre Croci, where paths come up from Vegni (Val Boreca) and Caprile (Val Trebbia). Go on south-west through the beech wood; a last steep climb brings you to the meadows of the Antola and its big white cross on the summit, with the old Musante hut (closed), the ruins of Casa Musante and the park’s new hut just below. Come back the same way.",
+        "switches": "Up the meadows from Casa del Romano past the observatory; along the ridge where the Capanne di Carrega path joins; to the Sella delle Tre Croci; south-west through the beech wood; last climb to the cross on Monte Antola; back the same way.",
+        "sources": [
+          {
+            "label": "be active LIGURIA, GE_40 Casa del Romano - Monte Antola (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/62676797",
+            "authority": "Regione Liguria (Agenzia In Liguria, “La Mia Liguria”)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The grassy ridge of the Antola, looking south, on the walk (Terensky on Wikimedia Commons, CC BY 3.0), 17 July 2016, 30 m from the line.",
+        route: "Official loop of 5.4 km from Casa del Romano (about 1,400 m), on the road over the Val Trebbia – Val Borbera watershed above Fascia, as be active LIGURIA (Agenzia In Liguria, the Region’s tourism agency) on Outdooractive publishes it; the stored line is drawn on 27 OSM ways along the published line, 10.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The ridge path from Casa del Romano by the Sella delle Tre Croci to the summit of Monte Antola, as be active LIGURIA describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.4 km, 283 m up and 108 m down, between 1,403 m and 1,580 m (be active LIGURIA). There and back on the same path: 10.8 km, 391 m up and 391 m down, about 3 h 35 measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "be active LIGURIA (Agenzia In Liguria) on Outdooractive, “GE_40 Casa del Romano - Monte Antola” (its tour page, with figures and line)",
+          "The whole walk is in the Parco naturale regionale dell’Antola, whose rules (Piano Integrato del Parco, Misure regolamentari, Art. 27 c. 2 h; Consiglio Regionale della Liguria, Delibera 8 of 21 May 2019) forbid walking dogs without a lead on all hiking and recreational outings in the park",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 34,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The whole walk is in the Antola park, whose rules ask for dogs on a lead","Open ridge above 1,400 m: exposed to sun and wind, and cold out of summer; carry water and a layer","Cattle and sheep may graze the summer meadows: keep your dog close near the animals","Snow lies on the ridge in winter and spring: a summer and autumn walk"],
+      terrainType: "Grassy ridge path and woodland path",
+      shadeDescription: "Mostly open meadows on the ridge, with some shade in the beech wood before the last climb.",
+      terrainDescription: "A grassy ridge path between the Val Trebbia and the Val Borbera, with a stretch through beech wood, from Casa del Romano to the summit meadows and big white cross of Monte Antola (1,597 m), the best-loved mountain of the Genoese.",
+      waterDescription: "The page lists no water on the way; the park’s hut just below the summit serves food and drink when it is open. Bring water and a bowl for your dog.",
+      dogNotes: "The Antola park asks for dogs on a lead on its paths; keep yours close near grazing animals on the meadows.",
+      tips: "Start at Casa del Romano, on the ridge road above Fascia: 5.4 km one way to the summit, as the page lists, and the same way back, about 3 h 35 in all. Best from late spring to autumn, when the meadows are in flower.",
+      sourceLinks: [
+        { label: "be active LIGURIA on Outdooractive, GE_40 Casa del Romano - Monte Antola", url: "https://www.outdooractive.com/it/r/62676797" },
+        { label: "Parco dell’Antola, Piano Integrato del Parco: Misure regolamentari (Art. 27: dogs on a lead)", url: "https://static.parcoantola.it/PianoIntegrato/REG.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.591099, lng: 9.203849, label: "Casa del Romano (about 1,400 m), on the road over the Val Trebbia – Val Borbera watershed above Fascia, the published start" },
+      desc: "The open grassy ridge from Casa del Romano past the Antola park observatory and the Sella delle Tre Croci to the big white cross on Monte Antola, and back the same way. The page lists 5.4 km one way; there and back it is 10.8 km, about 3 h 35."
+    },
+    'liguria-beactive-velva-monte-alpe': {
+      // Hand audit: 1 December 2026, verified on arrival (Liguria batch 5, be active LIGURIA (Agenzia In Liguria) on Outdooractive, screen of 1 December 2026).
+      // be active LIGURIA (Agenzia In Liguria, the Region’s tourism agency) on Outdooractive: “GE_01 Santuario di Velva – Monte Alpe di Maissana”, drawn on 48 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Castiglione Chiavarese (Velva: dogs on a lead or muzzled in all public areas, rural paths included, DCC 40/2004 Art. 4) and Maissana (Monte Alpe: no commune dog rule found online). No park on the line (OSM); Natura 2000 measures (DGR 537/2017) have no dog clause. Roads: about 860 m of lane (6%: Via Panoramica del Santuario at Velva), 80 m on the Velva provincial road and 20 m beside the SS523 at the start; the rest dirt road, track and path. A lollipop: the walk out and the walk back share the stretch from Velva to the Sorgente Segato. OSM sac_scale: about 4.7 km T2 (mountain_hiking) on the crest: caution line. The page’s “Difficile” is its overall grade; no T3 on the line. Between 550 m and 1,070 m: out of season in winter (above 800 m). Photo: the sanctuary at the start, Commons, 6 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Colle di Velva – Sella del Colello – Sorgente Segato – Monte Alpe di Maissana – Foce Palazzo – Casa Alpe (Castiglione Chiavarese and Maissana)",
+      distance: 14.3,
+      elevation: 556,
+      hours: '5.15',
+      routeShape: 'loop',
+      routeShapeNote: "A loop as be active LIGURIA publishes it (14.3 km, 556 m of climb, 5 h 10), from the Colle di Velva round Monte Alpe di Maissana. The walk out and the walk back share the stretch from Velva to the Sorgente Segato, so the stored line is a lollipop.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Colle di Velva (547 m), by the sanctuary of Nostra Signora della Guardia and its hotel-restaurant on the SS523, the start the page gives.",
+        "sequence": "Head north-west past the hotel-restaurant “Santuario”, following the solid red diamond waymarks, to a road and turn left along it (the white-red marks of the Alta Via delle Cinque Terre join the red diamond). The road rises and falls on the watershed between the Val Petronio and the Val di Vara. At a fork go right uphill, past a spring; at the next fork go right uphill again, round the west side of Monte Bastia, and at the next fork go left past a farm. The dirt road climbs towards Monte Alpe; bear right to the Sella del Colello (754 m) and go on north-west on a path along the ever more panoramic crest. Near the Sorgente Segato (817 m), where you meet a cart track, leave the white-red AV5T on the right and follow the red diamond up the watershed among rocks and bushes, then left onto a wooded crest that you follow north to the top of Monte Alpe di Maissana (1,094 m). Walk north along the almost level crest over a second top, then down the fairly steep ridge past the diggings of an old mine to the Foce Palazzo (1,000 m), where you meet the AV5T. Go down right in hairpins, right again at a fork, and in about 200 m reach the Casa Alpe junction (850 m): leave the Tavarone path on the left and follow the mule track across the eastern slopes of Monte Alpe back to the Sorgente Segato. From there return to Velva the way you came.",
+        "switches": "Red diamond north-west from the sanctuary to the road, left along it; right, right and left at the forks round Monte Bastia; dirt road up to the Sella del Colello; crest path to the Sorgente Segato; red diamond up the crest to Monte Alpe di Maissana; north along the crest and down to the Foce Palazzo (AV5T); right in hairpins to the Casa Alpe junction; mule track back to the Sorgente Segato; the way you came back to Velva.",
+        "sources": [
+          {
+            "label": "be active LIGURIA, GE_01 Santuario di Velva – Monte Alpe di Maissana (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/62677344",
+            "authority": "Regione Liguria (Agenzia In Liguria, “La Mia Liguria”)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The sanctuary of Nostra Signora della Guardia at the Colle di Velva, the start of the walk (Terensky on Wikimedia Commons, CC BY 3.0), 14 August 2014, 6 m from the line.",
+        route: "Official loop of 14.3 km from Colle di Velva (547 m), by the sanctuary of Nostra Signora della Guardia on the SS523, as be active LIGURIA (Agenzia In Liguria, the Region’s tourism agency) on Outdooractive publishes it; the stored line is drawn on 48 OSM ways along the published line, 14.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "A loop on the red-diamond waymarks from the Colle di Velva by the Sella del Colello and the Sorgente Segato to Monte Alpe di Maissana, down by the Foce Palazzo and Casa Alpe on the AV5T mule track, and back from the Sorgente Segato to Velva the way you came, as be active LIGURIA describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 14.3 km loop, 556 m up and down, 5 h 10, between 549 m and 1,072 m (be active LIGURIA). ORMA measures 576 m up and down on the stored line (EU-DEM 25 m)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "be active LIGURIA (Agenzia In Liguria) on Outdooractive, “GE_01 Santuario di Velva – Monte Alpe di Maissana” (its tour page, with figures and line)",
+          "The start and the first part of the walk are in Castiglione Chiavarese, whose dog regulation (Deliberazione Consiliare 40 of 21 December 2004, Art. 2 c. 3 and Art. 4 c. 1 a) asks for dogs on a lead or with a muzzle in all public areas, rural paths and tracks included; in Maissana (Monte Alpe) no police or animal regulation with a lead or ban rule was found online; no park on the line (OSM protected areas every 400 m), and the Ligurian measures for Natura 2000 sites (DGR 537/2017) set no rule on dogs",
+          "OpenStreetMap ways along the board’s line (48 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 42,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Castiglione Chiavarese asks for dogs on a lead or muzzled on its public paths","About 4.7 km is graded T2 (mountain path), with a rocky crest and a fairly steep descent to the Foce Palazzo: take it slowly with older dogs","The first stretch is on a quiet road and a dirt road: keep your dog close if a car comes","Open, rocky crest on Monte Alpe: hot in summer sun; carry water","Above 800 m on the summit: snow and ice possible in winter"],
+      terrainType: "Dirt road, rocky crest path and mule track",
+      shadeDescription: "Partly shaded: woods on the dirt road and the mule track, open rock and scrub on the crest of Monte Alpe.",
+      terrainDescription: "A loop on the watershed between the Val Petronio and the Val di Vara: a quiet dirt road from the Velva sanctuary to the Sella del Colello, a panoramic rocky crest to the top of Monte Alpe di Maissana (1,094 m), past old mine diggings, and an old mule track across its eastern slopes.",
+      waterDescription: "The page names a spring on the dirt road soon after Velva and the Sorgente Segato (817 m) on the crest; bring water and a bowl for your dog all the same.",
+      dogNotes: "Castiglione Chiavarese, where the walk starts, asks for dogs on a lead or muzzled on its public paths; keep yours close on the road and on the rocky crest.",
+      tips: "Start at the Colle di Velva, on the SS523 from Sestri Levante to Varese Ligure: a 14.3 km loop with 556 m of climb, about 5 h 10 as the page lists it. Best in spring and autumn; in summer the crest is hot.",
+      sourceLinks: [
+        { label: "be active LIGURIA on Outdooractive, GE_01 Santuario di Velva – Monte Alpe di Maissana", url: "https://www.outdooractive.com/it/r/62677344" },
+        { label: "Comune di Castiglione Chiavarese, Regolamento cani (DCC 40/2004), Amministrazione trasparente", url: "https://www.comune.castiglione-chiavarese.ge.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_25.html" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 5.28, note: "The Colle di Velva to the Sorgente Segato on the way out, as the page’s directions and its own track go." },
+        { from: 8.96, to: 14.24, note: "The Sorgente Segato back to the Colle di Velva, the same way as the walk out (“Giunti nei pressi della Sorgente Segato, ci si ricongiunge con l’itinerario percorso all’andata”)." }
+      ],
+      startPoint: { lat: 44.284019, lng: 9.557835, label: "Colle di Velva (547 m), by the sanctuary of Nostra Signora della Guardia on the SS523, the published start" },
+      desc: "A loop from the sanctuary at the Colle di Velva up the rocky, panoramic crest of Monte Alpe di Maissana, on the border of the Genoa and La Spezia provinces, down by the Foce Palazzo and back on the old mule track. 14.3 km, 556 m of climb, about 5 h 10."
+    },
+    'liguria-beactive-sestri-punta-manara': {
+      // Hand audit: 1 December 2026, verified on arrival (Liguria batch 5, be active LIGURIA (Agenzia In Liguria) on Outdooractive, screen of 1 December 2026).
+      // be active LIGURIA (Agenzia In Liguria, the Region’s tourism agency) on Outdooractive: “GE_02 Sestri Levante – Punta Manara”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sestri Levante (no commune dog rule for the path found online). Punta Manara is ZSC IT1333308 (OSM, 5 of 9 sample points): its plan and the Mediterranean measures (DGR 537/2017) set no dog rule: national rule. Roads: none, steps and path from the pedestrian centre. OSM sac_scale: 250 m (out and back) T2 (mountain_hiking) on the rock steps: caution line. The page gives the walk one way (2.3 km, 185 m up, 72 m down) with the return the same way and 2 h 45 in all: there and back 4.6 km, climb = 185 + 72 m, the page’s total time. Below 200 m: a winter walk. Photo: the view back to Sestri Levante from the path, Commons, 14 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sestri Levante – Salita Mandrella – Colla Mandrella – Telegrafo di Punta Manara (Sestri Levante, Tigullio)",
+      distance: 4.6,
+      elevation: 257,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "be active LIGURIA publishes this walk one way, from the centre of Sestri Levante to the Telegrafo above Punta Manara (2.3 km, 185 m up and 72 m down), and says the return is the same way, 2 h 45 in all. ORMA walks it there and back on the same path: 4.6 km, 2 h 45 as the page times it, with 257 m up and 257 m down (185 + 72 m).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the pedestrian centre of Sestri Levante, on Via XXV Aprile, five minutes from the railway station, the start the page gives.",
+        "sequence": "Turn into Vico del Bottone, which starts under a small arch (signs for Punta Manara), and straight away take Salita Mandrella on the left, climbing between two walls. Past olive groves and vegetable gardens you reach Casa Mandrella, with its view, and the Colla Mandrella (113 m), where there is a signposted junction. Leave on the left the branch across the north side of Monte Castello and keep to the sea side: over a stretch of stepped rock, then across the slope through pines, holm oaks and a few old cork oaks. Ignore a branch on the left marked with two red circles, and a steep stone stairway brings you to the rocky clearing of the Telegrafo (153 m), a ruined watchtower high above Punta Manara and the sea. Come back the same way.",
+        "switches": "Vico del Bottone under the arch, then Salita Mandrella on the left; past Casa Mandrella to the Colla Mandrella junction; keep to the sea side over the stepped rock and through the wood; ignore the two-red-circles branch; up the stone stairway to the Telegrafo; back the same way.",
+        "sources": [
+          {
+            "label": "be active LIGURIA, GE_02 Sestri Levante – Punta Manara (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/62677345",
+            "authority": "Regione Liguria (Agenzia In Liguria, “La Mia Liguria”)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view back to Sestri Levante from the Punta Manara path (Photo2023 on Wikimedia Commons, CC BY 4.0), 14 October 2018, 14 m from the line.",
+        route: "Official one-way walk of 2.3 km from the centre of Sestri Levante, as be active LIGURIA (Agenzia In Liguria) on Outdooractive publishes it, with the return the same way (2 h 45 in all); ORMA stores it there and back on the same path.",
+        routeNumbers: "The signposted path for Punta Manara from Via XXV Aprile in Sestri Levante by Salita Mandrella and the Colla Mandrella to the Telegrafo above Punta Manara, as be active LIGURIA describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.3 km, 185 m up and 72 m down, between 13 m and 198 m; 2 h 45 there and back (be active LIGURIA). There and back on the same path: 4.6 km, 257 m up and 257 m down; ORMA measures 222 m (EU-DEM 25 m)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "be active LIGURIA (Agenzia In Liguria) on Outdooractive, “GE_02 Sestri Levante – Punta Manara” (its tour page, with figures and line)",
+          "Punta Manara is a Natura 2000 site (ZSC IT1333308, managed by the Città Metropolitana di Genova); its management plan and the Ligurian measures for Mediterranean sites (DGR 537/2017) set no rule on dogs, and no Sestri Levante regulation with a lead or ban rule for the path was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 52,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["A stretch of stepped rock and a steep stone stairway before the Telegrafo (graded T2 for about 250 m out and back): help small or older dogs","The Telegrafo clearing ends at cliffs high above the sea: keep your dog close at the top","The start is in a busy pedestrian town centre: keep your dog close there"],
+      terrainType: "Old stepped lane, woodland path and stone stairway",
+      shadeDescription: "Half shaded: open among the olive groves, then pines, holm oaks and cork oaks on the slope to the Telegrafo.",
+      terrainDescription: "A short coast walk on the Punta Manara headland, a Natura 2000 site between Sestri Levante and Riva Trigoso: an old lane between walls and olive groves, a woodland path above the sea with old cork oaks, and a stone stairway to the ruined watchtower of the Telegrafo.",
+      waterDescription: "No water on the path; plenty of fountains and cafés in Sestri Levante at the start. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the rock steps and at the clifftop clearing of the Telegrafo.",
+      tips: "Start in the centre of Sestri Levante, five minutes from the station: 2.3 km one way to the Telegrafo, as the page lists, and the same way back, 2 h 45 in all as the page times it. A walk for every season, at its best on a clear winter day.",
+      sourceLinks: [
+        { label: "be active LIGURIA on Outdooractive, GE_02 Sestri Levante – Punta Manara", url: "https://www.outdooractive.com/it/r/62677345" },
+        { label: "Città Metropolitana di Genova, ZSC Punta Manara management plan (operative summary)", url: "https://ambiente.cittametropolitana.genova.it/sites/default/files/Documentazione/Doc03_SintesiQuadro%20Operativo%20Manara.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.270333, lng: 9.395232, label: "Via XXV Aprile in the pedestrian centre of Sestri Levante, five minutes from the station, the published start" },
+      desc: "The classic walk from the old centre of Sestri Levante up through olive groves and pine and cork-oak woods on the Punta Manara headland to the ruined watchtower of the Telegrafo, high above the sea, and back the same way. The page lists 2.3 km one way; there and back it is 4.6 km, 2 h 45."
+    },
+    'liguria-beactive-montenero-riomaggiore': {
+      // Hand audit: 1 December 2026, verified on arrival (Liguria batch 5, be active LIGURIA (Agenzia In Liguria) on Outdooractive, screen of 1 December 2026).
+      // be active LIGURIA (Agenzia In Liguria, the Region’s tourism agency) on Outdooractive: “SP_08 N.S. Montenero - Riomaggiore”, drawn there and back on 53 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the page gives the route one way only.
+      // Commune: Riomaggiore. The whole walk is in the Parco Nazionale delle Cinque Terre: dogs always on a lead (park FAQ 17). Free path (only the Sentiero Verde Azzurro needs the Cinque Terre Card). Roads: about 490 m of village street out and back (8%: Via del Santuario into Riomaggiore), 50 m beside the SP370 at the start; the rest steps (1.2 km) and path. OSM sac_scale: hiking or untagged only. One way on the page, with the train back to La Spezia (and another path back up, 593V, as an option): walked there and back on the same path (owner, 1 Dec 2026: bus and train returns), climb = 81 + 289 m, time measured. Below 350 m: a winter walk. Photo: Riomaggiore from the sanctuary, Commons, 8 m from the line. Not the same line as the park’s held 3581 (Riomaggiore – Montenero on the SP370).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "SP370 (monorail station) – Santuario di Nostra Signora di Montenero – Riomaggiore (Riomaggiore, Cinque Terre)",
+      distance: 6,
+      elevation: 370,
+      hours: '2.4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "be active LIGURIA publishes this walk one way, from the SP370 by the Montenero sanctuary down to Riomaggiore (3 km, 81 m up and 289 m down, 1 h 20 to the village), with the train back to La Spezia. ORMA walks it there and back on the same path: 6 km, with 370 m up and 370 m down (81 + 289 m), about 2 h 25 measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the lay-by by the bottom station of the Montenero monorail (266 m), on the SP370 coast road 9.7 km from La Spezia, the start the page gives.",
+        "sequence": "Take the stairway up the hill and climb a few flights of steps among the terraced vineyards (white-red waymarks) to the sanctuary of Nostra Signora di Montenero (350 m, 20 minutes), with its wide view of the coast from Punta Mesco to the Palmaria islands. Behind the church, find the path across the west side of the hill; it runs level, then down into a wood of chestnut and maritime pine (leave on the side the path to the Colle del Telegrafo). After about 1.5 km you reach the valley floor and turn east; the path follows the stream, crosses the tarmac road at about 210 m and reaches the first houses of Riomaggiore. Follow Via del Santuario and Via Cristoforo Colombo down to the centre of the village. Come back the same way.",
+        "switches": "Steps up through the vineyards from the monorail lay-by to the Montenero sanctuary; the path behind the church, level then down through the wood (not the Telegrafo path); along the stream to the valley floor; across the tarmac road; Via del Santuario and Via Cristoforo Colombo down into Riomaggiore; back the same way.",
+        "sources": [
+          {
+            "label": "be active LIGURIA, SP_08 N.S. Montenero - Riomaggiore (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/62677511",
+            "authority": "Regione Liguria (Agenzia In Liguria, “La Mia Liguria”)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Riomaggiore and the Cinque Terre coast from the Montenero sanctuary, on the walk (Davide Mauro on Wikimedia Commons, CC BY-SA 4.0), 5 June 2021, 8 m from the line.",
+        route: "Official one-way walk of 3 km from The lay-by at the bottom of the Montenero monorail, on the SP370 coast road 9.7 km from La Spezia, as be active LIGURIA (Agenzia In Liguria, the Region’s tourism agency) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 53 OSM ways along the published line out and back, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The white-red waymarked path from the SP370 by the sanctuary of Nostra Signora di Montenero and the valley above the village to Riomaggiore, as be active LIGURIA describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3 km, 81 m up and 289 m down, between 54 m and 343 m; 1 h 20 to Riomaggiore (be active LIGURIA). There and back on the same path: 6 km, 370 m up and 370 m down, about 2 h 25 measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "be active LIGURIA (Agenzia In Liguria) on Outdooractive, “SP_08 N.S. Montenero - Riomaggiore” (its tour page, with figures and line)",
+          "The walk is in the Parco Nazionale delle Cinque Terre, which asks for dogs always on a lead in the park (“I cani possono essere condotti sempre al guinzaglio”; park FAQ, item 17)",
+          "The Cinque Terre park charges for the Sentiero Verde Azzurro (the coast path between the villages) only, with the Cinque Terre Card; this walk is on the free network (park FAQ, item 7)",
+          "OpenStreetMap ways along the board’s line (53 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 34,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The whole walk is in the Cinque Terre park, which asks for dogs always on a lead","Long flights of steps through the vineyards: hard work for older dogs, and hot stone in summer","The start is on the SP370 coast road, and the path crosses a tarmac road above Riomaggiore: keep your dog close there","The vineyard terraces are open and sunny: in summer start early and carry water"],
+      terrainType: "Vineyard steps, woodland path and village lanes",
+      shadeDescription: "Open on the vineyard steps and at the sanctuary; shaded in the chestnut and pine wood down the valley.",
+      terrainDescription: "Stone steps up the terraced vineyards of the Montenero headland, the eastern edge of the Cinque Terre, to the sanctuary of Nostra Signora di Montenero and its view of the whole coast, then a path through chestnut and pine down the valley and along the stream into the old village of Riomaggiore.",
+      waterDescription: "The page lists no water on the way; fountains and cafés in Riomaggiore at the turning point. Bring water and a bowl for your dog.",
+      dogNotes: "The Cinque Terre park asks for dogs always on a lead; keep yours close on the steps.",
+      tips: "Start at the Montenero monorail lay-by on the SP370 above Riomaggiore: 3 km one way to the village, as the page lists, and the same way back, about 2 h 25 in all; or take the train back to La Spezia from Riomaggiore, as the page suggests. A good winter walk; in summer start early.",
+      sourceLinks: [
+        { label: "be active LIGURIA on Outdooractive, SP_08 N.S. Montenero - Riomaggiore", url: "https://www.outdooractive.com/it/r/62677511" },
+        { label: "Parco Nazionale delle Cinque Terre, FAQ (item 17: dogs always on a lead)", url: "https://www.parconazionale5terre.it/pagina.php?id=334" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.094541, lng: 9.75022, label: "The lay-by at the bottom of the Montenero monorail, on the SP370 coast road 9.7 km from La Spezia, the published start" },
+      desc: "Vineyard steps from the coast road up to the sanctuary of Nostra Signora di Montenero, with the whole Cinque Terre coast in view, then down a wooded valley into Riomaggiore, and back the same way. The page lists 3 km one way; there and back it is 6 km, about 2 h 25."
+    },
+    'liguria-beactive-biassa-monesteroli': {
+      // Hand audit: 1 December 2026, verified on arrival (Liguria batch 5, be active LIGURIA (Agenzia In Liguria) on Outdooractive, screen of 1 December 2026).
+      // be active LIGURIA (Agenzia In Liguria, the Region’s tourism agency) on Outdooractive: “SP_20 Biassa – S. Antonio – Monesteroli”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: La Spezia (Biassa, Tramonti). The walk is in the Parco Nazionale delle Cinque Terre (OSM, 7 of 13 sample points, the Tramonti side): dogs always on a lead (park FAQ 17). Free path. Roads: about 1.1 km of quiet track and lane past the menhir out and back, 60 m of lane and 20 m beside the SP370; the rest path and about 4.6 km of stone steps out and back. OSM sac_scale: about 770 m (out and back) T2 (mountain_hiking): caution line. The page publishes it there and back (6.4 km, 726 m up and down, 4 h 30 in all, with “qualche attenzione” on the last steps to the sea). Below 550 m: a winter walk. Photo: the Monesteroli stairway above the hamlet, Commons, 4 m from the line. Not the park’s held 5454 (Campiglia – Monesteroli, km off).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Biassa – Valico di Sant’Antonio – Menhir di Tramonti – Scala di Monesteroli – Monesteroli (La Spezia, Tramonti, Cinque Terre)",
+      distance: 6.4,
+      elevation: 726,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back walk as be active LIGURIA publishes it (6.4 km, 726 m up and down, 4 h 30 in all): from Biassa over the Sant’Antonio pass and down the great stairway to Monesteroli, and back up the same way.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village of Biassa (312 m), above La Spezia, where the signs and white-red waymarks of path 504 begin, the start the page gives.",
+        "sequence": "Follow path 504 uphill, first between the houses, then through a chestnut wood. Leave on the right a track to the Colle del Telegrafo, pass a small wayside shrine and reach the Valico di Sant’Antonio (510 m, church and picnic area, 40 minutes). From here follow the tarmac lane gently down through the Mediterranean scrub to a curious block of stone on the right, the Menhir di Tramonti. Leave the lane (1 hour) and follow path 504 down on the right; soon cross a dirt road and pick up the path on the other side. At a junction go right and down, and right again at the next, leaving on the left the path to Campiglia. Down the stairway you leave the holm-oak wood for a zone of narrow terraces; past an odd cableway, at a junction keep down, leaving on the right the path to Fossola. The stairway drops steeply down the spur to the houses of Monesteroli (100 m), with the Palmaria islands and the Scoglio Ferale to the east and the Cinque Terre to the west (2 hours). From the last houses you can go on down to the sea with some care. Come back up the same way.",
+        "switches": "Path 504 up from Biassa through the chestnut wood to the Valico di Sant’Antonio; the tarmac lane down to the Menhir di Tramonti; right, down on path 504; across a dirt road; right at two junctions (not the Campiglia path); down the stairway past the cableway (not the Fossola path) to Monesteroli; back up the same way.",
+        "sources": [
+          {
+            "label": "be active LIGURIA, SP_20 Biassa – S. Antonio – Monesteroli (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/62677520",
+            "authority": "Regione Liguria (Agenzia In Liguria, “La Mia Liguria”)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The stone stairway of Monesteroli above the hamlet, on the walk (Naioli on Wikimedia Commons, CC BY-SA 4.0), 25 September 2021, 4 m from the line.",
+        route: "Official there-and-back walk of 6.4 km from Biassa, as be active LIGURIA (Agenzia In Liguria) on Outdooractive publishes it (726 m up and down, 4 h 30 in all); the stored line follows its published line out and back.",
+        routeNumbers: "Path 504 from Biassa by the Valico di Sant’Antonio and the Menhir di Tramonti down the Scala di Monesteroli to Monesteroli, as be active LIGURIA describes it, and back up the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.4 km there and back, 726 m up and down, 4 h 30 in all, between sea level and 522 m (be active LIGURIA). ORMA measures 679 m up and down on the stored line (EU-DEM 25 m)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "be active LIGURIA (Agenzia In Liguria) on Outdooractive, “SP_20 Biassa – S. Antonio – Monesteroli” (its tour page, with figures and line)",
+          "The walk is in the Parco Nazionale delle Cinque Terre, which asks for dogs always on a lead in the park (“I cani possono essere condotti sempre al guinzaglio”; park FAQ, item 17)",
+          "The Cinque Terre park charges for the Sentiero Verde Azzurro (the coast path between the villages) only, with the Cinque Terre Card; this walk is on the free network (park FAQ, item 7)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk is in the Cinque Terre park, which asks for dogs always on a lead","Over a thousand steep stone steps down to Monesteroli and back up (about 770 m out and back graded T2): very hard work for older or small dogs; turn back early if yours tires","The steps are steep and open above the sea near Monesteroli: keep your dog close and on a short lead","The last steps from Monesteroli down to the sea need care: you can stop at the last houses","A stretch on a quiet tarmac lane past the menhir: keep your dog close if a car comes"],
+      terrainType: "Woodland path, quiet lane and a long stone stairway",
+      shadeDescription: "Mostly shaded in the chestnut and holm-oak woods; open on the lane and on the lower stairway above the sea.",
+      terrainDescription: "The Tramonti coast between Riomaggiore and Portovenere, the eastern edge of the Cinque Terre park: path 504 through chestnut woods from Biassa over the Sant’Antonio pass, past the Menhir di Tramonti, then the monumental stone stairway, the “Scala grande”, down the cliffs to the vineyard hamlet of Monesteroli.",
+      waterDescription: "The page lists no water on the way; the Sant’Antonio pass has a picnic area. Bring plenty of water and a bowl for your dog: the climb back is long.",
+      dogNotes: "The Cinque Terre park asks for dogs always on a lead; keep yours close on the steps.",
+      tips: "Start in Biassa, above La Spezia: 6.4 km there and back with 726 m of climb, 4 h 30 in all as the page times it, most of the climb on the way back up the stairway. A good winter walk; in summer start early and take plenty of water.",
+      sourceLinks: [
+        { label: "be active LIGURIA on Outdooractive, SP_20 Biassa – S. Antonio – Monesteroli", url: "https://www.outdooractive.com/it/r/62677520" },
+        { label: "Parco Nazionale delle Cinque Terre, FAQ (item 17: dogs always on a lead)", url: "https://www.parconazionale5terre.it/pagina.php?id=334" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.095358, lng: 9.775294, label: "Biassa (312 m), the village above La Spezia, at the start of path 504, the published start" },
+      desc: "From the village of Biassa over the Sant’Antonio pass and past the Tramonti menhir, then down the monumental stone stairway of Monesteroli to its vineyard hamlet on the cliffs above the sea, and back up the same way. 6.4 km there and back, 726 m of climb, 4 h 30."
+    },
+    'liguria-finale-balcone-sul-mare': {
+      // Hand audit: 1 December 2026, verified on arrival (Liguria batch 5, Finale Outdoor Region (the Finale tourism consortium) on Outdooractive, screen of 1 December 2026).
+      // Finale Outdoor Region (the Finale tourism consortium) on Outdooractive: “F - Balcone sul Mare”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Finale Ligure (Varigotti): dogs on a lead in all areas open to the public (Regolamento di Polizia Urbana, Art. 43). No park on the line (OSM); Natura 2000 measures (DGR 537/2017) have no dog clause. Publisher: Finale Outdoor Region, the brand of the Consorzio per la promozione turistica e la tutela del territorio finalese (Impresa Sociale), an Outdooractive verified partner (coordinator, 1 Dec 2026: counts as a board, like Consorzio Val di Zoldo Turismo). Roads: 320 m of the old Strada Vecchia (14%), the rest stone-paved mule track and path; the page says the old paving is closed to bikes. OSM sac_scale: about 1.1 km T2 (mountain_hiking): caution line. Below 210 m: a winter walk. Photo: Varigotti and the sea from the path, Commons, 2 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Varigotti – Strada Vecchia (Strada del Boriolo) – Sciaccanegrette – Balcone sul Mare (Finale Ligure, Finalese)",
+      distance: 2.3,
+      elevation: 177,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop as Finale Outdoor Region publishes it (2.3 km, 177 m of climb, 1 h), from Varigotti up the old Strada del Boriolo to the Balcone sul Mare and back down.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Varigotti, at the bottom of the Strada Vecchia, the old mule track known as the Strada del Boriolo, the start the page gives.",
+        "sequence": "Climb the Strada Vecchia past Villa Terruzzi, a little Liberty-style castle of 1915, through old terraces of ancient olive trees with the view down over Varigotti. As the view opens west to Capo San Donato, the way follows an old hand-laid stone paving, kept for walkers only. The path then runs gently among the olives and the dry-stone terraces to the rock called Sciaccanegrette, with its small statue of the Madonna, and up to the highest point of the loop, the Balcone sul Mare viewpoint over the Ligurian Sea. Follow the loop round and back down to Varigotti, as the page’s line goes.",
+        "switches": "Up the Strada Vecchia past Villa Terruzzi; along the old stone paving through the olive terraces; to the Madonnina of Sciaccanegrette; up to the Balcone sul Mare; round the loop back down to Varigotti.",
+        "sources": [
+          {
+            "label": "Finale Outdoor Region, F - Balcone sul Mare (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/804104975",
+            "authority": "Consorzio per la promozione turistica e la tutela del territorio finalese (Finale Outdoor Region)",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-01"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-01',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Varigotti and the sea from the path, on the walk (Terensky on Wikimedia Commons, CC BY 3.0), 12 October 2013, 2 m from the line.",
+        route: "Official loop of 2.3 km from Varigotti, at the bottom of the Strada Vecchia, as Finale Outdoor Region (the Finale tourism consortium) on Outdooractive publishes it; the stored line is drawn on 7 OSM ways along the published line, 2.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "A loop from Varigotti by the Strada Vecchia (Strada del Boriolo) and Sciaccanegrette to the Balcone sul Mare and back down to Varigotti, as Finale Outdoor Region describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 2.3 km loop, 177 m up and down, 1 h, between 9 m and 186 m (Finale Outdoor Region). ORMA measures 169 m up on the stored line (EU-DEM 25 m)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Finale Outdoor Region on Outdooractive, “F - Balcone sul Mare” (its tour page, with figures and line)",
+          "The whole walk is in Finale Ligure, whose police regulation (Regolamento di Polizia Urbana, DCC 19 of 5 March 2007 as amended up to DCC 26 of 26 April 2023, Art. 43) asks for dogs on a lead in all areas open to the public (“Sulle aree aperte al pubblico gli accompagnatori sono tenuti ad applicare il guinzaglio”); the measures for the Finalese – Capo Noli Natura 2000 site (DGR 537/2017) set no rule on dogs",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-01'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Finale Ligure asks for dogs on a lead in all areas open to the public","About 1.1 km is graded T2 (mountain path), with uneven old stone paving: watch your dog’s paws on the stones","No shade at all: in summer go early or late, and carry water for your dog","The start is in the village of Varigotti, near the Via Aurelia: keep your dog close there"],
+      terrainType: "Old stone-paved mule track and terrace path",
+      shadeDescription: "No shade: open olive terraces and Mediterranean scrub all the way.",
+      terrainDescription: "A short coastal loop above Varigotti: the medieval Strada del Boriolo, a hand-laid stone paving closed to bikes, through dry-stone terraces of ancient olive trees and aromatic herbs, to the Madonnina of Sciaccanegrette and the Balcone sul Mare viewpoint.",
+      waterDescription: "No water on the loop; fountains and cafés in Varigotti at the start. The page suggests a hat and a bottle of cool water; bring a bowl for your dog.",
+      dogNotes: "Finale Ligure asks for dogs on a lead in all areas open to the public; give yours water often on the open terraces.",
+      tips: "Start in Varigotti, at the bottom of the Strada Vecchia: a 2.3 km loop with 177 m of climb, about 1 h as the page lists it. A good winter walk; on hot days go early or at sunset, as there is no shade.",
+      sourceLinks: [
+        { label: "Finale Outdoor Region on Outdooractive, F - Balcone sul Mare", url: "https://www.outdooractive.com/it/r/804104975" },
+        { label: "Comune di Finale Ligure, Regolamento di Polizia Urbana (Art. 43: dogs on a lead in areas open to the public)", url: "https://www.comune.finaleligure.sv.it/it/documenti_pubblici/regolamento-di-polizia-urbana" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.182245, lng: 8.399983, label: "Varigotti, at the bottom of the Strada Vecchia, the published start" },
+      desc: "A short loop from Varigotti up the medieval stone-paved Strada del Boriolo, through old olive terraces to the Madonnina of Sciaccanegrette and the Balcone sul Mare viewpoint, high above the Ligurian Sea. 2.3 km, 177 m of climb, about 1 h."
+    },
+    'tremosine-monte-bestone-panorami': {
+      // Hand audit: 2 December 2026, verified on arrival (Lake Garda batch 1, board walk on Outdooractive).
+      // the Comunità Montana Parco Alto Garda Bresciano, the public body that runs the Alto Garda Bresciano regional park, on Outdooractive: “Bestone – Panorami sul Garda”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Tremosine sul Garda (no dog rule of its own online: its regulations list on the Municipium site, the Halley atti generali and ordinances were checked 2 Dec 2026), so the national rule applies. Park: no visitor rule with a dog clause found; the park’s Regolamento faunistico (2019) art. 9 only bans dog training and hunting use in the Parco Naturale. Alto Garda Bresciano regional park on the whole line; no Natura 2000 site (Regione Lombardia geoportal, Rete Natura 2000 and AreeProtette services; national PCN Natura 2000 WMS). Roads: no tertiary or bigger road; about 1.2 km of quiet asphalt lanes (Via delle Balze, Via Gardarama and the communal road back from Fornaci), about a third of the walk. OSM marks about 1.2 km as T2 (mountain_hiking), and the park grades the walk T2: caution line. High point 910 m; the park recommends every month (“percorribile in tutte le stagioni”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Campi (Voltino) – Bocchetta Rocca – Monte Bestone – Fornaci, Tremosine sul Garda",
+      distance: 3.6,
+      elevation: 214,
+      hours: '1.42',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Località Campi, as the park publishes it (3.6 km, 214 m up, 228 m down, 1:25 h, T2): up the ridge to Monte Bestone and down the old military path to Fornaci.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Località Campi above Voltino in Tremosine sul Garda, where the park says you can park near the start; you can also leave the car at Pertica near Vesio and walk up the communal road.",
+        "sequence": "From Campi follow the signs for the Hotel Le Balze. Past the hotel, keep north to the end of the asphalt, where the signed path of the Bassa Via del Garda (110, BVG) starts on the left. Climb along the ridge to the Bocchetta Rocca saddle, then make the last climb to the top of Monte Bestone, with its bell and the view over the whole lake. From the bell the descent starts: the first stretch is steep, so go carefully. Soon after, turn left onto the old military path, which zigzags down more gently to the meadows of Fornaci. From Fornaci follow the white road south and then the communal road back to Campi.",
+        "switches": "Signs for the Hotel Le Balze; at the end of the asphalt, left onto the 110 BVG path; along the ridge to the Bocchetta Rocca; up to the bell on Monte Bestone; steep descent, then left onto the old military path; down to the meadows of Fornaci; the white road south and the communal road back to Campi.",
+        "sources": [
+          {
+            "label": "Parco Alto Garda Bresciano, Bestone – Panorami sul Garda (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/811002368",
+            "authority": "Comunità Montana Parco Alto Garda Bresciano",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Lake Garda and Monte Baldo from the Monte Bestone ridge (kalehmann on Mapillary, CC BY-SA 4.0), 17 October 2019, 27 m from the line.",
+        route: "Official loop of 3.6 km from Località Campi above Voltino, Tremosine sul Garda, as the Comunità Montana Parco Alto Garda Bresciano, the public body that runs the Alto Garda Bresciano regional park, on Outdooractive publishes it; the stored line is drawn on 19 OSM ways along the published line, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Campi past the Hotel Le Balze to the end of the asphalt, then the signed Bassa Via del Garda path (110 BVG) along the ridge to the Bocchetta Rocca and Monte Bestone; down the old military path to Fornaci and back to Campi on the white road and the communal road.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.6 km, 214 m up and 228 m down, 1:25 h, T2, between 696 m and 910 m (Comunità Montana Parco Alto Garda Bresciano, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Alto Garda Bresciano, “Bestone – Panorami sul Garda” (Outdooractive tour 811002368, with figures, directions and line)",
+          "Comune di Tremosine sul Garda publishes no dog regulation online (checked its regulations list, the Halley atti generali and ordinances on 2 December 2026), so the Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "Parco Alto Garda Bresciano: no visitor regulation with a dog clause published online; the Regolamento faunistico (Assemblea n. 11 of 1 July 2019) art. 9 only bans dog training and hunting use in the Parco Naturale",
+          "Regione Lombardia geoportal (Rete Natura 2000 and AreeProtette services) and the national PCN Natura 2000 service: Parco Alto Garda Bresciano on the line, no Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 1.2 km of mountain path (T2) on the ridge and the summit: stony and steep in places, sure footing needed","The first stretch of the descent from the summit bell is steep and can be slippery after rain: keep your dog close and go slowly","Little shade on the open ridge: in summer go early or late, and carry water for your dog","About 1.2 km on quiet asphalt lanes at the start and the end: keep your dog close for cars"],
+      terrainType: "Quiet lanes, a stony ridge path and an old military path",
+      shadeDescription: "Mostly open: low pines and scrub on the ridge, some trees on the military path down to Fornaci.",
+      terrainDescription: "A short loop on Monte Bestone, one of the classic viewpoints of Tremosine on its terrace high above Lake Garda. The signed Bassa Via del Garda, the path that crosses the Alto Garda Bresciano park from Salò to Limone, climbs a narrow ridge to the Bocchetta Rocca and the summit bell, with the lake and Monte Baldo opening below. An old military path zigzags down to the meadows of Fornaci.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Hotels and restaurants at Campi and Voltino near the start. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the steep summit descent and on the lanes at the start and the end, and carry a lead and a muzzle, as the national rule asks.",
+      tips: "Park at Campi above Voltino: 3.6 km with 214 m of climb, about 1 h 25 as the park gives. Good all year on a clear day; in summer go early, as the ridge has little shade.",
+      sourceLinks: [
+        { label: "Parco Alto Garda Bresciano, Bestone – Panorami sul Garda (Outdooractive)", url: "https://www.outdooractive.com/it/r/811002368" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lombardia geoportal, protected-area and Natura 2000 services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.789589, lng: 10.761624, label: "Località Campi above Voltino, Tremosine sul Garda, the published start" },
+      desc: "A short loop above Tremosine up a ridge of the Bassa Via del Garda to the bell on Monte Bestone, with one of the widest views over Lake Garda, and down an old military path. The park lists 3.6 km, 214 m up, 1 h 25."
+    },
+    'malcesine-faigo-san-michele': {
+      // Hand audit: 2 December 2026, verified on arrival (Lake Garda batch 1, board walk on Outdooractive).
+      // the Regione del Veneto on Outdooractive, with the Comune di Malcesine’s route text: “A Faigo e a San Michele sul sentiero della Salute”, drawn on 56 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Malcesine. Dogs: Malcesine Regolamento di decoro urbano (DCC 16 of 28 April 2025) art. 25 c.2, dogs always on a lead outside areas set aside for them, muzzle if dangerous; €50 fine (c.11). Natura 2000: ZSC/ZPS IT3210039 Monte Baldo Ovest on the upper part of the loop (about 1.5 km, 6 of 35 samples; national PCN Natura 2000 WMS). Roads: about 240 m on the SR249 Via Gardesana (primary) at the start and end in Malcesine, under 300 m, plus crossings of the Via Panoramica; lanes (Via Navene Vecchia, Via Bassinel, Via Fubia, Via del Vaas and others) about 44%, under half. OSM marks about 270 m as T2 (mountain_hiking) above Via Fubia: caution line. The page text gives “9,5 km su 780 m di dislivello”; its figure box, used here, gives 9.3 km and 568 m, which the drawn line (9.12 km) matches. One time only (3:28 h). The loop passes near the middle station of the Malcesine – Monte Baldo cable car, which it does not need. High point 656 m; the Regione recommends every month.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malcesine – Via Navene Vecchia – Faigo – San Michele – Val di Goa, Monte Baldo",
+      distance: 9.3,
+      elevation: 568,
+      hours: '3.47',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the centre of Malcesine, as the Regione del Veneto publishes the Comune di Malcesine’s route (9.3 km, 568 m up, 571 m down, 3:28 h): up to Faigo by the mule track and path 4, back by San Michele, the Sentiero della Salute and the Val di Goa.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the tourist information office on Via Gardesana in the centre of Malcesine. The page lists car parks at Campogrande behind the information office, Piazza Statuto by the harbour (closed on Saturday mornings for the market), Paina north of the castle and the Ex Colonie Milano on Via Navene Vecchia just past the cable-car station.",
+        "sequence": "From Malcesine take Via Navene Vecchia and, at the top of the climb, the road climbing on the right. Carry on along the mule track: keep left at the first fork and right at the second. Cross the Via Panoramica and keep climbing, following the signs for Monte Fubia – San Michele. After a steep climb the concrete ends and the path begins. At the fork keep right and climb on path 4 for Faigo and San Michele. At Faigo there is a large meadow and a level stretch of white road. Where it meets the road, climb left for five minutes on the concrete road of the Prai, then take the first road on the right, downhill, towards the middle station of the Malcesine – Monte Baldo cable car. Just before the station take the path on the left into the wood, signed for San Maggiore. At the chapel of San Michele stay on the upper path and go down through the wood on the Sentiero della Salute. Out of the wood, go on downhill to the left and turn right after the concrete descent. At the wayside shrine keep going down on Via del Vaas, the road on the left. Cross the Via Panoramica on a short mule track that cuts the bend, come out on the Via Panoramica again just above a hotel, take the shortcut on the right just after the hotel and the first descent on the left, which leads from the Val di Goa to Via Monti. In the Val di Goa a small stream may need crossing in a couple of places on rainy days. From Via Monti keep straight on downhill back to Malcesine.",
+        "switches": "Via Navene Vecchia, then the road climbing on the right; the mule track, left at the first fork and right at the second; across the Via Panoramica, signs for Monte Fubia – San Michele; right at the fork onto path 4 for Faigo and San Michele; the meadow of Faigo; left for five minutes on the concrete road of the Prai, then the first road right towards the cable-car middle station; the path left into the wood for San Maggiore; at San Michele the upper path, down the Sentiero della Salute; left downhill out of the wood, right after the concrete descent; Via del Vaas from the shrine; across the Via Panoramica, the shortcut right after the hotel and the first descent left through the Val di Goa; Via Monti straight down to Malcesine.",
+        "sources": [
+          {
+            "label": "Regione del Veneto, A Faigo e a San Michele sul sentiero della Salute (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/53073019",
+            "authority": "Regione del Veneto",
+            "tag": "regional government",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Cherry trees in blossom in the meadows between Faigo and San Michele, on the walk (Allie_Caulfield on Wikimedia Commons, CC BY 2.0), 11 April 2017, 4 m from the line.",
+        route: "Official loop of 9.3 km from The tourist information office on Via Gardesana in Malcesine, as the Regione del Veneto on Outdooractive, with the Comune di Malcesine’s route text publishes it; the stored line is drawn on 56 OSM ways along the published line, 9.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the information office in Malcesine up Via Navene Vecchia and the mule track, across the Via Panoramica and on path 4 (signs Monte Fubia – San Michele, then Faigo and San Michele) to Faigo; the road of the Prai, the path for San Maggiore to the chapel of San Michele; down the Sentiero della Salute, Via del Vaas and the Val di Goa to Via Monti and back into Malcesine.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, the start (OSM nodes 3649259738, 4315393994, 11238508701, 13007145801).",
+        elevation: "Official: 9.3 km, 568 m up and 571 m down, 3:28 h, Media, between 85 m and 656 m (Regione del Veneto, Outdooractive; the page’s own text rounds the walk to 9.5 km and 780 m)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, “A Faigo e a San Michele sul sentiero della Salute” (Outdooractive tour 53073019, with figures, directions and line)",
+          "Comune di Malcesine, Regolamento comunale di decoro urbano (DCC n. 16 of 28 April 2025), art. 25 c.2: dogs must always be on a lead except in places set aside for them, and muzzled if dangerous; art. 25 c.8: no dogs in play areas; €50 fine (art. 25 c.11)",
+          "Regione del Veneto, DGR 786/2016 Allegato A (Natura 2000 conservation measures, Alpine region), for ZSC/ZPS IT3210039 Monte Baldo Ovest: no dog ban; art. 99 restates the national lead rule; art. 278 asks walkers to stay on paths near black-grouse display grounds from 1 April to 30 May, 04:00–08:00",
+          "National PCN Natura 2000 service (SP.SITIPROTETTI.SIC_ZSC_ZPS): IT3210039 Monte Baldo Ovest on the upper part of the loop",
+          "OpenStreetMap ways along the board’s line (56 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 240 m on the Via Gardesana (SR249) in the centre of Malcesine at the start and the end, and crossings of the Via Panoramica: keep your dog on a short lead there","Steep concrete and cobbled climbs above Malcesine, and about 270 m of mountain path (T2) above Via Fubia: sure footing needed","In the Val di Goa a small stream may need crossing in a couple of places after rain","Grazing animals are possible in the meadows of Faigo and the Prai: keep your dog close and give them room"],
+      terrainType: "Village lanes, old mule tracks, woodland paths and meadow tracks",
+      shadeDescription: "About half in woods of oak and chestnut on the climb and on the Sentiero della Salute; the olive groves above the town and the meadows of Faigo are open.",
+      terrainDescription: "A loop up the lower slopes of Monte Baldo from Malcesine, the old lakeside town under its Scaliger castle. Old mule tracks paved in stone and a woodland path climb between olive groves to the open meadows of Faigo, with the lake below. The way back passes the small chapel of San Michele and runs down the Sentiero della Salute, a wooded path, and the quiet Val di Goa into town.",
+      waterDescription: "OSM maps drinking water at about km 8.1, near the end in Malcesine; bars and restaurants at the start and near the cable-car middle station at San Michele. Bring water and a bowl for your dog for the climb.",
+      dogNotes: "Keep your dog on a lead for the whole walk: Malcesine requires dogs on a lead everywhere outside dog areas, with a muzzle for dangerous dogs. No dogs in play areas. The upper part of the loop is in the Monte Baldo Natura 2000 site: stay on the path.",
+      tips: "Park in one of Malcesine’s car parks the page lists, or come by boat or bus: 9.3 km with 568 m of climb, about 3 h 30 as the page gives. Good all year; in summer start early, as the olive groves above the town are hot.",
+      sourceLinks: [
+        { label: "Regione del Veneto, A Faigo e a San Michele sul sentiero della Salute (Outdooractive)", url: "https://www.outdooractive.com/it/r/53073019" },
+        { label: "Comune di Malcesine, Regolamento di decoro urbano 2025 (PDF), art. 25", url: "https://www.comunemalcesine.it/media/2843/regolamento-malcesine-decoro-urbano-dc-n-16-del-28042025.pdf" },
+        { label: "Regione del Veneto, DGR 786/2016 Allegato A, Natura 2000 conservation measures (PDF)", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.763786, lng: 10.809872, label: "The tourist information office on Via Gardesana in Malcesine, the published start" },
+      desc: "A hill loop from the centre of Malcesine up old mule tracks and path 4 to the meadows of Faigo and the chapel of San Michele on Monte Baldo, and back down the Sentiero della Salute and the Val di Goa. 9.3 km, 568 m up, about 3 h 30."
     }
   };
 

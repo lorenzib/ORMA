@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T12:58:07.542Z",
+  "generatedAt": "2026-12-02T13:41:06.151Z",
   "regions": {
     "dolomites": {
       "trailCount": 407,
-      "trails": "data/regions/dolomites-trails.js?v=27a6d06b76cd",
+      "trails": "data/regions/dolomites-trails.js?v=7eb2a2cd89da",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -538,8 +538,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 30,
-      "trails": "data/regions/lombardy-trails.js?v=160c7479cab6",
+      "trailCount": 31,
+      "trails": "data/regions/lombardy-trails.js?v=a38aeb568528",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -570,7 +570,8 @@
         "lecco-valgreghentino-monte-di-brianza": "data/trail-details/lecco-valgreghentino-monte-di-brianza.js?v=5650b6faa7c6",
         "como-nesso-budanchen-waterfall": "data/trail-details/como-nesso-budanchen-waterfall.js?v=85f9fe6c86f0",
         "lecco-cernusco-montevecchia-curone": "data/trail-details/lecco-cernusco-montevecchia-curone.js?v=4f05681224fa",
-        "como-intelvi-rifugio-prabello": "data/trail-details/como-intelvi-rifugio-prabello.js?v=3f27344086b5"
+        "como-intelvi-rifugio-prabello": "data/trail-details/como-intelvi-rifugio-prabello.js?v=3f27344086b5",
+        "tremosine-monte-bestone-panorami": "data/trail-details/tremosine-monte-bestone-panorami.js?v=4e8440c93fc9"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -673,15 +674,16 @@
       "optional": []
     },
     "veneto": {
-      "trailCount": 6,
-      "trails": "data/regions/veneto-trails.js?v=36251e45c364",
+      "trailCount": 7,
+      "trails": "data/regions/veneto-trails.js?v=a57e50801682",
       "details": {
         "veneto-archeovia-campetto-cima-marana": "data/trail-details/veneto-archeovia-campetto-cima-marana.js?v=0290eed059f7",
         "veneto-anello-del-muccion": "data/trail-details/veneto-anello-del-muccion.js?v=2ea10667fa72",
         "veneto-sentiero-forte-enna": "data/trail-details/veneto-sentiero-forte-enna.js?v=ffd585e70435",
         "veneto-sentiero-dei-roccoli": "data/trail-details/veneto-sentiero-dei-roccoli.js?v=92e8e2f61b0c",
         "veneto-tre-croci-marana-passo-della-porta": "data/trail-details/veneto-tre-croci-marana-passo-della-porta.js?v=1659a25ff759",
-        "veneto-tre-croci-bertagnoli-passo-laghetto": "data/trail-details/veneto-tre-croci-bertagnoli-passo-laghetto.js?v=54cb0e0bfe03"
+        "veneto-tre-croci-bertagnoli-passo-laghetto": "data/trail-details/veneto-tre-croci-bertagnoli-passo-laghetto.js?v=54cb0e0bfe03",
+        "malcesine-faigo-san-michele": "data/trail-details/malcesine-faigo-san-michele.js?v=5789dcd5336c"
       },
       "water": "data/regions/veneto-water.geojson",
       "hutsBars": "data/regions/veneto-huts-bars.geojson",
@@ -689,8 +691,8 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 11,
-      "trails": "data/regions/liguria-trails.js?v=ce10651e71ee",
+      "trailCount": 17,
+      "trails": "data/regions/liguria-trails.js?v=e2bfcfd799d0",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=134b04a7a826",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=08a34b3a8311",
@@ -702,7 +704,13 @@
         "liguria-portofino-vetta-paraggi-loop": "data/trail-details/liguria-portofino-vetta-paraggi-loop.js?v=b733ded8df21",
         "liguria-masone-forte-geremia": "data/trail-details/liguria-masone-forte-geremia.js?v=26e55f26ade2",
         "liguria-cinque-terre-manarola-marvede": "data/trail-details/liguria-cinque-terre-manarola-marvede.js?v=d289d8529a95",
-        "liguria-cinque-terre-telegrafo-cigoletta": "data/trail-details/liguria-cinque-terre-telegrafo-cigoletta.js?v=c08cc6d6e0e4"
+        "liguria-cinque-terre-telegrafo-cigoletta": "data/trail-details/liguria-cinque-terre-telegrafo-cigoletta.js?v=c08cc6d6e0e4",
+        "liguria-beactive-antola-casa-del-romano": "data/trail-details/liguria-beactive-antola-casa-del-romano.js?v=6f4608db4f3f",
+        "liguria-beactive-velva-monte-alpe": "data/trail-details/liguria-beactive-velva-monte-alpe.js?v=5a0935fc1e26",
+        "liguria-beactive-sestri-punta-manara": "data/trail-details/liguria-beactive-sestri-punta-manara.js?v=8100848e4311",
+        "liguria-beactive-montenero-riomaggiore": "data/trail-details/liguria-beactive-montenero-riomaggiore.js?v=8db1247da1c9",
+        "liguria-beactive-biassa-monesteroli": "data/trail-details/liguria-beactive-biassa-monesteroli.js?v=d1a5cbb24bcb",
+        "liguria-finale-balcone-sul-mare": "data/trail-details/liguria-finale-balcone-sul-mare.js?v=81c6789420a8"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -1321,6 +1329,7 @@
     "como-nesso-budanchen-waterfall": "lombardy",
     "lecco-cernusco-montevecchia-curone": "lombardy",
     "como-intelvi-rifugio-prabello": "lombardy",
+    "tremosine-monte-bestone-panorami": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -1392,6 +1401,7 @@
     "veneto-sentiero-dei-roccoli": "veneto",
     "veneto-tre-croci-marana-passo-della-porta": "veneto",
     "veneto-tre-croci-bertagnoli-passo-laghetto": "veneto",
+    "malcesine-faigo-san-michele": "veneto",
     "liguria-beigua-vara-monte-argentea": "liguria",
     "liguria-beigua-piampaludo-monte-rama": "liguria",
     "liguria-beigua-vara-monte-rama": "liguria",
@@ -1403,6 +1413,12 @@
     "liguria-masone-forte-geremia": "liguria",
     "liguria-cinque-terre-manarola-marvede": "liguria",
     "liguria-cinque-terre-telegrafo-cigoletta": "liguria",
+    "liguria-beactive-antola-casa-del-romano": "liguria",
+    "liguria-beactive-velva-monte-alpe": "liguria",
+    "liguria-beactive-sestri-punta-manara": "liguria",
+    "liguria-beactive-montenero-riomaggiore": "liguria",
+    "liguria-beactive-biassa-monesteroli": "liguria",
+    "liguria-finale-balcone-sul-mare": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -2131,6 +2147,14 @@
     "mezzolombardo-val-del-ri": "val-del-ri-mezzolombardo-fai",
     "bosentino-madonna-del-feles": "madonna-del-feles-parco-delle-fratte",
     "albiano-lago-di-santa-colomba": "albiano-lago-di-santa-colomba",
+    "liguria-beactive-antola-casa-del-romano": "casa-del-romano-monte-antola",
+    "liguria-beactive-velva-monte-alpe": "velva-monte-alpe-di-maissana",
+    "liguria-beactive-sestri-punta-manara": "sestri-levante-punta-manara",
+    "liguria-beactive-montenero-riomaggiore": "montenero-sanctuary-riomaggiore",
+    "liguria-beactive-biassa-monesteroli": "biassa-sant-antonio-monesteroli",
+    "liguria-finale-balcone-sul-mare": "varigotti-balcone-sul-mare",
+    "tremosine-monte-bestone-panorami": "monte-bestone-tremosine-loop",
+    "malcesine-faigo-san-michele": "faigo-san-michele-malcesine-loop",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2805,6 +2829,14 @@
     "val-del-ri-mezzolombardo-fai": "mezzolombardo-val-del-ri",
     "madonna-del-feles-parco-delle-fratte": "bosentino-madonna-del-feles",
     "albiano-lago-di-santa-colomba": "albiano-lago-di-santa-colomba",
+    "casa-del-romano-monte-antola": "liguria-beactive-antola-casa-del-romano",
+    "velva-monte-alpe-di-maissana": "liguria-beactive-velva-monte-alpe",
+    "sestri-levante-punta-manara": "liguria-beactive-sestri-punta-manara",
+    "montenero-sanctuary-riomaggiore": "liguria-beactive-montenero-riomaggiore",
+    "biassa-sant-antonio-monesteroli": "liguria-beactive-biassa-monesteroli",
+    "varigotti-balcone-sul-mare": "liguria-finale-balcone-sul-mare",
+    "monte-bestone-tremosine-loop": "tremosine-monte-bestone-panorami",
+    "faigo-san-michele-malcesine-loop": "malcesine-faigo-san-michele",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
