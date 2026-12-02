@@ -172,8 +172,9 @@ describe('slug samples', () => {
 });
 
 describe('publisher pages size the pools', () => {
-  const html = `<html><head><title>APT Valsugana e Lagorai &bull; Outdooractive</title></head><body>
-<div>271 routes</div>
+  const html = `<html><head><title>APT Valsugana e Lagorai &bull; Outdooractive</title>
+<meta name="description" content="APT Valsugana e Lagorai &amp;starf; Levico Terme &amp;middot; 271 routes &amp;middot; 2 authors"/></head><body>
+<div>Other publishers: 3 routes</div>
 <a href="https://www.outdooractive.com/en/route/hiking-trail/borgo-valsugana/walk-onea/39618204/">a</a>
 <a href="https://www.outdooractive.com/en/route/hiking-trail/borgo-valsugana/walk-onea/39618204/">again</a>
 <a href="https://www.outdooractive.com/en/route/mountain-hike/levico/lago/1234/">b</a>
