@@ -35,7 +35,7 @@ git commit --no-edit
 
 ## The merge train
 
-Every batch rewrites the same generated files, so when one merges the others fall behind and need `--resolve` again. Instead of chasing main, open the PR and turn on auto-merge (or add the `train` label). Then stop: the train lands it.
+Every batch rewrites the same generated files, so when one merges the others fall behind and need `--resolve` again. Instead of chasing main, open the PR with the `train` label and leave auto-merge off: a PR with auto-merge on merges by itself whenever it happens to be up to date, which can land mid-train and leave the train behind. Then stop: the train lands it.
 
 ```bash
 node scripts/merge-train.js --dry-run         # who is ready, and why the others wait
