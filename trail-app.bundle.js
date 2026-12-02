@@ -18785,15 +18785,8 @@ function renderTrail(t){
         ? window.DoloPawsPhotoProvenance.heroCredit(t)
         : null;
       if(creditEl && creditText && credit){
-        creditEl.open=false;
+        // A caption under the photo (21 Nov review), not a round "C" to open.
         creditText.replaceChildren();
-        const creditSummary=creditEl.querySelector('summary');
-        if(creditSummary){
-          const label=credit.isIllustration?tx('About this illustration'):tx('Show photo credit');
-          creditSummary.textContent=credit.isIllustration?'i':'C';
-          creditSummary.setAttribute('aria-label',label);
-          creditSummary.title=credit.isIllustration?label:tx('Photo credit');
-        }
         // Creative Commons requires the creator and the licence, not just a link to
         // the source. The static generator already renders both; a trail served
         // only by this dynamic page must not be credited more thinly.
@@ -18915,29 +18908,30 @@ function renderTrail(t){
     // source gives.
     const back = !!(shown !== t && shown.returnLeg);
     const leg = !!(shown !== t && shown.oneWayOf);
+    // The time in a quarter of the row: "3.5–4.5 h" when the times fall on
+    // whole or half hours, "45 min" under an hour, else the full wording.
+    function compactHours(value){
+      const bounds = routeReturn.parseHoursRange(value);
+      if(!bounds) return routeReturn.formatDuration(value);
+      const minutes = bounds.map(h => Math.round(h * 60));
+      if(minutes.every(m => m < 60)) return Array.from(new Set(minutes)).join('–') + ' min';
+      if(minutes.every(m => m % 30 === 0)) return Array.from(new Set(minutes.map(m => num(m / 60)))).join('–') + ' h';
+      return routeReturn.formatDuration(value);
+    }
+    // Four facts in one row (21 Nov review): Distance, Time, Climb and
+    // Steepness. The high point lives on the elevation card below.
+    const steepness = [tx('Gentle'), tx('Moderately steep'), tx('Steep')][Number(t.terrainRank)];
     const facts = [
       [`${num(shown.distance)} km`, window.t('trail.fact.distance')],
-      [shown.elevation == null ? null : `${leg ? '≈ ' : ''}${num(shown.elevation)} m`, back ? routeLabel('trail.fact.ascentBack', 'Up, same down') : window.t('trail.fact.ascent')],
-      [leg ? tx('Not given') : (shown.hours ? `${back ? '≈ ' : ''}${routeReturn.formatDuration(shown.hours)}` : null), window.t('trail.fact.duration')],
+      [leg ? tx('Not given') : (shown.hours ? `${back ? '≈ ' : ''}${compactHours(shown.hours)}` : null), tx('Time')],
+      [shown.elevation == null ? null : `${leg ? '≈ ' : ''}${num(shown.elevation)} m`, back ? routeLabel('trail.fact.ascentBack', 'Up, same down') : tx('Climb')],
+      [steepness || null, tx('Steepness')],
     ].filter(([val]) => !/null|undefined/.test(val)); // hide facts the data honestly lacks
     // The elevation card's climb follows the view too.
     const climbReadout = document.getElementById('tdElevClimb');
     if(oneWay && climbReadout && shown.elevation != null){
       climbReadout.textContent = `${leg ? '≈ ' : ''}+${num(shown.elevation)} m`;
     }
-    if(Array.isArray(t.elevationProfile) && t.elevationProfile.length > 1){
-      facts.splice(2, 0, [`${num(Math.max(...t.elevationProfile.map(p => p.elev)))} m`, window.t('trail.fact.high')]);
-    }
-    // Difficulty cell, mirrors the homepage's derivation from real fields so
-    // the hero stat strip matches the design's five-cell layout.
-    (function(){
-      const asc = Number(shown.elevation) || 0;
-      const rank = Number(t.terrainRank) || 0;
-      const km = Number(shown.distance) || 0;
-      const diff = (asc >= 400 || (rank >= 2 && asc >= 250)) ? tx('Hard')
-        : (asc >= 180 || km >= 6 || rank >= 2) ? tx('Moderate') : tx('Easy');
-      facts.push([diff, window.t('trail.fact.difficulty')]);
-    })();
     // The design's stat strip leads with a Match cell ("94% · Match · Rufus").
     // It's rendered here so it lives inside the same strip; paintMatch()
     // below fills it with the real score, or an honest create-profile
@@ -19326,18 +19320,27 @@ function renderTrail(t){
       const layersBtn = document.getElementById('detailLayersBtn');
       const layersPanel = document.getElementById('detailLayersPanel');
       if(layersBtn && layersPanel){
+        // One Layers icon (21 Nov review); it turns into a close icon while
+        // the panel is open, and the label says which.
+        const layersIcon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>';
+        const closeIcon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+        const paintLayers = (open) => {
+          layersBtn.innerHTML = open ? closeIcon : layersIcon;
+          const label = open ? tx('Close') : tx('Layers');
+          layersBtn.setAttribute('aria-label', label);
+          layersBtn.title = label;
+          layersBtn.setAttribute('aria-expanded', String(open));
+        };
         layersBtn.addEventListener('click', event => {
           event.stopPropagation();
           const open = layersPanel.style.display === 'flex';
           layersPanel.style.display = open ? 'none' : 'flex';
-          layersBtn.textContent = open ? tx('Layers') : tx('Close') + ' ✕';
-          layersBtn.setAttribute('aria-expanded', String(!open));
+          paintLayers(!open);
         });
         layersPanel.addEventListener('click', event => event.stopPropagation());
         document.addEventListener('click', () => {
           layersPanel.style.display = 'none';
-          layersBtn.textContent = tx('Layers');
-          layersBtn.setAttribute('aria-expanded', 'false');
+          paintLayers(false);
         });
       }
 
@@ -20015,10 +20018,13 @@ function renderTrail(t){
     }, 4200);
   }
   function paintSaveBtn(isFav){
-    const heart = isFav
-      ? '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21S3.5 14.6 3.5 8.8A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 8.5 2.8C20.5 14.6 12 21 12 21z"/></svg>'
-      : '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.4S4.2 14.5 4.2 9.2A4.3 4.3 0 0 1 12 6.6a4.3 4.3 0 0 1 7.8 2.6c0 5.3-7.8 11.2-7.8 11.2z"/></svg>';
-    saveBtn.innerHTML = heart + ' ' + (isFav ? tx('Saved') : tx('Save'));
+    // A heart icon beside the trail name (21 Nov review): filled when saved.
+    // The words live in its label, so a screen reader still hears Save/Saved.
+    saveBtn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="' + (isFav ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>';
+    const saveLabel = isFav ? tx('Saved') : tx('Save');
+    saveBtn.setAttribute('aria-label', saveLabel);
+    saveBtn.setAttribute('aria-pressed', String(!!isFav));
+    saveBtn.title = saveLabel;
     saveBtn.classList.toggle('saved', isFav);
   }
   async function handleSaveAuth(user){
@@ -20638,6 +20644,37 @@ if(document.querySelector('.td2')){
       document.addEventListener('click', (e) => {
         if (moreMenu.open && !moreMenu.contains(e.target)) moreMenu.open = false;
       });
+    }
+    // Out of season (21 Nov review): the first action is "Save for June",
+    // which saves the walk, and Record moves into More. In season, Record
+    // stays first. Same backInSeason rule as the season tag.
+    const seasonForActions = window.DoloPawsTrailSeasonWords;
+    const backMonth = seasonForActions && seasonForActions.backInSeason
+      ? seasonForActions.backInSeason(t.season, new Date().getMonth() + 1) : null;
+    const saveForSeason = $('tdSaveForSeason');
+    const saveHeart = $('detailSaveBtn');
+    const heroRecord = $('heroStartHike');
+    const moreRecord = $('tdMoreRecord');
+    if (backMonth && saveForSeason && saveHeart) {
+      const month = seasonForActions.monthName(backMonth);
+      const heartIcon = (filled) => '<svg width="20" height="20" viewBox="0 0 24 24" fill="' + (filled ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>';
+      const paintSaveForSeason = () => {
+        const saved = saveHeart.classList.contains('saved');
+        saveForSeason.innerHTML = heartIcon(saved) + ' ' + esc(saved ? tx('Saved for {month}', { month }) : tx('Save for {month}', { month }));
+        saveForSeason.setAttribute('aria-pressed', String(saved));
+      };
+      paintSaveForSeason();
+      new MutationObserver(paintSaveForSeason).observe(saveHeart, { attributes: true, attributeFilter: ['class'] });
+      saveForSeason.addEventListener('click', () => saveHeart.click());
+      saveForSeason.hidden = false;
+      document.documentElement.classList.add('td-out-of-season');
+      if (heroRecord && moreRecord) {
+        // Record shows in More whenever the page offers it.
+        const syncMoreRecord = () => { moreRecord.hidden = !document.getElementById('mapStartHikeBtn'); };
+        syncMoreRecord();
+        new MutationObserver(syncMoreRecord).observe(heroRecord, { attributes: true, attributeFilter: ['hidden'] });
+        moreRecord.addEventListener('click', () => heroRecord.click());
+      }
     }
     const shareBtn = $('detailShareBtn');
     const sharePop = $('tdSharePop');
@@ -21415,7 +21452,7 @@ if(document.querySelector('.td2')){
         heroBtn.dataset.hikeUiState = nextState;
         heroBtn.innerHTML = rec
           ? '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg> ' + tx('End · {time}', { time: '<span class="hike-elapsed">' + fmtElapsed() + '</span>' })
-          : '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> ' + tx('Record this walk');
+          : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5" fill="#E0644A" stroke="none"/></svg> ' + tx('Record');
       }
     }
     if (liveBanner) liveBanner.hidden = !rec;
@@ -21551,9 +21588,8 @@ if(document.querySelector('.td2')){
   var about = document.getElementById('td2AboutCard');
   var aboutHome = about && about.parentElement;
   var aboutNext = about && about.nextSibling;
-  var offlinePanel = document.getElementById('offlinePackagePanel');
-  var offlineHome = offlinePanel && offlinePanel.parentElement;
-  var offlineNext = offlinePanel && offlinePanel.nextSibling;
+  // The offline map stays in More at every width (21 Nov review), so it
+  // is no longer moved into the action row on phones.
 
   function placeWeather(){
     var slot = document.getElementById('mobileWeatherSlot');
@@ -21561,17 +21597,6 @@ if(document.querySelector('.td2')){
     if(mq.matches && weather.parentElement !== slot) slot.appendChild(weather);
     if(!mq.matches && weather.parentElement !== weatherHome){
       weatherHome.insertBefore(weather, weatherNext);
-    }
-  }
-
-  function placeDownloadAction(){
-    var row = document.querySelector('.td2-actrow');
-    if(!offlinePanel || !offlineHome || !row) return;
-    if(mq.matches && offlinePanel.parentElement !== row){
-      row.insertBefore(offlinePanel, row.firstChild);
-    }
-    if(!mq.matches && offlinePanel.parentElement !== offlineHome){
-      offlineHome.insertBefore(offlinePanel, offlineNext);
     }
   }
 
@@ -21678,7 +21703,6 @@ if(document.querySelector('.td2')){
   function update(){
     initMobileDisclosures();
     placeWeather();
-    placeDownloadAction();
     if(mq.matches && signedIn()) activate();
     else deactivate();
   }
@@ -22664,11 +22688,16 @@ if(document.querySelector('.td2')){
     // scrolling past the map; the full card stays one tap away.
     const hero = document.getElementById('heroVerdict');
     if(hero){
-      const score = Number.isFinite(view.score) ? Math.round(view.score) : null;
+      // The verdict in words, no percentage (21 Nov review): "Strong option
+      // for Rufus". The score and its breakdown stay in the card behind Why.
+      const forWhom = view.dogName
+        ? tr('recommendation.hero.forDog', 'for {name}', { name:view.dogName })
+        : tr('recommendation.hero.forGuest', 'for a typical dog');
       hero.innerHTML =
-        (score === null ? '' :
-          `<span class="td2-verdict-score" data-tone="${esc(view.tone || 'unknown')}" aria-label="${esc(tr('recommendation.hero.scoreLabel', 'Dog match {score} out of 100', { score }))}">${score}%</span> `) +
-        `<span class="td2-verdict-text">${esc(view.heroSummary)}</span> ` +
+        (Number.isFinite(view.score)
+          ? `<span class="td2-verdict-pill" data-tone="${esc(view.tone || 'unknown')}">${esc(view.conclusion)}</span> ` +
+            `<span class="td2-verdict-text">${esc(forWhom)}</span> `
+          : `<span class="td2-verdict-text">${esc(view.heroSummary)}</span> `) +
         `<a class="td2-verdict-why" href="#recommendationDecision">${esc(tr('recommendation.hero.why', 'Why'))} <span aria-hidden="true">→</span></a>`;
       hero.dataset.scored = 'true';
       hero.hidden = false;
