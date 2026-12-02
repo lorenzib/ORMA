@@ -63,6 +63,9 @@
   .browse-season--sun-sunny{background:#FBEFC4;color:#6B5100;}
   .browse-season--sun-shady{background:#DDE7F3;color:#24476B;}
   .browse-card-actions{display:flex;align-items:center;gap:8px;}
+  .tcard{position:relative;}
+  .browse-card-save{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,252,.94);color:#9C3A25;font-size:19px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.18);}
+  .browse-card-save[aria-pressed="true"]{background:#fff;}
   .browse-card-compare{display:inline-flex;align-items:center;justify-content:center;min-height:36px;border-radius:var(--radius-pill);font:700 10.5px 'Inter',sans-serif;border:1px solid var(--paper-line);background:#fff;color:var(--ink-soft);padding:6px 12px;cursor:pointer;}
   .browse-card-compare[aria-pressed="true"]{background:#EAF3EC;border-color:#7EAD91;color:#24462E;}
   .browse-card-compare:disabled{cursor:not-allowed;opacity:.48;}
@@ -1049,6 +1052,7 @@
 <a href="/it/trails/rocchetta-tanaro-natural-park-loop.html" style="display:block;color:inherit;">Anello del Parco naturale di Rocchetta Tanaro</a>
 <a href="/it/trails/san-mauro-torinese-basilica-di-superga.html" style="display:block;color:inherit;">Da San Mauro Torinese alla Basilica di Superga</a>
 <a href="/it/trails/sentier8-loop-mompantero.html" style="display:block;color:inherit;">Il Sentier8 a Mompantero</a>
+<a href="/it/trails/sentiero-del-gioco-santo-stefano-roero.html" style="display:block;color:inherit;">Sentiero del Gioco, Santo Stefano Roero</a>
 <a href="/it/trails/sentiero-del-redio-corio.html" style="display:block;color:inherit;">Il Sentiero del Redìo a Corio</a>
 <a href="/it/trails/sentiero-delle-anime-traversella.html" style="display:block;color:inherit;">Sentiero delle Anime a Traversella</a>
 <a href="/it/trails/villar-dora-gir-dla-seja.html" style="display:block;color:inherit;">Il Gir d’la Seja intorno alla collina della Seja</a>
@@ -1120,6 +1124,7 @@
 <a href="/it/trails/alp-grum-to-cavaglia-via-lagh-da-palu.html" style="display:block;color:inherit;">Da Alp Grüm a Cavaglia per il Lagh da Palü</a>
 <a href="/it/trails/alp-grum-to-cavaglia-via-stablini.html" style="display:block;color:inherit;">Da Alp Grüm a Cavaglia per Stablini</a>
 <a href="/it/trails/blueme-tower-from-sigriswil-and-back.html" style="display:block;color:inherit;">Alla torre panoramica Blueme da Sigriswil</a>
+<a href="/it/trails/san-grato-botanical-path-carona.html" style="display:block;color:inherit;">Il sentiero botanico del Parco San Grato</a>
 <a href="/it/trails/brigels-lake-loop.html" style="display:block;color:inherit;">Anello del lago di Brigels</a>
 <a href="/it/trails/chastalet-loop-from-gsteig.html" style="display:block;color:inherit;">Giro di Chastalet da Gsteig</a>
 <a href="/it/trails/chaste-peninsula-loop-sils.html" style="display:block;color:inherit;">Anello della penisola di Chastè da Sils</a>
@@ -1143,11 +1148,16 @@
 <a href="/it/trails/muoschbachweg-iseltwald.html" style="display:block;color:inherit;">Muoschbachweg da Iseltwald</a>
 <a href="/it/trails/murtel-to-surlej-via-alpetta.html" style="display:block;color:inherit;">Da Murtèl a Surlej per Alpetta</a>
 <a href="/it/trails/naul-walk-from-brigels-and-back.html" style="display:block;color:inherit;">Passeggiata di Naul da Brigels</a>
+<a href="/it/trails/melide-carona-old-path-and-back.html" style="display:block;color:inherit;">Il sentiero dei morti da Melide a Carona</a>
+<a href="/it/trails/olive-path-castagnola-gandria-and-back.html" style="display:block;color:inherit;">Sentiero dell’olivo da Castagnola a Gandria</a>
+<a href="/it/trails/passeggiare-in-capriasca-tesserete-loop.html" style="display:block;color:inherit;">Passeggiare in Capriasca da Tesserete</a>
+<a href="/it/trails/path-of-the-senses-vico-morcote.html" style="display:block;color:inherit;">Il sentiero dei sensi a Vico Morcote</a>
 <a href="/it/trails/plaun-da-plaids-from-brigels-and-back.html" style="display:block;color:inherit;">Plaun da Plaids da Brigels</a>
 <a href="/it/trails/s-charl-to-alp-sesvenna-and-back.html" style="display:block;color:inherit;">Da S-charl all’Alp Sesvenna, andata e ritorno</a>
 <a href="/it/trails/sass-queder-from-diavolezza.html" style="display:block;color:inherit;">Sass Queder dalla Diavolezza</a>
 <a href="/it/trails/scuol-to-ftan.html" style="display:block;color:inherit;">Da Scuol a Ftan</a>
 <a href="/it/trails/senggflueweg-iseltwald.html" style="display:block;color:inherit;">Senggflueweg da Iseltwald</a>
+<a href="/it/trails/sentiero-delle-meraviglie-novaggio.html" style="display:block;color:inherit;">Il Sentiero delle meraviglie da Novaggio</a>
 <a href="/it/trails/surlej-waterfall-lake-silvaplana-loop.html" style="display:block;color:inherit;">Anello della cascata di Surlej e del Lago di Silvaplana</a>
 <a href="/it/trails/survitg-history-path-from-brigels-and-back.html" style="display:block;color:inherit;">Percorso storico di Survitg da Brigels</a>
 <a href="/it/trails/val-calnegia-from-foroglio-and-back.html" style="display:block;color:inherit;">Val Calnègia da Foroglio, andata e ritorno</a>
@@ -2167,6 +2177,8 @@
         return `
         <article class="tcard${String(t.id) === selectedTrailId ? ' is-map-selected' : ''}" data-trail-id="${esc(t.id)}">
           <a class="tcard__photo" href="${openHref}" tabindex="-1">${thumb}${pill}</a>
+          <button type="button" class="browse-card-save" data-save-id="${esc(t.id)}" aria-pressed="${currentFavorites[t.id] ? 'true' : 'false'}"
+            aria-label="${esc(currentFavorites[t.id] ? savePhrase('Remove {name} from saved trails', { name:trailDisplayName(t) }) : savePhrase('Save {name}', { name:trailDisplayName(t) }))}">${currentFavorites[t.id] ? '♥' : '♡'}</button>
           <div class="tcard__body">
             <a class="tcard__name" href="${openHref}">${trailDisplayName(t)}${tick}</a>
             <div class="tcard__meta">${meta}</div>
@@ -2190,6 +2202,9 @@
       if(emptyClear) emptyClear.addEventListener('click', () => clear.click());
       const showAll = list.querySelector('[data-show-all]');
       if(showAll) showAll.addEventListener('click', () => { savedOnly = false; page = 1; renderPage(null); });
+      list.querySelectorAll('[data-save-id]').forEach(button => {
+        button.addEventListener('click', () => toggleSavedTrail(button.dataset.saveId));
+      });
       list.querySelectorAll('[data-compare-id]').forEach(button => {
         button.addEventListener('click', () => {
           compareIds = compareApi.toggle(compareIds, button.dataset.compareId);
@@ -2399,12 +2414,39 @@
       renderPage(null);
     });
 
+    // The heart on a card. A guest is asked to log in and the trail they
+    // picked is saved as soon as they have (kept for this tab only).
+    const PENDING_SAVE_KEY = 'orma-pending-save';
+    function savePhrase(text, vars){
+      const i18n = window.DoloPawsI18n;
+      if(i18n && typeof i18n.phrase === 'function') return i18n.phrase(text, vars);
+      return text.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+    }
+    async function toggleSavedTrail(id){
+      const auth = window.DoloPawsAuth;
+      if(!auth || !auth.currentUser){
+        try { sessionStorage.setItem(PENDING_SAVE_KEY, id); } catch(error){}
+        if(window.DoloPawsAuthUI) window.DoloPawsAuthUI.openLogin();
+        return;
+      }
+      const next = { ...currentFavorites };
+      if(next[id]) delete next[id]; else next[id] = true;
+      const saved = await auth.setFavorites(next);
+      if(saved) currentFavorites = next;
+      renderPage(null);
+    }
     async function loadSavedTrails(){
       if(!window.DoloPawsAuth || !window.DoloPawsAuth.currentUser){
         currentFavorites = {};
       } else {
         try { currentFavorites = await window.DoloPawsAuth.getFavorites() || {}; }
         catch(error){ currentFavorites = {}; }
+        let pending = '';
+        try { pending = sessionStorage.getItem(PENDING_SAVE_KEY) || ''; sessionStorage.removeItem(PENDING_SAVE_KEY); } catch(error){}
+        if(pending && !currentFavorites[pending]){
+          const next = { ...currentFavorites, [pending]: true };
+          if(await window.DoloPawsAuth.setFavorites(next)) currentFavorites = next;
+        }
       }
       renderPage(null);
     }

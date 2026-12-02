@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lugano-passeggiare-in-capriasca",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.2,
+    "ascentM": 355,
+    "highestPointM": 747,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 46
+  },
+  "trailhead": {
+    "lat": 46.066111,
+    "lng": 8.966093,
+    "label": "Tesserete, by the bus terminal and the Lugano Region office, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The loop crosses the Boffalora, Basalupo and Nava wetlands: keep your dog on the path and out of the water.",
+    "Village lanes take up nearly a third of the walk and cross the cantonal road once: keep your dog on a short lead in the villages.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passeggiare in Capriasca from Tesserete": "Passeggiare in Capriasca da Tesserete",
+    "Tesserete, by the bus terminal and the Lugano Region office, the published start": "Tesserete, presso il terminal degli autobus e l’ufficio di Lugano Region, la partenza ufficiale",
+    "The loop crosses the Boffalora, Basalupo and Nava wetlands: keep your dog on the path and out of the water.": "L’anello attraversa le zone umide di Boffalora, Basalupo e Nava: tieni il cane sul sentiero e fuori dall’acqua.",
+    "Village lanes take up nearly a third of the walk and cross the cantonal road once: keep your dog on a short lead in the villages.": "Le stradine di paese sono quasi un terzo del percorso e attraversano una volta la strada cantonale: nei villaggi tieni il cane al guinzaglio corto."
+  }
+}

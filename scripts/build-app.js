@@ -55,6 +55,8 @@ const RUNTIME_FILES = [
   // Linked into every app page, below.
   'app-shell.css',
   'app-tabbar.js',
+  // First in every app page's <head>, below: location through the native plugin.
+  'app-geolocation.js',
   // Linked into the app's Explore, Saved, trail and account pages only, below.
   'app-explore.js',
   'app-screens.js',
@@ -140,6 +142,11 @@ const APP_HEALTH_TAG = '<script src="/app-health.js" defer></script>';
 const APP_WELCOME_TAG = '<script src="/app-welcome.js" defer></script>';
 // Marks the page as running inside the app before anything draws, so the
 // homepage can open on the map instead of the website's guest landing page.
+// Every app page asks for location through Capacitor's Geolocation plugin, so
+// iOS asks the walker once, for ORMA, and not again for "localhost". It goes
+// first in <head>, before any page script can ask.
+const APP_GEOLOCATION_TAG = '<script src="/app-geolocation.js"></script>';
+const HEAD_OPEN = /<head(\s[^>]*)?>/;
 const APP_FLAG_TAG = '<script>document.documentElement.classList.add(\'orma-app\');</script>';
 
 const rel = (abs) => path.relative(root, abs).split(path.sep).join('/');
@@ -312,7 +319,7 @@ function rewriteRemoteRefs(){
       .replace(MANIFEST_TAG, APP_MANIFEST_TAG);
     // The app carries no /it/ copies, so its pages keep their own language.
     const page = /\.html$/.test(r)
-      ? after.split(`${ITALIAN_COPY_BANNER}\n`).join('').replace(VIEWPORT_TAG, APP_VIEWPORT_TAG).replace('</head>', `${APP_FLAG_TAG}\n${APP_SHELL_TAG}\n${APP_TABBAR_TAG}\n${r === 'trail.html' ? `${APP_TRAIL_TAG}\n` : ''}${r === 'index.html' ? `${APP_EXPLORE_TAG}\n` : ''}${r === 'index.html' ? `${APP_WELCOME_TAG}\n` : ''}${r === 'index.html' || r === 'browse-trails.html' ? `${APP_SCREENS_TAG}\n` : ''}${r === 'account.html' ? `${APP_YOU_TAG}\n` : ''}${r === 'saved.html' ? `${APP_SAVED_TAG}\n` : ''}${r === 'journal.html' ? `${APP_WALK_DONE_TAG}\n` : ''}${r === 'journal.html' ? `${APP_HEALTH_TAG}\n` : ''}</head>`)
+      ? after.split(`${ITALIAN_COPY_BANNER}\n`).join('').replace(VIEWPORT_TAG, APP_VIEWPORT_TAG).replace(HEAD_OPEN, match => `${match}\n${APP_GEOLOCATION_TAG}`).replace('</head>', `${APP_FLAG_TAG}\n${APP_SHELL_TAG}\n${APP_TABBAR_TAG}\n${r === 'trail.html' ? `${APP_TRAIL_TAG}\n` : ''}${r === 'index.html' ? `${APP_EXPLORE_TAG}\n` : ''}${r === 'index.html' ? `${APP_WELCOME_TAG}\n` : ''}${r === 'index.html' || r === 'browse-trails.html' ? `${APP_SCREENS_TAG}\n` : ''}${r === 'account.html' ? `${APP_YOU_TAG}\n` : ''}${r === 'saved.html' ? `${APP_SAVED_TAG}\n` : ''}${r === 'journal.html' ? `${APP_WALK_DONE_TAG}\n` : ''}${r === 'journal.html' ? `${APP_HEALTH_TAG}\n` : ''}</head>`)
       : after;
     if(page !== before){ fs.writeFileSync(dest, page); rewritten += 1; }
   }
@@ -340,4 +347,4 @@ function build(){
 if(require.main === module) build();
 
 module.exports = { collectAppFiles, ENTRY_PAGES, RUNTIME_DIRS, HIKING_ORIGIN_LINE, SITE_ORIGIN, REMOTE_REF, MANIFEST_TAG, APP_MANIFEST_TAG,
-  VIEWPORT_TAG, APP_VIEWPORT_TAG, APP_SHELL_TAG, APP_TABBAR_TAG, APP_TRAIL_TAG, APP_EXPLORE_TAG, APP_SCREENS_TAG, APP_YOU_TAG, APP_SAVED_TAG, APP_WELCOME_TAG, APP_WALK_DONE_TAG, APP_HEALTH_TAG, APP_FLAG_TAG };
+  VIEWPORT_TAG, APP_VIEWPORT_TAG, APP_SHELL_TAG, APP_TABBAR_TAG, APP_TRAIL_TAG, APP_EXPLORE_TAG, APP_SCREENS_TAG, APP_YOU_TAG, APP_SAVED_TAG, APP_WELCOME_TAG, APP_WALK_DONE_TAG, APP_HEALTH_TAG, APP_FLAG_TAG, APP_GEOLOCATION_TAG };
