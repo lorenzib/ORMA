@@ -22,6 +22,7 @@
 //   node scripts/merge-train.js --prs=1720,1725   only these PRs
 //   node scripts/merge-train.js --update=<PR>     rebuild a train on today's main (main moved)
 //   node scripts/merge-train.js --prs=… --resume[=count,checks]   finish a run whose rebuild failed
+//   node scripts/merge-train.js --update=<PR> --resume              the same for a train PR already open
 //   node scripts/merge-train.js --finish=<PR>     after it merged: close riders GitHub left open
 //
 // The build runs in its own worktree (default ~/orma-wt/merge-train). See scouting/BATCH.md.
@@ -265,7 +266,7 @@ async function main(argv = process.argv.slice(2), { log = console.log } = {}) {
   if (arg('finish')) return finish(+arg('finish'), log);
   let only = arg('prs') ? arg('prs').split(',').map(Number) : null;
   const resume = argv.find(a => a === '--resume' || a.startsWith('--resume='));
-  if (resume && !only) throw new Error('--resume needs the riders: --prs=<n,n>');
+  if (resume && !only && !arg('update')) throw new Error('--resume needs the riders: --prs=<n,n>, or --update=<PR> to finish that train');
   const steps = resume && resume.includes('=') ? resume.split('=')[1].split(',') : REBUILD_STEPS;
   if (steps.some(x => !REBUILD_STEPS.includes(x))) throw new Error(`--resume takes ${REBUILD_STEPS.join(', ')}`);
   let number = null;

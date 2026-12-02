@@ -679,6 +679,25 @@
         "highPoint": 996
       }
     },
+    "biacesa-san-giovanni-bivacco-arcioni": {
+      "highPoint": 845,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Garda Trentino, Chiesa di San Giovanni – Bivacco Arcioni (Outdooractive, recommended months: May to November)",
+          "url": "https://www.outdooractive.com/it/r/2807320",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "highPoint": 2131,
       "snow": {
@@ -3891,6 +3910,30 @@
         "highPoint": 763
       }
     },
+    "ledro-trek-low-pieve-mezzolago": {
+      "highPoint": 851,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Garda Trentino, Ledro Trek Low short (Outdooractive, recommended months: all year)",
+          "url": "https://www.outdooractive.com/it/r/813081575",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
       "highPoint": 1180,
       "snow": {
@@ -4547,6 +4590,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 984
+      }
+    },
+    "monferrato-rocchetta-tanaro-parco": {
+      "highPoint": 219,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 219
       }
     },
     "monterovere-rio-torto": {
@@ -7551,6 +7606,27 @@
         }
       }
     },
+    "pregasina-punta-larici": {
+      "highPoint": 860,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Garda Trentino, Punta Larici (Outdooractive, recommended months: March to November)",
+          "url": "https://www.outdooractive.com/it/r/28287877",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "primiero-anello-di-valpiana": {
       "highPoint": 1236,
       "recommended": {
@@ -7961,6 +8037,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 298
+      }
+    },
+    "riva-monte-brione-forti": {
+      "highPoint": 306,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Garda Trentino, I Forti del Monte Brione (Outdooractive, recommended months: all year)",
+          "url": "https://www.outdooractive.com/it/r/1522644",
+          "accessedAt": "2026-12-02"
+        }
       }
     },
     "rovereto-camminando-nella-pace": {

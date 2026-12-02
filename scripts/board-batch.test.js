@@ -95,3 +95,8 @@ describe('add-only JSON lists are joined on a merge', () => {
   });
 });
 
+test('the offline package registry is generated, so a merge takes main\'s and the rebuild writes it again', () => {
+  expect(batch.GENERATED).toContain('offline-packages.js');
+  expect(fs.readFileSync(path.join(ROOT, 'scripts', 'build-offline-packages.js'), 'utf8')).toMatch(/writeRegistry\(\)/);
+});
+
