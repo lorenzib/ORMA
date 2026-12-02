@@ -330,6 +330,13 @@
     ['Flims', 46.8350, 9.2840, 'Flims – Laax', 'switzerland', 'graubuenden'],
     ['Laax', 46.8070, 9.2580, 'Flims – Laax', 'switzerland', 'graubuenden'],
     ['Disentis', 46.7030, 8.8520, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Breil/Brigels', 46.7690, 9.0640, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Trun', 46.7420, 8.9880, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Rueun', 46.7770, 9.1460, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Surcuolm', 46.7570, 9.1480, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Obersaxen Meierhof', 46.7480, 9.1020, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Vella (Val Lumnezia)', 46.7170, 9.1720, 'Surselva', 'switzerland', 'graubuenden'],
+    ['Valendas', 46.7880, 9.2830, 'Surselva', 'switzerland', 'graubuenden'],
     ['Splügen', 46.5510, 9.3220, 'Rheinwald – Splügen', 'switzerland', 'graubuenden'],
     ['Mesocco', 46.3930, 9.2330, 'Mesolcina', 'switzerland', 'graubuenden'],
     // Ticino

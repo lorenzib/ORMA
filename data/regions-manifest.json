@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T22:58:27.324Z",
+  "generatedAt": "2026-12-02T11:48:00.070Z",
   "regions": {
     "dolomites": {
       "trailCount": 396,
@@ -735,8 +735,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 29,
-      "trails": "data/regions/switzerland-trails.js?v=4be96db7750d",
+      "trailCount": 37,
+      "trails": "data/regions/switzerland-trails.js?v=ee9f37dbb4f3",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -766,7 +766,15 @@
         "bern-wimmis-oey-maerzenbecher": "data/trail-details/bern-wimmis-oey-maerzenbecher.js?v=3fc132c76ee0",
         "bern-zweisimmen-burgenweg": "data/trail-details/bern-zweisimmen-burgenweg.js?v=0582bf556631",
         "bern-adelboden-buetschi-hahnenmoos": "data/trail-details/bern-adelboden-buetschi-hahnenmoos.js?v=9be00b5545c6",
-        "bern-gasterntal-selden-gandboedeli": "data/trail-details/bern-gasterntal-selden-gandboedeli.js?v=8edde337619b"
+        "bern-gasterntal-selden-gandboedeli": "data/trail-details/bern-gasterntal-selden-gandboedeli.js?v=8edde337619b",
+        "surselva-brigels-survitg": "data/trail-details/surselva-brigels-survitg.js?v=0a7e463e3de1",
+        "surselva-brigels-la-cuorta": "data/trail-details/surselva-brigels-la-cuorta.js?v=b97f04ea2dad",
+        "surselva-vella-triel": "data/trail-details/surselva-vella-triel.js?v=09df5904617b",
+        "surselva-brigels-naul": "data/trail-details/surselva-brigels-naul.js?v=deb6405951ce",
+        "surselva-brigels-lake-loop": "data/trail-details/surselva-brigels-lake-loop.js?v=0c31aa518c6b",
+        "surselva-obersaxen-meierhof-pifal": "data/trail-details/surselva-obersaxen-meierhof-pifal.js?v=aeabbaf62c4c",
+        "surselva-brigels-plaun-da-plaids": "data/trail-details/surselva-brigels-plaun-da-plaids.js?v=41b9e3062e64",
+        "surselva-valendas-alix": "data/trail-details/surselva-valendas-alix.js?v=081620c993c9"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1435,7 +1443,15 @@
     "bern-wimmis-oey-maerzenbecher": "switzerland",
     "bern-zweisimmen-burgenweg": "switzerland",
     "bern-adelboden-buetschi-hahnenmoos": "switzerland",
-    "bern-gasterntal-selden-gandboedeli": "switzerland"
+    "bern-gasterntal-selden-gandboedeli": "switzerland",
+    "surselva-brigels-survitg": "switzerland",
+    "surselva-brigels-la-cuorta": "switzerland",
+    "surselva-vella-triel": "switzerland",
+    "surselva-brigels-naul": "switzerland",
+    "surselva-brigels-lake-loop": "switzerland",
+    "surselva-obersaxen-meierhof-pifal": "switzerland",
+    "surselva-brigels-plaun-da-plaids": "switzerland",
+    "surselva-valendas-alix": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2098,6 +2114,14 @@
     "kufsteinerland-winterspaziergang-um-den-thiersee": "winterspaziergang-um-den-thiersee",
     "seefeld-wanderung-zur-haemmermoosalm": "wanderung-zur-haemmermoosalm",
     "wipptal-zum-obernbergersee": "zum-obernbergersee",
+    "surselva-brigels-survitg": "survitg-history-path-from-brigels-and-back",
+    "surselva-brigels-la-cuorta": "la-cuorta-loop-brigels-waltensburg",
+    "surselva-vella-triel": "vella-triel-loop",
+    "surselva-brigels-naul": "naul-walk-from-brigels-and-back",
+    "surselva-brigels-lake-loop": "brigels-lake-loop",
+    "surselva-obersaxen-meierhof-pifal": "meierhof-miraniga-pifal-loop",
+    "surselva-brigels-plaun-da-plaids": "plaun-da-plaids-from-brigels-and-back",
+    "surselva-valendas-alix": "alix-puzzle-trail-valendas",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2761,6 +2785,14 @@
     "winterspaziergang-um-den-thiersee": "kufsteinerland-winterspaziergang-um-den-thiersee",
     "wanderung-zur-haemmermoosalm": "seefeld-wanderung-zur-haemmermoosalm",
     "zum-obernbergersee": "wipptal-zum-obernbergersee",
+    "survitg-history-path-from-brigels-and-back": "surselva-brigels-survitg",
+    "la-cuorta-loop-brigels-waltensburg": "surselva-brigels-la-cuorta",
+    "vella-triel-loop": "surselva-vella-triel",
+    "naul-walk-from-brigels-and-back": "surselva-brigels-naul",
+    "brigels-lake-loop": "surselva-brigels-lake-loop",
+    "meierhof-miraniga-pifal-loop": "surselva-obersaxen-meierhof-pifal",
+    "plaun-da-plaids-from-brigels-and-back": "surselva-brigels-plaun-da-plaids",
+    "alix-puzzle-trail-valendas": "surselva-valendas-alix",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

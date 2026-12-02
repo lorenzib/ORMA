@@ -408,8 +408,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 661 and 659 with the first North Tyrol walks: around the
     // Thiersee (Kufsteinerland), to the Obernberger See (Wipptal) and to
     // the Hämmermoosalm (Region Seefeld).
-    expect(catalogue).toHaveLength(661);
-    expect(currentSiteTrails(catalogue)).toHaveLength(659);
+    // Then 669 and 667 with the first eight Surselva walks: the Survitg
+    // path, La Cuorta, Vella–Triel, Naul, the Brigels lake, Obersaxen,
+    // Plaun da Plaids and Valendas.
+    expect(catalogue).toHaveLength(669);
+    expect(currentSiteTrails(catalogue)).toHaveLength(667);
   });
 
   test('requires the artwork the public trail page needs',()=>{

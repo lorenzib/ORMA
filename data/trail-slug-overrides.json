@@ -2678,6 +2678,46 @@
       "name": "To the Hämmermoosalm",
       "slug": "wanderung-zur-haemmermoosalm",
       "gloss": "a broad forest track from the Salzbach car park in the Gaistal up to the Hämmermoosalm hut, and back the same way"
+    },
+    "surselva-brigels-survitg": {
+      "name": "Survitg history path from Brigels",
+      "slug": "survitg-history-path-from-brigels-and-back",
+      "gloss": "a gentle walk on farm tracks from the chapel of Sogn Giacun above Brigels by Artugl and Sur Acla to the mouth of the Val Frisal at Alp da Stiarls, round by Rumasal and down the Via Alp Quader to the top of the village, and back the same way"
+    },
+    "surselva-brigels-la-cuorta": {
+      "name": "La Cuorta loop from Brigels to Waltensburg",
+      "slug": "la-cuorta-loop-brigels-waltensburg",
+      "gloss": "a short loop from Brigels down along the Flem through the Schetga woods to the Flem bridge and the hamlet of Curtginet below Waltensburg, and back up by Migliè"
+    },
+    "surselva-vella-triel": {
+      "name": "Vella to Triel loop",
+      "slug": "vella-triel-loop",
+      "gloss": "a loop from Vella in Val Lumnezia up through the Uaul Quader woods and an alpine meadow with marmots to the Triel middle station, and back down by the Treis aclas huts, the Maiensäss and Trutg"
+    },
+    "surselva-brigels-naul": {
+      "name": "Naul walk from Brigels",
+      "slug": "naul-walk-from-brigels-and-back",
+      "gloss": "a very short, flat walk from the chapel of Sogn Giacun above Brigels past a donkey and sheep paddock into the Naul woods to two benches, and back the same way"
+    },
+    "surselva-brigels-lake-loop": {
+      "name": "Brigels lake loop",
+      "slug": "brigels-lake-loop",
+      "gloss": "a short family loop from the post office square in Brigels past the Stretga playground, minigolf and dog park to the Brigels lake, and back into the village"
+    },
+    "surselva-obersaxen-meierhof-pifal": {
+      "name": "Meierhof, Miraniga and Pifal loop",
+      "slug": "meierhof-miraniga-pifal-loop",
+      "gloss": "a family loop from Meierhof, the main village of Obersaxen, up to Miraniga, the highest point, down through the scattered hamlets to Affeier, and back through the Pifal woods with their playground and fire place"
+    },
+    "surselva-brigels-plaun-da-plaids": {
+      "name": "Plaun da Plaids from Brigels",
+      "slug": "plaun-da-plaids-from-brigels-and-back",
+      "gloss": "a family walk from the Brigels valley station up through the village past the chapel of Sogn Giacun and Artugl on farm tracks to the high meadow and fire place of Plaun da Plaids, and back the same way"
+    },
+    "surselva-valendas-alix": {
+      "name": "Alix puzzle trail at Valendas",
+      "slug": "alix-puzzle-trail-valendas",
+      "gloss": "a short puzzle trail from the great wooden fountain of Valendas through a warm pine wood to the Alix viewing platform over the Rhine gorge, round the Altaun hill and back into the village"
     }
   }
 }

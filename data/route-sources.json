@@ -4993,6 +4993,70 @@
       "quote": "Leicht · Strecke 4 km · Dauer 1:30 h · Aufstieg 180 hm · Abstieg 180 hm · “Leichte Wanderung ab Leutasch zur gemütlichen Hämmermoosalm (1.417 m) über einen breiten, allmählich ansteigenden Weg, ideal für Familien.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-01T23:30:00.000Z"
+    },
+    "surselva-brigels-survitg": {
+      "url": "https://www.outdooractive.com/it/r/23437893",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Percorso storico - Brigels Survitg (adatto ai passeggini)",
+      "quote": "Distanza 5,6 km · Durata 1:35 h · Salita 176 m · Discesa 199 m · T1, Facile · “Inizi l’escursione alla Cappella San Giacomo/S. Giacun. Il percorso prosegue da Artugl verso Sur Acla”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-brigels-la-cuorta": {
+      "url": "https://www.outdooractive.com/it/r/23438351",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "La Cuorta",
+      "quote": "Distanza 6,3 km · Durata 2:15 h · Salita 207 m · Discesa 187 m · T1, Facile · “Il percorso prosegue in parte lungo il torrente Flem fino a Schetgas, passando sul ponte di Flem Bach”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-vella-triel": {
+      "url": "https://www.outdooractive.com/it/r/25437589",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Escursione circolare Vella - Triel - Vella",
+      "quote": "Distanza 6 km · Durata 2:10 h · Salita 368 m · Discesa 368 m · T2, Media · “Facile escursione circolare fino alla stazione intermedia di Triel e ritorno”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-brigels-naul": {
+      "url": "https://www.outdooractive.com/it/r/39097748",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Passeggiata Naul (adatta per passeggini)",
+      "quote": "Distanza 1,6 km · Durata 0:30 h · Salita 34 m · Discesa 37 m · T1, Facile · “Dopo il recinto, seguite il sentiero a destra nel bosco”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-brigels-lake-loop": {
+      "url": "https://www.outdooractive.com/it/r/39428570",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Lago Brigelser (adatto a passeggini)",
+      "quote": "Distanza 2,7 km · Durata 0:45 h · Salita 47 m · Discesa 47 m · T1, Facile · “Il sentiero escursionistico prosegue poi passando accanto al pittoresco lago Brigelser tornando verso Brigels”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-obersaxen-meierhof-pifal": {
+      "url": "https://www.outdooractive.com/it/r/46931130",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Percorso ad anello Meierhof - Miraniga - Pifal - Meierhof",
+      "quote": "Distanza 5,9 km · Durata 1:45 h · Salita 202 m · Discesa 202 m · T1, Facile · “Questo vario percorso ad anello passa accanto al Rufalipark”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-brigels-plaun-da-plaids": {
+      "url": "https://www.outdooractive.com/it/r/50150322",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Plaun da Plaids (adatto a passeggini)",
+      "quote": "Distanza 4,3 km · Durata 1:25 h · Salita 288 m · Discesa 0 m · T1, Facile · “Una piacevole escursione di famiglia verso il Plaun da Plaids con zona fuoco. Il ritorno avviene sullo stesso percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "surselva-valendas-alix": {
+      "url": "https://www.outdooractive.com/it/r/800105416",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Percorso enigmi Alix",
+      "quote": "Distanza 1,8 km · Durata 0:40 h · Salita 46 m · Discesa 46 m · Facile · “si prosegue lungo un prato fino alla piattaforma panoramica «Alix» con una vista magnifica sulla gola del Reno”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T18:00:00.000Z"
     }
   }
 }
