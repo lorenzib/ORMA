@@ -441,10 +441,15 @@ describe('the existing-site verification boundary',()=>{
     // Then 702 and 700 with four north-shore Lake Garda walks: Monte Brione
     // above Riva, the Ledro Trek Low, Punta Larici and San Giovanni above
     // Biacesa.
-    // Then 704 and 702 with two Trentino walks: the Val di Fumo from Malga
+    // Then 703 and 701 with one walk from the Monferrato Astigiano: the
+    // Rocchetta Tanaro natural park loop (Visit LMR).
+    // Then 705 and 703 with two winter walks from the lakes of northern
+    // Piedmont: Mergozzo to Montorfano along the Sentiero Azzurro and the
+    // Anello Azzurro of Ameno (Distretto Turistico dei Laghi).
+    // Then 707 and 705 with two Trentino walks: the Val di Fumo from Malga
     // Bissina and the Giro dei Ponti along the Noce.
-    expect(catalogue).toHaveLength(704);
-    expect(currentSiteTrails(catalogue)).toHaveLength(702);
+    expect(catalogue).toHaveLength(707);
+    expect(currentSiteTrails(catalogue)).toHaveLength(705);
   });
 
   test('requires the artwork the public trail page needs',()=>{
