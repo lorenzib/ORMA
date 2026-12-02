@@ -197,7 +197,12 @@ describe('shared navigation hardening', () => {
     const links = isolated.document.querySelector('.topnav .links');
     expect(links.querySelector('.nav-explore')).toBeNull();
     expect([...links.querySelectorAll(':scope > a')].map(a => a.textContent))
-      .toEqual(['Trails','Collections','Dog safety','My walks']);
+      .toEqual(['Trails','Collections','Dog safety','Saved','My walks']);
+
+    // Record a walk and Draw a route are reachable from the menu, and log
+    // out goes through the one dialog on the Account page.
+    expect([...isolated.document.querySelectorAll('.nav-dogmenu a')].map(a => a.getAttribute('href')))
+      .toEqual(expect.arrayContaining(['walk.html', 'route-planner.html']));
 
     // Saved, Downloaded and Recently viewed are this dog's things, under the
     // dog pill. Saved was built but never appended for a fortnight.
@@ -311,7 +316,7 @@ describe('shared navigation hardening', () => {
     expect(pages.length).toBeGreaterThan(150);
     pages.forEach(file => {
       expect(fs.readFileSync(file, 'utf8')).toMatch(
-        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261201-30|20261201-53)"/
+        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261202-70|20261201-30|20261201-53)"/
       );
     });
   });

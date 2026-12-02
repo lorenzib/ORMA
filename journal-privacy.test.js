@@ -19,7 +19,8 @@ describe('JOURNAL-02 account walk journal contract', () => {
   test('every journal producer and consumer uses an account-namespaced local key', () => {
     expect(journal).toContain("return 'dolopaws-journal-' + uid");
     expect(walkPage).toContain("return 'dolopaws-journal-' + uid");
-    expect(hikeMode).toContain('`dolopaws-journal-${user.uid}`');
+    // An account's own key, or the guest key the journal adopts at log in.
+    expect(hikeMode).toContain('`dolopaws-journal-${user ? user.uid : GUEST_ID}`');
     expect(journal).toContain('localStorage.getItem(key())');
     expect(journal).toContain('localStorage.setItem(key(), JSON.stringify(state.entries))');
   });

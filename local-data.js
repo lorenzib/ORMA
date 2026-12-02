@@ -28,6 +28,8 @@
     'dolopaws-funnel-v1:',
     'dolopaws-parkstart-',
     'dolopaws-journal-',
+    // Drawn-route drafts and what the device remembers of the account's copy.
+    'orma-custom-loops-',
   ]);
 
   function storageKeys(storage){

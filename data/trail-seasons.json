@@ -527,6 +527,18 @@
         "highPoint": 250
       }
     },
+    "ascona-locarno-arcegno-energy-places": {
+      "highPoint": 445,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 445
+      }
+    },
     "ascona-locarno-foroglio-calnegia-foroglio": {
       "highPoint": 1105,
       "recommended": {
@@ -677,6 +689,25 @@
         ],
         "likelihood": "possible",
         "highPoint": 996
+      }
+    },
+    "biacesa-san-giovanni-bivacco-arcioni": {
+      "highPoint": 845,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Garda Trentino, Chiesa di San Giovanni – Bivacco Arcioni (Outdooractive, recommended months: May to November)",
+          "url": "https://www.outdooractive.com/it/r/2807320",
+          "accessedAt": "2026-12-02"
+        }
       }
     },
     "bormio-da-arnoga-al-rifugio-federico": {
@@ -3271,6 +3302,54 @@
         "highPoint": 1099
       }
     },
+    "interlaken-iseltwald-muoschbachweg": {
+      "highPoint": 815,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 815
+      }
+    },
+    "interlaken-iseltwald-panorama": {
+      "highPoint": 916,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 916
+      }
+    },
+    "interlaken-iseltwald-senggflueweg": {
+      "highPoint": 707,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 707
+      }
+    },
+    "interlaken-sigriswil-blueme": {
+      "highPoint": 1372,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1372
+      }
+    },
     "isere-boucle-du-couzon": {
       "highPoint": 1137,
       "snow": {
@@ -3612,6 +3691,30 @@
         "highPoint": 633
       }
     },
+    "laghi-ameno-anello-azzurro": {
+      "highPoint": 536,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 536
+      }
+    },
+    "laghi-mergozzo-montorfano": {
+      "highPoint": 344,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 344
+      }
+    },
     "lago-braies": {
       "highPoint": 1500,
       "recommended": {
@@ -3867,6 +3970,30 @@
         "highPoint": 763
       }
     },
+    "ledro-trek-low-pieve-mezzolago": {
+      "highPoint": 851,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Garda Trentino, Ledro Trek Low short (Outdooractive, recommended months: all year)",
+          "url": "https://www.outdooractive.com/it/r/813081575",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
       "highPoint": 1180,
       "snow": {
@@ -4119,6 +4246,78 @@
         "highPoint": 1258
       }
     },
+    "lugano-carona-san-grato-botanico": {
+      "highPoint": 778,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 778
+      }
+    },
+    "lugano-melide-carona": {
+      "highPoint": 589,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 589
+      }
+    },
+    "lugano-novaggio-sentiero-meraviglie": {
+      "highPoint": 648,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 648
+      }
+    },
+    "lugano-passeggiare-in-capriasca": {
+      "highPoint": 747,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 747
+      }
+    },
+    "lugano-sentiero-olivo": {
+      "highPoint": 403,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 403
+      }
+    },
+    "lugano-vico-morcote-sentiero-sensi": {
+      "highPoint": 599,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 599
+      }
+    },
     "lugnacco-antica-val-di-chy": {
       "highPoint": 714,
       "recommended": {
@@ -4177,6 +4376,21 @@
           "url": "https://www.outdooractive.com/it/r/53073019",
           "accessedAt": "2026-12-02"
         }
+      }
+    },
+    "malga-bissina-val-di-fumo": {
+      "highPoint": 1882,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1882
       }
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
@@ -4513,6 +4727,18 @@
         }
       }
     },
+    "mezzolombardo-giro-dei-ponti": {
+      "highPoint": 223,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 223
+      }
+    },
     "mezzolombardo-val-del-ri": {
       "highPoint": 984,
       "snow": {
@@ -4523,6 +4749,54 @@
         ],
         "likelihood": "possible",
         "highPoint": 984
+      }
+    },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "highPoint": 442,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 442
+      }
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "highPoint": 658,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 658
+      }
+    },
+    "monferrato-rocchetta-tanaro-parco": {
+      "highPoint": 219,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 219
+      }
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "highPoint": 300,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 300
       }
     },
     "monterovere-rio-torto": {
@@ -7527,6 +7801,27 @@
         }
       }
     },
+    "pregasina-punta-larici": {
+      "highPoint": 860,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Garda Trentino, Punta Larici (Outdooractive, recommended months: March to November)",
+          "url": "https://www.outdooractive.com/it/r/28287877",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "primiero-anello-di-valpiana": {
       "highPoint": 1236,
       "recommended": {
@@ -7937,6 +8232,42 @@
         ],
         "likelihood": "occasional",
         "highPoint": 298
+      }
+    },
+    "riva-monte-brione-forti": {
+      "highPoint": 306,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Garda Trentino, I Forti del Monte Brione (Outdooractive, recommended months: all year)",
+          "url": "https://www.outdooractive.com/it/r/1522644",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
+    "roero-sentiero-del-gioco": {
+      "highPoint": 387,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 387
       }
     },
     "rovereto-camminando-nella-pace": {

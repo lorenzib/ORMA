@@ -581,6 +581,23 @@
       }
     },
     {
+      "id": "ascona-locarno-arcegno-energy-places",
+      "approvedReviewId": "commons-ascona-locarno-arcegno-energy-places-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ascona-locarno-arcegno-polish-road.jpg",
+        "heroImage": "images/trails/ascona-locarno-arcegno-polish-road.jpg",
+        "imageAlt": "A white eagle on a red shield painted on a grey granite rock face beside a road, with a bronze plaque, ferns and moss below",
+        "imageCredit": "The Polish eagle painted on the rock beside the Strada dei Polacchi",
+        "imageCreditText": "The Polish eagle painted on the rock beside the Strada dei Polacchi by NAC",
+        "imageCreator": "NAC",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Losone_Strada_dei_Polacchi_110615_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "ascona-locarno-foroglio-calnegia-foroglio",
       "approvedReviewId": "commons-ascona-locarno-foroglio-calnegia-foroglio-on-route",
       "approvedAt": "2026-11-28T20:00:00.000Z",
@@ -781,6 +798,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ey-Br%C3%BCcke_%C3%BCber_die_Simme,_Zweisimmen_BE_20220604-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "biacesa-san-giovanni-bivacco-arcioni",
+      "approvedReviewId": "commons-biacesa-san-giovanni-bivacco-arcioni-on-route",
+      "approvedAt": "2026-12-02T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ledro-biacesa-san-giovanni-arcioni.jpg",
+        "heroImage": "images/trails/ledro-biacesa-san-giovanni-arcioni.jpg",
+        "imageAlt": "A small stone chapel with a brown metal roof and a square bell tower stands on a grassy rise beside a gravel path, with a jagged grey limestone ridge and wooded slopes behind under a blue sky with white clouds",
+        "imageCredit": "The chapel of San Giovanni above Biacesa, at the top of the walk",
+        "imageCreditText": "The chapel of San Giovanni above Biacesa, at the top of the walk by Naioli",
+        "imageCreator": "Naioli",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ledro,_San_Giovanni_Battista,_retro_e_monti.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -3369,6 +3403,74 @@
       }
     },
     {
+      "id": "interlaken-iseltwald-muoschbachweg",
+      "approvedReviewId": "commons-interlaken-iseltwald-muoschbachweg-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/interlaken-iseltwald-lake-brienz.jpg",
+        "heroImage": "images/trails/interlaken-iseltwald-lake-brienz.jpg",
+        "imageAlt": "A calm turquoise lake reflecting the far shore, where autumn woods in rust and green climb to pale limestone cliffs under a grey sky",
+        "imageCredit": "Lake Brienz from the shore at Iseltwald",
+        "imageCreditText": "Lake Brienz from the shore at Iseltwald by Patrick Nouhailler",
+        "imageCreator": "Patrick Nouhailler",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Iseltwald_-_panoramio_-_Patrick_Nouhailler's%E2%80%A6_(28).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "interlaken-iseltwald-panorama",
+      "approvedReviewId": "commons-interlaken-iseltwald-panorama-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/interlaken-iseltwald-seeburg.jpg",
+        "heroImage": "images/trails/interlaken-iseltwald-seeburg.jpg",
+        "imageAlt": "Wooden chalets on a green slope above a small turreted castle on a wooded point of a turquoise lake, a steep wooded mountainside behind",
+        "imageCredit": "Schloss Seeburg on Lake Brienz, from the shore lane in Iseltwald",
+        "imageCreditText": "Schloss Seeburg on Lake Brienz, from the shore lane in Iseltwald by qwesy qwesy",
+        "imageCreator": "qwesy qwesy",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Seeburg_in_Iseltwald_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "interlaken-iseltwald-senggflueweg",
+      "approvedReviewId": "commons-interlaken-iseltwald-senggflueweg-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/interlaken-iseltwald-village.jpg",
+        "heroImage": "images/trails/interlaken-iseltwald-village.jpg",
+        "imageAlt": "Wooden chalets with balconies along a lane in Iseltwald, a chalet roof and a meadow below, and autumn woods rising on the steep slope behind",
+        "imageCredit": "Wooden chalets in Iseltwald, on the way up to the woods",
+        "imageCreditText": "Wooden chalets in Iseltwald, on the way up to the woods by Patrick Nouhailler",
+        "imageCreator": "Patrick Nouhailler",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Iseltwald_-_panoramio_-_Patrick_Nouhailler's%E2%80%A6_(20).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "interlaken-sigriswil-blueme",
+      "approvedReviewId": "commons-interlaken-sigriswil-blueme-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/interlaken-sigriswil-panorama-bridge.jpg",
+        "heroImage": "images/trails/interlaken-sigriswil-panorama-bridge.jpg",
+        "imageAlt": "A long steel suspension bridge with a mesh deck spanning a wooded gorge, autumn trees below and farmhouses on the green slope beyond",
+        "imageCredit": "The Panoramabrücke over the Gummischlucht at Sigriswil",
+        "imageCreditText": "The Panoramabrücke over the Gummischlucht at Sigriswil by Theo Lauber",
+        "imageCreator": "Theo Lauber",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%A4ngebr%C3%BCcke_Panoramarundweg_Thunersee_2012_-_panoramio_(8).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "iseo-colmi",
       "approvedReviewId": "mapillary-iseo-colmi-on-route",
       "approvedAt": "2026-11-19T12:00:00.000Z",
@@ -3811,6 +3913,40 @@
       }
     },
     {
+      "id": "laghi-ameno-anello-azzurro",
+      "approvedReviewId": "commons-laghi-ameno-anello-azzurro-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/laghi-ameno-anello-azzurro.jpg",
+        "heroImage": "images/trails/laghi-ameno-anello-azzurro.jpg",
+        "imageAlt": "The weathered stone façade of a small baroque church with an arched portico, seen from the lane below a grassy bank, with trees and a fir under a pale blue sky",
+        "imageCredit": "The church of San Gottardo in the hamlet of Pisogno, halfway round the loop",
+        "imageCreditText": "The church of San Gottardo in the hamlet of Pisogno, halfway round the loop by Francoerbi",
+        "imageCreator": "Francoerbi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pisogno_Chiesa_di_San_Gottardo.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "laghi-mergozzo-montorfano",
+      "approvedReviewId": "mapillary-laghi-mergozzo-montorfano-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/laghi-mergozzo-montorfano.jpg",
+        "heroImage": "images/trails/laghi-mergozzo-montorfano.jpg",
+        "imageAlt": "A wide cobbled lakeside promenade with lamp posts and an orange villa, people strolling in the distance and green wooded mountains behind under a grey summer sky",
+        "imageCredit": "The lakefront of Mergozzo where the walk starts, below the wooded slopes of the mountains",
+        "imageCreditText": "The lakefront of Mergozzo where the walk starts, below the wooded slopes of the mountains by mapeadora",
+        "imageCreator": "mapeadora",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=137757738328216",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lago-carezza",
       "approvedAt": "2026-10-19T14:27:29.317Z",
       "fields": {
@@ -4112,6 +4248,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ledro_Land_Art_1.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "ledro-trek-low-pieve-mezzolago",
+      "approvedReviewId": "mapillary-ledro-trek-low-pieve-mezzolago-on-route",
+      "approvedAt": "2026-12-02T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ledro-trek-low-short.jpg",
+        "heroImage": "images/trails/ledro-trek-low-short.jpg",
+        "imageAlt": "A stack of weathered wooden cubes stands on a grassy slope among green bushes, above the deep blue Lago di Ledro and its wooded shores, with forested mountains behind under a clear sky",
+        "imageCredit": "The Games of Cubes land-art viewpoint above Lago di Ledro, on the Ledro Trek Low",
+        "imageCreditText": "The Games of Cubes land-art viewpoint above Lago di Ledro, on the Ledro Trek Low by malle1602",
+        "imageCreator": "malle1602",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=2110451526399815",
         "imageSourceType": "licensed-source"
       }
     },
@@ -4541,6 +4694,108 @@
       }
     },
     {
+      "id": "lugano-carona-san-grato-botanico",
+      "approvedReviewId": "mapillary-lugano-carona-san-grato-botanico-on-route",
+      "approvedAt": "2026-12-03T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-carona-san-grato-park.jpg",
+        "heroImage": "images/trails/lugano-carona-san-grato-park.jpg",
+        "imageAlt": "Dark conifers and rounded rhododendron bushes beside stone steps on a hilltop park under a clear blue sky, with hazy mountains on the horizon",
+        "imageCredit": "Conifers and rhododendrons in the San Grato park, with the mountains beyond Lake Lugano",
+        "imageCreditText": "Conifers and rhododendrons in the San Grato park, with the mountains beyond Lake Lugano by kaitu",
+        "imageCreator": "kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=149949080416019",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lugano-melide-carona",
+      "approvedReviewId": "mapillary-lugano-melide-carona-on-route",
+      "approvedAt": "2026-12-03T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-melide-carona-path.jpg",
+        "heroImage": "images/trails/lugano-melide-carona-path.jpg",
+        "imageAlt": "An old cobbled path with a stone gutter along one side climbing between dry leaves and green bushes in dappled sunlight",
+        "imageCredit": "The old cobbled path between Melide and Carona",
+        "imageCreditText": "The old cobbled path between Melide and Carona by santon",
+        "imageCreator": "santon",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=824972665526340",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lugano-novaggio-sentiero-meraviglie",
+      "approvedReviewId": "mapillary-lugano-novaggio-sentiero-meraviglie-on-route",
+      "approvedAt": "2026-12-03T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-novaggio-meraviglie-meadow.jpg",
+        "heroImage": "images/trails/lugano-novaggio-meraviglie-meadow.jpg",
+        "imageAlt": "A gravel track beside a green clearing of long grass with a big leafy tree and woods behind",
+        "imageCredit": "A clearing on the Sentiero delle meraviglie in the Magliasina valley",
+        "imageCreditText": "A clearing on the Sentiero delle meraviglie in the Magliasina valley by kaitu",
+        "imageCreator": "kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=815171906097439",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lugano-passeggiare-in-capriasca",
+      "approvedReviewId": "commons-lugano-passeggiare-in-capriasca-on-route",
+      "approvedAt": "2026-12-03T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-capriasca-san-clemente-woods.jpg",
+        "heroImage": "images/trails/lugano-capriasca-san-clemente-woods.jpg",
+        "imageAlt": "Tall straight trunks of beech and chestnut trees in a sunlit wood, the ground covered in brown leaves",
+        "imageCredit": "The woods of San Clemente in the Capriasca",
+        "imageCreditText": "The woods of San Clemente in the Capriasca by marco mini",
+        "imageCreator": "marco mini",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bosco_san_clemente_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lugano-sentiero-olivo",
+      "approvedReviewId": "commons-lugano-sentiero-olivo-on-route",
+      "approvedAt": "2026-12-03T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-gandria-shore.jpg",
+        "heroImage": "images/trails/lugano-gandria-shore.jpg",
+        "imageAlt": "Old houses with terraces and palms rising straight out of turquoise lake water, a wooden jetty below and a pointed wooded mountain across the lake under white clouds",
+        "imageCredit": "Gandria on Lake Lugano, with Monte San Salvatore across the water",
+        "imageCreditText": "Gandria on Lake Lugano, with Monte San Salvatore across the water by JoachimKohler-HB",
+        "imageCreator": "JoachimKohler-HB",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gandria,_Lago_di_Lugano_%26_Monte_San_Salvatore_(Ticino,_2013).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lugano-vico-morcote-sentiero-sensi",
+      "approvedReviewId": "mapillary-lugano-vico-morcote-sentiero-sensi-on-route",
+      "approvedAt": "2026-12-03T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-vico-morcote-sensi-woods.jpg",
+        "heroImage": "images/trails/lugano-vico-morcote-sensi-woods.jpg",
+        "imageAlt": "A small wooden sign on two posts beside a stony path through a light spring wood of young oaks and chestnuts on a slope",
+        "imageCredit": "A station of the Sentiero dei sensi in the woods above Vico Morcote",
+        "imageCreditText": "A station of the Sentiero dei sensi in the woods above Vico Morcote by santon",
+        "imageCreator": "santon",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1069228157394327",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lugnacco-antica-val-di-chy",
       "approvedReviewId": "commons-lugnacco-antica-val-di-chy-on-route",
       "approvedAt": "2026-11-28T22:00:00.000Z",
@@ -4588,6 +4843,23 @@
         "imageLicence": "CC BY 2.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2017-04-10_04-14_Gardasee_067_Malcesine,_Monte_Baldo_(34208134942).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "malga-bissina-val-di-fumo",
+      "approvedReviewId": "commons-malga-bissina-val-di-fumo-on-route",
+      "approvedAt": "2026-12-02T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-2808334.jpg",
+        "heroImage": "images/trails/trentino-2808334.jpg",
+        "imageAlt": "A walker lies in a wide green meadow in a flat valley floor with conifers, below a snowy rock peak and glaciers",
+        "imageCredit": "The Val di Fumo meadows below the Carè Alto, beside the path",
+        "imageCreditText": "The Val di Fumo meadows below the Carè Alto, beside the path by NadiaZig",
+        "imageCreator": "NadiaZig",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_di_Fumo._Sullo_sfondo_il_Car%C3%A8_Alto_01.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -4847,6 +5119,23 @@
       }
     },
     {
+      "id": "mezzolombardo-giro-dei-ponti",
+      "approvedReviewId": "commons-mezzolombardo-giro-dei-ponti-on-route",
+      "approvedAt": "2026-12-02T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-806441657.jpg",
+        "heroImage": "images/trails/trentino-806441657.jpg",
+        "imageAlt": "A wide green-grey river flows between grassy embankments, with vineyards, a village and steep limestone cliffs behind",
+        "imageCredit": "The Noce near Mezzolombardo, beside the walk",
+        "imageCreditText": "The Noce near Mezzolombardo, beside the walk by Haneburger",
+        "imageCreator": "Haneburger",
+        "imageLicence": "Public domain",
+        "imageLicenceUrl": "https://commons.wikimedia.org/wiki/File:Fiume_Noce.JPG",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Fiume_Noce.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "mezzolombardo-val-del-ri",
       "approvedReviewId": "commons-mezzolombardo-val-del-ri-on-route",
       "approvedAt": "2026-12-02T14:00:00.000Z",
@@ -4860,6 +5149,74 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mezzolombardo_-_Chiesa_di_San_Pietro_-_2023-09-22_23-15-58_001.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "monferrato-alfiano-natta-colli-pietrosi",
+      "approvedReviewId": "commons-monferrato-alfiano-natta-colli-pietrosi-on-route",
+      "approvedAt": "2026-12-02T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/monferrato-alfiano-natta-colli-pietrosi.jpg",
+        "heroImage": "images/trails/monferrato-alfiano-natta-colli-pietrosi.jpg",
+        "imageAlt": "A blazing red and orange winter sunset sky over the dark jagged line of the Alps, with the pointed peak of Monviso in the middle and dark hills and bare trees in the foreground",
+        "imageCredit": "A winter sunset over Monviso and the Alps, seen from the hills of Alfiano Natta on the walk",
+        "imageCreditText": "A winter sunset over Monviso and the Alps, seen from the hills of Alfiano Natta on the walk by Livio Avalle",
+        "imageCreator": "Livio Avalle",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Tramonto_Monviso.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "monferrato-cassinelle-monte-del-ratto",
+      "approvedReviewId": "commons-monferrato-cassinelle-monte-del-ratto-on-route",
+      "approvedAt": "2026-12-02T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/monferrato-cassinelle-monte-del-ratto.jpg",
+        "heroImage": "images/trails/monferrato-cassinelle-monte-del-ratto.jpg",
+        "imageAlt": "A pale yellow church façade with a small clock tower and a balustrade, lit by low evening sun under a clear blue sky",
+        "imageCredit": "The parish church of San Defendente on the square of Cassinelle, where the walk starts",
+        "imageCreditText": "The parish church of San Defendente on the square of Cassinelle, where the walk starts by Alessio Sbarbaro",
+        "imageCreator": "Alessio Sbarbaro",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Defendente_Cassinelle_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "monferrato-rocchetta-tanaro-parco",
+      "approvedReviewId": "commons-monferrato-rocchetta-tanaro-parco-on-route",
+      "approvedAt": "2026-12-02T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/monferrato-rocchetta-tanaro-parco.jpg",
+        "heroImage": "images/trails/monferrato-rocchetta-tanaro-parco.jpg",
+        "imageAlt": "A sunny grassy clearing with young fruit trees, a wooden fence and a wooden signpost, in front of a thick summer wood and a green hill with a few farmhouses on top",
+        "imageCredit": "The park’s memorial apple orchard near the Casa Parco, with the wooded hills of the Rocchetta Tanaro park behind",
+        "imageCreditText": "The park’s memorial apple orchard near the Casa Parco, with the wooded hills of the Rocchetta Tanaro park behind by Ste.caneva",
+        "imageCreator": "Ste.caneva",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Il_meleto_della_memoria.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "monferrato-treville-balcone-sulle-alpi",
+      "approvedReviewId": "commons-monferrato-treville-balcone-sulle-alpi-on-route",
+      "approvedAt": "2026-12-02T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/monferrato-treville-balcone-sulle-alpi.jpg",
+        "heroImage": "images/trails/monferrato-treville-balcone-sulle-alpi.jpg",
+        "imageAlt": "The tall brick façade of a baroque church under a deep blue sky, with a bare winter tree on a terrace wall beside it and low hills in the distance",
+        "imageCredit": "The church of Sant’Ambrogio in Treville, at the end of the walk, with the terrace over the Monferrato on the left",
+        "imageCreditText": "The church of Sant’Ambrogio in Treville, at the end of the walk, with the terrace over the Monferrato on the left by Andrea Musuruane",
+        "imageCreator": "Andrea Musuruane",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Treville_-_Chiesa_di_Sant'Ambrogio_-_2025-09-29_12-30-32_001.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -8069,6 +8426,23 @@
       }
     },
     {
+      "id": "pregasina-punta-larici",
+      "approvedReviewId": "mapillary-pregasina-punta-larici-on-route",
+      "approvedAt": "2026-12-02T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/riva-pregasina-punta-larici.jpg",
+        "heroImage": "images/trails/riva-pregasina-punta-larici.jpg",
+        "imageAlt": "The yellow and white houses of Pregasina with red roofs cling to a wooded slope under a grey rock face, above the dark blue head of Lake Garda, with Monte Brione and the valley mountains behind under heavy clouds",
+        "imageCredit": "Pregasina and the head of Lake Garda from the start of the walk, with Monte Brione by the shore",
+        "imageCreditText": "Pregasina and the head of Lake Garda from the start of the walk, with Monte Brione by the shore by stephi2205",
+        "imageCreator": "stephi2205",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=108290917984107",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "primiero-anello-di-valpiana",
       "approvedReviewId": "commons-primiero-anello-di-valpiana-on-route",
       "approvedAt": "2026-10-26T21:00:00.000Z",
@@ -8405,6 +8779,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=111605574324348",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "riva-monte-brione-forti",
+      "approvedReviewId": "mapillary-riva-monte-brione-forti-on-route",
+      "approvedAt": "2026-12-02T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/riva-monte-brione-forti.jpg",
+        "heroImage": "images/trails/riva-monte-brione-forti.jpg",
+        "imageAlt": "Olive trees frame a view down over vineyards and red-roofed houses to the head of Lake Garda, between a wooded ridge on the left and tall grey cliffs on the right, under a pale blue sky",
+        "imageCredit": "Olive trees on the way down from Monte Brione, looking over the vineyards of Riva to Lake Garda",
+        "imageCreditText": "Olive trees on the way down from Monte Brione, looking over the vineyards of Riva to Lake Garda by giocomai",
+        "imageCreator": "giocomai",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1516915859304674",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "roero-sentiero-del-gioco",
+      "approvedReviewId": "commons-roero-sentiero-del-gioco-on-route",
+      "approvedAt": "2026-12-02T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/roero-sentiero-del-gioco.jpg",
+        "heroImage": "images/trails/roero-sentiero-del-gioco.jpg",
+        "imageAlt": "Steep wooded hills cut by pale sandstone gullies, a ruined tower on the highest wooded top and snowy Alps faint on the horizon, with tall grass in the foreground",
+        "imageCredit": "The Rocche del Roero seen from Santo Stefano Roero, where the walk starts",
+        "imageCreditText": "The Rocche del Roero seen from Santo Stefano Roero, where the walk starts by Virginia Scarsi",
+        "imageCreator": "Virginia Scarsi",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Le_rocche_di_Santo_Stefano_Roero_(The_Rocche_of_Santo_Stefano_Roero)_-_panoramio_-_Virginia_Scarsi.jpg",
         "imageSourceType": "licensed-source"
       }
     },

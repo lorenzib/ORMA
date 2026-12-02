@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ledro-trek-low-pieve-mezzolago",
+  "distanceKm": 6.7,
+  "ascentM": 226,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 664
+    },
+    {
+      "km": 0.5,
+      "elev": 724
+    },
+    {
+      "km": 1.1,
+      "elev": 798
+    },
+    {
+      "km": 1.5,
+      "elev": 846
+    },
+    {
+      "km": 2.1,
+      "elev": 812
+    },
+    {
+      "km": 2.6,
+      "elev": 851
+    },
+    {
+      "km": 3.1,
+      "elev": 826
+    },
+    {
+      "km": 3.6,
+      "elev": 732
+    },
+    {
+      "km": 4.1,
+      "elev": 680
+    },
+    {
+      "km": 4.6,
+      "elev": 662
+    },
+    {
+      "km": 5.1,
+      "elev": 652
+    },
+    {
+      "km": 5.6,
+      "elev": 693
+    },
+    {
+      "km": 6.2,
+      "elev": 656
+    },
+    {
+      "km": 6.7,
+      "elev": 664
+    }
+  ]
+}

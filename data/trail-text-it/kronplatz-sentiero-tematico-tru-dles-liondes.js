@@ -10,6 +10,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Hotel Aqua Bad Cortina, Strada Fanes, San Vigilio, the board’s start": "Hotel Aqua Bad Cortina, Strada Fanes, San Vigilio, la partenza indicata dalla scheda ufficiale",
   "A wide gravel path running between a green meadow and tall pines in summer sunshine": "Un ampio sentiero sterrato tra un prato verde e alti pini sotto il sole estivo",
   "Mostly shaded: about three fifths runs through pine and larch; the meadows near the start are open.": "Per lo più all'ombra: circa tre quinti si snodano tra pini e larici; i prati vicino alla partenza sono aperti.",
+  "Start at the Hotel Aqua Bad Cortina on Strada Fanes in San Vigilio and follow the themed path Tru dles Liondes, with boards on the legends of the Kingdom of Fanes: out along the Tres la Val valley path, then back on path 25 past the Fanes-Senes-Braies nature park visitor centre to the hotel.": "Partenza dall’Hotel Aqua Bad Cortina in Strada Fanes a San Vigilio: si segue il sentiero tematico Tru dles Liondes, con pannelli sulle leggende del Regno dei Fanes, all’andata lungo il sentiero di fondovalle Tres la Val e al ritorno sul sentiero 25, passando per il centro visite del parco naturale Fanes-Senes-Braies, fino all’hotel.",
   "Drinking fountain": "Fontanella",
   "The legends path near San Vigilio": "Il sentiero delle leggende vicino a San Vigilio"
 });

@@ -112,7 +112,7 @@ describe('pools group the official in-scope tours by publisher', () => {
     const lane = require('../../backoffice/workflows/board-pool-scouting');
     const result = discover.buildPools([tour('3001'), tour('3002')], { localities });
     const row = discover.queueRow(12, result.official[0], '2026-12-02');
-    expect(row).toMatch(/^\| 12 \| APT Val di Fiemme \| dolomites \| \| 2 tours found by pool discovery on 2026-12-02/);
+    expect(row).toMatch(/^\| 12 \| APT Val di Fiemme \| dolomites \| \| 2 new walks found by pool discovery on 2026-12-02/);
     expect(row).toMatch(/\| proposed \(discovery 2026-12-02\) \|$/);
     const queue = lane.parseQueue(`# Scouting queue\n\n| # | Pool | Region | Box | Notes | Status |\n|---|---|---|---|---|---|\n${row}\n`);
     const pools = lane.availablePools(queue);
@@ -205,3 +205,21 @@ describe('publisher pages size the pools', () => {
     expect([rank(item('elsewhere', '555')), rank(item('levico', '1')), rank(item('tarvisio', '2')), rank(item('elsewhere', '3')), rank(item('nowhere', '4'))]).toEqual([0, 1, 2, 3, 3]);
   });
 });
+
+describe('proposed rows give the size and flag pools outside the site', () => {
+  const pool = (nearKm) => ({ publisher: 'Ötztal', region: 'dolomites', sourceId: '7', withinSize: 2,
+    fresh: [{ valley: 'Schnalstal', nearKm }, { valley: 'Schnalstal', nearKm }] });
+
+  test('a pool near the site: size from the publisher page, no flag', () => {
+    const row = discover.queueRow(5, pool(4), '2026-12-02', { 7: { routes: 735 } });
+    expect(row).toMatch(/^\| 5 \| Ötztal \| dolomites \| \| 735 routes on Outdooractive in all sports; 2 new walks/);
+    expect(row).not.toMatch(/owner, in scope/);
+  });
+
+  test('a pool far from every locality says the region is only the nearest', () => {
+    const row = discover.queueRow(5, pool(25), '2026-12-02');
+    expect(row).toMatch(/\| dolomites \(nearest\) \|/);
+    expect(row).toMatch(/median 25 km from the nearest site locality/);
+  });
+});
+

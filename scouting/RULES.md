@@ -12,6 +12,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - Liguria has its region since lorenzib/ORMA#1651 (28 Nov). Add a locality row when a walk reaches a new valley.
   - Riviera walks that start on the coast and climb the coastal hills (Portofino, Palmaria, Cinque Terre and Levanto, Finale, Chiavari, Celle Ligure, Deiva Marina) are in scope (owner, 1 Dec 2026: "Yes, coastal hills too"). All the usual rules apply: check the park and commune dog rules (summer beach bans are not walk bans), and the roads rule in the coastal villages.
   - The Monferrato hills (Sacro Monte di Crea and the like) are in scope like the Piedmont foothills (owner, 1 Dec 2026).
+  - The Langhe and Roero wine hills are in scope like the Monferrato (owner, 2 Dec 2026): official lines and the usual checks; Gran Traversata delle Langhe (GTL) and Bar-to-Bar stages are walked there and back like other multi-day stages.
 - **Sources:** official tourist boards, parks and public bodies only. On Outdooractive, the "Responsible for this content" publisher must be one of these.
   - Private users don't count.
   - Neither do CAI sections, unless the owner adds them. Added so far: CAI Sampierdarena (Genoa) on Outdooractive (owner, 28 Nov 2026).
@@ -31,10 +32,12 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - Quiet asphalt lanes (OSM `unclassified`, `residential`, `service`) are fine for up to half the walk.
 - A walk with 300 m or more on tertiary or bigger roads is held. Crossings are fine.
 - An all-asphalt walk is held.
+- Held under this rule on 2 Dec 2026: Tegna (Locarno), 300 m on a secondary road; Via del Ceneri (Lugano), lanes 51% of the walk.
 
 ## Grade (T2 rule, 18 Nov)
 - OSM `sac_scale=mountain_hiking` (T2) is allowed. The walk gets a caution line giving the T2 length.
 - T3 or harder (`demanding_mountain_hiking` and above) holds the walk. So does a published grade of T3+ or EE.
+- Iron ladders or chains on the route hold the walk like T3 (Valle del Salto, Locarno, 2 Dec 2026).
 
 ## One way (12 and 16 Nov, 1 Dec)
 - A walk the board publishes one way, with no return given, is sealed there and back on the same path:
@@ -45,6 +48,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - **Bus or train back (owner, 1 Dec 2026):** a one-way walk whose page suggests a bus or train back (the usual Swiss “Ritorno: con l’autobus da …” box) is built there and back on the same path, like any one-way walk. The transport line is information only and is never offered as the route. Size, roads, grade and photo are checked on the whole doubled line.
 - Variants, extensions and two-car returns are held. So is a walk that needs a lift to reach its start, or a lift on the route.
 - So is a walk that ends on a main road.
+- A walk whose start can only be reached by boat is held like a lift start (Caprino and Cantine di Gandria on Lake Lugano, 2 Dec 2026).
 
 ## Variant wording
 - Hold the walk if its page offers a variant of the walk itself. Examples: "variante", "a seconda della variante scelta", an optional ending, "consigliato anche il giro ad anello".
@@ -54,6 +58,9 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - Use the board's time.
 - If the board gives no usable time, or the walk is doubled, use an ORMA-measured time and say so on the page.
 - If a page gives two different times, hold the walk.
+- **Missing figures (owner, 2 Dec 2026):** an official walk that publishes its line but not all its figures (the Provincia di Alessandria pages give km and time but no climb) is built with ORMA-measured figures for what is missing (EU-DEM 25 m, DIN 33466), and the page says which figures are measured.
+- **Line-only official walks (owner, 2 Dec 2026):** when an official board publishes a walk's line but no km, climb or time (the first case is the Comune di Malcesine's visitmalcesine.com), the walk may be built with ORMA-measured km, climb and time. The page says the figures are measured.
+- **Trail-running pages (owner, 2 Dec 2026):** a board's trail-running page for a route that is also a walk uses the board's line, km and climb, with an ORMA-measured walking time (the running time is never shown). The page says the time is measured.
 
 ## Photo
 - One photo taken **on the walk**: within about 30 m of the line, in season (no snow on a summer walk), and showing the path or what the walker sees.

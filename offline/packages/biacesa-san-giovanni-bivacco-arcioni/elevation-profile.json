@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "biacesa-san-giovanni-bivacco-arcioni",
+  "distanceKm": 4.6,
+  "ascentM": 553,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 419
+    },
+    {
+      "km": 0.4,
+      "elev": 438
+    },
+    {
+      "km": 0.7,
+      "elev": 518
+    },
+    {
+      "km": 1.1,
+      "elev": 550
+    },
+    {
+      "km": 1.4,
+      "elev": 652
+    },
+    {
+      "km": 1.8,
+      "elev": 722
+    },
+    {
+      "km": 2.1,
+      "elev": 810
+    },
+    {
+      "km": 2.5,
+      "elev": 845
+    },
+    {
+      "km": 2.8,
+      "elev": 736
+    },
+    {
+      "km": 3.2,
+      "elev": 652
+    },
+    {
+      "km": 3.5,
+      "elev": 567
+    },
+    {
+      "km": 3.9,
+      "elev": 518
+    },
+    {
+      "km": 4.2,
+      "elev": 474
+    },
+    {
+      "km": 4.6,
+      "elev": 453
+    }
+  ]
+}
