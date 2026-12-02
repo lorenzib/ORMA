@@ -95,3 +95,28 @@ describe('add-only JSON lists are joined on a merge', () => {
   });
 });
 
+test('the offline package registry is generated, so a merge takes main\'s and the rebuild writes it again', () => {
+  expect(batch.GENERATED).toContain('offline-packages.js');
+  expect(fs.readFileSync(path.join(ROOT, 'scripts', 'build-offline-packages.js'), 'utf8')).toMatch(/writeRegistry\(\)/);
+});
+
+test('a rule book both sides added a line to keeps both lines', () => {
+  const { execFileSync } = require('child_process');
+  const dir = fs.mkdtempSync(path.join(require('os').tmpdir(), 'board-batch-rules-'));
+  const git = (...args) => execFileSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@t', ...args], { cwd: dir, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+  fs.mkdirSync(path.join(dir, 'scouting'));
+  const rules = path.join(dir, 'scouting', 'RULES.md');
+  fs.writeFileSync(rules, '# Rules\n- old rule\n\n## Photo\n');
+  git('init', '-q', '-b', 'main'); git('add', '-A'); git('commit', '-qm', 'base');
+  git('checkout', '-qb', 'batch');
+  fs.writeFileSync(rules, '# Rules\n- old rule\n- batch rule\n\n## Photo\n'); git('commit', '-qam', 'batch');
+  git('checkout', '-q', 'main');
+  fs.writeFileSync(rules, '# Rules\n- old rule\n- main rule\n\n## Photo\n'); git('commit', '-qam', 'main');
+  git('checkout', '-q', 'batch');
+  try { git('merge', '-q', 'main'); } catch { /* the conflict is the point */ }
+  batch.unionTextFile(dir, 'scouting/RULES.md');
+  expect(fs.readFileSync(rules, 'utf8')).toBe('# Rules\n- old rule\n- batch rule\n- main rule\n\n## Photo\n');
+  expect(batch.ADD_ONLY_TEXT).toContain('scouting/RULES.md');
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+

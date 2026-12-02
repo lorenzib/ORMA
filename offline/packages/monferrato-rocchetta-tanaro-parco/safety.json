@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "monferrato-rocchetta-tanaro-parco",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.71,
+    "ascentM": 200,
+    "highestPointM": 219,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 62
+  },
+  "trailhead": {
+    "lat": 44.857106,
+    "lng": 8.317866,
+    "label": "The central car park on the road through the park (Sant’Emiliano car park), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Most of the walk is in the Rocchetta Tanaro natural park, where dogs must be on a lead.",
+    "Not every junction is signed and the signs are sparse, as the board warns: follow the directions and the line on the map.",
+    "Avoid it after rain: some stretches turn into muddy streams, and the steep drop along the Sentiero Natura gets slippery.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rocchetta Tanaro natural park loop": "Anello del Parco naturale di Rocchetta Tanaro",
+    "The central car park on the road through the park (Sant’Emiliano car park), the published start": "Il parcheggio centrale lungo la strada che attraversa il parco (parcheggio di Sant’Emiliano), la partenza indicata",
+    "Most of the walk is in the Rocchetta Tanaro natural park, where dogs must be on a lead.": "Gran parte del percorso è nel Parco naturale di Rocchetta Tanaro, dove i cani vanno tenuti al guinzaglio.",
+    "Not every junction is signed and the signs are sparse, as the board warns: follow the directions and the line on the map.": "Non tutti i bivi sono segnalati e i cartelli sono radi, come avverte l’ente: segui le indicazioni e la traccia sulla mappa.",
+    "Avoid it after rain: some stretches turn into muddy streams, and the steep drop along the Sentiero Natura gets slippery.": "Evitalo dopo la pioggia: alcuni tratti diventano rigagnoli fangosi e la ripida discesa lungo il Sentiero Natura diventa scivolosa."
+  }
+}

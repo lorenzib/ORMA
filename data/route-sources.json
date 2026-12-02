@@ -5289,6 +5289,62 @@
       "quote": "Leicht · Strecke 8,7 km · Dauer 2:45 h · Aufstieg 210 hm · Abstieg 210 hm · “Mittelschwere Rundwanderung ab Scharnitz über den Isarsteig zur Gleirschhöhe (1.074 m), vorbei an der Scharnitzer Alm, mit herrlichen Ausblicken auf das Hinterautal.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T14:00:00.000Z"
+    },
+    "riva-monte-brione-forti": {
+      "url": "https://www.outdooractive.com/it/r/1522644",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "I Forti del Monte Brione",
+      "quote": "Distanza 6,1 km · Durata 3:00 h · Salita 375 m · Discesa 375 m · Difficoltà T1",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T15:00:00.000Z"
+    },
+    "ledro-trek-low-pieve-mezzolago": {
+      "url": "https://www.outdooractive.com/it/r/813081575",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "Ledro Trek Low short",
+      "quote": "Distanza 6,8 km · Durata 2:15 h · Salita 226 m · Discesa 228 m · Difficoltà T2",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T15:00:00.000Z"
+    },
+    "pregasina-punta-larici": {
+      "url": "https://www.outdooractive.com/it/r/28287877",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "Punta Larici",
+      "quote": "Distanza 7 km · Durata 2:45 h · Salita 406 m · Discesa 405 m · Difficoltà T2 · “Rientro dallo stesso percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T15:00:00.000Z"
+    },
+    "biacesa-san-giovanni-bivacco-arcioni": {
+      "url": "https://www.outdooractive.com/it/r/2807320",
+      "publisher": "Garda Trentino (APT Garda Trentino, on Outdooractive)",
+      "name": "Chiesa di San Giovanni – Bivacco Arcioni",
+      "quote": "Distanza 4,7 km · Durata 2:30 h · Salita 553 m · Discesa 551 m · Difficoltà Facile · “Ritorno lungo l’itinerario percorso all’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T15:00:00.000Z"
+    },
+    "monferrato-rocchetta-tanaro-parco": {
+      "url": "https://www.visitlmr.it/it/itinerari/outdoor-e-natura/escursioni-in-famiglia/trekking/parco-naturale-di-rocchetta-tanaro",
+      "publisher": "Ente Turismo Langhe Monferrato Roero (Visit LMR)",
+      "name": "Parco naturale di Rocchetta Tanaro",
+      "quote": "dislivello: +200 metri totali · distanza: 6 km totali · tempo necessario: 2,30 ore totali · tipo di percorso: anello su sterrata, asfalto, sentiero · quota di partenza: 220 metri · quota minima: 140 metri · quando: tutto l’anno, d’inverno in assenza di neve",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
+    },
+    "laghi-mergozzo-montorfano": {
+      "url": "https://www.distrettolaghi.it/it/esperienze/outdoor-natura/trekking/percorso-slow-trek-mergozzo/montorfano",
+      "publisher": "Distretto Turistico dei Laghi, Monti e Valli dell’Ossola",
+      "name": "Percorso Slow Trek – Mergozzo/Montorfano",
+      "quote": "località di partenza: Mergozzo lungolago (200 m) · località di arrivo: Montorfano (335 m) · dislivello: 150 m circa solo andata · distanza: 3 km solo andata · tempo di percorrenza: 1 ora solo andata · periodo consigliato: tutto l’anno · “Il ritorno avviene sulla medesima via dell’andata.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
+    },
+    "laghi-ameno-anello-azzurro": {
+      "url": "https://www.distrettolaghi.it/it/esperienze/outdoor-natura/trekking/percorsi-il-quadrifoglio-di-ameno-anello-azzurro",
+      "publisher": "Distretto Turistico dei Laghi, Monti e Valli dell’Ossola",
+      "name": "Percorsi “Il Quadrifoglio” di Ameno – Anello Azzurro",
+      "quote": "Anello azzurro – nella segnaletica 2 o AA · Ameno – Molino di Mezzo – Pisogno – Cascine Pezzasco – Ameno · 6.2 Km · 2 ore tempo medio percorrenza · 154 m dislivello salita · 538 m altezza massima",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T21:00:00.000Z"
     }
   }
 }

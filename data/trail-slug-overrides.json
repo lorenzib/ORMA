@@ -2863,6 +2863,41 @@
       "name": "Over the Gleirschhöhe from Scharnitz",
       "slug": "rundwanderung-gleirschhoehe",
       "gloss": "a loop from Scharnitz along the young Isar on the Isarsteig, past the Scharnitzer Alm, up to the Gleirschhöhe lookout and back down a forest road"
+    },
+    "riva-monte-brione-forti": {
+      "name": "The forts of Monte Brione above Riva del Garda",
+      "slug": "monte-brione-forts-riva-del-garda",
+      "gloss": "a loop from Porto San Nicolò at Riva del Garda up the ridge of Monte Brione past four Austro-Hungarian forts, with Lake Garda on both sides, and down the Sentiero della Pace and the lanes of Sant’Alessandro through the olive groves"
+    },
+    "ledro-trek-low-pieve-mezzolago": {
+      "name": "The Ledro Trek Low from Pieve to Mezzolago",
+      "slug": "ledro-trek-low-pieve-mezzolago-loop",
+      "gloss": "a loop from Pieve di Ledro up through the Val dei Molini and along the sunny slope above Lago di Ledro on the Ledro Trek Low, past a Games of Cubes land-art viewpoint, down to Mezzolago and back along the lakeshore"
+    },
+    "pregasina-punta-larici": {
+      "name": "Punta Larici above Pregasina",
+      "slug": "punta-larici-pregasina",
+      "gloss": "a there-and-back walk from the church of Pregasina, high above Lake Garda, along the forest road towards Malga Palaer and up SAT path 422B to Punta Larici, a balcony more than 800 m above the water"
+    },
+    "biacesa-san-giovanni-bivacco-arcioni": {
+      "name": "San Giovanni and the Bivacco Arcioni above Biacesa",
+      "slug": "san-giovanni-bivacco-arcioni-biacesa",
+      "gloss": "a steep there-and-back walk from Biacesa in the Valle di Ledro up an old farm road in the Val Vasotina to the little chapel of San Giovanni and the Bivacco Arcioni, a balcony facing Cima Capi"
+    },
+    "monferrato-rocchetta-tanaro-parco": {
+      "name": "Rocchetta Tanaro natural park loop",
+      "slug": "rocchetta-tanaro-natural-park-loop",
+      "gloss": "a loop through the old oak and beech woods of the Rocchetta Tanaro natural park in the Monferrato Astigiano, down the Rio Rabengo ravine, up to the ridge above Sant’Emiliano and back past the park’s two-hundred-year-old monumental beech and its visitor house"
+    },
+    "laghi-mergozzo-montorfano": {
+      "name": "Mergozzo to Montorfano along the Sentiero Azzurro",
+      "slug": "mergozzo-to-montorfano-sentiero-azzurro",
+      "gloss": "from the lakefront of Mergozzo up a stepped mule track and along the Sentiero Azzurro above the clear Lago di Mergozzo, on the flank of the white-granite Montorfano, to the Romanesque church of San Giovanni and the belvedere over Lake Maggiore, and back the same way"
+    },
+    "laghi-ameno-anello-azzurro": {
+      "name": "Ameno Anello Azzurro, the mills of the Agogna",
+      "slug": "ameno-anello-azzurro-mills-of-the-agogna",
+      "gloss": "a loop in the hills above Lake Orta from Ameno, through the neo-Gothic park of Palazzo Tornielli, down to the old mills and farms of the Agogna valley and the hamlet of Pisogno, back past a Roman bridge and the farms of Pezzasco and up the old Santa Caterina mule track"
     }
   }
 }

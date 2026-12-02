@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ledro-trek-low-pieve-mezzolago",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.8,
+    "ascentM": 226,
+    "highestPointM": 851,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 45.8894,
+    "lng": 10.729355,
+    "label": "The Garda Trentino info point in Pieve di Ledro, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8896324,
+      "lng": 10.7283049,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8893825,
+      "lng": 10.7283788,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8899598,
+      "lng": 10.7321522,
+      "label": "Fontana di Pieve",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8888609,
+      "lng": 10.7327078,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8884255,
+      "lng": 10.7327823,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8906039,
+      "lng": 10.7386337,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8862374,
+      "lng": 10.7584958,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8870521,
+      "lng": 10.7593037,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8882073,
+      "lng": 10.7601946,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8849436,
+      "lng": 10.7562406,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8824584,
+      "lng": 10.7527137,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8820656,
+      "lng": 10.7526027,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8816732,
+      "lng": 10.7520529,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8816947,
+      "lng": 10.7509142,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8810428,
+      "lng": 10.7519371,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8810278,
+      "lng": 10.7519444,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8821417,
+      "lng": 10.7494409,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.88503,
+      "lng": 10.7434036,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.885233,
+      "lng": 10.7429826,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.885475,
+      "lng": 10.734747,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8862778,
+      "lng": 10.7322778,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8860679,
+      "lng": 10.730997,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8860751,
+      "lng": 10.7310295,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.3 km of the Ledro Trek Low is mountain path (T2): narrow and stony in places, sure footing needed.",
+    "About 140 m on the SS240 (Via Nuova) at the start and the end in Pieve di Ledro: keep your dog on a short lead there.",
+    "The lakeside promenade and the cycle path along the lake are busy with bikes in summer: keep your dog close.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Ledro Trek Low from Pieve to Mezzolago": "Il Ledro Trek Low da Pieve a Mezzolago",
+    "The Garda Trentino info point in Pieve di Ledro, the published start": "Il punto info di Garda Trentino a Pieve di Ledro, la partenza ufficiale",
+    "About 2.3 km of the Ledro Trek Low is mountain path (T2): narrow and stony in places, sure footing needed.": "Circa 2,3 km del Ledro Trek Low sono sentiero di montagna (T2): stretto e sassoso in alcuni punti, serve passo sicuro.",
+    "About 140 m on the SS240 (Via Nuova) at the start and the end in Pieve di Ledro: keep your dog on a short lead there.": "Circa 140 m sulla SS240 (via Nuova) alla partenza e all’arrivo a Pieve di Ledro: tieni il cane al guinzaglio corto.",
+    "The lakeside promenade and the cycle path along the lake are busy with bikes in summer: keep your dog close.": "La passeggiata lungolago e la ciclabile lungo il lago sono frequentate dalle bici d’estate: tieni il cane vicino."
+  }
+}

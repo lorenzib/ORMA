@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T15:35:03.591Z",
+  "generatedAt": "2026-12-02T17:21:55.030Z",
   "regions": {
     "dolomites": {
-      "trailCount": 410,
-      "trails": "data/regions/dolomites-trails.js?v=ff00054d3bdf",
+      "trailCount": 414,
+      "trails": "data/regions/dolomites-trails.js?v=5ceccb975239",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -415,6 +415,10 @@
         "passo-sommo-forte-sommo-alto": "data/trail-details/passo-sommo-forte-sommo-alto.js?v=1e41e97126a9",
         "val-genova-nardis-lares": "data/trail-details/val-genova-nardis-lares.js?v=d8bc0d5110df",
         "monterovere-rio-torto": "data/trail-details/monterovere-rio-torto.js?v=f5af7856853b",
+        "riva-monte-brione-forti": "data/trail-details/riva-monte-brione-forti.js?v=71c7d586aeae",
+        "ledro-trek-low-pieve-mezzolago": "data/trail-details/ledro-trek-low-pieve-mezzolago.js?v=d35ab4c165da",
+        "biacesa-san-giovanni-bivacco-arcioni": "data/trail-details/biacesa-san-giovanni-bivacco-arcioni.js?v=151e4d2f9d12",
+        "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -626,8 +630,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 44,
-      "trails": "data/regions/piedmont-trails.js?v=3c89e93842c5",
+      "trailCount": 47,
+      "trails": "data/regions/piedmont-trails.js?v=ef1f6d75b06e",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -672,7 +676,10 @@
         "piedmont-tino-aime-losa-meana": "data/trail-details/piedmont-tino-aime-losa-meana.js?v=2a61f9a5c234",
         "valle-po-alpetto-bule-loop": "data/trail-details/valle-po-alpetto-bule-loop.js?v=7eb75165a922",
         "piedmont-tino-aime-gravere-losa-direct": "data/trail-details/piedmont-tino-aime-gravere-losa-direct.js?v=94df014c2446",
-        "piedmont-tino-aime-carboneri-frais": "data/trail-details/piedmont-tino-aime-carboneri-frais.js?v=b72bb40e9e58"
+        "piedmont-tino-aime-carboneri-frais": "data/trail-details/piedmont-tino-aime-carboneri-frais.js?v=b72bb40e9e58",
+        "monferrato-rocchetta-tanaro-parco": "data/trail-details/monferrato-rocchetta-tanaro-parco.js?v=b996bcf15b89",
+        "laghi-mergozzo-montorfano": "data/trail-details/laghi-mergozzo-montorfano.js?v=afb5f8617f52",
+        "laghi-ameno-anello-azzurro": "data/trail-details/laghi-ameno-anello-azzurro.js?v=fb5a8ff70623"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -1221,6 +1228,10 @@
     "passo-sommo-forte-sommo-alto": "dolomites",
     "val-genova-nardis-lares": "dolomites",
     "monterovere-rio-torto": "dolomites",
+    "riva-monte-brione-forti": "dolomites",
+    "ledro-trek-low-pieve-mezzolago": "dolomites",
+    "biacesa-san-giovanni-bivacco-arcioni": "dolomites",
+    "pregasina-punta-larici": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1419,6 +1430,9 @@
     "valle-po-alpetto-bule-loop": "piedmont",
     "piedmont-tino-aime-gravere-losa-direct": "piedmont",
     "piedmont-tino-aime-carboneri-frais": "piedmont",
+    "monferrato-rocchetta-tanaro-parco": "piedmont",
+    "laghi-mergozzo-montorfano": "piedmont",
+    "laghi-ameno-anello-azzurro": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -2209,6 +2223,13 @@
     "alpbachtal-reintalersee-kramsach": "reintalersee-kramsach",
     "seefeld-rundwanderung-um-den-weidachsee": "rundwanderung-um-den-weidachsee",
     "seefeld-rundwanderung-gleirschhoehe": "rundwanderung-gleirschhoehe",
+    "riva-monte-brione-forti": "monte-brione-forts-riva-del-garda",
+    "ledro-trek-low-pieve-mezzolago": "ledro-trek-low-pieve-mezzolago-loop",
+    "biacesa-san-giovanni-bivacco-arcioni": "san-giovanni-bivacco-arcioni-biacesa",
+    "pregasina-punta-larici": "punta-larici-pregasina",
+    "monferrato-rocchetta-tanaro-parco": "rocchetta-tanaro-natural-park-loop",
+    "laghi-mergozzo-montorfano": "mergozzo-to-montorfano-sentiero-azzurro",
+    "laghi-ameno-anello-azzurro": "ameno-anello-azzurro-mills-of-the-agogna",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2909,6 +2930,13 @@
     "reintalersee-kramsach": "alpbachtal-reintalersee-kramsach",
     "rundwanderung-um-den-weidachsee": "seefeld-rundwanderung-um-den-weidachsee",
     "rundwanderung-gleirschhoehe": "seefeld-rundwanderung-gleirschhoehe",
+    "monte-brione-forts-riva-del-garda": "riva-monte-brione-forti",
+    "ledro-trek-low-pieve-mezzolago-loop": "ledro-trek-low-pieve-mezzolago",
+    "san-giovanni-bivacco-arcioni-biacesa": "biacesa-san-giovanni-bivacco-arcioni",
+    "punta-larici-pregasina": "pregasina-punta-larici",
+    "rocchetta-tanaro-natural-park-loop": "monferrato-rocchetta-tanaro-parco",
+    "mergozzo-to-montorfano-sentiero-azzurro": "laghi-mergozzo-montorfano",
+    "ameno-anello-azzurro-mills-of-the-agogna": "laghi-ameno-anello-azzurro",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

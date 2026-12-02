@@ -48,12 +48,17 @@ const GENERATED = [
   'board-trails-data.js', 'osm-trails-data.js', 'osm-trails-savoy-data.js', 'browse-trails.html', 'sitemap.xml',
   'data/regions-manifest.json', 'regions-runtime-manifest.js', 'data/generated/trail-validation-report.json',
   'data/elevation-cache-board.json', 'trail-app.bundle.js', 'trail-routing-coverage.js',
+  // build-offline-packages.js rewrites the whole registry from offline/packages/.
+  'offline-packages.js',
 ];
 const GENERATED_DIRS = ['trails/', 'it/', 'data/regions/', 'data/trail-details/', 'data/trail-text-it/', 'offline/'];
 const HAND = [AUDITS, ROUTE_SOURCES, SLUGS, IMAGES, SEASONS, IT_NAMES, LINES, COUNT_TEST];
 // Hand-kept JSON that batches only add to: two batches that each add an entry
 // at the end of the same list conflict in git though nothing really clashes.
 const ADD_ONLY_JSON = ['data/seal-season-review.json', 'data/lift-seasons.json', 'data/board-decisions.json', 'data/lift-access.json'];
+// Hand-written rule books that batches add owner lines to: on a conflict both
+// sides' lines are kept (git merge-file --union).
+const ADD_ONLY_TEXT = ['scouting/RULES.md'];
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const longDay = iso => { const d = new Date(`${iso.slice(0, 10)}T12:00:00Z`); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
@@ -537,6 +542,22 @@ function unionJson(main, mine) {
   return main;
 }
 
+// A file in conflict, rewritten with both sides' lines (git merge-file --union).
+function unionTextFile(root, f) {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'board-batch-union-'));
+  const stage = (n, name) => {
+    const file = path.join(tmp, name);
+    fs.writeFileSync(file, run(root, 'git', ['show', `:${n}:${f}`], { quiet: true, allowFail: true }).output);
+    return file;
+  };
+  const [base, ours, theirs] = [stage(1, 'base'), stage(2, 'ours'), stage(3, 'theirs')];
+  const merged = spawnSync('git', ['merge-file', '--union', '-p', ours, base, theirs], { encoding: 'utf8',
+    env: { ...process.env, PATH: `/Library/Developer/CommandLineTools/usr/bin:${process.env.PATH}` } }).stdout;
+  fs.rmSync(tmp, { recursive: true, force: true });
+  write(root, f, merged);
+  run(root, 'git', ['add', '--', f], { quiet: true });
+}
+
 // After `git merge origin/main` stops: takes main's side of every generated file
 // and of each hand file in conflict, keeps the batch's own lines, heights and
 // season entries from the branch, and lets the steps write the batch again.
@@ -550,9 +571,11 @@ function resolveMerge(spec, root, log) {
   const conflicted = run(root, 'git', ['diff', '--name-only', '--diff-filter=U'], { quiet: true }).output.split('\n').filter(Boolean);
   const take = new Set([...GENERATED, ...conflicted.filter(f => HAND.includes(f) || GENERATED_DIRS.some(d => f.startsWith(d)))]);
   const union = conflicted.filter(f => ADD_ONLY_JSON.includes(f));
-  const left = conflicted.filter(f => !take.has(f) && !union.includes(f));
+  const unionText = conflicted.filter(f => ADD_ONLY_TEXT.includes(f));
+  const left = conflicted.filter(f => !take.has(f) && !union.includes(f) && !unionText.includes(f));
   if (left.length) throw new Error(`These conflicts are not the batch tool's to settle; resolve them by hand, then rerun:\n  ${left.join('\n  ')}`);
   for (const f of take) run(root, 'git', ['checkout', 'MERGE_HEAD', '--', f], { quiet: true, allowFail: true });
+  for (const f of unionText) unionTextFile(root, f);
   for (const f of union) {
     const main = JSON.parse(run(root, 'git', ['show', `MERGE_HEAD:${f}`], { quiet: true }).output);
     write(root, f, `${JSON.stringify(unionJson(main, JSON.parse(show(f))), null, 2)}\n`);
@@ -565,7 +588,7 @@ function resolveMerge(spec, root, log) {
   const heights = JSON.parse(read(root, 'data/elevation-cache-board.json'));
   for (const k of Object.keys(mineHeights)) if (!(k in heights.points)) heights.points[k] = mineHeights[k];
   write(root, 'data/elevation-cache-board.json', JSON.stringify(heights));
-  log(`[board-batch] merge: took main's side of ${take.size} files${union.length ? `, joined ${union.join(', ')}` : ''}; kept ${mineLines.length} lines of this batch`);
+  log(`[board-batch] merge: took main's side of ${take.size} files${[...union, ...unionText].length ? `, joined ${[...union, ...unionText].join(', ')}` : ''}; kept ${mineLines.length} lines of this batch`);
   const keep = {};
   for (const id of ids) if (mineSeasons[id]) keep[id] = mineSeasons[id];
   return { keep };
@@ -617,4 +640,4 @@ if (require.main === module) {
   main().then(code => { process.exitCode = code; }).catch(error => { console.error(`[board-batch] ${error.message}`); process.exitCode = 1; });
 }
 
-module.exports = { unionJson, ADD_ONLY_JSON, combineSpecs, TRAIN_STEPS, keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };
+module.exports = { GENERATED, ADD_ONLY_TEXT, unionJson, unionTextFile, ADD_ONLY_JSON, combineSpecs, TRAIN_STEPS, keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };
