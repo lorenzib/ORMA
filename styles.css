@@ -498,6 +498,7 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
 /* On inner pages the page name replaces the brand tagline — never both. */
 .topnav:has(.topnav-page) .brand::after{content:none;}
 .mobile-nav-toggle{display:none;}
+.topnav .links .nav-phone-only{display:none;}
 /* Tablet: guest labels + language pill outgrow one row well before the
    700px hamburger kicks in — tighten and allow a graceful wrap. */
 @media (max-width:1150px) and (min-width:701px){
@@ -1089,6 +1090,7 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
     font-size:15px;
   }
   .topnav.mobile-nav-open .links{display:flex;}
+  .topnav .links .nav-phone-only{display:flex;}
   .topnav .links a{min-height:44px;padding:10px 12px;border-radius:10px;}
   .topnav .links a:hover,.topnav .links a.active{background:rgba(255,255,255,.09);}
   .topnav .links .account-btn{width:100%;min-height:44px;margin:4px 0 0;text-align:center;justify-content:center;}
