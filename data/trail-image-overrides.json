@@ -581,6 +581,23 @@
       }
     },
     {
+      "id": "ascona-locarno-arcegno-energy-places",
+      "approvedReviewId": "commons-ascona-locarno-arcegno-energy-places-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ascona-locarno-arcegno-polish-road.jpg",
+        "heroImage": "images/trails/ascona-locarno-arcegno-polish-road.jpg",
+        "imageAlt": "A white eagle on a red shield painted on a grey granite rock face beside a road, with a bronze plaque, ferns and moss below",
+        "imageCredit": "The Polish eagle painted on the rock beside the Strada dei Polacchi",
+        "imageCreditText": "The Polish eagle painted on the rock beside the Strada dei Polacchi by NAC",
+        "imageCreator": "NAC",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Losone_Strada_dei_Polacchi_110615_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "ascona-locarno-foroglio-calnegia-foroglio",
       "approvedReviewId": "commons-ascona-locarno-foroglio-calnegia-foroglio-on-route",
       "approvedAt": "2026-11-28T20:00:00.000Z",
@@ -3386,6 +3403,74 @@
       }
     },
     {
+      "id": "interlaken-iseltwald-muoschbachweg",
+      "approvedReviewId": "commons-interlaken-iseltwald-muoschbachweg-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/interlaken-iseltwald-lake-brienz.jpg",
+        "heroImage": "images/trails/interlaken-iseltwald-lake-brienz.jpg",
+        "imageAlt": "A calm turquoise lake reflecting the far shore, where autumn woods in rust and green climb to pale limestone cliffs under a grey sky",
+        "imageCredit": "Lake Brienz from the shore at Iseltwald",
+        "imageCreditText": "Lake Brienz from the shore at Iseltwald by Patrick Nouhailler",
+        "imageCreator": "Patrick Nouhailler",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Iseltwald_-_panoramio_-_Patrick_Nouhailler's%E2%80%A6_(28).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "interlaken-iseltwald-panorama",
+      "approvedReviewId": "commons-interlaken-iseltwald-panorama-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/interlaken-iseltwald-seeburg.jpg",
+        "heroImage": "images/trails/interlaken-iseltwald-seeburg.jpg",
+        "imageAlt": "Wooden chalets on a green slope above a small turreted castle on a wooded point of a turquoise lake, a steep wooded mountainside behind",
+        "imageCredit": "Schloss Seeburg on Lake Brienz, from the shore lane in Iseltwald",
+        "imageCreditText": "Schloss Seeburg on Lake Brienz, from the shore lane in Iseltwald by qwesy qwesy",
+        "imageCreator": "qwesy qwesy",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Seeburg_in_Iseltwald_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "interlaken-iseltwald-senggflueweg",
+      "approvedReviewId": "commons-interlaken-iseltwald-senggflueweg-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/interlaken-iseltwald-village.jpg",
+        "heroImage": "images/trails/interlaken-iseltwald-village.jpg",
+        "imageAlt": "Wooden chalets with balconies along a lane in Iseltwald, a chalet roof and a meadow below, and autumn woods rising on the steep slope behind",
+        "imageCredit": "Wooden chalets in Iseltwald, on the way up to the woods",
+        "imageCreditText": "Wooden chalets in Iseltwald, on the way up to the woods by Patrick Nouhailler",
+        "imageCreator": "Patrick Nouhailler",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Iseltwald_-_panoramio_-_Patrick_Nouhailler's%E2%80%A6_(20).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "interlaken-sigriswil-blueme",
+      "approvedReviewId": "commons-interlaken-sigriswil-blueme-on-route",
+      "approvedAt": "2026-12-02T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/interlaken-sigriswil-panorama-bridge.jpg",
+        "heroImage": "images/trails/interlaken-sigriswil-panorama-bridge.jpg",
+        "imageAlt": "A long steel suspension bridge with a mesh deck spanning a wooded gorge, autumn trees below and farmhouses on the green slope beyond",
+        "imageCredit": "The Panoramabrücke over the Gummischlucht at Sigriswil",
+        "imageCreditText": "The Panoramabrücke over the Gummischlucht at Sigriswil by Theo Lauber",
+        "imageCreator": "Theo Lauber",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%A4ngebr%C3%BCcke_Panoramarundweg_Thunersee_2012_-_panoramio_(8).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "iseo-colmi",
       "approvedReviewId": "mapillary-iseo-colmi-on-route",
       "approvedAt": "2026-11-19T12:00:00.000Z",
@@ -4660,6 +4745,23 @@
       }
     },
     {
+      "id": "malga-bissina-val-di-fumo",
+      "approvedReviewId": "commons-malga-bissina-val-di-fumo-on-route",
+      "approvedAt": "2026-12-02T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-2808334.jpg",
+        "heroImage": "images/trails/trentino-2808334.jpg",
+        "imageAlt": "A walker lies in a wide green meadow in a flat valley floor with conifers, below a snowy rock peak and glaciers",
+        "imageCredit": "The Val di Fumo meadows below the Carè Alto, beside the path",
+        "imageCreditText": "The Val di Fumo meadows below the Carè Alto, beside the path by NadiaZig",
+        "imageCreator": "NadiaZig",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_di_Fumo._Sullo_sfondo_il_Car%C3%A8_Alto_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof",
       "approvedReviewId": "commons-meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",
@@ -4915,6 +5017,23 @@
       }
     },
     {
+      "id": "mezzolombardo-giro-dei-ponti",
+      "approvedReviewId": "commons-mezzolombardo-giro-dei-ponti-on-route",
+      "approvedAt": "2026-12-02T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-806441657.jpg",
+        "heroImage": "images/trails/trentino-806441657.jpg",
+        "imageAlt": "A wide green-grey river flows between grassy embankments, with vineyards, a village and steep limestone cliffs behind",
+        "imageCredit": "The Noce near Mezzolombardo, beside the walk",
+        "imageCreditText": "The Noce near Mezzolombardo, beside the walk by Haneburger",
+        "imageCreator": "Haneburger",
+        "imageLicence": "Public domain",
+        "imageLicenceUrl": "https://commons.wikimedia.org/wiki/File:Fiume_Noce.JPG",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Fiume_Noce.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "mezzolombardo-val-del-ri",
       "approvedReviewId": "commons-mezzolombardo-val-del-ri-on-route",
       "approvedAt": "2026-12-02T14:00:00.000Z",
@@ -4932,6 +5051,40 @@
       }
     },
     {
+      "id": "monferrato-alfiano-natta-colli-pietrosi",
+      "approvedReviewId": "commons-monferrato-alfiano-natta-colli-pietrosi-on-route",
+      "approvedAt": "2026-12-02T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/monferrato-alfiano-natta-colli-pietrosi.jpg",
+        "heroImage": "images/trails/monferrato-alfiano-natta-colli-pietrosi.jpg",
+        "imageAlt": "A blazing red and orange winter sunset sky over the dark jagged line of the Alps, with the pointed peak of Monviso in the middle and dark hills and bare trees in the foreground",
+        "imageCredit": "A winter sunset over Monviso and the Alps, seen from the hills of Alfiano Natta on the walk",
+        "imageCreditText": "A winter sunset over Monviso and the Alps, seen from the hills of Alfiano Natta on the walk by Livio Avalle",
+        "imageCreator": "Livio Avalle",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Tramonto_Monviso.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "monferrato-cassinelle-monte-del-ratto",
+      "approvedReviewId": "commons-monferrato-cassinelle-monte-del-ratto-on-route",
+      "approvedAt": "2026-12-02T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/monferrato-cassinelle-monte-del-ratto.jpg",
+        "heroImage": "images/trails/monferrato-cassinelle-monte-del-ratto.jpg",
+        "imageAlt": "A pale yellow church façade with a small clock tower and a balustrade, lit by low evening sun under a clear blue sky",
+        "imageCredit": "The parish church of San Defendente on the square of Cassinelle, where the walk starts",
+        "imageCreditText": "The parish church of San Defendente on the square of Cassinelle, where the walk starts by Alessio Sbarbaro",
+        "imageCreator": "Alessio Sbarbaro",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Defendente_Cassinelle_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "monferrato-rocchetta-tanaro-parco",
       "approvedReviewId": "commons-monferrato-rocchetta-tanaro-parco-on-route",
       "approvedAt": "2026-12-02T20:00:00.000Z",
@@ -4945,6 +5098,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Il_meleto_della_memoria.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "monferrato-treville-balcone-sulle-alpi",
+      "approvedReviewId": "commons-monferrato-treville-balcone-sulle-alpi-on-route",
+      "approvedAt": "2026-12-02T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/monferrato-treville-balcone-sulle-alpi.jpg",
+        "heroImage": "images/trails/monferrato-treville-balcone-sulle-alpi.jpg",
+        "imageAlt": "The tall brick façade of a baroque church under a deep blue sky, with a bare winter tree on a terrace wall beside it and low hills in the distance",
+        "imageCredit": "The church of Sant’Ambrogio in Treville, at the end of the walk, with the terrace over the Monferrato on the left",
+        "imageCreditText": "The church of Sant’Ambrogio in Treville, at the end of the walk, with the terrace over the Monferrato on the left by Andrea Musuruane",
+        "imageCreator": "Andrea Musuruane",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Treville_-_Chiesa_di_Sant'Ambrogio_-_2025-09-29_12-30-32_001.jpg",
         "imageSourceType": "licensed-source"
       }
     },

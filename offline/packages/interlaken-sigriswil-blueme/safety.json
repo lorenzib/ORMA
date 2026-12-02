@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "interlaken-sigriswil-blueme",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.8,
+    "ascentM": 635,
+    "highestPointM": 1372,
+    "expectedDuration": "5 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 44
+  },
+  "trailhead": {
+    "lat": 46.71778,
+    "lng": 7.709083,
+    "label": "The Raft car park in Sigriswil, by the Panoramabrücke, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Panoramabrücke has a see-through metal deck high over the gorge: some dogs balk at it, so give yours time and keep it on a short lead.",
+    "Cows graze the Aeschlenallmend and the Tschingelallmi in summer: lead short near the herd, go round it, and let go of the lead if the cows come at you.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Blueme lookout tower from Sigriswil": "Alla torre panoramica Blueme da Sigriswil",
+    "The Raft car park in Sigriswil, by the Panoramabrücke, the published start": "Il parcheggio Raft a Sigriswil, accanto al Panoramabrücke, la partenza ufficiale",
+    "The Panoramabrücke has a see-through metal deck high over the gorge: some dogs balk at it, so give yours time and keep it on a short lead.": "Il Panoramabrücke ha un piano in rete metallica trasparente alto sulla gola: alcuni cani esitano, quindi dai tempo al tuo e tienilo al guinzaglio corto.",
+    "Cows graze the Aeschlenallmend and the Tschingelallmi in summer: lead short near the herd, go round it, and let go of the lead if the cows come at you.": "D’estate sull’Aeschlenallmend e sulla Tschingelallmi pascolano mucche: guinzaglio corto vicino alla mandria, aggirala e lascia il guinzaglio se le mucche ti vengono addosso."
+  }
+}
