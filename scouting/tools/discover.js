@@ -377,8 +377,9 @@ const SOURCE = id => `https://www.outdooractive.com/en/source/x/${id}/`;
 
 /** A publisher's page: its name, how many routes it has, and the first 50 it lists. */
 function parseSourcePage(html, sourceId) {
-  const text = pageText(html);
-  const routes = number((text.match(/([\d.,]+)\s+routes\b/i) || [])[1]);
+  // The count is only in the meta description ("… · 271 routes · 2 authors").
+  const description = (String(html).match(/<meta\s+name="description"\s+content="([^"]*)"/i) || [])[1] || '';
+  const routes = number((description.match(/([\d.,]+)\s+routes?\b/i) || [])[1]);
   const title = (String(html).match(/<title>([^<]*)<\/title>/i) || [])[1] || '';
   const name = title.split(/\s+[•|–-]\s+|&bull;/)[0].replace(/&amp;/g, '&').trim();
   const listed = [...new Set((String(html).match(/https:\/\/www\.outdooractive\.com\/en\/route\/[a-z-]+\/[^"'\s<>]+?\/\d+\//g) || []))];
