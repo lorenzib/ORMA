@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "val-genova-nardis-lares",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.6,
+    "ascentM": 330,
+    "highestPointM": 1133,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.168227,
+    "lng": 10.713863,
+    "label": "The bridge in front of the Cascata Nardis, by the Rifugio Cascate Nardis, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Madonna di Campiglio APT grades the walk Media, and about half the path is a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "The path runs beside the Sarca, a fast mountain river, and crosses side streams: keep your dog on its lead and out of the water.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Val Genova: from the Cascata Nardis to the Lares waterfalls": "Val Genova: dalla Cascata Nardis alle Cascate di Lares",
+    "The bridge in front of the Cascata Nardis, by the Rifugio Cascate Nardis, the published start": "Il ponte davanti alla Cascata Nardis, accanto al Rifugio Cascate Nardis, la partenza ufficiale",
+    "Madonna di Campiglio APT grades the walk Media, and about half the path is a mountain path (T2): wear proper shoes and take it slowly with your dog.": "L’APT Madonna di Campiglio classifica il percorso Media, e circa metà del sentiero è sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane.",
+    "The path runs beside the Sarca, a fast mountain river, and crosses side streams: keep your dog on its lead and out of the water.": "Il sentiero corre accanto al Sarca, un torrente di montagna veloce, e attraversa alcuni torrenti laterali: tieni il cane al guinzaglio e fuori dall’acqua."
+  }
+}
