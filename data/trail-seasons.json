@@ -659,6 +659,18 @@
         "highPoint": 2131
       }
     },
+    "brentonico-cazzano": {
+      "highPoint": 698,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 698
+      }
+    },
     "brixen-alto-sentiero-di-lazfons": {
       "highPoint": 2122,
       "recommended": {
@@ -3843,6 +3855,18 @@
         "highPoint": 628
       }
     },
+    "levico-rio-maggiore": {
+      "highPoint": 490,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 490
+      }
+    },
     "levico-strada-dei-pescatori": {
       "highPoint": 495,
       "snow": {
@@ -4343,6 +4367,30 @@
           "url": "https://www.outdooractive.com/it/r/54554380",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "mori-nagia-grom": {
+      "highPoint": 776,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 776
+      }
+    },
+    "nago-monte-corno": {
+      "highPoint": 500,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 500
       }
     },
     "nuvolau": {
@@ -7233,6 +7281,18 @@
         "highPoint": 1203
       }
     },
+    "pomarolo-savignano": {
+      "highPoint": 507,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 507
+      }
+    },
     "prato-piazza": {
       "highPoint": 2298,
       "recommended": {
@@ -8229,6 +8289,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 617
+      }
+    },
+    "ton-castel-thun": {
+      "highPoint": 643,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 643
       }
     },
     "traversella-le-miniere": {

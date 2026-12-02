@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T22:58:27.324Z",
+  "generatedAt": "2026-12-02T09:20:20.736Z",
   "regions": {
     "dolomites": {
-      "trailCount": 396,
-      "trails": "data/regions/dolomites-trails.js?v=22ee3fe6c558",
+      "trailCount": 402,
+      "trails": "data/regions/dolomites-trails.js?v=ff01f488cab1",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -401,6 +401,12 @@
         "arco-sentiero-dell-olivo": "data/trail-details/arco-sentiero-dell-olivo.js?v=066641687831",
         "winter-carezza-passeggiata-elisabetta": "data/trail-details/winter-carezza-passeggiata-elisabetta.js?v=28b13513bac3",
         "winter-maranza-valle-altafossa": "data/trail-details/winter-maranza-valle-altafossa.js?v=df774f78178c",
+        "pomarolo-savignano": "data/trail-details/pomarolo-savignano.js?v=6ca7921bfc11",
+        "levico-rio-maggiore": "data/trail-details/levico-rio-maggiore.js?v=ff4b5167bb18",
+        "ton-castel-thun": "data/trail-details/ton-castel-thun.js?v=3abe4493984a",
+        "nago-monte-corno": "data/trail-details/nago-monte-corno.js?v=80ed0800cc5a",
+        "brentonico-cazzano": "data/trail-details/brentonico-cazzano.js?v=4c4c5fc1c16b",
+        "mori-nagia-grom": "data/trail-details/mori-nagia-grom.js?v=ab381739cec0",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -528,7 +534,7 @@
     },
     "lombardy": {
       "trailCount": 30,
-      "trails": "data/regions/lombardy-trails.js?v=ef8042269602",
+      "trails": "data/regions/lombardy-trails.js?v=160c7479cab6",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -1170,6 +1176,12 @@
     "arco-sentiero-dell-olivo": "dolomites",
     "winter-carezza-passeggiata-elisabetta": "dolomites",
     "winter-maranza-valle-altafossa": "dolomites",
+    "pomarolo-savignano": "dolomites",
+    "levico-rio-maggiore": "dolomites",
+    "ton-castel-thun": "dolomites",
+    "nago-monte-corno": "dolomites",
+    "brentonico-cazzano": "dolomites",
+    "mori-nagia-grom": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2098,6 +2110,12 @@
     "kufsteinerland-winterspaziergang-um-den-thiersee": "winterspaziergang-um-den-thiersee",
     "seefeld-wanderung-zur-haemmermoosalm": "wanderung-zur-haemmermoosalm",
     "wipptal-zum-obernbergersee": "zum-obernbergersee",
+    "pomarolo-savignano": "anello-pomarolo-savignano",
+    "levico-rio-maggiore": "rio-maggiore-levico-terme",
+    "ton-castel-thun": "castel-thun-ton",
+    "nago-monte-corno": "monte-corno-busa-dei-capitani-nago",
+    "brentonico-cazzano": "brentonico-cazzano",
+    "mori-nagia-grom": "trincee-nagia-grom-mori",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2761,6 +2779,12 @@
     "winterspaziergang-um-den-thiersee": "kufsteinerland-winterspaziergang-um-den-thiersee",
     "wanderung-zur-haemmermoosalm": "seefeld-wanderung-zur-haemmermoosalm",
     "zum-obernbergersee": "wipptal-zum-obernbergersee",
+    "anello-pomarolo-savignano": "pomarolo-savignano",
+    "rio-maggiore-levico-terme": "levico-rio-maggiore",
+    "castel-thun-ton": "ton-castel-thun",
+    "monte-corno-busa-dei-capitani-nago": "nago-monte-corno",
+    "brentonico-cazzano": "brentonico-cazzano",
+    "trincee-nagia-grom-mori": "mori-nagia-grom",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
