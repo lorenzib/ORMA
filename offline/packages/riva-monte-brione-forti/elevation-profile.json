@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "riva-monte-brione-forti",
+  "distanceKm": 6.1,
+  "ascentM": 375,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 68
+    },
+    {
+      "km": 0.5,
+      "elev": 142
+    },
+    {
+      "km": 0.9,
+      "elev": 205
+    },
+    {
+      "km": 1.4,
+      "elev": 275
+    },
+    {
+      "km": 1.8,
+      "elev": 302
+    },
+    {
+      "km": 2.4,
+      "elev": 306
+    },
+    {
+      "km": 2.8,
+      "elev": 292
+    },
+    {
+      "km": 3.2,
+      "elev": 274
+    },
+    {
+      "km": 3.7,
+      "elev": 177
+    },
+    {
+      "km": 4.2,
+      "elev": 123
+    },
+    {
+      "km": 4.6,
+      "elev": 77
+    },
+    {
+      "km": 5.1,
+      "elev": 71
+    },
+    {
+      "km": 5.5,
+      "elev": 70
+    },
+    {
+      "km": 6,
+      "elev": 68
+    },
+    {
+      "km": 6.1,
+      "elev": 68
+    }
+  ]
+}

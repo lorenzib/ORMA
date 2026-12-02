@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pregasina-punta-larici",
+  "distanceKm": 6.9,
+  "ascentM": 406,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 527
+    },
+    {
+      "km": 0.5,
+      "elev": 565
+    },
+    {
+      "km": 1.1,
+      "elev": 652
+    },
+    {
+      "km": 1.6,
+      "elev": 721
+    },
+    {
+      "km": 2.1,
+      "elev": 818
+    },
+    {
+      "km": 2.6,
+      "elev": 834
+    },
+    {
+      "km": 3.2,
+      "elev": 860
+    },
+    {
+      "km": 3.7,
+      "elev": 860
+    },
+    {
+      "km": 4.2,
+      "elev": 834
+    },
+    {
+      "km": 4.7,
+      "elev": 818
+    },
+    {
+      "km": 5.3,
+      "elev": 721
+    },
+    {
+      "km": 5.8,
+      "elev": 651
+    },
+    {
+      "km": 6.3,
+      "elev": 592
+    },
+    {
+      "km": 6.8,
+      "elev": 560
+    },
+    {
+      "km": 6.9,
+      "elev": 527
+    }
+  ]
+}
