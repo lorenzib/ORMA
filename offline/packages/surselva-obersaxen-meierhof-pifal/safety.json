@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "surselva-obersaxen-meierhof-pifal",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.9,
+    "ascentM": 202,
+    "highestPointM": 1430,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 11
+  },
+  "trailhead": {
+    "lat": 46.748578,
+    "lng": 9.102379,
+    "label": "Meierhof, the main village of Obersaxen, by the church of St. Peter and Paul, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Half the loop is on quiet hamlet lanes with the odd car: keep your dog close there.",
+    "In the Pifal woods the path passes a protected moor: keep your dog on the path.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Meierhof, Miraniga and Pifal loop": "Anello di Meierhof, Miraniga e Pifal",
+    "Meierhof, the main village of Obersaxen, by the church of St. Peter and Paul, the published start": "Meierhof, il paese principale di Obersaxen, presso la chiesa dei Santi Pietro e Paolo, la partenza ufficiale",
+    "Half the loop is on quiet hamlet lanes with the odd car: keep your dog close there.": "Metà dell’anello è su tranquille stradine tra le frazioni con qualche auto: lì tieni il cane vicino.",
+    "In the Pifal woods the path passes a protected moor: keep your dog on the path.": "Nel bosco di Pifal il sentiero passa accanto a una torbiera protetta: tieni il cane sul sentiero."
+  }
+}

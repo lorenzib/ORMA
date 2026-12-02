@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "surselva-brigels-plaun-da-plaids",
+  "distanceKm": 8.7,
+  "ascentM": 288,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1259
+    },
+    {
+      "km": 0.8,
+      "elev": 1283
+    },
+    {
+      "km": 1.3,
+      "elev": 1331
+    },
+    {
+      "km": 2,
+      "elev": 1420
+    },
+    {
+      "km": 2.7,
+      "elev": 1454
+    },
+    {
+      "km": 3.3,
+      "elev": 1485
+    },
+    {
+      "km": 4,
+      "elev": 1559
+    },
+    {
+      "km": 4.7,
+      "elev": 1559
+    },
+    {
+      "km": 5.3,
+      "elev": 1504
+    },
+    {
+      "km": 6,
+      "elev": 1447
+    },
+    {
+      "km": 6.6,
+      "elev": 1402
+    },
+    {
+      "km": 7.3,
+      "elev": 1329
+    },
+    {
+      "km": 8,
+      "elev": 1283
+    },
+    {
+      "km": 8.7,
+      "elev": 1259
+    }
+  ]
+}

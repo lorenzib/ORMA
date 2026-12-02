@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "laghi-ameno-anello-azzurro",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.19,
+    "ascentM": 154,
+    "highestPointM": 536,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 45.788957,
+    "lng": 8.439525,
+    "label": "The centre of Ameno, by Palazzo Tornielli, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Almost half of the walk is on quiet tarmac lanes, in Ameno, Pisogno and through the farms of Pezzasco, with a short stretch on the road in Ameno: keep your dog close there.",
+    "The loop passes farms and pastures: keep your dog close near livestock.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Ameno Anello Azzurro, the mills of the Agogna": "Anello Azzurro di Ameno, i mulini dell’Agogna",
+    "The centre of Ameno, by Palazzo Tornielli, the published start": "Il centro di Ameno, vicino a Palazzo Tornielli, la partenza indicata",
+    "Almost half of the walk is on quiet tarmac lanes, in Ameno, Pisogno and through the farms of Pezzasco, with a short stretch on the road in Ameno: keep your dog close there.": "Quasi metà del percorso è su stradine asfaltate poco trafficate, ad Ameno, a Pisogno e tra le cascine di Pezzasco, con un breve tratto sulla strada ad Ameno: tieni il cane vicino.",
+    "The loop passes farms and pastures: keep your dog close near livestock.": "L’anello passa vicino a cascine e pascoli: tieni il cane vicino in presenza di animali."
+  }
+}
