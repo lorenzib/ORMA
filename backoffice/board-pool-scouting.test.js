@@ -37,6 +37,11 @@ describe('the scouting lane runs again, Monday to Saturday',()=>{
     expect(workflow).toContain('node backoffice/cli/board-pool-scouting.js');
   });
 
+  test('extra screening runs every three hours; only the 10:00 run admits selections',()=>{
+    expect(workflow).toContain("cron: '0 1,4,7,13,16,19,22 * * *'");
+    expect(workflow).toContain("github.event.schedule != '0 1,4,7,13,16,19,22 * * *'");
+  });
+
   test('a run screens 25 tours by default, with time for all of them',()=>{
     expect(lane.DEFAULT_PER_RUN).toBe(25);
     expect(lane.DEFAULT_PER_RUN).toBeLessThanOrEqual(lane.MAX_PER_RUN);
