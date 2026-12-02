@@ -408,8 +408,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 661 and 659 with the first North Tyrol walks: around the
     // Thiersee (Kufsteinerland), to the Obernberger See (Wipptal) and to
     // the Hämmermoosalm (Region Seefeld).
-    expect(catalogue).toHaveLength(661);
-    expect(currentSiteTrails(catalogue)).toHaveLength(659);
+    // Then 667 and 665 with six Trentino winter walks: Pomarolo–Savignano,
+    // the Rio Maggiore in Levico, Castel Thun, Monte Corno above Nago,
+    // Brentonico–Cazzano and the Nagià Grom trenches.
+    expect(catalogue).toHaveLength(667);
+    expect(currentSiteTrails(catalogue)).toHaveLength(665);
   });
 
   test('requires the artwork the public trail page needs',()=>{
