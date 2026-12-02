@@ -4626,6 +4626,23 @@
       }
     },
     {
+      "id": "malga-bissina-val-di-fumo",
+      "approvedReviewId": "commons-malga-bissina-val-di-fumo-on-route",
+      "approvedAt": "2026-12-02T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-2808334.jpg",
+        "heroImage": "images/trails/trentino-2808334.jpg",
+        "imageAlt": "A walker lies in a wide green meadow in a flat valley floor with conifers, below a snowy rock peak and glaciers",
+        "imageCredit": "The Val di Fumo meadows below the Carè Alto, beside the path",
+        "imageCreditText": "The Val di Fumo meadows below the Carè Alto, beside the path by NadiaZig",
+        "imageCreator": "NadiaZig",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_di_Fumo._Sullo_sfondo_il_Car%C3%A8_Alto_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof",
       "approvedReviewId": "commons-meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",
@@ -4877,6 +4894,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=2259093534222630",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "mezzolombardo-giro-dei-ponti",
+      "approvedReviewId": "commons-mezzolombardo-giro-dei-ponti-on-route",
+      "approvedAt": "2026-12-02T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-806441657.jpg",
+        "heroImage": "images/trails/trentino-806441657.jpg",
+        "imageAlt": "A wide green-grey river flows between grassy embankments, with vineyards, a village and steep limestone cliffs behind",
+        "imageCredit": "The Noce near Mezzolombardo, beside the walk",
+        "imageCreditText": "The Noce near Mezzolombardo, beside the walk by Haneburger",
+        "imageCreator": "Haneburger",
+        "imageLicence": "Public domain",
+        "imageLicenceUrl": "https://commons.wikimedia.org/wiki/File:Fiume_Noce.JPG",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Fiume_Noce.JPG",
         "imageSourceType": "licensed-source"
       }
     },

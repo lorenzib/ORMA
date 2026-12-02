@@ -441,8 +441,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 702 and 700 with four north-shore Lake Garda walks: Monte Brione
     // above Riva, the Ledro Trek Low, Punta Larici and San Giovanni above
     // Biacesa.
-    expect(catalogue).toHaveLength(702);
-    expect(currentSiteTrails(catalogue)).toHaveLength(700);
+    // Then 704 and 702 with two Trentino walks: the Val di Fumo from Malga
+    // Bissina and the Giro dei Ponti along the Noce.
+    expect(catalogue).toHaveLength(704);
+    expect(currentSiteTrails(catalogue)).toHaveLength(702);
   });
 
   test('requires the artwork the public trail page needs',()=>{

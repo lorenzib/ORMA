@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "malga-bissina-val-di-fumo",
+  "distanceKm": 12.1,
+  "ascentM": 160,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1807
+    },
+    {
+      "km": 1,
+      "elev": 1827
+    },
+    {
+      "km": 1.8,
+      "elev": 1866
+    },
+    {
+      "km": 2.9,
+      "elev": 1834
+    },
+    {
+      "km": 3.7,
+      "elev": 1824
+    },
+    {
+      "km": 4.6,
+      "elev": 1841
+    },
+    {
+      "km": 5.5,
+      "elev": 1882
+    },
+    {
+      "km": 6.5,
+      "elev": 1880
+    },
+    {
+      "km": 7.4,
+      "elev": 1839
+    },
+    {
+      "km": 8.3,
+      "elev": 1838
+    },
+    {
+      "km": 9.3,
+      "elev": 1834
+    },
+    {
+      "km": 10.1,
+      "elev": 1839
+    },
+    {
+      "km": 11,
+      "elev": 1815
+    },
+    {
+      "km": 12,
+      "elev": 1824
+    },
+    {
+      "km": 12.1,
+      "elev": 1842
+    }
+  ]
+}

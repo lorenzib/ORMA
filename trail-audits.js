@@ -84935,6 +84935,141 @@
       ],
       startPoint: { lat: 45.86563, lng: 10.806843, label: "The car park by the sports field in Biacesa, the published start" },
       desc: "A steep there-and-back walk from Biacesa in the Valle di Ledro up an old farm road to the little chapel of San Giovanni and the Bivacco Arcioni, with a view down on the village and across to Cima Capi. 4.7 km, about 2 h 30."
+    },
+    'malga-bissina-val-di-fumo': {
+      // Hand audit: 2 December 2026, verified on arrival (Trentino batch 7, board walks on Outdooractive).
+      // Madonna di Campiglio APT on Outdooractive: “Trekking in val di Fumo: diga di Malga Bissina - Rifugio Val di Fumo”, drawn there and back on 55 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes to the Rifugio Val di Fumo and back, and its 12.0 km already includes the return (“Si ritorna lungo il tragitto di andata”; no doubling). The page also offers the path on the other bank of the Chiese for the return: not built. Park: Parco Naturale Adamello Brenta (Norme di attuazione del Piano del Parco, Art. 28 c.6 c: dogs always on a lead anywhere in the park); Natura 2000 ZSC IT3120175 Adamello and ZPS IT3120158 Adamello Presanella. Commune: Valdaone (no regulation of its own online; the former Comune di Daone’s 2001 animal regulation, Art. 9, asks for a lead only in the village). Roads: none on the line (the service road along the lake is a gravel track; one 110 m stretch of the dam road at the start; lanes 0%). Grade Media; OSM marks about 2 km of path mountain_hiking (T2): caution line. High point 1,885 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% and 98%.
+      area: "Malga Bissina – Val di Fumo (Valdaone, Adamello)",
+      distance: 12,
+      elevation: 160,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as Madonna di Campiglio APT draws it: along the lake and up the valley to the Rifugio Val di Fumo and back (12.0 km in all, 3:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Daone in the Valli Giudicarie drive up the Val di Daone to the car park (1,800 m) above the Malga Bissina dam.",
+        "sequence": "From the car park walk down to the first hairpin of the access road and turn left at the SAT 240 sign on a path that cuts a corner. It drops to the road from the dam turning area to the Malga Breguzzo. Follow this long road beside the big Lago di Malga Bissina: it is almost level to the end of the lake, with a gentle climb just before the Malga Breguzzo (1,826 m). From the malga take the path on the left, which follows the Chiese river up the valley, up and down and on the level, to the foot of the Rifugio Val di Fumo, visible from halfway. A last short climb leads to the hut at 1,887 m. Come back the same way.",
+        "switches": "The SAT 240 path from the first hairpin below the car park; the road beside the Lago di Malga Bissina; the Malga Breguzzo; the path along the Chiese; the short climb to the Rifugio Val di Fumo; back the same way.",
+        "sources": [
+          {
+            "label": "Madonna di Campiglio APT, Trekking in val di Fumo: diga di Malga Bissina - Rifugio Val di Fumo (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/2808334",
+            "authority": "Madonna di Campiglio Azienda per il Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Val di Fumo meadows below the Carè Alto, beside the path (NadiaZig on Wikimedia Commons, CC BY-SA 4.0), 16 June 2018, 16 m from the line.",
+        route: "Official one-way walk of 12 km from The car park above the Malga Bissina dam, as Madonna di Campiglio APT on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 55 OSM ways along the published line out and back, 12.1 km, with 100% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "SAT 240 from the Malga Bissina car park along the lake to the Malga Breguzzo and up the Val di Fumo beside the Chiese to the Rifugio Val di Fumo, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 6.1 (OSM nodes 5000770906).",
+        elevation: "Official: 12.0 km there and back, 160 m up and down, 3:45 h, Media, between 1,798 m and 1,885 m (Madonna di Campiglio APT on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Madonna di Campiglio APT, “Trekking in val di Fumo: diga di Malga Bissina - Rifugio Val di Fumo” (Outdooractive tour 2808334, with figures, directions and line)",
+          "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (Variante 2018, Giunta provinciale deliberation 2029 of 13 December 2019), Art. 28 c.6 c: dogs must always be kept on a lead in the park",
+          "Comune di Valdaone: no police or animal regulation is published online; the former Comune di Daone’s Regolamento per la detenzione e circolazione di animali (DCC 29 of 10 May 2001), Art. 9, asks for a lead only in the village",
+          "OpenStreetMap ways along the board’s line (55 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Madonna di Campiglio APT grades the walk Media, and parts of the path up the valley are a mountain path (T2): wear proper shoes and take it slowly with your dog","The path follows the Chiese, a cold, fast mountain river: keep your dog on its lead and out of the water"],
+      terrainType: "Gravel road beside the lake and valley path",
+      shadeDescription: "Mostly open: the lakeside road and the valley floor have few trees; short wooded stretches on the path.",
+      terrainDescription: "A high-level walk in the Adamello part of the Parco Naturale Adamello Brenta. A nearly level gravel road follows the whole length of the big Lago di Malga Bissina, then a path climbs gently up the Val di Fumo beside the young Chiese river, through meadows and sparse larches, to the Rifugio Val di Fumo. The snowy Carè Alto and the Adamello glaciers close the valley.",
+      waterDescription: "The Chiese runs beside the path up the Val di Fumo, with a waterfall near the Malga Breguzzo; OSM maps no drinking fountain. The Rifugio Val di Fumo is the place to stop. Bring water and a bowl for your dog, and keep it out of the fast water.",
+      dogNotes: "Keep your dog on a lead all the way: the Parco Naturale Adamello Brenta requires dogs on a lead at all times anywhere in the park.",
+      tips: "Park above the Malga Bissina dam: 12 km there and back with 160 m of climb, about 3 h 45. The road to Malga Bissina and the Rifugio Val di Fumo are open in summer only; check before you go. The lakeside road is long and open: avoid the hottest hours.",
+      sourceLinks: [
+        { label: "Madonna di Campiglio APT, Trekking in val di Fumo: diga di Malga Bissina - Rifugio Val di Fumo (Outdooractive)", url: "https://www.outdooractive.com/it/r/2808334" },
+        { label: "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (PDF), Art. 28", url: "https://www.pnab.it/getFile?type=allegato&id=2464&code=e2d7b13498a021db381eaf04ded24d58" },
+        { label: "Parco Naturale Adamello Brenta, rules on wildlife and dogs", url: "https://www.pnab.it/it/ente/regolamento-fauna" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.051675, lng: 10.513595, label: "The car park above the Malga Bissina dam, the published start" },
+      desc: "A high valley walk in the Adamello Brenta park from the Malga Bissina dam along the lake and up the Val di Fumo beside the Chiese to the Rifugio Val di Fumo, and back the same way. 12 km, about 3 h 45."
+    },
+    'mezzolombardo-giro-dei-ponti': {
+      // Hand audit: 2 December 2026, verified on arrival (Trentino batch 7, board walks on Outdooractive).
+      // Visit Paganella on Outdooractive: “Giro dei Ponti”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Mezzolombardo on the right bank (no police or animal regulation with a dog rule is published online) and Mezzocorona on the left bank (Regolamento di polizia rurale, Art. 20: dogs must not be left to roam in other people’s fields; no lead rule). Protected: the Noce river park (parco fluviale) along the banks; no dog rule found. Roads: the cycle path on the embankments (asphalt 98%, lanes 1%); the crossing of the Ponte della Retta runs beside the SS43 for about 90 m: hazard line. Grade Facile, flat. High point 225 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ponte della Fosina – Ponte della Retta (Piana Rotaliana)",
+      distance: 3,
+      elevation: 10,
+      hours: '0.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as Visit Paganella draws it: down one bank of the Noce and back up the other (3.0 km, 0:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Ponte della Fosina, the bridge over the Noce between Mezzolombardo and Mezzocorona in the Piana Rotaliana.",
+        "sequence": "Walk along the right bank of the Noce, on the Mezzolombardo side, to the Ponte della Retta. Cross the bridge and come back upstream along the Mezzocorona bank to the Ponte della Fosina.",
+        "switches": "Downstream on the Mezzolombardo bank from the Ponte della Fosina; across the Ponte della Retta; upstream on the Mezzocorona bank back to the start.",
+        "sources": [
+          {
+            "label": "Visit Paganella, Giro dei Ponti (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/806441657",
+            "authority": "Visit Paganella",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Noce near Mezzolombardo, beside the walk (Haneburger on Wikimedia Commons, Public domain), 14 April 2010, 22 m from the line.",
+        route: "Official loop of 3 km from The Ponte della Fosina on the Noce, as Visit Paganella on Outdooractive publishes it; the stored line is drawn on 22 OSM ways along the published line, 3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Ponte della Fosina, down the right bank of the Noce to the Ponte della Retta and back up the left bank, on the Valle dell’Adige cycle path (Rotaliana branch).",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.3 (OSM nodes 1550658887, 2444602971).",
+        elevation: "Official: 3.0 km loop, 10 m up and 11 m down, 0:45 h, Facile (Visit Paganella on Outdooractive). High point 225 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit Paganella, “Giro dei Ponti” (Outdooractive tour 806441657, with figures, directions and line)",
+          "Comune di Mezzolombardo: no police or animal regulation with a dog rule is published online",
+          "Comune di Mezzocorona, Regolamento di polizia rurale, Art. 20: animals such as dogs must not be left to roam in other people’s fields; no lead rule",
+          "Noce river park (parco fluviale): no dog rule found",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The path is a busy cycle path: keep your dog on a short lead and to the side when bikes pass","The crossing of the Ponte della Retta runs beside the SS43 for about 90 m: keep your dog close on the bridge","The Noce is fast and cold: keep your dog out of the water"],
+      terrainType: "Paved cycle path on the river embankments",
+      shadeDescription: "Almost no shade: the embankments are open.",
+      terrainDescription: "A short, flat stroll in the Piana Rotaliana, the wine plain of the Teroldego, along both banks of the Noce between Mezzolombardo and Mezzocorona. It follows the paved cycle path on the embankments from one bridge to the next and back, with views of the limestone cliffs above Mezzocorona and the vineyards of the plain.",
+      waterDescription: "OSM maps a drinking fountain on the path at about km 0.3 and another near the start. The Noce runs beside the whole walk, but it is fast and cold. Bring a bowl for your dog.",
+      dogNotes: "The path is shared with cyclists: keep your dog on a short lead and to the side when bikes pass.",
+      tips: "Start at the Ponte della Fosina: 3 km round, flat and paved, about 45 minutes. Good all year, and pleasant on sunny winter days; in summer go early, as there is no shade. Visit Paganella suggests pairing it with a visit to a Teroldego winery in Mezzocorona or Mezzolombardo.",
+      sourceLinks: [
+        { label: "Visit Paganella, Giro dei Ponti (Outdooractive)", url: "https://www.outdooractive.com/it/r/806441657" },
+        { label: "Comune di Mezzocorona, Regolamento di polizia rurale (PDF), Art. 20", url: "https://www.comune.mezzocorona.tn.it/content/download/1202/23823/file/regolamento+polizia+rurale.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.219165, lng: 11.102606, label: "The Ponte della Fosina on the Noce, the published start" },
+      desc: "A short, flat loop on the paved cycle path along both banks of the Noce between Mezzolombardo and Mezzocorona, from the Ponte della Fosina to the Ponte della Retta and back. 3 km, about 45 minutes."
     }
   };
 

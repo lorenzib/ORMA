@@ -5321,6 +5321,22 @@
       "quote": "Distanza 4,7 km · Durata 2:30 h · Salita 553 m · Discesa 551 m · Difficoltà Facile · “Ritorno lungo l’itinerario percorso all’andata”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T15:00:00.000Z"
+    },
+    "malga-bissina-val-di-fumo": {
+      "url": "https://www.outdooractive.com/it/r/2808334",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Trekking in val di Fumo: diga di Malga Bissina - Rifugio Val di Fumo",
+      "quote": "Distanza 12,0 km · Durata 3:45 h · Salita 160 m · Discesa 160 m · Difficoltà Media · “Si ritorna lungo il tragitto di andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
+    },
+    "mezzolombardo-giro-dei-ponti": {
+      "url": "https://www.outdooractive.com/it/r/806441657",
+      "publisher": "Visit Paganella (on Outdooractive)",
+      "name": "Giro dei Ponti",
+      "quote": "Distanza 3,0 km · Durata 0:45 h · Salita 10 m · Discesa 11 m · Difficoltà Facile · “Percorso ad anello pianeggiante e interamente pavimentato”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
     }
   }
 }
