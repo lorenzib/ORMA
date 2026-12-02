@@ -6281,10 +6281,10 @@
     {
       "id": "osm-10116283",
       "verificationScope": "routeShape",
-      "generatedAt": "2026-09-08T12:38:47.034Z",
+      "reviewedAt": "2026-12-02",
       "fields": {
-        "routeShape": "out-and-back",
-        "routeShapeNote": "Moderator review: this route is not a circuit and is to be treated as there-and-back."
+        "routeShape": "loop",
+        "routeShapeNote": "A loop from the Mémoire du Maquis: down to the Monument national de la Résistance, through the Bois du Monument, out across the plateau to Le Gérat and Le Petit Bois, and back along the farm track past Chez Merlin to the col des Glières."
       }
     },
     {

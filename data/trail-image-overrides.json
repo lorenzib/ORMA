@@ -5307,17 +5307,18 @@
     },
     {
       "id": "osm-10116283",
-      "approvedAt": "2026-10-20T12:00:00.000Z",
+      "approvedReviewId": "hand-audit-osm-10116283",
+      "approvedAt": "2026-12-02T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/itineraire-de-decouverte-historique.webp",
-        "heroImage": "images/itineraire-de-decouverte-historique.webp",
-        "imageAlt": "A gravel track crossing a small bridge with wooden rails on the Plateau des Glieres, climbing past a red-roofed farm towards a limestone escarpment",
-        "imageCredit": "Guilhem Vellut, CC BY 2.0, via Wikimedia Commons (edited)",
-        "imageCreditText": "Guilhem Vellut, CC BY 2.0, via Wikimedia Commons (edited)",
+        "imageIcon": "images/trails/osm-10116283-glieres-monument-path.jpg",
+        "heroImage": "images/trails/osm-10116283-glieres-monument-path.jpg",
+        "imageAlt": "A concrete path winding across the meadows of the Plateau des Glières to the white Monument national de la Résistance, with spruce forest and snow-flecked peaks behind",
+        "imageCredit": "Monument national à la Résistance, Plateau des Glières",
+        "imageCreditText": "Monument national à la Résistance, Plateau des Glières by Guilhem Vellut",
         "imageCreator": "Guilhem Vellut",
         "imageLicence": "CC BY 2.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Plateau_des_Gli%C3%A8res_(51177345320).jpg",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Monument_national_%C3%A0_la_R%C3%A9sistance_%40_Plateau_des_Gli%C3%A8res_(51176316701).jpg",
         "imageSourceType": "licensed-source"
       }
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:25:26.310Z",
+  "generatedAt": "2026-12-02T23:02:54.692Z",
   "regions": {
     "dolomites": {
       "trailCount": 416,
@@ -430,12 +430,12 @@
     },
     "savoy": {
       "trailCount": 71,
-      "trails": "data/regions/savoy-trails.js?v=343b48245672",
+      "trails": "data/regions/savoy-trails.js?v=346aacae2b86",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
         "osm-9933643": "data/trail-details/osm-9933643.js?v=5e8fd913f743",
-        "osm-10116283": "data/trail-details/osm-10116283.js?v=6796f021dbde",
+        "osm-10116283": "data/trail-details/osm-10116283.js?v=4311f212b6ff",
         "osm-10116380": "data/trail-details/osm-10116380.js?v=f877e6f102e7",
         "osm-20347406": "data/trail-details/osm-20347406.js?v=c1a506e13289",
         "osm-11517208": "data/trail-details/osm-11517208.js?v=547e271f28d4",
@@ -470,7 +470,7 @@
         "osm-14381584": "data/trail-details/osm-14381584.js?v=5cd32a605b2e",
         "osm-14381788": "data/trail-details/osm-14381788.js?v=3d242a6d7094",
         "osm-14381930": "data/trail-details/osm-14381930.js?v=9ceb93a3ec60",
-        "osm-15321049": "data/trail-details/osm-15321049.js?v=ce5909e9c68b",
+        "osm-15321049": "data/trail-details/osm-15321049.js?v=cfbee8b30c22",
         "osm-15321786": "data/trail-details/osm-15321786.js?v=8cd0624b6a69",
         "osm-15535697": "data/trail-details/osm-15535697.js?v=11dfb05fe6e5",
         "osm-16180587": "data/trail-details/osm-16180587.js?v=d2a4c5ccef17",
