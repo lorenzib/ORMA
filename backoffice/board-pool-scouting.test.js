@@ -135,10 +135,12 @@ describe('the lane skips pools a laptop session holds',()=>{
 
   test('the owner\'s first pool for the lane is VISITPIEMONTE outside the screened box',()=>{
     const live=lane.parseQueue(fs.readFileSync(path.join(root,'scouting/queue.md'),'utf8'));
-    const open=lane.availablePools(live).filter(item=>!item.skip);
-    expect(open.map(pool=>pool.publisher)).toContain('VISITPIEMONTE. REGIONAL MARKETING AND PROMOTION');
+    // Row 8 was screened to the end on 2 Dec 2026 and is marked done; its box still has to keep the lane outside row 3's.
+    const row8=lane.availablePools(live).find(item=>item.publisher==='VISITPIEMONTE. REGIONAL MARKETING AND PROMOTION'&&/^not /.test(item.box||''));
+    expect(row8).toBeTruthy();
     const candidates=lane.parseCandidates(fs.readFileSync(path.join(root,'scouting/pools/oa-official-candidates.tsv'),'utf8'));
-    const slice=lane.nextSlice(open,candidates,{});
+    const slice=lane.nextSlice([{...row8,skip:null}],candidates,{});
+    expect(slice.rows.length).toBeGreaterThan(0);
     for(const row of slice.rows){
       expect(row.lat>=44.0&&row.lat<=44.75&&row.lon>=6.6&&row.lon<=7.75).toBe(false);
       expect(lane.withinPublishedSize(row)).toBe(true);
