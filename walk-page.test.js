@@ -68,12 +68,15 @@ describe('walk recorder authentication restoration', () => {
     expect(view.gate.hidden).toBe(true);
   });
 
-  test('a definitively logged-out visitor still sees the account gate', () => {
+  // Audit finding 12: a guest records on this phone; the account is offered
+  // once the walk is saved, not before it starts.
+  test('a logged-out visitor can record a walk as a guest', () => {
     const auth = { currentUser:null, authResolved:true, onChange:fn => fn(null) };
     const view = renderWalkPage(auth, null);
-    expect(view.gate.hidden).toBe(false);
+    expect(view.gate.hidden).toBe(true);
+    expect(document.getElementById('wrDog').textContent).toBe('Recording on this phone');
     view.start.click();
-    expect(view.recorder.start).not.toHaveBeenCalled();
+    expect(view.recorder.start).toHaveBeenCalledTimes(1);
   });
 
   test('does not start a walk when location permission is denied', () => {
@@ -121,13 +124,13 @@ describe('walk recorder authentication restoration', () => {
     const storeSource = fs.readFileSync(path.join(__dirname, 'journal-store.js'), 'utf8');
     const T0 = 1770000000000;
 
-    function recordWith(feed){
+    function recordWith(feed, user = { uid:'user-1' }){
       document.body.innerHTML = `
         <span id="wrTime"></span><span id="wrDist"></span><span id="wrGps"></span><span id="wrDog"></span>
         <button id="wrStart"></button><button id="wrPause"></button><button id="wrFinish"></button><button id="wrDiscard"></button>
         <div id="wrGate"></div><div id="wrMap"></div>`;
       localStorage.clear();
-      localStorage.setItem('dolopaws-profile-summary', JSON.stringify({ uid:'user-1', name:'Teo' }));
+      if(user) localStorage.setItem('dolopaws-profile-summary', JSON.stringify({ uid:user.uid, name:'Teo' }));
       jest.setSystemTime(new Date(T0));
       window.eval(recorderSource);
       window.eval(storeSource);
@@ -139,7 +142,7 @@ describe('walk recorder authentication restoration', () => {
         watchPosition:success => { watchers.push(success); return 1; },
         clearWatch:jest.fn(),
       }});
-      window.DoloPawsAuth = { currentUser:{ uid:'user-1' }, authResolved:true, onChange:fn => fn({ uid:'user-1' }) };
+      window.DoloPawsAuth = { currentUser:user, authResolved:true, onChange:fn => fn(user) };
       window.DoloPawsAuthReady = true;
       window.confirm = () => true;
       window.eval(source);
@@ -149,8 +152,31 @@ describe('walk recorder authentication restoration', () => {
         watchers.forEach(watcher => watcher({ coords:{ latitude:lat, longitude:lng, accuracy }, timestamp:at }));
       });
       document.getElementById('wrFinish').click();
-      return JSON.parse(localStorage.getItem('dolopaws-journal-user-1'))[0];
+      return JSON.parse(localStorage.getItem('dolopaws-journal-' + (user ? user.uid : 'guest')))[0];
     }
+
+    test('a guest walk is kept on this phone and an account is offered', () => {
+      const entry = recordWith(send => {
+        for(let i = 1; i <= 30; i++) send(46.5 + i * 0.0001, 11.6, T0 + i * 2000);
+      }, null);
+      expect(Number(entry.dist)).toBeGreaterThan(0.2);
+      expect(localStorage.getItem('dolopaws-walk-draft-guest')).toBeNull();
+      const offer = document.getElementById('wrGate');
+      expect(offer.hidden).toBe(false);
+    });
+
+    test('the account that signs in takes the guest walk into its journal', () => {
+      const entry = recordWith(send => {
+        for(let i = 1; i <= 30; i++) send(46.5 + i * 0.0001, 11.6, T0 + i * 2000);
+      }, null);
+      const moved = window.DoloPawsJournalStore.adoptGuestWalks(localStorage, 'user-1');
+      expect(moved).toBe(1);
+      expect(localStorage.getItem('dolopaws-journal-guest')).toBeNull();
+      const own = JSON.parse(localStorage.getItem('dolopaws-journal-user-1'));
+      expect(own.map(e => e.id)).toEqual([entry.id]);
+      // Still new to the account, so the journal page sends it up.
+      expect(window.DoloPawsJournalStore.entriesToPush(own, [])).toEqual(own);
+    });
 
     test('a walk the phone follows all the way is stored as the shape walked', () => {
       const entry = recordWith(send => {

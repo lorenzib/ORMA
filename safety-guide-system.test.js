@@ -30,7 +30,7 @@ describe('shared Safety Library guide visual system', () => {
     expect(stylesheets.at(-1).getAttribute('href')).toBe('safety-guide-system.css?v=20261106-1');
     expect(document.querySelectorAll('.safety-continue')).toHaveLength(1);
     expect(document.querySelectorAll('.safety-sources')).toHaveLength(1);
-    expect(document.querySelector('.safety-photo-header .safety-topic').textContent).toMatch(/^Safety library \/ /);
+    expect(document.querySelector('.safety-photo-header .safety-topic').textContent).toMatch(/^Dog safety \/ /);
   });
 
   test('defines common canvas, hero, card, source and guide-navigation treatments', () => {

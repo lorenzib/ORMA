@@ -63,8 +63,8 @@
   <div class="links">
     <a href="browse-trails.html" data-i18n="account.nav.browse">Trails</a>
     <a href="collections.html" data-i18n="account.nav.collections">Collections</a>
-    <a href="safety-guide.html" data-i18n="account.nav.safety">Safety library</a>
-    <a href="journal.html" data-i18n="account.nav.journal">My walk journal</a>
+    <a href="safety-guide.html" data-i18n="account.nav.safety">Dog safety</a>
+    <a href="journal.html" data-i18n="account.nav.journal">My walks</a>
     <button id="accountBtn" class="account-btn" data-i18n="nav.login">Log in</button>
   </div>
 </div>
@@ -81,9 +81,9 @@
   <p data-i18n="downloads.subtitle" style="margin:9px 0 0;color:var(--ink-soft);font-size:14px;line-height:1.55;">Open, update, or remove offline trail maps stored in this browser.</p>
 
   <div id="downloadsSignedOut" class="od-note" hidden>
-    <span data-i18n="downloads.signedOut.before">You are signed out. Existing maps remain available on this device, but you must</span>
-    <button id="downloadsLoginBtn" type="button" data-i18n="downloads.signedOut.login" style="border:0;background:none;padding:0;color:var(--accent);font:inherit;font-weight:800;cursor:pointer;text-decoration:underline;">log in</button>
-    <span data-i18n="downloads.signedOut.after">before downloading an update.</span>
+    <span data-i18n="downloads.signedOut.before">Maps save to this phone without an account.</span>
+    <button id="downloadsLoginBtn" type="button" data-i18n="downloads.signedOut.login" style="border:0;background:none;padding:0;color:var(--accent);font:inherit;font-weight:800;cursor:pointer;text-decoration:underline;">Log in</button>
+    <span data-i18n="downloads.signedOut.after">to keep your walks in a journal too.</span>
   </div>
 
   <div id="downloadsLoading" class="od-loading" role="status" data-i18n="downloads.loading">Checking this device for downloaded trails…</div>
@@ -127,7 +127,7 @@
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">Caring for your dog</div>
+      <div class="hp-footer-h">Dog safety</div>
       <div class="hp-footer-links">
         <a href="guides/heat-overheating.html">Heat and your dog</a>
         <a href="guides/paw-protection.html">Paw protection</a>
@@ -136,9 +136,9 @@
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">Your walks</div>
+      <div class="hp-footer-h">My walks</div>
       <div class="hp-footer-links">
-        <a href="journal.html">My walk journal</a>
+        <a href="journal.html">My walks</a>
         <a href="saved.html">Saved trails</a>
         <a href="downloads.html">Downloaded trails</a>
         <a href="walk.html">Record a walk</a>
@@ -167,12 +167,12 @@
   </div>
 </footer>
 
-<script src="mobile-nav.js?v=20261030-1"></script>
-<script src="i18n.js?v=20261201-51"></script>
+<script src="mobile-nav.js?v=20261201-53"></script>
+<script src="i18n.js?v=20261201-53"></script>
 <script type="module" src="firebase-init.js"></script>
 <script src="icon-system.js?v=20260815-4" defer></script>
-<script src="auth-ui.js?v=20261030-1" defer></script>
-<script src="offline-packages.js?v=20261123-2" defer></script>
-<script src="offline-downloads.js?v=20260815-4" defer></script>
+<script src="auth-ui.js?v=20261201-53" defer></script>
+<script src="offline-packages.js?v=20261201-53" defer></script>
+<script src="offline-downloads.js?v=20261201-53" defer></script>
 </body>
 </html>

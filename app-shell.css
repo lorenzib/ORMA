@@ -14,7 +14,8 @@
 .hp-footer-get{display:none;}
 
 /* The bottom tab bar app-tabbar.js draws: the website's dark header colour
-   along the bottom, its icons, and the glacier blue of its Record button.
+   along the bottom, one family of outlined 24 px icons that fill in on the
+   tab you are on, and Record as a red dot in a ring.
    --app-tab is the height it takes, safe area included, so everything else
    pinned to the bottom of the screen can sit just above it. */
 :root{--app-tab:calc(58px + env(safe-area-inset-bottom,0px));}
@@ -23,11 +24,12 @@
   background:#26352A;border-top:1px solid rgba(242,238,226,.09);}
 .app-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
   color:#C9D3C6;text-decoration:none;font:600 11px 'Inter',sans-serif;-webkit-tap-highlight-color:transparent;}
-.app-tab-icon{display:flex;align-items:center;justify-content:center;width:54px;height:28px;border-radius:999px;}
+.app-tab-icon{display:flex;align-items:center;justify-content:center;width:54px;height:28px;}
 .app-tab[aria-current="page"]{color:#fff;font-weight:700;}
-.app-tab[aria-current="page"] .app-tab-icon{background:rgba(245,242,232,.16);color:#F5F2E8;}
-.app-tab--record .app-tab-icon{background:#3E7A91;}
-.app-tab-record{width:10px;height:10px;border-radius:999px;background:#fff;}
+.app-tab[aria-current="page"] .app-tab-icon{color:#F5F2E8;}
+.app-tab[aria-current="page"] .app-tab-fill{fill:currentColor;}
+.app-tab[aria-current="page"] .app-tab-cut{fill:#26352A;stroke:#26352A;}
+.app-tab-dot{fill:#E0644A;stroke:none;}
 body.app-tabs{padding-bottom:var(--app-tab);}
 
 /* Bottom-pinned pieces that would otherwise hide behind the tab bar. */
@@ -305,8 +307,6 @@ html.orma-app #liFiltersMenu .li-seg--choices .li-segbtn small{font:400 11.5px '
 html.orma-app #liFiltersMenu .li-seg--choices .li-segbtn.on{background:#26352A;border-color:#26352A;color:#F5F2E8;}
 html.orma-app #liFiltersMenu .li-seg--choices .li-segbtn.on small{color:#C9D3C6;}
 
-/* Record keeps its blue button while it is the tab you are on. */
-.app-tab--record[aria-current="page"] .app-tab-icon{background:#3E7A91;}
 
 /* Record: Plan a route sits beside Start walk until a walk begins. */
 html.orma-app .wr-plan:not([hidden]){display:flex;align-items:center;justify-content:center;text-decoration:none;}
@@ -363,7 +363,8 @@ html.orma-app body.app-welcome-open{overflow:hidden;}
 .app-welcome-ticks li{display:flex;gap:10px;margin:0 0 9px;font-size:15px;line-height:1.35;color:#E6EEE7;}
 .app-welcome-ticks li::before{content:"✓";flex:0 0 auto;font-weight:700;color:#7FB3C8;}
 .app-welcome-btn{display:block;width:100%;min-height:50px;margin:10px 0 0;padding:13px 16px;border:1px solid rgba(255,255,255,.4);border-radius:14px;background:transparent;color:#FFFFFF;font:600 16px 'Inter',-apple-system,sans-serif;cursor:pointer;}
-.app-welcome-btn.is-main{border-color:#7FB3C8;background:#7FB3C8;color:#173039;font-weight:700;}
+/* The main button on a dark screen is the light one (buttons: one set). */
+.app-welcome-btn.is-main{border-color:#F5F2E8;background:#F5F2E8;color:#2E4034;font-weight:700;}
 .app-welcome-btn:disabled{opacity:.45;cursor:default;}
 .app-welcome-small{margin:14px 0 0;font-size:13.5px;line-height:1.4;color:#C9D4CB;}
 .app-welcome-link{padding:4px 2px;border:0;background:none;color:#FFFFFF;font:700 13.5px 'Inter',-apple-system,sans-serif;text-decoration:underline;cursor:pointer;}

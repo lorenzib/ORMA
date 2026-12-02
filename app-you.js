@@ -29,8 +29,9 @@
     return svg;
   }
   const PAW = '<ellipse cx="12" cy="15" rx="3.7" ry="3.1" fill="currentColor"/><ellipse cx="7.4" cy="10.6" rx="1.4" ry="1.9" fill="currentColor"/><ellipse cx="10.7" cy="8.7" rx="1.4" ry="1.9" fill="currentColor"/><ellipse cx="13.9" cy="8.7" rx="1.4" ry="1.9" fill="currentColor"/><ellipse cx="17" cy="10.6" rx="1.4" ry="1.9" fill="currentColor"/>';
-  const LINE = 'fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"';
-  const GEAR = `<g ${LINE}><circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/></g>`;
+  const LINE = 'fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"';
+  // A cog: the rays-only drawing read as a sun, so a brightness switch.
+  const GEAR = `<g ${LINE}><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></g>`;
   const DOWNLOAD = `<g ${LINE}><path d="M12 4v11M7 10l5 5 5-5"/><path d="M5 20h14"/></g>`;
   const CHECK = `<g ${LINE}><circle cx="12" cy="12" r="7"/><path d="m8.7 12.2 2.1 2.1 4.6-5"/></g>`;
   const CHEVRON = `<path ${LINE} d="M9 5l7 7-7 7"/>`;
@@ -125,7 +126,7 @@
     if(dog){
       words.appendChild(el('div', 'app-you-dogname', dog.name || label('appYou.yourDog', 'Your dog')));
       words.appendChild(el('div', 'app-you-dogline', dog.pending
-        ? label('appYou.pendingDog', 'Sign in to keep this profile')
+        ? label('appYou.pendingDog', 'Log in to keep this profile')
         : (dog.breed ? `${dog.breed} · ` : '') + label('appYou.scored', 'every trail scored for {name}', { name:dog.name || label('appYou.yourDog', 'your dog') })));
       action.textContent = label('appYou.edit', 'Edit');
       action.href = uid ? '/account.html?next=account.html' : '/onboarding.html';
@@ -167,7 +168,7 @@
   function recent(list, uid){
     const section = el('section', 'app-you-section');
     const head = el('div', 'app-you-hrow');
-    head.appendChild(el('h2', 'app-you-h', label('appYou.yourWalks', 'Your walks')));
+    head.appendChild(el('h2', 'app-you-h', label('appYou.yourWalks', 'My walks')));
     if(list.length){
       const all = el('a', 'app-you-all', label('appYou.all', 'All'));
       all.href = '/journal.html';
@@ -177,7 +178,7 @@
     if(!list.length){
       section.appendChild(el('p', 'app-you-empty', uid
         ? label('appYou.noWalks', 'No walks yet. Tap Record to start one.')
-        : label('appYou.signInWalks', 'Sign in to keep a record of your walks.')));
+        : label('appYou.signInWalks', 'Log in to keep a record of your walks.')));
       return section;
     }
     list.slice(0, 3).forEach(entry => {
@@ -224,7 +225,7 @@
       account.href = '/?login=1&next=account.html';
       account.appendChild(icon(CHECK));
       account.appendChild(el('span', 'app-you-linktext', label('appYou.keepWalks', 'Keep walks on all your devices')));
-      account.appendChild(el('span', 'app-you-signin', label('nav.login', 'Sign in')));
+      account.appendChild(el('span', 'app-you-signin', label('nav.login', 'Log in')));
     }
     box.appendChild(account);
     return box;

@@ -235,7 +235,7 @@
       footer.dataset.focusedFooter = 'true';
 
       const groups = footer.querySelectorAll('.hp-footer-grid > div');
-      const groupTitles = ['',['footer.explore','Explore'],['footer.dogCare','Dog care'],['footer.yourWalks','Your walks'],['','ORMA']];
+      const groupTitles = ['',['footer.explore','Trails'],['footer.dogCare','Dog safety'],['footer.yourWalks','My walks'],['','ORMA']];
       groups.forEach((group, index) => {
         const heading = group.querySelector(':scope > .hp-footer-h');
         const title = groupTitles[index];
@@ -688,8 +688,8 @@
       // controls change (login pill vs bell + dog pill).
       linksEl.appendChild(navItem('Trails', 'browse-trails.html', key === 'trails', 'saved.nav.browse'));
       linksEl.appendChild(navItem('Collections', 'collections.html', key === 'collections', 'saved.nav.collections'));
-      linksEl.appendChild(navItem('Safety library', 'safety-guide.html', key === 'safety', 'saved.nav.safety'));
-      linksEl.appendChild(navItem('My walk journal', 'journal.html', key === 'journal', 'saved.nav.journal'));
+      linksEl.appendChild(navItem('Dog safety', 'safety-guide.html', key === 'safety', 'saved.nav.safety'));
+      linksEl.appendChild(navItem('My walks', 'journal.html', key === 'journal', 'saved.nav.journal'));
       if(loggedIn){
         activeBell = buildBell();
         linksEl.appendChild(activeBell);
@@ -718,8 +718,8 @@
             });
           }
           // i18n first, auth-ui's modal copy calls window.t().
-          const script = loadScript('i18n.js?v=20261201-51')
-            .then(() => loadScript('auth-ui.js?v=20261030-1'));
+          const script = loadScript('i18n.js?v=20261201-53')
+            .then(() => loadScript('auth-ui.js?v=20261201-53'));
           // import() inside a classic script resolves against THIS script's
           // URL (the site root), not the page, resolve explicitly against
           // the document so ../ prefixes on trail pages work.
