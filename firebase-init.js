@@ -664,6 +664,59 @@ async function deleteJournalEntry(id) {
   }
 }
 
+// Drawn-route drafts are account data too, so a route drawn on a laptop can
+// be walked on the phone. The device keeps the working list; shape, bounds
+// and the merge live in route-drafts.js, which the Firestore rule mirrors.
+// Pages that do not load route-drafts.js simply do not sync drafts.
+function routeDraftStore() {
+  return window.DoloPawsRouteDrafts || null;
+}
+
+async function getRouteDrafts() {
+  const store = routeDraftStore();
+  if (!currentUser || !store) return { ok: false, entries: [] };
+  try {
+    const snap = await getDocs(collection(db, "users", currentUser.uid, "routeDrafts"));
+    return { ok: true, entries: snap.docs.map(item => store.fromRemote(item.data())).filter(Boolean) };
+  } catch (e) {
+    // An unreachable account must not look like one with no drafts, or the
+    // merge would take every synced draft on this device for deleted.
+    console.error("Failed to load route drafts:", e);
+    return { ok: false, entries: [] };
+  }
+}
+
+async function saveRouteDrafts(drafts) {
+  const store = routeDraftStore();
+  const savedIds = [];
+  if (!currentUser || !store) return { ok: false, savedIds };
+  try {
+    for (const draft of Array.isArray(drafts) ? drafts : []) {
+      const remote = store.toRemote(draft);
+      if (!remote) continue;
+      await setDoc(doc(db, "users", currentUser.uid, "routeDrafts", remote.draftId), remote);
+      savedIds.push(remote.draftId);
+    }
+    return { ok: true, savedIds };
+  } catch (e) {
+    console.error("Failed to save route drafts:", e);
+    return { ok: false, savedIds };
+  }
+}
+
+async function deleteRouteDraft(id) {
+  const store = routeDraftStore();
+  const draftId = store ? store.remoteId(id) : "";
+  if (!currentUser || !draftId) return false;
+  try {
+    await deleteDoc(doc(db, "users", currentUser.uid, "routeDrafts", draftId));
+    return true;
+  } catch (e) {
+    console.error("Failed to remove a route draft:", e);
+    return false;
+  }
+}
+
 // JOURNAL-03 — a walk's photos are files in Firebase Storage, one per photo,
 // at users/{uid}/journal/{entryId}/{photoId}.jpg (storage.rules). The SDK is
 // only loaded by a page that asks for a photo, so other pages pay nothing.
@@ -812,6 +865,9 @@ async function deleteAccount(password) {
       await deleteDoc(entry.ref);
       removedJournalEntries += 1;
     }
+    // Drawn-route drafts are kept in the account as well, and go with it.
+    const routeDrafts = await getDocs(collection(db, "users", uid, "routeDrafts"));
+    for (const draft of routeDrafts.docs) await deleteDoc(draft.ref);
     const outgoingFollows = await getDocs(query(collection(db, "follows"), where("followerUid", "==", uid)));
     const incomingFollows = await getDocs(query(collection(db, "follows"), where("ownerUid", "==", uid)));
     const followRefs = new Map();
@@ -1097,6 +1153,9 @@ window.DoloPawsAuth = {
   getJournalEntries,
   saveJournalEntries,
   deleteJournalEntry,
+  getRouteDrafts,
+  saveRouteDrafts,
+  deleteRouteDraft,
   uploadJournalPhoto,
   getJournalPhoto,
   getJournalPhotoUrl,

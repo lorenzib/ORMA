@@ -356,6 +356,17 @@ describe('drawing interactions', () => {
     expect(lastSent(planner)).toEqual([46.50, 46.52]);
   });
 
+  test('the second click of a double click adds no point', async () => {
+    const planner = loadPlanner({ routeResult:okRoute, onLine:false });
+    const click = planner.map.handlers.click[0];
+    click({ lngLat:{ lat:46.50, lng:11.60 }, point:{ x:1, y:1 }, originalEvent:{ detail:1 } });
+    await flush();
+    const dots = planner.markers.length;
+    click({ lngLat:{ lat:46.50, lng:11.60 }, point:{ x:1, y:1 }, originalEvent:{ detail:2 } });
+    await flush();
+    expect(planner.markers.length).toBe(dots);
+  });
+
   test('with a menu open, a click on the map closes it and adds nothing', async () => {
     const planner = loadPlanner({ routeResult:okRoute, onLine:false });
     const click = await threePointsAndSelectLast(planner);
