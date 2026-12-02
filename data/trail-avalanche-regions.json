@@ -214,6 +214,12 @@
       ],
       "highPoint": 1279
     },
+    "biacesa-san-giovanni-bivacco-arcioni": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 845
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "regions": [
         "IT-25-SO-03"
@@ -1183,6 +1189,12 @@
         "IT-32-TN-18"
       ],
       "highPoint": 763
+    },
+    "ledro-trek-low-pieve-mezzolago": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 851
     },
     "levico-forte-delle-benne": {
       "regions": [
@@ -2268,6 +2280,13 @@
       ],
       "highPoint": 2298
     },
+    "pregasina-punta-larici": {
+      "regions": [
+        "IT-25-BS-02",
+        "IT-32-TN-18"
+      ],
+      "highPoint": 860
+    },
     "primiero-anello-di-valpiana": {
       "regions": [
         "IT-32-TN-13"
@@ -2389,6 +2408,12 @@
         "IT-32-TN-18"
       ],
       "highPoint": 298
+    },
+    "riva-monte-brione-forti": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 306
     },
     "rovereto-camminando-nella-pace": {
       "regions": [

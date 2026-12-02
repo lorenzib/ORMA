@@ -415,8 +415,11 @@ describe('the existing-site verification boundary',()=>{
     // Lavarone, the Tret waterfall viewpoint, SAT 602B in the Val del Ri,
     // the Madonna del Feles in the Parco delle Fratte and the Lago di Santa
     // Colomba.
-    expect(catalogue).toHaveLength(672);
-    expect(currentSiteTrails(catalogue)).toHaveLength(670);
+    // Then 676 and 674 with four north-shore Lake Garda walks: Monte Brione
+    // above Riva, the Ledro Trek Low, Punta Larici and San Giovanni above
+    // Biacesa.
+    expect(catalogue).toHaveLength(676);
+    expect(currentSiteTrails(catalogue)).toHaveLength(674);
   });
 
   test('requires the artwork the public trail page needs',()=>{

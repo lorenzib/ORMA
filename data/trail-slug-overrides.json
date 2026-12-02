@@ -2733,6 +2733,26 @@
       "name": "Up to the Lago di Santa Colomba from Albiano",
       "slug": "albiano-lago-di-santa-colomba",
       "gloss": "a gentle climb from Albiano up a wooded side valley past the Palù Acquadiva reed marsh to the Lago di Santa Colomba, round the lake and back the same way"
+    },
+    "riva-monte-brione-forti": {
+      "name": "The forts of Monte Brione above Riva del Garda",
+      "slug": "monte-brione-forts-riva-del-garda",
+      "gloss": "a loop from Porto San Nicolò at Riva del Garda up the ridge of Monte Brione past four Austro-Hungarian forts, with Lake Garda on both sides, and down the Sentiero della Pace and the lanes of Sant’Alessandro through the olive groves"
+    },
+    "ledro-trek-low-pieve-mezzolago": {
+      "name": "The Ledro Trek Low from Pieve to Mezzolago",
+      "slug": "ledro-trek-low-pieve-mezzolago-loop",
+      "gloss": "a loop from Pieve di Ledro up through the Val dei Molini and along the sunny slope above Lago di Ledro on the Ledro Trek Low, past a Games of Cubes land-art viewpoint, down to Mezzolago and back along the lakeshore"
+    },
+    "pregasina-punta-larici": {
+      "name": "Punta Larici above Pregasina",
+      "slug": "punta-larici-pregasina",
+      "gloss": "a there-and-back walk from the church of Pregasina, high above Lake Garda, along the forest road towards Malga Palaer and up SAT path 422B to Punta Larici, a balcony more than 800 m above the water"
+    },
+    "biacesa-san-giovanni-bivacco-arcioni": {
+      "name": "San Giovanni and the Bivacco Arcioni above Biacesa",
+      "slug": "san-giovanni-bivacco-arcioni-biacesa",
+      "gloss": "a steep there-and-back walk from Biacesa in the Valle di Ledro up an old farm road in the Val Vasotina to the little chapel of San Giovanni and the Bivacco Arcioni, a balcony facing Cima Capi"
     }
   }
 }

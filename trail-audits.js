@@ -82921,6 +82921,275 @@
       ],
       startPoint: { lat: 46.140267, lng: 11.193904, label: "The Palazzetto dello Sport in Albiano, the published start" },
       desc: "A gentle walk from Albiano up a wooded side valley past the Palù Acquadiva reed marsh to the Lago di Santa Colomba, round the lake and back the same way. 6.9 km, about 2 hours."
+    },
+    'riva-monte-brione-forti': {
+      // Hand audit: 2 December 2026, verified on arrival (Lake Garda batch 2, board walk on Outdooractive).
+      // Garda Trentino on Outdooractive: “I Forti del Monte Brione”, drawn on 56 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Riva del Garda (Regolamento di polizia urbana, DCC 182/2013 as amended 2025, Art. 28: lead of at most 1.5 m in places open to the public, muzzle carried, no drinking from fountain spouts). Riserva naturale provinciale Monte Brione and ZSC IT3120075 Monte Brione on about half the line (Provincia di Trento protected-area services): the reserve bans letting dogs roam and leaving the paths. Roads: no tertiary or bigger road; about 2 km of lanes and cycle paths (Via Monte Brione, Via Tenente Miorelli, Via Longa, Via Brione, the Ciclovia Adige–Garda), about a third of the walk. Grade T1; OSM marks about 0.8 km of the Sentiero della Pace as T2 (mountain_hiking): caution line. High point 357 m; Garda Trentino recommends every month: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Porto San Nicolò – Monte Brione – Sant’Alessandro, Riva del Garda",
+      distance: 6.1,
+      elevation: 375,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Porto San Nicolò, as Garda Trentino publishes it (6.1 km, 375 m up and down, 3:00 h, T1): up the ridge of Monte Brione past its forts and back through the olive groves of Sant’Alessandro.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Porto San Nicolò, the small harbour on Viale Rovereto just before the tunnel on the way from Riva del Garda to Torbole. Garda Trentino suggests the car parks of Riva: by the old hospital (Via Rosmini) and the former cemetery (Viale Damiano Chiesa), or the paid car parks at the Terme Romane, the old station, the Ex-agraria and the Area ex-Cattoi on Viale Rovereto. Buses and boats run to Riva.",
+        "sequence": "From Porto San Nicolò take the path that climbs past Forte San Nicolò onto the south ridge of Monte Brione. Follow the Sentiero della Pace, marked white and red with a green sign of a white dove, up the ridge past Forte Garda and the Batteria di Mezzo to Forte Sant’Alessandro near the top, crossing Via Monte Brione on the way, with Riva on one side and Torbole on the other. Beyond the top, follow the Sentiero della Pace down the north side to Campetel, then the lanes Via Tenente Miorelli and Via Sisto Mazzoldi down to Sant’Alessandro. Turn left onto Via Longa and follow it south through the olive groves of Colombera, past the Roman necropolis and the church of Santi Pietro e Paolo, and on Via Brione and the cycle path back to Porto San Nicolò.",
+        "switches": "From Porto San Nicolò, the path past Forte San Nicolò onto the ridge; the Sentiero della Pace (white-red, green dove sign) up past Forte Garda and the Batteria di Mezzo to Forte Sant’Alessandro; down the north side to Campetel; Via Tenente Miorelli and Via Sisto Mazzoldi to Sant’Alessandro; left on Via Longa past Colombera and Santi Pietro e Paolo; Via Brione and the cycle path back to Porto San Nicolò.",
+        "sources": [
+          {
+            "label": "Garda Trentino, I Forti del Monte Brione (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/1522644",
+            "authority": "Garda Trentino",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Olive trees on the way down from Monte Brione, looking over the vineyards of Riva to Lake Garda (giocomai on Mapillary, CC BY-SA 4.0), 11 October 2025, 6 m from the line.",
+        route: "Official loop of 6.1 km from Porto San Nicolò on Viale Rovereto in Riva del Garda, as Garda Trentino on Outdooractive publishes it; the stored line is drawn on 56 OSM ways along the published line, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Porto San Nicolò up the ridge of Monte Brione on the Sentiero della Pace (white-red, with a green dove sign) past Forte San Nicolò, Forte Garda, the Batteria di Mezzo and Forte Sant’Alessandro; down the north side to Campetel and Sant’Alessandro, then Via Longa and Via Brione back to Porto San Nicolò.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.4, km 3.8, km 4.3 (OSM nodes 298253592, 4503218892, 317173442, 300803235).",
+        elevation: "Official: 6.1 km, 375 m up and down, 3:00 h, T1, between 66 m (Porto San Nicolò) and 357 m (Monte Brione) (Garda Trentino on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Garda Trentino, “I Forti del Monte Brione” (Outdooractive tour 1522644, with figures, directions and line)",
+          "Comune di Riva del Garda, Regolamento di polizia urbana (DCC 182 of 9 September 2013, amended by DCC 26 of 28 July 2025), Art. 28 “Cani”: c.1 a) dogs always on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks; c.1 b) a muzzle carried, to put on if there is a risk to people or animals or if the authorities ask; c.2: dogs may not drink straight from the spout of public fountains; c.5: no dogs in children’s play areas or places of worship",
+          "Provincia autonoma di Trento, Riserva naturale provinciale Monte Brione, permitted activities and bans: no letting dogs or other pets roam; no leaving the paths (except owners and tenants); no bikes off the signed route",
+          "Provincia autonoma di Trento protected-area services: Riserva naturale provinciale Monte Brione and ZSC IT3120075 Monte Brione on about half the line",
+          "OpenStreetMap ways along the board’s line (56 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 0.8 km of the Sentiero della Pace is mountain path (T2) on the descent: stony and steep in places, sure footing needed","The forts are old military ruins with drops, tunnels and steps: keep your dog on the lead and out of them","Little shade on the south ridge: in summer go early or late, and carry water for your dog","About 2 km on lanes and cycle paths in Sant’Alessandro and at Porto San Nicolò: keep your dog close for bikes and cars"],
+      terrainType: "Ridge paths, steps, old military tracks and village lanes",
+      shadeDescription: "Partly shaded by holm oaks and scrub on the ridge; open in the olive groves and on the lanes of Sant’Alessandro.",
+      terrainDescription: "Monte Brione is the long hill between Riva del Garda and Torbole, at the head of Lake Garda. Until 1918 this was the southern border of Austria-Hungary, which built a fortified line across the hill: Forte San Nicolò by the lake, the Batteria di Mezzo, Forte Garda and Forte Sant’Alessandro near the top. The hill is now a provincial nature reserve and a Natura 2000 site for its Mediterranean flora, with holm oak, broom and more than 20 kinds of orchid. The walk climbs the ridge with the lake on both sides and comes down through the olive groves of Sant’Alessandro.",
+      waterDescription: "OSM maps drinking water at Porto San Nicolò at the start, near Forte Garda at about km 0.5 and in Sant’Alessandro at about km 4.9. Riva does not allow dogs to drink straight from fountain spouts: bring a bowl.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m for the whole walk, and carry a muzzle: Riva del Garda requires both in places open to the public. On Monte Brione, a nature reserve, dogs may not roam and walkers must stay on the paths. Riva also forbids letting dogs drink straight from the spout of public fountains: bring a bowl.",
+      tips: "Park in Riva or come by bus or boat: 6.1 km with 375 m of climb, about 3 h as Garda Trentino gives. Good all year; best from autumn to spring, as the ridge is hot in summer. The Museo Alto Garda (MAG) runs guided visits to the forts.",
+      sourceLinks: [
+        { label: "Garda Trentino, I Forti del Monte Brione (Outdooractive)", url: "https://www.outdooractive.com/it/r/1522644" },
+        { label: "Comune di Riva del Garda, Regolamento di polizia urbana (PDF), Art. 28", url: "https://www.comune.rivadelgarda.tn.it/content/download/20713/472542/file/Regolamento_di_Polizia_urbana.pdf" },
+        { label: "Provincia autonoma di Trento, Riserva naturale provinciale Monte Brione: permitted activities and bans", url: "https://www.provincia.tn.it/News/Approfondimenti/Riserva-naturale-provinciale-Monte-Brione-attivita-ammesse-e-divieti" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.878435, lng: 10.857317, label: "Porto San Nicolò on Viale Rovereto in Riva del Garda, the published start" },
+      desc: "A loop from Porto San Nicolò at Riva del Garda up the ridge of Monte Brione past four Austro-Hungarian forts, with Lake Garda below on both sides, and back down through the olive groves of Sant’Alessandro. 6.1 km, about 3 h."
+    },
+    'ledro-trek-low-pieve-mezzolago': {
+      // Hand audit: 2 December 2026, verified on arrival (Lake Garda batch 2, board walk on Outdooractive).
+      // Garda Trentino on Outdooractive: “Ledro Trek Low short”, drawn on 55 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Ledro (Regolamento di polizia urbana, DCC 1/2025, Art. 28: lead of at most 1.5 m in places open to the public, no drinking from fountain spouts, no dogs on beaches outside marked places). No park, reserve or Natura 2000 site on the line (Provincia di Trento protected-area services). Roads: about 140 m on the SS240 (Via Nuova, primary) at the start and the end in Pieve, under 300 m; lanes (Via Capitan Rabaglia, Via dei Molini, Via Dromaè and the streets of Mezzolago) about 27%, under half. Published grade T2; OSM marks about 2.3 km of the Ledro Trek Low path as T2: caution line. High point 847 m; Garda Trentino recommends every month.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pieve di Ledro – Val dei Molini – Mezzolago – Lago di Ledro, Ledro",
+      distance: 6.8,
+      elevation: 226,
+      hours: '2.25',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Pieve di Ledro, as Garda Trentino publishes it (6.8 km, 226 m up, 228 m down, 2:15 h, T2): up the sunny slope above the lake on the Ledro Trek Low and back along the shore from Mezzolago.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Garda Trentino info point on Via Nuova in the centre of Pieve di Ledro, by the lake; there are car parks in Pieve near the start. Bus 214 runs from Riva del Garda to the Valle di Ledro.",
+        "sequence": "From the centre of Pieve di Ledro take Via Capitan Rabaglia and follow SAT path 454 up Via dei Molini into the Val dei Molini, as far as the first hairpin. There take the path on the right and follow the Ledro Trek Low signs towards Mezzolago, along the sunny south-facing slope above the lake, past a Games of Cubes land-art installation at a viewpoint. At Mezzolago go down Via Dromaè, cross the village through the Contrà del Pase, a street with paintings on the house walls, and go down to the lakeshore. Follow the lakeside promenade towards Pieve di Ledro, back to the start.",
+        "switches": "Via Capitan Rabaglia; SAT path 454 up Via dei Molini to the first hairpin; the path on the right, Ledro Trek Low signs towards Mezzolago; past the Games of Cubes viewpoint; down Via Dromaè into Mezzolago; through the Contrà del Pase to the lakeshore; the lakeside promenade back to Pieve di Ledro.",
+        "sources": [
+          {
+            "label": "Garda Trentino, Ledro Trek Low short (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/813081575",
+            "authority": "Garda Trentino",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Games of Cubes land-art viewpoint above Lago di Ledro, on the Ledro Trek Low (malle1602 on Mapillary, CC BY-SA 4.0), 22 May 2026, 0 m from the line.",
+        route: "Official loop of 6.8 km from The Garda Trentino info point in Pieve di Ledro, as Garda Trentino on Outdooractive publishes it; the stored line is drawn on 55 OSM ways along the published line, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the info point in Pieve di Ledro up Via Capitan Rabaglia and SAT path 454 in the Val dei Molini to the first hairpin; right on the Ledro Trek Low to Mezzolago; down Via Dromaè and through the Contrà del Pase to the lake; the lakeside promenade back to Pieve.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 0.2, km 0.2 (OSM nodes 1726617948, 5907655290, 409525794, 4414912271).",
+        elevation: "Official: 6.8 km, 226 m up and 228 m down, 2:15 h, T2, between 652 m and 847 m (Garda Trentino on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Garda Trentino, “Ledro Trek Low short” (Outdooractive tour 813081575, with figures, directions and line)",
+          "Comune di Ledro, Regolamento di polizia urbana (DCC 1 of 3 February 2025), Art. 28 “Cani”: c.1 dogs always on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks; c.2: dogs may not drink straight from the spout of public fountains; c.5: no dogs in children’s play areas, places of worship, or on beaches outside the places marked for them",
+          "Provincia autonoma di Trento protected-area services: no park, reserve or Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (55 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.3 km of the Ledro Trek Low is mountain path (T2): narrow and stony in places, sure footing needed","About 140 m on the SS240 (Via Nuova) at the start and the end in Pieve di Ledro: keep your dog on a short lead there","The lakeside promenade and the cycle path along the lake are busy with bikes in summer: keep your dog close","Ledro does not allow dogs on its beaches outside the places marked for them: stay on the promenade"],
+      terrainType: "Village lanes, a mountain path along the slope and a lakeside promenade",
+      shadeDescription: "Partly wooded on the climb through the Val dei Molini; the Ledro Trek Low runs along a sunny south-facing slope; some trees along the lakeshore.",
+      terrainDescription: "A short loop on the north shore of Lago di Ledro, a mountain lake in the valley above Riva del Garda. From Pieve di Ledro the path climbs through the Val dei Molini, the valley of the old mills, and runs along the sunny slope above the lake on the Ledro Trek Low, with views over the water and a wooden Games of Cubes installation at one viewpoint. It comes down into the village of Mezzolago, through the Contrà del Pase with its painted walls, and back to Pieve along the lakeshore.",
+      waterDescription: "OSM maps drinking water at the Fontana di Pieve at about km 0.3, at several points in Mezzolago between km 3.3 and km 4.5, near the lake at about km 5.1 and back in Pieve at about km 6.3. Ledro does not allow dogs to drink straight from fountain spouts: bring a bowl.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m for the whole walk: Ledro requires one in places open to the public. Dogs may not drink straight from the spout of public fountains, so bring a bowl, and are not allowed on the beaches outside the places marked for them.",
+      tips: "Park in Pieve di Ledro, or take bus 214 from Riva del Garda: 6.8 km with 226 m of climb, about 2 h 15 as Garda Trentino gives. Good all year; on a winter morning the north shore gets the sun.",
+      sourceLinks: [
+        { label: "Garda Trentino, Ledro Trek Low short (Outdooractive)", url: "https://www.outdooractive.com/it/r/813081575" },
+        { label: "Comune di Ledro, Regolamento di polizia urbana 2025 (PDF), Art. 28", url: "https://www.comune.ledro.tn.it/content/download/2660/37254/file/Regolamento_di_Polizia_Urbana_03.02.2025.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.8894, lng: 10.729355, label: "The Garda Trentino info point in Pieve di Ledro, the published start" },
+      desc: "A loop from Pieve di Ledro up the Val dei Molini and along the sunny slope above Lago di Ledro on the Ledro Trek Low, past a land-art viewpoint, then down through Mezzolago and back along the lakeshore. 6.8 km, about 2 h 15."
+    },
+    'pregasina-punta-larici': {
+      // Hand audit: 2 December 2026, verified on arrival (Lake Garda batch 2, board walk on Outdooractive).
+      // Garda Trentino on Outdooractive: “Punta Larici”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes up to Punta Larici and back, and its 7 km already includes the way back (“Rientro dallo stesso percorso”; no doubling). Commune: Riva del Garda (Pregasina belongs to it; Regolamento di polizia urbana, DCC 182/2013 as amended 2025, Art. 28: lead of at most 1.5 m in places open to the public, muzzle carried). Rete di Riserve Alpi Ledrensi on most of the line (a network of reserves with no dog rule); no Natura 2000 site (Provincia di Trento protected-area services). Roads: about 200 m of the Pregasina road (Località Pregasina, tertiary) at the start, walked twice, under 300 m; no lanes. Grade T2, and the page warns that SAT path 422B to the top is “piuttosto esposto”: caution line; OSM marks about 0.8 km near the top as T2. High point 903 m; Garda Trentino recommends March to November.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pregasina – Strada forestale Palaer – Bocca Larici – Punta Larici, Riva del Garda",
+      distance: 7,
+      elevation: 406,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as Garda Trentino draws it: from Pregasina along the forest road and up SAT path 422B to Punta Larici and back (7 km in all, 406 m up, 2:45 h, T2).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the church of San Giorgio in Pregasina, the village perched above Lake Garda: leave the SS240 of the Val di Ledro at the turn-off for Pregasina and follow the provincial road into the village. Bus 214 from Riva del Garda stops at Pregasina, but not often; a private shuttle runs on booking.",
+        "sequence": "From the little church of Pregasina take the forest road towards Malga Palaer and follow it as it climbs gently through the woods, past the wayside shrine of Santa Barbara and an old lime kiln, to the saddle of Bocca Larici. There take SAT path 422B, which climbs to Punta Larici, a viewpoint high above the lake. The path is quite exposed, so go carefully. Come back the same way to Pregasina.",
+        "switches": "From the church of Pregasina, the forest road towards Malga Palaer; past the Santa Barbara shrine to Bocca Larici; SAT path 422B up to Punta Larici, with care on the exposed stretch; back the same way.",
+        "sources": [
+          {
+            "label": "Garda Trentino, Punta Larici (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/28287877",
+            "authority": "Garda Trentino",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Pregasina and the head of Lake Garda from the start of the walk, with Monte Brione by the shore (stephi2205 on Mapillary, CC BY-SA 4.0), 17 August 2015, 3 m from the line.",
+        route: "Official one-way walk of 7 km from The car park by the church of Pregasina, as Garda Trentino on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church of Pregasina, the forest road towards Malga Palaer (path 422, then 422B) to Bocca Larici and SAT path 422B up to Punta Larici; back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 0.1, km 0.1 (OSM nodes 301337403, 301504427, 5279738942, 1316475978).",
+        elevation: "Official: 7 km there and back, 406 m up and 405 m down, 2:45 h, T2, between 517 m and 903 m (Garda Trentino on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Garda Trentino, “Punta Larici” (Outdooractive tour 28287877, with figures, directions and line)",
+          "Comune di Riva del Garda, Regolamento di polizia urbana (DCC 182 of 9 September 2013, amended by DCC 26 of 28 July 2025), Art. 28 “Cani”: c.1 a) dogs always on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks; c.1 b) a muzzle carried, to put on if there is a risk to people or animals or if the authorities ask; c.2: dogs may not drink straight from the spout of public fountains; c.5: no dogs in children’s play areas or places of worship",
+          "Provincia autonoma di Trento protected-area services: Rete di Riserve Alpi Ledrensi on most of the line (no dog rule); no Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The last stretch up to Punta Larici is quite exposed, as Garda Trentino warns, with steep drops to the lake: keep your dog on a short lead and turn back if in doubt","About 0.8 km of mountain path (T2) near the top: stony, sure footing needed","About 200 m on the Pregasina road at the start and the end: keep your dog close for cars","The forest road is popular with mountain bikes: keep your dog close"],
+      terrainType: "Forest road and a stony mountain path",
+      shadeDescription: "About half in the woods along the forest road; the saddle and the top of Punta Larici are open.",
+      terrainDescription: "Pregasina is a small village perched above the north-western shore of Lake Garda, in the commune of Riva del Garda. A forest road climbs gently through the woods towards Malga Palaer, past a wayside shrine and an old lime kiln, to the saddle of Bocca Larici. From there a short, steep and exposed path leads to Punta Larici, a rocky balcony more than 800 m above the water with one of the widest views over the northern lake.",
+      waterDescription: "OSM maps drinking water in Pregasina at the start, between km 0 and km 0.2. There is no water on the way: bring enough for your dog, and a bowl.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m and carry a muzzle: Riva del Garda, to which Pregasina belongs, requires both in places open to the public. Riva also forbids letting dogs drink straight from the spout of public fountains.",
+      tips: "Park by the church of Pregasina: 7 km there and back with 406 m of climb, about 2 h 45 as Garda Trentino gives. Garda Trentino recommends March to November. On the way up, the Regina Mundi statue is another fine viewpoint over the lake.",
+      sourceLinks: [
+        { label: "Garda Trentino, Punta Larici (Outdooractive)", url: "https://www.outdooractive.com/it/r/28287877" },
+        { label: "Comune di Riva del Garda, Regolamento di polizia urbana (PDF), Art. 28", url: "https://www.comune.rivadelgarda.tn.it/content/download/20713/472542/file/Regolamento_di_Polizia_urbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":5.7,"note":"On the way down, the board’s own line runs about 35 m past the junction with the short 422B path on the forest road and turns back: a drawing overshoot in the board’s line, kept as drawn."}],
+      startPoint: { lat: 45.851286, lng: 10.824458, label: "The car park by the church of Pregasina, the published start" },
+      desc: "A there-and-back walk from Pregasina, high above Lake Garda, along a forest road and up a short exposed path to Punta Larici, one of the finest viewpoints over the northern lake. 7 km, about 2 h 45."
+    },
+    'biacesa-san-giovanni-bivacco-arcioni': {
+      // Hand audit: 2 December 2026, verified on arrival (Lake Garda batch 2, board walk on Outdooractive).
+      // Garda Trentino on Outdooractive: “Chiesa di San Giovanni – Bivacco Arcioni”, drawn there and back on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes up to San Giovanni and the Bivacco Arcioni and back, and its 4.7 km already includes the way back (“Ritorno lungo l’itinerario percorso all’andata”; no doubling). Commune: Ledro (Biacesa; Regolamento di polizia urbana, DCC 1/2025, Art. 28: lead of at most 1.5 m in places open to the public, no drinking from fountain spouts). Rete di Riserve Alpi Ledrensi on a small part of the line (no dog rule); no Natura 2000 site (Provincia di Trento protected-area services). Roads: no tertiary or bigger road; village lanes in Biacesa (Via dei Toiane, Via per Caregna) about 21%, under half. Graded Facile; OSM marks about 0.9 km of the farm road as T2: caution line. High point 841 m; Garda Trentino recommends May to November.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Biacesa – Val Vasotina – San Giovanni – Bivacco Arcioni, Ledro",
+      distance: 4.7,
+      elevation: 553,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as Garda Trentino draws it: from Biacesa up to the chapel of San Giovanni and the Bivacco Arcioni and back (4.7 km in all, 553 m up, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the large car park by the sports field in Biacesa, in the Valle di Ledro. Coming up from Riva del Garda, turn left at the only traffic light in the village, climb between the houses and take the second road on the right, which leads on the level to the sports field.",
+        "sequence": "From the car park walk back to the SAT signs for path 417 and turn right between the houses. At the next fork go right again and leave the village on a lane that starts to climb; at the fork at the edge of the village keep left, uphill. After about 300 m, at the junction with path 470, the Senter del Bech, go straight on along the gravel road. Keep climbing on the farm road past a few meadows. At the first hairpin keep right, ignoring the path that climbs straight up (SAT sign). The road narrows as it climbs the wooded slope; at two more forks keep right. You come out in a clearing by the little chapel of San Giovanni, looking down on Biacesa. For the Bivacco Arcioni take the level path from the chapel to the left: a few hundred metres, a few minutes. Come back the same way.",
+        "switches": "Back to the SAT 417 signs, right between the houses; right at the next fork, out of the village; left uphill at the edge of the village; straight on past the junction with path 470 (Senter del Bech); the farm road past the meadows; right at the first hairpin, not the path straight up; right at two more forks; the chapel of San Giovanni; the level path left to the Bivacco Arcioni; back the same way.",
+        "sources": [
+          {
+            "label": "Garda Trentino, Chiesa di San Giovanni – Bivacco Arcioni (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/2807320",
+            "authority": "Garda Trentino",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel of San Giovanni above Biacesa, at the top of the walk (Naioli on Wikimedia Commons, CC BY-SA 4.0), 8 August 2021, 8 m from the line.",
+        route: "Official one-way walk of 4.7 km from The car park by the sports field in Biacesa, as Garda Trentino on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 24 OSM ways along the published line out and back, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the sports field in Biacesa, SAT path 417 through the village and up the farm road in the Val Vasotina, keeping right at the hairpin and the forks, to the chapel of San Giovanni and the level path to the Bivacco Arcioni; back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, the start (OSM nodes 416944337, 416944347, 416944349, 416944351).",
+        elevation: "Official: 4.7 km there and back, 553 m up and 551 m down, 2:30 h, Facile, between 405 m (Biacesa sports field) and 841 m (San Giovanni) (Garda Trentino on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Garda Trentino, “Chiesa di San Giovanni – Bivacco Arcioni” (Outdooractive tour 2807320, with figures, directions and line)",
+          "Comune di Ledro, Regolamento di polizia urbana (DCC 1 of 3 February 2025), Art. 28 “Cani”: c.1 dogs always on a lead of at most 1.5 m in urban areas and places open to the public, except in the dog areas the commune marks; c.2: dogs may not drink straight from the spout of public fountains; c.5: no dogs in children’s play areas, places of worship, or on beaches outside the places marked for them",
+          "Provincia autonoma di Trento protected-area services: Rete di Riserve Alpi Ledrensi on a small part of the line (no dog rule); no Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["A steep climb all the way, as Garda Trentino warns: 553 m in about 2.4 km on a farm road that narrows as it climbs","About 0.9 km of the farm road is mountain path (T2) by OSM: stony, sure footing needed","No water after the village: carry enough for your dog","About 1 km on the lanes of Biacesa at the start and the end: keep your dog close for cars"],
+      terrainType: "Village lanes, a steep old farm road and a woodland path",
+      shadeDescription: "Mostly in the woods on the slope of Cima Rocca; open by the meadows above the village and in the clearing at San Giovanni.",
+      terrainDescription: "A short, steep walk from Biacesa, the first village of the Valle di Ledro above Riva del Garda. An old farm road climbs through the Val Vasotina on the wooded slope of Cima Rocca to the small chapel of San Giovanni, which can be seen from the village below. A level path leads on in a few minutes to the Bivacco Arcioni, a hut that looks across to Cima Capi.",
+      waterDescription: "OSM maps drinking water in Biacesa at the start and in the first half-kilometre; Garda Trentino says there is no water after the village. Ledro does not allow dogs to drink straight from fountain spouts: bring a bowl and enough water for the climb.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Ledro requires one in places open to the public. Dogs may not drink straight from the spout of public fountains, so bring a bowl.",
+      tips: "Park by the sports field in Biacesa: 4.7 km there and back with 553 m of climb, about 2 h 30 as Garda Trentino gives. Garda Trentino recommends May to November; the climb is steep but short.",
+      sourceLinks: [
+        { label: "Garda Trentino, Chiesa di San Giovanni – Bivacco Arcioni (Outdooractive)", url: "https://www.outdooractive.com/it/r/2807320" },
+        { label: "Comune di Ledro, Regolamento di polizia urbana 2025 (PDF), Art. 28", url: "https://www.comune.ledro.tn.it/content/download/2660/37254/file/Regolamento_di_Polizia_Urbana_03.02.2025.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.86563, lng: 10.806843, label: "The car park by the sports field in Biacesa, the published start" },
+      desc: "A steep there-and-back walk from Biacesa in the Valle di Ledro up an old farm road to the little chapel of San Giovanni and the Bivacco Arcioni, with a view down on the village and across to Cima Capi. 4.7 km, about 2 h 30."
     }
   };
 

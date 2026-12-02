@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T12:58:07.542Z",
+  "generatedAt": "2026-12-02T15:14:51.990Z",
   "regions": {
     "dolomites": {
-      "trailCount": 407,
-      "trails": "data/regions/dolomites-trails.js?v=27a6d06b76cd",
+      "trailCount": 411,
+      "trails": "data/regions/dolomites-trails.js?v=e7d3efbc8e93",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -412,6 +412,10 @@
         "mezzolombardo-val-del-ri": "data/trail-details/mezzolombardo-val-del-ri.js?v=e914521a5d36",
         "bosentino-madonna-del-feles": "data/trail-details/bosentino-madonna-del-feles.js?v=ef40c8a915b0",
         "albiano-lago-di-santa-colomba": "data/trail-details/albiano-lago-di-santa-colomba.js?v=2912e634b4a1",
+        "riva-monte-brione-forti": "data/trail-details/riva-monte-brione-forti.js?v=71c7d586aeae",
+        "ledro-trek-low-pieve-mezzolago": "data/trail-details/ledro-trek-low-pieve-mezzolago.js?v=d35ab4c165da",
+        "biacesa-san-giovanni-bivacco-arcioni": "data/trail-details/biacesa-san-giovanni-bivacco-arcioni.js?v=151e4d2f9d12",
+        "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1192,6 +1196,10 @@
     "mezzolombardo-val-del-ri": "dolomites",
     "bosentino-madonna-del-feles": "dolomites",
     "albiano-lago-di-santa-colomba": "dolomites",
+    "riva-monte-brione-forti": "dolomites",
+    "ledro-trek-low-pieve-mezzolago": "dolomites",
+    "biacesa-san-giovanni-bivacco-arcioni": "dolomites",
+    "pregasina-punta-larici": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2131,6 +2139,10 @@
     "mezzolombardo-val-del-ri": "val-del-ri-mezzolombardo-fai",
     "bosentino-madonna-del-feles": "madonna-del-feles-parco-delle-fratte",
     "albiano-lago-di-santa-colomba": "albiano-lago-di-santa-colomba",
+    "riva-monte-brione-forti": "monte-brione-forts-riva-del-garda",
+    "ledro-trek-low-pieve-mezzolago": "ledro-trek-low-pieve-mezzolago-loop",
+    "biacesa-san-giovanni-bivacco-arcioni": "san-giovanni-bivacco-arcioni-biacesa",
+    "pregasina-punta-larici": "punta-larici-pregasina",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2805,6 +2817,10 @@
     "val-del-ri-mezzolombardo-fai": "mezzolombardo-val-del-ri",
     "madonna-del-feles-parco-delle-fratte": "bosentino-madonna-del-feles",
     "albiano-lago-di-santa-colomba": "albiano-lago-di-santa-colomba",
+    "monte-brione-forts-riva-del-garda": "riva-monte-brione-forti",
+    "ledro-trek-low-pieve-mezzolago-loop": "ledro-trek-low-pieve-mezzolago",
+    "san-giovanni-bivacco-arcioni-biacesa": "biacesa-san-giovanni-bivacco-arcioni",
+    "punta-larici-pregasina": "pregasina-punta-larici",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
