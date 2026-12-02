@@ -5481,6 +5481,22 @@
       "quote": "Distanza 11,2 km · Durata 3:25 h · Salita 355 m · Discesa 355 m · T1, Media · “Attraversa i villaggi, le campagne, le selve e zone naturalistiche”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T09:00:00.000Z"
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "url": "https://www.outdooractive.com/it/r/59097614",
+      "publisher": "Région Dents du Midi SA (the tourist board of Val-d’Illiez, Champéry and Troistorrents, on Outdooractive)",
+      "name": "Sentier des abeilles (sentier apicole)",
+      "quote": "Distanza 9,9 km · Durata 2:45 h · Salita 300 m · Discesa 300 m · Facile · “L’intero percorso è di circa 5 km (10 km andata e ritorno)”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T14:00:00.000Z"
+    },
+    "dents-du-midi-champoussin-frachette": {
+      "url": "https://www.outdooractive.com/it/r/805147113",
+      "publisher": "Région Dents du Midi SA (the tourist board of Val-d’Illiez, Champéry and Troistorrents, on Outdooractive)",
+      "name": "Légende de Frâchette",
+      "quote": "Distanza 6,3 km · Durata 2:30 h · Salita 360 m · Discesa 360 m · Media · “Frâchette - Chez Gaby - Fattoria Gaby - Cappella - Le Virage - Sur Crête - Frâchette”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T14:00:00.000Z"
     }
   }
 }

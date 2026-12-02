@@ -100,6 +100,8 @@ window.ORMA_TRAIL_NAMES_IT = {
   "cortina-passeggiata-gourmet": "Passeggiata gourmet",
   "cortina-sotecordes": "Escursione di Sotecordes",
   "cortina-zumeles-val-padeon": "Forcella Zumeles e Val Padeon",
+  "dents-du-midi-champoussin-frachette": "Anello della Leggenda di Frâchette sopra Champoussin",
+  "dents-du-midi-morgins-sentier-des-abeilles": "Il sentiero delle api lungo la Vièze da Morgins",
   "dolomitiunesco-lavaze-malga-costa": "Da Passo Lavazè a Malga Costa, andata e ritorno",
   "dolomitiunesco-pecol-malga-pioda": "Da Pecòl a Malga Pioda, andata e ritorno",
   "dolomitiunesco-val-san-nicolo": "Val San Nicolò fino alle cascate di Jonta, andata e ritorno",

@@ -3255,6 +3255,16 @@
       "hours": 7.6,
       "noSunShare": 0,
       "points": 20
+    },
+    "dents-du-midi-champoussin-frachette": {
+      "hours": 4.9,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "hours": 3.2,
+      "noSunShare": 0.1,
+      "points": 20
     }
   }
 }

@@ -461,8 +461,10 @@ describe('the existing-site verification boundary',()=>{
     // Gandria, the old path from Melide to Carona, the path of the senses
     // at Vico Morcote, the San Grato botanical path, the Sentiero delle
     // meraviglie at Novaggio and Passeggiare in Capriasca.
-    expect(catalogue).toHaveLength(722);
-    expect(currentSiteTrails(catalogue)).toHaveLength(720);
+    // Then 724 and 722 with the first Val d’Illiez walks: the bee trail at
+    // Morgins and the Frâchette loop at Champoussin.
+    expect(catalogue).toHaveLength(724);
+    expect(currentSiteTrails(catalogue)).toHaveLength(722);
   });
 
   test('requires the artwork the public trail page needs',()=>{

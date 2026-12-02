@@ -100,6 +100,8 @@
     'cortina-passeggiata-gourmet': "Passeggiata gourmet",
     'cortina-sotecordes': "Escursione di Sotecordes",
     'cortina-zumeles-val-padeon': "Forcella Zumeles and Val Padeon",
+    'dents-du-midi-champoussin-frachette': "Légende de Frâchette loop above Champoussin",
+    'dents-du-midi-morgins-sentier-des-abeilles': "Bee trail along the Vièze from Morgins",
     'dolomitiunesco-lavaze-malga-costa': "Passo Lavazè to Malga Costa",
     'dolomitiunesco-pecol-malga-pioda': "Pecòl to Malga Pioda",
     'dolomitiunesco-val-san-nicolo': "Val San Nicolò to the Jonta waterfalls",

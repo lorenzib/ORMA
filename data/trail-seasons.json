@@ -1475,6 +1475,39 @@
         "highPoint": 2404
       }
     },
+    "dents-du-midi-champoussin-frachette": {
+      "highPoint": 1703,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1703
+      }
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "highPoint": 1551,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Région Dents du Midi on Outdooractive: recommended months May to November",
+          "url": "https://www.outdooractive.com/it/r/59097614",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "eggental-dal-passo-costalunga-al-lago-di-carezza": {
       "highPoint": 1762,
       "recommended": {

@@ -2983,6 +2983,16 @@
       "name": "Passeggiare in Capriasca from Tesserete",
       "slug": "passeggiare-in-capriasca-tesserete-loop",
       "gloss": "a loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, by Cagiallo, Sarone and Lugaggia, the Vorio wetlands, Vaglio and Sala Capriasca, up to the Capuchin convent of Bigorio and back down to Tesserete"
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "name": "Bee trail along the Vièze from Morgins",
+      "slug": "morgins-bee-trail-along-the-vieze-and-back",
+      "gloss": "a gentle walk from the village of Morgins up the wooded banks of the Vièze, over its many wooden footbridges and past twenty boards about bees, into the Vallon de They, and back the same way"
+    },
+    "dents-du-midi-champoussin-frachette": {
+      "name": "Légende de Frâchette loop above Champoussin",
+      "slug": "champoussin-legende-de-frachette-loop",
+      "gloss": "a family story trail from the Frâchette shelter above Val-d’Illiez over the pastures to the alp restaurants of Chez Gaby, down through the hamlet of Champoussin and back up through the woods, facing the Dents du Midi"
     }
   }
 }

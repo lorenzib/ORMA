@@ -86273,6 +86273,141 @@
       sideTrips: [{"km":6.24,"note":"A short side trip the board’s own line makes near Vaglio, about 140 m out and back."},{"km":7.88,"note":"A short side trip the board’s own line makes by Sala Capriasca, about 95 m out and back."}],
       startPoint: { lat: 46.066111, lng: 8.966093, label: "Tesserete, by the bus terminal and the Lugano Region office, the published start" },
       desc: "A long loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, up to the Capuchin convent of Bigorio and back: about 11.2 km, 3 h 25."
+    },
+    'dents-du-midi-morgins-sentier-des-abeilles': {
+      // Hand audit: 3 December 2026, verified on arrival (Chablais batch 1, walks from Région Dents du Midi on Outdooractive).
+      // Région Dents du Midi on Outdooractive: “Sentier des abeilles (sentier apicole)”, drawn on 113 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Troistorrents (Morgins). No federal hunting reserve, bird reserve, park, wildlife rest zone, moor or floodplain on the line (geo.admin.ch identify). Out and back on the same path, as the board draws and times it (about 5 km each way, 9.9 km in all). Roads: 320 m of service lanes in Morgins at the start and end, 20 m of the Route de Morgins (secondary) crossed; the rest is the Chemin des Ponts path (local route 6) and forest and alp tracks. OSM hiking only; board Facile, T1. Dog rules: lead in the village (Troistorrents police regulation, art. 34) and near farm animals (Valais LALPA, art. 30). The page also says one may walk only part of the trail and may go on to Tovassière, and suggests the Chemin des Planètes as another way back: onward and return options, not variants of the walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Morgins, Place du 6 Août – Chemin des Ponts along the Vièze – En They – Sassex – the last bee-trail board below Tovassière, and back (Troistorrents)",
+      distance: 9.8,
+      elevation: 300,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out and back on the same path, as the board draws and times it: about 4.9 km up the Vièze from Morgins to the last board of the bee trail, then back (9.9 km, 300 m of climb, 2:45 h in all).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the Place du 6 Août in Morgins, by the church, where the first board of the bee trail shows the whole route (buses from Monthey and Troistorrents stop in the village).",
+        "sequence": "Follow the bee-trail boards and the signs of the Chemin des Ponts (local route 6) down to the Vièze. The path climbs gently upstream through the woods, crossing and recrossing the river on small wooden footbridges, past the Eau Rouge iron spring. After about 2.8 km it comes out by the farm restaurant of the Vieux They at En They, joins the alp track for a few metres, and goes on along the river to Sassex. The trail ends at its last board, about 4.9 km from Morgins, below the bee-breeding station of Tovassière. Come back the same way to Morgins.",
+        "switches": "From the Place du 6 Août down to the Vièze on the Chemin des Ponts (route 6); upstream over the wooden footbridges past the Eau Rouge spring; by the Vieux They farm restaurant at En They after 2.8 km; on along the river to Sassex; the last board of the bee trail below Tovassière, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Région Dents du Midi, Sentier des abeilles (sentier apicole)",
+            "url": "https://www.outdooractive.com/it/r/59097614",
+            "authority": "Région Dents du Midi SA",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The church of Morgins at the start of the bee trail (Krzysztof Golik on Wikimedia Commons, CC BY-SA 4.0), 21 August 2020, 11 m from the line.",
+        route: "Official 9.9 km out and back from Morgins up the Vièze to the last board of the bee trail, as Région Dents du Midi publishes it on Outdooractive (300 m up and down, 2:45 h, Facile), on the board’s own line.",
+        routeNumbers: "From Morgins, the signed bee trail (sentier apicole) with the Chemin des Ponts, local route 6, up the Vièze past En They and Sassex to its last board below Tovassière, as Région Dents du Midi describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official out and back: 9.9 km, 300 m up and 300 m down, 2:45 h, Facile, between 1,311 m and 1,563 m (Région Dents du Midi SA, Outdooractive 59097614). The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Région Dents du Midi, “Sentier des abeilles (sentier apicole)”",
+          "Troistorrents, Règlement de police (adopted 30 Nov 2015), art. 34 al. 1: dogs held in the built-up area and under control outside it (“les chiens doivent être tenus en localité et être sous contrôle en dehors de celle-ci”)",
+          "Valais, Loi d’application de la loi fédérale sur la protection des animaux (LALPA, RS 455.1), art. 30: dogs on a lead in built-up areas and near farm animals (“à proximité des animaux de rente”), and under control everywhere else (Valais veterinary office, Sécurité publique)",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, park, wildlife rest zone, moor or floodplain on the line",
+          "OpenStreetMap ways along the board’s line (113 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 68,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The wooden footbridges and the riverside path can be slippery after rain: keep your dog close on the bridges","Cows graze the pastures on this walk in summer: Valais law asks for a lead near farm animals, so keep your dog on a short lead and walk round the herds calmly"],
+      terrainType: "Riverside forest path with wooden footbridges, and alp tracks",
+      shadeDescription: "Mostly in the shade of the spruce woods along the Vièze, with open stretches on the They pastures.",
+      terrainDescription: "An easy family walk up the Vièze, the mountain stream that flows through Morgins on the Swiss side of the Portes du Soleil. The Chemin des Ponts follows the water through the woods, over more than thirty little wooden bridges, into the open pastures of the Vallon de They under the Pointe de l’Au. Twenty boards along the way tell the life of the hive and the work of the beekeeper.",
+      waterDescription: "A drinking fountain at the start in Morgins, and the Vièze beside the path most of the way, where your dog can drink. The farm restaurant of the Vieux They at about 2.8 km.",
+      dogNotes: "Keep your dog on a lead in Morgins village and near cows on the They pastures: Troistorrents asks for a lead within the village and control everywhere else, and Valais law asks for a lead near farm animals.",
+      tips: "Start at the Place du 6 Août in Morgins: 9.9 km there and back with 300 m of climb, 2:45 h as the board gives it. For a shorter walk, turn back at the Vieux They farm restaurant at about 2.8 km. Best from May to November, when the snow has gone from the valley.",
+      sourceLinks: [
+        { label: "Région Dents du Midi, Sentier des abeilles (sentier apicole)", url: "https://www.outdooractive.com/it/r/59097614" },
+        { label: "Troistorrents, Règlement de police (2015)", url: "https://www.troistorrents.ch/data/documents/Reglement_POLICE.pdf" },
+        { label: "Valais veterinary office: dogs and public safety", url: "https://www.vs.ch/web/scav/veterinaire/securit%C3%A9-publique" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.23707, lng: 6.857056, label: "Morgins, the car park on the Place du 6 Août by the church, the published start" },
+      desc: "From Morgins up the wooded banks of the Vièze, over its wooden footbridges into the Vallon de They, and back the same way: about 9.9 km, 2 h 45."
+    },
+    'dents-du-midi-champoussin-frachette': {
+      // Hand audit: 3 December 2026, verified on arrival (Chablais batch 1, walks from Région Dents du Midi on Outdooractive).
+      // Région Dents du Midi on Outdooractive: “Légende de Frâchette”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Val-d’Illiez (Champoussin). The line crosses the Champoussin wildlife rest zone (no. 134.0, 1 Dec – 15 Apr: stay on the marked route, dogs on a lead) and the federal fen Champoussin (no. 2027) on the path (geo.admin.ch identify); no hunting reserve, bird reserve or park. Roads: the Route de Champoussin through the hamlet, 1.66 km (unclassified, 27%, under half: hamlet lanes rule), and 40 m of service lane; the rest is alp track and path. OSM mountain_hiking (T2) 1.1 km of 6.3 km, the climb back from Sur Crête: caution line. Board grade Media. The page says the trail is open all year with snowshoes in winter; ORMA keeps the snow-estimate season. Dog rules: Val-d’Illiez publishes no police regulation online; Valais LALPA art. 30 (lead in built-up areas and near farm animals) and the rest-zone lead in winter.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Frâchette shelter – Gouille aux Sangliers – Chez Gaby – La Ferme à Gaby – Champoussin chapel – Le Virage – Sur Crête – Frâchette (Val-d’Illiez)",
+      distance: 6.3,
+      elevation: 360,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board describes and draws it: from the Frâchette shelter up to Chez Gaby, down through Champoussin to Sur Crête and back up to the shelter (6.3 km, 360 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Frâchette shelter, on the road just before you reach Champoussin, the board’s start; the small wooden boards of the Légende de Frâchette mark the whole loop.",
+        "sequence": "Walk towards the Croix de l’Aiguille as far as the Gouille aux Sangliers pond, then turn right towards the Chez Gaby 1670 restaurant, reached after about 1.8 km. Go down past La Ferme à Gaby and the chapel through the hamlet of Champoussin, on the Route de Champoussin, to the Le Virage restaurant. Keep going down to Sur Crête, then climb back through the woods on a mountain path to the Frâchette shelter.",
+        "switches": "From the Frâchette shelter towards the Croix de l’Aiguille; right at the Gouille aux Sangliers towards Chez Gaby 1670 (about 1.8 km); down past La Ferme à Gaby and the chapel through Champoussin to Le Virage; on down to Sur Crête; back up through the woods to the Frâchette shelter.",
+        "sources": [
+          {
+            "label": "Région Dents du Midi, Légende de Frâchette",
+            "url": "https://www.outdooractive.com/it/r/805147113",
+            "authority": "Région Dents du Midi SA",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Dents du Midi seen from Champoussin, on the walk (Christian David on Wikimedia Commons, CC BY-SA 4.0), 25 August 2020, 35 m from the line.",
+        route: "Official 6.3 km loop from the Frâchette shelter by Chez Gaby and Champoussin, as Région Dents du Midi publishes it on Outdooractive (360 m up and down, 2:30 h, Media), on the board’s own line.",
+        routeNumbers: "From the Frâchette shelter, the signed Légende de Frâchette story trail by Chez Gaby, Champoussin and Sur Crête and back to the shelter, as Région Dents du Midi describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 6.3 km, 360 m up and 360 m down, 2:30 h, Media, between 1,411 m and 1,684 m (Région Dents du Midi SA, Outdooractive 805147113). The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Région Dents du Midi, “Légende de Frâchette”",
+          "Valais, Loi d’application de la loi fédérale sur la protection des animaux (LALPA, RS 455.1), art. 30: dogs on a lead in built-up areas and near farm animals (“à proximité des animaux de rente”), and under control everywhere else (Valais veterinary office, Sécurité publique)",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the Champoussin wildlife rest zone (no. 134.0, 1 December – 15 April: “durchqueren nur auf eingezeichneter Route, Hunde an der Leine führen”) and the federal fen Champoussin (no. 2027); no hunting reserve, bird reserve or park",
+          "Val-d’Illiez publishes no police regulation with a dog article online (searched 2 Dec 2026); the cantonal rule applies",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 54,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.1 km is a mountain path (T2), the climb back through the woods from Sur Crête: wear proper shoes and take it slowly with your dog","Cows graze the pastures on this walk in summer: Valais law asks for a lead near farm animals, so keep your dog on a short lead and walk round the herds calmly"],
+      terrainType: "Alp tracks, pasture paths, a hamlet lane and a woodland mountain path",
+      shadeDescription: "Half in the open on the sunny pastures of Champoussin, half in the woods on the way down and back up.",
+      terrainDescription: "A short story trail on the sunny shelf of Champoussin, high above the Val d’Illiez, made with the schoolchildren of the valley around Frâchette, a little girl of their own invention. It crosses open pastures and alp tracks to the farm restaurants of Chez Gaby, drops through the old chalets of the hamlet, and comes back through the woods, with the long wall of the Dents du Midi across the valley almost all the way.",
+      waterDescription: "No fountain or stream is mapped on the loop; the restaurants at Chez Gaby, about 1.8 km, and in Champoussin serve walkers. Carry water for your dog on warm days.",
+      dogNotes: "Keep your dog on a lead in Champoussin and near cows on the pastures, as Valais law asks; from 1 December to 15 April the Champoussin wildlife rest zone also asks for a lead and for walkers to stay on the marked route.",
+      tips: "Start at the Frâchette shelter just before Champoussin: a 6.3 km loop with 360 m of climb, 2:30 h as the board gives it. Children can follow the wooden boards of the story and the quiz on the way.",
+      sourceLinks: [
+        { label: "Région Dents du Midi, Légende de Frâchette", url: "https://www.outdooractive.com/it/r/805147113" },
+        { label: "Valais veterinary office: dogs and public safety", url: "https://www.vs.ch/web/scav/veterinaire/securit%C3%A9-publique" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.205977, lng: 6.873564, label: "The Frâchette shelter, just before Champoussin, the published start" },
+      desc: "From the Frâchette shelter over the pastures to Chez Gaby, down through Champoussin and back up through the woods, facing the Dents du Midi: about 6.3 km, 2 h 30."
     }
   };
 

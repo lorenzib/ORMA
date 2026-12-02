@@ -1618,6 +1618,40 @@
       }
     },
     {
+      "id": "dents-du-midi-champoussin-frachette",
+      "approvedReviewId": "commons-dents-du-midi-champoussin-frachette-on-route",
+      "approvedAt": "2026-12-03T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/champoussin-dents-du-midi-view.jpg",
+        "heroImage": "images/trails/champoussin-dents-du-midi-view.jpg",
+        "imageAlt": "The jagged grey limestone wall of the Dents du Midi in evening light, with small patches of snow, above green wooded slopes and pastures under a blue sky",
+        "imageCredit": "The Dents du Midi seen from Champoussin, on the walk",
+        "imageCreditText": "The Dents du Midi seen from Champoussin, on the walk by Christian David",
+        "imageCreator": "Christian David",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Dents_du_midi_Champoussin.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "dents-du-midi-morgins-sentier-des-abeilles",
+      "approvedReviewId": "commons-dents-du-midi-morgins-sentier-des-abeilles-on-route",
+      "approvedAt": "2026-12-03T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/morgins-church-place-du-6-aout.jpg",
+        "heroImage": "images/trails/morgins-church-place-du-6-aout.jpg",
+        "imageAlt": "A stone church with a slate roof and a pointed clock tower beside a modern steel bell frame and flower beds, under a blue sky with a wooded green hillside behind",
+        "imageCredit": "The church of Morgins at the start of the bee trail",
+        "imageCreditText": "The church of Morgins at the start of the bee trail by Krzysztof Golik",
+        "imageCreator": "Krzysztof Golik",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Church_in_Morgins_06.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "dolomitiunesco-lavaze-malga-costa",
       "approvedReviewId": "mapillary-dolomitiunesco-lavaze-malga-costa-on-route",
       "approvedAt": "2026-11-16T12:00:00.000Z",
