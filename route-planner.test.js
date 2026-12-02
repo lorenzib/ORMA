@@ -522,8 +522,8 @@ describe('drawing interactions', () => {
 
   test('a walk can be adjusted from its trail page, and the copy is never Verified', () => {
     // The trail page opens the planner on the walk itself.
-    // Edit route is the first item of the More menu, after Save.
-    expect(detailHtml).toMatch(/<a id="adjustWalkBtn" class="td2-btn-g" href="route-planner\.html"[^>]*><svg[^>]*>.*<\/svg><span data-i18n="page\.trail\.adjustWalk">Edit route<\/span><\/a>/);
+    // Edit route is an item of the More menu, after Save.
+    expect(detailHtml).toMatch(/<a id="adjustWalkBtn" class="td2-more-item" href="route-planner\.html"[^>]*><svg[^>]*>.*<\/svg><span data-i18n="page\.trail\.adjustWalk">Edit route<\/span><\/a>/);
     expect(detailHtml.indexOf('id="adjustWalkBtn"')).toBeGreaterThan(detailHtml.indexOf('id="detailSaveBtn"'));
     expect(detailHtml.indexOf('id="adjustWalkBtn"')).toBeGreaterThan(detailHtml.indexOf('<div class="td2-more-menu">'));
     expect(detailSource).toContain('adjustWalkBtn.href = `route-planner.html?trail=${encodeURIComponent(t.id)}`;');
