@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ascona-locarno-arcegno-energy-places",
+  "distanceKm": 3.6,
+  "ascentM": 119,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 396
+    },
+    {
+      "km": 0.3,
+      "elev": 418
+    },
+    {
+      "km": 0.5,
+      "elev": 437
+    },
+    {
+      "km": 0.9,
+      "elev": 437
+    },
+    {
+      "km": 1.1,
+      "elev": 442
+    },
+    {
+      "km": 1.4,
+      "elev": 427
+    },
+    {
+      "km": 1.6,
+      "elev": 418
+    },
+    {
+      "km": 1.9,
+      "elev": 445
+    },
+    {
+      "km": 2.2,
+      "elev": 444
+    },
+    {
+      "km": 2.4,
+      "elev": 425
+    },
+    {
+      "km": 2.7,
+      "elev": 423
+    },
+    {
+      "km": 3,
+      "elev": 407
+    },
+    {
+      "km": 3.3,
+      "elev": 410
+    },
+    {
+      "km": 3.5,
+      "elev": 396
+    },
+    {
+      "km": 3.6,
+      "elev": 396
+    }
+  ]
+}

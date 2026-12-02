@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "monferrato-alfiano-natta-colli-pietrosi",
+  "distanceKm": 6.5,
+  "ascentM": 178,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 284
+    },
+    {
+      "km": 0.5,
+      "elev": 324
+    },
+    {
+      "km": 1,
+      "elev": 366
+    },
+    {
+      "km": 1.5,
+      "elev": 399
+    },
+    {
+      "km": 2,
+      "elev": 421
+    },
+    {
+      "km": 2.5,
+      "elev": 400
+    },
+    {
+      "km": 3,
+      "elev": 442
+    },
+    {
+      "km": 3.5,
+      "elev": 401
+    },
+    {
+      "km": 4,
+      "elev": 361
+    },
+    {
+      "km": 4.5,
+      "elev": 325
+    },
+    {
+      "km": 5,
+      "elev": 311
+    },
+    {
+      "km": 5.5,
+      "elev": 317
+    },
+    {
+      "km": 6,
+      "elev": 328
+    },
+    {
+      "km": 6.5,
+      "elev": 307
+    }
+  ]
+}
