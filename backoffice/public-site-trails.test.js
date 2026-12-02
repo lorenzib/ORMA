@@ -451,8 +451,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 712 and 710 with the Interlaken and Locarno walks: the Blueme
     // tower, the Iseltwald panorama loop, the Muoschbachweg, the
     // Senggflueweg and the energy places of Arcegno.
-    expect(catalogue).toHaveLength(712);
-    expect(currentSiteTrails(catalogue)).toHaveLength(710);
+    // Then 715 and 713 with three walks from the Monferrato wine hills: the
+    // Treville loop (Alexala), Cassinelle to Monte del Ratto and the Colli
+    // Pietrosi loop from Alfiano Natta (Provincia di Alessandria).
+    expect(catalogue).toHaveLength(715);
+    expect(currentSiteTrails(catalogue)).toHaveLength(713);
   });
 
   test('requires the artwork the public trail page needs',()=>{

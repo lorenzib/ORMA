@@ -5051,6 +5051,40 @@
       }
     },
     {
+      "id": "monferrato-alfiano-natta-colli-pietrosi",
+      "approvedReviewId": "commons-monferrato-alfiano-natta-colli-pietrosi-on-route",
+      "approvedAt": "2026-12-02T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/monferrato-alfiano-natta-colli-pietrosi.jpg",
+        "heroImage": "images/trails/monferrato-alfiano-natta-colli-pietrosi.jpg",
+        "imageAlt": "A blazing red and orange winter sunset sky over the dark jagged line of the Alps, with the pointed peak of Monviso in the middle and dark hills and bare trees in the foreground",
+        "imageCredit": "A winter sunset over Monviso and the Alps, seen from the hills of Alfiano Natta on the walk",
+        "imageCreditText": "A winter sunset over Monviso and the Alps, seen from the hills of Alfiano Natta on the walk by Livio Avalle",
+        "imageCreator": "Livio Avalle",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Tramonto_Monviso.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "monferrato-cassinelle-monte-del-ratto",
+      "approvedReviewId": "commons-monferrato-cassinelle-monte-del-ratto-on-route",
+      "approvedAt": "2026-12-02T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/monferrato-cassinelle-monte-del-ratto.jpg",
+        "heroImage": "images/trails/monferrato-cassinelle-monte-del-ratto.jpg",
+        "imageAlt": "A pale yellow church façade with a small clock tower and a balustrade, lit by low evening sun under a clear blue sky",
+        "imageCredit": "The parish church of San Defendente on the square of Cassinelle, where the walk starts",
+        "imageCreditText": "The parish church of San Defendente on the square of Cassinelle, where the walk starts by Alessio Sbarbaro",
+        "imageCreator": "Alessio Sbarbaro",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Defendente_Cassinelle_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "monferrato-rocchetta-tanaro-parco",
       "approvedReviewId": "commons-monferrato-rocchetta-tanaro-parco-on-route",
       "approvedAt": "2026-12-02T20:00:00.000Z",
@@ -5064,6 +5098,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Il_meleto_della_memoria.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "monferrato-treville-balcone-sulle-alpi",
+      "approvedReviewId": "commons-monferrato-treville-balcone-sulle-alpi-on-route",
+      "approvedAt": "2026-12-02T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/monferrato-treville-balcone-sulle-alpi.jpg",
+        "heroImage": "images/trails/monferrato-treville-balcone-sulle-alpi.jpg",
+        "imageAlt": "The tall brick façade of a baroque church under a deep blue sky, with a bare winter tree on a terrace wall beside it and low hills in the distance",
+        "imageCredit": "The church of Sant’Ambrogio in Treville, at the end of the walk, with the terrace over the Monferrato on the left",
+        "imageCreditText": "The church of Sant’Ambrogio in Treville, at the end of the walk, with the terrace over the Monferrato on the left by Andrea Musuruane",
+        "imageCreator": "Andrea Musuruane",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Treville_-_Chiesa_di_Sant'Ambrogio_-_2025-09-29_12-30-32_001.jpg",
         "imageSourceType": "licensed-source"
       }
     },
