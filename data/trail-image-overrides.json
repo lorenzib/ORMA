@@ -3403,6 +3403,23 @@
       }
     },
     {
+      "id": "interlaken-axalp-woodcarvers-trail",
+      "approvedReviewId": "commons-interlaken-axalp-woodcarvers-trail-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/axalp-hinterburgseeli.jpg",
+        "heroImage": "images/trails/axalp-hinterburgseeli.jpg",
+        "imageAlt": "A still green mountain lake mirroring dark fir woods and a grey cliff with yellow autumn larches, with a grassy bank and stones in the foreground",
+        "imageCredit": "The Hinterburgseeli, at the end of the woodcarvers’ trail",
+        "imageCreditText": "The Hinterburgseeli, at the end of the woodcarvers’ trail by Hansueli Krapf",
+        "imageCreator": "Hansueli Krapf",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2007-10-05_Hinterburgseeli_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "interlaken-iseltwald-muoschbachweg",
       "approvedReviewId": "commons-interlaken-iseltwald-muoschbachweg-on-route",
       "approvedAt": "2026-12-02T21:00:00.000Z",
@@ -3450,6 +3467,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Iseltwald_-_panoramio_-_Patrick_Nouhailler's%E2%80%A6_(20).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "interlaken-schwanden-blueme-loop",
+      "approvedReviewId": "commons-interlaken-schwanden-blueme-loop-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schwanden-meadows-rothorn.jpg",
+        "heroImage": "images/trails/schwanden-meadows-rothorn.jpg",
+        "imageAlt": "Green rolling pastures dotted with wooden farmhouses and dark fir woods, below a long grey limestone ridge under an overcast sky",
+        "imageCredit": "Meadows and farmhouses above Schwanden, below the limestone ridge",
+        "imageCreditText": "Meadows and farmhouses above Schwanden, below the limestone ridge by R D",
+        "imageCreator": "R D",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:The_Vanishing_Paraglider_(178133397).jpeg",
         "imageSourceType": "licensed-source"
       }
     },

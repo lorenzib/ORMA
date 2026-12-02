@@ -2983,6 +2983,16 @@
       "name": "Passeggiare in Capriasca from Tesserete",
       "slug": "passeggiare-in-capriasca-tesserete-loop",
       "gloss": "a loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, by Cagiallo, Sarone and Lugaggia, the Vorio wetlands, Vaglio and Sala Capriasca, up to the Capuchin convent of Bigorio and back down to Tesserete"
+    },
+    "interlaken-schwanden-blueme-loop": {
+      "name": "Blueme tower loop from Schwanden",
+      "slug": "schwanden-blueme-tower-loop-sigriswil",
+      "gloss": "a loop above Lake Thun from Schwanden, above Sigriswil, up the old forest road through the Cheerwald to the Blueme lookout tower, and back over the Schwändiblueme, Hinterport and the Tschingelallmi pastures on the panoramic path"
+    },
+    "interlaken-axalp-woodcarvers-trail": {
+      "name": "Woodcarvers’ trail from Axalp to the Hinterburgseeli",
+      "slug": "axalp-woodcarvers-trail-hinterburgseeli-and-back",
+      "gloss": "a short walk high above Lake Brienz from the Axalp postbus terminus, past dozens of wooden sculptures carved from storm-felled stumps, through alpine pastures and open mountain woods down to the little Hinterburgseeli lake, and back the same way"
     }
   }
 }

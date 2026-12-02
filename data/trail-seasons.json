@@ -3302,6 +3302,20 @@
         "highPoint": 1099
       }
     },
+    "interlaken-axalp-woodcarvers-trail": {
+      "highPoint": 1606,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1606
+      }
+    },
     "interlaken-iseltwald-muoschbachweg": {
       "highPoint": 815,
       "snow": {
@@ -3336,6 +3350,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 707
+      }
+    },
+    "interlaken-schwanden-blueme-loop": {
+      "highPoint": 1388,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1388
       }
     },
     "interlaken-sigriswil-blueme": {

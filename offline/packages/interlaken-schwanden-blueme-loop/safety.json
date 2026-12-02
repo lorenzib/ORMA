@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "interlaken-schwanden-blueme-loop",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.3,
+    "ascentM": 318,
+    "highestPointM": 1388,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 63
+  },
+  "trailhead": {
+    "lat": 46.740079,
+    "lng": 7.729473,
+    "label": "Schwanden (Sigriswil), Säge bus stop, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows graze the Tschingelallmi and the pastures round Schwanden in summer: keep your dog on a lead there, as Bern’s dog law asks.",
+    "The Blueme has barbecue places and is busy at weekends: keep your dog close around the fires and the tower.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Blueme tower loop from Schwanden": "Anello della torre Blueme da Schwanden",
+    "Schwanden (Sigriswil), Säge bus stop, the published start": "Schwanden (Sigriswil), fermata dell’autobus Säge, la partenza ufficiale",
+    "Cows graze the Tschingelallmi and the pastures round Schwanden in summer: keep your dog on a lead there, as Bern’s dog law asks.": "D’estate sulla Tschingelallmi e sui pascoli intorno a Schwanden pascolano le mucche: lì tieni il cane al guinzaglio, come chiede la legge bernese sui cani.",
+    "The Blueme has barbecue places and is busy at weekends: keep your dog close around the fires and the tower.": "Il Blueme ha aree barbecue ed è frequentato nei fine settimana: tieni il cane vicino intorno ai fuochi e alla torre."
+  }
+}

@@ -86273,6 +86273,141 @@
       sideTrips: [{"km":6.24,"note":"A short side trip the board’s own line makes near Vaglio, about 140 m out and back."},{"km":7.88,"note":"A short side trip the board’s own line makes by Sala Capriasca, about 95 m out and back."}],
       startPoint: { lat: 46.066111, lng: 8.966093, label: "Tesserete, by the bus terminal and the Lugano Region office, the published start" },
       desc: "A long loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, up to the Capuchin convent of Bigorio and back: about 11.2 km, 3 h 25."
+    },
+    'interlaken-schwanden-blueme-loop': {
+      // Hand audit: 3 December 2026, verified on arrival (Interlaken batch 2, walks from Interlaken Tourismus on Outdooractive).
+      // Interlaken Tourismus on Outdooractive: “Schwanden – torre panoramica «Blueme»”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sigriswil. No federal protected area on the line (geo.admin.ch identify: no BLN landscape, park, moor, hunting reserve or wildlife rest zone). Loop as published; the line is 8.24 km on the board’s guide, clean. Roads: forest roads (track) 4.7 km; service and other lanes 380 m, 5% of the line; 20 m on the Schwandenstrasse (tertiary) at the start. OSM hiking 1.8 km, no T2; board Media. About 17% of the line is shared with the Blueme walk from Sigriswil (36195388), well under a duplicate. Dog rule: Bern lead on grazed pastures (Hundegesetz Art. 7 lit. d); Sigriswil has no dog rule of its own.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Schwanden, Säge – Cheerwald – old forest road – Blueme tower – Schwändiblueme – Hinterport – Tschingelallmi – Schwanden, Säge (Sigriswil)",
+      distance: 8.3,
+      elevation: 318,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board describes and draws it: up through the Cheerwald to the Blueme tower and back over the pastures to Schwanden (8.3 km, 318 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Schwanden, Säge bus stop above Sigriswil (bus 24 from Sigriswil, Dorf or Oberhofen, Dorf), where there is free parking, the board’s start.",
+        "sequence": "Follow the Meiersmaadstrasse for a few metres and turn left at the “Blueme” sign onto the forest road into the Cheerwald. Keep right on the old forest road along the shady slope; a last climb of about 350 m brings you to the Blueme, with benches, barbecue places and a 16 m lookout tower over the Bernese Alps and as far as the Jura. Come back by the Schwändiblueme, Hinterport and the Tschingelallmi, then along the panoramic path to the Säge bus stop.",
+        "switches": "Meiersmaadstrasse, then left onto the forest road into the Cheerwald; keep right on the old forest road; last climb to the Blueme tower; back by the Schwändiblueme and Hinterport; across the Tschingelallmi; panoramic path back to Schwanden, Säge.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Schwanden – torre panoramica «Blueme»",
+            "url": "https://www.outdooractive.com/it/r/256314727",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Meadows and farmhouses above Schwanden, below the limestone ridge (R D on Wikimedia Commons, CC0), 16 October 2016, 16 m from the line.",
+        route: "Official 8.3 km loop from the Schwanden, Säge bus stop to the Blueme tower and back over the Tschingelallmi, as Interlaken Tourismus publishes it on Outdooractive (318 m up, 313 m down, 2:30 h, Media), on the board’s own line.",
+        routeNumbers: "From the Schwanden, Säge bus stop through the Cheerwald to the Blueme tower and back by the Schwändiblueme, Hinterport and the Tschingelallmi, as Interlaken Tourismus describes the loop, partly on signed Bern hiking trails.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 8.3 km, 318 m up and 313 m down, 2:30 h, Media, between 1,074 m and 1,392 m (Interlaken Tourismus, Outdooractive 256314727)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Schwanden – torre panoramica «Blueme»”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; Sigriswil publishes no dog rule of its own online (only a dog-tax ordinance, 10 Dec 2012), so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal): no BLN landscape, park, moor, hunting reserve, bird reserve or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (32 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 63,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows graze the Tschingelallmi and the pastures round Schwanden in summer: keep your dog on a lead there, as Bern’s dog law asks","The Blueme has barbecue places and is busy at weekends: keep your dog close around the fires and the tower"],
+      terrainType: "Forest roads, woodland paths and paths across alpine pastures",
+      shadeDescription: "Shaded on the way up through the Cheerwald; open on the pastures of the Tschingelallmi on the way back.",
+      terrainDescription: "A loop on the sunny terrace above Lake Thun, from the hamlet of Schwanden up through the woods to the Blueme, a wooded hilltop with a 16 m lookout tower. From the top the view takes in the Bernese Alps and reaches as far as the Jura; the way back crosses open pastures with views over the lake.",
+      waterDescription: "No fountain on the loop is named by the board: carry water for your dog. There are barbecue places and benches at the Blueme.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at the Schwanden, Säge bus stop: an 8.3 km loop with 318 m of climb, 2:30 h as the board lists. For an easier return the board suggests the forest road. Above 1,000 m, it is a walk for spring to autumn.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Schwanden – torre panoramica «Blueme»", url: "https://www.outdooractive.com/it/r/256314727" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.740079, lng: 7.729473, label: "Schwanden (Sigriswil), Säge bus stop, the published start" },
+      desc: "A loop from Schwanden above Lake Thun, up through the woods to the Blueme lookout tower and back across the pastures: about 8.3 km, 2 h 30."
+    },
+    'interlaken-axalp-woodcarvers-trail': {
+      // Hand audit: 3 December 2026, verified on arrival (Interlaken batch 2, walks from Interlaken Tourismus on Outdooractive).
+      // Interlaken Tourismus on Outdooractive: “Sentiero degli intagliatori”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Brienz BE. Published one way (2.7 km, 85 m up, 104 m down, 1:00 h); the board itself says the walk is done there and back (“andata e ritorno … circa 2-3 ore”), so it is walked there and back on the same path: 5.4 km, climb the board’s up plus down (189 m), time measured by ORMA (EU-DEM 25 m, DIN 33466: 1:51 on the 5.45 km line); the board’s 2–3 h includes time at the sculptures. The lake lies in the cantonal nature reserve Hinterburg-Oltscheren (RRB 4423, 20 Nov 1974), which forbids disturbing wildlife and letting dogs run unsupervised (art. 4 e); no lead rule and no ban. The line crosses the federal wildlife rest zone Brienz Balzisschwand (no. 17.0), closed in the ski season only, on an authorised route. Roads: none; path 5.2 km and track 230 m. OSM hiking 2.4 km, no T2; board Media. Dog rules: Bern lead on grazed pastures (Hundegesetz Art. 7 lit. d) and the reserve’s supervision rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Axalp postbus terminus – Farnigen – woodcarvers’ sculptures – Hinterburgseeli (Brienz)",
+      distance: 5.4,
+      elevation: 189,
+      hours: '1.85',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Interlaken Tourismus publishes this walk one way, from Axalp to the Hinterburgseeli (2.7 km, 85 m up, 104 m down, 1:00 h), and says the whole walk there and back takes 2–3 hours with the sculptures. ORMA walks it there and back on the same path: 5.4 km with 189 m of climb. The time, about 1 h 50 of walking, is measured by ORMA (EU-DEM 25 m, DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Axalp postbus terminus, high above Lake Brienz (postbus from Brienz), where the woodcarvers’ trail begins, the board’s start.",
+        "sequence": "Follow the woodcarvers’ trail with a gentle up and down through alpine pastures and open mountain woods by Farnigen, past dozens of wooden sculptures that carvers from the Brienz region made from stumps left by the storm Lothar and the avalanche winter of 1999. Near the end a steep zigzag path leads down to the Hinterburgseeli, a little lake in a nature reserve, with a barbecue place. Come back the same way to Axalp.",
+        "switches": "From the Axalp terminus along the woodcarvers’ trail; through the pastures by Farnigen among the sculptures; zigzag path down to the Hinterburgseeli, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Sentiero degli intagliatori",
+            "url": "https://www.outdooractive.com/it/r/23490956",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Hinterburgseeli, at the end of the woodcarvers’ trail (Hansueli Krapf on Wikimedia Commons, CC BY-SA 3.0), 5 October 2007, 11 m from the line.",
+        route: "Official 2.7 km one way from the Axalp postbus terminus along the woodcarvers’ trail to the Hinterburgseeli, as Interlaken Tourismus publishes it on Outdooractive (85 m up, 104 m down, 1:00 h, Media), walked there and back as the board describes, 5.4 km with 189 m of climb, on the board’s own line.",
+        routeNumbers: "The woodcarvers’ trail from the Axalp postbus terminus by Farnigen to the Hinterburgseeli, as Interlaken Tourismus describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.7 km, 85 m up and 104 m down, 1:00 h, Media, between 1,515 m and 1,620 m (Interlaken Tourismus, Outdooractive 23490956). There and back on the same path: 5.4 km with 189 m of climb; about 1 h 50 of walking measured by ORMA (EU-DEM 25 m, DIN 33466), 2–3 h with the sculptures as the board says."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Sentiero degli intagliatori”",
+          "Canton of Bern, Naturschutzgebiet Hinterburg-Oltscheren (Regierungsratsbeschluss Nr. 4423, 20 November 1974), art. 4 lit. e: forbidden in the reserve are disturbing wild animals and letting dogs run unsupervised (“das unbeaufsichtigte Laufenlassen von Hunden”); no lead rule and no ban",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the wildlife rest zone Brienz Balzisschwand (no. 17.0), access ban in the ski season only (Überbauungsordnung Nr. 3 Axalp, 2014), on an authorised route; no BLN landscape, park, moor or hunting reserve",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 52,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The Hinterburgseeli lies in a nature reserve where dogs may not run unsupervised: keep yours close and out of the lake","Cows graze the Axalp pastures in summer: keep your dog on a lead there, as Bern’s dog law asks","The last stretch down to the lake is a steep zigzag path, and it is the climb on the way back: take it slowly with old dogs"],
+      terrainType: "Mountain paths through alpine pastures and open woods, with a steep zigzag at the end",
+      shadeDescription: "Half in the open on the pastures, half in open mountain woods; the lake shore is sunny.",
+      terrainDescription: "An easy walk at about 1,500 m on the Axalp, high above Lake Brienz. The path is lined with wooden sculptures carved by the woodcarvers of the Brienz region from stumps left by the storm Lothar and the avalanche winter of 1999; new ones are added each year in a carvers’ week. It ends at the Hinterburgseeli, a little lake in a nature reserve.",
+      waterDescription: "The Hinterburgseeli at the turning point, but it is a nature reserve: let your dog drink at the shore only if the signs allow it, and carry water.",
+      dogNotes: "Keep your dog under supervision in the Hinterburgseeli nature reserve, where dogs may not run unsupervised (reserve decree, art. 4), and on a lead on any pasture where cows are grazing (Bern dog law, Art. 7).",
+      tips: "Start at the Axalp postbus terminus, postbus from Brienz: 5.4 km there and back with 189 m of climb, about 1 h 50 of walking by ORMA’s estimate, 2–3 h with the sculptures as the board says. A summer walk at 1,500 m; the barbecue place by the lake is a good stop.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Sentiero degli intagliatori", url: "https://www.outdooractive.com/it/r/23490956" },
+        { label: "Bern, Naturschutzgebiet Hinterburg-Oltscheren (RRB 4423, 1974)", url: "https://oerebfiles.apps.be.ch/9986/4500/091_Sb_Hinterburg_Oltscheren_1974.pdf" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.718899, lng: 8.037728, label: "Axalp, postbus terminus, the published start" },
+      desc: "From the Axalp above Lake Brienz along the woodcarvers’ trail, past wooden sculptures, to the Hinterburgseeli mountain lake, and back the same way: about 5.4 km, 2 h."
     }
   };
 

@@ -364,6 +364,8 @@
     ['San Carlo (Val Bavona)', 46.4040, 8.5130, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Cavergno', 46.3460, 8.6040, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Bignasco', 46.3380, 8.6080, 'Valle Maggia', 'switzerland', 'ticino'],
+    ['Schwanden (Sigriswil)', 46.7400, 7.7290, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Axalp', 46.7190, 8.0380, 'Lake Brienz – Axalp', 'switzerland', 'bern'],
     ['Avegno', 46.2040, 8.7460, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Ponte Brolla', 46.1880, 8.7530, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Cevio', 46.3170, 8.6020, 'Valle Maggia', 'switzerland', 'ticino'],

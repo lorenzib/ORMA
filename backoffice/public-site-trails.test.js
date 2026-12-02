@@ -461,8 +461,10 @@ describe('the existing-site verification boundary',()=>{
     // Gandria, the old path from Melide to Carona, the path of the senses
     // at Vico Morcote, the San Grato botanical path, the Sentiero delle
     // meraviglie at Novaggio and Passeggiare in Capriasca.
-    expect(catalogue).toHaveLength(722);
-    expect(currentSiteTrails(catalogue)).toHaveLength(720);
+    // Then 724 and 722 with the Blueme tower loop from Schwanden and the
+    // woodcarvers’ trail on the Axalp.
+    expect(catalogue).toHaveLength(724);
+    expect(currentSiteTrails(catalogue)).toHaveLength(722);
   });
 
   test('requires the artwork the public trail page needs',()=>{

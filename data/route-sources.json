@@ -5481,6 +5481,22 @@
       "quote": "Distanza 11,2 km · Durata 3:25 h · Salita 355 m · Discesa 355 m · T1, Media · “Attraversa i villaggi, le campagne, le selve e zone naturalistiche”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T09:00:00.000Z"
+    },
+    "interlaken-schwanden-blueme-loop": {
+      "url": "https://www.outdooractive.com/it/r/256314727",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Schwanden – torre panoramica «Blueme»",
+      "quote": "Distanza 8,3 km · Durata 2:30 h · Salita 318 m · Discesa 313 m · Media · “La salita sulla torre alta 16 m è d’obbligo”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "interlaken-axalp-woodcarvers-trail": {
+      "url": "https://www.outdooractive.com/it/r/23490956",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Sentiero degli intagliatori",
+      "quote": "Distanza 2,7 km · Durata 1:00 h · Salita 85 m · Discesa 104 m · Media · “L’intera escursione, andata e ritorno, dura circa 2-3 ore”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T12:00:00.000Z"
     }
   }
 }
