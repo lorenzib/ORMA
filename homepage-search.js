@@ -589,12 +589,10 @@
     }
     var season = '';
     var words = window.DoloPawsTrailSeasonWords;
-    var best = words ? words.bestTime(trail.season, true) : '';
-    if (best) {
-      var month = new Date().getMonth() + 1;
-      var outLabel = words.outOfSeasonTag(trail.season, month, true);
-      season = (outLabel ? '<span class="browse-season browse-season--out">' + esc(outLabel) + '</span>' : '') +
-        '<span class="browse-season browse-season--best">' + esc(best) + '</span>' +
+    var month = new Date().getMonth() + 1;
+    var chip = words && words.seasonChip ? words.seasonChip(trail.season, month, true) : null;
+    if (chip) {
+      season = '<span class="browse-season browse-season--' + (chip.out ? 'out' : 'best') + '">' + esc(chip.label) + '</span>' +
         (words.dogSeasonsNow ? words.dogSeasonsNow(trail.season, month) : []).map(function (r) {
           return '<span class="browse-season browse-season--dog">' + esc(r.label) + '</span>';
         }).join('') +

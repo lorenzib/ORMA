@@ -255,8 +255,8 @@
   <div class="links">
     <a href="browse-trails.html" class="active" data-i18n="account.nav.browse">Trails</a>
     <a href="collections.html" data-i18n="account.nav.collections">Collections</a>
-    <a href="safety-guide.html" data-i18n="account.nav.safety">Safety library</a>
-    <a href="journal.html" data-i18n="account.nav.journal">My walk journal</a>
+    <a href="safety-guide.html" data-i18n="account.nav.safety">Dog safety</a>
+    <a href="journal.html" data-i18n="account.nav.journal">My walks</a>
     <button id="accountBtn" class="account-btn" data-i18n="nav.login">Log in</button>
   </div>
 </div>
@@ -1051,6 +1051,7 @@
 <a href="trail.html?id=vara-inferiore-monte-rama" style="display:block;color:inherit;">Vara Inferiore to Monte Rama</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Tyrol &amp; Carinthia, Austria</p>
 <a href="trail.html?id=alpine-cheese-walk-sonnenalpe-nassfeld" style="display:block;color:inherit;">Alpine cheese walk, Sonnenalpe Nassfeld</a>
+<a href="trail.html?id=winterspaziergang-um-den-thiersee" style="display:block;color:inherit;">Around the Thiersee</a>
 <a href="trail.html?id=auernig-ridge-walk-nassfeld" style="display:block;color:inherit;">Auernig ridge walk, Nassfeld</a>
 <a href="trail.html?id=kals-childrens-nature-trail" style="display:block;color:inherit;">Children’s nature trail, Kals</a>
 <a href="trail.html?id=naggler-alm-climb-weissensee" style="display:block;color:inherit;">Climb to the Naggler Alm, Weissensee</a>
@@ -1067,6 +1068,8 @@
 <a href="trail.html?id=slow-trail-weissensee" style="display:block;color:inherit;">Slow Trail Weissensee</a>
 <a href="trail.html?id=st-nikolaus-church-walk-matrei" style="display:block;color:inherit;">St. Nikolaus church walk, Matrei</a>
 <a href="trail.html?id=techendorf-kreuzwirt-walk-weissensee" style="display:block;color:inherit;">Techendorf to the Kreuzwirt, Weissensee</a>
+<a href="trail.html?id=wanderung-zur-haemmermoosalm" style="display:block;color:inherit;">To the Hämmermoosalm</a>
+<a href="trail.html?id=zum-obernbergersee" style="display:block;color:inherit;">To the Obernberger See</a>
 <a href="trail.html?id=tuffbad-loop-lesachtal" style="display:block;color:inherit;">Tuffbad loop, Lesachtal</a>
 <a href="trail.html?id=umbal-falls-nature-walk" style="display:block;color:inherit;">Umbal Falls nature walk</a>
 <a href="trail.html?id=urschitz-loop-weissensee" style="display:block;color:inherit;">Urschitz loop, Weissensee</a>
@@ -1131,7 +1134,7 @@
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">Caring for your dog</div>
+      <div class="hp-footer-h">Dog safety</div>
       <div class="hp-footer-links">
         <a href="guides/heat-overheating.html">Heat and your dog</a>
         <a href="guides/paw-protection.html">Paw protection</a>
@@ -1140,9 +1143,9 @@
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">Your walks</div>
+      <div class="hp-footer-h">My walks</div>
       <div class="hp-footer-links">
-        <a href="journal.html">My walk journal</a>
+        <a href="journal.html">My walks</a>
         <a href="saved.html">Saved trails</a>
         <a href="downloads.html">Downloaded trails</a>
         <a href="walk.html">Record a walk</a>
@@ -1171,8 +1174,8 @@
   </div>
 </footer>
 
-<script src="mobile-nav.js?v=20261201-40"></script>
-<script src="i18n.js?v=20261201-40"></script>
+<script src="mobile-nav.js?v=20261201-53"></script>
+<script src="i18n.js?v=20261201-53"></script>
 <script src="trust/evidence-v1.js?v=20261006-2"></script>
 <script src="trail-trust.js?v=20261118-1"></script>
 <script src="scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -1187,9 +1190,9 @@
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
 <script src="regions-config.js"></script>
 <script src="guest-context.js?v=20261030-1" defer></script>
-<script src="auth-ui.js?v=20261201-40" defer></script>
+<script src="auth-ui.js?v=20261201-53" defer></script>
 <script src="discovery-state.js?v=20261125-4" defer></script>
-<script src="trail-season-words.js?v=20261127-8" defer></script>
+<script src="trail-season-words.js?v=20261201-51" defer></script>
 <script src="trail-search.js?v=20261128-1" defer></script>
 <script src="discovery-filters.js?v=20261128-1" defer></script>
 <script src="comparison-state.js?v=20260815-4" defer></script>
@@ -1270,18 +1273,15 @@
     function seasonTags(trail){
       const words = window.DoloPawsTrailSeasonWords;
       if(!words) return '';
-      const best = words.bestTime(trail.season, true);
-      if(!best) return '';
-      const outLabel = words.outOfSeasonTag(trail.season, new Date().getMonth() + 1, true);
-      const out = outLabel
-        ? `<span class="browse-season browse-season--out">${esc(outLabel)}</span>` : '';
+      const chip = words.seasonChip(trail.season, new Date().getMonth() + 1, true);
+      if(!chip) return '';
       // Seasonal risks to dogs, only in the months they apply.
       const dog = (words.dogSeasonsNow ? words.dogSeasonsNow(trail.season, new Date().getMonth() + 1) : [])
         .map(risk => `<span class="browse-season browse-season--dog">${esc(risk.label)}</span>`).join('');
       // "Sunny in winter" or "Little winter sun", November to February.
       const sunTag = words.winterSunTag ? words.winterSunTag(trail.season, new Date().getMonth() + 1) : null;
       const sun = sunTag ? `<span class="browse-season browse-season--sun-${sunTag.kind}">${esc(sunTag.label)}</span>` : '';
-      return `${out}<span class="browse-season browse-season--best">${esc(best)}</span>${dog}${sun}`;
+      return `<span class="browse-season browse-season--${chip.out ? 'out' : 'best'}">${esc(chip.label)}</span>${dog}${sun}`;
     }
     const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, char => ({
       '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;',

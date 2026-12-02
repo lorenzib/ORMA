@@ -9,7 +9,7 @@ describe('Safety library', () => {
   });
 
   test('uses the approved guide-first structure with photo-led links', () => {
-    expect(document.querySelector('h1').textContent).toBe('Safety library');
+    expect(document.querySelector('h1').textContent).toBe('Dog safety');
     expect(document.querySelectorAll('.sg-guide-card')).toHaveLength(12);
     expect(document.querySelectorAll('.sg-guide-card img')).toHaveLength(12);
     expect([...document.querySelectorAll('.sg-guide-card')].every(card => card.getAttribute('href'))).toBe(true);
