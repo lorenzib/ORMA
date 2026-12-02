@@ -255,8 +255,8 @@
   <div class="links">
     <a href="browse-trails.html" class="active" data-i18n="account.nav.browse">Trails</a>
     <a href="collections.html" data-i18n="account.nav.collections">Collections</a>
-    <a href="safety-guide.html" data-i18n="account.nav.safety">Safety library</a>
-    <a href="journal.html" data-i18n="account.nav.journal">My walk journal</a>
+    <a href="safety-guide.html" data-i18n="account.nav.safety">Dog safety</a>
+    <a href="journal.html" data-i18n="account.nav.journal">My walks</a>
     <button id="accountBtn" class="account-btn" data-i18n="nav.login">Log in</button>
   </div>
 </div>
@@ -1134,7 +1134,7 @@
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">Caring for your dog</div>
+      <div class="hp-footer-h">Dog safety</div>
       <div class="hp-footer-links">
         <a href="guides/heat-overheating.html">Heat and your dog</a>
         <a href="guides/paw-protection.html">Paw protection</a>
@@ -1143,9 +1143,9 @@
       </div>
     </div>
     <div>
-      <div class="hp-footer-h">Your walks</div>
+      <div class="hp-footer-h">My walks</div>
       <div class="hp-footer-links">
-        <a href="journal.html">My walk journal</a>
+        <a href="journal.html">My walks</a>
         <a href="saved.html">Saved trails</a>
         <a href="downloads.html">Downloaded trails</a>
         <a href="walk.html">Record a walk</a>
@@ -1174,8 +1174,8 @@
   </div>
 </footer>
 
-<script src="mobile-nav.js?v=20261030-1"></script>
-<script src="i18n.js?v=20261201-51"></script>
+<script src="mobile-nav.js?v=20261201-30"></script>
+<script src="i18n.js?v=20261201-52"></script>
 <script src="trust/evidence-v1.js?v=20261006-2"></script>
 <script src="trail-trust.js?v=20261118-1"></script>
 <script src="scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -1193,6 +1193,7 @@
 <script src="auth-ui.js?v=20261030-1" defer></script>
 <script src="discovery-state.js?v=20261125-4" defer></script>
 <script src="trail-season-words.js?v=20261201-51" defer></script>
+<script src="seasonal-chips.js?v=20261130-1" defer></script>
 <script src="trail-search.js?v=20261128-1" defer></script>
 <script src="discovery-filters.js?v=20261128-1" defer></script>
 <script src="comparison-state.js?v=20260815-4" defer></script>
@@ -1431,6 +1432,8 @@
         } },
     };
     let collectionKey = 'all';
+    // A seasonal chip from the homepage ("Chestnuts & vineyards"), seasonal-chips.js.
+    let themeValue = '';
     const collectionsGrid = document.getElementById('browseCollections');
 
     function applyBrowseUrl(){
@@ -1449,6 +1452,7 @@
       liftsValue = canonical.lifts === 'include' ? 'include' : '';
       waterOnly = canonical.water === true;
       collectionKey = COLLECTIONS[canonical.collection] ? canonical.collection : 'all';
+      themeValue = canonical.theme || '';
       difficultyValue = canonical.difficulty || '';
       terrain.value = canonical.terrain || '';
       heat.value = canonical.heat || (canonical.shade ? 'shade-reviewed' : '');
@@ -1477,6 +1481,7 @@
         lifts: liftsValue,
         water: waterOnly,
         collection: collectionKey === 'all' ? '' : collectionKey,
+        theme: themeValue,
         difficulty: difficultyValue,
         terrain: terrain.value,
         heat: heat.value,
@@ -1625,6 +1630,7 @@
         lifts: liftsValue,
         water: waterOnly,
         collection: collectionKey === 'all' ? '' : collectionKey,
+        theme: themeValue,
         difficulty: difficultyValue,
         terrain: terrain.value,
         heat: heat.value,
@@ -1843,7 +1849,7 @@
       // Shade, water, chairlift and multi-day live inside Filters now, so
       // they count; the place, the search and a collection do not.
       const n = filterApi.active(currentFilterState())
-        .filter(item => !['search','country','region','valley','collection'].includes(item.key)).length;
+        .filter(item => !['search','country','region','valley','collection','theme'].includes(item.key)).length;
       if(filtersCount) filtersCount.textContent = n > 0 ? ' (' + n + ')' : '';
       filtersBtn.classList.toggle('on', n > 0);
     }
@@ -2330,6 +2336,7 @@
       liftsValue = '';
       if(chairliftsBtn) chairliftsBtn.setAttribute('aria-pressed', 'false');
       collectionKey = 'all';
+      themeValue = '';
       difficultyValue = '';
       terrain.value = '';
       heat.value = '';

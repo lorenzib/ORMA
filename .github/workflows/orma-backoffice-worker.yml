@@ -511,6 +511,7 @@ jobs:
           SINCE: ${{ steps.worker_health.outputs.unproductive_since }}
           PARKED: ${{ steps.worker_health.outputs.provider_parked }}
           MESSAGE: ${{ steps.worker_health.outputs.unproductive_message }}
+          WORK_OUTCOME: ${{ steps.process_queues.outputs.work_outcome }}
           LABEL: orma-worker-idle
         shell: bash
         run: |
@@ -520,9 +521,20 @@ jobs:
           gh label create "$LABEL" --description "The worker completes but no job succeeds" --color D93F0B >/dev/null 2>&1 || true
           existing="$(gh issue list --state open --label "$LABEL" --limit 1 --json number --jq '.[0].number' 2>/dev/null || true)"
 
-          # A run that got something done, or had nothing to do, closes it. An
-          # idle run leaves the counter alone, so it never reads as recovery
-          # on its own.
+          # A run that had nothing to do is not stuck. The health counter
+          # leaves itself alone on an idle run, so without this check the
+          # last unproductive count kept being re-posted: #1191 said "Still
+          # empty: 7 runs in a row" on every idle run from 25 Nov, quoting
+          # failures from before then.
+          if [ "${WORK_OUTCOME:-}" = "idle" ]; then
+            if [ -n "$existing" ]; then
+              gh issue comment "$existing" --body "Nothing to get stuck on: this run found no agent work to pick up, so no job is being claimed and failing. Jobs held behind a switch that is off, such as paid research, are waiting, not failing. A run that claims jobs and finishes none opens this again. ${run_url}" || true
+              gh issue close "$existing" --reason completed || true
+            fi
+            exit 0
+          fi
+
+          # A run that got something done closes it.
           if [ "${UNPRODUCTIVE:-0}" = "0" ]; then
             if [ -n "$existing" ]; then
               gh issue comment "$existing" --body "Working again: a run got jobs through at $(date -u +%FT%TZ). ${run_url}" || true
