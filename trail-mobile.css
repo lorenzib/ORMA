@@ -63,53 +63,18 @@
 
   /* ---------- hero, per the mobile design ---------- */
   body.mtrail-active .td2-back{display:none;}          /* top bar has back */
-  body.mtrail-active .td2-hero-in{padding:16px 16px 30px;}
+  body.mtrail-active .td2-hero-in{padding:12px 16px 20px;}
   body.mtrail-active .td2-hero-row{margin-top:2px;gap:10px;}
-  body.mtrail-active .td2-hero #trailName{font:700 30px/1.06 'Bricolage Grotesque',sans-serif;}
+  body.mtrail-active .td2-hero #trailName{font:700 26px/1.15 'Bricolage Grotesque',sans-serif;}
   body.mtrail-active .td2-hero-actions{
     flex-direction:row;align-items:center;align-self:auto;
     padding-bottom:0;width:100%;
   }
   body.mtrail-active .td2-linkrow{flex-wrap:wrap;}
 
-  /* Keep every desktop action in the title area, condensed into a phone-safe
-     three-column shelf. The real controls stay in place, so their handlers,
-     signed-in state and share/export menus remain identical to desktop. */
-  body.mtrail-active .td2-actrow{
-    display:grid;width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;
-  }
-  body.mtrail-active .td2-hero .td2-btn-g,
-  body.mtrail-active .td2-hero .td2-btn-p,
-  body.mtrail-active .td2-hero .td2-textlink{
-    min-height:36px;padding:7px 6px;border-radius:9px;font-size:10.5px;line-height:1.1;
-  }
-  body.mtrail-active .td2-actrow>#heroStartHike{order:1;grid-column:span 2;}
-  body.mtrail-active .td2-actrow>#detailSaveBtn{order:2;}
-  body.mtrail-active .td2-actrow>#getDirectionsBtn{order:3;}
-  body.mtrail-active .td2-actrow>#tdMoreActions{order:4;}
-  body.mtrail-active .td2-actrow>#offlinePackagePanel:not([hidden]),
-  body.mtrail-active .td2-actrow>#offlinePackagePanel:not([hidden]) .offline-package-row{display:contents;}
-  body.mtrail-active .td2-actrow>#offlinePackagePanel #offlineDownloadBtn,
-  body.mtrail-active .td2-actrow>#offlinePackagePanel #offlineOpenBtn,
-  body.mtrail-active .td2-actrow>#offlinePackagePanel #offlineRemoveBtn{order:7;grid-column:auto;white-space:normal;}
-  body.mtrail-active .td2-actrow>#heroStartHike[hidden]{display:none;}
-  body.mtrail-active .td2-actrow>#heroStartHike.recording{background:#9C3A25;}
-
-  /* stat strip → the design's 3-column hairline grid */
-  body.mtrail-active .td2-stat{
-    display:grid;grid-template-columns:repeat(3,1fr);
-    border-top:1px solid rgba(255,255,255,.12);
-    margin-top:11px;
-  }
-  body.mtrail-active .td2-stat .f{
-    flex:none;min-width:0;padding:9px 4px 8px 0;border-left:none;
-  }
-  body.mtrail-active .td2-stat .f b{font-size:13px;}
-  body.mtrail-active .td2-stat .f span{font-size:9.5px;}
-  body.mtrail-active .td2-stat .f:nth-child(3n+2),
-  body.mtrail-active .td2-stat .f:nth-child(3n){
-    border-left:1px solid rgba(255,255,255,.12);padding-left:14px;
-  }
+  /* Actions and the four facts follow trail.html's simpler phone layout
+     (21 Nov review): Record or "Save for June", Directions and More in one
+     row, then Distance, Time, Climb and Steepness in one strip. */
 
   /* ---------- content cards ---------- */
   body.mtrail-active .td2-wrap{padding-left:16px;padding-right:16px;}

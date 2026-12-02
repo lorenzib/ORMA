@@ -124,6 +124,19 @@
       : profile;
   }
 
+
+  // The guest wizard lives on the homepage; ?next= brings the reader back to
+  // this trail when it ends (the header's "Add your dog" does the same).
+  function guestWizardHref(){
+    const loc = (typeof window !== 'undefined' && window.location) || null;
+    if(!loc) return '/?wizard=1';
+    const page = String(loc.pathname || '').replace(/^\/(?:it\/)?/, '');
+    if(!/^(?:trail\.html|trails\/[a-z0-9-]+\.html)$/i.test(page)) return '/?wizard=1';
+    const params = new URLSearchParams(loc.search || '');
+    params.delete('action');
+    const search = params.toString();
+    return '/?wizard=1&next=' + encodeURIComponent(page + (search ? '?' + search : ''));
+  }
   function renderDecision(trail, profile){
     const root = document.getElementById('recommendationDecision');
     const api = window.DoloPawsRecommendationDecision;
@@ -169,7 +182,7 @@
     const gapCta = !view.dogName
       ? (canOpenWizard
         ? `<p class="recommendation-gaps"><button type="button" class="recommendation-add-dog" data-add-dog>${esc(tr('recommendation.gap.addDog', 'Add your dog to sharpen this score →'))}</button></p>`
-        : `<p class="recommendation-gaps"><a href="onboarding.html">${esc(tr('recommendation.gap.addDog', 'Add your dog to sharpen this score →'))}</a></p>`)
+        : `<p class="recommendation-gaps"><a href="${esc(guestWizardHref())}">${esc(tr('recommendation.gap.addDog', 'Add your dog to sharpen this score →'))}</a></p>`)
       : view.dogGapFields.length
         ? `<p class="recommendation-gaps"><a href="account.html">${esc(tr('recommendation.gap.fields', 'Add {name}’s {fields} to sharpen this score →', {
             name:view.dogName,
@@ -217,11 +230,16 @@
     // scrolling past the map; the full card stays one tap away.
     const hero = document.getElementById('heroVerdict');
     if(hero){
-      const score = Number.isFinite(view.score) ? Math.round(view.score) : null;
+      // The verdict in words, no percentage (21 Nov review): "Strong option
+      // for Rufus". The score and its breakdown stay in the card behind Why.
+      const forWhom = view.dogName
+        ? tr('recommendation.hero.forDog', 'for {name}', { name:view.dogName })
+        : tr('recommendation.hero.forGuest', 'for a typical dog');
       hero.innerHTML =
-        (score === null ? '' :
-          `<span class="td2-verdict-score" data-tone="${esc(view.tone || 'unknown')}" aria-label="${esc(tr('recommendation.hero.scoreLabel', 'Dog match {score} out of 100', { score }))}">${score}%</span> `) +
-        `<span class="td2-verdict-text">${esc(view.heroSummary)}</span> ` +
+        (Number.isFinite(view.score)
+          ? `<span class="td2-verdict-pill" data-tone="${esc(view.tone || 'unknown')}">${esc(view.conclusion)}</span> ` +
+            `<span class="td2-verdict-text">${esc(forWhom)}</span> `
+          : `<span class="td2-verdict-text">${esc(view.heroSummary)}</span> `) +
         `<a class="td2-verdict-why" href="#recommendationDecision">${esc(tr('recommendation.hero.why', 'Why'))} <span aria-hidden="true">→</span></a>`;
       hero.dataset.scored = 'true';
       hero.hidden = false;
