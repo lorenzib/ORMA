@@ -24,7 +24,7 @@ describe('footer navigation', () => {
 
   test('every dog-care footer links to the breed-and-build guide', () => {
     const pages = publicFooterPages().filter(file =>
-      footerOf(file).includes('<div class="hp-footer-h">Caring for your dog</div>')
+      footerOf(file).includes('<div class="hp-footer-h">Dog safety</div>')
     );
     expect(pages.length).toBeGreaterThan(0);
     pages.forEach(file => {
@@ -58,7 +58,7 @@ describe('footer navigation', () => {
       ['guides/paw-protection.html', 'Paw protection'],
       ['guides/breed-group-caveats.html', 'Your dog’s breed and build'],
       ['guides/alpine-plants-for-dogs.html', 'Alpine plants and your dog'],
-      ['journal.html', 'My walk journal'],
+      ['journal.html', 'My walks'],
       ['saved.html', 'Saved trails'],
       ['downloads.html', 'Downloaded trails'],
       ['walk.html', 'Record a walk'],
@@ -116,7 +116,7 @@ describe('footer navigation', () => {
     publicFooterPages().forEach(file => {
       const html = fs.readFileSync(file, 'utf8');
       const stylesVersion = '(?:20260821-[57]|20260823-[12345]|20260825-[12]|20260827-1|20260831-[23]|20260901-[16]|20260903-[12]|20260904-[12]|20260905-[123]|20260908-[12]|20260909-[12]|20260910-1|20260915-2|20260916-1|20260916-[345]|20260917-4|20261119-1|20261123-1|20261123-7|20261126-2|20261126-3|20261201-4|20261201-13)';
-      const navigationVersion = '(?:20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1)';
+      const navigationVersion = '(?:20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261201-30)';
       expect(html).toMatch(new RegExp(`href="(?:\\.\\.\\/|\\/)?styles\\.css\\?v=${stylesVersion}"`));
       expect(html).toMatch(new RegExp(`src="(?:\\.\\.\\/|\\/)?mobile-nav\\.js\\?v=${navigationVersion}"`));
     });

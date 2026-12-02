@@ -20,7 +20,7 @@ describe('paw protection question-led guide', () => {
     const returnLink = document.querySelector('.safety-back-link');
     expect(returnLink.getAttribute('href')).toBe('../safety-guide.html');
     expect(returnLink.textContent.trim()).toBe('← Back to Safety Library');
-    expect(document.querySelector('.safety-topic').textContent.trim()).toBe('Safety library / Terrain & paws');
+    expect(document.querySelector('.safety-topic').textContent.trim()).toBe('Dog safety / Terrain & paws');
   });
 
   test('uses the Safety Library card image behind the compact page header', () => {
@@ -28,7 +28,7 @@ describe('paw protection question-led guide', () => {
     expect(image.getAttribute('src')).toContain('safety-library/paw-protection-forest-dog-v4.jpg');
     expect(image.getAttribute('alt')).toBe('');
     expect(html).not.toContain('class="paw2-hero-image"');
-    expect(document.querySelector('.topnav-page').textContent.trim()).toBe('Safety library');
+    expect(document.querySelector('.topnav-page').textContent.trim()).toBe('Dog safety');
   });
 
   test('provides three accessible surface choices and matching advice panels', () => {
