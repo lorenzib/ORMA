@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T13:59:26.384Z",
+  "generatedAt": "2026-12-02T15:15:27.637Z",
   "regions": {
     "dolomites": {
       "trailCount": 407,
@@ -623,8 +623,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 44,
-      "trails": "data/regions/piedmont-trails.js?v=3c89e93842c5",
+      "trailCount": 45,
+      "trails": "data/regions/piedmont-trails.js?v=e4b339850b9c",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -669,7 +669,8 @@
         "piedmont-tino-aime-losa-meana": "data/trail-details/piedmont-tino-aime-losa-meana.js?v=2a61f9a5c234",
         "valle-po-alpetto-bule-loop": "data/trail-details/valle-po-alpetto-bule-loop.js?v=7eb75165a922",
         "piedmont-tino-aime-gravere-losa-direct": "data/trail-details/piedmont-tino-aime-gravere-losa-direct.js?v=94df014c2446",
-        "piedmont-tino-aime-carboneri-frais": "data/trail-details/piedmont-tino-aime-carboneri-frais.js?v=b72bb40e9e58"
+        "piedmont-tino-aime-carboneri-frais": "data/trail-details/piedmont-tino-aime-carboneri-frais.js?v=b72bb40e9e58",
+        "monferrato-rocchetta-tanaro-parco": "data/trail-details/monferrato-rocchetta-tanaro-parco.js?v=b996bcf15b89"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -1401,6 +1402,7 @@
     "valle-po-alpetto-bule-loop": "piedmont",
     "piedmont-tino-aime-gravere-losa-direct": "piedmont",
     "piedmont-tino-aime-carboneri-frais": "piedmont",
+    "monferrato-rocchetta-tanaro-parco": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -2164,6 +2166,7 @@
     "valle-po-alpetto-bule-loop": "rifugio-alpetto-vallone-bule-loop-meire-dacant",
     "piedmont-tino-aime-gravere-losa-direct": "gravere-madonna-della-losa-direct-path-tino-aime",
     "piedmont-tino-aime-carboneri-frais": "carboneri-frais-sentiero-dei-franchi-tino-aime",
+    "monferrato-rocchetta-tanaro-parco": "rocchetta-tanaro-natural-park-loop",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2849,6 +2852,7 @@
     "rifugio-alpetto-vallone-bule-loop-meire-dacant": "valle-po-alpetto-bule-loop",
     "gravere-madonna-della-losa-direct-path-tino-aime": "piedmont-tino-aime-gravere-losa-direct",
     "carboneri-frais-sentiero-dei-franchi-tino-aime": "piedmont-tino-aime-carboneri-frais",
+    "rocchetta-tanaro-natural-park-loop": "monferrato-rocchetta-tanaro-parco",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

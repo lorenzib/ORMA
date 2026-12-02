@@ -83663,6 +83663,74 @@
       ],
       startPoint: { lat: 45.10845, lng: 7.018574, label: "The Sentiero dei Franchi junction by the Case Carboneri (Gravere), the published start" },
       desc: "Stage 2B of the “Sui passi di Tino Aime” trail: west on the Sentiero dei Franchi from the Case Carboneri above Gravere, through the hamlets of Comba and La Croce, to Frais, the small ski village of Chiomonte, and back the same way. The region lists 2.7 km one way; there and back it is 5.4 km, about 2 h."
+    },
+    'monferrato-rocchetta-tanaro-parco': {
+      // Hand audit: 2 December 2026, verified on arrival (Piedmont batch 11 (Monferrato Astigiano: Visit LMR)).
+      // Visit LMR, the Langhe Monferrato Roero tourism board, on its own website: “Parco naturale di Rocchetta Tanaro”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Rocchetta Tanaro (no police or animal regulation found online). About three quarters of the line is in the Parco naturale di Rocchetta Tanaro and ZSC IT1170001 (Regione Piemonte WFS); the Ente di gestione del Parco paleontologico astigiano allows dogs only on a lead. Roads: none on tertiary or bigger; 18% quiet asphalt lanes (through Sant’Emiliano, as the page says), the rest forest tracks and woodland path. OSM sac_scale: hiking or untagged only. A loop on the board’s own GPX, 0% walked twice; line 5.71 km against 6 km published. Between 122 m and 215 m (EU-DEM): a low wooded hill walk, good all winter as the board says. Photo: the park’s memorial apple orchard by the Casa Parco, Commons, 13 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sant’Emiliano car park – Rio Rabengo – crinale – Sant’Emiliano – Grande Faggio – Casa Parco (Rocchetta Tanaro, Monferrato Astigiano)",
+      distance: 5.71,
+      elevation: 200,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the central car park in the park, as Visit LMR describes and draws it in its GPX (6 km, 200 m up, 2 h 30).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the central car park on the road that crosses the park, with picnic tables and a fountain.",
+        "sequence": "Walk to the far end of the car park and take the lane going down on the right (green sign “Rio Rabengo – Fondovalle”): the wide track drops gently into the wood and becomes a path. At the ravine there is one clear junction: go right (sign “Rocchetta Tanaro 804B”) on a broad, level track beside a stream, often dry, as far as a barrier. Carry on a short way past it to a dirt road and go right (sign “204”). After about 800 m watch for a track on the right marked by an old wooden board: cross the stream on a footbridge and climb through thick wood. At the top of the climb go right, and right again at the next fork, still climbing, to the crest where several ways meet. Go left, dropping slightly, to the tarmac road and follow it right, on the grass verge where there is one, through the hamlet of Sant’Emiliano and on past the houses. Just after a lone farmhouse on the right, look left for a path marked by a wooden bar (if it is overgrown, take the parallel path a little further on, also marked by a bar: both meet). The path climbs, then drops steeply along the Sentiero Natura, no longer signed: keep right, downhill, at each fork. At the third fork a sign points to the park’s monumental beech, a two-hundred-year-old tree among the others, up on the left. Carry on to a wide dirt road at the lowest point of the walk and follow it right (sign “Casa Parco”). At a wooden board take the little road up on the right, then right again on the wider, cleaner way uphill (no-horses sign). It narrows to a path and comes out beside the park building with the hostel; go on to the dirt road, turn left and you are soon back at the car park.",
+        "switches": "Right down at the far end of the car park (Rio Rabengo – Fondovalle); right at the ravine junction (804B); past the barrier, right on the dirt road (204); after about 800 m right over the footbridge and up through the wood; right, right again, then left at the crest; right on the tarmac through Sant’Emiliano; left on the path after the lone farmhouse; keep right downhill on the Sentiero Natura, past the monumental beech; right on the wide dirt road (Casa Parco); right up the little road, right again on the wider way; past the Casa Parco, left on the dirt road to the car park.",
+        "sources": [
+          {
+            "label": "Visit LMR, Parco naturale di Rocchetta Tanaro (route description and GPX, visitlmr.it)",
+            "url": "https://www.visitlmr.it/it/itinerari/outdoor-e-natura/escursioni-in-famiglia/trekking/parco-naturale-di-rocchetta-tanaro",
+            "authority": "Ente Turismo Langhe Monferrato Roero",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The park’s memorial apple orchard near the Casa Parco, with the wooded hills of the Rocchetta Tanaro park behind (Ste.caneva on Wikimedia Commons, CC BY-SA 4.0), 29 July 2013, 13 m from the line.",
+        route: "Official 6 km loop in the Rocchetta Tanaro natural park, as Visit LMR (the Langhe Monferrato Roero tourism board) publishes it with its GPX (200 m up, 2 h 30); the stored line follows the board’s own GPX on OSM ways.",
+        routeNumbers: "From the central car park in the Rocchetta Tanaro park down the Rio Rabengo (804B, then 204), up to the crest, right through Sant’Emiliano and back down the Sentiero Natura past the monumental beech and the Casa Parco, as Visit LMR describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km loop, 200 m of climb, 2 h 30, from 220 m at the start to 140 m at the lowest point (Visit LMR). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit LMR, “Parco naturale di Rocchetta Tanaro” (visitlmr.it, with GPX)",
+          "About three quarters of the line is in the Parco naturale di Rocchetta Tanaro and its Natura 2000 site ZSC IT1170001 Rocchetta Tanaro (Regione Piemonte protected areas and ZSC layers, checked 2 Dec 2026). The managing body, the Ente di gestione del Parco paleontologico astigiano, allows dogs of any breed in its protected areas only on a lead (“E’ consentita l’introduzione di cani di qualsiasi razza, purché al guinzaglio”)",
+          "Commune: Rocchetta Tanaro (no police or animal regulation found online; the park rule above is the stricter one on the walk)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 62,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the Rocchetta Tanaro natural park, where dogs must be on a lead","Not every junction is signed and the signs are sparse, as the board warns: follow the directions and the line on the map","Avoid it after rain: some stretches turn into muddy streams, and the steep drop along the Sentiero Natura gets slippery","About a fifth of the walk is on a quiet tarmac road through Sant’Emiliano: keep your dog close and use the grass verge"],
+      terrainType: "Forest tracks, woodland paths and a quiet country road",
+      shadeDescription: "Mostly shaded: old oak and beech woods, with an open stretch on the road through Sant’Emiliano.",
+      terrainDescription: "A loop through the old woods of a small natural park in the Monferrato hills: down a stream ravine on broad tracks, up a steep woodland path to the ridge, along a quiet road through the hamlet of Sant’Emiliano, and back down the Sentiero Natura past a two-hundred-year-old monumental beech to the park house.",
+      waterDescription: "There is a fountain at the start car park. The streams are often dry: bring water and a bowl for your dog.",
+      dogNotes: "Dogs must be on a lead in the Rocchetta Tanaro park.",
+      tips: "Start at the central car park on the road through the park: about 6 km and 2 h 30, as Visit LMR lists. Good all year, also in winter when there is no snow; skip it after heavy rain.",
+      sourceLinks: [
+        { label: "Visit LMR: Parco naturale di Rocchetta Tanaro", url: "https://www.visitlmr.it/it/itinerari/outdoor-e-natura/escursioni-in-famiglia/trekking/parco-naturale-di-rocchetta-tanaro" },
+        { label: "Parco Paleontologico Astigiano, Come comportarsi nel Parco (dogs only on a lead)", url: "https://www.astipaleontologico.it/aree-protette/come-comportarsi-nel-parco/" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.857106, lng: 8.317866, label: "The central car park on the road through the park (Sant’Emiliano car park), the published start" },
+      desc: "A shady loop through the old oak and beech woods of the Rocchetta Tanaro natural park, down the Rio Rabengo ravine, up to the ridge above Sant’Emiliano and back past the park’s monumental beech. About 6 km and 200 m of climb, 2 h 30."
     }
   };
 

@@ -275,6 +275,7 @@
     'meran-sull-alta-via-di-merano-da-giggelberg-a-unterstell': "Meraner Höhenweg from the Texelbahn to Unterstell",
     'meran-sull-alta-via-di-merano-ovest-ai-masi-storici-del-monte-sole': "Meraner Höhenweg west and the Sonnenberg farms, Partschins",
     'mezzolombardo-val-del-ri': "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella",
+    'monferrato-rocchetta-tanaro-parco': "Rocchetta Tanaro natural park loop",
     'mori-nagia-grom': "The First World War trenches of the Nagià Grom",
     'nago-monte-corno': "Monte Corno and the Busa dei Capitani above Nago",
     'nosellari-lago-di-lavarone': "From Nosellari to the Lago di Lavarone",

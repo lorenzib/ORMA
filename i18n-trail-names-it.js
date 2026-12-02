@@ -287,6 +287,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "meran-sull-alta-via-di-merano-da-giggelberg-a-unterstell": "Meraner Höhenweg dalla Texelbahn a Unterstell",
   "meran-sull-alta-via-di-merano-ovest-ai-masi-storici-del-monte-sole": "Meraner Höhenweg ovest e i masi del Sonnenberg, Partschins",
   "mezzolombardo-val-del-ri": "SAT 602B in Val del Ri, da Mezzolombardo verso Fai della Paganella",
+  "monferrato-rocchetta-tanaro-parco": "Anello del Parco naturale di Rocchetta Tanaro",
   "mori-nagia-grom": "Le trincee della Grande Guerra sul Nagià Grom",
   "nago-monte-corno": "Monte Corno e la Busa dei Capitani sopra Nago",
   "nosellari-lago-di-lavarone": "Da Nosellari al Lago di Lavarone",

@@ -429,8 +429,10 @@ describe('the existing-site verification boundary',()=>{
     // path and the Case Carboneri to Frais on the Sentiero dei Franchi,
     // stages 2A and 2B of the Tino Aime trail (each one way on the region's
     // page, walked there and back).
-    expect(catalogue).toHaveLength(683);
-    expect(currentSiteTrails(catalogue)).toHaveLength(681);
+    // Then 684 and 682 with one walk from the Monferrato Astigiano: the
+    // Rocchetta Tanaro natural park loop (Visit LMR).
+    expect(catalogue).toHaveLength(684);
+    expect(currentSiteTrails(catalogue)).toHaveLength(682);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -4830,6 +4830,23 @@
       }
     },
     {
+      "id": "monferrato-rocchetta-tanaro-parco",
+      "approvedReviewId": "commons-monferrato-rocchetta-tanaro-parco-on-route",
+      "approvedAt": "2026-12-02T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/monferrato-rocchetta-tanaro-parco.jpg",
+        "heroImage": "images/trails/monferrato-rocchetta-tanaro-parco.jpg",
+        "imageAlt": "A sunny grassy clearing with young fruit trees, a wooden fence and a wooden signpost, in front of a thick summer wood and a green hill with a few farmhouses on top",
+        "imageCredit": "The park’s memorial apple orchard near the Casa Parco, with the wooded hills of the Rocchetta Tanaro park behind",
+        "imageCreditText": "The park’s memorial apple orchard near the Casa Parco, with the wooded hills of the Rocchetta Tanaro park behind by Ste.caneva",
+        "imageCreator": "Ste.caneva",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Il_meleto_della_memoria.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "mori-nagia-grom",
       "approvedReviewId": "mapillary-mori-nagia-grom-on-route",
       "approvedAt": "2026-12-01T22:30:00.000Z",

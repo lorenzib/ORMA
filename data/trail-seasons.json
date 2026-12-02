@@ -4501,6 +4501,18 @@
         "highPoint": 984
       }
     },
+    "monferrato-rocchetta-tanaro-parco": {
+      "highPoint": 219,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 219
+      }
+    },
     "mori-nagia-grom": {
       "highPoint": 776,
       "snow": {
