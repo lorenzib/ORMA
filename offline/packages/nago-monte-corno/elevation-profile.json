@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "nago-monte-corno",
+  "distanceKm": 3.3,
+  "ascentM": 317,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 221
+    },
+    {
+      "km": 0.3,
+      "elev": 248
+    },
+    {
+      "km": 0.5,
+      "elev": 362
+    },
+    {
+      "km": 0.7,
+      "elev": 373
+    },
+    {
+      "km": 1,
+      "elev": 377
+    },
+    {
+      "km": 1.2,
+      "elev": 386
+    },
+    {
+      "km": 1.5,
+      "elev": 431
+    },
+    {
+      "km": 1.7,
+      "elev": 482
+    },
+    {
+      "km": 2,
+      "elev": 500
+    },
+    {
+      "km": 2.2,
+      "elev": 454
+    },
+    {
+      "km": 2.5,
+      "elev": 389
+    },
+    {
+      "km": 2.7,
+      "elev": 347
+    },
+    {
+      "km": 3,
+      "elev": 235
+    },
+    {
+      "km": 3.2,
+      "elev": 221
+    },
+    {
+      "km": 3.3,
+      "elev": 221
+    }
+  ]
+}

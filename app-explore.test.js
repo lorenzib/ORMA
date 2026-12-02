@@ -136,7 +136,53 @@ describe('Record is also where a route is planned', () => {
   test('the Record tab is lit on the recorder and the planner', () => {
     const tabbar = read('app-tabbar.js');
     expect(tabbar).toContain("const RECORD = ['walk.html', 'route-planner.html'];");
-    expect(read('app-shell.css')).toContain('.app-tab--record[aria-current="page"] .app-tab-icon{background:#3E7A91;}');
+    // Lit the way every tab is: the current tab's icon fills in. Record is a red
+    // dot in a ring and never a permanently lit pill, so only one tab looks
+    // selected at a time (21 Nov 2026 review).
+    const css = read('app-shell.css');
+    expect(css).toContain('.app-tab[aria-current="page"] .app-tab-fill{fill:currentColor;}');
+    expect(css).not.toContain('.app-tab--record .app-tab-icon{background');
+    expect(tabbar).toContain('<circle class="app-tab-dot" cx="12" cy="12" r="4.5"/>');
+  });
+
+  test('the tab bar is one family of outlined 24 px icons with a 1.8 stroke', () => {
+    const tabbar = read('app-tabbar.js');
+    expect(tabbar).toContain('width="24" height="24" fill="none" stroke="currentColor" \'');
+    expect(tabbar).toContain('stroke-width="1.8"');
+    expect(tabbar).not.toContain('fill="currentColor" aria-hidden="true">\'');
+    expect((tabbar.match(/icon:stroke\(/g) || []).length).toBe(4);
+  });
+});
+
+describe('one button and icon set', () => {
+  test('the main buttons share the forest primary, 12 px corners and 44 px height', () => {
+    const css = read('styles.css');
+    expect(css).toContain('--btn-primary:#2E4034;');
+    for(const rule of ['.hp-search-btn{', '.dw-btn-primary{', '.flow-btn{']){
+      const body = css.slice(css.indexOf(rule), css.indexOf('}', css.indexOf(rule)));
+      expect(body).toContain('background:var(--btn-primary)');
+      expect(body).toContain('border-radius:var(--btn-radius)');
+      expect(body).toContain('min-height:var(--btn-h)');
+    }
+  });
+
+  test('Low risk has its own icon; the tick means Verified only', () => {
+    const icons = read('icon-system.js');
+    expect(icons).toContain("'low-risk': { icon: 'shield' }");
+    expect(icons).toContain("verified: { icon: 'verified' }");
+  });
+
+  test('the app says Log in, and settings is a cog', () => {
+    const you = read('app-you.js');
+    expect(you).not.toMatch(/'Sign in/);
+    expect(you).toContain("label('nav.login', 'Log in')");
+    expect(you).toContain('M19.4 15a1.7 1.7');
+  });
+
+  test('no text characters stand in for the Saved heart', () => {
+    for(const page of ['index.html', 'browse-trails.html']){
+      expect(read(page)).not.toContain('<span class="orma-saved-heart" aria-hidden="true">♥</span>');
+    }
   });
 });
 

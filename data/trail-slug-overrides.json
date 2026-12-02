@@ -2678,6 +2678,36 @@
       "name": "To the Hämmermoosalm",
       "slug": "wanderung-zur-haemmermoosalm",
       "gloss": "a broad forest track from the Salzbach car park in the Gaistal up to the Hämmermoosalm hut, and back the same way"
+    },
+    "pomarolo-savignano": {
+      "name": "The Pomarolo–Savignano loop",
+      "slug": "anello-pomarolo-savignano",
+      "gloss": "forest roads and paths from Pomarolo above the Adige valley to the village of Savignano, and a path along the slope back past the little church of the Madonna de la Salette"
+    },
+    "levico-rio-maggiore": {
+      "name": "Along the Rio Maggiore in Levico Terme",
+      "slug": "rio-maggiore-levico-terme",
+      "gloss": "a short path along the Rio Maggiore stream from the old centre of Levico Terme down to the Lago di Levico, and back the same way"
+    },
+    "ton-castel-thun": {
+      "name": "From Vigo di Ton to Castel Thun",
+      "slug": "castel-thun-ton",
+      "gloss": "a farm track from Vigo di Ton through the woods and between ordered apple orchards up to Castel Thun, the thirteenth-century castle of the Thun family, and back the same way"
+    },
+    "nago-monte-corno": {
+      "name": "Monte Corno and the Busa dei Capitani above Nago",
+      "slug": "monte-corno-busa-dei-capitani-nago",
+      "gloss": "paths through olive groves and chestnut woods from Nago up to the First World War trenches, tunnel and gun posts of Monte Corno and the Stützpunkt Perlone, towards the Busa dei Capitani, and down past the Ago trenches"
+    },
+    "brentonico-cazzano": {
+      "name": "Brentonico to Cazzano through the vineyards",
+      "slug": "brentonico-cazzano",
+      "gloss": "from the old centre of Brentonico down towards the Sorna valley, through the vineyards and terraces to the village of Cazzano, and back up to Brentonico"
+    },
+    "mori-nagia-grom": {
+      "name": "The First World War trenches of the Nagià Grom",
+      "slug": "trincee-nagia-grom-mori",
+      "gloss": "a short loop from Manzano through the restored Austro-Hungarian trenches, caves, kitchens and gun posts of the Nagià Grom, between the Vallagarina and Lake Garda"
     }
   }
 }

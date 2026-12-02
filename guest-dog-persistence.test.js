@@ -90,7 +90,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(html).toContain('data-i18n-ph="hp.search.ph"');
     expect(html).toContain('<span id="hpDogLabel" data-i18n="hp.preset.medium.name">Medium dog</span>');
     expect(html).toContain('<span data-i18n="hp.filters.button">Filter trails</span>');
-    expect(html).toContain('id="hpSearchBtn" data-i18n="hp.search.go">Search →</button>');
+    expect(html).toContain('id="hpSearchBtn" data-i18n="hp.search.go">Search</button>');
     // The label is the season ("This autumn"), set by homepage-search.js from seasonal-chips.js.
     expect(html).toContain('<span class="hp-popular-label" id="hpPopularLabel">Popular:</span>');
     // The trail-shadowed renderers use the `tr` alias, never a bare `t(` that would resolve to the trail.
