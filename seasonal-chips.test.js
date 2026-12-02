@@ -66,7 +66,7 @@ describe('the homepage chips follow the season', () => {
       'hp.season.chip.quietLakes', 'hp.season.chip.winterSun', 'hp.season.chip.winterWalks',
       'hp.season.chip.flowers', 'hp.season.chip.orchards'];
     for(const key of keys){
-      expect((dictionary.match(new RegExp(`'${key.replace(/\./g, '\\.')}':`, 'g')) || []).length).toBe(2);
+      expect(dictionary.split(`'${key}':`).length - 1).toBe(2);
     }
   });
 
