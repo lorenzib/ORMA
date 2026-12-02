@@ -2983,6 +2983,11 @@
       "name": "Passeggiare in Capriasca from Tesserete",
       "slug": "passeggiare-in-capriasca-tesserete-loop",
       "gloss": "a loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, by Cagiallo, Sarone and Lugaggia, the Vorio wetlands, Vaglio and Sala Capriasca, up to the Capuchin convent of Bigorio and back down to Tesserete"
+    },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "name": "Breggia gorge from Castel San Pietro to Morbio Inferiore",
+      "slug": "breggia-gorge-castel-san-pietro-morbio-and-back",
+      "gloss": "a walk from the hill of Castel San Pietro, by the castle ruins and the Chiesa Rossa, down through the Breggia gorge park, past old mills, the Devil’s Bridge and the old cement works, to the Mulino del Ghitello at Morbio Inferiore, and back the same way"
     }
   }
 }

@@ -54,6 +54,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "biacesa-san-giovanni-bivacco-arcioni": "San Giovanni e il Bivacco Arcioni sopra Biacesa",
   "bormio-da-arnoga-al-rifugio-federico": "Arnoga – Rifugio Federico, Val Viola",
   "bosentino-madonna-del-feles": "Il percorso della Madonna del Feles nel Parco delle Fratte",
+  "breggia-gole-castel-san-pietro-morbio": "Le Gole della Breggia da Castel San Pietro a Morbio Inferiore",
   "brentonico-cazzano": "Da Brentonico a Cazzano tra i vigneti",
   "brixen-alto-sentiero-di-lazfons": "Alta via di Latzfons",
   "brixen-da-rio-di-pusteria-al-bunker-di-spinga-escursione-per-famigl": "Da Mühlbach a Spinges",

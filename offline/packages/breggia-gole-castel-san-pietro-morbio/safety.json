@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "breggia-gole-castel-san-pietro-morbio",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.2,
+    "ascentM": 257,
+    "highestPointM": 449,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 82
+  },
+  "trailhead": {
+    "lat": 45.861194,
+    "lng": 9.008806,
+    "label": "Castel San Pietro, by the Chiesa Rossa on the castle hill, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About half a kilometre of the path is steep, stepped mountain path (T2) down into the gorge and back up: take it slowly with old dogs or dogs with sore joints.",
+    "The path runs above the steep sides of the gorge, with fences in places: keep your dog close and away from the edge.",
+    "Bathing in the river is not allowed, the board says: keep your dog out of the water.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Breggia gorge from Castel San Pietro to Morbio Inferiore": "Le Gole della Breggia da Castel San Pietro a Morbio Inferiore",
+    "Castel San Pietro, by the Chiesa Rossa on the castle hill, the published start": "Castel San Pietro, presso la Chiesa Rossa sul colle del castello, la partenza ufficiale",
+    "About half a kilometre of the path is steep, stepped mountain path (T2) down into the gorge and back up: take it slowly with old dogs or dogs with sore joints.": "Circa mezzo chilometro del percorso è sentiero di montagna ripido e a gradini (T2) giù nella gola e su di nuovo: vai piano con cani anziani o con articolazioni doloranti.",
+    "The path runs above the steep sides of the gorge, with fences in places: keep your dog close and away from the edge.": "Il sentiero corre sopra i fianchi ripidi della gola, a tratti con staccionate: tieni il cane vicino e lontano dal bordo.",
+    "Bathing in the river is not allowed, the board says: keep your dog out of the water.": "Nel fiume vige il divieto di balneazione, indica il portale: tieni il cane fuori dall’acqua."
+  }
+}

@@ -56,6 +56,7 @@
     'biacesa-san-giovanni-bivacco-arcioni': "San Giovanni and the Bivacco Arcioni above Biacesa",
     'bormio-da-arnoga-al-rifugio-federico': "Arnoga – Rifugio Federico, Val Viola",
     'bosentino-madonna-del-feles': "The Madonna del Feles walk in the Parco delle Fratte",
+    'breggia-gole-castel-san-pietro-morbio': "Breggia gorge from Castel San Pietro to Morbio Inferiore",
     'brentonico-cazzano': "Brentonico to Cazzano through the vineyards",
     'brixen-alto-sentiero-di-lazfons': "Latzfons high trail",
     'brixen-da-rio-di-pusteria-al-bunker-di-spinga-escursione-per-famigl': "Mühlbach to Spinges",

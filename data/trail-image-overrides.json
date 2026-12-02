@@ -853,6 +853,23 @@
       }
     },
     {
+      "id": "breggia-gole-castel-san-pietro-morbio",
+      "approvedReviewId": "mapillary-breggia-gole-castel-san-pietro-morbio-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/breggia-gorge-path-fence.jpg",
+        "heroImage": "images/trails/breggia-gorge-path-fence.jpg",
+        "imageAlt": "A wooden rail fence on a leafy path above a steep wooded gorge, with ivy-covered trees and a stream running over pale rocks far below",
+        "imageCredit": "The Breggia gorge from the park path",
+        "imageCreditText": "The Breggia gorge from the park path by kaitu",
+        "imageCreator": "kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1109984166163637",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "brentonico-cazzano",
       "approvedReviewId": "commons-brentonico-cazzano-on-route",
       "approvedAt": "2026-12-01T22:30:00.000Z",
