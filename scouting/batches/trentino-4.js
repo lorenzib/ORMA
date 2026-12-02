@@ -325,6 +325,7 @@ const walks = [
     line: { km: 3.4, ascent: 317, time: '1:45' },
     itName: 'Monte Corno e la Busa dei Capitani sopra Nago',
     it: {
+      more: { 'Fonte Sperone': 'Fonte Sperone' }, // OSM spring name near the line
       gloss: 'sentieri tra ulivi e castagneti da Nago fino alle trincee, alla galleria e alle postazioni della Grande Guerra sul Monte Corno e allo Stützpunkt Perlone, verso la Busa dei Capitani, e discesa oltre le trincee dell’Ago',
       desc: 'Un anello da Nago tra ulivi e castagneti fino alle trincee e alle gallerie della Grande Guerra sul Monte Corno, con ampie viste sul Lago di Garda. 3,4 km, circa 1 h 45.',
       tips: 'Parcheggia al parcheggio Al Coel di Nago, o arriva in autobus da Riva del Garda, Arco o Torbole: 3,4 km con 317 m di dislivello, circa 1 h 45 con il tempo per le trincee. Porta una torcia per la galleria del Perlone.',
@@ -400,6 +401,7 @@ const walks = [
     line: { km: 4.2, ascent: 178, time: '1:20' },
     itName: 'Da Brentonico a Cazzano tra i vigneti',
     it: {
+      more: { 'Sorgente Pradarc': 'Sorgente Pradarc' }, // OSM spring name near the line
       gloss: 'dal centro storico di Brentonico giù verso la valle del Sorna, tra i vigneti e i terrazzamenti fino alla frazione di Cazzano, e risalita a Brentonico',
       desc: 'Un anello dal centro storico di Brentonico giù tra i vigneti e i terrazzamenti fino alla frazione di Cazzano, e risalita. 4,2 km, circa 1 h 20.',
       tips: 'Parcheggia in uno dei parcheggi del centro di Brentonico: 4,2 km con 178 m di dislivello, circa 1 h 20. Ideale dall’autunno alla primavera; d’estate i vigneti sono caldi e scoperti.',
