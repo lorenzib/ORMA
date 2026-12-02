@@ -141,6 +141,23 @@ describe('every request is polite', () => {
   });
 });
 
+describe('two downloads may overlap, but starts stay paced', () => {
+  test('back-to-back reservations are PACE_MS apart', () => {
+    const now = Date.now() + 60000;
+    const first = discover.reserveSlot(now);
+    const second = discover.reserveSlot(now);
+    const third = discover.reserveSlot(now);
+    expect(second - first).toBe(discover.PACE_MS);
+    expect(third - second).toBe(discover.PACE_MS);
+  });
+
+  test('every item is handled once by the workers', async () => {
+    const seen = [];
+    await discover.inParallel([1, 2, 3, 4, 5], 2, async n => { await new Promise(r => setTimeout(r, 1)); seen.push(n); });
+    expect(seen.sort()).toEqual([1, 2, 3, 4, 5]);
+  });
+});
+
 describe('slug samples', () => {
   test('one sample in the middle, five spread through a big slug', () => {
     expect(discover.samplesOf([1, 2, 3])).toEqual([2]);

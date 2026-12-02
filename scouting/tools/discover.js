@@ -35,6 +35,9 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..', '..');
 const UA = 'ORMA/1.0 (github lorenzib/ORMA; board-line builder)';
 const PACE_MS = 1300;
+// Two pages may download at once, but requests still START at least PACE_MS
+// apart, so the request rate stays what ROUTINE.md asks for.
+const WORKERS = 2;
 const SITEMAP = page => `https://www.outdooractive.com/en/tour-sitemap.xml?page=${page}`;
 
 // Walking categories in Outdooractive's tour URLs. Bike, ski, climbing and
@@ -213,12 +216,18 @@ function withinPublishedSize(tour) {
 
 // ---------------------------------------------------------------- network
 
-let lastRequest = 0;
+let nextSlot = 0;
+/** Reserves the next start time synchronously, so parallel workers never start together. */
+function reserveSlot(now = Date.now()) {
+  const slot = Math.max(now, nextSlot);
+  nextSlot = slot + PACE_MS;
+  return slot - now;
+}
+
 async function politeGet(url, { attempts = 4, fetchImpl = fetch, sleep = ms => new Promise(r => setTimeout(r, ms)) } = {}) {
   for (let attempt = 1; attempt <= attempts; attempt += 1) {
-    const wait = lastRequest + PACE_MS - Date.now();
+    const wait = reserveSlot();
     if (wait > 0) await sleep(wait);
-    lastRequest = Date.now();
     let response;
     try {
       response = await fetchImpl(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'en' } });
@@ -238,6 +247,19 @@ async function politeGet(url, { attempts = 4, fetchImpl = fetch, sleep = ms => n
 }
 
 // ---------------------------------------------------------------- stages
+
+/** Runs fn over items with a few workers; results keep no order. */
+async function inParallel(items, workers, fn) {
+  let index = 0;
+  const worker = async () => {
+    while (index < items.length) {
+      const item = items[index];
+      index += 1;
+      await fn(item);
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(workers, items.length) }, worker));
+}
 
 async function stageSitemap(work, options = {}) {
   const urls = [];
@@ -291,7 +313,7 @@ async function stageSlugs(work, { min = 3, localities = loadLocalities(), ...opt
   console.log(`[discover] ${bySlug.size} slugs with walking tours; ${todo.length} to sample (at least ${min} tours)`);
   const toursFile = path.join(work, 'tours.jsonl');
   let done = 0;
-  for (const [slug, items] of todo) {
+  await inParallel(todo, WORKERS, async ([slug, items]) => {
     const samples = [];
     for (const item of samplesOf(items)) {
       const tour = await fetchTour(item.url, options);
@@ -305,7 +327,7 @@ async function stageSlugs(work, { min = 3, localities = loadLocalities(), ...opt
       const kept = Object.values(slugs).filter(entry => entry.inScope).length;
       console.log(`[discover] sampled ${done} of ${todo.length} slugs; ${kept} in scope so far`);
     }
-  }
+  });
   fs.writeFileSync(file, `${JSON.stringify(slugs, null, 1)}\n`);
 }
 
@@ -329,12 +351,12 @@ async function stageTours(work, { budget = 2000, ...options } = {}) {
     .filter(item => !TITLE_OUT.test(item.parts.name.replace(/-/g, ' ')));
   console.log(`[discover] ${todo.length} walking tours left to read in ${Object.values(slugs).filter(s => s.inScope).length} slugs; reading up to ${budget}`);
   let done = 0;
-  for (const item of todo.slice(0, budget)) {
+  await inParallel(todo.slice(0, budget), WORKERS, async item => {
     const tour = await fetchTour(item.url, options);
     fs.appendFileSync(toursFile, `${JSON.stringify(tour)}\n`);
     done += 1;
     if (done % 100 === 0) console.log(`[discover] read ${done} of ${Math.min(budget, todo.length)}`);
-  }
+  });
   console.log(`[discover] read ${done}; ${Math.max(0, todo.length - done)} left for the next run`);
 }
 
@@ -451,5 +473,5 @@ if (require.main === module) main().catch(error => { console.error(`[discover] $
 
 module.exports = {
   WALK_CATEGORIES, TITLE_OUT, urlParts, tourId, scopeOf, loadLocalities, parseTourPage, classifyPublisher, withinPublishedSize,
-  buildPools, tsvRow, queueRow, queuedPublishersOf, poolsReport, politeGet, samplesOf,
+  buildPools, tsvRow, queueRow, queuedPublishersOf, poolsReport, politeGet, samplesOf, reserveSlot, inParallel, PACE_MS,
 };
