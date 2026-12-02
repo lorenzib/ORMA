@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pfyn-finges-huegelweg",
+  "distanceKm": 3.6,
+  "ascentM": 106,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 559
+    },
+    {
+      "km": 0.3,
+      "elev": 572
+    },
+    {
+      "km": 0.6,
+      "elev": 572
+    },
+    {
+      "km": 0.8,
+      "elev": 551
+    },
+    {
+      "km": 1.1,
+      "elev": 539
+    },
+    {
+      "km": 1.4,
+      "elev": 557
+    },
+    {
+      "km": 1.7,
+      "elev": 563
+    },
+    {
+      "km": 1.9,
+      "elev": 543
+    },
+    {
+      "km": 2.2,
+      "elev": 560
+    },
+    {
+      "km": 2.5,
+      "elev": 564
+    },
+    {
+      "km": 2.7,
+      "elev": 594
+    },
+    {
+      "km": 3,
+      "elev": 588
+    },
+    {
+      "km": 3.3,
+      "elev": 583
+    },
+    {
+      "km": 3.6,
+      "elev": 559
+    }
+  ]
+}

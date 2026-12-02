@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lavaux-cully-epesses-rivaz",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.4,
+    "ascentM": 175,
+    "highestPointM": 488,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.487464,
+    "lng": 6.731604,
+    "label": "Cully, by the Maison de Commune on the Rue Davel, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Tractors and vineyard vans use the concrete tracks through the vines: keep your dog close and step aside when one comes.",
+    "There is no shade at all on the south-facing terraces: on warm days go early or late and carry water.",
+    "Dogs are not allowed into the vines in any of the three communes: keep to the tracks and lanes.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lavaux vineyards from Cully to Rivaz": "Vigneti del Lavaux da Cully a Rivaz",
+    "Cully, by the Maison de Commune on the Rue Davel, the published start": "Cully, presso la Maison de Commune in Rue Davel, la partenza ufficiale",
+    "Tractors and vineyard vans use the concrete tracks through the vines: keep your dog close and step aside when one comes.": "Trattori e furgoni dei viticoltori usano le strade in cemento tra le vigne: tieni il cane vicino e fatti da parte quando ne arriva uno.",
+    "There is no shade at all on the south-facing terraces: on warm days go early or late and carry water.": "Sulle terrazze esposte a sud non c’è ombra: nelle giornate calde parti presto o tardi e porta acqua.",
+    "Dogs are not allowed into the vines in any of the three communes: keep to the tracks and lanes.": "In tutti e tre i comuni i cani non possono entrare nei filari: resta sulle strade e sulle stradine."
+  }
+}
