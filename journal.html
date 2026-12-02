@@ -575,7 +575,7 @@
 </footer>
 
 <script src="mobile-nav.js?v=20261202-70"></script>
-<script src="i18n.js?v=20261202-71"></script>
+<script src="i18n.js?v=20261202-91"></script>
 <script src="auth-watchdog.js?v=20261119-1"></script>
 <script type="module" src="firebase-init.js?v=20261107-1"></script>
 <script src="icon-system.js?v=20260815-4" defer></script>
@@ -2060,6 +2060,13 @@ document.addEventListener('DOMContentLoaded', function(){
       uid = null;
       state.entries = [];
       outEl.hidden = false;
+      // A guest who recorded a walk is told it is waiting on this phone.
+      var guestWalks = 0;
+      try { guestWalks = (JSON.parse(localStorage.getItem('dolopaws-journal-guest') || '[]') || []).length; } catch(e){}
+      if(guestWalks){
+        outEl.querySelector('.empty-state__title').textContent = window.t(guestWalks === 1 ? 'journal.signedOut.guestOne' : 'journal.signedOut.guestMany').replace('{n}', guestWalks);
+        outEl.querySelector('.empty-state__copy').textContent = window.t('journal.signedOut.guestCopy');
+      }
       document.getElementById('jnTitle').textContent = window.t('journal.title');
       document.getElementById('jnSub').textContent = window.t('journal.subtitle');
       document.getElementById('jnLogBtn').style.display = 'none';

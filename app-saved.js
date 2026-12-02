@@ -246,6 +246,8 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
     if(window.DoloPawsAuth) load();
     else { draw(); window.addEventListener('dolopaws-auth-ready', load, { once:true }); }
     window.addEventListener('dolopaws-auth-changed', load);
+    // Drafts drawn on another device arrive once the account has answered.
+    window.addEventListener('orma-drafts-synced', draw);
   }
 
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
