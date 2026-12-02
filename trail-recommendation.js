@@ -124,6 +124,19 @@
       : profile;
   }
 
+
+  // The guest wizard lives on the homepage; ?next= brings the reader back to
+  // this trail when it ends (the header's "Add your dog" does the same).
+  function guestWizardHref(){
+    const loc = (typeof window !== 'undefined' && window.location) || null;
+    if(!loc) return '/?wizard=1';
+    const page = String(loc.pathname || '').replace(/^\/(?:it\/)?/, '');
+    if(!/^(?:trail\.html|trails\/[a-z0-9-]+\.html)$/i.test(page)) return '/?wizard=1';
+    const params = new URLSearchParams(loc.search || '');
+    params.delete('action');
+    const search = params.toString();
+    return '/?wizard=1&next=' + encodeURIComponent(page + (search ? '?' + search : ''));
+  }
   function renderDecision(trail, profile){
     const root = document.getElementById('recommendationDecision');
     const api = window.DoloPawsRecommendationDecision;
@@ -169,7 +182,7 @@
     const gapCta = !view.dogName
       ? (canOpenWizard
         ? `<p class="recommendation-gaps"><button type="button" class="recommendation-add-dog" data-add-dog>${esc(tr('recommendation.gap.addDog', 'Add your dog to sharpen this score →'))}</button></p>`
-        : `<p class="recommendation-gaps"><a href="onboarding.html">${esc(tr('recommendation.gap.addDog', 'Add your dog to sharpen this score →'))}</a></p>`)
+        : `<p class="recommendation-gaps"><a href="${esc(guestWizardHref())}">${esc(tr('recommendation.gap.addDog', 'Add your dog to sharpen this score →'))}</a></p>`)
       : view.dogGapFields.length
         ? `<p class="recommendation-gaps"><a href="account.html">${esc(tr('recommendation.gap.fields', 'Add {name}’s {fields} to sharpen this score →', {
             name:view.dogName,

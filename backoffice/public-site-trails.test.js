@@ -454,8 +454,15 @@ describe('the existing-site verification boundary',()=>{
     // Then 715 and 713 with three walks from the Monferrato wine hills: the
     // Treville loop (Alexala), Cassinelle to Monte del Ratto and the Colli
     // Pietrosi loop from Alfiano Natta (Provincia di Alessandria).
-    expect(catalogue).toHaveLength(715);
-    expect(currentSiteTrails(catalogue)).toHaveLength(713);
+    // Then 716 and 714 with a winter loop in the Roero hills: the Sentiero
+    // del Gioco of Santo Stefano Roero over the Rocche del Roero (Visit
+    // LMR).
+    // Then 722 and 720 with the first Lugano walks: the olive path to
+    // Gandria, the old path from Melide to Carona, the path of the senses
+    // at Vico Morcote, the San Grato botanical path, the Sentiero delle
+    // meraviglie at Novaggio and Passeggiare in Capriasca.
+    expect(catalogue).toHaveLength(722);
+    expect(currentSiteTrails(catalogue)).toHaveLength(720);
   });
 
   test('requires the artwork the public trail page needs',()=>{

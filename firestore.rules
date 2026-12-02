@@ -636,6 +636,46 @@ service cloud.firestore {
         && data.updatedAt is number && data.updatedAt >= 0;
     }
 
+    // A drawn-route draft as it is kept for the account (route-drafts.js).
+    // The line, its chosen points and its heights are strings because
+    // Firestore cannot nest arrays. Keys are closed and every one is bounded.
+    function validRouteDraft(data, draftId) {
+      return data.keys().hasAll([
+          'schemaVersion', 'draftId', 'name', 'createdAt', 'updatedAt',
+          'graphUrl', 'coverageId', 'source', 'distanceM', 'shape', 'ascentM',
+          'basedOnId', 'basedOnName', 'onLineShare', 'heights', 'points',
+          'path', 'changedAt'
+        ])
+        && data.keys().hasOnly([
+          'schemaVersion', 'draftId', 'name', 'createdAt', 'updatedAt',
+          'graphUrl', 'coverageId', 'source', 'distanceM', 'shape', 'ascentM',
+          'basedOnId', 'basedOnName', 'onLineShare', 'heights', 'points',
+          'path', 'changedAt'
+        ])
+        && data.schemaVersion == 1
+        && isShortString(data.draftId, 120)
+        && data.draftId == draftId
+        && isShortString(data.name, 120)
+        && data.createdAt is string && data.createdAt.size() <= 40
+        && data.updatedAt is string && data.updatedAt.size() <= 40
+        && data.graphUrl is string && data.graphUrl.size() <= 300
+        && data.coverageId is string && data.coverageId.size() <= 120
+        && data.source is string && data.source.size() <= 40
+        && data.distanceM is number && data.distanceM >= 0 && data.distanceM <= 1000000
+        && data.shape in ['loop', 'point-to-point', 'out-and-back']
+        && (data.ascentM == null
+          || (data.ascentM is number && data.ascentM >= 0 && data.ascentM <= 100000))
+        && (data.basedOnId == null
+          || (data.basedOnId is string && data.basedOnId.size() <= 80))
+        && data.basedOnName is string && data.basedOnName.size() <= 120
+        && (data.onLineShare == null
+          || (data.onLineShare is number && data.onLineShare >= 0 && data.onLineShare <= 1))
+        && data.heights is string && data.heights.size() <= 150000
+        && data.points is string && data.points.size() > 0 && data.points.size() <= 2000
+        && data.path is string && data.path.size() > 0 && data.path.size() <= 400000
+        && data.changedAt is number && data.changedAt >= 0;
+    }
+
     // One private document per account. Public contribution privileges are
     // deliberately absent from this schema and cannot be self-assigned here.
     match /users/{uid} {
@@ -706,6 +746,14 @@ service cloud.firestore {
       allow get, list, delete: if isOwner(uid);
       allow create, update: if isOwner(uid)
         && validJournalEntry(request.resource.data, entryId);
+    }
+
+    // Drawn-route drafts. Private owner data: where someone plans to walk.
+    // Only the owner may read, write or list them.
+    match /users/{uid}/routeDrafts/{draftId} {
+      allow get, list, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && validRouteDraft(request.resource.data, draftId);
     }
 
     // Operators create and remove block records in the Firebase console.
