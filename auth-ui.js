@@ -523,9 +523,13 @@
   // Arriving from a modal-less page that asked for login? Open it now.
   // (`?view=login` is the design-handoff spelling; `?login=1` predates it.)
   const arrivalParams = new URLSearchParams(window.location.search);
-  if(arrivalParams.get('login') === '1' || arrivalParams.get('view') === 'login'){
+  // `?view=signup` opens it on the sign-up form (a guest's walk offers this).
+  const arrivalView = arrivalParams.get('view');
+  if(arrivalParams.get('login') === '1' || arrivalView === 'login' || arrivalView === 'signup'){
     const openRequestedLogin = () => {
-      if(!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser)) openModal();
+      if(window.DoloPawsAuth && window.DoloPawsAuth.currentUser) return;
+      if(arrivalView === 'signup') setMode('signup');
+      openModal();
     };
     if(window.DoloPawsAuthReady) openRequestedLogin();
     else window.addEventListener('dolopaws-auth-ready', openRequestedLogin, { once: true });
