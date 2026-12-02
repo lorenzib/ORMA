@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ascona-locarno-arcegno-energy-places",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 119,
+    "highestPointM": 445,
+    "expectedDuration": "1 h 5 min",
+    "difficulty": "Easy",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.16256,
+    "lng": 8.742874,
+    "label": "The church of Sant’Antonio abate in Arcegno, by the Arcegno Posta bus stop, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Pozz di Butt and Bollettina Lunga ponds are protected amphibian breeding sites: keep your dog out of the water.",
+    "The short path to the Grotta dei Pagani is a slippery trace: keep your dog close there.",
+    "The Via E. Pestalozzi is a narrow lane with the odd car: keep your dog close on it.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Energy places of Arcegno": "I luoghi energetici di Arcegno",
+    "The church of Sant’Antonio abate in Arcegno, by the Arcegno Posta bus stop, the published start": "La chiesa di Sant’Antonio abate ad Arcegno, presso la fermata dell’autobus Arcegno Posta, la partenza ufficiale",
+    "The Pozz di Butt and Bollettina Lunga ponds are protected amphibian breeding sites: keep your dog out of the water.": "Gli stagni del Pozz di Butt e della Bollettina Lunga sono siti protetti di riproduzione degli anfibi: tieni il cane fuori dall’acqua.",
+    "The short path to the Grotta dei Pagani is a slippery trace: keep your dog close there.": "Il breve sentiero fino alla Grotta dei Pagani è una traccia scivolosa: lì tieni il cane vicino.",
+    "The Via E. Pestalozzi is a narrow lane with the odd car: keep your dog close on it.": "La Via E. Pestalozzi è una stradina stretta con qualche auto: lì tieni il cane vicino."
+  }
+}

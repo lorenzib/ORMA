@@ -151,6 +151,7 @@
     ['Bosentino (Altopiano della Vigolana)', 46.0047, 11.2126, 'Altopiano della Vigolana', 'dolomites', 'trentino'],
     ['Mezzolombardo', 46.2100, 11.0908, 'Piana Rotaliana', 'dolomites', 'trentino'],
     ['Albiano', 46.1403, 11.1939, 'Val di Cembra', 'dolomites', 'trentino'],
+    ['Malga Bissina (Valdaone)', 46.0517, 10.5131, 'Giudicarie', 'dolomites', 'trentino'],
 
     // ---- Savoy ----
     ['Chamonix-Mont-Blanc', 45.9237, 6.8694, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],
@@ -373,6 +374,7 @@
     ['Lavertezzo', 46.2590, 8.8380, 'Valle Verzasca', 'switzerland', 'ticino'],
     ['Locarno', 46.1690, 8.7950, 'Locarno – Lake Maggiore', 'switzerland', 'ticino'],
     ['Ascona', 46.1570, 8.7710, 'Locarno – Lake Maggiore', 'switzerland', 'ticino'],
+    ['Arcegno', 46.1626, 8.7429, 'Locarno – Lake Maggiore', 'switzerland', 'ticino'],
     ['Intragna', 46.1770, 8.7000, 'Centovalli – Onsernone', 'switzerland', 'ticino'],
     ['Bellinzona', 46.1950, 9.0230, 'Bellinzona', 'switzerland', 'ticino'],
     ['Airolo', 46.5280, 8.6100, 'Leventina', 'switzerland', 'ticino'],
@@ -384,6 +386,8 @@
     ['Interlaken', 46.6863, 7.8632, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Leissigen', 46.6550, 7.7749, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Spiez', 46.6880, 7.6800, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Sigriswil', 46.7170, 7.7110, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Iseltwald', 46.7115, 7.9640, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Wimmis', 46.6757, 7.6358, 'Simmental – Diemtigtal', 'switzerland', 'bern'],
     ['Oey (Diemtigtal)', 46.6593, 7.5763, 'Simmental – Diemtigtal', 'switzerland', 'bern'],
     ['Zweisimmen', 46.5536, 7.3745, 'Saanenland – Upper Simmental', 'switzerland', 'bern'],
