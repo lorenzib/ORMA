@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tret-cascata-punto-panoramico",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.5,
+    "ascentM": 5,
+    "highestPointM": 1167,
+    "expectedDuration": "30 min",
+    "difficulty": "Easy",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 46.47861,
+    "lng": 11.136795,
+    "label": "Albergo Aurora in Tret, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4786793,
+      "lng": 11.1367944,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4781736,
+      "lng": 11.1384375,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The viewpoint is right above the drop of the waterfall: keep your dog on a short lead on the fenced path and at the viewpoint.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "To the Tret waterfall viewpoint": "Al punto panoramico della Cascata di Tret",
+    "Albergo Aurora in Tret, the published start": "Albergo Aurora a Tret, la partenza ufficiale",
+    "The viewpoint is right above the drop of the waterfall: keep your dog on a short lead on the fenced path and at the viewpoint.": "Il punto panoramico è a picco sopra il salto della cascata: tieni il cane al guinzaglio corto sul sentiero recintato e al belvedere."
+  }
+}

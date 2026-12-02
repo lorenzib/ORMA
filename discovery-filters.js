@@ -191,11 +191,17 @@
       if(difficulty !== state.difficulty) return false;
     }
 
+    // The terrain filter is the trail level (trail-level.js): soft = Easy
+    // only, mixed = up to Moderate, rocky = Demanding too. The state keeps
+    // its old values so saved searches and links still work. Without the
+    // level module it falls back to the steepness rank alone.
     if(state.terrain){
-      if(!Number.isFinite(suitability.terrainRank)) return false;
-      if(state.terrain === 'soft' && suitability.terrainRank > 0) return false;
-      if(state.terrain === 'mixed' && suitability.terrainRank > 1) return false;
-      if(state.terrain === 'rocky' && suitability.terrainRank > 2) return false;
+      const levels = root && root.DoloPawsTrailLevel;
+      const rank = levels ? levels.rankOf(trail) : suitability.terrainRank;
+      if(!Number.isFinite(rank)) return false;
+      if(state.terrain === 'soft' && rank > 0) return false;
+      if(state.terrain === 'mixed' && rank > 1) return false;
+      if(state.terrain === 'rocky' && rank > 2) return false;
     }
 
     if(state.water){

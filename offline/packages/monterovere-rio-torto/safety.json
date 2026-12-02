@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "monterovere-rio-torto",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.8,
+    "ascentM": 489,
+    "highestPointM": 1255,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 45.961427,
+    "lng": 11.297405,
+    "label": "The chapel of San Rocco at Monterovere, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path fords the Rio Torto several times: APT Alpe Cimbra advises against the fords after heavy rain.",
+    "About 3 km of the path is a mountain path (T2) in a wild, steep-sided valley: wear proper shoes and take it slowly with your dog.",
+    "The whole 460 m descent has to be climbed again on the way back: keep some energy for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "SAT E299 down the Rio Torto from Monterovere": "SAT E299 lungo il Rio Torto da Monterovere",
+    "The chapel of San Rocco at Monterovere, the published start": "La chiesetta di San Rocco a Monterovere, la partenza ufficiale",
+    "The path fords the Rio Torto several times: APT Alpe Cimbra advises against the fords after heavy rain.": "Il sentiero guada il Rio Torto più volte: l’APT Alpe Cimbra sconsiglia i guadi in caso di forti piogge.",
+    "About 3 km of the path is a mountain path (T2) in a wild, steep-sided valley: wear proper shoes and take it slowly with your dog.": "Circa 3 km del sentiero sono sentiero di montagna (T2) in una valle selvaggia e ripida: porta scarpe adatte e procedi con calma insieme al cane.",
+    "The whole 460 m descent has to be climbed again on the way back: keep some energy for your dog.": "I 460 m di discesa vanno tutti risaliti al ritorno: tieni da parte le energie per il cane."
+  }
+}

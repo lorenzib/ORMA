@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tremosine-monte-bestone-panorami",
+  "distanceKm": 3.6,
+  "ascentM": 214,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 719
+    },
+    {
+      "km": 0.3,
+      "elev": 709
+    },
+    {
+      "km": 0.6,
+      "elev": 762
+    },
+    {
+      "km": 0.8,
+      "elev": 783
+    },
+    {
+      "km": 1.1,
+      "elev": 836
+    },
+    {
+      "km": 1.4,
+      "elev": 862
+    },
+    {
+      "km": 1.7,
+      "elev": 891
+    },
+    {
+      "km": 1.9,
+      "elev": 785
+    },
+    {
+      "km": 2.2,
+      "elev": 754
+    },
+    {
+      "km": 2.5,
+      "elev": 740
+    },
+    {
+      "km": 2.8,
+      "elev": 741
+    },
+    {
+      "km": 3.1,
+      "elev": 717
+    },
+    {
+      "km": 3.4,
+      "elev": 704
+    },
+    {
+      "km": 3.6,
+      "elev": 719
+    }
+  ]
+}

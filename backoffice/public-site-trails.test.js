@@ -411,11 +411,35 @@ describe('the existing-site verification boundary',()=>{
     // Then 667 and 665 with six Trentino winter walks: Pomarolo–Savignano,
     // the Rio Maggiore in Levico, Castel Thun, Monte Corno above Nago,
     // Brentonico–Cazzano and the Nagià Grom trenches.
-    // Then 671 and 669 with two lake walks above Kramsach (to the
+    // Then 672 and 670 with five Trentino walks: Nosellari to the Lago di
+    // Lavarone, the Tret waterfall viewpoint, SAT 602B in the Val del Ri,
+    // the Madonna del Feles in the Parco delle Fratte and the Lago di Santa
+    // Colomba.
+    // Then 678 and 676 with six Liguria walks from be active LIGURIA
+    // (Agenzia In Liguria) and Finale Outdoor Region: Monte Antola from
+    // Casa del Romano, the Velva – Monte Alpe loop, Punta Manara above
+    // Sestri Levante, Montenero to Riomaggiore, Biassa to Monesteroli and
+    // the Balcone sul Mare above Varigotti.
+    // Then 680 and 678 with the first Lake Garda hill walks: Monte Bestone
+    // above Tremosine and Faigo above Malcesine.
+    // Then 681 and 679 with one walk from the Monviso park website: the
+    // Rifugio Alpetto and Vallone Bulé loop from Meire Dacant above Oncino.
+    // Then 683 and 681 with two Piedmont walks from VISITPIEMONTE (the
+    // Region's tourism agency): Gravere to Madonna della Losa by the direct
+    // path and the Case Carboneri to Frais on the Sentiero dei Franchi,
+    // stages 2A and 2B of the Tino Aime trail (each one way on the region's
+    // page, walked there and back).
+    // Then 691 and 689 with the first eight Surselva walks: the Survitg
+    // path, La Cuorta, Vella–Triel, Naul, the Brigels lake, Obersaxen,
+    // Plaun da Plaids and Valendas.
+    // Then 694 and 692 with three Trentino walks: Passo Sommo to Forte
+    // Sommo Alto, the Val Genova from the Cascata Nardis to the Lares
+    // waterfalls, and SAT E299 down the Rio Torto.
+    // Then 698 and 696 with two lake walks above Kramsach (to the
     // Berglsteiner See, round the Reintaler See) and two from the Region
     // Seefeld (round the Weidachsee, over the Gleirschhöhe from Scharnitz).
-    expect(catalogue).toHaveLength(671);
-    expect(currentSiteTrails(catalogue)).toHaveLength(669);
+    expect(catalogue).toHaveLength(698);
+    expect(currentSiteTrails(catalogue)).toHaveLength(696);
   });
 
   test('requires the artwork the public trail page needs',()=>{

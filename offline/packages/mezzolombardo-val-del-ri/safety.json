@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mezzolombardo-val-del-ri",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.4,
+    "ascentM": 715,
+    "highestPointM": 984,
+    "expectedDuration": "4 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 46.209958,
+    "lng": 11.090757,
+    "label": "The cemetery and church of San Pietro above Mezzolombardo, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2092096,
+      "lng": 11.0893454,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2037539,
+      "lng": 11.0855087,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1886092,
+      "lng": 11.0769664,
+      "label": "Fontana bianca",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The path climbs steeply from Mezzolombardo, 715 m in under 5 km: take it slowly with your dog and turn back if it tires.",
+    "The low part faces the hot Piana Rotaliana: avoid summer afternoons and carry water.",
+    "The path crosses the SP64 at 810 m, once each way: keep your dog on a lead at the crossing.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella": "SAT 602B in Val del Ri, da Mezzolombardo verso Fai della Paganella",
+    "The cemetery and church of San Pietro above Mezzolombardo, the published start": "Il cimitero e la chiesa di San Pietro sopra Mezzolombardo, la partenza ufficiale",
+    "The path climbs steeply from Mezzolombardo, 715 m in under 5 km: take it slowly with your dog and turn back if it tires.": "Il sentiero sale ripido da Mezzolombardo, 715 m in meno di 5 km: procedi con calma insieme al cane e torna indietro se si stanca.",
+    "The low part faces the hot Piana Rotaliana: avoid summer afternoons and carry water.": "Il tratto basso guarda la calda Piana Rotaliana: evita i pomeriggi d’estate e porta acqua.",
+    "The path crosses the SP64 at 810 m, once each way: keep your dog on a lead at the crossing.": "Il sentiero attraversa la SP64 a 810 m, all’andata e al ritorno: tieni il cane al guinzaglio all’attraversamento."
+  }
+}
