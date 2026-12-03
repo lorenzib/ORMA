@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "san-martin-vi-goma",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 473,
+    "highestPointM": 2058,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 11
+  },
+  "trailhead": {
+    "lat": 46.649942,
+    "lng": 11.86449,
+    "label": "Vì car park at the end of the asphalt road, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.6500584,
+      "lng": 11.8569428,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The forest road and the path climb steadily, nearly 500 m in under 3 km: take breaks and let your dog set the pace.",
+    "Cattle graze the Vaciara meadows in summer: keep your dog on a short lead and give the herds a wide berth.",
+    "The meadows to the pass are open, with no shade: avoid the midday heat in summer.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Vì to the Göma pass": "Da Vì al Passo Göma",
+    "Vì car park at the end of the asphalt road, the published start": "Il parcheggio gratuito alla fine della strada asfaltata a Vì, la partenza ufficiale",
+    "The forest road and the path climb steadily, nearly 500 m in under 3 km: take breaks and let your dog set the pace.": "La strada forestale e il sentiero salgono senza sosta, quasi 500 m in meno di 3 km: fai delle pause e lascia che sia il cane a dettare il passo.",
+    "Cattle graze the Vaciara meadows in summer: keep your dog on a short lead and give the herds a wide berth.": "D’estate le mucche pascolano sui prati di Vaciara: tieni il cane al guinzaglio corto e passa largo dalle mandrie.",
+    "The meadows to the pass are open, with no shade: avoid the midday heat in summer.": "I prati fino al passo sono aperti e senza ombra: d’estate evita le ore centrali."
+  }
+}

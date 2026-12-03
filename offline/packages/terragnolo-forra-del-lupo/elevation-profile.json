@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "terragnolo-forra-del-lupo",
+  "distanceKm": 5.3,
+  "ascentM": 535,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 956
+    },
+    {
+      "km": 0.4,
+      "elev": 1107
+    },
+    {
+      "km": 0.8,
+      "elev": 1240
+    },
+    {
+      "km": 1.2,
+      "elev": 1297
+    },
+    {
+      "km": 1.6,
+      "elev": 1365
+    },
+    {
+      "km": 2,
+      "elev": 1455
+    },
+    {
+      "km": 2.4,
+      "elev": 1457
+    },
+    {
+      "km": 2.8,
+      "elev": 1488
+    },
+    {
+      "km": 3.2,
+      "elev": 1476
+    },
+    {
+      "km": 3.6,
+      "elev": 1413
+    },
+    {
+      "km": 4.1,
+      "elev": 1266
+    },
+    {
+      "km": 4.5,
+      "elev": 1164
+    },
+    {
+      "km": 4.9,
+      "elev": 1043
+    },
+    {
+      "km": 5.3,
+      "elev": 1004
+    }
+  ]
+}

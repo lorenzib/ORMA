@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kiens-hofern-rundweg",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.07,
+    "ascentM": 247,
+    "highestPointM": 1166,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.821586,
+    "lng": 11.838225,
+    "label": "Hofern village centre above Kiens, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About a third of the loop is on quiet lanes around Hofern and Mühlen, and 130 m follow or cross the Sonnenstraße (SP40), the road to Pfalzen: keep your dog on a short lead there.",
+    "The paths cross hay meadows: keep your dog on the path.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Circular walk at Hofern": "Escursione circolare a Corti",
+    "Hofern village centre above Kiens, the published start": "Il centro di Corti sopra Chienes, la partenza ufficiale",
+    "About a third of the loop is on quiet lanes around Hofern and Mühlen, and 130 m follow or cross the Sonnenstraße (SP40), the road to Pfalzen: keep your dog on a short lead there.": "Circa un terzo dell’anello è su stradine tranquille intorno a Corti e Molini, e per 130 m si segue o si attraversa la Strada del Sole (SP40), la strada per Falzes: lì tieni il cane al guinzaglio corto.",
+    "The paths cross hay meadows: keep your dog on the path.": "I sentieri attraversano prati da fieno: tieni il cane sul sentiero."
+  }
+}

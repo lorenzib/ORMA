@@ -34,8 +34,14 @@
     if(!value || /^(?:[a-z]+:|\/\/|\/)/i.test(value)) return '';
     return /^[a-z0-9][a-z0-9._/-]*\.html(?:\?[^#]*)?(?:#.*)?$/i.test(value) ? value : '';
   }
+  // A checked target goes into a link or a navigation only behind a fixed
+  // './' prefix, so it can only ever resolve to a page on this site.
+  function sameSiteHref(target){
+    if(target === '/') return '/';
+    return target ? './' + target : '';
+  }
   const returnTarget = safeReturnTarget(requestedNext);
-  const backHref = returnTarget || 'browse-trails.html';
+  const backHref = sameSiteHref(returnTarget) || 'browse-trails.html';
   $('backLink').href = backHref;
   // Account is a menu page: the header bar is the way out. A back link
   // shows only when the visitor was sent here from another page.
@@ -590,7 +596,7 @@
       }));
       if(ok && returnTarget){
         saveStatus.textContent = tKey('account.savedReturning', 'Saved. Returning you to where you were…');
-        window.setTimeout(() => window.location.assign(returnTarget), 500);
+        window.setTimeout(() => window.location.assign(sameSiteHref(returnTarget)), 500);
       } else if(ok && addMode){
         saveStatus.textContent = tKey('account.dogAdded', 'Dog added. Opening the new profile…');
         window.setTimeout(() => window.location.assign(accountHref({})), 400);

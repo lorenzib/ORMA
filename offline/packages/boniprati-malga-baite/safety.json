@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "boniprati-malga-baite",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 293,
+    "highestPointM": 1453,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 45.936391,
+    "lng": 10.604194,
+    "label": "Boniprati, opposite the access to the Rifugio Lupi di Toscana, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9357796,
+      "lng": 10.6026053,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.936345,
+      "lng": 10.6042931,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.934883,
+      "lng": 10.5888603,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The pastures of Malga Baite are fenced with electric wire to hold the cattle: do not touch the wires, and keep your dog clear of them.",
+    "About 1.5 km of the loop is on a quiet paved road out of and back into Boniprati: keep your dog close for the occasional car.",
+    "The Forte Belvedere is a ruin of tunnels with drops: if you go to look, keep your dog on its lead and out of the galleries.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Boniprati and Malga Baite loop": "Giro del Belvedere: Boniprati e Malga Baite",
+    "Boniprati, opposite the access to the Rifugio Lupi di Toscana, the published start": "Boniprati, di fronte all’accesso al Rifugio Lupi di Toscana, la partenza ufficiale",
+    "The pastures of Malga Baite are fenced with electric wire to hold the cattle: do not touch the wires, and keep your dog clear of them.": "I pascoli di Malga Baite sono delimitati da fili elettrici per le mucche: non toccarli e tieni il cane lontano.",
+    "About 1.5 km of the loop is on a quiet paved road out of and back into Boniprati: keep your dog close for the occasional car.": "Circa 1,5 km dell’anello sono su una strada asfaltata tranquilla in uscita e in arrivo a Boniprati: tieni il cane vicino per le rare auto.",
+    "The Forte Belvedere is a ruin of tunnels with drops: if you go to look, keep your dog on its lead and out of the galleries.": "Il Forte Belvedere è un rudere di gallerie con salti: se vai a vederlo, tieni il cane al guinzaglio e fuori dalle gallerie."
+  }
+}

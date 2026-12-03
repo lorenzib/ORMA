@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-wanderung-zur-wildmoosalm",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.5,
+    "ascentM": 160,
+    "highestPointM": 1304,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 61
+  },
+  "trailhead": {
+    "lat": 47.326635,
+    "lng": 11.180824,
+    "label": "The Seekirchl, Seefeld in Tirol"
+  },
+  "waypoints": [],
+  "cautions": [
+    "At the start the walk follows and crosses the road to Mösern by the Seekirchl: keep your dog on a short lead there.",
+    "Cattle graze round the Wildmoosalm in summer: keep your dog on a short lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Up to the Wildmoosalm from Seefeld": "Alla Wildmoosalm da Seefeld",
+    "The Seekirchl, Seefeld in Tirol": "Il Seekirchl, Seefeld in Tirol",
+    "At the start the walk follows and crosses the road to Mösern by the Seekirchl: keep your dog on a short lead there.": "All’inizio il percorso segue e attraversa la strada per Mösern vicino al Seekirchl: tieni il cane al guinzaglio corto.",
+    "Cattle graze round the Wildmoosalm in summer: keep your dog on a short lead and give the herd room.": "D’estate le mucche pascolano intorno alla Wildmoosalm: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+  }
+}

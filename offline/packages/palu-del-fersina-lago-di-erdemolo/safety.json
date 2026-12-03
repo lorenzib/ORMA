@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "trailId": "palu-del-fersina-lago-di-erdemolo",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 524,
+    "highestPointM": 1978,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 46.130352,
+    "lng": 11.369012,
+    "label": "The car park above Palù del Fersina, at the start of the forest road to Erdemolo, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.130274,
+      "lng": 11.3690707,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1208992,
+      "lng": 11.3785902,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "APT Valsugana e Lagorai grades the walk Media, and the path above Maso Erdemolo is a fairly steep mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago di Erdemolo from Palù del Fersina": "Lago di Erdemolo da Palù del Fersina",
+    "The car park above Palù del Fersina, at the start of the forest road to Erdemolo, the published start": "Il parcheggio sopra Palù del Fersina, all’inizio della forestale per Erdemolo, la partenza ufficiale",
+    "APT Valsugana e Lagorai grades the walk Media, and the path above Maso Erdemolo is a fairly steep mountain path (T2): wear proper shoes and take it slowly with your dog.": "L’APT Valsugana e Lagorai classifica il percorso Media, e il sentiero sopra Maso Erdemolo è un sentiero di montagna abbastanza ripido (T2): porta scarpe adatte e procedi con calma insieme al cane."
+  }
+}

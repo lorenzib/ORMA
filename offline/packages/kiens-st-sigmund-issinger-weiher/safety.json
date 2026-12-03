@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kiens-st-sigmund-issinger-weiher",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.2,
+    "ascentM": 311,
+    "highestPointM": 911,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.814314,
+    "lng": 11.803281,
+    "label": "St. Sigmund parish church, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.8142964,
+      "lng": 11.8036098,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.8091446,
+      "lng": 11.8404298,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.8089447,
+      "lng": 11.8411944,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.8098042,
+      "lng": 11.8409848,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.8113422,
+      "lng": 11.8459182,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.8112898,
+      "lng": 11.846372,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.8127752,
+      "lng": 11.8496803,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About a third of the walk is on quiet lanes in St. Sigmund and Kiens, and it crosses the Weiherstraße twice by the lake: keep your dog on a short lead there.",
+    "Farm meadows line much of the path: keep your dog on the path and out of the grass, which is cut for hay.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From St. Sigmund to the Issinger Weiher": "Da San Sigismondo al Lago d’Issengo",
+    "St. Sigmund parish church, the published start": "La chiesa parrocchiale nel centro di San Sigismondo, la partenza ufficiale",
+    "About a third of the walk is on quiet lanes in St. Sigmund and Kiens, and it crosses the Weiherstraße twice by the lake: keep your dog on a short lead there.": "Circa un terzo della passeggiata è su stradine tranquille a San Sigismondo e Chienes, e vicino al lago si attraversa due volte la Via Weiher: lì tieni il cane al guinzaglio corto.",
+    "Farm meadows line much of the path: keep your dog on the path and out of the grass, which is cut for hay.": "Gran parte del sentiero costeggia prati da fieno: tieni il cane sul sentiero e fuori dall’erba."
+  }
+}
