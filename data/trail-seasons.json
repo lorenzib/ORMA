@@ -1703,6 +1703,22 @@
         }
       }
     },
+    "eggental-frommer-alm-piazza-walther": {
+      "highPoint": 2024,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2024
+      }
+    },
     "eggental-frommer-ochsenhuette": {
       "highPoint": 1830,
       "recommended": {
@@ -1756,6 +1772,44 @@
           "url": "https://www.outdooractive.com/it/r/19007850",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "eggental-lago-di-carezza-anello-lungo": {
+      "highPoint": 1667,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1667
+      }
+    },
+    "eggental-lago-di-carezza-baita-haeusler-sam": {
+      "highPoint": 1578,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1578
+      }
+    },
+    "eggental-nova-levante-anello-maso-jocher": {
+      "highPoint": 1552,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1552
       }
     },
     "eggental-passo-nigra-baita-messnerjoch": {

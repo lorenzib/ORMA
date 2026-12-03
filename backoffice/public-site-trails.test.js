@@ -526,8 +526,13 @@ describe('the existing-site verification boundary',()=>{
     // multisensory path.
     // Then 776 and 774 with Bruneck batch 2 (Tourismusverein Kiens and San
     // Vigilio Dolomites).
-    expect(catalogue).toHaveLength(776);
-    expect(currentSiteTrails(catalogue)).toHaveLength(774);
+    // Then 780 and 778 with four South Tyrol walks from Eggental – Val
+    // d’Ega: the forest road from the Lago di Carezza to the Häusler Sam
+    // hut, the long loop at the Lago di Carezza, the Jocher farm loop above
+    // Nova Levante, and the climb from the Frommer Alm to the Piazza
+    // Walther mountain cinema.
+    expect(catalogue).toHaveLength(780);
+    expect(currentSiteTrails(catalogue)).toHaveLength(778);
   });
 
   test('requires the artwork the public trail page needs',()=>{

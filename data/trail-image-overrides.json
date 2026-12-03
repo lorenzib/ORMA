@@ -1941,6 +1941,23 @@
       }
     },
     {
+      "id": "eggental-frommer-alm-piazza-walther",
+      "approvedReviewId": "commons-eggental-frommer-alm-piazza-walther-on-route",
+      "approvedAt": "2026-12-03T18:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-801129055.jpg",
+        "heroImage": "images/trails/eggental-801129055.jpg",
+        "imageAlt": "A narrow stony path climbs through grassy alpine pasture with a few larches towards a long wall of pale rock towers glowing in low sun under a clear blue sky",
+        "imageCredit": "The Catinaccio (Rosengarten) from the meadow path near the top of the walk",
+        "imageCreditText": "The Catinaccio (Rosengarten) from the meadow path near the top of the walk by Tobias Luksch",
+        "imageCreator": "Tobias Luksch",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_zum_Rosengarten_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "eggental-frommer-ochsenhuette",
       "approvedReviewId": "mapillary-eggental-frommer-ochsenhuette-on-route",
       "approvedAt": "2026-11-04T23:00:00.000Z",
@@ -1988,6 +2005,57 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=24367381759616695",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eggental-lago-di-carezza-anello-lungo",
+      "approvedReviewId": "commons-eggental-lago-di-carezza-anello-lungo-on-route",
+      "approvedAt": "2026-12-03T18:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-51471472.jpg",
+        "heroImage": "images/trails/eggental-51471472.jpg",
+        "imageAlt": "Tall spruces frame a view over a dark forest and green meadows to a long grey rock massif under a deep blue sky with a few white clouds",
+        "imageCredit": "The Catinaccio above the Latemar forest, seen from the loop near the Lago di Carezza",
+        "imageCreditText": "The Catinaccio above the Latemar forest, seen from the loop near the Lago di Carezza by Robot8A",
+        "imageCreator": "Robot8A",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Carozza_21_55_40_003000.jpeg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eggental-lago-di-carezza-baita-haeusler-sam",
+      "approvedReviewId": "commons-eggental-lago-di-carezza-baita-haeusler-sam-on-route",
+      "approvedAt": "2026-12-03T18:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-52343469.jpg",
+        "heroImage": "images/trails/eggental-52343469.jpg",
+        "imageAlt": "A clear emerald and turquoise mountain lake with a rocky shore, ringed by dark spruce forest, below the pale jagged towers of the Latemar under a blue sky",
+        "imageCredit": "The Lago di Carezza and the Latemar, where the walk starts",
+        "imageCreditText": "The Lago di Carezza and the Latemar, where the walk starts by Ximonic (Simo Räsänen)",
+        "imageCreator": "Ximonic (Simo Räsänen)",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_di_Carezza_and_Latemar,_Carezza,_Trentino-Alto_Adige,_Italy,_2025_October.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eggental-nova-levante-anello-maso-jocher",
+      "approvedReviewId": "commons-eggental-nova-levante-anello-maso-jocher-on-route",
+      "approvedAt": "2026-12-03T18:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-810462300.jpg",
+        "heroImage": "images/trails/eggental-810462300.jpg",
+        "imageAlt": "A large bare-branched old elm with a thick dark trunk stands in front of a white farmhouse with wooden balconies, with a wooden farm sign at its foot and patches of snow on the ground",
+        "imageCredit": "The old mountain elm at the Sagererhof in Nova Levante, a protected natural monument beside the route",
+        "imageCreditText": "The old mountain elm at the Sagererhof in Nova Levante, a protected natural monument beside the route by Tommes",
+        "imageCreator": "Tommes",
+        "imageLicence": "CC0 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bergulme_beim_Sagererhof_Welschnofen_(1).jpg",
         "imageSourceType": "licensed-source"
       }
     },

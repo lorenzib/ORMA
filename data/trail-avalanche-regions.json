@@ -630,6 +630,13 @@
       ],
       "highPoint": 1571
     },
+    "eggental-frommer-alm-piazza-walther": {
+      "regions": [
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 2024
+    },
     "eggental-frommer-ochsenhuette": {
       "regions": [
         "IT-32-BZ-18",
@@ -650,6 +657,28 @@
         "IT-32-BZ-18-02"
       ],
       "highPoint": 1922
+    },
+    "eggental-lago-di-carezza-anello-lungo": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 1667
+    },
+    "eggental-lago-di-carezza-baita-haeusler-sam": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 1578
+    },
+    "eggental-nova-levante-anello-maso-jocher": {
+      "regions": [
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 1552
     },
     "eggental-passo-nigra-baita-messnerjoch": {
       "regions": [

@@ -5929,6 +5929,38 @@
       "quote": "Distanza 2,8 km · Durata 1:31 h · Salita 473 m · Discesa 0 m · Punto più alto 2.110 m · Media · Periodo consigliato: mag–ott, dic · “Prima della baita Vaciara, il sentiero prosegue a destra fino al passo Göma.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T18:00:00.000Z"
+    },
+    "eggental-lago-di-carezza-baita-haeusler-sam": {
+      "url": "https://www.outdooractive.com/it/r/52343469",
+      "publisher": "Eggental Tourismus – Val d’Ega Turismo (on Outdooractive)",
+      "name": "Escursione per famiglie dal Lago di Carezza alla Baita Häusler Sam",
+      "quote": "Facile · Distanza 13,1 km · Durata 3:30 h · Salita 214 m · Discesa 214 m · Punto più alto 1.561 m · Punto più basso 1.482 m · “Ritorno sullo stesso percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T18:30:00.000Z"
+    },
+    "eggental-lago-di-carezza-anello-lungo": {
+      "url": "https://www.outdooractive.com/it/r/51471472",
+      "publisher": "Eggental Tourismus – Val d’Ega Turismo (on Outdooractive)",
+      "name": "Percorso circolare lungo al Lago di Carezza",
+      "quote": "Facile · Distanza 4,3 km · Durata 1:04 h · Salita 98 m · Discesa 102 m · Punto più alto 1.663 m · Punto più basso 1.540 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T18:30:00.000Z"
+    },
+    "eggental-nova-levante-anello-maso-jocher": {
+      "url": "https://www.outdooractive.com/it/r/810462300",
+      "publisher": "Eggental Tourismus – Val d’Ega Turismo (on Outdooractive)",
+      "name": "Escursione ad anello al maso Jocher Hof sopra Nova Levante",
+      "quote": "Facile · Distanza 6,4 km · Durata 2:20 h · Salita 401 m · Discesa 407 m · Punto più alto 1.553 m · Punto più basso 1.157 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T18:30:00.000Z"
+    },
+    "eggental-frommer-alm-piazza-walther": {
+      "url": "https://www.outdooractive.com/it/r/801129055",
+      "publisher": "Eggental Tourismus – Val d’Ega Turismo (on Outdooractive)",
+      "name": "Cinema di montagna in Val d’Ega – Piazza Walther",
+      "quote": "Facile · Distanza 2 km · Durata 1:02 h · Salita 314 m · Discesa 1 m · Punto più alto 2.060 m · Punto più basso 1.739 m · “L’itinerario parte dalla malga Frommer Alm (1743 m) e segue sul sentiero [15] fino al cinema di montagna”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T18:30:00.000Z"
     }
   }
 }

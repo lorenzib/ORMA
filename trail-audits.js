@@ -90163,6 +90163,265 @@
       ],
       startPoint: { lat: 46.649942, lng: 11.86449, label: "Vì car park at the end of the asphalt road, the published start" },
       desc: "From the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows to the Göma pass under the Sas de Pütia, and back the same way: 5.5 km, 473 m of climb, about 3 h."
+    },
+    'eggental-lago-di-carezza-baita-haeusler-sam': {
+      // Hand audit: 3 December 2026, verified on arrival (Eggental – Val d’Ega batch 2, board walks on Outdooractive (backoffice scouting lane, queue row 28)).
+      // Eggental – Val d’Ega on Outdooractive: “Escursione per famiglie dal Lago di Carezza alla Baita Häusler Sam”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes to the Häusler Sam hut and back (“Ritorno sullo stesso percorso”; 6.5 km and 1:45 h each way), and its 13.1 km already includes the return (214 m up and down; no doubling); drawn 13.06 km. The page also suggests going on to Obereggen with bus 184 back, an optional other return that is not drawn. Communes: Welschnofen / Nova Levante (6 of 9 points) and Deutschnofen / Nova Ponente (3 of 9), both with a dog regulation: lead of at most 1.5 m, muzzle carried, no dogs on farmed meadows. The Karersee is a natural monument with access only up to the fence (landscape plan PPC-21058 Art. 3(4)); no dog ban. No nature park on OSM; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: none walked (the underpass at the car park goes below the SS241, which is within 6 m for about 100 m there); forest road 12.1 km, lakeside footway 0.8 km. OSM sac_scale hiking (T1). Shade 58% on OSM woods (full forest relations, clearings excluded). Top 1,561 m: not a winter walk. Photo: the Lago di Carezza and the Latemar, Commons, 26 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lago di Carezza – Latemar forest – Häusler Sam",
+      distance: 13.1,
+      elevation: 214,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same forest road, as Eggental – Val d’Ega draws it: to the Häusler Sam hut and back to the Lago di Carezza (13.1 km in all, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park at the Lago di Carezza car park (paid) on the SS241 above Nova Levante; buses from Bolzano and Nova Levante stop at the lake.",
+        "sequence": "From the car park go through the underpass and along the right-hand side of the Lago di Carezza to the walking path [8], which leads towards Obereggen. Follow the Templ path [8] and the signs for “Almgasthaus Baita Häusler Sam” on the forest road through the Latemar forest. At the end turn right onto the Sam path [S], which leads to the Häusler Sam hut. Come back the same way.",
+        "switches": "The underpass and the right-hand lakeside path at the Lago di Carezza; the Templ path [8] towards Obereggen; right on the Sam path [S] to the Häusler Sam hut; back the same way.",
+        "sources": [
+          {
+            "label": "Eggental – Val d’Ega, Escursione per famiglie dal Lago di Carezza alla Baita Häusler Sam (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/52343469",
+            "authority": "Eggental Tourismus – Val d’Ega Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lago di Carezza and the Latemar, where the walk starts (Ximonic (Simo Räsänen) on Wikimedia Commons, CC BY-SA 4.0), 3 October 2025, 26 m from the line.",
+        route: "Official one-way walk of 13.1 km from The Lago di Carezza car park (paid), as Eggental – Val d’Ega on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 13.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Lago di Carezza car park through the underpass and along the right-hand side of the lake to path [8] (Templ path) towards Obereggen, then right on the Sam path [S] to the Häusler Sam hut, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 7468241992).",
+        elevation: "Official: 13.1 km there and back, 214 m up and down, 3:30 h, Facile, between 1,482 m and 1,561 m (Eggental – Val d’Ega on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Eggental – Val d’Ega, “Escursione per famiglie dal Lago di Carezza alla Baita Häusler Sam” (Outdooractive tour 52343469, with figures, directions and line)",
+          "Gemeinde Welschnofen / Comune di Nova Levante, Verordnung über die Haltung und Führung von Hunden (Gemeinderatsbeschluss Nr. 73, 19.12.2023), Art. 4 and 8: a lead of at most 1.5 m on all public ground and a muzzle carried; no dogs in cemeteries, playgrounds, kindergarten and primary-school yards, on farmed land such as meadows and fields, or in tended public green spaces and flower beds",
+          "Gemeinde Deutschnofen / Comune di Nova Ponente, Verordnung über die Haltung und Führung von Hunden (Ratsbeschluss Nr. 6, 01.02.2010), Art. 4: a lead of at most 1.5 m in built-up areas and places open to the public, and a muzzle carried; Art. 8: no dogs in cemeteries, playgrounds, kindergarten and primary-school yards, or on farmed land such as meadows and fields",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Nova Levante and Nova Ponente require a lead of at most 1.5 m, and dogs are not allowed on farmed meadows: keep your dog on the forest road","The lake is a protected natural monument: stay behind the fence and keep your dog out of the water","The lakeside path is very busy in season: keep your dog on a short lead there","Donkeys, cows and ponies graze around the Häusler Sam hut: keep your dog on the lead and away from the animals"],
+      terrainType: "Wide gravel forest road",
+      shadeDescription: "Partly shaded: the spruce woods of the Latemar forest, with open stretches and meadows at the hut.",
+      terrainDescription: "An easy family walk, good with a pushchair. From the Lago di Carezza a wide, almost level forest road runs through the Latemar forest to the Häusler Sam hut, on a meadow ringed by woods, with South Tyrolean dishes and donkeys, cows and ponies to watch. Long but never steep.",
+      waterDescription: "The Häusler Sam hut and the Sea Bistro at the Lago di Carezza serve food and drink (check opening days); the page lists no fountain. Bring water and a bowl for your dog.",
+      dogNotes: "Nova Levante and Nova Ponente require a lead of at most 1.5 m and a muzzle carried, and ban dogs from farmed meadows.",
+      tips: "Park at the Lago di Carezza (paid): 13.1 km there and back, about three and a half hours, almost level. The hut is the halfway stop after 6.5 km. From late spring to autumn.",
+      sourceLinks: [
+        { label: "Eggental – Val d’Ega, Escursione per famiglie dal Lago di Carezza alla Baita Häusler Sam (Outdooractive)", url: "https://www.outdooractive.com/it/r/52343469" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.411759, lng: 11.575292, label: "The Lago di Carezza car park (paid), the published start" },
+      desc: "An easy, almost level forest road from the Lago di Carezza through the Latemar forest to the Häusler Sam hut in its meadow, and back the same way, with dogs on a lead. 13.1 km, about 3 h 30."
+    },
+    'eggental-lago-di-carezza-anello-lungo': {
+      // Hand audit: 3 December 2026, verified on arrival (Eggental – Val d’Ega batch 2, board walks on Outdooractive (backoffice scouting lane, queue row 28)).
+      // Eggental – Val d’Ega on Outdooractive: “Percorso circolare lungo al Lago di Carezza”, drawn on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it (4.3 km, 98 m up, 102 m down, 1:04 h, Facile, orange waymarks); drawn 4.39 km. The page adds that walkers may also go round the lake before returning: an optional extra, not drawn. Commune: Welschnofen / Nova Levante over the whole line (9 of 9 points): dog regulation of 2023, lead of at most 1.5 m, muzzle carried, no dogs on farmed meadows. The Karersee is a natural monument with access only up to the fence (landscape plan PPC-21058 Art. 3(4)); no dog ban. No nature park on OSM; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: one crossing of the SS241 at the Hotel Lake & River (the page: “si attraversa la strada”), which is within 6 m for about 80 m; 270 m of the Via Bellavista hotel access lane and 220 m of car-park service ways (11% lanes); forest tracks 2.95 km, footways 0.9 km. OSM sac_scale none. Shade 42% on OSM woods (full forest relations, clearings excluded). Top 1,663 m: not a winter walk. Photo: the Catinaccio over the Latemar forest from the loop, Commons, 11 m from the line.
+      // The stored line follows the board’s own line, 100% and 98%.
+      area: "Lago di Carezza – suspension bridge – Latemar forest",
+      distance: 4.3,
+      elevation: 98,
+      hours: '1.07',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as Eggental – Val d’Ega draws it: over the suspension bridge, through the Latemar forest and back to the Lago di Carezza (4.3 km, about an hour).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park at the Lago di Carezza car park (paid) on the SS241 above Nova Levante; buses from Bolzano and Nova Levante stop at the lake.",
+        "sequence": "At the end of the car park cross the suspension bridge and follow path [6], which climbs towards Passo Costalunga. At the Hotel Restaurant Lake & River cross the road, turn left and take path [12], following it to the junction with path [12A]. Go on along path [12A] to the fork with path [11]. Turn right there on path [11] back to the Lago di Carezza and the car park. The loop is waymarked in orange.",
+        "switches": "The suspension bridge at the end of the car park and path [6] towards Passo Costalunga; across the road at the Hotel Lake & River, left on path [12]; path [12A]; right on path [11] to the lake.",
+        "sources": [
+          {
+            "label": "Eggental – Val d’Ega, Percorso circolare lungo al Lago di Carezza (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/51471472",
+            "authority": "Eggental Tourismus – Val d’Ega Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Catinaccio above the Latemar forest, seen from the loop near the Lago di Carezza (Robot8A on Wikimedia Commons, CC BY-SA 4.0), 16 July 2022, 11 m from the line.",
+        route: "Official loop of 4.3 km from The Lago di Carezza car park (paid), as Eggental – Val d’Ega on Outdooractive publishes it; the stored line is drawn on 33 OSM ways along the published line, 4.4 km, with 100% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the end of the Lago di Carezza car park over the suspension bridge and up path [6] towards Passo Costalunga, across the road at the Hotel Lake & River onto path [12], then [12A], and right on path [11] back to the lake.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 7468241992).",
+        elevation: "Official: 4.3 km loop, 98 m up and 102 m down, 1:04 h, Facile, between 1,540 m and 1,663 m (Eggental – Val d’Ega on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Eggental – Val d’Ega, “Percorso circolare lungo al Lago di Carezza” (Outdooractive tour 51471472, with figures, directions and line)",
+          "Gemeinde Welschnofen / Comune di Nova Levante, Verordnung über die Haltung und Führung von Hunden (Gemeinderatsbeschluss Nr. 73, 19.12.2023), Art. 4 and 8: a lead of at most 1.5 m on all public ground and a muzzle carried; no dogs in cemeteries, playgrounds, kindergarten and primary-school yards, on farmed land such as meadows and fields, or in tended public green spaces and flower beds",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 42,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Nova Levante requires a lead of at most 1.5 m, and dogs are not allowed on farmed meadows: keep your dog on the path","The loop crosses the SS241 road at the Hotel Lake & River: keep your dog on a short lead and cross with care","The suspension bridge has a metal grid floor: some dogs dislike it, so carry a small dog or take it slowly","The lake is a protected natural monument: stay behind the fence and keep your dog out of the water"],
+      terrainType: "Forest tracks, footpaths and a suspension bridge",
+      shadeDescription: "Partly shaded: spruce woods of the Latemar forest, with open stretches near the hotels and the lake.",
+      terrainDescription: "A short loop from the Lago di Carezza, the “rainbow lake” below the Latemar. It crosses the suspension bridge built in 2018 towards the holiday village, climbs gently towards Passo Costalunga and comes back through the Latemar forest, known for the fine spruce wood used for violins. Easy underfoot, with views of the Catinaccio and the Latemar.",
+      waterDescription: "The Sea Bistro and the snack bar at the lake visitor centre serve food and drink; the page lists no fountain. Bring water and a bowl for your dog.",
+      dogNotes: "Nova Levante requires a lead of at most 1.5 m and a muzzle carried, and bans dogs from farmed meadows.",
+      tips: "Park at the Lago di Carezza (paid): 4.3 km round, about an hour, with little climb. Come early or late in the day: the lake is very busy in summer. From late spring to autumn.",
+      sourceLinks: [
+        { label: "Eggental – Val d’Ega, Percorso circolare lungo al Lago di Carezza (Outdooractive)", url: "https://www.outdooractive.com/it/r/51471472" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.411272, lng: 11.575147, label: "The Lago di Carezza car park (paid), the published start" },
+      desc: "A short, easy loop from the Lago di Carezza over the suspension bridge and back through the Latemar forest, with views of the Catinaccio and the Latemar and dogs on a lead. 4.3 km, about an hour."
+    },
+    'eggental-nova-levante-anello-maso-jocher': {
+      // Hand audit: 3 December 2026, verified on arrival (Eggental – Val d’Ega batch 2, board walks on Outdooractive (backoffice scouting lane, queue row 28)).
+      // Eggental – Val d’Ega on Outdooractive: “Escursione ad anello al maso Jocher Hof sopra Nova Levante”, drawn on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it (6.4 km, 401 m up, 407 m down, 2:20 h, Facile); drawn 6.30 km. The page gives the way back as the Valle path “or, as an alternative, the Via Catinaccio”: the board’s own line follows the Valle path (Nigertalweg), which is what is drawn and described; the street alternative is not. Commune: Welschnofen / Nova Levante over the whole line (9 of 9 points): dog regulation of 2023, lead of at most 1.5 m, muzzle carried, no dogs on farmed meadows or in playgrounds (the start passes a playground with a Kneipp course). No nature park on OSM; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: village streets Via Catinaccio 160 m and Via Hagner 590 m (residential) and 500 m of farm and car-park access ways, 20% lanes, no tertiary-or-bigger road; paths 2.67 km, tracks 2.37 km (about 0.5 km of the track to the farm is asphalt). OSM sac_scale none; Facile. Shade 61% on OSM woods (full forest relations, clearings excluded). Top 1,553 m: not a winter walk. Photo: the mountain elm at the Sagererhof, a protected natural monument (114_G03), Commons, 7 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Nova Levante – Jocher farm – Valle Nigra path",
+      distance: 6.4,
+      elevation: 401,
+      hours: '2.33',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as Eggental – Val d’Ega draws it: up through the woods to the Jocher farm and back down by the Valle path to Nova Levante (6.4 km, 2:20 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park at the Laurin I gondola car park in Nova Levante (Welschnofen), on the SS241 from Bolzano; buses from Bolzano stop in the village.",
+        "sequence": "From the gondola car park go up and cross the bridge to the playground with the Kneipp course. Follow path [4A] towards the Via Hagner. After a short way path [15B] branches off to the right and climbs through the woods to the asphalt road. From there follow path [4B] to the Jocher farm inn (Jocherhof). Come back on path [15A], which winds down between meadows and woods. Then go down across wide meadows and return to the start on the Valle path.",
+        "switches": "Path [4A] from the gondola car park towards the Via Hagner; right on path [15B] through the woods to the asphalt road; path [4B] to the Jocher farm inn; path [15A] down between meadows and woods; the Valle path back to the car park.",
+        "sources": [
+          {
+            "label": "Eggental – Val d’Ega, Escursione ad anello al maso Jocher Hof sopra Nova Levante (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/810462300",
+            "authority": "Eggental Tourismus – Val d’Ega Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The old mountain elm at the Sagererhof in Nova Levante, a protected natural monument beside the route (Tommes on Wikimedia Commons, CC0 1.0), 20 February 2016, 7 m from the line.",
+        route: "Official loop of 6.4 km from The Laurin I gondola car park in Nova Levante, as Eggental – Val d’Ega on Outdooractive publishes it; the stored line is drawn on 29 OSM ways along the published line, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the gondola car park in Nova Levante on path [4A] towards the Via Hagner, right on path [15B] up through the woods, path [4B] to the Jocher farm inn, then path [15A] down and the Valle path back to the start.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 0.4 (OSM nodes 7468255785, 7468268885, 7468281685, 13045053274).",
+        elevation: "Official: 6.4 km loop, 401 m up and 407 m down, 2:20 h, Facile, between 1,157 m and 1,553 m (Eggental – Val d’Ega on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Eggental – Val d’Ega, “Escursione ad anello al maso Jocher Hof sopra Nova Levante” (Outdooractive tour 810462300, with figures, directions and line)",
+          "Gemeinde Welschnofen / Comune di Nova Levante, Verordnung über die Haltung und Führung von Hunden (Gemeinderatsbeschluss Nr. 73, 19.12.2023), Art. 4 and 8: a lead of at most 1.5 m on all public ground and a muzzle carried; no dogs in cemeteries, playgrounds, kindergarten and primary-school yards, on farmed land such as meadows and fields, or in tended public green spaces and flower beds",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 61,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Nova Levante requires a lead of at most 1.5 m, and dogs are not allowed on farmed meadows or in playgrounds: keep your dog on the path, also past the playground at the start","The first 750 m follow village streets (Via Catinaccio, Via Hagner): keep your dog on a short lead for cars","The climb gains 400 m in about 3 km: take it steadily with an older or less fit dog","Cattle may graze the meadows near the farms in summer: keep your dog close and away from calves"],
+      terrainType: "Village streets, woodland paths and farm tracks",
+      shadeDescription: "Mostly shaded: spruce woods on the way up and down, with open meadows around the farms.",
+      terrainDescription: "A pleasant loop above Nova Levante. It crosses the village, then a woodland path climbs steadily to the Jocher farm inn, with a splendid view of the Catinaccio and the Latemar. The old farms around it are still worked, part of a living South Tyrolean farming landscape. The way back winds down through meadows and woods to the village.",
+      waterDescription: "The Jocher farm inn serves regional food and drink (check opening days), and there are cafés in Nova Levante; the page lists no fountain on the way. Bring water and a bowl for your dog.",
+      dogNotes: "Nova Levante requires a lead of at most 1.5 m and a muzzle carried, and bans dogs from farmed meadows and playgrounds.",
+      tips: "Park at the Laurin I gondola car park in Nova Levante: 6.4 km round with 400 m of climb, about 2 h 20. The Jocher farm inn is the halfway stop. From spring to late autumn.",
+      sourceLinks: [
+        { label: "Eggental – Val d’Ega, Escursione ad anello al maso Jocher Hof sopra Nova Levante (Outdooractive)", url: "https://www.outdooractive.com/it/r/810462300" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.431126, lng: 11.543493, label: "The Laurin I gondola car park in Nova Levante, the published start" },
+      desc: "A woodland loop from Nova Levante up to the Jocher farm inn, with a wide view of the Catinaccio and the Latemar, and back down through meadows and woods by the Valle path, with dogs on a lead. 6.4 km, about 2 h 20."
+    },
+    'eggental-frommer-alm-piazza-walther': {
+      // Hand audit: 3 December 2026, verified on arrival (Eggental – Val d’Ega batch 2, board walks on Outdooractive (backoffice scouting lane, queue row 28)).
+      // Eggental – Val d’Ega on Outdooractive: “Cinema di montagna in Val d’Ega – Piazza Walther”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line (owner rule: one-way walks as same-path there-and-back): 4 km (drawn 4.05 km), 315 m up and down (314 + 1; 297 m measured on EU-DEM), about 2 h 05 measured by ORMA (DIN 33466). The page’s figures match the line (top 2,060 m published, 2,036 m measured); its directions text gives the cinema at “1881 m”, which does not match the figures or the line and is taken as a slip in the text. Start: the board sends drivers to the Nova Levante cable-car car park and up by gondola, but the published start is the Frommer Alm itself, which is on the Passo Nigra road (LS/SP65) with two paid public car parks (OSM “Frommer 1”, 65 places, and “Frommer 2”, 30 places) and a bus stop “Frommer”: the lift is optional. Commune: Welschnofen / Nova Levante over the whole line, with a dog regulation: lead of at most 1.5 m, muzzle carried, no dogs on farmed meadows. No nature park or reserve at the start or at the top point on OSM (the top is the point nearest the Sciliar-Catinaccio park); Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: none walked (the start is beside the LS/SP65 for about 10 m). Tracks 2.6 km, paths 1.4 km, of which 0.6 km on a rocky path; OSM sac_scale hiking (T1) where graded. The line crosses the Carezza ski slopes: a summer walk. Shade 11% on OSM woods (full forest relations, clearings excluded). Photo: the Catinaccio from the meadow path near the top, Commons, 45 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Frommer Alm – Piazza Walther mountain cinema (Catinaccio)",
+      distance: 4,
+      elevation: 315,
+      hours: '2.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: Eggental – Val d’Ega publishes the climb one way from the Frommer Alm to the mountain cinema (2 km, 314 m up); ORMA draws the same line back down to the Frommer Alm.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive from Nova Levante up the Passo Nigra road (LS/SP65) to the Frommer Alm and park in one of the two paid car parks there; buses on the Passo Nigra road stop at “Frommer”. The tourist board suggests the other way: park at the cable-car car park in Nova Levante and ride the gondola up to the Frommer Alm.",
+        "sequence": "From the Frommer Alm (1,743 m) follow path [15] uphill through woods and alpine pastures to the “Piazza Walther” mountain cinema at the foot of the Catinaccio. Come back down the same way.",
+        "switches": "Path [15] from the Frommer Alm up to the Piazza Walther mountain cinema; back the same way.",
+        "sources": [
+          {
+            "label": "Eggental – Val d’Ega, Cinema di montagna in Val d’Ega – Piazza Walther (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/801129055",
+            "authority": "Eggental Tourismus – Val d’Ega Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Catinaccio (Rosengarten) from the meadow path near the top of the walk (Tobias Luksch on Wikimedia Commons, CC BY-SA 3.0), 5 August 2009, 45 m from the line.",
+        route: "Official one-way walk of 2 km from The Frommer Alm (1,743 m) on the Passo Nigra road, as Eggental – Val d’Ega on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Frommer Alm on path [15] up to the “Piazza Walther” mountain cinema, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 2 km one way, 314 m of climb and 1 m of descent, 1:02 h, Facile, between 1,739 m and 2,060 m (Eggental – Val d’Ega on Outdooractive). Drawn there and back, the line measures 4 km with 315 m up and down; about 2 h 05 there and back measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Eggental – Val d’Ega, “Cinema di montagna in Val d’Ega – Piazza Walther” (Outdooractive tour 801129055, with figures, directions and line)",
+          "Gemeinde Welschnofen / Comune di Nova Levante, Verordnung über die Haltung und Führung von Hunden (Gemeinderatsbeschluss Nr. 73, 19.12.2023), Art. 4 and 8: a lead of at most 1.5 m on all public ground and a muzzle carried; no dogs in cemeteries, playgrounds, kindergarten and primary-school yards, on farmed land such as meadows and fields, or in tended public green spaces and flower beds",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The climb is steep in places, 314 m in 2 km, with a rocky stretch of path: wear proper boots and take the descent slowly with your dog","Nova Levante requires a lead of at most 1.5 m, and dogs are not allowed on farmed meadows: keep your dog on the path","There is very little shade on the pastures: on sunny days start early and carry water for your dog","Cattle may graze the alpine pastures in summer: keep your dog on the lead and away from the animals","At over 2,000 m the weather turns fast: turn back in fog or if a storm is building"],
+      terrainType: "Track and mountain path over alpine pasture",
+      shadeDescription: "Mostly open: a little wood low down, then open alpine pastures.",
+      terrainDescription: "A short climb with a big view. From the Frommer Alm path [15] rises through woods and alpine pastures, steeply in places, to the “Piazza Walther” mountain cinema among the meadows at the foot of the Catinaccio. The view takes in the Latemar, the Corno Nero and Corno Bianco, the Ortles, the Stubai and Zillertal Alps, the Tschafon and the Sciliar.",
+      waterDescription: "The Frommer Alm inn at the start serves food and drink (check opening days); the page lists no fountain on the way. Bring water and a bowl for your dog.",
+      dogNotes: "Nova Levante requires a lead of at most 1.5 m and a muzzle carried, and bans dogs from farmed meadows.",
+      tips: "Park at the Frommer Alm on the Passo Nigra road (paid), or ride the gondola up from Nova Levante: 4 km there and back with 315 m of climb, about 2 h 05 by ORMA’s estimate. A summer walk.",
+      sourceLinks: [
+        { label: "Eggental – Val d’Ega, Cinema di montagna in Val d’Ega – Piazza Walther (Outdooractive)", url: "https://www.outdooractive.com/it/r/801129055" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.443401, lng: 11.588922, label: "The Frommer Alm (1,743 m) on the Passo Nigra road, the published start" },
+      desc: "A short, partly steep climb from the Frommer Alm through woods and alpine pastures to the “Piazza Walther” mountain cinema at the foot of the Catinaccio, with wide views, and back the same way, with dogs on a lead. 4 km, about 2 h 05."
     }
   };
 
