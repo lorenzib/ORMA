@@ -31,7 +31,7 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
 <link rel="stylesheet" href="/styles.css?v=20261202-95">
 <link rel="stylesheet" href="/homepage-mobile.css?v=20260916-1">
-  <link rel="stylesheet" href="/homepage-editorial.css?v=20261123-7">
+  <link rel="stylesheet" href="/homepage-editorial.css?v=20261202-1">
 <link rel="stylesheet" href="/geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="/discovery-filters.css">
 </head>
@@ -351,9 +351,6 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <div class="li-seg" id="liTerrainSeg"></div>
         <div class="li-fsec" id="liMatchSecLabel" data-i18n="browse.filters.minMatch">Abbinamento minimo</div>
         <div class="li-seg" id="liMatchSeg"></div>
-        <!-- How the cards look, not which walks show: kept with the filters
-             so the list header only holds what narrows the list. -->
-        <button type="button" id="liReasonsToggle" class="li-reasons-toggle" aria-pressed="false"><span class="li-reasons-word" data-i18n="page.index.hideReasons">Nascondi i motivi</span></button>
         <button type="button" class="li-apply" id="liFiltersApply" data-i18n="browse.filters.show">Mostra sentieri</button>
       </div>
     </div>
@@ -402,6 +399,8 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <a class="map-callout-thumb" id="mapCalloutThumb" href="/it/#"></a>
         <div class="map-callout-body">
           <div class="map-callout-kick" id="mapCalloutKick"></div>
+          <!-- The dog's verdict in words and colour, as on the cards: no paw. -->
+          <div id="mapCalloutMatch"></div>
           <a class="li-row-name" id="mapCalloutName" href="/it/#"></a>
           <div class="li-row-meta" id="mapCalloutMeta"></div>
           <div class="map-callout-info-row">
@@ -419,7 +418,6 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
             <button type="button" class="map-callout-save" id="mapCalloutSave" data-i18n="page.index.save">♡ Salva</button>
           </div>
         </div>
-        <span id="mapCalloutMatch"></span>
         <span class="close" id="mapCalloutClose" role="button" tabindex="0" aria-label="Annulla selezione" data-i18n-aria-label="page.index.clearSelection">&times;</span>
       </div>
     </div>
@@ -608,7 +606,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="/trail-access-directions.js?v=20260815-4" defer></script>
 <script src="/trail-route-refs.js?v=20261119-5" defer></script>
 <script src="/area-dropdown.js" defer></script>
-<script src="/script.js?v=20261127-8" defer></script>
+<script src="/script.js?v=20261202-1" defer></script>
 <script src="/dog-wizard.js?v=20260917-1" defer></script>
 <script src="/collections-data.js?v=20261202-60" defer></script>
 <script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261202-60" defer></script>

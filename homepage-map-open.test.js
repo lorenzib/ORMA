@@ -55,7 +55,6 @@ function loadHomepage(testTrails, session = new Map()){
     <button id="liAccountBtn"></button><div id="liAccountMenu" hidden><div id="liRecentList"></div></div>
     <button id="liSortBtn" aria-expanded="false"><span id="liSortValue">Best fit</span></button>
     <div id="liSortMenu" hidden><button data-li-sort="match" aria-checked="true">Best fit</button></div>
-    <button id="liReasonsToggle" aria-pressed="false"><span class="li-reasons-word">Hide reasons</span></button>
     <button id="liViewSaved" aria-pressed="false"><span id="liSavedOnlyCount"></span></button>
     <span id="liDogCtxName"></span><span id="liDogCtxBreedSep" hidden></span><a id="liDogCtxBreed" hidden></a>
     <span id="liToolbarDogContext"></span><span id="liAccountName"></span><span id="liAccountAvatar"></span>
