@@ -467,8 +467,10 @@ describe('the existing-site verification boundary',()=>{
     // loop on Lake Thun.
     // Then 725 and 723 with the hills loop in the Bois de Finges near
     // Sierre.
-    expect(catalogue).toHaveLength(725);
-    expect(currentSiteTrails(catalogue)).toHaveLength(723);
+    // Then 729 and 727 with Bruneck batch 2 (Tourismusverein Kiens and San
+    // Vigilio Dolomites).
+    expect(catalogue).toHaveLength(729);
+    expect(currentSiteTrails(catalogue)).toHaveLength(727);
   });
 
   test('requires the artwork the public trail page needs',()=>{

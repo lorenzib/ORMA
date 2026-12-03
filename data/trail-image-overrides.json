@@ -3658,6 +3658,57 @@
       }
     },
     {
+      "id": "kiens-hofern-rundweg",
+      "approvedReviewId": "commons-kiens-hofern-rundweg-on-route",
+      "approvedAt": "2026-12-03T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kiens-hofern-st-martin.jpg",
+        "heroImage": "images/trails/kiens-hofern-st-martin.jpg",
+        "imageAlt": "A small whitewashed stone church with a shingled roof and a tall pointed steeple with a sundial, on a green meadow edged by spruce trees under a blue sky",
+        "imageCredit": "The little church of St. Martin above Hofern, which the loop passes at km 0.6, a named point on the line (photo without geotag)",
+        "imageCreditText": "The little church of St. Martin above Hofern, which the loop passes at km 0.6, a named point on the line (photo without geotag) by Alletto",
+        "imageCreator": "Alletto",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:St.Martin_Hofern.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "kiens-murmeltierweg-gruensee",
+      "approvedReviewId": "commons-kiens-murmeltierweg-gruensee-on-route",
+      "approvedAt": "2026-12-03T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kiens-gruensee-lago-verde.jpg",
+        "heroImage": "images/trails/kiens-gruensee-lago-verde.jpg",
+        "imageAlt": "A small mountain lake glinting in the sun in a green alpine bowl, with pink alpenrose in flower in the foreground, a narrow path on the left and grassy ridges behind",
+        "imageCredit": "The Grünsee (Lago Verde), the natural monument 034_G06 at the end of the Marmot trail, with the path along its shore, a named point on the line (photo without geotag)",
+        "imageCreditText": "The Grünsee (Lago Verde), the natural monument 034_G06 at the end of the Marmot trail, with the path along its shore, a named point on the line (photo without geotag) by Alletto",
+        "imageCreator": "Alletto",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gr%C3%BCnbachsee.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "kiens-st-sigmund-issinger-weiher",
+      "approvedReviewId": "commons-kiens-st-sigmund-issinger-weiher-on-route",
+      "approvedAt": "2026-12-03T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kiens-st-sigmund-church.jpg",
+        "heroImage": "images/trails/kiens-st-sigmund-church.jpg",
+        "imageAlt": "A tall Gothic stone church with a red pointed spire and a large painted fresco on its side wall, next to a white farmhouse, on a green lawn below a wooded hillside",
+        "imageCredit": "The Gothic parish church of St. Sigmund, where the walk starts, a named point on the line (photo without geotag)",
+        "imageCreditText": "The Gothic parish church of St. Sigmund, where the walk starts, a named point on the line (photo without geotag) by Bonnlander",
+        "imageCreator": "Bonnlander",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kirche_St._Sigmund_S%C3%BCdtirol_Mai_2017_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "kronplatz-attraverso-il-sentiero-panoramico-a-brunico",
       "approvedReviewId": "mapillary-kronplatz-attraverso-il-sentiero-panoramico-a-brunico-on-route",
       "approvedAt": "2026-10-28T18:00:00.000Z",
@@ -8864,6 +8915,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=5675647702475886",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "san-martin-vi-goma",
+      "approvedReviewId": "commons-san-martin-vi-goma-on-route",
+      "approvedAt": "2026-12-03T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/san-martin-vaciara-meadows.jpg",
+        "heroImage": "images/trails/san-martin-vaciara-meadows.jpg",
+        "imageAlt": "Wide green alpine meadows with a small wooden hut and a gravel path curving up the slope, larch and spruce trees on the left, and pale grey Dolomite walls under white clouds across the valley",
+        "imageCredit": "The Vaciara meadows below the Göma pass, looking across Val Badia to the Puez range",
+        "imageCreditText": "The Vaciara meadows below the Göma pass, looking across Val Badia to the Puez range by Wolfgang Moroder",
+        "imageCreator": "Wolfgang Moroder",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cr%C3%ABpes_de_Puez_vaciaria_Val_Badia_S%C3%BCdtirol.jpg",
         "imageSourceType": "licensed-source"
       }
     },

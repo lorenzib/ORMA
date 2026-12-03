@@ -86486,6 +86486,277 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'kiens-st-sigmund-issinger-weiher': {
+      // Hand audit: 3 December 2026, verified on arrival (Bruneck batch 2, walks from the Tourismusverein Kiens and San Vigilio Dolomites on Outdooractive).
+      // the Tourismusverein Kiens on Outdooractive: “Escursione da San Sigismondo a Issengo”, drawn there and back on 55 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though this page does say to come back to St. Sigmund the same way.
+      // Communes: Kiens (91% of the line) and Pfalzen at the lake (no dog regulation found for either: national rule). No park, biotope or Natura 2000 site on the line; it passes ensemble protection zones in Kiens and by the lake (rules on building only) (Province of Bolzano layers). Roads: village lanes in St. Sigmund and Kiens (Im Peuren, Kahlerweg, Grünbachstraße, Weiherplatz; residential and service) 3.1 km of 9.2, 34%; two crossings of the Weiherstraße (SP89) by the lake, 40 m; the rest path and farm track. OSM sac_scale: hiking or untagged. The page gives the walk one way (4.6 km, 222 m up, 89 m down) and says to come back the same way: ORMA walks it there and back on the same path, 9.2 km with 311 m of climb (the board’s up plus down), time measured by ORMA (EU-DEM 25 m, DIN 33466: about 3 h 15). Between 780 m and 915 m; the board recommends March to October: a summer walk. Photo: the parish church of St. Sigmund at the start (Commons, no geotag; a named point 16 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "St. Sigmund – Gisse – Kiens – Grünbach – Bergila – Issinger Weiher (Kiens, Pfalzen)",
+      distance: 9.2,
+      elevation: 311,
+      hours: '3.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Tourismusverein Kiens publishes this walk from St. Sigmund to the Issinger Weiher (4.6 km, 222 m up, 89 m down, 1:40 h) and comes back the same way. ORMA counts the whole there-and-back walk: 9.2 km with 311 m of climb; the time, about 3 h 15, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the parish church in the centre of St. Sigmund (bus 401 Bruneck–Brixen all year; in summer the hikers’ bus 426 from Ehrenburg station), the start the board publishes.",
+        "sequence": "Follow path 2 out of the village towards Gisse, on the Im Peuren and Kahlerweg lanes, then on paths and farm tracks across the meadows above the Pustertal, past the Gatscher farm dairy, into Kiens. In the village switch to path 1, signed Issing: it climbs gently beside the Grünbach through the shady wood, past the rest area with a small water basin by the stream and the Bergila mountain-pine distillery and herb garden, to the Issinger Weiher. Come back the same way, on path 1 to Kiens and path 2 to St. Sigmund.",
+        "switches": "Path 2 from St. Sigmund via Gisse and the Gatscher farm to Kiens; path 1 up the Grünbach past Bergila to the Issinger Weiher; back the same way on 1 and 2.",
+        "sources": [
+          {
+            "label": "Tourismusverein Kiens, Escursione da San Sigismondo a Issengo (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/812236346",
+            "authority": "Tourismusverein Kiens",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Gothic parish church of St. Sigmund, where the walk starts, a named point on the line (photo without geotag) (Bonnlander on Wikimedia Commons, CC BY-SA 4.0), 22 May 2017, 16 m from the line.",
+        route: "Official 4.6 km one way from the church of St. Sigmund to the Issinger Weiher, as the Tourismusverein Kiens publishes it on Outdooractive (222 m up, 89 m down, 1:40 h, Media), coming back the same way; ORMA walks it there and back on the same path, 9.2 km with 311 m of climb, on the board’s own line.",
+        routeNumbers: "Path 2 from St. Sigmund via Gisse to Kiens, then path 1 up the Grünbach past Bergila to the Issinger Weiher, as the Tourismusverein Kiens describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 3.4, km 3.5, km 3.5 (OSM nodes 991943978, 4201498496, 5310541847, 5310541848).",
+        elevation: "Official one way: 4.6 km, 222 m up and 89 m down, 1:40 h, between 780 m and 915 m (Tourismusverein Kiens, Outdooractive 812236346). There and back on the same path: 9.2 km with 311 m of climb; about 3 h 15 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverein Kiens, “Escursione da San Sigismondo a Issengo” (its Outdooractive tour)",
+          "No dog rule found online for the Gemeinde Kiens or the Gemeinde Pfalzen (their documents list no dog regulation), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 3 Dec 2026): no park, biotope or Natura 2000 site on the line; about 7% in ensemble protection zones (rules on building only); 91% in Kiens, 9% in Pfalzen",
+          "OpenStreetMap ways along the board’s line (55 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About a third of the walk is on quiet lanes in St. Sigmund and Kiens, and it crosses the Weiherstraße twice by the lake: keep your dog on a short lead there","Farm meadows line much of the path: keep your dog on the path and out of the grass, which is cut for hay"],
+      terrainType: "Meadow and forest paths, farm tracks and village lanes",
+      shadeDescription: "Mostly shaded: the Grünbach stretch runs through the wood; the meadows between St. Sigmund and Kiens are open.",
+      terrainDescription: "A gentle walk on the sunny side of the Pustertal between 780 m and 915 m, from the Gothic church of St. Sigmund over meadows and farmland to Kiens, then up the wooded Grünbach valley past a mountain-pine distillery and herb garden to the Issinger Weiher, a small natural bathing lake.",
+      waterDescription: "The Grünbach runs beside path 1, and there is a small water basin at the rest area below Bergila; the lake has an inn. No drinking fountain is mapped on the line (OSM). Carry water for your dog on the open meadows.",
+      dogNotes: "Kiens and Pfalzen publish no dog rule of their own, so the Italian national rule applies: a lead of at most 1.5 m and a muzzle carried in villages and public places. Keep your dog on the lead in the villages and by the lake.",
+      tips: "Start at the church in St. Sigmund: 4.6 km one way as the board lists it, 9.2 km there and back with 311 m of climb, about 3 h 15 by ORMA’s estimate. Best from spring to autumn; for a shorter day, start in Kiens and walk only the Grünbach stretch to the lake.",
+      sourceLinks: [
+        { label: "Outdooractive, Escursione da San Sigismondo a Issengo (Tourismusverein Kiens)", url: "https://www.outdooractive.com/it/r/812236346" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.814314, lng: 11.803281, label: "St. Sigmund parish church, the published start" },
+      desc: "From St. Sigmund over the meadows to Kiens and up the shady Grünbach to the Issinger Weiher, and back the same way: 9.2 km, 311 m of climb, about 3 h 15."
+    },
+    'kiens-hofern-rundweg': {
+      // Hand audit: 3 December 2026, verified on arrival (Bruneck batch 2, walks from the Tourismusverein Kiens and San Vigilio Dolomites on Outdooractive).
+      // the Tourismusverein Kiens on Outdooractive: “Escursione circolare a Corti”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Kiens (63%) and Pfalzen around Mühlen (37%); no dog regulation found for either: national rule. No park, biotope or Natura 2000 site on the line; about 15% in landscape and ensemble protection zones (rules on building only) (Province of Bolzano layers). Roads: lanes in and around Hofern and Mühlen (unclassified, residential, service) 2.2 km of 6.1, 36%; 130 m on the Pfalzner Straße / Sonnenstraße (SP40, secondary), a crossing at Mühlen and 110 m back into Hofern, under the 300 m limit; the rest path and track. OSM sac_scale: hiking or untagged. A loop on the board’s line, 4% walked twice; 6.07 km against 6.1 km published. Between 956 m and 1,169 m; the board recommends March to November: a summer walk. Photo: the church of St. Martin, which the loop passes at km 0.6 (Commons, no geotag; a named point 28 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hofern – St. Martin – Brandholzer – Mühlen – Hofern (Kiens, Pfalzen)",
+      distance: 6.07,
+      elevation: 247,
+      hours: '1.92',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Hofern, as the Tourismusverein Kiens publishes it on Outdooractive: 6.1 km, 247 m up and down, 1:55 h.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start in the centre of Hofern, the village on the sunny terrace above Kiens (village bus 423 from Kiens; in summer also the hikers’ bus 426), the start the board publishes.",
+        "sequence": "Follow path 7A out of the village across meadows and woods to the little church of St. Martin, and on along 7A to the Brandholzer farm, with a panoramic rest area just above it. Follow path 6 for a short way, then path 1 towards Mühlen, through woods and meadows past the columnar spruce, a natural curiosity. From Mühlen take path 16 along the Schloss-Schöneck-Straße towards Castel Schöneck, then path 7 back through the woods and meadows to Hofern, with a last short stretch on the Sonnenstraße into the village.",
+        "switches": "Path 7A from Hofern to St. Martin and the Brandholzer farm; path 6 briefly, then path 1 past the columnar spruce to Mühlen; path 16 towards Castel Schöneck; path 7 back to Hofern.",
+        "sources": [
+          {
+            "label": "Tourismusverein Kiens, Escursione circolare a Corti (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/812236339",
+            "authority": "Tourismusverein Kiens",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The little church of St. Martin above Hofern, which the loop passes at km 0.6, a named point on the line (photo without geotag) (Alletto on Wikimedia Commons, CC BY-SA 3.0), 21 May 2011, 28 m from the line.",
+        route: "Official loop of 6.1 km from Hofern village centre above Kiens, as the Tourismusverein Kiens on Outdooractive publishes it; the stored line is drawn on 41 OSM ways along the published line, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Paths 7A, 6, 1, 16 and 7: from Hofern to the church of St. Martin, the Brandholzer farm, the columnar spruce and Mühlen, and back towards Castel Schöneck to Hofern, as the Tourismusverein Kiens describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 6.1 km, 247 m up and down, 1:55 h, between 956 m and 1,169 m (Tourismusverein Kiens, Outdooractive 812236339)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverein Kiens, “Escursione circolare a Corti” (its Outdooractive tour)",
+          "No dog rule found online for the Gemeinde Kiens or the Gemeinde Pfalzen (their documents list no dog regulation), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 3 Dec 2026): no park, biotope or Natura 2000 site on the line; about 15% in landscape and ensemble protection zones (rules on building only); 63% in Kiens, 37% in Pfalzen",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About a third of the loop is on quiet lanes around Hofern and Mühlen, and 130 m follow or cross the Sonnenstraße (SP40), the road to Pfalzen: keep your dog on a short lead there","The paths cross hay meadows: keep your dog on the path"],
+      terrainType: "Meadow and forest paths, farm tracks and quiet lanes",
+      shadeDescription: "Mostly shaded: about two thirds runs through woods; the meadows around Hofern and St. Martin are open.",
+      terrainDescription: "A gentle loop at 950–1,170 m on the sunny terrace of Hofern, above the Pustertal: meadows, woods and old farms, the little church of St. Martin, a viewpoint over the valley and a columnar spruce whose branches grow straight up.",
+      waterDescription: "No drinking water is mapped on the line (OSM); there are inns in Hofern and Mühlen. Carry water for your dog.",
+      dogNotes: "Kiens and Pfalzen publish no dog rule of their own, so the Italian national rule applies: a lead of at most 1.5 m and a muzzle carried in villages and public places. Keep your dog on the lead in Hofern and Mühlen and on the road.",
+      tips: "Start in the centre of Hofern: a 6.1 km loop with 247 m of climb, about 1 h 55 as the board gives. Stop at the rest area above the Brandholzer farm for the view over the Pustertal. Best from March to November.",
+      sourceLinks: [
+        { label: "Outdooractive, Escursione circolare a Corti (Tourismusverein Kiens)", url: "https://www.outdooractive.com/it/r/812236339" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.821586, lng: 11.838225, label: "Hofern village centre above Kiens, the published start" },
+      desc: "A loop on the sunny terrace of Hofern above Kiens, past the church of St. Martin, a viewpoint and the columnar spruce near Mühlen: 6.1 km, 247 m of climb, about 1 h 55."
+    },
+    'kiens-murmeltierweg-gruensee': {
+      // Hand audit: 3 December 2026, verified on arrival (Bruneck batch 2, walks from the Tourismusverein Kiens and San Vigilio Dolomites on Outdooractive).
+      // the Tourismusverein Kiens on Outdooractive: “Sentiero delle marmotte”, drawn on 30 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Kiens (90%), the last stretch to the lake in Pfalzen; no dog regulation found for either: national rule. No park, biotope or Natura 2000 site on the line; the Grünsee at the end is a provincial natural monument (034_G06, Grünsee / Lago Verde), 20 m from the line (Province of Bolzano layers). Roads: none beyond 40 m of the Im Tal lane at the car park; the forest road to the Moarhof Alm and the Grünbach alms is a track. OSM marks 2.8 km of the path above the Grünbach alms mountain_hiking (T2): caution line. The board’s own line goes up to the lake and comes back the same way, with a 65A short cut near the car park and a 130 m detour up the forest road before it (declared as a side trip): 10.01 km against 10.2 km published, 64% walked twice. Between 1,574 m and 2,257 m; the board recommends May to November: a summer walk. Photo: the Grünsee at the end of the walk (Commons, no geotag; the lake, natural monument 034_G06, lies 20 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gelenke car park – Moarhof Alm – Grünbach alms – Grünsee (Kiens)",
+      distance: 10.01,
+      elevation: 703,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: the Tourismusverein Kiens publishes the Marmot trail from the Gelenke car park to the Grünsee and back, 10.2 km with 703 m up and down, 3:45 h, for the round trip.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the Gelenke car park above Hofern, at about 1,600 m (by car from Hofern following the signs “Malga Moarhof”; in summer the hikers’ bus 426 runs up from St. Sigmund, Ehrenburg, Kiens and Hofern), the start the board publishes.",
+        "sequence": "Follow the Marmot trail, path 65, up the wide forest road through the alpine pastures, with stations on marmots along the way, to the Moarhof Alm (1,833 m, open in summer), about an hour. Go on along path 65, still on the forest road, towards the Grünbach alms; just before the upper Grünbach alm the trail leaves the road for a waymarked mountain path that climbs across alpine meadows to the Grünsee at 2,257 m. Come back the same way on path 65 to the Moarhof Alm and down the forest road; near the end the board’s line goes a short way further up the forest road, then takes path 65A down to the car park.",
+        "switches": "Path 65 (Murmeltierweg) up the forest road to the Moarhof Alm; on along 65 towards the Grünbach alms, then the mountain path to the Grünsee; back the same way, with path 65A for the last stretch to the Gelenke car park.",
+        "sources": [
+          {
+            "label": "Tourismusverein Kiens, Sentiero delle marmotte (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/810055064",
+            "authority": "Tourismusverein Kiens",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Grünsee (Lago Verde), the natural monument 034_G06 at the end of the Marmot trail, with the path along its shore, a named point on the line (photo without geotag) (Alletto on Wikimedia Commons, CC BY-SA 4.0), 7 July 2018, 20 m from the line.",
+        route: "Official 10.2 km there and back from the Gelenke car park above Hofern to the Grünsee, as the Tourismusverein Kiens publishes it on Outdooractive (703 m up and down, 3:45 h, Facile); the stored line is drawn on the OSM ways along the board’s own line, out and back the same way with the 65A short cut near the car park, 10.0 km.",
+        routeNumbers: "Path 65, the Murmeltierweg, from the Gelenke car park past the Moarhof Alm to the Grünsee, and back the same way with path 65A at the end, as the Tourismusverein Kiens describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official round trip: 10.2 km, 703 m up and down, 3:45 h, between 1,574 m and 2,257 m (Tourismusverein Kiens, Outdooractive 810055064)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverein Kiens, “Sentiero delle marmotte” (its Outdooractive tour)",
+          "No dog rule found online for the Gemeinde Kiens or the Gemeinde Pfalzen (their documents list no dog regulation), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 3 Dec 2026): no park, biotope or Natura 2000 site on the line; the Grünsee is the natural monument 034_G06 (Grünsee / Lago Verde); 90% in Kiens, 10% in Pfalzen",
+          "OpenStreetMap ways along the board’s line (30 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 63,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The last 1.4 km to the lake is a mountain path (T2), narrower and stonier: wear proper boots and keep your dog close","Cattle graze the alms in summer: keep your dog on a short lead and give the herds a wide berth","Marmots live along the trail: keep your dog on the lead so it does not chase them into their burrows","At 2,257 m the weather turns fast: turn back if a storm builds"],
+      terrainType: "A wide forest road, then a mountain path over alpine meadows",
+      shadeDescription: "Shaded in the larch and spruce forest on the lower forest road; open above the Moarhof Alm and all the way to the lake.",
+      terrainDescription: "A family trail in the Pfunderer mountains above Hofern, from the forest to the open alpine pastures between 1,580 m and 2,260 m: a stroller-friendly forest road to the Moarhof Alm, then a mountain path past rhododendrons to the small Grünsee, with stations on the marmots that live there.",
+      waterDescription: "No drinking fountain is mapped on the line (OSM); streams cross the pastures and the Moarhof Alm serves food and drink in summer. Carry water for your dog on the open climb.",
+      dogNotes: "Kiens and Pfalzen publish no dog rule of their own, so the Italian national rule applies: a lead of at most 1.5 m and a muzzle carried in public places. Keep your dog on the lead near the cattle and the marmots.",
+      tips: "Start at the Gelenke car park above Hofern: 10.2 km there and back with 703 m of climb, about 3 h 45 as the board gives. The Moarhof Alm, an hour up, makes a good stop or a shorter turning point. Best from June to October, when the alms are open and the path is free of snow.",
+      sourceLinks: [
+        { label: "Outdooractive, Sentiero delle marmotte (Tourismusverein Kiens)", url: "https://www.outdooractive.com/it/r/810055064" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":9.26,"note":"The board’s own line goes 130 m further up the forest road past the 65A turn and back before taking 65A to the car park."}],
+      startPoint: { lat: 46.83869, lng: 11.837383, label: "Gelenke car park above Hofern, the published start" },
+      desc: "From the Gelenke car park above Hofern up the forest road past the Moarhof Alm and over the alpine meadows to the little Grünsee, and back the same way: 10.2 km, 703 m of climb, about 3 h 45."
+    },
+    'san-martin-vi-goma': {
+      // Hand audit: 3 December 2026, verified on arrival (Bruneck batch 2, walks from the Tourismusverein Kiens and San Vigilio Dolomites on Outdooractive).
+      // San Vigilio Dolomites on Outdooractive: “Escursione estiva: Vì - Open Air Museum - Göma”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: San Martin de Tor (its Verordnung 01/2005: dogs in public places on a lead and muzzled). Not in the Puez-Geisler nature park; no Natura 2000 site or biotope on the line; 1% in a landscape protection zone (Province of Bolzano layers). Roads: 40 m of the asphalt road at the Vì car park; the rest forest road 9 (track) and path. OSM sac_scale: hiking or untagged. Published one way (2.8 km, 473 m up, 0 m down) with no return given, so walked there and back on the same path: 5.5 km, climb the board’s up plus down (473 m), time measured by ORMA (EU-DEM 25 m, DIN 33466: about 3 h 05). Between 1,634 m and 2,110 m; the board recommends May to October and also ticks December, but the page is its summer walk (“Escursione estiva”) up to 2,110 m, where snow lies from November (ORMA snow rule ≥1,800 m), so ORMA keeps May to October: a summer walk. Photo: the Vaciara meadows (Commons, geotag 27 m from the line).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vì car park – forest road 9 – Vaciara meadows – Göma pass (San Martin de Tor)",
+      distance: 5.5,
+      elevation: 473,
+      hours: '3.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "San Vigilio Dolomites publishes this walk one way, from Vì up to the Göma pass (2.8 km, 473 m up, 1:31 h), with no return given. ORMA walks it there and back on the same path: 5.5 km with 473 m of climb. The time, about 3 h 05, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the free car park where the asphalt road ends in the hamlet of Vì, above Longiarü in San Martin de Tor, the start the board publishes.",
+        "sequence": "Follow forest road 9 up through the forest to the Vaciara meadows. On the way you walk through the “Open Air Museum”, an outdoor exhibition by a local artist. Just before the Vaciara hut, the path goes off to the right and climbs across the meadows to the Göma pass (Ju de Göma, 2,110 m), at the foot of the Sas de Pütia, where the board’s walk ends. Come back the same way.",
+        "switches": "Forest road 9 from Vì through the Open Air Museum to the Vaciara meadows; right on the path before the Vaciara hut to the Göma pass; back the same way.",
+        "sources": [
+          {
+            "label": "San Vigilio Dolomites, Escursione estiva: Vì - Open Air Museum - Göma (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/16570312",
+            "authority": "San Vigilio Dolomites",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Vaciara meadows below the Göma pass, looking across Val Badia to the Puez range (Wolfgang Moroder on Wikimedia Commons, CC BY-SA 4.0), 6 July 2019, 27 m from the line.",
+        route: "Official 2.8 km one way from the car park at Vì up to the Göma pass, as San Vigilio Dolomites publishes it on Outdooractive (473 m up, 1:31 h, Media), with no return given; ORMA walks it there and back on the same path, 5.5 km with 473 m of climb, on the board’s own line.",
+        routeNumbers: "Forest road 9 from Vì to the Vaciara meadows, then the path on the right to the Göma pass, as San Vigilio Dolomites describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.5 (OSM nodes 7321485085).",
+        elevation: "Official one way: 2.8 km, 473 m up, 1:31 h, between 1,634 m and 2,110 m (San Vigilio Dolomites, Outdooractive 16570312). There and back on the same path: 5.5 km with 473 m of climb; about 3 h 05 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "San Vigilio Dolomites, “Escursione estiva: Vì - Open Air Museum - Göma” (its Outdooractive tour)",
+          "Gemeinde St. Martin in Thurn / San Martin de Tor, Verordnung 01/2005 “Überwachung der Hunde” (17 January 2005): a dog in a public place or a place open to the public must be on a lead and wear a muzzle; the national rule also applies (lead of at most 1.5 m)",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 3 Dec 2026): not in the Puez-Geisler nature park; no Natura 2000 site, biotope or natural monument on the line; 1% in a landscape protection zone (rules on building only); 100% in San Martin de Tor",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The forest road and the path climb steadily, nearly 500 m in under 3 km: take breaks and let your dog set the pace","Cattle graze the Vaciara meadows in summer: keep your dog on a short lead and give the herds a wide berth","The meadows to the pass are open, with no shade: avoid the midday heat in summer"],
+      terrainType: "A forest road, then a meadow path",
+      shadeDescription: "Mostly open: a little shade in the forest above Vì, then open meadows to the pass.",
+      terrainDescription: "A short, steady climb at 1,630–2,110 m above Longiarü in the Ladin valley of San Martin, on a forest road through the woods and the Vaciara meadows to the Göma pass under the north face of the Sas de Pütia, with an open-air art exhibition along the way.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Carry water for your dog: the climb is open and sunny.",
+      dogNotes: "San Martin de Tor requires dogs in public places to be on a lead and muzzled (its 2005 regulation). Keep your dog on the lead, also near the cattle on the Vaciara meadows.",
+      tips: "Start at the car park at the end of the road in Vì: 2.8 km one way as the board lists it, 5.5 km there and back with 473 m of climb, about 3 h by ORMA’s estimate. Best from June to October.",
+      sourceLinks: [
+        { label: "Outdooractive, Escursione estiva: Vì - Open Air Museum - Göma (San Vigilio Dolomites)", url: "https://www.outdooractive.com/it/r/16570312" },
+        { label: "Gemeinde St. Martin in Thurn, Verordnungen", url: "https://www.gemeinde.stmartininthurn.bz.it/de/Verwaltung/Organisation/Verordnungen" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.649942, lng: 11.86449, label: "Vì car park at the end of the asphalt road, the published start" },
+      desc: "From the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows to the Göma pass under the Sas de Pütia, and back the same way: 5.5 km, 473 m of climb, about 3 h."
     }
   };
 

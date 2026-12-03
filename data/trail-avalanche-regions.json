@@ -994,6 +994,24 @@
       ],
       "highPoint": 476
     },
+    "kiens-hofern-rundweg": {
+      "regions": [
+        "IT-32-BZ-10"
+      ],
+      "highPoint": 1166
+    },
+    "kiens-murmeltierweg-gruensee": {
+      "regions": [
+        "IT-32-BZ-10"
+      ],
+      "highPoint": 2192
+    },
+    "kiens-st-sigmund-issinger-weiher": {
+      "regions": [
+        "IT-32-BZ-10"
+      ],
+      "highPoint": 911
+    },
     "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
       "regions": [
         "IT-32-BZ-12",
@@ -2478,6 +2496,13 @@
         "IT-32-TN-14"
       ],
       "highPoint": 362
+    },
+    "san-martin-vi-goma": {
+      "regions": [
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 2058
     },
     "santa-maddalena": {
       "regions": [

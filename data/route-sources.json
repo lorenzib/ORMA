@@ -5505,6 +5505,38 @@
       "quote": "Distanza 3,6 km · Durata 1:30 h · Salita 106 m · Discesa 106 m · Facile · “Sentiero circolare - Tra dolci colline nella riserva naturale”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "kiens-st-sigmund-issinger-weiher": {
+      "url": "https://www.outdooractive.com/it/r/812236346",
+      "publisher": "Tourismusverein Kiens (the Kiens tourism association, on Outdooractive)",
+      "name": "Escursione da San Sigismondo a Issengo",
+      "quote": "Distanza 4,6 km · Durata 1:40 h · Salita 222 m · Discesa 89 m · Punto più alto 915 m · Media · Periodo consigliato: mar–ott · “prima di ritornare a San Sigismondo lungo lo stesso percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T18:00:00.000Z"
+    },
+    "kiens-hofern-rundweg": {
+      "url": "https://www.outdooractive.com/it/r/812236339",
+      "publisher": "Tourismusverein Kiens (the Kiens tourism association, on Outdooractive)",
+      "name": "Escursione circolare a Corti",
+      "quote": "Distanza 6,1 km · Durata 1:55 h · Salita 247 m · Discesa 247 m · Punto più alto 1.169 m · Media · Percorso ad anello · Periodo consigliato: mar–nov · “si ritorna infine al centro di Corti e al punto di partenza dell’escursione”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T18:00:00.000Z"
+    },
+    "kiens-murmeltierweg-gruensee": {
+      "url": "https://www.outdooractive.com/it/r/810055064",
+      "publisher": "Tourismusverein Kiens (the Kiens tourism association, on Outdooractive)",
+      "name": "Sentiero delle marmotte",
+      "quote": "Distanza 10,2 km · Durata 3:45 h · Salita 703 m · Discesa 703 m · Punto più alto 2.257 m · Facile · Andata e ritorno · Periodo consigliato: mag–nov · “Il ritorno avviene lungo lo stesso itinerario, seguendo il sentiero n. 65 fino alla Malga Moarhof e successivamente al parcheggio Gelenke.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T18:00:00.000Z"
+    },
+    "san-martin-vi-goma": {
+      "url": "https://www.outdooractive.com/it/r/16570312",
+      "publisher": "San Vigilio Dolomites (the San Vigilio and San Martin tourism cooperative, on Outdooractive)",
+      "name": "Escursione estiva: Vì - Open Air Museum - Göma",
+      "quote": "Distanza 2,8 km · Durata 1:31 h · Salita 473 m · Discesa 0 m · Punto più alto 2.110 m · Media · Periodo consigliato: mag–ott, dic · “Prima della baita Vaciara, il sentiero prosegue a destra fino al passo Göma.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T18:00:00.000Z"
     }
   }
 }

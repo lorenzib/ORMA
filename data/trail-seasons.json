@@ -3452,6 +3452,66 @@
         "highPoint": 1042
       }
     },
+    "kiens-hofern-rundweg": {
+      "highPoint": 1166,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Tourismusverein Kiens, Escursione circolare a Corti (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/812236339",
+          "accessedAt": "2026-12-03"
+        }
+      }
+    },
+    "kiens-murmeltierweg-gruensee": {
+      "highPoint": 2192,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Tourismusverein Kiens, Sentiero delle marmotte (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/810055064",
+          "accessedAt": "2026-12-03"
+        }
+      }
+    },
+    "kiens-st-sigmund-issinger-weiher": {
+      "highPoint": 911,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverein Kiens, Escursione da San Sigismondo a Issengo (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/812236346",
+          "accessedAt": "2026-12-03"
+        }
+      }
+    },
     "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
       "highPoint": 1052,
       "recommended": {
@@ -8304,6 +8364,24 @@
         ],
         "likelihood": "occasional",
         "highPoint": 362
+      }
+    },
+    "san-martin-vi-goma": {
+      "highPoint": 2058,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "San Vigilio Dolomites, Escursione estiva: Vì - Open Air Museum - Göma (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/16570312",
+          "accessedAt": "2026-12-03"
+        }
       }
     },
     "santa-maddalena": {

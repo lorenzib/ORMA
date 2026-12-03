@@ -539,9 +539,11 @@ async function main(options = {}) {
   // folds or runs over itself is refused here; whether its shape matches what
   // the page calls it is checked once the audit says (board-walk-bar.test.js).
   // A side trip or a stretch the board's own line walks twice (#1326) is
-  // declared by the caller, as the audit record will declare it.
+  // declared by the caller, as the audit record will declare it; so is a
+  // board's own out-and-back (routeShape 'out-and-back'), whose tip is then
+  // the turn and not a fold.
   const shape = require('./board-walk-bar').lineShape(drawn.line, {
-    declared: args.thereAndBack ? 'out-and-back' : 'any',
+    declared: args.thereAndBack ? 'out-and-back' : (options.declared || 'any'),
     sideTrips: options.sideTrips || [],
     walkedTwice: options.walkedTwice || [],
   });

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T01:50:07.378Z",
+  "generatedAt": "2026-12-03T16:25:39.668Z",
   "regions": {
     "dolomites": {
-      "trailCount": 416,
-      "trails": "data/regions/dolomites-trails.js?v=4d96de578d13",
+      "trailCount": 420,
+      "trails": "data/regions/dolomites-trails.js?v=f51ddd83240b",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -421,6 +421,10 @@
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
         "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
+        "kiens-st-sigmund-issinger-weiher": "data/trail-details/kiens-st-sigmund-issinger-weiher.js?v=78091591182a",
+        "kiens-hofern-rundweg": "data/trail-details/kiens-hofern-rundweg.js?v=97af2c4b2d1e",
+        "san-martin-vi-goma": "data/trail-details/san-martin-vi-goma.js?v=2bf2c297bb6e",
+        "kiens-murmeltierweg-gruensee": "data/trail-details/kiens-murmeltierweg-gruensee.js?v=20f79c257d5e",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1254,6 +1258,10 @@
     "pregasina-punta-larici": "dolomites",
     "malga-bissina-val-di-fumo": "dolomites",
     "mezzolombardo-giro-dei-ponti": "dolomites",
+    "kiens-st-sigmund-issinger-weiher": "dolomites",
+    "kiens-hofern-rundweg": "dolomites",
+    "san-martin-vi-goma": "dolomites",
+    "kiens-murmeltierweg-gruensee": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2290,6 +2298,10 @@
     "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
     "thun-sigriswil-panoramabruecke-gumischlucht": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
     "pfyn-finges-huegelweg": "bois-de-finges-hills-loop-sierre",
+    "kiens-st-sigmund-issinger-weiher": "st-sigmund-kiens-issinger-weiher-and-back",
+    "kiens-hofern-rundweg": "hofern-circular-walk-kiens",
+    "san-martin-vi-goma": "vi-open-air-museum-goma-pass-and-back",
+    "kiens-murmeltierweg-gruensee": "marmot-trail-gruensee-hofern",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3017,6 +3029,10 @@
     "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
     "sigriswil-suspension-bridge-and-gummi-gorge-loop": "thun-sigriswil-panoramabruecke-gumischlucht",
     "bois-de-finges-hills-loop-sierre": "pfyn-finges-huegelweg",
+    "st-sigmund-kiens-issinger-weiher-and-back": "kiens-st-sigmund-issinger-weiher",
+    "hofern-circular-walk-kiens": "kiens-hofern-rundweg",
+    "vi-open-air-museum-goma-pass-and-back": "san-martin-vi-goma",
+    "marmot-trail-gruensee-hofern": "kiens-murmeltierweg-gruensee",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

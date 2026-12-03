@@ -1086,6 +1086,21 @@
       "noSunShare": 0,
       "points": 17
     },
+    "kiens-hofern-rundweg": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "kiens-murmeltierweg-gruensee": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "kiens-st-sigmund-issinger-weiher": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
       "hours": 4.1,
       "noSunShare": 0.1,
@@ -2645,6 +2660,11 @@
       "hours": 5.9,
       "noSunShare": 0,
       "points": 8
+    },
+    "san-martin-vi-goma": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
     },
     "santa-maddalena": {
       "hours": 4.5,

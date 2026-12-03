@@ -2998,6 +2998,26 @@
       "name": "Hills of the Bois de Finges",
       "slug": "bois-de-finges-hills-loop-sierre",
       "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
+    "kiens-st-sigmund-issinger-weiher": {
+      "name": "From St. Sigmund to the Issinger Weiher",
+      "slug": "st-sigmund-kiens-issinger-weiher-and-back",
+      "gloss": "a walk from the Gothic church of St. Sigmund over the meadows and farms of the Pustertal’s sunny side to Kiens, then up the shady Grünbach past the Bergila herb garden to the Issinger Weiher, a little bathing lake in the woods, and back the same way"
+    },
+    "kiens-hofern-rundweg": {
+      "name": "Circular walk at Hofern",
+      "slug": "hofern-circular-walk-kiens",
+      "gloss": "a loop on the sunny terrace of Hofern above Kiens, past the little church of St. Martin, a viewpoint above the Brandholzer farm and the columnar spruce near Mühlen, and back through meadows and woods"
+    },
+    "kiens-murmeltierweg-gruensee": {
+      "name": "Marmot trail to the Grünsee",
+      "slug": "marmot-trail-gruensee-hofern",
+      "gloss": "a family trail from the Gelenke car park above Hofern up the alpine pastures of the Pfunderer mountains, past the Moarhof Alm, to the little Grünsee at 2,257 m, with panels on the marmots that whistle around it, and back the same way"
+    },
+    "san-martin-vi-goma": {
+      "name": "From Vì to the Göma pass",
+      "slug": "vi-open-air-museum-goma-pass-and-back",
+      "gloss": "a summer walk from the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows, past an open-air exhibition by a local artist, to the Göma pass under the Sas de Pütia, and back the same way"
     }
   }
 }
