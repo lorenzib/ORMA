@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campiglio-bissina-passo-campo",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.8,
+    "ascentM": 510,
+    "highestPointM": 2251,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 19
+  },
+  "trailhead": {
+    "lat": 46.050975,
+    "lng": 10.510898,
+    "label": "The car park at the Malga Bissina dam (Pozza Cava, 1,800 m), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The last stretch to Passo Campo follows painted marks on bare rock: watch your dog’s footing there, and turn back at the lake if it struggles.",
+    "The top is at 2,301 m: snow can lie on the pass until early summer and come back in October; check conditions before you go.",
+    "The path is mostly open above the trees: bring water, and shade for your dog on hot days.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Malga Bissina dam to Passo Campo by the Lago di Campo": "Dalla diga di Malga Bissina al Passo Campo per il Lago di Campo",
+    "The car park at the Malga Bissina dam (Pozza Cava, 1,800 m), the published start": "Il parcheggio alla diga di Malga Bissina (Pozza Cava, 1.800 m), la partenza indicata",
+    "The last stretch to Passo Campo follows painted marks on bare rock: watch your dog’s footing there, and turn back at the lake if it struggles.": "L’ultimo tratto fino al Passo Campo segue i segnavia dipinti sulla roccia nuda: lì fai attenzione a dove mette le zampe il cane, e torna indietro dal lago se fa fatica.",
+    "The top is at 2,301 m: snow can lie on the pass until early summer and come back in October; check conditions before you go.": "La cima è a 2.301 m: la neve può restare sul passo fino a inizio estate e tornare in ottobre; informati sulle condizioni prima di partire.",
+    "The path is mostly open above the trees: bring water, and shade for your dog on hot days.": "Il sentiero è per lo più scoperto sopra il bosco: porta acqua, e ombra per il cane nelle giornate calde."
+  }
+}

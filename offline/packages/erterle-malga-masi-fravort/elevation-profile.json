@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "erterle-malga-masi-fravort",
+  "distanceKm": 6.6,
+  "ascentM": 580,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1447
+    },
+    {
+      "km": 0.5,
+      "elev": 1485
+    },
+    {
+      "km": 1,
+      "elev": 1594
+    },
+    {
+      "km": 1.5,
+      "elev": 1705
+    },
+    {
+      "km": 2,
+      "elev": 1826
+    },
+    {
+      "km": 2.5,
+      "elev": 1862
+    },
+    {
+      "km": 3,
+      "elev": 1981
+    },
+    {
+      "km": 3.5,
+      "elev": 1968
+    },
+    {
+      "km": 4,
+      "elev": 1902
+    },
+    {
+      "km": 4.5,
+      "elev": 1831
+    },
+    {
+      "km": 5,
+      "elev": 1734
+    },
+    {
+      "km": 5.5,
+      "elev": 1626
+    },
+    {
+      "km": 6,
+      "elev": 1498
+    },
+    {
+      "km": 6.5,
+      "elev": 1427
+    },
+    {
+      "km": 6.6,
+      "elev": 1447
+    }
+  ]
+}
