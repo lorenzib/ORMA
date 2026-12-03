@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T00:34:36.574Z",
+  "generatedAt": "2026-12-03T14:07:36.582Z",
   "regions": {
     "dolomites": {
       "trailCount": 418,
-      "trails": "data/regions/dolomites-trails.js?v=d9e13e0463ca",
+      "trails": "data/regions/dolomites-trails.js?v=e3e768e79feb",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -421,7 +421,7 @@
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
         "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
-        "campiglio-val-d-algone-malga-movlina": "data/trail-details/campiglio-val-d-algone-malga-movlina.js?v=a800bc23e84c",
+        "campiglio-val-d-algone-malga-movlina": "data/trail-details/campiglio-val-d-algone-malga-movlina.js?v=97b8797e9873",
         "campiglio-bissina-passo-campo": "data/trail-details/campiglio-bissina-passo-campo.js?v=96c9fb31a352",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },

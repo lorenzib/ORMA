@@ -86491,7 +86491,7 @@
       // Hand audit: 3 December 2026, verified on arrival (APT Madonna di Campiglio batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 12)).
       // Madonna di Campiglio APT on Outdooractive: “Val d'Algone - La Via delle Valli”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
-      // There and back the same way: the board’s line goes from Malga Nambi to Malga Movlina and back, and its 5.9 km already includes the return (up 457 m, down 457 m; no doubling). Park: Parco Naturale Adamello Brenta over the whole line (OSM park boundary, 179 of 179 line points), Art. 28 c.6 c: dogs always on a lead anywhere in the park. Commune: Comano Terme (Malga Movlina); no commune dog regulation found online, and the park’s lead rule covers the walk. Natura 2000 not checked (EEA down 2–3 Dec 2026); the park’s lead rule already applies everywhere. Roads: 850 m of the Strada della Val Algone (unclassified, 15%), no tertiary or bigger road; the rest forest track (890 m) and path. OSM sac_scale: about 4 km of the 5.8 km mountain_hiking (T2): caution line. Top 1,804 m and the page says May to September: not a winter walk. Photo: the track to Malga Movlina, Commons, 1 m from the line.
+      // There and back the same way: the board’s line goes from Malga Nambi to Malga Movlina and back, and its 5.9 km already includes the return (up 457 m, down 457 m; no doubling). Park: Parco Naturale Adamello Brenta over the whole line (OSM park boundary, 179 of 179 line points), Art. 28 c.6 c: dogs always on a lead anywhere in the park. Commune: Comano Terme (Malga Movlina); no commune dog regulation found online, and the park’s lead rule covers the walk. Natura 2000 not checked (EEA down 2–3 Dec 2026); the park’s lead rule already applies everywhere. Roads: 850 m of the Strada della Val Algone (unclassified, 15%), no tertiary or bigger road; the rest forest track (890 m) and path. Shade 53% on OSM woods (full forest relations, clearings excluded). OSM sac_scale: about 4 km of the 5.8 km mountain_hiking (T2): caution line. Top 1,804 m and the page says May to September: not a winter walk. Photo: the track to Malga Movlina, Commons, 1 m from the line.
       // The stored line follows the board’s own line, 99% and 98%.
       area: "Val d’Algone – Malga Nambi – Malga Movlina (Giudicarie, Adamello Brenta park)",
       distance: 5.9,
@@ -86536,7 +86536,7 @@
         ],
         date: '2026-12-03'
       },
-      shadeCoverage: 34,
+      shadeCoverage: 53,
       heatRisk: 'moderate',
       exposure: false,
       surfaceHazards: ["About 4 km of the path is graded T2 (mountain path): wear proper shoes and take the steeper stretches slowly with your dog","Cattle graze around Malga Movlina in summer: keep your dog on a short lead near the herd and away from calves"],

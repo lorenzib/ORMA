@@ -49,7 +49,7 @@ const walks = [
     distance: 5.9,
     elevation: 457,
     hours: '2.5',
-    comment: 'There and back the same way: the board’s line goes from Malga Nambi to Malga Movlina and back, and its 5.9 km already includes the return (up 457 m, down 457 m; no doubling). Park: Parco Naturale Adamello Brenta over the whole line (OSM park boundary, 179 of 179 line points), Art. 28 c.6 c: dogs always on a lead anywhere in the park. Commune: Comano Terme (Malga Movlina); no commune dog regulation found online, and the park’s lead rule covers the walk. Natura 2000 not checked (EEA down 2–3 Dec 2026); the park’s lead rule already applies everywhere. Roads: 850 m of the Strada della Val Algone (unclassified, 15%), no tertiary or bigger road; the rest forest track (890 m) and path. OSM sac_scale: about 4 km of the 5.8 km mountain_hiking (T2): caution line. Top 1,804 m and the page says May to September: not a winter walk. Photo: the track to Malga Movlina, Commons, 1 m from the line.',
+    comment: 'There and back the same way: the board’s line goes from Malga Nambi to Malga Movlina and back, and its 5.9 km already includes the return (up 457 m, down 457 m; no doubling). Park: Parco Naturale Adamello Brenta over the whole line (OSM park boundary, 179 of 179 line points), Art. 28 c.6 c: dogs always on a lead anywhere in the park. Commune: Comano Terme (Malga Movlina); no commune dog regulation found online, and the park’s lead rule covers the walk. Natura 2000 not checked (EEA down 2–3 Dec 2026); the park’s lead rule already applies everywhere. Roads: 850 m of the Strada della Val Algone (unclassified, 15%), no tertiary or bigger road; the rest forest track (890 m) and path. Shade 53% on OSM woods (full forest relations, clearings excluded). OSM sac_scale: about 4 km of the 5.8 km mountain_hiking (T2): caution line. Top 1,804 m and the page says May to September: not a winter walk. Photo: the track to Malga Movlina, Commons, 1 m from the line.',
     startLabel: 'Malga Nambi in the Val d’Algone, the published start',
     guidance: {
       mode: 'landmarks',
@@ -69,7 +69,7 @@ const walks = [
       credit: 'The track across the meadows to Malga Movlina, at the top of the walk',
       alt: 'A gravel track runs across a green meadow full of yellow flowers towards the long low buildings of a mountain farm, with dark spruce woods and cloudy mountains behind',
     },
-    shade: 34,
+    shade: 53,
     heat: 'moderate',
     hazards: [
       'About 4 km of the path is graded T2 (mountain path): wear proper shoes and take the steeper stretches slowly with your dog',

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "campiglio-val-d-algone-malga-movlina",
   "name": "Val d’Algone: from Malga Nambi to Malga Movlina",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T00:33:52.515Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T14:07:34.364Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 390126,
@@ -233,7 +233,7 @@
       "label": "Val d’Algone: from Malga Nambi to Malga Movlina safety information",
       "url": "safety.json",
       "bytes": 2317,
-      "sha256": "0af166a2c7236b3a971aa1e6f3604c7b18e8030f7be0db9d36ad9ccb0e8ea0bc"
+      "sha256": "37b20774ca911e47e0f1c7fc6f12bc2c99f2b4aee7e4e6ee27e0d534521e9563"
     }
   ]
 }
