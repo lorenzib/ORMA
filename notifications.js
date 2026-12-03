@@ -8,7 +8,8 @@
     return vars ? String(text).replace(/\{(\w+)\}/g, function(m, k){ return (k in vars ? vars[k] : m); }) : text;
   }
 
-  // Renders the derived feed (notifications-feed.js). Opening this page marks
+  // Renders the derived feed (notifications-feed.js) into the account page's
+  // Notifications section. Opening that section marks
   // every currently displayed item read: the items remain in the history but
   // no longer count on the bell, including after refresh. Read state also
   // syncs through the account (Firestore notifSeen) so another device does not
@@ -44,6 +45,15 @@
     return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
   }
 
+  // The list lives in a section of the account page: it only counts as
+  // opened, and its items as read, while that section is on screen.
+  function inboxOnScreen(){
+    var inbox = document.getElementById('notifInbox');
+    if(!inbox) return true;
+    for(var el = inbox; el; el = el.parentElement){ if(el.hidden) return false; }
+    return true;
+  }
+
   function rowHtml(item, unread){
     var cls = 'notification-row' + (item.alert ? ' notification-row--alert' : '') + (unread ? ' notification-row--unread' : '');
     return '<a class="' + cls + '" href="' + esc(item.href) + '" data-notif-id="' + esc(item.id) + '">' +
@@ -61,10 +71,13 @@
     // as history without allowing a refresh to recreate the badge.
     var seen = seenIds();
     var changed = false;
+    var onScreen = inboxOnScreen();
     idList(LEGACY_GLANCED_KEY).forEach(function(id){
       if(seen.indexOf(id) === -1){ seen.push(id); changed = true; }
     });
-    feed.forEach(function(item){
+    // New since the last look: these keep their dot for this visit.
+    var fresh = window.DoloPawsNotifFeed.unreadIds(feed, seen);
+    if(onScreen) feed.forEach(function(item){
       if(seen.indexOf(item.id) === -1){ seen.push(item.id); changed = true; }
     });
     var migrated = window.DoloPawsNotifFeed.migrateReadIds(feed, seen);
@@ -76,9 +89,9 @@
     // Reassert the complete list whenever the centre opens. This repairs an
     // earlier failed Firestore write even when local storage already says the
     // item is read.
-    pushSeen(seen);
+    if(onScreen) pushSeen(seen);
     try { localStorage.removeItem(LEGACY_GLANCED_KEY); } catch(e){}
-    setUnreadCache(0);
+    setUnreadCache(onScreen ? 0 : fresh.length);
 
     var groups = { today: [], earlier: [] };
     feed.forEach(function(item){ (groups[item.group] || groups.earlier).push(item); });
@@ -90,7 +103,7 @@
       var items = groups[key];
       wrap.hidden = kicker.hidden = items.length === 0;
       wrap.innerHTML = items.map(function(item){
-        return rowHtml(item, seen.indexOf(item.id) === -1);
+        return rowHtml(item, !dotsCleared && fresh.indexOf(item.id) !== -1);
       }).join('');
     });
 
@@ -99,7 +112,7 @@
 
     if(window.DoloPawsIcons) window.DoloPawsIcons.hydrate(document);
 
-    var unread = window.DoloPawsNotifFeed.unreadIds(feed, seen);
+    var unread = dotsCleared ? [] : fresh;
 
     var markBtn = document.getElementById('markRead');
     if(markBtn){
@@ -119,6 +132,7 @@
   }
 
   var currentFeed = [];
+  var dotsCleared = false;
 
   var booted = false;
 
@@ -173,6 +187,7 @@
       currentFeed.forEach(function(item){ if(list.indexOf(item.id) === -1) list.push(item.id); });
       saveSeen(list);
       pushSeen(list);
+      dotsCleared = true;
       render(currentFeed);
     });
   }
@@ -181,6 +196,13 @@
   // can never mask the per-item state.
   try { localStorage.removeItem('dolopaws-notifications-read'); } catch(e){}
   try { localStorage.removeItem('dolopaws-notif-profile-event'); } catch(e){}
+
+  // Opening the Notifications section is what reads the list.
+  window.addEventListener('orma-account-section', function(event){
+    if(booted && event.detail && event.detail.section === 'notifications') render(currentFeed);
+  });
+  // A switch under the list changes what it shows.
+  window.addEventListener('orma-notification-prefs-changed', function(){ if(booted) init(); });
 
   if(window.DoloPawsAuth) init();
   else window.addEventListener('dolopaws-auth-ready', init, { once: true });

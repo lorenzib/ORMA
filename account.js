@@ -1,5 +1,6 @@
 /**
- * account.js, tabbed edit-profile screen (Dog / Human / Vet / Settings).
+ * account.js, the account area: one page, a side menu (account-area.js),
+ * and the dog, contact, login and delete flows behind its sections.
  *
  * The whole dog profile lives in one Firestore object (users/{uid} → dog),
  * loaded once into `state` and written back on Save. New design fields
@@ -26,7 +27,8 @@
   const requestedNext = new URLSearchParams(window.location.search).get('next');
   const accountParams = new URLSearchParams(window.location.search);
   const addMode = accountParams.get('mode') === 'add';
-  const requestedDogId = accountParams.get('dog');
+  const requestedDogId = accountParams.get('dog');   // open this dog and score trails for it
+  const viewDogId = accountParams.get('view');        // open this dog's profile only
   function safeReturnTarget(value){
     if(value === '/') return '/';
     if(!value || /^(?:[a-z]+:|\/\/|\/)/i.test(value)) return '';
@@ -96,7 +98,8 @@
   // form shows.
   let base = {};
   let dogProfiles = [];
-  let activeDogId = null;
+  let activeDogId = null;   // the dog on screen
+  let scoredDogId = null;   // the dog trails are scored for
   let profileLoadDegraded = false;
   let designValues = null;
   let saveInFlight = false;
@@ -115,140 +118,113 @@
     return 'account.html' + (query ? '?' + query : '');
   }
 
+  function isPhoto(value){ return typeof value === 'string' && value.startsWith('data:image/'); }
+
+  // The dogs in the side menu. Opening a dog shows its profile; it does not
+  // change which dog trails are scored for (that is the button on the profile).
   function renderDogSwitcher(){
     const list = $('profileDogList');
     if(!list) return;
     list.innerHTML = '';
     dogProfiles.forEach(dog => {
+      const shown = !addMode && dog.id === activeDogId;
       const button = document.createElement('button');
       button.type = 'button';
-      button.className = 'profile-dogchoice' + (!addMode && dog.id === activeDogId ? ' on' : '');
-      button.setAttribute('aria-pressed', String(!addMode && dog.id === activeDogId));
+      button.className = 'aa-item';
+      button.dataset.acctDog = dog.id;
+      button.setAttribute('aria-current', String(shown && currentSection() === 'dog'));
       const avatar = document.createElement('span');
-      avatar.className = 'profile-dogchoice__avatar';
-      if(typeof dog.photo === 'string' && dog.photo.startsWith('data:image/')) avatar.style.backgroundImage = `url(${dog.photo})`;
+      avatar.className = 'aa-avatar';
+      if(isPhoto(dog.photo)) avatar.style.backgroundImage = `url(${dog.photo})`;
       else avatar.textContent = (dog.name || 'D').charAt(0).toUpperCase();
       const name = document.createElement('span');
+      name.className = 'aa-item__name';
       name.textContent = dog.name || tKey('account.yourDog', 'Your dog');
       button.append(avatar, name);
-      button.addEventListener('click', async () => {
-        if(!window.DoloPawsAuth || dog.id === activeDogId && !addMode) return;
-        button.disabled = true;
-        const ok = await window.DoloPawsAuth.selectDogProfile(dog.id);
-        if(ok) window.location.assign(accountHref({ dog:dog.id }));
-        else button.disabled = false;
+      if(dog.id === scoredDogId && dogProfiles.length > 1){
+        const scored = document.createElement('small');
+        scored.textContent = tx('Scored');
+        scored.title = tx('Trails are scored for {name}', { name:dog.name || tKey('account.yourDog', 'Your dog') });
+        button.appendChild(scored);
+      }
+      button.addEventListener('click', () => {
+        if(shown){ goSection('dog'); return; }
+        window.location.assign(accountHref({ view:dog.id }));
       });
       list.appendChild(button);
     });
     if(addMode){
-      const adding = document.createElement('span');
-      adding.className = 'profile-dogchoice on';
+      const adding = document.createElement('button');
+      adding.type = 'button';
+      adding.className = 'aa-item';
+      adding.setAttribute('aria-current', String(currentSection() === 'dog'));
       adding.textContent = tKey('account.newDog', 'New dog');
+      adding.addEventListener('click', () => goSection('dog'));
       list.appendChild(adding);
     }
     const add = $('profileAddDog');
     if(add){
       add.disabled = profileLoadDegraded || addMode || dogProfiles.length >= 5;
-      add.textContent = dogProfiles.length >= 5
+      const label = $('profileAddDogLabel') || add;
+      label.textContent = dogProfiles.length >= 5
         ? tKey('account.maximumDogs', 'Maximum 5 dogs')
         : addMode
           ? tKey('account.addingDog', 'Adding a new dog')
-          : tKey('account.addDog', '+ Add another dog');
+          : tKey('acct.addDog', 'Add a dog');
       add.onclick = () => window.location.assign(accountHref({ mode:'add' }));
     }
     const canRemoveDog = !addMode && dogProfiles.length > 1;
     const removeBlock = $('removeDogBlock');
-    const profileRemove = $('profileRemoveDog');
     if(removeBlock) removeBlock.hidden = !canRemoveDog;
-    if(profileRemove) profileRemove.hidden = !canRemoveDog;
+    renderScoredDog();
   }
 
-  // ---------- Tabs ----------
-  const railBtns = Array.from(document.querySelectorAll('.railbtn'));
-  function pickTab(id){
-    railBtns.forEach(b => {
-      const selected = b.dataset.tab === id;
-      b.setAttribute('aria-selected', String(selected));
-      b.tabIndex = selected ? 0 : -1;
-    });
-    ['dog','human','health','public','account'].forEach(t => { $('tab-' + t).hidden = t !== id; });
-    syncSettingsToc(id === 'account');
+  // "Trails are scored for Teo", or the button that makes this dog the one.
+  function renderScoredDog(){
+    const pill = $('acctScoredPill');
+    const button = $('acctScoreDog');
+    if(!pill || !button) return;
+    const dog = dogProfiles.find(item => item.id === activeDogId);
+    const name = (dog && dog.name) || tKey('account.yourDog', 'Your dog');
+    const isScored = !addMode && !!dog && dog.id === scoredDogId;
+    pill.hidden = !isScored;
+    pill.textContent = tx('Trails are scored for {name}', { name });
+    button.hidden = addMode || !dog || isScored;
+    button.textContent = tx('Score trails for {name}', { name });
   }
-  railBtns.forEach((b, index) => {
-    b.addEventListener('click', () => pickTab(b.dataset.tab));
-    b.addEventListener('keydown', event => {
-      if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(event.key)) return;
-      event.preventDefault();
-      let next = index;
-      if(event.key === 'Home') next = 0;
-      else if(event.key === 'End') next = railBtns.length - 1;
-      else if(event.key === 'ArrowLeft' || event.key === 'ArrowUp') next = (index - 1 + railBtns.length) % railBtns.length;
-      else next = (index + 1) % railBtns.length;
-      pickTab(railBtns[next].dataset.tab);
-      railBtns[next].focus();
+
+  // ---------- Sections (account-area.js owns the menu) ----------
+  function currentSection(){
+    return window.ORMAAccountArea ? window.ORMAAccountArea.current() : 'dog';
+  }
+  function goSection(id){
+    if(window.ORMAAccountArea) window.ORMAAccountArea.go(id);
+  }
+  window.addEventListener('orma-account-section', () => {
+    document.querySelectorAll('#profileDogList .aa-item').forEach(button => {
+      const shown = addMode ? !button.dataset.acctDog : button.dataset.acctDog === activeDogId;
+      button.setAttribute('aria-current', String(shown && currentSection() === 'dog'));
     });
   });
-
-  // ---------- Settings table of contents ----------
-  // Desktop: sticky sub-links in the rail that scroll-jump to a subsection
-  // and highlight the one in view. Phones: a "Jump to" dropdown at the top
-  // of the panel instead (the pill row read badly at that width).
-  const settingsToc = document.getElementById('settingsToc');
-  const tocLinks = settingsToc ? Array.from(settingsToc.querySelectorAll('a[data-sec]')) : [];
-  const acctJump = document.getElementById('acctJump');
-  const acctJumpBtn = document.getElementById('acctJumpBtn');
-  const acctJumpMenu = document.getElementById('acctJumpMenu');
-  const acctJumpLabel = document.getElementById('acctJumpLabel');
-
-  function setActiveSec(id){
-    tocLinks.forEach(a => a.classList.toggle('on', a.dataset.sec === id));
-    if(acctJumpMenu){
-      Array.from(acctJumpMenu.children).forEach(b => b.classList.toggle('on', b.dataset.sec === id));
+  const scoreDogButton = $('acctScoreDog');
+  if(scoreDogButton) scoreDogButton.addEventListener('click', async () => {
+    if(!window.DoloPawsAuth || !activeDogId) return;
+    const status = $('acctScoreStatus');
+    const dog = dogProfiles.find(item => item.id === activeDogId);
+    const name = (dog && dog.name) || tKey('account.yourDog', 'Your dog');
+    scoreDogButton.disabled = true;
+    let ok = false;
+    try { ok = await window.DoloPawsAuth.selectDogProfile(activeDogId); } catch(error){}
+    scoreDogButton.disabled = false;
+    if(ok){ scoredDogId = activeDogId; renderDogSwitcher(); }
+    if(status){
+      status.hidden = false;
+      status.style.color = ok ? '#2C5C34' : '#9C3A25';
+      status.textContent = ok
+        ? tx('{name} is now selected. Trail matches will use this profile.', { name })
+        : tx('Couldn\'t switch dogs just now, try again.');
     }
-    const link = tocLinks.find(a => a.dataset.sec === id);
-    if(acctJumpLabel && link) acctJumpLabel.textContent = link.textContent;
-  }
-  function jumpToSec(id){
-    const el = document.getElementById(id);
-    if(!el) return;
-    el.scrollIntoView({ behavior:'smooth', block:'start' });
-    setActiveSec(id);
-    setJumpOpen(false);
-  }
-  function setJumpOpen(open){
-    if(!acctJumpMenu) return;
-    acctJumpMenu.hidden = !open;
-    if(acctJumpBtn) acctJumpBtn.setAttribute('aria-expanded', String(open));
-  }
-  function syncSettingsToc(on){
-    if(settingsToc) settingsToc.hidden = !on;
-    if(acctJump) acctJump.hidden = !on;
-    if(!on) setJumpOpen(false);
-  }
-  tocLinks.forEach(a => a.addEventListener('click', e => { e.preventDefault(); jumpToSec(a.dataset.sec); }));
-  if(acctJumpMenu){
-    tocLinks.forEach(a => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.dataset.sec = a.dataset.sec;
-      b.textContent = a.textContent;
-      b.addEventListener('click', () => jumpToSec(a.dataset.sec));
-      acctJumpMenu.appendChild(b);
-    });
-  }
-  if(acctJumpBtn) acctJumpBtn.addEventListener('click', e => { e.stopPropagation(); setJumpOpen(acctJumpMenu.hidden); });
-  document.addEventListener('click', e => { if(acctJump && !acctJump.contains(e.target)) setJumpOpen(false); });
-  // Highlight the section currently in view while the Settings tab is open.
-  window.addEventListener('scroll', () => {
-    const tab = document.getElementById('tab-account');
-    if(!tab || tab.hidden || !tocLinks.length) return;
-    let current = tocLinks[0].dataset.sec;
-    tocLinks.forEach(a => {
-      const el = document.getElementById(a.dataset.sec);
-      if(el && el.getBoundingClientRect().top <= 220) current = a.dataset.sec;
-    });
-    setActiveSec(current);
-  }, { passive:true });
+  });
 
   // ---------- Simple two-way field bindings ----------
   const FIELD_BINDINGS = [
@@ -262,81 +238,6 @@
     $(id).addEventListener('input', e => { state[key] = e.target.value; renderDerived(); });
   });
   $('dogDob').max = new Date().toISOString().slice(0, 10);
-
-  // ---------- Option groups ----------
-  const SIZES = [
-    ['Small','account.size.small','account.size.under10','Under 10 kg'],
-    ['Medium','account.size.medium','account.size.10to25','10–25 kg'],
-    ['Large','account.size.large','account.size.25to40','25–40 kg'],
-    ['Extra large','account.size.extraLarge','account.size.over40','Over 40 kg'],
-  ];
-  const NEUTER = [
-    ['Neutered','account.neuter.yes'], ['Not neutered','account.neuter.no'], ['Unknown','account.unknown'],
-  ];
-  const COATS = [
-    ['Short','account.coat.short'], ['Medium','account.coat.medium'], ['Long','account.coat.long'],
-    ['Double','account.coat.double'], ['Curly','account.coat.curly'], ['Hairless','account.coat.hairless'],
-  ];
-  const SENS = [
-    { id:'heat', icon:'heat', labelKey:'account.sensitivity.heat', label:'Heat-sensitive', subKey:'account.sensitivity.heatSub', sub:'Struggles in warm weather' },
-    { id:'paws', icon:'paws', labelKey:'account.sensitivity.paws', label:'Sensitive paws', subKey:'account.sensitivity.pawsSub', sub:'Avoid rocky or hot ground' },
-    { id:'reactive', icon:'lead', labelKey:'account.sensitivity.reactive', label:'Reactive to dogs', subKey:'account.sensitivity.reactiveSub', sub:'Prefers quieter trails' },
-    { id:'joints', icon:'first-aid', labelKey:'account.sensitivity.joints', label:'Senior / joints', subKey:'account.sensitivity.jointsSub', sub:'Gentler climbs and distance' },
-    { id:'water', icon:'water', labelKey:'account.sensitivity.water', label:'Loves water', subKey:'account.sensitivity.waterSub', sub:'Prioritize lakes & streams' },
-  ];
-
-  function renderOptions(){
-    $('sizeGrid').innerHTML = '';
-    SIZES.forEach(([value, labelKey, subKey, sub]) => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'optbtn' + (state.size === value ? ' on' : '');
-      b.innerHTML = '<div class="t"></div><div class="s"></div>';
-      b.querySelector('.t').textContent = tKey(labelKey, value);
-      b.querySelector('.s').textContent = tKey(subKey, sub);
-      b.addEventListener('click', () => { state.size = value; renderOptions(); });
-      $('sizeGrid').appendChild(b);
-    });
-    $('neuterRow').innerHTML = '';
-    NEUTER.forEach(([value, labelKey]) => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'segbtn' + (state.neuter === value ? ' on' : '');
-      b.textContent = tKey(labelKey, value);
-      b.addEventListener('click', () => { state.neuter = value; renderOptions(); });
-      $('neuterRow').appendChild(b);
-    });
-    $('coatRow').innerHTML = '';
-    COATS.forEach(([value, labelKey]) => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'chipbtn' + (state.coat === value ? ' on' : '');
-      b.textContent = tKey(labelKey, value);
-      b.addEventListener('click', () => { state.coat = value; renderOptions(); });
-      $('coatRow').appendChild(b);
-    });
-    $('sensGrid').innerHTML = '';
-    SENS.forEach(o => {
-      const on = state.sens.includes(o.id);
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'sensbtn' + (on ? ' on' : '');
-      b.setAttribute('aria-pressed', String(on));
-      b.innerHTML = '<span class="ico"></span><div style="flex:1;"><div style="font-size:13px;font-weight:800;color:var(--ink);" class="t"></div><div style="font-size:11px;color:#8A9689;margin-top:1px;" class="s"></div></div><span class="chk"></span>';
-      b.querySelector('.ico').innerHTML = window.ORMAIcons ? window.ORMAIcons.print(o.icon) : '';
-      b.querySelector('.t').textContent = tKey(o.labelKey, o.label);
-      b.querySelector('.s').textContent = tKey(o.subKey, o.sub);
-      b.querySelector('.chk').textContent = on ? '✓' : '';
-      b.addEventListener('click', () => {
-        state.sens = on ? state.sens.filter(x => x !== o.id) : state.sens.concat(o.id);
-        renderOptions();
-      });
-      $('sensGrid').appendChild(b);
-    });
-  }
-
-  // ---------- Weight slider ----------
-  $('dogWeight').addEventListener('input', e => { state.weight = +e.target.value; renderDerived(); });
 
   // ---------- Breed autocomplete ----------
   const breedInput = $('dogBreed');
@@ -386,7 +287,7 @@
 
   function renderDerived(){
     const nm = state.name.trim();
-    const displayName = nm || tKey('account.yourDog', 'Your dog');
+    const displayName = nm || (addMode ? tKey('account.newDog', 'New dog') : tKey('account.yourDog', 'Your dog'));
     $('dogDisplayName').textContent = displayName;
     const dogReference = nm || tKey('account.thisDog', 'this dog');
     const removeDogBtn = $('removeDogBtn');
@@ -401,7 +302,8 @@
     $('ageHint').textContent = m == null ? tKey('account.age.addBirthday', 'Add a birthday to estimate age')
       : m < 12 ? tKey(m === 1 ? 'account.age.oneMonth' : 'account.age.months', m === 1 ? '1 month old' : '{count} months old', { count:m })
       : tKey(years === 1 ? 'account.age.oneYear' : 'account.age.years', years === 1 ? '1 year old' : '{count} years old', { count:years });
-    $('weightLabel').textContent = state.weight + ' kg';
+    const dogSub = $('acctDogSub');
+    if(dogSub) dogSub.textContent = joinBits([state.breed.trim(), m == null ? '' : $('ageHint').textContent], '');
 
     // Photo circle + card avatar: photo wins, else the name's initial.
     const initial = (nm || 'D').charAt(0).toUpperCase();
@@ -606,6 +508,15 @@
     return '55plus';
   }
 
+  const WEIGHT_BAND_MID = { 'u5':4, '5-10':7.5, '10-15':12.5, '15-20':17.5, '20-30':25, '30-40':35, '40-55':47.5, '55plus':60 };
+  // The form asks for a weight band. An exact weight saved earlier is kept
+  // while it still sits in the chosen band; otherwise the band's middle.
+  function savedWeightKg(){
+    const band = designValues && designValues.weightBand;
+    if(!band || weightBandFromKg(state.weight) === band) return state.weight;
+    return WEIGHT_BAND_MID[band] != null ? WEIGHT_BAND_MID[band] : state.weight;
+  }
+
   function buildProfile(){
     const m = ageMonthsFrom(state.dob);
     // Scoring reads `conditions`; the design's sensitivities cover heat and
@@ -624,9 +535,9 @@
       fitness: designValues && designValues.fitness || base.fitness || 'moderate',
       dob: state.dob || null,
       ageBand: state.dob ? null : (designValues && designValues.ageBand || base.ageBand || null),
-      weight: state.weight,
+      weight: savedWeightKg(),
       weightBand: designValues && designValues.weightBand || weightBandFromKg(state.weight),
-      size: state.size,
+      size: sizeFromKg(savedWeightKg()),
       neuter: state.neuter,
       coat: state.coat,
       sens: state.sens,
@@ -653,8 +564,8 @@
       const label = btn.textContent; // "Save changes", or "Save" on the phone app bar
       saveInFlight = true;
       document.querySelectorAll('.saveBtn').forEach(button => { button.disabled = true; });
-      const profileSave = $('profileSave');
-      if(profileSave) profileSave.disabled = true;
+      const profileSaves = document.querySelectorAll('[data-profile-save]');
+      profileSaves.forEach(button => { button.disabled = true; });
       btn.textContent = tKey('account.saving', 'Saving…');
       saveStatus.hidden = false;
       saveStatus.style.color = '';
@@ -669,7 +580,7 @@
       } finally {
         saveInFlight = false;
         btn.textContent = label;
-        if(profileSave) profileSave.disabled = false;
+        profileSaves.forEach(button => { button.disabled = false; });
         renderDerived();
       }
       saveStatus.hidden = false;
@@ -686,6 +597,9 @@
       } else if(ok){
         saveStatus.innerHTML = tKey('account.saved', 'Saved.') + ' <a href="/" style="font-weight:700;">' + tKey('account.viewTrails', 'View your personalised trails →') + '</a>';
         base = buildProfile();
+        // The side menu shows the dog's name and photo: keep it in step.
+        const savedDog = dogProfiles.find(dog => dog.id === (base.id || activeDogId));
+        if(savedDog){ savedDog.name = base.name; savedDog.photo = base.photo; renderDogSwitcher(); }
       } else {
         saveStatus.textContent = dogSaveFailureMessage();
       }
@@ -738,46 +652,76 @@
     } catch(e){ /* user dismissed the share sheet */ }
   });
 
-  // ---------- Settings: notifications (device-level preferences) ----------
+  // ---------- Notifications: what the list shows (kept on this device) ----------
+  // notifications-feed.js reads the same key, so a switch here changes the
+  // list above it and the count on the bell.
   const NOTIF_KEY = 'dolopaws-notif-prefs';
   const NOTIF_OPTIONS = [
-    ['hazards', 'account.notification.hazards', 'Hazard alerts', 'account.notification.hazardsSub', 'New hazards flagged on trails you follow', true],
-    ['weather', 'account.notification.weather', 'Heat & weather warnings', 'account.notification.weatherSub', 'When conditions turn risky for your dog', true],
-    ['recs', 'account.notification.recommendations', 'Trail recommendations', 'account.notification.recommendationsSub', 'Fresh walks matched to your dog', true],
-    ['community', 'account.notification.community', 'Community replies', 'account.notification.communitySub', 'Replies to your reviews and reports', false],
-    ['news', 'account.notification.news', 'Product news', 'account.notification.newsSub', 'Occasional updates and tips by email', false],
+    { id:'hazards', label:'Hazard reports on saved trails', sub:'Always on. This is a safety message.', locked:true },
+    { id:'notices', label:'News from ORMA', sub:'New areas and features. Safety notices always show.' },
+    { id:'audits', label:'Newly checked trails', sub:'When ORMA checks a trail against its official sources.' },
   ];
   function loadNotifPrefs(){
-    const defaults = {};
-    NOTIF_OPTIONS.forEach(([id,,,,,on]) => { defaults[id] = on; });
-    try {
-      const saved = JSON.parse(localStorage.getItem(NOTIF_KEY) || '{}');
-      return Object.assign(defaults, saved);
-    } catch(e){ return defaults; }
+    const defaults = { notices:true, audits:true };
+    try { return Object.assign(defaults, JSON.parse(localStorage.getItem(NOTIF_KEY) || '{}')); }
+    catch(e){ return defaults; }
   }
   let notifPrefs = loadNotifPrefs();
   function renderNotifs(){
     const list = $('notifList');
+    if(!list) return;
     list.innerHTML = '';
-    NOTIF_OPTIONS.forEach(([id, labelKey, label, subKey, sub]) => {
-      const on = !!notifPrefs[id];
-      const row = document.createElement('button');
-      row.type = 'button';
-      row.setAttribute('role', 'switch');
-      row.setAttribute('aria-checked', String(on));
-      row.style.cssText = 'display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:11px 0;border:none;border-bottom:1px solid #F2EFE5;background:none;cursor:pointer;font-family:\'Inter\',sans-serif;';
-      row.innerHTML = '<div style="flex:1;"><div style="font-size:13.5px;font-weight:700;color:var(--ink);" class="t"></div><div style="font-size:11.5px;color:#8A9689;margin-top:1px;" class="s"></div></div><span class="toggle-track' + (on ? ' on' : '') + '"><span class="knob"></span></span>';
-      row.querySelector('.t').textContent = tKey(labelKey, label);
-      row.querySelector('.s').textContent = tKey(subKey, sub);
-      row.addEventListener('click', () => {
-        notifPrefs[id] = !on;
+    NOTIF_OPTIONS.forEach(option => {
+      const on = option.locked || notifPrefs[option.id] !== false;
+      const row = document.createElement('div');
+      row.className = 'aa-row';
+      row.innerHTML = '<div class="aa-row__txt"><b></b><span class="aa-d"></span></div><button type="button" class="aa-switch" role="switch"></button>';
+      row.querySelector('b').textContent = tx(option.label);
+      row.querySelector('.aa-d').textContent = tx(option.sub);
+      const toggle = row.querySelector('.aa-switch');
+      toggle.setAttribute('aria-checked', String(on));
+      toggle.setAttribute('aria-label', tx(option.label));
+      toggle.disabled = !!option.locked;
+      toggle.addEventListener('click', () => {
+        notifPrefs[option.id] = !on;
         try { localStorage.setItem(NOTIF_KEY, JSON.stringify(notifPrefs)); } catch(e){}
         renderNotifs();
+        window.dispatchEvent(new CustomEvent('orma-notification-prefs-changed'));
       });
       list.appendChild(row);
     });
   }
   renderNotifs();
+
+  // ---------- Privacy and data: download what this device holds ----------
+  const downloadBtn = $('acctDownloadBtn');
+  if(downloadBtn) downloadBtn.addEventListener('click', () => {
+    const user = window.DoloPawsAuth && window.DoloPawsAuth.currentUser;
+    const bundle = { exportedAt:new Date().toISOString(), email:user ? user.email : null };
+    ['dolopaws-profile-summary', NOTIF_KEY, 'dolopaws-metrics-v1'].forEach(key => {
+      try { bundle[key] = JSON.parse(localStorage.getItem(key)); } catch(e){}
+    });
+    if(user){
+      try { bundle['dolopaws-journal'] = JSON.parse(localStorage.getItem('dolopaws-journal-' + user.uid)); } catch(e){}
+    }
+    const finish = () => {
+      const blob = new Blob([JSON.stringify(bundle, null, 2)], { type:'application/json' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = 'orma-data.json';
+      link.click();
+      URL.revokeObjectURL(link.href);
+      const status = $('acctDataStatus');
+      if(status){
+        status.hidden = false;
+        status.style.color = '#2C5C34';
+        status.textContent = tx('Saved as {file}.', { file:'orma-data.json' });
+      }
+    };
+    if(user && window.DoloPawsAuth.getDogProfiles){
+      window.DoloPawsAuth.getDogProfiles().then(result => { bundle.dogProfiles = result && result.dogs || []; finish(); }).catch(finish);
+    } else finish();
+  });
 
   // ---------- Settings: language ----------
   const langSelect = $('langSelect');
@@ -844,7 +788,6 @@
   function refreshEmailBtn(){
     const changed = acctEmailInput.value.trim() && acctEmailInput.value.trim() !== savedEmail;
     acctEmailBtn.disabled = !changed;
-    acctEmailBtn.style.background = changed ? 'var(--accent)' : '#C6D0CB';
   }
   acctEmailInput.addEventListener('input', refreshEmailBtn);
   acctEmailBtn.addEventListener('click', async () => {
@@ -919,6 +862,9 @@
   }
 
   $('logOutBtn').addEventListener('click', () => setLogoutOpen(true));
+  document.querySelectorAll('[data-acct-logout]').forEach(button => {
+    button.addEventListener('click', () => setLogoutOpen(true));
+  });
   $('closeLogoutBtn').addEventListener('click', () => setLogoutOpen(false));
   keepLocalLogoutBtn.addEventListener('click', () => finishLogout(false));
   removeLocalLogoutBtn.addEventListener('click', () => finishLogout(true));
@@ -1048,7 +994,6 @@
         if(signedOutCopy) signedOutCopy.textContent = tKey('account.signedOut', "You're not logged in.");
         loggedOutState.hidden = false;
         loggedInState.hidden = true;
-        document.body.classList.remove('ep-app');
         return;
       }
 
@@ -1056,13 +1001,13 @@
       subline.removeAttribute('aria-busy');
       loggedOutState.hidden = true;
       loggedInState.hidden = false;
-      // Phone layout swaps the site chrome for the app bar + footer.
-      document.body.classList.add('ep-app');
+      // Tell the open section it is on screen now (the notifications list waits for this).
+      goSection(currentSection());
 
       // settings.html's "Delete account" deep-links here (#cancel) so the
       // destructive flow stays in one tested place.
       if(window.location.hash === '#cancel'){
-        pickTab('account');
+        goSection('privacy');
         const openCancel = $('openCancelBtn');
         if(openCancel) setTimeout(() => openCancel.click(), 0);
       }
@@ -1105,23 +1050,22 @@
         }
       }
       dogProfiles = profilesState.dogs;
-      activeDogId = profilesState.activeDogId;
-      if(requestedDogId && dogProfiles.some(dog => dog.id === requestedDogId) && requestedDogId !== activeDogId){
+      scoredDogId = profilesState.activeDogId;
+      activeDogId = scoredDogId;
+      // ?dog= (the header's dog menu) opens that dog and scores trails for it.
+      if(requestedDogId && dogProfiles.some(dog => dog.id === requestedDogId) && requestedDogId !== scoredDogId){
         const switched = await window.DoloPawsAuth.selectDogProfile(requestedDogId);
-        if(switched) activeDogId = requestedDogId;
+        if(switched) scoredDogId = activeDogId = requestedDogId;
       }
+      // ?view= (this page's side menu) only opens that dog's profile: trails
+      // stay scored for the selected dog until "Score trails for …" is pressed.
+      if(viewDogId && dogProfiles.some(dog => dog.id === viewDogId)) activeDogId = viewDogId;
       const activeProfile = dogProfiles.find(dog => dog.id === activeDogId) || {};
       // Add mode uses the same editor, with a blank dog and the current
       // owner's contact details carried across for convenience.
       const profile = addMode ? { owner:activeProfile.owner || {} } : activeProfile;
       base = profile;
       renderDogSwitcher();
-      if(addMode){
-        const title = document.querySelector('#profileDesign > h1');
-        if(title) title.textContent = tKey('account.addDog', 'Add another dog');
-        const removeBlock = $('removeDogBlock');
-        if(removeBlock) removeBlock.hidden = true;
-      }
 
       // Photo: the account copy wins; migrate a pre-sync device-only photo up.
       const pKey = 'dolopaws-dog-photo-' + user.uid + '-'
@@ -1183,17 +1127,15 @@
 
       // Push state into the form fields
       FIELD_BINDINGS.forEach(([id, key]) => { $(id).value = state[key]; });
-      $('dogWeight').value = state.weight;
-      renderOptions();
       renderBreedList();
       breedInput.value = state.breed;
       renderDerived();
       if(profileLoadDegraded){
         // The cached summary identifies the dog but omits private health and
         // contact fields. Keep the editor read-only until the full read works.
-        document.querySelectorAll('#profileDesign input, #profileDesign select, #profileDesign button')
+        document.querySelectorAll('#profileDesign input, #profileDesign select, #profileDesign textarea, #profileDesign button')
           .forEach(control => {
-            if(control.id !== 'profileLoadRetry') control.disabled = true;
+            if(control.id !== 'profileLoadRetry' && !control.hasAttribute('data-dog-tab')) control.disabled = true;
           });
       }
       window.dispatchEvent(new CustomEvent('dolopaws-account-profile-loaded', { detail:{ profile } }));
@@ -1201,6 +1143,5 @@
   });
 
   // First paint (before auth resolves) so the panel never looks broken.
-  renderOptions();
   renderDerived();
 })();

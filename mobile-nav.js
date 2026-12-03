@@ -486,7 +486,7 @@
         renderBadge(Number(event.detail && event.detail.unread) || 0);
       });
       wrap.appendChild(btn);
-      btn.addEventListener('click', () => { window.location.href = prefix + 'notifications.html'; });
+      btn.addEventListener('click', () => { window.location.href = prefix + 'account.html#notifications'; });
       return wrap;
     }
 
@@ -663,7 +663,7 @@
           menu.appendChild(a);
         });
       }
-      menu.appendChild(menuItem(copy('mobile.settings', 'Account settings'), 'settings.html', 'mobile.settings'));
+      menu.appendChild(menuItem(copy('mobile.settings', 'Account settings'), 'account.html#details', 'mobile.settings'));
       menu.appendChild(menuDiv());
       const logout = document.createElement('button');
       logout.type = 'button';

@@ -30,9 +30,15 @@ describe('AUTH-03 account deletion and device cleanup', () => {
   });
 
   test('all logout entry points use the explicit shared-device choice', () => {
+    // Settings moved into the account page: both of its Log out buttons open
+    // the same dialog, and the old address only forwards there.
+    const account = source('account.js');
+    expect(account).toContain("$('logOutBtn').addEventListener('click', () => setLogoutOpen(true));");
+    expect(account).toContain("document.querySelectorAll('[data-acct-logout]')");
+    expect(source('account.html')).toContain('data-acct-logout');
     const settings = source('settings.html');
-    expect(settings).toContain("window.location.href = 'account.html?logout=1'");
-    expect(settings).not.toContain("DoloPawsAuth.logOut().then(function(){ window.location.href = 'index.html'; })");
+    expect(settings).toContain("window.location.replace('account.html' + window.location.search + '#details')");
+    expect(settings).not.toContain('logOut(');
   });
 
   test('completion receipt distinguishes removed, retained, and incomplete device cleanup', () => {
