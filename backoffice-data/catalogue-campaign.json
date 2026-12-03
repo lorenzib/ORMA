@@ -3139,30 +3139,6 @@
       }
     },
     {
-      "trailId": "osm-11891581",
-      "name": "Sentiero Alpago Natura",
-      "origin": "imported",
-      "publicRecordPresent": true,
-      "modernGraduationVerified": false,
-      "externalRelationId": "relation/11891581",
-      "campaignState": "identity-check-queued",
-      "priorityScore": 221,
-      "baselineBlockers": [
-        "review-date-missing",
-        "claim-sources-missing",
-        "shadeCoverage-unknown",
-        "heatRisk-unknown",
-        "exposure-unknown",
-        "category-review-incomplete"
-      ],
-      "existing": {
-        "reviewedAt": null,
-        "sourceCount": 0,
-        "pathPointCount": 1057,
-        "reviewedCategories": []
-      }
-    },
-    {
       "trailId": "osm-13528390",
       "name": "Sentiero del Sabadalt",
       "origin": "imported",
