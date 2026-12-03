@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "seefeld-wanderung-zur-wildmoosalm",
   "name": "Up to the Wildmoosalm from Seefeld",
-  "version": "2026.12.03-beta.2",
-  "generatedAt": "2026-12-03T16:00:57.300Z",
+  "version": "2026.12.03-beta.3",
+  "generatedAt": "2026-12-03T18:07:00.030Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 646937,
@@ -217,7 +217,7 @@
       "label": "Up to the Wildmoosalm from Seefeld routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 168576,
-      "sha256": "fa277c8d7c365d4af9547c603d6c1b688af45c9a1811f51113e445e7bea9e1f5"
+      "sha256": "c32209a2678ed6265605f9aea0271cc7a45775637fd8c115942dd80956349260"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Up to the Wildmoosalm from Seefeld safety information",
       "url": "safety.json",
       "bytes": 1983,
-      "sha256": "58b51fff35d947c2d7284e0c1c8783adcb09b225c319c52a0a725b80d1cee5db"
+      "sha256": "f63375a26a9659daea4c23993697f1d39034793b25ee5f78eb0b7fd8e4faf701"
     }
   ]
 }

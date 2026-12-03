@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "seefeld-winterrundwanderung-hoelltal",
   "name": "The Hölltal panorama loop above Reith",
-  "version": "2026.12.03-beta.2",
-  "generatedAt": "2026-12-03T16:00:58.625Z",
+  "version": "2026.12.03-beta.3",
+  "generatedAt": "2026-12-03T18:08:01.076Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 521647,
@@ -217,7 +217,7 @@
       "label": "The Hölltal panorama loop above Reith routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 140418,
-      "sha256": "abc637646b4e3377db829e6fc6f0f35eb7879d3d34815c2338875be2b3ace588"
+      "sha256": "26503e2ac27dcb0dcb8f156cbacc77655bf9ddc1f0b1e7a56fecff10c818ee58"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "The Hölltal panorama loop above Reith safety information",
       "url": "safety.json",
       "bytes": 1941,
-      "sha256": "e68bd2f4ab48d072c53a6d4dd68461295b6dcba23ed33ad3760b099509871483"
+      "sha256": "6fe845e0fbfb12e2cd1b92df1818e6ccd9d4d08bc99788b080a019f7f8325a3e"
     }
   ]
 }
