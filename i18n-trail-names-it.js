@@ -125,6 +125,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "eggental-passo-nigra-baita-messnerjoch": "Da Passo Nigra alla Baita Messnerjoch",
   "eggental-passo-nigra-malga-hagner": "Da Passo Nigra alla Malga Hagner Alm",
   "eggental-pietralba-petersberger-leger": "Da Pietralba al Petersberger Leger",
+  "eisacktal-raas-raiermoos": "Da Raas al biotopo Raiermoos",
   "engadin-around-lake-st-moritz": "Anello sulla riva del Lago di St. Moritz",
   "engadin-chapella-val-susauna": "Val Susauna da Chapella",
   "engadin-corvatsch-hahnensee-st-moritz": "Hahnensee, da Murtèl a St. Moritz",

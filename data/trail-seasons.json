@@ -1815,6 +1815,18 @@
         }
       }
     },
+    "eisacktal-raas-raiermoos": {
+      "highPoint": 845,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 845
+      }
+    },
     "engadin-around-lake-st-moritz": {
       "highPoint": 1802,
       "recommended": {

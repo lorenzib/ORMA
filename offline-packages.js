@@ -125,6 +125,7 @@
     'eggental-passo-nigra-baita-messnerjoch': "Passo Nigra to the Baita Messnerjoch",
     'eggental-passo-nigra-malga-hagner': "Passo Nigra to the Malga Hagner Alm",
     'eggental-pietralba-petersberger-leger': "Pietralba to the Petersberger Leger",
+    'eisacktal-raas-raiermoos': "From Raas to the Raiermoos biotope",
     'engadin-around-lake-st-moritz': "Lake St. Moritz shore loop",
     'engadin-chapella-val-susauna': "Val Susauna from Chapella",
     'engadin-corvatsch-hahnensee-st-moritz': "Hahnensee from Murtèl to St. Moritz",

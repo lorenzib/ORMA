@@ -2043,6 +2043,23 @@
       }
     },
     {
+      "id": "eisacktal-raas-raiermoos",
+      "approvedReviewId": "commons-eisacktal-raas-raiermoos-on-route",
+      "approvedAt": "2026-12-03T22:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eisacktal-15691919.jpg",
+        "heroImage": "images/trails/eisacktal-15691919.jpg",
+        "imageAlt": "A still, dark pond edged with reeds and tall trees that mirror in the water, with hills in the distance under a grey sky",
+        "imageCredit": "The pond of the Raiermoos biotope",
+        "imageCreditText": "The pond of the Raiermoos biotope by Maximilian Lanz",
+        "imageCreator": "Maximilian Lanz",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Biotop_Raier_Moos_-_Biotopo_Pal%C3%B9_Raier.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "engadin-around-lake-st-moritz",
       "approvedReviewId": "commons-engadin-around-lake-st-moritz-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",

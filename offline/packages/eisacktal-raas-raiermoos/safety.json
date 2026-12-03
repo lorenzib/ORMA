@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eisacktal-raas-raiermoos",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.2,
+    "ascentM": 10,
+    "highestPointM": 845,
+    "expectedDuration": "45 min",
+    "difficulty": "Easy",
+    "shadePercent": 38
+  },
+  "trailhead": {
+    "lat": 46.749902,
+    "lng": 11.660066,
+    "label": "The church of Raas (820 m), the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.7498984,
+      "lng": 11.6590459,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.7498909,
+      "lng": 11.6610218,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Inside the biotope it is forbidden to leave the marked paths, to bathe and to disturb wild animals: keep your dog on the path, on a lead, and out of the water and the reeds, where threatened birds breed.",
+    "The first and last 650 m follow village lanes in Raas: keep your dog on a short lead for cars and tractors.",
+    "The footbridge and the path through the bushes by the pond are narrow: let other walkers pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Raas to the Raiermoos biotope": "Da Raas al biotopo Raiermoos",
+    "The church of Raas (820 m), the published start": "La chiesa di Raas (820 m), la partenza indicata",
+    "Inside the biotope it is forbidden to leave the marked paths, to bathe and to disturb wild animals: keep your dog on the path, on a lead, and out of the water and the reeds, where threatened birds breed.": "All’interno del biotopo è vietato uscire dai sentieri segnati, fare il bagno e disturbare gli animali selvatici: tieni il cane sul sentiero, al guinzaglio, e fuori dall’acqua e dal canneto, dove nidificano uccelli minacciati.",
+    "The first and last 650 m follow village lanes in Raas: keep your dog on a short lead for cars and tractors.": "I primi e gli ultimi 650 m seguono strade di paese a Raas: tieni il cane al guinzaglio corto per auto e trattori.",
+    "The footbridge and the path through the bushes by the pond are narrow: let other walkers pass.": "Il ponticello e il sentiero tra i cespugli presso il lago sono stretti: lascia passare gli altri escursionisti."
+  }
+}

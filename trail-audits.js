@@ -91024,6 +91024,75 @@
       ],
       startPoint: { lat: 46.649942, lng: 11.86449, label: "Vì car park at the end of the asphalt road, the published start" },
       desc: "From the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows to the Göma pass under the Sas de Pütia, and back the same way: 5.5 km, 473 m of climb, about 3 h."
+    },
+    'eisacktal-raas-raiermoos': {
+      // Hand audit: 3 December 2026, verified on arrival (Valle Isarco batch 1, board walk on Outdooractive (backoffice scouting lane, queue row 86)).
+      // Valle Isarco – Eisacktal on Outdooractive: “Da Raas al Raiermoos”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it (2.2 km, 10 m up and down, 0:45 h; the page gives no grade); drawn 2.18 km, 10 m measured on EU-DEM. The line is a lollipop: the 0.5 km from the church of Raas along the Moosweg to the edge of the biotope is walked again on the way back (walkedTwice rule), although the page describes the return as passing the sports field west of the pond. Commune: Natz-Schabs / Naz-Sciaves over the whole line (Nominatim); no commune regulation with a dog rule found online. The pond is biotope 58/1 Raiermoos: no dog clause, but leaving the marked paths, bathing and disturbing wild animals are forbidden (Landschaftsplan, Art. 3); not a Natura 2000 site. Roads: none within 6 m (analyse.py); 650 m of the 2.2 km are village lanes in Raas (Kirchweg, Moosweg; residential), the rest farm track and path with two short boardwalks. OSM sac_scale: hiking or untagged. Shares 48% of its line with the live 12 km Dörferrunde (under the 70% duplicate limit). Shade 38% (forest polygons). Photo: Commons, geotagged 36 m from the line, showing the pond.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Raas, Natz-Schabs",
+      distance: 2.2,
+      elevation: 10,
+      hours: '0.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop around the Raiermoos pond, as Valle Isarco draws it, with the lane from the church of Raas walked both ways.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church of Raas, on the Natz-Schabs plateau above Bressanone. The page names no car park in the village; there is a small one at the Moserhof farm, at the edge of the biotope.",
+        "sequence": "From the church of Raas follow the lane eastwards along path no. 4 to the isolated Moserhof farm (small car park). There the nature trail goes south on level tracks to the nearby marsh pond, the Raiermoos biotope. A footpath runs round the south side of the pond, over a small footbridge between thick bushes. Then come back on the west side of the pond to the starting point.",
+        "switches": "The lane east from the church of Raas on path no. 4 to the Moserhof; the level tracks south to the pond; the footpath round the south side over the footbridge; back west of the pond to Raas.",
+        "sources": [
+          {
+            "label": "Valle Isarco, Da Raas al Raiermoos (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/15691919",
+            "authority": "Valle Isarco – Eisacktal tourism association",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The pond of the Raiermoos biotope (Maximilian Lanz on Wikimedia Commons, CC BY-SA 4.0), 11 June 2018, 36 m from the line.",
+        route: "Official loop of 2.2 km from The church of Raas (820 m), as Valle Isarco – Eisacktal on Outdooractive publishes it; the stored line is drawn on 18 OSM ways along the published line, 2.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church of Raas east on path no. 4 to the Moserhof, then on the Raiermoos nature trail south to the pond, round its south side over the footbridge, and back on the west side to Raas.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 946831029, 2722890619).",
+        elevation: "Official: 2.2 km, 10 m up and down, 0:45 h, between 822 m and 837 m (Valle Isarco on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Valle Isarco, “Da Raas al Raiermoos” (Outdooractive tour 15691919, with figures, directions and line)",
+          "Province of Bolzano, Durchführungsbestimmungen zum Landschaftsplan der Gemeinde Natz-Schabs, Art. 3, biotope 58/1 Raiermoos (Beschluss der Landesregierung Nr. 601 of 12.4.2010, harmonised by Nr. 273 of 9.4.2019): no dog or lead clause; inside the biotope it is forbidden to leave the marked paths (“das Betreten der Schutzgebiete außerhalb markierter Wege”), to bathe and to disturb wild animals (https://newplan.civis.bz.it/newplan/api/newp/api/document/10974)",
+          "Gemeinde Natz-Schabs / Comune di Naz-Sciaves: no police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Inside the biotope it is forbidden to leave the marked paths, to bathe and to disturb wild animals: keep your dog on the path, on a lead, and out of the water and the reeds, where threatened birds breed","The first and last 650 m follow village lanes in Raas: keep your dog on a short lead for cars and tractors","The footbridge and the path through the bushes by the pond are narrow: let other walkers pass"],
+      terrainType: "Village lane, level farm tracks and footpath",
+      shadeDescription: "Partly shaded: open fields and meadows on the way, pine wood and bushes around the pond.",
+      terrainDescription: "The Raiermoos is one of the biotopes on the Natz-Schabs plateau, east of Raas. It was once a large lake, formed about 12,000 years ago on clay moraines; today it is a protected home for threatened plants and animals. The nature trail has several information boards, and with a little luck rare birds can be watched from a raised observation point. Level all the way.",
+      waterDescription: "No drinking water is mapped on the walk, and the pond is protected: dogs must stay out of it. Carry water and a bowl for your dog.",
+      dogNotes: "Inside the biotope walkers must keep to the marked paths and may not disturb wildlife: keep your dog on a lead and out of the pond.",
+      tips: "A short, level walk of 2.2 km, about 45 minutes with time for the information boards. It can be walked all year at about 830 m. Come early or late in the day for the birds, and keep to the marked path in the biotope.",
+      sourceLinks: [
+        { label: "Valle Isarco, Da Raas al Raiermoos (Outdooractive)", url: "https://www.outdooractive.com/it/r/15691919" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.5, note: "The lane from the church of Raas along the Moosweg to the edge of the biotope on the way out, as the board’s own line goes." },
+        { from: 1.68, to: 2.18, note: "The same lane back to the church of Raas at the end." }
+      ],
+      startPoint: { lat: 46.749902, lng: 11.660066, label: "The church of Raas (820 m), the published start" },
+      desc: "A short, level nature trail from the church of Raas to the marsh pond of the Raiermoos biotope and around it, with information boards and a point for watching birds. 2.2 km, about 45 minutes."
     }
   };
 
