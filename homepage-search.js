@@ -286,7 +286,7 @@
       ? window.DoloPawsDiscoveryState.trailHref(t.id, canonicalBrowseState())
       : 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(t.id) : (t.id)));
   }
-  function valleyOf(t) { return t.valley || t.area || ''; }
+  function valleyOf(t) { return t.valley ? tx(t.valley) : (t.area || ''); }
 
   function filterCount() {
     return [state.duration !== 'day', state.dist !== 'any', state.diff !== 'any', state.terrain !== 'any',
