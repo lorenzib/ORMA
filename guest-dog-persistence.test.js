@@ -76,7 +76,8 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(controller).toContain("t('hp.guest.custom.title', 'Scores are personalised for {name}.', custom)");
     expect(controller).toContain("t('hp.mission.title', 'The route must adapt to the dog, never the other way around.')");
     expect(read('index.html')).toContain('<span class="hp-guestbar-kicker" data-i18n="hp.guest.kicker">Guest mode</span>');
-    expect(read('browse-trails.html')).toContain('<b data-i18n="browse.guest.title">Guest mode</b>');
+    expect(read('browse-trails.html')).toContain('data-i18n="hp.guest.addDog">Add your dog</a>');
+    expect(dictionary).toContain("'browse.scoredFor': 'Punteggi per {name}'");
   });
 
   test('the search card, filter panel and suggestions carry Italian copy', () => {
@@ -107,7 +108,10 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     }
     expect(dictionary).toContain("'browse.empty.title': 'Nessun sentiero corrisponde a questa combinazione'");
     expect(browse).toContain('data-i18n-ph="browse.search.ph"');
-    expect(browse).toContain('<span data-i18n="browse.filters.button">Filters</span>');
+    expect(browse).toContain('<span data-i18n="browse.filters.all">All filters</span>');
+    for(const key of ['browse.filters.all','browse.filters.include','browse.chip.goodNow','browse.chip.anyDistance','browse.chip.match','browse.chip.anyMatch','browse.chip.matchAtLeast']){
+      expect(dictionary.split(`'${key}'`).length).toBe(3);
+    }
     for(const key of ['browse.filters.quick','browse.area.all','browse.chips.remove','browse.chips.clear','browse.card.view','browse.card.levelMeans','browse.card.levelLink','level.easy','level.moderate','level.demanding']){
       expect((dictionary.match(new RegExp(`'${key.replace(/\./g,'\\.')}':`, 'g')) || []).length).toBe(2);
     }
