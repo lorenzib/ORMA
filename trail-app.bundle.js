@@ -16527,6 +16527,24 @@ function initTrailReports(map, trail){
       : tx('The {lift} runs {runs} ({year} dates).', { lift: lift.name, runs, year: lift.datesFor });
   }
 
+  // The page that gave the dates; when summer and winter came from different
+  // pages, both, each named for its season. `source` stays the first one.
+  function liftSources(lift) {
+    const one = (before, operator, url, accessedAt) => ({
+      before, label: operator || lift.name, url, after: tx(', read on {date}.', { date: readOn(accessedAt) }),
+    });
+    if (!lift.winterSource) {
+      const source = one(tx('Source: '), lift.operator, lift.url, lift.accessedAt);
+      return { source, sources: [source] };
+    }
+    const w = lift.winterSource;
+    const sources = [
+      one(tx('Summer dates: '), lift.operator, lift.url, lift.accessedAt),
+      one(tx('Winter dates: '), w.operator, w.url, w.accessedAt),
+    ];
+    return { source: sources[0], sources };
+  }
+
   // [5,6,7,8,9,10] -> "from May to October"; a run that crosses New Year
   // ([12,1,2]) reads as one run, "from December to February".
   function monthRange(months) {
@@ -16705,12 +16723,7 @@ function initTrailReports(map, trail){
           ? (lift.climbM ? tx('The walk needs it; when it is shut, the {m} m it covers are on foot, if a path allows.', { m: fmt(lift.climbM) }) : tx('The walk needs it.'))
           : tx('The walk does not need it.'),
       ].join(' '),
-      source: {
-        before: tx('Source: '),
-        label: lift.operator || lift.name,
-        url: lift.url,
-        after: tx(', read on {date}.', { date: readOn(lift.accessedAt) }),
-      },
+      ...liftSources(lift),
     }));
     out.lifts = out.lifts.concat(((season.access) || []).map(rule => ({
       line: tx(rule.line),
@@ -20322,7 +20335,7 @@ if(document.querySelector('.td2')){
       strip,
       words.line ? `<p>${esc(words.line)}</p>` : '',
       words.source ? `<p class="sp-src">${link(words.source)}</p>` : '',
-      ...words.lifts.map(lift => `<p>${esc(lift.line)}</p><p class="sp-src">${link(lift.source)}</p>`),
+      ...words.lifts.map(lift => `<p>${esc(lift.line)}</p><p class="sp-src">${(lift.sources || [lift.source]).map(link).join(' ')}</p>`),
       words.winter.length ? `<p>${words.winter.map(esc).join(' ')} ${esc(words.winterNote)}</p><p class="sp-src">${esc(words.winterSource)}</p>` : '',
       words.winterSun ? `<p>${esc(tx('Winter sun: '))}${esc(words.winterSun.line)}</p><p class="sp-src">${link(words.winterSun.source)}</p>` : '',
       words.dogSeasons.length ? `<h3 class="sp-season-dog">${esc(tx('For your dog'))}</h3>${words.dogSeasons.map(risk =>

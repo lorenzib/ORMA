@@ -259,8 +259,17 @@
     gap:10px;
     padding:8px 18px;
   }
-  .hp-guestbar--homepage .hp-guestbar-copy{display:flex;align-items:flex-start;gap:3px;}
-  .hp-guestbar--homepage .hp-guestbar-copy>span:last-child{font-size:11.5px;line-height:1.35;}
+  /* One 56 px strip on phones (21 Nov review): one sentence and the button.
+     With no dog chosen the sub line says it all ("Scores use a medium
+     dog..."); once a dog is chosen the title does ("Scores are personalised
+     for Biscuit."). homepage-search.js sets data-guest-state. */
+  .hp-guestbar--homepage{min-height:56px;padding:6px 18px;}
+  .hp-guestbar--homepage .hp-guestbar-copy{display:block;}
+  .hp-guestbar--homepage .hp-guestbar-kicker{display:none;}
+  .hp-guestbar--homepage .hp-guestbar-copy b,
+  .hp-guestbar--homepage .hp-guestbar-copy>span:last-child{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font:500 12.5px/1.35 'Inter',sans-serif;color:var(--ink);}
+  .hp-guestbar--homepage[data-guest-state="medium"] .hp-guestbar-copy b,
+  .hp-guestbar--homepage:not([data-guest-state="medium"]) .hp-guestbar-copy>span:last-child{display:none;}
   .hp-guestbar--homepage .hp-guestbar-cta{width:auto;min-height:38px;padding:8px 12px;font-size:12px;}
   .hp-mission{gap:24px;margin-bottom:24px;padding:28px 22px;border-radius:18px;}
   .hp-mission h2{font-size:28px;}
@@ -455,49 +464,101 @@
   .hp-map-pane{height:clamp(380px,62dvh,560px);border-radius:18px;}
 }
 
-/* The ranked card (owner, 2 Dec 2026: mock-up option 2). The dog's verdict
-   is a solid pill on the photo -- "Strong option for Teo" -- the same place
-   as the verdict on the Trails page cards (.tcard__verdict), and the only
-   thing on the card in match colours. The heart sits in the photo's corner,
-   so the right-hand match column is gone and the name and figures get the
-   width. How steep the route is sits in the body as a grey meter (.li-level). */
-#returningCustomerHomepage .li-row,
-#returningCustomerHomepage .li-row--answer{
+/* The ranked card, Cards A (owner, 2 Dec 2026: "the trail cards are ugly and
+   the information displayed is hard to understand"; no paw). A white card:
+   a square photo beside the dog's verdict in words and its colour, the name,
+   where it is, and four labelled facts; under them one Why and one Watch;
+   then the actions, spelled out. The verdict is the only thing in match
+   colours; icons are thin ink lines, only beside buttons. */
+#returningCustomerHomepage .li-rows{container-type:inline-size;gap:12px;}
+#returningCustomerHomepage .li-row.li-card{
   display:grid;
-  grid-template-columns:172px minmax(0,1fr);
-  grid-template-rows:auto auto auto;
+  grid-template-columns:132px minmax(0,1fr);
+  grid-template-rows:none;
   align-items:start;
-  column-gap:16px;
-  padding:12px;
+  gap:12px 16px;
+  padding:16px;
+  border:1px solid #DEDDD0;
+  border-radius:16px;
+  background:#fff;
+  box-shadow:none;
 }
-#returningCustomerHomepage .li-row .li-thumb,
-#returningCustomerHomepage .li-row--answer .li-thumb{grid-column:1;grid-row:1;width:172px;height:129px;border-radius:10px;}
-#returningCustomerHomepage .li-row .li-row-body{grid-column:2;grid-row:1;padding-top:2px;}
-#returningCustomerHomepage .li-row .li-heart{grid-column:1;grid-row:1;justify-self:end;align-self:start;z-index:2;margin:8px 8px 0 0;width:32px;height:32px;box-shadow:0 2px 8px rgba(20,30,22,.2);}
-#returningCustomerHomepage .li-row .li-match{
-  grid-column:1;grid-row:1;justify-self:start;align-self:end;z-index:2;
-  display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:5px;row-gap:0;
-  max-width:calc(100% - 16px);box-sizing:border-box;min-width:0;margin:0 0 8px 8px;padding:5px 10px 5px 8px;
-  border:0;border-radius:12px;background:var(--li-verdict,#2C5C34);color:#fff;
-  box-shadow:0 4px 14px rgba(20,30,22,.3);pointer-events:none;
+#returningCustomerHomepage .li-row.li-card:hover{background:#fff;border-color:#C5C7B8;}
+#returningCustomerHomepage .li-row.li-card.tc-selected{background:#fff;border-color:#2E4034;box-shadow:inset 0 0 0 1px #2E4034;}
+#returningCustomerHomepage .li-card .li-card-photo{position:relative;grid-column:1;grid-row:1;}
+#returningCustomerHomepage .li-card .li-thumb{width:132px;height:132px;border-radius:12px;}
+#returningCustomerHomepage .li-card .li-result-rank{top:6px;left:6px;width:22px;height:22px;font-size:10px;}
+#returningCustomerHomepage .li-card .li-row-body{grid-column:2;grid-row:1;display:flex;flex-direction:column;gap:5px;min-width:0;padding:0;}
+#returningCustomerHomepage .li-card .li-verdict{display:flex;align-items:center;gap:8px;color:var(--li-verdict,#2C5C34);font:700 14px/1.3 'Inter',sans-serif;}
+#returningCustomerHomepage .li-card .li-verdict-dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--li-verdict,#2C5C34);}
+#returningCustomerHomepage .li-card .li-row-name{margin:0;font:700 21px/1.15 'Bricolage Grotesque',sans-serif;color:var(--ink,#2E4034);white-space:normal;overflow:visible;}
+#returningCustomerHomepage .li-card .li-row-name:hover{color:var(--accent,#3E7A91);}
+#returningCustomerHomepage .li-card .li-row-sub{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;font:400 13px/1.35 'Inter',sans-serif;color:#59695D;}
+#returningCustomerHomepage .li-card .li-row-sub .li-row-trust{margin:0;font-size:12px;font-weight:600;}
+#returningCustomerHomepage .li-card .li-row-sub .li-row-trust > span{display:none;}
+#returningCustomerHomepage .li-card .li-row-badges{margin:0;}
+#returningCustomerHomepage .li-card .li-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:4px 0 0;}
+#returningCustomerHomepage .li-card .li-facts dt{font:600 11px/1.3 'Inter',sans-serif;color:#59695D;}
+#returningCustomerHomepage .li-card .li-facts dd{margin:0;font:700 16px/1.3 'Inter',sans-serif;color:var(--ink,#2E4034);}
+#returningCustomerHomepage .li-card .li-facts dd small{display:block;font:500 11.5px/1.3 'Inter',sans-serif;color:#59695D;}
+#returningCustomerHomepage .li-card .li-level--fact{margin:0;padding:0;font:700 16px/1.3 'Inter',sans-serif;color:var(--ink,#2E4034);}
+#returningCustomerHomepage .li-card .li-level--fact b{font:inherit;text-decoration:underline dotted;text-decoration-color:#AAB5AA;text-underline-offset:3px;}
+#returningCustomerHomepage .li-card .li-answer-explanation{
+  grid-column:1/-1;grid-row:auto;display:flex;flex-direction:column;gap:4px;margin:0;padding:0;border-radius:0;background:none;
 }
-#returningCustomerHomepage .li-row .li-match b{max-width:none;font:700 12.5px/1.25 'Inter',sans-serif;color:#fff;text-align:left;}
-#returningCustomerHomepage .li-row .li-match .li-match-lbl{display:inline;font:600 12.5px/1.25 'Inter',sans-serif;letter-spacing:0;text-transform:none;color:#fff;opacity:.92;white-space:normal;}
-#returningCustomerHomepage .li-row .li-match-paw{flex:none;}
-#returningCustomerHomepage .li-row .li-row-bar{grid-column:1/-1;grid-row:2;margin:12px -12px -12px;}
-#returningCustomerHomepage .li-row.is-why-open .li-row-bar{margin-bottom:0;}
-#returningCustomerHomepage .li-row .li-answer-explanation{grid-column:1/-1;grid-row:3;margin:0 -12px -12px;}
-#returningCustomerHomepage .li-row .li-row-name{font-size:17px;}
-/* Phones: the photo across the card, the verdict and heart on it. */
+#returningCustomerHomepage .li-card .li-answer-verdict,
+#returningCustomerHomepage .li-card .li-answer-check{display:block;margin:0;font:400 14px/1.45 'Inter',sans-serif;color:var(--ink,#2E4034);}
+#returningCustomerHomepage .li-card .li-answer-check{color:#59695D;}
+#returningCustomerHomepage .li-card .li-answer-tag{display:inline;padding:0;border-radius:0;background:none;font:700 14px/1.45 'Inter',sans-serif;letter-spacing:0;}
+#returningCustomerHomepage .li-card .li-answer-tag.is-fit{color:var(--ink,#2E4034);}
+#returningCustomerHomepage .li-card .li-answer-tag.is-watch{color:#8A5A16;}
+#returningCustomerHomepage .li-card .li-answer-new{margin:0;font:400 13px/1.4 'Inter',sans-serif;color:#59695D;}
+#returningCustomerHomepage .li-card .li-answer-gap{margin:2px 0 0;}
+#returningCustomerHomepage .li-card .li-card-actions{
+  grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:12px;border-top:1px solid #EEEDE4;
+}
+#returningCustomerHomepage .li-card .li-act{
+  display:inline-flex;align-items:center;gap:6px;height:38px;margin:0;padding:0 14px;box-sizing:border-box;
+  border:1px solid #DEDDD0;border-radius:999px;background:#fff;color:var(--ink,#2E4034);
+  font:500 14px/1 'Inter',sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;
+}
+#returningCustomerHomepage .li-card .li-act svg{flex:none;}
+#returningCustomerHomepage .li-card .li-act:hover{border-color:#2E4034;}
+#returningCustomerHomepage .li-card .li-act:focus-visible{outline:2px solid var(--accent,#3E7A91);outline-offset:2px;}
+#returningCustomerHomepage .li-card .li-act--primary{border-color:#2E4034;background:#2E4034;color:#fff;font-weight:600;padding:0 16px;}
+#returningCustomerHomepage .li-card .li-act--primary:hover{background:#22312A;}
+#returningCustomerHomepage .li-card .li-act.save-btn[aria-pressed="true"] svg{fill:currentColor;}
+#returningCustomerHomepage .li-card .li-dir-wrap{position:relative;}
+/* A narrow list (the side panel next to a wide map, or a phone): the photo
+   shrinks first, then the facts go two by two. */
+@container (max-width:520px){
+  #returningCustomerHomepage .li-row.li-card{grid-template-columns:96px minmax(0,1fr);gap:10px 12px;padding:14px;}
+  #returningCustomerHomepage .li-card .li-thumb{width:96px;height:96px;}
+  #returningCustomerHomepage .li-card .li-row-name{font-size:18px;}
+  #returningCustomerHomepage .li-card .li-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px;}
+  #returningCustomerHomepage .li-card .li-facts dd{font-size:15px;}
+  #returningCustomerHomepage .li-card .li-act{height:36px;padding:0 12px;font-size:13.5px;}
+}
 @media (max-width:640px){
-  #returningCustomerHomepage .li-row,
-  #returningCustomerHomepage .li-row--answer{grid-template-columns:minmax(0,1fr);row-gap:10px;}
-  #returningCustomerHomepage .li-row .li-thumb,
-  #returningCustomerHomepage .li-row--answer .li-thumb{width:100%;height:150px;}
-  #returningCustomerHomepage .li-row .li-row-body{grid-column:1;grid-row:2;}
-  #returningCustomerHomepage .li-row .li-row-bar{grid-row:3;margin-top:0;}
-  #returningCustomerHomepage .li-row .li-answer-explanation{grid-row:4;}
-  #returningCustomerHomepage .li-row .li-match{border-top:0;}
+  #returningCustomerHomepage .li-row.li-card{grid-template-columns:88px minmax(0,1fr);gap:10px 12px;padding:14px;}
+  #returningCustomerHomepage .li-card .li-thumb{width:88px;height:88px;}
+  #returningCustomerHomepage .li-card .li-row-name{font-size:18px;}
+  #returningCustomerHomepage .li-card .li-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px;}
+  #returningCustomerHomepage .li-card .li-facts dd{font-size:15px;}
+  #returningCustomerHomepage .li-card .li-answer-verdict,
+  #returningCustomerHomepage .li-card .li-answer-check,
+  #returningCustomerHomepage .li-card .li-answer-tag{font-size:13.5px;}
+  #returningCustomerHomepage .li-card .li-card-actions{gap:6px;flex-wrap:nowrap;}
+  #returningCustomerHomepage .li-card .li-act{height:36px;padding:0 10px;gap:5px;font-size:13px;}
+  #returningCustomerHomepage .li-card .li-act svg{width:15px;height:15px;}
+  /* Words carry On the map and Directions here; the heart is Save's only label. */
+  #returningCustomerHomepage .li-card .li-act.locate-btn svg,
+  #returningCustomerHomepage .li-card .li-card-actions > a.li-act:not(.li-act--primary) svg,
+  #returningCustomerHomepage .li-card .li-dir-toggle svg{display:none;}
+  /* Four pills do not fit across a phone: Save is its heart alone (its
+     aria-label still says "Save Giro di Bedolpian"). */
+  #returningCustomerHomepage .li-card .li-act.save-btn{width:36px;padding:0;justify-content:center;flex:none;}
+  #returningCustomerHomepage .li-card .li-act.save-btn span{display:none;}
 }
 
 /* "Steepness ▮▮▮ Steep": how steep the route is, for any dog, in ink and
@@ -525,3 +586,100 @@
 .map-callout #mapCalloutMatch .li-match{width:auto;max-width:170px;box-sizing:border-box;align-self:center;flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 5px;min-height:0;margin:0 12px;padding:7px 12px;border:0;border-radius:12px;background:var(--li-verdict,#2C5C34);color:#fff;text-align:center;}
 .map-callout #mapCalloutMatch .li-match b{max-width:none;color:#fff;font:700 13px/1.25 'Inter',sans-serif;}
 .map-callout #mapCalloutMatch .li-match .li-match-lbl{display:inline;color:#fff;opacity:.92;font:600 12.5px/1.25 'Inter',sans-serif;letter-spacing:0;text-transform:none;white-space:normal;}
+
+/* ---- The filter bar (owner, 2 Dec 2026: "so many filters hidden"). Every
+   filter sits on a row of chips under the search, one tap away; the Filters
+   button and its panel go on the web. A chip that is on turns dark and says
+   its value. On a phone the row scrolls sideways. The phone app keeps its
+   Filters sheet, so all of this is scoped to the web. ---- */
+html:not(.orma-app) #returningCustomerHomepage #liToolbar{
+  grid-template-columns:minmax(0,1fr) auto auto;
+  grid-template-areas:"greet greet greet" "today today today" "nudge nudge nudge" "search search search" "chips chips chips";
+}
+html:not(.orma-app) #returningCustomerHomepage #liToolbar #liFiltersWrap,
+html:not(.orma-app) #returningCustomerHomepage #liInSeason,
+html:not(.orma-app) #returningCustomerHomepage #liActiveChips{display:none;}
+html:not(.orma-app) #returningCustomerHomepage #liChips.li-chiprow{
+  grid-area:chips;display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0;padding:0;
+}
+html.orma-app #returningCustomerHomepage .li-chipmenu-host{display:none;}
+#returningCustomerHomepage .li-chiprow .li-chipwrap{position:static;flex:none;}
+#returningCustomerHomepage .li-chiprow .li-chip{
+  display:inline-flex;align-items:center;gap:6px;height:38px;margin:0;padding:0 14px;
+  border:1px solid #CFCDBE;border-radius:999px;background:#fff;color:var(--ink,#2E4034);
+  font:600 14px/1 'Inter',sans-serif;white-space:nowrap;cursor:pointer;box-shadow:none;
+}
+#returningCustomerHomepage .li-chiprow .li-chip:hover{border-color:var(--ink,#2E4034);}
+#returningCustomerHomepage .li-chiprow .li-chip.on{background:#2E4034;border-color:#2E4034;color:#fff;font-weight:600;}
+#returningCustomerHomepage .li-chiprow .li-chip[aria-expanded="true"] .li-chip-caret{transform:rotate(180deg);}
+#returningCustomerHomepage .li-chiprow .li-chip:focus-visible,
+#returningCustomerHomepage .li-chipmenu button:focus-visible{outline:2px solid var(--accent,#3E7A91);outline-offset:2px;}
+#returningCustomerHomepage .li-chip-clearall{
+  flex:none;height:38px;margin:0 0 0 4px;padding:0 6px;border:0;background:none;cursor:pointer;
+  color:var(--accent,#3E7A91);font:600 14px/1 'Inter',sans-serif;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;
+}
+/* The menu is drawn beside the bar, not inside it, so a sideways-scrolling
+   bar cannot clip it; script.js puts it under its chip. */
+#returningCustomerHomepage .li-chipmenu-host{grid-area:chips;align-self:start;position:relative;height:0;z-index:70;}
+#returningCustomerHomepage .li-chipmenu{
+  position:absolute;top:46px;left:0;width:340px;max-width:100%;box-sizing:border-box;
+  display:flex;flex-direction:column;gap:6px;padding:14px;max-height:min(70vh,560px);overflow-y:auto;
+  border:1px solid #DEDDD0;border-radius:14px;background:#fff;color:var(--ink,#2E4034);
+  box-shadow:0 14px 34px -12px rgba(23,42,28,.35);font-family:'Inter',sans-serif;text-align:left;
+}
+#returningCustomerHomepage .li-chipmenu-kick{margin:6px 0 2px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#59695D;}
+#returningCustomerHomepage .li-chipmenu-kick:first-child{margin-top:0;}
+#returningCustomerHomepage .li-chipmenu-options{display:flex;flex-direction:column;gap:6px;}
+#returningCustomerHomepage .li-chipmenu-options.is-compact{display:grid;grid-template-columns:repeat(auto-fit,minmax(68px,1fr));}
+#returningCustomerHomepage .li-chipopt{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:0;padding:10px 12px;
+  border:1px solid #DEDDD0;border-radius:10px;background:#fff;color:var(--ink,#2E4034);font:inherit;text-align:left;cursor:pointer;
+}
+#returningCustomerHomepage .li-chipopt:hover{border-color:#9FA89E;}
+#returningCustomerHomepage .li-chipopt.on{border-color:#2E4034;box-shadow:inset 0 0 0 1px #2E4034;background:#F5F2E8;}
+#returningCustomerHomepage .li-chipopt.is-empty{opacity:.55;}
+#returningCustomerHomepage .li-chipopt-text{display:flex;flex-direction:column;gap:2px;min-width:0;}
+#returningCustomerHomepage .li-chipopt b{font-size:15px;font-weight:600;line-height:1.25;}
+#returningCustomerHomepage .li-chipopt small{font-size:13px;line-height:1.35;color:#59695D;}
+#returningCustomerHomepage .li-chipopt-count{flex:none;font-size:13px;font-weight:600;color:#59695D;font-variant-numeric:tabular-nums;}
+#returningCustomerHomepage .li-chipmenu-options.is-compact .li-chipopt{justify-content:center;flex-direction:column;gap:2px;padding:8px 6px;text-align:center;}
+#returningCustomerHomepage .li-chipmenu-options.is-compact .li-chipopt-text{align-items:center;}
+#returningCustomerHomepage .li-chipmenu-options.is-compact .li-chipopt b{font-size:14px;}
+#returningCustomerHomepage .li-chipmenu-options.is-compact .li-chipopt-count{font-size:12px;font-weight:500;}
+#returningCustomerHomepage .li-chipmenu-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px;padding-top:12px;border-top:1px solid #EEEDE4;}
+#returningCustomerHomepage .li-chipmenu-clear{margin:0;padding:6px 2px;border:0;background:none;cursor:pointer;color:var(--accent,#3E7A91);font:600 14px/1 'Inter',sans-serif;text-decoration:underline;text-underline-offset:3px;}
+#returningCustomerHomepage .li-chipmenu-clear:disabled{color:#9AA39B;text-decoration:none;cursor:default;}
+#returningCustomerHomepage .li-chipmenu-show{height:38px;margin:0;padding:0 16px;border:0;border-radius:999px;background:#2E4034;color:#fff;font:600 14px/1 'Inter',sans-serif;cursor:pointer;}
+@media (max-width:700px){
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar{
+    grid-template-columns:minmax(0,1fr) auto;
+    grid-template-areas:"greet greet" "today today" "search new" "chips chips" "nudge nudge";
+  }
+  /* Sideways, edge to edge, so the last chip is visibly cut and invites a swipe. */
+  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chiprow{
+    flex-wrap:nowrap;overflow-x:auto;margin:0 -12px;padding:0 12px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  }
+  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chiprow::-webkit-scrollbar{display:none;}
+  #returningCustomerHomepage .li-chiprow .li-chip{height:36px;padding:0 12px;font-size:13.5px;}
+  #returningCustomerHomepage .li-chipmenu{left:0 !important;width:100%;max-height:min(62dvh,520px);}
+}
+#returningCustomerHomepage .li-chiprow .li-chipwrap-more{margin-left:0;}
+#returningCustomerHomepage .li-filter-summary{font:500 14px/1.35 'Inter',sans-serif;color:#59695D;}
+#returningCustomerHomepage .li-filter-summary[hidden]{display:none;}
+html.orma-app #returningCustomerHomepage .li-filter-summary{display:none;}
+
+/* The map's callout says the verdict the way the cards do: a dot and words
+   above the name, no paw, no pill. Its column beside the buttons goes. */
+#returningCustomerHomepage .map-callout{grid-template-columns:142px minmax(0,1fr) 18px;}
+#returningCustomerHomepage .map-callout #mapCalloutMatch{display:block;align-self:auto;grid-column:auto;grid-row:auto;}
+#returningCustomerHomepage .li-verdict{display:flex;align-items:center;gap:8px;color:var(--li-verdict,#2C5C34);font:700 14px/1.3 'Inter',sans-serif;}
+#returningCustomerHomepage .li-verdict-dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--li-verdict,#2C5C34);}
+#returningCustomerHomepage .map-callout .li-verdict{font-size:13px;}
+@media (max-width:640px){
+  #returningCustomerHomepage .map-callout{grid-template-columns:86px minmax(0,1fr) 22px;}
+}
+@media (max-width:380px){
+  #returningCustomerHomepage .li-card .li-act{padding:0 9px;font-size:12.5px;}
+  #returningCustomerHomepage .li-card .li-act--primary{padding:0 12px;}
+  #returningCustomerHomepage .li-card .li-card-actions{gap:4px;}
+}

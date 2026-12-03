@@ -49,7 +49,7 @@ describe('primary section page headers', () => {
     expect(css).toMatch(/@media\(max-width:760px\)/);
     expect(css).toMatch(/\.section-page-subtitle\s*\{[^}]*white-space:normal;[^}]*text-wrap:pretty;/s);
     expect(css).not.toMatch(/\.section-page-subtitle\s*\{[^}]*text-overflow:ellipsis;/s);
-    expect(css).toMatch(/\.section-page-head h1\s*\{[^}]*font-size:38px;/s);
+    expect(css).toMatch(/\.section-page-head h1\s*\{[^}]*font-size:var\(--text-title\);/s);
   });
 
   test.each(['collections.html', 'safety-guide.html', 'journal.html'])('%s follows the Browse trails horizontal canvas', file => {

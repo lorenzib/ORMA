@@ -7,132 +7,132 @@
       "operator": "Seiser Alm Marketing",
       "url": "https://www.seiseralm.it/liftssummer",
       "accessedAt": "2026-11-09",
-      "datesFor": "2026",
+      "datesFor": "2026/27",
       "periods": [
         {
           "from": "05-22",
           "to": "11-02"
+        },
+        {
+          "from": "12-04",
+          "to": "04-04"
         }
       ],
-      "knownMonths": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
+      "winter": {
+        "operator": "Seiser Alm Marketing",
+        "url": "https://www.seiseralm.it/de/info-service/mobilitaet/seiser-alm-bahn-winter.html",
+        "accessedAt": "2026-11-28"
+      }
     },
     "seiser-alm-bahn-ortisei": {
       "name": "Seiser Alm cable car (Ortisei – Mont Sëuc)",
       "operator": "Seiser Alm Marketing",
       "url": "https://www.seiseralm.it/liftssummer",
       "accessedAt": "2026-11-09",
-      "datesFor": "2026",
+      "datesFor": "2026/27",
       "periods": [
         {
           "from": "05-01",
           "to": "11-02"
+        },
+        {
+          "from": "12-04",
+          "to": "04-04"
         }
       ],
-      "knownMonths": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
+      "winter": {
+        "operator": "Val Gardena tourism, open lifts",
+        "url": "https://www.valgardena.it/de/winterurlaub-dolomiten/pisten-lifte-groeden/offene-anlagen/",
+        "accessedAt": "2026-11-28"
+      }
     },
     "puflatsch-telemix": {
       "name": "Puflatsch–Bullaccia Telemix",
       "operator": "Seiser Alm Marketing",
       "url": "https://www.seiseralm.it/liftssummer",
       "accessedAt": "2026-11-09",
-      "datesFor": "2026",
+      "datesFor": "2026/27",
       "periods": [
         {
           "from": "05-22",
           "to": "10-18"
+        },
+        {
+          "from": "12-04",
+          "to": "04-04"
         }
       ],
-      "knownMonths": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
+      "winter": {
+        "operator": "Val Gardena tourism, open lifts",
+        "url": "https://www.valgardena.it/de/winterurlaub-dolomiten/pisten-lifte-groeden/offene-anlagen/",
+        "accessedAt": "2026-11-28"
+      }
     },
     "col-raiser": {
       "name": "Col Raiser gondola",
       "operator": "Südtirol.com, summer 2026 lift times",
       "url": "https://www.suedtirol.com/sommer/oeffnungszeiten-seilbahnen",
       "accessedAt": "2026-11-09",
-      "datesFor": "2026",
+      "datesFor": "2026/27",
       "periods": [
         {
           "from": "05-22",
           "to": "11-01"
+        },
+        {
+          "from": "12-04",
+          "to": "04-04"
         }
       ],
-      "knownMonths": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
+      "winter": {
+        "operator": "Val Gardena tourism, open lifts",
+        "url": "https://www.valgardena.it/de/winterurlaub-dolomiten/pisten-lifte-groeden/offene-anlagen/",
+        "accessedAt": "2026-11-28"
+      }
     },
     "seceda": {
       "name": "Seceda cable car",
       "operator": "Südtirol.com, summer 2026 lift times",
       "url": "https://www.suedtirol.com/sommer/oeffnungszeiten-seilbahnen",
       "accessedAt": "2026-11-09",
-      "datesFor": "2026",
+      "datesFor": "2026/27",
       "periods": [
         {
           "from": "05-22",
           "to": "11-02"
+        },
+        {
+          "from": "12-04",
+          "to": "04-04"
         }
       ],
-      "knownMonths": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
+      "winter": {
+        "operator": "Seceda cable cars",
+        "url": "https://www.seceda.it/",
+        "accessedAt": "2026-11-28"
+      }
     },
     "resciesa": {
       "name": "Resciesa funicular",
       "operator": "Südtirol.com, summer 2026 lift times",
       "url": "https://www.suedtirol.com/sommer/oeffnungszeiten-seilbahnen",
       "accessedAt": "2026-11-09",
-      "datesFor": "2026",
+      "datesFor": "2026/27",
       "periods": [
         {
           "from": "05-16",
           "to": "10-11"
+        },
+        {
+          "from": "12-19",
+          "to": "03-31"
         }
       ],
-      "knownMonths": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
+      "winter": {
+        "operator": "Val Gardena tourism, open lifts",
+        "url": "https://www.valgardena.it/de/winterurlaub-dolomiten/pisten-lifte-groeden/offene-anlagen/",
+        "accessedAt": "2026-11-28"
+      }
     },
     "piz-sorega": {
       "name": "Piz Sorega gondola",
@@ -161,44 +161,44 @@
       "operator": "Südtirol.com, summer 2026 lift times",
       "url": "https://www.suedtirol.com/sommer/oeffnungszeiten-seilbahnen",
       "accessedAt": "2026-11-09",
-      "datesFor": "2026",
+      "datesFor": "2026/27",
       "periods": [
         {
           "from": "05-23",
           "to": "11-08"
+        },
+        {
+          "from": "11-28",
+          "to": "04-04"
         }
       ],
-      "knownMonths": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
+      "winter": {
+        "operator": "3 Zinnen Dolomites cable cars",
+        "url": "https://www.dreizinnen.com/en/the-cable-cars/info-service/operating-times-cable-cars",
+        "accessedAt": "2026-11-28"
+      }
     },
     "rotwand": {
       "name": "Rotwand gondola",
       "operator": "Südtirol.com, summer 2026 lift times",
       "url": "https://www.suedtirol.com/sommer/oeffnungszeiten-seilbahnen",
       "accessedAt": "2026-11-09",
-      "datesFor": "2026",
+      "datesFor": "2026/27",
       "periods": [
         {
           "from": "05-23",
           "to": "11-01"
+        },
+        {
+          "from": "11-28",
+          "to": "04-04"
         }
       ],
-      "knownMonths": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
+      "winter": {
+        "operator": "3 Zinnen Dolomites cable cars",
+        "url": "https://www.dreizinnen.com/en/the-cable-cars/info-service/operating-times-cable-cars",
+        "accessedAt": "2026-11-28"
+      }
     },
     "taser": {
       "name": "Taser cable car",
@@ -370,44 +370,44 @@
       "operator": "Impianti Averau (5torri.it), summer 2026",
       "url": "https://5torri.it/IT/p38-Impianti-di-risalita-Estate",
       "accessedAt": "2026-11-10",
-      "datesFor": "2026",
+      "datesFor": "2026/27",
       "periods": [
         {
           "from": "06-06",
           "to": "10-11"
+        },
+        {
+          "from": "12-04",
+          "to": "04-04"
         }
       ],
-      "knownMonths": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
+      "winter": {
+        "operator": "5 Torri lifts",
+        "url": "https://5torri.it/IT/p5-Impianti-di-risalita-Inverno",
+        "accessedAt": "2026-11-28"
+      }
     },
     "catinaccio": {
       "name": "Catinaccio cable car (Vigo – Ciampedie)",
       "operator": "Catinaccio Buffaure, summer 2026",
       "url": "https://catinacciobuffaure.it/catinaccio/informazioni/",
       "accessedAt": "2026-11-10",
-      "datesFor": "2026",
+      "datesFor": "2026/27",
       "periods": [
         {
           "from": "05-30",
           "to": "10-04"
+        },
+        {
+          "from": "12-04",
+          "to": "03-29"
         }
       ],
-      "knownMonths": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
+      "winter": {
+        "operator": "Catinaccio Buffaure lifts",
+        "url": "https://catinacciobuffaure.it/inverno/catinaccio/informazioni/",
+        "accessedAt": "2026-11-28"
+      }
     },
     "helmissimo": {
       "name": "Helmissimo gondola (Vierschach – Helm)",
@@ -435,22 +435,22 @@
       "operator": "Südtirol.com, summer 2026 lift times",
       "url": "https://www.suedtirol.com/sommer/oeffnungszeiten-seilbahnen",
       "accessedAt": "2026-11-10",
-      "datesFor": "2026",
+      "datesFor": "2026/27",
       "periods": [
         {
           "from": "05-16",
           "to": "11-08"
+        },
+        {
+          "from": "11-28",
+          "to": "04-11"
         }
       ],
-      "knownMonths": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
+      "winter": {
+        "operator": "Kronplatz lift opening times, winter 2026/27",
+        "url": "https://www.kronplatz.com/kronplatz/skirama/allgemein/betriebszeiten/Punkte_Anlagen%20Winter%202026_27.pdf",
+        "accessedAt": "2026-11-28"
+      }
     },
     "spinale-campiglio": {
       "name": "Spinale gondola (Madonna di Campiglio)",

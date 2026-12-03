@@ -287,7 +287,7 @@
       ? window.DoloPawsDiscoveryState.trailHref(t.id, canonicalBrowseState())
       : 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(t.id) : (t.id)));
   }
-  function valleyOf(t) { return t.valley || t.area || ''; }
+  function valleyOf(t) { return t.valley ? tx(t.valley) : (t.area || ''); }
 
   function filterCount() {
     return [state.duration !== 'day', state.dist !== 'any', state.diff !== 'any', state.terrain !== 'any',
@@ -468,6 +468,10 @@
   }
 
   function renderGuestBar() {
+    // On phones the bar is one strip with one sentence (homepage-editorial.css):
+    // the sub line when no dog is chosen, the title once one is.
+    var bar = el.guestTitle && el.guestTitle.closest('.hp-guestbar');
+    if (bar) bar.setAttribute('data-guest-state', state.dog === 'custom' && state.custom ? 'custom' : state.dog === 'medium' ? 'medium' : 'preview');
     if (state.dog === 'custom' && state.custom) {
       var custom = { name: state.custom.meta.name };
       el.guestTitle.textContent = t('hp.guest.custom.title', 'Scores are personalised for {name}.', custom);

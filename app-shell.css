@@ -396,3 +396,118 @@ html.orma-app body.app-welcome-open{overflow:hidden;}
 .app-health-facts{color:#59695D;}
 .app-health-saved{margin-top:2px;padding:2px 8px;border-radius:999px;background:#E4EFDF;color:#234A2E;font-size:12px;font-weight:600;}
 .app-health-empty,.app-health-wait{margin:8px 0 0;padding:12px 14px;border-radius:12px;background:#F1EFE8;font-size:14px;line-height:1.5;}
+
+/* Explore and Trails (app-screens.js): the title bar Saved and You have, in
+   place of the website header and the guest banner; one "Where" button for
+   Country, Region and Valley that opens a sheet; the season's chips on
+   Explore; the List/Map switch in the Trails title bar and short cards, so
+   the first trail is on the first screen. */
+:root{--app-titlebar:calc(54px + env(safe-area-inset-top,0px));}
+html.orma-app body.app-explore-hub .topnav,
+html.orma-app body.app-explore-hub .dog-profile-banner,
+html.orma-app body.app-trails-hub .topnav,
+html.orma-app body.app-trails-hub .dog-profile-banner,
+html.orma-app body.app-trails-hub #browseGuestBar,
+html.orma-app body.app-trails-hub .browse-design-head,
+html.orma-app body.app-trails-hub .browse-compare-note,
+html.orma-app body.app-trails-hub #browseSavedOnly,
+html.orma-app body.app-trails-hub .browse-location-breadcrumb,
+html.orma-app body.app-trails-hub .site-footer{display:none !important;}
+.app-titlebar{display:flex;align-items:center;gap:10px;height:var(--app-titlebar);padding:env(safe-area-inset-top,0px) 16px 0;box-sizing:border-box;background:#26352A;}
+.app-titlebar-title{flex:1;min-width:0;margin:0;font:700 22px 'Bricolage Grotesque',sans-serif;color:#F5F2E8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.app-titlebar-end{flex:none;display:flex;align-items:center;gap:8px;}
+.app-dog-pill{display:inline-flex;align-items:center;gap:6px;min-height:34px;max-width:46vw;padding:0 12px;box-sizing:border-box;border-radius:999px;
+  background:#E5EFE7;color:#24462E;text-decoration:none;font:600 13px 'Inter',sans-serif;white-space:nowrap;}
+.app-dog-pill span{overflow:hidden;text-overflow:ellipsis;}
+.app-dog-pill svg{flex:none;}
+.app-titlebar .app-dog-pill{background:rgba(245,242,232,.14);color:#F5F2E8;border:1px solid rgba(245,242,232,.3);}
+
+/* Explore: the title bar is pinned above the phone homepage's toolbar, which
+   homepage-mobile.js pins under the (now hidden) website header. */
+@media (max-width:700px){
+  html.orma-app body.app-explore-hub .app-titlebar{position:fixed;top:0;left:0;right:0;z-index:71;}
+  html.orma-app body.app-explore-hub.mhome-active .li-toolbar{top:var(--app-titlebar);}
+  html.orma-app body.app-explore-hub.mhome-active .li-map{top:calc(var(--mhome-top,62px) + var(--app-titlebar));}
+  html.orma-app body.app-explore-hub.mhome-active.li-location-needed .li-location-gate{margin-top:calc(var(--app-titlebar) + 14px);}
+  html.orma-app body.app-explore-hub.mhome-active .li-menu{max-height:min(286px,calc(100dvh - var(--mhome-top,62px) - var(--app-titlebar) - 90px));}
+}
+html.orma-app body.app-explore-hub.mhome-active #returningCustomerHomepage #liToolbar{
+  grid-template-areas:"greet greet" "today today" "search filters" "where where" "nudge nudge";
+}
+html.orma-app body.app-explore-hub #liToolbar .app-where-row{grid-area:where;display:flex;align-items:center;gap:8px;min-width:0;margin:0 -10px;padding:0 10px 1px;
+  overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+html.orma-app body.app-explore-hub #liToolbar .app-where-row::-webkit-scrollbar{display:none;}
+
+.app-where{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:38px;max-width:62vw;padding:0 12px;box-sizing:border-box;border:1px solid #DEDDD0;border-radius:999px;
+  background:#fff;color:#2E4034;font:600 13px 'Inter',sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+.app-where svg{flex:none;color:#3E7A91;}
+.app-where svg:last-child{color:#59695D;}
+.app-where-k{flex:none;color:#59695D;font-weight:500;}
+.app-where-v{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.app-season{display:flex;align-items:center;gap:6px;flex:none;}
+.app-season-label{display:inline-flex;align-items:center;gap:5px;flex:none;padding-left:4px;color:#59695D;font:600 12px 'Inter',sans-serif;white-space:nowrap;}
+.app-season-label svg{color:#3E7A91;}
+.app-season-chip{flex:none;display:inline-flex;align-items:center;min-height:34px;padding:0 12px;box-sizing:border-box;border:1px solid #DEDDD0;border-radius:999px;
+  background:#F5F2E8;color:#2E4034;text-decoration:none;font:600 12.5px 'Inter',sans-serif;white-space:nowrap;}
+
+/* The Where sheet: the page's own pickers, one under the other, each list
+   opening in place inside the sheet rather than floating off its edge. */
+.app-sheet{position:fixed;inset:0;z-index:120;}
+.app-sheet[hidden]{display:none;}
+.app-sheet-scrim{position:absolute;inset:0;background:rgba(24,39,29,.45);}
+.app-sheet-panel{position:absolute;left:0;right:0;bottom:0;max-height:calc(100dvh - var(--app-titlebar));overflow-y:auto;box-sizing:border-box;
+  padding:10px 16px calc(18px + env(safe-area-inset-bottom,0px));border-radius:18px 18px 0 0;background:#F5F2E8;box-shadow:0 -10px 30px rgba(24,39,29,.2);}
+.app-sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;}
+.app-sheet-title{margin:0;font:700 20px 'Bricolage Grotesque',sans-serif;color:#2E4034;}
+.app-sheet-done{min-height:36px;padding:0 16px;border:0;border-radius:10px;background:#2E4034;color:#fff;font:600 13px 'Inter',sans-serif;cursor:pointer;}
+.app-sheet-sub{margin:0 0 12px;font:400 13px/1.4 'Inter',sans-serif;color:#59695D;}
+.app-sheet .li-area-pickers,
+.app-sheet .browse-area-controls{display:flex !important;flex-direction:column;align-items:stretch;gap:10px;width:100%;}
+.app-sheet .li-area-picker,
+.app-sheet .browse-geo-group,
+.app-sheet .area-select-shell{display:block;width:100%;max-width:none;}
+.app-sheet .browse-geo-label{display:none;}
+.app-sheet .area-select-trigger{width:100%;min-height:48px;padding:0 14px;justify-content:space-between;font-size:14px;}
+.app-sheet .area-select-trigger__kicker{display:inline !important;margin-right:8px;}
+.app-sheet .area-select-trigger__label{display:inline !important;}
+.app-sheet .area-select-menu,
+.app-sheet .geo-filter-control .area-select-menu{position:static;width:100%;max-height:38dvh;margin-top:6px;transform:none;box-shadow:none;}
+
+/* Trails: search, then Where, Filters and the dog, then the list. */
+@media (max-width:700px){
+  html.orma-app body.app-trails-hub .browse-view-toggle{display:grid;margin:0;min-width:132px;padding:3px;border:0;background:rgba(245,242,232,.14);}
+  html.orma-app body.app-trails-hub .browse-view-toggle button{min-height:30px;color:#F5F2E8;font-size:12.5px;}
+  html.orma-app body.app-trails-hub .browse-view-toggle button.on{background:#F5F2E8;color:#26352A;box-shadow:none;}
+}
+html.orma-app body.app-trails-hub .browse-design-wrap{padding-top:10px;}
+html.orma-app body.app-trails-hub .browse-primary-controls{margin-bottom:10px;padding:0;border:0;background:none;box-shadow:none;}
+html.orma-app body.app-trails-hub #browseTools{display:grid;grid-template-columns:minmax(0,auto) auto minmax(0,1fr);align-items:center;gap:8px;padding:0;border:0;background:none;box-shadow:none;}
+html.orma-app body.app-trails-hub #browseTools .browse-search-group{order:-1;grid-column:1/-1;}
+html.orma-app body.app-trails-hub #browseTools .app-where{min-width:0;max-width:100%;}
+html.orma-app body.app-trails-hub #browseTools #browseFiltersBtn{min-height:38px;width:auto;}
+/* The dog sits at the end of the row; the pin says "where", so the word
+   itself is left to the button's label to make room for it. */
+html.orma-app body.app-trails-hub #browseTools .app-where-k{display:none;}
+html.orma-app body.app-trails-hub #browseTools .app-dog-pill{justify-self:end;min-width:0;max-width:100%;min-height:38px;}
+
+/* Short cards: a 96 px photo beside the name, verdict and facts. The whole
+   card opens the trail; Compare stays on the website. */
+html.orma-app body.app-trails-hub .tcard{display:grid;grid-template-columns:96px minmax(0,1fr);grid-template-areas:"ph name" "ph verdict" "ph meta" "chips chips" "reason reason";
+  align-content:start;column-gap:12px;row-gap:3px;padding:10px;}
+html.orma-app body.app-trails-hub .tcard:hover{transform:none;}
+html.orma-app body.app-trails-hub .tcard__photo,
+html.orma-app body.app-trails-hub .tcard__body{display:contents;}
+html.orma-app body.app-trails-hub .tcard__photo > .trail-visual{grid-area:ph;align-self:start;width:96px;height:96px;border-radius:10px;overflow:hidden;}
+html.orma-app body.app-trails-hub .tcard__photo .trail-visual-placeholder-label{display:none;}
+html.orma-app body.app-trails-hub .tcard__name{grid-area:name;align-self:end;font-size:16px;}
+html.orma-app body.app-trails-hub .tcard__name::after{content:"";position:absolute;inset:0;}
+html.orma-app body.app-trails-hub .tcard__verdict{grid-area:verdict;position:static;justify-self:start;max-width:100%;padding:0;background:none;box-shadow:none;border:0;font-size:13px;}
+html.orma-app body.app-trails-hub .tcard__verdict small{display:none;}
+html.orma-app body.app-trails-hub .tcard__meta{grid-area:meta;align-self:start;}
+html.orma-app body.app-trails-hub .tcard__chips{grid-area:chips;margin-top:6px;}
+html.orma-app body.app-trails-hub .tcard__chips:empty{display:none;}
+html.orma-app body.app-trails-hub .tcard__reason{grid-area:reason;margin-top:4px;}
+html.orma-app body.app-trails-hub .tcard__chips a,
+html.orma-app body.app-trails-hub .tcard__chips button,
+html.orma-app body.app-trails-hub .tcard__reason a{position:relative;z-index:1;}
+html.orma-app body.app-trails-hub .tcard__foot{display:none;}
