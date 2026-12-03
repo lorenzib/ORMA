@@ -3013,6 +3013,16 @@
       "name": "The malghe of the upper Val Calamento, from Malga Valtrighetta",
       "slug": "alta-val-calamento-malga-cagnon",
       "gloss": "the forest road from Malga Valtrighetta up the upper Val Calamento, through pastures dotted with huts to Malga Cagnon di Sotto and on past the Campìo bog to Malga Cagnon di Sopra below Monte Croce, and back the same way"
+    },
+    "valsugana-lago-di-erdemolo-frotten": {
+      "name": "From Frotten to the Lago di Erdemolo",
+      "slug": "frotten-maso-erdemolo-lago-di-erdemolo",
+      "gloss": "from the car park at Frotten above Palù del Fersina, up the closed road through the woods and across the Fersina stream past Maso Erdemolo, then on a steeper path to the small pass above the Lago di Erdemolo and its little hut at 2,024 m, and back the same way"
+    },
+    "valsugana-vezzena-anello-verle": {
+      "name": "The malghe loop around the Verle hill on the Vezzena plateau",
+      "slug": "altopiano-di-vezzena-anello-del-verle",
+      "gloss": "a gentle loop from Passo Vezzena along the Via dei Forti past the First World War fort of Busa Verle, then on farm tracks across the alpine pastures and malghe of the Vezzena plateau around the Verle hill, to the sound of cowbells"
     }
   }
 }

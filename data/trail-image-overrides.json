@@ -11333,6 +11333,23 @@
       }
     },
     {
+      "id": "valsugana-lago-di-erdemolo-frotten",
+      "approvedReviewId": "commons-valsugana-lago-di-erdemolo-frotten-on-route",
+      "approvedAt": "2026-12-03T13:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-2809085.jpg",
+        "heroImage": "images/trails/trentino-2809085.jpg",
+        "imageAlt": "A plain stone hut with red-checked tablecloths and a striped umbrella on its terrace, a hiker at the door, and a green grassy slope with rocks behind",
+        "imageCredit": "The little Rifugio Lago di Erdemolo, at the top of the walk",
+        "imageCreditText": "The little Rifugio Lago di Erdemolo, at the top of the walk by André-Jan",
+        "imageCreator": "André-Jan",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio-Erdemolo.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valsugana-malghe-alta-val-calamento",
       "approvedReviewId": "commons-valsugana-malghe-alta-val-calamento-on-route",
       "approvedAt": "2026-12-03T13:00:00.000Z",
@@ -11380,6 +11397,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Fontana_rifugio_Sette_Selle_Lagorai_Trentino.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valsugana-vezzena-anello-verle",
+      "approvedReviewId": "commons-valsugana-vezzena-anello-verle-on-route",
+      "approvedAt": "2026-12-03T13:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-56417629.jpg",
+        "heroImage": "images/trails/trentino-56417629.jpg",
+        "imageAlt": "The long, battered concrete wall of an old fort with dark window openings stands behind a rusty fence on a stony pasture, with a wooded hill and blue sky behind",
+        "imageCredit": "The west side of Forte Verle, the First World War fort beside the loop near Passo Vezzena",
+        "imageCreditText": "The west side of Forte Verle, the First World War fort beside the loop near Passo Vezzena by Matteo Ianeselli",
+        "imageCreator": "Matteo Ianeselli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Levico_Terme-Forte_Verle_(Werk_Verle)-west-1.jpg",
         "imageSourceType": "licensed-source"
       }
     },

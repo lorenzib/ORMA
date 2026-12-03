@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "valsugana-rifugio-sette-selle-palu",
   "name": "From Palù del Fersina to the Rifugio Sette Selle",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T13:23:47.635Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T14:17:33.663Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 723854,
@@ -233,7 +233,7 @@
       "label": "From Palù del Fersina to the Rifugio Sette Selle safety information",
       "url": "safety.json",
       "bytes": 3618,
-      "sha256": "3d6d7123ba48dca9ce1aea1c921ee641933d12b0c22703884ad50da4495064ed"
+      "sha256": "aabe293329e6e3b0e6bb9cf62600bdf833ec29b64528d7d9283c8203d1c552dc"
     }
   ]
 }

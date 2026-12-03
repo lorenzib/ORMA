@@ -471,8 +471,13 @@ describe('the existing-site verification boundary',()=>{
     // Valsugana e Lagorai: the Passo 5 Croci loop from Ponte Conseria, the
     // Rifugio Sette Selle from Palù del Fersina, and the malghe of the
     // upper Val Calamento.
-    expect(catalogue).toHaveLength(728);
-    expect(currentSiteTrails(catalogue)).toHaveLength(726);
+    // Then 730 and 728 with five Trentino walks from APT Valsugana e
+    // Lagorai: the Passo 5 Croci loop from Ponte Conseria, the Rifugio
+    // Sette Selle from Palù del Fersina, the malghe of the upper Val
+    // Calamento, the Lago di Erdemolo from Frotten, and the malghe loop
+    // around the Verle hill on the Vezzena plateau.
+    expect(catalogue).toHaveLength(730);
+    expect(currentSiteTrails(catalogue)).toHaveLength(728);
   });
 
   test('requires the artwork the public trail page needs',()=>{

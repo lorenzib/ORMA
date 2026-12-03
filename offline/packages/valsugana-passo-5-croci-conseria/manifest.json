@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "valsugana-passo-5-croci-conseria",
   "name": "Passo 5 Croci loop from Ponte Conseria in the Val Campelle",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T13:22:12.996Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T14:17:32.934Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 960492,
@@ -233,7 +233,7 @@
       "label": "Passo 5 Croci loop from Ponte Conseria in the Val Campelle safety information",
       "url": "safety.json",
       "bytes": 2793,
-      "sha256": "484493148e0b8e1439a87c62ca2595e68563b0746b218fc62f850230f1ef1a51"
+      "sha256": "4d921e57c3607d128571602791b82e6c2707a588c1db297b27cd0934b0eb14ed"
     }
   ]
 }

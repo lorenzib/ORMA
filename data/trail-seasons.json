@@ -10900,6 +10900,21 @@
         "highPoint": 1919
       }
     },
+    "valsugana-lago-di-erdemolo-frotten": {
+      "highPoint": 1978,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1978
+      }
+    },
     "valsugana-malghe-alta-val-calamento": {
       "highPoint": 1850,
       "snow": {
@@ -10944,6 +10959,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1993
+      }
+    },
+    "valsugana-vezzena-anello-verle": {
+      "highPoint": 1491,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1491
       }
     },
     "valsusa-bruzolo-anello-chiotetti": {

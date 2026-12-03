@@ -86490,7 +86490,7 @@
     'valsugana-passo-5-croci-conseria': {
       // Hand audit: 3 December 2026, verified on arrival (APT Valsugana e Lagorai batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 22)).
       // APT Valsugana e Lagorai on Outdooractive: “Trekking - Passo 5 Croci, il cuore verde della Catena del Lagorai”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
-      // A loop as the board draws it (8.4 km, 545 m up and down, 3:40 h, Media, E); drawn 8.8 km on OSM (up the Valsorda and Cinque Croci forest roads, down SAT 326 by Malga Conseria). Access: the page warns that from 1 August to 15 October the forest road to Ponte Conseria is open only to residents with a permit; visitors park at the paid car park at località Hotel and add 4 km and 150 m up (tips line). Commune: in the Val Campelle (Comunità Valsugana e Tesino); no commune police or animal regulation with a dog rule found online. Natura 2000 not checked (EEA down 2–3 Dec 2026); no park or reserve on OSM. Roads: none; the first 0.7 km is the asphalted forest road (track), then gravel forest roads, then path. OSM sac_scale: 2.5 km mountain_hiking (T2) on the descent: caution line. Shade 65% (full forest relations fetched). Top 2,018 m: summer walk. Photo: the five crosses at Passo 5 Croci with Cima d’Asta behind, Commons, 10 m from the line.
+      // A loop as the board draws it (8.4 km, 545 m up and down, 3:40 h, Media, E); drawn 8.8 km on OSM (up the Valsorda and Cinque Croci forest roads, down SAT 326 by Malga Conseria). Access: the page warns that from 1 August to 15 October the forest road to Ponte Conseria is open only to residents with a permit; visitors park at the paid car park at località Hotel and add 4 km and 150 m up (tips line). Commune: in the Val Campelle (Comunità Valsugana e Tesino); no commune police or animal regulation with a dog rule found online. Natura 2000 not checked (EEA down 2–3 Dec 2026); no park or reserve on OSM. Roads: none; the first 0.7 km is the asphalted forest road (track), then gravel forest roads, then path. OSM sac_scale: 2.5 km mountain_hiking (T2) on the descent: caution line. Shade 39% on OSM woods (full forest relations, clearings excluded). Top 2,018 m: summer walk. Photo: the five crosses at Passo 5 Croci with Cima d’Asta behind, Commons, 10 m from the line.
       // The stored line follows the board’s own line, 100% each way.
       area: "Val Campelle – Ponte Conseria – Passo 5 Croci (Lagorai)",
       distance: 8.4,
@@ -86534,12 +86534,12 @@
         ],
         date: '2026-12-03'
       },
-      shadeCoverage: 65,
+      shadeCoverage: 39,
       heatRisk: 'low',
       exposure: false,
       surfaceHazards: ["The descent on SAT 326 is a mountain path (about 2.5 km graded T2): wear proper shoes and take the steeper stretches slowly with your dog","Cattle graze the pastures below the pass in summer: keep your dog close near the herds and away from calves","From 1 August to 15 October the road to Ponte Conseria is closed to visitors’ cars: the walk from the Hotel car park adds about 4 km and 150 m of climb"],
       terrainType: "Forest roads up, a mountain path down",
-      shadeDescription: "In fir woods for most of the forest-road climb and the descent; open pastures near the pass.",
+      shadeDescription: "Fir woods on the lower forest road and on the descent; the upper road crosses open pastures up to the pass.",
       terrainDescription: "A loop at the green heart of the Lagorai range. From the head of the Val Campelle a forest road climbs gently through fir woods that thin out into pastures, past Malga Valsorda, to Passo 5 Croci, named for its five crosses, looking out over the Lagorai and the granite mass of Cima d’Asta. The way down follows SAT path 326 past Malga Conseria, with the Rifugio Conseria a short detour for a break.",
       waterDescription: "The Rifugio Conseria, a short detour near Malga Conseria, serves food and drink; the page lists no fountain. Bring water and a bowl for your dog.",
       dogNotes: "Cattle graze the pastures near Passo 5 Croci in summer: keep your dog close near the herds.",
@@ -86555,7 +86555,7 @@
       // Hand audit: 3 December 2026, verified on arrival (APT Valsugana e Lagorai batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 22)).
       // APT Valsugana e Lagorai on Outdooractive: “Escursione al Rifugio Sette Selle”, drawn there and back on 45 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
-      // There and back the same way: the board’s line goes from Palù del Fersina up to the Rifugio Sette Selle and back (the page says “Per il ritorno, segui lo stesso percorso a ritroso”), and its 8.4 km already includes the return (619 m up, 620 m down; no doubling); drawn 8.5 km. Commune: Palù del Fersina (Palai en Bersntol), 7 of 7 points; no commune police or animal regulation with a dog rule found online. Natura 2000 not checked (EEA down 2–3 Dec 2026); no park or reserve on OSM. Roads: 80 m of the SP135 at the start and 2.15 km of village lane to Frotten (unclassified, 25%), no tertiary-or-bigger stretch of 300 m; the board notes a path running parallel to the lane. OSM sac_scale: 4.8 km mountain_hiking (T2): caution line. Shade 62%. Top 2,014 m: summer walk. Photo: the carved wooden fountain on the path at the Rifugio Sette Selle, Commons, 12 m from the line.
+      // There and back the same way: the board’s line goes from Palù del Fersina up to the Rifugio Sette Selle and back (the page says “Per il ritorno, segui lo stesso percorso a ritroso”), and its 8.4 km already includes the return (619 m up, 620 m down; no doubling); drawn 8.5 km. Commune: Palù del Fersina (Palai en Bersntol), 7 of 7 points; no commune police or animal regulation with a dog rule found online. Natura 2000 not checked (EEA down 2–3 Dec 2026); no park or reserve on OSM. Roads: 80 m of the SP135 at the start and 2.15 km of village lane to Frotten (unclassified, 25%), no tertiary-or-bigger stretch of 300 m; the board notes a path running parallel to the lane. OSM sac_scale: 4.8 km mountain_hiking (T2): caution line. Shade 51% on OSM woods (clearings excluded). Top 2,014 m: summer walk. Photo: the carved wooden fountain on the path at the Rifugio Sette Selle, Commons, 12 m from the line.
       // The stored line follows the board’s own line, 100% each way.
       area: "Palù del Fersina – Frotten – Rifugio Sette Selle (Mòcheni valley, Lagorai)",
       distance: 8.4,
@@ -86599,7 +86599,7 @@
         ],
         date: '2026-12-03'
       },
-      shadeCoverage: 62,
+      shadeCoverage: 51,
       heatRisk: 'low',
       exposure: false,
       surfaceHazards: ["About 4.8 km of SAT 343 is graded T2 (mountain path): wear proper shoes and take the steeper stretches slowly with your dog","The first 2 km follow the village lane to Frotten, open to local traffic: keep your dog on a short lead there, or take the parallel path","The top is at 2,014 m: snow can lie on the upper path until early summer and come back in October; check conditions before you go"],
@@ -86620,7 +86620,7 @@
       // Hand audit: 3 December 2026, verified on arrival (APT Valsugana e Lagorai batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 22)).
       // APT Valsugana e Lagorai on Outdooractive: “MALGHE DELL’ALTA VAL CALAMENTO”, drawn there and back on 20 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
-      // There and back the same way: the board’s line goes from Malga Valtrighetta to Malga Cagnon di Sopra and back (“Il ritorno si effettua lungo l’itinerario di andata”), and its 12 km already includes the return (440 m up, 444 m down; no doubling). The same board’s shorter “Malga Cagnon” walk (6139133) lies wholly on this line and is not built as its own walk. Commune: Telve (Overpass, start point; Comunità Valsugana e Tesino along the line); no commune police or animal regulation with a dog rule found online. The WWF Oasi Valtrigona is 608 m from the line at its nearest; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: none; the whole walk is the Valtrighetta – Cagnon forest road (track, asphalt to Malga Cagnon di Sotto then gravel), 60 m service road at the car park. OSM sac_scale none; Facile, suitable for an off-road pushchair. Shade 9%: open pastures. Top 1,883 m: summer walk. Photo: Malga Cagnon di Sotto under snow, Commons (Panoramio), 12 m from the line.
+      // There and back the same way: the board’s line goes from Malga Valtrighetta to Malga Cagnon di Sopra and back (“Il ritorno si effettua lungo l’itinerario di andata”), and its 12 km already includes the return (440 m up, 444 m down; no doubling). The same board’s shorter “Malga Cagnon” walk (6139133) lies wholly on this line and is not built as its own walk. Commune: Telve (Overpass, start point; Comunità Valsugana e Tesino along the line); no commune police or animal regulation with a dog rule found online. The WWF Oasi Valtrigona is 608 m from the line at its nearest; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: none; the whole walk is the Valtrighetta – Cagnon forest road (track, asphalt to Malga Cagnon di Sotto then gravel), 60 m service road at the car park. OSM sac_scale none; Facile, suitable for an off-road pushchair. Shade 10%: open pastures. Top 1,883 m: summer walk. Photo: Malga Cagnon di Sotto under snow, Commons (Panoramio), 12 m from the line.
       // The stored line follows the board’s own line, 100% each way.
       area: "Val Calamento – Malga Valtrighetta – Malga Cagnon (Lagorai)",
       distance: 12,
@@ -86664,7 +86664,7 @@
         ],
         date: '2026-12-03'
       },
-      shadeCoverage: 9,
+      shadeCoverage: 10,
       heatRisk: 'moderate',
       exposure: false,
       surfaceHazards: ["The road crosses open pastures with little shade: on warm days set off early, and bring water for your dog","Cattle graze the pastures around the malghe in summer: keep your dog close near the herds and away from calves","It is 12 km in all: turn back at Malga Cagnon di Sotto for a shorter walk of about 8 km"],
@@ -86680,6 +86680,135 @@
       ],
       startPoint: { lat: 46.153606, lng: 11.439538, label: "The car park at Malga Valtrighetta in the Val Calamento, the published start" },
       desc: "An easy walk on the forest road from Malga Valtrighetta up the pastures of the upper Val Calamento to Malga Cagnon di Sotto and Malga Cagnon di Sopra, below Monte Croce, and back the same way. 12 km, about 3 h 30."
+    },
+    'valsugana-lago-di-erdemolo-frotten': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Valsugana e Lagorai batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 22)).
+      // APT Valsugana e Lagorai on Outdooractive: “Passeggiata - Lago di Erdemolo”, drawn there and back on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s line goes from Frotten to the Rifugio Lago di Erdemolo and back (“Il ritorno avviene lungo il percorso di andata”), and its 6 km already includes the return (524 m up and down; no doubling); drawn 5.9 km. The second time on the page (“5-10 minuti”) is the optional detour to the mine museum, not a walk time. Shares 6% of its line with the Sette Selle walk in this batch (the first metres at Frotten). Commune: Palù del Fersina (Palai en Bersntol); no commune police or animal regulation with a dog rule found online. Natura 2000 not checked (EEA down 2–3 Dec 2026); no park or reserve on OSM. Roads: 10 m unclassified; the road up from Frotten is closed to traffic (OSM track, asphalt then gravel). OSM sac_scale: 3.2 km mountain_hiking (T2) on the path to the lake: caution line. Shade 49% on OSM woods (clearings excluded). Top 2,019 m: summer walk. Photo: the Rifugio Lago di Erdemolo, Commons, 17 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Frotten – Maso Erdemolo – Lago di Erdemolo (Mòcheni valley, Lagorai)",
+      distance: 6,
+      elevation: 524,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as APT Valsugana e Lagorai draws it: up to the Lago di Erdemolo and back to Frotten (6 km in all, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up from Palù del Fersina to the car park at Frotten (1,508 m), by the no-entry sign on the road, where the walk starts.",
+        "sequence": "Walk up the road past the no-entry sign, marked SAT 325 and E5. At the first junction, after the left-hand hairpin, turn right (signs). The road climbs south-east through the woods, asphalted at first, to another car park where it turns to gravel and gets steeper, up to the junction for Maso Erdemolo (signs, 1,662 m). Leave the main road here, go level and then slightly down to the Fersina stream, cross it and climb left up the meadow past the house of Maso Erdemolo. Go right up the meadow, heading south-south-west, back into the woods on the far side. The path climbs fairly steeply in a wide curve to the left, south-east, to a small pass (sign) between the ridge coming down from Pizzo Alto and the rise that dams the lake. From the pass drop down to the left to the little Rifugio Lago di Erdemolo at 2,024 m. Come back the same way.",
+        "switches": "The closed road up from Frotten (SAT 325, E5); right at the first junction; the junction for Maso Erdemolo; across the Fersina stream and up the meadow past Maso Erdemolo; the path to the small pass; down to the Rifugio Lago di Erdemolo; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Passeggiata - Lago di Erdemolo (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/2809085",
+            "authority": "Azienda per il Turismo Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The little Rifugio Lago di Erdemolo, at the top of the walk (André-Jan on Wikimedia Commons, CC BY-SA 3.0), 26 July 2010, 17 m from the line.",
+        route: "Official one-way walk of 6 km from The car park at Frotten (1,508 m), by the no-entry sign, as APT Valsugana e Lagorai on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 24 OSM ways along the published line out and back, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Frotten car park, up the closed road (SAT 325, E5) to the Maso Erdemolo junction, across the Fersina and up the path to the Lago di Erdemolo, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.3 (OSM nodes 4329505821, 6300911579).",
+        elevation: "Official: 6 km there and back, 524 m up and down, 3:00 h, Media, between 1,508 m and 2,019 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Passeggiata - Lago di Erdemolo” (Outdooractive tour 2809085, with figures, directions and line)",
+          "Comune di Palù del Fersina (Palai en Bersntol): no police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 49,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.2 km of the path to the lake is graded T2 (mountain path) and fairly steep: wear proper shoes and take it slowly with your dog","The top is at 2,019 m: snow can lie on the path until early summer and come back in October; check conditions before you go","Keep your dog out of the cold lake and away from any livestock on the meadows of Maso Erdemolo"],
+      terrainType: "Closed road, then a mountain path",
+      shadeDescription: "Woods on the road and the lower path; the meadow at Maso Erdemolo and the top near the lake are open.",
+      terrainDescription: "A climb from Frotten, above Palù del Fersina in the Mòcheni valley, to the Lago di Erdemolo, a small high lake dammed by a rocky rise below Pizzo Alto, with a little hut on its shore. The way goes up a road closed to traffic through the woods, crosses the Fersina stream by the farm of Maso Erdemolo, and climbs a steeper path to a small pass above the lake. Near Maso Erdemolo is the Grua va Hardimbl mine museum, a short detour for paid guided visits.",
+      waterDescription: "The Rifugio Lago di Erdemolo serves food and drink in summer; the page lists no fountain on the way. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog out of the cold lake and away from any livestock on the meadows of Maso Erdemolo.",
+      tips: "Park at Frotten: 6 km up and back, about 3 hours. On the way back a 5 to 10 minute detour leads to the mine museum near Maso Erdemolo (paid guided visits). From late spring to October.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Passeggiata - Lago di Erdemolo (Outdooractive)", url: "https://www.outdooractive.com/it/r/2809085" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.130352, lng: 11.369012, label: "The car park at Frotten (1,508 m), by the no-entry sign, the published start" },
+      desc: "A climb from Frotten above Palù del Fersina, up a closed road through the woods and past Maso Erdemolo, to the small high Lago di Erdemolo and its hut, and back the same way. 6 km, about 3 hours."
+    },
+    'valsugana-vezzena-anello-verle': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Valsugana e Lagorai batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 22)).
+      // APT Valsugana e Lagorai on Outdooractive: “Passeggiata - Giro delle Malghe - Altopiano di Vezzena "Anello attorno al Verle"”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it (5.3 km, 108 m up and down, 1:30 h, Facile, pushchair-friendly, also an MTB route); drawn 5.4 km. The page gives no step-by-step directions; the landmark directions follow the drawn line on OSM (Via dei Forti, the track past Busa Verle, paths 205 and 235, Strada della baita Cangi). Commune: Levico Terme (Passo Vezzena); no commune police or animal regulation with a dog rule found online. Natura 2000 not checked (EEA down 2–3 Dec 2026); no park or reserve on OSM. Roads: Via dei Forti 1.26 km (unclassified/residential) and Strada della baita Cangi 210 m, 27% lanes, no tertiary-or-bigger stretch; the rest farm tracks. OSM sac_scale none. Shade 40% on OSM woods (clearings excluded; the lane tool counted the clearings as forest). Photo: the west side of Forte Verle (Werk Verle), Commons, 38 m from the line; the fort is 48 m from the line (named-point rule).
+      // The stored line follows the board’s own line, 100% and 97%.
+      area: "Passo Vezzena – Forte Busa Verle – Vezzena plateau",
+      distance: 5.3,
+      elevation: 108,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Valsugana e Lagorai draws it: around the Verle hill and back to Passo Vezzena (5.3 km, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive to Passo Vezzena on the road between Levico Terme and the Asiago plateau and park near the Baita al Verle restaurant, where the loop starts.",
+        "sequence": "From the pass follow the Via dei Forti, a quiet asphalted lane, for about a kilometre across the pastures. Keep on along the farm track past Busa Verle, below the grey walls of the First World War Forte Verle. The track goes on as path 205 and then path 235 across the open pastures and between the malghe of the Vezzena plateau, around the Verle hill. Come back to Passo Vezzena along the Strada della baita Cangi and the last stretch of the Via dei Forti.",
+        "switches": "The Via dei Forti from Passo Vezzena; the track past Busa Verle and Forte Verle; paths 205 and 235 across the pastures around the Verle hill; the Strada della baita Cangi back to the pass.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Passeggiata - Giro delle Malghe - Altopiano di Vezzena \"Anello attorno al Verle\" (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/56417629",
+            "authority": "Azienda per il Turismo Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The west side of Forte Verle, the First World War fort beside the loop near Passo Vezzena (Matteo Ianeselli on Wikimedia Commons, CC BY-SA 3.0), 19 September 2010, 38 m from the line.",
+        route: "Official loop of 5.3 km from Passo Vezzena, by the Baita al Verle, as APT Valsugana e Lagorai on Outdooractive publishes it; the stored line is drawn on 13 OSM ways along the published line, 5.4 km, with 100% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From Passo Vezzena along the Via dei Forti past Forte Verle, round the Verle hill on paths 205 and 235, and back to the pass by the Strada della baita Cangi.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.3 km loop, 108 m up and down, 1:30 h, Facile, between 1,389 m and 1,489 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Passeggiata - Giro delle Malghe - Altopiano di Vezzena \"Anello attorno al Verle\"” (Outdooractive tour 56417629, with figures, directions and line)",
+          "Comune di Levico Terme: no police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows graze the pastures around the malghe in summer: keep your dog close near the herds and away from calves","The loop is also a mountain-bike route and the first kilometre follows a lane: keep your dog on a short lead there","Keep your dog away from the ruined walls of Forte Verle"],
+      terrainType: "Quiet lanes and farm tracks across pastures",
+      shadeDescription: "Partly shaded: patches of woods between open alpine pastures.",
+      terrainDescription: "An easy loop on the Vezzena plateau, high above the Valsugana on the border with the Asiago plateau, among alpine pastures and malghe, to the sound of cowbells. It starts along the Via dei Forti, past Forte Verle (Werk Verle), one of the Austro-Hungarian forts of the First World War, and goes round the Verle hill on farm tracks. Easy underfoot and good with a pushchair.",
+      waterDescription: "The Baita al Verle at Passo Vezzena serves food and drink; the page lists no fountain on the loop. Bring water and a bowl for your dog.",
+      dogNotes: "Cows graze around the malghe in summer, and the loop is shared with mountain bikes: keep your dog close.",
+      tips: "Park at Passo Vezzena: 5.3 km round, about an hour and a half, almost flat. Good for families and pushchairs. From late spring to autumn.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Passeggiata - Giro delle Malghe - Altopiano di Vezzena \"Anello attorno al Verle\" (Outdooractive)", url: "https://www.outdooractive.com/it/r/56417629" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.957471, lng: 11.327691, label: "Passo Vezzena, by the Baita al Verle, the published start" },
+      desc: "An easy, almost flat loop from Passo Vezzena past the First World War Forte Verle and round the Verle hill across the pastures and malghe of the Vezzena plateau. 5.3 km, about 1 h 30."
     }
   };
 

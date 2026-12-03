@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "valsugana-malghe-alta-val-calamento",
   "name": "The malghe of the upper Val Calamento, from Malga Valtrighetta",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T13:24:24.658Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T14:17:34.325Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 802721,
+  "packageBytes": 802722,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13977,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "The malghe of the upper Val Calamento, from Malga Valtrighetta safety information",
       "url": "safety.json",
-      "bytes": 2643,
-      "sha256": "d73239d42b25170484ea689d40714878232b6d1a8bb06b12e83a7dacbcf15a47"
+      "bytes": 2644,
+      "sha256": "3bbfe599b4e36b4c4c6c91e30191283c86cc1dbf1099e3c13a01e67d2e2e0fb5"
     }
   ]
 }

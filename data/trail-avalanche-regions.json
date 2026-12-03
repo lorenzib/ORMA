@@ -3232,6 +3232,12 @@
       ],
       "highPoint": 1919
     },
+    "valsugana-lago-di-erdemolo-frotten": {
+      "regions": [
+        "IT-32-TN-21"
+      ],
+      "highPoint": 1978
+    },
     "valsugana-malghe-alta-val-calamento": {
       "regions": [
         "IT-32-TN-08"
@@ -3249,6 +3255,13 @@
         "IT-32-TN-21"
       ],
       "highPoint": 1993
+    },
+    "valsugana-vezzena-anello-verle": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1491
     },
     "valsusa-bruzolo-anello-chiotetti": {
       "regions": [
