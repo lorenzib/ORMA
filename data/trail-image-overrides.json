@@ -4201,6 +4201,23 @@
       }
     },
     {
+      "id": "le-quadre-monte-casale",
+      "approvedReviewId": "mapillary-le-quadre-monte-casale-on-route",
+      "approvedAt": "2026-12-02T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-2807317.jpg",
+        "heroImage": "images/trails/trentino-2807317.jpg",
+        "imageAlt": "A stony gravel track runs straight between mown green meadows towards a line of spruces and birches under a cloudy sky",
+        "imageCredit": "The gravel road across the summit meadows of Monte Casale, on the walk",
+        "imageCreditText": "The gravel road across the summit meadows of Monte Casale, on the walk by giocomai",
+        "imageCreator": "giocomai",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=2011909882576861",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lecco-cernusco-montevecchia-curone",
       "approvedReviewId": "commons-lecco-cernusco-montevecchia-curone-on-route",
       "approvedAt": "2026-11-30T21:00:00.000Z",
@@ -8392,6 +8409,23 @@
       }
     },
     {
+      "id": "plazze-di-tret-giro-del-lago",
+      "approvedReviewId": "commons-plazze-di-tret-giro-del-lago-on-route",
+      "approvedAt": "2026-12-02T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-17081610.jpg",
+        "heroImage": "images/trails/trentino-17081610.jpg",
+        "imageAlt": "A still lake with reeds and a floating log reflects a spruce forest and a meadow under a pale blue sky",
+        "imageCredit": "The Lago di Tret (Felixer Weiher) from its shore path, on the walk",
+        "imageCreditText": "The Lago di Tret (Felixer Weiher) from its shore path, on the walk by Uwelino",
+        "imageCreator": "Uwelino",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Felixweiher.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "pomarolo-savignano",
       "approvedReviewId": "commons-pomarolo-savignano-on-route",
       "approvedAt": "2026-12-01T22:30:00.000Z",
@@ -10109,6 +10143,23 @@
       }
     },
     {
+      "id": "tret-lago-di-tret-anello",
+      "approvedReviewId": "commons-tret-lago-di-tret-anello-on-route",
+      "approvedAt": "2026-12-02T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-9528778.jpg",
+        "heroImage": "images/trails/trentino-9528778.jpg",
+        "imageAlt": "A calm green lake with reeds reflects a dark spruce forest under a blue sky, behind a wooden rail fence",
+        "imageCredit": "The Lago di Tret (Felixer Weiher), on the walk",
+        "imageCreditText": "The Lago di Tret (Felixer Weiher), on the walk by Uwelino",
+        "imageCreator": "Uwelino",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Am_Felixweiher.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "unterengadin-guarda-ardez-hike-between-two-engadin-villages",
       "approvedReviewId": "commons-unterengadin-guarda-ardez-hike-between-two-engadin-villages-on-route",
       "approvedAt": "2026-11-04T12:00:00.000Z",
@@ -10224,6 +10275,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:200_metri_alla_cima_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "val-campelle-rifugio-caldenave",
+      "approvedReviewId": "commons-val-campelle-rifugio-caldenave-on-route",
+      "approvedAt": "2026-12-02T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-21348133.jpg",
+        "heroImage": "images/trails/trentino-21348133.jpg",
+        "imageAlt": "A narrow earth path climbs a grassy slope dotted with larches towards a small stone hut, below a jagged grey mountain ridge",
+        "imageCredit": "The path up the last open slope to the Rifugio Caldenave, on the walk",
+        "imageCreditText": "The path up the last open slope to the Rifugio Caldenave, on the walk by Stefano Petri",
+        "imageCreator": "Stefano Petri",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Malga_Caldenave_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },

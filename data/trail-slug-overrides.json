@@ -2983,6 +2983,26 @@
       "name": "Passeggiare in Capriasca from Tesserete",
       "slug": "passeggiare-in-capriasca-tesserete-loop",
       "gloss": "a loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, by Cagiallo, Sarone and Lugaggia, the Vorio wetlands, Vaglio and Sala Capriasca, up to the Capuchin convent of Bigorio and back down to Tesserete"
+    },
+    "val-campelle-rifugio-caldenave": {
+      "name": "Val Campelle to the Rifugio Caldenave",
+      "slug": "rifugio-caldenave-val-campelle",
+      "gloss": "a forest road and a mule track up the Rio Caserine from the Val Campelle to the Rifugio Caldenave Claudio e Renzo, below the wild peaks of the Cima d’Asta group in the Lagorai, and back the same way"
+    },
+    "le-quadre-monte-casale": {
+      "name": "Monte Casale from Le Quadre",
+      "slug": "monte-casale-le-quadre-comano",
+      "gloss": "a panoramic gravel road through the summit meadows of Monte Casale above Comano Terme to the Rifugio Don Zio and the summit viewpoint over the Sarca valley, and back the same way"
+    },
+    "tret-lago-di-tret-anello": {
+      "name": "Lago di Tret loop from Tret",
+      "slug": "lago-di-tret-anello-tret",
+      "gloss": "a loop on forest roads and paths through larch and spruce woods from Tret up to the Lago di Tret (Felixer Weiher) on the border with South Tyrol, and back down past the meadows above St. Felix"
+    },
+    "plazze-di-tret-giro-del-lago": {
+      "name": "Lago di Tret from Plazze di Tret, round the lake",
+      "slug": "lago-di-tret-giro-del-lago-plazze",
+      "gloss": "a woodland path and forest road from Plazze di Tret up to the Lago di Tret (Felixer Weiher) on the border with South Tyrol, once round the lake, and back the same way"
     }
   }
 }

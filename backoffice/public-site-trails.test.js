@@ -461,8 +461,12 @@ describe('the existing-site verification boundary',()=>{
     // Gandria, the old path from Melide to Carona, the path of the senses
     // at Vico Morcote, the San Grato botanical path, the Sentiero delle
     // meraviglie at Novaggio and Passeggiare in Capriasca.
-    expect(catalogue).toHaveLength(722);
-    expect(currentSiteTrails(catalogue)).toHaveLength(720);
+    // Then 726 and 724 with four Trentino walks: the Rifugio Caldenave from
+    // the Val Campelle, Monte Casale from Le Quadre, the Lago di Tret loop
+    // from Tret and the shorter walk round the Lago di Tret from Plazze di
+    // Tret.
+    expect(catalogue).toHaveLength(726);
+    expect(currentSiteTrails(catalogue)).toHaveLength(724);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -79,6 +79,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - a mandatory lead.
 - Never write "Dogs allowed", or that no rule was found.
 - A real ban on the route (e.g. national park core zones) means the walk isn't built. Flag it.
+- A seasonal ban on the route does not hold the walk: build it with that season ban as a `dogRules` entry in `data/road-seasons.json`, so the months with no allowed day show as not for dogs (owner, 2 Dec 2026: Lago di Tret).
 - Check these for every walk: the commune's police or animal regulation, park rules, and Natura 2000 measures. Give a source for each.
 - A ban on land beside the path (meadows, churchyards, lakes) is not a walk ban. Gardens are.
 

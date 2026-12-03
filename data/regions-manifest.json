@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T21:48:40.555Z",
+  "generatedAt": "2026-12-02T23:51:37.720Z",
   "regions": {
     "dolomites": {
-      "trailCount": 416,
-      "trails": "data/regions/dolomites-trails.js?v=ba89fa80e1a4",
+      "trailCount": 420,
+      "trails": "data/regions/dolomites-trails.js?v=1a4c91a8810f",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -421,6 +421,10 @@
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
         "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
+        "val-campelle-rifugio-caldenave": "data/trail-details/val-campelle-rifugio-caldenave.js?v=87db8e5272ab",
+        "le-quadre-monte-casale": "data/trail-details/le-quadre-monte-casale.js?v=4885580a97dd",
+        "tret-lago-di-tret-anello": "data/trail-details/tret-lago-di-tret-anello.js?v=133140fc7e9f",
+        "plazze-di-tret-giro-del-lago": "data/trail-details/plazze-di-tret-giro-del-lago.js?v=94e4a28cbf28",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1251,6 +1255,10 @@
     "pregasina-punta-larici": "dolomites",
     "malga-bissina-val-di-fumo": "dolomites",
     "mezzolombardo-giro-dei-ponti": "dolomites",
+    "val-campelle-rifugio-caldenave": "dolomites",
+    "le-quadre-monte-casale": "dolomites",
+    "tret-lago-di-tret-anello": "dolomites",
+    "plazze-di-tret-giro-del-lago": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2281,6 +2289,10 @@
     "lugano-novaggio-sentiero-meraviglie": "sentiero-delle-meraviglie-novaggio",
     "lugano-passeggiare-in-capriasca": "passeggiare-in-capriasca-tesserete-loop",
     "lugano-carona-san-grato-botanico": "san-grato-botanical-path-carona",
+    "val-campelle-rifugio-caldenave": "rifugio-caldenave-val-campelle",
+    "le-quadre-monte-casale": "monte-casale-le-quadre-comano",
+    "tret-lago-di-tret-anello": "lago-di-tret-anello-tret",
+    "plazze-di-tret-giro-del-lago": "lago-di-tret-giro-del-lago-plazze",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3005,6 +3017,10 @@
     "sentiero-delle-meraviglie-novaggio": "lugano-novaggio-sentiero-meraviglie",
     "passeggiare-in-capriasca-tesserete-loop": "lugano-passeggiare-in-capriasca",
     "san-grato-botanical-path-carona": "lugano-carona-san-grato-botanico",
+    "rifugio-caldenave-val-campelle": "val-campelle-rifugio-caldenave",
+    "monte-casale-le-quadre-comano": "le-quadre-monte-casale",
+    "lago-di-tret-anello-tret": "tret-lago-di-tret-anello",
+    "lago-di-tret-giro-del-lago-plazze": "plazze-di-tret-giro-del-lago",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

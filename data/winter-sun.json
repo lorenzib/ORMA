@@ -1151,6 +1151,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "le-quadre-monte-casale": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 12
+    },
     "lecco-cernusco-montevecchia-curone": {
       "hours": 7.8,
       "noSunShare": 0,
@@ -1351,8 +1356,23 @@
       "noSunShare": 0,
       "points": 20
     },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "hours": 6.4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "monferrato-rocchetta-tanaro-parco": {
       "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "hours": 7.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -2276,6 +2296,11 @@
       "noSunShare": 0.6,
       "points": 20
     },
+    "plazze-di-tret-giro-del-lago": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "prato-piazza": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -2666,6 +2691,11 @@
       "noSunShare": 0,
       "points": 11
     },
+    "tret-lago-di-tret-anello": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
       "hours": 4.5,
       "noSunShare": 0,
@@ -2699,6 +2729,11 @@
     "val-borbera-monte-giarolo": {
       "hours": 7.2,
       "noSunShare": 0,
+      "points": 20
+    },
+    "val-campelle-rifugio-caldenave": {
+      "hours": 0.8,
+      "noSunShare": 0.4,
       "points": 20
     },
     "val-tanaro-monte-galero": {
@@ -3239,21 +3274,6 @@
     "zoldo-rifugio-bosconero": {
       "hours": 3.7,
       "noSunShare": 0.1,
-      "points": 20
-    },
-    "monferrato-alfiano-natta-colli-pietrosi": {
-      "hours": 8.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "monferrato-cassinelle-monte-del-ratto": {
-      "hours": 6.4,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "monferrato-treville-balcone-sulle-alpi": {
-      "hours": 7.6,
-      "noSunShare": 0,
       "points": 20
     }
   }
