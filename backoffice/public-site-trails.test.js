@@ -467,8 +467,12 @@ describe('the existing-site verification boundary',()=>{
     // loop on Lake Thun.
     // Then 725 and 723 with the hills loop in the Bois de Finges near
     // Sierre.
-    expect(catalogue).toHaveLength(725);
-    expect(currentSiteTrails(catalogue)).toHaveLength(723);
+    // Then 727 and 725 with two Trentino walks from Madonna di Campiglio
+    // APT: the Val d’Algone from Malga Nambi to Malga Movlina, and the
+    // Malga Bissina dam to Passo Campo by the Lago di Campo (one way on the
+    // board’s page, walked there and back).
+    expect(catalogue).toHaveLength(727);
+    expect(currentSiteTrails(catalogue)).toHaveLength(725);
   });
 
   test('requires the artwork the public trail page needs',()=>{

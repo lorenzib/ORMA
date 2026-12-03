@@ -845,6 +845,22 @@
         "highPoint": 2600
       }
     },
+    "campiglio-bissina-passo-campo": {
+      "highPoint": 2251,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2251
+      }
+    },
     "campiglio-carisolo-centro-storico": {
       "highPoint": 870,
       "recommended": {
@@ -989,6 +1005,21 @@
           "url": "https://www.outdooractive.com/it/r/1510456",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "campiglio-val-d-algone-malga-movlina": {
+      "highPoint": 1804,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1804
       }
     },
     "campiglio-valina-d-amola-rifugio-segantini-cornisello": {

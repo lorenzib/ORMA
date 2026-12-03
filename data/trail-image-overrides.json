@@ -1006,6 +1006,23 @@
       }
     },
     {
+      "id": "campiglio-bissina-passo-campo",
+      "approvedReviewId": "commons-campiglio-bissina-passo-campo-on-route",
+      "approvedAt": "2026-12-03T00:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-805957221.jpg",
+        "heroImage": "images/trails/trentino-805957221.jpg",
+        "imageAlt": "A stony path with a red-and-white waymark on a boulder runs down through green shrubs and larches, high above a long concrete dam and a pale blue reservoir in a wooded valley",
+        "imageCredit": "SAT path 242 above the Malga Bissina dam, at the start of the walk",
+        "imageCreditText": "SAT path 242 above the Malga Bissina dam, at the start of the walk by qwesy qwesy",
+        "imageCreator": "qwesy qwesy",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_di_Bissina_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "campiglio-carisolo-centro-storico",
       "approvedReviewId": "commons-campiglio-carisolo-centro-storico-on-route",
       "approvedAt": "2026-10-28T08:00:00.000Z",
@@ -1138,6 +1155,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=926537149297418",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "campiglio-val-d-algone-malga-movlina",
+      "approvedReviewId": "commons-campiglio-val-d-algone-malga-movlina-on-route",
+      "approvedAt": "2026-12-03T00:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-805630746.jpg",
+        "heroImage": "images/trails/trentino-805630746.jpg",
+        "imageAlt": "A gravel track runs across a green meadow full of yellow flowers towards the long low buildings of a mountain farm, with dark spruce woods and cloudy mountains behind",
+        "imageCredit": "The track across the meadows to Malga Movlina, at the top of the walk",
+        "imageCreditText": "The track across the meadows to Malga Movlina, at the top of the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sentiero_-_Malga_Movlina,_Comano_Terme,_Trento,_Italia_-_19_Giugno_2023.jpg",
         "imageSourceType": "licensed-source"
       }
     },

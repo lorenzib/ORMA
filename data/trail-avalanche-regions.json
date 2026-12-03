@@ -302,6 +302,13 @@
       ],
       "highPoint": 1941
     },
+    "campiglio-bissina-passo-campo": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-32-TN-02"
+      ],
+      "highPoint": 2251
+    },
     "campiglio-carisolo-centro-storico": {
       "regions": [
         "IT-32-TN-01"
@@ -349,6 +356,12 @@
         "IT-32-TN-01"
       ],
       "highPoint": 2371
+    },
+    "campiglio-val-d-algone-malga-movlina": {
+      "regions": [
+        "IT-32-TN-05"
+      ],
+      "highPoint": 1804
     },
     "campiglio-valina-d-amola-rifugio-segantini-cornisello": {
       "regions": [

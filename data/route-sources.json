@@ -5505,6 +5505,22 @@
       "quote": "Distanza 3,6 km · Durata 1:30 h · Salita 106 m · Discesa 106 m · Facile · “Sentiero circolare - Tra dolci colline nella riserva naturale”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "campiglio-val-d-algone-malga-movlina": {
+      "url": "https://www.outdooractive.com/it/r/805630746",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Val d'Algone - La Via delle Valli",
+      "quote": "Media · Distanza 5,9 km · Durata 2:30 h · Salita 457 m · Discesa 457 m · Punto più alto 1.804 m · Punto più basso 1.364 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T00:30:00.000Z"
+    },
+    "campiglio-bissina-passo-campo": {
+      "url": "https://www.outdooractive.com/it/r/805957221",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Diga di Malga Bissina – Passo Campo",
+      "quote": "Media · Distanza 3,4 km · Durata 2:00 h · Salita 471 m · Discesa 39 m · Punto più alto 2.301 m · Punto più basso 1.829 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T00:30:00.000Z"
     }
   }
 }

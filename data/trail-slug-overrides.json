@@ -2998,6 +2998,16 @@
       "name": "Hills of the Bois de Finges",
       "slug": "bois-de-finges-hills-loop-sierre",
       "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
+    "campiglio-val-d-algone-malga-movlina": {
+      "name": "Val d’Algone: from Malga Nambi to Malga Movlina",
+      "slug": "val-d-algone-malga-nambi-malga-movlina",
+      "gloss": "a forest road and then a path through the beech woods of the Val d’Algone, from Malga Nambi up to the meadow terrace of Malga Movlina, with a wide view of the Brenta Dolomites and the Adamello–Presanella, and back the same way"
+    },
+    "campiglio-bissina-passo-campo": {
+      "name": "From the Malga Bissina dam to Passo Campo by the Lago di Campo",
+      "slug": "malga-bissina-lago-di-campo-passo-campo",
+      "gloss": "SAT path 242 from the Malga Bissina dam in the Val di Daone, among sparse larches to the Lago di Campo below the jagged Sega d’Arno ridge, and on up to Passo Campo at 2,301 m, and back the same way"
     }
   }
 }

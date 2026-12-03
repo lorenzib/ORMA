@@ -86486,6 +86486,142 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'campiglio-val-d-algone-malga-movlina': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Madonna di Campiglio batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 12)).
+      // Madonna di Campiglio APT on Outdooractive: “Val d'Algone - La Via delle Valli”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s line goes from Malga Nambi to Malga Movlina and back, and its 5.9 km already includes the return (up 457 m, down 457 m; no doubling). Park: Parco Naturale Adamello Brenta over the whole line (OSM park boundary, 179 of 179 line points), Art. 28 c.6 c: dogs always on a lead anywhere in the park. Commune: Comano Terme (Malga Movlina); no commune dog regulation found online, and the park’s lead rule covers the walk. Natura 2000 not checked (EEA down 2–3 Dec 2026); the park’s lead rule already applies everywhere. Roads: 850 m of the Strada della Val Algone (unclassified, 15%), no tertiary or bigger road; the rest forest track (890 m) and path. OSM sac_scale: about 4 km of the 5.8 km mountain_hiking (T2): caution line. Top 1,804 m and the page says May to September: not a winter walk. Photo: the track to Malga Movlina, Commons, 1 m from the line.
+      // The stored line follows the board’s own line, 99% and 98%.
+      area: "Val d’Algone – Malga Nambi – Malga Movlina (Giudicarie, Adamello Brenta park)",
+      distance: 5.9,
+      elevation: 457,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as Madonna di Campiglio APT draws it: up to Malga Movlina and back to Malga Nambi (5.9 km in all, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up the Val d’Algone road to Malga Nambi, a restored mountain farm with an agritur, where the walk starts.",
+        "sequence": "From Malga Nambi follow the forest road up through the beech woods of the Val d’Algone. Where it ends, carry on along the path, which climbs on to the open meadows and the natural terrace of Malga Movlina, with its view of the Brenta Dolomites and the Adamello–Presanella. Come back the same way.",
+        "switches": "Forest road from Malga Nambi through the beech woods; the path up to the meadows; Malga Movlina; back the same way.",
+        "sources": [
+          {
+            "label": "Madonna di Campiglio APT, Val d'Algone - La Via delle Valli (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/805630746",
+            "authority": "Madonna di Campiglio Azienda per il Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The track across the meadows to Malga Movlina, at the top of the walk (Giorgio Galeotti on Wikimedia Commons, CC BY-SA 4.0), 19 June 2023, 1 m from the line.",
+        route: "Official one-way walk of 5.9 km from Malga Nambi in the Val d’Algone, as Madonna di Campiglio APT on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 5.8 km, with 99% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From Malga Nambi up the Val d’Algone, first on the forest road and then on the path, to Malga Movlina, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 299927451).",
+        elevation: "Official: 5.9 km there and back, 457 m up and down, 2:30 h, Media, between 1,364 m and 1,804 m (Madonna di Campiglio APT on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Madonna di Campiglio APT, “Val d'Algone - La Via delle Valli” (Outdooractive tour 805630746, with figures, directions and line)",
+          "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (Variante 2018, Giunta provinciale deliberation 2029 of 13 December 2019), Art. 28 c.6 c: dogs must always be kept on a lead in the park",
+          "Comune di Comano Terme: no police or animal regulation with a dog rule was found online; the park’s lead rule covers the whole walk",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 34,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 4 km of the path is graded T2 (mountain path): wear proper shoes and take the steeper stretches slowly with your dog","Cattle graze around Malga Movlina in summer: keep your dog on a short lead near the herd and away from calves"],
+      terrainType: "Forest road, then a mountain path and meadows",
+      shadeDescription: "Shaded in the beech woods on the forest road; the upper path and the meadows of Malga Movlina are open.",
+      terrainDescription: "A walk in the Val d’Algone, one of the quietest valleys of the Adamello Brenta park. A forest road climbs through beech woods from Malga Nambi, then a path leads on to the meadows of Malga Movlina, a natural terrace looking across to the Brenta Dolomites and the Adamello–Presanella. The board recommends it in the late afternoon, for the sunset light on the peaks.",
+      waterDescription: "The page lists no fountain on the way; Malga Nambi has an agritur at the start. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead all the way: the Parco Naturale Adamello Brenta requires dogs on a lead at all times anywhere in the park. Cattle graze at Malga Movlina in summer.",
+      tips: "Drive up the Val d’Algone road to Malga Nambi: 5.9 km there and back to Malga Movlina, about 2 h 30. The board suggests timing it for sunset at the top; bring a torch for the way down. From May to September; snow can close the valley in other months.",
+      sourceLinks: [
+        { label: "Madonna di Campiglio APT, Val d'Algone - La Via delle Valli (Outdooractive)", url: "https://www.outdooractive.com/it/r/805630746" },
+        { label: "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (PDF), Art. 28", url: "https://www.pnab.it/getFile?type=allegato&id=2464&code=e2d7b13498a021db381eaf04ded24d58" },
+        { label: "Parco Naturale Adamello Brenta, rules on wildlife and dogs", url: "https://www.pnab.it/it/ente/regolamento-fauna" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.13512, lng: 10.809345, label: "Malga Nambi in the Val d’Algone, the published start" },
+      desc: "A walk up the Val d’Algone, in the Adamello Brenta park, from Malga Nambi through the beech woods to the meadow terrace of Malga Movlina, with a view of the Brenta Dolomites, and back the same way. 5.9 km, about 2 h 30."
+    },
+    'campiglio-bissina-passo-campo': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Madonna di Campiglio batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 12)).
+      // Madonna di Campiglio APT on Outdooractive: “Diga di Malga Bissina – Passo Campo”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the board’s page (3.4 km, 471 m up and 39 m down, 2:00 h), with no return given: built there and back on the same path (owner rule of 12 November 2026): 6.8 km, 510 m up and down, about 3 h 35 measured by ORMA (DIN 33466). Park: Parco Naturale Adamello Brenta (Art. 28 c.6 c: dogs always on a lead); the last few metres at Passo Campo touch Lombardy’s Parco Regionale dell’Adamello on OSM (3 of 215 points): the lead stays on. Commune: Valdaone (no regulation of its own online; the former Comune di Daone’s 2001 animal regulation, Art. 9, asks for a lead only in the village). Natura 2000 not checked (EEA down 2–3 Dec 2026); the park’s lead rule already applies. Roads: 110 m of the dam service road at the start; the rest SAT 242 path and track. OSM sac_scale: hiking (T1) on the path; the last stretch to the pass follows red-and-white marks on bare rock: caution line. Not the live Val di Fumo walk (malga-bissina-val-di-fumo), which goes the other way from the dam. Top 2,301 m: summer only. Photo: SAT 242 above the dam, Commons (Panoramio), 30 m from the line.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Malga Bissina dam – Lago di Campo – Passo Campo (Val di Daone, Adamello Brenta park)",
+      distance: 6.8,
+      elevation: 510,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Madonna di Campiglio APT publishes this walk one way, up from the Malga Bissina dam to Passo Campo (3.4 km, 471 m up, 2:00 h), and gives no return. ORMA walks it there and back on the same path: 6.8 km with 510 m up and 510 m down (the published up and down added). The time, about 3 h 35, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up the Val di Daone to the large car park by the Malga Bissina dam (Pozza Cava, about 1,800 m), at the entrance to the Val di Fumo.",
+        "sequence": "Take the path on the far side of the car park from its entrance, SAT 242, heading away from the Val di Fumo. At the junction in a wide clearing, turn left for the Lago di Campo and stay on SAT 242 past the turn for path 245. After a short descent the path climbs steadily among sparse larches, with views of the Breguzzo peaks and Carè Alto, to the basin of the Lago di Campo below the Sega d’Arno ridge. Follow the north shore past the ruins of Malga di Campo, then the red-and-white marks painted on the bare rock up to Passo Campo. Come back the same way.",
+        "switches": "SAT 242 from the Pozza Cava car park; left at the clearing for the Lago di Campo; past the path 245 turn; up among the larches to the Lago di Campo; along the north shore past Malga di Campo; the marked trace on bare rock to Passo Campo; back the same way.",
+        "sources": [
+          {
+            "label": "Madonna di Campiglio APT, Diga di Malga Bissina – Passo Campo (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/805957221",
+            "authority": "Madonna di Campiglio Azienda per il Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "SAT path 242 above the Malga Bissina dam, at the start of the walk (qwesy qwesy on Wikimedia Commons, CC BY 3.0), 30 June 2011, 30 m from the line.",
+        route: "Official one-way walk of 3.4 km from The car park at the Malga Bissina dam (Pozza Cava, 1,800 m), as Madonna di Campiglio APT on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 6.6 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "SAT 242 from the Malga Bissina dam to the Lago di Campo and Passo Campo, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.4 km, 471 m up and 39 m down, 2:00 h, Media, between 1,829 m and 2,301 m (Madonna di Campiglio APT on Outdooractive). There and back on the same path: 6.8 km, 510 m up and down; about 3 h 35 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Madonna di Campiglio APT, “Diga di Malga Bissina – Passo Campo” (Outdooractive tour 805957221, with figures, directions and line)",
+          "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (Variante 2018, Giunta provinciale deliberation 2029 of 13 December 2019), Art. 28 c.6 c: dogs must always be kept on a lead in the park",
+          "Comune di Valdaone: no police or animal regulation is published online; the former Comune di Daone’s Regolamento per la detenzione e circolazione di animali (DCC 29 of 10 May 2001), Art. 9, asks for a lead only in the village",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 19,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The last stretch to Passo Campo follows painted marks on bare rock: watch your dog’s footing there, and turn back at the lake if it struggles","The top is at 2,301 m: snow can lie on the pass until early summer and come back in October; check conditions before you go","The path is mostly open above the trees: bring water, and shade for your dog on hot days"],
+      terrainType: "Mountain path, the last stretch on bare rock",
+      shadeDescription: "Mostly open: sparse larches on the climb to the Lago di Campo, then bare rock and grass up to the pass.",
+      terrainDescription: "A walk from the Malga Bissina dam, at the gate of the Val di Fumo (“Little Canada”, for its many waters), up SAT path 242 among sparse larches to the Lago di Campo, which mirrors the jagged Sega d’Arno ridge, and on along the lake past the ruins of Malga di Campo to Passo Campo, on the border with Lombardy. Views of the Breguzzo peaks and Carè Alto. The board says the larches around the lake are at their best in autumn, when they turn gold.",
+      waterDescription: "The Lago di Campo is halfway; the page lists no fountain. Bring water and a bowl for your dog, and keep it out of the cold lake.",
+      dogNotes: "Keep your dog on a lead all the way: the Parco Naturale Adamello Brenta requires dogs on a lead at all times anywhere in the park, and at the pass the line reaches Lombardy’s Adamello park.",
+      tips: "Park at the Malga Bissina dam (Pozza Cava): 3.4 km one way to Passo Campo, as the board lists, and the same way back, about 3 h 35 in all by ORMA’s estimate. Summer to early autumn; the lake makes a good turning point if the last rocky stretch is too much.",
+      sourceLinks: [
+        { label: "Madonna di Campiglio APT, Diga di Malga Bissina – Passo Campo (Outdooractive)", url: "https://www.outdooractive.com/it/r/805957221" },
+        { label: "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (PDF), Art. 28", url: "https://www.pnab.it/getFile?type=allegato&id=2464&code=e2d7b13498a021db381eaf04ded24d58" },
+        { label: "Parco Naturale Adamello Brenta, rules on wildlife and dogs", url: "https://www.pnab.it/it/ente/regolamento-fauna" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.050975, lng: 10.510898, label: "The car park at the Malga Bissina dam (Pozza Cava, 1,800 m), the published start" },
+      desc: "A climb from the Malga Bissina dam in the Val di Daone, among the larches to the Lago di Campo and on to Passo Campo at 2,301 m, and back the same way. The board lists 3.4 km one way; there and back it is 6.8 km, about 3 h 35."
     }
   };
 
