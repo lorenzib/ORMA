@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-winterrundwanderung-moeserer-see",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.5,
+    "ascentM": 96,
+    "highestPointM": 1342,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 63
+  },
+  "trailhead": {
+    "lat": 47.311308,
+    "lng": 11.146606,
+    "label": "Information office in Mösern, Telfs"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts on the main road through Mösern and crosses it: keep your dog on a short lead there.",
+    "In winter the lake freezes: keep your dog off the ice, and expect icy or slippery stretches on the groomed path.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Round the Möserer See from Mösern": "Giro del Möserer See da Mösern",
+    "Information office in Mösern, Telfs": "Ufficio informazioni di Mösern, Telfs",
+    "The walk starts on the main road through Mösern and crosses it: keep your dog on a short lead there.": "Il percorso parte sulla strada principale di Mösern e la attraversa: tieni il cane al guinzaglio corto.",
+    "In winter the lake freezes: keep your dog off the ice, and expect icy or slippery stretches on the groomed path.": "D’inverno il lago gela: tieni il cane fuori dal ghiaccio, e aspettati tratti ghiacciati o scivolosi sul sentiero battuto."
+  }
+}

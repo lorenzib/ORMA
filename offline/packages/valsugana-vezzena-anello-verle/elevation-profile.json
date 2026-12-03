@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsugana-vezzena-anello-verle",
+  "distanceKm": 5.4,
+  "ascentM": 108,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1417
+    },
+    {
+      "km": 0.4,
+      "elev": 1424
+    },
+    {
+      "km": 0.8,
+      "elev": 1476
+    },
+    {
+      "km": 1.2,
+      "elev": 1491
+    },
+    {
+      "km": 1.7,
+      "elev": 1458
+    },
+    {
+      "km": 2.1,
+      "elev": 1460
+    },
+    {
+      "km": 2.5,
+      "elev": 1471
+    },
+    {
+      "km": 2.9,
+      "elev": 1425
+    },
+    {
+      "km": 3.3,
+      "elev": 1411
+    },
+    {
+      "km": 3.7,
+      "elev": 1396
+    },
+    {
+      "km": 4.1,
+      "elev": 1395
+    },
+    {
+      "km": 4.6,
+      "elev": 1427
+    },
+    {
+      "km": 5,
+      "elev": 1431
+    },
+    {
+      "km": 5.4,
+      "elev": 1413
+    }
+  ]
+}
