@@ -2999,6 +2999,66 @@
       "slug": "bois-de-finges-hills-loop-sierre",
       "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
     },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "name": "Breggia gorge from Castel San Pietro to Morbio Inferiore",
+      "slug": "breggia-gorge-castel-san-pietro-morbio-and-back",
+      "gloss": "a walk from the hill of Castel San Pietro, by the castle ruins and the Chiesa Rossa, down through the Breggia gorge park, past old mills, the Devil’s Bridge and the old cement works, to the Mulino del Ghitello at Morbio Inferiore, and back the same way"
+    },
+    "val-campelle-rifugio-caldenave": {
+      "name": "Val Campelle to the Rifugio Caldenave",
+      "slug": "rifugio-caldenave-val-campelle",
+      "gloss": "a forest road and a mule track up the Rio Caserine from the Val Campelle to the Rifugio Caldenave Claudio e Renzo, below the wild peaks of the Cima d’Asta group in the Lagorai, and back the same way"
+    },
+    "le-quadre-monte-casale": {
+      "name": "Monte Casale from Le Quadre",
+      "slug": "monte-casale-le-quadre-comano",
+      "gloss": "a panoramic gravel road through the summit meadows of Monte Casale above Comano Terme to the Rifugio Don Zio and the summit viewpoint over the Sarca valley, and back the same way"
+    },
+    "tret-lago-di-tret-anello": {
+      "name": "Lago di Tret loop from Tret",
+      "slug": "lago-di-tret-anello-tret",
+      "gloss": "a loop on forest roads and paths through larch and spruce woods from Tret up to the Lago di Tret (Felixer Weiher) on the border with South Tyrol, and back down past the meadows above St. Felix"
+    },
+    "plazze-di-tret-giro-del-lago": {
+      "name": "Lago di Tret from Plazze di Tret, round the lake",
+      "slug": "lago-di-tret-giro-del-lago-plazze",
+      "gloss": "a woodland path and forest road from Plazze di Tret up to the Lago di Tret (Felixer Weiher) on the border with South Tyrol, once round the lake, and back the same way"
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "name": "Bee trail along the Vièze from Morgins",
+      "slug": "morgins-bee-trail-along-the-vieze-and-back",
+      "gloss": "a gentle walk from the village of Morgins up the wooded banks of the Vièze, over its many wooden footbridges and past twenty boards about bees, into the Vallon de They, and back the same way"
+    },
+    "dents-du-midi-champoussin-frachette": {
+      "name": "Légende de Frâchette loop above Champoussin",
+      "slug": "champoussin-legende-de-frachette-loop",
+      "gloss": "a family story trail from the Frâchette shelter above Val-d’Illiez over the pastures to the alp restaurants of Chez Gaby, down through the hamlet of Champoussin and back up through the woods, facing the Dents du Midi"
+    },
+    "haut-giffre-chatillon-sur-cluses-to-cluses": {
+      "name": "Châtillon-sur-Cluses down to Cluses and back",
+      "slug": "chatillon-sur-cluses-to-cluses-and-back",
+      "gloss": "an easy walk from the church of Châtillon-sur-Cluses down through woods, quiet hamlets and apple orchards to the edge of Cluses in the Arve valley, and back up the same way"
+    },
+    "campiglio-val-d-algone-malga-movlina": {
+      "name": "Val d’Algone: from Malga Nambi to Malga Movlina",
+      "slug": "val-d-algone-malga-nambi-malga-movlina",
+      "gloss": "a forest road and then a path through the beech woods of the Val d’Algone, from Malga Nambi up to the meadow terrace of Malga Movlina, with a wide view of the Brenta Dolomites and the Adamello–Presanella, and back the same way"
+    },
+    "campiglio-bissina-passo-campo": {
+      "name": "From the Malga Bissina dam to Passo Campo by the Lago di Campo",
+      "slug": "malga-bissina-lago-di-campo-passo-campo",
+      "gloss": "SAT path 242 from the Malga Bissina dam in the Val di Daone, among sparse larches to the Lago di Campo below the jagged Sega d’Arno ridge, and on up to Passo Campo at 2,301 m, and back the same way"
+    },
+    "alpago-natura-candaglia": {
+      "name": "Archeton to Ceresera in the Cansiglio forest",
+      "slug": "archeton-to-ceresera-cansiglio-forest",
+      "gloss": "a day section of the Sentiero Alpago Natura: from the Archeton picnic site on the edge of the Pian del Cansiglio along the Candaglia forest road, closed to traffic, through the beech and fir woods of the eastern Cansiglio forest to the clearing of Ceresera under Monte Zambul, and back the same way"
+    },
+    "cimirlo-chegul": {
+      "name": "Chegul loop from the Passo Cimirlo",
+      "slug": "chegul-passo-cimirlo-marzola",
+      "gloss": "a loop on the Marzola above Trento from the Passo Cimirlo, up the steep SAT path 411 along the 19th-century Austrian line of trenches and forts to the Chegul, looking over the Valsugana and the Lago di Caldonazzo, and down on SAT 413 past the Fontana dei Gai and the Busa Granda"
+    },
     "cembra-coast-to-coast": {
       "name": "Val di Cembra coast to coast",
       "slug": "val-di-cembra-coast-to-coast",

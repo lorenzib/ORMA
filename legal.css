@@ -45,8 +45,8 @@
 .legal-hero .section-page-head h1{
   max-width:760px;
   color:#f7f3e8;
-  font-size:clamp(38px,5vw,64px);
-  line-height:.98;
+  font-size:var(--text-title-banner);
+  line-height:1.08;
   letter-spacing:-.035em;
 }
 .legal-hero .section-page-subtitle{
@@ -220,7 +220,7 @@
 }
 @media(max-width:560px){
   .legal-hero .section-page-head{padding:42px 18px 40px;}
-  .legal-hero .section-page-head h1{font-size:39px!important;}
+  .legal-hero .section-page-head h1{font-size:30px!important;}
   .legal-hero .section-page-subtitle{font-size:14.5px!important;}
   .legal-layout{padding:28px 16px 58px;}
   .legal-updated{align-items:flex-start;flex-direction:column;gap:6px;}
