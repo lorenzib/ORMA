@@ -126,7 +126,7 @@ describe('leaving the sign-in page', () => {
     const authUi = source('auth-ui.js');
     const finish = authUi.slice(authUi.indexOf('async function finishAuth('), authUi.indexOf('function openModal('));
     expect(finish.indexOf('profileSummaryReady()')).toBeGreaterThan(-1);
-    expect(finish.indexOf('profileSummaryReady()')).toBeLessThan(finish.indexOf('window.location.replace(target)'));
+    expect(finish.indexOf('profileSummaryReady()')).toBeLessThan(finish.indexOf('window.location.replace(sameSiteHref(target))'));
     const client = source('firebase-init.js');
     const ready = client.slice(client.indexOf('profileSummaryReady(timeoutMs'));
     expect(ready).toMatch(/Promise\.race\(\[settled, timeout\]\)/);
