@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valfloriana-ischiazza",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.2,
+    "ascentM": 189,
+    "highestPointM": 851,
+    "expectedDuration": "1 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 46.261515,
+    "lng": 11.354632,
+    "label": "Pradel (Valfloriana), the published start, with parking along the SP71"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.1 km from Pradel, at the far end of the riverside path, keep to the track that turns back towards Ischiazza: the track straight ahead ends after about 90 m at a via ferrata, which is not part of this walk.",
+    "The walls of the ruined village are unstable: keep your dog out of the ruins.",
+    "The path runs beside the Avisio for about 1 km: keep your dog out of the river.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Ischiazza ghost village from Pradel": "Il paese fantasma di Ischiazza da Pradel",
+    "Pradel (Valfloriana), the published start, with parking along the SP71": "Pradel (Valfloriana), la partenza ufficiale, con parcheggio lungo la SP71",
+    "About 2.1 km from Pradel, at the far end of the riverside path, keep to the track that turns back towards Ischiazza: the track straight ahead ends after about 90 m at a via ferrata, which is not part of this walk.": "A circa 2,1 km da Pradel, in fondo al sentiero lungo il fiume, tieni la strada che torna verso Ischiazza: quella che prosegue dritta finisce dopo circa 90 m all’attacco di una via ferrata, che non fa parte di questo percorso.",
+    "The walls of the ruined village are unstable: keep your dog out of the ruins.": "I muri del paese in rovina sono instabili: tieni il cane fuori dai ruderi.",
+    "The path runs beside the Avisio for about 1 km: keep your dog out of the river.": "Il sentiero costeggia l’Avisio per circa 1 km: tieni il cane fuori dal fiume."
+  }
+}

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T15:00:33.044Z",
+  "generatedAt": "2026-12-03T15:05:28.607Z",
   "regions": {
     "dolomites": {
-      "trailCount": 419,
-      "trails": "data/regions/dolomites-trails.js?v=277efdb95f32",
+      "trailCount": 416,
+      "trails": "data/regions/dolomites-trails.js?v=4d96de578d13",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -421,9 +421,6 @@
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
         "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
-        "valsugana-malghe-alta-val-calamento": "data/trail-details/valsugana-malghe-alta-val-calamento.js?v=4cb4d9507426",
-        "valsugana-vezzena-anello-verle": "data/trail-details/valsugana-vezzena-anello-verle.js?v=54f0d531448c",
-        "valsugana-riserva-fontanazzo-selva": "data/trail-details/valsugana-riserva-fontanazzo-selva.js?v=37429cd2f92b",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -780,8 +777,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 51,
-      "trails": "data/regions/switzerland-trails.js?v=209fb224bdbd",
+      "trailCount": 52,
+      "trails": "data/regions/switzerland-trails.js?v=848cb098cc68",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -833,7 +830,8 @@
         "lugano-carona-san-grato-botanico": "data/trail-details/lugano-carona-san-grato-botanico.js?v=6239ba1bf929",
         "lavaux-cully-epesses-rivaz": "data/trail-details/lavaux-cully-epesses-rivaz.js?v=a876ac8f6930",
         "thun-sigriswil-panoramabruecke-gumischlucht": "data/trail-details/thun-sigriswil-panoramabruecke-gumischlucht.js?v=28870140ad41",
-        "pfyn-finges-huegelweg": "data/trail-details/pfyn-finges-huegelweg.js?v=b60dbd96e955"
+        "pfyn-finges-huegelweg": "data/trail-details/pfyn-finges-huegelweg.js?v=b60dbd96e955",
+        "breggia-gole-castel-san-pietro-morbio": "data/trail-details/breggia-gole-castel-san-pietro-morbio.js?v=8b7d9a6cb983"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1257,9 +1255,6 @@
     "pregasina-punta-larici": "dolomites",
     "malga-bissina-val-di-fumo": "dolomites",
     "mezzolombardo-giro-dei-ponti": "dolomites",
-    "valsugana-malghe-alta-val-calamento": "dolomites",
-    "valsugana-vezzena-anello-verle": "dolomites",
-    "valsugana-riserva-fontanazzo-selva": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1569,7 +1564,8 @@
     "lugano-carona-san-grato-botanico": "switzerland",
     "lavaux-cully-epesses-rivaz": "switzerland",
     "thun-sigriswil-panoramabruecke-gumischlucht": "switzerland",
-    "pfyn-finges-huegelweg": "switzerland"
+    "pfyn-finges-huegelweg": "switzerland",
+    "breggia-gole-castel-san-pietro-morbio": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2296,9 +2292,7 @@
     "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
     "thun-sigriswil-panoramabruecke-gumischlucht": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
     "pfyn-finges-huegelweg": "bois-de-finges-hills-loop-sierre",
-    "valsugana-malghe-alta-val-calamento": "alta-val-calamento-malga-cagnon",
-    "valsugana-vezzena-anello-verle": "altopiano-di-vezzena-anello-del-verle",
-    "valsugana-riserva-fontanazzo-selva": "riserva-naturale-fontanazzo-selva-di-grigno",
+    "breggia-gole-castel-san-pietro-morbio": "breggia-gorge-castel-san-pietro-morbio-and-back",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3026,9 +3020,7 @@
     "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
     "sigriswil-suspension-bridge-and-gummi-gorge-loop": "thun-sigriswil-panoramabruecke-gumischlucht",
     "bois-de-finges-hills-loop-sierre": "pfyn-finges-huegelweg",
-    "alta-val-calamento-malga-cagnon": "valsugana-malghe-alta-val-calamento",
-    "altopiano-di-vezzena-anello-del-verle": "valsugana-vezzena-anello-verle",
-    "riserva-naturale-fontanazzo-selva-di-grigno": "valsugana-riserva-fontanazzo-selva",
+    "breggia-gorge-castel-san-pietro-morbio-and-back": "breggia-gole-castel-san-pietro-morbio",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
