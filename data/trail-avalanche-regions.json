@@ -226,11 +226,23 @@
       ],
       "highPoint": 1279
     },
+    "bedollo-percorso-multisensoriale": {
+      "regions": [
+        "IT-32-TN-15"
+      ],
+      "highPoint": 1095
+    },
     "biacesa-san-giovanni-bivacco-arcioni": {
       "regions": [
         "IT-32-TN-18"
       ],
       "highPoint": 845
+    },
+    "bondone-viote-bocca-dei-vaioni": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1701
     },
     "bormio-da-arnoga-al-rifugio-federico": {
       "regions": [
@@ -2841,6 +2853,12 @@
         "IT-32-TN-11"
       ],
       "highPoint": 791
+    },
+    "trento-maranza-cima-marzola": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1713
     },
     "tret-cascata-punto-panoramico": {
       "regions": [

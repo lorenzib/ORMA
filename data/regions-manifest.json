@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T01:50:07.378Z",
+  "generatedAt": "2026-12-03T11:54:04.882Z",
   "regions": {
     "dolomites": {
-      "trailCount": 416,
-      "trails": "data/regions/dolomites-trails.js?v=4d96de578d13",
+      "trailCount": 419,
+      "trails": "data/regions/dolomites-trails.js?v=60f591931d05",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -421,6 +421,9 @@
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
         "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
+        "bedollo-percorso-multisensoriale": "data/trail-details/bedollo-percorso-multisensoriale.js?v=c3b8b0ed73bd",
+        "bondone-viote-bocca-dei-vaioni": "data/trail-details/bondone-viote-bocca-dei-vaioni.js?v=85f3be5f0e2d",
+        "trento-maranza-cima-marzola": "data/trail-details/trento-maranza-cima-marzola.js?v=750270959f24",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1254,6 +1257,9 @@
     "pregasina-punta-larici": "dolomites",
     "malga-bissina-val-di-fumo": "dolomites",
     "mezzolombardo-giro-dei-ponti": "dolomites",
+    "bedollo-percorso-multisensoriale": "dolomites",
+    "bondone-viote-bocca-dei-vaioni": "dolomites",
+    "trento-maranza-cima-marzola": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2290,6 +2296,9 @@
     "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
     "thun-sigriswil-panoramabruecke-gumischlucht": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
     "pfyn-finges-huegelweg": "bois-de-finges-hills-loop-sierre",
+    "bedollo-percorso-multisensoriale": "percorso-multisensoriale-centrale-lago-delle-buse",
+    "bondone-viote-bocca-dei-vaioni": "bocca-dei-vaioni-dalle-viote-del-bondone",
+    "trento-maranza-cima-marzola": "cima-marzola-dal-rifugio-maranza",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3017,6 +3026,9 @@
     "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
     "sigriswil-suspension-bridge-and-gummi-gorge-loop": "thun-sigriswil-panoramabruecke-gumischlucht",
     "bois-de-finges-hills-loop-sierre": "pfyn-finges-huegelweg",
+    "percorso-multisensoriale-centrale-lago-delle-buse": "bedollo-percorso-multisensoriale",
+    "bocca-dei-vaioni-dalle-viote-del-bondone": "bondone-viote-bocca-dei-vaioni",
+    "cima-marzola-dal-rifugio-maranza": "trento-maranza-cima-marzola",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

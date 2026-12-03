@@ -86486,6 +86486,209 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'bondone-viote-bocca-dei-vaioni': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Trento batch 1, tourist-board walks on Outdooractive).
+      // APT Trento on Outdooractive: “Viote del Bondone – Bocca dei Vaioni”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // There and back on the same path: the board’s own line goes out to the Bocca dei Vaioni and back, and its 4.4 km already includes the return (no doubling; the builder reads it as an out-and-back). Communes: Trento (Regolamento di polizia urbana, Art. 42 c.1 b: a lead along streets and places open to the public) and Cavedine at the Bocca dei Vaioni (no dog regulation online): lead line. Protected: the Rete di Riserve Monte Bondone-Soprassasso (57 of 58 samples, no dog rule of its own) and the Riserva naturale provinciale and ZSC IT3120050 Torbiera delle Viote (5 of 58), whose rules forbid letting dogs roam and leaving the marked paths: in the lead line; ZSC IT3120015 Tre Cime Monte Bondone (2 of 58). Roads: about 120 m on the SP25 at Le Viote, 140 m in all; hazard line. Grade Facile; OSM tags 10 m at a junction mountain_hiking (snapping noise, no T2 stretch). The page’s short branch to the Roste del Bondone is optional and not built. High point 1,695 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Viote – Torbiera delle Viote – Bocca dei Vaioni (Trento and Cavedine, Monte Bondone)",
+      distance: 4.4,
+      elevation: 185,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path, as APT Trento draws it: across the Viote meadows and up to the Bocca dei Vaioni and back (4.4 km in all, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park at Le Viote on Monte Bondone: at the Viote junction turn left towards Garniga and Aldeno and park along the road after about 300 m, past the Capanna Viote restaurant.",
+        "sequence": "From Le Viote walk west on the forest lane, waymark 607, that leads to the wide meadows of the Torbiera delle Viote. At the meadows you reach a fence with a signpost. Go on south-west towards the Bocca dei Vaioni, on the mule track that climbs gently to the Bocca dei Vaioni (1,695 m), marked by a SAT sign. Come back the same way.",
+        "switches": "The forest lane west from Le Viote, waymark 607, to the meadows of the Torbiera delle Viote; south-west at the fence and signpost; the mule track up to the Bocca dei Vaioni and its SAT sign; back the same way.",
+        "sources": [
+          {
+            "label": "APT Trento, Viote del Bondone – Bocca dei Vaioni (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/1520785",
+            "authority": "APT Trento",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A track across the Viote meadows below the Tre Cime del Bondone, on the walk (Giorgio Galeotti on Wikimedia Commons, CC BY 4.0), 5 June 2022, 13 m from the line.",
+        route: "Official loop of 4.4 km from The roadside car park at Le Viote, 300 m past the Capanna Viote restaurant, as APT Trento on Outdooractive publishes it; the stored line is drawn on 18 OSM ways along the published line, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Le Viote, waymark 607 across the Torbiera delle Viote and the mule track to the Bocca dei Vaioni, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1 (OSM nodes 11129274582).",
+        elevation: "Official: 4.4 km there and back, 185 m up and down, 1:30 h, Facile, between 1,547 m and 1,695 m (APT Trento on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Trento, “Viote del Bondone – Bocca dei Vaioni” (Outdooractive tour 1520785, with figures, directions and line)",
+          "Comune di Trento, Regolamento di polizia urbana, Art. 42 “Cani”, c. 1 b: dogs are led on a lead along streets and other places that are public or open to the public; in urban areas and places open to the public the lead is at most 1.5 m",
+          "Provincia autonoma di Trento, Riserva naturale provinciale Torbiera delle Viote – attività ammesse e divieti: letting dogs or other domestic animals roam (“lasciare vagare cani od altri animali domestici”) and leaving the marked paths are forbidden",
+          "Comune di Cavedine: no police or animal regulation with a dog rule is published online",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first and last 120 m or so are on the SP25 road at Le Viote: keep your dog on a short lead there","The Torbiera delle Viote is a protected peat bog: keep your dog on its lead, on the marked path and out of the bog"],
+      terrainType: "A forest lane, meadow paths and a mule track",
+      shadeDescription: "Open almost all the way across the meadows of the Viote; little shade.",
+      terrainDescription: "A short walk across the biotope of the Viote del Monte Bondone, a wide upland of meadows and peat bog, to the Bocca dei Vaioni, an exceptional viewpoint: the Brenta Dolomites to the north, the three summits of the Carè Alto to the west, the ridge from Cima Cornetto towards Monte Stivo and Lake Garda to the south, and the Palon to the east. The Brenta group is at its best in the early morning light.",
+      waterDescription: "The page names no fountain on the way; the Capanna Viote restaurant is near the start. Carry water and a bowl for your dog, and keep it out of the bog.",
+      dogNotes: "Keep your dog on a lead: Trento’s police regulation requires one along streets and in places open to the public, and the Torbiera delle Viote reserve forbids letting dogs roam.",
+      tips: "Start at Le Viote: 4.4 km there and back with 185 m of climb, about 1 h 30. Go early for the morning light on the Brenta Dolomites.",
+      sourceLinks: [
+        { label: "APT Trento, Viote del Bondone – Bocca dei Vaioni (Outdooractive)", url: "https://www.outdooractive.com/it/r/1520785" },
+        { label: "Comune di Trento, Regolamento di polizia urbana (PDF), Art. 42", url: "https://www.comune.trento.it/content/download/2668/43686/file/A12_Regolamento_di_Polizia_urbana.pdf" },
+        { label: "Provincia autonoma di Trento, Riserva naturale provinciale Torbiera delle Viote – attività ammesse e divieti", url: "https://www.provincia.tn.it/News/Approfondimenti/Riserva-naturale-provinciale-Torbiera-delle-Viote-attivita-ammesse-e-divieti" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.017322, lng: 11.046993, label: "The roadside car park at Le Viote, 300 m past the Capanna Viote restaurant, the published start" },
+      desc: "A short walk from Le Viote on Monte Bondone across the meadows and peat bog of the Torbiera delle Viote to the Bocca dei Vaioni, a viewpoint over the Brenta Dolomites, and back the same way. 4.4 km, about 1 h 30."
+    },
+    'trento-maranza-cima-marzola': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Trento batch 1, tourist-board walks on Outdooractive).
+      // APT Trento on Outdooractive: “Rifugio Maranza - Cima La Marzola”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // There and back on the same path: the board’s own line goes up to La Marzola and back, and its 8.2 km already includes the return (no doubling; the builder reads it as an out-and-back). Communes: Trento (Regolamento di polizia urbana, Art. 42 c.1 b) and Altopiano della Vigolana on the ridge (Regolamento per la detenzione, conduzione e circolazione dei cani, DCC 24 of 8 June 2017, Art. 6 c.2 a): lead line. No park, reserve or Natura 2000 site. Roads: none (the page’s 174 m of asphalt is the hut’s access lane; OSM tracks and paths). Grade Media on the page (Outdooractive files it as a “sentiero alpinistico”); OSM marks about 870 m of the drawn line, some 435 m each way, as mountain_hiking (T2): caution line. The page’s shorter descent by path 411 is an optional variant, not built. High point 1,714 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Maranza – Bivacco Bailoni – Cima Marzola Sud – Sella della Marzola – La Marzola (Trento and Altopiano della Vigolana)",
+      distance: 8.2,
+      elevation: 666,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path, as APT Trento draws it: up through the wood to the Bivacco Bailoni and along the ridge from Cima Marzola Sud to La Marzola, and back (8.2 km in all, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Trento drive up through Povo to the Passo del Cimirlo (733 m), turn right and follow the road to the Rifugio Maranza (1,072 m). Park at the hut.",
+        "sequence": "From the Rifugio Maranza car park climb the dirt road that passes left of the hut and runs along it. A few minutes later, a few dozen metres past a hairpin bend to the left, leave the road for the path on the right (sign, path 412). The path climbs steeply through the wood and passes the turn-off for the former Maranza fortified battery, whose ruins are 100 m to the right (SAT sign). Go straight on uphill onto a better dirt lane and follow it to just past a calchera, an old lime kiln with an information board. There leave the lane and turn right onto another lane in the wood (sign); just below on the right are some restored First World War positions. At a bench and table in the wood turn right again (sign) and start climbing on the path. It first crosses the whole slope uphill from left to right, then turns sharply north-east at a hairpin and climbs an open stretch, the hottest part of the walk. Back in the wood, a series of hairpins gains height. At 1,580 m, at the junction with path 411, turn right (sign). Climb on through the wood past the junction with path 438 from Vigolo Vattaro to the Bivacco R. Bailoni (1,650 m). From the north side of the bivouac a path leads to the top of Cima Marzola Sud. From its cross go on along SAT path 412, which follows the ridge over the Sella della Marzola, with some ups and downs, to La Marzola. The stretch between the two tops is very panoramic. Come down the same way.",
+        "switches": "The dirt road past the Rifugio Maranza; right on path 412 after the first hairpin; past the turn-off for the Maranza battery; the better dirt lane to the calchera; right on the lane in the wood; right again at the bench and table onto the path; right at the junction with path 411 at 1,580 m; past path 438 to the Bivacco Bailoni; Cima Marzola Sud; path 412 along the ridge over the Sella della Marzola to La Marzola; back the same way.",
+        "sources": [
+          {
+            "label": "APT Trento, Rifugio Maranza - Cima La Marzola (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/2808587",
+            "authority": "APT Trento",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Maranza and its sign at the start of the walk (Matteo Ianeselli on Wikimedia Commons, CC BY-SA 3.0), 25 April 2009, 39 m from the line.",
+        route: "Official loop of 8.2 km from The car park at the Rifugio Maranza, as APT Trento on Outdooractive publishes it; the stored line is drawn on 26 OSM ways along the published line, 8.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Rifugio Maranza, path 412 up through the wood, path 411 to the Bivacco Bailoni, Cima Marzola Sud and path 412 along the ridge to La Marzola, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8.2 km there and back, 666 m up and down, 3:30 h, Media, between 1,079 m and 1,714 m (APT Trento on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Trento, “Rifugio Maranza - Cima La Marzola” (Outdooractive tour 2808587, with figures, directions and line)",
+          "Comune di Trento, Regolamento di polizia urbana, Art. 42 “Cani”, c. 1 b: dogs are led on a lead along streets and other places that are public or open to the public; in urban areas and places open to the public the lead is at most 1.5 m",
+          "Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (DCC 24 of 8 June 2017), Art. 6 c.2 a: dogs on a lead along streets and other public places, at most 1.5 m in urban areas and places open to the public",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["OSM marks about 435 m each way of the climb and the ridge as a mountain path (T2): wear proper shoes and take the steep and rocky stretches slowly with your dog","The open stretch on the climb is the hottest part of the walk: on warm days start early and carry water for your dog"],
+      terrainType: "Dirt roads, forest lanes and mountain paths",
+      shadeDescription: "Mostly in the wood; open on one stretch of the climb, the hottest part of the walk, and on the ridge between the two tops.",
+      terrainDescription: "The Marzola is one of the finest viewpoints in Trentino, standing between the Adige valley and the Valsugana: the view takes in the Brenta Dolomites and the lakes of Levico and Caldonazzo. The climb passes the ruins of the former Maranza fortified battery, an old lime kiln and restored First World War positions, and the ridge between Cima Marzola Sud and La Marzola is open and panoramic.",
+      waterDescription: "The Rifugio Maranza is at the start; the page names no fountain on the way. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the regulations of Trento and of Altopiano della Vigolana both require one along streets and in places open to the public.",
+      tips: "Start at the Rifugio Maranza: 8.2 km there and back with 666 m of climb, about 3 h 30. On warm days start early: the open stretch on the climb gets hot.",
+      sourceLinks: [
+        { label: "APT Trento, Rifugio Maranza - Cima La Marzola (Outdooractive)", url: "https://www.outdooractive.com/it/r/2808587" },
+        { label: "Comune di Trento, Regolamento di polizia urbana (PDF), Art. 42", url: "https://www.comune.trento.it/content/download/2668/43686/file/A12_Regolamento_di_Polizia_urbana.pdf" },
+        { label: "Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (PDF), Art. 6", url: "https://www.comune.vigolana.tn.it/content/download/1288/26896/1/Regolamento%2Bdetenzione%2B%2C%2Bconduz.%2Be%2Bcirc.%2BCANI.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.028174, lng: 11.16508, label: "The car park at the Rifugio Maranza, the published start" },
+      desc: "A climb from the Rifugio Maranza above Trento through the wood, past Great War positions, to the Bivacco Bailoni and along the panoramic ridge from Cima Marzola Sud to La Marzola, and back the same way. 8.2 km, about 3 h 30."
+    },
+    'bedollo-percorso-multisensoriale': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Trento batch 1, tourist-board walks on Outdooractive).
+      // APT Trento on Outdooractive: “Percorso Multisensoriale da Centrale a Brusago”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // A lollipop, as the board draws it: out on the lakes cycle path, once round the Lago delle Buse and back the same way; its 5.8 km already includes the return (no doubling; 0–2.65 km and 3.13–5.78 km walked twice, declared). Commune: Bedollo for the whole line (no police or animal regulation with a dog rule online). No park, reserve or Natura 2000 site. Roads: the cycle path runs on or beside village lanes for about 950 m (16%) and crosses the SP83; hazard line. Grade Facile; the page calls the path suitable for wheelchairs and buggies. Between 1,061 m and 1,115 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Centrale – Brusago – Lago delle Buse (Bedollo, Altopiano di Piné)",
+      distance: 5.8,
+      elevation: 56,
+      hours: '1.67',
+      routeShape: 'loop',
+      routeShapeNote: "A lollipop, as APT Trento draws it: along the lakes cycle path to Brusago, once round the Lago delle Buse and back the same way (5.8 km in all, 1:40 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Teatro Polivalente in Centrale, the main village of Bedollo on the Altopiano di Piné.",
+        "sequence": "From Centrale di Bedollo go straight on towards Brusago along the lakes cycle path (ciclabile dei laghi). Along the way five stops show rhymes and natural art installations. At the Lago delle Buse walk once round the lake, then come back the way you came.",
+        "switches": "The lakes cycle path from Centrale towards Brusago; the five stops of the multisensory path; once round the Lago delle Buse; back the same way to Centrale.",
+        "sources": [
+          {
+            "label": "APT Trento, Percorso Multisensoriale da Centrale a Brusago (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/800602157",
+            "authority": "APT Trento",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lago delle Buse at Brusago and the path round it, from a drone, on the walk (Syrio on Wikimedia Commons, CC BY-SA 4.0), 19 November 2023, 36 m from the line.",
+        route: "Official loop of 5.8 km from The car park at the Teatro Polivalente in Centrale di Bedollo, as APT Trento on Outdooractive publishes it; the stored line is drawn on 21 OSM ways along the published line, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Centrale, the lakes cycle path to Brusago and once round the Lago delle Buse, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 2.6 (OSM nodes 7847518338, 12039486132).",
+        elevation: "Official: 5.8 km, 56 m up and down, 1:40 h, Facile, between 1,061 m and 1,115 m (APT Trento on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Trento, “Percorso Multisensoriale da Centrale a Brusago” (Outdooractive tour 800602157, with figures, directions and line)",
+          "Comune di Bedollo: no police or animal regulation with a dog rule is published online",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 20,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The cycle path is shared with bikes and runs on or beside village lanes for about 1 km: keep your dog on a short lead there","The walk crosses the SP83 road: keep your dog close at the crossing"],
+      terrainType: "A paved cycle-and-foot path and village lanes",
+      shadeDescription: "Mostly open, along the cycle path between meadows and villages.",
+      terrainDescription: "An easy, almost level walk on part of the lakes cycle path of the Altopiano di Piné, made into a multisensory path: five stops with rhymes and natural art installations invite reflection and conversation about wellbeing and relationships. Each stop can be explored with all the senses, with large print, braille and QR codes linking to videos with text, audio and Italian Sign Language, and the path suits wheelchairs and buggies. It was created by the “filastroccaia” Gemma Toniolli with local artists and the Comune di Bedollo.",
+      waterDescription: "The page names no fountain; the bar by the Lago delle Buse and shops in Centrale and Brusago are on the way. Carry water and a bowl for your dog.",
+      dogNotes: "The path is shared with cyclists and passes through villages: keep your dog close, and on a short lead near bikes and cars.",
+      tips: "Start at Centrale: 5.8 km there and back with 56 m of climb, about 1 h 40. Stop at the bar by the Lago delle Buse before the walk back.",
+      sourceLinks: [
+        { label: "APT Trento, Percorso Multisensoriale da Centrale a Brusago (Outdooractive)", url: "https://www.outdooractive.com/it/r/800602157" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 2.65, note: "Centrale along the lakes cycle path to the Lago delle Buse on the way out, as the page’s directions go." },
+        { from: 3.13, to: 5.78, note: "The same path back to Centrale (“compiere il percorso di andata a ritroso”)." }
+      ],
+      startPoint: { lat: 46.161563, lng: 11.30318, label: "The car park at the Teatro Polivalente in Centrale di Bedollo, the published start" },
+      desc: "An easy, level walk from Centrale di Bedollo along the lakes cycle path to Brusago and once round the Lago delle Buse, past the five art stops of a multisensory path, and back the same way. 5.8 km, about 1 h 40."
     }
   };
 

@@ -206,6 +206,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "bedollo-percorso-multisensoriale": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bern-adelboden-buetschi-hahnenmoos": {
       "hours": 2.3,
       "noSunShare": 0,
@@ -245,6 +250,11 @@
       "hours": 3.9,
       "noSunShare": 0.2,
       "points": 20
+    },
+    "bondone-viote-bocca-dei-vaioni": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 19
     },
     "bormio-da-arnoga-al-rifugio-federico": {
       "hours": 2.8,
@@ -3023,6 +3033,11 @@
     },
     "trento-cadine-sorasas": {
       "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "trento-maranza-cima-marzola": {
+      "hours": 6.5,
       "noSunShare": 0,
       "points": 20
     },

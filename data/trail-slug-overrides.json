@@ -2998,6 +2998,21 @@
       "name": "Hills of the Bois de Finges",
       "slug": "bois-de-finges-hills-loop-sierre",
       "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
+    "bondone-viote-bocca-dei-vaioni": {
+      "name": "Bocca dei Vaioni from the Viote del Bondone",
+      "slug": "bocca-dei-vaioni-dalle-viote-del-bondone",
+      "gloss": "a short walk from Le Viote on Monte Bondone along waymark 607 across the meadows of the Torbiera delle Viote and up a mule track to the Bocca dei Vaioni, a viewpoint over the Brenta Dolomites, and back the same way"
+    },
+    "trento-maranza-cima-marzola": {
+      "name": "Cima Marzola from the Rifugio Maranza",
+      "slug": "cima-marzola-dal-rifugio-maranza",
+      "gloss": "a climb from the Rifugio Maranza above Trento on path 412 through the wood, past a Great War battery and restored First World War positions, to the Bivacco Bailoni and along the ridge from Cima Marzola Sud to La Marzola, and back the same way"
+    },
+    "bedollo-percorso-multisensoriale": {
+      "name": "Multisensory path from Centrale to the Lago delle Buse",
+      "slug": "percorso-multisensoriale-centrale-lago-delle-buse",
+      "gloss": "an easy, almost level walk from Centrale di Bedollo on the Altopiano di Piné along the lakes cycle path to Brusago, past the five art stops of a multisensory path, once round the Lago delle Buse and back the same way"
     }
   }
 }

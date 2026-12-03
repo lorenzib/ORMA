@@ -467,8 +467,11 @@ describe('the existing-site verification boundary',()=>{
     // loop on Lake Thun.
     // Then 725 and 723 with the hills loop in the Bois de Finges near
     // Sierre.
-    expect(catalogue).toHaveLength(725);
-    expect(currentSiteTrails(catalogue)).toHaveLength(723);
+    // Then 728 and 726 with three APT Trento walks: the Bocca dei Vaioni
+    // from the Viote, Cima Marzola from the Rifugio Maranza and the Bedollo
+    // multisensory path.
+    expect(catalogue).toHaveLength(728);
+    expect(currentSiteTrails(catalogue)).toHaveLength(726);
   });
 
   test('requires the artwork the public trail page needs',()=>{

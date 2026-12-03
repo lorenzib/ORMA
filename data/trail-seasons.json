@@ -593,6 +593,18 @@
         }
       }
     },
+    "bedollo-percorso-multisensoriale": {
+      "highPoint": 1095,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1095
+      }
+    },
     "bern-adelboden-buetschi-hahnenmoos": {
       "highPoint": 2018,
       "snow": {
@@ -708,6 +720,20 @@
           "url": "https://www.outdooractive.com/it/r/2807320",
           "accessedAt": "2026-12-02"
         }
+      }
+    },
+    "bondone-viote-bocca-dei-vaioni": {
+      "highPoint": 1701,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1701
       }
     },
     "bormio-da-arnoga-al-rifugio-federico": {
@@ -9713,6 +9739,20 @@
         ],
         "likelihood": "occasional",
         "highPoint": 791
+      }
+    },
+    "trento-maranza-cima-marzola": {
+      "highPoint": 1713,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1713
       }
     },
     "tret-cascata-punto-panoramico": {

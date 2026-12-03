@@ -5505,6 +5505,30 @@
       "quote": "Distanza 3,6 km · Durata 1:30 h · Salita 106 m · Discesa 106 m · Facile · “Sentiero circolare - Tra dolci colline nella riserva naturale”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "bondone-viote-bocca-dei-vaioni": {
+      "url": "https://www.outdooractive.com/it/r/1520785",
+      "publisher": "APT Trento, Monte Bondone, Altopiano di Piné (on Outdooractive)",
+      "name": "Viote del Bondone – Bocca dei Vaioni",
+      "quote": "Distanza 4,4 km · Durata 1:30 h · Salita 185 m · Discesa 185 m · Difficoltà Facile · “Si rientra per il percorso di salita”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T20:00:00.000Z"
+    },
+    "trento-maranza-cima-marzola": {
+      "url": "https://www.outdooractive.com/it/r/2808587",
+      "publisher": "APT Trento, Monte Bondone, Altopiano di Piné (on Outdooractive)",
+      "name": "Rifugio Maranza - Cima La Marzola",
+      "quote": "Distanza 8,2 km · Durata 3:30 h · Salita 666 m · Discesa 666 m · Difficoltà Media · “La discesa si compie a ritroso lungo l’itinerario di salita”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T20:00:00.000Z"
+    },
+    "bedollo-percorso-multisensoriale": {
+      "url": "https://www.outdooractive.com/it/r/800602157",
+      "publisher": "APT Trento, Monte Bondone, Altopiano di Piné (on Outdooractive)",
+      "name": "Percorso Multisensoriale da Centrale a Brusago",
+      "quote": "Distanza 5,8 km · Durata 1:40 h · Salita 56 m · Discesa 56 m · Difficoltà Facile · “girare attorno al lago e compiere il percorso di andata a ritroso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T20:00:00.000Z"
     }
   }
 }

@@ -683,6 +683,23 @@
       }
     },
     {
+      "id": "bedollo-percorso-multisensoriale",
+      "approvedReviewId": "commons-bedollo-percorso-multisensoriale-on-route",
+      "approvedAt": "2026-12-03T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-800602157.jpg",
+        "heroImage": "images/trails/trentino-800602157.jpg",
+        "imageAlt": "Seen from above, a small dark lake split by a wooded islet and ringed by a gravel path, with meadows, houses and a road around it",
+        "imageCredit": "The Lago delle Buse at Brusago and the path round it, from a drone, on the walk",
+        "imageCreditText": "The Lago delle Buse at Brusago and the path round it, from a drone, on the walk by Syrio",
+        "imageCreator": "Syrio",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_delle_Buse_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "bern-adelboden-buetschi-hahnenmoos",
       "approvedReviewId": "mapillary-bern-adelboden-buetschi-hahnenmoos-on-route",
       "approvedAt": "2026-12-01T20:00:00.000Z",
@@ -815,6 +832,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ledro,_San_Giovanni_Battista,_retro_e_monti.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bondone-viote-bocca-dei-vaioni",
+      "approvedReviewId": "commons-bondone-viote-bocca-dei-vaioni-on-route",
+      "approvedAt": "2026-12-03T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-1520785.jpg",
+        "heroImage": "images/trails/trentino-1520785.jpg",
+        "imageAlt": "A gravel track runs up through a flowery alpine meadow towards a wooded peak and rocky summits under a blue sky",
+        "imageCredit": "A track across the Viote meadows below the Tre Cime del Bondone, on the walk",
+        "imageCreditText": "A track across the Viote meadows below the Tre Cime del Bondone, on the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Tre_cime_del_Bondone_-_Viote_del_Monte_Bondone,_Trento,_Italia_-_4_Giugno_2022_01.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -10139,6 +10173,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1122567858616106",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "trento-maranza-cima-marzola",
+      "approvedReviewId": "commons-trento-maranza-cima-marzola-on-route",
+      "approvedAt": "2026-12-03T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-2808587.jpg",
+        "heroImage": "images/trails/trentino-2808587.jpg",
+        "imageAlt": "A wooden sign reading Rifugio Maranza stands by a gravel track leading up to a stone and timber mountain hut with a long balcony, below a green wood",
+        "imageCredit": "The Rifugio Maranza and its sign at the start of the walk",
+        "imageCreditText": "The Rifugio Maranza and its sign at the start of the walk by Matteo Ianeselli",
+        "imageCreator": "Matteo Ianeselli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Trento-rifugio_Maranza.jpg",
         "imageSourceType": "licensed-source"
       }
     },

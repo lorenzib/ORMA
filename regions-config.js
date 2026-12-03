@@ -95,6 +95,7 @@
     ['Andalo', 46.1617, 11.0076, 'Paganella', 'dolomites', 'trentino'],
     ['Fai della Paganella', 46.1793, 11.0689, 'Paganella', 'dolomites', 'trentino'],
     ['Baselga di Piné', 46.1313, 11.2568, 'Valsugana', 'dolomites', 'trentino'],
+    ['Centrale (Bedollo)', 46.1616, 11.3031, 'Valsugana', 'dolomites', 'trentino'],
     ['Pieve Tesino', 46.1986, 11.5441, 'Valsugana', 'dolomites', 'trentino'],
     // The Val di Cembra. Without it Lases and Lisignago fell through to
     // Baselga di Piné, Giovo to Fai della Paganella and Cembra to Salorno.
@@ -136,6 +137,7 @@
     ['Pieve di Ledro', 45.8880, 10.7310, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Stenico', 46.0510, 10.8560, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Cadine (Trento)', 46.0880, 11.0700, 'Trento – Monte Bondone', 'dolomites', 'trentino'],
+    ['Viote (Monte Bondone)', 46.0174, 11.0469, 'Trento – Monte Bondone', 'dolomites', 'trentino'],
     ['Tenno', 45.9190, 10.8320, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Calavino (Madruzzo)', 46.0450, 10.9800, 'Valle dei Laghi', 'dolomites', 'trentino'],
     ['Rovereto', 45.8900, 11.0400, 'Vallagarina', 'dolomites', 'trentino'],
