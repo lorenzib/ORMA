@@ -88,6 +88,24 @@
       : tx('The {lift} runs {runs} ({year} dates).', { lift: lift.name, runs, year: lift.datesFor });
   }
 
+  // The page that gave the dates; when summer and winter came from different
+  // pages, both, each named for its season. `source` stays the first one.
+  function liftSources(lift) {
+    const one = (before, operator, url, accessedAt) => ({
+      before, label: operator || lift.name, url, after: tx(', read on {date}.', { date: readOn(accessedAt) }),
+    });
+    if (!lift.winterSource) {
+      const source = one(tx('Source: '), lift.operator, lift.url, lift.accessedAt);
+      return { source, sources: [source] };
+    }
+    const w = lift.winterSource;
+    const sources = [
+      one(tx('Summer dates: '), lift.operator, lift.url, lift.accessedAt),
+      one(tx('Winter dates: '), w.operator, w.url, w.accessedAt),
+    ];
+    return { source: sources[0], sources };
+  }
+
   // [5,6,7,8,9,10] -> "from May to October"; a run that crosses New Year
   // ([12,1,2]) reads as one run, "from December to February".
   function monthRange(months) {
@@ -266,12 +284,7 @@
           ? (lift.climbM ? tx('The walk needs it; when it is shut, the {m} m it covers are on foot, if a path allows.', { m: fmt(lift.climbM) }) : tx('The walk needs it.'))
           : tx('The walk does not need it.'),
       ].join(' '),
-      source: {
-        before: tx('Source: '),
-        label: lift.operator || lift.name,
-        url: lift.url,
-        after: tx(', read on {date}.', { date: readOn(lift.accessedAt) }),
-      },
+      ...liftSources(lift),
     }));
     out.lifts = out.lifts.concat(((season.access) || []).map(rule => ({
       line: tx(rule.line),

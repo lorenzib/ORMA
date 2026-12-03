@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "interlaken-schwanden-blueme-loop",
   "name": "Blueme tower loop from Schwanden",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T23:10:54.211Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T17:05:57.990Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 647879,
@@ -217,7 +217,7 @@
       "label": "Blueme tower loop from Schwanden routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 152176,
-      "sha256": "5f78aab984d51d0fff11c5eae757e7a55dafa11e2b588f78b6a7abab2158b0ef"
+      "sha256": "5f3fd3ab505e1bc04c5059fc86ee68187bee30fcd6440545c89aa84d93533771"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Blueme tower loop from Schwanden safety information",
       "url": "safety.json",
       "bytes": 2169,
-      "sha256": "b9f140dff0f205f1cba244678eb905744f49428f8196088144ea3c277fa92946"
+      "sha256": "8b5aaba457fc23a56142bcff6d564932b5eedf8f453afb6d6b72a6f0acd0563d"
     }
   ]
 }

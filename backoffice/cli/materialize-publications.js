@@ -34,12 +34,20 @@ async function main(){
     for(const refusal of result.refused){
       console.log(`[orma-publication] Refused ${refusal.trailId}: ${refusal.message}.`);
     }
-    const failed = recordPublicationFailure(requests, {
-      stage:'publication-materialization',
-      message:result.refused.map(refusal => `${refusal.trailId}: ${refusal.message}`).join('\n'),
-      candidateIds:result.refused.map(refusal => refusal.candidateId),
-    }, { at });
-    if(failed.recorded) await store.setArtifact('publication-requests', failed.artifact, { lastFailureStage:'publication-materialization' });
+    // One receipt per walk, carrying that walk's own reason: a joined message
+    // put all twelve refusals on every walk's board row on 2 December.
+    let artifact = requests; let recorded = 0;
+    for(const refusal of result.refused){
+      const failed = recordPublicationFailure(artifact, {
+        stage:'publication-materialization',
+        message:refusal.message,
+        candidateIds:[refusal.candidateId],
+        retryMode:'manual',
+        failureKind:`refused-${refusal.reason}`,
+      }, { at });
+      artifact = failed.artifact; recorded += failed.recorded;
+    }
+    if(recorded) await store.setArtifact('publication-requests', artifact, { lastFailureStage:'publication-materialization' });
   }
   if(!result.materialized){
     console.log('[orma-publication] No new approved publication requests.');
