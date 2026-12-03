@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trambileno-eremo-lago-san-colombano",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 130,
+    "highestPointM": 307,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 45.879566,
+    "lng": 11.062065,
+    "label": "The roadside car park on the SS46 before Toldo, at the start of the hermitage path, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8583778,
+      "lng": 11.0707689,
+      "label": "Spino",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8585627,
+      "lng": 11.0725712,
+      "label": "Orco",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The car park is on the roadside of the SS46: keep your dog on a short lead getting in and out of the car.",
+    "The stairway of 102 steps to the hermitage climbs beside a 120 m drop: keep your dog on a short lead on the steps.",
+    "The first stretch, to the hermitage and the dam, is on a service lane: keep your dog close if a vehicle comes.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The hermitage and lake of San Colombano": "Eremo e Lago di San Colombano",
+    "The roadside car park on the SS46 before Toldo, at the start of the hermitage path, the published start": "Il parcheggio lungo la SS46 prima di Toldo, all’inizio del sentiero dell’eremo, la partenza ufficiale",
+    "The car park is on the roadside of the SS46: keep your dog on a short lead getting in and out of the car.": "Il parcheggio è a bordo della SS46: tieni il cane al guinzaglio corto quando scendi e risali in auto.",
+    "The stairway of 102 steps to the hermitage climbs beside a 120 m drop: keep your dog on a short lead on the steps.": "La scalinata di 102 gradini fino all’eremo sale accanto a uno strapiombo di 120 m: tieni il cane al guinzaglio corto sui gradini.",
+    "The first stretch, to the hermitage and the dam, is on a service lane: keep your dog close if a vehicle comes.": "Il primo tratto, fino all’eremo e alla diga, è su una strada di servizio: tieni il cane vicino se arriva un veicolo."
+  }
+}

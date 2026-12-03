@@ -496,10 +496,38 @@ describe('the existing-site verification boundary',()=>{
     // Lagorai: the malghe of the upper Val Calamento, the malghe loop
     // around the Verle hill on the Vezzena plateau, and the ponds of the
     // Fontanazzo reserve at Selva di Grigno.
-    // Then 748 and 746 with Bruneck batch 2 (Tourismusverein Kiens and San
+    // Then 745 and 743 with the Lüschersee and Glaspass loop above Thusis.
+    // Then 746 and 744 with the Bisse-Neuf loop from Miège by Venthône.
+    // Then 748 and 746 with the Blueme tower loop from Schwanden and the
+    // woodcarvers’ trail on the Axalp.
+    // Then 753 and 751 with five Trentino walks: the Passo Cinque Croci
+    // from Ponte Conseria, the Lago di Erdemolo and the Rifugio Sette Selle
+    // from Palù del Fersina, Monte Corno Battisti from the Sassom car park
+    // and the Rifugio Maranza from the Rifugio Bindesi.
+    // Then 757 and 755 with three walks on the Seefeld plateau (round the
+    // Möserer See, up to the Wildmoosalm, the Hölltal loop above Reith) and
+    // one above Hall (through the Baumkirchner Tal).
+    // Then 760 and 758 with three APT Rovereto Vallagarina Monte Baldo
+    // walks: the Forra del Lupo trench loop, the Monte Baldo peace path
+    // from Polsa and the hermitage and lake of San Colombano.
+    // Then 761 and 759 with the first Valle Sabbia walk: the lakeside path
+    // from Idro to the Rocca d’Anfo on Lago d’Idro.
+    // Then 763 and 761 with the Pastor Künzle trail at Wangs and the
+    // Sargans – Mels vineyard path.
+    // Then 766 and 764 with the earth pyramids of Platten and the
+    // valley-floor path from Gais (Bruneck Kronplatz Tourismus), and the
+    // Case di Viso loop from Pezzo above Ponte di Legno (Consorzio
+    // Pontedilegno-Tonale).
+    // Then 769 and 767 with three Trentino walks: the Boniprati and Malga
+    // Baite loop, the Monte Macaion loop from Malga di Fondo and Malga Masi
+    // and the Fravort ridge from the Rifugio Erterle.
+    // Then 772 and 770 with three APT Trento walks: the Bocca dei Vaioni
+    // from the Viote, Cima Marzola from the Rifugio Maranza and the Bedollo
+    // multisensory path.
+    // Then 776 and 774 with Bruneck batch 2 (Tourismusverein Kiens and San
     // Vigilio Dolomites).
-    expect(catalogue).toHaveLength(748);
-    expect(currentSiteTrails(catalogue)).toHaveLength(746);
+    expect(catalogue).toHaveLength(776);
+    expect(currentSiteTrails(catalogue)).toHaveLength(774);
   });
 
   test('requires the artwork the public trail page needs',()=>{

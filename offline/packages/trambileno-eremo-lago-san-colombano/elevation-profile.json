@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trambileno-eremo-lago-san-colombano",
+  "distanceKm": 6.2,
+  "ascentM": 130,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 270
+    },
+    {
+      "km": 0.5,
+      "elev": 272
+    },
+    {
+      "km": 1,
+      "elev": 271
+    },
+    {
+      "km": 1.4,
+      "elev": 299
+    },
+    {
+      "km": 1.9,
+      "elev": 305
+    },
+    {
+      "km": 2.4,
+      "elev": 307
+    },
+    {
+      "km": 2.9,
+      "elev": 285
+    },
+    {
+      "km": 3.3,
+      "elev": 296
+    },
+    {
+      "km": 3.8,
+      "elev": 293
+    },
+    {
+      "km": 4.3,
+      "elev": 291
+    },
+    {
+      "km": 4.7,
+      "elev": 300
+    },
+    {
+      "km": 5.2,
+      "elev": 304
+    },
+    {
+      "km": 5.7,
+      "elev": 277
+    },
+    {
+      "km": 6.2,
+      "elev": 280
+    }
+  ]
+}

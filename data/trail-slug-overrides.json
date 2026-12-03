@@ -3099,6 +3099,146 @@
       "slug": "riserva-naturale-fontanazzo-selva-di-grigno",
       "gloss": "a short, flat loop on the valley floor at Selva di Grigno through the Fontanazzo nature reserve, a wetland of alder and willow woods, springs and restored ponds beside the river Brenta"
     },
+    "viamala-lueschersee-glaspass": {
+      "name": "Lüschersee and Glaspass loop",
+      "slug": "lueschersee-glaspass-loop-tschappina",
+      "gloss": "a short loop on the Heinzenberg above Thusis, from Obergmeind in Tschappina up through the woods to the Lüschersee, a little mountain lake, over the Bruchalp to the Glaspass and back through the woods"
+    },
+    "sierre-miege-bisse-neuf-venthone": {
+      "name": "Bisse-Neuf loop from Miège by Venthône",
+      "slug": "miege-bisse-neuf-venthone-loop",
+      "gloss": "a loop above Sierre from the wine village of Miège, up through the vineyards and the Planige pine forest to the chapel of Proprija, along the old Bisse-Neuf water channel to the medieval village of Venthône and back through the castle vineyard"
+    },
+    "interlaken-schwanden-blueme-loop": {
+      "name": "Blueme tower loop from Schwanden",
+      "slug": "schwanden-blueme-tower-loop-sigriswil",
+      "gloss": "a loop above Lake Thun from Schwanden, above Sigriswil, up the old forest road through the Cheerwald to the Blueme lookout tower, and back over the Schwändiblueme, Hinterport and the Tschingelallmi pastures on the panoramic path"
+    },
+    "interlaken-axalp-woodcarvers-trail": {
+      "name": "Woodcarvers’ trail from Axalp to the Hinterburgseeli",
+      "slug": "axalp-woodcarvers-trail-hinterburgseeli-and-back",
+      "gloss": "a short walk high above Lake Brienz from the Axalp postbus terminus, past dozens of wooden sculptures carved from storm-felled stumps, through alpine pastures and open mountain woods down to the little Hinterburgseeli lake, and back the same way"
+    },
+    "ponte-conseria-passo-cinque-croci": {
+      "name": "Passo Cinque Croci from Ponte Conseria",
+      "slug": "passo-cinque-croci-val-campelle",
+      "gloss": "a loop from Ponte Conseria at the head of the Val Campelle up forest roads through larch woods and pastures to the Passo Cinque Croci, with its row of crosses facing the Lagorai and Cima d’Asta, and down past the Rifugio Malga Conseria on SAT path 326"
+    },
+    "palu-del-fersina-lago-di-erdemolo": {
+      "name": "Lago di Erdemolo from Palù del Fersina",
+      "slug": "lago-di-erdemolo-palu-del-fersina",
+      "gloss": "a closed forest road and a mountain path from above Palù del Fersina in the Valle dei Mocheni, across the young Fersina and up through the meadow of Maso Erdemolo, to the small alpine lake of Erdemolo below the Pizzo Alto, and back the same way"
+    },
+    "palu-del-fersina-rifugio-sette-selle": {
+      "name": "Rifugio Sette Selle from Palù del Fersina",
+      "slug": "rifugio-sette-selle-palu-del-fersina",
+      "gloss": "a quiet road from Palù del Fersina to Frotten and SAT path 343 up past Laner and through the Intertol valley to the Rifugio Sette Selle, among the peaks of the Lagorai, and back the same way"
+    },
+    "sassom-monte-corno-battisti": {
+      "name": "Monte Corno Battisti from the Sassom car park",
+      "slug": "monte-corno-battisti-trambileno",
+      "gloss": "SAT path E122 from the Sassom car park above Trambileno through the wood and the meadows below Malga Zocchi to the Bocchetta Foxi, and on to the Selletta Battisti and the First World War summit of Monte Corno Battisti on the Pasubio, and back the same way"
+    },
+    "bindesi-rifugio-maranza": {
+      "name": "Rifugio Maranza from the Rifugio Bindesi",
+      "slug": "rifugio-maranza-bindesi-trento",
+      "gloss": "the shady mule track SAT 412 on the western slopes of the Marzola above Trento, from the Rifugio Bindesi past the Pian dei Bindesi park and the Sass del Carpen fork up to the meadow of the Rifugio Maranza, linking the town’s two historic huts, and back the same way"
+    },
+    "seefeld-winterrundwanderung-moeserer-see": {
+      "name": "Round the Möserer See from Mösern",
+      "slug": "w27-winterrundwanderung-moeserer-see",
+      "gloss": "up the Broch-Weg from the information office in Mösern to the Möserer See in the forest, once round the lake, and back the same way"
+    },
+    "seefeld-wanderung-zur-wildmoosalm": {
+      "name": "Up to the Wildmoosalm from Seefeld",
+      "slug": "wanderung-zur-wildmoosalm",
+      "gloss": "from the Seekirchl in Seefeld through the Kirchwald houses and along the Hörmannweg in the forest up to the Wildmoosalm, and back the same way"
+    },
+    "seefeld-winterrundwanderung-hoelltal": {
+      "name": "The Hölltal panorama loop above Reith",
+      "slug": "w33-winterrundwanderung-hoelltal",
+      "gloss": "a loop from Reith station beside the railway onto the signed panorama path through the Hölltal, and back through the village on the old Roman road"
+    },
+    "hall-wattens-baumkirchner-tal": {
+      "name": "Through the Baumkirchner Tal",
+      "slug": "baumkirchner-tal-leichte-wanderung",
+      "gloss": "a loop from the Walderkapelle above Absam down through the Baumkirchner Tal to Baumkirchen, along the forest edge towards Mils and back past the Mooskreuz"
+    },
+    "terragnolo-forra-del-lupo": {
+      "name": "The Forra del Lupo trench loop from Zencheri",
+      "slug": "percorso-forra-del-lupo-da-zencheri",
+      "gloss": "a loop from Zencheri above the Terragnolo valley up through the wood to the Forra del Lupo, a long Austro-Hungarian First World War trench cut into the rock along the ridge between Terragnolo and Folgaria, past observation posts, caves and the ruins of the Serrada fort barracks, and back down to Zencheri"
+    },
+    "brentonico-polsa-corno-della-paura": {
+      "name": "The Monte Baldo peace path from Polsa: Corno della Paura and Monte Vignola",
+      "slug": "lungo-la-storia-del-baldo-da-polsa",
+      "gloss": "a loop from Polsa di Brentonico over the pastures of Malga Susine to the Bocca d’Ardole, with a short detour to the First World War tunnels and gun positions on the Corno della Paura, then along the old military road above the Adige valley to Monte Vignola and its Austrian forts, and an easy descent back to Polsa"
+    },
+    "trambileno-eremo-lago-san-colombano": {
+      "name": "The hermitage and lake of San Colombano",
+      "slug": "eremo-e-lago-di-san-colombano",
+      "gloss": "a walk from the road below Toldo in Trambileno up the rock-cut stairway of 102 steps to the hermitage of San Colombano, set in a cliff above the Leno gorge, then down through the wood past the dam and along the narrow turquoise lake of San Colombano to the Spino waterworks, and back the same way"
+    },
+    "valle-sabbia-idro-anfo-lakeside-path": {
+      "name": "The lakeside path from Idro to the Rocca d’Anfo",
+      "slug": "lago-d-idro-lakeside-path-idro-to-rocca-d-anfo",
+      "gloss": "a flat walk on the gravel lakeside path along the west shore of Lago d’Idro, from the picnic area at Pieve di Idro past the hamlet of Tre Capitelli and along the promenade of Anfo to the park below the Rocca d’Anfo fortress, and back the same way"
+    },
+    "heidiland-wangs-pfarrer-kuenzle": {
+      "name": "Pastor Künzle trail at Wangs",
+      "slug": "wangs-pfarrer-kuenzle-trail-loop",
+      "gloss": "a herb-trail loop from Wangs, in the Sarganserland, up through Rüti onto the woodland path above the village, along the slope to Rappagugg and Vilters, and back past the old gravel-trap ponds of the Kiesfang, with panels on the medicinal plants of Pastor Johann Künzle"
+    },
+    "heidiland-sargans-mels-wine-route": {
+      "name": "Sargans – Mels vineyard path",
+      "slug": "sargans-mels-vineyard-path-and-back",
+      "gloss": "a short themed path through the vineyards below Sargans castle, from the Splee chapel in Sargans to the vineyards of Mels-Heiligkreuz, with panels on the vines and the wine of the two villages, walked there and back"
+    },
+    "kronplatz-erdpyramiden-platten": {
+      "name": "Earth pyramids of Platten",
+      "slug": "earth-pyramids-platten-percha",
+      "gloss": "a short forest path from the P2 car park above Percha to the balcony that looks onto the earth pyramids of Platten, clay columns capped with boulders, and back the same way"
+    },
+    "kronplatz-talbodenweg-gais": {
+      "name": "Valley-floor path from Gais towards Mühlen",
+      "slug": "valley-floor-path-gais-uttenheim-and-back",
+      "gloss": "a valley walk from Gais past Neuhaus castle and through the village of Uttenheim on path 7, along the forest edge of the Tauferer valley towards Mühlen, and back the same way"
+    },
+    "pontedilegno-case-di-viso-scursai": {
+      "name": "Case di Viso and the Scursai loop from Pezzo",
+      "slug": "case-di-viso-scursai-loop-pezzo",
+      "gloss": "a loop from the village of Pezzo above Ponte di Legno up through the forest and the pastures of Caglianec to the huts of Pirli, the Laghetto di Viso and the summer hamlet of Case di Viso, and back down through the rhododendrons, in the Stelvio National Park"
+    },
+    "boniprati-malga-baite": {
+      "name": "Boniprati and Malga Baite loop",
+      "slug": "giro-del-belvedere-boniprati",
+      "gloss": "a short loop on the Boniprati plateau above the Valle del Chiese, along a quiet road and up an old mule track through beech and fir woods to the pastures of Malga Baite, near the First World War Forte Belvedere, and back down through the wood"
+    },
+    "malga-di-fondo-monte-macaion": {
+      "name": "Monte Macaion loop from Malga di Fondo",
+      "slug": "monte-macaion-malga-di-fondo",
+      "gloss": "a loop from Malga di Fondo above the Val di Non up forest roads and SAT path 500 to the Forcola di Gaido and the Croce del Macaion, high over the Adige valley, Bolzano and Merano, and down on SAT 513 past Baita Genzianella and Malga Manzara"
+    },
+    "erterle-malga-masi-fravort": {
+      "name": "Malga Masi and the Fravort ridge from the Rifugio Erterle",
+      "slug": "malga-masi-fravort-rifugio-erterle",
+      "gloss": "an old mule track from the Rifugio Erterle above Roncegno through the Cinquevalli mining area to the clearing of Malga Masi, up to the meadows of the Valico della Bassa and along SAT path 325 on the south ridge of Monte Fravort to La Fontanella, with views over the Valsugana to the Cima Dodici chain, and back the same way"
+    },
+    "bondone-viote-bocca-dei-vaioni": {
+      "name": "Bocca dei Vaioni from the Viote del Bondone",
+      "slug": "bocca-dei-vaioni-dalle-viote-del-bondone",
+      "gloss": "a short walk from Le Viote on Monte Bondone along waymark 607 across the meadows of the Torbiera delle Viote and up a mule track to the Bocca dei Vaioni, a viewpoint over the Brenta Dolomites, and back the same way"
+    },
+    "trento-maranza-cima-marzola": {
+      "name": "Cima Marzola from the Rifugio Maranza",
+      "slug": "cima-marzola-dal-rifugio-maranza",
+      "gloss": "a climb from the Rifugio Maranza above Trento on path 412 through the wood, past a Great War battery and restored First World War positions, to the Bivacco Bailoni and along the ridge from Cima Marzola Sud to La Marzola, and back the same way"
+    },
+    "bedollo-percorso-multisensoriale": {
+      "name": "Multisensory path from Centrale to the Lago delle Buse",
+      "slug": "percorso-multisensoriale-centrale-lago-delle-buse",
+      "gloss": "an easy, almost level walk from Centrale di Bedollo on the Altopiano di Piné along the lakes cycle path to Brusago, past the five art stops of a multisensory path, once round the Lago delle Buse and back the same way"
+    },
     "kiens-st-sigmund-issinger-weiher": {
       "name": "From St. Sigmund to the Issinger Weiher",
       "slug": "st-sigmund-kiens-issinger-weiher-and-back",

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "brentonico-polsa-corno-della-paura",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.6,
+    "ascentM": 659,
+    "highestPointM": 1577,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 45.779428,
+    "lng": 10.943467,
+    "label": "The square in front of Camping Polsa, where the road ends, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The page warns that some stretches of the old military road are exposed: keep your dog close on the edge.",
+    "Parts of the old military road are paved, and it reaches the malghe: keep your dog close if a vehicle comes.",
+    "The pastures of Malga Susine, Malga Vignola and Malga Montagnola are grazed in summer: keep your dog on a short lead near cattle.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Monte Baldo peace path from Polsa: Corno della Paura and Monte Vignola": "Lungo la storia del Baldo da Polsa: Corno della Paura e Monte Vignola",
+    "The square in front of Camping Polsa, where the road ends, the published start": "La piazza davanti al Camping Polsa, dove finisce la strada, la partenza ufficiale",
+    "The page warns that some stretches of the old military road are exposed: keep your dog close on the edge.": "La pagina avverte che alcuni tratti della vecchia strada militare sono esposti: tieni il cane vicino sul bordo.",
+    "Parts of the old military road are paved, and it reaches the malghe: keep your dog close if a vehicle comes.": "Parte della vecchia strada militare è asfaltata e porta alle malghe: tieni il cane vicino se arriva un veicolo.",
+    "The pastures of Malga Susine, Malga Vignola and Malga Montagnola are grazed in summer: keep your dog on a short lead near cattle.": "I pascoli di Malga Susine, Malga Vignola e Malga Montagnola sono caricati d’estate: tieni il cane al guinzaglio corto vicino al bestiame."
+  }
+}

@@ -239,6 +239,12 @@
       ],
       "highPoint": 845
     },
+    "bindesi-rifugio-maranza": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1066
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "regions": [
         "IT-25-SO-03"
@@ -256,6 +262,12 @@
         "IT-32-TN-12"
       ],
       "highPoint": 698
+    },
+    "brentonico-polsa-corno-della-paura": {
+      "regions": [
+        "IT-32-TN-12"
+      ],
+      "highPoint": 1577
     },
     "brixen-alto-sentiero-di-lazfons": {
       "regions": [
@@ -1019,6 +1031,13 @@
         "IT-32-TN-18"
       ],
       "highPoint": 790
+    },
+    "hall-wattens-baumkirchner-tal": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 838
     },
     "iseo-colmi": {
       "regions": [
@@ -2346,6 +2365,18 @@
       ],
       "highPoint": 832
     },
+    "palu-del-fersina-lago-di-erdemolo": {
+      "regions": [
+        "IT-32-TN-21"
+      ],
+      "highPoint": 1978
+    },
+    "palu-del-fersina-rifugio-sette-selle": {
+      "regions": [
+        "IT-32-TN-21"
+      ],
+      "highPoint": 1993
+    },
     "passo-sommo-forte-sommo-alto": {
       "regions": [
         "IT-32-TN-06"
@@ -2398,6 +2429,12 @@
         "IT-32-TN-03"
       ],
       "highPoint": 507
+    },
+    "ponte-conseria-passo-cinque-croci": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 2008
     },
     "prato-piazza": {
       "regions": [
@@ -2561,6 +2598,12 @@
       ],
       "highPoint": 1352
     },
+    "sassom-monte-corno-battisti": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1744
+    },
     "seceda": {
       "regions": [
         "IT-32-BZ-18",
@@ -2586,6 +2629,25 @@
         "AT-07-03"
       ],
       "highPoint": 1406
+    },
+    "seefeld-wanderung-zur-wildmoosalm": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1304
+    },
+    "seefeld-winterrundwanderung-hoelltal": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 1361
+    },
+    "seefeld-winterrundwanderung-moeserer-see": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1342
     },
     "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele": {
       "regions": [
@@ -2703,11 +2765,23 @@
       ],
       "highPoint": 617
     },
+    "terragnolo-forra-del-lupo": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1488
+    },
     "ton-castel-thun": {
       "regions": [
         "IT-32-TN-17"
       ],
       "highPoint": 643
+    },
+    "trambileno-eremo-lago-san-colombano": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 307
     },
     "traversella-le-miniere": {
       "regions": [
@@ -3275,6 +3349,12 @@
       ],
       "highPoint": 2372
     },
+    "valle-sabbia-idro-anfo-lakeside-path": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 430
+    },
     "valley-view": {
       "regions": [
         "IT-32-BZ-18",
@@ -3614,6 +3694,63 @@
         "IT-34-BL-01"
       ],
       "highPoint": 1366
+    },
+    "kronplatz-erdpyramiden-platten": {
+      "regions": [
+        "IT-32-BZ-12"
+      ],
+      "highPoint": 1568
+    },
+    "kronplatz-talbodenweg-gais": {
+      "regions": [
+        "IT-32-BZ-10"
+      ],
+      "highPoint": 948
+    },
+    "pontedilegno-case-di-viso-scursai": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1878
+    },
+    "boniprati-malga-baite": {
+      "regions": [
+        "IT-32-TN-02"
+      ],
+      "highPoint": 1453
+    },
+    "erterle-malga-masi-fravort": {
+      "regions": [
+        "IT-32-TN-08",
+        "IT-32-TN-21"
+      ],
+      "highPoint": 1981
+    },
+    "malga-di-fondo-monte-macaion": {
+      "regions": [
+        "IT-32-BZ-16",
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1851
+    },
+    "bedollo-percorso-multisensoriale": {
+      "regions": [
+        "IT-32-TN-15"
+      ],
+      "highPoint": 1095
+    },
+    "bondone-viote-bocca-dei-vaioni": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1701
+    },
+    "trento-maranza-cima-marzola": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1713
     }
   }
 }
