@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campiglio-bissina-passo-campo",
+  "distanceKm": 6.6,
+  "ascentM": 510,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1863
+    },
+    {
+      "km": 0.5,
+      "elev": 1917
+    },
+    {
+      "km": 1,
+      "elev": 1915
+    },
+    {
+      "km": 1.5,
+      "elev": 1992
+    },
+    {
+      "km": 2,
+      "elev": 2002
+    },
+    {
+      "km": 2.6,
+      "elev": 2133
+    },
+    {
+      "km": 3,
+      "elev": 2246
+    },
+    {
+      "km": 3.5,
+      "elev": 2251
+    },
+    {
+      "km": 4.1,
+      "elev": 2133
+    },
+    {
+      "km": 4.6,
+      "elev": 2002
+    },
+    {
+      "km": 5.1,
+      "elev": 1972
+    },
+    {
+      "km": 5.6,
+      "elev": 1958
+    },
+    {
+      "km": 6.1,
+      "elev": 1874
+    },
+    {
+      "km": 6.6,
+      "elev": 1853
+    }
+  ]
+}
