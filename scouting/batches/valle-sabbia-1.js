@@ -6,6 +6,8 @@
 // the walkedTwice rule; Vaiale–Passo della Croce holds for 3.8 km on a tertiary road, Vaiale–Passo
 // della Berga is a photo-only hold. One walk built: the lakeside path from Idro to the Rocca d’Anfo,
 // published one way with no return, walked there and back on the same path (owner, 12 Nov 2026).
+// Shown all year, not the board's April–October (owner, 3 Dec 2026): no season months in the spec,
+// so its season entry is the snow estimate from its high point (under 800 m: good in winter).
 // Funnel, holds and sources: side-session notes screen-valle-sabbia.md.
 // The spec node scripts/board-batch.js builds from; scouting/BATCH.md explains every field.
 'use strict';
@@ -39,7 +41,7 @@ const walks = [
     distance: 11.1,
     elevation: 41,
     hours: '3',
-    comment: 'Communes: Idro and Anfo (Comunità Montana di Valle Sabbia); neither publishes a dog rule online that we could read (both commune websites block automated reads of their regulations page), so the national rule applies. No Natura 2000 site, park, reserve or PLIS on the line (Regione Lombardia geoportal). Published one way (5.6 km, 34 m up, 7 m down, 1:30 h) with no return given, so walked there and back on the same path (owner, 12 Nov 2026): 11.2 km with 41 m of climb, time measured by ORMA (EU-DEM 25 m, DIN 33466). Roads: no tertiary or bigger road; 60 m of service lane and the Corso Eolo promenade (footway) in Anfo; the rest is the lakeside path, farm track and the gravel cycle path to the Rocca park. No T2 (OSM: T1 hiking where tagged). High point 391 m; the board recommends April to October.',
+    comment: 'Communes: Idro and Anfo (Comunità Montana di Valle Sabbia); neither publishes a dog rule online that we could read (both commune websites block automated reads of their regulations page), so the national rule applies. No Natura 2000 site, park, reserve or PLIS on the line (Regione Lombardia geoportal). Published one way (5.6 km, 34 m up, 7 m down, 1:30 h) with no return given, so walked there and back on the same path (owner, 12 Nov 2026): 11.2 km with 41 m of climb, time measured by ORMA (EU-DEM 25 m, DIN 33466). Roads: no tertiary or bigger road; 60 m of service lane and the Corso Eolo promenade (footway) in Anfo; the rest is the lakeside path, farm track and the gravel cycle path to the Rocca park. No T2 (OSM: T1 hiking where tagged). High point 391 m. The board recommends April to October; ORMA shows this flat lakeside path all year (owner, 3 Dec 2026), with the usual low-walk snow estimate.',
     routeText: 'Official 5.6 km one way from the picnic area at Pieve di Idro along the west shore of Lago d’Idro to the picnic area in the park of the Rocca d’Anfo, as Turismo Valle Sabbia e Lago d’Idro publishes it on Outdooractive (34 m up, 7 m down, 1:30 h, T1); ORMA walks it there and back on the same path, 11.1 km with 41 m of climb, on the board’s own line.',
     startLabel: 'The picnic area by the lake at Pieve di Idro, the published start',
     guidance: {
@@ -81,10 +83,6 @@ const walks = [
       RL_SOURCE,
     ],
     links: [],
-    season: {
-      months: [4, 5, 6, 7, 8, 9, 10],
-      source: { label: 'Turismo Valle Sabbia e Lago d’Idro, Ciclopedonale Idro-Anfo (Outdooractive, recommended months: April to October)', url: OA(811511510), accessedAt: '2026-12-03' },
-    },
     line: { km: 11.2, ascent: 41, time: '3:00' },
     itName: 'La ciclopedonale del Lago d’Idro da Idro alla Rocca d’Anfo',
     it: {

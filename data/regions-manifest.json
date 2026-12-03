@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:00:45.671Z",
+  "generatedAt": "2026-12-03T17:14:22.934Z",
   "regions": {
     "dolomites": {
       "trailCount": 416,
@@ -548,7 +548,7 @@
     },
     "lombardy": {
       "trailCount": 32,
-      "trails": "data/regions/lombardy-trails.js?v=45668e93cfd6",
+      "trails": "data/regions/lombardy-trails.js?v=b7d7109fb940",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -581,7 +581,7 @@
         "lecco-cernusco-montevecchia-curone": "data/trail-details/lecco-cernusco-montevecchia-curone.js?v=4f05681224fa",
         "como-intelvi-rifugio-prabello": "data/trail-details/como-intelvi-rifugio-prabello.js?v=3f27344086b5",
         "tremosine-monte-bestone-panorami": "data/trail-details/tremosine-monte-bestone-panorami.js?v=4e8440c93fc9",
-        "valle-sabbia-idro-anfo-lakeside-path": "data/trail-details/valle-sabbia-idro-anfo-lakeside-path.js?v=58c6ff3b8e1e"
+        "valle-sabbia-idro-anfo-lakeside-path": "data/trail-details/valle-sabbia-idro-anfo-lakeside-path.js?v=fdd1331ebe04"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
