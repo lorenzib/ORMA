@@ -1295,6 +1295,21 @@ describe('ORMA backoffice MVP', () => {
     expect(forcedFailure.artifact.requests[0].failureCount).toBe(2);
   });
 
+  test('a refusal waits for a person, with its own reason on its own walk',()=>{
+    const artifact={contractVersion:'1.0.0',requests:[
+      {id:'a',candidateId:'osm-1',status:'approved-for-pr-creation'},
+      {id:'b',candidateId:'osm-2',status:'approved-for-pr-creation'}]};
+    const failed=recordPublicationFailure(artifact,{stage:'publication-materialization',
+      message:'Published distance 7.6 km disagrees with the approved line',candidateIds:['osm-1'],
+      retryMode:'manual',failureKind:'refused-distance-disagrees-with-its-line'},{at:'2026-12-03T00:00:00.000Z'});
+    const [refused,other]=failed.artifact.requests;
+    expect(refused).toEqual(expect.objectContaining({status:'publication-failed',retryMode:'manual',retryAfter:null,
+      failureKind:'refused-distance-disagrees-with-its-line',failureMessage:'Published distance 7.6 km disagrees with the approved line'}));
+    expect(publicationRequestIsRetryable(refused,{at:'2027-01-01T00:00:00.000Z'})).toBe(false);
+    expect(publicationRequestIsRetryable(refused,{at:'2027-01-01T00:00:00.000Z',force:true})).toBe(true);
+    expect(other.status).toBe('approved-for-pr-creation');
+  });
+
   test('publication failure logs and workflow URLs become concise safe receipt fields', () => {
     const summary=summarizeFailureLog('\u001b[31mFAIL ./trail-trust.test.js\u001b[0m\nnoise\nTest Suites: 3 failed, 91 passed');
     expect(summary).toBe('FAIL ./trail-trust.test.js\nTest Suites: 3 failed, 91 passed');

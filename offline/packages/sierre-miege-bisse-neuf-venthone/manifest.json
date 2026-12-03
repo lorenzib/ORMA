@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "sierre-miege-bisse-neuf-venthone",
   "name": "Bisse-Neuf loop from Miège by Venthône",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T23:07:04.207Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T15:39:06.275Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 990269,
@@ -217,7 +217,7 @@
       "label": "Bisse-Neuf loop from Miège by Venthône routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 288587,
-      "sha256": "63f2dd31a4b887cace232ad2293d285956acb26b03d0f17beb05f0beeb87f08b"
+      "sha256": "e38ec9390fc46dc5bb6769875d8465359fead1f78751d31bca05321ddb4fa134"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Bisse-Neuf loop from Miège by Venthône safety information",
       "url": "safety.json",
       "bytes": 2666,
-      "sha256": "557abe00fc1c665b70d03487608b32d22f8611ed78ee8fec74c6ae22912c7e73"
+      "sha256": "03eb84d5f127851498c8cd9288ddf3dffa168e226d320c9e1e3cf9c2bb87d1d3"
     }
   ]
 }
