@@ -86274,6 +86274,290 @@
       startPoint: { lat: 46.066111, lng: 8.966093, label: "Tesserete, by the bus terminal and the Lugano Region office, the published start" },
       desc: "A long loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, up to the Capuchin convent of Bigorio and back: about 11.2 km, 3 h 25."
     },
+    'lavaux-cully-epesses-rivaz': {
+      // Hand audit: 3 December 2026, verified on arrival (Lavaux batch 1, walks from Montreux-Vevey Tourisme on Outdooractive).
+      // Montreux-Vevey Tourisme on Outdooractive: “Cully, Epesses, Rivaz”, drawn there and back on 113 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Bourg-en-Lavaux (Cully, Epesses) to km 2.6, Puidoux (the Dézaley) to km 5.0, then Rivaz (geo.admin.ch). The line runs through the BLN landscape Lavaux, which has no access or dog rule of its own; no hunting reserve, bird reserve, park or wildlife rest zone (geo.admin.ch identify). Published one way (5.7 km), Cully to Rivaz, with the train back from Rivaz station on the Lausanne – Vevey line, so the walk is a train-return one way, walked there and back on the same path (owner, 1 Dec 2026). Roads: crossings of the Route de la Gare and the cantonal road at Cully, 100 m; village and vineyard lanes (residential, living street, unclassified, service) 29% of the line; the rest is the concrete vineyard tracks of the Dézaley, footways and steps. No SAC grade above hiking (OSM), board Media. Climb is the board’s up plus down; time measured by ORMA (EU-DEM 25 m, DIN 33466). Dog rules: lead on public land and no dogs on vineyard land in all three communes (police regulations, art. 98, art. 98 and art. 30); the walk keeps to the public lanes and tracks, so the vineyard ban is an off-path rule, not a walk ban.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cully – Chemin du Vigny – Epesses – Chemin des Grands Crus Dézaley – Chemin de la Dame – Rivaz station (Bourg-en-Lavaux, Puidoux, Rivaz)",
+      distance: 11.4,
+      elevation: 175,
+      hours: '3.2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Montreux-Vevey Tourisme publishes this walk one way, from Cully to Rivaz (5.7 km, 89 m up, 86 m down, 1:36 h); Rivaz has a railway station for the way back. ORMA walks it there and back on the same path: 11.4 km with 175 m of climb. The time, about 3 h 10, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Cully, by the Maison de Commune on the Rue Davel (trains from Lausanne to Cully station, five minutes away), the board’s start.",
+        "sequence": "Walk through the old town on the Rue Davel and the Rue du Temple, then climb out of Cully on the Chemin du Vigny and the Chemin du Champaflon into the vines. Concrete vineyard tracks and the Chemin de Plan-Perey lead east to Epesses; go down the steps of the Ruelle Borgne through the village. Past Epesses, the Chemin des Grands Crus Dézaley runs level along the terraces for more than two kilometres, high above the lake and the railway. At its end, the Chemin de la Dame and the Chemin du Forestay lead down into Rivaz, and the Route de Sallaz and the Chemin de la Gare take you to Rivaz station, the turning point. Come back the same way to Cully.",
+        "switches": "Rue Davel and Rue du Temple through Cully; Chemin du Vigny and Chemin du Champaflon up into the vines; vineyard tracks and Chemin de Plan-Perey to Epesses; steps of the Ruelle Borgne; Chemin des Grands Crus Dézaley along the terraces; Chemin de la Dame and Chemin du Forestay down to Rivaz; Route de Sallaz and Chemin de la Gare to Rivaz station, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Montreux-Vevey Tourisme, Cully, Epesses, Rivaz",
+            "url": "https://www.outdooractive.com/it/r/163327254",
+            "authority": "Montreux-Vevey Tourisme",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The terraced vineyards of Lavaux above Lake Geneva (Patrick Nouhailler on Wikimedia Commons, CC BY-SA 3.0), 8 August 2012, 1 m from the line.",
+        route: "Official 5.7 km one way from Cully through Epesses and the Dézaley to Rivaz, as Montreux-Vevey Tourisme publishes it on Outdooractive (89 m up, 86 m down, 1:36 h), with the train back; ORMA walks it there and back on the same path, 11.4 km with 175 m of climb, on the board’s own line.",
+        routeNumbers: "From Cully, through Epesses and along the Dézaley to Rivaz, with the yellow signposts of Swiss hiking routes 3 and 70 for most of the way, as Montreux-Vevey Tourisme describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.7 km, 89 m up and 86 m down, 1:36 h, Media (Montreux-Vevey Tourisme, Outdooractive 163327254). There and back on the same path: 11.4 km with 175 m of climb, between 374 m and 463 m (board); about 3 h 10 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Montreux-Vevey Tourisme, “Cully, Epesses, Rivaz”",
+          "Bourg-en-Lavaux, Règlement de police (7 Oct 2019), art. 98: dogs on a lead on public land and in places open to the public (“doit le tenir en laisse sur le domaine public et dans les lieux accessibles au public”); dogs not allowed on vineyard land (“Les chiens sont interdits sur les terrains viticoles”)",
+          "Puidoux, Règlement de police (2019), art. 98: dogs on a lead on public land and in places open to the public; dogs not allowed on vineyard land, on farmland during the growing season or on grazed fields",
+          "Rivaz, Règlement de police (18 Aug 1986), art. 30: dogs on a lead on public roads and in public places unless trained well enough; dogs not to roam free in the vines (“La libre circulation des chiens est interdite dans les vignes”)",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the BLN landscape Lavaux, which has no access or dog rule of its own; no hunting reserve, bird reserve, park or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (113 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Tractors and vineyard vans use the concrete tracks through the vines: keep your dog close and step aside when one comes","There is no shade at all on the south-facing terraces: on warm days go early or late and carry water","Dogs are not allowed into the vines in any of the three communes: keep to the tracks and lanes"],
+      terrainType: "Concrete vineyard tracks, paved lanes and old-town streets, with some steps",
+      shadeDescription: "No shade: the whole walk is on open, south-facing vineyard terraces above the lake, with warm sun in winter.",
+      terrainDescription: "A walk through Lavaux, the UNESCO World Heritage vineyard terraces that climb straight out of Lake Geneva between Lausanne and Vevey. From the wine town of Cully it rises gently to the village of Epesses, then runs level along the stone-walled terraces of the Dézaley, home of some of the best-known wines of Vaud, with the lake, the Savoy Alps and the Dents du Midi across the water, before dropping to the old village of Rivaz.",
+      waterDescription: "Fountains in Cully at the start, in Epesses at about 1.8 km and in Rivaz at about 5.3 km, with drinking water near Rivaz station at the turning point. Nothing on the Dézaley terraces between Epesses and Rivaz: carry water for your dog in summer.",
+      dogNotes: "Keep your dog on a lead all the way and out of the vines: the police rules of Bourg-en-Lavaux, Puidoux and Rivaz ask for a lead in public places and keep dogs off vineyard land.",
+      tips: "Start in Cully, by train from Lausanne: 11.4 km there and back with 175 m of climb, about 3 h 10 by ORMA’s estimate. For a one-way walk of 5.7 km, take the train back from Rivaz. Low and sunny, it is a fine winter walk; in summer the terraces are very hot, so go early.",
+      sourceLinks: [
+        { label: "Montreux-Vevey Tourisme, Cully, Epesses, Rivaz", url: "https://www.outdooractive.com/it/r/163327254" },
+        { label: "Bourg-en-Lavaux, Règlement de police (2019)", url: "https://www.b-e-l.ch/media/documents/11.02-R%C3%A8glement-de-police-d%C3%A9finitif-Bourg-en-Lavaux-FINAL.pdf" },
+        { label: "Puidoux, Règlement de police (2019)", url: "https://www.puidoux.ch/_doc/2653322" },
+        { label: "Rivaz, Règlement de police (1986)", url: "https://www.rivaz.ch/files/1795802651-reglement-de-police-1986-4028.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.487464, lng: 6.731604, label: "Cully, by the Maison de Commune on the Rue Davel, the published start" },
+      desc: "From Cully through the terraced vineyards of Lavaux, by Epesses and the Dézaley, to Rivaz above Lake Geneva, and back the same way: about 11.4 km, 3 h 10."
+    },
+    'thun-sigriswil-panoramabruecke-gumischlucht': {
+      // Hand audit: 3 December 2026, verified on arrival (Lake Thun batch 1, walks from Interlaken Tourismus on Outdooractive).
+      // Interlaken Tourismus on Outdooractive: “Sigriswil: ponte panoramico – gola di Gumi”, drawn on 28 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sigriswil. No federal hunting reserve, bird reserve, park, BLN landscape or wildlife rest zone on the line (geo.admin.ch identify). Loop as published. Roads: village lanes in Sigriswil at the start and end (residential and service) 270 m, 13% of the line; no main road. The bridge is a 340 m suspension bridge with a metal deck; crossing it costs CHF 8 for adults (free under 16 and for Sigriswil residents), paid to a ranger on site; dogs are allowed (brueckenweg.ch, Interlaken Tourismus). The gorge path is OSM hiking (340 m), board Facile. Board figures and time. Dog rule: Bern lead on grazed pastures (Hundegesetz Art. 7 lit. d); Sigriswil publishes no dog rule of its own (only a dog-tax ordinance, 2012).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sigriswil Dorf – Räftlistrasse – Panoramabrücke Sigriswil – Gummi gorge – Gumisteg – Sigriswil (Sigriswil)",
+      distance: 2.1,
+      elevation: 98,
+      hours: '0.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop as Interlaken Tourismus publishes it: out over the Panoramabrücke and back through the Gummi gorge, never on the same path twice.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Sigriswil, Dorf bus stop in the village centre (buses from Thun and Gunten), the board’s start.",
+        "sequence": "Walk past the church on the Vikar-Kuhn-Weg and down the Räftlistrasse, then take the footpath below the school to the Panoramabrücke Sigriswil. Pay at the ranger’s post and cross the bridge, 340 m long and 180 m above the Gummi gorge, with Lake Thun and the Niesen below. On the far side, do not come back over the bridge: follow the nature trail down into the Gummi gorge, with panels on its nature, rock and protected forest, then cross the stream on the Gumisteg footbridge and climb the Gumiweg and the Raftstrasse back to the village centre.",
+        "switches": "Vikar-Kuhn-Weg past the church; Räftlistrasse; footpath below the school to the bridge; Panoramabrücke across the gorge; nature trail down through the Gummi gorge; Gumisteg footbridge; Gumiweg and Raftstrasse back to Sigriswil, Dorf.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Sigriswil: ponte panoramico – gola di Gumi",
+            "url": "https://www.outdooractive.com/it/r/256311963",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Lake Thun and the Niesen from the Panoramabrücke Sigriswil (beat on Mapillary, CC BY-SA 4.0), 27 July 2017, 14 m from the line.",
+        route: "Official 2.1 km loop from Sigriswil over the Panoramabrücke and back through the Gummi gorge, as Interlaken Tourismus publishes it on Outdooractive (98 m up and down, 0:45 h, Facile), on the board’s own line.",
+        routeNumbers: "From Sigriswil over the Panoramabrücke and back through the Gummi gorge on the yellow-signed Bernese hiking paths, as Interlaken Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 2.1 km, 98 m up and 98 m down, 0:45 h, Facile, between 700 m and 798 m (Interlaken Tourismus, Outdooractive 256311963)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Sigriswil: ponte panoramico – gola di Gumi”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Sigriswil publishes no dog rule of its own online (only a dog-tax ordinance, 10 Dec 2012), so the cantonal rule applies",
+          "Panoramabrücke Sigriswil (Verein Panorama-Rundweg Thunersee, brueckenweg.ch): crossing costs CHF 8 for adults, free under 16 and for Sigriswil residents (“Die Überquerung der Panoramabrücke Sigriswil ist kostenpflichtig”); suitable for pets (“auch für Haustiere … gut geeignet”); Interlaken Tourismus lists the bridge as pets allowed",
+          "geo.admin.ch (Swiss federal geoportal): no federal hunting reserve, bird reserve, park, BLN landscape or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (28 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 52,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The suspension bridge has a see-through metal deck high above the gorge and sways a little: some dogs find it frightening, so keep yours on a short lead and turn back by the gorge path if it will not cross","Crossing the bridge costs CHF 8 for adults (free under 16), paid to a ranger on site; the gorge path is free","The gorge path is narrow and steep in places, slippery when wet or icy: take it slowly with your dog close"],
+      terrainType: "A suspension bridge, a narrow gorge path with steps, and village lanes",
+      shadeDescription: "About half in shade, in the forest of the Gummi gorge; the bridge and the village are open, with wide views of the lake.",
+      terrainDescription: "A short walk to one of the best-known sights of Lake Thun: the Panoramabrücke at Sigriswil, a suspension bridge 340 m long hanging 180 m above the Gummi gorge, with Lake Thun, the Niesen and the Bernese Alps beyond. The way back drops into the gorge itself, on a nature trail through protected forest, and crosses the stream on the Gumisteg footbridge.",
+      waterDescription: "Drinking water in Sigriswil at the start, by the bus stop. Nothing on the loop itself apart from the stream in the gorge: bring water for your dog.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7). Dogs are allowed on the Panoramabrücke.",
+      tips: "Start at the Sigriswil, Dorf bus stop: a 2.1 km loop with 98 m of climb, 0:45 h as the board gives it. Bring CHF 8 per adult for the bridge. Low and recommended by the board in every month, it is a short winter outing; take care on the gorge path after frost.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Sigriswil: ponte panoramico – gola di Gumi", url: "https://www.outdooractive.com/it/r/256311963" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "Panoramabrücke Sigriswil: tickets and prices", url: "https://brueckenweg.ch/panoramabruecke-sigriswil/tickets-und-preise" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.717166, lng: 7.711708, label: "Sigriswil, Dorf bus stop, the published start" },
+      desc: "From Sigriswil across the Panoramabrücke, 180 m above the Gummi gorge with Lake Thun below, and back through the gorge: about 2.1 km, 45 minutes."
+    },
+    'pfyn-finges-huegelweg': {
+      // Hand audit: 3 December 2026, verified on arrival (Pfyn-Finges batch 1, walks from the Pfyn-Finges nature park on Outdooractive).
+      // Naturpark Pfyn-Finges on Outdooractive: “Percorso circolare colline”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sierre. The line runs through the Naturpark Pfyn-Finges, the federal floodplain Pfynwald (133), the amphibian site Pfyn West (VS26) and the BLN landscape Pfynwald – Illgraben (geo.admin.ch identify), and the cantonal protected site of Finges, where letting dogs run free is not allowed (SGS 451.120, art. 3 al. 2 g). Loop with a 0.54 km stem from the bus stop, walked both ways. The page gives two sets of figures: header 3.6 km, 1:30 h, 106 m up and down; description 3 km, 1 h, 150 m. Built with the header set, which the line matches (3.57 km), as the owner asked (2 Dec 2026). Roads: 60 m of service road; the rest is forest path (2.4 km) and track (1.2 km). No SAC grade (OSM), board Facile.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Sierre, Parc de Finges – Bois de Finges hills – Sierre, Parc de Finges (Sierre)",
+      distance: 3.6,
+      elevation: 106,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop on a short stem, as the park describes and draws it: about 0.5 km from the bus stop to the loop, walked both ways, then the loop over the hills (3.6 km, 106 m of climb, 1:30 h in all).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Sierre, Parc de Finges bus stop (bus from Sierre station towards Vissoie), by the start of the Sierre fitness trail, the board’s start.",
+        "sequence": "Follow the signs “Hügelweg / Percorso circolare colline” into the pine forest of the Bois de Finges, past a drinking fountain at the start of the fitness trail. After about half a kilometre the path splits into the loop: it climbs over the low wooded hills of the reserve, past a viewpoint, and comes back on forest tracks through the pines and oaks to the same fork. Return to the bus stop by the path you came in on.",
+        "switches": "From the bus stop into the forest on the fitness-trail path; fork into the loop after 0.5 km; over the wooded hills past a viewpoint; back on forest tracks to the fork; the same path back to the bus stop.",
+        "sources": [
+          {
+            "label": "Naturpark Pfyn-Finges, Percorso circolare colline",
+            "url": "https://www.outdooractive.com/it/r/113636391",
+            "authority": "Naturpark Pfyn-Finges",
+            "tag": "nature park",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Pines in the Bois de Finges (Arkelin on Wikimedia Commons, CC BY 4.0), 1 August 2025, 5 m from the line.",
+        route: "Official 3.6 km loop from the Sierre, Parc de Finges bus stop over the hills of the Bois de Finges, as the Pfyn-Finges nature park publishes it on Outdooractive (106 m up and down, 1:30 h, Facile), on the board’s own line.",
+        routeNumbers: "The signed Hügelweg loop of the Pfyn-Finges nature park, from the Sierre, Parc de Finges bus stop over the hills of the Bois de Finges and back, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 3.6 km, 106 m up and 106 m down, 1:30 h, Facile, between 543 m and 599 m (Naturpark Pfyn-Finges, Outdooractive 113636391). The page’s description also gives 3 km, 1 h and 150 m; ORMA uses the header figures, which the line matches."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Naturpark Pfyn-Finges, “Percorso circolare colline”",
+          "Valais, Décision concernant la protection du site de Finges à Sierre, Salquenen, Varone et Loèche (SGS 451.120, 17 Dec 1997), art. 3 al. 2 g: letting dogs run free (“laisser courir des chiens en liberté”) only where the plans allow it",
+          "Naturpark Pfyn-Finges, Site protégé du Bois de Finges: visitors are asked to keep dogs on a lead (“tenir les chiens en laisse”)",
+          "Valais LALPA (SGS 455.1), art. 30: dogs on a lead in villages, by schools and near livestock, under control elsewhere; Sierre, Règlement communal de police (2007), art. 29: lead within the town",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the Naturpark Pfyn-Finges, the federal floodplain Pfynwald, the amphibian site Pfyn West and the BLN landscape Pfynwald – Illgraben",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Bois de Finges is a protected nature reserve with ponds and amphibians: keep your dog on the path and out of the water"],
+      terrainType: "Forest paths and tracks over low wooded hills",
+      shadeDescription: "Mostly in the shade of pines and oaks, with sunny clearings on the hilltops.",
+      terrainDescription: "A short, quiet loop in the Bois de Finges, one of the great pine forests of the Alps, on the floor of the dry Rhône valley between Sierre and Leuk. The path winds over small wooded hills, among Scots pines, downy oaks and dry meadows, in the heart of the Pfyn-Finges nature park.",
+      waterDescription: "A drinking fountain at the start of the fitness trail, by the bus stop. Nothing on the loop itself: bring water for your dog in summer, when the valley is hot and dry.",
+      dogNotes: "Keep your dog on a lead: the Bois de Finges is a protected site where dogs may not run free (Valais, protection of the Finges site, art. 3).",
+      tips: "Start at the Sierre, Parc de Finges bus stop: a 3.6 km loop with 106 m of climb, 1:30 h as the park gives it. Low and sheltered, the park recommends it in every month; in winter the Valais sun often reaches the hilltops.",
+      sourceLinks: [
+        { label: "Naturpark Pfyn-Finges, Percorso circolare colline", url: "https://www.outdooractive.com/it/r/113636391" },
+        { label: "Valais, protection of the Finges site (SGS 451.120)", url: "https://lex.vs.ch/app/fr/texts_of_law/451.120" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.54, note: "The path from the bus stop to the loop, on the way out, as the board’s own line goes." },
+        { from: 1.35, to: 1.4, note: "A short stretch of forest track the loop crosses twice, as the board’s own line goes." },
+        { from: 2.5, to: 2.55, note: "The same short stretch of forest track, the second time across." },
+        { from: 3.03, to: 3.57, note: "The same path back from the loop to the bus stop, as the board’s own line goes." }
+      ],
+      startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
+      desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'breggia-gole-castel-san-pietro-morbio': {
+      // Hand audit: 3 December 2026, verified on arrival (Breggia batch 1, a walk from Ticino Turismo on Outdooractive).
+      // Ticino Turismo on Outdooractive: “Il Parco delle Gole della Breggia”, drawn there and back on 99 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Castel San Pietro, Breggia and Morbio Inferiore. The line runs through the Parco delle Gole della Breggia, the amphibian site Gole della Breggia and the BLN landscape Monte Generoso, which have no dog rule of their own (geo.admin.ch identify); the park’s norms keep visitors on its signed paths (art. 12). Published one way (4.1 km, 38 m up, 219 m down) with no return, so the walk is walked there and back on the same path (owner, 12 Nov and 1 Dec 2026): 8.2 km, climb the board’s up plus down (257 m), time measured by ORMA (EU-DEM 25 m, DIN 33466, 3:04 on the 8.66 km line). The board’s line makes three short side trips (by the castle ruins, by the park board above the Punt da Canaa, and by the Mulino del Ghitello), walked out and back both ways. Roads: village lanes in Castel San Pietro and Morbio Inferiore (residential 860 m, service 650 m, unclassified 360 m of the 8.66 km), no main road. Board Facile; OSM marks 460 m of mountain path (T2) on the steps down into the gorge. Dog rules: Ticino lead in places used by the public or by other animals (Legge sui cani art. 7 cpv. 4); Breggia, dogs constantly on a lead (ordinance on dogs, 2026, art. 10 cpv. 1).
+      // The stored line follows the board’s own line, 100% and 97%.
+      area: "Castel San Pietro, Chiesa Rossa – Punt da Canaa – Prato delle Streghe – Punt dal Farügin – ex cementificio Saceba – Mulino del Ghitello – Morbio Inferiore (Castel San Pietro, Breggia, Morbio Inferiore)",
+      distance: 8.2,
+      elevation: 257,
+      hours: '3.07',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Ticino Turismo publishes this walk one way, from Castel San Pietro down the gorge to Morbio Inferiore (4.1 km, 38 m up, 219 m down, 1:15 h), with no return. ORMA walks it there and back on the same path: 8.2 km with 257 m of climb. The time, about 3 h, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Castel San Pietro, above Mendrisio and Balerna (bus from Mendrisio or Chiasso), on the castle hill by the Chiesa Rossa and the ruins of the medieval castle, the board’s start.",
+        "sequence": "Follow the signed path of the Parco delle Gole della Breggia down from the castle hill to the Punt da Canaa and the remains of the Mulino di Canaa by the river. Go on down the gorge to the Prato delle Streghe, a clearing with benches, and the Punt dal Farügin, the Devil’s Bridge, the best view into the gorge. At the bottom of the descent pass the great buildings of the old Saceba cement works and follow the path to the Mulino del Ghitello, a water mill from 1606 with a restaurant and picnic garden, at the edge of Morbio Inferiore. Come back the same way, uphill, to Castel San Pietro.",
+        "switches": "Signed park path down from the Chiesa Rossa; Punt da Canaa and the Mulino di Canaa; Prato delle Streghe; Punt dal Farügin, the Devil’s Bridge; past the old Saceba cement works; Mulino del Ghitello at Morbio Inferiore, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Ticino Turismo, Il Parco delle Gole della Breggia",
+            "url": "https://www.outdooractive.com/it/r/801413683",
+            "authority": "Ticino Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Breggia gorge from the park path (kaitu on Mapillary, CC BY-SA 4.0), 11 December 2016, 2 m from the line.",
+        route: "Official 4.1 km one way from Castel San Pietro down the Breggia gorge park to Morbio Inferiore, as Ticino Turismo publishes it on Outdooractive (38 m up, 219 m down, 1:15 h, Facile); ORMA walks it there and back on the same path, 8.2 km with 257 m of climb, on the board’s own line.",
+        routeNumbers: "The signed path of the Parco delle Gole della Breggia, from Castel San Pietro down the gorge to the Mulino del Ghitello at Morbio Inferiore, as Ticino Turismo describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4.1 km, 38 m up and 219 m down, 1:15 h, Facile, between 263 m and 444 m (Ticino Turismo, Outdooractive 801413683). There and back on the same path: 8.2 km with 257 m of climb; about 3 h measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ticino Turismo, “Il Parco delle Gole della Breggia”",
+          "Canton Ticino, Legge sui cani (RL 482.300), art. 7 cpv. 4: in places used by the public or by other animals, dogs must always be kept on a lead (“nei luoghi frequentati dal pubblico o da altri animali, i cani vanno sempre tenuti al guinzaglio”)",
+          "Breggia, Ordinanza municipale concernente il prelievo della tassa sui cani, la custodia dei cani e l’igiene delle aree pubbliche (ris. mun. 1826, 26 Jan 2026), art. 10 cpv. 1: dogs of every breed must be kept constantly on a lead (“devono quindi essere tenuti costantemente al guinzaglio”)",
+          "Parco delle Gole della Breggia, norme di attuazione del piano di utilizzazione cantonale, art. 12: movement in the park is limited to the signed paths (“gli spostamenti all’interno del Parco sono limitati ai percorsi segnalati”); no dog ban",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the amphibian site Gole della Breggia and the BLN landscape Monte Generoso, which have no dog rule of their own; no hunting reserve, bird reserve, park of national importance or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (99 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 82,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About half a kilometre of the path is steep, stepped mountain path (T2) down into the gorge and back up: take it slowly with old dogs or dogs with sore joints","The path runs above the steep sides of the gorge, with fences in places: keep your dog close and away from the edge","Bathing in the river is not allowed, the board says: keep your dog out of the water"],
+      terrainType: "Woodland paths and steps in a gorge, with village lanes at both ends",
+      shadeDescription: "Mostly in the shade of the woods in the gorge; open on the village lanes at both ends.",
+      terrainDescription: "A walk through one of Switzerland’s most important geological sites: in a kilometre and a half the Breggia cuts through rocks that span some 200 million years, from old marine limestones to clays full of ammonites. Along the way are the ruins of a medieval castle, the 14th-century Chiesa Rossa with its Gothic frescoes, old mills, the Devil’s Bridge over the gorge and the great buildings of the old cement works.",
+      waterDescription: "No drinking fountains on the way, the board says, and no bathing in the river: carry water for your dog. The Mulino del Ghitello, at the turning point, has a restaurant.",
+      dogNotes: "Keep your dog on a lead and on the signed paths: Ticino’s dog law and the commune of Breggia ask for a lead, and the gorge park asks visitors to keep to its signed paths.",
+      tips: "Start in Castel San Pietro, by the Chiesa Rossa: 8.2 km there and back with 257 m of climb, about 3 h by ORMA’s estimate, with the climb on the way back. Low and shaded, the board recommends it in every month; after rain the paths in the gorge are slippery.",
+      sourceLinks: [
+        { label: "Ticino Turismo, Il Parco delle Gole della Breggia", url: "https://www.outdooractive.com/it/r/801413683" },
+        { label: "Canton Ticino, Legge sui cani (RL 482.300)", url: "https://lexaris.de/book/version/documentflat/head/268459" },
+        { label: "Breggia, ordinance on dogs (2026)", url: "https://comunebreggia.ch/Ordinanza-municipale-concernente-il-prelievo-della-tassa-sui-cani-la-custodia-dei-cani-e-l-igiene-delle-aree-pubbliche-del-Comune-di-Breggia-in-pubblicazione-868c4d00?i=1" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.55,"note":"A short side trip the board’s own line makes by the ruins of the Rusconi castle above the gorge, about 115 m out and back."},{"km":1.15,"note":"A short side trip the board’s own line makes to the park board above the Punt da Canaa, about 75 m out and back."},{"km":4.13,"note":"A short side trip the board’s own line makes by the Mulino del Ghitello, about 190 m out and back."},{"km":4.32,"note":"The same side trip by the Mulino del Ghitello, at the turning point."},{"km":7.51,"note":"The side trip to the park board above the Punt da Canaa again, on the way back."},{"km":8.11,"note":"The side trip by the ruins of the Rusconi castle again, on the way back."}],
+      startPoint: { lat: 45.861194, lng: 9.008806, label: "Castel San Pietro, by the Chiesa Rossa on the castle hill, the published start" },
+      desc: "From the castle hill of Castel San Pietro down the Breggia gorge, past old mills, the Devil’s Bridge and the old cement works, to the Mulino del Ghitello at Morbio Inferiore, and back the same way: about 8.2 km, 3 h."
+    },
     'val-campelle-rifugio-caldenave': {
       // Hand audit: 2 December 2026, verified on arrival (Trentino batch 8, board walks on Outdooractive).
       // APT Valsugana e Lagorai on Outdooractive: “Trekking al Rifugio Caldenave Claudio e Renzo”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).

@@ -1,4 +1,8 @@
 (function(){
+  // The dog drawn in place of an initial when a dog has no name and no photo.
+  // Same drawing as ORMAIcons.print('dog'), in the avatar's text colour.
+  const DOG_AVATAR_SVG = '<svg class="orma-dog-avatar" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5.2C16 5.2 18.2 7.6 18.2 11.2 18.2 15.8 15.6 19.2 12 19.2 8.4 19.2 5.8 15.8 5.8 11.2 5.8 7.6 8 5.2 12 5.2ZM8 6.3C5.2 4.8 2.8 7 3.3 10.8 3.6 13.4 4.9 15 6.2 14.3M16 6.3C18.8 4.8 21.2 7 20.7 10.8 20.4 13.4 19.1 15 17.8 14.3M12 15.6v.9M9.9 16.6c.7.9 1.6.8 2.1-.1.5.9 1.4 1 2.1.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.85 11a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M13.65 11a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M10.8 13.4h2.4a.45.45 0 0 1 .33.76l-1.2 1.25a.45.45 0 0 1-.66 0l-1.2-1.25a.45.45 0 0 1 .33-.76Z" fill="currentColor"/></svg>';
+  window.ormaDogAvatarSvg = DOG_AVATAR_SVG;
   // Script-written wording goes through i18n.js; the English sentence is its own key.
   function tx(text, vars){
     const i18n = typeof window !== 'undefined' && window.DoloPawsI18n;
@@ -492,7 +496,8 @@
       avatar.setAttribute('aria-hidden', 'true');
       const photo = suppliedPhoto || dogPhoto();
       if(photo) avatar.style.backgroundImage = 'url(' + photo + ')';
-      else avatar.textContent = name ? name.charAt(0).toUpperCase() : '🐾';
+      else if(name) avatar.textContent = name.charAt(0).toUpperCase();
+      else avatar.innerHTML = DOG_AVATAR_SVG;
       if(size){ avatar.style.width = avatar.style.height = size + 'px'; avatar.style.lineHeight = size + 'px'; }
       return avatar;
     }
@@ -785,7 +790,7 @@
             });
           }
           // i18n first, auth-ui's modal copy calls window.t().
-          const script = loadScript('i18n.js?v=20261202-70')
+          const script = loadScript('i18n.js?v=20261202-95')
             .then(() => loadScript('auth-ui.js?v=20261201-53'));
           // import() inside a classic script resolves against THIS script's
           // URL (the site root), not the page, resolve explicitly against

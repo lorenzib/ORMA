@@ -5482,6 +5482,38 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T09:00:00.000Z"
     },
+    "lavaux-cully-epesses-rivaz": {
+      "url": "https://www.outdooractive.com/it/r/163327254",
+      "publisher": "Montreux-Vevey Tourisme (the Montreux Riviera tourist board, on Outdooractive)",
+      "name": "Cully, Epesses, Rivaz",
+      "quote": "Distanza 5,7 km · Durata 1:36 h · Salita 89 m · Discesa 86 m · Media · “Si possono poi attraversare i magnifici vigneti di Dézaley per raggiungere Rivaz, la destinazione finale”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T10:00:00.000Z"
+    },
+    "thun-sigriswil-panoramabruecke-gumischlucht": {
+      "url": "https://www.outdooractive.com/it/r/256311963",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Sigriswil: ponte panoramico – gola di Gumi",
+      "quote": "Distanza 2,1 km · Durata 0:45 h · Salita 98 m · Discesa 98 m · Facile · “Al ritorno non prendere la variante comoda sul ponte, ma percorri il sentiero tematico attraverso la gola”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T11:00:00.000Z"
+    },
+    "pfyn-finges-huegelweg": {
+      "url": "https://www.outdooractive.com/it/r/113636391",
+      "publisher": "Regionaler Naturpark Pfyn-Finges (the Pfyn-Finges regional nature park, on Outdooractive)",
+      "name": "Percorso circolare colline",
+      "quote": "Distanza 3,6 km · Durata 1:30 h · Salita 106 m · Discesa 106 m · Facile · “Sentiero circolare - Tra dolci colline nella riserva naturale”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "url": "https://www.outdooractive.com/it/r/801413683",
+      "publisher": "Ticino Turismo (the Ticino cantonal tourist board, on Outdooractive)",
+      "name": "Il Parco delle Gole della Breggia",
+      "quote": "Distanza 4,1 km · Durata 1:15 h · Salita 38 m · Discesa 219 m · Facile · “Una visita al Parco permette infatti di compiere un viaggio lungo 200 milioni di anni di storia geologica”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
     "val-campelle-rifugio-caldenave": {
       "url": "https://www.outdooractive.com/it/r/21348133",
       "publisher": "APT Valsugana e Lagorai (on Outdooractive)",

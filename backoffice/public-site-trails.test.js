@@ -461,12 +461,19 @@ describe('the existing-site verification boundary',()=>{
     // Gandria, the old path from Melide to Carona, the path of the senses
     // at Vico Morcote, the San Grato botanical path, the Sentiero delle
     // meraviglie at Novaggio and Passeggiare in Capriasca.
-    // Then 726 and 724 with four Trentino walks: the Rifugio Caldenave from
+    // Then 723 and 721 with the first Lavaux walk: the vineyards from Cully
+    // by Epesses and the Dézaley to Rivaz.
+    // Then 724 and 722 with the Sigriswil suspension bridge and Gummi gorge
+    // loop on Lake Thun.
+    // Then 725 and 723 with the hills loop in the Bois de Finges near
+    // Sierre.
+    // Then 726 and 724 with the Breggia gorge walk from Castel San Pietro.
+    // Then 730 and 728 with four Trentino walks: the Rifugio Caldenave from
     // the Val Campelle, Monte Casale from Le Quadre, the Lago di Tret loop
     // from Tret and the shorter walk round the Lago di Tret from Plazze di
     // Tret.
-    expect(catalogue).toHaveLength(726);
-    expect(currentSiteTrails(catalogue)).toHaveLength(724);
+    expect(catalogue).toHaveLength(730);
+    expect(currentSiteTrails(catalogue)).toHaveLength(728);
   });
 
   test('requires the artwork the public trail page needs',()=>{

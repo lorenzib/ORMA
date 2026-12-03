@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261201-13">
+<link rel="stylesheet" href="styles.css?v=20261202-95">
 <style>
   .jn-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px;}
   .jn-stat{background:var(--card);border:1px solid var(--paper-line);border-radius:16px;padding:14px 16px;}
@@ -64,7 +64,7 @@
   .jn-live-link:hover{color:var(--ink);}
   /* SOCIAL-06: a walk from a GPX file. */
   .jn-gpx-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0 2px;padding:10px 12px;border-radius:12px;background:#F4F6F1;border:1px dashed #C9D1C5;}
-  .jn-gpx-btn{border:1px solid #2F6B4F;background:#fff;color:#2F6B4F;border-radius:999px;padding:7px 14px;font:700 13px/1.2 'Inter',sans-serif;cursor:pointer;}
+  .jn-gpx-btn{min-height:var(--btn-h-sm);box-sizing:border-box;border:1.5px solid var(--btn-primary);background:#fff;color:var(--btn-primary);border-radius:var(--btn-radius);padding:0 14px;font:600 14px/1.2 'Inter',sans-serif;cursor:pointer;}
   .jn-gpx-btn:hover{background:#EEF6EF;}
   .jn-gpx-sub{font-size:12.5px;color:var(--ink-soft);line-height:1.4;}
   .jn-gpx-verdict{margin:14px 0 0;padding:12px 14px;border-radius:12px;font-size:14px;line-height:1.5;background:#F1EFE8;}
@@ -575,7 +575,7 @@
 </footer>
 
 <script src="mobile-nav.js?v=20261202-70"></script>
-<script src="i18n.js?v=20261202-70"></script>
+<script src="i18n.js?v=20261202-100"></script>
 <script src="auth-watchdog.js?v=20261119-1"></script>
 <script type="module" src="firebase-init.js?v=20261107-1"></script>
 <script src="icon-system.js?v=20260815-4" defer></script>
@@ -588,8 +588,8 @@
 <script src="walk-card.js?v=20260825-1"></script>
 <script src="walk-proof.js?v=20261113-1"></script>
 <script src="gpx-walk.js?v=20261113-1"></script>
-<script src="dog-passport.js?v=20261112-1"></script>
-<script src="passport-card.js?v=20261112-1"></script>
+<script src="dog-passport.js?v=20261112-3"></script>
+<script src="passport-card.js?v=20261112-3"></script>
 <script>
   // A walk's name as the reader sees it (i18n.js); search also keeps the English one.
   function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && window.DoloPawsI18n; return i18n && typeof i18n.trailName === 'function' ? i18n.trailName(trail) : String((trail && trail.name) || ''); }
@@ -1537,7 +1537,7 @@ document.addEventListener('DOMContentLoaded', function(){
 
   function allTrails(){ return typeof trails !== 'undefined' ? trails : []; }
   function trailById(id){ return allTrails().find(function(t){ return t.id === id; }) || null; }
-  function trailMeta(t){ return [t.valley || t.area || '', t.distance ? num(t.distance) + ' km' : ''].filter(Boolean).join(' · '); }
+  function trailMeta(t){ return [t.valley ? tx(t.valley) : (t.area || ''), t.distance ? num(t.distance) + ' km' : ''].filter(Boolean).join(' · '); }
   function estimatedMinutes(t){
     var hours = parseFloat(String(t.hours || '').replace(',', '.'));
     return Number.isFinite(hours) ? String(Math.round(hours * 60)) : '';

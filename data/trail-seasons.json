@@ -738,6 +738,18 @@
         "highPoint": 897
       }
     },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "highPoint": 449,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 449
+      }
+    },
     "brentonico-cazzano": {
       "highPoint": 698,
       "snow": {
@@ -3932,6 +3944,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 657
+      }
+    },
+    "lavaux-cully-epesses-rivaz": {
+      "highPoint": 488,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 488
       }
     },
     "le-quadre-monte-casale": {
@@ -7713,6 +7737,18 @@
         "highPoint": 1581
       }
     },
+    "pfyn-finges-huegelweg": {
+      "highPoint": 594,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 594
+      }
+    },
     "piancavallo": {
       "highPoint": 1358,
       "snow": {
@@ -8986,6 +9022,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 617
+      }
+    },
+    "thun-sigriswil-panoramabruecke-gumischlucht": {
+      "highPoint": 798,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 798
       }
     },
     "ton-castel-thun": {

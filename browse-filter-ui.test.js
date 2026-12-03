@@ -256,6 +256,55 @@ describe('Browse filter UI', () => {
     expect(window.document.getElementById('browseValleySelect').textContent).not.toContain('Val d’Ega');
   });
 
+  test('audit 5: valleys appear once a region is picked, and Switzerland is offered once', () => {
+    const window = setup('https://www.app-orma.com/browse-trails.html', {}, win => {
+      win.trails.push({ ...reviewedTrail(), id:'swiss-walk', name:'Swiss Walk', region:'switzerland', valley:'Upper Engadin', country:'CH' });
+      win.DoloPawsRegions = { assign(){}, countryForRegion: r => (r === 'switzerland' ? 'CH' : 'IT') };
+    });
+    const valleyGroup = window.document.getElementById('browseValleySelect').closest('.browse-geo-group');
+    expect(valleyGroup.hidden).toBe(true);
+    const regions = () => Array.from(window.document.getElementById('browseRegionSelect').options).map(o => o.value);
+    expect(regions()).not.toContain('switzerland');
+    expect(Array.from(window.document.getElementById('browseCountrySelect').options).map(o => o.value)).toContain('switzerland');
+
+    const region = window.document.getElementById('browseRegionSelect');
+    region.value = 'dolomites';
+    region.dispatchEvent(new window.Event('change'));
+    expect(valleyGroup.hidden).toBe(false);
+    expect(window.document.getElementById('browseValleySelect').textContent).toContain('Val d’Ega');
+
+    // A country with one region opens its valleys straight away.
+    const country = window.document.getElementById('browseCountrySelect');
+    country.value = 'switzerland';
+    country.dispatchEvent(new window.Event('change'));
+    expect(valleyGroup.hidden).toBe(false);
+    expect(window.document.getElementById('browseValleySelect').textContent).toContain('Upper Engadin');
+
+    // An old address that names the Switzerland region still works.
+    const old = setup('https://www.app-orma.com/browse-trails.html?region=switzerland', {}, win => {
+      win.trails.push({ ...reviewedTrail(), id:'swiss-walk', name:'Swiss Walk', region:'switzerland', valley:'Upper Engadin', country:'CH' });
+      win.DoloPawsRegions = { assign(){}, countryForRegion: r => (r === 'switzerland' ? 'CH' : 'IT') };
+    });
+    expect(old.document.getElementById('browseRegionSelect').value).toBe('switzerland');
+  });
+
+  test('audit 5: without a search, the count says how many walks are out of season and offers them', () => {
+    const window = setup('https://www.app-orma.com/browse-trails.html', {}, win => {
+      win.trails.push({ ...reviewedTrail(), id:'winter-only', name:'Winter Only', season:{ hidden:true } });
+      win.DoloPawsTrailSeasonWords = {
+        hiddenThisMonth: season => !!(season && season.hidden),
+        inSeasonFirst: list => list,
+        seasonChip: () => null,
+      };
+    });
+    const line = window.document.getElementById('browseOffSeason');
+    expect(line.hidden).toBe(false);
+    expect(line.textContent).toContain('1 more walk is out of season now.');
+    line.querySelector('[data-off-season="show"]').click();
+    expect(window.document.getElementById('browseResultCount').textContent).toContain('2 of 2');
+    expect(line.querySelector('[data-off-season="hide"]')).not.toBeNull();
+  });
+
   test('mobile-ready cards use explicit terrain language and aligned rows', () => {
     const html = source('browse-trails.html');
     const i18n = source('i18n.js');

@@ -15,7 +15,7 @@ describe('dog rules guide', () => {
       expect(old).toContain('<meta http-equiv="refresh" content="0; url=./dog-rules-in-the-mountains.html">');
       expect(old).toContain(`<link rel="canonical" href="https://www.app-orma.com/${lang}guides/dog-rules-in-the-mountains.html">`);
       expect(old).toContain('<meta name="robots" content="noindex, follow">');
-      expect(read(`${lang}guides/dog-rules-in-the-mountains.html`)).toContain(`<h1 style="font-size:clamp(28px,5vw,38px);margin-top:14px;">${title}</h1>`);
+      expect(read(`${lang}guides/dog-rules-in-the-mountains.html`)).toContain(`<h1 style="margin-top:14px;">${title}</h1>`);
     });
 
   test.each(['', 'it/'])('%sguide is not about one region', lang => {

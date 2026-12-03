@@ -5,8 +5,13 @@ def get(url):
     for k in range(6):
         r=subprocess.run(['curl','-s','-A',UA,'-m','40',url],capture_output=True,text=True)
         time.sleep(5)
-        try: return json.loads(r.stdout)
-        except Exception: print('retry',r.stdout[:60].replace(chr(10),' '),file=sys.stderr); time.sleep(60)
+        # A busy Commons answers with valid JSON ({"error": {"code": "maxlag" | "ratelimited" | ...}}):
+        # taking that as an empty answer turned throttled walks into "no photo" holds. Retry it like a
+        # failed request, and give up loudly so the lane leaves the tour for the next run.
+        try: j=json.loads(r.stdout)
+        except Exception: j=None
+        if isinstance(j,dict) and 'error' not in j: return j
+        print('retry',r.stdout[:80].replace(chr(10),' '),file=sys.stderr); time.sleep(60)
     raise SystemExit('Commons API kept refusing: '+url)
 def dist(a,b):
     return math.hypot((a[1]-b[1])*111320,(a[0]-b[0])*111320*math.cos(math.radians(a[1])))
