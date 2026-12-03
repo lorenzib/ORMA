@@ -8817,6 +8817,23 @@
       }
     },
     {
+      "id": "peio-fontanino-malga-palu",
+      "approvedReviewId": "commons-peio-fontanino-malga-palu-on-route",
+      "approvedAt": "2026-12-04T02:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-806355460.jpg",
+        "heroImage": "images/trails/trentino-806355460.jpg",
+        "imageAlt": "A green meadow sloping down between larch woods to a turquoise lake, with forested mountains rising behind under a cloudy sky",
+        "imageCredit": "The Lago di Pian Palù from the meadows by the path, on the walk",
+        "imageCreditText": "The Lago di Pian Palù from the meadows by the path, on the walk by gian luca bucci",
+        "imageCreator": "gian luca bucci",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pejo_-_Lago_di_Pian_Pal%C3%B9_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "pfyn-finges-huegelweg",
       "approvedReviewId": "commons-pfyn-finges-huegelweg-on-route",
       "approvedAt": "2026-12-03T12:00:00.000Z",

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T19:42:12.176Z",
+  "generatedAt": "2026-12-03T20:36:12.852Z",
   "regions": {
     "dolomites": {
-      "trailCount": 451,
-      "trails": "data/regions/dolomites-trails.js?v=0c7c8e31feeb",
+      "trailCount": 452,
+      "trails": "data/regions/dolomites-trails.js?v=5c9e7b428a42",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -456,6 +456,7 @@
         "kiens-hofern-rundweg": "data/trail-details/kiens-hofern-rundweg.js?v=97af2c4b2d1e",
         "san-martin-vi-goma": "data/trail-details/san-martin-vi-goma.js?v=2bf2c297bb6e",
         "kiens-murmeltierweg-gruensee": "data/trail-details/kiens-murmeltierweg-gruensee.js?v=20f79c257d5e",
+        "peio-fontanino-malga-palu": "data/trail-details/peio-fontanino-malga-palu.js?v=647307b47d0f",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1340,6 +1341,7 @@
     "kiens-hofern-rundweg": "dolomites",
     "san-martin-vi-goma": "dolomites",
     "kiens-murmeltierweg-gruensee": "dolomites",
+    "peio-fontanino-malga-palu": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2443,6 +2445,7 @@
     "kiens-hofern-rundweg": "hofern-circular-walk-kiens",
     "san-martin-vi-goma": "vi-open-air-museum-goma-pass-and-back",
     "kiens-murmeltierweg-gruensee": "marmot-trail-gruensee-hofern",
+    "peio-fontanino-malga-palu": "malga-palu-dal-fontanino-val-del-monte",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3221,6 +3224,7 @@
     "hofern-circular-walk-kiens": "kiens-hofern-rundweg",
     "vi-open-air-museum-goma-pass-and-back": "san-martin-vi-goma",
     "marmot-trail-gruensee-hofern": "kiens-murmeltierweg-gruensee",
+    "malga-palu-dal-fontanino-val-del-monte": "peio-fontanino-malga-palu",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

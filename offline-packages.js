@@ -474,6 +474,7 @@
     'palu-del-fersina-lago-di-erdemolo': "Lago di Erdemolo from Palù del Fersina",
     'palu-del-fersina-rifugio-sette-selle': "Rifugio Sette Selle from Palù del Fersina",
     'passo-sommo-forte-sommo-alto': "From Passo Sommo to Forte Sommo Alto",
+    'peio-fontanino-malga-palu': "Malga Palù from the Fontanino di Celentino",
     'pfyn-finges-huegelweg': "Hills of the Bois de Finges",
     'piedmont-san-mauro-superga': "San Mauro Torinese to the Basilica di Superga",
     'piedmont-tino-aime-carboneri-frais': "Case Carboneri to Frais on the Sentiero dei Franchi (Sui passi di Tino Aime, stage 2B)",

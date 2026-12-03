@@ -526,6 +526,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "palu-del-fersina-lago-di-erdemolo": "Lago di Erdemolo da Palù del Fersina",
   "palu-del-fersina-rifugio-sette-selle": "Rifugio Sette Selle da Palù del Fersina",
   "passo-sommo-forte-sommo-alto": "Da Passo Sommo al Forte Sommo Alto",
+  "peio-fontanino-malga-palu": "Malga Palù dal Fontanino di Celentino",
   "pfyn-finges-huegelweg": "Le colline del Bois de Finges",
   "piancavallo": "Anello delle malghe di Piancavallo",
   "piedmont-san-mauro-superga": "Da San Mauro Torinese alla Basilica di Superga",

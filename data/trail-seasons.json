@@ -8163,6 +8163,21 @@
         "highPoint": 1581
       }
     },
+    "peio-fontanino-malga-palu": {
+      "highPoint": 1814,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1814
+      }
+    },
     "pfyn-finges-huegelweg": {
       "highPoint": 594,
       "snow": {

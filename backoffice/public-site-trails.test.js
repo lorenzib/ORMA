@@ -526,8 +526,10 @@ describe('the existing-site verification boundary',()=>{
     // multisensory path.
     // Then 776 and 774 with Bruneck batch 2 (Tourismusverein Kiens and San
     // Vigilio Dolomites).
-    expect(catalogue).toHaveLength(776);
-    expect(currentSiteTrails(catalogue)).toHaveLength(774);
+    // Then 777 and 775 with one APT Valli di Sole, Peio e Rabbi walk: Malga
+    // Palù from the Fontanino.
+    expect(catalogue).toHaveLength(777);
+    expect(currentSiteTrails(catalogue)).toHaveLength(775);
   });
 
   test('requires the artwork the public trail page needs',()=>{

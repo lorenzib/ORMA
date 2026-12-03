@@ -120,6 +120,7 @@
     // The Trentino side of the pass; without it the forts walks fell to Ponte di Legno.
     ['Passo del Tonale (Vermiglio)', 46.2600, 10.6100, 'Val di Sole', 'dolomites', 'trentino'],
     ['Cogolo (Peio)', 46.3570, 10.6710, 'Val di Sole', 'dolomites', 'trentino'],
+    ['Fontanino di Celentino (Peio)', 46.3394, 10.6181, 'Val di Sole', 'dolomites', 'trentino'],
     ['San Bernardo (Rabbi)', 46.4010, 10.8480, 'Val di Sole', 'dolomites', 'trentino'],
     ['Cles', 46.3640, 11.0350, 'Val di Non', 'dolomites', 'trentino'],
     ['Coredo (Predaia)', 46.3480, 11.0910, 'Val di Non', 'dolomites', 'trentino'],

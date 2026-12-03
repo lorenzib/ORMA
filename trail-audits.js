@@ -90163,6 +90163,74 @@
       ],
       startPoint: { lat: 46.649942, lng: 11.86449, label: "Vì car park at the end of the asphalt road, the published start" },
       desc: "From the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows to the Göma pass under the Sas de Pütia, and back the same way: 5.5 km, 473 m of climb, about 3 h."
+    },
+    'peio-fontanino-malga-palu': {
+      // Hand audit: 4 December 2026, verified on arrival (APT Valli di Sole, Peio e Rabbi batch 1, tourist-board walks on Outdooractive).
+      // APT Valli di Sole, Peio e Rabbi on Outdooractive: “Malga Palù”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Peio for the whole line (dog regulation: muzzle for a dog off the lead in public places, lead and muzzle for large dogs). Stelvio National Park, Trentino sector, on the whole line (dogs on a lead and only on roads and paths, Piano e Regolamento del Parco): lead line. Natura 2000: ZPS IT3120157 Stelvio and ZSC IT3120003 Alta Val del Monte on part of the line (no dog rule beyond the park’s). Published one way (3.6 km, 30 m up, 168 m down, 1:20 h, Facile) with no return given, so walked there and back on the same path (owner, 12 Nov 2026): the board’s figures doubled give 7.2 km and 198 m of climb; the drawn line is 3.3 km each way (6.6 km); time measured by ORMA (DIN 33466). Roads: none; forest track and path 110 (no SAC grade in OSM, Facile on the page). High point 1,840 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fontanino di Celentino – Lago di Pian Palù – Malga Palù (Peio, Val del Monte)",
+      distance: 6.6,
+      elevation: 198,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "APT Valli di Sole, Peio e Rabbi publishes this walk one way, from the Fontanino to Malga Palù (3.6 km, 1:20 h), with no return. ORMA walks it there and back on the same path: about 6.6 km with 198 m of climb. The time, about 2 h 10, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Fontanino di Celentino, the car park at the end of the road up the Val del Monte above Peio Fonti, by the Fontanino restaurant and the iron-water spring. Drive the SS42 to the turn for the Val di Peio past Cusiano, then the SP87 to Peio Fonti and on to the Fontanino. The Male – Peio bus runs to Peio Fonti, and in summer the Stelviobus Peio shuttle runs on to the Fontanino.",
+        "sequence": "From the Fontanino take path 110 up the valley towards the Lago di Pian Palù. The path follows the shore of the reservoir and brings you to Malga Palù, a short way above the lake. Come back the same way to the Fontanino.",
+        "switches": "Path 110 from the Fontanino up the Val del Monte; along the shore of the Lago di Pian Palù; Malga Palù; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valli di Sole, Peio e Rabbi, Malga Palù (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/806355460",
+            "authority": "APT Valli di Sole, Peio e Rabbi",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lago di Pian Palù from the meadows by the path, on the walk (gian luca bucci on Wikimedia Commons, CC BY 3.0), 11 June 2009, 22 m from the line.",
+        route: "Official one-way walk of 3.6 km from The Fontanino di Celentino car park at the end of the road above Peio Fonti, as APT Valli di Sole, Peio e Rabbi on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 110 from the Fontanino di Celentino along the Lago di Pian Palù to Malga Palù, as APT Valli di Sole, Peio e Rabbi describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 3700666728, 7902372072).",
+        elevation: "Official one way: 3.6 km, 30 m up and 168 m down as the board’s line is drawn (from the malga down), 1:20 h, Facile, between 1,672 m and 1,840 m (APT Valli di Sole, Peio e Rabbi, Outdooractive 806355460). There and back on the same path: about 6.6 km with 198 m of climb; about 2 h 10 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valli di Sole, Peio e Rabbi, “Malga Palù” (Outdooractive tour 806355460, with figures, directions and line)",
+          "Provincia autonoma di Trento, Piano e Regolamento del Parco Nazionale dello Stelvio (Trentino sector): dogs only on a lead and on roads and paths",
+          "Comune di Peio, Regolamento per la detenzione dei cani nel territorio comunale: muzzle for a dog off the lead in public places; lead and muzzle for large dogs",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows graze around Malga Palù in summer: keep your dog on a short lead near the herd and give the animals room"],
+      terrainType: "Forest track and an easy path",
+      shadeDescription: "Mostly under larch and spruce; open in the meadows by the lake and at the malga.",
+      terrainDescription: "An easy walk in the Stelvio National Park up the Val del Monte, from the Fontanino above Peio Fonti along the Lago di Pian Palù reservoir to Malga Palù, which stands a few steps above the lake. Little climb and a good path make it a walk for every dog and for families with children.",
+      waterDescription: "OSM maps the Fontanino di Celentino and Fontanino di Pejo springs at the start, by the restaurant and toilets. Carry water and a bowl for your dog on the walk.",
+      dogNotes: "The walk is in the Stelvio National Park, where dogs are allowed only on a lead and on roads and paths. Peio’s dog regulation also asks for a muzzle on any dog off the lead in public places, and both lead and muzzle for large dogs.",
+      tips: "Park at the Fontanino above Peio Fonti: about 6.6 km there and back with 198 m of climb, about 2 h by ORMA’s estimate. In summer the Stelviobus shuttle saves the drive from Peio Fonti. To make a loop the board suggests carrying on round the lake past Malga Giumella and back to the Fontanino. Under snow from late autumn to spring.",
+      sourceLinks: [
+        { label: "APT Valli di Sole, Peio e Rabbi, Malga Palù (Outdooractive)", url: "https://www.outdooractive.com/it/r/806355460" },
+        { label: "Provincia autonoma di Trento, Piano e Regolamento del Parco Nazionale dello Stelvio", url: "https://www.provincia.tn.it/News/Approfondimenti/Piano-e-Regolamento-del-Parco-Nazionale-dello-Stelvio" },
+        { label: "Comune di Peio, Regolamento per la detenzione dei cani nel territorio comunale", url: "https://www.comune.peio.tn.it/Amministrazione/Documenti-e-dati/Documenti-funzionamento-interno/Regolamento-per-la-detenzione-dei-cani-nel-territorio-comunale" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.339424, lng: 10.618115, label: "The Fontanino di Celentino car park at the end of the road above Peio Fonti, the published start" },
+      desc: "An easy walk in the Stelvio National Park from the Fontanino above Peio Fonti along the Lago di Pian Palù to Malga Palù, and back the same way: about 6.6 km, 2 h."
     }
   };
 
