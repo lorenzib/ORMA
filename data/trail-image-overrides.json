@@ -1346,6 +1346,23 @@
       }
     },
     {
+      "id": "cembra-piramidi-di-segonzano-terrazzo",
+      "approvedReviewId": "commons-cembra-piramidi-di-segonzano-terrazzo-on-route",
+      "approvedAt": "2026-12-03T11:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-800199939.jpg",
+        "heroImage": "images/trails/trentino-800199939.jpg",
+        "imageAlt": "A tall, thin column of pale eroded earth topped by a flat stone stands against a blue sky, with wooded hills and a leafy branch beside it",
+        "imageCredit": "One of the Piramidi di Segonzano, with its porphyry cap, beside the path",
+        "imageCreditText": "One of the Piramidi di Segonzano, with its porphyry cap, beside the path by Jiří Příplata",
+        "imageCreator": "Jiří Příplata",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Zemsk%C3%A9_pyramidy_-_Stedro_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "cembra-piz-de-le-agole",
       "approvedReviewId": "commons-cembra-piz-de-le-agole-on-route",
       "approvedAt": "2026-10-27T18:00:00.000Z",

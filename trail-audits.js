@@ -86551,6 +86551,72 @@
       ],
       startPoint: { lat: 46.28362, lng: 11.480934, label: "The football pitch car park at Masi di Cavalese, the published start" },
       desc: "A loop from Masi di Cavalese through the woods to Malga Salanzada and down the Val Moena to the Cascata di Cavalese, a 20-metre waterfall, then back along the valley floor. 9.9 km, about 3 hours, mostly in the shade."
+    },
+    'cembra-piramidi-di-segonzano-terrazzo': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Fiemme Cembra batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 15)).
+      // APT Fiemme Cembra on Outdooractive: “Un terrazzo panoramico sulle Piramidi di terra”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s line goes from the Chiosco alle Piramidi up to the terrace over the second group and back, and its 1.7 km already includes the return (163 m up, 163 m down; no doubling). Commune: Segonzano; no commune police or animal regulation found online, so no dog line (the page tags the walk dog-friendly). No park, reserve or OSM protected area on the line; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: none (path 1.44 km, track 70 m, steps 90 m below the terrace). OSM sac_scale none, board T1. Shade 100% on OSM woods (full forest relations fetched; the lane’s tiles had cut them). The site has a ticket office: a small entry fee in the warm months (free with the Trentino Guest Card), free in the cold months, per Visit Trentino. Photo: one of the earth pyramids with its porphyry cap, Commons (Panoramio), 18 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Piramidi di Segonzano (Val di Cembra)",
+      distance: 1.7,
+      elevation: 163,
+      hours: '0.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path, as APT Fiemme Cembra draws it: up to the terrace and back to the kiosk (1.7 km in all, 0:50 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Follow the SP 71 through the Val di Cembra to the Piramidi di Segonzano and park in the free car park at the foot of the site, by the Chiosco alle Piramidi, where the walk starts.",
+        "sequence": "From the kiosk take the waymarked path up the slope through the woods, past the ticket office, towards the earth pyramids. The path climbs steadily and ends in a short flight of steps to the wide viewing terrace over the second group of pyramids, about 30 minutes from the start. Come back down the same way.",
+        "switches": "The waymarked path from the kiosk; up through the woods past the first pyramids; the steps to the terrace over the second group; back the same way.",
+        "sources": [
+          {
+            "label": "APT Fiemme Cembra, Un terrazzo panoramico sulle Piramidi di terra (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/800199939",
+            "authority": "APT Fiemme Cembra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "One of the Piramidi di Segonzano, with its porphyry cap, beside the path (Jiří Příplata on Wikimedia Commons, CC BY-SA 3.0), 22 June 2009, 18 m from the line.",
+        route: "Official one-way walk of 1.7 km from The car park and kiosk at the foot of the Piramidi di Segonzano, as APT Fiemme Cembra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 1.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the kiosk at the foot of the site, up the waymarked path to the viewing terrace over the second group of pyramids, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 1.7 km there and back, 163 m up and down, 0:50 h, Facile (T1), between 599 m and 763 m (APT Fiemme Cembra on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Fiemme Cembra, “Un terrazzo panoramico sulle Piramidi di terra” (Outdooractive tour 800199939, with figures, directions and line)",
+          "Comune di Segonzano: no police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path is steep in places and ends in a short flight of steps: take it slowly with a dog that struggles on steps","Keep your dog on the path: the earth pyramids are fragile and crumble easily"],
+      terrainType: "Woodland path with steps to the terrace",
+      shadeDescription: "In the woods all the way up; the terrace itself is open.",
+      terrainDescription: "A short climb to one of the oddest sights in Trentino. The earth pyramids of Segonzano are towers and ridges of earth and sand, each capped with a boulder of porphyry, rare anywhere in the world. A waymarked path climbs from the kiosk through the woods along the slope, past the first group, to a wide terrace looking over the second group and the Val di Cembra. The castle of Segonzano is a short drive away.",
+      waterDescription: "The Chiosco alle Piramidi at the start serves food and drink; the page lists no fountain on the path. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on the path, away from the fragile earth pyramids, and take the steps up to the terrace slowly.",
+      tips: "Park for free at the foot of the site: 1.7 km up and back, under an hour. In the warm months the site charges a small entry fee at the ticket office (free with the Trentino Guest Card); in the cold months the path is free. Low and in the woods, so it suits most of the year.",
+      sourceLinks: [
+        { label: "APT Fiemme Cembra, Un terrazzo panoramico sulle Piramidi di terra (Outdooractive)", url: "https://www.outdooractive.com/it/r/800199939" },
+        { label: "Visit Trentino, Piramidi di terra di Segonzano (opening and entry)", url: "https://www.visittrentino.info/it/guida/natura/canyon-grotte/piramidi-di-terra-segonzano_md_2352" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.180832, lng: 11.263709, label: "The car park and kiosk at the foot of the Piramidi di Segonzano, the published start" },
+      desc: "A short climb through the woods from the kiosk below the Piramidi di Segonzano to a terrace over the earth pyramids, towers of earth capped with porphyry, and back the same way. 1.7 km, under an hour."
     }
   };
 

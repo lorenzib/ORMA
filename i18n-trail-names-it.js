@@ -83,6 +83,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "cembra-paese-beghei": "Il paese dei “Beghei”",
   "cembra-pascoli-malga-vernera": "Sui Pascoli di Malga Vernera",
   "cembra-pietra-del-futuro": "La pietra del futuro - Percorso con audioguida dei ragazzi della scuola elementare di Lona Lases",
+  "cembra-piramidi-di-segonzano-terrazzo": "Al terrazzo panoramico sulle Piramidi di Segonzano",
   "cembra-piz-de-le-agole": "Il Piz de le Agole, balcone sulla valle",
   "cembra-rifugio-potzmauer": "Al Rifugio Potzmauer",
   "cembra-san-leonardo-lisignago": "San Leonardo e le campagne di Lisignago",

@@ -1246,6 +1246,18 @@
         }
       }
     },
+    "cembra-piramidi-di-segonzano-terrazzo": {
+      "highPoint": 754,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 754
+      }
+    },
     "cembra-piz-de-le-agole": {
       "highPoint": 1076,
       "snow": {

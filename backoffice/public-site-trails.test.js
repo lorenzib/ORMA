@@ -470,8 +470,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 726 and 724 with one Trentino walk from APT Fiemme Cembra: the
     // loop from Masi di Cavalese past Malga Salanzada to the Cascata di
     // Cavalese.
-    expect(catalogue).toHaveLength(726);
-    expect(currentSiteTrails(catalogue)).toHaveLength(724);
+    // Then 727 and 725 with two Trentino walks from APT Fiemme Cembra: the
+    // loop from Masi di Cavalese past Malga Salanzada to the Cascata di
+    // Cavalese, and the short climb to the viewing terrace over the
+    // Piramidi di Segonzano.
+    expect(catalogue).toHaveLength(727);
+    expect(currentSiteTrails(catalogue)).toHaveLength(725);
   });
 
   test('requires the artwork the public trail page needs',()=>{
