@@ -35,10 +35,13 @@ function recordPublicationFailure(artifact, failure, options = {}){
     if(!publicationRequestCanRetry(request) || (candidateIds && !candidateIds.has(request.candidateId))) return request;
     const failureCount=Number(request.failureCount||0)+1;
     const externalConfigurationRequired=stage==='pull-request-creation'&&/not permitted to create or approve pull requests/i.test(message);
-    const failureKind=externalConfigurationRequired?'external-configuration-required':'automation-failure';
+    const failureKind=externalConfigurationRequired?'external-configuration-required':failure?.failureKind||'automation-failure';
     const retryDelayMs=PUBLICATION_RETRY_DELAYS_MS[Math.min(failureCount-1,PUBLICATION_RETRY_DELAYS_MS.length-1)];
-    const retryMode=externalConfigurationRequired?'manual':'automatic';
-    const retryAfter=retryable&&!externalConfigurationRequired?new Date(new Date(at).getTime()+retryDelayMs).toISOString():null;
+    // A refusal is a standing verdict on what was approved (a line that is
+    // shorter than the one already live, a walk verified by hand): waiting
+    // does not change it, so it retries only when someone asks.
+    const retryMode=externalConfigurationRequired||failure?.retryMode==='manual'?'manual':'automatic';
+    const retryAfter=retryable&&retryMode==='automatic'?new Date(new Date(at).getTime()+retryDelayMs).toISOString():null;
     const receipt = { stage, message, workflowRunUrl, pullRequestUrl, failedAt:at, retryable,failureKind,retryMode,retryAfter };
     recorded += 1;
     return {

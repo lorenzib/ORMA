@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lavaux-cully-epesses-rivaz",
+  "distanceKm": 11.3,
+  "ascentM": 175,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 375
+    },
+    {
+      "km": 0.9,
+      "elev": 398
+    },
+    {
+      "km": 1.7,
+      "elev": 418
+    },
+    {
+      "km": 2.6,
+      "elev": 426
+    },
+    {
+      "km": 3.4,
+      "elev": 446
+    },
+    {
+      "km": 4.3,
+      "elev": 443
+    },
+    {
+      "km": 5.1,
+      "elev": 447
+    },
+    {
+      "km": 6,
+      "elev": 426
+    },
+    {
+      "km": 6.8,
+      "elev": 488
+    },
+    {
+      "km": 7.7,
+      "elev": 438
+    },
+    {
+      "km": 8.6,
+      "elev": 444
+    },
+    {
+      "km": 9.4,
+      "elev": 428
+    },
+    {
+      "km": 10.3,
+      "elev": 401
+    },
+    {
+      "km": 11.1,
+      "elev": 390
+    },
+    {
+      "km": 11.3,
+      "elev": 375
+    }
+  ]
+}

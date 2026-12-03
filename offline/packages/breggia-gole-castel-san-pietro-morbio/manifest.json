@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "breggia-gole-castel-san-pietro-morbio",
   "name": "Breggia gorge from Castel San Pietro to Morbio Inferiore",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T22:15:19.188Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T15:05:24.303Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 919676,
@@ -217,7 +217,7 @@
       "label": "Breggia gorge from Castel San Pietro to Morbio Inferiore routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 188615,
-      "sha256": "71a02e0ffb4a3edb79b995486472d9087ba2b158b68a06543f4935555bf6e93d"
+      "sha256": "0f40ce0e2459e14d258a35ecb44dca96697b91d5f871ecf38b0eac1b5b413a8e"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Breggia gorge from Castel San Pietro to Morbio Inferiore safety information",
       "url": "safety.json",
       "bytes": 2647,
-      "sha256": "c02d1977f795f37d7daab196c8b5138640517ad79260759597efc2c0260548f7"
+      "sha256": "af7203d7a6f18b2bd2e0be3951a73b5d864c560be4204ba9b7d34cfbfb746681"
     }
   ]
 }

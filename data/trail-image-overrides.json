@@ -4218,6 +4218,23 @@
       }
     },
     {
+      "id": "lavaux-cully-epesses-rivaz",
+      "approvedReviewId": "commons-lavaux-cully-epesses-rivaz-on-route",
+      "approvedAt": "2026-12-03T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lavaux-cully-dezaley-terraces.jpg",
+        "heroImage": "images/trails/lavaux-cully-dezaley-terraces.jpg",
+        "imageAlt": "Rows of green vines on a steep terraced slope falling to a blue lake, with an old stone house with shuttered windows at the top and mountains across the water",
+        "imageCredit": "The terraced vineyards of Lavaux above Lake Geneva",
+        "imageCreditText": "The terraced vineyards of Lavaux above Lake Geneva by Patrick Nouhailler",
+        "imageCreator": "Patrick Nouhailler",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Terrasses_de_Lavaux_-_panoramio_(69).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lecco-cernusco-montevecchia-curone",
       "approvedReviewId": "commons-lecco-cernusco-montevecchia-curone-on-route",
       "approvedAt": "2026-11-30T21:00:00.000Z",
@@ -8307,6 +8324,23 @@
       }
     },
     {
+      "id": "pfyn-finges-huegelweg",
+      "approvedReviewId": "commons-pfyn-finges-huegelweg-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pfyn-finges-pines-path.jpg",
+        "heroImage": "images/trails/pfyn-finges-pines-path.jpg",
+        "imageAlt": "Tall pines with twisted crowns and bushes on a sunny slope, with a gravel path along the bottom of the picture under a blue sky",
+        "imageCredit": "Pines in the Bois de Finges",
+        "imageCreditText": "Pines in the Bois de Finges by Arkelin",
+        "imageCreator": "Arkelin",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pins_dans_le_Bois_de_Finges_(2025).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "piancavallo",
       "approvedReviewId": "commons-piancavallo",
       "approvedAt": "2026-09-05T21:14:34.033Z",
@@ -9561,6 +9595,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=494148464969798",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "thun-sigriswil-panoramabruecke-gumischlucht",
+      "approvedReviewId": "mapillary-thun-sigriswil-panoramabruecke-gumischlucht-on-route",
+      "approvedAt": "2026-12-03T11:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/thun-sigriswil-bridge-lake.jpg",
+        "heroImage": "images/trails/thun-sigriswil-bridge-lake.jpg",
+        "imageAlt": "A turquoise lake seen from high above, between steep wooded slopes, with a pointed mountain and a row of peaks across the water under white clouds",
+        "imageCredit": "Lake Thun and the Niesen from the Panoramabrücke Sigriswil",
+        "imageCreditText": "Lake Thun and the Niesen from the Panoramabrücke Sigriswil by beat",
+        "imageCreator": "beat",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=960098728128683",
         "imageSourceType": "licensed-source"
       }
     },
