@@ -700,6 +700,23 @@
       }
     },
     {
+      "id": "bedollo-percorso-multisensoriale",
+      "approvedReviewId": "commons-bedollo-percorso-multisensoriale-on-route",
+      "approvedAt": "2026-12-03T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-800602157.jpg",
+        "heroImage": "images/trails/trentino-800602157.jpg",
+        "imageAlt": "Seen from above, a small dark lake split by a wooded islet and ringed by a gravel path, with meadows, houses and a road around it",
+        "imageCredit": "The Lago delle Buse at Brusago and the path round it, from a drone, on the walk",
+        "imageCreditText": "The Lago delle Buse at Brusago and the path round it, from a drone, on the walk by Syrio",
+        "imageCreator": "Syrio",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_delle_Buse_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "bern-adelboden-buetschi-hahnenmoos",
       "approvedReviewId": "mapillary-bern-adelboden-buetschi-hahnenmoos-on-route",
       "approvedAt": "2026-12-01T20:00:00.000Z",
@@ -849,6 +866,40 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Trento-Pino_Prati_refuge_from_northeast.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bondone-viote-bocca-dei-vaioni",
+      "approvedReviewId": "commons-bondone-viote-bocca-dei-vaioni-on-route",
+      "approvedAt": "2026-12-03T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-1520785.jpg",
+        "heroImage": "images/trails/trentino-1520785.jpg",
+        "imageAlt": "A gravel track runs up through a flowery alpine meadow towards a wooded peak and rocky summits under a blue sky",
+        "imageCredit": "A track across the Viote meadows below the Tre Cime del Bondone, on the walk",
+        "imageCreditText": "A track across the Viote meadows below the Tre Cime del Bondone, on the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Tre_cime_del_Bondone_-_Viote_del_Monte_Bondone,_Trento,_Italia_-_4_Giugno_2022_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "boniprati-malga-baite",
+      "approvedReviewId": "mapillary-boniprati-malga-baite-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-803312082.jpg",
+        "heroImage": "images/trails/trentino-803312082.jpg",
+        "imageAlt": "An earth path crosses a small wooden footbridge with log railings and runs on through a sunlit fir wood",
+        "imageCredit": "The path and its wooden footbridge in the wood above Boniprati, on the walk",
+        "imageCreditText": "The path and its wooden footbridge in the wood above Boniprati, on the walk by zonta",
+        "imageCreator": "zonta",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=204936877881100",
         "imageSourceType": "licensed-source"
       }
     },
@@ -2175,6 +2226,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chast%C3%A8_Crap_da_Sass_-_Via_da_Surlej.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "erterle-malga-masi-fravort",
+      "approvedReviewId": "mapillary-erterle-malga-masi-fravort-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-21347394.jpg",
+        "heroImage": "images/trails/trentino-21347394.jpg",
+        "imageAlt": "A wooden waymark post with a red and white band reading 325 stands in a grassy mountain meadow beside a gravel path, with conifers at the top of the slope",
+        "imageCredit": "A SAT 325 waymark post beside the gravel path on the Fravort ridge, on the walk",
+        "imageCreditText": "A SAT 325 waymark post beside the gravel path on the Fravort ridge, on the walk by wtpuHxV",
+        "imageCreator": "wtpuHxV",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=562308458450929",
         "imageSourceType": "licensed-source"
       }
     },
@@ -3964,6 +4032,57 @@
       }
     },
     {
+      "id": "kiens-hofern-rundweg",
+      "approvedReviewId": "commons-kiens-hofern-rundweg-on-route",
+      "approvedAt": "2026-12-03T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kiens-hofern-st-martin.jpg",
+        "heroImage": "images/trails/kiens-hofern-st-martin.jpg",
+        "imageAlt": "A small whitewashed stone church with a shingled roof and a tall pointed steeple with a sundial, on a green meadow edged by spruce trees under a blue sky",
+        "imageCredit": "The little church of St. Martin above Hofern, which the loop passes at km 0.6, a named point on the line (photo without geotag)",
+        "imageCreditText": "The little church of St. Martin above Hofern, which the loop passes at km 0.6, a named point on the line (photo without geotag) by Alletto",
+        "imageCreator": "Alletto",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:St.Martin_Hofern.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "kiens-murmeltierweg-gruensee",
+      "approvedReviewId": "commons-kiens-murmeltierweg-gruensee-on-route",
+      "approvedAt": "2026-12-03T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kiens-gruensee-lago-verde.jpg",
+        "heroImage": "images/trails/kiens-gruensee-lago-verde.jpg",
+        "imageAlt": "A small mountain lake glinting in the sun in a green alpine bowl, with pink alpenrose in flower in the foreground, a narrow path on the left and grassy ridges behind",
+        "imageCredit": "The Grünsee (Lago Verde), the natural monument 034_G06 at the end of the Marmot trail, with the path along its shore, a named point on the line (photo without geotag)",
+        "imageCreditText": "The Grünsee (Lago Verde), the natural monument 034_G06 at the end of the Marmot trail, with the path along its shore, a named point on the line (photo without geotag) by Alletto",
+        "imageCreator": "Alletto",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gr%C3%BCnbachsee.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "kiens-st-sigmund-issinger-weiher",
+      "approvedReviewId": "commons-kiens-st-sigmund-issinger-weiher-on-route",
+      "approvedAt": "2026-12-03T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kiens-st-sigmund-church.jpg",
+        "heroImage": "images/trails/kiens-st-sigmund-church.jpg",
+        "imageAlt": "A tall Gothic stone church with a red pointed spire and a large painted fresco on its side wall, next to a white farmhouse, on a green lawn below a wooded hillside",
+        "imageCredit": "The Gothic parish church of St. Sigmund, where the walk starts, a named point on the line (photo without geotag)",
+        "imageCreditText": "The Gothic parish church of St. Sigmund, where the walk starts, a named point on the line (photo without geotag) by Bonnlander",
+        "imageCreator": "Bonnlander",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kirche_St._Sigmund_S%C3%BCdtirol_Mai_2017_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "kronplatz-attraverso-il-sentiero-panoramico-a-brunico",
       "approvedReviewId": "mapillary-kronplatz-attraverso-il-sentiero-panoramico-a-brunico-on-route",
       "approvedAt": "2026-10-28T18:00:00.000Z",
@@ -3977,6 +4096,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=386356622494850",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "kronplatz-erdpyramiden-platten",
+      "approvedReviewId": "commons-kronplatz-erdpyramiden-platten-on-route",
+      "approvedAt": "2026-12-03T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kronplatz-erdpyramiden-platten.jpg",
+        "heroImage": "images/trails/kronplatz-erdpyramiden-platten.jpg",
+        "imageAlt": "Pale clay pinnacles and ridges, some capped with dark boulders, rise from a steep slope below dark spruce and golden larch forest under a blue sky, with a wooden rail post in the foreground",
+        "imageCredit": "The earth pyramids of Platten from the path by the viewing balcony",
+        "imageCreditText": "The earth pyramids of Platten from the path by the viewing balcony by Benreis",
+        "imageCreator": "Benreis",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Erdpyramiden_bei_Oberwielenbach_(8).JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -4164,6 +4300,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Giochi_di_luci_(DC)_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "kronplatz-talbodenweg-gais",
+      "approvedReviewId": "commons-kronplatz-talbodenweg-gais-on-route",
+      "approvedAt": "2026-12-03T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kronplatz-talbodenweg-gais.jpg",
+        "heroImage": "images/trails/kronplatz-talbodenweg-gais.jpg",
+        "imageAlt": "A white castle with a tall square stone tower and a small chapel with a pointed bell tower, set in dense green spruce forest beside a stony stream bed",
+        "imageCredit": "Schloss Neuhaus above Gais, which the walk passes, seen from the air",
+        "imageCreditText": "Schloss Neuhaus above Gais, which the walk passes, seen from the air by Wolkenkratzer",
+        "imageCreator": "Wolkenkratzer",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Burg_Neuhaus_(Gais)_005_-_K.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -5200,6 +5353,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_di_Fumo._Sullo_sfondo_il_Car%C3%A8_Alto_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "malga-di-fondo-monte-macaion",
+      "approvedReviewId": "commons-malga-di-fondo-monte-macaion-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-17081735.jpg",
+        "heroImage": "images/trails/trentino-17081735.jpg",
+        "imageAlt": "A pale memorial stone with a small lantern stands on a grassy, rocky summit, with a wide hazy valley, a motorway and mountains far below",
+        "imageCredit": "A memorial stone at the top of Monte Macaion, above the Adige valley, on the walk",
+        "imageCreditText": "A memorial stone at the top of Monte Macaion, above the Adige valley, on the walk by Uwelino",
+        "imageCreator": "Uwelino",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Auf_dem_Gantkofel.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -8817,6 +8987,23 @@
       }
     },
     {
+      "id": "pontedilegno-case-di-viso-scursai",
+      "approvedReviewId": "commons-pontedilegno-case-di-viso-scursai-on-route",
+      "approvedAt": "2026-12-03T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pontedilegno-case-di-viso-scursai.jpg",
+        "heroImage": "images/trails/pontedilegno-case-di-viso-scursai.jpg",
+        "imageAlt": "A cluster of stone huts with grey roofs on a green pasture, a dirt road winding past them and spruce trees on the slope above",
+        "imageCredit": "The summer huts of Pirli in the Val di Viso, which the walk passes",
+        "imageCreditText": "The summer huts of Pirli in the Val di Viso, which the walk passes by Denis Faustinelli",
+        "imageCreator": "Denis Faustinelli",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pirli_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "prato-piazza",
       "approvedReviewId": "VFbeAfQdaIwz5AswUWlH",
       "approvedAt": "2026-09-05T14:54:28.997Z",
@@ -9238,6 +9425,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=5675647702475886",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "san-martin-vi-goma",
+      "approvedReviewId": "commons-san-martin-vi-goma-on-route",
+      "approvedAt": "2026-12-03T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/san-martin-vaciara-meadows.jpg",
+        "heroImage": "images/trails/san-martin-vaciara-meadows.jpg",
+        "imageAlt": "Wide green alpine meadows with a small wooden hut and a gravel path curving up the slope, larch and spruce trees on the left, and pale grey Dolomite walls under white clouds across the valley",
+        "imageCredit": "The Vaciara meadows below the Göma pass, looking across Val Badia to the Puez range",
+        "imageCreditText": "The Vaciara meadows below the Göma pass, looking across Val Badia to the Puez range by Wolfgang Moroder",
+        "imageCreator": "Wolfgang Moroder",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cr%C3%ABpes_de_Puez_vaciaria_Val_Badia_S%C3%BCdtirol.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -10632,6 +10836,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1122567858616106",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "trento-maranza-cima-marzola",
+      "approvedReviewId": "commons-trento-maranza-cima-marzola-on-route",
+      "approvedAt": "2026-12-03T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-2808587.jpg",
+        "heroImage": "images/trails/trentino-2808587.jpg",
+        "imageAlt": "A wooden sign reading Rifugio Maranza stands by a gravel track leading up to a stone and timber mountain hut with a long balcony, below a green wood",
+        "imageCredit": "The Rifugio Maranza and its sign at the start of the walk",
+        "imageCreditText": "The Rifugio Maranza and its sign at the start of the walk by Matteo Ianeselli",
+        "imageCreator": "Matteo Ianeselli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Trento-rifugio_Maranza.jpg",
         "imageSourceType": "licensed-source"
       }
     },

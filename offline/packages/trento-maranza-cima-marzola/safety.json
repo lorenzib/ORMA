@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trento-maranza-cima-marzola",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.2,
+    "ascentM": 666,
+    "highestPointM": 1713,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.028174,
+    "lng": 11.16508,
+    "label": "The car park at the Rifugio Maranza, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "OSM marks about 435 m each way of the climb and the ridge as a mountain path (T2): wear proper shoes and take the steep and rocky stretches slowly with your dog.",
+    "The open stretch on the climb is the hottest part of the walk: on warm days start early and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cima Marzola from the Rifugio Maranza": "Cima Marzola dal Rifugio Maranza",
+    "The car park at the Rifugio Maranza, the published start": "Il parcheggio del Rifugio Maranza, la partenza ufficiale",
+    "OSM marks about 435 m each way of the climb and the ridge as a mountain path (T2): wear proper shoes and take the steep and rocky stretches slowly with your dog.": "OSM classifica circa 435 m per senso della salita e della cresta come sentiero di montagna (T2): porta scarpe adatte e affronta con calma i tratti ripidi e rocciosi insieme al cane.",
+    "The open stretch on the climb is the hottest part of the walk: on warm days start early and carry water for your dog.": "Il tratto scoperto in salita è il più caldo del percorso: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

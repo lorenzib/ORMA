@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "malga-di-fondo-monte-macaion",
+  "distanceKm": 10.7,
+  "ascentM": 570,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1524
+    },
+    {
+      "km": 0.8,
+      "elev": 1504
+    },
+    {
+      "km": 1.6,
+      "elev": 1594
+    },
+    {
+      "km": 2.5,
+      "elev": 1639
+    },
+    {
+      "km": 3.3,
+      "elev": 1682
+    },
+    {
+      "km": 4.1,
+      "elev": 1773
+    },
+    {
+      "km": 4.9,
+      "elev": 1851
+    },
+    {
+      "km": 5.7,
+      "elev": 1792
+    },
+    {
+      "km": 6.5,
+      "elev": 1738
+    },
+    {
+      "km": 7.3,
+      "elev": 1630
+    },
+    {
+      "km": 8.2,
+      "elev": 1604
+    },
+    {
+      "km": 9,
+      "elev": 1560
+    },
+    {
+      "km": 9.8,
+      "elev": 1487
+    },
+    {
+      "km": 10.6,
+      "elev": 1507
+    },
+    {
+      "km": 10.7,
+      "elev": 1524
+    }
+  ]
+}

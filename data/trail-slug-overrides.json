@@ -3193,6 +3193,71 @@
       "name": "Sargans – Mels vineyard path",
       "slug": "sargans-mels-vineyard-path-and-back",
       "gloss": "a short themed path through the vineyards below Sargans castle, from the Splee chapel in Sargans to the vineyards of Mels-Heiligkreuz, with panels on the vines and the wine of the two villages, walked there and back"
+    },
+    "kronplatz-erdpyramiden-platten": {
+      "name": "Earth pyramids of Platten",
+      "slug": "earth-pyramids-platten-percha",
+      "gloss": "a short forest path from the P2 car park above Percha to the balcony that looks onto the earth pyramids of Platten, clay columns capped with boulders, and back the same way"
+    },
+    "kronplatz-talbodenweg-gais": {
+      "name": "Valley-floor path from Gais towards Mühlen",
+      "slug": "valley-floor-path-gais-uttenheim-and-back",
+      "gloss": "a valley walk from Gais past Neuhaus castle and through the village of Uttenheim on path 7, along the forest edge of the Tauferer valley towards Mühlen, and back the same way"
+    },
+    "pontedilegno-case-di-viso-scursai": {
+      "name": "Case di Viso and the Scursai loop from Pezzo",
+      "slug": "case-di-viso-scursai-loop-pezzo",
+      "gloss": "a loop from the village of Pezzo above Ponte di Legno up through the forest and the pastures of Caglianec to the huts of Pirli, the Laghetto di Viso and the summer hamlet of Case di Viso, and back down through the rhododendrons, in the Stelvio National Park"
+    },
+    "boniprati-malga-baite": {
+      "name": "Boniprati and Malga Baite loop",
+      "slug": "giro-del-belvedere-boniprati",
+      "gloss": "a short loop on the Boniprati plateau above the Valle del Chiese, along a quiet road and up an old mule track through beech and fir woods to the pastures of Malga Baite, near the First World War Forte Belvedere, and back down through the wood"
+    },
+    "malga-di-fondo-monte-macaion": {
+      "name": "Monte Macaion loop from Malga di Fondo",
+      "slug": "monte-macaion-malga-di-fondo",
+      "gloss": "a loop from Malga di Fondo above the Val di Non up forest roads and SAT path 500 to the Forcola di Gaido and the Croce del Macaion, high over the Adige valley, Bolzano and Merano, and down on SAT 513 past Baita Genzianella and Malga Manzara"
+    },
+    "erterle-malga-masi-fravort": {
+      "name": "Malga Masi and the Fravort ridge from the Rifugio Erterle",
+      "slug": "malga-masi-fravort-rifugio-erterle",
+      "gloss": "an old mule track from the Rifugio Erterle above Roncegno through the Cinquevalli mining area to the clearing of Malga Masi, up to the meadows of the Valico della Bassa and along SAT path 325 on the south ridge of Monte Fravort to La Fontanella, with views over the Valsugana to the Cima Dodici chain, and back the same way"
+    },
+    "bondone-viote-bocca-dei-vaioni": {
+      "name": "Bocca dei Vaioni from the Viote del Bondone",
+      "slug": "bocca-dei-vaioni-dalle-viote-del-bondone",
+      "gloss": "a short walk from Le Viote on Monte Bondone along waymark 607 across the meadows of the Torbiera delle Viote and up a mule track to the Bocca dei Vaioni, a viewpoint over the Brenta Dolomites, and back the same way"
+    },
+    "trento-maranza-cima-marzola": {
+      "name": "Cima Marzola from the Rifugio Maranza",
+      "slug": "cima-marzola-dal-rifugio-maranza",
+      "gloss": "a climb from the Rifugio Maranza above Trento on path 412 through the wood, past a Great War battery and restored First World War positions, to the Bivacco Bailoni and along the ridge from Cima Marzola Sud to La Marzola, and back the same way"
+    },
+    "bedollo-percorso-multisensoriale": {
+      "name": "Multisensory path from Centrale to the Lago delle Buse",
+      "slug": "percorso-multisensoriale-centrale-lago-delle-buse",
+      "gloss": "an easy, almost level walk from Centrale di Bedollo on the Altopiano di Piné along the lakes cycle path to Brusago, past the five art stops of a multisensory path, once round the Lago delle Buse and back the same way"
+    },
+    "kiens-st-sigmund-issinger-weiher": {
+      "name": "From St. Sigmund to the Issinger Weiher",
+      "slug": "st-sigmund-kiens-issinger-weiher-and-back",
+      "gloss": "a walk from the Gothic church of St. Sigmund over the meadows and farms of the Pustertal’s sunny side to Kiens, then up the shady Grünbach past the Bergila herb garden to the Issinger Weiher, a little bathing lake in the woods, and back the same way"
+    },
+    "kiens-hofern-rundweg": {
+      "name": "Circular walk at Hofern",
+      "slug": "hofern-circular-walk-kiens",
+      "gloss": "a loop on the sunny terrace of Hofern above Kiens, past the little church of St. Martin, a viewpoint above the Brandholzer farm and the columnar spruce near Mühlen, and back through meadows and woods"
+    },
+    "kiens-murmeltierweg-gruensee": {
+      "name": "Marmot trail to the Grünsee",
+      "slug": "marmot-trail-gruensee-hofern",
+      "gloss": "a family trail from the Gelenke car park above Hofern up the alpine pastures of the Pfunderer mountains, past the Moarhof Alm, to the little Grünsee at 2,257 m, with panels on the marmots that whistle around it, and back the same way"
+    },
+    "san-martin-vi-goma": {
+      "name": "From Vì to the Göma pass",
+      "slug": "vi-open-air-museum-goma-pass-and-back",
+      "gloss": "a summer walk from the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows, past an open-air exhibition by a local artist, to the Göma pass under the Sas de Pütia, and back the same way"
     }
   }
 }

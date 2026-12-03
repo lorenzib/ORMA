@@ -514,8 +514,20 @@ describe('the existing-site verification boundary',()=>{
     // from Idro to the Rocca d’Anfo on Lago d’Idro.
     // Then 763 and 761 with the Pastor Künzle trail at Wangs and the
     // Sargans – Mels vineyard path.
-    expect(catalogue).toHaveLength(763);
-    expect(currentSiteTrails(catalogue)).toHaveLength(761);
+    // Then 766 and 764 with the earth pyramids of Platten and the
+    // valley-floor path from Gais (Bruneck Kronplatz Tourismus), and the
+    // Case di Viso loop from Pezzo above Ponte di Legno (Consorzio
+    // Pontedilegno-Tonale).
+    // Then 769 and 767 with three Trentino walks: the Boniprati and Malga
+    // Baite loop, the Monte Macaion loop from Malga di Fondo and Malga Masi
+    // and the Fravort ridge from the Rifugio Erterle.
+    // Then 772 and 770 with three APT Trento walks: the Bocca dei Vaioni
+    // from the Viote, Cima Marzola from the Rifugio Maranza and the Bedollo
+    // multisensory path.
+    // Then 776 and 774 with Bruneck batch 2 (Tourismusverein Kiens and San
+    // Vigilio Dolomites).
+    expect(catalogue).toHaveLength(776);
+    expect(currentSiteTrails(catalogue)).toHaveLength(774);
   });
 
   test('requires the artwork the public trail page needs',()=>{

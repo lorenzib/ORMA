@@ -360,6 +360,11 @@
         "stelvio-zones-a-b"
       ]
     },
+    "pontedilegno-case-di-viso-scursai": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+        ]
+      },
     "tret-lago-di-tret-anello": {
       "dogRules": [
         "felixer-weiher-summer"
