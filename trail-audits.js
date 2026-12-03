@@ -86490,7 +86490,7 @@
     'fiemme-cascata-di-cavalese-salanzada': {
       // Hand audit: 3 December 2026, verified on arrival (APT Fiemme Cembra batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 15)).
       // APT Fiemme Cembra on Outdooractive: “Montagna Senza Limiti - Cascata di Cavalese: dove la natura si fa melodia”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
-      // A loop as the board draws it (9.9 km, 276 m up and down, 3:00 h, T1, Montagna Senza Limiti project for electric wheelchairs). Commune: Cavalese over the whole line (Nominatim, 13 of 13 points); Cavalese’s police regulation (Art. 46, 48) asks for a lead and a muzzle or other safety device in public places, the same source as the live Giro Cavalese – Castello walk. No park or reserve on OSM; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: 40 m of Via Chiesa (tertiary) at the start, 2.25 km unclassified lanes (the lane up to Malga Salanzada and back into Masi), 130 m residential, 100 m service: 25% lanes, no tertiary stretch of 300 m; the board says 49% asphalt because the return also follows 1.45 km of the Fiemme–Fassa cycle path. OSM sac_scale none; tracks and paths T1. Shade 74%. Photo: the Cascata di Cavalese, Commons (Panoramio), 21 m from the line.
+      // A loop as the board draws it (9.9 km, 276 m up and down, 3:00 h, T1, Montagna Senza Limiti project for electric wheelchairs). Commune: Cavalese over the whole line (Nominatim, 13 of 13 points); Cavalese’s police regulation (Art. 46, 48) asks for a lead and a muzzle or other safety device in public places, the same source as the live Giro Cavalese – Castello walk. No park or reserve on OSM; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: 40 m of Via Chiesa (tertiary) at the start, 2.25 km unclassified lanes (the lane up to Malga Salanzada and back into Masi), 130 m residential, 100 m service: 25% lanes, no tertiary stretch of 300 m; the board says 49% asphalt because the return also follows 1.45 km of the Fiemme–Fassa cycle path. OSM sac_scale none; tracks and paths T1. Shade 47% on OSM woods (full forest relations, clearings excluded); the board calls it almost entirely shaded. Photo: the Cascata di Cavalese, Commons (Panoramio), 21 m from the line.
       // The stored line follows the board’s own line, 99% and 99%.
       area: "Masi di Cavalese – Malga Salanzada – Cascata di Cavalese (Val di Fiemme)",
       distance: 9.9,
@@ -86534,29 +86534,29 @@
         ],
         date: '2026-12-03'
       },
-      shadeCoverage: 74,
+      shadeCoverage: 47,
       heatRisk: 'low',
       exposure: false,
       surfaceHazards: ["The way back follows the valley cycle path for about 1.5 km: keep your dog on a short lead and to the side for bikes","Cows graze around Malga Salanzada: keep your dog close near the herd and away from calves","Keep your dog back from the edge and out of the stream at the waterfall, where the rocks are wet and slippery"],
       terrainType: "Forest tracks, village lanes and a valley cycle path",
-      shadeDescription: "Almost all in the shade of pine, fir and larch woods, with a few open pastures and viewpoints; the cycle path on the valley floor is more open.",
+      shadeDescription: "The forest tracks run in the shade of pine, fir and larch woods; the lanes, the pastures of Malga Salanzada and the cycle path on the valley floor are open.",
       terrainDescription: "A loop on the sunny side of the Val di Fiemme above Cavalese, made for the Montagna Senza Limiti project and easy underfoot. Lanes and forest tracks climb gently through pine, fir and larch woods to the pastures of Malga Salanzada, where cows graze; benches at the viewpoints look across to the villages of the valley and to Corno Nero, Pala di Santa and Monte Cornòn. The track down the Val Moena ends at the Cascata di Cavalese, a 20-metre fall counted among the “seven wonders” of the Val di Fiemme, and the way back runs along the valley floor.",
       waterDescription: "The page lists the agritur at Malga Salanzada and two places to eat near the valley floor (Birrificio di Fiemme, Piccolo Bar); no fountain is given. Bring water and a bowl for your dog.",
       dogNotes: "Cavalese requires a lead and a muzzle or other safety device for dogs in public places. Cows graze around Malga Salanzada, and the way back shares the valley cycle path with bikes.",
-      tips: "Park at the football pitch in Masi di Cavalese: 9.9 km round, about 3 hours. Mostly shaded, so it suits warm days; the agritur at Malga Salanzada is about a quarter of the way.",
+      tips: "Park at the football pitch in Masi di Cavalese: 9.9 km round, about 3 hours. The forest stretches are shaded, the valley floor is not, so start early on hot days; the agritur at Malga Salanzada is about a quarter of the way.",
       sourceLinks: [
         { label: "APT Fiemme Cembra, Montagna Senza Limiti - Cascata di Cavalese: dove la natura si fa melodia (Outdooractive)", url: "https://www.outdooractive.com/it/r/809189793" },
         { label: "Comune di Cavalese, Regolamento di Polizia Urbana (articles 46 and 48)", url: "https://www.comune.cavalese.tn.it/content/download/1000/21954/2/Regolamento%2Bdi%2BPolizia%2BUrbana.pdf" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.28362, lng: 11.480934, label: "The football pitch car park at Masi di Cavalese, the published start" },
-      desc: "A loop from Masi di Cavalese through the woods to Malga Salanzada and down the Val Moena to the Cascata di Cavalese, a 20-metre waterfall, then back along the valley floor. 9.9 km, about 3 hours, mostly in the shade."
+      desc: "A loop from Masi di Cavalese through the woods to Malga Salanzada and down the Val Moena to the Cascata di Cavalese, a 20-metre waterfall, then back along the valley floor. 9.9 km, about 3 hours, much of it in the woods."
     },
     'cembra-piramidi-di-segonzano-terrazzo': {
       // Hand audit: 3 December 2026, verified on arrival (APT Fiemme Cembra batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 15)).
       // APT Fiemme Cembra on Outdooractive: “Un terrazzo panoramico sulle Piramidi di terra”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
-      // There and back the same way: the board’s line goes from the Chiosco alle Piramidi up to the terrace over the second group and back, and its 1.7 km already includes the return (163 m up, 163 m down; no doubling). Commune: Segonzano; no commune police or animal regulation found online, so no dog line (the page tags the walk dog-friendly). No park, reserve or OSM protected area on the line; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: none (path 1.44 km, track 70 m, steps 90 m below the terrace). OSM sac_scale none, board T1. Shade 100% on OSM woods (full forest relations fetched; the lane’s tiles had cut them). The site has a ticket office: a small entry fee in the warm months (free with the Trentino Guest Card), free in the cold months, per Visit Trentino. Photo: one of the earth pyramids with its porphyry cap, Commons (Panoramio), 18 m from the line.
+      // There and back the same way: the board’s line goes from the Chiosco alle Piramidi up to the terrace over the second group and back, and its 1.7 km already includes the return (163 m up, 163 m down; no doubling). Commune: Segonzano; no commune police or animal regulation found online, so no dog line (the page tags the walk dog-friendly). No park, reserve or OSM protected area on the line; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: none (path 1.44 km, track 70 m, steps 90 m below the terrace). OSM sac_scale none, board T1. Shade 88% on OSM woods (full forest relations, clearings excluded). The site has a ticket office: a small entry fee in the warm months (free with the Trentino Guest Card), free in the cold months, per Visit Trentino. Photo: one of the earth pyramids with its porphyry cap, Commons (Panoramio), 18 m from the line.
       // The stored line follows the board’s own line, 100% each way.
       area: "Piramidi di Segonzano (Val di Cembra)",
       distance: 1.7,
@@ -86600,7 +86600,7 @@
         ],
         date: '2026-12-03'
       },
-      shadeCoverage: 100,
+      shadeCoverage: 88,
       heatRisk: 'low',
       exposure: false,
       surfaceHazards: ["The path is steep in places and ends in a short flight of steps: take it slowly with a dog that struggles on steps","Keep your dog on the path: the earth pyramids are fragile and crumble easily"],

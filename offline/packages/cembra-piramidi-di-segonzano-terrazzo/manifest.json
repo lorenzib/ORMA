@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cembra-piramidi-di-segonzano-terrazzo",
   "name": "Up to the viewing terrace over the Piramidi di Segonzano",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T11:44:49.937Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T14:12:30.917Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 193955,
+  "packageBytes": 193954,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.17656,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Up to the viewing terrace over the Piramidi di Segonzano safety information",
       "url": "safety.json",
-      "bytes": 2127,
-      "sha256": "abae32366e1bc6988bfe815040a99addcb7be4835d40b0597e12e7052538f974"
+      "bytes": 2126,
+      "sha256": "07d0169cfa0b13708b7cbd1fe36cc74972cdbf81ae8f23938583e11fd45f5ec5"
     }
   ]
 }

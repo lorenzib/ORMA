@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:44:54.503Z",
+  "generatedAt": "2026-12-03T14:12:32.564Z",
   "regions": {
     "dolomites": {
       "trailCount": 418,
-      "trails": "data/regions/dolomites-trails.js?v=4b8bd20f9fd3",
+      "trails": "data/regions/dolomites-trails.js?v=b419d4ca1026",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -421,8 +421,8 @@
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
         "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
-        "fiemme-cascata-di-cavalese-salanzada": "data/trail-details/fiemme-cascata-di-cavalese-salanzada.js?v=d81ac41944c3",
-        "cembra-piramidi-di-segonzano-terrazzo": "data/trail-details/cembra-piramidi-di-segonzano-terrazzo.js?v=183c55efdd0d",
+        "fiemme-cascata-di-cavalese-salanzada": "data/trail-details/fiemme-cascata-di-cavalese-salanzada.js?v=8465aedc214b",
+        "cembra-piramidi-di-segonzano-terrazzo": "data/trail-details/cembra-piramidi-di-segonzano-terrazzo.js?v=3ced3b057d6f",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",

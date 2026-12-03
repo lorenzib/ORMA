@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "fiemme-cascata-di-cavalese-salanzada",
   "name": "From Masi di Cavalese to the Cascata di Cavalese by Malga Salanzada",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T11:06:01.894Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T14:12:30.276Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 817866,
@@ -233,7 +233,7 @@
       "label": "From Masi di Cavalese to the Cascata di Cavalese by Malga Salanzada safety information",
       "url": "safety.json",
       "bytes": 3197,
-      "sha256": "1cd3074ccc163db36e3be535c5156d682b741f7b5bd9b8b0d5c9b27894d82149"
+      "sha256": "460a57cbee1a9990113b86e00bace35d8acd57628e9fdbe6f12f99fbed3ea21c"
     }
   ]
 }
