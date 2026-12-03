@@ -278,11 +278,11 @@
     ['Double','account.coat.double'], ['Curly','account.coat.curly'], ['Hairless','account.coat.hairless'],
   ];
   const SENS = [
-    { id:'heat', icon:'☀️', labelKey:'account.sensitivity.heat', label:'Heat-sensitive', subKey:'account.sensitivity.heatSub', sub:'Struggles in warm weather' },
-    { id:'paws', icon:'🐾', labelKey:'account.sensitivity.paws', label:'Sensitive paws', subKey:'account.sensitivity.pawsSub', sub:'Avoid rocky or hot ground' },
-    { id:'reactive', icon:'🦴', labelKey:'account.sensitivity.reactive', label:'Reactive to dogs', subKey:'account.sensitivity.reactiveSub', sub:'Prefers quieter trails' },
-    { id:'joints', icon:'🦳', labelKey:'account.sensitivity.joints', label:'Senior / joints', subKey:'account.sensitivity.jointsSub', sub:'Gentler climbs and distance' },
-    { id:'water', icon:'💧', labelKey:'account.sensitivity.water', label:'Loves water', subKey:'account.sensitivity.waterSub', sub:'Prioritize lakes & streams' },
+    { id:'heat', icon:'heat', labelKey:'account.sensitivity.heat', label:'Heat-sensitive', subKey:'account.sensitivity.heatSub', sub:'Struggles in warm weather' },
+    { id:'paws', icon:'paws', labelKey:'account.sensitivity.paws', label:'Sensitive paws', subKey:'account.sensitivity.pawsSub', sub:'Avoid rocky or hot ground' },
+    { id:'reactive', icon:'lead', labelKey:'account.sensitivity.reactive', label:'Reactive to dogs', subKey:'account.sensitivity.reactiveSub', sub:'Prefers quieter trails' },
+    { id:'joints', icon:'first-aid', labelKey:'account.sensitivity.joints', label:'Senior / joints', subKey:'account.sensitivity.jointsSub', sub:'Gentler climbs and distance' },
+    { id:'water', icon:'water', labelKey:'account.sensitivity.water', label:'Loves water', subKey:'account.sensitivity.waterSub', sub:'Prioritize lakes & streams' },
   ];
 
   function renderOptions(){
@@ -323,7 +323,7 @@
       b.className = 'sensbtn' + (on ? ' on' : '');
       b.setAttribute('aria-pressed', String(on));
       b.innerHTML = '<span class="ico"></span><div style="flex:1;"><div style="font-size:13px;font-weight:800;color:var(--ink);" class="t"></div><div style="font-size:11px;color:#8A9689;margin-top:1px;" class="s"></div></div><span class="chk"></span>';
-      b.querySelector('.ico').textContent = o.icon;
+      b.querySelector('.ico').innerHTML = window.ORMAIcons ? window.ORMAIcons.print(o.icon) : '';
       b.querySelector('.t').textContent = tKey(o.labelKey, o.label);
       b.querySelector('.s').textContent = tKey(o.subKey, o.sub);
       b.querySelector('.chk').textContent = on ? '✓' : '';
