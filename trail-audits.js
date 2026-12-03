@@ -14282,6 +14282,8 @@
       ]
     },
     'osm-12182936': {
+      // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the line is in disconnected pieces, and the register loop runs 360 m along the SS508 with no pavement.' },
       // Correction, 23 October 2026; verified seal withdrawn 24 October 2026 because no authority publishes this walk's climb
       // and walking time (owner's rule: hold until an official figure is found). The research below still stands.
       // Hand audit 23 October 2026: line rebuilt on OSM ways along the province trail register's line for route 24 'Schörgaurunde'
@@ -66337,6 +66339,31 @@
       // Withdrawn 5 November 2026 on the owner’s decision (Dolomites launch focus).
       ormaVerified: false,
       withdrawal: { reason: 'no-official-figures', at: '2026-11-05', note: 'No authority publishes a distance, climb or time for this viewpoint walk; the usual approach rides the Col de Varda chairlift, and the path beyond is rated EEA (equipped).' }
+    },
+    'osm-7548489': {
+      // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
+      ormaVerified: false,
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the route was rejected and there is no photograph of the walk; a photo is the only thing missing.' }
+    },
+    'osm-13337921': {
+      // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
+      ormaVerified: false,
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the official loop (Vallée d\u2019Aulps tourist office: 12.0 km, 744 m, 6 h 30 from the Graydon car park) matches the record, but there is no photograph of the walk; a photo is the only thing missing.' }
+    },
+    'osm-14058632': {
+      // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
+      ormaVerified: false,
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the line does not close into a loop, does not match the official distance, and no official page describes the walk.' }
+    },
+    'osm-14381788': {
+      // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
+      ormaVerified: false,
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the line does not close into a loop and does not match the official distance; the official route starts at the top of the Vinouve chairlift.' }
+    },
+    'osm-12165590': {
+      // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
+      ormaVerified: false,
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: there is no photograph of the walk; a photo is the only thing missing.' }
     },
     'primiero-laghi-di-colbricon': {
       // Hand audit: 5 November 2026, verified on arrival (new-trail Dolomites batch 3).
