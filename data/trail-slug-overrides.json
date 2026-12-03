@@ -2998,6 +2998,21 @@
       "name": "Hills of the Bois de Finges",
       "slug": "bois-de-finges-hills-loop-sierre",
       "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
+    "antholz-mittertaler-hoehenweg-loop": {
+      "name": "The Antholz Mittertal high walk loop",
+      "slug": "anterselva-di-mezzo-alta-via-malga-berger",
+      "gloss": "a loop above Anterselva di Mezzo on path 12: up past the Egger farms and the Klammbach waterfall to the Malga Berger, then along the Mittertaler Höhenweg through quiet woods with views over the Antholz valley, and back down the forest road below the Kumpflalm"
+    },
+    "antholz-vogelgrand-passo-stalle": {
+      "name": "The Vogelgrand from Passo Stalle",
+      "slug": "passo-stalle-vogelgrand",
+      "gloss": "a short summit walk from Passo Stalle, on the border between South Tyrol and East Tyrol: path 7 towards the Rotwand, then path 7a over a small bridge and steadily up grassy slopes to the Vogelgrand (2,277 m), with views of the Vedrette di Ries peaks, the Obersee and the Defereggen mountains, and back the same way"
+    },
+    "fiemme-malga-fraul-belvedere-anterivo": {
+      "name": "Malga Fraul and the viewpoint over Anterivo",
+      "slug": "malga-fraul-belvedere-anterivo",
+      "gloss": "an easy forest road from the Anterivo road above San Lugano, through spruce and bright larch woods past the monumental “Larice di confine” to the pastures of Malga Fraul, then ten minutes on to the viewpoint over the village of Anterivo, and back the same way"
     }
   }
 }

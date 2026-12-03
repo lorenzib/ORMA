@@ -445,6 +445,40 @@
       }
     },
     {
+      "id": "antholz-mittertaler-hoehenweg-loop",
+      "approvedReviewId": "commons-antholz-mittertaler-hoehenweg-loop-on-route",
+      "approvedAt": "2026-12-03T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/antholz-810055033.jpg",
+        "heroImage": "images/trails/antholz-810055033.jpg",
+        "imageAlt": "A flowering green meadow slopes down to farmhouses among trees, with a wide valley of fields and wooded slopes behind and rocky peaks under heavy clouds",
+        "imageCredit": "The Antholz valley from the meadows above Anterselva di Mezzo, at the start of the loop",
+        "imageCreditText": "The Antholz valley from the meadows above Anterselva di Mezzo, at the start of the loop by Gianni Bassini",
+        "imageCreator": "Gianni Bassini",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:39030_Rasen-Antholz,_Province_of_Bolzano_-_South_Tyrol,_Italy_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "antholz-vogelgrand-passo-stalle",
+      "approvedReviewId": "commons-antholz-vogelgrand-passo-stalle-on-route",
+      "approvedAt": "2026-12-03T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/antholz-810055739.jpg",
+        "heroImage": "images/trails/antholz-810055739.jpg",
+        "imageAlt": "A narrow mountain road curves past a brown pass sign and a blue border sign on a grassy saddle, with a turquoise lake far below in a wooded valley and snow-streaked rocky peaks behind",
+        "imageCredit": "Passo Stalle, where the walk starts, with the Lago di Anterselva below and the Vedrette di Ries peaks behind",
+        "imageCreditText": "Passo Stalle, where the walk starts, with the Lago di Anterselva below and the Vedrette di Ries peaks behind by Jürgen Schneider",
+        "imageCreator": "Jürgen Schneider",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Staller_Sattel_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "aosta-champoluc-cascata-mascognaz",
       "approvedReviewId": "commons-aosta-champoluc-cascata-mascognaz-on-route",
       "approvedAt": "2026-10-27T22:00:00.000Z",
@@ -2430,6 +2464,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Traditional_Südtirol_house_in_Anterivo.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fiemme-malga-fraul-belvedere-anterivo",
+      "approvedReviewId": "commons-fiemme-malga-fraul-belvedere-anterivo-on-route",
+      "approvedAt": "2026-12-03T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-14518130.jpg",
+        "heroImage": "images/trails/trentino-14518130.jpg",
+        "imageAlt": "A white gravel forest road curves across a flowering meadow towards a wood of tall larches and spruces under a blue sky with white clouds",
+        "imageCredit": "The forest road through the larch meadows on the way to Malga Fraul",
+        "imageCreditText": "The forest road through the larch meadows on the way to Malga Fraul by Mario Penner",
+        "imageCreator": "Mario Penner",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Verso_Anterivo_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },

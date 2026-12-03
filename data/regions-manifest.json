@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T01:50:07.378Z",
+  "generatedAt": "2026-12-03T16:49:54.957Z",
   "regions": {
     "dolomites": {
-      "trailCount": 416,
-      "trails": "data/regions/dolomites-trails.js?v=4d96de578d13",
+      "trailCount": 418,
+      "trails": "data/regions/dolomites-trails.js?v=baa9cd236589",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -421,6 +421,8 @@
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
         "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
+        "antholz-mittertaler-hoehenweg-loop": "data/trail-details/antholz-mittertaler-hoehenweg-loop.js?v=0f4e6ad6020e",
+        "fiemme-malga-fraul-belvedere-anterivo": "data/trail-details/fiemme-malga-fraul-belvedere-anterivo.js?v=3a4e155442a2",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -737,8 +739,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 30,
-      "trails": "data/regions/tyrol-trails.js?v=36cf1719900d",
+      "trailCount": 31,
+      "trails": "data/regions/tyrol-trails.js?v=b283f67e6980",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=0bbd094e44f4",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -769,7 +771,8 @@
         "alpbachtal-berglsteiner-see": "data/trail-details/alpbachtal-berglsteiner-see.js?v=eb80f8679f26",
         "alpbachtal-reintalersee-kramsach": "data/trail-details/alpbachtal-reintalersee-kramsach.js?v=4f8bbb0e4b98",
         "seefeld-rundwanderung-um-den-weidachsee": "data/trail-details/seefeld-rundwanderung-um-den-weidachsee.js?v=1c0abfe94c4f",
-        "seefeld-rundwanderung-gleirschhoehe": "data/trail-details/seefeld-rundwanderung-gleirschhoehe.js?v=9e47218a05d4"
+        "seefeld-rundwanderung-gleirschhoehe": "data/trail-details/seefeld-rundwanderung-gleirschhoehe.js?v=9e47218a05d4",
+        "antholz-vogelgrand-passo-stalle": "data/trail-details/antholz-vogelgrand-passo-stalle.js?v=1aaa4648d343"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1254,6 +1257,8 @@
     "pregasina-punta-larici": "dolomites",
     "malga-bissina-val-di-fumo": "dolomites",
     "mezzolombardo-giro-dei-ponti": "dolomites",
+    "antholz-mittertaler-hoehenweg-loop": "dolomites",
+    "fiemme-malga-fraul-belvedere-anterivo": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1513,6 +1518,7 @@
     "alpbachtal-reintalersee-kramsach": "tyrol",
     "seefeld-rundwanderung-um-den-weidachsee": "tyrol",
     "seefeld-rundwanderung-gleirschhoehe": "tyrol",
+    "antholz-vogelgrand-passo-stalle": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2290,6 +2296,9 @@
     "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
     "thun-sigriswil-panoramabruecke-gumischlucht": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
     "pfyn-finges-huegelweg": "bois-de-finges-hills-loop-sierre",
+    "antholz-mittertaler-hoehenweg-loop": "anterselva-di-mezzo-alta-via-malga-berger",
+    "antholz-vogelgrand-passo-stalle": "passo-stalle-vogelgrand",
+    "fiemme-malga-fraul-belvedere-anterivo": "malga-fraul-belvedere-anterivo",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3017,6 +3026,9 @@
     "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
     "sigriswil-suspension-bridge-and-gummi-gorge-loop": "thun-sigriswil-panoramabruecke-gumischlucht",
     "bois-de-finges-hills-loop-sierre": "pfyn-finges-huegelweg",
+    "anterselva-di-mezzo-alta-via-malga-berger": "antholz-mittertaler-hoehenweg-loop",
+    "passo-stalle-vogelgrand": "antholz-vogelgrand-passo-stalle",
+    "malga-fraul-belvedere-anterivo": "fiemme-malga-fraul-belvedere-anterivo",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

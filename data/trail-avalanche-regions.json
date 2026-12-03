@@ -154,6 +154,18 @@
       ],
       "highPoint": 182
     },
+    "antholz-mittertaler-hoehenweg-loop": {
+      "regions": [
+        "IT-32-BZ-12"
+      ],
+      "highPoint": 1863
+    },
+    "antholz-vogelgrand-passo-stalle": {
+      "regions": [
+        "IT-32-BZ-13"
+      ],
+      "highPoint": 2257
+    },
     "aosta-champoluc-cascata-mascognaz": {
       "regions": [
         "IT-23-AO-07"
@@ -762,6 +774,13 @@
         "IT-32-TN-15"
       ],
       "highPoint": 1249
+    },
+    "fiemme-malga-fraul-belvedere-anterivo": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-TN-09"
+      ],
+      "highPoint": 1345
     },
     "fiemme-masi-comunicanti": {
       "regions": [

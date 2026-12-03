@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-malga-fraul-belvedere-anterivo",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 160,
+    "highestPointM": 1345,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.292598,
+    "lng": 11.393136,
+    "label": "The parking place on the Anterivo road, after the hairpin just before the Solaiolo turn-off, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "More than half the walk is inside the Monte Corno (Trudner Horn) nature park: dogs may not roam free there, so keep your dog on a lead.",
+    "Cattle may graze the pastures around Malga Fraul in summer: keep your dog close near the herds and away from calves.",
+    "The viewpoint stands on a spur above the valley: keep your dog on the lead near the edge.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Fraul and the viewpoint over Anterivo": "Malga Fraul e il belvedere su Anterivo",
+    "The parking place on the Anterivo road, after the hairpin just before the Solaiolo turn-off, the published start": "Il parcheggio sulla strada per Anterivo, dopo il tornante appena prima del bivio per Solaiolo, la partenza indicata",
+    "More than half the walk is inside the Monte Corno (Trudner Horn) nature park: dogs may not roam free there, so keep your dog on a lead.": "Più di metà del percorso è nel Parco naturale Monte Corno: lì i cani non possono vagare liberamente, quindi tieni il cane al guinzaglio.",
+    "Cattle may graze the pastures around Malga Fraul in summer: keep your dog close near the herds and away from calves.": "D’estate attorno a Malga Fraul possono pascolare i bovini: tieni il cane vicino a te accanto alle mandrie e lontano dai vitelli.",
+    "The viewpoint stands on a spur above the valley: keep your dog on the lead near the edge.": "Il belvedere è su un promontorio sopra la valle: tieni il cane al guinzaglio vicino al bordo."
+  }
+}

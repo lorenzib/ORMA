@@ -5505,6 +5505,30 @@
       "quote": "Distanza 3,6 km · Durata 1:30 h · Salita 106 m · Discesa 106 m · Facile · “Sentiero circolare - Tra dolci colline nella riserva naturale”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "antholz-mittertaler-hoehenweg-loop": {
+      "url": "https://www.outdooractive.com/it/r/810055033",
+      "publisher": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva (on Outdooractive)",
+      "name": "Escursione panoramica ad anello sul sentiero Alta Via di Anterselva di Mezzo",
+      "quote": "Media · Distanza 6,7 km · Durata 2:50 h · Salita 567 m · Discesa 567 m · Punto più alto 1.824 m · Punto più basso 1.257 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T17:00:00.000Z"
+    },
+    "antholz-vogelgrand-passo-stalle": {
+      "url": "https://www.outdooractive.com/it/r/810055739",
+      "publisher": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva (on Outdooractive)",
+      "name": "Vogelgrand 2.277m",
+      "quote": "Media · Distanza 1,7 km · Durata 0:50 h · Salita 224 m · Discesa 1 m · Punto più alto 2.275 m · Punto più basso 2.051 m · “La discesa avviene lungo lo stesso percorso fino al punto di partenza al Passo Stalle”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T17:00:00.000Z"
+    },
+    "fiemme-malga-fraul-belvedere-anterivo": {
+      "url": "https://www.outdooractive.com/it/r/14518130",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Alla ricerca di solitudine a Malga Fraul",
+      "quote": "Facile · Distanza 5,5 km · Durata 2:00 h · Salita 160 m · Discesa 170 m · Punto più alto Belvedere, 1.344 m · Punto più basso 1.204 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T17:00:00.000Z"
     }
   }
 }

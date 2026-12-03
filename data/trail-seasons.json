@@ -431,6 +431,37 @@
         }
       }
     },
+    "antholz-mittertaler-hoehenweg-loop": {
+      "highPoint": 1863,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1863
+      }
+    },
+    "antholz-vogelgrand-passo-stalle": {
+      "highPoint": 2257,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2257
+      }
+    },
     "aosta-champoluc-cascata-mascognaz": {
       "highPoint": 1814,
       "snow": {
@@ -2346,6 +2377,18 @@
           "url": "https://www.outdooractive.com/it/r/18830621",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "fiemme-malga-fraul-belvedere-anterivo": {
+      "highPoint": 1345,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1345
       }
     },
     "fiemme-masi-comunicanti": {

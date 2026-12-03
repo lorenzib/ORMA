@@ -86486,6 +86486,207 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'antholz-mittertaler-hoehenweg-loop': {
+      // Hand audit: 3 December 2026, verified on arrival (Tourismusgenossenschaft Antholzertal batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 26)).
+      // the Antholzertal tourism association on Outdooractive: “Escursione panoramica ad anello sul sentiero Alta Via di Anterselva di Mezzo”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it (6.7 km, 567 m up and down, 2:50 h, Media); drawn 6.70 km. The line is a lollipop: the first 0.6 km from the festival square to the Egger farms is walked again on the way back, as the board’s own line and directions go (walkedTwice rule). The same board’s “Escursione alla Malga Berger” (810054462) lies wholly on this line and is not built as its own walk. Commune: Rasen-Antholz / Rasun-Anterselva (Anterselva di Mezzo); no commune police or animal regulation with a dog rule found online. Park: 62% of the line is inside the Naturpark Rieserferner-Ahrn / Parco naturale Vedrette di Ries-Aurina; the Provincia autonoma di Bolzano’s nature-park rules (“Regole di comportamento”, rule 8, decree of the provincial president 19 of 8 July 2013) say dogs may come in only under close control and may not roam free, and recommend a lead: dog line. Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: 1.25 km of the Sunnseitnweg hamlet lane (unclassified, 19%), no tertiary-or-bigger road; forest tracks 2.55 km, paths 2.9 km. OSM sac_scale: about 1 km mountain_hiking (T2) on the Mittertaler Höhenweg: caution line. Shade 71% on OSM woods (full forest relations, clearings excluded). Top 1,824 m: not a winter walk. Photo: the view up the Antholz valley from the meadows by the Sunnseitnweg, Commons (Panoramio), 8 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Anterselva di Mezzo – Malga Berger – Mittertaler Höhenweg",
+      distance: 6.7,
+      elevation: 567,
+      hours: '2.83',
+      routeShape: 'loop',
+      routeShapeNote: "A loop with a short shared start and finish, as the Antholzertal tourism association draws it: up by the Malga Berger, along the high walk and back down the forest road (6.7 km, 2:50 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the Val Pusteria road turn into the Antholz valley and drive to Anterselva di Mezzo (Antholz Mittertal); park at the festival square. Bus 431 from Valdaora-Anterselva station stops at “Anterselva di Mezzo”.",
+        "sequence": "From the festival square walk up to the Egger farms (Eggerhöfe). Follow path 12 on the forest road past the Klammbach waterfall and up to the Malga Berger. Above the malga the Mittertaler Höhenweg branches off to the left: keep on waymark 12 through quiet woods and open stretches with views over the valley. Below the Kumpflalm the path meets the forest road again. Follow the forest road down to the Egger farms and back to the festival square.",
+        "switches": "The lane from the festival square up to the Egger farms; path 12 (forest road) past the Klammbach waterfall to the Malga Berger; left above the malga on the Mittertaler Höhenweg (12); the forest road from below the Kumpflalm down to the Egger farms; the same lane back to the start.",
+        "sources": [
+          {
+            "label": "Tourismusgenossenschaft Antholzertal, Escursione panoramica ad anello sul sentiero Alta Via di Anterselva di Mezzo (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/810055033",
+            "authority": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Antholz valley from the meadows above Anterselva di Mezzo, at the start of the loop (Gianni Bassini on Wikimedia Commons, CC BY-SA 3.0), 17 August 2014, 8 m from the line.",
+        route: "Official loop of 6.7 km from The festival square (Festplatz) in Anterselva di Mezzo, as the Antholzertal tourism association on Outdooractive publishes it; the stored line is drawn on 22 OSM ways along the published line, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the festival square in Anterselva di Mezzo up to the Egger farms, path 12 past the Klammbach waterfall to the Malga Berger, left on the Mittertaler Höhenweg (12), and back down the forest road to the Egger farms and the start.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.6, km 1.6, km 3.6 (OSM nodes 13063092858, 12122848719, 13089144191, 8999239014).",
+        elevation: "Official: 6.7 km loop, 567 m up and down, 2:50 h, Media, between 1,257 m and 1,824 m (Tourismusgenossenschaft Antholzertal on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusgenossenschaft Antholzertal, “Escursione panoramica ad anello sul sentiero Alta Via di Anterselva di Mezzo” (Outdooractive tour 810055033, with figures, directions and line)",
+          "Provincia autonoma di Bolzano – Alto Adige, Parchi naturali, “Regole di comportamento”, rule 8 “Cani al guinzaglio” (decree of the provincial president 19 of 8 July 2013): dogs only under close control, not roaming free; a lead is recommended",
+          "Gemeinde Rasen-Antholz / Comune di Rasun-Anterselva: no police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 71,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the loop is inside the Vedrette di Ries-Aurina (Rieserferner-Ahrn) nature park: dogs may not roam free there, so keep your dog on a lead","About 1 km of the Mittertaler Höhenweg is a mountain path (graded T2), narrow in places: wear proper shoes and keep your dog close","Cattle graze around the Malga Berger and the Kumpflalm in summer: keep your dog on a short lead near the herds and away from calves","The first and last stretch follows the hamlet lane to the Egger farms, open to local traffic: keep your dog on a short lead there"],
+      terrainType: "Forest roads and woodland mountain paths",
+      shadeDescription: "Mostly shaded: spruce and larch woods, with open pastures at the malghe and meadows at the start.",
+      terrainDescription: "A varied loop above Anterselva di Mezzo with waterfalls, malghe and woodland paths. The way climbs from the Egger farms past the Klammbach waterfall to the Malga Berger, in a sunny spot above the valley. Above the malga the high walk crosses quiet woods and mountain slopes with views over the Antholz valley, before the forest road leads back down. The climb is steady: for walkers and dogs in good shape.",
+      waterDescription: "The Malga Berger serves food and drink in season, and there is a restaurant and a shop at the Egger farms; streams cross the path at the waterfalls. Bring water and a bowl for your dog for the high walk.",
+      dogNotes: "In the Vedrette di Ries-Aurina (Rieserferner-Ahrn) nature park dogs may not roam free and must stay under close control; the province recommends a lead.",
+      tips: "Park at the festival square in Anterselva di Mezzo: 6.7 km round with 567 m of climb, just under three hours. Leave time for the short detours to the Egger waterfall (about 15 minutes up) and the Kumpflalm (about 10 minutes). From late spring to autumn.",
+      sourceLinks: [
+        { label: "Tourismusgenossenschaft Antholzertal, Escursione panoramica ad anello sul sentiero Alta Via di Anterselva di Mezzo (Outdooractive)", url: "https://www.outdooractive.com/it/r/810055033" },
+        { label: "Provincia autonoma di Bolzano, Parchi naturali: Regole di comportamento", url: "https://parchi-naturali.provincia.bz.it/it/regole-di-comportamento" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.6, note: "The lane from the festival square up to the Egger farms on the way out, as the board’s own line goes." },
+        { from: 6.08, to: 6.7, note: "The same lane from the Egger farms back to the festival square (“si ritorna poi ai masi Egger e successivamente al punto di partenza”)." }
+      ],
+      startPoint: { lat: 46.862652, lng: 12.103187, label: "The festival square (Festplatz) in Anterselva di Mezzo, the published start" },
+      desc: "A woodland loop above Anterselva di Mezzo: past the Klammbach waterfall to the Malga Berger, along the Mittertaler Höhenweg with views over the Antholz valley, and back by the forest road, mostly in the nature park with dogs on a lead. 6.7 km, about 2 h 50."
+    },
+    'antholz-vogelgrand-passo-stalle': {
+      // Hand audit: 3 December 2026, verified on arrival (Tourismusgenossenschaft Antholzertal batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 26)).
+      // the Antholzertal tourism association on Outdooractive: “Vogelgrand 2.277m”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line (owner rule: one-way walks as same-path there-and-back; the page says the descent is by the same route): 3.4 km (drawn 3.32 km), 225 m up and down (224 + 1), about 1 h 40 measured by ORMA (DIN 33466). Commune: Rasen-Antholz / Rasun-Anterselva over the whole line (Nominatim, 3 of 3 points; the line stays on the Italian side of the border); no commune police or animal regulation with a dog rule found online. Park: the line is outside the Naturpark Rieserferner-Ahrn (0 of 187 line points inside OSM relation 14698221) and no protected area on OSM covers the summit; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: none walked; the SP44 pass road is within 6 m for about 20 m at the start. OSM sac_scale: mountain_hiking (T2) nearly throughout, grass surface: caution line. Shade 0%: open alpine slopes above the tree line. Access: the pass road from the Lago di Anterselva is one-way alternating by traffic light (from South Tyrol up at :30–:45 each hour, down from the pass at :00–:15, as the page says); a summer shuttle runs from the lake. Top 2,277 m: summer walk. Photo: Passo Stalle with its pass sign and the Lago di Anterselva below, Commons (Panoramio), 15 m from the line at the start.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo Stalle (Staller Sattel) – Vogelgrand",
+      distance: 3.4,
+      elevation: 225,
+      hours: '1.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the Antholzertal tourism association publishes the climb one way to the summit (1.7 km, 224 m up) and says the descent is by the same route; ORMA draws the same line back to Passo Stalle.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the Val Pusteria road near Valdaora turn into the Antholz valley and drive to the Lago di Anterselva. Behind the lake the pass road climbs to Passo Stalle (2,052 m): it is one-way alternating by traffic light, uphill from South Tyrol at :30 to :45 each hour and back down at :00 to :15. Park at the pass (few places) or on the right of the road facing the Obersee. In summer a shuttle runs from the Lago di Anterselva (bus 431 to the lake).",
+        "sequence": "From Passo Stalle follow the signed path 7 towards the Rotwand to a fork at a small bridge. Take path 7a, which turns right over the bridge and climbs steadily up the grassy slopes to the summit of the Vogelgrand. Go back down the same way to the pass.",
+        "switches": "Path 7 from Passo Stalle towards the Rotwand; path 7a right over the small bridge up to the Vogelgrand; back the same way.",
+        "sources": [
+          {
+            "label": "Tourismusgenossenschaft Antholzertal, Vogelgrand 2.277m (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/810055739",
+            "authority": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Passo Stalle, where the walk starts, with the Lago di Anterselva below and the Vedrette di Ries peaks behind (Jürgen Schneider on Wikimedia Commons, CC BY-SA 3.0), 29 June 2004, 15 m from the line.",
+        route: "Official one-way walk of 1.7 km from Passo Stalle (Staller Sattel, 2,052 m), as the Antholzertal tourism association on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Passo Stalle on path 7 towards the Rotwand, then right over the small bridge on path 7a up to the Vogelgrand, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 1.7 km one way, 224 m of climb and 1 m of descent, 0:50 h, Media, between 2,051 m and 2,275 m (Tourismusgenossenschaft Antholzertal on Outdooractive). Drawn there and back, the line measures 3.4 km with 225 m up and down; about 1 h 40 there and back measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusgenossenschaft Antholzertal, “Vogelgrand 2.277m” (Outdooractive tour 810055739, with figures, directions and line)",
+          "Gemeinde Rasen-Antholz / Comune di Rasun-Anterselva: no police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The whole climb is a grassy mountain path (graded T2), steep in places and slippery when wet: wear proper boots and take the descent slowly with your dog","There is no shade and no water above the pass: on sunny days start early, and carry water for your dog","Cattle and sheep may graze the slopes in summer: keep your dog close near the animals","At 2,277 m the weather turns fast: turn back in fog or if a storm is building"],
+      terrainType: "Grassy mountain path to a summit",
+      shadeDescription: "No shade: open alpine grass slopes above the tree line.",
+      terrainDescription: "One of the easiest summits of the Antholz valley, and a rewarding one. From Passo Stalle the path heads towards the Rotwand, crosses a small bridge and climbs steadily to the Vogelgrand, with views opening over the Antholz valley, the peaks of the Vedrette di Ries group, the Obersee at the pass and the Defereggen mountains. Short and never hard, but on a real mountain path at over 2,000 m.",
+      waterDescription: "There is no fountain on the path; the Obersee hut is near the pass on the Austrian side. Bring water and a bowl for your dog.",
+      dogNotes: "Cattle and sheep may graze the open slopes in summer, and there is no shade or water: keep your dog close and carry water.",
+      tips: "Park at Passo Stalle: 3.4 km there and back with 225 m of climb, about 1 h 40 by ORMA’s estimate. Mind the traffic-light times on the pass road (up at :30 to :45, down at :00 to :15). Ten minutes below the top, the “two lakes viewpoint” shows the Lago di Anterselva and the Obersee together. A summer walk.",
+      sourceLinks: [
+        { label: "Tourismusgenossenschaft Antholzertal, Vogelgrand 2.277m (Outdooractive)", url: "https://www.outdooractive.com/it/r/810055739" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.887697, lng: 12.199557, label: "Passo Stalle (Staller Sattel, 2,052 m), the published start" },
+      desc: "A short, open summit walk from Passo Stalle up grassy slopes to the Vogelgrand (2,277 m), with wide views of the Vedrette di Ries, the Obersee and the Defereggen mountains, and back the same way. 3.4 km, about 1 h 40."
+    },
+    'fiemme-malga-fraul-belvedere-anterivo': {
+      // Hand audit: 3 December 2026, verified on arrival (Tourismusgenossenschaft Antholzertal batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 26)).
+      // APT Fiemme Cembra on Outdooractive: “Alla ricerca di solitudine a Malga Fraul”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes to the viewpoint and back (“un’andata e ritorno di poco più di cinque chilometri”, “Rientro sullo stesso percorso”), and its 5.5 km already includes the return (160 m up, 170 m down; no doubling); drawn 5.4 km. Communes: Ville di Fiemme and Castello-Molina di Fiemme (TN) and Anterivo/Altrei (BZ); no commune police or animal regulation with a dog rule found online. Park: 109 of 195 line points are inside the Naturpark Trudner Horn / Parco naturale Monte Corno (South Tyrol). The Provincia autonoma di Bolzano’s nature-park rules (“Regole di comportamento”, rule 8, decree of the provincial president 19 of 8 July 2013) say dogs may come in only under close control and may not roam free, and recommend a lead: dog line. Held on 3 Dec 2026 until that rule was sourced. Roads: none; forest track 4.5 km (path 13) and a short path (7) to the viewpoint. OSM sac_scale none. Shade 70% on OSM woods (full forest relations, clearings excluded). 1,204–1,344 m: not a winter walk. Photo: the forest road through the larch meadows, Commons (Panoramio), 17 m from the line.
+      // The stored line follows the board’s own line, 98% and 98%.
+      area: "San Lugano – Malga Fraul – Anterivo viewpoint",
+      distance: 5.5,
+      elevation: 160,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same forest road, as APT Fiemme Cembra draws it: to the viewpoint beyond Malga Fraul and back to the Anterivo road (5.5 km in all, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From San Lugano drive about 3 km towards Anterivo and park after the right-hand hairpin, just before the turn-off for Solaiolo.",
+        "sequence": "On the left of the road follow the signs for “Malga Fraul” on path 13. The level forest road runs first among spruces and then through bright larch woods, past the huge “Larice di confine” after about a kilometre, to a wide pasture with a small wooden hut. Keep on path 13 to Malga Fraul (the malga is not a restaurant). Behind the malga follow the signs for the viewpoint (waymark 7): ten minutes to a spur with a view over the village of Anterivo. Come back the same way.",
+        "switches": "Path 13 (forest road) from the Anterivo road to Malga Fraul; waymark 7 behind the malga to the viewpoint; back the same way.",
+        "sources": [
+          {
+            "label": "APT Fiemme Cembra, Alla ricerca di solitudine a Malga Fraul (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/14518130",
+            "authority": "APT Fiemme Cembra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The forest road through the larch meadows on the way to Malga Fraul (Mario Penner on Wikimedia Commons, CC BY 3.0), 14 June 2011, 17 m from the line.",
+        route: "Official one-way walk of 5.5 km from The parking place on the Anterivo road, after the hairpin just before the Solaiolo turn-off, as APT Fiemme Cembra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 5.5 km, with 98% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the parking place on the Anterivo road, path 13 along the forest road to Malga Fraul, then waymark 7 to the viewpoint over Anterivo, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.5 km there and back, 160 m up and 170 m down, 2:00 h, Facile, between 1,204 m and 1,344 m (APT Fiemme Cembra on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Fiemme Cembra, “Alla ricerca di solitudine a Malga Fraul” (Outdooractive tour 14518130, with figures, directions and line)",
+          "Provincia autonoma di Bolzano – Alto Adige, Parchi naturali, “Regole di comportamento”, rule 8 “Cani al guinzaglio” (decree of the provincial president 19 of 8 July 2013): dogs only under close control, not roaming free; a lead is recommended",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["More than half the walk is inside the Monte Corno (Trudner Horn) nature park: dogs may not roam free there, so keep your dog on a lead","Cattle may graze the pastures around Malga Fraul in summer: keep your dog close near the herds and away from calves","The viewpoint stands on a spur above the valley: keep your dog on the lead near the edge"],
+      terrainType: "Level forest road and a short path",
+      shadeDescription: "Mostly shaded: spruce and open larch woods, with sunny pastures around the malga.",
+      terrainDescription: "An easy, quiet walk at the far edge of the Val di Fiemme, on the border with South Tyrol. A level forest road leads through spruces and bright larch woods, with orchids in the meadows in spring, past the “Larice di confine”, one of the monumental trees of Fiemme with a huge trunk and a candelabra crown. Beyond the pastures of Malga Fraul a short path reaches a viewpoint (“Schönblick”) over the village of Anterivo.",
+      waterDescription: "Malga Fraul is not a restaurant and the page lists no fountain. Bring water and a bowl for your dog.",
+      dogNotes: "In the Monte Corno (Trudner Horn) nature park dogs may not roam free and must stay under close control; the province recommends a lead.",
+      tips: "Park on the Anterivo road 3 km from San Lugano: 5.5 km there and back, about two hours, almost level. From late spring to autumn.",
+      sourceLinks: [
+        { label: "APT Fiemme Cembra, Alla ricerca di solitudine a Malga Fraul (Outdooractive)", url: "https://www.outdooractive.com/it/r/14518130" },
+        { label: "Provincia autonoma di Bolzano, Parchi naturali: Regole di comportamento", url: "https://parchi-naturali.provincia.bz.it/it/regole-di-comportamento" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.292598, lng: 11.393136, label: "The parking place on the Anterivo road, after the hairpin just before the Solaiolo turn-off, the published start" },
+      desc: "An easy, almost level forest road through larch woods past the monumental “Larice di confine” to Malga Fraul and a viewpoint over Anterivo, partly in the Monte Corno nature park, with dogs on a lead. 5.5 km there and back, about 2 h."
     }
   };
 
