@@ -103,8 +103,8 @@ describe('logged-in discovery workspace layout', () => {
     expect(chips).toContain('id="liInSeason" class="li-active-chip li-season-toggle" aria-pressed="false"');
     expect(chips).toContain('id="liActiveChips"');
     expect(chips).toContain('id="liShowAllTrails"');
-    const filtersPanel = html.slice(html.indexOf('id="liFiltersMenu"'), html.indexOf('id="liFiltersApply"'));
-    expect(filtersPanel).toContain('id="liReasonsToggle"');
+    // Hide reasons is gone: a card's Why and Watch are one line each, always shown.
+    expect(html).not.toContain('id="liReasonsToggle"');
     for(const gone of ['companionKicker', 'returningSubline', 'li-list-options', 'liViewAll', 'companionSortGroup', 'li-explore-all']){
       expect(html).not.toContain(gone);
     }

@@ -8,6 +8,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write
 
 jobs:
   fetch-pois:
@@ -38,14 +39,25 @@ jobs:
       - name: Confirm the rebuild matches what the quality gate expects
         run: npm run -s check:generated
 
+      # it/ holds the Italian copies of the trail pages, which the rebuild
+      # also rewrites; the December run left them out and its PR (#1768)
+      # failed the quality gate until they were added by hand.
+      #
+      # Actions may not open pull requests in this repository (owner, 30 Nov
+      # 2026), so the PR is opened with the ORMA_PR_TOKEN secret through the
+      # shared helper. Without a working token the helper opens one reminder
+      # issue and the run passes: the branch is pushed and waiting, and a red
+      # run only mailed the owner without saying what to do.
       - name: Commit updated POIs
         env:
           GH_TOKEN: ${{ github.token }}
+          PR_TOKEN: ${{ secrets.ORMA_PR_TOKEN }}
+        shell: bash
         run: |
           git config user.name "dolopaws-bot"
           git config user.email "actions@github.com"
           git add huts-bars-all-regions.geojson data/regions/ data/regions-manifest.json regions-runtime-manifest.js \
-            data/trail-details/ trails/ osm-trails-data.js osm-trails-savoy-data.js board-trails-data.js \
+            data/trail-details/ trails/ it/ osm-trails-data.js osm-trails-savoy-data.js board-trails-data.js \
             browse-trails.html sitemap.xml data/generated/trail-validation-report.json trail-routing-coverage.js
 
           # Regeneration stamps a fresh generatedAt on every run, so a diff is
@@ -63,9 +75,13 @@ jobs:
           # gets a quality-gate run before it lands, which a direct push
           # never had.
           branch="orma-bot/poi-refresh-${GITHUB_RUN_ID}"
+          title="Monthly POI refresh (food, drink, huts)"
           git checkout -b "$branch"
-          git commit -m "Monthly POI refresh (food, drink, huts)"
+          git commit -m "$title"
           git push origin "$branch"
-          gh pr create --base "${GITHUB_REF_NAME}" --head "$branch" \
-            --title "Monthly POI refresh (food, drink, huts)" \
-            --body "Monthly refresh of food, drink and hut points of interest. Opened automatically because main requires a reviewed pull request."
+          pr="$(bash scripts/open-bot-pr.sh "$branch" "$title" "Monthly refresh of food, drink and hut points of interest. Opened by the Update POIs workflow because main requires a reviewed pull request.")"
+          if [ -n "$pr" ]; then
+            echo "Opened pull request #${pr}."
+          else
+            echo "The POI branch is pushed; it waits for a pull request opened by hand (see the reminder issue)."
+          fi

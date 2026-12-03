@@ -31,8 +31,10 @@ describe('choosing a new place keeps the dog’s filters', () => {
     // The declaration, Reset filters, and the list header's "Show all trails"
     // with its "Back to <area>", which hands the same filters back. Nothing
     // that merely changes the place may write them.
+    // The filter bar adds two: Clear all (liClearChipFilters), and the count
+    // preview (liCountWith), which puts the filters back before it returns.
     const writes=source.split('\n').filter(line=>/\bliFilters = \{/.test(line));
-    expect(writes).toHaveLength(4);
+    expect(writes).toHaveLength(6);
     expect(writes[0]).toContain('let liFilters');
     const body=name=>{
       const from=source.indexOf(`function ${name}(`);
@@ -41,6 +43,8 @@ describe('choosing a new place keeps the dog’s filters', () => {
     expect(body('liResetAllFilters')).toContain('liFilters = {');
     expect(body('liShowAllTrails')).toContain('liFilters = {');
     expect(body('liBackFromAllTrails')).toContain('liFilters = { ...saved.filters }');
+    expect(body('liClearChipFilters')).toContain('liFilters = {');
+    expect(body('liCountWith')).toContain('finally{ liFilters = savedFilters;');
   });
 
 });
