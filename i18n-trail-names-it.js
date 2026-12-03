@@ -142,6 +142,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "fassa-segreti-di-una-volta": "I segreti di una volta",
   "fassa-sentiero-della-foresta": "Sentiero della Foresta",
   "fassa-val-freida": "Sulle tracce dei pastori all'imbocco della Val Freida",
+  "fiemme-cascata-di-cavalese-salanzada": "Da Masi di Cavalese alla Cascata di Cavalese per Malga Salanzada",
   "fiemme-cascatelle-di-ziano": "Le Cascatelle di Ziano di Fiemme",
   "fiemme-cavalese-passeggiata-panoramica": "Cavalese - Passeggiata panoramica",
   "fiemme-cristo-pensante": "Il Cristo Pensante sul Monte Castellazzo",

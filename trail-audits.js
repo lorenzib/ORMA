@@ -86486,6 +86486,71 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'fiemme-cascata-di-cavalese-salanzada': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Fiemme Cembra batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 15)).
+      // APT Fiemme Cembra on Outdooractive: “Montagna Senza Limiti - Cascata di Cavalese: dove la natura si fa melodia”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it (9.9 km, 276 m up and down, 3:00 h, T1, Montagna Senza Limiti project for electric wheelchairs). Commune: Cavalese over the whole line (Nominatim, 13 of 13 points); Cavalese’s police regulation (Art. 46, 48) asks for a lead and a muzzle or other safety device in public places, the same source as the live Giro Cavalese – Castello walk. No park or reserve on OSM; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: 40 m of Via Chiesa (tertiary) at the start, 2.25 km unclassified lanes (the lane up to Malga Salanzada and back into Masi), 130 m residential, 100 m service: 25% lanes, no tertiary stretch of 300 m; the board says 49% asphalt because the return also follows 1.45 km of the Fiemme–Fassa cycle path. OSM sac_scale none; tracks and paths T1. Shade 74%. Photo: the Cascata di Cavalese, Commons (Panoramio), 21 m from the line.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Masi di Cavalese – Malga Salanzada – Cascata di Cavalese (Val di Fiemme)",
+      distance: 9.9,
+      elevation: 276,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Fiemme Cembra draws it: up to Malga Salanzada, down to the Cascata di Cavalese and back along the valley floor (9.9 km, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the valley road SP 232 drive to Masi di Cavalese and park at the flat car park by the football pitch, where the walk starts.",
+        "sequence": "From the car park go up through the houses of Masi and on along the lane that climbs through the woods to the pastures and the agritur of Malga Salanzada. Beyond the malga follow the forest track past Tabià and on down the Val Moena (path 75), mostly in the shade of pines, firs and larches, with benches at the viewpoints over the villages of the valley. At the bottom of the descent you reach the Cascata di Cavalese. From the waterfall cross to the valley floor and come back to Masi along the Marcialonga trail and the Fiemme–Fassa cycle path.",
+        "switches": "Lane up from Masi di Cavalese; Malga Salanzada; the forest track past Tabià; down the Val Moena (path 75); the Cascata di Cavalese; back along the Marcialonga trail and the valley cycle path to Masi.",
+        "sources": [
+          {
+            "label": "APT Fiemme Cembra, Montagna Senza Limiti - Cascata di Cavalese: dove la natura si fa melodia (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/809189793",
+            "authority": "APT Fiemme Cembra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Cascata di Cavalese, at the bottom of the descent through the Val Moena (Mario Penner on Wikimedia Commons, CC BY 3.0), 16 October 2010, 21 m from the line.",
+        route: "Official loop of 9.9 km from The football pitch car park at Masi di Cavalese, as APT Fiemme Cembra on Outdooractive publishes it; the stored line is drawn on 26 OSM ways along the published line, 9.9 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the football pitch car park at Masi di Cavalese, up the lane to Malga Salanzada, down the Val Moena track (path 75) to the Cascata di Cavalese, and back to Masi on the valley cycle path.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 2.1, km 7 (OSM nodes 261655789, 872767349, 12473888709, 281692702).",
+        elevation: "Official: 9.9 km loop, 276 m up and down, 3:00 h, Media (T1), between 837 m and 1,110 m (APT Fiemme Cembra on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Fiemme Cembra, “Montagna Senza Limiti - Cascata di Cavalese: dove la natura si fa melodia” (Outdooractive tour 809189793, with figures, directions and line)",
+          "Comune di Cavalese, Regolamento di Polizia Urbana (council resolution 15 of 27 May 2003), articles 46 and 48",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The way back follows the valley cycle path for about 1.5 km: keep your dog on a short lead and to the side for bikes","Cows graze around Malga Salanzada: keep your dog close near the herd and away from calves","Keep your dog back from the edge and out of the stream at the waterfall, where the rocks are wet and slippery"],
+      terrainType: "Forest tracks, village lanes and a valley cycle path",
+      shadeDescription: "Almost all in the shade of pine, fir and larch woods, with a few open pastures and viewpoints; the cycle path on the valley floor is more open.",
+      terrainDescription: "A loop on the sunny side of the Val di Fiemme above Cavalese, made for the Montagna Senza Limiti project and easy underfoot. Lanes and forest tracks climb gently through pine, fir and larch woods to the pastures of Malga Salanzada, where cows graze; benches at the viewpoints look across to the villages of the valley and to Corno Nero, Pala di Santa and Monte Cornòn. The track down the Val Moena ends at the Cascata di Cavalese, a 20-metre fall counted among the “seven wonders” of the Val di Fiemme, and the way back runs along the valley floor.",
+      waterDescription: "The page lists the agritur at Malga Salanzada and two places to eat near the valley floor (Birrificio di Fiemme, Piccolo Bar); no fountain is given. Bring water and a bowl for your dog.",
+      dogNotes: "Cavalese requires a lead and a muzzle or other safety device for dogs in public places. Cows graze around Malga Salanzada, and the way back shares the valley cycle path with bikes.",
+      tips: "Park at the football pitch in Masi di Cavalese: 9.9 km round, about 3 hours. Mostly shaded, so it suits warm days; the agritur at Malga Salanzada is about a quarter of the way.",
+      sourceLinks: [
+        { label: "APT Fiemme Cembra, Montagna Senza Limiti - Cascata di Cavalese: dove la natura si fa melodia (Outdooractive)", url: "https://www.outdooractive.com/it/r/809189793" },
+        { label: "Comune di Cavalese, Regolamento di Polizia Urbana (articles 46 and 48)", url: "https://www.comune.cavalese.tn.it/content/download/1000/21954/2/Regolamento%2Bdi%2BPolizia%2BUrbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.28362, lng: 11.480934, label: "The football pitch car park at Masi di Cavalese, the published start" },
+      desc: "A loop from Masi di Cavalese through the woods to Malga Salanzada and down the Val Moena to the Cascata di Cavalese, a 20-metre waterfall, then back along the valley floor. 9.9 km, about 3 hours, mostly in the shade."
     }
   };
 

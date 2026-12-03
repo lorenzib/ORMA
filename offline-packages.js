@@ -142,6 +142,7 @@
     'fassa-segreti-di-una-volta': "I segreti di una volta",
     'fassa-sentiero-della-foresta': "Sentiero della Foresta",
     'fassa-val-freida': "Sulle tracce dei pastori all'imbocco della Val Freida",
+    'fiemme-cascata-di-cavalese-salanzada': "From Masi di Cavalese to the Cascata di Cavalese by Malga Salanzada",
     'fiemme-cascatelle-di-ziano': "Le Cascatelle di Ziano di Fiemme",
     'fiemme-cavalese-passeggiata-panoramica': "Cavalese - Passeggiata panoramica",
     'fiemme-cristo-pensante': "Cristo Pensante on Monte Castellazzo",

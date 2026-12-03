@@ -2260,6 +2260,18 @@
         }
       }
     },
+    "fiemme-cascata-di-cavalese-salanzada": {
+      "highPoint": 1090,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1090
+      }
+    },
     "fiemme-cascatelle-di-ziano": {
       "highPoint": 1046,
       "recommended": {

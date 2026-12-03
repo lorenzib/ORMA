@@ -2332,6 +2332,23 @@
       }
     },
     {
+      "id": "fiemme-cascata-di-cavalese-salanzada",
+      "approvedReviewId": "commons-fiemme-cascata-di-cavalese-salanzada-on-route",
+      "approvedAt": "2026-12-03T11:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-809189793.jpg",
+        "heroImage": "images/trails/trentino-809189793.jpg",
+        "imageAlt": "A tall white waterfall drops in two steps over dark rock into a foaming pool, framed by fir trees and autumn-yellow bushes",
+        "imageCredit": "The Cascata di Cavalese, at the bottom of the descent through the Val Moena",
+        "imageCreditText": "The Cascata di Cavalese, at the bottom of the descent through the Val Moena by Mario Penner",
+        "imageCreator": "Mario Penner",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:La_maestosa_cascata_di_Cavalese_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "fiemme-cascatelle-di-ziano",
       "approvedReviewId": "commons-fiemme-cascatelle-di-ziano-on-route",
       "approvedAt": "2026-10-26T18:00:00.000Z",
