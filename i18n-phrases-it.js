@@ -293,6 +293,8 @@ window.ORMA_PHRASES_IT = {
   "Confident, ignores passing vehicles": "Sicuro, ignora i veicoli di passaggio",
   "Confident, settled around stock": "Sicuro, tranquillo vicino al bestiame",
   "Confirm password": "Conferma la password",
+  "The screen stays on while you record. Keep ORMA open: if you lock the phone or switch apps, your walk isn’t followed until you come back.": "Lo schermo resta acceso mentre registri. Tieni aperta ORMA: se blocchi il telefono o cambi app, la camminata non viene seguita finché non torni.",
+  "Used Google on the website? Tap “Forgot password?” to set a password for the app.": "Hai usato Google sul sito? Tocca «Password dimenticata?» per scegliere una password per l’app.",
   "Confirmation link sent to the new address, click it to finish the change.": "Link di conferma inviato al nuovo indirizzo: aprilo per completare la modifica.",
   "Confirmed by 1 walker.": "Confermato da 1 escursionista.",
   "Confirmed by ORMA": "Confermato da ORMA",
