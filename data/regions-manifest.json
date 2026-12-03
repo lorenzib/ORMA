@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:11:51.216Z",
+  "generatedAt": "2026-12-03T17:27:14.081Z",
   "regions": {
     "dolomites": {
       "trailCount": 431,
-      "trails": "data/regions/dolomites-trails.js?v=a42109b15e8a",
+      "trails": "data/regions/dolomites-trails.js?v=90dadc88c69e",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -94,7 +94,7 @@
         "osm-12302191": "data/trail-details/osm-12302191.js?v=db514e3e9a91",
         "osm-12363235": "data/trail-details/osm-12363235.js?v=0016ee7842d1",
         "osm-12371666": "data/trail-details/osm-12371666.js?v=ddeb35ae4dc7",
-        "osm-12371689": "data/trail-details/osm-12371689.js?v=77e5589d526a",
+        "osm-12371689": "data/trail-details/osm-12371689.js?v=093e89447e83",
         "osm-12731853": "data/trail-details/osm-12731853.js?v=f06a89ffa037",
         "osm-12736753": "data/trail-details/osm-12736753.js?v=6fa6c9310245",
         "osm-12953352": "data/trail-details/osm-12953352.js?v=da698ebc91f3",
