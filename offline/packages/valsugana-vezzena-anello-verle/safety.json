@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsugana-vezzena-anello-verle",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.3,
+    "ascentM": 108,
+    "highestPointM": 1491,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 45.957471,
+    "lng": 11.327691,
+    "label": "Passo Vezzena, by the Baita al Verle, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows graze the pastures around the malghe in summer: keep your dog close near the herds and away from calves.",
+    "The loop is also a mountain-bike route and the first kilometre follows a lane: keep your dog on a short lead there.",
+    "Keep your dog away from the ruined walls of Forte Verle.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The malghe loop around the Verle hill on the Vezzena plateau": "Giro delle malghe attorno al Verle sull’Altopiano di Vezzena",
+    "Passo Vezzena, by the Baita al Verle, the published start": "Passo Vezzena, presso la Baita al Verle, la partenza indicata",
+    "Cows graze the pastures around the malghe in summer: keep your dog close near the herds and away from calves.": "D’estate nei pascoli intorno alle malghe pascolano le mucche: tieni il cane vicino a te accanto alle mandrie e lontano dai vitelli.",
+    "The loop is also a mountain-bike route and the first kilometre follows a lane: keep your dog on a short lead there.": "L’anello è anche un percorso in mountain bike e il primo chilometro segue una stradina: lì tieni il cane al guinzaglio corto.",
+    "Keep your dog away from the ruined walls of Forte Verle.": "Tieni il cane lontano dai muri in rovina del Forte Verle."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-cascata-di-cavalese-salanzada",
+  "distanceKm": 9.9,
+  "ascentM": 276,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 860
+    },
+    {
+      "km": 0.8,
+      "elev": 932
+    },
+    {
+      "km": 1.6,
+      "elev": 1000
+    },
+    {
+      "km": 2.3,
+      "elev": 1027
+    },
+    {
+      "km": 3.1,
+      "elev": 1042
+    },
+    {
+      "km": 3.9,
+      "elev": 1085
+    },
+    {
+      "km": 4.5,
+      "elev": 1090
+    },
+    {
+      "km": 5.3,
+      "elev": 1039
+    },
+    {
+      "km": 6.1,
+      "elev": 997
+    },
+    {
+      "km": 6.8,
+      "elev": 890
+    },
+    {
+      "km": 7.6,
+      "elev": 835
+    },
+    {
+      "km": 8.3,
+      "elev": 851
+    },
+    {
+      "km": 9.1,
+      "elev": 857
+    },
+    {
+      "km": 9.8,
+      "elev": 859
+    },
+    {
+      "km": 9.9,
+      "elev": 860
+    }
+  ]
+}

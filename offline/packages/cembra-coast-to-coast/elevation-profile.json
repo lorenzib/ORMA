@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cembra-coast-to-coast",
+  "distanceKm": 13.1,
+  "ascentM": 750,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 662
+    },
+    {
+      "km": 1,
+      "elev": 532
+    },
+    {
+      "km": 2,
+      "elev": 483
+    },
+    {
+      "km": 3,
+      "elev": 688
+    },
+    {
+      "km": 4,
+      "elev": 710
+    },
+    {
+      "km": 5,
+      "elev": 747
+    },
+    {
+      "km": 6,
+      "elev": 806
+    },
+    {
+      "km": 7,
+      "elev": 739
+    },
+    {
+      "km": 8,
+      "elev": 644
+    },
+    {
+      "km": 8.9,
+      "elev": 573
+    },
+    {
+      "km": 10,
+      "elev": 507
+    },
+    {
+      "km": 10.9,
+      "elev": 457
+    },
+    {
+      "km": 11.9,
+      "elev": 552
+    },
+    {
+      "km": 12.9,
+      "elev": 644
+    },
+    {
+      "km": 13.1,
+      "elev": 662
+    }
+  ]
+}
