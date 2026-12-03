@@ -66175,12 +66175,12 @@
     'osm-7548489': {
       // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
       ormaVerified: false,
-      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the verification pipeline rejected the route, and no photograph of the walk exists.' }
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the route was rejected and there is no photograph of the walk; a photo is the only thing missing.' }
     },
     'osm-13337921': {
       // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
       ormaVerified: false,
-      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the line is in disconnected pieces, and the official description cannot be read to redraw it.' }
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the official loop (Vallée d\u2019Aulps tourist office: 12.0 km, 744 m, 6 h 30 from the Graydon car park) matches the record, but there is no photograph of the walk; a photo is the only thing missing.' }
     },
     'osm-14058632': {
       // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
@@ -66195,7 +66195,7 @@
     'osm-12165590': {
       // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
       ormaVerified: false,
-      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the line is in disconnected pieces; the register loop uses 286 m of a secondary road and a private track, and no photograph of the walk exists.' }
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: there is no photograph of the walk; a photo is the only thing missing.' }
     },
     'primiero-laghi-di-colbricon': {
       // Hand audit: 5 November 2026, verified on arrival (new-trail Dolomites batch 3).

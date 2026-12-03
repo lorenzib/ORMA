@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T15:27:29.713Z",
+  "generatedAt": "2026-12-03T16:04:36.577Z",
   "regions": {
     "dolomites": {
       "trailCount": 416,
-      "trails": "data/regions/dolomites-trails.js?v=92b5acfdd740",
+      "trails": "data/regions/dolomites-trails.js?v=66368d8ef558",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -46,7 +46,7 @@
         "osm-7547983": "data/trail-details/osm-7547983.js?v=d634ec2c48af",
         "osm-7548201": "data/trail-details/osm-7548201.js?v=f46c33a8d4b2",
         "osm-7548344": "data/trail-details/osm-7548344.js?v=5a7495895d6d",
-        "osm-7548489": "data/trail-details/osm-7548489.js?v=90596fea39c8",
+        "osm-7548489": "data/trail-details/osm-7548489.js?v=5f66e07e6794",
         "osm-7549783": "data/trail-details/osm-7549783.js?v=8eaae5525e56",
         "osm-8510456": "data/trail-details/osm-8510456.js?v=b56b34dc5b5f",
         "osm-9487078": "data/trail-details/osm-9487078.js?v=41a57873b1d6",
@@ -82,7 +82,7 @@
         "osm-12142337": "data/trail-details/osm-12142337.js?v=7c6e7378975a",
         "osm-12150790": "data/trail-details/osm-12150790.js?v=512446053e4c",
         "osm-12164395": "data/trail-details/osm-12164395.js?v=7b7084328b58",
-        "osm-12165590": "data/trail-details/osm-12165590.js?v=861f780e4e2e",
+        "osm-12165590": "data/trail-details/osm-12165590.js?v=d90b48904a32",
         "osm-12172440": "data/trail-details/osm-12172440.js?v=da30c8a7348b",
         "osm-12173965": "data/trail-details/osm-12173965.js?v=0addc2e19eae",
         "osm-12173984": "data/trail-details/osm-12173984.js?v=01d50ad1d8e1",
@@ -430,7 +430,7 @@
     },
     "savoy": {
       "trailCount": 71,
-      "trails": "data/regions/savoy-trails.js?v=4b2a6b6a9b45",
+      "trails": "data/regions/savoy-trails.js?v=50a718b3f5fd",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
@@ -458,7 +458,7 @@
         "osm-12121798": "data/trail-details/osm-12121798.js?v=770595551335",
         "osm-12127424": "data/trail-details/osm-12127424.js?v=54d70e3128d2",
         "osm-12745924": "data/trail-details/osm-12745924.js?v=fcd78f366271",
-        "osm-13337921": "data/trail-details/osm-13337921.js?v=7099afcb533e",
+        "osm-13337921": "data/trail-details/osm-13337921.js?v=adcfde98370d",
         "osm-13338113": "data/trail-details/osm-13338113.js?v=04664a9ecbba",
         "osm-14375158": "data/trail-details/osm-14375158.js?v=596d9837964e",
         "osm-14376573": "data/trail-details/osm-14376573.js?v=244400262fe0",
