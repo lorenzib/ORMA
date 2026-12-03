@@ -2893,23 +2893,6 @@
       }
     },
     {
-      "id": "geotrail-bulla",
-      "approvedReviewId": "commons-geotrail-bulla-on-route",
-      "approvedAt": "2026-10-23T20:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/geotrail-bulla-pufels-church.jpg",
-        "heroImage": "images/trails/geotrail-bulla-pufels-church.jpg",
-        "imageAlt": "The small parish church of Pufels with its pointed spire and walled churchyard, wooded slopes and a pale limestone peak behind, in early summer.",
-        "imageCredit": "Pfarrkirche von Pufels",
-        "imageCreditText": "Pfarrkirche von Pufels by Asia",
-        "imageCreator": "Asia",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_von_Pufels02.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
       "id": "giro-del-bulacia",
       "approvedReviewId": "Vf4qJCGNTv1uc52LJmmR",
       "approvedAt": "2026-09-03T21:24:04.197Z",
@@ -4163,23 +4146,6 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Caglio_-_Santuario_della_Madonna_di_Campoè_nord-ovest.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "lario-pognana-lario-e-le-sculture-simposio",
-      "approvedReviewId": "commons-lario-pognana-lario-e-le-sculture-simposio-on-route",
-      "approvedAt": "2026-10-27T23:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lario-pognana-lario-e-le-sculture-simposio-lake.jpg",
-        "heroImage": "images/trails/lario-pognana-lario-e-le-sculture-simposio-lake.jpg",
-        "imageAlt": "The Como branch of the lake seen from the rooftops of Pognana Lario, a steep green mountain and a lakeside village on the far shore under a clear sky",
-        "imageCredit": "Lake Como from Pognana Lario",
-        "imageCreditText": "Lake Como from Pognana Lario by Sigoise",
-        "imageCreator": "Sigoise",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pognana_Lario_Panorama.JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -5594,23 +5560,6 @@
       }
     },
     {
-      "id": "osm-11792795",
-      "approvedReviewId": "commons-osm-11792795",
-      "approvedAt": "2026-09-07T07:35:18.956Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-11792795-natz.jpg",
-        "heroImage": "images/trails/osm-11792795-natz.jpg",
-        "imageAlt": "The villages of Natz and Raas among orchards and meadows on their plateau, with wooded slopes and the Luesen valley beyond.",
-        "imageCredit": "Natz and Raas seen from Spiluck",
-        "imageCreditText": "Natz and Raas seen from Spiluck by Oliver Abels",
-        "imageCreator": "Oliver Abels",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vahrn-Siedlung_Spiluck_Blick_nach_Raas_und_Natz_(1_05-2015).jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
       "id": "osm-11795103",
       "approvedReviewId": "hand-audit-osm-11795103",
       "approvedAt": "2026-11-28T00:00:00.000Z",
@@ -5658,23 +5607,6 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bulla01.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "osm-11814895",
-      "approvedReviewId": "commons-osm-11814895",
-      "approvedAt": "2026-09-06T11:00:14.571Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-11814895-commons.jpg",
-        "heroImage": "images/trails/osm-11814895-commons.jpg",
-        "imageAlt": "The Rosszahnscharte above the Alpe di Siusi",
-        "imageCredit": "20150726-SRA 7093-7101 (20039153901)",
-        "imageCreditText": "20150726-SRA 7093-7101 (20039153901) by Siegfried Rabanser from Italy",
-        "imageCreator": "Siegfried Rabanser from Italy",
-        "imageLicence": "CC BY 2.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20150726-SRA_7093-7101_(20039153901).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -5844,23 +5776,6 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-illustration"
-      }
-    },
-    {
-      "id": "osm-12044077",
-      "approvedReviewId": "commons-osm-12044077",
-      "approvedAt": "2026-09-06T14:27:06.592Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-12044077-schmieden.jpg",
-        "heroImage": "images/trails/osm-12044077-schmieden.jpg",
-        "imageAlt": "The hamlet of Schmieden in the Prags valley below wooded slopes and pale Dolomite peaks.",
-        "imageCredit": "Prags (Schmieden, Ferrara)",
-        "imageCreditText": "Prags (Schmieden, Ferrara) by High Contrast",
-        "imageCreator": "High Contrast",
-        "imageLicence": "CC BY-SA 2.0 de",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Prags_(Schmieden%2C_Ferrara).jpg",
-        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -6132,23 +6047,6 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Castel_Lamberto_Riscone_-_Brunico_03.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "osm-12182516",
-      "approvedReviewId": "commons-osm-12182516",
-      "approvedAt": "2026-09-07T10:08:30.618Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-12182516-astfeld.jpg",
-        "heroImage": "images/trails/osm-12182516-astfeld.jpg",
-        "imageAlt": "A weathered timber hay barn among birches on a grassy slope above the wooded Sarn valley.",
-        "imageCredit": "Countryside near Astfeld, Campolasta",
-        "imageCreditText": "Countryside near Astfeld, Campolasta by Josef F. Stuefer",
-        "imageCreator": "Josef F. Stuefer",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Astfeld-004.JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -6721,21 +6619,6 @@
       }
     },
     {
-      "id": "osm-14987412",
-      "approvedReviewId": "orma-illustration-osm-14987412",
-      "approvedAt": "2026-10-24T12:17:29.000Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-14987412-orma-illustration.jpg",
-        "heroImage": "images/trails/osm-14987412-orma-illustration.jpg",
-        "imageAlt": "ORMA illustration of Sentier du Four: its climb drawn as contour bands and its route shape, not a photograph",
-        "imageCredit": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreditText": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-illustration"
-      }
-    },
-    {
       "id": "osm-1506470",
       "approvedReviewId": "commons-osm-1506470-on-route",
       "approvedAt": "2026-10-23T18:00:00.000Z",
@@ -7066,21 +6949,6 @@
       }
     },
     {
-      "id": "osm-19661726",
-      "approvedReviewId": "orma-illustration-osm-19661726",
-      "approvedAt": "2026-10-24T12:17:31.000Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-19661726-orma-illustration.jpg",
-        "heroImage": "images/trails/osm-19661726-orma-illustration.jpg",
-        "imageAlt": "ORMA illustration of Sentier pédestre des Graniteurs: its climb drawn as contour bands and its route shape, not a photograph",
-        "imageCredit": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreditText": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-illustration"
-      }
-    },
-    {
       "id": "osm-19697977",
       "approvedReviewId": "hTq57tVg3snv1E5D6TkV",
       "approvedAt": "2026-09-04T20:28:24.015Z",
@@ -7215,18 +7083,18 @@
     },
     {
       "id": "osm-21021130",
-      "approvedReviewId": "commons-osm-21021130",
-      "approvedAt": "2026-09-07T19:39:19.761Z",
+      "approvedReviewId": "hand-audit-osm-21021130-sweep3",
+      "approvedAt": "2026-12-03T16:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/osm-21021130-lac-chardonnet.jpg",
-        "heroImage": "images/trails/osm-21021130-lac-chardonnet.jpg",
-        "imageAlt": "The green water of the north Chardonnet lake at Tignes in July, wildflowers in the grass on the near shore and scree slopes behind.",
-        "imageCredit": "Lac nord du Chardonnet à Tignes en été",
-        "imageCreditText": "Lac nord du Chardonnet à Tignes en été by Florian Pépellin",
-        "imageCreator": "Florian Pépellin",
+        "imageIcon": "images/trails/osm-21021130-bergerie-du-chardonnet.jpg",
+        "heroImage": "images/trails/osm-21021130-bergerie-du-chardonnet.jpg",
+        "imageAlt": "A path through green alpine pasture at the signposted Bergerie du Chardonnet junction above Tignes, with grassy ridges, a few old snow patches and a rocky peak behind.",
+        "imageCredit": "The Bergerie du Chardonnet junction",
+        "imageCreditText": "The Bergerie du Chardonnet junction by casoum (Panoramax)",
+        "imageCreator": "casoum (Panoramax)",
         "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_nord_du_Chardonnet_%C3%A0_Tignes_en_%C3%A9t%C3%A9_(juillet_2022).JPG",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://api.panoramax.xyz/api/collections/1d54feff-32d5-4baa-8577-34fc87eeddbf/items/b50036ad-bd29-4518-a6e9-ab023e6cdb48",
         "imageSourceType": "licensed-source"
       }
     },
@@ -7717,17 +7585,19 @@
     },
     {
       "id": "osm-7548201",
-      "approvedReviewId": "orma-illustration-osm-7548201",
-      "approvedAt": "2026-10-24T12:17:30.000Z",
+      "approvedReviewId": "commons-osm-7548201-nearby-owner-3-dec",
+      "approvedAt": "2026-12-03T17:30:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/osm-7548201-orma-illustration.jpg",
-        "heroImage": "images/trails/osm-7548201-orma-illustration.jpg",
-        "imageAlt": "ORMA illustration of Anello di Ciampeviei: its climb drawn as contour bands and its route shape, not a photograph",
-        "imageCredit": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreditText": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-illustration"
+        "imageIcon": "images/trails/osm-7548201-col-de-la-mitralia-bunker.jpg",
+        "heroImage": "images/trails/osm-7548201-col-de-la-mitralia-bunker.jpg",
+        "imageAlt": "A First World War machine-gun bunker, a concrete embrasure set into a grey limestone outcrop, among larch and spruce on a grassy slope under a blue sky",
+        "imageCredit": "The Col de la Mitralia First World War bunker above Val Campiviei",
+        "imageCreditText": "The Col de la Mitralia First World War bunker above Val Campiviei by Ddm-dolomitico",
+        "imageCreator": "Ddm-dolomitico",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bunker_mitragliatrice.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -8325,18 +8195,18 @@
     },
     {
       "id": "piancavallo",
-      "approvedReviewId": "commons-piancavallo",
-      "approvedAt": "2026-09-05T21:14:34.033Z",
+      "approvedReviewId": "mapillary-piancavallo-on-route",
+      "approvedAt": "2026-12-03T17:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piancavallo-commons.jpg",
-        "heroImage": "images/trails/piancavallo-commons.jpg",
-        "imageAlt": "Piancavallo in summer",
-        "imageCredit": "Piancavallo d'estate",
-        "imageCreditText": "Piancavallo d'estate by Croberto68",
-        "imageCreator": "Croberto68",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Piancavallo_d%27estate.jpg",
+        "imageIcon": "images/trails/piancavallo-malghe-pasture.jpg",
+        "heroImage": "images/trails/piancavallo-malghe-pasture.jpg",
+        "imageAlt": "Pale autumn pasture slopes scattered with limestone rocks and old dry-stone walls below beech woods in low cloud, a gravel track curving away on the left and trail signposts in the foreground",
+        "imageCredit": "The pastures at Casera Caseratte on the Passeggiata delle Malghe",
+        "imageCreditText": "The pastures at Casera Caseratte on the Passeggiata delle Malghe by borgofum",
+        "imageCreator": "borgofum",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1137147258503251",
         "imageSourceType": "licensed-source"
       }
     },

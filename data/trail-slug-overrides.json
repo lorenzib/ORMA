@@ -128,9 +128,6 @@
     "osm-20347406": {
       "gloss": "the partisans’ path"
     },
-    "osm-14987412": {
-      "gloss": "the oven path"
-    },
     "osm-14864704": {
       "gloss": "the Taillefer loop"
     },
@@ -227,11 +224,12 @@
     "osm-11790553": {
       "gloss": "the Steger Bühel round"
     },
-    "osm-11792795": {
-      "gloss": "the Mount of Olives circular walk"
-    },
-    "osm-11814895": {
-      "gloss": "the Kofel round"
+    "osm-11814834": {
+      "slug": "geotrail-bula-pufels-bulla",
+      "retired": [
+        "geotrail-bula-pufels-bulla-osm-11814834",
+        "geotrail-bulla"
+      ]
     },
     "osm-11816373": {
       "gloss": "the bunker path"
@@ -818,11 +816,6 @@
       "name": "Brunate churches loop",
       "slug": "brunate-churches-loop",
       "gloss": "the churches and the Volta lighthouse above Como"
-    },
-    "lario-pognana-lario-e-le-sculture-simposio": {
-      "name": "Pognana Lario sculpture walk",
-      "slug": "pognana-lario-sculpture-walk",
-      "gloss": "the 1986 sculptures between the village and the lake"
     },
     "lario-alla-ricerca-di-un-panorama-unico": {
       "name": "Brogno to the Nuvolone viewpoint",

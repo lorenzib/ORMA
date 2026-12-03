@@ -2823,27 +2823,6 @@
         }
       ]
     },
-    "geotrail-bulla": {
-      "highPoint": 1599,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1599
-      },
-      "winterUse": [
-        {
-          "kind": "nordic",
-          "km": 0.7,
-          "names": [
-            "Loipe Panider Sattel - Pista Passo Pinei"
-          ]
-        }
-      ]
-    },
     "giro-del-bulacia": {
       "highPoint": 2139,
       "snow": {
@@ -3908,18 +3887,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 892
-      }
-    },
-    "lario-pognana-lario-e-le-sculture-simposio": {
-      "highPoint": 336,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "occasional",
-        "highPoint": 336
       }
     },
     "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza": {
@@ -5130,18 +5097,6 @@
         "highPoint": 832
       }
     },
-    "osm-11792795": {
-      "highPoint": 889,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 889
-      }
-    },
     "osm-11795103": {
       "highPoint": 1301,
       "snow": {
@@ -5186,18 +5141,6 @@
           ]
         }
       ]
-    },
-    "osm-11814895": {
-      "highPoint": 1101,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1101
-      }
     },
     "osm-11815025": {
       "highPoint": 1087,
@@ -5357,18 +5300,6 @@
         ],
         "likelihood": "likely",
         "highPoint": 2039
-      }
-    },
-    "osm-12044077": {
-      "highPoint": 1267,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1267
       }
     },
     "osm-12047303": {
@@ -5610,18 +5541,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 1030
-      }
-    },
-    "osm-12182516": {
-      "highPoint": 1096,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1096
       }
     },
     "osm-12182895": {
@@ -6171,18 +6090,6 @@
         "highPoint": 736
       }
     },
-    "osm-14987412": {
-      "highPoint": 923,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 923
-      }
-    },
     "osm-1506470": {
       "highPoint": 396,
       "snow": {
@@ -6516,18 +6423,6 @@
           ]
         }
       ]
-    },
-    "osm-19661726": {
-      "highPoint": 910,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 910
-      }
     },
     "osm-19697977": {
       "highPoint": 2250,

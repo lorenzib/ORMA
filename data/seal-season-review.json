@@ -2,6 +2,8 @@
   "contractVersion": "seal-season-review-v1",
   "note": "Verified walks whose text names a lift but that do not ride one, checked by hand: the lift is near the start, passed on the way, an optional ride, or gone. A walk that rides a lift is declared in data/lift-access.json instead. scripts/check-seal-seasons.js reads this list.",
   "liftMentions": {
+    "osm-21021130": "The Palafour chairlift and the Chardonnet, Replat and Grand Huit lifts are only passed on foot: the walk starts beside the Palafour lower station and climbs on paths; rides no lift.",
+    "gailtal-auernig-hoehenweg": "Chairlifts cross the Auernig ridge; the walk is on foot from the Nassfeld pass and rides none.",
     "sentiero-hans-e-paula-steger": "Only the lift rules for dogs; the walk rides no lift.",
     "giro-del-sasso-lungo": "Passes ski lifts that stand still in summer.",
     "osm-11517208": "Passes under the Beauregard gondola and the top of the Jaillet gondola on foot.",

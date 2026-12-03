@@ -22,7 +22,11 @@ function loadRemovedTrails(file = FILE){
 
 const REMOVED_TRAILS = loadRemovedTrails();
 const REMOVED_TRAIL_IDS = new Set(REMOVED_TRAILS.map(trail => trail.id));
-const REMOVED_RELATIONS = new Set(REMOVED_TRAILS.map(trail => String(trail.osmRelation)));
+// A removed board walk has no relation: leaving it out keeps "undefined" off
+// the list, which would otherwise match every board walk (none has one).
+const REMOVED_RELATIONS = new Set(REMOVED_TRAILS
+  .filter(trail => trail.osmRelation != null)
+  .map(trail => String(trail.osmRelation)));
 
 function removedTrail(id){
   return REMOVED_TRAILS.find(trail => trail.id === id) || null;

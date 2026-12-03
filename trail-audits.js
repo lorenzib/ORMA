@@ -10,12 +10,900 @@
   'use strict';
 
   const audits = {
+    piancavallo: {
+      // Hand verification, 3 December 2026 (sweep 3), on the owner's decision of 3 December 2026 that the yellow-blue signed
+      // "Passeggiata delle Malghe" counts as an officially kept route: Piancavallo's trail map (PromoTurismoFVG 2026 summer map;
+      // the Promo Tur / AIAT map text on MyPiancavallo) names it and describes the ring, and its signs at km 6.4 and km 7.2 are
+      // CAI Aviano "itinerari locali" boards (Mapillary, October 2025). The line is OSM relation 3508653 (9 ways, 7.06 km, no
+      // gap), closed along Via Collalto (837 m, of which 104 m tertiary) and run in the map text's direction: from near the
+      // entrance roundabout past the Casere Collalt, Barzan and Caseratte to the tarmac by the ENEL cabin of Col Alto.
+      // No authority publishes figures: km, climb and time are measured by ORMA (EU-DEM 25 m via opentopodata, every 100 m,
+      // 10 m threshold; DIN 33466). Photo: Mapillary, borgofum, 25 October 2025, at Casera Caseratte, 2 m from the line.
+      // Dogs: Aviano's rural police regulation is indexed online with a lead rule in places open to the public (art. 43), but
+      // its text could not be opened on 3 December 2026, so only the national rule is cited. No park, reserve, biotope or
+      // Natura 2000 site on the line or within 300 m (FVG SITI_PROT layers); the nearest, Foresta del Cansiglio, is 3.5 km away.
+      area: 'Piancavallo, Aviano',
+      valley: 'Valcellina – Piancavallo',
+      path: [[46.111288,12.52445], [46.110947,12.524032], [46.110478,12.524025], [46.110253,12.523755], [46.110093,12.523669], [46.109918,12.523915], [46.109712,12.524736], [46.109618,12.524911], [46.1091,12.525528], [46.108906,12.525819], [46.108779,12.525945], [46.108641,12.526019], [46.10804,12.526238], [46.107443,12.526393], [46.107343,12.526551], [46.107368,12.526916], [46.107316,12.527101], [46.10581,12.527678], [46.104439,12.527929], [46.104103,12.528053], [46.103443,12.528405], [46.10289,12.528476], [46.10268,12.52859], [46.102087,12.529092], [46.101818,12.529269], [46.1014,12.529409], [46.101073,12.529639], [46.10078,12.52992], [46.10066,12.529965], [46.100332,12.529969], [46.100158,12.530096], [46.099466,12.530305], [46.098432,12.530253], [46.09817,12.530338], [46.097571,12.530426], [46.097217,12.530551], [46.097075,12.530657], [46.096685,12.530758], [46.096193,12.5311], [46.096021,12.5314], [46.095838,12.53157], [46.095562,12.531935], [46.095434,12.53206], [46.095305,12.532109], [46.095385,12.532595], [46.095476,12.532784], [46.095634,12.532954], [46.096172,12.533205], [46.09642,12.533383], [46.096473,12.533501], [46.096491,12.533988], [46.09654,12.534096], [46.096874,12.534083], [46.096941,12.534455], [46.096846,12.534565], [46.096821,12.534648], [46.096836,12.534891], [46.097215,12.535316], [46.097317,12.535906], [46.097514,12.536129], [46.097637,12.536204], [46.097694,12.536298], [46.098176,12.537393], [46.098256,12.537672], [46.098317,12.538145], [46.098327,12.538483], [46.098294,12.539551], [46.098482,12.540007], [46.098534,12.540031], [46.098664,12.540406], [46.099019,12.540878], [46.099398,12.541224], [46.099581,12.541322], [46.09971,12.541335], [46.099962,12.541286], [46.100203,12.541289], [46.100272,12.541342], [46.100427,12.541642], [46.100507,12.541722], [46.100861,12.54194], [46.101401,12.542386], [46.101735,12.542612], [46.101957,12.542901], [46.102494,12.543454], [46.102662,12.543528], [46.102927,12.543505], [46.102989,12.54355], [46.103055,12.543973], [46.103066,12.5447], [46.102968,12.545086], [46.102929,12.54538], [46.102826,12.54553], [46.102648,12.545662], [46.102656,12.545862], [46.102735,12.546177], [46.102823,12.546241], [46.103065,12.546185], [46.103168,12.546101], [46.103326,12.545773], [46.10348,12.54556], [46.103571,12.545467], [46.103679,12.545443], [46.103916,12.54555], [46.104041,12.545677], [46.104206,12.545917], [46.104413,12.546347], [46.104633,12.546518], [46.104832,12.546844], [46.104965,12.546987], [46.10505,12.546984], [46.105087,12.546917], [46.10522,12.546515], [46.105316,12.546439], [46.105463,12.546444], [46.10592,12.546951], [46.105967,12.547103], [46.106023,12.547758], [46.106288,12.548291], [46.106724,12.548673], [46.106771,12.548791], [46.106619,12.549049], [46.106571,12.549252], [46.106591,12.549486], [46.106764,12.549782], [46.106953,12.550031], [46.107317,12.550295], [46.107482,12.550496], [46.107624,12.55092], [46.107664,12.550923], [46.10797,12.550691], [46.108169,12.550734], [46.108393,12.550913], [46.108504,12.551275], [46.108526,12.55169], [46.108609,12.551809], [46.108715,12.551846], [46.109051,12.551877], [46.109299,12.551833], [46.109717,12.551435], [46.110204,12.550811], [46.111061,12.550113], [46.1113,12.549901], [46.111545,12.549603], [46.111688,12.54953], [46.111926,12.549295], [46.112158,12.549167], [46.112444,12.549262], [46.112702,12.548982], [46.113055,12.548696], [46.113148,12.54868], [46.113307,12.548738], [46.11334,12.548713], [46.113338,12.548584], [46.113066,12.547967], [46.112625,12.547289], [46.112106,12.546649], [46.112026,12.546303], [46.112077,12.545489], [46.112268,12.544722], [46.112436,12.544501], [46.112645,12.544328], [46.112978,12.543598], [46.113228,12.543384], [46.113254,12.543053], [46.113214,12.542626], [46.113005,12.541983], [46.11301,12.541906], [46.113072,12.54189], [46.113494,12.542165], [46.113647,12.542335], [46.113824,12.542623], [46.113896,12.542854], [46.11392,12.542756], [46.113918,12.542581], [46.11387,12.542385], [46.113698,12.541999], [46.113605,12.541599], [46.113492,12.541396], [46.113434,12.540779], [46.113291,12.540694], [46.113241,12.540583], [46.113192,12.540153], [46.113186,12.540024], [46.113229,12.539832], [46.113631,12.539477], [46.113743,12.539135], [46.113717,12.538947], [46.113796,12.538744], [46.113763,12.538199], [46.11361,12.537224], [46.113664,12.536934], [46.113644,12.536774], [46.113609,12.536706], [46.113487,12.536641], [46.113362,12.536504], [46.113267,12.536472], [46.113026,12.536], [46.112822,12.535798], [46.112718,12.535453], [46.11274,12.535154], [46.112705,12.534699], [46.112755,12.534507], [46.112741,12.534084], [46.112797,12.533846], [46.112764,12.533722], [46.112775,12.533616], [46.112842,12.533485], [46.112925,12.533419], [46.112972,12.533262], [46.112991,12.532439], [46.112929,12.532249], [46.112574,12.531879], [46.112369,12.531285], [46.112109,12.531018], [46.111967,12.530542], [46.111847,12.530446], [46.112023,12.530313], [46.112231,12.530222], [46.112709,12.53009], [46.113036,12.529714], [46.113213,12.529457], [46.113259,12.529338], [46.113332,12.528953], [46.113326,12.528716], [46.113289,12.528502], [46.113234,12.528381], [46.113021,12.528174], [46.112935,12.527952], [46.112895,12.52774], [46.1129,12.527325], [46.112856,12.527191], [46.112591,12.526799], [46.112032,12.526536], [46.111979,12.5264], [46.111959,12.526217], [46.112065,12.525708], [46.112056,12.525524], [46.111879,12.525291], [46.111671,12.524811], [46.111288,12.52445]],
+      lat: 46.111288,
+      lng: 12.52445,
+      distance: 7.9,
+      elevation: 190,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: 'A loop from Piazza Martiri della Libertà in Piancavallo: along Via Collalto to the track by the entrance roundabout, south through woods and pastures past Casera Collalt and Casera Barzan, back north on farm tracks to Casera Caseratte, then on a path through the woods to Via Collalto by the electricity substation and along the road to the start.',
+      elevationProfile: [{ km: 0, elev: 1296 }, { km: 0.4, elev: 1288 }, { km: 0.8, elev: 1266 }, { km: 1.2, elev: 1244 }, { km: 1.6, elev: 1246 }, { km: 2, elev: 1243 }, { km: 2.4, elev: 1218 }, { km: 2.8, elev: 1183 }, { km: 3.2, elev: 1178 }, { km: 3.6, elev: 1171 }, { km: 4, elev: 1201 }, { km: 4.4, elev: 1220 }, { km: 4.8, elev: 1239 }, { km: 5.2, elev: 1273 }, { km: 5.6, elev: 1298 }, { km: 6, elev: 1344 }, { km: 6.4, elev: 1365 }, { km: 6.8, elev: 1354 }, { km: 7.2, elev: 1339 }, { km: 7.6, elev: 1306 }, { km: 7.9, elev: 1296 }],
+      startPoint: { lat: 46.111288, lng: 12.52445, label: 'Via Collalto by the car park on Piazza Martiri della Libertà, Piancavallo' },
+      routeNumberSource: { provider: 'PromoTurismoFVG, Piancavallo summer map 2026 (yellow-blue waymarks; CAI Aviano local route signs)', name: 'Passeggiata delle Malghe', url: 'https://www.turismofvg.it/proxyvfs.axd/null/r362075/summer-map-piancavallo_2026-pdf?ext=.pdf' },
+      routeNumberGuidance: {
+        mode: 'landmarks',
+        start: 'Start on Via Collalto by the car park on Piazza Martiri della Libertà and walk 150 m south along the road towards the entrance roundabout, to where a track leaves it on the left.',
+        sequence: 'Follow the yellow-blue waymarks of the Passeggiata delle Malghe: south on the track through woods and pastures to Casera Collalt, down a path and a track to Casera Barzan, north on farm tracks up to Casera Caseratte, then west on a path through the woods to Via Collalto by the electricity substation, and back along the road.',
+        switches: 'At about 2.3 km leave the track for the path down towards Casera Barzan; at Casera Caseratte, about 6.1 km, leave the track for the path heading west; at about 7.2 km, at the CAI “Passeggiata delle Malghe” sign by the substation, turn right onto Via Collalto.',
+        steps: [
+          { text: 'From the car park on Piazza Martiri della Libertà, walk 150 m south along Via Collalto and take the track on the left, waymarked yellow-blue.', from: [0, 1] },
+          { text: 'Follow the track south through woods and pastures for about 2 km, past Casera Collalt.', from: [0, 1] },
+          { text: 'Just past Casera Collalt, leave the track for a path down through the woods, then follow the track on to Casera Barzan, near the lowest point at about 1,170 m.', from: [0, 1] },
+          { text: 'From Casera Barzan, follow the farm tracks north and up for about 2.5 km to Casera Caseratte on its open pasture.', from: [0, 1] },
+          { text: 'At Casera Caseratte, take the path heading west through the woods, past a wayside shrine, to Via Collalto by the electricity substation and the CAI “Passeggiata delle Malghe” sign.', from: [0, 1, 2] },
+          { text: 'Turn right and walk 700 m along Via Collalto back to the car park.', from: [1] }
+        ],
+        sources: [
+          { tag: 'map', label: 'Piancavallo trail map text (Promo Tur with AIAT Piancavallo e Dolomiti Friulane): the Passeggiata delle Malghe, yellow-blue waymarks, from near the entrance roundabout past the Casere Col Alto, Barman, Del Medico and Caseratte to the tarmac by the ENEL cabin of Col Alto', authority: 'PromoTurismoFVG', url: 'https://www.mypiancavallo.com/info/il-territorio/cartina-sentieri.html', reviewedAt: '2026-12-03' },
+          { tag: 'map', label: 'OpenStreetMap relation 3508653 (Passeggiata delle Malghe, yellow-blue) and Via Collalto', authority: 'OpenStreetMap', url: 'https://www.openstreetmap.org/relation/3508653', reviewedAt: '2026-12-03' },
+          { tag: 'photo', label: 'Mapillary frames of October 2025 showing the CAI Aviano “Passeggiata delle Malghe” signs on the path west of Casera Caseratte and at the Via Collalto end', authority: 'Mapillary', url: 'https://www.mapillary.com/app/?pKey=2034086357426352', reviewedAt: '2026-12-03' }
+        ]
+      },
+      terrainType: 'Farm and forest tracks (about 5.4 km), woodland paths (1.7 km) and 0.8 km on Via Collalto',
+      terrainRank: 1,
+      safetyLevel: 'low-risk',
+      waterSources: [],
+      rifugi: [],
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: 'Mapillary, borgofum, CC BY-SA 4.0: the pastures at Casera Caseratte with the track and the trail signs, 25 October 2025, no snow, 2 m from the line.',
+        route: 'A closed loop of 7.87 km: OSM relation 3508653, the yellow-blue Passeggiata delle Malghe (9 ways, 7.06 km, no gap), closed by 837 m along Via Collalto. The map text’s Casere Collalt, Barzan and Caseratte lie 10–34 m from the line, and its end by the ENEL cabin of Col Alto is 15 m from it. Officially kept on the owner’s decision of 3 December 2026.',
+        routeNumbers: 'No number: the yellow-blue waymarks of the Passeggiata delle Malghe, with CAI Aviano “itinerari locali” signs on the path west of Casera Caseratte (km 6.4) and at the Via Collalto end (km 7.2). The Green Wellness routes 4 (Malghe di Collalto) and 12 (Malghe – Forcella di Giais) are signed at its junctions.',
+        mapPoints: 'Start on Via Collalto by the car park on Piazza Martiri della Libertà (40 m from the line); Casera Collalt km 2.2, Casera Barzan km 3.5, Casera Caseratte km 6.1, the substation and CAI sign km 7.2. No drinking fountain is mapped.',
+        elevation: 'No official figure. Measured by ORMA: 7.87 km, about 190 m up and down between 1,171 and 1,365 m, 2 h 30 min by DIN 33466 (EU-DEM 25 m via opentopodata, every 100 m, 10 m threshold).'
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          'PromoTurismoFVG, Piancavallo summer map 2026, and the Promo Tur / AIAT trail map text on MyPiancavallo: the Passeggiata delle Malghe, yellow-blue waymarks; officially kept on the owner’s decision of 3 December 2026',
+          'OpenStreetMap relation 3508653 and its ways: about 5.4 km of farm and forest track, 1.7 km of path (0.5 km graded hiking, T1) and 0.8 km of Via Collalto (104 m tertiary, the rest a residential lane); no via ferrata, ladder or T2+ grade',
+          'Comune di Aviano: no dog rule could be read on 3 December 2026 (its rural police regulation is indexed with a lead rule in places open to the public, but the text did not open), so the national rule is cited',
+          'Ministero della Salute, Ordinanza 6 agosto 2013 on dog aggression, extended by the Ordinanza of 16 July 2026: a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried',
+          'Regione Friuli Venezia Giulia protected-area layers (SITI_PROT WFS: regional parks and reserves, state reserves, biotopes, communal parks, SIC/ZSC and ZPS): none on the line or within 300 m; nearest Natura 2000 site Foresta del Cansiglio (IT3310006), 3.5 km',
+          'OpenStreetMap woodland: about 45% of the line under trees',
+          'Ground heights: EU-DEM 25 m via opentopodata, every 100 m, 10 m threshold; walking time by DIN 33466'
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ['Cattle may graze the malga pastures in summer: keep your dog close and give the herds room', 'Farm and forest tracks used by farm vehicles', 'About 0.8 km on Via Collalto in Piancavallo, with local traffic'],
+      shadeDescription: 'Nearly half shaded: the stretches in beech and spruce woods, mostly on the way down to Casera Collalt and on the path back from Casera Caseratte; the malga pastures are open.',
+      terrainDescription: 'An easy ring at 1,170–1,365 m below Piancavallo on wide farm and forest tracks and woodland paths, past the old summer farms of Collalt, Barzan and Caseratte, with no exposed or steep sections.',
+      waterDescription: 'No drinking fountain is mapped on the loop; carry water for your dog.',
+      dogNotes: 'Keep your dog on a lead of at most 1.5 m on Via Collalto and in the village, and carry a muzzle (national rule). Cattle may graze the pastures in summer: keep your dog close there.',
+      tips: 'Park at Piazza Martiri della Libertà in Piancavallo and follow the yellow-blue waymarks of the Passeggiata delle Malghe: 7.9 km, about 190 m up and down, two and a half hours. Avoid the midday heat in high summer on the open pastures.',
+      sourceLinks: [
+        { label: 'PromoTurismoFVG, Piancavallo summer map 2026 (PDF)', url: 'https://www.turismofvg.it/proxyvfs.axd/null/r362075/summer-map-piancavallo_2026-pdf?ext=.pdf' },
+        { label: 'MyPiancavallo, trail map text (Passeggiata delle Malghe)', url: 'https://www.mypiancavallo.com/info/il-territorio/cartina-sentieri.html' },
+        { label: 'OpenStreetMap relation 3508653', url: 'https://www.openstreetmap.org/relation/3508653' },
+        { label: 'Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)', url: 'https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315' },
+        { label: 'Regione Friuli Venezia Giulia, protected areas (SITI_PROT geoservice)', url: 'https://serviziogc.regione.fvg.it/geoserver/SITI_PROT/wfs?service=WFS&request=GetCapabilities' }
+      ],
+      desc: 'An easy ring below Piancavallo on the yellow-blue Passeggiata delle Malghe, through beech woods and open pastures past the summer farms of Collalt, Barzan and Caseratte. No official figures: 7.9 km, about 190 m of climbing and two and a half hours, as measured by ORMA.'
+    },
+    'osm-12025052': {
+      // Correction, 3 December 2026 (sweep 3; not a verification: no photo of the walk exists and no official page publishes it, only the
+      // South Tyrol path register name on the OSM relation). The line lies in Aldein / Aldino around the Gurndin Alm, not in
+      // Cavalese as the import guessed (OSM admin areas checked at the start and at the far end of the loop; no point of the line is more than 330 m from one of them).
+      area: 'Gurndin Alm, Aldein / Aldino',
+      desc: 'A 1.7 km route near the Gurndin Alm in Aldein / Aldino, imported from the OpenStreetMap hiking network. Passed automated dog-suitability screening: no via ferrata, ladders, or alpine-grade (T3+) sections on record.'
+    },
+    'osm-21021130': {
+      // Hand verification, 3 December 2026 (sweep 3). The stored line was Tignes' trail-running route n°11 (OSM relation
+      // 21021130), now 7.11 km against the sheet's 6.344 km. The line here is rebuilt on OpenStreetMap ways along the GPX of
+      // the hiking walk Tignes Information publishes for the same lakes ("Les lacs du Chardonnet (2384m)", explore-savoie
+      // 6228306: 5 km, 320 m, 1h55, loop); every GPX point is within 25 m of it. Figures, start and directions from that page.
+      // Outside the Vanoise core zone, the Tignes-Champagny nature reserve and every Natura 2000 site (IGN Géoplateforme WFS).
+      "area": "Tignes le Lac, Tignes",
+      "path": [
+        [45.469187, 6.907024],
+        [45.469242, 6.906691],
+        [45.469246, 6.906662],
+        [45.469289, 6.906608],
+        [45.469316, 6.906588],
+        [45.469382, 6.906529],
+        [45.469431, 6.906462],
+        [45.469643, 6.90621],
+        [45.469697, 6.905942],
+        [45.46972, 6.905725],
+        [45.469748, 6.905643],
+        [45.469818, 6.905591],
+        [45.469836, 6.905547],
+        [45.469875, 6.905504],
+        [45.469944, 6.905396],
+        [45.469954, 6.905369],
+        [45.469952, 6.905308],
+        [45.469918, 6.905065],
+        [45.46994, 6.904514],
+        [45.470022, 6.904288],
+        [45.470042, 6.904044],
+        [45.470023, 6.903811],
+        [45.469995, 6.903735],
+        [45.469921, 6.903282],
+        [45.469877, 6.903093],
+        [45.469896, 6.903022],
+        [45.469896, 6.902842],
+        [45.469884, 6.902556],
+        [45.469884, 6.902366],
+        [45.469821, 6.90216],
+        [45.469736, 6.901989],
+        [45.469633, 6.901667],
+        [45.469638, 6.901608],
+        [45.469631, 6.901569],
+        [45.469548, 6.901393],
+        [45.469463, 6.901137],
+        [45.469454, 6.900982],
+        [45.469433, 6.900846],
+        [45.469426, 6.900726],
+        [45.469462, 6.900642],
+        [45.469469, 6.900597],
+        [45.469466, 6.900558],
+        [45.469456, 6.900493],
+        [45.469439, 6.900417],
+        [45.469395, 6.900306],
+        [45.469371, 6.900247],
+        [45.469346, 6.900118],
+        [45.469318, 6.899993],
+        [45.469311, 6.899927],
+        [45.469281, 6.899746],
+        [45.469291, 6.899549],
+        [45.469287, 6.899429],
+        [45.469298, 6.899342],
+        [45.469314, 6.899271],
+        [45.46934, 6.89917],
+        [45.469396, 6.899072],
+        [45.469395, 6.899001],
+        [45.469353, 6.898868],
+        [45.469325, 6.898806],
+        [45.46931, 6.898494],
+        [45.469319, 6.89816],
+        [45.469351, 6.897987],
+        [45.469356, 6.897922],
+        [45.469335, 6.897867],
+        [45.469299, 6.897816],
+        [45.469197, 6.897623],
+        [45.469236, 6.897504],
+        [45.469258, 6.897416],
+        [45.469261, 6.897113],
+        [45.469276, 6.897044],
+        [45.469289, 6.896869],
+        [45.469316, 6.896835],
+        [45.469315, 6.896798],
+        [45.469341, 6.89676],
+        [45.469543, 6.89658],
+        [45.469681, 6.896454],
+        [45.46976, 6.89641],
+        [45.470085, 6.896421],
+        [45.470169, 6.896399],
+        [45.470147, 6.896292],
+        [45.470123, 6.896221],
+        [45.470068, 6.895993],
+        [45.470059, 6.895973],
+        [45.470055, 6.89596],
+        [45.47006, 6.895951],
+        [45.470068, 6.895948],
+        [45.470129, 6.895944],
+        [45.470203, 6.895912],
+        [45.470262, 6.895894],
+        [45.470343, 6.895841],
+        [45.470359, 6.895827],
+        [45.470362, 6.895815],
+        [45.470358, 6.895806],
+        [45.470342, 6.895795],
+        [45.470302, 6.895744],
+        [45.470244, 6.895665],
+        [45.470198, 6.895527],
+        [45.470178, 6.895507],
+        [45.470166, 6.895483],
+        [45.470144, 6.895475],
+        [45.470129, 6.895468],
+        [45.470118, 6.895458],
+        [45.470112, 6.895439],
+        [45.470122, 6.895428],
+        [45.47014, 6.89541],
+        [45.470159, 6.895368],
+        [45.470177, 6.895335],
+        [45.470428, 6.895053],
+        [45.470559, 6.895035],
+        [45.470571, 6.895017],
+        [45.470569, 6.894998],
+        [45.470551, 6.894986],
+        [45.470523, 6.894949],
+        [45.47049, 6.894873],
+        [45.470495, 6.894846],
+        [45.470524, 6.894791],
+        [45.470541, 6.894693],
+        [45.470567, 6.894593],
+        [45.470578, 6.894514],
+        [45.470586, 6.894486],
+        [45.470601, 6.894461],
+        [45.470605, 6.89444],
+        [45.470578, 6.89409],
+        [45.470573, 6.893928],
+        [45.470565, 6.893657],
+        [45.47057, 6.893474],
+        [45.470566, 6.893422],
+        [45.470554, 6.893402],
+        [45.470534, 6.893383],
+        [45.470501, 6.89338],
+        [45.470398, 6.893383],
+        [45.470336, 6.893365],
+        [45.470273, 6.893344],
+        [45.470203, 6.893289],
+        [45.470184, 6.893257],
+        [45.470172, 6.89323],
+        [45.470168, 6.893214],
+        [45.470171, 6.893205],
+        [45.470177, 6.893202],
+        [45.470195, 6.8932],
+        [45.470242, 6.893185],
+        [45.470266, 6.89318],
+        [45.470304, 6.893158],
+        [45.470338, 6.893121],
+        [45.470366, 6.893062],
+        [45.470425, 6.89285],
+        [45.470467, 6.892689],
+        [45.470481, 6.892515],
+        [45.470476, 6.892261],
+        [45.470415, 6.892294],
+        [45.470373, 6.892402],
+        [45.470223, 6.892482],
+        [45.47019, 6.892467],
+        [45.470106, 6.892462],
+        [45.470091, 6.892451],
+        [45.470087, 6.892428],
+        [45.470122, 6.892315],
+        [45.470138, 6.892201],
+        [45.470145, 6.892162],
+        [45.47011, 6.892116],
+        [45.47003, 6.892047],
+        [45.469957, 6.892007],
+        [45.469905, 6.892039],
+        [45.469798, 6.892139],
+        [45.469746, 6.892179],
+        [45.469693, 6.892129],
+        [45.469606, 6.892065],
+        [45.469537, 6.891954],
+        [45.469504, 6.891874],
+        [45.469488, 6.891781],
+        [45.469428, 6.891663],
+        [45.469352, 6.891522],
+        [45.469263, 6.891282],
+        [45.46925, 6.891131],
+        [45.46918, 6.891068],
+        [45.469116, 6.890884],
+        [45.469028, 6.890686],
+        [45.46904, 6.890579],
+        [45.469023, 6.890326],
+        [45.469034, 6.890211],
+        [45.469028, 6.889997],
+        [45.46897, 6.889822],
+        [45.468908, 6.889681],
+        [45.468899, 6.889557],
+        [45.468894, 6.889391],
+        [45.468869, 6.889198],
+        [45.46888, 6.889021],
+        [45.468843, 6.888785],
+        [45.468759, 6.888598],
+        [45.468829, 6.888509],
+        [45.468881, 6.88838],
+        [45.468869, 6.888115],
+        [45.468866, 6.887971],
+        [45.468804, 6.887863],
+        [45.46864, 6.887629],
+        [45.468546, 6.887487],
+        [45.468452, 6.887295],
+        [45.468394, 6.887085],
+        [45.468276, 6.886885],
+        [45.4682, 6.886583],
+        [45.468141, 6.886257],
+        [45.468001, 6.88578],
+        [45.467871, 6.8855],
+        [45.467452, 6.885528],
+        [45.467218, 6.885527],
+        [45.466913, 6.885542],
+        [45.466768, 6.885538],
+        [45.466702, 6.885519],
+        [45.466532, 6.88547],
+        [45.46641, 6.885488],
+        [45.466369, 6.885515],
+        [45.466227, 6.885805],
+        [45.466168, 6.885751],
+        [45.466083, 6.885707],
+        [45.465999, 6.885723],
+        [45.465819, 6.885805],
+        [45.465679, 6.885798],
+        [45.465494, 6.885695],
+        [45.465287, 6.885649],
+        [45.464909, 6.88571],
+        [45.464688, 6.885755],
+        [45.464467, 6.885835],
+        [45.464295, 6.885987],
+        [45.464206, 6.886165],
+        [45.464159, 6.886383],
+        [45.464139, 6.886727],
+        [45.464136, 6.887314],
+        [45.464105, 6.887587],
+        [45.464056, 6.887848],
+        [45.464054, 6.887965],
+        [45.464091, 6.888131],
+        [45.464159, 6.888301],
+        [45.464194, 6.888519],
+        [45.464185, 6.888621],
+        [45.464197, 6.888766],
+        [45.464244, 6.888768],
+        [45.464248, 6.888826],
+        [45.464233, 6.888882],
+        [45.464206, 6.88891],
+        [45.464215, 6.88892],
+        [45.464226, 6.888929],
+        [45.464228, 6.888937],
+        [45.46422, 6.888948],
+        [45.464214, 6.888963],
+        [45.464216, 6.888976],
+        [45.464224, 6.888985],
+        [45.46424, 6.888993],
+        [45.464245, 6.889002],
+        [45.464247, 6.889014],
+        [45.464232, 6.889059],
+        [45.464198, 6.889138],
+        [45.464195, 6.889152],
+        [45.464203, 6.889158],
+        [45.464237, 6.889153],
+        [45.46426, 6.889136],
+        [45.464274, 6.889132],
+        [45.464305, 6.889133],
+        [45.46433, 6.88915],
+        [45.464351, 6.88919],
+        [45.464365, 6.889225],
+        [45.464373, 6.889299],
+        [45.464373, 6.889372],
+        [45.464372, 6.889476],
+        [45.464371, 6.889608],
+        [45.46437, 6.889623],
+        [45.46436, 6.889629],
+        [45.464286, 6.889588],
+        [45.464279, 6.8896],
+        [45.464285, 6.889624],
+        [45.464285, 6.889682],
+        [45.464298, 6.889727],
+        [45.464313, 6.889776],
+        [45.464325, 6.889797],
+        [45.464342, 6.889815],
+        [45.464361, 6.889878],
+        [45.464379, 6.889965],
+        [45.464398, 6.890048],
+        [45.464396, 6.890081],
+        [45.464413, 6.890172],
+        [45.464436, 6.890267],
+        [45.464447, 6.890316],
+        [45.464452, 6.890392],
+        [45.464458, 6.890444],
+        [45.464465, 6.890485],
+        [45.46448, 6.890508],
+        [45.46448, 6.890527],
+        [45.464467, 6.890533],
+        [45.464427, 6.89049],
+        [45.464349, 6.890396],
+        [45.464305, 6.890369],
+        [45.464231, 6.890329],
+        [45.464173, 6.890308],
+        [45.464156, 6.890292],
+        [45.464116, 6.890281],
+        [45.464084, 6.890277],
+        [45.464057, 6.890298],
+        [45.464018, 6.890362],
+        [45.464015, 6.89038],
+        [45.464023, 6.890387],
+        [45.464057, 6.890397],
+        [45.464076, 6.890425],
+        [45.464126, 6.890485],
+        [45.464166, 6.89054],
+        [45.46419, 6.890582],
+        [45.464208, 6.890623],
+        [45.464203, 6.890635],
+        [45.464177, 6.890631],
+        [45.464121, 6.890605],
+        [45.464075, 6.890596],
+        [45.464028, 6.890599],
+        [45.463943, 6.890668],
+        [45.463991, 6.890662],
+        [45.464026, 6.890687],
+        [45.464069, 6.890731],
+        [45.464086, 6.890769],
+        [45.46411, 6.89085],
+        [45.464093, 6.890889],
+        [45.464106, 6.890971],
+        [45.464095, 6.891116],
+        [45.464078, 6.891171],
+        [45.464052, 6.891201],
+        [45.464037, 6.891252],
+        [45.464027, 6.891258],
+        [45.463988, 6.89137],
+        [45.463988, 6.891409],
+        [45.463972, 6.891421],
+        [45.463957, 6.891462],
+        [45.463961, 6.891488],
+        [45.463957, 6.891511],
+        [45.463936, 6.891534],
+        [45.463931, 6.891599],
+        [45.463909, 6.891643],
+        [45.463906, 6.89168],
+        [45.463874, 6.89176],
+        [45.463846, 6.891804],
+        [45.463843, 6.891842],
+        [45.463832, 6.891865],
+        [45.463825, 6.891906],
+        [45.463796, 6.891942],
+        [45.46379, 6.892027],
+        [45.463769, 6.892066],
+        [45.463758, 6.892094],
+        [45.463755, 6.892143],
+        [45.463738, 6.892165],
+        [45.463731, 6.892219],
+        [45.463731, 6.892259],
+        [45.463711, 6.892283],
+        [45.463695, 6.892358],
+        [45.463685, 6.89244],
+        [45.463689, 6.892502],
+        [45.463686, 6.892553],
+        [45.46368, 6.89261],
+        [45.463666, 6.892641],
+        [45.463664, 6.892699],
+        [45.463637, 6.892758],
+        [45.463625, 6.892938],
+        [45.463604, 6.893001],
+        [45.463577, 6.893049],
+        [45.463536, 6.89319],
+        [45.463519, 6.893204],
+        [45.463505, 6.893228],
+        [45.463493, 6.893282],
+        [45.463481, 6.893302],
+        [45.463469, 6.893319],
+        [45.463458, 6.893363],
+        [45.463431, 6.89339],
+        [45.463424, 6.893416],
+        [45.463413, 6.893455],
+        [45.463395, 6.893474],
+        [45.463392, 6.893498],
+        [45.463368, 6.89355],
+        [45.463344, 6.893579],
+        [45.463333, 6.893611],
+        [45.463321, 6.893629],
+        [45.463312, 6.893649],
+        [45.4633, 6.893692],
+        [45.463281, 6.893712],
+        [45.463259, 6.89382],
+        [45.463244, 6.893911],
+        [45.46325, 6.894021],
+        [45.463236, 6.89408],
+        [45.463208, 6.894134],
+        [45.46317, 6.894186],
+        [45.463138, 6.894238],
+        [45.46312, 6.89428],
+        [45.46306, 6.894303],
+        [45.463002, 6.894346],
+        [45.462961, 6.894442],
+        [45.4629, 6.894526],
+        [45.46287, 6.894612],
+        [45.46284, 6.89464],
+        [45.462815, 6.894665],
+        [45.462719, 6.894712],
+        [45.462666, 6.894769],
+        [45.462605, 6.894798],
+        [45.462557, 6.894864],
+        [45.462503, 6.894882],
+        [45.462455, 6.894947],
+        [45.462402, 6.895016],
+        [45.462339, 6.895085],
+        [45.462277, 6.895137],
+        [45.462273, 6.895173],
+        [45.462275, 6.895209],
+        [45.462288, 6.895235],
+        [45.462297, 6.895267],
+        [45.462299, 6.895301],
+        [45.462307, 6.895321],
+        [45.462323, 6.895335],
+        [45.462345, 6.895337],
+        [45.46237, 6.895334],
+        [45.462394, 6.895322],
+        [45.462427, 6.89532],
+        [45.462466, 6.895323],
+        [45.462503, 6.895333],
+        [45.462527, 6.895341],
+        [45.462542, 6.895362],
+        [45.462567, 6.895429],
+        [45.462587, 6.895474],
+        [45.462589, 6.89552],
+        [45.462584, 6.895607],
+        [45.462586, 6.895694],
+        [45.462599, 6.895808],
+        [45.46262, 6.895869],
+        [45.462651, 6.895915],
+        [45.462689, 6.895975],
+        [45.462752, 6.896031],
+        [45.462814, 6.896087],
+        [45.462849, 6.896087],
+        [45.46288, 6.896109],
+        [45.462919, 6.896136],
+        [45.462972, 6.896174],
+        [45.463022, 6.896224],
+        [45.463052, 6.896236],
+        [45.46307, 6.896241],
+        [45.463081, 6.896256],
+        [45.463117, 6.89631],
+        [45.463155, 6.89635],
+        [45.463189, 6.896372],
+        [45.463233, 6.896372],
+        [45.463266, 6.896383],
+        [45.463298, 6.896398],
+        [45.463347, 6.89642],
+        [45.463383, 6.896451],
+        [45.463495, 6.896527],
+        [45.463518, 6.896534],
+        [45.463557, 6.896561],
+        [45.463588, 6.896596],
+        [45.463647, 6.89662],
+        [45.463673, 6.896638],
+        [45.463694, 6.896657],
+        [45.46372, 6.896706],
+        [45.463784, 6.89677],
+        [45.463848, 6.896824],
+        [45.463907, 6.896861],
+        [45.464013, 6.896984],
+        [45.464052, 6.897018],
+        [45.464066, 6.897041],
+        [45.464087, 6.897055],
+        [45.464101, 6.897057],
+        [45.464114, 6.897073],
+        [45.464133, 6.897088],
+        [45.464171, 6.897092],
+        [45.464206, 6.897113],
+        [45.464244, 6.897125],
+        [45.46428, 6.897138],
+        [45.464306, 6.89716],
+        [45.464323, 6.897192],
+        [45.464347, 6.897218],
+        [45.464386, 6.897234],
+        [45.464518, 6.897298],
+        [45.464619, 6.897356],
+        [45.464729, 6.897447],
+        [45.464806, 6.897545],
+        [45.464925, 6.897596],
+        [45.465014, 6.89763],
+        [45.465059, 6.897681],
+        [45.465078, 6.897721],
+        [45.465116, 6.89775],
+        [45.465042, 6.897809],
+        [45.465207, 6.897946],
+        [45.465252, 6.89799],
+        [45.465357, 6.898018],
+        [45.465452, 6.898103],
+        [45.465573, 6.898183],
+        [45.465676, 6.898233],
+        [45.465801, 6.898242],
+        [45.465849, 6.89826],
+        [45.465865, 6.898279],
+        [45.46591, 6.898391],
+        [45.465942, 6.898431],
+        [45.465999, 6.898471],
+        [45.466005, 6.898538],
+        [45.466023, 6.898551],
+        [45.466035, 6.898581],
+        [45.466042, 6.898627],
+        [45.466042, 6.898668],
+        [45.466028, 6.898682],
+        [45.46602, 6.898701],
+        [45.465972, 6.898728],
+        [45.465966, 6.898738],
+        [45.465969, 6.898746],
+        [45.46599, 6.898763],
+        [45.466032, 6.898818],
+        [45.46606, 6.898845],
+        [45.466083, 6.898901],
+        [45.466112, 6.898926],
+        [45.46612, 6.898947],
+        [45.466118, 6.898983],
+        [45.46611, 6.898997],
+        [45.466096, 6.899006],
+        [45.466082, 6.899022],
+        [45.466073, 6.899037],
+        [45.466068, 6.899061],
+        [45.466072, 6.89908],
+        [45.466146, 6.899314],
+        [45.466179, 6.899537],
+        [45.466167, 6.899648],
+        [45.466153, 6.89971],
+        [45.46616, 6.899734],
+        [45.466195, 6.899745],
+        [45.466202, 6.899756],
+        [45.466203, 6.899768],
+        [45.466186, 6.899791],
+        [45.466175, 6.89983],
+        [45.466259, 6.900042],
+        [45.466217, 6.900076],
+        [45.466131, 6.900136],
+        [45.466201, 6.90028],
+        [45.466163, 6.900318],
+        [45.466137, 6.900352],
+        [45.466126, 6.900377],
+        [45.466122, 6.900401],
+        [45.466107, 6.900467],
+        [45.466101, 6.900497],
+        [45.466088, 6.90051],
+        [45.466066, 6.900519],
+        [45.466015, 6.900544],
+        [45.466025, 6.90058],
+        [45.466049, 6.900658],
+        [45.466104, 6.900747],
+        [45.466155, 6.900857],
+        [45.466283, 6.901035],
+        [45.466334, 6.901192],
+        [45.466424, 6.901321],
+        [45.466495, 6.901392],
+        [45.466602, 6.901458],
+        [45.466687, 6.90152],
+        [45.466714, 6.901587],
+        [45.466729, 6.901656],
+        [45.466765, 6.90176],
+        [45.466772, 6.9018],
+        [45.466816, 6.902079],
+        [45.466858, 6.902233],
+        [45.46688, 6.902331],
+        [45.466951, 6.902652],
+        [45.466959, 6.902721],
+        [45.466966, 6.902814],
+        [45.466982, 6.902893],
+        [45.466989, 6.902902],
+        [45.467027, 6.902955],
+        [45.467095, 6.903055],
+        [45.467131, 6.903167],
+        [45.467116, 6.90332],
+        [45.467079, 6.903583],
+        [45.467079, 6.90365],
+        [45.467094, 6.903751],
+        [45.467143, 6.903984],
+        [45.46718, 6.904076],
+        [45.467235, 6.904179],
+        [45.467407, 6.904375],
+        [45.467513, 6.904498],
+        [45.467585, 6.904641],
+        [45.467635, 6.904806],
+        [45.467654, 6.90497],
+        [45.467648, 6.905091],
+        [45.467615, 6.90522],
+        [45.467547, 6.905482],
+        [45.467465, 6.90581],
+        [45.467444, 6.905895],
+        [45.467429, 6.906058],
+        [45.467427, 6.906163],
+        [45.467426, 6.906287],
+        [45.467461, 6.906574],
+        [45.467463, 6.906587],
+        [45.467477, 6.906663],
+        [45.467501, 6.906747],
+        [45.467536, 6.906832],
+        [45.467573, 6.906917],
+        [45.467646, 6.907057],
+        [45.467734, 6.907198],
+        [45.467757, 6.907213],
+        [45.467784, 6.907243],
+        [45.467836, 6.907279],
+        [45.467855, 6.907292],
+        [45.467896, 6.907331],
+        [45.468031, 6.907202],
+        [45.468097, 6.907116],
+        [45.468141, 6.907021],
+        [45.468175, 6.906983],
+        [45.468212, 6.906943],
+        [45.468317, 6.906867],
+        [45.468492, 6.90674],
+        [45.468568, 6.906814],
+        [45.468636, 6.906932],
+        [45.46866, 6.907047],
+        [45.468703, 6.90701],
+        [45.468768, 6.90697],
+        [45.468827, 6.906952],
+        [45.468893, 6.906947],
+        [45.468966, 6.906953],
+        [45.469005, 6.906962],
+        [45.469187, 6.907024]
+      ],
+      "lat": 45.469187,
+      "lng": 6.907024,
+      "distance": 5,
+      "elevation": 320,
+      "hours": "2",
+      "elevationProfile": [{"km": 0.0, "elev": 2086}, {"km": 0.4, "elev": 2159}, {"km": 0.8, "elev": 2224}, {"km": 1.2, "elev": 2316}, {"km": 1.6, "elev": 2384}, {"km": 2.0, "elev": 2386}, {"km": 2.4, "elev": 2386}, {"km": 2.8, "elev": 2383}, {"km": 3.2, "elev": 2293}, {"km": 3.6, "elev": 2187}, {"km": 4.0, "elev": 2134}, {"km": 4.4, "elev": 2082}, {"km": 4.8, "elev": 2082}, {"km": 5.09, "elev": 2086}],
+      "waterSources": [
+        {"km": 4.29, "lat": 45.4660659, "lng": 6.9005458, "osmId": "node/4955223101", "label": "Drinking water (OSM-verified location)"},
+        {"km": 4.92, "lat": 45.4679409, "lng": 6.9072293, "osmId": "node/12154116750", "label": "Drinking water (OSM-verified location)"},
+        {"km": 4.98, "lat": 45.4684731, "lng": 6.9069067, "osmId": "node/5405382663", "label": "Drinking water (OSM-verified location)"}
+      ],
+      "rifugi": [
+        {"km": 0.66, "lat": 45.4695, "lng": 6.89941, "osmId": "node/604307095", "name": "La Savouna"},
+        {"km": 4.43, "lat": 45.46697, "lng": 6.90197, "osmId": "node/468716075", "name": "La Terrachu"},
+        {"km": 4.52, "lat": 45.46741, "lng": 6.9027, "osmId": "node/468716078", "name": "Le Chardonnet"}
+      ],
+      "startPoint": { "lat": 45.469285, "lng": 6.906635, "label": "Tignes le Lac, beside the lower station of the Palafour chairlift (official start)" },
+      "terrainType": "Mountain paths and pasture tracks, a lakeside footpath at the end",
+      "terrainRank": 2,
+      "safetyLevel": "caution",
+      "shadeCoverage": 0,
+      "heatRisk": "moderate",
+      "exposure": false,
+      "surfaceHazards": [
+        "About 2.6 km of T2 mountain path, including the steep descent of the Combe des Militaires (official: \"descente escarpée\")",
+        "Mountain-bike trails cross the area: stay on the footpaths, as the tourist office asks"
+      ],
+      "desc": "A loop from Tignes le Lac up through the pastures of the Bec Rouge plateau to the two Chardonnet lakes at about 2,385 m, where a scene of Luc Besson's Le Grand Bleu was filmed, and back down the Combe des Militaires to the shore of Lac de Tignes. Tignes Information gives 5 km, 320 m of climb and 1 hour 55, and rates it moderate; it is open from June to October, snow permitting.",
+      "tips": "There is no shade and no water on the climb or at the lakes: fill up before you leave and carry water for your dog. The way down by the Combe des Militaires is steep, so keep your dog close there. Herds may graze the Chardonnet alpage in summer. Stay off the mountain-bike trails. There are taps along Lac de Tignes near the end.",
+      "routeNumberStatus": "official-landmark-route",
+      "routeNumberSource": {
+        "provider": "Tignes Information (Apidae)",
+        "name": "Les lacs du Chardonnet (2384m)",
+        "url": "https://www.explore-savoie.com/randonnees-et-balades/les-lacs-du-chardonnet-2384m-6228306/"
+      },
+      "routeNumberGuidance": {
+        "mode": "landmarks",
+        "start": "Start at Tignes le Lac, beside the lower station of the Palafour chairlift (signpost Tignes le Lac, 2,100 m). The chairlift is not needed.",
+        "sequence": "Up through the pastures of the Bec Rouge plateau beside the Chardonnet drag lift, then a fairly steep zigzag climb to the junction for the Aiguille Percée and the Lacs du Chardonnet; past the top of the Chardonnet drag lift and across a plateau to the Bergerie du Chardonnet (2,385 m), then on to the two Chardonnet lakes under the Replat and Grand Huit chairlifts; down the Combe des Militaires to the GR5 above Lac de Tignes, and along the lake back to Tignes le Lac.",
+        "switches": "At the Aiguille Percée junction keep to the Lacs du Chardonnet; at the east end of the smaller lake take the steep path down into the Combe des Militaires; where it meets the GR5 above Lac de Tignes, follow it down to the lake (signpost Lac de Tignes, 2,100 m) and along the shore to the start.",
+        "steps": [
+          { "text": "From the Palafour chairlift at Tignes le Lac, climb gently through the pastures of the Bec Rouge plateau beside the Chardonnet drag lift.", "from": [0] },
+          { "text": "Climb the fairly steep zigzags to the junction for the Aiguille Percée and the Lacs du Chardonnet, and keep to the Lacs du Chardonnet.", "from": [0] },
+          { "text": "Pass the top of the Chardonnet drag lift and cross the plateau to the Bergerie du Chardonnet, then go on to the lakes under the Replat and Grand Huit chairlifts.", "from": [0] },
+          { "text": "From the east end of the smaller lake, take the steep path down the Combe des Militaires to the GR5 above Lac de Tignes.", "from": [0] },
+          { "text": "Follow the path down to Lac de Tignes and along the shore back to Tignes le Lac.", "from": [0] }
+        ],
+        "sources": [
+          { "tag": "board", "label": "Les lacs du Chardonnet (2384m), Tignes Information", "authority": "Tignes Information (Apidae)", "url": "https://www.explore-savoie.com/randonnees-et-balades/les-lacs-du-chardonnet-2384m-6228306/", "reviewedAt": "2026-12-03" }
+        ]
+      },
+      "curated": true,
+      "tier": "route-audited",
+      "reviewedAt": "2026-12-03",
+      "reviewedBy": "ORMA route audit",
+      "routeAudit": {
+        "photo": "Panoramax, casoum, CC BY-SA 4.0, 20 June 2026: the path at the Bergerie du Chardonnet junction, 4 m from the line (replaces a Commons view of the Grand Lac taken from its far shore, 350 m from the line).",
+        "route": "Line rebuilt on OSM ways along the Tignes Information GPX: 5.09 km, closed; official 5 km; guide and line 100% within 25 m of each other. The former line, Tignes' trail-running route n°11 (OSM relation 21021130), is 7.11 km against its sheet's 6.344 km.",
+        "routeNumbers": "Start beside the Palafour chairlift at Tignes le Lac, climb over the Bec Rouge plateau beside the Chardonnet drag lift to the Aiguille Percée – Lacs du Chardonnet junction, on past the Bergerie du Chardonnet to the two lakes, and back down the Combe des Militaires to the GR5 and Lac de Tignes; waymarked, no number of its own (Tignes Information topo).",
+        "mapPoints": "Start at the Tignes le Lac signpost by the Palafour chairlift (OSM node 11503818787), 1 m from the line; taps and huts traced to OSM along the new line.",
+        "elevation": "Official 320 m of climb (ORMA measures 297 m on EU-DEM); profile recomputed for the new line."
+      },
+      "graduation": { "status": "verified", "required": ["photo", "route", "routeNumbers", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"], "completed": ["photo", "route", "routeNumbers", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"], "blockers": {} },
+      "verified": {
+        "categories": ["water", "heat", "exposure", "livestock", "surfaceHazards", "access"],
+        "sources": [
+          "Tignes Information, Les lacs du Chardonnet (2384m), explore-savoie 6228306 (updated 27 May 2026): 5 km, 320 m, 1h55, loop, waymarked, dogs accepted, open 1 June – 31 October",
+          "IGN Géoplateforme WFS (patrinat): outside the Vanoise national park core, the Tignes-Champagny national nature reserve and the Natura 2000 sites Massif de la Vanoise, Caricion and La Vanoise",
+          "OpenStreetMap ways along the official GPX: rebuilt line, about 2.6 km tagged sac_scale=mountain_hiking, no road, taps on the lakeside",
+          "Ground heights: EU-DEM 25 m via opentopodata, every 100 m, 10 m threshold"
+        ],
+        "date": "2026-12-03"
+      },
+      "sourceLinks": [
+        { "label": "Tignes Information, Les lacs du Chardonnet (2384m)", "url": "https://www.explore-savoie.com/randonnees-et-balades/les-lacs-du-chardonnet-2384m-6228306/" },
+        { "label": "Official GPX (guide for the rebuilt line)", "url": "https://static.apidae-tourisme.com/filestore/objets-touristiques/plans/234/189/41598442/22+Les+Lacs+du+Chardonnet+2+384+m.gpx" },
+        { "label": "IGN Géoplateforme protected-area layers (WFS)", "url": "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" }
+      ]
+    },
+    'osm-14379937': {
+      // Correction, 3 December 2026 (sweep 3; not a verification: no photograph of the walk exists, only car and winter frames).
+      // Every point of the line lies in Montricher-Albanne, around Albanne and the Karellis cross-country tracks, not in Valloire
+      // as the import guessed (OSM / Nominatim at the start and at two points along the loop).
+      area: 'Albanne, Montricher-Albanne',
+      desc: 'A 5 km loop near Albanne (Montricher-Albanne), imported from the OpenStreetMap hiking network (trail 25). Passed automated dog-suitability screening: no via ferrata, ladders, or alpine-grade (T3+) sections on record. Direction shown climbs more gradually (computed from elevation data).'
+    },
     'osm-7548201': {
-      // Correction, 28 November 2026 (not a verification: no photograph of the walk exists within a kilometre; the nearest
-      // are dashcam frames of the SS52 valley road). Every point of the line lies in Lozzo di Cadore, not Auronzo (OSM /
-      // Nominatim at nine points); the CAI Lozzo leaflet starts it at Vara dela Scòla above Lozzo (6.5 km, 650 m).
+      // Hand verification, 3 December 2026 (sweep 3). Photo: the Col de la Mitralia First World War bunker above Val Campiviei
+      // (Commons, Ddm-dolomitico), 2.2 km from the line, on the owner's decision of 3 December 2026 to accept it (no
+      // photograph of the walk exists within a kilometre). Route: Anello di Ciampeviei, waymark 69 (white-green Anelli e Vie
+      // flag), in the Anelli e Vie leaflet of the Comune and CAI of Lozzo di Cadore (ed. 2010): from Vara dela Scòla, 6.5 km,
+      // 650 m up. The line is OSM relation 7548201 (9 ways, from "Vara de la Scola", ref 69, cai_scale E), a loop on an 803 m
+      // stem; the stored line stopped where the loop rejoins the stem, so the walk back down the stem is added. Walked whole
+      // it is 8.0 km with about 726 m up, which does not match the leaflet's 6.5 km and 650 m, so the figures are measured by
+      // ORMA (EU-DEM 25 m via opentopodata, every 100 m, 10 m threshold; DIN 33466). The leaflet's optional detour to Croda
+      // Bassa is not part of the ring. Mostly in Lozzo di Cadore (about 230 m of the climb runs on the Auronzo boundary);
+      // Lozzo's police regulation (2018, art. 39) requires a lead on every public place, paths included. No Natura 2000 site
+      // on the line (Regione Veneto layer): IT3230089 is about 360 m away. About 6.8 km is OSM mountain path (T2): caution line.
       area: 'Lozzo di Cadore',
-      desc: 'A 7.1 km route near Lozzo di Cadore, imported from the OpenStreetMap hiking network (trail 69). Passed automated dog-suitability screening: no via ferrata, ladders, or alpine-grade (T3+) sections on record.'
+      path: [[46.521378,12.457337], [46.521633,12.457371], [46.521886,12.457229], [46.521928,12.457322], [46.521833,12.457623], [46.521637,12.458067], [46.52158,12.458697], [46.521389,12.459081], [46.521364,12.45927], [46.52139,12.459903], [46.52117,12.460493], [46.520959,12.461523], [46.521021,12.461585], [46.521093,12.461502], [46.521126,12.461315], [46.521476,12.460937], [46.52165,12.460918], [46.522008,12.460725], [46.522331,12.460722], [46.522493,12.46065], [46.522753,12.460609], [46.523026,12.460725], [46.523114,12.460835], [46.523295,12.461298], [46.523985,12.461819], [46.524037,12.461982], [46.524096,12.462039], [46.524175,12.461915], [46.524279,12.461875], [46.524345,12.461931], [46.524411,12.462073], [46.524575,12.462183], [46.52464,12.462207], [46.524694,12.46213], [46.52497,12.46225], [46.52495,12.461955], [46.525061,12.461969], [46.52507,12.461864], [46.525015,12.461709], [46.525031,12.461483], [46.525184,12.461435], [46.525531,12.461548], [46.525514,12.461382], [46.525428,12.461186], [46.525363,12.460904], [46.525422,12.460698], [46.525503,12.460864], [46.525586,12.46073], [46.525677,12.460786], [46.52585,12.460789], [46.526038,12.460556], [46.526131,12.460591], [46.526179,12.460425], [46.526114,12.460154], [46.526204,12.459497], [46.52626,12.45947], [46.526322,12.45973], [46.52638,12.459773], [46.526453,12.459516], [46.526524,12.45965], [46.526601,12.459609], [46.526653,12.459462], [46.526795,12.459336], [46.526957,12.45955], [46.527092,12.459534], [46.527193,12.459215], [46.527252,12.459242], [46.527245,12.459068], [46.527326,12.459057], [46.527473,12.459146], [46.527413,12.458931], [46.52763,12.459017], [46.527665,12.458963], [46.527632,12.458776], [46.527687,12.458704], [46.527739,12.45873], [46.527757,12.458651], [46.527746,12.458168], [46.527946,12.457808], [46.527951,12.457709], [46.527809,12.457436], [46.527807,12.457285], [46.527865,12.45721], [46.527969,12.456946], [46.528075,12.456904], [46.528055,12.456788], [46.528093,12.456742], [46.52825,12.456708], [46.5282,12.456576], [46.528248,12.45653], [46.528314,12.456554], [46.528312,12.456431], [46.52842,12.456432], [46.528374,12.456306], [46.528416,12.456237], [46.528391,12.45618], [46.528508,12.456082], [46.528861,12.456022], [46.528931,12.456042], [46.52894,12.455982], [46.529112,12.456037], [46.529136,12.455979], [46.529099,12.455891], [46.528882,12.455765], [46.528813,12.455667], [46.528997,12.455643], [46.528969,12.455566], [46.528612,12.455278], [46.528561,12.455159], [46.528543,12.455015], [46.528597,12.454939], [46.529017,12.455191], [46.529078,12.455137], [46.529102,12.454963], [46.529059,12.454759], [46.529122,12.454651], [46.529401,12.454501], [46.529491,12.45449], [46.529608,12.454329], [46.529787,12.454303], [46.530032,12.453986], [46.530073,12.453887], [46.530155,12.453199], [46.530082,12.452604], [46.530145,12.452231], [46.530259,12.45211], [46.530397,12.451836], [46.530513,12.451273], [46.530715,12.451057], [46.531193,12.450428], [46.531294,12.450364], [46.531423,12.450204], [46.531599,12.449822], [46.531829,12.449742], [46.531898,12.44977], [46.531911,12.449699], [46.531853,12.449593], [46.531735,12.449495], [46.531649,12.449362], [46.531682,12.448929], [46.531654,12.448809], [46.531669,12.448721], [46.531733,12.448551], [46.531832,12.448431], [46.53191,12.448113], [46.532,12.447941], [46.532039,12.447569], [46.532103,12.447351], [46.532236,12.447126], [46.532302,12.447094], [46.532356,12.446973], [46.53262,12.446646], [46.53261,12.446445], [46.532502,12.446381], [46.532312,12.446357], [46.532245,12.446003], [46.531709,12.444947], [46.53167,12.444979], [46.531336,12.444076], [46.530732,12.443388], [46.530511,12.443087], [46.530294,12.442698], [46.529712,12.441302], [46.529577,12.440921], [46.529577,12.440611], [46.529535,12.440663], [46.529508,12.44062], [46.5295,12.440407], [46.529426,12.440298], [46.529314,12.440281], [46.52929,12.440236], [46.52918,12.440192], [46.528951,12.439975], [46.528878,12.439989], [46.528624,12.440255], [46.528518,12.440434], [46.528296,12.44069], [46.528203,12.441026], [46.528085,12.441005], [46.528123,12.441168], [46.528085,12.441307], [46.528111,12.441475], [46.528223,12.441762], [46.528422,12.442062], [46.528546,12.442441], [46.528557,12.44273], [46.528498,12.442886], [46.528576,12.443645], [46.528519,12.443885], [46.528683,12.444102], [46.528745,12.44431], [46.528752,12.444572], [46.5286,12.444827], [46.528401,12.445367], [46.528238,12.445576], [46.527625,12.44602], [46.527407,12.446108], [46.527093,12.446346], [46.526843,12.446673], [46.5267,12.446737], [46.526523,12.446985], [46.526304,12.447187], [46.526137,12.447621], [46.526049,12.447734], [46.525724,12.447927], [46.525701,12.448036], [46.525796,12.448105], [46.525778,12.448199], [46.525689,12.448302], [46.525095,12.44837], [46.524829,12.448511], [46.524049,12.448496], [46.523619,12.448741], [46.523363,12.448987], [46.523224,12.44907], [46.522933,12.449076], [46.522902,12.44912], [46.522987,12.449217], [46.522621,12.44954], [46.521881,12.449949], [46.521735,12.449963], [46.521594,12.450129], [46.521422,12.450201], [46.521166,12.450224], [46.520871,12.450475], [46.520079,12.450333], [46.519906,12.450191], [46.519991,12.450382], [46.520181,12.450663], [46.520462,12.450956], [46.520917,12.450933], [46.521032,12.450987], [46.521373,12.450884], [46.521668,12.45073], [46.521849,12.450781], [46.522135,12.450966], [46.522393,12.450767], [46.522788,12.45096], [46.522888,12.451072], [46.523061,12.451159], [46.523323,12.45118], [46.523519,12.451067], [46.523814,12.451067], [46.524131,12.45125], [46.524301,12.451282], [46.524607,12.451132], [46.525087,12.451057], [46.525312,12.451212], [46.525561,12.451189], [46.525859,12.45123], [46.525952,12.451189], [46.526104,12.451242], [46.526288,12.451199], [46.526441,12.451058], [46.526475,12.451189], [46.526509,12.451212], [46.526567,12.45113], [46.526605,12.451145], [46.526692,12.451409], [46.526691,12.451526], [46.526566,12.451914], [46.526592,12.452364], [46.526559,12.452516], [46.526331,12.452701], [46.52627,12.453034], [46.526286,12.453311], [46.526352,12.453539], [46.52644,12.453711], [46.526267,12.454006], [46.526094,12.454129], [46.52569,12.454531], [46.525516,12.454775], [46.525343,12.455159], [46.525265,12.455585], [46.525142,12.455867], [46.525164,12.455963], [46.525146,12.45621], [46.525083,12.456623], [46.525136,12.457226], [46.525099,12.457416], [46.52502,12.457518], [46.52485,12.457545], [46.524417,12.457735], [46.524363,12.457867], [46.524489,12.458036], [46.524557,12.458229], [46.524636,12.458942], [46.52452,12.459585], [46.524542,12.459773], [46.524417,12.460658], [46.524448,12.460778], [46.524376,12.461006], [46.524138,12.461288], [46.523893,12.461737], [46.523295,12.461298], [46.523114,12.460835], [46.523026,12.460725], [46.522753,12.460609], [46.522493,12.46065], [46.522331,12.460722], [46.522008,12.460725], [46.52165,12.460918], [46.521476,12.460937], [46.521126,12.461315], [46.521093,12.461502], [46.521021,12.461585], [46.520959,12.461523], [46.52117,12.460493], [46.52139,12.459903], [46.521364,12.45927], [46.521389,12.459081], [46.52158,12.458697], [46.521637,12.458067], [46.521833,12.457623], [46.521928,12.457322], [46.521886,12.457229], [46.521633,12.457371], [46.521378,12.457337]],
+      lat: 46.521378,
+      lng: 12.457337,
+      distance: 8,
+      elevation: 726,
+      hours: '5',
+      routeShape: 'lollipop',
+      routeShapeNote: 'A loop on a short stem: from Vara dela Scòla past the barns of Velèza to a fork, up the old military mule track past Trìbol to the high point near Col di Villapiccola, down to the Casone di Campiviei, across the slope and the Rin de Veleza to the Masaré beech wood, back to the fork and the same way to the start.',
+      elevationProfile: [{ km: 0, elev: 904 }, { km: 0.4, elev: 879 }, { km: 0.8, elev: 1001 }, { km: 1.2, elev: 1093 }, { km: 1.6, elev: 1181 }, { km: 2, elev: 1401 }, { km: 2.4, elev: 1474 }, { km: 2.8, elev: 1521 }, { km: 3.2, elev: 1516 }, { km: 3.6, elev: 1489 }, { km: 4, elev: 1480 }, { km: 4.4, elev: 1454 }, { km: 4.8, elev: 1397 }, { km: 5.2, elev: 1264 }, { km: 5.6, elev: 1222 }, { km: 6, elev: 1173 }, { km: 6.4, elev: 1157 }, { km: 6.8, elev: 1072 }, { km: 7.2, elev: 1001 }, { km: 7.6, elev: 879 }, { km: 8, elev: 904 }],
+      startPoint: { lat: 46.521378, lng: 12.457337, label: 'Vara dela Scòla, the car park at the end of the road from the Cornon bridge at Tre Ponti, the leaflet’s start' },
+      routeNumberSource: { provider: 'Comune di Lozzo di Cadore and CAI Sez. di Lozzo di Cadore, Anelli e Vie leaflet (ed. 2010)', name: 'Anello di Ciampeviei (sv. 69)', url: 'https://www.lozzodicadore.eu/doc/pieghevoli/anelli-di-lozzo-di-cadore-descrizione.pdf' },
+      routeNumberGuidance: {
+        mode: 'landmarks',
+        start: 'Start at Vara dela Scòla, the car park at the end of the road that leaves the valley at the Cornon bridge at Tre Ponti, 3 km by car from Lozzo.',
+        sequence: 'Waymark 69 (a 69 on a white-and-green flag) all the way: past the barns of Velèza to a fork, up the old military mule track past Trìbol to the high point near Col di Villapiccola, down to the Casone di Campiviei, across the slope and the Rin de Veleza to the Masaré beech wood, back to the fork and down the way you came.',
+        switches: 'At the fork about 0.8 km from the start, take the path climbing north past Trìbol; you come back to the same fork from the Masaré side at about 7.2 km and turn down to the car park.',
+        steps: [
+          { text: 'From the car park at Vara dela Scòla, follow waymark 69 (a 69 on a white-and-green flag) past the barns of Velèza to a fork, about 0.8 km.', from: [0, 1] },
+          { text: 'At the fork, take the path climbing north past Trìbol: the old military mule track climbs steeply through the woods for about 2 km to the high point, about 1,520 m, near Col di Villapiccola.', from: [0, 1] },
+          { text: 'Go down the steep track to the Casone di Campiviei, at about 3.7 km.', from: [0, 1] },
+          { text: 'From the casone, follow path 69 across the slope and over the Rin de Veleza to the Masaré beech wood, at about 6.6 km.', from: [0, 1] },
+          { text: 'Go down from Masaré to the fork and walk back the same way past Velèza to the car park.', from: [0, 1] }
+        ],
+        sources: [
+          { tag: 'register', label: 'Anelli e Vie di Lozzo di Cadore, short descriptions: Anello di Ciampeviei (sv. 69), from Vara dela Scòla up the old military mule track, past the Casone di Ciampeviei, across the rio Velèza to the Masaré beech wood and back to the tabià di Velèza', authority: 'Comune di Lozzo di Cadore and CAI Sez. di Lozzo di Cadore', url: 'https://www.lozzodicadore.eu/doc/pieghevoli/anelli-di-lozzo-di-cadore-descrizione.pdf', reviewedAt: '2026-12-03' },
+          { tag: 'map', label: 'OpenStreetMap relation 7548201 (Anello di Ciampeviei, ref 69, from Vara de la Scola)', authority: 'OpenStreetMap', url: 'https://www.openstreetmap.org/relation/7548201', reviewedAt: '2026-12-03' }
+        ]
+      },
+      terrainType: 'Mountain paths (about 6.9 km) and steep forest tracks (1 km)',
+      terrainRank: 3,
+      safetyLevel: 'caution',
+      waterSources: [],
+      rifugi: [],
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: 'Commons, Ddm-dolomitico, CC BY-SA 4.0: the Col de la Mitralia First World War machine-gun bunker (post P6) above Val Campiviei, 29 September 2004, geotagged 2.2 km from the line. Not a view of the walk; accepted on the owner’s decision of 3 December 2026.',
+        route: 'OSM relation 7548201, waymark 69 (9 ways, no gap): a loop of 6.4 km on a stem of 803 m walked both ways, 8.0 km in all. The leaflet’s Vara dela Scòla start, Velèza, the Casone di Campiviei (11 m) and Masaré (39 m) lie on or beside the line.',
+        routeNumbers: 'Waymark 69, the Anelli e Vie mark of Lozzo di Cadore (a 69 on a white-and-green flag), the whole way: from the car park at Vara dela Scòla past Velèza to the fork, up past Trìbol to the high point, down to the Casone di Campiviei, across the Rin de Veleza to Masaré and back to the fork and the car park. The leaflet lists this ring as “Anello di Ciampeviei (sv. 69)”.',
+        mapPoints: 'Start at the car park at Vara dela Scòla, the end of the road from the Cornon bridge (the leaflet’s start; the line begins there). Velèza km 0.3, Trìbol km 1.1, Casone di Campiviei km 3.7, Masaré km 6.6. No drinking fountain is mapped.',
+        elevation: 'The leaflet gives about 6.5 km and 650 m up, which the line walked whole does not match (8.0 km). Measured by ORMA: 8.0 km, about 726 m up and down between 879 and 1,542 m, 4 h 55 min by DIN 33466 (EU-DEM 25 m via opentopodata, every 100 m, 10 m threshold).'
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          'Comune di Lozzo di Cadore, CAI Sez. di Lozzo di Cadore and Comunità Montana Centro Cadore, Anelli e Vie di Lozzo di Cadore, short descriptions (ed. 2010): Anello di Ciampeviei (sv. 69), start Vara dela Scòla, about 6.5 km and 650 m up',
+          'OpenStreetMap relation 7548201 and its ways: about 6.9 km of path (6.8 km graded mountain hiking, T2; cai_scale E) and 1.1 km of track, including about 410 m of steep track (incline 40%) down to the Casone di Campiviei; no road, via ferrata or ladder',
+          'Comune di Lozzo di Cadore, Regolamento di Polizia Urbana (2018), art. 39: dogs on a lead along all roads and in every public place or place open to the public, paths included; a lead of at most 1.5 m on roads and in the village',
+          'Comune di Auronzo di Cadore (about 230 m of the climb runs on its boundary): no dog rule found online, so the national rule applies',
+          'Regione del Veneto, Natura 2000 perimeters (IDT WFS): no site on the line; IT3230089 Dolomiti del Cadore e del Comelico about 360 m away',
+          'OpenStreetMap woodland: about 93% of the line under trees',
+          'Ground heights: EU-DEM 25 m via opentopodata, every 100 m, 10 m threshold; walking time by DIN 33466'
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 93,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ['About 6.8 km of mountain path (T2), with a long steep climb on an old military mule track: rougher and steeper in places, for sure-footed walkers and dogs', 'A very steep forest track (about 40%) down to the Casone di Campiviei', 'Ticks are common in these woods: check your dog after the walk'],
+      shadeDescription: 'Almost all in the woods: pine and larch on the climb, spruce and beech on the way round by Masaré.',
+      terrainDescription: 'A demanding ring at 880–1,540 m above Lozzo di Cadore on mountain paths and steep forest tracks, with no roads, ladders or equipped sections; most of the 726 m of climbing comes in one steep pull up the old mule track.',
+      waterDescription: 'No drinking fountain is mapped on the loop; the path crosses the Rin de Veleza stream. Carry water for your dog.',
+      dogNotes: 'Keep your dog on a lead the whole way: Lozzo di Cadore requires one on all its paths and public places, and a lead of at most 1.5 m on roads and in the village. Carry a muzzle (national rule).',
+      tips: 'Drive over the Cornon bridge at Tre Ponti and up the road to its end at Vara dela Scòla. The ring is about 8 km with some 730 m of climbing: allow five hours, and take water for your dog. Climb past Trìbol first, as the leaflet describes, so the steep mule track is walked uphill.',
+      sourceLinks: [
+        { label: 'Comune and CAI of Lozzo di Cadore, Anelli e Vie short descriptions (PDF)', url: 'https://www.lozzodicadore.eu/doc/pieghevoli/anelli-di-lozzo-di-cadore-descrizione.pdf' },
+        { label: 'Lozzo di Cadore, Anello di Ciampeviei (sv. 69)', url: 'https://www.lozzodicadore.eu/sito/node/196' },
+        { label: 'Comune di Lozzo di Cadore, Regolamento di Polizia Urbana (Art. 39, dogs)', url: 'https://lozzo-di-cadore-api.municipiumapp.it/s3/3676/allegati/regolamento-polizia-urbana-2018.pdf' },
+        { label: 'Regione del Veneto, Natura 2000 perimeters (IDT geoservice)', url: 'https://idt2-geoserver.regione.veneto.it/geoserver/ows?service=WFS&request=GetCapabilities' },
+        { label: 'OpenStreetMap relation 7548201', url: 'https://www.openstreetmap.org/relation/7548201' }
+      ],
+      desc: 'A wooded ring above Lozzo di Cadore on waymark 69: up an old military mule track past Trìbol, down to the Casone di Campiviei and back through the Masaré beech wood. The Comune and CAI of Lozzo give about 6.5 km and 650 m; walked whole from the car park it is 8 km with about 730 m of climbing and five hours, as measured by ORMA.'
     },
     'osm-11795103': {
       // Hand verification, 28 November 2026. Figures measured by ORMA (owner, 23 November 2026: no authority publishes a climb
@@ -12508,8 +13396,9 @@
       // line matches the province register within 8 m. Kastelruth's
       // Ortspolizeiordnung Art. 13 sets no leash rule, the Seiser Alm and
       // Kastelruth landscape plans say nothing on dogs, and no park is crossed,
-      // so the national ordinance supplies the lead rule. Same walk as the
-      // curated geotrail-bulla entry.
+      // so the national ordinance supplies the lead rule. The curated
+      // geotrail-bulla entry was the same walk: retired as its duplicate on
+      // 3 December 2026 (owner), its old address now redirects here.
       area: 'Kastelruth / Castelrotto (Pufels / Bulla)',
       distance: 7,
       elevation: 345,
@@ -41272,73 +42161,6 @@
       ],
       desc: 'A historic walk on the old postal path from Lajen to St. Ulrich in Gröden, once used by postmen and traders: through the meadows and farms of the Lajen sunny slope, past Tschöfas and St. Peter, with the Langkofel ahead. The official route lists 11.9 km and 500 m of ascent.'
     },
-    'osm-14987412': {
-      // Correction, 24 October 2026: the record had no climb profile; it is measured on the published line, so the page and its
-      // ORMA illustration can show it.
-      // Correction, 2 November 2026: no authority publishes a climb for this loop, so it is measured the way the
-      // importer measures every OSM walk: 80 Open-Meteo heights along the line, median-smoothed, rises over 2 m
-      // summed (223 m). The line stops 400 m short of its start, 7 m higher, so the way down is 216 m.
-      elevation: 223,
-      descent: 216,
-      "elevationProfile": [
-        {
-          "km": 0,
-          "elev": 891
-        },
-        {
-          "km": 0.7,
-          "elev": 833
-        },
-        {
-          "km": 1.3,
-          "elev": 834
-        },
-        {
-          "km": 1.9,
-          "elev": 885
-        },
-        {
-          "km": 2.6,
-          "elev": 901
-        },
-        {
-          "km": 3.2,
-          "elev": 911
-        },
-        {
-          "km": 4,
-          "elev": 836
-        },
-        {
-          "km": 4.5,
-          "elev": 851
-        },
-        {
-          "km": 5.1,
-          "elev": 916
-        },
-        {
-          "km": 5.7,
-          "elev": 923
-        },
-        {
-          "km": 6.4,
-          "elev": 868
-        },
-        {
-          "km": 7,
-          "elev": 874
-        },
-        {
-          "km": 7.7,
-          "elev": 904
-        },
-        {
-          "km": 8.3,
-          "elev": 898
-        }
-      ]
-    },
     'osm-6601608': {
       // Hand audit: 24 October 2026, verified on arrival (new-trail batch 8).
       // The official nature trail of Sand in Taufers, built by the commune and
@@ -51173,71 +51995,6 @@
       ],
       desc: 'A loop round the churches and chapels of Brunate, above Como, up an old mule track to San Maurizio and the Volta lighthouse. The portal lists 5.49 km and 300 m of ascent.'
     },
-    'lario-pognana-lario-e-le-sculture-simposio': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 0.06 (58 m), km 3.28 (62 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
-      // Hand audit: 27 October 2026, verified on arrival (new-trail Lombardy batch 1).
-      // in-Lombardia, the official tourism portal of Regione Lombardia: “Percorso delle sculture: Simposio Internazionale di Scultura” by Lago di Como GAL, drawn on 37 OSM ways along its published GPX
-      // (data/board-line-routes.geojson). Communes: Pognana Lario (Unione Lario e Monti rule, lead).
-      // No Natura 2000 site, park, reserve, local park or natural monument on the line or within 100 m (Regione Lombardia geoportal).
-      area: 'Pognana Lario – Quarzano – Canzaga, Lake Como',
-      distance: 4.2,
-      elevation: 160,
-      hours: '2',
-      routeShape: 'loop',
-      routeShapeNote: 'A loop from the town hall down to the lakeshore and back up through the hamlets on the old Strada Regia, past the ten sculptures carved at the 1986 symposium.',
-      curated: true,
-      tier: 'under-review',
-      reviewedAt: '2026-10-27',
-      reviewedBy: 'ORMA route audit',
-      routeAudit: {
-        photo: 'Lake Como from the village of Pognana Lario, on the walk, in late September (Sigoise, CC BY-SA 4.0), 6 m from the line.',
-        route: 'Official loop 4.2 km from Pognana Lario town hall, as in-Lombardia, the official tourism portal of Regione Lombardia publishes it; the stored line is drawn on 37 OSM ways along the published GPX, 3.9 km, with 98% of the published line within 25 m of it.',
-        routeNumbers: 'From the town hall (sculptures 1–3) left along the provincial road towards Como, then right down the mule track of via Imbarcadero and via San Fedele to the lakeshore (sculpture 4); about 500 m along the lakeside mule track, back up to the provincial road and along it for about 400 m towards Bellagio (sculpture 5); on the mule track through the village to the church of San Miro (sculpture 6), along the Strada Regia towards Canzaga under the houses of the Ponte delle Capre to the church of the Santissima Trinità (sculpture 7); down via Aldo Moro (sculptures 8 and 9), a few metres along the provincial road towards Como (sculpture 10), and back by via Giacomo Matteotti to the town hall.',
-        mapPoints: 'Start at the published start; drinking water at km 1.5 and at km 2.5 (OSM nodes 6184881395, 2386979266).',
-        elevation: 'Official 4.2 km, 160 m up and 160 m down, 2 h (in-Lombardia, the official tourism portal of Regione Lombardia, itinerary by Lago di Como GAL). The stored line follows the published GPX.'
-      },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 0.06 (58 m), km 3.28 (62 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
-      verified: {
-        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
-        sources: [
-          'in-Lombardia, the official tourism portal of Regione Lombardia, “Percorso delle sculture: Simposio Internazionale di Scultura” (itinerary by Lago di Como GAL, with its GPX)',
-          'Unione dei Comuni Lario e Monti, Regolamento di Polizia Urbana (Assembly deliberation 17 of 29 October 2007), Art. 27, published by Comune di Pognana Lario: dogs off their owner’s property on a lead, at most 1 m for large or aggressive dogs',
-          'Regione Lombardia, Regolamento regionale 13 aprile 2017 n. 2: its lead-and-muzzle rule (Art. 23) covers only animals visiting care homes and hospitals, so it sets nothing for paths',
-          'Regione Lombardia geoportal layers (Rete_Natura_2000 ZSC/SIC and ZPS, Parchi_Regionali_Nazionali, Parchi_Naturali, Riserve_Naturali, PLIS, Monumenti_Naturali): no Natura 2000 site, park, reserve, local park or natural monument on the line or within 100 m (positive control: Val di Mello IT2040020)',
-          'OpenStreetMap ways along the published line (37 ways), road, surface, woodland and water data'
-        ],
-        date: '2026-10-27'
-      },
-      shadeCoverage: 3,
-      heatRisk: 'high',
-      exposure: false,
-      surfaceHazards: ['About 400 m on the lakeside provincial road, which has narrow verges and traffic: keep your dog on a short lead', 'Cobbled mule tracks and steps', 'The lakeside path: keep your dog out of the water near boats'],
-      terrainType: 'Village lanes, cobbled mule tracks and a lakeside path',
-      shadeDescription: 'Almost no shade: the walk runs along sunny lanes, the lakeshore and the road.',
-      terrainDescription: 'A short loop at 200–340 m on the east shore of the Como branch of the lake, between the old hamlets of Pognana Lario and the water.',
-      waterDescription: 'Drinking fountains at km 1.5 and at km 2.5; places to eat at the start and on the way.',
-      dogNotes: 'Pognana Lario requires a lead whenever a dog is out of its home, no longer than 1 m for large dogs. Clean up after your dog.',
-      tips: 'Start at the town hall in Pognana Lario: 4.2 km and 160 m of climbing, about two hours. Keep your dog on a short lead, above all on the 400 m of provincial road, and carry a muzzle. There is little shade: avoid midday in summer.',
-      sourceLinks: [
-        { label: 'in-Lombardia, Percorso delle sculture: Simposio Internazionale di Scultura', url: 'https://www.in-lombardia.it/itinerari/pognana-lario-e-le-sculture-simposio' },
-        { label: 'in-Lombardia, Percorso delle sculture: Simposio Internazionale di Scultura: GPX', url: 'https://www.in-lombardia.it/sites/default/files/itinerari/gpx/424629/Pognana-GPX.gpx' },
-        { label: 'Comune di Pognana Lario, Regolamento di Polizia Urbana (Unione Lario e Monti)', url: 'https://www.comune.pognanalario.co.it/amministrazione/documenti_e_dati/atti_normativi/documento_77.html' },
-        { label: 'Regione Lombardia, Regolamento regionale 2/2017 (animali d’affezione)', url: 'https://normelombardia.consiglio.regione.lombardia.it/normelombardia/Accessibile/main.aspx?view=showdoc&iddoc=rr002017041300002' },
-        { label: 'Regione Lombardia geoportal, protected-area services (Natura 2000, parks, reserves, PLIS, natural monuments)', url: 'https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente' },
-        { label: 'OpenStreetMap contributors', url: 'https://www.openstreetmap.org/copyright' }
-      ],
-      startPoint: { lat: 45.879656, lng: 9.157744, label: 'Pognana Lario town hall, the published start' },
-      waterSources: [
-        { km: 1.5, lat: 45.8851922, lng: 9.1571622, osmId: 'node/6184881395', label: 'Drinking fountain' },
-        { km: 2.5, lat: 45.8780158, lng: 9.1589027, osmId: 'node/2386979266', label: 'Drinking fountain' }
-      ],
-      rifugi: [
-        { km: 0, lat: 45.87939, lng: 9.15772, osmId: 'node/2390011594', name: 'Peppo\'s Bar' },
-        { km: 3.2, lat: 45.87568, lng: 9.15724, osmId: 'node/2390011593', name: 'La Meridiana' }
-      ],
-      desc: 'A short loop from the town hall of Pognana Lario down to the lake and back along the old Strada Regia, past the ten stone sculptures of the 1986 symposium. The portal lists 4.2 km and 160 m of ascent.'
-    },
     'lario-alla-ricerca-di-un-panorama-unico': {
       // Seal restored 30 October 2026: the drawn line went out and straight back at km 5.03 (81 m), a step the board's own line never takes (it never comes within 25 m of the turn), so that stretch was cut.
       // The line is now 7.9 km on 20 OSM ways with 100% of the board's line within 25 m of it, and it passes the board-walk bar.
@@ -52865,8 +53622,11 @@
       desc: 'An easy loop round the two Fusine lakes below the Mangart, through beech and spruce forest and over a moraine ridge, back along the lakeside promenade. PromoTurismoFVG lists 5.4 km and 104 m of ascent.'
     },
     'fvg-ta-lipa-pot-corto': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 0.48 (159 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 3 December 2026 (sweep 3), on the owner's decision of 3 December 2026: the turn-back at km 0.48 is the
+      // side trip to the Potok waterfall, which the board's directions name ("la cascata del Potok. Lasciata la cascata alle
+      // spalle, si prosegue") and the board's own GPX turns 48 m from (OSM node 4545270000), declared in sideTrips. The
+      // 466 m of tertiary road (Via Udine 394 m in three short stretches at the Stolvizza ends, Via Flavia 72 m) are short
+      // village-street stretches in Stolvizza and pass. About 3.1 km of the 5.4 km line is OSM mountain path (T2): caution line.
       // Hand audit: 27 October 2026, verified on arrival (Friuli Venezia Giulia batch 1).
       // PromoTurismoFVG’s walk “Ta Lipa Pot - Percorso breve” (its verified Outdooractive account, author Parco Naturale Prealpi Giulie). The line is drawn
       // on 22 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -52878,9 +53638,10 @@
       hours: '1.75',
       routeShape: 'loop',
       routeShapeNote: 'A loop from Stolvizza down to the Potok waterfall, along the stream through pine forest past the Casa Resiana to the hamlet of Zamlin, and back up through the woods to Stolvizza.',
+      sideTrips: [{ km: 0.48, note: 'Down to the Potok waterfall and back to the path: the board’s directions go to the waterfall and then leave it behind, and the board’s own line turns at the waterfall.' }],
       curated: true,
-      tier: 'under-review',
-      reviewedAt: '2026-10-27',
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'Autumn woods and meadows below the Julian Prealps seen from the valley floor at Stolvizza, beside the loop, on 11 October 2025 without snow (Ajznponar, CC0), 2 m from the line.',
@@ -52889,23 +53650,24 @@
         mapPoints: 'Start at Via Pustigost by the bar-trattoria All’arrivo, Stolvizza di Resia, the board’s start; drinking water none mapped.',
         elevation: 'Official 5.5 km, 152 m up and 152 m down, 1 h 45 min, highest point 584 m, lowest 431 m (PromoTurismoFVG, author Parco Naturale Prealpi Giulie).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 0.48 (159 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
-          'PromoTurismoFVG, Ta Lipa Pot - Percorso breve (its verified Outdooractive account “Friuli Venezia Giulia”, linked from turismofvg.it; author Parco Naturale Prealpi Giulie)',
+          'PromoTurismoFVG, Ta Lipa Pot - Percorso breve (its verified Outdooractive account “Friuli Venezia Giulia”, linked from turismofvg.it; author Parco Naturale Prealpi Giulie), status open, grade T2, re-read 3 December 2026',
+          'OpenStreetMap node 4545270000 (Potok waterfall), 48 m from the turn of the board’s line at km 0.48; about 3.1 km of the line on ways tagged mountain hiking (T2)',
           'Comune di Resia publishes no dog rule (its waste regulation, article 13, only requires picking up droppings), so the national rule applies',
           'Ministero della Salute, Ordinanza 6 agosto 2013 on dog aggression, extended by the Ordinanza of 16 July 2026: a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried',
           'Regione Friuli Venezia Giulia, LR 20/2012 art. 21: a lead in urban areas and places open to the public; not required in open country and the mountains outside parks and nature areas',
           'Regione Friuli Venezia Giulia protected-area layers (SITI_PROT WFS: regional parks, regional and state reserves, biotopes, communal parks, SIC/ZSC and ZPS): none on the line or within 300 m',
           'OpenStreetMap ways along the published line (22 ways), road, surface, woodland and water data'
         ],
-        date: '2026-10-27'
+        date: '2026-12-03'
       },
       shadeCoverage: 51,
       heatRisk: 'moderate',
       exposure: false,
-      surfaceHazards: ['A steep descent over rocks and gravel to the Potok waterfall', 'Short stretches on a quiet tarred road through Zamlin', 'Ticks are common in the region: check your dog after the walk'],
+      surfaceHazards: ['About 3.1 km of mountain path (T2) along the stream and up through the woods: rougher and steeper in places, for sure-footed walkers and dogs', 'A steep descent over rocks and gravel to the Potok waterfall', 'Short stretches on village streets in Stolvizza (about 0.5 km, with local traffic) and on a quiet tarred road through Zamlin','Ticks are common in the region: check your dog after the walk'],
       terrainType: 'Forest paths, dirt roads and short stretches of tarred road',
       shadeDescription: 'About half shaded: the stream and the climb back to Stolvizza run through pine and beech woods; the meadows and the road through Zamlin are open.',
       terrainDescription: 'A short loop at 430–585 m round Stolvizza in Val Resia, down to the Potok waterfall and along the stream through pine forest, past meadows and the hamlet of Zamlin.',
@@ -56072,8 +56834,12 @@
       desc: 'A short walk from Molveno to the foot of the Croz dell’Altissimo and down beside the Rio Massò and its little waterfalls. The APT lists 2.8 km and 76 m of ascent.'
     },
     'osttirol-rundwanderung-schloss-weissenstein': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 1.80 (320 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Hand verification, 3 December 2026 (sweep 3), on the owner’s decision of 3 December 2026 that the castle park is the named turn. Seal restored: the drawn
+      // line went out and straight back at km 1.80 (320 m). That is the wide gravel track into the park of Schloss Weißenstein and back: the Osttirol tourist
+      // board’s directions lead from the turn below the castle “in den Schlosspark” and leave “vom Schlosspark”, and its own GPX
+      // (tirol.mapservices.eu/nefos_app/api/gpx/osttirol/de/generate/122295940) walks the same 300 m of track into the park and back point for point, so it is
+      // declared a side trip. Re-screened 3 December: no T2 or harder grade; the way back runs about 450 m beside the Felbertauern road (primary, 80 km/h) and
+      // the tertiary road into Matrei, on the separate path beside it (Mapillary, October 2026); no closure on the board’s page. The walk passes the board-walk bar.
       // Hand audit: 28 October 2026, verified on arrival (new-trail East Tyrol batch 1, the first Austrian walks).
       // The Osttirol tourist board’s walk “Rundwanderung Schloss Weißenstein”, drawn on 17 OSM ways along the GPX it publishes
       // (data/board-line-routes.geojson). Commune: Matrei in Osttirol. Dog rules: ORMA’s Austrian standard
@@ -56084,18 +56850,19 @@
       hours: '1',
       routeShape: 'loop',
       routeShapeNote: 'A short loop from the Rauterplatz in the centre of Matrei along the Proßeggweg to the park below Schloss Weißenstein, with its metal animal sculptures and nature boards, and back past the pharmacy beside the Felbertauern road.',
+      sideTrips: [{ km: 1.8, note: 'Up the wide gravel track into the Schloss Weißenstein park and back: the board’s directions lead into the castle park and leave from it, and its own line turns in the park.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'Schloss Weißenstein on its crag above Matrei, seen from the Kreuzbichl chapel, in June (Haeferl on Wikimedia Commons, CC BY-SA 4.0), 8 m from the line.',
-        route: 'Official loop 3.21 km from the Rauterplatz in the centre of Matrei, as the Osttirol tourist board publishes it; the stored line is drawn on 17 OSM ways along the board’s published GPX, 3.2 km.',
-        routeNumbers: 'From the Rauterplatz in Matrei along the Proßeggweg to the turn below the castle, up the wide gravel path into the Schloss Weißenstein park, and back along the Felbertauern road past the pharmacy to the centre.',
+        route: 'Official loop 3.21 km from the Rauterplatz in the centre of Matrei, as the Osttirol tourist board publishes it; the stored line is drawn on 17 OSM ways along the board’s published GPX, 3.2 km, with 100% of the board’s line within 25 m of it.',
+        routeNumbers: 'From the Rauterplatz in Matrei along the Proßeggweg to the turn below the castle, up the Neuer Schlossbergweg round the castle hill to the wide gravel track (fine for pushchairs) in the Schloss Weißenstein park; along it into the park and back, then down the track through the gate to the Felbertauern road and along the path beside it, past the pharmacy, back to the centre.',
         mapPoints: 'Start at the board’s start; no drinking fountain is mapped on the line; places to eat and drink from OSM listed below.',
         elevation: 'Official 3.21 km, 88 m up and 88 m down, 1 h (Osttirol tourist board); our line runs 954–1,062 m.'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 1.80 (320 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -56110,7 +56877,7 @@
       shadeCoverage: 0.5,
       heatRisk: 'moderate',
       exposure: false,
-      surfaceHazards: ['About 80 m beside the Felbertauern road on the way back: keep your dog close on a short lead', 'Village streets with traffic'],
+      surfaceHazards: ['About 450 m beside the Felbertauern road (80 km/h) and the road into Matrei on the way back, on the path beside it: keep your dog close on a short lead', 'Village streets with traffic'],
       terrainType: 'Village streets and a wide gravel path through the castle park',
       shadeDescription: 'About half the loop is under trees, mostly in the castle park; the village streets are open.',
       terrainDescription: 'An easy loop at 950–1,060 m from the centre of Matrei to the park of Schloss Weißenstein, on village streets and a wide gravel path suitable for pushchairs.',
@@ -56258,8 +57025,13 @@
       desc: 'A short heritage loop round Ködnitz, the old centre of Kals am Großglockner, past the Gothic church of St Rupert, its fortified cemetery wall and the Glockner memorial. The board lists 1.7 km and 34 m of ascent.'
     },
     'osttirol-rundwanderung-am-staller-sattel': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): 47% of the drawn line runs over itself mid-walk.
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Hand verification, 3 December 2026 (sweep 3). Seal restored: 46% of the drawn line runs over itself, all where the Osttirol tourist board’s own GPX
+      // (tirol.mapservices.eu/nefos_app/api/gpx/osttirol/de/generate/95614060, linked from the walk’s page) runs over itself too (47% of it, the same two stretches):
+      // the path between the Lackenstüberl and the east end of the Obersee, walked up to the lake and back down. Declared pass by pass (walkedTwice, the owner’s
+      // decision of 6 November 2026). The route sentence now follows the line’s direction (the Staller Almen huts first, as the board’s GPX runs).
+      // Re-screened 3 December: about 1.95 km of OSM mountain path (T2; caution line added under the owner’s rule of 18 November 2026), no T3; two stretches of the
+      // L25 pass road, 280 m at the start and 270 m at the end, each under the 300 m road limit (the road is closed to traffic November–May); no closure on the board’s page.
+      // The walk passes the board-walk bar.
       // Hand audit: 28 October 2026, verified on arrival (new-trail East Tyrol batch 1, the first Austrian walks).
       // The Osttirol tourist board’s walk “Rundwanderung am Staller Sattel”, drawn on 30 OSM ways along the GPX it publishes
       // (data/board-line-routes.geojson). Commune: St. Jakob in Defereggen. Dog rules: ORMA’s Austrian standard
@@ -56269,19 +57041,23 @@
       elevation: 70,
       hours: '1.3',
       routeShape: 'loop',
-      routeShapeNote: 'A loop from the Grünbichl bus stop below the Staller Sattel up a path to the Obersee, along the lake past the Obersee inn and back by the Staller Almen huts.',
+      routeShapeNote: 'A loop from the Grünbichl bus stop below the Staller Sattel: up the pass road to the Staller Almen huts, across the pasture past the Lackenstüberl and up the path to the Obersee, round the lake past the Alpengasthaus Obersee, and back down the same path and along the pass road to Grünbichl. The path between the Lackenstüberl and the lake (about 900 m) is walked both ways, as on the board’s own line.',
+      walkedTwice: [
+        { from: 0.84, to: 1.78, note: 'Up the path from the Lackenstüberl to the east end of the Obersee.' },
+        { from: 3.45, to: 4.38, note: 'Back down the same path from the lake to the Lackenstüberl, as on the board’s own line.' },
+      ],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'The Obersee and the peaks above the Staller Sattel, in August (PantheraLeo1359531 on Wikimedia Commons, CC BY-SA 4.0), 3 m from the line.',
-        route: 'Official loop 4.7 km from the Grünbichl bus stop and car park below the Staller Sattel, as the Osttirol tourist board publishes it; the stored line is drawn on 30 OSM ways along the board’s published GPX, 4.7 km.',
-        routeNumbers: 'From the Grünbichl bus stop and car park gently up the footpath to the Obersee, along the lake shore past the Alpengasthaus Obersee, and back over the pastures by the Außerweger and Hinterpassler huts of the Staller Almen to Grünbichl, with a short stretch of the pass road (L25).',
+        route: 'Official loop 4.7 km from the Grünbichl bus stop and car park below the Staller Sattel, as the Osttirol tourist board publishes it; the stored line is drawn on 30 OSM ways along the board’s published GPX, 4.7 km, with 100% of the board’s line within 25 m of it. 46% of the line is walked twice, all where the board’s own GPX is walked twice too (47% of it): the path between the Lackenstüberl and the lake.',
+        routeNumbers: 'From the Grünbichl bus stop and car park a short way up the pass road (L25) to the Außerweger and Hinterpassler huts of the Staller Almen, then on the path across the pasture past the Lackenstüberl and gently up to the Obersee. Round the lake past the Alpengasthaus Obersee, back down the same path to the Lackenstüberl and along the pass road to Grünbichl.',
         mapPoints: 'Start at the board’s start; no drinking fountain is mapped on the line; places to eat and drink from OSM listed below.',
         elevation: 'Official 4.7 km, 70 m up and 70 m down, 1:20 h (Osttirol tourist board); our line runs 1,964–2,072 m.'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: '47% of the drawn line runs over itself mid-walk; it cannot be followed as drawn.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -56296,7 +57072,7 @@
       shadeCoverage: 0,
       heatRisk: 'low',
       exposure: false,
-      surfaceHazards: ['About 200 m on the Staller Sattel pass road (L25): keep your dog close on a short lead', 'Grazing cattle on the Staller Almen in summer: short lead, give the herd room'],
+      surfaceHazards: ['About 280 m on the Staller Sattel pass road (L25) at the start and 270 m at the end: keep your dog close on a short lead', 'About 2 km of mountain path (T2), mostly the path between the Lackenstüberl and the lake, walked both ways: rougher in places, for sure-footed walkers and dogs', 'Grazing cattle on the Staller Almen in summer: short lead, give the herd room'],
       terrainType: 'Footpaths, gravel tracks and pasture by the lake',
       shadeDescription: 'No shade: the loop is on open pasture and lakeshore at 2,000 m.',
       terrainDescription: 'An easy loop at 1,960–2,070 m below the Staller Sattel on footpaths and gravel tracks around the Obersee and over the Staller Almen.',
@@ -57003,8 +57779,12 @@
       desc: 'A children’s nature trail at Kals am Großglockner from Großdorf along the Kalserbach past the old Stockmühlen water mills, with animal figures and nature boards. The board lists 4.36 km and 130 m of ascent.'
     },
     'osttirol-wassererlebnisweg-st-jakob-i-d': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 5.23 (3314 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Hand verification, 3 December 2026 (sweep 3). Seal restored: the drawn line went out and straight back at km 5.23 (3314 m). That is the continuation of the
+      // Wassererlebnisweg from St. Jakob west along the Schwarzach to Maria Hilf and back, which the Osttirol tourist board offers after the short circuit (“die Fortsetzung
+      // des Wassererlebnisweges bis nach Maria Hilf”). Its 8.7 km include it, and its own GPX (tirol.mapservices.eu/nefos_app/api/gpx/osttirol/de/generate/1114411, linked
+      // from the walk’s page) goes out and back the same way and turns at the Maria Hilf signpost (OSM node 443404843, 16 m from our turn), so it is declared a side trip and
+      // the walk is a lollipop. The route sentence and shape note said the walk came back on the other bank; both lines come back the same way, so they now say so.
+      // Re-screened 3 December: no T2 or harder grade on the line; no secondary or tertiary road; no closure on the board’s page. The walk passes the board-walk bar.
       // Hand audit: 28 October 2026, verified on arrival (new-trail East Tyrol batch 2).
       // The Osttirol tourist board’s walk “Wassererlebnisweg St. Jakob i. D.”, drawn on 27 OSM ways along the GPX it publishes
       // (data/board-line-routes.geojson). Commune: St. Jakob in Defereggen. Dog rules: ORMA’s Austrian standard
@@ -57013,20 +57793,21 @@
       distance: 8.7,
       elevation: 41,
       hours: '2.5',
-      routeShape: 'loop',
-      routeShapeNote: 'A flat walk in two loops from the eastern edge of St. Jakob: first the short circuit east along the Schwarzach past ponds, springs and boards on the river’s plants, animals and the 1966 flood, then west along the river past the village and back on the other bank.',
+      routeShape: 'lollipop',
+      routeShapeNote: 'A flat walk along the Schwarzach from the eastern edge of St. Jakob: first the short circuit east past ponds, springs and boards on the river’s plants, animals and the 1966 flood, back to the start; then the continuation west beside the river below the village, past Bad Grünmoos and the Zollwirt, to Maria Hilf, and back the same way.',
+      sideTrips: [{ km: 5.23, note: 'On along the Wassererlebnisweg west beside the Schwarzach to the Maria Hilf signpost and back the same way: the board offers this continuation to Maria Hilf after the short circuit, its 8.7 km include it, and its own line turns at the signpost.' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'The Schwarzach beside the path west of St. Jakob, in August (PantheraLeo1359531 on Wikimedia Commons, CC BY-SA 4.0), 14 m from the line.',
-        route: 'Official loop 8.7 km from the eastern edge of St. Jakob in Defereggen, as the Osttirol tourist board publishes it; the stored line is drawn on 27 OSM ways along the board’s published GPX, 8.5 km.',
-        routeNumbers: 'From the eastern edge of St. Jakob east along the Schwarzach on the paths of the Wassererlebnisweg past the ponds and springs and back, then west on the farm tracks beside the river below the village to Bad Grünmoos and the Zollwirt, and back along the other bank.',
+        route: 'Official loop 8.7 km from the eastern edge of St. Jakob in Defereggen, as the Osttirol tourist board publishes it; the stored line is drawn on 27 OSM ways along the board’s published GPX, 8.5 km, with 100% of the board’s line within 25 m of it. The west leg to Maria Hilf, 3.3 km each way, is walked out and back, as on the board’s own GPX.',
+        routeNumbers: 'From the eastern edge of St. Jakob in Defereggen, first the short circuit of the Wassererlebnisweg east along the Schwarzach, past ponds, springs and the boards, and back to the start (about an hour); then west on the farm tracks beside the river below the village, past Bad Grünmoos and the Zollwirt, to the Maria Hilf signpost by the Schwarzach at Mariahilf, and back the same way.',
         mapPoints: 'Start at the board’s start; drinking water from OSM listed below; places to eat and drink from OSM listed below.',
         elevation: 'Official 8.7 km, 41 m up and 40 m down, 2:30 h (Osttirol tourist board); our line runs 1,375–1,424 m.'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 5.23 (3314 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -57044,7 +57825,7 @@
       surfaceHazards: ['The Schwarzach is a fast, cold glacial river: keep your dog out of it', 'Cattle grazing on the riverside meadows in summer: short lead, give the herd room', 'Farm tracks and village lanes open to traffic'],
       terrainType: 'Flat farm tracks and paths along the Schwarzach, with wooden bridges',
       shadeDescription: 'About a third under trees along the Schwarzach; the meadows and the village edge are open.',
-      terrainDescription: 'A flat loop at 1,375–1,425 m along the Schwarzach on compacted and paved farm tracks, grass paths and wooden bridges; the board marks it suitable for pushchairs.',
+      terrainDescription: 'A flat walk at 1,375–1,425 m along the Schwarzach on compacted and paved farm tracks, grass paths and wooden bridges; the board marks it suitable for pushchairs.',
       waterDescription: 'A spring mapped as drinking water by the Schwarzach, about 3.5 km in; do not let your dog drink from or enter the river. Inns in St. Jakob at the start.',
       dogNotes: 'St. Jakob in Defereggen publishes no dog ordinance (none found on its website, oesterreich.gv.at or RIS); ORMA’s Tyrol standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On the alpine pasture, while it is grazed, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.',
       tips: 'Start at the eastern edge of St. Jakob in Defereggen: 8.7 km and about 41 m of climbing, 2:30 h. Cattle graze on the riverside meadows in summer, so Tyrolean law asks for a short lead there; keep it on for the whole walk. Carry a muzzle for buses and lifts.',
@@ -57068,7 +57849,7 @@
         { km: 3.3, lat: 46.91326, lng: 12.31567, osmId: 'way/60118511', name: 'Bad Grünmoos' },
         { km: 4.7, lat: 46.91227, lng: 12.29894, osmId: 'way/39115251', name: 'Zollwirt' }
       ],
-      desc: 'A flat loop along the Schwarzach from St. Jakob in Defereggen, past ponds and springs and boards on the river and the 1966 flood. The board lists 8.7 km and 41 m of ascent.'
+      desc: 'A flat walk along the Schwarzach from St. Jakob in Defereggen: a short circuit past ponds, springs and boards on the river and the 1966 flood, then on to Maria Hilf and back. The board lists 8.7 km and 41 m of ascent.'
     },
     'fvg-lago-di-sella-sompdogna': {
       // Seal restored 2 November 2026 by the owner's decision: since 30 October the page prints the audit's route sentence under "How to follow this route", and it passes the board-walk bar.
@@ -57194,11 +57975,14 @@
       desc: 'An easy climb on a gravel road from the Piave springs above Sappada to the Rifugio Calvi, the highest hut in the region, below Monte Peralba. PromoTurismoFVG lists 4 km and 333 m of ascent.'
     },
     'fvg-salita-casera-canin': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 6.90 (141 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 3 December 2026 (sweep 3): the drawn line went out and straight back at km 6.90 (141 m), on the way down below Malga Coot. PromoTurismoFVG’s own line makes that
+      // short turn-back too, but its page never names or explains it, so by the owner’s decision of 30 October 2026 the stretch is cut: the line is still the board’s walk (7.51 km
+      // against 7.9 km published, 96.8% of the published line within 25 m) and is now a clean out-and-back. The page’s “Percorso ad anello” tick is boilerplate: its text and its
+      // own line go to Casera Canin and back. Re-screened under the rules of 18 November 2026: the board grades it T2 and OSM marks about 6.2 km of the 7.5 km as mountain_hiking
+      // (T2), no T3: caution line. Roads: 594 m of unclassified lane (8%), no tertiary road. Page status Aperto on 3 December 2026.
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 3).
       // PromoTurismoFVG’s walk “Salita a Casera Canin: balcone panoramico sulla val Resia” (its verified Outdooractive account, author Parco Naturale Prealpi Giulie). The line is drawn
-      // on 28 OSM ways along the line it publishes (data/board-line-routes.geojson).
+      // on 23 OSM ways along the line it publishes (data/board-line-routes.geojson).
       // Resia publishes no dog rule of its own, so the national dog ordinance and the regional law LR 20/2012 apply; most of the line is in the Prealpi Giulie nature park, whose regulation (Art. 10 c.3) admits only dogs on a lead.
       // About 93% of the line is in the Prealpi Giulie nature park, which has no strict reserve zone and admits leashed dogs everywhere; published under the owner’s park decision of 28 October 2026. It is also in ZSC IT3320012 and ZPS IT3321002, whose 2024 measures set no rule on walkers’ dogs.
       area: 'Malga Coot – Berdo di Sopra – Casera Canin, Resia',
@@ -57208,17 +57992,17 @@
       routeShape: 'out-and-back',
       routeShapeNote: 'Out and back from the car park below Malga Coot on CAI path 642 through woods and pastures past Berdo di Sopra to Casera Canin, and back the same way.',
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'The pastures and ruined farmhouses below Casera Canin with the Val Resia beyond, on the walk, in July 2018 (igorzo on Mapillary, CC BY-SA 4.0), 6 m from the line.',
-        route: 'Official out-and-back walk 7.9 km from Car park below Malga Coot, Val Resia, as PromoTurismoFVG publishes it; the stored line is drawn on 28 OSM ways along the published line, 7.8 km, with 100% of the published line within 25 m of it.',
+        route: 'Official out-and-back walk 7.9 km from the car park below Malga Coot, Val Resia, as PromoTurismoFVG publishes it; the stored line is drawn on 23 OSM ways along the published line, 7.5 km, with 97% of the published line within 25 m of it. A short turn-back near Malga Coot that the published line makes on the way down, and its page never explains, is left out.',
         routeNumbers: 'CAI path 642 (the Ardito Desio path): from the car park along the cemented road to Malga Coot in about ten minutes, then on path 642 through woods and pastures at the foot of the Canin, past the ruined farmhouses of Berdo di Sopra, up to Casera Canin with its view over the Val Resia. Back the same way.',
         mapPoints: 'Start at Car park below Malga Coot, Val Resia, the board’s start; drinking water none mapped.',
         elevation: 'Official 7.9 km, 401 m up and 401 m down, 3 h, highest point 1,444 m, lowest 1,078 m (PromoTurismoFVG, author Parco Naturale Prealpi Giulie).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 6.90 (141 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -57229,14 +58013,14 @@
           'Ministero della Salute, Ordinanza 6 agosto 2013 on dog aggression, extended by the Ordinanza of 16 July 2026: a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried',
           'Regione Friuli Venezia Giulia, LR 20/2012 art. 21: a lead in urban areas and places open to the public; not required in open country and the mountains outside parks and nature areas',
           'Regione Friuli Venezia Giulia protected-area layers (SITI_PROT WFS: regional parks, regional and state reserves, biotopes, communal parks, SIC/ZSC and ZPS): about 93% in the Parco naturale regionale delle Prealpi Giulie; inside ZSC IT3320012 Prealpi Giulie Settentrionali and ZPS IT3321002 Alpi Giulie. Regione Friuli Venezia Giulia, conservation measures of the alpine Natura 2000 sites (DGR 1148/2024, annex 1, July 2024): no rule on walkers’ dogs',
-          'OpenStreetMap ways along the published line (28 ways), road, surface, woodland and water data'
+          'OpenStreetMap ways along the published line (23 ways), road, surface, woodland and water data; sac_scale mountain_hiking (T2) about 6.2 km, nothing harder'
         ],
         date: '2026-10-28'
       },
       shadeCoverage: 51,
       heatRisk: 'moderate',
       exposure: false,
-      surfaceHazards: ['Ibex and chamois on the steeper slopes: keep your dog on the lead', 'Cows may graze the pastures in summer', 'Not advised in bad weather or the hottest summer hours'],
+      surfaceHazards: ['About 6.2 km of mountain path (T2) up to Casera Canin and back: rougher and steeper in places, for sure-footed walkers and dogs', 'Ibex and chamois on the steeper slopes: keep your dog on the lead', 'Cows may graze the pastures in summer', 'Not advised in bad weather or the hottest summer hours'],
       terrainType: 'Forest and pasture paths',
       shadeDescription: 'About half shaded: the lower part runs through beech woods; the pastures round Berdo and Casera Canin are open.',
       terrainDescription: 'A walk at 1,080–1,445 m in the Prealpi Giulie nature park, from Malga Coot through woods and pastures at the foot of Monte Canin to a mountain hut looking over the Val Resia.',
@@ -57322,8 +58106,12 @@
       desc: 'A short loop over the flowery high pastures of Monte Plauris between Malga Confin and Malga Ungarina, with views of the Tagliamento valley. PromoTurismoFVG lists 4.7 km and 401 m of ascent.'
     },
     'fvg-monte-talm-da-piani-di-vas': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): 42% of the drawn line runs over itself mid-walk.
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Seal restored 3 December 2026 (sweep 3): 42% of the drawn line runs over itself because PromoTurismoFVG’s own line and its directions walk it twice: the way up from
+      // Piani di Vas to the Sella di Talm is the way back down (“lungo il percorso fatto in salita”), and after the descent on path 226 the walk climbs back to the saddle and
+      // follows the forest road a second time for about 500 m to the path up to the Rifugio Chiampizzulon. The passes are declared in walkedTwice (owner’s rule of 6 November
+      // 2026), and the line passes the board-walk bar. The directions are rewritten from the board’s own “Direzioni da seguire”: the hut is on the way back, not the way up.
+      // Re-screened under the rules of 18 November 2026: the page grades it Media (no T grade); OSM marks 1.3 km as mountain_hiking (T2), the descent from the summit on
+      // path 226: caution line. Roads: 1.2 km of unclassified lane at Piani di Vas (11%), no tertiary road.
       // Hand audit: 28 October 2026, verified on arrival (Friuli Venezia Giulia batch 3).
       // PromoTurismoFVG’s walk “Monte Talm dai Piani di Vas” (its verified Outdooractive account, author Prime Alps). The line is drawn
       // on 23 OSM ways along the line it publishes (data/board-line-routes.geojson).
@@ -57334,19 +58122,24 @@
       elevation: 744,
       hours: '4.15',
       routeShape: 'loop',
-      routeShapeNote: 'A loop from Piani di Vas on the forest road and paths 227 and 228a to the Talm saddle, on path 226a past the Rifugio Chiampizzulon to the summit of Monte Talm, and back down on the southern side.',
+      routeShapeNote: 'A loop with a stem: from Piani di Vas up the forest road, cutting its hairpins on paths 227 and 228a, to the Sella di Talm; on path 226a through the woods and up the grassy ridge to the summit of Monte Talm; down path 226 on the southern side to forest track 228 and back up to the saddle; on to the Rifugio Chiampizzulon, and down the forest road and the way you came to Piani di Vas.',
+      walkedTwice: [
+        { from: 0, to: 2.36, note: 'The way up from Piani di Vas to the Sella di Talm, walked again on the way back, as the board’s own line goes.' },
+        { from: 6.31, to: 6.84, note: 'From the Sella di Talm along the forest road for about 500 m to the path up to the Rifugio Chiampizzulon, over the stretch walked on the way up, as the board’s directions say.' },
+        { from: 8.84, to: 10.62, note: 'Back down to Piani di Vas the way you came up, as the board’s directions say.' }
+      ],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'A path signpost for Malga Chiampiut and the Sella di Talm in the woods below Monte Talm, on the loop, on 7 September 2021 (igorzo on Mapillary, CC BY-SA 4.0), 1 m from the line.',
         route: 'Official loop 10.6 km from Piani di Vas car park, as PromoTurismoFVG publishes it; the stored line is drawn on 23 OSM ways along the published line, 10.6 km, with 100% of the published line within 25 m of it.',
-        routeNumbers: 'CAI paths 227, 228a, 226a and 226: from the Piani di Vas car park up the forest road towards the Talm saddle, cutting the hairpins on 227 and 228a; from the saddle into the woods on 226a past the private hunters’ hut, with ups and downs, to the grassy ridge and the summit of Monte Talm with its Friendship Bell. Down the southern side on path 226 through the summit meadows and back to Piani di Vas. The climb can be stopped at the Rifugio Chiampizzulon.',
+        routeNumbers: 'CAI paths 227, 228a, 226a, 226 and 228: from the Piani di Vas car park up the forest road towards the Sella di Talm, cutting its hairpins on path 227 and then 228a. At the saddle take path 226a into the woods (not the road going down), past the private hunters’ hut, with ups and downs to the last climb through the woods onto the grassy ridge and the summit of Monte Talm with its Friendship Bell. Down path 226 on the southern side, towards Prato Carnico, through the summit meadows into the woods to forest track 228; turn up it back to the Sella di Talm and keep on it for about 500 m to the path on the left up to the Rifugio Chiampizzulon. From the hut, down the forest road and then the way you came up to Piani di Vas.',
         mapPoints: 'Start at Piani di Vas car park, the board’s start; drinking water none mapped.',
         elevation: 'Official 10.6 km, 744 m up and 744 m down, 4 h 10 min, highest point 1,726 m, lowest 1,260 m (PromoTurismoFVG, author Prime Alps).'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: '42% of the drawn line runs over itself mid-walk; it cannot be followed as drawn.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -57356,20 +58149,21 @@
           'Ministero della Salute, Ordinanza 6 agosto 2013 on dog aggression, extended by the Ordinanza of 16 July 2026: a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried',
           'Regione Friuli Venezia Giulia, LR 20/2012 art. 21: a lead in urban areas and places open to the public; not required in open country and the mountains outside parks and nature areas',
           'Regione Friuli Venezia Giulia protected-area layers (SITI_PROT WFS: regional parks, regional and state reserves, biotopes, communal parks, SIC/ZSC and ZPS): none on the line or within 300 m',
-          'OpenStreetMap ways along the published line (23 ways), road, surface, woodland and water data'
+          'PromoTurismoFVG, Monte Talm dai Piani di Vas, “Direzioni da seguire” (read 3 December 2026): the walk climbs back to the Sella di Talm after the descent on path 226, reaches the Rifugio Chiampizzulon on the way back and returns “lungo il percorso fatto in salita”',
+          'OpenStreetMap ways along the published line (23 ways), road, surface, woodland and water data; sac_scale mountain_hiking (T2) about 1.3 km, nothing harder'
         ],
         date: '2026-10-28'
       },
       shadeCoverage: 47,
       heatRisk: 'moderate',
       exposure: false,
-      surfaceHazards: ['A long climb of about 750 m: plan rests and water for your dog', 'The grassy ridge and the southern descent are steep and slippery when wet; take great care in snow', 'No water on the loop'],
+      surfaceHazards: ['A long climb of about 750 m: plan rests and water for your dog', 'About 1.3 km of mountain path (T2) on the descent from the summit on path 226: steep, for sure-footed walkers and dogs', 'The grassy ridge and the southern descent are steep and slippery when wet; take great care in snow', 'No water on the loop'],
       terrainType: 'Forest roads, forest paths and a grassy ridge',
       shadeDescription: 'About half shaded: the forest road and paths run through woods; the summit ridge and its meadows are open.',
       terrainDescription: 'A loop at 1,260–1,725 m from Piani di Vas to the summit of Monte Talm on the ridge above the Val Pesarina, with wide views of the Coglians, the Avanza and the Carnic Alps.',
       waterDescription: 'No drinking fountain is mapped on the walk; places to eat on the way; bring water for your dog.',
       dogNotes: 'Prato Carnico, on the southern half of the loop, requires dogs on a lead of at most 2 m everywhere outside dog areas, and a muzzle on medium and large dogs and biting ones (police bylaw, Art. 32). Rigolato, on the climb, follows the national rule: a lead of at most 1.5 m and a muzzle carried. Muzzle a medium or large dog on the Prato Carnico side.',
-      tips: 'Start at the Piani di Vas car park: 10.6 km and about 750 m of climbing, over four hours. Keep your dog on a lead throughout and muzzle a medium or large dog on the Prato Carnico side. There is no water on the loop; the Rifugio Chiampizzulon serves food when open, and the walk can stop there.',
+      tips: 'Start at the Piani di Vas car park: 10.6 km and about 750 m of climbing, over four hours. Keep your dog on a lead throughout and muzzle a medium or large dog on the Prato Carnico side. There is no water on the loop; the Rifugio Chiampizzulon, on the way back, serves food when open.',
       sourceLinks: [
         { label: 'PromoTurismoFVG on Outdooractive, Monte Talm dai Piani di Vas', url: 'https://www.outdooractive.com/it/route/escursione/carnia/monte-talm-dai-piani-di-vas/805502320/' },
         { label: 'Comune di Rigolato, Regolamento di Polizia Urbana (Art. 24)', url: 'https://comune.rigolato.ud.it/media/files/030094/attachment/regolamento_polizia_urbana.pdf' },
@@ -57384,7 +58178,7 @@
       rifugi: [
         { km: 7.6, lat: 46.55196, lng: 12.79817, osmId: 'way/35943657', name: 'Rifugio Chiampizzulon' }
       ],
-      desc: 'A loop from Piani di Vas past the Rifugio Chiampizzulon to the panoramic summit of Monte Talm above the Val Pesarina, and back down through the summit meadows. PromoTurismoFVG lists 10.6 km and 744 m of ascent.'
+      desc: 'A loop from Piani di Vas to the panoramic summit of Monte Talm above the Val Pesarina, down through the summit meadows and back by the Rifugio Chiampizzulon. PromoTurismoFVG lists 10.6 km and 744 m of ascent.'
     },
     'fvg-anello-casera-vas-monte-buoi': {
       // Seal restored 2 December 2026: the drawn line went out and straight back at km 5.87 (404 m). That is the continuation from Casera Vas to the pasture of Casera Monte dei Buoi and back, which PromoTurismoFVG’s own line makes and its notes name (“la prosecuzione fino a Casera Monte dei Buoi”), so it is declared a side trip; the walk passes the board-walk bar.
@@ -58327,8 +59121,14 @@
       desc: 'Naturpark Weissensee’s short nature trail about water at the east end of the lake, on lakeside footways, a boardwalk and woodland paths. The board lists 2.3 km and 37 m of ascent.'
     },
     'gailtal-auernig-hoehenweg': {
-      // Seal withdrawn 28 October 2026 under the board-walk bar (scripts/board-walk-bar.js): the drawn line goes out and comes straight back mid-walk (km 1.52 (132 m)).
-      // The research below stands; the walk reads Reviewed until this is fixed.
+      // Hand verification, 3 December 2026 (sweep 3), on the owner’s decision of 3 December 2026 on about 70 m of T3. Grades re-screened by metre on the line:
+      // the 28 October “about 2 km of T3” was the whole length of OSM way 116836993, the ridge path that runs on east to the Garnitzensattel; the walk uses only
+      // about 70 m of it, the steep pitch below the Garnitzenberg the board describes (“steil auf den Garnitzenberg”). The rest is 2.1 km of T2 (caution line,
+      // owner rule of 18 November 2026), 1 km of T1 and 2.8 km of lanes and roads (147 m on the B90 pass road, under the 300 m limit).
+      // The drawn line went out and straight back at km 1.52 (132 m): that is the Auernig summit (1,825 m, OSM node 1316192739, 6 m from the turn), which the
+      // directions (Alpenverein Hermagor on the board’s Outdooractive tour 11166765) visit and leave the same way (“Abzweigung nach rechts zum Auerniggipfel … Wir
+      // gehen zurück”), and the board’s own line turns there, so it is declared a side trip. The 460 m from the pass to the start of the climb are walked both ways,
+      // as on the board’s own line, so the walk is a lollipop. No closure on the tour page. The walk passes the board-walk bar.
       // Hand audit: 28 October 2026, verified on arrival (new-trail Carinthia batch 3, the Nassfeld border walk).
       // NLW Tourismus’s walk “Auernig Höhenweg – Auernig (1825 m) – Garnitzenberg (1950 m) – Gugga (1928 m)” (nassfeld.at), drawn on 24 OSM ways along the line it publishes on Outdooractive
       // (data/board-line-routes.geojson). Commune: Hermagor-Pressegger See (Austria) and, on the ridge, Pontebba (Italy). Dog rules: ORMA’s Austrian standard
@@ -58337,20 +59137,22 @@
       distance: 5.6,
       elevation: 441,
       hours: '3',
-      routeShape: 'loop',
-      routeShapeNote: 'A loop from the Nassfeld pass east along the Auernig ridge, the border between Austria and Italy and a classic site for 300-million-year-old marine fossils, over the Garnitzen saddle towards the Garnitzenberg and the Gugga, and back down on mountain paths and the lanes of the Sonnenalpe to the pass.',
+      routeShape: 'lollipop',
+      routeShapeNote: 'A lollipop from the Nassfeld pass: up to the Auernig ridge on the Austrian–Italian border, a classic site for 300-million-year-old marine fossils, with the short climb to the Auernig summit and back, east along the ridge below the Garnitzenberg and north over the Gugga, then down to the lanes of the Sonnenalpe and back to the pass. The first 460 m from the pass are walked both ways.',
+      sideTrips: [{ km: 1.52, note: 'Up to the Auernig summit (1,825 m), with its bell in memory of a climber, and back to the ridge path, as the board’s directions say; the board’s own line turns at the summit.' }],
+      walkedTwice: [{ from: 1.57, to: 1.71, note: 'Back from the Auernig summit along the path you came up, as the board’s directions say (“Wir gehen zurück”).' }],
       curated: true,
-      tier: 'under-review',
+      tier: 'route-audited',
       reviewedAt: '2026-10-28',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'The Nassfeld pass at the start, in August (emax on Wikimedia Commons, CC BY 3.0), 41 m from the line.',
-        route: 'Official loop 5.6 km from the Nassfeld pass (1,530 m) on the border, as NLW Tourismus publishes it on nassfeld.at; the stored line is drawn on 24 OSM ways along the board’s published line, 5.9 km.',
-        routeNumbers: 'From the Nassfeld pass along the lanes of the Sonnenalpe, then east on the mountain path up the Auernig ridge along the border over the Garnitzen saddle towards the Garnitzenberg and the Gugga, and back down on the paths and lanes on the Austrian side to the pass.',
+        route: 'Official walk 5.6 km from the Nassfeld pass (1,530 m) on the border, as NLW Tourismus publishes it on nassfeld.at; the stored line is drawn on 24 OSM ways along the board’s published line, 5.9 km, with 99% of the board’s line within 25 m of it. The first 460 m and the Auernig summit are walked both ways, as on the board’s own line.',
+        routeNumbers: 'From the Nassfeld pass past the church to the road and the signposts for Auernig and Garnitzenberg, then on a narrow path through alder scrub and dwarf pines up to the ridge on the Italian border. After about 45 minutes, right to the Auernig summit (1,825 m) and back; along the ridge through dwarf pines down to a saddle and steeply up below the Garnitzenberg, then north over the Gugga (1,928 m) and down to the lanes of the Sonnenalpe, back to the pass.',
         mapPoints: 'Start at the board’s start; no drinking fountain is mapped on the line.',
         elevation: 'Official 5.6 km, 441 m up and 441 m down, about 3 h (NLW Tourismus, nassfeld.at); our line runs 1,538–1,910 m.'
       },
-      graduation: { status: 'in-progress', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: { route: 'The drawn line goes out and comes straight back mid-walk, at km 1.52 (132 m); it cannot be followed as drawn. Redraw it, or declare a real side trip.' } },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -58366,7 +59168,7 @@
       shadeCoverage: 0.25,
       heatRisk: 'moderate',
       exposure: false,
-      surfaceHazards: ['About 2 km of the ridge path is graded by OpenStreetMap as demanding mountain hiking (T3): rocky and steeper in places, for sure-footed walkers and dogs; no exposed or fixed-rope sections are mapped', 'The ridge is open and high: turn back if a storm builds, and carry water as none is mapped on the walk', 'Cattle may graze the alpine pastures in summer: short lead, give the herd room', 'About 1.8 km on the paved lanes of the Sonnenalpe and 130 m on the Nassfeld pass road (B90, 50 km/h): keep your dog close', 'Chairlifts cross the ridge; the walk does not use them'],
+      surfaceHazards: ['About 70 m of steep path below the Garnitzenberg that OpenStreetMap grades as demanding mountain hiking (T3), and about 2.1 km of mountain path (T2) along the ridge: rocky and steeper in places, for sure-footed walkers and dogs; no exposed or fixed-rope sections are mapped', 'The ridge is open and high: turn back if a storm builds, and carry water as none is mapped on the walk', 'Cattle may graze the alpine pastures in summer: short lead, give the herd room', 'About 1.8 km on the paved lanes of the Sonnenalpe and 150 m on the Nassfeld pass road (B90, 50 km/h): keep your dog close', 'Chairlifts cross the ridge; the walk does not use them'],
       terrainType: 'Mountain paths on an open ridge, with paved lanes round the pass',
       shadeDescription: 'About a quarter in spruce and larch woods on the way up; the ridge itself is open and exposed to sun and wind.',
       terrainDescription: 'A loop at 1,530–1,915 m: about two thirds on mountain paths, including a rougher stretch of nearly 2 km along the ridge, and the rest on the paved lanes of the Sonnenalpe round the pass.',

@@ -21,7 +21,9 @@ const json = file => JSON.parse(read(file));
 describe('walks removed from ORMA stay removed', () => {
   test('the list names the walks the owner removed', () => {
     expect(REMOVED_TRAILS.map(trail => trail.name).sort())
-      .toEqual(['Alpage de Commune', 'Chalets de Salvadon', 'GEOWeg - Sentiero GEOlogico', 'Giro del Zimon', 'Rundweg Rotwand', 'Rundweg Schwarzegg - Sentiero circolare Dosso Nero', 'Waltner Rundweg - 12 - Sentiero circolare di Valtina - 12']);
+      .toEqual(['Alpage de Commune', 'Chalets de Salvadon', 'GEOWeg - Sentiero GEOlogico', 'Geotrail Bula / Pufels / Bulla', 'Giro del Zimon',
+        'Kofelrunde', 'Pognana Lario sculpture walk', 'Rundweg Rotwand', 'Rundweg Schmieden', 'Rundweg Schwarzegg - Sentiero circolare Dosso Nero',
+        'Rundweg Ölberg', 'Sentier du Four', 'Sentier pédestre des Graniteurs', 'Timpfler Rundweg', 'Waltner Rundweg - 12 - Sentiero circolare di Valtina - 12']);
   });
 
   const catalogue = loadProductionTrails(ROOT);
@@ -38,7 +40,17 @@ describe('walks removed from ORMA stay removed', () => {
       expect(json('data/trail-image-overrides.json').trails.filter(entry => entry.id === trail.id)).toEqual([]);
       expect(fs.readdirSync(path.join(ROOT, 'images/trails')).filter(file => file.startsWith(`${trail.id}-`))).toEqual([]);
       expect(fs.existsSync(path.join(ROOT, 'data/trail-details', `${trail.id}.js`))).toBe(false);
-      // A duplicate's old address opens the walk it duplicated, as a redirect stub, not a page of its own.
+      // A duplicate's old address opens the walk it duplicated, as a redirect stub, not a page of its own --
+      // unless that walk took the address over as its own (Geotrail Pufels, 3 December 2026); then the
+      // removed walk's old id answers through a retired slug instead.
+      const slugs = json('data/trail-slug-overrides.json').trails;
+      if (trail.redirectsTo && slugs[trail.redirectsTo]?.slug === trail.slug) {
+        expect(json('data/regions-manifest.json').trailSlug[trail.redirectsTo]).toBe(trail.slug);
+        expect(slugs[trail.redirectsTo].retired).toContain(trail.id);
+        expect(json('data/regions-manifest.json').slugToId[trail.id]).toBe(trail.redirectsTo);
+        expect(json('data/regions-manifest.json').trailSlug[trail.id]).toBeUndefined();
+        return;
+      }
       if (trail.redirectsTo) {
         const stub = read(`trails/${trail.slug}.html`);
         expect(stub).toContain('http-equiv="refresh"');

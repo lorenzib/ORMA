@@ -467,8 +467,13 @@ describe('the existing-site verification boundary',()=>{
     // loop on Lake Thun.
     // Then 725 and 723 with the hills loop in the Bois de Finges near
     // Sierre.
-    expect(catalogue).toHaveLength(725);
-    expect(currentSiteTrails(catalogue)).toHaveLength(723);
+    // Then 717 and 715 after the owner removed eight walks on 3 December
+    // 2026 (data/removed-trails.json): four short South Tyrol village loops
+    // (Ölberg, Kofelrunde, Schmieden, Timpfler), the Graniteurs, the Sentier
+    // du Four and the Pognana Lario sculpture walk, and the curated Geotrail
+    // Bulla, retired as a duplicate of osm-11814834.
+    expect(catalogue).toHaveLength(717);
+    expect(currentSiteTrails(catalogue)).toHaveLength(715);
   });
 
   test('requires the artwork the public trail page needs',()=>{

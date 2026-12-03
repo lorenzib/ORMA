@@ -3342,58 +3342,6 @@
         "onTheWalk": true
       }
     },
-    "geotrail-bulla": {
-      "checkedAt": "2026-11-02T04:32:56.306Z",
-      "communes": {
-        "status": "checked",
-        "communes": [
-          {
-            "name": "Kastelruth - Castelrotto",
-            "names": {
-              "it": "Castelrotto",
-              "de": "Kastelruth"
-            },
-            "osmArea": 3600047234
-          }
-        ],
-        "samples": 10,
-        "source": {
-          "label": "OpenStreetMap administrative boundaries (admin level 8)",
-          "url": "https://overpass-api.de/api/interpreter",
-          "authority": "OpenStreetMap contributors",
-          "licence": "ODbL-1.0"
-        }
-      },
-      "protectedAreas": {
-        "status": "checked",
-        "sites": [],
-        "control": {
-          "code": "IT3110049",
-          "name": "Parco Naturale Fanes - Senes - Braies",
-          "found": true
-        },
-        "source": {
-          "label": "EEA Natura 2000 sites (Habitats and Birds Directives)",
-          "url": "https://natura2000.eea.europa.eu/",
-          "query": "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer/2/query",
-          "authority": "European Environment Agency"
-        }
-      },
-      "line": {
-        "status": "no-published-distance",
-        "lineKm": 7.02
-      },
-      "photo": {
-        "status": "located",
-        "geotag": {
-          "lat": 46.565055,
-          "lng": 11.635228
-        },
-        "from": "wikimedia-commons",
-        "metresFromLine": 2,
-        "onTheWalk": true
-      }
-    },
     "giro-del-bulacia": {
       "checkedAt": "2026-11-02T04:32:56.306Z",
       "communes": {
@@ -4811,58 +4759,6 @@
         "onTheWalk": true
       }
     },
-    "osm-11792795": {
-      "checkedAt": "2026-11-02T04:32:56.306Z",
-      "communes": {
-        "status": "checked",
-        "communes": [
-          {
-            "name": "Natz-Schabs - Naz-Sciaves",
-            "names": {
-              "it": "Naz - Sciaves",
-              "de": "Natz - Schabs"
-            },
-            "osmArea": 3600047314
-          }
-        ],
-        "samples": 2,
-        "source": {
-          "label": "OpenStreetMap administrative boundaries (admin level 8)",
-          "url": "https://overpass-api.de/api/interpreter",
-          "authority": "OpenStreetMap contributors",
-          "licence": "ODbL-1.0"
-        }
-      },
-      "protectedAreas": {
-        "status": "checked",
-        "sites": [],
-        "control": {
-          "code": "IT3110049",
-          "name": "Parco Naturale Fanes - Senes - Braies",
-          "found": true
-        },
-        "source": {
-          "label": "EEA Natura 2000 sites (Habitats and Birds Directives)",
-          "url": "https://natura2000.eea.europa.eu/",
-          "query": "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer/2/query",
-          "authority": "European Environment Agency"
-        }
-      },
-      "line": {
-        "status": "no-published-distance",
-        "lineKm": 0.73
-      },
-      "photo": {
-        "status": "located",
-        "geotag": {
-          "lat": 46.75050408,
-          "lng": 11.61103366
-        },
-        "from": "wikimedia-commons",
-        "metresFromLine": 5265,
-        "onTheWalk": false
-      }
-    },
     "osm-11795103": {
       "checkedAt": "2026-11-02T04:32:56.306Z",
       "communes": {
@@ -5001,58 +4897,6 @@
         "from": "wikimedia-commons",
         "metresFromLine": 22,
         "onTheWalk": true
-      }
-    },
-    "osm-11814895": {
-      "checkedAt": "2026-11-02T04:32:56.306Z",
-      "communes": {
-        "status": "checked",
-        "communes": [
-          {
-            "name": "Kastelruth - Castelrotto",
-            "names": {
-              "it": "Castelrotto",
-              "de": "Kastelruth"
-            },
-            "osmArea": 3600047234
-          }
-        ],
-        "samples": 3,
-        "source": {
-          "label": "OpenStreetMap administrative boundaries (admin level 8)",
-          "url": "https://overpass-api.de/api/interpreter",
-          "authority": "OpenStreetMap contributors",
-          "licence": "ODbL-1.0"
-        }
-      },
-      "protectedAreas": {
-        "status": "checked",
-        "sites": [],
-        "control": {
-          "code": "IT3110049",
-          "name": "Parco Naturale Fanes - Senes - Braies",
-          "found": true
-        },
-        "source": {
-          "label": "EEA Natura 2000 sites (Habitats and Birds Directives)",
-          "url": "https://natura2000.eea.europa.eu/",
-          "query": "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer/2/query",
-          "authority": "European Environment Agency"
-        }
-      },
-      "line": {
-        "status": "no-published-distance",
-        "lineKm": 0.51
-      },
-      "photo": {
-        "status": "located",
-        "geotag": {
-          "lat": 46.5013,
-          "lng": 11.63755
-        },
-        "from": "wikimedia-commons",
-        "metresFromLine": 9579,
-        "onTheWalk": false
       }
     },
     "osm-11815025": {
@@ -5635,57 +5479,6 @@
       },
       "photo": {
         "status": "no-photo"
-      }
-    },
-    "osm-12044077": {
-      "checkedAt": "2026-11-09T04:32:49.936Z",
-      "communes": {
-        "status": "checked",
-        "communes": [
-          {
-            "name": "Prags - Braies",
-            "names": {
-              "it": "Braies",
-              "de": "Prags"
-            },
-            "osmArea": 3600047301
-          }
-        ],
-        "samples": 4,
-        "source": {
-          "label": "OpenStreetMap administrative boundaries (admin level 8)",
-          "url": "https://overpass-api.de/api/interpreter",
-          "authority": "OpenStreetMap contributors",
-          "licence": "ODbL-1.0"
-        }
-      },
-      "protectedAreas": {
-        "status": "checked",
-        "sites": [
-          {
-            "code": "IT3110049",
-            "name": "Parco Naturale Fanes - Senes - Braies"
-          }
-        ],
-        "control": {
-          "code": "IT3110049",
-          "name": "Parco Naturale Fanes - Senes - Braies",
-          "found": true
-        },
-        "source": {
-          "label": "EEA Natura 2000 sites (Habitats and Birds Directives)",
-          "url": "https://natura2000.eea.europa.eu/",
-          "query": "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer/2/query",
-          "authority": "European Environment Agency"
-        }
-      },
-      "line": {
-        "status": "no-published-distance",
-        "lineKm": 1.31
-      },
-      "photo": {
-        "status": "no-location",
-        "from": "wikimedia-commons"
       }
     },
     "osm-12047303": {
@@ -6556,52 +6349,6 @@
         "from": "wikimedia-commons",
         "metresFromLine": 89,
         "onTheWalk": true
-      }
-    },
-    "osm-12182516": {
-      "checkedAt": "2026-11-09T04:32:49.936Z",
-      "communes": {
-        "status": "checked",
-        "communes": [
-          {
-            "name": "Sarntal - Sarentino",
-            "names": {
-              "it": "Sarentino",
-              "de": "Sarntal"
-            },
-            "osmArea": 3600047282
-          }
-        ],
-        "samples": 2,
-        "source": {
-          "label": "OpenStreetMap administrative boundaries (admin level 8)",
-          "url": "https://overpass-api.de/api/interpreter",
-          "authority": "OpenStreetMap contributors",
-          "licence": "ODbL-1.0"
-        }
-      },
-      "protectedAreas": {
-        "status": "checked",
-        "sites": [],
-        "control": {
-          "code": "IT3110049",
-          "name": "Parco Naturale Fanes - Senes - Braies",
-          "found": true
-        },
-        "source": {
-          "label": "EEA Natura 2000 sites (Habitats and Birds Directives)",
-          "url": "https://natura2000.eea.europa.eu/",
-          "query": "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer/2/query",
-          "authority": "European Environment Agency"
-        }
-      },
-      "line": {
-        "status": "no-published-distance",
-        "lineKm": 1.17
-      },
-      "photo": {
-        "status": "no-location",
-        "from": "wikimedia-commons"
       }
     },
     "osm-12182895": {
@@ -8396,48 +8143,6 @@
         "onTheWalk": true
       }
     },
-    "osm-14987412": {
-      "checkedAt": "2026-11-02T04:32:56.306Z",
-      "communes": {
-        "status": "checked",
-        "communes": [
-          {
-            "name": "Arbusigny",
-            "osmArea": 3600075194
-          }
-        ],
-        "samples": 11,
-        "source": {
-          "label": "OpenStreetMap administrative boundaries (admin level 8)",
-          "url": "https://overpass-api.de/api/interpreter",
-          "authority": "OpenStreetMap contributors",
-          "licence": "ODbL-1.0"
-        }
-      },
-      "protectedAreas": {
-        "status": "checked",
-        "sites": [],
-        "control": {
-          "code": "IT3110049",
-          "name": "Parco Naturale Fanes - Senes - Braies",
-          "found": true
-        },
-        "source": {
-          "label": "EEA Natura 2000 sites (Habitats and Birds Directives)",
-          "url": "https://natura2000.eea.europa.eu/",
-          "query": "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer/2/query",
-          "authority": "European Environment Agency"
-        }
-      },
-      "line": {
-        "status": "no-published-distance",
-        "lineKm": 8.37
-      },
-      "photo": {
-        "status": "host-not-supported",
-        "from": null
-      }
-    },
     "osm-1506470": {
       "checkedAt": "2026-11-09T04:32:49.936Z",
       "communes": {
@@ -9563,48 +9268,6 @@
       "photo": {
         "status": "no-location",
         "from": "wikimedia-commons"
-      }
-    },
-    "osm-19661726": {
-      "checkedAt": "2026-11-09T04:32:49.936Z",
-      "communes": {
-        "status": "checked",
-        "communes": [
-          {
-            "name": "Combloux",
-            "osmArea": 3600075315
-          }
-        ],
-        "samples": 3,
-        "source": {
-          "label": "OpenStreetMap administrative boundaries (admin level 8)",
-          "url": "https://overpass-api.de/api/interpreter",
-          "authority": "OpenStreetMap contributors",
-          "licence": "ODbL-1.0"
-        }
-      },
-      "protectedAreas": {
-        "status": "checked",
-        "sites": [],
-        "control": {
-          "code": "IT3110049",
-          "name": "Parco Naturale Fanes - Senes - Braies",
-          "found": true
-        },
-        "source": {
-          "label": "EEA Natura 2000 sites (Habitats and Birds Directives)",
-          "url": "https://natura2000.eea.europa.eu/",
-          "query": "https://bio.discomap.eea.europa.eu/arcgis/rest/services/ProtectedSites/Natura2000Sites/MapServer/2/query",
-          "authority": "European Environment Agency"
-        }
-      },
-      "line": {
-        "status": "no-published-distance",
-        "lineKm": 0.76
-      },
-      "photo": {
-        "status": "host-not-supported",
-        "from": null
       }
     },
     "osm-19697977": {
