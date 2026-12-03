@@ -38,6 +38,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - OSM `sac_scale=mountain_hiking` (T2) is allowed. The walk gets a caution line giving the T2 length.
 - T3 or harder (`demanding_mountain_hiking` and above) holds the walk. So does a published grade of T3+ or EE.
 - Iron ladders or chains on the route hold the walk like T3 (Valle del Salto, Locarno, 2 Dec 2026).
+- **Dead-end via ferrata spur (owner, 3 Dec 2026):** a short dead-end spur to a via ferrata (or a T3+ stretch) on an official line is cut from the drawing. Build the walk with figures measured on the trimmed line and a caution line telling walkers not to take the spur (Ischiazza, Val di Cembra). A hard stretch on the through-route still holds the walk.
 
 ## One way (12 and 16 Nov, 1 Dec)
 - A walk the board publishes one way, with no return given, is sealed there and back on the same path:

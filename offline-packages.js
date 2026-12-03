@@ -565,6 +565,7 @@
     'valdisole-percorso-della-fauna-in-val-di-peio': "Wildlife trail in the Val di Peio",
     'valdisole-percorso-geologico-in-val-di-rabbi': "Geology trail in the Val di Rabbi",
     'valdisole-rifugio-stavel-denza': "Rifugio Stavel – Francesco Denza",
+    'valfloriana-ischiazza': "Ischiazza ghost village from Pradel",
     'valgardena-arte-e-storia': "Selva Way of the Cross",
     'valgardena-cudan-dumat': "Cudan to Dumat above Ortisei",
     'valgardena-escursione-al-brogles': "Resciesa – Brogles",

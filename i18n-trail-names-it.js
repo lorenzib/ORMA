@@ -582,6 +582,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "val-tanaro-monte-galero": "Anello del Monte Galero dal Bocchino delle Meraviglie",
   "valchiusella-alice-laghi": "I laghi di Alice e Meugliano in Val di Chy",
   "valchiusella-cima-bossola": "Cima Bossola in Valchiusella",
+  "valfloriana-ischiazza": "Il paese fantasma di Ischiazza da Pradel",
   "valle-gesso-colletto-della-lausa": "Anello del Colletto della Lausa da Entracque",
   "valle-gesso-rifugio-soria-ellena": "Rifugio Soria Ellena da San Giacomo di Entracque",
   "valle-pesio-giro-delle-borgate": "Il giro delle borgate dalla Cappella dell’Olocco",

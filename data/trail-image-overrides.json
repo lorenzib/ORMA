@@ -10636,6 +10636,23 @@
       }
     },
     {
+      "id": "valfloriana-ischiazza",
+      "approvedReviewId": "commons-valfloriana-ischiazza-on-route",
+      "approvedAt": "2026-12-03T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-59962162.jpg",
+        "heroImage": "images/trails/trentino-59962162.jpg",
+        "imageAlt": "Seen from above, the roofless stone walls of a small ruined church, overgrown with grass and shrubs, beside a gravel track in a wood",
+        "imageCredit": "The ruined church of Ischiazza beside the track, from a drone, on the walk",
+        "imageCreditText": "The ruined church of Ischiazza beside the track, from a drone, on the walk by Syrio",
+        "imageCreator": "Syrio",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ischiazza_dall'alto_-_Chiesa_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valgardena-arte-e-storia",
       "approvedReviewId": "commons-valgardena-arte-e-storia-on-route",
       "approvedAt": "2026-10-28T16:00:00.000Z",

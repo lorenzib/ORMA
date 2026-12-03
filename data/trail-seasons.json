@@ -10131,6 +10131,18 @@
         }
       }
     },
+    "valfloriana-ischiazza": {
+      "highPoint": 851,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 851
+      }
+    },
     "valgardena-arte-e-storia": {
       "highPoint": 1743,
       "recommended": {
