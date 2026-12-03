@@ -15034,12 +15034,14 @@ function trEsc(s){
     c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
 
-// One star glyph for every rating UI on the page (rows, average, picker), // filled or outlined, sized per context. Replaces the mixed ★/☆ text chars.
+// One rating glyph for the page (rows, average, the rate prompt): the ORMA
+// paw, the owner's choice over stars on 3 Dec. Filled in the ink colour, or
+// faded for the paws not given.
+const ORMA_PAW_PATH = '<path d="M12 11.3c-2.7 0-5.4 2.5-5.4 5.1 0 1.8 1.4 2.9 3 2.9 1 0 1.6-.5 2.4-.5s1.4.5 2.4.5c1.6 0 3-1.1 3-2.9 0-2.6-2.7-5.1-5.4-5.1z"/><ellipse cx="5.6" cy="10" rx="1.7" ry="2.2" transform="rotate(-22 5.6 10)"/><ellipse cx="9.5" cy="6" rx="1.8" ry="2.5" transform="rotate(-6 9.5 6)"/><ellipse cx="14.5" cy="6" rx="1.8" ry="2.5" transform="rotate(6 14.5 6)"/><ellipse cx="18.4" cy="10" rx="1.7" ry="2.2" transform="rotate(22 18.4 10)"/>';
+const ORMA_RATING_WORDS = ['Tap to rate', 'Would not go again', 'Hard going', 'Fine', 'Good walk', 'Loved it'];
 function starSvgIcon(filled, size){
   const s = size || 13;
-  return filled
-    ? `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex:none;display:block;"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 18l-5.9 3.1 1.3-6.6L2.5 9.4l6.6-.8z"/></svg>`
-    : `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true" style="flex:none;display:block;"><path d="M12 3.6l2.6 5.4 5.9.7-4.4 4 1.2 5.9L12 16.8l-5.3 2.8 1.2-5.9-4.4-4 5.9-.7z"/></svg>`;
+  return `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="currentColor"${filled ? '' : ' opacity=".28"'} aria-hidden="true" style="flex:none;display:block;">${ORMA_PAW_PATH}</svg>`;
 }
 
 function initTrailReports(map, trail){
@@ -15113,11 +15115,11 @@ function initTrailReports(map, trail){
       } else {
         const average = visible.reduce((total, review) => total + Number(review.rating), 0) / visible.length;
         ratingEl.hidden = false;
-        ratingEl.innerHTML = `<span class="community-rating__stars" aria-label="${tx('{rating} out of 5 stars', { rating:average.toFixed(1) })}">${starSvgIcon(true, 13)}</span><strong>${num(average.toFixed(1))}</strong><span>${visible.length === 1 ? tx('1 review') : tx('{count} reviews', { count:visible.length })}</span>`;
+        ratingEl.innerHTML = `<span class="community-rating__stars" aria-label="${tx('{rating} out of 5', { rating:average.toFixed(1) })}">${starSvgIcon(true, 13)}</span><strong>${num(average.toFixed(1))}</strong><span>${visible.length === 1 ? tx('1 review') : tx('{count} reviews', { count:visible.length })}</span>`;
       }
     }
     if (heroRatingEl){
-      const starSvg = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex:none;"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 18l-5.9 3.1 1.3-6.6L2.5 9.4l6.6-.8z"/></svg>';
+      const starSvg = starSvgIcon(true, 15);
       heroRatingEl.hidden = false;
       if (!visible.length){
         // Honest zero state in the design's rating slot: invite the first
@@ -15156,7 +15158,7 @@ function initTrailReports(map, trail){
       const reviewer = dogName ? tx('{name}’s human', { name:trEsc(dogName) }) : tx('A ORMA member');
       const stars = [1, 2, 3, 4, 5].map(n => starSvgIcon(n <= Number(review.rating), 13)).join('');
       return `<article class="community-review">
-        <div class="community-review__rating" aria-label="${tx('{rating} out of 5 stars', { rating:review.rating })}">${stars}</div>
+        <div class="community-review__rating" aria-label="${tx('{rating} out of 5', { rating:review.rating })}">${stars}</div>
         ${review.status === 'reported' ? `<p class="community-review__notice">${tx('Reported · under moderation review')}</p>` : ''}
         ${review.text ? `<p>${trEsc(review.text)}</p>` : ''}
         <footer>${reviewer} <span>·</span> ${dateLabel}</footer>
@@ -15804,6 +15806,34 @@ function initTrailReports(map, trail){
   // The report action lives on the map and is owned by trail-hazards.js. Keep
   // this function only for resuming the exact action after an auth detour.
   if (addReviewBtn) addReviewBtn.addEventListener('click', openReviewModal);
+
+  // The rate prompt in the Reviews card: five paws, a word for each, and a
+  // tap carries the rating into the review form.
+  const ratePrompt = document.getElementById('tpRatePaws');
+  const rateWord = document.getElementById('tpRateWord');
+  if (ratePrompt){
+    const paint = n => {
+      Array.from(ratePrompt.children).forEach((button, index) => { button.innerHTML = starSvgIcon(index < n, 30); });
+      if (rateWord) rateWord.textContent = tx(ORMA_RATING_WORDS[n]);
+    };
+    ratePrompt.innerHTML = [1, 2, 3, 4, 5].map(value =>
+      `<button type="button" data-rate="${value}" aria-label="${tx('{rating} out of 5', { rating:value })}"></button>`).join('');
+    paint(0);
+    ratePrompt.addEventListener('mouseover', event => {
+      const button = event.target.closest('[data-rate]');
+      if (button) paint(Number(button.dataset.rate));
+    });
+    ratePrompt.addEventListener('mouseleave', () => paint(0));
+    ratePrompt.addEventListener('click', event => {
+      const button = event.target.closest('[data-rate]');
+      if (!button) return;
+      if (!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser)){
+        if (window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('review');
+        return;
+      }
+      window.location.href = `reviews.html?trail=${encodeURIComponent(trail.id)}&name=${encodeURIComponent(trail.name)}&rating=${button.dataset.rate}`;
+    });
+  }
   if (addPhotoBtn) addPhotoBtn.addEventListener('click', openPhotoModal);
 
   let resumedAction = false;
@@ -17972,6 +18002,7 @@ function nearbyWalkMatch(trail){
       approx: trail.curated === false,
       colour: detailRouteColorForScore(rec.score),
       label: verdict.label || '',
+      tone: verdict.tone || '',
     };
   }catch(error){ return null; }
 }
@@ -18025,12 +18056,22 @@ function renderNearbyWalkList(currentTrail){
     const facts = away < 0.1
       ? tx('{km} km · starts close by', { km: num(trail.distance) })
       : tx('{km} km · {away} km away', { km: num(trail.distance), away: num(away) });
+    // Wide screens show each neighbour as a card: its photo and the verdict
+    // chip first, as on the Trails page. Phones keep the one-line list, so
+    // the photo and chip are in the markup for both and styled per width.
+    const photo = window.DoloPawsTrailVisual
+      ? window.DoloPawsTrailVisual.render(trail, { className:'photo' }) : '';
+    const chip = match && match.tone
+      ? `<span class="td2-nearby-walk-chip tp-verdict tp-verdict--${escapeNearbyHtml(match.tone)}">${escapeNearbyHtml(match.label)} · ${escapeNearbyHtml(`${match.approx ? '≈' : ''}${match.score}%`)}</span>`
+      : '';
     return `<li class="td2-nearby-walk">
       <a class="td2-nearby-walk-link" href="${nearbyWalkHref(trail.id)}">
+        <span class="td2-nearby-walk-photo" aria-hidden="true">${photo}</span>
         <span class="td2-nearby-walk-dot" style="background:${match ? match.colour : '#8A938D'}" aria-hidden="true"></span>
         <span class="td2-nearby-walk-text">
+          ${chip}
           <span class="td2-nearby-walk-name">${escapeNearbyHtml(trailDisplayName(trail))}</span>
-          <span class="td2-nearby-walk-meta">${escapeNearbyHtml(facts)}${match ? ` · <strong style="color:${match.colour}">${escapeNearbyHtml(nearbyMatchText(match))}</strong>` : ''}</span>
+          <span class="td2-nearby-walk-meta">${escapeNearbyHtml(facts)}${match ? `<span class="td2-nearby-walk-match"> · <strong style="color:${match.colour}">${escapeNearbyHtml(nearbyMatchText(match))}</strong></span>` : ''}</span>
         </span>
       </a>
       <button type="button" class="td2-nearby-walk-show" data-nearby-show="${escapeNearbyHtml(trail.id)}">${escapeNearbyHtml(tx('Show on map'))}</button>
@@ -21156,27 +21197,31 @@ if(document.querySelector('.td2')){
     const shade = typeof t.shadeCoverage === 'number' ? t.shadeCoverage : null;
     const maxAlt = Math.max(0, ...(t.elevationProfile || []).map(p => Number(p.elev) || 0));
     const rows = [];
-    const caution = (title, sub, guideId, items) => rows.push({ title, sub, guideId, items: items || [] });
+    const caution = (title, sub, guideId, items, icon) => rows.push({ title, sub, guideId, items: items || [], icon: icon || null });
     // An assessment may name its own guide, or none (`guide: null`) when no
     // guide fits, such as cold advice on a page whose guide is about heat.
-    const addAssessment = (item, guideId) => {
+    // Each row carries an ORMA icon for its topic (3 Dec trail page), in
+    // place of the word "Caution" repeated down the card.
+    const addAssessment = (item, guideId, icon) => {
       if (!item || item.ok) return;
-      caution(item.title, item.detail, item.guide === undefined ? guideId : item.guide, item.items);
+      const guide = item.guide === undefined ? guideId : item.guide;
+      // Heat advice with no guide is the cold-day row.
+      caution(item.title, item.detail, guide, item.items, icon === 'heat' && guide === null ? 'snow' : icon);
     };
 
     addAssessment(trust ? trust.exposureAssessment(t) : (t.exposure
       ? { ok: false, title: tx('Exposure'), detail: tx('Narrow ledges or unprotected drop-offs occur on parts of the route.') }
-      : null), 'exposure');
-    addAssessment(trust ? trust.livestockAssessment(t, text) : null, 'livestock');
+      : null), 'exposure', 'drops');
+    addAssessment(trust ? trust.livestockAssessment(t, text) : null, 'livestock', 'livestock');
     addAssessment(trust ? trust.surfaceAssessment(t) : (Number(t.terrainRank) !== 0
       ? { ok: false, title: tx('Surface hazards'), detail: tx('{surface}. Check pads at breaks; consider booties for tender paws.', { surface: trailWords(t.terrainType) || tx('Gravel and mixed rock') }) }
-      : null), 'paws');
-    addAssessment(trust ? trust.trafficAssessment(t) : null, null);
-    addAssessment(trust && trust.alongTheWayAssessment ? trust.alongTheWayAssessment(t) : null, null);
-    addAssessment(trust ? trust.heatAssessment(t, conditions) : null, 'heat');
+      : null), 'paws', 'rough-ground');
+    addAssessment(trust ? trust.trafficAssessment(t) : null, null, 'lead');
+    addAssessment(trust && trust.alongTheWayAssessment ? trust.alongTheWayAssessment(t) : null, null, 'paws');
+    addAssessment(trust ? trust.heatAssessment(t, conditions) : null, 'heat', 'heat');
     addAssessment(trust ? trust.waterAssessment(t) : (hasWater
       ? { ok: true, title: tx('Water'), detail: tx('A water source is mapped on this route. Bring a bowl.') }
-      : { ok: false, title: tx('Water'), detail: tx('No water source is mapped. Carry enough for the dog.') }), 'water');
+      : { ok: false, title: tx('Water'), detail: tx('No water source is mapped. Carry enough for the dog.') }), 'water', 'water');
     // This month against the walk's season (trail-season-words.js): outside the
     // board's months, snowy by the altitude estimate, or a month the ski runs on
     // the line are likely open. The altitude line stays for the other months.
@@ -21185,9 +21230,9 @@ if(document.querySelector('.td2')){
     if (seasonWords && t.season && seasonWords.outOfSeason(t.season, month)) {
       const words = seasonWords.describe(t.season);
       const basis = t.season.recommended ? words.line : (t.season.snow ? tx('An estimate from the walk’s high point.') : '');
-      caution(tx('Season'), [seasonWords.nowNote(t.season, month), basis].filter(Boolean).join(' '), 'altitude');
+      caution(tx('Season'), [seasonWords.nowNote(t.season, month), basis].filter(Boolean).join(' '), 'altitude', null, 'snow');
     } else if (maxAlt >= 1800) {
-      caution(tx('High ground'), tx('Up to {alt} m. Snow can last into early summer and the weather changes fast.', { alt: isItalian() ? num(maxAlt) : Number(maxAlt).toLocaleString('en-GB') }), 'altitude');
+      caution(tx('High ground'), tx('Up to {alt} m. Snow can last into early summer and the weather changes fast.', { alt: isItalian() ? num(maxAlt) : Number(maxAlt).toLocaleString('en-GB') }), 'altitude', null, 'altitude');
     }
     // Short days (daylight.js): sunset today and the latest start that still
     // finishes in daylight, October to March.
@@ -21206,7 +21251,7 @@ if(document.querySelector('.td2')){
       for (const risk of seasonWords.describe(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString())).dogSeasons) {
         if (!now.includes(risk.kind)) continue;
         const from = risk.sources.map(source => source.label).join(', ');
-        caution(tx(seasonWords.DOG_SEASON_TAGS[risk.kind]), `${risk.line} ${tx('Source: {source}.', { source: from })}`, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || null);
+        caution(tx(seasonWords.DOG_SEASON_TAGS[risk.kind]), `${risk.line} ${tx('Source: {source}.', { source: from })}`, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || null, null, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || 'paws');
       }
     }
     // A shady walk in midwinter: where the sun never reaches, the path stays
@@ -21214,7 +21259,7 @@ if(document.querySelector('.td2')){
     const sunTag = seasonWords && seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, month) : null;
     if (sunTag && sunTag.kind === 'shady') {
       const sun = seasonWords.winterSunLine(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString()));
-      caution(sunTag.label, `${sun.line} ${tx('Paths in the shade stay icy all day, and a short-coated dog gets cold faster.')}`, 'altitude');
+      caution(sunTag.label, `${sun.line} ${tx('Paths in the shade stay icy all day, and a short-coated dog gets cold faster.')}`, 'altitude', null, 'snow');
     }
 
     if (!rows.length) {
@@ -21230,9 +21275,18 @@ if(document.querySelector('.td2')){
       return /[.!?]$/.test(capital) ? capital : capital + '.';
     };
     const rowText = r => [r.sub, ...r.items].map(sentence).filter(Boolean).join(' ');
+    // The topic's icon with the amber caution mark; a plain clock for the
+    // rows about daylight, which have no drawing of their own. Without the
+    // icon file the word "Caution" shows as before.
+    const rowIcon = r => {
+      const icons = window.ORMAIcons;
+      if (!icons) return '';
+      if (!r.icon) return `<span class="pill-ring">${icons.line('time')}</span>`;
+      return icons.print(r.icon, { mark: 'care' });
+    };
     const rowMarkup = r => `
       <div class="safety-row is-caution"${r.guideId ? ` data-guide-id="${esc(r.guideId)}"` : ''}>
-        <span class="pill">${tx('Caution')}</span>
+        <span class="pill${window.ORMAIcons ? ' pill--icon' : ''}">${rowIcon(r)}<span class="pill-word">${tx('Caution')}</span></span>
         <span class="safety-row-copy"><b>${esc(r.title)}</b><small>${esc(rowText(r))}</small></span>
       </div>`;
     box.innerHTML = rows.map(rowMarkup).join('');
@@ -21756,6 +21810,70 @@ if(document.querySelector('.td2')){
   if (reviews) { new MutationObserver(syncCounts).observe(reviews, { childList: true, subtree: true }); }
   syncCounts();
 
+  // ---- Section menu (wide screens): shows where you are in the page ------
+  const menu = document.getElementById('tpSecMenu');
+  if (menu) {
+    const links = Array.from(menu.querySelectorAll('a[href^="#"]'));
+    const target = link => document.getElementById(link.getAttribute('href').slice(1));
+    const shown = el => !!el && !el.hidden && el.getClientRects().length > 0;
+    let ticking = false;
+    const spy = () => {
+      ticking = false;
+      // A section the walk does not have (no season, no neighbours) has no link.
+      links.forEach(link => { link.hidden = !shown(target(link)); });
+      const live = links.filter(link => !link.hidden);
+      if (!live.length) return;
+      const line = menu.getBoundingClientRect().bottom + 24;
+      let current = live[0];
+      live.forEach(link => { if (target(link).getBoundingClientRect().top <= line) current = link; });
+      const doc = document.documentElement;
+      if (window.innerHeight + window.scrollY >= doc.scrollHeight - 4) current = live[live.length - 1];
+      links.forEach(link => {
+        link.classList.toggle('on', link === current);
+        if (link === current) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
+      });
+    };
+    const queue = () => { if (!ticking) { ticking = true; requestAnimationFrame(spy); } };
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    new MutationObserver(queue).observe(document.querySelector('.td2'), { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] });
+    spy();
+  }
+
+  // ---- Photo strip (wide screens): a second photo beside the main one ----
+  const photo2 = document.getElementById('tdHeroPhoto2');
+  const allPhotos = document.getElementById('tdHeroAllPhotos');
+  const media = document.getElementById('tdHeroMedia');
+  function syncPhotoStrip() {
+    if (!photo2 || !media) return;
+    const main = document.getElementById('tdHeroPhoto');
+    const hasMain = !!main && !main.hidden;
+    const thumbs = photos ? Array.from(photos.querySelectorAll('.community-photo img')) : [];
+    const first = thumbs[0];
+    const show = hasMain && !!first;
+    photo2.hidden = !show;
+    media.classList.toggle('has-two', show);
+    media.classList.toggle('has-photo', hasMain);
+    if (show) {
+      photo2.style.backgroundImage = 'url("' + String(first.currentSrc || first.src).replace(/"/g, '%22') + '")';
+      photo2.setAttribute('aria-label', first.alt || tx('All photos ({count})', { count: num(thumbs.length + 1) }));
+    }
+    if (allPhotos) {
+      allPhotos.hidden = !show;
+      allPhotos.textContent = tx('All photos ({count})', { count: num(thumbs.length + 1) });
+    }
+  }
+  if (photo2) {
+    photo2.addEventListener('click', () => {
+      const open = photos && photos.querySelector('.community-photo__open');
+      if (open) open.click();
+    });
+    const main = document.getElementById('tdHeroPhoto');
+    if (main) new MutationObserver(syncPhotoStrip).observe(main, { attributes: true, attributeFilter: ['hidden', 'src'] });
+    if (photos) new MutationObserver(syncPhotoStrip).observe(photos, { childList: true, subtree: true });
+    syncPhotoStrip();
+  }
+
   // ---- 3. Personalise section headers with the dog's name ----------------
   // (The sidebar dog card with its own match % is gone, the hero already
   // shows "N% match for <dog>", so repeating it below was redundant.)
@@ -21814,13 +21932,43 @@ if(document.querySelector('.td2')){
   // The offline map stays in More at every width (21 Nov review), so it
   // is no longer moved into the action row on phones.
 
+  // Wide screens (3 Dec trail page): the score card stays in view on the
+  // right, and Record, Directions, Save and More sit inside it with today's
+  // weather underneath. The markup keeps them in the header, where phones and
+  // tablets show them, so they are moved rather than written twice.
+  var wide = window.matchMedia('(min-width:981px)');
+  var actions = document.querySelector('.td2-hero-actions');
+  var actionsHome = actions && actions.parentElement;
+  var actionsNext = actions && actions.nextSibling;
+  var save = document.getElementById('detailSaveBtn');
+  var saveHome = save && save.parentElement;
+  var saveNext = save && save.nextSibling;
+
+  function put(node, home, next, slot, before){
+    if(!node || !home) return;
+    if(slot){
+      if(node.parentElement !== slot) slot.insertBefore(node, before || null);
+    } else if(node.parentElement !== home){
+      home.insertBefore(node, next && next.parentElement === home ? next : null);
+    }
+  }
+
   function placeWeather(){
     var slot = document.getElementById('mobileWeatherSlot');
     if(!weather || !weatherHome || !slot) return;
+    var side = wide.matches ? document.getElementById('tdSideWeather') : null;
     if(mq.matches && weather.parentElement !== slot) slot.appendChild(weather);
-    if(!mq.matches && weather.parentElement !== weatherHome){
-      weatherHome.insertBefore(weather, weatherNext);
-    }
+    else if(side) put(weather, weatherHome, weatherNext, side);
+    else if(!mq.matches) put(weather, weatherHome, weatherNext, null);
+  }
+
+  function placeActions(){
+    var slot = wide.matches ? document.getElementById('tdSideActions') : null;
+    put(actions, actionsHome, actionsNext, slot);
+    var row = actions && actions.querySelector('.td2-actrow');
+    var more = document.getElementById('tdMoreActions');
+    put(save, saveHome, saveNext, slot && row ? row : null, more);
+    document.documentElement.classList.toggle('tp-wide', wide.matches);
   }
 
   function placeAboutAfterRecommendation(){
@@ -21926,10 +22074,13 @@ if(document.querySelector('.td2')){
   function update(){
     initMobileDisclosures();
     placeWeather();
+    placeActions();
     if(mq.matches && signedIn()) activate();
     else deactivate();
   }
 
+  if(wide.addEventListener) wide.addEventListener('change', update);
+  else if(wide.addListener) wide.addListener(update);
   if(mq.addEventListener) mq.addEventListener('change', update);
   else if(mq.addListener) mq.addListener(update);
   window.addEventListener('dolopaws-auth-changed', function(){ setTimeout(update, 0); });
@@ -22267,7 +22418,9 @@ if(document.querySelector('.td2')){
   // seasonal limits (a caution) or a lead (a chip). "Dogs allowed" says
   // nothing on a site where every walk takes dogs, and an unknown rule is not
   // said at all (owner, 19 Nov).
-  const SILENT_FITS = Object.freeze(['trail.dog-access.allowed']);
+  // "No drops" is not said either (owner, 3 Dec): the absence of a hazard is
+  // not a reason, and it read as nonsense on the card.
+  const SILENT_FITS = Object.freeze(['trail.dog-access.allowed', 'trail.exposure.none-known']);
   const SILENT_UNKNOWNS = Object.freeze(['trail.dog-access.unknown']);
 
   function steepnessFact(vars){
@@ -22722,16 +22875,50 @@ if(document.querySelector('.td2')){
   // points link. What shows is short: the reasons that lower the score, one
   // line each, then what fits as a row of chips. The long "not checked yet"
   // list is gone; the unknowns an owner acts on (dog rules) are reasons.
+  function dogIcon(){
+    const icons = typeof window !== 'undefined' ? window.ORMAIcons : null;
+    return icons && typeof icons.print === 'function' ? icons.print('dog') : '';
+  }
+
   function breakdown(view, tr){
+    // Which ORMA icon a reason line gets, from its own words, with the mark
+    // for its weight: amber for a caution, red for what stops the walk.
+    const REASON_ICONS = [
+      ['lead', /\b(lead|road|street|traffic|vehicle|car park|cars|strada|strade|traffico|guinzaglio|veicoli)\b/i],
+      ['drops', /\b(drop|drops|ledge|exposed|exposure|edge|cliff|strapiomb|esposto|esposta|salto|dirup)/i],
+      ['livestock', /\b(cow|cows|cattle|livestock|sheep|goats|pasture|mucche|bestiame|pascol|pecore)/i],
+      ['water', /\b(water|fountain|stream|acqua|fontan|torrente)/i],
+      ['heat', /\b(heat|hot|sun-exposed|caldo|calore)/i],
+      ['snow', /\b(snow|ice|icy|cold|neve|ghiaccio|freddo)/i],
+      ['altitude', /\b(altitude|high ground|quota)/i],
+      ['dog-rules', /\b(rule|rules|ban|banned|muzzle|not allowed|divieto|museruola|regolament)/i],
+      ['steepness', /\b(steep|climb|descent|gradient|ripid|salita|discesa|pendenz)/i],
+      ['rough-ground', /\b(root|roots|rock|rocky|scree|stones|gravel|ground|underfoot|path|steps|radici|rocci|sassi|ghiaia|terreno|sentiero|gradini)/i],
+    ];
+    function reasonIcon(text, tone){
+      const icons = typeof window !== 'undefined' ? window.ORMAIcons : null;
+      if(!icons || typeof icons.print !== 'function') return '';
+      const hit = REASON_ICONS.find(entry => entry[1].test(text));
+      const mark = tone === 'stop' ? 'stop' : (tone === 'cost' ? 'care' : null);
+      return icons.print(hit ? hit[0] : 'paws', mark ? { mark } : {});
+    }
     const reasons = view.shortReasons || [];
     const chips = view.fitChips || [];
     if(!view.breakdown.length && !reasons.length) return '';
     const title = view.score === null
       ? tr('recommendation.breakdown.titleNoScore', 'Why this score for {name}', { name:view.breakdownFor })
       : tr('recommendation.breakdown.title', 'Why {score}% for {name}', { score:view.score, name:view.breakdownFor });
-    const reasonList = reasons.length
-      ? `<ul class="recommendation-reasons">${reasons.map(reason =>
-          `<li class="is-${esc(reason.tone)}">${esc(reason.text)}</li>`).join('')}</ul>`
+    // One line per thing to know (3 Dec trail page): a reason that names two
+    // things ("roots and a steady climb; village streets") is two lines, each
+    // with the ORMA icon for its topic.
+    const lines = reasons.flatMap(reason => String(reason.text || '').split(/;\s+/)
+      .map(text => text.trim()).filter(Boolean)
+      .map(text => ({ text:text.charAt(0).toUpperCase() + text.slice(1), tone:reason.tone })));
+    const reasonList = lines.length
+      ? `<ul class="recommendation-reasons">${lines.map(reason => {
+          const icon = reasonIcon(reason.text, reason.tone);
+          return `<li class="is-${esc(reason.tone)}${icon ? ' has-icon' : ''}">${icon}<span>${esc(reason.text)}</span></li>`;
+        }).join('')}</ul>`
       : '';
     const fits = chips.length
       ? `<div class="recommendation-fits"><strong>${esc(tr('recommendation.fits.title', 'Fits {name}', { name:view.breakdownFor }))}</strong>` +
@@ -22895,8 +23082,8 @@ if(document.querySelector('.td2')){
     root.innerHTML =
       '<div class="recommendation-head">' +
         '<div>' +
-          `<div class="recommendation-kicker">${esc(view.contextLabel)}</div>` +
-          `<h2>${esc(view.conclusion)} ${score} ${chip}</h2>` +
+          `<div class="recommendation-for">${dogIcon()}<div class="recommendation-kicker">${esc(view.contextLabel)}</div></div>` +
+          `<h2><span class="recommendation-verdict">${esc(view.conclusion)}</span> ${score} ${chip}</h2>` +
           routeNote +
           gapCta +
         '</div>' +
