@@ -77,6 +77,16 @@
       "redirectsTo": "osm-7446701"
     },
     {
+      "id": "osm-11891581",
+      "osmRelation": 11891581,
+      "name": "Sentiero Alpago Natura",
+      "slug": "sentiero-alpago-natura",
+      "area": "Belluno",
+      "reason": "replaced-by-a-section",
+      "note": "The whole 74 km ring round the Alpago (Fondazione DMO Dolomiti Bellunesi), mainly a cycling ring, was a 71.1 km draft over the 50 km limit and never published, so it had no page. On the owner's decision (2 December 2026) a day section of it is on ORMA instead: Archeton to Ceresera in the Cansiglio forest (alpago-natura-candaglia), 12.4 km there and back.",
+      "removedAt": "2026-12-03"
+    },
+    {
       "id": "geotrail-bulla",
       "name": "Geotrail Bula / Pufels / Bulla",
       "slug": "geotrail-bula-pufels-bulla",

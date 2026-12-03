@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bondone-viote-bocca-dei-vaioni",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.4,
+    "ascentM": 185,
+    "highestPointM": 1701,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 46.017322,
+    "lng": 11.046993,
+    "label": "The roadside car park at Le Viote, 300 m past the Capanna Viote restaurant, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0146604,
+      "lng": 11.0353075,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The first and last 120 m or so are on the SP25 road at Le Viote: keep your dog on a short lead there.",
+    "The Torbiera delle Viote is a protected peat bog: keep your dog on its lead, on the marked path and out of the bog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bocca dei Vaioni from the Viote del Bondone": "Bocca dei Vaioni dalle Viote del Bondone",
+    "The roadside car park at Le Viote, 300 m past the Capanna Viote restaurant, the published start": "Il parcheggio lungo la strada alle Viote, 300 m oltre il ristorante Capanna Viote, la partenza ufficiale",
+    "The first and last 120 m or so are on the SP25 road at Le Viote: keep your dog on a short lead there.": "I primi e gli ultimi 120 m circa sono sulla strada provinciale SP25 alle Viote: lì tieni il cane al guinzaglio corto.",
+    "The Torbiera delle Viote is a protected peat bog: keep your dog on its lead, on the marked path and out of the bog.": "La Torbiera delle Viote è una torbiera protetta: tieni il cane al guinzaglio, sul sentiero segnato e fuori dalla torbiera."
+  }
+}

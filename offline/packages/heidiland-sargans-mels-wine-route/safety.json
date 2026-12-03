@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "heidiland-sargans-mels-wine-route",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 303,
+    "highestPointM": 568,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 47.048861,
+    "lng": 9.439381,
+    "label": "Sargans, Splee chapel, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In Sargans, keep your dog on a lead in the old town and the residential streets, as the commune asks.",
+    "The path runs through working vineyards: keep your dog on the path and away from the vines, especially at harvest time.",
+    "Little shade among the vines: on warm days go early and carry water.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sargans – Mels vineyard path": "Percorso del vino Sargans – Mels",
+    "Sargans, Splee chapel, the published start": "Sargans, cappella della Splee, la partenza ufficiale",
+    "In Sargans, keep your dog on a lead in the old town and the residential streets, as the commune asks.": "A Sargans tieni il cane al guinzaglio nel centro storico e nelle vie residenziali, come chiede il comune.",
+    "The path runs through working vineyards: keep your dog on the path and away from the vines, especially at harvest time.": "Il percorso attraversa vigneti coltivati: tieni il cane sul sentiero e lontano dalle viti, soprattutto durante la vendemmia.",
+    "Little shade among the vines: on warm days go early and carry water.": "Poca ombra tra le viti: nelle giornate calde parti presto e porta acqua."
+  }
+}

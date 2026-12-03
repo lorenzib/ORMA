@@ -406,8 +406,8 @@ describe('trail page map controls', () => {
     const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
 
-    expect(html).toContain('i18n.js?v=20261202-100');
-    expect(html).toContain('trail-app.bundle.js?v=20261202-97');
+    expect(html).toContain('i18n.js?v=20261203-3');
+    expect(html).toContain('trail-app.bundle.js?v=20261203-32');
     expect(html).toContain('trail-mobile.css?v=20261201-1');
     [
       'trail-photo-provenance.js', 'trail-weather-window.js', 'hike-mode.js',
@@ -481,8 +481,10 @@ describe('trail page map controls', () => {
     expect(workspace.firstElementChild).toBe(contentColumn);
     expect(workspace.lastElementChild).toBe(sidebarColumn);
     expect(contentColumn.firstElementChild).toBe(mapStack);
-    expect(mapStack.firstElementChild.classList.contains('td2-mapcard')).toBe(true);
-    expect(mapStack.children[1].id).toBe('tdElevationPanel');
+    // The wide layout titles the map; the card follows it.
+    expect(mapStack.firstElementChild.id).toBe('tpMap');
+    expect(mapStack.children[1].classList.contains('td2-mapcard')).toBe(true);
+    expect(mapStack.children[2].id).toBe('tdElevationPanel');
     expect(mapStack.lastElementChild.id).toBe('mobileWeatherSlot');
     const elevationToggle = document.querySelector('[aria-controls="tdElevationBody"]');
     const weatherToggle = document.querySelector('[aria-controls="tdWeatherBody"]');
@@ -493,8 +495,15 @@ describe('trail page map controls', () => {
     expect(html).toContain('.td2-map-stack>.td2-elev[hidden]{display:none!important;}');
     const plan = sidebarColumn.querySelector('.td2-plan-stack');
     const fit = plan.querySelector('.td2-fit-shell');
-    const safety = fit.querySelector('#td2SafetyCard');
+    // 3 Dec trail page: the score card holds the score and the actions; the
+    // dog cautions are a section of the page, first in the story.
+    const safety = document.getElementById('td2SafetyCard');
     const guides = safety.querySelector('#trailGuideLinks');
+    expect(fit.querySelector('#td2SafetyCard')).toBeNull();
+    expect(fit.querySelector('#tdSideActions')).not.toBeNull();
+    expect(sidebarColumn.querySelector('#tdSideWeather')).not.toBeNull();
+    expect(html).toContain('.td2 .td2-sidebar-column{grid-column:2;grid-row:1 / span 12;position:sticky;top:calc(var(--tp-top) + 16px);');
+    expect(html).toContain('.td2 .tp-secmenu{position:sticky;top:var(--tp-top);');
     expect(fit.querySelector('#recommendationDecision')).not.toBeNull();
     expect(guides).not.toBeNull();
     expect(document.getElementById('td2DogCard')).toBeNull();
@@ -511,18 +520,24 @@ describe('trail page map controls', () => {
     const story = document.querySelector('.td2-story');
     const contentColumn = document.querySelector('.td2-content-column');
     const sidebarColumn = document.querySelector('.td2-sidebar-column');
-    // What the walk is, then what other people said.
-    expect(Array.from(story.children).map(node => node.id)).toEqual([
-      'td2AboutCard', 'td2WhenCard', 'td2PhotosCard', 'td2ReviewsCard'
+    // What to know for the dog, what the walk is, then what other people
+    // said, and the hazards walkers reported.
+    expect(Array.from(story.children).map(node => node.id || node.className)).toEqual([
+      'td2SafetyCard', 'td2AboutCard', 'td2WhenCard', 'tpPeople', 'td2-logistics'
     ]);
+    expect(Array.from(document.getElementById('tpPeople').children).map(node => node.id).filter(Boolean)).toEqual([
+      'td2PhotosCard', 'td2ReviewsCard'
+    ]);
+    // Reviews are rated in ORMA paws, five to tap.
+    expect(document.getElementById('tpRatePaws')).not.toBeNull();
+    expect(fs.readFileSync(path.join(__dirname, 'trail-reports.js'), 'utf8')).not.toMatch(/out of 5 stars|★/);
     expect(story.parentElement).toBe(contentColumn);
     expect(story.previousElementSibling.classList.contains('td2-map-stack')).toBe(true);
     const logistics = document.querySelector('.td2-logistics');
     expect(Array.from(logistics.children).map(node => node.id)).toEqual([
       'td2Hazards'
     ]);
-    expect(logistics.parentElement).toBe(sidebarColumn);
-    expect(logistics.previousElementSibling.classList.contains('td2-plan-stack')).toBe(true);
+    expect(logistics.parentElement).toBe(story);
     const gettingThere = document.getElementById('td2ParkingCard');
     const gettingAround = document.getElementById('td2GettingAroundCard');
     expect(gettingThere.hidden).toBe(false);
@@ -531,6 +546,7 @@ describe('trail page map controls', () => {
     expect(gettingThere.classList.contains('td2-card')).toBe(false);
     expect(gettingAround.querySelector('.td2-kick').textContent.trim()).toBe('Getting around');
     expect(gettingAround.previousElementSibling).toBe(gettingThere);
+    expect(gettingThere.previousElementSibling.id).toBe('tpRoute');
     expect(gettingThere.querySelector('#td2MapsLink').nextElementSibling.id).toBe('td2MapsStatus');
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
     expect(bundle.indexOf('// ---- trail-route-refs.js ----')).toBeLessThan(bundle.indexOf('// ---- trail.js ----'));

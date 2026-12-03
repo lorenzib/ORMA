@@ -39,7 +39,7 @@ describe('A11Y-01 core journey contract', () => {
   test('profile tabs and comparison removal remain operable and announced', () => {
     const account = read('account.js');
     const compare = read('compare-page.js');
-    expect(account).toContain("['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End']");
+    expect(read('account-area.js')).toContain("['ArrowLeft', 'ArrowRight', 'Home', 'End']");
     expect(compare).toContain("tx('{name} removed. {n} trails remain.', { name:removedName, n:selectedIds.length })");
     expect(read('compare.html')).toMatch(/id="compareStatus"[^>]+role="status"/);
   });

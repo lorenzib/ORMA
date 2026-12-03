@@ -3149,7 +3149,7 @@ function initLoggedInShell(){
     refreshLiBellBadge();
     bellMenu.hidden = true;
     bellBtn.setAttribute('aria-haspopup', 'false');
-    bellBtn.addEventListener('click', () => { window.location.href = 'notifications.html'; });
+    bellBtn.addEventListener('click', () => { window.location.href = 'account.html#notifications'; });
   }
 
   document.addEventListener('click', liCloseMenus);

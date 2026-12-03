@@ -468,13 +468,71 @@ describe('the existing-site verification boundary',()=>{
     // Then 725 and 723 with the hills loop in the Bois de Finges near
     // Sierre.
     // Then 726 and 724 with the Breggia gorge walk from Castel San Pietro.
-    // Then 718 and 716 after the owner removed eight walks on 3 December
+    // Then 730 and 728 with four Trentino walks: the Rifugio Caldenave from
+    // the Val Campelle, Monte Casale from Le Quadre, the Lago di Tret loop
+    // from Tret and the shorter walk round the Lago di Tret from Plazze di
+    // Tret.
+    // Then 732 and 730 with the first Val d’Illiez walks: the bee trail at
+    // Morgins and the Frâchette loop at Champoussin.
+    // Then 733 and 731 with the first Haut-Giffre Tourisme walk:
+    // Châtillon-sur-Cluses down to Cluses and back.
+    // Then 735 and 733 with two Trentino walks from Madonna di Campiglio
+    // APT: the Val d’Algone from Malga Nambi to Malga Movlina, and the
+    // Malga Bissina dam to Passo Campo by the Lago di Campo (one way on the
+    // board’s page, walked there and back).
+    // Then 736 and 733 with a day section of the Sentiero Alpago Natura
+    // through the Cansiglio forest (Dolomiti Bellunesi).
+    // Then 737 and 734 with one Trentino walk: the Chegul loop from the
+    // Passo Cimirlo on the Marzola.
+    // Then 739 and 736 with two Val di Cembra walks: the coast to coast
+    // from Cembra and the Lago di Valda bog from Valda.
+    // Then 740 and 737 with the Ischiazza ghost village from Pradel, drawn
+    // without the dead-end track to the via ferrata.
+    // Then 742 and 739 with two Trentino walks from APT Fiemme Cembra: the
+    // loop from Masi di Cavalese past Malga Salanzada to the Cascata di
+    // Cavalese, and the short climb to the viewing terrace over the
+    // Piramidi di Segonzano.
+    // Then 744 and 742 with three Trentino walks from APT Valsugana e
+    // Lagorai: the malghe of the upper Val Calamento, the malghe loop
+    // around the Verle hill on the Vezzena plateau, and the ponds of the
+    // Fontanazzo reserve at Selva di Grigno.
+    // Then 745 and 743 with the Lüschersee and Glaspass loop above Thusis.
+    // Then 746 and 744 with the Bisse-Neuf loop from Miège by Venthône.
+    // Then 748 and 746 with the Blueme tower loop from Schwanden and the
+    // woodcarvers’ trail on the Axalp.
+    // Then 753 and 751 with five Trentino walks: the Passo Cinque Croci
+    // from Ponte Conseria, the Lago di Erdemolo and the Rifugio Sette Selle
+    // from Palù del Fersina, Monte Corno Battisti from the Sassom car park
+    // and the Rifugio Maranza from the Rifugio Bindesi.
+    // Then 757 and 755 with three walks on the Seefeld plateau (round the
+    // Möserer See, up to the Wildmoosalm, the Hölltal loop above Reith) and
+    // one above Hall (through the Baumkirchner Tal).
+    // Then 760 and 758 with three APT Rovereto Vallagarina Monte Baldo
+    // walks: the Forra del Lupo trench loop, the Monte Baldo peace path
+    // from Polsa and the hermitage and lake of San Colombano.
+    // Then 761 and 759 with the first Valle Sabbia walk: the lakeside path
+    // from Idro to the Rocca d’Anfo on Lago d’Idro.
+    // Then 763 and 761 with the Pastor Künzle trail at Wangs and the
+    // Sargans – Mels vineyard path.
+    // Then 766 and 764 with the earth pyramids of Platten and the
+    // valley-floor path from Gais (Bruneck Kronplatz Tourismus), and the
+    // Case di Viso loop from Pezzo above Ponte di Legno (Consorzio
+    // Pontedilegno-Tonale).
+    // Then 769 and 767 with three Trentino walks: the Boniprati and Malga
+    // Baite loop, the Monte Macaion loop from Malga di Fondo and Malga Masi
+    // and the Fravort ridge from the Rifugio Erterle.
+    // Then 772 and 770 with three APT Trento walks: the Bocca dei Vaioni
+    // from the Viote, Cima Marzola from the Rifugio Maranza and the Bedollo
+    // multisensory path.
+    // Then 776 and 774 with Bruneck batch 2 (Tourismusverein Kiens and San
+    // Vigilio Dolomites).
+    // Then 768 and 766 after the owner removed eight walks on 3 December
     // 2026 (data/removed-trails.json): four short South Tyrol village loops
     // (Ölberg, Kofelrunde, Schmieden, Timpfler), the Graniteurs, the Sentier
     // du Four and the Pognana Lario sculpture walk, and the curated Geotrail
     // Bulla, retired as a duplicate of osm-11814834.
-    expect(catalogue).toHaveLength(718);
-    expect(currentSiteTrails(catalogue)).toHaveLength(716);
+    expect(catalogue).toHaveLength(768);
+    expect(currentSiteTrails(catalogue)).toHaveLength(766);
   });
 
   test('requires the artwork the public trail page needs',()=>{

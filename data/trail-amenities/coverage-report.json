@@ -723,21 +723,6 @@
             "information": 1
           }
         },
-        "osm-11891581": {
-          "name": "Sentiero Alpago Natura",
-          "total": 134,
-          "byKind": {
-            "water": 33,
-            "sight": 19,
-            "picnic": 47,
-            "refreshment": 20,
-            "shelter": 3,
-            "hut": 3,
-            "information": 2,
-            "viewpoint": 5,
-            "toilets": 2
-          }
-        },
         "osm-12018939": {
           "name": "Steinegger Höhenweg",
           "total": 5,

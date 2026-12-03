@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cimirlo-chegul",
+  "distanceKm": 10.2,
+  "ascentM": 607,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 752
+    },
+    {
+      "km": 0.8,
+      "elev": 804
+    },
+    {
+      "km": 1.6,
+      "elev": 856
+    },
+    {
+      "km": 2.3,
+      "elev": 1002
+    },
+    {
+      "km": 3.1,
+      "elev": 1209
+    },
+    {
+      "km": 3.9,
+      "elev": 1346
+    },
+    {
+      "km": 4.7,
+      "elev": 1207
+    },
+    {
+      "km": 5.5,
+      "elev": 1078
+    },
+    {
+      "km": 6.2,
+      "elev": 968
+    },
+    {
+      "km": 7,
+      "elev": 880
+    },
+    {
+      "km": 7.8,
+      "elev": 894
+    },
+    {
+      "km": 8.6,
+      "elev": 822
+    },
+    {
+      "km": 9.4,
+      "elev": 801
+    },
+    {
+      "km": 10.1,
+      "elev": 739
+    },
+    {
+      "km": 10.2,
+      "elev": 752
+    }
+  ]
+}

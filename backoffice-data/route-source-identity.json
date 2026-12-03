@@ -1115,21 +1115,6 @@
       "officialDistanceKm": 6.2,
       "distanceDeltaPercent": -18.2
     },
-    "osm-11891581": {
-      "pathContainmentPercent": 100,
-      "externalRelationId": "relation/11891581",
-      "checkedAt": "2026-09-06T09:26:16.528Z",
-      "reviewState": "blocked",
-      "blockers": [
-        "disconnected-components"
-      ],
-      "closedLoop": true,
-      "relationName": "Sentiero Alpago Natura",
-      "componentCount": 3,
-      "reconstructedDistanceKm": 71.5,
-      "officialDistanceKm": 71.2,
-      "distanceDeltaPercent": 0.4
-    },
     "osm-12018939": {
       "pathContainmentPercent": 100,
       "externalRelationId": "relation/12018939",
