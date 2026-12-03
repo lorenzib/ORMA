@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tret-lago-di-tret-anello",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.6,
+    "ascentM": 440,
+    "highestPointM": 1704,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 46.482755,
+    "lng": 11.148591,
+    "label": "The car park by the Albergo Scoiattolo at Tret, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago di Tret loop from Tret": "Anello del Lago di Tret da Tret",
+    "The car park by the Albergo Scoiattolo at Tret, the published start": "Il parcheggio vicino all’Albergo Scoiattolo a Tret, la partenza ufficiale"
+  }
+}

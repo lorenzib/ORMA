@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsugana-malghe-alta-val-calamento",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12,
+    "ascentM": 440,
+    "highestPointM": 1850,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 46.153606,
+    "lng": 11.439538,
+    "label": "The car park at Malga Valtrighetta in the Val Calamento, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1543625,
+      "lng": 11.4275797,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The road crosses open pastures with little shade: on warm days set off early, and bring water for your dog.",
+    "Cattle graze the pastures around the malghe in summer: keep your dog close near the herds and away from calves.",
+    "It is 12 km in all: turn back at Malga Cagnon di Sotto for a shorter walk of about 8 km.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The malghe of the upper Val Calamento, from Malga Valtrighetta": "Le malghe dell’alta Val Calamento, da Malga Valtrighetta",
+    "The car park at Malga Valtrighetta in the Val Calamento, the published start": "Il parcheggio di Malga Valtrighetta in Val Calamento, la partenza indicata",
+    "The road crosses open pastures with little shade: on warm days set off early, and bring water for your dog.": "La strada attraversa pascoli aperti con poca ombra: nelle giornate calde parti presto e porta acqua per il cane.",
+    "Cattle graze the pastures around the malghe in summer: keep your dog close near the herds and away from calves.": "D’estate nei pascoli intorno alle malghe pascolano i bovini: tieni il cane vicino a te accanto alle mandrie e lontano dai vitelli.",
+    "It is 12 km in all: turn back at Malga Cagnon di Sotto for a shorter walk of about 8 km.": "Sono 12 km in tutto: per un giro più breve, di circa 8 km, torna indietro da Malga Cagnon di Sotto."
+  }
+}

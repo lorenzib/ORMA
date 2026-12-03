@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cimirlo-chegul",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10,
+    "ascentM": 607,
+    "highestPointM": 1346,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.067601,
+    "lng": 11.184647,
+    "label": "The Passo Cimirlo above Povo, Trento, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0675852,
+      "lng": 11.1847009,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0600417,
+      "lng": 11.1848648,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0626191,
+      "lng": 11.1820444,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "APT Trento grades the walk Media and calls SAT 411 steep, with a demanding stretch at the Gratarola; OSM marks it as a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "The Chegul is lined with old trenches and gun positions on the edge of the slope over the Valsugana: keep your dog on its lead and out of them.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chegul loop from the Passo Cimirlo": "Anello del Chegul dal Passo Cimirlo",
+    "The Passo Cimirlo above Povo, Trento, the published start": "Il Passo Cimirlo sopra Povo, a Trento, la partenza ufficiale",
+    "APT Trento grades the walk Media and calls SAT 411 steep, with a demanding stretch at the Gratarola; OSM marks it as a mountain path (T2): wear proper shoes and take it slowly with your dog.": "L’APT Trento classifica il percorso Media e descrive il sentiero 411 come ripido, con il tratto impegnativo della Gratarola; OSM lo segna come sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane.",
+    "The Chegul is lined with old trenches and gun positions on the edge of the slope over the Valsugana: keep your dog on its lead and out of them.": "Il Chegul è segnato da vecchie trincee e postazioni sul bordo del pendio verso la Valsugana: tieni il cane al guinzaglio e fuori da esse."
+  }
+}

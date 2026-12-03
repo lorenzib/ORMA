@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haut-giffre-chatillon-sur-cluses-to-cluses",
+  "distanceKm": 4.7,
+  "ascentM": 260,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 749
+    },
+    {
+      "km": 0.4,
+      "elev": 748
+    },
+    {
+      "km": 0.7,
+      "elev": 661
+    },
+    {
+      "km": 1.1,
+      "elev": 628
+    },
+    {
+      "km": 1.5,
+      "elev": 594
+    },
+    {
+      "km": 1.8,
+      "elev": 589
+    },
+    {
+      "km": 2.2,
+      "elev": 539
+    },
+    {
+      "km": 2.5,
+      "elev": 527
+    },
+    {
+      "km": 2.9,
+      "elev": 589
+    },
+    {
+      "km": 3.2,
+      "elev": 594
+    },
+    {
+      "km": 3.6,
+      "elev": 628
+    },
+    {
+      "km": 4,
+      "elev": 661
+    },
+    {
+      "km": 4.3,
+      "elev": 724
+    },
+    {
+      "km": 4.7,
+      "elev": 748
+    }
+  ]
+}
