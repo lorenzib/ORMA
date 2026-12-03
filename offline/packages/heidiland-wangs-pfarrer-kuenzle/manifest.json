@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "heidiland-wangs-pfarrer-kuenzle",
   "name": "Pastor Künzle trail at Wangs",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T00:49:08.120Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T18:28:53.863Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 987809,
+  "packageBytes": 989410,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 47.0199,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Pastor Künzle trail at Wangs OSM offline map",
       "url": "map.svg",
-      "bytes": 567687,
-      "sha256": "55fbd4c508ca0a5f22c7926ba4e887dfeb1a6120907a35526b95e2c27e611cf7"
+      "bytes": 569288,
+      "sha256": "e3fe19d9528a4ed494bf1d70f3ee36b70455c0e08d8771f7952fe99f9ed338ff"
     },
     {
       "role": "route",

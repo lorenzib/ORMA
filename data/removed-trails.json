@@ -75,6 +75,16 @@
       "note": "A 15.3 km variant from St. Leonhard of the Tourismusverein Passeiertal's Waltner Rundweg, which is already on ORMA as osm-7446701 (the official 8.4 km loop from Walten). Its address now opens that walk. Owner's decision, 20 November 2026.",
       "removedAt": "2026-11-20",
       "redirectsTo": "osm-7446701"
+    },
+    {
+      "id": "osm-11891581",
+      "osmRelation": 11891581,
+      "name": "Sentiero Alpago Natura",
+      "slug": "sentiero-alpago-natura",
+      "area": "Belluno",
+      "reason": "replaced-by-a-section",
+      "note": "The whole 74 km ring round the Alpago (Fondazione DMO Dolomiti Bellunesi), mainly a cycling ring, was a 71.1 km draft over the 50 km limit and never published, so it had no page. On the owner's decision (2 December 2026) a day section of it is on ORMA instead: Archeton to Ceresera in the Cansiglio forest (alpago-natura-candaglia), 12.4 km there and back.",
+      "removedAt": "2026-12-03"
     }
   ]
 }

@@ -10,22 +10,22 @@
     "regions-config.js"
   ],
   "totals": {
-    "sourceRecords": 727,
-    "canonicalRecords": 727,
-    "published": 725,
-    "draft": 2,
+    "sourceRecords": 746,
+    "canonicalRecords": 746,
+    "published": 745,
+    "draft": 1,
     "errors": 0
   },
   "byOrigin": {
     "curated": {
-      "total": 570,
-      "published": 570,
+      "total": 590,
+      "published": 590,
       "draft": 0
     },
     "osm": {
-      "total": 157,
+      "total": 156,
       "published": 155,
-      "draft": 2
+      "draft": 1
     }
   },
   "excludedFromGeneration": [
@@ -34,13 +34,6 @@
       "slug": "cadini-di-misurina-viewpoint",
       "reasons": [
         "withdrawn pending review: no-official-figures"
-      ]
-    },
-    {
-      "id": "osm-11891581",
-      "slug": "sentiero-alpago-natura",
-      "reasons": [
-        "distance 71.1 km exceeds the 50 km publication limit"
       ]
     }
   ],
