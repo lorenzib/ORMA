@@ -1273,6 +1273,7 @@ window.ORMA_PHRASES_IT = {
   "Turin hills": "Collina di Torino",
   "Lago di Mergozzo – Lake Maggiore": "Lago di Mergozzo – Lago Maggiore",
   "Lake Thun – Interlaken": "Lago di Thun – Interlaken",
+  "Lake Brienz – Axalp": "Lago di Brienz – Axalp",
   "Saanenland – Upper Simmental": "Saanenland – Alta Simmental",
   "Alpbachtal – Kramsach lakes": "Alpbachtal – laghi di Kramsach",
   "Lake Garda – Monte Baldo": "Lago di Garda – Monte Baldo",

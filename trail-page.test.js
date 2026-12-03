@@ -407,7 +407,7 @@ describe('trail page map controls', () => {
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
 
     expect(html).toContain('i18n.js?v=20261202-100');
-    expect(html).toContain('trail-app.bundle.js?v=20261202-97');
+    expect(html).toContain('trail-app.bundle.js?v=20261203-31');
     expect(html).toContain('trail-mobile.css?v=20261201-1');
     [
       'trail-photo-provenance.js', 'trail-weather-window.js', 'hike-mode.js',

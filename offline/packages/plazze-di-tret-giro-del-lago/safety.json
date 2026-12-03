@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "trailId": "plazze-di-tret-giro-del-lago",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.7,
+    "ascentM": 400,
+    "highestPointM": 1623,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 46.482755,
+    "lng": 11.148591,
+    "label": "The car park at Plazze di Tret, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago di Tret from Plazze di Tret, round the lake": "Giro del Lago di Tret da Plazze di Tret",
+    "The car park at Plazze di Tret, the published start": "Il parcheggio di Plazze di Tret, la partenza ufficiale"
+  }
+}

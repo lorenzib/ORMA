@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bindesi-rifugio-maranza",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 470,
+    "highestPointM": 1066,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 46.036299,
+    "lng": 11.154191,
+    "label": "The Rifugio Bindesi – Pino Prati above Villazzano, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "APT Trento grades the walk Media: the mule track climbs steadily with some quite steep stretches, easy for fit walkers but tiring for families. Take rests for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Maranza from the Rifugio Bindesi": "Rifugio Maranza dal Rifugio Bindesi",
+    "The Rifugio Bindesi – Pino Prati above Villazzano, the published start": "Il Rifugio Bindesi – Pino Prati sopra Villazzano, la partenza ufficiale",
+    "APT Trento grades the walk Media: the mule track climbs steadily with some quite steep stretches, easy for fit walkers but tiring for families. Take rests for your dog.": "L’APT Trento classifica il percorso Media: la mulattiera sale con pendenza costante e alcuni tratti abbastanza ripidi, banale per l’escursionista allenato, impegnativa per le famiglie. Fai delle soste per il cane."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "malga-di-fondo-monte-macaion",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.6,
+    "ascentM": 570,
+    "highestPointM": 1851,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 46.488712,
+    "lng": 11.176436,
+    "label": "The Malga di Fondo car park, above Fondo in the Val di Non, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4977514,
+      "lng": 11.1872504,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "APT Val di Non grades the walk Media, and OSM marks the SAT 500 climb as a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "The top of Monte Macaion is the edge of a long cliff over the Adige valley: keep your dog on its lead and back from the edge.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Macaion loop from Malga di Fondo": "Anello del Monte Macaion da Malga di Fondo",
+    "The Malga di Fondo car park, above Fondo in the Val di Non, the published start": "Il parcheggio di Malga di Fondo, sopra Fondo in Val di Non, la partenza ufficiale",
+    "APT Val di Non grades the walk Media, and OSM marks the SAT 500 climb as a mountain path (T2): wear proper shoes and take it slowly with your dog.": "L’APT Val di Non classifica il percorso Media, e OSM segna la salita sul SAT 500 come sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane.",
+    "The top of Monte Macaion is the edge of a long cliff over the Adige valley: keep your dog on its lead and back from the edge.": "La cima del Monte Macaion è il bordo di una lunga parete sopra la Val d’Adige: tieni il cane al guinzaglio e lontano dal ciglio."
+  }
+}
