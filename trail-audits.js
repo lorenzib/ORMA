@@ -90163,6 +90163,72 @@
       ],
       startPoint: { lat: 46.649942, lng: 11.86449, label: "Vì car park at the end of the asphalt road, the published start" },
       desc: "From the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows to the Göma pass under the Sas de Pütia, and back the same way: 5.5 km, 473 m of climb, about 3 h."
+    },
+    'winter-carezza-baita-haeusler-sam': {
+      // Hand audit: 3 December 2026, verified on arrival (Eggental – Val d’Ega winter walk, the board’s winter tour on Outdooractive (backoffice scouting lane, queue row 28)).
+      // Eggental – Val d’Ega on Outdooractive: “Escursione invernale dal Lago di Carezza alla baita Häusler Sam”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Winter rules: the board calls the way “largo e ben preparato”; no ski run, sled run or cross-country track within 25 m of the line (OSM piste ways in the line’s bounding box, 3 Dec 2026: none); no main road walked (the underpass at the car park goes below the SS241). There and back the same way: the board’s own line goes to the Häusler Sam hut and back, and its 13.1 km already includes the return (155 m up and down; no doubling); drawn 13.06 km. The board’s summer page for the same forest road gives 214 m of climb; this record uses the winter page’s own figures. Communes: Welschnofen / Nova Levante and Deutschnofen / Nova Ponente, both with a dog regulation: lead of at most 1.5 m, muzzle carried, no dogs on farmed meadows. The Karersee is a natural monument with access only up to the fence (landscape plan PPC-21058 Art. 3(4)); no dog ban. No nature park on OSM; Natura 2000 not checked (EEA down 2–3 Dec 2026). Forest road 12.1 km, lakeside footway 0.8 km. Shade 58% on OSM woods. Season: the board’s recommended months, November to April. Photo: the Lago di Carezza and its fenced path, in summer (no winter photo on the line on Commons), 5 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lago di Carezza – Latemar forest – Häusler Sam",
+      distance: 13.1,
+      elevation: 155,
+      hours: '3.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same prepared winter path, as Eggental – Val d’Ega draws it: to the Häusler Sam hut and back to the Lago di Carezza (13.1 km in all, 3:25 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park at the Lago di Carezza car park (paid) on the SS241 above Nova Levante; bus 180 from Bolzano and Nova Levante stops at the lake.",
+        "sequence": "From the car park cross under the road through the underpass, then follow the path to the right along the lake. Soon after, take path [8] towards Obereggen: wide and well prepared, it runs through the snowy forest. After about 30 to 40 minutes turn right onto path [S], the Sam path, which climbs gently to the Häusler Sam hut. Come back the same way to the car park.",
+        "switches": "The underpass and the path to the right along the Lago di Carezza; path [8] towards Obereggen; right on the Sam path [S] to the Häusler Sam hut; back the same way.",
+        "sources": [
+          {
+            "label": "Eggental – Val d’Ega, Escursione invernale dal Lago di Carezza alla baita Häusler Sam (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/804175965",
+            "authority": "Eggental Tourismus – Val d’Ega Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lago di Carezza and its fenced lakeside path, where the walk starts, in summer (giomodica on Wikimedia Commons, CC BY 3.0), 15 February 2008 (upload date), 5 m from the line.",
+        route: "Official one-way walk of 13.1 km from The Lago di Carezza car park (paid), as Eggental – Val d’Ega on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 13.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Lago di Carezza car park through the underpass and to the right along the lake to path [8] towards Obereggen, then right on the Sam path [S] to the Häusler Sam hut, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 7468241992).",
+        elevation: "Official: 13.1 km there and back, 155 m up and down, 3:25 h, Facile, between 1,482 m and 1,562 m (Eggental – Val d’Ega on Outdooractive, winter tour)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Eggental – Val d’Ega, “Escursione invernale dal Lago di Carezza alla baita Häusler Sam” (Outdooractive winter tour 804175965, with figures, directions and line)",
+          "Gemeinde Welschnofen / Comune di Nova Levante, Verordnung über die Haltung und Führung von Hunden (Gemeinderatsbeschluss Nr. 73, 19.12.2023), Art. 4 and 8: a lead of at most 1.5 m on all public ground and a muzzle carried; no dogs in cemeteries, playgrounds, kindergarten and primary-school yards, on farmed land such as meadows and fields, or in tended public green spaces and flower beds",
+          "Gemeinde Deutschnofen / Comune di Nova Ponente, Verordnung über die Haltung und Führung von Hunden (Ratsbeschluss Nr. 6, 01.02.2010), Art. 4: a lead of at most 1.5 m in built-up areas and places open to the public, and a muzzle carried; Art. 8: no dogs in cemeteries, playgrounds, kindergarten and primary-school yards, or on farmed land such as meadows and fields",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Icy patches on the prepared path after a frost: the board asks for good winter boots and, if needed, spikes","Nova Levante and Nova Ponente require a lead of at most 1.5 m, and dogs are not allowed on farmed meadows: keep your dog on the prepared path","The lake is a protected natural monument: stay behind the fence and keep your dog off the ice","A long walk for a short winter day, 13.1 km: start early and be back before dark"],
+      terrainType: "A prepared winter path on a wide forest road",
+      shadeDescription: "Mostly in the spruce woods of the Latemar forest, with open stretches and the meadow at the hut.",
+      terrainDescription: "An easy winter walk for families and unhurried walkers. From the snow-covered Lago di Carezza a wide, well-prepared path runs almost level through the snowy Latemar forest, with views of the Catinaccio, to the Häusler Sam hut and its South Tyrolean dishes. Long but never steep.",
+      waterDescription: "The Häusler Sam hut and the Sea Bistro at the Lago di Carezza serve food and drink (check opening days and rest days); the page lists no fountain. Bring water and a bowl for your dog.",
+      dogNotes: "Nova Levante and Nova Ponente require a lead of at most 1.5 m and a muzzle carried, and ban dogs from farmed meadows.",
+      tips: "Park at the Lago di Carezza (paid): 13.1 km there and back, about three and a half hours, almost level. The right turn onto the Sam path comes after 30 to 40 minutes on path [8]. Take good winter boots and spikes for icy patches, walk in daylight, and check the hut’s winter opening days before you go.",
+      sourceLinks: [
+        { label: "Eggental – Val d’Ega, Escursione invernale dal Lago di Carezza alla baita Häusler Sam (Outdooractive)", url: "https://www.outdooractive.com/it/r/804175965" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.411759, lng: 11.575292, label: "The Lago di Carezza car park (paid), the published start" },
+      desc: "A winter walk on a wide, well-prepared path from the snow-covered Lago di Carezza through the Latemar forest to the Häusler Sam hut, and back the same way, with dogs on a lead. 13.1 km, about 3 h 25."
     }
   };
 

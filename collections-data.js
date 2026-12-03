@@ -55,7 +55,7 @@
       coverImage:'images/trails/winter-voels-voelser-weiher-snowy-path.jpg', chips:['Cleared winter paths','Off ski runs and ski tracks','Under 350 m climb'],
       countryCode:'IT', country:'Italy', region:'dolomites', regionLabel:'Dolomites', tripLength:'3–5 days',
       months:[12,1,2,3],
-      trailIds:['winter-voels-voelser-weiher','winter-pozza-canto-acqua','winter-steinegg-osservatorio','winter-carezza-passeggiata-elisabetta','winter-maranza-valle-altafossa','fassa-moena-soraga-someda','fassa-ciajeole-malga-roncac'],
+      trailIds:['winter-voels-voelser-weiher','winter-pozza-canto-acqua','winter-steinegg-osservatorio','winter-carezza-passeggiata-elisabetta','winter-maranza-valle-altafossa','winter-carezza-baita-haeusler-sam','fassa-moena-soraga-someda','fassa-ciajeole-malga-roncac'],
     },
     {
       id:'savoy-lake-loops', title:'Savoy lake-loop week', subtitle:'Lake walks across a single French alpine region',

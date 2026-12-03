@@ -12914,6 +12914,23 @@
       }
     },
     {
+      "id": "winter-carezza-baita-haeusler-sam",
+      "approvedReviewId": "commons-winter-carezza-baita-haeusler-sam-on-route",
+      "approvedAt": "2026-12-03T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/winter-carezza-haeusler-sam-lake.jpg",
+        "heroImage": "images/trails/winter-carezza-haeusler-sam-lake.jpg",
+        "imageAlt": "A clear green and turquoise mountain lake with pale boulders on its shore, seen through dark spruces from a path with a wooden fence",
+        "imageCredit": "The Lago di Carezza and its fenced lakeside path, where the walk starts, in summer",
+        "imageCreditText": "The Lago di Carezza and its fenced lakeside path, where the walk starts, in summer by giomodica",
+        "imageCreator": "giomodica",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_di_Carezza_qui_ho_detto_%22Dio_c'%C3%A8%22_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "winter-carezza-passeggiata-elisabetta",
       "approvedReviewId": "commons-winter-carezza-passeggiata-elisabetta-on-route",
       "approvedAt": "2026-12-01T18:00:00.000Z",

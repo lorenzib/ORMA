@@ -771,6 +771,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "weissensee-slow-trail": "Slow Trail Weissensee",
   "weissensee-techendorf-tschabitscher-kreuzwirt": "Da Techendorf al Kreuzwirt, Weissensee",
   "weissensee-wasserleben": "Sentiero natura Was(s)erleben, sponda est del Weissensee",
+  "winter-carezza-baita-haeusler-sam": "Dal Lago di Carezza alla Baita Häusler Sam d’inverno",
   "winter-carezza-passeggiata-elisabetta": "La Passeggiata Elisabetta a Carezza d’inverno",
   "winter-maranza-valle-altafossa": "La Valle Altafossa fino al Rifugio Wieser d’inverno",
   "winter-pozza-canto-acqua": "Pozza lungo l’Avisio d’inverno",

@@ -12353,6 +12353,24 @@
         "highPoint": 1018
       }
     },
+    "winter-carezza-baita-haeusler-sam": {
+      "highPoint": 1578,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Eggental – Val d’Ega, Escursione invernale dal Lago di Carezza alla baita Häusler Sam (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/804175965",
+          "accessedAt": "2026-12-03"
+        }
+      }
+    },
     "winter-carezza-passeggiata-elisabetta": {
       "highPoint": 1630,
       "recommended": {
