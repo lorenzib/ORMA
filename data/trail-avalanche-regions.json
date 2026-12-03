@@ -233,6 +233,12 @@
       ],
       "highPoint": 1279
     },
+    "bedollo-percorso-multisensoriale": {
+      "regions": [
+        "IT-32-TN-15"
+      ],
+      "highPoint": 1095
+    },
     "biacesa-san-giovanni-bivacco-arcioni": {
       "regions": [
         "IT-32-TN-18"
@@ -244,6 +250,18 @@
         "IT-32-TN-10"
       ],
       "highPoint": 1066
+    },
+    "bondone-viote-bocca-dei-vaioni": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1701
+    },
+    "boniprati-malga-baite": {
+      "regions": [
+        "IT-32-TN-02"
+      ],
+      "highPoint": 1453
     },
     "bormio-da-arnoga-al-rifugio-federico": {
       "regions": [
@@ -652,6 +670,13 @@
         "IT-32-BZ-17"
       ],
       "highPoint": 1523
+    },
+    "erterle-malga-masi-fravort": {
+      "regions": [
+        "IT-32-TN-08",
+        "IT-32-TN-21"
+      ],
+      "highPoint": 1981
     },
     "fassa-alpe-di-fuciade": {
       "regions": [
@@ -1082,6 +1107,12 @@
       ],
       "highPoint": 1052
     },
+    "kronplatz-erdpyramiden-platten": {
+      "regions": [
+        "IT-32-BZ-12"
+      ],
+      "highPoint": 1568
+    },
     "kronplatz-escursione-da-antermoia-attraverso-colac-val-a-rina": {
       "regions": [
         "IT-32-BZ-18",
@@ -1152,6 +1183,12 @@
         "IT-32-BZ-19"
       ],
       "highPoint": 1205
+    },
+    "kronplatz-talbodenweg-gais": {
+      "regions": [
+        "IT-32-BZ-10"
+      ],
+      "highPoint": 948
     },
     "kronplatz-valdaora-di-sopra-goste": {
       "regions": [
@@ -1350,6 +1387,13 @@
         "IT-32-TN-02"
       ],
       "highPoint": 1882
+    },
+    "malga-di-fondo-monte-macaion": {
+      "regions": [
+        "IT-32-BZ-16",
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1851
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "regions": [
@@ -2436,6 +2480,13 @@
       ],
       "highPoint": 2008
     },
+    "pontedilegno-case-di-viso-scursai": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1878
+    },
     "prato-piazza": {
       "regions": [
         "IT-32-BZ-19"
@@ -2989,6 +3040,12 @@
         "IT-32-TN-11"
       ],
       "highPoint": 791
+    },
+    "trento-maranza-cima-marzola": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1713
     },
     "tret-cascata-punto-panoramico": {
       "regions": [
@@ -3694,63 +3751,6 @@
         "IT-34-BL-01"
       ],
       "highPoint": 1366
-    },
-    "kronplatz-erdpyramiden-platten": {
-      "regions": [
-        "IT-32-BZ-12"
-      ],
-      "highPoint": 1568
-    },
-    "kronplatz-talbodenweg-gais": {
-      "regions": [
-        "IT-32-BZ-10"
-      ],
-      "highPoint": 948
-    },
-    "pontedilegno-case-di-viso-scursai": {
-      "regions": [
-        "IT-25-BS-01",
-        "IT-25-SO-03"
-      ],
-      "highPoint": 1878
-    },
-    "boniprati-malga-baite": {
-      "regions": [
-        "IT-32-TN-02"
-      ],
-      "highPoint": 1453
-    },
-    "erterle-malga-masi-fravort": {
-      "regions": [
-        "IT-32-TN-08",
-        "IT-32-TN-21"
-      ],
-      "highPoint": 1981
-    },
-    "malga-di-fondo-monte-macaion": {
-      "regions": [
-        "IT-32-BZ-16",
-        "IT-32-TN-17"
-      ],
-      "highPoint": 1851
-    },
-    "bedollo-percorso-multisensoriale": {
-      "regions": [
-        "IT-32-TN-15"
-      ],
-      "highPoint": 1095
-    },
-    "bondone-viote-bocca-dei-vaioni": {
-      "regions": [
-        "IT-32-TN-03"
-      ],
-      "highPoint": 1701
-    },
-    "trento-maranza-cima-marzola": {
-      "regions": [
-        "IT-32-TN-10"
-      ],
-      "highPoint": 1713
     }
   }
 }
