@@ -454,8 +454,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 715 and 713 with three walks from the Monferrato wine hills: the
     // Treville loop (Alexala), Cassinelle to Monte del Ratto and the Colli
     // Pietrosi loop from Alfiano Natta (Provincia di Alessandria).
-    expect(catalogue).toHaveLength(715);
-    expect(currentSiteTrails(catalogue)).toHaveLength(713);
+    // Then 719 and 717 with three walks on the Seefeld plateau (round the
+    // Möserer See, up to the Wildmoosalm, the Hölltal loop above Reith) and
+    // one above Hall (through the Baumkirchner Tal).
+    expect(catalogue).toHaveLength(719);
+    expect(currentSiteTrails(catalogue)).toHaveLength(717);
   });
 
   test('requires the artwork the public trail page needs',()=>{

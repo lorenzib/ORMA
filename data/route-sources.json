@@ -5425,6 +5425,38 @@
       "quote": "Zona Settore 7 – Casale e il Monferrato · Difficoltà Turistico · Lunghezza 6,54 km · Tempo 2 Ore",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-02T18:00:00.000Z"
+    },
+    "seefeld-winterrundwanderung-moeserer-see": {
+      "url": "https://www.outdooractive.com/de/r/801883484",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "W27: Winterrundwanderung Möserer See",
+      "quote": "Leicht · Strecke 3,5 km · Dauer 1:00 h · Aufstieg 96 hm · Abstieg 100 hm · “Idyllische Waldwanderung zum winterlich verschneiten Möserer See.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
+    },
+    "seefeld-wanderung-zur-wildmoosalm": {
+      "url": "https://www.outdooractive.com/de/r/45212763",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "Wanderung zur Wildmoosalm",
+      "quote": "Leicht · Strecke 6,5 km · Dauer 2:00 h · Aufstieg 160 hm · Abstieg 160 hm · “Der Rückweg erfolgt auf dem gleichen Weg zurück nach Seefeld.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
+    },
+    "seefeld-winterrundwanderung-hoelltal": {
+      "url": "https://www.outdooractive.com/de/r/804032883",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "W33: Winterrundwanderung Hölltal",
+      "quote": "Leicht · Strecke 5 km · Dauer 1:45 h · Aufstieg 180 hm · Abstieg 180 hm · “Wunderschöne Winterrunde auf dem Panoramaweg oberhalb von Reith über das Hölltal.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
+    },
+    "hall-wattens-baumkirchner-tal": {
+      "url": "https://www.outdooractive.com/de/r/8180019",
+      "publisher": "Tourismusverband Region Hall-Wattens (on Outdooractive)",
+      "name": "Baumkirchner Tal leichte Wanderung zwischen Mils und Baumkirchen, Tirol",
+      "quote": "Leicht · T1 · Strecke 8,4 km · Dauer 2:20 h · Aufstieg 215 hm · Abstieg 214 hm · Beste Jahreszeit Jan–Dez · “Von der Walderkapelle zur Bogner Aste, links ab durchs Baumkirchner Tal nach Baumkirchen; am Waldrand westwärts Richtung Mils.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T20:00:00.000Z"
     }
   }
 }

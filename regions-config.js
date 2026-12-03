@@ -310,6 +310,10 @@
     ['Leutasch', 47.3713, 11.1386, 'Seefeld plateau – Leutasch', 'tyrol', 'innsbruck-land'],
     ['Kramsach', 47.4597, 11.8884, 'Alpbachtal – Kramsach lakes', 'tyrol', 'kufstein'],
     ['Scharnitz', 47.3880, 11.2640, 'Seefeld plateau – Scharnitz', 'tyrol', 'innsbruck-land'],
+    ['Seefeld in Tirol', 47.3297, 11.1878, 'Seefeld plateau – Seefeld', 'tyrol', 'innsbruck-land'],
+    ['Mösern', 47.3113, 11.1466, 'Seefeld plateau – Mösern', 'tyrol', 'innsbruck-land'],
+    ['Reith bei Seefeld', 47.3010, 11.2010, 'Seefeld plateau – Reith', 'tyrol', 'innsbruck-land'],
+    ['Baumkirchen', 47.3017, 11.5650, 'Hall-Wattens – Baumkirchen', 'tyrol', 'innsbruck-land'],
     // ---- Switzerland ----
     // Graubünden: the Engadin, Val Poschiavo and Val Bregaglia lie beside
     // Livigno and Valchiavenna, so these are village centres, not commune

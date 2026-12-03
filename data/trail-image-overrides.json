@@ -3012,6 +3012,23 @@
       }
     },
     {
+      "id": "hall-wattens-baumkirchner-tal",
+      "approvedReviewId": "commons-hall-wattens-baumkirchner-tal-on-route",
+      "approvedAt": "2026-12-02T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hall-wattens-baumkirchner-tal.jpg",
+        "heroImage": "images/trails/hall-wattens-baumkirchner-tal.jpg",
+        "imageAlt": "A gravel path along a lightly snowy meadow above a village with a red church spire, the Inn valley beyond and a snow-capped peak under a deep blue sky",
+        "imageCredit": "Baumkirchen and the Kellerjoch from the path above the village",
+        "imageCreditText": "Baumkirchen and the Kellerjoch from the path above the village by Haneburger",
+        "imageCreator": "Haneburger",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Baumkirchen_gegen_Kellerjoch.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "haute-savoie-chalets-de-doran",
       "approvedReviewId": "commons-haute-savoie-chalets-de-doran-on-route",
       "approvedAt": "2026-11-30T17:00:00.000Z",
@@ -8983,6 +9000,57 @@
         "imageLicence": "CC0",
         "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%A4mmermoosalm.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-wanderung-zur-wildmoosalm",
+      "approvedReviewId": "commons-seefeld-wanderung-zur-wildmoosalm-on-route",
+      "approvedAt": "2026-12-02T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-wildmoosalm.jpg",
+        "heroImage": "images/trails/seefeld-wildmoosalm.jpg",
+        "imageAlt": "A wooden mountain inn and a smaller hut in deep snow below a slope of snow-covered spruce, lit pink by the evening sun",
+        "imageCredit": "The Wildmoosalm in winter",
+        "imageCreditText": "The Wildmoosalm in winter by Ricardalovesmonuments",
+        "imageCreator": "Ricardalovesmonuments",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wildmoosalm_Seefeld_in_Tirol.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-winterrundwanderung-hoelltal",
+      "approvedReviewId": "commons-seefeld-winterrundwanderung-hoelltal-on-route",
+      "approvedAt": "2026-12-02T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-hoelltal-reith.jpg",
+        "heroImage": "images/trails/seefeld-hoelltal-reith.jpg",
+        "imageAlt": "A small white wayside chapel with a cross on its gable and an iron gate, half covered in climbing roses, in front of a steep mown meadow",
+        "imageCredit": "The Nikolauskapelle in Reith bei Seefeld, on the way back through the village",
+        "imageCreditText": "The Nikolauskapelle in Reith bei Seefeld, on the way back through the village by Haeferl",
+        "imageCreator": "Haeferl",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Reith_bei_Seefeld_-_Nikolauskapelle_-_TKK_53494.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-winterrundwanderung-moeserer-see",
+      "approvedReviewId": "commons-seefeld-winterrundwanderung-moeserer-see-on-route",
+      "approvedAt": "2026-12-02T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-moeserer-see.jpg",
+        "heroImage": "images/trails/seefeld-moeserer-see.jpg",
+        "imageAlt": "A frozen lake covered in deep snow, ringed by snow-laden spruce forest under a blue sky with white clouds",
+        "imageCredit": "The Möserer See under snow, from the path round the lake",
+        "imageCreditText": "The Möserer See under snow, from the path round the lake by Ricardalovesmonuments",
+        "imageCreator": "Ricardalovesmonuments",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Schneebedeckter_M%C3%B6serer_See.jpg",
         "imageSourceType": "licensed-source"
       }
     },

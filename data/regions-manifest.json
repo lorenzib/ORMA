@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T19:09:25.089Z",
+  "generatedAt": "2026-12-03T16:26:46.461Z",
   "regions": {
     "dolomites": {
       "trailCount": 416,
@@ -736,8 +736,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 30,
-      "trails": "data/regions/tyrol-trails.js?v=65361ae9aa5c",
+      "trailCount": 34,
+      "trails": "data/regions/tyrol-trails.js?v=33581f7734cd",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=0bbd094e44f4",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -768,7 +768,11 @@
         "alpbachtal-berglsteiner-see": "data/trail-details/alpbachtal-berglsteiner-see.js?v=eb80f8679f26",
         "alpbachtal-reintalersee-kramsach": "data/trail-details/alpbachtal-reintalersee-kramsach.js?v=4f8bbb0e4b98",
         "seefeld-rundwanderung-um-den-weidachsee": "data/trail-details/seefeld-rundwanderung-um-den-weidachsee.js?v=1c0abfe94c4f",
-        "seefeld-rundwanderung-gleirschhoehe": "data/trail-details/seefeld-rundwanderung-gleirschhoehe.js?v=9e47218a05d4"
+        "seefeld-rundwanderung-gleirschhoehe": "data/trail-details/seefeld-rundwanderung-gleirschhoehe.js?v=9e47218a05d4",
+        "seefeld-winterrundwanderung-moeserer-see": "data/trail-details/seefeld-winterrundwanderung-moeserer-see.js?v=91ff110ad8a8",
+        "seefeld-wanderung-zur-wildmoosalm": "data/trail-details/seefeld-wanderung-zur-wildmoosalm.js?v=c16d8ab5a72c",
+        "seefeld-winterrundwanderung-hoelltal": "data/trail-details/seefeld-winterrundwanderung-hoelltal.js?v=ac3985881195",
+        "hall-wattens-baumkirchner-tal": "data/trail-details/hall-wattens-baumkirchner-tal.js?v=7026d0f1adcb"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1502,6 +1506,10 @@
     "alpbachtal-reintalersee-kramsach": "tyrol",
     "seefeld-rundwanderung-um-den-weidachsee": "tyrol",
     "seefeld-rundwanderung-gleirschhoehe": "tyrol",
+    "seefeld-winterrundwanderung-moeserer-see": "tyrol",
+    "seefeld-wanderung-zur-wildmoosalm": "tyrol",
+    "seefeld-winterrundwanderung-hoelltal": "tyrol",
+    "hall-wattens-baumkirchner-tal": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2260,6 +2268,10 @@
     "monferrato-treville-balcone-sulle-alpi": "treville-loop-balcony-on-the-alps",
     "monferrato-cassinelle-monte-del-ratto": "cassinelle-to-monte-del-ratto",
     "monferrato-alfiano-natta-colli-pietrosi": "colli-pietrosi-loop-alfiano-natta",
+    "seefeld-winterrundwanderung-moeserer-see": "w27-winterrundwanderung-moeserer-see",
+    "seefeld-wanderung-zur-wildmoosalm": "wanderung-zur-wildmoosalm",
+    "seefeld-winterrundwanderung-hoelltal": "w33-winterrundwanderung-hoelltal",
+    "hall-wattens-baumkirchner-tal": "baumkirchner-tal-leichte-wanderung",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2977,6 +2989,10 @@
     "treville-loop-balcony-on-the-alps": "monferrato-treville-balcone-sulle-alpi",
     "cassinelle-to-monte-del-ratto": "monferrato-cassinelle-monte-del-ratto",
     "colli-pietrosi-loop-alfiano-natta": "monferrato-alfiano-natta-colli-pietrosi",
+    "w27-winterrundwanderung-moeserer-see": "seefeld-winterrundwanderung-moeserer-see",
+    "wanderung-zur-wildmoosalm": "seefeld-wanderung-zur-wildmoosalm",
+    "w33-winterrundwanderung-hoelltal": "seefeld-winterrundwanderung-hoelltal",
+    "baumkirchner-tal-leichte-wanderung": "hall-wattens-baumkirchner-tal",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

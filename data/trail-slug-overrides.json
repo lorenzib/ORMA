@@ -2948,6 +2948,26 @@
       "name": "I Colli Pietrosi loop from Alfiano Natta",
       "slug": "colli-pietrosi-loop-alfiano-natta",
       "gloss": "a loop from the Piazza del Gatto in Alfiano Natta up to a panoramic terrace, between rock walls, broom and thyme past the old quarries of Alfiano and Cardona, to the hamlet of Cardona and back along a country lane lined with great hackberry trees"
+    },
+    "seefeld-winterrundwanderung-moeserer-see": {
+      "name": "Round the Möserer See from Mösern",
+      "slug": "w27-winterrundwanderung-moeserer-see",
+      "gloss": "up the Broch-Weg from the information office in Mösern to the Möserer See in the forest, once round the lake, and back the same way"
+    },
+    "seefeld-wanderung-zur-wildmoosalm": {
+      "name": "Up to the Wildmoosalm from Seefeld",
+      "slug": "wanderung-zur-wildmoosalm",
+      "gloss": "from the Seekirchl in Seefeld through the Kirchwald houses and along the Hörmannweg in the forest up to the Wildmoosalm, and back the same way"
+    },
+    "seefeld-winterrundwanderung-hoelltal": {
+      "name": "The Hölltal panorama loop above Reith",
+      "slug": "w33-winterrundwanderung-hoelltal",
+      "gloss": "a loop from Reith station beside the railway onto the signed panorama path through the Hölltal, and back through the village on the old Roman road"
+    },
+    "hall-wattens-baumkirchner-tal": {
+      "name": "Through the Baumkirchner Tal",
+      "slug": "baumkirchner-tal-leichte-wanderung",
+      "gloss": "a loop from the Walderkapelle above Absam down through the Baumkirchner Tal to Baumkirchen, along the forest edge towards Mils and back past the Mooskreuz"
     }
   }
 }

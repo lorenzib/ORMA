@@ -2971,6 +2971,18 @@
         }
       }
     },
+    "hall-wattens-baumkirchner-tal": {
+      "highPoint": 838,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 838
+      }
+    },
     "haute-savoie-chalets-de-doran": {
       "highPoint": 1489,
       "recommended": {
@@ -8436,6 +8448,42 @@
         ],
         "likelihood": "possible",
         "highPoint": 1406
+      }
+    },
+    "seefeld-wanderung-zur-wildmoosalm": {
+      "highPoint": 1304,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1304
+      }
+    },
+    "seefeld-winterrundwanderung-hoelltal": {
+      "highPoint": 1361,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1361
+      }
+    },
+    "seefeld-winterrundwanderung-moeserer-see": {
+      "highPoint": 1342,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1342
       }
     },
     "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele": {

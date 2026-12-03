@@ -85810,6 +85810,280 @@
       ],
       startPoint: { lat: 45.049596, lng: 8.20631, label: "Piazza Vittorio Emanuele III in Alfiano Natta, the “Piazza del Gatto” with its fountain, the published start" },
       desc: "An easy loop over the stony hills of Alfiano Natta, between rock walls with broom and thyme past two old quarries, to the hamlet of Cardona and back along a lane of great hackberry trees, with wide views over the Monferrato. About 6.5 km and 178 m of climb, 2 h."
+    },
+    'seefeld-winterrundwanderung-moeserer-see': {
+      // Hand audit: 2 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–2 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “W27: Winterrundwanderung Möserer See”, drawn there and back on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Telfs (lead all year on paths outside the village and on pasture). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). The Möserer See is not a listed Tyrolean bathing water. Roads: 140 m along and across the main road (L36) by the information office at the start; 1.1 km on the Broch-Weg, a residential lane (32%, under half); the rest forest path and gravel road. A groomed winter walk on year-round paths. Built on the board’s own line: up to the lake, once round it, and back the same way, 3.5 km drawn against 3.5 km published.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Telfs – Mösern – Möserer See (Seefeld plateau)",
+      distance: 3.5,
+      elevation: 96,
+      hours: '1',
+      routeShape: 'lollipop',
+      routeShapeNote: "Up to the lake, once round it, and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Seefeld information office in Mösern (Informationsbüro Mösern) on the main road, by the Mösern bus stop, where the Tourismusverband Seefeld starts the walk.",
+        "sequence": "Walk a short way down the main road and take the first right onto the Broch-Weg. Follow it uphill to its end and, at the forest edge, take the signed path to the Möserer See. After a short climb the path meets a wide gravel road; a little further on, turn left to the Möserer Seestub’n and walk once round the lake. Come back on the gravel road to the path and down the Broch-Weg to the information office.",
+        "switches": "Down the main road a few metres; right onto the Broch-Weg uphill; the signed path to the Möserer See at the forest edge; the gravel road, then left to the Möserer Seestub’n; once round the lake; back the same way.",
+        "sources": [
+          {
+            "label": "Region Seefeld, W27: Winterrundwanderung Möserer See (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/801883484",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Möserer See under snow, from the path round the lake (Ricardalovesmonuments on Wikimedia Commons, CC BY-SA 4.0), 8 February 2022, 3 m from the line.",
+        route: "Official one-way walk of 3.5 km from Information office in Mösern, Telfs, as the Tourismusverband Seefeld on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 22 OSM ways along the published line out and back, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the information office in Mösern, walk a short way down the main road, turn right up the Broch-Weg to its end, take the signed path to the Möserer See, turn left off the gravel road to the Möserer Seestub’n, go once round the lake, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.5 km, 96 m of climb (Tourismusverband Seefeld), between 1,205 m and 1,297 m. The line ORMA drew from the board’s own measures 3.5 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “W27: Winterrundwanderung Möserer See” (its tour page, with figures and line)",
+          "Gemeinde Telfs, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Telfs”, read 2 December 2026): dogs on a lead of at most 2 m all year in public places and parks, on public ground in the village, on field, walking, hiking and cycling paths outside the village, and on grazed pasture, except the areas shown on the plan attached to the order",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 63,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk starts on the main road through Mösern and crosses it: keep your dog on a short lead there","In winter the lake freezes: keep your dog off the ice, and expect icy or slippery stretches on the groomed path"],
+      terrainType: "Village lane, forest path and gravel road",
+      shadeDescription: "Mostly shaded: the path and the lake shore run through spruce forest; the Broch-Weg at the start is open.",
+      terrainDescription: "A short forest walk on the Seefeld plateau, from the hamlet of Mösern up the Broch-Weg to the Möserer See, a small lake in the spruce forest, and once round it. The board keeps it as a groomed winter walk.",
+      waterDescription: "The Möserer Seestub’n by the lake has a sun terrace when it is open; the Möserer See itself is there for a drink in summer. Bring water and a bowl.",
+      dogNotes: "Telfs, which Mösern and the Wildmoos belong to, orders a lead of at most 2 m all year on walking and hiking paths outside the village and on grazed pasture (commune ordinance, as Telfs told oesterreich.gv.at), so keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the information office in Mösern: about 3.5 km with 96 m of climb, about 1 h. Go round the lake first and stop at the Seestub’n terrace on the way back.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, W27: Winterrundwanderung Möserer See", url: "https://www.outdooractive.com/de/r/801883484" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.311308, lng: 11.146606, label: "Information office in Mösern, Telfs" },
+      desc: "A short forest walk from Mösern up to the Möserer See, once round it, and back the same way: one of the Seefeld plateau’s groomed winter walks. 3.5 km, about 1 h."
+    },
+    'seefeld-wanderung-zur-wildmoosalm': {
+      // Hand audit: 2 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–2 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “Wanderung zur Wildmoosalm”, drawn there and back on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Seefeld in Tirol (no commune lead order on oesterreich.gv.at; Tyrol default) and Telfs, which the Wildmoos belongs to (lead all year on paths outside the village and on pasture). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: 240 m along and across the Mösererstraße (L14) by the Seekirchl; 820 m of residential street in the Kirchwald houses (13%); the rest forest road and path. Built on the board’s own line, an out-and-back: 6.5 km drawn against 6.5 km published, which is already the round trip.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Seefeld – Wildmoos (Seefeld plateau)",
+      distance: 6.5,
+      elevation: 160,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Up to the Wildmoosalm and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Seekirchl, the small round chapel at the edge of Seefeld on the road to Mösern, ten minutes’ walk from Seefeld station, where the Tourismusverband Seefeld starts the walk.",
+        "sequence": "Walk through the Kirchwald houses towards the Brunschkopf (path no. 2), climbing gently, and soon join the Hörmannweg, which runs through the forest. At a fork keep right towards the Wildmoosalm and follow the path, still climbing gently, with views back over Seefeld, up to the Wildmoosalm. Come back the same way to the Seekirchl.",
+        "switches": "Through the Kirchwald houses towards the Brunschkopf (path 2); onto the Hörmannweg through the forest; right at the fork towards the Wildmoosalm; back the same way.",
+        "sources": [
+          {
+            "label": "Region Seefeld, Wanderung zur Wildmoosalm (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/45212763",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Wildmoosalm in winter (Ricardalovesmonuments on Wikimedia Commons, CC BY-SA 4.0), 8 February 2022, 5 m from the line.",
+        route: "Official one-way walk of 6.5 km from The Seekirchl, Seefeld in Tirol, as the Tourismusverband Seefeld on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 43 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Seekirchl in Seefeld, walk through the Kirchwald houses towards the Brunschkopf on path 2, join the Hörmannweg through the forest, keep right at the fork towards the Wildmoosalm, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.5 km there and back, 160 m of climb (Tourismusverband Seefeld), between 1,179 m and 1,310 m. The line ORMA drew from the board’s own measures 6.5 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “Wanderung zur Wildmoosalm” (its tour page, with figures and line)",
+          "Seefeld in Tirol: no commune lead or muzzle order listed on oesterreich.gv.at (checked 2 December 2026)",
+          "Gemeinde Telfs, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Telfs”, read 2 December 2026): dogs on a lead of at most 2 m all year in public places and parks, on public ground in the village, on field, walking, hiking and cycling paths outside the village, and on grazed pasture, except the areas shown on the plan attached to the order",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 61,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["At the start the walk follows and crosses the road to Mösern by the Seekirchl: keep your dog on a short lead there","Cattle graze round the Wildmoosalm in summer: keep your dog on a short lead and give the herd room"],
+      terrainType: "Village street, forest path and forest road",
+      shadeDescription: "Mostly shaded: the Hörmannweg runs through spruce and pine forest; the meadows by the Wildmoosalm are open.",
+      terrainDescription: "An easy walk on the Seefeld plateau, from the Seekirchl through the edge of Seefeld and along the Hörmannweg in the forest, with views back over the village, up to the Wildmoosalm, an inn in the meadows of the Wildmoos.",
+      waterDescription: "The Wildmoosalm at the top serves food and drink when it is open. Bring water and a bowl.",
+      dogNotes: "Seefeld has no commune lead order on oesterreich.gv.at, but Telfs, which Mösern and the Wildmoos belong to, orders a lead of at most 2 m all year on walking and hiking paths outside the village and on grazed pasture (commune ordinance, as Telfs told oesterreich.gv.at), so keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Seekirchl in Seefeld: about 6.5 km there and back with 160 m of climb, about 2 h. The board also gives a forest-road alternative from the riding stables, closed to cars.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, Wanderung zur Wildmoosalm", url: "https://www.outdooractive.com/de/r/45212763" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.326635, lng: 11.180824, label: "The Seekirchl, Seefeld in Tirol" },
+      desc: "An easy forest walk from the Seekirchl in Seefeld along the Hörmannweg up to the Wildmoosalm, and back the same way. 6.5 km there and back, about 2 h."
+    },
+    'seefeld-winterrundwanderung-hoelltal': {
+      // Hand audit: 2 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–2 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “W33: Winterrundwanderung Hölltal”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Reith bei Seefeld (no commune lead order on oesterreich.gv.at; Tyrol default). Naturpark Karwendel (OSM; no dog rule in its RIS order). Roads: 230 m along and across the L58 by the station; 1.2 km of village street in Reith, mostly the Römerstraße and Kaiserstandweg (24%); the rest forest road. A groomed winter walk on year-round forest roads. Built on the board’s own loop, 5.0 km drawn against 5 km published.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Reith bei Seefeld – Hölltal (Seefeld plateau)",
+      distance: 5,
+      elevation: 180,
+      hours: '1.75',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it: out through the Hölltal on the panorama path and back through the village.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Reith bei Seefeld station on the Mittenwald railway, where the Tourismusverband Seefeld starts the walk.",
+        "sequence": "Walk along the road to the next junction. Just before the railway underpass, cross the road and walk beside the tracks until the signed panorama path (Panoramaweg) branches off to the right. Follow it through the Hölltal and back down to Reith. In the village, join the old Roman road (Römerstraße), turn right across the village square, and walk on a little way back to the station.",
+        "switches": "Along the road from the station to the next junction; across it before the railway underpass and beside the tracks; right onto the signed Panoramaweg through the Hölltal; back into Reith on the Römerstraße; right across the village square to the station.",
+        "sources": [
+          {
+            "label": "Region Seefeld, W33: Winterrundwanderung Hölltal (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/804032883",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Nikolauskapelle in Reith bei Seefeld, on the way back through the village (Haeferl on Wikimedia Commons, CC BY-SA 3.0), 26 August 2016, 3 m from the line.",
+        route: "Official loop of 5 km from Reith bei Seefeld station, as the Tourismusverband Seefeld on Outdooractive publishes it; the stored line is drawn on 16 OSM ways along the published line, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Reith station, walk along the road to the next junction, cross it before the railway underpass and walk beside the tracks, turn right onto the signed Panoramaweg through the Hölltal, come back into Reith on the Römerstraße, and turn right across the village square to the station.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5 km, 180 m of climb (Tourismusverband Seefeld), between 1,115 m and 1,305 m. The line ORMA drew from the board’s own measures 5.0 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “W33: Winterrundwanderung Hölltal” (its tour page, with figures and line)",
+          "Reith bei Seefeld: no commune lead or muzzle order listed on oesterreich.gv.at (checked 2 December 2026)",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 57,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["At the start the walk follows and crosses the L58 by the station and runs beside the railway: keep your dog on a short lead there","The way back follows village streets in Reith: keep your dog on a lead"],
+      terrainType: "Village street and forest road",
+      shadeDescription: "Partly shaded: the panorama path runs through the forest above Reith; the village streets and the stretch beside the railway are open.",
+      terrainDescription: "A loop on the Seefeld plateau from Reith station, along a panorama path through the forest and the Hölltal above the village, with views over the Inn valley side of the plateau, and back through Reith on the old Roman road. The board keeps it as a groomed winter walk.",
+      waterDescription: "The bakery café on the village square in Reith, near the end. There is little water on the way: bring water and a bowl.",
+      dogNotes: "Reith bei Seefeld has no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Reith station, one stop from Seefeld on the Mittenwald railway: about 5 km with 180 m of climb, about 1 h 45.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, W33: Winterrundwanderung Hölltal", url: "https://www.outdooractive.com/de/r/804032883" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.301066, lng: 11.200987, label: "Reith bei Seefeld station" },
+      desc: "A loop from Reith bei Seefeld station on the panorama path through the Hölltal and back through the village on the old Roman road: one of the Seefeld plateau’s groomed winter walks. 5 km, about 1 h 45."
+    },
+    'hall-wattens-baumkirchner-tal': {
+      // Hand audit: 2 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–2 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Region Hall-Wattens on Outdooractive: “Baumkirchner Tal leichte Wanderung zwischen Mils und Baumkirchen, Tirol”, drawn there and back on 28 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Absam (lead in public parks and in the areas its commune map marks yellow), Baumkirchen (no commune lead order on oesterreich.gv.at) and Mils (commune page with no lead order); Tyrol default otherwise. No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: 100 m along and across the L225; 430 m of minor road and 350 m of residential street (9%); the rest gravel road and forest path, T1. Built on the board’s own line: out to the Bogner Aste, round through Baumkirchen and the Mooskreuz, and back the same short way to the start, 8.3 km drawn against 8.4 km published.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Absam – Baumkirchen – Mils (Region Hall-Wattens)",
+      distance: 8.4,
+      elevation: 215,
+      hours: '2.33',
+      routeShape: 'lollipop',
+      routeShapeNote: "Out to the Bogner Aste, one loop through Baumkirchen and the Mooskreuz, and back the same short way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Walderkapelle, the chapel on the road between Absam and Gnadenwald, with parking beside it and the line 3 bus from Hall station (towards Gnadenwald Wiesenhof), where the Tourismusverband Region Hall-Wattens starts the walk.",
+        "sequence": "Walk to the Bogner Aste, then turn left down through the Baumkirchner Tal to Baumkirchen. Follow the forest edge west towards Mils. At the Bergäcker take the branch north to the Mooskreuz, then go back to the Bogner Aste and on the same way to the Walderkapelle.",
+        "switches": "From the Walderkapelle to the Bogner Aste; left down the Baumkirchner Tal to Baumkirchen; west along the forest edge towards Mils; north at the Bergäcker to the Mooskreuz; back to the Bogner Aste and the Walderkapelle.",
+        "sources": [
+          {
+            "label": "Region Hall-Wattens, Baumkirchner Tal leichte Wanderung zwischen Mils und Baumkirchen, Tirol (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/8180019",
+            "authority": "Tourismusverband Region Hall-Wattens",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Baumkirchen and the Kellerjoch from the path above the village (Haneburger on Wikimedia Commons, CC BY-SA 3.0), 16 January 2010, 3 m from the line.",
+        route: "Official one-way walk of 8.4 km from The Walderkapelle, Absam – Gnadenwald, as the Tourismusverband Region Hall-Wattens on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 28 OSM ways along the published line out and back, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Walderkapelle, walk to the Bogner Aste, turn left down the Baumkirchner Tal to Baumkirchen, follow the forest edge west towards Mils, turn north at the Bergäcker to the Mooskreuz, and go back past the Bogner Aste to the Walderkapelle.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8.4 km, 215 m of climb (Tourismusverband Region Hall-Wattens), between 607 m and 820 m. The line ORMA drew from the board’s own measures 8.3 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Region Hall-Wattens on Outdooractive, “Baumkirchner Tal leichte Wanderung zwischen Mils und Baumkirchen, Tirol” (its tour page, with figures and line)",
+          "Gemeinde Absam, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Absam”, read 2 December 2026): dogs on a lead of at most 2 m in public buildings and transport, parks and other public grounds, and in the areas and on the public roads marked yellow on the commune’s map, which can be seen at the commune office",
+          "Baumkirchen: no commune lead or muzzle order listed on oesterreich.gv.at (checked 2 December 2026)",
+          "Mils: the commune page on oesterreich.gv.at lists no lead or muzzle order (checked 2 December 2026)",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (28 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 77,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk crosses the L225 and follows minor roads into Baumkirchen: keep your dog on a short lead there","Absam asks for a lead in the areas marked on its commune map: keep your dog on a lead near the houses"],
+      terrainType: "Gravel road and forest path",
+      shadeDescription: "Mostly shaded: about three quarters runs through the wooded Baumkirchner Tal and along the forest edge; the fields above Baumkirchen and Mils are open.",
+      terrainDescription: "A walk on the sunny terrace above the Inn valley near Hall, from the Walderkapelle down through the wooded Baumkirchner Tal to the village of Baumkirchen, along the forest edge towards Mils and back past the Mooskreuz, mostly on gravel roads, with views across to the Tux Alps.",
+      waterDescription: "Inns in Baumkirchen, about halfway. Bring water and a bowl.",
+      dogNotes: "Absam orders a lead of at most 2 m in public parks and in the areas its commune map marks yellow (commune ordinance, as Absam told oesterreich.gv.at; the map is at the commune office), Baumkirchen and Mils have no commune lead order, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Walderkapelle, reached by the line 3 bus from Hall: about 8.4 km with 215 m of climb, about 2 h 20. The board recommends it all year.",
+      sourceLinks: [
+        { label: "Region Hall-Wattens on Outdooractive, Baumkirchner Tal leichte Wanderung zwischen Mils und Baumkirchen, Tirol", url: "https://www.outdooractive.com/de/r/8180019" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.311465, lng: 11.528955, label: "The Walderkapelle, Absam – Gnadenwald" },
+      desc: "An easy walk on the terrace above Hall, from the Walderkapelle through the Baumkirchner Tal to Baumkirchen, along the forest edge towards Mils and back past the Mooskreuz. 8.4 km, about 2 h 20."
     }
   };
 

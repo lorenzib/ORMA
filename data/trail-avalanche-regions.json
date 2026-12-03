@@ -976,6 +976,13 @@
       ],
       "highPoint": 790
     },
+    "hall-wattens-baumkirchner-tal": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 838
+    },
     "iseo-colmi": {
       "regions": [
         "IT-25-BS-02"
@@ -2512,6 +2519,25 @@
         "AT-07-03"
       ],
       "highPoint": 1406
+    },
+    "seefeld-wanderung-zur-wildmoosalm": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1304
+    },
+    "seefeld-winterrundwanderung-hoelltal": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 1361
+    },
+    "seefeld-winterrundwanderung-moeserer-see": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1342
     },
     "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele": {
       "regions": [

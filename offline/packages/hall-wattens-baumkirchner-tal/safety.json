@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hall-wattens-baumkirchner-tal",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.4,
+    "ascentM": 215,
+    "highestPointM": 838,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 77
+  },
+  "trailhead": {
+    "lat": 47.311465,
+    "lng": 11.528955,
+    "label": "The Walderkapelle, Absam – Gnadenwald"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk crosses the L225 and follows minor roads into Baumkirchen: keep your dog on a short lead there.",
+    "Absam asks for a lead in the areas marked on its commune map: keep your dog on a lead near the houses.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Through the Baumkirchner Tal": "Attraverso il Baumkirchner Tal",
+    "The Walderkapelle, Absam – Gnadenwald": "La Walderkapelle, Absam – Gnadenwald",
+    "The walk crosses the L225 and follows minor roads into Baumkirchen: keep your dog on a short lead there.": "Il percorso attraversa la L225 e segue strade secondarie fino a Baumkirchen: tieni il cane al guinzaglio corto.",
+    "Absam asks for a lead in the areas marked on its commune map: keep your dog on a lead near the houses.": "Absam chiede il guinzaglio nelle zone segnate sulla sua mappa comunale: tieni il cane al guinzaglio vicino alle case."
+  }
+}
