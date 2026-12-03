@@ -1164,6 +1164,7 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
 .collection-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:500 13.5px var(--font-sans);}
 .collection-area-filters{display:flex;align-items:center;gap:9px;flex:none;}
 .collection-area-filters .collection-area-filter{display:block;width:205px;min-width:0;}
+.collection-area-filters .collection-area-filter[hidden]{display:none;}
 .collection-area-filters .area-select-trigger{min-height:42px;border-radius:var(--radius-pill);padding-inline:15px;background:var(--card);font-size:12.5px;}
 .collection-area-filters .area-select-trigger__copy{display:inline-flex;align-items:baseline;gap:7px;min-width:0;}
 .collection-area-filters .area-select-trigger__kicker{flex:none;color:var(--accent);font:800 9px/1 var(--font-sans);letter-spacing:.08em;text-transform:uppercase;}
@@ -1365,6 +1366,7 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
   .collection-discovery{align-items:stretch;flex-wrap:wrap;}
   .collection-search{flex-basis:100%;width:100%;}
   .collection-area-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:7px;}
+  .collection-area-filters:has(> .collection-area-filter[hidden]){grid-template-columns:repeat(2,minmax(0,1fr));}
   .collection-area-filters .collection-area-filter{width:100%;min-width:0;}
   .collection-area-filters .collection-area-filter:last-child{grid-column:auto;}
   .collection-theme-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;overflow:visible;padding-bottom:2px;}
