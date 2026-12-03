@@ -386,6 +386,7 @@
     'osm-12302191': "Dorfrundweg Rasen",
     'osm-123162': "Planetenweg - Sentiero dei pianeti",
     'osm-12371666': "Kastelaz Promenade",
+    'osm-12371689': "Kirchensteig",
     'osm-12731853': "Rundweg Laugen Elvas",
     'osm-12736753': "Albeins-Klerant-Milland - Albes-Cleran-Millan",
     'osm-12737724': "Historische Rundwanderung Teis",
