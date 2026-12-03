@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T23:26:02.204Z",
+  "generatedAt": "2026-12-03T01:02:59.094Z",
   "regions": {
     "dolomites": {
-      "trailCount": 416,
-      "trails": "data/regions/dolomites-trails.js?v=2e3e39fe6350",
+      "trailCount": 419,
+      "trails": "data/regions/dolomites-trails.js?v=99349317a37c",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -421,6 +421,9 @@
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
         "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
+        "boniprati-malga-baite": "data/trail-details/boniprati-malga-baite.js?v=ba3d94499e6b",
+        "malga-di-fondo-monte-macaion": "data/trail-details/malga-di-fondo-monte-macaion.js?v=bbccead5afd4",
+        "erterle-malga-masi-fravort": "data/trail-details/erterle-malga-masi-fravort.js?v=ae9ce51055cb",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1254,6 +1257,9 @@
     "pregasina-punta-larici": "dolomites",
     "malga-bissina-val-di-fumo": "dolomites",
     "mezzolombardo-giro-dei-ponti": "dolomites",
+    "boniprati-malga-baite": "dolomites",
+    "malga-di-fondo-monte-macaion": "dolomites",
+    "erterle-malga-masi-fravort": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2290,6 +2296,9 @@
     "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
     "thun-sigriswil-panoramabruecke-gumischlucht": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
     "pfyn-finges-huegelweg": "bois-de-finges-hills-loop-sierre",
+    "boniprati-malga-baite": "giro-del-belvedere-boniprati",
+    "malga-di-fondo-monte-macaion": "monte-macaion-malga-di-fondo",
+    "erterle-malga-masi-fravort": "malga-masi-fravort-rifugio-erterle",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3017,6 +3026,9 @@
     "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
     "sigriswil-suspension-bridge-and-gummi-gorge-loop": "thun-sigriswil-panoramabruecke-gumischlucht",
     "bois-de-finges-hills-loop-sierre": "pfyn-finges-huegelweg",
+    "giro-del-belvedere-boniprati": "boniprati-malga-baite",
+    "monte-macaion-malga-di-fondo": "malga-di-fondo-monte-macaion",
+    "malga-masi-fravort-rifugio-erterle": "erterle-malga-masi-fravort",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

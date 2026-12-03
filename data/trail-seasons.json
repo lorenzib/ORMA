@@ -710,6 +710,18 @@
         }
       }
     },
+    "boniprati-malga-baite": {
+      "highPoint": 1453,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1453
+      }
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "highPoint": 2131,
       "snow": {
@@ -1883,6 +1895,21 @@
           ]
         }
       ]
+    },
+    "erterle-malga-masi-fravort": {
+      "highPoint": 1981,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1981
+      }
     },
     "fassa-alpe-di-fuciade": {
       "highPoint": 1984,
@@ -4403,6 +4430,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 1882
+      }
+    },
+    "malga-di-fondo-monte-macaion": {
+      "highPoint": 1851,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1851
       }
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {

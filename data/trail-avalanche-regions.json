@@ -232,6 +232,12 @@
       ],
       "highPoint": 845
     },
+    "boniprati-malga-baite": {
+      "regions": [
+        "IT-32-TN-02"
+      ],
+      "highPoint": 1453
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "regions": [
         "IT-25-SO-03"
@@ -602,6 +608,13 @@
         "IT-32-BZ-17"
       ],
       "highPoint": 1523
+    },
+    "erterle-malga-masi-fravort": {
+      "regions": [
+        "IT-32-TN-08",
+        "IT-32-TN-21"
+      ],
+      "highPoint": 1981
     },
     "fassa-alpe-di-fuciade": {
       "regions": [
@@ -1263,6 +1276,13 @@
         "IT-32-TN-02"
       ],
       "highPoint": 1882
+    },
+    "malga-di-fondo-monte-macaion": {
+      "regions": [
+        "IT-32-BZ-16",
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1851
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "regions": [

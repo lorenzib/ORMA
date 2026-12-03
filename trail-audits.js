@@ -86486,6 +86486,205 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'boniprati-malga-baite': {
+      // Hand audit: 3 December 2026, verified on arrival (Trentino batch 10, board walks on Outdooractive).
+      // Madonna di Campiglio APT on Outdooractive: “Giro del belvedere: Boniprati - Malga Baite”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it. Communes: Pieve di Bono-Prezzo (Regolamento per la detenzione e circolazione di animali, DCC 5 of 13 April 2017) and Valdaone around Malga Baite (same regulation, DCC 58 of 30 November 2016); in both, Art. 9 c.1: on places for walking a dog is always on a lead able to hold it: lead line. No park, reserve or Natura 2000 site on the line. Roads: about 1 km of quiet paved road out of Boniprati and 0.5 km back into it (unclassified 930 m, lanes 20%); no main road. Grade Facile; OSM tags the paths hiking (T1). Board warning: electric fences around the Malga Baite pastures: hazard line. High point 1,451 m. Boniprati is a cross-country ski area in winter: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Boniprati – Malga Baite (Pieve di Bono-Prezzo and Valdaone, Valle del Chiese)",
+      distance: 4.8,
+      elevation: 293,
+      hours: '1.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as Madonna di Campiglio Azienda per il Turismo draws it: up the mule track to Malga Baite and back through the wood (4.8 km, 1:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Boniprati, the high plateau reached from Prezzo or Castel Condino in the Valle del Chiese, on the road opposite the access to the Rifugio Lupi di Toscana. There is a drinking fountain at the start.",
+        "sequence": "Follow the road for 500 m to a fork and keep left. After a good kilometre of paved road, turn left onto an old mule track into a wood of beech and fir. Climb on it to the Forte Belvedere, a First World War fort of tunnels built by the Italian army, looking over the Valle di Daone; a sign in the pastures points to its remains, a short way off the route. The way then runs level to Malga Baite, the highest point. Past the hut, cross the pasture that faces down the valley to pick up the path into the wood, and follow it to the forest road that leads back to Boniprati.",
+        "switches": "The road from Boniprati; left at the fork after 500 m; left onto the old mule track after a good kilometre of paved road; up through the wood towards the Forte Belvedere; level to Malga Baite; across the pasture to the path into the wood; the forest road back to Boniprati.",
+        "sources": [
+          {
+            "label": "Madonna di Campiglio APT, Giro del belvedere: Boniprati - Malga Baite (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/803312082",
+            "authority": "Madonna di Campiglio Azienda per il Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path and its wooden footbridge in the wood above Boniprati, on the walk (zonta on Mapillary, CC BY-SA 4.0), 3 August 2015, 2 m from the line.",
+        route: "Official loop of 4.8 km from Boniprati, opposite the access to the Rifugio Lupi di Toscana, as Madonna di Campiglio APT on Outdooractive publishes it; the stored line is drawn on 12 OSM ways along the published line, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Boniprati, the road and the old mule track up to Malga Baite, then the path through the wood and the forest road back to Boniprati.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 3.2 (OSM nodes 3679475849, 3679475884, 1835220535).",
+        elevation: "Official: 4.8 km loop, 293 m up and down, 1:45 h, Facile, between 1,158 m and 1,451 m (Madonna di Campiglio Azienda per il Turismo on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Madonna di Campiglio APT, “Giro del belvedere: Boniprati - Malga Baite” (Outdooractive tour 803312082, with figures, directions and line)",
+          "Comune di Pieve di Bono-Prezzo, Regolamento per la detenzione e circolazione di animali (DCC 5 of 13 April 2017), Art. 7 c.1: dogs always on a lead in squares, streets and places open to public transit; Art. 9 c.1: on places for walking, a lead able to hold the dog",
+          "Comune di Valdaone, Regolamento per la detenzione e circolazione di animali (DCC 58 of 30 November 2016), Art. 9 c.1: on places for walking, a lead able to hold the dog",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The pastures of Malga Baite are fenced with electric wire to hold the cattle: do not touch the wires, and keep your dog clear of them","About 1.5 km of the loop is on a quiet paved road out of and back into Boniprati: keep your dog close for the occasional car","The Forte Belvedere is a ruin of tunnels with drops: if you go to look, keep your dog on its lead and out of the galleries"],
+      terrainType: "Quiet road, old mule track and forest path",
+      shadeDescription: "Beech and fir woods on the mule track and the path down; the road at the start and the pastures of Malga Baite are open.",
+      terrainDescription: "A short family loop on the Boniprati plateau. Wide meadows, full of flowers in late spring and early summer and often grazed by cattle, give way to beech woods that turn gold in autumn. Short, steep stretches of old mule track come out on the pastures of Malga Baite, the highest point, with a wide view, and a short detour leads to the First World War Forte Belvedere above the Valle di Daone.",
+      waterDescription: "There is a drinking fountain at the start and another near the end of the loop in Boniprati. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead able to hold it all the way: the animal regulations of Pieve di Bono-Prezzo and Valdaone require one on paths for walking, and cattle graze the Malga Baite pastures inside electric fences.",
+      tips: "Start at Boniprati: 4.8 km round with 293 m of climb, about 1 h 45. A good walk in autumn, when the beech woods change colour.",
+      sourceLinks: [
+        { label: "Madonna di Campiglio APT, Giro del belvedere: Boniprati - Malga Baite (Outdooractive)", url: "https://www.outdooractive.com/it/r/803312082" },
+        { label: "Comune di Pieve di Bono-Prezzo, Regolamento per la detenzione e circolazione di animali (PDF), Art. 7 and 9", url: "https://www.comune.pievedibono-prezzo.tn.it/content/download/534/9134/6/Regolamento%2Bdetenzione%2Bcani.pdf" },
+        { label: "Comune di Valdaone, Regolamento per la detenzione e circolazione di animali (PDF), Art. 9", url: "https://www.comune.valdaone.tn.it/content/download/457/6859/3/REGOLAMENTO%2BCANI.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.936391, lng: 10.604194, label: "Boniprati, opposite the access to the Rifugio Lupi di Toscana, the published start" },
+      desc: "A short loop on the Boniprati plateau along a quiet road and up an old mule track through beech woods to the pastures of Malga Baite, and back down through the wood. 4.8 km, about 1 h 45."
+    },
+    'malga-di-fondo-monte-macaion': {
+      // Hand audit: 3 December 2026, verified on arrival (Trentino batch 10, board walks on Outdooractive).
+      // APT Val di Non on Outdooractive: “Anello con salita al Monte Macaion”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it from the Malga di Fondo car park (the 7 km road up from the Lago Smeraldo is the drive in). Commune: Borgo d’Anaunia for the whole line, summit included (Regolamento di polizia urbana, DCC 19 of 16 May 2022, Art. 27 c.1 b: dogs on a lead of at most 1.5 m in urban areas and places open to the public): lead line. No park, reserve or Natura 2000 site on the line. Roads: none (forest roads and paths; lanes 0%). Grade Media; the board says no steep climbs and no exposed stretches; OSM marks the SAT 500 climb and a short stretch of SAT 513 mountain_hiking (T2): caution line. High point 1,862 m: not a winter walk.
+      // The stored line follows the board’s own line, 99% and 98%.
+      area: "Malga di Fondo – Forcola di Gaido – Monte Macaion – Malga Manzara (Borgo d’Anaunia, Val di Non)",
+      distance: 10.6,
+      elevation: 570,
+      hours: '4.25',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Val di Non draws it: up SAT 500 to the Croce del Macaion and down past Malga Manzara (10.6 km, 4:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up from the Lago Smeraldo at Fondo on the road, paved and then gravel, signed for Malga di Fondo; after 7 km you reach the car park by the malga, where the walk starts.",
+        "sequence": "From the car park walk down a little on the same forest road to a hairpin near a stream. Take the forest road on the left, which follows the stream up through the firs to meet SAT path 500, signed for Monte Macaion. Follow the path, which cuts a hairpin, comes back to the forest road and then leaves it for good to climb to the Forcola di Gaido. Keep on SAT 500, which in about half an hour reaches the Croce del Macaion, with a very wide view over Merano, Bolzano, the Adige valley and the Sarentino mountains. Go on a short way towards the summit and, where you meet SAT path 513, take it down to about 1,650 m, where you see Baita Genzianella in a wide clearing on the right. After about 100 m leave SAT 513 for an unmarked tractor track on the right, which passes the hut and soon reaches Malga Manzara di Fondo. Take the forest road and walk steadily down to Malga di Fondo.",
+        "switches": "Down the forest road from the Malga di Fondo car park to the hairpin; the forest road on the left along the stream; SAT 500 for Monte Macaion; up to the Forcola di Gaido; SAT 500 to the Croce del Macaion; SAT 513 down to Baita Genzianella; the tractor track right to Malga Manzara; the forest road back to Malga di Fondo.",
+        "sources": [
+          {
+            "label": "APT Val di Non, Anello con salita al Monte Macaion (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/17081735",
+            "authority": "APT Val di Non",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A memorial stone at the top of Monte Macaion, above the Adige valley, on the walk (Uwelino on Wikimedia Commons, CC BY-SA 4.0), 10 August 2017, 5 m from the line.",
+        route: "Official loop of 10.6 km from The Malga di Fondo car park, above Fondo in the Val di Non, as APT Val di Non on Outdooractive publishes it; the stored line is drawn on 26 OSM ways along the published line, 10.7 km, with 99% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the Malga di Fondo car park, the forest road along the stream and SAT 500 to the Forcola di Gaido and the Croce del Macaion, then SAT 513 down, the track past Baita Genzianella to Malga Manzara and the forest road back to Malga di Fondo.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.5 (OSM nodes 7622528971).",
+        elevation: "Official: 10.6 km loop, 570 m up and down, 4:15 h, Media, between 1,471 m and 1,862 m (APT Val di Non on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Val di Non, “Anello con salita al Monte Macaion” (Outdooractive tour 17081735, with figures, directions and line)",
+          "Comune di Borgo d’Anaunia, Regolamento di polizia urbana (DCC 19 of 16 May 2022), Art. 27 c.1 b: dogs on a lead of at most 1.5 m in urban areas and places open to the public",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["APT Val di Non grades the walk Media, and OSM marks the SAT 500 climb as a mountain path (T2): wear proper shoes and take it slowly with your dog","The top of Monte Macaion is the edge of a long cliff over the Adige valley: keep your dog on its lead and back from the edge"],
+      terrainType: "Forest roads and mountain path",
+      shadeDescription: "Fir woods on the forest roads and the lower part of SAT 500; the ridge and the summit are open.",
+      terrainDescription: "A quiet loop, with no steep climbs, to one of the finest viewpoints of the Val di Non. From Malga di Fondo, forest roads and SAT path 500 climb through the firs to the Forcola di Gaido and the Croce del Macaion, where the view takes in Merano, Bolzano, the whole Adige valley and the Dolomites. The way down passes Baita Genzianella and Malga Manzara.",
+      waterDescription: "A drinking fountain stands near the forest road early on, and the Rio Manzarana and the Rio della Malga cross the way down. Malga di Fondo, at the start, sells its own cheese. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Borgo d’Anaunia’s police regulation requires one in places open to the public, and cattle graze around the malgas in summer.",
+      tips: "Drive up to Malga di Fondo: 10.6 km round with 570 m of climb, about 4 h 15. On the way back, stop at the Malga di Fondo for its cheese.",
+      sourceLinks: [
+        { label: "APT Val di Non, Anello con salita al Monte Macaion (Outdooractive)", url: "https://www.outdooractive.com/it/r/17081735" },
+        { label: "Comune di Borgo d’Anaunia, Regolamento di polizia urbana (PDF), Art. 27", url: "https://www.comune.borgodanaunia.tn.it/content/download/1287/24103/2/Regolamento+di+Polizia+Urbana+Comune+di+Borgo+d%27Anaunia+approvato+con+delibera+del+Consiglio+Comunale+n.+19+del+16.05.2022.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.488712, lng: 11.176436, label: "The Malga di Fondo car park, above Fondo in the Val di Non, the published start" },
+      desc: "A loop from Malga di Fondo through fir woods and up SAT path 500 to the Croce del Macaion, high above Bolzano and the Adige valley, and down past Malga Manzara. 10.6 km, about 4 h 15."
+    },
+    'erterle-malga-masi-fravort': {
+      // Hand audit: 3 December 2026, verified on arrival (Trentino batch 10, board walks on Outdooractive).
+      // APT Valsugana e Lagorai on Outdooractive: “Trekking dal Rifugio Erterle al Monte Fravort”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes up and back, and its 6.8 km already includes the return (“Si rientra per il medesimo percorso”; no doubling). The board’s line turns back at La Fontanella (2,018 m, its high point) on the SAT 325 ridge past the Valico della Bassa; its directions describe the ridge as the way on to the summit, so the walk is named for the ridge, not the summit. Communes: Roncegno Terme (Regolamento concernente la detenzione di cani, DCC 33 of 15 October 2008: Art. 2 c.1 and Art. 5 set a lead only in built-up areas) and Frassilongo on the ridge (no dog rule published online), so no dog rule applies on the line. Protected: the Cinque Valli local reserve at 1 of 112 samples, no dog rule. Roads: none (the paved lane behind the hut is about 100 m; lanes 4%). Grade Media; OSM marks most of the path mountain_hiking (T2): caution line. High point 2,018 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Erterle – Malga Masi – Valico della Bassa – Fravort ridge (Roncegno Terme and Frassilongo, Lagorai)",
+      distance: 6.8,
+      elevation: 580,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as APT Valsugana e Lagorai draws it: up to La Fontanella on the Fravort ridge and back (6.8 km in all, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Erterle (1,424 m), above Roncegno Terme in the Valsugana, at the foot of the east side of the Panarotta.",
+        "sequence": "Follow the small paved road that carries on behind the hut. Soon take SAT path 372B, an old mule track signed for Malga Masi. Pass through the Cinquevalli mining area and go on up the small valley that climbs to the left. You reach the wide clearing of Malga Masi (1,712 m). Carry on along the path, which cuts across a forest road, up to the panoramic meadows of the Valico della Bassa (1,834 m). Here turn right on SAT path 325 and follow the long south ridge of Monte Fravort as far as La Fontanella (2,018 m), where the board’s route turns back; the summit is still a long way above. Come back the same way.",
+        "switches": "The small paved road behind the Rifugio Erterle; SAT 372B for Malga Masi; through the Cinquevalli mining area; up the small valley on the left to Malga Masi; across the forest road to the Valico della Bassa; right on SAT 325 up the south ridge to La Fontanella; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Trekking dal Rifugio Erterle al Monte Fravort (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/21347394",
+            "authority": "Azienda per il Turismo Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A SAT 325 waymark post beside the gravel path on the Fravort ridge, on the walk (wtpuHxV on Mapillary, CC BY-SA 4.0), 31 August 2021, 14 m from the line.",
+        route: "Official one-way walk of 6.8 km from The Rifugio Erterle above Roncegno Terme, as APT Valsugana e Lagorai on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Rifugio Erterle, SAT 372B past Malga Masi to the Valico della Bassa, then SAT 325 along the south ridge of Monte Fravort to La Fontanella, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.8 km there and back, 580 m up and down, 3:00 h, Media, between 1,424 m and 2,018 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Trekking dal Rifugio Erterle al Monte Fravort” (Outdooractive tour 21347394, with figures, directions and line)",
+          "Comune di Roncegno Terme, Regolamento concernente la detenzione di cani (DCC 33 of 15 October 2008), Art. 2 c.1 and Art. 5: dogs on a lead only in the public areas of built-up areas",
+          "Comune di Frassilongo (the ridge): no dog regulation published online",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["APT Valsugana e Lagorai grades the walk Media, and OSM marks most of the path as a mountain path (T2): wear proper shoes and take it slowly with your dog","The old mine entrances of the Cinquevalli area are close to the path: keep your dog with you and out of them"],
+      terrainType: "Old mule track and mountain path",
+      shadeDescription: "Larch and fir woods up the valley to Malga Masi; the meadows of the Bassa and the ridge are open.",
+      terrainDescription: "A climb into the silent Lagorai from the Rifugio Erterle, which looks out over the whole Cima Dodici chain on the far side of the Valsugana. An old mule track climbs through the Cinquevalli mining area to the wide clearing of Malga Masi, then a path reaches the panoramic meadows of the Valico della Bassa and runs on up the open south ridge of Monte Fravort.",
+      waterDescription: "The Torrente Argenta and the Torrente l’Argento cross the lower part of the walk; OSM maps no drinking fountain. The Rifugio Erterle and the Agriturismo Malga Masi are the places to stop. Bring water and a bowl for your dog.",
+      dogNotes: "Malga Masi and the meadows of the Bassa are summer pasture: if cattle are near the path, keep your dog on a lead and give the herd room.",
+      tips: "Start at the Rifugio Erterle: 6.8 km there and back with 580 m of climb, about 3 h. The hut is a crossroads for many mountain-bike routes, so expect bikes on the first stretch.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Trekking dal Rifugio Erterle al Monte Fravort (Outdooractive)", url: "https://www.outdooractive.com/it/r/21347394" },
+        { label: "Comune di Roncegno Terme, Regolamento concernente la detenzione di cani (PDF), Art. 2 and 5", url: "https://www.comune.roncegnoterme.tn.it/content/download/535/8589/2/Regolamento%2Bconcernente%2Bla%2Bdetenzione%2Bdi%2Bcani%2Bnel%2BComune%2Bdi%2BRoncegno%2BTerme.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.052587, lng: 11.359343, label: "The Rifugio Erterle above Roncegno Terme, the published start" },
+      desc: "A climb in the Lagorai from the Rifugio Erterle past the old Cinquevalli mines and Malga Masi to the Valico della Bassa and up the Fravort ridge, and back the same way. 6.8 km, about 3 h."
     }
   };
 

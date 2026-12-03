@@ -2998,6 +2998,21 @@
       "name": "Hills of the Bois de Finges",
       "slug": "bois-de-finges-hills-loop-sierre",
       "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
+    "boniprati-malga-baite": {
+      "name": "Boniprati and Malga Baite loop",
+      "slug": "giro-del-belvedere-boniprati",
+      "gloss": "a short loop on the Boniprati plateau above the Valle del Chiese, along a quiet road and up an old mule track through beech and fir woods to the pastures of Malga Baite, near the First World War Forte Belvedere, and back down through the wood"
+    },
+    "malga-di-fondo-monte-macaion": {
+      "name": "Monte Macaion loop from Malga di Fondo",
+      "slug": "monte-macaion-malga-di-fondo",
+      "gloss": "a loop from Malga di Fondo above the Val di Non up forest roads and SAT path 500 to the Forcola di Gaido and the Croce del Macaion, high over the Adige valley, Bolzano and Merano, and down on SAT 513 past Baita Genzianella and Malga Manzara"
+    },
+    "erterle-malga-masi-fravort": {
+      "name": "Malga Masi and the Fravort ridge from the Rifugio Erterle",
+      "slug": "malga-masi-fravort-rifugio-erterle",
+      "gloss": "an old mule track from the Rifugio Erterle above Roncegno through the Cinquevalli mining area to the clearing of Malga Masi, up to the meadows of the Valico della Bassa and along SAT path 325 on the south ridge of Monte Fravort to La Fontanella, with views over the Valsugana to the Cima Dodici chain, and back the same way"
     }
   }
 }

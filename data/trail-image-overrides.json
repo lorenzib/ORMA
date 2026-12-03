@@ -819,6 +819,23 @@
       }
     },
     {
+      "id": "boniprati-malga-baite",
+      "approvedReviewId": "mapillary-boniprati-malga-baite-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-803312082.jpg",
+        "heroImage": "images/trails/trentino-803312082.jpg",
+        "imageAlt": "An earth path crosses a small wooden footbridge with log railings and runs on through a sunlit fir wood",
+        "imageCredit": "The path and its wooden footbridge in the wood above Boniprati, on the walk",
+        "imageCreditText": "The path and its wooden footbridge in the wood above Boniprati, on the walk by zonta",
+        "imageCreator": "zonta",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=204936877881100",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "bormio-da-arnoga-al-rifugio-federico",
       "approvedReviewId": "commons-bormio-da-arnoga-al-rifugio-federico-on-route",
       "approvedAt": "2026-10-28T12:00:00.000Z",
@@ -1988,6 +2005,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chast%C3%A8_Crap_da_Sass_-_Via_da_Surlej.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "erterle-malga-masi-fravort",
+      "approvedReviewId": "mapillary-erterle-malga-masi-fravort-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-21347394.jpg",
+        "heroImage": "images/trails/trentino-21347394.jpg",
+        "imageAlt": "A wooden waymark post with a red and white band reading 325 stands in a grassy mountain meadow beside a gravel path, with conifers at the top of the slope",
+        "imageCredit": "A SAT 325 waymark post beside the gravel path on the Fravort ridge, on the walk",
+        "imageCreditText": "A SAT 325 waymark post beside the gravel path on the Fravort ridge, on the walk by wtpuHxV",
+        "imageCreator": "wtpuHxV",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=562308458450929",
         "imageSourceType": "licensed-source"
       }
     },
@@ -4877,6 +4911,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_di_Fumo._Sullo_sfondo_il_Car%C3%A8_Alto_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "malga-di-fondo-monte-macaion",
+      "approvedReviewId": "commons-malga-di-fondo-monte-macaion-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-17081735.jpg",
+        "heroImage": "images/trails/trentino-17081735.jpg",
+        "imageAlt": "A pale memorial stone with a small lantern stands on a grassy, rocky summit, with a wide hazy valley, a motorway and mountains far below",
+        "imageCredit": "A memorial stone at the top of Monte Macaion, above the Adige valley, on the walk",
+        "imageCreditText": "A memorial stone at the top of Monte Macaion, above the Adige valley, on the walk by Uwelino",
+        "imageCreator": "Uwelino",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Auf_dem_Gantkofel.jpg",
         "imageSourceType": "licensed-source"
       }
     },

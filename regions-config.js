@@ -152,6 +152,9 @@
     ['Mezzolombardo', 46.2100, 11.0908, 'Piana Rotaliana', 'dolomites', 'trentino'],
     ['Albiano', 46.1403, 11.1939, 'Val di Cembra', 'dolomites', 'trentino'],
     ['Malga Bissina (Valdaone)', 46.0517, 10.5131, 'Giudicarie', 'dolomites', 'trentino'],
+    ['Boniprati (Pieve di Bono-Prezzo)', 45.9364, 10.6042, 'Giudicarie', 'dolomites', 'trentino'],
+    ['Malga di Fondo (Borgo d\'Anaunia)', 46.4887, 11.1764, 'Val di Non', 'dolomites', 'trentino'],
+    ['Rifugio Erterle (Roncegno Terme)', 46.0526, 11.3593, 'Valsugana', 'dolomites', 'trentino'],
 
     // ---- Savoy ----
     ['Chamonix-Mont-Blanc', 45.9237, 6.8694, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],

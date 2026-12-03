@@ -5505,6 +5505,30 @@
       "quote": "Distanza 3,6 km · Durata 1:30 h · Salita 106 m · Discesa 106 m · Facile · “Sentiero circolare - Tra dolci colline nella riserva naturale”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "boniprati-malga-baite": {
+      "url": "https://www.outdooractive.com/it/r/803312082",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Giro del belvedere: Boniprati - Malga Baite",
+      "quote": "Distanza 4,8 km · Durata 1:45 h · Salita 293 m · Discesa 293 m · Difficoltà Facile · “Proseguire sullo stesso fino alla strada forestale che riporta a Boniprati”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "malga-di-fondo-monte-macaion": {
+      "url": "https://www.outdooractive.com/it/r/17081735",
+      "publisher": "APT Val di Non (on Outdooractive)",
+      "name": "Anello con salita al Monte Macaion",
+      "quote": "Distanza 10,6 km · Durata 4:15 h · Salita 570 m · Discesa 570 m · Difficoltà Media · “Escursione tranquilla senza salite brusche e tratti esposti”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "erterle-malga-masi-fravort": {
+      "url": "https://www.outdooractive.com/it/r/21347394",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Trekking dal Rifugio Erterle al Monte Fravort",
+      "quote": "Distanza 6,8 km · Durata 3:00 h · Salita 580 m · Discesa 580 m · Difficoltà Media · “Si rientra per il medesimo percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T12:00:00.000Z"
     }
   }
 }

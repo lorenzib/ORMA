@@ -246,6 +246,11 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "boniprati-malga-baite": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "hours": 2.8,
       "noSunShare": 0.1,
@@ -593,6 +598,11 @@
     },
     "engadin-surlej-waterfall-lake-silvaplana-surlej": {
       "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "erterle-malga-masi-fravort": {
+      "hours": 5.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -1448,6 +1458,11 @@
     },
     "malga-bissina-val-di-fumo": {
       "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "malga-di-fondo-monte-macaion": {
+      "hours": 6.7,
       "noSunShare": 0,
       "points": 20
     },
