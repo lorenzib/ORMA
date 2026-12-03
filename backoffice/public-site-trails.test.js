@@ -526,8 +526,13 @@ describe('the existing-site verification boundary',()=>{
     // multisensory path.
     // Then 776 and 774 with Bruneck batch 2 (Tourismusverein Kiens and San
     // Vigilio Dolomites).
-    expect(catalogue).toHaveLength(776);
-    expect(currentSiteTrails(catalogue)).toHaveLength(774);
+    // Then 768 and 766 after the owner removed eight walks on 3 December
+    // 2026 (data/removed-trails.json): four short South Tyrol village loops
+    // (Ölberg, Kofelrunde, Schmieden, Timpfler), the Graniteurs, the Sentier
+    // du Four and the Pognana Lario sculpture walk, and the curated Geotrail
+    // Bulla, retired as a duplicate of osm-11814834.
+    expect(catalogue).toHaveLength(768);
+    expect(currentSiteTrails(catalogue)).toHaveLength(766);
   });
 
   test('requires the artwork the public trail page needs',()=>{
