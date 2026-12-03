@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261201-13">
+<link rel="stylesheet" href="/styles.css?v=20261202-95">
 <style>
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
@@ -36,6 +36,7 @@
   /* Geography is allowed to share the available row instead of reserving
      fixed widths that push the remaining filters outside the page canvas. */
   .browse-geo-group,.browse-geo-group--valley{display:block;flex:1 1 0;width:auto;min-width:0;}
+  .browse-geo-group[hidden]{display:none!important;}
   .browse-geo-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);}
   .browse-geo-group .area-select-shell{width:100%;}
   .browse-geo-group .area-select-trigger{min-height:42px;padding:8px 10px 8px 12px;gap:6px;font-size:12.5px;}
@@ -1137,12 +1138,14 @@
 <a href="/it/trails/hahnenmoos-pass-from-berglaeger.html" style="display:block;color:inherit;">Passo Hahnenmoos da Bergläger per Bütschi</a>
 <a href="/it/trails/hahnensee-from-murtel-to-st-moritz.html" style="display:block;color:inherit;">Hahnensee, da Murtèl a St. Moritz</a>
 <a href="/it/trails/harder-kulm-from-interlaken-ost.html" style="display:block;color:inherit;">Harder Kulm da Interlaken Ost</a>
+<a href="/it/trails/bois-de-finges-hills-loop-sierre.html" style="display:block;color:inherit;">Le colline del Bois de Finges</a>
 <a href="/it/trails/iseltwald-panorama-loop.html" style="display:block;color:inherit;">Anello panoramico di Iseltwald</a>
 <a href="/it/trails/la-cuorta-loop-brigels-waltensburg.html" style="display:block;color:inherit;">Anello La Cuorta da Brigels a Waltensburg</a>
 <a href="/it/trails/la-senda-nature-trail-samedan.html" style="display:block;color:inherit;">Sentiero natura La Senda, Samedan</a>
 <a href="/it/trails/lago-bianco-loop-from-ospizio-bernina.html" style="display:block;color:inherit;">Anello del Lago Bianco dall’Ospizio Bernina</a>
 <a href="/it/trails/lago-di-poschiavo-loop-from-le-prese.html" style="display:block;color:inherit;">Anello del Lago di Poschiavo da Le Prese</a>
 <a href="/it/trails/lake-st-moritz-shore-loop.html" style="display:block;color:inherit;">Anello sulla riva del Lago di St. Moritz</a>
+<a href="/it/trails/lavaux-vineyards-cully-epesses-rivaz-and-back.html" style="display:block;color:inherit;">Vigneti del Lavaux da Cully a Rivaz</a>
 <a href="/it/trails/leissigen-suspension-bridge-and-meielisalp-loop.html" style="display:block;color:inherit;">Anello del ponte sospeso di Leissigen e della Meielisalp</a>
 <a href="/it/trails/meierhof-miraniga-pifal-loop.html" style="display:block;color:inherit;">Anello di Meierhof, Miraniga e Pifal</a>
 <a href="/it/trails/morteratsch-glacier-path.html" style="display:block;color:inherit;">Sentiero del ghiacciaio del Morteratsch</a>
@@ -1159,6 +1162,7 @@
 <a href="/it/trails/scuol-to-ftan.html" style="display:block;color:inherit;">Da Scuol a Ftan</a>
 <a href="/it/trails/senggflueweg-iseltwald.html" style="display:block;color:inherit;">Senggflueweg da Iseltwald</a>
 <a href="/it/trails/sentiero-delle-meraviglie-novaggio.html" style="display:block;color:inherit;">Il Sentiero delle meraviglie da Novaggio</a>
+<a href="/it/trails/sigriswil-suspension-bridge-and-gummi-gorge-loop.html" style="display:block;color:inherit;">Ponte panoramico di Sigriswil e gola di Gumi</a>
 <a href="/it/trails/surlej-waterfall-lake-silvaplana-loop.html" style="display:block;color:inherit;">Anello della cascata di Surlej e del Lago di Silvaplana</a>
 <a href="/it/trails/survitg-history-path-from-brigels-and-back.html" style="display:block;color:inherit;">Percorso storico di Survitg da Brigels</a>
 <a href="/it/trails/val-calnegia-from-foroglio-and-back.html" style="display:block;color:inherit;">Val Calnègia da Foroglio, andata e ritorno</a>
@@ -1238,7 +1242,7 @@
 </footer>
 
 <script src="/mobile-nav.js?v=20261202-70"></script>
-<script src="/i18n.js?v=20261202-91"></script>
+<script src="/i18n.js?v=20261202-95"></script>
 <script src="/trust/evidence-v1.js?v=20261006-2"></script>
 <script src="/trail-trust.js?v=20261118-1"></script>
 <script src="/scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -1259,7 +1263,7 @@
 <script src="/trail-season-words.js?v=20261201-51" defer></script>
 <script src="/seasonal-chips.js?v=20261130-1" defer></script>
 <script src="/trail-search.js?v=20261128-1" defer></script>
-<script src="/discovery-filters.js?v=20261128-1" defer></script>
+<script src="/discovery-filters.js?v=20261202-95" defer></script>
 <script src="/comparison-state.js?v=20260815-4" defer></script>
 <script src="/area-dropdown.js?v=20261128-12"></script>
 <script src="/map-runtime.js?v=20261128-12"></script>
@@ -1774,17 +1778,23 @@
       const host = document.getElementById('browseOffSeason');
       if(!host) return;
       const query = search.value.trim();
-      if(!query || savedOnly){ host.hidden = true; host.innerHTML = ''; return; }
+      // Audit 5: without a search too, so "534 of 722 trails" says where the
+      // others are.
+      if(savedOnly){ host.hidden = true; host.innerHTML = ''; return; }
       if(seasonAll){
         host.innerHTML = `${esc(bt('browse.offSeason.showing', 'Showing walks that are out of season now too.'))} <button type="button" data-off-season="hide">${esc(bt('browse.offSeason.hide', 'Hide them'))}</button>`;
         host.hidden = false;
         return;
       }
       const hidden = typeof filterApi.hiddenOutOfSeason === 'function'
-        ? filterApi.hiddenOutOfSeason(trails, currentFilterState(), filterOptions()) : [];
+        ? filterApi.hiddenOutOfSeason(trails, currentFilterState(), { ...filterOptions(), anyQuery: true }) : [];
       if(!hidden.length){ host.hidden = true; host.innerHTML = ''; return; }
       // "more" only when some walks are listed above it.
-      const words = shownCount
+      const words = !query
+        ? (hidden.length === 1
+          ? bt('browse.offSeason.anyOne', '1 more walk is out of season now.')
+          : bt('browse.offSeason.anyMany', '{n} more walks are out of season now.', { n: hidden.length }))
+        : shownCount
         ? (hidden.length === 1
           ? bt('browse.offSeason.one', '1 more walk for “{query}” is out of season now.', { query })
           : bt('browse.offSeason.many', '{n} more walks for “{query}” are out of season now.', { n: hidden.length, query }))
@@ -1852,8 +1862,13 @@
       const regions = window.DoloPawsRegionManifest && window.DoloPawsRegionManifest.regions;
       return !regions || !regions[item.value] || regions[item.value].trailCount > 0 || item.value === regionValue;
     };
+    // Audit 5: a region that is a whole country under the country's own name
+    // (Switzerland) is the Country choice already, so it is not offered twice.
+    // An address that names it still works.
+    const repeatsCountry = item => COUNTRIES.some(country => country.value === item.value);
     const regionOptions = () => REGIONS.filter(item => item.value === 'all'
-      || ((countryValue === 'all' || item.country === countryValue) && regionPublished(item)));
+      || ((countryValue === 'all' || item.country === countryValue) && regionPublished(item)
+        && (!repeatsCountry(item) || item.value === regionValue)));
     function renderRegionSelect(){
       if(!regionSelect) return;
       regionSelect.replaceChildren(...regionOptions().map(item => {
@@ -1881,6 +1896,12 @@
     }
     function renderValleySelect(){
       if(!valleySelect) return;
+      // Audit 5: the valleys appear once a region is picked (or a country with
+      // a single region), not as one list of every valley in the Alps.
+      const group = valleySelect.closest('.browse-geo-group');
+      const countryRegions = REGIONS.filter(item => item.value !== 'all' && item.country === countryValue);
+      const placed = regionValue !== 'all' || countryRegions.length === 1 || valleyValue !== 'all';
+      if(group) group.hidden = !placed;
       const entries = valleyEntries();
       if(valleyValue !== 'all' && !entries.some(([valley]) => valley === valleyValue)) valleyValue = 'all';
       const total = entries.reduce((sum, [, count]) => sum + count, 0);
