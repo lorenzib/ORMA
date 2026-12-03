@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pontedilegno-case-di-viso-scursai",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.58,
+    "ascentM": 400,
+    "highestPointM": 1878,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 24
+  },
+  "trailhead": {
+    "lat": 46.288513,
+    "lng": 10.522651,
+    "label": "The centre of Pezzo above Ponte di Legno, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Dogs may come only between 15 July and 15 September, the weeks the Stelvio National Park allows them on signed paths in zone B, and always on a lead.",
+    "Cattle graze the pastures of Pirli, Case di Viso and the valley in summer: keep your dog on a short lead and give the herds a wide berth.",
+    "The mule track out of Pezzo climbs steeply through the forest.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Case di Viso and the Scursai loop from Pezzo": "Case di Viso e anello degli Scursai da Pezzo",
+    "The centre of Pezzo above Ponte di Legno, the published start": "Il centro di Pezzo sopra Ponte di Legno, la partenza ufficiale",
+    "Dogs may come only between 15 July and 15 September, the weeks the Stelvio National Park allows them on signed paths in zone B, and always on a lead.": "I cani possono venire solo tra il 15 luglio e il 15 settembre, le settimane in cui il Parco Nazionale dello Stelvio li ammette sui sentieri segnalati della zona B, e sempre al guinzaglio.",
+    "Cattle graze the pastures of Pirli, Case di Viso and the valley in summer: keep your dog on a short lead and give the herds a wide berth.": "D’estate le mucche pascolano a Pirli, a Case di Viso e in valle: tieni il cane al guinzaglio corto e passa largo dalle mandrie.",
+    "The mule track out of Pezzo climbs steeply through the forest.": "La mulattiera che esce da Pezzo sale ripida nel bosco."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "breggia-gole-castel-san-pietro-morbio",
+  "distanceKm": 8.7,
+  "ascentM": 257,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 449
+    },
+    {
+      "km": 0.7,
+      "elev": 428
+    },
+    {
+      "km": 1.3,
+      "elev": 418
+    },
+    {
+      "km": 2,
+      "elev": 342
+    },
+    {
+      "km": 2.6,
+      "elev": 323
+    },
+    {
+      "km": 3.3,
+      "elev": 284
+    },
+    {
+      "km": 4,
+      "elev": 282
+    },
+    {
+      "km": 4.6,
+      "elev": 303
+    },
+    {
+      "km": 5.3,
+      "elev": 280
+    },
+    {
+      "km": 5.9,
+      "elev": 298
+    },
+    {
+      "km": 6.6,
+      "elev": 356
+    },
+    {
+      "km": 7.2,
+      "elev": 402
+    },
+    {
+      "km": 7.9,
+      "elev": 431
+    },
+    {
+      "km": 8.6,
+      "elev": 446
+    },
+    {
+      "km": 8.7,
+      "elev": 449
+    }
+  ]
+}
