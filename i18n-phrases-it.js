@@ -1759,6 +1759,8 @@ window.ORMA_PHRASES_IT = {
   " and ": " e ",
   "Recommended {range}.": "Consigliato {range}.",
   "Source: ": "Fonte: ",
+  "Summer dates: ": "Date estive: ",
+  "Winter dates: ": "Date invernali: ",
   ", read on {date}.": ", consultata il {date}.",
   "Recommended": "Consigliato",
   "Outside the season": "Fuori stagione",
