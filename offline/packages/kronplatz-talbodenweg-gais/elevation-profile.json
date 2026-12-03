@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kronplatz-talbodenweg-gais",
+  "distanceKm": 11.7,
+  "ascentM": 282,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 836
+    },
+    {
+      "km": 0.9,
+      "elev": 948
+    },
+    {
+      "km": 1.8,
+      "elev": 885
+    },
+    {
+      "km": 2.7,
+      "elev": 881
+    },
+    {
+      "km": 3.6,
+      "elev": 847
+    },
+    {
+      "km": 4.5,
+      "elev": 865
+    },
+    {
+      "km": 5.3,
+      "elev": 913
+    },
+    {
+      "km": 6.3,
+      "elev": 888
+    },
+    {
+      "km": 7.1,
+      "elev": 884
+    },
+    {
+      "km": 8,
+      "elev": 852
+    },
+    {
+      "km": 8.9,
+      "elev": 892
+    },
+    {
+      "km": 9.8,
+      "elev": 899
+    },
+    {
+      "km": 10.6,
+      "elev": 937
+    },
+    {
+      "km": 11.6,
+      "elev": 847
+    },
+    {
+      "km": 11.7,
+      "elev": 836
+    }
+  ]
+}

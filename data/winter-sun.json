@@ -246,8 +246,8 @@
       "noSunShare": 0.2,
       "points": 20
     },
-    "boniprati-malga-baite": {
-      "hours": 5.7,
+    "bindesi-rifugio-maranza": {
+      "hours": 6.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -270,6 +270,11 @@
       "hours": 6.6,
       "noSunShare": 0,
       "points": 18
+    },
+    "brentonico-polsa-corno-della-paura": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
     },
     "brixen-alto-sentiero-di-lazfons": {
       "hours": 7.8,
@@ -613,11 +618,6 @@
     },
     "engadin-surlej-waterfall-lake-silvaplana-surlej": {
       "hours": 5.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "erterle-malga-masi-fravort": {
-      "hours": 5.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -1478,11 +1478,6 @@
     },
     "malga-bissina-val-di-fumo": {
       "hours": 4.7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "malga-di-fondo-monte-macaion": {
-      "hours": 6.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -2511,6 +2506,16 @@
       "noSunShare": 0,
       "points": 17
     },
+    "palu-del-fersina-lago-di-erdemolo": {
+      "hours": 2.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "palu-del-fersina-rifugio-sette-selle": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "passo-sommo-forte-sommo-alto": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -2553,6 +2558,11 @@
     },
     "pomarolo-savignano": {
       "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ponte-conseria-passo-cinque-croci": {
+      "hours": 6.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -2685,6 +2695,11 @@
       "hours": 4.5,
       "noSunShare": 0,
       "points": 14
+    },
+    "sassom-monte-corno-battisti": {
+      "hours": 4.9,
+      "noSunShare": 0.1,
+      "points": 20
     },
     "savoie-areches-beaufort-croix-du-berger-et-lac-des-fees": {
       "hours": 5.4,
@@ -2891,6 +2906,11 @@
       "noSunShare": 0,
       "points": 19
     },
+    "terragnolo-forra-del-lupo": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "thun-sigriswil-panoramabruecke-gumischlucht": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -2898,6 +2918,11 @@
     },
     "ton-castel-thun": {
       "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "trambileno-eremo-lago-san-colombano": {
+      "hours": 3.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -3356,6 +3381,11 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "valle-sabbia-idro-anfo-lakeside-path": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "valley-view": {
       "hours": 5,
       "noSunShare": 0,
@@ -3709,6 +3739,21 @@
     "alpago-natura-candaglia": {
       "hours": 4.3,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "boniprati-malga-baite": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "erterle-malga-masi-fravort": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "malga-di-fondo-monte-macaion": {
+      "hours": 6.7,
+      "noSunShare": 0,
       "points": 20
     }
   }

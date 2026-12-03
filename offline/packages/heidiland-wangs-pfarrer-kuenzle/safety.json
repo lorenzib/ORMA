@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "heidiland-wangs-pfarrer-kuenzle",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 167,
+    "highestPointM": 637,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Moderate",
+    "shadePercent": 12
+  },
+  "trailhead": {
+    "lat": 47.031469,
+    "lng": 9.431075,
+    "label": "Wangs, town hall (Gemeindehaus), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "On the two signed stretches by Rappagugg and by the Kiesfang ponds, Vilters-Wangs asks for dogs on a lead.",
+    "About half the loop is on village and farm lanes, with a short stretch on the main village road at the start: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pastor Künzle trail at Wangs": "Sentiero del parroco Künzle a Wangs",
+    "Wangs, town hall (Gemeindehaus), the published start": "Wangs, municipio, la partenza ufficiale",
+    "On the two signed stretches by Rappagugg and by the Kiesfang ponds, Vilters-Wangs asks for dogs on a lead.": "Sui due tratti segnalati presso Rappagugg e presso gli stagni del Kiesfang, Vilters-Wangs chiede i cani al guinzaglio.",
+    "About half the loop is on village and farm lanes, with a short stretch on the main village road at the start: keep your dog close there.": "Circa metà dell’anello è su stradine di paese e strade agricole, con un breve tratto sulla strada principale del paese alla partenza: lì tieni il cane vicino."
+  }
+}

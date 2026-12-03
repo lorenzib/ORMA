@@ -722,6 +722,18 @@
         }
       }
     },
+    "bindesi-rifugio-maranza": {
+      "highPoint": 1066,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1066
+      }
+    },
     "boniprati-malga-baite": {
       "highPoint": 1453,
       "snow": {
@@ -784,6 +796,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 698
+      }
+    },
+    "brentonico-polsa-corno-della-paura": {
+      "highPoint": 1577,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1577
       }
     },
     "brixen-alto-sentiero-di-lazfons": {
@@ -3134,6 +3158,18 @@
         }
       }
     },
+    "hall-wattens-baumkirchner-tal": {
+      "highPoint": 838,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 838
+      }
+    },
     "haut-giffre-chatillon-sur-cluses-to-cluses": {
       "highPoint": 749,
       "recommended": {
@@ -3485,6 +3521,52 @@
         "highPoint": 1099
       }
     },
+    "heidiland-sargans-mels-wine-route": {
+      "highPoint": 568,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Heidiland Tourismus, Outdooractive 23430016: the vineyard path can be discovered from March to October",
+          "url": "https://www.outdooractive.com/it/r/23430016",
+          "accessedAt": "2026-12-03"
+        }
+      }
+    },
+    "heidiland-wangs-pfarrer-kuenzle": {
+      "highPoint": 637,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 637
+      }
+    },
+    "interlaken-axalp-woodcarvers-trail": {
+      "highPoint": 1606,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1606
+      }
+    },
     "interlaken-iseltwald-muoschbachweg": {
       "highPoint": 815,
       "snow": {
@@ -3519,6 +3601,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 707
+      }
+    },
+    "interlaken-schwanden-blueme-loop": {
+      "highPoint": 1388,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1388
       }
     },
     "interlaken-sigriswil-blueme": {
@@ -3656,6 +3750,30 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/810055675",
           "accessedAt": "2026-11-06"
+        }
+      }
+    },
+    "kronplatz-erdpyramiden-platten": {
+      "highPoint": 1568,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Bruneck Kronplatz Tourismus, Escursione alle Piramidi di terra (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/17276237",
+          "accessedAt": "2026-12-02"
         }
       }
     },
@@ -3812,6 +3930,24 @@
         ],
         "likelihood": "possible",
         "highPoint": 1245
+      }
+    },
+    "kronplatz-talbodenweg-gais": {
+      "highPoint": 948,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Bruneck Kronplatz Tourismus, Sentiero di fondovalle da Gais a Molini (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/810055620",
+          "accessedAt": "2026-12-02"
+        }
       }
     },
     "kronplatz-valdaora-di-sopra-goste": {
@@ -7899,6 +8035,36 @@
         "highPoint": 832
       }
     },
+    "palu-del-fersina-lago-di-erdemolo": {
+      "highPoint": 1978,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1978
+      }
+    },
+    "palu-del-fersina-rifugio-sette-selle": {
+      "highPoint": 1993,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1993
+      }
+    },
     "passo-sommo-forte-sommo-alto": {
       "highPoint": 1581,
       "snow": {
@@ -8019,6 +8185,40 @@
         ],
         "likelihood": "occasional",
         "highPoint": 507
+      }
+    },
+    "ponte-conseria-passo-cinque-croci": {
+      "highPoint": 2008,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2008
+      }
+    },
+    "pontedilegno-case-di-viso-scursai": {
+      "highPoint": 1878,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Pontedilegno-Tonale, Case di Viso - Scursai (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/803136742",
+          "accessedAt": "2026-12-02"
+        }
       }
     },
     "prato-piazza": {
@@ -8532,6 +8732,20 @@
         "highPoint": 1352
       }
     },
+    "sassom-monte-corno-battisti": {
+      "highPoint": 1744,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1744
+      }
+    },
     "savoie-areches-beaufort-croix-du-berger-et-lac-des-fees": {
       "highPoint": 2214,
       "snow": {
@@ -8758,6 +8972,42 @@
         ],
         "likelihood": "possible",
         "highPoint": 1406
+      }
+    },
+    "seefeld-wanderung-zur-wildmoosalm": {
+      "highPoint": 1304,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1304
+      }
+    },
+    "seefeld-winterrundwanderung-hoelltal": {
+      "highPoint": 1361,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1361
+      }
+    },
+    "seefeld-winterrundwanderung-moeserer-see": {
+      "highPoint": 1342,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1342
       }
     },
     "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele": {
@@ -9016,6 +9266,25 @@
         }
       }
     },
+    "sierre-miege-bisse-neuf-venthone": {
+      "highPoint": 1032,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Sierre Tourisme, Outdooractive 67981605: a fine-season walk, possible from April after a mild winter",
+          "url": "https://www.outdooractive.com/it/r/67981605",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "steinegg-pyramidenrundweg": {
       "highPoint": 983,
       "snow": {
@@ -9198,6 +9467,18 @@
         "highPoint": 617
       }
     },
+    "terragnolo-forra-del-lupo": {
+      "highPoint": 1488,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1488
+      }
+    },
     "thun-sigriswil-panoramabruecke-gumischlucht": {
       "highPoint": 798,
       "snow": {
@@ -9220,6 +9501,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 643
+      }
+    },
+    "trambileno-eremo-lago-san-colombano": {
+      "highPoint": 307,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 307
       }
     },
     "traversella-le-miniere": {
@@ -10981,6 +11274,18 @@
         "highPoint": 2372
       }
     },
+    "valle-sabbia-idro-anfo-lakeside-path": {
+      "highPoint": 430,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 430
+      }
+    },
     "valley-view": {
       "highPoint": 1426,
       "snow": {
@@ -11521,6 +11826,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 2052
+      }
+    },
+    "viamala-lueschersee-glaspass": {
+      "highPoint": 1938,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1938
       }
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {
