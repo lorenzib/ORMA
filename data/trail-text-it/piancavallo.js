@@ -18,7 +18,5 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "At Casera Caseratte, take the path heading west through the woods, past a wayside shrine, to Via Collalto by the electricity substation and the CAI “Passeggiata delle Malghe” sign.": "A Casera Caseratte, prendi il sentiero verso ovest nel bosco, oltre un capitello, fino a Via Collalto accanto alla cabina elettrica e al cartello CAI “Passeggiata delle Malghe”.",
   "Turn right and walk 700 m along Via Collalto back to the car park.": "Svolta a destra e percorri 700 m lungo Via Collalto fino al parcheggio.",
   "Pale autumn pasture slopes scattered with limestone rocks and old dry-stone walls below beech woods in low cloud, a gravel track curving away on the left and trail signposts in the foreground": "Pendii di pascolo autunnali, chiari, sparsi di rocce calcaree e vecchi muretti a secco sotto faggete nella nuvola bassa, una sterrata che curva a sinistra e cartelli sentieristici in primo piano",
-  "The pastures at Casera Caseratte on the Passeggiata delle Malghe": "I pascoli di Casera Caseratte sulla Passeggiata delle Malghe",
-  "Piancavallo in summer": "Piancavallo d'estate",
-  "Piancavallo d'estate": "Piancavallo d'estate"
+  "The pastures at Casera Caseratte on the Passeggiata delle Malghe": "I pascoli di Casera Caseratte sulla Passeggiata delle Malghe"
 });

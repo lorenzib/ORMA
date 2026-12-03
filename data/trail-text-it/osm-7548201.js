@@ -18,7 +18,5 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From the casone, follow path 69 across the slope and over the Rin de Veleza to the Masaré beech wood, at about 6.6 km.": "Dal casone, segui il sentiero 69 a mezza costa e oltre il Rin de Veleza fino alla faggeta del Masaré, a circa 6,6 km.",
   "Go down from Masaré to the fork and walk back the same way past Velèza to the car park.": "Scendi dal Masaré fino al bivio e torna per la stessa strada oltre Velèza fino al parcheggio.",
   "A First World War machine-gun bunker, a concrete embrasure set into a grey limestone outcrop, among larch and spruce on a grassy slope under a blue sky": "Un bunker per mitragliatrice della Prima guerra mondiale, una feritoia in cemento ricavata in uno sperone di calcare grigio, tra larici e abeti rossi su un pendio erboso sotto il cielo azzurro",
-  "The Col de la Mitralia First World War bunker above Val Campiviei": "Il bunker della Prima guerra mondiale del Col de la Mitralia sopra la Val Campiviei",
-  "ORMA illustration of Anello di Ciampeviei: its climb drawn as contour bands and its route shape, not a photograph": "Illustrazione ORMA dell'Anello di Ciampeviei: la salita disegnata come fasce di curve di livello e la forma del percorso, non una fotografia",
-  "ORMA illustration of this walk, drawn from its route and climb, not a photograph": "Illustrazione ORMA di questa passeggiata, disegnata dal suo percorso e dalla salita, non una fotografia"
+  "The Col de la Mitralia First World War bunker above Val Campiviei": "Il bunker della Prima guerra mondiale del Col de la Mitralia sopra la Val Campiviei"
 });
