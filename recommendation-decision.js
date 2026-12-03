@@ -324,7 +324,9 @@
   // seasonal limits (a caution) or a lead (a chip). "Dogs allowed" says
   // nothing on a site where every walk takes dogs, and an unknown rule is not
   // said at all (owner, 19 Nov).
-  const SILENT_FITS = Object.freeze(['trail.dog-access.allowed']);
+  // "No drops" is not said either (owner, 3 Dec): the absence of a hazard is
+  // not a reason, and it read as nonsense on the card.
+  const SILENT_FITS = Object.freeze(['trail.dog-access.allowed', 'trail.exposure.none-known']);
   const SILENT_UNKNOWNS = Object.freeze(['trail.dog-access.unknown']);
 
   function steepnessFact(vars){

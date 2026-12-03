@@ -38,9 +38,21 @@
       : tx('Recently');
   }
 
+  // The rating is drawn in ORMA paws (owner, 3 Dec), not stars.
+  const PAW = '<svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 11.3c-2.7 0-5.4 2.5-5.4 5.1 0 1.8 1.4 2.9 3 2.9 1 0 1.6-.5 2.4-.5s1.4.5 2.4.5c1.6 0 3-1.1 3-2.9 0-2.6-2.7-5.1-5.4-5.1z"/><ellipse cx="5.6" cy="10" rx="1.7" ry="2.2" transform="rotate(-22 5.6 10)"/><ellipse cx="9.5" cy="6" rx="1.8" ry="2.5" transform="rotate(-6 9.5 6)"/><ellipse cx="14.5" cy="6" rx="1.8" ry="2.5" transform="rotate(6 14.5 6)"/><ellipse cx="18.4" cy="10" rx="1.7" ry="2.2" transform="rotate(22 18.4 10)"/></svg>';
+  const WORDS = ['Tap to rate', 'Would not go again', 'Hard going', 'Fine', 'Good walk', 'Loved it'];
   function stars(number){
     const n = Math.max(0, Math.min(5, Math.round(Number(number) || 0)));
-    return `<span class="review-stars" aria-label="${tx('{n} out of 5 stars', { n })}">${'★'.repeat(n)}<span style="opacity:.25">${'★'.repeat(5 - n)}</span></span>`;
+    return `<span class="review-stars" aria-label="${tx('{n} out of 5', { n })}">${PAW.repeat(n)}<span style="opacity:.25">${PAW.repeat(5 - n)}</span></span>`;
+  }
+
+  function paintPicker(shown){
+    Array.from(picker.children).forEach((candidate, index) => {
+      candidate.classList.toggle('on', index < shown);
+      candidate.setAttribute('aria-pressed', index < rating ? 'true' : 'false');
+    });
+    const word = document.getElementById('ratingWord');
+    if(word) word.textContent = tx(WORDS[shown]);
   }
 
   function publicReviews(items){
@@ -118,10 +130,7 @@
     write.hidden = false;
     rating = 0;
     body.value = '';
-    Array.from(picker.children).forEach(button => {
-      button.classList.remove('on');
-      button.setAttribute('aria-pressed', 'false');
-    });
+    paintPicker(0);
     sync();
     write.focus();
   }
@@ -138,12 +147,30 @@
     const button = event.target.closest('button');
     if(!button) return;
     rating = Array.from(picker.children).indexOf(button) + 1;
-    Array.from(picker.children).forEach((candidate, index) => {
-      candidate.classList.toggle('on', index < rating);
-      candidate.setAttribute('aria-pressed', index < rating ? 'true' : 'false');
-    });
+    paintPicker(rating);
     sync();
   });
+  picker.addEventListener('mouseover', event => {
+    const button = event.target.closest('button');
+    if(button) paintPicker(Array.from(picker.children).indexOf(button) + 1);
+  });
+  picker.addEventListener('mouseleave', () => paintPicker(rating));
+  Array.from(picker.children).forEach((button, index) => {
+    button.innerHTML = PAW;
+    button.setAttribute('aria-label', tx('{n} out of 5', { n:index + 1 }));
+  });
+  const summaryPaws = document.querySelector('#reviewSummary .review-stars');
+  if(summaryPaws) summaryPaws.innerHTML = PAW;
+  paintPicker(0);
+  // A rating tapped on the trail page arrives here already chosen.
+  const preset = Number(new URLSearchParams(root.location.search).get('rating'));
+  if(preset >= 1 && preset <= 5){
+    openComposer();
+    rating = Math.round(preset);
+    paintPicker(rating);
+    sync();
+    body.focus();
+  }
   body.addEventListener('input', sync);
   submit.addEventListener('click', async () => {
     if(!(signedIn() && root.DoloPawsCommunity && root.DoloPawsCommunity.setReview)){

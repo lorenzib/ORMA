@@ -28,16 +28,50 @@
   // points link. What shows is short: the reasons that lower the score, one
   // line each, then what fits as a row of chips. The long "not checked yet"
   // list is gone; the unknowns an owner acts on (dog rules) are reasons.
+  function dogIcon(){
+    const icons = typeof window !== 'undefined' ? window.ORMAIcons : null;
+    return icons && typeof icons.print === 'function' ? icons.print('dog') : '';
+  }
+
   function breakdown(view, tr){
+    // Which ORMA icon a reason line gets, from its own words, with the mark
+    // for its weight: amber for a caution, red for what stops the walk.
+    const REASON_ICONS = [
+      ['lead', /\b(lead|road|street|traffic|vehicle|car park|cars|strada|strade|traffico|guinzaglio|veicoli)\b/i],
+      ['drops', /\b(drop|drops|ledge|exposed|exposure|edge|cliff|strapiomb|esposto|esposta|salto|dirup)/i],
+      ['livestock', /\b(cow|cows|cattle|livestock|sheep|goats|pasture|mucche|bestiame|pascol|pecore)/i],
+      ['water', /\b(water|fountain|stream|acqua|fontan|torrente)/i],
+      ['heat', /\b(heat|hot|sun-exposed|caldo|calore)/i],
+      ['snow', /\b(snow|ice|icy|cold|neve|ghiaccio|freddo)/i],
+      ['altitude', /\b(altitude|high ground|quota)/i],
+      ['dog-rules', /\b(rule|rules|ban|banned|muzzle|not allowed|divieto|museruola|regolament)/i],
+      ['steepness', /\b(steep|climb|descent|gradient|ripid|salita|discesa|pendenz)/i],
+      ['rough-ground', /\b(root|roots|rock|rocky|scree|stones|gravel|ground|underfoot|path|steps|radici|rocci|sassi|ghiaia|terreno|sentiero|gradini)/i],
+    ];
+    function reasonIcon(text, tone){
+      const icons = typeof window !== 'undefined' ? window.ORMAIcons : null;
+      if(!icons || typeof icons.print !== 'function') return '';
+      const hit = REASON_ICONS.find(entry => entry[1].test(text));
+      const mark = tone === 'stop' ? 'stop' : (tone === 'cost' ? 'care' : null);
+      return icons.print(hit ? hit[0] : 'paws', mark ? { mark } : {});
+    }
     const reasons = view.shortReasons || [];
     const chips = view.fitChips || [];
     if(!view.breakdown.length && !reasons.length) return '';
     const title = view.score === null
       ? tr('recommendation.breakdown.titleNoScore', 'Why this score for {name}', { name:view.breakdownFor })
       : tr('recommendation.breakdown.title', 'Why {score}% for {name}', { score:view.score, name:view.breakdownFor });
-    const reasonList = reasons.length
-      ? `<ul class="recommendation-reasons">${reasons.map(reason =>
-          `<li class="is-${esc(reason.tone)}">${esc(reason.text)}</li>`).join('')}</ul>`
+    // One line per thing to know (3 Dec trail page): a reason that names two
+    // things ("roots and a steady climb; village streets") is two lines, each
+    // with the ORMA icon for its topic.
+    const lines = reasons.flatMap(reason => String(reason.text || '').split(/;\s+/)
+      .map(text => text.trim()).filter(Boolean)
+      .map(text => ({ text:text.charAt(0).toUpperCase() + text.slice(1), tone:reason.tone })));
+    const reasonList = lines.length
+      ? `<ul class="recommendation-reasons">${lines.map(reason => {
+          const icon = reasonIcon(reason.text, reason.tone);
+          return `<li class="is-${esc(reason.tone)}${icon ? ' has-icon' : ''}">${icon}<span>${esc(reason.text)}</span></li>`;
+        }).join('')}</ul>`
       : '';
     const fits = chips.length
       ? `<div class="recommendation-fits"><strong>${esc(tr('recommendation.fits.title', 'Fits {name}', { name:view.breakdownFor }))}</strong>` +
@@ -201,8 +235,8 @@
     root.innerHTML =
       '<div class="recommendation-head">' +
         '<div>' +
-          `<div class="recommendation-kicker">${esc(view.contextLabel)}</div>` +
-          `<h2>${esc(view.conclusion)} ${score} ${chip}</h2>` +
+          `<div class="recommendation-for">${dogIcon()}<div class="recommendation-kicker">${esc(view.contextLabel)}</div></div>` +
+          `<h2><span class="recommendation-verdict">${esc(view.conclusion)}</span> ${score} ${chip}</h2>` +
           routeNote +
           gapCta +
         '</div>' +

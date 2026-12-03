@@ -14640,6 +14640,8 @@
       ]
     },
     'osm-12182936': {
+      // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the line is in disconnected pieces, and the register loop runs 360 m along the SS508 with no pavement.' },
       // Correction, 23 October 2026; verified seal withdrawn 24 October 2026 because no authority publishes this walk's climb
       // and walking time (owner's rule: hold until an official figure is found). The research below still stands.
       // Hand audit 23 October 2026: line rebuilt on OSM ways along the province trail register's line for route 24 'Schörgaurunde'
@@ -37114,9 +37116,14 @@
       ]
     },
     'osm-15321049': {
-      // Correction, 24 October 2026 (not a verification: Séez has an arrêté on domestic animals, 2019-229, whose text is not online).
-      // Line rebuilt on OSM ways along the Office de tourisme de Sainte-Foy Tarentaise's GPX (4.6 km, 2h, 173 m), with the stem from Séez
-      // walked back as the route sheet says; the old 5.9 km line had 1.2 km of other path. Place corrected to Séez.
+      // Hand audit 3 December 2026 (supersedes the correction of 24 October 2026). Office de tourisme de Sainte-Foy Tarentaise,
+      // 'Sentier des Écureuils' (Cirkwi 137601): 4.6 km, 2h, 173 m, Facile; its GPX (4.63 km) runs from Séez out over the
+      // Pont des Chèvres and round the left-bank loop, and its directions return the same way, which its figures leave out.
+      // ORMA walks that stretch back to Séez (owner, 3 Dec 2026): a lollipop of 6.1 km, climb measured (EU-DEM 25 m, 225 m);
+      // DIN 33466 gives 2 h 07, so the board's 2 h stands. Line on 21 OSM ways (rebuilt 24 Oct), 99.8% of the GPX within 25 m.
+      // Commune: Séez only; its arrêté 2019-229 on domestic animals is listed but not published, so a lead line (owner,
+      // 3 Dec 2026). No national park (core or partner area), Natura 2000 site, biotope order or reserve on the line (IGN
+      // PatriNat, EEA). Photo from the Pont des Chèvres, 11 m from the line.
       "area": "Séez",
       "path": [
         [
@@ -37987,8 +37994,48 @@
       "lat": 45.62272,
       "lng": 6.79976,
       "distance": 6.1,
-      "elevation": 173,
+      "elevation": 225,
       "hours": "2",
+      "routeShape": "lollipop",
+      "routeShapeNote": "A loop on the left bank of the Isère reached by a stem from Séez: down the Chemin des Épinois to the Pont des Chèvres, along the anglers’ path by the river to the Pont de Longefoy, up past the Repaire des Écureuils to the Plan de la Tine forest track and back down to the Pont des Chèvres, then the same way back up to the village, as the tourist office says. Its 4.6 km, 173 m and 2 h leave out that walk back; ORMA walks the stem both ways: 6.1 km and 225 m of climb measured by ORMA (EU-DEM), about 2 h (DIN 33466 gives 2 h 07).",
+      "routeNumberGuidance": {
+        "mode": "landmarks",
+        "start": "Start at the Séez tourist information office (Bureau Information Services) or the Parking des Pénitents on the Val d’Isère road, in the centre of the village; the tourist office’s start.",
+        "sequence": "From the office, walk up the main street and take the first street on the right, the Chemin des Épinois; from the Parking des Pénitents, join the Chemin des Épinois just below the car park. At the junction go down to the right for about 500 m to the Pont des Chèvres. Cross to the left bank of the Isère and follow the forest track gently uphill for about 250 m, then go down to the riverbank path used by anglers (it floods: if the river is high, stay on the forest track as far as the youth hostel). At the Pont de Longefoy turn right along the road to the youth hostel; in front of the Repaire des Écureuils take the path up to the Plan de la Tine forest track. Follow it uphill for about 500 m, cross a scree area carefully, and go down to the right to the Pont des Chèvres. Return to Séez the same way you came.",
+        "switches": "First right off the main street (Chemin des Épinois); right at the junction down to the Pont des Chèvres; across the bridge, forest track uphill 250 m; down to the riverbank path (forest track instead if the Isère is high); right at the Pont de Longefoy towards the youth hostel; path up by the Repaire des Écureuils to the Plan de la Tine track; uphill 500 m, across the scree; right down to the Pont des Chèvres; back the same way to Séez.",
+        "sources": [
+          {
+            "tag": "tourist office",
+            "label": "Office de tourisme de Sainte-Foy Tarentaise, Sentier des Écureuils (Cirkwi, Topo/pas à pas)",
+            "url": "https://www.cirkwi.com/fr/circuit/137601-sentier-des-ecureuils",
+            "authority": "Office de tourisme de Sainte-Foy Tarentaise",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      "curated": true,
+      "tier": "route-audited",
+      "reviewedAt": "2026-12-03",
+      "reviewedBy": "ORMA route audit",
+      "routeAudit": {
+        "photo": "The Isère from the Pont des Chèvres, on the walk, 13 June 2026 (Florian Pépellin on Wikimedia Commons, CC BY-SA 4.0), 11 m from the line at km 1.2.",
+        "route": "Official route of 4.6 km from Séez (Office de tourisme de Sainte-Foy Tarentaise, Cirkwi 137601); its GPX (4.63 km) draws the way out to the Pont des Chèvres and the left-bank loop, and the route sheet returns the same way. The stored line is drawn on 21 OSM ways along it: 99.8% of the GPX within 25 m of the line and 99.6% of the line within 25 m of the GPX; with the 1.37 km stem walked back to Séez the walk is 6.07 km (owner, 3 December 2026).",
+        "routeNumbers": "No path number: from Séez down the Chemin des Épinois to the Pont des Chèvres, the anglers’ path along the Isère to the Pont de Longefoy, up by the Repaire des Écureuils to the Plan de la Tine track, across the scree and down to the Pont des Chèvres, then back the same way, as the tourist office describes.",
+        "mapPoints": "Start at the Séez tourist information office, the official start (13 m from the line); drinking water in Séez at the start and in the first 300 m (OSM nodes 8663037382, 12246616271, 12334944119, 12334962191, 12542037620, 12790301813, 13348159333, 13121554570, 12249116717); none on the loop.",
+        "elevation": "Official 4.6 km, 173 m up and down, 2 h, Facile, 827–1,014 m (Office de tourisme de Sainte-Foy Tarentaise, Cirkwi 137601), without the walk back up the stem. With it: 6.1 km and 225 m up measured by ORMA (EU-DEM 25 m), 2 h 07 by DIN 33466, so the board’s 2 h stands."
+      },
+      "graduation": { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      "verified": {
+        "categories": ["water", "heat", "exposure", "livestock", "surfaceHazards", "access"],
+        "sources": [
+          "Office de tourisme de Sainte-Foy Tarentaise, 'Sentier des Écureuils' (Cirkwi 137601, updated 14/11/2026): 'Dist. 4.6 km', 'Déniv. pos. 173 m', 'Durée 2h', 'Facile'; 'Départ: Bureau Information Services de Séez ou parking des Pénitents'; 'zone inondable : en cas de crue, rester sur la piste forestière'; 'attention aux serpents'; 'Pour le retour, emprunter le même chemin qu'à l'aller'; 'Animaux: Oui'; open all year, snowshoes in winter; its GPX within 25 m of the line for 99.8%",
+          "Commune de Séez, arrêté 2019-229 of 13 November 2019 'concernant les animaux domestiques', listed among the commune's permanent orders (seez.fr/vie-municipale/arretes); its text is not published, so ORMA asks for a lead (owner, 3 December 2026)",
+          "Arrêté of 16 March 1955 (national baseline): dogs must not stray; in woods and fields a lead off the paths from 15 April to 30 June",
+          "IGN Géoplateforme PatriNat layers: outside the Vanoise national park (core and partner area); no Natura 2000 site (nearest, SIC FR8201777, over 1 km away), biotope order, national, regional or hunting reserve on the line (EEA check of 9 Nov 2026: none). ZNIEFF 'Forêts de Malgovert et de Ronaz' is an inventory, not a rule",
+          "OpenStreetMap relation 15321049 and the 21 ways of the line: roads (Chemin des Épinois, D84b), the shared cycle path (bicycle and foot designated, falling-rock warning), woodland and water"
+        ],
+        "date": "2026-12-03"
+      },
       "elevationProfile": [
         {
           "km": 0,
@@ -38130,21 +38177,35 @@
         "lng": 6.799844,
         "label": "Séez tourist information office, or the Parking des Pénitents (official start)"
       },
-      "terrainType": "Forest tracks and paths along the Isère, with about 450 m of village streets and service roads",
-      "shadeCoverage": 80,
-      "heatRisk": "low",
-      "surfaceHazards": [
-        "A scree area to cross carefully (official; watch for snakes)",
-        "Flood-prone riverbank: if the Isère is high, stay on the forest track (official)",
-        "About 450 m of village streets and service roads with cars"
-      ],
       "routeNumberSource": {
         "provider": "Office de tourisme de Sainte-Foy Tarentaise",
         "name": "Sentier des Écureuils",
         "url": "https://www.cirkwi.com/fr/circuit/137601-sentier-des-ecureuils"
       },
-      "desc": "The Squirrels' Path, a shady walk from Séez along the Isère: out to the Pont des Chèvres, a loop on the left bank by the Pont de Longefoy, the Repaire des Écureuils and the Plan de la Tine, and back the same way to the village. The tourist office gives 4.6 km, 2 hours and 173 m of climb for the route it draws; walked back to the start as it describes, it is about 6.1 km. This walk is not yet verified by ORMA.\n\nThe tourist office accepts dogs. Séez has a municipal arrêté on domestic animals whose text is not published online, so ask the tourist office about lead rules in the village.",
-      "tips": "Most of the walk is in forest, so it stays cool. Cross the scree area carefully and watch for snakes, and if the Isère is high, keep to the forest track as the tourist office advises. Fountains are in Séez at the start; there is none on the loop. Ask the tourist office about the village's rules for dogs."
+      "shadeCoverage": 67,
+      "heatRisk": "low",
+      "exposure": false,
+      "surfaceHazards": [
+        "A scree area to cross carefully on the Plan de la Tine track; watch for snakes (official)",
+        "The anglers’ path by the Isère floods: if the river is high, stay on the forest track to the youth hostel (official). Keep your dog out of the fast, cold water",
+        "About 290 m each way on the Chemin des Épinois, a village street without a pavement, and a crossing of the Longefoy road (D84b) at the Pont de Longefoy",
+        "About 380 m on an asphalt cycle path by the Isère, shared with bikes, with a falling-rock warning"
+      ],
+      "terrainType": "Forest tracks and paths along the Isère, with village streets in Séez and a short asphalt cycle path",
+      "shadeDescription": "About two thirds in forest: the Malgovert fir and spruce forest and the trees along the river keep the loop cool; the village streets and the meadows by the Pont des Chèvres are open.",
+      "terrainDescription": "An easy low walk at 840–1,020 m from the village of Séez down to the Isère, over the Pont des Chèvres and round the left bank through the Malgovert forest, past the Repaire des Écureuils tree-top park, and back the same way.",
+      "waterDescription": "Fountains in Séez at the start and in the first 300 m; there is none on the loop, so carry water for your dog. The Isère is fast and cold: not a place for your dog to drink or swim.",
+      "dogNotes": "Keep your dog on a lead: Séez has a municipal order on animals (2019-229).",
+      "tips": "Start at the Séez tourist office or the Parking des Pénitents. The tourist office gives 4.6 km, 173 m and 2 hours; walked back up to the village as it says, it is 6.1 km and about 225 m of climb, still about 2 hours. Keep your dog on a lead, cross the scree carefully, and if the Isère is high keep to the forest track. Fill up at the fountains in Séez; there is no water on the loop. In winter it can be done on snowshoes.",
+      "desc": "The Squirrels’ Path, a shady walk from Séez down to the Isère and round its left bank: over the Pont des Chèvres, along the river to the Pont de Longefoy, past the Repaire des Écureuils and the Plan de la Tine, and back the same way to the village. The tourist office gives 4.6 km, 173 m of climb and 2 hours for the route it draws; with the walk back up to Séez it is 6.1 km and about 225 m by ORMA’s measure, still about 2 hours.",
+      "sourceLinks": [
+        { "label": "Office de tourisme de Sainte-Foy Tarentaise, Sentier des Écureuils (Cirkwi)", "url": "https://www.cirkwi.com/fr/circuit/137601-sentier-des-ecureuils" },
+        { "label": "Official GPX (Cirkwi export)", "url": "https://www.cirkwi.com/fr/exporter-gpx/137601_0?mb_use_temp=1" },
+        { "label": "Commune de Séez, arrêtés permanents (2019-229, animaux domestiques)", "url": "https://seez.fr/vie-municipale/arretes/" },
+        { "label": "Arrêté du 16 mars 1955 (national baseline)", "url": "https://aida.ineris.fr/reglementation/arrete-160355-divagation-chiens" },
+        { "label": "IGN Géoplateforme, PatriNat protected-area layers (WFS)", "url": "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { "label": "OpenStreetMap relation 15321049", "url": "https://www.openstreetmap.org/relation/15321049" }
+      ]
     },
     'osm-15321786': {
       // Correction, 24 October 2026 (not a verification: Séez has an arrêté on domestic animals, 2019-229, whose text is not online).
@@ -41252,6 +41313,398 @@
         {
           "label": "OpenStreetMap relation 10116380",
           "url": "https://www.openstreetmap.org/relation/10116380"
+        }
+      ]
+    },
+    'osm-10116283': {
+      // Hand audit 2 December 2026, sealed under the owner's rule of 3 December 2026 (an OSM relation of a waymarked route kept by
+      // an official body is enough as the line when no official GPX is published). The Département de la Haute-Savoie's history
+      // trail 'Le maquis des Glières' at the centre of the plateau (Sites des Glières leaflet: free access, 60 min, booklets at the
+      // Mémoire du Maquis); it publishes no line, km or climb. The line is OSM relation 10116283 (yellow waymarks; edited by CD74
+      // staff in 2020 and by its signage contractor in March 2026, with the history panels mapped along it), rebuilt on OSM ways and
+      // closed by the 110 m of footway and steps from the Mémoire du Maquis to the monument that the relation lacked, so it is a
+      // loop again (see data/verified-trail-overrides.json). Km and climb measured (EU-DEM 25 m); the time is the Département's.
+      // Dogs on a lead: the plateau brochure and the Natura 2000 charter (FR8201704), as on the nature trail osm-10116380.
+      "area": "Plateau des Glières (Fillière / Glières-Val-de-Borne)",
+      "path": [
+        [45.9661854, 6.3313277],
+        [45.9661679, 6.331398],
+        [45.9661672, 6.3314121],
+        [45.9661682, 6.3314297],
+        [45.9661725, 6.3314515],
+        [45.9661778, 6.3314668],
+        [45.9662242, 6.3315812],
+        [45.9662382, 6.3316119],
+        [45.9662476, 6.3316387],
+        [45.9662552, 6.3316684],
+        [45.9662596, 6.3316929],
+        [45.9662626, 6.3317193],
+        [45.9662638, 6.3317467],
+        [45.9662633, 6.3317724],
+        [45.9662563, 6.3318655],
+        [45.9662557, 6.3318926],
+        [45.9662571, 6.3319239],
+        [45.9662601, 6.331951],
+        [45.9662647, 6.3319776],
+        [45.9662712, 6.3320047],
+        [45.966281, 6.332035],
+        [45.9662906, 6.3320586],
+        [45.9663014, 6.3320806],
+        [45.9663124, 6.3320994],
+        [45.9663258, 6.3321188],
+        [45.9663402, 6.3321362],
+        [45.9663553, 6.3321516],
+        [45.9663741, 6.3321672],
+        [45.9663934, 6.3321797],
+        [45.9664127, 6.3321892],
+        [45.9664515, 6.3322086],
+        [45.9664671, 6.3322242],
+        [45.9664747, 6.3322355],
+        [45.966483, 6.3322522],
+        [45.9664899, 6.3322741],
+        [45.9664934, 6.3322978],
+        [45.9664936, 6.3323194],
+        [45.9664902, 6.3323443],
+        [45.9664837, 6.3323663],
+        [45.9664745, 6.3323851],
+        [45.9664633, 6.3324004],
+        [45.966451, 6.3324118],
+        [45.9664372, 6.33242],
+        [45.9664028, 6.3324326],
+        [45.9663674, 6.332443],
+        [45.9662934, 6.332462],
+        [45.9662429, 6.3324706],
+        [45.9661943, 6.3324752],
+        [45.9661458, 6.3324763],
+        [45.9661025, 6.3324742],
+        [45.9656454, 6.3324269],
+        [45.9656014, 6.3324237],
+        [45.9655702, 6.3324248],
+        [45.9655305, 6.3324303],
+        [45.9655005, 6.3324375],
+        [45.9654735, 6.3324464],
+        [45.965401, 6.3324763],
+        [45.9653295, 6.3325128],
+        [45.965282, 6.3325479],
+        [45.9652363, 6.3325895],
+        [45.9652126, 6.3326206],
+        [45.9651779, 6.3326823],
+        [45.9651522, 6.3327495],
+        [45.9651304, 6.3328165],
+        [45.9651166, 6.3328876],
+        [45.9650944, 6.3330397],
+        [45.9650706, 6.3332164],
+        [45.965055, 6.3333722],
+        [45.965045, 6.3334585],
+        [45.9650534, 6.333513],
+        [45.9650648, 6.3335674],
+        [45.9651188, 6.3337774],
+        [45.9651261, 6.3338562],
+        [45.9650036, 6.3337866],
+        [45.9648492, 6.333628],
+        [45.9646884, 6.3334636],
+        [45.9645925, 6.3333649],
+        [45.964443, 6.3331178],
+        [45.9643521, 6.3330289],
+        [45.9642641, 6.3329321],
+        [45.964205, 6.332843],
+        [45.9641499, 6.3327633],
+        [45.9641681, 6.3328281],
+        [45.964176, 6.3328944],
+        [45.9641721, 6.3329554],
+        [45.9641644, 6.3330199],
+        [45.9641478, 6.3330833],
+        [45.963916, 6.3336339],
+        [45.9638775, 6.3338097],
+        [45.9638707, 6.3340442],
+        [45.9638685, 6.3343178],
+        [45.9638798, 6.3345132],
+        [45.9639007, 6.3346425],
+        [45.9639991, 6.334652],
+        [45.9641565, 6.3347405],
+        [45.9643017, 6.3348785],
+        [45.9644394, 6.3350201],
+        [45.9645255, 6.3351192],
+        [45.9646707, 6.3353032],
+        [45.9648257, 6.3355545],
+        [45.9649487, 6.3357279],
+        [45.9651037, 6.3359615],
+        [45.9652808, 6.3361916],
+        [45.9653989, 6.3363685],
+        [45.9655145, 6.3365596],
+        [45.9656449, 6.3367861],
+        [45.9658652, 6.3370809],
+        [45.9659548, 6.3372392],
+        [45.9661393, 6.3374834],
+        [45.9662722, 6.3376532],
+        [45.9663804, 6.3378019],
+        [45.9665133, 6.3379576],
+        [45.9666584, 6.33817],
+        [45.9667839, 6.338354],
+        [45.9669192, 6.3385982],
+        [45.967084, 6.3388813],
+        [45.9672094, 6.3391645],
+        [45.9672588, 6.3392737],
+        [45.9672851, 6.3393196],
+        [45.9673012, 6.3393425],
+        [45.9673168, 6.339358],
+        [45.9673342, 6.3393747],
+        [45.967357, 6.3393952],
+        [45.9673757, 6.3394106],
+        [45.9673934, 6.33942],
+        [45.9674225, 6.3394287],
+        [45.9676087, 6.3394784],
+        [45.9676267, 6.3394848],
+        [45.967646, 6.3394941],
+        [45.9676669, 6.3395072],
+        [45.9676891, 6.339525],
+        [45.9677057, 6.3395413],
+        [45.9677975, 6.3396391],
+        [45.9678201, 6.3396678],
+        [45.9678397, 6.3396971],
+        [45.9678559, 6.3397252],
+        [45.9678707, 6.3397549],
+        [45.967886, 6.3397909],
+        [45.967898, 6.3398247],
+        [45.9679081, 6.3398591],
+        [45.9679165, 6.3398945],
+        [45.9679227, 6.3399277],
+        [45.9679599, 6.3401414],
+        [45.9679668, 6.3401691],
+        [45.9679748, 6.3401955],
+        [45.9679851, 6.340224],
+        [45.9679955, 6.3402484],
+        [45.9682267, 6.3406999],
+        [45.9682683, 6.3406606],
+        [45.9683378, 6.3405939],
+        [45.9683653, 6.3405584],
+        [45.9684111, 6.3405215],
+        [45.9686027, 6.34034],
+        [45.9686713, 6.3402671],
+        [45.9688193, 6.340124],
+        [45.9688852, 6.3400566],
+        [45.9689909, 6.3399501],
+        [45.9690196, 6.3399265],
+        [45.9691346, 6.3398111],
+        [45.9691442, 6.3398133],
+        [45.9691744, 6.3398657],
+        [45.9692944, 6.3401282],
+        [45.9693839, 6.3402757],
+        [45.9694811, 6.340459],
+        [45.9696085, 6.3407082],
+        [45.9697354, 6.3409284],
+        [45.9698465, 6.3411287],
+        [45.9700334, 6.3414614],
+        [45.9702007, 6.3417516],
+        [45.9703409, 6.3419746],
+        [45.9704615, 6.3421551],
+        [45.9705339, 6.3422575],
+        [45.9705454, 6.3422694],
+        [45.9705586, 6.3422732],
+        [45.9705698, 6.3422703],
+        [45.9705828, 6.3422582],
+        [45.9705921, 6.3422535],
+        [45.9706039, 6.3422512],
+        [45.9706221, 6.3422531],
+        [45.9706378, 6.3422448],
+        [45.9706479, 6.3422364],
+        [45.9706756, 6.3422079],
+        [45.9707003, 6.3421918],
+        [45.9707194, 6.3421811],
+        [45.9707627, 6.3421617],
+        [45.9707842, 6.3421442],
+        [45.9707953, 6.3421328],
+        [45.9708018, 6.3421214],
+        [45.97082, 6.3420725],
+        [45.9708326, 6.3420577],
+        [45.9708484, 6.3420457],
+        [45.970867, 6.3420346],
+        [45.9710468, 6.3419373],
+        [45.9711275, 6.3418969],
+        [45.9710722, 6.3417113],
+        [45.9710517, 6.3416378],
+        [45.9710308, 6.3415705],
+        [45.9710115, 6.3415133],
+        [45.9709849, 6.3414412],
+        [45.9709591, 6.3413772],
+        [45.9709316, 6.3413146],
+        [45.9709119, 6.3412724],
+        [45.9707548, 6.3409654],
+        [45.9707409, 6.3409358],
+        [45.9707285, 6.3409072],
+        [45.9707157, 6.3408748],
+        [45.9706294, 6.3406086],
+        [45.9706219, 6.3405811],
+        [45.9706163, 6.3405449],
+        [45.970615, 6.3405114],
+        [45.9706184, 6.3404706],
+        [45.9706798, 6.3401312],
+        [45.9706864, 6.340091],
+        [45.9706897, 6.3400555],
+        [45.9706905, 6.3400152],
+        [45.9706887, 6.3399798],
+        [45.9706846, 6.3399451],
+        [45.9706769, 6.3399053],
+        [45.9706229, 6.339692],
+        [45.9706145, 6.3396618],
+        [45.9706047, 6.339629],
+        [45.970553, 6.3394627],
+        [45.9705427, 6.3394265],
+        [45.9705343, 6.3393943],
+        [45.9704691, 6.3390992],
+        [45.9704511, 6.3390179],
+        [45.9704177, 6.338864],
+        [45.9704069, 6.3388161],
+        [45.9703953, 6.3387701],
+        [45.9703824, 6.3387238],
+        [45.970124, 6.3378088],
+        [45.9701055, 6.3377461],
+        [45.970086, 6.3376877],
+        [45.9700663, 6.3376282],
+        [45.9698996, 6.3372035],
+        [45.9698811, 6.3371558],
+        [45.9698666, 6.337112],
+        [45.9698531, 6.3370634],
+        [45.969805, 6.3368524],
+        [45.9697948, 6.3368048],
+        [45.969781, 6.3367506],
+        [45.969765, 6.3366962],
+        [45.9697471, 6.3366434],
+        [45.9697337, 6.3366081],
+        [45.9696824, 6.3364915],
+        [45.9696698, 6.3364613],
+        [45.969659, 6.3364325],
+        [45.9696479, 6.3363996],
+        [45.9695677, 6.3361465],
+        [45.969553, 6.3361054],
+        [45.9695386, 6.336071],
+        [45.9695212, 6.3360346],
+        [45.9695042, 6.3360035],
+        [45.9694852, 6.3359726],
+        [45.9694656, 6.3359444],
+        [45.9692737, 6.3357048],
+        [45.969257, 6.3356826],
+        [45.9692384, 6.3356564],
+        [45.9692215, 6.3356277],
+        [45.9692057, 6.3355949],
+        [45.9691213, 6.3353931],
+        [45.9691005, 6.3353504],
+        [45.9690784, 6.3353106],
+        [45.9690513, 6.3352677],
+        [45.9686422, 6.3347172],
+        [45.9686141, 6.3346836],
+        [45.9685806, 6.3346468],
+        [45.9683346, 6.3343859],
+        [45.9683081, 6.334357],
+        [45.9682797, 6.3343219],
+        [45.9682498, 6.3342792],
+        [45.9681621, 6.3341392],
+        [45.9681342, 6.3340969],
+        [45.9681043, 6.3340541],
+        [45.9680735, 6.3340125],
+        [45.9678363, 6.3337253],
+        [45.9677982, 6.3336797],
+        [45.9677678, 6.333641],
+        [45.9677286, 6.3335875],
+        [45.9676858, 6.3335231],
+        [45.9675618, 6.3333406],
+        [45.9674341, 6.3331351],
+        [45.9674073, 6.3330941],
+        [45.9673773, 6.3330545],
+        [45.9670749, 6.3326841],
+        [45.9667771, 6.3323069],
+        [45.9667576, 6.3322807],
+        [45.96673, 6.3322385],
+        [45.9667186, 6.3322222],
+        [45.966695, 6.332188],
+        [45.9665037, 6.3318651],
+        [45.9662422, 6.3314236],
+        [45.9661854, 6.3313277]
+      ],
+      "lat": 45.9661854,
+      "lng": 6.3313277,
+      "distance": 2.8,
+      "elevation": 63,
+      "descent": 62,
+      "hours": "1",
+      "elevationProfile": [
+        { "km": 0.0, "elev": 1446 },
+        { "km": 0.3, "elev": 1433 },
+        { "km": 0.6, "elev": 1441 },
+        { "km": 0.9, "elev": 1425 },
+        { "km": 1.2, "elev": 1411 },
+        { "km": 1.5, "elev": 1404 },
+        { "km": 1.8, "elev": 1399 },
+        { "km": 2.1, "elev": 1417 },
+        { "km": 2.4, "elev": 1434 },
+        { "km": 2.7, "elev": 1446 },
+        { "km": 2.8, "elev": 1447 }
+      ],
+      "routeShape": "loop",
+      "routeShapeNote": "A loop from the Mémoire du Maquis: down to the Monument national de la Résistance, through the Bois du Monument, out across the plateau to Le Gérat and Le Petit Bois, and back along the farm track past Chez Merlin to the col des Glières.",
+      "waterSources": [],
+      "rifugi": [
+        {
+          "km": 2.2,
+          "lat": 45.969839,
+          "lng": 6.336511,
+          "osmId": "node/5939625013",
+          "name": "Chez Merlin"
+        }
+      ],
+      "startPoint": {
+        "lat": 45.966181,
+        "lng": 6.331385,
+        "label": "Mémoire du Maquis visitor centre and car park, Route des Glières (start of the history trail)"
+      },
+      "terrainType": "Concrete paths and a boardwalk by the monument, meadow and forest paths, and a gravel farm track",
+      "shadeCoverage": 15,
+      "heatRisk": "moderate",
+      "exposure": false,
+      "surfaceHazards": [
+        "About 0.9 km on a gravel farm track open to farm vehicles, km 1.8 to 2.7",
+        "The last 90 m on the Route des Glières (D55) back to the Mémoire du Maquis, with no pavement",
+        "A short flight of concrete steps below the Mémoire du Maquis, km 0.1",
+        "A farm gate at km 1.3"
+      ],
+      "routeNumberSource": {
+        "provider": "Département de la Haute-Savoie (Sites des Glières)",
+        "name": "Sentier historique 'Le maquis des Glières' (yellow waymarks)",
+        "url": "https://hautesavoie.fr/wp-content/uploads/2024/05/Depliant-Glieres-Morette-A5-Francais-2024.pdf"
+      },
+      "desc": "The Département's history trail at the centre of the Plateau des Glières, where 465 maquisards gathered in the winter of 1944 to receive Allied parachute drops. From the Mémoire du Maquis it passes the Monument national de la Résistance, then crosses the meadows and woods of the plateau past panels on the maquis, its infirmary at Le Gérat and its command post, and comes back along the farm track to the col des Glières. The Département gives about an hour; ORMA measures 2.8 km and about 60 m of climb, at about 1,400 m.\n\nDogs must be kept on a lead: the plateau's brochure asks it because herds and working dogs graze the alpages in summer, and the plateau is a Natura 2000 site whose charter asks the same.",
+      "tips": "Keep your dog on a lead throughout: cattle and their working dogs graze the plateau in summer, so give any herd a wide berth. There is no drinking water on the loop, so bring some; Chez Merlin is on the way back, and the Mémoire du Maquis at the start lends booklets for the trail. The last 0.9 km is a gravel farm track where vehicles may pass, and the final 90 m follow the Route des Glières. The walk is mostly open, so avoid the midday sun in summer. In winter the plateau is a nordic ski area.",
+      "curated": true,
+      "tier": "route-audited",
+      "reviewedAt": "2026-12-02",
+      "reviewedBy": "ORMA route audit",
+      "routeAudit": {
+        "photo": "Commons, Guilhem Vellut, CC BY 2.0 (cropped): the concrete path from the Mémoire du Maquis down to the Monument national de la Résistance, the walk's first 300 m, in May; taken 2 m from the line (replaces a plateau view 1.7 km away).",
+        "route": "Line rebuilt on the ways of OSM relation 10116283 (the waymarked history trail, kept by the Département's staff and its signage contractor; owner's rule of 3 December 2026), closed by the 110 m footway and steps from the Mémoire du Maquis to the monument: a 2.79 km loop. The Département publishes no line or km.",
+        "routeNumbers": "Start at the Mémoire du Maquis on the Route des Glières and follow the yellow waymarks down the concrete path to the Monument national de la Résistance, on through the Bois du Monument and out across the plateau to Le Gérat (the maquis infirmary) and Le Petit Bois, then back along the gravel farm track past the command-post panels and Chez Merlin to the col des Glières and the Mémoire du Maquis. No path number.",
+        "mapPoints": "Start at the Mémoire du Maquis visitor centre and car park (the Département's start); no drinking water on the loop; Chez Merlin at km 2.2.",
+        "elevation": "Official time about 60 min (Département de la Haute-Savoie). No official distance or climb: measured by ORMA from the map, 2.79 km, about 60 m up and down between 1,398 and 1,448 m, 52 min by DIN 33466 (25 m EU-DEM heights)."
+      },
+      "graduation": { "status": "verified", "required": ["photo", "route", "routeNumbers", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"], "completed": ["photo", "route", "routeNumbers", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"], "blockers": {} },
+      "verified": {
+        "categories": ["water", "heat", "exposure", "livestock", "surfaceHazards", "access"],
+        "sources": [
+          "Département de la Haute-Savoie, 'Sites des Glières' leaflet (2024): 'Sentier historique Le maquis des Glières ... Au centre du plateau des Glières ... Accès libre / Durée : 60 min'; booklets at the Mémoire du Maquis",
+          "OpenStreetMap relation 10116283 'Itinéraire de découverte historique' (yellow bar waymarks; edited by CD74 in 2020 and by the signage contractor in March 2026): the line, the guideposts and 13 history panels along it",
+          "Plateau des Glières summer brochure: 'Tenez votre chien en laisse, il peut effrayer les troupeaux et troubler les chiens de travail'",
+          "Natura 2000 FR8201704 'Les Frettes – Massif des Glières' and FR8212009 (INPN/IGN): the whole line; site charter 'Garder les chiens en laisse sauf en période de chasse'. No national park, nature reserve, biotope order or forest reserve on the line (the Montagne des Frêtes biological reserve is 0.8 km away)",
+          "Measured by ORMA: EU-DEM 25 m heights (opentopodata), DIN 33466 walking time"
+        ],
+        "date": "2026-12-02"
+      },
+      "sourceLinks": [
+        {
+          "label": "Département de la Haute-Savoie, Sites des Glières leaflet 2024 (Sentier historique Le maquis des Glières)",
+          "url": "https://hautesavoie.fr/wp-content/uploads/2024/05/Depliant-Glieres-Morette-A5-Francais-2024.pdf"
+        },
+        {
+          "label": "OpenStreetMap relation 10116283",
+          "url": "https://www.openstreetmap.org/relation/10116283"
         }
       ]
     },
@@ -66720,6 +67173,31 @@
       // Withdrawn 5 November 2026 on the owner’s decision (Dolomites launch focus).
       ormaVerified: false,
       withdrawal: { reason: 'no-official-figures', at: '2026-11-05', note: 'No authority publishes a distance, climb or time for this viewpoint walk; the usual approach rides the Col de Varda chairlift, and the path beyond is rated EEA (equipped).' }
+    },
+    'osm-7548489': {
+      // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
+      ormaVerified: false,
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the route was rejected and there is no photograph of the walk; a photo is the only thing missing.' }
+    },
+    'osm-13337921': {
+      // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
+      ormaVerified: false,
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the official loop (Vallée d\u2019Aulps tourist office: 12.0 km, 744 m, 6 h 30 from the Graydon car park) matches the record, but there is no photograph of the walk; a photo is the only thing missing.' }
+    },
+    'osm-14058632': {
+      // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
+      ormaVerified: false,
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the line does not close into a loop, does not match the official distance, and no official page describes the walk.' }
+    },
+    'osm-14381788': {
+      // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
+      ormaVerified: false,
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: the line does not close into a loop and does not match the official distance; the official route starts at the top of the Vinouve chairlift.' }
+    },
+    'osm-12165590': {
+      // Withdrawn 3 December 2026 on the owner’s decision: rejected by the verification pipeline and not verified.
+      ormaVerified: false,
+      withdrawal: { reason: 'pipeline-rejected', at: '2026-12-03', note: 'Taken off the site on the owner\u2019s decision of 3 December 2026 while unverified: there is no photograph of the walk; a photo is the only thing missing.' }
     },
     'primiero-laghi-di-colbricon': {
       // Hand audit: 5 November 2026, verified on arrival (new-trail Dolomites batch 3).

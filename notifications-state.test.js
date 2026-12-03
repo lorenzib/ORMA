@@ -45,8 +45,9 @@ describe('notification centre durable read behaviour', () => {
     await settle();
 
     expect(isolated.document.querySelectorAll('[data-notif-id]')).toHaveLength(1);
+    // What is new keeps its dot for this first look, and is read from then on.
     expect(isolated.document.querySelector('[data-notif-id]').classList)
-      .not.toContain('notification-row--unread');
+      .toContain('notification-row--unread');
     expect(JSON.parse(isolated.localStorage.getItem('dolopaws-notif-seen')))
       .toContain('notice-welcome');
     expect(isolated.localStorage.getItem('dolopaws-notif-unread')).toBe('0');
@@ -58,6 +59,8 @@ describe('notification centre durable read behaviour', () => {
     await settle();
 
     expect(isolated.document.querySelectorAll('[data-notif-id]')).toHaveLength(1);
+    expect(isolated.document.querySelector('[data-notif-id]').classList)
+      .not.toContain('notification-row--unread');
     expect(isolated.localStorage.getItem('dolopaws-notif-unread')).toBe('0');
     expect(feed.badgeCount(
       feed.build({ trails:[], siteNotices:[{ id:'welcome' }], now:Date.now() }),
