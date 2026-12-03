@@ -485,7 +485,6 @@
 <a href="trail.html?id=castello-di-andraz" style="display:block;color:inherit;">Castello di Andraz</a>
 <a href="trail.html?id=castello-di-botestagno" style="display:block;color:inherit;">Castello di Botestagno</a>
 <a href="trail.html?id=cavalese-panoramic-walk" style="display:block;color:inherit;">Cavalese - Passeggiata panoramica</a>
-<a href="trail.html?id=chegul-passo-cimirlo-marzola" style="display:block;color:inherit;">Chegul loop from the Passo Cimirlo</a>
 <a href="trail.html?id=cima-gogna-zamberlan" style="display:block;color:inherit;">Cima Gogna to Zamberlan</a>
 <a href="trail.html?id=cimabanche-plaetzwiese" style="display:block;color:inherit;">Cimabanche – Plätzwiese</a>
 <a href="trail.html?id=cinque-torri-three-refuges-assisted-circuit" style="display:block;color:inherit;">Cinque Torri three-refuges assisted circuit</a>
@@ -1127,6 +1126,7 @@
 <a href="trail.html?id=alp-grum-to-cavaglia-via-stablini" style="display:block;color:inherit;">Alp Grüm to Cavaglia via Stablini</a>
 <a href="trail.html?id=blueme-tower-from-sigriswil-and-back" style="display:block;color:inherit;">Blueme lookout tower from Sigriswil</a>
 <a href="trail.html?id=san-grato-botanical-path-carona" style="display:block;color:inherit;">Botanical path in the San Grato park</a>
+<a href="trail.html?id=breggia-gorge-castel-san-pietro-morbio-and-back" style="display:block;color:inherit;">Breggia gorge from Castel San Pietro to Morbio Inferiore</a>
 <a href="trail.html?id=brigels-lake-loop" style="display:block;color:inherit;">Brigels lake loop</a>
 <a href="trail.html?id=chastalet-loop-from-gsteig" style="display:block;color:inherit;">Chastalet loop from Gsteig</a>
 <a href="trail.html?id=chaste-peninsula-loop-sils" style="display:block;color:inherit;">Chastè peninsula loop from Sils</a>
@@ -1242,7 +1242,7 @@
 </footer>
 
 <script src="mobile-nav.js?v=20261202-70"></script>
-<script src="i18n.js?v=20261202-95"></script>
+<script src="i18n.js?v=20261202-100"></script>
 <script src="trust/evidence-v1.js?v=20261006-2"></script>
 <script src="trail-trust.js?v=20261118-1"></script>
 <script src="scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -1260,9 +1260,9 @@
 <script src="guest-context.js?v=20261030-1" defer></script>
 <script src="auth-ui.js?v=20261201-53" defer></script>
 <script src="discovery-state.js?v=20261125-4" defer></script>
-<script src="trail-season-words.js?v=20261201-51" defer></script>
+<script src="trail-season-words.js?v=20261201-64" defer></script>
 <script src="seasonal-chips.js?v=20261130-1" defer></script>
-<script src="trail-search.js?v=20261128-1" defer></script>
+<script src="trail-search.js?v=20261128-3" defer></script>
 <script src="discovery-filters.js?v=20261202-95" defer></script>
 <script src="comparison-state.js?v=20260815-4" defer></script>
 <script src="area-dropdown.js?v=20261128-12"></script>
@@ -1463,6 +1463,8 @@
       && parts.verification.categories[category] === 'verified';
     // Dictionary lookup with the English literal as fallback; i18n.js is loaded
     // before this script, so a translated page gets its words here too.
+    // A valley written in English ("Lake Como") is shown in the reader's language.
+    const placeName = name => (window.DoloPawsI18n && typeof window.DoloPawsI18n.phrase === 'function') ? window.DoloPawsI18n.phrase(String(name)) : name;
     const bt = (key, fallback, vars) => {
       let s = (typeof window.t === 'function') ? window.t(key, vars) : key;
       if(s === key){ s = fallback; if(vars) for(const k in vars) s = s.split('{' + k + '}').join(vars[k]); }
@@ -1833,7 +1835,7 @@
       const region = REGIONS.find(item => item.value === regionValue);
       if(country && country.value !== 'all') parts.push(country.label);
       if(region && region.value !== 'all') parts.push(region.label);
-      if(valleyValue !== 'all') parts.push(valleyValue);
+      if(valleyValue !== 'all') parts.push(placeName(valleyValue));
       breadcrumb.textContent = parts.join('  ›  ');
     }
     function option(item, count){
@@ -1906,7 +1908,7 @@
       if(valleyValue !== 'all' && !entries.some(([valley]) => valley === valleyValue)) valleyValue = 'all';
       const total = entries.reduce((sum, [, count]) => sum + count, 0);
       const items = [option({ value:'all', label:bt('browse.geo.allValleys', 'All valleys') }, total)]
-        .concat(entries.map(([valley, count]) => option({ value:valley, label:valley }, count)));
+        .concat(entries.map(([valley, count]) => option({ value:valley, label:placeName(valley) }, count)));
       valleySelect.replaceChildren(...items);
       valleySelect.value = valleyValue;
       valleyDropdown.refresh();

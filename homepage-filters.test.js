@@ -61,7 +61,6 @@ function loadHomepageContext(testTrails){
     <button id="liSortBtn" aria-expanded="false"><span id="liSortValue">Best fit</span></button>
     <div id="liSortMenu" hidden><button data-li-sort="match" aria-checked="true">Best fit</button><button data-li-sort="distance" aria-checked="false">Shortest</button></div>
     <button id="liInSeason" aria-pressed="false"><span>In season</span></button>
-    <button id="liReasonsToggle" aria-pressed="false"><span class="li-reasons-word">Hide reasons</span></button>
     <button id="liViewSaved" aria-pressed="false"><span id="liSavedOnlyCount"></span></button>
     <span id="liDogCtxName"></span>
     <span id="liDogCtxBreedSep" hidden></span>
@@ -232,6 +231,71 @@ describe('returning homepage region + valley filters', () => {
     await new Promise(resolve => setTimeout(resolve, 0));
     expect(toggle.getAttribute('aria-pressed')).toBe('false');
     expect(ids()).toHaveLength(5);
+  });
+
+  // Filters A (owner, 2 Dec 2026: "so many filters hidden"): every filter is a
+  // chip on the bar, one tap away. A menu says how many trails each choice
+  // leaves, applies at once, and has its own Clear and a live "Show N trails".
+  test('the filter bar shows every filter as a chip, with live counts and Clear', async () => {
+    const context = loadHomepageContext(sampleTrails);
+    document.getElementById('returningTrailList').insertAdjacentHTML('beforebegin', '<div id="liActiveRow"></div>');
+    vm.runInContext('activeCountry = "all"; activeRegion = "all"; activeValley = "all";', context);
+    await vm.runInContext('renderReturningHomepage(null);', context);
+    const bar = document.getElementById('liChips');
+    const chips = () => [...bar.querySelectorAll('.li-chip')].map(chip => chip.textContent.trim());
+    expect(chips()).toEqual(['Distance', 'Trail level', 'Shade', 'Water on the way', 'In season', 'More']);
+    expect(bar.querySelector('.li-chip-clearall')).toBeNull();
+
+    // Distance opens a menu under the bar; each option says how many it leaves.
+    bar.querySelector('[data-chip="dist"]').click();
+    const menu = () => document.querySelector('#liChipMenuHost .li-chipmenu');
+    expect(menu()).not.toBeNull();
+    const option = label => [...menu().querySelectorAll('.li-chipopt')].find(o => o.querySelector('b').textContent === label);
+    // No sample walk is under 5 km, so that choice says 0 and is greyed.
+    expect(option('Under 5 km').querySelector('.li-chipopt-count').textContent).toBe('0');
+    expect(option('Under 5 km').classList.contains('is-empty')).toBe(true);
+    expect(option('5–10 km').querySelector('.li-chipopt-count').textContent).toBe('5');
+    expect(menu().querySelector('.li-chipmenu-show').textContent).toBe('Show 5 trails');
+    expect(menu().querySelector('.li-chipmenu-clear').disabled).toBe(true);
+
+    // Picking applies at once and keeps the menu open on the new choice.
+    option('Under 5 km').click();
+    await new Promise(resolve => setTimeout(resolve, 0));
+    expect(vm.runInContext('liFilters.dist', context)).toBe('u5');
+    expect(menu()).not.toBeNull();
+    expect(menu().querySelector('.li-chipmenu-show').textContent).toBe('Show 0 trails');
+    const distChip = bar.querySelector('[data-chip="dist"]');
+    expect(distChip.classList.contains('on')).toBe(true);
+    expect(distChip.textContent.trim()).toBe('Under 5 km');
+    // What is narrowing the list, in one sentence under the count.
+    expect(document.getElementById('liFilterSummary').textContent).toBe('Under 5 km');
+
+    // The menu's Clear takes just that filter off.
+    menu().querySelector('.li-chipmenu-clear').click();
+    await new Promise(resolve => setTimeout(resolve, 0));
+    expect(vm.runInContext('liFilters.dist', context)).toBe('any');
+    expect(document.getElementById('liFilterSummary').hidden).toBe(true);
+
+    // Water on the way is a switch, not a menu.
+    const water = bar.querySelector('[data-chip="water"]');
+    expect(water.getAttribute('aria-pressed')).toBe('false');
+    water.click();
+    await new Promise(resolve => setTimeout(resolve, 0));
+    expect(vm.runInContext('liFilters.water', context)).toBe(true);
+    expect(bar.querySelector('[data-chip="water"]').getAttribute('aria-pressed')).toBe('true');
+    expect(document.getElementById('liFilterSummary').textContent).toBe('With water on the way');
+
+    // More holds Multi-day, chairlift routes and minimum match.
+    bar.querySelector('[data-chip="more"]').click();
+    expect([...menu().querySelectorAll('.li-chipmenu-kick')].map(k => k.textContent))
+      .toEqual(['Length', 'Chairlifts', 'Minimum match']);
+
+    // Clear all takes every filter off.
+    bar.querySelector('.li-chip-clearall').click();
+    await new Promise(resolve => setTimeout(resolve, 0));
+    expect(vm.runInContext('liFilters.water', context)).toBe(false);
+    expect(bar.querySelector('.li-chip-clearall')).toBeNull();
+    expect(document.querySelectorAll('#returningTrailList .li-row')).toHaveLength(5);
   });
 
   test('the Saved toggle reflects and filters saved trails', async () => {
@@ -603,11 +667,13 @@ describe('returning homepage region + valley filters', () => {
     await vm.runInContext('renderReturningHomepage(null);', context);
     expect(document.getElementById('liAccountName').textContent).toBe('Teo');
     expect(document.getElementById('liDogCtxName').textContent).toBe('Teo');
-    // "Strong option for Teo", one line on the photo.
-    expect(document.querySelector('.li-match-lbl').textContent).toBe('for Teo');
-    // The reasons are the card's own "Why it fits" list, not a tooltip of the
+    // "Strong option for Teo": the card's first line, a dot and words, no paw.
+    const verdict = document.querySelector('#returningTrailList .li-verdict');
+    expect(verdict.textContent).toMatch(/ for Teo$/);
+    expect(verdict.querySelector('svg')).toBeNull();
+    // The reasons are the card's own Why and Watch lines, not a tooltip of the
     // engine's sentences.
-    expect(document.querySelector('.li-match').hasAttribute('title')).toBe(false);
+    expect(verdict.hasAttribute('title')).toBe(false);
     expect(document.querySelector('.li-match-reason')).toBeNull();
   });
 
@@ -915,7 +981,7 @@ describe('returning homepage region + valley filters', () => {
 
   // One switch hides every card's reasons, and the choice is remembered; each
   // card's own toggle still opens that card.
-  test('Hide reasons closes the top picks, and each card can still open', async () => {
+  test('every card shows its Why and Watch, with no toggle and no Hide reasons switch', async () => {
     const dolomitesFive = Array.from({ length: 5 }, (_, i) => ({
       id: `dol${i}`, name: `Dolomite Trail ${i}`, region: 'dolomites', valley: 'Val Gardena',
       area: 'Ortisei', lat: 46.57 + i / 100, lng: 11.67, curated: true, distance: 6,
@@ -933,22 +999,13 @@ describe('returning homepage region + valley filters', () => {
     }));
     vm.runInContext('liLocationContext = { kind:"area", country:"IT", region:"dolomites", valley:"all", label:"Dolomites" }; liApplyLocationGeography();', context);
     await vm.runInContext('renderReturningHomepage({ name:"Teo" });', context);
-    expect(document.querySelectorAll('.li-row.is-why-open')).toHaveLength(3);
-
-    const toggle = document.getElementById('liReasonsToggle');
-    toggle.click();
-    await new Promise(resolve => setTimeout(resolve, 0));
-    expect(document.querySelectorAll('.li-row.is-why-open')).toHaveLength(0);
-    expect(toggle.getAttribute('aria-pressed')).toBe('true');
-    expect(toggle.textContent).toBe('Show reasons');
-    expect(store.get('orma-home-reasons-hidden-v1')).toBe('1');
-
-    document.querySelector('.li-row [data-why-toggle]').click();
-    expect(document.querySelectorAll('.li-row.is-why-open')).toHaveLength(1);
-
-    toggle.click();
-    await new Promise(resolve => setTimeout(resolve, 0));
-    expect(document.querySelectorAll('.li-row.is-why-open')).toHaveLength(3);
+    // Cards A: every card says its Why and Watch, one line each, with nothing
+    // to open or close and no switch to hide them.
+    const panels = [...document.querySelectorAll('#returningTrailList .li-answer-explanation')];
+    expect(panels).toHaveLength(5);
+    expect(panels.every(panel => !panel.hidden)).toBe(true);
+    expect(document.querySelector('[data-why-toggle]')).toBeNull();
+    expect(document.getElementById('liReasonsToggle')).toBeNull();
     expect(store.has('orma-home-reasons-hidden-v1')).toBe(false);
   });
 
@@ -990,42 +1047,30 @@ describe('returning homepage region + valley filters', () => {
     // The first three are co-equal, fully explained answer cards.
     expect([...rows].slice(0, 3).every(row => row.classList.contains('li-row--answer'))).toBe(true);
     expect(document.querySelectorAll('#returningTrailList .li-row--answer')).toHaveLength(3);
-    // Every card can explain itself; the three picks are the ones that start
-    // open, because they are the answer the page was asked for.
+    // Every card says its Why and Watch, always shown: no toggle, no panel.
     const panels = [...document.querySelectorAll('.li-answer-explanation')];
     expect(panels).toHaveLength(5);
-    expect(panels.map(panel => panel.hidden)).toEqual([false, false, false, true, true]);
-    const toggles = [...document.querySelectorAll('[data-why-toggle]')];
-    expect(toggles).toHaveLength(5);
-    expect(toggles.map(toggle => toggle.getAttribute('aria-expanded')))
-      .toEqual(['true', 'true', 'true', 'false', 'false']);
-    expect(toggles[0].textContent).toContain('Hide the reasons');
-    expect(toggles[3].textContent).toContain('Why it fits Teo');
-    expect(toggles[3].getAttribute('aria-controls')).toBe(panels[3].id);
-    // The panel is a verdict line and what to check, not two headed columns.
+    expect(panels.every(panel => !panel.hidden)).toBe(true);
+    expect(document.querySelector('[data-why-toggle]')).toBeNull();
     expect(panels[0].querySelector('.li-answer-verdict, .li-answer-check')).not.toBeNull();
     expect(panels[0].textContent).not.toContain('What to know today');
-    expect(document.querySelector('.li-answer-open').textContent).toBe('View trail details');
-    // "See on map" is in the bar every card now has, so the panel does not
-    // repeat it.
-    expect(document.querySelector('.li-answer-map')).toBeNull();
-    expect(document.querySelectorAll('#returningTrailList .li-row-bar')).toHaveLength(5);
-    // .locate-btn is only the click hook now. Its old pill style rounded the
-    // middle button to 999px, so the bar's divider bent into an arc.
+    // The actions, spelled out, on every card: Open trail, Save, On the map,
+    // Directions.
+    const actions = [...rows[0].querySelectorAll('.li-card-actions .li-act')].map(el => el.textContent.trim());
+    expect(actions.slice(0, 3)).toEqual(['Open trail', 'Save', 'On the map']);
+    expect(document.querySelectorAll('#returningTrailList .li-card-actions')).toHaveLength(5);
+    expect(document.querySelector('.li-answer-open')).toBeNull();
+    expect(document.querySelector('#returningTrailList .li-row-bar')).toBeNull();
+    // Labelled facts (the trail level joins them where trail-level.js loads).
+    expect([...rows[0].querySelectorAll('.li-facts dt')].map(dt => dt.textContent).slice(0, 3))
+      .toEqual(['Distance', 'Climb', 'Time']);
     const styles = fs.readFileSync(path.join(__dirname, 'styles.css'), 'utf8');
     expect(styles).not.toMatch(/\.locate-btn[{:]/);
-
-    // Opening one card's reasons moves that card only.
-    toggles[3].click();
-    expect(panels[3].hidden).toBe(false);
-    expect(toggles[3].getAttribute('aria-expanded')).toBe('true');
-    expect(toggles[3].textContent).toContain('Hide the reasons');
-    expect(panels[4].hidden).toBe(true);
     // The alternatives heading follows the three picks, before the fourth card.
     expect(document.querySelector('.li-alternatives-heading').textContent).toContain('Other options for Teo');
     expect(rows[3].classList.contains('li-row--answer')).toBe(false);
     expect([...rows].map(row => row.dataset.rank)).toEqual(['1', '2', '3', '4', '5']);
-    expect(document.querySelector('.li-match b').textContent).toBe('Strong option');
+    expect(document.querySelector('.li-verdict').textContent).toBe('Strong option for Teo');
     // Confidence left the verdict column for the evidence line, and "High
     // confidence" is not said beside "Verified by ORMA" because it is the
     // same statement twice. A caveat still appears; an agreement does not.
@@ -1050,7 +1095,7 @@ describe('returning homepage region + valley filters', () => {
     return document.querySelector('.li-answer-explanation');
   };
 
-  test('a strong option says one "Fits" line and one "Watch" line', async () => {
+  test('a strong option says one "Why" line and one "Watch" line', async () => {
     const positives = [
       { code:'trail.terrain.within-tolerance', message:'Terrain is fine.' },
       { code:'trail.distance.within-range', message:'Distance is within range.', vars:{ distance:'3.6' } },
@@ -1066,12 +1111,13 @@ describe('returning homepage region + valley filters', () => {
       cautions:[{ message:'No confirmed water on the route, so carry it all.' }, { message:'Busy at weekends.' }],
       hardStops:[], unknowns:[],
     });
-    // Three facts at most, however many positives there are.
+    // Three facts at most, however many positives there are; the distance
+    // is in the facts above, so the Why starts after it.
     expect(panel.querySelector('.li-answer-verdict').textContent)
-      .toBe('Fits3.6 km, a gentle 39 m climb and no slopes too steep');
-    expect(panel.querySelector('.li-answer-verdict .li-answer-tag.is-fit').textContent).toBe('Fits');
+      .toBe('Why: a gentle 39 m climb and no slopes too steep.');
+    expect(panel.querySelector('.li-answer-verdict .li-answer-tag.is-fit').textContent).toBe('Why:');
     expect([...panel.querySelectorAll('.li-answer-check')].map(line => line.textContent))
-      .toEqual(['WatchNo confirmed water on the route, so carry it all.']);
+      .toEqual(['Watch: No confirmed water on the route, so carry it all.']);
     expect(panel.querySelector('ul')).toBeNull();
   });
 
@@ -1093,13 +1139,10 @@ describe('returning homepage region + valley filters', () => {
     expect(panel.querySelector('.li-answer-verdict')).toBeNull();
     // Cautions only: no unknown is a watch line, the dog rules included.
     expect([...panel.querySelectorAll('.li-answer-check')].map(line => line.textContent))
-      .toEqual(['WatchThis route runs warm.']);
+      .toEqual(['Watch: This route runs warm.']);
     expect(panel.textContent).not.toMatch(/dog rules/i);
     expect(document.body.textContent).not.toContain('Why it fits Teo');
-    // The first card starts open; closing it shows the question it asks.
-    const toggle = document.querySelector('[data-why-toggle]');
-    toggle.click();
-    expect(toggle.textContent).toContain('Why not for Teo');
+    expect(panel.textContent).not.toContain('Why:');
   });
 
   test('a future date is reflected in the recommendation instead of being labelled today', async () => {

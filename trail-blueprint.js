@@ -82,7 +82,7 @@
       strip,
       words.line ? `<p>${esc(words.line)}</p>` : '',
       words.source ? `<p class="sp-src">${link(words.source)}</p>` : '',
-      ...words.lifts.map(lift => `<p>${esc(lift.line)}</p><p class="sp-src">${link(lift.source)}</p>`),
+      ...words.lifts.map(lift => `<p>${esc(lift.line)}</p><p class="sp-src">${(lift.sources || [lift.source]).map(link).join(' ')}</p>`),
       words.winter.length ? `<p>${words.winter.map(esc).join(' ')} ${esc(words.winterNote)}</p><p class="sp-src">${esc(words.winterSource)}</p>` : '',
       words.winterSun ? `<p>${esc(tx('Winter sun: '))}${esc(words.winterSun.line)}</p><p class="sp-src">${link(words.winterSun.source)}</p>` : '',
       words.dogSeasons.length ? `<h3 class="sp-season-dog">${esc(tx('For your dog'))}</h3>${words.dogSeasons.map(risk =>
