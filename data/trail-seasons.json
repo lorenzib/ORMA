@@ -3494,6 +3494,38 @@
         "highPoint": 1099
       }
     },
+    "heidiland-sargans-mels-wine-route": {
+      "highPoint": 568,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Heidiland Tourismus, Outdooractive 23430016: the vineyard path can be discovered from March to October",
+          "url": "https://www.outdooractive.com/it/r/23430016",
+          "accessedAt": "2026-12-03"
+        }
+      }
+    },
+    "heidiland-wangs-pfarrer-kuenzle": {
+      "highPoint": 637,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 637
+      }
+    },
     "interlaken-axalp-woodcarvers-trail": {
       "highPoint": 1606,
       "snow": {

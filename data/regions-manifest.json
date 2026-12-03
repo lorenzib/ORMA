@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T18:30:00.771Z",
+  "generatedAt": "2026-12-03T18:49:58.890Z",
   "regions": {
     "dolomites": {
       "trailCount": 439,
@@ -806,8 +806,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 58,
-      "trails": "data/regions/switzerland-trails.js?v=b07d91f9a42e",
+      "trailCount": 60,
+      "trails": "data/regions/switzerland-trails.js?v=f8b4c4d8d4fb",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -866,7 +866,9 @@
         "viamala-lueschersee-glaspass": "data/trail-details/viamala-lueschersee-glaspass.js?v=482a9486abea",
         "sierre-miege-bisse-neuf-venthone": "data/trail-details/sierre-miege-bisse-neuf-venthone.js?v=699271ec8805",
         "interlaken-schwanden-blueme-loop": "data/trail-details/interlaken-schwanden-blueme-loop.js?v=007de2bf0bf4",
-        "interlaken-axalp-woodcarvers-trail": "data/trail-details/interlaken-axalp-woodcarvers-trail.js?v=590c9acfd15a"
+        "interlaken-axalp-woodcarvers-trail": "data/trail-details/interlaken-axalp-woodcarvers-trail.js?v=590c9acfd15a",
+        "heidiland-wangs-pfarrer-kuenzle": "data/trail-details/heidiland-wangs-pfarrer-kuenzle.js?v=716825756ede",
+        "heidiland-sargans-mels-wine-route": "data/trail-details/heidiland-sargans-mels-wine-route.js?v=76743a458a99"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1635,7 +1637,9 @@
     "viamala-lueschersee-glaspass": "switzerland",
     "sierre-miege-bisse-neuf-venthone": "switzerland",
     "interlaken-schwanden-blueme-loop": "switzerland",
-    "interlaken-axalp-woodcarvers-trail": "switzerland"
+    "interlaken-axalp-woodcarvers-trail": "switzerland",
+    "heidiland-wangs-pfarrer-kuenzle": "switzerland",
+    "heidiland-sargans-mels-wine-route": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2398,6 +2402,8 @@
     "brentonico-polsa-corno-della-paura": "lungo-la-storia-del-baldo-da-polsa",
     "trambileno-eremo-lago-san-colombano": "eremo-e-lago-di-san-colombano",
     "valle-sabbia-idro-anfo-lakeside-path": "lago-d-idro-lakeside-path-idro-to-rocca-d-anfo",
+    "heidiland-wangs-pfarrer-kuenzle": "wangs-pfarrer-kuenzle-trail-loop",
+    "heidiland-sargans-mels-wine-route": "sargans-mels-vineyard-path-and-back",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3161,6 +3167,8 @@
     "lungo-la-storia-del-baldo-da-polsa": "brentonico-polsa-corno-della-paura",
     "eremo-e-lago-di-san-colombano": "trambileno-eremo-lago-san-colombano",
     "lago-d-idro-lakeside-path-idro-to-rocca-d-anfo": "valle-sabbia-idro-anfo-lakeside-path",
+    "wangs-pfarrer-kuenzle-trail-loop": "heidiland-wangs-pfarrer-kuenzle",
+    "sargans-mels-vineyard-path-and-back": "heidiland-sargans-mels-wine-route",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

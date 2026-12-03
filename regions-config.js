@@ -425,6 +425,8 @@
     ['Cully', 46.4888, 6.7298, 'Lavaux', 'switzerland', 'vaud'],
     ['Epesses', 46.4911, 6.7484, 'Lavaux', 'switzerland', 'vaud'],
     ['Rivaz', 46.4767, 6.7787, 'Lavaux', 'switzerland', 'vaud'],
+    ['Wangs', 47.0314, 9.4311, 'Heidiland – Sarganserland', 'switzerland', 'st-gallen'],
+    ['Sargans', 47.0489, 9.4394, 'Heidiland – Sarganserland', 'switzerland', 'st-gallen'],
     ['Morgins', 46.2373, 6.8568, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],
     ['Champoussin', 46.2050, 6.8640, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],
     ['Val-d\'Illiez', 46.2030, 6.8900, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],

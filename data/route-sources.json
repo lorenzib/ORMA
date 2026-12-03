@@ -5809,6 +5809,22 @@
       "quote": "Distanza 5,6 km · Durata 1:30 h · Salita 34 m · Discesa 7 m · Difficoltà T1 · “Percorso ciclopedonale panoramico lungo la sponda occidentale del Lago d’Idro, che collega la Rocca d’Anfo a Pieve di Idro”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T16:00:00.000Z"
+    },
+    "heidiland-wangs-pfarrer-kuenzle": {
+      "url": "https://www.outdooractive.com/it/r/23429991",
+      "publisher": "Heidiland Tourismus (the Heidiland regional tourist board, on Outdooractive)",
+      "name": "Percorso Pfarrer Künzle Wangs",
+      "quote": "Distanza 6 km · Durata 1:47 h · Salita 167 m · Discesa 167 m · Media · “Escursione tematica con pannelli illustrativi sulle erbe da Wangs Rappagugg via Vilters e ritorno”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "heidiland-sargans-mels-wine-route": {
+      "url": "https://www.outdooractive.com/it/r/23430016",
+      "publisher": "Heidiland Tourismus (the Heidiland regional tourist board, on Outdooractive)",
+      "name": "Percorso del vino Sargans-Mels",
+      "quote": "Distanza 3,6 km · Durata 1:10 h · Salita 143 m · Discesa 160 m · Media · “Naturalmente si può percorrere anche in direzione opposta”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T12:00:00.000Z"
     }
   }
 }

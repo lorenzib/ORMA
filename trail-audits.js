@@ -89147,6 +89147,142 @@
       ],
       startPoint: { lat: 45.738275, lng: 10.462401, label: "The picnic area by the lake at Pieve di Idro, the published start" },
       desc: "A flat walk on the lakeside path along the west shore of Lago d’Idro, from Pieve di Idro through Anfo to the park below the Rocca d’Anfo fortress, and back the same way: about 11.1 km, 3 h."
+    },
+    'heidiland-wangs-pfarrer-kuenzle': {
+      // Hand audit: 3 December 2026, verified on arrival (Heidiland batch 1, walks from Heidiland Tourismus on Outdooractive).
+      // Heidiland Tourismus on Outdooractive: “Percorso Pfarrer Künzle Wangs”, drawn on 66 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Vilters-Wangs. Loop as published (6.04 km line, clean, 2% walked twice). The same publisher’s Route of Wonders Wangs (23430492, 5.9 km) runs on 95% of this line and names the sights on it (Tüfels Chuchi cave, gorge, waterfall, Sternstein, Rappagugg, old mill, Vilters, Kiesfang); it holds for 310 m on tertiary roads, so only this trail is built. Roads: 290 m on tertiary roads (SG 74 240 m, Dorfstrasse 40 m, Vilterserstrasse 10 m), under 300 m; village and farm lanes (residential 1.62 km, unclassified 1.09 km) and tertiary together 3.0 km of 6.04, just under half. No SAC grade on OSM, board Media. Federal: the line passes the amphibian site Kiessammler Vilters (geo.admin.ch), no BLN, park, moor or hunting reserve. Communal reserves (geodienste.ch Nutzungsplanung, Schutzverordnung 2016): no Naturschutzgebiet on the line. Dog rule: Vilters-Wangs Hundereglement art. 3, lead on the paths in its annex and plan, signposted; the line runs on annex path 1 Rappagugg (Barnüelstrasse – Warthaldenweg, about km 1.75–3.0) and annex path 4 Grossbach (Kiesfang Vilters and Wangs, about km 4.3–5.55), fitted on the plan by the Kiesfang ponds. Low (484–656 m, EU-DEM), shaded 12%: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Wangs, town hall – Dorfstrasse – Rüti – woodland path – Rappagugg – Vilters – Kiesfang – Wangs (Vilters-Wangs)",
+      distance: 6,
+      elevation: 167,
+      hours: '1.8',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board describes and draws it: from Wangs up into the woods, along the slope to Vilters and back by the Kiesfang (6 km, 167 m of climb, 1:47 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the town hall of Wangs on the Dorfstrasse, where there is public parking; by bus from Sargans station to the Wangs, Post stop, as the board says.",
+        "sequence": "Walk up the Dorfstrasse past the information panel of the Pastor Künzle trail and St. Anthony’s church to Rüti, at the top of the village, where the herb trail and the woodland nature trail begin. The path leads by the Tüfels Chuchi, a small dripping, moss-covered cave, through the gorge to a waterfall and over the gorge bridge to the Sternstein. Go on along the Künzle trail by Rappagugg, past the old mill, to Vilters, then back to Wangs past the ponds of the Kiesfang, and finish at St. Anthony’s church.",
+        "switches": "Up the Dorfstrasse to Rüti; the woodland path by the Tüfels Chuchi, the gorge and the waterfall; over the gorge bridge to the Sternstein; along the slope by Rappagugg and the old mill; Vilters; back past the Kiesfang ponds to St. Anthony’s church in Wangs.",
+        "sources": [
+          {
+            "label": "Heidiland Tourismus, Percorso Pfarrer Künzle Wangs",
+            "url": "https://www.outdooractive.com/it/r/23429991",
+            "authority": "Heidiland Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Wangs and its church from the slope above the village, with the Gonzen behind (karico on Wikimedia Commons, CC BY-SA 3.0), 11 March 2007, 29 m from the line.",
+        route: "Official 6 km loop of the Pastor Künzle herb trail from Wangs by Rappagugg and Vilters, as Heidiland Tourismus publishes it on Outdooractive (167 m up and down, 1:47 h, Media), on the board’s own line.",
+        routeNumbers: "The Pastor Künzle herb trail from Wangs by Rappagugg and Vilters and back, as Heidiland Tourismus describes it; the sights on the way are those of its Route of Wonders Wangs, which follows the same loop.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 6 km, 167 m up and down, 1:47 h, Media, between 484 m and 641 m (Heidiland Tourismus, Outdooractive 23429991)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Heidiland Tourismus, “Percorso Pfarrer Künzle Wangs”",
+          "Commune of Vilters-Wangs, Hundereglement (edition 2012), art. 3: dogs must be on a lead in nature reserves and on the busy paths listed in its annex and plan, which are signposted; the plan “Plan Leinenpflicht” marks the Rappagugg path (Barnüelstrasse – Warthaldenweg) and the Grossbach path (Kiesfang Vilters and Wangs), both on this loop",
+          "geodienste.ch, Nutzungsplanung St. Gallen (communal Schutzverordnung 2016): no communal nature reserve on the line",
+          "geo.admin.ch (Swiss federal geoportal): the line passes the amphibian site Kiessammler Vilters; no BLN landscape, park, moor, hunting reserve or wildlife rest zone",
+          "Heidiland Tourismus, Route of Wonders Wangs (Outdooractive 23430492): the same loop, with the sights on the way",
+          "OpenStreetMap ways along the board’s line (66 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 12,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["On the two signed stretches by Rappagugg and by the Kiesfang ponds, Vilters-Wangs asks for dogs on a lead","About half the loop is on village and farm lanes, with a short stretch on the main village road at the start: keep your dog close there"],
+      terrainType: "Village lanes, farm roads and woodland paths on the slope above the Rhine valley",
+      shadeDescription: "Mostly open, on the sunny slope above Wangs and Vilters; a short stretch in the woods by the gorge.",
+      terrainDescription: "A gentle loop on the sunny slope above Wangs, in the Sarganserland, where Pastor Johann Künzle, the herbalist priest, lived from 1909 to 1920 and held the first herb market in 1914. Panels on the way explain the medicinal plants; the woodland stretch passes a small cave, a gorge and a waterfall, and the way back runs past the Kiesfang, old gravel-trap ponds that are now a home for amphibians.",
+      waterDescription: "The stream in the gorge and the Kiesfang ponds on the way, but the ponds are a nature site: carry water for your dog.",
+      dogNotes: "Keep your dog on a lead on the two signed stretches by Rappagugg and by the Kiesfang ponds (Vilters-Wangs dog regulation, art. 3 and its plan).",
+      tips: "Start at the town hall of Wangs, bus from Sargans: a 6 km loop with 167 m of climb, 1:47 h as the board lists. Low and sunny, it is a walk for every season, also in winter.",
+      sourceLinks: [
+        { label: "Heidiland Tourismus, Percorso Pfarrer Künzle Wangs", url: "https://www.outdooractive.com/it/r/23429991" },
+        { label: "Vilters-Wangs dog regulation (Hundereglement 2012), art. 3: lead on listed paths", url: "https://publikationen.sg.ch/fileadmin/ekab/community_laws/150/2021-06-08/HundereglementAusgabe_2012.pdf" },
+        { label: "Vilters-Wangs, plan of the lead paths (Plan Leinenpflicht)", url: "https://www.vilters-wangs.ch/_doc/6263890" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.031469, lng: 9.431075, label: "Wangs, town hall (Gemeindehaus), the published start" },
+      desc: "A herb-trail loop from Wangs in the Sarganserland, through the woods by a cave and a waterfall and back by Vilters and the Kiesfang ponds: about 6 km, 1 h 45."
+    },
+    'heidiland-sargans-mels-wine-route': {
+      // Hand audit: 3 December 2026, verified on arrival (Heidiland batch 1, walks from Heidiland Tourismus on Outdooractive).
+      // Heidiland Tourismus on Outdooractive: “Percorso del vino Sargans-Mels”, drawn there and back on 55 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Sargans and Mels. Published one way (3.6 km, 143 m up, 160 m down, 1:10 h), from the Splee chapel in Sargans to the vineyards of Mels-Heiligkreuz, with no return named; walked there and back on the same path as the owner’s rule for one-way walks: 7.2 km, climb the board’s up plus down (303 m), time measured by ORMA (EU-DEM 25 m, DIN 33466: 2:33 on the 6.96 km line, 306 m up and down). Line 3.49 km, clean. Roads: vineyard and village lanes (residential 1.16 km, service 130 m), 37% of the line; no tertiary or bigger road. No SAC grade on OSM, board Media. The board gives the themed path a season, March to October. Federal: the line lies in the BLN landscape Speer – Churfirsten – Alvier (geo.admin.ch), a landscape inventory with no dog rule; no park, amphibian site, moor, hunting reserve or wildlife rest zone. Dog rule: Sargans police regulation art. 12, lead in and around residential quarters and in the old town, which the start and the castle stretch cross.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sargans, Splee chapel – Sargans castle – vineyards – Mels-Heiligkreuz (Sargans and Mels)",
+      distance: 7.2,
+      elevation: 303,
+      hours: '2.55',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Heidiland Tourismus publishes this path one way, from the Splee chapel in Sargans to the vineyards of Mels-Heiligkreuz (3.6 km, 143 m up, 160 m down, 1:10 h), and says it can be walked either way. ORMA walks it there and back on the same path: 7.2 km with 303 m of climb. The time, about 2 h 35 of walking, is measured by ORMA (EU-DEM 25 m, DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Splee chapel (St. Sebastian) in Sargans, a short walk from the station; paid parking around the Schwefelbadplatz or at the station, as the board says.",
+        "sequence": "Follow the vineyard path from the Splee chapel up past Sargans castle and through the vineyards and a meadow towards Mels; panels on the way tell the history of wine in Mels and Sargans, the vine through the seasons and the making of the local Pinot Noir. The path ends in the vineyards of Mels-Heiligkreuz; come back the same way to Sargans.",
+        "switches": "From the Splee chapel up past Sargans castle; through the vineyards and a meadow; the vineyards of Mels-Heiligkreuz, the turning point; back the same way to the Splee chapel.",
+        "sources": [
+          {
+            "label": "Heidiland Tourismus, Percorso del vino Sargans-Mels",
+            "url": "https://www.outdooractive.com/it/r/23430016",
+            "authority": "Heidiland Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Sargans castle from the north, on the vineyard path (Shesmax on Wikimedia Commons, CC BY-SA 4.0), 1 November 2014, 3 m from the line.",
+        route: "Official 3.6 km one way along the Sargans – Mels vineyard path, from the Splee chapel in Sargans to the vineyards of Mels-Heiligkreuz, as Heidiland Tourismus publishes it on Outdooractive (143 m up, 160 m down, 1:10 h, Media), walked there and back, 7.2 km with 303 m of climb, on the board’s own line.",
+        routeNumbers: "The Sargans – Mels vineyard path from the Splee chapel to Mels-Heiligkreuz, as Heidiland Tourismus describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.6 km, 143 m up and 160 m down, 1:10 h, Media, between 485 m and 576 m (Heidiland Tourismus, Outdooractive 23430016). There and back on the same path: 7.2 km with 303 m of climb; about 2 h 35 of walking measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Heidiland Tourismus, “Percorso del vino Sargans-Mels”",
+          "Commune of Sargans, Polizeireglement (in force 1 October 2023), art. 12: dogs must be on a lead in and around residential quarters and in the old town, and in nature reserves",
+          "geo.admin.ch (Swiss federal geoportal): the line lies in the BLN landscape Speer – Churfirsten – Alvier, which has no dog rule; no park, amphibian site, moor, hunting reserve or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (55 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In Sargans, keep your dog on a lead in the old town and the residential streets, as the commune asks","The path runs through working vineyards: keep your dog on the path and away from the vines, especially at harvest time","Little shade among the vines: on warm days go early and carry water"],
+      terrainType: "Vineyard lanes, paths and a meadow below Sargans castle",
+      shadeDescription: "Almost all in the open, among the vineyards on the sunny slope.",
+      terrainDescription: "A short themed walk below Sargans castle, through the vineyards between Sargans and Mels. Panels explain the history of wine-growing in the two villages, the vine in each season, the grape varieties and the making of the local Pinot Noir.",
+      waterDescription: "No fountain on the path is named by the board: carry water for your dog.",
+      dogNotes: "In Sargans keep your dog on a lead in and around the residential streets and in the old town (police regulation, art. 12).",
+      tips: "Start at the Splee chapel in Sargans, near the station: 7.2 km there and back with 303 m of climb, about 2 h 35 of walking by ORMA’s estimate. The themed path runs from March to October.",
+      sourceLinks: [
+        { label: "Heidiland Tourismus, Percorso del vino Sargans-Mels", url: "https://www.outdooractive.com/it/r/23430016" },
+        { label: "Sargans police regulation (Polizeireglement 2023), art. 12: lead in residential areas and the old town", url: "https://publikationen.sg.ch/fileadmin/ekab/community_laws/124/2023-11-15/Polizeireglement_der_Gemeinde_Sargans.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.048861, lng: 9.439381, label: "Sargans, Splee chapel, the published start" },
+      desc: "Through the vineyards below Sargans castle on a themed wine path to Mels-Heiligkreuz, and back the same way: about 7.2 km, 2 h 30."
     }
   };
 

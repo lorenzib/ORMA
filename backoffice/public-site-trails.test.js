@@ -512,8 +512,10 @@ describe('the existing-site verification boundary',()=>{
     // from Polsa and the hermitage and lake of San Colombano.
     // Then 761 and 759 with the first Valle Sabbia walk: the lakeside path
     // from Idro to the Rocca d’Anfo on Lago d’Idro.
-    expect(catalogue).toHaveLength(761);
-    expect(currentSiteTrails(catalogue)).toHaveLength(759);
+    // Then 763 and 761 with the Pastor Künzle trail at Wangs and the
+    // Sargans – Mels vineyard path.
+    expect(catalogue).toHaveLength(763);
+    expect(currentSiteTrails(catalogue)).toHaveLength(761);
   });
 
   test('requires the artwork the public trail page needs',()=>{
