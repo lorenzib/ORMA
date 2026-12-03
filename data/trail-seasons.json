@@ -738,6 +738,18 @@
         "highPoint": 897
       }
     },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "highPoint": 449,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 449
+      }
+    },
     "brentonico-cazzano": {
       "highPoint": 698,
       "snow": {

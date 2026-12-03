@@ -2991,6 +2991,11 @@
       "name": "Hills of the Bois de Finges",
       "slug": "bois-de-finges-hills-loop-sierre",
       "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "name": "Breggia gorge from Castel San Pietro to Morbio Inferiore",
+      "slug": "breggia-gorge-castel-san-pietro-morbio-and-back",
+      "gloss": "a walk from the hill of Castel San Pietro, by the castle ruins and the Chiesa Rossa, down through the Breggia gorge park, past old mills, the Devil’s Bridge and the old cement works, to the Mulino del Ghitello at Morbio Inferiore, and back the same way"
     }
   }
 }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T16:28:34.763Z",
+  "generatedAt": "2026-12-03T15:05:28.607Z",
   "regions": {
     "dolomites": {
       "trailCount": 416,
-      "trails": "data/regions/dolomites-trails.js?v=9c8eecf087ad",
+      "trails": "data/regions/dolomites-trails.js?v=4d96de578d13",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -75,7 +75,7 @@
         "osm-11860429": "data/trail-details/osm-11860429.js?v=798de20dd136",
         "osm-11891581": "data/trail-details/osm-11891581.js?v=2797815dafb8",
         "osm-12018939": "data/trail-details/osm-12018939.js?v=2477cb407b78",
-        "osm-12025052": "data/trail-details/osm-12025052.js?v=84b621b9221e",
+        "osm-12025052": "data/trail-details/osm-12025052.js?v=5a09a5f109c2",
         "osm-12044077": "data/trail-details/osm-12044077.js?v=63bf88f8e90c",
         "osm-12047303": "data/trail-details/osm-12047303.js?v=f2bb0c0a75f0",
         "osm-12132169": "data/trail-details/osm-12132169.js?v=fde28f613a24",
@@ -430,7 +430,7 @@
     },
     "savoy": {
       "trailCount": 71,
-      "trails": "data/regions/savoy-trails.js?v=38be21bf8c62",
+      "trails": "data/regions/savoy-trails.js?v=343b48245672",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
@@ -465,7 +465,7 @@
         "osm-14377007": "data/trail-details/osm-14377007.js?v=d6e4202d73a9",
         "osm-14378946": "data/trail-details/osm-14378946.js?v=c02d984002cd",
         "osm-14379010": "data/trail-details/osm-14379010.js?v=4417b394ac4b",
-        "osm-14379937": "data/trail-details/osm-14379937.js?v=5c8cf30ba7dd",
+        "osm-14379937": "data/trail-details/osm-14379937.js?v=0d9360a286e8",
         "osm-14381570": "data/trail-details/osm-14381570.js?v=70bf5a4ac691",
         "osm-14381584": "data/trail-details/osm-14381584.js?v=5cd32a605b2e",
         "osm-14381788": "data/trail-details/osm-14381788.js?v=3d242a6d7094",
@@ -475,14 +475,14 @@
         "osm-15535697": "data/trail-details/osm-15535697.js?v=11dfb05fe6e5",
         "osm-16180587": "data/trail-details/osm-16180587.js?v=d2a4c5ccef17",
         "osm-16218739": "data/trail-details/osm-16218739.js?v=82a34ff7d7ab",
-        "osm-16490407": "data/trail-details/osm-16490407.js?v=1ad4fe84080c",
+        "osm-16490407": "data/trail-details/osm-16490407.js?v=0454a5236c15",
         "osm-19064561": "data/trail-details/osm-19064561.js?v=f1e512c575b8",
         "osm-19531872": "data/trail-details/osm-19531872.js?v=e9ea629bec42",
         "osm-19541366": "data/trail-details/osm-19541366.js?v=273091173d8f",
         "osm-19661726": "data/trail-details/osm-19661726.js?v=9b377a128e81",
         "osm-19760372": "data/trail-details/osm-19760372.js?v=78fbfd63458e",
         "osm-19855818": "data/trail-details/osm-19855818.js?v=2a4c993dd111",
-        "osm-21021130": "data/trail-details/osm-21021130.js?v=501268723e9a",
+        "osm-21021130": "data/trail-details/osm-21021130.js?v=2cc4516d6a31",
         "savoie-promenade-confort-lac-et-barrage-de-saint-guerin": "data/trail-details/savoie-promenade-confort-lac-et-barrage-de-saint-guerin.js?v=a5711ed95069",
         "savoie-itineraire-poussette-des-chalets-brules": "data/trail-details/savoie-itineraire-poussette-des-chalets-brules.js?v=13bb193c15d2",
         "savoie-itineraire-poussette-de-belavoine": "data/trail-details/savoie-itineraire-poussette-de-belavoine.js?v=d34d5eeb735f",
@@ -589,7 +589,7 @@
     },
     "friuli": {
       "trailCount": 18,
-      "trails": "data/regions/friuli-trails.js?v=5f46b2f095d7",
+      "trails": "data/regions/friuli-trails.js?v=5346f6ee2b3e",
       "details": {
         "fvg-laghi-di-fusine": "data/trail-details/fvg-laghi-di-fusine.js?v=db01c5d9fd9f",
         "fvg-ta-lipa-pot-corto": "data/trail-details/fvg-ta-lipa-pot-corto.js?v=9a146bdc09df",
@@ -602,9 +602,9 @@
         "fvg-venzone-anello-delle-chiesette": "data/trail-details/fvg-venzone-anello-delle-chiesette.js?v=50326771e840",
         "fvg-lago-di-sella-sompdogna": "data/trail-details/fvg-lago-di-sella-sompdogna.js?v=9d834e3ec2a3",
         "fvg-sappada-rifugio-calvi": "data/trail-details/fvg-sappada-rifugio-calvi.js?v=08479708ff9d",
-        "fvg-salita-casera-canin": "data/trail-details/fvg-salita-casera-canin.js?v=7ee4172b31a9",
+        "fvg-salita-casera-canin": "data/trail-details/fvg-salita-casera-canin.js?v=fc18cb74b38b",
         "fvg-anello-malga-confin-ungarina": "data/trail-details/fvg-anello-malga-confin-ungarina.js?v=df105a70c494",
-        "fvg-monte-talm-da-piani-di-vas": "data/trail-details/fvg-monte-talm-da-piani-di-vas.js?v=60f97a854f74",
+        "fvg-monte-talm-da-piani-di-vas": "data/trail-details/fvg-monte-talm-da-piani-di-vas.js?v=7833d75d3b1c",
         "fvg-anello-casera-vas-monte-buoi": "data/trail-details/fvg-anello-casera-vas-monte-buoi.js?v=0b0327ce0699",
         "fvg-monte-rest-da-passo-rest": "data/trail-details/fvg-monte-rest-da-passo-rest.js?v=e432a52510b5",
         "fvg-mirabila-sentiero-botanico-bila-pec": "data/trail-details/fvg-mirabila-sentiero-botanico-bila-pec.js?v=3dba9547564d",
@@ -738,18 +738,18 @@
     },
     "tyrol": {
       "trailCount": 30,
-      "trails": "data/regions/tyrol-trails.js?v=afca7bb96181",
+      "trails": "data/regions/tyrol-trails.js?v=36cf1719900d",
       "details": {
-        "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
+        "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=0bbd094e44f4",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
         "osttirol-kulturweg-koednitz": "data/trail-details/osttirol-kulturweg-koednitz.js?v=9d8608f92117",
-        "osttirol-rundwanderung-am-staller-sattel": "data/trail-details/osttirol-rundwanderung-am-staller-sattel.js?v=822e82316374",
+        "osttirol-rundwanderung-am-staller-sattel": "data/trail-details/osttirol-rundwanderung-am-staller-sattel.js?v=9061dacf05c5",
         "osttirol-spazierweg-kreuzweg": "data/trail-details/osttirol-spazierweg-kreuzweg.js?v=840c317fada1",
         "osttirol-spazierweg-nikolauskirche": "data/trail-details/osttirol-spazierweg-nikolauskirche.js?v=ca218c7e7e08",
         "osttirol-weg-der-sinne-virgen": "data/trail-details/osttirol-weg-der-sinne-virgen.js?v=4fc4c903b877",
         "osttirol-themenweg-kreuzweg-virgen": "data/trail-details/osttirol-themenweg-kreuzweg-virgen.js?v=5399e94f9e49",
         "osttirol-kinder-naturerlebnispfad-kals-ag": "data/trail-details/osttirol-kinder-naturerlebnispfad-kals-ag.js?v=d058762bff22",
-        "osttirol-wassererlebnisweg-st-jakob-i-d": "data/trail-details/osttirol-wassererlebnisweg-st-jakob-i-d.js?v=0b138c3dcc59",
+        "osttirol-wassererlebnisweg-st-jakob-i-d": "data/trail-details/osttirol-wassererlebnisweg-st-jakob-i-d.js?v=5d00bdcd3ded",
         "lesachtal-spazierweg-maria-luggau-gailweg": "data/trail-details/lesachtal-spazierweg-maria-luggau-gailweg.js?v=203cb564525c",
         "lesachtal-tuffbad": "data/trail-details/lesachtal-tuffbad.js?v=416a41e0728a",
         "gailtal-almkaese-sonnenalpe": "data/trail-details/gailtal-almkaese-sonnenalpe.js?v=ae620367fc99",
@@ -762,7 +762,7 @@
         "weissensee-nordic-8-naggler-alm": "data/trail-details/weissensee-nordic-8-naggler-alm.js?v=69977b7ca8b6",
         "weissensee-techendorf-tschabitscher-kreuzwirt": "data/trail-details/weissensee-techendorf-tschabitscher-kreuzwirt.js?v=a3ab1725968b",
         "weissensee-ortsee-ronacherfels": "data/trail-details/weissensee-ortsee-ronacherfels.js?v=11a99a7d55a2",
-        "gailtal-auernig-hoehenweg": "data/trail-details/gailtal-auernig-hoehenweg.js?v=87078effd960",
+        "gailtal-auernig-hoehenweg": "data/trail-details/gailtal-auernig-hoehenweg.js?v=dad0807cb244",
         "kufsteinerland-winterspaziergang-um-den-thiersee": "data/trail-details/kufsteinerland-winterspaziergang-um-den-thiersee.js?v=7027827620f2",
         "seefeld-wanderung-zur-haemmermoosalm": "data/trail-details/seefeld-wanderung-zur-haemmermoosalm.js?v=c1beaa79e019",
         "wipptal-zum-obernbergersee": "data/trail-details/wipptal-zum-obernbergersee.js?v=a7e97bc6f891",
@@ -777,8 +777,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 51,
-      "trails": "data/regions/switzerland-trails.js?v=209fb224bdbd",
+      "trailCount": 52,
+      "trails": "data/regions/switzerland-trails.js?v=848cb098cc68",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -830,7 +830,8 @@
         "lugano-carona-san-grato-botanico": "data/trail-details/lugano-carona-san-grato-botanico.js?v=6239ba1bf929",
         "lavaux-cully-epesses-rivaz": "data/trail-details/lavaux-cully-epesses-rivaz.js?v=a876ac8f6930",
         "thun-sigriswil-panoramabruecke-gumischlucht": "data/trail-details/thun-sigriswil-panoramabruecke-gumischlucht.js?v=28870140ad41",
-        "pfyn-finges-huegelweg": "data/trail-details/pfyn-finges-huegelweg.js?v=b60dbd96e955"
+        "pfyn-finges-huegelweg": "data/trail-details/pfyn-finges-huegelweg.js?v=b60dbd96e955",
+        "breggia-gole-castel-san-pietro-morbio": "data/trail-details/breggia-gole-castel-san-pietro-morbio.js?v=8b7d9a6cb983"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1563,7 +1564,8 @@
     "lugano-carona-san-grato-botanico": "switzerland",
     "lavaux-cully-epesses-rivaz": "switzerland",
     "thun-sigriswil-panoramabruecke-gumischlucht": "switzerland",
-    "pfyn-finges-huegelweg": "switzerland"
+    "pfyn-finges-huegelweg": "switzerland",
+    "breggia-gole-castel-san-pietro-morbio": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2290,6 +2292,7 @@
     "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
     "thun-sigriswil-panoramabruecke-gumischlucht": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
     "pfyn-finges-huegelweg": "bois-de-finges-hills-loop-sierre",
+    "breggia-gole-castel-san-pietro-morbio": "breggia-gorge-castel-san-pietro-morbio-and-back",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3017,6 +3020,7 @@
     "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
     "sigriswil-suspension-bridge-and-gummi-gorge-loop": "thun-sigriswil-panoramabruecke-gumischlucht",
     "bois-de-finges-hills-loop-sierre": "pfyn-finges-huegelweg",
+    "breggia-gorge-castel-san-pietro-morbio-and-back": "breggia-gole-castel-san-pietro-morbio",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
