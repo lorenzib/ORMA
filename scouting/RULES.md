@@ -25,6 +25,8 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - guide coverage of at least 95%;
   - length within 10% of the board's figure.
 - **Rounded km (owner, 30 Nov 2026):** when the page gives a whole-km figure that is more than 10% off, but the line is within 10% of the board's own official GPX, the walk passes. Build it with the GPX length (`line.km`), show the measured km (`distance`) and quote the published figure (`km1`, `quote`).
+- **OSM line from an official body (owner, 3 Dec 2026):** when the official source publishes no GPX, the OSM relation of a waymarked route kept by an official body (Département, commune, park, CAI) is enough as the line. All the usual checks still apply. First case: the Département de la Haute-Savoie's history trail on the Plateau des Glières (osm-10116283).
+- When the official figures and GPX stop before the walk back to the start that the directions describe, build the loop plus that stretch walked both ways, with the stretch measured (owner, 3 Dec 2026; Sentier des Écureuils).
 - **Folds:** a line that goes out and comes straight back mid-walk is refused. The exception is the walkedTwice rule: if the board's own line walks a stretch twice, the walk may do so too (dry run with `tools/run-fold.js`).
 - **Duplicates:** a walk that is 70% or more on an existing ORMA walk is a duplicate.
 
@@ -73,6 +75,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - These don't count:
   - photos taken away from the walk;
   - car or dashcam frames on roads;
+  - a Panoramax or other frame shot from a vehicle, even on a lane the walk uses (owner, 3 Dec 2026);
   - blurred or tilted frames;
   - bare winter trees on a summer walk.
 - With no photo the walk is held. It is the most common hold.
