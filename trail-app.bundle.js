@@ -2801,6 +2801,13 @@
     return /^[a-z0-9][a-z0-9._/-]*\.html(?:\?[^#]*)?(?:#.*)?$/i.test(value) ? value : '';
   }
 
+  // A checked target is navigated to only behind a fixed './' prefix, so it
+  // can only ever resolve to a page on this site.
+  function sameSiteHref(target){
+    if(target === '/') return '/';
+    return target ? './' + target : '';
+  }
+
   function samePendingDog(left, right){
     if(!(left && right)) return false;
     return String(left.name || '').trim().toLowerCase() === String(right.name || '').trim().toLowerCase()
@@ -2975,7 +2982,7 @@
     if(window.DoloPawsAuth && typeof window.DoloPawsAuth.profileSummaryReady === 'function'){
       try { await window.DoloPawsAuth.profileSummaryReady(); } catch(err){}
     }
-    window.location.replace(target);
+    window.location.replace(sameSiteHref(target));
     return true;
   }
 
