@@ -1007,6 +1007,18 @@
         }
       }
     },
+    "campodenno-dercolo-castel-belasi": {
+      "highPoint": 506,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 506
+      }
+    },
     "cembra-castello-segonzano": {
       "highPoint": 665,
       "recommended": {

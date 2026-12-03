@@ -346,6 +346,11 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "campodenno-dercolo-castel-belasi": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "cembra-castello-segonzano": {
       "hours": 5.4,
       "noSunShare": 0,

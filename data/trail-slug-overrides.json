@@ -2998,6 +2998,11 @@
       "name": "Hills of the Bois de Finges",
       "slug": "bois-de-finges-hills-loop-sierre",
       "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
+    "campodenno-dercolo-castel-belasi": {
+      "name": "The castle road from Dercolo to Castel Belasi",
+      "slug": "via-del-castello-dercolo-castel-belasi",
+      "gloss": "a loop from the hilltop village of Dercolo at the mouth of the Val di Non, down to Crescino, up through the apple orchards past the Molino Cova to the hamlet of Segonzone and its little church of Santi Filippo e Giacomo, then down past Castel Belasi and back up to Dercolo"
     }
   }
 }

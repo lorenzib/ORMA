@@ -86486,6 +86486,70 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'campodenno-dercolo-castel-belasi': {
+      // Hand audit: 4 December 2026, verified on arrival (APT Val di Non batch 1, tourist-board walks on Outdooractive).
+      // APT Val di Non on Outdooractive: “Via del castello tra Dercolo e Castel Belasi”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it, built from the board line without two drawing stubs (see the spec header). Commune: Campodenno for the whole line (no police or animal regulation with a dog rule online; the 2023 Regolamento di polizia rurale has none): practical dog note. No park, reserve or Natura 2000 site on the line (the Biotopo La Rocchetta is an optional detour, not built). Roads: the SP55 for about 470 m in two runs, the longest about 270 m, on the climb back to Dercolo from the hairpin below the village (under the 300 m limit): hazard line; village and farm lanes 18% of the walk; the page counts 41% asphalt, mostly paved orchard tracks. No grade on the page (“normali scarpe da ginnastica”); OSM tags no T2. High point 518 m: a winter walk.
+      // The stored line follows the board’s own line, 99% and 97%.
+      area: "Dercolo – Crescino – Molino Cova – Segonzone – Castel Belasi (Campodenno, lower Val di Non)",
+      distance: 5.7,
+      elevation: 286,
+      hours: '1.92',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Val di Non draws it: from Dercolo down towards Crescino, up through the orchards to Segonzone, down past Castel Belasi and back up to Dercolo (5.7 km, 1:55 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Dercolo, a small village on a hill at the mouth of the Val di Non. From Crescino take the turn that climbs towards Campodenno; after 2 km turn right into Dercolo, cross the village past the square and go down to the church of Santo Stefano, where you can park. Crescino is on the Trento–Malè railway, and you can start the loop there too.",
+        "sequence": "From the church of Santo Stefano take the road that goes down to the right of the church, then right again down towards the village of Crescino. At the first houses take the small road on the right that climbs towards Segonzone past the Maso Cova. In the little hamlet of Segonzone pass in front of the church of Santi Filippo e Giacomo, then go down towards Castel Belasi. Carry on down the road through the apple orchards to the right of the castle, towards Dercolo, to come out at the hairpin of the SP55 just below the village. Walk up the main road back into Dercolo and to the start.",
+        "switches": "Down the road to the right of the church of Santo Stefano; right again down towards Crescino; the small road on the right at the first houses, up past the Maso Cova to Segonzone; past the church of Santi Filippo e Giacomo; down towards Castel Belasi; the road through the orchards to the right of the castle; the hairpin of the SP55 below Dercolo; up the main road back to the start.",
+        "sources": [
+          {
+            "label": "APT Val di Non, Via del castello tra Dercolo e Castel Belasi (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/57161681",
+            "authority": "APT Val di Non",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Castel Belasi above the orchards in winter, from a drone, on the walk (Syrio on Wikimedia Commons, CC BY-SA 4.0), 16 January 2021, 18 m from the line.",
+        route: "Official loop of 5.7 km from The car park by the church of Santo Stefano in Dercolo, as APT Val di Non on Outdooractive publishes it; the stored line is drawn on 26 OSM ways along the published line, 5.7 km, with 99% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From Dercolo down towards Crescino, up past the Maso Cova to Segonzone, down past Castel Belasi through the orchards to the SP55 hairpin, and up the main road back to Dercolo.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.9, km 3.2 (OSM nodes 8669878780, 4371527765, 8584486098).",
+        elevation: "Official: 5.7 km, 286 m up and 285 m down, 1:55 h, between 268 m and 518 m (APT Val di Non on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Val di Non, “Via del castello tra Dercolo e Castel Belasi” (Outdooractive tour 57161681, with figures, directions and line)",
+          "Comune di Campodenno: no police or animal regulation with a dog rule is published online (the 2023 Regolamento di polizia rurale has none)",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The way back climbs the SP55 for about 470 m in two stretches, from the hairpin below Dercolo into the village: keep your dog on a short lead there","The loop runs through working apple orchards: keep your dog on the road and out of the rows, which are sprayed in the growing season, and close by when tractors pass"],
+      terrainType: "Orchard roads, paved farm tracks, a short path and village lanes",
+      shadeDescription: "Partly in the wood on the slopes; open through the orchards and in the villages.",
+      terrainDescription: "A loop through the orchards of the lower Val di Non. Little-known villages and gems of art such as Castel Belasi and the little church of Santi Filippo e Giacomo in Segonzone make it a good way to get to know this corner of the valley. The best times to walk it are spring, when the apple trees are in flower and the view is one white carpet, and autumn, when the trees are heavy with fruit and farmers and helpers are busy with the apple harvest.",
+      waterDescription: "OSM maps drinking water in the square in Dercolo, at the end of the loop. Carry water and a bowl for your dog.",
+      dogNotes: "The loop crosses working orchards and climbs the SP55 back into Dercolo: keep your dog on the road and out of the orchard rows, and on a short lead on the main road.",
+      tips: "Park by the church of Dercolo: 5.7 km with 286 m of climb, about 2 h. Low and sunny enough for winter; best in spring with the apple blossom or in autumn at harvest time. From Crescino a short detour leads to the “Le acque ritrovate” path in the Biotopo della Rocchetta.",
+      sourceLinks: [
+        { label: "APT Val di Non, Via del castello tra Dercolo e Castel Belasi (Outdooractive)", url: "https://www.outdooractive.com/it/r/57161681" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.247658, lng: 11.048878, label: "The car park by the church of Santo Stefano in Dercolo, the published start" },
+      desc: "A loop through the apple orchards of the lower Val di Non, from the hilltop village of Dercolo down towards Crescino, up to the hamlet of Segonzone and its little church, and back past Castel Belasi. 5.7 km, about 2 h."
     }
   };
 

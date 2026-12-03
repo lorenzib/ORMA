@@ -72,6 +72,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "campiglio-trekking-al-lago-di-nambino": "Lago di Nambino",
   "campiglio-trekking-al-rifugio-segantini": "Anello del Rifugio Segantini",
   "campiglio-valina-d-amola-rifugio-segantini-cornisello": "Valina d’Amola – Segantini – Cornisello",
+  "campodenno-dercolo-castel-belasi": "Via del castello tra Dercolo e Castel Belasi",
   "cembra-castello-segonzano": "Il Castello di Segonzano e il canyon del Prà",
   "cembra-dos-paion": "Passeggiata al belvedere del Dos Paion sul Monte Corona",
   "cembra-erbe-della-salute": "Le erbe della salute",

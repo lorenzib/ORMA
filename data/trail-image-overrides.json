@@ -1159,6 +1159,23 @@
       }
     },
     {
+      "id": "campodenno-dercolo-castel-belasi",
+      "approvedReviewId": "commons-campodenno-dercolo-castel-belasi-on-route",
+      "approvedAt": "2026-12-04T00:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-57161681.jpg",
+        "heroImage": "images/trails/trentino-57161681.jpg",
+        "imageAlt": "Seen from above, a square stone castle with a walled courtyard on a snowy knoll, ringed by rows of apple orchards and a strip of bare wood",
+        "imageCredit": "Castel Belasi above the orchards in winter, from a drone, on the walk",
+        "imageCreditText": "Castel Belasi above the orchards in winter, from a drone, on the walk by Syrio",
+        "imageCreator": "Syrio",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Castel_Belasi_by_drone_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "cembra-castello-segonzano",
       "approvedReviewId": "commons-cembra-castello-segonzano-on-route",
       "approvedAt": "2026-10-27T15:00:00.000Z",
