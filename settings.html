@@ -18,9 +18,7 @@
   /* Account settings, standalone page per AccountSettings.dc.html:
      sticky section sidebar, white cards, destructive zone last. */
   .st-wrap{max-width:1020px;margin:0 auto;padding:40px 24px 60px;}
-  .st-back{display:inline-block;margin:0 0 18px;font-size:13px;font-weight:700;color:var(--accent);text-decoration:none;}
-  .st-back:hover{text-decoration:underline;}
-  .st-wrap h1{font-size:34px;margin-top:14px;}
+  .st-wrap h1{font-size:var(--text-title);line-height:1.12;}
   .st-intro{font-size:15px;color:var(--ink-soft);line-height:1.6;margin:12px 0 0;max-width:620px;}
   .st-cols{display:grid;grid-template-columns:220px minmax(0,1fr);gap:22px;align-items:start;margin-top:26px;}
   .st-side{position:sticky;top:24px;display:flex;flex-direction:column;gap:2px;}
@@ -38,8 +36,8 @@
   .st-field{margin-bottom:16px;}
   .st-divider-row{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #EDE9DD;margin-top:16px;padding-top:14px;flex-wrap:wrap;}
   .st-divider-row span{font-size:13px;color:var(--ink-soft);line-height:1.5;}
-  /* quiet / ghost buttons, pill shape per Button.jsx */
-  .st-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--paper-line);background:#fff;color:var(--ink);font:700 12.5px 'Inter',sans-serif;cursor:pointer;text-decoration:none;}
+  /* compact secondary buttons from the shared kit: 36 px, 10 px corners */
+  .st-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:var(--btn-h-sm);box-sizing:border-box;padding:0 14px;border-radius:var(--btn-radius);border:1.5px solid var(--paper-line);background:#fff;color:var(--ink);font:600 14px 'Inter',sans-serif;cursor:pointer;text-decoration:none;}
   .st-btn:hover{border-color:var(--accent);color:var(--accent);}
   .st-btn[hidden]{display:none;}
   .st-btn-ghost{background:transparent;color:var(--ink);}
@@ -65,7 +63,7 @@
   .st-danger{border:1.5px solid #F3D9D2;padding:22px 26px;}
   .st-danger h2{font-size:17px;color:#9C3A25;margin-bottom:5px;}
   .st-danger p{font-size:13px;line-height:1.6;color:var(--ink-soft);margin:0 0 14px;max-width:60ch;}
-  .st-danger-btn{background:#F3D9D2;border:none;color:#9C3A25;border-radius:12px;padding:11px 18px;font:800 13px 'Inter',sans-serif;cursor:pointer;}
+  .st-danger-btn{min-height:var(--btn-h);box-sizing:border-box;background:transparent;border:1.5px solid var(--safety-stop);color:var(--safety-stop);border-radius:var(--btn-radius);padding:0 20px;font:600 15px 'Inter',sans-serif;cursor:pointer;}
   .st-status{font-size:12px;margin:10px 0 0;}
   @media(max-width:900px){
     .st-wrap{padding:26px 16px 48px;}
@@ -88,7 +86,6 @@
 </div>
 
 <div class="st-wrap">
-  <a class="st-back" href="browse-trails.html" data-i18n="page.settings.backToTrails">&larr; Trails</a>
 
   <div id="stLoggedOut" hidden style="text-align:center;padding:40px 20px;">
     <p style="font-size:15px;color:var(--ink-soft);margin-bottom:16px;" data-i18n="page.settings.logInToManageYour">Log in to manage your account settings.</p>
