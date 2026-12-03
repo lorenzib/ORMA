@@ -23,6 +23,8 @@ for o in st:
   o['rt']=dict(km=round(km,1),up=up)
   if km>15.5 or up>810:
     o['step']='size'; o['why']=f"{'one way, doubled ' if oneway else ''}{km:.1f} km / {up:.0f} m"; continue
+  if o.get('equip'):
+    o['step']='grade'; o['why']='iron ladders, chains or cables on the route (held like T3): '+'; '.join(o['equip'])[:120]; continue
   if o.get('diff') in T3:
     o['step']='grade'; o['why']=f"published difficulty {o['diff']}"; continue
   # dedupe: guide line vs main

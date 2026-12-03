@@ -136,3 +136,37 @@ describe('the curated file', () => {
     expect(words.describe(trail.season).lifts[0].line).toBe('The Example cable car runs all year (2026), apart from closures the operator announces. The walk needs it.');
   });
 });
+
+describe('a lift whose summer and winter dates come from different pages', () => {
+  const lift = {
+    ...GONDOLA, datesFor: '2026/27',
+    winter: { operator: 'Example ski area', url: 'https://example.org/winter', accessedAt: '2026-11-28' },
+  };
+  const [trail] = applyLiftSeasons([walk('required')], { lifts: { g: lift }, trails: { w: { lifts: ['g'] } } });
+
+  test('the walk page links both pages, each named for its season', () => {
+    const out = words.describe(trail.season);
+    expect(out.lifts[0].sources.map(s => [s.before, s.label, s.url])).toEqual([
+      ['Summer dates: ', 'Example lifts', 'https://example.org/dates'],
+      ['Winter dates: ', 'Example ski area', 'https://example.org/winter'],
+    ]);
+    expect(out.lifts[0].source.url).toBe('https://example.org/dates');
+    expect(out.lifts[0].line).toContain('(2026/27 dates)');
+  });
+
+  test('a lift with one page keeps one Source line', () => {
+    expect(words.describe(apply('required').season).lifts[0].sources.map(s => s.before)).toEqual(['Source: ']);
+  });
+
+  test('a winter source needs a url and a read-on date', () => {
+    expect(() => applyLiftSeasons([walk('required')], { lifts: { g: { ...lift, winter: { url: 'http://x' } } }, trails: { w: { lifts: ['g'] } } })).toThrow(/winter source/);
+  });
+
+  test('every winter source in the data has a url and a read-on date', () => {
+    for (const l of Object.values(artifact.lifts).filter(l => l.winter)) {
+      expect(l.winter.url).toMatch(/^https:\/\//);
+      expect(l.winter.accessedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(l.knownMonths).toBeUndefined();
+    }
+  });
+});
