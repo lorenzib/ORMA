@@ -5506,6 +5506,174 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T12:00:00.000Z"
     },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "url": "https://www.outdooractive.com/it/r/801413683",
+      "publisher": "Ticino Turismo (the Ticino cantonal tourist board, on Outdooractive)",
+      "name": "Il Parco delle Gole della Breggia",
+      "quote": "Distanza 4,1 km · Durata 1:15 h · Salita 38 m · Discesa 219 m · Facile · “Una visita al Parco permette infatti di compiere un viaggio lungo 200 milioni di anni di storia geologica”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "val-campelle-rifugio-caldenave": {
+      "url": "https://www.outdooractive.com/it/r/21348133",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Trekking al Rifugio Caldenave Claudio e Renzo",
+      "quote": "Distanza 6,0 km · Durata 2:45 h · Salita 437 m · Discesa 434 m · Difficoltà Media · “Si rientra per il medesimo percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T23:00:00.000Z"
+    },
+    "le-quadre-monte-casale": {
+      "url": "https://www.outdooractive.com/it/r/2807317",
+      "publisher": "Garda Trentino Azienda per il Turismo (on Outdooractive)",
+      "name": "Monte Casale da Comano",
+      "quote": "Distanza 2,5 km · Durata 1:15 h · Salita 171 m · Discesa 165 m · Difficoltà Facile · “Dal rifugio tornare al punto di partenza seguendo l’itinerario di salita”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T23:00:00.000Z"
+    },
+    "tret-lago-di-tret-anello": {
+      "url": "https://www.outdooractive.com/it/r/9528778",
+      "publisher": "APT Val di Non (on Outdooractive)",
+      "name": "Anello nei boschi tra Trentino ed Alto Adige con sosta rigenerante al Lago di Tret",
+      "quote": "Distanza 9,6 km · Durata 3:15 h · Salita 440 m · Discesa 440 m · Difficoltà Facile · “L’assenza di punti impegnativi”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T23:00:00.000Z"
+    },
+    "plazze-di-tret-giro-del-lago": {
+      "url": "https://www.outdooractive.com/it/r/17081610",
+      "publisher": "APT Val di Non (on Outdooractive)",
+      "name": "Anello del Lago di Tret",
+      "quote": "Distanza 4,7 km · Durata 1:45 h · Salita 400 m · Discesa 400 m · Difficoltà Facile · “L’itinerario qui presentato propone l’andata e il ritorno per la stessa via, con il giro del Lago”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T23:00:00.000Z"
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "url": "https://www.outdooractive.com/it/r/59097614",
+      "publisher": "Région Dents du Midi SA (the tourist board of Val-d’Illiez, Champéry and Troistorrents, on Outdooractive)",
+      "name": "Sentier des abeilles (sentier apicole)",
+      "quote": "Distanza 9,9 km · Durata 2:45 h · Salita 300 m · Discesa 300 m · Facile · “L’intero percorso è di circa 5 km (10 km andata e ritorno)”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T14:00:00.000Z"
+    },
+    "dents-du-midi-champoussin-frachette": {
+      "url": "https://www.outdooractive.com/it/r/805147113",
+      "publisher": "Région Dents du Midi SA (the tourist board of Val-d’Illiez, Champéry and Troistorrents, on Outdooractive)",
+      "name": "Légende de Frâchette",
+      "quote": "Distanza 6,3 km · Durata 2:30 h · Salita 360 m · Discesa 360 m · Media · “Frâchette - Chez Gaby - Fattoria Gaby - Cappella - Le Virage - Sur Crête - Frâchette”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T14:00:00.000Z"
+    },
+    "haut-giffre-chatillon-sur-cluses-to-cluses": {
+      "url": "https://www.outdooractive.com/it/r/806310019",
+      "publisher": "Haut-Giffre Tourisme (the tourist office of the Giffre valley, on Outdooractive)",
+      "name": "Strada da Châtillon-sur-Cluses a Cluses",
+      "quote": "Distanza 5 km · Durata 1:30 h · Salita 255 m · Discesa 255 m · T1 Facile · “Alla fine del sentiero si arriva a Cluses e si deve tornare indietro per tornare al punto di partenza”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T18:00:00.000Z"
+    },
+    "campiglio-val-d-algone-malga-movlina": {
+      "url": "https://www.outdooractive.com/it/r/805630746",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Val d'Algone - La Via delle Valli",
+      "quote": "Media · Distanza 5,9 km · Durata 2:30 h · Salita 457 m · Discesa 457 m · Punto più alto 1.804 m · Punto più basso 1.364 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T00:30:00.000Z"
+    },
+    "campiglio-bissina-passo-campo": {
+      "url": "https://www.outdooractive.com/it/r/805957221",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Diga di Malga Bissina – Passo Campo",
+      "quote": "Media · Distanza 3,4 km · Durata 2:00 h · Salita 471 m · Discesa 39 m · Punto più alto 2.301 m · Punto più basso 1.829 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T00:30:00.000Z"
+    },
+    "alpago-natura-candaglia": {
+      "url": "https://www.visitdolomitibellunesi.com/it/pois/sentiero-alpago-natura",
+      "publisher": "Fondazione DMO Dolomiti Bellunesi",
+      "name": "Sentiero Alpago Natura",
+      "quote": "“Partendo dal Lago di Santa Croce si giunge in quota verso la foresta del Cansiglio; attraversando il bosco […]” · Lunghezza: 74 km · Dislivello: 1100 m · Punto più alto: 1340 m · Caratteristiche del terreno: asfalto, sterrato · “I cani devono essere tenuti al guinzaglio e le loro deiezioni raccolte” · “Non uscire dal sentiero”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T23:00:00.000Z"
+    },
+    "cimirlo-chegul": {
+      "url": "https://www.outdooractive.com/it/r/804285667",
+      "publisher": "APT Trento (on Outdooractive)",
+      "name": "Dal Cimirlo al Chegul",
+      "quote": "Distanza 10 km · Durata 4:00 h · Salita 607 m · Discesa 607 m · Difficoltà Media · “Da qui con il sentiero 455 si torna al passo del Cimirlo”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T13:00:00.000Z"
+    },
+    "cembra-coast-to-coast": {
+      "url": "https://www.outdooractive.com/it/r/59999393",
+      "publisher": "Rete di Riserve Val di Cembra Avisio (on Outdooractive)",
+      "name": "Val di Cembra coast to coast",
+      "quote": "Distanza 13,1 km · Durata 4:30 h · Salita 750 m · Discesa 750 m · Difficoltà T2 · “Per strade di campagna tra i vigneti si risale verso Cembra”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T14:00:00.000Z"
+    },
+    "valda-lago-di-valda": {
+      "url": "https://www.outdooractive.com/it/r/60451793",
+      "publisher": "Rete di Riserve Val di Cembra Avisio (on Outdooractive)",
+      "name": "Il Lago di Valda, torbiera d'alta quota",
+      "quote": "Distanza 11,4 km · Durata 4:30 h · Salita 650 m · Discesa 650 m · Difficoltà Media · “seguendo le indicazioni verso la località Noval - Lago di Valda”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T14:00:00.000Z"
+    },
+    "valfloriana-ischiazza": {
+      "url": "https://www.outdooractive.com/it/r/59962162",
+      "publisher": "Rete di Riserve Val di Cembra Avisio (on Outdooractive)",
+      "name": "Il paese fantasma di Ischiazza",
+      "quote": "Distanza 4,4 km · Durata 2:00 h · Salita 150 m · Discesa 150 m · Difficoltà Facile · “Per tornare al punto di partenza si segue lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T18:00:00.000Z"
+    },
+    "fiemme-cascata-di-cavalese-salanzada": {
+      "url": "https://www.outdooractive.com/it/r/809189793",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Montagna Senza Limiti - Cascata di Cavalese: dove la natura si fa melodia",
+      "quote": "Media · T1 · Distanza 9,9 km · Durata 3:00 h · Salita 276 m · Discesa 276 m · Punto più alto 1.110 m · Punto più basso 837 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T11:00:00.000Z"
+    },
+    "cembra-piramidi-di-segonzano-terrazzo": {
+      "url": "https://www.outdooractive.com/it/r/800199939",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Un terrazzo panoramico sulle Piramidi di terra",
+      "quote": "Facile · T1 · Distanza 1,7 km · Durata 0:50 h · Salita 163 m · Discesa 163 m · Punto più alto 763 m · Punto più basso 599 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T11:00:00.000Z"
+    },
+    "valsugana-malghe-alta-val-calamento": {
+      "url": "https://www.outdooractive.com/it/r/2808341",
+      "publisher": "Azienda per il Turismo Valsugana e Lagorai (on Outdooractive)",
+      "name": "MALGHE DELL’ALTA VAL CALAMENTO",
+      "quote": "Facile · Distanza 12 km · Durata 3:30 h · Salita 440 m · Discesa 444 m · Punto più alto 1.883 m · Punto più basso 1.435 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T13:00:00.000Z"
+    },
+    "valsugana-vezzena-anello-verle": {
+      "url": "https://www.outdooractive.com/it/r/56417629",
+      "publisher": "Azienda per il Turismo Valsugana e Lagorai (on Outdooractive)",
+      "name": "Passeggiata - Giro delle Malghe - Altopiano di Vezzena \"Anello attorno al Verle\"",
+      "quote": "Facile · Distanza 5,3 km · Durata 1:30 h · Salita 108 m · Discesa 108 m · Punto più alto 1.489 m · Punto più basso 1.389 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T13:00:00.000Z"
+    },
+    "valsugana-riserva-fontanazzo-selva": {
+      "url": "https://www.outdooractive.com/it/r/8371518",
+      "publisher": "Azienda per il Turismo Valsugana e Lagorai (on Outdooractive)",
+      "name": "Riserva Naturale Provinciale Fontanazzo",
+      "quote": "Facile · Distanza 1,9 km · Durata 1:05 h · Salita 23 m · Discesa 6 m · Punto più alto 264 m · Punto più basso 257 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T13:00:00.000Z"
+    },
+    "osm-12371689": {
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425452",
+      "publisher": "Autonome Provinz Bozen (hiking-trail register)",
+      "name": "Kirchensteig",
+      "quote": "Kirchensteig — register line routes-hikingtrails.11425452",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T23:00:00.000Z"
+    },
     "viamala-lueschersee-glaspass": {
       "url": "https://www.outdooractive.com/it/r/801602338",
       "publisher": "Viamala Tourismus (the Viamala regional tourist board, on Outdooractive)",

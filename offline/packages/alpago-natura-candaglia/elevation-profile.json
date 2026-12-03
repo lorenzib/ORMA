@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpago-natura-candaglia",
+  "distanceKm": 12.4,
+  "ascentM": 337,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1009
+    },
+    {
+      "km": 1,
+      "elev": 1056
+    },
+    {
+      "km": 1.9,
+      "elev": 1105
+    },
+    {
+      "km": 2.8,
+      "elev": 1217
+    },
+    {
+      "km": 3.8,
+      "elev": 1240
+    },
+    {
+      "km": 4.7,
+      "elev": 1192
+    },
+    {
+      "km": 5.7,
+      "elev": 1196
+    },
+    {
+      "km": 6.6,
+      "elev": 1158
+    },
+    {
+      "km": 7.6,
+      "elev": 1185
+    },
+    {
+      "km": 8.5,
+      "elev": 1218
+    },
+    {
+      "km": 9.4,
+      "elev": 1236
+    },
+    {
+      "km": 10.4,
+      "elev": 1121
+    },
+    {
+      "km": 11.3,
+      "elev": 1058
+    },
+    {
+      "km": 12.3,
+      "elev": 1029
+    },
+    {
+      "km": 12.4,
+      "elev": 1009
+    }
+  ]
+}
