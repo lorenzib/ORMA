@@ -39,16 +39,16 @@
   // ---- Preset "preview as" dogs, expressed as REAL profile objects so
   //      scoreTrail/effectiveOverrides read them with zero translation. ----
   var PRESETS = {
-    medium: { key: 'medium', name: t('hp.preset.medium.name', 'Medium dog'), sub: t('hp.preset.medium.sub', 'Guest default'), emoji: '🐾', badge: '🐾',
+    medium: { key: 'medium', name: t('hp.preset.medium.name', 'Medium dog'), sub: t('hp.preset.medium.sub', 'Guest default'), badge: '', badgeIcon: true,
               chipBg: 'var(--sage-dim)', chipColor: 'var(--ink)',
               profile: { name: 'Medium dog', breed: '', fitness: 'moderate', conditions: [], weightBand: '15-20' } },
-    rufus:  { key: 'rufus', name: 'Rufus', sub: t('hp.preset.rufus.sub', 'Large · heat-sensitive'), emoji: '🐕', badge: 'R',
+    rufus:  { key: 'rufus', name: 'Rufus', sub: t('hp.preset.rufus.sub', 'Large · heat-sensitive'), badge: 'R',
               chipBg: 'var(--accent)', chipColor: '#fff',
               profile: { name: 'Rufus', breed: '', fitness: 'moderate', conditions: ['heat'], weightBand: '30-40' } },
-    bella:  { key: 'bella', name: 'Bella', sub: t('hp.preset.bella.sub', 'Small · takes it easy'), emoji: '🐕', badge: 'B',
+    bella:  { key: 'bella', name: 'Bella', sub: t('hp.preset.bella.sub', 'Small · takes it easy'), badge: 'B',
               chipBg: '#8A5A16', chipColor: '#fff',
               profile: { name: 'Bella', breed: '', fitness: 'low', conditions: [], weightBand: '5-10' } },
-    milo:   { key: 'milo', name: 'Milo', sub: t('hp.preset.milo.sub', 'High energy'), emoji: '🐕', badge: 'M',
+    milo:   { key: 'milo', name: 'Milo', sub: t('hp.preset.milo.sub', 'High energy'), badge: 'M',
               chipBg: 'var(--success)', chipColor: '#fff',
               profile: { name: 'Milo', breed: '', fitness: 'high', conditions: [], weightBand: '15-20' } },
   };
@@ -423,7 +423,6 @@
   function renderDogPill() {
     var m = dogMeta();
     el.dogLabel.textContent = m.name;
-    el.dogEmoji.textContent = m.emoji;
   }
 
   function renderDogMenu() {
@@ -432,7 +431,7 @@
       var m = k === 'custom' ? state.custom.meta : PRESETS[k];
       var check = k === state.dog ? '<span class="hp-menu-check">✓</span>' : '';
       return '<button type="button" class="hp-menu-item" data-dog="' + k + '">' +
-        '<span class="hp-menu-avatar" style="background:' + m.chipBg + ';color:' + m.chipColor + '">' + esc(m.badge) + '</span>' +
+        '<span class="hp-menu-avatar" style="background:' + m.chipBg + ';color:' + m.chipColor + '">' + (m.badgeIcon ? (window.ormaDogAvatarSvg || '') : esc(m.badge)) + '</span>' +
         '<span style="flex:1"><span class="hp-mi-name">' + esc(m.name) + '</span><span class="hp-mi-sub">' + esc(m.sub) + '</span></span>' +
         check + '</button>';
     }).join('');
@@ -543,7 +542,7 @@
     }
     el.suggest.innerHTML =
       '<div class="hp-sug-head"><span class="hp-sug-kick">' +
-        '<span class="hp-sug-chip" style="background:' + m.chipBg + ';color:' + m.chipColor + '">' + esc(m.badge) + '</span>' +
+        '<span class="hp-sug-chip" style="background:' + m.chipBg + ';color:' + m.chipColor + '">' + (m.badgeIcon ? (window.ormaDogAvatarSvg || '') : esc(m.badge)) + '</span>' +
         tr('hp.sug.topFor', 'Top matches for {name}', { name: esc(m.name) }) + '</span><span class="hp-sug-count">' + countTxt + '</span></div>' +
       list.slice(0, 5).map(function (entry, index) {
         var t = entry.t, s = entry.score, ti = tier(s), df = difficulty(t);
@@ -1038,7 +1037,7 @@
   var SIZE_FROM_BAND = { u5: 'small', '5-10': 'small', '10-15': 'medium', '15-20': 'medium' };
   function customMeta(name, size, energy, heat) {
     return {
-      key: 'custom', name: name, emoji: '⭐',
+      key: 'custom', name: name, 
       sub: sizeLabel(size) + ' · ' + energySummary(energy).toLowerCase() + (heat ? ' · ' + t('hp.wizard.chip.heat', 'heat-sensitive') : ''),
       badge: name.charAt(0).toUpperCase(), chipBg: 'var(--ink)', chipColor: '#fff',
     };
