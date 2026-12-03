@@ -2117,4 +2117,12 @@ window.ORMA_PHRASES_IT = {
   "Open trail": "Apri il sentiero",
   "On the map": "Sulla mappa",
   "Directions": "Indicazioni",
+  "Tap to rate": "Tocca per valutare",
+  "Would not go again": "Non ci tornerei",
+  "Hard going": "Faticosa",
+  "Fine": "Discreta",
+  "Good walk": "Bella passeggiata",
+  "{n} out of 5": "{n} su 5",
+  "{rating} out of 5": "{rating} su 5",
+  "All photos ({count})": "Tutte le foto ({count})",
 };
