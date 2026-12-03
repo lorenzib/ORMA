@@ -21780,7 +21780,7 @@ if(document.querySelector('.td2')){
     var photo = active && typeof active.photo === 'string' && active.photo.indexOf('data:image/') === 0
       ? active.photo : null;
     if(photo) return '<span class="av" style="background-image:url(' + photo + ')" aria-hidden="true"></span>';
-    return '<span class="av" aria-hidden="true">' + (name ? name.charAt(0).toUpperCase() : '🐾') + '</span>';
+    return '<span class="av" aria-hidden="true">' + (name ? name.charAt(0).toUpperCase() : (window.ormaDogAvatarSvg || '')) + '</span>';
   }
 
   function ensureUi(){
