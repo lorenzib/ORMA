@@ -86486,6 +86486,211 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'terragnolo-forra-del-lupo': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Rovereto Vallagarina Monte Baldo batch 1, tourist-board walks on Outdooractive).
+      // APT Rovereto Vallagarina Monte Baldo on Outdooractive: “Il percorso della Forra del Lupo”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it: the line starts and ends at Zencheri, 157 m apart, and the builder reads it as a clean line with nothing walked twice. Communes: Terragnolo (Regolamento di polizia urbana of 1931 and polizia rurale: no lead rule outside fair days) and Folgaria along the trench (Regolamento di polizia urbana, Art. 36 c.1 b: dogs on a lead along streets and other places open to the public; Ordinance 78/2026 ran only to 30 September 2026): lead line. No park, reserve or Natura 2000 site. Roads: none; OSM tags the whole 5.3 km as path. Grade Difficile on the page; OSM marks the whole line mountain_hiking (T2), no T3: caution line. The page says the trench is safe to walk today. High point 1,493 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Zencheri – Forra del Lupo – Caserme di pace del Forte Serrada (Terragnolo and Folgaria)",
+      distance: 5.4,
+      elevation: 535,
+      hours: '2.9',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Rovereto Vallagarina Monte Baldo draws it: up to the ridge, along the Forra del Lupo trenches and back down to Zencheri (5.4 km, 2:54 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Rovereto take the road towards Noriglio and Terragnolo (Via dei Colli, SP2) and go on along the SP138 into the Terragnolo valley. Park at Zencheri, the hamlet where the walk starts.",
+        "sequence": "From Zencheri follow the old Trogari road up to the village, then turn left and walk along the trenches of the Forra del Lupo, on the ridge between Terragnolo and Folgaria, to the hamlet of Cogola. The trench is cut between high rock walls and passes rails, observation posts and caves looking out over drops and steep slopes towards the Pasubio. Come back down the road past the climbing wall to Zencheri. Place-name signs, photos and historical boards line the way.",
+        "switches": "The old Trogari road up from Zencheri; left into the trenches of the Forra del Lupo along the ridge; the observation posts and caves; on to Cogola; back down the road past the climbing wall to Zencheri.",
+        "sources": [
+          {
+            "label": "APT Rovereto Vallagarina Monte Baldo, Il percorso della Forra del Lupo (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/17867511",
+            "authority": "APT Rovereto Vallagarina Monte Baldo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The trench of the Forra del Lupo, cut between the rock walls, on the walk (Llorenzi on Wikimedia Commons, CC BY-SA 4.0), 3 November 2017, 0 m from the line.",
+        route: "Official loop of 5.4 km from Zencheri, the hamlet of Terragnolo where the page says to park, as APT Rovereto Vallagarina Monte Baldo on Outdooractive publishes it; the stored line is drawn on 11 OSM ways along the published line, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Zencheri up the old Trogari road, left along the trenches of the Forra del Lupo to Cogola, and back down the road past the climbing wall to Zencheri.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 1310601512).",
+        elevation: "Official: 5.4 km, 535 m up and 528 m down, 2:54 h, Difficile, between 957 m and 1,493 m (APT Rovereto Vallagarina Monte Baldo on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Rovereto Vallagarina Monte Baldo, “Il percorso della Forra del Lupo” (Outdooractive tour 17867511, with figures, directions and line)",
+          "Comune di Folgaria, Regolamento di polizia urbana, Art. 36 “Cani”, c. 1 b: dogs are led on a lead along streets and other places that are public or open to the public; in urban areas and places open to the public the lead is at most 1.5 m",
+          "Comune di Terragnolo, Regolamento di polizia urbana and Regolamento di polizia rurale: a lead only on fair and market days in the villages; no other dog rule",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The page grades the walk Difficile and OSM marks the whole line as a mountain path (T2): wear proper shoes and take the rocky trench stretches slowly with your dog","The trench and its observation posts look out over drops and steep slopes: keep your dog on a short lead there and out of the caves"],
+      terrainType: "Mountain paths and a trench path cut in the rock",
+      shadeDescription: "Mostly in the wood; more open at the observation posts on the ridge.",
+      terrainDescription: "The Forra del Lupo, the “Wolfsschlucht” of the Austro-Hungarian army, is a long ridge of First World War trenches on the border between Terragnolo and Folgaria. The front-line trench was manned in 1915 by the Standschützen of Folgaria, with the Italian troops below in Terragnolo, and was brought back to light only in 2014, thanks to the paintings of Albin Egger and the photos of the officer Ludwig Fasser. Today the path runs safely through the narrow passage between high rock walls, past rails, observation posts and caves looking out towards the Pasubio.",
+      waterDescription: "OSM maps drinking water at the start in Zencheri and a water point near the Serrada barracks ruins at about km 3. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Folgaria’s police regulation requires one along streets and in places open to the public, and the trench path runs on the border between Terragnolo and Folgaria.",
+      tips: "Park at Zencheri: 5.4 km with 535 m of climb, about 3 h. The loop can be walked either way; children like the old castle nearby.",
+      sourceLinks: [
+        { label: "APT Rovereto Vallagarina Monte Baldo, Il percorso della Forra del Lupo (Outdooractive)", url: "https://www.outdooractive.com/it/r/17867511" },
+        { label: "Comune di Folgaria, Regolamento di polizia urbana (PDF), Art. 36", url: "https://www.comune.folgaria.tn.it/content/download/572/8142/2/21%2B-%2BRegolamento%2BPolizia%2BUrbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.882353, lng: 11.157039, label: "Zencheri, the hamlet of Terragnolo where the page says to park, the published start" },
+      desc: "A loop from Zencheri above the Terragnolo valley to the Forra del Lupo, a First World War trench cut between rock walls on the ridge between Terragnolo and Folgaria, past observation posts and caves, and back down to Zencheri. 5.4 km, about 3 h."
+    },
+    'brentonico-polsa-corno-della-paura': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Rovereto Vallagarina Monte Baldo batch 1, tourist-board walks on Outdooractive).
+      // APT Rovereto Vallagarina Monte Baldo on Outdooractive: “Lungo la storia del Baldo”, drawn on 42 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop with two short out-and-back detours, as the board draws it: from the Bocca d’Ardole up to the Corno della Paura and back (1.42–3.44 km) and up to the top of Monte Vignola and its forts and back (6.45–7.50 km), declared as walked twice. Communes: Brentonico (Regolamento per la detenzione e circolazione di animali, 2009, Art. 9 and 11) and Avio at the Corno della Paura (Regolamento per la detenzione e circolazione di animali, Art. 9 and 11): lead line. Protected: Parco naturale locale Monte Baldo (76 of 160 samples) and ZSC/ZPS IT3120095 Bocca d’Ardole – Corno della Paura (65 of 160), no dog rule of their own. Roads: none in OSM (tracks and paths); the page counts 4 km of asphalt on the old military road: hazard line. Grade Media; OSM tags no T2 (3.5 km hiking, the rest untagged tracks); the page warns that some stretches of the military road are exposed: hazard line. High point 1,582 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Polsa – Malga Susine – Bocca d’Ardole – Corno della Paura – Monte Vignola (Brentonico and Avio, Monte Baldo)",
+      distance: 10.6,
+      elevation: 659,
+      hours: '4.58',
+      routeShape: 'loop',
+      routeShapeNote: "A loop with two short detours, as APT Rovereto Vallagarina Monte Baldo draws it: from Polsa to the Bocca d’Ardole and the Corno della Paura, along the military road to Monte Vignola and back down to Polsa (10.6 km, 4:35 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the Rovereto Sud motorway exit follow the signs for Mori, then for the Altopiano di Brentonico on the SP3. Go through Brentonico and at the fork keep left for Polsa di Brentonico. Drive to the end of the road, at the square in front of Camping Polsa, and park there. There is no regular bus to Polsa; in summer a shuttle bus runs two days a week from Brentonico.",
+        "sequence": "From Camping Polsa follow the signs for Malga Susine across the pastures until you reach the dirt road. Keep right for the Bocca d’Ardole and the Corno della Paura. At the Bocca d’Ardole, with its view over the Vallagarina and the castle of Avio, take the short detour to the military tunnels cut into the rock of the Corno della Paura and the gun positions on the top, and come back to the saddle. Then walk the old military road above the Adige valley, avoiding the turn for Malga Susine and going straight on towards Vignola, to Monte Vignola and its Austrian forts. At the military fortifications keep left and walk down to the campsite.",
+        "switches": "The signs for Malga Susine from Camping Polsa; right on the dirt road for the Bocca d’Ardole; the detour up the Corno della Paura and back; straight on along the military road towards Vignola, past the turn for Malga Susine; Monte Vignola and its forts; left at the fortifications down to the campsite.",
+        "sources": [
+          {
+            "label": "APT Rovereto Vallagarina Monte Baldo, Lungo la storia del Baldo (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/13833250",
+            "authority": "APT Rovereto Vallagarina Monte Baldo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The remains of the First World War gun position on the top of the Corno della Paura, on the detour (Aesiae on Wikimedia Commons, CC BY-SA 4.0), 7 May 2023, 49 m from the line.",
+        route: "Official loop of 10.6 km from The square in front of Camping Polsa, where the road ends, as APT Rovereto Vallagarina Monte Baldo on Outdooractive publishes it; the stored line is drawn on 42 OSM ways along the published line, 10.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Polsa over the Malga Susine pastures to the Bocca d’Ardole, the detour to the Corno della Paura, the old military road to Monte Vignola, and down to Polsa.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 10.6 km, 659 m up and 658 m down, 4:35 h, Media, between 1,298 m and 1,582 m (APT Rovereto Vallagarina Monte Baldo on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Rovereto Vallagarina Monte Baldo, “Lungo la storia del Baldo” (Outdooractive tour 13833250, with figures, directions and line)",
+          "Comune di Brentonico, Regolamento per la detenzione e circolazione di animali (14 May 2009), Art. 9 c. 1: in squares, streets and places open to public transit dogs must always be kept on a lead; Art. 11: in places reserved for walking and pedestrian transit dogs must always be led on a lead",
+          "Comune di Avio, Regolamento per la detenzione e circolazione di animali, Art. 9: in squares, streets and places open to public transit dogs are always kept on a lead; Art. 11: in places reserved for walking and pedestrian transit dogs are always led on a lead able to hold them",
+          "Parco naturale locale Monte Baldo and ZSC/ZPS IT3120095 Bocca d’Ardole – Corno della Paura: no dog rule of their own published online",
+          "OpenStreetMap ways along the board’s line (42 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The page warns that some stretches of the old military road are exposed: keep your dog close on the edge","Parts of the old military road are paved, and it reaches the malghe: keep your dog close if a vehicle comes","The pastures of Malga Susine, Malga Vignola and Malga Montagnola are grazed in summer: keep your dog on a short lead near cattle","Almost no shade on the whole loop: on warm days start early and carry water for your dog"],
+      terrainType: "Pasture paths, dirt roads and an old military road",
+      shadeDescription: "Open almost all the way across the pastures and along the military road; a short stretch of beech wood near the end.",
+      terrainDescription: "The peace path on Monte Baldo, above the Vallagarina. From the pastures of Malga Susine it reaches the Bocca d’Ardole, with a view over the Vallagarina and the village of Avio below its medieval castle, and a short detour leads to the military tunnels cut into the rock walls of the Corno della Paura and the gun positions on its top. The way back follows the old military road high above the Adige valley to Monte Vignola and its Austrian forts. In spring look for the red lilies, blue gentians and orchids in the meadows, alpenrose and bilberry along the way and, on the highest rocks, the rare silvery cranesbill.",
+      waterDescription: "The page names no fountain, and OSM maps only old rainwater cisterns at the forts and a cattle watering place near Malga Vignola: carry plenty of water and a bowl for your dog. The restaurant at Camping Polsa is at the start.",
+      dogNotes: "Keep your dog on a lead: the animal regulations of Brentonico and Avio require one in places open to the public and on paths reserved for walking.",
+      tips: "Start at Camping Polsa: 10.6 km with 659 m of climb, about 4 h 30. The path is in full sun all the way: bring cool drinks for you and your dog.",
+      sourceLinks: [
+        { label: "APT Rovereto Vallagarina Monte Baldo, Lungo la storia del Baldo (Outdooractive)", url: "https://www.outdooractive.com/it/r/13833250" },
+        { label: "Comune di Brentonico, Regolamento per la detenzione e circolazione di animali (PDF), Art. 9 and 11", url: "https://www.comune.brentonico.tn.it/content/download/1402/27696/1/Regolamento+per+la+detenzione+e+circolazione+di+animali+14.05.2009.pdf" },
+        { label: "Comune di Avio, Regolamento per la detenzione e circolazione di animali (PDF), Art. 9 and 11", url: "https://www.comune.avio.tn.it/content/download/601/10835/3/58%2B-%2BRegolamento%2Bper%2Bdetenzione%2Be%2Bcircolazione%2Bdi%2Banimali%2Bdel%2BComune%2Bdi%2BAvio.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.44,"note":"The short detour from the Bocca d’Ardole up to the tunnels and gun positions of the Corno della Paura and back (“con una breve deviazione”)."},{"km":6.99,"note":"Up to the top of Monte Vignola, its cross and its forts, and back to the military road."}],
+      walkedTwice: [
+        { from: 1.42, to: 3.44, note: "The short detour from the Bocca d’Ardole up to the tunnels and gun positions of the Corno della Paura and back, as the page’s directions go (“con una breve deviazione”)." },
+        { from: 6.45, to: 7.5, note: "Up to the top of Monte Vignola, its cross and its forts, and back to the military road." }
+      ],
+      startPoint: { lat: 45.779428, lng: 10.943467, label: "The square in front of Camping Polsa, where the road ends, the published start" },
+      desc: "A loop on Monte Baldo from Polsa di Brentonico over the Malga Susine pastures to the Bocca d’Ardole and the Great War tunnels and gun positions of the Corno della Paura, then along the old military road high above the Adige valley to Monte Vignola and its forts, and back down to Polsa. 10.6 km, about 4 h 30."
+    },
+    'trambileno-eremo-lago-san-colombano': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Rovereto Vallagarina Monte Baldo batch 1, tourist-board walks on Outdooractive).
+      // APT Rovereto Vallagarina Monte Baldo on Outdooractive: “Eremo e Lago di San Colombano”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // There and back on the same path: the board’s own line goes from the car park to the hermitage stairway and along the lake to the Spino waterworks and back, and its 6.2 km already includes the return (no doubling; the builder reads it as an out-and-back, with the short climb to the hermitage and back at the start). The page’s other return, up a zigzag path to the SS46 at Spino and along the Trambileno road through Moscheri, is optional and not built. Commune: Trambileno for the whole line (Regolamento per la detenzione e circolazione di animali, DCC 15 of 10 August 2023, Art. 10 and 12): lead line. No park, reserve or Natura 2000 site. Roads: the start is on the roadside beside the SS46 (10 m within 6 m of it); about 565 m each way on the service lane to the hermitage and the dam (18% of the walk): hazard line. Grade Facile; OSM tags no T2. Between 252 m and 314 m: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Eremo di San Colombano – diga – Lago di San Colombano – acquedotto di Spino (Trambileno, above Rovereto)",
+      distance: 6.2,
+      elevation: 130,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path, as APT Rovereto Vallagarina Monte Baldo draws it: up to the hermitage, along the lake of San Colombano to the Spino waterworks and back (6.2 km in all, 2:20 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Rovereto take the SS46 (towards the hospital) and go on towards Trambileno. Before the village of Toldo the entrance to the car park is on the right; there are a few more roadside spaces near the start of the path, or leave the car at San Colombano.",
+        "sequence": "From the car park climb the thousand-year-old stairway of 102 steps cut into the rock to the hermitage of San Colombano, set in a rock wall above a 120 m drop. After the visit, come back down the stairway and take the small path into the wood that leads, past the dam, to the shore of the narrow lake of San Colombano. The path follows the lake for its whole length through thick vegetation and ends at the Spino waterworks. From there go back the way you came.",
+        "switches": "The 102 rock-cut steps up to the hermitage and back down; the small path into the wood; past the San Colombano dam; along the whole lake shore to the Spino waterworks; back the same way.",
+        "sources": [
+          {
+            "label": "APT Rovereto Vallagarina Monte Baldo, Eremo e Lago di San Colombano (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/66459793",
+            "authority": "APT Rovereto Vallagarina Monte Baldo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The hermitage of San Colombano under its rock wall, on the walk (Vid Pogacnik on Wikimedia Commons, CC BY-SA 4.0), 2 May 2009, 10 m from the line.",
+        route: "Official loop of 6.2 km from The roadside car park on the SS46 before Toldo, at the start of the hermitage path, as APT Rovereto Vallagarina Monte Baldo on Outdooractive publishes it; the stored line is drawn on 18 OSM ways along the published line, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park up the stairway to the hermitage of San Colombano, past the dam and along the lake to the Spino waterworks, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.2, km 3.3 (OSM nodes 10011846873, 10011846433).",
+        elevation: "Official: 6.2 km there and back, 130 m up and 129 m down, 2:20 h, Facile, between 252 m and 314 m (APT Rovereto Vallagarina Monte Baldo on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Rovereto Vallagarina Monte Baldo, “Eremo e Lago di San Colombano” (Outdooractive tour 66459793, with figures, directions and line)",
+          "Comune di Trambileno, Regolamento per la detenzione e circolazione di animali (DCC 15 of 10 August 2023), Art. 10: in squares, streets and places open to public transit dogs are always kept on a lead; Art. 12: in places reserved for walking and pedestrian transit dogs are always led on a lead able to hold them",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The car park is on the roadside of the SS46: keep your dog on a short lead getting in and out of the car","The stairway of 102 steps to the hermitage climbs beside a 120 m drop: keep your dog on a short lead on the steps","The first stretch, to the hermitage and the dam, is on a service lane: keep your dog close if a vehicle comes","The lake of San Colombano is a reservoir behind a dam: keep your dog out of the water near the dam"],
+      terrainType: "A rock-cut stairway, a service lane and a woodland path along the lake",
+      shadeDescription: "Mostly in the wood along the lake; open on the stairway and at the hermitage.",
+      terrainDescription: "A walk that first climbs into history, up a thousand-year-old stairway of 102 steps cut into the rock, to the hermitage of San Colombano: a place of prayer dating back to about 700 AD, set into a rock wall above a 120 m drop, an ancient refuge of hermit monks and for centuries a goal of pilgrims. The legend tells of the Irish saint who came here as a young knight to kill the dragon that terrorised the people. After the hermitage, with its frescoes and carvings, a small path goes down through the wood past the dam to the narrow, turquoise lake of San Colombano and follows it for its whole length, with views of the shifting colours of the water and the trout, tench and carp below.",
+      waterDescription: "The page names no fountain on the way, and OSM maps none: carry water and a bowl for your dog. Moscheri, a few hundred metres above the lake, has places to eat.",
+      dogNotes: "Keep your dog on a lead: Trambileno’s animal regulation requires one in places open to the public and on paths reserved for walking.",
+      tips: "Park on the SS46 before Toldo: 6.2 km there and back with 130 m of climb, about 2 h 20. The hermitage is open on Sundays and holidays from May to September; the lake path is worth it even when it is closed, and it is low and sheltered enough for a winter walk.",
+      sourceLinks: [
+        { label: "APT Rovereto Vallagarina Monte Baldo, Eremo e Lago di San Colombano (Outdooractive)", url: "https://www.outdooractive.com/it/r/66459793" },
+        { label: "Comune di Trambileno, Regolamento per la detenzione e circolazione di animali (PDF), Art. 10 and 12", url: "https://www.comune.trambileno.tn.it/content/download/853/14078/2/23015_Delibera%2BC_Allegato_Regolamento%2Banimali%2BTrambileno_definitivo.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.16,"note":"From the car park through the foot gate to the foot of the 102-step stairway up to the hermitage of San Colombano, and back, as the page’s directions go (“si riscende la scalinata”)."}],
+      startPoint: { lat: 45.879566, lng: 11.062065, label: "The roadside car park on the SS46 before Toldo, at the start of the hermitage path, the published start" },
+      desc: "A walk above Rovereto up the 102 rock-cut steps to the hermitage of San Colombano, set in a cliff above the Leno gorge, then through the wood past the dam and along the turquoise lake of San Colombano to the Spino waterworks, and back the same way. 6.2 km, about 2 h 20."
     }
   };
 

@@ -5505,6 +5505,30 @@
       "quote": "Distanza 3,6 km · Durata 1:30 h · Salita 106 m · Discesa 106 m · Facile · “Sentiero circolare - Tra dolci colline nella riserva naturale”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "terragnolo-forra-del-lupo": {
+      "url": "https://www.outdooractive.com/it/r/17867511",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Il percorso della Forra del Lupo",
+      "quote": "Distanza 5,4 km · Durata 2:54 h · Salita 535 m · Discesa 528 m · Difficoltà Difficile · Stato Aperto",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T23:00:00.000Z"
+    },
+    "brentonico-polsa-corno-della-paura": {
+      "url": "https://www.outdooractive.com/it/r/13833250",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Lungo la storia del Baldo",
+      "quote": "Distanza 10,6 km · Durata 4:35 h · Salita 659 m · Discesa 658 m · Difficoltà Media · “Un percorso ad anello, privo di particolari difficoltà”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T23:00:00.000Z"
+    },
+    "trambileno-eremo-lago-san-colombano": {
+      "url": "https://www.outdooractive.com/it/r/66459793",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Eremo e Lago di San Colombano",
+      "quote": "Distanza 6,2 km · Durata 2:20 h · Salita 130 m · Discesa 129 m · Difficoltà Facile · “si consiglia di ritornare sui propri passi”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T23:00:00.000Z"
     }
   }
 }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T01:50:07.378Z",
+  "generatedAt": "2026-12-03T16:04:33.205Z",
   "regions": {
     "dolomites": {
-      "trailCount": 416,
-      "trails": "data/regions/dolomites-trails.js?v=4d96de578d13",
+      "trailCount": 419,
+      "trails": "data/regions/dolomites-trails.js?v=fd081921d9dc",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -421,6 +421,9 @@
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
         "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
+        "terragnolo-forra-del-lupo": "data/trail-details/terragnolo-forra-del-lupo.js?v=6c8b0b55291c",
+        "brentonico-polsa-corno-della-paura": "data/trail-details/brentonico-polsa-corno-della-paura.js?v=a6ab284cfc9e",
+        "trambileno-eremo-lago-san-colombano": "data/trail-details/trambileno-eremo-lago-san-colombano.js?v=a7152ab0c952",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1254,6 +1257,9 @@
     "pregasina-punta-larici": "dolomites",
     "malga-bissina-val-di-fumo": "dolomites",
     "mezzolombardo-giro-dei-ponti": "dolomites",
+    "terragnolo-forra-del-lupo": "dolomites",
+    "brentonico-polsa-corno-della-paura": "dolomites",
+    "trambileno-eremo-lago-san-colombano": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2290,6 +2296,9 @@
     "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
     "thun-sigriswil-panoramabruecke-gumischlucht": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
     "pfyn-finges-huegelweg": "bois-de-finges-hills-loop-sierre",
+    "terragnolo-forra-del-lupo": "percorso-forra-del-lupo-da-zencheri",
+    "brentonico-polsa-corno-della-paura": "lungo-la-storia-del-baldo-da-polsa",
+    "trambileno-eremo-lago-san-colombano": "eremo-e-lago-di-san-colombano",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3017,6 +3026,9 @@
     "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
     "sigriswil-suspension-bridge-and-gummi-gorge-loop": "thun-sigriswil-panoramabruecke-gumischlucht",
     "bois-de-finges-hills-loop-sierre": "pfyn-finges-huegelweg",
+    "percorso-forra-del-lupo-da-zencheri": "terragnolo-forra-del-lupo",
+    "lungo-la-storia-del-baldo-da-polsa": "brentonico-polsa-corno-della-paura",
+    "eremo-e-lago-di-san-colombano": "trambileno-eremo-lago-san-colombano",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

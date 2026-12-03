@@ -250,6 +250,12 @@
       ],
       "highPoint": 698
     },
+    "brentonico-polsa-corno-della-paura": {
+      "regions": [
+        "IT-32-TN-12"
+      ],
+      "highPoint": 1577
+    },
     "brixen-alto-sentiero-di-lazfons": {
       "regions": [
         "IT-32-BZ-08",
@@ -2629,11 +2635,23 @@
       ],
       "highPoint": 617
     },
+    "terragnolo-forra-del-lupo": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1488
+    },
     "ton-castel-thun": {
       "regions": [
         "IT-32-TN-17"
       ],
       "highPoint": 643
+    },
+    "trambileno-eremo-lago-san-colombano": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 307
     },
     "traversella-le-miniere": {
       "regions": [

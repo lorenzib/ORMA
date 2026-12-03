@@ -750,6 +750,18 @@
         "highPoint": 698
       }
     },
+    "brentonico-polsa-corno-della-paura": {
+      "highPoint": 1577,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1577
+      }
+    },
     "brixen-alto-sentiero-di-lazfons": {
       "highPoint": 2122,
       "recommended": {
@@ -8984,6 +8996,18 @@
         "highPoint": 617
       }
     },
+    "terragnolo-forra-del-lupo": {
+      "highPoint": 1488,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1488
+      }
+    },
     "thun-sigriswil-panoramabruecke-gumischlucht": {
       "highPoint": 798,
       "snow": {
@@ -9006,6 +9030,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 643
+      }
+    },
+    "trambileno-eremo-lago-san-colombano": {
+      "highPoint": 307,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 307
       }
     },
     "traversella-le-miniere": {

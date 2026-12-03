@@ -141,6 +141,8 @@
     ['Rovereto', 45.8900, 11.0400, 'Vallagarina', 'dolomites', 'trentino'],
     ['Pomarolo', 45.9266, 11.0460, 'Vallagarina', 'dolomites', 'trentino'],
     ['Brentonico', 45.8176, 10.9555, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Polsa (Brentonico)', 45.7793, 10.9435, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Zencheri (Terragnolo)', 45.8824, 11.1570, 'Vallagarina', 'dolomites', 'trentino'],
     ['Manzano (Mori)', 45.8647, 10.9499, 'Vallagarina', 'dolomites', 'trentino'],
     ['Nago (Nago-Torbole)', 45.8787, 10.8893, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Levico Terme', 46.0120, 11.3030, 'Valsugana', 'dolomites', 'trentino'],

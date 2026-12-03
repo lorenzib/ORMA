@@ -261,6 +261,11 @@
       "noSunShare": 0,
       "points": 18
     },
+    "brentonico-polsa-corno-della-paura": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "brixen-alto-sentiero-di-lazfons": {
       "hours": 7.8,
       "noSunShare": 0,
@@ -2856,6 +2861,11 @@
       "noSunShare": 0,
       "points": 19
     },
+    "terragnolo-forra-del-lupo": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "thun-sigriswil-panoramabruecke-gumischlucht": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -2863,6 +2873,11 @@
     },
     "ton-castel-thun": {
       "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "trambileno-eremo-lago-san-colombano": {
+      "hours": 3.4,
       "noSunShare": 0,
       "points": 20
     },

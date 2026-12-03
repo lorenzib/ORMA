@@ -870,6 +870,23 @@
       }
     },
     {
+      "id": "brentonico-polsa-corno-della-paura",
+      "approvedReviewId": "commons-brentonico-polsa-corno-della-paura-on-route",
+      "approvedAt": "2026-12-03T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-13833250.jpg",
+        "heroImage": "images/trails/trentino-13833250.jpg",
+        "imageAlt": "The round stone base of an old gun position on a grassy summit, with a low rock outcrop and a wire fence at the edge, under a grey sky",
+        "imageCredit": "The remains of the First World War gun position on the top of the Corno della Paura, on the detour",
+        "imageCreditText": "The remains of the First World War gun position on the top of the Corno della Paura, on the detour by Aesiae",
+        "imageCreator": "Aesiae",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Corno_della_Paura.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "brixen-alto-sentiero-di-lazfons",
       "approvedReviewId": "commons-brixen-alto-sentiero-di-lazfons-on-route",
       "approvedAt": "2026-11-02T12:00:00.000Z",
@@ -9582,6 +9599,23 @@
       }
     },
     {
+      "id": "terragnolo-forra-del-lupo",
+      "approvedReviewId": "commons-terragnolo-forra-del-lupo-on-route",
+      "approvedAt": "2026-12-03T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-17867511.jpg",
+        "heroImage": "images/trails/trentino-17867511.jpg",
+        "imageAlt": "A narrow path runs into a deep cleft between tall layered limestone walls topped with grass and bare trees, under a blue sky",
+        "imageCredit": "The trench of the Forra del Lupo, cut between the rock walls, on the walk",
+        "imageCreditText": "The trench of the Forra del Lupo, cut between the rock walls, on the walk by Llorenzi",
+        "imageCreator": "Llorenzi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Forra_del_Lupo_4.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "thun-sigriswil-panoramabruecke-gumischlucht",
       "approvedReviewId": "mapillary-thun-sigriswil-panoramabruecke-gumischlucht-on-route",
       "approvedAt": "2026-12-03T11:00:00.000Z",
@@ -9612,6 +9646,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ton_-_Castel_Thun_-_202209211115_3.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "trambileno-eremo-lago-san-colombano",
+      "approvedReviewId": "commons-trambileno-eremo-lago-san-colombano-on-route",
+      "approvedAt": "2026-12-03T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-66459793.jpg",
+        "heroImage": "images/trails/trentino-66459793.jpg",
+        "imageAlt": "A small white hermitage with a red-roofed bell tower sits at the foot of a huge streaked limestone cliff, above green woods",
+        "imageCredit": "The hermitage of San Colombano under its rock wall, on the walk",
+        "imageCreditText": "The hermitage of San Colombano under its rock wall, on the walk by Vid Pogacnik",
+        "imageCreator": "Vid Pogacnik",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:The_hermitage_of_San_Colombano.jpg",
         "imageSourceType": "licensed-source"
       }
     },

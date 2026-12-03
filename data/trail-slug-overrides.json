@@ -2998,6 +2998,21 @@
       "name": "Hills of the Bois de Finges",
       "slug": "bois-de-finges-hills-loop-sierre",
       "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
+    "terragnolo-forra-del-lupo": {
+      "name": "The Forra del Lupo trench loop from Zencheri",
+      "slug": "percorso-forra-del-lupo-da-zencheri",
+      "gloss": "a loop from Zencheri above the Terragnolo valley up through the wood to the Forra del Lupo, a long Austro-Hungarian First World War trench cut into the rock along the ridge between Terragnolo and Folgaria, past observation posts, caves and the ruins of the Serrada fort barracks, and back down to Zencheri"
+    },
+    "brentonico-polsa-corno-della-paura": {
+      "name": "The Monte Baldo peace path from Polsa: Corno della Paura and Monte Vignola",
+      "slug": "lungo-la-storia-del-baldo-da-polsa",
+      "gloss": "a loop from Polsa di Brentonico over the pastures of Malga Susine to the Bocca d’Ardole, with a short detour to the First World War tunnels and gun positions on the Corno della Paura, then along the old military road above the Adige valley to Monte Vignola and its Austrian forts, and an easy descent back to Polsa"
+    },
+    "trambileno-eremo-lago-san-colombano": {
+      "name": "The hermitage and lake of San Colombano",
+      "slug": "eremo-e-lago-di-san-colombano",
+      "gloss": "a walk from the road below Toldo in Trambileno up the rock-cut stairway of 102 steps to the hermitage of San Colombano, set in a cliff above the Leno gorge, then down through the wood past the dam and along the narrow turquoise lake of San Colombano to the Spino waterworks, and back the same way"
     }
   }
 }
