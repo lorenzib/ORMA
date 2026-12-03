@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "dents-du-midi-morgins-sentier-des-abeilles",
+  "distanceKm": 9.8,
+  "ascentM": 300,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1314
+    },
+    {
+      "km": 0.8,
+      "elev": 1360
+    },
+    {
+      "km": 1.5,
+      "elev": 1397
+    },
+    {
+      "km": 2.2,
+      "elev": 1446
+    },
+    {
+      "km": 3,
+      "elev": 1454
+    },
+    {
+      "km": 3.7,
+      "elev": 1487
+    },
+    {
+      "km": 4.5,
+      "elev": 1537
+    },
+    {
+      "km": 5.3,
+      "elev": 1551
+    },
+    {
+      "km": 6,
+      "elev": 1482
+    },
+    {
+      "km": 6.7,
+      "elev": 1457
+    },
+    {
+      "km": 7.5,
+      "elev": 1463
+    },
+    {
+      "km": 8.2,
+      "elev": 1387
+    },
+    {
+      "km": 9,
+      "elev": 1373
+    },
+    {
+      "km": 9.7,
+      "elev": 1319
+    },
+    {
+      "km": 9.8,
+      "elev": 1314
+    }
+  ]
+}

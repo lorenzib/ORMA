@@ -1209,6 +1209,12 @@
       ],
       "highPoint": 657
     },
+    "le-quadre-monte-casale": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 1606
+    },
     "ledro-land-art-pur": {
       "regions": [
         "IT-32-TN-18"
@@ -2339,6 +2345,13 @@
       ],
       "highPoint": 1203
     },
+    "plazze-di-tret-giro-del-lago": {
+      "regions": [
+        "IT-32-BZ-16",
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1623
+    },
     "pomarolo-savignano": {
       "regions": [
         "IT-32-TN-03"
@@ -2861,6 +2874,19 @@
         "IT-32-TN-17"
       ],
       "highPoint": 1167
+    },
+    "tret-lago-di-tret-anello": {
+      "regions": [
+        "IT-32-BZ-16",
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1704
+    },
+    "val-campelle-rifugio-caldenave": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 1783
     },
     "val-genova-nardis-lares": {
       "regions": [

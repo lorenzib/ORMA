@@ -127,8 +127,21 @@ function sh(cwd, command, args, { allowFail = false, input } = {}) {
 const gh = (args, opts) => sh(ROOT, 'gh', args, opts);
 const PR_FIELDS = 'number,title,body,headRefName,headRefOid,baseRefName,isDraft,labels,autoMergeRequest,files,statusCheckRollup';
 
+// Asking GitHub for files and checks on every open PR at once times out (HTTP 502),
+// so list them lightly, then read the heavy fields only for PRs that could ride.
+function ghJson(args, tries = 4) {
+  for (let i = 1; ; i++) {
+    const res = gh(args, { allowFail: i < tries });
+    if (res.ok) return JSON.parse(res.out);
+    sh(ROOT, 'sleep', [String(15 * i)]);
+  }
+}
 function openPrs() {
-  return JSON.parse(gh(['pr', 'list', '--repo', REPO, '--state', 'open', '--limit', '60', '--json', PR_FIELDS]).out);
+  const light = ghJson(['pr', 'list', '--repo', REPO, '--state', 'open', '--limit', '100', '--json', 'number,labels,autoMergeRequest,headRefName']);
+  return light
+    .filter(pr => !/^merge-train\//.test(pr.headRefName || '')
+      && ((pr.labels || []).some(l => (l.name || l) === LABEL) || pr.autoMergeRequest))
+    .map(pr => ghJson(['pr', 'view', String(pr.number), '--repo', REPO, '--json', PR_FIELDS]));
 }
 
 // ---------------------------------------------------------------- building
