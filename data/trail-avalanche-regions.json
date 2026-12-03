@@ -53,11 +53,25 @@
       ],
       "highPoint": 1240
     },
+    "alpbachtal-alpbacher-heimatweg": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-01"
+      ],
+      "highPoint": 1187
+    },
     "alpbachtal-berglsteiner-see": {
       "regions": [
         "AT-07-05"
       ],
       "highPoint": 762
+    },
+    "alpbachtal-kultour-burgenweg": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-01"
+      ],
+      "highPoint": 603
     },
     "alpbachtal-reintalersee-kramsach": {
       "regions": [

@@ -332,6 +332,9 @@
     ['Mösern', 47.3113, 11.1466, 'Seefeld plateau – Mösern', 'tyrol', 'innsbruck-land'],
     ['Reith bei Seefeld', 47.3010, 11.2010, 'Seefeld plateau – Reith', 'tyrol', 'innsbruck-land'],
     ['Baumkirchen', 47.3017, 11.5650, 'Hall-Wattens – Baumkirchen', 'tyrol', 'innsbruck-land'],
+    ['Alpbach', 47.3986, 11.9435, 'Alpbachtal – Alpbach', 'tyrol', 'kufstein'],
+    ['Rattenberg', 47.4394, 11.8976, 'Alpbachtal – Rattenberg', 'tyrol', 'kufstein'],
+    ['Khünburg', 46.6312, 13.4080, 'Gailtal – Khünburg', 'tyrol', 'hermagor'],
     // ---- Switzerland ----
     // Graubünden: the Engadin, Val Poschiavo and Val Bregaglia lie beside
     // Livigno and Valchiavenna, so these are village centres, not commune

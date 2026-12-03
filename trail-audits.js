@@ -90163,6 +90163,210 @@
       ],
       startPoint: { lat: 46.649942, lng: 11.86449, label: "Vì car park at the end of the asphalt road, the published start" },
       desc: "From the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows to the Göma pass under the Sas de Pütia, and back the same way: 5.5 km, 473 m of climb, about 3 h."
+    },
+    'alpbachtal-alpbacher-heimatweg': {
+      // Hand audit: 3 December 2026, verified on arrival (Tyrol and Carinthia, tourism boards on Outdooractive, screen of 2–3 December 2026; Austrian dog standard of 27 October 2026).
+      // Alpbachtal Tourismus on Outdooractive: “Alpbacher Heimatweg”, drawn on 59 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Alpbach (no commune lead order on oesterreich.gv.at; Tyrol default). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: 90 m along and across the L46 in the village; 1.25 km of village street (Mittlerer Höhenweg, Dorferwinkel) and 660 m of farm lane and unclassified road, 40% in all, under half; the rest forest and meadow path and gravel road, T1. Built on the board’s own loop, 5.1 km drawn against 5.2 km published.
+      // The stored line follows the board’s own line, 99% and 98%.
+      area: "Alpbach – Thierberg (Alpbachtal)",
+      distance: 5.2,
+      elevation: 200,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it: along the Mühlbach, up to the Thierberg and back over the meadows.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Alpbach tourist office in the village centre, by the Alpbach bus stop (line 620 from Brixlegg station), where Alpbachtal Tourismus starts the walk.",
+        "sequence": "Walk past the Hotel Alpbacherhof and over a small bridge, then turn left along the Mühlbachweg beside the stream to the road. Turn left, cross the bridge, walk 50 m towards the village and turn right uphill past the insect hotel to the barbecue area and playground with its small Kneipp pool. Follow the Lärchenweg to the Thierberg chapel, then keep straight on over meadows and through the forest, following the Heimatweg signs, past the Thierberg farms and back down to the village.",
+        "switches": "Past the Hotel Alpbacherhof and over the bridge; left along the Mühlbachweg to the road; left over the bridge and right uphill after 50 m; the Lärchenweg to the Thierberg chapel; straight on over meadows and forest on the Heimatweg signs back to the village.",
+        "sources": [
+          {
+            "label": "Alpbachtal, Alpbacher Heimatweg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/35343873",
+            "authority": "Alpbachtal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Old wooden houses in the centre of Alpbach, near the start (The wub on Wikimedia Commons, CC BY-SA 4.0), 9 July 2025, 3 m from the line.",
+        route: "Official loop of 5.2 km from Tourist office in the centre of Alpbach, as Alpbachtal Tourismus on Outdooractive publishes it; the stored line is drawn on 59 OSM ways along the published line, 5.1 km, with 99% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the Alpbach tourist office, walk past the Hotel Alpbacherhof, turn left along the Mühlbachweg, turn left over the bridge at the road and right uphill after 50 m to the playground, follow the Lärchenweg to the Thierberg chapel, and keep straight on along the Heimatweg signs back to the village.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.2 km, 200 m of climb (Alpbachtal Tourismus), between 950 m and 1,130 m. The line ORMA drew from the board’s own measures 5.1 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpbachtal Tourismus on Outdooractive, “Alpbacher Heimatweg” (its tour page, with figures and line)",
+          "Alpbach: no commune lead or muzzle order listed on oesterreich.gv.at (checked 2 December 2026)",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (59 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 32,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk starts in the village centre and crosses the main road (L46): keep your dog on a short lead there","The board warns that the paths are slippery when wet"],
+      terrainType: "Village lanes, meadow and forest paths",
+      shadeDescription: "Partly shaded: the forest path up from the Mühlbach is shaded; the village and the meadows round the Thierberg are open.",
+      terrainDescription: "A short loop round Alpbach, often called one of Austria’s most beautiful villages, with stations on its history, farming life and nature: along the Mühlbach stream, up through the forest to the Thierberg chapel and farms, and back over open meadows with views of the Großer Galtenberg.",
+      waterDescription: "The Mühlbach and the Höslbach run beside the path near the start, and the playground has a small Kneipp pool. Inns in the village at the end. Bring water and a bowl.",
+      dogNotes: "Alpbach has no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the tourist office in Alpbach, reached by bus 620 from Brixlegg station: about 5.2 km with 200 m of climb, about 1 h 30. The board recommends it all year.",
+      sourceLinks: [
+        { label: "Alpbachtal on Outdooractive, Alpbacher Heimatweg", url: "https://www.outdooractive.com/de/r/35343873" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.39855, lng: 11.943565, label: "Tourist office in the centre of Alpbach" },
+      desc: "A short loop from the centre of Alpbach along the Mühlbach and up to the Thierberg farms, and back over the meadows to the village, with stations on the village’s history and nature. 5.2 km, about 1 h 30."
+    },
+    'alpbachtal-kultour-burgenweg': {
+      // Hand audit: 3 December 2026, verified on arrival (Tyrol and Carinthia, tourism boards on Outdooractive, screen of 2–3 December 2026; Austrian dog standard of 27 October 2026).
+      // Alpbachtal Tourismus on Outdooractive: “KulTour – Burgenweg Alpbachtal”, drawn on 75 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Rattenberg and Radfeld (no commune lead order on oesterreich.gv.at), Brixlegg and Reith im Alpbachtal (commune pages with no lead order); Tyrol default. No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: 110 m along and across the B171 in two crossings (at the Marienhöhe and by the Matzentor), 40 m across other through roads; 2.4 km of residential street and 1.9 km of lanes and service roads in Rattenberg, Brixlegg and Mühlbichl (43%, under half); the rest path, park path, gravel road and the Inn cycle path. OSM grades about 1.95 km of path, from the Stadtberg chapel down to the Mariahilfbergl, as mountain_hiking (T2), and the board asks for sure-footedness there: caution line. Built on the board’s own loop, 10.2 km drawn against 10.2 km published.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Rattenberg – Brixlegg – Matzen (Alpbachtal)",
+      distance: 10.2,
+      elevation: 250,
+      hours: '3.25',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it: over the Stadtberg to Brixlegg, through the Matzen park and back along the Inn.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Kundler Tor, the town gate of Rattenberg, a short walk from Rattenberg station, where Alpbachtal Tourismus starts the walk.",
+        "sequence": "Climb the path beside the town wall and up the Stations of the Cross to the Stadtberg chapel in a forest clearing, about half an hour. At the junction above the clearing take the left-hand path uphill for another quarter of an hour, then down, partly over wooden bridges, to the Mariahilfbergl houses in Brixlegg. Follow the narrow lane signed Burgenweg uphill to the high point, then go right past the farm and steeply down to the school centre in Brixlegg. Turn right along the Badgasse to St. Bartholomew’s church in Mehrn, cross the Alpbach, go left and up over the Marienhöhe to the main road, cross it, and climb briefly to Mühlbichl. Follow the Burgenweg and Matzenpark signs past the Rolandsbogen ruins to Schloss Lipperheide, through the Matzen park between its ponds to Burg Matzen and Gut Matzen, right past the castle to the forest playground, and down past the tennis courts to the Matzentor. Cross the main road and follow the Inn cycle path back to Rattenberg.",
+        "switches": "Up beside the town wall to the Stadtberg chapel; left at the junction above it, then down to the Mariahilfbergl; the Burgenweg lane up, right past the farm and down to the school centre; right along the Badgasse to Mehrn church; over the Alpbach and the Marienhöhe; across the main road to Mühlbichl; the Burgenweg and Matzenpark signs to Schloss Lipperheide; through the park to Burg Matzen; down to the Matzentor; across the main road and along the Inn to Rattenberg.",
+        "sources": [
+          {
+            "label": "Alpbachtal, KulTour – Burgenweg Alpbachtal (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/56765823",
+            "authority": "Alpbachtal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The old town of Rattenberg, where the loop starts and ends (Bybbisch94, Christian Gebhardt on Wikimedia Commons, CC BY-SA 4.0), 31 August 2021, 1 m from the line.",
+        route: "Official loop of 10.2 km from The Kundler Tor, Rattenberg, as Alpbachtal Tourismus on Outdooractive publishes it; the stored line is drawn on 75 OSM ways along the published line, 10.2 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Kundler Tor in Rattenberg, climb beside the town wall to the Stadtberg chapel, keep left above it and go down to the Mariahilfbergl in Brixlegg, follow the Burgenweg signs over the high point and down to the school centre, take the Badgasse to Mehrn church, cross the Alpbach and the Marienhöhe to the main road, cross it to Mühlbichl, follow the Burgenweg and Matzenpark signs through the Matzen park past Schloss Lipperheide and Burg Matzen to the Matzentor, cross the main road, and walk back along the Inn cycle path to Rattenberg.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 10.2 km, 250 m of climb (Alpbachtal Tourismus), between 513 m and 688 m. The line ORMA drew from the board’s own measures 10.2 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpbachtal Tourismus on Outdooractive, “KulTour – Burgenweg Alpbachtal” (its tour page, with figures and line)",
+          "Rattenberg: no commune lead or muzzle order listed on oesterreich.gv.at (checked 2 December 2026)",
+          "Radfeld: no commune lead or muzzle order listed on oesterreich.gv.at (checked 2 December 2026)",
+          "Brixlegg: the commune page on oesterreich.gv.at lists no lead or muzzle order (checked 2 December 2026)",
+          "Reith im Alpbachtal: the commune page on oesterreich.gv.at lists no lead or muzzle order (checked 2 December 2026)",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (75 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 26,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From the Stadtberg chapel down to the Mariahilfbergl, about 2 km, the path is a narrow mountain path (T2) with wooden bridges, and the board asks for sure-footedness: keep your dog close and on a lead, and take care when it is wet or icy","The walk crosses the main road (B171) twice, at the Marienhöhe and by the Matzentor, and runs through the streets of Rattenberg and Brixlegg: keep your dog on a short lead there","The way back follows the Inn cycle path: keep your dog on a short lead and to the side for bikes"],
+      terrainType: "Town streets, forest paths, park paths and cycle path",
+      shadeDescription: "Mostly open: the path over the Stadtberg and the Matzen park are shaded, but the streets of Brixlegg and the Inn cycle path are in the sun.",
+      terrainDescription: "A loop from Rattenberg, Austria’s smallest town, over the forested Stadtberg with its little wooden chapel, down to Brixlegg past Schloss Lanegg and St. Bartholomew’s church, through the landscaped Matzen park with its ponds and nymphaeum, past Burg Matzen and Gut Matzen, and back along the Inn.",
+      waterDescription: "The ponds of the Matzen park and the Inn are on the way, but keep your dog out of the park’s ponds. The restaurant at Gut Matzen, and cafés in Brixlegg and Rattenberg. Bring water and a bowl.",
+      dogNotes: "Rattenberg, Brixlegg, Radfeld and Reith im Alpbachtal have no commune lead order on oesterreich.gv.at, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Kundler Tor in Rattenberg, a short walk from Rattenberg station: about 10.2 km with 250 m of climb, about 3 h 15, or about 4 h with stops. Go in dry weather for the path over the Stadtberg, and finish with a stroll through Rattenberg.",
+      sourceLinks: [
+        { label: "Alpbachtal on Outdooractive, KulTour – Burgenweg Alpbachtal", url: "https://www.outdooractive.com/de/r/56765823" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.439331, lng: 11.897578, label: "The Kundler Tor, Rattenberg" },
+      desc: "A loop from Rattenberg, Austria’s smallest town, over the Stadtberg to Brixlegg, through the Matzen park past its castles, and back along the Inn. 10.2 km, about 3 h 15."
+    },
+    'nassfeld-ruine-khuenburg': {
+      // Hand audit: 3 December 2026, verified on arrival (Tyrol and Carinthia, tourism boards on Outdooractive, screen of 2–3 December 2026; Austrian dog standard of 27 October 2026).
+      // NLW Tourismus (Nassfeld-Pressegger See, Lesachtal, Weissensee) on Outdooractive: “Ruine Khünburg RW_N15”, drawn there and back on 28 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Hermagor-Pressegger See (no lead order of its own in RIS; Carinthia default). Land Kärnten INSPIRE protected sites: none on the line; the nearest, the Landschaftsschutzgebiet Pressegger See, is 466 m away. Roads: 20 m under the B111 by the station; 1.26 km of village lane in Khünburg (32%, under half); the rest forest path and forest road, T1. Built on the board’s own line: up to the ruins and the Brunsbründl, round through the village, and back the same short way to the station, 3.9 km drawn against 4 km published.
+      // The stored line follows the board’s own line, 98% and 100%.
+      area: "Hermagor-Pressegger See – Khünburg (Gailtal)",
+      distance: 4,
+      elevation: 252,
+      hours: '1.42',
+      routeShape: 'lollipop',
+      routeShapeNote: "From the station to the first fork, one loop through the forest past the ruins and the Brunsbründl and back through the village, and the same short way back to the station, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Khünburg station on the Gailtal railway, with free parking, where NLW Tourismus starts the walk.",
+        "sequence": "Follow the asphalt side road under the B111. At the first fork turn left and follow the road uphill, keeping right at the next bend. At the crossing after the bend turn left, then at once right off the road onto the path heading north. Climb near the forest edge and the houses of Khünburg, keep right at the next junction, and follow the path east through the forest, straight on at several forks. At about 840 m the path meets a forest road: turn right, and soon reach the turn-off to the entrance of the Khünburg ruins. Carry on right along the forest road to a junction, turn right and follow the shortcuts down to the Brunsbründl spring. From the spring follow the path right, westwards, partly on the forest road and partly on shortcuts, out of the forest to the asphalt side road. Walk straight on through the houses back to the fork you passed on the way up, and return the same way to the station.",
+        "switches": "The side road under the B111; left at the first fork and uphill, right at the bend; left at the crossing and at once right onto the path north; right at the next junction and east through the forest; right on the forest road to the ruins; right at the next junction down to the Brunsbründl; right, westwards, out of the forest; straight on through the houses to the first fork and back to the station.",
+        "sources": [
+          {
+            "label": "NLW Tourismus, Ruine Khünburg RW_N15 (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/807044235",
+            "authority": "NLW Tourismus Marketing GmbH",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The gate into the outer courtyard of the Khünburg ruins (Muck on Wikimedia Commons, CC BY-SA 4.0), 29 June 2021, 8 m from the line.",
+        route: "Official one-way walk of 4 km from Khünburg station, Hermagor-Pressegger See, as NLW Tourismus (Nassfeld-Pressegger See, Lesachtal, Weissensee) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 28 OSM ways along the published line out and back, 3.9 km, with 98% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Khünburg station, take the side road under the B111, turn left at the first fork and uphill, keep right at the bend, turn left at the crossing and at once right onto the path north, keep right and follow the path east through the forest, turn right on the forest road to the Khünburg ruins, turn right at the next junction down to the Brunsbründl, go right, westwards, out of the forest, and walk straight on through the houses back to the first fork and the station.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4 km, 252 m of climb (NLW Tourismus), between 587 m and 837 m. The line ORMA drew from the board’s own measures 3.9 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "NLW Tourismus on Outdooractive, “Ruine Khünburg RW_N15” (its tour page, with figures and line)",
+          "Hermagor-Pressegger See has no lead order of its own (RIS, Carinthian municipal law: only its dog-tax, market and cemetery ordinances), so ORMA’s Carinthia default applies",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 3 December 2026): no national park, Natura 2000 site, nature reserve or landscape protection area on the line; the nearest, the Landschaftsschutzgebiet Pressegger See (LGBl. 89/1970), is 466 m away",
+          "OpenStreetMap ways along the board’s line (28 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 64,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk starts in the village of Khünburg and passes under the main road (B111): keep your dog on a short lead there","The ruins have old walls and a keep with steep stairs: keep your dog on a lead inside the ruins"],
+      terrainType: "Village lane, forest path and forest road",
+      shadeDescription: "Mostly shaded: the path and the forest road run through the forest at the foot of the Spitzegel; the village lanes at the start and end are open.",
+      terrainDescription: "A short family walk in the Gailtal from Khünburg station up through the forest at the foot of the Spitzegel group to the Khünburg castle ruins, first mentioned in 1189, with views over the Pressegger See and its reed and bog landscape, then on to the Brunsbründl spring and back through the village.",
+      waterDescription: "The Brunsbründl spring, about two thirds of the way. Inns in Khünburg and Hermagor nearby. Bring water and a bowl.",
+      dogNotes: "Hermagor-Pressegger See has no lead order of its own (RIS, Carinthian municipal law: only its dog-tax, market and cemetery ordinances); ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Start at Khünburg station, with free parking, reached by train from Villach or by bus: about 4 km with 252 m of climb, about 1 h 25. The ruins’ keep can be climbed in summer; the board recommends the walk all year.",
+      sourceLinks: [
+        { label: "NLW Tourismus on Outdooractive, Ruine Khünburg RW_N15", url: "https://www.outdooractive.com/de/r/807044235" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.631258, lng: 13.408336, label: "Khünburg station, Hermagor-Pressegger See" },
+      desc: "A short forest walk from Khünburg station up to the Khünburg castle ruins above the Pressegger See, on to the Brunsbründl spring and back through the village. 4 km, about 1 h 25."
     }
   };
 

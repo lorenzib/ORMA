@@ -105,6 +105,23 @@
       }
     },
     {
+      "id": "alpbachtal-alpbacher-heimatweg",
+      "approvedReviewId": "commons-alpbachtal-alpbacher-heimatweg-on-route",
+      "approvedAt": "2026-12-03T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpbach-heimatweg.jpg",
+        "heroImage": "images/trails/alpbach-heimatweg.jpg",
+        "imageAlt": "Old wooden farmhouses with carved balconies and flower boxes in a village square, cars parked in front, below forested slopes and grey rocky peaks",
+        "imageCredit": "Old wooden houses in the centre of Alpbach, near the start",
+        "imageCreditText": "Old wooden houses in the centre of Alpbach, near the start by The wub",
+        "imageCreator": "The wub",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Alpbach_184.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "alpbachtal-berglsteiner-see",
       "approvedReviewId": "commons-alpbachtal-berglsteiner-see-on-route",
       "approvedAt": "2026-12-02T14:00:00.000Z",
@@ -118,6 +135,23 @@
         "imageLicence": "CC0",
         "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Berglsteiner_See_from_SW.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "alpbachtal-kultour-burgenweg",
+      "approvedReviewId": "commons-alpbachtal-kultour-burgenweg-on-route",
+      "approvedAt": "2026-12-03T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpbachtal-kultour-burgenweg.jpg",
+        "heroImage": "images/trails/alpbachtal-kultour-burgenweg.jpg",
+        "imageAlt": "A cobbled old-town street lined with tall painted houses with flower boxes and café umbrellas, below a steep forested hill",
+        "imageCredit": "The old town of Rattenberg, where the loop starts and ends",
+        "imageCreditText": "The old town of Rattenberg, where the loop starts and ends by Bybbisch94, Christian Gebhardt",
+        "imageCreator": "Bybbisch94, Christian Gebhardt",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20210831.Rattenberg_(Tirol),_Altstadt.-012.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -5778,6 +5812,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Anaconda_Supertrail_am_Gardasee_-_panoramio_(7).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "nassfeld-ruine-khuenburg",
+      "approvedReviewId": "commons-nassfeld-ruine-khuenburg-on-route",
+      "approvedAt": "2026-12-03T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/nassfeld-ruine-khuenburg.jpg",
+        "heroImage": "images/trails/nassfeld-ruine-khuenburg.jpg",
+        "imageAlt": "A grassy path leading through an arched gateway in an old stone castle wall overgrown with moss and plants, among green trees",
+        "imageCredit": "The gate into the outer courtyard of the Khünburg ruins",
+        "imageCreditText": "The gate into the outer courtyard of the Khünburg ruins by Muck",
+        "imageCreator": "Muck",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Burgruine_Kh%C3%BCnburg-03-Eingang_Vorhof.jpg",
         "imageSourceType": "licensed-source"
       }
     },

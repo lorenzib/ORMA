@@ -3258,6 +3258,21 @@
       "name": "From Vì to the Göma pass",
       "slug": "vi-open-air-museum-goma-pass-and-back",
       "gloss": "a summer walk from the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows, past an open-air exhibition by a local artist, to the Göma pass under the Sas de Pütia, and back the same way"
+    },
+    "alpbachtal-alpbacher-heimatweg": {
+      "name": "The Heimatweg loop round Alpbach",
+      "slug": "alpbacher-heimatweg",
+      "gloss": "a loop from the tourist office in Alpbach along the Mühlbach and up through the forest to the Thierberg farms, and back over meadows to the village"
+    },
+    "alpbachtal-kultour-burgenweg": {
+      "name": "The KulTour castles loop from Rattenberg",
+      "slug": "kultour-burgenweg-alpbachtal",
+      "gloss": "a loop from the Kundler Tor in Rattenberg up the Stadtberg to its chapel, down to Brixlegg, through the Matzen park past Schloss Lipperheide and Burg Matzen, and back along the Inn"
+    },
+    "nassfeld-ruine-khuenburg": {
+      "name": "Up to the Khünburg ruins above the Pressegger See",
+      "slug": "ruine-khuenburg-rw-n15",
+      "gloss": "from Khünburg station up through the forest to the Khünburg castle ruins, on along the forest road to the Brunsbründl spring, and back through the houses of Khünburg"
     }
   }
 }

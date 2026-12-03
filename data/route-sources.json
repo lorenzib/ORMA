@@ -5929,6 +5929,30 @@
       "quote": "Distanza 2,8 km · Durata 1:31 h · Salita 473 m · Discesa 0 m · Punto più alto 2.110 m · Media · Periodo consigliato: mag–ott, dic · “Prima della baita Vaciara, il sentiero prosegue a destra fino al passo Göma.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T18:00:00.000Z"
+    },
+    "alpbachtal-alpbacher-heimatweg": {
+      "url": "https://www.outdooractive.com/de/r/35343873",
+      "publisher": "Alpbachtal Tourismus (on Outdooractive)",
+      "name": "Alpbacher Heimatweg",
+      "quote": "Leicht · Strecke 5,2 km · Dauer 1:30 h · Aufstieg 200 hm · Abstieg 200 hm · Beste Jahreszeit Jan–Dez · “Schöne Rundwanderung, bei der du mehr über die Heimat deiner Gastgeber erfahren wirst.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T20:00:00.000Z"
+    },
+    "alpbachtal-kultour-burgenweg": {
+      "url": "https://www.outdooractive.com/de/r/56765823",
+      "publisher": "Alpbachtal Tourismus (on Outdooractive)",
+      "name": "KulTour – Burgenweg Alpbachtal",
+      "quote": "Mittel · T2 · Strecke 10,2 km · Dauer 3:15 h · Aufstieg 250 hm · Abstieg 250 hm · Beste Jahreszeit Jan–Dez · “Auf diesem Wegabschnitt ist Trittsicherheit erforderlich!”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T20:00:00.000Z"
+    },
+    "nassfeld-ruine-khuenburg": {
+      "url": "https://www.outdooractive.com/de/r/807044235",
+      "publisher": "NLW Tourismus Marketing GmbH (on Outdooractive)",
+      "name": "Ruine Khünburg RW_N15",
+      "quote": "Leicht · Strecke 4 km · Dauer 1:25 h · Aufstieg 252 hm · Abstieg 252 hm · Beste Jahreszeit Jan–Dez · “Talnahe und dennoch idyllische Wanderung am Fuß der Spitzegelgruppe – mit herrlichem Blick auf den Pressegger See.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T20:00:00.000Z"
     }
   }
 }

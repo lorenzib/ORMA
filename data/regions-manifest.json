@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T19:42:12.176Z",
+  "generatedAt": "2026-12-03T20:26:19.685Z",
   "regions": {
     "dolomites": {
       "trailCount": 451,
@@ -775,8 +775,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 34,
-      "trails": "data/regions/tyrol-trails.js?v=566a118e37e2",
+      "trailCount": 37,
+      "trails": "data/regions/tyrol-trails.js?v=7f1681d617a4",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=0bbd094e44f4",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -811,7 +811,10 @@
         "seefeld-winterrundwanderung-moeserer-see": "data/trail-details/seefeld-winterrundwanderung-moeserer-see.js?v=91ff110ad8a8",
         "seefeld-wanderung-zur-wildmoosalm": "data/trail-details/seefeld-wanderung-zur-wildmoosalm.js?v=c16d8ab5a72c",
         "seefeld-winterrundwanderung-hoelltal": "data/trail-details/seefeld-winterrundwanderung-hoelltal.js?v=ac3985881195",
-        "hall-wattens-baumkirchner-tal": "data/trail-details/hall-wattens-baumkirchner-tal.js?v=7026d0f1adcb"
+        "hall-wattens-baumkirchner-tal": "data/trail-details/hall-wattens-baumkirchner-tal.js?v=7026d0f1adcb",
+        "alpbachtal-alpbacher-heimatweg": "data/trail-details/alpbachtal-alpbacher-heimatweg.js?v=acc5335b10b0",
+        "alpbachtal-kultour-burgenweg": "data/trail-details/alpbachtal-kultour-burgenweg.js?v=cadc44b566ef",
+        "nassfeld-ruine-khuenburg": "data/trail-details/nassfeld-ruine-khuenburg.js?v=39f76fb7dda4"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1606,6 +1609,9 @@
     "seefeld-wanderung-zur-wildmoosalm": "tyrol",
     "seefeld-winterrundwanderung-hoelltal": "tyrol",
     "hall-wattens-baumkirchner-tal": "tyrol",
+    "alpbachtal-alpbacher-heimatweg": "tyrol",
+    "alpbachtal-kultour-burgenweg": "tyrol",
+    "nassfeld-ruine-khuenburg": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2443,6 +2449,9 @@
     "kiens-hofern-rundweg": "hofern-circular-walk-kiens",
     "san-martin-vi-goma": "vi-open-air-museum-goma-pass-and-back",
     "kiens-murmeltierweg-gruensee": "marmot-trail-gruensee-hofern",
+    "alpbachtal-alpbacher-heimatweg": "alpbacher-heimatweg",
+    "alpbachtal-kultour-burgenweg": "kultour-burgenweg-alpbachtal",
+    "nassfeld-ruine-khuenburg": "ruine-khuenburg-rw-n15",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3221,6 +3230,9 @@
     "hofern-circular-walk-kiens": "kiens-hofern-rundweg",
     "vi-open-air-museum-goma-pass-and-back": "san-martin-vi-goma",
     "marmot-trail-gruensee-hofern": "kiens-murmeltierweg-gruensee",
+    "alpbacher-heimatweg": "alpbachtal-alpbacher-heimatweg",
+    "kultour-burgenweg-alpbachtal": "alpbachtal-kultour-burgenweg",
+    "ruine-khuenburg-rw-n15": "nassfeld-ruine-khuenburg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

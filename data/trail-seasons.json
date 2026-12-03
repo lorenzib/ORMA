@@ -108,6 +108,18 @@
         "highPoint": 1240
       }
     },
+    "alpbachtal-alpbacher-heimatweg": {
+      "highPoint": 1187,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1187
+      }
+    },
     "alpbachtal-berglsteiner-see": {
       "highPoint": 762,
       "snow": {
@@ -118,6 +130,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 762
+      }
+    },
+    "alpbachtal-kultour-burgenweg": {
+      "highPoint": 603,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 603
       }
     },
     "alpbachtal-reintalersee-kramsach": {
@@ -5279,6 +5303,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 500
+      }
+    },
+    "nassfeld-ruine-khuenburg": {
+      "highPoint": 858,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 858
       }
     },
     "nosellari-lago-di-lavarone": {

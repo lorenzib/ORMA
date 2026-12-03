@@ -526,8 +526,11 @@ describe('the existing-site verification boundary',()=>{
     // multisensory path.
     // Then 776 and 774 with Bruneck batch 2 (Tourismusverein Kiens and San
     // Vigilio Dolomites).
-    expect(catalogue).toHaveLength(776);
-    expect(currentSiteTrails(catalogue)).toHaveLength(774);
+    // Then 779 and 777 with two walks in the Alpbachtal (the Heimatweg
+    // round Alpbach, the KulTour castles loop from Rattenberg) and one in
+    // the Gailtal (up to the Khünburg ruins).
+    expect(catalogue).toHaveLength(779);
+    expect(currentSiteTrails(catalogue)).toHaveLength(777);
   });
 
   test('requires the artwork the public trail page needs',()=>{
