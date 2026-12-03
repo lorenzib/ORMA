@@ -403,6 +403,8 @@
     ['Cully', 46.4888, 6.7298, 'Lavaux', 'switzerland', 'vaud'],
     ['Epesses', 46.4911, 6.7484, 'Lavaux', 'switzerland', 'vaud'],
     ['Rivaz', 46.4767, 6.7787, 'Lavaux', 'switzerland', 'vaud'],
+    ['Wangs', 47.0314, 9.4311, 'Heidiland – Sarganserland', 'switzerland', 'st-gallen'],
+    ['Sargans', 47.0489, 9.4394, 'Heidiland – Sarganserland', 'switzerland', 'st-gallen'],
 
     // ---- Valle d'Aosta ----
     // Courmayeur and Chamonix are 15 km apart through the Mont Blanc tunnel,

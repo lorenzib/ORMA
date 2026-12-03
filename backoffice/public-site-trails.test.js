@@ -467,8 +467,10 @@ describe('the existing-site verification boundary',()=>{
     // loop on Lake Thun.
     // Then 725 and 723 with the hills loop in the Bois de Finges near
     // Sierre.
-    expect(catalogue).toHaveLength(725);
-    expect(currentSiteTrails(catalogue)).toHaveLength(723);
+    // Then 727 and 725 with the Pastor Künzle trail at Wangs and the
+    // Sargans – Mels vineyard path.
+    expect(catalogue).toHaveLength(727);
+    expect(currentSiteTrails(catalogue)).toHaveLength(725);
   });
 
   test('requires the artwork the public trail page needs',()=>{

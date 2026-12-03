@@ -205,6 +205,8 @@ window.ORMA_TRAIL_NAMES_IT = {
   "hautes-alpes-les-terrassettes": "Les Terrassettes dall’abbazia di Boscodon",
   "hautes-alpes-port-st-pierre": "Port Saint-Pierre da Le Sauze-du-Lac",
   "hautes-alpes-tour-du-bois": "Tour du Bois da La Bâtie-Vieille",
+  "heidiland-sargans-mels-wine-route": "Percorso del vino Sargans – Mels",
+  "heidiland-wangs-pfarrer-kuenzle": "Sentiero del parroco Künzle a Wangs",
   "interlaken-iseltwald-muoschbachweg": "Muoschbachweg da Iseltwald",
   "interlaken-iseltwald-panorama": "Anello panoramico di Iseltwald",
   "interlaken-iseltwald-senggflueweg": "Senggflueweg da Iseltwald",

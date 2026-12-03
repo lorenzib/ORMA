@@ -193,6 +193,8 @@
     'hautes-alpes-les-terrassettes': "Les Terrassettes from Boscodon Abbey",
     'hautes-alpes-port-st-pierre': "Port Saint-Pierre from Le Sauze-du-Lac",
     'hautes-alpes-tour-du-bois': "Tour du Bois from La Bâtie-Vieille",
+    'heidiland-sargans-mels-wine-route': "Sargans – Mels vineyard path",
+    'heidiland-wangs-pfarrer-kuenzle': "Pastor Künzle trail at Wangs",
     'interlaken-iseltwald-muoschbachweg': "Muoschbachweg from Iseltwald",
     'interlaken-iseltwald-panorama': "Iseltwald panorama loop",
     'interlaken-iseltwald-senggflueweg': "Senggflueweg from Iseltwald",

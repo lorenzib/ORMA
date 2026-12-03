@@ -2998,6 +2998,16 @@
       "name": "Hills of the Bois de Finges",
       "slug": "bois-de-finges-hills-loop-sierre",
       "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
+    "heidiland-wangs-pfarrer-kuenzle": {
+      "name": "Pastor Künzle trail at Wangs",
+      "slug": "wangs-pfarrer-kuenzle-trail-loop",
+      "gloss": "a herb-trail loop from Wangs, in the Sarganserland, up through Rüti onto the woodland path above the village, along the slope to Rappagugg and Vilters, and back past the old gravel-trap ponds of the Kiesfang, with panels on the medicinal plants of Pastor Johann Künzle"
+    },
+    "heidiland-sargans-mels-wine-route": {
+      "name": "Sargans – Mels vineyard path",
+      "slug": "sargans-mels-vineyard-path-and-back",
+      "gloss": "a short themed path through the vineyards below Sargans castle, from the Splee chapel in Sargans to the vineyards of Mels-Heiligkreuz, with panels on the vines and the wine of the two villages, walked there and back"
     }
   }
 }

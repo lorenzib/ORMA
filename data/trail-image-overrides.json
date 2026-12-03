@@ -3403,6 +3403,40 @@
       }
     },
     {
+      "id": "heidiland-sargans-mels-wine-route",
+      "approvedReviewId": "commons-heidiland-sargans-mels-wine-route-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sargans-castle-path.jpg",
+        "heroImage": "images/trails/sargans-castle-path.jpg",
+        "imageAlt": "A tall plastered castle keep with red shutters above a stone arch, a gravel lane and a grassy footpath leading up to it between autumn bushes under a blue sky",
+        "imageCredit": "Sargans castle from the north, on the vineyard path",
+        "imageCreditText": "Sargans castle from the north, on the vineyard path by Shesmax",
+        "imageCreator": "Shesmax",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Sargans._View_from_the_North._2014-11-01_17-59-04.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "heidiland-wangs-pfarrer-kuenzle",
+      "approvedReviewId": "commons-heidiland-wangs-pfarrer-kuenzle-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wangs-village-gonzen.jpg",
+        "heroImage": "images/trails/wangs-village-gonzen.jpg",
+        "imageAlt": "A village of houses and a white church with a slender spire on a gentle slope, the flat green Rhine valley beyond and a big grey limestone mountain with traces of snow on its top under a clear blue sky",
+        "imageCredit": "Wangs and its church from the slope above the village, with the Gonzen behind",
+        "imageCreditText": "Wangs and its church from the slope above the village, with the Gonzen behind by karico",
+        "imageCreator": "karico",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wangs_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "interlaken-iseltwald-muoschbachweg",
       "approvedReviewId": "commons-interlaken-iseltwald-muoschbachweg-on-route",
       "approvedAt": "2026-12-02T21:00:00.000Z",
