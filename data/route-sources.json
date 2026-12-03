@@ -5937,6 +5937,22 @@
       "quote": "Distanza 2,8 km · Durata 1:31 h · Salita 473 m · Discesa 0 m · Punto più alto 2.110 m · Media · Periodo consigliato: mag–ott, dic · “Prima della baita Vaciara, il sentiero prosegue a destra fino al passo Göma.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T18:00:00.000Z"
+    },
+    "paganella-giro-lago-di-andalo": {
+      "url": "https://www.outdooractive.com/it/r/27327274",
+      "publisher": "Visit Paganella – APT Dolomiti Paganella (on Outdooractive)",
+      "name": "Giro del lago di Andalo",
+      "quote": "Facile · Distanza 2,3 km · Durata 0:23 h · Salita 19 m · Discesa 19 m · Punto più alto 1.020 m · Punto più basso 1.001 m · “Un giro ad anello pianeggiante attorno al lago carsico di Andalo”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T21:40:00.000Z"
+    },
+    "paganella-fai-sentiero-ardito-alberto": {
+      "url": "https://www.outdooractive.com/it/r/19079608",
+      "publisher": "Visit Paganella – APT Dolomiti Paganella (on Outdooractive)",
+      "name": "Sentiero Ardito Alberto",
+      "quote": "Facile · Distanza 4,9 km · Durata 1:45 h · Salita 197 m · Discesa 198 m · Punto più alto 1.062 m · Punto più basso 945 m · “Una passeggiata con poca pendenza immersi nella pineta di Fai della Paganella”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T21:40:00.000Z"
     }
   }
 }

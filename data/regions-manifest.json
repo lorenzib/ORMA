@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T20:59:10.839Z",
+  "generatedAt": "2026-12-03T21:47:02.355Z",
   "regions": {
     "dolomites": {
-      "trailCount": 451,
-      "trails": "data/regions/dolomites-trails.js?v=81c086f88400",
+      "trailCount": 453,
+      "trails": "data/regions/dolomites-trails.js?v=b0263c038bdf",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -456,6 +456,8 @@
         "kiens-hofern-rundweg": "data/trail-details/kiens-hofern-rundweg.js?v=97af2c4b2d1e",
         "san-martin-vi-goma": "data/trail-details/san-martin-vi-goma.js?v=2bf2c297bb6e",
         "kiens-murmeltierweg-gruensee": "data/trail-details/kiens-murmeltierweg-gruensee.js?v=20f79c257d5e",
+        "paganella-giro-lago-di-andalo": "data/trail-details/paganella-giro-lago-di-andalo.js?v=44a3200ed52b",
+        "paganella-fai-sentiero-ardito-alberto": "data/trail-details/paganella-fai-sentiero-ardito-alberto.js?v=5ab13ffe5c88",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1340,6 +1342,8 @@
     "kiens-hofern-rundweg": "dolomites",
     "san-martin-vi-goma": "dolomites",
     "kiens-murmeltierweg-gruensee": "dolomites",
+    "paganella-giro-lago-di-andalo": "dolomites",
+    "paganella-fai-sentiero-ardito-alberto": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2443,6 +2447,8 @@
     "kiens-hofern-rundweg": "hofern-circular-walk-kiens",
     "san-martin-vi-goma": "vi-open-air-museum-goma-pass-and-back",
     "kiens-murmeltierweg-gruensee": "marmot-trail-gruensee-hofern",
+    "paganella-giro-lago-di-andalo": "andalo-lake-circuit",
+    "paganella-fai-sentiero-ardito-alberto": "fai-della-paganella-sentiero-ardito-alberto",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3221,6 +3227,8 @@
     "hofern-circular-walk-kiens": "kiens-hofern-rundweg",
     "vi-open-air-museum-goma-pass-and-back": "san-martin-vi-goma",
     "marmot-trail-gruensee-hofern": "kiens-murmeltierweg-gruensee",
+    "andalo-lake-circuit": "paganella-giro-lago-di-andalo",
+    "fai-della-paganella-sentiero-ardito-alberto": "paganella-fai-sentiero-ardito-alberto",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

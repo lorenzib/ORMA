@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paganella-fai-sentiero-ardito-alberto",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.9,
+    "ascentM": 197,
+    "highestPointM": 1098,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 96
+  },
+  "trailhead": {
+    "lat": 46.1769,
+    "lng": 11.05352,
+    "label": "Passo Santel (the lift car park), Fai della Paganella, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1755031,
+      "lng": 11.0531235,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.18039,
+      "lng": 11.0673504,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1808278,
+      "lng": 11.0702973,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "At Passo Santel the path crosses the SP64 road: keep your dog on a short lead there.",
+    "The slope drops away to the Adige valley below the path: keep your dog close at the viewpoints.",
+    "In winter the path can be icy or snowy at about 1,000 m: wear boots with a good grip.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Sentiero Ardito Alberto at Fai della Paganella": "Il Sentiero Ardito Alberto a Fai della Paganella",
+    "Passo Santel (the lift car park), Fai della Paganella, the published start": "Il Passo Santel (parcheggio degli impianti), Fai della Paganella, la partenza indicata",
+    "At Passo Santel the path crosses the SP64 road: keep your dog on a short lead there.": "Al Passo Santel il sentiero attraversa la strada SP64: lì tieni il cane al guinzaglio corto.",
+    "The slope drops away to the Adige valley below the path: keep your dog close at the viewpoints.": "Sotto il sentiero il versante scende verso la valle dell’Adige: tieni il cane vicino a te ai punti panoramici.",
+    "In winter the path can be icy or snowy at about 1,000 m: wear boots with a good grip.": "D’inverno il sentiero può essere ghiacciato o innevato a circa 1.000 m: indossa scarponi con buona presa."
+  }
+}

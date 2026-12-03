@@ -3258,6 +3258,16 @@
       "name": "From Vì to the Göma pass",
       "slug": "vi-open-air-museum-goma-pass-and-back",
       "gloss": "a summer walk from the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows, past an open-air exhibition by a local artist, to the Göma pass under the Sas de Pütia, and back the same way"
+    },
+    "paganella-giro-lago-di-andalo": {
+      "name": "Around the Lago di Andalo",
+      "slug": "andalo-lake-circuit",
+      "gloss": "a flat, barrier-free loop on a paved path around the karst Lago di Andalo, whose water comes and goes with the seasons at the foot of the Piz Galin, with wooden terraces over the water and views of the Brenta peaks"
+    },
+    "paganella-fai-sentiero-ardito-alberto": {
+      "name": "The Sentiero Ardito Alberto at Fai della Paganella",
+      "slug": "fai-della-paganella-sentiero-ardito-alberto",
+      "gloss": "a gently sloping path through the pine wood of Fai della Paganella, from Passo Santel to Fontana Bianca at the southern end of the village and back, with fountains on the way"
     }
   }
 }

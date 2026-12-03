@@ -2384,6 +2384,12 @@
       ],
       "highPoint": 1065
     },
+    "paganella-fai-sentiero-ardito-alberto": {
+      "regions": [
+        "IT-32-TN-11"
+      ],
+      "highPoint": 1098
+    },
     "paganella-giro-del-lago-di-molveno": {
       "regions": [
         "IT-32-TN-05",
@@ -2396,6 +2402,12 @@
         "IT-32-TN-11"
       ],
       "highPoint": 295
+    },
+    "paganella-giro-lago-di-andalo": {
+      "regions": [
+        "IT-32-TN-05"
+      ],
+      "highPoint": 1050
     },
     "paganella-passeggiata-del-ciclamino": {
       "regions": [

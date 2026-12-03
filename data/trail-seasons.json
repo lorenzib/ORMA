@@ -8037,6 +8037,18 @@
         }
       }
     },
+    "paganella-fai-sentiero-ardito-alberto": {
+      "highPoint": 1098,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1098
+      }
+    },
     "paganella-giro-del-lago-di-molveno": {
       "highPoint": 960,
       "recommended": {
@@ -8083,6 +8095,18 @@
           "url": "https://www.outdooractive.com/it/r/805497810",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "paganella-giro-lago-di-andalo": {
+      "highPoint": 1050,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1050
       }
     },
     "paganella-passeggiata-del-ciclamino": {

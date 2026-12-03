@@ -90641,6 +90641,139 @@
       ],
       startPoint: { lat: 46.649942, lng: 11.86449, label: "Vì car park at the end of the asphalt road, the published start" },
       desc: "From the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows to the Göma pass under the Sas de Pütia, and back the same way: 5.5 km, 473 m of climb, about 3 h."
+    },
+    'paganella-giro-lago-di-andalo': {
+      // Hand audit: 3 December 2026, verified on arrival (Visit Paganella batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 67)).
+      // Visit Paganella on Outdooractive: “Giro del lago di Andalo”, drawn on 8 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it (2.3 km, 19 m up and down, 0:23 h, Facile); drawn 2.25 km. The line is a lollipop: the 0.3 km path from the car park to the lake is walked again on the way back, as the board’s own line goes (walkedTwice rule). The board’s 0:23 h is brisk for 2.3 km; ORMA’s own estimate (DIN 33466) is about 0:36. Commune: Andalo over the whole line (Nominatim); no commune police or animal regulation with a dog rule found online. No protected area on OSM around the lake; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: none walked (the first metres are on the Via del Parco access lane). Surface: paving stones for the whole loop (OSM); the page calls the main path “fondo cementato”. Shade 0% on OSM woods. Photo: the lake from the path on its north side, Commons, 3 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lago di Andalo, Andalo",
+      distance: 2.3,
+      elevation: 19,
+      hours: '0.38',
+      routeShape: 'loop',
+      routeShapeNote: "A loop around the Lago di Andalo, as Visit Paganella draws it, with the short path from the car park walked both ways.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park in the centre of Andalo, by the swimming pool or the sports centre, as the tourist board says.",
+        "sequence": "From the car park take the paved path down to the Lago di Andalo and walk the loop around the lake, on the main paved path. A nature trail beside it leads to the shore and to the wooden terraces over the water. Close the loop and return to the car park the way you came.",
+        "switches": "The paved path from the car park to the lake; the paved loop around the Lago di Andalo; back to the car park the same way.",
+        "sources": [
+          {
+            "label": "Visit Paganella, Giro del lago di Andalo (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/27327274",
+            "authority": "Visit Paganella – APT Dolomiti Paganella",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lago di Andalo from the path around it (Giorgio Galeotti on Wikimedia Commons, CC BY-SA 4.0), 2 June 2025, 3 m from the line.",
+        route: "Official loop of 2.3 km from The car parks by the swimming pool and sports centre in Andalo, the published parking, as Visit Paganella on Outdooractive publishes it; the stored line is drawn on 8 OSM ways along the published line, 2.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car parks by the sports centre in Andalo on the paved path to the Lago di Andalo, around the lake on the main paved loop, and back to the car park.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 11128619723).",
+        elevation: "Official: 2.3 km, 19 m up and down, 0:23 h, Facile, between 1,001 m and 1,020 m (Visit Paganella on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit Paganella, “Giro del lago di Andalo” (Outdooractive tour 27327274, with figures, directions and line)",
+          "Comune di Andalo: no police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (8 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["There is no shade on the loop: on hot days walk early or late, and carry water for your dog","The lake’s ecosystem is delicate, the board says: keep your dog on the path and out of the water and the reeds, where birds rest","The gates to the wooden terraces are closed in bad weather: stay off them then"],
+      terrainType: "Flat paved lakeside path",
+      shadeDescription: "No shade: an open grassy basin around the lake.",
+      terrainDescription: "A flat loop to walk without hurry. The karst Lago di Andalo fills and empties with the seasons at the foot of the Piz Galin; the main path is paved and barrier-free, and a nature trail beside it reaches the shore and wooden terraces over the water, good for watching birds, with the Brenta peaks behind. Bicycles are not allowed on the nature trail.",
+      waterDescription: "A drinking fountain is mapped by the lake (OSM), and Andalo’s cafés are a few minutes away. In a dry season the lake itself may be almost empty. Bring a bowl for your dog.",
+      dogNotes: "The lake is a delicate habitat where birds rest: keep your dog on the path and out of the water.",
+      tips: "Park by the swimming pool or the sports centre in Andalo: 2.3 km around the lake, flat, half an hour at an easy pace. The nature trail is fine with a pushchair as far as the second terrace. How much water you find depends on the season.",
+      sourceLinks: [
+        { label: "Visit Paganella, Giro del lago di Andalo (Outdooractive)", url: "https://www.outdooractive.com/it/r/27327274" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.31, note: "The paved path from the car park down to the lake on the way out, as the board’s own line goes." },
+        { from: 1.94, to: 2.25, note: "The same path back up to the car park at the end." }
+      ],
+      startPoint: { lat: 46.170148, lng: 11.004854, label: "The car parks by the swimming pool and sports centre in Andalo, the published parking" },
+      desc: "A flat, paved loop around the karst Lago di Andalo, whose water comes and goes with the seasons, with wooden terraces over the water and the Brenta peaks behind. 2.3 km, about half an hour."
+    },
+    'paganella-fai-sentiero-ardito-alberto': {
+      // Hand audit: 3 December 2026, verified on arrival (Visit Paganella batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 67)).
+      // Visit Paganella on Outdooractive: “Sentiero Ardito Alberto”, drawn there and back on 8 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes from Passo Santel to Fontana Bianca and back, and its 4.9 km already includes the return (197 m up, 198 m down; no doubling); drawn 4.88 km, 98% of it walked twice. Commune: Fai della Paganella over the whole line (Nominatim, 3 of 3 points); no commune police or animal regulation with a dog rule found online. No protected area on OSM along the line; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: the path crosses the SP64 (Via Rolando Cembran) at Passo Santel, about 65 m beside it each way; the rest is the footpath “Sentiero Ardito Alberto” (OSM sac_scale hiking, T1; unpaved). Shade 96% on OSM woods. Recommended all year on the board’s page. Photo: the Adige valley from the path, Commons, 35 m from the line, taken in January.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo Santel – Fontana Bianca, Fai della Paganella",
+      distance: 4.9,
+      elevation: 197,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path, as Visit Paganella draws it: from Passo Santel to Fontana Bianca and back (4.9 km in all, 1:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park at Santel, at the ski-lift car park above Fai della Paganella, or in the village centre, as the tourist board says.",
+        "sequence": "From Passo Santel, past the little church of Santa Libera, go down a few steps to the start of the path. Follow the Sentiero Ardito Alberto through the pine wood to Fontana Bianca, by the petrol station at the southern end of the village. Come back the same way to Passo Santel.",
+        "switches": "The steps after the church of Santa Libera at Passo Santel; the Sentiero Ardito Alberto through the pine wood to Fontana Bianca, by the petrol station; back the same way.",
+        "sources": [
+          {
+            "label": "Visit Paganella, Sentiero Ardito Alberto (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/19079608",
+            "authority": "Visit Paganella – APT Dolomiti Paganella",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Adige valley from the path at Fai della Paganella, in winter (Giorgio Galeotti on Wikimedia Commons, CC BY-SA 4.0), 2 January 2025, 35 m from the line.",
+        route: "Official one-way walk of 4.9 km from Passo Santel (the lift car park), Fai della Paganella, as Visit Paganella on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 8 OSM ways along the published line out and back, 4.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Passo Santel, down the steps after the church of Santa Libera, on the Sentiero Ardito Alberto through the pine wood to Fontana Bianca at the southern end of Fai della Paganella, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.4, km 1.7 (OSM nodes 434132753, 1249155850, 2431035567).",
+        elevation: "Official: 4.9 km there and back, 197 m up and 198 m down, 1:45 h, Facile, between 945 m and 1,062 m (Visit Paganella on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit Paganella, “Sentiero Ardito Alberto” (Outdooractive tour 19079608, with figures, directions and line)",
+          "Comune di Fai della Paganella: no police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (8 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["At Passo Santel the path crosses the SP64 road: keep your dog on a short lead there","The slope drops away to the Adige valley below the path: keep your dog close at the viewpoints","In winter the path can be icy or snowy at about 1,000 m: wear boots with a good grip"],
+      terrainType: "Woodland footpath",
+      shadeDescription: "Shaded almost all the way: the pine wood of Fai della Paganella.",
+      terrainDescription: "An easy walk with little slope in the pine wood of Fai della Paganella. From Passo Santel the path runs along the wooded edge of the plateau, above the Adige valley, to Fontana Bianca at the southern end of the village, with fountains on the way to fill your bottle.",
+      waterDescription: "Fountains with spring water stand along the path, the board says: fill your bottle there. Bring a bowl for your dog.",
+      dogNotes: "The path is in the shade nearly all the way and has fountains: a good walk for a warm day.",
+      tips: "Park at Santel or in the village: 4.9 km there and back with about 200 m of climb in all, 1 h 45. A good walk for a hot day, in the shade nearly all the way. If you start in the village, Fontana Bianca by the petrol station is the other end of the path.",
+      sourceLinks: [
+        { label: "Visit Paganella, Sentiero Ardito Alberto (Outdooractive)", url: "https://www.outdooractive.com/it/r/19079608" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.1769, lng: 11.05352, label: "Passo Santel (the lift car park), Fai della Paganella, the published start" },
+      desc: "An easy, shaded path with little slope through the pine wood of Fai della Paganella, from Passo Santel to Fontana Bianca and back, with fountains on the way. 4.9 km, about 1 h 45."
     }
   };
 

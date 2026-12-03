@@ -8703,6 +8703,23 @@
       }
     },
     {
+      "id": "paganella-fai-sentiero-ardito-alberto",
+      "approvedReviewId": "commons-paganella-fai-sentiero-ardito-alberto-on-route",
+      "approvedAt": "2026-12-03T21:40:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/paganella-19079608.jpg",
+        "heroImage": "images/trails/paganella-19079608.jpg",
+        "imageAlt": "A view from a wooded slope with bare branches down a deep valley to a river and a wide plain, between dark rock walls under heavy clouds with shafts of light",
+        "imageCredit": "The Adige valley from the path at Fai della Paganella, in winter",
+        "imageCreditText": "The Adige valley from the path at Fai della Paganella, in winter by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_d'Adige_-_Fai_della_Paganella,_Trento,_Italia_-_2_Gennaio_2025_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "paganella-giro-del-lago-di-molveno",
       "approvedReviewId": "commons-paganella-giro-del-lago-di-molveno-on-route",
       "approvedAt": "2026-10-28T08:00:00.000Z",
@@ -8733,6 +8750,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Toresela_facciata.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "paganella-giro-lago-di-andalo",
+      "approvedReviewId": "commons-paganella-giro-lago-di-andalo-on-route",
+      "approvedAt": "2026-12-03T21:40:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/paganella-27327274.jpg",
+        "heroImage": "images/trails/paganella-27327274.jpg",
+        "imageAlt": "A shallow grey-blue lake in a wide grassy basin between wooded slopes, with a village at its far end under heavy clouds",
+        "imageCredit": "The Lago di Andalo from the path around it",
+        "imageCreditText": "The Lago di Andalo from the path around it by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_di_Andalo_-_Andalo,_Trento,_Italia_-_2_Giugno_2025_01.jpg",
         "imageSourceType": "licensed-source"
       }
     },
