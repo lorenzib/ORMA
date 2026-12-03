@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "le-quadre-monte-casale",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.5,
+    "ascentM": 171,
+    "highestPointM": 1606,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 46.028999,
+    "lng": 10.914972,
+    "label": "The car park at Le Quadre below Monte Casale, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Monte Casale drops in steep cliffs on the Sarca valley side: keep your dog on a lead at the summit and the viewpoint.",
+    "OSM marks parts of the track as a mountain path (T2): wear proper shoes on the steeper stretch to the hut.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Casale from Le Quadre": "Monte Casale da Le Quadre",
+    "The car park at Le Quadre below Monte Casale, the published start": "Il parcheggio di Le Quadre sotto il Monte Casale, la partenza ufficiale",
+    "Monte Casale drops in steep cliffs on the Sarca valley side: keep your dog on a lead at the summit and the viewpoint.": "Il Monte Casale scende con pareti ripide verso la valle del Sarca: tieni il cane al guinzaglio in vetta e al punto panoramico.",
+    "OSM marks parts of the track as a mountain path (T2): wear proper shoes on the steeper stretch to the hut.": "OSM segna parte della strada come sentiero di montagna (T2): porta scarpe adatte nel tratto più ripido verso il rifugio."
+  }
+}

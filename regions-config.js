@@ -152,6 +152,8 @@
     ['Mezzolombardo', 46.2100, 11.0908, 'Piana Rotaliana', 'dolomites', 'trentino'],
     ['Albiano', 46.1403, 11.1939, 'Val di Cembra', 'dolomites', 'trentino'],
     ['Malga Bissina (Valdaone)', 46.0517, 10.5131, 'Giudicarie', 'dolomites', 'trentino'],
+    ['Val Campelle – Ponte Rio Caserine (Scurelle)', 46.1488, 11.5195, 'Valsugana', 'dolomites', 'trentino'],
+    ['Monte Casale – Le Quadre (Comano Terme)', 46.0290, 10.9150, 'Giudicarie', 'dolomites', 'trentino'],
 
     // ---- Savoy ----
     ['Chamonix-Mont-Blanc', 45.9237, 6.8694, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],

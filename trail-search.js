@@ -106,6 +106,18 @@
     ['lago di resia', 'reschensee'],
     ['dolomites', 'dolomiti', 'dolomiten'],
     ['south tyrol', 'alto adige', 'sudtirol'],
+    ['upper engadin', 'alta engadina', 'oberengadin', 'engiadin ota'],
+    ['lower engadin', 'bassa engadina', 'unterengadin', 'engiadina bassa'],
+    ['val mustair', 'val monastero', 'munstertal'],
+    ['lake como', 'lago di como', 'lario'],
+    ['lake maggiore', 'lago maggiore', 'verbano'],
+    ['lake garda', 'lago di garda', 'gardasee', 'benaco'],
+    ['lake thun', 'lago di thun', 'thunersee'],
+    ['turin hills', 'collina di torino'],
+    ['brianza hills', 'colline della brianza'],
+    ['lake iseo', 'lago d iseo', 'lago di iseo', 'sebino'],
+    ['bergamo hills', 'colli di bergamo'],
+    ['genova hills', 'colline di genova', 'genoa hills'],
   ];
 
   function fold(value){

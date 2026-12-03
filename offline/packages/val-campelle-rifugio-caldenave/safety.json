@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "val-campelle-rifugio-caldenave",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 437,
+    "highestPointM": 1783,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 46.148772,
+    "lng": 11.519473,
+    "label": "The Ponte Rio Caserine in the Val Campelle, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1481185,
+      "lng": 11.5227132,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "APT Valsugana e Lagorai grades the walk Media, and most of the mule track is a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Val Campelle to the Rifugio Caldenave": "Dalla Val Campelle al Rifugio Caldenave",
+    "The Ponte Rio Caserine in the Val Campelle, the published start": "Il Ponte Rio Caserine in Val Campelle, la partenza ufficiale",
+    "APT Valsugana e Lagorai grades the walk Media, and most of the mule track is a mountain path (T2): wear proper shoes and take it slowly with your dog.": "L’APT Valsugana e Lagorai classifica il percorso Media, e gran parte della mulattiera è sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane."
+  }
+}
