@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kiens-murmeltierweg-gruensee",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.01,
+    "ascentM": 703,
+    "highestPointM": 2192,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 63
+  },
+  "trailhead": {
+    "lat": 46.83869,
+    "lng": 11.837383,
+    "label": "Gelenke car park above Hofern, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The last 1.4 km to the lake is a mountain path (T2), narrower and stonier: wear proper boots and keep your dog close.",
+    "Cattle graze the alms in summer: keep your dog on a short lead and give the herds a wide berth.",
+    "Marmots live along the trail: keep your dog on the lead so it does not chase them into their burrows.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Marmot trail to the Grünsee": "Sentiero delle marmotte al Lago Verde",
+    "Gelenke car park above Hofern, the published start": "Il parcheggio Gelenke sopra Corti, la partenza ufficiale",
+    "The last 1.4 km to the lake is a mountain path (T2), narrower and stonier: wear proper boots and keep your dog close.": "L’ultimo 1,4 km fino al lago è sentiero di montagna (T2), più stretto e sassoso: porta scarponi adatti e tieni il cane vicino.",
+    "Cattle graze the alms in summer: keep your dog on a short lead and give the herds a wide berth.": "D’estate le mucche pascolano sulle malghe: tieni il cane al guinzaglio corto e passa largo dalle mandrie.",
+    "Marmots live along the trail: keep your dog on the lead so it does not chase them into their burrows.": "Lungo il sentiero vivono le marmotte: tieni il cane al guinzaglio perché non le insegua fino alle tane."
+  }
+}

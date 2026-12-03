@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "heidiland-sargans-mels-wine-route",
+  "distanceKm": 6.9,
+  "ascentM": 303,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 510
+    },
+    {
+      "km": 0.6,
+      "elev": 568
+    },
+    {
+      "km": 1.1,
+      "elev": 501
+    },
+    {
+      "km": 1.6,
+      "elev": 536
+    },
+    {
+      "km": 2.1,
+      "elev": 555
+    },
+    {
+      "km": 2.6,
+      "elev": 525
+    },
+    {
+      "km": 3.2,
+      "elev": 512
+    },
+    {
+      "km": 3.7,
+      "elev": 515
+    },
+    {
+      "km": 4.3,
+      "elev": 525
+    },
+    {
+      "km": 4.8,
+      "elev": 562
+    },
+    {
+      "km": 5.3,
+      "elev": 521
+    },
+    {
+      "km": 5.8,
+      "elev": 556
+    },
+    {
+      "km": 6.4,
+      "elev": 568
+    },
+    {
+      "km": 6.9,
+      "elev": 505
+    }
+  ]
+}

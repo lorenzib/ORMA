@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sassom-monte-corno-battisti",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.3,
+    "ascentM": 434,
+    "highestPointM": 1744,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 45.830283,
+    "lng": 11.118911,
+    "label": "The Sassom car park above Trambileno, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "APT Rovereto Vallagarina Monte Baldo grades the walk Media; the last stretch crosses the head of the steep Vallone dei Foxi and is moderately exposed: keep your dog on a short lead and close to you there.",
+    "The summit is full of First World War tunnels and trenches with open drops: keep your dog on its lead and out of the tunnels.",
+    "OSM marks parts of the path as a mountain path (T2): wear proper shoes and take it slowly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Corno Battisti from the Sassom car park": "Monte Corno Battisti dal parcheggio del Sassom",
+    "The Sassom car park above Trambileno, the published start": "Il parcheggio del Sassom sopra Trambileno, la partenza ufficiale",
+    "APT Rovereto Vallagarina Monte Baldo grades the walk Media; the last stretch crosses the head of the steep Vallone dei Foxi and is moderately exposed: keep your dog on a short lead and close to you there.": "L’APT Rovereto Vallagarina Monte Baldo classifica il percorso Media; l’ultimo tratto attraversa la testata del ripido Vallone dei Foxi ed è moderatamente esposto: tieni il cane al guinzaglio corto e vicino a te.",
+    "The summit is full of First World War tunnels and trenches with open drops: keep your dog on its lead and out of the tunnels.": "La cima è piena di gallerie e trincee della Grande Guerra con salti aperti: tieni il cane al guinzaglio e fuori dalle gallerie.",
+    "OSM marks parts of the path as a mountain path (T2): wear proper shoes and take it slowly.": "OSM segna parte del sentiero come sentiero di montagna (T2): porta scarpe adatte e procedi con calma."
+  }
+}
