@@ -1,5 +1,6 @@
 (function(global){
   'use strict';
+  function placeName(name){ var i18n = typeof window !== 'undefined' && window.DoloPawsI18n; return name && i18n && typeof i18n.phrase === 'function' ? i18n.phrase(String(name)) : String(name || ''); }
 
   // SOCIAL-07 — the dog passport as a picture to share: the dog's ID, the
   // valley visas and the trail stamps, drawn in the Trail Tale card's look
@@ -203,7 +204,7 @@
       roundRect(ctx, -vw / 2 + 8, -vh / 2 + 6, vw - 16, vh - 12, i % 2 ? 40 : 14);
       ctx.lineWidth = 5; ctx.strokeStyle = ink; ctx.stroke();
       ctx.fillStyle = ink; ctx.textAlign = 'center';
-      var name = String(v.name).toUpperCase(), size = 32;
+      var name = placeName(v.name).toUpperCase(), size = 32;
       ctx.font = '800 ' + size + 'px Inter, sans-serif';
       while(size > 22 && ctx.measureText(name).width > vw - 60){ size -= 2; ctx.font = '800 ' + size + 'px Inter, sans-serif'; }
       ctx.fillText(fitText(ctx, name, vw - 60), 0, -12);
@@ -410,7 +411,7 @@
     ctx.fillStyle = ink;
     ctx.font = '700 26px Inter, sans-serif';
     ctx.fillText(String(t('journal.passport.card.visaLabel')).toUpperCase(), 0, -bh / 2 + 82);
-    var name = String(v.name).toUpperCase(), ns = 76;
+    var name = placeName(v.name).toUpperCase(), ns = 76;
     ctx.font = '800 ' + ns + 'px Inter, sans-serif';
     while(ns > 40 && ctx.measureText(name).width > bw - 90){ ns -= 4; ctx.font = '800 ' + ns + 'px Inter, sans-serif'; }
     var lines = ctx.measureText(name).width > bw - 90 ? wrapLines(ctx, name, bw - 90, 2) : [name];
