@@ -22,8 +22,8 @@ describe('account-management translation boundary', () => {
       'account.breedHint',
       'account.card.copied',
     ].forEach(key => expect(account).toContain(`tKey('${key}'`));
-    expect(account).toContain("labelKey:'account.sensitivity.heat'");
-    expect(account).toContain("'account.notification.hazards'");
+    expect(account).toContain("tx('Trails are scored for {name}'");
+    expect(account).toContain("label:'Hazard reports on saved trails'");
     expect(account).toContain('serviceMessage(result)');
   });
 
@@ -31,7 +31,7 @@ describe('account-management translation boundary', () => {
     expect(account).not.toContain("subline.textContent = tKey('account.signedOut'");
     expect(account).toContain('const signedOutCopy = loggedOutState.querySelector(\'[data-i18n="account.signedOut"]\');');
     expect(account).toMatch(/if\(!user\)\{[\s\S]*?subline\.hidden = true;/);
-    expect(accountHtml).toContain('account.js?v=20261203-31');
+    expect(accountHtml).toContain('account.js?v=20261203-32');
   });
 
   test('verification and credential-management outcomes use stable keys', () => {
@@ -60,11 +60,11 @@ describe('account-management translation boundary', () => {
 
   test('static profile, security, and deletion surfaces declare translation keys', () => {
     [
-      'account.profile.basics',
+      'acct.tab.basics',
       'account.profile.healthHelp',
-      'account.human.title',
-      'account.vet.title',
-      'account.settings.details',
+      'acct.details',
+      'acct.vetTitle',
+      'acct.privacy',
       'account.delete.retentionSummary',
       'account.footer.blurb',
     ].forEach(key => expect(accountHtml).toContain(`data-i18n="${key}"`));
