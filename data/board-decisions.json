@@ -3,9 +3,9 @@
   "decisions": {
     "osm-20347406": {
       "settles": "stuck",
-      "at": "2026-11-06",
-      "decision": "Held while Savoie is paused",
-      "note": "Sentier des Patriotes: the drawn line is one-way, but the official page describes an out-and-back walk. All regions outside the Dolomites are paused for the launch (4 Nov). It is looked at again when Savoie resumes."
+      "at": "2026-12-02",
+      "decision": "Held: too long as a there-and-back",
+      "note": "Sentier des Patriotes: the Office de Tourisme Faucigny Glières publishes it as an out-and-back from the church in Le Petit-Bornand (18 km, 6h30, 'Très difficile'). Its own GPX is 9.9 km and about 850 m up one way, so the same-path there-and-back is 18–19.7 km with about 980 m of climb, over the 15.5 km / 810 m caps (RULES.md, Size). Re-checked 2 Dec 2026 when Savoie resumed."
     },
     "cinque-torri-assisted": {
       "settles": "disagree",
