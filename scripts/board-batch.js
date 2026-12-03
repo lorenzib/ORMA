@@ -50,15 +50,18 @@ const GENERATED = [
   'data/elevation-cache-board.json', 'trail-app.bundle.js', 'trail-routing-coverage.js',
   // build-offline-packages.js rewrites the whole registry from offline/packages/.
   'offline-packages.js',
+  // build:avalanche-regions (the generate step) writes it again from the lines.
+  'data/trail-avalanche-regions.json',
 ];
 const GENERATED_DIRS = ['trails/', 'it/', 'data/regions/', 'data/trail-details/', 'data/trail-text-it/', 'offline/'];
 const HAND = [AUDITS, ROUTE_SOURCES, SLUGS, IMAGES, SEASONS, IT_NAMES, LINES, COUNT_TEST];
 // Hand-kept JSON that batches only add to: two batches that each add an entry
 // at the end of the same list conflict in git though nothing really clashes.
 const ADD_ONLY_JSON = ['data/seal-season-review.json', 'data/lift-seasons.json', 'data/board-decisions.json', 'data/lift-access.json', 'data/winter-sun.json'];
-// Hand-written rule books that batches add owner lines to: on a conflict both
-// sides' lines are kept (git merge-file --union).
-const ADD_ONLY_TEXT = ['scouting/RULES.md'];
+// Hand-written files that batches only add lines to: rule books with owner
+// lines, and the place list (one locality per line) in regions-config.js. On a
+// conflict both sides' lines are kept (git merge-file --union).
+const ADD_ONLY_TEXT = ['scouting/RULES.md', 'regions-config.js'];
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const longDay = iso => { const d = new Date(`${iso.slice(0, 10)}T12:00:00Z`); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
