@@ -351,6 +351,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "cembra-coast-to-coast": {
+      "hours": 3.5,
+      "noSunShare": 0.25,
+      "points": 20
+    },
     "cembra-dos-paion": {
       "hours": 7.1,
       "noSunShare": 0,
@@ -3094,6 +3099,11 @@
     "valchiusella-fondo-tissone-tallorno": {
       "hours": 2.2,
       "noSunShare": 0.45,
+      "points": 20
+    },
+    "valda-lago-di-valda": {
+      "hours": 6.7,
+      "noSunShare": 0,
       "points": 20
     },
     "valdisole-bivacco-malga-baselga": {

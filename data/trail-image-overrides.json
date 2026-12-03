@@ -1176,6 +1176,23 @@
       }
     },
     {
+      "id": "cembra-coast-to-coast",
+      "approvedReviewId": "commons-cembra-coast-to-coast-on-route",
+      "approvedAt": "2026-12-03T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-59999393.jpg",
+        "heroImage": "images/trails/trentino-59999393.jpg",
+        "imageAlt": "A small pale yellow church with a pointed roof and an arched porch on stone columns, above a flight of steps on a paved village square",
+        "imageCredit": "The church of the Immacolata in Piazzo, on the walk",
+        "imageCreditText": "The church of the Immacolata in Piazzo, on the walk by Syrio",
+        "imageCreator": "Syrio",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Piazzo,_chiesa_dell'Immacolata_03.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "cembra-dos-paion",
       "approvedReviewId": "commons-cembra-dos-paion-on-route",
       "approvedAt": "2026-10-27T12:00:00.000Z",
@@ -10377,6 +10394,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ponte_di_Fondo_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valda-lago-di-valda",
+      "approvedReviewId": "mapillary-valda-lago-di-valda-on-route",
+      "approvedAt": "2026-12-03T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-60451793.jpg",
+        "heroImage": "images/trails/trentino-60451793.jpg",
+        "imageAlt": "A mown grassy path runs between wooden posts beside a rail fence, with a russet bog meadow and a fir wood beyond",
+        "imageCredit": "The path past the fenced Lago di Valda bog, on the walk",
+        "imageCreditText": "The path past the fenced Lago di Valda bog, on the walk by AlessioMela",
+        "imageCreator": "AlessioMela",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=712100761852109",
         "imageSourceType": "licensed-source"
       }
     },

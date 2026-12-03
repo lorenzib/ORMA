@@ -2998,6 +2998,16 @@
       "name": "Hills of the Bois de Finges",
       "slug": "bois-de-finges-hills-loop-sierre",
       "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
+    "cembra-coast-to-coast": {
+      "name": "Val di Cembra coast to coast",
+      "slug": "val-di-cembra-coast-to-coast",
+      "gloss": "a loop across the Val di Cembra from Cembra, down through terraced vineyards to a footbridge over the Avisio, up path E463 to Piazzole and Sevignano, through the woods past the Segonzano earth pyramids to Piazzo, and back over the Ponte dell’Amicizia and along the river"
+    },
+    "valda-lago-di-valda": {
+      "name": "Lago di Valda bog from Valda",
+      "slug": "lago-di-valda-torbiera-da-valda",
+      "gloss": "a loop from Valda in the upper Val di Cembra up to the meadows and old rural houses of Le Bornie, through larch woods to the Lago di Valda, a high peat bog in the Prati di Monte provincial reserve, and back past an old wolf trap and a lime kiln"
     }
   }
 }

@@ -5505,6 +5505,22 @@
       "quote": "Distanza 3,6 km · Durata 1:30 h · Salita 106 m · Discesa 106 m · Facile · “Sentiero circolare - Tra dolci colline nella riserva naturale”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "cembra-coast-to-coast": {
+      "url": "https://www.outdooractive.com/it/r/59999393",
+      "publisher": "Rete di Riserve Val di Cembra Avisio (on Outdooractive)",
+      "name": "Val di Cembra coast to coast",
+      "quote": "Distanza 13,1 km · Durata 4:30 h · Salita 750 m · Discesa 750 m · Difficoltà T2 · “Per strade di campagna tra i vigneti si risale verso Cembra”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T14:00:00.000Z"
+    },
+    "valda-lago-di-valda": {
+      "url": "https://www.outdooractive.com/it/r/60451793",
+      "publisher": "Rete di Riserve Val di Cembra Avisio (on Outdooractive)",
+      "name": "Il Lago di Valda, torbiera d'alta quota",
+      "quote": "Distanza 11,4 km · Durata 4:30 h · Salita 650 m · Discesa 650 m · Difficoltà Media · “seguendo le indicazioni verso la località Noval - Lago di Valda”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T14:00:00.000Z"
     }
   }
 }

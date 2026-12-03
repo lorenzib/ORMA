@@ -86486,6 +86486,138 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'cembra-coast-to-coast': {
+      // Hand audit: 3 December 2026, verified on arrival (Val di Cembra batch 1, reserve-network walks on Outdooractive).
+      // Rete di Riserve Val di Cembra Avisio on Outdooractive: “Val di Cembra coast to coast”, drawn on 63 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (4% walked twice at the Cembra end: clean). Communes: Cembra Lisignago and Lona-Lases (no dog regulation online; the Cembra Lisignago ordinance for the Lago Santo is off the line) and Segonzano (Regolamento di polizia urbana as amended by DCC 29/2009, Art. 39 c.1: dogs on a lead or muzzled along streets and other public places): lead-or-muzzle line. Protected: the Avisio river park (parco fluviale) at 13 of 200 samples; no dog rule. Roads: about 290 m on the SP101 (the Ponte dell’Amicizia and the Traversa Valle di Cembra) and a crossing of the SP71; country lanes 26%; hazard line. Grade T2 on the page: caution line. Between 417 m and 854 m, in sunny vineyards: a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cembra – Avisio – Piazzole – Sevignano – Piazzo – Ponte dell’Amicizia (Cembra Lisignago, Lona-Lases and Segonzano, Val di Cembra)",
+      distance: 13.1,
+      elevation: 750,
+      hours: '4.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the Rete di Riserve Val di Cembra Avisio draws it: across the Avisio and up to Sevignano, round by the Segonzano pyramids and Piazzo, and back over the Ponte dell’Amicizia (13.1 km, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the sports ground (campo sportivo) at Cembra, in the Val di Cembra.",
+        "sequence": "From the sports ground take a country road that drops through vineyards on steep terraced slopes to the bank of the Avisio. Cross the footbridge over the river opposite the Pozzolago power station, a 1920s industrial building still at work. From the gorge climb on path E463 to Piazzole, a small, pretty hamlet among the fields. From Piazzole go on up E463 to the provincial road, follow it briefly uphill and turn left for Sevignano. Walk through the village, with its art works dedicated to the “beghel”, the owl, to the locality of Prada. Go on through the wood towards the Val Pomara, following the signs for the Piramidi di Segonzano. Cross the Rio Regnana and the paved road beyond it, and follow the road through the wood down to the Chiosco delle Piramidi. Go on down to the village of Piazzo and on to the Ponte dell’Amicizia. Cross the bridge, turn left and follow the Avisio for about 1 km. Country roads through the vineyards lead back up to Cembra.",
+        "switches": "The country road from the Cembra sports ground down to the Avisio; the footbridge by the Pozzolago power station; path E463 up to Piazzole and the provincial road; briefly uphill, then left for Sevignano and Prada; through the wood towards the Val Pomara on the signs for the Piramidi di Segonzano; across the Rio Regnana and the paved road; down to the Chiosco delle Piramidi and Piazzo; the Ponte dell’Amicizia; left along the Avisio for about 1 km; the country roads through the vineyards back up to Cembra.",
+        "sources": [
+          {
+            "label": "Rete di Riserve Val di Cembra Avisio, Val di Cembra coast to coast (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/59999393",
+            "authority": "Rete di Riserve Val di Cembra Avisio",
+            "tag": "reserve network",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The church of the Immacolata in Piazzo, on the walk (Syrio on Wikimedia Commons, CC BY-SA 4.0), 28 May 2023, 2 m from the line.",
+        route: "Official loop of 13.1 km from The sports ground at Cembra, as Rete di Riserve Val di Cembra Avisio on Outdooractive publishes it; the stored line is drawn on 63 OSM ways along the published line, 13.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Cembra sports ground, country roads down to the Avisio, path E463 up to Piazzole and the provincial road, Sevignano and Prada, the signed way through the wood to the Piramidi di Segonzano and Piazzo, the Ponte dell’Amicizia, the Avisio for about 1 km and the vineyard roads back up to Cembra.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.6, km 3.8 (OSM nodes 6515454268, 12873942865).",
+        elevation: "Official: 13.1 km loop, 750 m up and down, 4:30 h, T2, between 417 m and 854 m (Rete di Riserve Val di Cembra Avisio on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Rete di Riserve Val di Cembra Avisio, “Val di Cembra coast to coast” (Outdooractive tour 59999393, with figures, directions and line)",
+          "Comune di Segonzano, Regolamento di polizia urbana (as amended by DCC 29 of 2009), Art. 39 “Cani”, c. 1: dogs are led on a lead or with a muzzle along streets and other public places or places open to the public",
+          "Comune di Cembra Lisignago and Comune di Lona-Lases: no police or animal regulation with a dog rule is published online",
+          "OpenStreetMap ways along the board’s line (63 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The Rete di Riserve grades the walk T2: wear proper shoes and take the steeper paths slowly with your dog","About 300 m of the walk is on the SP101 provincial road, over the Ponte dell’Amicizia, and the walk crosses the provincial road above Piazzole and the paved road past the Rio Regnana: keep your dog on a short lead there","The walk crosses the Avisio on a footbridge and follows its bank for about 1 km: keep your dog out of the river"],
+      terrainType: "Country roads, woodland paths and village streets",
+      shadeDescription: "Open on the terraced vineyards and in the villages; shaded in the woods towards the Val Pomara and in the Avisio gorge.",
+      terrainDescription: "A walk right across the Val di Cembra, from one side of the valley to the other. Country roads drop through steep terraced vineyards to the Avisio and the 1920s Pozzolago power station; path E463 climbs to the hamlets of Piazzole and Sevignano, with its owl art works; a wooded stretch leads past the Segonzano earth pyramids to Piazzo, and the way back follows the river before climbing through the vineyards to Cembra.",
+      waterDescription: "The walk passes through Piazzole, Sevignano and Piazzo, but the page names no fountain. Carry water and a bowl for your dog, above all in summer on the open vineyard slopes.",
+      dogNotes: "Keep your dog on a lead or muzzled through the villages and along the roads in Segonzano: its police regulation requires one or the other in public places.",
+      tips: "Start at the Cembra sports ground: 13.1 km round with 750 m of climb, about 4 h 30. Low and sunny, it is a good walk in winter; in summer start early, before the vineyards heat up.",
+      sourceLinks: [
+        { label: "Rete di Riserve Val di Cembra Avisio, Val di Cembra coast to coast (Outdooractive)", url: "https://www.outdooractive.com/it/r/59999393" },
+        { label: "Comune di Segonzano, Regolamento di polizia urbana (PDF), Art. 39", url: "https://www.comune.segonzano.tn.it/content/download/2680/36743/1/Regolamento+di+polizia+urbana+modificato+con+CC+29-2009.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.173537, lng: 11.22375, label: "The sports ground at Cembra, the published start" },
+      desc: "A loop across the Val di Cembra from Cembra, down through terraced vineyards to the Avisio, up to Piazzole and Sevignano, past the Segonzano earth pyramids to Piazzo, and back along the river. 13.1 km, about 4 h 30."
+    },
+    'valda-lago-di-valda': {
+      // Hand audit: 3 December 2026, verified on arrival (Val di Cembra batch 1, reserve-network walks on Outdooractive).
+      // Rete di Riserve Val di Cembra Avisio on Outdooractive: “Il Lago di Valda, torbiera d'alta quota”, drawn on 30 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (0% walked twice). Commune: Altavalle for the whole line (no dog regulation online). Protected: the Riserva naturale provinciale Prati di Monte round the Lago di Valda (9 of 174 samples), whose rules forbid letting dogs roam (“lasciare vagare cani”): lead line for the reserve; the Rete di Riserve Val di Cembra Avisio sets no dog rule of its own. Roads: about 70 m of the SS612 (Via Centrale) in Valda, 110 m in all; lanes 6%; hazard line. Grade Media; OSM tags the paths hiking. High point 1,417 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Valda – Le Bornie – Lago di Valda – Ponciach (Altavalle, Val di Cembra)",
+      distance: 11.4,
+      elevation: 650,
+      hours: '4.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the Rete di Riserve Val di Cembra Avisio draws it: up by Le Bornie to the Lago di Valda and back by Ponciach and the lovara (11.4 km, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church of Valda, a village of Altavalle in the upper Val di Cembra.",
+        "sequence": "Climb from behind the church of Valda towards the small hamlet of Le Bornie, where wide meadows surround a small group of old rural houses. You can visit the hamlet now or on the way back. Follow the signs for Noval – Lago di Valda to the Lago di Valda, a peat bog of great natural value. Then follow the signs for Ponciach until, after a few kilometres, you find the signs for the lovara and Le Bornie. On the way back you pass two old structures: the lovara, an old trap for catching wolves, and, close to the hamlet, a calcara, an old kiln for making lime.",
+        "switches": "Up from behind the church of Valda to Le Bornie; the signs for Noval – Lago di Valda to the bog; the signs for Ponciach; after a few kilometres, the signs for the lovara and Le Bornie; past the lovara and the calcara back to Valda.",
+        "sources": [
+          {
+            "label": "Rete di Riserve Val di Cembra Avisio, Il Lago di Valda, torbiera d'alta quota (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/60451793",
+            "authority": "Rete di Riserve Val di Cembra Avisio",
+            "tag": "reserve network",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path past the fenced Lago di Valda bog, on the walk (AlessioMela on Mapillary, CC BY-SA 4.0), 13 September 2025, 5 m from the line.",
+        route: "Official loop of 11.4 km from The church of Valda (Altavalle), as Rete di Riserve Val di Cembra Avisio on Outdooractive publishes it; the stored line is drawn on 30 OSM ways along the published line, 11.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church of Valda, up to Le Bornie and on the signs for Noval – Lago di Valda to the bog, then on the signs for Ponciach and back on the signs for the lovara and Le Bornie to Valda.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 0.1, km 3 (OSM nodes 7581230132, 7581230134, 7581230133, 526959395).",
+        elevation: "Official: 11.4 km loop, 650 m up and down, 4:30 h, Media, between 768 m and 1,417 m (Rete di Riserve Val di Cembra Avisio on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Rete di Riserve Val di Cembra Avisio, “Il Lago di Valda, torbiera d'alta quota” (Outdooractive tour 60451793, with figures, directions and line)",
+          "Provincia autonoma di Trento, Riserva naturale provinciale Prati di Monte – attività ammesse e divieti: letting dogs or other domestic animals roam is forbidden (“lasciare vagare cani o altri animali domestici”)",
+          "Comune di Altavalle: no police or animal regulation with a dog rule is published online",
+          "OpenStreetMap ways along the board’s line (30 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Valda’s main street is the SS612 valley road: keep your dog on a short lead for the first and last few minutes in the village","The Lago di Valda is a fragile peat bog inside a nature reserve: keep your dog on its lead and out of the bog and the water"],
+      terrainType: "Woodland paths and forest tracks",
+      shadeDescription: "Larch and fir woods for much of the way; the meadows of Le Bornie and the bog are open.",
+      terrainDescription: "A walk through a string of fine habitats in the upper Val di Cembra: the flowery meadows round the old houses of Le Bornie, open larch woods once grazed and tapped for resin, small pools and the high peat bog of the Lago di Valda, one of the most valuable protected areas of the Rete di Riserve. The way back passes a lovara, an old wolf trap, and a lime kiln.",
+      waterDescription: "The page names no fountain on the way. Carry water and a bowl for your dog, and do not let it drink from or wade into the bog.",
+      dogNotes: "Keep your dog on its lead round the Lago di Valda: the Prati di Monte provincial nature reserve forbids letting dogs roam.",
+      tips: "Start at the church of Valda: 11.4 km round with 650 m of climb, about 4 h 30. Visit Le Bornie on the way up or on the way back.",
+      sourceLinks: [
+        { label: "Rete di Riserve Val di Cembra Avisio, Il Lago di Valda, torbiera d'alta quota (Outdooractive)", url: "https://www.outdooractive.com/it/r/60451793" },
+        { label: "Provincia autonoma di Trento, Riserva naturale provinciale Prati di Monte – attività ammesse e divieti", url: "https://www.provincia.tn.it/News/Approfondimenti/Riserva-naturale-provinciale-Prati-di-Monte-attivita-ammesse-e-divieti" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.207037, lng: 11.265308, label: "The church of Valda (Altavalle), the published start" },
+      desc: "A loop from Valda in the upper Val di Cembra through the meadows of Le Bornie and larch woods to the Lago di Valda, a high peat bog in the Prati di Monte reserve, and back past an old wolf trap. 11.4 km, about 4 h 30."
     }
   };
 

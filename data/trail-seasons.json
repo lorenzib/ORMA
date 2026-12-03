@@ -1031,6 +1031,18 @@
         }
       }
     },
+    "cembra-coast-to-coast": {
+      "highPoint": 806,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 806
+      }
+    },
     "cembra-dos-paion": {
       "highPoint": 1009,
       "recommended": {
@@ -9956,6 +9968,18 @@
           "url": "https://www.outdooractive.com/it/r/804976410",
           "accessedAt": "2026-11-19"
         }
+      }
+    },
+    "valda-lago-di-valda": {
+      "highPoint": 1412,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1412
       }
     },
     "valdisole-bivacco-malga-baselga": {

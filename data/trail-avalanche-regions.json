@@ -362,6 +362,12 @@
       ],
       "highPoint": 665
     },
+    "cembra-coast-to-coast": {
+      "regions": [
+        "IT-32-TN-15"
+      ],
+      "highPoint": 806
+    },
     "cembra-dos-paion": {
       "regions": [
         "IT-32-TN-15"
@@ -2888,6 +2894,12 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1340
+    },
+    "valda-lago-di-valda": {
+      "regions": [
+        "IT-32-TN-15"
+      ],
+      "highPoint": 1412
     },
     "valdisole-bivacco-malga-baselga": {
       "regions": [
