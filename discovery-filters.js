@@ -264,8 +264,10 @@
   // The walks a search would find that are hidden this month because they are
   // out of season (a ski run, a high walk under snow). A page says how many
   // there are and offers to show them, instead of "no trails match".
+  // The Trails page asks without a search too (anyQuery), so its count can
+  // say where the other walks are.
   function hiddenOutOfSeason(trails, state, options){
-    if(!String((state && state.search) || '').trim()) return [];
+    if(!(options && options.anyQuery) && !String((state && state.search) || '').trim()) return [];
     if(options && options.includeOutOfSeason) return [];
     const all = { ...(options || {}), includeOutOfSeason: true };
     return (Array.isArray(trails) ? trails : [])
