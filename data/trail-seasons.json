@@ -710,6 +710,18 @@
         }
       }
     },
+    "bindesi-rifugio-maranza": {
+      "highPoint": 1066,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1066
+      }
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "highPoint": 2131,
       "snow": {
@@ -7699,6 +7711,36 @@
         "highPoint": 832
       }
     },
+    "palu-del-fersina-lago-di-erdemolo": {
+      "highPoint": 1978,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1978
+      }
+    },
+    "palu-del-fersina-rifugio-sette-selle": {
+      "highPoint": 1993,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1993
+      }
+    },
     "passo-sommo-forte-sommo-alto": {
       "highPoint": 1581,
       "snow": {
@@ -7805,6 +7847,22 @@
         ],
         "likelihood": "occasional",
         "highPoint": 507
+      }
+    },
+    "ponte-conseria-passo-cinque-croci": {
+      "highPoint": 2008,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2008
       }
     },
     "prato-piazza": {
@@ -8316,6 +8374,20 @@
         ],
         "likelihood": "possible",
         "highPoint": 1352
+      }
+    },
+    "sassom-monte-corno-battisti": {
+      "highPoint": 1744,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1744
       }
     },
     "savoie-areches-beaufort-croix-du-berger-et-lac-des-fees": {

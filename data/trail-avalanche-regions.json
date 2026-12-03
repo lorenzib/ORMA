@@ -232,6 +232,12 @@
       ],
       "highPoint": 845
     },
+    "bindesi-rifugio-maranza": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1066
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "regions": [
         "IT-25-SO-03"
@@ -2286,6 +2292,18 @@
       ],
       "highPoint": 832
     },
+    "palu-del-fersina-lago-di-erdemolo": {
+      "regions": [
+        "IT-32-TN-21"
+      ],
+      "highPoint": 1978
+    },
+    "palu-del-fersina-rifugio-sette-selle": {
+      "regions": [
+        "IT-32-TN-21"
+      ],
+      "highPoint": 1993
+    },
     "passo-sommo-forte-sommo-alto": {
       "regions": [
         "IT-32-TN-06"
@@ -2331,6 +2349,12 @@
         "IT-32-TN-03"
       ],
       "highPoint": 507
+    },
+    "ponte-conseria-passo-cinque-croci": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 2008
     },
     "prato-piazza": {
       "regions": [
@@ -2486,6 +2510,12 @@
         "IT-32-BZ-18-02"
       ],
       "highPoint": 1352
+    },
+    "sassom-monte-corno-battisti": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 1744
     },
     "seceda": {
       "regions": [

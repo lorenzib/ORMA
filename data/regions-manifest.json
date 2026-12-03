@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T01:50:07.378Z",
+  "generatedAt": "2026-12-03T17:04:56.611Z",
   "regions": {
     "dolomites": {
-      "trailCount": 416,
-      "trails": "data/regions/dolomites-trails.js?v=4d96de578d13",
+      "trailCount": 421,
+      "trails": "data/regions/dolomites-trails.js?v=67770c526f68",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -421,6 +421,11 @@
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
         "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
+        "ponte-conseria-passo-cinque-croci": "data/trail-details/ponte-conseria-passo-cinque-croci.js?v=be5fb9275b3d",
+        "palu-del-fersina-lago-di-erdemolo": "data/trail-details/palu-del-fersina-lago-di-erdemolo.js?v=b0b1892c9159",
+        "palu-del-fersina-rifugio-sette-selle": "data/trail-details/palu-del-fersina-rifugio-sette-selle.js?v=8578cfcaa57b",
+        "sassom-monte-corno-battisti": "data/trail-details/sassom-monte-corno-battisti.js?v=5574330a30a5",
+        "bindesi-rifugio-maranza": "data/trail-details/bindesi-rifugio-maranza.js?v=debd89aaf846",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1254,6 +1259,11 @@
     "pregasina-punta-larici": "dolomites",
     "malga-bissina-val-di-fumo": "dolomites",
     "mezzolombardo-giro-dei-ponti": "dolomites",
+    "ponte-conseria-passo-cinque-croci": "dolomites",
+    "palu-del-fersina-lago-di-erdemolo": "dolomites",
+    "palu-del-fersina-rifugio-sette-selle": "dolomites",
+    "sassom-monte-corno-battisti": "dolomites",
+    "bindesi-rifugio-maranza": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2290,6 +2300,11 @@
     "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
     "thun-sigriswil-panoramabruecke-gumischlucht": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
     "pfyn-finges-huegelweg": "bois-de-finges-hills-loop-sierre",
+    "ponte-conseria-passo-cinque-croci": "passo-cinque-croci-val-campelle",
+    "palu-del-fersina-lago-di-erdemolo": "lago-di-erdemolo-palu-del-fersina",
+    "palu-del-fersina-rifugio-sette-selle": "rifugio-sette-selle-palu-del-fersina",
+    "sassom-monte-corno-battisti": "monte-corno-battisti-trambileno",
+    "bindesi-rifugio-maranza": "rifugio-maranza-bindesi-trento",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3017,6 +3032,11 @@
     "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
     "sigriswil-suspension-bridge-and-gummi-gorge-loop": "thun-sigriswil-panoramabruecke-gumischlucht",
     "bois-de-finges-hills-loop-sierre": "pfyn-finges-huegelweg",
+    "passo-cinque-croci-val-campelle": "ponte-conseria-passo-cinque-croci",
+    "lago-di-erdemolo-palu-del-fersina": "palu-del-fersina-lago-di-erdemolo",
+    "rifugio-sette-selle-palu-del-fersina": "palu-del-fersina-rifugio-sette-selle",
+    "monte-corno-battisti-trambileno": "sassom-monte-corno-battisti",
+    "rifugio-maranza-bindesi-trento": "bindesi-rifugio-maranza",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

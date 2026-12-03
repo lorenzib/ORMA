@@ -467,8 +467,12 @@ describe('the existing-site verification boundary',()=>{
     // loop on Lake Thun.
     // Then 725 and 723 with the hills loop in the Bois de Finges near
     // Sierre.
-    expect(catalogue).toHaveLength(725);
-    expect(currentSiteTrails(catalogue)).toHaveLength(723);
+    // Then 730 and 728 with five Trentino walks: the Passo Cinque Croci
+    // from Ponte Conseria, the Lago di Erdemolo and the Rifugio Sette Selle
+    // from Palù del Fersina, Monte Corno Battisti from the Sassom car park
+    // and the Rifugio Maranza from the Rifugio Bindesi.
+    expect(catalogue).toHaveLength(730);
+    expect(currentSiteTrails(catalogue)).toHaveLength(728);
   });
 
   test('requires the artwork the public trail page needs',()=>{

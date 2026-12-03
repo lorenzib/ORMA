@@ -246,6 +246,11 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "bindesi-rifugio-maranza": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "hours": 2.8,
       "noSunShare": 0.1,
@@ -2476,6 +2481,16 @@
       "noSunShare": 0,
       "points": 17
     },
+    "palu-del-fersina-lago-di-erdemolo": {
+      "hours": 2.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "palu-del-fersina-rifugio-sette-selle": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "passo-sommo-forte-sommo-alto": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -2518,6 +2533,11 @@
     },
     "pomarolo-savignano": {
       "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ponte-conseria-passo-cinque-croci": {
+      "hours": 6.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -2650,6 +2670,11 @@
       "hours": 4.5,
       "noSunShare": 0,
       "points": 14
+    },
+    "sassom-monte-corno-battisti": {
+      "hours": 4.9,
+      "noSunShare": 0.1,
+      "points": 20
     },
     "savoie-areches-beaufort-croix-du-berger-et-lac-des-fees": {
       "hours": 5.4,

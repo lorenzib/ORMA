@@ -819,6 +819,23 @@
       }
     },
     {
+      "id": "bindesi-rifugio-maranza",
+      "approvedReviewId": "commons-bindesi-rifugio-maranza-on-route",
+      "approvedAt": "2026-12-03T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-21031091.jpg",
+        "heroImage": "images/trails/trentino-21031091.jpg",
+        "imageAlt": "A white hut with brown window frames and a wooden-railed terrace on a stone base, beside a cobbled yard among trees",
+        "imageCredit": "The Rifugio Bindesi – Pino Prati at the start of the walk",
+        "imageCreditText": "The Rifugio Bindesi – Pino Prati at the start of the walk by Matteo Ianeselli",
+        "imageCreator": "Matteo Ianeselli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Trento-Pino_Prati_refuge_from_northeast.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "bormio-da-arnoga-al-rifugio-federico",
       "approvedReviewId": "commons-bormio-da-arnoga-al-rifugio-federico-on-route",
       "approvedAt": "2026-10-28T12:00:00.000Z",
@@ -8290,6 +8307,40 @@
       }
     },
     {
+      "id": "palu-del-fersina-lago-di-erdemolo",
+      "approvedReviewId": "commons-palu-del-fersina-lago-di-erdemolo-on-route",
+      "approvedAt": "2026-12-03T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-2809085.jpg",
+        "heroImage": "images/trails/trentino-2809085.jpg",
+        "imageAlt": "A small stone hut with a terrace of benches, tables and a striped umbrella, below green slopes and rocks under a cloudy sky",
+        "imageCredit": "The Rifugio Lago Erdemolo at the end of the walk",
+        "imageCreditText": "The Rifugio Lago Erdemolo at the end of the walk by André-Jan",
+        "imageCreator": "André-Jan",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio-Erdemolo.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "palu-del-fersina-rifugio-sette-selle",
+      "approvedReviewId": "commons-palu-del-fersina-rifugio-sette-selle-on-route",
+      "approvedAt": "2026-12-03T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-21344407.jpg",
+        "heroImage": "images/trails/trentino-21344407.jpg",
+        "imageAlt": "A carved wooden trough fountain beside a stone-paved path, with a hiker taking a photo, below a slope of conifers and boulders",
+        "imageCredit": "The carved wooden fountain by the stone path to the Rifugio Sette Selle, on the walk",
+        "imageCreditText": "The carved wooden fountain by the stone path to the Rifugio Sette Selle, on the walk by Alessiopiccioli",
+        "imageCreator": "Alessiopiccioli",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Fontana_rifugio_Sette_Selle_Lagorai_Trentino.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "passo-sommo-forte-sommo-alto",
       "approvedReviewId": "mapillary-passo-sommo-forte-sommo-alto-on-route",
       "approvedAt": "2026-12-02T18:00:00.000Z",
@@ -8439,6 +8490,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pomarolo,_chiesa_della_Madonna_de_la_Salette_by_drone_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "ponte-conseria-passo-cinque-croci",
+      "approvedReviewId": "commons-ponte-conseria-passo-cinque-croci-on-route",
+      "approvedAt": "2026-12-03T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-6139541.jpg",
+        "heroImage": "images/trails/trentino-6139541.jpg",
+        "imageAlt": "Five weathered iron crosses on a grassy pass, with a wooded valley and grey mountains under white clouds behind",
+        "imageCredit": "The crosses at the Passo Cinque Croci, on the walk",
+        "imageCreditText": "The crosses at the Passo Cinque Croci, on the walk by Niccolò Caranti",
+        "imageCreator": "Niccolò Caranti",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Passo_Cinque_Croci_-_Summer_2021_01.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -8881,6 +8949,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:I11_268_St._Magdalena.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "sassom-monte-corno-battisti",
+      "approvedReviewId": "commons-sassom-monte-corno-battisti-on-route",
+      "approvedAt": "2026-12-03T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-804040419.jpg",
+        "heroImage": "images/trails/trentino-804040419.jpg",
+        "imageAlt": "A narrow path with a wooden post runs along a grassy, mountain-pine slope towards a wooded summit, with blue mountains and white clouds beyond",
+        "imageCredit": "The path to the Corno Battisti, with the Pasubio ridges beyond, on the walk",
+        "imageCreditText": "The path to the Corno Battisti, with the Pasubio ridges beyond, on the walk by Marti debi",
+        "imageCreator": "Marti debi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sentiero_Battisti_Pasubio.jpg",
         "imageSourceType": "licensed-source"
       }
     },

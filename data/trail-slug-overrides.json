@@ -2998,6 +2998,31 @@
       "name": "Hills of the Bois de Finges",
       "slug": "bois-de-finges-hills-loop-sierre",
       "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
+    "ponte-conseria-passo-cinque-croci": {
+      "name": "Passo Cinque Croci from Ponte Conseria",
+      "slug": "passo-cinque-croci-val-campelle",
+      "gloss": "a loop from Ponte Conseria at the head of the Val Campelle up forest roads through larch woods and pastures to the Passo Cinque Croci, with its row of crosses facing the Lagorai and Cima d’Asta, and down past the Rifugio Malga Conseria on SAT path 326"
+    },
+    "palu-del-fersina-lago-di-erdemolo": {
+      "name": "Lago di Erdemolo from Palù del Fersina",
+      "slug": "lago-di-erdemolo-palu-del-fersina",
+      "gloss": "a closed forest road and a mountain path from above Palù del Fersina in the Valle dei Mocheni, across the young Fersina and up through the meadow of Maso Erdemolo, to the small alpine lake of Erdemolo below the Pizzo Alto, and back the same way"
+    },
+    "palu-del-fersina-rifugio-sette-selle": {
+      "name": "Rifugio Sette Selle from Palù del Fersina",
+      "slug": "rifugio-sette-selle-palu-del-fersina",
+      "gloss": "a quiet road from Palù del Fersina to Frotten and SAT path 343 up past Laner and through the Intertol valley to the Rifugio Sette Selle, among the peaks of the Lagorai, and back the same way"
+    },
+    "sassom-monte-corno-battisti": {
+      "name": "Monte Corno Battisti from the Sassom car park",
+      "slug": "monte-corno-battisti-trambileno",
+      "gloss": "SAT path E122 from the Sassom car park above Trambileno through the wood and the meadows below Malga Zocchi to the Bocchetta Foxi, and on to the Selletta Battisti and the First World War summit of Monte Corno Battisti on the Pasubio, and back the same way"
+    },
+    "bindesi-rifugio-maranza": {
+      "name": "Rifugio Maranza from the Rifugio Bindesi",
+      "slug": "rifugio-maranza-bindesi-trento",
+      "gloss": "the shady mule track SAT 412 on the western slopes of the Marzola above Trento, from the Rifugio Bindesi past the Pian dei Bindesi park and the Sass del Carpen fork up to the meadow of the Rifugio Maranza, linking the town’s two historic huts, and back the same way"
     }
   }
 }

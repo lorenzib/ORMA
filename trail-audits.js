@@ -86486,6 +86486,337 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'ponte-conseria-passo-cinque-croci': {
+      // Hand audit: 3 December 2026, verified on arrival (Trentino batch 9, board walks on Outdooractive).
+      // APT Valsugana e Lagorai on Outdooractive: “Trekking - Passo 5 Croci, il cuore verde della Catena del Lagorai”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it: up the forest roads to the pass, down past the Rifugio Malga Conseria on SAT 326. Commune: Scurelle (Regolamento per la detenzione di animali domestici, DCC 19 of 7 April 2016: the Art. 6 lead rule covers only the village, Art. 2 c.3; no ban ordinance online), so no dog rule applies on the line. Protected: ZPS IT3120160 Lagorai (130 of 148 samples); the province’s conservation measures set no dog rule. Roads: none on the line (the Cinque Croci and Valsorda forest roads, asphalt only for the first 700 m; lanes 0%). Access: from 1 August to 15 October the road to Ponte Conseria is residents-only, by the board’s own note: tips line. Grade Media; OSM marks the 2.8 km of path down past the hut mountain_hiking (T2): caution line. High point 2,018 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ponte Conseria – Passo Cinque Croci – Rifugio Malga Conseria (Val Campelle, Lagorai)",
+      distance: 8.4,
+      elevation: 545,
+      hours: '3.67',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Valsugana e Lagorai draws it: up the forest roads to the Passo Cinque Croci and down past the Rifugio Malga Conseria (8.4 km, 3:40 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ponte Conseria (1,460 m) at the head of the Val Campelle, above Scurelle in the Valsugana.",
+        "sequence": "Climb the forest road, paved at first and then gravel, through a fir wood. Higher up the wood thins but the gradient stays gentle. Pass Malga Valsorda Seconda on your left and keep to the road through the pastures up to the Passo Cinque Croci (2,018 m), with its crosses and the view of the Lagorai chain and Cima d’Asta. For the way down, walk to the Rifugio Malga Conseria and from there take SAT path 326 down to Ponte Conseria.",
+        "switches": "The forest road up from Ponte Conseria; Malga Valsorda Seconda on the left; the road through the pastures to the Passo Cinque Croci; down to the Rifugio Malga Conseria; SAT 326 down to Ponte Conseria.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Trekking - Passo 5 Croci, il cuore verde della Catena del Lagorai (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/6139541",
+            "authority": "Azienda per il Turismo Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The crosses at the Passo Cinque Croci, on the walk (Niccolò Caranti on Wikimedia Commons, CC BY-SA 4.0), 12 September 2021, 10 m from the line.",
+        route: "Official loop of 8.4 km from Ponte Conseria at the head of the Val Campelle, as APT Valsugana e Lagorai on Outdooractive publishes it; the stored line is drawn on 24 OSM ways along the published line, 8.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Ponte Conseria, the Cinque Croci and Valsorda forest roads up to the Passo Cinque Croci, then down to the Rifugio Malga Conseria and SAT 326 back to Ponte Conseria.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8.4 km loop, 545 m up and down, 3:40 h, Media, between 1,473 m and 2,018 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Trekking - Passo 5 Croci, il cuore verde della Catena del Lagorai” (Outdooractive tour 6139541, with figures, directions and line)",
+          "Comune di Scurelle, Regolamento per la detenzione di animali domestici (DCC 19 of 7 April 2016), Art. 2 c.3 and Art. 6 c.1: dogs on a lead in public areas of the village only; no rule for the Val Campelle",
+          "Provincia autonoma di Trento, conservation measures for ZSC IT3120142 Val Campelle and ZPS IT3120160 Lagorai: no dog rule",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["APT Valsugana e Lagorai grades the walk Media, and the path down past the Rifugio Malga Conseria is a mountain path (T2): wear proper shoes and take it slowly with your dog"],
+      terrainType: "Forest roads and mountain path",
+      shadeDescription: "Fir and larch woods on the lower forest road; the upper road, the pass and the pastures by the hut are open.",
+      terrainDescription: "A loop at the head of the Val Campelle in the Lagorai. Gentle forest roads climb through fir woods that thin out into wide pastures, up to the Passo Cinque Croci, with a view all round from the Lagorai chain to Cima d’Asta. The way down passes the Rifugio Malga Conseria, a good place to stop, and drops on a mountain path to the start.",
+      waterDescription: "Several small streams cross the forest road and the path below the hut; OSM maps no drinking fountain. The Rifugio Malga Conseria is the place to stop. Bring water and a bowl for your dog.",
+      dogNotes: "The high pastures here are grazed in summer: if cattle are near the path or the hut, keep your dog on a lead and give the herd room.",
+      tips: "Start at Ponte Conseria: 8.4 km round with 545 m of climb, about 3 h 40. From 1 August to 15 October the forest road to Ponte Conseria is open only to residents: park at the paid car park at località Hotel and add about 4 km and 150 m of climb. Bring binoculars: roe deer, chamois and red deer are often seen from the pass.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Trekking - Passo 5 Croci, il cuore verde della Catena del Lagorai (Outdooractive)", url: "https://www.outdooractive.com/it/r/6139541" },
+        { label: "Comune di Scurelle, Regolamento per la detenzione di animali domestici (PDF), Art. 2 and 6", url: "https://www.comune.scurelle.tn.it/content/download/903/15465/file/Regolamento+per+la+detenzione+di+animali+domestici+nel+Comune+di+Scurelle.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.161951, lng: 11.529137, label: "Ponte Conseria at the head of the Val Campelle, the published start" },
+      desc: "A loop in the Lagorai from Ponte Conseria up forest roads to the Passo Cinque Croci and its crosses, and down past the Rifugio Malga Conseria. 8.4 km, about 3 h 40."
+    },
+    'palu-del-fersina-lago-di-erdemolo': {
+      // Hand audit: 3 December 2026, verified on arrival (Trentino batch 9, board walks on Outdooractive).
+      // APT Valsugana e Lagorai on Outdooractive: “Passeggiata - Lago di Erdemolo”, drawn there and back on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes to the lake and back, and its 6 km already includes the return (“Il ritorno avviene lungo il percorso di andata”; no doubling). Commune: Palù del Fersina (no police or animal regulation published online), so no dog rule applies on the line. Protected: the Fersina river park at 22 of 105 samples, no dog rule found. Roads: none on the line (the forest road closed to traffic, paved for about 1.2 km each way, is a track; lanes 0%). Grade Media; OSM marks the 3.1 km of path through the Maso Erdemolo meadow and the wood mountain_hiking (T2), and the board calls it fairly steep: caution line. High point 2,019 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Palù del Fersina – Maso Erdemolo – Lago di Erdemolo (Valle dei Mocheni)",
+      distance: 6,
+      elevation: 524,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as APT Valsugana e Lagorai draws it: up to the Lago di Erdemolo and back (6 km in all, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park above Palù del Fersina in the Valle dei Mocheni, where the paved forest road to Erdemolo begins, closed to traffic, signed SAT 325 and E5. There is a drinking fountain by the car park.",
+        "sequence": "Walk up the closed road. At the first junction, after the hairpin to the left, turn right (signs). The road climbs through the wood to the south-east to another car park where it steepens and turns to rough gravel. Climb to the fork for Maso Erdemolo (1,662 m, signs). Leave the road and walk on the level and then gently down to the Fersina stream. Cross it, leave this gravel lane too and climb left into the meadow, with the Maso Erdemolo house on your right. Climb the whole meadow to the south and south-west and go back into the wood on the far side. The path, fairly steep, swings wide to the left to the south-east up to a small pass between the ridge from the Pizzo Alto and the rise that dams the lake. From the little pass (sign) drop left to the small Rifugio Lago Erdemolo at 2,024 m. Come back the same way.",
+        "switches": "The closed forest road from the car park, SAT 325 and E5; right at the first junction after the hairpin; the steeper gravel road to the Maso Erdemolo fork; down across the Fersina; up the Maso Erdemolo meadow; the steep path in the wood to the small pass; down left to the Lago di Erdemolo; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Passeggiata - Lago di Erdemolo (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/2809085",
+            "authority": "Azienda per il Turismo Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Lago Erdemolo at the end of the walk (André-Jan on Wikimedia Commons, CC BY-SA 3.0), 26 July 2010, 17 m from the line.",
+        route: "Official one-way walk of 6 km from The car park above Palù del Fersina, at the start of the forest road to Erdemolo, as APT Valsugana e Lagorai on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 24 OSM ways along the published line out and back, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park above Palù del Fersina, the forest road (SAT 325, E5) to the Maso Erdemolo fork, across the Fersina and the path up to the Lago di Erdemolo, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.3 (OSM nodes 4329505821, 6300911579).",
+        elevation: "Official: 6 km there and back, 524 m up and down, 3:00 h, Media, between 1,508 m and 2,019 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Passeggiata - Lago di Erdemolo” (Outdooractive tour 2809085, with figures, directions and line)",
+          "Comune di Palù del Fersina / Palai en Bersntol: no police or animal regulation is published online (its regulations page lists only the cemetery regulation)",
+          "Fersina river park (parco fluviale): no dog rule found",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["APT Valsugana e Lagorai grades the walk Media, and the path above Maso Erdemolo is a fairly steep mountain path (T2): wear proper shoes and take it slowly with your dog"],
+      terrainType: "Closed forest road and mountain path",
+      shadeDescription: "The forest road and the steep path run in the wood; the Maso Erdemolo meadow and the lake basin are open.",
+      terrainDescription: "A climb in the Valle dei Mocheni to the small alpine lake of Erdemolo, at the foot of the Pizzo Alto and the Monte del Lago. The first part is a paved forest road in the wood, closed to traffic; past the Fersina the path climbs a meadow and the wood and the view opens up. A small snowfield often lasts all summer and runs right down into the lake.",
+      waterDescription: "There is a drinking fountain at the start, and the walk crosses the young Fersina and other streams; the Lago di Erdemolo is at the end. The small Rifugio Lago Erdemolo is the place to stop. Bring a bowl for your dog.",
+      dogNotes: "The meadow at Maso Erdemolo and the lake basin are summer pasture: if animals are grazing, keep your dog on a lead and give them room.",
+      tips: "Park above Palù del Fersina: 6 km there and back with 524 m of climb, about 3 h. The Rifugio Lago Erdemolo is open in summer; check before you go. Near the start, the Gruab’n va Hardimbl mine can be visited.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Passeggiata - Lago di Erdemolo (Outdooractive)", url: "https://www.outdooractive.com/it/r/2809085" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.130352, lng: 11.369012, label: "The car park above Palù del Fersina, at the start of the forest road to Erdemolo, the published start" },
+      desc: "A climb in the Valle dei Mocheni from above Palù del Fersina, across the young Fersina and up a meadow and the wood to the small Lago di Erdemolo, and back the same way. 6 km, about 3 h."
+    },
+    'palu-del-fersina-rifugio-sette-selle': {
+      // Hand audit: 3 December 2026, verified on arrival (Trentino batch 9, board walks on Outdooractive).
+      // APT Valsugana e Lagorai on Outdooractive: “Escursione al Rifugio Sette Selle”, drawn there and back on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes to the hut and back, and its 8.4 km already includes the return (“Per il ritorno, segui lo stesso percorso a ritroso”; no doubling). Commune: Palù del Fersina (no police or animal regulation published online), so no dog rule applies on the line. Protected: the Fersina river park at 7 of 149 samples, no dog rule found. Roads: the walk starts on the SP135 at Palù for about 50 m, then a quiet unclassified road to Frotten, 1.0 km each way (lanes 26%); the board also offers the path beside it. Grade Facile; OSM marks most of path 343 mountain_hiking (T2): caution line. High point 2,014 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Palù del Fersina – Frotten – Intertol – Rifugio Sette Selle (Valle dei Mocheni, Lagorai)",
+      distance: 8.4,
+      elevation: 619,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as APT Valsugana e Lagorai draws it: up to the Rifugio Sette Selle and back (8.4 km in all, 3:35 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Palù del Fersina, in the Valle dei Mocheni, on the road for the hamlets of Frotten (Vròttn) and Tasainer. The E5 signs for the Rifugio Sette Selle already appear along this road.",
+        "sequence": "After the bridge over the Rio Battisti, follow the paved road or the path that runs beside it just to the right: either way you reach Frotten. At the car park (1,500 m) take SAT path 343 for the Rifugio Sette Selle. Follow the path past Laner and on towards the Intertol valley. The path climbs steadily but is never too steep, up to the Rifugio Sette Selle (2,014 m). Come back the same way.",
+        "switches": "The road from Palù del Fersina to Frotten, over the Rio Battisti bridge; SAT 343 at the Frotten car park; past Laner; up the Intertol to the Rifugio Sette Selle; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Escursione al Rifugio Sette Selle (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/21344407",
+            "authority": "Azienda per il Turismo Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The carved wooden fountain by the stone path to the Rifugio Sette Selle, on the walk (Alessiopiccioli on Wikimedia Commons, CC BY-SA 4.0), 29 July 2016, 12 m from the line.",
+        route: "Official one-way walk of 8.4 km from Palù del Fersina, on the road to Frotten, as APT Valsugana e Lagorai on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 45 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Palù del Fersina, the road to Frotten and SAT 343 (E5) past Laner and up the Intertol to the Rifugio Sette Selle, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 0.5, km 1.6 (OSM nodes 469984856, 13045814552, 11049866811, 4329505821).",
+        elevation: "Official: 8.4 km there and back, 619 m up and 620 m down, 3:35 h, Facile, between 1,351 m and 2,014 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Escursione al Rifugio Sette Selle” (Outdooractive tour 21344407, with figures, directions and line)",
+          "Comune di Palù del Fersina / Palai en Bersntol: no police or animal regulation is published online (its regulations page lists only the cemetery regulation)",
+          "Fersina river park (parco fluviale): no dog rule found",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["OSM marks most of path 343 as a mountain path (T2): wear proper shoes and take it slowly with your dog","The first and last kilometre are on a quiet paved road to Frotten: keep your dog on a lead there, or take the path that runs beside it"],
+      terrainType: "Quiet road and mountain path",
+      shadeDescription: "Larch and spruce woods on most of the climb; the Intertol near the hut is open.",
+      terrainDescription: "A climb in the silent Lagorai from Palù del Fersina, the Mòcheno-speaking village at the head of the Valle dei Mocheni. A quiet road leads to Frotten, then path 343 climbs steadily, never too steep, past the hamlet of Laner and up the Intertol valley to the Rifugio Sette Selle, between the Slimber, D’Ezze and Sette Selle peaks.",
+      waterDescription: "Streams cross the path low down, there is a drinking fountain at about km 1.7, and a carved wooden fountain by the hut. Bring a bowl for your dog.",
+      dogNotes: "The high pastures here are grazed in summer: if cattle are near the path or the hut, keep your dog on a lead and give the herd room.",
+      tips: "Start in Palù del Fersina: 8.4 km there and back with 619 m of climb, about 3 h 35. The Rifugio Sette Selle is open in summer; check before you go. In the village, the Bersntoler Kulturinstitut tells the story of the Mòcheno language.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Escursione al Rifugio Sette Selle (Outdooractive)", url: "https://www.outdooractive.com/it/r/21344407" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.129497, lng: 11.353882, label: "Palù del Fersina, on the road to Frotten, the published start" },
+      desc: "A climb in the Lagorai from Palù del Fersina through Frotten and up the Intertol on SAT path 343 to the Rifugio Sette Selle, and back the same way. 8.4 km, about 3 h 35."
+    },
+    'sassom-monte-corno-battisti': {
+      // Hand audit: 3 December 2026, verified on arrival (Trentino batch 9, board walks on Outdooractive).
+      // APT Rovereto Vallagarina Monte Baldo on Outdooractive: “Monte Corno Battisti”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes to the summit and back, and its 6.3 km already includes the return (“Ritorno per lo stesso percorso di andata”; no doubling). Communes: Trambileno for most of the line (Regolamento per la detenzione e circolazione di animali, DCC 15 of 10 August 2023, Art. 10: dogs always on a lead in squares, streets and places open to public transit; Art. 12: a lead able to hold the dog on paths for walking) and Vallarsa for the last stretch to the summit (55 regulations published, none on dogs). No park, reserve or Natura 2000 site on the line. Roads: none on the line (all path; lanes 0%). Grade Media; OSM marks the line hiking and mountain_hiking (T2), and the board warns that the last stretch crosses the head of a steep valley, moderately exposed: caution and hazard lines. The summit is riddled with First World War tunnels: hazard line. High point 1,774 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sassom – Malga Zocchi – Bocchetta Foxi – Monte Corno Battisti (Trambileno and Vallarsa, Pasubio)",
+      distance: 6.3,
+      elevation: 434,
+      hours: '2.43',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as APT Rovereto Vallagarina Monte Baldo draws it: up to the summit of Monte Corno Battisti and back (6.3 km in all, 2:26 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up from Trambileno to the Sassom car park, the last one you can reach by car below the Pasubio.",
+        "sequence": "From the car park take a small path to the south-west signed for Malga Zocchi. Soon you meet SAT path E122, which climbs into the wood and comes out in the meadows below Malga Zocchi. Keep on the same path to the Bocchetta Foxi, then turn right for the Corno (signs). Past the wood the path opens onto the steep Vallone dei Foxi below, then drops to the Selletta Battisti, with its altar to Cesare Battisti, and on to the next fork. Left climbs to the summit; right drops to the tunnels. Come back the same way.",
+        "switches": "The small path from the car park towards Malga Zocchi; SAT E122 through the wood to the meadows below Malga Zocchi; right at the Bocchetta Foxi for the Corno; across the head of the Vallone dei Foxi; the Selletta Battisti; left at the fork to the summit; back the same way.",
+        "sources": [
+          {
+            "label": "APT Rovereto Vallagarina Monte Baldo, Monte Corno Battisti (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/804040419",
+            "authority": "APT Rovereto Vallagarina Monte Baldo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path to the Corno Battisti, with the Pasubio ridges beyond, on the walk (Marti debi on Wikimedia Commons, CC BY-SA 4.0), 16 July 2017, 4 m from the line.",
+        route: "Official one-way walk of 6.3 km from The Sassom car park above Trambileno, as APT Rovereto Vallagarina Monte Baldo on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Sassom car park, SAT E122 past Malga Zocchi to the Bocchetta Foxi, then the path across the Vallone dei Foxi to the Selletta Battisti and the summit of Monte Corno Battisti, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.3 km there and back, 434 m up and down, 2:26 h, Media, between 1,433 m and 1,774 m (APT Rovereto Vallagarina Monte Baldo on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Rovereto Vallagarina Monte Baldo, “Monte Corno Battisti” (Outdooractive tour 804040419, with figures, directions and line)",
+          "Comune di Trambileno, Regolamento per la detenzione e circolazione di animali (DCC 15 of 10 August 2023), Art. 10: dogs always on a lead in squares, streets and places open to public transit; Art. 12: on paths for walking, a lead able to hold the dog",
+          "Comune di Vallarsa (last stretch to the summit): none of its published regulations has a dog rule",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["APT Rovereto Vallagarina Monte Baldo grades the walk Media; the last stretch crosses the head of the steep Vallone dei Foxi and is moderately exposed: keep your dog on a short lead and close to you there","The summit is full of First World War tunnels and trenches with open drops: keep your dog on its lead and out of the tunnels","OSM marks parts of the path as a mountain path (T2): wear proper shoes and take it slowly"],
+      terrainType: "Mountain path through wood and meadow",
+      shadeDescription: "In the wood as far as the meadows below Malga Zocchi and again after the Bocchetta Foxi; the meadows and the head of the Vallone dei Foxi are open.",
+      terrainDescription: "The shortest way up Monte Corno Battisti on the Pasubio, a mountain so full of First World War works, Austro-Hungarian and Italian, that it is one single military structure. The path climbs through the wood and the meadows of Malga Zocchi to the Bocchetta Foxi, crosses the head of the steep Vallone dei Foxi to the Selletta Battisti, with its memorial to Cesare Battisti and Fabio Filzi, and reaches the summit among tunnels and trenches.",
+      waterDescription: "OSM maps no stream or fountain on the line; there is a small pond near the meadows below Malga Zocchi. In summer the Agritur Malga Zocchi and the nearby Rifugio Vincenzo Lancia serve food. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead able to hold it all the way: Trambileno’s animal regulation requires one in all places open to the public, paths for walking included, and the summit has drops and open tunnels.",
+      tips: "Park at Sassom above Trambileno: 6.3 km there and back with 434 m of climb, about 2 h 30. If you would rather avoid the exposed last stretch, the board suggests the forest road just below Malga Zocchi towards the Menderle pass and on through the wood to the summit. A head torch is useful if you want to look into the tunnels; leave your dog outside with someone.",
+      sourceLinks: [
+        { label: "APT Rovereto Vallagarina Monte Baldo, Monte Corno Battisti (Outdooractive)", url: "https://www.outdooractive.com/it/r/804040419" },
+        { label: "Comune di Trambileno, Regolamento per la detenzione e circolazione di animali (PDF), Art. 10 and 12", url: "https://www.comune.trambileno.tn.it/content/download/854/14120/2/23015_Delibera%2BC_Allegato_Regolamento%2Banimali%2BTrambileno_definitivo.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.830283, lng: 11.118911, label: "The Sassom car park above Trambileno, the published start" },
+      desc: "A First World War walk on the Pasubio from the Sassom car park through the wood and the meadows of Malga Zocchi to the Selletta Battisti and the summit of Monte Corno Battisti, and back the same way. 6.3 km, about 2 h 30."
+    },
+    'bindesi-rifugio-maranza': {
+      // Hand audit: 3 December 2026, verified on arrival (Trentino batch 9, board walks on Outdooractive).
+      // APT Trento on Outdooractive: “Trekking al Rifugio Maranza dal rifugio Bindesi”, drawn there and back on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes to the Rifugio Maranza and back, and its 6 km already includes the return (“Si rientra per il medesimo percorso”; no doubling). The page’s “VARIANTE” is about driving up from Povo, not a route variant. Commune: Trento (Regolamento di polizia urbana, Art. 42 c.1 b: dogs on a lead along streets and places open to the public, at most 1.5 m in urban areas and places open to the public). No park, reserve or Natura 2000 site on the line. Roads: none on the line (two crossings of the Strada per Maranza, about 30 m in all; lanes 1%). Grade Media; OSM tags no difficulty on the mule track, which the board calls steep in places: hazard line. Shade: OSM maps no wood relation here; the board says the climb is almost always in the shade. High point 1,082 m: not a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Bindesi – Sass del Carpen – Rifugio Maranza (Trento, Marzola)",
+      distance: 6,
+      elevation: 470,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as APT Trento draws it: up to the Rifugio Maranza and back (6 km in all, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Bindesi – Pino Prati, on the Strada dei Bindesi above Villazzano, Trento.",
+        "sequence": "Follow the signs for SAT path 412 to the Rifugio Maranza. After a level first stretch you pass through the park of the Pian dei Bindesi (620 m). Carry on up the mule track marked 412, which has some quite steep stretches. At 820 m you reach the Sass del Carpen fork: go straight on uphill, still following path 412 for the Rifugio Maranza. The path gradually gets steeper and reaches the hut, set in its big meadow at 1,072 m. Come back the same way.",
+        "switches": "SAT 412 from the Rifugio Bindesi; the Pian dei Bindesi park; the mule track 412; straight on at the Sass del Carpen fork; the steeper last stretch to the Rifugio Maranza; back the same way.",
+        "sources": [
+          {
+            "label": "APT Trento, Trekking al Rifugio Maranza dal rifugio Bindesi (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/21031091",
+            "authority": "Azienda per il Turismo Trento, Monte Bondone, Valle dei Laghi",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Bindesi – Pino Prati at the start of the walk (Matteo Ianeselli on Wikimedia Commons, CC BY-SA 3.0), 12 September 2009, 20 m from the line.",
+        route: "Official one-way walk of 6 km from The Rifugio Bindesi – Pino Prati above Villazzano, as APT Trento on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 20 OSM ways along the published line out and back, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Rifugio Bindesi, SAT 412 past the Pian dei Bindesi and the Sass del Carpen fork up to the Rifugio Maranza, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6 km there and back, 470 m up and down, 3:00 h, Media, between 619 m and 1,082 m (APT Trento on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Trento, “Trekking al Rifugio Maranza dal rifugio Bindesi” (Outdooractive tour 21031091, with figures, directions and line)",
+          "Comune di Trento, Regolamento di polizia urbana, Art. 42 “Cani”, c. 1 b: dogs are led on a lead along streets and other places that are public or open to the public; in urban areas and places open to the public the lead is at most 1.5 m",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["APT Trento grades the walk Media: the mule track climbs steadily with some quite steep stretches, easy for fit walkers but tiring for families. Take rests for your dog"],
+      terrainType: "Old mule track in the wood",
+      shadeDescription: "Almost all in the shade of the wood, by the board’s own description; the meadows at the two huts are open.",
+      terrainDescription: "A shady climb on the western slopes of the Marzola, a short drive from Trento, linking the town’s two historic huts. From the Rifugio Bindesi, with its wide terrace view over the Adige valley, an old mule track climbs steadily through the wood to the big meadow of the Rifugio Maranza, a good place to rest.",
+      waterDescription: "OSM maps no stream or fountain on the line. The Rifugio Bindesi and the Rifugio Maranza are the places to stop. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Trento’s police regulation requires one along streets and places open to the public.",
+      tips: "Park by the Rifugio Bindesi: 6 km there and back with 470 m of climb, about 3 h. The wood keeps the climb cool even on hot days. Check the two huts’ opening days before you go.",
+      sourceLinks: [
+        { label: "APT Trento, Trekking al Rifugio Maranza dal rifugio Bindesi (Outdooractive)", url: "https://www.outdooractive.com/it/r/21031091" },
+        { label: "Comune di Trento, Regolamento di polizia urbana (PDF), Art. 42", url: "https://www.comune.trento.it/content/download/2668/43686/file/A12_Regolamento_di_Polizia_urbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.036299, lng: 11.154191, label: "The Rifugio Bindesi – Pino Prati above Villazzano, the published start" },
+      desc: "A shady climb above Trento on the old mule track SAT 412 from the Rifugio Bindesi to the meadow of the Rifugio Maranza, and back the same way. 6 km, about 3 h."
     }
   };
 

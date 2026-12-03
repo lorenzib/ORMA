@@ -5505,6 +5505,46 @@
       "quote": "Distanza 3,6 km · Durata 1:30 h · Salita 106 m · Discesa 106 m · Facile · “Sentiero circolare - Tra dolci colline nella riserva naturale”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "ponte-conseria-passo-cinque-croci": {
+      "url": "https://www.outdooractive.com/it/r/6139541",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Trekking - Passo 5 Croci, il cuore verde della Catena del Lagorai",
+      "quote": "Distanza 8,4 km · Durata 3:40 h · Salita 545 m · Discesa 545 m · Difficoltà Media · “Per il rientro invece è consigliato rientrare al Rifugio Conseria e da lì scendere per il sentiero Sat 326”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T10:00:00.000Z"
+    },
+    "palu-del-fersina-lago-di-erdemolo": {
+      "url": "https://www.outdooractive.com/it/r/2809085",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Passeggiata - Lago di Erdemolo",
+      "quote": "Distanza 6 km · Durata 3:00 h · Salita 524 m · Discesa 524 m · Difficoltà Media · “Il ritorno avviene lungo il percorso di andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T10:00:00.000Z"
+    },
+    "palu-del-fersina-rifugio-sette-selle": {
+      "url": "https://www.outdooractive.com/it/r/21344407",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Escursione al Rifugio Sette Selle",
+      "quote": "Distanza 8,4 km · Durata 3:35 h · Salita 619 m · Discesa 620 m · Difficoltà Facile · “Per il ritorno, segui lo stesso percorso a ritroso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T10:00:00.000Z"
+    },
+    "sassom-monte-corno-battisti": {
+      "url": "https://www.outdooractive.com/it/r/804040419",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Monte Corno Battisti",
+      "quote": "Distanza 6,3 km · Durata 2:26 h · Salita 434 m · Discesa 434 m · Difficoltà Media · “Ritorno per lo stesso percorso di andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T10:00:00.000Z"
+    },
+    "bindesi-rifugio-maranza": {
+      "url": "https://www.outdooractive.com/it/r/21031091",
+      "publisher": "APT Trento (on Outdooractive)",
+      "name": "Trekking al Rifugio Maranza dal rifugio Bindesi",
+      "quote": "Distanza 6 km · Durata 3:00 h · Salita 470 m · Discesa 470 m · Difficoltà Media · “Si rientra per il medesimo percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T10:00:00.000Z"
     }
   }
 }
