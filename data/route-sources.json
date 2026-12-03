@@ -5505,6 +5505,30 @@
       "quote": "Distanza 3,6 km · Durata 1:30 h · Salita 106 m · Discesa 106 m · Facile · “Sentiero circolare - Tra dolci colline nella riserva naturale”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "valsugana-passo-5-croci-conseria": {
+      "url": "https://www.outdooractive.com/it/r/6139541",
+      "publisher": "Azienda per il Turismo Valsugana e Lagorai (on Outdooractive)",
+      "name": "Trekking - Passo 5 Croci, il cuore verde della Catena del Lagorai",
+      "quote": "Media · E · Distanza 8,4 km · Durata 3:40 h · Salita 545 m · Discesa 545 m · Punto più alto 2.018 m · Punto più basso 1.473 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T13:00:00.000Z"
+    },
+    "valsugana-rifugio-sette-selle-palu": {
+      "url": "https://www.outdooractive.com/it/r/21344407",
+      "publisher": "Azienda per il Turismo Valsugana e Lagorai (on Outdooractive)",
+      "name": "Escursione al Rifugio Sette Selle",
+      "quote": "Facile · Distanza 8,4 km · Durata 3:35 h · Salita 619 m · Discesa 620 m · Punto più alto 2.014 m · Punto più basso 1.351 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T13:00:00.000Z"
+    },
+    "valsugana-malghe-alta-val-calamento": {
+      "url": "https://www.outdooractive.com/it/r/2808341",
+      "publisher": "Azienda per il Turismo Valsugana e Lagorai (on Outdooractive)",
+      "name": "MALGHE DELL’ALTA VAL CALAMENTO",
+      "quote": "Facile · Distanza 12 km · Durata 3:30 h · Salita 440 m · Discesa 444 m · Punto più alto 1.883 m · Punto più basso 1.435 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T13:00:00.000Z"
     }
   }
 }

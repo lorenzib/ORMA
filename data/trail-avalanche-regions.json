@@ -3232,6 +3232,24 @@
       ],
       "highPoint": 1919
     },
+    "valsugana-malghe-alta-val-calamento": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 1850
+    },
+    "valsugana-passo-5-croci-conseria": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 2008
+    },
+    "valsugana-rifugio-sette-selle-palu": {
+      "regions": [
+        "IT-32-TN-21"
+      ],
+      "highPoint": 1993
+    },
     "valsusa-bruzolo-anello-chiotetti": {
       "regions": [
         "IT-21-TO-02",

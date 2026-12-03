@@ -86486,6 +86486,200 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'valsugana-passo-5-croci-conseria': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Valsugana e Lagorai batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 22)).
+      // APT Valsugana e Lagorai on Outdooractive: “Trekking - Passo 5 Croci, il cuore verde della Catena del Lagorai”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it (8.4 km, 545 m up and down, 3:40 h, Media, E); drawn 8.8 km on OSM (up the Valsorda and Cinque Croci forest roads, down SAT 326 by Malga Conseria). Access: the page warns that from 1 August to 15 October the forest road to Ponte Conseria is open only to residents with a permit; visitors park at the paid car park at località Hotel and add 4 km and 150 m up (tips line). Commune: in the Val Campelle (Comunità Valsugana e Tesino); no commune police or animal regulation with a dog rule found online. Natura 2000 not checked (EEA down 2–3 Dec 2026); no park or reserve on OSM. Roads: none; the first 0.7 km is the asphalted forest road (track), then gravel forest roads, then path. OSM sac_scale: 2.5 km mountain_hiking (T2) on the descent: caution line. Shade 65% (full forest relations fetched). Top 2,018 m: summer walk. Photo: the five crosses at Passo 5 Croci with Cima d’Asta behind, Commons, 10 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val Campelle – Ponte Conseria – Passo 5 Croci (Lagorai)",
+      distance: 8.4,
+      elevation: 545,
+      hours: '3.67',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Valsugana e Lagorai draws it: up by the forest roads to Passo 5 Croci and down on SAT 326 (8.4 km, 3:40 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up the Val Campelle to the car park at Ponte Conseria, at the head of the valley, where the loop starts. From 1 August to 15 October the last stretch of road is for residents only: park at the paid car park at località Hotel and walk up the road to Ponte Conseria.",
+        "sequence": "From Ponte Conseria climb the forest road, asphalted at first and then gravel, through the fir woods. The slope stays gentle as the trees thin out. Pass Malga Valsorda Seconda on your left and keep to the road up through the pastures to Passo 5 Croci, with its five crosses and the view of the Lagorai range and Cima d’Asta. From the pass take SAT path 326 down past Malga Conseria (the Rifugio Conseria is a short detour) and on down through the woods back to Ponte Conseria.",
+        "switches": "The forest road up from Ponte Conseria; past Malga Valsorda Seconda; up through the pastures to Passo 5 Croci; SAT 326 down past Malga Conseria; back to Ponte Conseria.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Trekking - Passo 5 Croci, il cuore verde della Catena del Lagorai (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/6139541",
+            "authority": "Azienda per il Turismo Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The five crosses at Passo 5 Croci, with Cima d’Asta behind (Niccolò Caranti on Wikimedia Commons, CC BY-SA 4.0), 12 September 2021, 10 m from the line.",
+        route: "Official loop of 8.4 km from The car park at Ponte Conseria at the head of the Val Campelle, as APT Valsugana e Lagorai on Outdooractive publishes it; the stored line is drawn on 24 OSM ways along the published line, 8.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at Ponte Conseria, up the forest roads past Malga Valsorda to Passo 5 Croci, then down SAT path 326 by Malga Conseria back to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8.4 km loop, 545 m up and down, 3:40 h, Media (E), between 1,473 m and 2,018 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Trekking - Passo 5 Croci, il cuore verde della Catena del Lagorai” (Outdooractive tour 6139541, with figures, directions and line)",
+          "Val Campelle (Comunità Valsugana e Tesino): no commune police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The descent on SAT 326 is a mountain path (about 2.5 km graded T2): wear proper shoes and take the steeper stretches slowly with your dog","Cattle graze the pastures below the pass in summer: keep your dog close near the herds and away from calves","From 1 August to 15 October the road to Ponte Conseria is closed to visitors’ cars: the walk from the Hotel car park adds about 4 km and 150 m of climb"],
+      terrainType: "Forest roads up, a mountain path down",
+      shadeDescription: "In fir woods for most of the forest-road climb and the descent; open pastures near the pass.",
+      terrainDescription: "A loop at the green heart of the Lagorai range. From the head of the Val Campelle a forest road climbs gently through fir woods that thin out into pastures, past Malga Valsorda, to Passo 5 Croci, named for its five crosses, looking out over the Lagorai and the granite mass of Cima d’Asta. The way down follows SAT path 326 past Malga Conseria, with the Rifugio Conseria a short detour for a break.",
+      waterDescription: "The Rifugio Conseria, a short detour near Malga Conseria, serves food and drink; the page lists no fountain. Bring water and a bowl for your dog.",
+      dogNotes: "Cattle graze the pastures near Passo 5 Croci in summer: keep your dog close near the herds.",
+      tips: "Park at Ponte Conseria: 8.4 km round, about 3 h 40. From 1 August to 15 October the road to Ponte Conseria is for residents only, so park at the paid car park at località Hotel and add about 4 km and 150 m. From late spring to October; snow lies on the pass in winter.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Trekking - Passo 5 Croci, il cuore verde della Catena del Lagorai (Outdooractive)", url: "https://www.outdooractive.com/it/r/6139541" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.161951, lng: 11.529137, label: "The car park at Ponte Conseria at the head of the Val Campelle, the published start" },
+      desc: "A loop from Ponte Conseria in the Val Campelle up forest roads through fir woods and pastures to Passo 5 Croci, with a wide view of the Lagorai and Cima d’Asta, and down by Malga Conseria. 8.4 km, about 3 h 40."
+    },
+    'valsugana-rifugio-sette-selle-palu': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Valsugana e Lagorai batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 22)).
+      // APT Valsugana e Lagorai on Outdooractive: “Escursione al Rifugio Sette Selle”, drawn there and back on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s line goes from Palù del Fersina up to the Rifugio Sette Selle and back (the page says “Per il ritorno, segui lo stesso percorso a ritroso”), and its 8.4 km already includes the return (619 m up, 620 m down; no doubling); drawn 8.5 km. Commune: Palù del Fersina (Palai en Bersntol), 7 of 7 points; no commune police or animal regulation with a dog rule found online. Natura 2000 not checked (EEA down 2–3 Dec 2026); no park or reserve on OSM. Roads: 80 m of the SP135 at the start and 2.15 km of village lane to Frotten (unclassified, 25%), no tertiary-or-bigger stretch of 300 m; the board notes a path running parallel to the lane. OSM sac_scale: 4.8 km mountain_hiking (T2): caution line. Shade 62%. Top 2,014 m: summer walk. Photo: the carved wooden fountain on the path at the Rifugio Sette Selle, Commons, 12 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Palù del Fersina – Frotten – Rifugio Sette Selle (Mòcheni valley, Lagorai)",
+      distance: 8.4,
+      elevation: 619,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as APT Valsugana e Lagorai draws it: up to the Rifugio Sette Selle and back to Palù del Fersina (8.4 km in all, 3:35 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park in the free car park at Lenzi in Palù del Fersina (1,345 m), where the walk starts; there is also a paid car park higher up at Frotten (1,500 m).",
+        "sequence": "From Palù del Fersina follow the road for the hamlets of Frotten (Vròttn) and Tasainer; the red-and-white E5 marks for the Rifugio Sette Selle start here. After the bridge over the Rio Battisti, keep to the lane or the path just to its right, which runs alongside, as far as the car park at Frotten. There take SAT path 343 for the Rifugio Sette Selle, through Laner and on towards the Intertol, climbing steadily but never steeply to the hut. Come back the same way.",
+        "switches": "The lane from Palù del Fersina towards Frotten (E5 marks); the bridge over the Rio Battisti; SAT 343 from the Frotten car park; through Laner and the Intertol; the Rifugio Sette Selle; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Escursione al Rifugio Sette Selle (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/21344407",
+            "authority": "Azienda per il Turismo Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The wooden fountain on the path at the Rifugio Sette Selle, at the top of the walk (Alessiopiccioli on Wikimedia Commons, CC BY-SA 4.0), 29 July 2016, 12 m from the line.",
+        route: "Official one-way walk of 8.4 km from The free car park at Lenzi in Palù del Fersina (1,345 m), as APT Valsugana e Lagorai on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 45 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Lenzi car park in Palù del Fersina, up the lane to Frotten and then SAT path 343 to the Rifugio Sette Selle, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 0.5, km 1.6 (OSM nodes 469984856, 13045814552, 11049866811, 4329505821).",
+        elevation: "Official: 8.4 km there and back, 619 m up and 620 m down, 3:35 h, Facile, between 1,351 m and 2,014 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Escursione al Rifugio Sette Selle” (Outdooractive tour 21344407, with figures, directions and line)",
+          "Comune di Palù del Fersina (Palai en Bersntol): no police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 62,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.8 km of SAT 343 is graded T2 (mountain path): wear proper shoes and take the steeper stretches slowly with your dog","The first 2 km follow the village lane to Frotten, open to local traffic: keep your dog on a short lead there, or take the parallel path","The top is at 2,014 m: snow can lie on the upper path until early summer and come back in October; check conditions before you go"],
+      terrainType: "Village lane, then a mountain path",
+      shadeDescription: "Partly shaded: the lane and the lower path cross meadows and woods; the upper path below the hut is more open.",
+      terrainDescription: "A walk from Palù del Fersina, the highest village of the Mòcheni valley, where the old Germanic dialect still names the places (Vròttn, Laner, Intertol). A lane leads up to the hamlet of Frotten, then SAT path 343, part of the European long-distance path E5, climbs steadily but never steeply to the Rifugio Sette Selle, under the jagged Sette Selle ridge of the Lagorai.",
+      waterDescription: "There are fountains at the start car park in Palù del Fersina and on the path at the Rifugio Sette Selle, which also serves food in summer. Bring water and a bowl for your dog for the climb between.",
+      dogNotes: "The first 2 km follow the village lane to Frotten, open to local traffic: keep your dog on a short lead there.",
+      tips: "Park for free at Lenzi in Palù del Fersina (or at the paid car park at Frotten, 1,500 m, to cut the lane): 8.4 km up and back, about 3 h 35. From late spring to October.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Escursione al Rifugio Sette Selle (Outdooractive)", url: "https://www.outdooractive.com/it/r/21344407" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.129497, lng: 11.353882, label: "The free car park at Lenzi in Palù del Fersina (1,345 m), the published start" },
+      desc: "A climb from Palù del Fersina in the Mòcheni valley up the lane to Frotten and on SAT path 343 to the Rifugio Sette Selle, under the Sette Selle ridge of the Lagorai, and back the same way. 8.4 km, about 3 h 35."
+    },
+    'valsugana-malghe-alta-val-calamento': {
+      // Hand audit: 3 December 2026, verified on arrival (APT Valsugana e Lagorai batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 22)).
+      // APT Valsugana e Lagorai on Outdooractive: “MALGHE DELL’ALTA VAL CALAMENTO”, drawn there and back on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s line goes from Malga Valtrighetta to Malga Cagnon di Sopra and back (“Il ritorno si effettua lungo l’itinerario di andata”), and its 12 km already includes the return (440 m up, 444 m down; no doubling). The same board’s shorter “Malga Cagnon” walk (6139133) lies wholly on this line and is not built as its own walk. Commune: Telve (Overpass, start point; Comunità Valsugana e Tesino along the line); no commune police or animal regulation with a dog rule found online. The WWF Oasi Valtrigona is 608 m from the line at its nearest; Natura 2000 not checked (EEA down 2–3 Dec 2026). Roads: none; the whole walk is the Valtrighetta – Cagnon forest road (track, asphalt to Malga Cagnon di Sotto then gravel), 60 m service road at the car park. OSM sac_scale none; Facile, suitable for an off-road pushchair. Shade 9%: open pastures. Top 1,883 m: summer walk. Photo: Malga Cagnon di Sotto under snow, Commons (Panoramio), 12 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val Calamento – Malga Valtrighetta – Malga Cagnon (Lagorai)",
+      distance: 12,
+      elevation: 440,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same forest road, as APT Valsugana e Lagorai draws it: up to Malga Cagnon di Sopra and back to Malga Valtrighetta (12 km in all, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up the Val Calamento towards Passo Manghen and park at Malga Valtrighetta, where the road for the pass turns off and the walk starts.",
+        "sequence": "From the car park go straight on along the forest road, leaving the Passo Manghen road behind, into the upper Val Calamento. After a short stretch of woods the road comes out on wide pastures dotted with small mountain huts and heads east up the valley, never steeply, past Malga Bolenga. A few hairpins lead to Malga Cagnon di Sotto (1,730 m) in its broad pasture at the head of the valley, where the road turns to gravel. It hairpins right up a short rise into the Campìo hollow, with its marshy ground below Malga Cagnon di Sopra on the southern slope of Monte Croce, skirts the hollow on the left and climbs briefly to Malga Cagnon di Sopra (1,885 m). Come back the same way.",
+        "switches": "The forest road straight on from Malga Valtrighetta; the pastures of the upper Val Calamento; Malga Cagnon di Sotto; the hairpin up to the Campìo hollow; Malga Cagnon di Sopra; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, MALGHE DELL’ALTA VAL CALAMENTO (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/2808341",
+            "authority": "Azienda per il Turismo Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Malga Cagnon di Sotto in its pasture at the head of the Val Calamento, in winter (Stefano Petri on Wikimedia Commons, CC BY 3.0), 2 January 2011, 12 m from the line.",
+        route: "Official one-way walk of 12 km from The car park at Malga Valtrighetta in the Val Calamento, as APT Valsugana e Lagorai on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 20 OSM ways along the published line out and back, 12 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at Malga Valtrighetta, along the forest road up the Val Calamento to Malga Cagnon di Sotto and Malga Cagnon di Sopra, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.9 (OSM nodes 12252445353).",
+        elevation: "Official: 12 km there and back, 440 m up and 444 m down, 3:30 h, Facile, between 1,435 m and 1,883 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “MALGHE DELL’ALTA VAL CALAMENTO” (Outdooractive tour 2808341, with figures, directions and line)",
+          "Comune di Telve: no police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 9,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The road crosses open pastures with little shade: on warm days set off early, and bring water for your dog","Cattle graze the pastures around the malghe in summer: keep your dog close near the herds and away from calves","It is 12 km in all: turn back at Malga Cagnon di Sotto for a shorter walk of about 8 km"],
+      terrainType: "Forest road, asphalt then gravel",
+      shadeDescription: "Mostly open: a short stretch of woods near the start, then wide pastures all the way to the malghe.",
+      terrainDescription: "An easy walk on the forest road up the upper Val Calamento, in the Lagorai, through wide pastures dotted with mountain huts. The road climbs gently east to Malga Cagnon di Sotto in the broad amphitheatre at the head of the valley, then on past the marshy Campìo hollow to Malga Cagnon di Sopra on the slope of Monte Croce. Asphalt as far as Malga Cagnon di Sotto and good gravel after, so it suits an off-road pushchair too.",
+      waterDescription: "The page lists no fountain or place to eat on the way. Bring plenty of water and a bowl for your dog: the pastures are open and can be hot.",
+      dogNotes: "Cattle graze the pastures around the malghe in summer: keep your dog close near the herds.",
+      tips: "Park at Malga Valtrighetta: 12 km up and back, about 3 h 30, on an easy forest road. For a shorter walk turn back at Malga Cagnon di Sotto. From late spring to October.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, MALGHE DELL’ALTA VAL CALAMENTO (Outdooractive)", url: "https://www.outdooractive.com/it/r/2808341" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.153606, lng: 11.439538, label: "The car park at Malga Valtrighetta in the Val Calamento, the published start" },
+      desc: "An easy walk on the forest road from Malga Valtrighetta up the pastures of the upper Val Calamento to Malga Cagnon di Sotto and Malga Cagnon di Sopra, below Monte Croce, and back the same way. 12 km, about 3 h 30."
     }
   };
 

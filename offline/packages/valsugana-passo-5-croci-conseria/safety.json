@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsugana-passo-5-croci-conseria",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.4,
+    "ascentM": 545,
+    "highestPointM": 2008,
+    "expectedDuration": "3 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 46.161951,
+    "lng": 11.529137,
+    "label": "The car park at Ponte Conseria at the head of the Val Campelle, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The descent on SAT 326 is a mountain path (about 2.5 km graded T2): wear proper shoes and take the steeper stretches slowly with your dog.",
+    "Cattle graze the pastures below the pass in summer: keep your dog close near the herds and away from calves.",
+    "From 1 August to 15 October the road to Ponte Conseria is closed to visitors’ cars: the walk from the Hotel car park adds about 4 km and 150 m of climb.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo 5 Croci loop from Ponte Conseria in the Val Campelle": "Anello del Passo 5 Croci da Ponte Conseria in Val Campelle",
+    "The car park at Ponte Conseria at the head of the Val Campelle, the published start": "Il parcheggio di Ponte Conseria in fondo alla Val Campelle, la partenza indicata",
+    "The descent on SAT 326 is a mountain path (about 2.5 km graded T2): wear proper shoes and take the steeper stretches slowly with your dog.": "La discesa sul SAT 326 è un sentiero di montagna (circa 2,5 km di grado T2): porta scarpe adatte e affronta con calma i tratti più ripidi insieme al cane.",
+    "Cattle graze the pastures below the pass in summer: keep your dog close near the herds and away from calves.": "D’estate nei pascoli sotto il passo pascolano i bovini: tieni il cane vicino a te accanto alle mandrie e lontano dai vitelli.",
+    "From 1 August to 15 October the road to Ponte Conseria is closed to visitors’ cars: the walk from the Hotel car park adds about 4 km and 150 m of climb.": "Dal 1° agosto al 15 ottobre la strada per Ponte Conseria è chiusa alle auto dei visitatori: partendo dal parcheggio Hotel si aggiungono circa 4 km e 150 m di salita."
+  }
+}
