@@ -292,7 +292,7 @@ describe('the app opens on the map for every visitor', () => {
 
   test('app pages are marked before anything draws', () => {
     expect(APP_FLAG_TAG).toBe("<script>document.documentElement.classList.add('orma-app');</script>");
-    expect(build).toContain('${APP_FLAG_TAG}\\n${APP_SHELL_TAG}');
+    expect(build).toContain('${APP_FLAG_TAG}\\n${APP_DEVICE_TAG}\\n${APP_SHELL_TAG}');
   });
 
   test('the homepage takes the map view when it is marked', () => {
