@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "thun-sigriswil-panoramabruecke-gumischlucht",
+  "distanceKm": 2.1,
+  "ascentM": 98,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 798
+    },
+    {
+      "km": 0.2,
+      "elev": 795
+    },
+    {
+      "km": 0.3,
+      "elev": 788
+    },
+    {
+      "km": 0.5,
+      "elev": 767
+    },
+    {
+      "km": 0.6,
+      "elev": 740
+    },
+    {
+      "km": 0.9,
+      "elev": 792
+    },
+    {
+      "km": 1,
+      "elev": 795
+    },
+    {
+      "km": 1.1,
+      "elev": 788
+    },
+    {
+      "km": 1.3,
+      "elev": 782
+    },
+    {
+      "km": 1.4,
+      "elev": 789
+    },
+    {
+      "km": 1.6,
+      "elev": 743
+    },
+    {
+      "km": 1.7,
+      "elev": 748
+    },
+    {
+      "km": 1.9,
+      "elev": 775
+    },
+    {
+      "km": 2.1,
+      "elev": 798
+    }
+  ]
+}
