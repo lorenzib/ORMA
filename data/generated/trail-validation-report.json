@@ -12,8 +12,8 @@
   "totals": {
     "sourceRecords": 776,
     "canonicalRecords": 776,
-    "published": 775,
-    "draft": 1,
+    "published": 769,
+    "draft": 7,
     "errors": 0
   },
   "byOrigin": {
@@ -24,8 +24,8 @@
     },
     "osm": {
       "total": 156,
-      "published": 155,
-      "draft": 1
+      "published": 149,
+      "draft": 7
     }
   },
   "excludedFromGeneration": [
@@ -34,6 +34,48 @@
       "slug": "cadini-di-misurina-viewpoint",
       "reasons": [
         "withdrawn pending review: no-official-figures"
+      ]
+    },
+    {
+      "id": "osm-7548489",
+      "slug": "anello-dei-faggi",
+      "reasons": [
+        "withdrawn pending review: pipeline-rejected"
+      ]
+    },
+    {
+      "id": "osm-12165590",
+      "slug": "schwalbenwandrunde",
+      "reasons": [
+        "withdrawn pending review: pipeline-rejected"
+      ]
+    },
+    {
+      "id": "osm-12182936",
+      "slug": "schorgaurunde",
+      "reasons": [
+        "withdrawn pending review: pipeline-rejected"
+      ]
+    },
+    {
+      "id": "osm-14058632",
+      "slug": "nossingbuhel",
+      "reasons": [
+        "withdrawn pending review: pipeline-rejected"
+      ]
+    },
+    {
+      "id": "osm-13337921",
+      "slug": "au-pied-du-roc-d-enfer",
+      "reasons": [
+        "withdrawn pending review: pipeline-rejected"
+      ]
+    },
+    {
+      "id": "osm-14381788",
+      "slug": "marmottes",
+      "reasons": [
+        "withdrawn pending review: pipeline-rejected"
       ]
     }
   ],
