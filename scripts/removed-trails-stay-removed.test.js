@@ -21,7 +21,7 @@ const json = file => JSON.parse(read(file));
 describe('walks removed from ORMA stay removed', () => {
   test('the list names the walks the owner removed', () => {
     expect(REMOVED_TRAILS.map(trail => trail.name).sort())
-      .toEqual(['Alpage de Commune', 'Chalets de Salvadon', 'GEOWeg - Sentiero GEOlogico', 'Giro del Zimon', 'Rundweg Rotwand', 'Rundweg Schwarzegg - Sentiero circolare Dosso Nero', 'Waltner Rundweg - 12 - Sentiero circolare di Valtina - 12']);
+      .toEqual(['Alpage de Commune', 'Chalets de Salvadon', 'GEOWeg - Sentiero GEOlogico', 'Giro del Zimon', 'Rundweg Rotwand', 'Rundweg Schwarzegg - Sentiero circolare Dosso Nero', 'Sentiero Alpago Natura', 'Waltner Rundweg - 12 - Sentiero circolare di Valtina - 12']);
   });
 
   const catalogue = loadProductionTrails(ROOT);

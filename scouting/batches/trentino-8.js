@@ -1,0 +1,362 @@
+// Trentino batch 8, from the 2 December 2026 screen of the 1,600–2,000 m band of Outdooractive tours published by
+// Trentino boards: APT Valsugana e Lagorai (Rifugio Caldenave), Visit Trentino for the Garda Trentino board (Monte Casale
+// from Le Quadre, Comano Terme) and APT Val di Non (the Lago di Tret loop and the shorter Lago di Tret walk). None is a
+// winter walk; the batch opened once the winter mix had room (104 of 314 new walks good all winter on 2 Dec, 33%).
+// The two Lago di Tret walks reach the Felixer Weiher, where Senale-San Felice keeps dogs out of a marked zone and out of
+// the lake from 1 June to 30 September (dog regulation, Art. 8 c.3–4). Owner, 2 Dec 2026: build them with that summer
+// ban, not hold them: data/road-seasons.json dogRules felixer-weiher-summer.
+// Held: Malga Gelo (6117039), whose Outdooractive status reads Chiuso with no reason given. Every walk here reads
+// Stato Aperto or has no status, and no closure notice.
+// The spec node scripts/board-batch.js builds from; scouting/BATCH.md explains every field.
+'use strict';
+
+const OA = id => `https://www.outdooractive.com/it/r/${id}`;
+
+const NON = {
+  name: 'APT Val di Non',
+  publisher: 'APT Val di Non (on Outdooractive)',
+  operator: 'APT Val di Non Soc. Coop.',
+  authority: 'APT Val di Non',
+  portal: 'APT Val di Non on Outdooractive',
+};
+const VALSUGANA = {
+  name: 'APT Valsugana e Lagorai',
+  publisher: 'APT Valsugana e Lagorai (on Outdooractive)',
+  operator: 'Azienda per il Turismo Valsugana e Lagorai',
+  authority: 'Azienda per il Turismo Valsugana e Lagorai',
+  portal: 'APT Valsugana e Lagorai on Outdooractive',
+};
+const GARDA = {
+  name: 'Garda Trentino',
+  publisher: 'Garda Trentino Azienda per il Turismo (on Outdooractive)',
+  operator: 'Garda Trentino Azienda per il Turismo',
+  authority: 'Garda Trentino Azienda per il Turismo',
+  portal: 'Garda Trentino on Outdooractive',
+};
+
+const SCURELLE_REG = 'https://www.comune.scurelle.tn.it/content/download/903/15465/file/Regolamento+per+la+detenzione+di+animali+domestici+nel+Comune+di+Scurelle.pdf';
+const COMANO_REG = 'https://www.comune.comanoterme.tn.it/content/download/669/11461/file/regolamento_ANIMALI.pdf';
+const BORGO_REG = "https://www.comune.borgodanaunia.tn.it/content/download/1287/24103/2/Regolamento+di+Polizia+Urbana+Comune+di+Borgo+d%27Anaunia+approvato+con+delibera+del+Consiglio+Comunale+n.+19+del+16.05.2022.pdf";
+const SENALE_REG = 'https://www.comune.senalesanfelice.bz.it/system/web/GetDocument.ashx?cts=1714060848&fileId=859849';
+const MLY = { platform: 'mapillary', licence: 'CC BY-SA 4.0', licenceUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' };
+const BYSA4 = { platform: 'commons', licence: 'CC BY-SA 4.0', licenceUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' };
+const BY3 = { platform: 'commons', licence: 'CC BY 3.0', licenceUrl: 'https://creativecommons.org/licenses/by/3.0/' };
+const img = file => ({ local: file, src: `trentino-8/img/${file}` });
+
+const TRET_DOGS_EN = 'Keep your dog on a lead of at most 1.5 m all the way: Borgo d’Anaunia’s police regulation requires one in places open to the public around Tret, and Senale-San Felice’s dog regulation on all public land on the South Tyrol side, the lake shore included.';
+const TRET_DOGS_IT = 'Tieni il cane al guinzaglio, lungo al massimo 1,5 m, per tutto il percorso: il regolamento di polizia urbana di Borgo d’Anaunia lo richiede nei luoghi aperti al pubblico intorno a Tret, e il regolamento sui cani di Senale-San Felice su tutte le aree pubbliche del versante altoatesino, compresa la riva del lago.';
+const TRET_SOURCES = [
+  'Comune di Borgo d’Anaunia, Regolamento di polizia urbana (DCC 19 of 16 May 2022), Art. 27 c.1 b: dogs on a lead of at most 1.5 m in urban areas and places open to the public',
+  'Gemeinde Unsere Liebe Frau im Walde-St. Felix / Comune di Senale-San Felice, dog regulation (Gemeindeverordnung über die Haltung und Führung von Hunden, amended 2023 and 2024), Art. 4 c.1 a–b: dogs always on a lead of at most 1.5 m on public land; Art. 8 c.3–4: dogs may not swim in the Felixer Weiher or enter the marked zone around it from 1 June to 30 September',
+];
+const TRET_LINKS = [
+  { label: 'Comune di Borgo d’Anaunia, Regolamento di polizia urbana (PDF), Art. 27', url: BORGO_REG },
+  { label: 'Comune di Senale-San Felice, dog regulation (PDF), Art. 4 and 8', url: SENALE_REG },
+];
+const TRET_COMMENT = 'Communes: Borgo d’Anaunia around Tret (Regolamento di polizia urbana 2022, Art. 27 c.1 b: lead of at most 1.5 m in places open to the public) and Senale-San Felice on the South Tyrol side (dog regulation, Art. 4 c.1: lead of at most 1.5 m on all public land; Art. 8 c.3–4: no dogs in the lake or the marked zone around the Felixer Weiher from 1 June to 30 September). Built with that summer ban (owner, 2 Dec 2026): data/road-seasons.json dogRules felixer-weiher-summer.';
+
+const walks = [
+  {
+    id: 'val-campelle-rifugio-caldenave',
+    oa: 21348133,
+    source: VALSUGANA,
+    name: 'Val Campelle to the Rifugio Caldenave',
+    slug: 'rifugio-caldenave-val-campelle',
+    gloss: 'a forest road and a mule track up the Rio Caserine from the Val Campelle to the Rifugio Caldenave Claudio e Renzo, below the wild peaks of the Cima d’Asta group in the Lagorai, and back the same way',
+    pageName: 'Trekking al Rifugio Caldenave Claudio e Renzo',
+    loop: false,
+    quote: 'Distanza 6,0 km · Durata 2:45 h · Salita 437 m · Discesa 434 m · Difficoltà Media · “Si rientra per il medesimo percorso”',
+    area: 'Val Campelle – Ponte Rio Caserine – Rifugio Caldenave (Lagorai)',
+    km1: 6,
+    distance: 6,
+    elevation: 437,
+    hours: '2.75',
+    comment: 'There and back the same way: the board’s own line goes to the hut and back, and its 6.0 km already includes the return (“Si rientra per il medesimo percorso”; no doubling). Commune: Scurelle (Regolamento per la detenzione di animali domestici, DCC 19 of 7 April 2016: the Art. 6 lead rule covers only the village, Art. 2 c.3; no ban ordinance online), so no dog rule applies on the line. Protected: ZSC IT3120142 Val Campelle (about half the line) and ZPS IT3120160 Lagorai (all of it); the province’s conservation measures set no dog rule. Roads: none on the line (the Campivelo forest road and a mule track; lanes 15%, the forest road at the start). Grade Media; OSM marks most of the mule track mountain_hiking (T2): caution line. High point 1,792 m: not a winter walk.',
+    startLabel: 'The Ponte Rio Caserine in the Val Campelle, the published start',
+    guidance: {
+      mode: 'landmarks',
+      start: 'Start at the Ponte Rio Caserine (1,335 m) in the Val Campelle, above Scurelle in the Valsugana. There is parking by the bridge.',
+      sequence: 'Take the forest road that climbs with signs for path 332 to the Rifugio Caldenave. At Tedon the road becomes a mule track climbing beside the Rio Caserine. Keep following path 332 up past Ponte Campivelo (1,500 m) and Ponte Caldenave (1,750 m). Here the trees thin out and the last stretch climbs through open, scenic ground to the hut at 1,792 m. Come back the same way.',
+      switches: 'The forest road from the Ponte Rio Caserine, path 332; the mule track beside the Rio Caserine from Tedon; Ponte Campivelo; Ponte Caldenave; the open last stretch to the Rifugio Caldenave; back the same way.',
+    },
+    routeNumbers: 'SAT 332 from the Ponte Rio Caserine in the Val Campelle up the Rio Caserine to the Rifugio Caldenave, and back the same way.',
+    shapeNote: 'There and back on the same way, as APT Valsugana e Lagorai draws it: up to the Rifugio Caldenave and back (6.0 km in all, 2:45 h).',
+    elevationText: 'Official: 6.0 km there and back, 437 m up and 434 m down, 2:45 h, Media, between 1,355 m and 1,792 m (APT Valsugana e Lagorai on Outdooractive).',
+    photo: {
+      ...BY3, ...img('trentino-21348133.jpg'),
+      file: 'Rifugio Malga Caldenave - panoramio.jpg',
+      creator: 'Stefano Petri',
+      date: '8 August 2005',
+      distance: 7,
+      credit: 'The path up the last open slope to the Rifugio Caldenave, on the walk',
+      alt: 'A narrow earth path climbs a grassy slope dotted with larches towards a small stone hut, below a jagged grey mountain ridge',
+    },
+    shade: 40,
+    heat: 'low',
+    hazards: [
+      'APT Valsugana e Lagorai grades the walk Media, and most of the mule track is a mountain path (T2): wear proper shoes and take it slowly with your dog',
+    ],
+    terrainType: 'Forest road and mountain mule track',
+    shadeDesc: 'Woods beside the stream on the lower half; the last stretch below the hut is open.',
+    terrainDesc: 'A climb in the Lagorai to the Rifugio Caldenave Claudio e Renzo, at the foot of the wild peaks of the Rava massif in the Cima d’Asta group. A forest road and then an old mule track follow the Rio Caserine up through the woods, over a series of bridges, and the trees thin out for a last open, scenic stretch to the hut.',
+    waterDesc: 'The Rio Caserine runs beside the mule track and it crosses side streams on bridges; OSM maps no drinking fountain. The Rifugio Caldenave is the place to stop. Bring water and a bowl for your dog.',
+    tips: 'Park at the Ponte Rio Caserine in the Val Campelle: 6 km there and back with 437 m of climb, about 2 h 45. The Rifugio Caldenave is open in summer; check its dates before you go.',
+    desc: 'A climb in the Lagorai from the Val Campelle beside the Rio Caserine to the Rifugio Caldenave, below the peaks of the Cima d’Asta group, and back the same way. 6 km, about 2 h 45.',
+    dogNotes: 'The upper Val Campelle is summer pasture: if cattle are grazing near the path or the hut, keep your dog on a lead and give the herd room.',
+    sources: ['Comune di Scurelle, Regolamento per la detenzione di animali domestici (DCC 19 of 7 April 2016), Art. 2 c.3 and Art. 6 c.1: dogs on a lead in public areas of the village only; no rule for the Val Campelle', 'Provincia autonoma di Trento, conservation measures for ZSC IT3120142 Val Campelle and ZPS IT3120160 Lagorai: no dog rule'],
+    links: [{ label: 'Comune di Scurelle, Regolamento per la detenzione di animali domestici (PDF), Art. 2 and 6', url: SCURELLE_REG }],
+    line: { km: 6, ascent: 437, time: '2:45', thereAndBack: false },
+    itName: 'Dalla Val Campelle al Rifugio Caldenave',
+    it: {
+      more: { 'Rio di Caserine': 'Rio di Caserine', 'Rio Caserine': 'Rio Caserine' },
+      gloss: 'una strada forestale e una mulattiera lungo il Rio Caserine dalla Val Campelle al Rifugio Caldenave Claudio e Renzo, ai piedi delle selvagge cime del gruppo di Cima d’Asta nel Lagorai, e ritorno per la stessa via',
+      desc: 'Una salita nel Lagorai dalla Val Campelle lungo il Rio Caserine fino al Rifugio Caldenave, ai piedi delle cime del gruppo di Cima d’Asta, e ritorno per la stessa via. 6 km, circa 2 h 45.',
+      tips: 'Parcheggia al Ponte Rio Caserine in Val Campelle: 6 km tra andata e ritorno con 437 m di dislivello, circa 2 h 45. Il Rifugio Caldenave è aperto d’estate; controlla le date prima di partire.',
+      terrainType: 'Strada forestale e mulattiera di montagna',
+      shadeDesc: 'Boschi lungo il torrente nella metà bassa; l’ultimo tratto sotto il rifugio è scoperto.',
+      terrainDesc: 'Una salita nel Lagorai al Rifugio Caldenave Claudio e Renzo, ai piedi delle selvagge e suggestive cime del Massiccio di Rava, nel gruppo di Cima d’Asta. Una strada forestale e poi una vecchia mulattiera risalgono il Rio Caserine nel bosco, su una serie di ponti, e la vegetazione si dirada per un ultimo tratto panoramico fino al rifugio.',
+      waterDesc: 'Il Rio Caserine scorre accanto alla mulattiera, che attraversa alcuni torrenti su ponti; OSM non segna fontanelle. Il Rifugio Caldenave è il punto di sosta. Porta acqua e una ciotola per il cane.',
+      dogNotes: 'L’alta Val Campelle è zona di pascolo estivo: se ci sono mucche vicino al sentiero o al rifugio, tieni il cane al guinzaglio e lascia spazio alla mandria.',
+      startLabel: 'Il Ponte Rio Caserine in Val Campelle, la partenza ufficiale',
+      alt: 'Uno stretto sentiero di terra sale un pendio erboso punteggiato di larici verso una piccola baita in pietra, sotto una frastagliata cresta grigia',
+      credit: 'Il sentiero sull’ultimo pendio aperto verso il Rifugio Caldenave, sul percorso',
+      start: 'Parti dal Ponte Rio Caserine (1335 m) in Val Campelle, sopra Scurelle in Valsugana. Si parcheggia vicino al ponte.',
+      sequence: 'Imbocca la stradina forestale che sale con le indicazioni del segnavia 332 verso il Rifugio Caldenave. In località Tedon la strada diventa una mulattiera che sale lungo il Rio Caserine. Segui sempre il segnavia 332 oltre Ponte Campivelo (1500 m) e Ponte Caldenave (1750 m). Qui la vegetazione si dirada e gli ultimi metri di salita corrono in ambiente panoramico fino al rifugio, a quota 1792. Si rientra per il medesimo percorso.',
+      switches: 'La forestale dal Ponte Rio Caserine, segnavia 332; la mulattiera lungo il Rio Caserine da Tedon; Ponte Campivelo; Ponte Caldenave; l’ultimo tratto scoperto fino al Rifugio Caldenave; ritorno per la stessa via.',
+      hazards: [
+        'L’APT Valsugana e Lagorai classifica il percorso Media, e gran parte della mulattiera è sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane',
+      ],
+    },
+  },  {
+    id: 'le-quadre-monte-casale',
+    oa: 2807317,
+    source: GARDA,
+    name: 'Monte Casale from Le Quadre',
+    slug: 'monte-casale-le-quadre-comano',
+    gloss: 'a panoramic gravel road through the summit meadows of Monte Casale above Comano Terme to the Rifugio Don Zio and the summit viewpoint over the Sarca valley, and back the same way',
+    pageName: 'Monte Casale da Comano',
+    loop: false,
+    quote: 'Distanza 2,5 km · Durata 1:15 h · Salita 171 m · Discesa 165 m · Difficoltà Facile · “Dal rifugio tornare al punto di partenza seguendo l’itinerario di salita”',
+    area: 'Le Quadre – Rifugio Don Zio – Monte Casale (Comano Terme)',
+    km1: 2.5,
+    distance: 2.5,
+    elevation: 171,
+    hours: '1.25',
+    comment: 'There and back the same way: the board’s own line goes to the summit and back, and its 2.5 km already includes the return (“Dal rifugio tornare al punto di partenza seguendo l’itinerario di salita”; no doubling). Commune: Comano Terme (Regolamento per la detenzione e circolazione di animali, Unione dei Comuni di Bleggio Inferiore e Lomaso deliberation 26 of 28 December 2007, Art. 9: dogs always on a lead in places open to the public, country and mountain roads included; Art. 11: a lead able to hold the dog). No park, reserve or Natura 2000 site on the line. Roads: none on the line (the Strada panoramica is a gravel track; lanes 0%). The road up to the Le Quadre car park needs a day permit bought at the Albergo Panorama: tips line. Grade Facile; OSM tags parts of the track mountain_hiking (T2): caution line. The summit falls away in cliffs on the Sarca side: hazard line. High point 1,631 m: not a winter walk.',
+    startLabel: 'The car park at Le Quadre below Monte Casale, the published start',
+    guidance: {
+      mode: 'landmarks',
+      start: 'From Comano Terme drive up to the car park at Le Quadre on Monte Casale. The road needs a day permit per car, bought at the Albergo Panorama; the money pays for the road’s upkeep.',
+      sequence: 'From the car park carry on up the gravel road past the Le Quadre sign (1,479 m) and straight on until you come out in the summit meadows of Monte Casale. At the fork on the gravel road turn right, signed for the Rifugio Don Zio. The road steepens and climbs through the meadows west of Monte Casale, with the hut in view most of the way. Pass the Rifugio Don Zio on its right and go beyond the little clump of trees by the hut; the summit antenna is on the right. Cross the meadow to the summit (1,631 m) and its viewpoint over the Sarca valley. Back at the hut, return to the start the way you came.',
+      switches: 'The gravel road up from the Le Quadre car park; right at the fork for the Rifugio Don Zio; up through the meadows to the hut; past the hut and across the meadow to the summit; back the same way.',
+    },
+    routeNumbers: 'From the Le Quadre car park, the Strada panoramica gravel road through the meadows to the Rifugio Don Zio and the summit of Monte Casale, and back the same way.',
+    shapeNote: 'There and back on the same way, as Garda Trentino draws it: up to the summit of Monte Casale and back (2.5 km in all, 1:15 h).',
+    elevationText: 'Official: 2.5 km there and back, 171 m up and 165 m down, 1:15 h, Facile, between 1,460 m and 1,631 m (Garda Trentino on Outdooractive).',
+    photo: {
+      ...MLY, ...img('trentino-2807317.jpg'),
+      key: '2011909882576861',
+      creator: 'giocomai',
+      date: '31 August 2024',
+      distance: 1,
+      credit: 'The gravel road across the summit meadows of Monte Casale, on the walk',
+      alt: 'A stony gravel track runs straight between mown green meadows towards a line of spruces and birches under a cloudy sky',
+    },
+    shade: 30,
+    heat: 'moderate',
+    hazards: [
+      'Monte Casale drops in steep cliffs on the Sarca valley side: keep your dog on a lead at the summit and the viewpoint',
+      'OSM marks parts of the track as a mountain path (T2): wear proper shoes on the steeper stretch to the hut',
+    ],
+    terrainType: 'Gravel road and meadow path',
+    shadeDesc: 'Some woods at the start; the summit meadows are open.',
+    terrainDesc: 'A short, easy walk on Monte Casale, the mountain above Comano Terme and the Valle dei Laghi. A gravel road climbs from Le Quadre into wide summit meadows and up to the Rifugio Don Zio, open at weekends, then a meadow path leads to the summit, with a viewpoint over the Sarca valley and the best-known peaks of the area.',
+    waterDesc: 'OSM maps no water on the line. The Rifugio Don Zio, open at weekends, is the only place to stop. Bring water and a bowl for your dog.',
+    tips: 'Buy the day permit for the road at the Albergo Panorama, then park at Le Quadre: 2.5 km there and back with 171 m of climb, about 1 h 15. The Rifugio Don Zio is open at weekends. From the summit you can also walk down to the cross further south and back to the hut.',
+    desc: 'A short walk from Le Quadre above Comano Terme on a gravel road through the summit meadows of Monte Casale to the Rifugio Don Zio and the summit viewpoint, and back the same way. 2.5 km, about 1 h 15.',
+    dogNotes: 'Keep your dog on a lead all the way: Comano Terme’s animal regulation requires one in all places open to the public, mountain roads and paths included.',
+    sources: ['Comune di Comano Terme, Regolamento riportante le norme per la detenzione e circolazione di animali (Unione dei Comuni di Bleggio Inferiore e Lomaso, deliberation 26 of 28 December 2007), Art. 9: dogs always on a lead in squares, parks, streets and places open to the public, country and mountain roads included; Art. 11: a lead able to hold the dog'],
+    links: [{ label: 'Comune di Comano Terme, Regolamento per la detenzione e circolazione di animali (PDF), Art. 9', url: COMANO_REG }],
+    line: { km: 2.5, ascent: 171, time: '1:15', thereAndBack: false },
+    itName: 'Monte Casale da Le Quadre',
+    it: {
+      gloss: 'una panoramica strada sterrata tra i prati sommitali del Monte Casale sopra Comano Terme fino al Rifugio Don Zio e al punto panoramico in vetta sulla valle del Sarca, e ritorno per la stessa via',
+      desc: 'Una breve passeggiata da Le Quadre sopra Comano Terme su una strada sterrata tra i prati sommitali del Monte Casale fino al Rifugio Don Zio e al punto panoramico in vetta, e ritorno per la stessa via. 2,5 km, circa 1 h 15.',
+      tips: 'Acquista il permesso giornaliero per la strada all’Albergo Panorama, poi parcheggia a Le Quadre: 2,5 km tra andata e ritorno con 171 m di dislivello, circa 1 h 15. Il Rifugio Don Zio è aperto nei fine settimana. Dalla vetta puoi anche scendere alla croce più a sud e tornare al rifugio.',
+      terrainType: 'Strada sterrata e sentiero nei prati',
+      shadeDesc: 'Un po’ di bosco alla partenza; i prati sommitali sono scoperti.',
+      terrainDesc: 'Una passeggiata breve e facile sul Monte Casale, la montagna sopra Comano Terme e la Valle dei Laghi. Una strada sterrata sale da Le Quadre negli ampi prati sommitali fino al Rifugio Don Zio, aperto nei fine settimana, poi un sentiero nel prato porta alla vetta, con un punto panoramico sulla valle del Sarca e sulle vette più famose della zona.',
+      waterDesc: 'OSM non segna acqua lungo il percorso. Il Rifugio Don Zio, aperto nei fine settimana, è l’unico punto di sosta. Porta acqua e una ciotola per il cane.',
+      dogNotes: 'Tieni il cane al guinzaglio per tutto il percorso: il regolamento sugli animali di Comano Terme lo richiede in tutti i luoghi aperti al pubblico, comprese le strade di campagna e di montagna.',
+      startLabel: 'Il parcheggio di Le Quadre sotto il Monte Casale, la partenza ufficiale',
+      alt: 'Una strada di ghiaia sassosa corre dritta tra prati verdi falciati verso una fila di abeti e betulle sotto un cielo nuvoloso',
+      credit: 'La strada sterrata nei prati sommitali del Monte Casale, sul percorso',
+      start: 'Da Comano Terme sali in auto al parcheggio in località Le Quadre sul Monte Casale. Per la strada serve un permesso giornaliero per veicolo, da acquistare all’Albergo Panorama; il ricavato va alla manutenzione della strada.',
+      sequence: 'Dal parcheggio prosegui in salita lungo la strada sterrata, passa il cartello della località Le Quadre (1479 m) e continua diritto fino a uscire nei prati sommitali del Monte Casale. Al bivio sulla strada sterrata gira a destra, cartello per il Rifugio Don Zio. La strada si impenna e sale panoramica tra i prati a ovest del Monte Casale, con il rifugio in vista per buona parte del percorso. Supera il rifugio sul lato destro e la piccola macchia d’alberi vicino al rifugio; a destra si vede l’antenna in vetta. Attraversa il prato fino alla cima (1631 m) e al punto panoramico sulla valle del Sarca. Dal rifugio torna al punto di partenza seguendo l’itinerario di salita.',
+      switches: 'La strada sterrata dal parcheggio di Le Quadre; a destra al bivio per il Rifugio Don Zio; su tra i prati fino al rifugio; oltre il rifugio e attraverso il prato fino alla vetta; ritorno per la stessa via.',
+      hazards: [
+        'Il Monte Casale scende con pareti ripide verso la valle del Sarca: tieni il cane al guinzaglio in vetta e al punto panoramico',
+        'OSM segna parte della strada come sentiero di montagna (T2): porta scarpe adatte nel tratto più ripido verso il rifugio',
+      ],
+    },
+  },  {
+    id: 'tret-lago-di-tret-anello',
+    oa: 9528778,
+    source: NON,
+    name: 'Lago di Tret loop from Tret',
+    slug: 'lago-di-tret-anello-tret',
+    gloss: 'a loop on forest roads and paths through larch and spruce woods from Tret up to the Lago di Tret (Felixer Weiher) on the border with South Tyrol, and back down past the meadows above St. Felix',
+    pageName: 'Anello nei boschi tra Trentino ed Alto Adige con sosta rigenerante al Lago di Tret',
+    loop: true,
+    quote: 'Distanza 9,6 km · Durata 3:15 h · Salita 440 m · Discesa 440 m · Difficoltà Facile · “L’assenza di punti impegnativi”',
+    area: 'Tret – Lago di Tret – St. Felix (Val di Non)',
+    km1: 9.6,
+    distance: 9.6,
+    elevation: 440,
+    hours: '3.25',
+    comment: TRET_COMMENT + ' Roads: none on the line (forest roads and paths; residential lane only at the Tret car park, about 100 m at each end; lanes 4%). The page names a shorter variant: not built. Grade Facile, OSM all track and path (T1). High point 1,721 m: not a winter walk.',
+    startLabel: 'The car park by the Albergo Scoiattolo at Tret, the published start',
+    guidance: {
+      mode: 'landmarks',
+      start: 'Drive to Tret on the road from Fondo to the Passo Palade, follow the signs for the Lago di Tret and park in the large car park by the Albergo Scoiattolo.',
+      sequence: 'Climb through the wood on path 512, signed for the lake, and soon meet a forest road. Turn right on it and follow path 57 gently up through cool woods and green meadows. Near the Dosso di Solomp the track drops to meet path 512 again; turn left and reach the Lago di Tret in a few minutes, with the Malga di San Felice and the Rifugio Waldruhe close by. From the west shore take forest road 9 down towards St. Felix. It becomes a path and then a gravel road again at a big bend. Carry on down almost to the first farms of St. Felix, then take the path on the left at a fork in the wood with wooden signs. Keep left on this level path through the wood to the forest road that drops to Plazze di Tret and the car park.',
+      switches: 'Path 512 up from the Tret car park; right on forest road 57; left on path 512 to the Lago di Tret; forest road 9 from the west shore towards St. Felix; the path on the left at the wooden signs above St. Felix; the forest road down to Plazze di Tret.',
+    },
+    routeNumbers: 'From Tret, path 512 and forest road 57 up to the Lago di Tret, forest road 9 down towards St. Felix, and the woodland path and forest road back to Plazze di Tret.',
+    shapeNote: 'A loop, as APT Val di Non draws it: up through the woods to the Lago di Tret and back down by St. Felix (9.6 km, 3:15 h).',
+    walkedTwice: [
+      { from: 0, to: 0.82, note: 'Plazze di Tret up to the forest road above the car park on the way out, as the board’s own line goes.' },
+      { from: 8.7, to: 9.54, note: 'The same stretch back down to Plazze di Tret and the car park at the end (“la forestale che scende in località Plazze di Tret”).' },
+    ],
+    elevationText: 'Official: 9.6 km loop, 440 m up and down, 3:15 h, Facile, between 1,323 m and 1,721 m (APT Val di Non on Outdooractive).',
+    photo: {
+      ...BYSA4, ...img('trentino-9528778.jpg'),
+      file: 'Am Felixweiher.jpg',
+      creator: 'Uwelino',
+      date: '10 August 2017',
+      distance: 18,
+      credit: 'The Lago di Tret (Felixer Weiher), on the walk',
+      alt: 'A calm green lake with reeds reflects a dark spruce forest under a blue sky, behind a wooden rail fence',
+    },
+    shade: 60,
+    heat: 'low',
+    hazards: [],
+    terrainType: 'Forest roads and woodland paths',
+    shadeDesc: 'Mostly in larch and spruce woods; the meadows on the way and the lake shore are open.',
+    terrainDesc: 'An easy loop with no difficult stretches, on forest roads and paths that follow the lie of the land, through larch woods and wide meadows. It reaches the clear Lago di Tret, the Felixer Weiher, on the border between Trentino and South Tyrol, where the Malga di San Felice and the Rifugio Waldruhe serve local dishes and cakes, then drops through the woods above the South Tyrolean village of St. Felix and back to Tret.',
+    waterDesc: 'The Rio Santa Maria crosses the line near the start and leaves the Lago di Tret at about km 5; OSM maps no drinking fountain. The malga and the hut at the lake are the places to stop. Bring water and a bowl for your dog.',
+    tips: 'Park by the Albergo Scoiattolo at Tret: 9.6 km round with 440 m of climb, about 3 h 15. The Lago di Tret is the halfway stop, with a malga and a hut. Out of season check their opening days.',
+    desc: 'An easy loop through larch and spruce woods from Tret in the Val di Non up to the Lago di Tret on the South Tyrol border, and back down by St. Felix. 9.6 km, about 3 h 15.',
+    dogNotes: TRET_DOGS_EN,
+    sources: TRET_SOURCES,
+    links: TRET_LINKS,
+    line: { km: 9.6, ascent: 440, time: '3:15', thereAndBack: false },
+    itName: 'Anello del Lago di Tret da Tret',
+    it: {
+      more: { 'Rio Santa Maria': 'Rio Santa Maria' },
+      gloss: 'un anello su strade forestali e sentieri tra boschi di larici e abeti da Tret fino al Lago di Tret (Felixer Weiher) al confine con l’Alto Adige, e ritorno sopra i prati di San Felice',
+      desc: 'Un anello facile tra boschi di larici e abeti da Tret in Val di Non fino al Lago di Tret al confine con l’Alto Adige, e ritorno passando sopra San Felice. 9,6 km, circa 3 h 15.',
+      tips: 'Parcheggia vicino all’Albergo Scoiattolo a Tret: 9,6 km ad anello con 440 m di dislivello, circa 3 h 15. Il Lago di Tret è la sosta a metà strada, con una malga e un rifugio. Fuori stagione controlla i giorni di apertura.',
+      terrainType: 'Strade forestali e sentieri nel bosco',
+      shadeDesc: 'Per lo più nei boschi di larici e abeti; i prati lungo il percorso e la riva del lago sono scoperti.',
+      terrainDesc: 'Un anello facile, senza punti impegnativi, su sentieri e strade forestali che seguono con semplicità l’andamento del terreno, tra boschi di larici e vasti prati. Raggiunge la fresca e cristallina acqua del Lago di Tret, il Felixer Weiher, al confine tra Trentino e Alto Adige, dove la Malga di San Felice e il rifugio Waldruhe offrono piatti e dolci tipici, poi scende nel bosco sopra il paese altoatesino di San Felice e torna a Tret.',
+      waterDesc: 'Il Rio Santa Maria attraversa il percorso vicino alla partenza ed esce dal Lago di Tret verso il km 5; OSM non segna fontanelle. La malga e il rifugio al lago sono i punti di sosta. Porta acqua e una ciotola per il cane.',
+      dogNotes: TRET_DOGS_IT,
+      startLabel: 'Il parcheggio vicino all’Albergo Scoiattolo a Tret, la partenza ufficiale',
+      alt: 'Un lago verde e calmo con canne riflette un bosco scuro di abeti sotto il cielo azzurro, dietro una staccionata di legno',
+      credit: 'Il Lago di Tret (Felixer Weiher), sul percorso',
+      start: 'Raggiungi Tret in auto lungo la statale che collega Fondo al Passo Palade, segui le indicazioni per il Lago di Tret e lascia l’auto nell’ampio parcheggio vicino all’Albergo Scoiattolo.',
+      sequence: 'Sali nel bosco seguendo le indicazioni per il lago sul sentiero 512 e poco oltre incrocia una forestale. Prendila a destra e segui il segnavia 57 salendo dolcemente tra freschi boschi e verdi prati. Vicino al Dosso di Solomp la carrareccia scende fino a incrociare di nuovo il 512: seguilo a sinistra e in pochi minuti sei al Lago di Tret, con la Malga di San Felice e il rifugio Waldruhe. Dalla sponda ovest imbocca la forestale con segnavia 9 che scende verso San Felice. Diventa sentiero e poi di nuovo sterrata a una grande curva. Continua a scendere fin quasi ai primi masi di San Felice, poi prendi a sinistra il sentiero nel bosco a un bivio con cartelli di legno. Tieni la sinistra sul sentiero pianeggiante nel bosco fino alla forestale che scende in località Plazze di Tret e al parcheggio.',
+      switches: 'Il sentiero 512 dal parcheggio di Tret; a destra sulla forestale 57; a sinistra sul 512 fino al Lago di Tret; la forestale 9 dalla sponda ovest verso San Felice; il sentiero a sinistra ai cartelli di legno sopra San Felice; la forestale fino a Plazze di Tret.',
+      hazards: [],
+    },
+  },  {
+    id: 'plazze-di-tret-giro-del-lago',
+    oa: 17081610,
+    source: NON,
+    name: 'Lago di Tret from Plazze di Tret, round the lake',
+    slug: 'lago-di-tret-giro-del-lago-plazze',
+    gloss: 'a woodland path and forest road from Plazze di Tret up to the Lago di Tret (Felixer Weiher) on the border with South Tyrol, once round the lake, and back the same way',
+    pageName: 'Anello del Lago di Tret',
+    loop: true,
+    quote: 'Distanza 4,7 km · Durata 1:45 h · Salita 400 m · Discesa 400 m · Difficoltà Facile · “L’itinerario qui presentato propone l’andata e il ritorno per la stessa via, con il giro del Lago”',
+    area: 'Plazze di Tret – Lago di Tret (Val di Non)',
+    km1: 4.7,
+    distance: 4.7,
+    elevation: 400,
+    hours: '1.75',
+    comment: 'A lollipop, as the board draws it: up path 512 to the lake, once round it and back the same way; its 4.7 km already includes the return (no doubling). ' + TRET_COMMENT + ' Roads: none on the line (the residential lane at the Plazze di Tret car park, about 100 m at each end; the rest forest track and path; lanes 4%). The page suggests the longer forest road as an easier way up: not built. Grade Facile, OSM all track and path (T1). High point 1,612 m: not a winter walk.',
+    startLabel: 'The car park at Plazze di Tret, the published start',
+    guidance: {
+      mode: 'landmarks',
+      start: 'Drive past Fondo towards the Passo Palade and, just before Tret, take the small road on the right signed for the Lago di Tret. It climbs to a large free car park at Plazze di Tret.',
+      sequence: 'Walk on along the road, paved at first and gravel after the last houses. After a few minutes take the path on the left with yellow and white waymarks into the wood. After about 100 m it crosses the gravel road and goes on in the shade, signed path 512 for the Lago di Tret. The path climbs steadily, with a few slightly steep stretches over stones and roots, and crosses the longer forest road to the lake several times. The last stretch is a steep pull on the forest road, which then drops gently to the lake. Walk round the whole lake, starting on the left shore, past meadows, benches and two jetties. The Malga di San Felice and the Rifugio Waldruhe are a few minutes away. Come back down the same way.',
+      switches: 'The road from the Plazze di Tret car park; left on the waymarked path into the wood; path 512 across the forest road; the steep last pull on the forest road; once round the Lago di Tret from the left shore; back the same way.',
+    },
+    routeNumbers: 'From Plazze di Tret, path 512 up to the Lago di Tret, once round the lake, and back the same way.',
+    shapeNote: 'A lollipop, as APT Val di Non draws it: up to the Lago di Tret, round the lake and back the same way (4.7 km in all, 1:45 h).',
+    elevationText: 'Official: 4.7 km, 400 m up and down, 1:45 h, Facile, between 1,324 m and 1,612 m (APT Val di Non on Outdooractive).',
+    walkedTwice: [
+      { from: 0, to: 1.85, note: 'Plazze di Tret up path 512 to the Lago di Tret on the way out, as the page’s directions go.' },
+      { from: 2.8, to: 4.64, note: 'The same path back down to Plazze di Tret (“il rientro per lo stesso percorso fatto in salita”).' },
+    ],
+    photo: {
+      ...BYSA4, ...img('trentino-17081610.jpg'),
+      file: 'Felixweiher.jpg',
+      creator: 'Uwelino',
+      date: '10 August 2017',
+      distance: 19,
+      credit: 'The Lago di Tret (Felixer Weiher) from its shore path, on the walk',
+      alt: 'A still lake with reeds and a floating log reflects a spruce forest and a meadow under a pale blue sky',
+    },
+    shade: 65,
+    heat: 'low',
+    hazards: [],
+    terrainType: 'Woodland path and forest road',
+    shadeDesc: 'In spruce and larch woods all the way up; the lake shore and its meadows are open.',
+    terrainDesc: 'An easy walk with no difficult stretches from Plazze di Tret in the upper Val di Non through the woods to the Lago di Tret, the Felixer Weiher, on the border between Trentino and South Tyrol. The path climbs steadily over stones and roots, then the walk goes once round the lake, past meadows, benches and jetties, with the Malga di San Felice and the Rifugio Waldruhe close by.',
+    waterDesc: 'The Lago di Tret is the only water on the line, and from June to September dogs may not swim in it; OSM maps no drinking fountain. The malga and the hut by the lake are the places to stop. Bring water and a bowl for your dog.',
+    tips: 'Park at Plazze di Tret, free: 4.7 km with 400 m of climb, about 1 h 45. If stones and roots bother you or your dog, stay on the forest road all the way: gentler, but about an hour to the lake. Bus SAD 246 from Fondo stops on the main road, about 10 minutes’ walk from the car park.',
+    desc: 'An easy walk from Plazze di Tret in the Val di Non up through the woods to the Lago di Tret on the South Tyrol border, once round the lake and back the same way. 4.7 km, about 1 h 45.',
+    dogNotes: TRET_DOGS_EN,
+    sources: TRET_SOURCES,
+    links: TRET_LINKS,
+    line: { km: 4.7, ascent: 400, time: '1:45', thereAndBack: false },
+    itName: 'Giro del Lago di Tret da Plazze di Tret',
+    it: {
+      gloss: 'un sentiero nel bosco e una strada forestale da Plazze di Tret fino al Lago di Tret (Felixer Weiher) al confine con l’Alto Adige, il giro del lago e ritorno per la stessa via',
+      desc: 'Una facile escursione da Plazze di Tret in Val di Non nel bosco fino al Lago di Tret al confine con l’Alto Adige, il giro del lago e ritorno per la stessa via. 4,7 km, circa 1 h 45.',
+      tips: 'Parcheggia a Plazze di Tret, gratuito: 4,7 km con 400 m di dislivello, circa 1 h 45. Se sassi e radici danno fastidio a te o al cane, resta sempre sulla strada sterrata: la pendenza diminuisce, ma serve circa un’ora per arrivare al lago. L’autobus SAD 246 da Fondo ferma sulla statale, a circa 10 minuti a piedi dal parcheggio.',
+      terrainType: 'Sentiero nel bosco e strada forestale',
+      shadeDesc: 'Nel bosco di abeti e larici per tutta la salita; la riva del lago e i suoi prati sono scoperti.',
+      terrainDesc: 'Una facile escursione senza punti impegnativi da Plazze di Tret, in alta Val di Non, nel bosco fino al Lago di Tret, il Felixer Weiher, al confine tra Trentino e Alto Adige. Il sentiero sale con costanza su sassi e radici, poi il percorso fa il giro completo del lago, tra prati, panchine e pontili, con la Malga di San Felice e il rifugio Waldruhe a pochi passi.',
+      waterDesc: 'Il Lago di Tret è l’unica acqua sul percorso, e da giugno a settembre i cani non possono farci il bagno; OSM non segna fontanelle. La malga e il rifugio vicino al lago sono i punti di sosta. Porta acqua e una ciotola per il cane.',
+      dogNotes: TRET_DOGS_IT,
+      startLabel: 'Il parcheggio di Plazze di Tret, la partenza ufficiale',
+      alt: 'Un lago calmo con canne e un tronco galleggiante riflette un bosco di abeti e un prato sotto un cielo azzurro chiaro',
+      credit: 'Il Lago di Tret (Felixer Weiher) dal sentiero lungo la riva, sul percorso',
+      start: 'Supera Fondo in direzione del Passo Palade e, poco prima di Tret, imbocca la stradina a destra con le indicazioni per il Lago di Tret. Sale fino all’ampio parcheggio gratuito di Plazze di Tret.',
+      sequence: 'Prosegui lungo la strada, inizialmente asfaltata e sterrata dopo le ultime case. Dopo pochi minuti prendi il sentiero a sinistra con i segnavia giallo-bianchi che entra nel bosco. Dopo un centinaio di metri attraversa la sterrata e prosegue all’ombra del bosco, segnavia 512 per il Lago di Tret. Il sentiero sale gradualmente, con alcuni tratti leggermente ripidi su sassi e radici, e attraversa più volte la sterrata più lunga che porta al lago. L’ultimo tratto sale ripido sulla sterrata, che poi scende dolcemente verso il lago. Fai il giro completo del lago partendo dalla sponda sinistra, tra prati, panchine e due pontili. La Malga di San Felice e il rifugio Waldruhe sono a pochi minuti. Rientra per lo stesso percorso fatto in salita.',
+      switches: 'La strada dal parcheggio di Plazze di Tret; a sinistra sul sentiero segnato nel bosco; il sentiero 512 attraverso la sterrata; l’ultimo strappo sulla sterrata; il giro del Lago di Tret dalla sponda sinistra; ritorno per la stessa via.',
+      hazards: [],
+    },
+  },
+];
+
+for (const w of walks) {
+  w.page = OA(w.oa);
+  w.source = {
+    ...w.source,
+    pageLabel: x => `${w.source.name}, “${x.pageName}” (Outdooractive tour ${x.oa}, with figures, directions and line)`,
+    guideLabel: x => `${w.source.name}, ${x.pageName} (Outdooractive, route description)`,
+    linkLabel: x => `${w.source.name}, ${x.pageName} (Outdooractive)`,
+  };
+}
+
+module.exports = {
+  batch: 'Trentino batch 8 (Rifugio Caldenave, Monte Casale, Lago di Tret ×2)',
+  at: '2026-12-02T23:00:00.000Z',
+  source: { ...VALSUGANA, tag: 'tourist board', header: () => 'Trentino batch 8, board walks on Outdooractive' },
+  countNote: 'with four Trentino walks: the Rifugio Caldenave from the Val Campelle, Monte Casale from Le Quadre, the Lago di Tret loop from Tret and the shorter walk round the Lago di Tret from Plazze di Tret.',
+  walks,
+};
