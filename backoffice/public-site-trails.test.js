@@ -461,6 +461,9 @@ describe('the existing-site verification boundary',()=>{
     // Gandria, the old path from Melide to Carona, the path of the senses
     // at Vico Morcote, the San Grato botanical path, the Sentiero delle
     // meraviglie at Novaggio and Passeggiare in Capriasca.
+    // Then 723 and 721 with a day section of the Sentiero Alpago Natura
+    // through the Cansiglio forest (Dolomiti Bellunesi), and 722 and 720 once
+    // the 71 km draft of the whole ring (no page of its own) was removed.
     expect(catalogue).toHaveLength(722);
     expect(currentSiteTrails(catalogue)).toHaveLength(720);
   });

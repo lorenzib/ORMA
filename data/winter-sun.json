@@ -26,6 +26,11 @@
       "noSunShare": 0.7,
       "points": 20
     },
+    "alpago-natura-candaglia": {
+      "hours": 4.3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "alpe-siusi": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -1351,8 +1356,23 @@
       "noSunShare": 0,
       "points": 20
     },
+    "monferrato-alfiano-natta-colli-pietrosi": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "monferrato-cassinelle-monte-del-ratto": {
+      "hours": 6.4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "monferrato-rocchetta-tanaro-parco": {
       "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "monferrato-treville-balcone-sulle-alpi": {
+      "hours": 7.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -1504,11 +1524,6 @@
     "osm-11860429": {
       "hours": 5.4,
       "noSunShare": 0,
-      "points": 20
-    },
-    "osm-11891581": {
-      "hours": 5.9,
-      "noSunShare": 0.05,
       "points": 20
     },
     "osm-12018939": {
@@ -3239,21 +3254,6 @@
     "zoldo-rifugio-bosconero": {
       "hours": 3.7,
       "noSunShare": 0.1,
-      "points": 20
-    },
-    "monferrato-alfiano-natta-colli-pietrosi": {
-      "hours": 8.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "monferrato-cassinelle-monte-del-ratto": {
-      "hours": 6.4,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "monferrato-treville-balcone-sulle-alpi": {
-      "hours": 7.6,
-      "noSunShare": 0,
       "points": 20
     }
   }

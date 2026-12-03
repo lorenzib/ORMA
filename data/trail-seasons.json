@@ -96,6 +96,18 @@
         }
       }
     },
+    "alpago-natura-candaglia": {
+      "highPoint": 1240,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1240
+      }
+    },
     "alpbachtal-berglsteiner-see": {
       "highPoint": 762,
       "snow": {
@@ -5305,18 +5317,6 @@
           "url": "https://www.altabadia.org/de/tour/oadetail/oa/weilerrundgang-in-la-val",
           "accessedAt": "2026-11-06"
         }
-      }
-    },
-    "osm-11891581": {
-      "highPoint": 1254,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1254
       }
     },
     "osm-12018939": {

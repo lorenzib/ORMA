@@ -88,6 +88,23 @@
       }
     },
     {
+      "id": "alpago-natura-candaglia",
+      "approvedReviewId": "commons-alpago-natura-candaglia-on-route",
+      "approvedAt": "2026-12-02T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpago-natura-candaglia.jpg",
+        "heroImage": "images/trails/alpago-natura-candaglia.jpg",
+        "imageAlt": "A fallen tree trunk and its roots thickly covered in bright green moss on the forest floor, with wood sorrel and ferns around it",
+        "imageCredit": "Moss on a fallen tree in the Cansiglio forest, near the walk",
+        "imageCreditText": "Moss on a fallen tree in the Cansiglio forest, near the walk by Mauzzan",
+        "imageCreator": "Mauzzan",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Muschio_nella_Foresta_del_Cansiglio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "alpbachtal-berglsteiner-see",
       "approvedReviewId": "commons-alpbachtal-berglsteiner-see-on-route",
       "approvedAt": "2026-12-02T14:00:00.000Z",
@@ -5794,23 +5811,6 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:La_Val_-_Dorf_(c)_TVB.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "osm-11891581",
-      "approvedReviewId": "commons-osm-11891581",
-      "approvedAt": "2026-09-08T09:19:47.259Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-11891581-altopiano-cansiglio.jpg",
-        "heroImage": "images/trails/osm-11891581-altopiano-cansiglio.jpg",
-        "imageAlt": "The open pasture of the Cansiglio plateau, spruce clumps standing in it and a forested ridge closing the far side under a clear sky.",
-        "imageCredit": "Altopiano del Cansiglio",
-        "imageCreditText": "Altopiano del Cansiglio by Wikilorenz03",
-        "imageCreator": "Wikilorenz03",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Altopiano_del_Cansiglio.jpg",
         "imageSourceType": "licensed-source"
       }
     },

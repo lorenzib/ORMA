@@ -11,6 +11,7 @@
     'ahrntal-sentiero-panoramico-cadipietra': "Steinhaus panoramic path",
     'albiano-lago-di-santa-colomba': "Up to the Lago di Santa Colomba from Albiano",
     'alleghe-dolomiti-in-miniatura': "Dolomites in Miniature, San Tomaso Agordino",
+    'alpago-natura-candaglia': "Archeton to Ceresera in the Cansiglio forest",
     'alpbachtal-berglsteiner-see': "Up to the Berglsteiner See",
     'alpbachtal-reintalersee-kramsach': "Round the Reintaler See",
     'alpe-siusi': "Alpe di Siusi Meadow Loop",

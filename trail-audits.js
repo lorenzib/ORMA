@@ -86441,6 +86441,77 @@
       sideTrips: [{"km":6.24,"note":"A short side trip the board’s own line makes near Vaglio, about 140 m out and back."},{"km":7.88,"note":"A short side trip the board’s own line makes by Sala Capriasca, about 95 m out and back."}],
       startPoint: { lat: 46.066111, lng: 8.966093, label: "Tesserete, by the bus terminal and the Lugano Region office, the published start" },
       desc: "A long loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, up to the Capuchin convent of Bigorio and back: about 11.2 km, 3 h 25."
+    },
+    'alpago-natura-candaglia': {
+      // Hand audit: 2 December 2026, verified on arrival (Alpago batch 1 (a day section of the Sentiero Alpago Natura)).
+      // the Fondazione DMO Dolomiti Bellunesi, the Belluno Dolomites tourism board, on its own website: “Sentiero Alpago Natura”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Tambre (BL, Veneto) for the first 400 m, then Polcenigo (PN, Friuli Venezia Giulia). The trail’s own rules (DMO Dolomiti Bellunesi page) ask for dogs on a lead and their waste collected on the whole ring: lead rule. 96% of the line is in the ZSC/ZPS IT3310006 Foresta del Cansiglio (FVG); the road crosses the edges of the regional forest reserves Pian de le Stele and Col Piova (old-growth woods, entry on the official trails only): the line stays on the forest road, the signed route. The official ring is 74 km and 1100 m, a cycling and walking ring; owner 2 Dec 2026 asked for a day section: Archeton → Ceresera, km 19.2–25.4 of the signed ring (OSM relation 11891581, yellow-blue-yellow waymarks), walked there and back on the same road. Line: the OSM relation of the signed route, as no GPX is published (owner rule 3 Dec 2026). Roads: none open to traffic; 4.3 km of tarmac forest road and 390 m of gravel road, both closed to motor vehicles, the rest gravel forest track. OSM sac_scale: none on the line. Figures measured by ORMA (EU-DEM 25 m: 12.38 km, 337 m up and down, DIN 33466 about 4 h). Between about 1010 m and 1260 m: summer walk. Photo: moss on a fallen tree in the Cansiglio forest, Commons, 356 m from the line (none on the line; owner 28 Nov nearby-photo rule).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Archeton – Val Palazzo – Fontana Pian de L’Erba – Candaglia – Ceresera (Foresta del Cansiglio; Tambre and Polcenigo)",
+      distance: 12.4,
+      elevation: 337,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A day section of the Sentiero Alpago Natura, a 74 km ring that the Fondazione DMO Dolomiti Bellunesi publishes as a whole: from Archeton to Ceresera (about 6.2 km), walked there and back on the same road. The board gives figures only for the whole ring: 12.4 km, 337 m up and down and about 4 h are measured by ORMA (EU-DEM 25 m, DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Archeton picnic site on the eastern edge of the Pian del Cansiglio (Tambre), on the Sentiero Alpago Natura, with yellow and blue waymarks. Take the forest road east into the woods; it is closed to traffic.",
+        "sequence": "After about 400 m you pass the Val Palazzo signpost and the map board of the eastern Cansiglio forest, where the road enters Friuli Venezia Giulia, and soon after the Area Wilderness boards. Stay on the Candaglia forest road through the beech and fir woods: at about 1.8 km the Fontana Pian de L’Erba spring is a few steps off the road, and the road carries on round the slopes of Monte Candaglia and up to the clearing of Ceresera under Monte Zambul, about 6.2 km from the start. Come back the same way.",
+        "switches": "East from Archeton on the forest road; past the Val Palazzo signpost into the eastern Cansiglio forest; on along the Candaglia road past the Fontana Pian de L’Erba spring; to the Ceresera clearing; back the same way.",
+        "sources": [
+          {
+            "label": "Dolomiti Bellunesi, Sentiero Alpago Natura (route description and rules; line: OSM relation 11891581 of the signed route)",
+            "url": "https://www.visitdolomitibellunesi.com/it/pois/sentiero-alpago-natura",
+            "authority": "Fondazione DMO Dolomiti Bellunesi",
+            "tag": "local tourism board",
+            "reviewedAt": "2026-12-02"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-02',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Moss on a fallen tree in the Cansiglio forest, near the walk (Mauzzan on Wikimedia Commons, CC BY-SA 4.0), 24 August 2023, 356 m from the line.",
+        route: "A day section of the official Sentiero Alpago Natura (74 km ring, Fondazione DMO Dolomiti Bellunesi): from Archeton to the Ceresera clearing on the Candaglia forest road, about 6.2 km one way, walked there and back on the same road; the stored line follows the OSM relation of the signed route on OSM ways.",
+        routeNumbers: "From Archeton along the Candaglia forest road past the Fontana Pian de L’Erba to the Ceresera clearing, on the signed Sentiero Alpago Natura, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 813196389).",
+        elevation: "Official ring: 74 km, 1100 m of climb, highest point 1340 m (Dolomiti Bellunesi). This section, there and back on the same road: 12.4 km, 337 m up and 337 m down, about 4 h, measured by ORMA (EU-DEM 25 m, DIN 33466), between about 1010 m and 1260 m."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Dolomiti Bellunesi, “Sentiero Alpago Natura” (visitdolomitibellunesi.com, route and rules)",
+          "Dogs on a lead and their waste collected on the whole Sentiero Alpago Natura, as the trail’s rules say on the Fondazione DMO Dolomiti Bellunesi page (accessed 2 Dec 2026)",
+          "Regione Friuli Venezia Giulia: most of the line is in the Natura 2000 site IT3310006 Foresta del Cansiglio (ZSC/ZPS); it crosses the edges of the regional forest reserves Pian de le Stele and Col Piova, where visitors may use only the official trails (checked 2 Dec 2026)",
+          "Polcenigo: the mayor asked dog owners to keep dogs on a lead in the woods because of wolves (Il Gazzettino)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-02'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The forest road is closed to traffic, but forestry and service vehicles can pass: keep your dog on its lead, as the trail’s rules ask","The road crosses the edges of the Pian de le Stele and Col Piova forest reserves, where visitors may only use the official trails: stay on the road","Wolves live in the Cansiglio forest: keep your dog close and on its lead"],
+      terrainType: "Forest roads closed to traffic, part tarmac and part gravel",
+      shadeDescription: "Almost all in the shade of the beech and fir woods of the Cansiglio; open only in the clearings.",
+      terrainDescription: "A long, gently rolling walk on a wide forest road closed to traffic through the eastern Cansiglio forest, one of the great beech and fir forests of the Alps, from the edge of the Pian del Cansiglio to the clearing of Ceresera, with a spring a third of the way. The road is part of the Sentiero Alpago Natura, a 74 km ring round the Alpago; this is one day’s section of it.",
+      waterDescription: "The Fontana Pian de L’Erba spring, a few steps off the road at about 1.8 km from the start (and 1.8 km before the end on the way back). Carry water for the rest.",
+      dogNotes: "Keep your dog on a lead the whole way and pick up after it, as the trail’s rules ask, and stay on the road through the forest reserves.",
+      tips: "Start at the Archeton picnic site on the Pian del Cansiglio and follow the forest road east to the Ceresera clearing, then come back the same way: about 12.4 km and 4 h. A cool summer walk; in winter the road lies under snow.",
+      sourceLinks: [
+        { label: "Dolomiti Bellunesi: Sentiero Alpago Natura", url: "https://www.visitdolomitibellunesi.com/it/pois/sentiero-alpago-natura" },
+        { label: "Regione FVG, Natura 2000 site IT3310006 Foresta del Cansiglio (site form)", url: "https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/ambiente-territorio/tutela-ambiente-gestione-risorse-naturali/FOGLIA203/FOGLIA1/allegati/20032017_ZSC/Site_IT3310006.pdf" },
+        { label: "Old-growth woods of Pian de le Stele and the Cansiglio: visitors on the official trails only (17 Sep 2026)", url: "https://30science.com/2026/09/news/in-friuli-venezia-giulia-i-primi-boschi-vetusti-ditalia-iscritti-nella-rete-nazionale/" },
+        { label: "Il Gazzettino: a wolf in the woods of Polcenigo, dogs on a lead", url: "https://www.ilgazzettino.it/nordest/pordenone/lupo_polcenigo_boschi_sindaco_antonio_del_fiol_non_cani_liberi-7804947.html" },
+        { label: "OpenStreetMap: Sentiero Alpago Natura (relation 11891581)", url: "https://www.openstreetmap.org/relation/11891581" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.066228, lng: 12.417153, label: "the Archeton picnic site on the edge of the Pian del Cansiglio" },
+      desc: "A day section of the Sentiero Alpago Natura: from the Archeton picnic site on the Pian del Cansiglio along a forest road closed to traffic through the beech and fir woods of the eastern Cansiglio forest, past a spring, to the clearing of Ceresera, and back the same way. About 12.4 km and 337 m of climb, 4 h."
     }
   };
 

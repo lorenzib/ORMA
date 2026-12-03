@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T23:50:01.508Z",
+  "generatedAt": "2026-12-03T00:26:26.469Z",
   "regions": {
     "dolomites": {
       "trailCount": 416,
-      "trails": "data/regions/dolomites-trails.js?v=491aee3b43e9",
+      "trails": "data/regions/dolomites-trails.js?v=8e02e7ab09a9",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=6b1cc3a2fbef",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -73,7 +73,6 @@
         "osm-11839597": "data/trail-details/osm-11839597.js?v=f2fe7b6428cc",
         "osm-11855879": "data/trail-details/osm-11855879.js?v=7b15ea42d43b",
         "osm-11860429": "data/trail-details/osm-11860429.js?v=798de20dd136",
-        "osm-11891581": "data/trail-details/osm-11891581.js?v=2797815dafb8",
         "osm-12018939": "data/trail-details/osm-12018939.js?v=2477cb407b78",
         "osm-12025052": "data/trail-details/osm-12025052.js?v=5a09a5f109c2",
         "osm-12044077": "data/trail-details/osm-12044077.js?v=63bf88f8e90c",
@@ -421,6 +420,7 @@
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
         "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
+        "alpago-natura-candaglia": "data/trail-details/alpago-natura-candaglia.js?v=ba2cb70c0d8f",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=c9c3e89282fc"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -903,7 +903,6 @@
     "osm-11839597": "dolomites",
     "osm-11855879": "dolomites",
     "osm-11860429": "dolomites",
-    "osm-11891581": "dolomites",
     "osm-12018939": "dolomites",
     "osm-12025052": "dolomites",
     "osm-12044077": "dolomites",
@@ -1251,6 +1250,7 @@
     "pregasina-punta-larici": "dolomites",
     "malga-bissina-val-di-fumo": "dolomites",
     "mezzolombardo-giro-dei-ponti": "dolomites",
+    "alpago-natura-candaglia": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1644,7 +1644,6 @@
     "osm-11839597": "fenn-promenade",
     "osm-11855879": "roda-de-cherz",
     "osm-11860429": "roda-dles-viles",
-    "osm-11891581": "sentiero-alpago-natura",
     "osm-12018939": "steinegger-hohenweg",
     "osm-12025052": "panoramarundweg",
     "osm-12044077": "rundweg-schmieden",
@@ -2281,6 +2280,7 @@
     "lugano-novaggio-sentiero-meraviglie": "sentiero-delle-meraviglie-novaggio",
     "lugano-passeggiare-in-capriasca": "passeggiare-in-capriasca-tesserete-loop",
     "lugano-carona-san-grato-botanico": "san-grato-botanical-path-carona",
+    "alpago-natura-candaglia": "archeton-to-ceresera-cansiglio-forest",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -2368,7 +2368,6 @@
     "fenn-promenade": "osm-11839597",
     "roda-de-cherz": "osm-11855879",
     "roda-dles-viles": "osm-11860429",
-    "sentiero-alpago-natura": "osm-11891581",
     "steinegger-hohenweg": "osm-12018939",
     "panoramarundweg": "osm-12025052",
     "rundweg-schmieden": "osm-12044077",
@@ -3005,6 +3004,7 @@
     "sentiero-delle-meraviglie-novaggio": "lugano-novaggio-sentiero-meraviglie",
     "passeggiare-in-capriasca-tesserete-loop": "lugano-passeggiare-in-capriasca",
     "san-grato-botanical-path-carona": "lugano-carona-san-grato-botanico",
+    "archeton-to-ceresera-cansiglio-forest": "alpago-natura-candaglia",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
