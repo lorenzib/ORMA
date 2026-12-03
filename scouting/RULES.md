@@ -49,11 +49,14 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - **Bus or train back (owner, 1 Dec 2026):** a one-way walk whose page suggests a bus or train back (the usual Swiss “Ritorno: con l’autobus da …” box) is built there and back on the same path, like any one-way walk. The transport line is information only and is never offered as the route. Size, roads, grade and photo are checked on the whole doubled line.
 - Variants, extensions and two-car returns are held. So is a walk that needs a lift to reach its start, or a lift on the route.
 - So is a walk that ends on a main road.
+- **Stop before the road (owner, 3 Dec 2026):** a walk that ends a few dozen metres along a main road is built with the line stopped where the path meets the road, figures measured. First case: Châtillon-sur-Cluses – Cluses (Haut-Giffre Tourisme), stopped at the Avenue de Châtillon.
 - A walk whose start can only be reached by boat is held like a lift start (Caprino and Cantine di Gandria on Lake Lugano, 2 Dec 2026).
 
 ## Variant wording
 - Hold the walk if its page offers a variant of the walk itself. Examples: "variante", "a seconda della variante scelta", an optional ending, "consigliato anche il giro ad anello".
 - "È possibile proseguire" (an onward option) is fine.
+- **Part of the route (owner, 3 Dec 2026):** wording that you can walk only part of a route is not a variant (Sentier des abeilles, Morgins).
+- **Optional extension (owner, 3 Dec 2026):** an optional extension beyond the walk (e.g. "variante prolungamento" to a hut) is not a variant: build the walk (Belle Etoile, Champéry, with its extension to Susanfe).
 
 ## Times
 - Use the board's time.
@@ -81,6 +84,8 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - a mandatory lead.
 - Never write "Dogs allowed", or that no rule was found.
 - A real ban on the route (e.g. national park core zones) means the walk isn't built. Flag it.
+- **Reserve decrees win (owner, 3 Dec 2026):** a nature reserve decree that bans dogs holds the walk even when tourist pages say dogs on a lead are fine (Le Frenalay, Réserve naturelle de Sixt-Fer-à-Cheval).
+- A seasonal ban on the route does not hold the walk: build it with that season ban as a `dogRules` entry in `data/road-seasons.json`, so the months with no allowed day show as not for dogs (owner, 2 Dec 2026: Lago di Tret).
 - Check these for every walk: the commune's police or animal regulation, park rules, and Natura 2000 measures. Give a source for each.
 - A ban on land beside the path (meadows, churchyards, lakes) is not a walk ban. Gardens are.
 

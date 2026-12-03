@@ -96,6 +96,18 @@
         }
       }
     },
+    "alpago-natura-candaglia": {
+      "highPoint": 1240,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1240
+      }
+    },
     "alpbachtal-berglsteiner-see": {
       "highPoint": 762,
       "snow": {
@@ -738,6 +750,18 @@
         "highPoint": 897
       }
     },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "highPoint": 449,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 449
+      }
+    },
     "brentonico-cazzano": {
       "highPoint": 698,
       "snow": {
@@ -843,6 +867,22 @@
         ],
         "likelihood": "likely",
         "highPoint": 2600
+      }
+    },
+    "campiglio-bissina-passo-campo": {
+      "highPoint": 2251,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2251
       }
     },
     "campiglio-carisolo-centro-storico": {
@@ -991,6 +1031,21 @@
         }
       }
     },
+    "campiglio-val-d-algone-malga-movlina": {
+      "highPoint": 1804,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1804
+      }
+    },
     "campiglio-valina-d-amola-rifugio-segantini-cornisello": {
       "highPoint": 2435,
       "recommended": {
@@ -1029,6 +1084,18 @@
           "url": "https://www.outdooractive.com/it/r/36899316",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "cembra-coast-to-coast": {
+      "highPoint": 806,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 806
       }
     },
     "cembra-dos-paion": {
@@ -1319,6 +1386,18 @@
         }
       }
     },
+    "cimirlo-chegul": {
+      "highPoint": 1346,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1346
+      }
+    },
     "cinque-torri-assisted": {
       "highPoint": 2248,
       "snow": {
@@ -1473,6 +1552,39 @@
         ],
         "likelihood": "likely",
         "highPoint": 2404
+      }
+    },
+    "dents-du-midi-champoussin-frachette": {
+      "highPoint": 1703,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1703
+      }
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "highPoint": 1551,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Région Dents du Midi on Outdooractive: recommended months May to November",
+          "url": "https://www.outdooractive.com/it/r/59097614",
+          "accessedAt": "2026-12-02"
+        }
       }
     },
     "eggental-dal-passo-costalunga-al-lago-di-carezza": {
@@ -2971,6 +3083,26 @@
         }
       }
     },
+    "haut-giffre-chatillon-sur-cluses-to-cluses": {
+      "highPoint": 749,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Haut-Giffre Tourisme on Outdooractive: recommended months April to November",
+          "url": "https://www.outdooractive.com/it/r/806310019",
+          "accessedAt": "2026-12-03"
+        }
+      }
+    },
     "haute-savoie-chalets-de-doran": {
       "highPoint": 1489,
       "recommended": {
@@ -3944,6 +4076,20 @@
         ],
         "likelihood": "occasional",
         "highPoint": 488
+      }
+    },
+    "le-quadre-monte-casale": {
+      "highPoint": 1606,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1606
       }
     },
     "lecco-cernusco-montevecchia-curone": {
@@ -5317,18 +5463,6 @@
           "url": "https://www.altabadia.org/de/tour/oadetail/oa/weilerrundgang-in-la-val",
           "accessedAt": "2026-11-06"
         }
-      }
-    },
-    "osm-11891581": {
-      "highPoint": 1254,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1254
       }
     },
     "osm-12018939": {
@@ -7795,6 +7929,20 @@
         "highPoint": 1203
       }
     },
+    "plazze-di-tret-giro-del-lago": {
+      "highPoint": 1623,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1623
+      }
+    },
     "pomarolo-savignano": {
       "highPoint": 507,
       "snow": {
@@ -9727,6 +9875,20 @@
         "highPoint": 1167
       }
     },
+    "tret-lago-di-tret-anello": {
+      "highPoint": 1704,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1704
+      }
+    },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
       "highPoint": 1705,
       "recommended": {
@@ -9846,6 +10008,20 @@
         "highPoint": 1431
       }
     },
+    "val-campelle-rifugio-caldenave": {
+      "highPoint": 1783,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1783
+      }
+    },
     "val-genova-nardis-lares": {
       "highPoint": 1133,
       "snow": {
@@ -9956,6 +10132,18 @@
           "url": "https://www.outdooractive.com/it/r/804976410",
           "accessedAt": "2026-11-19"
         }
+      }
+    },
+    "valda-lago-di-valda": {
+      "highPoint": 1412,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1412
       }
     },
     "valdisole-bivacco-malga-baselga": {

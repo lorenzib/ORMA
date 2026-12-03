@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "dents-du-midi-champoussin-frachette",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.3,
+    "ascentM": 360,
+    "highestPointM": 1703,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 54
+  },
+  "trailhead": {
+    "lat": 46.205977,
+    "lng": 6.873564,
+    "label": "The Frâchette shelter, just before Champoussin, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.1 km is a mountain path (T2), the climb back through the woods from Sur Crête: wear proper shoes and take it slowly with your dog.",
+    "Cows graze the pastures on this walk in summer: Valais law asks for a lead near farm animals, so keep your dog on a short lead and walk round the herds calmly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Légende de Frâchette loop above Champoussin": "Anello della Leggenda di Frâchette sopra Champoussin",
+    "The Frâchette shelter, just before Champoussin, the published start": "Il rifugio di Frâchette, poco prima di Champoussin, la partenza ufficiale",
+    "About 1.1 km is a mountain path (T2), the climb back through the woods from Sur Crête: wear proper shoes and take it slowly with your dog.": "Circa 1,1 km è un sentiero di montagna (T2), la risalita nel bosco da Sur Crête: porta scarpe adatte e procedi con calma con il cane.",
+    "Cows graze the pastures on this walk in summer: Valais law asks for a lead near farm animals, so keep your dog on a short lead and walk round the herds calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: la legge vallesana chiede il guinzaglio vicino agli animali da reddito, quindi tieni il cane al guinzaglio corto e aggira le mandrie con calma."
+  }
+}
