@@ -2584,134 +2584,294 @@ function renderLiActiveChips(){
   });
 }
 
-// ---- Inline filter chips (design FilterBar): Any area · Distance ·
-// Terrain · Shade · Water. Desktop-width control; phones keep the
-// condensed Filters panel. Each chip is a popover listing its options;
-// an active (non-default) chip shows its value with the accent tint. ----
+// ---- The filter bar under the search (owner, 2 Dec 2026: "so many filters
+// hidden"). Every filter sits on the bar, one tap away, instead of behind a
+// Filters button and a Show trails press: Distance, Trail level and Shade
+// open a small menu; Water on the way and In season are switches; the three
+// rarely used ones (Multi-day, chairlift routes, minimum match) share More.
+// A chip that is on turns dark and says its value. Picking applies at once:
+// each option says how many trails it leaves, and the menu's own button says
+// how many there are now, so nobody picks their way to an empty list. ----
 let liOpenChipKey = null;
 let liChipsOutsideWired = false;
+// The ranked list the counts are worked out on: the last one rendered.
+let liChipScored = null;
+
+/** How many trails the list would show with these filter values instead. */
+function liCountWith(patch, inSeason){
+  if(!Array.isArray(liChipScored)) return null;
+  const savedFilters = liFilters;
+  const savedSeason = liInSeasonOnly;
+  liFilters = { ...liFilters, ...patch };
+  if(typeof inSeason === 'boolean') liInSeasonOnly = inSeason;
+  try{ return filterTrailsForReturningView(liChipScored).length; }
+  catch(error){ return null; }
+  finally{ liFilters = savedFilters; liInSeasonOnly = savedSeason; }
+}
+
+/** "Easy, under 5 km, with water on the way, in season": what is narrowing the list. */
+function liFilterSummary(){
+  const parts = [];
+  const LEVEL = { soft:tx('Easy'), mixed:tx('Up to moderate') };
+  const DIST = { u5:tx('under 5 km'), '5to10':tx('5 to 10 km'), '10p':tx('over 10 km') };
+  if(LEVEL[liFilters.terrain]) parts.push(LEVEL[liFilters.terrain]);
+  if(DIST[liFilters.dist]) parts.push(DIST[liFilters.dist]);
+  if(liFilters.shade === '40') parts.push(tx('shade over 40%'));
+  if(liFilters.shade === '60') parts.push(tx('shade over 60%'));
+  if(liFilters.water) parts.push(tx('with water on the way'));
+  if(liInSeasonOnly) parts.push(tx('in season'));
+  if(liFilters.duration === 'multi') parts.push(tx('multi-day'));
+  if(liFilters.lifts === 'include') parts.push(tx('chairlift routes included'));
+  if(liFilters.minMatch > 0) parts.push(tx('match {n}% or more', { n:liFilters.minMatch }));
+  if(!parts.length) return '';
+  const text = parts.join(', ');
+  return text.charAt(0).toUpperCase() + text.slice(1);
+}
+
+function liChipFilterOn(){
+  return liFilters.dist !== 'any' || liFilters.terrain === 'soft' || liFilters.terrain === 'mixed'
+    || liFilters.shade !== 'any' || liFilters.water || liInSeasonOnly
+    || liFilters.duration === 'multi' || liFilters.lifts === 'include' || liFilters.minMatch > 0
+    || liFilters.risk !== 'any';
+}
+
+function liClearChipFilters(){
+  liFilters = { ...liFilters, dist:'any', risk:'any', terrain:'any', shade:'any', minMatch:0, water:false, duration:'day', lifts:'' };
+  liInSeasonOnly = false;
+  liSyncInSeasonToggle();
+}
+
 function renderLiChips(){
   const wrap = document.getElementById('liChips');
   if(!wrap || typeof trails === 'undefined') return;
 
-  const DIST_OPTS = [['any',tx('Any')], ['u5',tx('Under 5 km')], ['5to10','5–10 km'], ['10p','10 km+']];
-  const TERRAIN_OPTS = [['any',tx('Any')], ['soft',tx('Easy only')], ['mixed',tx('Up to moderate')], ['rocky',tx('Demanding is okay')]];
-  const SHADE_OPTS = [['any',tx('Any')], ['40',tx('Over 40%')], ['60',tx('Over 60%')]];
-  const RISK_OPTS = [['any',tx('Any')], ['low-risk',tx('Low risk')], ['moderate',tx('Moderate risk')], ['caution',tx('Higher risk')]];
-  const MATCH_OPTS = [[0,tx('Any')], [60,'60%+'], [75,'75%+'], [85,'85%+']];
-  const label = (opts, v) => (opts.find(([k]) => k === v) || opts[0])[1];
-
-  // The slim refine bar: only the four filters that change a walking decision.
-  // Everything else (trail rating, minimum match) lives behind "More filters".
-  const moreCount = (liFilters.risk !== 'any' ? 1 : 0) + (liFilters.minMatch > 0 ? 1 : 0);
+  // 'rocky' (demanding is okay) lets every level through, so it is Any.
+  const level = liFilters.terrain === 'soft' || liFilters.terrain === 'mixed' ? liFilters.terrain : 'any';
+  const option = (label, note, selected, patch, extra) => ({ label, note, selected, patch, ...(extra || {}) });
+  const DIST_WORD = { u5:tx('Under 5 km'), '5to10':'5–10 km', '10p':tx('Over 10 km') };
+  const moreCount = (liFilters.duration === 'multi' ? 1 : 0) + (liFilters.lifts === 'include' ? 1 : 0) + (liFilters.minMatch > 0 ? 1 : 0);
   const chips = [
-    { key: 'duration', title: tx('Duration'),
-      display: liFilters.duration === 'multi' ? tx('Multi-day') : tx('Day hikes'),
-      on: liFilters.duration !== 'day',
-      options: [
-        { label: tx('Day hikes'), selected: liFilters.duration !== 'multi', pick(){ liFilters.duration = 'day'; } },
-        { label: tx('Multi-day'), selected: liFilters.duration === 'multi', pick(){ liFilters.duration = 'multi'; } },
-      ] },
-    { key: 'dist', title: tx('Distance'),
-      display: liFilters.dist === 'any' ? tx('Distance') : label(DIST_OPTS, liFilters.dist),
+    { key:'dist', title:tx('Distance'),
+      display: DIST_WORD[liFilters.dist] || tx('Distance'),
       on: liFilters.dist !== 'any',
-      options: DIST_OPTS.map(([k, l]) => ({ label: l, selected: liFilters.dist === k, pick(){ liFilters.dist = k; } })) },
-    { key: 'terrain', title: tx('Trail level'),
-      display: liFilters.terrain === 'any' ? tx('Trail level') : label(TERRAIN_OPTS, liFilters.terrain),
-      on: liFilters.terrain !== 'any',
-      options: TERRAIN_OPTS.map(([k, l]) => ({ label: l, selected: liFilters.terrain === k, pick(){ liFilters.terrain = k; } })) },
-    { key: 'shade', title: tx('Shade'),
-      display: liFilters.shade === 'any' ? tx('Shade') : tx('{value} shade', { value:label(SHADE_OPTS, liFilters.shade) }),
-      on: liFilters.shade !== 'any',
-      options: SHADE_OPTS.map(([k, l]) => ({ label: l, selected: liFilters.shade === k, pick(){ liFilters.shade = k; } })) },
-    { key: 'water', title: tx('Water'),
-      display: liFilters.water ? tx('Water on route') : tx('Water'),
-      on: liFilters.water,
+      clear(){ liFilters.dist = 'any'; },
       options: [
-        { label: tx('Any'), selected: !liFilters.water, pick(){ liFilters.water = false; } },
-        { label: tx('Water on route'), selected: liFilters.water, pick(){ liFilters.water = true; } },
+        option(tx('Any distance'), '', liFilters.dist === 'any', { dist:'any' }),
+        option(tx('Under 5 km'), tx('A short outing'), liFilters.dist === 'u5', { dist:'u5' }),
+        option('5–10 km', tx('Half a day'), liFilters.dist === '5to10', { dist:'5to10' }),
+        option(tx('Over 10 km'), tx('A full day'), liFilters.dist === '10p', { dist:'10p' }),
       ] },
-    { key: 'more', title: tx('More filters'),
-      display: moreCount > 0 ? tx('More filters ({n})', { n:moreCount }) : tx('More filters'),
+    { key:'terrain', title:tx('Trail level · the ground, for any dog'),
+      display: level === 'soft' ? tx('Trail level: Easy') : level === 'mixed' ? tx('Trail level: up to moderate') : tx('Trail level'),
+      on: level !== 'any',
+      clear(){ liFilters.terrain = 'any'; },
+      options: [
+        option(tx('Easy only'), tx('Gentle all the way, no rough ground, no drops'), level === 'soft', { terrain:'soft' }),
+        option(tx('Up to moderate'), tx('Some steeper or rough stretches'), level === 'mixed', { terrain:'mixed' }),
+        option(tx('Any level'), tx('Demanding walks too'), level === 'any', { terrain:'any' }),
+      ] },
+    { key:'shade', title:tx('Shade'),
+      display: liFilters.shade === '40' ? tx('Shade over 40%') : liFilters.shade === '60' ? tx('Shade over 60%') : tx('Shade'),
+      on: liFilters.shade !== 'any',
+      clear(){ liFilters.shade = 'any'; },
+      options: [
+        option(tx('Any shade'), '', liFilters.shade === 'any', { shade:'any' }),
+        option(tx('Over 40%'), tx('Shade for a good part of the walk'), liFilters.shade === '40', { shade:'40' }),
+        option(tx('Over 60%'), tx('Mostly under trees'), liFilters.shade === '60', { shade:'60' }),
+      ] },
+    { key:'water', toggle:true, display:tx('Water on the way'), on:liFilters.water,
+      count: liCountWith({ water:!liFilters.water }),
+      flip(){ liFilters.water = !liFilters.water; } },
+    { key:'season', toggle:true, display:tx('In season'), on:liInSeasonOnly,
+      title:tx('Only walks in season this month'),
+      count: liCountWith({}, !liInSeasonOnly),
+      flip(){ liInSeasonOnly = !liInSeasonOnly; liSyncInSeasonToggle(); } },
+    { key:'more', title:tx('More'),
+      display: moreCount > 0 ? tx('More ({n})', { n:moreCount }) : tx('More'),
       on: moreCount > 0,
+      clear(){ liFilters.duration = 'day'; liFilters.lifts = ''; liFilters.minMatch = 0; },
       groups: [
-        { title: tx('Minimum match'), options: MATCH_OPTS.map(([k, l]) => ({ label: l, selected: liFilters.minMatch === k, pick(){ liFilters.minMatch = k; } })) },
+        { title:tx('Length'), options:[
+          option(tx('Day walks'), tx('Back the same day'), liFilters.duration !== 'multi', { duration:'day' }),
+          option(tx('Multi-day routes'), tx('Nights in huts or villages'), liFilters.duration === 'multi', { duration:'multi' }),
+        ] },
+        // A dog the profile says can ride an open chairlift already sees these.
+        ...(liChairliftSafe ? [] : [{ title:tx('Chairlifts'), options:[
+          option(tx('Leave out chairlift routes'), tx('Open chairlifts are unsafe for most dogs'), liFilters.lifts !== 'include', { lifts:'' }),
+          option(tx('Include chairlift routes'), tx('For a small dog you can hold on your lap'), liFilters.lifts === 'include', { lifts:'include' }),
+        ] }]),
+        { title:tx('Minimum match'), options:[[0, tx('Any match')], [60, '60%+'], [75, '75%+'], [85, '85%+']]
+          .map(([v, l]) => option(l, '', liFilters.minMatch === v, { minMatch:v })) },
       ] },
   ];
 
+  // Where focus was, so a re-render after a pick puts it back.
+  const active = document.activeElement;
+  const focusKey = active && wrap.parentElement && wrap.parentElement.contains(active) && active.dataset
+    ? active.dataset.chipFocus || '' : '';
+
+  const apply = (change) => {
+    change();
+    renderReturningHomepage(currentProfileForAdjust);
+  };
+
   wrap.innerHTML = '';
+  wrap.setAttribute('role', 'toolbar');
+  wrap.setAttribute('aria-label', tx('Filter trails'));
+  let host = document.getElementById('liChipMenuHost');
+  if(!host){
+    host = document.createElement('div');
+    host.id = 'liChipMenuHost';
+    host.className = 'li-chipmenu-host';
+    wrap.insertAdjacentElement('afterend', host);
+  }
+  host.innerHTML = '';
+
   chips.forEach(chip => {
     const holder = document.createElement('div');
     holder.className = 'li-menuwrap li-chipwrap' + (chip.key === 'more' ? ' li-chipwrap-more' : '');
     const btn = document.createElement('button');
     btn.type = 'button';
-    btn.className = 'li-chip' + (chip.on ? ' on' : '');
-    btn.setAttribute('aria-haspopup', 'true');
-    btn.setAttribute('aria-expanded', String(liOpenChipKey === chip.key));
-    btn.innerHTML = `${chip.display} <span class="li-caret" aria-hidden="true">▾</span>`;
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      liOpenChipKey = liOpenChipKey === chip.key ? null : chip.key;
-      renderLiChips();
-    });
-    holder.appendChild(btn);
-
-    if(liOpenChipKey === chip.key){
-      const menu = document.createElement('div');
-      menu.className = 'li-menu li-chipmenu';
-      const appendOption = (o) => {
-        const item = document.createElement('button');
-        item.type = 'button';
-        item.className = 'li-menu-item' + (o.selected ? ' li-chip-selected' : '');
-        item.textContent = o.label;
-        item.addEventListener('click', async () => {
-          item.disabled = true;
-          try {
-            await o.pick();
-            liOpenChipKey = null;
-            renderReturningHomepage(currentProfileForAdjust);
-          } catch(e) {
-            showHomeActionStatus(tx('That filter could not be applied. Check your connection and try again.'));
-          } finally {
-            item.disabled = false;
-          }
-        });
-        menu.appendChild(item);
-      };
-      if(chip.groups){
-        chip.groups.forEach(group => {
-          const kick = document.createElement('div');
-          kick.className = 'li-menu-kick';
-          kick.textContent = group.title;
-          menu.appendChild(kick);
-          group.options.forEach(appendOption);
-        });
-      } else {
-        const kick = document.createElement('div');
-        kick.className = 'li-menu-kick';
-        kick.textContent = chip.title;
-        menu.appendChild(kick);
-        chip.options.forEach(appendOption);
-      }
-      holder.appendChild(menu);
+    btn.className = 'li-chip' + (chip.on ? ' on' : '') + (chip.toggle ? ' li-chip--toggle' : '');
+    btn.dataset.chipFocus = `chip:${chip.key}`;
+    btn.dataset.chip = chip.key;
+    if(chip.title && chip.toggle) btn.title = chip.title;
+    if(chip.toggle){
+      btn.setAttribute('aria-pressed', String(chip.on));
+      btn.textContent = chip.display;
+      if(Number.isFinite(chip.count) && !chip.on) btn.setAttribute('aria-label', tx('{label}, {count} trails', { label:chip.display, count:chip.count }));
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        liOpenChipKey = null;
+        apply(() => chip.flip());
+      });
+    } else {
+      btn.setAttribute('aria-haspopup', 'dialog');
+      btn.setAttribute('aria-expanded', String(liOpenChipKey === chip.key));
+      btn.innerHTML = `<span>${liEscapeHtml(chip.display)}</span><svg class="li-chip-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`;
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        liOpenChipKey = liOpenChipKey === chip.key ? null : chip.key;
+        renderLiChips();
+      });
     }
+    holder.appendChild(btn);
     wrap.appendChild(holder);
+
+    if(!chip.toggle && liOpenChipKey === chip.key){
+      const menu = document.createElement('div');
+      menu.className = 'li-chipmenu' + (chip.key === 'more' ? ' li-chipmenu--more' : '');
+      menu.setAttribute('role', 'dialog');
+      menu.setAttribute('aria-label', chip.key === 'terrain' ? tx('Trail level') : chip.title);
+      const addGroup = (title, options) => {
+        const kick = document.createElement('div');
+        kick.className = 'li-chipmenu-kick';
+        kick.textContent = title;
+        menu.appendChild(kick);
+        const list = document.createElement('div');
+        list.className = 'li-chipmenu-options' + (options.every(o => !o.note) ? ' is-compact' : '');
+        list.setAttribute('role', 'group');
+        list.setAttribute('aria-label', title);
+        options.forEach((o, i) => {
+          const item = document.createElement('button');
+          item.type = 'button';
+          item.className = 'li-chipopt' + (o.selected ? ' on' : '');
+          item.setAttribute('aria-pressed', String(o.selected));
+          item.dataset.chipFocus = `opt:${chip.key}:${title}:${i}`;
+          const count = o.selected ? null : liCountWith(o.patch);
+          item.innerHTML = `<span class="li-chipopt-text"><b>${liEscapeHtml(o.label)}</b>${o.note ? `<small>${liEscapeHtml(o.note)}</small>` : ''}</span>`
+            + (Number.isFinite(count) ? `<span class="li-chipopt-count" aria-label="${liEscapeHtml(tx('{count} trails', { count }))}">${count}</span>` : '');
+          if(!o.selected && count === 0) item.classList.add('is-empty');
+          item.addEventListener('click', (e) => {
+            e.stopPropagation();
+            apply(() => { Object.assign(liFilters, o.patch); });
+          });
+          list.appendChild(item);
+        });
+        menu.appendChild(list);
+      };
+      if(chip.groups) chip.groups.forEach(group => addGroup(group.title, group.options));
+      else addGroup(chip.title, chip.options);
+
+      const foot = document.createElement('div');
+      foot.className = 'li-chipmenu-foot';
+      const clear = document.createElement('button');
+      clear.type = 'button';
+      clear.className = 'li-chipmenu-clear';
+      clear.textContent = tx('Clear');
+      clear.disabled = !chip.on;
+      clear.dataset.chipFocus = `clear:${chip.key}`;
+      clear.addEventListener('click', (e) => { e.stopPropagation(); apply(() => chip.clear()); });
+      const show = document.createElement('button');
+      show.type = 'button';
+      show.className = 'li-chipmenu-show';
+      const now = liCountWith({});
+      show.textContent = now === 1 ? tx('Show 1 trail') : Number.isFinite(now) ? tx('Show {count} trails', { count:now }) : tx('Show trails');
+      show.addEventListener('click', (e) => {
+        e.stopPropagation();
+        liOpenChipKey = null;
+        renderLiChips();
+        const list = document.getElementById('returningTrailList');
+        if(list && window.matchMedia && window.matchMedia('(max-width: 900px)').matches) list.scrollIntoView({ block:'start' });
+      });
+      foot.append(clear, show);
+      menu.appendChild(foot);
+      host.appendChild(menu);
+      // Under its chip. The bar scrolls sideways on a phone, so the menu is
+      // drawn outside it, where the scroll cannot clip it.
+      const place = () => {
+        const pr = host.getBoundingClientRect();
+        if(!pr.width) return;
+        const br = btn.getBoundingClientRect();
+        const width = Math.min(menu.offsetWidth || 340, pr.width);
+        const left = Math.max(0, Math.min(br.left - pr.left, pr.width - width));
+        menu.style.left = `${left}px`;
+        menu.style.top = `${br.bottom - pr.top + 8}px`;
+      };
+      place();
+      if(typeof requestAnimationFrame === 'function') requestAnimationFrame(place);
+    }
   });
+
+  if(liChipFilterOn()){
+    const clearAll = document.createElement('button');
+    clearAll.type = 'button';
+    clearAll.className = 'li-chip-clearall';
+    clearAll.textContent = tx('Clear all');
+    clearAll.dataset.chipFocus = 'clearall';
+    clearAll.addEventListener('click', (e) => {
+      e.stopPropagation();
+      liOpenChipKey = null;
+      apply(liClearChipFilters);
+    });
+    wrap.appendChild(clearAll);
+  }
+
+  if(focusKey){
+    const back = (host.querySelector(`[data-chip-focus="${CSS.escape(focusKey)}"]`)
+      || wrap.querySelector(`[data-chip-focus="${CSS.escape(focusKey)}"]`));
+    if(back) back.focus({ preventScroll:true });
+  }
 
   if(!liChipsOutsideWired){
     liChipsOutsideWired = true;
     document.addEventListener('click', (e) => {
-      if(liOpenChipKey && !e.target.closest('.li-chipwrap')){
+      if(liOpenChipKey && !e.target.closest('.li-chipwrap, .li-chipmenu')){
         liOpenChipKey = null;
         renderLiChips();
       }
     });
     document.addEventListener('keydown', (e) => {
       if(e.key === 'Escape' && liOpenChipKey){
+        const key = liOpenChipKey;
         liOpenChipKey = null;
         renderLiChips();
+        const chipBtn = wrap.querySelector(`[data-chip="${key}"]`);
+        if(chipBtn) chipBtn.focus();
       }
     });
+    // The menu sits under its chip; a sideways scroll of the bar moves the chip.
+    wrap.addEventListener('scroll', () => { if(liOpenChipKey){ liOpenChipKey = null; renderLiChips(); } }, { passive:true });
   }
 }
 
@@ -3346,32 +3506,42 @@ function liTrailHref(trailId){
   return `trail.html?${query.join('&')}`;
 }
 
-// The verdict is drawn as a solid pill on the photo, so it needs a fill that
-// carries white text: the deeper shade of each match colour.
+// The verdict's colour: the deeper shade of each match colour, which reads
+// as text on white (and carries white text where the map draws a pill).
 const LI_VERDICT_FILL = { great:'#2C5C34', good:'#8A5A16', check:'#9C3A25' };
 
-function liMatchColHtml(t, profile, overrides){
+// The card's first line: "● Strong option for Eddie" in the verdict's colour,
+// a dot and words, no icon (Cards A, owner 2 Dec 2026). How sure the verdict
+// is goes in the spoken label, as it did on the pill.
+function liVerdictLineHtml(t, profile){
   const presentation = liRecommendationPresentation(t, profile);
-  // Spoken, not shown: the level is a key, so the words come from its owner.
-  // Reading "Strong option for Eddie. high." to a screen reader is what
-  // interpolating the raw field would do.
   const verdict = window.OrmaMatchVerdict;
-  const spokenConfidence = verdict
-    ? verdict.confidenceLabel(presentation.confidence, window.t)
-    : '';
-  // No tooltip: it used to join the engine's raw sentences ("Terrain is within
-  // this dog's effective tolerance...") over the card's own plain "Why it
-  // fits" list, which every card with a verdict now carries.
-  const spoken = [tx('{label} for {name}', { label:presentation.label, name:presentation.dogName }), spokenConfidence]
-    .filter(Boolean).join('. ');
-  // One line, "Strong option for Teo", on the photo: the dog's verdict is the
-  // first thing the card says, and the only thing on it in match colours.
+  const confidence = verdict ? verdict.confidenceLabel(presentation.confidence, window.t) : '';
   const fill = LI_VERDICT_FILL[presentation.tone] || presentation.color;
-  return `<div class="li-match" aria-label="${liPersonalisationText(`${spoken}.`)}" style="--li-verdict:${fill};">
-      <svg class="li-match-paw" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6.5" cy="9" r="2"/><circle cx="17.5" cy="9" r="2"/><circle cx="10" cy="5" r="1.8"/><circle cx="14" cy="5" r="1.8"/><path d="M12 11.5c-3.2 0-5.5 3.6-5.5 5.8 0 1.8 2 2.7 5.5 2.7s5.5-.9 5.5-2.7c0-2.2-2.3-5.8-5.5-5.8z"/></svg>
-      <b>${presentation.label}</b>
-      <span class="li-match-lbl">${tx('for {name}', { name:liPersonalisationText(presentation.dogName) })}</span>
-    </div>`;
+  const text = tx('{label} for {name}', { label:presentation.label, name:presentation.dogName });
+  const spoken = [text, confidence].filter(Boolean).join('. ');
+  return `<div class="li-verdict li-verdict--${liPersonalisationText(presentation.tone || 'none')}" style="--li-verdict:${fill};" aria-label="${liPersonalisationText(`${spoken}.`)}">`
+    + `<span class="li-verdict-dot" aria-hidden="true"></span><span>${liPersonalisationText(text)}</span></div>`;
+}
+
+// Four facts with labels, all the same size: Distance, Climb, Time and the
+// trail level. They replace "3.3 km · 53 m climb · 1 h · 50% shade", where the
+// numbers ran together and the reader had to work out which was which. A
+// one-way walk says so under its distance, the way the trail page does.
+function liCardFactsHtml(t){
+  const routeReturn = window.ORMARouteReturn;
+  const oneWayWalk = !!(routeReturn && routeReturn.isOneWay(t));
+  const shown = oneWayWalk ? routeReturn.forView(t) : t;
+  const back = shown !== t;
+  const facts = [];
+  if(Number.isFinite(Number(shown.distance))) facts.push([tx('Distance'), `${localNum(shown.distance)} km`, back ? tx('there and back') : oneWayWalk ? tx('one way') : '']);
+  if(Number.isFinite(shown.elevation)) facts.push([tx('Climb'), `${shown.elevation} m`, '']);
+  if(shown.hours) facts.push([tx('Time'), `${back ? '≈ ' : ''}${routeReturn ? localNum(routeReturn.formatDuration(shown.hours)) : `${localNum(shown.hours)} h`}`, '']);
+  const level = liTrailLevelHtml(t, { fact:true });
+  if(level) facts.push([tx('Trail level'), level, '']);
+  if(!facts.length) return '';
+  return `<dl class="li-facts">${facts.map(([label, value, note]) =>
+    `<div><dt>${label}</dt><dd>${value}${note ? `<small>${note}</small>` : ''}</dd></div>`).join('')}</dl>`;
 }
 
 // The trail level, for any dog: a grey three-step meter beside the distance
@@ -3380,7 +3550,7 @@ function liMatchColHtml(t, profile, overrides){
 // name, in the same colours as the dog's verdict. Owner, 2 Dec 2026: rate the
 // ground the way How scoring works promises (steepness, rough ground, drops;
 // trail-level.js), and say on hover or tap why. Colour on the card is the dog's.
-function liTrailLevelHtml(trail){
+function liTrailLevelHtml(trail, options = {}){
   const levels = window.DoloPawsTrailLevel;
   const a = levels && levels.assess(trail);
   if(!a) return '';
@@ -3394,9 +3564,12 @@ function liTrailLevelHtml(trail){
     [a.rough !== null ? tx('Rough ground: scree, rocks or steps') : tx('No rough ground noted'), a.rough !== null],
     [a.drops !== null ? tx('Drops beside the path') : tx('No drops noted'), a.drops !== null],
   ].map(([text, on]) => `<li${on ? ' class="on"' : ''}>${text}</li>`).join('');
-  return `<button type="button" class="li-level li-level--${a.level}">
-          <span class="li-level-kick">${tx('Trail level')}</span>
-          <span class="li-level-bars" aria-hidden="true">${bars}</span>
+  // In the card's facts the label above it already says "Trail level", so the
+  // value is the word alone, underlined to say it explains itself.
+  const head = options.fact ? '' : `<span class="li-level-kick">${tx('Trail level')}</span>
+          <span class="li-level-bars" aria-hidden="true">${bars}</span>`;
+  return `<button type="button" class="li-level li-level--${a.level}${options.fact ? ' li-level--fact' : ''}">
+          ${head}
           <b>${tx(a.label)}</b>
           <span class="li-level-tip" role="tooltip">
             <span class="li-level-tip-head">${tx('What the ground asks of any dog')}</span>
@@ -3487,28 +3660,20 @@ function liNewForMeaning(profile){
   return tx('It now scores {n}% or more for {name}, and it did not at your last visit.', { n:NEW_MATCH_THRESHOLD, name:liPersonalisationText(liScoredSubject(profile)) });
 }
 
-// "Why it fits Teo" above a card whose verdict says no contradicts it.
-// Such a card asks why not, and lists what was fine as a plain fact.
-function liIsNotRecommended(trail){
-  return Boolean(trail && trail.recommendation && trail.recommendation.category === 'not-recommended');
-}
-
-function liWhyLabel(trail, dogName){
-  return liIsNotRecommended(trail) ? tx('Why not for {name}', { name:dogName }) : tx('Why it fits {name}', { name:dogName });
-}
-
 // The card's season line, tagged like its "Fits" and "Watch" lines: "In
 // season" Best March to November, or "Out of season" Back in June. The same
 // rule as the "Out of season" tag (trail-season-words.js seasonFit).
-function liSeasonFitHtml(trail){
+function liSeasonFitHtml(trail, options = {}){
   const words = window.DoloPawsTrailSeasonWords;
   const fit = words && typeof words.seasonFit === 'function' && trail && trail.season
     ? words.seasonFit(trail.season, new Date().getMonth() + 1)
     : null;
   if(!fit) return '';
+  if(options.outOnly && !fit.out) return '';
   const risks = fit.risks ? ` ${liEscapeHtml(fit.risks)}.` : '';
   const tone = fit.out ? 'is-watch' : 'is-fit';
   const text = fit.facts.charAt(0).toUpperCase() + fit.facts.slice(1);
+  if(options.outOnly) return `<p class="li-answer-season li-answer-check"><b class="li-answer-tag is-watch">${liEscapeHtml(tx('Out of season:'))}</b> <span>${liEscapeHtml(text)}.${risks}</span></p>`;
   return `<p class="li-answer-season"><span class="li-answer-tag ${tone}">${liEscapeHtml(fit.out ? tx('Out of season') : tx('In season'))}</span><span>${liEscapeHtml(text)}.${risks}</span></p>`;
 }
 
@@ -3528,8 +3693,13 @@ function liRecommendationExplanationHtml(trail, profile, open, isNew = false, sh
   // tagged "Watch". The trail page has the rest, so the card no longer counts
   // what it left out ("The trail page has one more").
   const facts = view.cardVerdict ? String(view.cardVerdict.facts || '') : '';
-  const verdict = facts
-    ? `<p class="li-answer-verdict"><span class="li-answer-tag is-fit">${tx('Fits')}</span><span>${liPersonalisationText(facts.charAt(0).toUpperCase() + facts.slice(1))}</span></p>`
+  // Cards A (owner, 2 Dec 2026): "Why:" and "Watch:", one line each, always
+  // in that order and always shown, instead of tagged rows behind a toggle.
+  // The distance is in the facts above it, so the Why starts after it:
+  // "a gentle 53 m climb and water on the way", not "3.3 km, a gentle…".
+  const why = facts.replace(/^\d+(?:[.,]\d+)? km(?:, | and | e )/, '') || facts;
+  const verdict = why
+    ? `<p class="li-answer-verdict"><b class="li-answer-tag is-fit">${tx('Why:')}</b> <span>${liPersonalisationText(why)}.</span></p>`
     : '';
   // Cautions first (hard stops already lead them), then what is simply not
   // known, which is a different kind of statement and belongs after. Only
@@ -3545,8 +3715,10 @@ function liRecommendationExplanationHtml(trail, profile, open, isNew = false, sh
   const ownLine = entry => entry.code !== 'trail.season.outside';
   const concerns = (view.cardCautionItems || []).filter(ownLine).map(entry => entry.text).slice(0, limit);
   const know = concerns
-    .map(entry => `<p class="li-answer-check"><span class="li-answer-tag is-watch">${tx('Watch')}</span><span>${liPersonalisationText(entry)}</span></p>`).join('');
-  const season = liSeasonFitHtml(trail);
+    .map(entry => `<p class="li-answer-check"><b class="li-answer-tag is-watch">${tx('Watch:')}</b> <span>${liPersonalisationText(entry)}</span></p>`).join('');
+  // In season goes without saying (and the bar can ask for it); out of season
+  // is something to watch.
+  const season = liSeasonFitHtml(trail, { outOnly:true });
   const fresh = isNew
     ? `<p class="li-answer-new"><b>${tx('New for {name}.', { name:liPersonalisationText(dogName) })}</b> ${liNewForMeaning(profile)}</p>`
     : '';
@@ -3560,26 +3732,10 @@ function liRecommendationExplanationHtml(trail, profile, open, isNew = false, sh
           name:dogName, fields:liGapFieldList(gapFields),
         }))}</button></p>`
     : '';
-  // Every card carries this now, so the panel is addressed by its own id and
-  // the card's toggle controls it. "Show on map" moved to the bar above, which
-  // every card also has: two of the same button on one card is one too many.
-  const panelId = `li-why-${encodeURIComponent(trail.id)}`;
-  return `<div class="li-answer-explanation" id="${panelId}"${open ? '' : ' hidden'}>
-    ${fresh}${verdict}${season}${know}${gap}
-    <div class="li-answer-actions">
-      <a class="li-answer-open" href="${liTrailHref(trail.id)}">${tx('View trail details')}</a>
-    </div>
+  if(!(fresh || verdict || know || season || gap)) return '';
+  return `<div class="li-answer-explanation" id="li-why-${encodeURIComponent(trail.id)}">
+    ${fresh}${verdict}${know}${season}${gap}
   </div>`;
-}
-
-/** The control that opens the panel above, and the panel's own id. */
-function liWhyPanelId(trailId){ return `li-why-${encodeURIComponent(trailId)}`; }
-
-function liWhyToggleHtml(trail, profile, open){
-  const dogName = liScoredSubject(profile);
-  return `<button type="button" class="li-bar-act li-why-toggle" data-why-toggle aria-expanded="${open}" aria-controls="${liWhyPanelId(trail.id)}">` +
-    `<span class="li-why-label">${open ? tx('Hide the reasons') : liPersonalisationText(liWhyLabel(trail, dogName))}</span>` +
-    `<span class="li-why-caret" aria-hidden="true">▾</span></button>`;
 }
 
 function liScheduleNewMatchSync(scored, profile){
@@ -3695,7 +3851,10 @@ async function renderReturningHomepage(profile, options = {}){
 
   renderBreedInsight(profile);
 
+  liChipScored = scored;
   let displayList = filterTrailsForReturningView(scored);
+  // Again, now the counts in the bar can be worked out on this list.
+  renderLiChips();
   // The headline already says "Best walk for Teo…", so the list does not say
   // "Best matches for Teo" again: its label is how many, and beside it the
   // order they are in.
@@ -3704,6 +3863,22 @@ async function renderReturningHomepage(profile, options = {}){
   if(titleEl) titleEl.textContent = `${n} ${showingSavedOnly ? 'saved ' : ''}${n === 1 ? 'trail' : 'trails'}`;
   const countEl = document.getElementById('companionListCount');
   if(countEl) countEl.textContent = LI_SORT_ORDER_WORDS[sortKey] || LI_SORT_ORDER_WORDS.match;
+  // Under the count, what is narrowing it, in one sentence ("Easy, with water
+  // on the way, in season"). It replaces a chip per filter, each with its own
+  // ×: the bar above already says which are on and takes them off.
+  const activeRow = document.getElementById('liActiveRow');
+  if(activeRow){
+    let summaryEl = document.getElementById('liFilterSummary');
+    if(!summaryEl){
+      summaryEl = document.createElement('span');
+      summaryEl.id = 'liFilterSummary';
+      summaryEl.className = 'li-filter-summary';
+      activeRow.prepend(summaryEl);
+    }
+    const summary = liFilterSummary();
+    summaryEl.textContent = summary;
+    summaryEl.hidden = !summary;
+  }
   liSyncShowAllButton();
 
   renderLiConditionsCard(profile, displayList);
@@ -3766,57 +3941,35 @@ async function renderReturningHomepage(profile, options = {}){
       : '';
     const rank = resultRanks.get(t.id) || index + 1;
     const isPrimary = !showingSavedOnly && index < TOP_PICKS;
-    // Every card can explain itself; the top picks start open, because they
-    // are the answer the page was asked for -- unless the reader has hidden
-    // reasons with the switch in the list header.
-    const startsOpen = isPrimary && !liReasonsHidden;
-    const explanation = liRecommendationExplanationHtml(t, profile, startsOpen, isNew, index === 0);
+    // Cards A (owner, 2 Dec 2026: "the trail cards are ugly and the
+    // information is hard to understand"). Top to bottom: the dog's verdict in
+    // words, the name and where it is, four labelled facts, one Why and one
+    // Watch, then the actions spelled out. No paw, no pill on the photo, no
+    // reasons behind a toggle.
+    const explanation = liRecommendationExplanationHtml(t, profile, true, isNew, index === 0);
+    const area = t.area ? `<span class="li-row-area">${liPersonalisationText(t.area)}</span>` : '';
     return `${isPrimary ? '' : index === TOP_PICKS && !showingSavedOnly ? `<div class="li-alternatives-heading"><span>${tx('Other options for {name}', { name:liPersonalisationText(liScoredSubject(profile)) })}</span><a href="browse-trails.html">${tx('See the full catalogue →')}</a></div>` : ''}
-    <div class="li-row${selected ? ' tc-selected' : ''}${isPrimary ? ' li-row--answer' : ''}${explanation && startsOpen ? ' is-why-open' : ''}" id="trail-card-${t.id}" data-id="${t.id}" data-rank="${rank}" aria-label="${tx('Rank {rank}: {name}', { rank, name:liPersonalisationText(t.name) })}"${dim ? ' style="opacity:.55;"' : ''}>
-      <span class="li-result-rank" aria-hidden="true" style="background:${liRecommendationPresentation(t, profile).color};">${rank}</span>
-      ${thumb}
-      <div class="li-row-body">
-        <a href="${liTrailHref(t.id)}" class="li-row-name">${trailDisplayName(t)}</a>
-        <div class="li-row-meta">${liRowMeta(t)}</div>
-        ${newBadge ? `<div class="li-row-badges">${newBadge}</div>` : ''}
-        ${liProvenanceHtml(t, profile)}
-        ${liTrailLevelHtml(t)}
+    <div class="li-row li-card${selected ? ' tc-selected' : ''}${isPrimary ? ' li-row--answer' : ''}" id="trail-card-${t.id}" data-id="${t.id}" data-rank="${rank}" aria-label="${tx('Rank {rank}: {name}', { rank, name:liPersonalisationText(t.name) })}"${dim ? ' style="opacity:.55;"' : ''}>
+      <div class="li-card-photo">
+        ${thumb}
+        <span class="li-result-rank" aria-hidden="true" style="background:${liRecommendationPresentation(t, profile).color};">${rank}</span>
       </div>
-      ${liMatchColHtml(t, profile, overrides)}
-      <button type="button" class="li-heart save-btn" data-id="${t.id}" aria-pressed="${isFav}" aria-label="${isFav ? tx('Remove {name} from saved trails', { name:trailDisplayName(t) }) : tx('Save {name}', { name:trailDisplayName(t) })}">${isFav ? '♥' : '♡'}</button>
-      <div class="li-row-bar">
-        ${explanation ? liWhyToggleHtml(t, profile, startsOpen) : ''}
-        <button type="button" class="li-bar-act locate-btn" data-id="${t.id}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s6-5.1 6-11a6 6 0 1 0-12 0c0 5.9 6 11 6 11Z"/><circle cx="12" cy="10" r="2"/></svg>${tx('See on map')}</button>
-        ${directionsBarHtml(t)}
+      <div class="li-row-body">
+        ${liVerdictLineHtml(t, profile)}
+        <a href="${liTrailHref(t.id)}" class="li-row-name">${trailDisplayName(t)}</a>
+        <div class="li-row-sub">${area}${liProvenanceHtml(t, profile)}</div>
+        ${newBadge ? `<div class="li-row-badges">${newBadge}</div>` : ''}
+        ${liCardFactsHtml(t)}
       </div>
       ${explanation}
+      <div class="li-card-actions">
+        <a class="li-act li-act--primary" href="${liTrailHref(t.id)}">${tx('Open trail')}</a>
+        <button type="button" class="li-act save-btn" data-id="${t.id}" aria-pressed="${isFav}" aria-label="${isFav ? tx('Remove {name} from saved trails', { name:trailDisplayName(t) }) : tx('Save {name}', { name:trailDisplayName(t) })}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 19.6 4.9 12.5a4.2 4.2 0 0 1 6-6l1.1 1.1 1.1-1.1a4.2 4.2 0 0 1 6 6z"/></svg><span>${isFav ? tx('Saved') : tx('Save')}</span></button>
+        <button type="button" class="li-act locate-btn" data-id="${t.id}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg><span>${tx('On the map')}</span></button>
+        ${directionsBarHtml(t, { className:'li-act', label:tx('Directions') })}
+      </div>
     </div>`;
   }).join('');
-
-  // Opening a card's reasons is reading, not navigating: it never leaves the
-  // page and never changes the list, so it only moves its own panel.
-  listEl.querySelectorAll('[data-why-toggle]').forEach(toggle => {
-    toggle.addEventListener('click', event => {
-      event.stopPropagation();
-      const panel = document.getElementById(toggle.getAttribute('aria-controls'));
-      if(!panel) return;
-      const open = panel.hidden;
-      panel.hidden = !open;
-      toggle.setAttribute('aria-expanded', String(open));
-      const card = toggle.closest('.li-row');
-      if(card) card.classList.toggle('is-why-open', open);
-      const label = toggle.querySelector('.li-why-label');
-      if(label){
-        const row = toggle.closest('.li-row');
-        const trail = trails.find(item => row && item.id === row.dataset.id);
-        // The scored copy carries the verdict the label has to match.
-        const scored = pageList.find(item => row && item.id === row.dataset.id) || trail;
-        const dogName = liScoredSubject(profile || currentProfileForAdjust);
-        label.textContent = open ? tx('Hide the reasons') : liWhyLabel(scored, dogName);
-        if(open) warmTrailDetail(trail);
-      }
-    });
-  });
 
   // Whole row opens the trail page, except clicks on the heart, links,
   // or the thumbnail (which locates the trail on the map instead).
@@ -3966,17 +4119,19 @@ function trailheadCoords(t){
     : (Number.isFinite(t.lat) && Number.isFinite(t.lng) ? { lat:t.lat, lng:t.lng } : null);
 }
 
-function directionsBarHtml(t){
+function directionsBarHtml(t, options = {}){
   const sp = trailheadCoords(t);
   if(!sp) return '';
-  const icon = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>';
+  const cls = options.className || 'li-bar-act';
+  const label = options.label || tx('Get directions');
+  const icon = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 21 3l-8 18-2-8z"/></svg>';
   const google = `https://www.google.com/maps/dir/?api=1&destination=${sp.lat},${sp.lng}&travelmode=driving`;
   if(!/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)){
-    return `<a class="li-bar-act" href="${google}" target="_blank" rel="noopener">${icon}${tx('Get directions')}</a>`;
+    return `<a class="${cls}" href="${google}" target="_blank" rel="noopener">${icon}<span>${label}</span></a>`;
   }
   const apple = `https://maps.apple.com/?daddr=${sp.lat},${sp.lng}`;
   return `<div class="li-dir-wrap">
-    <button type="button" class="li-bar-act li-dir-toggle" aria-haspopup="true" aria-expanded="false">${icon}${tx('Get directions')}</button>
+    <button type="button" class="${cls} li-dir-toggle" aria-haspopup="true" aria-expanded="false">${icon}<span>${label}</span></button>
     <div class="li-dir-menu" hidden>
       <a href="${apple}" target="_blank" rel="noopener">Apple Maps</a>
       <a href="${google}" target="_blank" rel="noopener">Google Maps</a>
@@ -4012,34 +4167,6 @@ const savedTrailsBtn = document.getElementById('savedTrailsBtn');
 if(savedTrailsBtn){
   savedTrailsBtn.addEventListener('click', () => {
     window.location.href = 'saved.html';
-  });
-}
-
-// "Hide reasons" in the list header: whether the top cards open with their
-// reasons showing. A reading preference, so it is kept in this browser; each
-// card's own toggle still opens or closes that card.
-const LI_REASONS_HIDDEN_KEY = 'orma-home-reasons-hidden-v1';
-let liReasonsHidden = (() => {
-  try{ return localStorage.getItem(LI_REASONS_HIDDEN_KEY) === '1'; }catch(error){ return false; }
-})();
-function liSyncReasonsToggle(){
-  const toggle = document.getElementById('liReasonsToggle');
-  if(!toggle) return;
-  toggle.setAttribute('aria-pressed', String(liReasonsHidden));
-  const label = toggle.querySelector('.li-reasons-word');
-  if(label) label.textContent = liReasonsHidden ? tx('Show reasons') : tx('Hide reasons');
-}
-const liReasonsToggle = document.getElementById('liReasonsToggle');
-if(liReasonsToggle){
-  liSyncReasonsToggle();
-  liReasonsToggle.addEventListener('click', () => {
-    liReasonsHidden = !liReasonsHidden;
-    try{
-      if(liReasonsHidden) localStorage.setItem(LI_REASONS_HIDDEN_KEY, '1');
-      else localStorage.removeItem(LI_REASONS_HIDDEN_KEY);
-    }catch(error){}
-    liSyncReasonsToggle();
-    renderReturningHomepage(currentProfileForAdjust);
   });
 }
 
@@ -4207,7 +4334,9 @@ function showMapCallout(t){
     const overrides = currentProfileForAdjust
       ? effectiveOverrides(currentProfileForAdjust, adjustOverride)
       : guestOverrides();
-    matchEl.innerHTML = liMatchColHtml(t, currentProfileForAdjust, overrides);
+    // The scored copy, so the callout says what the card says.
+    const recommendation = recommendTrail(t, overrides, liConditionsFor(t));
+    matchEl.innerHTML = liVerdictLineHtml({ ...t, score:recommendation.score, recommendation }, currentProfileForAdjust);
   }
   callout.hidden = false;
 }
