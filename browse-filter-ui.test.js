@@ -129,20 +129,25 @@ describe('Browse filter UI', () => {
     expect(window.document.querySelector('.tcard')).not.toBeNull();
   });
 
-  test('keeps valley beside search, shade and water as chips in the row, and Saved in the row', () => {
+  test('the short row: place, season, distance, trail level and Saved; the rest in Filters', () => {
     const window = setup('https://www.app-orma.com/browse-trails.html?region=dolomites');
     const tools = window.document.getElementById('browseTools');
     const filters = window.document.getElementById('browseFiltersMenu');
 
     expect(tools.querySelector(':scope > #browseAreaWrap #browseAreaPanel #browseAreaControls #browseValleySelect')).not.toBeNull();
-    // 3 Dec redesign (owner-approved mock-up): shade and water are chips in
-    // the row, beside Good now, Distance, Match and Trail level.
-    expect(filters.querySelector('#browseQuickShade')).toBeNull();
-    expect(tools.querySelector(':scope > #browseChipRow #browseQuickShade')).not.toBeNull();
-    expect(tools.querySelector(':scope > #browseChipRow #browseWater')).not.toBeNull();
+    // Owner, 3 Dec (layout B): four choices stay in the row and everything
+    // else is in Filters, with nothing listed in both.
     expect(tools.querySelector(':scope > #browseChipRow #browseSeasonChip')).not.toBeNull();
-    expect(tools.querySelectorAll(':scope > #browseChipRow [data-chip-menu]')).toHaveLength(3);
+    expect([...tools.querySelectorAll(':scope > #browseChipRow [data-chip-menu]')].map(el => el.dataset.chipMenu)).toEqual(['distance', 'level']);
+    ['browseQuickShade', 'browseWater', 'browseChairlifts', 'browseMultiDay', 'brMatchSeg'].forEach(id => {
+      expect(filters.querySelector('#' + id)).not.toBeNull();
+    });
+    // Saved stays in the row, outside Filters (owner, 3 Dec).
+    expect(filters.querySelector('#browseSavedOnly')).toBeNull();
     expect(tools.querySelector(':scope > #browseSavedOnly')).not.toBeNull();
+    expect(window.document.getElementById('brDistSeg')).toBeNull();
+    expect(window.document.getElementById('brTerrainSeg')).toBeNull();
+    expect(window.document.getElementById('browseFiltersBtn').textContent).toContain('Filters');
     expect(filters.querySelector('#brWaterToggle')).toBeNull();
 
     window.document.getElementById('browseQuickShade').click();
@@ -406,10 +411,10 @@ describe('Browse filter UI', () => {
     // The old per-width grids are gone; the row wraps where it has to.
     expect(html).not.toContain('browse-refinement-controls');
     expect(html).toContain('#browseTools{flex-wrap:wrap;gap:6px;margin:0;}');
-    // Chairlift and multi-day sit inside All filters, first.
+    // What the row does not show sits inside Filters.
     const menu = html.slice(html.indexOf('id="browseFiltersMenu"'), html.indexOf('id="browseFiltersApply"'));
-    expect(menu.indexOf('data-i18n="browse.filters.include"')).toBeLessThan(menu.indexOf('id="brDistSeg"'));
-    ['browseChairlifts', 'browseMultiDay'].forEach(id => {
+    expect(menu.indexOf('data-i18n="browse.filters.forDog"')).toBeLessThan(menu.indexOf('data-i18n="browse.filters.include"'));
+    ['browseQuickShade', 'browseWater', 'browseChairlifts', 'browseMultiDay'].forEach(id => {
       expect(menu).toContain(`id="${id}"`);
     });
   });
@@ -425,7 +430,7 @@ describe('Browse filter UI', () => {
     expect(html).toMatch(/@media\(max-width:1040px\)[\s\S]*?\.browse-explorer\{display:block;height:auto;min-height:0;/);
   });
 
-  test('the Distance, Match and Trail level chips open a short list and carry the choice', () => {
+  test('the Distance and Trail level chips open a short list and carry the choice', () => {
     const window = setup('https://www.app-orma.com/browse-trails.html?region=dolomites');
     const doc = window.document;
     const host = doc.querySelector('[data-chip-menu="distance"]');

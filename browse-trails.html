@@ -289,6 +289,8 @@
   .browse-chipmenu__list button:hover{background:var(--bg);}
   .browse-chipmenu__list button[aria-pressed="true"]{font-weight:700;}
   .browse-chipmenu__list button[aria-pressed="true"]::after{content:"";width:14px;height:8px;border-left:2px solid var(--safety-safe);border-bottom:2px solid var(--safety-safe);transform:rotate(-45deg) translateY(-2px);}
+  #browseFiltersMenu{left:0;right:auto;}
+  #browseFiltersMenu .browse-quick-filters{flex-wrap:wrap;}
   .browse-location-breadcrumb:empty{display:none;}
   .browse-active-chips{margin-top:8px;}
   /* The card on this page: save is a square button with the line icon;
@@ -382,20 +384,18 @@
     </div>
       </div>
     </div>
-    <!-- The filters most people reach for, one tap each; the rest is in
-         All filters. Each drives the same state the panel does. -->
+    <!-- The short row (owner, 3 Dec): place, season, distance and trail
+         level stay in view; everything else is in Filters, and nothing is
+         listed in both. -->
     <div class="browse-chiprow" id="browseChipRow">
       <button type="button" class="browse-chip" id="browseSeasonChip" aria-pressed="true"><span data-orma-icon="line:season"></span><span data-i18n="browse.chip.goodNow">Good now</span></button>
       <div class="browse-chipmenu" data-chip-menu="distance"></div>
-      <div class="browse-chipmenu" data-chip-menu="match"></div>
       <div class="browse-chipmenu" data-chip-menu="level"></div>
-      <button type="button" class="browse-quick-filter" id="browseQuickShade" aria-pressed="false"><span data-i18n="browse.quick.shade">High shade</span></button>
-      <button type="button" class="browse-quick-filter" id="browseWater" aria-pressed="false" data-audit-label="Water point listed"><span data-i18n="browse.quick.water">Water</span></button>
     </div>
     <div class="li-menuwrap" id="browseFiltersWrap">
         <button type="button" id="browseFiltersBtn" class="li-filt discovery-filter-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="browseFiltersMenu">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4"/></svg>
-          <span data-i18n="browse.filters.all">All filters</span><span id="browseFiltersCount"></span> <span class="li-caret">▾</span>
+          <span data-i18n="browse.filters.button">Filters</span><span id="browseFiltersCount"></span> <span class="li-caret">▾</span>
         </button>
         <div class="li-menu li-filters-menu discovery-filter-panel" id="browseFiltersMenu" hidden>
           <div class="li-fhead">
@@ -403,21 +403,20 @@
             <button type="button" id="browseFiltersReset" data-i18n="browse.filters.resetAll">Reset all</button>
           </div>
           <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.include">Also show</div>
+            <div class="li-fsec" data-i18n="browse.filters.forDog">For your dog</div>
             <div class="browse-quick-filters" aria-label="Quick dog filters" data-i18n-aria-label="browse.quick.aria">
-              <button type="button" class="browse-quick-filter" id="browseChairlifts" aria-pressed="false" data-audit-label="Chairlift-assisted routes" title="Routes that ride an open chairlift are hidden by default: they can be fatal for a dog not used to one" data-i18n-title="browse.chairlifts.title"><span data-dp-icon="lifts" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.chairlifts.label">Include chairlift routes</span></button>
-              <button type="button" class="browse-quick-filter" id="browseMultiDay" aria-pressed="false" data-audit-label="Multi-day routes" title="Show long multi-day itineraries (over 25 km)" data-i18n-title="browse.quick.multiDayTitle"><span data-dp-icon="hut" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.multiDay">Multi-day</span></button>
+              <button type="button" class="browse-quick-filter" id="browseQuickShade" aria-pressed="false"><span data-i18n="browse.quick.shade">High shade</span></button>
+              <button type="button" class="browse-quick-filter" id="browseWater" aria-pressed="false" data-audit-label="Water point listed"><span data-i18n="browse.quick.water">Water</span></button>
             </div>
-          </div>
-          <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.distance">Distance</div>
-            <div class="li-seg" id="brDistSeg"></div>
             <div class="li-fsec" data-i18n="browse.filters.minMatch">Minimum match</div>
             <div class="li-seg" id="brMatchSeg"></div>
           </div>
           <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.terrain">Trail level</div>
-            <div class="li-seg" id="brTerrainSeg"></div>
+            <div class="li-fsec" data-i18n="browse.filters.include">Also show</div>
+            <div class="browse-quick-filters">
+              <button type="button" class="browse-quick-filter" id="browseChairlifts" aria-pressed="false" data-audit-label="Chairlift-assisted routes" title="Routes that ride an open chairlift are hidden by default: they can be fatal for a dog not used to one" data-i18n-title="browse.chairlifts.title"><span data-dp-icon="lifts" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.chairlifts.label">Include chairlift routes</span></button>
+              <button type="button" class="browse-quick-filter" id="browseMultiDay" aria-pressed="false" data-audit-label="Multi-day routes" title="Show long multi-day itineraries (over 25 km)" data-i18n-title="browse.quick.multiDayTitle"><span data-dp-icon="hut" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.multiDay">Multi-day</span></button>
+            </div>
           </div>
           <button type="button" class="li-apply" id="browseFiltersApply" data-i18n="browse.filters.show">Show trails</button>
         </div>
@@ -2018,7 +2017,7 @@
     // Phone-width: rating / distance / water condense behind one Filters chip.
     const seasonChip = document.getElementById('browseSeasonChip');
     let openChipMenu = '';
-    // Distance, Match and Trail level: a chip that opens a short list. The
+    // Distance and Trail level: a chip that opens a short list. The
     // chip carries the choice once one is made, and turns dark like the rest.
     function renderChipMenus(){
       const selected = select => { const o = select.options[select.selectedIndex]; return o ? o.textContent : ''; };
@@ -2026,9 +2025,6 @@
         distance: { label:bt('browse.filters.distance', 'Distance'), cur:distance.value, any:'all', pick:v => { distance.value = v; },
           opts:[['all', bt('browse.chip.anyDistance', 'Any distance')], ['u5', bt('hp.filters.under5', 'Under 5 km')], ['5to10', bt('hp.filters.5to10', '5–10 km')], ['10p', bt('hp.filters.10plus', '10 km+')]],
           other:() => selected(distance) },
-        match: { label:bt('browse.chip.match', 'Match'), cur:minMatchValue, any:'', pick:v => { minMatchValue = v; },
-          opts:[['', bt('browse.chip.anyMatch', 'Any match')], ['60', bt('browse.chip.matchAtLeast', 'Match {pct}%+', { pct:60 })], ['75', bt('browse.chip.matchAtLeast', 'Match {pct}%+', { pct:75 })], ['85', bt('browse.chip.matchAtLeast', 'Match {pct}%+', { pct:85 })]],
-          other:() => bt('browse.chip.matchAtLeast', 'Match {pct}%+', { pct:minMatchValue }) },
         level: { label:bt('browse.filters.terrain', 'Trail level'), cur:terrain.value, any:'', pick:v => { terrain.value = v; },
           opts:[['', bt('browse.filters.anySteepness', 'Any level')], ['soft', bt('hp.filters.gentle', 'Easy only')], ['mixed', bt('hp.filters.mixed', 'Up to moderate')], ['rocky', bt('hp.filters.rocky', 'Demanding is okay')]],
           other:() => selected(terrain) },
@@ -2098,7 +2094,7 @@
       // Shade, water, chairlift and multi-day live inside Filters now, so
       // they count; the place, the search and a collection do not.
       const n = filterApi.active(currentFilterState())
-        .filter(item => !['search','country','region','valley','collection','theme'].includes(item.key)).length;
+        .filter(item => !['search','country','region','valley','collection','theme','distance','terrain'].includes(item.key)).length;
       if(filtersCount) filtersCount.textContent = n > 0 ? ' (' + n + ')' : '';
       filtersBtn.classList.toggle('on', n > 0);
     }

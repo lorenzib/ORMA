@@ -108,8 +108,8 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     }
     expect(dictionary).toContain("'browse.empty.title': 'Nessun sentiero corrisponde a questa combinazione'");
     expect(browse).toContain('data-i18n-ph="browse.search.ph"');
-    expect(browse).toContain('<span data-i18n="browse.filters.all">All filters</span>');
-    for(const key of ['browse.filters.all','browse.filters.include','browse.chip.goodNow','browse.chip.anyDistance','browse.chip.match','browse.chip.anyMatch','browse.chip.matchAtLeast']){
+    expect(browse).toContain('<span data-i18n="browse.filters.button">Filters</span>');
+    for(const key of ['browse.filters.forDog','browse.filters.include','browse.chip.goodNow','browse.chip.anyDistance']){
       expect(dictionary.split(`'${key}'`).length).toBe(3);
     }
     for(const key of ['browse.filters.quick','browse.area.all','browse.chips.remove','browse.chips.clear','browse.card.view','browse.card.levelMeans','browse.card.levelLink','level.easy','level.moderate','level.demanding']){
