@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T23:45:49.150Z",
+  "generatedAt": "2026-12-02T23:56:48.081Z",
   "regions": {
     "dolomites": {
       "trailCount": 416,
@@ -777,8 +777,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 50,
-      "trails": "data/regions/switzerland-trails.js?v=c766739539a4",
+      "trailCount": 53,
+      "trails": "data/regions/switzerland-trails.js?v=b9380fed06b8",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -828,6 +828,9 @@
         "lugano-novaggio-sentiero-meraviglie": "data/trail-details/lugano-novaggio-sentiero-meraviglie.js?v=85208c52c1a5",
         "lugano-passeggiare-in-capriasca": "data/trail-details/lugano-passeggiare-in-capriasca.js?v=6a90246cccec",
         "lugano-carona-san-grato-botanico": "data/trail-details/lugano-carona-san-grato-botanico.js?v=6239ba1bf929",
+        "lavaux-cully-epesses-rivaz": "data/trail-details/lavaux-cully-epesses-rivaz.js?v=a876ac8f6930",
+        "thun-sigriswil-panoramabruecke-gumischlucht": "data/trail-details/thun-sigriswil-panoramabruecke-gumischlucht.js?v=28870140ad41",
+        "pfyn-finges-huegelweg": "data/trail-details/pfyn-finges-huegelweg.js?v=b60dbd96e955",
         "dents-du-midi-morgins-sentier-des-abeilles": "data/trail-details/dents-du-midi-morgins-sentier-des-abeilles.js?v=bc91c79fa97e",
         "dents-du-midi-champoussin-frachette": "data/trail-details/dents-du-midi-champoussin-frachette.js?v=5ff0444f8f7a"
       },
@@ -1560,6 +1563,9 @@
     "lugano-novaggio-sentiero-meraviglie": "switzerland",
     "lugano-passeggiare-in-capriasca": "switzerland",
     "lugano-carona-san-grato-botanico": "switzerland",
+    "lavaux-cully-epesses-rivaz": "switzerland",
+    "thun-sigriswil-panoramabruecke-gumischlucht": "switzerland",
+    "pfyn-finges-huegelweg": "switzerland",
     "dents-du-midi-morgins-sentier-des-abeilles": "switzerland",
     "dents-du-midi-champoussin-frachette": "switzerland"
   },
@@ -2285,6 +2291,9 @@
     "lugano-novaggio-sentiero-meraviglie": "sentiero-delle-meraviglie-novaggio",
     "lugano-passeggiare-in-capriasca": "passeggiare-in-capriasca-tesserete-loop",
     "lugano-carona-san-grato-botanico": "san-grato-botanical-path-carona",
+    "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
+    "thun-sigriswil-panoramabruecke-gumischlucht": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
+    "pfyn-finges-huegelweg": "bois-de-finges-hills-loop-sierre",
     "dents-du-midi-morgins-sentier-des-abeilles": "morgins-bee-trail-along-the-vieze-and-back",
     "dents-du-midi-champoussin-frachette": "champoussin-legende-de-frachette-loop",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
@@ -3011,6 +3020,9 @@
     "sentiero-delle-meraviglie-novaggio": "lugano-novaggio-sentiero-meraviglie",
     "passeggiare-in-capriasca-tesserete-loop": "lugano-passeggiare-in-capriasca",
     "san-grato-botanical-path-carona": "lugano-carona-san-grato-botanico",
+    "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
+    "sigriswil-suspension-bridge-and-gummi-gorge-loop": "thun-sigriswil-panoramabruecke-gumischlucht",
+    "bois-de-finges-hills-loop-sierre": "pfyn-finges-huegelweg",
     "morgins-bee-trail-along-the-vieze-and-back": "dents-du-midi-morgins-sentier-des-abeilles",
     "champoussin-legende-de-frachette-loop": "dents-du-midi-champoussin-frachette",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
