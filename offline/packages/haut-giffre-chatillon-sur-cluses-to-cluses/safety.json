@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haut-giffre-chatillon-sur-cluses-to-cluses",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.7,
+    "ascentM": 260,
+    "highestPointM": 749,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 46
+  },
+  "trailhead": {
+    "lat": 46.084976,
+    "lng": 6.583858,
+    "label": "The church of Châtillon-sur-Cluses, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0846112,
+      "lng": 6.5834646,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.069195,
+      "lng": 6.5852925,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The walk turns back where the path meets the Avenue de Châtillon, a busy main road in Cluses: put your dog on a short lead before the end.",
+    "About 1.3 km is on the Route de la Côte, a quiet lane to the hamlets: keep your dog close for the odd car.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Châtillon-sur-Cluses down to Cluses and back": "Da Châtillon-sur-Cluses giù a Cluses e ritorno",
+    "The church of Châtillon-sur-Cluses, the published start": "La chiesa di Châtillon-sur-Cluses, la partenza ufficiale",
+    "The walk turns back where the path meets the Avenue de Châtillon, a busy main road in Cluses: put your dog on a short lead before the end.": "Il percorso torna indietro dove il sentiero incontra l’Avenue de Châtillon, una strada principale trafficata di Cluses: prima della fine tieni il cane al guinzaglio corto.",
+    "About 1.3 km is on the Route de la Côte, a quiet lane to the hamlets: keep your dog close for the odd car.": "Circa 1,3 km sono sulla Route de la Côte, una stradina tranquilla verso le frazioni: tieni il cane vicino per qualche auto di passaggio."
+  }
+}

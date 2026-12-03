@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-winterrundwanderung-hoelltal",
+  "distanceKm": 5,
+  "ascentM": 180,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1124
+    },
+    {
+      "km": 0.4,
+      "elev": 1132
+    },
+    {
+      "km": 0.8,
+      "elev": 1128
+    },
+    {
+      "km": 1.1,
+      "elev": 1151
+    },
+    {
+      "km": 1.6,
+      "elev": 1223
+    },
+    {
+      "km": 1.9,
+      "elev": 1258
+    },
+    {
+      "km": 2.3,
+      "elev": 1292
+    },
+    {
+      "km": 2.7,
+      "elev": 1361
+    },
+    {
+      "km": 3.1,
+      "elev": 1266
+    },
+    {
+      "km": 3.5,
+      "elev": 1221
+    },
+    {
+      "km": 3.8,
+      "elev": 1187
+    },
+    {
+      "km": 4.2,
+      "elev": 1134
+    },
+    {
+      "km": 4.6,
+      "elev": 1135
+    },
+    {
+      "km": 5,
+      "elev": 1117
+    }
+  ]
+}

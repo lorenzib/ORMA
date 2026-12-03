@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campiglio-val-d-algone-malga-movlina",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.9,
+    "ascentM": 457,
+    "highestPointM": 1804,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 53
+  },
+  "trailhead": {
+    "lat": 46.13512,
+    "lng": 10.809345,
+    "label": "Malga Nambi in the Val d’Algone, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1359704,
+      "lng": 10.8095655,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 4 km of the path is graded T2 (mountain path): wear proper shoes and take the steeper stretches slowly with your dog.",
+    "Cattle graze around Malga Movlina in summer: keep your dog on a short lead near the herd and away from calves.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Val d’Algone: from Malga Nambi to Malga Movlina": "Val d’Algone: da Malga Nambi a Malga Movlina",
+    "Malga Nambi in the Val d’Algone, the published start": "Malga Nambi in Val d’Algone, la partenza indicata",
+    "About 4 km of the path is graded T2 (mountain path): wear proper shoes and take the steeper stretches slowly with your dog.": "Circa 4 km del sentiero sono di grado T2 (sentiero di montagna): porta scarpe adatte e affronta con calma i tratti più ripidi insieme al cane.",
+    "Cattle graze around Malga Movlina in summer: keep your dog on a short lead near the herd and away from calves.": "D’estate intorno a Malga Movlina pascolano i bovini: tieni il cane al guinzaglio corto vicino alla mandria e lontano dai vitelli."
+  }
+}

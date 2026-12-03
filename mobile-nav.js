@@ -791,7 +791,7 @@
           }
           // i18n first, auth-ui's modal copy calls window.t().
           const script = loadScript('i18n.js?v=20261202-95')
-            .then(() => loadScript('auth-ui.js?v=20261201-53'));
+            .then(() => loadScript('auth-ui.js?v=20261203-31'));
           // import() inside a classic script resolves against THIS script's
           // URL (the site root), not the page, resolve explicitly against
           // the document so ../ prefixes on trail pages work.

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valle-sabbia-idro-anfo-lakeside-path",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.1,
+    "ascentM": 41,
+    "highestPointM": 430,
+    "expectedDuration": "3 h",
+    "difficulty": "Moderate",
+    "shadePercent": 11
+  },
+  "trailhead": {
+    "lat": 45.738275,
+    "lng": 10.462401,
+    "label": "The picnic area by the lake at Pieve di Idro, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The whole path is shared with cyclists and runners: keep your dog close and on the lake side when bikes pass.",
+    "Little shade along the shore: in summer go early or late, and carry water for your dog.",
+    "In Anfo the path runs along the promenade past cafés, a beach and boat moorings: keep your dog on the lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The lakeside path from Idro to the Rocca d’Anfo": "La ciclopedonale del Lago d’Idro da Idro alla Rocca d’Anfo",
+    "The picnic area by the lake at Pieve di Idro, the published start": "L’area picnic sul lago a Pieve di Idro, la partenza ufficiale",
+    "The whole path is shared with cyclists and runners: keep your dog close and on the lake side when bikes pass.": "Tutto il percorso è condiviso con ciclisti e podisti: tieni il cane vicino e dal lato del lago quando passano le bici.",
+    "Little shade along the shore: in summer go early or late, and carry water for your dog.": "Poca ombra lungo la riva: d’estate parti presto o tardi e porta acqua per il cane.",
+    "In Anfo the path runs along the promenade past cafés, a beach and boat moorings: keep your dog on the lead there.": "Ad Anfo il percorso segue il lungolago oltre bar, una spiaggia e gli ormeggi delle barche: lì tieni il cane al guinzaglio."
+  }
+}
