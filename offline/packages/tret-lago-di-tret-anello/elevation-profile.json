@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tret-lago-di-tret-anello",
+  "distanceKm": 9.6,
+  "ascentM": 440,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1339
+    },
+    {
+      "km": 0.7,
+      "elev": 1452
+    },
+    {
+      "km": 1.5,
+      "elev": 1527
+    },
+    {
+      "km": 2.2,
+      "elev": 1563
+    },
+    {
+      "km": 3,
+      "elev": 1629
+    },
+    {
+      "km": 3.6,
+      "elev": 1693
+    },
+    {
+      "km": 4.4,
+      "elev": 1704
+    },
+    {
+      "km": 5.2,
+      "elev": 1607
+    },
+    {
+      "km": 5.8,
+      "elev": 1566
+    },
+    {
+      "km": 6.6,
+      "elev": 1487
+    },
+    {
+      "km": 7.3,
+      "elev": 1403
+    },
+    {
+      "km": 8,
+      "elev": 1416
+    },
+    {
+      "km": 8.7,
+      "elev": 1464
+    },
+    {
+      "km": 9.4,
+      "elev": 1343
+    },
+    {
+      "km": 9.6,
+      "elev": 1339
+    }
+  ]
+}

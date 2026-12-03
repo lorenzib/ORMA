@@ -215,6 +215,14 @@
 .hp-how-link:hover{text-decoration:underline;}
 
 .hp-featured{background:#fff;border:1px solid var(--paper-line);}
+/* Audit 12: on a phone the week's walks sit above the map (#hpTopWalks), short
+   enough that the first walk shows on the first screen. */
+.hp-top-walks[hidden]{display:none;}
+.hp-top-walks .hp-featured{margin-top:0;}
+.hp-top-walks .hp-coll-sub,.hp-top-walks .hp-coll-rank-row{display:none;}
+.hp-top-walks .hp-coll-grid{gap:12px;}
+.hp-top-walks .tcard__photo{aspect-ratio:auto;height:132px;}
+.hp-top-walks .tcard__chips,.hp-top-walks .tcard__watch{display:none;}
 .hp-feat-h2{font-size:27px;}
 .hp-featured-title-link{color:inherit;text-decoration:none;}
 .hp-featured-title-link:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;}

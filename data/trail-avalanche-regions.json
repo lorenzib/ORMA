@@ -46,6 +46,13 @@
       ],
       "highPoint": 1385
     },
+    "alpago-natura-candaglia": {
+      "regions": [
+        "IT-34-BL-05",
+        "IT-36-PN-01"
+      ],
+      "highPoint": 1240
+    },
     "alpbachtal-berglsteiner-see": {
       "regions": [
         "AT-07-05"
@@ -302,6 +309,13 @@
       ],
       "highPoint": 1941
     },
+    "campiglio-bissina-passo-campo": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-32-TN-02"
+      ],
+      "highPoint": 2251
+    },
     "campiglio-carisolo-centro-storico": {
       "regions": [
         "IT-32-TN-01"
@@ -350,6 +364,12 @@
       ],
       "highPoint": 2371
     },
+    "campiglio-val-d-algone-malga-movlina": {
+      "regions": [
+        "IT-32-TN-05"
+      ],
+      "highPoint": 1804
+    },
     "campiglio-valina-d-amola-rifugio-segantini-cornisello": {
       "regions": [
         "IT-32-TN-01"
@@ -361,6 +381,12 @@
         "IT-32-TN-15"
       ],
       "highPoint": 665
+    },
+    "cembra-coast-to-coast": {
+      "regions": [
+        "IT-32-TN-15"
+      ],
+      "highPoint": 806
     },
     "cembra-dos-paion": {
       "regions": [
@@ -451,6 +477,12 @@
         "IT-32-TN-15"
       ],
       "highPoint": 1034
+    },
+    "cimirlo-chegul": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 1346
     },
     "cinque-torri-assisted": {
       "regions": [
@@ -1208,6 +1240,12 @@
       ],
       "highPoint": 657
     },
+    "le-quadre-monte-casale": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 1606
+    },
     "ledro-land-art-pur": {
       "regions": [
         "IT-32-TN-18"
@@ -1597,14 +1635,6 @@
         "IT-32-BZ-19"
       ],
       "highPoint": 1611
-    },
-    "osm-11891581": {
-      "regions": [
-        "IT-34-BL-05",
-        "IT-34-BL-06",
-        "IT-36-PN-01"
-      ],
-      "highPoint": 1254
     },
     "osm-12018939": {
       "regions": [
@@ -2338,6 +2368,13 @@
       ],
       "highPoint": 1203
     },
+    "plazze-di-tret-giro-del-lago": {
+      "regions": [
+        "IT-32-BZ-16",
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1623
+    },
     "pomarolo-savignano": {
       "regions": [
         "IT-32-TN-03"
@@ -2861,6 +2898,19 @@
       ],
       "highPoint": 1167
     },
+    "tret-lago-di-tret-anello": {
+      "regions": [
+        "IT-32-BZ-16",
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1704
+    },
+    "val-campelle-rifugio-caldenave": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 1783
+    },
     "val-genova-nardis-lares": {
       "regions": [
         "IT-32-TN-01"
@@ -2900,6 +2950,12 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1340
+    },
+    "valda-lago-di-valda": {
+      "regions": [
+        "IT-32-TN-15"
+      ],
+      "highPoint": 1412
     },
     "valdisole-bivacco-malga-baselga": {
       "regions": [
@@ -2990,6 +3046,13 @@
         "IT-32-TN-19"
       ],
       "highPoint": 2209
+    },
+    "valfloriana-ischiazza": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-TN-15"
+      ],
+      "highPoint": 851
     },
     "valgardena-arte-e-storia": {
       "regions": [
