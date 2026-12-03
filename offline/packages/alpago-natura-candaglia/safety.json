@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpago-natura-candaglia",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.4,
+    "ascentM": 337,
+    "highestPointM": 1240,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 46.066228,
+    "lng": 12.417153,
+    "label": "the Archeton picnic site on the edge of the Pian del Cansiglio"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0665713,
+      "lng": 12.4166424,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The forest road is closed to traffic, but forestry and service vehicles can pass: keep your dog on its lead, as the trail’s rules ask.",
+    "The road crosses the edges of the Pian de le Stele and Col Piova forest reserves, where visitors may only use the official trails: stay on the road.",
+    "Wolves live in the Cansiglio forest: keep your dog close and on its lead.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Archeton to Ceresera in the Cansiglio forest": "Da Archeton a Ceresera nella Foresta del Cansiglio",
+    "the Archeton picnic site on the edge of the Pian del Cansiglio": "l’area picnic di Archeton, ai margini del Pian del Cansiglio",
+    "The forest road is closed to traffic, but forestry and service vehicles can pass: keep your dog on its lead, as the trail’s rules ask.": "La strada forestale è chiusa al traffico, ma possono passare mezzi forestali e di servizio: tieni il cane al guinzaglio, come chiedono le regole del sentiero.",
+    "The road crosses the edges of the Pian de le Stele and Col Piova forest reserves, where visitors may only use the official trails: stay on the road.": "La strada attraversa i margini delle riserve forestali di Pian de le Stele e Col Piova, dove si può percorrere solo la rete dei sentieri ufficiali: resta sulla strada.",
+    "Wolves live in the Cansiglio forest: keep your dog close and on its lead.": "Nella foresta del Cansiglio vivono i lupi: tieni il cane vicino e al guinzaglio."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "erterle-malga-masi-fravort",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.8,
+    "ascentM": 580,
+    "highestPointM": 1981,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.052587,
+    "lng": 11.359343,
+    "label": "The Rifugio Erterle above Roncegno Terme, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "APT Valsugana e Lagorai grades the walk Media, and OSM marks most of the path as a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "The old mine entrances of the Cinquevalli area are close to the path: keep your dog with you and out of them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Masi and the Fravort ridge from the Rifugio Erterle": "Malga Masi e la dorsale del Fravort dal Rifugio Erterle",
+    "The Rifugio Erterle above Roncegno Terme, the published start": "Il Rifugio Erterle sopra Roncegno Terme, la partenza ufficiale",
+    "APT Valsugana e Lagorai grades the walk Media, and OSM marks most of the path as a mountain path (T2): wear proper shoes and take it slowly with your dog.": "L’APT Valsugana e Lagorai classifica il percorso Media, e OSM segna gran parte del sentiero come sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane.",
+    "The old mine entrances of the Cinquevalli area are close to the path: keep your dog with you and out of them.": "Gli ingressi delle vecchie miniere di Cinquevalli sono vicini al sentiero: tieni il cane con te e fuori dalle gallerie."
+  }
+}

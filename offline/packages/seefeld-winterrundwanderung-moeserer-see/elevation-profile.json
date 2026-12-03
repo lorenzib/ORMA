@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-winterrundwanderung-moeserer-see",
+  "distanceKm": 3.5,
+  "ascentM": 96,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1214
+    },
+    {
+      "km": 0.3,
+      "elev": 1226
+    },
+    {
+      "km": 0.6,
+      "elev": 1250
+    },
+    {
+      "km": 0.8,
+      "elev": 1305
+    },
+    {
+      "km": 1.1,
+      "elev": 1308
+    },
+    {
+      "km": 1.3,
+      "elev": 1314
+    },
+    {
+      "km": 1.6,
+      "elev": 1342
+    },
+    {
+      "km": 1.8,
+      "elev": 1286
+    },
+    {
+      "km": 2.1,
+      "elev": 1294
+    },
+    {
+      "km": 2.4,
+      "elev": 1308
+    },
+    {
+      "km": 2.6,
+      "elev": 1305
+    },
+    {
+      "km": 2.9,
+      "elev": 1250
+    },
+    {
+      "km": 3.2,
+      "elev": 1240
+    },
+    {
+      "km": 3.4,
+      "elev": 1214
+    },
+    {
+      "km": 3.5,
+      "elev": 1214
+    }
+  ]
+}

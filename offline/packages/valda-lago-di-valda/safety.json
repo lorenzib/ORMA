@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valda-lago-di-valda",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.4,
+    "ascentM": 650,
+    "highestPointM": 1412,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 46.207037,
+    "lng": 11.265308,
+    "label": "The church of Valda (Altavalle), the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2067709,
+      "lng": 11.2658865,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2071776,
+      "lng": 11.2637726,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2076687,
+      "lng": 11.2674123,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2191146,
+      "lng": 11.2595705,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2197683,
+      "lng": 11.256714,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Valda’s main street is the SS612 valley road: keep your dog on a short lead for the first and last few minutes in the village.",
+    "The Lago di Valda is a fragile peat bog inside a nature reserve: keep your dog on its lead and out of the bog and the water.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago di Valda bog from Valda": "La torbiera del Lago di Valda da Valda",
+    "The church of Valda (Altavalle), the published start": "La chiesa di Valda (Altavalle), la partenza ufficiale",
+    "Valda’s main street is the SS612 valley road: keep your dog on a short lead for the first and last few minutes in the village.": "La via principale di Valda è la statale SS612 della valle: tieni il cane al guinzaglio corto nei primi e negli ultimi minuti in paese.",
+    "The Lago di Valda is a fragile peat bog inside a nature reserve: keep your dog on its lead and out of the bog and the water.": "Il Lago di Valda è una delicata torbiera dentro una riserva naturale: tieni il cane al guinzaglio e fuori dalla torbiera e dall’acqua."
+  }
+}

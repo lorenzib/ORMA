@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cembra-piramidi-di-segonzano-terrazzo",
+  "distanceKm": 1.6,
+  "ascentM": 163,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 605
+    },
+    {
+      "km": 0.2,
+      "elev": 651
+    },
+    {
+      "km": 0.3,
+      "elev": 640
+    },
+    {
+      "km": 0.4,
+      "elev": 661
+    },
+    {
+      "km": 0.5,
+      "elev": 714
+    },
+    {
+      "km": 0.6,
+      "elev": 726
+    },
+    {
+      "km": 0.7,
+      "elev": 754
+    },
+    {
+      "km": 0.9,
+      "elev": 754
+    },
+    {
+      "km": 1,
+      "elev": 726
+    },
+    {
+      "km": 1.1,
+      "elev": 714
+    },
+    {
+      "km": 1.2,
+      "elev": 661
+    },
+    {
+      "km": 1.4,
+      "elev": 661
+    },
+    {
+      "km": 1.5,
+      "elev": 651
+    },
+    {
+      "km": 1.6,
+      "elev": 605
+    }
+  ]
+}

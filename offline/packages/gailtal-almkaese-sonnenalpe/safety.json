@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gailtal-almkaese-sonnenalpe",
+  "generatedAt": "2026-10-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.7,
+    "ascentM": 295,
+    "highestPointM": 1713,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0.45
+  },
+  "trailhead": {
+    "lat": 46.564074,
+    "lng": 13.272505,
+    "label": "the Sonnenalpe Nassfeld on the Nassfeld pass road (B90), the board’s start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 500 m beside the Nassfeld pass road (B90) at the Sonnenalpe, signed 50 km/h: keep your dog close on a short lead.",
+    "Grazing cattle on the alpine pastures in summer: short lead, give the herd room.",
+    "A stretch shared with mountain bikes on the Easy Way singletrail: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-10-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Alpine cheese walk, Sonnenalpe Nassfeld": "Passeggiata dei formaggi d’alpeggio, Sonnenalpe Nassfeld",
+    "the Sonnenalpe Nassfeld on the Nassfeld pass road (B90), the board’s start": "la Sonnenalpe Nassfeld sulla strada del passo di Nassfeld (B90), partenza indicata dalla scheda ufficiale",
+    "About 500 m beside the Nassfeld pass road (B90) at the Sonnenalpe, signed 50 km/h: keep your dog close on a short lead.": "Circa 500 m lungo la strada del passo di Nassfeld (B90) alla Sonnenalpe, limite 50 km/h: tieni il cane vicino al guinzaglio corto.",
+    "Grazing cattle on the alpine pastures in summer: short lead, give the herd room.": "Bestiame al pascolo sui pascoli alpini d'estate: guinzaglio corto, lascia spazio alla mandria.",
+    "A stretch shared with mountain bikes on the Easy Way singletrail: keep your dog close.": "Un tratto condiviso con le mountain bike sul single trail Easy Way: tieni il cane vicino."
+  }
+}

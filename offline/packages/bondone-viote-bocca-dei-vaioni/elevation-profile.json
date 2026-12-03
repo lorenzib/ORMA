@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bondone-viote-bocca-dei-vaioni",
+  "distanceKm": 4.4,
+  "ascentM": 185,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1567
+    },
+    {
+      "km": 0.4,
+      "elev": 1562
+    },
+    {
+      "km": 0.7,
+      "elev": 1555
+    },
+    {
+      "km": 1,
+      "elev": 1569
+    },
+    {
+      "km": 1.4,
+      "elev": 1602
+    },
+    {
+      "km": 1.7,
+      "elev": 1630
+    },
+    {
+      "km": 2.1,
+      "elev": 1697
+    },
+    {
+      "km": 2.4,
+      "elev": 1701
+    },
+    {
+      "km": 2.7,
+      "elev": 1654
+    },
+    {
+      "km": 3.1,
+      "elev": 1624
+    },
+    {
+      "km": 3.4,
+      "elev": 1580
+    },
+    {
+      "km": 3.7,
+      "elev": 1557
+    },
+    {
+      "km": 4.1,
+      "elev": 1564
+    },
+    {
+      "km": 4.4,
+      "elev": 1566
+    }
+  ]
+}
