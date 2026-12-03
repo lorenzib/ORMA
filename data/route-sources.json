@@ -5506,6 +5506,62 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T12:00:00.000Z"
     },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "url": "https://www.outdooractive.com/it/r/801413683",
+      "publisher": "Ticino Turismo (the Ticino cantonal tourist board, on Outdooractive)",
+      "name": "Il Parco delle Gole della Breggia",
+      "quote": "Distanza 4,1 km · Durata 1:15 h · Salita 38 m · Discesa 219 m · Facile · “Una visita al Parco permette infatti di compiere un viaggio lungo 200 milioni di anni di storia geologica”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
+    "val-campelle-rifugio-caldenave": {
+      "url": "https://www.outdooractive.com/it/r/21348133",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Trekking al Rifugio Caldenave Claudio e Renzo",
+      "quote": "Distanza 6,0 km · Durata 2:45 h · Salita 437 m · Discesa 434 m · Difficoltà Media · “Si rientra per il medesimo percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T23:00:00.000Z"
+    },
+    "le-quadre-monte-casale": {
+      "url": "https://www.outdooractive.com/it/r/2807317",
+      "publisher": "Garda Trentino Azienda per il Turismo (on Outdooractive)",
+      "name": "Monte Casale da Comano",
+      "quote": "Distanza 2,5 km · Durata 1:15 h · Salita 171 m · Discesa 165 m · Difficoltà Facile · “Dal rifugio tornare al punto di partenza seguendo l’itinerario di salita”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T23:00:00.000Z"
+    },
+    "tret-lago-di-tret-anello": {
+      "url": "https://www.outdooractive.com/it/r/9528778",
+      "publisher": "APT Val di Non (on Outdooractive)",
+      "name": "Anello nei boschi tra Trentino ed Alto Adige con sosta rigenerante al Lago di Tret",
+      "quote": "Distanza 9,6 km · Durata 3:15 h · Salita 440 m · Discesa 440 m · Difficoltà Facile · “L’assenza di punti impegnativi”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T23:00:00.000Z"
+    },
+    "plazze-di-tret-giro-del-lago": {
+      "url": "https://www.outdooractive.com/it/r/17081610",
+      "publisher": "APT Val di Non (on Outdooractive)",
+      "name": "Anello del Lago di Tret",
+      "quote": "Distanza 4,7 km · Durata 1:45 h · Salita 400 m · Discesa 400 m · Difficoltà Facile · “L’itinerario qui presentato propone l’andata e il ritorno per la stessa via, con il giro del Lago”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T23:00:00.000Z"
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "url": "https://www.outdooractive.com/it/r/59097614",
+      "publisher": "Région Dents du Midi SA (the tourist board of Val-d’Illiez, Champéry and Troistorrents, on Outdooractive)",
+      "name": "Sentier des abeilles (sentier apicole)",
+      "quote": "Distanza 9,9 km · Durata 2:45 h · Salita 300 m · Discesa 300 m · Facile · “L’intero percorso è di circa 5 km (10 km andata e ritorno)”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T14:00:00.000Z"
+    },
+    "dents-du-midi-champoussin-frachette": {
+      "url": "https://www.outdooractive.com/it/r/805147113",
+      "publisher": "Région Dents du Midi SA (the tourist board of Val-d’Illiez, Champéry and Troistorrents, on Outdooractive)",
+      "name": "Légende de Frâchette",
+      "quote": "Distanza 6,3 km · Durata 2:30 h · Salita 360 m · Discesa 360 m · Media · “Frâchette - Chez Gaby - Fattoria Gaby - Cappella - Le Virage - Sur Crête - Frâchette”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T14:00:00.000Z"
+    },
     "haut-giffre-chatillon-sur-cluses-to-cluses": {
       "url": "https://www.outdooractive.com/it/r/806310019",
       "publisher": "Haut-Giffre Tourisme (the tourist office of the Giffre valley, on Outdooractive)",

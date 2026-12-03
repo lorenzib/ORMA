@@ -467,10 +467,17 @@ describe('the existing-site verification boundary',()=>{
     // loop on Lake Thun.
     // Then 725 and 723 with the hills loop in the Bois de Finges near
     // Sierre.
-    // Then 726 and 724 with the first Haut-Giffre Tourisme walk:
+    // Then 726 and 724 with the Breggia gorge walk from Castel San Pietro.
+    // Then 730 and 728 with four Trentino walks: the Rifugio Caldenave from
+    // the Val Campelle, Monte Casale from Le Quadre, the Lago di Tret loop
+    // from Tret and the shorter walk round the Lago di Tret from Plazze di
+    // Tret.
+    // Then 732 and 730 with the first Val d’Illiez walks: the bee trail at
+    // Morgins and the Frâchette loop at Champoussin.
+    // Then 733 and 731 with the first Haut-Giffre Tourisme walk:
     // Châtillon-sur-Cluses down to Cluses and back.
-    expect(catalogue).toHaveLength(726);
-    expect(currentSiteTrails(catalogue)).toHaveLength(724);
+    expect(catalogue).toHaveLength(733);
+    expect(currentSiteTrails(catalogue)).toHaveLength(731);
   });
 
   test('requires the artwork the public trail page needs',()=>{

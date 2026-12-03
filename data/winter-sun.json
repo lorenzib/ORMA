@@ -256,6 +256,11 @@
       "noSunShare": 0,
       "points": 13
     },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "brentonico-cazzano": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -3633,6 +3638,36 @@
     },
     "zoldo-rifugio-bosconero": {
       "hours": 3.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "le-quadre-monte-casale": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "plazze-di-tret-giro-del-lago": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tret-lago-di-tret-anello": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "val-campelle-rifugio-caldenave": {
+      "hours": 0.8,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "dents-du-midi-champoussin-frachette": {
+      "hours": 4.9,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "hours": 3.2,
       "noSunShare": 0.1,
       "points": 20
     }

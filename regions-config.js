@@ -152,6 +152,8 @@
     ['Mezzolombardo', 46.2100, 11.0908, 'Piana Rotaliana', 'dolomites', 'trentino'],
     ['Albiano', 46.1403, 11.1939, 'Val di Cembra', 'dolomites', 'trentino'],
     ['Malga Bissina (Valdaone)', 46.0517, 10.5131, 'Giudicarie', 'dolomites', 'trentino'],
+    ['Val Campelle – Ponte Rio Caserine (Scurelle)', 46.1488, 11.5195, 'Valsugana', 'dolomites', 'trentino'],
+    ['Monte Casale – Le Quadre (Comano Terme)', 46.0290, 10.9150, 'Giudicarie', 'dolomites', 'trentino'],
 
     // ---- Savoy ----
     ['Chamonix-Mont-Blanc', 45.9237, 6.8694, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],
@@ -404,6 +406,10 @@
     ['Cully', 46.4888, 6.7298, 'Lavaux', 'switzerland', 'vaud'],
     ['Epesses', 46.4911, 6.7484, 'Lavaux', 'switzerland', 'vaud'],
     ['Rivaz', 46.4767, 6.7787, 'Lavaux', 'switzerland', 'vaud'],
+    ['Morgins', 46.2373, 6.8568, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],
+    ['Champoussin', 46.2050, 6.8640, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],
+    ['Val-d\'Illiez', 46.2030, 6.8900, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],
+    ['Champéry', 46.1776, 6.8700, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],
 
     // ---- Valle d'Aosta ----
     // Courmayeur and Chamonix are 15 km apart through the Mont Blanc tunnel,

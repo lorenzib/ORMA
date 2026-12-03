@@ -1,6 +1,9 @@
 (function(global){
   'use strict';
   // A walk's name as the reader sees it (i18n.js); search also keeps the English one.
+  // A valley written in English ("Lake Como") is shown in the reader's language;
+  // the passport keeps the stored name as its key.
+  function placeName(name){ var i18n = typeof window !== 'undefined' && window.DoloPawsI18n; return name && i18n && typeof i18n.phrase === 'function' ? i18n.phrase(String(name)) : String(name || ''); }
   function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && window.DoloPawsI18n; return i18n && typeof i18n.trailName === 'function' ? i18n.trailName(trail) : String((trail && trail.name) || ''); }
 
   // SOCIAL-05 — the dog passport. A stamp for every trail your dog has walked
@@ -310,7 +313,7 @@
       return '<button type="button" class="jp-visa jp-ink' + (i % INKS) + (isOpen ? ' is-open' : '') + (fresh ? ' is-new' : '') + '"' +
         ' data-valley="' + esc(v.name) + '" aria-expanded="' + isOpen + '">' +
         (fresh ? '<span class="jp-visa-new">' + esc(t('journal.passport.newVisa')) + '</span>' : '') +
-        '<span class="jp-visa-name">' + esc(v.name) + '</span>' +
+        '<span class="jp-visa-name">' + esc(placeName(v.name)) + '</span>' +
         '<span class="jp-visa-date">' + esc(t('journal.passport.entered', { date: shortDate(v.firstDate, lang) })) + '</span>' +
         '<span class="jp-visa-level"><span class="jp-stars" aria-hidden="true">' + stars(v.level) + '</span> ' +
           esc(levelLabel(v, t)) + '</span>' +
@@ -331,7 +334,7 @@
     var nextName = lv.next ? t('journal.passport.level.' + lv.next.id) : '';
     var goal = lv.next
       ? t(lv.next.left === 1 ? 'journal.passport.nextLevelOne' : 'journal.passport.nextLevel', { n: fmt(lv.next.left), level: nextName })
-      : t('journal.passport.topLevel', { valley: v.name });
+      : t('journal.passport.topLevel', { valley: placeName(v.name) });
     var fresh = isNewVisa(v, options.now);
     var slot = function(tr){
       var sub = tr.walked
@@ -348,7 +351,7 @@
     var left = v.trails.filter(function(tr){ return !tr.walked; });
     var shown = left.slice(0, SLOTS_SHOWN), rest = left.slice(SLOTS_SHOWN);
     return '<div class="jp-valley" id="jpValley">' +
-      '<div class="jp-vrow"><strong>' + esc(v.name) + '</strong><span class="jp-of">' +
+      '<div class="jp-vrow"><strong>' + esc(placeName(v.name)) + '</strong><span class="jp-of">' +
         '<span class="jp-stars" aria-hidden="true">' + stars(lv) + '</span> ' +
         esc(t('journal.passport.levelOf', { n: fmt(lv.level), of: fmt(lv.of), level: levelLabel(v, t) })) + '</span></div>' +
       '<span class="jp-bar' + (lv.next ? '' : ' is-top') + '"><i style="width:' + pct + '%"></i></span>' +
@@ -375,8 +378,8 @@
   }
 
   function momentTitle(m, t, fmt){
-    if(m.kind === 'territory') return m.valley;
-    if(m.kind === 'level') return t('journal.passport.moment.levelTitle', { level: t('journal.passport.level.' + m.level.id), valley: m.valley });
+    if(m.kind === 'territory') return placeName(m.valley);
+    if(m.kind === 'level') return t('journal.passport.moment.levelTitle', { level: t('journal.passport.level.' + m.level.id), valley: placeName(m.valley) });
     return milestoneLabel(m, t, fmt);
   }
 
