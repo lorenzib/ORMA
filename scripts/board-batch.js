@@ -142,7 +142,7 @@ async function stepLines(spec, root, log) {
     const result = await builder.main({
       argv: lineArgs(spec, w, gpxFile), log, pauseMs: 0, routesPath: path.join(root, LINES),
       fetchText: url => cachedFetch(url), fetchJson: url => cachedFetch(url, { json: true }),
-      sideTrips: w.sideTrips, walkedTwice: w.walkedTwice,
+      sideTrips: w.sideTrips, walkedTwice: w.walkedTwice, declared: w.shape === 'out-and-back' ? 'out-and-back' : undefined,
     });
     if (!result || !['added', 'already-present'].includes(result.status)) refused.push(`${w.id}: ${result ? result.status : 'bad arguments'}`);
   }
