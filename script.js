@@ -2315,7 +2315,8 @@ function liFillAvatar(el, profile){
     el.textContent = '';
   } else {
     el.style.backgroundImage = 'none';
-    el.textContent = name ? name.charAt(0).toUpperCase() : '🐾';
+    if(name) el.textContent = name.charAt(0).toUpperCase();
+    else el.innerHTML = window.ormaDogAvatarSvg || '';
   }
 }
 
