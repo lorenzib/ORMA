@@ -18,13 +18,13 @@
   },
   "byOrigin": {
     "curated": {
-      "total": 568,
-      "published": 568,
+      "total": 569,
+      "published": 569,
       "draft": 0
     },
     "osm": {
-      "total": 157,
-      "published": 155,
+      "total": 156,
+      "published": 154,
       "draft": 2
     }
   },
