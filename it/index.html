@@ -31,7 +31,7 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
 <link rel="stylesheet" href="/styles.css?v=20261202-95">
 <link rel="stylesheet" href="/homepage-mobile.css?v=20260916-1">
-  <link rel="stylesheet" href="/homepage-editorial.css?v=20261202-1">
+  <link rel="stylesheet" href="/homepage-editorial.css?v=20261203-12">
 <link rel="stylesheet" href="/geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="/discovery-filters.css">
 </head>
@@ -128,6 +128,10 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
       </div>
     </div>
   </div>
+
+  <!-- Audit 12: on a phone the week's walks come here, before the map, so a
+       guest sees walks on the first screen (the guest controller fills it). -->
+  <div class="hp-top-walks" id="hpTopWalks" hidden></div>
 
   <!-- Every walk on the map, for guests too (owner, 28 Nov 2026). The same
        map as the Trails page (browse-map.js on explore-map.js), coloured for
@@ -610,7 +614,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="/script.js?v=20261202-2" defer></script>
 <script src="/dog-wizard.js?v=20260917-1" defer></script>
 <script src="/collections-data.js?v=20261202-60" defer></script>
-<script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261202-73" defer></script>
+<script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261203-12" defer></script>
 <script src="/homepage-mobile.js?v=20261120-om1" defer></script>
 </body>
 </html>
