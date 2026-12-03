@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T21:46:08.209Z",
+  "generatedAt": "2026-12-03T22:03:43.187Z",
   "regions": {
     "dolomites": {
       "trailCount": 446,
-      "trails": "data/regions/dolomites-trails.js?v=64429a11af60",
+      "trails": "data/regions/dolomites-trails.js?v=f59b404f90fb",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -15,7 +15,7 @@
         "nuvolau": "data/trail-details/nuvolau.js?v=e2115678b59a",
         "lago-braies": "data/trail-details/lago-braies.js?v=0fd136648572",
         "lago-carezza": "data/trail-details/lago-carezza.js?v=e3fd8f90e4df",
-        "lago-sorapis": "data/trail-details/lago-sorapis.js?v=4244af4bdd77",
+        "lago-sorapis": "data/trail-details/lago-sorapis.js?v=02d1ee8586ae",
         "valley-view": "data/trail-details/valley-view.js?v=10fd7fd16496",
         "piancavallo": "data/trail-details/piancavallo.js?v=bd68d3be2c2f",
         "giro-del-bulacia": "data/trail-details/giro-del-bulacia.js?v=9314fae26a76",
@@ -40,7 +40,7 @@
         "osm-7045225": "data/trail-details/osm-7045225.js?v=f8faafd3be82",
         "osm-7388748": "data/trail-details/osm-7388748.js?v=befbccfdfa31",
         "osm-7446701": "data/trail-details/osm-7446701.js?v=ab75db0a8391",
-        "osm-7546708": "data/trail-details/osm-7546708.js?v=4a3be926bd38",
+        "osm-7546708": "data/trail-details/osm-7546708.js?v=1fe762a1b750",
         "osm-7547653": "data/trail-details/osm-7547653.js?v=97f6f17635c2",
         "osm-7547983": "data/trail-details/osm-7547983.js?v=d634ec2c48af",
         "osm-7548201": "data/trail-details/osm-7548201.js?v=e5ba11d45c58",
@@ -87,7 +87,7 @@
         "osm-12190538": "data/trail-details/osm-12190538.js?v=e996c3bf5cca",
         "osm-12190657": "data/trail-details/osm-12190657.js?v=6cc9b55f2a2c",
         "osm-12302191": "data/trail-details/osm-12302191.js?v=db514e3e9a91",
-        "osm-12363235": "data/trail-details/osm-12363235.js?v=0016ee7842d1",
+        "osm-12363235": "data/trail-details/osm-12363235.js?v=d84c14a1b5e2",
         "osm-12371666": "data/trail-details/osm-12371666.js?v=ddeb35ae4dc7",
         "osm-12371689": "data/trail-details/osm-12371689.js?v=093e89447e83",
         "osm-12731853": "data/trail-details/osm-12731853.js?v=f06a89ffa037",
@@ -460,7 +460,7 @@
     },
     "savoy": {
       "trailCount": 70,
-      "trails": "data/regions/savoy-trails.js?v=94c8f66759d6",
+      "trails": "data/regions/savoy-trails.js?v=494d8a49c46a",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
@@ -498,7 +498,7 @@
         "osm-14381570": "data/trail-details/osm-14381570.js?v=70bf5a4ac691",
         "osm-14381584": "data/trail-details/osm-14381584.js?v=5cd32a605b2e",
         "osm-14381788": "data/trail-details/osm-14381788.js?v=cc66e3aa6ea7",
-        "osm-14381930": "data/trail-details/osm-14381930.js?v=9ceb93a3ec60",
+        "osm-14381930": "data/trail-details/osm-14381930.js?v=0641be75a17f",
         "osm-15321049": "data/trail-details/osm-15321049.js?v=cfbee8b30c22",
         "osm-15321786": "data/trail-details/osm-15321786.js?v=8cd0624b6a69",
         "osm-15535697": "data/trail-details/osm-15535697.js?v=11dfb05fe6e5",

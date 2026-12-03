@@ -6665,19 +6665,19 @@
     },
     {
       "id": "osm-12363235",
-      "approvedReviewId": "gP5X7tqWYPtC8N8mnh93",
-      "approvedAt": "2026-09-05T14:54:28.997Z",
+      "approvedReviewId": "commons-kalterer-see-pano-von-altenburg-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/osm-12363235-gp5x7tqwyptc8n8mnh93.jpg",
-        "heroImage": "images/trails/osm-12363235-gp5x7tqwyptc8n8mnh93.jpg",
-        "imageAlt": "Panoramaweg trail",
-        "imageCredit": "ORMA original",
-        "imageCreditText": "ORMA original",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageLicenceUrl": null,
-        "imageSourcePage": null,
-        "imageSourceType": "moderator-upload"
+        "imageIcon": "images/trails/osm-12363235-kaltern-lake-from-altenburg.jpg",
+        "heroImage": "images/trails/osm-12363235-kaltern-lake-from-altenburg.jpg",
+        "imageAlt": "A wide view down over vineyards and woods to Lake Kaltern in the valley, with the village of Kaltern and the mountains across the Etsch valley behind",
+        "imageCredit": "Lake Kaltern seen from Altenburg",
+        "imageCreditText": "Lake Kaltern seen from Altenburg by Hubert Berberich (HubiB)",
+        "imageCreator": "Hubert Berberich (HubiB)",
+        "imageLicence": "CC BY 2.5",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:KaltererSeePanoVonAltenburg.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -7066,17 +7066,19 @@
     },
     {
       "id": "osm-14381930",
-      "approvedReviewId": "orma-illustration-osm-14381930",
-      "approvedAt": "2026-10-24T12:17:30.000Z",
+      "approvedReviewId": "commons-station-les-karellis-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/osm-14381930-orma-illustration.jpg",
-        "heroImage": "images/trails/osm-14381930-orma-illustration.jpg",
-        "imageAlt": "ORMA illustration of La Plagne: its climb drawn as contour bands and its route shape, not a photograph",
-        "imageCredit": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreditText": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-illustration"
+        "imageIcon": "images/trails/osm-14381930-karellis-summer.jpg",
+        "heroImage": "images/trails/osm-14381930-karellis-summer.jpg",
+        "imageAlt": "The green ski-area meadow of Les Karellis in summer, a few chalets and lift buildings at its edge, larch and spruce forest climbing the slopes behind under a blue sky",
+        "imageCredit": "Les Karellis in summer, where the walk starts",
+        "imageCreditText": "Les Karellis in summer, where the walk starts, by Maxime Homme",
+        "imageCreator": "Maxime Homme",
+        "imageLicence": "CC0 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Station_Les_Karellis.JPG",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -8017,17 +8019,19 @@
     },
     {
       "id": "osm-7546708",
-      "approvedReviewId": "orma-illustration-osm-7546708",
-      "approvedAt": "2026-10-24T12:17:30.000Z",
+      "approvedReviewId": "mapillary-3534885636610872-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/osm-7546708-orma-illustration.jpg",
-        "heroImage": "images/trails/osm-7546708-orma-illustration.jpg",
-        "imageAlt": "ORMA illustration of Anello di Soracrode: its climb drawn as contour bands and its route shape, not a photograph",
-        "imageCredit": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreditText": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-illustration"
+        "imageIcon": "images/trails/osm-7546708-beech-path.jpg",
+        "heroImage": "images/trails/osm-7546708-beech-path.jpg",
+        "imageAlt": "A grassy woodland path strewn with autumn leaves, spruce on the left and yellowing broadleaf trees ahead, sun on the bank to the right",
+        "imageCredit": "The path into the woods above Lozzo, autumn",
+        "imageCreditText": "The path into the woods above Lozzo, autumn by ddmdolomitico",
+        "imageCreator": "ddmdolomitico",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=3534885636610872",
+        "imageSourceType": "licensed-source"
       }
     },
     {
