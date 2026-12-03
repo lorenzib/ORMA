@@ -170,6 +170,7 @@
     'giudicarie-san-vigilio-senter-dei-cavai': "San Vigilio and the Senter dei Cavai",
     'giudicarie-senter-dei-popi-madonna-del-lares': "Senter dei Popi – Madonna del Lares",
     'giudicarie-tione-bolbeno-madonna-del-lares': "Tione – Bolbeno – Madonna del Lares",
+    'haut-giffre-chatillon-sur-cluses-to-cluses': "Châtillon-sur-Cluses down to Cluses and back",
     'haute-savoie-chalets-de-doran': "Chalets de Doran loop from Plan Chevallier",
     'haute-savoie-charmes-de-seythenex': "Les Charmes de Seythenex loop",
     'haute-savoie-lac-d-armancette': "Lac d’Armancette from La Frasse",

@@ -3012,6 +3012,23 @@
       }
     },
     {
+      "id": "haut-giffre-chatillon-sur-cluses-to-cluses",
+      "approvedReviewId": "commons-haut-giffre-chatillon-sur-cluses-to-cluses-on-route",
+      "approvedAt": "2026-12-03T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/chatillon-sur-cluses-path-above-cluses.jpg",
+        "heroImage": "images/trails/chatillon-sur-cluses-path-above-cluses.jpg",
+        "imageAlt": "A narrow stony path between a green grassy bank and a wire fence on a low stone wall, leading towards a wooded mountain under a blue sky, with young spring leaves and blossom",
+        "imageCredit": "The path above Cluses in spring, on the walk",
+        "imageCreditText": "The path above Cluses in spring, on the walk by Guilhem Vellut",
+        "imageCreator": "Guilhem Vellut",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cluses_(51092034938).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "haute-savoie-chalets-de-doran",
       "approvedReviewId": "commons-haute-savoie-chalets-de-doran-on-route",
       "approvedAt": "2026-11-30T17:00:00.000Z",

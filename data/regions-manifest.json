@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:46:26.487Z",
+  "generatedAt": "2026-12-03T00:22:49.998Z",
   "regions": {
     "dolomites": {
       "trailCount": 416,
@@ -429,8 +429,8 @@
       "optional": []
     },
     "savoy": {
-      "trailCount": 71,
-      "trails": "data/regions/savoy-trails.js?v=343b48245672",
+      "trailCount": 72,
+      "trails": "data/regions/savoy-trails.js?v=884ba933f7cf",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=3f8a031ede6a",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=33e57d48bf41",
@@ -502,7 +502,8 @@
         "haute-savoie-chalets-de-doran": "data/trail-details/haute-savoie-chalets-de-doran.js?v=8601df8cf302",
         "haute-savoie-lac-d-armancette": "data/trail-details/haute-savoie-lac-d-armancette.js?v=068ba09ef10d",
         "haute-savoie-plateau-des-pres-par-la-balme": "data/trail-details/haute-savoie-plateau-des-pres-par-la-balme.js?v=3886d0b86bb7",
-        "haute-savoie-sentier-de-lornaz-verchaix": "data/trail-details/haute-savoie-sentier-de-lornaz-verchaix.js?v=113b3d881f43"
+        "haute-savoie-sentier-de-lornaz-verchaix": "data/trail-details/haute-savoie-sentier-de-lornaz-verchaix.js?v=113b3d881f43",
+        "haut-giffre-chatillon-sur-cluses-to-cluses": "data/trail-details/haut-giffre-chatillon-sur-cluses-to-cluses.js?v=d4881337c5a9"
       },
       "water": "data/regions/savoy-water.geojson",
       "hutsBars": "data/regions/savoy-huts-bars.geojson",
@@ -1326,6 +1327,7 @@
     "haute-savoie-lac-d-armancette": "savoy",
     "haute-savoie-plateau-des-pres-par-la-balme": "savoy",
     "haute-savoie-sentier-de-lornaz-verchaix": "savoy",
+    "haut-giffre-chatillon-sur-cluses-to-cluses": "savoy",
     "isere-circuit-pedestre-alpage-des-cloutons": "frenchalps",
     "isere-la-vallee-de-la-gresse": "frenchalps",
     "isere-le-canal-de-clelles": "frenchalps",
@@ -2290,6 +2292,7 @@
     "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
     "thun-sigriswil-panoramabruecke-gumischlucht": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
     "pfyn-finges-huegelweg": "bois-de-finges-hills-loop-sierre",
+    "haut-giffre-chatillon-sur-cluses-to-cluses": "chatillon-sur-cluses-to-cluses-and-back",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3017,6 +3020,7 @@
     "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
     "sigriswil-suspension-bridge-and-gummi-gorge-loop": "thun-sigriswil-panoramabruecke-gumischlucht",
     "bois-de-finges-hills-loop-sierre": "pfyn-finges-huegelweg",
+    "chatillon-sur-cluses-to-cluses-and-back": "haut-giffre-chatillon-sur-cluses-to-cluses",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

@@ -86486,6 +86486,71 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'haut-giffre-chatillon-sur-cluses-to-cluses': {
+      // Hand audit: 3 December 2026, verified on arrival (Chablais batch 2, a walk from Haut-Giffre Tourisme on Outdooractive).
+      // Haut-Giffre Tourisme on Outdooractive: “Strada da Châtillon-sur-Cluses a Cluses”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Châtillon-sur-Cluses and Cluses. Outside every national or regional nature reserve, biotope order, wildlife reserve and Natura 2000 site (IGN Géoplateforme WFS). Out and back on the same path, as the board describes it. The board’s line turns round 65 m along the Avenue de Châtillon (D902, primary) in Cluses; owner, 3 Dec 2026: the line stops where the path meets the avenue, figures measured (4.7 km, 263 m up and 257 m down, about 2 h, EU-DEM 25 m, DIN 33466). Roads: the Route de la Côte (unclassified, 1.26 km), the Chemin de Brizac lane (200 m) and the Impasse de la Côte (80 m), 33% of the line; no tertiary or bigger road. Board T1 Facile, no T2 in OSM. The page’s onward option to the Englennaz waterfall is not a variant. Dog rules: no commune or prefectoral order with a dog rule on the line found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Châtillon-sur-Cluses church – Route de la Côte – Chemin de Brizac – the Avenue de Châtillon in Cluses, and back",
+      distance: 4.7,
+      elevation: 260,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out and back on the same path, as the board describes it. The board’s line turns round 65 m along the Avenue de Châtillon, a busy main road in Cluses; ORMA stops the line where the path meets the avenue: 4.7 km with 260 m of climb, about 2 h. These figures are measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church of Châtillon-sur-Cluses, where a wooden signpost with a headless horseman in the middle points to Cluses on the right.",
+        "sequence": "From the foot of the church, take the Route de la Côte, which drops gently. After about 200 m, take the path on the right into the woods. Where it comes out on a lane, cross and take the path opposite, past a few houses with views of the Bargy, the Môle and the Arve valley below. Lower down the path rejoins the Route de la Côte for about 450 m, past apple orchards. At the junction at about 1.3 km, follow the Chemin de Brizac; after about 200 m the path goes back into the woods and drops towards Cluses. The walk ends where the path meets the Avenue de Châtillon, a busy main road at the edge of Cluses, about 2.4 km from the church. Turn back there and climb the same way to Châtillon-sur-Cluses.",
+        "switches": "From the church down the Route de la Côte; right onto the woodland path after 200 m; across the lane and on down the path past the houses; back on the Route de la Côte past the orchards; the Chemin de Brizac at about 1.3 km; into the woods on the path at about 1.5 km; the Avenue de Châtillon at the edge of Cluses, about 2.4 km, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Haut-Giffre Tourisme, Strada da Châtillon-sur-Cluses a Cluses",
+            "url": "https://www.outdooractive.com/it/r/806310019",
+            "authority": "Haut-Giffre Tourisme",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path above Cluses in spring, on the walk (Guilhem Vellut on Wikimedia Commons, CC BY 2.0), 2 April 2021, 10 m from the line.",
+        route: "Official out and back from the church of Châtillon-sur-Cluses down to Cluses, as Haut-Giffre Tourisme publishes it on Outdooractive (5 km, 255 m up and down, 1:30 h, T1 Facile), on the board’s own line stopped where the path meets the Avenue de Châtillon, with ORMA-measured figures (4.7 km, 260 m, about 2 h).",
+        routeNumbers: "From the church of Châtillon-sur-Cluses, the signed path to Cluses down by the Route de la Côte and the Chemin de Brizac to the Avenue de Châtillon, as Haut-Giffre Tourisme describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 2.3 (OSM nodes 11580219032, 6400352165).",
+        elevation: "Official out and back: 5 km, 255 m up and 255 m down, 1:30 h, T1 Facile, between 494 m and 743 m (Haut-Giffre Tourisme, Outdooractive 806310019). The line stops where the path meets the Avenue de Châtillon in Cluses: 4.7 km, 263 m up and 257 m down, between 513 m and 756 m, about 2 h, all measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Haut-Giffre Tourisme, “Strada da Châtillon-sur-Cluses a Cluses”",
+          "IGN Géoplateforme WFS: the line is outside every national or regional nature reserve, biotope order, wildlife reserve and Natura 2000 site",
+          "Communes de Châtillon-sur-Cluses and Cluses: no municipal or prefectoral order with a dog rule on the line was found online",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The walk turns back where the path meets the Avenue de Châtillon, a busy main road in Cluses: put your dog on a short lead before the end","About 1.3 km is on the Route de la Côte, a quiet lane to the hamlets: keep your dog close for the odd car"],
+      terrainType: "Woodland paths, a country lane and a farm track",
+      shadeDescription: "About half in the woods; the lane and the orchards are in the open.",
+      terrainDescription: "A short walk from the hillside village of Châtillon-sur-Cluses down to the edge of Cluses in the Arve valley, through woods and quiet hamlets with apple orchards that are full of fruit in autumn, with views of the Bargy, the Môle and the valley below. The board suggests it for the mild days of spring and autumn.",
+      waterDescription: "No fountain or stream is mapped along the path. Carry water for your dog, above all for the climb back from Cluses on warm days.",
+      dogNotes: "Keep your dog on a lead on the lane and at the end of the walk by the main road in Cluses.",
+      tips: "Start at the church of Châtillon-sur-Cluses: 4.7 km there and back with 260 m of climb, about 2 h as ORMA measures it. The way back is the climb. Best in spring and autumn, as the board says; on hot summer days go early.",
+      sourceLinks: [
+        { label: "Haut-Giffre Tourisme, Strada da Châtillon-sur-Cluses a Cluses", url: "https://www.outdooractive.com/it/r/806310019" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.084976, lng: 6.583858, label: "The church of Châtillon-sur-Cluses, the published start" },
+      desc: "From the church of Châtillon-sur-Cluses down through woods and orchards to the edge of Cluses, and back up the same way: about 4.7 km, 2 h."
     }
   };
 

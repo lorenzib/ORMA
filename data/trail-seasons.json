@@ -2971,6 +2971,26 @@
         }
       }
     },
+    "haut-giffre-chatillon-sur-cluses-to-cluses": {
+      "highPoint": 749,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Haut-Giffre Tourisme on Outdooractive: recommended months April to November",
+          "url": "https://www.outdooractive.com/it/r/806310019",
+          "accessedAt": "2026-12-03"
+        }
+      }
+    },
     "haute-savoie-chalets-de-doran": {
       "highPoint": 1489,
       "recommended": {
