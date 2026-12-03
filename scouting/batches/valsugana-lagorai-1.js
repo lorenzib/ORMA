@@ -1,18 +1,16 @@
-// APT Valsugana e Lagorai batch 1 (backoffice scouting lane, queue row 22, run 47107657225 of 3 December 2026):
-// the Passo 5 Croci loop from Ponte Conseria in the Val Campelle, the Rifugio Sette Selle from Palù del Fersina,
-// and the malghe of the upper Val Calamento from Malga Valtrighetta; from run 47116058964 the Lago di Erdemolo from
-// Frotten and the malghe loop around the Verle hill on the Vezzena plateau; from run 47126065700 the Fontanazzo
-// reserve loop at Selva di Grigno (257 m), the batch's one winter walk (quota 33% before).
-// Also from run 47126065700: Val di Caldenave trek (21348133) follows SAT 332 (cords) and is held.
-// Also from run 47116058964: Malga Conseria (21348042) shares 82% of its line with the 5 Croci loop and is not built;
-// Rifugio Carlettini – Caldenave (21333889) follows the same SAT 332 as Val di Caldenave (cords) and is held;
-// Percorso di Fradea (14255652) is a photo-only hold (sheet row 402).
-// Of the 5 the lane marked ready, also: Malga Cagnon (6139133) lies wholly on the Val Calamento line (100% shared)
-// and is not built as its own walk; Val di Caldenave (13177132) is held like T3: its page says the exposed
-// stretches are protected with safety cords ("cordini di sicurezza"). Photo-only holds on the backoffice sheet:
-// Erterle – Monte Fravort 21347394, Baita della Pace 59963625, Lago dei Aseni 59948987, Trodo dei Fiori 6187418.
+// APT Valsugana e Lagorai batch 1 (backoffice scouting lane, queue row 22, runs 47107657225, 47116058964 and
+// 47126065700 of 3 December 2026): the malghe of the upper Val Calamento from Malga Valtrighetta, the malghe loop
+// around the Verle hill on the Vezzena plateau, and the Fontanazzo reserve loop at Selva di Grigno (257 m, the
+// batch's one winter walk; quota 33% before).
+// Passo 5 Croci (6139541), Lago di Erdemolo (2809085) and Rifugio Sette Selle (21344407) were built here first but
+// dropped on 3 Dec 2026: the Trentino lane builds the same tours in trentino-9 (#1812).
+// Not built: Malga Cagnon (6139133) lies wholly on the Val Calamento line; Malga Conseria (21348042) shares 82% of
+// its line with the 5 Croci loop (built in trentino-9). Held like T3: Val di Caldenave (13177132), Rifugio
+// Carlettini – Caldenave (21333889) and the Caldenave trek (21348133) follow SAT 332, whose exposed stretches have
+// safety cords ("cordini di sicurezza"). Photo-only holds on the backoffice sheet: Erterle – Monte Fravort 21347394,
+// Baita della Pace 59963625, Lago dei Aseni 59948987, Trodo dei Fiori 6187418, Percorso di Fradea 14255652.
 // Natura 2000: the EEA service was down for the whole screen (503, 2–3 Dec 2026). The WWF Oasi Valtrigona is
-// 608 m from the Val Calamento line at its nearest; no other protected area on OSM touches these lines.
+// 608 m from the Val Calamento line at its nearest.
 // The spec node scripts/board-batch.js builds from; scouting/BATCH.md explains every field.
 'use strict';
 
@@ -31,156 +29,6 @@ const BY3 = { platform: 'commons', licence: 'CC BY 3.0', licenceUrl: 'https://cr
 const img = file => ({ local: file, src: `valsugana-lagorai-1/img/${file}` });
 
 const walks = [
-  {
-    id: 'valsugana-passo-5-croci-conseria',
-    oa: 6139541,
-    source: VALSUGANA,
-    name: 'Passo 5 Croci loop from Ponte Conseria in the Val Campelle',
-    slug: 'val-campelle-ponte-conseria-passo-5-croci',
-    gloss: 'a loop from Ponte Conseria at the head of the Val Campelle, up the forest roads past Malga Valsorda through fir woods and pastures to Passo 5 Croci, with the Lagorai range and Cima d’Asta in view, and down by Malga Conseria on SAT path 326',
-    pageName: 'Trekking - Passo 5 Croci, il cuore verde della Catena del Lagorai',
-    loop: true,
-    quote: 'Media · E · Distanza 8,4 km · Durata 3:40 h · Salita 545 m · Discesa 545 m · Punto più alto 2.018 m · Punto più basso 1.473 m',
-    area: 'Val Campelle – Ponte Conseria – Passo 5 Croci (Lagorai)',
-    km1: 8.4,
-    distance: 8.4,
-    elevation: 545,
-    hours: '3.67',
-    comment: 'A loop as the board draws it (8.4 km, 545 m up and down, 3:40 h, Media, E); drawn 8.8 km on OSM (up the Valsorda and Cinque Croci forest roads, down SAT 326 by Malga Conseria). Access: the page warns that from 1 August to 15 October the forest road to Ponte Conseria is open only to residents with a permit; visitors park at the paid car park at località Hotel and add 4 km and 150 m up (tips line). Commune: in the Val Campelle (Comunità Valsugana e Tesino); no commune police or animal regulation with a dog rule found online. Natura 2000 not checked (EEA down 2–3 Dec 2026); no park or reserve on OSM. Roads: none; the first 0.7 km is the asphalted forest road (track), then gravel forest roads, then path. OSM sac_scale: 2.5 km mountain_hiking (T2) on the descent: caution line. Shade 39% on OSM woods (full forest relations, clearings excluded). Top 2,018 m: summer walk. Photo: the five crosses at Passo 5 Croci with Cima d’Asta behind, Commons, 10 m from the line.',
-    startLabel: 'The car park at Ponte Conseria at the head of the Val Campelle, the published start',
-    guidance: {
-      mode: 'landmarks',
-      start: 'Drive up the Val Campelle to the car park at Ponte Conseria, at the head of the valley, where the loop starts. From 1 August to 15 October the last stretch of road is for residents only: park at the paid car park at località Hotel and walk up the road to Ponte Conseria.',
-      sequence: 'From Ponte Conseria climb the forest road, asphalted at first and then gravel, through the fir woods. The slope stays gentle as the trees thin out. Pass Malga Valsorda Seconda on your left and keep to the road up through the pastures to Passo 5 Croci, with its five crosses and the view of the Lagorai range and Cima d’Asta. From the pass take SAT path 326 down past Malga Conseria (the Rifugio Conseria is a short detour) and on down through the woods back to Ponte Conseria.',
-      switches: 'The forest road up from Ponte Conseria; past Malga Valsorda Seconda; up through the pastures to Passo 5 Croci; SAT 326 down past Malga Conseria; back to Ponte Conseria.',
-    },
-    routeNumbers: 'From the car park at Ponte Conseria, up the forest roads past Malga Valsorda to Passo 5 Croci, then down SAT path 326 by Malga Conseria back to the start.',
-    shapeNote: 'A loop, as APT Valsugana e Lagorai draws it: up by the forest roads to Passo 5 Croci and down on SAT 326 (8.4 km, 3:40 h).',
-    elevationText: 'Official: 8.4 km loop, 545 m up and down, 3:40 h, Media (E), between 1,473 m and 2,018 m (APT Valsugana e Lagorai on Outdooractive).',
-    photo: {
-      ...BYSA4, ...img('trentino-6139541.jpg'),
-      file: 'Passo Cinque Croci - Summer 2021 01.jpg',
-      creator: 'Niccolò Caranti',
-      date: '12 September 2021',
-      distance: 10,
-      credit: 'The five crosses at Passo 5 Croci, with Cima d’Asta behind',
-      alt: 'Five dark iron crosses joined by a weathered plank stand on a grassy pass, with forested slopes and grey rocky peaks under clouds behind',
-    },
-    shade: 39,
-    heat: 'low',
-    hazards: [
-      'The descent on SAT 326 is a mountain path (about 2.5 km graded T2): wear proper shoes and take the steeper stretches slowly with your dog',
-      'Cattle graze the pastures below the pass in summer: keep your dog close near the herds and away from calves',
-      'From 1 August to 15 October the road to Ponte Conseria is closed to visitors’ cars: the walk from the Hotel car park adds about 4 km and 150 m of climb',
-    ],
-    terrainType: 'Forest roads up, a mountain path down',
-    shadeDesc: 'Fir woods on the lower forest road and on the descent; the upper road crosses open pastures up to the pass.',
-    terrainDesc: 'A loop at the green heart of the Lagorai range. From the head of the Val Campelle a forest road climbs gently through fir woods that thin out into pastures, past Malga Valsorda, to Passo 5 Croci, named for its five crosses, looking out over the Lagorai and the granite mass of Cima d’Asta. The way down follows SAT path 326 past Malga Conseria, with the Rifugio Conseria a short detour for a break.',
-    waterDesc: 'The Rifugio Conseria, a short detour near Malga Conseria, serves food and drink; the page lists no fountain. Bring water and a bowl for your dog.',
-    tips: 'Park at Ponte Conseria: 8.4 km round, about 3 h 40. From 1 August to 15 October the road to Ponte Conseria is for residents only, so park at the paid car park at località Hotel and add about 4 km and 150 m. From late spring to October; snow lies on the pass in winter.',
-    desc: 'A loop from Ponte Conseria in the Val Campelle up forest roads through fir woods and pastures to Passo 5 Croci, with a wide view of the Lagorai and Cima d’Asta, and down by Malga Conseria. 8.4 km, about 3 h 40.',
-    dogNotes: 'Cattle graze the pastures near Passo 5 Croci in summer: keep your dog close near the herds.',
-    sources: ['Val Campelle (Comunità Valsugana e Tesino): no commune police or animal regulation with a dog rule was found online'],
-    links: [],
-    line: { km: 8.4, ascent: 545, time: '3:40' },
-    itName: 'Anello del Passo 5 Croci da Ponte Conseria in Val Campelle',
-    it: {
-      gloss: 'un anello da Ponte Conseria in fondo alla Val Campelle, su per le strade forestali oltre Malga Valsorda tra boschi di abeti e pascoli fino al Passo 5 Croci, con vista sulla Catena del Lagorai e su Cima d’Asta, e discesa per Malga Conseria sul sentiero SAT 326',
-      desc: 'Un anello da Ponte Conseria in Val Campelle su per le strade forestali tra boschi di abeti e pascoli fino al Passo 5 Croci, con un’ampia vista sul Lagorai e su Cima d’Asta, e discesa per Malga Conseria. 8,4 km, circa 3 h 40.',
-      tips: 'Parcheggia a Ponte Conseria: 8,4 km ad anello, circa 3 h 40. Dal 1° agosto al 15 ottobre la strada per Ponte Conseria è riservata ai residenti: parcheggia nel parcheggio a pagamento in località Hotel e aggiungi circa 4 km e 150 m di salita. Dalla tarda primavera a ottobre; d’inverno il passo è innevato.',
-      terrainType: 'Strade forestali in salita, sentiero di montagna in discesa',
-      shadeDesc: 'Bosco di abeti sulla forestale bassa e in discesa; la strada alta attraversa pascoli aperti fino al passo.',
-      terrainDesc: 'Un anello nel cuore verde della Catena del Lagorai. Dal fondo della Val Campelle una strada forestale sale dolcemente tra boschi di abeti che si diradano in pascoli, oltre Malga Valsorda, fino al Passo 5 Croci, che prende il nome dalle sue cinque croci e si affaccia sul Lagorai e sul massiccio granitico di Cima d’Asta. La discesa segue il sentiero SAT 326 oltre Malga Conseria, con il Rifugio Conseria a pochi passi per una sosta.',
-      waterDesc: 'Il Rifugio Conseria, a una breve deviazione vicino a Malga Conseria, offre cibo e bevande; la pagina non indica fontane. Porta acqua e una ciotola per il cane.',
-      dogNotes: 'D’estate nei pascoli vicino al Passo 5 Croci pascolano i bovini: tieni il cane vicino a te accanto alle mandrie.',
-      startLabel: 'Il parcheggio di Ponte Conseria in fondo alla Val Campelle, la partenza indicata',
-      alt: 'Cinque croci di ferro scuro unite da un’asse consumata stanno su un passo erboso, con versanti boscosi e cime rocciose grigie tra le nuvole sullo sfondo',
-      credit: 'Le cinque croci del Passo 5 Croci, con Cima d’Asta sullo sfondo',
-      start: 'Sali in auto in Val Campelle fino al parcheggio di Ponte Conseria, in fondo alla valle, dove parte l’anello. Dal 1° agosto al 15 ottobre l’ultimo tratto di strada è riservato ai residenti: parcheggia nel parcheggio a pagamento in località Hotel e sali a piedi lungo la strada fino a Ponte Conseria.',
-      sequence: 'Da Ponte Conseria sali lungo la strada forestale, prima asfaltata e poi sterrata, nel bosco di abeti. La pendenza resta dolce mentre il bosco si dirada. Lascia Malga Valsorda Seconda sulla sinistra e resta sulla strada attraverso i pascoli fino al Passo 5 Croci, con le sue cinque croci e la vista sulla Catena del Lagorai e su Cima d’Asta. Dal passo prendi il sentiero SAT 326 che scende oltre Malga Conseria (il Rifugio Conseria è a una breve deviazione) e prosegui nel bosco fino a Ponte Conseria.',
-      switches: 'La strada forestale da Ponte Conseria; oltre Malga Valsorda Seconda; su tra i pascoli fino al Passo 5 Croci; il SAT 326 in discesa oltre Malga Conseria; ritorno a Ponte Conseria.',
-      hazards: [
-        'La discesa sul SAT 326 è un sentiero di montagna (circa 2,5 km di grado T2): porta scarpe adatte e affronta con calma i tratti più ripidi insieme al cane',
-        'D’estate nei pascoli sotto il passo pascolano i bovini: tieni il cane vicino a te accanto alle mandrie e lontano dai vitelli',
-        'Dal 1° agosto al 15 ottobre la strada per Ponte Conseria è chiusa alle auto dei visitatori: partendo dal parcheggio Hotel si aggiungono circa 4 km e 150 m di salita',
-      ],
-    },
-  },
-  {
-    id: 'valsugana-rifugio-sette-selle-palu',
-    oa: 21344407,
-    source: VALSUGANA,
-    name: 'From Palù del Fersina to the Rifugio Sette Selle',
-    slug: 'palu-del-fersina-rifugio-sette-selle',
-    gloss: 'from Palù del Fersina in the Mòcheni valley, up the lane to Frotten and on SAT path 343 through Laner and the Intertol to the Rifugio Sette Selle below the jagged Sette Selle ridge of the Lagorai, and back the same way',
-    pageName: 'Escursione al Rifugio Sette Selle',
-    loop: false,
-    quote: 'Facile · Distanza 8,4 km · Durata 3:35 h · Salita 619 m · Discesa 620 m · Punto più alto 2.014 m · Punto più basso 1.351 m',
-    area: 'Palù del Fersina – Frotten – Rifugio Sette Selle (Mòcheni valley, Lagorai)',
-    km1: 8.4,
-    distance: 8.4,
-    elevation: 619,
-    hours: '3.58',
-    comment: 'There and back the same way: the board’s line goes from Palù del Fersina up to the Rifugio Sette Selle and back (the page says “Per il ritorno, segui lo stesso percorso a ritroso”), and its 8.4 km already includes the return (619 m up, 620 m down; no doubling); drawn 8.5 km. Commune: Palù del Fersina (Palai en Bersntol), 7 of 7 points; no commune police or animal regulation with a dog rule found online. Natura 2000 not checked (EEA down 2–3 Dec 2026); no park or reserve on OSM. Roads: 80 m of the SP135 at the start and 2.15 km of village lane to Frotten (unclassified, 25%), no tertiary-or-bigger stretch of 300 m; the board notes a path running parallel to the lane. OSM sac_scale: 4.8 km mountain_hiking (T2): caution line. Shade 51% on OSM woods (clearings excluded). Top 2,014 m: summer walk. Photo: the carved wooden fountain on the path at the Rifugio Sette Selle, Commons, 12 m from the line.',
-    startLabel: 'The free car park at Lenzi in Palù del Fersina (1,345 m), the published start',
-    guidance: {
-      mode: 'landmarks',
-      start: 'Park in the free car park at Lenzi in Palù del Fersina (1,345 m), where the walk starts; there is also a paid car park higher up at Frotten (1,500 m).',
-      sequence: 'From Palù del Fersina follow the road for the hamlets of Frotten (Vròttn) and Tasainer; the red-and-white E5 marks for the Rifugio Sette Selle start here. After the bridge over the Rio Battisti, keep to the lane or the path just to its right, which runs alongside, as far as the car park at Frotten. There take SAT path 343 for the Rifugio Sette Selle, through Laner and on towards the Intertol, climbing steadily but never steeply to the hut. Come back the same way.',
-      switches: 'The lane from Palù del Fersina towards Frotten (E5 marks); the bridge over the Rio Battisti; SAT 343 from the Frotten car park; through Laner and the Intertol; the Rifugio Sette Selle; back the same way.',
-    },
-    routeNumbers: 'From the Lenzi car park in Palù del Fersina, up the lane to Frotten and then SAT path 343 to the Rifugio Sette Selle, and back the same way.',
-    shapeNote: 'There and back on the same way, as APT Valsugana e Lagorai draws it: up to the Rifugio Sette Selle and back to Palù del Fersina (8.4 km in all, 3:35 h).',
-    elevationText: 'Official: 8.4 km there and back, 619 m up and 620 m down, 3:35 h, Facile, between 1,351 m and 2,014 m (APT Valsugana e Lagorai on Outdooractive).',
-    photo: {
-      ...BYSA4, ...img('trentino-21344407.jpg'),
-      file: 'Fontana rifugio Sette Selle Lagorai Trentino.jpg',
-      creator: 'Alessiopiccioli',
-      date: '29 July 2016',
-      distance: 12,
-      credit: 'The wooden fountain on the path at the Rifugio Sette Selle, at the top of the walk',
-      alt: 'Water runs into a trough carved from a log beside a stone-paved path, where a hiker takes a photo, with spruce woods and scree slopes behind',
-    },
-    shade: 51,
-    heat: 'low',
-    hazards: [
-      'About 4.8 km of SAT 343 is graded T2 (mountain path): wear proper shoes and take the steeper stretches slowly with your dog',
-      'The first 2 km follow the village lane to Frotten, open to local traffic: keep your dog on a short lead there, or take the parallel path',
-      'The top is at 2,014 m: snow can lie on the upper path until early summer and come back in October; check conditions before you go',
-    ],
-    terrainType: 'Village lane, then a mountain path',
-    shadeDesc: 'Partly shaded: the lane and the lower path cross meadows and woods; the upper path below the hut is more open.',
-    terrainDesc: 'A walk from Palù del Fersina, the highest village of the Mòcheni valley, where the old Germanic dialect still names the places (Vròttn, Laner, Intertol). A lane leads up to the hamlet of Frotten, then SAT path 343, part of the European long-distance path E5, climbs steadily but never steeply to the Rifugio Sette Selle, under the jagged Sette Selle ridge of the Lagorai.',
-    waterDesc: 'There are fountains at the start car park in Palù del Fersina and on the path at the Rifugio Sette Selle, which also serves food in summer. Bring water and a bowl for your dog for the climb between.',
-    tips: 'Park for free at Lenzi in Palù del Fersina (or at the paid car park at Frotten, 1,500 m, to cut the lane): 8.4 km up and back, about 3 h 35. From late spring to October.',
-    desc: 'A climb from Palù del Fersina in the Mòcheni valley up the lane to Frotten and on SAT path 343 to the Rifugio Sette Selle, under the Sette Selle ridge of the Lagorai, and back the same way. 8.4 km, about 3 h 35.',
-    dogNotes: 'The first 2 km follow the village lane to Frotten, open to local traffic: keep your dog on a short lead there.',
-    sources: ['Comune di Palù del Fersina (Palai en Bersntol): no police or animal regulation with a dog rule was found online'],
-    links: [],
-    line: { km: 8.4, ascent: 619, time: '3:35', thereAndBack: false },
-    itName: 'Da Palù del Fersina al Rifugio Sette Selle',
-    it: {
-      gloss: 'da Palù del Fersina in Valle dei Mòcheni, su per la stradina fino a Frotten e poi sul sentiero SAT 343 per Laner e l’Intertol fino al Rifugio Sette Selle, sotto la cresta frastagliata delle Sette Selle nel Lagorai, e ritorno per la stessa via',
-      desc: 'Una salita da Palù del Fersina in Valle dei Mòcheni lungo la stradina fino a Frotten e poi sul sentiero SAT 343 fino al Rifugio Sette Selle, sotto la cresta delle Sette Selle nel Lagorai, e ritorno per la stessa via. 8,4 km, circa 3 h 35.',
-      tips: 'Parcheggia gratis a Lenzi a Palù del Fersina (oppure nel parcheggio a pagamento di Frotten, 1.500 m, per saltare la stradina): 8,4 km tra andata e ritorno, circa 3 h 35. Dalla tarda primavera a ottobre.',
-      terrainType: 'Stradina di paese, poi sentiero di montagna',
-      shadeDesc: 'In parte all’ombra: la stradina e il sentiero basso attraversano prati e boschi; il sentiero alto sotto il rifugio è più scoperto.',
-      terrainDesc: 'Una salita da Palù del Fersina, il paese più alto della Valle dei Mòcheni, dove l’antico dialetto germanico dà ancora il nome ai luoghi (Vròttn, Laner, Intertol). Una stradina sale alla frazione di Frotten, poi il sentiero SAT 343, parte del sentiero europeo E5, sale costante ma mai ripido fino al Rifugio Sette Selle, sotto la cresta frastagliata delle Sette Selle nel Lagorai.',
-      waterDesc: 'Ci sono fontane al parcheggio di partenza a Palù del Fersina e sul sentiero al Rifugio Sette Selle, che d’estate offre anche da mangiare. Porta acqua e una ciotola per il cane per la salita in mezzo.',
-      dogNotes: 'I primi 2 km seguono la stradina per Frotten, aperta al traffico locale: lì tieni il cane al guinzaglio corto.',
-      startLabel: 'Il parcheggio gratuito di Lenzi a Palù del Fersina (1.345 m), la partenza indicata',
-      alt: 'L’acqua scorre in un abbeveratoio ricavato da un tronco accanto a un sentiero lastricato di pietre, dove un escursionista scatta una foto, con boschi di abeti e ghiaioni sullo sfondo',
-      credit: 'La fontana di legno sul sentiero al Rifugio Sette Selle, in cima al percorso',
-      start: 'Parcheggia nel parcheggio gratuito di Lenzi a Palù del Fersina (1.345 m), dove parte il percorso; più in alto, a Frotten (1.500 m), c’è anche un parcheggio a pagamento.',
-      sequence: 'Da Palù del Fersina segui la strada per le frazioni di Frotten (Vròttn) e Tasainer; qui iniziano già i segnavia bianchi e rossi E5 per il Rifugio Sette Selle. Dopo il ponte sul Rio Battisti resta sulla stradina oppure sul sentiero appena a destra, che corre parallelo, fino al parcheggio di Frotten. Lì prendi il sentiero SAT 343 per il Rifugio Sette Selle, per Laner e verso l’Intertol, salendo costante ma mai ripido fino al rifugio. Torna per la stessa via.',
-      switches: 'La stradina da Palù del Fersina verso Frotten (segnavia E5); il ponte sul Rio Battisti; il SAT 343 dal parcheggio di Frotten; per Laner e l’Intertol; il Rifugio Sette Selle; ritorno per la stessa via.',
-      hazards: [
-        'Circa 4,8 km del SAT 343 sono di grado T2 (sentiero di montagna): porta scarpe adatte e affronta con calma i tratti più ripidi insieme al cane',
-        'I primi 2 km seguono la stradina per Frotten, aperta al traffico locale: lì tieni il cane al guinzaglio corto, oppure usa il sentiero parallelo',
-        'La cima è a 2.014 m: la neve può restare sul sentiero alto fino a inizio estate e tornare in ottobre; informati sulle condizioni prima di partire',
-      ],
-    },
-  },
   {
     id: 'valsugana-malghe-alta-val-calamento',
     oa: 2808341,
@@ -253,82 +101,6 @@ const walks = [
         'La strada attraversa pascoli aperti con poca ombra: nelle giornate calde parti presto e porta acqua per il cane',
         'D’estate nei pascoli intorno alle malghe pascolano i bovini: tieni il cane vicino a te accanto alle mandrie e lontano dai vitelli',
         'Sono 12 km in tutto: per un giro più breve, di circa 8 km, torna indietro da Malga Cagnon di Sotto',
-      ],
-    },
-  },
-  {
-    id: 'valsugana-lago-di-erdemolo-frotten',
-    oa: 2809085,
-    source: VALSUGANA,
-    name: 'From Frotten to the Lago di Erdemolo',
-    slug: 'frotten-maso-erdemolo-lago-di-erdemolo',
-    gloss: 'from the car park at Frotten above Palù del Fersina, up the closed road through the woods and across the Fersina stream past Maso Erdemolo, then on a steeper path to the small pass above the Lago di Erdemolo and its little hut at 2,024 m, and back the same way',
-    pageName: 'Passeggiata - Lago di Erdemolo',
-    loop: false,
-    quote: 'Media · Distanza 6 km · Durata 3:00 h · Salita 524 m · Discesa 524 m · Punto più alto 2.019 m · Punto più basso 1.508 m',
-    area: 'Frotten – Maso Erdemolo – Lago di Erdemolo (Mòcheni valley, Lagorai)',
-    km1: 6,
-    distance: 6,
-    elevation: 524,
-    hours: '3',
-    comment: 'There and back the same way: the board’s line goes from Frotten to the Rifugio Lago di Erdemolo and back (“Il ritorno avviene lungo il percorso di andata”), and its 6 km already includes the return (524 m up and down; no doubling); drawn 5.9 km. The second time on the page (“5-10 minuti”) is the optional detour to the mine museum, not a walk time. Shares 6% of its line with the Sette Selle walk in this batch (the first metres at Frotten). Commune: Palù del Fersina (Palai en Bersntol); no commune police or animal regulation with a dog rule found online. Natura 2000 not checked (EEA down 2–3 Dec 2026); no park or reserve on OSM. Roads: 10 m unclassified; the road up from Frotten is closed to traffic (OSM track, asphalt then gravel). OSM sac_scale: 3.2 km mountain_hiking (T2) on the path to the lake: caution line. Shade 49% on OSM woods (clearings excluded). Top 2,019 m: summer walk. Photo: the Rifugio Lago di Erdemolo, Commons, 17 m from the line.',
-    startLabel: 'The car park at Frotten (1,508 m), by the no-entry sign, the published start',
-    guidance: {
-      mode: 'landmarks',
-      start: 'Drive up from Palù del Fersina to the car park at Frotten (1,508 m), by the no-entry sign on the road, where the walk starts.',
-      sequence: 'Walk up the road past the no-entry sign, marked SAT 325 and E5. At the first junction, after the left-hand hairpin, turn right (signs). The road climbs south-east through the woods, asphalted at first, to another car park where it turns to gravel and gets steeper, up to the junction for Maso Erdemolo (signs, 1,662 m). Leave the main road here, go level and then slightly down to the Fersina stream, cross it and climb left up the meadow past the house of Maso Erdemolo. Go right up the meadow, heading south-south-west, back into the woods on the far side. The path climbs fairly steeply in a wide curve to the left, south-east, to a small pass (sign) between the ridge coming down from Pizzo Alto and the rise that dams the lake. From the pass drop down to the left to the little Rifugio Lago di Erdemolo at 2,024 m. Come back the same way.',
-      switches: 'The closed road up from Frotten (SAT 325, E5); right at the first junction; the junction for Maso Erdemolo; across the Fersina stream and up the meadow past Maso Erdemolo; the path to the small pass; down to the Rifugio Lago di Erdemolo; back the same way.',
-    },
-    routeNumbers: 'From the Frotten car park, up the closed road (SAT 325, E5) to the Maso Erdemolo junction, across the Fersina and up the path to the Lago di Erdemolo, and back the same way.',
-    shapeNote: 'There and back on the same way, as APT Valsugana e Lagorai draws it: up to the Lago di Erdemolo and back to Frotten (6 km in all, 3:00 h).',
-    elevationText: 'Official: 6 km there and back, 524 m up and down, 3:00 h, Media, between 1,508 m and 2,019 m (APT Valsugana e Lagorai on Outdooractive).',
-    photo: {
-      platform: 'commons', licence: 'CC BY-SA 3.0', licenceUrl: 'https://creativecommons.org/licenses/by-sa/3.0/',
-      ...img('trentino-2809085.jpg'),
-      file: 'Rifugio-Erdemolo.jpg',
-      creator: 'André-Jan',
-      date: '26 July 2010',
-      distance: 17,
-      credit: 'The little Rifugio Lago di Erdemolo, at the top of the walk',
-      alt: 'A plain stone hut with red-checked tablecloths and a striped umbrella on its terrace, a hiker at the door, and a green grassy slope with rocks behind',
-    },
-    shade: 49,
-    heat: 'low',
-    hazards: [
-      'About 3.2 km of the path to the lake is graded T2 (mountain path) and fairly steep: wear proper shoes and take it slowly with your dog',
-      'The top is at 2,019 m: snow can lie on the path until early summer and come back in October; check conditions before you go',
-      'Keep your dog out of the cold lake and away from any livestock on the meadows of Maso Erdemolo',
-    ],
-    terrainType: 'Closed road, then a mountain path',
-    shadeDesc: 'Woods on the road and the lower path; the meadow at Maso Erdemolo and the top near the lake are open.',
-    terrainDesc: 'A climb from Frotten, above Palù del Fersina in the Mòcheni valley, to the Lago di Erdemolo, a small high lake dammed by a rocky rise below Pizzo Alto, with a little hut on its shore. The way goes up a road closed to traffic through the woods, crosses the Fersina stream by the farm of Maso Erdemolo, and climbs a steeper path to a small pass above the lake. Near Maso Erdemolo is the Grua va Hardimbl mine museum, a short detour for paid guided visits.',
-    waterDesc: 'The Rifugio Lago di Erdemolo serves food and drink in summer; the page lists no fountain on the way. Bring water and a bowl for your dog.',
-    tips: 'Park at Frotten: 6 km up and back, about 3 hours. On the way back a 5 to 10 minute detour leads to the mine museum near Maso Erdemolo (paid guided visits). From late spring to October.',
-    desc: 'A climb from Frotten above Palù del Fersina, up a closed road through the woods and past Maso Erdemolo, to the small high Lago di Erdemolo and its hut, and back the same way. 6 km, about 3 hours.',
-    dogNotes: 'Keep your dog out of the cold lake and away from any livestock on the meadows of Maso Erdemolo.',
-    sources: ['Comune di Palù del Fersina (Palai en Bersntol): no police or animal regulation with a dog rule was found online'],
-    links: [],
-    line: { km: 6, ascent: 524, time: '3:00', thereAndBack: false },
-    itName: 'Da Frotten al Lago di Erdemolo',
-    it: {
-      gloss: 'dal parcheggio di Frotten sopra Palù del Fersina, su per la strada chiusa al traffico nel bosco e oltre il torrente Fersina accanto al Maso Erdemolo, poi su un sentiero più ripido fino al piccolo passo sopra il Lago di Erdemolo e il suo rifugio a 2.024 m, e ritorno per la stessa via',
-      desc: 'Una salita da Frotten sopra Palù del Fersina, lungo una strada chiusa al traffico nel bosco e oltre il Maso Erdemolo, fino al piccolo Lago di Erdemolo e al suo rifugio, e ritorno per la stessa via. 6 km, circa 3 ore.',
-      tips: 'Parcheggia a Frotten: 6 km tra andata e ritorno, circa 3 ore. Al ritorno una deviazione di 5-10 minuti porta al Museo Miniera vicino al Maso Erdemolo (visite guidate a pagamento). Dalla tarda primavera a ottobre.',
-      terrainType: 'Strada chiusa al traffico, poi sentiero di montagna',
-      shadeDesc: 'Bosco sulla strada e sul sentiero basso; il prato del Maso Erdemolo e la parte alta vicino al lago sono scoperti.',
-      terrainDesc: 'Una salita da Frotten, sopra Palù del Fersina in Valle dei Mòcheni, al Lago di Erdemolo, un piccolo lago d’alta quota sbarrato da un risalto roccioso sotto il Pizzo Alto, con un piccolo rifugio sulla riva. Si sale lungo una strada chiusa al traffico nel bosco, si attraversa il torrente Fersina accanto al maso Erdemolo e si risale un sentiero più ripido fino a un piccolo passo sopra il lago. Vicino al Maso Erdemolo c’è il Museo Miniera Grua va Hardimbl, a una breve deviazione, con visite guidate a pagamento.',
-      waterDesc: 'Il Rifugio Lago di Erdemolo d’estate offre cibo e bevande; la pagina non indica fontane lungo il percorso. Porta acqua e una ciotola per il cane.',
-      dogNotes: 'Tieni il cane fuori dal lago freddo e lontano dagli animali al pascolo nei prati del Maso Erdemolo.',
-      startLabel: 'Il parcheggio di Frotten (1.508 m), presso il divieto di transito, la partenza indicata',
-      alt: 'Un semplice rifugio in pietra con tovaglie a quadri rossi e un ombrellone a righe sulla terrazza, un escursionista alla porta, e un pendio erboso verde con rocce sullo sfondo',
-      credit: 'Il piccolo Rifugio Lago di Erdemolo, in cima al percorso',
-      start: 'Sali in auto da Palù del Fersina fino al parcheggio di Frotten (1.508 m), presso il divieto di transito sulla strada, dove parte il percorso.',
-      sequence: 'Sali a piedi lungo la strada oltre il divieto, segnavia SAT 325 ed E5. Al primo bivio, dopo il tornante a sinistra, svolta a destra (cartelli). La strada sale verso sud-est nel bosco, prima asfaltata, fino a un altro parcheggio dove diventa sterrata e più ripida, fino al bivio per il Maso Erdemolo (cartelli, 1.662 m). Lascia qui la strada principale, prosegui in piano e poi in leggera discesa fino al torrente Fersina, attraversalo e sali a sinistra nel prato oltre la casa del Maso Erdemolo. Risali tutto il prato verso sud, sud-ovest e rientra nel bosco sul lato opposto. Il sentiero sale con pendenza abbastanza sostenuta in un ampio giro verso sinistra, a sud-est, fino a un piccolo passo (cartello) tra la dorsale che scende dal Pizzo Alto e il risalto che sbarra il lago. Dal passo scendi a sinistra fino al piccolo Rifugio Lago di Erdemolo a 2.024 m. Torna per la stessa via.',
-      switches: 'La strada chiusa al traffico da Frotten (SAT 325, E5); a destra al primo bivio; il bivio per il Maso Erdemolo; oltre il torrente Fersina e su per il prato del Maso Erdemolo; il sentiero fino al piccolo passo; giù al Rifugio Lago di Erdemolo; ritorno per la stessa via.',
-      hazards: [
-        'Circa 3,2 km del sentiero per il lago sono di grado T2 (sentiero di montagna) e piuttosto ripidi: porta scarpe adatte e procedi con calma insieme al cane',
-        'La cima è a 2.019 m: la neve può restare sul sentiero fino a inizio estate e tornare in ottobre; informati sulle condizioni prima di partire',
-        'Tieni il cane fuori dal lago freddo e lontano dagli animali al pascolo nei prati del Maso Erdemolo',
       ],
     },
   },
@@ -499,9 +271,9 @@ for (const w of walks) {
 }
 
 module.exports = {
-  batch: 'APT Valsugana e Lagorai batch 1 (Passo 5 Croci, Rifugio Sette Selle, Val Calamento, Lago di Erdemolo, Vezzena, Fontanazzo)',
+  batch: 'APT Valsugana e Lagorai batch 1 (Val Calamento, Vezzena, Fontanazzo)',
   at: '2026-12-03T13:00:00.000Z',
   source: { ...VALSUGANA, tag: 'tourist board', header: () => 'APT Valsugana e Lagorai batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 22)' },
-  countNote: 'with six Trentino walks from APT Valsugana e Lagorai: the Passo 5 Croci loop from Ponte Conseria, the Rifugio Sette Selle from Palù del Fersina, the malghe of the upper Val Calamento, the Lago di Erdemolo from Frotten, the malghe loop around the Verle hill on the Vezzena plateau, and the ponds of the Fontanazzo reserve at Selva di Grigno.',
+  countNote: 'with three Trentino walks from APT Valsugana e Lagorai: the malghe of the upper Val Calamento, the malghe loop around the Verle hill on the Vezzena plateau, and the ponds of the Fontanazzo reserve at Selva di Grigno.',
   walks,
 };

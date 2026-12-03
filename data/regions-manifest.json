@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T14:53:05.703Z",
+  "generatedAt": "2026-12-03T15:00:33.044Z",
   "regions": {
     "dolomites": {
-      "trailCount": 422,
-      "trails": "data/regions/dolomites-trails.js?v=25bf4a28cbd2",
+      "trailCount": 419,
+      "trails": "data/regions/dolomites-trails.js?v=277efdb95f32",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -421,10 +421,7 @@
         "pregasina-punta-larici": "data/trail-details/pregasina-punta-larici.js?v=72a6f66dc6bc",
         "malga-bissina-val-di-fumo": "data/trail-details/malga-bissina-val-di-fumo.js?v=efd66382b2cf",
         "mezzolombardo-giro-dei-ponti": "data/trail-details/mezzolombardo-giro-dei-ponti.js?v=b422b24baa74",
-        "valsugana-passo-5-croci-conseria": "data/trail-details/valsugana-passo-5-croci-conseria.js?v=38cc837b1e68",
-        "valsugana-rifugio-sette-selle-palu": "data/trail-details/valsugana-rifugio-sette-selle-palu.js?v=abd9f844c491",
         "valsugana-malghe-alta-val-calamento": "data/trail-details/valsugana-malghe-alta-val-calamento.js?v=4cb4d9507426",
-        "valsugana-lago-di-erdemolo-frotten": "data/trail-details/valsugana-lago-di-erdemolo-frotten.js?v=17006ca0ce4d",
         "valsugana-vezzena-anello-verle": "data/trail-details/valsugana-vezzena-anello-verle.js?v=54f0d531448c",
         "valsugana-riserva-fontanazzo-selva": "data/trail-details/valsugana-riserva-fontanazzo-selva.js?v=37429cd2f92b",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
@@ -1260,10 +1257,7 @@
     "pregasina-punta-larici": "dolomites",
     "malga-bissina-val-di-fumo": "dolomites",
     "mezzolombardo-giro-dei-ponti": "dolomites",
-    "valsugana-passo-5-croci-conseria": "dolomites",
-    "valsugana-rifugio-sette-selle-palu": "dolomites",
     "valsugana-malghe-alta-val-calamento": "dolomites",
-    "valsugana-lago-di-erdemolo-frotten": "dolomites",
     "valsugana-vezzena-anello-verle": "dolomites",
     "valsugana-riserva-fontanazzo-selva": "dolomites",
     "cinque-torri-assisted": "dolomites",
@@ -2302,10 +2296,7 @@
     "lavaux-cully-epesses-rivaz": "lavaux-vineyards-cully-epesses-rivaz-and-back",
     "thun-sigriswil-panoramabruecke-gumischlucht": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
     "pfyn-finges-huegelweg": "bois-de-finges-hills-loop-sierre",
-    "valsugana-passo-5-croci-conseria": "val-campelle-ponte-conseria-passo-5-croci",
-    "valsugana-rifugio-sette-selle-palu": "palu-del-fersina-rifugio-sette-selle",
     "valsugana-malghe-alta-val-calamento": "alta-val-calamento-malga-cagnon",
-    "valsugana-lago-di-erdemolo-frotten": "frotten-maso-erdemolo-lago-di-erdemolo",
     "valsugana-vezzena-anello-verle": "altopiano-di-vezzena-anello-del-verle",
     "valsugana-riserva-fontanazzo-selva": "riserva-naturale-fontanazzo-selva-di-grigno",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
@@ -3035,10 +3026,7 @@
     "lavaux-vineyards-cully-epesses-rivaz-and-back": "lavaux-cully-epesses-rivaz",
     "sigriswil-suspension-bridge-and-gummi-gorge-loop": "thun-sigriswil-panoramabruecke-gumischlucht",
     "bois-de-finges-hills-loop-sierre": "pfyn-finges-huegelweg",
-    "val-campelle-ponte-conseria-passo-5-croci": "valsugana-passo-5-croci-conseria",
-    "palu-del-fersina-rifugio-sette-selle": "valsugana-rifugio-sette-selle-palu",
     "alta-val-calamento-malga-cagnon": "valsugana-malghe-alta-val-calamento",
-    "frotten-maso-erdemolo-lago-di-erdemolo": "valsugana-lago-di-erdemolo-frotten",
     "altopiano-di-vezzena-anello-del-verle": "valsugana-vezzena-anello-verle",
     "riserva-naturale-fontanazzo-selva-di-grigno": "valsugana-riserva-fontanazzo-selva",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",

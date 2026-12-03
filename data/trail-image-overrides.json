@@ -11333,23 +11333,6 @@
       }
     },
     {
-      "id": "valsugana-lago-di-erdemolo-frotten",
-      "approvedReviewId": "commons-valsugana-lago-di-erdemolo-frotten-on-route",
-      "approvedAt": "2026-12-03T13:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/trentino-2809085.jpg",
-        "heroImage": "images/trails/trentino-2809085.jpg",
-        "imageAlt": "A plain stone hut with red-checked tablecloths and a striped umbrella on its terrace, a hiker at the door, and a green grassy slope with rocks behind",
-        "imageCredit": "The little Rifugio Lago di Erdemolo, at the top of the walk",
-        "imageCreditText": "The little Rifugio Lago di Erdemolo, at the top of the walk by André-Jan",
-        "imageCreator": "André-Jan",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio-Erdemolo.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
       "id": "valsugana-malghe-alta-val-calamento",
       "approvedReviewId": "commons-valsugana-malghe-alta-val-calamento-on-route",
       "approvedAt": "2026-12-03T13:00:00.000Z",
@@ -11363,40 +11346,6 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Malga_Cagnon_di_sotto_-_panoramio_(1).jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "valsugana-passo-5-croci-conseria",
-      "approvedReviewId": "commons-valsugana-passo-5-croci-conseria-on-route",
-      "approvedAt": "2026-12-03T13:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/trentino-6139541.jpg",
-        "heroImage": "images/trails/trentino-6139541.jpg",
-        "imageAlt": "Five dark iron crosses joined by a weathered plank stand on a grassy pass, with forested slopes and grey rocky peaks under clouds behind",
-        "imageCredit": "The five crosses at Passo 5 Croci, with Cima d’Asta behind",
-        "imageCreditText": "The five crosses at Passo 5 Croci, with Cima d’Asta behind by Niccolò Caranti",
-        "imageCreator": "Niccolò Caranti",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Passo_Cinque_Croci_-_Summer_2021_01.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "valsugana-rifugio-sette-selle-palu",
-      "approvedReviewId": "commons-valsugana-rifugio-sette-selle-palu-on-route",
-      "approvedAt": "2026-12-03T13:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/trentino-21344407.jpg",
-        "heroImage": "images/trails/trentino-21344407.jpg",
-        "imageAlt": "Water runs into a trough carved from a log beside a stone-paved path, where a hiker takes a photo, with spruce woods and scree slopes behind",
-        "imageCredit": "The wooden fountain on the path at the Rifugio Sette Selle, at the top of the walk",
-        "imageCreditText": "The wooden fountain on the path at the Rifugio Sette Selle, at the top of the walk by Alessiopiccioli",
-        "imageCreator": "Alessiopiccioli",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Fontana_rifugio_Sette_Selle_Lagorai_Trentino.jpg",
         "imageSourceType": "licensed-source"
       }
     },

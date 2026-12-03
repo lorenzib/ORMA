@@ -467,23 +467,12 @@ describe('the existing-site verification boundary',()=>{
     // loop on Lake Thun.
     // Then 725 and 723 with the hills loop in the Bois de Finges near
     // Sierre.
-    // Then 728 and 726 with three Trentino walks in the Lagorai from APT
-    // Valsugana e Lagorai: the Passo 5 Croci loop from Ponte Conseria, the
-    // Rifugio Sette Selle from Palù del Fersina, and the malghe of the
-    // upper Val Calamento.
-    // Then 730 and 728 with five Trentino walks from APT Valsugana e
-    // Lagorai: the Passo 5 Croci loop from Ponte Conseria, the Rifugio
-    // Sette Selle from Palù del Fersina, the malghe of the upper Val
-    // Calamento, the Lago di Erdemolo from Frotten, and the malghe loop
-    // around the Verle hill on the Vezzena plateau.
-    // Then 731 and 729 with six Trentino walks from APT Valsugana e
-    // Lagorai: the Passo 5 Croci loop from Ponte Conseria, the Rifugio
-    // Sette Selle from Palù del Fersina, the malghe of the upper Val
-    // Calamento, the Lago di Erdemolo from Frotten, the malghe loop around
-    // the Verle hill on the Vezzena plateau, and the ponds of the
+    // Then 728 and 726 with three Trentino walks from APT Valsugana e
+    // Lagorai: the malghe of the upper Val Calamento, the malghe loop
+    // around the Verle hill on the Vezzena plateau, and the ponds of the
     // Fontanazzo reserve at Selva di Grigno.
-    expect(catalogue).toHaveLength(731);
-    expect(currentSiteTrails(catalogue)).toHaveLength(729);
+    expect(catalogue).toHaveLength(728);
+    expect(currentSiteTrails(catalogue)).toHaveLength(726);
   });
 
   test('requires the artwork the public trail page needs',()=>{

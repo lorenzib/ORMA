@@ -10900,21 +10900,6 @@
         "highPoint": 1919
       }
     },
-    "valsugana-lago-di-erdemolo-frotten": {
-      "highPoint": 1978,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1978
-      }
-    },
     "valsugana-malghe-alta-val-calamento": {
       "highPoint": 1850,
       "snow": {
@@ -10928,37 +10913,6 @@
         ],
         "likelihood": "likely",
         "highPoint": 1850
-      }
-    },
-    "valsugana-passo-5-croci-conseria": {
-      "highPoint": 2008,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 2008
-      }
-    },
-    "valsugana-rifugio-sette-selle-palu": {
-      "highPoint": 1993,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1993
       }
     },
     "valsugana-riserva-fontanazzo-selva": {
