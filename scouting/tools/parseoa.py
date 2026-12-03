@@ -5,6 +5,7 @@ st=json.load(open(S+'/work/stage0.json'))
 def txt(t):
   tx=re.sub(r'\s+',' ',html.unescape(re.sub(r'<script[\s\S]*?</script>|<style[\s\S]*?</style>','',t)))
   tx=re.sub('<[^>]+>',' | ',tx); return re.sub(r'(\s*\|\s*)+',' | ',tx)
+EQUIP=r'cordin[oi] metallic\w*|cav[oi] (?:metallic\w*|d.acciaio)|catene? (?:metallic\w*|di ferro|d.acciaio)|corde? fiss[ae]|attrezzat[oaie] con (?:cav|cord|caten|corrimano)|scal[ae] (?:di ferro|metallic\w*|a pioli)|\bpioli\b|\bvia ferrata\b'
 def num(s): return float(s.replace('.','').replace(',','.'))
 def d(a,b):
   la=math.radians((a[0]+b[0])/2);return math.hypot((a[0]-b[0])*111195,(a[1]-b[1])*111195*math.cos(la))
@@ -24,6 +25,15 @@ for o in st:
   c=tx.find('Responsabile del contenuto'); e=tx.find('Guide consigliate')
   o['more']=tx[c:e] if c>0 else ''
   m=re.search(r'Difficoltà \| (T\d|EE|E\b|Facile|Media|Difficile)',o['more']); o['diff']=m.group(1) if m else None
+  # Iron ladders, chains or cables hold a walk like T3 (RULES.md): the page's own path-type breakdown
+  # ("Sentiero attrezzato 121 m") or its description and tips naming them. Not "Attrezzatura" (the gear
+  # section) and not "catena montuosa" (a mountain range).
+  o['equip']=[]
+  for kind in ('Sentiero attrezzato','Via ferrata'):
+    m=re.search(kind+r' \| ([\d.,]+ ?k?m)',tx)
+    if m: o['equip'].append(kind.lower()+' '+m.group(1))
+  for m in re.finditer(EQUIP,o['desc']+' '+o['more'],re.I): o['equip'].append(m.group(0).strip().lower())
+  o['equip']=list(dict.fromkeys(o['equip']))
   o['tags']=[k for k in ['Percorso ad anello','Andata e ritorno','Percorso a tappe','Dog-friendly','Rifugio'] if k in tx[e:] or k in o['more']]
   B=S+'/../../'  # unused
   # ld+json line

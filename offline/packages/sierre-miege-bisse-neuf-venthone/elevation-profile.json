@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sierre-miege-bisse-neuf-venthone",
+  "distanceKm": 8.5,
+  "ascentM": 306,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 710
+    },
+    {
+      "km": 0.6,
+      "elev": 809
+    },
+    {
+      "km": 1.3,
+      "elev": 909
+    },
+    {
+      "km": 2,
+      "elev": 1032
+    },
+    {
+      "km": 2.6,
+      "elev": 1016
+    },
+    {
+      "km": 3.2,
+      "elev": 988
+    },
+    {
+      "km": 3.9,
+      "elev": 974
+    },
+    {
+      "km": 4.5,
+      "elev": 955
+    },
+    {
+      "km": 5.2,
+      "elev": 914
+    },
+    {
+      "km": 5.8,
+      "elev": 904
+    },
+    {
+      "km": 6.5,
+      "elev": 844
+    },
+    {
+      "km": 7.1,
+      "elev": 746
+    },
+    {
+      "km": 7.8,
+      "elev": 729
+    },
+    {
+      "km": 8.4,
+      "elev": 710
+    },
+    {
+      "km": 8.5,
+      "elev": 710
+    }
+  ]
+}

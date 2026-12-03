@@ -163,8 +163,10 @@ describe('UX-04 canonical recommendation journey', () => {
     expect(block.querySelector('.recommendation-unchecked')).toBeNull();
     const heroVerdict = document.getElementById('heroVerdict');
     expect(heroVerdict.hidden).toBe(false);
-    expect(heroVerdict.querySelector('.td2-verdict-text').textContent)
-      .toBe('Good with care for a typical dog. Add your dog for a personal match.');
+    // The verdict in words, no percentage (21 Nov review).
+    expect(heroVerdict.querySelector('.td2-verdict-pill').textContent).toBe('Good with care');
+    expect(heroVerdict.querySelector('.td2-verdict-text').textContent).toBe('for a typical dog');
+    expect(heroVerdict.textContent).not.toMatch(/\d+%/);
     expect(heroVerdict.querySelector('a.td2-verdict-why').getAttribute('href')).toBe('#recommendationDecision');
     expect(window.recommendTrail).toHaveBeenCalledTimes(1);
   });

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ponte-conseria-passo-cinque-croci",
+  "distanceKm": 8.8,
+  "ascentM": 545,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1493
+    },
+    {
+      "km": 0.7,
+      "elev": 1585
+    },
+    {
+      "km": 1.3,
+      "elev": 1665
+    },
+    {
+      "km": 2,
+      "elev": 1697
+    },
+    {
+      "km": 2.7,
+      "elev": 1774
+    },
+    {
+      "km": 3.4,
+      "elev": 1827
+    },
+    {
+      "km": 4,
+      "elev": 1876
+    },
+    {
+      "km": 4.7,
+      "elev": 1928
+    },
+    {
+      "km": 5.4,
+      "elev": 1969
+    },
+    {
+      "km": 6,
+      "elev": 2008
+    },
+    {
+      "km": 6.7,
+      "elev": 1900
+    },
+    {
+      "km": 7.4,
+      "elev": 1800
+    },
+    {
+      "km": 8.1,
+      "elev": 1720
+    },
+    {
+      "km": 8.8,
+      "elev": 1493
+    }
+  ]
+}

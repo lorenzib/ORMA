@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../styles.css?v=20261201-13">
+<link rel="stylesheet" href="../../styles.css?v=20261202-95">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
@@ -175,7 +175,7 @@
     <span class="dp-badge sp-tag sp-tag--out" data-season-out="110000000001" hidden><span>Fuori stagione · torna a marzo</span></span>
     <span class="dp-badge sp-tag sp-tag--best" data-season-out="001111111110" hidden><span>Di stagione · da marzo a novembre</span></span>
     <span class="dp-badge sp-tag sp-tag--dog" data-season-out="001100000000" hidden><span>Stagione della processionaria</span></span>
-    
+    <span class="dp-badge sp-tag sp-tag--sun sp-tag--sun-sunny" data-season-out="110000000011" hidden><span>Soleggiato d’inverno</span></span>
     <script>(function(){var m=new Date().getMonth();document.querySelectorAll('.sp-tag[data-season-out]').forEach(function(tag){if(tag.getAttribute('data-season-out').charAt(m)==='1')tag.hidden=false;});})();</script>
     <span class="dp-badge dp-badge--moderate"><span data-dp-icon="warning" data-dp-icon-size="13" aria-hidden="true"></span><span>Rischio moderato</span></span>
     <span class="dp-badge dp-badge--verified"><span data-dp-icon="verified" data-dp-icon-size="13" aria-hidden="true"></span><span>Verificato da ORMA</span></span>
@@ -236,7 +236,8 @@
     <p class="sp-src">Stima basata sul punto più alto del percorso (1581 m). Nessun ente turistico pubblica la stagione di questo percorso, e ogni inverno è diverso.</p>
     
     
-    
+    <p>Sole d’inverno: Nel giorno più corto dell’anno il sole raggiunge questo percorso per circa 6,5 ore.</p>
+    <p class="sp-src">Calcolato solo dal terreno (<a href="https://registry.opendata.aws/terrain-tiles/" rel="noopener">AWS Terrain Tiles</a>): alberi, edifici e meteo non sono considerati.</p>
     <h3 class="sp-season-dog">Per il tuo cane</h3>
     <p>Da marzo ad aprile: sotto i 1400 m circa i bruchi della processionaria scendono dai pini e sono un pericolo per i cani. Tieni il cane lontano dai pini e dai bruchi.</p>
     <p class="sp-src">Fonte: <a href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/167631" rel="noopener">Provincia di Trento, Servizio foreste</a>, consultata il 9 novembre 2026.</p>
@@ -313,13 +314,13 @@
         <span class="sp-near-name">SAT E299 lungo il Rio Torto da Monterovere</span>
         <span class="sp-near-meta"><span class="dp-badge dp-badge--caution"><span data-dp-icon="warning" data-dp-icon-size="13" aria-hidden="true"></span><span>Rischio più alto</span></span> 9,8 km</span>
       </a>
+      <a class="sp-near" href="../../trail.html?id=altopiano-di-vezzena-anello-del-verle">
+        <span class="sp-near-name">Giro delle malghe attorno al Verle sull’Altopiano di Vezzena</span>
+        <span class="sp-near-meta"><span class="dp-badge dp-badge--moderate"><span data-dp-icon="warning" data-dp-icon-size="13" aria-hidden="true"></span><span>Rischio moderato</span></span> 5,3 km</span>
+      </a>
       <a class="sp-near" href="../../trail.html?id=alpe-di-siusi-meadow-loop">
         <span class="sp-near-name">Anello dei prati dell’Alpe di Siusi</span>
         <span class="sp-near-meta"><span class="dp-badge dp-badge--low-risk"><span data-dp-icon="verified" data-dp-icon-size="13" aria-hidden="true"></span><span>Basso rischio</span></span> 5,5 km</span>
-      </a>
-      <a class="sp-near" href="../../trail.html?id=seceda-ridge-trail">
-        <span class="sp-near-name">Sentiero di cresta del Seceda</span>
-        <span class="sp-near-meta"><span class="dp-badge dp-badge--moderate"><span data-dp-icon="warning" data-dp-icon-size="13" aria-hidden="true"></span><span>Rischio moderato</span></span> 10,8 km</span>
       </a>
     </div>
   </div>

@@ -6,6 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Earth paths and forest tracks, a short lane at the start": "Sentieri in terra e strade forestali, una breve stradina alla partenza",
   "Base de loisirs des Avenières, chemin des Tufs, La Norma (official start)": "Base de loisirs des Avenières, chemin des Tufs, La Norma (partenza ufficiale)",
   "The turquoise snow-making pond of the Avenières leisure base at La Norma, ringed by spruce and larch, where the Escaliers loop starts and ends": "Il laghetto turchese per l'innevamento artificiale della base de loisirs des Avenières a La Norma, circondato da abeti rossi e larici, dove inizia e finisce l'anello degli Escaliers",
+  "Start at the Base de loisirs des Avenières (chemin des Tufs, La Norma) by the pond and follow the signposts up through the forest to Le Périmètre, then on to Piste de la forêt and La Pyramide, and from there back down to the Base de loisirs; no number of its own, mixed PR and GR waymarking.": "Partenza dalla Base de loisirs des Avenières (chemin des Tufs, La Norma) presso il laghetto: si seguono i cartelli che salgono nel bosco fino a Le Périmètre, poi a Piste de la forêt e a La Pyramide, e da lì si scende di nuovo alla Base de loisirs; nessun numero proprio, segnaletica mista PR e GR.",
   "Drinking water": "Acqua potabile",
   "The Avenières pond at La Norma": "Lo stagno delle Avenières a La Norma"
 });

@@ -1,4 +1,8 @@
 (function(){
+  // The dog drawn in place of an initial when a dog has no name and no photo.
+  // Same drawing as ORMAIcons.print('dog'), in the avatar's text colour.
+  const DOG_AVATAR_SVG = '<svg class="orma-dog-avatar" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5.2C16 5.2 18.2 7.6 18.2 11.2 18.2 15.8 15.6 19.2 12 19.2 8.4 19.2 5.8 15.8 5.8 11.2 5.8 7.6 8 5.2 12 5.2ZM8 6.3C5.2 4.8 2.8 7 3.3 10.8 3.6 13.4 4.9 15 6.2 14.3M16 6.3C18.8 4.8 21.2 7 20.7 10.8 20.4 13.4 19.1 15 17.8 14.3M12 15.6v.9M9.9 16.6c.7.9 1.6.8 2.1-.1.5.9 1.4 1 2.1.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.85 11a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M13.65 11a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M10.8 13.4h2.4a.45.45 0 0 1 .33.76l-1.2 1.25a.45.45 0 0 1-.66 0l-1.2-1.25a.45.45 0 0 1 .33-.76Z" fill="currentColor"/></svg>';
+  window.ormaDogAvatarSvg = DOG_AVATAR_SVG;
   // Script-written wording goes through i18n.js; the English sentence is its own key.
   function tx(text, vars){
     const i18n = typeof window !== 'undefined' && window.DoloPawsI18n;
@@ -242,6 +246,18 @@
         if(heading && title) heading.textContent = title[0] ? copy(title[0], title[1]) : title[1];
       });
 
+      // Draw a route had no way in outside the map buttons: it joins Record a
+      // walk under My walks, on every page, without touching their markup.
+      const walkLinks = groups[3]?.querySelector('.hp-footer-links');
+      const recordLink = walkLinks && Array.from(walkLinks.querySelectorAll('a[href]'))
+        .find(item => (item.getAttribute('href') || '').endsWith('walk.html'));
+      if(recordLink && !walkLinks.querySelector('a[href$="route-planner.html"]')){
+        const draw = document.createElement('a');
+        draw.href = (recordLink.getAttribute('href') || '').replace(/walk\.html$/, 'route-planner.html');
+        draw.textContent = copy('footer.drawRoute', 'Draw a route');
+        recordLink.after(draw);
+      }
+
       const companyLinks = groups[4]?.querySelector('.hp-footer-links');
 
       const base = footer.querySelector('.hp-footer-base');
@@ -365,6 +381,28 @@
     } catch(e){ return null; }
   }
 
+  // "We sent you a verification link", once, after a new account is made.
+  function showVerifyNotice(){
+    let email = '';
+    try {
+      email = sessionStorage.getItem('orma-verify-notice') || '';
+      sessionStorage.removeItem('orma-verify-notice');
+    } catch(err){}
+    if(!email || !document.body) return;
+    const note = document.createElement('div');
+    note.className = 'dw-toast dw-toast--in';
+    note.setAttribute('role', 'status');
+    note.style.maxWidth = 'min(440px, calc(100vw - 32px))';
+    note.style.textAlign = 'center';
+    note.style.lineHeight = '1.45';
+    note.textContent = copy('auth.verifySent', 'We sent a verification link to {email}. Open it to confirm your address.').replace('{email}', email);
+    document.body.appendChild(note);
+    setTimeout(() => note.remove(), 9000);
+  }
+  window.addEventListener('orma-verify-notice', showVerifyNotice);
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', showVerifyNotice, { once:true });
+  else showVerifyNotice();
+
   if(navEl && linksEl){
     const brand = navEl.querySelector('.brand');
     const brandHref = (brand && brand.getAttribute('href')) || '/';
@@ -397,10 +435,9 @@
       if(
         f === 'browse-trails.html' ||
         f === 'compare.html' ||
-        f === 'trail.html' ||
-        f === 'saved.html' ||
-        f === 'downloads.html'
+        f === 'trail.html'
       ) return 'trails';
+      if(f === 'saved.html' || f === 'downloads.html') return 'saved';
       if(f === 'journal.html') return 'journal';
       if(f === 'collections.html') return 'collections';
       if(f === 'safety-guide.html') return 'safety';
@@ -459,7 +496,8 @@
       avatar.setAttribute('aria-hidden', 'true');
       const photo = suppliedPhoto || dogPhoto();
       if(photo) avatar.style.backgroundImage = 'url(' + photo + ')';
-      else avatar.textContent = name ? name.charAt(0).toUpperCase() : '🐾';
+      else if(name) avatar.textContent = name.charAt(0).toUpperCase();
+      else avatar.innerHTML = DOG_AVATAR_SVG;
       if(size){ avatar.style.width = avatar.style.height = size + 'px'; avatar.style.lineHeight = size + 'px'; }
       return avatar;
     }
@@ -527,11 +565,21 @@
           txt.appendChild(meta);
         }
         row.appendChild(txt);
-        // A dog card opens that dog's profile. account.html makes the dog
-        // active itself when ?dog= names another one, so no switch happens
-        // here and no separate "Manage dog profiles" link is needed.
-        row.addEventListener('click', () => {
+        // "Switch dog" switches: the page reloads scored for that dog. Pages
+        // without the account stack (static trail and guide pages) cannot
+        // switch here, so they go through account.html, which makes the dog
+        // named by ?dog= active. Editing has its own line below.
+        row.addEventListener('click', async () => {
           setOpen(false);
+          const auth = window.DoloPawsAuth;
+          if(d.id && auth && typeof auth.selectDogProfile === 'function'){
+            if(d.id === activeId) return;
+            row.disabled = true;
+            let switched = false;
+            try { switched = await auth.selectDogProfile(d.id); } catch(error){ switched = false; }
+            if(switched){ window.location.reload(); return; }
+            row.disabled = false;
+          }
           window.location.href = prefix + 'account.html?'
             + (d.id ? 'dog=' + encodeURIComponent(d.id) + '&' : '')
             + 'next=' + encodeURIComponent(pagePath);
@@ -547,6 +595,15 @@
       addLink.textContent = copy('mobile.addDog', '＋ Add another dog');
       addLink.setAttribute('data-i18n', 'mobile.addDog');
       menu.appendChild(addLink);
+      const editLink = document.createElement('a');
+      editLink.className = 'nav-dogmenu-manage';
+      editLink.href = prefix + 'account.html?'
+        + (activeId ? 'dog=' + encodeURIComponent(activeId) + '&' : '')
+        + 'next=' + encodeURIComponent(pagePath);
+      editLink.textContent = activeName && activeName !== 'Your dog'
+        ? copy('mobile.editDog', 'Edit {name}’s profile', { name:activeName })
+        : copy('mobile.editDogGeneric', 'Edit dog profile');
+      menu.appendChild(editLink);
 
       function menuDiv(){
         const div = document.createElement('div');
@@ -574,6 +631,8 @@
       // unrelated commit took Saved trails off the phone menu entirely.
       menu.appendChild(savedItem);
       menu.appendChild(menuItem(copy('mobile.downloads', 'Downloaded trails'), 'downloads.html', 'mobile.downloads'));
+      menu.appendChild(menuItem(copy('footer.record', 'Record a walk'), 'walk.html', 'footer.record'));
+      menu.appendChild(menuItem(copy('footer.drawRoute', 'Draw a route'), 'route-planner.html', 'footer.drawRoute'));
       // Recently viewed sits with the rest of this dog's things, as on the
       // desktop header. Shown only when there is something in it.
       const recent = recentTrails();
@@ -611,15 +670,13 @@
       logout.className = 'nav-dogmenu-item nav-dogmenu-logout';
       logout.textContent = copy('mobile.logout', 'Log out');
       logout.setAttribute('data-i18n', 'mobile.logout');
-      logout.addEventListener('click', async () => {
+      // One log out everywhere: the Account page's dialog, which asks whether
+      // this browser keeps the downloaded trails and private walk records.
+      // This button used to log out at once on some pages and only open
+      // Settings on others.
+      logout.addEventListener('click', () => {
         setOpen(false);
-        if(window.DoloPawsAuth && typeof window.DoloPawsAuth.logOut === 'function'){
-          await window.DoloPawsAuth.logOut();
-          window.location.href = '/';
-        } else {
-          // Static pages carry no Firebase; settings has a live logout.
-          window.location.href = prefix + 'settings.html';
-        }
+        window.location.href = prefix + 'account.html?logout=1';
       });
       menu.appendChild(logout);
 
@@ -689,6 +746,10 @@
       linksEl.appendChild(navItem('Trails', 'browse-trails.html', key === 'trails', 'saved.nav.browse'));
       linksEl.appendChild(navItem('Collections', 'collections.html', key === 'collections', 'saved.nav.collections'));
       linksEl.appendChild(navItem('Dog safety', 'safety-guide.html', key === 'safety', 'saved.nav.safety'));
+      // Saved has its own place: it used to light up Trails in the header
+      // while the footer filed it under My walks, and a guest had no header
+      // link to it at all.
+      linksEl.appendChild(navItem('Saved', 'saved.html', key === 'saved', 'saved.nav.saved'));
       linksEl.appendChild(navItem('My walks', 'journal.html', key === 'journal', 'saved.nav.journal'));
       if(loggedIn){
         activeBell = buildBell();
@@ -699,13 +760,24 @@
         placeBell(activeBell);
         setTimeout(() => placeBell(activeBell), 0);
       } else {
+        // On a phone the guest has no account menu, so the two things a
+        // member finds there get a line each in the open menu.
+        [['Record a walk', 'walk.html', 'footer.record'], ['Draw a route', 'route-planner.html', 'footer.drawRoute']].forEach(row => {
+          const link = navItem(row[0], row[1], pageFile.toLowerCase() === row[1], row[2]);
+          link.classList.add('nav-phone-only');
+          linksEl.appendChild(link);
+        });
         // Login must open IN PLACE everywhere (desktop and mobile): pages
         // without auth-ui, the static trail/guide pages, whose markup
         // ships a plain homepage-login anchor, load the auth stack on
         // demand instead of navigating away.
         let authLoading = null;
-        function lazyOpenLogin(control){
-          if(window.DoloPawsAuthUI){ window.DoloPawsAuthUI.openLogin(); return; }
+        function openAuth(mode){
+          if(mode === 'signup' && window.DoloPawsAuthUI.openSignup) window.DoloPawsAuthUI.openSignup();
+          else window.DoloPawsAuthUI.openLogin();
+        }
+        function lazyOpenLogin(control, mode){
+          if(window.DoloPawsAuthUI){ openAuth(mode); return; }
           if(authLoading) return;
           if('disabled' in control) control.disabled = true;
           function loadScript(src){
@@ -718,7 +790,7 @@
             });
           }
           // i18n first, auth-ui's modal copy calls window.t().
-          const script = loadScript('i18n.js?v=20261202-70')
+          const script = loadScript('i18n.js?v=20261202-95')
             .then(() => loadScript('auth-ui.js?v=20261201-53'));
           // import() inside a classic script resolves against THIS script's
           // URL (the site root), not the page, resolve explicitly against
@@ -727,14 +799,17 @@
           authLoading = Promise.all([import(firebaseUrl), script])
             .then(() => {
               if('disabled' in control) control.disabled = false;
-              if(window.DoloPawsAuthUI) window.DoloPawsAuthUI.openLogin();
+              if(window.DoloPawsAuthUI) openAuth(mode);
             })
             .catch((err) => {
               // Offline or blocked: fall back to the homepage flow.
               console.warn('ORMA lazy login failed:', err);
-              window.location.href = '/?view=login&next=' + encodeURIComponent(pagePath);
+              window.location.href = '/?view=' + (mode === 'signup' ? 'signup' : 'login') + '&next=' + encodeURIComponent(pagePath);
             });
         }
+        // A page's own "Log in" / "Create a free account" buttons (the
+        // Account page's logged-out card) open the same dialog in place.
+        window.DoloPawsNavAuth = { open(mode, control){ lazyOpenLogin(control || {}, mode); } };
         if(loginEl){
           linksEl.appendChild(loginEl);
           // Reused static anchors would still bounce, intercept them.
@@ -745,7 +820,7 @@
               lazyOpenLogin(loginEl);
             });
           }
-        } else if(pageFile.toLowerCase() !== 'account.html'){
+        } else {
           const login = document.createElement('button');
           login.type = 'button';
           login.id = 'accountBtn';

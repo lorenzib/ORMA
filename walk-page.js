@@ -17,6 +17,15 @@
   // maths; this file owns geolocation, the map trace, the draft snapshot
   // and the hand-off into the journal.
 
+  // In the app the screen stays on by itself (app-device.js). What still stops
+  // a recording there is leaving ORMA, so the note under the buttons says that.
+  (function(){
+    var note = document.getElementById('wrNote');
+    if(!note || !document.documentElement.classList.contains('orma-app')) return;
+    note.removeAttribute('data-i18n');
+    note.textContent = tx('The screen stays on while you record. Keep ORMA open: if you lock the phone or switch apps, your walk isn’t followed until you come back.');
+  })();
+
   var recorder = window.DoloPawsWalkRecorder.createRecorder();
   var uid = null;
   // No account yet: the walk is recorded and kept on this phone, and an
@@ -124,6 +133,7 @@
       map.addLayer({ id: 'base-hillshade', type: 'hillshade', source: 'terrain-dem',
         paint: { 'hillshade-exaggeration': 0.25, 'hillshade-shadow-color': '#5A5548', 'hillshade-method': 'igor' } },
         style.networkLayerId(map));
+      addPlannedRoute(style);
       map.addSource('walk', { type: 'geojson', data: routeGeo() });
       map.addLayer({ id: 'walk-line', type: 'line', source: 'walk',
         paint: { 'line-color': '#C4652F', 'line-width': 4 },
@@ -139,6 +149,69 @@
       installMapControls();
       updatePositionSource();
     });
+  }
+
+  // "Walk it" on a saved draft opens the recorder with ?route=<id>: the
+  // drawn line sits under the recording so the walker can follow it. A
+  // guest's drafts live on the device they were drawn on; an account's
+  // follow it, so a route drawn on the laptop may arrive a moment after the
+  // page opens, once the account has answered. A phone that cannot find the
+  // route says why instead of showing an empty map without a word.
+  function plannedRoute(){
+    var id = new URLSearchParams(window.location.search).get('route');
+    if(!id) return null;
+    var drafts = window.DoloPawsRouteDrafts;
+    return { draft: drafts && drafts.find ? drafts.find(id) : null };
+  }
+  // Said as soon as the page opens, map or no map. `account` is what the
+  // account said about drafts: nothing yet, or the last sync result.
+  (function notePlannedRoute(){
+    var note = document.getElementById('wrNote');
+    if(!plannedRoute() || !note) return;
+    var account = null;
+    var say = function(){
+      var planned = plannedRoute();
+      note.removeAttribute('data-i18n');
+      if(planned.draft){
+        note.textContent = tx('Your drawn route is on the map.') + ' ' + (window.t ? window.t('page.walk.keepTheScreenOnWhile') : 'Keep the screen on while recording, background tracking needs the page open.');
+      }else if(!account){
+        note.textContent = tx('Looking for your drawn route…');
+      }else if(account.guest){
+        note.textContent = tx('This route is not saved on this phone. Log in on both devices and your drafts follow you, or download its GPX from Saved → Drafts on the device where you drew it.');
+      }else if(account.ok){
+        note.textContent = tx('This route is not in your account. It may have been deleted, or drawn on another device while logged out.');
+      }else{
+        note.textContent = tx('Your account could not be reached, so this route could not be loaded. Check your connection and reload.');
+      }
+    };
+    say();
+    window.addEventListener('dolopaws-i18n-ready', say, { once: true });
+    window.addEventListener('orma-drafts-synced', function(event){
+      account = event.detail || { ok: false, guest: true };
+      say();
+      // The map may already be up: draw the route that has just arrived.
+      if(map && map.getSource && map.getSource('walk')) addPlannedRoute(window.ORMAMapStyle);
+    });
+    // No word from the account at all (offline, or it never loaded).
+    setTimeout(function(){ if(!account){ account = { ok: false, guest: !(window.DoloPawsAuth && window.DoloPawsAuth.currentUser) }; say(); } }, 8000);
+  })();
+  function addPlannedRoute(style){
+    var planned = plannedRoute();
+    var draft = planned && planned.draft;
+    if(!draft || !style || map.getSource('walk-planned')) return;
+    var line = draft.path.map(function(p){ return [p[1], p[0]]; });
+    map.addSource('walk-planned', { type: 'geojson', data: { type: 'Feature', geometry: { type: 'LineString', coordinates: line } } });
+    map.addLayer({ id: 'walk-planned-line', type: 'line', source: 'walk-planned',
+      paint: { 'line-color': '#5B4A8A', 'line-width': 3, 'line-opacity': .75 },
+      layout: { 'line-cap': 'round', 'line-join': 'round' } },
+      // Always under the recorded line, also when it arrives after it.
+      map.getLayer('walk-line') ? 'walk-line' : style.walkLineBeforeId(map));
+    // Before the first GPS fix the map shows the whole drawn route.
+    if(!latestFix){
+      var west = Infinity, south = Infinity, east = -Infinity, north = -Infinity;
+      line.forEach(function(c){ west = Math.min(west, c[0]); east = Math.max(east, c[0]); south = Math.min(south, c[1]); north = Math.max(north, c[1]); });
+      try { map.fitBounds([[west, south], [east, north]], { padding: 48, duration: 0, maxZoom: 16 }); } catch(e){}
+    }
   }
 
   function routeGeo(){
@@ -662,6 +735,16 @@
   // Re-acquire the wake lock when the tab comes back.
   document.addEventListener('visibilitychange', function(){
     if(document.visibilityState === 'visible' && recorder.status === 'recording') requestWakeLock();
+  });
+  // "← Trails" used to leave a live recording without a word.
+  var backLink = document.getElementById('wrBack');
+  if(backLink) backLink.addEventListener('click', function(event){
+    if(recorder.status !== 'recording' && recorder.status !== 'paused') return;
+    if(window.confirm(tx('Leave this recording? It stops counting while you are away. It is kept on this phone and you can continue it when you come back.'))){
+      saveDraft();
+      return;
+    }
+    event.preventDefault();
   });
   window.addEventListener('beforeunload', function(){
     if(recorder.status === 'recording' || recorder.status === 'paused') saveDraft();

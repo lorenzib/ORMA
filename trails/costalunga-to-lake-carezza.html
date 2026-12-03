@@ -59,8 +59,8 @@
   }, { once:true });
 </script>
 <noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="styles.css?v=20261201-13">
-<link rel="stylesheet" href="trail-mobile.css?v=20261127-1">
+<link rel="stylesheet" href="styles.css?v=20261202-95">
+<link rel="stylesheet" href="trail-mobile.css?v=20261201-1">
 <link rel="stylesheet" href="pre-hike-readiness.css?v=20260815-4">
 <style>
 /* ---- Companion reference tokens, trail detail (design-handoff fidelity) ---- */
@@ -1034,6 +1034,12 @@ body{background:#EFECE2;}
 .td2-nearby-walks[hidden]{display:none!important;}
 .td2-nearby-walks h2{margin:0 0 6px;}
 .td2-nearby-walks-list{list-style:none;margin:0;padding:0;}
+.td2-nearby-walks-filter{display:flex;gap:8px;margin:4px 0 8px;}
+.td2-nearby-walks-filter[hidden]{display:none;}
+.td2-nearby-walks-filter button{font:700 12.5px 'Inter',sans-serif;color:#2E4034;background:#fff;border:1px solid #D8D2C4;border-radius:999px;padding:7px 14px;min-height:36px;cursor:pointer;}
+.td2-nearby-walks-filter button[aria-pressed="true"]{background:#2E4034;border-color:#2E4034;color:#fff;}
+.td2-nearby-walks-note{margin:0 0 4px;font-size:12.5px;color:#6B7A6E;}
+.td2-nearby-walks-note[hidden]{display:none;}
 .td2-nearby-walks-all{display:inline-block;margin:8px 0 6px;font-size:13px;font-weight:600;}
 .td2-nearby-walks-all[hidden]{display:none;}
 .td2-nearby-walk{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid #ECE8DF;}
@@ -1245,6 +1251,107 @@ body.trail-photo-viewer-open{overflow:hidden;}
   .trail-photo-viewer__stage img{max-height:calc(100dvh - 190px);border-radius:9px;}
   .trail-photo-viewer__meta{font-size:12px;}
 }
+
+/* ============================================================
+   Simpler trail page (21 Nov review): the Save heart beside the
+   name, the verdict in words, four facts, two actions plus More,
+   the photo credit as a caption, one Layers icon. Phones get the
+   light page with the photo on top; wider screens keep the dark
+   photo header.
+   ============================================================ */
+.td2-title-row{grid-area:title;display:flex;align-items:center;justify-content:flex-start;gap:16px;min-width:0;}
+.td2-hero .td2-title-row #trailName{grid-area:auto;min-width:0;}
+.td2-save-icon{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;padding:0;border:1.5px solid rgba(255,255,255,.4);border-radius:12px;background:transparent;color:#fff;cursor:pointer;}
+.td2-save-icon:hover{background:rgba(255,255,255,.12);}
+.td2-save-icon.saved{color:#F5A48F;border-color:rgba(245,164,143,.7);}
+.td2-save-icon:focus-visible{outline:3px solid #9FC7D6;outline-offset:2px;}
+.td2-verdict-pill{display:inline-flex;align-items:center;height:30px;padding:0 12px;border-radius:999px;background:#E1ECDF;color:#2C5C34;font:700 14px 'Inter',sans-serif;}
+.td2-verdict-pill[data-tone="caution"]{background:#F6ECD6;color:#7A4E14;}
+.td2-verdict-pill[data-tone="stop"]{background:#F7DED8;color:#8A2E1C;}
+.td2-verdict-pill[data-tone="unknown"]{background:#E6E8E2;color:#33403A;}
+.td2-hero .td2-actrow{display:flex;flex-wrap:nowrap;align-items:stretch;gap:8px;width:100%;max-width:520px;}
+.td2-hero .td2-actrow>.td2-btn-p,.td2-hero .td2-actrow>.td2-btn-s{flex:1 1 0;min-width:0;width:auto;height:44px;min-height:44px;box-sizing:border-box;padding:0 14px;border-radius:12px;font:600 15px 'Inter',sans-serif;gap:8px;white-space:nowrap;text-decoration:none;}
+.td2-hero .td2-actrow>.td2-btn-p[hidden]{display:none;}
+.td2-hero .td2-actrow svg,.td2-hero .td2-more-menu svg,.td2-save-icon svg{flex:none;}
+/* Out of season, "Save for June" leads and Record sits in More. */
+html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{display:none;}
+.td2-hero .td2-actrow>.td2-btn-p{display:inline-flex;align-items:center;justify-content:center;border:0;background:#F5F2E8;color:#2E4034;}
+.td2-hero .td2-actrow>.td2-btn-p:hover{background:#fff;}
+.td2-hero .td2-actrow>#heroStartHike.recording{background:#9C3A25;color:#fff;}
+.td2-hero .td2-actrow>.td2-btn-s{display:inline-flex;align-items:center;justify-content:center;border:1.5px solid rgba(255,255,255,.6);background:transparent;color:#fff;}
+.td2-hero .td2-actrow>.td2-btn-s:hover{background:rgba(255,255,255,.12);}
+.td2-hero .td2-more{flex:none;}
+.td2-hero .td2-more>.td2-more-btn{width:44px;height:44px;display:flex;align-items:center;justify-content:center;box-sizing:border-box;padding:0;border:1.5px solid rgba(255,255,255,.4);border-radius:12px;color:#fff;}
+.td2-hero .td2-more[open]>.td2-more-btn{background:rgba(255,255,255,.16);}
+.td2-hero .td2-more>.td2-more-btn:focus-visible{outline:3px solid #9FC7D6;outline-offset:2px;}
+.td2-hero .td2-more-menu{left:auto;right:0;min-width:250px;padding:6px;gap:0;}
+.td2-hero .td2-more-menu .td2-more-item{display:flex;align-items:center;justify-content:flex-start;gap:12px;width:100%;min-height:44px;box-sizing:border-box;padding:10px 12px;border:0;border-radius:8px;background:none;color:#24302A;font:500 15px 'Inter',sans-serif;text-decoration:none;text-align:left;cursor:pointer;}
+.td2-hero .td2-more-menu .td2-more-item:hover{background:#EFEADD;color:#24302A;}
+.td2-hero .td2-more-menu .td2-more-item[hidden]{display:none;}
+.td2-hero .td2-more-menu .offline-package{display:block;width:100%;margin:4px 0 0;padding:4px 0 0;border-top:1px solid #ECE8DC;}
+.td2-hero .td2-more-menu .offline-package[hidden]{display:none;}
+.td2-hero .td2-more-menu .offline-package-row{display:flex;flex-direction:column;align-items:stretch;gap:0;}
+.td2-hero .td2-more-menu .offline-package-status{display:block;margin:0;padding:2px 12px 6px;color:#5D6A61;font-size:12px;text-align:left;}
+.td2-hero-credit{position:absolute;right:16px;bottom:8px;z-index:1;margin:0;max-width:min(620px,calc(100% - 32px));color:rgba(255,255,255,.82);font-size:11px;line-height:1.4;text-align:right;}
+.td2-hero-credit[hidden]{display:none;}
+.td2-hero-credit-text{display:inline;width:auto;max-width:none;margin:0;padding:0;border-radius:0;background:none;}
+.map-btn.map-btn--icon{width:44px;height:44px;display:flex;align-items:center;justify-content:center;padding:0;border-radius:12px;}
+
+@media(max-width:700px){
+  .td2-hero{background:#F4F1E8;color:#24302A;}
+  .td2-hero-photo{position:relative;inset:auto;z-index:auto;display:block;width:100%;height:196px;}
+  .td2-hero-veil{display:none!important;}
+  .td2-hero-credit{position:static;max-width:none;padding:6px 16px 0;color:#5D6A61;font-size:12px;text-align:left;}
+  .td2-hero-credit a{text-decoration-color:rgba(93,106,97,.5);}
+  .td2-hero-in{padding:12px 16px 20px;}
+  .td2-title-row{align-items:flex-start;justify-content:space-between;gap:12px;}
+  .td2-hero-copy{margin-top:10px;}
+  .td2-back{color:#3E7A91;}
+  .td2-hero #trailName{color:#24302A;font-size:26px;line-height:1.15;letter-spacing:-.01em;}
+  .td2-hero .trail-name-gloss{color:#5D6A61;}
+  .td2-hero .verified-seal{background:#E1ECDF;color:#2C5C34;}
+  .td2-hero-rating .cnt,.td2-hero-rating.is-empty{color:#5D6A61;}
+  .td2-save-icon{border-color:#DDD8C9;background:#FFFDF7;color:#24302A;}
+  .td2-save-icon:hover{background:#F4F1E8;}
+  .td2-save-icon.saved{color:#C0492F;border-color:#E8B9AC;}
+  .td2-hero #heroVerdict{color:#24302A;font-size:14px;}
+  .td2-verdict-text{font-weight:400;}
+  .td2-verdict-why{color:#3E7A91;font-weight:600;text-decoration:none;}
+  .td2-route-switch button{border-color:#C9C4B4;color:#24302A;}
+  .td2-route-switch button.is-on{background:#2E4034;color:#fff;border-color:#2E4034;}
+  .td2-route-switch-note{color:#5D6A61;}
+  .td2-hero .td2-stat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;white-space:normal;padding:10px 0;border:1px solid #DDD8C9;border-radius:12px;background:#FFFDF7;}
+  .td2-hero .td2-stat .f{display:flex;flex-direction:column;align-items:center;gap:2px;padding:0 4px;color:#24302A;text-align:center;}
+  .td2-hero .td2-stat .f+.f{border-left:1px solid #DDD8C9;}
+  .td2-hero .td2-stat .f:nth-of-type(2){border-left:0;}
+  .td2-hero .td2-stat .f b{font-size:16px;font-weight:700;color:#24302A;}
+  .td2-hero .td2-stat .f span{font-size:12px;color:#5D6A61;}
+  .td2-hero .td2-actrow{display:flex;max-width:none;}
+  .td2-hero .td2-actrow>#heroStartHike,.td2-hero .td2-actrow>#tdSaveForSeason{order:1;grid-column:auto;}
+  .td2-hero .td2-actrow>#getDirectionsBtn{order:2;}
+  .td2-hero .td2-actrow>#tdMoreActions{order:3;}
+  .td2-hero .td2-actrow>.td2-btn-p{background:#2E4034;color:#fff;font-size:15px;}
+  .td2-hero .td2-actrow>.td2-btn-p:hover{background:#24332A;}
+  .td2-hero .td2-actrow>.td2-btn-s{border-color:#2E4034;color:#2E4034;font-size:15px;}
+  .td2-hero .td2-actrow>.td2-btn-s:hover{background:#E8EEE6;}
+  /* "Save for September" / "Salva per settembre" may need two lines. */
+  .td2-hero .td2-actrow>#tdSaveForSeason{flex:1.4 1 0;padding:0 10px;font-size:14px;line-height:1.15;white-space:normal;text-align:center;}
+  html.td-out-of-season .td2-hero .td2-actrow>#getDirectionsBtn{padding:0 10px;}
+  html.td-out-of-season .td2-hero .td2-actrow>#getDirectionsBtn svg{display:none;}
+  .td2-hero .td2-more{position:static;}
+  .td2-hero .td2-more>.td2-more-btn{border-color:#DDD8C9;background:#FFFDF7;color:#24302A;}
+  .td2-hero .td2-more[open]>.td2-more-btn{border-color:#2E4034;background:#E8EEE6;}
+  /* More opens as a bottom sheet over a dimmed page; a tap on the dim
+     lands on the summary and closes it. */
+  .td2-hero:has(.td2-more[open]){z-index:95;}
+  .td2-hero .td2-more[open]>.td2-more-btn::after{content:"";position:fixed;inset:0;z-index:90;background:rgba(20,28,23,.45);}
+  .td2-hero .td2-more-menu{position:fixed;top:auto;left:0;right:0;bottom:0;z-index:91;min-width:0;max-height:80vh;overflow-y:auto;padding:10px 16px calc(20px + env(safe-area-inset-bottom));border:0;border-radius:18px 18px 0 0;background:#FFFDF7;box-shadow:0 -8px 30px rgba(20,28,23,.2);}
+  .td2-hero .td2-more-menu::before{content:"";align-self:center;flex:none;width:40px;height:4px;margin-bottom:8px;border-radius:2px;background:#DDD8C9;}
+  .td2-hero .td2-more-menu .td2-more-item{min-height:52px;padding:0 4px;border-radius:0;border-bottom:1px solid #ECE8DC;font-size:16px;}
+  .td2-hero .td2-more-menu .td2-more-item:hover{background:transparent;}
+  .td2-hero .td2-more-menu .offline-package{border-top:0;margin:0;padding:0;}
+  .td2-hero .td2-more-menu .offline-package-status{padding:8px 4px 0;}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -1311,6 +1418,7 @@ body.trail-photo-viewer-open{overflow:hidden;}
   <div class="td2-hero">
     <img id="tdHeroPhoto" class="td2-hero-photo" alt="" hidden>
     <div id="tdHeroVeil" class="td2-hero-veil" hidden></div>
+    <p id="tdHeroCredit" class="td2-hero-credit" hidden><span id="tdHeroCreditText" class="td2-hero-credit-text"></span></p>
     <div class="td2-hero-in">
       <a class="td2-back" id="tdBreadcrumb" href="browse-trails.html" data-i18n="page.trail.trails">← Trails</a>
       <div class="td2-hero-copy">
@@ -1319,7 +1427,10 @@ body.trail-photo-viewer-open{overflow:hidden;}
           <span class="td-risk" id="tdRiskLine" hidden><span class="dot" id="tdRiskDot"></span><span id="tdRiskLabel"></span></span>
           <div id="heroRating" class="td2-hero-rating" hidden></div>
         </div>
-        <h1 id="trailName" aria-busy="true"><span class="skeleton" style="width:min(260px,60vw);height:36px;display:inline-block;" aria-label="Loading trail" data-i18n-aria-label="page.trail.loadingTrail"></span></h1>
+        <div class="td2-title-row">
+          <h1 id="trailName" aria-busy="true"><span class="skeleton" style="width:min(260px,60vw);height:36px;display:inline-block;" aria-label="Loading trail" data-i18n-aria-label="page.trail.loadingTrail"></span></h1>
+          <button id="detailSaveBtn" class="td2-save-icon" type="button" aria-label="Save" aria-pressed="false" title="Save" data-i18n-aria-label="card.save" data-i18n-title="card.save"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></button>
+        </div>
         <p id="heroVerdict" class="td2-hero-sub" hidden></p>
         <p id="trailNameGloss" class="trail-name-gloss" hidden></p>
 
@@ -1373,27 +1484,29 @@ body.trail-photo-viewer-open{overflow:hidden;}
              continue to own behavior. -->
         <div class="td-actions td2-hero-actions">
           <div class="td2-actrow">
-            <button id="heroStartHike" class="td2-btn-p" type="button" hidden><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> Record this walk</button>
-            <button id="detailSaveBtn" class="td2-btn-g" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.4S4.2 14.5 4.2 9.2A4.3 4.3 0 0 1 12 6.6a4.3 4.3 0 0 1 7.8 2.6c0 5.3-7.8 11.2-7.8 11.2z"/></svg> Save</button>
-            <a id="getDirectionsBtn" class="td2-textlink" href="#"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg><span data-i18n="page.trail.directionsLink">Directions</span></a>
-            <section id="offlinePackagePanel" class="offline-package" aria-labelledby="offlinePackageTitle" hidden>
-              <div class="offline-package-row">
-                <strong id="offlinePackageTitle" data-i18n="offlinePanel.title">Offline map</strong>
-                <a id="offlineOpenBtn" class="offline-package-open td2-btn-g" data-i18n="offlinePanel.action.open" href="offline/trail.html" hidden>Open offline map</a>
-                <button id="offlineRemoveBtn" class="td2-btn-g" data-i18n="offlinePanel.action.remove" type="button" hidden>Remove offline map</button>
-                <button id="offlineDownloadBtn" class="td2-btn-g" data-i18n="offlinePanel.action.download" type="button">Download offline map</button>
-              </div>
-              <p id="offlinePackageStatus" class="offline-package-status" data-i18n="offlinePanel.checking" role="status" aria-live="polite">Checking this device…</p>
-            </section>
-            <!-- Fewer buttons: Save, Directions and the offline map stay in
-                 view; the rarer actions sit behind More. -->
+            <!-- Two actions in view (21 Nov review): Record, or "Save for June"
+                 when the walk is out of season, and Directions. The rest sit
+                 behind More, a bottom sheet on phones. -->
+            <button id="heroStartHike" class="td2-btn-p" type="button" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5" fill="#E0644A" stroke="none"/></svg> Record</button>
+            <button id="tdSaveForSeason" class="td2-btn-p" type="button" hidden></button>
+            <a id="getDirectionsBtn" class="td2-btn-s" href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg><span data-i18n="page.trail.directionsLink">Directions</span></a>
             <details id="tdMoreActions" class="td2-more">
-              <summary class="td2-textlink"><span data-i18n="page.trail.moreActions">More</span> <span aria-hidden="true">▾</span></summary>
+              <summary class="td2-more-btn" aria-label="More actions" title="More actions" data-i18n-aria-label="page.trail.moreActionsLabel" data-i18n-title="page.trail.moreActionsLabel"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg></summary>
               <div class="td2-more-menu">
-                <a id="adjustWalkBtn" class="td2-btn-g" href="route-planner.html" data-i18n-title="page.trail.adjustWalkTitle" title="Edit the route of this walk"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><span data-i18n="page.trail.adjustWalk">Edit route</span></a>
-                <button id="detailShareBtn" class="td2-textlink" type="button" aria-haspopup="true" aria-expanded="false"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11H6a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2h-2"></path><path d="M12 3v12"></path><path d="M8 7l4-4 4 4"></path></svg><span data-i18n="page.trail.shareLink">Share</span></button>
-                <button id="exportGpxBtn" class="td2-textlink" type="button" data-i18n="page.trail.exportGpx">Export GPX</button>
-                <a id="logWalkBtn" class="td2-textlink" href="journal.html" data-i18n="page.trail.logWalk">Add a past walk</a>
+                <button id="tdMoreRecord" class="td2-more-item" type="button" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5" fill="#E0644A" stroke="none"/></svg><span data-i18n="page.trail.recordThisWalk">Record this walk</span></button>
+                <button id="detailShareBtn" class="td2-more-item" type="button" aria-haspopup="true" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 13v6h14v-6"/></svg><span data-i18n="page.trail.shareLink">Share</span></button>
+                <button id="exportGpxBtn" class="td2-more-item" type="button"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/></svg><span data-i18n="page.trail.downloadGpx">Download GPX</span></button>
+                <a id="logWalkBtn" class="td2-more-item" href="journal.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span data-i18n="page.trail.logWalk">Add a past walk</span></a>
+                <a id="adjustWalkBtn" class="td2-more-item" href="route-planner.html" data-i18n-title="page.trail.adjustWalkTitle" title="Edit the route of this walk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg><span data-i18n="page.trail.adjustWalk">Edit route</span></a>
+                <section id="offlinePackagePanel" class="offline-package" aria-labelledby="offlinePackageTitle" hidden>
+                  <div class="offline-package-row">
+                    <strong id="offlinePackageTitle" data-i18n="offlinePanel.title">Offline map</strong>
+                    <a id="offlineOpenBtn" class="offline-package-open td2-btn-g td2-more-item" data-i18n="offlinePanel.action.open" href="offline/trail.html" hidden>Open offline map</a>
+                    <button id="offlineRemoveBtn" class="td2-btn-g td2-more-item" data-i18n="offlinePanel.action.remove" type="button" hidden>Remove offline map</button>
+                    <button id="offlineDownloadBtn" class="td2-btn-g td2-more-item" data-i18n="offlinePanel.action.download" type="button">Download offline map</button>
+                  </div>
+                  <p id="offlinePackageStatus" class="offline-package-status" data-i18n="offlinePanel.checking" role="status" aria-live="polite">Checking this device…</p>
+                </section>
               </div>
             </details>
             <div class="td-share-pop" id="tdSharePop" hidden>
@@ -1405,10 +1518,6 @@ body.trail-photo-viewer-open{overflow:hidden;}
           <span id="getDirectionsStatus" class="trail-directions-status" role="status" aria-live="polite"></span>
         </div>
       </div>
-      <details id="tdHeroCredit" class="td2-hero-credit" hidden>
-        <summary aria-label="Show photo credit" title="Photo credit" data-i18n-title="page.trail.photoCredit" data-i18n-aria-label="page.trail.showPhotoCredit">C</summary>
-        <span id="tdHeroCreditText" class="td2-hero-credit-text"></span>
-      </details>
     </div>
   </div>
 
@@ -1453,7 +1562,7 @@ body.trail-photo-viewer-open{overflow:hidden;}
         <div id="trailDetailMap"></div>
         <button id="mobileMapLoadBtn" type="button" class="mobile-map-load" data-i18n="page.trail.loadInteractiveMap">Load interactive map</button>
         <p id="routeDataNotice" class="route-data-notice" hidden></p>
-        <button id="detailLayersBtn" type="button" class="map-btn" aria-expanded="false" data-i18n="map.layers">Layers</button>
+        <button id="detailLayersBtn" type="button" class="map-btn map-btn--icon" aria-expanded="false" aria-label="Map layers" title="Map layers" data-i18n-aria-label="map.layers" data-i18n-title="map.layers"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></button>
         <button id="nearbyMapBtn" type="button" class="map-nearby-btn" aria-pressed="false" hidden>Walks nearby</button>
         <div id="detailLayersPanel" class="map-panel">
           <button id="routesToggle" type="button" class="map-chip on" aria-pressed="true" data-i18n="chips.routes">Trail routes</button>
@@ -1504,6 +1613,11 @@ body.trail-photo-viewer-open{overflow:hidden;}
 
     <section class="td2-card td2-nearby-walks" id="nearbyWalks" aria-labelledby="nearbyWalksTitle" hidden>
       <h2 class="td2-kick" id="nearbyWalksTitle" data-i18n="page.trail.walksNearby">Walks nearby</h2>
+      <div class="td2-nearby-walks-filter" id="nearbyWalksFilter" role="group" aria-labelledby="nearbyWalksTitle" hidden>
+        <button type="button" data-nearby-view="all" aria-pressed="true" data-i18n="page.trail.nearbyAll">All nearby</button>
+        <button type="button" data-nearby-view="similar" aria-pressed="false" data-i18n="page.trail.nearbySimilar">Similar</button>
+      </div>
+      <p class="td2-nearby-walks-note" id="nearbyWalksNote" data-i18n="page.trail.nearbySimilarNote" hidden>Same valley, similar length and climb.</p>
       <ul class="td2-nearby-walks-list" id="nearbyWalksList"></ul>
       <a class="td2-nearby-walks-all" id="nearbyWalksAll" href="browse-trails.html" hidden></a>
     </section>
@@ -1676,7 +1790,7 @@ body.trail-photo-viewer-open{overflow:hidden;}
 
 <script src="device-handoff.js?v=20260904-1"></script>
 <script src="mobile-nav.js?v=20261202-70"></script>
-<script src="i18n.js?v=20261202-70"></script>
+<script src="i18n.js?v=20261202-100"></script>
 <script>
   // Account services are useful after the page is interactive, but loading
   // the Firebase app/auth/Firestore graph during navigation keeps mobile
@@ -1762,6 +1876,6 @@ body.trail-photo-viewer-open{overflow:hidden;}
     if(window.performance && performance.mark) performance.mark('orma-trail-critical-render');
   })();
 </script>
-<script src="trail-app.bundle.js?v=20261201-53" defer></script>
+<script src="trail-app.bundle.js?v=20261202-97" defer></script>
 </body>
 </html>

@@ -184,6 +184,15 @@ function thereAndBack(line) {
   return line.concat(line.slice(0, -1).reverse());
 }
 
+// A forest road closed to traffic is often tagged access=no with foot=yes:
+// walkers may use it. The foot tag, when it allows walking, wins over access.
+const FOOT_ALLOWED = new Set(['yes', 'designated', 'permissive']);
+function walkersAllowed(tags) {
+  if (tags.foot === 'no') return false;
+  if (FOOT_ALLOWED.has(tags.foot)) return true;
+  return tags.access !== 'no' && tags.access !== 'private';
+}
+
 /** The walkable OSM network in a set of OSM API map answers. */
 function buildGraph(answers) {
   const nodes = new Map();
@@ -193,7 +202,7 @@ function buildGraph(answers) {
       if (element.type === 'node') nodes.set(element.id, [element.lat, element.lon]);
       else if (element.type === 'way' && element.tags && element.tags.highway
         && !NOT_WALKABLE.test(element.tags.highway)
-        && element.tags.foot !== 'no' && element.tags.access !== 'no' && element.tags.access !== 'private') {
+        && walkersAllowed(element.tags)) {
         ways.set(element.id, element);
       }
     }
@@ -241,6 +250,58 @@ function nearestNode(graph, point, within) {
     if (d < bestMeters) { bestMeters = d; best = id; }
   }
   return best;
+}
+
+/**
+ * A point on the nearest way, when no node is near enough.
+ *
+ * OSM puts nodes only where a way bends, so a straight path can run 10 m from
+ * the guide with its nodes 60 m away: six Bruneck and Pontedilegno walks were
+ * refused that way on 3 Dec 2026. Only when no node is within `within` is the
+ * nearest way segment split at the point closest to the guide, with a new node
+ * there whose two halves keep the way, surface and cost share of the whole.
+ * Walks that snap to a node are drawn exactly as before.
+ */
+function snapToWay(graph, point, within) {
+  const kx = Math.cos(rad(point[0])) * R * Math.PI / 180;
+  const ky = R * Math.PI / 180;
+  let best = null;
+  for (const [from, edges] of graph.adjacency) {
+    const a = graph.nodes.get(from);
+    for (const edge of edges) {
+      if (typeof from === typeof edge.to && from > edge.to) continue;   // each segment once
+      const b = graph.nodes.get(edge.to);
+      const ax = (a[1] - point[1]) * kx, ay = (a[0] - point[0]) * ky;
+      const dx = (b[1] - a[1]) * kx, dy = (b[0] - a[0]) * ky;
+      const t = Math.max(0, Math.min(1, -(ax * dx + ay * dy) / ((dx * dx + dy * dy) || 1)));
+      const d = Math.hypot(ax + t * dx, ay + t * dy);
+      if (t > 0 && t < 1 && d < (best ? best.d : within)) best = { d, from, edge, t };
+    }
+  }
+  if (!best) return null;
+  const { from, edge, t } = best;
+  const a = graph.nodes.get(from), b = graph.nodes.get(edge.to);
+  graph.splits = (graph.splits || 0) + 1;
+  const id = `split-${graph.splits}`;
+  graph.nodes.set(id, [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])]);
+  const half = share => ({
+    way: edge.way, surface: edge.surface, length: edge.length * share,
+    ...(edge.cost === undefined ? {} : { cost: edge.cost * share }),
+  });
+  const unlink = (x, y) => {
+    const list = graph.adjacency.get(x) || [];
+    const i = list.findIndex(e => e.to === y && e.way === edge.way);
+    if (i >= 0) list.splice(i, 1);
+  };
+  const link = (x, y, e) => {
+    if (!graph.adjacency.has(x)) graph.adjacency.set(x, []);
+    graph.adjacency.get(x).push({ to: y, ...e });
+  };
+  unlink(from, edge.to); unlink(edge.to, from);
+  const first = half(t), second = half(1 - t);
+  link(from, id, first); link(id, from, first);
+  link(id, edge.to, second); link(edge.to, id, second);
+  return id;
 }
 
 /** Cheapest path between two nodes: node ids and the edges taken. */
@@ -314,7 +375,7 @@ function matchGuide(graph, guide) {
   let along = 0;
   for (let i = 0; i < samples.length; i += 1) {
     if (i) along += meters(samples[i - 1], samples[i]);
-    const node = nearestNode(graph, samples[i], SNAP_M);
+    const node = nearestNode(graph, samples[i], SNAP_M) ?? snapToWay(graph, samples[i], SNAP_M);
     if (node === null) return { refused: `no OSM path within ${SNAP_M} m of the guide at km ${(along / 1000).toFixed(2)}` };
     if (waypoints[waypoints.length - 1]?.node !== node) waypoints.push({ node, sample: samples[i] });
   }
@@ -538,5 +599,5 @@ if (require.main === module) {
 
 module.exports = {
   ROUTES_FILE, SAMPLE_M, SNAP_M, COVER_M, MIN_COVER, MAX_LENGTH_OFF,
-  meters, densify, coverage, parseGuide, parseGpx, thereAndBack, buildGraph, matchGuide, judge, tilesFor, parseArgs, main,
+  meters, densify, coverage, parseGuide, parseGpx, thereAndBack, buildGraph, snapToWay, matchGuide, judge, tilesFor, parseArgs, main,
 };

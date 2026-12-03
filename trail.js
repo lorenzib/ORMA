@@ -728,6 +728,34 @@ function nearbyTrailCandidates(currentTrail, allTrails, radiusKm = 25, limit = 5
     .slice(0, limit);
 }
 
+// Audit 10: "Similar" narrows the nearby list to walks in the same valley
+// that ask about as much of the dog: a length within half again of this one,
+// and a climb close to it (150 m, or 40% of the bigger climb, whichever is
+// more).
+function similarEffort(a, b){
+  const da = Number(a && a.distance), db = Number(b && b.distance);
+  if(!(da > 0) || !(db > 0)) return false;
+  if(Math.max(da, db) / Math.min(da, db) > 1.5) return false;
+  const ea = Number(a.elevation) || 0, eb = Number(b.elevation) || 0;
+  return Math.abs(ea - eb) <= Math.max(150, 0.4 * Math.max(ea, eb));
+}
+
+function isSimilarWalk(currentTrail, other){
+  const place = currentTrail && (currentTrail.valley || currentTrail.area);
+  if(!place || !other || (other.valley || other.area) !== place) return false;
+  return similarEffort(currentTrail, other);
+}
+
+// The nearby list and its Similar filter, and every walk either shows, so the
+// map pins each walk a reader can ask to see on it.
+function nearbyWalkSets(currentTrail, allTrails){
+  const pool = nearbyTrailCandidates(currentTrail, allTrails, 25, Infinity);
+  const all = pool.slice(0, 5);
+  const similar = pool.filter(item => isSimilarWalk(currentTrail, item.trail)).slice(0, 5);
+  const pinned = all.concat(similar.filter(item => !all.includes(item)));
+  return { all, similar, pinned };
+}
+
 // How a neighbour suits the dog: the signed-in dog once its profile is in
 // (paintMatch sets the subject), else the medium-dog guest profile the page
 // already scores against. The engine's category, not a rebuilt one.
@@ -775,8 +803,24 @@ function renderNearbyWalkList(currentTrail){
   const wrap = document.getElementById('nearbyWalks');
   const list = document.getElementById('nearbyWalksList');
   if(!wrap || !list || !currentTrail) return;
-  const items = nearbyTrailCandidates(currentTrail, typeof trails !== 'undefined' ? trails : []);
-  if(!items.length){ wrap.hidden = true; return; }
+  const sets = nearbyWalkSets(currentTrail, typeof trails !== 'undefined' ? trails : []);
+  if(!sets.all.length){ wrap.hidden = true; return; }
+  // The Similar filter is offered only when it would change the list.
+  const sameList = sets.similar.length === sets.all.length
+    && sets.similar.every((item, i) => item === sets.all[i]);
+  const offerSimilar = sets.similar.length > 0 && !sameList;
+  if(!offerSimilar) window._dolopawsNearbyView = 'all';
+  const view = window._dolopawsNearbyView === 'similar' ? 'similar' : 'all';
+  const filter = document.getElementById('nearbyWalksFilter');
+  if(filter){
+    filter.hidden = !offerSimilar;
+    filter.querySelectorAll('[data-nearby-view]').forEach(button => {
+      button.setAttribute('aria-pressed', String(button.getAttribute('data-nearby-view') === view));
+    });
+  }
+  const note = document.getElementById('nearbyWalksNote');
+  if(note) note.hidden = view !== 'similar';
+  const items = view === 'similar' ? sets.similar : sets.all;
   list.innerHTML = items.map(item => {
     const trail = item.trail;
     const match = nearbyWalkMatch(trail);
@@ -1758,15 +1802,8 @@ function renderTrail(t){
         ? window.DoloPawsPhotoProvenance.heroCredit(t)
         : null;
       if(creditEl && creditText && credit){
-        creditEl.open=false;
+        // A caption under the photo (21 Nov review), not a round "C" to open.
         creditText.replaceChildren();
-        const creditSummary=creditEl.querySelector('summary');
-        if(creditSummary){
-          const label=credit.isIllustration?tx('About this illustration'):tx('Show photo credit');
-          creditSummary.textContent=credit.isIllustration?'i':'C';
-          creditSummary.setAttribute('aria-label',label);
-          creditSummary.title=credit.isIllustration?label:tx('Photo credit');
-        }
         // Creative Commons requires the creator and the licence, not just a link to
         // the source. The static generator already renders both; a trail served
         // only by this dynamic page must not be credited more thinly.
@@ -1888,29 +1925,30 @@ function renderTrail(t){
     // source gives.
     const back = !!(shown !== t && shown.returnLeg);
     const leg = !!(shown !== t && shown.oneWayOf);
+    // The time in a quarter of the row: "3.5–4.5 h" when the times fall on
+    // whole or half hours, "45 min" under an hour, else the full wording.
+    function compactHours(value){
+      const bounds = routeReturn.parseHoursRange(value);
+      if(!bounds) return routeReturn.formatDuration(value);
+      const minutes = bounds.map(h => Math.round(h * 60));
+      if(minutes.every(m => m < 60)) return Array.from(new Set(minutes)).join('–') + ' min';
+      if(minutes.every(m => m % 30 === 0)) return Array.from(new Set(minutes.map(m => num(m / 60)))).join('–') + ' h';
+      return routeReturn.formatDuration(value);
+    }
+    // Four facts in one row (21 Nov review): Distance, Time, Climb and
+    // Steepness. The high point lives on the elevation card below.
+    const steepness = [tx('Gentle'), tx('Moderately steep'), tx('Steep')][Number(t.terrainRank)];
     const facts = [
       [`${num(shown.distance)} km`, window.t('trail.fact.distance')],
-      [shown.elevation == null ? null : `${leg ? '≈ ' : ''}${num(shown.elevation)} m`, back ? routeLabel('trail.fact.ascentBack', 'Up, same down') : window.t('trail.fact.ascent')],
-      [leg ? tx('Not given') : (shown.hours ? `${back ? '≈ ' : ''}${routeReturn.formatDuration(shown.hours)}` : null), window.t('trail.fact.duration')],
+      [leg ? tx('Not given') : (shown.hours ? `${back ? '≈ ' : ''}${compactHours(shown.hours)}` : null), tx('Time')],
+      [shown.elevation == null ? null : `${leg ? '≈ ' : ''}${num(shown.elevation)} m`, back ? routeLabel('trail.fact.ascentBack', 'Up, same down') : tx('Climb')],
+      [steepness || null, tx('Steepness')],
     ].filter(([val]) => !/null|undefined/.test(val)); // hide facts the data honestly lacks
     // The elevation card's climb follows the view too.
     const climbReadout = document.getElementById('tdElevClimb');
     if(oneWay && climbReadout && shown.elevation != null){
       climbReadout.textContent = `${leg ? '≈ ' : ''}+${num(shown.elevation)} m`;
     }
-    if(Array.isArray(t.elevationProfile) && t.elevationProfile.length > 1){
-      facts.splice(2, 0, [`${num(Math.max(...t.elevationProfile.map(p => p.elev)))} m`, window.t('trail.fact.high')]);
-    }
-    // Difficulty cell, mirrors the homepage's derivation from real fields so
-    // the hero stat strip matches the design's five-cell layout.
-    (function(){
-      const asc = Number(shown.elevation) || 0;
-      const rank = Number(t.terrainRank) || 0;
-      const km = Number(shown.distance) || 0;
-      const diff = (asc >= 400 || (rank >= 2 && asc >= 250)) ? tx('Hard')
-        : (asc >= 180 || km >= 6 || rank >= 2) ? tx('Moderate') : tx('Easy');
-      facts.push([diff, window.t('trail.fact.difficulty')]);
-    })();
     // The design's stat strip leads with a Match cell ("94% · Match · Rufus").
     // It's rendered here so it lives inside the same strip; paintMatch()
     // below fills it with the real score, or an honest create-profile
@@ -2299,18 +2337,27 @@ function renderTrail(t){
       const layersBtn = document.getElementById('detailLayersBtn');
       const layersPanel = document.getElementById('detailLayersPanel');
       if(layersBtn && layersPanel){
+        // One Layers icon (21 Nov review); it turns into a close icon while
+        // the panel is open, and the label says which.
+        const layersIcon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>';
+        const closeIcon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+        const paintLayers = (open) => {
+          layersBtn.innerHTML = open ? closeIcon : layersIcon;
+          const label = open ? tx('Close') : tx('Layers');
+          layersBtn.setAttribute('aria-label', label);
+          layersBtn.title = label;
+          layersBtn.setAttribute('aria-expanded', String(open));
+        };
         layersBtn.addEventListener('click', event => {
           event.stopPropagation();
           const open = layersPanel.style.display === 'flex';
           layersPanel.style.display = open ? 'none' : 'flex';
-          layersBtn.textContent = open ? tx('Layers') : tx('Close') + ' ✕';
-          layersBtn.setAttribute('aria-expanded', String(!open));
+          paintLayers(!open);
         });
         layersPanel.addEventListener('click', event => event.stopPropagation());
         document.addEventListener('click', () => {
           layersPanel.style.display = 'none';
-          layersBtn.textContent = tx('Layers');
-          layersBtn.setAttribute('aria-expanded', 'false');
+          paintLayers(false);
         });
       }
 
@@ -2464,7 +2511,7 @@ function renderTrail(t){
         // directly. A call driven by a late region may genuinely arrive before
         // the style can take a layer, so that failure is caught and retried on
         // the next styledata rather than predicted.
-        const nearbyTrails = nearbyTrailCandidates(t, typeof trails !== 'undefined' ? trails : []);
+        const nearbyTrails = nearbyWalkSets(t, typeof trails !== 'undefined' ? trails : []).pinned;
         const otherTrails = nearbyTrails.map(item => item.trail);
         const nearbyToggleBtn = document.getElementById('nearbyToggle');
         const nearbyMapBtn = document.getElementById('nearbyMapBtn');
@@ -2946,6 +2993,15 @@ function renderTrail(t){
   // walk somewhere else nearby can see the choice without hunting the map.
   renderNearbyWalkList(t);
   window.addEventListener('dolopaws-region-loaded', () => renderNearbyWalkList(t));
+  const nearbyWalksFilter = document.getElementById('nearbyWalksFilter');
+  if(nearbyWalksFilter){
+    nearbyWalksFilter.addEventListener('click', event => {
+      const button = event.target.closest('[data-nearby-view]');
+      if(!button) return;
+      window._dolopawsNearbyView = button.getAttribute('data-nearby-view');
+      renderNearbyWalkList(t);
+    });
+  }
   const nearbyWalksList = document.getElementById('nearbyWalksList');
   if(nearbyWalksList){
     nearbyWalksList.addEventListener('click', async event => {
@@ -2988,10 +3044,13 @@ function renderTrail(t){
     }, 4200);
   }
   function paintSaveBtn(isFav){
-    const heart = isFav
-      ? '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21S3.5 14.6 3.5 8.8A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 8.5 2.8C20.5 14.6 12 21 12 21z"/></svg>'
-      : '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.4S4.2 14.5 4.2 9.2A4.3 4.3 0 0 1 12 6.6a4.3 4.3 0 0 1 7.8 2.6c0 5.3-7.8 11.2-7.8 11.2z"/></svg>';
-    saveBtn.innerHTML = heart + ' ' + (isFav ? tx('Saved') : tx('Save'));
+    // A heart icon beside the trail name (21 Nov review): filled when saved.
+    // The words live in its label, so a screen reader still hears Save/Saved.
+    saveBtn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="' + (isFav ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>';
+    const saveLabel = isFav ? tx('Saved') : tx('Save');
+    saveBtn.setAttribute('aria-label', saveLabel);
+    saveBtn.setAttribute('aria-pressed', String(!!isFav));
+    saveBtn.title = saveLabel;
     saveBtn.classList.toggle('saved', isFav);
   }
   async function handleSaveAuth(user){

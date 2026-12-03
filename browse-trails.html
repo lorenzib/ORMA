@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261201-13">
+<link rel="stylesheet" href="styles.css?v=20261202-95">
 <style>
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
@@ -34,6 +34,7 @@
   /* Geography is allowed to share the available row instead of reserving
      fixed widths that push the remaining filters outside the page canvas. */
   .browse-geo-group,.browse-geo-group--valley{display:block;flex:1 1 0;width:auto;min-width:0;}
+  .browse-geo-group[hidden]{display:none!important;}
   .browse-geo-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);}
   .browse-geo-group .area-select-shell{width:100%;}
   .browse-geo-group .area-select-trigger{min-height:42px;padding:8px 10px 8px 12px;gap:6px;font-size:12.5px;}
@@ -61,6 +62,9 @@
   .browse-season--sun-sunny{background:#FBEFC4;color:#6B5100;}
   .browse-season--sun-shady{background:#DDE7F3;color:#24476B;}
   .browse-card-actions{display:flex;align-items:center;gap:8px;}
+  .tcard{position:relative;}
+  .browse-card-save{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,252,.94);color:#9C3A25;font-size:19px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.18);}
+  .browse-card-save[aria-pressed="true"]{background:#fff;}
   .browse-card-compare{display:inline-flex;align-items:center;justify-content:center;min-height:36px;border-radius:var(--radius-pill);font:700 10.5px 'Inter',sans-serif;border:1px solid var(--paper-line);background:#fff;color:var(--ink-soft);padding:6px 12px;cursor:pointer;}
   .browse-card-compare[aria-pressed="true"]{background:#EAF3EC;border-color:#7EAD91;color:#24462E;}
   .browse-card-compare:disabled{cursor:not-allowed;opacity:.48;}
@@ -463,6 +467,7 @@
 <a href="trail.html?id=antermoia-colac-rina" style="display:block;color:inherit;">Antermoia to Rina</a>
 <a href="trail.html?id=anton-schwingshackl-weg" style="display:block;color:inherit;">Anton Schwingshackl Weg</a>
 <a href="trail.html?id=archeopfad-brixen" style="display:block;color:inherit;">Archeopfad Brixen</a>
+<a href="trail.html?id=archeton-to-ceresera-cansiglio-forest" style="display:block;color:inherit;">Archeton to Ceresera in the Cansiglio forest</a>
 <a href="trail.html?id=astragal-villa-bosco-secolare" style="display:block;color:inherit;">Astragal to Villa through the old forest</a>
 <a href="trail.html?id=aussergsell-innergsell-loop" style="display:block;color:inherit;">Außergsell – Innergsell loop</a>
 <a href="trail.html?id=bastione-santa-maria-maddalena-riva-del-garda" style="display:block;color:inherit;">Bastione, Santa Maria Maddalena and the Foci di San Giacomo</a>
@@ -481,6 +486,7 @@
 <a href="trail.html?id=castello-di-andraz" style="display:block;color:inherit;">Castello di Andraz</a>
 <a href="trail.html?id=castello-di-botestagno" style="display:block;color:inherit;">Castello di Botestagno</a>
 <a href="trail.html?id=cavalese-panoramic-walk" style="display:block;color:inherit;">Cavalese - Passeggiata panoramica</a>
+<a href="trail.html?id=chegul-passo-cimirlo-marzola" style="display:block;color:inherit;">Chegul loop from the Passo Cimirlo</a>
 <a href="trail.html?id=cima-gogna-zamberlan" style="display:block;color:inherit;">Cima Gogna to Zamberlan</a>
 <a href="trail.html?id=cimabanche-plaetzwiese" style="display:block;color:inherit;">Cimabanche – Plätzwiese</a>
 <a href="trail.html?id=cinque-torri-three-refuges-assisted-circuit" style="display:block;color:inherit;">Cinque Torri three-refuges assisted circuit</a>
@@ -525,8 +531,10 @@
 <a href="trail.html?id=fort-mitterberg-helmhanghuette" style="display:block;color:inherit;">Fort Mitterberg – Helmhanghütte</a>
 <a href="trail.html?id=forte-delle-benne-levico-terme" style="display:block;color:inherit;">Forte delle Benne above Levico Terme</a>
 <a href="trail.html?id=forte-strino-malga-verniana-saviana" style="display:block;color:inherit;">Forte Strino to Malga Verniana and Malga Saviana</a>
+<a href="trail.html?id=masi-di-cavalese-malga-salanzada-cascata-di-cavalese" style="display:block;color:inherit;">From Masi di Cavalese to the Cascata di Cavalese by Malga Salanzada</a>
 <a href="trail.html?id=nosellari-lago-di-lavarone" style="display:block;color:inherit;">From Nosellari to the Lago di Lavarone</a>
 <a href="trail.html?id=forte-sommo-alto-passo-sommo" style="display:block;color:inherit;">From Passo Sommo to Forte Sommo Alto</a>
+<a href="trail.html?id=malga-bissina-lago-di-campo-passo-campo" style="display:block;color:inherit;">From the Malga Bissina dam to Passo Campo by the Lago di Campo</a>
 <a href="trail.html?id=castel-thun-ton" style="display:block;color:inherit;">From Vigo di Ton to Castel Thun</a>
 <a href="trail.html?id=furnacia-la-crusc" style="display:block;color:inherit;">Furnacia – La Crusc</a>
 <a href="trail.html?id=percorso-geologico-val-di-rabbi" style="display:block;color:inherit;">Geology trail in the Val di Rabbi</a>
@@ -568,6 +576,7 @@
 <a href="trail.html?id=sentiero-vecchi-mestieri-grumes" style="display:block;color:inherit;">Il Sentiero dei vecchi mestieri – da Grumes</a>
 <a href="trail.html?id=innichen-haselsberg-toblach" style="display:block;color:inherit;">Innichen – Haselsberg – Toblach</a>
 <a href="trail.html?id=innichen-waldkapelle-sexten" style="display:block;color:inherit;">Innichen – Waldkapelle – Sexten</a>
+<a href="trail.html?id=paese-fantasma-ischiazza-da-pradel" style="display:block;color:inherit;">Ischiazza ghost village from Pradel</a>
 <a href="trail.html?id=javre-pelugo-cycle-path-loop" style="display:block;color:inherit;">Javrè – Pelugo cycle path loop</a>
 <a href="trail.html?id=jolanda-baita-messnerjoch" style="display:block;color:inherit;">Jolanda to the Baita Messnerjoch</a>
 <a href="trail.html?id=kaiserstein-baita-masare" style="display:block;color:inherit;">Kaiserstein to the Baita Masarè</a>
@@ -596,6 +605,9 @@
 <a href="trail.html?id=lago-di-nambino-walk" style="display:block;color:inherit;">Lago di Nambino</a>
 <a href="trail.html?id=lago-di-sorapis-trail" style="display:block;color:inherit;">Lago di Sorapis Trail</a>
 <a href="trail.html?id=lago-di-tenno-canale" style="display:block;color:inherit;">Lago di Tenno to Canale</a>
+<a href="trail.html?id=lago-di-tret-giro-del-lago-plazze" style="display:block;color:inherit;">Lago di Tret from Plazze di Tret, round the lake</a>
+<a href="trail.html?id=lago-di-tret-anello-tret" style="display:block;color:inherit;">Lago di Tret loop from Tret</a>
+<a href="trail.html?id=lago-di-valda-torbiera-da-valda" style="display:block;color:inherit;">Lago di Valda bog from Valda</a>
 <a href="trail.html?id=lago-ritorto" style="display:block;color:inherit;">Lago Ritorto</a>
 <a href="trail.html?id=lake-bergsee-from-burgeis" style="display:block;color:inherit;">Lake Bergsee from Burgeis</a>
 <a href="trail.html?id=lake-carezza-to-stadlalm" style="display:block;color:inherit;">Lake Carezza to the Stadlalm</a>
@@ -628,6 +640,7 @@
 <a href="trail.html?id=molin-de-pezol" style="display:block;color:inherit;">Molin de Pèzol</a>
 <a href="trail.html?id=monclassico-presson-sundials" style="display:block;color:inherit;">Monclassico and Presson, the sundial villages</a>
 <a href="trail.html?id=mont-seuc-to-sporthotel-sonne" style="display:block;color:inherit;">Mont Sëuc to the Sporthotel Sonne</a>
+<a href="trail.html?id=monte-casale-le-quadre-comano" style="display:block;color:inherit;">Monte Casale from Le Quadre</a>
 <a href="trail.html?id=monte-corno-busa-dei-capitani-nago" style="display:block;color:inherit;">Monte Corno and the Busa dei Capitani above Nago</a>
 <a href="trail.html?id=monte-spinale-rifugio-graffer" style="display:block;color:inherit;">Monte Spinale – Rifugio Graffer</a>
 <a href="trail.html?id=moos-helm" style="display:block;color:inherit;">Moos – Helm</a>
@@ -803,7 +816,10 @@
 <a href="trail.html?id=kienberg-legends-loop" style="display:block;color:inherit;">The Kienberg legends loop</a>
 <a href="trail.html?id=ledro-trek-low-pieve-mezzolago-loop" style="display:block;color:inherit;">The Ledro Trek Low from Pieve to Mezzolago</a>
 <a href="trail.html?id=madonna-del-feles-parco-delle-fratte" style="display:block;color:inherit;">The Madonna del Feles walk in the Parco delle Fratte</a>
+<a href="trail.html?id=altopiano-di-vezzena-anello-del-verle" style="display:block;color:inherit;">The malghe loop around the Verle hill on the Vezzena plateau</a>
+<a href="trail.html?id=alta-val-calamento-malga-cagnon" style="display:block;color:inherit;">The malghe of the upper Val Calamento, from Malga Valtrighetta</a>
 <a href="trail.html?id=anello-pomarolo-savignano" style="display:block;color:inherit;">The Pomarolo–Savignano loop</a>
+<a href="trail.html?id=riserva-naturale-fontanazzo-selva-di-grigno" style="display:block;color:inherit;">The ponds of the Fontanazzo nature reserve at Selva di Grigno</a>
 <a href="trail.html?id=cascata-rio-bianco-stenico" style="display:block;color:inherit;">The Rio Bianco waterfall and BoscoArteStenico</a>
 <a href="trail.html?id=roggia-di-calavino" style="display:block;color:inherit;">The Roggia di Calavino gorge</a>
 <a href="trail.html?id=sentiero-dell-olivo-arco" style="display:block;color:inherit;">The Sentiero dell’Olivo in Arco</a>
@@ -828,7 +844,11 @@
 <a href="trail.html?id=umes-hofer-alpl-malga-tuff" style="display:block;color:inherit;">Umes, Hofer Alpl and Malga Tuff loop</a>
 <a href="trail.html?id=umser-rundweg-ums" style="display:block;color:inherit;">Umser Rundweg, Ums</a>
 <a href="trail.html?id=albiano-lago-di-santa-colomba" style="display:block;color:inherit;">Up to the Lago di Santa Colomba from Albiano</a>
+<a href="trail.html?id=piramidi-di-segonzano-terrazzo-panoramico" style="display:block;color:inherit;">Up to the viewing terrace over the Piramidi di Segonzano</a>
+<a href="trail.html?id=rifugio-caldenave-val-campelle" style="display:block;color:inherit;">Val Campelle to the Rifugio Caldenave</a>
+<a href="trail.html?id=val-d-algone-malga-nambi-malga-movlina" style="display:block;color:inherit;">Val d’Algone: from Malga Nambi to Malga Movlina</a>
 <a href="trail.html?id=val-d-anna" style="display:block;color:inherit;">Val d’Anna</a>
+<a href="trail.html?id=val-di-cembra-coast-to-coast" style="display:block;color:inherit;">Val di Cembra coast to coast</a>
 <a href="trail.html?id=val-di-fumo-malga-bissina-rifugio" style="display:block;color:inherit;">Val di Fumo: from the Malga Bissina dam to the Rifugio Val di Fumo</a>
 <a href="trail.html?id=val-di-funes-panorama-trail" style="display:block;color:inherit;">Val di Funes Panorama Trail</a>
 <a href="trail.html?id=val-genova-cascate-nardis-lares" style="display:block;color:inherit;">Val Genova: from the Cascata Nardis to the Lares waterfalls</a>
@@ -866,6 +886,7 @@
 <a href="trail.html?id=boucle-du-taillefer" style="display:block;color:inherit;">Boucle du Taillefer</a>
 <a href="trail.html?id=chalets-brules-crest-voland" style="display:block;color:inherit;">Chalets Brûlés pasture track, Crest-Voland</a>
 <a href="trail.html?id=chalets-de-doran-loop-from-plan-chevallier" style="display:block;color:inherit;">Chalets de Doran loop from Plan Chevallier</a>
+<a href="trail.html?id=chatillon-sur-cluses-to-cluses-and-back" style="display:block;color:inherit;">Châtillon-sur-Cluses down to Cluses and back</a>
 <a href="trail.html?id=chemin-des-diligences" style="display:block;color:inherit;">Chemin des Diligences</a>
 <a href="trail.html?id=circuit-beatrice-de-savoie" style="display:block;color:inherit;">Circuit Béatrice de Savoie</a>
 <a href="trail.html?id=circuit-de-la-comtesse-cecile" style="display:block;color:inherit;">Circuit de la Comtesse Cécile</a>
@@ -1049,6 +1070,7 @@
 <a href="trail.html?id=rocchetta-tanaro-natural-park-loop" style="display:block;color:inherit;">Rocchetta Tanaro natural park loop</a>
 <a href="trail.html?id=san-mauro-torinese-basilica-di-superga" style="display:block;color:inherit;">San Mauro Torinese to the Basilica di Superga</a>
 <a href="trail.html?id=sentier8-loop-mompantero" style="display:block;color:inherit;">Sentier8, Mompantero</a>
+<a href="trail.html?id=sentiero-del-gioco-santo-stefano-roero" style="display:block;color:inherit;">Sentiero del Gioco, Santo Stefano Roero</a>
 <a href="trail.html?id=sentiero-del-redio-corio" style="display:block;color:inherit;">Sentiero del Redìo, Corio</a>
 <a href="trail.html?id=sentiero-delle-anime-traversella" style="display:block;color:inherit;">Sentiero delle Anime, Traversella</a>
 <a href="trail.html?id=villar-dora-gir-dla-seja" style="display:block;color:inherit;">The Gir d’la Seja round the Seja hill</a>
@@ -1100,21 +1122,17 @@
 <a href="trail.html?id=obersee-staller-sattel-loop" style="display:block;color:inherit;">Obersee loop at the Staller Sattel</a>
 <a href="trail.html?id=rundwanderung-gleirschhoehe" style="display:block;color:inherit;">Over the Gleirschhöhe from Scharnitz</a>
 <a href="trail.html?id=rothns-bichl-loop-weissensee" style="display:block;color:inherit;">Rothn’s Bichl loop, Weissensee</a>
-<a href="trail.html?id=w27-winterrundwanderung-moeserer-see" style="display:block;color:inherit;">Round the Möserer See from Mösern</a>
 <a href="trail.html?id=reintalersee-kramsach" style="display:block;color:inherit;">Round the Reintaler See</a>
 <a href="trail.html?id=rundwanderung-um-den-weidachsee" style="display:block;color:inherit;">Round the Weidachsee</a>
 <a href="trail.html?id=schloss-weissenstein-matrei" style="display:block;color:inherit;">Schloss Weißenstein loop, Matrei</a>
 <a href="trail.html?id=slow-trail-weissensee" style="display:block;color:inherit;">Slow Trail Weissensee</a>
 <a href="trail.html?id=st-nikolaus-church-walk-matrei" style="display:block;color:inherit;">St. Nikolaus church walk, Matrei</a>
 <a href="trail.html?id=techendorf-kreuzwirt-walk-weissensee" style="display:block;color:inherit;">Techendorf to the Kreuzwirt, Weissensee</a>
-<a href="trail.html?id=w33-winterrundwanderung-hoelltal" style="display:block;color:inherit;">The Hölltal panorama loop above Reith</a>
-<a href="trail.html?id=baumkirchner-tal-leichte-wanderung" style="display:block;color:inherit;">Through the Baumkirchner Tal</a>
 <a href="trail.html?id=wanderung-zur-haemmermoosalm" style="display:block;color:inherit;">To the Hämmermoosalm</a>
 <a href="trail.html?id=zum-obernbergersee" style="display:block;color:inherit;">To the Obernberger See</a>
 <a href="trail.html?id=tuffbad-loop-lesachtal" style="display:block;color:inherit;">Tuffbad loop, Lesachtal</a>
 <a href="trail.html?id=umbal-falls-nature-walk" style="display:block;color:inherit;">Umbal Falls nature walk</a>
 <a href="trail.html?id=berglsteiner-see-leichter-lernen-wanderweg" style="display:block;color:inherit;">Up to the Berglsteiner See</a>
-<a href="trail.html?id=wanderung-zur-wildmoosalm" style="display:block;color:inherit;">Up to the Wildmoosalm from Seefeld</a>
 <a href="trail.html?id=urschitz-loop-weissensee" style="display:block;color:inherit;">Urschitz loop, Weissensee</a>
 <a href="trail.html?id=wasserleben-nature-trail-weissensee" style="display:block;color:inherit;">Was(s)erleben nature trail, Weissensee east shore</a>
 <a href="trail.html?id=water-trail-st-jakob-defereggen" style="display:block;color:inherit;">Water trail, St. Jakob in Defereggen</a>
@@ -1123,7 +1141,10 @@
 <a href="trail.html?id=alix-puzzle-trail-valendas" style="display:block;color:inherit;">Alix puzzle trail at Valendas</a>
 <a href="trail.html?id=alp-grum-to-cavaglia-via-lagh-da-palu" style="display:block;color:inherit;">Alp Grüm to Cavaglia via Lagh da Palü</a>
 <a href="trail.html?id=alp-grum-to-cavaglia-via-stablini" style="display:block;color:inherit;">Alp Grüm to Cavaglia via Stablini</a>
+<a href="trail.html?id=morgins-bee-trail-along-the-vieze-and-back" style="display:block;color:inherit;">Bee trail along the Vièze from Morgins</a>
 <a href="trail.html?id=blueme-tower-from-sigriswil-and-back" style="display:block;color:inherit;">Blueme lookout tower from Sigriswil</a>
+<a href="trail.html?id=san-grato-botanical-path-carona" style="display:block;color:inherit;">Botanical path in the San Grato park</a>
+<a href="trail.html?id=breggia-gorge-castel-san-pietro-morbio-and-back" style="display:block;color:inherit;">Breggia gorge from Castel San Pietro to Morbio Inferiore</a>
 <a href="trail.html?id=brigels-lake-loop" style="display:block;color:inherit;">Brigels lake loop</a>
 <a href="trail.html?id=chastalet-loop-from-gsteig" style="display:block;color:inherit;">Chastalet loop from Gsteig</a>
 <a href="trail.html?id=chaste-peninsula-loop-sils" style="display:block;color:inherit;">Chastè peninsula loop from Sils</a>
@@ -1135,23 +1156,32 @@
 <a href="trail.html?id=hahnenmoos-pass-from-berglaeger" style="display:block;color:inherit;">Hahnenmoos pass from Bergläger by Bütschi</a>
 <a href="trail.html?id=hahnensee-from-murtel-to-st-moritz" style="display:block;color:inherit;">Hahnensee from Murtèl to St. Moritz</a>
 <a href="trail.html?id=harder-kulm-from-interlaken-ost" style="display:block;color:inherit;">Harder Kulm from Interlaken Ost</a>
+<a href="trail.html?id=bois-de-finges-hills-loop-sierre" style="display:block;color:inherit;">Hills of the Bois de Finges</a>
 <a href="trail.html?id=iseltwald-panorama-loop" style="display:block;color:inherit;">Iseltwald panorama loop</a>
 <a href="trail.html?id=la-cuorta-loop-brigels-waltensburg" style="display:block;color:inherit;">La Cuorta loop from Brigels to Waltensburg</a>
 <a href="trail.html?id=la-senda-nature-trail-samedan" style="display:block;color:inherit;">La Senda nature trail, Samedan</a>
 <a href="trail.html?id=lago-bianco-loop-from-ospizio-bernina" style="display:block;color:inherit;">Lago Bianco loop from Ospizio Bernina</a>
 <a href="trail.html?id=lago-di-poschiavo-loop-from-le-prese" style="display:block;color:inherit;">Lago di Poschiavo loop from Le Prese</a>
 <a href="trail.html?id=lake-st-moritz-shore-loop" style="display:block;color:inherit;">Lake St. Moritz shore loop</a>
+<a href="trail.html?id=lavaux-vineyards-cully-epesses-rivaz-and-back" style="display:block;color:inherit;">Lavaux vineyards from Cully to Rivaz</a>
+<a href="trail.html?id=champoussin-legende-de-frachette-loop" style="display:block;color:inherit;">Légende de Frâchette loop above Champoussin</a>
 <a href="trail.html?id=leissigen-suspension-bridge-and-meielisalp-loop" style="display:block;color:inherit;">Leissigen suspension bridge and Meielisalp loop</a>
 <a href="trail.html?id=meierhof-miraniga-pifal-loop" style="display:block;color:inherit;">Meierhof, Miraniga and Pifal loop</a>
 <a href="trail.html?id=morteratsch-glacier-path" style="display:block;color:inherit;">Morteratsch glacier path</a>
 <a href="trail.html?id=muoschbachweg-iseltwald" style="display:block;color:inherit;">Muoschbachweg from Iseltwald</a>
 <a href="trail.html?id=murtel-to-surlej-via-alpetta" style="display:block;color:inherit;">Murtèl to Surlej via Alpetta</a>
 <a href="trail.html?id=naul-walk-from-brigels-and-back" style="display:block;color:inherit;">Naul walk from Brigels</a>
+<a href="trail.html?id=melide-carona-old-path-and-back" style="display:block;color:inherit;">Old path from Melide to Carona</a>
+<a href="trail.html?id=olive-path-castagnola-gandria-and-back" style="display:block;color:inherit;">Olive path from Castagnola to Gandria</a>
+<a href="trail.html?id=passeggiare-in-capriasca-tesserete-loop" style="display:block;color:inherit;">Passeggiare in Capriasca from Tesserete</a>
+<a href="trail.html?id=path-of-the-senses-vico-morcote" style="display:block;color:inherit;">Path of the senses at Vico Morcote</a>
 <a href="trail.html?id=plaun-da-plaids-from-brigels-and-back" style="display:block;color:inherit;">Plaun da Plaids from Brigels</a>
 <a href="trail.html?id=s-charl-to-alp-sesvenna-and-back" style="display:block;color:inherit;">S-charl to Alp Sesvenna and back</a>
 <a href="trail.html?id=sass-queder-from-diavolezza" style="display:block;color:inherit;">Sass Queder from Diavolezza</a>
 <a href="trail.html?id=scuol-to-ftan" style="display:block;color:inherit;">Scuol to Ftan</a>
 <a href="trail.html?id=senggflueweg-iseltwald" style="display:block;color:inherit;">Senggflueweg from Iseltwald</a>
+<a href="trail.html?id=sentiero-delle-meraviglie-novaggio" style="display:block;color:inherit;">Sentiero delle meraviglie from Novaggio</a>
+<a href="trail.html?id=sigriswil-suspension-bridge-and-gummi-gorge-loop" style="display:block;color:inherit;">Sigriswil suspension bridge and Gummi gorge</a>
 <a href="trail.html?id=surlej-waterfall-lake-silvaplana-loop" style="display:block;color:inherit;">Surlej waterfall and Lake Silvaplana loop</a>
 <a href="trail.html?id=survitg-history-path-from-brigels-and-back" style="display:block;color:inherit;">Survitg history path from Brigels</a>
 <a href="trail.html?id=val-calnegia-from-foroglio-and-back" style="display:block;color:inherit;">Val Calnègia from Foroglio and back</a>
@@ -1231,7 +1261,7 @@
 </footer>
 
 <script src="mobile-nav.js?v=20261202-70"></script>
-<script src="i18n.js?v=20261202-70"></script>
+<script src="i18n.js?v=20261202-100"></script>
 <script src="trust/evidence-v1.js?v=20261006-2"></script>
 <script src="trail-trust.js?v=20261118-1"></script>
 <script src="scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -1249,10 +1279,10 @@
 <script src="guest-context.js?v=20261030-1" defer></script>
 <script src="auth-ui.js?v=20261201-53" defer></script>
 <script src="discovery-state.js?v=20261125-4" defer></script>
-<script src="trail-season-words.js?v=20261201-51" defer></script>
+<script src="trail-season-words.js?v=20261201-64" defer></script>
 <script src="seasonal-chips.js?v=20261130-1" defer></script>
-<script src="trail-search.js?v=20261128-1" defer></script>
-<script src="discovery-filters.js?v=20261128-1" defer></script>
+<script src="trail-search.js?v=20261128-3" defer></script>
+<script src="discovery-filters.js?v=20261202-95" defer></script>
 <script src="comparison-state.js?v=20260815-4" defer></script>
 <script src="area-dropdown.js?v=20261128-12"></script>
 <script src="map-runtime.js?v=20261128-12"></script>
@@ -1452,6 +1482,8 @@
       && parts.verification.categories[category] === 'verified';
     // Dictionary lookup with the English literal as fallback; i18n.js is loaded
     // before this script, so a translated page gets its words here too.
+    // A valley written in English ("Lake Como") is shown in the reader's language.
+    const placeName = name => (window.DoloPawsI18n && typeof window.DoloPawsI18n.phrase === 'function') ? window.DoloPawsI18n.phrase(String(name)) : name;
     const bt = (key, fallback, vars) => {
       let s = (typeof window.t === 'function') ? window.t(key, vars) : key;
       if(s === key){ s = fallback; if(vars) for(const k in vars) s = s.split('{' + k + '}').join(vars[k]); }
@@ -1767,17 +1799,23 @@
       const host = document.getElementById('browseOffSeason');
       if(!host) return;
       const query = search.value.trim();
-      if(!query || savedOnly){ host.hidden = true; host.innerHTML = ''; return; }
+      // Audit 5: without a search too, so "534 of 722 trails" says where the
+      // others are.
+      if(savedOnly){ host.hidden = true; host.innerHTML = ''; return; }
       if(seasonAll){
         host.innerHTML = `${esc(bt('browse.offSeason.showing', 'Showing walks that are out of season now too.'))} <button type="button" data-off-season="hide">${esc(bt('browse.offSeason.hide', 'Hide them'))}</button>`;
         host.hidden = false;
         return;
       }
       const hidden = typeof filterApi.hiddenOutOfSeason === 'function'
-        ? filterApi.hiddenOutOfSeason(trails, currentFilterState(), filterOptions()) : [];
+        ? filterApi.hiddenOutOfSeason(trails, currentFilterState(), { ...filterOptions(), anyQuery: true }) : [];
       if(!hidden.length){ host.hidden = true; host.innerHTML = ''; return; }
       // "more" only when some walks are listed above it.
-      const words = shownCount
+      const words = !query
+        ? (hidden.length === 1
+          ? bt('browse.offSeason.anyOne', '1 more walk is out of season now.')
+          : bt('browse.offSeason.anyMany', '{n} more walks are out of season now.', { n: hidden.length }))
+        : shownCount
         ? (hidden.length === 1
           ? bt('browse.offSeason.one', '1 more walk for “{query}” is out of season now.', { query })
           : bt('browse.offSeason.many', '{n} more walks for “{query}” are out of season now.', { n: hidden.length, query }))
@@ -1816,7 +1854,7 @@
       const region = REGIONS.find(item => item.value === regionValue);
       if(country && country.value !== 'all') parts.push(country.label);
       if(region && region.value !== 'all') parts.push(region.label);
-      if(valleyValue !== 'all') parts.push(valleyValue);
+      if(valleyValue !== 'all') parts.push(placeName(valleyValue));
       breadcrumb.textContent = parts.join('  ›  ');
     }
     function option(item, count){
@@ -1845,8 +1883,13 @@
       const regions = window.DoloPawsRegionManifest && window.DoloPawsRegionManifest.regions;
       return !regions || !regions[item.value] || regions[item.value].trailCount > 0 || item.value === regionValue;
     };
+    // Audit 5: a region that is a whole country under the country's own name
+    // (Switzerland) is the Country choice already, so it is not offered twice.
+    // An address that names it still works.
+    const repeatsCountry = item => COUNTRIES.some(country => country.value === item.value);
     const regionOptions = () => REGIONS.filter(item => item.value === 'all'
-      || ((countryValue === 'all' || item.country === countryValue) && regionPublished(item)));
+      || ((countryValue === 'all' || item.country === countryValue) && regionPublished(item)
+        && (!repeatsCountry(item) || item.value === regionValue)));
     function renderRegionSelect(){
       if(!regionSelect) return;
       regionSelect.replaceChildren(...regionOptions().map(item => {
@@ -1874,11 +1917,17 @@
     }
     function renderValleySelect(){
       if(!valleySelect) return;
+      // Audit 5: the valleys appear once a region is picked (or a country with
+      // a single region), not as one list of every valley in the Alps.
+      const group = valleySelect.closest('.browse-geo-group');
+      const countryRegions = REGIONS.filter(item => item.value !== 'all' && item.country === countryValue);
+      const placed = regionValue !== 'all' || countryRegions.length === 1 || valleyValue !== 'all';
+      if(group) group.hidden = !placed;
       const entries = valleyEntries();
       if(valleyValue !== 'all' && !entries.some(([valley]) => valley === valleyValue)) valleyValue = 'all';
       const total = entries.reduce((sum, [, count]) => sum + count, 0);
       const items = [option({ value:'all', label:bt('browse.geo.allValleys', 'All valleys') }, total)]
-        .concat(entries.map(([valley, count]) => option({ value:valley, label:valley }, count)));
+        .concat(entries.map(([valley, count]) => option({ value:valley, label:placeName(valley) }, count)));
       valleySelect.replaceChildren(...items);
       valleySelect.value = valleyValue;
       valleyDropdown.refresh();
@@ -2171,6 +2220,8 @@
         return `
         <article class="tcard${String(t.id) === selectedTrailId ? ' is-map-selected' : ''}" data-trail-id="${esc(t.id)}">
           <a class="tcard__photo" href="${openHref}" tabindex="-1">${thumb}${pill}</a>
+          <button type="button" class="browse-card-save" data-save-id="${esc(t.id)}" aria-pressed="${currentFavorites[t.id] ? 'true' : 'false'}"
+            aria-label="${esc(currentFavorites[t.id] ? savePhrase('Remove {name} from saved trails', { name:trailDisplayName(t) }) : savePhrase('Save {name}', { name:trailDisplayName(t) }))}">${currentFavorites[t.id] ? '♥' : '♡'}</button>
           <div class="tcard__body">
             <a class="tcard__name" href="${openHref}">${trailDisplayName(t)}${tick}</a>
             <div class="tcard__meta">${meta}</div>
@@ -2194,6 +2245,9 @@
       if(emptyClear) emptyClear.addEventListener('click', () => clear.click());
       const showAll = list.querySelector('[data-show-all]');
       if(showAll) showAll.addEventListener('click', () => { savedOnly = false; page = 1; renderPage(null); });
+      list.querySelectorAll('[data-save-id]').forEach(button => {
+        button.addEventListener('click', () => toggleSavedTrail(button.dataset.saveId));
+      });
       list.querySelectorAll('[data-compare-id]').forEach(button => {
         button.addEventListener('click', () => {
           compareIds = compareApi.toggle(compareIds, button.dataset.compareId);
@@ -2403,12 +2457,39 @@
       renderPage(null);
     });
 
+    // The heart on a card. A guest is asked to log in and the trail they
+    // picked is saved as soon as they have (kept for this tab only).
+    const PENDING_SAVE_KEY = 'orma-pending-save';
+    function savePhrase(text, vars){
+      const i18n = window.DoloPawsI18n;
+      if(i18n && typeof i18n.phrase === 'function') return i18n.phrase(text, vars);
+      return text.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+    }
+    async function toggleSavedTrail(id){
+      const auth = window.DoloPawsAuth;
+      if(!auth || !auth.currentUser){
+        try { sessionStorage.setItem(PENDING_SAVE_KEY, id); } catch(error){}
+        if(window.DoloPawsAuthUI) window.DoloPawsAuthUI.openLogin();
+        return;
+      }
+      const next = { ...currentFavorites };
+      if(next[id]) delete next[id]; else next[id] = true;
+      const saved = await auth.setFavorites(next);
+      if(saved) currentFavorites = next;
+      renderPage(null);
+    }
     async function loadSavedTrails(){
       if(!window.DoloPawsAuth || !window.DoloPawsAuth.currentUser){
         currentFavorites = {};
       } else {
         try { currentFavorites = await window.DoloPawsAuth.getFavorites() || {}; }
         catch(error){ currentFavorites = {}; }
+        let pending = '';
+        try { pending = sessionStorage.getItem(PENDING_SAVE_KEY) || ''; sessionStorage.removeItem(PENDING_SAVE_KEY); } catch(error){}
+        if(pending && !currentFavorites[pending]){
+          const next = { ...currentFavorites, [pending]: true };
+          if(await window.DoloPawsAuth.setFavorites(next)) currentFavorites = next;
+        }
       }
       renderPage(null);
     }

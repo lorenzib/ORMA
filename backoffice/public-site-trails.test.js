@@ -454,11 +454,61 @@ describe('the existing-site verification boundary',()=>{
     // Then 715 and 713 with three walks from the Monferrato wine hills: the
     // Treville loop (Alexala), Cassinelle to Monte del Ratto and the Colli
     // Pietrosi loop from Alfiano Natta (Provincia di Alessandria).
-    // Then 719 and 717 with three walks on the Seefeld plateau (round the
+    // Then 716 and 714 with a winter loop in the Roero hills: the Sentiero
+    // del Gioco of Santo Stefano Roero over the Rocche del Roero (Visit
+    // LMR).
+    // Then 722 and 720 with the first Lugano walks: the olive path to
+    // Gandria, the old path from Melide to Carona, the path of the senses
+    // at Vico Morcote, the San Grato botanical path, the Sentiero delle
+    // meraviglie at Novaggio and Passeggiare in Capriasca.
+    // Then 723 and 721 with the first Lavaux walk: the vineyards from Cully
+    // by Epesses and the Dézaley to Rivaz.
+    // Then 724 and 722 with the Sigriswil suspension bridge and Gummi gorge
+    // loop on Lake Thun.
+    // Then 725 and 723 with the hills loop in the Bois de Finges near
+    // Sierre.
+    // Then 726 and 724 with the Breggia gorge walk from Castel San Pietro.
+    // Then 730 and 728 with four Trentino walks: the Rifugio Caldenave from
+    // the Val Campelle, Monte Casale from Le Quadre, the Lago di Tret loop
+    // from Tret and the shorter walk round the Lago di Tret from Plazze di
+    // Tret.
+    // Then 732 and 730 with the first Val d’Illiez walks: the bee trail at
+    // Morgins and the Frâchette loop at Champoussin.
+    // Then 733 and 731 with the first Haut-Giffre Tourisme walk:
+    // Châtillon-sur-Cluses down to Cluses and back.
+    // Then 735 and 733 with two Trentino walks from Madonna di Campiglio
+    // APT: the Val d’Algone from Malga Nambi to Malga Movlina, and the
+    // Malga Bissina dam to Passo Campo by the Lago di Campo (one way on the
+    // board’s page, walked there and back).
+    // Then 736 and 733 with a day section of the Sentiero Alpago Natura
+    // through the Cansiglio forest (Dolomiti Bellunesi).
+    // Then 737 and 734 with one Trentino walk: the Chegul loop from the
+    // Passo Cimirlo on the Marzola.
+    // Then 739 and 736 with two Val di Cembra walks: the coast to coast
+    // from Cembra and the Lago di Valda bog from Valda.
+    // Then 740 and 737 with the Ischiazza ghost village from Pradel, drawn
+    // without the dead-end track to the via ferrata.
+    // Then 742 and 739 with two Trentino walks from APT Fiemme Cembra: the
+    // loop from Masi di Cavalese past Malga Salanzada to the Cascata di
+    // Cavalese, and the short climb to the viewing terrace over the
+    // Piramidi di Segonzano.
+    // Then 744 and 742 with three Trentino walks from APT Valsugana e
+    // Lagorai: the malghe of the upper Val Calamento, the malghe loop
+    // around the Verle hill on the Vezzena plateau, and the ponds of the
+    // Fontanazzo reserve at Selva di Grigno.
+    // Then 745 and 743 with the Lüschersee and Glaspass loop above Thusis.
+    // Then 746 and 744 with the Bisse-Neuf loop from Miège by Venthône.
+    // Then 748 and 746 with the Blueme tower loop from Schwanden and the
+    // woodcarvers’ trail on the Axalp.
+    // Then 753 and 751 with five Trentino walks: the Passo Cinque Croci
+    // from Ponte Conseria, the Lago di Erdemolo and the Rifugio Sette Selle
+    // from Palù del Fersina, Monte Corno Battisti from the Sassom car park
+    // and the Rifugio Maranza from the Rifugio Bindesi.
+    // Then 757 and 755 with three walks on the Seefeld plateau (round the
     // Möserer See, up to the Wildmoosalm, the Hölltal loop above Reith) and
     // one above Hall (through the Baumkirchner Tal).
-    expect(catalogue).toHaveLength(719);
-    expect(currentSiteTrails(catalogue)).toHaveLength(717);
+    expect(catalogue).toHaveLength(757);
+    expect(currentSiteTrails(catalogue)).toHaveLength(755);
   });
 
   test('requires the artwork the public trail page needs',()=>{

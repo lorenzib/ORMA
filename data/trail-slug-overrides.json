@@ -2949,6 +2949,201 @@
       "slug": "colli-pietrosi-loop-alfiano-natta",
       "gloss": "a loop from the Piazza del Gatto in Alfiano Natta up to a panoramic terrace, between rock walls, broom and thyme past the old quarries of Alfiano and Cardona, to the hamlet of Cardona and back along a country lane lined with great hackberry trees"
     },
+    "roero-sentiero-del-gioco": {
+      "name": "Sentiero del Gioco, Santo Stefano Roero",
+      "slug": "sentiero-del-gioco-santo-stefano-roero",
+      "gloss": "a loop from the village square of Santo Stefano Roero, which looks straight out over the sandstone gullies of the Rocche del Roero, up to the old water tower on the Bricco Bissoca, to a railed viewpoint over the Rocche and the chapels of the Sacro Monte dei Piloni, then down into the Rocche and back up through the vineyards of Borgata Sant’Antonio"
+    },
+    "lugano-sentiero-olivo": {
+      "name": "Olive path from Castagnola to Gandria",
+      "slug": "olive-path-castagnola-gandria-and-back",
+      "gloss": "a lakeside walk from Castagnola on the edge of Lugano along the Sentiero dell’olivo, through terraced olive groves on the foot of Monte Brè, to the old fishing village of Gandria, and back the same way"
+    },
+    "lugano-melide-carona": {
+      "name": "Old path from Melide to Carona",
+      "slug": "melide-carona-old-path-and-back",
+      "gloss": "a climb from the lakeside village of Melide up the old cobbled “path of the dead” through chestnut woods and past glacier-carried boulders to the hill village of Carona, and back the same way"
+    },
+    "lugano-vico-morcote-sentiero-sensi": {
+      "name": "Path of the senses at Vico Morcote",
+      "slug": "path-of-the-senses-vico-morcote",
+      "gloss": "a short loop from Vico Morcote on the Sentée du Botin and the Sentiero dei sensi, among erratic boulders, oaks and chestnuts above Lake Lugano, with some twenty stations that invite you to use all five senses"
+    },
+    "lugano-carona-san-grato-botanico": {
+      "name": "Botanical path in the San Grato park",
+      "slug": "san-grato-botanical-path-carona",
+      "gloss": "a short loop through the San Grato botanical park above Carona, among labelled conifers, azaleas and rhododendrons, out to the heath and the woods at its edge and back past the sculptures to the restaurant"
+    },
+    "lugano-novaggio-sentiero-meraviglie": {
+      "name": "Sentiero delle meraviglie from Novaggio",
+      "slug": "sentiero-delle-meraviglie-novaggio",
+      "gloss": "a loop from Novaggio in the Malcantone down the Magliasina valley, past a chapel, an old grain and chestnut mill, the remains of old mines and the old forge of the Maglio di Aranno by its waterfall, and back up through the riverside woods"
+    },
+    "lugano-passeggiare-in-capriasca": {
+      "name": "Passeggiare in Capriasca from Tesserete",
+      "slug": "passeggiare-in-capriasca-tesserete-loop",
+      "gloss": "a loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, by Cagiallo, Sarone and Lugaggia, the Vorio wetlands, Vaglio and Sala Capriasca, up to the Capuchin convent of Bigorio and back down to Tesserete"
+    },
+    "lavaux-cully-epesses-rivaz": {
+      "name": "Lavaux vineyards from Cully to Rivaz",
+      "slug": "lavaux-vineyards-cully-epesses-rivaz-and-back",
+      "gloss": "a walk through the terraced vineyards of Lavaux above Lake Geneva, from the wine town of Cully by the village of Epesses and the Grands Crus of the Dézaley to Rivaz, and back the same way"
+    },
+    "thun-sigriswil-panoramabruecke-gumischlucht": {
+      "name": "Sigriswil suspension bridge and Gummi gorge",
+      "slug": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
+      "gloss": "a short loop from the village of Sigriswil above Lake Thun, across the Panoramabrücke, a suspension bridge 340 m long and 180 m above the Gummi gorge, and back through the gorge on a nature trail and over the Gumisteg footbridge"
+    },
+    "pfyn-finges-huegelweg": {
+      "name": "Hills of the Bois de Finges",
+      "slug": "bois-de-finges-hills-loop-sierre",
+      "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "name": "Breggia gorge from Castel San Pietro to Morbio Inferiore",
+      "slug": "breggia-gorge-castel-san-pietro-morbio-and-back",
+      "gloss": "a walk from the hill of Castel San Pietro, by the castle ruins and the Chiesa Rossa, down through the Breggia gorge park, past old mills, the Devil’s Bridge and the old cement works, to the Mulino del Ghitello at Morbio Inferiore, and back the same way"
+    },
+    "val-campelle-rifugio-caldenave": {
+      "name": "Val Campelle to the Rifugio Caldenave",
+      "slug": "rifugio-caldenave-val-campelle",
+      "gloss": "a forest road and a mule track up the Rio Caserine from the Val Campelle to the Rifugio Caldenave Claudio e Renzo, below the wild peaks of the Cima d’Asta group in the Lagorai, and back the same way"
+    },
+    "le-quadre-monte-casale": {
+      "name": "Monte Casale from Le Quadre",
+      "slug": "monte-casale-le-quadre-comano",
+      "gloss": "a panoramic gravel road through the summit meadows of Monte Casale above Comano Terme to the Rifugio Don Zio and the summit viewpoint over the Sarca valley, and back the same way"
+    },
+    "tret-lago-di-tret-anello": {
+      "name": "Lago di Tret loop from Tret",
+      "slug": "lago-di-tret-anello-tret",
+      "gloss": "a loop on forest roads and paths through larch and spruce woods from Tret up to the Lago di Tret (Felixer Weiher) on the border with South Tyrol, and back down past the meadows above St. Felix"
+    },
+    "plazze-di-tret-giro-del-lago": {
+      "name": "Lago di Tret from Plazze di Tret, round the lake",
+      "slug": "lago-di-tret-giro-del-lago-plazze",
+      "gloss": "a woodland path and forest road from Plazze di Tret up to the Lago di Tret (Felixer Weiher) on the border with South Tyrol, once round the lake, and back the same way"
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "name": "Bee trail along the Vièze from Morgins",
+      "slug": "morgins-bee-trail-along-the-vieze-and-back",
+      "gloss": "a gentle walk from the village of Morgins up the wooded banks of the Vièze, over its many wooden footbridges and past twenty boards about bees, into the Vallon de They, and back the same way"
+    },
+    "dents-du-midi-champoussin-frachette": {
+      "name": "Légende de Frâchette loop above Champoussin",
+      "slug": "champoussin-legende-de-frachette-loop",
+      "gloss": "a family story trail from the Frâchette shelter above Val-d’Illiez over the pastures to the alp restaurants of Chez Gaby, down through the hamlet of Champoussin and back up through the woods, facing the Dents du Midi"
+    },
+    "haut-giffre-chatillon-sur-cluses-to-cluses": {
+      "name": "Châtillon-sur-Cluses down to Cluses and back",
+      "slug": "chatillon-sur-cluses-to-cluses-and-back",
+      "gloss": "an easy walk from the church of Châtillon-sur-Cluses down through woods, quiet hamlets and apple orchards to the edge of Cluses in the Arve valley, and back up the same way"
+    },
+    "campiglio-val-d-algone-malga-movlina": {
+      "name": "Val d’Algone: from Malga Nambi to Malga Movlina",
+      "slug": "val-d-algone-malga-nambi-malga-movlina",
+      "gloss": "a forest road and then a path through the beech woods of the Val d’Algone, from Malga Nambi up to the meadow terrace of Malga Movlina, with a wide view of the Brenta Dolomites and the Adamello–Presanella, and back the same way"
+    },
+    "campiglio-bissina-passo-campo": {
+      "name": "From the Malga Bissina dam to Passo Campo by the Lago di Campo",
+      "slug": "malga-bissina-lago-di-campo-passo-campo",
+      "gloss": "SAT path 242 from the Malga Bissina dam in the Val di Daone, among sparse larches to the Lago di Campo below the jagged Sega d’Arno ridge, and on up to Passo Campo at 2,301 m, and back the same way"
+    },
+    "alpago-natura-candaglia": {
+      "name": "Archeton to Ceresera in the Cansiglio forest",
+      "slug": "archeton-to-ceresera-cansiglio-forest",
+      "gloss": "a day section of the Sentiero Alpago Natura: from the Archeton picnic site on the edge of the Pian del Cansiglio along the Candaglia forest road, closed to traffic, through the beech and fir woods of the eastern Cansiglio forest to the clearing of Ceresera under Monte Zambul, and back the same way"
+    },
+    "cimirlo-chegul": {
+      "name": "Chegul loop from the Passo Cimirlo",
+      "slug": "chegul-passo-cimirlo-marzola",
+      "gloss": "a loop on the Marzola above Trento from the Passo Cimirlo, up the steep SAT path 411 along the 19th-century Austrian line of trenches and forts to the Chegul, looking over the Valsugana and the Lago di Caldonazzo, and down on SAT 413 past the Fontana dei Gai and the Busa Granda"
+    },
+    "cembra-coast-to-coast": {
+      "name": "Val di Cembra coast to coast",
+      "slug": "val-di-cembra-coast-to-coast",
+      "gloss": "a loop across the Val di Cembra from Cembra, down through terraced vineyards to a footbridge over the Avisio, up path E463 to Piazzole and Sevignano, through the woods past the Segonzano earth pyramids to Piazzo, and back over the Ponte dell’Amicizia and along the river"
+    },
+    "valda-lago-di-valda": {
+      "name": "Lago di Valda bog from Valda",
+      "slug": "lago-di-valda-torbiera-da-valda",
+      "gloss": "a loop from Valda in the upper Val di Cembra up to the meadows and old rural houses of Le Bornie, through larch woods to the Lago di Valda, a high peat bog in the Prati di Monte provincial reserve, and back past an old wolf trap and a lime kiln"
+    },
+    "valfloriana-ischiazza": {
+      "name": "Ischiazza ghost village from Pradel",
+      "slug": "paese-fantasma-ischiazza-da-pradel",
+      "gloss": "a walk from Pradel in Valfloriana down an old paved mule track to the ruins of Ischiazza, a village on the Avisio abandoned after the 1966 flood, along the river for about 1 km and back up the same way"
+    },
+    "fiemme-cascata-di-cavalese-salanzada": {
+      "name": "From Masi di Cavalese to the Cascata di Cavalese by Malga Salanzada",
+      "slug": "masi-di-cavalese-malga-salanzada-cascata-di-cavalese",
+      "gloss": "a loop from Masi di Cavalese up through the pine and larch woods to the pastures of Malga Salanzada, down the Val Moena track to the 20-metre Cascata di Cavalese, and back along the valley floor"
+    },
+    "cembra-piramidi-di-segonzano-terrazzo": {
+      "name": "Up to the viewing terrace over the Piramidi di Segonzano",
+      "slug": "piramidi-di-segonzano-terrazzo-panoramico",
+      "gloss": "a short climb through the woods from the kiosk below the Piramidi di Segonzano to the wide viewing terrace over the second group of earth pyramids, towers of earth and sand capped with porphyry boulders, and back the same way"
+    },
+    "valsugana-malghe-alta-val-calamento": {
+      "name": "The malghe of the upper Val Calamento, from Malga Valtrighetta",
+      "slug": "alta-val-calamento-malga-cagnon",
+      "gloss": "the forest road from Malga Valtrighetta up the upper Val Calamento, through pastures dotted with huts to Malga Cagnon di Sotto and on past the Campìo bog to Malga Cagnon di Sopra below Monte Croce, and back the same way"
+    },
+    "valsugana-vezzena-anello-verle": {
+      "name": "The malghe loop around the Verle hill on the Vezzena plateau",
+      "slug": "altopiano-di-vezzena-anello-del-verle",
+      "gloss": "a gentle loop from Passo Vezzena along the Via dei Forti past the First World War fort of Busa Verle, then on farm tracks across the alpine pastures and malghe of the Vezzena plateau around the Verle hill, to the sound of cowbells"
+    },
+    "valsugana-riserva-fontanazzo-selva": {
+      "name": "The ponds of the Fontanazzo nature reserve at Selva di Grigno",
+      "slug": "riserva-naturale-fontanazzo-selva-di-grigno",
+      "gloss": "a short, flat loop on the valley floor at Selva di Grigno through the Fontanazzo nature reserve, a wetland of alder and willow woods, springs and restored ponds beside the river Brenta"
+    },
+    "viamala-lueschersee-glaspass": {
+      "name": "Lüschersee and Glaspass loop",
+      "slug": "lueschersee-glaspass-loop-tschappina",
+      "gloss": "a short loop on the Heinzenberg above Thusis, from Obergmeind in Tschappina up through the woods to the Lüschersee, a little mountain lake, over the Bruchalp to the Glaspass and back through the woods"
+    },
+    "sierre-miege-bisse-neuf-venthone": {
+      "name": "Bisse-Neuf loop from Miège by Venthône",
+      "slug": "miege-bisse-neuf-venthone-loop",
+      "gloss": "a loop above Sierre from the wine village of Miège, up through the vineyards and the Planige pine forest to the chapel of Proprija, along the old Bisse-Neuf water channel to the medieval village of Venthône and back through the castle vineyard"
+    },
+    "interlaken-schwanden-blueme-loop": {
+      "name": "Blueme tower loop from Schwanden",
+      "slug": "schwanden-blueme-tower-loop-sigriswil",
+      "gloss": "a loop above Lake Thun from Schwanden, above Sigriswil, up the old forest road through the Cheerwald to the Blueme lookout tower, and back over the Schwändiblueme, Hinterport and the Tschingelallmi pastures on the panoramic path"
+    },
+    "interlaken-axalp-woodcarvers-trail": {
+      "name": "Woodcarvers’ trail from Axalp to the Hinterburgseeli",
+      "slug": "axalp-woodcarvers-trail-hinterburgseeli-and-back",
+      "gloss": "a short walk high above Lake Brienz from the Axalp postbus terminus, past dozens of wooden sculptures carved from storm-felled stumps, through alpine pastures and open mountain woods down to the little Hinterburgseeli lake, and back the same way"
+    },
+    "ponte-conseria-passo-cinque-croci": {
+      "name": "Passo Cinque Croci from Ponte Conseria",
+      "slug": "passo-cinque-croci-val-campelle",
+      "gloss": "a loop from Ponte Conseria at the head of the Val Campelle up forest roads through larch woods and pastures to the Passo Cinque Croci, with its row of crosses facing the Lagorai and Cima d’Asta, and down past the Rifugio Malga Conseria on SAT path 326"
+    },
+    "palu-del-fersina-lago-di-erdemolo": {
+      "name": "Lago di Erdemolo from Palù del Fersina",
+      "slug": "lago-di-erdemolo-palu-del-fersina",
+      "gloss": "a closed forest road and a mountain path from above Palù del Fersina in the Valle dei Mocheni, across the young Fersina and up through the meadow of Maso Erdemolo, to the small alpine lake of Erdemolo below the Pizzo Alto, and back the same way"
+    },
+    "palu-del-fersina-rifugio-sette-selle": {
+      "name": "Rifugio Sette Selle from Palù del Fersina",
+      "slug": "rifugio-sette-selle-palu-del-fersina",
+      "gloss": "a quiet road from Palù del Fersina to Frotten and SAT path 343 up past Laner and through the Intertol valley to the Rifugio Sette Selle, among the peaks of the Lagorai, and back the same way"
+    },
+    "sassom-monte-corno-battisti": {
+      "name": "Monte Corno Battisti from the Sassom car park",
+      "slug": "monte-corno-battisti-trambileno",
+      "gloss": "SAT path E122 from the Sassom car park above Trambileno through the wood and the meadows below Malga Zocchi to the Bocchetta Foxi, and on to the Selletta Battisti and the First World War summit of Monte Corno Battisti on the Pasubio, and back the same way"
+    },
+    "bindesi-rifugio-maranza": {
+      "name": "Rifugio Maranza from the Rifugio Bindesi",
+      "slug": "rifugio-maranza-bindesi-trento",
+      "gloss": "the shady mule track SAT 412 on the western slopes of the Marzola above Trento, from the Rifugio Bindesi past the Pian dei Bindesi park and the Sass del Carpen fork up to the meadow of the Rifugio Maranza, linking the town’s two historic huts, and back the same way"
+    },
     "seefeld-winterrundwanderung-moeserer-see": {
       "name": "Round the Möserer See from Mösern",
       "slug": "w27-winterrundwanderung-moeserer-see",

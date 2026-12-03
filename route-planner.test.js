@@ -356,6 +356,17 @@ describe('drawing interactions', () => {
     expect(lastSent(planner)).toEqual([46.50, 46.52]);
   });
 
+  test('the second click of a double click adds no point', async () => {
+    const planner = loadPlanner({ routeResult:okRoute, onLine:false });
+    const click = planner.map.handlers.click[0];
+    click({ lngLat:{ lat:46.50, lng:11.60 }, point:{ x:1, y:1 }, originalEvent:{ detail:1 } });
+    await flush();
+    const dots = planner.markers.length;
+    click({ lngLat:{ lat:46.50, lng:11.60 }, point:{ x:1, y:1 }, originalEvent:{ detail:2 } });
+    await flush();
+    expect(planner.markers.length).toBe(dots);
+  });
+
   test('with a menu open, a click on the map closes it and adds nothing', async () => {
     const planner = loadPlanner({ routeResult:okRoute, onLine:false });
     const click = await threePointsAndSelectLast(planner);
@@ -522,8 +533,8 @@ describe('drawing interactions', () => {
 
   test('a walk can be adjusted from its trail page, and the copy is never Verified', () => {
     // The trail page opens the planner on the walk itself.
-    // Edit route is the first item of the More menu, after Save.
-    expect(detailHtml).toMatch(/<a id="adjustWalkBtn" class="td2-btn-g" href="route-planner\.html"[^>]*><svg[^>]*>.*<\/svg><span data-i18n="page\.trail\.adjustWalk">Edit route<\/span><\/a>/);
+    // Edit route is an item of the More menu, after Save.
+    expect(detailHtml).toMatch(/<a id="adjustWalkBtn" class="td2-more-item" href="route-planner\.html"[^>]*><svg[^>]*>.*<\/svg><span data-i18n="page\.trail\.adjustWalk">Edit route<\/span><\/a>/);
     expect(detailHtml.indexOf('id="adjustWalkBtn"')).toBeGreaterThan(detailHtml.indexOf('id="detailSaveBtn"'));
     expect(detailHtml.indexOf('id="adjustWalkBtn"')).toBeGreaterThan(detailHtml.indexOf('<div class="td2-more-menu">'));
     expect(detailSource).toContain('adjustWalkBtn.href = `route-planner.html?trail=${encodeURIComponent(t.id)}`;');

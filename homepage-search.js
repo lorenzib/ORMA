@@ -39,16 +39,16 @@
   // ---- Preset "preview as" dogs, expressed as REAL profile objects so
   //      scoreTrail/effectiveOverrides read them with zero translation. ----
   var PRESETS = {
-    medium: { key: 'medium', name: t('hp.preset.medium.name', 'Medium dog'), sub: t('hp.preset.medium.sub', 'Guest default'), emoji: '🐾', badge: '🐾',
+    medium: { key: 'medium', name: t('hp.preset.medium.name', 'Medium dog'), sub: t('hp.preset.medium.sub', 'Guest default'), badge: '', badgeIcon: true,
               chipBg: 'var(--sage-dim)', chipColor: 'var(--ink)',
               profile: { name: 'Medium dog', breed: '', fitness: 'moderate', conditions: [], weightBand: '15-20' } },
-    rufus:  { key: 'rufus', name: 'Rufus', sub: t('hp.preset.rufus.sub', 'Large · heat-sensitive'), emoji: '🐕', badge: 'R',
+    rufus:  { key: 'rufus', name: 'Rufus', sub: t('hp.preset.rufus.sub', 'Large · heat-sensitive'), badge: 'R',
               chipBg: 'var(--accent)', chipColor: '#fff',
               profile: { name: 'Rufus', breed: '', fitness: 'moderate', conditions: ['heat'], weightBand: '30-40' } },
-    bella:  { key: 'bella', name: 'Bella', sub: t('hp.preset.bella.sub', 'Small · takes it easy'), emoji: '🐕', badge: 'B',
+    bella:  { key: 'bella', name: 'Bella', sub: t('hp.preset.bella.sub', 'Small · takes it easy'), badge: 'B',
               chipBg: '#8A5A16', chipColor: '#fff',
               profile: { name: 'Bella', breed: '', fitness: 'low', conditions: [], weightBand: '5-10' } },
-    milo:   { key: 'milo', name: 'Milo', sub: t('hp.preset.milo.sub', 'High energy'), emoji: '🐕', badge: 'M',
+    milo:   { key: 'milo', name: 'Milo', sub: t('hp.preset.milo.sub', 'High energy'), badge: 'M',
               chipBg: 'var(--success)', chipColor: '#fff',
               profile: { name: 'Milo', breed: '', fitness: 'high', conditions: [], weightBand: '15-20' } },
   };
@@ -119,6 +119,7 @@
     guestCta: document.getElementById('hpGuestCta'),
     guestCtaLabel: document.getElementById('hpGuestCtaLabel'),
     content: document.getElementById('hpContent'),
+    topWalks: document.getElementById('hpTopWalks'),
     wizard: document.getElementById('hpWizard'),
     wizBody: document.getElementById('hpWizBody'),
     wizStepLabel: document.getElementById('hpWizStepLabel'),
@@ -286,7 +287,7 @@
       ? window.DoloPawsDiscoveryState.trailHref(t.id, canonicalBrowseState())
       : 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(t.id) : (t.id)));
   }
-  function valleyOf(t) { return t.valley || t.area || ''; }
+  function valleyOf(t) { return t.valley ? tx(t.valley) : (t.area || ''); }
 
   function filterCount() {
     return [state.duration !== 'day', state.dist !== 'any', state.diff !== 'any', state.terrain !== 'any',
@@ -400,6 +401,12 @@
     if (!collections.length) collections = all;
     if (!collections.length) return null;
     var now = new Date();
+    // Only collections that suit this month take a week (audit finding 6).
+    if (typeof catalogue.fitsMonth === 'function') {
+      var month = now.getMonth() + 1;
+      var seasonal = collections.filter(function (c) { return catalogue.fitsMonth(c, month); });
+      if (seasonal.length) collections = seasonal;
+    }
     var wk = Math.floor((now - new Date(now.getFullYear(), 0, 1)) / (7 * 86400000));
     return collections[wk % collections.length];
   }
@@ -417,7 +424,6 @@
   function renderDogPill() {
     var m = dogMeta();
     el.dogLabel.textContent = m.name;
-    el.dogEmoji.textContent = m.emoji;
   }
 
   function renderDogMenu() {
@@ -426,7 +432,7 @@
       var m = k === 'custom' ? state.custom.meta : PRESETS[k];
       var check = k === state.dog ? '<span class="hp-menu-check">✓</span>' : '';
       return '<button type="button" class="hp-menu-item" data-dog="' + k + '">' +
-        '<span class="hp-menu-avatar" style="background:' + m.chipBg + ';color:' + m.chipColor + '">' + esc(m.badge) + '</span>' +
+        '<span class="hp-menu-avatar" style="background:' + m.chipBg + ';color:' + m.chipColor + '">' + (m.badgeIcon ? (window.ormaDogAvatarSvg || '') : esc(m.badge)) + '</span>' +
         '<span style="flex:1"><span class="hp-mi-name">' + esc(m.name) + '</span><span class="hp-mi-sub">' + esc(m.sub) + '</span></span>' +
         check + '</button>';
     }).join('');
@@ -461,6 +467,10 @@
   }
 
   function renderGuestBar() {
+    // On phones the bar is one strip with one sentence (homepage-editorial.css):
+    // the sub line when no dog is chosen, the title once one is.
+    var bar = el.guestTitle && el.guestTitle.closest('.hp-guestbar');
+    if (bar) bar.setAttribute('data-guest-state', state.dog === 'custom' && state.custom ? 'custom' : state.dog === 'medium' ? 'medium' : 'preview');
     if (state.dog === 'custom' && state.custom) {
       var custom = { name: state.custom.meta.name };
       el.guestTitle.textContent = t('hp.guest.custom.title', 'Scores are personalised for {name}.', custom);
@@ -533,7 +543,7 @@
     }
     el.suggest.innerHTML =
       '<div class="hp-sug-head"><span class="hp-sug-kick">' +
-        '<span class="hp-sug-chip" style="background:' + m.chipBg + ';color:' + m.chipColor + '">' + esc(m.badge) + '</span>' +
+        '<span class="hp-sug-chip" style="background:' + m.chipBg + ';color:' + m.chipColor + '">' + (m.badgeIcon ? (window.ormaDogAvatarSvg || '') : esc(m.badge)) + '</span>' +
         tr('hp.sug.topFor', 'Top matches for {name}', { name: esc(m.name) }) + '</span><span class="hp-sug-count">' + countTxt + '</span></div>' +
       list.slice(0, 5).map(function (entry, index) {
         var t = entry.t, s = entry.score, ti = tier(s), df = difficulty(t);
@@ -705,6 +715,11 @@
       text: tx('We compare the route with those limits, then show the match score, the cautions that matter and why they matter.') },
   ];
 
+  // The phone layout, as the homepage's CSS draws it (700 px and under).
+  function phoneLayout() {
+    return !!(window.matchMedia && window.matchMedia('(max-width: 700px)').matches);
+  }
+
   function renderContent() {
     if (state.searched) {
       var list = rankedList();
@@ -719,6 +734,7 @@
           '<p>' + esc(tr('hp.results.emptyHint', 'Try widening your distance or clearing a filter.')) + '</p>' +
           '<button type="button" class="hp-search-btn" data-action="reset">' + esc(tr('hp.sug.reset', 'Reset filters')) + '</button></div>';
       }
+      if (el.topWalks) { el.topWalks.innerHTML = ''; el.topWalks.hidden = true; }
       el.content.innerHTML =
         '<div class="hp-results-head"><div><div class="hp-results-title">' + title + '</div>' +
         '<div class="hp-results-sub">' + sub + '</div></div>' +
@@ -767,7 +783,8 @@
           '<p class="hp-how-sub">' + esc(tx('We assess the trail first, then compare its terrain and conditions with your dog’s needs to explain the match.')) + '</p></div></div>' +
           '<div class="hp-how-grid">' + how + '</div>' +
           '<a class="hp-how-link" href="how-scoring-works.html">' + esc(tx('See how ORMA assesses a trail →')) + '</a>' +
-        '</section>' +
+        '</section>';
+      var featuredHtml =
         '<section class="hp-featured" aria-labelledby="hpFeaturedTitle">' +
           '<div class="hp-coll-head"><div>' +
             '<div class="hp-kick hp-kick-left">' + esc(tx('Featured this week')) + '</div>' +
@@ -777,6 +794,17 @@
           '<div class="hp-coll-grid">' + feat.map(ccardHtml).join('') + '</div>' +
           '<a class="hp-how-link hp-featured-collection-cta" href="' + featCollectionHref + '">' + esc(featCollectionCta) + '</a>' +
         '</section>';
+      // Audit 12: on a phone the week's walks sit above the map, so the first
+      // screen shows walks; elsewhere they stay at the end of the page.
+      var walksFirst = !!(el.topWalks && phoneLayout());
+      if (walksFirst) {
+        el.topWalks.innerHTML = featuredHtml;
+        el.topWalks.hidden = false;
+      } else if (el.topWalks) {
+        el.topWalks.innerHTML = '';
+        el.topWalks.hidden = true;
+      }
+      if (!walksFirst) el.content.insertAdjacentHTML('beforeend', featuredHtml);
     }
   }
 
@@ -929,6 +957,7 @@
         .sort(function (a, b) { return b.score - a.score; });
       var dogName = state.custom ? state.custom.meta.name : ((w.name || '').trim() || yourDog());
       var backToTrail = /^(?:trail\.html|trails\/)/.test(wizardReturn());
+      var backToPage = !backToTrail && !!wizardReturn() && !/^browse-trails\.html/.test(wizardReturn());
       el.wizStepLabel.textContent = t('hp.wizard.done.step', 'Your matches');
       el.wizTitle.textContent = t('hp.wizard.done.title', '{name}’s profile is ready', { name: dogName });
       el.wizBars.forEach(function (b) { if (b) b.className = 'on'; });
@@ -942,8 +971,8 @@
             '<strong style="color:' + ti.color + '">' + entry.score + '%</strong></a>';
         }).join('') + '</div>' +
         '<div class="hp-wiz-payoff-actions">' +
-          '<button type="button" id="hpSaveAndBrowseBtn" class="hp-search-btn">' + esc(backToTrail ? t('hp.wizard.done.saveTrail', 'Save profile and go back to the trail') : t('hp.wizard.done.save', 'Save profile and see all matches')) + '</button>' +
-          '<button type="button" id="hpBrowseWithoutSavingBtn" class="hp-wiz-secondary">' + esc(backToTrail ? t('hp.wizard.done.backTrail', 'Back to the trail without saving') : t('hp.wizard.done.browse', 'See all matches without saving')) + '</button>' +
+          '<button type="button" id="hpSaveAndBrowseBtn" class="hp-search-btn">' + esc(backToTrail ? t('hp.wizard.done.saveTrail', 'Save profile and go back to the trail') : backToPage ? t('hp.wizard.done.savePage', 'Save profile and go back') : t('hp.wizard.done.save', 'Save profile and see all matches')) + '</button>' +
+          '<button type="button" id="hpBrowseWithoutSavingBtn" class="hp-wiz-secondary">' + esc(backToTrail ? t('hp.wizard.done.backTrail', 'Back to the trail without saving') : backToPage ? t('hp.wizard.done.backPage', 'Go back without saving') : t('hp.wizard.done.browse', 'See all matches without saving')) + '</button>' +
         '</div>' +
         '<p class="hp-wiz-device-note">' + esc(t('hp.wizard.done.note', 'Without an account, this profile stays only on this device.')) + '</p>' +
       '</div>';
@@ -990,7 +1019,7 @@
   function wizardReturn() {
     var next = new URLSearchParams(window.location.search).get('next') || '';
     if (/^(?:[a-z]+:|\/\/|\/)/i.test(next)) return '';
-    return /^(?:(?:trail|browse-trails|compare|saved|journal|collections|safety-guide)\.html|(?:trails|guides)\/[a-z0-9-]+\.html)(?:\?[^#]*)?(?:#.*)?$/i.test(next) ? next : '';
+    return /^(?:(?:trail|browse-trails|compare|saved|journal|collections|collection|safety-guide|route-planner|downloads|how-scoring-works)\.html|(?:trails|guides)\/[a-z0-9-]+\.html)(?:\?[^#]*)?(?:#.*)?$/i.test(next) ? next : '';
   }
   function summaryRow(k, v) { return '<div class="hp-wiz-summary-row"><span>' + esc(k) + '</span><b>' + esc(v) + '</b></div>'; }
 
@@ -1027,7 +1056,7 @@
   var SIZE_FROM_BAND = { u5: 'small', '5-10': 'small', '10-15': 'medium', '15-20': 'medium' };
   function customMeta(name, size, energy, heat) {
     return {
-      key: 'custom', name: name, emoji: '⭐',
+      key: 'custom', name: name, 
       sub: sizeLabel(size) + ' · ' + energySummary(energy).toLowerCase() + (heat ? ' · ' + t('hp.wizard.chip.heat', 'heat-sensitive') : ''),
       badge: name.charAt(0).toUpperCase(), chipBg: 'var(--ink)', chipColor: '#fff',
     };
@@ -1178,7 +1207,7 @@
       runSearch();
     });
 
-    el.content.addEventListener('click', function (e) {
+    var onContentClick = function (e) {
       var nav = e.target.closest('[data-href]');
       if (nav) { window.location.href = nav.getAttribute('data-href'); return; }
       var act = e.target.closest('[data-action]');
@@ -1207,7 +1236,16 @@
         if (state.dog === 'custom' && window.DoloPawsAuthUI) window.DoloPawsAuthUI.openSignup();
         else openWizard();
       }
-    });
+    };
+    el.content.addEventListener('click', onContentClick);
+    if (el.topWalks) el.topWalks.addEventListener('click', onContentClick);
+    // Turning a phone or resizing a window across 700 px moves the walks.
+    if (window.matchMedia) {
+      var phoneQuery = window.matchMedia('(max-width: 700px)');
+      var onLayout = function () { if (!state.searched) renderContent(); };
+      if (phoneQuery.addEventListener) phoneQuery.addEventListener('change', onLayout);
+      else if (phoneQuery.addListener) phoneQuery.addListener(onLayout);
+    }
 
     el.guestCta.addEventListener('click', function () {
       if (state.dog === 'custom') window.location.href = 'browse-trails.html';

@@ -206,7 +206,11 @@
       .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   }
   function renderAreaFilters(){
-    countrySelect.replaceChildren(...COUNTRIES.map(item => option(item, countForCountry(item.value))));
+    // Audit 5: a place with no collection is not offered (it was listed as
+    // "Austria (0)"), unless it is the one already chosen.
+    countrySelect.replaceChildren(...COUNTRIES
+      .filter(item => item.value === 'all' || item.value === country || countForCountry(item.value) > 0)
+      .map(item => option(item, countForCountry(item.value))));
     countrySelect.value = country;
     countryDropdown.refresh();
     compactAreaTrigger(countrySelect);
@@ -214,18 +218,25 @@
     const manifestRegions = window.DoloPawsRegionManifest && window.DoloPawsRegionManifest.regions;
     const availableRegions = REGIONS.filter(item => item.value === 'all'
       || ((country === 'all' || item.countryCode === country)
-        && (!manifestRegions || !manifestRegions[item.value] || manifestRegions[item.value].trailCount > 0 || item.value === region)));
+        && (!manifestRegions || !manifestRegions[item.value] || manifestRegions[item.value].trailCount > 0 || item.value === region)
+        && (item.value === region || countForRegion(item.value) > 0)
+        // The Switzerland region is the Switzerland country: offered once.
+        && (item.value === region || !COUNTRIES.some(c => c.label === item.label))));
     regionSelect.replaceChildren(...availableRegions.map(item => option(item, countForRegion(item.value))));
     regionSelect.value = region;
     regionDropdown.refresh();
     compactAreaTrigger(regionSelect);
     const valleys = valleyEntries();
     if(valley !== 'all' && !valleys.some(([name]) => name === valley)) valley = 'all';
+    // The valleys appear once a region is picked (or a country with one).
+    const countryRegions = REGIONS.filter(item => item.value !== 'all' && item.countryCode === country);
+    const valleyShell = valleySelect.closest('.collection-area-filter');
+    if(valleyShell) valleyShell.hidden = !(region !== 'all' || countryRegions.length === 1 || valley !== 'all');
     const areaCollectionCount = api.all().filter(collection => (country === 'all' || collection.countryCode === country)
       && (region === 'all' || collection.region === region)).length;
     valleySelect.replaceChildren(
       option({ value:'all', label:tx('All valleys') }, areaCollectionCount),
-      ...valleys.map(([name, count]) => option({ value:name, label:name }, count)),
+      ...valleys.map(([name, count]) => option({ value:name, label:tx(name) }, count)),
     );
     valleySelect.value = valley;
     valleyDropdown.refresh();
@@ -294,7 +305,7 @@
     const meta = [
       difficultyLabel(trail.safetyLevel),
       Number.isFinite(trail.distance) ? `${num(trail.distance)} km` : null,
-      trail.valley || trail.area || null,
+      trail.valley ? tx(trail.valley) : (trail.area || null),
     ].filter(Boolean).join(' · ');
     return `<a class="collection-map-trail-card" href="${trailHref(trail)}">
       <span class="collection-map-trail-card__index" data-difficulty="${difficulty}">${index + 1}</span>
@@ -426,7 +437,7 @@
     const meta = [
       difficultyLabel(trail.safetyLevel),
       Number.isFinite(trail.distance) ? `${num(trail.distance)} km` : null,
-      trail.valley || trail.area || null,
+      trail.valley ? tx(trail.valley) : (trail.area || null),
     ].filter(Boolean).join(' · ');
     return `<a class="collection-inline-trail" href="${trailHref(trail)}" data-inline-map-trail="${esc(trail.id)}">
       <span class="collection-inline-trail__index" data-difficulty="${difficulty}" aria-label="${tx('Trail {n}: {difficulty}', { n:index + 1, difficulty:esc(difficultyLabel(trail.safetyLevel)) })}">${index + 1}</span>

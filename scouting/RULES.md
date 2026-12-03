@@ -12,6 +12,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - Liguria has its region since lorenzib/ORMA#1651 (28 Nov). Add a locality row when a walk reaches a new valley.
   - Riviera walks that start on the coast and climb the coastal hills (Portofino, Palmaria, Cinque Terre and Levanto, Finale, Chiavari, Celle Ligure, Deiva Marina) are in scope (owner, 1 Dec 2026: "Yes, coastal hills too"). All the usual rules apply: check the park and commune dog rules (summer beach bans are not walk bans), and the roads rule in the coastal villages.
   - The Monferrato hills (Sacro Monte di Crea and the like) are in scope like the Piedmont foothills (owner, 1 Dec 2026).
+  - The Langhe and Roero wine hills are in scope like the Monferrato (owner, 2 Dec 2026): official lines and the usual checks; Gran Traversata delle Langhe (GTL) and Bar-to-Bar stages are walked there and back like other multi-day stages.
 - **Sources:** official tourist boards, parks and public bodies only. On Outdooractive, the "Responsible for this content" publisher must be one of these.
   - Private users don't count.
   - Neither do CAI sections, unless the owner adds them. Added so far: CAI Sampierdarena (Genoa) on Outdooractive (owner, 28 Nov 2026).
@@ -31,10 +32,13 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - Quiet asphalt lanes (OSM `unclassified`, `residential`, `service`) are fine for up to half the walk.
 - A walk with 300 m or more on tertiary or bigger roads is held. Crossings are fine.
 - An all-asphalt walk is held.
+- Held under this rule on 2 Dec 2026: Tegna (Locarno), 300 m on a secondary road; Via del Ceneri (Lugano), lanes 51% of the walk.
 
 ## Grade (T2 rule, 18 Nov)
 - OSM `sac_scale=mountain_hiking` (T2) is allowed. The walk gets a caution line giving the T2 length.
 - T3 or harder (`demanding_mountain_hiking` and above) holds the walk. So does a published grade of T3+ or EE.
+- Iron ladders or chains on the route hold the walk like T3 (Valle del Salto, Locarno, 2 Dec 2026).
+- **Dead-end via ferrata spur (owner, 3 Dec 2026):** a short dead-end spur to a via ferrata (or a T3+ stretch) on an official line is cut from the drawing. Build the walk with figures measured on the trimmed line and a caution line telling walkers not to take the spur (Ischiazza, Val di Cembra). A hard stretch on the through-route still holds the walk.
 
 ## One way (12 and 16 Nov, 1 Dec)
 - A walk the board publishes one way, with no return given, is sealed there and back on the same path:
@@ -45,15 +49,20 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - **Bus or train back (owner, 1 Dec 2026):** a one-way walk whose page suggests a bus or train back (the usual Swiss “Ritorno: con l’autobus da …” box) is built there and back on the same path, like any one-way walk. The transport line is information only and is never offered as the route. Size, roads, grade and photo are checked on the whole doubled line.
 - Variants, extensions and two-car returns are held. So is a walk that needs a lift to reach its start, or a lift on the route.
 - So is a walk that ends on a main road.
+- **Stop before the road (owner, 3 Dec 2026):** a walk that ends a few dozen metres along a main road is built with the line stopped where the path meets the road, figures measured. First case: Châtillon-sur-Cluses – Cluses (Haut-Giffre Tourisme), stopped at the Avenue de Châtillon.
+- A walk whose start can only be reached by boat is held like a lift start (Caprino and Cantine di Gandria on Lake Lugano, 2 Dec 2026).
 
 ## Variant wording
 - Hold the walk if its page offers a variant of the walk itself. Examples: "variante", "a seconda della variante scelta", an optional ending, "consigliato anche il giro ad anello".
 - "È possibile proseguire" (an onward option) is fine.
+- **Part of the route (owner, 3 Dec 2026):** wording that you can walk only part of a route is not a variant (Sentier des abeilles, Morgins).
+- **Optional extension (owner, 3 Dec 2026):** an optional extension beyond the walk (e.g. "variante prolungamento" to a hut) is not a variant: build the walk (Belle Etoile, Champéry, with its extension to Susanfe).
 
 ## Times
 - Use the board's time.
 - If the board gives no usable time, or the walk is doubled, use an ORMA-measured time and say so on the page.
 - If a page gives two different times, hold the walk.
+- **Two sets of figures (owner, 2 Dec 2026):** when a page gives two sets of figures (the header and the description disagree on km, time or climb) and one set matches the drawn line, build with that set and treat the other as a typo; quote both on the page. If neither matches the line, hold. First case: Pfyn-Finges Hügelweg (header 3.6 km / 1:30 / 106 m, description 3 km / 1 h / 150 m).
 - **Missing figures (owner, 2 Dec 2026):** an official walk that publishes its line but not all its figures (the Provincia di Alessandria pages give km and time but no climb) is built with ORMA-measured figures for what is missing (EU-DEM 25 m, DIN 33466), and the page says which figures are measured.
 - **Line-only official walks (owner, 2 Dec 2026):** when an official board publishes a walk's line but no km, climb or time (the first case is the Comune di Malcesine's visitmalcesine.com), the walk may be built with ORMA-measured km, climb and time. The page says the figures are measured.
 - **Trail-running pages (owner, 2 Dec 2026):** a board's trail-running page for a route that is also a walk uses the board's line, km and climb, with an ORMA-measured walking time (the running time is never shown). The page says the time is measured.
@@ -75,6 +84,8 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - a mandatory lead.
 - Never write "Dogs allowed", or that no rule was found.
 - A real ban on the route (e.g. national park core zones) means the walk isn't built. Flag it.
+- **Reserve decrees win (owner, 3 Dec 2026):** a nature reserve decree that bans dogs holds the walk even when tourist pages say dogs on a lead are fine (Le Frenalay, Réserve naturelle de Sixt-Fer-à-Cheval).
+- A seasonal ban on the route does not hold the walk: build it with that season ban as a `dogRules` entry in `data/road-seasons.json`, so the months with no allowed day show as not for dogs (owner, 2 Dec 2026: Lago di Tret).
 - Check these for every walk: the commune's police or animal regulation, park rules, and Natura 2000 measures. Give a source for each.
 - A ban on land beside the path (meadows, churchyards, lakes) is not a walk ban. Gardens are.
 

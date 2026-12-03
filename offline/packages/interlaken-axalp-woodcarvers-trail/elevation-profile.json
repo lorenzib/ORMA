@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "interlaken-axalp-woodcarvers-trail",
+  "distanceKm": 5.5,
+  "ascentM": 189,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1530
+    },
+    {
+      "km": 0.4,
+      "elev": 1530
+    },
+    {
+      "km": 0.8,
+      "elev": 1524
+    },
+    {
+      "km": 1.2,
+      "elev": 1550
+    },
+    {
+      "km": 1.7,
+      "elev": 1548
+    },
+    {
+      "km": 2.1,
+      "elev": 1606
+    },
+    {
+      "km": 2.5,
+      "elev": 1556
+    },
+    {
+      "km": 2.9,
+      "elev": 1556
+    },
+    {
+      "km": 3.3,
+      "elev": 1594
+    },
+    {
+      "km": 3.8,
+      "elev": 1548
+    },
+    {
+      "km": 4.1,
+      "elev": 1556
+    },
+    {
+      "km": 4.6,
+      "elev": 1507
+    },
+    {
+      "km": 5,
+      "elev": 1533
+    },
+    {
+      "km": 5.4,
+      "elev": 1534
+    },
+    {
+      "km": 5.5,
+      "elev": 1530
+    }
+  ]
+}

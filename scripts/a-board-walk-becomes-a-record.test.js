@@ -6,7 +6,7 @@ const path = require('path');
 const vm = require('vm');
 const { spawnSync } = require('child_process');
 const {
-  ROUTES_FILE, meters, densify, coverage, parseGuide, buildGraph, matchGuide, judge, main,
+  ROUTES_FILE, meters, densify, coverage, parseGuide, buildGraph, snapToWay, matchGuide, judge, main,
 } = require('./build-board-line');
 const { boardEntry } = require('./promote-osm-trails');
 const { DEFAULT_FILES } = require('./load-production-trails');
@@ -150,6 +150,18 @@ describe('the line is drawn on OSM ways along the guide', () => {
     expect(drawn.ways).toEqual([910]);
   });
 
+  test('a forest road closed to traffic but open on foot is walked; one closed to walkers is not', () => {
+    // The Candaglia forest road in the Cansiglio is tagged access=no, foot=yes:
+    // the Alpago Natura walk follows it, so dropping it made the walk undrawable.
+    const node = (id, k) => ({ type: 'node', id, lat: BASE[0] + k * 0.0009, lon: BASE[1] });
+    const elements = [node(1, 0), node(2, 1), node(3, 2),
+      { type: 'way', id: 1, nodes: [1, 2], tags: { highway: 'track', access: 'no', foot: 'yes' } },
+      { type: 'way', id: 2, nodes: [2, 3], tags: { highway: 'track', access: 'no' } },
+      { type: 'way', id: 3, nodes: [1, 3], tags: { highway: 'path', access: 'yes', foot: 'no' } }];
+    const graph = buildGraph([{ elements }]);
+    expect([...graph.ways.keys()]).toEqual([1]);
+  });
+
   test('and nothing drawn is never a walk', () => {
     expect(judge(GUIDE, [], lengthKm)).toMatchObject({ keep: false, reasons: ['nothing was drawn'] });
   });
@@ -168,6 +180,54 @@ describe('the line is drawn on OSM ways along the guide', () => {
     const answer = grid();
     for (const element of answer.elements) if (element.type === 'way') element.tags.highway = 'motorway';
     expect(matchGuide(buildGraph([answer]), GUIDE).refused).toMatch(/no OSM path/);
+  });
+});
+
+describe('a straight path with nodes far apart is still found', () => {
+  // OSM puts nodes only where a way bends: a straight valley path 1.2 km long
+  // has nodes every 300 m, so a guide point in the middle of a stretch is
+  // 150 m from any node but a few metres from the path itself.
+  const STRAIGHT_LNG = 0.0039;   // ~300 m at this latitude
+  function straight() {
+    const elements = [];
+    for (let j = 0; j < 5; j += 1) elements.push({ type: 'node', id: 2000 + j, lat: BASE[0], lon: BASE[1] + j * STRAIGHT_LNG });
+    elements.push({ type: 'way', id: 77, nodes: [2000, 2001, 2002, 2003, 2004], tags: { highway: 'track', surface: 'gravel' } });
+    return { elements };
+  }
+  const along = (j, offset = 0) => [BASE[0] + offset, BASE[1] + j * STRAIGHT_LNG];
+
+  test('a guide point far from every node snaps to the way between them', () => {
+    const graph = buildGraph([straight()]);
+    const id = snapToWay(graph, along(1.5, 0.00008), 50);   // ~9 m off the track, 150 m from a node
+    expect(id).not.toBeNull();
+    const coord = graph.nodes.get(id);
+    expect(meters(coord, along(1.5))).toBeLessThan(1);
+    // the segment is split in two halves of the same way, which sum to the whole
+    const halves = graph.adjacency.get(id);
+    expect(halves.map(e => e.way)).toEqual([77, 77]);
+    expect(halves.reduce((sum, e) => sum + e.length, 0)).toBeCloseTo(meters(along(1), along(2)), 3);
+    expect(graph.adjacency.get(2001).some(e => e.to === 2002)).toBe(false);
+  });
+
+  test('so a walk on that path is drawn instead of refused', () => {
+    const guide = [along(0.5, 0.00008), along(3.5, 0.00008)];   // starts and ends mid-stretch
+    const drawn = matchGuide(buildGraph([straight()]), guide);
+    expect(drawn.refused).toBeUndefined();
+    expect(drawn.ways).toEqual([77]);
+    expect(drawn.meters).toBeGreaterThan(890);
+    expect(drawn.meters).toBeLessThan(910);
+    expect(judge(guide, drawn.line, Math.round(drawn.meters / 100) / 10).keep).toBe(true);
+  });
+
+  test('but not when the way itself is more than 50 m off', () => {
+    expect(snapToWay(buildGraph([straight()]), along(1.5, 0.0006), 50)).toBeNull();   // ~67 m off
+  });
+
+  test('and a walk whose points are near nodes is drawn exactly as before, with no split', () => {
+    const graph = buildGraph([grid()]);
+    const drawn = matchGuide(graph, GUIDE);
+    expect(graph.splits).toBeUndefined();
+    expect(drawn.line.every(p => [...graph.nodes.values()].includes(p))).toBe(true);
   });
 });
 

@@ -6,7 +6,11 @@
 // that rides a lift gets them in trail.season.lifts:
 //
 //   { id, name, required, periods: [{from: 'MM-DD', to: 'MM-DD'}], shutMonths,
-//     datesFor, operator, url, accessedAt, climbM? }
+//     datesFor, operator, url, accessedAt, climbM?, winterSource? }
+//
+// When the summer and winter dates come from different pages, the lift keeps
+// the summer page in url/operator/accessedAt and the winter page in
+// `winter: {operator, url, accessedAt}`; the walk page then links both.
 //
 // A lift runs in a month when it runs for at least half of it: a gondola that
 // opens on 30 May runs in June, not in May. `shutMonths` are the months it does
@@ -68,6 +72,11 @@ function validateLift(id, lift){
   if(lift.knownMonths !== undefined && !(Array.isArray(lift.knownMonths) && lift.knownMonths.every(m => Number.isInteger(m) && m >= 1 && m <= 12))){
     throw new Error(`Lift ${id} has bad knownMonths`);
   }
+  if(lift.winter !== undefined){
+    const w = lift.winter;
+    if(!w || !/^https:\/\//.test(w.url || '')) throw new Error(`Lift ${id} has a winter source with no url`);
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(w.accessedAt || '')) throw new Error(`Lift ${id} has a winter source with no read-on date`);
+  }
   for(const key of ['valleyM', 'topM']){
     if(lift[key] !== undefined && !(Number.isFinite(lift[key]) && lift[key] > 0)) throw new Error(`Lift ${id} has a bad ${key}`);
   }
@@ -102,6 +111,7 @@ function applyLiftSeasons(trails, artifact){
         datesFor: lift.datesFor, operator: lift.operator || '', url: lift.url, accessedAt: lift.accessedAt,
         // A lift that runs all year, closing only on days the operator posts.
         ...(lift.allYear ? { allYear: true } : {}),
+        ...(lift.winter ? { winterSource: { operator: lift.winter.operator || '', url: lift.winter.url, accessedAt: lift.winter.accessedAt } } : {}),
       };
       if(lift.valleyM && lift.topM && lift.topM > lift.valleyM) record.climbM = Math.round((lift.topM - lift.valleyM) / 10) * 10;
       return record;

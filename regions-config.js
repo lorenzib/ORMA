@@ -106,6 +106,7 @@
     ['Faver (Altavalle)', 46.1880, 11.2350, 'Val di Cembra', 'dolomites', 'trentino'],
     ['Grumes (Altavalle)', 46.2210, 11.2930, 'Val di Cembra', 'dolomites', 'trentino'],
     ['Montesover (Sover)', 46.2232, 11.3376, 'Val di Cembra', 'dolomites', 'trentino'],
+    ['Valda (Altavalle)', 46.2071, 11.2651, 'Val di Cembra', 'dolomites', 'trentino'],
     // Keeps the walks above Valfloriana in Fiemme now Montesover is listed.
     ['Malga Sass (Valfloriana)', 46.2009, 11.3787, 'Val di Fiemme – Latemar', 'dolomites', 'trentino'],
     ['Tambre / Alpago', 46.0973, 12.4389, 'Alpago', 'dolomites', 'belluno'],
@@ -124,6 +125,10 @@
     ['Vigo di Ton (Ton)', 46.2653, 11.0879, 'Val di Non', 'dolomites', 'trentino'],
     ['Fondo (Borgo d\'Anaunia)', 46.4370, 11.1380, 'Val di Non', 'dolomites', 'trentino'],
     ['Tret (Borgo d\'Anaunia)', 46.4786, 11.1368, 'Val di Non', 'dolomites', 'trentino'],
+    ['Ponte Conseria (Val Campelle, Scurelle)', 46.1611, 11.5289, 'Valsugana', 'dolomites', 'trentino'],
+    ['Palù del Fersina', 46.1295, 11.3539, 'Valsugana', 'dolomites', 'trentino'],
+    ['Sassom (Trambileno)', 45.8303, 11.1189, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Rifugio Bindesi (Trento)', 46.0363, 11.1542, 'Trento – Monte Bondone', 'dolomites', 'trentino'],
     ['Pinzolo', 46.1600, 10.7650, 'Val Rendena', 'dolomites', 'trentino'],
     ['Val Genova – Cascata Nardis', 46.1682, 10.7139, 'Val Rendena', 'dolomites', 'trentino'],
     ['Villa Rendena (Porte di Rendena)', 46.0640, 10.7120, 'Val Rendena', 'dolomites', 'trentino'],
@@ -136,6 +141,7 @@
     ['Pieve di Ledro', 45.8880, 10.7310, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Stenico', 46.0510, 10.8560, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Cadine (Trento)', 46.0880, 11.0700, 'Trento – Monte Bondone', 'dolomites', 'trentino'],
+    ['Passo Cimirlo (Trento)', 46.0676, 11.1846, 'Trento – Monte Bondone', 'dolomites', 'trentino'],
     ['Tenno', 45.9190, 10.8320, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Calavino (Madruzzo)', 46.0450, 10.9800, 'Valle dei Laghi', 'dolomites', 'trentino'],
     ['Rovereto', 45.8900, 11.0400, 'Vallagarina', 'dolomites', 'trentino'],
@@ -152,6 +158,8 @@
     ['Mezzolombardo', 46.2100, 11.0908, 'Piana Rotaliana', 'dolomites', 'trentino'],
     ['Albiano', 46.1403, 11.1939, 'Val di Cembra', 'dolomites', 'trentino'],
     ['Malga Bissina (Valdaone)', 46.0517, 10.5131, 'Giudicarie', 'dolomites', 'trentino'],
+    ['Val Campelle – Ponte Rio Caserine (Scurelle)', 46.1488, 11.5195, 'Valsugana', 'dolomites', 'trentino'],
+    ['Monte Casale – Le Quadre (Comano Terme)', 46.0290, 10.9150, 'Giudicarie', 'dolomites', 'trentino'],
 
     // ---- Savoy ----
     ['Chamonix-Mont-Blanc', 45.9237, 6.8694, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],
@@ -170,6 +178,7 @@
     ['Morzine', 46.1791, 6.7090, 'Chablais – Portes du Soleil', 'savoy', 'haute-savoie'],
     ['Avoriaz', 46.1912, 6.7742, 'Chablais – Portes du Soleil', 'savoy', 'haute-savoie'],
     ['Samoëns', 46.0826, 6.7266, 'Chablais – Portes du Soleil', 'savoy', 'haute-savoie'],
+    ['Châtillon-sur-Cluses', 46.0850, 6.5839, 'Chablais – Portes du Soleil', 'savoy', 'haute-savoie'],
     ['Thonon-les-Bains', 46.3705, 6.4784, 'Chablais – Portes du Soleil', 'savoy', 'haute-savoie'],
     ['Évian-les-Bains', 46.4009, 6.5877, 'Chablais – Portes du Soleil', 'savoy', 'haute-savoie'],
     ['Chambéry', 45.5646, 5.9178, 'Chambéry – Bauges', 'savoy', 'savoie'],
@@ -359,6 +368,7 @@
     ['Vella (Val Lumnezia)', 46.7170, 9.1720, 'Surselva', 'switzerland', 'graubuenden'],
     ['Valendas', 46.7880, 9.2830, 'Surselva', 'switzerland', 'graubuenden'],
     ['Splügen', 46.5510, 9.3220, 'Rheinwald – Splügen', 'switzerland', 'graubuenden'],
+    ['Tschappina', 46.6900, 9.3650, 'Heinzenberg – Glaspass', 'switzerland', 'graubuenden'],
     ['Mesocco', 46.3930, 9.2330, 'Mesolcina', 'switzerland', 'graubuenden'],
     // Ticino
     ['Fusio', 46.4450, 8.6620, 'Valle Maggia', 'switzerland', 'ticino'],
@@ -368,6 +378,8 @@
     ['San Carlo (Val Bavona)', 46.4040, 8.5130, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Cavergno', 46.3460, 8.6040, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Bignasco', 46.3380, 8.6080, 'Valle Maggia', 'switzerland', 'ticino'],
+    ['Schwanden (Sigriswil)', 46.7400, 7.7290, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Axalp', 46.7190, 8.0380, 'Lake Brienz – Axalp', 'switzerland', 'bern'],
     ['Avegno', 46.2040, 8.7460, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Ponte Brolla', 46.1880, 8.7530, 'Valle Maggia', 'switzerland', 'ticino'],
     ['Cevio', 46.3170, 8.6020, 'Valle Maggia', 'switzerland', 'ticino'],
@@ -386,11 +398,15 @@
     ['Olivone', 46.5300, 8.9430, 'Valle di Blenio', 'switzerland', 'ticino'],
     ['Lugano', 46.0040, 8.9510, 'Lugano', 'switzerland', 'ticino'],
     ['Mendrisio', 45.8700, 8.9810, 'Mendrisiotto', 'switzerland', 'ticino'],
+    ['Miège', 46.3110, 7.5470, 'Sierre – Noble-Contrée', 'switzerland', 'valais'],
+    ['Venthône', 46.3070, 7.5300, 'Sierre – Noble-Contrée', 'switzerland', 'valais'],
     // Bern (Bernese Oberland): village centres, so each walk lands in its own valley.
     ['Interlaken', 46.6863, 7.8632, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Leissigen', 46.6550, 7.7749, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Spiez', 46.6880, 7.6800, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Sigriswil', 46.7170, 7.7110, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
+    ['Sierre', 46.2920, 7.5350, 'Sierre – Pfyn-Finges', 'switzerland', 'valais'],
+    ['Salgesch', 46.3110, 7.5710, 'Sierre – Pfyn-Finges', 'switzerland', 'valais'],
     ['Iseltwald', 46.7115, 7.9640, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Wimmis', 46.6757, 7.6358, 'Simmental – Diemtigtal', 'switzerland', 'bern'],
     ['Oey (Diemtigtal)', 46.6593, 7.5763, 'Simmental – Diemtigtal', 'switzerland', 'bern'],
@@ -402,6 +418,13 @@
     ['Bergläger (Adelboden)', 46.4688, 7.5332, 'Adelboden – Frutigen', 'switzerland', 'bern'],
     ['Kandersteg', 46.4947, 7.6745, 'Kandersteg – Gasterntal', 'switzerland', 'bern'],
     ['Selden (Gasterntal)', 46.4451, 7.7249, 'Kandersteg – Gasterntal', 'switzerland', 'bern'],
+    ['Cully', 46.4888, 6.7298, 'Lavaux', 'switzerland', 'vaud'],
+    ['Epesses', 46.4911, 6.7484, 'Lavaux', 'switzerland', 'vaud'],
+    ['Rivaz', 46.4767, 6.7787, 'Lavaux', 'switzerland', 'vaud'],
+    ['Morgins', 46.2373, 6.8568, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],
+    ['Champoussin', 46.2050, 6.8640, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],
+    ['Val-d\'Illiez', 46.2030, 6.8900, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],
+    ['Champéry', 46.1776, 6.8700, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],
 
     // ---- Valle d'Aosta ----
     // Courmayeur and Chamonix are 15 km apart through the Mont Blanc tunnel,
@@ -482,6 +505,7 @@
     ['Chiusa di Pesio', 44.3230, 7.6730, 'Valle Pesio', 'piedmont', 'cuneo'],
     ['Certosa di Pesio', 44.2730, 7.6750, 'Valle Pesio', 'piedmont', 'cuneo'],
     ['Garessio', 44.2040, 8.0150, 'Val Tanaro', 'piedmont', 'cuneo'],
+    ['Santo Stefano Roero', 44.7901, 7.9388, 'Roero', 'piedmont', 'cuneo'],
     // Veneto outside the Belluno Dolomites: the Vicenza prealps (Pasubio,
     // Piccole Dolomiti, Val Leogra, Val Posina, Novegno). Belluno stays in the
     // Dolomites region.
