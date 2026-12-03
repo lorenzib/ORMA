@@ -363,6 +363,16 @@
     "pontedilegno-case-di-viso-scursai": {
       "dogRules": [
         "stelvio-zones-a-b"
+        ]
+      },
+    "tret-lago-di-tret-anello": {
+      "dogRules": [
+        "felixer-weiher-summer"
+      ]
+    },
+    "plazze-di-tret-giro-del-lago": {
+      "dogRules": [
+        "felixer-weiher-summer"
       ]
     }
   },
@@ -445,6 +455,24 @@
       "line": "This walk crosses zone B of the Stelvio National Park, in the Natura 2000 site IT2040044. There dogs are allowed only from 15 July to 15 September, on signed paths and on a lead; the rest of the year they are kept out of zones A and B.",
       "shutNote": "In {month} dogs are kept out of zone B of the Stelvio National Park, which this walk crosses: they may come only from 15 July to 15 September.",
       "partNote": "In {month} check the date: dogs may come on this walk only from 15 July to 15 September, on a lead."
+    },
+    "felixer-weiher-summer": {
+      "operator": "Comune di Senale-San Felice / Gemeinde Unsere Liebe Frau im Walde-St. Felix, dog regulation (Gemeindeverordnung über die Haltung und Führung von Hunden, amended 2023 and 2024), Art. 8 c.3–4 and its map annex",
+      "url": "https://www.comune.senalesanfelice.bz.it/system/web/GetDocument.ashx?cts=1714060848&fileId=859849",
+      "accessedAt": "2026-12-02",
+      "allowed": {
+        "from": {
+          "day": 1,
+          "month": 10
+        },
+        "to": {
+          "day": 31,
+          "month": 5
+        }
+      },
+      "line": "This walk reaches the Lago di Tret (Felixer Weiher), where Senale-San Felice keeps dogs out of the lake and out of the marked zone around it from 1 June to 30 September. The rest of the year dogs may come, on a lead of at most 1.5 m.",
+      "shutNote": "In {month} dogs are kept out of the marked zone at the Lago di Tret, which this walk crosses: they may come only from 1 October to 31 May.",
+      "partNote": "In {month} check the date: dogs may come on this walk only from 1 October to 31 May, on a lead."
     }
   }
 }

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valfloriana-ischiazza",
+  "distanceKm": 4.2,
+  "ascentM": 189,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 851
+    },
+    {
+      "km": 0.3,
+      "elev": 821
+    },
+    {
+      "km": 0.7,
+      "elev": 746
+    },
+    {
+      "km": 1,
+      "elev": 725
+    },
+    {
+      "km": 1.3,
+      "elev": 722
+    },
+    {
+      "km": 1.6,
+      "elev": 720
+    },
+    {
+      "km": 1.9,
+      "elev": 711
+    },
+    {
+      "km": 2.2,
+      "elev": 731
+    },
+    {
+      "km": 2.6,
+      "elev": 720
+    },
+    {
+      "km": 2.9,
+      "elev": 725
+    },
+    {
+      "km": 3.2,
+      "elev": 727
+    },
+    {
+      "km": 3.5,
+      "elev": 746
+    },
+    {
+      "km": 3.9,
+      "elev": 781
+    },
+    {
+      "km": 4.2,
+      "elev": 838
+    }
+  ]
+}
