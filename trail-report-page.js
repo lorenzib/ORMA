@@ -9,10 +9,11 @@
   let hazard='',severity='Moderate',photos=[];
   const locationField=document.getElementById('reportLocation'),submit=document.getElementById('submitReport'),photoInput=document.getElementById('reportPhotoInput'),photosEl=document.getElementById('reportPhotos'),status=document.getElementById('reportSubmitStatus');
   const hazardTypes={damage:'dangerous-terrain',livestock:'guard-dogs-livestock',water:'water-dry',blocked:'dangerous-terrain',other:'other'};
-  document.getElementById('reportTrail').textContent=name;document.getElementById('reportBack').href='trail.html?id='+encodeURIComponent(trail);document.getElementById('reportDone').href='trail.html?id='+encodeURIComponent(trail);
-  function sync(){submit.disabled=!(hazard&&locationField.value.trim());}
-  document.getElementById('hazardOptions').addEventListener('click',e=>{const b=e.target.closest('[data-value]');if(!b)return;hazard=b.dataset.value;document.querySelectorAll('.hazard-option').forEach(x=>x.classList.toggle('on',x===b));sync();});
-  document.getElementById('severity').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;severity=b.textContent;document.querySelectorAll('#severity button').forEach(x=>x.classList.toggle('on',x===b));});
+  document.getElementById('reportTrail').textContent=name;document.getElementById('reportBack').href='trail.html?id='+encodeURIComponent(trail);document.getElementById('reportDone').href='trail.html?id='+encodeURIComponent(trail);document.getElementById('reportCancel').href='trail.html?id='+encodeURIComponent(trail);document.getElementById('reportAgain').href='trail-report.html?trail='+encodeURIComponent(trail)+'&name='+encodeURIComponent(name);
+  const why=document.getElementById('reportWhy');
+  function sync(){submit.disabled=!(hazard&&locationField.value.trim());if(why)why.hidden=!submit.disabled;}
+  document.getElementById('hazardOptions').addEventListener('click',e=>{const b=e.target.closest('[data-value]');if(!b)return;hazard=b.dataset.value;document.querySelectorAll('#hazardOptions [data-value]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));sync();});
+  document.getElementById('severity').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;severity=b.textContent;document.querySelectorAll('#severity button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',String(x===b));});});
   locationField.addEventListener('input',sync);
   document.getElementById('addReportPhoto').addEventListener('click',()=>photoInput.click());
   photoInput.addEventListener('change',async()=>{const files=Array.from(photoInput.files).slice(0,4-photos.length);photoInput.value='';status.hidden=true;for(const file of files){try{photos.push(await window.DoloPawsTrailPhotoPrep.prepare(file));renderPhotos();}catch(error){status.textContent=error.message||tx('This photo could not be prepared.');status.hidden=false;}}});
@@ -21,13 +22,13 @@
   submit.addEventListener('click',async()=>{
     status.hidden=true;submit.disabled=true;submit.textContent=tx('Submitting…');
     if(!(window.DoloPawsCommunity&&window.DoloPawsCommunity.addFlag)){
-      status.textContent=tx('Account services are still loading. Please try again.');status.hidden=false;sync();return;
+      status.textContent=tx('Account services are still loading. Please try again.');status.hidden=false;submit.textContent=tx('Submit report');sync();return;
     }
     const note=document.getElementById('reportNotes').value.trim();
     const text=[severity,locationField.value.trim(),note].filter(Boolean).join(' · ').slice(0,300);
     const result=await window.DoloPawsCommunity.addFlag(trail,hazardTypes[hazard],null,text);
     if(!result.ok){
-      status.textContent=result.message||tx('This report could not be submitted.');status.hidden=false;sync();return;
+      status.textContent=result.message||tx('This report could not be submitted.');status.hidden=false;submit.textContent=tx('Submit report');sync();return;
     }
     let queued=result.queued?1:0;
     for(const photo of photos){
@@ -40,7 +41,7 @@
       if(photoResult.queued)queued++;
     }
     document.getElementById('reportMain').hidden=true;
-    document.getElementById('reportSuccess').hidden=false;
+    document.getElementById('reportSuccess').hidden=false;window.scrollTo(0,0);
     document.getElementById('reportSuccessCopy').textContent=queued
       ? tx('Your report is saved on this device and waiting to sync when you reconnect.')
       : tx('Your report for {name} is pending moderation. It will appear publicly only after approval.',{name});

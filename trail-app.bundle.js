@@ -2690,24 +2690,17 @@
     const host = document.createElement('div');
     host.innerHTML =
       '<div id="authModal" class="modal-overlay auth-modal-redesign" hidden role="dialog" aria-modal="true" aria-labelledby="authTitle">' +
+        // The task-form frame: a slim bar, then one narrow card. No photo.
+        '<div class="tf-bar auth-bar">' +
+          '<span class="tf-bar__brand"><img src="logo.svg?v=5" alt=""><span>ORMA</span></span>' +
+          '<span></span>' +
+          '<button type="button" id="authClose" class="tf-bar__close" aria-label="' + tx('Close') + '"><span>' + tx('Close') + '</span>' +
+            '<svg class="orma-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>' +
+          '</button>' +
+        '</div>' +
         '<div class="modal">' +
-          '<div class="auth-hero">' +
-            // The responsive sources index.html used to carry, kept deferred:
-            // every page but the homepage was being served one full-size image.
-            '<picture>' +
-              '<source data-authsrcset="images/lago-di-braies-480.webp 480w, images/lago-di-braies.webp 900w"' +
-                ' type="image/webp" sizes="(max-width: 640px) 100vw, 560px">' +
-              '<img data-authsrc="images/lago-di-braies.jpg" alt="" class="auth-hero-img"' +
-                ' loading="lazy" decoding="async" width="900" height="1200">' +
-            '</picture>' +
-            '<div class="auth-hero-shade"></div>' +
-            '<button id="authClose" class="modal-close" aria-label="' + tx('Close') + '">&times;</button>' +
-            '<div class="auth-hero-copy">' +
-              '<span class="auth-hero-brand"><img src="logo.svg?v=5" alt="">ORMA</span>' +
-              '<h2 id="authTitle" data-i18n="nav.login">Log in</h2>' +
-              '<p class="hint" id="authHint" data-i18n="auth.hint">Save trails to your account so they follow you across devices.</p>' +
-            '</div>' +
-          '</div>' +
+          '<h2 id="authTitle" data-i18n="nav.login">Log in</h2>' +
+          '<p class="hint" id="authHint" data-i18n="auth.hint">Save trails to your account so they follow you across devices.</p>' +
           '<div class="auth-body">' +
             '<button type="button" id="authBackToLogin" class="auth-back-link" hidden>&larr; ' + tx('Back to log in') + '</button>' +
             '<div id="authResetDone" class="auth-reset-done" aria-live="polite" hidden></div>' +
@@ -2992,17 +2985,6 @@
       return;
     }
     if(!modal) return; // defensive: injection above guarantees one normally
-    // Injected dialogs defer the hero photo until someone actually opens
-    // the modal, so pages don't pay for an image they may never show.
-    const heroImg = modal.querySelector('.auth-hero-img');
-    if(heroImg && !heroImg.getAttribute('src') && heroImg.dataset.authsrc){
-      // Sources first: setting src before srcset makes the browser commit to
-      // the fallback and the responsive variants never get a say.
-      modal.querySelectorAll('.auth-hero source[data-authsrcset]').forEach(source => {
-        source.srcset = source.dataset.authsrcset;
-      });
-      heroImg.src = heroImg.dataset.authsrc;
-    }
     errorBox.hidden = true;
     form.reset();
     setMode(mode);
@@ -3085,7 +3067,7 @@
   if(modal){
 
   closeBtn.addEventListener('click', closeModal);
-  modal.addEventListener('click', (e) => { if(e.target === modal) closeModal(); });
+  // The dialog is a full page now: a click beside the card is not a way out.
   modal.addEventListener('keydown', (e) => {
     if(e.key === 'Escape'){
       e.preventDefault();

@@ -7,16 +7,21 @@ function flush(){ return new Promise(resolve => setTimeout(resolve, 0)); }
 
 function page(){
   document.body.innerHTML = `
-    <a id="reviewBack"></a>
+    <a id="reviewBack"></a><div id="reviewTrail"></div>
+    <main id="reviewMain">
     <div id="reviewSummary" hidden><strong id="reviewAverage"></strong><span id="reviewCount"></span></div>
     <button id="writeReview">Write</button>
+    <p id="reviewStatus"></p><section id="reviewList"></section>
+    </main>
     <section id="reviewComposer" hidden>
       <div id="starPicker"><button>1</button><button>2</button><button>3</button><button>4</button><button>5</button></div>
       <textarea id="reviewBody"></textarea>
       <button id="submitReview" disabled>Submit review</button>
       <button id="cancelReview">Cancel</button>
+      <p id="reviewSendStatus" hidden></p>
     </section>
-    <p id="reviewStatus"></p><section id="reviewList"></section>`;
+    <section id="reviewSent" hidden><p id="reviewSentCopy"></p><a id="reviewDone"></a><button id="reviewSeeAll"></button></section>`;
+  window.scrollTo = () => {};
 }
 
 describe('production review page', () => {
@@ -74,7 +79,9 @@ describe('production review page', () => {
     await flush();
     expect(setReview).toHaveBeenCalledWith('demo-loop', 4, 'Good route', null);
     expect(localWrite).not.toHaveBeenCalled();
-    expect(document.getElementById('reviewStatus').textContent).toContain('submitted for moderation');
+    expect(document.getElementById('reviewSentCopy').textContent).toContain('submitted for moderation');
+    expect(document.getElementById('reviewSent').hidden).toBe(false);
+    expect(document.getElementById('reviewComposer').hidden).toBe(true);
     expect(document.getElementById('reviewList').textContent).toContain('No approved reviews yet');
     localWrite.mockRestore();
   });

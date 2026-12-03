@@ -11,7 +11,10 @@
   document.getElementById('uploadTrail').textContent=name;
   document.getElementById('uploadBack').href='trail.html?id='+encodeURIComponent(trail);
   document.getElementById('uploadDone').href='trail.html?id='+encodeURIComponent(trail);
-  function render(){empty.hidden=photos.length>0;grid.hidden=!photos.length;grid.innerHTML=photos.map((p,i)=>'<div class="photo-tile" style="background-image:url('+JSON.stringify(p)+')"><button class="photo-remove" data-remove="'+i+'" aria-label="'+tx('Remove photo')+'">×</button></div>').join('');submit.disabled=!photos.length;submit.textContent=photos.length?(photos.length===1?tx('Submit 1 photo'):tx('Submit {count} photos',{count:photos.length})):tx('Submit');}
+  document.getElementById('uploadCancel').href='trail.html?id='+encodeURIComponent(trail);
+  document.getElementById('uploadAgain').href='photo-upload.html?trail='+encodeURIComponent(trail)+'&name='+encodeURIComponent(name);
+  const count=document.getElementById('photoCount');
+  function render(){empty.hidden=photos.length>0;grid.hidden=!photos.length;grid.innerHTML=photos.map((p,i)=>'<div class="photo-tile" style="background-image:url('+JSON.stringify(p)+')"><button class="photo-remove" data-remove="'+i+'" aria-label="'+tx('Remove photo')+'">×</button></div>').join('');submit.disabled=!photos.length;submit.textContent=photos.length?(photos.length===1?tx('Submit 1 photo'):tx('Submit {count} photos',{count:photos.length})):tx('Submit');if(count)count.textContent=photos.length?tx('{count} of 4 photos added.',{count:photos.length}):tx('Up to 4 photos.');}
   function choose(capture){ if(capture) input.setAttribute('capture','environment'); else input.removeAttribute('capture'); input.click(); }
   document.getElementById('takePhoto').addEventListener('click',()=>choose(true));
   document.getElementById('choosePhoto').addEventListener('click',()=>choose(false));
@@ -32,7 +35,7 @@
       if(result.queued)queued++;
     }
     document.getElementById('uploadMain').hidden=true;
-    document.getElementById('uploadSuccess').hidden=false;
+    document.getElementById('uploadSuccess').hidden=false;window.scrollTo(0,0);
     document.getElementById('uploadSuccessCopy').textContent=queued
       ? (queued===1?tx('Your 1 photo is saved on this device and waiting to sync when you reconnect.'):tx('Your {count} photos are saved on this device and waiting to sync when you reconnect.',{count:queued}))
       : (photos.length===1?tx('Your 1 photo of {name} is pending moderation and will appear only after approval.',{name}):tx('Your {count} photos of {name} are pending moderation and will appear only after approval.',{count:photos.length,name}));

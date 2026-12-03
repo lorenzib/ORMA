@@ -471,13 +471,16 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 
 <!-- DOG PROFILE WIZARD (opened by the hero CTA; works for guests) -->
 <div id="dogWizard" class="dw-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="dwTitle">
+  <div class="tf-bar dw-bar">
+    <span class="tf-bar__brand"><img src="logo.svg?v=5" alt=""><span>ORMA</span></span>
+    <div id="dwStepCount" class="tf-bar__what" hidden></div>
+    <button id="dwCloseBtn" type="button" class="tf-bar__close" aria-label="Close" data-i18n-aria-label="journal.close"><span data-i18n="journal.close">Close</span><span data-orma-icon="line:close"></span></button>
+  </div>
+  <div id="dwProgress" class="dw-progress" hidden aria-hidden="true"><span></span></div>
   <div class="dw-modal">
-    <button id="dwCloseBtn" class="dw-close" aria-label="Close" data-i18n-aria-label="journal.close">&times;</button>
     <h2 id="dwTitle" class="dw-title" data-i18n="page.index.addADog">Add a dog</h2>
-    <div id="dwStepCount" class="dw-stepcount" hidden></div>
     <p id="dwSubtitle" class="dw-subtitle"></p>
     <div id="dwStepper" class="dw-stepper" role="list"></div>
-    <div id="dwProgress" class="dw-progress" hidden aria-hidden="true"><span></span></div>
     <div id="dwBody" class="dw-body"></div>
     <div id="dwFooter" class="dw-footer">
       <button id="dwBackBtn" type="button" class="dw-btn-ghost" data-i18n="page.index.back">&larr; Back</button>

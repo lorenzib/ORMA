@@ -22,6 +22,20 @@
   const submit = document.getElementById('submitReview');
   const write = document.getElementById('writeReview');
   const picker = document.getElementById('starPicker');
+  const main = document.getElementById('reviewMain');
+  const sent = document.getElementById('reviewSent');
+  const sendStatus = document.getElementById('reviewSendStatus');
+  // One of three views is on screen: the list, the form, or the thank-you.
+  function show(view){
+    main.hidden = view !== main;
+    composer.hidden = view !== composer;
+    sent.hidden = view !== sent;
+    root.scrollTo(0, 0);
+  }
+  function sendError(message){
+    sendStatus.textContent = message;
+    sendStatus.hidden = false;
+  }
   let rating = 0;
   let loading = false;
 
@@ -120,14 +134,13 @@
       status.hidden = false;
       return;
     }
-    composer.hidden = false;
-    write.hidden = true;
+    sendStatus.hidden = true;
+    show(composer);
     picker.querySelector('button').focus();
   }
 
   function closeComposer(){
-    composer.hidden = true;
-    write.hidden = false;
+    show(main);
     rating = 0;
     body.value = '';
     paintPicker(0);
@@ -140,7 +153,9 @@
   }
 
   back.href = `trail.html?id=${encodeURIComponent(trailId)}`;
-  back.textContent = `← ${trailName}`;
+  document.getElementById('reviewTrail').textContent = trailName;
+  document.getElementById('reviewDone').href = back.href;
+  document.getElementById('reviewSeeAll').addEventListener('click', () => show(main));
   write.addEventListener('click', openComposer);
   document.getElementById('cancelReview').addEventListener('click', closeComposer);
   picker.addEventListener('click', event => {
@@ -174,29 +189,26 @@
   body.addEventListener('input', sync);
   submit.addEventListener('click', async () => {
     if(!(signedIn() && root.DoloPawsCommunity && root.DoloPawsCommunity.setReview)){
-      status.textContent = tx('Log in to submit a review.');
-      status.hidden = false;
+      sendError(tx('Log in to submit a review.'));
       return;
     }
+    sendStatus.hidden = true;
     submit.disabled = true;
     submit.textContent = tx('Submitting…');
     const result = await root.DoloPawsCommunity.setReview(trailId, rating, body.value.trim(), null);
     submit.textContent = tx('Submit review');
     if(!result.ok){
-      status.textContent = result.message || tx('Your review could not be submitted. Please try again.');
-      status.hidden = false;
+      sendError(result.message || tx('Your review could not be submitted. Please try again.'));
       sync();
       return;
     }
     closeComposer();
-    if(result.queued){
-      status.textContent = result.message || tx('Review saved on this device, waiting to sync when you reconnect.');
-      status.hidden = false;
-      return;
-    }
-    await load();
-    status.textContent = tx('Review submitted for moderation. It will appear here only after approval.');
-    status.hidden = false;
+    document.getElementById('reviewSentCopy').textContent = result.queued
+      ? (result.message || tx('Review saved on this device, waiting to sync when you reconnect.'))
+      : tx('Review submitted for moderation. It will appear here only after approval.');
+    show(sent);
+    status.hidden = true;
+    if(!result.queued) await load();
   });
 
   root.addEventListener('dolopaws-auth-ready', load, { once:true });
