@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "plazze-di-tret-giro-del-lago",
+  "distanceKm": 4.7,
+  "ascentM": 400,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1339
+    },
+    {
+      "km": 0.4,
+      "elev": 1383
+    },
+    {
+      "km": 0.7,
+      "elev": 1452
+    },
+    {
+      "km": 1.1,
+      "elev": 1517
+    },
+    {
+      "km": 1.4,
+      "elev": 1562
+    },
+    {
+      "km": 1.8,
+      "elev": 1616
+    },
+    {
+      "km": 2.1,
+      "elev": 1623
+    },
+    {
+      "km": 2.5,
+      "elev": 1603
+    },
+    {
+      "km": 2.8,
+      "elev": 1616
+    },
+    {
+      "km": 3.2,
+      "elev": 1583
+    },
+    {
+      "km": 3.6,
+      "elev": 1517
+    },
+    {
+      "km": 3.9,
+      "elev": 1452
+    },
+    {
+      "km": 4.3,
+      "elev": 1408
+    },
+    {
+      "km": 4.6,
+      "elev": 1339
+    },
+    {
+      "km": 4.7,
+      "elev": 1339
+    }
+  ]
+}

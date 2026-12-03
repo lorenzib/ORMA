@@ -34,18 +34,6 @@
       ]
     },
     {
-      "id": "osm-11891581",
-      "name": "Sentiero Alpago Natura",
-      "needs": [
-        "water",
-        "heat",
-        "exposure",
-        "livestock",
-        "surfaceHazards",
-        "access"
-      ]
-    },
-    {
       "id": "osm-13528390",
       "name": "Sentiero del Sabadalt",
       "needs": [

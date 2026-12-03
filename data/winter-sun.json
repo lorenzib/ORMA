@@ -31,6 +31,11 @@
       "noSunShare": 0.7,
       "points": 20
     },
+    "alpago-natura-candaglia": {
+      "hours": 4.3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "alpbachtal-berglsteiner-see": {
       "hours": 6.7,
       "noSunShare": 0,
@@ -206,6 +211,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "bedollo-percorso-multisensoriale": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bern-adelboden-buetschi-hahnenmoos": {
       "hours": 2.3,
       "noSunShare": 0,
@@ -246,6 +256,21 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "bindesi-rifugio-maranza": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "bondone-viote-bocca-dei-vaioni": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "boniprati-malga-baite": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "hours": 2.8,
       "noSunShare": 0.1,
@@ -256,10 +281,20 @@
       "noSunShare": 0,
       "points": 13
     },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "brentonico-cazzano": {
       "hours": 6.6,
       "noSunShare": 0,
       "points": 18
+    },
+    "brentonico-polsa-corno-della-paura": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
     },
     "brixen-alto-sentiero-di-lazfons": {
       "hours": 7.8,
@@ -356,6 +391,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "cembra-coast-to-coast": {
+      "hours": 3.5,
+      "noSunShare": 0.25,
+      "points": 20
+    },
     "cembra-dos-paion": {
       "hours": 7.1,
       "noSunShare": 0,
@@ -426,6 +466,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "cimirlo-chegul": {
+      "hours": 4.1,
+      "noSunShare": 0.15,
+      "points": 20
+    },
     "cinque-torri-assisted": {
       "hours": 3.8,
       "noSunShare": 0.1,
@@ -489,6 +534,16 @@
     "cortina-zumeles-val-padeon": {
       "hours": 4,
       "noSunShare": 0.15,
+      "points": 20
+    },
+    "dents-du-midi-champoussin-frachette": {
+      "hours": 4.9,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "hours": 3.2,
+      "noSunShare": 0.1,
       "points": 20
     },
     "dolomitiunesco-lavaze-malga-costa": {
@@ -598,6 +653,11 @@
     },
     "engadin-surlej-waterfall-lake-silvaplana-surlej": {
       "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "erterle-malga-masi-fravort": {
+      "hours": 5.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -901,6 +961,11 @@
       "noSunShare": 0.07,
       "points": 14
     },
+    "haut-giffre-chatillon-sur-cluses-to-cluses": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "haute-savoie-chalets-de-doran": {
       "hours": 4.6,
       "noSunShare": 0.05,
@@ -1091,6 +1156,21 @@
       "noSunShare": 0,
       "points": 17
     },
+    "kiens-hofern-rundweg": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "kiens-murmeltierweg-gruensee": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "kiens-st-sigmund-issinger-weiher": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
       "hours": 4.1,
       "noSunShare": 0.1,
@@ -1260,6 +1340,11 @@
       "hours": 8,
       "noSunShare": 0,
       "points": 20
+    },
+    "le-quadre-monte-casale": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 12
     },
     "lecco-cernusco-montevecchia-curone": {
       "hours": 7.8,
@@ -1453,6 +1538,11 @@
     },
     "malga-bissina-val-di-fumo": {
       "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "malga-di-fondo-monte-macaion": {
+      "hours": 6.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -1729,11 +1819,6 @@
     "osm-11860429": {
       "hours": 5.4,
       "noSunShare": 0,
-      "points": 20
-    },
-    "osm-11891581": {
-      "hours": 5.9,
-      "noSunShare": 0.05,
       "points": 20
     },
     "osm-12018939": {
@@ -2481,6 +2566,16 @@
       "noSunShare": 0,
       "points": 17
     },
+    "palu-del-fersina-lago-di-erdemolo": {
+      "hours": 2.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "palu-del-fersina-rifugio-sette-selle": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "passo-sommo-forte-sommo-alto": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -2521,8 +2616,18 @@
       "noSunShare": 0.6,
       "points": 20
     },
+    "plazze-di-tret-giro-del-lago": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "pomarolo-savignano": {
       "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ponte-conseria-passo-cinque-croci": {
+      "hours": 6.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -2651,10 +2756,20 @@
       "noSunShare": 0,
       "points": 8
     },
+    "san-martin-vi-goma": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "santa-maddalena": {
       "hours": 4.5,
       "noSunShare": 0,
       "points": 14
+    },
+    "sassom-monte-corno-battisti": {
+      "hours": 4.9,
+      "noSunShare": 0.1,
+      "points": 20
     },
     "savoie-areches-beaufort-croix-du-berger-et-lac-des-fees": {
       "hours": 5.4,
@@ -2861,6 +2976,11 @@
       "noSunShare": 0,
       "points": 19
     },
+    "terragnolo-forra-del-lupo": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "thun-sigriswil-panoramabruecke-gumischlucht": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -2868,6 +2988,11 @@
     },
     "ton-castel-thun": {
       "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "trambileno-eremo-lago-san-colombano": {
+      "hours": 3.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -3031,10 +3156,20 @@
       "noSunShare": 0,
       "points": 20
     },
+    "trento-maranza-cima-marzola": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tret-cascata-punto-panoramico": {
       "hours": 6.6,
       "noSunShare": 0,
       "points": 7
+    },
+    "tret-lago-di-tret-anello": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
     },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
       "hours": 4.5,
@@ -3071,6 +3206,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "val-campelle-rifugio-caldenave": {
+      "hours": 0.8,
+      "noSunShare": 0.4,
+      "points": 20
+    },
     "val-genova-nardis-lares": {
       "hours": 0,
       "noSunShare": 1,
@@ -3099,6 +3239,11 @@
     "valchiusella-fondo-tissone-tallorno": {
       "hours": 2.2,
       "noSunShare": 0.45,
+      "points": 20
+    },
+    "valda-lago-di-valda": {
+      "hours": 6.7,
+      "noSunShare": 0,
       "points": 20
     },
     "valdisole-bivacco-malga-baselga": {
@@ -3175,6 +3320,11 @@
       "hours": 0.5,
       "noSunShare": 0.5,
       "points": 20
+    },
+    "valfloriana-ischiazza": {
+      "hours": 1.1,
+      "noSunShare": 0.67,
+      "points": 18
     },
     "valgardena-arte-e-storia": {
       "hours": 4.2,
@@ -3314,6 +3464,11 @@
     "valle-po-alpetto-bule-loop": {
       "hours": 4.9,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "valle-sabbia-idro-anfo-lakeside-path": {
+      "hours": 5.6,
+      "noSunShare": 0,
       "points": 20
     },
     "valley-view": {
