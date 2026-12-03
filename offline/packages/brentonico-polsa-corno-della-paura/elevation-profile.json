@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "brentonico-polsa-corno-della-paura",
+  "distanceKm": 10.3,
+  "ascentM": 659,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1296
+    },
+    {
+      "km": 0.8,
+      "elev": 1338
+    },
+    {
+      "km": 1.6,
+      "elev": 1447
+    },
+    {
+      "km": 2.4,
+      "elev": 1474
+    },
+    {
+      "km": 3.1,
+      "elev": 1446
+    },
+    {
+      "km": 3.9,
+      "elev": 1444
+    },
+    {
+      "km": 4.7,
+      "elev": 1508
+    },
+    {
+      "km": 5.5,
+      "elev": 1577
+    },
+    {
+      "km": 6.3,
+      "elev": 1515
+    },
+    {
+      "km": 7.1,
+      "elev": 1570
+    },
+    {
+      "km": 7.9,
+      "elev": 1464
+    },
+    {
+      "km": 8.6,
+      "elev": 1403
+    },
+    {
+      "km": 9.4,
+      "elev": 1368
+    },
+    {
+      "km": 10.3,
+      "elev": 1301
+    }
+  ]
+}
