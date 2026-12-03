@@ -181,8 +181,8 @@ img,svg{max-width:100%;height:auto;}
 }
 .section-page-head h1{
   margin:0;
-  font-size:38px;
-  line-height:1.08;
+  font-size:var(--text-title);
+  line-height:1.12;
 }
 .section-page-subtitle{
   margin:12px 0 0;
@@ -225,12 +225,11 @@ img,svg{max-width:100%;height:auto;}
 .scoring-hero-inner.section-page-head{
   width:100%;max-width:var(--wrap);margin:0 auto;padding:38px var(--wrap-gutter) 8px;
 }
-.guide-hero.section-page-head h1,
-.compare-hero.section-page-head h1,
+/* Compare and Contact have a plain page top, so they take the plain title size. */
 .apg-hero.section-page-head h1,
 .about-hero-inner.section-page-head h1,
 .scoring-hero-inner.section-page-head h1{
-  margin:0!important;font-size:38px!important;line-height:1.08;
+  margin:0!important;font-size:var(--text-title-banner)!important;line-height:1.08;
 }
 .guide-hero .section-page-subtitle,
 .compare-hero .section-page-subtitle,
@@ -331,7 +330,7 @@ img,svg{max-width:100%;height:auto;}
   max-width:980px;
   margin-top:12px!important;
   color:#fff!important;
-  font-size:clamp(34px,4.3vw,58px)!important;
+  font-size:var(--text-title-banner)!important;
   line-height:1.02;
   letter-spacing:-.035em;
   text-shadow:0 2px 18px rgba(0,0,0,.25);
@@ -388,7 +387,7 @@ img,svg{max-width:100%;height:auto;}
     padding:28px 20px!important;
     border-radius:0;
   }
-  .safety-photo-header.section-page-head h1{font-size:clamp(30px,9vw,42px)!important;}
+  .safety-photo-header.section-page-head h1{font-size:30px!important;}
   .safety-photo-header :is(.section-page-subtitle,.sub,.alt-subtitle){font-size:14px!important;line-height:1.45!important;}
   .safety-photo-header__image{object-position:var(--safety-photo-position-mobile,var(--safety-photo-position));}
   .safety-back-link{min-height:40px;margin-bottom:14px;padding:8px 13px;font-size:11px;}
@@ -509,8 +508,10 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
   .account-btn{padding:8px 14px;}
 }
 .account-btn{
-  padding:9px 18px;
-  border-radius:var(--radius-pill);
+  min-height:36px;
+  box-sizing:border-box;
+  padding:0 16px;
+  border-radius:var(--btn-radius);
   background:#F7F4EB;
   color:#1b1f19;
   font-weight:600;
@@ -1164,6 +1165,7 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
 .collection-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:500 13.5px var(--font-sans);}
 .collection-area-filters{display:flex;align-items:center;gap:9px;flex:none;}
 .collection-area-filters .collection-area-filter{display:block;width:205px;min-width:0;}
+.collection-area-filters .collection-area-filter[hidden]{display:none;}
 .collection-area-filters .area-select-trigger{min-height:42px;border-radius:var(--radius-pill);padding-inline:15px;background:var(--card);font-size:12.5px;}
 .collection-area-filters .area-select-trigger__copy{display:inline-flex;align-items:baseline;gap:7px;min-width:0;}
 .collection-area-filters .area-select-trigger__kicker{flex:none;color:var(--accent);font:800 9px/1 var(--font-sans);letter-spacing:.08em;text-transform:uppercase;}
@@ -1365,6 +1367,7 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
   .collection-discovery{align-items:stretch;flex-wrap:wrap;}
   .collection-search{flex-basis:100%;width:100%;}
   .collection-area-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:7px;}
+  .collection-area-filters:has(> .collection-area-filter[hidden]){grid-template-columns:repeat(2,minmax(0,1fr));}
   .collection-area-filters .collection-area-filter{width:100%;min-width:0;}
   .collection-area-filters .collection-area-filter:last-child{grid-column:auto;}
   .collection-theme-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;overflow:visible;padding-bottom:2px;}
@@ -1417,7 +1420,7 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
 .flow-back{border:0;background:none;color:var(--accent);font:700 13px var(--font-sans);cursor:pointer;padding:0;text-decoration:none;}
 .flow-context{font:700 12px var(--font-sans);color:var(--ink-soft);}
 .flow-titlebar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
-.flow-titlebar h1,.flow-wrap>h1{font-size:28px;}
+.flow-titlebar h1,.flow-wrap>h1{font-size:var(--text-title);}
 .flow-lead{margin:10px 0 0;font-size:13.5px;color:var(--ink-soft);line-height:1.6;}
 .flow-card{background:var(--card);border:var(--border);border-radius:var(--radius-panel);padding:20px;}
 .flow-kicker{font:700 10.5px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:#8A9689;margin:0 0 8px;}
@@ -1674,7 +1677,7 @@ body.ep-app .acct-wrap>#backLink,body.ep-app .acct-wrap>#accountH1,body.ep-app #
 .badge-new{color:#6E4812;background:#F5E4C6;}
 
 /* Pagination */
-.page-btn{padding:9px 18px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:#fff;font-size:12.5px;font-weight:700;font-family:'Inter',sans-serif;cursor:pointer;}
+.page-btn{min-height:var(--btn-h-sm);box-sizing:border-box;padding:0 16px;border-radius:var(--btn-radius);border:1.5px solid var(--ink);background:var(--ink);color:#fff;font-size:14px;font-weight:600;font-family:'Inter',sans-serif;cursor:pointer;}
 .page-btn:disabled{border-color:var(--paper-line);background:none;color:var(--ink-soft);cursor:default;opacity:.55;}
 .page-info{font-size:12.5px;color:var(--ink-soft);font-weight:600;}
 
@@ -1866,7 +1869,7 @@ body.map-fs-open{overflow:hidden;}
 .dw-btn-primary{font-family:'Inter',sans-serif;font-size:15px;font-weight:600;min-height:var(--btn-h);box-sizing:border-box;padding:0 24px;border-radius:var(--btn-radius);border:none;background:var(--btn-primary);color:#fff;cursor:pointer;}
 .dw-btn-primary:hover{background:var(--btn-primary-hover);}
 .dw-btn-primary:disabled{opacity:.6;cursor:default;}
-.dw-btn-ghost{font-family:'Inter',sans-serif;font-size:13px;font-weight:600;padding:10px 18px;border-radius:var(--radius-pill);border:1.5px solid var(--paper-line);background:transparent;color:var(--ink-soft);cursor:pointer;}
+.dw-btn-ghost{font-family:'Inter',sans-serif;font-size:14px;font-weight:600;min-height:var(--btn-h-sm);box-sizing:border-box;padding:0 16px;border-radius:var(--btn-radius);border:1.5px solid var(--paper-line);background:transparent;color:var(--ink-soft);cursor:pointer;}
 .dw-btn-ghost:hover{border-color:var(--ink-soft);color:var(--ink);}
 .dw-field-group{margin-bottom:18px;}
 .dw-label{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:6px;}
@@ -4334,13 +4337,15 @@ html.early-member .topnav{display:none;}
      .btn-link        a quiet text action ("Not now")
      .icon-btn        an icon on its own, always a 44 px tap area
    Forest is for actions; Lake (--accent) only for links and what is picked.
-   Buttons have 12 px corners and are 44 px tall; only chips are pills.
+   Buttons have 10 px corners and are 44 px tall (36 px compact); only
+   chips are pills. Red is for the one destructive action (.btn--danger).
    Icons come in three sizes (16 in text, 20 in buttons, 24 in bars) with
    one 1.8 stroke. The older button classes above use the same tokens. */
 :root{
   --btn-primary:#2E4034;
   --btn-primary-hover:#24332A;
-  --btn-radius:12px;
+  --btn-radius:10px;
+  --btn-h-sm:36px;
   --btn-h:44px;
   --chip-h:36px;
   --icon-sm:16px;
@@ -4355,6 +4360,9 @@ html.early-member .topnav{display:none;}
 .btn--primary:hover{background:var(--btn-primary-hover);border-color:var(--btn-primary-hover);color:#fff;}
 .btn--secondary{background:transparent;border-color:var(--btn-primary);color:var(--btn-primary);}
 .btn--secondary:hover{background:#E8EEE6;color:var(--btn-primary);}
+.btn--danger{background:transparent;border-color:var(--safety-stop);color:var(--safety-stop);}
+.btn--danger:hover{background:var(--safety-stop-soft);color:var(--safety-stop);}
+.btn--sm{min-height:var(--btn-h-sm);padding:0 14px;font-size:14px;}
 .btn--block{width:100%;}
 .chip{display:inline-flex;align-items:center;gap:6px;min-height:var(--chip-h);box-sizing:border-box;padding:0 14px;border-radius:999px;border:1px solid var(--paper-line,#DDD8C9);background:#FFFDF7;color:var(--ink);font:600 14px/1.2 'Inter',sans-serif;cursor:pointer;}
 .chip svg{width:var(--icon-sm);height:var(--icon-sm);flex:none;}
@@ -4366,3 +4374,29 @@ html.early-member .topnav{display:none;}
 .icon-16{width:var(--icon-sm);height:var(--icon-sm);}
 .icon-20{width:var(--icon-md);height:var(--icon-md);}
 .icon-24{width:var(--icon-lg);height:var(--icon-lg);}
+
+/* --- Text sizes and page tops: one set (3 Dec 2026 review) ---
+   Six text sizes on every page: page title 32 (40 on a photo or dark
+   banner), section 22, card title 17, body 16, small 14, label 12.
+   Nothing on the site is set smaller than 12 px.
+   Menu pages (Saved, My walks, Account, Settings, Dog safety) open with a
+   plain .page-title and no back link: the header bar is the way back.
+   Deeper pages show where they sit with .crumbs. */
+:root{
+  --text-title:32px;
+  --text-title-banner:40px;
+  --text-section:22px;
+  --text-card:17px;
+  --text-body:16px;
+  --text-small:14px;
+  --text-label:12px;
+}
+@media (max-width:760px){
+  :root{--text-title:28px;--text-title-banner:30px;}
+}
+h1.page-title,.page-title{margin:0;font-size:var(--text-title);line-height:1.12;}
+h1.page-title--banner,.page-title--banner{font-size:var(--text-title-banner);line-height:1.08;}
+.crumbs{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:0;list-style:none;color:var(--ink-soft);font:500 14px/1.3 var(--font-sans);}
+.crumbs a{color:var(--accent);font-weight:600;text-decoration:none;}
+.crumbs a:hover{text-decoration:underline;}
+.crumbs li+li::before{content:"\203A";margin-right:6px;color:var(--ink-soft);}

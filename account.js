@@ -35,9 +35,10 @@
   const returnTarget = safeReturnTarget(requestedNext);
   const backHref = returnTarget || 'browse-trails.html';
   $('backLink').href = backHref;
-  $('backLink').textContent = returnTarget
-    ? tKey('account.back', '← Back')
-    : tKey('account.backTrails', '← Trails');
+  // Account is a menu page: the header bar is the way out. A back link
+  // shows only when the visitor was sent here from another page.
+  $('backLink').textContent = tKey('account.back', '← Back');
+  $('backLink').hidden = !returnTarget;
   const mobileBackLink = $('mobileBackLink');
   if(mobileBackLink) mobileBackLink.href = backHref;
 

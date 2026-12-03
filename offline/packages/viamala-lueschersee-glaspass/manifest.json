@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "viamala-lueschersee-glaspass",
   "name": "Lüschersee and Glaspass loop",
-  "version": "2026.12.02-beta.2",
-  "generatedAt": "2026-12-02T22:48:17.742Z",
+  "version": "2026.12.03-beta.3",
+  "generatedAt": "2026-12-03T15:25:30.232Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 333871,
@@ -217,7 +217,7 @@
       "label": "Lüschersee and Glaspass loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 85026,
-      "sha256": "1223db388fc5a7ac319821530e006bc8a8479dd08dcd860dfa556d76677e8c75"
+      "sha256": "d89d4e9b72606469c579170a1297d527da3d78a7dc6afbb02edb8fc958e978ce"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Lüschersee and Glaspass loop safety information",
       "url": "safety.json",
       "bytes": 2431,
-      "sha256": "f4ec0ee71553fb4dcce9a26a6dd4e5eaa1353ca2425c81119ebae73654466205"
+      "sha256": "479e3afce8bbcce337a5d6af57a465618100014eb7eb28e955d50b9501b589b0"
     }
   ]
 }

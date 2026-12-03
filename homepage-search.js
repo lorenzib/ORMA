@@ -119,6 +119,7 @@
     guestCta: document.getElementById('hpGuestCta'),
     guestCtaLabel: document.getElementById('hpGuestCtaLabel'),
     content: document.getElementById('hpContent'),
+    topWalks: document.getElementById('hpTopWalks'),
     wizard: document.getElementById('hpWizard'),
     wizBody: document.getElementById('hpWizBody'),
     wizStepLabel: document.getElementById('hpWizStepLabel'),
@@ -286,7 +287,7 @@
       ? window.DoloPawsDiscoveryState.trailHref(t.id, canonicalBrowseState())
       : 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(t.id) : (t.id)));
   }
-  function valleyOf(t) { return t.valley || t.area || ''; }
+  function valleyOf(t) { return t.valley ? tx(t.valley) : (t.area || ''); }
 
   function filterCount() {
     return [state.duration !== 'day', state.dist !== 'any', state.diff !== 'any', state.terrain !== 'any',
@@ -467,6 +468,10 @@
   }
 
   function renderGuestBar() {
+    // On phones the bar is one strip with one sentence (homepage-editorial.css):
+    // the sub line when no dog is chosen, the title once one is.
+    var bar = el.guestTitle && el.guestTitle.closest('.hp-guestbar');
+    if (bar) bar.setAttribute('data-guest-state', state.dog === 'custom' && state.custom ? 'custom' : state.dog === 'medium' ? 'medium' : 'preview');
     if (state.dog === 'custom' && state.custom) {
       var custom = { name: state.custom.meta.name };
       el.guestTitle.textContent = t('hp.guest.custom.title', 'Scores are personalised for {name}.', custom);
@@ -711,6 +716,11 @@
       text: tx('We compare the route with those limits, then show the match score, the cautions that matter and why they matter.') },
   ];
 
+  // The phone layout, as the homepage's CSS draws it (700 px and under).
+  function phoneLayout() {
+    return !!(window.matchMedia && window.matchMedia('(max-width: 700px)').matches);
+  }
+
   function renderContent() {
     if (state.searched) {
       var list = rankedList();
@@ -725,6 +735,7 @@
           '<p>' + esc(tr('hp.results.emptyHint', 'Try widening your distance or clearing a filter.')) + '</p>' +
           '<button type="button" class="hp-search-btn" data-action="reset">' + esc(tr('hp.sug.reset', 'Reset filters')) + '</button></div>';
       }
+      if (el.topWalks) { el.topWalks.innerHTML = ''; el.topWalks.hidden = true; }
       el.content.innerHTML =
         '<div class="hp-results-head"><div><div class="hp-results-title">' + title + '</div>' +
         '<div class="hp-results-sub">' + sub + '</div></div>' +
@@ -773,7 +784,8 @@
           '<p class="hp-how-sub">' + esc(tx('We assess the trail first, then compare its terrain and conditions with your dog’s needs to explain the match.')) + '</p></div></div>' +
           '<div class="hp-how-grid">' + how + '</div>' +
           '<a class="hp-how-link" href="how-scoring-works.html">' + esc(tx('See how ORMA assesses a trail →')) + '</a>' +
-        '</section>' +
+        '</section>';
+      var featuredHtml =
         '<section class="hp-featured" aria-labelledby="hpFeaturedTitle">' +
           '<div class="hp-coll-head"><div>' +
             '<div class="hp-kick hp-kick-left">' + esc(tx('Featured this week')) + '</div>' +
@@ -783,6 +795,17 @@
           '<div class="hp-coll-grid">' + feat.map(ccardHtml).join('') + '</div>' +
           '<a class="hp-how-link hp-featured-collection-cta" href="' + featCollectionHref + '">' + esc(featCollectionCta) + '</a>' +
         '</section>';
+      // Audit 12: on a phone the week's walks sit above the map, so the first
+      // screen shows walks; elsewhere they stay at the end of the page.
+      var walksFirst = !!(el.topWalks && phoneLayout());
+      if (walksFirst) {
+        el.topWalks.innerHTML = featuredHtml;
+        el.topWalks.hidden = false;
+      } else if (el.topWalks) {
+        el.topWalks.innerHTML = '';
+        el.topWalks.hidden = true;
+      }
+      if (!walksFirst) el.content.insertAdjacentHTML('beforeend', featuredHtml);
     }
   }
 
@@ -1185,7 +1208,7 @@
       runSearch();
     });
 
-    el.content.addEventListener('click', function (e) {
+    var onContentClick = function (e) {
       var nav = e.target.closest('[data-href]');
       if (nav) { window.location.href = nav.getAttribute('data-href'); return; }
       var act = e.target.closest('[data-action]');
@@ -1214,7 +1237,16 @@
         if (state.dog === 'custom' && window.DoloPawsAuthUI) window.DoloPawsAuthUI.openSignup();
         else openWizard();
       }
-    });
+    };
+    el.content.addEventListener('click', onContentClick);
+    if (el.topWalks) el.topWalks.addEventListener('click', onContentClick);
+    // Turning a phone or resizing a window across 700 px moves the walks.
+    if (window.matchMedia) {
+      var phoneQuery = window.matchMedia('(max-width: 700px)');
+      var onLayout = function () { if (!state.searched) renderContent(); };
+      if (phoneQuery.addEventListener) phoneQuery.addEventListener('change', onLayout);
+      else if (phoneQuery.addListener) phoneQuery.addListener(onLayout);
+    }
 
     el.guestCta.addEventListener('click', function () {
       if (state.dog === 'custom') window.location.href = 'browse-trails.html';
