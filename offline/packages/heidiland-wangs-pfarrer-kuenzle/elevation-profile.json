@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "heidiland-wangs-pfarrer-kuenzle",
+  "distanceKm": 6,
+  "ascentM": 167,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 518
+    },
+    {
+      "km": 0.5,
+      "elev": 569
+    },
+    {
+      "km": 0.9,
+      "elev": 637
+    },
+    {
+      "km": 1.4,
+      "elev": 612
+    },
+    {
+      "km": 1.8,
+      "elev": 554
+    },
+    {
+      "km": 2.3,
+      "elev": 566
+    },
+    {
+      "km": 2.8,
+      "elev": 540
+    },
+    {
+      "km": 3.2,
+      "elev": 517
+    },
+    {
+      "km": 3.7,
+      "elev": 501
+    },
+    {
+      "km": 4.1,
+      "elev": 489
+    },
+    {
+      "km": 4.6,
+      "elev": 485
+    },
+    {
+      "km": 5.1,
+      "elev": 494
+    },
+    {
+      "km": 5.5,
+      "elev": 513
+    },
+    {
+      "km": 6,
+      "elev": 518
+    }
+  ]
+}
