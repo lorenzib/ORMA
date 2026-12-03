@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "le-quadre-monte-casale",
   "name": "Monte Casale from Le Quadre",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T23:09:57.606Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T17:11:27.913Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 250914,
@@ -217,7 +217,7 @@
       "label": "Monte Casale from Le Quadre routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 22837,
-      "sha256": "8c67a1f4218c7da2d3ccefe2980739ee7266f53a85061717530a35a3141e4656"
+      "sha256": "2d53da9773d8792ea0704b58ae7973983a2ea98446f50bea8e33ad9507806c1f"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Monte Casale from Le Quadre safety information",
       "url": "safety.json",
       "bytes": 2101,
-      "sha256": "a1477c0f9405552143c45ac238deb952622b5775feb77aad0f7775661e60f474"
+      "sha256": "65d54ad6119437cf8dd9bf47a7ca199ce64bc0f93c390fd13f4cb059dfd3e1c7"
     }
   ]
 }

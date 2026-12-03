@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "dents-du-midi-morgins-sentier-des-abeilles",
   "name": "Bee trail along the Vièze from Morgins",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T23:35:16.256Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T17:11:31.953Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 942178,
@@ -217,7 +217,7 @@
       "label": "Bee trail along the Vièze from Morgins routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 274613,
-      "sha256": "b58db65aea6801a60e1590f827da5df44dee6aba63b4fe50443665bc59e34169"
+      "sha256": "aea399b19d44567af7866f7092962e081f533bb9d094707e013ada7d7ab57a78"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Bee trail along the Vièze from Morgins safety information",
       "url": "safety.json",
       "bytes": 2375,
-      "sha256": "ff4dc64cb8d6a9eb06e966755165f2118439de73c223d4d2727b1e1c6eaaafad"
+      "sha256": "aef0fff9a91449836054c1a20fa311d17e63f7f387bd13c6823205febca5f046"
     }
   ]
 }

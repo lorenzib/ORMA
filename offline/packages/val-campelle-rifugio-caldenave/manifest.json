@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "val-campelle-rifugio-caldenave",
   "name": "Val Campelle to the Rifugio Caldenave",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T23:07:15.688Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T17:11:26.846Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 730237,
@@ -217,7 +217,7 @@
       "label": "Val Campelle to the Rifugio Caldenave routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 146391,
-      "sha256": "9563be255c446cdd86ca7bd678cc8f8df6b31dcc7935236bc2e0a6d15a9ec4ee"
+      "sha256": "1fb3e8ac54eb75579c3a7f887ea30f7f025f832d991318dd0b5bc70bfebde00d"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Val Campelle to the Rifugio Caldenave safety information",
       "url": "safety.json",
       "bytes": 2032,
-      "sha256": "5aa0a8be9d7d385fdc5076e26c782416d008ae8d71e8ea50e2019f4149a91034"
+      "sha256": "c48222697587071ee3dc5bdd024faf5b1e7a86ad687e0c8177333eca5575b516"
     }
   ]
 }

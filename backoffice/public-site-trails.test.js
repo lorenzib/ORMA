@@ -492,11 +492,11 @@ describe('the existing-site verification boundary',()=>{
     // loop from Masi di Cavalese past Malga Salanzada to the Cascata di
     // Cavalese, and the short climb to the viewing terrace over the
     // Piramidi di Segonzano.
-    // Then 745 and 742 with three Trentino walks from APT Valsugana e
+    // Then 744 and 742 with three Trentino walks from APT Valsugana e
     // Lagorai: the malghe of the upper Val Calamento, the malghe loop
     // around the Verle hill on the Vezzena plateau, and the ponds of the
     // Fontanazzo reserve at Selva di Grigno.
-    expect(catalogue).toHaveLength(745);
+    expect(catalogue).toHaveLength(744);
     expect(currentSiteTrails(catalogue)).toHaveLength(742);
   });
 

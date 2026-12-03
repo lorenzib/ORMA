@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "dents-du-midi-champoussin-frachette",
   "name": "Légende de Frâchette loop above Champoussin",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T23:37:48.551Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T17:11:33.276Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 969595,
@@ -217,7 +217,7 @@
       "label": "Légende de Frâchette loop above Champoussin routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 297899,
-      "sha256": "bde859b300951008b7b3d45da56cf9e5289bbb1dc47c24c70b6531e3c849e4a8"
+      "sha256": "efedeebb827b7421cbf0f67517e13a5e43567d9ed04a420bf3a4e36171e118ce"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Légende de Frâchette loop above Champoussin safety information",
       "url": "safety.json",
       "bytes": 2405,
-      "sha256": "921029602d22780e4acf0546e8ca8ec561cbd1c315ee41edb8544c5637ae6de2"
+      "sha256": "74ae9210ca51e1bc83c4d25e6363aa68f1619d57919021b25c5b66e6bcc0e041"
     }
   ]
 }
