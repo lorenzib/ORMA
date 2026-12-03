@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T20:59:10.839Z",
+  "generatedAt": "2026-12-03T22:00:15.122Z",
   "regions": {
     "dolomites": {
-      "trailCount": 451,
-      "trails": "data/regions/dolomites-trails.js?v=81c086f88400",
+      "trailCount": 454,
+      "trails": "data/regions/dolomites-trails.js?v=35bf0ce32465",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -456,6 +456,9 @@
         "kiens-hofern-rundweg": "data/trail-details/kiens-hofern-rundweg.js?v=97af2c4b2d1e",
         "san-martin-vi-goma": "data/trail-details/san-martin-vi-goma.js?v=2bf2c297bb6e",
         "kiens-murmeltierweg-gruensee": "data/trail-details/kiens-murmeltierweg-gruensee.js?v=20f79c257d5e",
+        "primiero-rifugio-treviso-val-canali": "data/trail-details/primiero-rifugio-treviso-val-canali.js?v=ea64ae2f465a",
+        "primiero-rifugio-boz-da-rifugio-fonteghi": "data/trail-details/primiero-rifugio-boz-da-rifugio-fonteghi.js?v=f3515ecbfc69",
+        "primiero-laghi-di-colbricon-da-malga-ces": "data/trail-details/primiero-laghi-di-colbricon-da-malga-ces.js?v=d27458a7c7e7",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1340,6 +1343,9 @@
     "kiens-hofern-rundweg": "dolomites",
     "san-martin-vi-goma": "dolomites",
     "kiens-murmeltierweg-gruensee": "dolomites",
+    "primiero-rifugio-treviso-val-canali": "dolomites",
+    "primiero-rifugio-boz-da-rifugio-fonteghi": "dolomites",
+    "primiero-laghi-di-colbricon-da-malga-ces": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2443,6 +2449,9 @@
     "kiens-hofern-rundweg": "hofern-circular-walk-kiens",
     "san-martin-vi-goma": "vi-open-air-museum-goma-pass-and-back",
     "kiens-murmeltierweg-gruensee": "marmot-trail-gruensee-hofern",
+    "primiero-rifugio-treviso-val-canali": "val-canali-rifugio-treviso-loop",
+    "primiero-rifugio-boz-da-rifugio-fonteghi": "val-noana-rifugio-fonteghi-to-rifugio-boz",
+    "primiero-laghi-di-colbricon-da-malga-ces": "malga-ces-to-colbricon-lakes",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3221,6 +3230,9 @@
     "hofern-circular-walk-kiens": "kiens-hofern-rundweg",
     "vi-open-air-museum-goma-pass-and-back": "san-martin-vi-goma",
     "marmot-trail-gruensee-hofern": "kiens-murmeltierweg-gruensee",
+    "val-canali-rifugio-treviso-loop": "primiero-rifugio-treviso-val-canali",
+    "val-noana-rifugio-fonteghi-to-rifugio-boz": "primiero-rifugio-boz-da-rifugio-fonteghi",
+    "malga-ces-to-colbricon-lakes": "primiero-laghi-di-colbricon-da-malga-ces",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

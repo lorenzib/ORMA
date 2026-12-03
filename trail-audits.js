@@ -90641,6 +90641,208 @@
       ],
       startPoint: { lat: 46.649942, lng: 11.86449, label: "Vì car park at the end of the asphalt road, the published start" },
       desc: "From the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows to the Göma pass under the Sas de Pütia, and back the same way: 5.5 km, 473 m of climb, about 3 h."
+    },
+    'primiero-rifugio-treviso-val-canali': {
+      // Hand audit: 3 December 2026, verified on arrival (APT San Martino di Castrozza batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 53)).
+      // APT San Martino di Castrozza on Outdooractive: “Escursione al Rifugio Treviso”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it (8.3 km, 554 m up, 564 m down, 3:00 h, Media); drawn 8.36 km, 501 m measured on EU-DEM. The line is a lollipop: the valley road from Cant del Gal (path 707, km 0–1.96) is walked again on the way back (walkedTwice rule). The page gives the higher return on path 718 and the Troi dei Todeschi as the way back the walker “can also choose”; the board’s own line follows it, and that is what is drawn and described. Commune: Primiero San Martino di Castrozza over the whole line (Nominatim, 4 of 4 points); no commune regulation with a dog rule found online. Inside the Parco Naturale Paneveggio Pale di San Martino: lead at all times (Norme di Attuazione, Art. 54 c. 2). Roads: none within 6 m (analyse.py); the first 1.3 km is an asphalted valley track. OSM marks about 2.1 km T2 (mountain_hiking), the mule track to the hut and part of the Troi dei Todeschi: caution line. Shade 91% (forest polygons). Photo: Commons, geotagged 9 m from the line, showing the hut.
+      // The stored line follows the board’s own line, 97% and 96%.
+      area: "Val Canali, Primiero San Martino di Castrozza",
+      distance: 8.3,
+      elevation: 554,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop as APT San Martino di Castrozza draws it, with the valley road from Cant del Gal walked both ways.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park at Cant del Gal (1,175 m) in Val Canali, as the tourist board says: from Tonadico take the SS347 towards Passo Cereda, and at Castelpietra turn left into Val Canali.",
+        "sequence": "From the fork at Sabionade by Cant del Gal follow the road along the floor of Val Canali (path 707) to the Malga Canali and then the forest road to Pian delle Lede. From there a good mule track climbs through the beech wood to Rifugio Treviso. For the return take path 718, which stays high across woods and rocks, with ups and downs, to Campigol dell’Oltro; there join the Troi dei Todeschi and follow it down the valley to the fork with path 707, the way you came. Go down the valley on 707 back to Cant del Gal.",
+        "switches": "Path 707 on the valley road from Cant del Gal to the Malga Canali and Pian delle Lede; the mule track (707) up to Rifugio Treviso; path 718 to Campigol dell’Oltro; the Troi dei Todeschi down to path 707; 707 back down the valley to Cant del Gal.",
+        "sources": [
+          {
+            "label": "APT San Martino di Castrozza, Escursione al Rifugio Treviso (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/21959945",
+            "authority": "APT San Martino di Castrozza, Passo Rolle, Primiero e Vanoi",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Rifugio Treviso under the rock walls of Val Canali, in autumn (2015 Michael 2015 on Wikimedia Commons, CC BY-SA 4.0), 14 October 2017, 9 m from the line.",
+        route: "Official loop of 8.3 km from The car park by the Cant del Gal restaurant in Val Canali, the published parking, as APT San Martino di Castrozza on Outdooractive publishes it; the stored line is drawn on 21 OSM ways along the published line, 8.4 km, with 97% of the published line within 25 m of it and 96% of it within 25 m of the published line.",
+        routeNumbers: "From Cant del Gal on path 707 along the floor of Val Canali to Pian delle Lede and up the mule track to Rifugio Treviso; back on path 718 to Campigol dell’Oltro and down the Troi dei Todeschi to path 707, then down the valley to Cant del Gal.",
+        mapPoints: "Start at the board’s start; drinking water at km 1 (OSM nodes 2535780900).",
+        elevation: "Official: 8.3 km, 554 m up and 564 m down, 3:00 h, Media, between 1,181 m and 1,711 m (APT San Martino di Castrozza on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT San Martino di Castrozza, “Escursione al Rifugio Treviso” (Outdooractive tour 21959945, with figures, directions and line)",
+          "Parco Naturale Paneveggio Pale di San Martino, Piano del Parco, Norme di Attuazione, Art. 54 c. 2 (Giunta Provinciale di Trento, del. n. 29 of 22.1.2016): “i cani devono sempre essere tenuti al guinzaglio”; no zone of the park bans dogs (https://www.parcopan.org/ente-parco/il-piano-del-parco/)",
+          "Comune di Primiero San Martino di Castrozza: no police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2 km is mountain path (T2 on OSM), the mule track to the hut and part of the way back: narrow and uneven in places, so wear boots and keep your dog close","The walk is in the Paneveggio Pale di San Martino nature park: dogs must be on a lead at all times","The way back on path 718 goes up and down across woods and rocks: allow time, and turn back the way you came if the path is wet or icy"],
+      terrainType: "Valley road, forest road and mountain path",
+      shadeDescription: "Shaded almost all the way: the woods of Val Canali, with tall beeches on the climb to the hut.",
+      terrainDescription: "The walk runs mostly through the woods of Val Canali. A road and then a forest road follow the valley floor to Pian delle Lede, and a good mule track climbs under tall beeches to Rifugio Treviso, at the foot of the Sass d’Ortiga, with a wide view of Cima Canali, the Sasso delle Lede and the Cima dei Lastei. The way back stays high on path 718, with views of the Pala dei Colombi and the Cima dei Lastei, then drops down the Troi dei Todeschi to the valley.",
+      waterDescription: "The Canali stream runs beside the valley road; higher up there is no water until the hut. Carry water and a bowl for your dog.",
+      dogNotes: "The Paneveggio Pale di San Martino nature park requires dogs to be on a lead at all times.",
+      tips: "Park at Cant del Gal: 8.3 km with about 550 m of climb, 3 hours by the board’s figures; allow longer with a dog on the higher way back. Shaded nearly all the way, so a good walk for a warm day. Before you set out, check with the hut or the park visitor centre that the paths are open, as the board advises.",
+      sourceLinks: [
+        { label: "APT San Martino di Castrozza, Escursione al Rifugio Treviso (Outdooractive)", url: "https://www.outdooractive.com/it/r/21959945" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 1.96, note: "The valley road from Cant del Gal (path 707) on the way out, as the board’s own line goes." },
+        { from: 6.34, to: 8.36, note: "The same valley road back down to Cant del Gal (“scendi verso la valle, tornando al punto di partenza”)." }
+      ],
+      startPoint: { lat: 46.217015, lng: 11.87871, label: "The car park by the Cant del Gal restaurant in Val Canali, the published parking" },
+      desc: "A woodland loop from Cant del Gal along Val Canali and up a mule track to Rifugio Treviso under the Sass d’Ortiga, back on the higher path 718 and the Troi dei Todeschi, with dogs on a lead. 8.3 km, about 3 hours."
+    },
+    'primiero-rifugio-boz-da-rifugio-fonteghi': {
+      // Hand audit: 3 December 2026, verified on arrival (APT San Martino di Castrozza batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 53)).
+      // APT San Martino di Castrozza on Outdooractive: “Escursione dal Rifugio Fonteghi al Rifugio Boz”, drawn there and back on 36 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes from Rifugio Fonteghi to Rifugio Boz and back (“Per la discesa si ripercorre lo stesso tracciato della salita”), and its 12.8 km already includes the return (598 m up, 597 m down; no doubling); drawn 13.08 km, 660 m measured on EU-DEM. The page also mentions path 727A as another way back to make a loop: not drawn, not described as the route. Communes: Mezzano (Trentino) for the valley and Cesiomaggiore (Veneto) at the hut (Nominatim); no commune regulation with a dog rule found online. The last stretch, from the pass into the Boz basin, is in the Parco Nazionale Dolomiti Bellunesi: dogs on a lead, banned only in zone A, which path 727 does not touch (Regolamento, Art. 26; zone B1 on the 2003 zoning map, the 2023 map could not be read). Roads: none within 6 m (analyse.py); the first 0.7 km is the Val Noana lane, which cars may use as far as the Busa car park, and the forest road is asphalted for about 2 km. OSM marks about 1 km each way T2 (mountain_hiking), the path through Val Fonda: caution line. Shade 73% (forest polygons). Photo: Commons, geotagged 25 m from the line near the hut.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Val Noana, Mezzano – Rifugio Boz, Cesiomaggiore",
+      distance: 12.8,
+      elevation: 598,
+      hours: '5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path, as APT San Martino di Castrozza draws it: from Rifugio Fonteghi to Rifugio Boz and back (12.8 km in all, 5:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Imer in the Primiero valley follow the signs for Val Noana and drive up past the dam to Rifugio Fonteghi (1,100 m), as the tourist board says. You may park there or, further up, at the car park at Busa in Val Nagaoni.",
+        "sequence": "From Rifugio Fonteghi follow marked path 727 up the valley road to the car park at Busa (Val Nagaoni). There keep to 727 on the forest road towards Rifugio Boz: do not take path 727A on the right. Pass the place called “El Belo”, after which the slope gets steeper. At about 1,580 m leave the forest road and take path 727 on the right, well signed, into Val Fonda. Follow it to the point where paths 727 and 727A meet; a last stretch across a clearing leads to Rifugio Boz. Come back the same way.",
+        "switches": "Path 727 on the valley road from Rifugio Fonteghi to Busa; 727 on the forest road past “El Belo” (not 727A on the right at the car park); at about 1,580 m path 727 on the right into Val Fonda; the clearing to Rifugio Boz; back the same way.",
+        "sources": [
+          {
+            "label": "APT San Martino di Castrozza, Escursione dal Rifugio Fonteghi al Rifugio Boz (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/21344247",
+            "authority": "APT San Martino di Castrozza, Passo Rolle, Primiero e Vanoi",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Sasso Scarnia in evening light, from near Rifugio Boz (Dmitry Djouce on Wikimedia Commons, CC BY 4.0), 5 September 2025, 25 m from the line.",
+        route: "Official one-way walk of 12.8 km from Rifugio Fonteghi (1,100 m) in Val Noana, the published start; there is also a car park further up at Busa, Val Nagaoni, as APT San Martino di Castrozza on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 36 OSM ways along the published line out and back, 13.1 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Rifugio Fonteghi on marked path 727, first on the valley and forest road past Busa and “El Belo”, then from about 1,580 m on the path through Val Fonda to Rifugio Boz, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.3, km 6.4 (OSM nodes 2434545143, 2956168361, 2956168486).",
+        elevation: "Official: 12.8 km there and back, 598 m up and 597 m down, 5:00 h, Media, between 1,112 m and 1,718 m (APT San Martino di Castrozza on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT San Martino di Castrozza, “Escursione dal Rifugio Fonteghi al Rifugio Boz” (Outdooractive tour 21344247, with figures, directions and line)",
+          "Parco Nazionale Dolomiti Bellunesi, Regolamento del Parco, Art. 26 c. 2 lett. c (Decreto 10.6.2021, G.U. n. 163 of 9.7.2021): dogs are allowed on a lead, “tranne che nelle zone A”; the Boz basin is zone B1 on the park’s zoning map (Tavola 20), and path 727 touches no zone A (https://www.dolomitipark.it/wp-content/uploads/2021/07/Regolamento-PNDB_GU-n.163_20210709.pdf)",
+          "Comune di Mezzano: no police or animal regulation with a dog rule was found online",
+          "Comune di Cesiomaggiore: no police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (36 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cars may use the valley lane as far as the Busa car park, the first 2 km: keep your dog on a short lead there","About 1 km each way is mountain path (T2 on OSM) through Val Fonda: narrow and steep in places, so wear boots and keep your dog close","The last stretch to Rifugio Boz is in the Dolomiti Bellunesi National Park: dogs must be on a lead","A long day in a remote valley, 12.8 km and 5 hours: carry water and food, and check with the hut that the path is open before you set out, as the board advises"],
+      terrainType: "Valley lane, forest road and mountain path",
+      shadeDescription: "Mostly shaded: the forest of Val Noana, opening out in Val Fonda and on the clearing by the hut.",
+      terrainDescription: "Rifugio Fonteghi stands at the upper entrance of Val Noana, one of the least explored corners of Trentino, between the Cimonega group and the Pale di Feltre. Path 727 follows the valley lane and then a long forest road, steeper after “El Belo”; at about 1,580 m it leaves the road for a path into Val Fonda, and a last stretch across a fine clearing reaches Rifugio Boz.",
+      waterDescription: "A drinking fountain, the Fonte del Scaorin, is mapped about 1.4 km from the start (OSM), and the Neva stream is in the valley below the forest road. Higher up carry your own water and a bowl for your dog.",
+      dogNotes: "The last stretch to Rifugio Boz is in the Dolomiti Bellunesi National Park, where dogs must be on a lead.",
+      tips: "Start at Rifugio Fonteghi, or save about 2 km each way from the Busa car park: 12.8 km there and back with about 600 m of climb, 5 hours. Walking poles help on the way down, the board says. The page also mentions path 727A as another way back; ORMA draws and describes path 727 only.",
+      sourceLinks: [
+        { label: "APT San Martino di Castrozza, Escursione dal Rifugio Fonteghi al Rifugio Boz (Outdooractive)", url: "https://www.outdooractive.com/it/r/21344247" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.139222, lng: 11.857104, label: "Rifugio Fonteghi (1,100 m) in Val Noana, the published start; there is also a car park further up at Busa, Val Nagaoni" },
+      desc: "A long there-and-back on path 727 from Rifugio Fonteghi up the forest road of Val Noana and through Val Fonda to Rifugio Boz, in a remote corner of the Dolomites, with dogs on a lead in the national park. 12.8 km, about 5 hours."
+    },
+    'primiero-laghi-di-colbricon-da-malga-ces': {
+      // Hand audit: 3 December 2026, verified on arrival (APT San Martino di Castrozza batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 53)).
+      // APT San Martino di Castrozza on Outdooractive: “Laghi del Colbricon da Malga Ces”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way: the board’s own line goes from Malga Ces to the Rifugio Laghi di Colbricon and back (“La discesa si compie a ritroso lungo l’itinerario di salita”), and its 3.3 km already includes the return (260 m up and down; no doubling); drawn 3.31 km, 242 m measured on EU-DEM. A different walk from the live “Laghi di Colbricon” record, which starts near Passo Rolle on the north side (1% of this line shared). Commune: Primiero San Martino di Castrozza over the whole line (Nominatim, 4 of 4 points); no commune regulation with a dog rule found online. The lakes are in the Parco Naturale Paneveggio Pale di San Martino: lead at all times (Norme di Attuazione, Art. 54 c. 2). Roads: none within 6 m (analyse.py). The first 400 m or so climb a ski piste, used here in summer only. OSM gives no T2 on the line. Shade 25% (forest polygons). Photo: Commons, geotagged 27 m from the line, showing the hut and the lake.
+      // The stored line follows the board’s own line, 97% and 96%.
+      area: "Malga Ces – Laghi di Colbricon, San Martino di Castrozza",
+      distance: 3.3,
+      elevation: 260,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path, as APT San Martino di Castrozza draws it: from Malga Ces to the Colbricon lakes and back (3.3 km in all, 2:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "In San Martino di Castrozza follow the signs for Malga Ces and drive about 3 km to the car park at the malga, as the tourist board says.",
+        "sequence": "From Malga Ces (1,670 m) walk up the ski piste to the right of the building, heading north to north-east, to about 1,760 m, where SAT signs on the right mark the fork and the start of path 348 along the right-hand side of Val Bonetta. Leave the piste, pass a barrier of large boulders just above, and keep climbing through thin woodland, always on the right-hand side of the valley. The path rises steadily in a long traverse northwards across the south-west slopes of the Cavallazza. At about 1,920 m you come out at the basin of the Colbricon lakes; the last metres of path lead to the Rifugio Laghi di Colbricon (1,930 m). Come back the same way.",
+        "switches": "The ski piste to the right of Malga Ces up to about 1,760 m; path 348 (SAT signs on the right) along the right-hand side of Val Bonetta; the basin of the lakes and the Rifugio Laghi di Colbricon; back the same way.",
+        "sources": [
+          {
+            "label": "APT San Martino di Castrozza, Laghi del Colbricon da Malga Ces (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/2807849",
+            "authority": "APT San Martino di Castrozza, Passo Rolle, Primiero e Vanoi",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The hut and one of the Colbricon lakes, in autumn (Maurizio Ceol on Wikimedia Commons, CC BY 3.0), 4 October 2009, 27 m from the line.",
+        route: "Official one-way walk of 3.3 km from The car park at Malga Ces (1,670 m), 3 km above San Martino di Castrozza, the published parking, as APT San Martino di Castrozza on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 3.3 km, with 97% of the published line within 25 m of it and 96% of it within 25 m of the published line.",
+        routeNumbers: "From Malga Ces up the ski piste to about 1,760 m, then on SAT path 348 along the right-hand side of Val Bonetta to the Colbricon lakes and the Rifugio Laghi di Colbricon, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.5 (OSM nodes 287658790).",
+        elevation: "Official: 3.3 km there and back, 260 m up and down, 2:15 h, Facile, between 1,670 m and 1,930 m (APT San Martino di Castrozza on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT San Martino di Castrozza, “Laghi del Colbricon da Malga Ces” (Outdooractive tour 2807849, with figures, directions and line)",
+          "Parco Naturale Paneveggio Pale di San Martino, Piano del Parco, Norme di Attuazione, Art. 54 c. 2 (Giunta Provinciale di Trento, del. n. 29 of 22.1.2016): “i cani devono sempre essere tenuti al guinzaglio”; no zone of the park bans dogs (https://www.parcopan.org/ente-parco/il-piano-del-parco/)",
+          "Comune di Primiero San Martino di Castrozza: no police or animal regulation with a dog rule was found online",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Colbricon lakes are in the Paneveggio Pale di San Martino nature park: dogs must be on a lead at all times","The climb is steady and mostly in the open: on hot days start early and carry water for your dog","The first stretch goes up a ski piste: this is a walk for the snow-free months only"],
+      terrainType: "Mountain path, with a short stretch up a grassy ski piste",
+      shadeDescription: "Mostly open: thin woodland in Val Bonetta, then open slopes and the basin of the lakes.",
+      terrainDescription: "A classic short walk between San Martino di Castrozza and Passo Rolle, reaching the Colbricon lakes from the south. After the piste above Malga Ces, path 348 climbs at a steady slope across the Cavallazza to the two small lakes, set among junipers and alpenrose that flower pink in summer; in autumn the larches turn yellow. The path is easy to follow and suits families with children used to walking, the board says.",
+      waterDescription: "No water is mapped on the climb; the lakes are at the top, by the hut. Carry water and a bowl for your dog.",
+      dogNotes: "The Paneveggio Pale di San Martino nature park requires dogs to be on a lead at all times.",
+      tips: "Park at Malga Ces: 3.3 km there and back with 260 m of climb. The board gives 2 h 15, an unhurried pace with time at the lakes. Go in summer for the alpenrose in flower, or in autumn for the yellow larches.",
+      sourceLinks: [
+        { label: "APT San Martino di Castrozza, Laghi del Colbricon da Malga Ces (Outdooractive)", url: "https://www.outdooractive.com/it/r/2807849" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.270471, lng: 11.77367, label: "The car park at Malga Ces (1,670 m), 3 km above San Martino di Castrozza, the published parking" },
+      desc: "A short, steady climb on path 348 from Malga Ces through Val Bonetta to the Colbricon lakes and their hut, among junipers and alpenrose, and back the same way, with dogs on a lead. 3.3 km, about 2 h 15."
     }
   };
 

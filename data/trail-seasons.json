@@ -8470,6 +8470,21 @@
         }
       }
     },
+    "primiero-laghi-di-colbricon-da-malga-ces": {
+      "highPoint": 1964,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1964
+      }
+    },
     "primiero-malga-ces": {
       "highPoint": 1672,
       "recommended": {
@@ -8584,6 +8599,34 @@
           "url": "https://www.outdooractive.com/it/r/811789417",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "primiero-rifugio-boz-da-rifugio-fonteghi": {
+      "highPoint": 1640,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1640
+      }
+    },
+    "primiero-rifugio-treviso-val-canali": {
+      "highPoint": 1666,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1666
       }
     },
     "primiero-san-martino-di-castrozza-val-di-roda-prati-col": {

@@ -5937,6 +5937,30 @@
       "quote": "Distanza 2,8 km · Durata 1:31 h · Salita 473 m · Discesa 0 m · Punto più alto 2.110 m · Media · Periodo consigliato: mag–ott, dic · “Prima della baita Vaciara, il sentiero prosegue a destra fino al passo Göma.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T18:00:00.000Z"
+    },
+    "primiero-rifugio-treviso-val-canali": {
+      "url": "https://www.outdooractive.com/it/r/21959945",
+      "publisher": "APT San Martino di Castrozza, Passo Rolle, Primiero e Vanoi (on Outdooractive)",
+      "name": "Escursione al Rifugio Treviso",
+      "quote": "Media · Distanza 8,3 km · Durata 3:00 h · Salita 554 m · Discesa 564 m · Punto più alto 1.711 m · Punto più basso 1.181 m · “Un percorso facile, adatto a tutte le capacità, per arrivare al panoramico Rifugio situato ai piedi della cima Sass d’Ortiga”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T22:00:00.000Z"
+    },
+    "primiero-rifugio-boz-da-rifugio-fonteghi": {
+      "url": "https://www.outdooractive.com/it/r/21344247",
+      "publisher": "APT San Martino di Castrozza, Passo Rolle, Primiero e Vanoi (on Outdooractive)",
+      "name": "Escursione dal Rifugio Fonteghi al Rifugio Boz",
+      "quote": "Media · Distanza 12,8 km · Durata 5:00 h · Salita 598 m · Discesa 597 m · Punto più alto 1.718 m · Punto più basso 1.112 m · “Scopri uno dei luoghi più remoti e selvaggi del Trentino”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T22:00:00.000Z"
+    },
+    "primiero-laghi-di-colbricon-da-malga-ces": {
+      "url": "https://www.outdooractive.com/it/r/2807849",
+      "publisher": "APT San Martino di Castrozza, Passo Rolle, Primiero e Vanoi (on Outdooractive)",
+      "name": "Laghi del Colbricon da Malga Ces",
+      "quote": "Facile · Distanza 3,3 km · Durata 2:15 h · Salita 260 m · Discesa 260 m · Punto più alto 1.930 m · Punto più basso 1.670 m · “Un percorso alla scoperta dei piccoli laghetti alpini immersi in un meraviglioso paesaggio di ginepri e rododendri”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T22:00:00.000Z"
     }
   }
 }

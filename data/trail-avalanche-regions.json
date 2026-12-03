@@ -2536,6 +2536,12 @@
       ],
       "highPoint": 1949
     },
+    "primiero-laghi-di-colbricon-da-malga-ces": {
+      "regions": [
+        "IT-32-TN-13"
+      ],
+      "highPoint": 1964
+    },
     "primiero-malga-ces": {
       "regions": [
         "IT-32-TN-13"
@@ -2571,6 +2577,19 @@
         "IT-32-TN-13"
       ],
       "highPoint": 928
+    },
+    "primiero-rifugio-boz-da-rifugio-fonteghi": {
+      "regions": [
+        "IT-32-TN-13",
+        "IT-34-BL-06"
+      ],
+      "highPoint": 1640
+    },
+    "primiero-rifugio-treviso-val-canali": {
+      "regions": [
+        "IT-32-TN-13"
+      ],
+      "highPoint": 1666
     },
     "primiero-san-martino-di-castrozza-val-di-roda-prati-col": {
       "regions": [

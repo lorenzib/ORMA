@@ -9145,6 +9145,23 @@
       }
     },
     {
+      "id": "primiero-laghi-di-colbricon-da-malga-ces",
+      "approvedReviewId": "commons-primiero-laghi-di-colbricon-da-malga-ces-on-route",
+      "approvedAt": "2026-12-03T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/primiero-2807849.jpg",
+        "heroImage": "images/trails/primiero-2807849.jpg",
+        "imageAlt": "A dark blue mountain lake with a gravel shore and dry autumn grass, a stone hut on the right bank and rounded peaks in the distance under a clear sky",
+        "imageCredit": "The hut and one of the Colbricon lakes, in autumn",
+        "imageCreditText": "The hut and one of the Colbricon lakes, in autumn by Maurizio Ceol",
+        "imageCreator": "Maurizio Ceol",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_e_lago_colbricon_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "primiero-malga-ces",
       "approvedReviewId": "mapillary-primiero-malga-ces-on-route",
       "approvedAt": "2026-10-26T21:00:00.000Z",
@@ -9243,6 +9260,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Giorgio_Mezzano_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "primiero-rifugio-boz-da-rifugio-fonteghi",
+      "approvedReviewId": "commons-primiero-rifugio-boz-da-rifugio-fonteghi-on-route",
+      "approvedAt": "2026-12-03T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/primiero-21344247.jpg",
+        "heroImage": "images/trails/primiero-21344247.jpg",
+        "imageAlt": "A pale rock peak catching evening light above a rounded ridge covered in larch and spruce, under a cloudy sky",
+        "imageCredit": "The Sasso Scarnia in evening light, from near Rifugio Boz",
+        "imageCreditText": "The Sasso Scarnia in evening light, from near Rifugio Boz by Dmitry Djouce",
+        "imageCreator": "Dmitry Djouce",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sasso_Scarnia_-_Dolomites,_Italy_-_2025.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "primiero-rifugio-treviso-val-canali",
+      "approvedReviewId": "commons-primiero-rifugio-treviso-val-canali-on-route",
+      "approvedAt": "2026-12-03T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/primiero-21959945.jpg",
+        "heroImage": "images/trails/primiero-21959945.jpg",
+        "imageAlt": "A small stone mountain hut on a wooded slope with autumn larches, under tall pale rock towers and a deep blue sky",
+        "imageCredit": "Rifugio Treviso under the rock walls of Val Canali, in autumn",
+        "imageCreditText": "Rifugio Treviso under the rock walls of Val Canali, in autumn by 2015 Michael 2015",
+        "imageCreator": "2015 Michael 2015",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Treviso,_1630_m.jpg",
         "imageSourceType": "licensed-source"
       }
     },

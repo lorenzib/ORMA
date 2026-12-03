@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "primiero-laghi-di-colbricon-da-malga-ces",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.3,
+    "ascentM": 260,
+    "highestPointM": 1964,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 25
+  },
+  "trailhead": {
+    "lat": 46.270471,
+    "lng": 11.77367,
+    "label": "The car park at Malga Ces (1,670 m), 3 km above San Martino di Castrozza, the published parking"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2812633,
+      "lng": 11.7667468,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The Colbricon lakes are in the Paneveggio Pale di San Martino nature park: dogs must be on a lead at all times.",
+    "The climb is steady and mostly in the open: on hot days start early and carry water for your dog.",
+    "The first stretch goes up a ski piste: this is a walk for the snow-free months only.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colbricon lakes from Malga Ces": "I Laghi di Colbricon da Malga Ces",
+    "The car park at Malga Ces (1,670 m), 3 km above San Martino di Castrozza, the published parking": "Il parcheggio di Malga Ces (1.670 m), 3 km sopra San Martino di Castrozza, il parcheggio indicato",
+    "The Colbricon lakes are in the Paneveggio Pale di San Martino nature park: dogs must be on a lead at all times.": "I Laghi di Colbricon sono nel Parco Naturale Paneveggio Pale di San Martino: i cani vanno tenuti sempre al guinzaglio.",
+    "The climb is steady and mostly in the open: on hot days start early and carry water for your dog.": "La salita è costante e quasi tutta allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
+    "The first stretch goes up a ski piste: this is a walk for the snow-free months only.": "Il primo tratto risale una pista da sci: è un percorso solo per i mesi senza neve."
+  }
+}

@@ -3258,6 +3258,21 @@
       "name": "From Vì to the Göma pass",
       "slug": "vi-open-air-museum-goma-pass-and-back",
       "gloss": "a summer walk from the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows, past an open-air exhibition by a local artist, to the Göma pass under the Sas de Pütia, and back the same way"
+    },
+    "primiero-rifugio-treviso-val-canali": {
+      "name": "Rifugio Treviso loop in Val Canali",
+      "slug": "val-canali-rifugio-treviso-loop",
+      "gloss": "a woodland loop from Cant del Gal along the floor of Val Canali and up a mule track under tall beeches to Rifugio Treviso, at the foot of the Sass d’Ortiga, with the return on the higher path 718 and the Troi dei Todeschi"
+    },
+    "primiero-rifugio-boz-da-rifugio-fonteghi": {
+      "name": "Rifugio Boz from Rifugio Fonteghi in Val Noana",
+      "slug": "val-noana-rifugio-fonteghi-to-rifugio-boz",
+      "gloss": "a long there-and-back on path 727 from Rifugio Fonteghi up the forest road of Val Noana and the path through Val Fonda to Rifugio Boz, in a remote corner between the Cimonega group and the Pale di Feltre"
+    },
+    "primiero-laghi-di-colbricon-da-malga-ces": {
+      "name": "Colbricon lakes from Malga Ces",
+      "slug": "malga-ces-to-colbricon-lakes",
+      "gloss": "a short, steady climb on path 348 from Malga Ces above San Martino di Castrozza through Val Bonetta to the two Colbricon lakes and their hut, among junipers and alpenrose, and back the same way"
     }
   }
 }
