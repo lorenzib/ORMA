@@ -3311,6 +3311,11 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "valle-sabbia-idro-anfo-lakeside-path": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "valley-view": {
       "hours": 5,
       "noSunShare": 0,

@@ -2998,6 +2998,11 @@
       "name": "Hills of the Bois de Finges",
       "slug": "bois-de-finges-hills-loop-sierre",
       "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
+    "valle-sabbia-idro-anfo-lakeside-path": {
+      "name": "The lakeside path from Idro to the Rocca d’Anfo",
+      "slug": "lago-d-idro-lakeside-path-idro-to-rocca-d-anfo",
+      "gloss": "a flat walk on the gravel lakeside path along the west shore of Lago d’Idro, from the picnic area at Pieve di Idro past the hamlet of Tre Capitelli and along the promenade of Anfo to the park below the Rocca d’Anfo fortress, and back the same way"
     }
   }
 }

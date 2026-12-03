@@ -11112,6 +11112,23 @@
       }
     },
     {
+      "id": "valle-sabbia-idro-anfo-lakeside-path",
+      "approvedReviewId": "mapillary-valle-sabbia-idro-anfo-lakeside-path-on-route",
+      "approvedAt": "2026-12-03T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/idro-anfo-lakeside-path.jpg",
+        "heroImage": "images/trails/idro-anfo-lakeside-path.jpg",
+        "imageAlt": "A gravel path runs between a tall green hedge with a green iron gate and a grassy shore, beside a calm lake with reeds, under a wooded rocky mountain and a blue sky with streaks of white cloud",
+        "imageCredit": "The gravel lakeside path on the west shore of Lago d’Idro, between Idro and Anfo",
+        "imageCreditText": "The gravel lakeside path on the west shore of Lago d’Idro, between Idro and Anfo by zontad",
+        "imageCreator": "zontad",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1129819479506879",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valley-view",
       "approvedReviewId": "commons-valley-view",
       "approvedAt": "2026-09-07T16:37:15.690Z",

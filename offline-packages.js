@@ -592,6 +592,7 @@
     'valle-gesso-rifugio-soria-ellena': "Rifugio Soria Ellena from San Giacomo di Entracque",
     'valle-pesio-giro-delle-borgate': "Hamlets loop from the Cappella dell’Olocco",
     'valle-po-alpetto-bule-loop': "Rifugio Alpetto and Vallone Bulé loop from Meire Dacant",
+    'valle-sabbia-idro-anfo-lakeside-path': "The lakeside path from Idro to the Rocca d’Anfo",
     'valley-view': "Val di Funes Panorama Trail",
     'valposchiavo-alp-grum-cavaglia-via-palu': "Alp Grüm to Cavaglia via Lagh da Palü",
     'valposchiavo-alp-grum-cavaglia-via-stablini': "Alp Grüm to Cavaglia via Stablini",

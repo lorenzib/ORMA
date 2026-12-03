@@ -86486,6 +86486,72 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'valle-sabbia-idro-anfo-lakeside-path': {
+      // Hand audit: 3 December 2026, verified on arrival (Valle Sabbia batch 1, a walk from Turismo Valle Sabbia e Lago d’Idro on Outdooractive).
+      // Turismo Valle Sabbia e Lago d’Idro on Outdooractive: “Ciclopedonale Idro-Anfo”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Idro and Anfo (Comunità Montana di Valle Sabbia); neither publishes a dog rule online that we could read (both commune websites block automated reads of their regulations page), so the national rule applies. No Natura 2000 site, park, reserve or PLIS on the line (Regione Lombardia geoportal). Published one way (5.6 km, 34 m up, 7 m down, 1:30 h) with no return given, so walked there and back on the same path (owner, 12 Nov 2026): 11.2 km with 41 m of climb, time measured by ORMA (EU-DEM 25 m, DIN 33466). Roads: no tertiary or bigger road; 60 m of service lane and the Corso Eolo promenade (footway) in Anfo; the rest is the lakeside path, farm track and the gravel cycle path to the Rocca park. No T2 (OSM: T1 hiking where tagged). High point 391 m; the board recommends April to October.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pieve di Idro – Tre Capitelli – Anfo – Rocca d’Anfo, Lago d’Idro",
+      distance: 11.1,
+      elevation: 41,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Turismo Valle Sabbia e Lago d’Idro publishes this walk one way, from Pieve di Idro to the Rocca d’Anfo (5.6 km, 34 m up, 7 m down, 1:30 h), with no return. ORMA walks it there and back on the same path: 11.1 km with 41 m of climb. The time, about 3 h, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the picnic area by the lake at Pieve di Idro, on the west shore of Lago d’Idro, the board’s start.",
+        "sequence": "Follow the lakeside cycle and foot path north along the west shore, on a gravel and dirt surface between the trees and the water, past the hamlet of Tre Capitelli. Farm tracks bring you into Anfo by the Imbarcadero restaurant; carry on along the lakeside promenade, Corso Eolo, past the little beach and the old harbour. The gravel cycle path then runs on along the shore to the picnic area in the park below the Rocca d’Anfo, the Napoleonic fortress above the lake: this is the turning point. Come back the same way to Pieve di Idro.",
+        "switches": "The lakeside path north from Pieve di Idro; past Tre Capitelli; farm tracks into Anfo by the Imbarcadero; the Corso Eolo promenade past the beach and the old harbour; the gravel cycle path to the picnic area of the Rocca d’Anfo park, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Turismo Valle Sabbia e Lago d’Idro, Ciclopedonale Idro-Anfo",
+            "url": "https://www.outdooractive.com/it/r/811511510",
+            "authority": "Comunità Montana di Valle Sabbia (Turismo Valle Sabbia e Lago d’Idro)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The gravel lakeside path on the west shore of Lago d’Idro, between Idro and Anfo (zontad on Mapillary, CC BY-SA 4.0), 11 October 2026, 7 m from the line.",
+        route: "Official 5.6 km one way from the picnic area at Pieve di Idro along the west shore of Lago d’Idro to the picnic area in the park of the Rocca d’Anfo, as Turismo Valle Sabbia e Lago d’Idro publishes it on Outdooractive (34 m up, 7 m down, 1:30 h, T1); ORMA walks it there and back on the same path, 11.1 km with 41 m of climb, on the board’s own line.",
+        routeNumbers: "The Idro–Anfo cycle and foot path (ciclopedonale) along the west shore of Lago d’Idro, from the picnic area at Pieve di Idro to the picnic area in the park of the Rocca d’Anfo, as Turismo Valle Sabbia e Lago d’Idro describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.6 km, 34 m up and 7 m down, 1:30 h, T1, between 367 m and 397 m (Turismo Valle Sabbia e Lago d’Idro, Outdooractive 811511510). There and back on the same path: 11.1 km with 41 m of climb; about 3 h measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Valle Sabbia e Lago d’Idro, “Ciclopedonale Idro-Anfo”",
+          "Comuni di Idro and Anfo: no dog rule of their own found online, so the national rule applies",
+          "Regione Lombardia geoportal (Rete Natura 2000, regional and national parks, nature reserves, PLIS): no protected area on the line",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The whole path is shared with cyclists and runners: keep your dog close and on the lake side when bikes pass","Little shade along the shore: in summer go early or late, and carry water for your dog","In Anfo the path runs along the promenade past cafés, a beach and boat moorings: keep your dog on the lead there"],
+      terrainType: "A flat gravel and dirt lakeside path, farm tracks and a short lakeside promenade",
+      shadeDescription: "Mostly open along the shore, with a few trees and hedges between Idro and Anfo.",
+      terrainDescription: "Lago d’Idro is the highest of the Lombard pre-Alpine lakes, at about 370 m, in the Valle Sabbia between Brescia and the Trentino. The path follows its west shore almost level, on a natural surface, with views across the water to the villages on the far shore and the mountains around. At the north end it reaches the park below the Rocca d’Anfo, a huge 19th-century fortress built into the mountainside above the lake.",
+      waterDescription: "OSM maps drinking water in Anfo at about km 3.9 and km 4.5 out (and the same points on the way back), with toilets near the first. None between Idro and Anfo: carry water for your dog.",
+      dogNotes: "Keep your dog close on the shared path and on the lead through Anfo. The beaches along the way can be busy in summer: stay on the path.",
+      tips: "Park at Pieve di Idro: 11.1 km there and back with 41 m of climb, about 3 h by ORMA’s estimate. For a shorter walk, turn round in Anfo (about 4.5 km out). The path up to the Rocca d’Anfo fortress starts from the park at the turning point, as an extra.",
+      sourceLinks: [
+        { label: "Turismo Valle Sabbia e Lago d’Idro, Ciclopedonale Idro-Anfo", url: "https://www.outdooractive.com/it/r/811511510" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.738275, lng: 10.462401, label: "The picnic area by the lake at Pieve di Idro, the published start" },
+      desc: "A flat walk on the lakeside path along the west shore of Lago d’Idro, from Pieve di Idro through Anfo to the park below the Rocca d’Anfo fortress, and back the same way: about 11.1 km, 3 h."
     }
   };
 

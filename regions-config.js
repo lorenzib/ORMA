@@ -242,6 +242,8 @@
     ['Ponte di Legno / Valle Camonica', 46.2600, 10.5100, 'Valle Camonica', 'lombardy', 'brescia'],
     ['Toscolano Maderno', 45.6400, 10.6070, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     ['Magasa / Valvestino', 45.7800, 10.6170, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
+    ['Idro / Lago d\'Idro', 45.7400, 10.4730, 'Lago d\'Idro – Valle Sabbia', 'lombardy', 'brescia'],
+    ['Anfo / Lago d\'Idro', 45.7660, 10.4930, 'Lago d\'Idro – Valle Sabbia', 'lombardy', 'brescia'],
     // ---- Friuli Venezia Giulia ----
     // Carnia, Sappada, the Tarvisio and Julian Alps valleys, the Friulian
     // Dolomites and Piancavallo.
