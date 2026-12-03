@@ -12,8 +12,8 @@
   "totals": {
     "sourceRecords": 725,
     "canonicalRecords": 725,
-    "published": 723,
-    "draft": 2,
+    "published": 717,
+    "draft": 8,
     "errors": 0
   },
   "byOrigin": {
@@ -24,8 +24,8 @@
     },
     "osm": {
       "total": 157,
-      "published": 155,
-      "draft": 2
+      "published": 149,
+      "draft": 8
     }
   },
   "excludedFromGeneration": [
@@ -37,10 +37,52 @@
       ]
     },
     {
+      "id": "osm-7548489",
+      "slug": "anello-dei-faggi",
+      "reasons": [
+        "withdrawn pending review: pipeline-rejected"
+      ]
+    },
+    {
       "id": "osm-11891581",
       "slug": "sentiero-alpago-natura",
       "reasons": [
         "distance 71.1 km exceeds the 50 km publication limit"
+      ]
+    },
+    {
+      "id": "osm-12165590",
+      "slug": "schwalbenwandrunde",
+      "reasons": [
+        "withdrawn pending review: pipeline-rejected"
+      ]
+    },
+    {
+      "id": "osm-12182936",
+      "slug": "schorgaurunde",
+      "reasons": [
+        "withdrawn pending review: pipeline-rejected"
+      ]
+    },
+    {
+      "id": "osm-14058632",
+      "slug": "nossingbuhel",
+      "reasons": [
+        "withdrawn pending review: pipeline-rejected"
+      ]
+    },
+    {
+      "id": "osm-13337921",
+      "slug": "au-pied-du-roc-d-enfer",
+      "reasons": [
+        "withdrawn pending review: pipeline-rejected"
+      ]
+    },
+    {
+      "id": "osm-14381788",
+      "slug": "marmottes",
+      "reasons": [
+        "withdrawn pending review: pipeline-rejected"
       ]
     }
   ],
