@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ponte-conseria-passo-cinque-croci",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.4,
+    "ascentM": 545,
+    "highestPointM": 2008,
+    "expectedDuration": "3 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 46.161951,
+    "lng": 11.529137,
+    "label": "Ponte Conseria at the head of the Val Campelle, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "APT Valsugana e Lagorai grades the walk Media, and the path down past the Rifugio Malga Conseria is a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo Cinque Croci from Ponte Conseria": "Passo Cinque Croci da Ponte Conseria",
+    "Ponte Conseria at the head of the Val Campelle, the published start": "Ponte Conseria in fondo alla Val Campelle, la partenza ufficiale",
+    "APT Valsugana e Lagorai grades the walk Media, and the path down past the Rifugio Malga Conseria is a mountain path (T2): wear proper shoes and take it slowly with your dog.": "L’APT Valsugana e Lagorai classifica il percorso Media, e il sentiero in discesa dal Rifugio Malga Conseria è sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane."
+  }
+}

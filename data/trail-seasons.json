@@ -96,6 +96,18 @@
         }
       }
     },
+    "alpago-natura-candaglia": {
+      "highPoint": 1240,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1240
+      }
+    },
     "alpbachtal-berglsteiner-see": {
       "highPoint": 762,
       "snow": {
@@ -722,6 +734,18 @@
         }
       }
     },
+    "bindesi-rifugio-maranza": {
+      "highPoint": 1066,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1066
+      }
+    },
     "bondone-viote-bocca-dei-vaioni": {
       "highPoint": 1701,
       "snow": {
@@ -734,6 +758,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1701
+      }
+    },
+    "boniprati-malga-baite": {
+      "highPoint": 1453,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1453
       }
     },
     "bormio-da-arnoga-al-rifugio-federico": {
@@ -764,6 +800,18 @@
         "highPoint": 897
       }
     },
+    "breggia-gole-castel-san-pietro-morbio": {
+      "highPoint": 449,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 449
+      }
+    },
     "brentonico-cazzano": {
       "highPoint": 698,
       "snow": {
@@ -774,6 +822,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 698
+      }
+    },
+    "brentonico-polsa-corno-della-paura": {
+      "highPoint": 1577,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1577
       }
     },
     "brixen-alto-sentiero-di-lazfons": {
@@ -869,6 +929,22 @@
         ],
         "likelihood": "likely",
         "highPoint": 2600
+      }
+    },
+    "campiglio-bissina-passo-campo": {
+      "highPoint": 2251,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2251
       }
     },
     "campiglio-carisolo-centro-storico": {
@@ -1017,6 +1093,21 @@
         }
       }
     },
+    "campiglio-val-d-algone-malga-movlina": {
+      "highPoint": 1804,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1804
+      }
+    },
     "campiglio-valina-d-amola-rifugio-segantini-cornisello": {
       "highPoint": 2435,
       "recommended": {
@@ -1055,6 +1146,18 @@
           "url": "https://www.outdooractive.com/it/r/36899316",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "cembra-coast-to-coast": {
+      "highPoint": 806,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 806
       }
     },
     "cembra-dos-paion": {
@@ -1272,6 +1375,18 @@
         }
       }
     },
+    "cembra-piramidi-di-segonzano-terrazzo": {
+      "highPoint": 754,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 754
+      }
+    },
     "cembra-piz-de-le-agole": {
       "highPoint": 1076,
       "snow": {
@@ -1343,6 +1458,18 @@
           "url": "https://www.outdooractive.com/it/r/36923488",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "cimirlo-chegul": {
+      "highPoint": 1346,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1346
       }
     },
     "cinque-torri-assisted": {
@@ -1499,6 +1626,39 @@
         ],
         "likelihood": "likely",
         "highPoint": 2404
+      }
+    },
+    "dents-du-midi-champoussin-frachette": {
+      "highPoint": 1703,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1703
+      }
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "highPoint": 1551,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Région Dents du Midi on Outdooractive: recommended months May to November",
+          "url": "https://www.outdooractive.com/it/r/59097614",
+          "accessedAt": "2026-12-02"
+        }
       }
     },
     "eggental-dal-passo-costalunga-al-lago-di-carezza": {
@@ -1910,6 +2070,21 @@
         }
       ]
     },
+    "erterle-malga-masi-fravort": {
+      "highPoint": 1981,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1981
+      }
+    },
     "fassa-alpe-di-fuciade": {
       "highPoint": 1984,
       "recommended": {
@@ -2284,6 +2459,18 @@
           "url": "https://www.outdooractive.com/it/r/801492686",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "fiemme-cascata-di-cavalese-salanzada": {
+      "highPoint": 1090,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1090
       }
     },
     "fiemme-cascatelle-di-ziano": {
@@ -2997,6 +3184,38 @@
         }
       }
     },
+    "hall-wattens-baumkirchner-tal": {
+      "highPoint": 838,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 838
+      }
+    },
+    "haut-giffre-chatillon-sur-cluses-to-cluses": {
+      "highPoint": 749,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Haut-Giffre Tourisme on Outdooractive: recommended months April to November",
+          "url": "https://www.outdooractive.com/it/r/806310019",
+          "accessedAt": "2026-12-03"
+        }
+      }
+    },
     "haute-savoie-chalets-de-doran": {
       "highPoint": 1489,
       "recommended": {
@@ -3328,6 +3547,52 @@
         "highPoint": 1099
       }
     },
+    "heidiland-sargans-mels-wine-route": {
+      "highPoint": 568,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Heidiland Tourismus, Outdooractive 23430016: the vineyard path can be discovered from March to October",
+          "url": "https://www.outdooractive.com/it/r/23430016",
+          "accessedAt": "2026-12-03"
+        }
+      }
+    },
+    "heidiland-wangs-pfarrer-kuenzle": {
+      "highPoint": 637,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 637
+      }
+    },
+    "interlaken-axalp-woodcarvers-trail": {
+      "highPoint": 1606,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1606
+      }
+    },
     "interlaken-iseltwald-muoschbachweg": {
       "highPoint": 815,
       "snow": {
@@ -3362,6 +3627,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 707
+      }
+    },
+    "interlaken-schwanden-blueme-loop": {
+      "highPoint": 1388,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1388
       }
     },
     "interlaken-sigriswil-blueme": {
@@ -3499,6 +3776,30 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/810055675",
           "accessedAt": "2026-11-06"
+        }
+      }
+    },
+    "kronplatz-erdpyramiden-platten": {
+      "highPoint": 1568,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Bruneck Kronplatz Tourismus, Escursione alle Piramidi di terra (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/17276237",
+          "accessedAt": "2026-12-02"
         }
       }
     },
@@ -3655,6 +3956,24 @@
         ],
         "likelihood": "possible",
         "highPoint": 1245
+      }
+    },
+    "kronplatz-talbodenweg-gais": {
+      "highPoint": 948,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Bruneck Kronplatz Tourismus, Sentiero di fondovalle da Gais a Molini (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/810055620",
+          "accessedAt": "2026-12-02"
+        }
       }
     },
     "kronplatz-valdaora-di-sopra-goste": {
@@ -3970,6 +4289,20 @@
         ],
         "likelihood": "occasional",
         "highPoint": 488
+      }
+    },
+    "le-quadre-monte-casale": {
+      "highPoint": 1606,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1606
       }
     },
     "lecco-cernusco-montevecchia-curone": {
@@ -4429,6 +4762,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 1882
+      }
+    },
+    "malga-di-fondo-monte-macaion": {
+      "highPoint": 1851,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1851
       }
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
@@ -5343,18 +5691,6 @@
           "url": "https://www.altabadia.org/de/tour/oadetail/oa/weilerrundgang-in-la-val",
           "accessedAt": "2026-11-06"
         }
-      }
-    },
-    "osm-11891581": {
-      "highPoint": 1254,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1254
       }
     },
     "osm-12018939": {
@@ -7725,6 +8061,36 @@
         "highPoint": 832
       }
     },
+    "palu-del-fersina-lago-di-erdemolo": {
+      "highPoint": 1978,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1978
+      }
+    },
+    "palu-del-fersina-rifugio-sette-selle": {
+      "highPoint": 1993,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1993
+      }
+    },
     "passo-sommo-forte-sommo-alto": {
       "highPoint": 1581,
       "snow": {
@@ -7821,6 +8187,20 @@
         "highPoint": 1203
       }
     },
+    "plazze-di-tret-giro-del-lago": {
+      "highPoint": 1623,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1623
+      }
+    },
     "pomarolo-savignano": {
       "highPoint": 507,
       "snow": {
@@ -7831,6 +8211,40 @@
         ],
         "likelihood": "occasional",
         "highPoint": 507
+      }
+    },
+    "ponte-conseria-passo-cinque-croci": {
+      "highPoint": 2008,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2008
+      }
+    },
+    "pontedilegno-case-di-viso-scursai": {
+      "highPoint": 1878,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Pontedilegno-Tonale, Case di Viso - Scursai (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/803136742",
+          "accessedAt": "2026-12-02"
+        }
       }
     },
     "prato-piazza": {
@@ -8344,6 +8758,20 @@
         "highPoint": 1352
       }
     },
+    "sassom-monte-corno-battisti": {
+      "highPoint": 1744,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1744
+      }
+    },
     "savoie-areches-beaufort-croix-du-berger-et-lac-des-fees": {
       "highPoint": 2214,
       "snow": {
@@ -8570,6 +8998,42 @@
         ],
         "likelihood": "possible",
         "highPoint": 1406
+      }
+    },
+    "seefeld-wanderung-zur-wildmoosalm": {
+      "highPoint": 1304,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1304
+      }
+    },
+    "seefeld-winterrundwanderung-hoelltal": {
+      "highPoint": 1361,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1361
+      }
+    },
+    "seefeld-winterrundwanderung-moeserer-see": {
+      "highPoint": 1342,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1342
       }
     },
     "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele": {
@@ -8828,6 +9292,25 @@
         }
       }
     },
+    "sierre-miege-bisse-neuf-venthone": {
+      "highPoint": 1032,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Sierre Tourisme, Outdooractive 67981605: a fine-season walk, possible from April after a mild winter",
+          "url": "https://www.outdooractive.com/it/r/67981605",
+          "accessedAt": "2026-12-02"
+        }
+      }
+    },
     "steinegg-pyramidenrundweg": {
       "highPoint": 983,
       "snow": {
@@ -9010,6 +9493,18 @@
         "highPoint": 617
       }
     },
+    "terragnolo-forra-del-lupo": {
+      "highPoint": 1488,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1488
+      }
+    },
     "thun-sigriswil-panoramabruecke-gumischlucht": {
       "highPoint": 798,
       "snow": {
@@ -9032,6 +9527,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 643
+      }
+    },
+    "trambileno-eremo-lago-san-colombano": {
+      "highPoint": 307,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 307
       }
     },
     "traversella-le-miniere": {
@@ -9767,6 +10274,20 @@
         "highPoint": 1167
       }
     },
+    "tret-lago-di-tret-anello": {
+      "highPoint": 1704,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1704
+      }
+    },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
       "highPoint": 1705,
       "recommended": {
@@ -9886,6 +10407,20 @@
         "highPoint": 1431
       }
     },
+    "val-campelle-rifugio-caldenave": {
+      "highPoint": 1783,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1783
+      }
+    },
     "val-genova-nardis-lares": {
       "highPoint": 1133,
       "snow": {
@@ -9996,6 +10531,18 @@
           "url": "https://www.outdooractive.com/it/r/804976410",
           "accessedAt": "2026-11-19"
         }
+      }
+    },
+    "valda-lago-di-valda": {
+      "highPoint": 1412,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1412
       }
     },
     "valdisole-bivacco-malga-baselga": {
@@ -10169,6 +10716,18 @@
           "url": "https://www.outdooractive.com/it/r/22488266",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "valfloriana-ischiazza": {
+      "highPoint": 851,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 851
       }
     },
     "valgardena-arte-e-storia": {
@@ -10755,6 +11314,18 @@
         "highPoint": 2372
       }
     },
+    "valle-sabbia-idro-anfo-lakeside-path": {
+      "highPoint": 430,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 430
+      }
+    },
     "valley-view": {
       "highPoint": 1426,
       "snow": {
@@ -10938,6 +11509,45 @@
         ],
         "likelihood": "likely",
         "highPoint": 1919
+      }
+    },
+    "valsugana-malghe-alta-val-calamento": {
+      "highPoint": 1850,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1850
+      }
+    },
+    "valsugana-riserva-fontanazzo-selva": {
+      "highPoint": 266,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 266
+      }
+    },
+    "valsugana-vezzena-anello-verle": {
+      "highPoint": 1491,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1491
       }
     },
     "valsusa-bruzolo-anello-chiotetti": {
@@ -11256,6 +11866,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 2052
+      }
+    },
+    "viamala-lueschersee-glaspass": {
+      "highPoint": 1938,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1938
       }
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {
