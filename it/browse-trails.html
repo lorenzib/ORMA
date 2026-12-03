@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261202-95">
+<link rel="stylesheet" href="/styles.css?v=20261203-2">
 <style>
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
@@ -250,6 +250,85 @@
     #browseTools #browseFiltersBtn{width:auto;padding-inline:12px;}
     #browseTools #browseFiltersBtn .li-caret{display:none;}
   }
+
+  /* ============================================================
+     Trails page, 3 Dec redesign: one title row, one row of chip
+     filters that stays in view, the map held on the left while the
+     list scrolls beside it. Later rules win over the ones above.
+     ============================================================ */
+  .browse-design-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px;padding-top:18px;padding-bottom:0;margin-bottom:0;}
+  #trailCountHeading{margin:0;}
+  .browse-design-head .browse-dogline{display:inline-flex;align-items:center;gap:8px;max-width:none;margin:0 0 0 auto;font-size:14px;line-height:1.3;color:var(--ink-soft);white-space:normal;}
+  .browse-dogline .orma-icon{width:26px;height:26px;}
+  .browse-dogline a{color:var(--accent);font-weight:600;text-decoration:none;}
+  .browse-dogline a:hover{text-decoration:underline;}
+  .browse-dogline__guest[hidden]{display:none;}
+  .browse-design-wrap{padding-top:0;}
+  .browse-primary-controls{position:sticky;top:var(--topnav-sticky-offset,81px);z-index:40;margin:0 calc(-1 * clamp(24px,3vw,44px));padding:12px clamp(24px,3vw,44px);border:0;border-bottom:1px solid var(--paper-line);border-radius:0;background:var(--bg);box-shadow:none;}
+  #browseTools{flex-wrap:wrap;gap:6px;margin:0;}
+  #browseTools>.browse-search-group{flex:0 1 190px;min-width:160px;height:40px;border-radius:10px;padding:0 3px;}
+  .browse-area-wrap{position:relative;flex:none;}
+  #browseAreaLabel{max-width:170px;overflow:hidden;text-overflow:ellipsis;}
+  .browse-area-panel{position:absolute;top:46px;left:0;z-index:60;width:280px;padding:10px;border:1px solid var(--paper-line);border-radius:12px;background:#fff;box-shadow:0 14px 34px -12px rgba(46,64,52,.35);}
+  .browse-area-panel[hidden]{display:none;}
+  .browse-area-panel .browse-area-controls{display:flex;flex-direction:column;align-items:stretch;gap:8px;}
+  .browse-area-panel .browse-geo-group,.browse-area-panel .browse-geo-group--valley{flex:none;width:100%;}
+  .browse-area-panel .browse-geo-group .area-select-trigger{width:100%;justify-content:space-between;border-radius:10px;}
+  .browse-chiprow{display:contents;}
+  .browse-chip,.browse-quick-filter,.browse-saved-only,#browseFiltersBtn,.browse-geo-group .area-select-trigger{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;min-height:40px;box-sizing:border-box;padding:0 12px;border:1.5px solid var(--paper-line);border-radius:999px;background:#fff;color:var(--ink);font:500 14px/1 'Inter',sans-serif;cursor:pointer;white-space:nowrap;}
+  .browse-chip:hover,.browse-quick-filter:hover,.browse-saved-only:hover,#browseFiltersBtn:hover,.browse-geo-group .area-select-trigger:hover{border-color:#B9BBA9;}
+  .browse-chip .orma-icon{width:16px;height:16px;}
+  .browse-chip__caret{flex:none;opacity:.7;}
+  .browse-chip[aria-pressed="true"],.browse-quick-filter[aria-pressed="true"],.browse-saved-only[aria-pressed="true"],#browseFiltersBtn.on{background:var(--btn-primary,#2E4034);border-color:var(--btn-primary,#2E4034);color:#fff;font-weight:600;}
+  .browse-saved-only[aria-pressed="true"] .browse-saved-count{background:rgba(255,255,255,.2);color:#fff;}
+  #browseTools .browse-geo-group .area-select-trigger .area-select-trigger__kicker{color:inherit;font:500 14px/1 'Inter',sans-serif;letter-spacing:0;text-transform:none;}
+  .browse-geo-group .area-select-trigger{font-size:14px;}
+  #browseFiltersBtn .li-caret{display:none;}
+  .browse-chipmenu{position:relative;}
+  .browse-chipmenu__list{position:absolute;top:46px;left:0;z-index:60;min-width:200px;padding:6px;border:1px solid var(--paper-line);border-radius:12px;background:#fff;box-shadow:0 14px 34px -12px rgba(46,64,52,.35);}
+  .browse-chipmenu__list[hidden]{display:none;}
+  .browse-chipmenu__list button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:40px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--ink);font:500 14px 'Inter',sans-serif;text-align:left;cursor:pointer;}
+  .browse-chipmenu__list button:hover{background:var(--bg);}
+  .browse-chipmenu__list button[aria-pressed="true"]{font-weight:700;}
+  .browse-chipmenu__list button[aria-pressed="true"]::after{content:"";width:14px;height:8px;border-left:2px solid var(--safety-safe);border-bottom:2px solid var(--safety-safe);transform:rotate(-45deg) translateY(-2px);}
+  #browseFiltersMenu{left:0;right:auto;}
+  #browseFiltersMenu .browse-quick-filters{flex-wrap:wrap;}
+  .browse-location-breadcrumb:empty{display:none;}
+  .browse-active-chips{margin-top:8px;}
+  /* The card on this page: save is a square button with the line icon;
+     the foot holds the season tags and the Compare tick box. */
+  .browse-card-save{width:36px;height:36px;border-radius:10px;background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(20,30,22,.2);}
+  .browse-card-save .orma-icon{width:18px;height:18px;}
+  .browse-card-save[aria-pressed="true"]{background:var(--btn-primary,#2E4034);color:#fff;}
+  .tcard__foot.browse-card-actions{flex-direction:row;align-items:center;justify-content:space-between;gap:10px;}
+  .tcard__foot .tcard__chips{min-width:0;}
+  .browse-card-compare,.browse-card-compare[aria-pressed="true"]{flex:none;color:var(--ink);font:600 12px 'Inter',sans-serif;}
+  .browse-card-compare[aria-pressed="true"]::before{border-color:var(--btn-primary,#2E4034);background-color:var(--btn-primary,#2E4034);}
+  .browse-results-meta{font-size:14px;}
+  .browse-results-meta #browseResultCount{color:var(--ink);font:700 17px/1.2 'Bricolage Grotesque',sans-serif;}
+  .browse-offseason{font-size:14px;}
+  @media(min-width:1041px){
+    .browse-search-submit{display:none;}
+    /* The Area chip already says the place. */
+    .browse-location-breadcrumb{display:none;}
+    /* Each chip in the row shows its own state; Clear filters is by the count. */
+    .browse-active-chips{display:none;}
+    .browse-explorer{grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:start;height:auto;min-height:0;margin:0 calc(-1 * clamp(24px,3vw,44px));border:0;border-radius:0;background:none;overflow:visible;box-shadow:none;}
+    .browse-map-pane{position:sticky;top:calc(var(--topnav-sticky-offset,81px) + var(--browse-bar-h,65px));height:calc(100vh - var(--topnav-sticky-offset,81px) - var(--browse-bar-h,65px));border-right:1px solid var(--paper-line);}
+    .browse-list-pane{overflow:visible;padding:18px clamp(24px,3vw,44px) 96px 24px;border-left:0;background:none;}
+    .browse-list-pane .browse-results-meta{position:static;margin:0 0 10px;padding:0;background:none;backdrop-filter:none;}
+    .simple-grid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;}
+  }
+  /* Phones and tablets: the chips take several rows, so the bar scrolls
+     away with the page instead of holding a third of the screen. */
+  @media(max-width:1040px){
+    .browse-primary-controls{position:static;}
+  }
+  @media(max-width:760px){
+    .browse-primary-controls{margin:0 -16px;padding:10px 16px;}
+    .browse-design-head .browse-dogline{margin-left:0;}
+    #browseTools>.browse-search-group{flex:1 1 100%;}
+  }
 </style>
 <link rel="stylesheet" href="/geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="/discovery-filters.css">
@@ -267,15 +346,11 @@
   </div>
 </div>
 
-<!-- Same guest bar as the homepage, for continuity; hidden once logged in. -->
-<div class="hp-guestbar hp-guestbar--compact" id="browseGuestBar">
-  <div class="hp-guestbar-copy"><b data-i18n="browse.guest.title">Modalità ospite</b> · <span data-i18n="browse.guest.sub">I punteggi usano un cane di taglia media finché non aggiungi il tuo.</span></div>
-  <a class="hp-guestbar-cta" href="/it/?wizard=1" data-i18n="hp.guest.addDog">Aggiungi il tuo cane</a>
-</div>
-
+<!-- Title row: the page name and, on the same line, whose dog the scores
+     are for. Guests get the way to add theirs; members never see that link. -->
 <header class="browse-design-head section-page-head">
   <h1 id="trailCountHeading" data-i18n="account.nav.browse">Sentieri</h1>
-  <p class="sub section-page-subtitle" data-i18n="browse.sub">Esplora tutti i sentieri o restringi la mappa alla zona in cui vuoi camminare.</p>
+  <p class="browse-dogline section-page-subtitle" id="browseDogLine" data-inline-dog-profile><span data-orma-icon="print:dog"></span><span id="browseDogLineText"></span><span id="browseGuestBar" class="browse-dogline__guest"> · <a id="browseAddDog" href="/it/?wizard=1" data-i18n="hp.guest.addDog">Aggiungi il tuo cane</a></span></p>
 </header>
 
 <main class="browse-design-wrap section-page-wrap">
@@ -290,8 +365,11 @@
       </label>
       <button type="button" id="browseSearchBtn" class="browse-search-submit" data-i18n="browse.search.go">Cerca</button>
     </div>
-    <!-- Country, Region and Valley sit in the row, as on Collections and the
-         signed-in home page; the rest of the narrowing is inside Filters. -->
+    <!-- One Area chip (owner, 3 Dec): it names the place chosen and opens
+         the Country, Region and Valley pickers. -->
+    <div class="browse-area-wrap" id="browseAreaWrap">
+      <button type="button" class="browse-chip" id="browseAreaBtn" aria-haspopup="true" aria-expanded="false" aria-controls="browseAreaPanel" aria-pressed="false"><span data-orma-icon="line:map-pin"></span><span id="browseAreaLabel" data-i18n="browse.area.all">Tutte le aree</span><svg class="browse-chip__caret" viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5l3 3 3-3"/></svg></button>
+      <div class="browse-area-panel" id="browseAreaPanel" hidden>
     <div class="browse-area-controls" id="browseAreaControls" role="group" aria-label="Scegli la zona del sentiero" data-i18n-aria-label="page.browseTrails.chooseTrailArea">
       <label class="browse-geo-group geo-filter-control" for="browseCountrySelect">
         <span class="browse-geo-label" data-i18n="browse.geo.country">Paese</span>
@@ -306,6 +384,16 @@
         <span class="area-select-shell"><select id="browseValleySelect" data-compact-label data-kicker-until-selected data-control-kicker="Valley" aria-label="Filtra i sentieri per valle" data-i18n-aria-label="browse.filters.filterValley"></select></span>
       </label>
     </div>
+      </div>
+    </div>
+    <!-- The short row (owner, 3 Dec): place, season, distance and trail
+         level stay in view; everything else is in Filters, and nothing is
+         listed in both. -->
+    <div class="browse-chiprow" id="browseChipRow">
+      <button type="button" class="browse-chip" id="browseSeasonChip" aria-pressed="true"><span data-orma-icon="line:season"></span><span data-i18n="browse.chip.goodNow">Adatti ora</span></button>
+      <div class="browse-chipmenu" data-chip-menu="distance"></div>
+      <div class="browse-chipmenu" data-chip-menu="level"></div>
+    </div>
     <div class="li-menuwrap" id="browseFiltersWrap">
         <button type="button" id="browseFiltersBtn" class="li-filt discovery-filter-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="browseFiltersMenu">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4"/></svg>
@@ -317,23 +405,20 @@
             <button type="button" id="browseFiltersReset" data-i18n="browse.filters.resetAll">Azzera tutto</button>
           </div>
           <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.quick">Filtri rapidi</div>
+            <div class="li-fsec" data-i18n="browse.filters.forDog">Per il tuo cane</div>
             <div class="browse-quick-filters" aria-label="Filtri rapidi per il cane" data-i18n-aria-label="browse.quick.aria">
-              <button type="button" class="browse-quick-filter" id="browseQuickShade" aria-pressed="false"><span data-dp-icon="shade" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.shade">Molta ombra</span></button>
-              <button type="button" class="browse-quick-filter" id="browseWater" aria-pressed="false" data-audit-label="Water point listed"><span data-dp-icon="water" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.water">Acqua</span></button>
-              <button type="button" class="browse-quick-filter" id="browseChairlifts" aria-pressed="false" data-audit-label="Chairlift-assisted routes" title="I percorsi che usano una seggiovia aperta sono nascosti per impostazione predefinita: possono essere fatali per un cane non abituato" data-i18n-title="browse.chairlifts.title"><span data-dp-icon="lifts" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.chairlifts.label">Includi percorsi con seggiovia</span></button>
-              <button type="button" class="browse-quick-filter" id="browseMultiDay" aria-pressed="false" data-audit-label="Multi-day routes" title="Mostra gli itinerari lunghi di più giorni (oltre 25 km)" data-i18n-title="browse.quick.multiDayTitle"><span data-dp-icon="hut" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.multiDay">Più giorni</span></button>
+              <button type="button" class="browse-quick-filter" id="browseQuickShade" aria-pressed="false"><span data-i18n="browse.quick.shade">Molta ombra</span></button>
+              <button type="button" class="browse-quick-filter" id="browseWater" aria-pressed="false" data-audit-label="Water point listed"><span data-i18n="browse.quick.water">Acqua</span></button>
             </div>
-          </div>
-          <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.distance">Distanza</div>
-            <div class="li-seg" id="brDistSeg"></div>
             <div class="li-fsec" data-i18n="browse.filters.minMatch">Abbinamento minimo</div>
             <div class="li-seg" id="brMatchSeg"></div>
           </div>
           <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.terrain">Livello del percorso</div>
-            <div class="li-seg" id="brTerrainSeg"></div>
+            <div class="li-fsec" data-i18n="browse.filters.include">Mostra anche</div>
+            <div class="browse-quick-filters">
+              <button type="button" class="browse-quick-filter" id="browseChairlifts" aria-pressed="false" data-audit-label="Chairlift-assisted routes" title="I percorsi che usano una seggiovia aperta sono nascosti per impostazione predefinita: possono essere fatali per un cane non abituato" data-i18n-title="browse.chairlifts.title"><span data-dp-icon="lifts" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.chairlifts.label">Includi percorsi con seggiovia</span></button>
+              <button type="button" class="browse-quick-filter" id="browseMultiDay" aria-pressed="false" data-audit-label="Multi-day routes" title="Mostra gli itinerari lunghi di più giorni (oltre 25 km)" data-i18n-title="browse.quick.multiDayTitle"><span data-dp-icon="hut" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.multiDay">Più giorni</span></button>
+            </div>
           </div>
           <button type="button" class="li-apply" id="browseFiltersApply" data-i18n="browse.filters.show">Mostra sentieri</button>
         </div>
@@ -422,8 +507,6 @@
       <button id="browseMapExpandBtn" type="button" class="map-expand-btn li-map-expand" aria-label="Ingrandisci la mappa" aria-expanded="false" data-i18n-aria-label="page.index.expandMap"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg> <span data-i18n="page.index.expandMap">Ingrandisci la mappa</span></button>
     </div>
     <div class="browse-list-pane">
-      <!-- What Compare does, feeds the tray at the bottom + compare.html -->
-      <aside class="browse-compare-note" data-i18n="page.browseTrails.decidingBetweenTrailsPickCompare"><b>Indeciso tra più sentieri?</b> Scegli <em>Confronta</em> su due o tre e mettiamo a confronto distanza, terreno, ombra, acqua e adattabilità al cane.</aside>
       <div class="browse-results-meta">
         <span id="browseResultCount" aria-live="polite"></span>
         <span class="browse-result-accessible" data-i18n="browse.trustNote">Le informazioni sui sentieri vengono dai dati della mappa e dalle fonti di ORMA.</span>
@@ -1286,8 +1369,9 @@
   </div>
 </footer>
 
+<script src="/orma-icons.js?v=20261203-1"></script>
 <script src="/mobile-nav.js?v=20261202-70"></script>
-<script src="/i18n.js?v=20261202-100"></script>
+<script src="/i18n.js?v=20261203-2"></script>
 <script src="/trust/evidence-v1.js?v=20261006-2"></script>
 <script src="/trail-trust.js?v=20261118-1"></script>
 <script src="/scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -1474,6 +1558,24 @@
     // A trail level is a word with a definition (trail-level.js). The Watch
     // line opens How our scoring works at that level, already explained (see
     // its #level-* handler). A walk with no level stays plain text.
+    // The mark inside the verdict chip, by its tone.
+    const VERDICT_MARK = {
+      great:'<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5l3 3 6-6.5"/></svg>',
+      good:'<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2l5.5 10h-11z"/><path d="M7 6v2.5M7 10.4v.1"/></svg>',
+      check:'<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/><path d="M4.5 7h5"/></svg>',
+    };
+    // Which ORMA icon leads a Watch line: what the sentence is about where it
+    // says so, else what set the trail's level (trail-level.js).
+    function watchIcon(trail, text){
+      const words = String(text || '');
+      if(/\b(road|roads|lane|lanes|traffic|lead|strada|strade|traffico|guinzaglio)\b/i.test(words)) return 'lead';
+      if(/\b(cliff|edge|ledge|drop|drops|precipice|strapiombo|ciglio|esposto|esposta)\b/i.test(words)) return 'drops';
+      if(/\b(steep|descent|climb|ripido|ripida|discesa|salita)\b/i.test(words)) return 'steepness';
+      const assessed = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(trail);
+      if(assessed && assessed.drops !== null) return 'drops';
+      if(assessed && assessed.rough !== null) return 'rough-ground';
+      return 'steepness';
+    }
     function ratingLink(trail, badge){
       const assessed = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(trail);
       if(!assessed) return badge;
@@ -1961,7 +2063,72 @@
     }
 
     // Phone-width: rating / distance / water condense behind one Filters chip.
+    const seasonChip = document.getElementById('browseSeasonChip');
+    let openChipMenu = '';
+    // Distance and Trail level: a chip that opens a short list. The
+    // chip carries the choice once one is made, and turns dark like the rest.
+    function renderChipMenus(){
+      const selected = select => { const o = select.options[select.selectedIndex]; return o ? o.textContent : ''; };
+      const defs = {
+        distance: { label:bt('browse.filters.distance', 'Distance'), cur:distance.value, any:'all', pick:v => { distance.value = v; },
+          opts:[['all', bt('browse.chip.anyDistance', 'Any distance')], ['u5', bt('hp.filters.under5', 'Under 5 km')], ['5to10', bt('hp.filters.5to10', '5–10 km')], ['10p', bt('hp.filters.10plus', '10 km+')]],
+          other:() => selected(distance) },
+        level: { label:bt('browse.filters.terrain', 'Trail level'), cur:terrain.value, any:'', pick:v => { terrain.value = v; },
+          opts:[['', bt('browse.filters.anySteepness', 'Any level')], ['soft', bt('hp.filters.gentle', 'Easy only')], ['mixed', bt('hp.filters.mixed', 'Up to moderate')], ['rocky', bt('hp.filters.rocky', 'Demanding is okay')]],
+          other:() => selected(terrain) },
+      };
+      document.querySelectorAll('[data-chip-menu]').forEach(host => {
+        const key = host.dataset.chipMenu;
+        const def = defs[key];
+        if(!def) return;
+        const on = String(def.cur) !== String(def.any);
+        const chosen = def.opts.find(([v]) => String(v) === String(def.cur));
+        const open = openChipMenu === key;
+        host.innerHTML = `<button type="button" class="browse-chip" aria-haspopup="true" aria-expanded="${open}" aria-pressed="${on}"><span>${esc(on ? (chosen ? chosen[1] : def.other()) : def.label)}</span><svg class="browse-chip__caret" viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5l3 3 3-3"/></svg></button>` +
+          `<div class="browse-chipmenu__list" role="group" aria-label="${esc(def.label)}"${open ? '' : ' hidden'}>` +
+          def.opts.map(([v, label]) => `<button type="button" data-chip-value="${esc(v)}" aria-pressed="${String(v) === String(def.cur)}">${esc(label)}</button>`).join('') + '</div>';
+        host.querySelector('.browse-chip').addEventListener('click', event => {
+          event.stopPropagation();
+          openChipMenu = open ? '' : key;
+          setAreaOpen(false);
+          if(filtersMenu) filtersMenu.hidden = true;
+          renderChipMenus();
+        });
+        host.querySelectorAll('[data-chip-value]').forEach(button => button.addEventListener('click', event => {
+          event.stopPropagation();
+          def.pick(button.dataset.chipValue);
+          openChipMenu = '';
+          page = 1;
+          renderPage('push');
+          buildFilterPanel();
+        }));
+      });
+    }
+    document.addEventListener('click', () => { if(openChipMenu){ openChipMenu = ''; renderChipMenus(); } });
+    document.addEventListener('keydown', event => { if(event.key === 'Escape' && openChipMenu){ openChipMenu = ''; renderChipMenus(); } });
+    if(seasonChip) seasonChip.addEventListener('click', () => {
+      seasonAll = !seasonAll;
+      page = 1;
+      renderPage('push');
+    });
+    // The bar stays in view while the list scrolls, and the map sits right
+    // under it: the map needs the bar's real height, which changes when the
+    // row wraps or the active-filter chips appear.
+    const controlsBar = document.querySelector('.browse-primary-controls');
+    function syncBarHeight(){
+      if(controlsBar) document.documentElement.style.setProperty('--browse-bar-h', controlsBar.offsetHeight + 'px');
+    }
+    if(controlsBar && typeof ResizeObserver === 'function') new ResizeObserver(syncBarHeight).observe(controlsBar);
+    window.addEventListener('resize', syncBarHeight);
+
     function syncFiltersChip(){
+      if(seasonChip) seasonChip.setAttribute('aria-pressed', String(!seasonAll));
+      renderChipMenus();
+      const dogLine = document.getElementById('browseDogLineText');
+      if(dogLine) dogLine.textContent = bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() });
+      // Back to this view, filters and all, once the dog is added.
+      const addDog = document.getElementById('browseAddDog');
+      if(addDog) addDog.href = '/?wizard=1&next=' + encodeURIComponent(browseStateTarget());
       if(waterBtn) waterBtn.setAttribute('aria-pressed', String(waterOnly));
       if(shadeBtn) shadeBtn.setAttribute('aria-pressed', String(heat.value === 'shade-60'));
       if(multiDayBtn) multiDayBtn.setAttribute('aria-pressed', String(durationValue === 'multi'));
@@ -1975,7 +2142,7 @@
       // Shade, water, chairlift and multi-day live inside Filters now, so
       // they count; the place, the search and a collection do not.
       const n = filterApi.active(currentFilterState())
-        .filter(item => !['search','country','region','valley','collection','theme'].includes(item.key)).length;
+        .filter(item => !['search','country','region','valley','collection','theme','distance','terrain'].includes(item.key)).length;
       if(filtersCount) filtersCount.textContent = n > 0 ? ' (' + n + ')' : '';
       filtersBtn.classList.toggle('on', n > 0);
     }
@@ -2036,6 +2203,7 @@
         const open = areaPanel.hidden;
         if(open && filtersMenu){ filtersMenu.hidden = true; if(filtersBtn) filtersBtn.setAttribute('aria-expanded', 'false'); }
         setAreaOpen(open);
+        if(openChipMenu){ openChipMenu = ''; renderChipMenus(); }
       });
       document.addEventListener('click', (e) => { if(areaWrap && !areaWrap.contains(e.target)) setAreaOpen(false); });
       document.addEventListener('keydown', (e) => { if(e.key === 'Escape') setAreaOpen(false); });
@@ -2103,8 +2271,12 @@
         return option && select.value && select.value !== 'all' ? option.textContent.replace(/\s*\(\d+\)\s*$/, '').trim() : '';
       };
       const place = picked('browseRegionSelect') || picked('browseCountrySelect');
-      label.textContent = [place, picked('browseValleySelect')].filter(Boolean).join(' › ')
-        || bt('browse.area.all', 'All areas');
+      const chosen = [place, picked('browseValleySelect')].filter(Boolean).join(' › ');
+      // The chip shows the narrowest place picked, so the row stays on one
+      // line; the full path is its tooltip.
+      label.textContent = picked('browseValleySelect') || place || bt('browse.area.all', 'All areas');
+      if(areaBtn) areaBtn.title = chosen;
+      if(areaBtn) areaBtn.setAttribute('aria-pressed', String(!!chosen));
     }
 
     // Every filter that is on, as a chip that takes it off. The place is left
@@ -2210,8 +2382,9 @@
         const oneWayWalk = !!(routeReturn && routeReturn.isOneWay(t));
         const shown = oneWayWalk ? routeReturn.forView(t) : t;
         const back = shown !== t;
-        const meta = [shown.distance ? (back ? bt('card.thereAndBack', '{km} km there and back', { km: shown.distance }) : oneWayWalk ? bt('card.oneWay', '{km} km one way', { km: num(shown.distance) }) : `${num(shown.distance)} km`) : null, shown.elevation != null ? bt('card.climb', '{m} m climb', { m: shown.elevation }) : null, shown.hours ? `${back ? '≈ ' : ''}${(routeReturn && routeReturn.formatDuration(shown.hours)) || `${num(shown.hours)} h`}` : null, t.area]
-          .filter(Boolean).join(' · ');
+        const distanceText = shown.distance ? esc(back ? bt('card.thereAndBack', '{km} km there and back', { km: shown.distance }) : oneWayWalk ? bt('card.oneWay', '{km} km one way', { km: num(shown.distance) }) : `${num(shown.distance)} km`) : '';
+        const timeText = shown.hours ? esc(`${back ? '≈ ' : ''}${(routeReturn && routeReturn.formatDuration(shown.hours)) || `${num(shown.hours)} h`}`) : '';
+        const orma = window.ORMAIcons;
         const verdict = matchVerdict(t);
         const tier = verdict.label;
         const tierClass = verdict.tone;
@@ -2230,35 +2403,47 @@
         const tick = verified
           ? `<svg class="tcard__tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="${esc(provenanceLabel)}"><title>${esc(provenanceLabel)}</title><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg>`
           : '';
-        const who = scoredSubjectLabel();
-        // One verdict, with its score: the trail's own risk is no longer a
-        // second coloured rating beside it, but the "Watch" reason below.
+        // One verdict, with its score and its mark: a tick, a warning or a
+        // stop, so the colour is never the only signal.
         const pct = Number.isFinite(verdict.score) ? ` · ${Math.round(verdict.score)}%` : '';
         const pill = tier
-          ? `<span class="tcard__verdict tcard__verdict--${tierClass}">${esc(tier)}${pct} <small>${esc(who.charAt(0).toLowerCase() + who.slice(1))}</small></span>`
+          ? `<span class="tcard__verdict tcard__verdict--${tierClass}">${VERDICT_MARK[tierClass] || ''}${esc(tier)}${pct}</span>`
           : '';
         const watch = window.OrmaMatchVerdict && typeof window.OrmaMatchVerdict.cardWatch === 'function'
           ? window.OrmaMatchVerdict.cardWatch(t, verdict.recommendation, { translate: window.t, dogName: activeDogProfile() && activeDogProfile().name || '' })
           : '';
-        const watchLine = watch
-          ? `<p class="tcard__reason tcard__watch">${ratingLink(t, `<b>${esc(bt('card.watch.label', 'Watch'))}:</b>`)} ${esc(watch)}</p>`
+        // One reason line, led by the ORMA icon for what it is about.
+        const steepLine = verdict.steepness && verdict.category !== 'strong-option';
+        const reasonText = watch || reason;
+        const reasonKind = watch ? watchIcon(t, watch) : steepLine ? 'steepness' : reasonIsWater ? 'water' : 'shade';
+        const reasonMark = watch || steepLine ? 'care' : 'good';
+        const reasonLine = reasonText
+          ? `<div class="tcard__reason tcard__why${watch ? ' tcard__watch' : ''}">${orma ? orma.print(reasonKind, { mark: reasonMark }) : ''}<p>${watch ? ratingLink(t, `<span class="tcard__sr">${esc(bt('card.watch.label', 'Watch'))}:</span>`) + ' ' : ''}${esc(reasonText)}</p></div>`
           : '';
+        const line = name => orma ? orma.line(name) : '';
+        const facts = [
+          distanceText ? `<span>${line('distance')}${distanceText}</span>` : '',
+          shown.elevation != null ? `<span aria-label="${esc(bt('card.climb', '{m} m climb', { m: shown.elevation }))}">${line('climb')}${esc(shown.elevation)} m</span>` : '',
+          timeText ? `<span>${line('time')}${timeText}</span>` : '',
+        ].join('');
+        const saved = !!currentFavorites[t.id];
         return `
-        <article class="tcard${String(t.id) === selectedTrailId ? ' is-map-selected' : ''}" data-trail-id="${esc(t.id)}">
-          <a class="tcard__photo" href="${openHref}" tabindex="-1">${thumb}${pill}</a>
-          <button type="button" class="browse-card-save" data-save-id="${esc(t.id)}" aria-pressed="${currentFavorites[t.id] ? 'true' : 'false'}"
-            aria-label="${esc(currentFavorites[t.id] ? savePhrase('Remove {name} from saved trails', { name:trailDisplayName(t) }) : savePhrase('Save {name}', { name:trailDisplayName(t) }))}">${currentFavorites[t.id] ? '♥' : '♡'}</button>
+        <article class="tcard tcard--tall${String(t.id) === selectedTrailId ? ' is-map-selected' : ''}" data-trail-id="${esc(t.id)}">
+          <a class="tcard__photo" href="${openHref}" tabindex="-1">${thumb}</a>
+          <button type="button" class="browse-card-save" data-save-id="${esc(t.id)}" aria-pressed="${saved ? 'true' : 'false'}"
+            aria-label="${esc(saved ? savePhrase('Remove {name} from saved trails', { name:trailDisplayName(t) }) : savePhrase('Save {name}', { name:trailDisplayName(t) }))}">${line('save') || (saved ? '♥' : '♡')}</button>
           <div class="tcard__body">
+            ${pill}
             <a class="tcard__name" href="${openHref}">${trailDisplayName(t)}${tick}</a>
-            <div class="tcard__meta">${meta}</div>
+            ${t.area ? `<div class="tcard__place">${esc(t.area)}</div>` : ''}
+            <div class="tcard__facts">${facts}</div>
+            ${reasonLine}
+          </div>
+          <div class="tcard__foot browse-card-actions">
             <div class="tcard__chips">
               ${verified ? '' : provenance}
               ${seasonTags(t)}
             </div>
-            ${watchLine || (reason ? `<p class="tcard__reason">${esc(reason)}</p>` : '')}
-          </div>
-          <div class="tcard__foot browse-card-actions">
-            <a class="browse-card-open" href="${openHref}">${esc(bt('browse.card.view', 'View trail'))} <span aria-hidden="true">→</span></a>
             <button type="button" class="browse-card-compare" data-compare-id="${esc(t.id)}"
               aria-pressed="${isCompared ? 'true' : 'false'}" ${compareDisabled ? 'disabled' : ''}>
               ${esc(bt('browse.compare.add', 'Compare'))}

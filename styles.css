@@ -2494,6 +2494,28 @@ body.map-fs-open{overflow:hidden;}
 .tcard__chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;}
 .tcard__reason{display:block;margin:0;font-size:12.5px;line-height:1.4;color:var(--ink-soft);}
 .tcard__foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex:none;padding:10px 14px;border-top:1px solid var(--paper-line);}
+/* The tall card (3 Dec redesign), first on the Trails page: the verdict is a
+   chip at the top of the text, then name, place, three figures with line
+   icons, and one reason line led by its ORMA icon. Outlined and flat. */
+.tcard--tall{border-radius:16px;}
+.tcard--tall:hover{box-shadow:none;transform:none;border-color:var(--ink);}
+.tcard--tall .tcard__photo{aspect-ratio:16/10;}
+.tcard--tall .tcard__body{gap:8px;padding:14px 16px 12px;}
+.tcard--tall .tcard__verdict{position:static;align-self:flex-start;max-width:100%;align-items:center;gap:6px;min-height:26px;padding:3px 10px 3px 8px;box-shadow:none;background:var(--safety-safe-soft);color:var(--safety-safe);font:700 13px/1.2 'Inter',sans-serif;}
+.tcard--tall .tcard__verdict::before{content:none;}
+.tcard--tall .tcard__verdict svg{width:14px;height:14px;flex:none;}
+.tcard--tall .tcard__verdict--good{background:var(--safety-caution-soft);color:var(--safety-caution);}
+.tcard--tall .tcard__verdict--check{background:var(--safety-stop-soft);color:var(--safety-stop);}
+.tcard--tall .tcard__name{line-height:1.25;}
+.tcard__place{margin-top:-4px;font-size:14px;line-height:1.3;color:var(--ink-soft);}
+.tcard__facts{display:flex;flex-wrap:wrap;gap:4px 14px;font:500 14px/1.2 'Inter',sans-serif;color:var(--ink);}
+.tcard__facts > span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;}
+.tcard__facts .orma-icon{width:16px;height:16px;color:var(--ink-soft);}
+.tcard__why{display:flex;align-items:flex-start;gap:10px;margin-top:2px;font-size:14px;line-height:1.4;}
+.tcard__why .orma-icon{width:30px;height:30px;margin-top:-2px;}
+.tcard__why p{margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.tcard__sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+.tcard--tall .tcard__foot{padding:10px 16px;}
 .tcard--small .tcard__name{font-size:15px;}
 .tcard--small .tcard__body{padding:10px 12px 12px;gap:4px;}
 .tcard--small .tcard__verdict{font-size:12px;padding:5px 10px 5px 8px;}
