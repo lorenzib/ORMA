@@ -136,6 +136,7 @@
     ['Pieve di Ledro', 45.8880, 10.7310, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Stenico', 46.0510, 10.8560, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Cadine (Trento)', 46.0880, 11.0700, 'Trento – Monte Bondone', 'dolomites', 'trentino'],
+    ['Passo Cimirlo (Trento)', 46.0676, 11.1846, 'Trento – Monte Bondone', 'dolomites', 'trentino'],
     ['Tenno', 45.9190, 10.8320, 'Garda Trentino', 'dolomites', 'trentino'],
     ['Calavino (Madruzzo)', 46.0450, 10.9800, 'Valle dei Laghi', 'dolomites', 'trentino'],
     ['Rovereto', 45.8900, 11.0400, 'Vallagarina', 'dolomites', 'trentino'],

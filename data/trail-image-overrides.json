@@ -1414,6 +1414,23 @@
       }
     },
     {
+      "id": "cimirlo-chegul",
+      "approvedReviewId": "commons-cimirlo-chegul-on-route",
+      "approvedAt": "2026-12-03T13:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-804285667.jpg",
+        "heroImage": "images/trails/trentino-804285667.jpg",
+        "imageAlt": "Houses and chalets on a wooded slope below a rocky, pine-topped ridge in low winter sun, with a road bend and a wooden sign for the Passo Cimirlo in front",
+        "imageCredit": "The Passo Cimirlo, with its name sign, at the start of the walk",
+        "imageCreditText": "The Passo Cimirlo, with its name sign, at the start of the walk by Matteo Ianeselli",
+        "imageCreator": "Matteo Ianeselli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Trento-Passo_Cimirlo-view.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "colle-passeggiata-intorno-al-colle",
       "approvedReviewId": "commons-colle-passeggiata-intorno-al-colle-on-route",
       "approvedAt": "2026-11-11T21:00:00.000Z",

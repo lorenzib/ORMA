@@ -1319,6 +1319,18 @@
         }
       }
     },
+    "cimirlo-chegul": {
+      "highPoint": 1346,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1346
+      }
+    },
     "cinque-torri-assisted": {
       "highPoint": 2248,
       "snow": {

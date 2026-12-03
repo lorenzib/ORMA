@@ -88,6 +88,7 @@
     'cembra-rifugio-potzmauer': "Al Rifugio Potzmauer",
     'cembra-san-leonardo-lisignago': "San Leonardo e le campagne di Lisignago",
     'cembra-vecchi-mestieri-grumes': "Il Sentiero dei vecchi mestieri – da Grumes",
+    'cimirlo-chegul': "Chegul loop from the Passo Cimirlo",
     'colle-passeggiata-intorno-al-colle': "Walk round the Colle di Santa Lucia",
     'como-intelvi-rifugio-prabello': "Rifugio Prabello on the Swiss border",
     'como-nesso-budanchen-waterfall': "Nesso to the Budanchen waterfall",

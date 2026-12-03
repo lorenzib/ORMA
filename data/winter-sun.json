@@ -421,6 +421,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "cimirlo-chegul": {
+      "hours": 4.1,
+      "noSunShare": 0.15,
+      "points": 20
+    },
     "cinque-torri-assisted": {
       "hours": 3.8,
       "noSunShare": 0.1,

@@ -87,6 +87,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "cembra-rifugio-potzmauer": "Al Rifugio Potzmauer",
   "cembra-san-leonardo-lisignago": "San Leonardo e le campagne di Lisignago",
   "cembra-vecchi-mestieri-grumes": "Il Sentiero dei vecchi mestieri – da Grumes",
+  "cimirlo-chegul": "Anello del Chegul dal Passo Cimirlo",
   "cinque-torri-assisted": "Giro dei tre rifugi alle Cinque Torri, con la seggiovia",
   "colle-passeggiata-intorno-al-colle": "Passeggiata intorno al Colle di Santa Lucia",
   "como-intelvi-rifugio-prabello": "Al Rifugio Prabello, lungo la frontiera",

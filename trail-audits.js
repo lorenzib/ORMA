@@ -86486,6 +86486,76 @@
       ],
       startPoint: { lat: 46.292776, lng: 7.558449, label: "Sierre, Parc de Finges bus stop, the published start" },
       desc: "From the edge of Sierre into the pine forest of the Bois de Finges, over its low wooded hills and back: about 3.6 km, 1 h 30."
+    },
+    'cimirlo-chegul': {
+      // Hand audit: 3 December 2026, verified on arrival (Trentino batch 11, board walks on Outdooractive).
+      // APT Trento on Outdooractive: “Dal Cimirlo al Chegul”, drawn on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // A lollipop, as the board draws it: SAT 455 from the Passo Cimirlo both ways, with the loop over the Chegul between (the page’s directions: out on 455, back “con il sentiero 455”). Declared: the 455 stem walked twice and a 79 m step at the Passo Cimirlo to the start of the path. Commune: Trento for the whole line (Regolamento di polizia urbana, Art. 42 c.1 b: dogs on a lead along streets and places open to the public, at most 1.5 m in urban areas and places open to the public): lead line. No park, reserve or Natura 2000 site on the line. Roads: none (the Strada per Maranza and Via Eremo crossed at the pass, about 50 m; lanes 1%). Grade Media, E (“su sentieri e tracce”); the board calls SAT 411 steep and the Gratarola stretch demanding; OSM marks 2.3 km of it mountain_hiking (T2): caution line. The Chegul is a line of First World War-era positions and trenches: hazard line. The board says there are no fountains or refreshment points on the way: water line. High point 1,339 m.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo Cimirlo – Gratarola – Chegul – Fontana dei Gai – Busa Granda (Trento, Marzola)",
+      distance: 10,
+      elevation: 607,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A lollipop, as APT Trento draws it: SAT 455 out of the Passo Cimirlo and back into it, with the loop over the Chegul between (10 km, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Passo Cimirlo (730 m), above Povo on the road from Trento to the Marzola. There is a drinking fountain at the pass.",
+        "sequence": "From the Passo Cimirlo take SAT path 455. Then go on up the steep SAT path 411, where the fortified line of the third sector ran. After the demanding stretch of the Gratarola you reach the Chegul (not the cross), with the trenches and positions that look over the Valsugana. At the Spiaz dele Sedole take SAT path 413, which drops to the Fontana dei Gai and then on down to the Busa Granda. From there SAT path 455 leads back to the Passo Cimirlo.",
+        "switches": "SAT 455 from the Passo Cimirlo; the steep SAT 411 up the line of the forts; the Gratarola; the Chegul and its positions; SAT 413 at the Spiaz dele Sedole, down past the Fontana dei Gai to the Busa Granda; SAT 455 back to the Passo Cimirlo.",
+        "sources": [
+          {
+            "label": "APT Trento, Dal Cimirlo al Chegul (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/804285667",
+            "authority": "Azienda per il Turismo Trento, Monte Bondone, Valle dei Laghi",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Passo Cimirlo, with its name sign, at the start of the walk (Matteo Ianeselli on Wikimedia Commons, CC BY-SA 3.0), 9 December 2009, 4 m from the line.",
+        route: "Official loop of 10 km from The Passo Cimirlo above Povo, Trento, as APT Trento on Outdooractive publishes it; the stored line is drawn on 37 OSM ways along the published line, 10.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Passo Cimirlo, SAT 455 and SAT 411 up past the Gratarola to the Chegul, then SAT 413 down past the Fontana dei Gai to the Busa Granda and SAT 455 back to the Passo Cimirlo.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.8, km 8.4 (OSM nodes 3657453254, 2111257431, 1725588315).",
+        elevation: "Official: 10 km loop, 607 m up and down, 4:00 h, Media, between 732 m and 1,339 m (APT Trento on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Trento, “Dal Cimirlo al Chegul” (Outdooractive tour 804285667, with figures, directions and line)",
+          "Comune di Trento, Regolamento di polizia urbana, Art. 42 “Cani”, c. 1 b: dogs are led on a lead along streets and other places that are public or open to the public; in urban areas and places open to the public the lead is at most 1.5 m",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-03'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["APT Trento grades the walk Media and calls SAT 411 steep, with a demanding stretch at the Gratarola; OSM marks it as a mountain path (T2): wear proper shoes and take it slowly with your dog","The Chegul is lined with old trenches and gun positions on the edge of the slope over the Valsugana: keep your dog on its lead and out of them"],
+      terrainType: "Woodland paths and forest road",
+      shadeDescription: "Mostly in the wood of the Marzola; the Chegul and a few viewpoints are open.",
+      terrainDescription: "A loop round one of the main tops of the Marzola, the mountain just east of Trento, where the Austrians built a 19th-century defensive line of trenches and forts to protect the city. The paths run through the wood and open out at times, with wide views over the Valsugana and the Lago di Caldonazzo.",
+      waterDescription: "The board says there are no fountains or refreshment points along the way: fill up at the fountain at the Passo Cimirlo and carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Trento’s police regulation requires one along streets and places open to the public.",
+      tips: "Start at the Passo Cimirlo: 10 km round with 607 m of climb, about 4 h. Bring food and water: there is nowhere to stop on the way.",
+      sourceLinks: [
+        { label: "APT Trento, Dal Cimirlo al Chegul (Outdooractive)", url: "https://www.outdooractive.com/it/r/804285667" },
+        { label: "Comune di Trento, Regolamento di polizia urbana (PDF), Art. 42", url: "https://www.comune.trento.it/content/download/2668/43686/file/A12_Regolamento_di_Polizia_urbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.13,"note":"A few metres up the Strada per Maranza at the Passo Cimirlo to the start of SAT 455, and back."}],
+      walkedTwice: [
+        { from: 0.14, to: 1.54, note: "SAT 455 from the Passo Cimirlo on the way out, as the page’s directions go (“Partendo dal passo del Cimirlo si prende il sentiero 455”)." },
+        { from: 8.85, to: 10.24, note: "The same SAT 455 back to the Passo Cimirlo (“Da qui con il sentiero 455 si torna al passo del Cimirlo”)." }
+      ],
+      startPoint: { lat: 46.067601, lng: 11.184647, label: "The Passo Cimirlo above Povo, Trento, the published start" },
+      desc: "A loop on the Marzola above Trento from the Passo Cimirlo, up the steep path along the old Austrian defensive line to the Chegul and its positions over the Valsugana, and down past the Fontana dei Gai. 10 km, about 4 h."
     }
   };
 
