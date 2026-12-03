@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:27:14.081Z",
+  "generatedAt": "2026-12-03T18:30:00.771Z",
   "regions": {
     "dolomites": {
-      "trailCount": 431,
-      "trails": "data/regions/dolomites-trails.js?v=90dadc88c69e",
+      "trailCount": 439,
+      "trails": "data/regions/dolomites-trails.js?v=08daee32e643",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -436,6 +436,14 @@
         "valsugana-malghe-alta-val-calamento": "data/trail-details/valsugana-malghe-alta-val-calamento.js?v=38db2b33bb41",
         "valsugana-vezzena-anello-verle": "data/trail-details/valsugana-vezzena-anello-verle.js?v=54f0d531448c",
         "valsugana-riserva-fontanazzo-selva": "data/trail-details/valsugana-riserva-fontanazzo-selva.js?v=37429cd2f92b",
+        "ponte-conseria-passo-cinque-croci": "data/trail-details/ponte-conseria-passo-cinque-croci.js?v=be5fb9275b3d",
+        "palu-del-fersina-lago-di-erdemolo": "data/trail-details/palu-del-fersina-lago-di-erdemolo.js?v=b0b1892c9159",
+        "palu-del-fersina-rifugio-sette-selle": "data/trail-details/palu-del-fersina-rifugio-sette-selle.js?v=8578cfcaa57b",
+        "sassom-monte-corno-battisti": "data/trail-details/sassom-monte-corno-battisti.js?v=5574330a30a5",
+        "bindesi-rifugio-maranza": "data/trail-details/bindesi-rifugio-maranza.js?v=debd89aaf846",
+        "terragnolo-forra-del-lupo": "data/trail-details/terragnolo-forra-del-lupo.js?v=6c8b0b55291c",
+        "brentonico-polsa-corno-della-paura": "data/trail-details/brentonico-polsa-corno-della-paura.js?v=a6ab284cfc9e",
+        "trambileno-eremo-lago-san-colombano": "data/trail-details/trambileno-eremo-lago-san-colombano.js?v=a7152ab0c952",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -563,8 +571,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 31,
-      "trails": "data/regions/lombardy-trails.js?v=a38aeb568528",
+      "trailCount": 32,
+      "trails": "data/regions/lombardy-trails.js?v=b7d7109fb940",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-pognana-lario-e-le-sculture-simposio": "data/trail-details/lario-pognana-lario-e-le-sculture-simposio.js?v=9b29078774d2",
@@ -596,7 +604,8 @@
         "como-nesso-budanchen-waterfall": "data/trail-details/como-nesso-budanchen-waterfall.js?v=85f9fe6c86f0",
         "lecco-cernusco-montevecchia-curone": "data/trail-details/lecco-cernusco-montevecchia-curone.js?v=4f05681224fa",
         "como-intelvi-rifugio-prabello": "data/trail-details/como-intelvi-rifugio-prabello.js?v=3f27344086b5",
-        "tremosine-monte-bestone-panorami": "data/trail-details/tremosine-monte-bestone-panorami.js?v=4e8440c93fc9"
+        "tremosine-monte-bestone-panorami": "data/trail-details/tremosine-monte-bestone-panorami.js?v=4e8440c93fc9",
+        "valle-sabbia-idro-anfo-lakeside-path": "data/trail-details/valle-sabbia-idro-anfo-lakeside-path.js?v=fdd1331ebe04"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -753,8 +762,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 30,
-      "trails": "data/regions/tyrol-trails.js?v=36cf1719900d",
+      "trailCount": 34,
+      "trails": "data/regions/tyrol-trails.js?v=566a118e37e2",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=0bbd094e44f4",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -785,7 +794,11 @@
         "alpbachtal-berglsteiner-see": "data/trail-details/alpbachtal-berglsteiner-see.js?v=eb80f8679f26",
         "alpbachtal-reintalersee-kramsach": "data/trail-details/alpbachtal-reintalersee-kramsach.js?v=4f8bbb0e4b98",
         "seefeld-rundwanderung-um-den-weidachsee": "data/trail-details/seefeld-rundwanderung-um-den-weidachsee.js?v=1c0abfe94c4f",
-        "seefeld-rundwanderung-gleirschhoehe": "data/trail-details/seefeld-rundwanderung-gleirschhoehe.js?v=9e47218a05d4"
+        "seefeld-rundwanderung-gleirschhoehe": "data/trail-details/seefeld-rundwanderung-gleirschhoehe.js?v=9e47218a05d4",
+        "seefeld-winterrundwanderung-moeserer-see": "data/trail-details/seefeld-winterrundwanderung-moeserer-see.js?v=91ff110ad8a8",
+        "seefeld-wanderung-zur-wildmoosalm": "data/trail-details/seefeld-wanderung-zur-wildmoosalm.js?v=c16d8ab5a72c",
+        "seefeld-winterrundwanderung-hoelltal": "data/trail-details/seefeld-winterrundwanderung-hoelltal.js?v=ac3985881195",
+        "hall-wattens-baumkirchner-tal": "data/trail-details/hall-wattens-baumkirchner-tal.js?v=7026d0f1adcb"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -793,8 +806,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 54,
-      "trails": "data/regions/switzerland-trails.js?v=4bc15d049c84",
+      "trailCount": 58,
+      "trails": "data/regions/switzerland-trails.js?v=b07d91f9a42e",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -849,7 +862,11 @@
         "pfyn-finges-huegelweg": "data/trail-details/pfyn-finges-huegelweg.js?v=b60dbd96e955",
         "breggia-gole-castel-san-pietro-morbio": "data/trail-details/breggia-gole-castel-san-pietro-morbio.js?v=8b7d9a6cb983",
         "dents-du-midi-morgins-sentier-des-abeilles": "data/trail-details/dents-du-midi-morgins-sentier-des-abeilles.js?v=bc91c79fa97e",
-        "dents-du-midi-champoussin-frachette": "data/trail-details/dents-du-midi-champoussin-frachette.js?v=5ff0444f8f7a"
+        "dents-du-midi-champoussin-frachette": "data/trail-details/dents-du-midi-champoussin-frachette.js?v=5ff0444f8f7a",
+        "viamala-lueschersee-glaspass": "data/trail-details/viamala-lueschersee-glaspass.js?v=482a9486abea",
+        "sierre-miege-bisse-neuf-venthone": "data/trail-details/sierre-miege-bisse-neuf-venthone.js?v=699271ec8805",
+        "interlaken-schwanden-blueme-loop": "data/trail-details/interlaken-schwanden-blueme-loop.js?v=007de2bf0bf4",
+        "interlaken-axalp-woodcarvers-trail": "data/trail-details/interlaken-axalp-woodcarvers-trail.js?v=590c9acfd15a"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1288,6 +1305,14 @@
     "valsugana-malghe-alta-val-calamento": "dolomites",
     "valsugana-vezzena-anello-verle": "dolomites",
     "valsugana-riserva-fontanazzo-selva": "dolomites",
+    "ponte-conseria-passo-cinque-croci": "dolomites",
+    "palu-del-fersina-lago-di-erdemolo": "dolomites",
+    "palu-del-fersina-rifugio-sette-selle": "dolomites",
+    "sassom-monte-corno-battisti": "dolomites",
+    "bindesi-rifugio-maranza": "dolomites",
+    "terragnolo-forra-del-lupo": "dolomites",
+    "brentonico-polsa-corno-della-paura": "dolomites",
+    "trambileno-eremo-lago-san-colombano": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1419,6 +1444,7 @@
     "lecco-cernusco-montevecchia-curone": "lombardy",
     "como-intelvi-rifugio-prabello": "lombardy",
     "tremosine-monte-bestone-panorami": "lombardy",
+    "valle-sabbia-idro-anfo-lakeside-path": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -1548,6 +1574,10 @@
     "alpbachtal-reintalersee-kramsach": "tyrol",
     "seefeld-rundwanderung-um-den-weidachsee": "tyrol",
     "seefeld-rundwanderung-gleirschhoehe": "tyrol",
+    "seefeld-winterrundwanderung-moeserer-see": "tyrol",
+    "seefeld-wanderung-zur-wildmoosalm": "tyrol",
+    "seefeld-winterrundwanderung-hoelltal": "tyrol",
+    "hall-wattens-baumkirchner-tal": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -1601,7 +1631,11 @@
     "pfyn-finges-huegelweg": "switzerland",
     "breggia-gole-castel-san-pietro-morbio": "switzerland",
     "dents-du-midi-morgins-sentier-des-abeilles": "switzerland",
-    "dents-du-midi-champoussin-frachette": "switzerland"
+    "dents-du-midi-champoussin-frachette": "switzerland",
+    "viamala-lueschersee-glaspass": "switzerland",
+    "sierre-miege-bisse-neuf-venthone": "switzerland",
+    "interlaken-schwanden-blueme-loop": "switzerland",
+    "interlaken-axalp-woodcarvers-trail": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2347,6 +2381,23 @@
     "valsugana-malghe-alta-val-calamento": "alta-val-calamento-malga-cagnon",
     "valsugana-vezzena-anello-verle": "altopiano-di-vezzena-anello-del-verle",
     "valsugana-riserva-fontanazzo-selva": "riserva-naturale-fontanazzo-selva-di-grigno",
+    "viamala-lueschersee-glaspass": "lueschersee-glaspass-loop-tschappina",
+    "sierre-miege-bisse-neuf-venthone": "miege-bisse-neuf-venthone-loop",
+    "interlaken-schwanden-blueme-loop": "schwanden-blueme-tower-loop-sigriswil",
+    "interlaken-axalp-woodcarvers-trail": "axalp-woodcarvers-trail-hinterburgseeli-and-back",
+    "ponte-conseria-passo-cinque-croci": "passo-cinque-croci-val-campelle",
+    "palu-del-fersina-lago-di-erdemolo": "lago-di-erdemolo-palu-del-fersina",
+    "palu-del-fersina-rifugio-sette-selle": "rifugio-sette-selle-palu-del-fersina",
+    "sassom-monte-corno-battisti": "monte-corno-battisti-trambileno",
+    "bindesi-rifugio-maranza": "rifugio-maranza-bindesi-trento",
+    "seefeld-winterrundwanderung-moeserer-see": "w27-winterrundwanderung-moeserer-see",
+    "seefeld-wanderung-zur-wildmoosalm": "wanderung-zur-wildmoosalm",
+    "seefeld-winterrundwanderung-hoelltal": "w33-winterrundwanderung-hoelltal",
+    "hall-wattens-baumkirchner-tal": "baumkirchner-tal-leichte-wanderung",
+    "terragnolo-forra-del-lupo": "percorso-forra-del-lupo-da-zencheri",
+    "brentonico-polsa-corno-della-paura": "lungo-la-storia-del-baldo-da-polsa",
+    "trambileno-eremo-lago-san-colombano": "eremo-e-lago-di-san-colombano",
+    "valle-sabbia-idro-anfo-lakeside-path": "lago-d-idro-lakeside-path-idro-to-rocca-d-anfo",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3093,6 +3144,23 @@
     "alta-val-calamento-malga-cagnon": "valsugana-malghe-alta-val-calamento",
     "altopiano-di-vezzena-anello-del-verle": "valsugana-vezzena-anello-verle",
     "riserva-naturale-fontanazzo-selva-di-grigno": "valsugana-riserva-fontanazzo-selva",
+    "lueschersee-glaspass-loop-tschappina": "viamala-lueschersee-glaspass",
+    "miege-bisse-neuf-venthone-loop": "sierre-miege-bisse-neuf-venthone",
+    "schwanden-blueme-tower-loop-sigriswil": "interlaken-schwanden-blueme-loop",
+    "axalp-woodcarvers-trail-hinterburgseeli-and-back": "interlaken-axalp-woodcarvers-trail",
+    "passo-cinque-croci-val-campelle": "ponte-conseria-passo-cinque-croci",
+    "lago-di-erdemolo-palu-del-fersina": "palu-del-fersina-lago-di-erdemolo",
+    "rifugio-sette-selle-palu-del-fersina": "palu-del-fersina-rifugio-sette-selle",
+    "monte-corno-battisti-trambileno": "sassom-monte-corno-battisti",
+    "rifugio-maranza-bindesi-trento": "bindesi-rifugio-maranza",
+    "w27-winterrundwanderung-moeserer-see": "seefeld-winterrundwanderung-moeserer-see",
+    "wanderung-zur-wildmoosalm": "seefeld-wanderung-zur-wildmoosalm",
+    "w33-winterrundwanderung-hoelltal": "seefeld-winterrundwanderung-hoelltal",
+    "baumkirchner-tal-leichte-wanderung": "hall-wattens-baumkirchner-tal",
+    "percorso-forra-del-lupo-da-zencheri": "terragnolo-forra-del-lupo",
+    "lungo-la-storia-del-baldo-da-polsa": "brentonico-polsa-corno-della-paura",
+    "eremo-e-lago-di-san-colombano": "trambileno-eremo-lago-san-colombano",
+    "lago-d-idro-lakeside-path-idro-to-rocca-d-anfo": "valle-sabbia-idro-anfo-lakeside-path",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

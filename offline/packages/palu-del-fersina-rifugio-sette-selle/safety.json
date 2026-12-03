@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "trailId": "palu-del-fersina-rifugio-sette-selle",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.4,
+    "ascentM": 619,
+    "highestPointM": 1993,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 46.129497,
+    "lng": 11.353882,
+    "label": "Palù del Fersina, on the road to Frotten, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1296294,
+      "lng": 11.352156,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1289232,
+      "lng": 11.3534084,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1316271,
+      "lng": 11.3596293,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.130274,
+      "lng": 11.3690707,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1322989,
+      "lng": 11.3921892,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "OSM marks most of path 343 as a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "The first and last kilometre are on a quiet paved road to Frotten: keep your dog on a lead there, or take the path that runs beside it.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Sette Selle from Palù del Fersina": "Rifugio Sette Selle da Palù del Fersina",
+    "Palù del Fersina, on the road to Frotten, the published start": "Palù del Fersina, sulla strada per Frotten, la partenza ufficiale",
+    "OSM marks most of path 343 as a mountain path (T2): wear proper shoes and take it slowly with your dog.": "OSM segna gran parte del sentiero 343 come sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane.",
+    "The first and last kilometre are on a quiet paved road to Frotten: keep your dog on a lead there, or take the path that runs beside it.": "Il primo e l’ultimo chilometro sono su una strada asfaltata tranquilla fino a Frotten: tieni il cane al guinzaglio, o prendi il sentiero che corre accanto."
+  }
+}
