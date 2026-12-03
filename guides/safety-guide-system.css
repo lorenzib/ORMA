@@ -38,7 +38,7 @@
 
 .safety-guide-article .safety-photo-header.section-page-head h1{
   max-width:min(760px,54vw);
-  font-size:clamp(28px,3.25vw,52px)!important;
+  font-size:var(--text-title-banner)!important;
   white-space:normal;
   text-wrap:balance;
 }
@@ -242,7 +242,7 @@
     min-height:430px;
     padding:28px 20px!important;
   }
-  .safety-guide-article .safety-photo-header.section-page-head h1{font-size:clamp(30px,9vw,42px)!important;}
+  .safety-guide-article .safety-photo-header.section-page-head h1{font-size:30px!important;}
   .safety-guide-article .safety-photo-header.section-page-head h1,
   .safety-guide-article .safety-photo-header :is(.section-page-subtitle,.sub,.alt-subtitle){white-space:normal;}
   .safety-guide-article .safety-back-link{top:20px;left:20px;}
