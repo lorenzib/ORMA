@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pfyn-finges-huegelweg",
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 106,
+    "highestPointM": 594,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 46.292776,
+    "lng": 7.558449,
+    "label": "Sierre, Parc de Finges bus stop, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Bois de Finges is a protected nature reserve with ponds and amphibians: keep your dog on the path and out of the water.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-02",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Hills of the Bois de Finges": "Le colline del Bois de Finges",
+    "Sierre, Parc de Finges bus stop, the published start": "Sierre, fermata Parc de Finges, la partenza ufficiale",
+    "The Bois de Finges is a protected nature reserve with ponds and amphibians: keep your dog on the path and out of the water.": "Il Bois de Finges è una riserva naturale protetta con stagni e anfibi: tieni il cane sul sentiero e fuori dall’acqua."
+  }
+}

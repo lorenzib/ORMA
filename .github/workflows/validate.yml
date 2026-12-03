@@ -11,6 +11,14 @@ on:
 permissions:
   contents: read
 
+# A pull request's older run is cancelled when its branch moves on: only the
+# newest commit can be merged, and with strict branch protection every merge to
+# main updates the other open branches, which used to leave a queue of runs on
+# commits nobody can merge. Runs on main and dispatched runs are never cancelled.
+concurrency:
+  group: validate-${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   quality-gate:
     runs-on: ubuntu-latest

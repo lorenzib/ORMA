@@ -2984,6 +2984,21 @@
       "slug": "passeggiare-in-capriasca-tesserete-loop",
       "gloss": "a loop from Tesserete through the villages, fields, chestnut groves and wetlands of the Capriasca, by Cagiallo, Sarone and Lugaggia, the Vorio wetlands, Vaglio and Sala Capriasca, up to the Capuchin convent of Bigorio and back down to Tesserete"
     },
+    "lavaux-cully-epesses-rivaz": {
+      "name": "Lavaux vineyards from Cully to Rivaz",
+      "slug": "lavaux-vineyards-cully-epesses-rivaz-and-back",
+      "gloss": "a walk through the terraced vineyards of Lavaux above Lake Geneva, from the wine town of Cully by the village of Epesses and the Grands Crus of the Dézaley to Rivaz, and back the same way"
+    },
+    "thun-sigriswil-panoramabruecke-gumischlucht": {
+      "name": "Sigriswil suspension bridge and Gummi gorge",
+      "slug": "sigriswil-suspension-bridge-and-gummi-gorge-loop",
+      "gloss": "a short loop from the village of Sigriswil above Lake Thun, across the Panoramabrücke, a suspension bridge 340 m long and 180 m above the Gummi gorge, and back through the gorge on a nature trail and over the Gumisteg footbridge"
+    },
+    "pfyn-finges-huegelweg": {
+      "name": "Hills of the Bois de Finges",
+      "slug": "bois-de-finges-hills-loop-sierre",
+      "gloss": "a short loop from the edge of Sierre into the Bois de Finges, the great pine forest of the Rhône valley, over the low wooded hills of the nature reserve and back"
+    },
     "kronplatz-erdpyramiden-platten": {
       "name": "Earth pyramids of Platten",
       "slug": "earth-pyramids-platten-percha",

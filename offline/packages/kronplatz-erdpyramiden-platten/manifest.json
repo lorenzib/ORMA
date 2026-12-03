@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "kronplatz-erdpyramiden-platten",
   "name": "Earth pyramids of Platten",
-  "version": "2026.12.02-beta.1",
-  "generatedAt": "2026-12-02T23:04:43.556Z",
+  "version": "2026.12.03-beta.2",
+  "generatedAt": "2026-12-03T15:56:23.169Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 329749,
@@ -217,7 +217,7 @@
       "label": "Earth pyramids of Platten routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 47491,
-      "sha256": "83f0a19fcd67ceacd16f79b5a0663988a523f8b9b65258dca34e17308fc22994"
+      "sha256": "0d830c9538d20961c91a439f4a2d7f24981942a88ea36d96d436b4c1e6ae5d45"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Earth pyramids of Platten safety information",
       "url": "safety.json",
       "bytes": 2819,
-      "sha256": "33ab88ac0ef13741b07f59bec59c157efddd645f1774ce8dd2dd7b160e291fe1"
+      "sha256": "2b32dc0c500967a36cf25796d1b601c5bc9f1b470c795899a7d7c752a26d74a2"
     }
   ]
 }

@@ -833,7 +833,7 @@ function seasonHtml(t) {
     <p class="sp-src">${escapeHtml(words.winterSource)}</p>`
     : '';
   const lifts = words.lifts.map((lift) => `<p>${escapeHtml(lift.line)}</p>
-    <p class="sp-src">${escapeHtml(lift.source.before)}<a href="${escapeHtml(lift.source.url)}" rel="noopener">${escapeHtml(lift.source.label)}</a>${escapeHtml(lift.source.after)}</p>`).join('\n    ');
+    <p class="sp-src">${(lift.sources || [lift.source]).map(src => `${escapeHtml(src.before)}<a href="${escapeHtml(src.url)}" rel="noopener">${escapeHtml(src.label)}</a>${escapeHtml(src.after)}`).join(' ')}</p>`).join('\n    ');
   const winterSun = words.winterSun
     ? `<p>${escapeHtml(L('Winter sun: '))}${escapeHtml(words.winterSun.line)}</p>
     <p class="sp-src">${escapeHtml(words.winterSun.source.before)}<a href="${escapeHtml(words.winterSun.source.url)}" rel="noopener">${escapeHtml(words.winterSun.source.label)}</a>${escapeHtml(words.winterSun.source.after)}</p>`
@@ -1206,7 +1206,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${up}styles.css?v=20261201-13">
+<link rel="stylesheet" href="${up}styles.css?v=20261202-95">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
