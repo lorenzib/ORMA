@@ -1234,6 +1234,14 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-10-23T12:00:00.000Z"
     },
+    "osm-12363235": {
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428434",
+      "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
+      "name": "Panoramaweg",
+      "quote": "Name 'Panoramaweg', path 7 (provincial hiking-trail register, routes-hikingtrails.11428434, 3,078 m)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
     "osm-12371666": {
       "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425908",
       "publisher": "Autonome Provinz Bozen (hiking-trail register)",

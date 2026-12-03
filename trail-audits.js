@@ -11153,6 +11153,364 @@
       ],
       desc: 'A flat loop round the Zoggler reservoir in the Ultental: from the St. Walburg dam through larch wood along the south shore to Kuppelwies, and back on the new lakeside promenade. The official route lists 7.7 km and 38 m of ascent.'
     },
+    'osm-7546708': {
+      // Hand verification, 3 December 2026. Route, figures and start from the Lozzo di Cadore / CAI ring sheet no. 11
+      // (lozzodicadore.eu, node 185, image 001_an11): 480 m of climb, "circa 3 km", 2 h 30, grade E. OSM relation 7546708
+      // (3.37 km, one closed piece) follows the ring the sheet describes: the steep Costa Mula first, then the Soracrode and
+      // Pale di Fontana traverse, down through pine and spruce. As for the Anello dei Colli, the sheet's rounded "circa"
+      // figure gives way to the line's length; the climb and time stay official. Wholly in Lozzo di Cadore (OSM admin
+      // level 8): police regulation Art. 39, dogs on a lead in every public place, paths included. No Natura 2000 site.
+      "distance": 3.4,
+      "elevation": 480,
+      "hours": "2.5",
+      "routeShape": "loop",
+      "routeShapeNote": "A loop above Lozzo: up the Costa Mula from the Strada del Genio, across the slope by Soracrode and the Pale di Fontana, and down through the woods to the road again.",
+      "shadeCoverage": 80,
+      "heatRisk": "moderate",
+      "exposure": false,
+      "surfaceHazards": [
+        "A steep first climb up the Costa Mula (official sheet)",
+        "Across Soracrode and the Pale di Fontana the path can be faint, half hidden by grass in summer (official sheet)",
+        "About 650 m on the asphalt Strada del Genio, a mountain road with some cars"
+      ],
+      "routeNumberSource": {
+        "provider": "Comune di Lozzo di Cadore / CAI",
+        "name": "11 - Anello di Soracrode",
+        "url": "https://www.lozzodicadore.eu/sito/node/185"
+      },
+      "desc": "Ring 11 of the Lozzo di Cadore network: a short but demanding loop in the woods above the village. It climbs steeply through beech up the Costa Mula, crosses the slope by the meadows of Soracrode and the Pale di Fontana in mixed larch wood, with a fine view over Lozzo and its mountains, and comes down among pines and red spruce to the Strada del Genio. 3.4 km, 480 m of climb, about 2 h 30 as the official sheet gives it.\n\nLozzo requires dogs on a lead on all public ground, paths included.",
+      "tips": "Keep your dog on a lead, as Lozzo requires. The first climb is steep, so take it slowly with an older dog. In summer the path across Soracrode can be half hidden by tall grass: watch for ticks afterwards. The Pozaraco de Fontana spring is on the way down, about halfway; it is not tested drinking water, so carry water for both of you. The last stretch is on the Strada del Genio: keep your dog close where cars pass.",
+      "imageIcon": "images/trails/osm-7546708-beech-path.jpg",
+      "heroImage": "images/trails/osm-7546708-beech-path.jpg",
+      "imageCredit": "The path into the woods above Lozzo, autumn",
+      "imageSourcePage": "https://www.mapillary.com/app/?pKey=3534885636610872",
+      "imageCreator": "ddmdolomitico",
+      "imageLicence": "CC BY-SA 4.0",
+      "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageCreditText": "The path into the woods above Lozzo, autumn by ddmdolomitico",
+      "imageAlt": "A grassy woodland path strewn with autumn leaves, spruce on the left and yellowing broadleaf trees ahead, sun on the bank to the right",
+      "imageSourceType": "licensed-source",
+      "routeNumberGuidance": {
+        "mode": "numbered",
+        "start": "Start at Costa, on the Strada del Genio just above Lozzo, where the official sheet starts the ring.",
+        "status": "Ring 11 of the Lozzo di Cadore rings, waymarked by the commune and CAI Lozzo.",
+        "sequence": "From the Strada del Genio take ring 11 straight up the Costa Mula through the beech wood; at the top follow it across the slope past the meadows of Soracrode and the Pale di Fontana, then down through larch, pine and spruce back to the Strada del Genio and along it to the start.",
+        "switches": "Ring 11 crosses other Lozzo rings in the woods; keep to the 11 waymarks at each junction.",
+        "establishedBy": {
+          "start": "official-page",
+          "status": "official-page",
+          "sequence": "official-page",
+          "switches": "route-relations"
+        },
+        "sources": [
+          {
+            "label": "Comune di Lozzo di Cadore / CAI, 11 - Anello di Soracrode (route sheet)",
+            "url": "https://www.lozzodicadore.eu/sito/sites/fotoanelli/001_an11.jpg",
+            "authority": "Comune di Lozzo di Cadore / CAI Lozzo",
+            "accessedAt": "2026-12-03T00:00:00.000Z",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      "waterSources": [
+        {
+          "km": 1.8,
+          "lat": 46.4963197,
+          "lng": 12.4336655,
+          "osmId": "node/8046469850",
+          "label": "Pozaraco de Fontana spring (not tested drinking water)"
+        }
+      ],
+      "startPoint": {
+        "lat": 46.48837,
+        "lng": 12.44006,
+        "label": "Start here — Costa, on the Strada del Genio above Lozzo (official start)"
+      },
+      "curated": true,
+      "tier": "route-audited",
+      "reviewedAt": "2026-12-03",
+      "reviewedBy": "ORMA route audit",
+      "routeAudit": {
+        "photo": "Mapillary, ddmdolomitico, CC BY-SA 4.0, 24 October 2018: the path into the woods at km 0.26, 13 m from the line.",
+        "route": "OSM relation 7546708 is one closed piece of 3.37 km and follows the ring the official sheet describes (Costa Mula, Soracrode, Pale di Fontana, down to the Strada del Genio); the sheet's 'circa 3 km' is a rounded figure, as on the Anello dei Colli.",
+        "routeNumbers": "Ring 11 of the Lozzo di Cadore network (commune and CAI Lozzo).",
+        "mapPoints": "Start at Costa on the Strada del Genio, as on the sheet; the Pozaraco de Fontana spring at km 1.8.",
+        "elevation": "Official 480 m of climb and 2 h 30 (ring sheet no. 11); the line measures 474 m up between 882 and 1,356 m."
+      },
+      "graduation": {
+        "status": "verified",
+        "required": ["photo", "route", "routeNumbers", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"],
+        "completed": ["photo", "route", "routeNumbers", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"],
+        "blockers": {}
+      },
+      "verified": {
+        "categories": ["water", "heat", "exposure", "livestock", "surfaceHazards", "access"],
+        "sources": [
+          "Comune di Lozzo di Cadore / CAI, ring sheet no. 11 Anello di Soracrode: start at Costa on the Strada del Genio; 480 m of climb, about 3 km, 2 h 30, grade E; steep Costa Mula, path faint in tall grass across Soracrode",
+          "Lozzo di Cadore police regulation (2018) Art. 39: dogs on a lead on all public places, paths included",
+          "No Natura 2000 site on the line (EEA); OpenStreetMap relation 7546708: road classes, forest, the Pozaraco de Fontana spring"
+        ],
+        "date": "2026-12-03"
+      },
+      "sourceLinks": [
+        { "label": "Lozzo di Cadore, Anello di Soracrode (ring 11)", "url": "https://www.lozzodicadore.eu/sito/node/185" },
+        { "label": "Official route sheet (image)", "url": "https://www.lozzodicadore.eu/sito/sites/fotoanelli/001_an11.jpg" },
+        { "label": "Official ring map, 1:25,000 (PDF)", "url": "https://www.lozzodicadore.eu/doc/pieghevoli/anelli-di-lozzo-di-cadore-carta-25000.pdf" },
+        { "label": "Lozzo di Cadore police regulation (PDF)", "url": "https://lozzo-di-cadore-api.municipiumapp.it/s3/3676/allegati/regolamento-polizia-urbana-2018.pdf" },
+        { "label": "OpenStreetMap relation 7546708", "url": "https://www.openstreetmap.org/relation/7546708" }
+      ]
+    },
+    'osm-14381930': {
+      // Hand verification, 3 December 2026. The official walk is Les Karellis' 'Randonnée La Plagne', waymarked blue no. 18:
+      // a loop from the resort, 8.4 km and 382 m of climb (karellis.com; the 2022 map PDF the record cited is gone). OSM
+      // relation 14381930 is one closed piece of 8.44 km. No official time: worked out by ORMA by DIN 33466 from the
+      // official 8.4 km and 382 m (3 h 05). Wholly in Montricher-Albanne (OSM admin level 8), which publishes no dog order
+      // (as for Karellis routes 08 and 11); the resort's 2026 summer guide gives no dog rule and asks walkers to close alpage
+      // gates. No Natura 2000 site on the line (EEA).
+      "distance": 8.4,
+      "elevation": 382,
+      "hours": "3",
+      "routeShape": "loop",
+      "routeShapeNote": "A loop from Les Karellis: up through larch wood by the Blanchon discovery trail to La Plagne, near 1,980 m, and back down the open summer tracks of the ski area to the resort.",
+      "shadeCoverage": 45,
+      "heatRisk": "moderate",
+      "exposure": false,
+      "surfaceHazards": [
+        "About 1.3 km on the Route du Lac, the resort lane, partly asphalt, where cars pass",
+        "The way back follows grassy ski-area tracks, open to the sun"
+      ],
+      "routeNumberSource": {
+        "provider": "Les Karellis (Office de Tourisme de Montricher-Albanne)",
+        "name": "Randonnée La Plagne (no. 18)",
+        "url": "https://www.karellis.com/activites-ete/balades-et-randonnees/randonnee-la-plagne/"
+      },
+      "desc": "Walk no. 18 of Les Karellis, waymarked in blue: a half-day loop from the resort at 1,600 m. It climbs through larch and fir wood, past the boards of the Blanchon discovery trail, to the open shoulder of La Plagne near 1,980 m, with views over the Maurienne and the surrounding ridges, and comes back down the wide summer tracks of the ski area to the resort. 8.4 km and 382 m of climb, as the resort gives them; about 3 hours by ORMA's reckoning.",
+      "tips": "Cattle or sheep may graze the alpages in summer: keep your dog close and on a lead near a herd, and close the fence gates behind you, as the resort asks. The way back is on open grassy tracks with little shade, so start early on hot days. Water: a tap and fountains at the resort at the start; carry enough for your dog on the climb.",
+      "imageIcon": "images/trails/osm-14381930-karellis-summer.jpg",
+      "heroImage": "images/trails/osm-14381930-karellis-summer.jpg",
+      "imageCredit": "Les Karellis in summer, where the walk starts",
+      "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Station_Les_Karellis.JPG",
+      "imageCreator": "Maxime Homme",
+      "imageLicence": "CC0 1.0",
+      "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageCreditText": "Les Karellis in summer, where the walk starts, by Maxime Homme",
+      "imageAlt": "The green ski-area meadow of Les Karellis in summer, a few chalets and lift buildings at its edge, larch and spruce forest climbing the slopes behind under a blue sky",
+      "imageSourceType": "licensed-source",
+      "routeNumberGuidance": {
+        "mode": "numbered",
+        "start": "Start in the centre of Les Karellis, by the Vinouve chairlift and the tourist office; the walk does not use the lift.",
+        "status": "Walk no. 18, waymarked in blue, on the Les Karellis summer walks map.",
+        "sequence": "From the resort follow the blue 18 up the Route du Lac and into the wood, past the Blanchon discovery trail and the Teppe Alarfete guidepost, up the Copies track and the Coq de Bruyère path to the La Plagne guidepost (1,950 m); come back down by the Chemin de la Dota, the Piste de la Plagne and the Piste du Truc to the Route du Lac and the resort.",
+        "switches": "Many waymarked walks and mountain-bike routes cross the ski area; at every guidepost keep to the blue 18.",
+        "establishedBy": {
+          "start": "official-page",
+          "status": "official-page",
+          "sequence": "route-relations",
+          "switches": "route-relations"
+        },
+        "sources": [
+          {
+            "label": "Les Karellis, Randonnée La Plagne (balisage bleu no. 18)",
+            "url": "https://www.karellis.com/activites-ete/balades-et-randonnees/randonnee-la-plagne/",
+            "authority": "Les Karellis",
+            "accessedAt": "2026-12-03T00:00:00.000Z",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      "startPoint": {
+        "lat": 45.226989,
+        "lng": 6.4047314,
+        "label": "Start here — Les Karellis resort centre, by the Vinouve chairlift (on the route)"
+      },
+      "curated": true,
+      "tier": "route-audited",
+      "reviewedAt": "2026-12-03",
+      "reviewedBy": "ORMA route audit",
+      "routeAudit": {
+        "photo": "Commons, Maxime Homme, CC0, 20 August 2015: the resort meadow in summer, where the walk starts, 176 m from the line.",
+        "route": "OSM relation 14381930 is one closed piece of 8.44 km; the resort publishes the loop as 8.4 km, waymarked blue no. 18.",
+        "routeNumbers": "Blue no. 18 of the Les Karellis summer walks.",
+        "mapPoints": "Start in the resort centre by the Vinouve chairlift and the tourist office; a drinking-water tap at the resort.",
+        "elevation": "Official 8.4 km and 382 m of climb (karellis.com). No official time: 3 h 05 by DIN 33466 from those figures."
+      },
+      "graduation": {
+        "status": "verified",
+        "required": ["photo", "route", "routeNumbers", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"],
+        "completed": ["photo", "route", "routeNumbers", "mapPoints", "elevation", "water", "heat", "exposure", "livestock", "surfaceHazards", "access"],
+        "blockers": {}
+      },
+      "verified": {
+        "categories": ["water", "heat", "exposure", "livestock", "surfaceHazards", "access"],
+        "sources": [
+          "Les Karellis, Randonnée La Plagne: a loop from the resort, blue waymark no. 18, 8.4 km and 382 m of climb",
+          "Les Karellis, Guide pratique été 2026: stay on waymarked paths and close the fence gates on the alpages; no dog rule given",
+          "Montricher-Albanne publishes no dog order (as for Karellis routes 08 and 11); the only 2023 prefecture act naming the commune classes its tourist office",
+          "No Natura 2000 site on the line (EEA); OpenStreetMap relation 14381930: road classes, surfaces, forest, guideposts and water"
+        ],
+        "date": "2026-12-03"
+      },
+      "sourceLinks": [
+        { "label": "Les Karellis, Randonnée La Plagne (no. 18)", "url": "https://www.karellis.com/activites-ete/balades-et-randonnees/randonnee-la-plagne/" },
+        { "label": "Les Karellis, Guide pratique été 2026 (PDF)", "url": "https://www.karellis.com/wp-content/uploads/Guide-Pratique-Karellis-Ete-2026.pdf" },
+        { "label": "OpenStreetMap relation 14381930", "url": "https://www.openstreetmap.org/relation/14381930" }
+      ]
+    },
+    'osm-12363235': {
+      // Hand verification, 3 December 2026 (owner, 3 Dec: the whole register line, loop and leg from Altenburg). The province
+      // trail register's Panoramaweg (routes-hikingtrails.11428434, path 7, 3.08 km) is drawn on OSM as a lollipop from Altenburg.
+      // Figures measured by ORMA (no authority publishes them). The record had called it Tramin; the line is wholly in Kaltern
+      // (OSM admin level 8), which publishes no dog regulation online, so the national rule applies. No Natura 2000 site.
+      "path": [[46.377921,11.237709],[46.377865,11.237694],[46.377658,11.237625],[46.377442,11.237593],[46.377324,11.237604],[46.377179,11.237663],[46.376781,11.237887],[46.376298,11.238197],[46.375936,11.238376],[46.375724,11.238467],[46.375455,11.238554],[46.375222,11.238629],[46.375092,11.238668],[46.374941,11.238697],[46.374826,11.238727],[46.374698,11.238773],[46.374604,11.238818],[46.374488,11.238867],[46.374325,11.238924],[46.374143,11.238935],[46.373842,11.238935],[46.373727,11.238929],[46.373648,11.238902],[46.373571,11.238854],[46.373443,11.238758],[46.373281,11.238659],[46.373098,11.238551],[46.373062,11.238613],[46.372993,11.238669],[46.372894,11.238701],[46.372863,11.238831],[46.372823,11.238844],[46.372789,11.238857],[46.372761,11.238858],[46.372737,11.238844],[46.372712,11.238824],[46.372692,11.2388],[46.372678,11.238774],[46.372661,11.238762],[46.372644,11.238758],[46.372632,11.238768],[46.372626,11.238784],[46.372626,11.238814],[46.37263,11.238854],[46.372635,11.238883],[46.372651,11.238905],[46.372664,11.238933],[46.372678,11.238947],[46.372771,11.239052],[46.372775,11.239079],[46.372763,11.239106],[46.372719,11.23912],[46.372687,11.23913],[46.372669,11.239152],[46.372647,11.239183],[46.37262,11.23926],[46.372612,11.239432],[46.372693,11.239786],[46.372742,11.23993],[46.372807,11.240067],[46.372841,11.240145],[46.372866,11.240184],[46.372875,11.240231],[46.372867,11.24028],[46.37285,11.240317],[46.372827,11.240344],[46.372746,11.240371],[46.372701,11.240404],[46.372641,11.240453],[46.372474,11.240509],[46.372387,11.240538],[46.372315,11.240564],[46.372246,11.240588],[46.372021,11.240617],[46.371914,11.240633],[46.371797,11.240632],[46.371594,11.240602],[46.371492,11.24054],[46.371317,11.24037],[46.371247,11.24033],[46.371174,11.240304],[46.371101,11.240279],[46.371023,11.240271],[46.370937,11.240277],[46.370871,11.240267],[46.370771,11.24023],[46.370569,11.240161],[46.370489,11.240142],[46.37038,11.240145],[46.370194,11.240152],[46.370107,11.24017],[46.370043,11.2402],[46.369997,11.240221],[46.369951,11.240232],[46.369908,11.240233],[46.369853,11.240209],[46.369775,11.240149],[46.369723,11.240123],[46.369677,11.240111],[46.369442,11.240089],[46.369115,11.240061],[46.368876,11.240022],[46.368627,11.240007],[46.368511,11.239973],[46.368281,11.239895],[46.367963,11.239812],[46.367754,11.239896],[46.367627,11.239883],[46.367579,11.239882],[46.367424,11.239919],[46.367344,11.239906],[46.367141,11.2399],[46.367006,11.23994],[46.366805,11.239885],[46.366565,11.23984],[46.366423,11.239775],[46.366374,11.239766],[46.366259,11.239784],[46.366104,11.239822],[46.365968,11.23988],[46.365878,11.23994],[46.365841,11.239986],[46.365816,11.240292],[46.365827,11.240406],[46.365881,11.240543],[46.365921,11.240603],[46.365802,11.240658],[46.365843,11.240729],[46.366167,11.240912],[46.36623,11.24099],[46.366326,11.241003],[46.366377,11.241033],[46.366492,11.241098],[46.366555,11.241183],[46.366681,11.241237],[46.366756,11.241288],[46.366926,11.24131],[46.36701,11.241371],[46.367102,11.24139],[46.367165,11.241478],[46.367261,11.241529],[46.367323,11.241586],[46.367428,11.24159],[46.367498,11.241606],[46.367602,11.241685],[46.367633,11.24175],[46.367779,11.241803],[46.367862,11.241872],[46.367954,11.242132],[46.368082,11.242299],[46.368232,11.242403],[46.368284,11.242524],[46.368338,11.242557],[46.36842,11.242538],[46.368653,11.242552],[46.368708,11.242519],[46.368874,11.242347],[46.369029,11.242134],[46.369264,11.241937],[46.369432,11.241931],[46.369505,11.241961],[46.36953,11.242109],[46.369578,11.242156],[46.369791,11.242216],[46.369896,11.242263],[46.370016,11.242247],[46.370131,11.242298],[46.370209,11.24238],[46.370278,11.242475],[46.370385,11.242495],[46.370523,11.242561],[46.370626,11.242502],[46.370699,11.242532],[46.370829,11.242532],[46.370997,11.242432],[46.37111,11.242299],[46.371243,11.242245],[46.37138,11.24227],[46.371515,11.242296],[46.371645,11.242202],[46.371717,11.242206],[46.371799,11.242234],[46.371876,11.24228],[46.371946,11.242358],[46.372041,11.242667],[46.372108,11.242725],[46.372149,11.242746],[46.372304,11.242713],[46.372342,11.242638],[46.372469,11.242581],[46.372547,11.2425],[46.372696,11.242337],[46.37282,11.24229],[46.372912,11.242207],[46.37301,11.242086],[46.373083,11.241948],[46.373067,11.241815],[46.373134,11.241787],[46.373195,11.241792],[46.373104,11.241581],[46.373131,11.241442],[46.373061,11.24135],[46.372939,11.241281],[46.372664,11.241036],[46.372608,11.240945],[46.372607,11.240846],[46.372629,11.240766],[46.372712,11.240625],[46.372763,11.240561],[46.372763,11.240499],[46.372701,11.240404],[46.372746,11.240371],[46.372827,11.240344],[46.37285,11.240317],[46.372867,11.24028],[46.372875,11.240231],[46.372866,11.240184],[46.372841,11.240145],[46.372807,11.240067],[46.372742,11.23993],[46.372693,11.239786],[46.372612,11.239432],[46.37262,11.23926],[46.372647,11.239183],[46.372669,11.239152],[46.372687,11.23913],[46.372719,11.23912],[46.372763,11.239106],[46.372775,11.239079],[46.372771,11.239052],[46.372678,11.238947],[46.372664,11.238933],[46.372651,11.238905],[46.372635,11.238883],[46.37263,11.238854],[46.372626,11.238814],[46.372626,11.238784],[46.372632,11.238768],[46.372644,11.238758],[46.372661,11.238762],[46.372678,11.238774],[46.372692,11.2388],[46.372712,11.238824],[46.372737,11.238844],[46.372761,11.238858],[46.372789,11.238857],[46.372823,11.238844],[46.372863,11.238831],[46.372894,11.238701],[46.372993,11.238669],[46.373062,11.238613],[46.373098,11.238551],[46.373281,11.238659],[46.373443,11.238758],[46.373571,11.238854],[46.373648,11.238902],[46.373727,11.238929],[46.373842,11.238935],[46.374143,11.238935],[46.374325,11.238924],[46.374488,11.238867],[46.374604,11.238818],[46.374698,11.238773],[46.374826,11.238727],[46.374941,11.238697],[46.375092,11.238668],[46.375222,11.238629],[46.375455,11.238554],[46.375724,11.238467],[46.375936,11.238376],[46.376298,11.238197],[46.376781,11.237887],[46.377179,11.237663],[46.377324,11.237604],[46.377442,11.237593],[46.377658,11.237625],[46.377865,11.237694],[46.377921,11.237709]],
+      "lat": 46.377921,
+      "lng": 11.237709,
+      "area": "Altenburg, Kaltern / Castelvecchio, Caldaro",
+      "distance": 3.5,
+      "elevation": 40,
+      "hours": "1",
+      "elevationProfile": [{"km":0,"elev":607},{"km":0.1,"elev":611},{"km":0.2,"elev":610},{"km":0.3,"elev":605},{"km":0.4,"elev":607},{"km":0.5,"elev":608},{"km":0.6,"elev":607},{"km":0.7,"elev":606},{"km":0.8,"elev":608},{"km":0.9,"elev":611},{"km":1,"elev":606},{"km":1.1,"elev":605},{"km":1.2,"elev":606},{"km":1.3,"elev":609},{"km":1.4,"elev":614},{"km":1.5,"elev":603},{"km":1.6,"elev":599},{"km":1.7,"elev":612},{"km":1.8,"elev":617},{"km":1.9,"elev":620},{"km":2,"elev":615},{"km":2.1,"elev":625},{"km":2.2,"elev":628},{"km":2.3,"elev":627},{"km":2.4,"elev":624},{"km":2.5,"elev":604},{"km":2.6,"elev":589},{"km":2.7,"elev":610},{"km":2.8,"elev":606},{"km":2.9,"elev":606},{"km":3,"elev":608},{"km":3.1,"elev":609},{"km":3.2,"elev":605},{"km":3.3,"elev":607},{"km":3.4,"elev":610},{"km":3.5,"elev":610},{"km":3.5,"elev":607}],
+      "routeShape": "lollipop",
+      "routeShapeNote": "The province register's Panoramaweg (path 7) runs from Altenburg down to a loop on the slope south of the hamlet. ORMA walks it from the village: down the stem, round the loop, and back up the stem to Altenburg. A 130 m dead end on a farm track in the register line is left out.",
+      "shadeCoverage": 50,
+      "heatRisk": "moderate",
+      "exposure": false,
+      "surfaceHazards": [
+        "About 560 m each way on the narrow Altenburg road (SP169) between the village and the loop, where cars and the bus pass",
+        "A few steps on the Nussental path at the start and end of the loop"
+      ],
+      "routeNumberSource": {
+        "provider": "Autonome Provinz Bozen, hiking-trail register",
+        "name": "Panoramaweg (path 7)",
+        "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428434"
+      },
+      "desc": "A short panorama walk from Altenburg, the hamlet on its terrace high above Lake Kaltern: down the village road and the Nussental steps to a loop on path 7 along the wooded slope, with three viewpoints over the lake and the Etsch valley, and back up to the village. 3.5 km and about 40 m of up and down in about an hour, as measured by ORMA (no official figure).\n\nNo dog rule of Kaltern's own was found, so the national rule applies: a lead of at most 1.5 m and a muzzle carried.",
+      "tips": "Keep your dog on a lead of at most 1.5 m and carry a muzzle, as the national rule asks. The stem is on the narrow Altenburg road, where cars and the bus pass: keep your dog close there. There are two drinking fountains in Altenburg, on the road down to the loop; carry water for the loop itself. The slope gets the afternoon sun, so avoid summer middays.",
+      "imageIcon": "images/trails/osm-12363235-kaltern-lake-from-altenburg.jpg",
+      "heroImage": "images/trails/osm-12363235-kaltern-lake-from-altenburg.jpg",
+      "imageCredit": "Lake Kaltern seen from Altenburg",
+      "imageSourcePage": "https://commons.wikimedia.org/wiki/File:KaltererSeePanoVonAltenburg.jpg",
+      "imageCreator": "Hubert Berberich (HubiB)",
+      "imageLicence": "CC BY 2.5",
+      "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "imageCreditText": "Lake Kaltern seen from Altenburg by Hubert Berberich (HubiB)",
+      "imageAlt": "A wide view down over vineyards and woods to Lake Kaltern in the valley, with the village of Kaltern and the mountains across the Etsch valley behind",
+      "imageSourceType": "licensed-source",
+      "routeNumberGuidance": {
+        "mode": "numbered",
+        "start": "Start in the centre of Altenburg, by the church and the bus stop.",
+        "status": "Path 7, the Panoramaweg, in the province trail register (Tourismusverein Kaltern).",
+        "sequence": "From Altenburg follow path 7 along the Altenburg road towards the south, then down the Nussental footpath and steps to the loop; go round the loop on the path along the wooded slope past the viewpoints, and at the Nussental steps climb back to the road and return to Altenburg the way you came.",
+        "switches": "The loop starts and ends at the foot of the Nussental steps; the Naturerlebnisweg (path 11) shares part of the slope, so keep to the 7 waymarks.",
+        "establishedBy": {
+          "start": "orma-record",
+          "status": "route-relations",
+          "sequence": "route-relations",
+          "switches": "route-relations"
+        },
+        "sources": [
+          {
+            "label": "South Tyrol trail register, Panoramaweg (Open Data Hub)",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428434",
+            "authority": "Autonome Provinz Bozen",
+            "accessedAt": "2026-12-03T00:00:00.000Z",
+            "reviewedAt": "2026-12-03"
+          }
+        ]
+      },
+      "waterSources": [
+        {
+          "km": 0.3,
+          "lat": 46.375393,
+          "lng": 11.2387066,
+          "osmId": "node/11186686603",
+          "label": "Drinking water, Altenburg (OSM-verified location)"
+        },
+        {
+          "km": 0.6,
+          "lat": 46.372376,
+          "lng": 11.238284,
+          "osmId": "node/2968010904",
+          "label": "Drinking fountain by the Melitta house, Altenburg (Refill Südtirol)"
+        }
+      ],
+      "startPoint": {
+        "lat": 46.377921,
+        "lng": 11.237709,
+        "label": "Start here — Altenburg village centre, by the bus stop (on the route)"
+      },
+      "curated": true,
+      "tier": "route-audited",
+      "reviewedAt": "2026-12-03",
+      "reviewedBy": "ORMA route audit",
+      "routeAudit": {
+        "photo": "Commons, Hubert Berberich, CC BY 2.5, 13 June 2004: Lake Kaltern from Altenburg, 192 m from the line (replaces an upload that showed a ski-area lake far from Altenburg).",
+        "route": "The province register's Panoramaweg (routes-hikingtrails.11428434, 3.08 km, path 7) is drawn on 21 OSM ways as a lollipop from Altenburg: all of the register line except a 130 m farm-track dead end lies on the drawn line, and all of the drawn line on it.",
+        "routeNumbers": "Path 7 (register CBZAH070), Tourismusverein Kaltern.",
+        "mapPoints": "Start in Altenburg by the bus stop; drinking water at km 0.3 and 0.6; viewpoints at km 2.5 to 2.7.",
+        "elevation": "No official figure. Measured by ORMA from the map: 3.54 km, about 40 m up and down between 589 and 628 m, 1 h by DIN 33466 (25 m EU-DEM heights)."
+      },
+      "graduation": {
+        "status": "verified",
+        "required": [
+          "photo",
+          "route",
+          "routeNumbers",
+          "mapPoints",
+          "elevation",
+          "water",
+          "heat",
+          "exposure",
+          "livestock",
+          "surfaceHazards",
+          "access"
+        ],
+        "completed": [
+          "photo",
+          "route",
+          "routeNumbers",
+          "mapPoints",
+          "elevation",
+          "water",
+          "heat",
+          "exposure",
+          "livestock",
+          "surfaceHazards",
+          "access"
+        ],
+        "blockers": {}
+      },
+      "verified": {
+        "categories": [
+          "water",
+          "heat",
+          "exposure",
+          "livestock",
+          "surfaceHazards",
+          "access"
+        ],
+        "sources": [
+          "Autonome Provinz Bozen, hiking-trail register (Open Data Hub): 'Panoramaweg', path 7, line routes-hikingtrails.11428434, 3,078 m",
+          "Gemeinde Kaltern publishes no dog regulation online, so the national rule applies (Ministry of Health ordinance of 6 August 2013, extended to September 2027): a lead of at most 1.5 m and a muzzle carried",
+          "No Natura 2000 site on the line (EEA); the line keeps 50 m outside the Rastenbachklamm biotope (OpenStreetMap)",
+          "OpenStreetMap: road classes, surfaces, steps, viewpoints and drinking water along the line"
+        ],
+        "date": "2026-12-03"
+      },
+      "sourceLinks": [
+        {
+          "label": "South Tyrol trail register, Panoramaweg (Open Data Hub)",
+          "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428434"
+        },
+        {
+          "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
+          "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
+        },
+        {
+          "label": "OpenStreetMap relation 12363235",
+          "url": "https://www.openstreetmap.org/relation/12363235"
+        }
+      ]
+    },
     'osm-7547983': {
       // Hand audit 23 October 2026: route, figures and start from the Lozzo di Cadore / CAI ring sheet no. 13 and the official
       // 1:25,000 ring map. The line crosses Lozzo di Cadore and Domegge di Cadore (Nominatim); both police regulations require a lead on
@@ -26170,9 +26528,10 @@
       // report (Bagaglio Leggero, updated 2024) describes a short, fairly exposed ledge and rock steps where hands
       // help: so it stays a caution walk with exposure, and stays unverified (no authority publishes 217's climb
       // and time). Line, distance, climb, time and profile: data/verified-trail-overrides.json (routeLine).
+      // Sealed 3 December 2026 on the owner's decision: climb measured by ORMA from the 25 m EU-DEM (697 m),
+      // time from CAI Veneto (2 h 45 to 3 h up, about 2 h down); photo is an ORMA moderator upload of the lake.
       // Dog rules: Auronzo publishes none (national rule); Cortina police regulation Art. 36 (lead in public
       // areas) for the last stretch; Natura 2000 IT3230081 (national lead rule).
-      ormaVerified: false,
       area: "Val d'Ansiei – Lago di Sorapis",
       source: 'https://www.openstreetmap.org/relation/3985800',
       sourceLinks: [
@@ -26180,7 +26539,31 @@
         { label: 'Dolomiti.it, Sorapis Lake: the 217 approach has no ladders or cables', url: 'https://www.dolomiti.it/en/rivers-lakes-waterfalls/sorapis-lake-where-it-is-and-how-to-get-there', categories: ['exposure', 'surfaceHazards'] },
         { label: 'Bagaglio Leggero, Lago di Sorapis by path 217 (walked, updated 2024)', url: 'https://www.bagaglioleggero.it/lago-di-sorapis-rifugio-vandelli-217/', categories: ['exposure', 'surfaceHazards'] }
       ],
-      verified: { categories: ['exposure', 'surfaceHazards'], sources: ['Dolomiti.it, Sorapis Lake', 'Bagaglio Leggero, path 217 walked'], date: '2026-11-06' },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-03',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: 'ORMA moderator upload: Lago di Sorapis under the Dito di Dio, the end point of the walk.',
+        route: 'CAI path 217 (OSM relation 3985800, operator CAI, grade E) from Federa Vecia to Rifugio Vandelli, then 0.14 km of the lakeshore path, and back the same way: 8.9 km.',
+        routeNumbers: 'CAI 217 all the way; near Rifugio Vandelli keep off path 215 towards Passo Tre Croci.',
+        mapPoints: 'Start by the former Albergo Cristallo (Dolomitibus stop); Rifugio Vandelli at km 4.3; no drinking water on the way.',
+        elevation: 'No authority publishes a climb for 217: measured by ORMA from the 25 m EU-DEM, 697 m up and down between 1,344 and 1,939 m. Time 5 h from CAI Veneto (2 h 45 to 3 h up plus about 2 h down; DIN 33466 gives 4 h 50).'
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          'Club Alpino Italiano, path 217 Federa Vecia – Rifugio A. Vandelli (OpenStreetMap relation 3985800)',
+          'Dolomiti.it, Sorapis Lake: path 217 has no ladders or cable-protected passages',
+          'Bagaglio Leggero, path 217 walked and described (updated 2024)',
+          'Comune di Auronzo di Cadore publishes no dog regulation online, so the national rule applies (Ministry of Health ordinance of 6 August 2013, extended to September 2027): a lead of at most 1.5 m and a muzzle carried',
+          'Comune di Cortina d’Ampezzo, police regulation Art. 36 (dogs on a lead in public areas)',
+          'Natura 2000 site IT3230081 (Gruppo Antelao – Marmarole – Sorapis): national lead rule',
+          'OpenStreetMap: surfaces, steps, water and the hut along the line'
+        ],
+        date: '2026-12-03'
+      },
       startPoint: { lat: 46.54689, lng: 12.2486, label: 'Start here, by the former Albergo Cristallo on the Auronzo–Misurina road (Dolomitibus stop Auronzo - Albergo Cristallo)' },
       routeSource: { name: 'Path 217, Federa Vecia to Rifugio Vandelli', provider: 'Waymarked Trails / OpenStreetMap', relation: 3985800, fetchedAt: '2026-11-06' },
       osmRelation: 3985800,
@@ -26219,7 +26602,7 @@
           }
         ]
       },
-      desc: "The quieter way to the turquoise Lago di Sorapis: CAI path 217 climbs from Federa Vecia in the Ansiei valley to Rifugio Vandelli and the lake, and back the same way, about 8.9 km with some 660 m of climb. Unlike path 215 from Passo Tre Croci, there are no metal ladders or wire ropes. It is a steep walk all the same: after the forest, the path climbs rocky steps beside the cliff below the lake, with a short, fairly exposed ledge where you may need your hands.\n\nThere is no dog rule from Auronzo online, so the national rule applies, and most of the walk lies in the Natura 2000 site of the Antelao, Marmarole and Sorapiss: a lead of at most 1.5 m and a muzzle carried. Cortina's police regulation keeps dogs on a lead at the lake end too.",
+      desc: "The quieter way to the turquoise Lago di Sorapis: CAI path 217 climbs from Federa Vecia in the Ansiei valley to Rifugio Vandelli and the lake, and back the same way, about 8.9 km with some 700 m of climb. Unlike path 215 from Passo Tre Croci, there are no metal ladders or wire ropes. It is a steep walk all the same: after the forest, the path climbs rocky steps beside the cliff below the lake, with a short, fairly exposed ledge where you may need your hands.\n\nThere is no dog rule from Auronzo online, so the national rule applies, and most of the walk lies in the Natura 2000 site of the Antelao, Marmarole and Sorapiss: a lead of at most 1.5 m and a muzzle carried. Cortina's police regulation keeps dogs on a lead at the lake end too.",
       tips: "A walk for a fit, sure-footed dog used to rocky climbs: on the rock steps by the waterfall cliff a dog may need a hand, and on the short ledge keep your dog close on a short lead. Turn back if your dog is unsure. Carry all the water you need: there is no reliable water on the way, and Rifugio Vandelli is closed out of season (it reopens on 20 June 2027). Start early: the lake is very busy in summer."
     },
     'osm-7424683': {
