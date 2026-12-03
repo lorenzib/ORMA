@@ -1,7 +1,9 @@
 // APT Valsugana e Lagorai batch 1 (backoffice scouting lane, queue row 22, run 47107657225 of 3 December 2026):
 // the Passo 5 Croci loop from Ponte Conseria in the Val Campelle, the Rifugio Sette Selle from Palù del Fersina,
 // and the malghe of the upper Val Calamento from Malga Valtrighetta; from run 47116058964 the Lago di Erdemolo from
-// Frotten and the malghe loop around the Verle hill on the Vezzena plateau. None is a winter walk (quota 33% before).
+// Frotten and the malghe loop around the Verle hill on the Vezzena plateau; from run 47126065700 the Fontanazzo
+// reserve loop at Selva di Grigno (257 m), the batch's one winter walk (quota 33% before).
+// Also from run 47126065700: Val di Caldenave trek (21348133) follows SAT 332 (cords) and is held.
 // Also from run 47116058964: Malga Conseria (21348042) shares 82% of its line with the 5 Croci loop and is not built;
 // Rifugio Carlettini – Caldenave (21333889) follows the same SAT 332 as Val di Caldenave (cords) and is held;
 // Percorso di Fradea (14255652) is a photo-only hold (sheet row 402).
@@ -406,6 +408,84 @@ const walks = [
       ],
     },
   },
+  {
+    id: 'valsugana-riserva-fontanazzo-selva',
+    oa: 8371518,
+    source: VALSUGANA,
+    name: 'The ponds of the Fontanazzo nature reserve at Selva di Grigno',
+    slug: 'riserva-naturale-fontanazzo-selva-di-grigno',
+    gloss: 'a short, flat loop on the valley floor at Selva di Grigno through the Fontanazzo nature reserve, a wetland of alder and willow woods, springs and restored ponds beside the river Brenta',
+    pageName: 'Riserva Naturale Provinciale Fontanazzo',
+    loop: true,
+    quote: 'Facile · Distanza 1,9 km · Durata 1:05 h · Salita 23 m · Discesa 6 m · Punto più alto 264 m · Punto più basso 257 m',
+    area: 'Selva di Grigno – Fontanazzo reserve – river Brenta',
+    km1: 1.9,
+    distance: 1.9,
+    elevation: 23,
+    hours: '1.1',
+    comment: 'A loop as the board draws it (1.9 km, 23 m up, 6 m down, 1:05 h, Facile, T: tourist path); drawn 1.92 km. The page also mentions a longer 4.3 km visitor path partly outside the reserve; the board’s figures and line are the 1.9 km loop, which is what is built. The page gives no step-by-step directions; the landmark directions follow the drawn line on OSM (the reserve path, the gravel track, the Località Selva lane). Commune: Grigno (Nominatim). Dogs: the Riserva naturale provinciale Fontanazzo (Delibera GP 279 of 18 January 1994, also a Natura 2000 site) forbids letting dogs or other pets roam free (“lasciare vagare cani o altri animali domestici”), Provincia autonoma di Trento page on the reserve’s allowed activities and bans: dogs on a lead. Roads: Località Selva 650 m (unclassified, 34%, also the Valsugana cycle route), under half the walk, no tertiary-or-bigger road; the rest path 940 m and gravel track 330 m. OSM sac_scale none. Shade 38% on OSM woods (full forest relations, clearings excluded). Altitude 257–264 m: a winter walk, hot in summer. Photo: a pond in the reserve, Commons, 16 m from the line.',
+    startLabel: 'Selva di Grigno, at the edge of the hamlet by the reserve, the published start',
+    guidance: {
+      mode: 'landmarks',
+      start: 'Leave the SS47 Valsugana road at the Grigno exit and follow the signs for Selva di Grigno; park near one of the two reserve entrances or in the hamlet of Selva.',
+      sequence: 'From the edge of Selva take the reserve’s visitor path into the Fontanazzo wetland and follow it for about a kilometre through the alder and willow woods, past the ponds and the information boards. Come out onto the gravel track and follow it for about 300 m, then turn back to Selva along the Località Selva lane, which is also the Valsugana cycle route.',
+      switches: 'The visitor path through the Fontanazzo reserve from Selva; the gravel track out of the reserve; the Località Selva lane back to the start.',
+    },
+    routeNumbers: 'From the edge of Selva di Grigno on the visitor path through the Fontanazzo reserve past the ponds, then the gravel track, and back to Selva along the Località Selva lane.',
+    shapeNote: 'A loop, as APT Valsugana e Lagorai draws it: through the reserve and back to Selva di Grigno (1.9 km, about an hour).',
+    elevationText: 'Official: 1.9 km loop, 23 m up and 6 m down, 1:05 h, Facile, between 257 m and 264 m (APT Valsugana e Lagorai on Outdooractive).',
+    photo: {
+      platform: 'commons', licence: 'CC BY-SA 4.0', licenceUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+      ...img('trentino-8371518.jpg'),
+      file: 'Biotopo Fontanazzo stagno.jpg',
+      creator: 'Renros',
+      date: '22 June 2018',
+      distance: 16,
+      credit: 'One of the ponds of the Fontanazzo nature reserve at Selva di Grigno',
+      alt: 'A still green pond fringed with reeds and young birch and alder trees, with a grassy bank in front and steep wooded mountain slopes behind',
+    },
+    shade: 38,
+    heat: 'high',
+    hazards: [
+      'The reserve bans letting dogs roam free: keep your dog on a lead for the whole walk',
+      'The way back follows the Località Selva lane, also the Valsugana cycle route: keep your dog on a short lead and to the side for bikes and cars',
+      'Keep your dog out of the ponds and channels: they are protected habitat for nesting water birds',
+      'The valley floor gets hot in summer: walk early or late, or come in the cooler months',
+    ],
+    terrainType: 'Flat paths, gravel track and a quiet lane',
+    shadeDesc: 'Partly shaded: alder and willow woods along the path, open meadows and lane on the way back.',
+    terrainDesc: 'A short, flat walk on the floor of the Valsugana near Grigno, through the Fontanazzo nature reserve, a wetland of springs, channels and ponds beside the river Brenta. Drained in the 1950s, it was restored in 2003 with new ponds and channels, and its alder and willow woods shelter many water birds. Information boards and bird-watching points line the path. Easy for everyone.',
+    waterDesc: 'The page lists no fountain or place to eat on the loop. Bring water and a bowl for your dog, but keep it out of the ponds.',
+    tips: 'Park at Selva di Grigno: 1.9 km round, about an hour, flat. Good all year, best in spring and autumn, and a mild winter walk; hot on summer afternoons.',
+    desc: 'A short, flat loop through the Fontanazzo wetland reserve at Selva di Grigno, past restored ponds, springs and alder woods beside the Brenta, with dogs on a lead. 1.9 km, about an hour.',
+    dogNotes: 'Dogs must be kept on a lead in the Fontanazzo reserve, which bans letting them roam free.',
+    sources: ['Provincia autonoma di Trento, “Riserva naturale provinciale Fontanazzo: attività ammesse e divieti” (no letting dogs or other pets roam free)'],
+    links: [{ label: 'Provincia autonoma di Trento, Riserva naturale provinciale Fontanazzo: attività ammesse e divieti', url: 'https://www.provincia.tn.it/News/Approfondimenti/Riserva-naturale-provinciale-Fontanazzo-attivita-ammesse-e-divieti' }],
+    line: { km: 1.9, ascent: 23, time: '1:05' },
+    itName: 'Gli stagni della Riserva naturale del Fontanazzo a Selva di Grigno',
+    it: {
+      gloss: 'un breve anello in piano sul fondovalle a Selva di Grigno nella Riserva naturale del Fontanazzo, una zona umida di boschi di ontani e salici, sorgenti e stagni ripristinati accanto al fiume Brenta',
+      desc: 'Un breve anello in piano nella riserva umida del Fontanazzo a Selva di Grigno, tra stagni ripristinati, sorgenti e boschi di ontani accanto al Brenta, con il cane al guinzaglio. 1,9 km, circa un’ora.',
+      tips: 'Parcheggia a Selva di Grigno: 1,9 km ad anello, circa un’ora, in piano. Adatto tutto l’anno, meglio in primavera e autunno, e una mite passeggiata invernale; caldo nei pomeriggi d’estate.',
+      terrainType: 'Sentieri in piano, strada sterrata e una stradina tranquilla',
+      shadeDesc: 'In parte all’ombra: boschi di ontani e salici lungo il sentiero, prati aperti e stradina al ritorno.',
+      terrainDesc: 'Una breve passeggiata in piano sul fondovalle della Valsugana vicino a Grigno, nella Riserva naturale del Fontanazzo, una zona umida di sorgenti, canali e stagni accanto al fiume Brenta. Prosciugata negli anni Cinquanta, è stata rinaturalizzata nel 2003 con nuovi stagni e canali, e i suoi boschi di ontani e salici ospitano molti uccelli acquatici. Lungo il sentiero ci sono tabelle e punti di osservazione. Facile per tutti.',
+      waterDesc: 'La pagina non indica fontane o punti di ristoro lungo l’anello. Porta acqua e una ciotola per il cane, ma tienilo fuori dagli stagni.',
+      dogNotes: 'Nella riserva del Fontanazzo i cani vanno tenuti al guinzaglio: è vietato lasciarli vagare.',
+      startLabel: 'Selva di Grigno, al margine della frazione presso la riserva, la partenza indicata',
+      alt: 'Uno stagno verde e immobile orlato di canne e giovani betulle e ontani, con una riva erbosa davanti e ripidi pendii montani boscosi sullo sfondo',
+      credit: 'Uno degli stagni della Riserva naturale del Fontanazzo a Selva di Grigno',
+      start: 'Esci dalla SS47 della Valsugana a Grigno e segui le indicazioni per Selva di Grigno; parcheggia vicino a uno dei due ingressi della riserva o nella frazione di Selva.',
+      sequence: 'Dal margine di Selva prendi il sentiero di visita nella zona umida del Fontanazzo e seguilo per circa un chilometro tra i boschi di ontani e salici, oltre gli stagni e le tabelle. Esci sulla strada sterrata e seguila per circa 300 m, poi torna a Selva lungo la stradina di Località Selva, che è anche la ciclabile della Valsugana.',
+      switches: 'Il sentiero di visita nella riserva del Fontanazzo da Selva; la strada sterrata fuori dalla riserva; la stradina di Località Selva fino alla partenza.',
+      hazards: [
+        'Nella riserva è vietato lasciar vagare i cani: tieni il cane al guinzaglio per tutto il giro',
+        'Il ritorno segue la stradina di Località Selva, che è anche la ciclabile della Valsugana: tieni il cane al guinzaglio corto e di lato per bici e auto',
+        'Tieni il cane fuori da stagni e canali: sono habitat protetti per gli uccelli acquatici che vi nidificano',
+        'D’estate il fondovalle è caldo: cammina presto o tardi, o vieni nei mesi più freschi',
+      ],
+    },
+  },
 ];
 
 for (const w of walks) {
@@ -419,9 +499,9 @@ for (const w of walks) {
 }
 
 module.exports = {
-  batch: 'APT Valsugana e Lagorai batch 1 (Passo 5 Croci, Rifugio Sette Selle, Val Calamento, Lago di Erdemolo, Vezzena)',
+  batch: 'APT Valsugana e Lagorai batch 1 (Passo 5 Croci, Rifugio Sette Selle, Val Calamento, Lago di Erdemolo, Vezzena, Fontanazzo)',
   at: '2026-12-03T13:00:00.000Z',
   source: { ...VALSUGANA, tag: 'tourist board', header: () => 'APT Valsugana e Lagorai batch 1, board walks on Outdooractive (backoffice scouting lane, queue row 22)' },
-  countNote: 'with five Trentino walks from APT Valsugana e Lagorai: the Passo 5 Croci loop from Ponte Conseria, the Rifugio Sette Selle from Palù del Fersina, the malghe of the upper Val Calamento, the Lago di Erdemolo from Frotten, and the malghe loop around the Verle hill on the Vezzena plateau.',
+  countNote: 'with six Trentino walks from APT Valsugana e Lagorai: the Passo 5 Croci loop from Ponte Conseria, the Rifugio Sette Selle from Palù del Fersina, the malghe of the upper Val Calamento, the Lago di Erdemolo from Frotten, the malghe loop around the Verle hill on the Vezzena plateau, and the ponds of the Fontanazzo reserve at Selva di Grigno.',
   walks,
 };

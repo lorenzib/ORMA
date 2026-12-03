@@ -10961,6 +10961,18 @@
         "highPoint": 1993
       }
     },
+    "valsugana-riserva-fontanazzo-selva": {
+      "highPoint": 266,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 266
+      }
+    },
     "valsugana-vezzena-anello-verle": {
       "highPoint": 1491,
       "snow": {

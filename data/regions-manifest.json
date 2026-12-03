@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T14:18:57.631Z",
+  "generatedAt": "2026-12-03T14:53:05.703Z",
   "regions": {
     "dolomites": {
-      "trailCount": 421,
-      "trails": "data/regions/dolomites-trails.js?v=b1cfdd13f634",
+      "trailCount": 422,
+      "trails": "data/regions/dolomites-trails.js?v=25bf4a28cbd2",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -426,6 +426,7 @@
         "valsugana-malghe-alta-val-calamento": "data/trail-details/valsugana-malghe-alta-val-calamento.js?v=4cb4d9507426",
         "valsugana-lago-di-erdemolo-frotten": "data/trail-details/valsugana-lago-di-erdemolo-frotten.js?v=17006ca0ce4d",
         "valsugana-vezzena-anello-verle": "data/trail-details/valsugana-vezzena-anello-verle.js?v=54f0d531448c",
+        "valsugana-riserva-fontanazzo-selva": "data/trail-details/valsugana-riserva-fontanazzo-selva.js?v=37429cd2f92b",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1264,6 +1265,7 @@
     "valsugana-malghe-alta-val-calamento": "dolomites",
     "valsugana-lago-di-erdemolo-frotten": "dolomites",
     "valsugana-vezzena-anello-verle": "dolomites",
+    "valsugana-riserva-fontanazzo-selva": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2305,6 +2307,7 @@
     "valsugana-malghe-alta-val-calamento": "alta-val-calamento-malga-cagnon",
     "valsugana-lago-di-erdemolo-frotten": "frotten-maso-erdemolo-lago-di-erdemolo",
     "valsugana-vezzena-anello-verle": "altopiano-di-vezzena-anello-del-verle",
+    "valsugana-riserva-fontanazzo-selva": "riserva-naturale-fontanazzo-selva-di-grigno",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3037,6 +3040,7 @@
     "alta-val-calamento-malga-cagnon": "valsugana-malghe-alta-val-calamento",
     "frotten-maso-erdemolo-lago-di-erdemolo": "valsugana-lago-di-erdemolo-frotten",
     "altopiano-di-vezzena-anello-del-verle": "valsugana-vezzena-anello-verle",
+    "riserva-naturale-fontanazzo-selva-di-grigno": "valsugana-riserva-fontanazzo-selva",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

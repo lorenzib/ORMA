@@ -11401,6 +11401,23 @@
       }
     },
     {
+      "id": "valsugana-riserva-fontanazzo-selva",
+      "approvedReviewId": "commons-valsugana-riserva-fontanazzo-selva-on-route",
+      "approvedAt": "2026-12-03T13:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-8371518.jpg",
+        "heroImage": "images/trails/trentino-8371518.jpg",
+        "imageAlt": "A still green pond fringed with reeds and young birch and alder trees, with a grassy bank in front and steep wooded mountain slopes behind",
+        "imageCredit": "One of the ponds of the Fontanazzo nature reserve at Selva di Grigno",
+        "imageCreditText": "One of the ponds of the Fontanazzo nature reserve at Selva di Grigno by Renros",
+        "imageCreator": "Renros",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Biotopo_Fontanazzo_stagno.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valsugana-vezzena-anello-verle",
       "approvedReviewId": "commons-valsugana-vezzena-anello-verle-on-route",
       "approvedAt": "2026-12-03T13:00:00.000Z",

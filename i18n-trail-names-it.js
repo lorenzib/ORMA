@@ -592,6 +592,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "valsugana-malghe-alta-val-calamento": "Le malghe dell’alta Val Calamento, da Malga Valtrighetta",
   "valsugana-passo-5-croci-conseria": "Anello del Passo 5 Croci da Ponte Conseria in Val Campelle",
   "valsugana-rifugio-sette-selle-palu": "Da Palù del Fersina al Rifugio Sette Selle",
+  "valsugana-riserva-fontanazzo-selva": "Gli stagni della Riserva naturale del Fontanazzo a Selva di Grigno",
   "valsugana-vezzena-anello-verle": "Giro delle malghe attorno al Verle sull’Altopiano di Vezzena",
   "valsusa-bruzolo-anello-chiotetti": "Anello dei Chiotetti a Bruzolo",
   "valsusa-condove-sentiero-dei-morti": "Il Sentiero dei Morti da Mocchie a Lajetto",

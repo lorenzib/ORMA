@@ -609,6 +609,7 @@
     'valsugana-malghe-alta-val-calamento': "The malghe of the upper Val Calamento, from Malga Valtrighetta",
     'valsugana-passo-5-croci-conseria': "Passo 5 Croci loop from Ponte Conseria in the Val Campelle",
     'valsugana-rifugio-sette-selle-palu': "From Palù del Fersina to the Rifugio Sette Selle",
+    'valsugana-riserva-fontanazzo-selva': "The ponds of the Fontanazzo nature reserve at Selva di Grigno",
     'valsugana-vezzena-anello-verle': "The malghe loop around the Verle hill on the Vezzena plateau",
     'valsusa-bruzolo-anello-chiotetti': "Chiotetti Loop, Bruzolo",
     'valsusa-chianocco-orrido-chouque': "Orrido and Chouqué di Margrit, Chianocco",
