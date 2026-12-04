@@ -258,6 +258,14 @@
         `<button type="button" data-recommendation-download disabled>${esc(tr('recommendation.action.offlineUnavailable', 'Offline map unavailable'))}</button>` +
       '</div>';
     root.hidden = false;
+    // Wide screens show the same reasons as rows under the facts (option B,
+    // 4 Dec); CSS hides the copy in the card there and this one on phones.
+    const reasonsSlot = document.getElementById('tpReasons');
+    if(reasonsSlot){
+      const rows = breakdown(view, tr);
+      reasonsSlot.innerHTML = rows;
+      reasonsSlot.hidden = !rows;
+    }
 
     renderGuideLinks(recommendation);
     // The answer sits under the trail name, so a phone shows it without
