@@ -6145,6 +6145,14 @@
       "quote": "Mittel · Strecke 7,1 km · Dauer 2:55 h · Aufstieg 617 hm · Abstieg 617 hm · “Der Ederplan ist ein wunderschöner Aussichtsberg mit Blick ins Mölltal, Lienz und die Dolomiten.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-04T18:00:00.000Z"
+    },
+    "limone-sentiero-del-sole": {
+      "url": "https://www.outdooractive.com/it/r/800216343",
+      "publisher": "Visit Limone sul Garda (Consorzio Turistico Limonese, the town tourist office, on Outdooractive)",
+      "name": "Sentiero del sole e ciclabile del Garda",
+      "quote": "Distanza 10,2 km · Durata 3:35 h · Salita 249 m · Discesa 244 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T15:00:00.000Z"
     }
   }
 }

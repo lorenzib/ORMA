@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "limone-sentiero-del-sole",
+  "distanceKm": 10.2,
+  "ascentM": 249,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 71
+    },
+    {
+      "km": 0.8,
+      "elev": 104
+    },
+    {
+      "km": 1.6,
+      "elev": 104
+    },
+    {
+      "km": 2.3,
+      "elev": 143
+    },
+    {
+      "km": 3.1,
+      "elev": 135
+    },
+    {
+      "km": 3.9,
+      "elev": 89
+    },
+    {
+      "km": 4.7,
+      "elev": 143
+    },
+    {
+      "km": 5.4,
+      "elev": 114
+    },
+    {
+      "km": 6.2,
+      "elev": 198
+    },
+    {
+      "km": 7,
+      "elev": 213
+    },
+    {
+      "km": 7.8,
+      "elev": 201
+    },
+    {
+      "km": 8.6,
+      "elev": 120
+    },
+    {
+      "km": 9.3,
+      "elev": 105
+    },
+    {
+      "km": 10.1,
+      "elev": 98
+    },
+    {
+      "km": 10.2,
+      "elev": 71
+    }
+  ]
+}

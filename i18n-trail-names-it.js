@@ -316,6 +316,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "liguria-genova-righi-trensasco": "Dal Righi a Trensasco, andata e ritorno",
   "liguria-masone-forte-geremia": "Anello della Cascata del Serpente e del Forte Geremia da Masone",
   "liguria-portofino-vetta-paraggi-loop": "Anello da Portofino Vetta per Paraggi e Portofino",
+  "limone-sentiero-del-sole": "Il Sentiero del Sole e la ciclopedonale sul Garda a Limone",
   "lombardia-bergamo-colle-maresana": "Da Bergamo al Colle della Maresana, andata e ritorno",
   "lombardia-reggetto-piani-di-artavaggio": "Da Reggetto ai Piani di Artavaggio, andata e ritorno",
   "luesen-panoramaweg": "Sentiero panoramico di Luson",

@@ -33,6 +33,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 ## Roads (hamlet lanes rule, 18 Nov)
 - Quiet asphalt lanes (OSM `unclassified`, `residential`, `service`) are fine for up to half the walk.
 - A walk with 300 m or more on tertiary or bigger roads is held. Crossings are fine.
+- **Road stretches add up (owner, 4 Dec 2026):** the 300 m limit counts all tertiary-or-bigger road stretches together, even when no single stretch reaches 300 m (Giro del Colle di Tenna: 220 + 250 + 90 m on the SP16 = 560 m, held).
 - An all-asphalt walk is held.
 - Held under this rule on 2 Dec 2026: Tegna (Locarno), 300 m on a secondary road; Via del Ceneri (Lugano), lanes 51% of the walk.
 - **Flat winter walks on lanes (owner, 4 Dec 2026):** a flat winter walk mostly on quiet paved lanes may go over the half. The walk says so (“mostly on quiet paved lanes”) in its text and dog notes. Tertiary or bigger roads still hold the walk at 300 m or more. First case: the plain of Gemona (VisitGemona), lanes 62%.
@@ -43,6 +44,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - Exception: a short T3 pitch of about 70 m inside an otherwise T2 walk passes with a caution line naming the pitch (owner, 3 Dec 2026: Auernig ridge walk). Longer T3 still holds.
 - A side trip may be named by the place it leads into ("into the castle park and back") when the official text names that place (owner, 3 Dec 2026: Schloss Weißenstein).
 - Iron ladders or chains on the route hold the walk like T3 (Valle del Salto, Locarno, 2 Dec 2026).
+- **Safety cords (owner, 4 Dec 2026):** an official page that says exposed stretches are protected with safety cords (“cordini di sicurezza”) holds the walk, even when the sentence reads as stock text (Val di Caldenave, Pizzo di Levico).
 - **Dead-end via ferrata spur (owner, 3 Dec 2026):** a short dead-end spur to a via ferrata (or a T3+ stretch) on an official line is cut from the drawing. Build the walk with figures measured on the trimmed line and a caution line telling walkers not to take the spur (Ischiazza, Val di Cembra). A hard stretch on the through-route still holds the walk.
 
 ## One way (12 and 16 Nov, 1 Dec)

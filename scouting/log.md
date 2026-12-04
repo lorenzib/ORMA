@@ -6,3 +6,4 @@ One line per run, newest last: date, pool, funnel (tours → drawn clean → pas
 - 2026-12-03 · Tourismusverein Kiens + San Vigilio Dolomites + 2 Bruneck leftovers (laptop) · 33 → 18 → 6 → 4 · lorenzib/ORMA#1836 (built)
 - 2026-12-03 · Turismo Valle Sabbia e Lago d’Idro, queue row 96 (laptop) · 25 → 3 drawn clean (2 under walkedTwice) → 2 → 1 · scout/valle-sabbia-1 (built: Idro–Anfo lakeside path)
 - 2026-12-04 · VisitGemona, queue row 102 (laptop) · 5 → 3 drawn clean (3 under walkedTwice) → 1 (lanes over half allowed, owner 4 Dec) → 1 · scout/gemona-2 (built: La piana di Gemona)
+- 2026-12-04 · Visit Limone sul Garda, queue row 71 (laptop) · 19 → 8 in size → 3 drawn clean (+1 under walkedTwice/sideTrips) → 1 (+1 owner call) → 1 · scout/limone-1 (built: Sentiero del Sole e ciclabile del Garda)

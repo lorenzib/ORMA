@@ -256,6 +256,7 @@
     ['Riva di Solto / Lake Iseo', 45.7710, 10.0400, 'Lake Iseo', 'lombardy', 'bergamo'],
     ['Tignale', 45.7390, 10.7180, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     ['Tremosine sul Garda', 45.7730, 10.7560, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
+    ['Limone sul Garda', 45.8130, 10.7930, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     ['Corteno Golgi / Valle Camonica', 46.1670, 10.2440, 'Valle Camonica', 'lombardy', 'brescia'],
     ['Ponte di Legno / Valle Camonica', 46.2600, 10.5100, 'Valle Camonica', 'lombardy', 'brescia'],
     ['Toscolano Maderno', 45.6400, 10.6070, 'Alto Garda Bresciano', 'lombardy', 'brescia'],

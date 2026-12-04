@@ -568,8 +568,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 794 and 792 with the first walks round Lienz: once round the
     // Tristacher See below the Lienz Dolomites, and the Ederplan round from
     // Stronach, which looks across at them.
-    expect(catalogue).toHaveLength(794);
-    expect(currentSiteTrails(catalogue)).toHaveLength(792);
+    // Then 795 and 793 with the Sentiero del Sole at Limone sul Garda, out
+    // on the suspended cycle path and back along the slope.
+    expect(catalogue).toHaveLength(795);
+    expect(currentSiteTrails(catalogue)).toHaveLength(793);
   });
 
   test('requires the artwork the public trail page needs',()=>{
