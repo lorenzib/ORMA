@@ -64,11 +64,11 @@ describe('where it is used', () => {
 });
 
 describe('featured this week', () => {
-  test('rotates through launch-region collections only (no paused FR/CH/AT weeks)', () => {
+  test('rotates through launch-region collections only (no paused FR/CH/AT/DE weeks)', () => {
     const src = fs.readFileSync(path.join(__dirname, 'homepage-search.js'), 'utf8');
-    expect(src).toContain("var PAUSED_FEATURE_COUNTRIES = ['FR', 'CH', 'AT'];");
+    expect(src).toContain("var PAUSED_FEATURE_COUNTRIES = ['FR', 'CH', 'AT', 'DE'];");
     const collections = require('./collections-data').all();
-    const featured = collections.filter(c => !['FR', 'CH', 'AT'].includes(c.countryCode));
+    const featured = collections.filter(c => !['FR', 'CH', 'AT', 'DE'].includes(c.countryCode));
     expect(featured.length).toBeGreaterThan(0);
     expect(featured.some(c => c.id === 'savoy-hot-day')).toBe(false);
   });
