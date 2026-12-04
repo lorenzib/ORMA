@@ -593,28 +593,6 @@
       }
     },
     {
-      "trailId": "geotrail-bulla",
-      "name": "Geotrail Bula / Pufels / Bulla",
-      "origin": "curated",
-      "publicRecordPresent": true,
-      "modernGraduationVerified": false,
-      "externalRelationId": null,
-      "campaignState": "source-identity-required",
-      "priorityScore": 304,
-      "baselineBlockers": [
-        "route-source-identity-unresolved",
-        "review-date-missing",
-        "claim-sources-missing",
-        "category-review-incomplete"
-      ],
-      "existing": {
-        "reviewedAt": null,
-        "sourceCount": 0,
-        "pathPointCount": 151,
-        "reviewedCategories": []
-      }
-    },
-    {
       "trailId": "lago-braies",
       "name": "Lago di Braies Loop",
       "origin": "curated",
@@ -2153,30 +2131,6 @@
       }
     },
     {
-      "trailId": "osm-11814895",
-      "name": "Kofelrunde",
-      "origin": "imported",
-      "publicRecordPresent": true,
-      "modernGraduationVerified": false,
-      "externalRelationId": "relation/11814895",
-      "campaignState": "identity-check-queued",
-      "priorityScore": 221,
-      "baselineBlockers": [
-        "review-date-missing",
-        "claim-sources-missing",
-        "shadeCoverage-unknown",
-        "heatRisk-unknown",
-        "exposure-unknown",
-        "category-review-incomplete"
-      ],
-      "existing": {
-        "reviewedAt": null,
-        "sourceCount": 0,
-        "pathPointCount": 17,
-        "reviewedCategories": []
-      }
-    },
-    {
       "trailId": "osm-11795103",
       "name": "Kranterrunde",
       "origin": "imported",
@@ -2921,30 +2875,6 @@
       }
     },
     {
-      "trailId": "osm-11792795",
-      "name": "Rundweg Ölberg",
-      "origin": "imported",
-      "publicRecordPresent": true,
-      "modernGraduationVerified": false,
-      "externalRelationId": "relation/11792795",
-      "campaignState": "identity-check-queued",
-      "priorityScore": 221,
-      "baselineBlockers": [
-        "review-date-missing",
-        "claim-sources-missing",
-        "shadeCoverage-unknown",
-        "heatRisk-unknown",
-        "exposure-unknown",
-        "category-review-incomplete"
-      ],
-      "existing": {
-        "reviewedAt": null,
-        "sourceCount": 0,
-        "pathPointCount": 19,
-        "reviewedCategories": []
-      }
-    },
-    {
       "trailId": "osm-12142337",
       "name": "Rundweg Peitlerkofel",
       "origin": "imported",
@@ -3013,30 +2943,6 @@
         "reviewedAt": null,
         "sourceCount": 0,
         "pathPointCount": 152,
-        "reviewedCategories": []
-      }
-    },
-    {
-      "trailId": "osm-12044077",
-      "name": "Rundweg Schmieden",
-      "origin": "imported",
-      "publicRecordPresent": true,
-      "modernGraduationVerified": false,
-      "externalRelationId": "relation/12044077",
-      "campaignState": "identity-check-queued",
-      "priorityScore": 221,
-      "baselineBlockers": [
-        "review-date-missing",
-        "claim-sources-missing",
-        "shadeCoverage-unknown",
-        "heatRisk-unknown",
-        "exposure-unknown",
-        "category-review-incomplete"
-      ],
-      "existing": {
-        "reviewedAt": null,
-        "sourceCount": 0,
-        "pathPointCount": 26,
         "reviewedCategories": []
       }
     },
@@ -3233,30 +3139,6 @@
       }
     },
     {
-      "trailId": "osm-19661726",
-      "name": "Sentier pédestre des Graniteurs",
-      "origin": "imported",
-      "publicRecordPresent": true,
-      "modernGraduationVerified": false,
-      "externalRelationId": "relation/19661726",
-      "campaignState": "identity-check-queued",
-      "priorityScore": 221,
-      "baselineBlockers": [
-        "review-date-missing",
-        "claim-sources-missing",
-        "shadeCoverage-unknown",
-        "heatRisk-unknown",
-        "exposure-unknown",
-        "category-review-incomplete"
-      ],
-      "existing": {
-        "reviewedAt": null,
-        "sourceCount": 0,
-        "pathPointCount": 25,
-        "reviewedCategories": []
-      }
-    },
-    {
       "trailId": "osm-13528390",
       "name": "Sentiero del Sabadalt",
       "origin": "imported",
@@ -3421,30 +3303,6 @@
         "reviewedAt": null,
         "sourceCount": 0,
         "pathPointCount": 262,
-        "reviewedCategories": []
-      }
-    },
-    {
-      "trailId": "osm-12182516",
-      "name": "Timpfler Rundweg",
-      "origin": "imported",
-      "publicRecordPresent": true,
-      "modernGraduationVerified": false,
-      "externalRelationId": "relation/12182516",
-      "campaignState": "identity-check-queued",
-      "priorityScore": 221,
-      "baselineBlockers": [
-        "review-date-missing",
-        "claim-sources-missing",
-        "shadeCoverage-unknown",
-        "heatRisk-unknown",
-        "exposure-unknown",
-        "category-review-incomplete"
-      ],
-      "existing": {
-        "reviewedAt": null,
-        "sourceCount": 0,
-        "pathPointCount": 18,
         "reviewedCategories": []
       }
     },
@@ -3636,29 +3494,6 @@
         "reviewedAt": null,
         "sourceCount": 0,
         "pathPointCount": 116,
-        "reviewedCategories": []
-      }
-    },
-    {
-      "trailId": "osm-14987412",
-      "name": "Sentier du Four",
-      "origin": "imported",
-      "publicRecordPresent": true,
-      "modernGraduationVerified": false,
-      "externalRelationId": "relation/14987412",
-      "campaignState": "identity-check-queued",
-      "priorityScore": 220,
-      "baselineBlockers": [
-        "review-date-missing",
-        "claim-sources-missing",
-        "shadeCoverage-unknown",
-        "heatRisk-unknown",
-        "category-review-incomplete"
-      ],
-      "existing": {
-        "reviewedAt": null,
-        "sourceCount": 0,
-        "pathPointCount": 105,
         "reviewedCategories": []
       }
     },

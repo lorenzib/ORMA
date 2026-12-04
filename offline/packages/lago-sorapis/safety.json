@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lago-sorapis",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.9,
+    "ascentM": 697,
+    "highestPointM": 1939,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 46.54689,
+    "lng": 12.2486,
+    "label": "Start here, by the former Albergo Cristallo on the Auronzo–Misurina road (Dolomitibus stop Auronzo - Albergo Cristallo)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Parts of this walk are exposed; keep your dog close and on a short lead.",
+    "Steep rock steps where a dog may need a hand.",
+    "A short, fairly exposed ledge with no cable.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago di Sorapis Trail": "Sentiero del Lago di Sorapis",
+    "Start here, by the former Albergo Cristallo on the Auronzo–Misurina road (Dolomitibus stop Auronzo - Albergo Cristallo)": "Parti da qui, presso l'ex Albergo Cristallo sulla strada Auronzo–Misurina (fermata Dolomitibus Auronzo - Albergo Cristallo)",
+    "Steep rock steps where a dog may need a hand.": "Gradoni rocciosi ripidi dove il cane può aver bisogno di aiuto.",
+    "A short, fairly exposed ledge with no cable.": "Una breve cengia piuttosto esposta, senza cavo."
+  }
+}

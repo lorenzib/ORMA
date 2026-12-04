@@ -128,9 +128,6 @@
     "osm-20347406": {
       "gloss": "the partisans’ path"
     },
-    "osm-14987412": {
-      "gloss": "the oven path"
-    },
     "osm-14864704": {
       "gloss": "the Taillefer loop"
     },
@@ -227,11 +224,12 @@
     "osm-11790553": {
       "gloss": "the Steger Bühel round"
     },
-    "osm-11792795": {
-      "gloss": "the Mount of Olives circular walk"
-    },
-    "osm-11814895": {
-      "gloss": "the Kofel round"
+    "osm-11814834": {
+      "slug": "geotrail-bula-pufels-bulla",
+      "retired": [
+        "geotrail-bula-pufels-bulla-osm-11814834",
+        "geotrail-bulla"
+      ]
     },
     "osm-11816373": {
       "gloss": "the bunker path"
@@ -818,11 +816,6 @@
       "name": "Brunate churches loop",
       "slug": "brunate-churches-loop",
       "gloss": "the churches and the Volta lighthouse above Como"
-    },
-    "lario-pognana-lario-e-le-sculture-simposio": {
-      "name": "Pognana Lario sculpture walk",
-      "slug": "pognana-lario-sculpture-walk",
-      "gloss": "the 1986 sculptures between the village and the lake"
     },
     "lario-alla-ricerca-di-un-panorama-unico": {
       "name": "Brogno to the Nuvolone viewpoint",
@@ -3258,6 +3251,26 @@
       "name": "From Vì to the Göma pass",
       "slug": "vi-open-air-museum-goma-pass-and-back",
       "gloss": "a summer walk from the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows, past an open-air exhibition by a local artist, to the Göma pass under the Sas de Pütia, and back the same way"
+    },
+    "antholz-mittertaler-hoehenweg-loop": {
+      "name": "The Antholz Mittertal high walk loop",
+      "slug": "anterselva-di-mezzo-alta-via-malga-berger",
+      "gloss": "a loop above Anterselva di Mezzo on path 12: up past the Egger farms and the Klammbach waterfall to the Malga Berger, then along the Mittertaler Höhenweg through quiet woods with views over the Antholz valley, and back down the forest road below the Kumpflalm"
+    },
+    "antholz-vogelgrand-passo-stalle": {
+      "name": "The Vogelgrand from Passo Stalle",
+      "slug": "passo-stalle-vogelgrand",
+      "gloss": "a short summit walk from Passo Stalle, on the border between South Tyrol and East Tyrol: path 7 towards the Rotwand, then path 7a over a small bridge and steadily up grassy slopes to the Vogelgrand (2,277 m), with views of the Vedrette di Ries peaks, the Obersee and the Defereggen mountains, and back the same way"
+    },
+    "fiemme-malga-fraul-belvedere-anterivo": {
+      "name": "Malga Fraul and the viewpoint over Anterivo",
+      "slug": "malga-fraul-belvedere-anterivo",
+      "gloss": "an easy forest road from the Anterivo road above San Lugano, through spruce and bright larch woods past the monumental “Larice di confine” to the pastures of Malga Fraul, then ten minutes on to the viewpoint over the village of Anterivo, and back the same way"
+    },
+    "winter-carezza-baita-haeusler-sam": {
+      "name": "From the Lago di Carezza to the Häusler Sam hut in winter",
+      "slug": "lake-carezza-to-haeusler-sam-hut-winter",
+      "gloss": "a wide, well-prepared winter path from the snow-covered Lago di Carezza through the Latemar forest to the Häusler Sam hut, and back the same way"
     },
     "eggental-lago-di-carezza-baita-haeusler-sam": {
       "name": "From the Lago di Carezza to the Häusler Sam hut",

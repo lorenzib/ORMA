@@ -682,14 +682,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-10-28T06:00:00.000Z"
     },
-    "geotrail-bulla": {
-      "url": "https://www.suedtirol.info/de/de/erlebnisse-und-events/plp-erlebnisse/erlebnisse-suedtirol/pdp-erlebnisse.smgpoi989d38877e70605be1a85f34d9ce0f7c.geotrail-pufels.st--michael---kastelruth",
-      "publisher": "Seiser Alm Marketing (via Südtirol.info / IDM Südtirol)",
-      "name": "Geotrail Pufels",
-      "quote": "Die Wanderung startet beim Panider Sattel und führt der Beschilderung „Geotrail“ folgend über die alte Gemeindestraße nach Pufels und wieder zurück zum Ausgangspunkt.",
-      "foundBy": "orma-route-source-scout",
-      "verifiedAt": "2026-10-12T20:14:56.229Z"
-    },
     "giro-del-bulacia": {
       "url": "https://www.suedtirol.info/it/it/esperienze-eventi/plp-esperienze/esperienze-alto-adige/pdp-esperienze.smgpoi6af98cb6de2e22ce1ffbb5b17b729a38.giro-della-bullaccia.alpe-di-siusi",
       "publisher": "Alpe di Siusi Marketing via IDM Suedtirol (suedtirol.info)",
@@ -802,14 +794,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-10-28T08:00:00.000Z"
     },
-    "lario-pognana-lario-e-le-sculture-simposio": {
-      "url": "https://www.in-lombardia.it/itinerari/pognana-lario-e-le-sculture-simposio",
-      "publisher": "Regione Lombardia, in-Lombardia (itinerary by Lago di Como GAL)",
-      "name": "Percorso delle sculture: Simposio Internazionale di Scultura",
-      "quote": "Durata/Lunghezza 2h 4.20km · Dislivello Salita: 160m Discesa: 160m",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-10-27T23:00:00.000Z"
-    },
     "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza": {
       "url": "https://www.in-lombardia.it/itinerari/salendo-al-monte-scioscia-ad-ammirare-la-brianza",
       "publisher": "Regione Lombardia, in-Lombardia (itinerary by Lago di Como GAL)",
@@ -825,6 +809,14 @@
       "quote": "9,8 km · 612 m · 5 h · Sentiero per esperti · sentieri 443, 439, 464, 452",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-10-23T12:00:00.000Z"
+    },
+    "osm-10116283": {
+      "url": "https://hautesavoie.fr/wp-content/uploads/2024/05/Depliant-Glieres-Morette-A5-Francais-2024.pdf",
+      "publisher": "Département de la Haute-Savoie (Sites des Glières)",
+      "name": "Sentier historique Le maquis des Glières",
+      "quote": "Au centre du plateau des Glières, un nouveau sentier historique … Accès libre / Durée : 60 min",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-02T12:00:00.000Z"
     },
     "osm-10116380": {
       "url": "https://www.lac-annecy.com/itineraire-de-randonnee-pedestre/a-la-decouverte-du-plateau-des-glieres-filliere/",
@@ -1042,14 +1034,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-10-23T12:00:00.000Z"
     },
-    "osm-12044077": {
-      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428494",
-      "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
-      "name": "Rundweg Schmieden",
-      "quote": "CODE_NAME 'Rundweg Schmieden' (provincial hiking-trail register, routes-hikingtrails.11428494, 1,334 m)",
-      "foundBy": "orma-route-source-sweep",
-      "verifiedAt": "2026-10-23T21:00:00.000Z"
-    },
     "osm-12047303": {
       "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429497",
       "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
@@ -1226,6 +1210,14 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-10-23T12:00:00.000Z"
     },
+    "osm-12363235": {
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428434",
+      "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
+      "name": "Panoramaweg",
+      "quote": "Name 'Panoramaweg', path 7 (provincial hiking-trail register, routes-hikingtrails.11428434, 3,078 m)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T12:00:00.000Z"
+    },
     "osm-12371666": {
       "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11425908",
       "publisher": "Autonome Provinz Bozen (hiking-trail register)",
@@ -1249,6 +1241,14 @@
       "quote": "Strecke 8.5 Km Dauer 2h:40 min Aufstieg 448 m Abstieg 448 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-10-25T03:00:00.000Z"
+    },
+    "osm-21021130": {
+      "url": "https://www.explore-savoie.com/randonnees-et-balades/les-lacs-du-chardonnet-2384m-6228306/",
+      "publisher": "Tignes Information",
+      "name": "Les lacs du Chardonnet (2384m)",
+      "quote": "Durée moyenne 1H55 · Dénivelé cumulé positif 320m · Distance 5Km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T16:00:00.000Z"
     },
     "osm-12745924": {
       "url": "https://www.la-norma.fr/en/equipement/les-escaliers-walking-trail-la-norma/",
@@ -1753,6 +1753,14 @@
       "quote": "Dislivello in salita: 580 m; lunghezza: circa 3,8 km; tempo medio di percorrenza: 3h 30'; difficoltà: percorso di tipo E (escursionistico).",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-10-23T12:00:00.000Z"
+    },
+    "osm-7548201": {
+      "url": "https://www.lozzodicadore.eu/doc/pieghevoli/anelli-di-lozzo-di-cadore-descrizione.pdf",
+      "publisher": "Comune di Lozzo di Cadore, CAI Sez. di Lozzo di Cadore and Comunità Montana Centro Cadore (Anelli e Vie leaflet, ed. 2010)",
+      "name": "Anello di Ciampeviei (sv. 69)",
+      "quote": "Luogo di partenza: località Vara dela Scòla [...] Lunghezza: 6,5 km circa; dislivello in salita: 650 m.",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T17:30:00.000Z"
     },
     "osm-7549783": {
       "url": "https://www.lozzodicadore.eu/sito/node/187",
@@ -5929,6 +5937,38 @@
       "quote": "Distanza 2,8 km · Durata 1:31 h · Salita 473 m · Discesa 0 m · Punto più alto 2.110 m · Media · Periodo consigliato: mag–ott, dic · “Prima della baita Vaciara, il sentiero prosegue a destra fino al passo Göma.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T18:00:00.000Z"
+    },
+    "antholz-mittertaler-hoehenweg-loop": {
+      "url": "https://www.outdooractive.com/it/r/810055033",
+      "publisher": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva (on Outdooractive)",
+      "name": "Escursione panoramica ad anello sul sentiero Alta Via di Anterselva di Mezzo",
+      "quote": "Media · Distanza 6,7 km · Durata 2:50 h · Salita 567 m · Discesa 567 m · Punto più alto 1.824 m · Punto più basso 1.257 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T17:00:00.000Z"
+    },
+    "antholz-vogelgrand-passo-stalle": {
+      "url": "https://www.outdooractive.com/it/r/810055739",
+      "publisher": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva (on Outdooractive)",
+      "name": "Vogelgrand 2.277m",
+      "quote": "Media · Distanza 1,7 km · Durata 0:50 h · Salita 224 m · Discesa 1 m · Punto più alto 2.275 m · Punto più basso 2.051 m · “La discesa avviene lungo lo stesso percorso fino al punto di partenza al Passo Stalle”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T17:00:00.000Z"
+    },
+    "fiemme-malga-fraul-belvedere-anterivo": {
+      "url": "https://www.outdooractive.com/it/r/14518130",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Alla ricerca di solitudine a Malga Fraul",
+      "quote": "Facile · Distanza 5,5 km · Durata 2:00 h · Salita 160 m · Discesa 170 m · Punto più alto Belvedere, 1.344 m · Punto più basso 1.204 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T17:00:00.000Z"
+    },
+    "winter-carezza-baita-haeusler-sam": {
+      "url": "https://www.outdooractive.com/it/r/804175965",
+      "publisher": "Eggental Tourismus – Val d’Ega Turismo (on Outdooractive)",
+      "name": "Escursione invernale dal Lago di Carezza alla baita Häusler Sam",
+      "quote": "Escursione invernale · Facile · Distanza 13,1 km · Durata 3:25 h · Salita 155 m · Discesa 155 m · Punto più alto 1.562 m · Punto più basso 1.482 m · “Il percorso, largo e ben preparato, attraversa un bosco innevato” · “Per il ritorno, si segue lo stesso sentiero a ritroso fino al parcheggio”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-03T19:00:00.000Z"
     },
     "eggental-lago-di-carezza-baita-haeusler-sam": {
       "url": "https://www.outdooractive.com/it/r/52343469",

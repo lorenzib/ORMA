@@ -85,11 +85,12 @@ describe('the audit says what is known about each picture',()=>{
   });
 
   // Every trail drawn by scripts/render-trail-illustrations.js. Sentier du
-  // Four's AI picture was the first illustration; it is now an ORMA one, and
+  // Four's AI picture was the first illustration; it became an ORMA one, and
   // La Croix des Salles left the list when it gained a licensed photograph.
+  // Sentier du Four itself was removed from ORMA on 3 December 2026 (roads).
   test('the illustrations are recorded as ORMA’s own and not as photographs',()=>{
     const listed=require('../data/trail-illustrations.json').trails.map(entry=>entry.id);
-    expect(listed).toContain('osm-14987412');
+    expect(listed).toContain('osm-16363583');
     for(const id of listed){
       const trail=trails.find(record=>record.id===id);
       expect({id,standing:standingOf(trail),creator:trail.imageCreator,type:trail.imageSourceType})

@@ -70,18 +70,6 @@
       ]
     },
     {
-      "id": "osm-14987412",
-      "name": "Sentier du Four",
-      "needs": [
-        "water",
-        "heat",
-        "exposure",
-        "livestock",
-        "surfaceHazards",
-        "access"
-      ]
-    },
-    {
       "id": "osm-18055492",
       "name": "Le Mont d'Arbois - Mont Joux",
       "needs": [

@@ -174,6 +174,70 @@
   if (reviews) { new MutationObserver(syncCounts).observe(reviews, { childList: true, subtree: true }); }
   syncCounts();
 
+  // ---- Section menu (wide screens): shows where you are in the page ------
+  const menu = document.getElementById('tpSecMenu');
+  if (menu) {
+    const links = Array.from(menu.querySelectorAll('a[href^="#"]'));
+    const target = link => document.getElementById(link.getAttribute('href').slice(1));
+    const shown = el => !!el && !el.hidden && el.getClientRects().length > 0;
+    let ticking = false;
+    const spy = () => {
+      ticking = false;
+      // A section the walk does not have (no season, no neighbours) has no link.
+      links.forEach(link => { link.hidden = !shown(target(link)); });
+      const live = links.filter(link => !link.hidden);
+      if (!live.length) return;
+      const line = menu.getBoundingClientRect().bottom + 24;
+      let current = live[0];
+      live.forEach(link => { if (target(link).getBoundingClientRect().top <= line) current = link; });
+      const doc = document.documentElement;
+      if (window.innerHeight + window.scrollY >= doc.scrollHeight - 4) current = live[live.length - 1];
+      links.forEach(link => {
+        link.classList.toggle('on', link === current);
+        if (link === current) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
+      });
+    };
+    const queue = () => { if (!ticking) { ticking = true; requestAnimationFrame(spy); } };
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    new MutationObserver(queue).observe(document.querySelector('.td2'), { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] });
+    spy();
+  }
+
+  // ---- Photo strip (wide screens): a second photo beside the main one ----
+  const photo2 = document.getElementById('tdHeroPhoto2');
+  const allPhotos = document.getElementById('tdHeroAllPhotos');
+  const media = document.getElementById('tdHeroMedia');
+  function syncPhotoStrip() {
+    if (!photo2 || !media) return;
+    const main = document.getElementById('tdHeroPhoto');
+    const hasMain = !!main && !main.hidden;
+    const thumbs = photos ? Array.from(photos.querySelectorAll('.community-photo img')) : [];
+    const first = thumbs[0];
+    const show = hasMain && !!first;
+    photo2.hidden = !show;
+    media.classList.toggle('has-two', show);
+    media.classList.toggle('has-photo', hasMain);
+    if (show) {
+      photo2.style.backgroundImage = 'url("' + String(first.currentSrc || first.src).replace(/"/g, '%22') + '")';
+      photo2.setAttribute('aria-label', first.alt || tx('All photos ({count})', { count: num(thumbs.length + 1) }));
+    }
+    if (allPhotos) {
+      allPhotos.hidden = !show;
+      allPhotos.textContent = tx('All photos ({count})', { count: num(thumbs.length + 1) });
+    }
+  }
+  if (photo2) {
+    photo2.addEventListener('click', () => {
+      const open = photos && photos.querySelector('.community-photo__open');
+      if (open) open.click();
+    });
+    const main = document.getElementById('tdHeroPhoto');
+    if (main) new MutationObserver(syncPhotoStrip).observe(main, { attributes: true, attributeFilter: ['hidden', 'src'] });
+    if (photos) new MutationObserver(syncPhotoStrip).observe(photos, { childList: true, subtree: true });
+    syncPhotoStrip();
+  }
+
   // ---- 3. Personalise section headers with the dog's name ----------------
   // (The sidebar dog card with its own match % is gone, the hero already
   // shows "N% match for <dog>", so repeating it below was redundant.)

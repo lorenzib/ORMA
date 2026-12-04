@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osm-12371689",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.5,
+    "ascentM": 86,
+    "highestPointM": 347,
+    "expectedDuration": "30–45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 46.341548,
+    "lng": 11.240128,
+    "label": "Start here — Rathausplatz, Tramin village centre (on the route)"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3442182,
+      "lng": 11.2410776,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.343847,
+      "lng": 11.242018,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3414141,
+      "lng": 11.2397129,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.342002,
+      "lng": 11.241417,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Steep stone steps on both branches of the Kirchensteig.",
+    "About 580 m on village lanes, 200 m of them asphalt on the St. Jakob lane where cars pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Start here — Rathausplatz, Tramin village centre (on the route)": "Parti da qui — Rathausplatz, centro di Tramin (sul percorso)",
+    "Steep stone steps on both branches of the Kirchensteig.": "Ripidi gradini di pietra su entrambi i rami del Kirchensteig.",
+    "About 580 m on village lanes, 200 m of them asphalt on the St. Jakob lane where cars pass.": "Circa 580 m su stradine del paese, di cui 200 m asfaltati sulla stradina di St. Jakob dove passano le auto."
+  }
+}

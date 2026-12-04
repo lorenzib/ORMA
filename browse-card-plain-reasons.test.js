@@ -178,7 +178,9 @@ describe('the trail page says it short', () => {
       // The fixture records no water, which lowers the score too.
       'We know of no water on the way. Bring all Teo needs.',
     ]);
-    expect(view.fitChips).toEqual(expect.arrayContaining(['6 km', '330 m climb', 'No drops']));
+    expect(view.fitChips).toEqual(expect.arrayContaining(['6 km', '330 m climb']));
+    // The absence of a hazard is not a reason (owner, 3 Dec).
+    expect(view.fitChips).not.toContain('No drops');
     // "Dogs allowed" says nothing on a site where every walk takes dogs.
     expect(view.fitChips).not.toContain('Dogs allowed');
     expect(view.fitChips).not.toContain('Dog rules');

@@ -56,18 +56,6 @@
         "surfaceHazards",
         "access"
       ]
-    },
-    {
-      "id": "osm-19661726",
-      "name": "Sentier pédestre des Graniteurs",
-      "needs": [
-        "water",
-        "heat",
-        "exposure",
-        "livestock",
-        "surfaceHazards",
-        "access"
-      ]
     }
   ],
   "sources": [

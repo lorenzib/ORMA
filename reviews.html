@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Trail reviews | ORMA</title><link rel="stylesheet" href="styles.css?v=20261202-95">
+<title>Trail reviews | ORMA</title><link rel="stylesheet" href="styles.css?v=20261203-3">
 <style>.review-summary[hidden]{display:none}.review-list[aria-busy="true"]{min-height:64px}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"></head>
 <body data-dog-banner="off" class="flow-shell"><main class="flow-wrap" style="max-width:680px">
   <a id="reviewBack" class="flow-back" href="trail.html" data-i18n="page.reviews.alpeDiSiusiMeadowLoop">← Alpe di Siusi Meadow Loop</a>
-  <header class="flow-titlebar" style="margin-top:18px"><div><h1 data-i18n="page.reviews.reviews">Reviews</h1><div id="reviewSummary" class="review-summary" hidden><span class="review-stars">★★★★★</span><strong id="reviewAverage"></strong><span id="reviewCount"></span></div></div><button id="writeReview" class="flow-btn" data-i18n="page.reviews.writeAReview">Write a review</button></header>
+  <header class="flow-titlebar" style="margin-top:18px"><div><h1 data-i18n="page.reviews.reviews">Reviews</h1><div id="reviewSummary" class="review-summary" hidden><span class="review-stars"></span><strong id="reviewAverage"></strong><span id="reviewCount"></span></div></div><button id="writeReview" class="flow-btn" data-i18n="page.reviews.writeAReview">Write a review</button></header>
   <section id="reviewComposer" class="flow-card review-compose" hidden>
-    <div class="flow-context" data-i18n="page.reviews.yourRating">Your rating</div><div id="starPicker" class="review-picker" aria-label="Your rating" data-i18n-aria-label="page.reviews.yourRating"><button aria-label="1 star" data-i18n-aria-label="journal.stars.one">★</button><button aria-label="2 stars" data-i18n-aria-label="page.reviews.2Stars">★</button><button aria-label="3 stars" data-i18n-aria-label="page.reviews.3Stars">★</button><button aria-label="4 stars" data-i18n-aria-label="page.reviews.4Stars">★</button><button aria-label="5 stars" data-i18n-aria-label="page.reviews.5Stars">★</button></div>
+    <div class="flow-context" data-i18n="page.reviews.yourRating">Your rating</div><div class="review-picker-row"><div id="starPicker" class="review-picker" role="group" aria-label="Your rating" data-i18n-aria-label="page.reviews.yourRating"><button type="button"></button><button type="button"></button><button type="button"></button><button type="button"></button><button type="button"></button></div><span id="ratingWord" class="review-picker-word" aria-live="polite"></span></div>
     <label class="flow-field"><span data-i18n="page.reviews.yourReview">Your review</span><textarea id="reviewBody" rows="4" data-i18n-ph="a11y.reviews.bodyPh" placeholder="How did the route feel for your dog?"></textarea></label>
     <div class="flow-actions"><button id="submitReview" class="flow-btn" disabled data-i18n="page.reviews.submitReview">Submit review</button><button id="cancelReview" class="flow-btn flow-btn--quiet" data-i18n="account.cancel">Cancel</button></div>
   </section>
@@ -83,6 +83,6 @@
 <script src="community-content-states.js?v=20260815-4"></script>
 <script src="offline-contributions.js?v=20260815-4"></script>
 <script type="module" src="firebase-init.js?v=20261107-1"></script>
-<script src="auth-ui.js?v=20261201-53" defer></script>
-<script src="reviews-page.js?v=20260815-4" defer></script>
+<script src="auth-ui.js?v=20261203-31" defer></script>
+<script src="reviews-page.js?v=20261203-1" defer></script>
 </body></html>

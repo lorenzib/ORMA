@@ -33,13 +33,43 @@
   // The offline map stays in More at every width (21 Nov review), so it
   // is no longer moved into the action row on phones.
 
+  // Wide screens (3 Dec trail page): the score card stays in view on the
+  // right, and Record, Directions, Save and More sit inside it with today's
+  // weather underneath. The markup keeps them in the header, where phones and
+  // tablets show them, so they are moved rather than written twice.
+  var wide = window.matchMedia('(min-width:981px)');
+  var actions = document.querySelector('.td2-hero-actions');
+  var actionsHome = actions && actions.parentElement;
+  var actionsNext = actions && actions.nextSibling;
+  var save = document.getElementById('detailSaveBtn');
+  var saveHome = save && save.parentElement;
+  var saveNext = save && save.nextSibling;
+
+  function put(node, home, next, slot, before){
+    if(!node || !home) return;
+    if(slot){
+      if(node.parentElement !== slot) slot.insertBefore(node, before || null);
+    } else if(node.parentElement !== home){
+      home.insertBefore(node, next && next.parentElement === home ? next : null);
+    }
+  }
+
   function placeWeather(){
     var slot = document.getElementById('mobileWeatherSlot');
     if(!weather || !weatherHome || !slot) return;
+    var side = wide.matches ? document.getElementById('tdSideWeather') : null;
     if(mq.matches && weather.parentElement !== slot) slot.appendChild(weather);
-    if(!mq.matches && weather.parentElement !== weatherHome){
-      weatherHome.insertBefore(weather, weatherNext);
-    }
+    else if(side) put(weather, weatherHome, weatherNext, side);
+    else if(!mq.matches) put(weather, weatherHome, weatherNext, null);
+  }
+
+  function placeActions(){
+    var slot = wide.matches ? document.getElementById('tdSideActions') : null;
+    put(actions, actionsHome, actionsNext, slot);
+    var row = actions && actions.querySelector('.td2-actrow');
+    var more = document.getElementById('tdMoreActions');
+    put(save, saveHome, saveNext, slot && row ? row : null, more);
+    document.documentElement.classList.toggle('tp-wide', wide.matches);
   }
 
   function placeAboutAfterRecommendation(){
@@ -145,10 +175,13 @@
   function update(){
     initMobileDisclosures();
     placeWeather();
+    placeActions();
     if(mq.matches && signedIn()) activate();
     else deactivate();
   }
 
+  if(wide.addEventListener) wide.addEventListener('change', update);
+  else if(wide.addListener) wide.addListener(update);
   if(mq.addEventListener) mq.addEventListener('change', update);
   else if(mq.addListener) mq.addListener(update);
   window.addEventListener('dolopaws-auth-changed', function(){ setTimeout(update, 0); });
