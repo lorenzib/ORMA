@@ -8961,6 +8961,54 @@
         "highPoint": 1170
       }
     },
+    "seefeld-w18-winterwanderung-wildmoos": {
+      "highPoint": 1357,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1357
+      }
+    },
+    "seefeld-wanderung-entlang-dem-achweg": {
+      "highPoint": 1179,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1179
+      }
+    },
+    "seefeld-wanderung-zum-hochleithenkopf": {
+      "highPoint": 1197,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1197
+      }
+    },
+    "seefeld-wanderung-zur-gaistalalm-und-tillfussalm": {
+      "highPoint": 1433,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1433
+      }
+    },
     "seefeld-wanderung-zur-haemmermoosalm": {
       "highPoint": 1406,
       "snow": {

@@ -5937,6 +5937,38 @@
       "quote": "Distanza 2,8 km · Durata 1:31 h · Salita 473 m · Discesa 0 m · Punto più alto 2.110 m · Media · Periodo consigliato: mag–ott, dic · “Prima della baita Vaciara, il sentiero prosegue a destra fino al passo Göma.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T18:00:00.000Z"
+    },
+    "seefeld-wanderung-entlang-dem-achweg": {
+      "url": "https://www.outdooractive.com/de/r/45212694",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "Wanderung entlang dem Achweg",
+      "quote": "Leicht · Strecke 10,8 km · Dauer 3:00 h · Aufstieg 90 hm · Abstieg 90 hm · Beste Jahreszeit Jan–Dez · “Leichte Wanderung ab Leutasch entlang des Achwegs, mit direktem Flusszugang und idyllischen Ausblicken auf Wiesen und Wälder.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T12:00:00.000Z"
+    },
+    "seefeld-wanderung-zur-gaistalalm-und-tillfussalm": {
+      "url": "https://www.outdooractive.com/de/r/45212584",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "Wanderung zur Gaistalalm & Tillfussalm",
+      "quote": "Leicht · Strecke 9,8 km · Dauer 3:00 h · Aufstieg 230 hm · Abstieg 230 hm · Beste Jahreszeit Jan–Dez · “Der Rückweg erfolgt auf demselben Pfad, der durch die abwechslungsreiche und beeindruckende Naturkulisse zurück zum Ausgangspunkt am Parkplatz Salzbach führt.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T12:00:00.000Z"
+    },
+    "seefeld-wanderung-zum-hochleithenkopf": {
+      "url": "https://www.outdooractive.com/de/r/45212612",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "Wanderung zum Hochleithenkopf",
+      "quote": "Leicht · Strecke 9,9 km · Dauer 3:00 h · Aufstieg 230 hm · Abstieg 230 hm · Beste Jahreszeit Jan–Dez · “Mittelschwere Wanderung ab Seefeld zum Hochleithenkopf, vorbei am Wildsee, mit herrlichem Blick über das Inntal.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T12:00:00.000Z"
+    },
+    "seefeld-w18-winterwanderung-wildmoos": {
+      "url": "https://www.outdooractive.com/de/r/801883480",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "W18: Winterwanderung Schlagweg - Rauthgatter - Wildmoos",
+      "quote": "Leicht · Strecke 11,5 km · Dauer 3:30 h · Aufstieg 230 hm · Abstieg 230 hm · Beste Jahreszeit Jan–Dez · “Dies ist ein geräumter Winterwanderweg. Es kann dennoch zu eisigen oder rutschigen Stellen kommen.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T12:00:00.000Z"
     }
   }
 }

@@ -531,8 +531,12 @@ describe('the existing-site verification boundary',()=>{
     // (Ölberg, Kofelrunde, Schmieden, Timpfler), the Graniteurs, the Sentier
     // du Four and the Pognana Lario sculpture walk, and the curated Geotrail
     // Bulla, retired as a duplicate of osm-11814834.
-    expect(catalogue).toHaveLength(768);
-    expect(currentSiteTrails(catalogue)).toHaveLength(766);
+    // Then 772 and 770 with four walks from the Tourismusverband Seefeld
+    // (along the Achweg in Leutasch, into the Gaistal to the Tillfussalm,
+    // past the Wildsee to the Hochleithenkopf, and the W18 forest-road walk
+    // to the Wildmoosalm).
+    expect(catalogue).toHaveLength(772);
+    expect(currentSiteTrails(catalogue)).toHaveLength(770);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -3251,6 +3251,26 @@
       "name": "From Vì to the Göma pass",
       "slug": "vi-open-air-museum-goma-pass-and-back",
       "gloss": "a summer walk from the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows, past an open-air exhibition by a local artist, to the Göma pass under the Sas de Pütia, and back the same way"
+    },
+    "seefeld-wanderung-entlang-dem-achweg": {
+      "name": "Along the Achweg in the Leutasch valley",
+      "slug": "wanderung-entlang-dem-achweg",
+      "gloss": "from the Klamm car park in Oberleutasch along the Leutascher Ache past the hamlets of Obern, Platzl, Aue and Kirchplatzl to Weidach and Ahrn, and back the same way"
+    },
+    "seefeld-wanderung-zur-gaistalalm-und-tillfussalm": {
+      "name": "Into the Gaistal to the Gaistalalm and the Tillfussalm",
+      "slug": "wanderung-zur-gaistalalm-tillfussalm",
+      "gloss": "from the Salzbach car park in Leutasch along the Ganghoferweg below the Hämmermoosalm to the Gaistalalm and on to the Tillfussalm under the Hubertus hunting lodge, and back the same way"
+    },
+    "seefeld-wanderung-zum-hochleithenkopf": {
+      "name": "From Seefeld past the Wildsee to the Hochleithenkopf",
+      "slug": "wanderung-zum-hochleithenkopf",
+      "gloss": "from Seefeld station through the pedestrian zone and along the Wildsee promenade, down over the Mähder meadows to Auland and Mühlberg, up to the Hochleithenkopf lookout over the Inn valley, and back the same way"
+    },
+    "seefeld-w18-winterwanderung-wildmoos": {
+      "name": "From Ostbach through the Muggenmoos to the Wildmoosalm",
+      "slug": "w18-winterwanderung-schlagweg-rauthgatter-wildmoos",
+      "gloss": "from the Ostbach bridge in Leutasch through the forest to the Muggenmoos Alm, on through the forest past the Wildmoos holiday home to the Wildmoosalm, and back the same way"
     }
   }
 }

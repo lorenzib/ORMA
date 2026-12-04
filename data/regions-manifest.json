@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T22:03:43.187Z",
+  "generatedAt": "2026-12-04T11:49:25.265Z",
   "regions": {
     "dolomites": {
       "trailCount": 446,
@@ -767,8 +767,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 34,
-      "trails": "data/regions/tyrol-trails.js?v=de888f1a1482",
+      "trailCount": 38,
+      "trails": "data/regions/tyrol-trails.js?v=1261f6cb891e",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -803,7 +803,11 @@
         "seefeld-winterrundwanderung-moeserer-see": "data/trail-details/seefeld-winterrundwanderung-moeserer-see.js?v=91ff110ad8a8",
         "seefeld-wanderung-zur-wildmoosalm": "data/trail-details/seefeld-wanderung-zur-wildmoosalm.js?v=c16d8ab5a72c",
         "seefeld-winterrundwanderung-hoelltal": "data/trail-details/seefeld-winterrundwanderung-hoelltal.js?v=ac3985881195",
-        "hall-wattens-baumkirchner-tal": "data/trail-details/hall-wattens-baumkirchner-tal.js?v=7026d0f1adcb"
+        "hall-wattens-baumkirchner-tal": "data/trail-details/hall-wattens-baumkirchner-tal.js?v=7026d0f1adcb",
+        "seefeld-wanderung-entlang-dem-achweg": "data/trail-details/seefeld-wanderung-entlang-dem-achweg.js?v=95db0e318029",
+        "seefeld-wanderung-zur-gaistalalm-und-tillfussalm": "data/trail-details/seefeld-wanderung-zur-gaistalalm-und-tillfussalm.js?v=d3593f57c360",
+        "seefeld-wanderung-zum-hochleithenkopf": "data/trail-details/seefeld-wanderung-zum-hochleithenkopf.js?v=ce856931524b",
+        "seefeld-w18-winterwanderung-wildmoos": "data/trail-details/seefeld-w18-winterwanderung-wildmoos.js?v=0fafb3697a82"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1590,6 +1594,10 @@
     "seefeld-wanderung-zur-wildmoosalm": "tyrol",
     "seefeld-winterrundwanderung-hoelltal": "tyrol",
     "hall-wattens-baumkirchner-tal": "tyrol",
+    "seefeld-wanderung-entlang-dem-achweg": "tyrol",
+    "seefeld-wanderung-zur-gaistalalm-und-tillfussalm": "tyrol",
+    "seefeld-wanderung-zum-hochleithenkopf": "tyrol",
+    "seefeld-w18-winterwanderung-wildmoos": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2419,6 +2427,10 @@
     "kiens-hofern-rundweg": "hofern-circular-walk-kiens",
     "san-martin-vi-goma": "vi-open-air-museum-goma-pass-and-back",
     "kiens-murmeltierweg-gruensee": "marmot-trail-gruensee-hofern",
+    "seefeld-wanderung-entlang-dem-achweg": "wanderung-entlang-dem-achweg",
+    "seefeld-wanderung-zur-gaistalalm-und-tillfussalm": "wanderung-zur-gaistalalm-tillfussalm",
+    "seefeld-wanderung-zum-hochleithenkopf": "wanderung-zum-hochleithenkopf",
+    "seefeld-w18-winterwanderung-wildmoos": "w18-winterwanderung-schlagweg-rauthgatter-wildmoos",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3189,6 +3201,10 @@
     "hofern-circular-walk-kiens": "kiens-hofern-rundweg",
     "vi-open-air-museum-goma-pass-and-back": "san-martin-vi-goma",
     "marmot-trail-gruensee-hofern": "kiens-murmeltierweg-gruensee",
+    "wanderung-entlang-dem-achweg": "seefeld-wanderung-entlang-dem-achweg",
+    "wanderung-zur-gaistalalm-tillfussalm": "seefeld-wanderung-zur-gaistalalm-und-tillfussalm",
+    "wanderung-zum-hochleithenkopf": "seefeld-wanderung-zum-hochleithenkopf",
+    "w18-winterwanderung-schlagweg-rauthgatter-wildmoos": "seefeld-w18-winterwanderung-wildmoos",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

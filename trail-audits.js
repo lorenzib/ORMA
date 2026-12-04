@@ -91826,6 +91826,281 @@
       ],
       startPoint: { lat: 46.649942, lng: 11.86449, label: "Vì car park at the end of the asphalt road, the published start" },
       desc: "From the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows to the Göma pass under the Sas de Pütia, and back the same way: 5.5 km, 473 m of climb, about 3 h."
+    },
+    'seefeld-wanderung-entlang-dem-achweg': {
+      // Hand audit: 4 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “Wanderung entlang dem Achweg”, drawn there and back on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Leutasch (lead all year on walking paths and pastures outside the village; muzzle on the marked road in Oberweidach and by the Kirchplatzl kindergarten). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: 140 m along and across the L14 and L35 valley roads in three crossings; 450 m of residential street in Klamm and 30 m of service lane (4%); the rest the gravel Achweg beside the river, T1. Built on the board’s own line, an out-and-back from Klamm to Weidach and Ahrn: 10.7 km drawn against 10.8 km published, which is already the round trip.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Leutasch – Klamm – Weidach (Seefeld plateau)",
+      distance: 10.8,
+      elevation: 90,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Down the valley to Weidach and Ahrn and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at car park P12 “Klamm” in the Klamm part of Leutasch, a few minutes from the “Klamm/Vereinshaus” bus stop, where the Tourismusverband Seefeld starts the walk.",
+        "sequence": "Follow the Achweg downstream along the Leutascher Ache, through the meadows of Oberleutasch and past the hamlets of Obern, Plaik, Platzl, Aue and Kirchplatzl, to Weidach in the middle of the valley. From Weidach take the link path to Ahrn, then come back the same way along the river to Klamm.",
+        "switches": "Down the Achweg along the Leutascher Ache past Obern, Platzl, Aue and Kirchplatzl to Weidach; the link path to Ahrn; back the same way to Klamm.",
+        "sources": [
+          {
+            "label": "Region Seefeld, Wanderung entlang dem Achweg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/45212694",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Leutascher Ache, which the Achweg follows (Kirk on Wikimedia Commons, CC BY-SA 3.0), 27 August 2009, 20 m from the line.",
+        route: "Official one-way walk of 10.8 km from Car park P12 “Klamm”, Oberleutasch, as the Tourismusverband Seefeld on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 45 OSM ways along the published line out and back, 10.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From car park P12 in Klamm, follow the Achweg downstream along the Leutascher Ache past Obern, Platzl, Aue and Kirchplatzl to Weidach, take the link path on to Ahrn, and come back the same way along the river to Klamm.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 10.8 km there and back, 90 m of climb (Tourismusverband Seefeld), between 1,094 m and 1,178 m. The line ORMA drew from the board’s own measures 10.7 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “Wanderung entlang dem Achweg” (its tour page, with figures and line)",
+          "Gemeinde Leutasch, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Leutasch”, read 4 December 2026): dogs on a lead all year on public ground in the village, on pastures and on walking, hiking and cycling paths outside it, except the south-bank path along the Ache from the Öfen footbridge to the Gaistal entrance; a muzzle on playgrounds, on the marked road in Oberweidach and by the Kirchplatzl kindergarten",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 41,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk crosses the L14 and L35 valley roads a few times: keep your dog on a short lead there","Leutasch orders a muzzle by the Kirchplatzl kindergarten and on a marked stretch of road in Oberweidach: carry one","The path runs right beside the Leutascher Ache: keep your dog out of the river when it runs high after rain or snowmelt"],
+      terrainType: "Gravel riverside path and village lanes",
+      shadeDescription: "Partly shaded: about two fifths of the path runs under trees along the river; the meadows round the hamlets are open.",
+      terrainDescription: "An easy, almost level walk down the Leutasch valley on the Achweg, a gravel path beside the clear Leutascher Ache, through the meadows and hamlets of Oberleutasch to Weidach in the middle of the valley, with the Wetterstein and the Hohe Munde above.",
+      waterDescription: "The Leutascher Ache runs beside the path almost all the way, with places to reach the water when it is low. Inns in Weidach at the turning point. Bring water and a bowl.",
+      dogNotes: "Leutasch orders a lead all year on walking, hiking and cycling paths and on pastures outside the village (commune ordinance, as Leutasch told oesterreich.gv.at), and a muzzle by the Kirchplatzl kindergarten and on a marked road in Oberweidach. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at car park P12 in Klamm, or the “Klamm/Vereinshaus” bus stop: about 10.8 km there and back with 90 m of climb, about 3 h. The board recommends it all year.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, Wanderung entlang dem Achweg", url: "https://www.outdooractive.com/de/r/45212694" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.36238, lng: 11.121932, label: "Car park P12 “Klamm”, Oberleutasch" },
+      desc: "An easy, almost level walk down the Leutasch valley on the Achweg beside the Leutascher Ache, past the hamlets of Oberleutasch to Weidach and Ahrn, and back the same way. 10.8 km there and back, about 3 h."
+    },
+    'seefeld-wanderung-zur-gaistalalm-und-tillfussalm': {
+      // Hand audit: 4 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “Wanderung zur Gaistalalm & Tillfussalm”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Leutasch (lead all year on walking paths and pastures outside the village). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: none; 50 m of lane at the car park, 8.1 km of forest road and 1.5 km of path. OSM grades the 1.5 km of the Ganghoferweg below the Hämmermoosalm as mountain_hiking (T2): caution line. Built on the board’s own line, an out-and-back: 9.7 km drawn against 9.8 km published, which is already the round trip.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Leutasch – Gaistal – Tillfussalm (Seefeld plateau)",
+      distance: 9.8,
+      elevation: 230,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Up the Gaistal to the Tillfussalm and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Salzbach car parks (P3, P4 and P5) at the entrance to the Gaistal in Leutasch, by the “Gaistal/Salzbach” bus stop, where the Tourismusverband Seefeld starts the walk.",
+        "sequence": "Climb gently for about 200 m, then join the Ganghoferweg, which runs through open forest below the Hämmermoosalm with views of the mountains round the Gaistal. Follow it up and down to the Gaistalalm, then keep on along the valley to the Tillfussalm, below the old Hubertus hunting lodge. Come back the same way to the Salzbach car park.",
+        "switches": "Gently up for 200 m from the car park; the Ganghoferweg below the Hämmermoosalm; on to the Gaistalalm; along the valley to the Tillfussalm; back the same way.",
+        "sources": [
+          {
+            "label": "Region Seefeld, Wanderung zur Gaistalalm & Tillfussalm (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/45212584",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Tillfussalm in the Gaistal, the turning point (Klaus Mueller on Wikimedia Commons, CC BY 3.0), May 2011, 5 m from the line.",
+        route: "Official one-way walk of 9.8 km from The Salzbach car parks (P3–P5) in the Gaistal, Leutasch (1,234 m), as the Tourismusverband Seefeld on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 9.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Salzbach car park in the Gaistal, climb gently for 200 m onto the Ganghoferweg, follow it below the Hämmermoosalm to the Gaistalalm, keep on along the valley to the Tillfussalm below the Hubertus hunting lodge, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 9.8 km there and back, 230 m of climb (Tourismusverband Seefeld), between 1,234 m and 1,400 m. The line ORMA drew from the board’s own measures 9.7 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “Wanderung zur Gaistalalm & Tillfussalm” (its tour page, with figures and line)",
+          "Gemeinde Leutasch, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Leutasch”, read 4 December 2026): dogs on a lead all year on public ground in the village, on pastures and on walking, hiking and cycling paths outside it, except the south-bank path along the Ache from the Öfen footbridge to the Gaistal entrance; a muzzle on playgrounds, on the marked road in Oberweidach and by the Kirchplatzl kindergarten",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 86,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.5 km of the Ganghoferweg below the Hämmermoosalm is graded a mountain path (T2): sure footing needed, keep your dog close there","Cattle graze round the Gaistalalm and the Tillfussalm in summer: keep your dog on a short lead and give the herd room","Mountain bikes and the odd hut vehicle use the Gaistal forest road: keep your dog close on the road"],
+      terrainType: "Forest road and forest path",
+      shadeDescription: "Mostly shaded: the Ganghoferweg and the forest road run through open larch and spruce forest; the meadows by the two huts are open.",
+      terrainDescription: "An easy walk into the Gaistal, the quiet valley between the Wetterstein and the Mieminger Kette, gently up and down through open forest on the Ganghoferweg to two old huts, the Gaistalalm and the Tillfussalm below the Hubertus hunting lodge.",
+      waterDescription: "The Gaistalalm and the Tillfussalm serve food and drink when they are open, and the Leutascher Ache runs along the valley floor. Bring water and a bowl.",
+      dogNotes: "Leutasch orders a lead all year on walking, hiking and cycling paths and on pastures outside the village (commune ordinance, as Leutasch told oesterreich.gv.at). Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Salzbach car park in the Gaistal, or the “Gaistal/Salzbach” bus stop: about 9.8 km there and back with 230 m of climb, about 3 h. The board recommends it all year.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, Wanderung zur Gaistalalm & Tillfussalm", url: "https://www.outdooractive.com/de/r/45212584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.365344, lng: 11.09365, label: "The Salzbach car parks (P3–P5) in the Gaistal, Leutasch (1,234 m)" },
+      desc: "An easy walk into the Gaistal in Leutasch, along the Ganghoferweg through open forest to the Gaistalalm and the Tillfussalm below the Hubertus hunting lodge, and back the same way. 9.8 km there and back, about 3 h."
+    },
+    'seefeld-wanderung-zum-hochleithenkopf': {
+      // Hand audit: 4 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “Wanderung zum Hochleithenkopf”, drawn there and back on 69 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Seefeld in Tirol and Reith bei Seefeld (no commune lead order on oesterreich.gv.at), Pettnau (short lead or muzzle everywhere outside buildings); Tyrol default. No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: 30 m across the L14; 620 m of pedestrian zone in Seefeld, 2.0 km of residential street (mostly the Mühlbergweg) and 100 m of lanes, 28% in all, under half; the rest lakeside footway, forest road and path. OSM grades about 1 km of path up to the Hochleithenkopf as mountain_hiking (T2): caution line. Built on the board’s own line, an out-and-back: 9.7 km drawn against 9.9 km published, which is already the round trip.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Seefeld – Wildsee – Hochleithenkopf (Seefeld plateau)",
+      distance: 9.9,
+      elevation: 230,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out to the Hochleithenkopf and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Seefeld in Tirol station, where the Tourismusverband Seefeld starts the walk; car park P8 “Zentrum” at the Münchner Straße roundabout is close by.",
+        "sequence": "Walk through the pedestrian zone towards the Wildsee and pick up the lake promenade, which runs through the forest with views of the water. At a fork turn right and go down over the Mähder, gently sloping meadows, to Auland. Follow the lane on towards Mühlberg, and from there climb to the Hochleithenkopf, a lookout with a wide view over the Inn valley. Come back the same way, over Mühlberg, Auland and the Mähder and along the lake promenade to the station.",
+        "switches": "Through the pedestrian zone to the Wildsee; the lake promenade through the forest; right at the fork down over the Mähder to Auland; the lane to Mühlberg; up to the Hochleithenkopf; back the same way.",
+        "sources": [
+          {
+            "label": "Region Seefeld, Wanderung zum Hochleithenkopf (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/45212612",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Wildsee and the Wetterstein from the lake promenade (Strubbl on Wikimedia Commons, CC BY-SA 4.0), 11 October 2023, 4 m from the line.",
+        route: "Official one-way walk of 9.9 km from Seefeld in Tirol station, as the Tourismusverband Seefeld on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 69 OSM ways along the published line out and back, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Seefeld station, walk through the pedestrian zone to the Wildsee and along the lake promenade, turn right at the fork down over the Mähder meadows to Auland, follow the lane to Mühlberg and climb to the Hochleithenkopf lookout, then come back the same way to the station.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 9.9 km there and back, 230 m of climb (Tourismusverband Seefeld), between 1,078 m and 1,192 m. The line ORMA drew from the board’s own measures 9.7 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “Wanderung zum Hochleithenkopf” (its tour page, with figures and line)",
+          "Seefeld in Tirol: no commune lead or muzzle order listed on oesterreich.gv.at (checked 4 December 2026)",
+          "Reith bei Seefeld: no commune lead or muzzle order listed on oesterreich.gv.at (checked 4 December 2026)",
+          "Gemeinde Pettnau, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Pettnau”, read 4 December 2026): outside buildings and fenced grounds, dogs on a short lead or with a muzzle",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (69 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 37,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk starts in the Seefeld pedestrian zone and crosses the L14: keep your dog on a short lead there","About 1 km of path up to the Hochleithenkopf is graded a mountain path (T2): sure footing needed, keep your dog close there","Pettnau, which part of the walk crosses, orders a short lead or a muzzle everywhere outside buildings"],
+      terrainType: "Pedestrian zone, lake promenade, lanes and forest path",
+      shadeDescription: "Partly shaded: the lake promenade and the climb to the Hochleithenkopf run through forest; the Mähder meadows, Auland and the lane to Mühlberg are open.",
+      terrainDescription: "An easy walk from the centre of Seefeld along the forest promenade by the Wildsee, down over the Mähder meadows to the hamlets of Auland and Mühlberg, and up to the Hochleithenkopf, a lookout at the edge of the plateau with a wide view over the Inn valley.",
+      waterDescription: "The Wildsee is beside the path near the start, and Seefeld has cafés and inns at both ends. Bring water and a bowl.",
+      dogNotes: "Seefeld and Reith bei Seefeld have no commune lead order on oesterreich.gv.at, but Pettnau, which part of the walk crosses, orders a short lead or a muzzle everywhere outside buildings and fenced gardens (commune ordinance, as Pettnau told oesterreich.gv.at). Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Seefeld station: about 9.9 km there and back with 230 m of climb, about 3 h. The board recommends it all year; please don’t feed the ducks on the Wildsee.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, Wanderung zum Hochleithenkopf", url: "https://www.outdooractive.com/de/r/45212612" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.328919, lng: 11.189033, label: "Seefeld in Tirol station" },
+      desc: "An easy walk from Seefeld station past the Wildsee and over the Mähder meadows to Auland and Mühlberg, up to the Hochleithenkopf lookout over the Inn valley, and back the same way. 9.9 km there and back, about 3 h."
+    },
+    'seefeld-w18-winterwanderung-wildmoos': {
+      // Hand audit: 4 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “W18: Winterwanderung Schlagweg - Rauthgatter - Wildmoos”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Leutasch (lead all year on walking paths and pastures outside the village) and Telfs, which the Wildmoos belongs to (lead all year on paths outside the village and on pasture). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: 20 m across the L35 at the Ostbach bridge; the rest forest road (11.4 km), T1. The board clears it as a winter walk; the forest roads are the same all year. Built on the board’s own line, an out-and-back to the Wildmoosalm: 11.4 km drawn against 11.5 km published, which is already the round trip.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Leutasch – Muggenmoos – Wildmoos (Seefeld plateau)",
+      distance: 11.5,
+      elevation: 230,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Up to the Muggenmoos, on past the Wildmoos holiday home to the Wildmoosalm, and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Ostbach bridge in Leutasch, by the “Leutasch Ostbach Hotel Karwendel” bus stop (buses from Seefeld, Telfs and Mittenwald), where the Tourismusverband Seefeld starts the walk; car park P11 “Moos Rödlach” is ten minutes’ walk away.",
+        "sequence": "Follow the signed forest roads up through the woods to the Muggenmoos Alm (1,252 m), with a view of the Hohe Munde. Go on through the forest past the Wildmoos holiday home (Ferienheim) to the Wildmoosalm (1,338 m). Come back past the holiday home and the Muggenmoos Alm the same way to the Ostbach bridge.",
+        "switches": "From the Ostbach bridge up the signed forest roads to the Muggenmoos Alm; on past the Wildmoos holiday home to the Wildmoosalm; back past the Muggenmoos Alm to Ostbach.",
+        "sources": [
+          {
+            "label": "Region Seefeld, W18: Winterwanderung Schlagweg - Rauthgatter - Wildmoos (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/801883480",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Wildmoosalm and its meadow, the turning point (Strubbl on Wikimedia Commons, CC BY-SA 4.0), 10 October 2023, 0 m from the line.",
+        route: "Official one-way walk of 11.5 km from The Ostbach bridge, Leutasch, as the Tourismusverband Seefeld on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 11.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Ostbach bridge in Leutasch, follow the signed forest roads up to the Muggenmoos Alm, go on past the Wildmoos holiday home to the Wildmoosalm, and come back past the Muggenmoos Alm the same way to the bridge.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 11.5 km there and back, 230 m of climb (Tourismusverband Seefeld), between 1,159 m and 1,345 m. The line ORMA drew from the board’s own measures 11.4 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “W18: Winterwanderung Schlagweg - Rauthgatter - Wildmoos” (its tour page, with figures and line)",
+          "Gemeinde Leutasch, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Leutasch”, read 4 December 2026): dogs on a lead all year on public ground in the village, on pastures and on walking, hiking and cycling paths outside it, except the south-bank path along the Ache from the Öfen footbridge to the Gaistal entrance; a muzzle on playgrounds, on the marked road in Oberweidach and by the Kirchplatzl kindergarten",
+          "Gemeinde Telfs, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Telfs”, read 4 December 2026): dogs on a lead of at most 2 m all year in public places and parks, on public ground in the village, on field, walking, hiking and cycling paths outside the village, and on grazed pasture, except the areas shown on the plan attached to the order",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The board clears the forest roads in winter, but they can still be icy or slippery: check your dog’s paws for snow and ice","Horse-drawn carriages and sleighs run to the Wildmoosalm: keep your dog close and step aside when they pass","Cattle graze round the Wildmoos in summer: keep your dog on a short lead and give the herd room"],
+      terrainType: "Forest road",
+      shadeDescription: "Half shaded: the forest roads run through spruce woods for about half the way; the meadows of the Muggenmoos and the Wildmoos are open.",
+      terrainDescription: "A quiet walk on broad forest roads from Ostbach in the Leutasch valley up through the woods to the Muggenmoos Alm, with the Hohe Munde above, and on across the Wildmoos to the Wildmoosalm, an inn in the meadows above Seefeld.",
+      waterDescription: "The Muggenmoos Alm and the Wildmoosalm serve food and drink when they are open. There is no stream on the way: bring water and a bowl.",
+      dogNotes: "Leutasch orders a lead all year on walking, hiking and cycling paths and on pastures outside the village (commune ordinance, as Leutasch told oesterreich.gv.at), and Telfs, which the Wildmoos belongs to, orders a lead of at most 2 m all year on walking and hiking paths outside the village and on grazed pasture. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Ostbach bridge in Leutasch, by the bus stop: about 11.5 km there and back with 230 m of climb, about 3 h 30. The board lists it as a cleared winter walk and for every month.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, W18: Winterwanderung Schlagweg - Rauthgatter - Wildmoos", url: "https://www.outdooractive.com/de/r/801883480" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.353355, lng: 11.131209, label: "The Ostbach bridge, Leutasch" },
+      desc: "A quiet forest-road walk from Ostbach in Leutasch up to the Muggenmoos Alm and on past the Wildmoos holiday home to the Wildmoosalm, and back the same way. 11.5 km there and back, about 3 h 30."
     }
   };
 
