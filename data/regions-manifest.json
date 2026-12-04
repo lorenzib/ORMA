@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T16:07:27.811Z",
+  "generatedAt": "2026-12-04T16:50:08.061Z",
   "regions": {
     "dolomites": {
-      "trailCount": 461,
-      "trails": "data/regions/dolomites-trails.js?v=f6406afd822b",
+      "trailCount": 467,
+      "trails": "data/regions/dolomites-trails.js?v=58357efc9123",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -466,6 +466,12 @@
         "primiero-laghi-di-colbricon-da-malga-ces": "data/trail-details/primiero-laghi-di-colbricon-da-malga-ces.js?v=d27458a7c7e7",
         "eisacktal-raas-raiermoos": "data/trail-details/eisacktal-raas-raiermoos.js?v=57e45d537c50",
         "campodenno-dercolo-castel-belasi": "data/trail-details/campodenno-dercolo-castel-belasi.js?v=e29b9f7ba046",
+        "gionghi-baita-belem-belvedere": "data/trail-details/gionghi-baita-belem-belvedere.js?v=2367298daf2e",
+        "serrada-forra-del-lupo-forte-dosso-delle-somme": "data/trail-details/serrada-forra-del-lupo-forte-dosso-delle-somme.js?v=4586b689713e",
+        "forte-belvedere-strada-nuova-val-d-astico": "data/trail-details/forte-belvedere-strada-nuova-val-d-astico.js?v=2f6f82584896",
+        "giro-dei-piani-di-bosentino": "data/trail-details/giro-dei-piani-di-bosentino.js?v=683c19ce3e0f",
+        "giro-del-tomazol-lanzino": "data/trail-details/giro-del-tomazol-lanzino.js?v=4662c0e050b1",
+        "bosentino-castel-vigolo": "data/trail-details/bosentino-castel-vigolo.js?v=419eb645caef",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -591,8 +597,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 33,
-      "trails": "data/regions/lombardy-trails.js?v=9831380e9f64",
+      "trailCount": 34,
+      "trails": "data/regions/lombardy-trails.js?v=e92a536e020a",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=d3fe523b2dfc",
@@ -626,7 +632,8 @@
         "tremosine-monte-bestone-panorami": "data/trail-details/tremosine-monte-bestone-panorami.js?v=4e8440c93fc9",
         "valle-sabbia-idro-anfo-lakeside-path": "data/trail-details/valle-sabbia-idro-anfo-lakeside-path.js?v=fdd1331ebe04",
         "pontedilegno-case-di-viso-scursai": "data/trail-details/pontedilegno-case-di-viso-scursai.js?v=bc44fd56d31a",
-        "limone-sentiero-del-sole": "data/trail-details/limone-sentiero-del-sole.js?v=688e99ac7517"
+        "limone-sentiero-del-sole": "data/trail-details/limone-sentiero-del-sole.js?v=688e99ac7517",
+        "limone-cascata-di-sopino": "data/trail-details/limone-cascata-di-sopino.js?v=8460cdbcaf86"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -1373,6 +1380,12 @@
     "primiero-laghi-di-colbricon-da-malga-ces": "dolomites",
     "eisacktal-raas-raiermoos": "dolomites",
     "campodenno-dercolo-castel-belasi": "dolomites",
+    "gionghi-baita-belem-belvedere": "dolomites",
+    "serrada-forra-del-lupo-forte-dosso-delle-somme": "dolomites",
+    "forte-belvedere-strada-nuova-val-d-astico": "dolomites",
+    "giro-dei-piani-di-bosentino": "dolomites",
+    "giro-del-tomazol-lanzino": "dolomites",
+    "bosentino-castel-vigolo": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1504,6 +1517,7 @@
     "valle-sabbia-idro-anfo-lakeside-path": "lombardy",
     "pontedilegno-case-di-viso-scursai": "lombardy",
     "limone-sentiero-del-sole": "lombardy",
+    "limone-cascata-di-sopino": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -2512,6 +2526,13 @@
     "villach-warmbad-birkenhain": "warmbad-birkenhainrunde",
     "faak-burgarena-finkenstein": "burgarena-finkenstein",
     "villach-warmbad-archaeology-trail": "archaeologie-pfad-warmbad",
+    "limone-cascata-di-sopino": "limone-cascata-di-sopino",
+    "gionghi-baita-belem-belvedere": "gionghi-baita-belem-belvedere",
+    "serrada-forra-del-lupo-forte-dosso-delle-somme": "serrada-forra-del-lupo-forte-dosso-delle-somme",
+    "forte-belvedere-strada-nuova-val-d-astico": "forte-belvedere-strada-nuova-val-d-astico",
+    "giro-dei-piani-di-bosentino": "giro-dei-piani-di-bosentino",
+    "giro-del-tomazol-lanzino": "giro-del-tomazol-lanzino",
+    "bosentino-castel-vigolo": "bosentino-castel-vigolo",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3313,6 +3334,13 @@
     "warmbad-birkenhainrunde": "villach-warmbad-birkenhain",
     "burgarena-finkenstein": "faak-burgarena-finkenstein",
     "archaeologie-pfad-warmbad": "villach-warmbad-archaeology-trail",
+    "limone-cascata-di-sopino": "limone-cascata-di-sopino",
+    "gionghi-baita-belem-belvedere": "gionghi-baita-belem-belvedere",
+    "serrada-forra-del-lupo-forte-dosso-delle-somme": "serrada-forra-del-lupo-forte-dosso-delle-somme",
+    "forte-belvedere-strada-nuova-val-d-astico": "forte-belvedere-strada-nuova-val-d-astico",
+    "giro-dei-piani-di-bosentino": "giro-dei-piani-di-bosentino",
+    "giro-del-tomazol-lanzino": "giro-del-tomazol-lanzino",
+    "bosentino-castel-vigolo": "bosentino-castel-vigolo",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
