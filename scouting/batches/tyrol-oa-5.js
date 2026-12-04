@@ -288,6 +288,10 @@ const walks = [
     pageName: 'W18: Winterwanderung Schlagweg - Rauthgatter - Wildmoos',
     quote: 'Leicht · Strecke 11,5 km · Dauer 3:30 h · Aufstieg 230 hm · Abstieg 230 hm · Beste Jahreszeit Jan–Dez · “Dies ist ein geräumter Winterwanderweg. Es kann dennoch zu eisigen oder rutschigen Stellen kommen.”',
     loop: false,
+    // The board keeps this path cleared in winter and lists it as good all year
+    // (Beste Jahreszeit Jan–Dez): its months, not a snow estimate, so the walk
+    // is not shown out of season in December to February.
+    season: { months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], source: { label: 'Tourismusverband Seefeld, W18: Winterwanderung Schlagweg - Rauthgatter - Wildmoos (Outdooractive, best season)', url: 'https://www.outdooractive.com/de/r/801883480', accessedAt: '2026-12-04' } },
     area: 'Leutasch – Muggenmoos – Wildmoos (Seefeld plateau)',
     km1: 11.5,
     distance: 11.5,

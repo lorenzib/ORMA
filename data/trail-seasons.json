@@ -9252,14 +9252,26 @@
     },
     "seefeld-w18-winterwanderung-wildmoos": {
       "highPoint": 1357,
-      "snow": {
+      "recommended": {
         "months": [
           1,
           2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
           12
         ],
-        "likelihood": "possible",
-        "highPoint": 1357
+        "source": {
+          "label": "Tourismusverband Seefeld, W18: Winterwanderung Schlagweg - Rauthgatter - Wildmoos (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/801883480",
+          "accessedAt": "2026-12-04"
+        }
       }
     },
     "seefeld-wanderung-entlang-dem-achweg": {
