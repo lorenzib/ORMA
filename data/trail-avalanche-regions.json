@@ -2794,12 +2794,6 @@
       ],
       "highPoint": 2426
     },
-    "seefeld-rundwanderung-aussichtsplattform-brunschkopf": {
-      "regions": [
-        "AT-07-03"
-      ],
-      "highPoint": 1498
-    },
     "seefeld-rundwanderung-gleirschhoehe": {
       "regions": [
         "AT-07-04",
@@ -2813,23 +2807,11 @@
       ],
       "highPoint": 1170
     },
-    "seefeld-rundwanderung-wildmoos-lottenseehuette": {
-      "regions": [
-        "AT-07-03"
-      ],
-      "highPoint": 1479
-    },
     "seefeld-w18-winterwanderung-wildmoos": {
       "regions": [
         "AT-07-03"
       ],
       "highPoint": 1357
-    },
-    "seefeld-w30-winterwanderung-friedensweg": {
-      "regions": [
-        "AT-07-03"
-      ],
-      "highPoint": 1328
     },
     "seefeld-wanderung-entlang-dem-achweg": {
       "regions": [

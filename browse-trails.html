@@ -340,11 +340,12 @@
     .browse-design-head .browse-dogline{margin-left:auto;font-size:13px;text-align:right;}
     .browse-dogline .orma-icon{display:none;}
     .browse-primary-controls{margin:6px -16px 0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;}
-    #browseTools{display:grid;grid-auto-flow:column;grid-auto-columns:max-content;grid-template-rows:auto auto;gap:8px;align-items:center;justify-content:start;overflow-x:auto;scrollbar-width:none;padding:4px 16px;}
-    #browseTools::-webkit-scrollbar{display:none;}
-    #browseTools>.browse-search-group{grid-row:1;grid-column:1 / span 6;position:sticky;left:0;width:calc(100vw - 32px);}
+    #browseTools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-start;overflow:visible;padding:4px 16px;}
+    /* Every chip stays on screen: the row wraps, it never scrolls sideways
+       (owner, 4 Dec). */
+    #browseTools>.browse-search-group{order:0;flex:1 1 100%;}
     #browseChipRow{display:contents;}
-    #browseTools>*:not(.browse-search-group),#browseChipRow>*{grid-row:2;}
+    #browseTools>*:not(.browse-search-group),#browseChipRow>*{flex:none;}
     #browseTools>#browseFiltersWrap{order:1;flex:none;}
     #browseSeasonChip{order:2;}
     #browseTools>.browse-area-wrap{order:3;}
@@ -1283,10 +1284,8 @@
 <a href="trail.html?id=franz-josephs-hoehe-loop-weissensee" style="display:block;color:inherit;">Franz-Josephs-Höhe loop, Weissensee</a>
 <a href="trail.html?id=burgarena-finkenstein" style="display:block;color:inherit;">From Faak round the Kanzianiberg to the Finkenstein castle ruins</a>
 <a href="trail.html?id=hundsmarhof" style="display:block;color:inherit;">From Heiligengeist to the Hundsmarhof</a>
-<a href="trail.html?id=rundwanderung-aussichtsplattform-brunschkopf-moesern" style="display:block;color:inherit;">From Mösern round the Brunschkopf to its viewing platform</a>
 <a href="trail.html?id=w18-winterwanderung-schlagweg-rauthgatter-wildmoos" style="display:block;color:inherit;">From Ostbach through the Muggenmoos to the Wildmoosalm</a>
 <a href="trail.html?id=wanderung-zum-hochleithenkopf" style="display:block;color:inherit;">From Seefeld past the Wildsee to the Hochleithenkopf</a>
-<a href="trail.html?id=rundwanderung-wildmoos-lottenseehuette" style="display:block;color:inherit;">From the Möserer See over the Wildmoos to the Lottenseehütte</a>
 <a href="trail.html?id=gailweg-maria-luggau" style="display:block;color:inherit;">Gail river walk, Maria Luggau</a>
 <a href="trail.html?id=genoesns-bruendl-loop-weissensee" style="display:block;color:inherit;">Genösn’s Bründl loop, Weissensee</a>
 <a href="trail.html?id=wanderung-zur-gaistalalm-tillfussalm" style="display:block;color:inherit;">Into the Gaistal to the Gaistalalm and the Tillfussalm</a>
@@ -1309,7 +1308,6 @@
 <a href="trail.html?id=alpbacher-heimatweg" style="display:block;color:inherit;">The Heimatweg loop round Alpbach</a>
 <a href="trail.html?id=w33-winterrundwanderung-hoelltal" style="display:block;color:inherit;">The Hölltal panorama loop above Reith</a>
 <a href="trail.html?id=kultour-burgenweg-alpbachtal" style="display:block;color:inherit;">The KulTour castles loop from Rattenberg</a>
-<a href="trail.html?id=w30-winterwanderung-friedensweg" style="display:block;color:inherit;">The Path of Peace round the Möserer See to the Friedensglocke</a>
 <a href="trail.html?id=passo-stalle-vogelgrand" style="display:block;color:inherit;">The Vogelgrand from Passo Stalle</a>
 <a href="trail.html?id=archaeologie-pfad-warmbad" style="display:block;color:inherit;">The Warmbad archaeology trail over the Tscheltschnigkogel</a>
 <a href="trail.html?id=baumkirchner-tal-leichte-wanderung" style="display:block;color:inherit;">Through the Baumkirchner Tal</a>
