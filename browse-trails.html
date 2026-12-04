@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261202-95">
+<link rel="stylesheet" href="styles.css?v=20261203-2">
 <style>
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
@@ -248,6 +248,85 @@
     #browseTools #browseFiltersBtn{width:auto;padding-inline:12px;}
     #browseTools #browseFiltersBtn .li-caret{display:none;}
   }
+
+  /* ============================================================
+     Trails page, 3 Dec redesign: one title row, one row of chip
+     filters that stays in view, the map held on the left while the
+     list scrolls beside it. Later rules win over the ones above.
+     ============================================================ */
+  .browse-design-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px;padding-top:18px;padding-bottom:0;margin-bottom:0;}
+  #trailCountHeading{margin:0;}
+  .browse-design-head .browse-dogline{display:inline-flex;align-items:center;gap:8px;max-width:none;margin:0 0 0 auto;font-size:14px;line-height:1.3;color:var(--ink-soft);white-space:normal;}
+  .browse-dogline .orma-icon{width:26px;height:26px;}
+  .browse-dogline a{color:var(--accent);font-weight:600;text-decoration:none;}
+  .browse-dogline a:hover{text-decoration:underline;}
+  .browse-dogline__guest[hidden]{display:none;}
+  .browse-design-wrap{padding-top:0;}
+  .browse-primary-controls{position:sticky;top:var(--topnav-sticky-offset,81px);z-index:40;margin:0 calc(-1 * clamp(24px,3vw,44px));padding:12px clamp(24px,3vw,44px);border:0;border-bottom:1px solid var(--paper-line);border-radius:0;background:var(--bg);box-shadow:none;}
+  #browseTools{flex-wrap:wrap;gap:6px;margin:0;}
+  #browseTools>.browse-search-group{flex:0 1 190px;min-width:160px;height:40px;border-radius:10px;padding:0 3px;}
+  .browse-area-wrap{position:relative;flex:none;}
+  #browseAreaLabel{max-width:170px;overflow:hidden;text-overflow:ellipsis;}
+  .browse-area-panel{position:absolute;top:46px;left:0;z-index:60;width:280px;padding:10px;border:1px solid var(--paper-line);border-radius:12px;background:#fff;box-shadow:0 14px 34px -12px rgba(46,64,52,.35);}
+  .browse-area-panel[hidden]{display:none;}
+  .browse-area-panel .browse-area-controls{display:flex;flex-direction:column;align-items:stretch;gap:8px;}
+  .browse-area-panel .browse-geo-group,.browse-area-panel .browse-geo-group--valley{flex:none;width:100%;}
+  .browse-area-panel .browse-geo-group .area-select-trigger{width:100%;justify-content:space-between;border-radius:10px;}
+  .browse-chiprow{display:contents;}
+  .browse-chip,.browse-quick-filter,.browse-saved-only,#browseFiltersBtn,.browse-geo-group .area-select-trigger{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;min-height:40px;box-sizing:border-box;padding:0 12px;border:1.5px solid var(--paper-line);border-radius:999px;background:#fff;color:var(--ink);font:500 14px/1 'Inter',sans-serif;cursor:pointer;white-space:nowrap;}
+  .browse-chip:hover,.browse-quick-filter:hover,.browse-saved-only:hover,#browseFiltersBtn:hover,.browse-geo-group .area-select-trigger:hover{border-color:#B9BBA9;}
+  .browse-chip .orma-icon{width:16px;height:16px;}
+  .browse-chip__caret{flex:none;opacity:.7;}
+  .browse-chip[aria-pressed="true"],.browse-quick-filter[aria-pressed="true"],.browse-saved-only[aria-pressed="true"],#browseFiltersBtn.on{background:var(--btn-primary,#2E4034);border-color:var(--btn-primary,#2E4034);color:#fff;font-weight:600;}
+  .browse-saved-only[aria-pressed="true"] .browse-saved-count{background:rgba(255,255,255,.2);color:#fff;}
+  #browseTools .browse-geo-group .area-select-trigger .area-select-trigger__kicker{color:inherit;font:500 14px/1 'Inter',sans-serif;letter-spacing:0;text-transform:none;}
+  .browse-geo-group .area-select-trigger{font-size:14px;}
+  #browseFiltersBtn .li-caret{display:none;}
+  .browse-chipmenu{position:relative;}
+  .browse-chipmenu__list{position:absolute;top:46px;left:0;z-index:60;min-width:200px;padding:6px;border:1px solid var(--paper-line);border-radius:12px;background:#fff;box-shadow:0 14px 34px -12px rgba(46,64,52,.35);}
+  .browse-chipmenu__list[hidden]{display:none;}
+  .browse-chipmenu__list button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:40px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--ink);font:500 14px 'Inter',sans-serif;text-align:left;cursor:pointer;}
+  .browse-chipmenu__list button:hover{background:var(--bg);}
+  .browse-chipmenu__list button[aria-pressed="true"]{font-weight:700;}
+  .browse-chipmenu__list button[aria-pressed="true"]::after{content:"";width:14px;height:8px;border-left:2px solid var(--safety-safe);border-bottom:2px solid var(--safety-safe);transform:rotate(-45deg) translateY(-2px);}
+  #browseFiltersMenu{left:0;right:auto;}
+  #browseFiltersMenu .browse-quick-filters{flex-wrap:wrap;}
+  .browse-location-breadcrumb:empty{display:none;}
+  .browse-active-chips{margin-top:8px;}
+  /* The card on this page: save is a square button with the line icon;
+     the foot holds the season tags and the Compare tick box. */
+  .browse-card-save{width:36px;height:36px;border-radius:10px;background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(20,30,22,.2);}
+  .browse-card-save .orma-icon{width:18px;height:18px;}
+  .browse-card-save[aria-pressed="true"]{background:var(--btn-primary,#2E4034);color:#fff;}
+  .tcard__foot.browse-card-actions{flex-direction:row;align-items:center;justify-content:space-between;gap:10px;}
+  .tcard__foot .tcard__chips{min-width:0;}
+  .browse-card-compare,.browse-card-compare[aria-pressed="true"]{flex:none;color:var(--ink);font:600 12px 'Inter',sans-serif;}
+  .browse-card-compare[aria-pressed="true"]::before{border-color:var(--btn-primary,#2E4034);background-color:var(--btn-primary,#2E4034);}
+  .browse-results-meta{font-size:14px;}
+  .browse-results-meta #browseResultCount{color:var(--ink);font:700 17px/1.2 'Bricolage Grotesque',sans-serif;}
+  .browse-offseason{font-size:14px;}
+  @media(min-width:1041px){
+    .browse-search-submit{display:none;}
+    /* The Area chip already says the place. */
+    .browse-location-breadcrumb{display:none;}
+    /* Each chip in the row shows its own state; Clear filters is by the count. */
+    .browse-active-chips{display:none;}
+    .browse-explorer{grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:start;height:auto;min-height:0;margin:0 calc(-1 * clamp(24px,3vw,44px));border:0;border-radius:0;background:none;overflow:visible;box-shadow:none;}
+    .browse-map-pane{position:sticky;top:calc(var(--topnav-sticky-offset,81px) + var(--browse-bar-h,65px));height:calc(100vh - var(--topnav-sticky-offset,81px) - var(--browse-bar-h,65px));border-right:1px solid var(--paper-line);}
+    .browse-list-pane{overflow:visible;padding:18px clamp(24px,3vw,44px) 96px 24px;border-left:0;background:none;}
+    .browse-list-pane .browse-results-meta{position:static;margin:0 0 10px;padding:0;background:none;backdrop-filter:none;}
+    .simple-grid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;}
+  }
+  /* Phones and tablets: the chips take several rows, so the bar scrolls
+     away with the page instead of holding a third of the screen. */
+  @media(max-width:1040px){
+    .browse-primary-controls{position:static;}
+  }
+  @media(max-width:760px){
+    .browse-primary-controls{margin:0 -16px;padding:10px 16px;}
+    .browse-design-head .browse-dogline{margin-left:0;}
+    #browseTools>.browse-search-group{flex:1 1 100%;}
+  }
 </style>
 <link rel="stylesheet" href="geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="discovery-filters.css">
@@ -265,15 +344,11 @@
   </div>
 </div>
 
-<!-- Same guest bar as the homepage, for continuity; hidden once logged in. -->
-<div class="hp-guestbar hp-guestbar--compact" id="browseGuestBar">
-  <div class="hp-guestbar-copy"><b data-i18n="browse.guest.title">Guest mode</b> · <span data-i18n="browse.guest.sub">Scores use a medium dog until you add yours.</span></div>
-  <a class="hp-guestbar-cta" href="/?wizard=1" data-i18n="hp.guest.addDog">Add your dog</a>
-</div>
-
+<!-- Title row: the page name and, on the same line, whose dog the scores
+     are for. Guests get the way to add theirs; members never see that link. -->
 <header class="browse-design-head section-page-head">
   <h1 id="trailCountHeading" data-i18n="account.nav.browse">Trails</h1>
-  <p class="sub section-page-subtitle" data-i18n="browse.sub">Browse every trail, or narrow the map to somewhere you want to walk.</p>
+  <p class="browse-dogline section-page-subtitle" id="browseDogLine" data-inline-dog-profile><span data-orma-icon="print:dog"></span><span id="browseDogLineText"></span><span id="browseGuestBar" class="browse-dogline__guest"> · <a id="browseAddDog" href="/?wizard=1" data-i18n="hp.guest.addDog">Add your dog</a></span></p>
 </header>
 
 <main class="browse-design-wrap section-page-wrap">
@@ -288,8 +363,11 @@
       </label>
       <button type="button" id="browseSearchBtn" class="browse-search-submit" data-i18n="browse.search.go">Search</button>
     </div>
-    <!-- Country, Region and Valley sit in the row, as on Collections and the
-         signed-in home page; the rest of the narrowing is inside Filters. -->
+    <!-- One Area chip (owner, 3 Dec): it names the place chosen and opens
+         the Country, Region and Valley pickers. -->
+    <div class="browse-area-wrap" id="browseAreaWrap">
+      <button type="button" class="browse-chip" id="browseAreaBtn" aria-haspopup="true" aria-expanded="false" aria-controls="browseAreaPanel" aria-pressed="false"><span data-orma-icon="line:map-pin"></span><span id="browseAreaLabel" data-i18n="browse.area.all">All areas</span><svg class="browse-chip__caret" viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5l3 3 3-3"/></svg></button>
+      <div class="browse-area-panel" id="browseAreaPanel" hidden>
     <div class="browse-area-controls" id="browseAreaControls" role="group" aria-label="Choose trail area" data-i18n-aria-label="page.browseTrails.chooseTrailArea">
       <label class="browse-geo-group geo-filter-control" for="browseCountrySelect">
         <span class="browse-geo-label" data-i18n="browse.geo.country">Country</span>
@@ -304,6 +382,16 @@
         <span class="area-select-shell"><select id="browseValleySelect" data-compact-label data-kicker-until-selected data-control-kicker="Valley" aria-label="Filter trails by valley" data-i18n-aria-label="browse.filters.filterValley"></select></span>
       </label>
     </div>
+      </div>
+    </div>
+    <!-- The short row (owner, 3 Dec): place, season, distance and trail
+         level stay in view; everything else is in Filters, and nothing is
+         listed in both. -->
+    <div class="browse-chiprow" id="browseChipRow">
+      <button type="button" class="browse-chip" id="browseSeasonChip" aria-pressed="true"><span data-orma-icon="line:season"></span><span data-i18n="browse.chip.goodNow">Good now</span></button>
+      <div class="browse-chipmenu" data-chip-menu="distance"></div>
+      <div class="browse-chipmenu" data-chip-menu="level"></div>
+    </div>
     <div class="li-menuwrap" id="browseFiltersWrap">
         <button type="button" id="browseFiltersBtn" class="li-filt discovery-filter-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="browseFiltersMenu">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4"/></svg>
@@ -315,23 +403,20 @@
             <button type="button" id="browseFiltersReset" data-i18n="browse.filters.resetAll">Reset all</button>
           </div>
           <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.quick">Quick filters</div>
+            <div class="li-fsec" data-i18n="browse.filters.forDog">For your dog</div>
             <div class="browse-quick-filters" aria-label="Quick dog filters" data-i18n-aria-label="browse.quick.aria">
-              <button type="button" class="browse-quick-filter" id="browseQuickShade" aria-pressed="false"><span data-dp-icon="shade" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.shade">High shade</span></button>
-              <button type="button" class="browse-quick-filter" id="browseWater" aria-pressed="false" data-audit-label="Water point listed"><span data-dp-icon="water" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.water">Water</span></button>
-              <button type="button" class="browse-quick-filter" id="browseChairlifts" aria-pressed="false" data-audit-label="Chairlift-assisted routes" title="Routes that ride an open chairlift are hidden by default: they can be fatal for a dog not used to one" data-i18n-title="browse.chairlifts.title"><span data-dp-icon="lifts" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.chairlifts.label">Include chairlift routes</span></button>
-              <button type="button" class="browse-quick-filter" id="browseMultiDay" aria-pressed="false" data-audit-label="Multi-day routes" title="Show long multi-day itineraries (over 25 km)" data-i18n-title="browse.quick.multiDayTitle"><span data-dp-icon="hut" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.multiDay">Multi-day</span></button>
+              <button type="button" class="browse-quick-filter" id="browseQuickShade" aria-pressed="false"><span data-i18n="browse.quick.shade">High shade</span></button>
+              <button type="button" class="browse-quick-filter" id="browseWater" aria-pressed="false" data-audit-label="Water point listed"><span data-i18n="browse.quick.water">Water</span></button>
             </div>
-          </div>
-          <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.distance">Distance</div>
-            <div class="li-seg" id="brDistSeg"></div>
             <div class="li-fsec" data-i18n="browse.filters.minMatch">Minimum match</div>
             <div class="li-seg" id="brMatchSeg"></div>
           </div>
           <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.terrain">Trail level</div>
-            <div class="li-seg" id="brTerrainSeg"></div>
+            <div class="li-fsec" data-i18n="browse.filters.include">Also show</div>
+            <div class="browse-quick-filters">
+              <button type="button" class="browse-quick-filter" id="browseChairlifts" aria-pressed="false" data-audit-label="Chairlift-assisted routes" title="Routes that ride an open chairlift are hidden by default: they can be fatal for a dog not used to one" data-i18n-title="browse.chairlifts.title"><span data-dp-icon="lifts" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.chairlifts.label">Include chairlift routes</span></button>
+              <button type="button" class="browse-quick-filter" id="browseMultiDay" aria-pressed="false" data-audit-label="Multi-day routes" title="Show long multi-day itineraries (over 25 km)" data-i18n-title="browse.quick.multiDayTitle"><span data-dp-icon="hut" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.multiDay">Multi-day</span></button>
+            </div>
           </div>
           <button type="button" class="li-apply" id="browseFiltersApply" data-i18n="browse.filters.show">Show trails</button>
         </div>
@@ -420,10 +505,6 @@
       <button id="browseMapExpandBtn" type="button" class="map-expand-btn li-map-expand" aria-label="Expand map" aria-expanded="false" data-i18n-aria-label="page.index.expandMap"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg> <span data-i18n="page.index.expandMap">Expand map</span></button>
     </div>
     <div class="browse-list-pane">
-      <!-- What Compare does, feeds the tray at the bottom + compare.html -->
-      <aside class="browse-compare-note" data-i18n="page.browseTrails.decidingBetweenTrailsPickCompare">
-        <b>Deciding between trails?</b> Pick <em>Compare</em> on two or three and we'll put distance, terrain, shade, water and dog fit side by side.
-      </aside>
       <div class="browse-results-meta">
         <span id="browseResultCount" aria-live="polite"></span>
         <span class="browse-result-accessible" data-i18n="browse.trustNote">Trail information comes from map data and ORMA’s own sources.</span>
@@ -451,7 +532,6 @@
 <a href="trail.html?id=altfasstal-to-wieserhuette" style="display:block;color:inherit;">Altfasstal to the Wieserhütte</a>
 <a href="trail.html?id=andalo-tana-ermellino" style="display:block;color:inherit;">Andalo – Tana dell’Ermellino</a>
 <a href="trail.html?id=anello-dei-colli" style="display:block;color:inherit;">Anello dei Colli</a>
-<a href="trail.html?id=anello-dei-faggi" style="display:block;color:inherit;">Anello dei Faggi</a>
 <a href="trail.html?id=anello-dei-forti" style="display:block;color:inherit;">Anello dei Forti</a>
 <a href="trail.html?id=anello-dei-pradi" style="display:block;color:inherit;">Anello dei Pradi</a>
 <a href="trail.html?id=anello-del-bosco" style="display:block;color:inherit;">Anello del Bosco</a>
@@ -468,6 +548,7 @@
 <a href="trail.html?id=anton-schwingshackl-weg" style="display:block;color:inherit;">Anton Schwingshackl Weg</a>
 <a href="trail.html?id=archeopfad-brixen" style="display:block;color:inherit;">Archeopfad Brixen</a>
 <a href="trail.html?id=archeton-to-ceresera-cansiglio-forest" style="display:block;color:inherit;">Archeton to Ceresera in the Cansiglio forest</a>
+<a href="trail.html?id=andalo-lake-circuit" style="display:block;color:inherit;">Around the Lago di Andalo</a>
 <a href="trail.html?id=astragal-villa-bosco-secolare" style="display:block;color:inherit;">Astragal to Villa through the old forest</a>
 <a href="trail.html?id=aussergsell-innergsell-loop" style="display:block;color:inherit;">Außergsell – Innergsell loop</a>
 <a href="trail.html?id=bastione-santa-maria-maddalena-riva-del-garda" style="display:block;color:inherit;">Bastione, Santa Maria Maddalena and the Foci di San Giacomo</a>
@@ -497,6 +578,7 @@
 <a href="trail.html?id=cogolo-santa-lucia" style="display:block;color:inherit;">Cogolo to the Santa Lucia church</a>
 <a href="trail.html?id=varena-spianez-loop" style="display:block;color:inherit;">Col passeggino tra Varena e Spianez</a>
 <a href="trail.html?id=col-raiser-seceda" style="display:block;color:inherit;">Col Raiser – Seceda</a>
+<a href="trail.html?id=malga-ces-to-colbricon-lakes" style="display:block;color:inherit;">Colbricon lakes from Malga Ces</a>
 <a href="trail.html?id=colfosco-rifugio-puez" style="display:block;color:inherit;">Colfosco to the Rifugio Puez</a>
 <a href="trail.html?id=compatsch-wiedner-eck-loop" style="display:block;color:inherit;">Compatsch – Wiedner Eck loop</a>
 <a href="trail.html?id=corvara-colfosco" style="display:block;color:inherit;">Corvara – Colfosco</a>
@@ -539,14 +621,16 @@
 <a href="trail.html?id=masi-di-cavalese-malga-salanzada-cascata-di-cavalese" style="display:block;color:inherit;">From Masi di Cavalese to the Cascata di Cavalese by Malga Salanzada</a>
 <a href="trail.html?id=nosellari-lago-di-lavarone" style="display:block;color:inherit;">From Nosellari to the Lago di Lavarone</a>
 <a href="trail.html?id=forte-sommo-alto-passo-sommo" style="display:block;color:inherit;">From Passo Sommo to Forte Sommo Alto</a>
+<a href="trail.html?id=raas-to-raiermoos-biotope" style="display:block;color:inherit;">From Raas to the Raiermoos biotope</a>
 <a href="trail.html?id=st-sigmund-kiens-issinger-weiher-and-back" style="display:block;color:inherit;">From St. Sigmund to the Issinger Weiher</a>
+<a href="trail.html?id=lake-carezza-to-haeusler-sam-hut" style="display:block;color:inherit;">From the Lago di Carezza to the Häusler Sam hut</a>
+<a href="trail.html?id=lake-carezza-to-haeusler-sam-hut-winter" style="display:block;color:inherit;">From the Lago di Carezza to the Häusler Sam hut in winter</a>
 <a href="trail.html?id=malga-bissina-lago-di-campo-passo-campo" style="display:block;color:inherit;">From the Malga Bissina dam to Passo Campo by the Lago di Campo</a>
 <a href="trail.html?id=vi-open-air-museum-goma-pass-and-back" style="display:block;color:inherit;">From Vì to the Göma pass</a>
 <a href="trail.html?id=castel-thun-ton" style="display:block;color:inherit;">From Vigo di Ton to Castel Thun</a>
 <a href="trail.html?id=furnacia-la-crusc" style="display:block;color:inherit;">Furnacia – La Crusc</a>
 <a href="trail.html?id=percorso-geologico-val-di-rabbi" style="display:block;color:inherit;">Geology trail in the Val di Rabbi</a>
-<a href="trail.html?id=geotrail-bula-pufels-bulla-osm-11814834" style="display:block;color:inherit;">Geotrail Bula - Pufels - Bulla</a>
-<a href="trail.html?id=geotrail-bula-pufels-bulla" style="display:block;color:inherit;">Geotrail Bula / Pufels / Bulla</a>
+<a href="trail.html?id=geotrail-bula-pufels-bulla" style="display:block;color:inherit;">Geotrail Bula - Pufels - Bulla</a>
 <a href="trail.html?id=cavalese-castello-di-fiemme-loop" style="display:block;color:inherit;">Giro ad anello Cavalese - Castello di Fiemme</a>
 <a href="trail.html?id=giro-dei-capitelli-kapellenrunde" style="display:block;color:inherit;">Giro dei Capitelli - Kapellenrunde</a>
 <a href="trail.html?id=giro-dei-ponti-noce-mezzolombardo" style="display:block;color:inherit;">Giro dei Ponti along the Noce</a>
@@ -592,7 +676,6 @@
 <a href="trail.html?id=kastelruth-bear-trap-loop" style="display:block;color:inherit;">Kastelruth bear-trap loop</a>
 <a href="trail.html?id=kirchensteig" style="display:block;color:inherit;">Kirchensteig</a>
 <a href="trail.html?id=kleine-schlossrunde" style="display:block;color:inherit;">Kleine Schlossrunde</a>
-<a href="trail.html?id=kofelrunde" style="display:block;color:inherit;">Kofelrunde</a>
 <a href="trail.html?id=kranterrunde" style="display:block;color:inherit;">Kranterrunde</a>
 <a href="trail.html?id=kulturwanderweg-peter-mitterhofer" style="display:block;color:inherit;">Kulturwanderweg Peter Mitterhofer</a>
 <a href="trail.html?id=scalata-alle-malghette" style="display:block;color:inherit;">La “scalata” alle Malghette</a>
@@ -635,8 +718,10 @@
 <a href="trail.html?id=maiser-waalweg" style="display:block;color:inherit;">Maiser Waalweg</a>
 <a href="trail.html?id=maistatt-loop-niederdorf" style="display:block;color:inherit;">Maistatt loop</a>
 <a href="trail.html?id=malga-aloch-pozza" style="display:block;color:inherit;">Malga Aloch e Masc Aloch</a>
+<a href="trail.html?id=malga-fraul-belvedere-anterivo" style="display:block;color:inherit;">Malga Fraul and the viewpoint over Anterivo</a>
 <a href="trail.html?id=malga-frommer-ochsenhuette" style="display:block;color:inherit;">Malga Frommer to the Baita Ochsenhütte</a>
 <a href="trail.html?id=malga-masi-fravort-rifugio-erterle" style="display:block;color:inherit;">Malga Masi and the Fravort ridge from the Rifugio Erterle</a>
+<a href="trail.html?id=malga-palu-dal-fontanino-val-del-monte" style="display:block;color:inherit;">Malga Palù from the Fontanino di Celentino</a>
 <a href="trail.html?id=malga-ra-stua" style="display:block;color:inherit;">Malga Ra Stua</a>
 <a href="trail.html?id=malga-strino" style="display:block;color:inherit;">Malga Strino</a>
 <a href="trail.html?id=marilleva-1400-malga-alta-fazzon" style="display:block;color:inherit;">Marilleva 1400 – Malga Alta di Fazzon</a>
@@ -669,7 +754,6 @@
 <a href="trail.html?id=niederdorf-lanaweg-loop" style="display:block;color:inherit;">Niederdorf – Lanaweg loop</a>
 <a href="trail.html?id=niederdorf-mooskirche" style="display:block;color:inherit;">Niederdorf – Mooskirche</a>
 <a href="trail.html?id=noerderberg-alms-loop-naturns" style="display:block;color:inherit;">Nörderberg alms loop, Naturns</a>
-<a href="trail.html?id=nossingbuhel" style="display:block;color:inherit;">Nössingbühel</a>
 <a href="trail.html?id=oberkirn-to-verdins-via-prenn" style="display:block;color:inherit;">Oberkirn to Verdins via Prenn and Untertall</a>
 <a href="trail.html?id=olang-welsberg-reservoir-path" style="display:block;color:inherit;">Olang to Welsberg by the reservoir</a>
 <a href="trail.html?id=ortise-malga-stabli" style="display:block;color:inherit;">Ortisè – Malga Stabli</a>
@@ -731,12 +815,14 @@
 <a href="trail.html?id=raststeinweg-loop-schenna" style="display:block;color:inherit;">Raststeinweg loop, Schenna</a>
 <a href="trail.html?id=resciesa-brogles" style="display:block;color:inherit;">Resciesa – Brogles</a>
 <a href="trail.html?id=resciesa-summit-loop" style="display:block;color:inherit;">Resciesa summit loop</a>
+<a href="trail.html?id=val-noana-rifugio-fonteghi-to-rifugio-boz" style="display:block;color:inherit;">Rifugio Boz from Rifugio Fonteghi in Val Noana</a>
 <a href="trail.html?id=fazzon-lago-dei-caprioli" style="display:block;color:inherit;">Rifugio Fazzon – Lago dei Caprioli</a>
 <a href="trail.html?id=rifugio-maranza-bindesi-trento" style="display:block;color:inherit;">Rifugio Maranza from the Rifugio Bindesi</a>
 <a href="trail.html?id=rifugio-segantini-loop" style="display:block;color:inherit;">Rifugio Segantini loop</a>
 <a href="trail.html?id=sesvenna-hut-to-malles" style="display:block;color:inherit;">Rifugio Sesvenna to Mals</a>
 <a href="trail.html?id=rifugio-sette-selle-palu-del-fersina" style="display:block;color:inherit;">Rifugio Sette Selle from Palù del Fersina</a>
 <a href="trail.html?id=rifugio-stavel-denza" style="display:block;color:inherit;">Rifugio Stavel – Francesco Denza</a>
+<a href="trail.html?id=val-canali-rifugio-treviso-loop" style="display:block;color:inherit;">Rifugio Treviso loop in Val Canali</a>
 <a href="trail.html?id=roda-de-armentara" style="display:block;color:inherit;">Roda de Armentara</a>
 <a href="trail.html?id=roda-de-cherz" style="display:block;color:inherit;">Roda de Cherz</a>
 <a href="trail.html?id=roda-dles-viles" style="display:block;color:inherit;">Roda dles Viles</a>
@@ -750,11 +836,9 @@
 <a href="trail.html?id=rundweg-langfenn" style="display:block;color:inherit;">Rundweg Langfenn</a>
 <a href="trail.html?id=rundweg-laugen-elvas" style="display:block;color:inherit;">Rundweg Laugen Elvas</a>
 <a href="trail.html?id=rundweg-montiggler-seen" style="display:block;color:inherit;">Rundweg Montiggler Seen</a>
-<a href="trail.html?id=rundweg-olberg" style="display:block;color:inherit;">Rundweg Ölberg</a>
 <a href="trail.html?id=rundweg-peitlerkofel" style="display:block;color:inherit;">Rundweg Peitlerkofel</a>
 <a href="trail.html?id=rundweg-reischach" style="display:block;color:inherit;">Rundweg Reischach</a>
 <a href="trail.html?id=rundweg-salla" style="display:block;color:inherit;">Rundweg Salla</a>
-<a href="trail.html?id=rundweg-schmieden" style="display:block;color:inherit;">Rundweg Schmieden</a>
 <a href="trail.html?id=rundweg-st-magdalena" style="display:block;color:inherit;">Rundweg St. Magdalena</a>
 <a href="trail.html?id=sagenweg-sentiero-delle-leggende" style="display:block;color:inherit;">Sagenweg - Sentiero delle leggende</a>
 <a href="trail.html?id=san-cassiano-pralongia-corvara" style="display:block;color:inherit;">San Cassiano – Pralongiá – Corvara</a>
@@ -779,8 +863,6 @@
 <a href="trail.html?id=sentiero-del-rio-torto-monterovere" style="display:block;color:inherit;">SAT E299 down the Rio Torto from Monterovere</a>
 <a href="trail.html?id=schluderbach-duerrensteinhuette" style="display:block;color:inherit;">Schluderbach – Dürrensteinhütte</a>
 <a href="trail.html?id=schnalswaal-kastelbell-to-staben" style="display:block;color:inherit;">Schnalswaal, Kastelbell to Staben</a>
-<a href="trail.html?id=schorgaurunde" style="display:block;color:inherit;">Schörgaurunde</a>
-<a href="trail.html?id=schwalbenwandrunde" style="display:block;color:inherit;">Schwalbenwandrunde</a>
 <a href="trail.html?id=seceda-ridge-trail" style="display:block;color:inherit;">Seceda Ridge Trail</a>
 <a href="trail.html?id=seceda-via-rifugio-firenze" style="display:block;color:inherit;">Seceda via the Rifugio Firenze</a>
 <a href="trail.html?id=seerundweg" style="display:block;color:inherit;">Seerundweg</a>
@@ -823,7 +905,7 @@
 <a href="trail.html?id=taser-hoehenweg-haashof-schenna" style="display:block;color:inherit;">Taser Höhenweg to the Haashof, Schenna</a>
 <a href="trail.html?id=aschbach-st-vigil-terrainkur-1" style="display:block;color:inherit;">Terrainkur path 1, Aschbach to St. Vigil</a>
 <a href="trail.html?id=altfasstal-wieserhuette-winter" style="display:block;color:inherit;">The Altfass valley to the Wieserhütte in winter</a>
-<a href="trail.html?id=via-del-castello-dercolo-castel-belasi" style="display:block;color:inherit;">The castle road from Dercolo to Castel Belasi</a>
+<a href="trail.html?id=anterselva-di-mezzo-alta-via-malga-berger" style="display:block;color:inherit;">The Antholz Mittertal high walk loop</a>
 <a href="trail.html?id=castagneti-di-darzo-storo" style="display:block;color:inherit;">The chestnut woods of Darzo</a>
 <a href="trail.html?id=anello-del-colle-di-tenna" style="display:block;color:inherit;">The Colle di Tenna loop</a>
 <a href="trail.html?id=carezza-elisabeth-promenade-winter" style="display:block;color:inherit;">The Elisabeth Promenade at Carezza in winter</a>
@@ -832,20 +914,23 @@
 <a href="trail.html?id=monte-brione-forts-riva-del-garda" style="display:block;color:inherit;">The forts of Monte Brione above Riva del Garda</a>
 <a href="trail.html?id=gais-waalweg-loop" style="display:block;color:inherit;">The Gais channel path loop</a>
 <a href="trail.html?id=eremo-e-lago-di-san-colombano" style="display:block;color:inherit;">The hermitage and lake of San Colombano</a>
+<a href="trail.html?id=nova-levante-jocher-farm-loop" style="display:block;color:inherit;">The Jocher farm loop above Nova Levante</a>
 <a href="trail.html?id=kienberg-legends-loop" style="display:block;color:inherit;">The Kienberg legends loop</a>
 <a href="trail.html?id=ledro-trek-low-pieve-mezzolago-loop" style="display:block;color:inherit;">The Ledro Trek Low from Pieve to Mezzolago</a>
+<a href="trail.html?id=lake-carezza-long-loop" style="display:block;color:inherit;">The long loop at the Lago di Carezza</a>
 <a href="trail.html?id=madonna-del-feles-parco-delle-fratte" style="display:block;color:inherit;">The Madonna del Feles walk in the Parco delle Fratte</a>
 <a href="trail.html?id=altopiano-di-vezzena-anello-del-verle" style="display:block;color:inherit;">The malghe loop around the Verle hill on the Vezzena plateau</a>
 <a href="trail.html?id=alta-val-calamento-malga-cagnon" style="display:block;color:inherit;">The malghe of the upper Val Calamento, from Malga Valtrighetta</a>
 <a href="trail.html?id=lungo-la-storia-del-baldo-da-polsa" style="display:block;color:inherit;">The Monte Baldo peace path from Polsa: Corno della Paura and Monte Vignola</a>
+<a href="trail.html?id=frommer-alm-piazza-walther-mountain-cinema" style="display:block;color:inherit;">The Piazza Walther mountain cinema from the Frommer Alm</a>
 <a href="trail.html?id=anello-pomarolo-savignano" style="display:block;color:inherit;">The Pomarolo–Savignano loop</a>
 <a href="trail.html?id=riserva-naturale-fontanazzo-selva-di-grigno" style="display:block;color:inherit;">The ponds of the Fontanazzo nature reserve at Selva di Grigno</a>
 <a href="trail.html?id=cascata-rio-bianco-stenico" style="display:block;color:inherit;">The Rio Bianco waterfall and BoscoArteStenico</a>
 <a href="trail.html?id=roggia-di-calavino" style="display:block;color:inherit;">The Roggia di Calavino gorge</a>
+<a href="trail.html?id=fai-della-paganella-sentiero-ardito-alberto" style="display:block;color:inherit;">The Sentiero Ardito Alberto at Fai della Paganella</a>
 <a href="trail.html?id=sentiero-dell-olivo-arco" style="display:block;color:inherit;">The Sentiero dell’Olivo in Arco</a>
 <a href="trail.html?id=strada-dei-pescatori-lago-di-levico" style="display:block;color:inherit;">The Strada dei Pescatori on Lake Levico</a>
 <a href="trail.html?id=anello-tre-rifugi-ra-stua" style="display:block;color:inherit;">Three-hut loop from Malga Ra Stua</a>
-<a href="trail.html?id=timpfler-rundweg" style="display:block;color:inherit;">Timpfler Rundweg</a>
 <a href="trail.html?id=tione-bolbeno-madonna-del-lares" style="display:block;color:inherit;">Tione – Bolbeno – Madonna del Lares</a>
 <a href="trail.html?id=cascata-di-tret-punto-panoramico" style="display:block;color:inherit;">To the Tret waterfall viewpoint</a>
 <a href="trail.html?id=toblach-lago-di-dobbiaco" style="display:block;color:inherit;">Toblach – Lago di Dobbiaco</a>
@@ -894,7 +979,6 @@
 <a href="trail.html?id=albanne" style="display:block;color:inherit;">Albanne</a>
 <a href="trail.html?id=albannette-petite-boucle" style="display:block;color:inherit;">Albannette petite boucle</a>
 <a href="trail.html?id=au-fil-de-l-arvan" style="display:block;color:inherit;">Au fil de l'Arvan</a>
-<a href="trail.html?id=au-pied-du-roc-d-enfer" style="display:block;color:inherit;">Au pied du Roc d'Enfer</a>
 <a href="trail.html?id=balade-du-plateau-d-assy-au-lac-vert" style="display:block;color:inherit;">Balade du Plateau d'Assy au Lac Vert</a>
 <a href="trail.html?id=beaumollard" style="display:block;color:inherit;">Beaumollard</a>
 <a href="trail.html?id=belavoine-cernix-to-paravy" style="display:block;color:inherit;">Bel’Avoine road, Le Cernix to Paravy</a>
@@ -948,7 +1032,6 @@
 <a href="trail.html?id=le-tour-des-hameaux-de-montandre-champessuit-et-grenis" style="display:block;color:inherit;">Le tour des hameaux de Montandré, Champessuit et Grenis</a>
 <a href="trail.html?id=les-charmes-de-seythenex-loop" style="display:block;color:inherit;">Les Charmes de Seythenex loop</a>
 <a href="trail.html?id=les-marais-d-albens" style="display:block;color:inherit;">Les Marais d'Albens</a>
-<a href="trail.html?id=marmottes" style="display:block;color:inherit;">Marmottes</a>
 <a href="trail.html?id=montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny" style="display:block;color:inherit;">Montbenoit and La Barme loop from Saint-Pierre-d’Albigny</a>
 <a href="trail.html?id=ombres-sur-l-alpage" style="display:block;color:inherit;">Ombres sur l'Alpage</a>
 <a href="trail.html?id=plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge" style="display:block;color:inherit;">Plateau des Prés by La Balme from Notre-Dame-de-la-Gorge</a>
@@ -959,9 +1042,7 @@
 <a href="trail.html?id=sentier-des-buis" style="display:block;color:inherit;">Sentier des Buis</a>
 <a href="trail.html?id=sentier-des-ecureuils" style="display:block;color:inherit;">Sentier des Écureuils</a>
 <a href="trail.html?id=sentier-des-patriotes" style="display:block;color:inherit;">Sentier des Patriotes</a>
-<a href="trail.html?id=sentier-du-four" style="display:block;color:inherit;">Sentier du Four</a>
 <a href="trail.html?id=sentier-eco-sylve-de-poingt-ravier" style="display:block;color:inherit;">Sentier éco-sylve de Poingt-Ravier</a>
-<a href="trail.html?id=sentier-pedestre-des-graniteurs" style="display:block;color:inherit;">Sentier pédestre des Graniteurs</a>
 <a href="trail.html?id=val-pelouse-crest-path-perriere-refuge" style="display:block;color:inherit;">Val Pelouse crest path and Perrière refuge</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">French Alps, France</p>
 <a href="trail.html?id=alpage-des-cloutons-loop-saint-honore-1500" style="display:block;color:inherit;">Alpage des Cloutons loop from Saint-Honoré 1500</a>
@@ -1012,7 +1093,6 @@
 <a href="trail.html?id=montevecchia-hills-loop-cernusco-station" style="display:block;color:inherit;">Montevecchia hills loop from Cernusco station</a>
 <a href="trail.html?id=nesso-budanchen-waterfall-loop" style="display:block;color:inherit;">Nesso to the Budanchen waterfall</a>
 <a href="trail.html?id=passo-del-giovo-rifugio-sommafiume" style="display:block;color:inherit;">Passo del Giovo to the Rifugio Sommafiume</a>
-<a href="trail.html?id=pognana-lario-sculpture-walk" style="display:block;color:inherit;">Pognana Lario sculpture walk</a>
 <a href="trail.html?id=piani-di-artavaggio-reggetto" style="display:block;color:inherit;">Reggetto to the Piani di Artavaggio</a>
 <a href="trail.html?id=rifugio-bozzi-case-di-viso-ponte-di-legno" style="display:block;color:inherit;">Rifugio Bozzi from Case di Viso</a>
 <a href="trail.html?id=rifugio-prabello-swiss-border-loop" style="display:block;color:inherit;">Rifugio Prabello on the Swiss border</a>
@@ -1044,6 +1124,7 @@
 <a href="trail.html?id=salita-casera-canin" style="display:block;color:inherit;">Salita a Casera Canin: balcone panoramico sulla val Resia</a>
 <a href="trail.html?id=venzone-anello-delle-chiesette" style="display:block;color:inherit;">Sentiero Natura - Anello delle chiesette di Venzone</a>
 <a href="trail.html?id=ta-lipa-pot-stolvizza" style="display:block;color:inherit;">Ta Lipa Pot - Percorso breve</a>
+<a href="trail.html?id=piana-di-gemona-silans-spring-to-the-scluses-basin" style="display:block;color:inherit;">The plain of Gemona: from the Silans spring to the Sclusés basin</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Valle d'Aosta, Italy</p>
 <a href="trail.html?id=alpenzu-walser-villages" style="display:block;color:inherit;">Alpenzù Piccolo and Alpenzù Grande</a>
 <a href="trail.html?id=champoluc-mascognaz-waterfall" style="display:block;color:inherit;">Champoluc – Mascognaz waterfall</a>
@@ -1152,13 +1233,17 @@
 <a href="trail.html?id=slow-trail-weissensee" style="display:block;color:inherit;">Slow Trail Weissensee</a>
 <a href="trail.html?id=st-nikolaus-church-walk-matrei" style="display:block;color:inherit;">St. Nikolaus church walk, Matrei</a>
 <a href="trail.html?id=techendorf-kreuzwirt-walk-weissensee" style="display:block;color:inherit;">Techendorf to the Kreuzwirt, Weissensee</a>
+<a href="trail.html?id=alpbacher-heimatweg" style="display:block;color:inherit;">The Heimatweg loop round Alpbach</a>
 <a href="trail.html?id=w33-winterrundwanderung-hoelltal" style="display:block;color:inherit;">The Hölltal panorama loop above Reith</a>
+<a href="trail.html?id=kultour-burgenweg-alpbachtal" style="display:block;color:inherit;">The KulTour castles loop from Rattenberg</a>
+<a href="trail.html?id=passo-stalle-vogelgrand" style="display:block;color:inherit;">The Vogelgrand from Passo Stalle</a>
 <a href="trail.html?id=baumkirchner-tal-leichte-wanderung" style="display:block;color:inherit;">Through the Baumkirchner Tal</a>
 <a href="trail.html?id=wanderung-zur-haemmermoosalm" style="display:block;color:inherit;">To the Hämmermoosalm</a>
 <a href="trail.html?id=zum-obernbergersee" style="display:block;color:inherit;">To the Obernberger See</a>
 <a href="trail.html?id=tuffbad-loop-lesachtal" style="display:block;color:inherit;">Tuffbad loop, Lesachtal</a>
 <a href="trail.html?id=umbal-falls-nature-walk" style="display:block;color:inherit;">Umbal Falls nature walk</a>
 <a href="trail.html?id=berglsteiner-see-leichter-lernen-wanderweg" style="display:block;color:inherit;">Up to the Berglsteiner See</a>
+<a href="trail.html?id=ruine-khuenburg-rw-n15" style="display:block;color:inherit;">Up to the Khünburg ruins above the Pressegger See</a>
 <a href="trail.html?id=wanderung-zur-wildmoosalm" style="display:block;color:inherit;">Up to the Wildmoosalm from Seefeld</a>
 <a href="trail.html?id=urschitz-loop-weissensee" style="display:block;color:inherit;">Urschitz loop, Weissensee</a>
 <a href="trail.html?id=wasserleben-nature-trail-weissensee" style="display:block;color:inherit;">Was(s)erleben nature trail, Weissensee east shore</a>
@@ -1293,8 +1378,9 @@
   </div>
 </footer>
 
-<script src="mobile-nav.js?v=20261202-70"></script>
-<script src="i18n.js?v=20261202-100"></script>
+<script src="orma-icons.js?v=20261204-1"></script>
+<script src="mobile-nav.js?v=20261204-1"></script>
+<script src="i18n.js?v=20261203-2"></script>
 <script src="trust/evidence-v1.js?v=20261006-2"></script>
 <script src="trail-trust.js?v=20261118-1"></script>
 <script src="scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -1310,7 +1396,7 @@
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
 <script src="regions-config.js"></script>
 <script src="guest-context.js?v=20261030-1" defer></script>
-<script src="auth-ui.js?v=20261201-53" defer></script>
+<script src="auth-ui.js?v=20261203-31" defer></script>
 <script src="discovery-state.js?v=20261125-4" defer></script>
 <script src="trail-season-words.js?v=20261201-64" defer></script>
 <script src="seasonal-chips.js?v=20261130-1" defer></script>
@@ -1318,7 +1404,7 @@
 <script src="discovery-filters.js?v=20261202-95" defer></script>
 <script src="comparison-state.js?v=20260815-4" defer></script>
 <script src="area-dropdown.js?v=20261128-12"></script>
-<script src="map-runtime.js?v=20261128-12"></script>
+<script src="map-runtime.js?v=20261128-14"></script>
 <script src="match-verdict.js?v=20261128-2"></script>
 <script src="map-style.js?v=20261120-3"></script>
 <script src="basemap-poi-click.js"></script>
@@ -1481,6 +1567,24 @@
     // A trail level is a word with a definition (trail-level.js). The Watch
     // line opens How our scoring works at that level, already explained (see
     // its #level-* handler). A walk with no level stays plain text.
+    // The mark inside the verdict chip, by its tone.
+    const VERDICT_MARK = {
+      great:'<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5l3 3 6-6.5"/></svg>',
+      good:'<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2l5.5 10h-11z"/><path d="M7 6v2.5M7 10.4v.1"/></svg>',
+      check:'<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/><path d="M4.5 7h5"/></svg>',
+    };
+    // Which ORMA icon leads a Watch line: what the sentence is about where it
+    // says so, else what set the trail's level (trail-level.js).
+    function watchIcon(trail, text){
+      const words = String(text || '');
+      if(/\b(road|roads|lane|lanes|traffic|lead|strada|strade|traffico|guinzaglio)\b/i.test(words)) return 'lead';
+      if(/\b(cliff|edge|ledge|drop|drops|precipice|strapiombo|ciglio|esposto|esposta)\b/i.test(words)) return 'drops';
+      if(/\b(steep|descent|climb|ripido|ripida|discesa|salita)\b/i.test(words)) return 'steepness';
+      const assessed = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(trail);
+      if(assessed && assessed.drops !== null) return 'drops';
+      if(assessed && assessed.rough !== null) return 'rough-ground';
+      return 'steepness';
+    }
     function ratingLink(trail, badge){
       const assessed = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(trail);
       if(!assessed) return badge;
@@ -1522,6 +1626,20 @@
       if(s === key){ s = fallback; if(vars) for(const k in vars) s = s.split('{' + k + '}').join(vars[k]); }
       return s;
     };
+    // A card's place line. When the search names a town ("Alassio") and the
+    // walk was found by being near it, the line leads with how far it is:
+    // "26 km from Alassio · Colle di Nava" (trail-search.js townDistance).
+    function placeLine(t){
+      const finder = window.DoloPawsTrailSearch;
+      const query = document.getElementById('browseSearch').value.trim();
+      let fromTown = '';
+      if(finder && finder.townDistance && query && !finder.matches(t, query, { townless: true })){
+        const km = finder.townDistance(t, query);
+        if(km !== null) fromTown = bt('hp.sug.fromTown', '{km} km from {town}', { km, town: finder.townName(query) });
+      }
+      if(!fromTown && !t.area) return '';
+      return `<div class="tcard__place">${fromTown ? `<strong>${esc(fromTown)}</strong>${t.area ? ' · ' + esc(t.area) : ''}` : esc(t.area)}</div>`;
+    }
     // A number as the reader writes it (6,7 km in Italian); English is unchanged.
     function num(value){ const i18n = typeof window!=='undefined' && window.DoloPawsI18n; return i18n && typeof i18n.num==='function' ? i18n.num(value) : value; }
     const COLLECTIONS = {
@@ -1968,7 +2086,72 @@
     }
 
     // Phone-width: rating / distance / water condense behind one Filters chip.
+    const seasonChip = document.getElementById('browseSeasonChip');
+    let openChipMenu = '';
+    // Distance and Trail level: a chip that opens a short list. The
+    // chip carries the choice once one is made, and turns dark like the rest.
+    function renderChipMenus(){
+      const selected = select => { const o = select.options[select.selectedIndex]; return o ? o.textContent : ''; };
+      const defs = {
+        distance: { label:bt('browse.filters.distance', 'Distance'), cur:distance.value, any:'all', pick:v => { distance.value = v; },
+          opts:[['all', bt('browse.chip.anyDistance', 'Any distance')], ['u5', bt('hp.filters.under5', 'Under 5 km')], ['5to10', bt('hp.filters.5to10', '5–10 km')], ['10p', bt('hp.filters.10plus', '10 km+')]],
+          other:() => selected(distance) },
+        level: { label:bt('browse.filters.terrain', 'Trail level'), cur:terrain.value, any:'', pick:v => { terrain.value = v; },
+          opts:[['', bt('browse.filters.anySteepness', 'Any level')], ['soft', bt('hp.filters.gentle', 'Easy only')], ['mixed', bt('hp.filters.mixed', 'Up to moderate')], ['rocky', bt('hp.filters.rocky', 'Demanding is okay')]],
+          other:() => selected(terrain) },
+      };
+      document.querySelectorAll('[data-chip-menu]').forEach(host => {
+        const key = host.dataset.chipMenu;
+        const def = defs[key];
+        if(!def) return;
+        const on = String(def.cur) !== String(def.any);
+        const chosen = def.opts.find(([v]) => String(v) === String(def.cur));
+        const open = openChipMenu === key;
+        host.innerHTML = `<button type="button" class="browse-chip" aria-haspopup="true" aria-expanded="${open}" aria-pressed="${on}"><span>${esc(on ? (chosen ? chosen[1] : def.other()) : def.label)}</span><svg class="browse-chip__caret" viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5l3 3 3-3"/></svg></button>` +
+          `<div class="browse-chipmenu__list" role="group" aria-label="${esc(def.label)}"${open ? '' : ' hidden'}>` +
+          def.opts.map(([v, label]) => `<button type="button" data-chip-value="${esc(v)}" aria-pressed="${String(v) === String(def.cur)}">${esc(label)}</button>`).join('') + '</div>';
+        host.querySelector('.browse-chip').addEventListener('click', event => {
+          event.stopPropagation();
+          openChipMenu = open ? '' : key;
+          setAreaOpen(false);
+          if(filtersMenu) filtersMenu.hidden = true;
+          renderChipMenus();
+        });
+        host.querySelectorAll('[data-chip-value]').forEach(button => button.addEventListener('click', event => {
+          event.stopPropagation();
+          def.pick(button.dataset.chipValue);
+          openChipMenu = '';
+          page = 1;
+          renderPage('push');
+          buildFilterPanel();
+        }));
+      });
+    }
+    document.addEventListener('click', () => { if(openChipMenu){ openChipMenu = ''; renderChipMenus(); } });
+    document.addEventListener('keydown', event => { if(event.key === 'Escape' && openChipMenu){ openChipMenu = ''; renderChipMenus(); } });
+    if(seasonChip) seasonChip.addEventListener('click', () => {
+      seasonAll = !seasonAll;
+      page = 1;
+      renderPage('push');
+    });
+    // The bar stays in view while the list scrolls, and the map sits right
+    // under it: the map needs the bar's real height, which changes when the
+    // row wraps or the active-filter chips appear.
+    const controlsBar = document.querySelector('.browse-primary-controls');
+    function syncBarHeight(){
+      if(controlsBar) document.documentElement.style.setProperty('--browse-bar-h', controlsBar.offsetHeight + 'px');
+    }
+    if(controlsBar && typeof ResizeObserver === 'function') new ResizeObserver(syncBarHeight).observe(controlsBar);
+    window.addEventListener('resize', syncBarHeight);
+
     function syncFiltersChip(){
+      if(seasonChip) seasonChip.setAttribute('aria-pressed', String(!seasonAll));
+      renderChipMenus();
+      const dogLine = document.getElementById('browseDogLineText');
+      if(dogLine) dogLine.textContent = bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() });
+      // Back to this view, filters and all, once the dog is added.
+      const addDog = document.getElementById('browseAddDog');
+      if(addDog) addDog.href = '/?wizard=1&next=' + encodeURIComponent(browseStateTarget());
       if(waterBtn) waterBtn.setAttribute('aria-pressed', String(waterOnly));
       if(shadeBtn) shadeBtn.setAttribute('aria-pressed', String(heat.value === 'shade-60'));
       if(multiDayBtn) multiDayBtn.setAttribute('aria-pressed', String(durationValue === 'multi'));
@@ -1982,7 +2165,7 @@
       // Shade, water, chairlift and multi-day live inside Filters now, so
       // they count; the place, the search and a collection do not.
       const n = filterApi.active(currentFilterState())
-        .filter(item => !['search','country','region','valley','collection','theme'].includes(item.key)).length;
+        .filter(item => !['search','country','region','valley','collection','theme','distance','terrain'].includes(item.key)).length;
       if(filtersCount) filtersCount.textContent = n > 0 ? ' (' + n + ')' : '';
       filtersBtn.classList.toggle('on', n > 0);
     }
@@ -2043,6 +2226,7 @@
         const open = areaPanel.hidden;
         if(open && filtersMenu){ filtersMenu.hidden = true; if(filtersBtn) filtersBtn.setAttribute('aria-expanded', 'false'); }
         setAreaOpen(open);
+        if(openChipMenu){ openChipMenu = ''; renderChipMenus(); }
       });
       document.addEventListener('click', (e) => { if(areaWrap && !areaWrap.contains(e.target)) setAreaOpen(false); });
       document.addEventListener('keydown', (e) => { if(e.key === 'Escape') setAreaOpen(false); });
@@ -2110,8 +2294,12 @@
         return option && select.value && select.value !== 'all' ? option.textContent.replace(/\s*\(\d+\)\s*$/, '').trim() : '';
       };
       const place = picked('browseRegionSelect') || picked('browseCountrySelect');
-      label.textContent = [place, picked('browseValleySelect')].filter(Boolean).join(' › ')
-        || bt('browse.area.all', 'All areas');
+      const chosen = [place, picked('browseValleySelect')].filter(Boolean).join(' › ');
+      // The chip shows the narrowest place picked, so the row stays on one
+      // line; the full path is its tooltip.
+      label.textContent = picked('browseValleySelect') || place || bt('browse.area.all', 'All areas');
+      if(areaBtn) areaBtn.title = chosen;
+      if(areaBtn) areaBtn.setAttribute('aria-pressed', String(!!chosen));
     }
 
     // Every filter that is on, as a chip that takes it off. The place is left
@@ -2217,8 +2405,9 @@
         const oneWayWalk = !!(routeReturn && routeReturn.isOneWay(t));
         const shown = oneWayWalk ? routeReturn.forView(t) : t;
         const back = shown !== t;
-        const meta = [shown.distance ? (back ? bt('card.thereAndBack', '{km} km there and back', { km: shown.distance }) : oneWayWalk ? bt('card.oneWay', '{km} km one way', { km: num(shown.distance) }) : `${num(shown.distance)} km`) : null, shown.elevation != null ? bt('card.climb', '{m} m climb', { m: shown.elevation }) : null, shown.hours ? `${back ? '≈ ' : ''}${(routeReturn && routeReturn.formatDuration(shown.hours)) || `${num(shown.hours)} h`}` : null, t.area]
-          .filter(Boolean).join(' · ');
+        const distanceText = shown.distance ? esc(back ? bt('card.thereAndBack', '{km} km there and back', { km: shown.distance }) : oneWayWalk ? bt('card.oneWay', '{km} km one way', { km: num(shown.distance) }) : `${num(shown.distance)} km`) : '';
+        const timeText = shown.hours ? esc(`${back ? '≈ ' : ''}${(routeReturn && routeReturn.formatDuration(shown.hours)) || `${num(shown.hours)} h`}`) : '';
+        const orma = window.ORMAIcons;
         const verdict = matchVerdict(t);
         const tier = verdict.label;
         const tierClass = verdict.tone;
@@ -2237,35 +2426,47 @@
         const tick = verified
           ? `<svg class="tcard__tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="${esc(provenanceLabel)}"><title>${esc(provenanceLabel)}</title><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg>`
           : '';
-        const who = scoredSubjectLabel();
-        // One verdict, with its score: the trail's own risk is no longer a
-        // second coloured rating beside it, but the "Watch" reason below.
+        // One verdict, with its score and its mark: a tick, a warning or a
+        // stop, so the colour is never the only signal.
         const pct = Number.isFinite(verdict.score) ? ` · ${Math.round(verdict.score)}%` : '';
         const pill = tier
-          ? `<span class="tcard__verdict tcard__verdict--${tierClass}">${esc(tier)}${pct} <small>${esc(who.charAt(0).toLowerCase() + who.slice(1))}</small></span>`
+          ? `<span class="tcard__verdict tcard__verdict--${tierClass}">${VERDICT_MARK[tierClass] || ''}${esc(tier)}${pct}</span>`
           : '';
         const watch = window.OrmaMatchVerdict && typeof window.OrmaMatchVerdict.cardWatch === 'function'
           ? window.OrmaMatchVerdict.cardWatch(t, verdict.recommendation, { translate: window.t, dogName: activeDogProfile() && activeDogProfile().name || '' })
           : '';
-        const watchLine = watch
-          ? `<p class="tcard__reason tcard__watch">${ratingLink(t, `<b>${esc(bt('card.watch.label', 'Watch'))}:</b>`)} ${esc(watch)}</p>`
+        // One reason line, led by the ORMA icon for what it is about.
+        const steepLine = verdict.steepness && verdict.category !== 'strong-option';
+        const reasonText = watch || reason;
+        const reasonKind = watch ? watchIcon(t, watch) : steepLine ? 'steepness' : reasonIsWater ? 'water' : 'shade';
+        const reasonMark = watch || steepLine ? 'care' : 'good';
+        const reasonLine = reasonText
+          ? `<div class="tcard__reason tcard__why${watch ? ' tcard__watch' : ''}">${orma ? orma.print(reasonKind, { mark: reasonMark }) : ''}<p>${watch ? ratingLink(t, `<span class="tcard__sr">${esc(bt('card.watch.label', 'Watch'))}:</span>`) + ' ' : ''}${esc(reasonText)}</p></div>`
           : '';
+        const line = name => orma ? orma.line(name) : '';
+        const facts = [
+          distanceText ? `<span>${line('distance')}${distanceText}</span>` : '',
+          shown.elevation != null ? `<span aria-label="${esc(bt('card.climb', '{m} m climb', { m: shown.elevation }))}">${line('climb')}${esc(shown.elevation)} m</span>` : '',
+          timeText ? `<span>${line('time')}${timeText}</span>` : '',
+        ].join('');
+        const saved = !!currentFavorites[t.id];
         return `
-        <article class="tcard${String(t.id) === selectedTrailId ? ' is-map-selected' : ''}" data-trail-id="${esc(t.id)}">
-          <a class="tcard__photo" href="${openHref}" tabindex="-1">${thumb}${pill}</a>
-          <button type="button" class="browse-card-save" data-save-id="${esc(t.id)}" aria-pressed="${currentFavorites[t.id] ? 'true' : 'false'}"
-            aria-label="${esc(currentFavorites[t.id] ? savePhrase('Remove {name} from saved trails', { name:trailDisplayName(t) }) : savePhrase('Save {name}', { name:trailDisplayName(t) }))}">${currentFavorites[t.id] ? '♥' : '♡'}</button>
+        <article class="tcard tcard--tall${String(t.id) === selectedTrailId ? ' is-map-selected' : ''}" data-trail-id="${esc(t.id)}">
+          <a class="tcard__photo" href="${openHref}" tabindex="-1">${thumb}</a>
+          <button type="button" class="browse-card-save" data-save-id="${esc(t.id)}" aria-pressed="${saved ? 'true' : 'false'}"
+            aria-label="${esc(saved ? savePhrase('Remove {name} from saved trails', { name:trailDisplayName(t) }) : savePhrase('Save {name}', { name:trailDisplayName(t) }))}">${line('save') || (saved ? '♥' : '♡')}</button>
           <div class="tcard__body">
+            ${pill}
             <a class="tcard__name" href="${openHref}">${trailDisplayName(t)}${tick}</a>
-            <div class="tcard__meta">${meta}</div>
+            ${placeLine(t)}
+            <div class="tcard__facts">${facts}</div>
+            ${reasonLine}
+          </div>
+          <div class="tcard__foot browse-card-actions">
             <div class="tcard__chips">
               ${verified ? '' : provenance}
               ${seasonTags(t)}
             </div>
-            ${watchLine || (reason ? `<p class="tcard__reason">${esc(reason)}</p>` : '')}
-          </div>
-          <div class="tcard__foot browse-card-actions">
-            <a class="browse-card-open" href="${openHref}">${esc(bt('browse.card.view', 'View trail'))} <span aria-hidden="true">→</span></a>
             <button type="button" class="browse-card-compare" data-compare-id="${esc(t.id)}"
               aria-pressed="${isCompared ? 'true' : 'false'}" ${compareDisabled ? 'disabled' : ''}>
               ${esc(bt('browse.compare.add', 'Compare'))}
@@ -2382,6 +2583,8 @@
       // The English site finds a walk by its Italian name too (trail-search.js).
       const finder = window.DoloPawsTrailSearch;
       if(finder) finder.ensureItalianNames(() => { if(search.value.trim()) renderPage('replace'); });
+      // A town ("Alassio") finds the walks near it once the town list is in.
+      if(finder && finder.ensureTowns) finder.ensureTowns(() => { if(search.value.trim()) renderPage('replace'); });
     });
     list.addEventListener('click', event => {
       const button = event.target.closest('[data-did-you-mean]');
@@ -2529,6 +2732,15 @@
     window.addEventListener('dolopaws-auth-ready', loadSavedTrails, { once:true });
     window.addEventListener('dolopaws-auth-changed', loadSavedTrails);
     renderPage('replace');
+    // Arriving with a search in the address ("See all for alassio", a shared
+    // link): fetch the towns and the Italian names now rather than on a key.
+    {
+      const finder = window.DoloPawsTrailSearch;
+      if(finder && search.value.trim()){
+        finder.ensureItalianNames(() => { if(search.value.trim()) renderPage('replace'); });
+        if(finder.ensureTowns) finder.ensureTowns(() => { if(search.value.trim()) renderPage('replace'); });
+      }
+    }
     if(window.DoloPawsAuth) loadSavedTrails();
   });
 </script>

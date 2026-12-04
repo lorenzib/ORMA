@@ -288,6 +288,17 @@
       : 'trail.html?id=' + encodeURIComponent((window.DoloPawsRegionalData && window.DoloPawsRegionalData.slugFor ? window.DoloPawsRegionalData.slugFor(t.id) : (t.id)));
   }
   function valleyOf(t) { return t.valley ? tx(t.valley) : (t.area || ''); }
+  // "26 km from Alassio" when the search names a town and the walk was found
+  // by being near it; otherwise its valley.
+  function placeLine(t) {
+    var finder = window.DoloPawsTrailSearch;
+    var query = state.query.trim();
+    if (finder && finder.townDistance && query && !finder.matches(t, query, { townless: true })) {
+      var km = finder.townDistance(t, query);
+      if (km !== null) return tr('hp.sug.fromTown', '{km} km from {town}', { km: km, town: finder.townName(query) });
+    }
+    return valleyOf(t);
+  }
 
   function filterCount() {
     return [state.duration !== 'day', state.dist !== 'any', state.diff !== 'any', state.terrain !== 'any',
@@ -551,7 +562,7 @@
           '<span class="hp-sug-thumb">' + thumb(t) + '</span>' +
           '<span class="hp-sug-main"><span class="hp-sug-name">' + esc(trailDisplayName(t)) + '</span>' +
           '<span class="hp-sug-meta"><span class="hp-badge-dot" style="background:' + df.dot + '"></span>' + df.label +
-          '<span class="hp-sug-sep">·</span>' + esc(num(t.distance)) + ' km · ' + esc(valleyOf(t)) + '</span></span>' +
+          '<span class="hp-sug-sep">·</span>' + esc(num(t.distance)) + ' km · ' + esc(placeLine(t)) + '</span></span>' +
           '<span class="hp-sug-match"><span class="verdict" style="color:' + ti.color + '">' + esc(ti.label) + '</span><span class="lab">' + forDog + '</span></span>' +
         '</button>';
       }).join('') +
@@ -1132,6 +1143,8 @@
       // have arrived (trail-search.js).
       var finder = window.DoloPawsTrailSearch;
       if (finder) finder.ensureItalianNames(function () { if (showingSuggest()) renderSuggest(); });
+      // A town finds the walks near it once the town list is in.
+      if (finder && finder.ensureTowns) finder.ensureTowns(function () { if (showingSuggest()) renderSuggest(); renderContent(); });
     });
     el.search.addEventListener('focus', function () { state.focused = true; renderSuggest(); });
     el.search.addEventListener('keydown', function (e) {
@@ -1289,6 +1302,14 @@
     setupStatic();
     bind();
     setupMap();
+    // search-early.js may have been answering the box while the walks loaded;
+    // take over from it with whatever has been typed so far.
+    window.ORMA_FULL_SEARCH_READY = true;
+    try { window.dispatchEvent(new CustomEvent('orma-search-ready')); } catch (error) { /* old browser: nothing to hand over */ }
+    if (el.search && el.search.value.trim()) {
+      state.query = el.search.value;
+      state.focused = document.activeElement === el.search;
+    }
     restoreDeviceDog();
     renderAll();
     loadToday();

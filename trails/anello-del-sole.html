@@ -59,7 +59,7 @@
   }, { once:true });
 </script>
 <noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="styles.css?v=20261202-95">
+<link rel="stylesheet" href="styles.css?v=20261203-3">
 <link rel="stylesheet" href="trail-mobile.css?v=20261201-1">
 <link rel="stylesheet" href="pre-hike-readiness.css?v=20260815-4">
 <style>
@@ -1352,6 +1352,230 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2-hero .td2-more-menu .offline-package{border-top:0;margin:0;padding:0;}
   .td2-hero .td2-more-menu .offline-package-status{padding:8px 4px 0;}
 }
+/* ============================================================
+   Trail page, 3 Dec redesign.
+   One scroll with a sticky section menu; the score card stays in view on
+   the right with Record, Directions, Save and More inside it. The wide
+   layout starts at 981px; phones and tablets keep the stacked page.
+   ============================================================ */
+.tp-secmenu,.tp-h,.td2-hero-photo2,.td2-hero-allphotos,.td2-nearby-walk-photo,.td2-nearby-walk-chip{display:none;}
+.td2-hero-media,.tp-people{display:contents;}
+.tp-side-actions:empty,.tp-side-weather:empty{display:none;}
+/* The score card: who it is scored for, and one icon line per reason. */
+.recommendation-for{display:flex;align-items:center;gap:10px;}
+.recommendation-for .orma-icon{width:34px;height:34px;flex:none;}
+.recommendation-reasons li.has-icon{display:flex;align-items:center;gap:10px;padding-left:0;}
+.recommendation-reasons li.has-icon::before{content:none;}
+.recommendation-reasons li .orma-icon{width:28px;height:28px;flex:none;}
+/* Dog cautions: the topic's icon in place of the word "Caution". */
+.td2 .safety-row .pill.pill--icon{width:38px;height:38px;border-radius:0;background:none;font-size:0;}
+.td2 .safety-row .pill.pill--icon::before{content:none;}
+.td2 .safety-row .pill .orma-icon{width:38px;height:38px;}
+.td2 .safety-row .pill-ring{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#F5E4C6;color:#8A5A16;}
+.td2 .safety-row .pill-ring .orma-icon{width:20px;height:20px;}
+.pill-word{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+/* Rate prompt: five ORMA paws. */
+.tp-rate{display:flex;flex-direction:column;gap:6px;margin:4px 0 14px;}
+.tp-rate-q{font-size:14px;color:#56665A;}
+.tp-rate-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.tp-rate-paws{display:inline-flex;gap:4px;color:#2E4034;}
+.tp-rate-paws button{border:0;background:none;padding:2px;color:inherit;line-height:0;cursor:pointer;border-radius:8px;transition:transform .1s;}
+.tp-rate-paws button:hover{transform:scale(1.1);}
+.tp-rate-paws button:focus-visible{outline:2px solid #3E7A91;outline-offset:2px;}
+.tp-rate-word{font:600 14px 'Inter',sans-serif;color:#2E4034;}
+.td2 .td2-hero-rating{color:#2E4034;}
+.td2-rev-avg{color:#2E4034;}
+.tp-verdict{align-self:flex-start;align-items:center;min-height:26px;box-sizing:border-box;padding:3px 10px;border-radius:999px;background:#DCEBDD;color:#2C5C34;font:700 13px/1.2 'Inter',sans-serif;}
+.tp-verdict--good{background:#F5E4C6;color:#8A5A16;}
+.tp-verdict--check{background:#F3D9D2;color:#9C3A25;}
+
+/* Phones and tablets read the story in the order it is written: the dog
+   cautions straight after the score, then the walk, then what walkers added. */
+@media(max-width:980px){
+  .td2 .td2-story>#td2SafetyCard{order:0;}
+  .td2 .td2-story>#td2AboutCard{order:1;}
+  .td2 .td2-story>#td2WhenCard{order:2;}
+  .td2 .td2-story #td2PhotosCard{order:3;}
+  .td2 .td2-story #td2ReviewsCard{order:4;}
+  .td2 .td2-story>.td2-logistics{order:5;}
+  .td2 .td2-story #td2Hazards{order:0;}
+}
+
+@media(min-width:981px){
+  .td2{--tp-top:var(--topnav-sticky-offset,81px);--tp-menu:52px;--tp-line:#DEDDD0;--tp-ink:#2E4034;--tp-soft:#59695D;
+    display:grid;grid-template-columns:minmax(0,1fr) 380px;column-gap:32px;align-items:start;box-sizing:border-box;max-width:1296px;margin:0 auto;padding:0 32px 72px;}
+  .td2>*,.td2-wrap>*,.td2-workspace>*{grid-column:1;min-width:0;}
+  .td2 .td2-wrap,.td2 .td2-workspace{display:contents;}
+
+  /* ---- Title block ---- */
+  .td2 .td2-hero{display:flex;flex-direction:column;background:none;color:var(--tp-ink);isolation:auto;z-index:auto;overflow:visible;}
+  .td2 .td2-hero-in{width:auto;max-width:none;margin:0;padding:16px 0 0;}
+  .td2 .td2-back{font:500 14px/1.4 'Inter',sans-serif;color:#3E7A91;}
+  .td2 .td2-hero-copy{display:flex;flex-direction:column;align-items:stretch;gap:0;margin-top:10px;max-width:none;}
+  .td2 .td2-title-row{order:1;}
+  .td2 .td2-hero #trailName{max-width:none;color:var(--tp-ink);font:700 32px/1.12 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-wrap:balance;}
+  .td2 .td2-hero .trail-name-gloss{order:2;margin:4px 0 0;color:var(--tp-soft);font-size:16px;}
+  .td2 .td2-hero .td2-tags{order:3;margin:12px 0 0;gap:8px;}
+  .td2 .td2-hero #heroVerdict,.td2 .td2-hero #tdRiskLine,.td2 .td2-warnings-pointer{display:none;}
+  .td2 .td2-hero .dp-badge,.td2 .td2-hero-rating{min-height:28px;box-sizing:border-box;padding:0 10px;border:1px solid var(--tp-line);border-radius:8px;background:#fff;color:var(--tp-ink);font:500 13px/1 'Inter',sans-serif;letter-spacing:0;}
+  .td2 .td2-hero .dp-badge--verified{border-color:#BFD6C2;background:#DCEBDD;color:#2C5C34;font-weight:600;}
+  .td2 .td2-hero-rating .cnt,.td2 .td2-hero-rating.is-empty .cnt{color:var(--tp-ink);font-weight:500;}
+  .td2 .td2-hero-rating.is-empty svg{opacity:.3;}
+  .td2 .td2-hero-rating[hidden]{display:none;}
+  .td2 .td2-hero .td2-facts-block{order:4;display:flex;flex-direction:column-reverse;gap:12px;margin-top:18px;}
+  .td2 .td2-hero .td2-stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin:0;overflow:visible;white-space:normal;}
+  .td2 .td2-hero .td2-stat .f,.td2 .td2-hero .td2-stat .f:first-child{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:12px 14px;border:1px solid var(--tp-line);border-radius:12px;background:#fff;color:var(--tp-ink);}
+  .td2 .td2-hero .td2-stat .f b{font:700 17px/1.15 'Bricolage Grotesque',sans-serif;color:var(--tp-ink);}
+  .td2 .td2-hero .td2-stat .f span{font-size:12px;line-height:1.3;color:var(--tp-soft);}
+  .td2 .td2-hero .td2-facts-block .td2-route-switch{margin:0;padding:0;}
+  .td2 .td2-route-switch button{height:34px;padding:0 14px;border:0;background:#E9E6D8;color:var(--tp-ink);font:500 14px 'Inter',sans-serif;}
+  .td2 .td2-route-switch button:first-child{border-radius:10px 0 0 10px;box-shadow:inset 3px 3px 0 #E9E6D8,inset 0 -3px 0 #E9E6D8;}
+  .td2 .td2-route-switch button + button{border-radius:0 10px 10px 0;box-shadow:inset -3px 3px 0 #E9E6D8,inset 0 -3px 0 #E9E6D8;}
+  .td2 .td2-route-switch button.is-on{background:#fff;font-weight:700;}
+  .td2 .td2-route-switch-note{font-size:14px;color:var(--tp-soft);}
+
+  /* ---- Photo strip ---- */
+  .td2 .td2-hero-media{display:none;position:relative;order:2;height:340px;margin-top:20px;border-radius:16px;overflow:hidden;gap:8px;}
+  .td2 .td2-hero-media.has-photo{display:grid;grid-template-columns:minmax(0,1fr);}
+  .td2 .td2-hero-media.has-two{grid-template-columns:minmax(0,2fr) minmax(0,1fr);}
+  .td2 .td2-hero-photo{position:static;width:100%;height:340px;object-fit:cover;z-index:auto;opacity:1;filter:none;}
+  .td2 .td2-hero-veil{display:none;}
+  .td2 .td2-hero-credit{position:absolute;left:10px;bottom:10px;right:auto;top:auto;max-width:60%;margin:0;padding:4px 8px;border-radius:6px;background:rgba(20,30,22,.62);color:#fff;font-size:12px;line-height:1.3;}
+  .td2 .td2-hero-credit a{color:#fff;}
+  .td2 .td2-hero-photo2:not([hidden]){display:block;height:340px;padding:0;border:0;background:#E4EADF center/cover;cursor:pointer;}
+  .td2 .td2-hero-allphotos:not([hidden]){position:absolute;right:12px;bottom:12px;display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1.5px solid var(--tp-ink);border-radius:10px;background:#fff;color:var(--tp-ink);font:600 14px 'Inter',sans-serif;text-decoration:none;}
+
+  /* ---- Section menu ---- */
+  .td2 .tp-secmenu{position:sticky;top:var(--tp-top);z-index:20;display:flex;gap:4px;height:var(--tp-menu);margin-top:20px;border-bottom:1px solid var(--tp-line);background:#EFECE2;overflow-x:auto;scrollbar-width:none;}
+  .td2 .tp-secmenu a{display:inline-flex;align-items:center;margin-bottom:-1px;padding:0 14px;border-bottom:3px solid transparent;color:var(--tp-soft);font:500 15px/1 'Inter',sans-serif;text-decoration:none;white-space:nowrap;}
+  .td2 .tp-secmenu a[hidden]{display:none;}
+  .td2 .tp-secmenu a:first-child{padding-left:2px;}
+  .td2 .tp-secmenu a:hover{color:var(--tp-ink);}
+  .td2 .tp-secmenu a.on{border-bottom-color:var(--tp-ink);color:var(--tp-ink);font-weight:700;}
+
+  /* ---- One column of sections, in reading order ---- */
+  .td2 .td2-content-column{display:flex;flex-direction:column;gap:0;}
+  .td2 .td2-map-stack,.td2 .td2-story,.td2 #td2AboutCard{display:contents;}
+  .td2 .tp-h,.td2 #tpAbout,.td2 #td2SafetyCard>.td2-kick,.td2 #td2WhenCard>.td2-kick,.td2 #nearbyWalksTitle{display:block;margin:32px 0 12px!important;color:var(--tp-ink);font:700 22px/1.2 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-transform:none;scroll-margin-top:calc(var(--tp-top) + var(--tp-menu) + 8px);}
+  .td2 #td2SafetyCard,.td2 #td2WhenCard,.td2 #nearbyWalks,.td2 .tp-people{scroll-margin-top:calc(var(--tp-top) + var(--tp-menu) - 16px);}
+  .td2 #tpAbout{order:10;}
+  .td2 .tp-body{order:11;padding:18px 20px;border:1px solid var(--tp-line);border-radius:16px;background:#fff;font-size:16px;line-height:1.55;}
+  .td2 .tp-body p{font-size:16px;line-height:1.55;}
+  .td2 #tpMap{order:20;}
+  .td2 .td2-mapcard{order:21;}
+  .td2 .td2-mapcard:has(+ .td2-elev:not([hidden])){border-radius:16px 16px 0 0;}
+  .td2 .td2-mapcard .trail-map-box{height:440px;}
+  .td2 .td2-map-stack>.td2-elev{order:22;border-top:0;border-radius:0 0 16px 16px;}
+  .td2 #mobileWeatherSlot{display:none;}
+  .td2 #td2SafetyCard{order:30;padding:0;border:0;background:none;}
+  .td2 #td2SafetyCard .dog-safety-rows{display:block;padding:4px 20px;border:1px solid var(--tp-line);border-radius:16px;background:#fff;}
+  .td2 #td2SafetyCard .safety-row{display:flex;align-items:flex-start;gap:14px;margin:0;padding:16px 0;border:0;border-top:1px solid var(--tp-line);border-radius:0;background:none;}
+  .td2 #td2SafetyCard .safety-row:first-child{border-top:0;}
+  .td2 #td2SafetyCard .safety-row-copy b{display:block;margin-bottom:4px;color:var(--tp-ink);font:700 17px/1.25 'Bricolage Grotesque',sans-serif;}
+  .td2 #td2SafetyCard .safety-row-copy small{display:block;color:var(--tp-soft);font-size:15px;line-height:1.55;}
+  .td2 #td2SafetyCard .safety-row-guide{display:inline-block;margin-top:4px;font-size:14px;font-weight:600;}
+  .td2 #td2SafetyCard .safety-clear{margin:0;padding:14px 0;font-size:15px;color:var(--tp-soft);}
+  .td2 .td2-story>.td2-logistics{order:31;margin-top:12px;}
+  .td2 #td2Hazards{padding:18px 20px;}
+  .td2 #tpRoute{order:40;}
+  .td2 #td2ParkingCard{order:41;}
+  .td2 #td2GettingAroundCard{order:42;margin-top:12px;}
+  .td2 #td2ParkingCard,.td2 #td2GettingAroundCard{padding:18px 20px;border:1px solid var(--tp-line);border-radius:16px;background:#fff;}
+  .td2 #td2ParkingCard>.td2-kick,.td2 #td2GettingAroundCard>.td2-kick{display:none;}
+  .td2 #td2ParkingCard .td2-park .t,.td2 #td2GettingAroundCard .td2-park .t{color:var(--tp-ink);font:700 17px/1.25 'Bricolage Grotesque',sans-serif;}
+  .td2 #td2ParkingCard .td2-park .s,.td2 #td2GettingAroundCard .td2-park .s{font-size:16px;line-height:1.55;}
+  .td2 #td2WhenCard{order:50;padding:0;border:0;background:none;}
+  .td2 #td2WhenBody{padding:18px 20px;border:1px solid var(--tp-line);border-radius:16px;background:#fff;}
+  .td2 .td2-when .sp-months{max-width:none;gap:6px;}
+  .td2 .td2-when .sp-month{display:grid;place-items:center;height:40px;padding:0;border-radius:8px;font-size:13px;}
+  .td2 .tp-people{order:60;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px;align-items:start;}
+  .td2 .tp-people>.tp-h{grid-column:1 / -1;}
+  .td2 .tp-people .td2-section{padding:18px 20px;}
+  .td2 .tp-people .td2-rev-head{flex-wrap:wrap;gap:8px;}
+  .td2 .tp-people .td2-kick,.td2 #td2Hazards .td2-kick{color:var(--tp-ink);font:700 17px/1.25 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-transform:none;}
+  .td2 .tp-people .trail-photos-list{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .td2 #nearbyWalks{order:70;padding:0;border:0;background:none;}
+  .td2 .td2-nearby-walks-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;}
+  .td2 .td2-nearby-walk,.td2 .td2-nearby-walk:first-child{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0;overflow:hidden;border:1px solid var(--tp-line);border-radius:16px;background:#fff;}
+  .td2 .td2-nearby-walk:hover{border-color:var(--tp-ink);}
+  .td2 .td2-nearby-walk-link{flex:1;flex-direction:column;gap:0;}
+  .td2 .td2-nearby-walk-photo{display:block;aspect-ratio:16/10;overflow:hidden;background:#E4EADF;}
+  .td2 .td2-nearby-walk-photo .photo,.td2 .td2-nearby-walk-photo img{display:block;width:100%;height:100%;object-fit:cover;}
+  .td2 .td2-nearby-walk-dot,.td2 .td2-nearby-walk-match{display:none;}
+  .td2 .td2-nearby-walk-text{gap:6px;padding:12px 14px 4px;}
+  .td2 .td2-nearby-walk-chip{display:inline-flex;}
+  .td2 .td2-nearby-walk-name{font:700 17px/1.25 'Bricolage Grotesque',sans-serif;}
+  .td2 .td2-nearby-walk-meta{margin:0;font-size:14px;color:var(--tp-soft);}
+  .td2 .td2-nearby-walk-show{align-self:flex-start;margin:8px 14px 14px;padding:0;border:0;background:none;color:#3E7A91;font:600 14px 'Inter',sans-serif;}
+  .td2 .td2-nearby-walk-show:hover{background:none;text-decoration:underline;}
+  .td2 .td2-nearby-walks-all{margin-top:14px;font-size:16px;}
+  .td2 #nearbyTrails,.td2 .trail-review-foot{margin-top:28px;}
+
+  /* ---- Side column: score, actions, today ---- */
+  .td2 .td2-sidebar-column{grid-column:2;grid-row:1 / span 12;position:sticky;top:calc(var(--tp-top) + 16px);align-self:start;display:flex;flex-direction:column;gap:12px;margin-top:22px;}
+  .td2 .td2-plan-stack{gap:12px;}
+  .td2 .td2-fit-shell .recommendation-decision{padding:18px 20px 16px;border-left:0;}
+  .td2 .recommendation-kicker{color:var(--tp-soft);font:500 14px/1.3 'Inter',sans-serif;letter-spacing:0;text-transform:none;}
+  .td2 .td2-fit-shell .recommendation-head h2{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:12px 0 4px;font-size:16px;}
+  .td2 .recommendation-verdict{display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:999px;background:#E6E8E2;color:#33403A;font:700 16px/1 'Inter',sans-serif;}
+  .td2 .recommendation-decision--strong .recommendation-verdict{background:#DCEBDD;color:#2C5C34;}
+  .td2 .recommendation-decision--caution .recommendation-verdict{background:#F5E4C6;color:#8A5A16;}
+  .td2 .recommendation-decision--stop .recommendation-verdict{background:#F3D9D2;color:#9C3A25;}
+  .td2 .recommendation-score{font:700 32px/1 'Bricolage Grotesque',sans-serif;}
+  .td2 .recommendation-route-view,.td2 .recommendation-gaps{margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--tp-soft);}
+  .td2 .recommendation-breakdown{margin-top:14px;padding:0;border:0;background:none;}
+  .td2 .recommendation-breakdown h3{margin:0 0 4px;color:var(--tp-soft);font:600 13px/1.3 'Inter',sans-serif;letter-spacing:0;text-transform:none;}
+  .td2 .recommendation-reasons{gap:0;border-top:1px solid var(--tp-line);}
+  .td2 .recommendation-reasons li,.td2 .recommendation-reasons li.has-icon{padding-top:9px;padding-bottom:9px;border-bottom:1px solid var(--tp-line);color:var(--tp-ink);font:400 14px/1.35 'Inter',sans-serif;}
+  .td2 .recommendation-reasons+.recommendation-fits{border-top:0;}
+  .td2 .recommendation-fits strong{display:none;}
+  .td2 .recommendation-fits li{background:#F1EFE4;color:var(--tp-ink);font:500 12px/1.5 'Inter',sans-serif;}
+  .td2 .tp-side-actions{padding:4px 20px 20px;}
+  .td2 .tp-side-actions .td2-hero-actions{display:block;margin:0;padding:0;max-width:none;}
+  .td2 .tp-side-actions .td2-actrow{display:grid;grid-template-columns:minmax(0,1fr) 44px 44px;gap:8px;width:100%;max-width:none;}
+  .td2 .tp-side-actions .td2-actrow>.td2-btn-p,.td2 .tp-side-actions .td2-actrow>.td2-btn-s{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;box-sizing:border-box;padding:0 16px;border-radius:10px;font:600 15px/1.2 'Inter',sans-serif;text-decoration:none;cursor:pointer;}
+  .td2 .tp-side-actions .td2-actrow>.td2-btn-p{grid-column:1 / -1;border:1.5px solid #2E4034;background:#2E4034;color:#fff;}
+  .td2 .tp-side-actions .td2-actrow>.td2-btn-p:hover{background:#243329;}
+  .td2 .tp-side-actions .td2-actrow>.td2-btn-p[hidden]{display:none;}
+  .td2 .tp-side-actions .td2-actrow>#heroStartHike.recording{border-color:#9C3A25;background:#9C3A25;}
+  html.td-out-of-season:not(.orma-app) .td2 .tp-side-actions .td2-actrow>#heroStartHike{display:none;}
+  .td2 .tp-side-actions .td2-actrow>.td2-btn-s{border:1.5px solid #2E4034;background:#fff;color:#2E4034;}
+  .td2 .tp-side-actions .td2-save-icon,.td2 .tp-side-actions .td2-more>.td2-more-btn{display:flex;align-items:center;justify-content:center;width:44px;height:44px;box-sizing:border-box;margin:0;padding:0;border:1.5px solid var(--tp-line);border-radius:10px;background:#fff;color:#2E4034;cursor:pointer;}
+  .td2 .tp-side-actions .td2-save-icon[aria-pressed="true"]{border-color:#2E4034;background:#2E4034;color:#fff;}
+  .td2 .tp-side-actions .td2-more-menu{top:auto;bottom:calc(100% + 6px);left:auto;right:0;min-width:250px;}
+  .td2 .tp-side-actions .td2-more-menu .td2-more-item{display:flex;align-items:center;justify-content:flex-start;gap:12px;width:100%;min-height:44px;box-sizing:border-box;padding:10px 12px;border:0;border-radius:8px;background:none;color:#2E4034;font:500 15px/1.2 'Inter',sans-serif;text-align:left;text-decoration:none;cursor:pointer;}
+  .td2 .tp-side-actions .td2-more-menu .td2-more-item:hover{background:#EFEADD;}
+  .td2 .tp-side-actions .td2-more-menu .td2-more-item[hidden]{display:none;}
+  .td2 .tp-side-actions .td2-more-menu .offline-package{display:block;width:100%;margin:4px 0 0;padding:4px 0 0;border:0;border-top:1px solid #ECE8DC;background:none;}
+  .td2 .tp-side-actions .td2-more-menu .offline-package[hidden]{display:none;}
+  .td2 .tp-side-actions .td2-more-menu .offline-package-row{display:flex;flex-direction:column;align-items:stretch;gap:0;}
+  .td2 .tp-side-actions .td2-more-menu .offline-package-row>strong{display:none;}
+  .td2 .tp-side-actions .td2-more-menu .offline-package-status{display:block;margin:0;padding:2px 12px 6px;color:#5D6A61;font-size:12px;text-align:left;}
+  .td2 .tp-side-actions .trail-directions-status{display:block;margin-top:6px;font-size:13px;color:var(--tp-soft);}
+  .td2 .tp-side-actions .trail-directions-status:empty{display:none;}
+
+  .td2 .tp-side-weather .td2-hero-weather{border:1px solid var(--tp-line);border-radius:16px;background:#fff;color:var(--tp-ink);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none;}
+  .td2 .tp-side-weather .td2-cond{padding:14px 20px 12px;}
+  .td2 .tp-side-weather .td2-kick,.td2 .tp-side-weather #sideFcValley{color:var(--tp-soft);}
+  .td2 .tp-side-weather .td2-weather-source{border-color:var(--tp-line);color:var(--tp-soft);}
+  .td2 .tp-side-weather .td2-cond-row{border-color:var(--tp-line);color:var(--tp-soft);font-size:12px;}
+  .td2 .tp-side-weather .td2-cond-row .num,.td2 .tp-side-weather .td2-cond-row b{color:var(--tp-ink);font:700 17px/1.2 'Bricolage Grotesque',sans-serif;}
+  .td2 .tp-side-weather #tdCondWater{color:var(--tp-ink)!important;}
+  .td2 .tp-side-weather .td2-cond-window{border-color:var(--tp-line);color:var(--tp-soft);font-size:14px;line-height:1.45;}
+  .td2 .tp-side-weather .td2-cond-window strong{color:var(--tp-ink);}
+  .td2 .tp-side-weather .td2-fc6{padding:10px 20px;border-top:1px solid var(--tp-line);}
+  .td2 .tp-side-weather .td2-summary-action{color:#3E7A91;}
+  .td2 .tp-side-weather .td2-fc6-body{max-height:220px;overflow:auto;border-color:var(--tp-line);}
+  .td2 .tp-side-weather .td2-fcday .d,.td2 .tp-side-weather .td2-fcday .tp,.td2 .tp-side-weather .td2-fc6-note{color:var(--tp-ink);}
+  .td2 .tp-side-weather .orma-hazard-stack{padding:10px 20px;border-top:1px solid var(--tp-line);}
+  .td2 .tp-side-weather .orma-hazard{border-left-color:#C98A2E;background:#F5E4C6;color:var(--tp-ink);}
+  .td2 .tp-side-weather .orma-hazard.is-extreme{border-left-color:#9C3A25;background:#F3D9D2;}
+  .td2 .tp-side-weather .orma-hazard__severity{background:rgba(46,64,52,.1);color:var(--tp-ink);}
+  .td2 .tp-side-weather .orma-hazard__where,.td2 .tp-side-weather .orma-hazard__detail p,.td2 .tp-side-weather .orma-hazard__detail small{color:var(--tp-soft);}
+  .td2 .tp-side-weather .orma-hazard__toggle{border-color:var(--tp-line);color:var(--tp-ink);}
+  .td2 .tp-side-weather .orma-hazard__detail{border-top-color:rgba(46,64,52,.14);}
+  .td2 .tp-side-weather .orma-hazard a{color:#3E7A91;}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -1416,9 +1640,16 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
 
   <!-- ============ DARK HERO + STAT STRIP ============ -->
   <div class="td2-hero">
-    <img id="tdHeroPhoto" class="td2-hero-photo" alt="" hidden>
-    <div id="tdHeroVeil" class="td2-hero-veil" hidden></div>
-    <p id="tdHeroCredit" class="td2-hero-credit" hidden><span id="tdHeroCreditText" class="td2-hero-credit-text"></span></p>
+    <!-- The photo, its veil and its credit. On phones the wrapper makes no
+         box of its own, so the photo still fills the hero; on wide screens it
+         is the photo strip under the facts, with a second photo beside it. -->
+    <div class="td2-hero-media" id="tdHeroMedia">
+      <img id="tdHeroPhoto" class="td2-hero-photo" alt="" hidden>
+      <div id="tdHeroVeil" class="td2-hero-veil" hidden></div>
+      <p id="tdHeroCredit" class="td2-hero-credit" hidden><span id="tdHeroCreditText" class="td2-hero-credit-text"></span></p>
+      <button id="tdHeroPhoto2" class="td2-hero-photo2" type="button" hidden></button>
+      <a id="tdHeroAllPhotos" class="td2-hero-allphotos" href="#td2PhotosCard" hidden></a>
+    </div>
     <div class="td2-hero-in">
       <a class="td2-back" id="tdBreadcrumb" href="browse-trails.html" data-i18n="page.trail.trails">← Trails</a>
       <div class="td2-hero-copy">
@@ -1523,6 +1754,17 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
 
   <div class="td2-wrap">
 
+    <!-- Section menu (wide screens): one scroll, and where you are in it. -->
+    <nav class="tp-secmenu" id="tpSecMenu" aria-label="On this page" data-i18n-aria-label="page.trail.menu.label">
+      <a href="#tpAbout" data-i18n="page.trail.menu.about">About</a>
+      <a href="#tpMap" data-i18n="browse.view.map">Map</a>
+      <a href="#td2SafetyCard" data-i18n="page.trail.menu.dog">For your dog</a>
+      <a href="#tpRoute" data-i18n="qa.accessTitle">Getting there</a>
+      <a href="#td2WhenCard" data-i18n="page.trail.whenToGo">When to go</a>
+      <a href="#tpPeople" data-i18n="page.trail.menu.people">Photos and reviews</a>
+      <a href="#nearbyWalks" data-i18n="page.trail.walksNearby">Walks nearby</a>
+    </nav>
+
     <!-- hidden legacy slots trail.js still writes into -->
     <div hidden>
       <div id="qaStrip" hidden><b id="qaDogTitle"></b><span id="qaDogSub"></span><div id="qaToday" hidden><b id="qaTodayTitle"></b><span id="qaTodaySub"></span></div><div id="qaAccess" hidden><b id="qaAccessTitle"></b><span id="qaAccessSub"></span></div><div id="qaDog"></div></div>
@@ -1557,6 +1799,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
     <div class="td2-workspace">
     <div class="td2-content-column">
     <div class="td2-map-stack">
+    <h2 class="tp-h" id="tpMap" data-i18n="browse.view.map">Map</h2>
     <div class="td2-card td2-mapcard">
       <div id="trailMapBox" class="trail-map-box">
         <div id="trailDetailMap"></div>
@@ -1628,13 +1871,24 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
     <!-- ============ BELOW-MAP CONTENT ============ -->
       <div class="td2-story">
 
+        <!-- IMPORTANT FOR YOUR DOG: first in the story, so a phone still
+             reads it straight after the score. -->
+        <div class="td2-card td2-section td2-safety-card" id="td2SafetyCard">
+          <div class="td2-kick"><span data-i18n="page.trail.importantForDog">Important for your dog</span><span id="td2SafetyDog"></span></div>
+          <div id="dogSafetyRows" class="dog-safety-rows"></div>
+          <div id="trailGuideLinks" class="trail-guide-links" hidden></div>
+        </div>
+
         <!-- ABOUT / THE ROUTE, slim: the human-readable description stays
              up here where it helps choose a trail; the technical data
              footnote lives at the very end of the page. -->
         <div class="td2-card td2-section td2-about" id="td2AboutCard">
-          <div class="td2-kick" style="margin-bottom:14px;" data-i18n="trail.aboutTitle">About this trail</div>
-          <p id="matchDescription" style="margin-top:0;"></p>
-          <p id="td2GoodToKnow" class="td2-good-to-know" hidden></p>
+          <div class="td2-kick" id="tpAbout" style="margin-bottom:14px;" data-i18n="trail.aboutTitle">About this trail</div>
+          <div class="tp-body">
+            <p id="matchDescription" style="margin-top:0;"></p>
+            <p id="td2GoodToKnow" class="td2-good-to-know" hidden></p>
+          </div>
+          <h2 class="tp-h" id="tpRoute" data-i18n="qa.accessTitle">Getting there</h2>
           <section class="td2-about-getting" id="td2ParkingCard" aria-labelledby="td2GettingThereHeading">
             <div class="td2-kick" id="td2GettingThereHeading"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span data-i18n="qa.accessTitle">Getting there</span></div>
             <div class="td2-parking-grid" id="td2ParkingGrid"></div>
@@ -1658,6 +1912,8 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
           <div id="td2WhenBody"></div>
         </div>
 
+        <div class="tp-people" id="tpPeople">
+        <h2 class="tp-h" data-i18n="page.trail.menu.people">Photos and reviews</h2>
         <!-- PHOTOS -->
         <div class="td2-card td2-section td2-community-card" id="td2PhotosCard">
           <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.trail.addedPhotos">Added photos</span><span id="td2PhotoCount"></span></span><button id="addPhotoBtn" type="button" class="add-photo-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="page.trail.addPhoto">Add a photo</span></button></div>
@@ -1671,26 +1927,15 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
         <!-- REVIEWS -->
         <div class="td2-card td2-section td2-community-card" id="td2ReviewsCard">
           <div class="td2-rev-head"><span class="td2-kick">Reviews<span id="td2ReviewCount"></span></span><span class="td2-rev-actions"><span class="td2-rev-avg" id="td2ReviewAvg" hidden></span><button id="addReviewBtn" type="button" class="add-review-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> Write a review</button></span></div>
+          <div class="tp-rate">
+            <span class="tp-rate-q" data-i18n="page.trail.rateQuestion">How was this walk with your dog?</span>
+            <span class="tp-rate-row"><span class="tp-rate-paws" id="tpRatePaws" role="group" aria-label="Your rating" data-i18n-aria-label="page.reviews.yourRating"></span><span class="tp-rate-word" id="tpRateWord" aria-live="polite"></span></span>
+          </div>
           <div id="trailReviewsList" class="trail-reviews-list"><div class="empty-state empty-state--compact"><p class="empty-state__title" data-i18n="page.trail.noReviewsYet">No reviews yet</p><p class="empty-state__copy" data-i18n="page.trail.shareHowTheRouteFelt">Share how the route felt for your dog and what another owner should know.</p></div></div>
         </div>
-
-      </div>
-
-    </div>
-
-    <div class="td2-sidebar-column">
-      <aside class="td2-plan-stack" aria-label="Trail fit" data-i18n-aria-label="page.trail.trailFit">
-        <div class="td2-card td2-fit-shell">
-          <section id="recommendationDecision" class="recommendation-decision" aria-live="polite" hidden></section>
-          <div class="td2-section td2-safety-card" id="td2SafetyCard">
-            <div class="td2-kick"><span data-i18n="page.trail.importantForDog">Important for your dog</span><span id="td2SafetyDog"></span></div>
-            <div id="dogSafetyRows" class="dog-safety-rows"></div>
-            <div id="trailGuideLinks" class="trail-guide-links" hidden></div>
-          </div>
         </div>
-      </aside>
 
-      <!-- Hazards retain their own compact right-hand column. -->
+      <!-- Hazards reported by walkers close the story. -->
       <aside class="td2-logistics" aria-label="Trail hazards" data-i18n-aria-label="trail.hazardsTitle">
         <!-- Trail hazards (sidebar, per prototype) -->
         <div class="td2-card td2-section td2-hazard" id="td2Hazards">
@@ -1706,6 +1951,23 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
         </div>
 
       </aside>
+
+      </div>
+
+    </div>
+
+    <div class="td2-sidebar-column">
+      <aside class="td2-plan-stack" aria-label="Trail fit" data-i18n-aria-label="page.trail.trailFit">
+        <div class="td2-card td2-fit-shell">
+          <section id="recommendationDecision" class="recommendation-decision" aria-live="polite" data-inline-dog-profile hidden></section>
+          <!-- Record, Directions, Save and More move here on wide screens
+               (trail-mobile.js), so they stay in view with the score. -->
+          <div id="tdSideActions" class="tp-side-actions"></div>
+        </div>
+      </aside>
+
+      <!-- Today's weather moves here on wide screens (trail-mobile.js). -->
+      <div id="tdSideWeather" class="tp-side-weather"></div>
     </div>
     </div>
 
@@ -1789,8 +2051,8 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
 </footer>
 
 <script src="device-handoff.js?v=20260904-1"></script>
-<script src="mobile-nav.js?v=20261202-70"></script>
-<script src="i18n.js?v=20261202-100"></script>
+<script src="mobile-nav.js?v=20261204-1"></script>
+<script src="i18n.js?v=20261204-2"></script>
 <script>
   // Account services are useful after the page is interactive, but loading
   // the Firebase app/auth/Firestore graph during navigation keeps mobile
@@ -1876,6 +2138,8 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
     if(window.performance && performance.mark) performance.mark('orma-trail-critical-render');
   })();
 </script>
-<script src="trail-app.bundle.js?v=20261202-97" defer></script>
+<script src="orma-icons.js?v=20261204-1" defer></script>
+<script src="trail-card-visual.js?v=20260902-1" defer></script>
+<script src="trail-app.bundle.js?v=20261204-3" defer></script>
 </body>
 </html>

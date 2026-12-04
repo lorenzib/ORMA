@@ -174,7 +174,7 @@ describe('the static pages and the app agree on the slug', () => {
       'discovery-state': '20261125-4', 'regional-trails-loader': '20261104-1',
       'browse-map': '20261120-1', 'compare-page': '20261007-1',
       'collections-page': '20261202-102', 'homepage-search': '20261203-12',
-      'mobile-nav': '20261202-70', 'notifications-feed': '20261023-1',
+      'mobile-nav': '20261204-1', 'notifications-feed': '20261203-1',
     };
     const stale = [];
     for (const name of fs.readdirSync(root).filter(file => file.endsWith('.html'))) {
@@ -193,8 +193,7 @@ describe('the static pages and the app agree on the slug', () => {
     // The pass-through pages are excluded on purpose: they echo back whatever
     // param they were handed, which already resolves either way.
     const PASSES_THROUGH = new Set([
-      'trail-hazards.js', 'trail-report-page.js', 'photo-upload-page.js',
-      'reviews-page.js', 'offline-packages.js', 'pre-hike-readiness.js',
+      'trail-hazards.js', 'offline-packages.js', 'pre-hike-readiness.js',
       'trail-app.bundle.js',
     ]);
     // File-scoped, not line-scoped: discovery-state resolves the slug into a

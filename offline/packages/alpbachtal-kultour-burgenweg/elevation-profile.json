@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpbachtal-kultour-burgenweg",
+  "distanceKm": 10.2,
+  "ascentM": 250,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 516
+    },
+    {
+      "km": 0.8,
+      "elev": 603
+    },
+    {
+      "km": 1.6,
+      "elev": 595
+    },
+    {
+      "km": 2.3,
+      "elev": 572
+    },
+    {
+      "km": 3.1,
+      "elev": 539
+    },
+    {
+      "km": 3.9,
+      "elev": 561
+    },
+    {
+      "km": 4.6,
+      "elev": 555
+    },
+    {
+      "km": 5.4,
+      "elev": 525
+    },
+    {
+      "km": 6.2,
+      "elev": 520
+    },
+    {
+      "km": 7,
+      "elev": 528
+    },
+    {
+      "km": 7.7,
+      "elev": 515
+    },
+    {
+      "km": 8.5,
+      "elev": 514
+    },
+    {
+      "km": 9.3,
+      "elev": 513
+    },
+    {
+      "km": 10,
+      "elev": 517
+    },
+    {
+      "km": 10.2,
+      "elev": 516
+    }
+  ]
+}

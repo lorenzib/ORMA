@@ -15,127 +15,193 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261202-95">
 <style>
-  /* Edit-profile screen, tabbed rail + panel layout */
-  .acct-wrap{max-width:1000px;margin:0 auto;padding:30px 34px 60px;}
-  .acct-card{background:var(--card);border:1px solid var(--paper-line);border-radius:16px;}
-  .acct-grid{display:grid;grid-template-columns:230px 1fr;gap:24px;align-items:start;}
-  .railbtn{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:11px 14px;border-radius:11px;border:none;font-size:14px;font-weight:700;cursor:pointer;font-family:'Inter',sans-serif;background:transparent;color:#6B7A6E;margin-bottom:2px;}
-  .railbtn[aria-selected="true"]{background:var(--ink);color:#fff;}
-.railico{width:26px;height:26px;border-radius:7px;flex:none;}
-.railico .orma-icon{width:20px;height:20px;}
-/* Print icons have a dark outline: on the selected (dark) tab they sit on a cream tile. */
-.railbtn[aria-selected="true"] .railico{background:#F5F2E8;color:var(--ink);}
-  .kick{font:700 10.5px/1 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8A9689;}
-  .btn-p{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;box-sizing:border-box;padding:0 26px;border-radius:var(--btn-radius);border:none;background:var(--btn-primary,#2E4034);color:#fff;font-weight:600;font-size:15px;cursor:pointer;font-family:'Inter',sans-serif;}
-  .btn-p:hover{background:var(--btn-primary-hover,#24332A);}
-  .btn-p:disabled{background:#C6D0CB;cursor:default;}
-  .btn-g{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:var(--btn-h);box-sizing:border-box;padding:0 20px;border-radius:var(--btn-radius);border:1.5px solid var(--paper-line);background:#fff;color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;font-family:'Inter',sans-serif;}
-  .btn-g:hover{border-color:var(--accent);}
-  .fld{width:100%;border:1.5px solid var(--paper-line);border-radius:12px;padding:12px 14px;font-size:14.5px;color:var(--ink);font-family:'Inter',sans-serif;box-sizing:border-box;background:#fff;}
-  .fld:focus{outline:none;border-color:var(--accent);}
-  .lbl{display:block;font-size:12.5px;font-weight:800;color:var(--ink);margin-bottom:8px;}
-  .hint{font-size:11.5px;color:#8A9689;margin:6px 0 0;}
-  .acct-2col{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
-  .optbtn{text-align:left;padding:12px 14px;border-radius:12px;border:1.5px solid var(--paper-line);background:#fff;cursor:pointer;font-family:'Inter',sans-serif;}
-  .optbtn.on{background:#EAF3EC;border-color:var(--accent);}
-  .optbtn .t{font-size:13.5px;font-weight:800;color:var(--ink);}
-  .optbtn.on .t{color:#2C5C34;}
-  .optbtn .s{font-size:11px;color:#8A9689;margin-top:2px;}
-  .segbtn{flex:1;padding:11px 4px;border-radius:11px;border:1.5px solid var(--paper-line);background:#fff;color:var(--ink);font-size:12px;font-weight:800;cursor:pointer;font-family:'Inter',sans-serif;}
-  .segbtn.on{background:#EAF3EC;border-color:var(--accent);color:#2C5C34;}
-  .chipbtn{padding:9px 13px;border-radius:999px;border:1.5px solid var(--paper-line);background:#fff;color:var(--ink);font-size:12.5px;font-weight:700;cursor:pointer;font-family:'Inter',sans-serif;}
-  .chipbtn.on{background:#EAF3EC;border-color:var(--accent);color:#2C5C34;}
-  .sensbtn{display:flex;align-items:center;gap:11px;text-align:left;padding:12px 13px;border-radius:12px;border:1.5px solid var(--paper-line);background:#fff;cursor:pointer;font-family:'Inter',sans-serif;}
-  .sensbtn.on{background:#EAF3EC;border-color:var(--accent);}
-  .sensbtn .ico{flex:none;width:32px;height:32px;border-radius:9px;background:#F3F1E9;display:grid;place-items:center;font-size:15px;}
-  .sensbtn.on .ico{background:#DCEBE0;}
-  .sensbtn .ico .orma-icon{width:22px;height:22px;}
-  .sensbtn .chk{flex:none;width:20px;height:20px;border-radius:6px;border:1.5px solid #C5C3B4;background:#fff;color:#fff;display:grid;place-items:center;font-size:12px;}
-  .sensbtn.on .chk{border-color:var(--accent);background:var(--accent);}
-  /* Settings table of contents, desktop: sticky sub-links under the
-     Settings tab in the rail; phones get a "Jump to" dropdown instead
-     (anchor-jump pills didn't read well at that width). */
-  .settings-toc{display:flex;flex-direction:column;gap:2px;margin:2px 0 4px;padding-left:12px;}
-  .settings-toc[hidden]{display:none;}
-  .settings-toc a{display:block;padding:7px 10px;border-left:2.5px solid transparent;border-radius:0 8px 8px 0;font:500 12.5px 'Inter',sans-serif;color:#6B7A6E;text-decoration:none;}
-  .settings-toc a:hover{color:var(--ink);}
-  .settings-toc a.on{border-left-color:var(--accent);background:#F0EDE1;color:var(--ink);font-weight:700;}
-  .acct-anchor{scroll-margin-top:110px;}
-  .acct-jump{margin:0 0 18px;}
-  .acct-jump[hidden]{display:none;}
-  .acct-jump>button{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;background:#fff;border:1.5px solid var(--paper-line);border-radius:12px;padding:12px 15px;font:700 13.5px 'Inter',sans-serif;color:var(--ink);cursor:pointer;}
-  .acct-jump-menu{margin-top:6px;background:#fff;border:1px solid var(--paper-line);border-radius:12px;box-shadow:0 14px 34px -12px rgba(23,42,28,.4);padding:6px;}
-  .acct-jump-menu[hidden]{display:none;}
-  .acct-jump-menu button{display:block;width:100%;text-align:left;border:none;cursor:pointer;background:none;border-radius:8px;padding:10px 12px;font:500 13.5px 'Inter',sans-serif;color:var(--ink);}
-  .acct-jump-menu button.on{background:#F0EDE1;font-weight:700;}
-  @media(min-width:821px){.acct-jump{display:none !important;}}
-  @media(max-width:820px){.settings-toc{display:none !important;}}
-  .cardrow{display:flex;gap:12px;}
-  .cardrow .k{flex:none;width:78px;font-size:10.5px;font-weight:800;color:#8A9689;text-transform:uppercase;letter-spacing:.05em;padding-top:1px;}
-  .cardrow .v{font-size:12.5px;color:var(--ink);font-weight:600;line-height:1.45;min-width:0;overflow-wrap:anywhere;}
-  input[type=range].wt{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:99px;background:var(--paper-line);outline:none;}
-  input[type=range].wt::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 2px 6px rgba(23,42,28,.25);cursor:pointer;}
-  input[type=range].wt::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 2px 6px rgba(23,42,28,.25);cursor:pointer;}
-  .toggle-track{flex:none;position:relative;width:44px;height:26px;border-radius:99px;background:#D5D2C6;transition:background .18s;}
-  .toggle-track .knob{position:absolute;top:2px;left:2px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:left .18s;}
-  .toggle-track.on{background:var(--accent);}
-  .toggle-track.on .knob{left:20px;}
+  /* Account area, 3 Dec redesign: one page, a side menu, one section at a time. */
+  .acct-wrap{max-width:1160px;margin:0 auto;padding:28px 32px 96px;}
+  .acct-wrap [hidden]{display:none !important;}
+  .aa-frame{display:grid;grid-template-columns:264px minmax(0,1fr);gap:32px;align-items:start;}
+
+  /* Side menu */
+  .aa-side{position:sticky;top:calc(var(--topnav-sticky-offset,81px) + 16px);background:var(--card);border:1px solid var(--paper-line);border-radius:16px;padding:10px;}
+  .aa-side__hd{margin:12px 12px 6px;font:600 12px/1 'Inter',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);}
+  .aa-side__hd:first-child{margin-top:8px;}
+  .aa-item{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;box-sizing:border-box;padding:0 12px;border:0;border-radius:10px;background:none;text-align:left;font:500 15px/1.2 'Inter',sans-serif;color:var(--ink);cursor:pointer;text-decoration:none;}
+  .aa-item:hover{background:var(--bg);}
+  .aa-item[aria-current="true"]{background:#ECEADB;font-weight:700;}
+  .aa-item:disabled{opacity:.55;cursor:default;}
+  .aa-item .orma-icon{width:20px;height:20px;flex:none;color:var(--ink-soft);}
+  .aa-item[aria-current="true"] .orma-icon{color:var(--ink);}
+  .aa-item--add{color:var(--accent);font-weight:600;}
+  .aa-item--add .orma-icon{color:var(--accent);}
+  .aa-item__name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .aa-item small{margin-left:auto;flex:none;font:600 12px/1 'Inter',sans-serif;color:var(--ink-soft);}
+  .aa-avatar{display:grid;place-items:center;width:26px;height:26px;margin:0 -3px;border-radius:50%;flex:none;background:#F1E3B8 center/cover no-repeat;color:var(--ink);font:700 12px/1 'Inter',sans-serif;}
+  .aa-count{margin-left:auto;min-width:22px;height:22px;box-sizing:border-box;padding:0 6px;border-radius:11px;background:var(--btn-primary,#2E4034);color:#fff;font:700 12px/22px 'Inter',sans-serif;text-align:center;}
+  .aa-side hr{border:0;border-top:1px solid var(--paper-line);margin:10px 6px;}
+
+  /* Sections */
+  .aa-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px;min-height:44px;}
+  .aa-top h2,.aa-dog h2{margin:0;font:700 22px/1.2 'Bricolage Grotesque',sans-serif;color:var(--ink);}
+  .aa-top .aa-end{margin-left:auto;}
+  .aa-sub{margin:0;color:var(--ink-soft);font-size:14px;}
+  .aa-card{background:var(--card);border:1px solid var(--paper-line);border-radius:16px;padding:22px 24px;margin-bottom:16px;}
+  .aa-card h3{margin:0 0 4px;font:700 17px/1.25 'Bricolage Grotesque',sans-serif;color:var(--ink);}
+  .aa-hint{margin:0;color:var(--ink-soft);font-size:14px;line-height:1.5;}
+  .aa-card>.aa-hint{margin-bottom:16px;}
+  .aa-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:20px;}
+  .aa-right{margin-left:auto;}
+  .aa-status{font-size:14px;font-weight:600;color:var(--ink-soft);}
+  .aa-danger-link{color:var(--safety-stop);}
+  .aa-card--danger h3{color:var(--safety-stop);}
+
+  /* Form */
+  .aa-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;}
+  .aa-grid .aa-wide{grid-column:1/-1;}
+  .aa-f{display:block;position:relative;margin:0;}
+  .aa-f>span:first-child,.aa-f>label,.aa-lab{display:block;margin:0 0 6px;font:600 14px/1.3 'Inter',sans-serif;color:var(--ink);}
+  .aa-f small,.aa-lab small{font-weight:400;color:var(--ink-soft);}
+  .aa-f input:not([type=checkbox]):not([type=file]),.aa-f select,.aa-f textarea{display:block;width:100%;min-height:44px;box-sizing:border-box;padding:0 12px;border:1.5px solid var(--paper-line);border-radius:10px;background:#fff;font:400 16px/1.4 'Inter',sans-serif;color:var(--ink);}
+  .aa-f textarea{padding:10px 12px;min-height:84px;resize:vertical;}
+  .aa-f input:focus,.aa-f select:focus,.aa-f textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent);}
+  .aa-f input[readonly]{background:var(--bg);color:var(--ink-soft);}
+  .aa-note{margin:6px 0 0;font-size:14px;line-height:1.45;color:var(--ink-soft);}
+  .aa-inline{display:flex;gap:10px;}
+  .aa-inline input{flex:1;min-width:0;}
+
+  /* Dog header and what the profile means */
+  .aa-dog{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:16px;}
+  .aa-dog__pic{display:grid;place-items:center;width:72px;height:72px;padding:0;border:0;border-radius:50%;flex:none;background:#F1E3B8 center/cover no-repeat;color:var(--ink);font:700 26px/1 'Bricolage Grotesque',sans-serif;cursor:pointer;}
+  .aa-dog__txt{min-width:0;flex:1;}
+  .aa-dog h2{font-size:26px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .aa-pill-ok{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:8px;background:#DCEBDD;color:#2C5C34;font:600 13px/1 'Inter',sans-serif;}
+  .aa-means__cap{margin:0 0 8px;font:600 14px/1.3 'Inter',sans-serif;color:var(--ink-soft);}
+  .aa-means{display:grid;grid-template-columns:repeat(3,1fr);padding:0;overflow:hidden;}
+  .aa-means>div{padding:16px 20px;border-left:1px solid var(--paper-line);}
+  .aa-means>div:first-child{border-left:0;}
+  .aa-means small{display:block;font:600 12px/1.2 'Inter',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);}
+  .aa-means b{display:block;margin-top:6px;font:700 20px/1.15 'Bricolage Grotesque',sans-serif;color:var(--ink);}
+  .aa-means b::first-letter{text-transform:uppercase;}
+  .aa-means span{display:block;margin-top:4px;font-size:14px;line-height:1.4;color:var(--ink-soft);}
+  .aa-warm{background:#F5E4C6;border-color:#E6D3B4;}
+  .aa-warm .aa-hint{color:#5E4310;margin:4px 0 8px;}
+  .profile-load-status{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 16px;padding:12px 14px;border:1px solid #E4B9A8;border-radius:12px;background:var(--safety-stop-soft);color:#7A3525;font:600 14px/1.45 'Inter',sans-serif;}
+
+  /* Tabs inside a dog */
+  .aa-tabs{display:flex;gap:4px;margin-bottom:16px;border-bottom:1px solid var(--paper-line);overflow-x:auto;}
+  .aa-tabs button{flex:none;height:44px;padding:0 14px;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;background:none;font:500 15px 'Inter',sans-serif;color:var(--ink-soft);cursor:pointer;}
+  .aa-tabs button[aria-selected="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--btn-primary,#2E4034);}
+
+  /* Fitness tiles and health ticks */
+  .aa-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  .aa-tile{padding:14px 16px;border:1.5px solid var(--paper-line);border-radius:12px;background:#fff;text-align:left;cursor:pointer;font-family:'Inter',sans-serif;color:var(--ink);}
+  .aa-tile b{display:block;font:700 16px/1.2 'Inter',sans-serif;}
+  .aa-tile small{display:block;margin-top:4px;font-size:14px;line-height:1.35;color:var(--ink-soft);}
+  .aa-tile.on{border-color:var(--btn-primary,#2E4034);background:#ECEADB;}
+  .aa-checks{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;}
+  .aa-checks label{display:flex;align-items:center;gap:10px;min-height:44px;box-sizing:border-box;padding:0 14px;border:1.5px solid var(--paper-line);border-radius:10px;background:#fff;font:500 15px/1.3 'Inter',sans-serif;color:var(--ink);cursor:pointer;}
+  .aa-checks input{width:18px;height:18px;flex:none;accent-color:#2E4034;}
+  .aa-checks label:has(input:checked){border-color:var(--btn-primary,#2E4034);background:#ECEADB;font-weight:600;}
+
+  /* Photos */
+  .aa-photos{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .dog-photo-thumb{position:relative;width:56px;height:56px;flex:none;}
+  .dog-photo-thumb__select{width:100%;height:100%;padding:0;border:2px solid transparent;border-radius:12px;background:center/cover no-repeat;cursor:pointer;}
+  .dog-photo-thumb.is-primary .dog-photo-thumb__select{border-color:var(--btn-primary,#2E4034);}
+  .dog-photo-thumb__remove{position:absolute;top:-7px;right:-7px;width:24px;height:24px;padding:0;border:2px solid #fff;border-radius:50%;background:var(--safety-stop);color:#fff;display:grid;place-items:center;font:700 14px/1 'Inter',sans-serif;cursor:pointer;}
+  .dog-photo-count{font-size:14px;color:var(--ink-soft);}
+
+  /* Rows: switches, links, list items */
+  .aa-rows{margin:6px 0 0;}
+  .aa-row{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--paper-line);}
+  .aa-row:first-child{border-top:0;padding-top:4px;}
+  .aa-row:last-child{padding-bottom:0;}
+  .aa-row b{display:block;font:600 15px/1.3 'Inter',sans-serif;color:var(--ink);}
+  .aa-row .aa-d{display:block;font-size:14px;line-height:1.45;color:var(--ink-soft);}
+  .aa-row .aa-end{margin-left:auto;display:flex;align-items:center;gap:8px;flex:none;}
+  .aa-row__txt{min-width:0;flex:1;}
+  .aa-switch{position:relative;width:46px;height:28px;padding:0;border:0;border-radius:14px;background:#C9CBBB;cursor:pointer;flex:none;margin-left:auto;}
+  .aa-switch::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:left .12s;}
+  .aa-switch[aria-checked="true"]{background:var(--btn-primary,#2E4034);}
+  .aa-switch[aria-checked="true"]::after{left:21px;}
+  .aa-switch:disabled{opacity:.55;cursor:default;}
+  .aa-check{display:flex;align-items:flex-start;gap:10px;margin:0;cursor:pointer;}
+  .aa-check input{width:18px;height:18px;margin-top:2px;flex:none;accent-color:#2E4034;}
+  .aa-badge{flex:none;height:24px;padding:0 8px;border-radius:6px;background:#ECEADB;color:var(--ink-soft);font:600 12px/24px 'Inter',sans-serif;}
+
+  /* Emergency card */
+  .cardrow{display:flex;gap:12px;padding:3px 0;}
+  .cardrow .k{flex:none;width:96px;font:600 12px/1.6 'Inter',sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);}
+  .cardrow .v{font-size:14px;color:var(--ink);font-weight:600;line-height:1.45;min-width:0;overflow-wrap:anywhere;}
+  .aa-ecard{border:1.5px dashed var(--paper-line);border-radius:12px;padding:14px 16px;background:var(--bg);}
+  .aa-ecard__top{display:flex;align-items:center;gap:12px;margin-bottom:8px;}
+  .aa-ecard__pic{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;background:#F1E3B8 center/cover no-repeat;color:var(--ink);font:700 16px 'Inter',sans-serif;}
+
+  /* Notifications inbox inside the account */
+  .aa-day{margin:0 0 4px;font:600 12px/1 'Inter',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);}
+  .aa-inbox .notification-group{border:0;border-radius:0;margin:0 0 18px;background:none;}
+  .aa-inbox .notification-group:last-of-type{margin-bottom:0;}
+  .aa-inbox .notification-row{padding:14px 12px;border-radius:10px;border-bottom:0;}
+  .aa-inbox .notifications-empty{padding:8px 0;text-align:left;}
+  .aa-inbox .notifications-empty h2{margin:0 0 4px;font:700 17px/1.25 'Bricolage Grotesque',sans-serif;}
+  .aa-inbox .notifications-empty p{margin:0;font-size:14px;color:var(--ink-soft);}
+
+  /* Offline maps list (same cards as Saved, On this phone) */
+  .od-summary{font-size:14px;color:var(--ink-soft);}
+  .od-note{margin:0 0 16px;padding:13px 15px;border:1px solid var(--paper-line);border-radius:12px;background:var(--bg);color:var(--ink-soft);font-size:14px;line-height:1.5;}
+  .od-list{display:grid;gap:14px;}
+  .od-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;padding:20px;background:var(--card);border:1px solid var(--paper-line);border-radius:16px;}
+  .od-card h2{font-size:20px;margin:4px 0 7px;}
+  .od-kicker{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);}
+  .od-meta{display:flex;gap:7px 14px;flex-wrap:wrap;color:var(--ink-soft);font-size:14px;line-height:1.45;}
+  .od-meta span{white-space:nowrap;}
+  .od-route{padding:1px 8px;border-radius:999px;font-weight:700;}
+  .od-route[data-status="source-verified"]{background:#DCEBDD;color:#2C5C34;}
+  .od-route[data-status="not-verified"]{background:#F5E4C6;color:#8A5A16;}
+  .od-owner{margin:10px 0 0;color:var(--ink-soft);font-size:14px;line-height:1.45;}
+  .od-state{display:inline-flex;align-items:center;gap:6px;margin-top:11px;padding:5px 9px;border-radius:8px;background:#DCEBDD;color:#2C5C34;font-size:12px;font-weight:700;}
+  .od-state[data-state="update"],.od-state[data-state="stale"]{background:#F5E4C6;color:#8A5A16;}
+  .od-state[data-state="incomplete"],.od-state[data-state="failed"]{background:#F3D9D2;color:#9C3A25;}
+  .od-actions{display:flex;align-items:flex-start;justify-content:flex-end;gap:8px;flex-wrap:wrap;max-width:300px;}
+  .od-btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--btn-h-sm);box-sizing:border-box;padding:0 14px;border-radius:var(--btn-radius);border:1.5px solid var(--paper-line);background:#fff;color:var(--ink);font:600 14px 'Inter',sans-serif;text-decoration:none;cursor:pointer;}
+  .od-btn:hover{border-color:var(--accent);}
+  .od-btn--primary{border-color:var(--btn-primary);background:var(--btn-primary);color:#fff;}
+  .od-btn--danger{border-color:#E4B9A8;color:#9C3A25;}
+  .od-btn:disabled{opacity:.55;cursor:default;}
+  .od-card-status{grid-column:1/-1;margin:0;padding-top:12px;border-top:1px solid var(--paper-line);color:var(--ink-soft);font-size:14px;line-height:1.5;}
+  .od-card-status[data-state="error"]{color:#9C3A25;}
+  .od-remove-confirm{grid-column:1/-1;display:flex;align-items:center;justify-content:flex-end;gap:9px;flex-wrap:wrap;padding-top:12px;border-top:1px solid var(--paper-line);font-size:14px;color:var(--ink);}
+  .od-loading{padding:22px 24px;border:1px solid var(--paper-line);border-radius:16px;background:var(--card);color:var(--ink-soft);font-size:14px;}
+
+  /* Log out and delete dialogs */
   #cancelOverlay,#logoutOverlay{display:flex;}
   #cancelOverlay[hidden],#logoutOverlay[hidden]{display:none;}
-  .profile-dogbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:20px 0 4px;padding:12px;border:1px solid var(--paper-line);border-radius:14px;background:#FAF8F1;}
-  .profile-doglist{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
-  .profile-dogchoice{display:flex;align-items:center;gap:8px;min-height:42px;padding:7px 12px 7px 8px;border:1.5px solid var(--paper-line);border-radius:999px;background:#fff;color:var(--ink);font:700 13px 'Inter',sans-serif;cursor:pointer;}
-  .profile-dogchoice.on{border-color:var(--accent);background:#EAF3EC;color:#2C5C34;}
-  .profile-dogchoice__avatar{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#DCE8DE;color:#2C5C34;background-position:center;background-size:cover;font-weight:800;}
-  .profile-adddog{white-space:nowrap;}
-  .profile-load-status{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:10px 0 18px;padding:11px 13px;border:1px solid #E4B9A8;border-radius:12px;background:#FFF3EE;color:#7A3525;font:600 12.5px/1.45 'Inter',sans-serif;}
-  .profile-load-status[hidden]{display:none;}
-  .profile-load-status button{flex:none;border:1px solid #C97861;border-radius:999px;background:#fff;color:#7A3525;padding:7px 12px;font:700 12px 'Inter',sans-serif;cursor:pointer;}
-  @media (max-width:820px){
-    .acct-wrap{padding:22px 18px 50px;}
-    .acct-grid{grid-template-columns:1fr;}
-    .acct-rail{position:static !important;display:flex;gap:4px;overflow-x:auto;}
-    .railbtn{width:auto;flex:none;margin-bottom:0;}
-    .acct-2col{grid-template-columns:1fr;}
-    .card-2col{grid-template-columns:1fr !important;}
-    .size-grid{grid-template-columns:1fr 1fr !important;}
-  }
+  .acct-card{background:var(--card);border:1px solid var(--paper-line);border-radius:16px;}
+  .lbl{display:block;font:600 14px/1.3 'Inter',sans-serif;color:var(--ink);margin-bottom:6px;}
+  .fld{width:100%;min-height:44px;border:1.5px solid var(--paper-line);border-radius:10px;padding:0 12px;font:400 16px 'Inter',sans-serif;color:var(--ink);box-sizing:border-box;background:#fff;}
+  .fld:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent);}
+  .hint{font-size:14px;color:var(--ink-soft);margin:6px 0 0;}
+  .btn-p{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;box-sizing:border-box;padding:0 20px;border-radius:var(--btn-radius);border:none;background:var(--btn-primary,#2E4034);color:#fff;font:600 15px 'Inter',sans-serif;cursor:pointer;}
+  .btn-p:hover{background:var(--btn-primary-hover,#24332A);}
+  .btn-g{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:var(--btn-h);box-sizing:border-box;padding:0 20px;border-radius:var(--btn-radius);border:1.5px solid var(--paper-line);background:#fff;color:var(--ink);font:600 15px 'Inter',sans-serif;cursor:pointer;}
+  .btn-g:hover{border-color:var(--accent);}
 
-  /* Phone: app-style edit screen, sticky top bar (back · Edit profile ·
-     Save), segmented tab bar, flat panels on the page background, and a
-     fixed Cancel / Save footer (ORMA Edit Profile mobile design). */
-  .ep-mbar,.ep-mfooter{display:none;}
-  @media (max-width:640px){
-    /* Chrome swaps only once signed in (account.js sets body.ep-app), so a
-       logged-out visitor keeps the site nav to find their way around. */
-    body.ep-app .topnav,body.ep-app .site-footer,body.ep-app #backLink,body.ep-app #accountH1{display:none;}
-    body.ep-app .acct-wrap{padding:0 18px 112px;}
-    .ep-mbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:60;margin:0 -18px;padding:12px 16px;padding-top:calc(12px + env(safe-area-inset-top));background:rgba(247,244,235,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(27,31,25,.08);}
-    .ep-mback{flex:none;width:34px;height:34px;border-radius:10px;border:1.5px solid var(--paper-line);background:#fff;color:var(--ink);font-size:16px;display:grid;place-items:center;text-decoration:none;}
-    .ep-mtitle{flex:1;font-size:16px;font-weight:700;}
-    .ep-msave{background:none;border:none;font-size:14px;font-weight:800;color:var(--accent);cursor:pointer;font-family:'Inter',sans-serif;padding:6px 2px;}
-    .ep-msave:disabled{color:#C6D0CB;cursor:default;}
-    .acct-grid{gap:0;}
-    .acct-rail{position:sticky !important;top:calc(59px + env(safe-area-inset-top)) !important;z-index:55;margin:0 -18px;padding:10px 16px !important;border:none;border-radius:0;border-bottom:1px solid rgba(27,31,25,.08);background:rgba(247,244,235,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow-x:visible;}
-    .railbtn{flex:1;justify-content:center;padding:9px 6px;border-radius:10px;font-size:12.5px;}
-    .railico{display:none;}
-    .acct-grid>.acct-card:not(.acct-rail){border:none;background:transparent;border-radius:0;padding:22px 0 !important;}
-    #tab-dog>div:first-child{flex-direction:column;text-align:center;gap:12px;}
-    #dogPhotoBtn{width:104px !important;height:104px !important;font-size:34px !important;}
-    .dog-photo-gallery{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:-10px 0 24px 122px;}
-    .dog-photo-thumb{position:relative;width:58px;height:58px;flex:none;}
-    .dog-photo-thumb__select{width:100%;height:100%;padding:0;border:2px solid transparent;border-radius:13px;background:center/cover no-repeat;cursor:pointer;}
-    .dog-photo-thumb.is-primary .dog-photo-thumb__select{border-color:var(--accent);box-shadow:0 0 0 2px #fff inset;}
-    .dog-photo-thumb__remove{position:absolute;top:-7px;right:-7px;width:23px;height:23px;padding:0;border:2px solid #fff;border-radius:50%;background:#9C3A25;color:#fff;display:grid;place-items:center;font:800 14px/1 'Inter',sans-serif;cursor:pointer;}
-    .dog-photo-add{height:42px;padding:0 14px;border:1.5px dashed #AEB9AD;border-radius:12px;background:#F7F8F4;color:var(--accent);font:750 12px 'Inter',sans-serif;cursor:pointer;}
-    .dog-photo-count{font:650 11px 'Inter',sans-serif;color:var(--ink-soft);}
-    @media(max-width:640px){.dog-photo-gallery{margin-left:0;}}
-    .panel-save{display:none !important;}
-    .ep-mfooter{display:flex;gap:10px;align-items:center;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:14px 16px calc(14px + env(safe-area-inset-bottom));background:rgba(247,244,235,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid rgba(27,31,25,.08);}
-    #cancelOverlay{align-items:flex-end !important;padding:0 !important;}
-    #cancelOverlay>.acct-card{max-width:none !important;border-radius:22px 22px 0 0;padding:24px 20px calc(24px + env(safe-area-inset-bottom)) !important;}
-    #logoutOverlay{align-items:flex-end !important;padding:0 !important;}
-    #logoutOverlay>.acct-card{max-width:none !important;border-radius:22px 22px 0 0;padding:24px 20px calc(24px + env(safe-area-inset-bottom)) !important;}
+  /* Phones and narrow windows: the menu becomes a row you can swipe. */
+  @media (max-width:900px){
+    .acct-wrap{padding:20px 16px 72px;}
+    .aa-frame{grid-template-columns:minmax(0,1fr);gap:16px;}
+    .aa-side{position:sticky;top:var(--topnav-sticky-offset,64px);z-index:20;display:flex;align-items:center;gap:4px;margin:0 -16px;padding:8px 12px;border-radius:0;border-left:0;border-right:0;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+    .aa-side__hd,.aa-side hr{display:none;}
+    .aa-doglist{display:flex;gap:4px;flex:none;}
+    .aa-item{width:auto;flex:none;white-space:nowrap;}
+    .aa-item small{display:none;}
+    .aa-grid,.aa-checks{grid-template-columns:1fr;}
+    .aa-tiles,.aa-means{grid-template-columns:1fr;}
+    .aa-means>div{border-left:0;border-top:1px solid var(--paper-line);}
+    .aa-means>div:first-child{border-top:0;}
+    .aa-card{padding:18px 16px;}
+    .od-card{grid-template-columns:1fr;padding:17px;}
+    .od-actions{justify-content:flex-start;max-width:none;}
+    #cancelOverlay,#logoutOverlay{align-items:flex-end !important;padding:0 !important;}
+    #cancelOverlay>.acct-card,#logoutOverlay>.acct-card{max-width:none !important;border-radius:16px 16px 0 0;padding:24px 20px calc(24px + env(safe-area-inset-bottom)) !important;}
   }
 </style>
 </head>
@@ -152,8 +218,8 @@
 </div>
 
 <div class="acct-wrap">
-  <a id="backLink" href="/" hidden style="margin-bottom:12px;font-size:14px;font-weight:600;color:var(--accent);text-decoration:none;" data-i18n="account.back">← Back</a>
-  <h1 class="serif" id="accountH1" style="font-size:var(--text-title);line-height:1.12;margin:0 0 22px;" data-i18n="account.settings.account">Account</h1>
+  <a id="backLink" href="/" hidden style="display:inline-block;margin-bottom:8px;font-size:14px;font-weight:600;" data-i18n="account.back">← Back</a>
+  <h1 class="serif" id="accountH1" style="font-size:var(--text-title);line-height:1.12;margin:0 0 20px;" data-i18n="account.settings.account">Account</h1>
 
   <p id="accountSubline" data-auth-loading aria-busy="true" style="font-size:13.5px;color:var(--ink-soft);"><span class="skeleton" style="width:230px;height:13px;display:inline-block;" aria-label="Checking your login status" data-i18n-aria-label="page.account.checkingYourLoginStatus"></span></p>
 
@@ -167,298 +233,280 @@
   </div>
 
   <div id="loggedInState" hidden>
+  <div class="aa-frame">
 
-  <!-- Full dog-profile editor from the design handoff. The legacy account
-       controls remain mounted below so account.js keeps its storage/auth
-       contract; this surface mirrors those fields and drives the same save. -->
-  <section class="profile-design" id="profileDesign">
-    <a class="profile-back" href="/" data-i18n="account.profile.backHome">← Back to Homepage</a>
-    <h1 id="profileTitle" data-i18n="page.account.yourDogsProfile">Your dog's profile</h1>
-    <p class="profile-intro" data-i18n="account.profile.intro">Only the structured fields below are scored. Free-text notes are kept for you and never fed into the calculation.</p>
-    <div class="profile-dogbar">
-      <div id="profileDogList" class="profile-doglist" aria-label="Choose a dog" data-i18n-aria-label="account.profile.chooseDog"></div>
-      <button type="button" class="flow-btn flow-btn--quiet profile-adddog" id="profileAddDog" data-i18n="page.account.addAnotherDog">+ Add another dog</button>
-    </div>
-    <div id="profileLoadStatus" class="profile-load-status" role="alert" hidden>
-      <span data-i18n="page.account.weCouldntLoadTheFull">We couldn't load the full dog profile. Your saved details are safe.</span>
-      <button type="button" id="profileLoadRetry" data-i18n="account.tryAgain">Try again</button>
-    </div>
-    <div class="profile-layout">
-      <div>
-        <section class="profile-card">
-          <h2 data-i18n="account.profile.basics">The basics</h2>
-          <div class="profile-photo-row"><span class="profile-avatar" data-profile-avatar>Y</span><button type="button" class="flow-btn flow-btn--quiet" id="profilePhotoButton" data-i18n="account.photo.upload">Upload a photo</button></div>
-          <label class="flow-field"><span data-i18n="account.profile.name">Name</span><input id="profileName" placeholder="Your dog's name" data-i18n-ph="account.profile.namePlaceholder" autocomplete="off"></label>
-          <label class="flow-field"><span data-i18n="account.profile.breed">Breed</span><span id="profileBreedChips" class="breed-selection"></span><input id="profileBreed" class="profile-select" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="profileBreedList" autocomplete="off" placeholder="Start typing a breed…" data-i18n-ph="account.profile.breedPlaceholder"><span id="profileBreedList" class="breed-suggestions" role="listbox" hidden></span><small class="profile-hint" data-i18n="account.profile.breedHelp">Pick one or more suggestions for a mix, or type any breed. Breed affects the score only through documented physical traits. Never temperament.</small></label>
-          <div class="profile-two">
-            <label class="flow-field"><span data-i18n="account.profile.ageBand">Age band</span><select id="profileAge" class="profile-select"><option value="u1" data-i18n="account.profile.underOne">Under 1</option><option value="1-2">1–2</option><option value="3-4" selected>3–4</option><option value="5-6">5–6</option><option value="7-8">7–8</option><option value="9-10">9–10</option><option value="11-12">11–12</option><option value="13plus">13+</option></select></label>
-            <label class="flow-field"><span data-i18n="account.profile.weightBand">Weight band</span><select id="profileWeight" class="profile-select"><option value="u5" data-i18n="account.profile.under5kg">Under 5 kg</option><option value="5-10">5–10 kg</option><option value="10-15">10–15 kg</option><option value="15-20">15–20 kg</option><option value="20-30" selected>20–30 kg</option><option value="30-40">30–40 kg</option><option value="40-55">40–55 kg</option><option value="55plus">55 kg+</option></select></label>
+    <!-- SIDE MENU: your dogs first, then you -->
+    <nav class="aa-side" id="acctMenu" aria-label="Account sections" data-i18n-aria-label="page.account.accountSections">
+      <p class="aa-side__hd" data-i18n="page.settings.yourDogs">Your dogs</p>
+      <div id="profileDogList" class="aa-doglist" aria-label="Choose a dog" data-i18n-aria-label="account.profile.chooseDog"></div>
+      <button type="button" class="aa-item aa-item--add" id="profileAddDog"><span data-orma-icon="line:add"></span><span id="profileAddDogLabel" data-i18n="acct.addDog">Add a dog</span></button>
+      <p class="aa-side__hd" data-i18n="acct.you">You</p>
+      <button type="button" class="aa-item" data-acct-go="details"><span data-orma-icon="line:account"></span><span data-i18n="acct.details">Your details</span></button>
+      <button type="button" class="aa-item" data-acct-go="public"><span data-orma-icon="line:share"></span><span data-i18n="page.account.publicProfile">Public profile</span></button>
+      <button type="button" class="aa-item" data-acct-go="notifications"><span data-orma-icon="line:bell"></span><span data-i18n="mobile.notifications">Notifications</span><span class="aa-count" id="acctNotifCount" hidden></span></button>
+      <button type="button" class="aa-item" data-acct-go="offline"><span data-orma-icon="line:download"></span><span data-i18n="account.settings.offline">Offline maps</span></button>
+      <button type="button" class="aa-item" data-acct-go="language"><span data-orma-icon="line:settings"></span><span data-i18n="account.settings.language">Language</span></button>
+      <button type="button" class="aa-item" data-acct-go="privacy"><span data-orma-icon="line:layers"></span><span data-i18n="acct.privacy">Privacy and data</span></button>
+      <hr>
+      <button type="button" class="aa-item" id="logOutBtn" data-i18n="account.settings.logout">Log out</button>
+    </nav>
+
+    <div class="aa-main">
+
+      <!-- ============ A DOG ============ -->
+      <section id="profileDesign" data-acct-panel="dog">
+        <div id="profileLoadStatus" class="profile-load-status" role="alert" hidden>
+          <span data-i18n="page.account.weCouldntLoadTheFull">We couldn't load the full dog profile. Your saved details are safe.</span>
+          <button type="button" class="btn btn--secondary btn--sm" id="profileLoadRetry" data-i18n="account.tryAgain">Try again</button>
+        </div>
+
+        <div class="aa-dog">
+          <input type="file" id="dogPhotoInput" accept="image/*" multiple hidden>
+          <button type="button" id="dogPhotoBtn" class="aa-dog__pic" aria-label="Change photo" data-i18n-aria-label="page.account.changePhoto"></button>
+          <div class="aa-dog__txt">
+            <h2><span id="dogDisplayName" data-i18n="account.yourDog">Your dog</span><span class="aa-pill-ok" id="acctScoredPill" hidden></span></h2>
+            <p class="aa-sub" id="acctDogSub"></p>
           </div>
-        </section>
-        <section class="profile-card">
-          <h2 data-i18n="account.profile.fitness">Fitness</h2><p data-i18n="account.profile.fitnessHelp">This sets the distance cap and steepness limit before any health modifiers apply.</p>
-          <div id="profileFitness" class="hazard-options"><button class="hazard-option" data-fitness="low"><b data-i18n="account.fitness.low">Low</b><small data-i18n="account.profile.fitnessLow">Short flat walks, cap 5 km</small></button><button class="hazard-option on" data-fitness="moderate"><b data-i18n="account.fitness.moderate">Moderate</b><small data-i18n="account.profile.fitnessModerate">A couple of hours, some climbing, cap 10 km</small></button><button class="hazard-option" data-fitness="high"><b data-i18n="account.fitness.high">High</b><small data-i18n="account.profile.fitnessHigh">All-day routes, happy on rock, no cap</small></button></div>
-        </section>
-        <section class="profile-card">
-          <h2 data-i18n="account.profile.health">Health conditions</h2><p data-i18n="account.profile.healthHelp">Health conditions always outrank breed assumptions. Tick everything that applies.</p>
-          <div id="profileConditions" class="profile-checks">
-            <label><input type="checkbox" value="Joint or hip issues"><span data-i18n="account.condition.joints">Joint or hip issues</span></label><label><input type="checkbox" value="Back / disc history"><span data-i18n="account.condition.back">Back / disc history</span></label><label><input type="checkbox" value="Heart condition"><span data-i18n="account.condition.heart">Heart condition</span></label><label><input type="checkbox" value="Overweight"><span data-i18n="account.condition.overweight">Overweight</span></label><label><input type="checkbox" value="Recovering from injury"><span data-i18n="account.condition.injury">Recovering from injury</span></label><label><input type="checkbox" value="Impaired vision"><span data-i18n="account.condition.vision">Impaired vision</span></label><label><input type="checkbox" value="Heat sensitivity"><span data-i18n="account.condition.heat">Heat sensitivity</span></label>
-          </div>
-          <label class="flow-field"><span><span data-i18n="account.profile.notes">Notes</span> <small data-i18n="account.optional">Optional</small></span><input id="profileNotes" placeholder="Anything a sitter should know?" data-i18n-ph="account.profile.notesPlaceholder"><small class="profile-hint" data-i18n="account.profile.notesHelp">Kept for you. Never scored.</small></label>
-          <div class="flow-actions"><button type="button" id="profileSave" class="flow-btn" data-i18n="account.profile.save">Save profile</button><a href="/" class="flow-btn flow-btn--quiet" data-i18n="account.cancel">Cancel</a><button type="button" id="profileRemoveDog" class="flow-btn flow-btn--quiet" hidden style="border-color:#E4B9A8;color:#9C3A25;" data-i18n="account.profile.removeDog">Remove dog</button></div>
-          <p id="profileSaveStatus" class="profile-hint" role="status" hidden></p>
-        </section>
-      </div>
-      <aside class="profile-sidebar">
-        <section class="profile-card profile-card--compact"><div class="flow-kicker" data-i18n="account.profile.impactTitle">How this shapes the trails</div><div class="profile-impact"><b><span data-i18n="account.profile.distanceCap">Distance cap</span> <span id="profileDistanceCap" data-i18n="page.account.75Km">7.5 km</span></b><p id="profileDistanceReason"></p></div><div class="profile-impact"><b><span data-i18n="account.profile.terrainTolerance">Steepness limit</span> <span id="profileTerrain"></span></b><p id="profileTerrainReason"></p></div><div class="profile-impact"><b><span data-i18n="account.profile.heatSensitivity">Heat sensitivity</span> <span id="profileHeat"></span></b><p id="profileHeatReason"></p></div></section>
-        <section class="profile-card profile-card--warm" id="profileBreedInsight" hidden><div class="flow-kicker" id="profileBreedInsightTitle" data-i18n="account.profile.breedHeadsUp">Heads-up for this breed</div><p id="profileBreedInsightCopy"></p><a href="guides/breed-group-caveats.html" data-i18n="account.profile.breedCaveatsLink">Breed-group caveats →</a></section>
-      </aside>
-    </div>
-  </section>
-
-  <!-- Phone-only app bar: back · title · save -->
-  <div class="ep-mbar">
-    <a id="mobileBackLink" class="ep-mback" href="/" aria-label="Back" data-i18n-aria-label="page.account.back">←</a>
-    <div class="ep-mtitle serif" data-i18n="account.editProfile">Edit profile</div>
-    <button type="button" class="ep-msave saveBtn" disabled data-i18n="account.save">Save</button>
-  </div>
-
-  <div class="acct-grid">
-
-    <!-- RAIL -->
-    <div class="acct-card acct-rail" role="tablist" aria-label="Account sections" style="padding:10px;position:sticky;top:88px;" data-i18n-aria-label="page.account.accountSections">
-      <button id="accountTabDog" class="railbtn" role="tab" data-tab="dog" aria-selected="true" aria-controls="tab-dog" tabindex="0"><span class="railico" data-orma-icon="print:dog"></span> <span data-i18n="account.tab.dog">Dog</span></button>
-      <button id="accountTabHuman" class="railbtn" role="tab" data-tab="human" aria-selected="false" aria-controls="tab-human" tabindex="-1"><span class="railico" data-orma-icon="line:account"></span> <span data-i18n="account.tab.human">Human</span></button>
-      <button id="accountTabHealth" class="railbtn" role="tab" data-tab="health" aria-selected="false" aria-controls="tab-health" tabindex="-1"><span class="railico" data-orma-icon="print:first-aid"></span> <span data-i18n="account.tab.vet">Vet</span></button>
-      <button id="accountTabPublic" class="railbtn" role="tab" data-tab="public" aria-selected="false" aria-controls="tab-public" tabindex="-1"><span class="railico" data-orma-icon="print:paws"></span> <span data-i18n="page.account.publicProfile">Public profile</span></button>
-      <button id="accountTabAccount" class="railbtn" role="tab" data-tab="account" aria-selected="false" aria-controls="tab-account" tabindex="-1"><span class="railico" data-orma-icon="line:settings"></span> <span data-i18n="account.tab.settings">Settings</span></button>
-      <!-- Settings sub-sections, shown while the Settings tab is active -->
-      <nav id="settingsToc" class="settings-toc" aria-label="Settings sections" hidden data-i18n-aria-label="page.account.settingsSections">
-        <a href="#secDetails" data-sec="secDetails" class="on" data-i18n="account.settings.details">Account details</a>
-        <a href="#passwordSection" data-sec="passwordSection" data-i18n="account.settings.password">Password</a>
-        <a href="#offlineSection" data-sec="offlineSection" data-i18n="account.settings.offline">Offline maps</a>
-        <a href="#notifSection" data-sec="notifSection" data-i18n="account.settings.notifications">Notifications</a>
-        <a href="#cancelSection" data-sec="cancelSection" data-i18n="account.settings.cancelAccount">Delete account</a>
-      </nav>
-    </div>
-
-    <!-- PANEL -->
-    <div class="acct-card" style="padding:28px 30px;">
-
-      <!-- DOG DETAILS -->
-      <section id="tab-dog" role="tabpanel" aria-labelledby="accountTabDog">
-        <div style="display:flex;align-items:center;gap:18px;margin-bottom:26px;">
-          <input type="file" id="dogPhotoInput" accept="image/*" multiple style="display:none;">
-          <div style="position:relative;flex:none;">
-            <button type="button" id="dogPhotoBtn" aria-label="Change photo" style="width:88px;height:88px;border-radius:50%;border:2px dashed #C5C3B4;background-color:#EAF0E6;background-size:cover;background-position:center;overflow:hidden;cursor:pointer;display:grid;place-items:center;color:var(--success);font:800 30px 'Inter',sans-serif;" data-i18n-aria-label="page.account.changePhoto"></button>
-            <span style="position:absolute;bottom:-2px;right:-2px;width:28px;height:28px;border-radius:50%;border:2px solid #fff;background:var(--accent);display:grid;place-items:center;pointer-events:none;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg></span>
-          </div>
-          <div>
-            <div class="serif" id="dogDisplayName" style="font-size:20px;" data-i18n="account.yourDog">Your dog</div>
-            <div class="hint" style="margin-top:2px;" data-i18n="account.photo.updateHint">Update the photo and details below</div>
-            <p id="dogPhotoStatus" class="hint" hidden></p>
-          </div>
+          <button type="button" class="btn btn--secondary btn--sm" id="acctScoreDog" hidden></button>
         </div>
-        <div id="dogPhotoGallery" class="dog-photo-gallery" aria-label="Photos for this dog" data-i18n-aria-label="page.account.photosForThisDog">
-          <button type="button" id="dogPhotoAddBtn" class="dog-photo-add" data-i18n="page.account.addPhotos">＋ Add photos</button>
-          <span id="dogPhotoCount" class="dog-photo-count" data-i18n="page.account.0Of4">0 of 4</span>
+        <p id="acctScoreStatus" class="aa-hint" role="status" aria-live="polite" style="margin:-6px 0 14px;" hidden></p>
+
+        <p class="aa-means__cap" data-i18n="acct.means">What this means on trails</p>
+        <div class="aa-card aa-means">
+          <div><small data-i18n="browse.filters.distance">Distance</small><b id="profileDistanceCap"></b><span id="profileDistanceReason"></span></div>
+          <div><small data-i18n="account.profile.terrainTolerance">Steepness limit</small><b id="profileTerrain"></b><span id="profileTerrainReason"></span></div>
+          <div><small data-i18n="acct.means.heat">Heat</small><b id="profileHeat"></b><span id="profileHeatReason"></span></div>
+        </div>
+        <div class="aa-card aa-warm" id="profileBreedInsight" hidden><h3 id="profileBreedInsightTitle" data-i18n="account.profile.breedHeadsUp">Heads-up for this breed</h3><p class="aa-hint" id="profileBreedInsightCopy"></p><a href="guides/breed-group-caveats.html" data-i18n="account.profile.breedCaveatsLink">Breed-group caveats →</a></div>
+
+        <div class="aa-tabs" role="tablist" aria-label="Dog profile" data-i18n-aria-label="page.account.yourDogsProfile">
+          <button type="button" role="tab" id="dogTabBasics" aria-selected="true" aria-controls="dogPanelBasics" data-dog-tab="basics" data-i18n="acct.tab.basics">Basics</button>
+          <button type="button" role="tab" id="dogTabHealth" aria-selected="false" aria-controls="dogPanelHealth" data-dog-tab="health" tabindex="-1" data-i18n="acct.tab.health">Fitness and health</button>
+          <button type="button" role="tab" id="dogTabVet" aria-selected="false" aria-controls="dogPanelVet" data-dog-tab="vet" tabindex="-1" data-i18n="acct.tab.vet">Vet and emergency</button>
         </div>
 
-        <div class="acct-2col" style="margin-bottom:20px;">
-          <div><label class="lbl" for="dogName" data-i18n="account.profile.name">Name</label><input class="fld" id="dogName" placeholder="e.g. Rufus" autocomplete="off" data-i18n-ph="hp.wizard.namePh"></div>
-          <div style="position:relative;">
-            <label class="lbl" for="dogBreed" data-i18n="account.profile.breed">Breed</label>
-            <input class="fld" id="dogBreed" placeholder="Start typing, e.g. Lab…" data-i18n-ph="account.breedPlaceholder" autocomplete="off" spellcheck="false">
-            <div id="breedList" hidden style="position:absolute;top:calc(100% + 6px);left:0;right:0;z-index:20;background:#fff;border:1px solid var(--paper-line);border-radius:12px;box-shadow:0 14px 34px -12px rgba(23,42,28,.4);padding:5px;max-height:240px;overflow-y:auto;"></div>
-            <div class="hint" id="breedHint" data-i18n="page.account.searchBreeds">Search breeds</div>
-          </div>
-          <div><label class="lbl" for="dogDob" data-i18n="account.birthday">Birthday</label><input class="fld" type="date" id="dogDob"><div class="hint" id="ageHint" data-i18n="account.age.addBirthday">Add a birthday to estimate age</div></div>
-          <div><label class="lbl" for="dogWeight"><span data-i18n="account.weight">Weight</span>, <span style="color:var(--accent);font-weight:800;" id="weightLabel" data-i18n="page.account.20Kg">20 kg</span></label><input type="range" class="wt" id="dogWeight" min="2" max="60" step="1" value="20" style="margin-top:14px;"></div>
-        </div>
-
-        <label class="lbl" data-i18n="account.size">Size</label>
-        <div id="sizeGrid" class="size-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px;"></div>
-
-        <div class="acct-2col" style="gap:24px;margin-bottom:20px;">
-          <div><label class="lbl" data-i18n="account.neuterStatus">Neuter status</label><div id="neuterRow" style="display:flex;gap:8px;"></div></div>
-          <div><label class="lbl" data-i18n="account.coatType">Coat type</label><div id="coatRow" style="display:flex;gap:7px;flex-wrap:wrap;"></div></div>
-        </div>
-
-        <label class="lbl" data-i18n="account.sensitivities">Sensitivities</label>
-        <div id="sensGrid" class="acct-2col" style="gap:10px;margin-bottom:24px;"></div>
-
-        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap;border-top:1px solid #EDE9DD;padding-top:20px;">
-          <div id="removeDogBlock" style="max-width:52%;min-width:220px;">
-            <button type="button" id="removeDogBtn" class="btn-g" style="border-color:#E4B9A8;color:#9C3A25;" data-i18n="page.account.removeThisDog">Remove this dog</button>
-            <p id="removeDogHelp" class="hint" style="margin:8px 2px 0;" data-i18n="page.account.permanentlyDeletesThisDogsProfile">Permanently deletes this dog's profile and all its data, photo, health, vet and emergency details. You can add a dog again later.</p>
-          </div>
-          <div class="panel-save" style="flex:none;">
-            <div style="display:flex;gap:10px;justify-content:flex-end;"><button type="button" class="btn-g cancelBtn" data-i18n="account.cancel">Cancel</button><button type="button" class="btn-p saveBtn" disabled data-i18n="account.saveChanges">Save changes</button></div>
-            <p class="hint saveHint" style="text-align:right;" hidden></p>
-          </div>
-        </div>
-      </section>
-
-      <!-- HUMAN -->
-      <section id="tab-human" role="tabpanel" aria-labelledby="accountTabHuman" hidden>
-        <div style="display:flex;align-items:center;gap:8px;margin-bottom:5px;"><span class="kick" data-i18n="account.human.title">Dog's human</span><span style="font-size:10px;font-weight:700;color:#9C3A25;background:#F3D9D2;border-radius:6px;padding:2px 7px;" data-i18n="account.required">Required</span></div>
-        <p id="humanHelp" class="hint" style="margin:0 0 18px;" data-i18n="page.account.whoToReachIfYour">Who to reach if your dog is found or needs help on the trail.</p>
-        <div class="acct-2col" style="margin-bottom:18px;">
-          <div><label class="lbl" for="ownerName"><span data-i18n="account.human.yourName">Your name</span> <span style="font-weight:600;color:#8A9689;" data-i18n="account.optionalInline">· optional</span></label><input class="fld" id="ownerName" placeholder="Full name" data-i18n-ph="account.fullName" autocomplete="name"></div>
-          <div><label class="lbl" for="ownerEmail"><span data-i18n="account.email">Email</span> <span style="font-weight:600;color:#8A9689;" data-i18n="account.optionalInline">· optional</span></label><input class="fld" type="email" id="ownerEmail" placeholder="you@…" autocomplete="email" data-i18n-ph="page.account.you"></div>
-          <div><label class="lbl" for="ownerPhone" data-i18n="account.phone">Phone</label><input class="fld" type="tel" id="ownerPhone" placeholder="+39 …" autocomplete="tel"></div>
-        </div>
-        <label class="lbl"><span data-i18n="account.human.emergencyContact">Emergency contact</span> <span style="font-weight:600;color:#8A9689;" data-i18n="account.optionalInline">· optional</span></label>
-        <div class="acct-2col" style="margin-bottom:24px;">
-          <input class="fld" id="emName" placeholder="Name" data-i18n-ph="account.profile.name" autocomplete="off">
-          <input class="fld" type="tel" id="emPhone" placeholder="Phone" data-i18n-ph="account.phone" autocomplete="off">
-        </div>
-        <div class="panel-save" style="display:flex;flex-direction:column;align-items:flex-end;border-top:1px solid #EDE9DD;padding-top:20px;">
-          <div style="display:flex;gap:10px;"><button type="button" class="btn-g cancelBtn" data-i18n="account.cancel">Cancel</button><button type="button" class="btn-p saveBtn" disabled data-i18n="account.saveChanges">Save changes</button></div>
-          <p class="hint saveHint" style="text-align:right;" hidden></p>
-        </div>
-      </section>
-
-      <!-- VET -->
-      <section id="tab-health" role="tabpanel" aria-labelledby="accountTabHealth" hidden>
-        <div style="display:flex;align-items:center;gap:8px;margin-bottom:5px;"><span class="kick" data-i18n="account.vet.title">Health &amp; vet</span><span style="font-size:10px;font-weight:700;color:#8A9689;background:#EDEAE0;border-radius:6px;padding:2px 7px;" data-i18n="account.optional">Optional</span></div>
-        <p class="hint" style="margin:0 0 18px;" data-i18n="account.vet.help">Used for the emergency card and safety alerts. Only you can see this.</p>
-        <div class="acct-2col" style="margin-bottom:18px;">
-          <div><label class="lbl" for="vetName" data-i18n="account.vet.practice">Veterinary practice</label><input class="fld" id="vetName" placeholder="e.g. Dolomiti Vet, Cortina" data-i18n-ph="page.account.egDolomitiVetCortina"></div>
-          <div><label class="lbl" for="vetPhone" data-i18n="account.vet.phone">Vet phone</label><input class="fld" type="tel" id="vetPhone" placeholder="+39 …"></div>
-          <div><label class="lbl" for="dogChip" data-i18n="account.vet.microchip">Microchip ID</label><input class="fld" id="dogChip" placeholder="15-digit number" data-i18n-ph="account.vet.microchipPlaceholder"></div>
-          <div style="display:flex;gap:12px;"><div style="flex:1;"><label class="lbl" for="insurer" data-i18n="account.vet.insurer">Insurer</label><input class="fld" id="insurer" placeholder="Provider" data-i18n-ph="account.vet.provider"></div><div style="flex:1;"><label class="lbl" for="policy" data-i18n="account.vet.policy">Policy no.</label><input class="fld" id="policy" placeholder="Policy #" data-i18n-ph="account.vet.policyPlaceholder"></div></div>
-        </div>
-        <label class="lbl" for="medicalNotes" data-i18n="account.vet.medicalNotes">Medical notes</label>
-        <textarea id="medicalNotes" placeholder="Allergies, medication, conditions to flag…" data-i18n-ph="account.vet.medicalPlaceholder" class="fld" style="min-height:76px;resize:vertical;margin-bottom:24px;"></textarea>
-
-        <div class="card-2col" style="display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;border-top:1px solid #EDE9DD;padding-top:22px;">
-          <div style="border-radius:16px;overflow:hidden;border:1px solid var(--paper-line);box-shadow:0 8px 24px -14px rgba(23,42,28,.4);">
-            <div style="background:var(--ink);color:#EAF1E8;padding:13px 16px;display:flex;align-items:center;gap:11px;">
-              <div id="cardPhoto" style="width:42px;height:42px;border-radius:12px;background-color:var(--accent);background-size:cover;background-position:center;display:grid;place-items:center;color:#fff;font:800 17px 'Inter',sans-serif;flex:none;"></div>
-              <div style="flex:1;min-width:0;"><div id="cardName" style="font:700 15px 'Bricolage Grotesque',sans-serif;color:#fff;" data-i18n="account.yourDog">Your dog</div><div style="font-size:11px;color:#9FC7B0;"><span data-i18n="account.card.label">Emergency card</span> · <span id="cardBreed">, </span></div></div>
-              <span style="flex:none;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#9FE1CB;background:rgba(159,225,203,.16);border-radius:6px;padding:4px 8px;">ORMA</span>
+        <div id="dogPanelBasics" role="tabpanel" aria-labelledby="dogTabBasics" data-dog-panel="basics">
+          <div class="aa-card">
+            <div class="aa-grid">
+              <label class="aa-f"><span data-i18n="account.profile.name">Name</span><input id="profileName" placeholder="Your dog's name" data-i18n-ph="account.profile.namePlaceholder" autocomplete="off"></label>
+              <label class="aa-f"><span data-i18n="account.profile.breed">Breed</span><span id="profileBreedChips" class="breed-selection"></span><input id="profileBreed" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="profileBreedList" autocomplete="off" placeholder="Start typing a breed…" data-i18n-ph="account.profile.breedPlaceholder"><span id="profileBreedList" class="breed-suggestions" role="listbox" hidden></span><small class="aa-note" data-i18n="acct.breedHelp">Pick more than one for a mix. Breed changes the score only through build, never temperament.</small></label>
+              <div class="aa-f"><label for="dogDob" data-i18n="account.birthday">Birthday</label><input type="date" id="dogDob"><p class="aa-note" id="ageHint" data-i18n="account.age.addBirthday">Add a birthday to estimate age</p></div>
+              <label class="aa-f" id="acctAgeBandField"><span data-i18n="acct.ageRange">Age range</span><select id="profileAge"><option value="u1" data-i18n="account.profile.underOne">Under 1</option><option value="1-2">1–2</option><option value="3-4" selected>3–4</option><option value="5-6">5–6</option><option value="7-8">7–8</option><option value="9-10">9–10</option><option value="11-12">11–12</option><option value="13plus">13+</option></select><small class="aa-note" data-i18n="acct.ageRangeHint">Used when there is no birthday.</small></label>
+              <label class="aa-f"><span data-i18n="account.weight">Weight</span><select id="profileWeight"><option value="u5" data-i18n="account.profile.under5kg">Under 5 kg</option><option value="5-10">5–10 kg</option><option value="10-15">10–15 kg</option><option value="15-20">15–20 kg</option><option value="20-30" selected>20–30 kg</option><option value="30-40">30–40 kg</option><option value="40-55">40–55 kg</option><option value="55plus">55 kg+</option></select></label>
+              <div class="aa-f aa-wide"><span class="aa-lab" data-i18n="acct.photos">Photos</span>
+                <div id="dogPhotoGallery" class="aa-photos" aria-label="Photos for this dog" data-i18n-aria-label="page.account.photosForThisDog">
+                  <button type="button" id="dogPhotoAddBtn" class="btn btn--secondary btn--sm" data-i18n="page.account.addPhotos">＋ Add photos</button>
+                  <span id="dogPhotoCount" class="dog-photo-count" data-i18n="page.account.0Of4">0 of 4</span>
+                </div>
+                <p id="dogPhotoStatus" class="aa-note" hidden></p>
+              </div>
             </div>
-            <div style="background:#fff;padding:13px 16px;display:flex;flex-direction:column;gap:9px;">
+            <div class="aa-actions">
+              <button type="button" class="btn btn--primary" data-profile-save data-i18n="account.saveChanges">Save changes</button>
+              <span class="aa-status" data-save-status role="status" hidden></span>
+              <span id="removeDogBlock" class="aa-right" hidden><button type="button" id="removeDogBtn" class="btn-link aa-danger-link" data-i18n="page.account.removeThisDog">Remove this dog</button></span>
+            </div>
+          </div>
+        </div>
+
+        <div id="dogPanelHealth" role="tabpanel" aria-labelledby="dogTabHealth" data-dog-panel="health" hidden>
+          <div class="aa-card">
+            <h3 data-i18n="account.profile.fitness">Fitness</h3>
+            <p class="aa-hint" data-i18n="acct.fitnessHelp">Sets how far and how steep a walk can be before the score drops.</p>
+            <div id="profileFitness" class="aa-tiles"><button type="button" class="aa-tile" data-fitness="low"><b data-i18n="account.fitness.low">Low</b><small data-i18n="account.profile.fitnessLow">Short flat walks, cap 5 km</small></button><button type="button" class="aa-tile on" data-fitness="moderate"><b data-i18n="account.fitness.moderate">Moderate</b><small data-i18n="account.profile.fitnessModerate">A couple of hours, some climbing, cap 10 km</small></button><button type="button" class="aa-tile" data-fitness="high"><b data-i18n="account.fitness.high">High</b><small data-i18n="account.profile.fitnessHigh">All-day routes, happy on rock, no cap</small></button></div>
+          </div>
+          <div class="aa-card">
+            <h3 data-i18n="account.profile.health">Health conditions</h3>
+            <p class="aa-hint" data-i18n="account.profile.healthHelp">Health conditions always outrank breed assumptions. Tick everything that applies.</p>
+            <div id="profileConditions" class="aa-checks">
+              <label><input type="checkbox" value="Joint or hip issues"><span data-i18n="account.condition.joints">Joint or hip issues</span></label><label><input type="checkbox" value="Back / disc history"><span data-i18n="account.condition.back">Back / disc history</span></label><label><input type="checkbox" value="Heart condition"><span data-i18n="account.condition.heart">Heart condition</span></label><label><input type="checkbox" value="Overweight"><span data-i18n="account.condition.overweight">Overweight</span></label><label><input type="checkbox" value="Recovering from injury"><span data-i18n="account.condition.injury">Recovering from injury</span></label><label><input type="checkbox" value="Impaired vision"><span data-i18n="account.condition.vision">Impaired vision</span></label><label><input type="checkbox" value="Heat sensitivity"><span data-i18n="account.condition.heat">Heat sensitivity</span></label>
+            </div>
+            <div class="aa-actions">
+              <button type="button" class="btn btn--primary" data-profile-save data-i18n="account.saveChanges">Save changes</button>
+              <span class="aa-status" data-save-status role="status" hidden></span>
+              <a class="aa-right" href="how-scoring-works.html" data-i18n="acct.howScoring">How scoring works →</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="dogPanelVet" role="tabpanel" aria-labelledby="dogTabVet" data-dog-panel="vet" hidden>
+          <div class="aa-card">
+            <h3 data-i18n="acct.vetTitle">Vet and insurance</h3>
+            <p class="aa-hint" data-i18n="acct.vetHelp">Optional. Only you can see this. It fills the emergency card below.</p>
+            <div class="aa-grid">
+              <div class="aa-f"><label for="vetName" data-i18n="account.vet.practice">Veterinary practice</label><input id="vetName" placeholder="e.g. Dolomiti Vet, Cortina" data-i18n-ph="page.account.egDolomitiVetCortina"></div>
+              <div class="aa-f"><label for="vetPhone" data-i18n="account.vet.phone">Vet phone</label><input type="tel" id="vetPhone" placeholder="+39 …"></div>
+              <div class="aa-f"><label for="dogChip" data-i18n="account.vet.microchip">Microchip ID</label><input id="dogChip" placeholder="15-digit number" data-i18n-ph="account.vet.microchipPlaceholder"></div>
+              <div class="aa-f"><label for="insurer" data-i18n="account.vet.insurer">Insurer</label><input id="insurer" placeholder="Provider" data-i18n-ph="account.vet.provider"></div>
+              <div class="aa-f"><label for="policy" data-i18n="account.vet.policy">Policy no.</label><input id="policy" placeholder="Policy #" data-i18n-ph="account.vet.policyPlaceholder"></div>
+              <div class="aa-f aa-wide"><label for="medicalNotes" data-i18n="account.vet.medicalNotes">Medical notes</label><textarea id="medicalNotes" placeholder="Allergies, medication, conditions to flag…" data-i18n-ph="account.vet.medicalPlaceholder"></textarea><p class="aa-note" data-i18n="account.profile.notesHelp">Kept for you. Never scored.</p></div>
+            </div>
+            <div class="aa-actions">
+              <button type="button" class="btn btn--primary" data-profile-save data-i18n="account.saveChanges">Save changes</button>
+              <span class="aa-status" data-save-status role="status" hidden></span>
+            </div>
+          </div>
+          <div class="aa-card">
+            <h3 data-i18n="account.card.label">Emergency card</h3>
+            <p class="aa-hint" data-i18n="acct.cardHelp">One screen to show a vet or a helper on the trail. Your own contact comes from Your details.</p>
+            <div class="aa-ecard">
+              <div class="aa-ecard__top"><div id="cardPhoto" class="aa-ecard__pic"></div><div><b id="cardName" data-i18n="account.yourDog">Your dog</b><div class="aa-hint" id="cardBreed">, </div></div></div>
               <div class="cardrow"><span class="k" data-i18n="account.card.microchipLabel">Microchip</span><span class="v" id="cardChip" data-i18n="account.notRecorded">Not recorded</span></div>
-              <div class="cardrow"><span class="k" data-i18n="account.card.medicalLabel">Medical</span><span class="v" id="cardMedical" style="font-weight:400;" data-i18n="account.noneNoted">None noted</span></div>
-              <div style="height:1px;background:#EDE9DD;"></div>
+              <div class="cardrow"><span class="k" data-i18n="account.card.medicalLabel">Medical</span><span class="v" id="cardMedical" data-i18n="account.noneNoted">None noted</span></div>
               <div class="cardrow"><span class="k" data-i18n="account.card.ownerLabel">Owner</span><span class="v" id="cardOwner">, </span></div>
               <div class="cardrow"><span class="k" data-i18n="account.card.emergencyLabel">Emergency</span><span class="v" id="cardEmergency" data-i18n="account.notSet">Not set</span></div>
               <div class="cardrow"><span class="k" data-i18n="account.card.vetLabel">Vet</span><span class="v" id="cardVet" data-i18n="account.notRecorded">Not recorded</span></div>
             </div>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:10px;align-items:stretch;">
-            <button type="button" id="shareCardBtn" class="btn-p"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"></path></svg> <span data-i18n="account.card.share">Share card</span></button>
-            <button type="button" class="btn-p saveBtn panel-save" disabled data-i18n="account.saveChanges">Save changes</button>
-            <p class="hint saveHint panel-save" hidden></p>
-            <p class="hint" id="shareStatus" hidden></p>
-          </div>
-        </div>
-      </section>
-
-      <!-- OPT-IN PUBLIC IDENTITY. Private contact and health fields never enter this projection. -->
-      <section id="tab-public" role="tabpanel" aria-labelledby="accountTabPublic" hidden>
-        <div class="kick" style="margin-bottom:6px;" data-i18n="page.account.yourPublicTrailIdentity">Your public trail identity</div>
-        <h2 class="serif" style="font-size:27px;margin:0 0 8px;" data-i18n="page.account.letPeopleFollowTheAdventures">Let people follow the adventures, not your private details.</h2>
-        <p class="hint" style="margin:0 0 22px;max-width:680px;" data-i18n="page.account.thisProfileIsSeparateFrom">This profile is separate from your contact, vet and journal information. Only the display name, bio and dog details you choose below can appear publicly.</p>
-        <div class="acct-2col" style="margin-bottom:18px;">
-          <div><label class="lbl" for="publicDisplayName" data-i18n="page.account.publicHumanName">Public human name</label><input class="fld" id="publicDisplayName" maxlength="40" placeholder="e.g. Bea on the trail" data-i18n-ph="page.account.egBeaOnTheTrail"><div class="hint" data-i18n="page.account.itCanBeANickname">It can be a nickname. Your account name stays private.</div></div>
-          <div><label class="lbl" for="publicVisibility" data-i18n="page.account.whoCanFollow">Who can follow</label><select class="fld" id="publicVisibility"><option value="public">Public profile · follow instantly</option><option value="private">Private profile · approve requests</option></select></div>
-        </div>
-        <label class="lbl" for="publicBio" data-i18n="page.account.publicBio">Public bio</label>
-        <textarea class="fld" id="publicBio" maxlength="240" rows="3" data-i18n-ph="a11y.account.publicBioPh" placeholder="The kind of trails you and your dog love…" style="resize:vertical;margin-bottom:18px;"></textarea>
-        <div class="acct-2col" style="margin-bottom:22px;">
-          <div><label class="lbl" for="publicTagPermission" data-i18n="page.account.whoCanTagYou">Who can tag you</label><select class="fld" id="publicTagPermission"><option value="followers">Followers</option><option value="everyone">Everyone</option><option value="none">Nobody</option></select></div>
-          <div style="background:#F4F7F1;border:1px solid #D9E3D6;border-radius:14px;padding:14px 15px;"><label style="display:flex;align-items:flex-start;gap:10px;margin:0;cursor:pointer;"><input type="checkbox" id="publicDogEnabled" style="width:18px;height:18px;flex:none;accent-color:#2E4034;"><span><b id="publicDogLabel" data-i18n="page.account.showMyDog">Show my dog</b><br><small style="color:#6B7A6E;" data-i18n="page.account.useTheActiveDogsName">Use the active dog's name and photo on their public profile and Trail Tale cards.</small></span></label></div>
-        </div>
-        <label class="lbl" for="publicDogBio" data-i18n="page.account.dogsPublicBio">Dog's public bio</label>
-        <textarea class="fld" id="publicDogBio" maxlength="180" rows="2" data-i18n-ph="a11y.account.dogBioPh" placeholder="Chief sniff inspector. Mud enthusiast." style="resize:vertical;margin-bottom:20px;"></textarea>
-        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid #EDE9DD;padding-top:20px;">
-          <button type="button" class="btn-p" id="publicProfileSave" data-i18n="page.account.savePublicProfile">Save public profile</button>
-          <a class="btn-g" id="publicProfileView" href="profile.html" hidden style="text-decoration:none;" data-i18n="page.account.viewProfile">View profile</a>
-          <p id="publicProfileStatus" class="hint" role="status" style="margin:0;"></p>
-        </div>
-        <div id="followRequestsPanel" style="border-top:1px solid #EDE9DD;padding-top:22px;margin-top:24px;" hidden>
-          <div class="kick" style="margin-bottom:10px;" data-i18n="page.account.followRequests">Follow requests</div>
-          <div id="followRequestsList" style="display:grid;gap:10px;"></div>
-        </div>
-      </section>
-
-      <!-- SETTINGS -->
-      <section id="tab-account" role="tabpanel" aria-labelledby="accountTabAccount" hidden>
-        <!-- Phone-width jump control (the desktop TOC lives in the rail) -->
-        <div class="acct-jump" id="acctJump" hidden>
-          <button type="button" id="acctJumpBtn" aria-expanded="false" aria-controls="acctJumpMenu"><span data-i18n="account.settings.jumpTo">Jump to:</span> <span id="acctJumpLabel" data-i18n="account.settings.details">Account details</span> <span aria-hidden="true">▾</span></button>
-          <div class="acct-jump-menu" id="acctJumpMenu" hidden></div>
-        </div>
-        <div class="kick acct-anchor" id="secDetails" style="margin-bottom:14px;" data-i18n="account.settings.account">Account</div>
-        <div style="display:flex;align-items:center;gap:12px;background:#FAF8F1;border:1px solid var(--paper-line);border-radius:14px;padding:14px 15px;margin-bottom:22px;">
-          <span id="acctAvatar" style="flex:none;width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;"></span>
-          <div style="flex:1;min-width:0;"><div style="font-size:13px;font-weight:800;color:var(--ink);" data-i18n="account.settings.signedIn">Signed in</div><div style="font-size:12px;color:#6B7A6E;"><span id="acctEmailLabel"></span> · <span id="acctProvider"></span></div></div>
-        </div>
-
-        <div id="contributionEligibilityBox" style="background:#FAF8F1;border:1px solid var(--paper-line);border-radius:14px;padding:14px 15px;margin-bottom:22px;" aria-live="polite">
-          <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;">
-            <div>
-              <div class="kick" style="margin-bottom:5px;" data-i18n="account.settings.contributions">Community contributions</div>
-              <p id="contributionEligibilityStatus" class="hint" style="margin:0;" data-i18n="account.contribution.checking">Checking whether this account can contribute…</p>
+            <div class="aa-actions">
+              <button type="button" id="shareCardBtn" class="btn btn--secondary"><span data-orma-icon="line:share"></span><span data-i18n="account.card.share">Share card</span></button>
+              <span class="aa-status" id="shareStatus" hidden></span>
             </div>
-            <span id="contributionEligibilityBadge" style="flex:none;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:6px;padding:4px 8px;background:#EDEAE0;color:#6B7A6E;" data-i18n="account.checking">Checking</span>
           </div>
-          <button type="button" id="contributionEligibilityAction" class="btn-g" style="margin-top:12px;" hidden></button>
-        </div>
-
-        <div class="acct-2col" style="gap:24px;margin-bottom:24px;">
-          <div id="emailChangeBox">
-            <label class="lbl" for="acctEmailInput" data-i18n="account.settings.loginEmail">Login email</label>
-            <div style="display:flex;gap:10px;"><input class="fld" type="email" id="acctEmailInput" placeholder="you@…" data-i18n-ph="page.account.you"><button type="button" id="acctEmailBtn" disabled style="flex:none;padding:0 18px;border-radius:12px;border:none;background:#C6D0CB;color:#fff;font-weight:800;font-size:13.5px;cursor:pointer;font-family:'Inter',sans-serif;" data-i18n="account.update">Update</button></div>
-            <p class="hint" id="acctEmailHint" style="margin:8px 0 0;" data-i18n="account.settings.emailHint">We'll email a confirmation link to verify the new address.</p>
-          </div>
-          <div id="googleEmailNote" hidden>
-            <label class="lbl" data-i18n="account.settings.loginEmail">Login email</label>
-            <p class="hint" style="margin:0;" data-i18n="account.settings.googleEmail">You log in with Google, so your login email is managed by your Google account.</p>
-          </div>
-          <div>
-            <label class="lbl" for="langSelect" data-i18n="account.settings.language">Language</label>
-            <div style="position:relative;"><select class="fld" id="langSelect" style="appearance:none;-webkit-appearance:none;padding-right:38px;cursor:pointer;"><option value="en">English</option><option value="it">Italiano</option></select><span style="position:absolute;right:14px;top:50%;transform:translateY(-50%);pointer-events:none;color:#6B7A6E;font-size:12px;">▾</span></div>
-          </div>
-        </div>
-
-        <div id="passwordSection" class="acct-anchor" style="border-top:1px solid #EDE9DD;padding-top:20px;margin-bottom:24px;">
-          <div class="kick" style="margin-bottom:8px;" data-i18n="account.settings.password">Password</div>
-          <p class="hint" style="margin:0 0 12px;" data-i18n="account.settings.passwordHint">Send a password reset link to your email, then click it to set a new password.</p>
-          <button type="button" id="sendResetBtn" class="btn-g" data-i18n="account.password.sendReset">Send password reset link</button>
-          <p id="resetStatus" class="hint" hidden></p>
-        </div>
-
-        <div id="offlineSection" class="acct-anchor" style="border-top:1px solid #EDE9DD;padding-top:20px;margin-bottom:24px;">
-          <div class="kick" style="margin-bottom:8px;" data-i18n="account.settings.offline">Offline maps</div>
-          <p class="hint" style="margin:0 0 12px;" data-i18n="account.settings.offlineHint">View, update, or remove trail packages stored on this device.</p>
-          <a href="downloads.html" class="btn-g" style="text-decoration:none;" data-i18n="account.settings.manageDownloads">Manage downloaded trails</a>
-        </div>
-
-        <div id="notifSection" class="acct-anchor" style="border-top:1px solid #EDE9DD;padding-top:20px;margin-bottom:24px;">
-          <div class="kick" style="margin-bottom:8px;" data-i18n="account.settings.notifications">Notifications</div>
-          <div id="notifList"></div>
-        </div>
-
-        <div id="cancelSection" class="acct-anchor" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid #EDE9DD;padding-top:20px;">
-          <div style="max-width:60%;min-width:220px;"><div style="font-size:13px;font-weight:800;color:#9C3A25;margin-bottom:3px;" data-i18n="account.settings.cancelAccount">Delete account</div><p class="hint" style="margin:0;" data-i18n="account.settings.cancelHint">Permanently deletes your login and main ORMA profile. Downloaded public maps are handled separately.</p></div>
-          <div style="display:flex;gap:10px;"><button type="button" id="logOutBtn" class="btn-g" data-i18n="account.settings.logout">Log out</button><button type="button" id="openCancelBtn" style="padding:12px 20px;border-radius:12px;border:none;background:#9C3A25;color:#fff;font-weight:800;font-size:14px;cursor:pointer;font-family:'Inter',sans-serif;" data-i18n="account.settings.cancelAccount">Delete account</button></div>
         </div>
       </section>
 
-      <p id="saveStatus" class="hint" style="font-size:13px;margin:14px 0 0;text-align:right;" hidden></p>
+      <!-- ============ YOUR DETAILS ============ -->
+      <section data-acct-panel="details" hidden>
+        <div class="aa-top"><h2 data-i18n="acct.details">Your details</h2></div>
+        <div class="aa-card">
+          <h3 data-i18n="acct.you">You</h3>
+          <p class="aa-hint" id="humanHelp" data-i18n="page.account.whoToReachIfYour">Who to reach if your dog is found or needs help on the trail.</p>
+          <div class="aa-grid">
+            <div class="aa-f"><label for="ownerName" data-i18n="account.human.yourName">Your name</label><input id="ownerName" placeholder="Full name" data-i18n-ph="account.fullName" autocomplete="name"></div>
+            <div class="aa-f"><label for="ownerPhone"><span data-i18n="account.phone">Phone</span> <small data-i18n="account.optionalInline">· optional</small></label><input type="tel" id="ownerPhone" placeholder="+39 …" autocomplete="tel"></div>
+            <div class="aa-f"><label for="emName"><span data-i18n="account.human.emergencyContact">Emergency contact</span> <small data-i18n="account.optionalInline">· optional</small></label><input id="emName" placeholder="Name" data-i18n-ph="account.profile.name" autocomplete="off"></div>
+            <div class="aa-f"><label for="emPhone" data-i18n="acct.theirPhone">Their phone</label><input type="tel" id="emPhone" placeholder="Phone" data-i18n-ph="account.phone" autocomplete="off"></div>
+          </div>
+          <div class="aa-actions">
+            <button type="button" class="btn btn--primary" data-profile-save data-i18n="account.saveChanges">Save changes</button>
+            <span class="aa-status" data-save-status role="status" hidden></span>
+          </div>
+        </div>
+        <div class="aa-card">
+          <h3 data-i18n="acct.loggingIn">Logging in</h3>
+          <div class="aa-rows">
+            <div class="aa-row"><span id="acctAvatar" class="aa-avatar" style="width:36px;height:36px;margin:0;font-size:14px;"></span><div class="aa-row__txt"><b data-i18n="account.settings.signedIn">Signed in</b><span class="aa-d"><span id="acctEmailLabel"></span> · <span id="acctProvider"></span></span></div></div>
+            <div class="aa-row" id="emailChangeBox"><div class="aa-f aa-row__txt"><label for="acctEmailInput" data-i18n="account.settings.loginEmail">Login email</label><div class="aa-inline"><input type="email" id="acctEmailInput" placeholder="you@…" data-i18n-ph="page.account.you"><button type="button" id="acctEmailBtn" class="btn btn--secondary" disabled data-i18n="account.update">Update</button></div><p class="aa-note" id="acctEmailHint" data-i18n="account.settings.emailHint">We'll email a confirmation link to verify the new address.</p></div></div>
+            <div class="aa-row" id="googleEmailNote" hidden><div class="aa-row__txt"><b data-i18n="account.settings.loginEmail">Login email</b><span class="aa-d" data-i18n="account.settings.googleEmail">You log in with Google, so your login email is managed by your Google account.</span></div></div>
+            <div class="aa-row" id="passwordSection"><div class="aa-row__txt"><b data-i18n="account.settings.password">Password</b><span class="aa-d" data-i18n="account.settings.passwordHint">Send a password reset link to your email, then click it to set a new password.</span><span class="aa-d" id="resetStatus" hidden></span></div><div class="aa-end"><button type="button" id="sendResetBtn" class="btn btn--secondary btn--sm" data-i18n="account.password.sendReset">Send password reset link</button></div></div>
+          </div>
+        </div>
+        <div class="aa-card" id="contributionEligibilityBox" aria-live="polite">
+          <div class="aa-row" style="padding:0;align-items:flex-start;">
+            <div class="aa-row__txt"><h3 data-i18n="account.settings.contributions">Community contributions</h3><p id="contributionEligibilityStatus" class="aa-hint" data-i18n="account.contribution.checking">Checking whether this account can contribute…</p></div>
+            <span id="contributionEligibilityBadge" class="aa-badge" data-i18n="account.checking">Checking</span>
+          </div>
+          <button type="button" id="contributionEligibilityAction" class="btn btn--secondary btn--sm" style="margin-top:12px;" hidden></button>
+        </div>
+        <div class="aa-card">
+          <div class="aa-row" style="padding:0;"><div class="aa-row__txt"><b data-i18n="account.settings.logout">Log out</b><span class="aa-d" data-i18n="acct.logoutHint">You choose whether offline maps stay on this device.</span></div><div class="aa-end"><button type="button" class="btn btn--secondary btn--sm" data-acct-logout data-i18n="account.settings.logout">Log out</button></div></div>
+        </div>
+      </section>
+
+      <!-- ============ PUBLIC PROFILE. Private contact and health fields never enter this projection. ============ -->
+      <section data-acct-panel="public" hidden>
+        <div class="aa-top"><h2 data-i18n="page.account.publicProfile">Public profile</h2><a class="btn btn--secondary btn--sm aa-end" id="publicProfileView" href="profile.html" hidden data-i18n="page.account.viewProfile">View profile</a></div>
+        <div class="aa-card">
+          <p class="aa-hint" data-i18n="page.account.thisProfileIsSeparateFrom">This profile is separate from your contact, vet and journal information. Only the display name, bio and dog details you choose below can appear publicly.</p>
+          <div class="aa-grid">
+            <div class="aa-f"><label for="publicDisplayName" data-i18n="page.account.publicHumanName">Public human name</label><input id="publicDisplayName" maxlength="40" placeholder="e.g. Bea on the trail" data-i18n-ph="page.account.egBeaOnTheTrail"><p class="aa-note" data-i18n="page.account.itCanBeANickname">It can be a nickname. Your account name stays private.</p></div>
+            <div class="aa-f"><label for="publicVisibility" data-i18n="page.account.whoCanFollow">Who can follow</label><select id="publicVisibility"><option value="public">Public profile · follow instantly</option><option value="private">Private profile · approve requests</option></select></div>
+            <div class="aa-f aa-wide"><label for="publicBio" data-i18n="page.account.publicBio">Public bio</label><textarea id="publicBio" maxlength="240" rows="3" data-i18n-ph="a11y.account.publicBioPh" placeholder="The kind of trails you and your dog love…"></textarea></div>
+            <div class="aa-f"><label for="publicTagPermission" data-i18n="page.account.whoCanTagYou">Who can tag you</label><select id="publicTagPermission"><option value="followers">Followers</option><option value="everyone">Everyone</option><option value="none">Nobody</option></select></div>
+            <div class="aa-f"><span class="aa-lab">&nbsp;</span><label class="aa-check"><input type="checkbox" id="publicDogEnabled"><span><b id="publicDogLabel" data-i18n="page.account.showMyDog">Show my dog</b><br><small data-i18n="page.account.useTheActiveDogsName">Use the active dog's name and photo on their public profile and Trail Tale cards.</small></span></label></div>
+            <div class="aa-f aa-wide"><label for="publicDogBio" data-i18n="page.account.dogsPublicBio">Dog's public bio</label><textarea id="publicDogBio" maxlength="180" rows="2" data-i18n-ph="a11y.account.dogBioPh" placeholder="Chief sniff inspector. Mud enthusiast."></textarea></div>
+          </div>
+          <div class="aa-actions">
+            <button type="button" class="btn btn--primary" id="publicProfileSave" data-i18n="page.account.savePublicProfile">Save public profile</button>
+            <p id="publicProfileStatus" class="aa-status" role="status" style="margin:0;"></p>
+          </div>
+        </div>
+        <div class="aa-card" id="followRequestsPanel" hidden>
+          <h3 data-i18n="page.account.followRequests">Follow requests</h3>
+          <div id="followRequestsList" style="display:grid;gap:10px;margin-top:10px;"></div>
+        </div>
+      </section>
+
+      <!-- ============ NOTIFICATIONS ============ -->
+      <section data-acct-panel="notifications" hidden>
+        <div class="aa-top"><h2 data-i18n="mobile.notifications">Notifications</h2><button type="button" id="markRead" class="btn-link aa-end" data-i18n="page.notifications.markAllAsRead">Mark all as read</button></div>
+        <div class="aa-card aa-inbox" id="notifInbox">
+          <p class="aa-day" id="notifTodayKicker" hidden data-i18n="page.index.today">Today</p>
+          <div class="notification-group" id="notifToday" hidden></div>
+          <p class="aa-day" id="notifEarlierKicker" hidden data-i18n="page.notifications.earlier">Earlier</p>
+          <div class="notification-group" id="notifEarlier" hidden></div>
+          <div class="notifications-empty" id="notifEmpty" hidden>
+            <h2 data-i18n="page.notifications.youreAllCaughtUp">You’re all caught up</h2>
+            <p data-i18n="page.notifications.activeCommunityHazardsForSaved">Active community hazards for saved trails, ORMA announcements and newly dated route audits land here.</p>
+          </div>
+        </div>
+        <div class="aa-card">
+          <h3 data-i18n="acct.notifShow">What shows up here</h3>
+          <p class="aa-hint" data-i18n="page.settings.safetyAlertsForTrailsYou">Safety alerts for trails you have saved cannot be switched off.</p>
+          <div id="notifList" class="aa-rows"></div>
+        </div>
+      </section>
+
+      <!-- ============ OFFLINE MAPS ============ -->
+      <section data-acct-panel="offline" hidden>
+        <div class="aa-top"><h2 data-i18n="account.settings.offline">Offline maps</h2><span id="downloadsSummary" class="od-summary aa-end" hidden></span></div>
+        <p class="aa-hint" style="margin:-6px 0 16px;" data-i18n="downloads.subtitle">Open, update, or remove offline trail maps stored in this browser.</p>
+        <div id="downloadsSignedOut" class="od-note" hidden>
+          <span data-i18n="downloads.signedOut.before">Maps save to this phone without an account.</span>
+          <button id="downloadsLoginBtn" type="button" class="btn-link" style="min-height:0;padding:0;" data-i18n="downloads.signedOut.login">Log in</button>
+          <span data-i18n="downloads.signedOut.after">to keep your walks in a journal too.</span>
+        </div>
+        <div id="downloadsLoading" class="od-loading" role="status" data-i18n="downloads.loading">Checking this device for downloaded trails…</div>
+        <div id="downloadsList" class="od-list" aria-live="polite"></div>
+        <div id="downloadsEmpty" class="empty-state" hidden>
+          <p class="empty-state__title" data-i18n="downloads.empty.title">No downloaded trails on this device</p>
+          <p class="empty-state__copy" data-i18n="downloads.empty.copy">Open a supported trail while online and choose its offline download option.</p>
+          <div class="empty-state__actions"><a href="browse-trails.html" class="btn btn--primary" data-i18n="downloads.empty.action">Browse all trails</a></div>
+        </div>
+        <div id="downloadsError" class="empty-state" hidden>
+          <p class="empty-state__title" data-i18n="downloads.error.title">Downloaded trails could not be checked</p>
+          <p class="empty-state__copy" data-i18n="downloads.error.copy">Nothing has been removed. Try checking this device again.</p>
+          <div class="empty-state__actions"><button id="downloadsRetryBtn" type="button" class="btn btn--primary" data-i18n="downloads.error.action">Try again</button></div>
+        </div>
+      </section>
+
+      <!-- ============ LANGUAGE ============ -->
+      <section data-acct-panel="language" hidden>
+        <div class="aa-top"><h2 data-i18n="account.settings.language">Language</h2></div>
+        <div class="aa-card">
+          <div class="aa-grid">
+            <div class="aa-f"><label for="langSelect" data-i18n="account.settings.language">Language</label><select id="langSelect"><option value="en">English</option><option value="it">Italiano</option></select><p class="aa-note" data-i18n="acct.languageHint">The page reloads in the language you pick.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PRIVACY AND DATA ============ -->
+      <section data-acct-panel="privacy" hidden>
+        <div class="aa-top"><h2 data-i18n="acct.privacy">Privacy and data</h2></div>
+        <div class="aa-card">
+          <h3 data-i18n="acct.yourData">Your data</h3>
+          <p class="aa-hint" data-i18n="page.settings.weNeverSellWalkingData">We never sell walking data and never show another owner where you walked.</p>
+          <div class="aa-rows">
+            <div class="aa-row"><div class="aa-row__txt"><b data-i18n="page.settings.downloadMyData">Download my data</b><span class="aa-d" data-i18n="acct.downloadHint">Your dog profile and what this device holds for your account, in one file.</span><span class="aa-d" id="acctDataStatus" role="status" hidden></span></div><div class="aa-end"><button type="button" id="acctDownloadBtn" class="btn btn--secondary btn--sm"><span data-orma-icon="line:download"></span><span data-i18n="acct.download">Download</span></button></div></div>
+            <div class="aa-row"><div class="aa-row__txt"><b data-i18n="acct.privacyPolicy">Privacy policy</b><span class="aa-d" data-i18n="acct.privacyPolicyHint">What we keep and for how long.</span></div><div class="aa-end"><a href="privacy.html" data-i18n="acct.readIt">Read it →</a></div></div>
+          </div>
+        </div>
+        <div class="aa-card aa-card--danger" id="cancelSection">
+          <h3 data-i18n="page.settings.deleteYourAccount">Delete your account</h3>
+          <p class="aa-hint" data-i18n="page.settings.thisRemovesYourDogsSaved">This removes your dogs, saved trails and walk journal for good. Hazard reports you have filed stay up, without your name, because other owners rely on them.</p>
+          <button type="button" id="openCancelBtn" class="btn btn--danger" data-i18n="account.settings.cancelAccount">Delete account</button>
+        </div>
+      </section>
+
+      <!-- Fields account.js keeps in step with the form above; never shown. -->
+      <div hidden>
+        <input id="dogName" autocomplete="off"><input id="dogBreed" autocomplete="off"><div id="breedList" hidden></div><div id="breedHint"></div>
+        <input type="email" id="ownerEmail" autocomplete="off">
+        <button type="button" class="saveBtn" id="accountSaveProxy" disabled></button>
+        <p id="saveStatus" hidden></p>
+      </div>
     </div>
   </div>
-
-  <!-- Phone-only sticky footer: cancel · save -->
-  <div class="ep-mfooter">
-    <button type="button" class="btn-g cancelBtn" data-i18n="account.cancel">Cancel</button>
-    <button type="button" class="btn-p saveBtn" style="flex:1;" disabled data-i18n="account.saveChanges">Save changes</button>
-  </div>
-
   </div>
 </div>
 
@@ -566,18 +614,25 @@
   </div>
 </footer>
 
-<script src="orma-icons.js?v=20261203-1"></script>
-<script src="mobile-nav.js?v=20261202-70"></script>
-<script src="i18n.js?v=20261202-100"></script>
+<script src="orma-icons.js?v=20261204-1"></script>
+<script src="i18n.js?v=20261203-4"></script>
 <script src="auth-watchdog.js?v=20261119-1"></script>
 <script src="offline-packages.js"></script>
 <script src="local-data.js?v=20260815-4"></script>
 <script type="module" src="firebase-init.js?v=20261107-1"></script>
+<script src="regions-runtime-manifest.js?v=20261121-7"></script>
+<script src="regional-trails-loader.js?v=20261104-1"></script>
+<script src="mobile-nav.js?v=20261204-1"></script>
+<script src="icon-system.js?v=20260815-4"></script>
 <script src="breeds-data.js?v=20261126-3" defer></script>
 <script src="accessibility-runtime.js?v=20260815-4" defer></script>
-<script src="account.js?v=20261201-11" defer></script>
+<script src="account-area.js?v=20261203-1" defer></script>
+<script src="account.js?v=20261203-32" defer></script>
 <script src="social-profile-settings.js?v=20260825-1" defer></script>
 <script src="scoring/recommendation-v1.js" defer></script>
-<script src="profile-design.js?v=20260901-3" defer></script>
+<script src="profile-design.js?v=20261203-1" defer></script>
+<script src="notifications-feed.js?v=20261203-1" defer></script>
+<script src="notifications.js?v=20261203-1" defer></script>
+<script src="offline-downloads.js?v=20261201-53" defer></script>
 </body>
 </html>

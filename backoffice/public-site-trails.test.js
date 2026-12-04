@@ -526,10 +526,43 @@ describe('the existing-site verification boundary',()=>{
     // multisensory path.
     // Then 776 and 774 with Bruneck batch 2 (Tourismusverein Kiens and San
     // Vigilio Dolomites).
-    // Then 777 and 775 with one APT Val di Non walk: the castle road from
+    // Then 768 and 766 after the owner removed eight walks on 3 December
+    // 2026 (data/removed-trails.json): four short South Tyrol village loops
+    // (Ölberg, Kofelrunde, Schmieden, Timpfler), the Graniteurs, the Sentier
+    // du Four and the Pognana Lario sculpture walk, and the curated Geotrail
+    // Bulla, retired as a duplicate of osm-11814834.
+    // Then 771 and 769 with two South Tyrol walks from the Antholzertal
+    // tourism association: the Mittertaler Höhenweg loop above Anterselva
+    // di Mezzo, and the Vogelgrand from Passo Stalle; and one Trentino walk
+    // from APT Fiemme Cembra, the forest road to Malga Fraul and the
+    // viewpoint over Anterivo.
+    // Then 772 and 770 with one more winter walk a board keeps prepared:
+    // the Lago di Carezza to the Häusler Sam hut (Eggental – Val d’Ega).
+    // Then 776 and 774 with four South Tyrol walks from Eggental – Val
+    // d’Ega: the forest road from the Lago di Carezza to the Häusler Sam
+    // hut, the long loop at the Lago di Carezza, the Jocher farm loop above
+    // Nova Levante, and the climb from the Frommer Alm to the Piazza
+    // Walther mountain cinema.
+    // Then 779 and 777 with two walks in the Alpbachtal (the Heimatweg
+    // round Alpbach, the KulTour castles loop from Rattenberg) and one in
+    // the Gailtal (up to the Khünburg ruins).
+    // Then 780 and 778 with one APT Valli di Sole, Peio e Rabbi walk: Malga
+    // Palù from the Fontanino.
+    // Then 782 and 780 with two Trentino walks from Visit Paganella: the
+    // circuit of the Lago di Andalo and the Sentiero Ardito Alberto at Fai
+    // della Paganella.
+    // Then 785 and 783 with three Primiero walks from APT San Martino di
+    // Castrozza: the Rifugio Treviso loop in Val Canali, Rifugio Boz from
+    // Rifugio Fonteghi and the Colbricon lakes from Malga Ces.
+    // Then 786 and 784 with one Valle Isarco walk: the nature trail from
+    // Raas around the Raiermoos biotope.
+    // Then 787 and 785 with the first Gemona walk: the plain of Gemona from
+    // the Silans spring to the Sclusés basin, a flat winter walk mostly on
+    // quiet lanes.
+    // Then 788 and 786 with one APT Val di Non walk: the castle road from
     // Dercolo to Castel Belasi.
-    expect(catalogue).toHaveLength(777);
-    expect(currentSiteTrails(catalogue)).toHaveLength(775);
+    expect(catalogue).toHaveLength(788);
+    expect(currentSiteTrails(catalogue)).toHaveLength(786);
   });
 
   test('requires the artwork the public trail page needs',()=>{

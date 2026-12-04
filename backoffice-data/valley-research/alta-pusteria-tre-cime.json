@@ -289,18 +289,6 @@
       ]
     },
     {
-      "id": "osm-12044077",
-      "name": "Rundweg Schmieden",
-      "needs": [
-        "water",
-        "heat",
-        "exposure",
-        "livestock",
-        "surfaceHazards",
-        "access"
-      ]
-    },
-    {
       "id": "osm-12047303",
       "name": "Lang-Erl-Weg",
       "needs": [

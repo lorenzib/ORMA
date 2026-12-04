@@ -93,7 +93,7 @@ describe('a named trail survives every hop from the workflow input',()=>{
 
   function catalogue(){
     const src=fs.readFileSync(path.join(__dirname,'../data/regions/dolomites-trails.js'),'utf8');
-    return JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);/)[1]);
+    return JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);var current=/)[1]);
   }
 
   test('the id named in the workflow reaches the jobs the campaign creates',async()=>{

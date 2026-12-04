@@ -63,11 +63,13 @@ describe('guest homepage editorial structure', () => {
     expect(controller).toContain('var month = now.getMonth() + 1;');
   });
 
-  test('uses the compact guest notice only on the ranking catalogue', () => {
+  test('the ranking catalogue says whose dog the scores are for, on the title row', () => {
     const browse = read('browse-trails.html');
 
-    expect(browse).toContain('hp-guestbar--compact');
-    expect(browse).toContain('<b data-i18n="browse.guest.title">Guest mode</b> · <span data-i18n="browse.guest.sub">Scores use a medium dog until you add yours.</span>');
+    // 3 Dec redesign: the wide guest band became one line beside the title.
+    expect(browse).not.toContain('hp-guestbar--compact');
+    expect(browse).toContain('<p class="browse-dogline section-page-subtitle" id="browseDogLine" data-inline-dog-profile>');
+    expect(browse).toContain("bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() })");
     expect(browse).toContain('href="/?wizard=1" data-i18n="hp.guest.addDog">Add your dog</a>');
     expect(browse).not.toContain('hp-guestbar--homepage');
   });

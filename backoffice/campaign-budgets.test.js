@@ -34,7 +34,7 @@ function storeWith(trails){
 // Candidates the planner will accept: unverified, with an OSM relation to audit.
 function candidates(count){
   const src=fs.readFileSync('data/regions/dolomites-trails.js','utf8');
-  const all=JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);/)[1]);
+  const all=JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);var current=/)[1]);
   return all.filter(trail=>trail.osmRelation).slice(0,count);
 }
 
@@ -90,7 +90,7 @@ describe('intake against the real stalled pipeline', () => {
 
   test('blocked trails free their place, which is what lets work move on', async () => {
     const store=storeWith(Array(15).fill('blocked').map((state,index)=>trail(`t${index}`,state)));
-    await startLiveTrailCampaign(store,candidates(30),
+    await startLiveTrailCampaign(store,candidates(60),
       {at:'2026-09-08T18:00:00.000Z',limit:10,capacity:15,queueCapacity:40});
     expect(store.jobs.length).toBe(10);
   });

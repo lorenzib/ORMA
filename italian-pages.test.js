@@ -9,9 +9,11 @@ const parity = require('./scripts/check-i18n-parity.js');
 const PUBLIC_PAGES = [
   '404', 'about', 'account', 'browse-trails', 'collections', 'compare',
   'contact', 'downloads', 'how-scoring-works', 'index', 'journal', 'my-trails',
-  'notifications', 'onboarding', 'photo-upload', 'profile', 'reviews',
-  'route-planner', 'saved', 'settings', 'trail-report', 'trail', 'walk',
+  'onboarding', 'profile',
+  'route-planner', 'saved', 'trail', 'walk',
 ];
+// notifications.html and settings.html only forward to account.html now;
+// photo-upload, reviews and trail-report forward to the trail page's pop-ups.
 
 const read = name => fs.readFileSync(path.join(__dirname, name), 'utf8');
 const plain = html => html.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&')

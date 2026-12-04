@@ -775,6 +775,7 @@ function nearbyWalkMatch(trail){
       approx: trail.curated === false,
       colour: detailRouteColorForScore(rec.score),
       label: verdict.label || '',
+      tone: verdict.tone || '',
     };
   }catch(error){ return null; }
 }
@@ -828,12 +829,22 @@ function renderNearbyWalkList(currentTrail){
     const facts = away < 0.1
       ? tx('{km} km · starts close by', { km: num(trail.distance) })
       : tx('{km} km · {away} km away', { km: num(trail.distance), away: num(away) });
+    // Wide screens show each neighbour as a card: its photo and the verdict
+    // chip first, as on the Trails page. Phones keep the one-line list, so
+    // the photo and chip are in the markup for both and styled per width.
+    const photo = window.DoloPawsTrailVisual
+      ? window.DoloPawsTrailVisual.render(trail, { className:'photo' }) : '';
+    const chip = match && match.tone
+      ? `<span class="td2-nearby-walk-chip tp-verdict tp-verdict--${escapeNearbyHtml(match.tone)}">${escapeNearbyHtml(match.label)} · ${escapeNearbyHtml(`${match.approx ? '≈' : ''}${match.score}%`)}</span>`
+      : '';
     return `<li class="td2-nearby-walk">
       <a class="td2-nearby-walk-link" href="${nearbyWalkHref(trail.id)}">
+        <span class="td2-nearby-walk-photo" aria-hidden="true">${photo}</span>
         <span class="td2-nearby-walk-dot" style="background:${match ? match.colour : '#8A938D'}" aria-hidden="true"></span>
         <span class="td2-nearby-walk-text">
+          ${chip}
           <span class="td2-nearby-walk-name">${escapeNearbyHtml(trailDisplayName(trail))}</span>
-          <span class="td2-nearby-walk-meta">${escapeNearbyHtml(facts)}${match ? ` · <strong style="color:${match.colour}">${escapeNearbyHtml(nearbyMatchText(match))}</strong>` : ''}</span>
+          <span class="td2-nearby-walk-meta">${escapeNearbyHtml(facts)}${match ? `<span class="td2-nearby-walk-match"> · <strong style="color:${match.colour}">${escapeNearbyHtml(nearbyMatchText(match))}</strong></span>` : ''}</span>
         </span>
       </a>
       <button type="button" class="td2-nearby-walk-show" data-nearby-show="${escapeNearbyHtml(trail.id)}">${escapeNearbyHtml(tx('Show on map'))}</button>
@@ -2982,6 +2993,13 @@ function renderTrail(t){
     // Let the map prepare in the background for hike guidance, but do not
     // block the readiness sheet or GPS recording on that network work.
     if(hikeDeepLinkRequested && detailMapSchedule && detailMapSchedule.start){
+      detailMapSchedule.start();
+    }
+    // A pop-up asked for in the address (an old form link, or the way back
+    // from logging in) is opened by the community script, which starts with
+    // the map: do not make the reader scroll to the map first.
+    const addressAsks = new URLSearchParams(window.location.search);
+    if((addressAsks.has('open') || addressAsks.has('action')) && detailMapSchedule && detailMapSchedule.start){
       detailMapSchedule.start();
     }
   } else {

@@ -30,7 +30,7 @@
     locationScript.src=beside('hazard-location.js?v=20260908-1');
     locationScript.defer=true;document.head.appendChild(locationScript);
     const hazardScript=document.createElement('script');
-    hazardScript.src=beside('trail-hazards.js?v=20261109-2');
+    hazardScript.src=beside('trail-hazards.js?v=20261204-1');
     hazardScript.defer=true;document.head.appendChild(hazardScript);
   }
   function installSkipLink(){
@@ -486,7 +486,7 @@
         renderBadge(Number(event.detail && event.detail.unread) || 0);
       });
       wrap.appendChild(btn);
-      btn.addEventListener('click', () => { window.location.href = prefix + 'notifications.html'; });
+      btn.addEventListener('click', () => { window.location.href = prefix + 'account.html#notifications'; });
       return wrap;
     }
 
@@ -663,7 +663,7 @@
           menu.appendChild(a);
         });
       }
-      menu.appendChild(menuItem(copy('mobile.settings', 'Account settings'), 'settings.html', 'mobile.settings'));
+      menu.appendChild(menuItem(copy('mobile.settings', 'Account settings'), 'account.html#details', 'mobile.settings'));
       menu.appendChild(menuDiv());
       const logout = document.createElement('button');
       logout.type = 'button';
@@ -791,7 +791,7 @@
           }
           // i18n first, auth-ui's modal copy calls window.t().
           const script = loadScript('i18n.js?v=20261202-95')
-            .then(() => loadScript('auth-ui.js?v=20261201-53'));
+            .then(() => loadScript('auth-ui.js?v=20261203-31'));
           // import() inside a classic script resolves against THIS script's
           // URL (the site root), not the page, resolve explicitly against
           // the document so ../ prefixes on trail pages work.
