@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "campodenno-dercolo-castel-belasi",
   "name": "The castle road from Dercolo to Castel Belasi",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T16:52:28.129Z",
+  "version": "2026.12.04-beta.2",
+  "generatedAt": "2026-12-04T13:43:04.161Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 595416,
@@ -217,7 +217,7 @@
       "label": "The castle road from Dercolo to Castel Belasi routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 115625,
-      "sha256": "b2e6d60389541efc4694480e23e00c5fd2d8d9ace61e4a4f103fcfc58a302790"
+      "sha256": "07cdc00119f7e634e4b6d4d8111a9a728435f69fcbc9ddfdbc516311015221a6"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "The castle road from Dercolo to Castel Belasi safety information",
       "url": "safety.json",
       "bytes": 2934,
-      "sha256": "a2ff148047e75aa39cd4b47d6736afc884396b0cf57ca44ccec57536fe8a5e38"
+      "sha256": "24229c46c01ed57d32c1a98712b71f049dbcc3c953b2bade7e9f15b34b46933a"
     }
   ]
 }
