@@ -94401,6 +94401,216 @@
       ],
       startPoint: { lat: 46.002703, lng: 11.225166, label: "The car park by the church of San Giuseppe in Bosentino, the published start" },
       desc: "A short, sunny loop from Bosentino on the Altopiano della Vigolana, mostly on quiet paved lanes, up the Via Crucis to the Madonna del Feles, past Castel Vigolo and back across the fields from Vigolo Vattaro. 4.5 km, about 1 h 22, open all year."
+    },
+    'seefeld-w30-winterwanderung-friedensweg': {
+      // Hand audit: 4 December 2026, verified on arrival (Tourismusverband Seefeld on Outdooractive, screen of queue row 99 on 4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “W30: Winterwanderung Friedensweg”, drawn on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Telfs (lead all year on paths outside the village and on pasture); the line touches the Pettnau boundary below the Gföllkapelle (short lead or muzzle outside buildings). No protected area on the line (OSM, every 350 m; the EEA Natura 2000 service was down on 4 December 2026; RIS has no Tyrolean protected-area dog rule). Roads: 110 m along the main road (L36, Möserer Dorfstraße) by the information office at the start and end, and a 15 m crossing of the L36 below Mösern, 125 m in all; 1.4 km of residential lanes (Am Bichl, Albrecht-Dürer-Weg, Möserer Seeweg, Broch-Weg), 33%; the rest gravel track and forest path, T1. No ski run, sled run or cross-country track on the line (OSM piste tags: only the winter walking path). A cleared winter walk on year-round paths. Built on the board’s own loop, 4.4 km drawn against 4.6 km published, with its short out-and-back to the Friedensglocke (sideTrips).
+      // The stored line follows the board’s own line, 97% and 100%.
+      area: "Telfs – Mösern – Möserer See (Seefeld plateau)",
+      distance: 4.6,
+      elevation: 75,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from Mösern round the Möserer See, with the short out-and-back to the Friedensglocke, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Seefeld information office in Mösern (Informationsbüro Mösern) on the main road, by the “Mösern Kirche” bus stop and car park P2, where the Tourismusverband Seefeld starts the walk.",
+        "sequence": "Walk down the lane Am Bichl past the farmhouse of more than 300 years with the Heimatmuseum to the Gföllkapelle. Cross the main road and follow the Albrecht-Dürer-Weg, then the Möserer Seeweg, to the Möserer See in the forest, and walk once round the lake. Come back down the Broch-Weg towards Mösern, go out along the footpath to the Friedensglocke, the great peace bell above the Inn valley, and back, then past the church and the pavilion to the information office.",
+        "switches": "Down Am Bichl past the Heimatmuseum to the Gföllkapelle; across the main road onto the Albrecht-Dürer-Weg; the Möserer Seeweg to the lake; once round the Möserer See; down the Broch-Weg; out to the Friedensglocke and back; past the church to the information office.",
+        "sources": [
+          {
+            "label": "Region Seefeld, W30: Winterwanderung Friedensweg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/803723865",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Mösern under snow from the Albrecht-Dürer-Weg, with the mountains across the Inn valley (Ricardalovesmonuments on Wikimedia Commons, CC BY-SA 4.0), 8 February 2022, 0 m from the line.",
+        route: "Official loop of 4.6 km from Information office in Mösern, Telfs, as the Tourismusverband Seefeld on Outdooractive publishes it; the stored line is drawn on 31 OSM ways along the published line, 4.4 km, with 97% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the information office in Mösern, walk down Am Bichl past the Heimatmuseum to the Gföllkapelle, cross the main road onto the Albrecht-Dürer-Weg and the Möserer Seeweg to the Möserer See, go once round the lake, come back down the Broch-Weg, go out to the Friedensglocke and back, and return past the church to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.6 km, 75 m of climb (Tourismusverband Seefeld), between 1,200 m and 1,290 m. The line ORMA drew from the board’s own measures 4.4 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “W30: Winterwanderung Friedensweg” (its tour page, with figures and line)",
+          "Gemeinde Telfs, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Telfs”, read 4 December 2026): dogs on a lead of at most 2 m all year in public places and parks, on public ground in the village, on field, walking, hiking and cycling paths outside the village, and on grazed pasture, except the areas shown on the plan attached to the order",
+          "Gemeinde Pettnau, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Pettnau”, read 4 December 2026): outside buildings and fenced grounds, dogs on a short lead or with a muzzle",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 54,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk starts on the main road through Mösern and crosses it: keep your dog on a short lead there","In winter the lake freezes: keep your dog off the ice, and expect icy or slippery stretches on the cleared path","About a third of the walk is on quiet village lanes in Mösern: keep your dog on a short lead for cars"],
+      terrainType: "Village lanes, gravel track and forest path",
+      shadeDescription: "Half shaded: the path round the Möserer See runs through spruce forest; the lanes and meadows of Mösern are open.",
+      terrainDescription: "An easy loop on the sunny edge of the Seefeld plateau above the Inn valley, on the Friedensweg (Path of Peace) with its seven reflective stations: past an old farmhouse museum and a chapel to the Möserer See in the forest, once round the lake, and out to the Friedensglocke, one of the largest free-standing bells in the Alps. The board keeps it as a cleared winter walk.",
+      waterDescription: "The Möserer Seestub’n by the lake and the inns and cafés of Mösern are on the way when they are open. Bring water and a bowl.",
+      dogNotes: "Telfs, which Mösern and the Wildmoos belong to, orders a lead of at most 2 m all year on walking and hiking paths outside the village and on grazed pasture (commune ordinance, as Telfs told oesterreich.gv.at), so keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the information office in Mösern: about 4.6 km with 75 m of climb, about 1 h 30. Be at the Friedensglocke at 5 pm, when it rings. The board clears the path in winter and lists it for every month.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, W30: Winterwanderung Friedensweg", url: "https://www.outdooractive.com/de/r/803723865" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.88,"note":"out along the footpath to the Friedensglocke, the peace bell above the Inn valley, and back, as on the board’s line"}],
+      startPoint: { lat: 47.311308, lng: 11.146606, label: "Information office in Mösern, Telfs" },
+      desc: "An easy loop from Mösern on the Friedensweg, round the Möserer See and out to the Friedensglocke above the Inn valley, on a path the board clears in winter. 4.6 km, about 1 h 30."
+    },
+    'seefeld-rundwanderung-wildmoos-lottenseehuette': {
+      // Hand audit: 4 December 2026, verified on arrival (Tourismusverband Seefeld on Outdooractive, screen of queue row 99 on 4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “Rundwanderung Wildmoos & Lottenseehütte”, drawn on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Telfs (lead all year on paths outside the village and on pasture). No protected area on the line (OSM, every 200 m; the EEA Natura 2000 service was down on 4 December 2026; RIS has no Tyrolean protected-area dog rule). Roads: none tertiary or bigger; 1.1 km of the asphalt and gravel road between the Wildmoos and the Lottensee (unclassified) and 50 m of service lane, 15%; the rest forest road and path, T1. Built on the board’s own loop, 7.9 km drawn against 7.9 km published.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Telfs – Möserer See – Wildmoos (Seefeld plateau)",
+      distance: 7.9,
+      elevation: 310,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from the Möserer See over the Wildmoos to the Lottenseehütte and back past the Friedensglocke, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at car park P3 by the Möserer See above Mösern, ten minutes’ walk from the “Hinterfeldlift” bus stop in Mösern along the Möserer Seeweg, where the Tourismusverband Seefeld starts the walk.",
+        "sequence": "Follow the signs for path 60/2, then path 61, up through the forest round the Brunschkopf to the open meadows of the Wildmoos, with the Hohe Munde ahead, and past the Wildmoossee, a lake that fills and empties with the seasons. Go on along the road across the Wildmoos to the Lottensee and the Lottenseehütte. From the hut take the path back through the forest to the Friedensglocke above Mösern, then to the Möserer See and the Möserer Seestub’n, and back to the car park.",
+        "switches": "Path 60/2, then path 61 through the forest to the Wildmoos; past the Wildmoossee; the road across the Wildmoos to the Lottensee and the Lottenseehütte; the forest path to the Friedensglocke; the Möserer See and back to car park P3.",
+        "sources": [
+          {
+            "label": "Region Seefeld, Rundwanderung Wildmoos & Lottenseehütte (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/801883408",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Hohe Munde from the edge of the Wildmoos, on the way to the Lottensee (Strubbl on Wikimedia Commons, CC BY-SA 4.0), 10 October 2023, 1 m from the line.",
+        route: "Official loop of 7.9 km from Car park P3 by the Möserer See, Mösern, as the Tourismusverband Seefeld on Outdooractive publishes it; the stored line is drawn on 35 OSM ways along the published line, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Paths 60/2 and 61 from car park P3 at the Möserer See through the forest to the Wildmoos and the Wildmoossee, then on to the Lottensee and the Lottenseehütte, and back past the Friedensglocke and the Möserer See, as the Tourismusverband Seefeld describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7.9 km, 310 m of climb (Tourismusverband Seefeld), between 1,199 m and 1,500 m. The line ORMA drew from the board’s own measures 7.9 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “Rundwanderung Wildmoos & Lottenseehütte” (its tour page, with figures and line)",
+          "Gemeinde Telfs, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Telfs”, read 4 December 2026): dogs on a lead of at most 2 m all year in public places and parks, on public ground in the village, on field, walking, hiking and cycling paths outside the village, and on grazed pasture, except the areas shown on the plan attached to the order",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cattle graze round the Wildmoos in summer: keep your dog on a short lead and give the herd room","About 1 km between the Wildmoos and the Lottensee is on a narrow road used by cars to the huts and the golf course: keep your dog on a short lead there"],
+      terrainType: "Forest road, forest path and a quiet road",
+      shadeDescription: "Mostly shaded: nearly all the way runs through spruce and larch forest; the Wildmoos meadows are open.",
+      terrainDescription: "A loop through the forest on the Seefeld plateau above Mösern, round the Brunschkopf to the open meadows of the Wildmoos below the Hohe Munde, past the Wildmoossee and the Lottensee, two lakes that fill and empty with the seasons, and back past the Friedensglocke above the Inn valley and the Möserer See.",
+      waterDescription: "The Lottenseehütte and the Möserer Seestub’n serve food and drink when they are open, and the Möserer See is there for a drink. Bring water and a bowl.",
+      dogNotes: "Telfs, which Mösern and the Wildmoos belong to, orders a lead of at most 2 m all year on walking and hiking paths outside the village and on grazed pasture (commune ordinance, as Telfs told oesterreich.gv.at), so keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at car park P3 by the Möserer See: about 7.9 km with 310 m of climb, about 3 h. Stop at the Lottenseehütte halfway, and at the Friedensglocke at 5 pm, when it rings.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, Rundwanderung Wildmoos & Lottenseehütte", url: "https://www.outdooractive.com/de/r/801883408" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.313828, lng: 11.149971, label: "Car park P3 by the Möserer See, Mösern" },
+      desc: "A forest loop from the Möserer See above Mösern over the Wildmoos meadows to the Lottensee and the Lottenseehütte, and back past the Friedensglocke. 7.9 km, about 3 h."
+    },
+    'seefeld-rundwanderung-aussichtsplattform-brunschkopf': {
+      // Hand audit: 4 December 2026, verified on arrival (Tourismusverband Seefeld on Outdooractive, screen of queue row 99 on 4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “Rundwanderung Aussichtsplattform Brunschkopf mit Ausgangspunkt Mösern”, drawn on 53 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Telfs (lead all year on paths outside the village and on pasture). No protected area on the line (OSM, every 200 m; the EEA Natura 2000 service was down on 4 December 2026; RIS has no Tyrolean protected-area dog rule). Roads: 70 m along the main road (L36, Möserer Dorfstraße) at the information office at the start and again at the end, 140 m in all; 1.8 km of residential and unclassified lanes (Broch-Weg; the road between the Wildmoos and the Lottensee), 14%; the rest forest road and path. OSM grades 480 m of the Brunschkopf-Panoramaweg below the viewing platform as mountain_hiking (T2): caution line. Built on the board’s own loop, 12.8 km drawn against 12.9 km published, with its short out-and-back to the Friedensglocke (sideTrips) and the Broch-Weg and the forest road by the Möserer See car park that its line walks both ways (walkedTwice).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Telfs – Mösern – Brunschkopf – Wildmoos (Seefeld plateau)",
+      distance: 12.9,
+      elevation: 395,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from Mösern round the Brunschkopf, over the Wildmoos to the Lottensee and back past the Möserer See, with the short out-and-back to the Friedensglocke, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Seefeld information office in Mösern (Informationsbüro Mösern) on the main road, by the “Mösern Kirche” bus stop and car park P2, where the Tourismusverband Seefeld starts the walk.",
+        "sequence": "Walk a short way down the main road and take the Broch-Weg uphill to the forest and on to the car park at the Möserer See. Join the circular path round the Brunschkopf (Brunschkopf-Panoramaweg) and climb on the walkers’ path to the Hohe Munde viewpoint and the Brunschkopf viewing platform, with the Inn valley and the Mieming range below. Go down to the Wildmoosalm in the Wildmoos meadows, then along the road across the Wildmoos to the Lottensee and the Lottenseehütte. Come back through the forest to the Möserer See and the Möserer Seestub’n, out to the Friedensglocke and back, and down the Broch-Weg to the information office.",
+        "switches": "Down the main road a few metres; up the Broch-Weg to the Möserer See car park; the Brunschkopf-Panoramaweg and the walkers’ path to the Hohe Munde viewpoint and the viewing platform; down to the Wildmoosalm; the road to the Lottensee and the Lottenseehütte; back through the forest to the Möserer See; out to the Friedensglocke and back; down the Broch-Weg to the start.",
+        "sources": [
+          {
+            "label": "Region Seefeld, Rundwanderung Aussichtsplattform Brunschkopf mit Ausgangspunkt Mösern (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/45212637",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Wildmoos meadows and the dry bed of the Wildmoossee, from the forest road (Strubbl on Wikimedia Commons, CC BY-SA 4.0), 10 October 2023, 1 m from the line.",
+        route: "Official loop of 12.9 km from Information office in Mösern, Telfs, as the Tourismusverband Seefeld on Outdooractive publishes it; the stored line is drawn on 53 OSM ways along the published line, 12.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the information office in Mösern, take the Broch-Weg up to the Möserer See car park, follow the Brunschkopf-Panoramaweg and the walkers’ path up to the Hohe Munde viewpoint and the Brunschkopf viewing platform, go down to the Wildmoosalm and on to the Lottensee and the Lottenseehütte, and come back past the Möserer See and the Friedensglocke to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 12.9 km, 395 m of climb (Tourismusverband Seefeld), between 1,206 m and 1,500 m. The line ORMA drew from the board’s own measures 12.8 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “Rundwanderung Aussichtsplattform Brunschkopf mit Ausgangspunkt Mösern” (its tour page, with figures and line)",
+          "Gemeinde Telfs, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Telfs”, read 4 December 2026): dogs on a lead of at most 2 m all year in public places and parks, on public ground in the village, on field, walking, hiking and cycling paths outside the village, and on grazed pasture, except the areas shown on the plan attached to the order",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (53 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk starts on the main road through Mösern and crosses it: keep your dog on a short lead there","About 480 m of the Brunschkopf-Panoramaweg below the viewing platform is graded a mountain path (T2): sure footing needed, keep your dog close there","Cattle graze round the Wildmoos in summer: keep your dog on a short lead and give the herd room","About 1 km between the Wildmoos and the Lottensee is on a narrow road used by cars to the huts and the golf course: keep your dog on a short lead there"],
+      terrainType: "Forest road, forest path and a short mountain path",
+      shadeDescription: "Mostly shaded: about three quarters of the loop runs through spruce and larch forest; the Wildmoos meadows and the lanes of Mösern are open.",
+      terrainDescription: "A longer loop on the Seefeld plateau above Mösern: through the forest round the Brunschkopf to its viewing platform at 1,500 m, with views over the Inn valley to the Mieming range and the Hohe Munde, down to the Wildmoosalm in the open Wildmoos meadows, past the Lottensee, and back past the Möserer See and the Friedensglocke.",
+      waterDescription: "The Wildmoosalm, the Lottenseehütte and the Möserer Seestub’n serve food and drink when they are open, and the Möserer See is there for a drink. Bring water and a bowl.",
+      dogNotes: "Telfs, which Mösern and the Wildmoos belong to, orders a lead of at most 2 m all year on walking and hiking paths outside the village and on grazed pasture (commune ordinance, as Telfs told oesterreich.gv.at), so keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the information office in Mösern: about 12.9 km with 395 m of climb, about 4 h. The board calls it moderate, for walkers with sure footing. Stop at the Wildmoosalm or the Lottenseehütte on the way.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, Rundwanderung Aussichtsplattform Brunschkopf mit Ausgangspunkt Mösern", url: "https://www.outdooractive.com/de/r/45212637" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":12.28,"note":"out along the footpath to the Friedensglocke, the peace bell above the Inn valley, and back, as on the board’s line"}],
+      walkedTwice: [
+        { from: 0, to: 0.45, note: "the main road and the Broch-Weg from the information office, on the way out" },
+        { from: 1.05, to: 1.4, note: "the forest road by the Möserer See car park, on the way out" },
+        { from: 10.7, to: 11.06, note: "the same forest road by the Möserer See car park, on the way back" },
+        { from: 12.38, to: 12.81, note: "the Broch-Weg and the main road back to the information office, as on the board’s line" }
+      ],
+      startPoint: { lat: 47.311308, lng: 11.146606, label: "Information office in Mösern, Telfs" },
+      desc: "A longer forest loop from Mösern round the Brunschkopf to its viewing platform above the Inn valley, over the Wildmoos past the Wildmoosalm and the Lottensee, and back past the Möserer See and the Friedensglocke. 12.9 km, about 4 h."
     }
   };
 

@@ -9346,6 +9346,18 @@
         }
       ]
     },
+    "seefeld-rundwanderung-aussichtsplattform-brunschkopf": {
+      "highPoint": 1498,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1498
+      }
+    },
     "seefeld-rundwanderung-gleirschhoehe": {
       "highPoint": 1094,
       "snow": {
@@ -9370,6 +9382,18 @@
         "highPoint": 1170
       }
     },
+    "seefeld-rundwanderung-wildmoos-lottenseehuette": {
+      "highPoint": 1479,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1479
+      }
+    },
     "seefeld-w18-winterwanderung-wildmoos": {
       "highPoint": 1357,
       "recommended": {
@@ -9390,6 +9414,30 @@
         "source": {
           "label": "Tourismusverband Seefeld, W18: Winterwanderung Schlagweg - Rauthgatter - Wildmoos (Outdooractive, best season)",
           "url": "https://www.outdooractive.com/de/r/801883480",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
+    "seefeld-w30-winterwanderung-friedensweg": {
+      "highPoint": 1328,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Tourismusverband Seefeld, W30: Winterwanderung Friedensweg (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/803723865",
           "accessedAt": "2026-12-04"
         }
       }

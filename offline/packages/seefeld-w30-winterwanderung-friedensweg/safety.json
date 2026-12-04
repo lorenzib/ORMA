@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-w30-winterwanderung-friedensweg",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.6,
+    "ascentM": 75,
+    "highestPointM": 1328,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 54
+  },
+  "trailhead": {
+    "lat": 47.311308,
+    "lng": 11.146606,
+    "label": "Information office in Mösern, Telfs"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts on the main road through Mösern and crosses it: keep your dog on a short lead there.",
+    "In winter the lake freezes: keep your dog off the ice, and expect icy or slippery stretches on the cleared path.",
+    "About a third of the walk is on quiet village lanes in Mösern: keep your dog on a short lead for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Path of Peace round the Möserer See to the Friedensglocke": "Il Sentiero della Pace intorno al Möserer See fino alla Campana della Pace",
+    "Information office in Mösern, Telfs": "Ufficio informazioni di Mösern, Telfs",
+    "The walk starts on the main road through Mösern and crosses it: keep your dog on a short lead there.": "Il percorso parte sulla strada principale di Mösern e la attraversa: tieni il cane al guinzaglio corto.",
+    "In winter the lake freezes: keep your dog off the ice, and expect icy or slippery stretches on the cleared path.": "D’inverno il lago gela: tieni il cane fuori dal ghiaccio, e aspettati tratti ghiacciati o scivolosi sul sentiero sgomberato.",
+    "About a third of the walk is on quiet village lanes in Mösern: keep your dog on a short lead for cars.": "Circa un terzo del percorso è su tranquille stradine di paese a Mösern: tieni il cane al guinzaglio corto per le auto."
+  }
+}

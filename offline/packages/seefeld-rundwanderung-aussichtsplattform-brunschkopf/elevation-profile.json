@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-rundwanderung-aussichtsplattform-brunschkopf",
+  "distanceKm": 12.8,
+  "ascentM": 395,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1214
+    },
+    {
+      "km": 1,
+      "elev": 1302
+    },
+    {
+      "km": 2,
+      "elev": 1382
+    },
+    {
+      "km": 3,
+      "elev": 1498
+    },
+    {
+      "km": 3.9,
+      "elev": 1493
+    },
+    {
+      "km": 4.9,
+      "elev": 1348
+    },
+    {
+      "km": 5.8,
+      "elev": 1346
+    },
+    {
+      "km": 6.8,
+      "elev": 1329
+    },
+    {
+      "km": 7.8,
+      "elev": 1289
+    },
+    {
+      "km": 8.8,
+      "elev": 1295
+    },
+    {
+      "km": 9.7,
+      "elev": 1315
+    },
+    {
+      "km": 10.7,
+      "elev": 1323
+    },
+    {
+      "km": 11.7,
+      "elev": 1311
+    },
+    {
+      "km": 12.6,
+      "elev": 1229
+    },
+    {
+      "km": 12.8,
+      "elev": 1214
+    }
+  ]
+}
