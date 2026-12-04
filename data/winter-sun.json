@@ -31,6 +31,11 @@
       "noSunShare": 0.7,
       "points": 20
     },
+    "alpago-natura-candaglia": {
+      "hours": 4.3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "alpbachtal-berglsteiner-see": {
       "hours": 6.7,
       "noSunShare": 0,
@@ -206,6 +211,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "bedollo-percorso-multisensoriale": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bern-adelboden-buetschi-hahnenmoos": {
       "hours": 2.3,
       "noSunShare": 0,
@@ -248,6 +258,16 @@
     },
     "bindesi-rifugio-maranza": {
       "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "bondone-viote-bocca-dei-vaioni": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "boniprati-malga-baite": {
+      "hours": 5.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -511,6 +531,16 @@
       "noSunShare": 0.15,
       "points": 20
     },
+    "dents-du-midi-champoussin-frachette": {
+      "hours": 4.9,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "dents-du-midi-morgins-sentier-des-abeilles": {
+      "hours": 3.2,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "dolomitiunesco-lavaze-malga-costa": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -618,6 +648,11 @@
     },
     "engadin-surlej-waterfall-lake-silvaplana-surlej": {
       "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "erterle-malga-masi-fravort": {
+      "hours": 5.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -1291,6 +1326,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "le-quadre-monte-casale": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 12
+    },
     "lecco-cernusco-montevecchia-curone": {
       "hours": 7.8,
       "noSunShare": 0,
@@ -1483,6 +1523,11 @@
     },
     "malga-bissina-val-di-fumo": {
       "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "malga-di-fondo-monte-macaion": {
+      "hours": 6.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -1749,11 +1794,6 @@
     "osm-11860429": {
       "hours": 5.4,
       "noSunShare": 0,
-      "points": 20
-    },
-    "osm-11891581": {
-      "hours": 5.9,
-      "noSunShare": 0.05,
       "points": 20
     },
     "osm-12018939": {
@@ -2496,6 +2536,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "peio-fontanino-malga-palu": {
+      "hours": 0,
+      "noSunShare": 0.9,
+      "points": 20
+    },
     "pfyn-finges-huegelweg": {
       "hours": 2.2,
       "noSunShare": 0.13,
@@ -2529,6 +2574,11 @@
     "piedmont-tino-aime-losa-meana": {
       "hours": 0.4,
       "noSunShare": 0.6,
+      "points": 20
+    },
+    "plazze-di-tret-giro-del-lago": {
+      "hours": 7,
+      "noSunShare": 0,
       "points": 20
     },
     "pomarolo-savignano": {
@@ -3066,10 +3116,20 @@
       "noSunShare": 0,
       "points": 20
     },
+    "trento-maranza-cima-marzola": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tret-cascata-punto-panoramico": {
       "hours": 6.6,
       "noSunShare": 0,
       "points": 7
+    },
+    "tret-lago-di-tret-anello": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
     },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
       "hours": 4.5,
@@ -3104,6 +3164,11 @@
     "val-borbera-monte-giarolo": {
       "hours": 7.2,
       "noSunShare": 0,
+      "points": 20
+    },
+    "val-campelle-rifugio-caldenave": {
+      "hours": 0.8,
+      "noSunShare": 0.4,
       "points": 20
     },
     "val-genova-nardis-lares": {
@@ -3684,71 +3749,6 @@
     "zoldo-rifugio-bosconero": {
       "hours": 3.7,
       "noSunShare": 0.1,
-      "points": 20
-    },
-    "le-quadre-monte-casale": {
-      "hours": 7.7,
-      "noSunShare": 0,
-      "points": 12
-    },
-    "plazze-di-tret-giro-del-lago": {
-      "hours": 7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "tret-lago-di-tret-anello": {
-      "hours": 7.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "val-campelle-rifugio-caldenave": {
-      "hours": 0.8,
-      "noSunShare": 0.4,
-      "points": 20
-    },
-    "dents-du-midi-champoussin-frachette": {
-      "hours": 4.9,
-      "noSunShare": 0.05,
-      "points": 20
-    },
-    "dents-du-midi-morgins-sentier-des-abeilles": {
-      "hours": 3.2,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "alpago-natura-candaglia": {
-      "hours": 4.3,
-      "noSunShare": 0.2,
-      "points": 20
-    },
-    "boniprati-malga-baite": {
-      "hours": 5.7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "erterle-malga-masi-fravort": {
-      "hours": 5.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "malga-di-fondo-monte-macaion": {
-      "hours": 6.7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "bedollo-percorso-multisensoriale": {
-      "hours": 4.8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "bondone-viote-bocca-dei-vaioni": {
-      "hours": 7.1,
-      "noSunShare": 0,
-      "points": 19
-    },
-    "trento-maranza-cima-marzola": {
-      "hours": 6.5,
-      "noSunShare": 0,
       "points": 20
     }
   }

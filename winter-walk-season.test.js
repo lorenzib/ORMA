@@ -41,6 +41,7 @@ describe('winter walks are offered only in winter', () => {
   test('the live winter walks carry the flag and sit out the summer', () => {
     const trails = loadProductionTrails(__dirname).filter(trail => trail.id.startsWith('winter-'));
     expect(trails.map(trail => trail.id).sort()).toEqual([
+      'winter-carezza-baita-haeusler-sam',
       'winter-carezza-passeggiata-elisabetta',
       'winter-maranza-valle-altafossa',
       'winter-pozza-canto-acqua',

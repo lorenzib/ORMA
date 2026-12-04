@@ -1289,6 +1289,14 @@
     setupStatic();
     bind();
     setupMap();
+    // search-early.js may have been answering the box while the walks loaded;
+    // take over from it with whatever has been typed so far.
+    window.ORMA_FULL_SEARCH_READY = true;
+    try { window.dispatchEvent(new CustomEvent('orma-search-ready')); } catch (error) { /* old browser: nothing to hand over */ }
+    if (el.search && el.search.value.trim()) {
+      state.query = el.search.value;
+      state.focused = document.activeElement === el.search;
+    }
     restoreDeviceDog();
     renderAll();
     loadToday();

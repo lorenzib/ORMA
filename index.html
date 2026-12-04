@@ -118,6 +118,10 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
           <button type="button" class="hp-search-btn" id="hpSearchBtn" data-i18n="hp.search.go">Search</button>
         </div>
         <div class="hp-suggest" id="hpSuggest" role="listbox" aria-label="Trail suggestions" data-i18n-aria-label="hp.search.suggestionsAria" hidden></div>
+        <!-- Search answers from a small list of names while the walk files load (search-early.js). -->
+        <script src="trail-search.js?v=20261128-3" async onload="dispatchEvent(new Event('orma-search-index'))"></script>
+        <script src="data/search-index.js?v=1" async onload="dispatchEvent(new Event('orma-search-index'))"></script>
+        <script src="search-early.js?v=1" async></script>
         <span id="hpSearchStatus" class="sr-only" role="status" aria-live="polite"></span>
       </div>
 
@@ -368,15 +372,17 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 
     <div class="li-map" id="trailMapWrap">
       <div id="trailMap" role="region" aria-label="Trail map. Numbered markers correspond to the ranked shortlist; other trails are grey." data-i18n-aria-label="page.index.trailMapNumberedMarkersCorrespond"></div>
-      <!-- The map doubles as the geography control: pan/zoom, then refilter the
-           list to the visible area. Hidden until the view actually moves. -->
+      <!-- The map doubles as the geography control. With the box ticked the
+           list follows the map as it moves; untick it to look around without
+           losing the list, and "Search this area" asks first (Airbnb's map
+           search; owner, 4 Dec 2026). -->
+      <label class="li-move-search" id="liMoveSearch"><input type="checkbox" id="liMoveSearchBox" checked> <span data-i18n="page.index.searchAsIMove">Search as I move the map</span></label>
       <button id="liSearchThisArea" type="button" class="li-search-area" hidden data-i18n="browse.map.searchArea">Search this area</button>
-      <!-- The route planner, opened on the area on screen. It sits on the map
-           because the map is where a route is drawn; the link follows the
-           view as it moves. -->
-      <a id="homeMapDrawBtn" class="li-map-draw" href="route-planner.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8.5a3.5 3.5 0 0 0 0-7h-9a3.5 3.5 0 0 1 0-7H16"/></svg><span data-i18n="page.index.drawARouteHere">Draw a route here</span></a>
+      <!-- Draw a route is the header button only: one way in, not two. -->
       <button id="homeMapExpandBtn" type="button" class="map-expand-btn li-map-expand" aria-label="Expand map" aria-expanded="false" data-i18n-aria-label="page.index.expandMap"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg> <span data-i18n="page.index.expandMap">Expand map</span></button>
-      <div class="li-rank-map-key" aria-label="Map key" data-i18n-aria-label="page.index.mapKey">
+      <!-- The key folds into one small button, open on request. -->
+      <button type="button" class="li-map-key-btn" id="liMapKeyBtn" aria-expanded="false" aria-controls="liMapKey"><span data-i18n="page.index.key">Key</span> <span aria-hidden="true">▴</span></button>
+      <div class="li-rank-map-key" id="liMapKey" hidden aria-label="Map key" data-i18n-aria-label="page.index.mapKey">
         <span data-i18n="page.index.1MatchesList"><i class="is-ranked">1</i>Matches list</span>
         <span data-i18n="page.index.strong"><i class="is-strong"></i>Strong option</span>
         <span data-i18n="page.index.cautions"><i class="is-caution"></i>Good with care</span>
@@ -592,7 +598,6 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
      logic and thresholds as Browse and the logged-in map. -->
 <script src="trail-season-words.js?v=20261201-64" defer></script>
 <script src="seasonal-chips.js?v=20261130-1" defer></script>
-<script src="trail-search.js?v=20261128-3" defer></script>
 <script src="discovery-filters.js?v=20261202-95" defer></script>
 <script src="regions-runtime-manifest.js?v=20261121-7"></script>
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>

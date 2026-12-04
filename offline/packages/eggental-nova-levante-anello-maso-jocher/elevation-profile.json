@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-nova-levante-anello-maso-jocher",
+  "distanceKm": 6.3,
+  "ascentM": 401,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1171
+    },
+    {
+      "km": 0.5,
+      "elev": 1265
+    },
+    {
+      "km": 1,
+      "elev": 1365
+    },
+    {
+      "km": 1.4,
+      "elev": 1406
+    },
+    {
+      "km": 1.9,
+      "elev": 1460
+    },
+    {
+      "km": 2.4,
+      "elev": 1526
+    },
+    {
+      "km": 2.9,
+      "elev": 1552
+    },
+    {
+      "km": 3.4,
+      "elev": 1487
+    },
+    {
+      "km": 3.8,
+      "elev": 1435
+    },
+    {
+      "km": 4.3,
+      "elev": 1437
+    },
+    {
+      "km": 4.8,
+      "elev": 1330
+    },
+    {
+      "km": 5.3,
+      "elev": 1265
+    },
+    {
+      "km": 5.7,
+      "elev": 1219
+    },
+    {
+      "km": 6.2,
+      "elev": 1169
+    },
+    {
+      "km": 6.3,
+      "elev": 1163
+    }
+  ]
+}
