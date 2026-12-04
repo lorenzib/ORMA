@@ -368,7 +368,7 @@ describe('Browse filter UI', () => {
     // stylesheet the home page shares.
     const shared = source('discovery-filters.css');
     expect(html).toContain('<link rel="stylesheet" href="discovery-filters.css">');
-    expect(shared).toMatch(/@media \(max-width:700px\)\{\s*:is\(#browseFiltersMenu,#liFiltersMenu,#hpFiltersPanel\)\{\s*position:fixed;top:auto;left:8px;right:8px;bottom:max\(8px,env\(safe-area-inset-bottom,0px\)\);/);
+    expect(shared).toMatch(/@media \(max-width:700px\)\{\s*:is\(#browseFiltersMenu,#liFiltersMenu,#hpFiltersPanel\)\{[^}]*position:fixed;top:auto;left:0;right:0;bottom:0;/);
   });
 
   test('gives every chip in the row the same 40px height', () => {

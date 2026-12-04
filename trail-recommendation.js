@@ -336,6 +336,15 @@
       compare.disabled = true;
     }
 
+    // Phones hide Compare on the Trails cards, so More carries it here.
+    const moreCompare = document.getElementById('tdMoreCompare');
+    if(moreCompare && comparison){
+      const label = moreCompare.querySelector('span');
+      if(label) label.textContent = compare.textContent;
+      moreCompare.hidden = false;
+      moreCompare.addEventListener('click', () => compare.click());
+    }
+
     const download = root.querySelector('[data-recommendation-download]');
     const originalDownload = document.getElementById('offlineDownloadBtn');
     const offlinePanel = document.getElementById('offlinePackagePanel');

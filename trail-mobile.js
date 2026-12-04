@@ -28,8 +28,6 @@
   var weatherHome = weather && weather.parentElement;
   var weatherNext = weather && weather.nextSibling;
   var about = document.getElementById('td2AboutCard');
-  var aboutHome = about && about.parentElement;
-  var aboutNext = about && about.nextSibling;
   // The offline map stays in More at every width (21 Nov review), so it
   // is no longer moved into the action row on phones.
 
@@ -70,20 +68,6 @@
     var more = document.getElementById('tdMoreActions');
     put(save, saveHome, saveNext, slot && row ? row : null, more);
     document.documentElement.classList.toggle('tp-wide', wide.matches);
-  }
-
-  function placeAboutAfterRecommendation(){
-    var recommendation = document.getElementById('recommendationDecision');
-    if(!about || !aboutHome || !recommendation || !recommendation.parentElement) return;
-    if(about.previousElementSibling !== recommendation){
-      recommendation.insertAdjacentElement('afterend', about);
-    }
-  }
-
-  function restoreAbout(){
-    if(!about || !aboutHome || about.parentElement === aboutHome) return;
-    if(aboutNext && aboutNext.parentElement === aboutHome) aboutHome.insertBefore(about, aboutNext);
-    else aboutHome.appendChild(about);
   }
 
   function initMobileDisclosures(){
@@ -158,7 +142,6 @@
     if(active) return;
     active = true;
     ensureUi();
-    placeAboutAfterRecommendation();
     document.body.classList.add('mtrail-active');
     measure();
     setTimeout(function(){ if(active){ measure(); onScroll(); } }, 120);
@@ -167,7 +150,6 @@
   function deactivate(){
     if(!active) return;
     active = false;
-    restoreAbout();
     document.body.classList.remove('mtrail-active');
     document.body.style.removeProperty('--mtrail-top');
   }

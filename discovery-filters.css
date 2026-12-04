@@ -120,10 +120,18 @@
 /* ---------- phones: a sheet along the bottom of the screen ---------- */
 @media (max-width:700px){
   :is(#browseFiltersMenu,#liFiltersMenu,#hpFiltersPanel){
-    position:fixed;top:auto;left:8px;right:8px;bottom:max(8px,env(safe-area-inset-bottom,0px));
+    /* A sheet from the bottom edge, full width, like More on the trail page
+       and the hazard, photo and review pop-ups. */
+    position:fixed;top:auto;left:0;right:0;bottom:0;
     width:auto;max-width:none;max-height:min(85dvh,calc(100dvh - 24px));
-    z-index:90;border-radius:18px;
+    z-index:120;border:0;border-radius:20px 20px 0 0;
+    padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));
     /* Dims the page behind the sheet. */
-    box-shadow:0 0 0 100vmax rgba(23,32,26,.32),0 -8px 30px rgba(23,42,28,.18);
+    box-shadow:0 0 0 100vmax rgba(30,42,34,.45);
+  }
+  /* The grab bar is painted on the title row, which stays in view. */
+  :is(#browseFiltersMenu,#liFiltersMenu,#hpFiltersPanel) :is(.li-fhead,.hp-fpanel-head){
+    padding-top:24px;
+    background:linear-gradient(#D8D6C8,#D8D6C8) center 10px / 40px 4px no-repeat,#fff;
   }
 }

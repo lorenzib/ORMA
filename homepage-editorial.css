@@ -743,3 +743,80 @@ html.orma-app #returningCustomerHomepage .li-filter-summary{display:none;}
 #returningCustomerHomepage .li-rank-map-key{left:auto;right:10px;bottom:68px;max-width:calc(100% - 20px);font-size:11px;}
 #returningCustomerHomepage .li-rank-map-key[hidden]{display:none;}
 html.orma-app #liMoveSearch{display:none !important;}
+
+/* Phones, website (owner, 4 Dec mobile audit): the signed-in homepage is one
+   scrolling page. A one-line title with Record beside it; search on its own
+   row; one row of chips that starts with the place and the day; a short map
+   that opens full screen from "Expand map"; then the walks, and the footer.
+   The app keeps its map with the sliding list (app-shell.css). */
+@media (max-width:700px){
+  html:not(.orma-app) body.mhome-active:not(.li-location-needed){overflow:visible;height:auto;}
+  html:not(.orma-app) body.mhome-active .site-footer{display:block;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage{display:block;height:auto;min-height:0;overflow:visible;padding-top:var(--mhome-nav,56px);}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-body{display:block;height:auto;overflow:visible;}
+
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar{
+    position:static;margin-top:0;padding:12px 12px 10px;
+    grid-template-columns:minmax(0,1fr) auto;
+    grid-template-areas:"greet new" "today today" "search search" "chips chips";
+    gap:10px 8px;border-bottom:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;
+  }
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-toolbar-greet-copy strong{
+    font-size:22px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-search{grid-row:3;grid-column:1/-1;height:44px;border-radius:12px;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-search input{font-size:16px;}
+  /* Record is a soft rectangle; drawing a route stays in its menu and on the
+     expanded map. */
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-draw-route{display:none;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-new-main{border-radius:10px 0 0 10px;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-new-more{border-radius:0 10px 10px 0;}
+
+  /* The place and the day leave the title and lead the chips. */
+  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll{
+    grid-row:4;grid-column:1/-1;display:flex;align-items:center;gap:8px;min-width:0;margin:0 -12px;padding:0 12px 2px;
+    overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  }
+  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll::-webkit-scrollbar{display:none;}
+  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll .li-chiprow{flex:none;overflow:visible;margin:0;padding:0;}
+  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-headchips{display:flex;flex:none;gap:8px;}
+  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-headchips .li-head-tok{
+    flex:none;display:block;height:36px;max-width:190px;box-sizing:border-box;margin:0;padding:0 12px;
+    border:1.5px solid #2E4034;border-radius:999px;background:#fff;color:#2E4034;
+    font:600 13.5px/33px 'Inter',sans-serif;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-headchips .li-head-tok::first-letter{text-transform:uppercase;}
+
+  /* The location offer waits on the expanded map, where a position matters. */
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-location-nudge{display:none;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage:has(.li-map.map-fs) #liToolbar .li-location-nudge:not([hidden]){
+    display:flex;position:fixed;left:12px;right:12px;top:calc(56px + env(safe-area-inset-top,0px));z-index:81;width:auto;
+  }
+
+  /* Place, day and chip menus open the way every other choice does on a phone. */
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar :is(.li-head-menu,.li-chipmenu){
+    position:fixed;top:auto;right:0;bottom:0;left:0 !important;z-index:120;width:auto;max-width:none;max-height:82dvh;overflow-y:auto;
+    box-sizing:border-box;margin:0;padding:26px 16px calc(16px + env(safe-area-inset-bottom,0px));
+    border:0;border-radius:20px 20px 0 0;background:#fff;box-shadow:0 0 0 100vmax rgba(30,42,34,.45);
+  }
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-area-menu{min-height:min(72dvh,600px);}
+
+  /* A short map in the page. */
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-map{position:relative;top:auto;bottom:auto;height:210px;min-height:0;margin:0 12px;border:1px solid var(--paper-line,#DEDDD0);border-radius:16px;overflow:hidden;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-map.map-fs{position:fixed;top:0;right:0;bottom:0;left:0;height:auto;margin:0;border:0;border-radius:0;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-map:not(.map-fs) :is(.map-btn,.td-layer-switch,.li-move-search,.li-map-key-btn,.li-map-draw,.maplibregl-ctrl-top-right){display:none;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-map.map-fs #trailMap .td-layer-switch{bottom:calc(12px + env(safe-area-inset-bottom,0px));}
+  html:not(.orma-app) body.mhome-active .maplibregl-ctrl-bottom-left,
+  html:not(.orma-app) body.mhome-active .maplibregl-ctrl-bottom-right{bottom:0;}
+  html:not(.orma-app) body.mhome-active > .map-callout{bottom:calc(10px + env(safe-area-inset-bottom,0px));}
+
+  /* The walks follow in the page instead of sliding over the map. */
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-list{
+    position:static;height:auto !important;padding:14px 0 0;overflow:visible;overflow-x:clip;border-radius:0;background:none;box-shadow:none;
+  }
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-list>*{visibility:visible;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .mhome-grab{display:none;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-list-head{padding:0 12px 10px;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-rows{flex:none;overflow:visible;padding:0 12px 8px;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-list-foot{padding:14px 12px 28px;}
+}
