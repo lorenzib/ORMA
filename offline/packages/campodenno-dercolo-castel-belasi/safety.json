@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campodenno-dercolo-castel-belasi",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.7,
+    "ascentM": 286,
+    "highestPointM": 506,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 46.247658,
+    "lng": 11.048878,
+    "label": "The car park by the church of Santo Stefano in Dercolo, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2483223,
+      "lng": 11.0475951,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2429592,
+      "lng": 11.0582569,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2487173,
+      "lng": 11.0326056,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The way back climbs the SP55 for about 470 m in two stretches, from the hairpin below Dercolo into the village: keep your dog on a short lead there.",
+    "The loop runs through working apple orchards: keep your dog on the road and out of the rows, which are sprayed in the growing season, and close by when tractors pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The castle road from Dercolo to Castel Belasi": "Via del castello tra Dercolo e Castel Belasi",
+    "The car park by the church of Santo Stefano in Dercolo, the published start": "Il parcheggio presso la chiesa di Santo Stefano a Dercolo, la partenza ufficiale",
+    "The way back climbs the SP55 for about 470 m in two stretches, from the hairpin below Dercolo into the village: keep your dog on a short lead there.": "Il ritorno risale la SP55 per circa 470 m in due tratti, dal tornante sotto Dercolo fino al paese: lì tieni il cane al guinzaglio corto.",
+    "The loop runs through working apple orchards: keep your dog on the road and out of the rows, which are sprayed in the growing season, and close by when tractors pass.": "Il giro attraversa meleti coltivati: tieni il cane sulla strada e fuori dai filari, che nella stagione vegetativa vengono trattati, e vicino quando passano i trattori."
+  }
+}

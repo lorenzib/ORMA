@@ -432,6 +432,12 @@
       ],
       "highPoint": 2435
     },
+    "campodenno-dercolo-castel-belasi": {
+      "regions": [
+        "IT-32-TN-04"
+      ],
+      "highPoint": 506
+    },
     "cembra-castello-segonzano": {
       "regions": [
         "IT-32-TN-15"
@@ -1405,6 +1411,13 @@
         "IT-32-TN-10"
       ],
       "highPoint": 495
+    },
+    "lienz-ederplan-runde-stronach": {
+      "regions": [
+        "AT-07-29",
+        "AT-07-29-03"
+      ],
+      "highPoint": 2039
     },
     "lombardia-bergamo-colle-maresana": {
       "regions": [
@@ -2393,6 +2406,13 @@
       ],
       "highPoint": 1299
     },
+    "osttirol-tristachersee-runde": {
+      "regions": [
+        "AT-07-29",
+        "AT-07-29-02"
+      ],
+      "highPoint": 868
+    },
     "osttirol-wassererlebnisweg-st-jakob-i-d": {
       "regions": [
         "AT-07-25",
@@ -2740,6 +2760,32 @@
         "AT-07-03"
       ],
       "highPoint": 1170
+    },
+    "seefeld-w18-winterwanderung-wildmoos": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1357
+    },
+    "seefeld-wanderung-entlang-dem-achweg": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1179
+    },
+    "seefeld-wanderung-zum-hochleithenkopf": {
+      "regions": [
+        "AT-07-03",
+        "AT-07-04",
+        "AT-07-04-01"
+      ],
+      "highPoint": 1197
+    },
+    "seefeld-wanderung-zur-gaistalalm-und-tillfussalm": {
+      "regions": [
+        "AT-07-03"
+      ],
+      "highPoint": 1433
     },
     "seefeld-wanderung-zur-haemmermoosalm": {
       "regions": [

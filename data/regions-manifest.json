@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:20:04.608Z",
+  "generatedAt": "2026-12-04T13:49:02.678Z",
   "regions": {
     "dolomites": {
-      "trailCount": 460,
-      "trails": "data/regions/dolomites-trails.js?v=cd7d9d701ee4",
+      "trailCount": 461,
+      "trails": "data/regions/dolomites-trails.js?v=f6406afd822b",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -465,6 +465,7 @@
         "primiero-rifugio-boz-da-rifugio-fonteghi": "data/trail-details/primiero-rifugio-boz-da-rifugio-fonteghi.js?v=f3515ecbfc69",
         "primiero-laghi-di-colbricon-da-malga-ces": "data/trail-details/primiero-laghi-di-colbricon-da-malga-ces.js?v=d27458a7c7e7",
         "eisacktal-raas-raiermoos": "data/trail-details/eisacktal-raas-raiermoos.js?v=57e45d537c50",
+        "campodenno-dercolo-castel-belasi": "data/trail-details/campodenno-dercolo-castel-belasi.js?v=e29b9f7ba046",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -782,8 +783,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 38,
-      "trails": "data/regions/tyrol-trails.js?v=8ec5b7868ed9",
+      "trailCount": 44,
+      "trails": "data/regions/tyrol-trails.js?v=83d6b1159668",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -822,7 +823,13 @@
         "antholz-vogelgrand-passo-stalle": "data/trail-details/antholz-vogelgrand-passo-stalle.js?v=1aaa4648d343",
         "alpbachtal-alpbacher-heimatweg": "data/trail-details/alpbachtal-alpbacher-heimatweg.js?v=acc5335b10b0",
         "alpbachtal-kultour-burgenweg": "data/trail-details/alpbachtal-kultour-burgenweg.js?v=cadc44b566ef",
-        "nassfeld-ruine-khuenburg": "data/trail-details/nassfeld-ruine-khuenburg.js?v=39f76fb7dda4"
+        "nassfeld-ruine-khuenburg": "data/trail-details/nassfeld-ruine-khuenburg.js?v=39f76fb7dda4",
+        "seefeld-wanderung-entlang-dem-achweg": "data/trail-details/seefeld-wanderung-entlang-dem-achweg.js?v=95db0e318029",
+        "seefeld-wanderung-zur-gaistalalm-und-tillfussalm": "data/trail-details/seefeld-wanderung-zur-gaistalalm-und-tillfussalm.js?v=d3593f57c360",
+        "seefeld-wanderung-zum-hochleithenkopf": "data/trail-details/seefeld-wanderung-zum-hochleithenkopf.js?v=ce856931524b",
+        "seefeld-w18-winterwanderung-wildmoos": "data/trail-details/seefeld-w18-winterwanderung-wildmoos.js?v=0fafb3697a82",
+        "osttirol-tristachersee-runde": "data/trail-details/osttirol-tristachersee-runde.js?v=c4d967765803",
+        "lienz-ederplan-runde-stronach": "data/trail-details/lienz-ederplan-runde-stronach.js?v=bb4462834ec6"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1360,6 +1367,7 @@
     "primiero-rifugio-boz-da-rifugio-fonteghi": "dolomites",
     "primiero-laghi-di-colbricon-da-malga-ces": "dolomites",
     "eisacktal-raas-raiermoos": "dolomites",
+    "campodenno-dercolo-castel-belasi": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1628,6 +1636,12 @@
     "alpbachtal-alpbacher-heimatweg": "tyrol",
     "alpbachtal-kultour-burgenweg": "tyrol",
     "nassfeld-ruine-khuenburg": "tyrol",
+    "seefeld-wanderung-entlang-dem-achweg": "tyrol",
+    "seefeld-wanderung-zur-gaistalalm-und-tillfussalm": "tyrol",
+    "seefeld-wanderung-zum-hochleithenkopf": "tyrol",
+    "seefeld-w18-winterwanderung-wildmoos": "tyrol",
+    "osttirol-tristachersee-runde": "tyrol",
+    "lienz-ederplan-runde-stronach": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2476,6 +2490,13 @@
     "primiero-laghi-di-colbricon-da-malga-ces": "malga-ces-to-colbricon-lakes",
     "eisacktal-raas-raiermoos": "raas-to-raiermoos-biotope",
     "gemona-piana-silans-scluses": "piana-di-gemona-silans-spring-to-the-scluses-basin",
+    "campodenno-dercolo-castel-belasi": "via-del-castello-dercolo-castel-belasi",
+    "seefeld-wanderung-entlang-dem-achweg": "wanderung-entlang-dem-achweg",
+    "seefeld-wanderung-zur-gaistalalm-und-tillfussalm": "wanderung-zur-gaistalalm-tillfussalm",
+    "seefeld-wanderung-zum-hochleithenkopf": "wanderung-zum-hochleithenkopf",
+    "seefeld-w18-winterwanderung-wildmoos": "w18-winterwanderung-schlagweg-rauthgatter-wildmoos",
+    "osttirol-tristachersee-runde": "tristachersee-runde",
+    "lienz-ederplan-runde-stronach": "ederplan-runde-vom-parkplatz-stronach",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3265,6 +3286,13 @@
     "malga-ces-to-colbricon-lakes": "primiero-laghi-di-colbricon-da-malga-ces",
     "raas-to-raiermoos-biotope": "eisacktal-raas-raiermoos",
     "piana-di-gemona-silans-spring-to-the-scluses-basin": "gemona-piana-silans-scluses",
+    "via-del-castello-dercolo-castel-belasi": "campodenno-dercolo-castel-belasi",
+    "wanderung-entlang-dem-achweg": "seefeld-wanderung-entlang-dem-achweg",
+    "wanderung-zur-gaistalalm-tillfussalm": "seefeld-wanderung-zur-gaistalalm-und-tillfussalm",
+    "wanderung-zum-hochleithenkopf": "seefeld-wanderung-zum-hochleithenkopf",
+    "w18-winterwanderung-schlagweg-rauthgatter-wildmoos": "seefeld-w18-winterwanderung-wildmoos",
+    "tristachersee-runde": "osttirol-tristachersee-runde",
+    "ederplan-runde-vom-parkplatz-stronach": "lienz-ederplan-runde-stronach",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

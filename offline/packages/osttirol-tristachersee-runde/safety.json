@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-tristachersee-runde",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.5,
+    "ascentM": 10,
+    "highestPointM": 868,
+    "expectedDuration": "30 min",
+    "difficulty": "Easy",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 46.807339,
+    "lng": 12.793599,
+    "label": "Parkhotel Tristachersee, Tristach"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Dogs are not allowed on the bathing beach or in the bathing water of the Tristacher See: keep your dog on the path and on a lead round the lake.",
+    "At the west end the walk uses the service road by the hotel and the car park: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Round the Tristacher See": "Giro del Tristacher See",
+    "Parkhotel Tristachersee, Tristach": "Parkhotel sul Tristacher See, Tristach",
+    "Dogs are not allowed on the bathing beach or in the bathing water of the Tristacher See: keep your dog on the path and on a lead round the lake.": "I cani non sono ammessi sulla spiaggia né nell’acqua di balneazione del Tristacher See: tieni il cane sul sentiero e al guinzaglio intorno al lago.",
+    "At the west end the walk uses the service road by the hotel and the car park: keep your dog on a short lead there.": "All’estremità ovest il percorso usa la strada di servizio vicino all’albergo e al parcheggio: tieni il cane al guinzaglio corto."
+  }
+}
