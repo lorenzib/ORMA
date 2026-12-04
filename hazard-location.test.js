@@ -3,7 +3,7 @@ const {locateOnRoute,describeLocation,MAX_OFF_ROUTE_M}=require('./hazard-locatio
 
 function realTrail(id){
   const src=fs.readFileSync('data/regions/dolomites-trails.js','utf8');
-  const trails=JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);/)[1]);
+  const trails=JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);var current=/)[1]);
   const trail=trails.find(item=>item.id===id);
   if(!trail)throw new Error(`fixture trail ${id} is gone`);
   return trail;
