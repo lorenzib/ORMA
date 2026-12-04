@@ -177,9 +177,11 @@
     'GlobeControl.Enable': 'Attiva il globo',
     'GlobeControl.Disable': 'Disattiva il globo',
     'LogoControl.Title': 'Logo MapLibre',
+    'Marker.Title': 'Segnaposto sulla mappa',
     'NavigationControl.ResetBearing': 'Trascina per ruotare la mappa, fai clic per tornare al nord',
     'NavigationControl.ZoomIn': 'Ingrandisci',
     'NavigationControl.ZoomOut': 'Riduci',
+    'Popup.Close': 'Chiudi il riquadro',
     'TerrainControl.Enable': 'Attiva il rilievo',
     'TerrainControl.Disable': 'Disattiva il rilievo',
   };
