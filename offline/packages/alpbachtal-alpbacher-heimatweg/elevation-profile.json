@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpbachtal-alpbacher-heimatweg",
+  "distanceKm": 5.1,
+  "ascentM": 200,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 973
+    },
+    {
+      "km": 0.4,
+      "elev": 979
+    },
+    {
+      "km": 0.8,
+      "elev": 985
+    },
+    {
+      "km": 1.2,
+      "elev": 1028
+    },
+    {
+      "km": 1.6,
+      "elev": 1047
+    },
+    {
+      "km": 1.9,
+      "elev": 1077
+    },
+    {
+      "km": 2.3,
+      "elev": 1187
+    },
+    {
+      "km": 2.7,
+      "elev": 1153
+    },
+    {
+      "km": 3.1,
+      "elev": 1106
+    },
+    {
+      "km": 3.5,
+      "elev": 1124
+    },
+    {
+      "km": 3.9,
+      "elev": 1098
+    },
+    {
+      "km": 4.3,
+      "elev": 1072
+    },
+    {
+      "km": 4.6,
+      "elev": 1015
+    },
+    {
+      "km": 5,
+      "elev": 970
+    },
+    {
+      "km": 5.1,
+      "elev": 973
+    }
+  ]
+}

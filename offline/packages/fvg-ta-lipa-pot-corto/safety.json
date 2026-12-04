@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fvg-ta-lipa-pot-corto",
+  "generatedAt": "2026-10-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 152,
+    "highestPointM": 599,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 51
+  },
+  "trailhead": {
+    "lat": 46.362068,
+    "lng": 13.350169,
+    "label": "Via Pustigost by the bar-trattoria All’arrivo, Stolvizza di Resia, the board’s start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.1 km of mountain path (T2) along the stream and up through the woods: rougher and steeper in places, for sure-footed walkers and dogs.",
+    "A steep descent over rocks and gravel to the Potok waterfall.",
+    "Short stretches on village streets in Stolvizza (about 0.5 km, with local traffic) and on a quiet tarred road through Zamlin.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-10-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Via Pustigost by the bar-trattoria All’arrivo, Stolvizza di Resia, the board’s start": "Via Pustigost vicino al bar-trattoria All'arrivo, Stolvizza di Resia, partenza indicata dalla scheda ufficiale",
+    "About 3.1 km of mountain path (T2) along the stream and up through the woods: rougher and steeper in places, for sure-footed walkers and dogs.": "Circa 3,1 km di sentiero di montagna (T2) lungo il torrente e su per il bosco: a tratti più accidentato e ripido, per escursionisti e cani dal passo sicuro.",
+    "A steep descent over rocks and gravel to the Potok waterfall.": "Una discesa ripida su roccia e ghiaia fino alla cascata del Potok.",
+    "Short stretches on village streets in Stolvizza (about 0.5 km, with local traffic) and on a quiet tarred road through Zamlin.": "Brevi tratti sulle strade del paese a Stolvizza (circa 0,5 km, con traffico locale) e su una tranquilla strada asfaltata attraverso Zamlin."
+  }
+}

@@ -671,13 +671,6 @@
       ],
       "highPoint": 1523
     },
-    "eisacktal-raas-raiermoos": {
-      "regions": [
-        "IT-32-BZ-18",
-        "IT-32-BZ-18-01"
-      ],
-      "highPoint": 845
-    },
     "erterle-malga-masi-fravort": {
       "regions": [
         "IT-32-TN-08",
@@ -1015,13 +1008,6 @@
       ],
       "highPoint": 1910
     },
-    "geotrail-bulla": {
-      "regions": [
-        "IT-32-BZ-18",
-        "IT-32-BZ-18-02"
-      ],
-      "highPoint": 1599
-    },
     "giro-del-bulacia": {
       "regions": [
         "IT-32-BZ-18",
@@ -1308,12 +1294,6 @@
         "IT-25-LC-01"
       ],
       "highPoint": 892
-    },
-    "lario-pognana-lario-e-le-sculture-simposio": {
-      "regions": [
-        "IT-25-LC-01"
-      ],
-      "highPoint": 336
     },
     "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza": {
       "regions": [
@@ -1633,13 +1613,6 @@
       ],
       "highPoint": 832
     },
-    "osm-11792795": {
-      "regions": [
-        "IT-32-BZ-18",
-        "IT-32-BZ-18-01"
-      ],
-      "highPoint": 889
-    },
     "osm-11795103": {
       "regions": [
         "IT-32-BZ-18",
@@ -1662,13 +1635,6 @@
         "IT-32-BZ-18-02"
       ],
       "highPoint": 1599
-    },
-    "osm-11814895": {
-      "regions": [
-        "IT-32-BZ-18",
-        "IT-32-BZ-18-02"
-      ],
-      "highPoint": 1101
     },
     "osm-11815025": {
       "regions": [
@@ -1736,12 +1702,6 @@
         "IT-32-BZ-17"
       ],
       "highPoint": 2039
-    },
-    "osm-12044077": {
-      "regions": [
-        "IT-32-BZ-19"
-      ],
-      "highPoint": 1267
     },
     "osm-12047303": {
       "regions": [
@@ -1812,13 +1772,6 @@
         "IT-32-BZ-19"
       ],
       "highPoint": 1030
-    },
-    "osm-12182516": {
-      "regions": [
-        "IT-32-BZ-08",
-        "IT-32-BZ-08-02"
-      ],
-      "highPoint": 1096
     },
     "osm-12182895": {
       "regions": [

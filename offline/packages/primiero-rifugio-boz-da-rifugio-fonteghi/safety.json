@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "primiero-rifugio-boz-da-rifugio-fonteghi",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.8,
+    "ascentM": 598,
+    "highestPointM": 1640,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 73
+  },
+  "trailhead": {
+    "lat": 46.139222,
+    "lng": 11.857104,
+    "label": "Rifugio Fonteghi (1,100 m) in Val Noana, the published start; there is also a car park further up at Busa, Val Nagaoni"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1394886,
+      "lng": 11.8561655,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1357009,
+      "lng": 11.8738127,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1464692,
+      "lng": 11.9164039,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Cars may use the valley lane as far as the Busa car park, the first 2 km: keep your dog on a short lead there.",
+    "About 1 km each way is mountain path (T2 on OSM) through Val Fonda: narrow and steep in places, so wear boots and keep your dog close.",
+    "The last stretch to Rifugio Boz is in the Dolomiti Bellunesi National Park: dogs must be on a lead.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Boz from Rifugio Fonteghi in Val Noana": "Il Rifugio Boz dal Rifugio Fonteghi in Val Noana",
+    "Rifugio Fonteghi (1,100 m) in Val Noana, the published start; there is also a car park further up at Busa, Val Nagaoni": "Il Rifugio Fonteghi (1.100 m) in Val Noana, la partenza indicata; c’è anche un parcheggio più in alto in località Busa, Val Nagaoni",
+    "Cars may use the valley lane as far as the Busa car park, the first 2 km: keep your dog on a short lead there.": "Le auto possono percorrere la strada di valle fino al parcheggio di Busa, i primi 2 km: lì tieni il cane al guinzaglio corto.",
+    "About 1 km each way is mountain path (T2 on OSM) through Val Fonda: narrow and steep in places, so wear boots and keep your dog close.": "Circa 1 km a tratta è sentiero di montagna (T2 su OSM) in Val Fonda: a tratti stretto e ripido, quindi usa scarponi e tieni il cane vicino.",
+    "The last stretch to Rifugio Boz is in the Dolomiti Bellunesi National Park: dogs must be on a lead.": "L’ultimo tratto fino al Rifugio Boz è nel Parco Nazionale Dolomiti Bellunesi: i cani vanno tenuti al guinzaglio."
+  }
+}
