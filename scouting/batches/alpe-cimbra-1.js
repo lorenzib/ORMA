@@ -1,14 +1,19 @@
 // APT Alpe Cimbra batch 1 (queue row 42, Outdooractive publisher 13182465: Folgaria, Lavarone, Luserna and the
-// Vigolana), from the screen of 4 December 2026: 99 tours read, 5 built. Three are one-way on the board's pages and are
+// Vigolana), from the screen of 4 December 2026: 99 tours read, 6 built (5, then Bosentino – Castel Vigolo on the
+// owner's call of 4 December 2026). Three are one-way on the board's pages and are
 // walked there and back on the same path (owner rule of 12 November 2026), with km doubled, the published up and down
 // added, and the time measured by ORMA (DIN 33466, EU-DEM 25 m): Gionghi – Baita Belém – Belvedere (E223), Serrada –
 // Forra del Lupo – Forte Dosso delle Somme (E137) and Forte Belvedere down the Strada Nuova towards Pedemonte (E297).
-// Two are loops: I Piani di Bosentino (33) and the Giro del Tomazol (6).
-// None is a winter walk: every page gives April to October, and every high point is above 800 m.
+// Three are loops: I Piani di Bosentino (33), the Giro del Tomazol (6) and Bosentino – Castel Vigolo.
+// Bosentino – Castel Vigolo (OA 38118346) is the batch's one winter walk: open all year, 131 m of climb, top 804 m, and
+// 87% on quiet paved lanes, allowed as a flat winter walk mostly on quiet paved lanes (owner, 4 Dec 2026: "Allow it").
+// The other five pages give April to October, with high points above 800 m.
 // Held: 20 over the size caps; Stella d'Italia (on the live Passo Sommo walk); three Difficile pages; about 46 lines
 // not drawable or refused on coverage or length; six on the road total (owner rule of 4 Dec 2026: tertiary-or-bigger
-// stretches add up); three with lanes over half; Paradiso (no directions); Serrada – Baita Tonda and Bosentino –
-// Castel Vigolo (owner calls); 13 photo-only holds (Serrada – Monte Finonchio, E104, has only winter photos) for the backoffice sheet. Full screen in the scouting notes
+// stretches add up); two with lanes over half; Paradiso (no directions); 15 photo-only holds for the backoffice sheet:
+// Serrada – Monte Finonchio (E104) has only winter photos; Serrada – Baita Tonda (OA 56193112, a Dec–Apr winter route,
+// "One destination" on the owner's call of 4 Dec 2026: to Baita Tonda, 6.2 km one way) and Respiro degli Alberi
+// (13749603, not a duplicate on the owner's call) have no photo on the line. Full screen in the scouting notes
 // (screen-alpe-cimbra.md).
 // The spec node scripts/board-batch.js builds from; scouting/BATCH.md explains every field.
 'use strict';
@@ -427,6 +432,85 @@ const walks = [
       more: { 'Fontana Vecia': 'Fontana Vecia' }, // OSM fountain name on the line
     },
   },
+  {
+    id: 'bosentino-castel-vigolo',
+    oa: 38118346,
+    source: CIMBRA,
+    name: 'From Bosentino to Castel Vigolo',
+    slug: 'bosentino-castel-vigolo',
+    gloss: 'a short, sunny loop from the church of San Giuseppe in Bosentino, mostly on quiet paved lanes, up the Via Crucis to the sanctuary of the Madonna del Feles, along a gravel road to Castel Vigolo, down through a chestnut wood into Vigolo Vattaro and back across the fields to Bosentino',
+    pageName: 'Da Bosentino a Castel Vigolo',
+    loop: true,
+    quote: 'Facile · Distanza 4,5 km · Durata 1:22 h · Salita 131 m · Discesa 131 m · Punto più alto 804 m · Punto più basso 674 m · Periodo consigliato gen–dic · “gradevole anche durante le belle giornate d’inizio primavera e di tardo autunno”',
+    area: 'Bosentino – Madonna del Feles – Castel Vigolo – Vigolo Vattaro (Altopiano della Vigolana)',
+    km1: 4.5,
+    distance: 4.5,
+    elevation: 131,
+    hours: '1.37',
+    comment: 'A loop, as the board draws it (4.5 km on the line; about 180 m up and down on the Open-Meteo profile, 691–793 m). Commune: Altopiano della Vigolana for the whole line (OSM admin areas; Bosentino and Vigolo Vattaro): Regolamento cani, DCC 24 of 8 June 2017, Art. 6 c.2 a, a lead on streets and public places, at most 1.5 m in urban areas and places open to the public: lead line. No park, reserve or Natura 2000 site on the line (Trentino WFS). Roads: no tertiary or bigger road; quiet paved lanes 87% (2.5 km residential and 1.4 km unclassified, OSM), over the half-the-walk lanes limit, allowed on the owner’s call of 4 December 2026 (“Allow it”: a flat winter walk mostly on quiet paved lanes, 131 m of climb); the page says 54% asphalt and 42% road. OSM sac_scale: none mapped (T1). Grade Facile. The page recommends every month and calls the walk sunny, pleasant on fine days in early spring and late autumn; top 804 m: a winter walk. No Stato line or closure notice on the page or its conditions tab; the page asks walkers to follow the on-site signs for detours and danger areas after the 2018 Vaia storm: caution line. 53% of the line lies on the Piani di Bosentino loop of this batch and 5% on the live madonna-del-feles walk: not a duplicate. Photo: a route-33 signpost for the Madonna del Feles, Castel Vigolo and Bosentino on the lane up to the sanctuary, Mapillary, 3 m from the line.',
+    startLabel: 'The car park by the church of San Giuseppe in Bosentino, the published start',
+    guidance: {
+      mode: 'landmarks',
+      start: 'Start at the car park by the church of San Giuseppe in the centre of Bosentino, on the Altopiano della Vigolana, 3.2 km above the Calceranica roundabout; there is more parking by the commune sports hall. Trentino Trasporti bus 303 runs from Trento to Bosentino.',
+      sequence: 'From the car park by the church follow the signs for the sanctuary of the Madonna del Feles along the Via Crucis: in a little under half an hour you reach the little church that looks out over the Altopiano della Vigolana. The road, now gravel, goes on to Castel Vigolo nearby, a private home that cannot be visited. Walk on below the castle walls and down through a chestnut wood, then along Via al Castello towards the village of Vigolo Vattaro, past the playground on the right. Go on gently downhill to the junction with Via 21 Aprile and turn left there; at the junction with Via Canaletta turn left again onto the paved road that runs gently across the fields back into Bosentino, closing the loop.',
+      switches: 'The church of San Giuseppe in Bosentino; the Via Crucis up to the Madonna del Feles; the gravel road to Castel Vigolo; below the castle walls and down through the chestnut wood; Via al Castello into Vigolo Vattaro, past the playground; left at Via 21 Aprile; left again at Via Canaletta onto the paved road back across the fields to Bosentino.',
+    },
+    routeNumbers: 'No route number on the board’s page: the signs for the Santuario Madonna del Feles along the Via Crucis from Bosentino, the gravel road to Castel Vigolo, Via al Castello into Vigolo Vattaro and the paved road by Via Canaletta back to Bosentino.',
+    shapeNote: 'A loop, as APT Alpe Cimbra draws it: from Bosentino up to the Madonna del Feles and Castel Vigolo, down into Vigolo Vattaro and back across the fields (4.5 km, 1:22 h).',
+    elevationText: 'Official: 4.5 km, 131 m up and down, 1:22 h, Facile, between 674 m and 804 m (APT Alpe Cimbra on Outdooractive).',
+    photo: {
+      ...MLY, ...img('alpe-cimbra-38118346.jpg'),
+      key: '1228691812001200',
+      creator: 'giubar',
+      date: '1 June 2025',
+      distance: 3,
+      credit: 'A route-33 signpost for the Madonna del Feles, Castel Vigolo and Bosentino, on the lane up to the sanctuary, on the walk',
+      alt: 'A wooden post with two white-and-red direction signs for the Madonna del Feles, Castel Vigolo and Bosentino stands in front of a low dry-stone wall and tall summer grass',
+    },
+    shade: 25,
+    heat: 'moderate',
+    hazards: [
+      'The walk is mostly on quiet paved lanes (about 3.9 km) in and between Bosentino and Vigolo Vattaro, open to local cars: keep your dog on a short lead there',
+      'Since the 2018 Vaia storm the board asks walkers to follow the signs on the ground for detours and danger areas',
+      'The Altopiano della Vigolana’s dog regulation keeps dogs out of children’s play areas, like the playgrounds in Bosentino and Vigolo Vattaro beside the route',
+    ],
+    terrainType: 'Mostly quiet paved lanes, with a gravel road and a short woodland path',
+    shadeDesc: 'Mostly open and sunny; some shade in the chestnut wood below Castel Vigolo and at the picnic tables by the castle and the sanctuary.',
+    terrainDesc: 'A pleasant, gentle loop for families, even with a pushchair, mostly on quiet paved lanes between the villages of Bosentino and Vigolo Vattaro on the Altopiano della Vigolana. It climbs the Via Crucis to the little sanctuary of the Madonna del Feles, which looks out over the plateau, passes below the walls of Castel Vigolo, a private home, with a view over the saddle of Vigolo Vattaro, and comes back across the fields. It gets the sun all the way, which makes it pleasant on fine days in early spring and late autumn, and in winter when the lanes are clear.',
+    waterDesc: 'The page names no fountain; OSM maps drinking water by the church in Bosentino at the start, by the Madonna del Feles and in Vigolo Vattaro. There are picnic tables and shaded benches near Castel Vigolo and the sanctuary. Bring a bowl for your dog.',
+    tips: 'Park by the church in Bosentino or come by bus 303 from Trento: 4.5 km and 131 m of climb, about 1 h 22 as the board lists. Sunny all the way and open all year, a good short walk for a fine winter or spring day; bring a picnic for the tables by the castle or the sanctuary.',
+    desc: 'A short, sunny loop from Bosentino on the Altopiano della Vigolana, mostly on quiet paved lanes, up the Via Crucis to the Madonna del Feles, past Castel Vigolo and back across the fields from Vigolo Vattaro. 4.5 km, about 1 h 22, open all year.',
+    dogNotes: 'The walk is mostly on quiet paved lanes, open to local cars: keep your dog on a short lead there. The Altopiano della Vigolana’s dog regulation requires a lead on streets and in public places, at most 1.5 m in urban areas and places open to the public.',
+    sources: [
+      'Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (DCC 24 of 8 June 2017), Art. 6 c.2 a: dogs on a lead along streets and other public places, at most 1.5 m in urban areas and places open to the public; dogs barred from children’s play areas and sports areas',
+      'Roads: about 3.9 km of quiet paved lanes (87% of the walk), allowed for this flat winter walk on the owner’s call of 4 December 2026; no tertiary or bigger road',
+    ],
+    links: [{ label: 'Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (PDF), Art. 6', url: VIGOLANA_REG }],
+    season: { months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], source: { label: 'APT Alpe Cimbra, Da Bosentino a Castel Vigolo (Outdooractive, recommended months)', url: OA(38118346), accessedAt: '2026-12-04' } },
+    line: { km: 4.5, ascent: 131, time: '1:22' },
+    itName: 'Da Bosentino a Castel Vigolo',
+    it: {
+      gloss: 'un breve anello soleggiato dalla chiesa di San Giuseppe a Bosentino, per lo più su stradine asfaltate poco trafficate, su per la Via Crucis fino al santuario della Madonna del Feles, lungo una strada sterrata fino a Castel Vigolo, giù per un bosco di castagni fino a Vigolo Vattaro e ritorno tra i campi a Bosentino',
+      desc: 'Un breve anello soleggiato da Bosentino, sull’Altopiano della Vigolana, per lo più su stradine asfaltate poco trafficate, su per la Via Crucis fino alla Madonna del Feles, oltre Castel Vigolo e ritorno tra i campi da Vigolo Vattaro. 4,5 km, circa 1 h 22, percorribile tutto l’anno.',
+      tips: 'Parcheggia vicino alla chiesa di Bosentino o arriva con l’autobus 303 da Trento: 4,5 km e 131 m di dislivello, circa 1 h 22 come indica l’APT. Al sole per tutto il percorso e aperto tutto l’anno, una buona passeggiata breve per una bella giornata d’inverno o di primavera; porta un picnic per i tavoli vicino al castello o al santuario.',
+      terrainType: 'Per lo più stradine asfaltate poco trafficate, con una strada sterrata e un breve sentiero nel bosco',
+      shadeDesc: 'Per lo più scoperto e al sole; un po’ d’ombra nel bosco di castagni sotto Castel Vigolo e ai tavoli vicino al castello e al santuario.',
+      terrainDesc: 'Un piacevole anello in dolce pendenza per le famiglie, anche con il passeggino, per lo più su stradine asfaltate poco trafficate tra i paesi di Bosentino e Vigolo Vattaro, sull’Altopiano della Vigolana. Sale per la Via Crucis fino al santuario della Madonna del Feles, che domina l’altopiano, passa sotto le mura di Castel Vigolo, residenza privata, con vista sulla sella di Vigolo Vattaro, e torna attraverso la campagna. È al sole per tutto il percorso, il che lo rende gradevole nelle belle giornate d’inizio primavera e di tardo autunno, e d’inverno quando le strade sono sgombre.',
+      waterDesc: 'La pagina non indica fontane; OSM segna acqua potabile vicino alla chiesa di Bosentino alla partenza, alla Madonna del Feles e a Vigolo Vattaro. Ci sono tavoli e panchine all’ombra vicino a Castel Vigolo e al santuario. Porta una ciotola per il cane.',
+      dogNotes: 'Il percorso è per lo più su stradine asfaltate poco trafficate, aperte alle auto dei residenti: lì tieni il cane al guinzaglio corto. Il regolamento sui cani dell’Altopiano della Vigolana richiede il guinzaglio sulle vie e nei luoghi pubblici, lungo al massimo 1,5 m nei centri abitati e nei luoghi aperti al pubblico.',
+      startLabel: 'Il parcheggio vicino alla chiesa di San Giuseppe a Bosentino, la partenza ufficiale',
+      alt: 'Un palo di legno con due cartelli segnavia bianchi e rossi per la Madonna del Feles, Castel Vigolo e Bosentino davanti a un basso muro a secco e all’erba alta d’estate',
+      credit: 'Un cartello dell’itinerario 33 per la Madonna del Feles, Castel Vigolo e Bosentino, sulla stradina che sale al santuario, sul percorso',
+      start: 'Parti dal parcheggio vicino alla chiesa di San Giuseppe nel centro di Bosentino, sull’Altopiano della Vigolana, 3,2 km sopra la rotatoria di Calceranica; altri parcheggi sono vicino al palazzetto comunale. La linea 303 di Trentino Trasporti collega Trento a Bosentino.',
+      sequence: 'Dal parcheggio vicino alla chiesa segui le indicazioni per il santuario della Madonna del Feles lungo la Via Crucis: in poco meno di mezz’ora arrivi alla chiesetta che domina l’Altopiano della Vigolana. La strada, ora sterrata, prosegue fino al vicino Castel Vigolo, residenza privata non visitabile. Continua sotto le mura del castello e scendi attraverso un bosco di castagni, poi percorri Via al Castello in direzione di Vigolo Vattaro, oltre il parco giochi sulla destra. Prosegui in leggera discesa fino all’incrocio con Via 21 Aprile e lì svolta a sinistra; all’incrocio con Via Canaletta gira ancora a sinistra e imbocca la strada asfaltata che in dolce pendenza attraverso la campagna riporta nell’abitato di Bosentino, chiudendo l’anello.',
+      switches: 'La chiesa di San Giuseppe a Bosentino; la Via Crucis fino alla Madonna del Feles; la strada sterrata fino a Castel Vigolo; sotto le mura del castello e giù per il bosco di castagni; Via al Castello fino a Vigolo Vattaro, oltre il parco giochi; a sinistra in Via 21 Aprile; ancora a sinistra in Via Canaletta sulla strada asfaltata che torna tra i campi a Bosentino.',
+      hazards: [
+        'Il percorso è per lo più su stradine asfaltate poco trafficate (circa 3,9 km) a Bosentino, a Vigolo Vattaro e tra i due paesi, aperte alle auto dei residenti: lì tieni il cane al guinzaglio corto',
+        'Dopo la tempesta Vaia del 2018 l’APT chiede di seguire i cartelli sul posto per variazioni di percorso e aree pericolose',
+        'Il regolamento sui cani dell’Altopiano della Vigolana vieta l’accesso dei cani alle aree gioco per bambini, come i parchi giochi di Bosentino e di Vigolo Vattaro accanto al percorso',
+      ],
+    },
+  },
 ];
 
 for (const w of walks) {
@@ -440,9 +524,9 @@ for (const w of walks) {
 }
 
 module.exports = {
-  batch: 'APT Alpe Cimbra batch 1 (Belvedere, Forra del Lupo, Strada Nuova, Piani di Bosentino, Tomazol)',
+  batch: 'APT Alpe Cimbra batch 1 (Belvedere, Forra del Lupo, Strada Nuova, Piani di Bosentino, Tomazol, Castel Vigolo)',
   at: '2026-12-04T14:00:00.000Z',
   source: { ...CIMBRA, tag: 'tourist board', header: () => 'APT Alpe Cimbra batch 1, board walks on Outdooractive (queue row 42)' },
-  countNote: 'with five walks from APT Alpe Cimbra on the Folgaria, Lavarone and Vigolana plateaus: Gionghi – Belvedere, the Forra del Lupo to Forte Dosso delle Somme and Forte Belvedere down the Strada Nuova (one way on the board’s pages, walked there and back), and the Piani di Bosentino and Giro del Tomazol loops.',
+  countNote: 'with six walks from APT Alpe Cimbra on the Folgaria, Lavarone and Vigolana plateaus: Gionghi – Belvedere, the Forra del Lupo to Forte Dosso delle Somme and Forte Belvedere down the Strada Nuova (one way on the board’s pages, walked there and back), the Piani di Bosentino and Giro del Tomazol loops, and the short year-round loop from Bosentino to Castel Vigolo, mostly on quiet lanes.',
   walks,
 };

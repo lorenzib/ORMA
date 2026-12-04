@@ -64,6 +64,7 @@
     'bondone-viote-bocca-dei-vaioni': "Bocca dei Vaioni from the Viote del Bondone",
     'boniprati-malga-baite': "Boniprati and Malga Baite loop",
     'bormio-da-arnoga-al-rifugio-federico': "Arnoga – Rifugio Federico, Val Viola",
+    'bosentino-castel-vigolo': "From Bosentino to Castel Vigolo",
     'bosentino-madonna-del-feles': "The Madonna del Feles walk in the Parco delle Fratte",
     'breggia-gole-castel-san-pietro-morbio': "Breggia gorge from Castel San Pietro to Morbio Inferiore",
     'brentonico-cazzano': "Brentonico to Cazzano through the vineyards",

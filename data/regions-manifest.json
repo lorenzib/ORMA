@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:08:18.082Z",
+  "generatedAt": "2026-12-04T15:38:25.301Z",
   "regions": {
     "dolomites": {
-      "trailCount": 466,
-      "trails": "data/regions/dolomites-trails.js?v=255111217e72",
+      "trailCount": 467,
+      "trails": "data/regions/dolomites-trails.js?v=58357efc9123",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -471,6 +471,7 @@
         "forte-belvedere-strada-nuova-val-d-astico": "data/trail-details/forte-belvedere-strada-nuova-val-d-astico.js?v=2f6f82584896",
         "giro-dei-piani-di-bosentino": "data/trail-details/giro-dei-piani-di-bosentino.js?v=683c19ce3e0f",
         "giro-del-tomazol-lanzino": "data/trail-details/giro-del-tomazol-lanzino.js?v=4662c0e050b1",
+        "bosentino-castel-vigolo": "data/trail-details/bosentino-castel-vigolo.js?v=419eb645caef",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1378,6 +1379,7 @@
     "forte-belvedere-strada-nuova-val-d-astico": "dolomites",
     "giro-dei-piani-di-bosentino": "dolomites",
     "giro-del-tomazol-lanzino": "dolomites",
+    "bosentino-castel-vigolo": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2512,6 +2514,7 @@
     "forte-belvedere-strada-nuova-val-d-astico": "forte-belvedere-strada-nuova-val-d-astico",
     "giro-dei-piani-di-bosentino": "giro-dei-piani-di-bosentino",
     "giro-del-tomazol-lanzino": "giro-del-tomazol-lanzino",
+    "bosentino-castel-vigolo": "bosentino-castel-vigolo",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3313,6 +3316,7 @@
     "forte-belvedere-strada-nuova-val-d-astico": "forte-belvedere-strada-nuova-val-d-astico",
     "giro-dei-piani-di-bosentino": "giro-dei-piani-di-bosentino",
     "giro-del-tomazol-lanzino": "giro-del-tomazol-lanzino",
+    "bosentino-castel-vigolo": "bosentino-castel-vigolo",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

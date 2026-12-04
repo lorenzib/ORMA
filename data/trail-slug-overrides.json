@@ -3406,6 +3406,11 @@
       "name": "The Giro del Tomazol from Lanzino",
       "slug": "giro-del-tomazol-lanzino",
       "gloss": "route 6 from the colourful hamlet of Lanzino on the Lavarone plateau, along an easy forest road through the spruce woods to the Tomazol viewpoint over the Lago di Caldonazzo and the upper Valsugana, on to the Austro-Hungarian war cemetery of Slaghenaufi and back by Bertoldi"
+    },
+    "bosentino-castel-vigolo": {
+      "name": "From Bosentino to Castel Vigolo",
+      "slug": "bosentino-castel-vigolo",
+      "gloss": "a short, sunny loop from the church of San Giuseppe in Bosentino, mostly on quiet paved lanes, up the Via Crucis to the sanctuary of the Madonna del Feles, along a gravel road to Castel Vigolo, down through a chestnut wood into Vigolo Vattaro and back across the fields to Bosentino"
     }
   }
 }

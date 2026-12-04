@@ -568,13 +568,15 @@ describe('the existing-site verification boundary',()=>{
     // Then 794 and 792 with the first walks round Lienz: once round the
     // Tristacher See below the Lienz Dolomites, and the Ederplan round from
     // Stronach, which looks across at them.
-    // Then 799 and 797 with five walks from APT Alpe Cimbra on the
+    // Then 800 and 798 with six walks from APT Alpe Cimbra on the
     // Folgaria, Lavarone and Vigolana plateaus: Gionghi – Belvedere, the
     // Forra del Lupo to Forte Dosso delle Somme and Forte Belvedere down
     // the Strada Nuova (one way on the board’s pages, walked there and
-    // back), and the Piani di Bosentino and Giro del Tomazol loops.
-    expect(catalogue).toHaveLength(799);
-    expect(currentSiteTrails(catalogue)).toHaveLength(797);
+    // back), the Piani di Bosentino and Giro del Tomazol loops, and the
+    // short year-round loop from Bosentino to Castel Vigolo, mostly on
+    // quiet lanes.
+    expect(catalogue).toHaveLength(800);
+    expect(currentSiteTrails(catalogue)).toHaveLength(798);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -843,6 +843,30 @@
         "highPoint": 2131
       }
     },
+    "bosentino-castel-vigolo": {
+      "highPoint": 793,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "APT Alpe Cimbra, Da Bosentino a Castel Vigolo (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/38118346",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
     "bosentino-madonna-del-feles": {
       "highPoint": 897,
       "snow": {

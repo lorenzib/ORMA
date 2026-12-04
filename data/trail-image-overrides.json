@@ -989,6 +989,23 @@
       }
     },
     {
+      "id": "bosentino-castel-vigolo",
+      "approvedReviewId": "mapillary-bosentino-castel-vigolo-on-route",
+      "approvedAt": "2026-12-04T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpe-cimbra-38118346.jpg",
+        "heroImage": "images/trails/alpe-cimbra-38118346.jpg",
+        "imageAlt": "A wooden post with two white-and-red direction signs for the Madonna del Feles, Castel Vigolo and Bosentino stands in front of a low dry-stone wall and tall summer grass",
+        "imageCredit": "A route-33 signpost for the Madonna del Feles, Castel Vigolo and Bosentino, on the lane up to the sanctuary, on the walk",
+        "imageCreditText": "A route-33 signpost for the Madonna del Feles, Castel Vigolo and Bosentino, on the lane up to the sanctuary, on the walk by giubar",
+        "imageCreator": "giubar",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1228691812001200",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "bosentino-madonna-del-feles",
       "approvedReviewId": "mapillary-bosentino-madonna-del-feles-on-route",
       "approvedAt": "2026-12-02T14:00:00.000Z",

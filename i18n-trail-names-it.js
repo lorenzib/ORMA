@@ -62,6 +62,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "bondone-viote-bocca-dei-vaioni": "Bocca dei Vaioni dalle Viote del Bondone",
   "boniprati-malga-baite": "Giro del Belvedere: Boniprati e Malga Baite",
   "bormio-da-arnoga-al-rifugio-federico": "Arnoga – Rifugio Federico, Val Viola",
+  "bosentino-castel-vigolo": "Da Bosentino a Castel Vigolo",
   "bosentino-madonna-del-feles": "Il percorso della Madonna del Feles nel Parco delle Fratte",
   "breggia-gole-castel-san-pietro-morbio": "Le Gole della Breggia da Castel San Pietro a Morbio Inferiore",
   "brentonico-cazzano": "Da Brentonico a Cazzano tra i vigneti",
