@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "osttirol-tristachersee-runde",
   "name": "Round the Tristacher See",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T11:25:44.770Z",
+  "version": "2026.12.04-beta.2",
+  "generatedAt": "2026-12-04T11:46:52.734Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 185008,
+  "packageBytes": 185091,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.80253,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Round the Tristacher See safety information",
       "url": "safety.json",
-      "bytes": 2018,
-      "sha256": "2ceb060dd22eaa8d9a92840f5bcbd73c5c0e1e4f5084ae67d5a4aa2ea958ea50"
+      "bytes": 2101,
+      "sha256": "cf9737b00971021c7103708a1323a7b99ef974afc8ea60059ff938e2686d427c"
     }
   ]
 }
