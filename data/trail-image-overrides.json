@@ -2417,6 +2417,23 @@
       }
     },
     {
+      "id": "faak-burgarena-finkenstein",
+      "approvedReviewId": "mapillary-faak-burgarena-finkenstein-on-route",
+      "approvedAt": "2026-12-04T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/faak-burgarena-park-path.jpg",
+        "heroImage": "images/trails/faak-burgarena-park-path.jpg",
+        "imageAlt": "A pale gravel path leading through a sunny park of tall green trees, with a wooden bench on the right beside the path",
+        "imageCredit": "A gravel path under the trees in Faak, near the start",
+        "imageCreditText": "A gravel path under the trees in Faak, near the start by alesarrett",
+        "imageCreator": "alesarrett",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1446065209885689",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "fassa-alpe-di-fuciade",
       "approvedReviewId": "commons-fassa-alpe-di-fuciade-on-route",
       "approvedAt": "2026-10-26T15:00:00.000Z",
@@ -12874,6 +12891,57 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_from_%22Berggasthaus_Beverin%22_in_the_morning_to_the_Alps..._weather_excellent_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "villach-hundsmarhof",
+      "approvedReviewId": "commons-villach-hundsmarhof-on-route",
+      "approvedAt": "2026-12-04T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/villach-hundsmarhof-winter-path.jpg",
+        "heroImage": "images/trails/villach-hundsmarhof-winter-path.jpg",
+        "imageAlt": "A cleared track between banks of deep snow, with a yellow signpost on the left and a wooden hut at the edge of a dark spruce forest under a deep blue sky",
+        "imageCredit": "The walk to the Hundsmarhof in winter, at about 990 m",
+        "imageCreditText": "The walk to the Hundsmarhof in winter, at about 990 m by Naturpuur",
+        "imageCreator": "Naturpuur",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wanderweg_zum_Almgasthof_%22Hundsmarhof%22,_Villach,_K%C3%A4rnten,_%C3%96sterreich.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "villach-warmbad-archaeology-trail",
+      "approvedReviewId": "commons-villach-warmbad-archaeology-trail-on-route",
+      "approvedAt": "2026-12-04T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/villach-warmbad-tscheltschnigkogel-path.jpg",
+        "heroImage": "images/trails/villach-warmbad-tscheltschnigkogel-path.jpg",
+        "imageAlt": "A narrow earth path through a sunny deciduous forest, beside a low line of old stones overgrown with moss and young green plants",
+        "imageCredit": "The path past the old walls of the hilltop settlement on the Tscheltschnigkogel",
+        "imageCreditText": "The path past the old walls of the hilltop settlement on the Tscheltschnigkogel by Niki.L",
+        "imageCreator": "Niki.L",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Tscheltschnigkogel_04.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "villach-warmbad-birkenhain",
+      "approvedReviewId": "mapillary-villach-warmbad-birkenhain-on-route",
+      "approvedAt": "2026-12-04T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/villach-warmbad-trinity-chapel.jpg",
+        "heroImage": "images/trails/villach-warmbad-trinity-chapel.jpg",
+        "imageAlt": "A small pale yellow chapel with a pointed bell turret and a round window, at the top of a few steps on a gravel square, surrounded by tall green trees",
+        "imageCredit": "The Holy Trinity chapel at Warmbad, on the way back",
+        "imageCreditText": "The Holy Trinity chapel at Warmbad, on the way back by Hans0603",
+        "imageCreator": "Hans0603",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=492013873782969",
         "imageSourceType": "licensed-source"
       }
     },

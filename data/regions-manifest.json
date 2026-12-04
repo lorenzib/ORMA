@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:10:11.146Z",
+  "generatedAt": "2026-12-04T15:37:49.800Z",
   "regions": {
     "dolomites": {
       "trailCount": 461,
@@ -783,8 +783,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 44,
-      "trails": "data/regions/tyrol-trails.js?v=e80ca62be903",
+      "trailCount": 48,
+      "trails": "data/regions/tyrol-trails.js?v=10779a0e0278",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -829,7 +829,11 @@
         "seefeld-wanderung-zum-hochleithenkopf": "data/trail-details/seefeld-wanderung-zum-hochleithenkopf.js?v=ce856931524b",
         "seefeld-w18-winterwanderung-wildmoos": "data/trail-details/seefeld-w18-winterwanderung-wildmoos.js?v=f9b02612988d",
         "osttirol-tristachersee-runde": "data/trail-details/osttirol-tristachersee-runde.js?v=c4d967765803",
-        "lienz-ederplan-runde-stronach": "data/trail-details/lienz-ederplan-runde-stronach.js?v=bb4462834ec6"
+        "lienz-ederplan-runde-stronach": "data/trail-details/lienz-ederplan-runde-stronach.js?v=bb4462834ec6",
+        "villach-hundsmarhof": "data/trail-details/villach-hundsmarhof.js?v=112c0ad4b058",
+        "villach-warmbad-birkenhain": "data/trail-details/villach-warmbad-birkenhain.js?v=ced013e60539",
+        "faak-burgarena-finkenstein": "data/trail-details/faak-burgarena-finkenstein.js?v=b942e8389147",
+        "villach-warmbad-archaeology-trail": "data/trail-details/villach-warmbad-archaeology-trail.js?v=f6e538f76bfc"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1642,6 +1646,10 @@
     "seefeld-w18-winterwanderung-wildmoos": "tyrol",
     "osttirol-tristachersee-runde": "tyrol",
     "lienz-ederplan-runde-stronach": "tyrol",
+    "villach-hundsmarhof": "tyrol",
+    "villach-warmbad-birkenhain": "tyrol",
+    "faak-burgarena-finkenstein": "tyrol",
+    "villach-warmbad-archaeology-trail": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2497,6 +2505,10 @@
     "seefeld-w18-winterwanderung-wildmoos": "w18-winterwanderung-schlagweg-rauthgatter-wildmoos",
     "osttirol-tristachersee-runde": "tristachersee-runde",
     "lienz-ederplan-runde-stronach": "ederplan-runde-vom-parkplatz-stronach",
+    "villach-hundsmarhof": "hundsmarhof",
+    "villach-warmbad-birkenhain": "warmbad-birkenhainrunde",
+    "faak-burgarena-finkenstein": "burgarena-finkenstein",
+    "villach-warmbad-archaeology-trail": "archaeologie-pfad-warmbad",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3293,6 +3305,10 @@
     "w18-winterwanderung-schlagweg-rauthgatter-wildmoos": "seefeld-w18-winterwanderung-wildmoos",
     "tristachersee-runde": "osttirol-tristachersee-runde",
     "ederplan-runde-vom-parkplatz-stronach": "lienz-ederplan-runde-stronach",
+    "hundsmarhof": "villach-hundsmarhof",
+    "warmbad-birkenhainrunde": "villach-warmbad-birkenhain",
+    "burgarena-finkenstein": "faak-burgarena-finkenstein",
+    "archaeologie-pfad-warmbad": "villach-warmbad-archaeology-trail",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

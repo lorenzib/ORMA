@@ -568,8 +568,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 794 and 792 with the first walks round Lienz: once round the
     // Tristacher See below the Lienz Dolomites, and the Ederplan round from
     // Stronach, which looks across at them.
-    expect(catalogue).toHaveLength(794);
-    expect(currentSiteTrails(catalogue)).toHaveLength(792);
+    // Then 798 and 796 with the first walks round Villach and the Faaker
+    // See: the Hundsmarhof on the Villacher Alpe, the Birkenhain loop and
+    // the archaeology trail at Warmbad, and the Burgarena loop from Faak.
+    expect(catalogue).toHaveLength(798);
+    expect(currentSiteTrails(catalogue)).toHaveLength(796);
   });
 
   test('requires the artwork the public trail page needs',()=>{
