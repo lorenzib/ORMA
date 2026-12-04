@@ -125,6 +125,8 @@ function regionFor(legacy){
       ? { id: 'tyrol', name: 'Tyrol & Carinthia', countryCode: 'AT' }
     : legacy.region === 'switzerland'
       ? { id: 'switzerland', name: 'Switzerland', countryCode: 'CH' }
+    : legacy.region === 'bavaria'
+      ? { id: 'bavaria', name: 'Bavarian Alps', countryCode: 'DE' }
       : { id: 'dolomites', name: 'Dolomites', countryCode: 'IT' };
   if(legacy.valley){
     region.id = slugify(legacy.valley) || region.id;
