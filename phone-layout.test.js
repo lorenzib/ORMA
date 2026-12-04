@@ -14,6 +14,15 @@ describe('phone layouts', () => {
     expect(html).toMatch(/#browseChipRow\{display:contents;\}/);
   });
 
+  test('no chip sits off the side of the screen: the rows wrap instead of scrolling', () => {
+    const trails = read('browse-trails.html');
+    expect(trails).toContain('#browseTools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-start;overflow:visible;padding:4px 16px;}');
+    const home = read('homepage-editorial.css');
+    const row = home.match(/html:not\(\.orma-app\) #returningCustomerHomepage #liToolbar \.li-chipscroll\{([^}]*)\}/)[1];
+    expect(row).toContain('flex-wrap:wrap;');
+    expect(row).not.toContain('overflow-x');
+  });
+
   test('Area and the chip menus open as bottom sheets, with room for the Country list', () => {
     const css = read('styles.css');
     expect(css).toMatch(/html body :is\(\.browse-area-panel,\.browse-chipmenu__list\)\{\s*position:fixed;top:auto;right:0;bottom:0;left:0;/);

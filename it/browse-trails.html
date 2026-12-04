@@ -342,11 +342,12 @@
     .browse-design-head .browse-dogline{margin-left:auto;font-size:13px;text-align:right;}
     .browse-dogline .orma-icon{display:none;}
     .browse-primary-controls{margin:6px -16px 0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;}
-    #browseTools{display:grid;grid-auto-flow:column;grid-auto-columns:max-content;grid-template-rows:auto auto;gap:8px;align-items:center;justify-content:start;overflow-x:auto;scrollbar-width:none;padding:4px 16px;}
-    #browseTools::-webkit-scrollbar{display:none;}
-    #browseTools>.browse-search-group{grid-row:1;grid-column:1 / span 6;position:sticky;left:0;width:calc(100vw - 32px);}
+    #browseTools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-start;overflow:visible;padding:4px 16px;}
+    /* Every chip stays on screen: the row wraps, it never scrolls sideways
+       (owner, 4 Dec). */
+    #browseTools>.browse-search-group{order:0;flex:1 1 100%;}
     #browseChipRow{display:contents;}
-    #browseTools>*:not(.browse-search-group),#browseChipRow>*{grid-row:2;}
+    #browseTools>*:not(.browse-search-group),#browseChipRow>*{flex:none;}
     #browseTools>#browseFiltersWrap{order:1;flex:none;}
     #browseSeasonChip{order:2;}
     #browseTools>.browse-area-wrap{order:3;}
