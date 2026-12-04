@@ -43,34 +43,6 @@
       .map-hazard-report-btn{position:absolute;right:14px;bottom:14px;z-index:9;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:9px 14px;border:1px solid rgba(156,58,37,.22);border-radius:11px;background:rgba(255,255,255,.96);color:#8f3827;box-shadow:0 6px 18px rgba(35,53,40,.2);font:800 12px/1.2 Inter,sans-serif;cursor:pointer}
       .map-hazard-report-btn:hover{border-color:#9c3a25;background:#fff}
       .map-hazard-report-btn[aria-busy="true"]{cursor:wait;opacity:.72}
-      .orma-hazard-report{position:absolute;top:58px;right:14px;z-index:18;width:min(370px,calc(100% - 28px));max-height:calc(100% - 74px);overflow:auto;padding:16px;border:1px solid rgba(46,64,52,.16);border-radius:15px;background:rgba(255,255,255,.98);box-shadow:0 16px 42px rgba(23,42,28,.28);color:#2e4034;backdrop-filter:blur(10px)}
-      .orma-hazard-report[hidden]{display:none}
-      .orma-hazard-report__head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
-      .orma-hazard-report__head strong{font:700 18px/1.15 'Bricolage Grotesque',sans-serif}
-      .orma-hazard-report__close{width:32px;height:32px;border:0;border-radius:50%;background:#f2efe5;color:#2e4034;font:700 18px/1 Inter,sans-serif;cursor:pointer}
-      .orma-hazard-report__intro{margin:0 0 12px;color:#66766b;font-size:12px;line-height:1.45}
-      .orma-hazard-report__step{display:block;margin:12px 0 7px;color:#3e7a91;font-size:10px;font-weight:850;letter-spacing:.1em;text-transform:uppercase}
-      .orma-hazard-report__choices{display:grid;grid-template-columns:1fr 1fr;gap:7px}
-      .orma-hazard-report__choice{min-height:44px;padding:9px 10px;border:1px solid #d8d4c8;border-radius:10px;background:#fff;color:#2e4034;font:700 11.5px/1.25 Inter,sans-serif;text-align:left;cursor:pointer}
-      .orma-hazard-report__choice[aria-pressed="true"]{border-color:#3e7a91;background:#eaf3f5;color:#285f73;box-shadow:inset 0 0 0 1px #3e7a91}
-      .orma-hazard-report__place{display:grid;gap:8px;padding:11px;border:1px solid #e4e0d3;border-radius:12px;background:#faf8f1}
-      .orma-hazard-report__place summary{cursor:pointer;font-size:11.5px;font-weight:750}
-      .orma-hazard-report__place-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-      .orma-hazard-report__place button{padding:8px 11px;border:1px solid #c9bfae;border-radius:9px;background:#fff;color:#2e4034;font:750 11.5px Inter,sans-serif;cursor:pointer}
-      .orma-hazard-report__place button.is-placing{border-color:#b9582e;background:#fff2e6;color:#8a3f1f}
-      .orma-hazard-report__skip{border:0!important;background:transparent!important;color:#66766b!important;text-decoration:underline}
-      .orma-hazard-report__where{margin:0;font-size:11.5px;line-height:1.45;color:#66766b}
-      .orma-hazard-report__where.is-off{color:#8a2f24;font-weight:650}
-      .orma-hazard-report form{display:grid;gap:9px;margin-top:2px}
-      .orma-hazard-report form[hidden]{display:none}
-      .orma-hazard-report label{display:grid;gap:4px;font-size:11.5px;font-weight:750;color:#2e4034}
-      .orma-hazard-report select,.orma-hazard-report textarea,.orma-hazard-report input{box-sizing:border-box;width:100%;padding:9px 10px;border:1px solid #cfc6b7;border-radius:9px;background:#fff;color:#2e4034;font:inherit;font-size:12.5px}
-      .orma-hazard-report textarea{min-height:68px;resize:vertical}
-      .orma-hazard-report__note{margin:0;color:#66766b;font-size:10.5px;line-height:1.45}
-      .orma-hazard-report__submit{min-height:40px;border:0;border-radius:10px;background:#2e4034;color:#fff;font:800 12px Inter,sans-serif;cursor:pointer}
-      .orma-hazard-report__submit:disabled{cursor:wait;opacity:.68}
-      .orma-hazard-report__status{margin:0;font-size:11.5px;line-height:1.45}
-      .orma-hazard-report__status.is-error{color:#8a2f24}
       .orma-hazard-pin,.orma-reported-hazard-pin{width:24px;height:24px;display:grid;place-items:center;border-radius:50%;border:2px solid #fff;background:#b9582e;color:#fff;box-shadow:0 3px 9px rgba(0,0,0,.34);cursor:grab}
       .orma-reported-hazard-pin{width:26px;height:26px;cursor:pointer}
       .orma-hazard-pending,.orma-reported-hazard{display:flex;gap:11px;align-items:flex-start;padding:12px 13px;border:1px solid #ede9dd;border-radius:12px;background:#faf8f1}
@@ -115,26 +87,29 @@
       @media(max-width:700px){
         .map-hazard-report-btn{right:12px;bottom:60px;min-height:38px;padding:8px 11px}
         .trail-map-box.hike-status-visible .map-hazard-report-btn{bottom:60px}
-        .orma-hazard-report{position:fixed;top:auto;right:8px;bottom:max(8px,env(safe-area-inset-bottom));left:8px;width:auto;max-height:min(76vh,620px);padding:14px;border-radius:18px}
-        .orma-hazard-report__choices{grid-template-columns:1fr}
         .trail-map-box.map-fs .map-hazard-report-btn{right:max(12px,env(safe-area-inset-right));bottom:calc(max(12px,env(safe-area-inset-bottom)) + 48px)}
       }`;
     document.head.appendChild(style);
   }
 
-  // Built when the form opens, so the labels come out in the page's language.
-  const hazardKinds = () => [
-    ['closure',tx('Trail or path closed')],
-    ['route-damage',tx('Damaged path, bridge or crossing')],
-    ['livestock',tx('Livestock or guardian dogs')],
-    ['water',tx('Water crossing or missing water')],
-    ['snow-or-ice',tx('Snow or ice')],
-    ['rockfall',tx('Rockfall or landslide')],
-    ['other',tx('Something else')],
+  // The five things a walker reports, each sent as one of the categories the
+  // checking team files reports under. Built when the pop-up opens, so the
+  // labels come out in the page's language.
+  const hazardTiles = () => [
+    ['route-damage','print:rough-ground',tx('Trail damage'),tx('Washout, rockfall, fallen tree, collapsed bridge')],
+    ['livestock','print:livestock',tx('Livestock or guardian dogs'),tx('Grazing animals, loose guardian dogs, new fencing')],
+    ['water','print:water',tx('Water source dried up'),tx('A fountain, stream or trough no longer running')],
+    ['closure','print:plants',tx('Overgrown or blocked'),tx('Vegetation, snow or debris blocking the path')],
+    ['other','line:report',tx('Something else'),tx('Anything not covered above')],
+  ];
+  // Sent in English, because the checking team reads it; shown translated.
+  const hazardSeverities = () => [
+    ['Minor',tx('Minor')],
+    ['Moderate',tx('Moderate')],
+    ['Blocks the route',tx('Blocks the route')],
   ];
 
   let reportController = null;
-  let pendingOpen = false;
   let reportedHazards = [];
   let reportedMarkers = [];
   let trailSummary = null;
@@ -166,182 +141,441 @@
       <small>${tx('Only you can see this pending status. Other walkers see the hazard only after vetting.')}</small></div>
     </article>`;
     window.dispatchEvent(new CustomEvent('orma-hazards-changed'));
-    const section = document.getElementById('td2Hazards');
-    if(section && section.scrollIntoView) section.scrollIntoView({ behavior:'smooth', block:'center' });
   }
 
-  function createReportController(context, trail, mapButton){
-    const locator = window.OrmaHazardLocation;
-    const map = context.map;
-    const path = context.trail.path;
-    if(!locator || !map || !Array.isArray(path) || path.length < 2) return null;
+  // The hazard report is a pop-up over the trail page in two short steps:
+  // what it is, then how serious, where and when. "Where" is one of three
+  // ways (owner, 4 Dec): the reader's own position, a pin on a small drawing
+  // of the route inside the pop-up, or a few words.
+  function createReportController(mapButton){
+    const popups = window.OrmaPopup;
+    if(!popups) return null;
 
-    let panel = null;
-    let marker = null;
+    let handle = null;
     let placed = null;
-    let placing = false;
+    // Kept if the reader closes by accident; cleared once the report is sent.
+    const freshDraft = () => ({ kind:'', severity:'Moderate', whereMode:'', where:'', seen:'today', seenDate:'', note:'', photos:[] });
+    let draft = freshDraft();
 
-    function removeMarker(){
-      if(marker) marker.remove();
-      marker = null;
-      placed = null;
+    // The route line and the locator, when this page has them. The line
+    // arrives with the map, which loads lazily.
+    function routeContext(){
+      const context = mapContext();
+      const locator = window.OrmaHazardLocation;
+      return context && locator && context.trail.path.length >= 2
+        ? { path:context.trail.path, locator } : null;
+    }
+    // The page fills its heading in after this script first runs, so the
+    // name is read when the pop-up needs it.
+    function trailInfo(){
+      const context = mapContext();
+      if(context && context.trail) return context.trail;
+      const heading = document.getElementById('trailName') || document.querySelector('main h1') || document.querySelector('h1');
+      const summary = trailSummary || {};
+      return { id:summary.id, area:summary.area, name:(heading && heading.textContent.trim()) || summary.name };
     }
 
-    function setPlacing(on){
-      placing = on;
-      if(!panel) return;
-      const button = panel.querySelector('[data-hazard-place]');
-      if(button){
-        button.classList.toggle('is-placing', on);
-        button.textContent = on ? tx('Tap the trail line now') : (placed ? tx('Move the pin') : tx('Place on map'));
+    const isoDay = offset => {
+      const day = new Date();
+      day.setDate(day.getDate() - offset);
+      return `${day.getFullYear()}-${String(day.getMonth() + 1).padStart(2, '0')}-${String(day.getDate()).padStart(2, '0')}`;
+    };
+    function observedOn(){
+      if(draft.seen === 'yesterday') return isoDay(1);
+      if(draft.seen === 'earlier') return draft.seenDate || isoDay(2);
+      return isoDay(0);
+    }
+
+    // ---- the small drawing of the route --------------------------------
+    const SKETCH_W = 400, SKETCH_H = 150, SKETCH_PAD = 18;
+    let sketch = null;
+    function buildSketch(path){
+      const points = path.map(pair => ({ lat:Number(pair[0]), lng:Number(pair[1]) }))
+        .filter(item => Number.isFinite(item.lat) && Number.isFinite(item.lng));
+      if(points.length < 2) return null;
+      const lats = points.map(item => item.lat), lngs = points.map(item => item.lng);
+      const minLat = Math.min(...lats), maxLat = Math.max(...lats);
+      const minLng = Math.min(...lngs), maxLng = Math.max(...lngs);
+      const squeeze = Math.max(0.01, Math.cos(((minLat + maxLat) / 2) * Math.PI / 180));
+      const spanX = Math.max(1e-9, (maxLng - minLng) * squeeze), spanY = Math.max(1e-9, maxLat - minLat);
+      const scale = Math.min((SKETCH_W - (2 * SKETCH_PAD)) / spanX, (SKETCH_H - (2 * SKETCH_PAD)) / spanY);
+      const left = (SKETCH_W - (spanX * scale)) / 2, top = (SKETCH_H - (spanY * scale)) / 2;
+      const project = item => ({ x:left + ((item.lng - minLng) * squeeze * scale), y:top + ((maxLat - item.lat) * scale) });
+      return { points, drawn:points.map(project), project };
+    }
+    // The point of the route nearest to a place in the drawing.
+    function nearestOnSketch(x, y){
+      let best = null;
+      for(let index = 0; index < sketch.drawn.length - 1; index += 1){
+        const a = sketch.drawn[index], b = sketch.drawn[index + 1];
+        const dx = b.x - a.x, dy = b.y - a.y;
+        const length = (dx * dx) + (dy * dy);
+        const along = length > 0 ? Math.max(0, Math.min(1, (((x - a.x) * dx) + ((y - a.y) * dy)) / length)) : 0;
+        const px = a.x + (dx * along), py = a.y + (dy * along);
+        const distance = ((x - px) ** 2) + ((y - py) ** 2);
+        if(!best || distance < best.distance) best = { index, along, distance };
       }
-      const canvas = map.getCanvas && map.getCanvas();
-      if(canvas) canvas.style.cursor = on ? 'crosshair' : '';
+      const start = sketch.points[best.index], end = sketch.points[best.index + 1];
+      return { lat:start.lat + ((end.lat - start.lat) * best.along), lng:start.lng + ((end.lng - start.lng) * best.along) };
+    }
+    // The coordinate a given distance along the route, for the arrow keys.
+    function coordinateAtKm(km, context){
+      let left = Math.max(0, km) * 1000;
+      for(let index = 0; index < sketch.points.length - 1; index += 1){
+        const start = sketch.points[index], end = sketch.points[index + 1];
+        const length = context.locator.metresBetween(start, end);
+        if(left <= length || index === sketch.points.length - 2){
+          const along = length > 0 ? Math.min(1, left / length) : 0;
+          return { lat:start.lat + ((end.lat - start.lat) * along), lng:start.lng + ((end.lng - start.lng) * along) };
+        }
+        left -= length;
+      }
+      return sketch.points[sketch.points.length - 1];
     }
 
-    function armMapTap(){
-      if(!placing || !map.once) return;
-      map.once('click', event => {
-        if(!placing) return;
-        place(event.lngLat);
-      });
+    function setPlaced(coordinate){
+      const context = routeContext();
+      if(!context) return null;
+      const located = context.locator.locateOnRoute(coordinate, context.path);
+      if(located && located.onRoute) placed = located;
+      return located;
     }
 
-    function place(coordinate){
-      const located = locator.locateOnRoute(coordinate, path);
-      if(!located || !panel) return;
-      const where = panel.querySelector('[data-hazard-where]');
-      if(!located.onRoute){
-        placed = null;
-        where.classList.add('is-off');
-        where.textContent = tx('That point is about {metres} m from this trail. Tap the trail line instead.', { metres:located.offRouteM });
-        setPlacing(true);
-        armMapTap();
+    // What shows under the three "where" choices, and the state of Submit.
+    function paintWhere(){
+      if(!handle) return;
+      const body = handle.body;
+      const context = routeContext();
+      const chips = body.querySelector('[data-hazard-where-mode]');
+      if(!chips) return;
+      // Position and pin need the route line; until it is here, words only.
+      chips.querySelectorAll('[data-mode="here"],[data-mode="map"]').forEach(chip => { chip.hidden = !context; });
+      if(!draft.whereMode) draft.whereMode = context ? 'map' : 'words';
+      if(!context && draft.whereMode !== 'words') draft.whereMode = 'words';
+      chips.querySelectorAll('[data-mode]').forEach(chip =>
+        chip.setAttribute('aria-pressed', String(chip.dataset.mode === draft.whereMode)));
+      body.querySelector('[data-hazard-where-words]').hidden = draft.whereMode !== 'words';
+      const mapPane = body.querySelector('[data-hazard-where-map]');
+      mapPane.hidden = draft.whereMode !== 'map';
+      const herePane = body.querySelector('[data-hazard-where-here]');
+      herePane.hidden = draft.whereMode !== 'here';
+
+      if(context && draft.whereMode === 'map'){
+        if(!sketch) sketch = buildSketch(context.path);
+        const svg = mapPane.querySelector('svg');
+        if(sketch && !svg.dataset.drawn){
+          svg.dataset.drawn = 'true';
+          const line = sketch.drawn.map(item => `${item.x.toFixed(1)},${item.y.toFixed(1)}`).join(' ');
+          const start = sketch.drawn[0];
+          svg.innerHTML = `<polyline points="${line}" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            <polyline points="${line}" fill="none" stroke="#C2542D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="${start.x.toFixed(1)}" cy="${start.y.toFixed(1)}" r="5" fill="#2E4034" stroke="#fff" stroke-width="2"/>
+            <g data-hazard-pin display="none"><circle r="11" fill="#9C3A25" stroke="#fff" stroke-width="2.5"/><text y="4.5" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-size="13" font-weight="800">!</text></g>`;
+        }
+        const pin = svg.querySelector('[data-hazard-pin]');
+        if(pin && sketch){
+          if(placed){
+            const at = sketch.project(placed);
+            pin.setAttribute('transform', `translate(${at.x.toFixed(1)} ${at.y.toFixed(1)})`);
+            pin.removeAttribute('display');
+          } else pin.setAttribute('display', 'none');
+        }
+        mapPane.querySelector('[data-hazard-where]').textContent = placed
+          ? context.locator.describeLocation(placed)
+          : tx('Tap the line where you saw it.');
+        svg.setAttribute('aria-valuetext', placed ? context.locator.describeLocation(placed) : tx('No pin yet'));
+      }
+
+      const submit = handle.foot.querySelector('[data-hazard-submit]');
+      const why = handle.foot.querySelector('[data-hazard-why]');
+      if(submit){
+        const ready = draft.whereMode === 'words' ? !!draft.where.trim() : !!placed;
+        submit.disabled = !ready;
+        if(why){
+          why.hidden = ready;
+          why.textContent = draft.whereMode === 'map' ? tx('Tap the line to send.')
+            : draft.whereMode === 'here' ? tx('Your position is needed to send.')
+            : tx('Say where it is to send.');
+        }
+      }
+    }
+
+    // "Where I am now": the reader's position, if it is on this trail.
+    function useMyPosition(){
+      const status = handle && handle.body.querySelector('[data-hazard-here-status]');
+      if(!status) return;
+      placed = null;
+      status.classList.remove('is-off');
+      const refuse = message => { status.classList.add('is-off'); status.textContent = message; paintWhere(); };
+      if(!(navigator.geolocation && typeof navigator.geolocation.getCurrentPosition === 'function')){
+        refuse(tx('This device cannot share its position. Pick on the map or describe it instead.'));
         return;
       }
-      placed = located;
-      where.classList.remove('is-off');
-      where.textContent = tx('{place}. Drag the pin to fine-tune it.', { place:locator.describeLocation(located) });
-      const point = [located.lng, located.lat];
-      if(marker) marker.setLngLat(point);
-      else {
-        const element = document.createElement('div');
-        element.className = 'orma-hazard-pin';
-        element.innerHTML = '<span aria-hidden="true">!</span>';
-        marker = new maplibregl.Marker({ element, draggable:true }).setLngLat(point).addTo(map);
-        marker.on('dragend', () => place(marker.getLngLat()));
-      }
-      setPlacing(false);
+      status.textContent = tx('Finding your position…');
+      paintWhere();
+      navigator.geolocation.getCurrentPosition(position => {
+        if(!handle || draft.whereMode !== 'here') return;
+        const located = setPlaced({ lat:position.coords.latitude, lng:position.coords.longitude });
+        if(!located){ refuse(tx('Your position could not be matched to this trail.')); return; }
+        if(!located.onRoute){
+          refuse(located.offRouteM >= 1000
+            ? tx('You are about {km} km from this trail. Pick on the map or describe it instead.', { km:Math.round(located.offRouteM / 1000) })
+            : tx('You are about {metres} m from this trail. Pick on the map or describe it instead.', { metres:located.offRouteM }));
+          return;
+        }
+        const context = routeContext();
+        status.textContent = tx('Using your position: {place}.', { place:context.locator.describeLocation(located) });
+        paintWhere();
+      }, () => refuse(tx('Your position is not available. Pick on the map or describe it instead.')),
+      { enableHighAccuracy:true, timeout:10000, maximumAge:60000 });
     }
 
-    function skipLocation(){
-      removeMarker();
-      setPlacing(false);
-      const where = panel.querySelector('[data-hazard-where]');
-      where.classList.remove('is-off');
-      where.textContent = tx('No map position will be attached. You can still describe where it was below.');
-    }
-
-    function close(){
-      setPlacing(false);
-      removeMarker();
-      if(panel) panel.remove();
-      panel = null;
-      if(mapButton) mapButton.hidden = false;
-    }
-
-    function open(){
-      if(panel){ panel.hidden = false; return; }
-      const mapBox = document.getElementById('trailMapBox');
-      if(!mapBox) return;
-      panel = document.createElement('section');
-      panel.className = 'orma-hazard-report';
-      panel.setAttribute('role', 'dialog');
-      panel.setAttribute('aria-modal', 'false');
-      panel.setAttribute('aria-labelledby', 'ormaHazardReportTitle');
-      panel.innerHTML = `
-        <div class="orma-hazard-report__head"><strong id="ormaHazardReportTitle">${tx('Report a hazard')}</strong><button type="button" class="orma-hazard-report__close" data-hazard-close aria-label="${tx('Close hazard report')}">×</button></div>
-        <p class="orma-hazard-report__intro">${tx('A quick report helps the next walker. ORMA checks it before anyone else sees it.')}</p>
-        <form>
-          <label>${tx('What did you see?')}</label>
-          <div class="orma-hazard-report__choices" data-hazard-choices>${hazardKinds().map(([value,label]) => `<button type="button" class="orma-hazard-report__choice" data-hazard-kind="${value}" aria-pressed="false">${label}</button>`).join('')}</div>
-          <label>${tx('Describe it')}<textarea data-hazard-text minlength="10" maxlength="600" required placeholder="${tx('What should the next dog owner know?')}"></textarea></label>
-          <details class="orma-hazard-report__place"><summary>${tx('Add exact map position (optional)')}</summary>
-            <p class="orma-hazard-report__where" data-hazard-where>${tx('No exact position attached.')}</p>
-            <div class="orma-hazard-report__place-actions"><button type="button" data-hazard-place>${tx('Place on map')}</button><button type="button" class="orma-hazard-report__skip" data-hazard-skip>${tx('Remove position')}</button></div>
-          </details>
-          <label>${tx('When did you see it?')}<input data-hazard-date type="date"></label>
-          <p class="orma-hazard-report__note">${tx('ORMA checks this against official sources. Credible reports may appear clearly labelled as unconfirmed when no independent notice exists.')}</p>
-          <button type="submit" class="orma-hazard-report__submit">${tx('Send report')}</button>
-          <p class="orma-hazard-report__status" data-hazard-status role="status"></p>
-        </form>`;
-      mapBox.appendChild(panel);
-      if(mapButton) mapButton.hidden = true;
-      const observedOn = panel.querySelector('[data-hazard-date]');
-      observedOn.max = new Date().toISOString().slice(0, 10);
-      observedOn.value = observedOn.max;
-      panel.querySelector('[data-hazard-close]').addEventListener('click', close);
-      panel.querySelector('[data-hazard-choices]').addEventListener('click', event => {
+    function stepOne(){
+      const trail = trailInfo();
+      handle.setTitle(tx('Report a hazard'));
+      handle.setSub(trail.name ? tx('What did you find on {name}?', { name:trail.name }) : tx('What did you find?'));
+      handle.fill(
+        `<div class="orma-pop__tiles" data-hazard-choices>${hazardTiles().map(([value, icon, label, detail]) =>
+          `<button type="button" class="orma-pop__tile" data-hazard-kind="${value}"><span class="orma-pop__ico" data-orma-icon="${icon}"></span><span><b>${escapeHtml(label)}</b><small>${escapeHtml(detail)}</small></span><span class="orma-pop__go" data-orma-icon="line:next"></span></button>`).join('')}</div>
+        <p class="orma-pop__note">${tx('We check every report before other owners see it.')}</p>`,
+        ''
+      );
+      handle.body.querySelector('[data-hazard-choices]').addEventListener('click', event => {
         const choice = event.target.closest('[data-hazard-kind]');
         if(!choice) return;
-        panel.querySelectorAll('[data-hazard-kind]').forEach(button =>
-          button.setAttribute('aria-pressed', String(button === choice)));
+        draft.kind = choice.dataset.hazardKind;
+        stepTwo();
       });
-      panel.querySelector('[data-hazard-place]').addEventListener('click', () => {
-        setPlacing(!placing);
-        if(placing) armMapTap();
+      handle.focus('[data-hazard-kind]');
+    }
+
+    function stepTwo(){
+      const trail = trailInfo();
+      const tile = hazardTiles().find(item => item[0] === draft.kind) || hazardTiles()[4];
+      const community = window.DoloPawsCommunity;
+      const canPhoto = !!(window.DoloPawsTrailPhotoPrep && community && typeof community.addTrailPhoto === 'function');
+      const chip = (attribute, value, label, icon, pressed) =>
+        `<button type="button" class="orma-pop__chip" ${attribute}="${value}" aria-pressed="${String(pressed)}">${icon ? `<span data-orma-icon="${icon}"></span>` : ''}${escapeHtml(label)}</button>`;
+      handle.setTitle(tx('Report a hazard'));
+      handle.setSub(trail.name || '');
+      handle.fill(
+        `<div class="orma-pop__picked"><span data-orma-icon="${tile[1]}"></span><b>${escapeHtml(tile[2])}</b><button type="button" class="orma-pop__link" data-hazard-change>${tx('Change')}</button></div>
+        <div class="orma-pop__q"><span class="orma-pop__lab" id="ormaHazardSeverityLabel">${tx('How serious is it?')}</span>
+          <div class="orma-pop__seg" role="group" aria-labelledby="ormaHazardSeverityLabel" data-hazard-severity>${hazardSeverities().map(([value, label]) =>
+            `<button type="button" data-value="${value}" aria-pressed="${String(value === draft.severity)}">${escapeHtml(label)}</button>`).join('')}</div></div>
+        <div class="orma-pop__q"><span class="orma-pop__lab" id="ormaHazardWhereLabel">${tx('Where on the trail?')}</span>
+          <div class="orma-pop__chips" role="group" aria-labelledby="ormaHazardWhereLabel" data-hazard-where-mode>
+            ${chip('data-mode', 'here', tx('Where I am now'), 'line:locate', false)}${chip('data-mode', 'map', tx('Pick on the map'), 'line:map-pin', false)}${chip('data-mode', 'words', tx('Describe it'), 'line:edit', false)}
+          </div>
+          <div data-hazard-where-map hidden>
+            <div class="orma-pop__sketch"><svg viewBox="0 0 ${SKETCH_W} ${SKETCH_H}" role="slider" tabindex="0" aria-label="${escapeHtml(tx('Pin along the route. Arrow keys move it.'))}" data-hazard-sketch></svg></div>
+            <p class="orma-pop__note"><b data-hazard-where></b> <button type="button" class="orma-pop__link orma-pop__link--inline" data-hazard-skip hidden>${tx('Remove pin')}</button></p>
+          </div>
+          <div data-hazard-where-here hidden><p class="orma-pop__note" data-hazard-here-status role="status"></p></div>
+          <div data-hazard-where-words hidden><input type="text" maxlength="140" aria-labelledby="ormaHazardWhereLabel" data-hazard-where-text placeholder="${escapeHtml(tx('For example: just past the second bridge, km 3'))}"></div></div>
+        <div class="orma-pop__q"><span class="orma-pop__lab" id="ormaHazardSeenLabel">${tx('When did you see it?')}</span>
+          <div class="orma-pop__chips" role="group" aria-labelledby="ormaHazardSeenLabel" data-hazard-seen>
+            ${chip('data-seen', 'today', tx('Today'), '', draft.seen === 'today')}${chip('data-seen', 'yesterday', tx('Yesterday'), '', draft.seen === 'yesterday')}${chip('data-seen', 'earlier', tx('Earlier'), '', draft.seen === 'earlier')}
+          </div>
+          <input type="date" class="orma-pop__date" aria-labelledby="ormaHazardSeenLabel" data-hazard-date max="${isoDay(0)}" ${draft.seen === 'earlier' ? '' : 'hidden'}></div>
+        <div class="orma-pop__q"><label class="orma-pop__lab" for="ormaHazardNote">${tx('Anything else to add?')} <small>${tx('Optional')}</small></label>
+          <textarea id="ormaHazardNote" rows="2" maxlength="400" data-hazard-text placeholder="${escapeHtml(tx('What should the next owner know?'))}"></textarea></div>
+        ${canPhoto ? `<div class="orma-pop__q"><div class="orma-pop__drop"><span class="orma-pop__ico" data-orma-icon="line:camera"></span><p>${tx('A photo helps us check it faster.')} <small>${tx('Optional')}</small></p><button type="button" class="orma-pop__btn orma-pop__btn--small" data-hazard-photo>${tx('Add a photo')}</button><input type="file" accept="image/*" multiple hidden data-hazard-photo-input></div>
+          <div class="orma-pop__thumbs" data-hazard-photos></div></div>` : ''}
+        <p class="orma-pop__status" data-hazard-status role="alert" hidden></p>`,
+        `<button type="button" class="orma-pop__btn orma-pop__btn--primary" data-hazard-submit disabled>${tx('Submit report')}</button><button type="button" class="orma-pop__link" data-pop-close>${tx('Cancel')}</button><span class="orma-pop__why" data-hazard-why></span>`
+      );
+      const body = handle.body;
+      const whereText = body.querySelector('[data-hazard-where-text]');
+      const note = body.querySelector('[data-hazard-text]');
+      const status = body.querySelector('[data-hazard-status]');
+      const submit = handle.foot.querySelector('[data-hazard-submit]');
+      const dateField = body.querySelector('[data-hazard-date]');
+      const svg = body.querySelector('[data-hazard-sketch]');
+      whereText.value = draft.where;
+      note.value = draft.note;
+      dateField.value = draft.seenDate || isoDay(2);
+      function fail(message){ status.textContent = message; status.hidden = false; }
+
+      body.querySelector('[data-hazard-change]').addEventListener('click', stepOne);
+      body.querySelector('[data-hazard-severity]').addEventListener('click', event => {
+        const button = event.target.closest('[data-value]');
+        if(!button) return;
+        draft.severity = button.dataset.value;
+        body.querySelectorAll('[data-hazard-severity] [data-value]').forEach(item =>
+          item.setAttribute('aria-pressed', String(item === button)));
       });
-      panel.querySelector('[data-hazard-skip]').addEventListener('click', skipLocation);
-      panel.querySelector('form').addEventListener('submit', async event => {
+      body.querySelector('[data-hazard-where-mode]').addEventListener('click', event => {
+        const button = event.target.closest('[data-mode]');
+        if(!button || button.dataset.mode === draft.whereMode) return;
+        draft.whereMode = button.dataset.mode;
+        // A pin from one way of saying where is not carried into another.
+        placed = null;
+        paintWhere();
+        if(draft.whereMode === 'here') useMyPosition();
+        if(draft.whereMode === 'words') whereText.focus();
+      });
+      whereText.addEventListener('input', () => { draft.where = whereText.value; paintWhere(); });
+      body.querySelector('[data-hazard-skip]').addEventListener('click', () => { placed = null; paintWhere(); });
+
+      // A tap or a drag on the drawing puts the pin on the nearest point of
+      // the line, so it cannot land off the route.
+      let dragging = false;
+      const pinFromPointer = event => {
+        if(!sketch) return;
+        const box = svg.getBoundingClientRect();
+        if(!box.width || !box.height) return;
+        setPlaced(nearestOnSketch(((event.clientX - box.left) / box.width) * SKETCH_W, ((event.clientY - box.top) / box.height) * SKETCH_H));
+        paintWhere();
+      };
+      svg.addEventListener('pointerdown', event => {
+        dragging = true;
+        if(svg.setPointerCapture && event.pointerId != null){ try { svg.setPointerCapture(event.pointerId); } catch(error){} }
+        pinFromPointer(event);
+      });
+      svg.addEventListener('pointermove', event => { if(dragging) pinFromPointer(event); });
+      ['pointerup', 'pointercancel'].forEach(name => svg.addEventListener(name, () => { dragging = false; }));
+      svg.addEventListener('keydown', event => {
+        const step = { ArrowRight:0.1, ArrowUp:0.1, ArrowLeft:-0.1, ArrowDown:-0.1 }[event.key];
+        const context = routeContext();
+        if(!step || !context || !sketch) return;
         event.preventDefault();
-        const community = window.DoloPawsCommunity;
-        const submit = panel.querySelector('.orma-hazard-report__submit');
-        const status = panel.querySelector('[data-hazard-status]');
-        const selectedKind = panel.querySelector('[data-hazard-kind][aria-pressed="true"]');
-        const text = panel.querySelector('[data-hazard-text]').value.trim();
-        if(!selectedKind){
-          status.classList.add('is-error');
-          status.textContent = tx('Choose what kind of hazard you saw.');
-          return;
-        }
-        if(text.length < 10){
-          status.classList.add('is-error');
-          status.textContent = tx('Describe what you saw in a sentence or two.');
-          return;
-        }
-        if(!community || typeof community.reportTrailHazard !== 'function'){
-          status.classList.add('is-error');
-          status.textContent = tx('Account services are still loading. Please try again.');
+        setPlaced(coordinateAtKm((placed ? placed.km : 0) + step, context));
+        paintWhere();
+      });
+
+      body.querySelector('[data-hazard-seen]').addEventListener('click', event => {
+        const button = event.target.closest('[data-seen]');
+        if(!button) return;
+        draft.seen = button.dataset.seen;
+        body.querySelectorAll('[data-hazard-seen] [data-seen]').forEach(item =>
+          item.setAttribute('aria-pressed', String(item === button)));
+        dateField.hidden = draft.seen !== 'earlier';
+        if(draft.seen === 'earlier'){ draft.seenDate = dateField.value; dateField.focus(); }
+      });
+      dateField.addEventListener('change', () => {
+        // Never a day that has not happened yet.
+        if(dateField.value > isoDay(0)) dateField.value = isoDay(0);
+        draft.seenDate = dateField.value;
+      });
+      note.addEventListener('input', () => { draft.note = note.value; });
+
+      if(canPhoto){
+        const input = body.querySelector('[data-hazard-photo-input]');
+        const grid = body.querySelector('[data-hazard-photos]');
+        const add = body.querySelector('[data-hazard-photo]');
+        const renderPhotos = () => {
+          grid.innerHTML = draft.photos.map((photo, index) =>
+            `<div class="orma-pop__thumb" style="background-image:url(${escapeHtml(JSON.stringify(photo))})"><button type="button" data-remove="${index}" aria-label="${escapeHtml(tx('Remove photo'))}">×</button></div>`).join('');
+          add.textContent = draft.photos.length ? tx('Add another photo') : tx('Add a photo');
+          add.hidden = draft.photos.length >= 4;
+        };
+        add.addEventListener('click', () => input.click());
+        input.addEventListener('change', async () => {
+          const files = Array.from(input.files).slice(0, 4 - draft.photos.length);
+          input.value = '';
+          status.hidden = true;
+          for(const file of files){
+            try {
+              draft.photos.push(await window.DoloPawsTrailPhotoPrep.prepare(file));
+              renderPhotos();
+            } catch(error){
+              fail((error && error.message) || tx('This photo could not be prepared.'));
+            }
+          }
+        });
+        grid.addEventListener('click', event => {
+          const button = event.target.closest('[data-remove]');
+          if(!button) return;
+          draft.photos.splice(Number(button.dataset.remove), 1);
+          renderPhotos();
+        });
+        renderPhotos();
+      }
+
+      submit.addEventListener('click', async () => {
+        const service = window.DoloPawsCommunity;
+        status.hidden = true;
+        if(!service || typeof service.reportTrailHazard !== 'function'){
+          fail(tx('Account services are still loading. Please try again.'));
           return;
         }
         submit.disabled = true;
-        status.classList.remove('is-error');
-        status.textContent = tx('Sending your report…');
+        submit.textContent = tx('Submitting…');
+        const words = draft.whereMode === 'words' ? draft.where.trim() : '';
+        const text = [`Seriousness: ${draft.severity}`, words, draft.note.trim()].filter(Boolean).join(' · ');
+        const submittedLocation = draft.whereMode !== 'words' && placed && placed.onRoute ? placed : null;
+        let result = null;
         try {
-          const submittedLocation = placed && placed.onRoute ? placed : null;
-          const result = await community.reportTrailHazard(
+          result = await service.reportTrailHazard(
             { id:trail.id, name:trail.name, area:trail.area },
-            selectedKind.dataset.hazardKind,
+            draft.kind,
             text,
-            observedOn.value,
+            observedOn(),
             submittedLocation,
           );
-          if(result && result.ok){
-            close();
-            showPendingReport(submittedLocation);
-            return;
-          }
-          status.classList.add('is-error');
-          status.textContent = result && result.message ? result.message : tx('Could not send your report, please try again.');
-        } catch(error){
-          status.classList.add('is-error');
-          status.textContent = tx('Could not send your report, please try again.');
+        } catch(error){ result = null; }
+        if(!(result && result.ok)){
+          fail(result && result.message ? result.message : tx('Could not send your report, please try again.'));
+          submit.textContent = tx('Submit report');
+          paintWhere();
+          return;
         }
-        submit.disabled = false;
+        let photoProblem = '';
+        if(canPhoto){
+          for(const photo of draft.photos){
+            const photoResult = await service.addTrailPhoto(trail.id, photo, 'Photo attached to a pending hazard report');
+            if(!photoResult.ok){
+              photoProblem = tx('The hazard was submitted, but an attached photo could not be added. {message}', { message:photoResult.message || '' });
+              break;
+            }
+          }
+        }
+        draft = freshDraft();
+        placed = null;
+        showPendingReport(submittedLocation);
+        if(!handle) return;
+        popups.sent(handle, {
+          title: tx('Report a hazard'),
+          heading: tx('Report sent'),
+          text: photoProblem || tx('Thank you. It shows on the trail once we have checked it.'),
+          again: tx('Report something else'),
+          onAgain: stepOne,
+        });
       });
+      paintWhere();
+      if(draft.whereMode === 'here') useMyPosition();
+      handle.focus(draft.whereMode === 'words' ? '[data-hazard-where-text]' : '[data-hazard-severity] [aria-pressed="true"]');
     }
 
-    return { open, close };
+    function open(){
+      if(handle) return;
+      handle = popups.open({
+        className: 'orma-hazard-report',
+        returnFocus: mapButton,
+        onClose(){
+          handle = null;
+          placed = null;
+        },
+      });
+      if(draft.kind) stepTwo(); else stepOne();
+      // The route line comes with the map, which loads lazily: start it now
+      // so the position and the pin can be offered.
+      if(!routeContext()) requestMap();
+    }
+
+    function close(){
+      if(handle) handle.close();
+    }
+
+    // The map has arrived while the pop-up is open: offer position and pin.
+    function mapReady(){
+      if(!handle || !handle.body.querySelector('[data-hazard-where-mode]')) return;
+      if(draft.whereMode === 'words' && !draft.where.trim()) draft.whereMode = '';
+      paintWhere();
+    }
+
+    return { open, close, mapReady };
   }
 
   function ensureReporter(){
@@ -351,16 +585,7 @@
       button.dataset.ormaHazardBound = 'true';
       button.addEventListener('click', () => reporterApi.open());
     }
-    const context = mapContext();
-    if(!context || !button) return;
-    if(!reportController){
-      reportController = createReportController(context, context.trail || trailSummary, button);
-    }
-    button.removeAttribute('aria-busy');
-    if(pendingOpen && reportController){
-      pendingOpen = false;
-      reportController.open();
-    }
+    if(!reportController) reportController = createReportController(button);
   }
 
   const reporterApi = {
@@ -370,11 +595,7 @@
         return;
       }
       ensureReporter();
-      if(reportController){ reportController.open(); return; }
-      pendingOpen = true;
-      const button = document.getElementById('addReportBtn');
-      if(button) button.setAttribute('aria-busy', 'true');
-      requestMap();
+      if(reportController) reportController.open();
     },
     close(){ if(reportController) reportController.close(); },
   };
@@ -619,6 +840,7 @@
     ensureReporter();
     window.addEventListener('dolopaws-trail-map-ready', () => {
       ensureReporter();
+      if(reportController) reportController.mapReady();
       renderReportedMarkers();
     });
     window.addEventListener('dolopaws-auth-ready', ensureReporter, { once:true });

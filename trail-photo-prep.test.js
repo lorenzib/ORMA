@@ -31,18 +31,14 @@ describe('bounded trail photo preparation', () => {
     expect(Url.revokeObjectURL).toHaveBeenCalledWith('blob:test');
   });
 
-  test('photo and hazard pages prepare images before their controllers submit', () => {
+  test('the photo and hazard pop-ups prepare images before they submit', () => {
     const fs = require('fs');
     const path = require('path');
-    ['photo-upload.html', 'trail-report.html'].forEach(file => {
-      const html = fs.readFileSync(path.join(__dirname, file), 'utf8');
-      expect(html.indexOf('trail-photo-prep.js')).toBeGreaterThan(-1);
-      expect(html.indexOf('trail-photo-prep.js')).toBeLessThan(html.indexOf(file === 'photo-upload.html'
-        ? 'photo-upload-page.js' : 'trail-report-page.js'));
-    });
-    expect(fs.readFileSync(path.join(__dirname, 'photo-upload-page.js'), 'utf8'))
+    const { expectBundledBefore } = require('./test-support/trail-runtime.js');
+    expectBundledBefore('trail-photo-prep.js', 'trail-popups.js');
+    expect(fs.readFileSync(path.join(__dirname, 'trail-popups.js'), 'utf8'))
       .toContain('DoloPawsTrailPhotoPrep.prepare(file)');
-    expect(fs.readFileSync(path.join(__dirname, 'trail-report-page.js'), 'utf8'))
+    expect(fs.readFileSync(path.join(__dirname, 'trail-hazards.js'), 'utf8'))
       .toContain('DoloPawsTrailPhotoPrep.prepare(file)');
   });
 });

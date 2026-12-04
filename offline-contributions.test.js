@@ -62,7 +62,7 @@ describe('MOD-04 offline community contribution queue', () => {
   test('all production contribution pages load the queue before Firebase', () => {
     const fs = require('fs');
     const path = require('path');
-    ['trail.html', 'reviews.html', 'photo-upload.html', 'trail-report.html'].forEach(file => {
+    ['trail.html'].forEach(file => {
       const html = fs.readFileSync(path.join(__dirname, file), 'utf8');
       if(file === 'trail.html'){
         const { expectBundled, expectTrailBundleLoaded } = require('./test-support/trail-runtime.js');

@@ -185,12 +185,18 @@ describe('community hazards and the map-first report control', () => {
     expect(document.querySelector('.orma-hazard-report')).toBeNull();
   });
 
-  test('requests a lazy map when the map button is pressed', async () => {
+  test('the map button opens the report as a pop-up over the page, not a form in the map', async () => {
     const start = jest.fn();
     window.DoloPawsStartTrailMap = start;
     await render('trail.html', '/trail.html?id=piancavallo');
+    require(path.join(root, 'trail-popups.js'));
     document.getElementById('addReportBtn').click();
+    const report = document.querySelector('.orma-hazard-report');
+    expect(report.getAttribute('role')).toBe('dialog');
+    expect(report.closest('#trailMapBox')).toBeNull();
+    // The lazy map is started so the reader can be offered the pin.
     expect(start).toHaveBeenCalledTimes(1);
-    expect(document.querySelector('.orma-hazard-report')).toBeNull();
+    window.OrmaPopup.current().close();
   });
+
 });
