@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T11:39:56.601Z",
+  "generatedAt": "2026-12-04T11:57:53.844Z",
   "regions": {
     "dolomites": {
       "trailCount": 460,
-      "trails": "data/regions/dolomites-trails.js?v=6112ced2fd47",
+      "trails": "data/regions/dolomites-trails.js?v=cd7d9d701ee4",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -17,7 +17,7 @@
         "lago-carezza": "data/trail-details/lago-carezza.js?v=e3fd8f90e4df",
         "lago-sorapis": "data/trail-details/lago-sorapis.js?v=02d1ee8586ae",
         "valley-view": "data/trail-details/valley-view.js?v=10fd7fd16496",
-        "piancavallo": "data/trail-details/piancavallo.js?v=bd68d3be2c2f",
+        "piancavallo": "data/trail-details/piancavallo.js?v=9ea0678e6ba4",
         "giro-del-bulacia": "data/trail-details/giro-del-bulacia.js?v=9314fae26a76",
         "sentiero-hans-e-paula-steger": "data/trail-details/sentiero-hans-e-paula-steger.js?v=6cd1f5e06112",
         "sentiero-del-trenino": "data/trail-details/sentiero-del-trenino.js?v=68aebd4206f5",
@@ -632,8 +632,8 @@
       "optional": []
     },
     "friuli": {
-      "trailCount": 18,
-      "trails": "data/regions/friuli-trails.js?v=52f70854a71e",
+      "trailCount": 19,
+      "trails": "data/regions/friuli-trails.js?v=0a97b574a566",
       "details": {
         "fvg-laghi-di-fusine": "data/trail-details/fvg-laghi-di-fusine.js?v=db01c5d9fd9f",
         "fvg-ta-lipa-pot-corto": "data/trail-details/fvg-ta-lipa-pot-corto.js?v=71504f6cbcd1",
@@ -652,7 +652,8 @@
         "fvg-anello-casera-vas-monte-buoi": "data/trail-details/fvg-anello-casera-vas-monte-buoi.js?v=0b0327ce0699",
         "fvg-monte-rest-da-passo-rest": "data/trail-details/fvg-monte-rest-da-passo-rest.js?v=e432a52510b5",
         "fvg-mirabila-sentiero-botanico-bila-pec": "data/trail-details/fvg-mirabila-sentiero-botanico-bila-pec.js?v=3dba9547564d",
-        "fvg-sappada-rifugio-siera-longrone": "data/trail-details/fvg-sappada-rifugio-siera-longrone.js?v=9af8b6bb1da1"
+        "fvg-sappada-rifugio-siera-longrone": "data/trail-details/fvg-sappada-rifugio-siera-longrone.js?v=9af8b6bb1da1",
+        "gemona-piana-silans-scluses": "data/trail-details/gemona-piana-silans-scluses.js?v=6f00b4c8f670"
       },
       "water": "data/regions/friuli-water.geojson",
       "hutsBars": "data/regions/friuli-huts-bars.geojson",
@@ -1507,6 +1508,7 @@
     "fvg-monte-rest-da-passo-rest": "friuli",
     "fvg-mirabila-sentiero-botanico-bila-pec": "friuli",
     "fvg-sappada-rifugio-siera-longrone": "friuli",
+    "gemona-piana-silans-scluses": "friuli",
     "aosta-ru-courtaud": "aosta",
     "aosta-champoluc-cascata-mascognaz": "aosta",
     "aosta-periasc-antagnod": "aosta",
@@ -2473,6 +2475,7 @@
     "primiero-rifugio-boz-da-rifugio-fonteghi": "val-noana-rifugio-fonteghi-to-rifugio-boz",
     "primiero-laghi-di-colbricon-da-malga-ces": "malga-ces-to-colbricon-lakes",
     "eisacktal-raas-raiermoos": "raas-to-raiermoos-biotope",
+    "gemona-piana-silans-scluses": "piana-di-gemona-silans-spring-to-the-scluses-basin",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3261,6 +3264,7 @@
     "val-noana-rifugio-fonteghi-to-rifugio-boz": "primiero-rifugio-boz-da-rifugio-fonteghi",
     "malga-ces-to-colbricon-lakes": "primiero-laghi-di-colbricon-da-malga-ces",
     "raas-to-raiermoos-biotope": "eisacktal-raas-raiermoos",
+    "piana-di-gemona-silans-spring-to-the-scluses-basin": "gemona-piana-silans-scluses",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
