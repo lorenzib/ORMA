@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "primiero-rifugio-boz-da-rifugio-fonteghi",
+  "distanceKm": 13.1,
+  "ascentM": 598,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1113
+    },
+    {
+      "km": 1,
+      "elev": 1130
+    },
+    {
+      "km": 2,
+      "elev": 1174
+    },
+    {
+      "km": 3,
+      "elev": 1369
+    },
+    {
+      "km": 4,
+      "elev": 1494
+    },
+    {
+      "km": 5,
+      "elev": 1621
+    },
+    {
+      "km": 6,
+      "elev": 1618
+    },
+    {
+      "km": 7,
+      "elev": 1640
+    },
+    {
+      "km": 8,
+      "elev": 1590
+    },
+    {
+      "km": 9,
+      "elev": 1465
+    },
+    {
+      "km": 10,
+      "elev": 1362
+    },
+    {
+      "km": 10.9,
+      "elev": 1175
+    },
+    {
+      "km": 11.9,
+      "elev": 1145
+    },
+    {
+      "km": 12.9,
+      "elev": 1107
+    },
+    {
+      "km": 13.1,
+      "elev": 1110
+    }
+  ]
+}

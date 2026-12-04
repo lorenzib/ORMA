@@ -4,7 +4,7 @@ const {HAZARD_VETTING_SCHEMA,runHazardVetting,hazardFromVetting}=require('../bac
 
 function realTrail(id){
   const src=fs.readFileSync('data/regions/dolomites-trails.js','utf8');
-  return JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);/)[1]).find(item=>item.id===id);
+  return JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);var current=/)[1]).find(item=>item.id===id);
 }
 const TRAIL=realTrail('giro-del-bulacia');
 const ON_ROUTE=TRAIL.path[20];

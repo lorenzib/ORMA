@@ -138,7 +138,7 @@ describe('logged-in discovery workspace layout', () => {
     expect(source).not.toContain('LI_NEW_CALLOUT_KEY');
     expect(editorialCss).not.toContain('.li-new-callout');
     // The toolbar's button opens the planner where the map is.
-    expect(source).toContain("drawLinks:[document.getElementById('homeMapDrawBtn'), document.getElementById('liDrawRouteBtn')],");
+    expect(source).toContain("drawLinks:[document.getElementById('liDrawRouteBtn')],");
     // The menu entry is a plain row with the tag on its title line.
     expect(html).toContain('<span class="li-menu-title" data-i18n="page.index.drawYourOwnRouteNew">Draw your own route <span class="li-menu-badge">New</span></span>');
     expect(editorialCss).toContain('.li-new-menu .li-menu-item.li-plan-route{display:flex;height:auto;margin:0;border:0;');

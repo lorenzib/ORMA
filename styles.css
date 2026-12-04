@@ -2530,6 +2530,8 @@ body.map-fs-open{overflow:hidden;}
 .hp-sug-count{font-size:11px;color:#8A9689;}
 .hp-sug-item{display:flex;align-items:center;gap:12px;width:100%;padding:8px 10px;border-radius:12px;border:none;background:none;cursor:pointer;font-family:'Inter',sans-serif;text-align:left;}
 .hp-sug-item:hover{background:#F0EDE1;}
+/* search-early.js lists links while the walks load; they read like the rows that follow. */
+a.hp-sug-item{color:inherit;text-decoration:none;}
 .hp-sug-thumb{width:48px;height:48px;flex:none;border-radius:11px;overflow:hidden;border:1px solid #E4E0D3;background:var(--sage-dim);}
 .hp-sug-thumb img,.hp-sug-thumb svg{width:100%;height:100%;object-fit:cover;display:block;}
 .hp-sug-main{flex:1;min-width:0;}

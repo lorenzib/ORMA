@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-frommer-alm-piazza-walther",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 315,
+    "highestPointM": 2024,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 11
+  },
+  "trailhead": {
+    "lat": 46.443401,
+    "lng": 11.588922,
+    "label": "The Frommer Alm (1,743 m) on the Passo Nigra road, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The climb is steep in places, 314 m in 2 km, with a rocky stretch of path: wear proper boots and take the descent slowly with your dog.",
+    "Nova Levante requires a lead of at most 1.5 m, and dogs are not allowed on farmed meadows: keep your dog on the path.",
+    "There is very little shade on the pastures: on sunny days start early and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Piazza Walther mountain cinema from the Frommer Alm": "Il cinema di montagna Piazza Walther dalla Malga Frommer",
+    "The Frommer Alm (1,743 m) on the Passo Nigra road, the published start": "La Malga Frommer (1.743 m) sulla strada del Passo Nigra, la partenza indicata",
+    "The climb is steep in places, 314 m in 2 km, with a rocky stretch of path: wear proper boots and take the descent slowly with your dog.": "La salita è ripida in alcuni punti, 314 m in 2 km, con un tratto di sentiero roccioso: indossa scarponi adatti e scendi con calma con il cane.",
+    "Nova Levante requires a lead of at most 1.5 m, and dogs are not allowed on farmed meadows: keep your dog on the path.": "Nova Levante richiede un guinzaglio di al massimo 1,5 m, e i cani non sono ammessi sui prati coltivati: tieni il cane sul sentiero.",
+    "There is very little shade on the pastures: on sunny days start early and carry water for your dog.": "Sui pascoli c’è pochissima ombra: nelle giornate di sole parti presto e porta acqua per il cane."
+  }
+}

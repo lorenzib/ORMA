@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "nassfeld-ruine-khuenburg",
+  "distanceKm": 3.9,
+  "ascentM": 252,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 597
+    },
+    {
+      "km": 0.4,
+      "elev": 626
+    },
+    {
+      "km": 0.6,
+      "elev": 676
+    },
+    {
+      "km": 0.9,
+      "elev": 693
+    },
+    {
+      "km": 1.2,
+      "elev": 770
+    },
+    {
+      "km": 1.5,
+      "elev": 844
+    },
+    {
+      "km": 1.8,
+      "elev": 852
+    },
+    {
+      "km": 2.1,
+      "elev": 858
+    },
+    {
+      "km": 2.4,
+      "elev": 757
+    },
+    {
+      "km": 2.7,
+      "elev": 743
+    },
+    {
+      "km": 3,
+      "elev": 659
+    },
+    {
+      "km": 3.3,
+      "elev": 639
+    },
+    {
+      "km": 3.6,
+      "elev": 611
+    },
+    {
+      "km": 3.9,
+      "elev": 597
+    }
+  ]
+}

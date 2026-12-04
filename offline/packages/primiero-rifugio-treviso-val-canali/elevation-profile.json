@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "primiero-rifugio-treviso-val-canali",
+  "distanceKm": 8.4,
+  "ascentM": 554,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1200
+    },
+    {
+      "km": 0.7,
+      "elev": 1296
+    },
+    {
+      "km": 1.3,
+      "elev": 1329
+    },
+    {
+      "km": 1.9,
+      "elev": 1385
+    },
+    {
+      "km": 2.6,
+      "elev": 1417
+    },
+    {
+      "km": 3.2,
+      "elev": 1499
+    },
+    {
+      "km": 3.8,
+      "elev": 1609
+    },
+    {
+      "km": 4.5,
+      "elev": 1666
+    },
+    {
+      "km": 5.1,
+      "elev": 1623
+    },
+    {
+      "km": 5.7,
+      "elev": 1460
+    },
+    {
+      "km": 6.4,
+      "elev": 1401
+    },
+    {
+      "km": 7,
+      "elev": 1329
+    },
+    {
+      "km": 7.6,
+      "elev": 1287
+    },
+    {
+      "km": 8.3,
+      "elev": 1217
+    },
+    {
+      "km": 8.4,
+      "elev": 1194
+    }
+  ]
+}

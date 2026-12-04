@@ -34,7 +34,7 @@ function storeWith(trails){
 // Candidates the planner will accept: unverified, with an OSM relation to audit.
 function candidates(count){
   const src=fs.readFileSync('data/regions/dolomites-trails.js','utf8');
-  const all=JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);/)[1]);
+  const all=JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);var current=/)[1]);
   return all.filter(trail=>trail.osmRelation).slice(0,count);
 }
 
