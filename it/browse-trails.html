@@ -1628,6 +1628,20 @@
       if(s === key){ s = fallback; if(vars) for(const k in vars) s = s.split('{' + k + '}').join(vars[k]); }
       return s;
     };
+    // A card's place line. When the search names a town ("Alassio") and the
+    // walk was found by being near it, the line leads with how far it is:
+    // "26 km from Alassio · Colle di Nava" (trail-search.js townDistance).
+    function placeLine(t){
+      const finder = window.DoloPawsTrailSearch;
+      const query = document.getElementById('browseSearch').value.trim();
+      let fromTown = '';
+      if(finder && finder.townDistance && query && !finder.matches(t, query, { townless: true })){
+        const km = finder.townDistance(t, query);
+        if(km !== null) fromTown = bt('hp.sug.fromTown', '{km} km from {town}', { km, town: finder.townName(query) });
+      }
+      if(!fromTown && !t.area) return '';
+      return `<div class="tcard__place">${fromTown ? `<strong>${esc(fromTown)}</strong>${t.area ? ' · ' + esc(t.area) : ''}` : esc(t.area)}</div>`;
+    }
     // A number as the reader writes it (6,7 km in Italian); English is unchanged.
     function num(value){ const i18n = typeof window!=='undefined' && window.DoloPawsI18n; return i18n && typeof i18n.num==='function' ? i18n.num(value) : value; }
     const COLLECTIONS = {
@@ -2446,7 +2460,7 @@
           <div class="tcard__body">
             ${pill}
             <a class="tcard__name" href="${openHref}">${trailDisplayName(t)}${tick}</a>
-            ${t.area ? `<div class="tcard__place">${esc(t.area)}</div>` : ''}
+            ${placeLine(t)}
             <div class="tcard__facts">${facts}</div>
             ${reasonLine}
           </div>
@@ -2571,6 +2585,8 @@
       // The English site finds a walk by its Italian name too (trail-search.js).
       const finder = window.DoloPawsTrailSearch;
       if(finder) finder.ensureItalianNames(() => { if(search.value.trim()) renderPage('replace'); });
+      // A town ("Alassio") finds the walks near it once the town list is in.
+      if(finder && finder.ensureTowns) finder.ensureTowns(() => { if(search.value.trim()) renderPage('replace'); });
     });
     list.addEventListener('click', event => {
       const button = event.target.closest('[data-did-you-mean]');
@@ -2718,6 +2734,15 @@
     window.addEventListener('dolopaws-auth-ready', loadSavedTrails, { once:true });
     window.addEventListener('dolopaws-auth-changed', loadSavedTrails);
     renderPage('replace');
+    // Arriving with a search in the address ("See all for alassio", a shared
+    // link): fetch the towns and the Italian names now rather than on a key.
+    {
+      const finder = window.DoloPawsTrailSearch;
+      if(finder && search.value.trim()){
+        finder.ensureItalianNames(() => { if(search.value.trim()) renderPage('replace'); });
+        if(finder.ensureTowns) finder.ensureTowns(() => { if(search.value.trim()) renderPage('replace'); });
+      }
+    }
     if(window.DoloPawsAuth) loadSavedTrails();
   });
 </script>

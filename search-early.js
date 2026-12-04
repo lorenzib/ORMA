@@ -51,8 +51,8 @@
       return {
         id: r[0], slug: r[1] || r[0], name: r[2], nameIt: r[3], km: r[8], photo: r[9], hidden: r[10],
         valley: r[5] || r[4],
-        english: { id: 'early:' + r[0], name: r[2], area: place.area, valley: place.valley, region: r[6] },
-        italian: r[3] ? { id: 'early-it:' + r[0], name: r[3], area: place.area, valley: place.valley, region: r[6] } : null,
+        english: { id: 'early:' + r[0], name: r[2], area: place.area, valley: place.valley, region: r[6], lat: r[11], lng: r[12] },
+        italian: r[3] ? { id: 'early-it:' + r[0], name: r[3], area: place.area, valley: place.valley, region: r[6], lat: r[11], lng: r[12] } : null,
         extraPlace: r[7],
       };
     });
@@ -104,6 +104,8 @@
 
   function render() {
     if (!active) return;
+    var finder = window.DoloPawsTrailSearch;
+    if (finder && finder.ensureTowns) finder.ensureTowns(render);
     var query = input.value.trim();
     if (!query || document.activeElement !== input) { close(); return; }
     var result = matching(query);
@@ -123,10 +125,17 @@
     } else {
       box.innerHTML = shown.map(function (w, index) {
         var name = it && w.nameIt ? w.nameIt : w.name;
+        // "26 km from Alassio" for a walk found by the town it is near.
+        var finder = window.DoloPawsTrailSearch;
+        var km = finder && finder.townDistance && !finder.matches(w.english, query, { townless: true }) &&
+          !(w.italian && finder.matches(w.italian, query, { townless: true })) ? finder.townDistance(w.english, query) : null;
+        var where = km !== null && km !== false
+          ? say('hp.sug.fromTown', '{km} km from {town}', 'a {km} km da {town}', { km: km, town: finder.townName(query) })
+          : w.valley;
         return '<a class="hp-sug-item" id="hpSuggestion' + index + '" role="option" aria-selected="false" href="' + esc(href(w)) + '">' +
           '<span class="hp-sug-thumb">' + thumb(w) + '</span>' +
           '<span class="hp-sug-main"><span class="hp-sug-name">' + esc(name) + '</span>' +
-          '<span class="hp-sug-meta">' + esc(String(w.km).replace('.', it ? ',' : '.')) + ' km · ' + esc(w.valley) + '</span></span>' +
+          '<span class="hp-sug-meta">' + esc(String(w.km).replace('.', it ? ',' : '.')) + ' km · ' + esc(where) + '</span></span>' +
         '</a>';
       }).join('') +
       '<p class="hp-sug-offseason">' + esc(say('hp.sug.matchesLoading', 'Still loading the walks for your dog…', 'Stiamo ancora caricando i sentieri per il tuo cane…')) + '</p>';
