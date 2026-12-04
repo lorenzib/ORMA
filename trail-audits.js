@@ -93586,162 +93586,27 @@
       startPoint: { lat: 46.834893, lng: 12.885749, label: "Forest car park above Stronach, Iselsberg-Stronach" },
       desc: "A summit walk from the forest car park above Stronach up to the Anna-Schutzhaus and the Ederplan, once round the top and back the same way, with the Lienz Dolomites across the valley. 7.1 km, about 2 h 55."
     },
-    'villach-hundsmarhof': {
-      // Hand audit: 4 December 2026, verified on arrival (Region Villach – Faaker See – Ossiacher See on Outdooractive, screen of 4 December 2026; Austrian dog standard of 27 October 2026).
-      // Region Villach – Faaker See – Ossiacher See on Outdooractive: “Hundsmarhof”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
-      // Commune: Villach (no lead order of its own beyond Carinthian law; Carinthia default; Naturpark Dobratsch signs at Heiligengeist ask for a lead). Land Kärnten INSPIRE: the whole line is in the Naturpark Dobratsch and the Landschaftsschutzgebiet Dobratsch, neither with a dog clause; no Natura 2000 site. Roads: 430 m of the Almweg (residential) at Heiligengeist, 8%; the rest gravel forest road, T1; no tertiary or bigger road. Built on the board’s own line, an out-and-back to the Hundsmarhof: 5.3 km drawn against 5.5 km published, which is already the round trip. The page gives 160 m up and 230 m down for the same way there and back; ORMA measures 184 m each way (EU-DEM 25 m) and shows the board’s 160 m.
+    'limone-sentiero-del-sole': {
+      // Hand audit: 4 December 2026, verified on arrival (Limone sul Garda batch 1, board walk on Outdooractive).
+      // Visit Limone sul Garda on Outdooractive: “Sentiero del sole e ciclabile del Garda”, drawn on 100 OSM ways along its published line (data/board-line-routes.geojson).
+      // Shape: the board’s own line walks Limone – Reamol (the start of the suspended cycle path, about 2.4 km) out and back, goes to the end of the suspended path and back to Capo Reamol, and makes two short side trips off the Sentiero del Sole (the First World War viewpoint and the bunkers, with a 73 m knot where the two side paths meet); all declared as on the board’s line. Commune: Limone sul Garda publishes no dog regulation online (its Municipium site and sitemap and the Amministrazione Trasparente “Atti generali” list were checked on 4 December 2026), so the national rule applies (lead of at most 1.5 m in places open to the public, muzzle carried); the town tourist office says dogs may use only the Sopino beach (a beach beside the route, not a walk ban). Park: Alto Garda Bresciano regional park on the whole line (OSM relation 2002034); no visitor rule with a dog clause found (Regolamento faunistico 2019 art. 9 only bans dog training and hunting use in the Parco Naturale). No Natura 2000 site on any of 26 samples (national PCN Natura 2000 WMS, 4 December 2026; the EEA service was down). Roads: no tertiary or bigger road; two crossings of the SS45bis Gardesana (about 10 m each); lanes and old-town streets (Via Nova, Via Fontana, Via Rovina, Via Castello) about 15%; about 3.3 km on the concrete cycle path and its approach. OSM marks about 0.65 km of the Sentiero del Sole descent as T2 (mountain_hiking), and the page warns of a steep descent on stones and gravel with tight, slippery hairpins: caution line. Board grade Facile; one time only (3:35 h). High point 235 m; no board months, so the low-walk snow estimate applies (good all year).
       // The stored line follows the board’s own line, 100% each way.
-      area: "Villach – Heiligengeist – Hundsmarhof (Villacher Alpe)",
-      distance: 5.5,
-      elevation: 160,
-      hours: '2.75',
-      routeShape: 'out-and-back',
-      routeShapeNote: "Out to the Hundsmarhof on the forest road and back the same way, as the board draws it.",
-      routeNumberGuidance: {
-        "mode": "landmarks",
-        "start": "Start at the large car park of the old Dobratsch ski area in Heiligengeist, above Villach, by the Heiligengeist bus stop (line 8570 from Villach main station), where the board starts the walk.",
-        "sequence": "Walk up the asphalt Almweg past the meadows, always following the signs for the Hundsmarhof. After a few minutes cross under a ski lift and go into the forest: most of the climb is now behind you. Follow the gravel forest road, mostly level with small ups and downs, to the meadows of the Hundsmarhof. Come back the same way to Heiligengeist.",
-        "switches": "Up the Almweg on the Hundsmarhof signs; under the ski lift into the forest; the gravel forest road along the slope to the Hundsmarhof; back the same way.",
-        "sources": [
-          {
-            "label": "Region Villach, Hundsmarhof (Outdooractive tour)",
-            "url": "https://www.outdooractive.com/de/r/1485828",
-            "authority": "Region Villach Tourismus GmbH",
-            "tag": "tourist board",
-            "reviewedAt": "2026-12-04"
-          }
-        ]
-      },
-      curated: true,
-      tier: 'route-audited',
-      reviewedAt: '2026-12-04',
-      reviewedBy: 'ORMA route audit',
-      routeAudit: {
-        photo: "The walk to the Hundsmarhof in winter, at about 990 m (Naturpuur on Wikimedia Commons, CC BY-SA 4.0), 8 March 2018, 7 m from the line.",
-        route: "Official one-way walk of 5.5 km from Car park of the old Dobratsch ski area, Heiligengeist, as Region Villach – Faaker See – Ossiacher See on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "From the car park of the old ski area at Heiligengeist, walk up the Almweg on the Hundsmarhof signs, cross under the ski lift into the forest, follow the gravel forest road along the slope to the Hundsmarhof inn, and come back the same way.",
-        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Official: 5.5 km there and back, 160 m up and 230 m down (Region Villach), between 908 m and 1,029 m. The line ORMA drew from the board’s own measures 5.3 km, with 184 m of climb (EU-DEM 25 m)."
-      },
-      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
-      verified: {
-        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
-        sources: [
-          "Region Villach on Outdooractive, “Hundsmarhof” (its tour page, with figures and line)",
-          "Stadt Villach on oesterreich.gv.at („Leben in der Stadt Villach“, read 4 December 2026): the Carinthian lead and muzzle rules, a lead at all times in hunting grounds outside built-up areas, and one dog-free zone (Hundeverbotszone Silbersee, council order of 28 June 2023), which is not on the walk",
-          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 4 December 2026): Naturpark Dobratsch (LGBl. 67/2019, no dog clause) and Landschaftsschutzgebiet Dobratsch (LGBl. 45/1970)",
-          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
-          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
-        ],
-        date: '2026-12-04'
-      },
-      shadeCoverage: 45,
-      heatRisk: 'low',
-      exposure: false,
-      surfaceHazards: ["The first few hundred metres are on the asphalt Almweg at Heiligengeist, used by cars to the houses: keep your dog on a short lead there","In winter the forest road can be snowy or icy: check your dog’s paws for snow and ice"],
-      terrainType: "Village lane and gravel forest road",
-      shadeDescription: "Partly shaded: the forest road runs through spruce forest; the meadows at Heiligengeist and round the Hundsmarhof are open.",
-      terrainDescription: "An easy half-day walk on the north side of the Villacher Alpe, in the Naturpark Dobratsch: up past the meadows of the old Heiligengeist ski area, then along a gravel forest road that keeps almost level to the Hundsmarhof, a rustic inn on its own meadow, open in winter too. The board says the way is fine with a pushchair.",
-      waterDescription: "No water on the way; the Hundsmarhof inn at the turning point. Bring water and a bowl.",
-      dogNotes: "Villach has no lead order of its own beyond Carinthian law (the city’s page on oesterreich.gv.at lists the Carinthian rules and one dog-free zone, at the Silbersee, which is not on this walk); ORMA’s Carinthia standard applies. Naturpark Dobratsch signs at Heiligengeist also ask for dogs on a lead. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
-      tips: "Start at the car park of the old ski area in Heiligengeist, reached by bus 8570 from Villach: about 5.5 km there and back with 160 m of climb, about 2 h 45 with a stop. The Hundsmarhof is open in winter too.",
-      sourceLinks: [
-        { label: "Region Villach on Outdooractive, Hundsmarhof", url: "https://www.outdooractive.com/de/r/1485828" },
-        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
-      ],
-      startPoint: { lat: 46.615164, lng: 13.747812, label: "Car park of the old Dobratsch ski area, Heiligengeist" },
-      desc: "An easy forest-road walk on the Villacher Alpe, from Heiligengeist above Villach to the Hundsmarhof inn and back the same way. 5.5 km, about 2 h 45."
-    },
-    'villach-warmbad-birkenhain': {
-      // Hand audit: 4 December 2026, verified on arrival (Region Villach – Faaker See – Ossiacher See on Outdooractive, screen of 4 December 2026; Austrian dog standard of 27 October 2026).
-      // Region Villach – Faaker See – Ossiacher See on Outdooractive: “Warmbad - Birkenhainrunde”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
-      // Commune: Villach (no lead order of its own beyond Carinthian law; Carinthia default). Land Kärnten INSPIRE: about 1 km of the line, round the Birkenhain, is in the Europaschutzgebiet Schütt-Graschelitzen (lead in the open landscape, § 3 Z 8), the Naturpark Dobratsch and the Landschaftsschutzgebiet Dobratsch. Roads: 10 m across the Warmbader Straße (tertiary) at the start; 280 m of service road and 160 m of the Napoleonwiese lane, 14%; the rest footway, park path and forest road, T1. The board clears the paths in winter. Built on the board’s own loop, 3.2 km drawn against 3.3 km published, with its short there-and-back by the Dr. Adolf Schärf memorial (sideTrips).
-      // The stored line follows the board’s own line, 100% each way.
-      area: "Villach – Warmbad – Birkenhain",
-      distance: 3.3,
-      elevation: 38,
-      hours: '1',
-      routeShape: 'lollipop',
-      routeShapeNote: "From the station into the spa park, one loop round the Birkenhain and down past the chapel, with a short there-and-back by the Schärf memorial, and the same short way back to the station, as the board draws it.",
-      routeNumberGuidance: {
-        "mode": "landmarks",
-        "start": "Start at Villach Warmbad station, on the S-Bahn from Villach main station, where the board starts the walk.",
-        "sequence": "Cross the Warmbader Straße towards the Kärnten Therme and the Warmbaderhof. Follow the asphalt road to the right to a signed junction in the spa park, go a few metres on towards the Josefinenhof and before it turn left to the Dr. Adolf Schärf memorial, then follow the path along the outflow of the Maibacherl. Turn right to a bridge with a large map board, then left up the asphalt road; near the top turn right again and reach the Birkenhain. Walk round the birch grove anticlockwise, past the pond at the western end of the meadow, then go straight down the forest path to the Holy Trinity chapel, through the spa park and back to the station.",
-        "switches": "Across the Warmbader Straße to the Warmbaderhof; right to the spa park; left to the Schärf memorial and along the Maibacherl; right to the bridge and left up the road; right near the top to the Birkenhain; anticlockwise round the grove past the pond; down the forest path to the chapel and the station.",
-        "sources": [
-          {
-            "label": "Region Villach, Warmbad - Birkenhainrunde (Outdooractive tour)",
-            "url": "https://www.outdooractive.com/de/r/55245379",
-            "authority": "Region Villach Tourismus GmbH",
-            "tag": "tourist board",
-            "reviewedAt": "2026-12-04"
-          }
-        ]
-      },
-      curated: true,
-      tier: 'route-audited',
-      reviewedAt: '2026-12-04',
-      reviewedBy: 'ORMA route audit',
-      routeAudit: {
-        photo: "The Holy Trinity chapel at Warmbad, on the way back (Hans0603 on Mapillary, CC BY-SA 4.0), 20 August 2024, 5 m from the line.",
-        route: "Official loop of 3.3 km from Villach Warmbad station, as Region Villach – Faaker See – Ossiacher See on Outdooractive publishes it; the stored line is drawn on 27 OSM ways along the published line, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "From Villach Warmbad station, cross the Warmbader Straße to the Warmbaderhof, go right through the spa park to the Dr. Adolf Schärf memorial, follow the Maibacherl to the bridge, go left up the road and right to the Birkenhain, walk round the birch grove anticlockwise past the pond, and go down the forest path past the Holy Trinity chapel to the station.",
-        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Official: 3.3 km, 38 m of climb (Region Villach), between 497 m and 533 m. The line ORMA drew from the board’s own measures 3.2 km."
-      },
-      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
-      verified: {
-        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
-        sources: [
-          "Region Villach on Outdooractive, “Warmbad - Birkenhainrunde” (its tour page, with figures and line)",
-          "Stadt Villach on oesterreich.gv.at („Leben in der Stadt Villach“, read 4 December 2026): the Carinthian lead and muzzle rules, a lead at all times in hunting grounds outside built-up areas, and one dog-free zone (Hundeverbotszone Silbersee, council order of 28 June 2023), which is not on the walk",
-          "Europaschutzgebiet „Schütt-Graschelitzen“ (LGBl. 67/2014, RIS, read 4 December 2026), § 3 Z 8: taking dogs off the lead into the open landscape is forbidden",
-          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 4 December 2026): Naturpark Dobratsch (LGBl. 67/2019, no dog clause) and Landschaftsschutzgebiet Dobratsch (LGBl. 45/1970)",
-          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
-          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
-        ],
-        date: '2026-12-04'
-      },
-      shadeCoverage: 62,
-      heatRisk: 'moderate',
-      exposure: false,
-      surfaceHazards: ["The walk starts by crossing the Warmbader Straße and goes through the spa grounds: keep your dog on a short lead there","Round the Birkenhain the walk is in the Schütt-Graschelitzen protected area, where dogs must be on a lead"],
-      terrainType: "Spa park paths, lanes and forest roads",
-      shadeDescription: "Mostly shaded: the forest road up to the Birkenhain and the path down to the chapel are in the forest; the spa park and the birch meadow are open.",
-      terrainDescription: "A short, easy loop through the spa area of Warmbad on the eastern foot of the Villacher Alpe, with information boards along the way: through the spa park and along the warm Maibacherl, up through mixed forest to the Birkenhain, a birch grove with a pond at the edge of a meadow, and down past the Holy Trinity chapel. The board keeps the paths cleared in winter.",
-      waterDescription: "The Maibacherl and the pond at the Birkenhain are on the way, but keep your dog out of the pond. Cafés and the Kärnten Therme at the start. Bring water and a bowl.",
-      dogNotes: "Villach has no lead order of its own beyond Carinthian law (the city’s page on oesterreich.gv.at lists the Carinthian rules and one dog-free zone, at the Silbersee, which is not on this walk); ORMA’s Carinthia standard applies. Round the Birkenhain the walk is in the Europaschutzgebiet Schütt-Graschelitzen, where taking dogs off the lead into the open landscape is forbidden. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
-      tips: "Start at Villach Warmbad station: about 3.3 km with 38 m of climb, about 1 h. The board clears the paths in winter, so it is a good walk all year.",
-      sourceLinks: [
-        { label: "Region Villach on Outdooractive, Warmbad - Birkenhainrunde", url: "https://www.outdooractive.com/de/r/55245379" },
-        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
-      ],
-      sideTrips: [{"km":0.4,"note":"a short there-and-back by the Dr. Adolf Schärf memorial and the outflow of the Maibacherl, as on the board’s line"}],
-      startPoint: { lat: 46.588714, lng: 13.828187, label: "Villach Warmbad station" },
-      desc: "A short, easy loop from Warmbad station through the spa park and the forest to the Birkenhain birch grove and its pond, and back past the Holy Trinity chapel, on paths the board clears in winter. 3.3 km, about 1 h."
-    },
-    'villach-warmbad-archaeology-trail': {
-      // Hand audit: 4 December 2026, verified on arrival (Region Villach – Faaker See – Ossiacher See on Outdooractive, screen of 4 December 2026; Austrian dog standard of 27 October 2026).
-      // Region Villach – Faaker See – Ossiacher See on Outdooractive: “Archäologie Pfad Warmbad”, drawn on 35 OSM ways along its published line (data/board-line-routes.geojson).
-      // Commune: Villach (no lead order of its own beyond Carinthian law; Carinthia default). Land Kärnten INSPIRE: nearly the whole line is in the Europaschutzgebiet Schütt-Graschelitzen (lead in the open landscape, § 3 Z 8), the Naturpark Dobratsch and the Landschaftsschutzgebiet Dobratsch. Roads: none; forest road, path and spa-park footway. OSM grades 450 m of path over the top of the Tscheltschnigkogel, from the settlement walls to the Durezza cave, as mountain_hiking (T2): caution line. Built on the board’s own loop, 6.1 km drawn against 6 km published, with its out-and-back along the Römerstraße (sideTrips) and the 530 m of forest road below the Tscheltschnigkogel that its line walks both ways (walkedTwice).
-      // The stored line follows the board’s own line, 100% each way.
-      area: "Villach – Warmbad – Tscheltschnigkogel",
-      distance: 6,
-      elevation: 202,
-      hours: '1.88',
+      area: "Limone sul Garda – Via Nova – Reamol – ciclopedonale del Garda – Sentiero del Sole",
+      distance: 10.2,
+      elevation: 249,
+      hours: '3.58',
       routeShape: 'loop',
-      routeShapeNote: "One loop, as the board draws it, with its out-and-back along the Römerstraße: north through the forest, over the Tscheltschnigkogel and back past the Durezza cave.",
+      routeShapeNote: "A loop with a stem from Limone, as Visit Limone sul Garda publishes it (10.2 km, 249 m up, 244 m down, 3:35 h, Facile): out along Via Nova and the suspended cycle path, back on the Sentiero del Sole, and the last 2.4 km on the way you came.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at the Warmbaderhof in Villach Warmbad, a short walk from Warmbad station (S-Bahn or bus 10 from Villach main station), where the board starts the walk.",
-        "sequence": "Walk through the spa park to the chapel and up towards the Napoleonwiese, with the first burial mounds, and walk out along the old Römerstraße and back. Then go north on the wide path through mixed forest; opposite a small pond are the remains of lime kilns, and the rock face of the Tscheltschnigkogel, with the Eggerloch cave, comes into view. Past the rock face and the butterfly meadow, climb briefly north onto the Tscheltschnigkogel, past the walls of the oldest church in the region, the hilltop settlement and the remains of a late Roman building with underfloor heating, to the 696 m top with its view over Warmbad and the Karawanken. Come back past the Durezza cave to the start.",
-        "switches": "Through the spa park to the chapel; up to the Napoleonwiese and out along the Römerstraße and back; north on the wide forest path past the lime kilns; past the rock face and up the Tscheltschnigkogel; over the top past the settlement; down past the Durezza cave to the Warmbaderhof.",
+        "start": "Start on Lungolago Marconi, the lakefront in the centre of Limone sul Garda. Limone has paid car parks above the centre on the Gardesana, and buses and boats from Riva del Garda and the other lake towns.",
+        "sequence": "From Lungolago Marconi walk through the old centre and up to Via Nova, with the little church of San Rocco on your left (its terrace has a view over Limone). Follow the signs of the Sentiero del Sole – Ciclabile del Garda (135) along Via Nova among olive trees. Past the Hotel Villa Romantica, keep straight on at the junction where the path to the Sopino waterfall goes left, pass a small fountain, and climb gently to the start of the suspended cycle-pedestrian path at Reamol, about 2.5 km from the centre. Walk the suspended path, fixed to the cliff above the water, to its end at the border with Trentino, then come back along it as far as Capo Reamol. There leave the cycle path, cross the Gardesana carefully and join the Sentiero del Sole (signs). Take the short side path on the right to the viewpoint with First World War Italian army posts and come back, then the path on the right to the war bunkers and tunnels and come back. Now follow the Sentiero del Sole south: it drops gently, enters the trees, climbs again past a lime kiln with information boards, and reaches a panoramic bench. After the bench comes a steep descent on stones and gravel with tight, slippery hairpins, down to the Gardesana near the start of the cycle path. Cross the road and walk back to the centre of Limone the way you came.",
+        "switches": "Through the old centre to Via Nova (San Rocco on the left); the Sentiero del Sole – Ciclabile del Garda 135 signs along Via Nova; straight on at the Sopino junction, past the small fountain; the suspended cycle path from Reamol to the Trentino border; back along it to Capo Reamol; across the Gardesana onto the Sentiero del Sole; side trips right to the war viewpoint and to the bunkers, each there and back; the Sentiero del Sole south past the lime kiln and the panoramic bench; the steep descent to the Gardesana; back to Limone the same way.",
         "sources": [
           {
-            "label": "Region Villach, Archäologie Pfad Warmbad (Outdooractive tour)",
-            "url": "https://www.outdooractive.com/de/r/15591719",
-            "authority": "Region Villach Tourismus GmbH",
+            "label": "Visit Limone sul Garda, Sentiero del sole e ciclabile del Garda (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/800216343",
+            "authority": "Visit Limone sul Garda (Consorzio Turistico Limonese)",
             "tag": "tourist board",
             "reviewedAt": "2026-12-04"
           }
@@ -93752,112 +93617,49 @@
       reviewedAt: '2026-12-04',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "The path past the old walls of the hilltop settlement on the Tscheltschnigkogel (Niki.L on Wikimedia Commons, CC BY-SA 4.0), 5 September 2021, 6 m from the line.",
-        route: "Official loop of 6 km from The Warmbaderhof, Villach Warmbad, as Region Villach – Faaker See – Ossiacher See on Outdooractive publishes it; the stored line is drawn on 35 OSM ways along the published line, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "From the Warmbaderhof, walk through the spa park to the chapel and up to the Napoleonwiese, out along the Römerstraße and back, then north on the wide forest path past the lime kilns and the rock face, up the Tscheltschnigkogel past the old church walls and the hilltop settlement to the top, and back down past the Durezza cave to the start.",
+        photo: "The suspended cycle-pedestrian path on the cliffs above Lake Garda at Limone (Davide Mauro on Wikimedia Commons, CC BY-SA 4.0), 1 August 2019, 10 m from the line.",
+        route: "Official loop of 10.2 km from Lungolago Marconi in the centre of Limone sul Garda, as Visit Limone sul Garda on Outdooractive publishes it; the stored line is drawn on 100 OSM ways along the published line, 10.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Lungolago Marconi along Via Nova on the Sentiero del Sole – Ciclabile del Garda (135) to Reamol; the suspended cycle-pedestrian path to the Trentino border and back to Capo Reamol; across the Gardesana and back south on the Sentiero del Sole, with side trips to the First World War viewpoint and bunkers; down to the Gardesana and back to Limone on Via Nova.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Official: 6 km, 202 m up and 196 m down (Region Villach), between 495 m and 695 m. The line ORMA drew from the board’s own measures 6.1 km."
+        elevation: "Official: 10.2 km, 249 m up and 244 m down, 3:35 h, Facile, between 70 m and 235 m (Visit Limone sul Garda on Outdooractive)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
-          "Region Villach on Outdooractive, “Archäologie Pfad Warmbad” (its tour page, with figures and line)",
-          "Stadt Villach on oesterreich.gv.at („Leben in der Stadt Villach“, read 4 December 2026): the Carinthian lead and muzzle rules, a lead at all times in hunting grounds outside built-up areas, and one dog-free zone (Hundeverbotszone Silbersee, council order of 28 June 2023), which is not on the walk",
-          "Europaschutzgebiet „Schütt-Graschelitzen“ (LGBl. 67/2014, RIS, read 4 December 2026), § 3 Z 8: taking dogs off the lead into the open landscape is forbidden",
-          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 4 December 2026): Naturpark Dobratsch (LGBl. 67/2019, no dog clause) and Landschaftsschutzgebiet Dobratsch (LGBl. 45/1970)",
-          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
-          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+          "Visit Limone sul Garda, “Sentiero del sole e ciclabile del Garda” (Outdooractive tour 800216343, with figures, directions and line)",
+          "Comune di Limone sul Garda publishes no dog regulation online (its website, sitemap and the Amministrazione Trasparente “Atti generali” list were checked on 4 December 2026), so the Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "Visit Limone sul Garda (town tourist office): dogs are allowed all year only on the Sopino beach",
+          "Parco Alto Garda Bresciano on the whole line (OSM relation 2002034): no visitor regulation with a dog clause published online; the Regolamento faunistico (Assemblea n. 11 of 1 July 2019) art. 9 only bans dog training and hunting use in the Parco Naturale",
+          "National PCN Natura 2000 service (MASE), 26 points along the line on 4 December 2026: no SIC, ZSC or ZPS on the line",
+          "OpenStreetMap ways along the board’s line (100 ways), road, surface, woodland and water data"
         ],
         date: '2026-12-04'
       },
-      shadeCoverage: 90,
-      heatRisk: 'low',
+      shadeCoverage: 12,
+      heatRisk: 'high',
       exposure: false,
-      surfaceHazards: ["Over the top of the Tscheltschnigkogel, about 450 m from the settlement walls down to the Durezza cave, the path is a narrow mountain path (T2) with a short steep climb: keep your dog close and on a lead, and take care when it is wet or icy","The caves on the way (Eggerloch, Durezza) are closed shafts and holes in the rock: keep your dog on the path"],
-      terrainType: "Forest roads and forest paths",
-      shadeDescription: "Almost all shaded: the walk runs through the mixed forest on the eastern foot of the Villacher Alpe.",
-      terrainDescription: "A six-kilometre history trail with 13 boards through the forest above Warmbad: Bronze Age burial mounds and the old Roman road on the Napoleonwiese, the remains of lime kilns, a shot factory and a brickworks below the rock face of the Tscheltschnigkogel, and on its top the late Roman hilltop settlement with the oldest church in the Villach area, before the way back past the Durezza cave.",
-      waterDescription: "A small pond by the lime kilns; no other water on the way. Cafés at the Warmbaderhof and the Kärnten Therme. Bring water and a bowl.",
-      dogNotes: "Villach has no lead order of its own beyond Carinthian law (the city’s page on oesterreich.gv.at lists the Carinthian rules and one dog-free zone, at the Silbersee, which is not on this walk); ORMA’s Carinthia standard applies. Nearly the whole walk is in the Europaschutzgebiet Schütt-Graschelitzen, where taking dogs off the lead into the open landscape is forbidden. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
-      tips: "Start at the Warmbaderhof, a short walk from Villach Warmbad station: about 6 km with 202 m of climb, about 1 h 55. The board lists it for every month; the short climb over the top is slippery when wet or icy.",
+      surfaceHazards: ["About 0.65 km of the Sentiero del Sole descent is mountain path (T2): steep, on stones and gravel, with tight hairpins that the board calls slippery. Sure footing needed; keep your dog close","Two crossings of the busy Gardesana (SS45bis): keep your dog on a short lead there","The suspended cycle path is shared with many bikes, above a long drop to the lake: keep your dog on a short lead and to the side","The First World War bunkers and tunnels have drops and dark passages: keep your dog on the lead and out of them","Little shade on the cycle path and the open slope: in summer go early or late, and carry water for your dog"],
+      terrainType: "Old-town streets, a quiet lane, a suspended concrete cycle path and a stony path along the slope",
+      shadeDescription: "Mostly open: olive groves along Via Nova, bare rock along the cycle path, some scrub and trees on the Sentiero del Sole.",
+      terrainDescription: "Limone sul Garda sits under steep cliffs at the north-west end of Lake Garda, famous for its lemon houses. Since 2018 a cycle-pedestrian path two and a half metres wide has hung from the cliffs above the water north of the town, with views across to Monte Baldo. The walk goes out along it to the border with Trentino and comes back higher up on the Sentiero del Sole, an old path along the slope past the posts and bunkers of the First World War front, which ran here between Italy and Austria-Hungary, and an old lime kiln.",
+      waterDescription: "OSM maps several drinking fountains in the centre of Limone in the first 0.9 km, and the page mentions a small fountain on Via Nova at about km 1.4. Toilets at the start of the cycle path at Reamol, about km 2.6. No water on the cycle path or the Sentiero del Sole: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a short lead on the suspended cycle path, which is busy with bikes, and at the two crossings of the Gardesana; carry a lead and a muzzle, as the national rule asks. Limone’s tourist office says dogs may use only the Sopino beach.",
+      tips: "Start from the lakefront of Limone, reached by car, bus or boat: 10.2 km with 249 m of climb, about 3 h 35 as Visit Limone sul Garda gives. Good all year; best from autumn to spring, when the cycle path is quiet and the slope is not hot.",
       sourceLinks: [
-        { label: "Region Villach on Outdooractive, Archäologie Pfad Warmbad", url: "https://www.outdooractive.com/de/r/15591719" },
+        { label: "Visit Limone sul Garda, Sentiero del sole e ciclabile del Garda (Outdooractive)", url: "https://www.outdooractive.com/it/r/800216343" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Visit Limone sul Garda, holiday with your dog (dogs only on the Sopino beach)", url: "https://www.visitlimonesulgarda.com/it/vacanza-cane-limone-garda.htm" },
+        { label: "Geoportale Nazionale (MASE), Natura 2000 sites WMS (SIC, ZSC, ZPS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&SERVICE=WMS&REQUEST=GetCapabilities" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      sideTrips: [{"km":1.21,"note":"out along the Römerstraße, the old Roman road by the Napoleonwiese burial mounds, and back, as on the board’s line"}],
+      sideTrips: [{"km":4.4,"note":"out to the end of the suspended cycle path at the Trentino border and back to Capo Reamol, as on the board’s line"},{"km":5.81,"note":"to the viewpoint with First World War posts and back, as on the board’s line"},{"km":6.02,"note":"a short knot where the viewpoint and bunker side paths meet, as on the board’s line"},{"km":6.23,"note":"to the First World War bunkers and tunnels and back, as on the board’s line"}],
       walkedTwice: [
-        { from: 2.83, to: 3.36, note: "the forest road from the old brickworks towards the Tscheltschnigkogel, on the way up" },
-        { from: 4.93, to: 5.46, note: "the same forest road on the way back from the Durezza cave, as on the board’s line" }
+        { from: 0, to: 2.4, note: "Limone to the start of the suspended cycle path at Reamol, walked again on the way back, as on the board’s line" },
+        { from: 7.85, to: 10.2, note: "Reamol back to Limone on the way you came, as on the board’s line" }
       ],
-      startPoint: { lat: 46.589476, lng: 13.824518, label: "The Warmbaderhof, Villach Warmbad" },
-      desc: "A forest loop from Warmbad past Bronze Age burial mounds, the old Roman road and the lime kilns, over the Tscheltschnigkogel with its late Roman hilltop settlement, and back past the Durezza cave. 6 km, about 1 h 55."
-    },
-    'faak-burgarena-finkenstein': {
-      // Hand audit: 4 December 2026, verified on arrival (Region Villach – Faaker See – Ossiacher See on Outdooractive, screen of 4 December 2026; Austrian dog standard of 27 October 2026).
-      // Region Villach – Faaker See – Ossiacher See on Outdooractive: “Burgarena Finkenstein”, drawn on 65 OSM ways along its published line (data/board-line-routes.geojson).
-      // Commune: Finkenstein am Faaker See (a lead outside villages until 31 July under a Villach-Land district order, as the commune told oesterreich.gv.at; the Carinthia default, a lead all year, is stricter). Land Kärnten INSPIRE: no protected site on the line. Roads: 220 m on the L53 (Seeufer-Landesstraße) in Faak, in two stretches walked out and back (80 + 30 m each way), plus about 30 m beside the B85: under 300 m in all; 5.7 km of village street and lane in Faak, Pogöriach and Altfinkenstein (43%, under half); the rest forest road and path. OSM grades 940 m of path down from the castle ruins towards Pogöriach as mountain_hiking (T2), the board grades the walk T2: caution line. Built on the board’s own line, 13.1 km drawn against 13.3 km published.
-      // The stored line follows the board’s own line, 100% each way.
-      area: "Faak am See – Kanzianiberg – Burgruine Finkenstein (Faaker See)",
-      distance: 13.3,
-      elevation: 355,
-      hours: '3.75',
-      routeShape: 'lollipop',
-      routeShapeNote: "From Faak to Pogöriach, one loop round the Kanzianiberg and over the castle ruins, and the same way back to Faak, as the board draws it.",
-      routeNumberGuidance: {
-        "mode": "landmarks",
-        "start": "Start at the tourist office in Faak am See, with free parking, reached by Postbus or by train to Faak am See station, where the board starts the walk.",
-        "sequence": "Go south on the Alpe-Adria-Trail towards Pogöriach, walk through the village and follow the way towards Finkenstein. A forest path brings you to the edge of Finkenstein, and from there the walk goes round the Kanzianiberg, past its water trail. From the Kanzianiberg the path climbs to the Finkenstein castle ruins, with a fine view over the Faaker See, the Dobratsch and the Gerlitzen. North of the ruins a forest path, again on the Alpe-Adria-Trail, leads back down to Pogöriach, and from there you return the same way to Faak.",
-        "switches": "South on the Alpe-Adria-Trail to Pogöriach; through the village towards Finkenstein; the forest path to the edge of Finkenstein; round the Kanzianiberg; up to the castle ruins; the forest path north of the ruins down to Pogöriach; back the same way to Faak.",
-        "sources": [
-          {
-            "label": "Region Villach, Burgarena Finkenstein (Outdooractive tour)",
-            "url": "https://www.outdooractive.com/de/r/2883210",
-            "authority": "Region Villach Tourismus GmbH",
-            "tag": "tourist board",
-            "reviewedAt": "2026-12-04"
-          }
-        ]
-      },
-      curated: true,
-      tier: 'route-audited',
-      reviewedAt: '2026-12-04',
-      reviewedBy: 'ORMA route audit',
-      routeAudit: {
-        photo: "A gravel path under the trees in Faak, near the start (alesarrett on Mapillary, CC BY-SA 4.0), 1 May 2025, 24 m from the line.",
-        route: "Official loop of 13.3 km from Tourist office, Faak am See, as Region Villach – Faaker See – Ossiacher See on Outdooractive publishes it; the stored line is drawn on 65 OSM ways along the published line, 13.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "From the tourist office in Faak am See, follow the Alpe-Adria-Trail south through Pogöriach towards Finkenstein, take the forest path to the edge of Finkenstein, walk round the Kanzianiberg, climb to the Finkenstein castle ruins, and come back down the forest path north of the ruins on the Alpe-Adria-Trail to Pogöriach and the same way to Faak.",
-        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Official: 13.3 km, 355 m of climb (Region Villach), between 562 m and 802 m. The line ORMA drew from the board’s own measures 13.1 km."
-      },
-      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
-      verified: {
-        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
-        sources: [
-          "Region Villach on Outdooractive, “Burgarena Finkenstein” (its tour page, with figures and line)",
-          "Marktgemeinde Finkenstein am Faaker See on oesterreich.gv.at („Leben in der Gemeinde Finkenstein am Faaker See“, read 4 December 2026): a general lead outside the villages until 31 July under a Bezirkshauptmannschaft Villach-Land order; a lead and muzzle for dogs known to bite",
-          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 4 December 2026): no national park, Natura 2000 site, nature reserve or landscape protection area on the line",
-          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
-          "OpenStreetMap ways along the board’s line (65 ways), road, surface, woodland and water data"
-        ],
-        date: '2026-12-04'
-      },
-      shadeCoverage: 51,
-      heatRisk: 'moderate',
-      exposure: false,
-      surfaceHazards: ["In Faak the walk runs about 110 m along and across the main road by the lake (L53) each way: keep your dog on a short lead there","About 940 m of the walk, down from the castle ruins towards Pogöriach, is a narrow mountain path (T2), and the board grades the walk T2: keep your dog close and on a lead, and take care when it is wet or icy","Nearly half the walk is on village streets and lanes in Faak, Pogöriach and Altfinkenstein: keep your dog on a short lead for cars"],
-      terrainType: "Village streets, lanes, forest roads and paths",
-      shadeDescription: "Half shaded: the forest roads and paths round the Kanzianiberg and below the ruins are in the forest; the village streets of Faak and Pogöriach are in the sun.",
-      terrainDescription: "A longer loop south of the Faaker See: on the Alpe-Adria-Trail through the villages of Faak and Pogöriach, round the limestone Kanzianiberg with its climbing crags and water trail, and up to the ruins of Burg Finkenstein, whose open-air arena hosts summer concerts, with a wide view over the lake to the Dobratsch and the Gerlitzen.",
-      waterDescription: "Springs and the water trail round the Kanzianiberg; inns in Faak, Finkenstein and at the castle ruins. Bring water and a bowl.",
-      dogNotes: "Finkenstein am Faaker See told oesterreich.gv.at that a Villach-Land district order requires a lead outside the villages until 31 July, the breeding season of game; Carinthian law now goes further. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
-      tips: "Start at the tourist office in Faak am See, reached by Postbus or train: about 13.3 km with 355 m of climb, about 3 h 45. The board lists it for every month; go in dry weather for the path below the ruins.",
-      sourceLinks: [
-        { label: "Region Villach on Outdooractive, Burgarena Finkenstein", url: "https://www.outdooractive.com/de/r/2883210" },
-        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
-      ],
-      startPoint: { lat: 46.566236, lng: 13.908414, label: "Tourist office, Faak am See" },
-      desc: "A loop from Faak am See on the Alpe-Adria-Trail round the Kanzianiberg and up to the Finkenstein castle ruins, with views over the Faaker See, and back through Pogöriach. 13.3 km, about 3 h 45."
+      startPoint: { lat: 45.814158, lng: 10.793655, label: "Lungolago Marconi in the centre of Limone sul Garda, the published start" },
+      desc: "A walk from the lakefront of Limone sul Garda out along the suspended cycle path above the water to the Trentino border, and back on the old Sentiero del Sole past First World War posts and a lime kiln. 10.2 km, about 3 h 35."
     }
   };
 

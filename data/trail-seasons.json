@@ -4839,6 +4839,18 @@
         "highPoint": 489
       }
     },
+    "limone-sentiero-del-sole": {
+      "highPoint": 213,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 213
+      }
+    },
     "luesen-panoramaweg": {
       "highPoint": 1258,
       "snow": {

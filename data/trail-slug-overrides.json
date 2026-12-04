@@ -3382,25 +3382,10 @@
       "slug": "ederplan-runde-vom-parkplatz-stronach",
       "gloss": "from the forest car park above Stronach up through the forest to the Anna-Schutzhaus and the Ederplan summit, once round the top, and back down the same way"
     },
-    "villach-hundsmarhof": {
-      "name": "From Heiligengeist to the Hundsmarhof",
-      "slug": "hundsmarhof",
-      "gloss": "from the car park of the old Dobratsch ski area at Heiligengeist along a gravel forest road on the Villacher Alpe to the Hundsmarhof inn, and back the same way"
-    },
-    "villach-warmbad-birkenhain": {
-      "name": "The Birkenhain loop at Warmbad",
-      "slug": "warmbad-birkenhainrunde",
-      "gloss": "a loop from Warmbad station through the spa park and up through the forest to the Birkenhain birch grove and its pond, and back down past the Holy Trinity chapel"
-    },
-    "villach-warmbad-archaeology-trail": {
-      "name": "The Warmbad archaeology trail over the Tscheltschnigkogel",
-      "slug": "archaeologie-pfad-warmbad",
-      "gloss": "a loop from the Warmbaderhof through the spa park and past the Napoleonwiese burial mounds and the old Roman road, north through the forest past the lime kilns to the late Roman hilltop settlement on the Tscheltschnigkogel, and back past the Durezza cave"
-    },
-    "faak-burgarena-finkenstein": {
-      "name": "From Faak round the Kanzianiberg to the Finkenstein castle ruins",
-      "slug": "burgarena-finkenstein",
-      "gloss": "from the tourist office in Faak am See on the Alpe-Adria-Trail through Pogöriach to Finkenstein, round the Kanzianiberg and up to the Finkenstein castle ruins with their open-air arena, and back on a forest path to Pogöriach and Faak"
+    "limone-sentiero-del-sole": {
+      "name": "The Sentiero del Sole and the cycle path above Lake Garda at Limone",
+      "slug": "limone-sentiero-del-sole-ciclopedonale",
+      "gloss": "a walk from the lakefront of Limone sul Garda along Via Nova to the suspended cycle-pedestrian path hung on the cliffs above the lake, out to the Trentino border, and back on the old Sentiero del Sole along the slope past First World War posts, a lime kiln and a panoramic bench"
     }
   }
 }

@@ -6146,37 +6146,13 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-04T18:00:00.000Z"
     },
-    "villach-hundsmarhof": {
-      "url": "https://www.outdooractive.com/de/r/1485828",
-      "publisher": "Region Villach Tourismus GmbH (on Outdooractive)",
-      "name": "Hundsmarhof",
-      "quote": "Leicht · Strecke 5,5 km · Dauer 2:45 h · Aufstieg 160 hm · Abstieg 230 hm · Beste Jahreszeit Jan–Dez · “Der Hundsmarhof hat auch im Winter geöffnet.” · “Der Rückweg erfolgt über dieselbe Route.”",
+    "limone-sentiero-del-sole": {
+      "url": "https://www.outdooractive.com/it/r/800216343",
+      "publisher": "Visit Limone sul Garda (Consorzio Turistico Limonese, the town tourist office, on Outdooractive)",
+      "name": "Sentiero del sole e ciclabile del Garda",
+      "quote": "Distanza 10,2 km · Durata 3:35 h · Salita 249 m · Discesa 244 m · Difficoltà Facile",
       "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-04T18:00:00.000Z"
-    },
-    "villach-warmbad-birkenhain": {
-      "url": "https://www.outdooractive.com/de/r/55245379",
-      "publisher": "Region Villach Tourismus GmbH (on Outdooractive)",
-      "name": "Warmbad - Birkenhainrunde",
-      "quote": "Leicht · Strecke 3,3 km · Dauer 1:00 h · Aufstieg 38 hm · Abstieg 38 hm · Beste Jahreszeit Jan–Dez · “Die Runde durch das Kurgebiet von Warmbad besticht durch die leichte Erreichbarkeit, die vielfältigen Themen am Rande des Weges und dem leichten Streckenverlauf auf durchgängig geräumten Wegen.”",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-04T18:00:00.000Z"
-    },
-    "villach-warmbad-archaeology-trail": {
-      "url": "https://www.outdooractive.com/de/r/15591719",
-      "publisher": "Region Villach Tourismus GmbH (on Outdooractive)",
-      "name": "Archäologie Pfad Warmbad",
-      "quote": "Leicht · Strecke 6 km · Dauer 1:53 h · Aufstieg 202 hm · Abstieg 196 hm · Beste Jahreszeit Jan–Dez · “Die Wegführung ist einfach und für Jung und Alt leicht zu bewältigen.”",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-04T18:00:00.000Z"
-    },
-    "faak-burgarena-finkenstein": {
-      "url": "https://www.outdooractive.com/de/r/2883210",
-      "publisher": "Region Villach Tourismus GmbH (on Outdooractive)",
-      "name": "Burgarena Finkenstein",
-      "quote": "Mittel · T2 · Strecke 13,3 km · Dauer 3:45 h · Aufstieg 355 hm · Abstieg 355 hm · Beste Jahreszeit Jan–Dez · “Mittlere Wanderung - rund um den Kanzianiberg auf dem Wasserweg zur Burgruine Finkenstein”",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-04T18:00:00.000Z"
+      "verifiedAt": "2026-12-04T15:00:00.000Z"
     }
   }
 }
