@@ -35,6 +35,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - A walk with 300 m or more on tertiary or bigger roads is held. Crossings are fine.
 - An all-asphalt walk is held.
 - Held under this rule on 2 Dec 2026: Tegna (Locarno), 300 m on a secondary road; Via del Ceneri (Lugano), lanes 51% of the walk.
+- **Flat winter walks on lanes (owner, 4 Dec 2026):** a flat winter walk mostly on quiet paved lanes may go over the half. The walk says so (“mostly on quiet paved lanes”) in its text and dog notes. Tertiary or bigger roads still hold the walk at 300 m or more. First case: the plain of Gemona (VisitGemona), lanes 62%.
 
 ## Grade (T2 rule, 18 Nov)
 - OSM `sac_scale=mountain_hiking` (T2) is allowed. The walk gets a caution line giving the T2 length.
@@ -93,6 +94,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - A seasonal ban on the route does not hold the walk: build it with that season ban as a `dogRules` entry in `data/road-seasons.json`, so the months with no allowed day show as not for dogs (owner, 2 Dec 2026: Lago di Tret).
 - Check these for every walk: the commune's police or animal regulation, park rules, and Natura 2000 measures. Give a source for each.
 - A ban on land beside the path (meadows, churchyards, lakes) is not a walk ban. Gardens are.
+- **Lead rule that won't open (owner, 4 Dec 2026):** when a commune's dog or lead regulation is indexed online but its text can't be opened, build the walk with the lead line and note in the record that the source is unconfirmed. First case: Piancavallo (Aviano rural police regulation, art. 43).
 
 ## Winter quota (20 Nov)
 - At least 3 in 10 walks added in any 30 days must be good all winter: in season, and not hidden, in each of December, January and February. See `backoffice/OPERATING_STANDARD.md`.

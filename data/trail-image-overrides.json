@@ -3165,6 +3165,23 @@
       }
     },
     {
+      "id": "gemona-piana-silans-scluses",
+      "approvedReviewId": "mapillary-gemona-piana-silans-scluses-on-route",
+      "approvedAt": "2026-12-04T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gemona-piana-field-track.jpg",
+        "heroImage": "images/trails/gemona-piana-field-track.jpg",
+        "imageAlt": "A gravel field road with tree shadows runs between a grassy verge with young trees and a mown field of dry stubble, towards a line of poplars and willows under a clear blue autumn sky",
+        "imageCredit": "The gravel field road near the Sclusés basin on the plain of Gemona",
+        "imageCreditText": "The gravel field road near the Sclusés basin on the plain of Gemona by borgofum",
+        "imageCreator": "borgofum",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=459569208448580",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "giro-del-bulacia",
       "approvedReviewId": "Vf4qJCGNTv1uc52LJmmR",
       "approvedAt": "2026-09-03T21:24:04.197Z",

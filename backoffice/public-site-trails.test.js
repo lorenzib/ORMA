@@ -531,8 +531,11 @@ describe('the existing-site verification boundary',()=>{
     // (Ölberg, Kofelrunde, Schmieden, Timpfler), the Graniteurs, the Sentier
     // du Four and the Pognana Lario sculpture walk, and the curated Geotrail
     // Bulla, retired as a duplicate of osm-11814834.
-    expect(catalogue).toHaveLength(768);
-    expect(currentSiteTrails(catalogue)).toHaveLength(766);
+    // Then 769 and 767 with the first Gemona walk: the plain of Gemona from
+    // the Silans spring to the Sclusés basin, a flat winter walk mostly on
+    // quiet lanes.
+    expect(catalogue).toHaveLength(769);
+    expect(currentSiteTrails(catalogue)).toHaveLength(767);
   });
 
   test('requires the artwork the public trail page needs',()=>{

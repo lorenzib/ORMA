@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gemona-piana-silans-scluses",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.7,
+    "ascentM": 23,
+    "highestPointM": 202,
+    "expectedDuration": "4 h",
+    "difficulty": "Moderate",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 46.272196,
+    "lng": 13.143636,
+    "label": "The Fontana di Silans in Godo, Gemona del Friuli, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The walk is mostly on quiet paved lanes (about 5.3 km), open to local cars and farm vehicles: keep your dog on a short lead there.",
+    "The walk crosses Via Sofia Pecol and passes the roundabout on Via Godo: keep your dog close at the crossings.",
+    "The walk fords the Orvenco stream on its gravel bed and passes two underpasses, which can be flooded after heavy rain.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The plain of Gemona: from the Silans spring to the Sclusés basin": "La piana di Gemona: dalla fontana di Silans agli Sclusés",
+    "The Fontana di Silans in Godo, Gemona del Friuli, the published start": "La fontana di Silans a Godo, Gemona del Friuli, la partenza ufficiale",
+    "The walk is mostly on quiet paved lanes (about 5.3 km), open to local cars and farm vehicles: keep your dog on a short lead there.": "Il percorso è per lo più su stradine asfaltate poco trafficate (circa 5,3 km), aperte alle auto dei residenti e ai mezzi agricoli: lì tieni il cane al guinzaglio corto.",
+    "The walk crosses Via Sofia Pecol and passes the roundabout on Via Godo: keep your dog close at the crossings.": "Il percorso attraversa via Sofia Pecol e passa la rotonda di via Godo: tieni il cane vicino agli attraversamenti.",
+    "The walk fords the Orvenco stream on its gravel bed and passes two underpasses, which can be flooded after heavy rain.": "Il percorso guada il torrente Orvenco sul suo letto di ghiaia e passa due sottopassaggi, che dopo forti piogge possono allagarsi."
+  }
+}

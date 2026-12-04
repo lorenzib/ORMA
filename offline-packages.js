@@ -187,6 +187,7 @@
     'fvg-sappada-rifugio-siera-longrone': "Cima Sappada to Rifugio Siera through the Longrone forest",
     'fvg-venzone-anello-delle-chiesette': "Sentiero Natura - Anello delle chiesette di Venzone",
     'gailtal-almkaese-sonnenalpe': "Alpine cheese walk, Sonnenalpe Nassfeld",
+    'gemona-piana-silans-scluses': "The plain of Gemona: from the Silans spring to the Sclusés basin",
     'giro-del-bulacia': "Giro della Bullaccia",
     'giro-del-sasso-lungo': "Giro del Sasso Lungo",
     'giudicarie-san-martino-bosco-scolpito': "San Martino – Bosco Scolpito",
