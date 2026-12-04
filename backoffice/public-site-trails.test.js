@@ -568,15 +568,22 @@ describe('the existing-site verification boundary',()=>{
     // Then 794 and 792 with the first walks round Lienz: once round the
     // Tristacher See below the Lienz Dolomites, and the Ederplan round from
     // Stronach, which looks across at them.
-    // Then 800 and 798 with six walks from APT Alpe Cimbra on the
-    // Folgaria, Lavarone and Vigolana plateaus: Gionghi – Belvedere, the
-    // Forra del Lupo to Forte Dosso delle Somme and Forte Belvedere down
-    // the Strada Nuova (one way on the board’s pages, walked there and
-    // back), the Piani di Bosentino and Giro del Tomazol loops, and the
-    // short year-round loop from Bosentino to Castel Vigolo, mostly on
-    // quiet lanes.
-    expect(catalogue).toHaveLength(800);
-    expect(currentSiteTrails(catalogue)).toHaveLength(798);
+    // Then 795 and 793 with the Sentiero del Sole at Limone sul Garda, out
+    // on the suspended cycle path and back along the slope.
+    // Then 799 and 797 with the first walks round Villach and the Faaker
+    // See: the Hundsmarhof on the Villacher Alpe, the Birkenhain loop and
+    // the archaeology trail at Warmbad, and the Burgarena loop from Faak.
+    // Then 800 and 798 with the Sopino waterfall at Limone sul Garda, a
+    // short winter walk from the lakefront.
+    // Then 806 and 804 with six walks from APT Alpe Cimbra on the Folgaria,
+    // Lavarone and Vigolana plateaus: Gionghi – Belvedere, the Forra del
+    // Lupo to Forte Dosso delle Somme and Forte Belvedere down the Strada
+    // Nuova (one way on the board’s pages, walked there and back), the
+    // Piani di Bosentino and Giro del Tomazol loops, and the short
+    // year-round loop from Bosentino to Castel Vigolo, mostly on quiet
+    // lanes.
+    expect(catalogue).toHaveLength(806);
+    expect(currentSiteTrails(catalogue)).toHaveLength(804);
   });
 
   test('requires the artwork the public trail page needs',()=>{

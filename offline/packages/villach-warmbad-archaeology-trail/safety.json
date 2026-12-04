@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "villach-warmbad-archaeology-trail",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 202,
+    "highestPointM": 679,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 46.589476,
+    "lng": 13.824518,
+    "label": "The Warmbaderhof, Villach Warmbad"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Over the top of the Tscheltschnigkogel, about 450 m from the settlement walls down to the Durezza cave, the path is a narrow mountain path (T2) with a short steep climb: keep your dog close and on a lead, and take care when it is wet or icy.",
+    "The caves on the way (Eggerloch, Durezza) are closed shafts and holes in the rock: keep your dog on the path.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Warmbad archaeology trail over the Tscheltschnigkogel": "Il sentiero archeologico di Warmbad sul Tscheltschnigkogel",
+    "The Warmbaderhof, Villach Warmbad": "Il Warmbaderhof, Villach Warmbad",
+    "Over the top of the Tscheltschnigkogel, about 450 m from the settlement walls down to the Durezza cave, the path is a narrow mountain path (T2) with a short steep climb: keep your dog close and on a lead, and take care when it is wet or icy.": "In cima al Tscheltschnigkogel, per circa 450 m dalle mura dell’insediamento fino alla grotta Durezza, il sentiero è un sentiero di montagna stretto (T2) con una breve salita ripida: tieni il cane vicino e al guinzaglio, e fai attenzione con il bagnato o il ghiaccio.",
+    "The caves on the way (Eggerloch, Durezza) are closed shafts and holes in the rock: keep your dog on the path.": "Le grotte lungo il percorso (Eggerloch, Durezza) sono pozzi e cavità chiusi nella roccia: tieni il cane sul sentiero."
+  }
+}

@@ -56,7 +56,9 @@
   @media(max-width:430px){
     .wr-gps{max-width:calc(100% - 76px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
     .wr-gps--note{white-space:normal;overflow:visible;}
-    #wrMap .wr-style-switch button{padding:8px 9px;font-size:11px;}
+    #wrMap .wr-style-switch button{padding:8px 9px;font-size:12px;}
+    /* Clear of the map credit, which fills the bottom edge at this width. */
+    #wrMap .wr-style-switch{bottom:40px;}
   }
 </style>
 </head>

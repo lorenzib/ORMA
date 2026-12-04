@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:38:25.301Z",
+  "generatedAt": "2026-12-04T16:07:27.811Z",
   "regions": {
     "dolomites": {
-      "trailCount": 467,
-      "trails": "data/regions/dolomites-trails.js?v=58357efc9123",
+      "trailCount": 461,
+      "trails": "data/regions/dolomites-trails.js?v=f6406afd822b",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -466,12 +466,6 @@
         "primiero-laghi-di-colbricon-da-malga-ces": "data/trail-details/primiero-laghi-di-colbricon-da-malga-ces.js?v=d27458a7c7e7",
         "eisacktal-raas-raiermoos": "data/trail-details/eisacktal-raas-raiermoos.js?v=57e45d537c50",
         "campodenno-dercolo-castel-belasi": "data/trail-details/campodenno-dercolo-castel-belasi.js?v=e29b9f7ba046",
-        "gionghi-baita-belem-belvedere": "data/trail-details/gionghi-baita-belem-belvedere.js?v=2367298daf2e",
-        "serrada-forra-del-lupo-forte-dosso-delle-somme": "data/trail-details/serrada-forra-del-lupo-forte-dosso-delle-somme.js?v=4586b689713e",
-        "forte-belvedere-strada-nuova-val-d-astico": "data/trail-details/forte-belvedere-strada-nuova-val-d-astico.js?v=2f6f82584896",
-        "giro-dei-piani-di-bosentino": "data/trail-details/giro-dei-piani-di-bosentino.js?v=683c19ce3e0f",
-        "giro-del-tomazol-lanzino": "data/trail-details/giro-del-tomazol-lanzino.js?v=4662c0e050b1",
-        "bosentino-castel-vigolo": "data/trail-details/bosentino-castel-vigolo.js?v=419eb645caef",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -597,8 +591,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 32,
-      "trails": "data/regions/lombardy-trails.js?v=a2dc0eef7816",
+      "trailCount": 33,
+      "trails": "data/regions/lombardy-trails.js?v=9831380e9f64",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=d3fe523b2dfc",
@@ -631,7 +625,8 @@
         "como-intelvi-rifugio-prabello": "data/trail-details/como-intelvi-rifugio-prabello.js?v=3f27344086b5",
         "tremosine-monte-bestone-panorami": "data/trail-details/tremosine-monte-bestone-panorami.js?v=4e8440c93fc9",
         "valle-sabbia-idro-anfo-lakeside-path": "data/trail-details/valle-sabbia-idro-anfo-lakeside-path.js?v=fdd1331ebe04",
-        "pontedilegno-case-di-viso-scursai": "data/trail-details/pontedilegno-case-di-viso-scursai.js?v=bc44fd56d31a"
+        "pontedilegno-case-di-viso-scursai": "data/trail-details/pontedilegno-case-di-viso-scursai.js?v=bc44fd56d31a",
+        "limone-sentiero-del-sole": "data/trail-details/limone-sentiero-del-sole.js?v=688e99ac7517"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -789,8 +784,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 44,
-      "trails": "data/regions/tyrol-trails.js?v=e80ca62be903",
+      "trailCount": 48,
+      "trails": "data/regions/tyrol-trails.js?v=10779a0e0278",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -835,7 +830,11 @@
         "seefeld-wanderung-zum-hochleithenkopf": "data/trail-details/seefeld-wanderung-zum-hochleithenkopf.js?v=ce856931524b",
         "seefeld-w18-winterwanderung-wildmoos": "data/trail-details/seefeld-w18-winterwanderung-wildmoos.js?v=f9b02612988d",
         "osttirol-tristachersee-runde": "data/trail-details/osttirol-tristachersee-runde.js?v=c4d967765803",
-        "lienz-ederplan-runde-stronach": "data/trail-details/lienz-ederplan-runde-stronach.js?v=bb4462834ec6"
+        "lienz-ederplan-runde-stronach": "data/trail-details/lienz-ederplan-runde-stronach.js?v=bb4462834ec6",
+        "villach-hundsmarhof": "data/trail-details/villach-hundsmarhof.js?v=112c0ad4b058",
+        "villach-warmbad-birkenhain": "data/trail-details/villach-warmbad-birkenhain.js?v=ced013e60539",
+        "faak-burgarena-finkenstein": "data/trail-details/faak-burgarena-finkenstein.js?v=b942e8389147",
+        "villach-warmbad-archaeology-trail": "data/trail-details/villach-warmbad-archaeology-trail.js?v=f6e538f76bfc"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1374,12 +1373,6 @@
     "primiero-laghi-di-colbricon-da-malga-ces": "dolomites",
     "eisacktal-raas-raiermoos": "dolomites",
     "campodenno-dercolo-castel-belasi": "dolomites",
-    "gionghi-baita-belem-belvedere": "dolomites",
-    "serrada-forra-del-lupo-forte-dosso-delle-somme": "dolomites",
-    "forte-belvedere-strada-nuova-val-d-astico": "dolomites",
-    "giro-dei-piani-di-bosentino": "dolomites",
-    "giro-del-tomazol-lanzino": "dolomites",
-    "bosentino-castel-vigolo": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -1510,6 +1503,7 @@
     "tremosine-monte-bestone-panorami": "lombardy",
     "valle-sabbia-idro-anfo-lakeside-path": "lombardy",
     "pontedilegno-case-di-viso-scursai": "lombardy",
+    "limone-sentiero-del-sole": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -1654,6 +1648,10 @@
     "seefeld-w18-winterwanderung-wildmoos": "tyrol",
     "osttirol-tristachersee-runde": "tyrol",
     "lienz-ederplan-runde-stronach": "tyrol",
+    "villach-hundsmarhof": "tyrol",
+    "villach-warmbad-birkenhain": "tyrol",
+    "faak-burgarena-finkenstein": "tyrol",
+    "villach-warmbad-archaeology-trail": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2509,12 +2507,11 @@
     "seefeld-w18-winterwanderung-wildmoos": "w18-winterwanderung-schlagweg-rauthgatter-wildmoos",
     "osttirol-tristachersee-runde": "tristachersee-runde",
     "lienz-ederplan-runde-stronach": "ederplan-runde-vom-parkplatz-stronach",
-    "gionghi-baita-belem-belvedere": "gionghi-baita-belem-belvedere",
-    "serrada-forra-del-lupo-forte-dosso-delle-somme": "serrada-forra-del-lupo-forte-dosso-delle-somme",
-    "forte-belvedere-strada-nuova-val-d-astico": "forte-belvedere-strada-nuova-val-d-astico",
-    "giro-dei-piani-di-bosentino": "giro-dei-piani-di-bosentino",
-    "giro-del-tomazol-lanzino": "giro-del-tomazol-lanzino",
-    "bosentino-castel-vigolo": "bosentino-castel-vigolo",
+    "limone-sentiero-del-sole": "limone-sentiero-del-sole-ciclopedonale",
+    "villach-hundsmarhof": "hundsmarhof",
+    "villach-warmbad-birkenhain": "warmbad-birkenhainrunde",
+    "faak-burgarena-finkenstein": "burgarena-finkenstein",
+    "villach-warmbad-archaeology-trail": "archaeologie-pfad-warmbad",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3311,12 +3308,11 @@
     "w18-winterwanderung-schlagweg-rauthgatter-wildmoos": "seefeld-w18-winterwanderung-wildmoos",
     "tristachersee-runde": "osttirol-tristachersee-runde",
     "ederplan-runde-vom-parkplatz-stronach": "lienz-ederplan-runde-stronach",
-    "gionghi-baita-belem-belvedere": "gionghi-baita-belem-belvedere",
-    "serrada-forra-del-lupo-forte-dosso-delle-somme": "serrada-forra-del-lupo-forte-dosso-delle-somme",
-    "forte-belvedere-strada-nuova-val-d-astico": "forte-belvedere-strada-nuova-val-d-astico",
-    "giro-dei-piani-di-bosentino": "giro-dei-piani-di-bosentino",
-    "giro-del-tomazol-lanzino": "giro-del-tomazol-lanzino",
-    "bosentino-castel-vigolo": "bosentino-castel-vigolo",
+    "limone-sentiero-del-sole-ciclopedonale": "limone-sentiero-del-sole",
+    "hundsmarhof": "villach-hundsmarhof",
+    "warmbad-birkenhainrunde": "villach-warmbad-birkenhain",
+    "burgarena-finkenstein": "faak-burgarena-finkenstein",
+    "archaeologie-pfad-warmbad": "villach-warmbad-archaeology-trail",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

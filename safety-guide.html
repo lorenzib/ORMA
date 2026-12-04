@@ -100,8 +100,7 @@
 }
 @media(max-width:620px){
   .sg-hero{padding:30px 18px 22px;}
-  .safety-library-page .site-footer{padding-bottom:84px;}
-  .sg-readiness-fab{right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,calc(env(safe-area-inset-bottom,0px) + 12px));padding-right:16px;}
+  .sg-readiness-fab{position:static;width:100%;min-height:64px;margin:0 0 16px;border-radius:16px;padding:10px 16px 10px 10px;box-shadow:none;}
   .sg-wrap{padding-right:16px;padding-left:16px;}
   .sg-panel{padding:20px 18px;}
   .sg-guide-card{grid-template-columns:84px minmax(0,1fr);gap:13px;}
@@ -133,10 +132,6 @@
     <h1>Dog safety</h1>
     <p class="sg-hero-copy section-page-subtitle">Mountain conditions can change quickly, and the same route can affect every dog differently. Use this library to plan for heat, altitude, water, terrain and shared spaces; recognise early warning signs; and know when to turn back or seek help. Each guide turns common mountain risks into practical decisions you can make before you leave and while you are on the trail.</p>
   </div>
-  <button class="sg-readiness-fab" type="button" id="openReadinessQuiz" aria-haspopup="dialog" aria-controls="readinessQuiz">
-    <span class="sg-readiness-fab-icon" aria-hidden="true"><img src="images/editorial/safety-library/inquisitive-dog-quiz-v1.png" alt="" width="320" height="320"></span>
-    <span class="sg-readiness-fab-copy"><small>60-second trail quiz</small><strong>Paws ready?</strong></span>
-  </button>
 </header>
 
 <main class="sg-wrap section-page-wrap content-canvas browse-canvas-wrap">
@@ -160,6 +155,13 @@
       <p><b>Veterinary ambulance:</b> varies by region. Nearest regional help and directions belong on each trail map.</p>
     </section>
   </aside>
+
+  <!-- Floats in a corner on a wide screen; on a phone it is a card here, so it
+       never sits on top of the text. -->
+  <button class="sg-readiness-fab" type="button" id="openReadinessQuiz" aria-haspopup="dialog" aria-controls="readinessQuiz">
+    <span class="sg-readiness-fab-icon" aria-hidden="true"><img src="images/editorial/safety-library/inquisitive-dog-quiz-v1.png" alt="" width="320" height="320"></span>
+    <span class="sg-readiness-fab-copy"><small>60-second trail quiz</small><strong>Paws ready?</strong></span>
+  </button>
 
   <div class="sg-layout">
     <div class="sg-library sg-panel" data-i18n-aria-label="a11y.safety.label.safety-guides" aria-label="Safety guides">

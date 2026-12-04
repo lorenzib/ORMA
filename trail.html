@@ -1251,6 +1251,9 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
 .td2-hero .td2-more-menu .td2-more-item{display:flex;align-items:center;justify-content:flex-start;gap:12px;width:100%;min-height:44px;box-sizing:border-box;padding:10px 12px;border:0;border-radius:8px;background:none;color:#24302A;font:500 15px 'Inter',sans-serif;text-decoration:none;text-align:left;cursor:pointer;}
 .td2-hero .td2-more-menu .td2-more-item:hover{background:#EFEADD;color:#24302A;}
 .td2-hero .td2-more-menu .td2-more-item[hidden]{display:none;}
+/* The offline rows have their words swapped by script as the download runs,
+   so their icon is drawn here rather than sitting in the markup. */
+.td2-more-menu .offline-package .td2-more-item::before{content:"";flex:none;width:20px;height:20px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 4 3.5 6.5v13L9 17l6 2.5 5.500-2.500v-13L15 6.500 9 4ZM9 4v13M15 6.500v13'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 4 3.5 6.5v13L9 17l6 2.5 5.500-2.500v-13L15 6.500 9 4ZM9 4v13M15 6.500v13'/%3E%3C/svg%3E") center/contain no-repeat;}
 .td2-hero .td2-more-menu .offline-package{display:block;width:100%;margin:4px 0 0;padding:4px 0 0;border-top:1px solid #ECE8DC;}
 .td2-hero .td2-more-menu .offline-package[hidden]{display:none;}
 .td2-hero .td2-more-menu .offline-package-row{display:flex;flex-direction:column;align-items:stretch;gap:0;}

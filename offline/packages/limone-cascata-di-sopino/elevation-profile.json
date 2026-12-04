@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "limone-cascata-di-sopino",
+  "distanceKm": 3.2,
+  "ascentM": 99,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 80
+    },
+    {
+      "km": 0.3,
+      "elev": 84
+    },
+    {
+      "km": 0.5,
+      "elev": 152
+    },
+    {
+      "km": 0.8,
+      "elev": 104
+    },
+    {
+      "km": 1,
+      "elev": 155
+    },
+    {
+      "km": 1.2,
+      "elev": 110
+    },
+    {
+      "km": 1.5,
+      "elev": 136
+    },
+    {
+      "km": 1.7,
+      "elev": 136
+    },
+    {
+      "km": 2,
+      "elev": 110
+    },
+    {
+      "km": 2.2,
+      "elev": 117
+    },
+    {
+      "km": 2.4,
+      "elev": 120
+    },
+    {
+      "km": 2.7,
+      "elev": 152
+    },
+    {
+      "km": 2.9,
+      "elev": 84
+    },
+    {
+      "km": 3.2,
+      "elev": 80
+    }
+  ]
+}

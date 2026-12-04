@@ -33,9 +33,11 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 ## Roads (hamlet lanes rule, 18 Nov)
 - Quiet asphalt lanes (OSM `unclassified`, `residential`, `service`) are fine for up to half the walk.
 - A walk with 300 m or more on tertiary or bigger roads is held. Crossings are fine.
+- **Road stretches add up (owner, 4 Dec 2026):** the 300 m limit counts all tertiary-or-bigger road stretches together, even when no single stretch reaches 300 m (Giro del Colle di Tenna: 220 + 250 + 90 m on the SP16 = 560 m, held).
 - An all-asphalt walk is held.
 - Held under this rule on 2 Dec 2026: Tegna (Locarno), 300 m on a secondary road; Via del Ceneri (Lugano), lanes 51% of the walk.
 - **Road stretches add up (owner, 4 Dec 2026):** the 300 m limit counts every tertiary-or-bigger stretch of the walk together, not the longest one. 220 m + 250 m + 90 m = 560 m holds the walk. Crossings still don't count.
+- **Stone-paved old town (owner, 4 Dec 2026):** a car-free, stone-paved old town or lakefront is not asphalt road for the all-asphalt rule (Cascata di Sopino, Limone); a walk entirely on paved road still holds (Onea).
 - **Flat winter walks on lanes (owner, 4 Dec 2026):** a flat winter walk mostly on quiet paved lanes may go over the half. The walk says so (“mostly on quiet paved lanes”) in its text and dog notes. Tertiary or bigger roads still hold the walk at 300 m or more. First case: the plain of Gemona (VisitGemona), lanes 62%.
 
 ## Grade (T2 rule, 18 Nov)
@@ -45,6 +47,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - A side trip may be named by the place it leads into ("into the castle park and back") when the official text names that place (owner, 3 Dec 2026: Schloss Weißenstein).
 - Iron ladders or chains on the route hold the walk like T3 (Valle del Salto, Locarno, 2 Dec 2026).
 - **Safety cords (owner, 4 Dec 2026):** an official page saying exposed stretches are protected with safety cords ("protetti con cordini di sicurezza") holds the walk like T3, even when the sentence reads like the board's stock text.
+- **Safety cords (owner, 4 Dec 2026):** an official page that says exposed stretches are protected with safety cords (“cordini di sicurezza”) holds the walk, even when the sentence reads as stock text (Val di Caldenave, Pizzo di Levico).
 - **Dead-end via ferrata spur (owner, 3 Dec 2026):** a short dead-end spur to a via ferrata (or a T3+ stretch) on an official line is cut from the drawing. Build the walk with figures measured on the trimmed line and a caution line telling walkers not to take the spur (Ischiazza, Val di Cembra). A hard stretch on the through-route still holds the walk.
 
 ## One way (12 and 16 Nov, 1 Dec)
@@ -102,6 +105,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - At least 3 in 10 walks added in any 30 days must be good all winter: in season, and not hidden, in each of December, January and February. See `backoffice/OPERATING_STANDARD.md`.
 - While ORMA is under the quota (`npm run report:winter-mix`), prefer pools likely to give winter walks: lakes, the Ligurian hinterland, low valleys and basins.
 - The quota never relaxes a screening rule.
+- **Snowshoes on the equipment list (owner, 4 Dec 2026):** if a board recommends snowshoes for a walk, it is a snowshoe route and is held, even when the same board calls it a prepared winter path. First case: Dobratsch – Rosstratte (OA 9412491).
 
 ## Lifts
 - A walk where a lift is optional is fine.
