@@ -1644,6 +1644,11 @@
         if(view === 'map' && browseMap) requestAnimationFrame(() => browseMap.resize());
       });
     });
+    // The homepage's "See the map" card opens this page on its map (#map).
+    if(window.location.hash === '#map'){
+      const mapView = document.querySelector('[data-browse-view="map"]');
+      if(mapView) mapView.click();
+    }
 
     if(searchAreaButton) searchAreaButton.addEventListener('click', () => {
       mapBoundsFilter = browseMap && browseMap.bounds();
