@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osm-7548201",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8,
+    "ascentM": 726,
+    "highestPointM": 1521,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 93
+  },
+  "trailhead": {
+    "lat": 46.521378,
+    "lng": 12.457337,
+    "label": "Vara dela Scòla, the car park at the end of the road from the Cornon bridge at Tre Ponti, the leaflet’s start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 6.8 km of mountain path (T2), with a long steep climb on an old military mule track: rougher and steeper in places, for sure-footed walkers and dogs.",
+    "A very steep forest track (about 40%) down to the Casone di Campiviei.",
+    "Ticks are common in these woods: check your dog after the walk.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Vara dela Scòla, the car park at the end of the road from the Cornon bridge at Tre Ponti, the leaflet’s start": "Vara dela Scòla, il parcheggio alla fine della strada dal ponte di Cornon a Tre Ponti, la partenza indicata dal pieghevole",
+    "About 6.8 km of mountain path (T2), with a long steep climb on an old military mule track: rougher and steeper in places, for sure-footed walkers and dogs.": "Circa 6,8 km di sentiero di montagna (T2), con una lunga e ripida salita su una vecchia mulattiera militare: a tratti più accidentato e ripido, per escursionisti e cani dal passo sicuro.",
+    "A very steep forest track (about 40%) down to the Casone di Campiviei.": "Una strada forestale molto ripida (circa 40%) in discesa verso il Casone di Campiviei.",
+    "Ticks are common in these woods: check your dog after the walk.": "Le zecche sono comuni in questi boschi: controlla il cane dopo la passeggiata."
+  }
+}

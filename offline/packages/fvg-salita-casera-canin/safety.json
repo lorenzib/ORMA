@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fvg-salita-casera-canin",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 401,
+    "highestPointM": 1445,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 51
+  },
+  "trailhead": {
+    "lat": 46.331974,
+    "lng": 13.422196,
+    "label": "Car park below Malga Coot, Val Resia, the board’s start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 6.2 km of mountain path (T2) up to Casera Canin and back: rougher and steeper in places, for sure-footed walkers and dogs.",
+    "Ibex and chamois on the steeper slopes: keep your dog on the lead.",
+    "Cows may graze the pastures in summer.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Car park below Malga Coot, Val Resia, the board’s start": "Parcheggio sotto Malga Coot, Val Resia, partenza indicata dalla scheda ufficiale",
+    "About 6.2 km of mountain path (T2) up to Casera Canin and back: rougher and steeper in places, for sure-footed walkers and dogs.": "Circa 6,2 km di sentiero di montagna (T2) fino a Casera Canin e ritorno: a tratti più accidentato e ripido, per escursionisti e cani dal passo sicuro.",
+    "Ibex and chamois on the steeper slopes: keep your dog on the lead.": "Stambecchi e camosci sui pendii più ripidi: tieni il cane al guinzaglio.",
+    "Cows may graze the pastures in summer.": "D'estate nei pascoli possono pascolare le mucche."
+  }
+}
