@@ -222,3 +222,28 @@ describe('The French Alps south of Savoy are their own region, and take nothing 
     expect(regions.countryForRegion('liguria')).toBe('IT');
   });
 });
+
+describe('The Bavarian Alps are Germany, and take no Tyrolean trail with them', () => {
+  const regions = loadRegions();
+  test.each([
+    ['Tegernsee', 47.7099, 11.7543, 'Tegernseer Tal'],
+    ['Spitzingsee', 47.6612, 11.8874, 'Schliersee – Spitzingsee'],
+    ['Oberammergau', 47.5973, 11.0641, 'Ammergau'],
+    ['Linderhof', 47.5716, 10.9608, 'Graswangtal – Ettal'],
+    ['Partnachklamm', 47.4680, 11.1180, 'Werdenfelser Land'],
+    ['Lautersee (Mittenwald)', 47.4360, 11.2370, 'Alpenwelt Karwendel'],
+    ['Kampenwand', 47.7550, 12.3500, 'Priental – Aschau'],
+  ])('%s is labelled in its own valley, in Germany', (name, lat, lng, valley) => {
+    const n = regions.nearestLocality(lat, lng);
+    expect(n.valley).toBe(valley);
+    expect(regions.countryForRegion(n.region)).toBe('DE');
+  });
+  test.each([
+    ['Scharnitz', 47.3880, 11.2640],
+    ['Leutasch – Weidach', 47.3700, 11.1700],
+    ['Gaistalalm', 47.3800, 11.0700],
+    ['Vorderthiersee', 47.5935, 12.1210],
+  ])('%s, across the border, stays in Austria', (name, lat, lng) => {
+    expect(regions.countryForRegion(regions.nearestLocality(lat, lng).region)).toBe('AT');
+  });
+});

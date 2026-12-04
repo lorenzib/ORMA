@@ -61,11 +61,12 @@ describe('the app ships every trail a page can ask for', () => {
   });
 
   test('a picture a script names by path ships, even with a version suffix', () => {
-    // homepage-search.js names its "how it works" pictures as
-    // 'images/orma-how-assess.jpg?v=...', which the markup scan never sees.
+    // A script may name a picture as 'images/name.jpg?v=...', which the
+    // markup scan never sees. homepage-search.js did for its "how it works"
+    // pictures until the ideas-first homepage (4 Dec 2026) dropped them; any
+    // script that names one this way must still find it shipped.
     const named = [...fs.readFileSync(path.join(root, 'homepage-search.js'), 'utf8')
-      .matchAll(/'(images\/orma-how-[^'?]+)\?v=/g)].map(match => match[1]);
-    expect(named).toContain('images/orma-how-assess-1920.jpg');
+      .matchAll(/'(images\/[^'?]+)\?v=/g)].map(match => match[1]);
     expect(named.filter(file => !files.has(file))).toEqual([]);
   });
 
