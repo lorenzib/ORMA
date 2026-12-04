@@ -570,10 +570,13 @@ describe('the existing-site verification boundary',()=>{
     // Stronach, which looks across at them.
     // Then 795 and 793 with the Sentiero del Sole at Limone sul Garda, out
     // on the suspended cycle path and back along the slope.
-    // Then 796 and 794 with the Sopino waterfall at Limone sul Garda, a
+    // Then 799 and 797 with the first walks round Villach and the Faaker
+    // See: the Hundsmarhof on the Villacher Alpe, the Birkenhain loop and
+    // the archaeology trail at Warmbad, and the Burgarena loop from Faak.
+    // Then 800 and 798 with the Sopino waterfall at Limone sul Garda, a
     // short winter walk from the lakefront.
-    expect(catalogue).toHaveLength(796);
-    expect(currentSiteTrails(catalogue)).toHaveLength(794);
+    expect(catalogue).toHaveLength(800);
+    expect(currentSiteTrails(catalogue)).toHaveLength(798);
   });
 
   test('requires the artwork the public trail page needs',()=>{

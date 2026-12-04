@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "villach-warmbad-birkenhain",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.3,
+    "ascentM": 38,
+    "highestPointM": 552,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 62
+  },
+  "trailhead": {
+    "lat": 46.588714,
+    "lng": 13.828187,
+    "label": "Villach Warmbad station"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts by crossing the Warmbader Straße and goes through the spa grounds: keep your dog on a short lead there.",
+    "Round the Birkenhain the walk is in the Schütt-Graschelitzen protected area, where dogs must be on a lead.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Birkenhain loop at Warmbad": "L’anello del Birkenhain a Warmbad",
+    "Villach Warmbad station": "Stazione di Villach Warmbad",
+    "The walk starts by crossing the Warmbader Straße and goes through the spa grounds: keep your dog on a short lead there.": "Il percorso parte attraversando la Warmbader Straße e passa per l’area termale: tieni il cane al guinzaglio corto.",
+    "Round the Birkenhain the walk is in the Schütt-Graschelitzen protected area, where dogs must be on a lead.": "Intorno al Birkenhain il percorso è nell’area protetta Schütt-Graschelitzen, dove i cani devono stare al guinzaglio."
+  }
+}

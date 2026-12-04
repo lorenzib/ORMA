@@ -617,11 +617,17 @@ function initTrailReports(map, trail){
   // reviews.html) land here with ?open=…: show that pop-up, once it is known
   // whether the reader is logged in.
   const wanted = new URLSearchParams(window.location.search);
-  // A Map, not an object: the name comes from the address, and an object
-  // would also answer to names like "constructor".
-  const openers = new Map([['report', openReportModal], ['photo', openPhotoModal], ['review', openReviewModal]]);
-  const wantedOpen = openers.get(wanted.get('open'));
-  if (wantedOpen){
+  // The name comes from the address, so it is only compared with the three
+  // known names, never used to look a function up (CodeQL
+  // js/unvalidated-dynamic-method-call).
+  const wantedKind = wanted.get('open');
+  const wantedKnown = wantedKind === 'report' || wantedKind === 'photo' || wantedKind === 'review';
+  const wantedOpen = rating => {
+    if (wantedKind === 'report') openReportModal(rating);
+    else if (wantedKind === 'photo') openPhotoModal(rating);
+    else if (wantedKind === 'review') openReviewModal(rating);
+  };
+  if (wantedKnown){
     const wantedRating = Number(wanted.get('rating')) || 0;
     const cleaned = new URL(window.location.href);
     cleaned.searchParams.delete('open');

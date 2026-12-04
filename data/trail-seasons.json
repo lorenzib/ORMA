@@ -2218,6 +2218,30 @@
         "highPoint": 1981
       }
     },
+    "faak-burgarena-finkenstein": {
+      "highPoint": 776,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Region Villach – Faaker See – Ossiacher See, Burgarena Finkenstein (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/2883210",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
     "fassa-alpe-di-fuciade": {
       "highPoint": 1984,
       "recommended": {
@@ -12227,6 +12251,78 @@
         ],
         "likelihood": "likely",
         "highPoint": 1938
+      }
+    },
+    "villach-hundsmarhof": {
+      "highPoint": 1013,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Region Villach – Faaker See – Ossiacher See, Hundsmarhof (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/1485828",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
+    "villach-warmbad-archaeology-trail": {
+      "highPoint": 679,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Region Villach – Faaker See – Ossiacher See, Archäologie Pfad Warmbad (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/15591719",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
+    "villach-warmbad-birkenhain": {
+      "highPoint": 552,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Region Villach – Faaker See – Ossiacher See, Warmbad - Birkenhainrunde (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/55245379",
+          "accessedAt": "2026-12-04"
+        }
       }
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {

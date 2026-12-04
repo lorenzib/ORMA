@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "faak-burgarena-finkenstein",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.3,
+    "ascentM": 355,
+    "highestPointM": 776,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 51
+  },
+  "trailhead": {
+    "lat": 46.566236,
+    "lng": 13.908414,
+    "label": "Tourist office, Faak am See"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In Faak the walk runs about 110 m along and across the main road by the lake (L53) each way: keep your dog on a short lead there.",
+    "About 940 m of the walk, down from the castle ruins towards Pogöriach, is a narrow mountain path (T2), and the board grades the walk T2: keep your dog close and on a lead, and take care when it is wet or icy.",
+    "Nearly half the walk is on village streets and lanes in Faak, Pogöriach and Altfinkenstein: keep your dog on a short lead for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Faak round the Kanzianiberg to the Finkenstein castle ruins": "Da Faak intorno al Kanzianiberg ai ruderi del castello di Finkenstein",
+    "Tourist office, Faak am See": "Ufficio turistico, Faak am See",
+    "In Faak the walk runs about 110 m along and across the main road by the lake (L53) each way: keep your dog on a short lead there.": "A Faak il percorso segue e attraversa la strada principale lungo il lago (L53) per circa 110 m all’andata e al ritorno: tieni il cane al guinzaglio corto.",
+    "About 940 m of the walk, down from the castle ruins towards Pogöriach, is a narrow mountain path (T2), and the board grades the walk T2: keep your dog close and on a lead, and take care when it is wet or icy.": "Per circa 940 m, scendendo dai ruderi del castello verso Pogöriach, il percorso è un sentiero di montagna stretto (T2), e l’ente turistico classifica l’escursione T2: tieni il cane vicino e al guinzaglio, e fai attenzione con il bagnato o il ghiaccio.",
+    "Nearly half the walk is on village streets and lanes in Faak, Pogöriach and Altfinkenstein: keep your dog on a short lead for cars.": "Quasi metà del percorso è su strade e stradine di paese a Faak, Pogöriach e Altfinkenstein: tieni il cane al guinzaglio corto per le auto."
+  }
+}
