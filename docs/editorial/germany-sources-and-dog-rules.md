@@ -202,9 +202,10 @@ default in point 1.
      path in Rottach-Egern from May to September) is a walk ban, or a seasonal
      one.
 5. **Map-based commune zones** (the Schliersee maps, the Unterammergau
-   free-running plan): the whole-walk lead line of point 1 already covers
-   them, so the map need not be read before building. Name the commune's rule
-   as "a lead on the paths its ordinance lists".
+   free-running plan): read the commune's map or plan before building a walk
+   in that commune, because a map can also mark no-dog zones such as a
+   lakeshore or a meadow (owner, 4 Dec 2026: "Read every map"). Where the map
+   has not been read yet, hold the walk.
 6. **Hunting law.** Every Bavarian walk carries one warning sentence: in
    hunting grounds a dog must be kept under control, and a dog chasing game may
    be shot (BayJG Art. 42 and 56). This is a warning beside the lead line, and
