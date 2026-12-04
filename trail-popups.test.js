@@ -142,7 +142,9 @@ describe('where the pop-ups are opened from', () => {
     expect(html).toContain("'trail.html?id='+encodeURIComponent(trail)");
     expect(html).toContain('window.location.replace(to)');
     expect(html).toContain('noindex');
-    expect(source('trail-reports.js')).toContain(`${kind}:open`);
+    // The name from the address is looked up in a fixed list, never on an object.
+    expect(source('trail-reports.js')).toMatch(new RegExp(`new Map\\(\\[[^;]*\\['${kind}', open`));
+    expect(source('trail-reports.js')).toContain("openers.get(wanted.get('open'))");
   });
 
   test('the bundle carries photo preparation and the pop-ups before the trail actions', () => {
