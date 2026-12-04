@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-lago-di-carezza-anello-lungo",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.3,
+    "ascentM": 98,
+    "highestPointM": 1667,
+    "expectedDuration": "1 h 5 min",
+    "difficulty": "Easy",
+    "shadePercent": 42
+  },
+  "trailhead": {
+    "lat": 46.411272,
+    "lng": 11.575147,
+    "label": "The Lago di Carezza car park (paid), the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.410942,
+      "lng": 11.575629,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Nova Levante requires a lead of at most 1.5 m, and dogs are not allowed on farmed meadows: keep your dog on the path.",
+    "The loop crosses the SS241 road at the Hotel Lake & River: keep your dog on a short lead and cross with care.",
+    "The suspension bridge has a metal grid floor: some dogs dislike it, so carry a small dog or take it slowly.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The long loop at the Lago di Carezza": "Il percorso circolare lungo al Lago di Carezza",
+    "The Lago di Carezza car park (paid), the published start": "Il parcheggio del Lago di Carezza (a pagamento), la partenza indicata",
+    "Nova Levante requires a lead of at most 1.5 m, and dogs are not allowed on farmed meadows: keep your dog on the path.": "Nova Levante richiede un guinzaglio di al massimo 1,5 m, e i cani non sono ammessi sui prati coltivati: tieni il cane sul sentiero.",
+    "The loop crosses the SS241 road at the Hotel Lake & River: keep your dog on a short lead and cross with care.": "L’anello attraversa la strada SS241 all’hotel Lake & River: tieni il cane al guinzaglio corto e attraversa con attenzione.",
+    "The suspension bridge has a metal grid floor: some dogs dislike it, so carry a small dog or take it slowly.": "Il ponte sospeso ha il fondo in grigliato metallico: ad alcuni cani non piace, quindi porta in braccio un cane piccolo o procedi con calma."
+  }
+}

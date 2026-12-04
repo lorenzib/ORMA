@@ -1542,6 +1542,19 @@ function liTrailRelevance(trail, query){
   return finder.relevance(trail, query, { extraPlace });
 }
 
+// "26 km from Alassio" when the search box names a town and the walk was
+// found by being near it (trail-search.js townDistance), '' otherwise.
+function liFromTownText(trail, query){
+  const finder = window.DoloPawsTrailSearch;
+  const text = String(query || '').trim();
+  if(!finder || !finder.townDistance || !text) return '';
+  const region = liRegionConfigs()[trail.region];
+  const extraPlace = [region && region.label, region && region.country].filter(Boolean).join(' ');
+  if(finder.matches(trail, text, { extraPlace, townless:true })) return '';
+  const km = finder.townDistance(trail, text);
+  return km === null ? '' : tx('{km} km from {town}', { km, town:finder.townName(text) });
+}
+
 // The [lng, lat] a trail is pinned at on the map, matching updateMapMarkers:
 // the verified trailhead, else the route start, else the area coordinate.
 function liTrailLngLat(trail){
@@ -1560,6 +1573,7 @@ function liTrailLngLat(trail){
 // It was still being maintained: the recent cartography work restyled layers
 // in here that nothing renders. Deleted rather than left to collect edits.
 
+const LI_MOVE_SEARCH_KEY = 'orma-map-move-search';
 let trailMapInstance = null;
 let currentMapTrails = [];
 let trailMapLoaded = false;
@@ -1582,7 +1596,7 @@ function initTrailMap(){
   const chrome = exploreMap.addChrome(trailMapInstance, {
     wrap:document.getElementById('trailMapWrap'),
     expandButton:document.getElementById('homeMapExpandBtn'),
-    drawLinks:[document.getElementById('homeMapDrawBtn'), document.getElementById('liDrawRouteBtn')],
+    drawLinks:[document.getElementById('liDrawRouteBtn')],
   });
   window.DoloPawsBrowseMapFS = {
     enter:() => chrome.setFullscreen(true),
@@ -1594,20 +1608,39 @@ function initTrailMap(){
   // ("Search this area"), which meant zooming somewhere and reading a list of
   // trails that were not there until you noticed the button. The button stays
   // as the way back to the area the map replaced, which zooming out cannot do.
+  // "Search as I move the map" (owner, 4 Dec 2026, from Airbnb's map
+  // search): ticked, the list ranks what the view shows, updated when the view
+  // settles. Unticked, the reader can look around without losing the list, and
+  // "Search this area" appears once the view has moved; unticking while the
+  // list is on the map view puts back the area it replaced. This replaces the
+  // "Back to <place>" button, which was a second way of saying the same thing.
   const areaButton = document.getElementById('liSearchThisArea');
+  const moveBox = document.getElementById('liMoveSearchBox');
   let mapViewTimer = null;
+  let movedSinceList = false;
+  const followsMap = () => !moveBox || moveBox.checked;
   const syncAreaButton = () => {
     if(!areaButton) return;
-    const showing = !!(liLocationContext && liLocationContext.kind === 'map');
-    areaButton.hidden = !showing;
-    areaButton.classList.toggle('is-clear', showing);
-    if(showing){
-      const back = liContextBeforeMapArea;
-      areaButton.textContent = back && !liIsAllTrailsContext(back)
-        ? tx('Back to {place}', { place:liShownPlaceLabel(back.label) })
-        : tx('Show all trails');
-    }
+    areaButton.hidden = followsMap() || !movedSinceList;
+    areaButton.classList.remove('is-clear');
+    areaButton.textContent = tx('Search this area');
   };
+  if(moveBox){
+    try{ moveBox.checked = localStorage.getItem(LI_MOVE_SEARCH_KEY) !== 'off'; }catch(error){}
+    moveBox.addEventListener('change', () => {
+      try{ localStorage.setItem(LI_MOVE_SEARCH_KEY, moveBox.checked ? 'on' : 'off'); }catch(error){}
+      if(mapViewTimer) clearTimeout(mapViewTimer);
+      movedSinceList = false;
+      if(moveBox.checked){
+        liApplyMapViewport(trailMapInstance.getBounds());
+      } else if(liLocationContext && liLocationContext.kind === 'map'){
+        // Nothing to go back to means the map view was the whole location:
+        // clearing it shows the catalogue, not a map area with no map.
+        liSetLocationContext(liExitMapArea() || liDefaultLocationContext());
+      }
+      syncAreaButton();
+    });
+  }
   if(areaButton){
     // Where the map starts, not nothing: the first moveend, when the map
     // finishes loading, compared with '' and read as a pan to "the map view".
@@ -1620,6 +1653,11 @@ function initTrailMap(){
       if(event && event.liAutoFrame){ lastMapView = signature; return; }
       if(!liMapMoveIsReaders(signature, lastMapView)){ lastMapView = signature; return; }
       lastMapView = signature;
+      if(!followsMap()){
+        movedSinceList = true;
+        syncAreaButton();
+        return;
+      }
       if(mapViewTimer) clearTimeout(mapViewTimer);
       // A pan is a series of moveends; wait for the hand to stop before
       // re-ranking, so one gesture costs one render and one forecast.
@@ -1629,13 +1667,21 @@ function initTrailMap(){
       }, 350);
     });
     areaButton.addEventListener('click', () => {
-      if(mapViewTimer) clearTimeout(mapViewTimer);
-      // Nothing to go back to means the map view was the whole location:
-      // clearing it shows the catalogue, not a map area with no map.
-      liSetLocationContext(liExitMapArea() || liDefaultLocationContext());
+      movedSinceList = false;
+      liApplyMapViewport(trailMapInstance.getBounds());
       syncAreaButton();
     });
     syncAreaButton();
+  }
+
+  const keyButton = document.getElementById('liMapKeyBtn');
+  const keyPanel = document.getElementById('liMapKey');
+  if(keyButton && keyPanel){
+    keyButton.addEventListener('click', () => {
+      const open = keyPanel.hidden;
+      keyPanel.hidden = !open;
+      keyButton.setAttribute('aria-expanded', String(open));
+    });
   }
 
   trailMapInstance.on('load', async () => {
@@ -2228,7 +2274,7 @@ function liRenderHeadline(profile, locationPhrase, dayLabel){
   // Region and Valley, which used to sit as three dropdowns by the search.
   const place = token('area', locationPhrase || tx('across all trails'));
   place.classList.add('li-head-place');
-  host.textContent = `${profile && profile.name ? tx('Best walk for {name}', { name:profile.name }) : tx('Best walk')} `;
+  host.textContent = `${profile && profile.name ? tx('Walks for {name}', { name:profile.name }) : tx('Walks')} `;
   host.append(
     place,
     ' ',
@@ -3320,6 +3366,9 @@ function renderLiSearchSuggestions(profile){
   if(finder) finder.ensureItalianNames(() => {
     if(!suggestions.hidden && search.value.trim()) renderLiSearchSuggestions(profile);
   });
+  if(finder && finder.ensureTowns) finder.ensureTowns(() => {
+    if(!suggestions.hidden && search.value.trim()) renderLiSearchSuggestions(profile);
+  });
 
   suggestions.innerHTML = '';
   // A town, valley, region or country typed here is a place to look, not a
@@ -3356,7 +3405,7 @@ function renderLiSearchSuggestions(profile){
       option.setAttribute('role', 'option');
       option.setAttribute('aria-selected', String(index === 0));
       const tier = liMatchTier(trail.score);
-      option.innerHTML = `<span class="li-search-option-copy"><strong>${liEscapeHtml(trailDisplayName(trail))}</strong><small>${liEscapeHtml([trail.valley && liShownPlaceLabel(trail.valley), `${localNum(trail.distance)} km`].filter(Boolean).join(' · '))}</small></span><span class="li-search-option-match" style="color:${tier.color}">${liEscapeHtml(tier.label)}</span>`;
+      option.innerHTML = `<span class="li-search-option-copy"><strong>${liEscapeHtml(trailDisplayName(trail))}</strong><small>${liEscapeHtml([liFromTownText(trail, query) || (trail.valley && liShownPlaceLabel(trail.valley)), `${localNum(trail.distance)} km`].filter(Boolean).join(' · '))}</small></span><span class="li-search-option-match" style="color:${tier.color}">${liEscapeHtml(tier.label)}</span>`;
       option.addEventListener('click', () => {
         search.value = trailDisplayName(trail);
         hideLiSearchSuggestions();
@@ -3529,18 +3578,25 @@ function liVerdictLineHtml(t, profile){
 // trail level. They replace "3.3 km · 53 m climb · 1 h · 50% shade", where the
 // numbers ran together and the reader had to work out which was which. A
 // one-way walk says so under its distance, the way the trail page does.
-function liCardFactsHtml(t){
+function liCardFactsHtml(t, options = {}){
   const routeReturn = window.ORMARouteReturn;
   const oneWayWalk = !!(routeReturn && routeReturn.isOneWay(t));
   const shown = oneWayWalk ? routeReturn.forView(t) : t;
   const back = shown !== t;
   const facts = [];
   if(Number.isFinite(Number(shown.distance))) facts.push([tx('Distance'), `${localNum(shown.distance)} km`, back ? tx('there and back') : oneWayWalk ? tx('one way') : '']);
-  if(Number.isFinite(shown.elevation)) facts.push([tx('Climb'), `${shown.elevation} m`, '']);
+  if(Number.isFinite(shown.elevation)) facts.push([tx('Climb'), options.compact ? tx('{metres} m up', { metres:shown.elevation }) : `${shown.elevation} m`, '']);
   if(shown.hours) facts.push([tx('Time'), `${back ? '≈ ' : ''}${routeReturn ? localNum(routeReturn.formatDuration(shown.hours)) : `${localNum(shown.hours)} h`}`, '']);
   const level = liTrailLevelHtml(t, { fact:true });
   if(level) facts.push([tx('Trail level'), level, '']);
   if(!facts.length) return '';
+  // Compact cards (owner, 4 Dec 2026): one facts line, "1.3 km · 60 m up ·
+  // 30 min · Moderate", the way AllTrails and Komoot list results. The labels
+  // go to the screen reader; the level keeps its tap-to-explain button.
+  if(options.compact){
+    return `<p class="li-facts-line">${facts.map(([label, value, note]) =>
+      `<span><span class="li-sr">${label}: </span>${value}${note ? ` <small>${note}</small>` : ''}</span>`).join('<span class="li-facts-sep" aria-hidden="true"> · </span>')}</p>`;
+  }
   return `<dl class="li-facts">${facts.map(([label, value, note]) =>
     `<div><dt>${label}</dt><dd>${value}${note ? `<small>${note}</small>` : ''}</dd></div>`).join('')}</dl>`;
 }
@@ -3678,7 +3734,7 @@ function liSeasonFitHtml(trail, options = {}){
   return `<p class="li-answer-season"><span class="li-answer-tag ${tone}">${liEscapeHtml(fit.out ? tx('Out of season') : tx('In season'))}</span><span>${liEscapeHtml(text)}.${risks}</span></p>`;
 }
 
-function liRecommendationExplanationHtml(trail, profile, open, isNew = false, showGap = true){
+function liRecommendationExplanationHtml(trail, profile, open, isNew = false, showGap = true, compact = false){
   const recommendation = trail && trail.recommendation;
   const view = liRecommendationView(trail, profile);
   if(!view) return '';
@@ -3716,11 +3772,11 @@ function liRecommendationExplanationHtml(trail, profile, open, isNew = false, sh
   const ownLine = entry => entry.code !== 'trail.season.outside';
   const concerns = (view.cardCautionItems || []).filter(ownLine).map(entry => entry.text).slice(0, limit);
   const know = concerns
-    .map(entry => `<p class="li-answer-check"><b class="li-answer-tag is-watch">${tx('Watch:')}</b> <span>${liPersonalisationText(entry)}</span></p>`).join('');
+    .map(entry => `<p class="li-answer-check"${compact ? ` title="${liPersonalisationText(entry)}"` : ''}><b class="li-answer-tag is-watch">${tx('Watch:')}</b> <span>${liPersonalisationText(entry)}</span></p>`).join('');
   // In season goes without saying (and the bar can ask for it); out of season
   // is something to watch.
   const season = liSeasonFitHtml(trail, { outOnly:true });
-  const fresh = isNew
+  const fresh = isNew && !compact
     ? `<p class="li-answer-new"><b>${tx('New for {name}.', { name:liPersonalisationText(dogName) })}</b> ${liNewForMeaning(profile)}</p>`
     : '';
   // Opens the wizard on the dog it is talking about, rather than sending the
@@ -3733,9 +3789,13 @@ function liRecommendationExplanationHtml(trail, profile, open, isNew = false, sh
           name:dogName, fields:liGapFieldList(gapFields),
         }))}</button></p>`
     : '';
-  if(!(fresh || verdict || know || season || gap)) return '';
+  // A compact card has one line: the thing to watch, or, with nothing to
+  // watch, why it fits (owner, 4 Dec 2026: "Watch or highlight"). The trail
+  // page keeps both.
+  const shownVerdict = compact && (know || season) ? '' : verdict;
+  if(!(fresh || shownVerdict || know || season || gap)) return '';
   return `<div class="li-answer-explanation" id="li-why-${encodeURIComponent(trail.id)}">
-    ${fresh}${verdict}${know}${season}${gap}
+    ${fresh}${shownVerdict}${know}${season}${gap}
   </div>`;
 }
 
@@ -3838,7 +3898,9 @@ async function renderReturningHomepage(profile, options = {}){
   const locationPhrase = liRecommendationLocationPhrase();
   // The place phrase is empty for the whole catalogue, so the title is
   // assembled from its parts rather than templated around a blank.
-  const answerTitle = [tx('Best walk'), profile && profile.name ? tx('for {name}', { name:profile.name }) : '', locationPhrase, dayLabel]
+  // "Walks for Teo", not "Best walk for Teo": the list under it is many walks,
+  // ranked (owner, 4 Dec 2026, compact cards).
+  const answerTitle = [profile && profile.name ? tx('Walks for {name}', { name:profile.name }) : tx('Walks'), locationPhrase, dayLabel]
     .filter(Boolean).join(' ');
   heading.textContent = answerTitle;
   // No line under it: the headline names the scope itself ("in the
@@ -3947,28 +4009,40 @@ async function renderReturningHomepage(profile, options = {}){
     // words, the name and where it is, four labelled facts, one Why and one
     // Watch, then the actions spelled out. No paw, no pill on the photo, no
     // reasons behind a toggle.
-    const explanation = liRecommendationExplanationHtml(t, profile, true, isNew, index === 0);
-    const area = t.area ? `<span class="li-row-area">${liPersonalisationText(t.area)}</span>` : '';
+    // Compact cards (owner, 4 Dec 2026, "Yes, build it" on the mock-up drawn
+    // from AllTrails, Komoot and Airbnb): five walks on screen instead of one
+    // and a half. A small photo with the rank and the Save heart on it, then
+    // the verdict, the name, where it is, one facts line and one Watch line.
+    // The whole card opens the trail; the photo finds it on the map.
+    // Directions and the Why are on the trail page.
+    const explanation = liRecommendationExplanationHtml(t, profile, true, isNew, index === 0, true);
+    const fromTown = liFromTownText(t, liQuery);
+    const area = fromTown || t.area
+      ? `<span class="li-row-area">${fromTown ? `<strong>${liEscapeHtml(fromTown)}</strong>${t.area ? ' · ' : ''}` : ''}${t.area ? liPersonalisationText(t.area) : ''}</span>`
+      : '';
+    // The app keeps On the map and Directions on its cards (its list is the
+    // way to a walk on the trail); the website has them on the trail page.
+    const inApp = document.documentElement.classList.contains('orma-app');
+    const saveLabel = isFav ? tx('Remove {name} from saved trails', { name:trailDisplayName(t) }) : tx('Save {name}', { name:trailDisplayName(t) });
     return `${isPrimary ? '' : index === TOP_PICKS && !showingSavedOnly ? `<div class="li-alternatives-heading"><span>${tx('Other options for {name}', { name:liPersonalisationText(liScoredSubject(profile)) })}</span><a href="browse-trails.html">${tx('See the full catalogue →')}</a></div>` : ''}
-    <div class="li-row li-card${selected ? ' tc-selected' : ''}${isPrimary ? ' li-row--answer' : ''}" id="trail-card-${t.id}" data-id="${t.id}" data-rank="${rank}" aria-label="${tx('Rank {rank}: {name}', { rank, name:liPersonalisationText(t.name) })}"${dim ? ' style="opacity:.55;"' : ''}>
+    <div class="li-row li-card li-row--compact${selected ? ' tc-selected' : ''}${isPrimary ? ' li-row--answer' : ''}" id="trail-card-${t.id}" data-id="${t.id}" data-rank="${rank}" aria-label="${tx('Rank {rank}: {name}', { rank, name:liPersonalisationText(t.name) })}"${dim ? ' style="opacity:.55;"' : ''}>
       <div class="li-card-photo">
         ${thumb}
         <span class="li-result-rank" aria-hidden="true" style="background:${liRecommendationPresentation(t, profile).color};">${rank}</span>
+        <button type="button" class="li-heart save-btn" data-id="${t.id}" aria-pressed="${isFav}" aria-label="${saveLabel}" title="${saveLabel}"><svg width="18" height="18" viewBox="0 0 24 24" fill="${isFav ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M12 19.6 4.9 12.5a4.2 4.2 0 0 1 6-6l1.1 1.1 1.1-1.1a4.2 4.2 0 0 1 6 6z"/></svg></button>
       </div>
       <div class="li-row-body">
         ${liVerdictLineHtml(t, profile)}
         <a href="${liTrailHref(t.id)}" class="li-row-name">${trailDisplayName(t)}</a>
         <div class="li-row-sub">${area}${liProvenanceHtml(t, profile)}</div>
         ${newBadge ? `<div class="li-row-badges">${newBadge}</div>` : ''}
-        ${liCardFactsHtml(t)}
+        ${liCardFactsHtml(t, { compact:true })}
+        ${explanation}
       </div>
-      ${explanation}
-      <div class="li-card-actions">
-        <a class="li-act li-act--primary" href="${liTrailHref(t.id)}">${tx('Open trail')}</a>
-        <button type="button" class="li-act save-btn" data-id="${t.id}" aria-pressed="${isFav}" aria-label="${isFav ? tx('Remove {name} from saved trails', { name:trailDisplayName(t) }) : tx('Save {name}', { name:trailDisplayName(t) })}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 19.6 4.9 12.5a4.2 4.2 0 0 1 6-6l1.1 1.1 1.1-1.1a4.2 4.2 0 0 1 6 6z"/></svg><span>${isFav ? tx('Saved') : tx('Save')}</span></button>
+      ${inApp ? `<div class="li-card-actions">
         <button type="button" class="li-act locate-btn" data-id="${t.id}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg><span>${tx('On the map')}</span></button>
         ${directionsBarHtml(t, { className:'li-act', label:tx('Directions') })}
-      </div>
+      </div>` : ''}
     </div>`;
   }).join('');
 

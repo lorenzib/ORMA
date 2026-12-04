@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-lago-di-carezza-anello-lungo",
+  "distanceKm": 4.4,
+  "ascentM": 98,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1561
+    },
+    {
+      "km": 0.3,
+      "elev": 1549
+    },
+    {
+      "km": 0.7,
+      "elev": 1601
+    },
+    {
+      "km": 1,
+      "elev": 1604
+    },
+    {
+      "km": 1.3,
+      "elev": 1629
+    },
+    {
+      "km": 1.7,
+      "elev": 1643
+    },
+    {
+      "km": 2,
+      "elev": 1632
+    },
+    {
+      "km": 2.4,
+      "elev": 1636
+    },
+    {
+      "km": 2.7,
+      "elev": 1644
+    },
+    {
+      "km": 3,
+      "elev": 1667
+    },
+    {
+      "km": 3.3,
+      "elev": 1646
+    },
+    {
+      "km": 3.7,
+      "elev": 1601
+    },
+    {
+      "km": 4,
+      "elev": 1565
+    },
+    {
+      "km": 4.3,
+      "elev": 1578
+    },
+    {
+      "km": 4.4,
+      "elev": 1561
+    }
+  ]
+}

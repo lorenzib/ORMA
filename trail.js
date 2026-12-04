@@ -2995,6 +2995,13 @@ function renderTrail(t){
     if(hikeDeepLinkRequested && detailMapSchedule && detailMapSchedule.start){
       detailMapSchedule.start();
     }
+    // A pop-up asked for in the address (an old form link, or the way back
+    // from logging in) is opened by the community script, which starts with
+    // the map: do not make the reader scroll to the map first.
+    const addressAsks = new URLSearchParams(window.location.search);
+    if((addressAsks.has('open') || addressAsks.has('action')) && detailMapSchedule && detailMapSchedule.start){
+      detailMapSchedule.start();
+    }
   } else {
     window.DoloPawsStartTrailMap = () => Promise.resolve(initDetailMap());
     initDetailMap();

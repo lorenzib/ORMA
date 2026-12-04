@@ -683,3 +683,63 @@ html.orma-app #returningCustomerHomepage .li-filter-summary{display:none;}
   #returningCustomerHomepage .li-card .li-act--primary{padding:0 12px;}
   #returningCustomerHomepage .li-card .li-card-actions{gap:4px;}
 }
+
+/* Compact cards (owner, 4 Dec 2026, from the AllTrails/Komoot/Airbnb
+   mock-up): about five walks on screen. A 112 px photo with the rank and the
+   Save heart on it; beside it the verdict, name, where, one facts line and
+   one Watch line. The whole card opens the trail. */
+#returningCustomerHomepage .li-rows{gap:8px;}
+#returningCustomerHomepage .li-row.li-card.li-row--compact{grid-template-columns:112px minmax(0,1fr);gap:0 14px;padding:10px;border-radius:14px;cursor:pointer;}
+#returningCustomerHomepage .li-row--compact.li-row--answer{border-width:1px;box-shadow:none;}
+#returningCustomerHomepage .li-row.li-card.li-row--compact:hover{border-color:#2E4034;}
+#returningCustomerHomepage .li-row--compact .li-thumb{width:112px;height:100%;min-height:96px;border-radius:10px;}
+#returningCustomerHomepage .li-row--compact .li-card-photo{display:flex;align-self:stretch;}
+#returningCustomerHomepage .li-row--compact .li-row-body{gap:3px;padding:2px 0;}
+#returningCustomerHomepage .li-row--compact .li-verdict{font-size:13px;gap:6px;}
+#returningCustomerHomepage .li-row--compact .li-verdict-dot{width:8px;height:8px;}
+#returningCustomerHomepage .li-row--compact .li-row-name{font-size:17px;line-height:1.2;}
+#returningCustomerHomepage .li-row--compact .li-row-sub{font-size:12.5px;}
+#returningCustomerHomepage .li-row--compact .li-facts-line{margin:2px 0 0;font:600 14px/1.35 'Inter',sans-serif;color:var(--ink,#2E4034);}
+#returningCustomerHomepage .li-row--compact .li-facts-line small{font-weight:500;font-size:12px;color:#59695D;}
+#returningCustomerHomepage .li-row--compact .li-facts-sep{color:#9AA19C;}
+#returningCustomerHomepage .li-row--compact .li-level--fact{display:inline;font:600 14px/1.35 'Inter',sans-serif;background:none;border:0;padding:0;}
+#returningCustomerHomepage .li-row--compact .li-answer-explanation{gap:2px;margin-top:2px;}
+#returningCustomerHomepage .li-row--compact .li-answer-verdict,
+#returningCustomerHomepage .li-row--compact .li-answer-check,
+#returningCustomerHomepage .li-row--compact .li-answer-tag{font-size:13px;line-height:1.4;}
+#returningCustomerHomepage .li-row--compact .li-answer-verdict,
+#returningCustomerHomepage .li-row--compact .li-answer-check{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+#returningCustomerHomepage .li-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+/* Save is a heart on the photo, as AllTrails and Airbnb do it. */
+#returningCustomerHomepage .li-row--compact .li-heart{
+  position:absolute;top:6px;right:6px;display:grid;place-items:center;width:32px;height:32px;padding:0;
+  border:0;border-radius:50%;background:rgba(255,255,255,.94);color:#2E4034;cursor:pointer;
+  box-shadow:0 1px 4px rgba(0,0,0,.18);
+}
+#returningCustomerHomepage .li-row--compact .li-heart[aria-pressed="true"]{color:#9C3A25;}
+#returningCustomerHomepage .li-row--compact .li-heart:focus-visible{outline:2px solid var(--accent,#3E7A91);outline-offset:2px;}
+@media (max-width:640px){
+  #returningCustomerHomepage .li-row.li-card.li-row--compact{grid-template-columns:96px minmax(0,1fr);gap:0 12px;padding:8px;}
+  #returningCustomerHomepage .li-row--compact .li-thumb{width:96px;min-height:88px;}
+  #returningCustomerHomepage .li-row--compact .li-row-name{font-size:16px;}
+}
+
+/* Map tools: "Search as I move the map" top-left, Layers under it; the key
+   folds into one button at the foot. Draw a route is in the header only. */
+#returningCustomerHomepage .li-move-search{
+  position:absolute;top:10px;left:10px;z-index:8;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 12px;
+  border-radius:8px;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.18);
+  color:var(--ink,#2E4034);font:600 13px/1 'Inter',sans-serif;cursor:pointer;white-space:nowrap;
+}
+#returningCustomerHomepage .li-move-search input{width:16px;height:16px;margin:0;accent-color:#2E4034;cursor:pointer;}
+#returningCustomerHomepage .li-map .map-btn{top:54px;}
+#returningCustomerHomepage .li-map .map-panel{top:96px;}
+#returningCustomerHomepage .li-map .li-search-area{top:10px;}
+#returningCustomerHomepage .li-map-key-btn{
+  position:absolute;right:10px;bottom:30px;z-index:7;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;
+  border:0;border-radius:8px;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.18);
+  color:var(--ink,#2E4034);font:600 13px/1 'Inter',sans-serif;cursor:pointer;
+}
+#returningCustomerHomepage .li-rank-map-key{left:auto;right:10px;bottom:68px;max-width:calc(100% - 20px);font-size:11px;}
+#returningCustomerHomepage .li-rank-map-key[hidden]{display:none;}
+html.orma-app #liMoveSearch{display:none !important;}

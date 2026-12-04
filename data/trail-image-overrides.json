@@ -105,6 +105,23 @@
       }
     },
     {
+      "id": "alpbachtal-alpbacher-heimatweg",
+      "approvedReviewId": "commons-alpbachtal-alpbacher-heimatweg-on-route",
+      "approvedAt": "2026-12-03T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpbach-heimatweg.jpg",
+        "heroImage": "images/trails/alpbach-heimatweg.jpg",
+        "imageAlt": "Old wooden farmhouses with carved balconies and flower boxes in a village square, cars parked in front, below forested slopes and grey rocky peaks",
+        "imageCredit": "Old wooden houses in the centre of Alpbach, near the start",
+        "imageCreditText": "Old wooden houses in the centre of Alpbach, near the start by The wub",
+        "imageCreator": "The wub",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Alpbach_184.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "alpbachtal-berglsteiner-see",
       "approvedReviewId": "commons-alpbachtal-berglsteiner-see-on-route",
       "approvedAt": "2026-12-02T14:00:00.000Z",
@@ -118,6 +135,23 @@
         "imageLicence": "CC0",
         "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Berglsteiner_See_from_SW.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "alpbachtal-kultour-burgenweg",
+      "approvedReviewId": "commons-alpbachtal-kultour-burgenweg-on-route",
+      "approvedAt": "2026-12-03T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpbachtal-kultour-burgenweg.jpg",
+        "heroImage": "images/trails/alpbachtal-kultour-burgenweg.jpg",
+        "imageAlt": "A cobbled old-town street lined with tall painted houses with flower boxes and café umbrellas, below a steep forested hill",
+        "imageCredit": "The old town of Rattenberg, where the loop starts and ends",
+        "imageCreditText": "The old town of Rattenberg, where the loop starts and ends by Bybbisch94, Christian Gebhardt",
+        "imageCreator": "Bybbisch94, Christian Gebhardt",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20210831.Rattenberg_(Tirol),_Altstadt.-012.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -458,6 +492,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=3911659482454632",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "antholz-mittertaler-hoehenweg-loop",
+      "approvedReviewId": "commons-antholz-mittertaler-hoehenweg-loop-on-route",
+      "approvedAt": "2026-12-03T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/antholz-810055033.jpg",
+        "heroImage": "images/trails/antholz-810055033.jpg",
+        "imageAlt": "A flowering green meadow slopes down to farmhouses among trees, with a wide valley of fields and wooded slopes behind and rocky peaks under heavy clouds",
+        "imageCredit": "The Antholz valley from the meadows above Anterselva di Mezzo, at the start of the loop",
+        "imageCreditText": "The Antholz valley from the meadows above Anterselva di Mezzo, at the start of the loop by Gianni Bassini",
+        "imageCreator": "Gianni Bassini",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:39030_Rasen-Antholz,_Province_of_Bolzano_-_South_Tyrol,_Italy_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "antholz-vogelgrand-passo-stalle",
+      "approvedReviewId": "commons-antholz-vogelgrand-passo-stalle-on-route",
+      "approvedAt": "2026-12-03T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/antholz-810055739.jpg",
+        "heroImage": "images/trails/antholz-810055739.jpg",
+        "imageAlt": "A narrow mountain road curves past a brown pass sign and a blue border sign on a grassy saddle, with a turquoise lake far below in a wooded valley and snow-streaked rocky peaks behind",
+        "imageCredit": "Passo Stalle, where the walk starts, with the Lago di Anterselva below and the Vedrette di Ries peaks behind",
+        "imageCreditText": "Passo Stalle, where the walk starts, with the Lago di Anterselva below and the Vedrette di Ries peaks behind by Jürgen Schneider",
+        "imageCreator": "Jürgen Schneider",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Staller_Sattel_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -1312,6 +1380,23 @@
       }
     },
     {
+      "id": "campodenno-dercolo-castel-belasi",
+      "approvedReviewId": "commons-campodenno-dercolo-castel-belasi-on-route",
+      "approvedAt": "2026-12-04T00:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-57161681.jpg",
+        "heroImage": "images/trails/trentino-57161681.jpg",
+        "imageAlt": "Seen from above, a square stone castle with a walled courtyard on a snowy knoll, ringed by rows of apple orchards and a strip of bare wood",
+        "imageCredit": "Castel Belasi above the orchards in winter, from a drone, on the walk",
+        "imageCreditText": "Castel Belasi above the orchards in winter, from a drone, on the walk by Syrio",
+        "imageCreator": "Syrio",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Castel_Belasi_by_drone_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "cembra-castello-segonzano",
       "approvedReviewId": "commons-cembra-castello-segonzano-on-route",
       "approvedAt": "2026-10-27T15:00:00.000Z",
@@ -1941,6 +2026,23 @@
       }
     },
     {
+      "id": "eggental-frommer-alm-piazza-walther",
+      "approvedReviewId": "commons-eggental-frommer-alm-piazza-walther-on-route",
+      "approvedAt": "2026-12-03T18:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-801129055.jpg",
+        "heroImage": "images/trails/eggental-801129055.jpg",
+        "imageAlt": "A narrow stony path climbs through grassy alpine pasture with a few larches towards a long wall of pale rock towers glowing in low sun under a clear blue sky",
+        "imageCredit": "The Catinaccio (Rosengarten) from the meadow path near the top of the walk",
+        "imageCreditText": "The Catinaccio (Rosengarten) from the meadow path near the top of the walk by Tobias Luksch",
+        "imageCreator": "Tobias Luksch",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_zum_Rosengarten_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "eggental-frommer-ochsenhuette",
       "approvedReviewId": "mapillary-eggental-frommer-ochsenhuette-on-route",
       "approvedAt": "2026-11-04T23:00:00.000Z",
@@ -1992,6 +2094,57 @@
       }
     },
     {
+      "id": "eggental-lago-di-carezza-anello-lungo",
+      "approvedReviewId": "commons-eggental-lago-di-carezza-anello-lungo-on-route",
+      "approvedAt": "2026-12-03T18:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-51471472.jpg",
+        "heroImage": "images/trails/eggental-51471472.jpg",
+        "imageAlt": "Tall spruces frame a view over a dark forest and green meadows to a long grey rock massif under a deep blue sky with a few white clouds",
+        "imageCredit": "The Catinaccio above the Latemar forest, seen from the loop near the Lago di Carezza",
+        "imageCreditText": "The Catinaccio above the Latemar forest, seen from the loop near the Lago di Carezza by Robot8A",
+        "imageCreator": "Robot8A",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Carozza_21_55_40_003000.jpeg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eggental-lago-di-carezza-baita-haeusler-sam",
+      "approvedReviewId": "commons-eggental-lago-di-carezza-baita-haeusler-sam-on-route",
+      "approvedAt": "2026-12-03T18:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-52343469.jpg",
+        "heroImage": "images/trails/eggental-52343469.jpg",
+        "imageAlt": "A clear emerald and turquoise mountain lake with a rocky shore, ringed by dark spruce forest, below the pale jagged towers of the Latemar under a blue sky",
+        "imageCredit": "The Lago di Carezza and the Latemar, where the walk starts",
+        "imageCreditText": "The Lago di Carezza and the Latemar, where the walk starts by Ximonic (Simo Räsänen)",
+        "imageCreator": "Ximonic (Simo Räsänen)",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_di_Carezza_and_Latemar,_Carezza,_Trentino-Alto_Adige,_Italy,_2025_October.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eggental-nova-levante-anello-maso-jocher",
+      "approvedReviewId": "commons-eggental-nova-levante-anello-maso-jocher-on-route",
+      "approvedAt": "2026-12-03T18:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-810462300.jpg",
+        "heroImage": "images/trails/eggental-810462300.jpg",
+        "imageAlt": "A large bare-branched old elm with a thick dark trunk stands in front of a white farmhouse with wooden balconies, with a wooden farm sign at its foot and patches of snow on the ground",
+        "imageCredit": "The old mountain elm at the Sagererhof in Nova Levante, a protected natural monument beside the route",
+        "imageCreditText": "The old mountain elm at the Sagererhof in Nova Levante, a protected natural monument beside the route by Tommes",
+        "imageCreator": "Tommes",
+        "imageLicence": "CC0 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bergulme_beim_Sagererhof_Welschnofen_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "eggental-passo-nigra-baita-messnerjoch",
       "approvedReviewId": "mapillary-eggental-passo-nigra-baita-messnerjoch-on-route",
       "approvedAt": "2026-11-04T23:00:00.000Z",
@@ -2039,6 +2192,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=24293086773657058",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eisacktal-raas-raiermoos",
+      "approvedReviewId": "commons-eisacktal-raas-raiermoos-on-route",
+      "approvedAt": "2026-12-03T22:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eisacktal-15691919.jpg",
+        "heroImage": "images/trails/eisacktal-15691919.jpg",
+        "imageAlt": "A still, dark pond edged with reeds and tall trees that mirror in the water, with hills in the distance under a grey sky",
+        "imageCredit": "The pond of the Raiermoos biotope",
+        "imageCreditText": "The pond of the Raiermoos biotope by Maximilian Lanz",
+        "imageCreator": "Maximilian Lanz",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Biotop_Raier_Moos_-_Biotopo_Pal%C3%B9_Raier.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -2706,6 +2876,23 @@
       }
     },
     {
+      "id": "fiemme-malga-fraul-belvedere-anterivo",
+      "approvedReviewId": "commons-fiemme-malga-fraul-belvedere-anterivo-on-route",
+      "approvedAt": "2026-12-03T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-14518130.jpg",
+        "heroImage": "images/trails/trentino-14518130.jpg",
+        "imageAlt": "A white gravel forest road curves across a flowering meadow towards a wood of tall larches and spruces under a blue sky with white clouds",
+        "imageCredit": "The forest road through the larch meadows on the way to Malga Fraul",
+        "imageCreditText": "The forest road through the larch meadows on the way to Malga Fraul by Mario Penner",
+        "imageCreator": "Mario Penner",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Verso_Anterivo_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "fiemme-masi-comunicanti",
       "approvedReviewId": "commons-fiemme-masi-comunicanti-on-route",
       "approvedAt": "2026-10-26T23:30:00.000Z",
@@ -3161,6 +3348,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Nassfeld_in_Summer_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "gemona-piana-silans-scluses",
+      "approvedReviewId": "mapillary-gemona-piana-silans-scluses-on-route",
+      "approvedAt": "2026-12-04T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gemona-piana-field-track.jpg",
+        "heroImage": "images/trails/gemona-piana-field-track.jpg",
+        "imageAlt": "A gravel field road with tree shadows runs between a grassy verge with young trees and a mown field of dry stubble, towards a line of poplars and willows under a clear blue autumn sky",
+        "imageCredit": "The gravel field road near the Sclusés basin on the plain of Gemona",
+        "imageCreditText": "The gravel field road near the Sclusés basin on the plain of Gemona by borgofum",
+        "imageCreator": "borgofum",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=459569208448580",
         "imageSourceType": "licensed-source"
       }
     },
@@ -5761,6 +5965,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Anaconda_Supertrail_am_Gardasee_-_panoramio_(7).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "nassfeld-ruine-khuenburg",
+      "approvedReviewId": "commons-nassfeld-ruine-khuenburg-on-route",
+      "approvedAt": "2026-12-03T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/nassfeld-ruine-khuenburg.jpg",
+        "heroImage": "images/trails/nassfeld-ruine-khuenburg.jpg",
+        "imageAlt": "A grassy path leading through an arched gateway in an old stone castle wall overgrown with moss and plants, among green trees",
+        "imageCredit": "The gate into the outer courtyard of the Khünburg ruins",
+        "imageCreditText": "The gate into the outer courtyard of the Khünburg ruins by Muck",
+        "imageCreator": "Muck",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Burgruine_Kh%C3%BCnburg-03-Eingang_Vorhof.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -8611,6 +8832,23 @@
       }
     },
     {
+      "id": "paganella-fai-sentiero-ardito-alberto",
+      "approvedReviewId": "commons-paganella-fai-sentiero-ardito-alberto-on-route",
+      "approvedAt": "2026-12-03T21:40:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/paganella-19079608.jpg",
+        "heroImage": "images/trails/paganella-19079608.jpg",
+        "imageAlt": "A view from a wooded slope with bare branches down a deep valley to a river and a wide plain, between dark rock walls under heavy clouds with shafts of light",
+        "imageCredit": "The Adige valley from the path at Fai della Paganella, in winter",
+        "imageCreditText": "The Adige valley from the path at Fai della Paganella, in winter by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_d'Adige_-_Fai_della_Paganella,_Trento,_Italia_-_2_Gennaio_2025_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "paganella-giro-del-lago-di-molveno",
       "approvedReviewId": "commons-paganella-giro-del-lago-di-molveno-on-route",
       "approvedAt": "2026-10-28T08:00:00.000Z",
@@ -8641,6 +8879,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Toresela_facciata.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "paganella-giro-lago-di-andalo",
+      "approvedReviewId": "commons-paganella-giro-lago-di-andalo-on-route",
+      "approvedAt": "2026-12-03T21:40:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/paganella-27327274.jpg",
+        "heroImage": "images/trails/paganella-27327274.jpg",
+        "imageAlt": "A shallow grey-blue lake in a wide grassy basin between wooded slopes, with a village at its far end under heavy clouds",
+        "imageCredit": "The Lago di Andalo from the path around it",
+        "imageCreditText": "The Lago di Andalo from the path around it by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_di_Andalo_-_Andalo,_Trento,_Italia_-_2_Giugno_2025_01.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -8726,6 +8981,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=527744374907161",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "peio-fontanino-malga-palu",
+      "approvedReviewId": "commons-peio-fontanino-malga-palu-on-route",
+      "approvedAt": "2026-12-04T02:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-806355460.jpg",
+        "heroImage": "images/trails/trentino-806355460.jpg",
+        "imageAlt": "A green meadow sloping down between larch woods to a turquoise lake, with forested mountains rising behind under a cloudy sky",
+        "imageCredit": "The Lago di Pian Palù from the meadows by the path, on the walk",
+        "imageCreditText": "The Lago di Pian Palù from the meadows by the path, on the walk by gian luca bucci",
+        "imageCreator": "gian luca bucci",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pejo_-_Lago_di_Pian_Pal%C3%B9_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -9053,6 +9325,23 @@
       }
     },
     {
+      "id": "primiero-laghi-di-colbricon-da-malga-ces",
+      "approvedReviewId": "commons-primiero-laghi-di-colbricon-da-malga-ces-on-route",
+      "approvedAt": "2026-12-03T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/primiero-2807849.jpg",
+        "heroImage": "images/trails/primiero-2807849.jpg",
+        "imageAlt": "A dark blue mountain lake with a gravel shore and dry autumn grass, a stone hut on the right bank and rounded peaks in the distance under a clear sky",
+        "imageCredit": "The hut and one of the Colbricon lakes, in autumn",
+        "imageCreditText": "The hut and one of the Colbricon lakes, in autumn by Maurizio Ceol",
+        "imageCreator": "Maurizio Ceol",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_e_lago_colbricon_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "primiero-malga-ces",
       "approvedReviewId": "mapillary-primiero-malga-ces-on-route",
       "approvedAt": "2026-10-26T21:00:00.000Z",
@@ -9151,6 +9440,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Giorgio_Mezzano_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "primiero-rifugio-boz-da-rifugio-fonteghi",
+      "approvedReviewId": "commons-primiero-rifugio-boz-da-rifugio-fonteghi-on-route",
+      "approvedAt": "2026-12-03T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/primiero-21344247.jpg",
+        "heroImage": "images/trails/primiero-21344247.jpg",
+        "imageAlt": "A pale rock peak catching evening light above a rounded ridge covered in larch and spruce, under a cloudy sky",
+        "imageCredit": "The Sasso Scarnia in evening light, from near Rifugio Boz",
+        "imageCreditText": "The Sasso Scarnia in evening light, from near Rifugio Boz by Dmitry Djouce",
+        "imageCreator": "Dmitry Djouce",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sasso_Scarnia_-_Dolomites,_Italy_-_2025.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "primiero-rifugio-treviso-val-canali",
+      "approvedReviewId": "commons-primiero-rifugio-treviso-val-canali-on-route",
+      "approvedAt": "2026-12-03T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/primiero-21959945.jpg",
+        "heroImage": "images/trails/primiero-21959945.jpg",
+        "imageAlt": "A small stone mountain hut on a wooded slope with autumn larches, under tall pale rock towers and a deep blue sky",
+        "imageCredit": "Rifugio Treviso under the rock walls of Val Canali, in autumn",
+        "imageCreditText": "Rifugio Treviso under the rock walls of Val Canali, in autumn by 2015 Michael 2015",
+        "imageCreator": "2015 Michael 2015",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Treviso,_1630_m.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -9627,6 +9950,74 @@
         "imageLicence": "CC BY 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Weidachsee_(nahezu)_Gesamtansicht_v_OSO.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-w18-winterwanderung-wildmoos",
+      "approvedReviewId": "commons-seefeld-w18-winterwanderung-wildmoos-on-route",
+      "approvedAt": "2026-12-04T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-w18-wildmoos.jpg",
+        "heroImage": "images/trails/seefeld-w18-wildmoos.jpg",
+        "imageAlt": "A grassy meadow with a stone water trough and tall spruce trees, a gravel track and a mountain inn with white umbrellas on a slope, below a forested hillside",
+        "imageCredit": "The Wildmoosalm and its meadow, the turning point",
+        "imageCreditText": "The Wildmoosalm and its meadow, the turning point by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wildmoosalm_Seefeld_Bild_1_2023-10-10.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-wanderung-entlang-dem-achweg",
+      "approvedReviewId": "commons-seefeld-wanderung-entlang-dem-achweg-on-route",
+      "approvedAt": "2026-12-04T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-achweg.jpg",
+        "heroImage": "images/trails/seefeld-achweg.jpg",
+        "imageAlt": "A shallow, clear mountain stream over pale gravel banks, with meadows and a road beyond and a forested mountain with a grey rock face under a blue sky",
+        "imageCredit": "The Leutascher Ache, which the Achweg follows",
+        "imageCreditText": "The Leutascher Ache, which the Achweg follows by Kirk",
+        "imageCreator": "Kirk",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Leutascher_Ache_in_der_Gemeinde_Leutasch.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-wanderung-zum-hochleithenkopf",
+      "approvedReviewId": "commons-seefeld-wanderung-zum-hochleithenkopf-on-route",
+      "approvedAt": "2026-12-04T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-hochleithenkopf.jpg",
+        "heroImage": "images/trails/seefeld-hochleithenkopf.jpg",
+        "imageAlt": "A calm blue lake reflecting hotels and houses on its far shore, with a forested hill and grey jagged peaks behind under a clear deep-blue sky",
+        "imageCredit": "The Wildsee and the Wetterstein from the lake promenade",
+        "imageCreditText": "The Wildsee and the Wetterstein from the lake promenade by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wildsee_Seefeld_mit_Bergwelt_von_Rotplattenspitz_%C3%BCber_Wettersteinsptze_bis_Ahrnspitzen_und_Ausl%C3%A4ufer_der_Reither_Spitze_2023-10-11.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-wanderung-zur-gaistalalm-und-tillfussalm",
+      "approvedReviewId": "commons-seefeld-wanderung-zur-gaistalalm-und-tillfussalm-on-route",
+      "approvedAt": "2026-12-04T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-gaistal-tillfussalm.jpg",
+        "heroImage": "images/trails/seefeld-gaistal-tillfussalm.jpg",
+        "imageAlt": "A large white and dark-wood alpine house with firewood stacked along its walls, beside a gravel track and grass, among spruce trees below a pale rocky mountain ridge",
+        "imageCredit": "The Tillfussalm in the Gaistal, the turning point",
+        "imageCreditText": "The Tillfussalm in the Gaistal, the turning point by Klaus Mueller",
+        "imageCreator": "Klaus Mueller",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gaistal_Tillfussalm.JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -12823,6 +13214,23 @@
         "imageLicence": "CC BY-SA 3.0 AT",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Weißensee_Kärnten_(2).JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "winter-carezza-baita-haeusler-sam",
+      "approvedReviewId": "commons-winter-carezza-baita-haeusler-sam-on-route",
+      "approvedAt": "2026-12-03T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/winter-carezza-haeusler-sam-lake.jpg",
+        "heroImage": "images/trails/winter-carezza-haeusler-sam-lake.jpg",
+        "imageAlt": "A clear green and turquoise mountain lake with pale boulders on its shore, seen through dark spruces from a path with a wooden fence",
+        "imageCredit": "The Lago di Carezza and its fenced lakeside path, where the walk starts, in summer",
+        "imageCreditText": "The Lago di Carezza and its fenced lakeside path, where the walk starts, in summer by giomodica",
+        "imageCreator": "giomodica",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_di_Carezza_qui_ho_detto_%22Dio_c'%C3%A8%22_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },

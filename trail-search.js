@@ -14,6 +14,9 @@
 //   place, so "Braies" shows the lake walks before a village loop nearby.
 // - didYouMean() offers the nearest spelling when a search finds nothing:
 //   "brais" -> "Braies".
+// - A town finds the walks near it: "Alassio" lists the Ligurian walks within
+//   40 km, nearest first, after any walk that names it (data/towns.json, every
+//   city and town with a walk in reach, loaded on first search).
 //
 // Each walk's words are worked out once and kept, not on every keystroke.
 (function(root, factory){
@@ -252,8 +255,14 @@
   // 0 when the walk does not match the search; otherwise higher is a better
   // match: 4 the walk's name starts with the search, 3 every word is in its
   // names, 2 some words are only in its place. A half point when every word
-  // is a whole word, so "fie" puts Fiè above Fiemme.
+  // is a whole word, so "fie" puts Fiè above Fiemme. A walk found only by the
+  // town it is near scores below 1, more the nearer it is (townRelevance).
   function relevance(trail, query, options){
+    const text = textRelevance(trail, query, options);
+    return text || (options && options.townless ? 0 : townRelevance(trail, query));
+  }
+
+  function textRelevance(trail, query, options){
     const tokens = words(query);
     if(!tokens.length) return 1;
     if(!trail) return 0;
@@ -273,6 +282,77 @@
     let score = inNames ? 3 : 2;
     if(entry.namesShown.some(name => name.startsWith(folded))) score = 4;
     return score + (whole ? 0.5 : 0);
+  }
+
+  // ---- Towns ----
+  // The towns a visitor would name ("Alassio", "Bolzano", "Lugano"), each
+  // with its other names (Bozen). data/towns.json keeps only the cities and
+  // towns with a walk within TOWN_REACH_KM (scripts/fetch-towns.js).
+  const TOWN_REACH_KM = 40;
+  let towns = null;
+  let townMemo = new Map();
+  function setTowns(list){
+    towns = (Array.isArray(list) ? list : []).map(town => {
+      const shown = (Array.isArray(town.names) && town.names.length ? town.names : [town.name]).filter(Boolean);
+      return { name: town.name, shown, names: Array.from(new Set(shown.map(fold).filter(Boolean))), lat: Number(town.lat), lng: Number(town.lng) };
+    }).filter(town => town.names.length && Number.isFinite(town.lat) && Number.isFinite(town.lng));
+    townMemo = new Map();
+    vocabulary = null;
+  }
+
+  // The town a search names: the whole search is one of its names, or, from
+  // five letters on, the start of one ("alass" while typing Alassio). The list
+  // runs cities first and biggest first, so a shared name means the bigger.
+  function townFor(query){
+    if(!towns || !towns.length) return null;
+    const folded = words(query).join(' ');
+    if(folded.length < 3) return null;
+    if(townMemo.has(folded)) return townMemo.get(folded);
+    let found = towns.find(town => town.names.indexOf(folded) !== -1) || null;
+    if(!found && folded.length >= 5) found = towns.find(town => town.names.some(name => name.startsWith(folded))) || null;
+    townMemo.set(folded, found);
+    return found;
+  }
+
+  // Where a walk starts, as [lat, lng]: the trailhead, else the line's first
+  // point, else the walk's own point.
+  function walkPoint(trail){
+    if(!trail) return null;
+    if(trail.startPoint && Number.isFinite(trail.startPoint.lat) && Number.isFinite(trail.startPoint.lng)) return [trail.startPoint.lat, trail.startPoint.lng];
+    if(Array.isArray(trail.path) && Array.isArray(trail.path[0]) && Number.isFinite(trail.path[0][0])) return [trail.path[0][0], trail.path[0][1]];
+    if(Number.isFinite(trail.lat) && Number.isFinite(trail.lng)) return [trail.lat, trail.lng];
+    return null;
+  }
+
+  function distanceKm(aLat, aLng, bLat, bLng){
+    const toRad = deg => deg * Math.PI / 180;
+    const h = Math.sin(toRad(bLat - aLat) / 2) ** 2 +
+      Math.cos(toRad(aLat)) * Math.cos(toRad(bLat)) * Math.sin(toRad(bLng - aLng) / 2) ** 2;
+    return 6371 * 2 * Math.asin(Math.sqrt(h));
+  }
+
+  // How far the walk starts from the town the search names, in whole km, or
+  // null when the search names no town or the walk is out of reach.
+  function townDistance(trail, query){
+    const town = townFor(query);
+    const point = town && walkPoint(trail);
+    if(!point) return null;
+    const km = distanceKm(town.lat, town.lng, point[0], point[1]);
+    return km <= TOWN_REACH_KM ? Math.max(1, Math.round(km)) : null;
+  }
+
+  function townRelevance(trail, query){
+    const km = townDistance(trail, query);
+    return km === null ? 0 : 1 - 0.9 * Math.min(km, TOWN_REACH_KM) / TOWN_REACH_KM;
+  }
+
+  // The town's name as the search spelled it ("Bozen" for bozen), for a line
+  // like "12 km from Bozen".
+  function townName(query){
+    const town = townFor(query);
+    if(!town) return '';
+    const folded = words(query).join(' ');
+    return town.shown.find(name => fold(name) === folded) || town.name;
   }
 
   function matches(trail, query, options){
@@ -321,6 +401,7 @@
       const seen = new Set();
       addText([trail.name, displayName(trail), italianName(trail), trail.area, trail.valley].join(' '), seen);
     });
+    (towns || []).forEach(town => addText(town.shown.join(' '), new Set()));
     PLACE_NAMES.forEach(group => group.forEach(name => name.split(' ').forEach(word => {
       if(word.length >= 3 && !map.has(word)) map.set(word, { word, shown: word.charAt(0).toUpperCase() + word.slice(1), count: 1 });
     })));
@@ -420,15 +501,34 @@
     return true;
   }
 
+  // The town list is fetched the first time someone types; done() runs once
+  // it is in, so the list on screen can be redrawn with the walks near a town.
+  let townsRequested = false;
+  function ensureTowns(done){
+    if(towns || townsRequested || !root || typeof root.fetch !== 'function') return false;
+    townsRequested = true;
+    root.fetch(scriptBase + 'data/towns.json')
+      .then(response => { if(!response.ok) throw new Error(String(response.status)); return response.json(); })
+      .then(payload => {
+        setTowns(payload && payload.towns);
+        if(typeof done === 'function') done();
+        try { root.dispatchEvent(new root.CustomEvent('orma-towns')); } catch(error){ /* old browser: the next keystroke finds the towns */ }
+      })
+      .catch(() => { towns = []; });
+    return true;
+  }
+
   // Throw away the saved words, after names or walks change.
   function forget(){
     cache = new Map();
     pairsFor = null;
     pairsTrailCount = -1;
     vocabulary = null;
+    townMemo = new Map();
   }
 
   return Object.freeze({
-    PLACE_NAMES, fold, words, pairsWritten, relevance, matches, rank, didYouMean, ensureItalianNames, forget,
+    PLACE_NAMES, TOWN_REACH_KM, fold, words, pairsWritten, relevance, matches, rank, didYouMean, ensureItalianNames,
+    setTowns, ensureTowns, townFor, townName, townDistance, walkPoint, forget,
   });
 });

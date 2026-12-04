@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "trailId": "antholz-mittertaler-hoehenweg-loop",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.7,
+    "ascentM": 567,
+    "highestPointM": 1863,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 46.862652,
+    "lng": 12.103187,
+    "label": "The festival square (Festplatz) in Anterselva di Mezzo, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.8617954,
+      "lng": 12.1017604,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.8735781,
+      "lng": 12.1081911,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.8736132,
+      "lng": 12.1082501,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.8705573,
+      "lng": 12.0931586,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Most of the loop is inside the Vedrette di Ries-Aurina (Rieserferner-Ahrn) nature park: dogs may not roam free there, so keep your dog on a lead.",
+    "About 1 km of the Mittertaler Höhenweg is a mountain path (graded T2), narrow in places: wear proper shoes and keep your dog close.",
+    "Cattle graze around the Malga Berger and the Kumpflalm in summer: keep your dog on a short lead near the herds and away from calves.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Antholz Mittertal high walk loop": "L’anello dell’Alta Via di Anterselva di Mezzo",
+    "The festival square (Festplatz) in Anterselva di Mezzo, the published start": "Il piazzale delle feste di Anterselva di Mezzo, la partenza indicata",
+    "Most of the loop is inside the Vedrette di Ries-Aurina (Rieserferner-Ahrn) nature park: dogs may not roam free there, so keep your dog on a lead.": "Gran parte dell’anello è nel Parco naturale Vedrette di Ries-Aurina: lì i cani non possono vagare liberamente, quindi tieni il cane al guinzaglio.",
+    "About 1 km of the Mittertaler Höhenweg is a mountain path (graded T2), narrow in places: wear proper shoes and keep your dog close.": "Circa 1 km dell’Alta Via è un sentiero di montagna (grado T2), stretto in alcuni punti: indossa scarpe adatte e tieni il cane vicino a te.",
+    "Cattle graze around the Malga Berger and the Kumpflalm in summer: keep your dog on a short lead near the herds and away from calves.": "D’estate attorno alla Malga Berger e alla Malga Kumpfl pascolano i bovini: tieni il cane al guinzaglio corto accanto alle mandrie e lontano dai vitelli."
+  }
+}

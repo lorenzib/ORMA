@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-w18-winterwanderung-wildmoos",
+  "distanceKm": 11.4,
+  "ascentM": 230,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1171
+    },
+    {
+      "km": 0.9,
+      "elev": 1213
+    },
+    {
+      "km": 1.8,
+      "elev": 1253
+    },
+    {
+      "km": 2.6,
+      "elev": 1279
+    },
+    {
+      "km": 3.5,
+      "elev": 1343
+    },
+    {
+      "km": 4.3,
+      "elev": 1337
+    },
+    {
+      "km": 5.3,
+      "elev": 1346
+    },
+    {
+      "km": 6.1,
+      "elev": 1335
+    },
+    {
+      "km": 7,
+      "elev": 1321
+    },
+    {
+      "km": 7.8,
+      "elev": 1357
+    },
+    {
+      "km": 8.8,
+      "elev": 1279
+    },
+    {
+      "km": 9.6,
+      "elev": 1265
+    },
+    {
+      "km": 10.4,
+      "elev": 1222
+    },
+    {
+      "km": 11.3,
+      "elev": 1169
+    },
+    {
+      "km": 11.4,
+      "elev": 1171
+    }
+  ]
+}

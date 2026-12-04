@@ -82,7 +82,7 @@ describe('searching by the town you are staying in', () => {
   test('the fetch survives Overpass having a bad day', () => {
     // The first run of this script fetched one region and died on a 504.
     const fetcher = fs.readFileSync(path.join(__dirname, 'scripts/fetch-towns.js'), 'utf8');
-    expect(fetcher).toContain('response.status === 429 || response.status === 504');
+    expect(fetcher).toContain('[429, 502, 503, 504, 509].includes(response.status)');
     expect(fetcher).toContain('MAX_ATTEMPTS');
   });
 
