@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "villach-warmbad-archaeology-trail",
+  "distanceKm": 6.1,
+  "ascentM": 202,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 530
+    },
+    {
+      "km": 0.5,
+      "elev": 538
+    },
+    {
+      "km": 0.9,
+      "elev": 548
+    },
+    {
+      "km": 1.4,
+      "elev": 552
+    },
+    {
+      "km": 1.9,
+      "elev": 537
+    },
+    {
+      "km": 2.3,
+      "elev": 532
+    },
+    {
+      "km": 2.8,
+      "elev": 543
+    },
+    {
+      "km": 3.2,
+      "elev": 570
+    },
+    {
+      "km": 3.7,
+      "elev": 628
+    },
+    {
+      "km": 4.2,
+      "elev": 679
+    },
+    {
+      "km": 4.6,
+      "elev": 616
+    },
+    {
+      "km": 5.1,
+      "elev": 570
+    },
+    {
+      "km": 5.6,
+      "elev": 545
+    },
+    {
+      "km": 6,
+      "elev": 516
+    },
+    {
+      "km": 6.1,
+      "elev": 530
+    }
+  ]
+}

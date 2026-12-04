@@ -3386,6 +3386,61 @@
       "name": "The Sentiero del Sole and the cycle path above Lake Garda at Limone",
       "slug": "limone-sentiero-del-sole-ciclopedonale",
       "gloss": "a walk from the lakefront of Limone sul Garda along Via Nova to the suspended cycle-pedestrian path hung on the cliffs above the lake, out to the Trentino border, and back on the old Sentiero del Sole along the slope past First World War posts, a lime kiln and a panoramic bench"
+    },
+    "villach-hundsmarhof": {
+      "name": "From Heiligengeist to the Hundsmarhof",
+      "slug": "hundsmarhof",
+      "gloss": "from the car park of the old Dobratsch ski area at Heiligengeist along a gravel forest road on the Villacher Alpe to the Hundsmarhof inn, and back the same way"
+    },
+    "villach-warmbad-birkenhain": {
+      "name": "The Birkenhain loop at Warmbad",
+      "slug": "warmbad-birkenhainrunde",
+      "gloss": "a loop from Warmbad station through the spa park and up through the forest to the Birkenhain birch grove and its pond, and back down past the Holy Trinity chapel"
+    },
+    "villach-warmbad-archaeology-trail": {
+      "name": "The Warmbad archaeology trail over the Tscheltschnigkogel",
+      "slug": "archaeologie-pfad-warmbad",
+      "gloss": "a loop from the Warmbaderhof through the spa park and past the Napoleonwiese burial mounds and the old Roman road, north through the forest past the lime kilns to the late Roman hilltop settlement on the Tscheltschnigkogel, and back past the Durezza cave"
+    },
+    "faak-burgarena-finkenstein": {
+      "name": "From Faak round the Kanzianiberg to the Finkenstein castle ruins",
+      "slug": "burgarena-finkenstein",
+      "gloss": "from the tourist office in Faak am See on the Alpe-Adria-Trail through Pogöriach to Finkenstein, round the Kanzianiberg and up to the Finkenstein castle ruins with their open-air arena, and back on a forest path to Pogöriach and Faak"
+    },
+    "limone-cascata-di-sopino": {
+      "name": "The Sopino waterfall from the lakefront of Limone sul Garda",
+      "slug": "limone-cascata-di-sopino",
+      "gloss": "a short there-and-back walk, mostly on quiet paved lanes, from the lakefront of Limone sul Garda through the car-free old town and along Via Nova among olive trees, past the Hotel Villa Romantica viewpoint, across the Gardesana and up a stairway beside the stream to the foot of the 15 m Sopino waterfall"
+    },
+    "gionghi-baita-belem-belvedere": {
+      "name": "From Gionghi through the Belém woods to the Belvedere",
+      "slug": "gionghi-baita-belem-belvedere",
+      "gloss": "SAT path 223 from the chapel of San Rocco in Gionghi, between dry-stone walls and across meadows into the spruce woods, past a great lime kiln and the clearing of Baita Belém to the Belvedere viewpoint over the Valsugana and its lakes, and back the same way"
+    },
+    "serrada-forra-del-lupo-forte-dosso-delle-somme": {
+      "name": "From Serrada through the Forra del Lupo to Forte Dosso delle Somme",
+      "slug": "serrada-forra-del-lupo-forte-dosso-delle-somme",
+      "gloss": "SAT path 137 from Cogola di Serrada along the Austro-Hungarian trenches of the Forra del Lupo, a gorge between high rock walls, past observation posts and the Caserme meadow, through an observation tunnel to the ruins of Forte Dosso delle Somme (Werk Serrada), and back the same way"
+    },
+    "forte-belvedere-strada-nuova-val-d-astico": {
+      "name": "From Forte Belvedere down the Strada Nuova above the Val d’Astico",
+      "slug": "forte-belvedere-strada-nuova-val-d-astico",
+      "gloss": "SAT path 297 from Forte Belvedere Gschwent down the Strada Nuova, a road the Austrians cut into the rock above the Val d’Astico in the early 1900s, and the steep woodland Sentiero di Fondo Grande to the head of the Valle del Rio Torto above Pedemonte, and back up the same way"
+    },
+    "giro-dei-piani-di-bosentino": {
+      "name": "The Piani di Bosentino loop",
+      "slug": "giro-dei-piani-di-bosentino",
+      "gloss": "route 33 from the church of San Giuseppe in Bosentino, up shady gravel roads among orchards and then conifer and broadleaf woods to the Piani di Bosentino at 1,050 m, and down through Vigolo Vattaro past Castel Vigolo and the sanctuary of the Madonna del Feles, with wide views over the Lago di Caldonazzo and the Valsugana"
+    },
+    "giro-del-tomazol-lanzino": {
+      "name": "The Giro del Tomazol from Lanzino",
+      "slug": "giro-del-tomazol-lanzino",
+      "gloss": "route 6 from the colourful hamlet of Lanzino on the Lavarone plateau, along an easy forest road through the spruce woods to the Tomazol viewpoint over the Lago di Caldonazzo and the upper Valsugana, on to the Austro-Hungarian war cemetery of Slaghenaufi and back by Bertoldi"
+    },
+    "bosentino-castel-vigolo": {
+      "name": "From Bosentino to Castel Vigolo",
+      "slug": "bosentino-castel-vigolo",
+      "gloss": "a short, sunny loop from the church of San Giuseppe in Bosentino, mostly on quiet paved lanes, up the Via Crucis to the sanctuary of the Madonna del Feles, along a gravel road to Castel Vigolo, down through a chestnut wood into Vigolo Vattaro and back across the fields to Bosentino"
     }
   }
 }
