@@ -3252,6 +3252,96 @@
       "slug": "vi-open-air-museum-goma-pass-and-back",
       "gloss": "a summer walk from the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows, past an open-air exhibition by a local artist, to the Göma pass under the Sas de Pütia, and back the same way"
     },
+    "antholz-mittertaler-hoehenweg-loop": {
+      "name": "The Antholz Mittertal high walk loop",
+      "slug": "anterselva-di-mezzo-alta-via-malga-berger",
+      "gloss": "a loop above Anterselva di Mezzo on path 12: up past the Egger farms and the Klammbach waterfall to the Malga Berger, then along the Mittertaler Höhenweg through quiet woods with views over the Antholz valley, and back down the forest road below the Kumpflalm"
+    },
+    "antholz-vogelgrand-passo-stalle": {
+      "name": "The Vogelgrand from Passo Stalle",
+      "slug": "passo-stalle-vogelgrand",
+      "gloss": "a short summit walk from Passo Stalle, on the border between South Tyrol and East Tyrol: path 7 towards the Rotwand, then path 7a over a small bridge and steadily up grassy slopes to the Vogelgrand (2,277 m), with views of the Vedrette di Ries peaks, the Obersee and the Defereggen mountains, and back the same way"
+    },
+    "fiemme-malga-fraul-belvedere-anterivo": {
+      "name": "Malga Fraul and the viewpoint over Anterivo",
+      "slug": "malga-fraul-belvedere-anterivo",
+      "gloss": "an easy forest road from the Anterivo road above San Lugano, through spruce and bright larch woods past the monumental “Larice di confine” to the pastures of Malga Fraul, then ten minutes on to the viewpoint over the village of Anterivo, and back the same way"
+    },
+    "winter-carezza-baita-haeusler-sam": {
+      "name": "From the Lago di Carezza to the Häusler Sam hut in winter",
+      "slug": "lake-carezza-to-haeusler-sam-hut-winter",
+      "gloss": "a wide, well-prepared winter path from the snow-covered Lago di Carezza through the Latemar forest to the Häusler Sam hut, and back the same way"
+    },
+    "eggental-lago-di-carezza-baita-haeusler-sam": {
+      "name": "From the Lago di Carezza to the Häusler Sam hut",
+      "slug": "lake-carezza-to-haeusler-sam-hut",
+      "gloss": "an easy forest road from the Lago di Carezza through the Latemar forest on the Templ path [8] and the Sam path to the Häusler Sam hut in its meadow among the woods, with donkeys, cows and ponies, and back the same way"
+    },
+    "eggental-lago-di-carezza-anello-lungo": {
+      "name": "The long loop at the Lago di Carezza",
+      "slug": "lake-carezza-long-loop",
+      "gloss": "the orange-marked long loop from the Lago di Carezza: over the suspension bridge and up path [6] towards Passo Costalunga, then back through the Latemar forest on paths [12], [12A] and [11] to the lake"
+    },
+    "eggental-nova-levante-anello-maso-jocher": {
+      "name": "The Jocher farm loop above Nova Levante",
+      "slug": "nova-levante-jocher-farm-loop",
+      "gloss": "a loop from the gondola car park in Nova Levante: through the village on path [4A], up through the woods on path [15B] and path [4B] to the Jocher farm inn with its view of the Catinaccio and the Latemar, and back down across meadows and woods on path [15A] and the Valle path"
+    },
+    "eggental-frommer-alm-piazza-walther": {
+      "name": "The Piazza Walther mountain cinema from the Frommer Alm",
+      "slug": "frommer-alm-piazza-walther-mountain-cinema",
+      "gloss": "a short, partly steep climb from the Frommer Alm on path [15] through woods and alpine pastures to the “Piazza Walther” mountain cinema, an open-air viewpoint at the foot of the Catinaccio with views of the Latemar, the Corno Nero and Corno Bianco, the Sciliar and far-off Ortles, and back the same way"
+    },
+    "alpbachtal-alpbacher-heimatweg": {
+      "name": "The Heimatweg loop round Alpbach",
+      "slug": "alpbacher-heimatweg",
+      "gloss": "a loop from the tourist office in Alpbach along the Mühlbach and up through the forest to the Thierberg farms, and back over meadows to the village"
+    },
+    "alpbachtal-kultour-burgenweg": {
+      "name": "The KulTour castles loop from Rattenberg",
+      "slug": "kultour-burgenweg-alpbachtal",
+      "gloss": "a loop from the Kundler Tor in Rattenberg up the Stadtberg to its chapel, down to Brixlegg, through the Matzen park past Schloss Lipperheide and Burg Matzen, and back along the Inn"
+    },
+    "nassfeld-ruine-khuenburg": {
+      "name": "Up to the Khünburg ruins above the Pressegger See",
+      "slug": "ruine-khuenburg-rw-n15",
+      "gloss": "from Khünburg station up through the forest to the Khünburg castle ruins, on along the forest road to the Brunsbründl spring, and back through the houses of Khünburg"
+    },
+    "peio-fontanino-malga-palu": {
+      "name": "Malga Palù from the Fontanino di Celentino",
+      "slug": "malga-palu-dal-fontanino-val-del-monte",
+      "gloss": "an easy walk in the Stelvio National Park from the Fontanino di Celentino, the car park and spring at the end of the road above Peio Fonti, up path 110 along the shore of the Lago di Pian Palù reservoir to Malga Palù, and back the same way"
+    },
+    "paganella-giro-lago-di-andalo": {
+      "name": "Around the Lago di Andalo",
+      "slug": "andalo-lake-circuit",
+      "gloss": "a flat, barrier-free loop on a paved path around the karst Lago di Andalo, whose water comes and goes with the seasons at the foot of the Piz Galin, with wooden terraces over the water and views of the Brenta peaks"
+    },
+    "paganella-fai-sentiero-ardito-alberto": {
+      "name": "The Sentiero Ardito Alberto at Fai della Paganella",
+      "slug": "fai-della-paganella-sentiero-ardito-alberto",
+      "gloss": "a gently sloping path through the pine wood of Fai della Paganella, from Passo Santel to Fontana Bianca at the southern end of the village and back, with fountains on the way"
+    },
+    "primiero-rifugio-treviso-val-canali": {
+      "name": "Rifugio Treviso loop in Val Canali",
+      "slug": "val-canali-rifugio-treviso-loop",
+      "gloss": "a woodland loop from Cant del Gal along the floor of Val Canali and up a mule track under tall beeches to Rifugio Treviso, at the foot of the Sass d’Ortiga, with the return on the higher path 718 and the Troi dei Todeschi"
+    },
+    "primiero-rifugio-boz-da-rifugio-fonteghi": {
+      "name": "Rifugio Boz from Rifugio Fonteghi in Val Noana",
+      "slug": "val-noana-rifugio-fonteghi-to-rifugio-boz",
+      "gloss": "a long there-and-back on path 727 from Rifugio Fonteghi up the forest road of Val Noana and the path through Val Fonda to Rifugio Boz, in a remote corner between the Cimonega group and the Pale di Feltre"
+    },
+    "primiero-laghi-di-colbricon-da-malga-ces": {
+      "name": "Colbricon lakes from Malga Ces",
+      "slug": "malga-ces-to-colbricon-lakes",
+      "gloss": "a short, steady climb on path 348 from Malga Ces above San Martino di Castrozza through Val Bonetta to the two Colbricon lakes and their hut, among junipers and alpenrose, and back the same way"
+    },
+    "eisacktal-raas-raiermoos": {
+      "name": "From Raas to the Raiermoos biotope",
+      "slug": "raas-to-raiermoos-biotope",
+      "gloss": "a short, level nature trail from the church of Raas on the Natz-Schabs plateau to the marsh pond of the Raiermoos biotope and around it, with information boards and a raised point for watching birds"
+    },
     "gemona-piana-silans-scluses": {
       "name": "The plain of Gemona: from the Silans spring to the Sclusés basin",
       "slug": "piana-di-gemona-silans-spring-to-the-scluses-basin",

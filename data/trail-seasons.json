@@ -108,6 +108,18 @@
         "highPoint": 1240
       }
     },
+    "alpbachtal-alpbacher-heimatweg": {
+      "highPoint": 1187,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1187
+      }
+    },
     "alpbachtal-berglsteiner-see": {
       "highPoint": 762,
       "snow": {
@@ -118,6 +130,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 762
+      }
+    },
+    "alpbachtal-kultour-burgenweg": {
+      "highPoint": 603,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 603
       }
     },
     "alpbachtal-reintalersee-kramsach": {
@@ -441,6 +465,37 @@
           "url": "https://www.altabadia.org/it/tour/oadetail/oa/sentiero-degli-artisti-tru-di-artisc",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "antholz-mittertaler-hoehenweg-loop": {
+      "highPoint": 1863,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1863
+      }
+    },
+    "antholz-vogelgrand-passo-stalle": {
+      "highPoint": 2257,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2257
       }
     },
     "aosta-champoluc-cascata-mascognaz": {
@@ -1703,6 +1758,22 @@
         }
       }
     },
+    "eggental-frommer-alm-piazza-walther": {
+      "highPoint": 2024,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2024
+      }
+    },
     "eggental-frommer-ochsenhuette": {
       "highPoint": 1830,
       "recommended": {
@@ -1756,6 +1827,44 @@
           "url": "https://www.outdooractive.com/it/r/19007850",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "eggental-lago-di-carezza-anello-lungo": {
+      "highPoint": 1667,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1667
+      }
+    },
+    "eggental-lago-di-carezza-baita-haeusler-sam": {
+      "highPoint": 1578,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1578
+      }
+    },
+    "eggental-nova-levante-anello-maso-jocher": {
+      "highPoint": 1552,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1552
       }
     },
     "eggental-passo-nigra-baita-messnerjoch": {
@@ -1813,6 +1922,18 @@
           "url": "https://www.outdooractive.com/it/r/810054677",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "eisacktal-raas-raiermoos": {
+      "highPoint": 845,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 845
       }
     },
     "engadin-around-lake-st-moritz": {
@@ -2559,6 +2680,18 @@
           "url": "https://www.outdooractive.com/it/r/18830621",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "fiemme-malga-fraul-belvedere-anterivo": {
+      "highPoint": 1345,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1345
       }
     },
     "fiemme-masi-comunicanti": {
@@ -5270,6 +5403,18 @@
         "highPoint": 500
       }
     },
+    "nassfeld-ruine-khuenburg": {
+      "highPoint": 858,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 858
+      }
+    },
     "nosellari-lago-di-lavarone": {
       "highPoint": 1166,
       "snow": {
@@ -7954,6 +8099,18 @@
         }
       }
     },
+    "paganella-fai-sentiero-ardito-alberto": {
+      "highPoint": 1098,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1098
+      }
+    },
     "paganella-giro-del-lago-di-molveno": {
       "highPoint": 960,
       "recommended": {
@@ -8000,6 +8157,18 @@
           "url": "https://www.outdooractive.com/it/r/805497810",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "paganella-giro-lago-di-andalo": {
+      "highPoint": 1050,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1050
       }
     },
     "paganella-passeggiata-del-ciclamino": {
@@ -8078,6 +8247,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 1581
+      }
+    },
+    "peio-fontanino-malga-palu": {
+      "highPoint": 1814,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1814
       }
     },
     "pfyn-finges-huegelweg": {
@@ -8387,6 +8571,21 @@
         }
       }
     },
+    "primiero-laghi-di-colbricon-da-malga-ces": {
+      "highPoint": 1964,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1964
+      }
+    },
     "primiero-malga-ces": {
       "highPoint": 1672,
       "recommended": {
@@ -8501,6 +8700,34 @@
           "url": "https://www.outdooractive.com/it/r/811789417",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "primiero-rifugio-boz-da-rifugio-fonteghi": {
+      "highPoint": 1640,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1640
+      }
+    },
+    "primiero-rifugio-treviso-val-canali": {
+      "highPoint": 1666,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1666
       }
     },
     "primiero-san-martino-di-castrozza-val-di-roda-prati-col": {
@@ -12268,6 +12495,24 @@
         ],
         "likelihood": "possible",
         "highPoint": 1018
+      }
+    },
+    "winter-carezza-baita-haeusler-sam": {
+      "highPoint": 1578,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Eggental – Val d’Ega, Escursione invernale dal Lago di Carezza alla baita Häusler Sam (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/804175965",
+          "accessedAt": "2026-12-03"
+        }
       }
     },
     "winter-carezza-passeggiata-elisabetta": {

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paganella-giro-lago-di-andalo",
+  "distanceKm": 2.2,
+  "ascentM": 19,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1009
+    },
+    {
+      "km": 0.2,
+      "elev": 1008
+    },
+    {
+      "km": 0.3,
+      "elev": 997
+    },
+    {
+      "km": 0.5,
+      "elev": 1000
+    },
+    {
+      "km": 0.7,
+      "elev": 994
+    },
+    {
+      "km": 0.9,
+      "elev": 1011
+    },
+    {
+      "km": 1,
+      "elev": 1018
+    },
+    {
+      "km": 1.2,
+      "elev": 1023
+    },
+    {
+      "km": 1.4,
+      "elev": 1050
+    },
+    {
+      "km": 1.5,
+      "elev": 1037
+    },
+    {
+      "km": 1.7,
+      "elev": 1040
+    },
+    {
+      "km": 1.9,
+      "elev": 1002
+    },
+    {
+      "km": 2.1,
+      "elev": 1008
+    },
+    {
+      "km": 2.2,
+      "elev": 1009
+    }
+  ]
+}

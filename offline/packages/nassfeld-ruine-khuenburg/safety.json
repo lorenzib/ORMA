@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "nassfeld-ruine-khuenburg",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 252,
+    "highestPointM": 858,
+    "expectedDuration": "1 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 64
+  },
+  "trailhead": {
+    "lat": 46.631258,
+    "lng": 13.408336,
+    "label": "Khünburg station, Hermagor-Pressegger See"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts in the village of Khünburg and passes under the main road (B111): keep your dog on a short lead there.",
+    "The ruins have old walls and a keep with steep stairs: keep your dog on a lead inside the ruins.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Up to the Khünburg ruins above the Pressegger See": "Ai ruderi di Khünburg sopra il Pressegger See",
+    "Khünburg station, Hermagor-Pressegger See": "Stazione di Khünburg, Hermagor-Pressegger See",
+    "The walk starts in the village of Khünburg and passes under the main road (B111): keep your dog on a short lead there.": "Il percorso parte dal paese di Khünburg e passa sotto la strada principale (B111): tieni il cane al guinzaglio corto.",
+    "The ruins have old walls and a keep with steep stairs: keep your dog on a lead inside the ruins.": "I ruderi hanno vecchi muri e un mastio con scale ripide: tieni il cane al guinzaglio dentro i ruderi."
+  }
+}
