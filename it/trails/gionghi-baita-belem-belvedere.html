@@ -86,13 +86,10 @@
   .sp-photo{position:relative;width:480px;max-width:100%;aspect-ratio:8/5;margin:6px 0 14px;overflow:hidden;border-radius:12px;}
   .sp-photo picture{display:block;height:100%;}
   .sp-photo .sp-img{width:100%;height:100%;max-height:none;margin:0;}
-  .sp-photo-credit{position:absolute;right:10px;bottom:10px;z-index:2;color:#fff;}
-  .sp-photo-credit summary{cursor:pointer;list-style:none;display:grid;place-items:center;width:28px;height:28px;margin-left:auto;border:1px solid rgba(255,255,255,.62);border-radius:50%;background:rgba(34,49,42,.88);color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.2);font:800 12px/1 'Inter',sans-serif;backdrop-filter:blur(5px);}
-  .sp-photo-credit summary::-webkit-details-marker{display:none;}
-  .sp-photo-credit summary:hover,.sp-photo-credit summary:focus-visible{background:rgba(34,49,42,.98);border-color:#fff;}
-  .sp-photo-credit summary:focus-visible{outline:3px solid rgba(255,255,255,.45);outline-offset:2px;}
-  .sp-photo-credit__body{position:absolute;right:0;bottom:calc(100% + 8px);width:min(340px,calc(100vw - 48px));padding:10px 12px;border-radius:10px;background:rgba(34,49,42,.96);box-shadow:0 8px 24px rgba(0,0,0,.24);font-size:11px;line-height:1.5;color:#fff;}
-  .sp-photo-credit__body a{color:#fff;text-underline-offset:2px;}
+  .sp-photo-credit{position:absolute;right:10px;bottom:8px;z-index:2;max-width:calc(100% - 20px);color:#fff;font-size:12px;line-height:1.3;text-shadow:0 1px 2px rgba(0,0,0,.7);}
+  .sp-photo-credit__body{display:inline-block;padding:2px 8px;border-radius:6px;background:rgba(20,30,25,.35);}
+  .q-src{color:inherit;text-decoration:none;}
+  .q-src:hover,.q-src:focus-visible{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;}
   .sp-review-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:28px 0 0;padding-top:14px;border-top:1px solid var(--paper-line,#ddd);font-size:.8rem;color:var(--ink-soft,#666);}
   .sp-review-meta a{flex:none;color:var(--forest,#2E4034);font-weight:700;text-decoration:none;}
   .sp-review-meta a:hover{text-decoration:underline;}
@@ -184,10 +181,7 @@
     
   </div>
   
-  <figure class="sp-photo"><img class="sp-img" src="../../images/trails/alpe-cimbra-24350940.jpg" alt="Uno stretto sentiero di terra sale lungo una pista da sci erbosa sotto una seggiovia vuota, tra boschi di abeti, con una valle boscosa e una montagna chiara sullo sfondo" fetchpriority="high" decoding="async"><details class="sp-photo-credit">
-      <summary aria-label="Mostra i crediti della foto" title="Crediti foto">C</summary>
-      <div class="sp-photo-credit__body"><a href="https://www.mapillary.com/app/?pKey=337049467842530" rel="noopener nofollow">Il sentiero sulla pista del Tablàt sotto la seggiovia</a> di aliasatp <span aria-hidden="true">·</span> <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> <span aria-hidden="true">·</span> Ritagliata per la visualizzazione.</div>
-    </details></figure>
+  <figure class="sp-photo"><img class="sp-img" src="../../images/trails/alpe-cimbra-24350940.jpg" alt="Uno stretto sentiero di terra sale lungo una pista da sci erbosa sotto una seggiovia vuota, tra boschi di abeti, con una valle boscosa e una montagna chiara sullo sfondo" fetchpriority="high" decoding="async"><div class="sp-photo-credit"><div class="sp-photo-credit__body">Foto: <a class="q-src" href="https://www.mapillary.com/app/?pKey=337049467842530" rel="noopener nofollow">aliasatp</a> <span aria-hidden="true">·</span> <a class="q-src" href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a></div></div></figure>
   
   <p>Una facile passeggiata da Gionghi, sull’altopiano di Lavarone, attraverso i boschi di Belém fino al Belvedere, un balcone sulla Valsugana e sui suoi laghi, e ritorno per la stessa via. L’APT indica 3,2 km di sola andata; andata e ritorno sono 6,4 km, circa 2 h 20.</p>
 
@@ -233,16 +227,13 @@
     <p class="sp-daylight" hidden data-lat="45.941006" data-lng="11.271313" data-hours="2.33" data-template="Giornate corte: oggi il sole tramonta alle {sunset}. Per finire con la luce, parti entro le {start}; in una valle stretta fa buio prima."></p>
     <ol class="sp-months" aria-label="Mesi dell’anno"><li class="sp-month sp-month--snow" data-month="1"><span aria-hidden="true">G</span><span class="sp-vh">gennaio: Neve possibile</span></li><li class="sp-month sp-month--snow" data-month="2"><span aria-hidden="true">F</span><span class="sp-vh">febbraio: Neve possibile</span></li><li class="sp-month sp-month--good" data-month="3"><span aria-hidden="true">M</span><span class="sp-vh">marzo: Di solito senza neve</span></li><li class="sp-month sp-month--good" data-month="4"><span aria-hidden="true">A</span><span class="sp-vh">aprile: Di solito senza neve</span></li><li class="sp-month sp-month--good" data-month="5"><span aria-hidden="true">M</span><span class="sp-vh">maggio: Di solito senza neve</span></li><li class="sp-month sp-month--good" data-month="6"><span aria-hidden="true">G</span><span class="sp-vh">giugno: Di solito senza neve</span></li><li class="sp-month sp-month--good" data-month="7"><span aria-hidden="true">L</span><span class="sp-vh">luglio: Di solito senza neve</span></li><li class="sp-month sp-month--good" data-month="8"><span aria-hidden="true">A</span><span class="sp-vh">agosto: Di solito senza neve</span></li><li class="sp-month sp-month--good" data-month="9"><span aria-hidden="true">S</span><span class="sp-vh">settembre: Di solito senza neve</span></li><li class="sp-month sp-month--good" data-month="10"><span aria-hidden="true">O</span><span class="sp-vh">ottobre: Di solito senza neve</span></li><li class="sp-month sp-month--good" data-month="11"><span aria-hidden="true">N</span><span class="sp-vh">novembre: Di solito senza neve</span></li><li class="sp-month sp-month--snow" data-month="12"><span aria-hidden="true">D</span><span class="sp-vh">dicembre: Neve possibile</span></li></ol>
     <p class="sp-month-key" aria-hidden="true"><span class="sp-key sp-key--good"></span>Di solito senza neve <span class="sp-key sp-key--snow"></span>Neve possibile</p>
-    <p>Qui la neve è possibile tra dicembre e febbraio.</p>
-    <p class="sp-src">Stima basata sul punto più alto del percorso (1446 m). Nessun ente turistico pubblica la stagione di questo percorso, e ogni inverno è diverso.</p>
+    <p class="sp-season-range" data-snow-months="1,2,12">Qui la neve è possibile tra dicembre e febbraio.</p>
     
     
     
     <h3 class="sp-season-dog">Per il tuo cane</h3>
-    <p>Da marzo ad aprile: sotto i 1400 m circa i bruchi della processionaria scendono dai pini e sono un pericolo per i cani. Tieni il cane lontano dai pini e dai bruchi.</p>
-    <p class="sp-src">Fonte: <a href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/167631" rel="noopener">Provincia di Trento, Servizio foreste</a>, consultata il 9 novembre 2026.</p>
-    <p>Da marzo a giugno: zecche nei boschi sotto i 1200 m circa, soprattutto da fine maggio a metà giugno. Controlla il cane dopo la camminata.</p>
-    <p class="sp-src">Fonte: <a href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/186846" rel="noopener">Provincia di Trento e Fondazione Edmund Mach</a>, consultata il 9 novembre 2026.</p>
+    <p><a class="q-src" href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/167631" title="Fonte: Provincia di Trento, Servizio foreste, consultata il 9 novembre 2026." rel="noopener">Da marzo ad aprile: sotto i 1400 m circa i bruchi della processionaria scendono dai pini e sono un pericolo per i cani.</a> Tieni il cane lontano dai pini e dai bruchi.</p>
+    <p><a class="q-src" href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/186846" title="Fonte: Provincia di Trento e Fondazione Edmund Mach, consultata il 9 novembre 2026." rel="noopener">Da marzo a giugno: zecche nei boschi sotto i 1200 m circa, soprattutto da fine maggio a metà giugno.</a> Controlla il cane dopo la camminata.</p>
   </section>
   <script>
   (function(){
@@ -257,6 +248,9 @@
       note.textContent = notes[m];
       if((box.getAttribute('data-season-warn') || '').charAt(m) === '1') note.classList.add('sp-season-now--warn');
       note.hidden = false;
+      // In a snowy month the note already says it; the range line would repeat it.
+      var range = box.querySelector('.sp-season-range');
+      if(range && (',' + range.getAttribute('data-snow-months') + ',').indexOf(',' + (m + 1) + ',') !== -1) range.hidden = true;
     }
   })();
   </script>
@@ -282,7 +276,7 @@
          every trail against a medium dog for a reader who has not added one,
          and says plainly that is what it has done. Denying the answer and
          asking for an account first made a signup the price of finding out. -->
-    <p>La valutazione qui sopra descrive la montagna ed è la stessa per ogni cane. Quanto sia adatto al <em>tuo</em> dipende da corporatura, età e salute. <a href="../../trail.html?id=gionghi-baita-belem-belvedere">Vedi la compatibilità di questo percorso</a>: è calcolata per un cane di taglia media finché non aggiungi il tuo, gratis e in un minuto.</p>
+    <p>La valutazione qui sopra riguarda il sentiero in sé. <a href="../../trail.html?id=gionghi-baita-belem-belvedere">Guarda come si adatta al tuo cane</a>.</p>
     </div>
     <script>
     (function(){

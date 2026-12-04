@@ -1,4 +1,5 @@
 'use strict';
+const routeGuidanceSources=require('./route-guidance-sources.js');
 
 const fs=require('fs');
 const path=require('path');
@@ -48,16 +49,19 @@ describe('the directions reach the crawlable page',()=>{
       for(const step of stepped?stepped.steps:[])
         expect({id:trail.id,step:step.text,present:rendered.includes(plain(step.text))})
           .toEqual({id:trail.id,step:step.text,present:true});
-      for(const field of stepped?['start']:['start','sequence','switches']){
-        // The source sentence a value ends with is said once under the lines
-        // rather than after each one, so the line is the value without it and
-        // the note naming that source must be on the page.
+      // The start line goes when the first step already says its walk-in.
+      const fields=stepped
+        ?(routeGuidanceSources.startRepeatsFirstStep(trail.routeNumberGuidance.start,stepped)?[]:['start'])
+        :['start','sequence','switches'];
+      for(const field of fields){
+        // The source sentence a value ends with is taken off the line and not
+        // printed as a note (4 Dec: how ORMA knows is not the reader's concern).
         let said=plain(trail.routeNumberGuidance[field]);
         for(const source of SOURCES)for(const sentence of source.sentences){
           if(!said.includes(sentence))continue;
           said=plain(said.replace(sentence,''));
-          expect({id:trail.id,field,note:rendered.includes(source.many.replace(/^are /,''))})
-            .toEqual({id:trail.id,field,note:true});
+          expect({id:trail.id,field,note:rendered.includes(sentence)})
+            .toEqual({id:trail.id,field,note:false});
         }
         expect({id:trail.id,field,present:rendered.includes(said)})
           .toEqual({id:trail.id,field,present:true});
@@ -129,14 +133,17 @@ describe('the directions reach the crawlable page',()=>{
       url:'https://example.org/loop',reviewedAt:'2026-10-28'},
     {tag:'map',label:'OpenStreetMap',url:'https://www.openstreetmap.org/relation/1',reviewedAt:'2026-10-28'}]});
 
-  test('steps are numbered, each tagged with its source, and replace Route and Key turns',()=>{
+  // Each step links quietly to the source it rests on (4 Dec): no tags after
+  // the steps and no credit lines under them; the source and date are in the
+  // link's title.
+  test('steps are numbered, each a quiet link to its source, and replace Route and Key turns',()=>{
     const html=directionsSection({routeNumberGuidance:stepGuidance()});
     const rendered=text(html);
     expect(rendered).toContain(STEPS_BADGE);
-    expect(html).toContain('<li>Cross the fields. <span class="sp-route-step-from">tourist office</span></li>');
-    expect(html).toContain('<li>At the bridge, by the mill, turn left. <span class="sp-route-step-from">tourist office, map</span></li>');
-    expect(html).toContain('Steps marked “tourist office”: <a href="https://example.org/loop" rel="noopener">Town tourist office</a>, checked 28 October 2026.');
-    expect(html).toContain('Steps marked “map”: <a href="https://www.openstreetmap.org/relation/1" rel="noopener">OpenStreetMap</a>, checked 28 October 2026.');
+    expect(html).toContain('<li><a class="q-src" href="https://example.org/loop" title="Directions: Town tourist office, checked 28 October 2026." rel="noopener">Cross the fields.</a></li>');
+    expect(html).toContain('<li><a class="q-src" href="https://example.org/loop" title="Directions: Town tourist office, checked 28 October 2026." rel="noopener">At the bridge, by the mill, turn left.</a></li>');
+    expect(html).not.toContain('sp-route-step-from');
+    expect(html).not.toContain('Steps marked');
     expect(rendered).not.toContain('Route:');
     expect(rendered).not.toContain('Key turns:');
   });
@@ -144,15 +151,14 @@ describe('the directions reach the crawlable page',()=>{
   // Every step from one source: a tag after each step would say the same
   // thing three times, so the one credit line says it once, naming who
   // published the directions rather than their page's long title.
-  test('a walk with one source is credited once, not on every step',()=>{
+  test('a walk with one source names who published it, not their page title',()=>{
     const guidance=stepGuidance();
     guidance.steps[1].from=[0];
     guidance.sources[0].authority='Val di Fassa tourist board (APT Val di Fassa), on Outdooractive';
     const html=directionsSection({routeNumberGuidance:guidance});
-    expect(html).toContain('<li>Cross the fields.</li>');
-    expect(html).toContain('<li>At the bridge, by the mill, turn left.</li>');
+    expect(html).toContain('title="Directions: Val di Fassa tourist board, checked 28 October 2026." rel="noopener">Cross the fields.</a></li>');
     expect(html).not.toContain('sp-route-step-from">');
-    expect(html).toContain('Directions: <a href="https://example.org/loop" rel="noopener">Val di Fassa tourist board</a>, checked 28 October 2026.');
+    expect(html).not.toContain('sp-route-credit');
     expect(html).not.toContain('The loop, step by step');
     expect(html).not.toContain('Steps marked');
   });
@@ -222,8 +228,9 @@ describe('the page and the app describe the route the same way',()=>{
 
   test('both draw the steps from the one shared helper',()=>{
     for(const source of [page,blueprint])expect(source).toContain('landmarkSteps(');
-    expect(page).toContain('sp-route-step-from');
-    expect(blueprint).toContain('td2-route-step-from');
+    // Each step is a quiet link to its source on both (4 Dec).
+    expect(page).toContain('step.source.url');
+    expect(blueprint).toContain('step.source.url');
   });
 
   test('both print the signage caveat only when there is one',()=>{

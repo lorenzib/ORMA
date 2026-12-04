@@ -86,13 +86,10 @@
   .sp-photo{position:relative;width:480px;max-width:100%;aspect-ratio:8/5;margin:6px 0 14px;overflow:hidden;border-radius:12px;}
   .sp-photo picture{display:block;height:100%;}
   .sp-photo .sp-img{width:100%;height:100%;max-height:none;margin:0;}
-  .sp-photo-credit{position:absolute;right:10px;bottom:10px;z-index:2;color:#fff;}
-  .sp-photo-credit summary{cursor:pointer;list-style:none;display:grid;place-items:center;width:28px;height:28px;margin-left:auto;border:1px solid rgba(255,255,255,.62);border-radius:50%;background:rgba(34,49,42,.88);color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.2);font:800 12px/1 'Inter',sans-serif;backdrop-filter:blur(5px);}
-  .sp-photo-credit summary::-webkit-details-marker{display:none;}
-  .sp-photo-credit summary:hover,.sp-photo-credit summary:focus-visible{background:rgba(34,49,42,.98);border-color:#fff;}
-  .sp-photo-credit summary:focus-visible{outline:3px solid rgba(255,255,255,.45);outline-offset:2px;}
-  .sp-photo-credit__body{position:absolute;right:0;bottom:calc(100% + 8px);width:min(340px,calc(100vw - 48px));padding:10px 12px;border-radius:10px;background:rgba(34,49,42,.96);box-shadow:0 8px 24px rgba(0,0,0,.24);font-size:11px;line-height:1.5;color:#fff;}
-  .sp-photo-credit__body a{color:#fff;text-underline-offset:2px;}
+  .sp-photo-credit{position:absolute;right:10px;bottom:8px;z-index:2;max-width:calc(100% - 20px);color:#fff;font-size:12px;line-height:1.3;text-shadow:0 1px 2px rgba(0,0,0,.7);}
+  .sp-photo-credit__body{display:inline-block;padding:2px 8px;border-radius:6px;background:rgba(20,30,25,.35);}
+  .q-src{color:inherit;text-decoration:none;}
+  .q-src:hover,.q-src:focus-visible{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;}
   .sp-review-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:28px 0 0;padding-top:14px;border-top:1px solid var(--paper-line,#ddd);font-size:.8rem;color:var(--ink-soft,#666);}
   .sp-review-meta a{flex:none;color:var(--forest,#2E4034);font-weight:700;text-decoration:none;}
   .sp-review-meta a:hover{text-decoration:underline;}
@@ -183,17 +180,14 @@
     
   </div>
   
-  <figure class="sp-photo"><img class="sp-img" src="../images/trails/trentino-17081610.jpg" alt="A still lake with reeds and a floating log reflects a spruce forest and a meadow under a pale blue sky" fetchpriority="high" decoding="async"><details class="sp-photo-credit">
-      <summary aria-label="Show photo credit" title="Photo credit">C</summary>
-      <div class="sp-photo-credit__body"><a href="https://commons.wikimedia.org/wiki/File:Felixweiher.jpg" rel="noopener nofollow">The Lago di Tret (Felixer Weiher) from its shore path</a> by Uwelino <span aria-hidden="true">·</span> <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> <span aria-hidden="true">·</span> Cropped for display.</div>
-    </details></figure>
+  <figure class="sp-photo"><img class="sp-img" src="../images/trails/trentino-17081610.jpg" alt="A still lake with reeds and a floating log reflects a spruce forest and a meadow under a pale blue sky" fetchpriority="high" decoding="async"><div class="sp-photo-credit"><div class="sp-photo-credit__body">Photo: <a class="q-src" href="https://commons.wikimedia.org/wiki/File:Felixweiher.jpg" rel="noopener nofollow">Uwelino</a> <span aria-hidden="true">·</span> <a class="q-src" href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a></div></div></figure>
   
   <p>An easy walk from Plazze di Tret in the Val di Non up through the woods to the Lago di Tret on the South Tyrol border, once round the lake and back the same way. 4.7 km, about 1 h 45.</p>
 
   <div class="sp-facts">
       <div class="sp-fact"><div class="sp-fact-k">Distance</div><div class="sp-fact-v">4.7 km</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Elevation gain</div><div class="sp-fact-v">400 m</div></div>
-      <div class="sp-fact"><div class="sp-fact-k">Highest point</div><div class="sp-fact-v">1623 m</div></div>
+      <div class="sp-fact"><div class="sp-fact-k">Highest point</div><div class="sp-fact-v">1,623 m</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Duration</div><div class="sp-fact-v">1 h 45 min</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Terrain</div><div class="sp-fact-v">Woodland path and forest road</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Area</div><div class="sp-fact-v">Plazze di Tret – Lago di Tret (Val di Non) · Dolomites, Italy</div></div>
@@ -204,14 +198,14 @@
   <div class="sp-body">
     
     <figure class="sp-elev">
-    <svg viewBox="0 0 640 150" role="img" aria-label="Elevation profile: 1339 to 1623 m" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 640 150" role="img" aria-label="Elevation profile: 1,339 to 1,623 m" xmlns="http://www.w3.org/2000/svg">
       <path d="M34.0,132.0 L82.7,114.3 L119.2,86.6 L167.9,60.5 L204.4,42.5 L253.1,20.8 L289.6,18.0 L338.3,26.0 L374.8,20.8 L423.4,34.1 L472.1,60.5 L508.6,86.6 L557.3,104.3 L593.8,132.0 L606.0,132.0 L606.0,132 L34,132 Z" fill="#2E4034" opacity="0.12"/>
       <path d="M34.0,132.0 L82.7,114.3 L119.2,86.6 L167.9,60.5 L204.4,42.5 L253.1,20.8 L289.6,18.0 L338.3,26.0 L374.8,20.8 L423.4,34.1 L472.1,60.5 L508.6,86.6 L557.3,104.3 L593.8,132.0 L606.0,132.0" fill="none" stroke="#2E4034" stroke-width="2.5" stroke-linejoin="round"/>
-      <text x="34" y="13" font-size="12" fill="#666">1623 m</text>
-      <text x="34" y="146" font-size="12" fill="#666">1339 m</text>
+      <text x="34" y="13" font-size="12" fill="#666">1,623 m</text>
+      <text x="34" y="146" font-size="12" fill="#666">1,339 m</text>
       <text x="606" y="146" font-size="12" fill="#666" text-anchor="end">4.7 km</text>
     </svg>
-    <figcaption class="sp-src">Elevation profile: lowest 1339 m, highest 1623 m.</figcaption>
+    <figcaption class="sp-src">Elevation profile: lowest 1,339 m, highest 1,623 m.</figcaption>
   </figure>
     <section class="sp-season" id="season" data-season-notes="[&quot;In January snow is likely on this walk.&quot;,&quot;In February snow is likely on this walk.&quot;,&quot;In March snow is likely on this walk.&quot;,&quot;In April snow is likely on this walk.&quot;,&quot;&quot;,&quot;In June dogs are kept out of the marked zone at the Lago di Tret, which this walk crosses: they may come only from 1 October to 31 May.&quot;,&quot;In July dogs are kept out of the marked zone at the Lago di Tret, which this walk crosses: they may come only from 1 October to 31 May.&quot;,&quot;In August dogs are kept out of the marked zone at the Lago di Tret, which this walk crosses: they may come only from 1 October to 31 May.&quot;,&quot;In September dogs are kept out of the marked zone at the Lago di Tret, which this walk crosses: they may come only from 1 October to 31 May.&quot;,&quot;&quot;,&quot;&quot;,&quot;In December snow is likely on this walk.&quot;]" data-season-warn="111101111001">
     <h2>When to go</h2>
@@ -219,16 +213,12 @@
     <p class="sp-daylight" hidden data-lat="46.482755" data-lng="11.148591" data-hours="1.75" data-template="Short days: sunset today is at {sunset}. To finish in daylight, set off by {start} at the latest; in a deep valley it gets dark sooner."></p>
     <ol class="sp-months" aria-label="Months of the year"><li class="sp-month sp-month--snow" data-month="1"><span aria-hidden="true">J</span><span class="sp-vh">January: Snow likely</span></li><li class="sp-month sp-month--snow" data-month="2"><span aria-hidden="true">F</span><span class="sp-vh">February: Snow likely</span></li><li class="sp-month sp-month--snow" data-month="3"><span aria-hidden="true">M</span><span class="sp-vh">March: Snow likely</span></li><li class="sp-month sp-month--snow" data-month="4"><span aria-hidden="true">A</span><span class="sp-vh">April: Snow likely</span></li><li class="sp-month sp-month--good" data-month="5"><span aria-hidden="true">M</span><span class="sp-vh">May: Usually snow-free</span></li><li class="sp-month sp-month--dogs" data-month="6"><span aria-hidden="true">J</span><span class="sp-vh">June: No dogs allowed</span></li><li class="sp-month sp-month--dogs" data-month="7"><span aria-hidden="true">J</span><span class="sp-vh">July: No dogs allowed</span></li><li class="sp-month sp-month--dogs" data-month="8"><span aria-hidden="true">A</span><span class="sp-vh">August: No dogs allowed</span></li><li class="sp-month sp-month--dogs" data-month="9"><span aria-hidden="true">S</span><span class="sp-vh">September: No dogs allowed</span></li><li class="sp-month sp-month--good" data-month="10"><span aria-hidden="true">O</span><span class="sp-vh">October: Usually snow-free</span></li><li class="sp-month sp-month--good" data-month="11"><span aria-hidden="true">N</span><span class="sp-vh">November: Usually snow-free</span></li><li class="sp-month sp-month--snow" data-month="12"><span aria-hidden="true">D</span><span class="sp-vh">December: Snow likely</span></li></ol>
     <p class="sp-month-key" aria-hidden="true"><span class="sp-key sp-key--good"></span>Usually snow-free <span class="sp-key sp-key--snow"></span>Snow likely <span class="sp-key sp-key--dogs"></span>No dogs allowed</p>
-    <p>Snow is likely here from December to April.</p>
-    <p class="sp-src">Estimated from the walk’s high point (1623 m). No tourist board publishes this walk’s season, and every winter is different.</p>
-    <p>This walk reaches the Lago di Tret (Felixer Weiher), where Senale-San Felice keeps dogs out of the lake and out of the marked zone around it from 1 June to 30 September. The rest of the year dogs may come, on a lead of at most 1.5 m.</p>
-    <p class="sp-src">Source: <a href="https://www.comune.senalesanfelice.bz.it/system/web/GetDocument.ashx?cts=1714060848&amp;fileId=859849" rel="noopener">Comune di Senale-San Felice / Gemeinde Unsere Liebe Frau im Walde-St. Felix, dog regulation (Gemeindeverordnung über die Haltung und Führung von Hunden, amended 2023 and 2024), Art. 8 c.3–4 and its map annex</a>, read on 2 December 2026.</p>
+    <p class="sp-season-range" data-snow-months="1,2,3,4,12">Snow is likely here from December to April.</p>
+    <p><a class="q-src" href="https://www.comune.senalesanfelice.bz.it/system/web/GetDocument.ashx?cts=1714060848&amp;fileId=859849" title="Source: Comune di Senale-San Felice / Gemeinde Unsere Liebe Frau im Walde-St. Felix, dog regulation (Gemeindeverordnung über die Haltung und Führung von Hunden, amended 2023 and 2024), Art. 8 c.3–4 and its map annex, read on 2 December 2026." rel="noopener">This walk reaches the Lago di Tret (Felixer Weiher), where Senale-San Felice keeps dogs out of the lake and out of the marked zone around it from 1 June to 30 September.</a> The rest of the year dogs may come, on a lead of at most 1.5 m.</p>
     
-    <p>Winter sun: On the shortest day the sun reaches this walk for about 7 hours.</p>
-    <p class="sp-src">Worked out from the terrain alone (<a href="https://registry.opendata.aws/terrain-tiles/" rel="noopener">AWS Terrain Tiles</a>): trees, buildings and weather are not counted.</p>
+    <p>Winter sun: <a class="q-src" href="https://registry.opendata.aws/terrain-tiles/" title="Source: AWS Terrain Tiles" rel="noopener">On the shortest day the sun reaches this walk for about 7 hours.</a></p>
     <h3 class="sp-season-dog">For your dog</h3>
-    <p>March to April: pine processionary caterpillars come down from the pines below about 1400 m, and they are a danger to dogs. Keep your dog away from pines and from the caterpillars.</p>
-    <p class="sp-src">Source: <a href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/167631" rel="noopener">Province of Trento, forestry service</a>, read on 9 November 2026.</p>
+    <p><a class="q-src" href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/167631" title="Source: Province of Trento, forestry service, read on 9 November 2026." rel="noopener">March to April: pine processionary caterpillars come down from the pines below about 1,400 m, and they are a danger to dogs.</a> Keep your dog away from pines and from the caterpillars.</p>
   </section>
   <script>
   (function(){
@@ -243,6 +233,9 @@
       note.textContent = notes[m];
       if((box.getAttribute('data-season-warn') || '').charAt(m) === '1') note.classList.add('sp-season-now--warn');
       note.hidden = false;
+      // In a snowy month the note already says it; the range line would repeat it.
+      var range = box.querySelector('.sp-season-range');
+      if(range && (',' + range.getAttribute('data-snow-months') + ',').indexOf(',' + (m + 1) + ',') !== -1) range.hidden = true;
     }
   })();
   </script>
@@ -267,7 +260,7 @@
          every trail against a medium dog for a reader who has not added one,
          and says plainly that is what it has done. Denying the answer and
          asking for an account first made a signup the price of finding out. -->
-    <p>The trail rating above describes the mountain, and it's the same for every dog. How it suits <em>yours</em> depends on their build, age and health. <a href="../trail.html?id=lago-di-tret-giro-del-lago-plazze">See this route's match</a> — scored for a medium dog until you add your own, free and in a minute.</p>
+    <p>The rating above is for the trail itself. <a href="../trail.html?id=lago-di-tret-giro-del-lago-plazze">See how it suits your dog</a>.</p>
     </div>
     <script>
     (function(){

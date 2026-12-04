@@ -1056,6 +1056,10 @@ body{background:#EFECE2;}
 .td2-when p{margin:6px 0;font-size:14px;line-height:1.5;color:#2E4034;}
 .td2-when .sp-src{font-size:12.5px;color:#657369;}
 .td2-when .sp-src a{color:#3E7A91;}
+/* Quiet source links (4 Dec): a source or credit reads as plain text and
+   shows a dotted underline only on hover or keyboard focus. */
+html body a.q-src{color:inherit;text-decoration:none;}
+html body a.q-src:hover,html body a.q-src:focus-visible{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;}
 .td2-when .sp-months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;list-style:none;padding:0;margin:10px 0 6px;max-width:460px;}
 .td2-when .sp-month{text-align:center;font-size:12px;font-weight:600;padding:6px 0;border-radius:6px;border:2px solid transparent;}
 .td2-when .sp-month--good{background:#BFDDB8;color:#1D4523;}

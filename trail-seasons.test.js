@@ -96,7 +96,9 @@ describe('the trail page', () => {
     expect(html).toContain('<h2>When to go</h2>');
     expect(html).toContain('Recommended from June to October.');
     expect(html).toMatch(/of this walk is a ski run/);
-    expect(html).toContain('Read off the map (OpenStreetMap).');
+    // The source is a quiet link on the line itself, not a line of its own (4 Dec).
+    expect(html).not.toContain('Read off the map (OpenStreetMap).');
+    expect(html).toMatch(/<a class="q-src" href="https:[^"]+" title="Source: [^"]+" rel="noopener">Recommended from June to October\.<\/a>/);
   });
 
   test('the Italian page says it in Italian', () => {

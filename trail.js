@@ -1818,20 +1818,24 @@ function renderTrail(t){
         // Creative Commons requires the creator and the licence, not just a link to
         // the source. The static generator already renders both; a trail served
         // only by this dynamic page must not be credited more thinly.
-        if(credit.url){
+        // "Photo: Martin Kraft · CC BY-SA 4.0" (4 Dec): the name links to the
+        // photo's page and the licence to its terms, both as quiet links that
+        // read as text. The creator and the licence stay, as the licence asks.
+        const quiet=(href,text,rel)=>{
           const link=document.createElement('a');
-          link.href=credit.url;link.target='_blank';link.rel='noopener nofollow';link.textContent=credit.label;
-          creditText.appendChild(link);
-        }else creditText.appendChild(document.createTextNode(credit.label));
+          link.href=href;link.target='_blank';link.rel=rel;link.className='q-src';link.textContent=text;
+          return link;
+        };
         if(t.imageCreator && !credit.isIllustration){
-          creditText.appendChild(document.createTextNode(' ' + tx('by {creator}', { creator: t.imageCreator })));
-        }
+          creditText.appendChild(document.createTextNode(tx('Photo:') + ' '));
+          creditText.appendChild(credit.url ? quiet(credit.url,t.imageCreator,'noopener nofollow') : document.createTextNode(t.imageCreator));
+        }else if(credit.url){
+          creditText.appendChild(quiet(credit.url,credit.label,'noopener nofollow'));
+        }else creditText.appendChild(document.createTextNode(credit.label));
         if(t.imageLicence && !credit.isIllustration){
           creditText.appendChild(document.createTextNode(' · '));
           if(t.imageLicenceUrl){
-            const licence=document.createElement('a');
-            licence.href=t.imageLicenceUrl;licence.rel='license noopener';licence.target='_blank';
-            licence.textContent=t.imageLicence;
+            const licence=quiet(t.imageLicenceUrl,t.imageLicence,'license noopener');
             creditText.appendChild(licence);
           }else creditText.appendChild(document.createTextNode(t.imageLicence));
         }
@@ -1844,7 +1848,9 @@ function renderTrail(t){
   document.getElementById('trailBadges').innerHTML =
     trailProductBadge(t.safetyLevel, trailSafetyLabel(t)) +
     (t.paid ? trailProductBadge('neutral', window.t('card.paid')) : '');
-  const rawDescription = trField(t, 'desc');
+  const voice = window.DoloPawsReaderVoice;
+  const readerLang = (window.DoloPawsI18n && window.DoloPawsI18n.lang) === 'it' ? 'it' : 'en';
+  const rawDescription = voice ? voice.clean(trField(t, 'desc'), readerLang) : trField(t, 'desc');
   const descriptionSentences = String(rawDescription).match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [rawDescription];
   let conciseDescription = '';
   for (const sentence of descriptionSentences) {
@@ -1855,7 +1861,7 @@ function renderTrail(t){
   }
   if (!conciseDescription) conciseDescription = String(rawDescription).slice(0, 327).trimEnd() + (String(rawDescription).length > 327 ? '…' : '');
   document.getElementById('trailDesc').textContent = conciseDescription;
-  document.getElementById('trailTips').textContent = t.tips ? window.t('trail.tip', {tip: trField(t, 'tips')}) : '';
+  document.getElementById('trailTips').textContent = t.tips ? window.t('trail.tip', {tip: voice ? voice.clean(trField(t, 'tips'), readerLang) : trField(t, 'tips')}) : '';
 
   // Community v0: "N dogs hiked this trail this week", anonymous counts
   // from hike-mode starts. Deliberately renders NOTHING at zero: an empty
@@ -1956,7 +1962,13 @@ function renderTrail(t){
     }
     // Four facts in one row (21 Nov review): Distance, Time, Climb and
     // Steepness. The high point lives on the elevation card below.
-    const steepness = [tx('Gentle'), tx('Moderately steep'), tx('Steep')][Number(t.terrainRank)];
+    // The same grade the dog-fit card reads: the steepest stretch that holds
+    // for 300 m, not one short step (4 Dec: the header said Steep beside a
+    // card saying Gentle).
+    const adapters = window.DoloPawsRecommendationAdaptersV1;
+    const steepRank = adapters && typeof adapters.sustainedTerrainRank === 'function'
+      ? adapters.sustainedTerrainRank(t) : Number(t.terrainRank);
+    const steepness = Number.isFinite(steepRank) ? [tx('Gentle'), tx('Moderately steep'), tx('Steep')][Math.max(0, Math.min(2, steepRank))] : null;
     const facts = [
       [`${num(shown.distance)} km`, window.t('trail.fact.distance')],
       [leg ? tx('Not given') : (shown.hours ? `${back ? '≈ ' : ''}${compactHours(shown.hours)}` : null), tx('Time')],

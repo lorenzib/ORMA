@@ -63,7 +63,7 @@ describe('every licensed trail photo is credited on its page',()=>{
     expect(script).toContain('t.imageCreator');
     expect(script).toContain('t.imageLicence');
     expect(script).toContain('t.imageLicenceUrl');
-    expect(script).toContain("rel='license noopener'".replace(/'/g,'"').replace(/"/g,"'"));
+    expect(script).toContain("quiet(t.imageLicenceUrl,t.imageLicence,'license noopener')");
   });
 
   // The rule is that the file is ours and on disk. `images/trails/` is where

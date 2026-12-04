@@ -36,6 +36,7 @@ const routeReturn = require('../route-return.js');
 const routeGuidanceSources = require('../route-guidance-sources.js');
 // The same season sentences the app shows, from data/trail-seasons.json.
 const seasonWords = require('../trail-season-words.js');
+const readerVoice = require('../trail-reader-voice.js');
 
 const ROOT = path.join(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'trails');
@@ -222,8 +223,14 @@ function km(value) {
   return num(Number.isFinite(n) && typeof value !== 'string' ? Math.round(n * 10) / 10 : value);
 }
 
+// Heights and metres over a thousand read "1,301 m" in English, as the app
+// page writes them; the page had "1301 m" beside "1,094 m" (4 Dec).
+const EN_NUMBER = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 6 });
 function num(value) {
-  if (LANG !== 'it') return value;
+  if (LANG !== 'it') {
+    const n = typeof value === 'number' ? value : (typeof value === 'string' && /^\d{4,}$/.test(value.trim()) ? Number(value) : NaN);
+    return Number.isInteger(n) && n >= 1000 ? EN_NUMBER.format(n) : value;
+  }
   if (typeof value === 'number' && Number.isFinite(value)) return IT_NUMBER.format(value);
   if (typeof value === 'string' && /^-?\d+(\.\d+)?$/.test(value.trim())) return IT_NUMBER.format(Number(value));
   return value;
@@ -577,35 +584,32 @@ function directionsSection(t) {
     ]),
   ];
   const split = routeGuidanceSources.splitSources(given);
-  const note = split.note;
   const lines = split.lines.map(([label, text], index) => [label, trStripped(given[index][1], text)]);
   // Styled here rather than in the page head, so only the pages that have
   // steps carry the rules for them.
   const steps = stepped
     ? `\n    <style>.sp-route-badge{display:inline-block;margin:6px 0 2px;padding:3px 10px;border-radius:8px;background:#FBF1DC;color:#6B4A12;font-size:13px;}`
       + '.sp-route-steps{display:grid;gap:8px;margin:10px 0;padding-left:22px;}.sp-route-steps li::marker{color:#B54835;font-weight:800;}'
-      + `.sp-route-step-from{color:#657369;font-size:12px;white-space:nowrap;}</style>
-    <ol class="sp-route-steps">${stepped.steps.map(step =>
-      `<li>${escapeHtml(tr(step.text))}${step.tags.length ? ` <span class="sp-route-step-from">${escapeHtml(step.tags.join(', '))}</span>` : ''}</li>`).join('')}</ol>${
-      stepped.credits.map(credit => `\n    <p class="sp-route-credit">${escapeHtml(credit.before)}<a href="${
-        escapeHtml(credit.url)}" rel="noopener">${escapeHtml(credit.label)}</a>${escapeHtml(credit.after)}</p>`).join('')}`
+      + `</style>
+    <ol class="sp-route-steps">${stepped.steps.map(step => `<li>${step.source
+      ? `<a class="q-src" href="${escapeHtml(step.source.url)}" title="${escapeHtml(step.source.title)}" rel="noopener">${escapeHtml(tr(step.text))}</a>`
+      : escapeHtml(tr(step.text))}</li>`).join('')}</ol>`
     : '';
   return `<h2>${L('How to follow this route')}</h2>
     ${shields}${stepped ? `<p class="sp-route-badge">${escapeHtml(stepped.badge)}</p>` : ''}
-    ${lines.map(([label, text]) => label === 'Start' && /^Start\b/.test(text)
+    ${lines.filter(([label]) => !(label === 'Start' && stepped && routeGuidanceSources.startRepeatsFirstStep(start, stepped))).map(([label, text]) => label === 'Start' && /^Start\b/.test(text)
     // "Start: Start at …" read the word twice; the sentence's own first word
     // takes the bold instead (trail-blueprint.js does the same in the app).
     ? `<p><b>Start</b>${escapeHtml(text.slice(5))}</p>`
-    : `<p><b>${escapeHtml(guidanceLabelText(label))}:</b> ${escapeHtml(text)}</p>`).join('\n    ')}${steps}${
-    note ? `\n    <p class="sp-route-source">${escapeHtml(note)}</p>` : ''}`;
+    : `<p><b>${escapeHtml(guidanceLabelText(label))}:</b> ${escapeHtml(text)}</p>`).join('\n    ')}${steps}`;
 }
 
 // The audit note is trail-route-refs.js's sentence; the page carries its
 // Italian while the sentence is the one translated.
 function auditDirectionsNote() {
   const english = routeRefs.AUDIT_DIRECTIONS_NOTE;
-  return english === 'We wrote these directions from the official route information and checked them against the map. On the walk, follow the line on the map and the local signs.'
-    ? L('We wrote these directions from the official route information and checked them against the map. On the walk, follow the line on the map and the local signs.')
+  return english === 'Follow the line on the map and the local signs.'
+    ? L('Follow the line on the map and the local signs.')
     : english;
 }
 
@@ -709,26 +713,17 @@ function photoHtml(t) {
 function photoCreditHtml(t){
   if(!t.imageIcon)return '';
   const credit=photoProvenance.heroCredit(t,tr);if(!credit)return '';
-  const label=escapeHtml(credit.label);
-  let content=credit.url?`<a href="${escapeHtml(credit.url)}" rel="noopener nofollow">${label}</a>`:label;
-  if(credit.url&&t.imageCreator&&t.imageLicence){
-    const title=String(typeof t.imageCredit==='string'?tr(t.imageCredit):nm(t)).split(/\s+[—·]\s+|,\s+/)[0].trim();
-    const licence=t.imageLicenceUrl
-      ?`<a href="${escapeHtml(t.imageLicenceUrl)}" rel="license noopener">${escapeHtml(t.imageLicence)}</a>`
-      :escapeHtml(t.imageLicence);
-    const publisher=/Wikimedia Commons/i.test(credit.text)?` <span aria-hidden="true">·</span> ${L('via Wikimedia Commons')}`:'';
-    content=`${L('{title} by {creator}',{title:`<a href="${escapeHtml(credit.url)}" rel="noopener nofollow">${escapeHtml(title)}</a>`,creator:escapeHtml(t.imageCreator)})} <span aria-hidden="true">·</span> ${licence}${publisher}`;
+  // "Photo: Martin Kraft · CC BY-SA 4.0" under the photo (4 Dec): the name
+  // links to the photo's page and the licence to its terms, as quiet links.
+  // Creator and licence stay, as the licence asks.
+  const quiet=(href,text,rel)=>`<a class="q-src" href="${escapeHtml(href)}" rel="${rel}">${escapeHtml(text)}</a>`;
+  let content=credit.url?quiet(credit.url,credit.label,'noopener nofollow'):escapeHtml(credit.label);
+  if(t.imageCreator&&t.imageLicence&&!credit.isIllustration){
+    const creator=credit.url?quiet(credit.url,t.imageCreator,'noopener nofollow'):escapeHtml(t.imageCreator);
+    const licence=t.imageLicenceUrl?quiet(t.imageLicenceUrl,t.imageLicence,'license noopener'):escapeHtml(t.imageLicence);
+    content=`${L('Photo:')} ${creator} <span aria-hidden="true">·</span> ${licence}`;
   }
-  if(credit.isIllustration){
-    return `<details class="sp-photo-credit">
-      <summary aria-label="${L('About this illustration')}" title="${L('About this illustration')}">i</summary>
-      <div class="sp-photo-credit__body">${content}</div>
-    </details>`;
-  }
-  return `<details class="sp-photo-credit">
-      <summary aria-label="${L('Show photo credit')}" title="${L('Photo credit')}">C</summary>
-      <div class="sp-photo-credit__body">${content} <span aria-hidden="true">·</span> ${L('Cropped for display.')}</div>
-    </details>`;
+  return `<div class="sp-photo-credit"><div class="sp-photo-credit__body">${content}</div></div>`;
 }
 
 // Inline SVG of the elevation profile.
@@ -814,6 +809,16 @@ function daylightHtml(t) {
 // months estimated from its high point, and the stretches mapped as ski runs.
 // The page is built once and read all year, so the month a reader is in is
 // marked by the script underneath, from notes written here for every month.
+// A sentence with its source as a quiet link (4 Dec): reads as text, shows the
+// link on hover, and keeps the source and date in its title.
+function quietHtml(line, sources) {
+  return seasonWords.quietLinks(line, sources).map((part) => {
+    if (!part.url) return escapeHtml(part.text);
+    const body = part.text.replace(/\s+$/, '');
+    return `<a class="q-src" href="${escapeHtml(part.url)}" title="${escapeHtml(part.title)}" rel="noopener">${escapeHtml(body)}</a>${escapeHtml(part.text.slice(body.length))}`;
+  }).join('');
+}
+
 function seasonHtml(t) {
   const words = seasonWords.describe(t.season, num);
   if (!words || (!words.kind && !words.winter.length && !words.lifts.length && !words.dogSeasons.length)) return '';
@@ -825,31 +830,23 @@ function seasonHtml(t) {
       .join('')}</ol>
     <p class="sp-month-key" aria-hidden="true">${words.legend.map(([state, label]) => `<span class="sp-key sp-key--${state}"></span>${escapeHtml(label)}`).join(' ')}</p>`
     : '';
-  const source = words.source
-    ? `<p class="sp-src">${escapeHtml(words.source.before)}${words.source.url ? `<a href="${escapeHtml(words.source.url)}" rel="noopener">${escapeHtml(words.source.label)}</a>${escapeHtml(words.source.after)}` : ''}</p>`
-    : '';
   const winter = words.winter.length
-    ? `<p>${words.winter.map(escapeHtml).join(' ')} ${escapeHtml(words.winterNote)}</p>
-    <p class="sp-src">${escapeHtml(words.winterSource)}</p>`
+    ? `<p>${words.winter.map(escapeHtml).join(' ')} ${escapeHtml(words.winterNote)}</p>`
     : '';
-  const lifts = words.lifts.map((lift) => `<p>${escapeHtml(lift.line)}</p>
-    <p class="sp-src">${(lift.sources || [lift.source]).map(src => `${escapeHtml(src.before)}<a href="${escapeHtml(src.url)}" rel="noopener">${escapeHtml(src.label)}</a>${escapeHtml(src.after)}`).join(' ')}</p>`).join('\n    ');
+  const lifts = words.lifts.map((lift) => `<p>${quietHtml(lift.line, lift.sources || [lift.source])}</p>`).join('\n    ');
   const winterSun = words.winterSun
-    ? `<p>${escapeHtml(L('Winter sun: '))}${escapeHtml(words.winterSun.line)}</p>
-    <p class="sp-src">${escapeHtml(words.winterSun.source.before)}<a href="${escapeHtml(words.winterSun.source.url)}" rel="noopener">${escapeHtml(words.winterSun.source.label)}</a>${escapeHtml(words.winterSun.source.after)}</p>`
+    ? `<p>${escapeHtml(L('Winter sun: '))}${quietHtml(words.winterSun.line, [{ url: words.winterSun.source.url, label: words.winterSun.source.label }])}</p>`
     : '';
   const dog = words.dogSeasons.length
     ? `<h3 class="sp-season-dog">${L('For your dog')}</h3>
-    ${words.dogSeasons.map((risk) => `<p>${escapeHtml(risk.line)}</p>
-    <p class="sp-src">${escapeHtml(L('Source: '))}${risk.sources.map((source) => `<a href="${escapeHtml(source.url)}" rel="noopener">${escapeHtml(source.label)}</a>${escapeHtml(source.after)}`).join(' ')}</p>`).join('\n    ')}`
+    ${words.dogSeasons.map((risk) => `<p>${quietHtml(risk.line, risk.sources)}</p>`).join('\n    ')}`
     : '';
   return `<section class="sp-season" id="season" data-season-notes="${escapeHtml(JSON.stringify(notes))}" data-season-warn="${warn.join('')}">
     <h2>${L('When to go')}</h2>
     <p class="sp-season-now" hidden></p>
     ${daylightHtml(t)}
     ${strip}
-    ${words.line ? `<p>${escapeHtml(words.line)}</p>` : ''}
-    ${source}
+    ${words.line ? `<p${words.kind === 'snow' && t.season.snow ? ` class="sp-season-range" data-snow-months="${escapeHtml((t.season.snow.months || []).join(','))}"` : ''}>${quietHtml(words.line, words.source && words.source.url ? [words.source] : [])}</p>` : ''}
     ${lifts}
     ${winter}
     ${winterSun}
@@ -868,6 +865,9 @@ function seasonHtml(t) {
       note.textContent = notes[m];
       if((box.getAttribute('data-season-warn') || '').charAt(m) === '1') note.classList.add('sp-season-now--warn');
       note.hidden = false;
+      // In a snowy month the note already says it; the range line would repeat it.
+      var range = box.querySelector('.sp-season-range');
+      if(range && (',' + range.getAttribute('data-snow-months') + ',').indexOf(',' + (m + 1) + ',') !== -1) range.hidden = true;
     }
   })();
   </script>`;
@@ -983,6 +983,9 @@ function sitePageHref(page) {
  * Italian, the Italian page reads the template (i18n.js translateImportedDesc).
  */
 function importedDescText(t) {
+  return readerVoice.clean(importedDescRaw(t), LANG);
+}
+function importedDescRaw(t) {
   const text = tr(t.desc);
   if (LANG !== 'it' || text !== t.desc || t.curated !== false || typeof text !== 'string') return text;
   return text
@@ -1120,7 +1123,7 @@ function renderTrailPage(t, slug, all) {
 
   const tipsHtml = t.tips || !verified
     ? `<h2>${L('Good to know')}</h2>
-    <p>${verified ? escapeHtml(tr(t.tips)) : L('Use the live forecast, check local access information and be ready for changing mountain conditions.')}</p>`
+    <p>${verified ? escapeHtml(readerVoice.clean(tr(t.tips), LANG)) : L('Use the live forecast, check local access information and be ready for changing mountain conditions.')}</p>`
     : '';
 
   const startHtml =
@@ -1269,13 +1272,10 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
   .sp-photo{position:relative;width:480px;max-width:100%;aspect-ratio:8/5;margin:6px 0 14px;overflow:hidden;border-radius:12px;}
   .sp-photo picture{display:block;height:100%;}
   .sp-photo .sp-img{width:100%;height:100%;max-height:none;margin:0;}
-  .sp-photo-credit{position:absolute;right:10px;bottom:10px;z-index:2;color:#fff;}
-  .sp-photo-credit summary{cursor:pointer;list-style:none;display:grid;place-items:center;width:28px;height:28px;margin-left:auto;border:1px solid rgba(255,255,255,.62);border-radius:50%;background:rgba(34,49,42,.88);color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.2);font:800 12px/1 'Inter',sans-serif;backdrop-filter:blur(5px);}
-  .sp-photo-credit summary::-webkit-details-marker{display:none;}
-  .sp-photo-credit summary:hover,.sp-photo-credit summary:focus-visible{background:rgba(34,49,42,.98);border-color:#fff;}
-  .sp-photo-credit summary:focus-visible{outline:3px solid rgba(255,255,255,.45);outline-offset:2px;}
-  .sp-photo-credit__body{position:absolute;right:0;bottom:calc(100% + 8px);width:min(340px,calc(100vw - 48px));padding:10px 12px;border-radius:10px;background:rgba(34,49,42,.96);box-shadow:0 8px 24px rgba(0,0,0,.24);font-size:11px;line-height:1.5;color:#fff;}
-  .sp-photo-credit__body a{color:#fff;text-underline-offset:2px;}
+  .sp-photo-credit{position:absolute;right:10px;bottom:8px;z-index:2;max-width:calc(100% - 20px);color:#fff;font-size:12px;line-height:1.3;text-shadow:0 1px 2px rgba(0,0,0,.7);}
+  .sp-photo-credit__body{display:inline-block;padding:2px 8px;border-radius:6px;background:rgba(20,30,25,.35);}
+  .q-src{color:inherit;text-decoration:none;}
+  .q-src:hover,.q-src:focus-visible{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;}
   .sp-review-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:28px 0 0;padding-top:14px;border-top:1px solid var(--paper-line,#ddd);font-size:.8rem;color:var(--ink-soft,#666);}
   .sp-review-meta a{flex:none;color:var(--forest,#2E4034);font-weight:700;text-decoration:none;}
   .sp-review-meta a:hover{text-decoration:underline;}
@@ -1348,7 +1348,7 @@ ${reviewRecord}
          every trail against a medium dog for a reader who has not added one,
          and says plainly that is what it has done. Denying the answer and
          asking for an account first made a signup the price of finding out. -->
-    <p>${L('The trail rating above describes the mountain, and it\'s the same for every dog. How it suits <em>yours</em> depends on their build, age and health. <a href="{href}">See this route\'s match</a> — scored for a medium dog until you add your own, free and in a minute.', { href: `${up}trail.html?id=${encodeURIComponent(slug)}` })}</p>
+    <p>${L('The rating above is for the trail itself. <a href="{href}">See how it suits your dog</a>.', { href: `${up}trail.html?id=${encodeURIComponent(slug)}` })}</p>
     </div>
     ${it ? dogFitScriptIt(slug) : `<script>
     (function(){
