@@ -2796,6 +2796,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "seeboden-sueduferweg": {
+      "hours": 2.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": {
       "hours": 6.2,
       "noSunShare": 0,

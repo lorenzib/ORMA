@@ -3456,6 +3456,11 @@
       "name": "From Mösern round the Brunschkopf to its viewing platform",
       "slug": "rundwanderung-aussichtsplattform-brunschkopf-moesern",
       "gloss": "a loop from the information office in Mösern up the Broch-Weg to the Möserer See, on the panorama path round the Brunschkopf to the Hohe Munde viewpoint and the Brunschkopf viewing platform, down to the Wildmoosalm, on to the Lottensee, and back past the Möserer See and the Friedensglocke"
+    },
+    "seeboden-sueduferweg": {
+      "name": "Along the south shore of the Millstätter See from Seeboden",
+      "slug": "sueduferweg-millstaetter-see",
+      "gloss": "from Seeboden along the Süduferweg and the lakeside path on the wooded south shore of the Millstätter See, and back a little higher on the forest road of the lake’s cycle route"
     }
   }
 }

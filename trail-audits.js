@@ -94611,6 +94611,72 @@
       ],
       startPoint: { lat: 47.311308, lng: 11.146606, label: "Information office in Mösern, Telfs" },
       desc: "A longer forest loop from Mösern round the Brunschkopf to its viewing platform above the Inn valley, over the Wildmoos past the Wildmoosalm and the Lottensee, and back past the Möserer See and the Friedensglocke. 12.9 km, about 4 h."
+    },
+    'seeboden-sueduferweg': {
+      // Hand audit: 4 December 2026, verified on arrival (Tourismusverband Seeboden am Millstätter See on Outdooractive, screen of 4 December 2026; Austrian dog standard of 27 October 2026; trail-running page with a measured walking time (owner, 2 December 2026)).
+      // Tourismusverband Seeboden am Millstätter See on Outdooractive: “Laufen im Takt des Wassers am Süduferweg”, drawn on 6 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Seeboden am Millstätter See (no commune page with a lead order on oesterreich.gv.at; Carinthia default); about 100 m near the turning point is in Spittal an der Drau (city order: no dogs running free in public parks, not on the walk). Land Kärnten INSPIRE: from km 1.5 to 6.5 the line is in the Landschaftsschutzgebiet Millstätter See-Süd and, from km 1.7 to 3.8, in the Natura 2000 site (SCI) Millstätter See Süd; no designation ordinance with a dog clause for either is in RIS, and the Carinthia lead applies anyway. Roads: 2.0 km of the asphalt Süduferweg (residential), 26%; the rest lakeside path (2.7 km) and forest road (3.0 km); no tertiary or bigger road; no sac_scale (T1). The board publishes the route for trail running and says it is also a fine short walk: built on the board’s line, km and climb, with a walking time measured by ORMA (EU-DEM 25 m, DIN 33466, 2:08 on the 7.71 km line; owner, 2 Dec 2026). 7.7 km drawn against 7.9 km published.
+      // The stored line follows the board’s own line, 100% and 98%.
+      area: "Seeboden – Süduferweg – south shore of the Millstätter See",
+      distance: 7.7,
+      elevation: 91,
+      hours: '2.17',
+      routeShape: 'lollipop',
+      routeShapeNote: "Out along the Süduferweg, one loop along the shore and back on the forest road a little higher up, and the same short way back along the Süduferweg, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the hiking start point by the public car park above the Seehotel Steiner, on the south side of Seeboden, by the Seeboden Steiner landing stage, where the board starts the walk.",
+        "sequence": "Walk east along the Süduferweg, a quiet asphalt lane past the lakeside houses and the Strandschlössl. Where the lane ends, carry on along the narrow lakeside path, path No. 2, through the forest close to the water of the Millstätter See. At the junction where the lakeside path ends, turn uphill onto the forest road of the Millstätter See cycle route R2B and follow it back west, a little higher above the lake, until it meets the Süduferweg again. Walk back along the Süduferweg to the start.",
+        "switches": "East along the Süduferweg past the Strandschlössl; the lakeside path No. 2 through the forest to its end; up onto the R2B forest road and west above the lake; back along the Süduferweg to the start.",
+        "sources": [
+          {
+            "label": "Tourismusverband Seeboden, Laufen im Takt des Wassers am Süduferweg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/104661178",
+            "authority": "Tourismusverband Seeboden am Millstätter See",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Seeboden across the Millstätter See, from the Süduferweg near the start (Joadl on Wikimedia Commons, CC BY-SA 3.0 AT), 22 August 2008, 4 m from the line.",
+        route: "Official loop of 7.9 km from Hiking start point above the Seehotel Steiner, Seeboden, as Tourismusverband Seeboden am Millstätter See on Outdooractive publishes it; the stored line is drawn on 6 OSM ways along the published line, 7.7 km, with 100% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the hiking start point above the Seehotel Steiner in Seeboden, walk east along the Süduferweg, follow the lakeside path No. 2 on the south shore to the junction where it ends, go up onto the forest road of the R2B cycle route and follow it west back to the Süduferweg and the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7.9 km, 91 m up and 95 m down (Tourismusverband Seeboden, a trail-running route), between 592 m and 647 m. The line ORMA drew from the board’s own measures 7.7 km; the walking time, about 2 h 10, is measured by ORMA (EU-DEM 25 m, DIN 33466), since the board gives a running time."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seeboden on Outdooractive, “Laufen im Takt des Wassers am Süduferweg” (its tour page, with figures and line)",
+          "Marktgemeinde Seeboden am Millstätter See: no commune page with a lead or muzzle order on oesterreich.gv.at („Leben in der Gemeinde“, Carinthia list, read 4 December 2026); Stadtgemeinde Spittal an der Drau on oesterreich.gv.at (read 4 December 2026): no dogs running free in public parks and green spaces, not on the walk",
+          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 4 December 2026): Landschaftsschutzgebiet Millstätter See-Süd and Natura 2000 site (SCI) Millstätter See Süd; no designation ordinance with a dog clause in RIS (data.bka.gv.at, Landesrecht Kärnten, searched 4 December 2026)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "OpenStreetMap ways along the board’s line (6 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The first and last kilometre are on the Süduferweg, an asphalt lane used by cars to the lakeside houses and hotels: keep your dog on a short lead there","The lakeside path is narrow, with roots and short ups and downs close to the water; on the shaded north-facing shore it can stay icy in winter: watch your footing and your dog’s paws","Keep your dog out of the reeds and the water along the shore, which is a protected area for water birds"],
+      terrainType: "Lakeside lane, lakeside path and forest road",
+      shadeDescription: "Mostly shaded: the lakeside path and the forest road run through the forest on the north-facing south shore; the Süduferweg by the houses is more open.",
+      terrainDescription: "An easy, almost level walk on the quiet, wooded south shore of the Millstätter See, facing Seeboden and Millstatt: along the lakeside lane, then on a narrow path through the forest right by the water, with views across the lake, and back a little higher on the forest road of the lake’s cycle route. The board calls it probably the finest path along the south shore.",
+      waterDescription: "The lake is beside the path, but keep your dog out of the reeds; no fountain on the way. Inns and hotels at the start in Seeboden. Bring water and a bowl.",
+      dogNotes: "Seeboden am Millstätter See has no lead order of its own on oesterreich.gv.at, so ORMA’s Carinthia standard applies; much of the walk is in the Millstätter See-Süd landscape protection area and the Millstätter See Süd Natura 2000 site. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Start at the car park above the Seehotel Steiner in Seeboden: about 7.9 km with 91 m of climb, about 2 h 10 at a walking pace. The board lists it for every month; in winter the shaded shore path can be icy.",
+      sourceLinks: [
+        { label: "Tourismusverband Seeboden on Outdooractive, Laufen im Takt des Wassers am Süduferweg", url: "https://www.outdooractive.com/de/r/104661178" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.812679, lng: 13.509232, label: "Hiking start point above the Seehotel Steiner, Seeboden" },
+      desc: "An easy walk along the wooded south shore of the Millstätter See from Seeboden, on a narrow path by the water and back a little higher on a forest road. 7.9 km, about 2 h 10."
     }
   };
 

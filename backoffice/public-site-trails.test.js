@@ -586,8 +586,10 @@ describe('the existing-site verification boundary',()=>{
     // plateau (the W30 Friedensweg winter walk round the Möserer See to the
     // Friedensglocke, the Wildmoos and Lottenseehütte loop, and the
     // Brunschkopf viewing-platform loop).
-    expect(catalogue).toHaveLength(809);
-    expect(currentSiteTrails(catalogue)).toHaveLength(807);
+    // Then 810 and 808 with the first walk on the Millstätter See: the
+    // south-shore path from Seeboden.
+    expect(catalogue).toHaveLength(810);
+    expect(currentSiteTrails(catalogue)).toHaveLength(808);
   });
 
   test('requires the artwork the public trail page needs',()=>{

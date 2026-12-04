@@ -10056,6 +10056,23 @@
       }
     },
     {
+      "id": "seeboden-sueduferweg",
+      "approvedReviewId": "commons-seeboden-sueduferweg-on-route",
+      "approvedAt": "2026-12-04T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seeboden-south-shore-lake-view.jpg",
+        "heroImage": "images/trails/seeboden-south-shore-lake-view.jpg",
+        "imageAlt": "A calm blue lake with a willow and a small boat on the shore in front, and the houses and church of Seeboden on the far shore below green wooded mountains under a summer sky",
+        "imageCredit": "Seeboden across the Millstätter See, from the Süduferweg near the start",
+        "imageCreditText": "Seeboden across the Millstätter See, from the Süduferweg near the start by Joadl",
+        "imageCreator": "Joadl",
+        "imageLicence": "CC BY-SA 3.0 AT",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Seeboden_U_2008_0822.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "seefeld-rundwanderung-aussichtsplattform-brunschkopf",
       "approvedReviewId": "commons-seefeld-rundwanderung-aussichtsplattform-brunschkopf-on-route",
       "approvedAt": "2026-12-04T19:00:00.000Z",

@@ -9346,6 +9346,30 @@
         }
       ]
     },
+    "seeboden-sueduferweg": {
+      "highPoint": 635,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Tourismusverband Seeboden am Millstätter See, Laufen im Takt des Wassers am Süduferweg (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/104661178",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": {
       "highPoint": 1498,
       "snow": {
