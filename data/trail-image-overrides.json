@@ -496,6 +496,40 @@
       }
     },
     {
+      "id": "antholz-mittertaler-hoehenweg-loop",
+      "approvedReviewId": "commons-antholz-mittertaler-hoehenweg-loop-on-route",
+      "approvedAt": "2026-12-03T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/antholz-810055033.jpg",
+        "heroImage": "images/trails/antholz-810055033.jpg",
+        "imageAlt": "A flowering green meadow slopes down to farmhouses among trees, with a wide valley of fields and wooded slopes behind and rocky peaks under heavy clouds",
+        "imageCredit": "The Antholz valley from the meadows above Anterselva di Mezzo, at the start of the loop",
+        "imageCreditText": "The Antholz valley from the meadows above Anterselva di Mezzo, at the start of the loop by Gianni Bassini",
+        "imageCreator": "Gianni Bassini",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:39030_Rasen-Antholz,_Province_of_Bolzano_-_South_Tyrol,_Italy_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "antholz-vogelgrand-passo-stalle",
+      "approvedReviewId": "commons-antholz-vogelgrand-passo-stalle-on-route",
+      "approvedAt": "2026-12-03T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/antholz-810055739.jpg",
+        "heroImage": "images/trails/antholz-810055739.jpg",
+        "imageAlt": "A narrow mountain road curves past a brown pass sign and a blue border sign on a grassy saddle, with a turquoise lake far below in a wooded valley and snow-streaked rocky peaks behind",
+        "imageCredit": "Passo Stalle, where the walk starts, with the Lago di Anterselva below and the Vedrette di Ries peaks behind",
+        "imageCreditText": "Passo Stalle, where the walk starts, with the Lago di Anterselva below and the Vedrette di Ries peaks behind by Jürgen Schneider",
+        "imageCreator": "Jürgen Schneider",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Staller_Sattel_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "aosta-champoluc-cascata-mascognaz",
       "approvedReviewId": "commons-aosta-champoluc-cascata-mascognaz-on-route",
       "approvedAt": "2026-10-27T22:00:00.000Z",
@@ -1975,6 +2009,23 @@
       }
     },
     {
+      "id": "eggental-frommer-alm-piazza-walther",
+      "approvedReviewId": "commons-eggental-frommer-alm-piazza-walther-on-route",
+      "approvedAt": "2026-12-03T18:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-801129055.jpg",
+        "heroImage": "images/trails/eggental-801129055.jpg",
+        "imageAlt": "A narrow stony path climbs through grassy alpine pasture with a few larches towards a long wall of pale rock towers glowing in low sun under a clear blue sky",
+        "imageCredit": "The Catinaccio (Rosengarten) from the meadow path near the top of the walk",
+        "imageCreditText": "The Catinaccio (Rosengarten) from the meadow path near the top of the walk by Tobias Luksch",
+        "imageCreator": "Tobias Luksch",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_zum_Rosengarten_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "eggental-frommer-ochsenhuette",
       "approvedReviewId": "mapillary-eggental-frommer-ochsenhuette-on-route",
       "approvedAt": "2026-11-04T23:00:00.000Z",
@@ -2022,6 +2073,57 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=24367381759616695",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eggental-lago-di-carezza-anello-lungo",
+      "approvedReviewId": "commons-eggental-lago-di-carezza-anello-lungo-on-route",
+      "approvedAt": "2026-12-03T18:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-51471472.jpg",
+        "heroImage": "images/trails/eggental-51471472.jpg",
+        "imageAlt": "Tall spruces frame a view over a dark forest and green meadows to a long grey rock massif under a deep blue sky with a few white clouds",
+        "imageCredit": "The Catinaccio above the Latemar forest, seen from the loop near the Lago di Carezza",
+        "imageCreditText": "The Catinaccio above the Latemar forest, seen from the loop near the Lago di Carezza by Robot8A",
+        "imageCreator": "Robot8A",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Carozza_21_55_40_003000.jpeg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eggental-lago-di-carezza-baita-haeusler-sam",
+      "approvedReviewId": "commons-eggental-lago-di-carezza-baita-haeusler-sam-on-route",
+      "approvedAt": "2026-12-03T18:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-52343469.jpg",
+        "heroImage": "images/trails/eggental-52343469.jpg",
+        "imageAlt": "A clear emerald and turquoise mountain lake with a rocky shore, ringed by dark spruce forest, below the pale jagged towers of the Latemar under a blue sky",
+        "imageCredit": "The Lago di Carezza and the Latemar, where the walk starts",
+        "imageCreditText": "The Lago di Carezza and the Latemar, where the walk starts by Ximonic (Simo Räsänen)",
+        "imageCreator": "Ximonic (Simo Räsänen)",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_di_Carezza_and_Latemar,_Carezza,_Trentino-Alto_Adige,_Italy,_2025_October.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eggental-nova-levante-anello-maso-jocher",
+      "approvedReviewId": "commons-eggental-nova-levante-anello-maso-jocher-on-route",
+      "approvedAt": "2026-12-03T18:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-810462300.jpg",
+        "heroImage": "images/trails/eggental-810462300.jpg",
+        "imageAlt": "A large bare-branched old elm with a thick dark trunk stands in front of a white farmhouse with wooden balconies, with a wooden farm sign at its foot and patches of snow on the ground",
+        "imageCredit": "The old mountain elm at the Sagererhof in Nova Levante, a protected natural monument beside the route",
+        "imageCreditText": "The old mountain elm at the Sagererhof in Nova Levante, a protected natural monument beside the route by Tommes",
+        "imageCreator": "Tommes",
+        "imageLicence": "CC0 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bergulme_beim_Sagererhof_Welschnofen_(1).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -2740,6 +2842,23 @@
       }
     },
     {
+      "id": "fiemme-malga-fraul-belvedere-anterivo",
+      "approvedReviewId": "commons-fiemme-malga-fraul-belvedere-anterivo-on-route",
+      "approvedAt": "2026-12-03T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-14518130.jpg",
+        "heroImage": "images/trails/trentino-14518130.jpg",
+        "imageAlt": "A white gravel forest road curves across a flowering meadow towards a wood of tall larches and spruces under a blue sky with white clouds",
+        "imageCredit": "The forest road through the larch meadows on the way to Malga Fraul",
+        "imageCreditText": "The forest road through the larch meadows on the way to Malga Fraul by Mario Penner",
+        "imageCreator": "Mario Penner",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Verso_Anterivo_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "fiemme-masi-comunicanti",
       "approvedReviewId": "commons-fiemme-masi-comunicanti-on-route",
       "approvedAt": "2026-10-26T23:30:00.000Z",
@@ -3195,23 +3314,6 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Nassfeld_in_Summer_-_panoramio.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "geotrail-bulla",
-      "approvedReviewId": "commons-geotrail-bulla-on-route",
-      "approvedAt": "2026-10-23T20:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/geotrail-bulla-pufels-church.jpg",
-        "heroImage": "images/trails/geotrail-bulla-pufels-church.jpg",
-        "imageAlt": "The small parish church of Pufels with its pointed spire and walled churchyard, wooded slopes and a pale limestone peak behind, in early summer.",
-        "imageCredit": "Pfarrkirche von Pufels",
-        "imageCreditText": "Pfarrkirche von Pufels by Asia",
-        "imageCreator": "Asia",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_von_Pufels02.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -4660,23 +4762,6 @@
       }
     },
     {
-      "id": "lario-pognana-lario-e-le-sculture-simposio",
-      "approvedReviewId": "commons-lario-pognana-lario-e-le-sculture-simposio-on-route",
-      "approvedAt": "2026-10-27T23:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lario-pognana-lario-e-le-sculture-simposio-lake.jpg",
-        "heroImage": "images/trails/lario-pognana-lario-e-le-sculture-simposio-lake.jpg",
-        "imageAlt": "The Como branch of the lake seen from the rooftops of Pognana Lario, a steep green mountain and a lakeside village on the far shore under a clear sky",
-        "imageCredit": "Lake Como from Pognana Lario",
-        "imageCreditText": "Lake Como from Pognana Lario by Sigoise",
-        "imageCreator": "Sigoise",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pognana_Lario_Panorama.JPG",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
       "id": "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza",
       "approvedReviewId": "commons-lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza-on-route",
       "approvedAt": "2026-10-28T08:00:00.000Z",
@@ -5868,17 +5953,18 @@
     },
     {
       "id": "osm-10116283",
-      "approvedAt": "2026-10-20T12:00:00.000Z",
+      "approvedReviewId": "hand-audit-osm-10116283",
+      "approvedAt": "2026-12-02T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/itineraire-de-decouverte-historique.webp",
-        "heroImage": "images/itineraire-de-decouverte-historique.webp",
-        "imageAlt": "A gravel track crossing a small bridge with wooden rails on the Plateau des Glieres, climbing past a red-roofed farm towards a limestone escarpment",
-        "imageCredit": "Guilhem Vellut, CC BY 2.0, via Wikimedia Commons (edited)",
-        "imageCreditText": "Guilhem Vellut, CC BY 2.0, via Wikimedia Commons (edited)",
+        "imageIcon": "images/trails/osm-10116283-glieres-monument-path.jpg",
+        "heroImage": "images/trails/osm-10116283-glieres-monument-path.jpg",
+        "imageAlt": "A concrete path winding across the meadows of the Plateau des Glières to the white Monument national de la Résistance, with spruce forest and snow-flecked peaks behind",
+        "imageCredit": "Monument national à la Résistance, Plateau des Glières",
+        "imageCreditText": "Monument national à la Résistance, Plateau des Glières by Guilhem Vellut",
         "imageCreator": "Guilhem Vellut",
         "imageLicence": "CC BY 2.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Plateau_des_Gli%C3%A8res_(51177345320).jpg",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Monument_national_%C3%A0_la_R%C3%A9sistance_%40_Plateau_des_Gli%C3%A8res_(51176316701).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -6138,23 +6224,6 @@
       }
     },
     {
-      "id": "osm-11792795",
-      "approvedReviewId": "commons-osm-11792795",
-      "approvedAt": "2026-09-07T07:35:18.956Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-11792795-natz.jpg",
-        "heroImage": "images/trails/osm-11792795-natz.jpg",
-        "imageAlt": "The villages of Natz and Raas among orchards and meadows on their plateau, with wooded slopes and the Luesen valley beyond.",
-        "imageCredit": "Natz and Raas seen from Spiluck",
-        "imageCreditText": "Natz and Raas seen from Spiluck by Oliver Abels",
-        "imageCreator": "Oliver Abels",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vahrn-Siedlung_Spiluck_Blick_nach_Raas_und_Natz_(1_05-2015).jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
       "id": "osm-11795103",
       "approvedReviewId": "hand-audit-osm-11795103",
       "approvedAt": "2026-11-28T00:00:00.000Z",
@@ -6202,23 +6271,6 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bulla01.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "osm-11814895",
-      "approvedReviewId": "commons-osm-11814895",
-      "approvedAt": "2026-09-06T11:00:14.571Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-11814895-commons.jpg",
-        "heroImage": "images/trails/osm-11814895-commons.jpg",
-        "imageAlt": "The Rosszahnscharte above the Alpe di Siusi",
-        "imageCredit": "20150726-SRA 7093-7101 (20039153901)",
-        "imageCreditText": "20150726-SRA 7093-7101 (20039153901) by Siegfried Rabanser from Italy",
-        "imageCreator": "Siegfried Rabanser from Italy",
-        "imageLicence": "CC BY 2.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20150726-SRA_7093-7101_(20039153901).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -6371,23 +6423,6 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-illustration"
-      }
-    },
-    {
-      "id": "osm-12044077",
-      "approvedReviewId": "commons-osm-12044077",
-      "approvedAt": "2026-09-06T14:27:06.592Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-12044077-schmieden.jpg",
-        "heroImage": "images/trails/osm-12044077-schmieden.jpg",
-        "imageAlt": "The hamlet of Schmieden in the Prags valley below wooded slopes and pale Dolomite peaks.",
-        "imageCredit": "Prags (Schmieden, Ferrara)",
-        "imageCreditText": "Prags (Schmieden, Ferrara) by High Contrast",
-        "imageCreator": "High Contrast",
-        "imageLicence": "CC BY-SA 2.0 de",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Prags_(Schmieden%2C_Ferrara).jpg",
-        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -6663,23 +6698,6 @@
       }
     },
     {
-      "id": "osm-12182516",
-      "approvedReviewId": "commons-osm-12182516",
-      "approvedAt": "2026-09-07T10:08:30.618Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-12182516-astfeld.jpg",
-        "heroImage": "images/trails/osm-12182516-astfeld.jpg",
-        "imageAlt": "A weathered timber hay barn among birches on a grassy slope above the wooded Sarn valley.",
-        "imageCredit": "Countryside near Astfeld, Campolasta",
-        "imageCreditText": "Countryside near Astfeld, Campolasta by Josef F. Stuefer",
-        "imageCreator": "Josef F. Stuefer",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Astfeld-004.JPG",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
       "id": "osm-12182895",
       "approvedReviewId": "commons-osm-12182895",
       "approvedAt": "2026-09-08T17:56:09.659Z",
@@ -6817,19 +6835,19 @@
     },
     {
       "id": "osm-12363235",
-      "approvedReviewId": "gP5X7tqWYPtC8N8mnh93",
-      "approvedAt": "2026-09-05T14:54:28.997Z",
+      "approvedReviewId": "commons-kalterer-see-pano-von-altenburg-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/osm-12363235-gp5x7tqwyptc8n8mnh93.jpg",
-        "heroImage": "images/trails/osm-12363235-gp5x7tqwyptc8n8mnh93.jpg",
-        "imageAlt": "Panoramaweg trail",
-        "imageCredit": "ORMA original",
-        "imageCreditText": "ORMA original",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageLicenceUrl": null,
-        "imageSourcePage": null,
-        "imageSourceType": "moderator-upload"
+        "imageIcon": "images/trails/osm-12363235-kaltern-lake-from-altenburg.jpg",
+        "heroImage": "images/trails/osm-12363235-kaltern-lake-from-altenburg.jpg",
+        "imageAlt": "A wide view down over vineyards and woods to Lake Kaltern in the valley, with the village of Kaltern and the mountains across the Etsch valley behind",
+        "imageCredit": "Lake Kaltern seen from Altenburg",
+        "imageCreditText": "Lake Kaltern seen from Altenburg by Hubert Berberich (HubiB)",
+        "imageCreator": "Hubert Berberich (HubiB)",
+        "imageLicence": "CC BY 2.5",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:KaltererSeePanoVonAltenburg.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -7218,17 +7236,19 @@
     },
     {
       "id": "osm-14381930",
-      "approvedReviewId": "orma-illustration-osm-14381930",
-      "approvedAt": "2026-10-24T12:17:30.000Z",
+      "approvedReviewId": "commons-station-les-karellis-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/osm-14381930-orma-illustration.jpg",
-        "heroImage": "images/trails/osm-14381930-orma-illustration.jpg",
-        "imageAlt": "ORMA illustration of La Plagne: its climb drawn as contour bands and its route shape, not a photograph",
-        "imageCredit": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreditText": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-illustration"
+        "imageIcon": "images/trails/osm-14381930-karellis-summer.jpg",
+        "heroImage": "images/trails/osm-14381930-karellis-summer.jpg",
+        "imageAlt": "The green ski-area meadow of Les Karellis in summer, a few chalets and lift buildings at its edge, larch and spruce forest climbing the slopes behind under a blue sky",
+        "imageCredit": "Les Karellis in summer, where the walk starts",
+        "imageCreditText": "Les Karellis in summer, where the walk starts, by Maxime Homme",
+        "imageCreator": "Maxime Homme",
+        "imageLicence": "CC0 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Station_Les_Karellis.JPG",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -7245,21 +7265,6 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_d%27Annecy_@_Taillefer_de_Duingt_(51245192150).jpg",
         "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "osm-14987412",
-      "approvedReviewId": "orma-illustration-osm-14987412",
-      "approvedAt": "2026-10-24T12:17:29.000Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-14987412-orma-illustration.jpg",
-        "heroImage": "images/trails/osm-14987412-orma-illustration.jpg",
-        "imageAlt": "ORMA illustration of Sentier du Four: its climb drawn as contour bands and its route shape, not a photograph",
-        "imageCredit": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreditText": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-illustration"
       }
     },
     {
@@ -7593,35 +7598,24 @@
       }
     },
     {
-      "id": "osm-19661726",
-      "approvedReviewId": "orma-illustration-osm-19661726",
-      "approvedAt": "2026-10-24T12:17:31.000Z",
-      "fields": {
-        "imageIcon": "images/trails/osm-19661726-orma-illustration.jpg",
-        "heroImage": "images/trails/osm-19661726-orma-illustration.jpg",
-        "imageAlt": "ORMA illustration of Sentier pédestre des Graniteurs: its climb drawn as contour bands and its route shape, not a photograph",
-        "imageCredit": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreditText": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-illustration"
-      }
-    },
-    {
       "id": "osm-19697977",
-      "approvedReviewId": "hTq57tVg3snv1E5D6TkV",
-      "approvedAt": "2026-09-04T20:28:24.015Z",
+      "approvedReviewId": "hand-audit-osm-19697977",
+      "approvedAt": "2026-12-02T00:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/osm-19697977-htq57tvg3snv1e5d6tkv.jpg",
-        "heroImage": "images/trails/osm-19697977-htq57tvg3snv1e5d6tkv.jpg",
-        "imageAlt": "Panoramaweg trail",
-        "imageCredit": "ORMA original",
-        "imageCreditText": "ORMA original",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageLicenceUrl": null,
-        "imageSourcePage": null,
-        "imageSourceType": "moderator-upload"
+        "imageIcon": "images/trails/osm-19697977-kesselberg-mittager.jpg",
+        "heroImage": "images/trails/osm-19697977-kesselberg-mittager.jpg",
+        "imageAlt": "The route 14 track by the Kesselberghütte above Meran 2000, with two walkers on it and the stony slopes of the Großer Mittager and the Windspitz behind, with late snow patches.",
+        "imageCredit": "Großer Mittager and Windspitz from the Kesselberg",
+        "imageCreditText": "Großer Mittager and Windspitz from the Kesselberg by Steffen 962",
+        "imageCreator": "Steffen 962",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2016_Meraner_Land_0651_Grosser_Mittager_Windspitz.jpg",
+        "imageSourceType": "licensed-source",
+        "imageGeotag": {
+          "lat": 46.69027778,
+          "lng": 11.30333333
+        }
       }
     },
     {
@@ -7742,18 +7736,18 @@
     },
     {
       "id": "osm-21021130",
-      "approvedReviewId": "commons-osm-21021130",
-      "approvedAt": "2026-09-07T19:39:19.761Z",
+      "approvedReviewId": "hand-audit-osm-21021130-sweep3",
+      "approvedAt": "2026-12-03T16:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/osm-21021130-lac-chardonnet.jpg",
-        "heroImage": "images/trails/osm-21021130-lac-chardonnet.jpg",
-        "imageAlt": "The green water of the north Chardonnet lake at Tignes in July, wildflowers in the grass on the near shore and scree slopes behind.",
-        "imageCredit": "Lac nord du Chardonnet à Tignes en été",
-        "imageCreditText": "Lac nord du Chardonnet à Tignes en été by Florian Pépellin",
-        "imageCreator": "Florian Pépellin",
+        "imageIcon": "images/trails/osm-21021130-bergerie-du-chardonnet.jpg",
+        "heroImage": "images/trails/osm-21021130-bergerie-du-chardonnet.jpg",
+        "imageAlt": "A path through green alpine pasture at the signposted Bergerie du Chardonnet junction above Tignes, with grassy ridges, a few old snow patches and a rocky peak behind.",
+        "imageCredit": "The Bergerie du Chardonnet junction",
+        "imageCreditText": "The Bergerie du Chardonnet junction by casoum (Panoramax)",
+        "imageCreator": "casoum (Panoramax)",
         "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_nord_du_Chardonnet_%C3%A0_Tignes_en_%C3%A9t%C3%A9_(juillet_2022).JPG",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://api.panoramax.xyz/api/collections/1d54feff-32d5-4baa-8577-34fc87eeddbf/items/b50036ad-bd29-4518-a6e9-ab023e6cdb48",
         "imageSourceType": "licensed-source"
       }
     },
@@ -8195,17 +8189,19 @@
     },
     {
       "id": "osm-7546708",
-      "approvedReviewId": "orma-illustration-osm-7546708",
-      "approvedAt": "2026-10-24T12:17:30.000Z",
+      "approvedReviewId": "mapillary-3534885636610872-on-route",
+      "approvedAt": "2026-12-03T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/osm-7546708-orma-illustration.jpg",
-        "heroImage": "images/trails/osm-7546708-orma-illustration.jpg",
-        "imageAlt": "ORMA illustration of Anello di Soracrode: its climb drawn as contour bands and its route shape, not a photograph",
-        "imageCredit": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreditText": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-illustration"
+        "imageIcon": "images/trails/osm-7546708-beech-path.jpg",
+        "heroImage": "images/trails/osm-7546708-beech-path.jpg",
+        "imageAlt": "A grassy woodland path strewn with autumn leaves, spruce on the left and yellowing broadleaf trees ahead, sun on the bank to the right",
+        "imageCredit": "The path into the woods above Lozzo, autumn",
+        "imageCreditText": "The path into the woods above Lozzo, autumn by ddmdolomitico",
+        "imageCreator": "ddmdolomitico",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=3534885636610872",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -8244,17 +8240,19 @@
     },
     {
       "id": "osm-7548201",
-      "approvedReviewId": "orma-illustration-osm-7548201",
-      "approvedAt": "2026-10-24T12:17:30.000Z",
+      "approvedReviewId": "commons-osm-7548201-nearby-owner-3-dec",
+      "approvedAt": "2026-12-03T17:30:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/osm-7548201-orma-illustration.jpg",
-        "heroImage": "images/trails/osm-7548201-orma-illustration.jpg",
-        "imageAlt": "ORMA illustration of Anello di Ciampeviei: its climb drawn as contour bands and its route shape, not a photograph",
-        "imageCredit": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreditText": "ORMA illustration of this walk, drawn from its route and climb, not a photograph",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-illustration"
+        "imageIcon": "images/trails/osm-7548201-col-de-la-mitralia-bunker.jpg",
+        "heroImage": "images/trails/osm-7548201-col-de-la-mitralia-bunker.jpg",
+        "imageAlt": "A First World War machine-gun bunker, a concrete embrasure set into a grey limestone outcrop, among larch and spruce on a grassy slope under a blue sky",
+        "imageCredit": "The Col de la Mitralia First World War bunker above Val Campiviei",
+        "imageCreditText": "The Col de la Mitralia First World War bunker above Val Campiviei by Ddm-dolomitico",
+        "imageCreator": "Ddm-dolomitico",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bunker_mitragliatrice.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -8886,18 +8884,18 @@
     },
     {
       "id": "piancavallo",
-      "approvedReviewId": "commons-piancavallo",
-      "approvedAt": "2026-09-05T21:14:34.033Z",
+      "approvedReviewId": "mapillary-piancavallo-on-route",
+      "approvedAt": "2026-12-03T17:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piancavallo-commons.jpg",
-        "heroImage": "images/trails/piancavallo-commons.jpg",
-        "imageAlt": "Piancavallo in summer",
-        "imageCredit": "Piancavallo d'estate",
-        "imageCreditText": "Piancavallo d'estate by Croberto68",
-        "imageCreator": "Croberto68",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Piancavallo_d%27estate.jpg",
+        "imageIcon": "images/trails/piancavallo-malghe-pasture.jpg",
+        "heroImage": "images/trails/piancavallo-malghe-pasture.jpg",
+        "imageAlt": "Pale autumn pasture slopes scattered with limestone rocks and old dry-stone walls below beech woods in low cloud, a gravel track curving away on the left and trail signposts in the foreground",
+        "imageCredit": "The pastures at Casera Caseratte on the Passeggiata delle Malghe",
+        "imageCreditText": "The pastures at Casera Caseratte on the Passeggiata delle Malghe by borgofum",
+        "imageCreator": "borgofum",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1137147258503251",
         "imageSourceType": "licensed-source"
       }
     },
@@ -12961,6 +12959,23 @@
         "imageLicence": "CC BY-SA 3.0 AT",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Weißensee_Kärnten_(2).JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "winter-carezza-baita-haeusler-sam",
+      "approvedReviewId": "commons-winter-carezza-baita-haeusler-sam-on-route",
+      "approvedAt": "2026-12-03T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/winter-carezza-haeusler-sam-lake.jpg",
+        "heroImage": "images/trails/winter-carezza-haeusler-sam-lake.jpg",
+        "imageAlt": "A clear green and turquoise mountain lake with pale boulders on its shore, seen through dark spruces from a path with a wooden fence",
+        "imageCredit": "The Lago di Carezza and its fenced lakeside path, where the walk starts, in summer",
+        "imageCreditText": "The Lago di Carezza and its fenced lakeside path, where the walk starts, in summer by giomodica",
+        "imageCreator": "giomodica",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_di_Carezza_qui_ho_detto_%22Dio_c'%C3%A8%22_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fvg-monte-talm-da-piani-di-vas",
+  "generatedAt": "2026-10-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.6,
+    "ascentM": 744,
+    "highestPointM": 1695,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 47
+  },
+  "trailhead": {
+    "lat": 46.553473,
+    "lng": 12.816823,
+    "label": "Piani di Vas car park, the board’s start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A long climb of about 750 m: plan rests and water for your dog.",
+    "About 1.3 km of mountain path (T2) on the descent from the summit on path 226: steep, for sure-footed walkers and dogs.",
+    "The grassy ridge and the southern descent are steep and slippery when wet; take great care in snow.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-10-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Piani di Vas car park, the board’s start": "Parcheggio dei Piani di Vas, partenza indicata dalla scheda ufficiale",
+    "A long climb of about 750 m: plan rests and water for your dog.": "Una lunga salita di circa 750 m: prevedi soste e acqua per il tuo cane.",
+    "About 1.3 km of mountain path (T2) on the descent from the summit on path 226: steep, for sure-footed walkers and dogs.": "Circa 1,3 km di sentiero di montagna (T2) nella discesa dalla cima sul sentiero 226: ripido, per escursionisti e cani dal passo sicuro.",
+    "The grassy ridge and the southern descent are steep and slippery when wet; take great care in snow.": "La cresta erbosa e la discesa a sud sono ripide e scivolose quando sono bagnate; massima attenzione con la neve."
+  }
+}

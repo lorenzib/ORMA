@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osm-15321049",
+  "distanceKm": 6.1,
+  "ascentM": 225,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 893
+    },
+    {
+      "km": 0.5,
+      "elev": 877
+    },
+    {
+      "km": 0.9,
+      "elev": 869
+    },
+    {
+      "km": 1.4,
+      "elev": 850
+    },
+    {
+      "km": 1.8,
+      "elev": 841
+    },
+    {
+      "km": 2.4,
+      "elev": 840
+    },
+    {
+      "km": 2.8,
+      "elev": 919
+    },
+    {
+      "km": 3.3,
+      "elev": 941
+    },
+    {
+      "km": 3.7,
+      "elev": 1024
+    },
+    {
+      "km": 4.2,
+      "elev": 955
+    },
+    {
+      "km": 4.6,
+      "elev": 850
+    },
+    {
+      "km": 5.1,
+      "elev": 855
+    },
+    {
+      "km": 5.5,
+      "elev": 877
+    },
+    {
+      "km": 6,
+      "elev": 894
+    },
+    {
+      "km": 6.1,
+      "elev": 893
+    }
+  ]
+}

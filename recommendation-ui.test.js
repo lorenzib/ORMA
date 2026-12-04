@@ -187,7 +187,7 @@ describe('the trail page breakdown: short reasons, fit chips, points one tap awa
       { text:'Steeper than Teo likes, up to 26% in places.', tone:'cost' },
       { text:'We haven’t found this area’s dog rules yet. Ask the local tourist office before you go.', tone:'note' },
     ],
-    fitChips:['6 km', '330 m climb', 'No drops'],
+    fitChips:['6 km', '330 m climb', 'Water on the way'],
     factorRows:[
       { topic:'Steepness', tone:'cost', points:'−10' },
       { topic:'Distance', tone:'ok', points:'0' },
@@ -207,7 +207,7 @@ describe('the trail page breakdown: short reasons, fit chips, points one tap awa
   test('what fits is one row of chips under "Fits Teo"', () => {
     const html = breakdown(view, tr);
     const fits = html.slice(html.indexOf('<div class="recommendation-fits">'));
-    expect(fits).toMatch(/^<div class="recommendation-fits"><strong>Fits Teo<\/strong><ul><li>6 km<\/li><li>330 m climb<\/li><li>No drops<\/li><\/ul>/);
+    expect(fits).toMatch(/^<div class="recommendation-fits"><strong>Fits Teo<\/strong><ul><li>6 km<\/li><li>330 m climb<\/li><li>Water on the way<\/li><\/ul>/);
   });
 
   test('a closed "How the score adds up" list still holds every factor, without a column of zeros', () => {

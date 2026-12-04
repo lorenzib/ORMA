@@ -797,27 +797,31 @@
     const shade = typeof t.shadeCoverage === 'number' ? t.shadeCoverage : null;
     const maxAlt = Math.max(0, ...(t.elevationProfile || []).map(p => Number(p.elev) || 0));
     const rows = [];
-    const caution = (title, sub, guideId, items) => rows.push({ title, sub, guideId, items: items || [] });
+    const caution = (title, sub, guideId, items, icon) => rows.push({ title, sub, guideId, items: items || [], icon: icon || null });
     // An assessment may name its own guide, or none (`guide: null`) when no
     // guide fits, such as cold advice on a page whose guide is about heat.
-    const addAssessment = (item, guideId) => {
+    // Each row carries an ORMA icon for its topic (3 Dec trail page), in
+    // place of the word "Caution" repeated down the card.
+    const addAssessment = (item, guideId, icon) => {
       if (!item || item.ok) return;
-      caution(item.title, item.detail, item.guide === undefined ? guideId : item.guide, item.items);
+      const guide = item.guide === undefined ? guideId : item.guide;
+      // Heat advice with no guide is the cold-day row.
+      caution(item.title, item.detail, guide, item.items, icon === 'heat' && guide === null ? 'snow' : icon);
     };
 
     addAssessment(trust ? trust.exposureAssessment(t) : (t.exposure
       ? { ok: false, title: tx('Exposure'), detail: tx('Narrow ledges or unprotected drop-offs occur on parts of the route.') }
-      : null), 'exposure');
-    addAssessment(trust ? trust.livestockAssessment(t, text) : null, 'livestock');
+      : null), 'exposure', 'drops');
+    addAssessment(trust ? trust.livestockAssessment(t, text) : null, 'livestock', 'livestock');
     addAssessment(trust ? trust.surfaceAssessment(t) : (Number(t.terrainRank) !== 0
       ? { ok: false, title: tx('Surface hazards'), detail: tx('{surface}. Check pads at breaks; consider booties for tender paws.', { surface: trailWords(t.terrainType) || tx('Gravel and mixed rock') }) }
-      : null), 'paws');
-    addAssessment(trust ? trust.trafficAssessment(t) : null, null);
-    addAssessment(trust && trust.alongTheWayAssessment ? trust.alongTheWayAssessment(t) : null, null);
-    addAssessment(trust ? trust.heatAssessment(t, conditions) : null, 'heat');
+      : null), 'paws', 'rough-ground');
+    addAssessment(trust ? trust.trafficAssessment(t) : null, null, 'lead');
+    addAssessment(trust && trust.alongTheWayAssessment ? trust.alongTheWayAssessment(t) : null, null, 'paws');
+    addAssessment(trust ? trust.heatAssessment(t, conditions) : null, 'heat', 'heat');
     addAssessment(trust ? trust.waterAssessment(t) : (hasWater
       ? { ok: true, title: tx('Water'), detail: tx('A water source is mapped on this route. Bring a bowl.') }
-      : { ok: false, title: tx('Water'), detail: tx('No water source is mapped. Carry enough for the dog.') }), 'water');
+      : { ok: false, title: tx('Water'), detail: tx('No water source is mapped. Carry enough for the dog.') }), 'water', 'water');
     // This month against the walk's season (trail-season-words.js): outside the
     // board's months, snowy by the altitude estimate, or a month the ski runs on
     // the line are likely open. The altitude line stays for the other months.
@@ -826,9 +830,9 @@
     if (seasonWords && t.season && seasonWords.outOfSeason(t.season, month)) {
       const words = seasonWords.describe(t.season);
       const basis = t.season.recommended ? words.line : (t.season.snow ? tx('An estimate from the walk’s high point.') : '');
-      caution(tx('Season'), [seasonWords.nowNote(t.season, month), basis].filter(Boolean).join(' '), 'altitude');
+      caution(tx('Season'), [seasonWords.nowNote(t.season, month), basis].filter(Boolean).join(' '), 'altitude', null, 'snow');
     } else if (maxAlt >= 1800) {
-      caution(tx('High ground'), tx('Up to {alt} m. Snow can last into early summer and the weather changes fast.', { alt: isItalian() ? num(maxAlt) : Number(maxAlt).toLocaleString('en-GB') }), 'altitude');
+      caution(tx('High ground'), tx('Up to {alt} m. Snow can last into early summer and the weather changes fast.', { alt: isItalian() ? num(maxAlt) : Number(maxAlt).toLocaleString('en-GB') }), 'altitude', null, 'altitude');
     }
     // Short days (daylight.js): sunset today and the latest start that still
     // finishes in daylight, October to March.
@@ -847,7 +851,7 @@
       for (const risk of seasonWords.describe(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString())).dogSeasons) {
         if (!now.includes(risk.kind)) continue;
         const from = risk.sources.map(source => source.label).join(', ');
-        caution(tx(seasonWords.DOG_SEASON_TAGS[risk.kind]), `${risk.line} ${tx('Source: {source}.', { source: from })}`, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || null);
+        caution(tx(seasonWords.DOG_SEASON_TAGS[risk.kind]), `${risk.line} ${tx('Source: {source}.', { source: from })}`, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || null, null, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || 'paws');
       }
     }
     // A shady walk in midwinter: where the sun never reaches, the path stays
@@ -855,7 +859,7 @@
     const sunTag = seasonWords && seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, month) : null;
     if (sunTag && sunTag.kind === 'shady') {
       const sun = seasonWords.winterSunLine(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString()));
-      caution(sunTag.label, `${sun.line} ${tx('Paths in the shade stay icy all day, and a short-coated dog gets cold faster.')}`, 'altitude');
+      caution(sunTag.label, `${sun.line} ${tx('Paths in the shade stay icy all day, and a short-coated dog gets cold faster.')}`, 'altitude', null, 'snow');
     }
 
     if (!rows.length) {
@@ -871,9 +875,18 @@
       return /[.!?]$/.test(capital) ? capital : capital + '.';
     };
     const rowText = r => [r.sub, ...r.items].map(sentence).filter(Boolean).join(' ');
+    // The topic's icon with the amber caution mark; a plain clock for the
+    // rows about daylight, which have no drawing of their own. Without the
+    // icon file the word "Caution" shows as before.
+    const rowIcon = r => {
+      const icons = window.ORMAIcons;
+      if (!icons) return '';
+      if (!r.icon) return `<span class="pill-ring">${icons.line('time')}</span>`;
+      return icons.print(r.icon, { mark: 'care' });
+    };
     const rowMarkup = r => `
       <div class="safety-row is-caution"${r.guideId ? ` data-guide-id="${esc(r.guideId)}"` : ''}>
-        <span class="pill">${tx('Caution')}</span>
+        <span class="pill${window.ORMAIcons ? ' pill--icon' : ''}">${rowIcon(r)}<span class="pill-word">${tx('Caution')}</span></span>
         <span class="safety-row-copy"><b>${esc(r.title)}</b><small>${esc(rowText(r))}</small></span>
       </div>`;
     box.innerHTML = rows.map(rowMarkup).join('');

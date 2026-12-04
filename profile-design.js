@@ -17,7 +17,7 @@
     Object.keys(vars||{}).forEach(name=>{output=output.split('{'+name+'}').join(vars[name]);});
     return output;
   };
-  const name=document.getElementById('profileName'),breed=document.getElementById('profileBreed'),age=document.getElementById('profileAge'),weight=document.getElementById('profileWeight'),notes=document.getElementById('profileNotes');
+  const name=document.getElementById('profileName'),breed=document.getElementById('profileBreed'),age=document.getElementById('profileAge'),weight=document.getElementById('profileWeight'),dob=document.getElementById('dogDob'),ageField=document.getElementById('acctAgeBandField');
   const addMode=new URLSearchParams(window.location.search).get('mode')==='add';
   let selectedBreeds=[];
   let fitness='moderate';
@@ -86,19 +86,24 @@
   })();
   function paintName(value){
     const display=value||t('account.yourDog','Your dog');
-    const title=document.getElementById('profileTitle');
-    if(title)title.textContent=addMode
-      ? t('account.addDog','Add another dog')
-      : t('account.profile.title','{name}’s profile',{name:display});
     root.querySelectorAll('[data-profile-avatar]').forEach(el=>el.textContent=display.charAt(0).toUpperCase());
   }
+  // A birthday gives the age; the age range is asked only without one.
+  function syncAgeField(){ if(ageField)ageField.hidden=!!(dob&&dob.value); }
+  function ageYears(){
+    if(dob&&dob.value){
+      const born=new Date(dob.value);
+      if(!isNaN(born))return Math.max(0,(Date.now()-born.getTime())/31557600000);
+    }
+    return AGE_MID[age.value]??null;
+  }
   function mirror(){
-    const legacyName=document.getElementById('dogName'),legacyBreed=document.getElementById('dogBreed'),legacyNotes=document.getElementById('medicalNotes');
+    const legacyName=document.getElementById('dogName'),legacyBreed=document.getElementById('dogBreed');
     const current=(legacyName&&legacyName.value)||'';
     if(document.activeElement!==name)name.value=current;
     paintName(current);
     if(legacyBreed&&legacyBreed.value)setBreedValue(legacyBreed.value);
-    if(legacyNotes)notes.value=legacyNotes.value||'';
+    syncAgeField();
   }
   name.addEventListener('input',()=>{
     const legacyName=document.getElementById('dogName');
@@ -130,6 +135,7 @@
   document.getElementById('profileFitness').addEventListener('click',e=>{const b=e.target.closest('[data-fitness]');if(!b)return;fitness=b.dataset.fitness;document.querySelectorAll('[data-fitness]').forEach(x=>x.classList.toggle('on',x===b));updateImpact();});
   document.getElementById('profileConditions').addEventListener('change',updateImpact);
   age.addEventListener('change',updateImpact);
+  if(dob)dob.addEventListener('input',()=>{syncAgeField();updateImpact();});
   weight.addEventListener('change',updateImpact);
   // Same rule as the score (scoring/recommendation-v1.js), fed from this form.
   const AGE_MID={u1:0.5,'1-2':1.5,'3-4':3.5,'5-6':5.5,'7-8':7.5,'9-10':9.5,'11-12':11.5,'13plus':14};
@@ -138,7 +144,7 @@
     const engine=window.DoloPawsRecommendationV1;
     const conditions=[...root.querySelectorAll('#profileConditions input:checked')].map(input=>CONDITION_CODES[input.value]).filter(Boolean);
     if(!engine||typeof engine.steepnessLimit!=='function')return fitness==='low'?0:conditions.length?1:2;
-    return engine.steepnessLimit({fitness,ageYears:AGE_MID[age.value]??null,weightKg:WEIGHT_MID[weight.value]??null,conditions,steepnessLimit:ignoreOwner?null:ownerSteepness});
+    return engine.steepnessLimit({fitness,ageYears:ageYears(),weightKg:WEIGHT_MID[weight.value]??null,conditions,steepnessLimit:ignoreOwner?null:ownerSteepness});
   }
   function updateImpact(){
     const joint=!!root.querySelector('input[value="Joint or hip issues"]:checked'),heat=!!root.querySelector('input[value="Heat sensitivity"]:checked');
@@ -164,12 +170,14 @@
       ? t('account.impact.heatDeclared','Heat sensitivity is declared and always outranks breed assumptions.')
       : t('account.impact.heatStandard','No heat-sensitivity condition declared.');
   }
-  document.getElementById('profilePhotoButton').addEventListener('click',()=>document.getElementById('dogPhotoInput').click());
-  document.getElementById('profileRemoveDog').addEventListener('click',()=>{
-    const remove=document.getElementById('removeDogBtn');
-    if(remove&&!remove.disabled)remove.click();
-  });
-  const profileSaveStatus=document.getElementById('profileSaveStatus');
+  // Every section that belongs to the dog profile has its own Save button
+  // and status line; they all run the one save below.
+  const saveButtons=Array.from(document.querySelectorAll('[data-profile-save]'));
+  const profileSaveStatus={
+    set textContent(value){document.querySelectorAll('[data-save-status]').forEach(el=>{el.textContent=value;});},
+    set hidden(value){document.querySelectorAll('[data-save-status]').forEach(el=>{el.hidden=value;});},
+    style:{set color(value){document.querySelectorAll('[data-save-status]').forEach(el=>{el.style.color=value;});}}
+  };
   window.addEventListener('dolopaws-account-save-result',event=>{
     const ok=!!(event.detail&&event.detail.ok);
     profileSaveStatus.textContent=ok
@@ -178,11 +186,10 @@
     profileSaveStatus.style.color=ok?'#2C5C34':'#9C3A25';
     profileSaveStatus.hidden=false;
   });
-  document.getElementById('profileSave').addEventListener('click',()=>{
-    const legacyName=document.getElementById('dogName'),legacyBreed=document.getElementById('dogBreed'),legacyNotes=document.getElementById('medicalNotes');
+  function saveProfile(){
+    const legacyName=document.getElementById('dogName'),legacyBreed=document.getElementById('dogBreed');
     if(legacyName){legacyName.value=name.value;legacyName.dispatchEvent(new Event('input',{bubbles:true}));}
     if(legacyBreed){legacyBreed.value=savedBreedValue();legacyBreed.dispatchEvent(new Event('input',{bubbles:true}));}
-    if(legacyNotes){legacyNotes.value=notes.value;legacyNotes.dispatchEvent(new Event('input',{bubbles:true}));}
     const missing=[];
     if(!name.value.trim())missing.push({label:t('account.profile.name','name'),field:name});
     if(!savedBreedValue().trim())missing.push({label:t('account.profile.breed','breed'),field:breed});
@@ -192,6 +199,8 @@
       profileSaveStatus.textContent=t('account.validation.required','Add your dog’s {fields} before saving.',{fields:missingFields});
       profileSaveStatus.style.color='#9C3A25';
       profileSaveStatus.hidden=false;
+      // The name and breed live on the dog's Basics tab.
+      if(window.ORMAAccountArea)window.ORMAAccountArea.go('dog','basics');
       missing[0].field.focus();
       return;
     }
@@ -199,13 +208,14 @@
     window.dispatchEvent(new CustomEvent('dolopaws-profile-design-values',{detail:{ageBand:age.value,weightBand:weight.value,fitness,conditions}}));
     const save=Array.from(document.querySelectorAll('.saveBtn')).find(b=>!b.disabled);
     if(save){
-      document.getElementById('profileSave').disabled=true;
+      saveButtons.forEach(button=>{button.disabled=true;});
       profileSaveStatus.textContent=t('account.saving','Saving…');
       profileSaveStatus.style.color='';
       profileSaveStatus.hidden=false;
       save.click();
     }
     mirror();
-  });
+  }
+  saveButtons.forEach(button=>button.addEventListener('click',saveProfile));
   updateImpact();
 })();

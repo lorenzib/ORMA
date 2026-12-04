@@ -20,7 +20,7 @@ describe('account page steepness limit follows the score', () => {
     const design = read('profile-design.js');
     expect(html).toContain('<script src="scoring/recommendation-v1.js" defer></script>');
     expect(html.indexOf('scoring/recommendation-v1.js')).toBeLessThan(html.indexOf('profile-design.js'));
-    expect(html).toContain('>Steepness limit</span>');
+    expect(html).toContain('>Steepness limit</small>');
     expect(design).toContain('engine.steepnessLimit(');
     for(const key of ['steepNone', 'steepModerate', 'steepGentle']) expect(design).toContain(`account.impact.${key}`);
     expect(design).not.toMatch(/rocky and below|gravel and below|mixed and below/);

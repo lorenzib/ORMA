@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "winter-carezza-baita-haeusler-sam",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.1,
+    "ascentM": 155,
+    "highestPointM": 1578,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Moderate",
+    "shadePercent": 58
+  },
+  "trailhead": {
+    "lat": 46.411759,
+    "lng": 11.575292,
+    "label": "The Lago di Carezza car park (paid), the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.410942,
+      "lng": 11.575629,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Icy patches on the prepared path after a frost: the board asks for good winter boots and, if needed, spikes.",
+    "Nova Levante and Nova Ponente require a lead of at most 1.5 m, and dogs are not allowed on farmed meadows: keep your dog on the prepared path.",
+    "The lake is a protected natural monument: stay behind the fence and keep your dog off the ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Lago di Carezza to the Häusler Sam hut in winter": "Dal Lago di Carezza alla Baita Häusler Sam d’inverno",
+    "The Lago di Carezza car park (paid), the published start": "Il parcheggio del Lago di Carezza (a pagamento), la partenza indicata",
+    "Icy patches on the prepared path after a frost: the board asks for good winter boots and, if needed, spikes.": "Tratti ghiacciati sul sentiero preparato dopo una gelata: l’ente richiede buoni scarponi invernali e, se serve, i ramponcini.",
+    "Nova Levante and Nova Ponente require a lead of at most 1.5 m, and dogs are not allowed on farmed meadows: keep your dog on the prepared path.": "Nova Levante e Nova Ponente richiedono un guinzaglio di al massimo 1,5 m, e i cani non sono ammessi sui prati coltivati: tieni il cane sul sentiero preparato.",
+    "The lake is a protected natural monument: stay behind the fence and keep your dog off the ice.": "Il lago è un monumento naturale protetto: resta dietro la staccionata e tieni il cane lontano dal ghiaccio."
+  }
+}

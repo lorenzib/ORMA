@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "antholz-mittertaler-hoehenweg-loop",
+  "distanceKm": 6.7,
+  "ascentM": 567,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1272
+    },
+    {
+      "km": 0.5,
+      "elev": 1374
+    },
+    {
+      "km": 1,
+      "elev": 1472
+    },
+    {
+      "km": 1.6,
+      "elev": 1549
+    },
+    {
+      "km": 2,
+      "elev": 1640
+    },
+    {
+      "km": 2.6,
+      "elev": 1708
+    },
+    {
+      "km": 3.1,
+      "elev": 1807
+    },
+    {
+      "km": 3.6,
+      "elev": 1863
+    },
+    {
+      "km": 4.1,
+      "elev": 1738
+    },
+    {
+      "km": 4.6,
+      "elev": 1632
+    },
+    {
+      "km": 5.1,
+      "elev": 1563
+    },
+    {
+      "km": 5.6,
+      "elev": 1495
+    },
+    {
+      "km": 6.1,
+      "elev": 1376
+    },
+    {
+      "km": 6.6,
+      "elev": 1272
+    },
+    {
+      "km": 6.7,
+      "elev": 1272
+    }
+  ]
+}

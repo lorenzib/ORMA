@@ -45,7 +45,7 @@ function cardReason(profile){
 
 describe('the browse card says when steepness lowered the match', () => {
   test('a gentle-only Teo is told how steep Lago di Sorapis gets', () => {
-    expect(cardReason({ ...teo, steepnessLimit:0 })).toBe('Steeper than Teo likes, up to 32% in places.');
+    expect(cardReason({ ...teo, steepnessLimit:0 })).toBe('Steeper than Teo likes, up to 38% in places.');
   });
 
   test('a healthy Teo with no steepness answer gets no steepness line', () => {
