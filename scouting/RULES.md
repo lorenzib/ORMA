@@ -66,6 +66,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - "È possibile proseguire" (an onward option) is fine.
 - **Part of the route (owner, 3 Dec 2026):** wording that you can walk only part of a route is not a variant (Sentier des abeilles, Morgins).
 - **Optional extension (owner, 3 Dec 2026):** an optional extension beyond the walk (e.g. "variante prolungamento" to a hut) is not a variant: build the walk (Belle Etoile, Champéry, with its extension to Susanfe).
+- **Optional ending a few metres from the start (owner, 4 Dec 2026):** an alternative end point a few metres from the start (Hansbauerhütte next to the Sommereggerhütte) is not variant wording, because the line is the same; build it ending at the start (Tschiernock full round).
 
 ## Times
 - Use the board's time.

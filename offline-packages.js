@@ -568,6 +568,7 @@
     'savoie-montbenoit-par-la-barme': "Montbenoit and La Barme loop from Saint-Pierre-d’Albigny",
     'savoie-promenade-confort-lac-et-barrage-de-saint-guerin': "Lac de Saint-Guérin shore path",
     'savoie-sentier-des-cretes-de-val-pelouse-refuge-de-la-perriere': "Val Pelouse crest path and Perrière refuge",
+    'seeboden-tschiernock-hoehenrundweg': "The Tschiernock high round from the Sommereggerhütte",
     'seefeld-rundwanderung-aussichtsplattform-brunschkopf': "From Mösern round the Brunschkopf to its viewing platform",
     'seefeld-rundwanderung-gleirschhoehe': "Over the Gleirschhöhe from Scharnitz",
     'seefeld-rundwanderung-um-den-weidachsee': "Round the Weidachsee",

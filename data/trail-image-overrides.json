@@ -10056,6 +10056,23 @@
       }
     },
     {
+      "id": "seeboden-tschiernock-hoehenrundweg",
+      "approvedReviewId": "commons-seeboden-tschiernock-hoehenrundweg-on-route",
+      "approvedAt": "2026-12-04T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tschiernock-ridge-lurnfeld-view.jpg",
+        "heroImage": "images/trails/tschiernock-ridge-lurnfeld-view.jpg",
+        "imageAlt": "A grassy alpine slope with a few larches in front, and far below a wide green valley with villages and fields, wooded mountains beyond and white clouds over distant peaks under a blue summer sky",
+        "imageCredit": "The view from the Tschiernock over the Lurnfeld, on the way down from the ridge",
+        "imageCreditText": "The view from the Tschiernock over the Lurnfeld, on the way down from the ridge by Haneburger",
+        "imageCreator": "Haneburger",
+        "imageLicence": "Public domain",
+        "imageLicenceUrl": "https://commons.wikimedia.org/wiki/File:Blick_vom_Tschiernock_auf_das_Lurnfeld.JPG",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_vom_Tschiernock_auf_das_Lurnfeld.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "seefeld-rundwanderung-aussichtsplattform-brunschkopf",
       "approvedReviewId": "commons-seefeld-rundwanderung-aussichtsplattform-brunschkopf-on-route",
       "approvedAt": "2026-12-04T19:00:00.000Z",

@@ -598,6 +598,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "savoie-promenade-confort-lac-et-barrage-de-saint-guerin": "Sentiero sulla riva del Lac de Saint-Guérin",
   "savoie-sentier-des-cretes-de-val-pelouse-refuge-de-la-perriere": "Sentiero di cresta di Val Pelouse e rifugio della Perrière",
   "seceda": "Sentiero di cresta del Seceda",
+  "seeboden-tschiernock-hoehenrundweg": "Il giro alto del Tschiernock dalla Sommereggerhütte",
   "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "Da Mösern intorno al Brunschkopf fino alla piattaforma panoramica",
   "seefeld-rundwanderung-gleirschhoehe": "Giro della Gleirschhöhe da Scharnitz",
   "seefeld-rundwanderung-um-den-weidachsee": "Giro del Weidachsee",

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seeboden-tschiernock-hoehenrundweg",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.3,
+    "ascentM": 417,
+    "highestPointM": 2093,
+    "expectedDuration": "3 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 11
+  },
+  "trailhead": {
+    "lat": 46.853908,
+    "lng": 13.565155,
+    "label": "Car park by the Sommereggerhütte (Wanderstartplatz Sommereggerhütte), Tschiernock Panoramastraße above Seeboden"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 8.6 km of the walk, from the first kilometre to the last, is on mountain paths graded T2 on OpenStreetMap: narrow, stony and rooty in places, with short steep pitches on the ridge. Sure-footed walkers and dogs only; turn back in fog, rain or a thunderstorm on the open ridge.",
+    "Cattle graze the Sommeregger Alm in summer: keep your dog on a short lead near the herds and go round them calmly.",
+    "The ridge at about 2,000–2,100 m is open, with no shade and little shelter: carry water for your dog and warm clothes, and watch the weather.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Tschiernock high round from the Sommereggerhütte": "Il giro alto del Tschiernock dalla Sommereggerhütte",
+    "Car park by the Sommereggerhütte (Wanderstartplatz Sommereggerhütte), Tschiernock Panoramastraße above Seeboden": "Parcheggio della Sommereggerhütte (Wanderstartplatz Sommereggerhütte), Tschiernock Panoramastraße sopra Seeboden",
+    "About 8.6 km of the walk, from the first kilometre to the last, is on mountain paths graded T2 on OpenStreetMap: narrow, stony and rooty in places, with short steep pitches on the ridge. Sure-footed walkers and dogs only; turn back in fog, rain or a thunderstorm on the open ridge.": "Circa 8,6 km del percorso, dal primo all’ultimo chilometro, sono su sentieri di montagna classificati T2 su OpenStreetMap: stretti, sassosi e con radici in alcuni punti, con brevi tratti ripidi sulla cresta. Solo per escursionisti e cani dal passo sicuro; torna indietro con nebbia, pioggia o temporale sulla cresta aperta.",
+    "Cattle graze the Sommeregger Alm in summer: keep your dog on a short lead near the herds and go round them calmly.": "D’estate le mucche pascolano sulla Sommeregger Alm: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "The ridge at about 2,000–2,100 m is open, with no shade and little shelter: carry water for your dog and warm clothes, and watch the weather.": "La cresta a circa 2.000–2.100 m è aperta, senza ombra e con pochi ripari: porta acqua per il cane e vestiti caldi, e tieni d’occhio il tempo."
+  }
+}
