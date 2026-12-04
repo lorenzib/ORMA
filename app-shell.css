@@ -509,3 +509,14 @@ html.orma-app body.app-trails-hub .tcard__chips a,
 html.orma-app body.app-trails-hub .tcard__chips button,
 html.orma-app body.app-trails-hub .tcard__reason a{position:relative;z-index:1;}
 html.orma-app body.app-trails-hub .tcard__foot{display:none;}
+/* Dog first (4 Dec 2026): the name on the dark first screen, size and age
+   chips with their weight or years under the word. */
+.app-welcome-sub{margin:-6px 0 16px;font-size:15px;line-height:1.45;color:#E6EEE7;}
+.app-welcome-input.is-dark{margin:0;border-color:transparent;}
+.app-welcome-body .app-welcome-btn.is-main{margin-top:12px;}
+.app-welcome-chips + .app-welcome-q{margin-top:22px;}
+.app-welcome-chip{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;border-radius:14px;padding:6px 4px;}
+.app-welcome-chip b{font:600 15px/1.2 'Inter',-apple-system,sans-serif;}
+.app-welcome-chip small{font:400 12px/1.2 'Inter',-apple-system,sans-serif;color:#59695D;}
+.app-welcome-chip.is-on small{color:#E4EADF;}
+.app-welcome.is-light .app-welcome-q{text-transform:none;letter-spacing:0;font-size:17px;font-weight:600;color:#2E4034;}

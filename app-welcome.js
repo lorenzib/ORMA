@@ -1,13 +1,11 @@
-// The iPhone app's first launch. Shown once, over Explore and its tab bar:
-// one screen that says what ORMA does, then "Add your dog" or "Look around
-// first", with Log in for people who already have an account. "Add your dog"
-// asks only name and size and keeps the dog on the phone the same way the
-// homepage's dog setup does (dolopaws-pending-dog-profile, the same shape as
-// homepage-search.js buildCustomProfile), so Explore scores every trail for
-// it and a later login moves it to the account. Energy, heat and chairlifts
-// keep that setup's defaults: medium energy, not heat-sensitive, and routes
-// that need an open chairlift left out until the owner says otherwise. They
-// can all be set later in You.
+// The iPhone app's first launch. Shown once, over Explore and its tab bar.
+// Dog first, as the website (owner, 4 Dec 2026): the first screen asks the
+// dog's name; the next asks size and age, then Explore opens scored for that
+// dog. "Look around first" and "I already have an account" stay on the first
+// screen. The dog is kept on the phone the same way the homepage keeps it
+// (dolopaws-pending-dog-profile, the shape of homepage-dog-first.js), so a
+// later sign-up moves it to the account. Energy, heat and chairlifts keep the
+// defaults and can be set later in You.
 // scripts/build-app.js adds this script to the app's index.html only; the
 // website never loads it. The look is in app-shell.css under .app-welcome.
 (function(){
@@ -17,11 +15,16 @@
   const SEEN_KEY = 'orma-app-welcomed';
   const DOG_KEY = 'dolopaws-pending-dog-profile';
   const PHOTO = 'images/lago-di-carezza.webp';
-  // As homepage-search.js: the weight band each size is scored as.
+  // As homepage-dog-first.js: the weight band and age band each answer is scored as.
   const SIZES = [
-    { v:'small', key:'hp.wizard.size.small', text:'Small', band:'5-10' },
-    { v:'medium', key:'hp.wizard.size.medium', text:'Medium', band:'15-20' },
-    { v:'large', key:'hp.wizard.size.large', text:'Large', band:'30-40' },
+    { v:'small', key:'hp.df.small', text:'Small', subKey:'hp.df.smallSub', sub:'up to 10 kg', band:'5-10' },
+    { v:'medium', key:'hp.df.medium', text:'Medium', subKey:'hp.df.mediumSub', sub:'10 to 30 kg', band:'15-20' },
+    { v:'large', key:'hp.df.large', text:'Large', subKey:'hp.df.largeSub', sub:'over 30 kg', band:'30-40' },
+  ];
+  const AGES = [
+    { v:'puppy', key:'hp.df.puppy', text:'Puppy', subKey:'hp.df.puppySub', sub:'under 1', band:'u1' },
+    { v:'adult', key:'hp.df.adult', text:'Adult', subKey:'hp.df.adultSub', sub:'1 to 8', band:'3-4' },
+    { v:'senior', key:'hp.df.senior', text:'Senior', subKey:'hp.df.seniorSub', sub:'9 and up', band:'9-10' },
   ];
 
   function tx(text, vars){
@@ -49,6 +52,18 @@
 
   let root = null;
   let size = 'medium';
+  let age = 'adult';
+  let dogName = '';
+
+  // Each line has a named and an unnamed version (Italian: "di Teo" but
+  // "del tuo cane"); the keys are the homepage's.
+  function line(key, fallback, anonFallback){
+    if(dogName){
+      const value = typeof window.t === 'function' ? window.t(key, { name: dogName }) : '';
+      return value && value !== key ? value : fallback.replace('{name}', dogName);
+    }
+    return label(key + '.anon', anonFallback);
+  }
 
   function close(){
     store(SEEN_KEY, '1');
@@ -61,73 +76,61 @@
     root.className = 'app-welcome';
     root.innerHTML = `<div class="app-welcome-photo" style="background-image:url('${PHOTO}')">` +
         '<span class="app-welcome-brand"><img src="logo.svg?v=5" alt="">ORMA</span></div>' +
-      '<div class="app-welcome-body">' +
-        `<h1 class="app-welcome-title" tabindex="-1">${esc(tx('Find walks your dog will love'))}</h1>` +
-        '<ul class="app-welcome-ticks">' +
-          `<li>${esc(tx('Every trail scored for your dog'))}</li>` +
-          `<li>${esc(tx('Today’s heat, snow and lifts checked'))}</li>` +
-          `<li>${esc(tx('Water, shade and hazards on the way'))}</li>` +
-        '</ul>' +
-        `<button type="button" class="app-welcome-btn is-main" data-go="dog">${esc(tx('Add your dog · 1 minute'))}</button>` +
+      '<form class="app-welcome-body" novalidate>' +
+        `<h1 class="app-welcome-title" tabindex="-1">${esc(label('hp.df.title', 'What\u2019s your dog\u2019s name?'))}</h1>` +
+        `<p class="app-welcome-sub">${esc(label('hp.df.sub', 'Then we\u2019ll show you their best walks.'))}</p>` +
+        `<input class="app-welcome-input is-dark" id="appWelcomeName" type="text" maxlength="40" autocomplete="off" autocapitalize="words" enterkeyhint="go" value="${esc(dogName)}" placeholder="${esc(label('hp.df.namePh', 'e.g. Teo'))}" aria-label="${esc(label('hp.df.nameAria', 'Your dog\u2019s name'))}">` +
+        `<button type="submit" class="app-welcome-btn is-main" data-go="dog">${esc(label('hp.df.go', 'Show me walks'))}</button>` +
         `<button type="button" class="app-welcome-btn" data-go="look">${esc(tx('Look around first'))}</button>` +
-        `<p class="app-welcome-small">${esc(tx('Already have an account?'))} <button type="button" class="app-welcome-link" data-go="login">${esc(label('nav.login', 'Log in'))}</button></p>` +
-      '</div>';
+        `<p class="app-welcome-small"><button type="button" class="app-welcome-link" data-go="login">${esc(tx('I already have an account'))}</button></p>` +
+      '</form>';
+    // The keyboard's Go key submits the form, the same as the button.
+    root.querySelector('form').addEventListener('submit', event => { event.preventDefault(); dog(); });
     root.querySelector('.app-welcome-title').focus();
   }
 
-  function dogButtonText(name){
-    return name ? tx('Show {name}’s trails', { name }) : tx('Show their trails');
+  function chips(group, options, current){
+    return `<div class="app-welcome-chips" role="radiogroup" aria-labelledby="appWelcome${group}Q">` +
+      options.map(option => `<button type="button" role="radio" class="app-welcome-chip${option.v === current ? ' is-on' : ''}" data-${group.toLowerCase()}="${option.v}" aria-checked="${option.v === current}"><b>${esc(label(option.key, option.text))}</b><small>${esc(label(option.subKey, option.sub))}</small></button>`).join('') +
+      '</div>';
   }
 
   function dog(){
+    const input = root.querySelector('#appWelcomeName');
+    if(input) dogName = input.value.trim().slice(0, 40);
     root.className = 'app-welcome is-light';
     root.innerHTML = '<div class="app-welcome-form">' +
-        `<button type="button" class="app-welcome-back" data-go="back">${esc(label('hp.wizard.back', '← Back'))}</button>` +
-        `<h1 class="app-welcome-title" tabindex="-1">${esc(tx('Tell us about your dog'))}</h1>` +
-        `<p class="app-welcome-lead">${esc(tx('Two answers and every trail is scored for them.'))}</p>` +
-        `<label class="app-welcome-q" for="appWelcomeName">${esc(tx('Name'))}</label>` +
-        `<input class="app-welcome-input" id="appWelcomeName" type="text" maxlength="40" autocomplete="off" autocapitalize="words" enterkeyhint="go" placeholder="${esc(tx('e.g. Bella'))}">` +
-        `<p class="app-welcome-q" id="appWelcomeSizeQ">${esc(tx('Size'))}</p>` +
-        '<div class="app-welcome-chips" role="radiogroup" aria-labelledby="appWelcomeSizeQ">' +
-          SIZES.map(option => `<button type="button" role="radio" class="app-welcome-chip${option.v === size ? ' is-on' : ''}" data-size="${option.v}" aria-checked="${option.v === size}">${esc(label(option.key, option.text))}</button>`).join('') +
-        '</div>' +
+        `<button type="button" class="app-welcome-back" data-go="back">${esc(label('hp.wizard.back', '\u2190 Back'))}</button>` +
+        `<h1 class="app-welcome-title" tabindex="-1">${esc(line('hp.df.hello', 'Nice to meet you, {name}', 'Nice to meet you'))}</h1>` +
+        `<p class="app-welcome-q" id="appWelcomeSizeQ">${esc(line('hp.df.sizeQ', 'What size is {name}?', 'What size is your dog?'))}</p>` +
+        chips('Size', SIZES, size) +
+        `<p class="app-welcome-q" id="appWelcomeAgeQ">${esc(line('hp.df.ageQ', 'And {name}\u2019s age?', 'And your dog\u2019s age?'))}</p>` +
+        chips('Age', AGES, age) +
       '</div>' +
       '<div class="app-welcome-foot">' +
-        `<button type="button" class="app-welcome-btn is-main" data-go="save" disabled>${esc(dogButtonText(''))}</button>` +
-        `<p class="app-welcome-small">${esc(tx('Energy, paws, heat and chairlifts can be set later in You.'))}</p>` +
+        `<button type="button" class="app-welcome-btn is-main" data-go="save">${esc(line('hp.df.show', 'Show {name}\u2019s walks', 'Show your dog\u2019s walks'))}</button>` +
+        `<p class="app-welcome-small">${esc(line('hp.df.later', 'Add more about {name} any time.', 'Add more about your dog any time.'))}</p>` +
       '</div>';
-    const input = root.querySelector('#appWelcomeName');
-    const save = root.querySelector('[data-go="save"]');
-    input.addEventListener('input', () => {
-      const name = input.value.trim();
-      save.disabled = !name;
-      save.textContent = dogButtonText(name);
-    });
-    // The keyboard covers the button, so its Go key saves too.
-    input.addEventListener('keydown', event => {
-      if(event.key === 'Enter'){ event.preventDefault(); saveDog(); }
-    });
     root.querySelector('.app-welcome-title').focus();
   }
 
   function saveDog(){
-    const input = root.querySelector('#appWelcomeName');
-    const name = input ? input.value.trim().slice(0, 40) : '';
-    if(!name) return;
-    const band = (SIZES.find(option => option.v === size) || SIZES[1]).band;
-    // The same shape as homepage-search.js buildCustomProfile with its
-    // defaults, so every guest screen and the login handoff read it as is.
+    const sizeBand = (SIZES.find(option => option.v === size) || SIZES[1]).band;
+    const ageBand = (AGES.find(option => option.v === age) || AGES[1]).band;
+    // The same shape as homepage-dog-first.js, so every guest screen and the
+    // sign-up handoff read it as is.
     const profile = {
-      name,
+      name: dogName || label('hp.wizard.yourDogCap', 'Your dog'),
       breed: '',
-      fitness: 'moderate',
-      dob: null, ageBand: null,
-      weightBand: band,
+      fitness: age === 'senior' ? 'low' : 'moderate',
+      dob: null, ageBand,
+      weightBand: sizeBand,
       conditions: [],
       healthNotes: '',
       jointIssues: false,
       heatIssues: false,
       behaviour: {},
+      steepnessLimit: null,
     };
     store(DOG_KEY, JSON.stringify(profile));
     close();
@@ -135,21 +138,23 @@
     window.location.reload();
   }
 
+  function pickChip(chip, attr){
+    root.querySelectorAll(`[data-${attr}]`).forEach(button => {
+      const on = button === chip;
+      button.classList.toggle('is-on', on);
+      button.setAttribute('aria-checked', String(on));
+    });
+  }
+
   function onClick(event){
-    const chip = event.target.closest('[data-size]');
-    if(chip){
-      size = chip.dataset.size;
-      root.querySelectorAll('[data-size]').forEach(button => {
-        const on = button === chip;
-        button.classList.toggle('is-on', on);
-        button.setAttribute('aria-checked', String(on));
-      });
-      return;
-    }
+    const sizeChip = event.target.closest('[data-size]');
+    if(sizeChip){ size = sizeChip.dataset.size; pickChip(sizeChip, 'size'); return; }
+    const ageChip = event.target.closest('[data-age]');
+    if(ageChip){ age = ageChip.dataset.age; pickChip(ageChip, 'age'); return; }
     const go = event.target.closest('[data-go]');
     if(!go) return;
     const action = go.dataset.go;
-    if(action === 'dog') dog();
+    if(action === 'dog'){ event.preventDefault(); dog(); }
     else if(action === 'back') first();
     else if(action === 'save') saveDog();
     else if(action === 'look') close();

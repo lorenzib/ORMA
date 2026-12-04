@@ -1628,7 +1628,18 @@ window.DoloPawsTrailAction = {
     if(window.DoloPawsGuestContext){
       window.DoloPawsGuestContext.captureCurrent(action, trailId);
     }
-    if(window.DoloPawsAuthUI) window.DoloPawsAuthUI.openLogin();
+    // Sign-up first (dog first, 4 Dec 2026): most people who tap save, review
+    // or photo here have no account yet; "I already have an account" is one tap.
+    if(window.DoloPawsAuthUI){
+      const i18n = window.DoloPawsI18n;
+      const say = text => (i18n && typeof i18n.phrase === 'function' ? i18n.phrase(text) : text);
+      if(['save', 'review', 'photo'].includes(action)){
+        window.DoloPawsAuthUI.openSignup({
+          title: action === 'save' ? say('Save this walk') : '',
+          hint: say('Free, and takes a few seconds.'),
+        });
+      } else window.DoloPawsAuthUI.openLogin();
+    }
   },
   consume(action){
     if(trailActionConsumed || pendingTrailAction !== action) return false;

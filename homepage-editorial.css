@@ -828,3 +828,39 @@ html.orma-app #liMoveSearch{display:none !important;}
   html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-rows{flex:none;overflow:visible;padding:0 12px 8px;}
   html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-list-foot{padding:14px 12px 28px;}
 }
+
+/* ── Dog first (owner, 4 Dec 2026) ──
+   A guest with no dog sees one question on the photo: the dog's name. Then
+   size and age, in the same place. homepage-dog-first.js; the class is set
+   before the first paint by the script under the markup. */
+.hp--dogfirst .hp-guestbar{display:none;}
+.hp--dogfirst .hp-hero-inner > :not(.hp-dogfirst){display:none;}
+.hp-dogfirst{width:100%;max-width:560px;display:flex;flex-direction:column;align-items:center;}
+.hp-df-step{width:100%;display:flex;flex-direction:column;align-items:center;gap:14px;margin:0;}
+.hp-df-step[hidden]{display:none;}
+.hp-hero-inner .hp-df-title{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:var(--text-title,32px);line-height:1.12;color:#fff;margin:0;text-shadow:0 2px 16px rgba(0,0,0,.42);outline:none;}
+.hp-df-sub{margin:-4px 0 6px;color:#F1F5EF;font-size:var(--text-body,16px);line-height:1.5;font-weight:500;text-shadow:0 1px 12px rgba(0,0,0,.58);}
+.hp-df-namerow{display:flex;gap:8px;width:100%;}
+.hp-df-input{flex:1 1 auto;min-width:0;height:52px;box-sizing:border-box;border:0;border-radius:12px;padding:0 16px;font:500 17px/1 'Inter',sans-serif;color:var(--ink);background:#fff;box-shadow:0 16px 40px -16px rgba(23,42,28,.6);}
+.hp-df-input:focus-visible{outline:3px solid #F5F2E8;outline-offset:2px;}
+.hp-df-go{height:52px;border:0;border-radius:12px;padding:0 22px;background:var(--btn-primary,#334036);color:#fff;font:600 16px/1 'Inter',sans-serif;cursor:pointer;white-space:nowrap;}
+.hp-df-go:focus-visible{outline:3px solid #F5F2E8;outline-offset:2px;}
+.hp-df-go--wide{width:100%;margin-top:4px;}
+.hp-df-link{background:none;border:0;padding:10px 6px;color:#fff;font:600 var(--text-small,14px)/1.2 'Inter',sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-shadow:0 1px 10px rgba(0,0,0,.6);}
+.hp-df-q{border:0;margin:0;padding:0;width:100%;display:flex;flex-direction:column;gap:8px;}
+.hp-df-q legend{padding:0;margin:0 0 8px;width:100%;text-align:center;color:#fff;font:600 var(--text-card,17px)/1.3 'Inter',sans-serif;text-shadow:0 1px 12px rgba(0,0,0,.58);}
+.hp-df-opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;}
+.hp-df-opts label{position:relative;cursor:pointer;}
+.hp-df-opts input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;}
+.hp-df-opts span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;padding:8px 6px;border-radius:12px;background:rgba(255,255,255,.94);color:var(--ink);border:2px solid transparent;}
+.hp-df-opts b{font:600 var(--text-body,16px)/1.2 'Inter',sans-serif;}
+.hp-df-opts small{font:400 var(--text-label,12px)/1.2 'Inter',sans-serif;color:#59695D;}
+.hp-df-opts input:checked + span{background:#2E4034;color:#fff;border-color:#F5F2E8;}
+.hp-df-opts input:checked + span small{color:#E4EADF;}
+.hp-df-opts input:focus-visible + span{outline:3px solid #F5F2E8;outline-offset:2px;}
+.hp-df-later{margin:0;color:#F1F5EF;font-size:var(--text-small,14px);text-shadow:0 1px 10px rgba(0,0,0,.6);}
+@media (max-width:700px){
+  .hp-hero-inner .hp-df-title{font-size:28px !important;}
+  .hp-df-namerow{flex-direction:column;}
+  .hp-df-go{width:100%;}
+}

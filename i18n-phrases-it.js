@@ -2206,4 +2206,12 @@ window.ORMA_PHRASES_IT = {
   "Pin along the route. Arrow keys move it.": "Segnaposto lungo il percorso. Le frecce lo spostano.",
   "Yesterday": "Ieri",
   "Earlier": "Prima",
+  "Sign up with email": "Registrati con l’email",
+  "I already have an account": "Ho già un account",
+  "All set. {name} is saved.": "Fatto. Il profilo di {name} è salvato.",
+  "All set. Your dog is saved.": "Fatto. Il profilo del tuo cane è salvato.",
+  "Add more about {name}": "Aggiungi altro su {name}",
+  "Add more about your dog": "Aggiungi altro sul tuo cane",
+  "Save this walk": "Salva questa passeggiata",
+  "Free, and takes a few seconds.": "Gratis, e bastano pochi secondi.",
 };

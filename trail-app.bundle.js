@@ -2729,6 +2729,9 @@
             '<div class="auth-divider"><span>' + tx('or') + '</span></div>' +
             '<button id="googleBtn" class="google-btn"><span data-i18n="auth.google">Continue with Google</span></button>' +
             '<button id="appleBtn" class="apple-btn" hidden><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 12.9c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-2-.9-3.2-.9-1.7 0-3.2 1-4 2.5-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.4 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-1-2.4-3.9zM14.2 5.3c.6-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1.1.1 2.2-.5 2.8-1.3z"/></svg><span data-i18n="auth.apple">Continue with Apple</span></button>' +
+            // Dog first (4 Dec 2026): "Save Teo's profile" opens on Google and
+            // this button; the email form opens under it when asked for.
+            '<button type="button" id="authEmailStart" class="auth-submit auth-email-start" hidden>' + tx('Sign up with email') + '</button>' +
             '<p class="auth-toggle">' +
               '<span id="authToggleText" data-i18n="auth.noAccount">Don\'t have an account?</span>' +
               '<button id="authToggleBtn" type="button" data-i18n="auth.signup">Sign up</button>' +
@@ -2768,6 +2771,11 @@
   const dividerEl = modal && modal.querySelector('.auth-divider');
   const toggleRow = modal && modal.querySelector('.auth-toggle');
   const guestLink = document.getElementById('authGuestBtn');
+  const emailStartBtn = document.getElementById('authEmailStart');
+  // A page may open sign-up with its own title and line ("Save Teo's
+  // profile", "Save this walk"). quick: Google and "Sign up with email" first.
+  let signupWords = null;
+  let emailFormOpen = false;
   // Inside the iPhone and Android app, email and password only. Google refuses
   // to sign in inside an app's web view, and Apple requires Sign in with Apple
   // wherever Google sign-in is offered, so both wait for native sign-in.
@@ -2950,6 +2958,37 @@
     return await window.DoloPawsAuth.addDogProfile(pending);
   }
 
+  // After sign-up with a guest dog: one quiet note, once, on the page that
+  // opens next. "All set. Teo is saved." and a link to add more about Teo.
+  const DOG_SAVED_KEY = 'orma-dog-saved-note';
+  function showDogSavedNote(){
+    let name = '';
+    try { name = sessionStorage.getItem(DOG_SAVED_KEY) || ''; } catch(e){ return; }
+    if(!name || !document.body) return;
+    try { sessionStorage.removeItem(DOG_SAVED_KEY); } catch(e){}
+    const anon = ['your dog', 'il tuo cane', String(window.t ? window.t('hp.wizard.yourDogCap') : '').toLowerCase()].includes(name.trim().toLowerCase());
+    const note = document.createElement('div');
+    note.className = 'orma-saved-note';
+    note.setAttribute('role', 'status');
+    const text = document.createElement('span');
+    text.textContent = anon ? tx('All set. Your dog is saved.') : tx('All set. {name} is saved.', { name });
+    const more = document.createElement('a');
+    more.href = 'account.html';
+    more.textContent = anon ? tx('Add more about your dog') : tx('Add more about {name}', { name });
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.setAttribute('aria-label', tx('Close'));
+    close.textContent = '\u00d7';
+    close.addEventListener('click', () => note.remove());
+    note.append(text, more, close);
+    document.body.appendChild(note);
+    setTimeout(() => { if(note.isConnected) note.remove(); }, 12000);
+  }
+  if(typeof document !== 'undefined'){
+    if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', showDogSavedNote);
+    else showDogSavedNote();
+  }
+
   async function finishAuth(){
     // A guest may build a dog profile before creating an account. Persist it
     // before leaving the page so the promised cross-device profile is not
@@ -2960,6 +2999,10 @@
         const pending = JSON.parse(pendingRaw);
         const saved = await persistPendingDog(pending);
         if(!saved) throw new Error('Dog profile handoff was not saved.');
+        // "All set. Teo is saved." on the next page (showDogSavedNote).
+        if(mode === 'signup' && pending && pending.name){
+          try { sessionStorage.setItem(DOG_SAVED_KEY, String(pending.name).slice(0, 80)); } catch(e){}
+        }
         localStorage.removeItem('dolopaws-pending-dog-profile');
         localStorage.removeItem('dolopaws-dog-draft');
       }
@@ -2970,7 +3013,7 @@
     }
     closeModal();
     const target = safeReturnTarget(activeReturnTarget);
-    if(!target) return false;
+    if(!target){ showDogSavedNote(); return false; }
     // Wait (briefly) for the account's dogs and saved count to be cached
     // before leaving. The next page paints its header from that cache, and
     // navigating first used to cancel the read, so it showed no dogs.
@@ -3045,11 +3088,11 @@
       if(googleLabel) googleLabel.textContent = window.t('auth.google');
       passwordInput.autocomplete = 'current-password';
     } else if(mode === 'signup'){
-      title.textContent = window.t('auth.createTitle');
-      if(hint) hint.textContent = window.t('auth.signupHint');
+      title.textContent = (signupWords && signupWords.title) || window.t('auth.createTitle');
+      if(hint) hint.textContent = (signupWords && signupWords.hint) || window.t('auth.signupHint');
       submitBtn.textContent = window.t('auth.signup');
-      toggleText.textContent = window.t('auth.haveAccount');
-      toggleBtn.textContent = window.t('nav.login');
+      toggleText.textContent = '';
+      toggleBtn.textContent = tx('I already have an account');
       if(googleLabel) googleLabel.textContent = window.t('auth.googleSignup');
       passwordInput.autocomplete = 'new-password';
     } else {
@@ -3058,9 +3101,15 @@
       submitBtn.textContent = window.t('auth.sendReset');
       if(backToLoginBtn) backToLoginBtn.textContent = window.t('auth.backToLogin');
     }
+    if(toggleText) toggleText.hidden = mode === 'signup';
+    // Quick sign-up: the email form waits behind "Sign up with email".
+    const quick = mode === 'signup' && !!(signupWords && signupWords.quick) && !inApp && !emailFormOpen;
+    if(quick) form.hidden = true;
+    if(dividerEl && quick) dividerEl.hidden = true;
+    if(emailStartBtn) emailStartBtn.hidden = !quick;
   }
 
-  if(accountBtn) accountBtn.addEventListener('click', openModal);
+  if(accountBtn) accountBtn.addEventListener('click', () => { signupWords = null; emailFormOpen = false; openModal(); });
 
   // Everything below only exists on pages that include the auth modal
   // (index, browse). Wiring it unguarded crashed this whole script on the
@@ -3084,6 +3133,11 @@
     else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
   });
   toggleBtn.addEventListener('click', () => setMode(mode === 'login' ? 'signup' : 'login'));
+  if(emailStartBtn) emailStartBtn.addEventListener('click', () => {
+    emailFormOpen = true;
+    setMode('signup');
+    if(nameInput) nameInput.focus();
+  });
 
   // "Keep browsing as a guest", just dismiss the modal, no account needed.
   const guestBtn = document.getElementById('authGuestBtn');
@@ -3213,13 +3267,21 @@
   // Expose a way for other scripts (e.g. the homepage teaser CTA) to open
   // the modal already in signup mode.
   window.DoloPawsAuthUI = {
+    // options: next (where to go after), title and hint (the page's own
+    // words); a page that gives its own words gets the quick sign-up.
     openSignup(options){
       if(options && options.next) activeReturnTarget = safeReturnTarget(options.next);
+      signupWords = options && (options.title || options.hint)
+        ? { title: options.title || '', hint: options.hint || '', quick: options.quick !== false }
+        : null;
+      emailFormOpen = false;
       setMode('signup');
       openModal();
     },
     openLogin(options){
       if(options && options.next) activeReturnTarget = safeReturnTarget(options.next);
+      signupWords = null;
+      emailFormOpen = false;
       setMode('login');
       openModal();
     },
@@ -19295,7 +19357,18 @@ window.DoloPawsTrailAction = {
     if(window.DoloPawsGuestContext){
       window.DoloPawsGuestContext.captureCurrent(action, trailId);
     }
-    if(window.DoloPawsAuthUI) window.DoloPawsAuthUI.openLogin();
+    // Sign-up first (dog first, 4 Dec 2026): most people who tap save, review
+    // or photo here have no account yet; "I already have an account" is one tap.
+    if(window.DoloPawsAuthUI){
+      const i18n = window.DoloPawsI18n;
+      const say = text => (i18n && typeof i18n.phrase === 'function' ? i18n.phrase(text) : text);
+      if(['save', 'review', 'photo'].includes(action)){
+        window.DoloPawsAuthUI.openSignup({
+          title: action === 'save' ? say('Save this walk') : '',
+          hint: say('Free, and takes a few seconds.'),
+        });
+      } else window.DoloPawsAuthUI.openLogin();
+    }
   },
   consume(action){
     if(trailActionConsumed || pendingTrailAction !== action) return false;

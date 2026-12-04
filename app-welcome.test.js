@@ -34,14 +34,15 @@ beforeEach(() => {
 afterEach(() => console.error.mockRestore());
 
 describe('the app first launch', () => {
-  test('says what ORMA does and offers the three ways in', () => {
+  test('asks the dog\'s name first, with the two other ways in', () => {
     const screen = setup();
     expect(screen.getAttribute('role')).toBe('dialog');
     expect(document.body.classList.contains('app-welcome-open')).toBe(true);
-    expect(screen.querySelector('.app-welcome-title').textContent).toBe('Find walks your dog will love');
-    expect(screen.querySelectorAll('.app-welcome-ticks li')).toHaveLength(3);
+    expect(screen.querySelector('.app-welcome-title').textContent).toBe('What’s your dog’s name?');
+    expect(screen.querySelector('.app-welcome-sub').textContent).toBe('Then we’ll show you their best walks.');
+    expect(screen.querySelector('#appWelcomeName')).not.toBeNull();
     const buttons = [...screen.querySelectorAll('[data-go]')].map(node => node.textContent);
-    expect(buttons).toEqual(['Add your dog · 1 minute', 'Look around first', 'Log in']);
+    expect(buttons).toEqual(['Show me walks', 'Look around first', 'I already have an account']);
   });
 
   test('look around first closes it for good', () => {
@@ -53,7 +54,7 @@ describe('the app first launch', () => {
     expect(setup()).toBeNull();
   });
 
-  test('log in closes it and opens the login', () => {
+  test('I already have an account closes it and opens the login', () => {
     setup();
     const login = jest.fn();
     document.getElementById('accountBtn').addEventListener('click', login);
@@ -62,47 +63,56 @@ describe('the app first launch', () => {
     expect(document.querySelector('.app-welcome')).toBeNull();
   });
 
-  test('add your dog keeps name and size on the phone, as the homepage setup does', () => {
+  test('the name, then size and age, kept on the phone as the homepage keeps them', () => {
     setup();
+    typeName('  Teo ');
     click('[data-go="dog"]');
+    expect(document.querySelector('.app-welcome-title').textContent).toBe('Nice to meet you, Teo');
+    expect(document.querySelector('#appWelcomeSizeQ').textContent).toBe('What size is Teo?');
+    expect(document.querySelector('#appWelcomeAgeQ').textContent).toBe('And Teo’s age?');
+    expect(document.querySelector('.app-welcome-small').textContent).toBe('Add more about Teo any time.');
     const save = document.querySelector('[data-go="save"]');
-    expect(save.disabled).toBe(true);
-    typeName('  Bella ');
-    expect(save.disabled).toBe(false);
-    expect(save.textContent).toBe('Show Bella’s trails');
+    expect(save.textContent).toBe('Show Teo’s walks');
     click('[data-size="large"]');
+    click('[data-age="senior"]');
     expect(document.querySelector('[data-size="large"]').getAttribute('aria-checked')).toBe('true');
     expect(document.querySelector('[data-size="medium"]').getAttribute('aria-checked')).toBe('false');
+    expect(document.querySelector('[data-age="senior"]').getAttribute('aria-checked')).toBe('true');
     save.click();
     expect(JSON.parse(window.localStorage.getItem(DOG_KEY))).toEqual({
-      name:'Bella', breed:'', fitness:'moderate', dob:null, ageBand:null,
+      name:'Teo', breed:'', fitness:'low', dob:null, ageBand:'9-10',
       weightBand:'30-40', conditions:[], healthNotes:'', jointIssues:false,
-      heatIssues:false, behaviour:{},
+      heatIssues:false, behaviour:{}, steepnessLimit:null,
     });
     expect(window.localStorage.getItem(SEEN_KEY)).toBe('1');
   });
 
-  test('the keyboard Go key saves the dog', () => {
+  test('the keyboard Go key moves on to size and age', () => {
     setup();
-    click('[data-go="dog"]');
     typeName('Rex');
-    document.querySelector('#appWelcomeName').dispatchEvent(new KeyboardEvent('keydown', { key:'Enter' }));
-    expect(JSON.parse(window.localStorage.getItem(DOG_KEY)).name).toBe('Rex');
+    document.querySelector('.app-welcome form').dispatchEvent(new Event('submit', { cancelable:true }));
+    expect(document.querySelector('.app-welcome-title').textContent).toBe('Nice to meet you, Rex');
   });
 
-  test('the Go key with no name does nothing', () => {
+  test('with no name it says "your dog" and keeps a medium adult', () => {
     setup();
     click('[data-go="dog"]');
-    document.querySelector('#appWelcomeName').dispatchEvent(new KeyboardEvent('keydown', { key:'Enter' }));
-    expect(window.localStorage.getItem(DOG_KEY)).toBeNull();
-    expect(document.querySelector('.app-welcome')).not.toBeNull();
+    expect(document.querySelector('.app-welcome-title').textContent).toBe('Nice to meet you');
+    expect(document.querySelector('#appWelcomeSizeQ').textContent).toBe('What size is your dog?');
+    click('[data-go="save"]');
+    const dog = JSON.parse(window.localStorage.getItem(DOG_KEY));
+    expect(dog.name).toBe('Your dog');
+    expect(dog.weightBand).toBe('15-20');
+    expect(dog.ageBand).toBe('3-4');
   });
 
-  test('back returns to the first screen', () => {
+  test('back returns to the first screen with the name kept', () => {
     setup();
+    typeName('Teo');
     click('[data-go="dog"]');
     click('[data-go="back"]');
     expect(document.querySelector('[data-go="look"]')).not.toBeNull();
+    expect(document.querySelector('#appWelcomeName').value).toBe('Teo');
   });
 
   test('never shows for someone with a dog here or signed in', () => {
