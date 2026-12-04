@@ -112,12 +112,12 @@ html.orma-app .li-rating-kick{display:none;}
 
   /* No stacking layer on the header, so the fixed bar below it sits on top
      of the page instead of under it. */
-  html.orma-app body .td2-hero{min-height:calc(420px + env(safe-area-inset-top,0px));display:flex;flex-direction:column;z-index:auto;isolation:auto;}
-  html.orma-app body .td2-hero-photo,
-  html.orma-app body .td2-hero-veil{z-index:0;}
-  html.orma-app body .td2-hero-veil{background:linear-gradient(180deg,rgba(24,39,29,.5) 0%,rgba(24,39,29,.08) 28%,rgba(24,39,29,.45) 55%,rgba(24,39,29,.94) 100%);}
-  html.orma-app body .td2-hero-in{flex:1;display:flex;flex-direction:column;width:100%;box-sizing:border-box;padding:calc(10px + env(safe-area-inset-top,0px)) 16px 18px;}
-  html.orma-app body .td2-hero-copy{margin-top:auto;}
+  html.orma-app body .td2-hero{z-index:auto;isolation:auto;}
+  /* The header is the phone page's own: the photo as a block, then the name
+     and facts in dark ink on the light page. The photo grows by the height of
+     the clock so the same amount of picture shows under it. */
+  html.orma-app body .td2-hero-photo{z-index:0;height:calc(196px + env(safe-area-inset-top,0px));}
+  html.orma-app body .td2-hero-in{width:100%;box-sizing:border-box;padding:12px 16px 18px;}
   html.orma-app body .td2-back{display:flex;align-items:center;justify-content:center;width:40px;height:40px;box-sizing:border-box;border-radius:12px;background:rgba(38,53,42,.55);border:1px solid rgba(245,242,232,.35);font-size:0;color:#F5F2E8;}
   html.orma-app body .td2-back::before{content:"\2190";font-size:20px;line-height:1;}
 
@@ -125,12 +125,8 @@ html.orma-app .li-rating-kick{display:none;}
   html.orma-app body .td2-hero .trail-season-tag--best{display:none;}
   html.orma-app body .td2-hero #trailName{font:700 30px/1.06 'Bricolage Grotesque',sans-serif;margin:8px 0 0;}
 
-  html.orma-app body .td2-stat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:14px;border-top:0;}
-  html.orma-app body .td2-stat .f{display:flex;flex-direction:column-reverse;justify-content:flex-end;min-width:0;padding:8px 9px;border:0;border-radius:10px;background:rgba(245,242,232,.12);}
-  html.orma-app body .td2-stat .f + .f{border-left:0;padding-left:9px;}
+  /* Four facts, drawn by the page's own card. */
   html.orma-app body .td2-stat .f:nth-child(n+5 of .f:not(.match)){display:none;}
-  html.orma-app body .td2-stat .f b{font-size:15px;font-weight:700;white-space:nowrap;}
-  html.orma-app body .td2-stat .f span{margin:0 0 2px;font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 
   /* Save, Share and the offline map stay in the header; logging and GPX
      export are left to the website. */
@@ -163,7 +159,11 @@ html.orma-app .li-rating-kick{display:none;}
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #detailLayersBtn{top:calc(62px + env(safe-area-inset-top,0px));}
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #detailLayersPanel{top:calc(104px + env(safe-area-inset-top,0px));}
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #mapExpandBtn{top:calc(12px + env(safe-area-inset-top,0px));}
-  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #tdLivePill{top:calc(62px + env(safe-area-inset-top,0px));}
+  /* Walks nearby sits beside the layers button: the top row belongs to the
+     back arrow, the Photo/Map switch and the full-screen button. The live
+     pill goes one row lower so the two never meet. */
+  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #nearbyMapBtn{top:calc(70px + env(safe-area-inset-top,0px));left:68px;}
+  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #tdLivePill{top:calc(114px + env(safe-area-inset-top,0px));}
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) .maplibregl-ctrl-top-right{top:calc(48px + env(safe-area-inset-top,0px));}
   html.orma-app body .td2.app-trail-map #addReportBtn,
   html.orma-app body .td2.app-trail-map #mapNearestDirectionsBtn,
@@ -176,16 +176,14 @@ html.orma-app .li-rating-kick{display:none;}
   html.orma-app body .app-trail-thumb{position:absolute;z-index:6;left:16px;bottom:64px;width:76px;height:76px;padding:0;border:3px solid #FFFFFF;border-radius:12px;background:#26352A center/cover no-repeat;box-shadow:0 6px 16px rgba(0,0,0,.25);}
   html.orma-app body .app-trail-thumb[hidden]{display:none;}
 
-  /* Map view: the header becomes a plain band for the title and facts. */
-  html.orma-app body .td2.app-trail-map:not(.app-trail-photo) .td2-hero{min-height:0;background:#26352A;}
+  /* Map view: the map stands in for the photo, and the header keeps the
+     page's light background so the name and facts stay readable. */
   html.orma-app body .td2.app-trail-map:not(.app-trail-photo) .td2-hero-photo,
   html.orma-app body .td2.app-trail-map:not(.app-trail-photo) .td2-hero-veil,
   html.orma-app body .td2.app-trail-map:not(.app-trail-photo) #tdHeroCredit{display:none;}
-  html.orma-app body .td2.app-trail-map:not(.app-trail-photo) .td2-hero-in{padding:16px 16px 18px;}
   html.orma-app body .td2.app-trail-map:not(.app-trail-photo) .td2-hero #trailName{font-size:26px;}
   /* Photo view: the photo header as before, and no map at the top. */
   html.orma-app body .td2.app-trail-photo>.td2-mapcard{display:none;}
-  html.orma-app body .td2.app-trail-photo .td2-hero-in{padding-top:calc(60px + env(safe-area-inset-top,0px));}
 }
 
 /* The You tab: app-you.js draws .app-you at the top of account.html opened
