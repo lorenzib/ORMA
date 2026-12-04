@@ -8764,6 +8764,41 @@ function effectiveOverrides(profile, adjustOverride){
     ['Alpbach', 47.3986, 11.9435, 'Alpbachtal – Alpbach', 'tyrol', 'kufstein'],
     ['Rattenberg', 47.4394, 11.8976, 'Alpbachtal – Rattenberg', 'tyrol', 'kufstein'],
     ['Khünburg', 46.6312, 13.4080, 'Gailtal – Khünburg', 'tyrol', 'hermagor'],
+
+    // ---- Bavarian Alps (Germany) ----
+    // In scope from 4 Dec 2026 (owner: "Yes, Bavarian Alps"). The places of the
+    // first four pools: the Tegernsee and Schliersee valleys, the Ammergau Alps,
+    // the Zugspitz Region and Aschau im Chiemgau. Village centres are the OSM
+    // place nodes, or the commune's admin centre where it has one (Nominatim and
+    // Photon, 4 Dec 2026). Mittenwald stays nearer than Scharnitz to the walks
+    // on its own side of the border, and Leutasch and Scharnitz stay in Tyrol.
+    ['Tegernsee', 47.7099, 11.7543, 'Tegernseer Tal', 'bavaria', 'miesbach'],
+    ['Rottach-Egern', 47.6910, 11.7707, 'Tegernseer Tal', 'bavaria', 'miesbach'],
+    ['Bad Wiessee', 47.7128, 11.7255, 'Tegernseer Tal', 'bavaria', 'miesbach'],
+    ['Gmund am Tegernsee', 47.7508, 11.7390, 'Tegernseer Tal', 'bavaria', 'miesbach'],
+    ['Kreuth', 47.6445, 11.7449, 'Tegernseer Tal', 'bavaria', 'miesbach'],
+    ['Schliersee', 47.7346, 11.8620, 'Schliersee – Spitzingsee', 'bavaria', 'miesbach'],
+    ['Neuhaus (Schliersee)', 47.7031, 11.8775, 'Schliersee – Spitzingsee', 'bavaria', 'miesbach'],
+    ['Spitzingsee (Schliersee)', 47.6612, 11.8874, 'Schliersee – Spitzingsee', 'bavaria', 'miesbach'],
+    ['Hausham', 47.7507, 11.8394, 'Schliersee – Spitzingsee', 'bavaria', 'miesbach'],
+    ['Fischbachau', 47.7196, 11.9518, 'Leitzachtal – Bayrischzell', 'bavaria', 'miesbach'],
+    ['Bayrischzell', 47.6737, 12.0149, 'Leitzachtal – Bayrischzell', 'bavaria', 'miesbach'],
+    ['Oberammergau', 47.5973, 11.0641, 'Ammergau', 'bavaria', 'garmisch-partenkirchen'],
+    ['Unterammergau', 47.6155, 11.0274, 'Ammergau', 'bavaria', 'garmisch-partenkirchen'],
+    ['Bad Kohlgrub', 47.6659, 11.0519, 'Ammergau', 'bavaria', 'garmisch-partenkirchen'],
+    ['Ettal', 47.5687, 11.0936, 'Graswangtal – Ettal', 'bavaria', 'garmisch-partenkirchen'],
+    ['Graswang (Ettal)', 47.5723, 11.0263, 'Graswangtal – Ettal', 'bavaria', 'garmisch-partenkirchen'],
+    ['Linderhof (Ettal)', 47.5716, 10.9608, 'Graswangtal – Ettal', 'bavaria', 'garmisch-partenkirchen'],
+    ['Garmisch-Partenkirchen', 47.4924, 11.0963, 'Werdenfelser Land', 'bavaria', 'garmisch-partenkirchen'],
+    ['Grainau', 47.4753, 11.0259, 'Werdenfelser Land', 'bavaria', 'garmisch-partenkirchen'],
+    ['Farchant', 47.5307, 11.1128, 'Werdenfelser Land', 'bavaria', 'garmisch-partenkirchen'],
+    ['Oberau', 47.5601, 11.1357, 'Werdenfelser Land', 'bavaria', 'garmisch-partenkirchen'],
+    ['Eschenlohe', 47.5984, 11.1855, 'Werdenfelser Land', 'bavaria', 'garmisch-partenkirchen'],
+    ['Mittenwald', 47.4418, 11.2614, 'Alpenwelt Karwendel', 'bavaria', 'garmisch-partenkirchen'],
+    ['Krün', 47.5062, 11.2787, 'Alpenwelt Karwendel', 'bavaria', 'garmisch-partenkirchen'],
+    ['Wallgau', 47.5215, 11.2819, 'Alpenwelt Karwendel', 'bavaria', 'garmisch-partenkirchen'],
+    ['Aschau im Chiemgau', 47.7765, 12.3234, 'Priental – Aschau', 'bavaria', 'rosenheim'],
+    ['Sachrang (Aschau im Chiemgau)', 47.6911, 12.2631, 'Priental – Aschau', 'bavaria', 'rosenheim'],
     // ---- Switzerland ----
     // Graubünden: the Engadin, Val Poschiavo and Val Bregaglia lie beside
     // Livigno and Valchiavenna, so these are village centres, not commune
@@ -9090,6 +9125,7 @@ function effectiveOverrides(profile, adjustOverride){
     veneto: { label: 'Veneto', country: 'Italy', countryCode: 'IT' },
     liguria: { label: 'Liguria', country: 'Italy', countryCode: 'IT' },
     tyrol: { label: 'Tyrol & Carinthia', country: 'Austria', countryCode: 'AT' },
+    bavaria: { label: 'Bavarian Alps', country: 'Germany', countryCode: 'DE' },
     switzerland: { label: 'Switzerland', country: 'Switzerland', countryCode: 'CH' }
   };
 
@@ -21330,7 +21366,7 @@ if(document.querySelector('.td2')){
     // Breadcrumb: "← Trails · {region} · {valley}"
     const crumb = $('tdBreadcrumb');
     if (crumb && /^browse-trails\.html(?:[?#]|$)/.test(crumb.getAttribute('href') || '')) {
-      const regionName = t.region === 'savoy' ? tx('Savoy') : t.region === 'frenchalps' ? tx('French Alps') : t.region === 'lombardy' ? tx('Lombardy') : t.region === 'friuli' ? 'Friuli Venezia Giulia' : t.region === 'aosta' ? 'Valle d\'Aosta' : t.region === 'piedmont' ? tx('Piedmont') : t.region === 'veneto' ? 'Veneto' : t.region === 'liguria' ? 'Liguria' : t.region === 'tyrol' ? tx('Tyrol & Carinthia') : t.region === 'switzerland' ? tx('Switzerland') : tx('Dolomites');
+      const regionName = t.region === 'savoy' ? tx('Savoy') : t.region === 'frenchalps' ? tx('French Alps') : t.region === 'lombardy' ? tx('Lombardy') : t.region === 'friuli' ? 'Friuli Venezia Giulia' : t.region === 'aosta' ? 'Valle d\'Aosta' : t.region === 'piedmont' ? tx('Piedmont') : t.region === 'veneto' ? 'Veneto' : t.region === 'liguria' ? 'Liguria' : t.region === 'tyrol' ? tx('Tyrol & Carinthia') : t.region === 'switzerland' ? tx('Switzerland') : t.region === 'bavaria' ? tx('Bavarian Alps') : tx('Dolomites');
       crumb.textContent = '← ' + tx('Trails') + ' · ' + regionName + (t.valley ? ' · ' + t.valley : '');
     }
 
