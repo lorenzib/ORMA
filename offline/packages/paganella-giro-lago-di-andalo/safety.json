@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paganella-giro-lago-di-andalo",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.3,
+    "ascentM": 19,
+    "highestPointM": 1050,
+    "expectedDuration": "25 min",
+    "difficulty": "Easy",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.170148,
+    "lng": 11.004854,
+    "label": "The car parks by the swimming pool and sports centre in Andalo, the published parking"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1708031,
+      "lng": 11.0045831,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "There is no shade on the loop: on hot days walk early or late, and carry water for your dog.",
+    "The lake’s ecosystem is delicate, the board says: keep your dog on the path and out of the water and the reeds, where birds rest.",
+    "The gates to the wooden terraces are closed in bad weather: stay off them then.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Around the Lago di Andalo": "Il giro del Lago di Andalo",
+    "The car parks by the swimming pool and sports centre in Andalo, the published parking": "I parcheggi presso la piscina e il centro sportivo di Andalo, il parcheggio indicato",
+    "There is no shade on the loop: on hot days walk early or late, and carry water for your dog.": "Sull’anello non c’è ombra: nelle giornate calde cammina presto o tardi e porta acqua per il cane.",
+    "The lake’s ecosystem is delicate, the board says: keep your dog on the path and out of the water and the reeds, where birds rest.": "L’ecosistema del lago è delicato, dice l’ente: tieni il cane sul sentiero e fuori dall’acqua e dal canneto, dove sostano gli uccelli.",
+    "The gates to the wooden terraces are closed in bad weather: stay off them then.": "Con il maltempo i cancelli delle terrazze in legno vengono chiusi: in quel caso non salirci."
+  }
+}

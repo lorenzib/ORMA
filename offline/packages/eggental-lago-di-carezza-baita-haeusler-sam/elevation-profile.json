@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-lago-di-carezza-baita-haeusler-sam",
+  "distanceKm": 13.1,
+  "ascentM": 214,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1552
+    },
+    {
+      "km": 1,
+      "elev": 1537
+    },
+    {
+      "km": 2,
+      "elev": 1506
+    },
+    {
+      "km": 3,
+      "elev": 1487
+    },
+    {
+      "km": 4,
+      "elev": 1492
+    },
+    {
+      "km": 5,
+      "elev": 1500
+    },
+    {
+      "km": 6,
+      "elev": 1539
+    },
+    {
+      "km": 7,
+      "elev": 1546
+    },
+    {
+      "km": 7.9,
+      "elev": 1488
+    },
+    {
+      "km": 8.9,
+      "elev": 1488
+    },
+    {
+      "km": 9.9,
+      "elev": 1483
+    },
+    {
+      "km": 10.9,
+      "elev": 1492
+    },
+    {
+      "km": 11.9,
+      "elev": 1539
+    },
+    {
+      "km": 12.9,
+      "elev": 1578
+    },
+    {
+      "km": 13.1,
+      "elev": 1552
+    }
+  ]
+}
