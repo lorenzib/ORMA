@@ -23,7 +23,7 @@
       coverImage:'images/trails/nuvolau-commons.jpg', chips:['Mapped mountain stops','Long-lunch potential','Check current opening'],
       countryCode:'IT', country:'Italy', region:'dolomites', regionLabel:'Dolomites', tripLength:'5 days',
       months:[6,7,8,9],
-      trailIds:['tre-cime','lago-braies','geotrail-bulla','giro-del-bulacia','sentiero-hans-e-paula-steger'],
+      trailIds:['tre-cime','lago-braies','osm-11814834','giro-del-bulacia','sentiero-hans-e-paula-steger'],
     },
     {
       id:'short-flat', title:'Gentler Dolomites week', subtitle:'A flexible week of shorter, lower-climb walks',

@@ -25,6 +25,8 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - guide coverage of at least 95%;
   - length within 10% of the board's figure.
 - **Rounded km (owner, 30 Nov 2026):** when the page gives a whole-km figure that is more than 10% off, but the line is within 10% of the board's own official GPX, the walk passes. Build it with the GPX length (`line.km`), show the measured km (`distance`) and quote the published figure (`km1`, `quote`).
+- **OSM line from an official body (owner, 3 Dec 2026):** when the official source publishes no GPX, the OSM relation of a waymarked route kept by an official body (Département, commune, park, CAI) is enough as the line. All the usual checks still apply. First case: the Département de la Haute-Savoie's history trail on the Plateau des Glières (osm-10116283).
+- When the official figures and GPX stop before the walk back to the start that the directions describe, build the loop plus that stretch walked both ways, with the stretch measured (owner, 3 Dec 2026; Sentier des Écureuils).
 - **Folds:** a line that goes out and comes straight back mid-walk is refused. The exception is the walkedTwice rule: if the board's own line walks a stretch twice, the walk may do so too (dry run with `tools/run-fold.js`).
 - **Duplicates:** a walk that is 70% or more on an existing ORMA walk is a duplicate.
 
@@ -37,7 +39,10 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 ## Grade (T2 rule, 18 Nov)
 - OSM `sac_scale=mountain_hiking` (T2) is allowed. The walk gets a caution line giving the T2 length.
 - T3 or harder (`demanding_mountain_hiking` and above) holds the walk. So does a published grade of T3+ or EE.
+- Exception: a short T3 pitch of about 70 m inside an otherwise T2 walk passes with a caution line naming the pitch (owner, 3 Dec 2026: Auernig ridge walk). Longer T3 still holds.
+- A side trip may be named by the place it leads into ("into the castle park and back") when the official text names that place (owner, 3 Dec 2026: Schloss Weißenstein).
 - Iron ladders or chains on the route hold the walk like T3 (Valle del Salto, Locarno, 2 Dec 2026).
+- **Dead-end via ferrata spur (owner, 3 Dec 2026):** a short dead-end spur to a via ferrata (or a T3+ stretch) on an official line is cut from the drawing. Build the walk with figures measured on the trimmed line and a caution line telling walkers not to take the spur (Ischiazza, Val di Cembra). A hard stretch on the through-route still holds the walk.
 
 ## One way (12 and 16 Nov, 1 Dec)
 - A walk the board publishes one way, with no return given, is sealed there and back on the same path:
@@ -48,11 +53,14 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - **Bus or train back (owner, 1 Dec 2026):** a one-way walk whose page suggests a bus or train back (the usual Swiss “Ritorno: con l’autobus da …” box) is built there and back on the same path, like any one-way walk. The transport line is information only and is never offered as the route. Size, roads, grade and photo are checked on the whole doubled line.
 - Variants, extensions and two-car returns are held. So is a walk that needs a lift to reach its start, or a lift on the route.
 - So is a walk that ends on a main road.
+- **Stop before the road (owner, 3 Dec 2026):** a walk that ends a few dozen metres along a main road is built with the line stopped where the path meets the road, figures measured. First case: Châtillon-sur-Cluses – Cluses (Haut-Giffre Tourisme), stopped at the Avenue de Châtillon.
 - A walk whose start can only be reached by boat is held like a lift start (Caprino and Cantine di Gandria on Lake Lugano, 2 Dec 2026).
 
 ## Variant wording
 - Hold the walk if its page offers a variant of the walk itself. Examples: "variante", "a seconda della variante scelta", an optional ending, "consigliato anche il giro ad anello".
 - "È possibile proseguire" (an onward option) is fine.
+- **Part of the route (owner, 3 Dec 2026):** wording that you can walk only part of a route is not a variant (Sentier des abeilles, Morgins).
+- **Optional extension (owner, 3 Dec 2026):** an optional extension beyond the walk (e.g. "variante prolungamento" to a hut) is not a variant: build the walk (Belle Etoile, Champéry, with its extension to Susanfe).
 
 ## Times
 - Use the board's time.
@@ -69,6 +77,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - These don't count:
   - photos taken away from the walk;
   - car or dashcam frames on roads;
+  - a Panoramax or other frame shot from a vehicle, even on a lane the walk uses (owner, 3 Dec 2026);
   - blurred or tilted frames;
   - bare winter trees on a summer walk.
 - With no photo the walk is held. It is the most common hold.
@@ -80,6 +89,8 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - a mandatory lead.
 - Never write "Dogs allowed", or that no rule was found.
 - A real ban on the route (e.g. national park core zones) means the walk isn't built. Flag it.
+- **Reserve decrees win (owner, 3 Dec 2026):** a nature reserve decree that bans dogs holds the walk even when tourist pages say dogs on a lead are fine (Le Frenalay, Réserve naturelle de Sixt-Fer-à-Cheval).
+- A seasonal ban on the route does not hold the walk: build it with that season ban as a `dogRules` entry in `data/road-seasons.json`, so the months with no allowed day show as not for dogs (owner, 2 Dec 2026: Lago di Tret).
 - Check these for every walk: the commune's police or animal regulation, park rules, and Natura 2000 measures. Give a source for each.
 - A ban on land beside the path (meadows, churchyards, lakes) is not a walk ban. Gardens are.
 

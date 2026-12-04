@@ -274,21 +274,6 @@
       "officialDistanceKm": 7.6,
       "distanceDeltaPercent": 0.5
     },
-    "osm-14987412": {
-      "pathContainmentPercent": 100,
-      "externalRelationId": "relation/14987412",
-      "checkedAt": "2026-09-06T09:24:50.015Z",
-      "reviewState": "blocked",
-      "blockers": [
-        "disconnected-components"
-      ],
-      "closedLoop": true,
-      "relationName": "Sentier du Four",
-      "componentCount": 2,
-      "reconstructedDistanceKm": 7.89,
-      "officialDistanceKm": 8.3,
-      "distanceDeltaPercent": -4.9
-    },
     "osm-18055492": {
       "pathContainmentPercent": 100,
       "externalRelationId": "relation/18055492",
@@ -979,21 +964,6 @@
       "officialDistanceKm": 2.1,
       "distanceDeltaPercent": 0
     },
-    "osm-11792795": {
-      "pathContainmentPercent": 100,
-      "externalRelationId": "relation/11792795",
-      "checkedAt": "2026-09-06T09:25:59.127Z",
-      "reviewState": "blocked",
-      "blockers": [
-        "not-closed-loop"
-      ],
-      "closedLoop": false,
-      "relationName": "Rundweg Ölberg",
-      "componentCount": 1,
-      "reconstructedDistanceKm": 0.75,
-      "officialDistanceKm": 0.7,
-      "distanceDeltaPercent": 7.1
-    },
     "osm-11795103": {
       "pathContainmentPercent": 100,
       "externalRelationId": "relation/11795103",
@@ -1037,19 +1007,6 @@
       "reconstructedDistanceKm": 7.09,
       "officialDistanceKm": 7,
       "distanceDeltaPercent": 1.3
-    },
-    "osm-11814895": {
-      "pathContainmentPercent": 100,
-      "externalRelationId": "relation/11814895",
-      "checkedAt": "2026-09-06T09:26:04.647Z",
-      "reviewState": "ready-for-human-review",
-      "blockers": [],
-      "closedLoop": true,
-      "relationName": "Kofelrunde",
-      "componentCount": 1,
-      "reconstructedDistanceKm": 0.51,
-      "officialDistanceKm": 0.5,
-      "distanceDeltaPercent": 2
     },
     "osm-11815025": {
       "pathContainmentPercent": 100,
@@ -1158,21 +1115,6 @@
       "officialDistanceKm": 6.2,
       "distanceDeltaPercent": -18.2
     },
-    "osm-11891581": {
-      "pathContainmentPercent": 100,
-      "externalRelationId": "relation/11891581",
-      "checkedAt": "2026-09-06T09:26:16.528Z",
-      "reviewState": "blocked",
-      "blockers": [
-        "disconnected-components"
-      ],
-      "closedLoop": true,
-      "relationName": "Sentiero Alpago Natura",
-      "componentCount": 3,
-      "reconstructedDistanceKm": 71.5,
-      "officialDistanceKm": 71.2,
-      "distanceDeltaPercent": 0.4
-    },
     "osm-12018939": {
       "pathContainmentPercent": 100,
       "externalRelationId": "relation/12018939",
@@ -1185,21 +1127,6 @@
       "reconstructedDistanceKm": 12.43,
       "officialDistanceKm": 13.2,
       "distanceDeltaPercent": -5.8
-    },
-    "osm-12044077": {
-      "pathContainmentPercent": 100,
-      "externalRelationId": "relation/12044077",
-      "checkedAt": "2026-09-06T09:26:22.014Z",
-      "reviewState": "blocked",
-      "blockers": [
-        "not-closed-loop"
-      ],
-      "closedLoop": false,
-      "relationName": "Rundweg Schmieden",
-      "componentCount": 1,
-      "reconstructedDistanceKm": 1.32,
-      "officialDistanceKm": 1.3,
-      "distanceDeltaPercent": 1.5
     },
     "osm-12047303": {
       "pathContainmentPercent": 100,
@@ -1368,21 +1295,6 @@
       "reconstructedDistanceKm": 9.38,
       "officialDistanceKm": 1.6,
       "distanceDeltaPercent": 486.3
-    },
-    "osm-12182516": {
-      "pathContainmentPercent": 100,
-      "externalRelationId": "relation/12182516",
-      "checkedAt": "2026-09-06T09:26:38.656Z",
-      "reviewState": "blocked",
-      "blockers": [
-        "not-closed-loop"
-      ],
-      "closedLoop": false,
-      "relationName": "Timpfler Rundweg",
-      "componentCount": 1,
-      "reconstructedDistanceKm": 1.18,
-      "officialDistanceKm": 1.2,
-      "distanceDeltaPercent": -1.7
     },
     "osm-12182895": {
       "pathContainmentPercent": 100,
@@ -2137,21 +2049,6 @@
       "reconstructedDistanceKm": 6.31,
       "officialDistanceKm": 6.4,
       "distanceDeltaPercent": -1.4
-    },
-    "osm-19661726": {
-      "pathContainmentPercent": 100,
-      "externalRelationId": "relation/19661726",
-      "checkedAt": "2026-09-06T09:27:56.482Z",
-      "reviewState": "blocked",
-      "blockers": [
-        "not-closed-loop"
-      ],
-      "closedLoop": false,
-      "relationName": "Sentier pédestre des Graniteurs",
-      "componentCount": 1,
-      "reconstructedDistanceKm": 0.78,
-      "officialDistanceKm": 0.8,
-      "distanceDeltaPercent": -2.5
     },
     "osm-19760372": {
       "pathContainmentPercent": 100,

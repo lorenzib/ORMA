@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bedollo-percorso-multisensoriale",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 56,
+    "highestPointM": 1095,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Easy",
+    "shadePercent": 20
+  },
+  "trailhead": {
+    "lat": 46.161563,
+    "lng": 11.30318,
+    "label": "The car park at the Teatro Polivalente in Centrale di Bedollo, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1608123,
+      "lng": 11.3028873,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1793528,
+      "lng": 11.324843,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The cycle path is shared with bikes and runs on or beside village lanes for about 1 km: keep your dog on a short lead there.",
+    "The walk crosses the SP83 road: keep your dog close at the crossing.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Multisensory path from Centrale to the Lago delle Buse": "Percorso multisensoriale da Centrale al Lago delle Buse",
+    "The car park at the Teatro Polivalente in Centrale di Bedollo, the published start": "Il parcheggio del Teatro Polivalente a Centrale di Bedollo, la partenza ufficiale",
+    "The cycle path is shared with bikes and runs on or beside village lanes for about 1 km: keep your dog on a short lead there.": "La ciclabile è condivisa con le bici e per circa 1 km corre su vie di paese o accanto: lì tieni il cane al guinzaglio corto.",
+    "The walk crosses the SP83 road: keep your dog close at the crossing.": "Il percorso attraversa la strada provinciale SP83: tieni il cane vicino all’attraversamento."
+  }
+}

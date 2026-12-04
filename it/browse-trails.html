@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261202-95">
+<link rel="stylesheet" href="/styles.css?v=20261203-2">
 <style>
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
@@ -250,6 +250,85 @@
     #browseTools #browseFiltersBtn{width:auto;padding-inline:12px;}
     #browseTools #browseFiltersBtn .li-caret{display:none;}
   }
+
+  /* ============================================================
+     Trails page, 3 Dec redesign: one title row, one row of chip
+     filters that stays in view, the map held on the left while the
+     list scrolls beside it. Later rules win over the ones above.
+     ============================================================ */
+  .browse-design-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px;padding-top:18px;padding-bottom:0;margin-bottom:0;}
+  #trailCountHeading{margin:0;}
+  .browse-design-head .browse-dogline{display:inline-flex;align-items:center;gap:8px;max-width:none;margin:0 0 0 auto;font-size:14px;line-height:1.3;color:var(--ink-soft);white-space:normal;}
+  .browse-dogline .orma-icon{width:26px;height:26px;}
+  .browse-dogline a{color:var(--accent);font-weight:600;text-decoration:none;}
+  .browse-dogline a:hover{text-decoration:underline;}
+  .browse-dogline__guest[hidden]{display:none;}
+  .browse-design-wrap{padding-top:0;}
+  .browse-primary-controls{position:sticky;top:var(--topnav-sticky-offset,81px);z-index:40;margin:0 calc(-1 * clamp(24px,3vw,44px));padding:12px clamp(24px,3vw,44px);border:0;border-bottom:1px solid var(--paper-line);border-radius:0;background:var(--bg);box-shadow:none;}
+  #browseTools{flex-wrap:wrap;gap:6px;margin:0;}
+  #browseTools>.browse-search-group{flex:0 1 190px;min-width:160px;height:40px;border-radius:10px;padding:0 3px;}
+  .browse-area-wrap{position:relative;flex:none;}
+  #browseAreaLabel{max-width:170px;overflow:hidden;text-overflow:ellipsis;}
+  .browse-area-panel{position:absolute;top:46px;left:0;z-index:60;width:280px;padding:10px;border:1px solid var(--paper-line);border-radius:12px;background:#fff;box-shadow:0 14px 34px -12px rgba(46,64,52,.35);}
+  .browse-area-panel[hidden]{display:none;}
+  .browse-area-panel .browse-area-controls{display:flex;flex-direction:column;align-items:stretch;gap:8px;}
+  .browse-area-panel .browse-geo-group,.browse-area-panel .browse-geo-group--valley{flex:none;width:100%;}
+  .browse-area-panel .browse-geo-group .area-select-trigger{width:100%;justify-content:space-between;border-radius:10px;}
+  .browse-chiprow{display:contents;}
+  .browse-chip,.browse-quick-filter,.browse-saved-only,#browseFiltersBtn,.browse-geo-group .area-select-trigger{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;min-height:40px;box-sizing:border-box;padding:0 12px;border:1.5px solid var(--paper-line);border-radius:999px;background:#fff;color:var(--ink);font:500 14px/1 'Inter',sans-serif;cursor:pointer;white-space:nowrap;}
+  .browse-chip:hover,.browse-quick-filter:hover,.browse-saved-only:hover,#browseFiltersBtn:hover,.browse-geo-group .area-select-trigger:hover{border-color:#B9BBA9;}
+  .browse-chip .orma-icon{width:16px;height:16px;}
+  .browse-chip__caret{flex:none;opacity:.7;}
+  .browse-chip[aria-pressed="true"],.browse-quick-filter[aria-pressed="true"],.browse-saved-only[aria-pressed="true"],#browseFiltersBtn.on{background:var(--btn-primary,#2E4034);border-color:var(--btn-primary,#2E4034);color:#fff;font-weight:600;}
+  .browse-saved-only[aria-pressed="true"] .browse-saved-count{background:rgba(255,255,255,.2);color:#fff;}
+  #browseTools .browse-geo-group .area-select-trigger .area-select-trigger__kicker{color:inherit;font:500 14px/1 'Inter',sans-serif;letter-spacing:0;text-transform:none;}
+  .browse-geo-group .area-select-trigger{font-size:14px;}
+  #browseFiltersBtn .li-caret{display:none;}
+  .browse-chipmenu{position:relative;}
+  .browse-chipmenu__list{position:absolute;top:46px;left:0;z-index:60;min-width:200px;padding:6px;border:1px solid var(--paper-line);border-radius:12px;background:#fff;box-shadow:0 14px 34px -12px rgba(46,64,52,.35);}
+  .browse-chipmenu__list[hidden]{display:none;}
+  .browse-chipmenu__list button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:40px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--ink);font:500 14px 'Inter',sans-serif;text-align:left;cursor:pointer;}
+  .browse-chipmenu__list button:hover{background:var(--bg);}
+  .browse-chipmenu__list button[aria-pressed="true"]{font-weight:700;}
+  .browse-chipmenu__list button[aria-pressed="true"]::after{content:"";width:14px;height:8px;border-left:2px solid var(--safety-safe);border-bottom:2px solid var(--safety-safe);transform:rotate(-45deg) translateY(-2px);}
+  #browseFiltersMenu{left:0;right:auto;}
+  #browseFiltersMenu .browse-quick-filters{flex-wrap:wrap;}
+  .browse-location-breadcrumb:empty{display:none;}
+  .browse-active-chips{margin-top:8px;}
+  /* The card on this page: save is a square button with the line icon;
+     the foot holds the season tags and the Compare tick box. */
+  .browse-card-save{width:36px;height:36px;border-radius:10px;background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(20,30,22,.2);}
+  .browse-card-save .orma-icon{width:18px;height:18px;}
+  .browse-card-save[aria-pressed="true"]{background:var(--btn-primary,#2E4034);color:#fff;}
+  .tcard__foot.browse-card-actions{flex-direction:row;align-items:center;justify-content:space-between;gap:10px;}
+  .tcard__foot .tcard__chips{min-width:0;}
+  .browse-card-compare,.browse-card-compare[aria-pressed="true"]{flex:none;color:var(--ink);font:600 12px 'Inter',sans-serif;}
+  .browse-card-compare[aria-pressed="true"]::before{border-color:var(--btn-primary,#2E4034);background-color:var(--btn-primary,#2E4034);}
+  .browse-results-meta{font-size:14px;}
+  .browse-results-meta #browseResultCount{color:var(--ink);font:700 17px/1.2 'Bricolage Grotesque',sans-serif;}
+  .browse-offseason{font-size:14px;}
+  @media(min-width:1041px){
+    .browse-search-submit{display:none;}
+    /* The Area chip already says the place. */
+    .browse-location-breadcrumb{display:none;}
+    /* Each chip in the row shows its own state; Clear filters is by the count. */
+    .browse-active-chips{display:none;}
+    .browse-explorer{grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:start;height:auto;min-height:0;margin:0 calc(-1 * clamp(24px,3vw,44px));border:0;border-radius:0;background:none;overflow:visible;box-shadow:none;}
+    .browse-map-pane{position:sticky;top:calc(var(--topnav-sticky-offset,81px) + var(--browse-bar-h,65px));height:calc(100vh - var(--topnav-sticky-offset,81px) - var(--browse-bar-h,65px));border-right:1px solid var(--paper-line);}
+    .browse-list-pane{overflow:visible;padding:18px clamp(24px,3vw,44px) 96px 24px;border-left:0;background:none;}
+    .browse-list-pane .browse-results-meta{position:static;margin:0 0 10px;padding:0;background:none;backdrop-filter:none;}
+    .simple-grid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;}
+  }
+  /* Phones and tablets: the chips take several rows, so the bar scrolls
+     away with the page instead of holding a third of the screen. */
+  @media(max-width:1040px){
+    .browse-primary-controls{position:static;}
+  }
+  @media(max-width:760px){
+    .browse-primary-controls{margin:0 -16px;padding:10px 16px;}
+    .browse-design-head .browse-dogline{margin-left:0;}
+    #browseTools>.browse-search-group{flex:1 1 100%;}
+  }
 </style>
 <link rel="stylesheet" href="/geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="/discovery-filters.css">
@@ -267,15 +346,11 @@
   </div>
 </div>
 
-<!-- Same guest bar as the homepage, for continuity; hidden once logged in. -->
-<div class="hp-guestbar hp-guestbar--compact" id="browseGuestBar">
-  <div class="hp-guestbar-copy"><b data-i18n="browse.guest.title">Modalità ospite</b> · <span data-i18n="browse.guest.sub">I punteggi usano un cane di taglia media finché non aggiungi il tuo.</span></div>
-  <a class="hp-guestbar-cta" href="/it/?wizard=1" data-i18n="hp.guest.addDog">Aggiungi il tuo cane</a>
-</div>
-
+<!-- Title row: the page name and, on the same line, whose dog the scores
+     are for. Guests get the way to add theirs; members never see that link. -->
 <header class="browse-design-head section-page-head">
   <h1 id="trailCountHeading" data-i18n="account.nav.browse">Sentieri</h1>
-  <p class="sub section-page-subtitle" data-i18n="browse.sub">Esplora tutti i sentieri o restringi la mappa alla zona in cui vuoi camminare.</p>
+  <p class="browse-dogline section-page-subtitle" id="browseDogLine" data-inline-dog-profile><span data-orma-icon="print:dog"></span><span id="browseDogLineText"></span><span id="browseGuestBar" class="browse-dogline__guest"> · <a id="browseAddDog" href="/it/?wizard=1" data-i18n="hp.guest.addDog">Aggiungi il tuo cane</a></span></p>
 </header>
 
 <main class="browse-design-wrap section-page-wrap">
@@ -290,8 +365,11 @@
       </label>
       <button type="button" id="browseSearchBtn" class="browse-search-submit" data-i18n="browse.search.go">Cerca</button>
     </div>
-    <!-- Country, Region and Valley sit in the row, as on Collections and the
-         signed-in home page; the rest of the narrowing is inside Filters. -->
+    <!-- One Area chip (owner, 3 Dec): it names the place chosen and opens
+         the Country, Region and Valley pickers. -->
+    <div class="browse-area-wrap" id="browseAreaWrap">
+      <button type="button" class="browse-chip" id="browseAreaBtn" aria-haspopup="true" aria-expanded="false" aria-controls="browseAreaPanel" aria-pressed="false"><span data-orma-icon="line:map-pin"></span><span id="browseAreaLabel" data-i18n="browse.area.all">Tutte le aree</span><svg class="browse-chip__caret" viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5l3 3 3-3"/></svg></button>
+      <div class="browse-area-panel" id="browseAreaPanel" hidden>
     <div class="browse-area-controls" id="browseAreaControls" role="group" aria-label="Scegli la zona del sentiero" data-i18n-aria-label="page.browseTrails.chooseTrailArea">
       <label class="browse-geo-group geo-filter-control" for="browseCountrySelect">
         <span class="browse-geo-label" data-i18n="browse.geo.country">Paese</span>
@@ -306,6 +384,16 @@
         <span class="area-select-shell"><select id="browseValleySelect" data-compact-label data-kicker-until-selected data-control-kicker="Valley" aria-label="Filtra i sentieri per valle" data-i18n-aria-label="browse.filters.filterValley"></select></span>
       </label>
     </div>
+      </div>
+    </div>
+    <!-- The short row (owner, 3 Dec): place, season, distance and trail
+         level stay in view; everything else is in Filters, and nothing is
+         listed in both. -->
+    <div class="browse-chiprow" id="browseChipRow">
+      <button type="button" class="browse-chip" id="browseSeasonChip" aria-pressed="true"><span data-orma-icon="line:season"></span><span data-i18n="browse.chip.goodNow">Adatti ora</span></button>
+      <div class="browse-chipmenu" data-chip-menu="distance"></div>
+      <div class="browse-chipmenu" data-chip-menu="level"></div>
+    </div>
     <div class="li-menuwrap" id="browseFiltersWrap">
         <button type="button" id="browseFiltersBtn" class="li-filt discovery-filter-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="browseFiltersMenu">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4"/></svg>
@@ -317,23 +405,20 @@
             <button type="button" id="browseFiltersReset" data-i18n="browse.filters.resetAll">Azzera tutto</button>
           </div>
           <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.quick">Filtri rapidi</div>
+            <div class="li-fsec" data-i18n="browse.filters.forDog">Per il tuo cane</div>
             <div class="browse-quick-filters" aria-label="Filtri rapidi per il cane" data-i18n-aria-label="browse.quick.aria">
-              <button type="button" class="browse-quick-filter" id="browseQuickShade" aria-pressed="false"><span data-dp-icon="shade" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.shade">Molta ombra</span></button>
-              <button type="button" class="browse-quick-filter" id="browseWater" aria-pressed="false" data-audit-label="Water point listed"><span data-dp-icon="water" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.water">Acqua</span></button>
-              <button type="button" class="browse-quick-filter" id="browseChairlifts" aria-pressed="false" data-audit-label="Chairlift-assisted routes" title="I percorsi che usano una seggiovia aperta sono nascosti per impostazione predefinita: possono essere fatali per un cane non abituato" data-i18n-title="browse.chairlifts.title"><span data-dp-icon="lifts" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.chairlifts.label">Includi percorsi con seggiovia</span></button>
-              <button type="button" class="browse-quick-filter" id="browseMultiDay" aria-pressed="false" data-audit-label="Multi-day routes" title="Mostra gli itinerari lunghi di più giorni (oltre 25 km)" data-i18n-title="browse.quick.multiDayTitle"><span data-dp-icon="hut" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.multiDay">Più giorni</span></button>
+              <button type="button" class="browse-quick-filter" id="browseQuickShade" aria-pressed="false"><span data-i18n="browse.quick.shade">Molta ombra</span></button>
+              <button type="button" class="browse-quick-filter" id="browseWater" aria-pressed="false" data-audit-label="Water point listed"><span data-i18n="browse.quick.water">Acqua</span></button>
             </div>
-          </div>
-          <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.distance">Distanza</div>
-            <div class="li-seg" id="brDistSeg"></div>
             <div class="li-fsec" data-i18n="browse.filters.minMatch">Abbinamento minimo</div>
             <div class="li-seg" id="brMatchSeg"></div>
           </div>
           <div class="browse-filter-group">
-            <div class="li-fsec" data-i18n="browse.filters.terrain">Livello del percorso</div>
-            <div class="li-seg" id="brTerrainSeg"></div>
+            <div class="li-fsec" data-i18n="browse.filters.include">Mostra anche</div>
+            <div class="browse-quick-filters">
+              <button type="button" class="browse-quick-filter" id="browseChairlifts" aria-pressed="false" data-audit-label="Chairlift-assisted routes" title="I percorsi che usano una seggiovia aperta sono nascosti per impostazione predefinita: possono essere fatali per un cane non abituato" data-i18n-title="browse.chairlifts.title"><span data-dp-icon="lifts" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.chairlifts.label">Includi percorsi con seggiovia</span></button>
+              <button type="button" class="browse-quick-filter" id="browseMultiDay" aria-pressed="false" data-audit-label="Multi-day routes" title="Mostra gli itinerari lunghi di più giorni (oltre 25 km)" data-i18n-title="browse.quick.multiDayTitle"><span data-dp-icon="hut" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.multiDay">Più giorni</span></button>
+            </div>
           </div>
           <button type="button" class="li-apply" id="browseFiltersApply" data-i18n="browse.filters.show">Mostra sentieri</button>
         </div>
@@ -422,8 +507,6 @@
       <button id="browseMapExpandBtn" type="button" class="map-expand-btn li-map-expand" aria-label="Ingrandisci la mappa" aria-expanded="false" data-i18n-aria-label="page.index.expandMap"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg> <span data-i18n="page.index.expandMap">Ingrandisci la mappa</span></button>
     </div>
     <div class="browse-list-pane">
-      <!-- What Compare does, feeds the tray at the bottom + compare.html -->
-      <aside class="browse-compare-note" data-i18n="page.browseTrails.decidingBetweenTrailsPickCompare"><b>Indeciso tra più sentieri?</b> Scegli <em>Confronta</em> su due o tre e mettiamo a confronto distanza, terreno, ombra, acqua e adattabilità al cane.</aside>
       <div class="browse-results-meta">
         <span id="browseResultCount" aria-live="polite"></span>
         <span class="browse-result-accessible" data-i18n="browse.trustNote">Le informazioni sui sentieri vengono dai dati della mappa e dalle fonti di ORMA.</span>
@@ -451,7 +534,6 @@
 <a href="/it/trails/altfasstal-to-wieserhuette.html" style="display:block;color:inherit;">Dall’Altfasstal alla Wieserhütte</a>
 <a href="/it/trails/andalo-tana-ermellino.html" style="display:block;color:inherit;">Andalo – Tana dell’Ermellino</a>
 <a href="/it/trails/anello-dei-colli.html" style="display:block;color:inherit;">Anello dei Colli</a>
-<a href="/it/trails/anello-dei-faggi.html" style="display:block;color:inherit;">Anello dei Faggi</a>
 <a href="/it/trails/anello-dei-forti.html" style="display:block;color:inherit;">Anello dei Forti</a>
 <a href="/it/trails/anello-dei-pradi.html" style="display:block;color:inherit;">Anello dei Pradi</a>
 <a href="/it/trails/anello-del-bosco.html" style="display:block;color:inherit;">Anello del Bosco</a>
@@ -467,12 +549,15 @@
 <a href="/it/trails/antermoia-colac-rina.html" style="display:block;color:inherit;">Da Antermoia a Rina</a>
 <a href="/it/trails/anton-schwingshackl-weg.html" style="display:block;color:inherit;">Anton Schwingshackl Weg</a>
 <a href="/it/trails/archeopfad-brixen.html" style="display:block;color:inherit;">Archeopfad Brixen</a>
+<a href="/it/trails/archeton-to-ceresera-cansiglio-forest.html" style="display:block;color:inherit;">Da Archeton a Ceresera nella Foresta del Cansiglio</a>
 <a href="/it/trails/astragal-villa-bosco-secolare.html" style="display:block;color:inherit;">Da Astragal a Villa attraverso il bosco antico</a>
 <a href="/it/trails/aussergsell-innergsell-loop.html" style="display:block;color:inherit;">Anello Außergsell – Innergsell</a>
 <a href="/it/trails/bastione-santa-maria-maddalena-riva-del-garda.html" style="display:block;color:inherit;">Bastione, Santa Maria Maddalena e Foci di San Giacomo</a>
 <a href="/it/trails/birmehlweg-sentiero-birmehl.html" style="display:block;color:inherit;">Birmehlweg - Sentiero Birmehl</a>
 <a href="/it/trails/bivacco-malga-baselga.html" style="display:block;color:inherit;">Bivacco Malga Baselga</a>
 <a href="/it/trails/bloseggweg-loop-schenna.html" style="display:block;color:inherit;">Anello del Bloseggweg da Schenna</a>
+<a href="/it/trails/bocca-dei-vaioni-dalle-viote-del-bondone.html" style="display:block;color:inherit;">Bocca dei Vaioni dalle Viote del Bondone</a>
+<a href="/it/trails/giro-del-belvedere-boniprati.html" style="display:block;color:inherit;">Giro del Belvedere: Boniprati e Malga Baite</a>
 <a href="/it/trails/borest-pisciadu-waterfall.html" style="display:block;color:inherit;">Borest – cascata del Pisciadú</a>
 <a href="/it/trails/brach-pieve-di-marebbe.html" style="display:block;color:inherit;">Da Brach a Pieve di Marebbe</a>
 <a href="/it/trails/brandis-waalweg-lana.html" style="display:block;color:inherit;">Brandis-Waalweg, da Lana alla cascata di Brandis</a>
@@ -485,9 +570,12 @@
 <a href="/it/trails/castello-di-andraz.html" style="display:block;color:inherit;">Al Castello di Andraz, andata e ritorno</a>
 <a href="/it/trails/castello-di-botestagno.html" style="display:block;color:inherit;">Castello di Botestagno</a>
 <a href="/it/trails/cavalese-panoramic-walk.html" style="display:block;color:inherit;">Cavalese - Passeggiata panoramica</a>
+<a href="/it/trails/chegul-passo-cimirlo-marzola.html" style="display:block;color:inherit;">Anello del Chegul dal Passo Cimirlo</a>
 <a href="/it/trails/cima-gogna-zamberlan.html" style="display:block;color:inherit;">Da Cima Gogna a Zamberlan</a>
+<a href="/it/trails/cima-marzola-dal-rifugio-maranza.html" style="display:block;color:inherit;">Cima Marzola dal Rifugio Maranza</a>
 <a href="/it/trails/cimabanche-plaetzwiese.html" style="display:block;color:inherit;">Cimabanche – Plätzwiese</a>
 <a href="/it/trails/cinque-torri-three-refuges-assisted-circuit.html" style="display:block;color:inherit;">Giro dei tre rifugi alle Cinque Torri, con la seggiovia</a>
+<a href="/it/trails/hofern-circular-walk-kiens.html" style="display:block;color:inherit;">Escursione circolare a Corti</a>
 <a href="/it/trails/cogolo-santa-lucia.html" style="display:block;color:inherit;">Da Cogolo alla chiesa di Santa Lucia</a>
 <a href="/it/trails/varena-spianez-loop.html" style="display:block;color:inherit;">Col passeggino tra Varena e Spianez</a>
 <a href="/it/trails/col-raiser-seceda.html" style="display:block;color:inherit;">Col Raiser – Seceda</a>
@@ -516,6 +604,7 @@
 <a href="/it/trails/dorfrundweg-niedertal.html" style="display:block;color:inherit;">Dorfrundweg Niedertal</a>
 <a href="/it/trails/dorfrundweg-rasen.html" style="display:block;color:inherit;">Dorfrundweg Rasen</a>
 <a href="/it/trails/dorfrundweg-st-sigmund.html" style="display:block;color:inherit;">Dorfrundweg St. Sigmund</a>
+<a href="/it/trails/earth-pyramids-platten-percha.html" style="display:block;color:inherit;">Piramidi di terra di Plata</a>
 <a href="/it/trails/sotecordes.html" style="display:block;color:inherit;">Escursione di Sotecordes</a>
 <a href="/it/trails/familienrundweg.html" style="display:block;color:inherit;">Familienrundweg</a>
 <a href="/it/trails/fane-alm-to-brixner-huette.html" style="display:block;color:inherit;">Dalla Fane Alm alla Brixner Hütte</a>
@@ -529,13 +618,16 @@
 <a href="/it/trails/fort-mitterberg-helmhanghuette.html" style="display:block;color:inherit;">Fort Mitterberg – Helmhanghütte</a>
 <a href="/it/trails/forte-delle-benne-levico-terme.html" style="display:block;color:inherit;">Forte delle Benne sopra Levico Terme</a>
 <a href="/it/trails/forte-strino-malga-verniana-saviana.html" style="display:block;color:inherit;">Da Forte Strino a Malga Verniana e Malga Saviana</a>
+<a href="/it/trails/masi-di-cavalese-malga-salanzada-cascata-di-cavalese.html" style="display:block;color:inherit;">Da Masi di Cavalese alla Cascata di Cavalese per Malga Salanzada</a>
 <a href="/it/trails/nosellari-lago-di-lavarone.html" style="display:block;color:inherit;">Da Nosellari al Lago di Lavarone</a>
 <a href="/it/trails/forte-sommo-alto-passo-sommo.html" style="display:block;color:inherit;">Da Passo Sommo al Forte Sommo Alto</a>
+<a href="/it/trails/st-sigmund-kiens-issinger-weiher-and-back.html" style="display:block;color:inherit;">Da San Sigismondo al Lago d’Issengo</a>
+<a href="/it/trails/malga-bissina-lago-di-campo-passo-campo.html" style="display:block;color:inherit;">Dalla diga di Malga Bissina al Passo Campo per il Lago di Campo</a>
+<a href="/it/trails/vi-open-air-museum-goma-pass-and-back.html" style="display:block;color:inherit;">Da Vì al Passo Göma</a>
 <a href="/it/trails/castel-thun-ton.html" style="display:block;color:inherit;">Da Vigo di Ton a Castel Thun</a>
 <a href="/it/trails/furnacia-la-crusc.html" style="display:block;color:inherit;">Furnacia – La Crusc</a>
 <a href="/it/trails/percorso-geologico-val-di-rabbi.html" style="display:block;color:inherit;">Percorso geologico in Val di Rabbi</a>
-<a href="/it/trails/geotrail-bula-pufels-bulla-osm-11814834.html" style="display:block;color:inherit;">Geotrail Bula - Pufels - Bulla</a>
-<a href="/it/trails/geotrail-bula-pufels-bulla.html" style="display:block;color:inherit;">Geotrail Bula / Pufels / Bulla</a>
+<a href="/it/trails/geotrail-bula-pufels-bulla.html" style="display:block;color:inherit;">Geotrail Bula - Pufels - Bulla</a>
 <a href="/it/trails/cavalese-castello-di-fiemme-loop.html" style="display:block;color:inherit;">Giro ad anello Cavalese - Castello di Fiemme</a>
 <a href="/it/trails/giro-dei-capitelli-kapellenrunde.html" style="display:block;color:inherit;">Giro dei Capitelli - Kapellenrunde</a>
 <a href="/it/trails/giro-dei-ponti-noce-mezzolombardo.html" style="display:block;color:inherit;">Giro dei Ponti lungo il Noce</a>
@@ -572,6 +664,7 @@
 <a href="/it/trails/sentiero-vecchi-mestieri-grumes.html" style="display:block;color:inherit;">Il Sentiero dei vecchi mestieri – da Grumes</a>
 <a href="/it/trails/innichen-haselsberg-toblach.html" style="display:block;color:inherit;">Innichen – Haselsberg – Toblach</a>
 <a href="/it/trails/innichen-waldkapelle-sexten.html" style="display:block;color:inherit;">Innichen – Waldkapelle – Sexten</a>
+<a href="/it/trails/paese-fantasma-ischiazza-da-pradel.html" style="display:block;color:inherit;">Il paese fantasma di Ischiazza da Pradel</a>
 <a href="/it/trails/javre-pelugo-cycle-path-loop.html" style="display:block;color:inherit;">Anello sulla ciclabile Javrè – Pelugo</a>
 <a href="/it/trails/jolanda-baita-messnerjoch.html" style="display:block;color:inherit;">Da Jolanda alla Baita Messnerjoch</a>
 <a href="/it/trails/kaiserstein-baita-masare.html" style="display:block;color:inherit;">Da Kaiserstein alla Baita Masarè</a>
@@ -580,7 +673,6 @@
 <a href="/it/trails/kastelruth-bear-trap-loop.html" style="display:block;color:inherit;">Anello della trappola per orsi di Kastelruth</a>
 <a href="/it/trails/kirchensteig.html" style="display:block;color:inherit;">Kirchensteig</a>
 <a href="/it/trails/kleine-schlossrunde.html" style="display:block;color:inherit;">Kleine Schlossrunde</a>
-<a href="/it/trails/kofelrunde.html" style="display:block;color:inherit;">Kofelrunde</a>
 <a href="/it/trails/kranterrunde.html" style="display:block;color:inherit;">Kranterrunde</a>
 <a href="/it/trails/kulturwanderweg-peter-mitterhofer.html" style="display:block;color:inherit;">Kulturwanderweg Peter Mitterhofer</a>
 <a href="/it/trails/scalata-alle-malghette.html" style="display:block;color:inherit;">La “scalata” alle Malghette</a>
@@ -595,11 +687,15 @@
 <a href="/it/trails/lago-di-braies-gruenwaldalm.html" style="display:block;color:inherit;">Lago di Braies – Grünwaldalm</a>
 <a href="/it/trails/lago-di-braies-seeweg-circuit.html" style="display:block;color:inherit;">Giro del Lago di Braies (Seeweg)</a>
 <a href="/it/trails/lago-di-carezza-loop.html" style="display:block;color:inherit;">Anello del Lago di Carezza</a>
+<a href="/it/trails/lago-di-erdemolo-palu-del-fersina.html" style="display:block;color:inherit;">Lago di Erdemolo da Palù del Fersina</a>
 <a href="/it/trails/lago-juribrutto-malga-vallazza.html" style="display:block;color:inherit;">Lago di Juribrutto da Malga Vallazza</a>
 <a href="/it/trails/lago-di-molveno-loop.html" style="display:block;color:inherit;">Anello del Lago di Molveno</a>
 <a href="/it/trails/lago-di-nambino-walk.html" style="display:block;color:inherit;">Lago di Nambino</a>
 <a href="/it/trails/lago-di-sorapis-trail.html" style="display:block;color:inherit;">Sentiero del Lago di Sorapis</a>
 <a href="/it/trails/lago-di-tenno-canale.html" style="display:block;color:inherit;">Dal Lago di Tenno a Canale</a>
+<a href="/it/trails/lago-di-tret-giro-del-lago-plazze.html" style="display:block;color:inherit;">Giro del Lago di Tret da Plazze di Tret</a>
+<a href="/it/trails/lago-di-tret-anello-tret.html" style="display:block;color:inherit;">Anello del Lago di Tret da Tret</a>
+<a href="/it/trails/lago-di-valda-torbiera-da-valda.html" style="display:block;color:inherit;">La torbiera del Lago di Valda da Valda</a>
 <a href="/it/trails/lago-ritorto.html" style="display:block;color:inherit;">Lago Ritorto</a>
 <a href="/it/trails/lake-bergsee-from-burgeis.html" style="display:block;color:inherit;">Il Bergsee da Burgeis</a>
 <a href="/it/trails/lake-carezza-to-stadlalm.html" style="display:block;color:inherit;">Dal Lago di Carezza alla Stadlalm</a>
@@ -619,12 +715,13 @@
 <a href="/it/trails/maiser-waalweg.html" style="display:block;color:inherit;">Maiser Waalweg</a>
 <a href="/it/trails/maistatt-loop-niederdorf.html" style="display:block;color:inherit;">Anello di Maistatt</a>
 <a href="/it/trails/malga-aloch-pozza.html" style="display:block;color:inherit;">Malga Aloch e Masc Aloch</a>
-<a href="/it/trails/malga-fraul-belvedere-anterivo.html" style="display:block;color:inherit;">Malga Fraul e il belvedere su Anterivo</a>
 <a href="/it/trails/malga-frommer-ochsenhuette.html" style="display:block;color:inherit;">Da Malga Frommer alla Baita Ochsenhütte</a>
+<a href="/it/trails/malga-masi-fravort-rifugio-erterle.html" style="display:block;color:inherit;">Malga Masi e la dorsale del Fravort dal Rifugio Erterle</a>
 <a href="/it/trails/malga-ra-stua.html" style="display:block;color:inherit;">Malga Ra Stua</a>
 <a href="/it/trails/malga-strino.html" style="display:block;color:inherit;">Malga Strino</a>
 <a href="/it/trails/marilleva-1400-malga-alta-fazzon.html" style="display:block;color:inherit;">Marilleva 1400 – Malga Alta di Fazzon</a>
 <a href="/it/trails/marlinger-waalweg.html" style="display:block;color:inherit;">Marlinger Waalweg</a>
+<a href="/it/trails/marmot-trail-gruensee-hofern.html" style="display:block;color:inherit;">Sentiero delle marmotte al Lago Verde</a>
 <a href="/it/trails/martinsweg.html" style="display:block;color:inherit;">Martinsweg</a>
 <a href="/it/trails/masi-comunicanti-capriana.html" style="display:block;color:inherit;">Masi Comunicanti</a>
 <a href="/it/trails/hoehenweg-texelbahn-to-unterstell.html" style="display:block;color:inherit;">Meraner Höhenweg dalla Texelbahn a Unterstell</a>
@@ -633,13 +730,17 @@
 <a href="/it/trails/molin-de-pezol.html" style="display:block;color:inherit;">Molin de Pèzol</a>
 <a href="/it/trails/monclassico-presson-sundials.html" style="display:block;color:inherit;">Monclassico e Presson, i paesi delle meridiane</a>
 <a href="/it/trails/mont-seuc-to-sporthotel-sonne.html" style="display:block;color:inherit;">Da Mont Sëuc allo Sporthotel Sonne</a>
+<a href="/it/trails/monte-casale-le-quadre-comano.html" style="display:block;color:inherit;">Monte Casale da Le Quadre</a>
 <a href="/it/trails/monte-corno-busa-dei-capitani-nago.html" style="display:block;color:inherit;">Monte Corno e la Busa dei Capitani sopra Nago</a>
+<a href="/it/trails/monte-corno-battisti-trambileno.html" style="display:block;color:inherit;">Monte Corno Battisti dal parcheggio del Sassom</a>
+<a href="/it/trails/monte-macaion-malga-di-fondo.html" style="display:block;color:inherit;">Anello del Monte Macaion da Malga di Fondo</a>
 <a href="/it/trails/monte-spinale-rifugio-graffer.html" style="display:block;color:inherit;">Monte Spinale – Rifugio Graffer</a>
 <a href="/it/trails/moos-helm.html" style="display:block;color:inherit;">Moos – Helm</a>
 <a href="/it/trails/moso-monte-arnese.html" style="display:block;color:inherit;">Da Moos al Monte Arnese (Hornischeck)</a>
 <a href="/it/trails/mortisa-grotte-di-volpera.html" style="display:block;color:inherit;">Mortisa e le Grotte di Volpera</a>
 <a href="/it/trails/muehlbach-to-spinges.html" style="display:block;color:inherit;">Da Mühlbach a Spinges</a>
 <a href="/it/trails/muhlenweg.html" style="display:block;color:inherit;">Mühlenweg</a>
+<a href="/it/trails/percorso-multisensoriale-centrale-lago-delle-buse.html" style="display:block;color:inherit;">Percorso multisensoriale da Centrale al Lago delle Buse</a>
 <a href="/it/trails/natur-und-kulturweg.html" style="display:block;color:inherit;">Natur- und Kulturweg</a>
 <a href="/it/trails/naturerlebnispfad-sand-in-taufers.html" style="display:block;color:inherit;">Naturerlebnispfad Sand in Taufers</a>
 <a href="/it/trails/naturerlebnispfad-zans.html" style="display:block;color:inherit;">Naturerlebnispfad Zans</a>
@@ -648,7 +749,6 @@
 <a href="/it/trails/niederdorf-lanaweg-loop.html" style="display:block;color:inherit;">Anello Niederdorf – Lanaweg</a>
 <a href="/it/trails/niederdorf-mooskirche.html" style="display:block;color:inherit;">Niederdorf – Mooskirche</a>
 <a href="/it/trails/noerderberg-alms-loop-naturns.html" style="display:block;color:inherit;">Anello delle malghe del Nörderberg, Naturns</a>
-<a href="/it/trails/nossingbuhel.html" style="display:block;color:inherit;">Nössingbühel</a>
 <a href="/it/trails/oberkirn-to-verdins-via-prenn.html" style="display:block;color:inherit;">Da Oberkirn a Verdins per Prenn e Untertall</a>
 <a href="/it/trails/olang-welsberg-reservoir-path.html" style="display:block;color:inherit;">Da Olang a Welsberg lungo il bacino</a>
 <a href="/it/trails/ortise-malga-stabli.html" style="display:block;color:inherit;">Ortisè – Malga Stabli</a>
@@ -673,6 +773,7 @@
 <a href="/it/trails/rio-gambis-cavalese.html" style="display:block;color:inherit;">Passeggiata insolita lungo il Rio Gambis</a>
 <a href="/it/trails/ciajeole-malga-roncac-moena.html" style="display:block;color:inherit;">Passi nella storia: da Ciajeole a Malga Roncac</a>
 <a href="/it/trails/cimabanche-forcella-lerosa.html" style="display:block;color:inherit;">Da Passo Cimabanche a Forcella Lerosa</a>
+<a href="/it/trails/passo-cinque-croci-val-campelle.html" style="display:block;color:inherit;">Passo Cinque Croci da Ponte Conseria</a>
 <a href="/it/trails/costalunga-to-lake-carezza.html" style="display:block;color:inherit;">Da Passo Costalunga al Lago di Carezza</a>
 <a href="/it/trails/passo-duran-rifugio-carestiato.html" style="display:block;color:inherit;">Escursione al Rifugio Carestiato</a>
 <a href="/it/trails/passo-giau-to-rifugio-nuvolau.html" style="display:block;color:inherit;">Da Passo Giau al Rifugio Nuvolau</a>
@@ -710,8 +811,10 @@
 <a href="/it/trails/resciesa-brogles.html" style="display:block;color:inherit;">Resciesa – Brogles</a>
 <a href="/it/trails/resciesa-summit-loop.html" style="display:block;color:inherit;">Anello della cima del Resciesa</a>
 <a href="/it/trails/fazzon-lago-dei-caprioli.html" style="display:block;color:inherit;">Rifugio Fazzon – Lago dei Caprioli</a>
+<a href="/it/trails/rifugio-maranza-bindesi-trento.html" style="display:block;color:inherit;">Rifugio Maranza dal Rifugio Bindesi</a>
 <a href="/it/trails/rifugio-segantini-loop.html" style="display:block;color:inherit;">Anello del Rifugio Segantini</a>
 <a href="/it/trails/sesvenna-hut-to-malles.html" style="display:block;color:inherit;">Dal Rifugio Sesvenna a Mals</a>
+<a href="/it/trails/rifugio-sette-selle-palu-del-fersina.html" style="display:block;color:inherit;">Rifugio Sette Selle da Palù del Fersina</a>
 <a href="/it/trails/rifugio-stavel-denza.html" style="display:block;color:inherit;">Rifugio Stavel – Francesco Denza</a>
 <a href="/it/trails/roda-de-armentara.html" style="display:block;color:inherit;">Roda de Armentara</a>
 <a href="/it/trails/roda-de-cherz.html" style="display:block;color:inherit;">Roda de Cherz</a>
@@ -726,11 +829,9 @@
 <a href="/it/trails/rundweg-langfenn.html" style="display:block;color:inherit;">Rundweg Langfenn</a>
 <a href="/it/trails/rundweg-laugen-elvas.html" style="display:block;color:inherit;">Rundweg Laugen Elvas</a>
 <a href="/it/trails/rundweg-montiggler-seen.html" style="display:block;color:inherit;">Rundweg Montiggler Seen</a>
-<a href="/it/trails/rundweg-olberg.html" style="display:block;color:inherit;">Rundweg Ölberg</a>
 <a href="/it/trails/rundweg-peitlerkofel.html" style="display:block;color:inherit;">Rundweg Peitlerkofel</a>
 <a href="/it/trails/rundweg-reischach.html" style="display:block;color:inherit;">Rundweg Reischach</a>
 <a href="/it/trails/rundweg-salla.html" style="display:block;color:inherit;">Rundweg Salla</a>
-<a href="/it/trails/rundweg-schmieden.html" style="display:block;color:inherit;">Rundweg Schmieden</a>
 <a href="/it/trails/rundweg-st-magdalena.html" style="display:block;color:inherit;">Rundweg St. Magdalena</a>
 <a href="/it/trails/sagenweg-sentiero-delle-leggende.html" style="display:block;color:inherit;">Sagenweg - Sentiero delle leggende</a>
 <a href="/it/trails/san-cassiano-pralongia-corvara.html" style="display:block;color:inherit;">San Cassiano – Pralongiá – Corvara</a>
@@ -755,8 +856,6 @@
 <a href="/it/trails/sentiero-del-rio-torto-monterovere.html" style="display:block;color:inherit;">SAT E299 lungo il Rio Torto da Monterovere</a>
 <a href="/it/trails/schluderbach-duerrensteinhuette.html" style="display:block;color:inherit;">Schluderbach – Dürrensteinhütte</a>
 <a href="/it/trails/schnalswaal-kastelbell-to-staben.html" style="display:block;color:inherit;">Schnalswaal, da Kastelbell a Staben</a>
-<a href="/it/trails/schorgaurunde.html" style="display:block;color:inherit;">Schörgaurunde</a>
-<a href="/it/trails/schwalbenwandrunde.html" style="display:block;color:inherit;">Schwalbenwandrunde</a>
 <a href="/it/trails/seceda-ridge-trail.html" style="display:block;color:inherit;">Sentiero di cresta del Seceda</a>
 <a href="/it/trails/seceda-via-rifugio-firenze.html" style="display:block;color:inherit;">Seceda passando per il Rifugio Firenze</a>
 <a href="/it/trails/seerundweg.html" style="display:block;color:inherit;">Seerundweg</a>
@@ -799,23 +898,27 @@
 <a href="/it/trails/taser-hoehenweg-haashof-schenna.html" style="display:block;color:inherit;">Taser Höhenweg fino all’Haashof, Schenna</a>
 <a href="/it/trails/aschbach-st-vigil-terrainkur-1.html" style="display:block;color:inherit;">Sentiero Terrainkur 1, da Aschbach a St. Vigil</a>
 <a href="/it/trails/altfasstal-wieserhuette-winter.html" style="display:block;color:inherit;">La Valle Altafossa fino al Rifugio Wieser d’inverno</a>
-<a href="/it/trails/anterselva-di-mezzo-alta-via-malga-berger.html" style="display:block;color:inherit;">L’anello dell’Alta Via di Anterselva di Mezzo</a>
 <a href="/it/trails/castagneti-di-darzo-storo.html" style="display:block;color:inherit;">I castagneti di Darzo</a>
 <a href="/it/trails/anello-del-colle-di-tenna.html" style="display:block;color:inherit;">Anello del Colle di Tenna</a>
 <a href="/it/trails/carezza-elisabeth-promenade-winter.html" style="display:block;color:inherit;">La Passeggiata Elisabetta a Carezza d’inverno</a>
 <a href="/it/trails/trincee-nagia-grom-mori.html" style="display:block;color:inherit;">Le trincee della Grande Guerra sul Nagià Grom</a>
+<a href="/it/trails/percorso-forra-del-lupo-da-zencheri.html" style="display:block;color:inherit;">Il percorso della Forra del Lupo da Zencheri</a>
 <a href="/it/trails/monte-brione-forts-riva-del-garda.html" style="display:block;color:inherit;">I forti del Monte Brione sopra Riva del Garda</a>
 <a href="/it/trails/gais-waalweg-loop.html" style="display:block;color:inherit;">Anello del sentiero della roggia di Gais</a>
+<a href="/it/trails/eremo-e-lago-di-san-colombano.html" style="display:block;color:inherit;">Eremo e Lago di San Colombano</a>
 <a href="/it/trails/kienberg-legends-loop.html" style="display:block;color:inherit;">Anello delle leggende del Kienberg</a>
 <a href="/it/trails/ledro-trek-low-pieve-mezzolago-loop.html" style="display:block;color:inherit;">Il Ledro Trek Low da Pieve a Mezzolago</a>
 <a href="/it/trails/madonna-del-feles-parco-delle-fratte.html" style="display:block;color:inherit;">Il percorso della Madonna del Feles nel Parco delle Fratte</a>
+<a href="/it/trails/altopiano-di-vezzena-anello-del-verle.html" style="display:block;color:inherit;">Giro delle malghe attorno al Verle sull’Altopiano di Vezzena</a>
+<a href="/it/trails/alta-val-calamento-malga-cagnon.html" style="display:block;color:inherit;">Le malghe dell’alta Val Calamento, da Malga Valtrighetta</a>
+<a href="/it/trails/lungo-la-storia-del-baldo-da-polsa.html" style="display:block;color:inherit;">Lungo la storia del Baldo da Polsa: Corno della Paura e Monte Vignola</a>
 <a href="/it/trails/anello-pomarolo-savignano.html" style="display:block;color:inherit;">L’anello Pomarolo–Savignano</a>
+<a href="/it/trails/riserva-naturale-fontanazzo-selva-di-grigno.html" style="display:block;color:inherit;">Gli stagni della Riserva naturale del Fontanazzo a Selva di Grigno</a>
 <a href="/it/trails/cascata-rio-bianco-stenico.html" style="display:block;color:inherit;">La Cascata del Rio Bianco e il BoscoArteStenico</a>
 <a href="/it/trails/roggia-di-calavino.html" style="display:block;color:inherit;">La Roggia di Calavino</a>
 <a href="/it/trails/sentiero-dell-olivo-arco.html" style="display:block;color:inherit;">Il Sentiero dell’Olivo ad Arco</a>
 <a href="/it/trails/strada-dei-pescatori-lago-di-levico.html" style="display:block;color:inherit;">La Strada dei Pescatori al Lago di Levico</a>
 <a href="/it/trails/anello-tre-rifugi-ra-stua.html" style="display:block;color:inherit;">Anello dei tre rifugi da Malga Ra Stua</a>
-<a href="/it/trails/timpfler-rundweg.html" style="display:block;color:inherit;">Timpfler Rundweg</a>
 <a href="/it/trails/tione-bolbeno-madonna-del-lares.html" style="display:block;color:inherit;">Tione – Bolbeno – Madonna del Lares</a>
 <a href="/it/trails/cascata-di-tret-punto-panoramico.html" style="display:block;color:inherit;">Al punto panoramico della Cascata di Tret</a>
 <a href="/it/trails/toblach-lago-di-dobbiaco.html" style="display:block;color:inherit;">Toblach – Lago di Dobbiaco</a>
@@ -834,7 +937,11 @@
 <a href="/it/trails/umes-hofer-alpl-malga-tuff.html" style="display:block;color:inherit;">Anello di Umes, Hofer Alpl e Malga Tuff</a>
 <a href="/it/trails/umser-rundweg-ums.html" style="display:block;color:inherit;">Sentiero circolare di Umes</a>
 <a href="/it/trails/albiano-lago-di-santa-colomba.html" style="display:block;color:inherit;">Salendo al Lago di Santa Colomba da Albiano</a>
+<a href="/it/trails/piramidi-di-segonzano-terrazzo-panoramico.html" style="display:block;color:inherit;">Al terrazzo panoramico sulle Piramidi di Segonzano</a>
+<a href="/it/trails/rifugio-caldenave-val-campelle.html" style="display:block;color:inherit;">Dalla Val Campelle al Rifugio Caldenave</a>
+<a href="/it/trails/val-d-algone-malga-nambi-malga-movlina.html" style="display:block;color:inherit;">Val d’Algone: da Malga Nambi a Malga Movlina</a>
 <a href="/it/trails/val-d-anna.html" style="display:block;color:inherit;">Val d’Anna</a>
+<a href="/it/trails/val-di-cembra-coast-to-coast.html" style="display:block;color:inherit;">Val di Cembra coast to coast</a>
 <a href="/it/trails/val-di-fumo-malga-bissina-rifugio.html" style="display:block;color:inherit;">Val di Fumo: dalla diga di Malga Bissina al Rifugio Val di Fumo</a>
 <a href="/it/trails/val-di-funes-panorama-trail.html" style="display:block;color:inherit;">Sentiero panoramico della Val di Funes</a>
 <a href="/it/trails/val-genova-cascate-nardis-lares.html" style="display:block;color:inherit;">Val Genova: dalla Cascata Nardis alle Cascate di Lares</a>
@@ -842,6 +949,7 @@
 <a href="/it/trails/oberolang-alte-goste.html" style="display:block;color:inherit;">Da Valdaora di Sopra all’Alte Goste</a>
 <a href="/it/trails/niederolang-bad-bergfall.html" style="display:block;color:inherit;">Da Valdaora di Sotto a Bad Bergfall</a>
 <a href="/it/trails/valina-amola-segantini-cornisello.html" style="display:block;color:inherit;">Valina d’Amola – Segantini – Cornisello</a>
+<a href="/it/trails/valley-floor-path-gais-uttenheim-and-back.html" style="display:block;color:inherit;">Sentiero di fondovalle da Gais verso Molini</a>
 <a href="/it/trails/vallunga.html" style="display:block;color:inherit;">Vallunga</a>
 <a href="/it/trails/valser-rundweg.html" style="display:block;color:inherit;">Valser Rundweg</a>
 <a href="/it/trails/via-crucis-santa-cristina.html" style="display:block;color:inherit;">Via Crucis, Santa Cristina</a>
@@ -859,7 +967,6 @@
 <a href="/it/trails/albanne.html" style="display:block;color:inherit;">Albanne</a>
 <a href="/it/trails/albannette-petite-boucle.html" style="display:block;color:inherit;">Albannette petite boucle</a>
 <a href="/it/trails/au-fil-de-l-arvan.html" style="display:block;color:inherit;">Au fil de l'Arvan</a>
-<a href="/it/trails/au-pied-du-roc-d-enfer.html" style="display:block;color:inherit;">Au pied du Roc d'Enfer</a>
 <a href="/it/trails/balade-du-plateau-d-assy-au-lac-vert.html" style="display:block;color:inherit;">Balade du Plateau d'Assy au Lac Vert</a>
 <a href="/it/trails/beaumollard.html" style="display:block;color:inherit;">Beaumollard</a>
 <a href="/it/trails/belavoine-cernix-to-paravy.html" style="display:block;color:inherit;">Strada di Bel’Avoine, da Le Cernix a Paravy</a>
@@ -872,6 +979,7 @@
 <a href="/it/trails/boucle-du-taillefer.html" style="display:block;color:inherit;">Boucle du Taillefer</a>
 <a href="/it/trails/chalets-brules-crest-voland.html" style="display:block;color:inherit;">Pista d’alpeggio dei Chalets Brûlés, Crest-Voland</a>
 <a href="/it/trails/chalets-de-doran-loop-from-plan-chevallier.html" style="display:block;color:inherit;">Anello degli Chalets de Doran da Plan Chevallier</a>
+<a href="/it/trails/chatillon-sur-cluses-to-cluses-and-back.html" style="display:block;color:inherit;">Da Châtillon-sur-Cluses giù a Cluses e ritorno</a>
 <a href="/it/trails/chemin-des-diligences.html" style="display:block;color:inherit;">Chemin des Diligences</a>
 <a href="/it/trails/circuit-beatrice-de-savoie.html" style="display:block;color:inherit;">Circuit Béatrice de Savoie</a>
 <a href="/it/trails/circuit-de-la-comtesse-cecile.html" style="display:block;color:inherit;">Circuit de la Comtesse Cécile</a>
@@ -912,7 +1020,6 @@
 <a href="/it/trails/le-tour-des-hameaux-de-montandre-champessuit-et-grenis.html" style="display:block;color:inherit;">Le tour des hameaux de Montandré, Champessuit et Grenis</a>
 <a href="/it/trails/les-charmes-de-seythenex-loop.html" style="display:block;color:inherit;">Anello di Les Charmes de Seythenex</a>
 <a href="/it/trails/les-marais-d-albens.html" style="display:block;color:inherit;">Les Marais d'Albens</a>
-<a href="/it/trails/marmottes.html" style="display:block;color:inherit;">Marmottes</a>
 <a href="/it/trails/montbenoit-and-la-barme-loop-from-saint-pierre-dalbigny.html" style="display:block;color:inherit;">Anello di Montbenoit e La Barme da Saint-Pierre-d’Albigny</a>
 <a href="/it/trails/ombres-sur-l-alpage.html" style="display:block;color:inherit;">Ombres sur l'Alpage</a>
 <a href="/it/trails/plateau-des-pres-by-la-balme-from-notre-dame-de-la-gorge.html" style="display:block;color:inherit;">Plateau des Prés per La Balme da Notre-Dame-de-la-Gorge</a>
@@ -923,9 +1030,7 @@
 <a href="/it/trails/sentier-des-buis.html" style="display:block;color:inherit;">Sentier des Buis</a>
 <a href="/it/trails/sentier-des-ecureuils.html" style="display:block;color:inherit;">Sentier des Écureuils</a>
 <a href="/it/trails/sentier-des-patriotes.html" style="display:block;color:inherit;">Sentier des Patriotes</a>
-<a href="/it/trails/sentier-du-four.html" style="display:block;color:inherit;">Sentier du Four</a>
 <a href="/it/trails/sentier-eco-sylve-de-poingt-ravier.html" style="display:block;color:inherit;">Sentier éco-sylve de Poingt-Ravier</a>
-<a href="/it/trails/sentier-pedestre-des-graniteurs.html" style="display:block;color:inherit;">Sentier pédestre des Graniteurs</a>
 <a href="/it/trails/val-pelouse-crest-path-perriere-refuge.html" style="display:block;color:inherit;">Sentiero di cresta di Val Pelouse e rifugio della Perrière</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Alpi francesi, Francia</p>
 <a href="/it/trails/alpage-des-cloutons-loop-saint-honore-1500.html" style="display:block;color:inherit;">Anello dell’Alpage des Cloutons da Saint-Honoré 1500</a>
@@ -963,6 +1068,7 @@
 <a href="/it/trails/brunate-churches-loop.html" style="display:block;color:inherit;">Anello delle chiese di Brunate</a>
 <a href="/it/trails/campo-moro-passo-di-campagneda.html" style="display:block;color:inherit;">Da Campo Moro al Passo di Campagneda</a>
 <a href="/it/trails/caglio-campoe-cassina-enco.html" style="display:block;color:inherit;">Da Campoè a Cassina Enco</a>
+<a href="/it/trails/case-di-viso-scursai-loop-pezzo.html" style="display:block;color:inherit;">Case di Viso e anello degli Scursai da Pezzo</a>
 <a href="/it/trails/caslino-derba-and-the-lambro.html" style="display:block;color:inherit;">Caslino d’Erba e il Lambro</a>
 <a href="/it/trails/chiareggio-rifugi-porro-ventina.html" style="display:block;color:inherit;">Da Chiareggio ai rifugi Porro e Ventina</a>
 <a href="/it/trails/cima-rest-formaggio-tombea-magasa.html" style="display:block;color:inherit;">Cima Rest, dove nasce il formaggio Tombea, andata e ritorno</a>
@@ -975,7 +1081,6 @@
 <a href="/it/trails/montevecchia-hills-loop-cernusco-station.html" style="display:block;color:inherit;">Anello delle colline di Montevecchia dalla stazione di Cernusco</a>
 <a href="/it/trails/nesso-budanchen-waterfall-loop.html" style="display:block;color:inherit;">Da Nesso alla cascata di Budanchen</a>
 <a href="/it/trails/passo-del-giovo-rifugio-sommafiume.html" style="display:block;color:inherit;">Dal Passo del Giovo al Rifugio Sommafiume</a>
-<a href="/it/trails/pognana-lario-sculpture-walk.html" style="display:block;color:inherit;">Passeggiata delle sculture di Pognana Lario</a>
 <a href="/it/trails/piani-di-artavaggio-reggetto.html" style="display:block;color:inherit;">Da Reggetto ai Piani di Artavaggio, andata e ritorno</a>
 <a href="/it/trails/rifugio-bozzi-case-di-viso-ponte-di-legno.html" style="display:block;color:inherit;">Rifugio Bozzi da Case di Viso, andata e ritorno</a>
 <a href="/it/trails/rifugio-prabello-swiss-border-loop.html" style="display:block;color:inherit;">Al Rifugio Prabello, lungo la frontiera</a>
@@ -984,6 +1089,7 @@
 <a href="/it/trails/i-colmi-santa-maria-del-giogo.html" style="display:block;color:inherit;">Da Santa Maria del Giogo ai Colmi, andata e ritorno</a>
 <a href="/it/trails/sentiero-del-viandante-varenna-bellano.html" style="display:block;color:inherit;">Sentiero del Viandante: Varenna – Bellano</a>
 <a href="/it/trails/piramidi-di-zone-riserva-naturale.html" style="display:block;color:inherit;">Le Piramidi di Zone</a>
+<a href="/it/trails/lago-d-idro-lakeside-path-idro-to-rocca-d-anfo.html" style="display:block;color:inherit;">La ciclopedonale del Lago d’Idro da Idro alla Rocca d’Anfo</a>
 <a href="/it/trails/santuario-di-montecastello-tignale.html" style="display:block;color:inherit;">Anello del santuario di Montecastello, Tignale</a>
 <a href="/it/trails/val-brandet-sant-antonio-corteno-golgi.html" style="display:block;color:inherit;">Val Brandet da Sant’Antonio, andata e ritorno</a>
 <a href="/it/trails/valle-delle-cartiere-toscolano-maderno.html" style="display:block;color:inherit;">Nella Valle delle Cartiere, Toscolano Maderno, andata e ritorno</a>
@@ -1107,18 +1213,21 @@
 <a href="/it/trails/obersee-staller-sattel-loop.html" style="display:block;color:inherit;">Anello dell’Obersee allo Staller Sattel</a>
 <a href="/it/trails/rundwanderung-gleirschhoehe.html" style="display:block;color:inherit;">Giro della Gleirschhöhe da Scharnitz</a>
 <a href="/it/trails/rothns-bichl-loop-weissensee.html" style="display:block;color:inherit;">Anello del Rothn’s Bichl, Weissensee</a>
+<a href="/it/trails/w27-winterrundwanderung-moeserer-see.html" style="display:block;color:inherit;">Giro del Möserer See da Mösern</a>
 <a href="/it/trails/reintalersee-kramsach.html" style="display:block;color:inherit;">Giro del Reintaler See</a>
 <a href="/it/trails/rundwanderung-um-den-weidachsee.html" style="display:block;color:inherit;">Giro del Weidachsee</a>
 <a href="/it/trails/schloss-weissenstein-matrei.html" style="display:block;color:inherit;">Anello dello Schloss Weißenstein, Matrei</a>
 <a href="/it/trails/slow-trail-weissensee.html" style="display:block;color:inherit;">Slow Trail Weissensee</a>
 <a href="/it/trails/st-nikolaus-church-walk-matrei.html" style="display:block;color:inherit;">Passeggiata alla chiesa di St. Nikolaus, Matrei</a>
 <a href="/it/trails/techendorf-kreuzwirt-walk-weissensee.html" style="display:block;color:inherit;">Da Techendorf al Kreuzwirt, Weissensee</a>
-<a href="/it/trails/passo-stalle-vogelgrand.html" style="display:block;color:inherit;">Il Vogelgrand dal Passo Stalle</a>
+<a href="/it/trails/w33-winterrundwanderung-hoelltal.html" style="display:block;color:inherit;">L’anello panoramico dell’Hölltal sopra Reith</a>
+<a href="/it/trails/baumkirchner-tal-leichte-wanderung.html" style="display:block;color:inherit;">Attraverso il Baumkirchner Tal</a>
 <a href="/it/trails/wanderung-zur-haemmermoosalm.html" style="display:block;color:inherit;">Escursione alla Hämmermoosalm</a>
 <a href="/it/trails/zum-obernbergersee.html" style="display:block;color:inherit;">Al lago Obernberger See</a>
 <a href="/it/trails/tuffbad-loop-lesachtal.html" style="display:block;color:inherit;">Anello del Tuffbad, Lesachtal</a>
 <a href="/it/trails/umbal-falls-nature-walk.html" style="display:block;color:inherit;">Sentiero natura delle cascate dell’Umbal</a>
 <a href="/it/trails/berglsteiner-see-leichter-lernen-wanderweg.html" style="display:block;color:inherit;">Al lago Berglsteiner See</a>
+<a href="/it/trails/wanderung-zur-wildmoosalm.html" style="display:block;color:inherit;">Alla Wildmoosalm da Seefeld</a>
 <a href="/it/trails/urschitz-loop-weissensee.html" style="display:block;color:inherit;">Anello dell’Urschitz, Weissensee</a>
 <a href="/it/trails/wasserleben-nature-trail-weissensee.html" style="display:block;color:inherit;">Sentiero natura Was(s)erleben, sponda est del Weissensee</a>
 <a href="/it/trails/water-trail-st-jakob-defereggen.html" style="display:block;color:inherit;">Sentiero dell’acqua, St. Jakob in Defereggen</a>
@@ -1127,8 +1236,12 @@
 <a href="/it/trails/alix-puzzle-trail-valendas.html" style="display:block;color:inherit;">Percorso enigmi Alix a Valendas</a>
 <a href="/it/trails/alp-grum-to-cavaglia-via-lagh-da-palu.html" style="display:block;color:inherit;">Da Alp Grüm a Cavaglia per il Lagh da Palü</a>
 <a href="/it/trails/alp-grum-to-cavaglia-via-stablini.html" style="display:block;color:inherit;">Da Alp Grüm a Cavaglia per Stablini</a>
+<a href="/it/trails/morgins-bee-trail-along-the-vieze-and-back.html" style="display:block;color:inherit;">Il sentiero delle api lungo la Vièze da Morgins</a>
+<a href="/it/trails/miege-bisse-neuf-venthone-loop.html" style="display:block;color:inherit;">Anello del Bisse-Neuf da Miège per Venthône</a>
 <a href="/it/trails/blueme-tower-from-sigriswil-and-back.html" style="display:block;color:inherit;">Alla torre panoramica Blueme da Sigriswil</a>
+<a href="/it/trails/schwanden-blueme-tower-loop-sigriswil.html" style="display:block;color:inherit;">Anello della torre Blueme da Schwanden</a>
 <a href="/it/trails/san-grato-botanical-path-carona.html" style="display:block;color:inherit;">Il sentiero botanico del Parco San Grato</a>
+<a href="/it/trails/breggia-gorge-castel-san-pietro-morbio-and-back.html" style="display:block;color:inherit;">Le Gole della Breggia da Castel San Pietro a Morbio Inferiore</a>
 <a href="/it/trails/brigels-lake-loop.html" style="display:block;color:inherit;">Anello del lago di Brigels</a>
 <a href="/it/trails/chastalet-loop-from-gsteig.html" style="display:block;color:inherit;">Giro di Chastalet da Gsteig</a>
 <a href="/it/trails/chaste-peninsula-loop-sils.html" style="display:block;color:inherit;">Anello della penisola di Chastè da Sils</a>
@@ -1148,7 +1261,9 @@
 <a href="/it/trails/lago-di-poschiavo-loop-from-le-prese.html" style="display:block;color:inherit;">Anello del Lago di Poschiavo da Le Prese</a>
 <a href="/it/trails/lake-st-moritz-shore-loop.html" style="display:block;color:inherit;">Anello sulla riva del Lago di St. Moritz</a>
 <a href="/it/trails/lavaux-vineyards-cully-epesses-rivaz-and-back.html" style="display:block;color:inherit;">Vigneti del Lavaux da Cully a Rivaz</a>
+<a href="/it/trails/champoussin-legende-de-frachette-loop.html" style="display:block;color:inherit;">Anello della Leggenda di Frâchette sopra Champoussin</a>
 <a href="/it/trails/leissigen-suspension-bridge-and-meielisalp-loop.html" style="display:block;color:inherit;">Anello del ponte sospeso di Leissigen e della Meielisalp</a>
+<a href="/it/trails/lueschersee-glaspass-loop-tschappina.html" style="display:block;color:inherit;">Anello del lago Lüscher e del Glaspass</a>
 <a href="/it/trails/meierhof-miraniga-pifal-loop.html" style="display:block;color:inherit;">Anello di Meierhof, Miraniga e Pifal</a>
 <a href="/it/trails/morteratsch-glacier-path.html" style="display:block;color:inherit;">Sentiero del ghiacciaio del Morteratsch</a>
 <a href="/it/trails/muoschbachweg-iseltwald.html" style="display:block;color:inherit;">Muoschbachweg da Iseltwald</a>
@@ -1157,9 +1272,11 @@
 <a href="/it/trails/melide-carona-old-path-and-back.html" style="display:block;color:inherit;">Il sentiero dei morti da Melide a Carona</a>
 <a href="/it/trails/olive-path-castagnola-gandria-and-back.html" style="display:block;color:inherit;">Sentiero dell’olivo da Castagnola a Gandria</a>
 <a href="/it/trails/passeggiare-in-capriasca-tesserete-loop.html" style="display:block;color:inherit;">Passeggiare in Capriasca da Tesserete</a>
+<a href="/it/trails/wangs-pfarrer-kuenzle-trail-loop.html" style="display:block;color:inherit;">Sentiero del parroco Künzle a Wangs</a>
 <a href="/it/trails/path-of-the-senses-vico-morcote.html" style="display:block;color:inherit;">Il sentiero dei sensi a Vico Morcote</a>
 <a href="/it/trails/plaun-da-plaids-from-brigels-and-back.html" style="display:block;color:inherit;">Plaun da Plaids da Brigels</a>
 <a href="/it/trails/s-charl-to-alp-sesvenna-and-back.html" style="display:block;color:inherit;">Da S-charl all’Alp Sesvenna, andata e ritorno</a>
+<a href="/it/trails/sargans-mels-vineyard-path-and-back.html" style="display:block;color:inherit;">Percorso del vino Sargans – Mels</a>
 <a href="/it/trails/sass-queder-from-diavolezza.html" style="display:block;color:inherit;">Sass Queder dalla Diavolezza</a>
 <a href="/it/trails/scuol-to-ftan.html" style="display:block;color:inherit;">Da Scuol a Ftan</a>
 <a href="/it/trails/senggflueweg-iseltwald.html" style="display:block;color:inherit;">Senggflueweg da Iseltwald</a>
@@ -1173,6 +1290,7 @@
 <a href="/it/trails/vna-to-ramosch-on-the-old-path.html" style="display:block;color:inherit;">Da Vnà a Ramosch sul sentiero antico</a>
 <a href="/it/trails/vna-to-val-sinestra.html" style="display:block;color:inherit;">Da Vnà alla Val Sinestra</a>
 <a href="/it/trails/wimmis-to-oey-and-back.html" style="display:block;color:inherit;">Da Wimmis a Oey, la passeggiata dei bucaneve</a>
+<a href="/it/trails/axalp-woodcarvers-trail-hinterburgseeli-and-back.html" style="display:block;color:inherit;">Sentiero degli intagliatori dall’Axalp all’Hinterburgseeli</a>
 <a href="/it/trails/zernez-to-brail.html" style="display:block;color:inherit;">Da Zernez a Brail</a>
 <a href="/it/trails/zweisimmen-castles-trail-loop.html" style="display:block;color:inherit;">Percorso dei castelli di Zweisimmen</a>
 <!-- TRAIL-INDEX-END -->
@@ -1243,8 +1361,9 @@
   </div>
 </footer>
 
+<script src="/orma-icons.js?v=20261203-1"></script>
 <script src="/mobile-nav.js?v=20261202-70"></script>
-<script src="/i18n.js?v=20261202-100"></script>
+<script src="/i18n.js?v=20261203-2"></script>
 <script src="/trust/evidence-v1.js?v=20261006-2"></script>
 <script src="/trail-trust.js?v=20261118-1"></script>
 <script src="/scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -1260,7 +1379,7 @@
 <script src="/regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
 <script src="/regions-config.js"></script>
 <script src="/guest-context.js?v=20261030-1" defer></script>
-<script src="/auth-ui.js?v=20261201-53" defer></script>
+<script src="/auth-ui.js?v=20261203-31" defer></script>
 <script src="/discovery-state.js?v=20261125-4" defer></script>
 <script src="/trail-season-words.js?v=20261201-64" defer></script>
 <script src="/seasonal-chips.js?v=20261130-1" defer></script>
@@ -1431,6 +1550,24 @@
     // A trail level is a word with a definition (trail-level.js). The Watch
     // line opens How our scoring works at that level, already explained (see
     // its #level-* handler). A walk with no level stays plain text.
+    // The mark inside the verdict chip, by its tone.
+    const VERDICT_MARK = {
+      great:'<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5l3 3 6-6.5"/></svg>',
+      good:'<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2l5.5 10h-11z"/><path d="M7 6v2.5M7 10.4v.1"/></svg>',
+      check:'<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="5.2"/><path d="M4.5 7h5"/></svg>',
+    };
+    // Which ORMA icon leads a Watch line: what the sentence is about where it
+    // says so, else what set the trail's level (trail-level.js).
+    function watchIcon(trail, text){
+      const words = String(text || '');
+      if(/\b(road|roads|lane|lanes|traffic|lead|strada|strade|traffico|guinzaglio)\b/i.test(words)) return 'lead';
+      if(/\b(cliff|edge|ledge|drop|drops|precipice|strapiombo|ciglio|esposto|esposta)\b/i.test(words)) return 'drops';
+      if(/\b(steep|descent|climb|ripido|ripida|discesa|salita)\b/i.test(words)) return 'steepness';
+      const assessed = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(trail);
+      if(assessed && assessed.drops !== null) return 'drops';
+      if(assessed && assessed.rough !== null) return 'rough-ground';
+      return 'steepness';
+    }
     function ratingLink(trail, badge){
       const assessed = window.DoloPawsTrailLevel && window.DoloPawsTrailLevel.assess(trail);
       if(!assessed) return badge;
@@ -1918,7 +2055,72 @@
     }
 
     // Phone-width: rating / distance / water condense behind one Filters chip.
+    const seasonChip = document.getElementById('browseSeasonChip');
+    let openChipMenu = '';
+    // Distance and Trail level: a chip that opens a short list. The
+    // chip carries the choice once one is made, and turns dark like the rest.
+    function renderChipMenus(){
+      const selected = select => { const o = select.options[select.selectedIndex]; return o ? o.textContent : ''; };
+      const defs = {
+        distance: { label:bt('browse.filters.distance', 'Distance'), cur:distance.value, any:'all', pick:v => { distance.value = v; },
+          opts:[['all', bt('browse.chip.anyDistance', 'Any distance')], ['u5', bt('hp.filters.under5', 'Under 5 km')], ['5to10', bt('hp.filters.5to10', '5–10 km')], ['10p', bt('hp.filters.10plus', '10 km+')]],
+          other:() => selected(distance) },
+        level: { label:bt('browse.filters.terrain', 'Trail level'), cur:terrain.value, any:'', pick:v => { terrain.value = v; },
+          opts:[['', bt('browse.filters.anySteepness', 'Any level')], ['soft', bt('hp.filters.gentle', 'Easy only')], ['mixed', bt('hp.filters.mixed', 'Up to moderate')], ['rocky', bt('hp.filters.rocky', 'Demanding is okay')]],
+          other:() => selected(terrain) },
+      };
+      document.querySelectorAll('[data-chip-menu]').forEach(host => {
+        const key = host.dataset.chipMenu;
+        const def = defs[key];
+        if(!def) return;
+        const on = String(def.cur) !== String(def.any);
+        const chosen = def.opts.find(([v]) => String(v) === String(def.cur));
+        const open = openChipMenu === key;
+        host.innerHTML = `<button type="button" class="browse-chip" aria-haspopup="true" aria-expanded="${open}" aria-pressed="${on}"><span>${esc(on ? (chosen ? chosen[1] : def.other()) : def.label)}</span><svg class="browse-chip__caret" viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5l3 3 3-3"/></svg></button>` +
+          `<div class="browse-chipmenu__list" role="group" aria-label="${esc(def.label)}"${open ? '' : ' hidden'}>` +
+          def.opts.map(([v, label]) => `<button type="button" data-chip-value="${esc(v)}" aria-pressed="${String(v) === String(def.cur)}">${esc(label)}</button>`).join('') + '</div>';
+        host.querySelector('.browse-chip').addEventListener('click', event => {
+          event.stopPropagation();
+          openChipMenu = open ? '' : key;
+          setAreaOpen(false);
+          if(filtersMenu) filtersMenu.hidden = true;
+          renderChipMenus();
+        });
+        host.querySelectorAll('[data-chip-value]').forEach(button => button.addEventListener('click', event => {
+          event.stopPropagation();
+          def.pick(button.dataset.chipValue);
+          openChipMenu = '';
+          page = 1;
+          renderPage('push');
+          buildFilterPanel();
+        }));
+      });
+    }
+    document.addEventListener('click', () => { if(openChipMenu){ openChipMenu = ''; renderChipMenus(); } });
+    document.addEventListener('keydown', event => { if(event.key === 'Escape' && openChipMenu){ openChipMenu = ''; renderChipMenus(); } });
+    if(seasonChip) seasonChip.addEventListener('click', () => {
+      seasonAll = !seasonAll;
+      page = 1;
+      renderPage('push');
+    });
+    // The bar stays in view while the list scrolls, and the map sits right
+    // under it: the map needs the bar's real height, which changes when the
+    // row wraps or the active-filter chips appear.
+    const controlsBar = document.querySelector('.browse-primary-controls');
+    function syncBarHeight(){
+      if(controlsBar) document.documentElement.style.setProperty('--browse-bar-h', controlsBar.offsetHeight + 'px');
+    }
+    if(controlsBar && typeof ResizeObserver === 'function') new ResizeObserver(syncBarHeight).observe(controlsBar);
+    window.addEventListener('resize', syncBarHeight);
+
     function syncFiltersChip(){
+      if(seasonChip) seasonChip.setAttribute('aria-pressed', String(!seasonAll));
+      renderChipMenus();
+      const dogLine = document.getElementById('browseDogLineText');
+      if(dogLine) dogLine.textContent = bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() });
+      // Back to this view, filters and all, once the dog is added.
+      const addDog = document.getElementById('browseAddDog');
+      if(addDog) addDog.href = '/?wizard=1&next=' + encodeURIComponent(browseStateTarget());
       if(waterBtn) waterBtn.setAttribute('aria-pressed', String(waterOnly));
       if(shadeBtn) shadeBtn.setAttribute('aria-pressed', String(heat.value === 'shade-60'));
       if(multiDayBtn) multiDayBtn.setAttribute('aria-pressed', String(durationValue === 'multi'));
@@ -1932,7 +2134,7 @@
       // Shade, water, chairlift and multi-day live inside Filters now, so
       // they count; the place, the search and a collection do not.
       const n = filterApi.active(currentFilterState())
-        .filter(item => !['search','country','region','valley','collection','theme'].includes(item.key)).length;
+        .filter(item => !['search','country','region','valley','collection','theme','distance','terrain'].includes(item.key)).length;
       if(filtersCount) filtersCount.textContent = n > 0 ? ' (' + n + ')' : '';
       filtersBtn.classList.toggle('on', n > 0);
     }
@@ -1993,6 +2195,7 @@
         const open = areaPanel.hidden;
         if(open && filtersMenu){ filtersMenu.hidden = true; if(filtersBtn) filtersBtn.setAttribute('aria-expanded', 'false'); }
         setAreaOpen(open);
+        if(openChipMenu){ openChipMenu = ''; renderChipMenus(); }
       });
       document.addEventListener('click', (e) => { if(areaWrap && !areaWrap.contains(e.target)) setAreaOpen(false); });
       document.addEventListener('keydown', (e) => { if(e.key === 'Escape') setAreaOpen(false); });
@@ -2060,8 +2263,12 @@
         return option && select.value && select.value !== 'all' ? option.textContent.replace(/\s*\(\d+\)\s*$/, '').trim() : '';
       };
       const place = picked('browseRegionSelect') || picked('browseCountrySelect');
-      label.textContent = [place, picked('browseValleySelect')].filter(Boolean).join(' › ')
-        || bt('browse.area.all', 'All areas');
+      const chosen = [place, picked('browseValleySelect')].filter(Boolean).join(' › ');
+      // The chip shows the narrowest place picked, so the row stays on one
+      // line; the full path is its tooltip.
+      label.textContent = picked('browseValleySelect') || place || bt('browse.area.all', 'All areas');
+      if(areaBtn) areaBtn.title = chosen;
+      if(areaBtn) areaBtn.setAttribute('aria-pressed', String(!!chosen));
     }
 
     // Every filter that is on, as a chip that takes it off. The place is left
@@ -2167,8 +2374,9 @@
         const oneWayWalk = !!(routeReturn && routeReturn.isOneWay(t));
         const shown = oneWayWalk ? routeReturn.forView(t) : t;
         const back = shown !== t;
-        const meta = [shown.distance ? (back ? bt('card.thereAndBack', '{km} km there and back', { km: shown.distance }) : oneWayWalk ? bt('card.oneWay', '{km} km one way', { km: num(shown.distance) }) : `${num(shown.distance)} km`) : null, shown.elevation != null ? bt('card.climb', '{m} m climb', { m: shown.elevation }) : null, shown.hours ? `${back ? '≈ ' : ''}${(routeReturn && routeReturn.formatDuration(shown.hours)) || `${num(shown.hours)} h`}` : null, t.area]
-          .filter(Boolean).join(' · ');
+        const distanceText = shown.distance ? esc(back ? bt('card.thereAndBack', '{km} km there and back', { km: shown.distance }) : oneWayWalk ? bt('card.oneWay', '{km} km one way', { km: num(shown.distance) }) : `${num(shown.distance)} km`) : '';
+        const timeText = shown.hours ? esc(`${back ? '≈ ' : ''}${(routeReturn && routeReturn.formatDuration(shown.hours)) || `${num(shown.hours)} h`}`) : '';
+        const orma = window.ORMAIcons;
         const verdict = matchVerdict(t);
         const tier = verdict.label;
         const tierClass = verdict.tone;
@@ -2187,35 +2395,47 @@
         const tick = verified
           ? `<svg class="tcard__tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="${esc(provenanceLabel)}"><title>${esc(provenanceLabel)}</title><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg>`
           : '';
-        const who = scoredSubjectLabel();
-        // One verdict, with its score: the trail's own risk is no longer a
-        // second coloured rating beside it, but the "Watch" reason below.
+        // One verdict, with its score and its mark: a tick, a warning or a
+        // stop, so the colour is never the only signal.
         const pct = Number.isFinite(verdict.score) ? ` · ${Math.round(verdict.score)}%` : '';
         const pill = tier
-          ? `<span class="tcard__verdict tcard__verdict--${tierClass}">${esc(tier)}${pct} <small>${esc(who.charAt(0).toLowerCase() + who.slice(1))}</small></span>`
+          ? `<span class="tcard__verdict tcard__verdict--${tierClass}">${VERDICT_MARK[tierClass] || ''}${esc(tier)}${pct}</span>`
           : '';
         const watch = window.OrmaMatchVerdict && typeof window.OrmaMatchVerdict.cardWatch === 'function'
           ? window.OrmaMatchVerdict.cardWatch(t, verdict.recommendation, { translate: window.t, dogName: activeDogProfile() && activeDogProfile().name || '' })
           : '';
-        const watchLine = watch
-          ? `<p class="tcard__reason tcard__watch">${ratingLink(t, `<b>${esc(bt('card.watch.label', 'Watch'))}:</b>`)} ${esc(watch)}</p>`
+        // One reason line, led by the ORMA icon for what it is about.
+        const steepLine = verdict.steepness && verdict.category !== 'strong-option';
+        const reasonText = watch || reason;
+        const reasonKind = watch ? watchIcon(t, watch) : steepLine ? 'steepness' : reasonIsWater ? 'water' : 'shade';
+        const reasonMark = watch || steepLine ? 'care' : 'good';
+        const reasonLine = reasonText
+          ? `<div class="tcard__reason tcard__why${watch ? ' tcard__watch' : ''}">${orma ? orma.print(reasonKind, { mark: reasonMark }) : ''}<p>${watch ? ratingLink(t, `<span class="tcard__sr">${esc(bt('card.watch.label', 'Watch'))}:</span>`) + ' ' : ''}${esc(reasonText)}</p></div>`
           : '';
+        const line = name => orma ? orma.line(name) : '';
+        const facts = [
+          distanceText ? `<span>${line('distance')}${distanceText}</span>` : '',
+          shown.elevation != null ? `<span aria-label="${esc(bt('card.climb', '{m} m climb', { m: shown.elevation }))}">${line('climb')}${esc(shown.elevation)} m</span>` : '',
+          timeText ? `<span>${line('time')}${timeText}</span>` : '',
+        ].join('');
+        const saved = !!currentFavorites[t.id];
         return `
-        <article class="tcard${String(t.id) === selectedTrailId ? ' is-map-selected' : ''}" data-trail-id="${esc(t.id)}">
-          <a class="tcard__photo" href="${openHref}" tabindex="-1">${thumb}${pill}</a>
-          <button type="button" class="browse-card-save" data-save-id="${esc(t.id)}" aria-pressed="${currentFavorites[t.id] ? 'true' : 'false'}"
-            aria-label="${esc(currentFavorites[t.id] ? savePhrase('Remove {name} from saved trails', { name:trailDisplayName(t) }) : savePhrase('Save {name}', { name:trailDisplayName(t) }))}">${currentFavorites[t.id] ? '♥' : '♡'}</button>
+        <article class="tcard tcard--tall${String(t.id) === selectedTrailId ? ' is-map-selected' : ''}" data-trail-id="${esc(t.id)}">
+          <a class="tcard__photo" href="${openHref}" tabindex="-1">${thumb}</a>
+          <button type="button" class="browse-card-save" data-save-id="${esc(t.id)}" aria-pressed="${saved ? 'true' : 'false'}"
+            aria-label="${esc(saved ? savePhrase('Remove {name} from saved trails', { name:trailDisplayName(t) }) : savePhrase('Save {name}', { name:trailDisplayName(t) }))}">${line('save') || (saved ? '♥' : '♡')}</button>
           <div class="tcard__body">
+            ${pill}
             <a class="tcard__name" href="${openHref}">${trailDisplayName(t)}${tick}</a>
-            <div class="tcard__meta">${meta}</div>
+            ${t.area ? `<div class="tcard__place">${esc(t.area)}</div>` : ''}
+            <div class="tcard__facts">${facts}</div>
+            ${reasonLine}
+          </div>
+          <div class="tcard__foot browse-card-actions">
             <div class="tcard__chips">
               ${verified ? '' : provenance}
               ${seasonTags(t)}
             </div>
-            ${watchLine || (reason ? `<p class="tcard__reason">${esc(reason)}</p>` : '')}
-          </div>
-          <div class="tcard__foot browse-card-actions">
-            <a class="browse-card-open" href="${openHref}">${esc(bt('browse.card.view', 'View trail'))} <span aria-hidden="true">→</span></a>
             <button type="button" class="browse-card-compare" data-compare-id="${esc(t.id)}"
               aria-pressed="${isCompared ? 'true' : 'false'}" ${compareDisabled ? 'disabled' : ''}>
               ${esc(bt('browse.compare.add', 'Compare'))}

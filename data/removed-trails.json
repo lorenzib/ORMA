@@ -75,6 +75,95 @@
       "note": "A 15.3 km variant from St. Leonhard of the Tourismusverein Passeiertal's Waltner Rundweg, which is already on ORMA as osm-7446701 (the official 8.4 km loop from Walten). Its address now opens that walk. Owner's decision, 20 November 2026.",
       "removedAt": "2026-11-20",
       "redirectsTo": "osm-7446701"
+    },
+    {
+      "id": "osm-11891581",
+      "osmRelation": 11891581,
+      "name": "Sentiero Alpago Natura",
+      "slug": "sentiero-alpago-natura",
+      "area": "Belluno",
+      "reason": "replaced-by-a-section",
+      "note": "The whole 74 km ring round the Alpago (Fondazione DMO Dolomiti Bellunesi), mainly a cycling ring, was a 71.1 km draft over the 50 km limit and never published, so it had no page. On the owner's decision (2 December 2026) a day section of it is on ORMA instead: Archeton to Ceresera in the Cansiglio forest (alpago-natura-candaglia), 12.4 km there and back.",
+      "removedAt": "2026-12-03"
+    },
+    {
+      "id": "geotrail-bulla",
+      "name": "Geotrail Bula / Pufels / Bulla",
+      "slug": "geotrail-bula-pufels-bulla",
+      "area": "Kastelruth / Castelrotto (Pufels / Bulla)",
+      "reason": "duplicate",
+      "note": "The same walk as osm-11814834 (Geotrail Bula - Pufels - Bulla, verified by hand on 23 October 2026): the two lines match 100% each way. That walk now lives at this address, and the old id opens it. Owner's decision, 3 December 2026.",
+      "removedAt": "2026-12-03",
+      "redirectsTo": "osm-11814834"
+    },
+    {
+      "id": "osm-11792795",
+      "osmRelation": 11792795,
+      "name": "Rundweg Ölberg",
+      "slug": "rundweg-olberg",
+      "area": "Bressanone / Brixen",
+      "reason": "not-a-walk",
+      "note": "A 0.75 km loop, under ORMA's 1.5 km minimum; no official page gives a longer walk. Owner's decision, 3 December 2026.",
+      "removedAt": "2026-12-03"
+    },
+    {
+      "id": "osm-11814895",
+      "osmRelation": 11814895,
+      "name": "Kofelrunde",
+      "slug": "kofelrunde",
+      "area": "Castelrotto / Kastelruth",
+      "reason": "not-a-walk",
+      "note": "A 0.5 km footway round the Kofel (Kalvarienberg) above Kastelruth, under ORMA's 1.5 km minimum. Owner's decision, 3 December 2026.",
+      "removedAt": "2026-12-03"
+    },
+    {
+      "id": "osm-12044077",
+      "osmRelation": 12044077,
+      "name": "Rundweg Schmieden",
+      "slug": "rundweg-schmieden",
+      "area": "Braies / Prags",
+      "reason": "not-a-walk",
+      "note": "A 1.3 km loop (province register route 11428494), under ORMA's 1.5 km minimum. Owner's decision, 3 December 2026.",
+      "removedAt": "2026-12-03"
+    },
+    {
+      "id": "osm-12182516",
+      "osmRelation": 12182516,
+      "name": "Timpfler Rundweg",
+      "slug": "timpfler-rundweg",
+      "area": "Sarentino / Sarnthein",
+      "reason": "not-a-walk",
+      "note": "A 1.2 km loop, under ORMA's 1.5 km minimum, nearly half of it (564 m) on a secondary road. Owner's decision, 3 December 2026.",
+      "removedAt": "2026-12-03"
+    },
+    {
+      "id": "osm-19661726",
+      "osmRelation": 19661726,
+      "name": "Sentier pédestre des Graniteurs",
+      "slug": "sentier-pedestre-des-graniteurs",
+      "area": "Combloux",
+      "reason": "not-a-walk",
+      "note": "The official walk is 1.1 km, under ORMA's 1.5 km minimum; it is in Combloux, not Passy. Owner's decision, 3 December 2026.",
+      "removedAt": "2026-12-03"
+    },
+    {
+      "id": "osm-14987412",
+      "osmRelation": 14987412,
+      "name": "Sentier du Four",
+      "slug": "sentier-du-four",
+      "area": "Arbusigny",
+      "reason": "roads",
+      "note": "1.3 km of the walk is on the D6 and D278 departmental roads, with no pavement, and the official page has been withdrawn. Owner's decision, 3 December 2026.",
+      "removedAt": "2026-12-03"
+    },
+    {
+      "id": "lario-pognana-lario-e-le-sculture-simposio",
+      "name": "Pognana Lario sculpture walk",
+      "slug": "pognana-lario-sculpture-walk",
+      "area": "Pognana Lario – Quarzano – Canzaga, Lake Como",
+      "reason": "roads",
+      "note": "1.17 km of the walk is on the SP583 lakeside provincial road. Owner's decision, 3 December 2026.",
+      "removedAt": "2026-12-03"
     }
   ]
 }
