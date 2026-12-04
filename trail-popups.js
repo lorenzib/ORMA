@@ -337,7 +337,7 @@
         heading: tx('Thanks for sharing'),
         text: queued
           ? (queued === 1 ? tx('Your 1 photo is saved on this device and waiting to sync when you reconnect.') : tx('Your {count} photos are saved on this device and waiting to sync when you reconnect.', { count:queued }))
-          : (total === 1 ? tx('Your 1 photo of {name} is pending moderation and will appear only after approval.', { name:trail.name }) : tx('Your {count} photos of {name} are pending moderation and will appear only after approval.', { count:total, name:trail.name })),
+          : (total === 1 ? tx('Your photo of {name} appears here once we have checked it.', { name:trail.name }) : tx('Your {count} photos of {name} appear here once we have checked them.', { count:total, name:trail.name })),
         again: tx('Add more photos'),
         onAgain: () => openPhoto(trail, returnFocus),
       });
@@ -363,7 +363,7 @@
         <div class="orma-pop__paws" role="group" aria-labelledby="ormaPopRatingLabel" data-review-paws>${[1, 2, 3, 4, 5].map(n => `<button type="button" data-rate="${n}" aria-pressed="false" aria-label="${esc(tx('{n} out of 5', { n }))}">${PAW}</button>`).join('')}</div>
         <p class="orma-pop__note" data-review-word></p></div>
       <label class="orma-pop__q"><span class="orma-pop__lab">${esc(tx('Your review'))}</span><textarea rows="5" maxlength="1000" data-review-text placeholder="${esc(tx('How did the route feel for your dog?'))}"></textarea></label>
-      <p class="orma-pop__note">${esc(tx('Your review is checked before it appears.'))}</p>
+      <p class="orma-pop__note">${esc(tx('We check every review before it appears.'))}</p>
       <p class="orma-pop__status" data-pop-status role="alert" hidden></p>`,
       `<button type="button" class="orma-pop__btn orma-pop__btn--primary" data-review-submit disabled>${esc(tx('Submit review'))}</button><button type="button" class="orma-pop__link" data-pop-close>${esc(tx('Cancel'))}</button><span class="orma-pop__why" data-review-why>${esc(tx('Rate the walk and write a line to send.'))}</span>`
     );
@@ -426,7 +426,7 @@
         heading: tx('Review sent'),
         text: result.queued
           ? (result.message || tx('Review saved on this device, waiting to sync when you reconnect.'))
-          : tx('Review submitted for moderation. It will appear here only after approval.'),
+          : tx('Thank you. It appears here once we have checked it.'),
       });
     });
     paint(state.rating);

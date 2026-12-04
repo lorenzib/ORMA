@@ -97,7 +97,7 @@ describe('pop-ups over the trail page', () => {
     expect(document.querySelector('.orma-pop__sent')).toBeNull();
   });
 
-  test('photos are prepared, sent for moderation and counted', async () => {
+  test('photos are prepared, sent for checking and counted', async () => {
     const addTrailPhoto = jest.fn().mockResolvedValue({ ok:true });
     window.DoloPawsCommunity = { addTrailPhoto };
     window.DoloPawsTrailPhotoPrep = { prepare:jest.fn().mockResolvedValue('data:image/jpeg;base64,YQ==') };
@@ -119,7 +119,7 @@ describe('pop-ups over the trail page', () => {
     await flush();
     expect(addTrailPhoto).toHaveBeenCalledTimes(2);
     expect(addTrailPhoto).toHaveBeenCalledWith('photo-loop', 'data:image/jpeg;base64,YQ==', 'Bridge at km 2');
-    expect(document.querySelector('.orma-pop__sent').textContent).toContain('pending moderation');
+    expect(document.querySelector('.orma-pop__sent').textContent).toContain('once we have checked');
   });
 });
 
