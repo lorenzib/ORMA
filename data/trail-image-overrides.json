@@ -4813,6 +4813,23 @@
       }
     },
     {
+      "id": "lienz-ederplan-runde-stronach",
+      "approvedReviewId": "commons-lienz-ederplan-runde-stronach-on-route",
+      "approvedAt": "2026-12-04T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lienz-ederplan-anna-schutzhaus.jpg",
+        "heroImage": "images/trails/lienz-ederplan-anna-schutzhaus.jpg",
+        "imageAlt": "Jagged grey limestone peaks rising above forested slopes and a green valley, seen past a wooden fence and the shingle roof of a hut, under a blue morning sky",
+        "imageCredit": "The Lienz Dolomites from the Anna-Schutzhaus",
+        "imageCreditText": "The Lienz Dolomites from the Anna-Schutzhaus by Herzi Pinki",
+        "imageCreator": "Herzi Pinki",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lienzer_Dolomiten_from_Anna-Schutzhaus.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-arenzano-aguetta-lago-tina",
       "approvedReviewId": "commons-liguria-arenzano-aguetta-lago-tina-on-route",
       "approvedAt": "2026-11-28T23:00:00.000Z",
@@ -8522,6 +8539,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kreuzweg_G%C3%B6riach_-_Station_07a.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "osttirol-tristachersee-runde",
+      "approvedReviewId": "commons-osttirol-tristachersee-runde-on-route",
+      "approvedAt": "2026-12-04T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lienz-tristacher-see.jpg",
+        "heroImage": "images/trails/lienz-tristacher-see.jpg",
+        "imageAlt": "A calm green lake between steep slopes of dark spruce forest, with a grey mountain ridge at the far end under a clear blue sky",
+        "imageCredit": "The Tristacher See from the path at its west end",
+        "imageCreditText": "The Tristacher See from the path at its west end by Steffen 962",
+        "imageCreator": "Steffen 962",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2019_Osttirol_1201_Tristacher_See.jpg",
         "imageSourceType": "licensed-source"
       }
     },

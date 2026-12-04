@@ -531,8 +531,11 @@ describe('the existing-site verification boundary',()=>{
     // (Ölberg, Kofelrunde, Schmieden, Timpfler), the Graniteurs, the Sentier
     // du Four and the Pognana Lario sculpture walk, and the curated Geotrail
     // Bulla, retired as a duplicate of osm-11814834.
-    expect(catalogue).toHaveLength(768);
-    expect(currentSiteTrails(catalogue)).toHaveLength(766);
+    // Then 770 and 768 with the first walks round Lienz: once round the
+    // Tristacher See below the Lienz Dolomites, and the Ederplan round from
+    // Stronach, which looks across at them.
+    expect(catalogue).toHaveLength(770);
+    expect(currentSiteTrails(catalogue)).toHaveLength(768);
   });
 
   test('requires the artwork the public trail page needs',()=>{

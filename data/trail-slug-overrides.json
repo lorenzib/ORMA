@@ -3251,6 +3251,16 @@
       "name": "From Vì to the Göma pass",
       "slug": "vi-open-air-museum-goma-pass-and-back",
       "gloss": "a summer walk from the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows, past an open-air exhibition by a local artist, to the Göma pass under the Sas de Pütia, and back the same way"
+    },
+    "osttirol-tristachersee-runde": {
+      "name": "Round the Tristacher See",
+      "slug": "tristachersee-runde",
+      "gloss": "from the Parkhotel at the west end of the Tristacher See along the wooded south shore to the east end, and back along the north shore past the Seewiese"
+    },
+    "lienz-ederplan-runde-stronach": {
+      "name": "Ederplan round from Stronach",
+      "slug": "ederplan-runde-vom-parkplatz-stronach",
+      "gloss": "from the forest car park above Stronach up through the forest to the Anna-Schutzhaus and the Ederplan summit, once round the top, and back down the same way"
     }
   }
 }

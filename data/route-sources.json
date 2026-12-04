@@ -5937,6 +5937,22 @@
       "quote": "Distanza 2,8 km · Durata 1:31 h · Salita 473 m · Discesa 0 m · Punto più alto 2.110 m · Media · Periodo consigliato: mag–ott, dic · “Prima della baita Vaciara, il sentiero prosegue a destra fino al passo Göma.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T18:00:00.000Z"
+    },
+    "osttirol-tristachersee-runde": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/tristachersee-runde",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Tristachersee Runde",
+      "quote": "Leicht · Gehzeit 0:30 h · Distanz 1,5 km · Aufstieg 10 hm · “Ein etwa 30-minütiger Spaziergang rund um den Tristachersee, den einzigen Naturbadesee Osttirols.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T18:00:00.000Z"
+    },
+    "lienz-ederplan-runde-stronach": {
+      "url": "https://www.outdooractive.com/de/r/32201865",
+      "publisher": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH (on Outdooractive)",
+      "name": "Ederplan Runde vom Parkplatz Stronach",
+      "quote": "Mittel · Strecke 7,1 km · Dauer 2:55 h · Aufstieg 617 hm · Abstieg 617 hm · “Der Ederplan ist ein wunderschöner Aussichtsberg mit Blick ins Mölltal, Lienz und die Dolomiten.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T18:00:00.000Z"
     }
   }
 }

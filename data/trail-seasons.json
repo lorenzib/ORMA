@@ -4452,6 +4452,22 @@
         "highPoint": 495
       }
     },
+    "lienz-ederplan-runde-stronach": {
+      "highPoint": 2039,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Nationalpark Region Hohe Tauern Kärnten on Outdooractive, Ederplan Runde vom Parkplatz Stronach (recommended season)",
+          "url": "https://www.outdooractive.com/de/r/32201865",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
     "liguria-arenzano-aguetta-lago-tina": {
       "highPoint": 479,
       "snow": {
@@ -7875,6 +7891,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1299
+      }
+    },
+    "osttirol-tristachersee-runde": {
+      "highPoint": 868,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 868
       }
     },
     "osttirol-wassererlebnisweg-st-jakob-i-d": {

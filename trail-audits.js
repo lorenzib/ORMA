@@ -91826,6 +91826,147 @@
       ],
       startPoint: { lat: 46.649942, lng: 11.86449, label: "Vì car park at the end of the asphalt road, the published start" },
       desc: "From the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows to the Göma pass under the Sas de Pütia, and back the same way: 5.5 km, 473 m of climb, about 3 h."
+    },
+    'osttirol-tristachersee-runde': {
+      // Hand audit: 4 December 2026, verified on arrival (Tyrol, Lienz Dolomites (Tourismusverband Osttirol on osttirol.com and Outdooractive; Nationalpark Region Hohe Tauern Kärnten on Outdooractive), screen of 4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Tristachersee Runde”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Tristach (lead on every path and forest road outside the village, commune ordinance of 15 May 2020) and Amlach at the west end (no order published). The Tristacher See bathing-water profile bans pets from the bathing beach and the water and asks for a lead round the lake: land beside the path, not a walk ban. No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: 290 m of hotel and car-park service road at the west end (20%, under half); the rest lakeshore path, T1. Built on the board’s own GPX: once round the lake, 1.46 km drawn against 1.5 km published. The October screen held it for want of a photo; a Commons photo 13 m from the line now passes.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tristach – Tristacher See (Lienz Dolomites)",
+      distance: 1.5,
+      elevation: 10,
+      hours: '0.5',
+      routeShape: 'loop',
+      routeShapeNote: "Once round the lake, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parkhotel Tristachersee at the west end of the lake, by the Parkhotel bus stop (bus line 2 from Lienz) and the hotel car park, where the Tourismusverband Osttirol starts the walk.",
+        "sequence": "Walk east along the south shore of the Tristacher See on the path through the forest, past the benches by the water, to the east end of the lake. Turn round the end of the lake and come back west along the north shore, past the Seewiese bathing meadow and the lake buffet, to the Parkhotel.",
+        "switches": "East along the wooded south shore; round the east end of the lake; west along the north shore past the Seewiese and the buffet; back to the Parkhotel.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Tristachersee Runde (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/tristachersee-runde",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Tristacher See from the path at its west end (Steffen 962 on Wikimedia Commons, CC BY-SA 4.0), 23 July 2019, 13 m from the line.",
+        route: "Official loop of 1.5 km from Parkhotel Tristachersee, Tristach, as the Tourismusverband Osttirol on osttirol.com publishes it; the stored line is drawn on 9 OSM ways along the published line, 1.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Parkhotel Tristachersee at the west end of the lake, walk east along the wooded south shore to the east end, go round the end of the lake, and come back west along the north shore past the Seewiese and the lake buffet to the Parkhotel.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 1.5 km, 10 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 830 m and 845 m. The line ORMA drew from the board’s own GPX measures 1.46 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Tristachersee Runde” (its tour page, with figures and GPX)",
+          "Gemeinde Tristach, Verordnung über Pflichten der Hundehalter, Gemeinderat 15 May 2020 (tristach.at, read 4 December 2026), § 1: outside the village, dogs on a lead on all public roads, walking paths, hiking paths and forest roads, except the stretches marked yellow on the attached map",
+          "Tristacher See bathing-water profile (Badegewässerprofil AT3330003000260010, AGES / Land Tirol, read 4 December 2026), 2.8: a general ban on pets at the bathing beach and in the bathing water, and a lead for dogs round the Tristacher See",
+          "Amlach: no commune lead or muzzle order listed on oesterreich.gv.at or published on the commune’s site (checked 4 December 2026)",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026); OSM shows no protected area on either line (4 December 2026)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Dogs are not allowed on the bathing beach or in the bathing water of the Tristacher See: keep your dog on the path and on a lead round the lake","At the west end the walk uses the service road by the hotel and the car park: keep your dog on a short lead there"],
+      terrainType: "Lakeshore path and a short service road",
+      shadeDescription: "Mostly shaded: the south shore runs through spruce forest; the north shore by the Seewiese and the hotel is open.",
+      terrainDescription: "A short, almost flat stroll once round the Tristacher See, East Tyrol’s only natural bathing lake, in the forest at the foot of the Lienz Dolomites above Lienz. The path keeps close to the water, with benches along the way.",
+      waterDescription: "The lake buffet on the north shore and the Parkhotel serve food and drink when they are open. Dogs may not drink or swim at the bathing beach; bring water and a bowl.",
+      dogNotes: "Tristach, which the lake belongs to, orders a lead on every path and forest road outside the village (commune ordinance of 15 May 2020), and the lake’s bathing-water profile asks for a lead round the lake and bans pets from the bathing beach, so keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Parkhotel Tristachersee, reached by bus line 2 from Lienz: about 1.5 km on the flat, about 30 min. The board suggests a side trip to the Alter See, the small biotope pond west of the lake that feeds it.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Tristachersee Runde", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/tristachersee-runde" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.807339, lng: 12.793599, label: "Parkhotel Tristachersee, Tristach" },
+      desc: "A short, flat stroll once round the Tristacher See, the bathing lake in the forest below the Lienz Dolomites. 1.5 km, about 30 min."
+    },
+    'lienz-ederplan-runde-stronach': {
+      // Hand audit: 4 December 2026, verified on arrival (Tyrol, Lienz Dolomites (Tourismusverband Osttirol on osttirol.com and Outdooractive; Nationalpark Region Hohe Tauern Kärnten on Outdooractive), screen of 4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH on Outdooractive: “Ederplan Runde vom Parkplatz Stronach”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Iselsberg-Stronach (start; no commune page on oesterreich.gv.at), Dölsach (its 2010 lead order was repealed in December 2024) and Nikolsdorf (its commune page says it has no lead order) in Tyrol; part of the round near the summit runs in Winklern, Carinthia (no commune order; Carinthia default, lead throughout). No protected area on the line (OSM; Land Kärnten INSPIRE identify at 27 points; RIS has no Tyrolean protected-area dog rule). Roads: none; 820 m of forest track and 6.37 km of path, no sac_scale on OSM (T1); the board grades it Mittel. Cattle graze round the Anna-Schutzhaus in summer (gates on the way up). The start is a forest car park at the end of a toll gravel road from Stronach (€6 at an unmanned barrier); no lift. Built on the board’s own line: up to the hut and the summit, once round the top on the Rundweg Annahütte and the Kleine Ederplanrunde, and back down the same way, 7.2 km drawn against 7.1 km published.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Iselsberg-Stronach – Anna-Schutzhaus – Ederplan (above Lienz)",
+      distance: 7.1,
+      elevation: 617,
+      hours: '2.92',
+      routeShape: 'lollipop',
+      routeShapeNote: "Up to the Anna-Schutzhaus, once round the top over the Ederplan summit, and back down the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the forest car park above Stronach, at the end of the toll gravel road that leaves the Iselsberg road (B107) at the bend towards Stronach (€6 in cash at the unmanned barrier). The signed path to the Ederplan starts across from the car park, where the Nationalpark Region Hohe Tauern Kärnten starts the walk.",
+        "sequence": "Climb fairly steeply in hairpins through the forest, through a few pasture gates, to a clearing. After about 1 h 30 the path leaves the forest and passes a small stone hut; a few more hairpins bring you to the Anna-Schutzhaus. From the hut follow the path to the summit cross of the Ederplan, about 20 min. Carry on along the waymarked Rundweg Annahütte to the junction with the Rundwanderweg klein, turn right and go down through the forest, about 15 min, back to the Anna-Schutzhaus. From the hut go back down the same way to the car park.",
+        "switches": "The signed path across from the car park; up in hairpins through the forest and the pasture gates; past the stone hut to the Anna-Schutzhaus; up to the Ederplan summit cross; on along the Rundweg Annahütte; right at the Rundwanderweg klein junction, down through the forest to the hut; back down the same way.",
+        "sources": [
+          {
+            "label": "Nationalpark Region Hohe Tauern Kärnten, Ederplan Runde vom Parkplatz Stronach (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/32201865",
+            "authority": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lienz Dolomites from the Anna-Schutzhaus (Herzi Pinki on Wikimedia Commons, CC BY-SA 4.0), 8 August 2014, 4 m from the line.",
+        route: "Official loop of 7.1 km from Forest car park above Stronach, Iselsberg-Stronach, as the Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 7.2 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the forest car park above Stronach, take the signed path to the Ederplan up through the forest to the Anna-Schutzhaus and the summit cross, follow the Rundweg Annahütte on to the junction with the Rundwanderweg klein, turn right down through the forest back to the Anna-Schutzhaus, and go back down the same way to the car park.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7.1 km, 617 m of climb (Nationalpark Region Hohe Tauern Kärnten), between 1,461 m and 2,070 m. EU-DEM puts the line between 1,466 m and 2,055 m with 594 m of climb. The line ORMA drew from the board’s own measures 7.2 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH on Outdooractive, “Ederplan Runde vom Parkplatz Stronach” (its tour page, with figures and line)",
+          "Iselsberg-Stronach: no commune page with a lead or muzzle order on oesterreich.gv.at (checked 4 December 2026)",
+          "Dölsach: its 2010 lead order was repealed in December 2024; only dog-waste rules remain (doelsach.at, ORMA Austrian standard note)",
+          "Nikolsdorf: the commune page on oesterreich.gv.at says it has no lead or muzzle order (checked 4 December 2026)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "Winklern (Carinthia): the commune page on oesterreich.gv.at gives no lead or muzzle order (checked 4 December 2026), so ORMA’s Carinthia default applies",
+          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at identify, read 4 December 2026): no national park, Natura 2000 site, nature reserve or landscape protection area at 27 points along the line",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026); OSM shows no protected area on either line (4 December 2026)",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cattle graze round the Anna-Schutzhaus in summer and the path goes through pasture gates: keep your dog on a short lead, close the gates, and give the herd room","The path climbs fairly steeply in hairpins through the forest: take it slowly with an older dog, and carry water for the climb","Part of the round near the summit runs in Carinthia, where a lead is required at all times outside villages"],
+      terrainType: "Forest path, forest track and alpine meadow",
+      shadeDescription: "Mostly shaded: about two thirds of the walk run through the forest; the top round the Anna-Schutzhaus and the summit is open meadow.",
+      terrainDescription: "A summit walk on the Ederplan, the viewpoint on the Tyrol–Carinthia border above Iselsberg, from a forest car park above Stronach up through the forest to the Anna-Schutzhaus. From the top the Lienz Dolomites stand straight across the Drau valley, with Lienz, the Mölltal and the Schober group around.",
+      waterDescription: "The Anna-Schutzhaus below the summit serves food and drink when it is open in summer. No stream on the way up: bring water and a bowl.",
+      dogNotes: "Part of the round near the summit runs in Carinthia, where the law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), so keep your dog on a lead for the whole walk and carry a muzzle. Iselsberg-Stronach, Dölsach and Nikolsdorf on the Tyrolean side have no lead order of their own: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the forest car park above Stronach (toll gravel road, €6 in cash): about 7.1 km with 617 m of climb, about 2 h 55. The board recommends it on hot summer days, since two thirds of the path is in the forest; walking poles help on the steep hairpins.",
+      sourceLinks: [
+        { label: "Nationalpark Region Hohe Tauern Kärnten on Outdooractive, Ederplan Runde vom Parkplatz Stronach", url: "https://www.outdooractive.com/de/r/32201865" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.834893, lng: 12.885749, label: "Forest car park above Stronach, Iselsberg-Stronach" },
+      desc: "A summit walk from the forest car park above Stronach up to the Anna-Schutzhaus and the Ederplan, once round the top and back the same way, with the Lienz Dolomites across the valley. 7.1 km, about 2 h 55."
     }
   };
 
