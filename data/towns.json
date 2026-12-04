@@ -1,10 +1,69 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-09-16T16:05:11.957Z",
+ "generatedAt": "2026-12-04T12:08:05.041Z",
  "source": "OpenStreetMap via Overpass, ODbL",
  "reachKm": 40,
  "note": "place=city and place=town with at least one ORMA trail within 40 km. Rebuild with npm run fetch:towns.",
  "towns": [
+  {
+   "id": "osm-node-62505581",
+   "name": "Milano",
+   "names": [
+    "Milano",
+    "Mailand",
+    "Milan"
+   ],
+   "place": "city",
+   "lat": 45.4642,
+   "lng": 9.1896,
+   "population": 1350000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63621589",
+   "name": "Torino",
+   "names": [
+    "Torino",
+    "Turin"
+   ],
+   "place": "city",
+   "lat": 45.0678,
+   "lng": 7.6825,
+   "population": 856745,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66586322",
+   "name": "Genova",
+   "names": [
+    "Genova",
+    "Genua",
+    "Gênes",
+    "Genoa"
+   ],
+   "place": "city",
+   "lat": 44.4073,
+   "lng": 8.9339,
+   "population": 567904,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64778101",
+   "name": "Verona",
+   "names": [
+    "Verona",
+    "Vérone"
+   ],
+   "place": "city",
+   "lat": 45.4385,
+   "lng": 10.9924,
+   "population": 259966,
+   "region": "veneto",
+   "country": "IT"
+  },
   {
    "id": "osm-node-33622904",
    "name": "Genève",
@@ -22,6 +81,19 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-62505590",
+   "name": "Brescia",
+   "names": [
+    "Brescia"
+   ],
+   "place": "city",
+   "lat": 45.5398,
+   "lng": 10.22,
+   "population": 187567,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-26686589",
    "name": "Grenoble",
    "names": [
@@ -31,8 +103,22 @@
    "lat": 45.1876,
    "lng": 5.7358,
    "population": 157477,
-   "region": "savoy",
+   "region": "frenchalps",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-35295150",
+   "name": "Lausanne",
+   "names": [
+    "Lausanne",
+    "Losanna"
+   ],
+   "place": "city",
+   "lat": 46.5218,
+   "lng": 6.6327,
+   "population": 145596,
+   "region": "switzerland",
+   "country": "CH"
   },
   {
    "id": "osm-node-26692465",
@@ -48,6 +134,61 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-34840064",
+   "name": "Innsbruck",
+   "names": [
+    "Innsbruck"
+   ],
+   "place": "city",
+   "lat": 47.2654,
+   "lng": 11.3928,
+   "population": 130585,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-18477455",
+   "name": "Bern",
+   "names": [
+    "Bern",
+    "Berna",
+    "Berne"
+   ],
+   "place": "city",
+   "lat": 46.9485,
+   "lng": 7.4522,
+   "population": 128848,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-2289017953",
+   "name": "Bergamo",
+   "names": [
+    "Bergamo",
+    "Bergame"
+   ],
+   "place": "city",
+   "lat": 45.6945,
+   "lng": 9.6699,
+   "population": 120569,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62515124",
+   "name": "Monza",
+   "names": [
+    "Monza"
+   ],
+   "place": "city",
+   "lat": 45.5845,
+   "lng": 9.2749,
+   "population": 120204,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-64776484",
    "name": "Trento",
    "names": [
@@ -60,6 +201,20 @@
    "lng": 11.1258,
    "population": 119359,
    "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64778102",
+   "name": "Vicenza",
+   "names": [
+    "Vicenza",
+    "Vicence"
+   ],
+   "place": "city",
+   "lat": 45.5488,
+   "lng": 11.5479,
+   "population": 112953,
+   "region": "veneto",
    "country": "IT"
   },
   {
@@ -78,6 +233,155 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-66502664",
+   "name": "Udine",
+   "names": [
+    "Udine"
+   ],
+   "place": "city",
+   "lat": 46.0635,
+   "lng": 13.2358,
+   "population": 99169,
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66586332",
+   "name": "La Spezia",
+   "names": [
+    "La Spezia"
+   ],
+   "place": "city",
+   "lat": 44.1034,
+   "lng": 9.8217,
+   "population": 92711,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63621601",
+   "name": "Alessandria",
+   "names": [
+    "Alessandria",
+    "Alexandrie"
+   ],
+   "place": "city",
+   "lat": 44.913,
+   "lng": 8.6155,
+   "population": 90987,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-5469673334",
+   "name": "Como",
+   "names": [
+    "Como",
+    "Côme"
+   ],
+   "place": "city",
+   "lat": 45.8116,
+   "lng": 9.083,
+   "population": 83422,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62517071",
+   "name": "Busto Arsizio",
+   "names": [
+    "Busto Arsizio"
+   ],
+   "place": "city",
+   "lat": 45.6119,
+   "lng": 8.8518,
+   "population": 83094,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62505628",
+   "name": "Varese",
+   "names": [
+    "Varese",
+    "Väris",
+    "Varèse"
+   ],
+   "place": "city",
+   "lat": 45.8175,
+   "lng": 8.8264,
+   "population": 78962,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-63621610",
+   "name": "Asti",
+   "names": [
+    "Asti"
+   ],
+   "place": "city",
+   "lat": 44.9005,
+   "lng": 8.2069,
+   "population": 71276,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-1376769426",
+   "name": "Lugano",
+   "names": [
+    "Lugano"
+   ],
+   "place": "city",
+   "lat": 46.0038,
+   "lng": 8.9512,
+   "population": 67000,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-61753368",
+   "name": "Massa",
+   "names": [
+    "Massa"
+   ],
+   "place": "city",
+   "lat": 44.0359,
+   "lng": 10.1396,
+   "population": 65801,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66586339",
+   "name": "Savona",
+   "names": [
+    "Savona",
+    "Savone"
+   ],
+   "place": "city",
+   "lat": 44.308,
+   "lng": 8.481,
+   "population": 61345,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63621631",
+   "name": "Cuneo",
+   "names": [
+    "Cuneo",
+    "Coni"
+   ],
+   "place": "city",
+   "lat": 44.3896,
+   "lng": 7.5479,
+   "population": 55939,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-66502659",
    "name": "Pordenone",
    "names": [
@@ -88,6 +392,142 @@
    "lng": 12.6597,
    "population": 51229,
    "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63621624",
+   "name": "Biella",
+   "names": [
+    "Biella",
+    "Bielle"
+   ],
+   "place": "city",
+   "lat": 45.5664,
+   "lng": 8.0543,
+   "population": 45740,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62505597",
+   "name": "Lecco",
+   "names": [
+    "Lecco"
+   ],
+   "place": "city",
+   "lat": 45.8554,
+   "lng": 9.3896,
+   "population": 45501,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63621650",
+   "name": "Vercelli",
+   "names": [
+    "Vercelli",
+    "Verceil"
+   ],
+   "place": "city",
+   "lat": 45.3252,
+   "lng": 8.4228,
+   "population": 45132,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66586326",
+   "name": "Imperia",
+   "names": [
+    "Imperia"
+   ],
+   "place": "city",
+   "lat": 43.8862,
+   "lng": 8.0286,
+   "population": 42369,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-252686619",
+   "name": "Aosta - Aoste",
+   "names": [
+    "Aosta - Aoste",
+    "Aosta",
+    "Aoste"
+   ],
+   "place": "city",
+   "lat": 45.7373,
+   "lng": 7.3204,
+   "population": 30000,
+   "region": "aosta",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514732",
+   "name": "Sesto San Giovanni",
+   "names": [
+    "Sesto San Giovanni"
+   ],
+   "place": "town",
+   "lat": 45.5348,
+   "lng": 9.2372,
+   "population": 78850,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-9626048074",
+   "name": "Cinisello Balsamo",
+   "names": [
+    "Cinisello Balsamo"
+   ],
+   "place": "town",
+   "lat": 45.5586,
+   "lng": 9.2142,
+   "population": 73500,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-51296461",
+   "name": "Rosenheim",
+   "names": [
+    "Rosenheim"
+   ],
+   "place": "town",
+   "lat": 47.8558,
+   "lng": 12.1273,
+   "population": 61844,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-29777261",
+   "name": "Villach",
+   "names": [
+    "Villach",
+    "Villaco"
+   ],
+   "place": "town",
+   "lat": 46.6167,
+   "lng": 13.85,
+   "population": 61221,
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62515167",
+   "name": "Legnano",
+   "names": [
+    "Legnano",
+    "Ligni"
+   ],
+   "place": "town",
+   "lat": 45.5946,
+   "lng": 8.9182,
+   "population": 60000,
+   "region": "lombardy",
    "country": "IT"
   },
   {
@@ -104,6 +544,217 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-61753614",
+   "name": "Carrara",
+   "names": [
+    "Carrara",
+    "Carrare"
+   ],
+   "place": "town",
+   "lat": 44.0797,
+   "lng": 10.0978,
+   "population": 58666,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63630170",
+   "name": "Moncalieri",
+   "names": [
+    "Moncalieri"
+   ],
+   "place": "town",
+   "lat": 45.0005,
+   "lng": 7.6848,
+   "population": 57249,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66586759",
+   "name": "Sanremo",
+   "names": [
+    "Sanremo"
+   ],
+   "place": "town",
+   "lat": 43.817,
+   "lng": 7.7751,
+   "population": 54807,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63629886",
+   "name": "Rivoli",
+   "names": [
+    "Rivoli"
+   ],
+   "place": "town",
+   "lat": 45.0697,
+   "lng": 7.5177,
+   "population": 49792,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62513945",
+   "name": "Cologno Monzese",
+   "names": [
+    "Cologno Monzese"
+   ],
+   "place": "town",
+   "lat": 45.5286,
+   "lng": 9.2782,
+   "population": 48262,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-9456370701",
+   "name": "Paderno Dugnano",
+   "names": [
+    "Paderno Dugnano"
+   ],
+   "place": "town",
+   "lat": 45.5719,
+   "lng": 9.1692,
+   "population": 48000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63630144",
+   "name": "Nichelino",
+   "names": [
+    "Nichelino"
+   ],
+   "place": "town",
+   "lat": 44.9955,
+   "lng": 7.6466,
+   "population": 47791,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63629576",
+   "name": "Collegno",
+   "names": [
+    "Collegno"
+   ],
+   "place": "town",
+   "lat": 45.0775,
+   "lng": 7.5724,
+   "population": 46641,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62517494",
+   "name": "Gallarate",
+   "names": [
+    "Gallarate"
+   ],
+   "place": "town",
+   "lat": 45.6599,
+   "lng": 8.7932,
+   "population": 46361,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-63630721",
+   "name": "Settimo Torinese",
+   "names": [
+    "Settimo Torinese"
+   ],
+   "place": "town",
+   "lat": 45.1372,
+   "lng": 7.7713,
+   "population": 45623,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514201",
+   "name": "Seregno",
+   "names": [
+    "Seregno"
+   ],
+   "place": "town",
+   "lat": 45.6497,
+   "lng": 9.2054,
+   "population": 44789,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-178582316",
+   "name": "Thun",
+   "names": [
+    "Thun",
+    "Thoune"
+   ],
+   "place": "town",
+   "lat": 46.7583,
+   "lng": 7.6281,
+   "population": 43905,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-1376769424",
+   "name": "Bellinzona",
+   "names": [
+    "Bellinzona",
+    "Bellinzone"
+   ],
+   "place": "town",
+   "lat": 46.1921,
+   "lng": 9.0206,
+   "population": 43785,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779228",
+   "name": "Bassano del Grappa",
+   "names": [
+    "Bassano del Grappa"
+   ],
+   "place": "town",
+   "lat": 45.7669,
+   "lng": 11.7343,
+   "population": 43372,
+   "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62513880",
+   "name": "Desio",
+   "names": [
+    "Desio"
+   ],
+   "place": "town",
+   "lat": 45.6183,
+   "lng": 9.2081,
+   "population": 42000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-26691823",
+   "name": "Gap",
+   "names": [
+    "Gap"
+   ],
+   "place": "town",
+   "lat": 44.5612,
+   "lng": 6.0821,
+   "population": 40500,
+   "region": "frenchalps",
+   "country": "FR"
+  },
+  {
    "id": "osm-node-270664155",
    "name": "Rovereto",
    "names": [
@@ -117,6 +768,45 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-1567061446",
+   "name": "Köniz",
+   "names": [
+    "Köniz"
+   ],
+   "place": "town",
+   "lat": 46.9222,
+   "lng": 7.4131,
+   "population": 39794,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-64779170",
+   "name": "Schio",
+   "names": [
+    "Schio"
+   ],
+   "place": "town",
+   "lat": 45.7114,
+   "lng": 11.3554,
+   "population": 39355,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63628929",
+   "name": "Grugliasco",
+   "names": [
+    "Grugliasco"
+   ],
+   "place": "town",
+   "lat": 45.068,
+   "lng": 7.5776,
+   "population": 38725,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-1704314483",
    "name": "Saint-Martin-d'Hères",
    "names": [
@@ -126,8 +816,34 @@
    "lat": 45.1837,
    "lng": 5.7545,
    "population": 38454,
-   "region": "savoy",
+   "region": "frenchalps",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-62516764",
+   "name": "Voghera",
+   "names": [
+    "Voghera"
+   ],
+   "place": "town",
+   "lat": 44.9927,
+   "lng": 9.0087,
+   "population": 38183,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62517406",
+   "name": "Saronno",
+   "names": [
+    "Saronno"
+   ],
+   "place": "town",
+   "lat": 45.6257,
+   "lng": 9.0373,
+   "population": 38000,
+   "region": "lombardy",
+   "country": "IT"
   },
   {
    "id": "osm-node-26691797",
@@ -141,6 +857,50 @@
    "population": 37918,
    "region": "savoy",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-1685926271",
+   "name": "Fribourg",
+   "names": [
+    "Fribourg",
+    "Friburgo",
+    "Freiburg",
+    "Freiburg im Üechtland"
+   ],
+   "place": "town",
+   "lat": 46.8056,
+   "lng": 7.1613,
+   "population": 37485,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62514263",
+   "name": "Rozzano",
+   "names": [
+    "Rozzano"
+   ],
+   "place": "town",
+   "lat": 45.383,
+   "lng": 9.1545,
+   "population": 37207,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-1577255384",
+   "name": "Chur",
+   "names": [
+    "Chur",
+    "Coira",
+    "Coire"
+   ],
+   "place": "town",
+   "lat": 46.8547,
+   "lng": 9.5265,
+   "population": 37082,
+   "region": "switzerland",
+   "country": "CH"
   },
   {
    "id": "osm-node-26692157",
@@ -166,8 +926,21 @@
    "lat": 45.1482,
    "lng": 5.7187,
    "population": 36849,
-   "region": "savoy",
+   "region": "frenchalps",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-62514676",
+   "name": "Rho",
+   "names": [
+    "Rho"
+   ],
+   "place": "town",
+   "lat": 45.5289,
+   "lng": 9.0416,
+   "population": 36000,
+   "region": "lombardy",
+   "country": "IT"
   },
   {
    "id": "osm-node-64778091",
@@ -180,6 +953,58 @@
    "lng": 12.2182,
    "population": 35870,
    "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-32627098",
+   "name": "Feldkirch",
+   "names": [
+    "Feldkirch"
+   ],
+   "place": "town",
+   "lat": 47.2376,
+   "lng": 9.5982,
+   "population": 35793,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-63631271",
+   "name": "Venaria Reale",
+   "names": [
+    "Venaria Reale"
+   ],
+   "place": "town",
+   "lat": 45.1348,
+   "lng": 7.6269,
+   "population": 35660,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63621678",
+   "name": "Casale Monferrato",
+   "names": [
+    "Casale Monferrato"
+   ],
+   "place": "town",
+   "lat": 45.1363,
+   "lng": 8.4498,
+   "population": 35244,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62511075",
+   "name": "Cantù",
+   "names": [
+    "Cantù"
+   ],
+   "place": "town",
+   "lat": 45.7395,
+   "lng": 9.1291,
+   "population": 35153,
+   "region": "lombardy",
    "country": "IT"
   },
   {
@@ -196,6 +1021,20 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-197501928",
+   "name": "Sion",
+   "names": [
+    "Sion",
+    "Sitten"
+   ],
+   "place": "town",
+   "lat": 46.2312,
+   "lng": 7.3589,
+   "population": 34599,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
    "id": "osm-node-36650976",
    "name": "Vernier",
    "names": [
@@ -207,6 +1046,19 @@
    "population": 34477,
    "region": "savoy",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-62515160",
+   "name": "Lissone",
+   "names": [
+    "Lissone"
+   ],
+   "place": "town",
+   "lat": 45.6108,
+   "lng": 9.2408,
+   "population": 34450,
+   "region": "lombardy",
+   "country": "IT"
   },
   {
    "id": "osm-node-64777070",
@@ -225,6 +1077,123 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-63629005",
+   "name": "Pinerolo",
+   "names": [
+    "Pinerolo"
+   ],
+   "place": "town",
+   "lat": 44.8873,
+   "lng": 7.3319,
+   "population": 33494,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62513859",
+   "name": "Corsico",
+   "names": [
+    "Corsico"
+   ],
+   "place": "town",
+   "lat": 45.4316,
+   "lng": 9.1097,
+   "population": 33273,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514241",
+   "name": "Segrate",
+   "names": [
+    "Segrate"
+   ],
+   "place": "town",
+   "lat": 45.4907,
+   "lng": 9.2948,
+   "population": 33199,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64778872",
+   "name": "Villafranca di Verona",
+   "names": [
+    "Villafranca di Verona"
+   ],
+   "place": "town",
+   "lat": 45.3509,
+   "lng": 10.846,
+   "population": 33194,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514490",
+   "name": "Cesano Maderno",
+   "names": [
+    "Cesano Maderno"
+   ],
+   "place": "town",
+   "lat": 45.6284,
+   "lng": 9.1468,
+   "population": 33094,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62511253",
+   "name": "Crema",
+   "names": [
+    "Crema"
+   ],
+   "place": "town",
+   "lat": 45.3629,
+   "lng": 9.6874,
+   "population": 32981,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63629176",
+   "name": "Chieri",
+   "names": [
+    "Chieri"
+   ],
+   "place": "town",
+   "lat": 45.0139,
+   "lng": 7.8224,
+   "population": 32868,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514287",
+   "name": "San Donato Milanese",
+   "names": [
+    "San Donato Milanese"
+   ],
+   "place": "town",
+   "lat": 45.4181,
+   "lng": 9.2716,
+   "population": 32354,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-3807604352",
+   "name": "Pioltello",
+   "names": [
+    "Pioltello"
+   ],
+   "place": "town",
+   "lat": 45.501,
+   "lng": 9.3263,
+   "population": 31936,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-2989358394",
    "name": "Aix-les-Bains",
    "names": [
@@ -236,6 +1205,97 @@
    "population": 31874,
    "region": "savoy",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-62515112",
+   "name": "Brugherio",
+   "names": [
+    "Brugherio"
+   ],
+   "place": "town",
+   "lat": 45.5507,
+   "lng": 9.3012,
+   "population": 31470,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514849",
+   "name": "San Giuliano Milanese",
+   "names": [
+    "San Giuliano Milanese"
+   ],
+   "place": "town",
+   "lat": 45.395,
+   "lng": 9.2843,
+   "population": 31295,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-1423795316",
+   "name": "Bra",
+   "names": [
+    "Bra"
+   ],
+   "place": "town",
+   "lat": 44.6977,
+   "lng": 7.8543,
+   "population": 30224,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62513835",
+   "name": "Limbiate",
+   "names": [
+    "Limbiate"
+   ],
+   "place": "town",
+   "lat": 45.5984,
+   "lng": 9.1194,
+   "population": 30000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63626526",
+   "name": "Alba",
+   "names": [
+    "Alba"
+   ],
+   "place": "town",
+   "lat": 44.7007,
+   "lng": 8.0358,
+   "population": 29910,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66586646",
+   "name": "Rapallo",
+   "names": [
+    "Rapallo"
+   ],
+   "place": "town",
+   "lat": 44.3492,
+   "lng": 9.2316,
+   "population": 29796,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240098122",
+   "name": "Yverdon-les-Bains",
+   "names": [
+    "Yverdon-les-Bains"
+   ],
+   "place": "town",
+   "lat": 46.7786,
+   "lng": 6.6409,
+   "population": 29406,
+   "region": "switzerland",
+   "country": "CH"
   },
   {
    "id": "osm-node-64778718",
@@ -251,6 +1311,97 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-66586368",
+   "name": "Chiavari",
+   "names": [
+    "Chiavari"
+   ],
+   "place": "town",
+   "lat": 44.3176,
+   "lng": 9.3245,
+   "population": 27398,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63622144",
+   "name": "Novi Ligure",
+   "names": [
+    "Novi Ligure"
+   ],
+   "place": "town",
+   "lat": 44.7608,
+   "lng": 8.7896,
+   "population": 27223,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62515104",
+   "name": "Bresso",
+   "names": [
+    "Bresso"
+   ],
+   "place": "town",
+   "lat": 45.5372,
+   "lng": 9.189,
+   "population": 27132,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-1425042341",
+   "name": "Bulle",
+   "names": [
+    "Bulle"
+   ],
+   "place": "town",
+   "lat": 46.6191,
+   "lng": 7.0581,
+   "population": 27101,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62513890",
+   "name": "Garbagnate Milanese",
+   "names": [
+    "Garbagnate Milanese"
+   ],
+   "place": "town",
+   "lat": 45.5772,
+   "lng": 9.08,
+   "population": 27000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514526",
+   "name": "Cernusco sul Naviglio",
+   "names": [
+    "Cernusco sul Naviglio"
+   ],
+   "place": "town",
+   "lat": 45.5248,
+   "lng": 9.3306,
+   "population": 26958,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779216",
+   "name": "Valdagno",
+   "names": [
+    "Valdagno"
+   ],
+   "place": "town",
+   "lat": 45.6413,
+   "lng": 11.3041,
+   "population": 26234,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-197507412",
    "name": "Montreux",
    "names": [
@@ -260,8 +1411,297 @@
    "lat": 46.4311,
    "lng": 6.913,
    "population": 26208,
-   "region": "savoy",
-   "country": "FR"
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-27383264",
+   "name": "Garmisch-Partenkirchen",
+   "names": [
+    "Garmisch-Partenkirchen"
+   ],
+   "place": "town",
+   "lat": 47.4924,
+   "lng": 11.0963,
+   "population": 26102,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-240104288",
+   "name": "Kriens",
+   "names": [
+    "Kriens"
+   ],
+   "place": "town",
+   "lat": 47.0341,
+   "lng": 8.2808,
+   "population": 25932,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-64779107",
+   "name": "Arzignano",
+   "names": [
+    "Arzignano"
+   ],
+   "place": "town",
+   "lat": 45.5193,
+   "lng": 11.3386,
+   "population": 25844,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62506103",
+   "name": "Treviglio",
+   "names": [
+    "Treviglio"
+   ],
+   "place": "town",
+   "lat": 45.5211,
+   "lng": 9.5925,
+   "population": 25736,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514360",
+   "name": "Vimercate",
+   "names": [
+    "Vimercate"
+   ],
+   "place": "town",
+   "lat": 45.614,
+   "lng": 9.3701,
+   "population": 25536,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62505983",
+   "name": "Seriate",
+   "names": [
+    "Seriate"
+   ],
+   "place": "town",
+   "lat": 45.6844,
+   "lng": 9.718,
+   "population": 25380,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63622397",
+   "name": "Tortona",
+   "names": [
+    "Tortona",
+    "Tortone"
+   ],
+   "place": "town",
+   "lat": 44.8967,
+   "lng": 8.8641,
+   "population": 25227,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64778902",
+   "name": "San Giovanni Lupatoto",
+   "names": [
+    "San Giovanni Lupatoto"
+   ],
+   "place": "town",
+   "lat": 45.382,
+   "lng": 11.0449,
+   "population": 25066,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514065",
+   "name": "Buccinasco",
+   "names": [
+    "Buccinasco"
+   ],
+   "place": "town",
+   "lat": 45.4223,
+   "lng": 9.1083,
+   "population": 25000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63627304",
+   "name": "Fossano",
+   "names": [
+    "Fossano"
+   ],
+   "place": "town",
+   "lat": 44.5493,
+   "lng": 7.725,
+   "population": 24854,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66587093",
+   "name": "Albenga",
+   "names": [
+    "Albenga"
+   ],
+   "place": "town",
+   "lat": 44.0493,
+   "lng": 8.2131,
+   "population": 24213,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66586929",
+   "name": "Ventimiglia",
+   "names": [
+    "Ventimiglia",
+    "Vintimille"
+   ],
+   "place": "town",
+   "lat": 43.7918,
+   "lng": 7.6033,
+   "population": 24189,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779193",
+   "name": "Thiene",
+   "names": [
+    "Thiene"
+   ],
+   "place": "town",
+   "lat": 45.706,
+   "lng": 11.4797,
+   "population": 24059,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514811",
+   "name": "Parabiago",
+   "names": [
+    "Parabiago"
+   ],
+   "place": "town",
+   "lat": 45.5586,
+   "lng": 8.948,
+   "population": 23950,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779024",
+   "name": "Montecchio Maggiore",
+   "names": [
+    "Montecchio Maggiore"
+   ],
+   "place": "town",
+   "lat": 45.5051,
+   "lng": 11.4084,
+   "population": 23664,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62507622",
+   "name": "Desenzano del Garda",
+   "names": [
+    "Desenzano del Garda"
+   ],
+   "place": "town",
+   "lat": 45.4695,
+   "lng": 10.5389,
+   "population": 23651,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63629545",
+   "name": "Chivasso",
+   "names": [
+    "Chivasso"
+   ],
+   "place": "town",
+   "lat": 45.1898,
+   "lng": 7.886,
+   "population": 23648,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514506",
+   "name": "Cesano Boscone",
+   "names": [
+    "Cesano Boscone"
+   ],
+   "place": "town",
+   "lat": 45.4475,
+   "lng": 9.0934,
+   "population": 23593,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-661155752",
+   "name": "Muggiò",
+   "names": [
+    "Muggiò"
+   ],
+   "place": "town",
+   "lat": 45.5932,
+   "lng": 9.2271,
+   "population": 23538,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63628889",
+   "name": "Ivrea",
+   "names": [
+    "Ivrea",
+    "Ivrée"
+   ],
+   "place": "town",
+   "lat": 45.4674,
+   "lng": 7.8748,
+   "population": 23536,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62506457",
+   "name": "Dalmine",
+   "names": [
+    "Dalmine"
+   ],
+   "place": "town",
+   "lat": 45.6472,
+   "lng": 9.6019,
+   "population": 23322,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62515156",
+   "name": "Nova Milanese",
+   "names": [
+    "Nova Milanese"
+   ],
+   "place": "town",
+   "lat": 45.5893,
+   "lng": 9.2004,
+   "population": 23157,
+   "region": "lombardy",
+   "country": "IT"
   },
   {
    "id": "osm-node-64777005",
@@ -279,6 +1719,19 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-63629114",
+   "name": "Carmagnola",
+   "names": [
+    "Carmagnola"
+   ],
+   "place": "town",
+   "lat": 44.8456,
+   "lng": 7.7193,
+   "population": 23000,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-26691717",
    "name": "Fontaine",
    "names": [
@@ -288,8 +1741,34 @@
    "lat": 45.195,
    "lng": 5.687,
    "population": 22891,
-   "region": "savoy",
+   "region": "frenchalps",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-66586997",
+   "name": "Sarzana",
+   "names": [
+    "Sarzana"
+   ],
+   "place": "town",
+   "lat": 44.1132,
+   "lng": 9.96,
+   "population": 21976,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63625794",
+   "name": "Mondovì",
+   "names": [
+    "Mondovì"
+   ],
+   "place": "town",
+   "lat": 44.39,
+   "lng": 7.8205,
+   "population": 21880,
+   "region": "piedmont",
+   "country": "IT"
   },
   {
    "id": "osm-node-36650971",
@@ -305,6 +1784,19 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-62515029",
+   "name": "Giussano",
+   "names": [
+    "Giussano"
+   ],
+   "place": "town",
+   "lat": 45.6994,
+   "lng": 9.2097,
+   "population": 21775,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-158220182",
    "name": "Martigny",
    "names": [
@@ -318,6 +1810,58 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-63627857",
+   "name": "Borgomanero",
+   "names": [
+    "Borgomanero"
+   ],
+   "place": "town",
+   "lat": 45.6989,
+   "lng": 8.4624,
+   "population": 21650,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63630476",
+   "name": "Orbassano",
+   "names": [
+    "Orbassano"
+   ],
+   "place": "town",
+   "lat": 45.0073,
+   "lng": 7.5369,
+   "population": 21581,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240050967",
+   "name": "Renens VD",
+   "names": [
+    "Renens VD"
+   ],
+   "place": "town",
+   "lat": 46.5349,
+   "lng": 6.5928,
+   "population": 21408,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-64779048",
+   "name": "San Bonifacio",
+   "names": [
+    "San Bonifacio"
+   ],
+   "place": "town",
+   "lat": 45.3956,
+   "lng": 11.2701,
+   "population": 21284,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-64776659",
    "name": "Pergine Valsugana",
    "names": [
@@ -329,6 +1873,45 @@
    "lng": 11.2407,
    "population": 21280,
    "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62515178",
+   "name": "Meda",
+   "names": [
+    "Meda"
+   ],
+   "place": "town",
+   "lat": 45.6625,
+   "lng": 9.1568,
+   "population": 21266,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62507440",
+   "name": "Lumezzane",
+   "names": [
+    "Lumezzane"
+   ],
+   "place": "town",
+   "lat": 45.6499,
+   "lng": 10.2615,
+   "population": 21000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514940",
+   "name": "Trezzano sul Naviglio",
+   "names": [
+    "Trezzano sul Naviglio"
+   ],
+   "place": "town",
+   "lat": 45.4182,
+   "lng": 9.0711,
+   "population": 21000,
+   "region": "lombardy",
    "country": "IT"
   },
   {
@@ -358,6 +1941,19 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-62518274",
+   "name": "Cassano Magnago",
+   "names": [
+    "Cassano Magnago"
+   ],
+   "place": "town",
+   "lat": 45.6752,
+   "lng": 8.8256,
+   "population": 20668,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
    "id": "osm-node-64778115",
    "name": "Feltre",
    "names": [
@@ -381,6 +1977,110 @@
    "lng": 12.4938,
    "population": 20379,
    "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62509005",
+   "name": "Mariano Comense",
+   "names": [
+    "Mariano Comense"
+   ],
+   "place": "town",
+   "lat": 45.6971,
+   "lng": 9.1784,
+   "population": 20282,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64778383",
+   "name": "Cittadella",
+   "names": [
+    "Cittadella"
+   ],
+   "place": "town",
+   "lat": 45.6488,
+   "lng": 11.7836,
+   "population": 20155,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63629915",
+   "name": "Rivalta di Torino",
+   "names": [
+    "Rivalta di Torino"
+   ],
+   "place": "town",
+   "lat": 45.034,
+   "lng": 7.5184,
+   "population": 20112,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62515062",
+   "name": "Bollate",
+   "names": [
+    "Bollate"
+   ],
+   "place": "town",
+   "lat": 45.5427,
+   "lng": 9.1176,
+   "population": 20000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514787",
+   "name": "Novate Milanese",
+   "names": [
+    "Novate Milanese"
+   ],
+   "place": "town",
+   "lat": 45.5317,
+   "lng": 9.1407,
+   "population": 20000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-1360226182",
+   "name": "Bussolengo",
+   "names": [
+    "Bussolengo"
+   ],
+   "place": "town",
+   "lat": 45.4741,
+   "lng": 10.8462,
+   "population": 19938,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62513952",
+   "name": "Cornaredo",
+   "names": [
+    "Cornaredo"
+   ],
+   "place": "town",
+   "lat": 45.5017,
+   "lng": 9.0257,
+   "population": 19928,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63625935",
+   "name": "Savigliano",
+   "names": [
+    "Savigliano"
+   ],
+   "place": "town",
+   "lat": 44.644,
+   "lng": 7.6559,
+   "population": 19884,
+   "region": "piedmont",
    "country": "IT"
   },
   {
@@ -410,6 +2110,19 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-62506998",
+   "name": "Romano di Lombardia",
+   "names": [
+    "Romano di Lombardia"
+   ],
+   "place": "town",
+   "lat": 45.5202,
+   "lng": 9.7553,
+   "population": 19802,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-240039598",
    "name": "Nyon",
    "names": [
@@ -423,6 +2136,136 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-26902437",
+   "name": "Kufstein",
+   "names": [
+    "Kufstein"
+   ],
+   "place": "town",
+   "lat": 47.583,
+   "lng": 12.1692,
+   "population": 19223,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-62505616",
+   "name": "Sondrio",
+   "names": [
+    "Sondrio"
+   ],
+   "place": "town",
+   "lat": 46.1712,
+   "lng": 9.8716,
+   "population": 19208,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63622583",
+   "name": "Acqui Terme",
+   "names": [
+    "Acqui Terme"
+   ],
+   "place": "town",
+   "lat": 44.6743,
+   "lng": 8.4685,
+   "population": 19184,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62508559",
+   "name": "Montichiari",
+   "names": [
+    "Montichiari"
+   ],
+   "place": "town",
+   "lat": 45.4152,
+   "lng": 10.3907,
+   "population": 19101,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-9014806060",
+   "name": "Arese",
+   "names": [
+    "Arese"
+   ],
+   "place": "town",
+   "lat": 45.5499,
+   "lng": 9.0783,
+   "population": 19000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62515042",
+   "name": "Cusano Milanino",
+   "names": [
+    "Cusano Milanino"
+   ],
+   "place": "town",
+   "lat": 45.5513,
+   "lng": 9.182,
+   "population": 19000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514249",
+   "name": "Senago",
+   "names": [
+    "Senago"
+   ],
+   "place": "town",
+   "lat": 45.5779,
+   "lng": 9.122,
+   "population": 19000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62509114",
+   "name": "Palazzolo sull'Oglio",
+   "names": [
+    "Palazzolo sull'Oglio"
+   ],
+   "place": "town",
+   "lat": 45.5991,
+   "lng": 9.885,
+   "population": 18917,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514749",
+   "name": "Seveso",
+   "names": [
+    "Seveso"
+   ],
+   "place": "town",
+   "lat": 45.6435,
+   "lng": 9.1374,
+   "population": 18728,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66586516",
+   "name": "Sestri Levante",
+   "names": [
+    "Sestri Levante"
+   ],
+   "place": "town",
+   "lat": 44.2715,
+   "lng": 9.3959,
+   "population": 18578,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-285985177",
    "name": "Meylan",
    "names": [
@@ -432,8 +2275,47 @@
    "lat": 45.2097,
    "lng": 5.7784,
    "population": 18573,
-   "region": "savoy",
+   "region": "frenchalps",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-62515130",
+   "name": "Melzo",
+   "names": [
+    "Melzo"
+   ],
+   "place": "town",
+   "lat": 45.4986,
+   "lng": 9.4243,
+   "population": 18546,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63630803",
+   "name": "Domodossola",
+   "names": [
+    "Domodossola"
+   ],
+   "place": "town",
+   "lat": 46.1152,
+   "lng": 8.292,
+   "population": 18466,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62513360",
+   "name": "Castiglione delle Stiviere",
+   "names": [
+    "Castiglione delle Stiviere"
+   ],
+   "place": "town",
+   "lat": 45.3897,
+   "lng": 10.4889,
+   "population": 18428,
+   "region": "lombardy",
+   "country": "IT"
   },
   {
    "id": "osm-node-66502868",
@@ -449,6 +2331,32 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-63629799",
+   "name": "Beinasco",
+   "names": [
+    "Beinasco"
+   ],
+   "place": "town",
+   "lat": 45.0221,
+   "lng": 7.5794,
+   "population": 18198,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63629559",
+   "name": "Ciriè",
+   "names": [
+    "Ciriè"
+   ],
+   "place": "town",
+   "lat": 45.2353,
+   "lng": 7.6003,
+   "population": 18188,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-197504797",
    "name": "Monthey",
    "names": [
@@ -458,8 +2366,99 @@
    "lat": 46.2528,
    "lng": 6.9478,
    "population": 18178,
-   "region": "savoy",
-   "country": "FR"
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-53348358",
+   "name": "Kolbermoor",
+   "names": [
+    "Kolbermoor"
+   ],
+   "place": "town",
+   "lat": 47.8557,
+   "lng": 12.0596,
+   "population": 18065,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-62513962",
+   "name": "Cormano",
+   "names": [
+    "Cormano"
+   ],
+   "place": "town",
+   "lat": 45.544,
+   "lng": 9.1708,
+   "population": 18056,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63630397",
+   "name": "San Mauro Torinese",
+   "names": [
+    "San Mauro Torinese"
+   ],
+   "place": "town",
+   "lat": 45.1044,
+   "lng": 7.762,
+   "population": 17817,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62506213",
+   "name": "Albino",
+   "names": [
+    "Albino"
+   ],
+   "place": "town",
+   "lat": 45.7607,
+   "lng": 9.7969,
+   "population": 17800,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62515034",
+   "name": "Gorgonzola",
+   "names": [
+    "Gorgonzola"
+   ],
+   "place": "town",
+   "lat": 45.5316,
+   "lng": 9.4047,
+   "population": 17674,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-34578696",
+   "name": "Bad Aibling",
+   "names": [
+    "Bad Aibling"
+   ],
+   "place": "town",
+   "lat": 47.8641,
+   "lng": 12.0098,
+   "population": 17633,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-220376756",
+   "name": "Pully",
+   "names": [
+    "Pully"
+   ],
+   "place": "town",
+   "lat": 46.5098,
+   "lng": 6.6617,
+   "population": 17624,
+   "region": "switzerland",
+   "country": "CH"
   },
   {
    "id": "osm-node-64776755",
@@ -475,6 +2474,73 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-62507483",
+   "name": "Chiari",
+   "names": [
+    "Chiari"
+   ],
+   "place": "town",
+   "lat": 45.5365,
+   "lng": 9.9288,
+   "population": 17393,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63622604",
+   "name": "Valenza",
+   "names": [
+    "Valenza"
+   ],
+   "place": "town",
+   "lat": 45.0148,
+   "lng": 8.6457,
+   "population": 17305,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-18477010",
+   "name": "Burgdorf",
+   "names": [
+    "Burgdorf",
+    "Berthoud"
+   ],
+   "place": "town",
+   "lat": 47.0571,
+   "lng": 7.6237,
+   "population": 17292,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-63626805",
+   "name": "Saluzzo",
+   "names": [
+    "Saluzzo",
+    "Saluces"
+   ],
+   "place": "town",
+   "lat": 44.6446,
+   "lng": 7.4926,
+   "population": 17258,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-1736670592",
+   "name": "Digne-les-Bains",
+   "names": [
+    "Digne-les-Bains"
+   ],
+   "place": "town",
+   "lat": 44.0918,
+   "lng": 6.2346,
+   "population": 17192,
+   "region": "frenchalps",
+   "country": "FR"
+  },
+  {
    "id": "osm-node-26691796",
    "name": "Cluses",
    "names": [
@@ -486,6 +2552,32 @@
    "population": 17164,
    "region": "savoy",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-62508529",
+   "name": "Lonato del Garda",
+   "names": [
+    "Lonato del Garda"
+   ],
+   "place": "town",
+   "lat": 45.461,
+   "lng": 10.4845,
+   "population": 17160,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514743",
+   "name": "Settimo Milanese",
+   "names": [
+    "Settimo Milanese"
+   ],
+   "place": "town",
+   "lat": 45.4795,
+   "lng": 9.0547,
+   "population": 17134,
+   "region": "lombardy",
+   "country": "IT"
   },
   {
    "id": "osm-node-26691763",
@@ -501,6 +2593,45 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-64778941",
+   "name": "Pescantina",
+   "names": [
+    "Pescantina"
+   ],
+   "place": "town",
+   "lat": 45.4834,
+   "lng": 10.8691,
+   "population": 17128,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64778916",
+   "name": "Negrar di Valpolicella",
+   "names": [
+    "Negrar di Valpolicella"
+   ],
+   "place": "town",
+   "lat": 45.5297,
+   "lng": 10.94,
+   "population": 17093,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62515072",
+   "name": "Bovisio Masciago",
+   "names": [
+    "Bovisio Masciago"
+   ],
+   "place": "town",
+   "lat": 45.61,
+   "lng": 9.149,
+   "population": 17000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-26691472",
    "name": "Saint-Égrève",
    "names": [
@@ -510,7 +2641,7 @@
    "lat": 45.2325,
    "lng": 5.6818,
    "population": 16995,
-   "region": "savoy",
+   "region": "frenchalps",
    "country": "FR"
   },
   {
@@ -527,6 +2658,60 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-62515116",
+   "name": "Nerviano",
+   "names": [
+    "Nerviano"
+   ],
+   "place": "town",
+   "lat": 45.5536,
+   "lng": 8.9707,
+   "population": 16810,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63629456",
+   "name": "Giaveno",
+   "names": [
+    "Giaveno",
+    "Javein"
+   ],
+   "place": "town",
+   "lat": 45.042,
+   "lng": 7.352,
+   "population": 16747,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240079280",
+   "name": "Hohenems",
+   "names": [
+    "Hohenems"
+   ],
+   "place": "town",
+   "lat": 47.364,
+   "lng": 9.6893,
+   "population": 16720,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-60031299",
+   "name": "Sierre",
+   "names": [
+    "Sierre",
+    "Siders"
+   ],
+   "place": "town",
+   "lat": 46.2923,
+   "lng": 7.5323,
+   "population": 16711,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
    "id": "osm-node-36650975",
    "name": "Thônex",
    "names": [
@@ -538,6 +2723,84 @@
    "population": 16690,
    "region": "savoy",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-62513988",
+   "name": "Cassano d'Adda",
+   "names": [
+    "Cassano d'Adda"
+   ],
+   "place": "town",
+   "lat": 45.5263,
+   "lng": 9.5215,
+   "population": 16665,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62513157",
+   "name": "Arcore",
+   "names": [
+    "Arcore"
+   ],
+   "place": "town",
+   "lat": 45.6265,
+   "lng": 9.3215,
+   "population": 16663,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63629262",
+   "name": "Alpignano",
+   "names": [
+    "Alpignano"
+   ],
+   "place": "town",
+   "lat": 45.0957,
+   "lng": 7.5254,
+   "population": 16648,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779008",
+   "name": "Lonigo",
+   "names": [
+    "Lonigo"
+   ],
+   "place": "town",
+   "lat": 45.3881,
+   "lng": 11.388,
+   "population": 16391,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-9456508975",
+   "name": "Caronno Pertusella",
+   "names": [
+    "Caronno Pertusella"
+   ],
+   "place": "town",
+   "lat": 45.5971,
+   "lng": 9.0509,
+   "population": 16377,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62510360",
+   "name": "Erba",
+   "names": [
+    "Erba"
+   ],
+   "place": "town",
+   "lat": 45.8097,
+   "lng": 9.2167,
+   "population": 16374,
+   "region": "lombardy",
+   "country": "IT"
   },
   {
    "id": "osm-node-10296531759",
@@ -553,6 +2816,71 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-62518337",
+   "name": "Somma Lombardo",
+   "names": [
+    "Somma Lombardo"
+   ],
+   "place": "town",
+   "lat": 45.6836,
+   "lng": 8.7071,
+   "population": 16247,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-31517557",
+   "name": "Ostermundigen",
+   "names": [
+    "Ostermundigen"
+   ],
+   "place": "town",
+   "lat": 46.9583,
+   "lng": 7.4911,
+   "population": 16185,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-63630028",
+   "name": "Piossasco",
+   "names": [
+    "Piossasco"
+   ],
+   "place": "town",
+   "lat": 44.9909,
+   "lng": 7.4629,
+   "population": 16138,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514061",
+   "name": "Carate Brianza",
+   "names": [
+    "Carate Brianza"
+   ],
+   "place": "town",
+   "lat": 45.6765,
+   "lng": 9.2372,
+   "population": 16000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-1839613064",
+   "name": "Locarno",
+   "names": [
+    "Locarno"
+   ],
+   "place": "town",
+   "lat": 46.1696,
+   "lng": 8.7955,
+   "population": 16000,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
    "id": "osm-node-26691712",
    "name": "Rumilly",
    "names": [
@@ -564,6 +2892,58 @@
    "population": 15998,
    "region": "savoy",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-1376423353",
+   "name": "Herisau",
+   "names": [
+    "Herisau"
+   ],
+   "place": "town",
+   "lat": 47.3856,
+   "lng": 9.2788,
+   "population": 15943,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-76472938",
+   "name": "Telfs",
+   "names": [
+    "Telfs"
+   ],
+   "place": "town",
+   "lat": 47.3047,
+   "lng": 11.0715,
+   "population": 15920,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-240119749",
+   "name": "Bruckmühl",
+   "names": [
+    "Bruckmühl"
+   ],
+   "place": "town",
+   "lat": 47.8828,
+   "lng": 11.9146,
+   "population": 15878,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-63629237",
+   "name": "Caselle Torinese",
+   "names": [
+    "Caselle Torinese"
+   ],
+   "place": "town",
+   "lat": 45.1775,
+   "lng": 7.6464,
+   "population": 15857,
+   "region": "piedmont",
+   "country": "IT"
   },
   {
    "id": "osm-node-26697953",
@@ -580,10 +2960,152 @@
    "country": "FR"
   },
   {
-   "id": "osm-node-66503026",
-   "name": "Porcia / Purcie",
+   "id": "osm-node-197266469",
+   "name": "Steffisburg",
    "names": [
-    "Porcia / Purcie",
+    "Steffisburg"
+   ],
+   "place": "town",
+   "lat": 46.7775,
+   "lng": 7.6354,
+   "population": 15816,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62515173",
+   "name": "Melegnano",
+   "names": [
+    "Melegnano"
+   ],
+   "place": "town",
+   "lat": 45.3588,
+   "lng": 9.324,
+   "population": 15761,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62513166",
+   "name": "Bareggio",
+   "names": [
+    "Bareggio"
+   ],
+   "place": "town",
+   "lat": 45.4777,
+   "lng": 8.996,
+   "population": 15759,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62515354",
+   "name": "Mortara",
+   "names": [
+    "Mortara"
+   ],
+   "place": "town",
+   "lat": 45.2518,
+   "lng": 8.7377,
+   "population": 15673,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62507921",
+   "name": "Ghedi",
+   "names": [
+    "Ghedi"
+   ],
+   "place": "town",
+   "lat": 45.4014,
+   "lng": 10.2771,
+   "population": 15627,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62515076",
+   "name": "Besana in Brianza",
+   "names": [
+    "Besana in Brianza"
+   ],
+   "place": "town",
+   "lat": 45.7025,
+   "lng": 9.2895,
+   "population": 15582,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-279773023",
+   "name": "Mendrisio",
+   "names": [
+    "Mendrisio"
+   ],
+   "place": "town",
+   "lat": 45.871,
+   "lng": 8.9875,
+   "population": 15562,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-31238888",
+   "name": "Spittal an der Drau",
+   "names": [
+    "Spittal an der Drau"
+   ],
+   "place": "town",
+   "lat": 46.7982,
+   "lng": 13.4963,
+   "population": 15549,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-63631038",
+   "name": "Omegna",
+   "names": [
+    "Omegna"
+   ],
+   "place": "town",
+   "lat": 45.8798,
+   "lng": 8.408,
+   "population": 15373,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64778883",
+   "name": "Zevio",
+   "names": [
+    "Zevio"
+   ],
+   "place": "town",
+   "lat": 45.3751,
+   "lng": 11.1359,
+   "population": 15353,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62517400",
+   "name": "Samarate",
+   "names": [
+    "Samarate"
+   ],
+   "place": "town",
+   "lat": 45.6282,
+   "lng": 8.7843,
+   "population": 15350,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-66503026",
+   "name": "Porcia",
+   "names": [
     "Porcia"
    ],
    "place": "town",
@@ -591,6 +3113,58 @@
    "lng": 12.6134,
    "population": 15325,
    "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-281893667",
+   "name": "Morges",
+   "names": [
+    "Morges"
+   ],
+   "place": "town",
+   "lat": 46.5093,
+   "lng": 6.4983,
+   "population": 15228,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62517392",
+   "name": "Malnate",
+   "names": [
+    "Malnate"
+   ],
+   "place": "town",
+   "lat": 45.8001,
+   "lng": 8.8782,
+   "population": 15192,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-64779097",
+   "name": "Cassola",
+   "names": [
+    "Cassola"
+   ],
+   "place": "town",
+   "lat": 45.7328,
+   "lng": 11.7984,
+   "population": 15127,
+   "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64778877",
+   "name": "Valeggio sul Mincio",
+   "names": [
+    "Valeggio sul Mincio"
+   ],
+   "place": "town",
+   "lat": 45.3538,
+   "lng": 10.7345,
+   "population": 15098,
+   "region": "lombardy",
    "country": "IT"
   },
   {
@@ -622,6 +3196,84 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-240103067",
+   "name": "Bludenz",
+   "names": [
+    "Bludenz"
+   ],
+   "place": "town",
+   "lat": 47.153,
+   "lng": 9.8219,
+   "population": 15029,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-64779003",
+   "name": "Malo",
+   "names": [
+    "Malo"
+   ],
+   "place": "town",
+   "lat": 45.6603,
+   "lng": 11.4075,
+   "population": 14951,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64778915",
+   "name": "San Martino Buon Albergo",
+   "names": [
+    "San Martino Buon Albergo"
+   ],
+   "place": "town",
+   "lat": 45.4233,
+   "lng": 11.0934,
+   "population": 14940,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63628978",
+   "name": "Pianezza",
+   "names": [
+    "Pianezza"
+   ],
+   "place": "town",
+   "lat": 45.1058,
+   "lng": 7.5434,
+   "population": 14918,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779041",
+   "name": "Sommacampagna",
+   "names": [
+    "Sommacampagna"
+   ],
+   "place": "town",
+   "lat": 45.4078,
+   "lng": 10.8409,
+   "population": 14821,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62518291",
+   "name": "Castellanza",
+   "names": [
+    "Castellanza"
+   ],
+   "place": "town",
+   "lat": 45.6116,
+   "lng": 8.8997,
+   "population": 14569,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-26697475",
    "name": "Saint-Genis-Pouilly",
    "names": [
@@ -635,6 +3287,279 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-62507748",
+   "name": "Gussago",
+   "names": [
+    "Gussago"
+   ],
+   "place": "town",
+   "lat": 45.5927,
+   "lng": 10.1534,
+   "population": 14502,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779196",
+   "name": "Rosà",
+   "names": [
+    "Rosà"
+   ],
+   "place": "town",
+   "lat": 45.7244,
+   "lng": 11.7627,
+   "population": 14499,
+   "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779011",
+   "name": "Romano d'Ezzelino",
+   "names": [
+    "Romano d'Ezzelino"
+   ],
+   "place": "town",
+   "lat": 45.7962,
+   "lng": 11.7584,
+   "population": 14478,
+   "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66503208",
+   "name": "Codroipo",
+   "names": [
+    "Codroipo"
+   ],
+   "place": "town",
+   "lat": 45.9611,
+   "lng": 12.979,
+   "population": 14421,
+   "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-1612589807",
+   "name": "Hall in Tirol",
+   "names": [
+    "Hall in Tirol"
+   ],
+   "place": "town",
+   "lat": 47.2817,
+   "lng": 11.5075,
+   "population": 14418,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-62508806",
+   "name": "Rovato",
+   "names": [
+    "Rovato"
+   ],
+   "place": "town",
+   "lat": 45.567,
+   "lng": 9.9986,
+   "population": 14376,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62513811",
+   "name": "Lentate sul Seveso",
+   "names": [
+    "Lentate sul Seveso"
+   ],
+   "place": "town",
+   "lat": 45.6784,
+   "lng": 9.1182,
+   "population": 14366,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63628277",
+   "name": "Arona",
+   "names": [
+    "Arona"
+   ],
+   "place": "town",
+   "lat": 45.7598,
+   "lng": 8.5604,
+   "population": 14310,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62517964",
+   "name": "Luino",
+   "names": [
+    "Luino"
+   ],
+   "place": "town",
+   "lat": 45.9989,
+   "lng": 8.7399,
+   "population": 14234,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62514467",
+   "name": "Concorezzo",
+   "names": [
+    "Concorezzo"
+   ],
+   "place": "town",
+   "lat": 45.5897,
+   "lng": 9.3359,
+   "population": 14204,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-27388601",
+   "name": "Füssen",
+   "names": [
+    "Füssen"
+   ],
+   "place": "town",
+   "lat": 47.5676,
+   "lng": 10.6993,
+   "population": 14139,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-62512233",
+   "name": "Merate",
+   "names": [
+    "Merate"
+   ],
+   "place": "town",
+   "lat": 45.6981,
+   "lng": 9.4173,
+   "population": 14096,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63628027",
+   "name": "Oleggio",
+   "names": [
+    "Oleggio"
+   ],
+   "place": "town",
+   "lat": 45.5972,
+   "lng": 8.6371,
+   "population": 14078,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514493",
+   "name": "Cesate",
+   "names": [
+    "Cesate"
+   ],
+   "place": "town",
+   "lat": 45.5964,
+   "lng": 9.078,
+   "population": 14000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779072",
+   "name": "Marostica",
+   "names": [
+    "Marostica"
+   ],
+   "place": "town",
+   "lat": 45.7454,
+   "lng": 11.6569,
+   "population": 13989,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779076",
+   "name": "Dueville",
+   "names": [
+    "Dueville"
+   ],
+   "place": "town",
+   "lat": 45.6355,
+   "lng": 11.5486,
+   "population": 13939,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63632125",
+   "name": "Borgosesia",
+   "names": [
+    "Borgosesia"
+   ],
+   "place": "town",
+   "lat": 45.7167,
+   "lng": 8.2769,
+   "population": 13926,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514011",
+   "name": "Cerro Maggiore",
+   "names": [
+    "Cerro Maggiore"
+   ],
+   "place": "town",
+   "lat": 45.593,
+   "lng": 8.9514,
+   "population": 13893,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63625139",
+   "name": "Cossato",
+   "names": [
+    "Cossato"
+   ],
+   "place": "town",
+   "lat": 45.5699,
+   "lng": 8.18,
+   "population": 13868,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514351",
+   "name": "Vimodrone",
+   "names": [
+    "Vimodrone"
+   ],
+   "place": "town",
+   "lat": 45.5128,
+   "lng": 9.2847,
+   "population": 13868,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62511551",
+   "name": "Calolziocorte",
+   "names": [
+    "Calolziocorte"
+   ],
+   "place": "town",
+   "lat": 45.8015,
+   "lng": 9.433,
+   "population": 13867,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-33312505",
    "name": "Versoix",
    "names": [
@@ -646,6 +3571,58 @@
    "population": 13846,
    "region": "savoy",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-420514092",
+   "name": "Cividale del Friuli",
+   "names": [
+    "Cividale del Friuli"
+   ],
+   "place": "town",
+   "lat": 46.0936,
+   "lng": 13.4303,
+   "population": 13844,
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-26902436",
+   "name": "Wörgl",
+   "names": [
+    "Wörgl"
+   ],
+   "place": "town",
+   "lat": 47.4873,
+   "lng": 12.0638,
+   "population": 13811,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-30884242",
+   "name": "Muri bei Bern",
+   "names": [
+    "Muri bei Bern"
+   ],
+   "place": "town",
+   "lat": 46.929,
+   "lng": 7.4871,
+   "population": 13712,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62506217",
+   "name": "Alzano Lombardo",
+   "names": [
+    "Alzano Lombardo"
+   ],
+   "place": "town",
+   "lat": 45.7336,
+   "lng": 9.7305,
+   "population": 13683,
+   "region": "lombardy",
+   "country": "IT"
   },
   {
    "id": "osm-node-64777001",
@@ -663,6 +3640,137 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-62514439",
+   "name": "Varedo",
+   "names": [
+    "Varedo"
+   ],
+   "place": "town",
+   "lat": 45.5973,
+   "lng": 9.1566,
+   "population": 13559,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62508230",
+   "name": "Travagliato",
+   "names": [
+    "Travagliato"
+   ],
+   "place": "town",
+   "lat": 45.5239,
+   "lng": 10.0798,
+   "population": 13544,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63628088",
+   "name": "Galliate",
+   "names": [
+    "Galliate"
+   ],
+   "place": "town",
+   "lat": 45.4783,
+   "lng": 8.6969,
+   "population": 13448,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63630630",
+   "name": "Vinovo",
+   "names": [
+    "Vinovo"
+   ],
+   "place": "town",
+   "lat": 44.9483,
+   "lng": 7.6338,
+   "population": 13425,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-88222100",
+   "name": "Jesenice",
+   "names": [
+    "Jesenice",
+    "Aßling"
+   ],
+   "place": "town",
+   "lat": 46.4324,
+   "lng": 14.0624,
+   "population": 13400,
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240119296",
+   "name": "Ecublens VD",
+   "names": [
+    "Ecublens VD"
+   ],
+   "place": "town",
+   "lat": 46.5258,
+   "lng": 6.5621,
+   "population": 13364,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62506935",
+   "name": "Stezzano",
+   "names": [
+    "Stezzano"
+   ],
+   "place": "town",
+   "lat": 45.6514,
+   "lng": 9.6535,
+   "population": 13299,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66587029",
+   "name": "Cairo Montenotte",
+   "names": [
+    "Cairo Montenotte"
+   ],
+   "place": "town",
+   "lat": 44.3993,
+   "lng": 8.2746,
+   "population": 13269,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66587042",
+   "name": "Varazze",
+   "names": [
+    "Varazze"
+   ],
+   "place": "town",
+   "lat": 44.3593,
+   "lng": 8.5753,
+   "population": 13251,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-31506848",
+   "name": "Münsingen",
+   "names": [
+    "Münsingen"
+   ],
+   "place": "town",
+   "lat": 46.874,
+   "lng": 7.5632,
+   "population": 13113,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
    "id": "osm-node-26694644",
    "name": "Gex",
    "names": [
@@ -674,6 +3782,110 @@
    "population": 13078,
    "region": "savoy",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-2015063027",
+   "name": "Schwaz",
+   "names": [
+    "Schwaz"
+   ],
+   "place": "town",
+   "lat": 47.345,
+   "lng": 11.7084,
+   "population": 13058,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-3899399636",
+   "name": "Chiampo",
+   "names": [
+    "Chiampo"
+   ],
+   "place": "town",
+   "lat": 45.5446,
+   "lng": 11.2809,
+   "population": 13026,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514111",
+   "name": "Rescaldina",
+   "names": [
+    "Rescaldina"
+   ],
+   "place": "town",
+   "lat": 45.616,
+   "lng": 8.9489,
+   "population": 13025,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62508657",
+   "name": "Carpenedolo",
+   "names": [
+    "Carpenedolo"
+   ],
+   "place": "town",
+   "lat": 45.3646,
+   "lng": 10.4294,
+   "population": 13024,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63631463",
+   "name": "Volpiano",
+   "names": [
+    "Volpiano"
+   ],
+   "place": "town",
+   "lat": 45.2017,
+   "lng": 7.777,
+   "population": 12991,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514398",
+   "name": "Villasanta",
+   "names": [
+    "Villasanta"
+   ],
+   "place": "town",
+   "lat": 45.6041,
+   "lng": 9.2999,
+   "population": 12951,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62508708",
+   "name": "Calcinato",
+   "names": [
+    "Calcinato"
+   ],
+   "place": "town",
+   "lat": 45.4572,
+   "lng": 10.4136,
+   "population": 12949,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779042",
+   "name": "San Pietro in Cariano",
+   "names": [
+    "San Pietro in Cariano"
+   ],
+   "place": "town",
+   "lat": 45.5209,
+   "lng": 10.8864,
+   "population": 12897,
+   "region": "lombardy",
+   "country": "IT"
   },
   {
    "id": "osm-node-240040687",
@@ -702,6 +3914,190 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-62508582",
+   "name": "Concesio",
+   "names": [
+    "Concesio"
+   ],
+   "place": "town",
+   "lat": 45.6052,
+   "lng": 10.217,
+   "population": 12827,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-57722283",
+   "name": "Brig",
+   "names": [
+    "Brig",
+    "Briga",
+    "Brigue"
+   ],
+   "place": "town",
+   "lat": 46.3163,
+   "lng": 7.9879,
+   "population": 12823,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-66586407",
+   "name": "Lavagna",
+   "names": [
+    "Lavagna"
+   ],
+   "place": "town",
+   "lat": 44.3085,
+   "lng": 9.3462,
+   "population": 12791,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63629598",
+   "name": "Borgaro Torinese",
+   "names": [
+    "Borgaro Torinese"
+   ],
+   "place": "town",
+   "lat": 45.1521,
+   "lng": 7.658,
+   "population": 12757,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62513177",
+   "name": "Agrate Brianza",
+   "names": [
+    "Agrate Brianza"
+   ],
+   "place": "town",
+   "lat": 45.5762,
+   "lng": 9.3509,
+   "population": 12708,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240037485",
+   "name": "Horw",
+   "names": [
+    "Horw"
+   ],
+   "place": "town",
+   "lat": 47.0185,
+   "lng": 8.3108,
+   "population": 12648,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62514556",
+   "name": "Carugate",
+   "names": [
+    "Carugate"
+   ],
+   "place": "town",
+   "lat": 45.5498,
+   "lng": 9.3437,
+   "population": 12635,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62507767",
+   "name": "Manerbio",
+   "names": [
+    "Manerbio"
+   ],
+   "place": "town",
+   "lat": 45.3561,
+   "lng": 10.1379,
+   "population": 12611,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62508546",
+   "name": "Leno",
+   "names": [
+    "Leno"
+   ],
+   "place": "town",
+   "lat": 45.367,
+   "lng": 10.2185,
+   "population": 12541,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-1419297744",
+   "name": "Villars-sur-Glâne",
+   "names": [
+    "Villars-sur-Glâne"
+   ],
+   "place": "town",
+   "lat": 46.7913,
+   "lng": 7.1162,
+   "population": 12507,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62515007",
+   "name": "Busto Garolfo",
+   "names": [
+    "Busto Garolfo"
+   ],
+   "place": "town",
+   "lat": 45.5456,
+   "lng": 8.8833,
+   "population": 12506,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62513789",
+   "name": "Lainate",
+   "names": [
+    "Lainate"
+   ],
+   "place": "town",
+   "lat": 45.5709,
+   "lng": 9.0271,
+   "population": 12500,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-1661214349",
+   "name": "Murnau am Staffelsee",
+   "names": [
+    "Murnau am Staffelsee"
+   ],
+   "place": "town",
+   "lat": 47.6779,
+   "lng": 11.2012,
+   "population": 12395,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-62514535",
+   "name": "Cassina de' Pecchi",
+   "names": [
+    "Cassina de' Pecchi"
+   ],
+   "place": "town",
+   "lat": 45.5188,
+   "lng": 9.3626,
+   "population": 12326,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-26697440",
    "name": "La Motte-Servolex",
    "names": [
@@ -713,6 +4109,58 @@
    "population": 12299,
    "region": "savoy",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-62508183",
+   "name": "Rezzato",
+   "names": [
+    "Rezzato"
+   ],
+   "place": "town",
+   "lat": 45.5142,
+   "lng": 10.3169,
+   "population": 12295,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514236",
+   "name": "Sedriano",
+   "names": [
+    "Sedriano"
+   ],
+   "place": "town",
+   "lat": 45.4883,
+   "lng": 8.9687,
+   "population": 12249,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62507966",
+   "name": "Mazzano",
+   "names": [
+    "Mazzano"
+   ],
+   "place": "town",
+   "lat": 45.5044,
+   "lng": 10.3576,
+   "population": 12219,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62507742",
+   "name": "Gavardo",
+   "names": [
+    "Gavardo"
+   ],
+   "place": "town",
+   "lat": 45.5846,
+   "lng": 10.4382,
+   "population": 12206,
+   "region": "lombardy",
+   "country": "IT"
   },
   {
    "id": "osm-node-66502821",
@@ -728,6 +4176,45 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-240077963",
+   "name": "Buchs SG",
+   "names": [
+    "Buchs SG"
+   ],
+   "place": "town",
+   "lat": 47.1628,
+   "lng": 9.4764,
+   "population": 12187,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-64778649",
+   "name": "Spresiano",
+   "names": [
+    "Spresiano"
+   ],
+   "place": "town",
+   "lat": 45.7804,
+   "lng": 12.2593,
+   "population": 12176,
+   "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240029790",
+   "name": "Rankweil",
+   "names": [
+    "Rankweil"
+   ],
+   "place": "town",
+   "lat": 47.2704,
+   "lng": 9.6427,
+   "population": 12150,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
    "id": "osm-node-64778627",
    "name": "Pieve di Soligo",
    "names": [
@@ -741,6 +4228,32 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-62518252",
+   "name": "Cardano al Campo",
+   "names": [
+    "Cardano al Campo"
+   ],
+   "place": "town",
+   "lat": 45.6457,
+   "lng": 8.7725,
+   "population": 12084,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-64779085",
+   "name": "Cornedo Vicentino",
+   "names": [
+    "Cornedo Vicentino"
+   ],
+   "place": "town",
+   "lat": 45.6111,
+   "lng": 11.3434,
+   "population": 12080,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-206378027",
    "name": "Lienz",
    "names": [
@@ -750,7 +4263,72 @@
    "lat": 46.8299,
    "lng": 12.7681,
    "population": 12077,
-   "region": "dolomites",
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-64779209",
+   "name": "Altavilla Vicentina",
+   "names": [
+    "Altavilla Vicentina"
+   ],
+   "place": "town",
+   "lat": 45.5084,
+   "lng": 11.4707,
+   "population": 12056,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-176758063",
+   "name": "Götzis",
+   "names": [
+    "Götzis"
+   ],
+   "place": "town",
+   "lat": 47.3351,
+   "lng": 9.644,
+   "population": 12041,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-18477599",
+   "name": "Spiez",
+   "names": [
+    "Spiez"
+   ],
+   "place": "town",
+   "lat": 46.6919,
+   "lng": 7.6775,
+   "population": 12027,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-44313921",
+   "name": "Miesbach",
+   "names": [
+    "Miesbach"
+   ],
+   "place": "town",
+   "lat": 47.79,
+   "lng": 11.8335,
+   "population": 12001,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-63629928",
+   "name": "Rivarolo Canavese",
+   "names": [
+    "Rivarolo Canavese"
+   ],
+   "place": "town",
+   "lat": 45.332,
+   "lng": 7.723,
+   "population": 11976,
+   "region": "piedmont",
    "country": "IT"
   },
   {
@@ -767,6 +4345,19 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-63628491",
+   "name": "Leini",
+   "names": [
+    "Leini"
+   ],
+   "place": "town",
+   "lat": 45.1846,
+   "lng": 7.7133,
+   "population": 11946,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-36650978",
    "name": "Le Grand-Saconnex",
    "names": [
@@ -780,6 +4371,58 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-240046111",
+   "name": "Altstätten SG",
+   "names": [
+    "Altstätten SG"
+   ],
+   "place": "town",
+   "lat": 47.3782,
+   "lng": 9.5414,
+   "population": 11891,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62514856",
+   "name": "Baranzate",
+   "names": [
+    "Baranzate"
+   ],
+   "place": "town",
+   "lat": 45.5267,
+   "lng": 9.117,
+   "population": 11859,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779213",
+   "name": "Torri di Quartesolo",
+   "names": [
+    "Torri di Quartesolo"
+   ],
+   "place": "town",
+   "lat": 45.5193,
+   "lng": 11.6171,
+   "population": 11809,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64778859",
+   "name": "Castel d'Azzano",
+   "names": [
+    "Castel d'Azzano"
+   ],
+   "place": "town",
+   "lat": 45.3559,
+   "lng": 10.953,
+   "population": 11767,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-26691919",
    "name": "Seyssinet-Pariset",
    "names": [
@@ -789,8 +4432,34 @@
    "lat": 45.1791,
    "lng": 5.69,
    "population": 11753,
-   "region": "savoy",
+   "region": "frenchalps",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-64778817",
+   "name": "Sant'Ambrogio di Valpolicella",
+   "names": [
+    "Sant'Ambrogio di Valpolicella"
+   ],
+   "place": "town",
+   "lat": 45.5221,
+   "lng": 10.8344,
+   "population": 11737,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66587020",
+   "name": "Finale Ligure",
+   "names": [
+    "Finale Ligure"
+   ],
+   "place": "town",
+   "lat": 44.1691,
+   "lng": 8.3436,
+   "population": 11711,
+   "region": "liguria",
+   "country": "IT"
   },
   {
    "id": "osm-node-66502978",
@@ -819,6 +4488,19 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-63621745",
+   "name": "Ovada",
+   "names": [
+    "Ovada"
+   ],
+   "place": "town",
+   "lat": 44.6383,
+   "lng": 8.6453,
+   "population": 11677,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-26695485",
    "name": "Sassenage",
    "names": [
@@ -828,8 +4510,138 @@
    "lat": 45.2067,
    "lng": 5.663,
    "population": 11660,
-   "region": "savoy",
+   "region": "frenchalps",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-62508273",
+   "name": "Sarezzo",
+   "names": [
+    "Sarezzo"
+   ],
+   "place": "town",
+   "lat": 45.6537,
+   "lng": 10.2032,
+   "population": 11652,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240055984",
+   "name": "Prilly",
+   "names": [
+    "Prilly"
+   ],
+   "place": "town",
+   "lat": 46.5346,
+   "lng": 6.6056,
+   "population": 11609,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62514421",
+   "name": "Trezzo sull'Adda",
+   "names": [
+    "Trezzo sull'Adda"
+   ],
+   "place": "town",
+   "lat": 45.6095,
+   "lng": 9.5193,
+   "population": 11596,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240103719",
+   "name": "Belp",
+   "names": [
+    "Belp"
+   ],
+   "place": "town",
+   "lat": 46.8898,
+   "lng": 7.4984,
+   "population": 11548,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-66586589",
+   "name": "Arenzano",
+   "names": [
+    "Arenzano"
+   ],
+   "place": "town",
+   "lat": 44.4025,
+   "lng": 8.6831,
+   "population": 11519,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62507018",
+   "name": "Nembro",
+   "names": [
+    "Nembro"
+   ],
+   "place": "town",
+   "lat": 45.744,
+   "lng": 9.7593,
+   "population": 11514,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62505902",
+   "name": "Ponte San Pietro",
+   "names": [
+    "Ponte San Pietro"
+   ],
+   "place": "town",
+   "lat": 45.6978,
+   "lng": 9.5874,
+   "population": 11500,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62517359",
+   "name": "Lonate Pozzolo",
+   "names": [
+    "Lonate Pozzolo"
+   ],
+   "place": "town",
+   "lat": 45.5968,
+   "lng": 8.7547,
+   "population": 11480,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62508304",
+   "name": "Castenedolo",
+   "names": [
+    "Castenedolo"
+   ],
+   "place": "town",
+   "lat": 45.4716,
+   "lng": 10.2983,
+   "population": 11461,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-33078276",
+   "name": "Worb",
+   "names": [
+    "Worb"
+   ],
+   "place": "town",
+   "lat": 46.9309,
+   "lng": 7.5646,
+   "population": 11449,
+   "region": "switzerland",
+   "country": "CH"
   },
   {
    "id": "osm-node-197506297",
@@ -841,8 +4653,47 @@
    "lat": 46.3179,
    "lng": 6.9689,
    "population": 11412,
-   "region": "savoy",
-   "country": "FR"
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-66587014",
+   "name": "Loano",
+   "names": [
+    "Loano"
+   ],
+   "place": "town",
+   "lat": 44.1288,
+   "lng": 8.26,
+   "population": 11407,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62508388",
+   "name": "Bagnolo Mella",
+   "names": [
+    "Bagnolo Mella"
+   ],
+   "place": "town",
+   "lat": 45.4291,
+   "lng": 10.1844,
+   "population": 11375,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779088",
+   "name": "Creazzo",
+   "names": [
+    "Creazzo"
+   ],
+   "place": "town",
+   "lat": 45.5321,
+   "lng": 11.4786,
+   "population": 11331,
+   "region": "veneto",
+   "country": "IT"
   },
   {
    "id": "osm-node-26691944",
@@ -858,6 +4709,32 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-1962346346",
+   "name": "Caldogno",
+   "names": [
+    "Caldogno"
+   ],
+   "place": "town",
+   "lat": 45.6118,
+   "lng": 11.5076,
+   "population": 11301,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63626393",
+   "name": "Borgo San Dalmazzo",
+   "names": [
+    "Borgo San Dalmazzo"
+   ],
+   "place": "town",
+   "lat": 44.3287,
+   "lng": 7.4875,
+   "population": 11274,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-26697421",
    "name": "La Roche-sur-Foron",
    "names": [
@@ -871,6 +4748,84 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-26032384",
+   "name": "Davos",
+   "names": [
+    "Davos"
+   ],
+   "place": "town",
+   "lat": 46.7962,
+   "lng": 9.8237,
+   "population": 11211,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62507819",
+   "name": "Orzinuovi",
+   "names": [
+    "Orzinuovi"
+   ],
+   "place": "town",
+   "lat": 45.402,
+   "lng": 9.9243,
+   "population": 11175,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-1680027321",
+   "name": "Paullo",
+   "names": [
+    "Paullo"
+   ],
+   "place": "town",
+   "lat": 45.417,
+   "lng": 9.3992,
+   "population": 11132,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62506690",
+   "name": "Cologno al Serio",
+   "names": [
+    "Cologno al Serio"
+   ],
+   "place": "town",
+   "lat": 45.5798,
+   "lng": 9.7078,
+   "population": 11124,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779229",
+   "name": "Camisano Vicentino",
+   "names": [
+    "Camisano Vicentino"
+   ],
+   "place": "town",
+   "lat": 45.522,
+   "lng": 11.7135,
+   "population": 11115,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514178",
+   "name": "Biassono",
+   "names": [
+    "Biassono"
+   ],
+   "place": "town",
+   "lat": 45.631,
+   "lng": 9.2751,
+   "population": 11088,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-66503059",
    "name": "Spilimbergo",
    "names": [
@@ -880,7 +4835,33 @@
    "lat": 46.1113,
    "lng": 12.9016,
    "population": 11087,
-   "region": "dolomites",
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62509122",
+   "name": "Ospitaletto",
+   "names": [
+    "Ospitaletto"
+   ],
+   "place": "town",
+   "lat": 45.5552,
+   "lng": 10.0739,
+   "population": 11086,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62517415",
+   "name": "Sesto Calende",
+   "names": [
+    "Sesto Calende"
+   ],
+   "place": "town",
+   "lat": 45.724,
+   "lng": 8.6344,
+   "population": 11079,
+   "region": "piedmont",
    "country": "IT"
   },
   {
@@ -897,6 +4878,71 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-31491329",
+   "name": "Ittigen",
+   "names": [
+    "Ittigen"
+   ],
+   "place": "town",
+   "lat": 46.9791,
+   "lng": 7.4815,
+   "population": 11067,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-4097229522",
+   "name": "Castel Mella",
+   "names": [
+    "Castel Mella"
+   ],
+   "place": "town",
+   "lat": 45.4996,
+   "lng": 10.145,
+   "population": 11040,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63627831",
+   "name": "Cameri",
+   "names": [
+    "Cameri"
+   ],
+   "place": "town",
+   "lat": 45.4997,
+   "lng": 8.6605,
+   "population": 11017,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62515150",
+   "name": "Opera",
+   "names": [
+    "Opera"
+   ],
+   "place": "town",
+   "lat": 45.3773,
+   "lng": 9.2098,
+   "population": 11000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-5275807921",
+   "name": "Raubling",
+   "names": [
+    "Raubling"
+   ],
+   "place": "town",
+   "lat": 47.7893,
+   "lng": 12.11,
+   "population": 11000,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
    "id": "osm-node-240094341",
    "name": "La Tour-de-Peilz",
    "names": [
@@ -906,8 +4952,74 @@
    "lat": 46.4538,
    "lng": 6.8569,
    "population": 10974,
-   "region": "savoy",
-   "country": "FR"
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-66503155",
+   "name": "Gemona del Friuli",
+   "names": [
+    "Gemona del Friuli",
+    "Klemaun"
+   ],
+   "place": "town",
+   "lat": 46.277,
+   "lng": 13.1401,
+   "population": 10964,
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62507905",
+   "name": "Gardone Val Trompia",
+   "names": [
+    "Gardone Val Trompia"
+   ],
+   "place": "town",
+   "lat": 45.6887,
+   "lng": 10.183,
+   "population": 10952,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62513769",
+   "name": "Inzago",
+   "names": [
+    "Inzago"
+   ],
+   "place": "town",
+   "lat": 45.5405,
+   "lng": 9.4821,
+   "population": 10948,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62507164",
+   "name": "Treviolo",
+   "names": [
+    "Treviolo"
+   ],
+   "place": "town",
+   "lat": 45.6715,
+   "lng": 9.6117,
+   "population": 10945,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66587094",
+   "name": "Alassio",
+   "names": [
+    "Alassio"
+   ],
+   "place": "town",
+   "lat": 44.008,
+   "lng": 8.173,
+   "population": 10934,
+   "region": "piedmont",
+   "country": "IT"
   },
   {
    "id": "osm-node-26698556",
@@ -923,6 +5035,32 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-62511594",
+   "name": "Valmadrera",
+   "names": [
+    "Valmadrera"
+   ],
+   "place": "town",
+   "lat": 45.8463,
+   "lng": 9.3582,
+   "population": 10871,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-61753613",
+   "name": "Aulla",
+   "names": [
+    "Aulla"
+   ],
+   "place": "town",
+   "lat": 44.2145,
+   "lng": 9.9678,
+   "population": 10808,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-26692144",
    "name": "Le Pont-de-Claix",
    "names": [
@@ -932,8 +5070,34 @@
    "lat": 45.1237,
    "lng": 5.6978,
    "population": 10805,
-   "region": "savoy",
+   "region": "frenchalps",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-62517991",
+   "name": "Olgiate Olona",
+   "names": [
+    "Olgiate Olona"
+   ],
+   "place": "town",
+   "lat": 45.631,
+   "lng": 8.8898,
+   "population": 10801,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64778949",
+   "name": "Grezzana",
+   "names": [
+    "Grezzana"
+   ],
+   "place": "town",
+   "lat": 45.5185,
+   "lng": 11.0162,
+   "population": 10772,
+   "region": "veneto",
+   "country": "IT"
   },
   {
    "id": "osm-node-64778695",
@@ -946,6 +5110,19 @@
    "lng": 12.6105,
    "population": 10768,
    "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63630736",
+   "name": "Santena",
+   "names": [
+    "Santena"
+   ],
+   "place": "town",
+   "lat": 44.9491,
+   "lng": 7.7718,
+   "population": 10738,
+   "region": "piedmont",
    "country": "IT"
   },
   {
@@ -975,6 +5152,175 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-1214195899",
+   "name": "Arcola",
+   "names": [
+    "Arcola"
+   ],
+   "place": "town",
+   "lat": 44.1144,
+   "lng": 9.906,
+   "population": 10607,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63628941",
+   "name": "Poirino",
+   "names": [
+    "Poirino"
+   ],
+   "place": "town",
+   "lat": 44.9208,
+   "lng": 7.8469,
+   "population": 10576,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-26692531",
+   "name": "Briançon",
+   "names": [
+    "Briançon"
+   ],
+   "place": "town",
+   "lat": 44.8984,
+   "lng": 6.6436,
+   "population": 10561,
+   "region": "frenchalps",
+   "country": "FR"
+  },
+  {
+   "id": "osm-node-1683463458",
+   "name": "Prien am Chiemsee",
+   "names": [
+    "Prien am Chiemsee"
+   ],
+   "place": "town",
+   "lat": 47.8542,
+   "lng": 12.3455,
+   "population": 10512,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-61764877",
+   "name": "Imst",
+   "names": [
+    "Imst"
+   ],
+   "place": "town",
+   "lat": 47.2382,
+   "lng": 10.7407,
+   "population": 10504,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-63629359",
+   "name": "Avigliana",
+   "names": [
+    "Avigliana"
+   ],
+   "place": "town",
+   "lat": 45.0779,
+   "lng": 7.3984,
+   "population": 10500,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240093137",
+   "name": "Altdorf UR",
+   "names": [
+    "Altdorf UR"
+   ],
+   "place": "town",
+   "lat": 46.8821,
+   "lng": 8.6414,
+   "population": 10459,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-66586790",
+   "name": "Bordighera",
+   "names": [
+    "Bordighera"
+   ],
+   "place": "town",
+   "lat": 43.7803,
+   "lng": 7.6733,
+   "population": 10456,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66503352",
+   "name": "Tolmezzo",
+   "names": [
+    "Tolmezzo"
+   ],
+   "place": "town",
+   "lat": 46.4054,
+   "lng": 13.0158,
+   "population": 10440,
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62508916",
+   "name": "Nave",
+   "names": [
+    "Nave"
+   ],
+   "place": "town",
+   "lat": 45.586,
+   "lng": 10.2879,
+   "population": 10433,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62517732",
+   "name": "Fagnano Olona",
+   "names": [
+    "Fagnano Olona"
+   ],
+   "place": "town",
+   "lat": 45.6689,
+   "lng": 8.8728,
+   "population": 10418,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62517627",
+   "name": "Induno Olona",
+   "names": [
+    "Induno Olona"
+   ],
+   "place": "town",
+   "lat": 45.8524,
+   "lng": 8.8396,
+   "population": 10412,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62506839",
+   "name": "Martinengo",
+   "names": [
+    "Martinengo"
+   ],
+   "place": "town",
+   "lat": 45.5704,
+   "lng": 9.7674,
+   "population": 10409,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-64778659",
    "name": "Valdobbiadene",
    "names": [
@@ -988,17 +5334,108 @@
    "country": "IT"
   },
   {
-   "id": "osm-node-64776992",
-   "name": "Mori",
+   "id": "osm-node-62509640",
+   "name": "Olgiate Comasco",
    "names": [
-    "Mori"
+    "Olgiate Comasco"
    ],
    "place": "town",
-   "lat": 45.8534,
-   "lng": 10.9754,
-   "population": 10211,
-   "region": "dolomites",
+   "lat": 45.7853,
+   "lng": 8.9678,
+   "population": 10354,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-64778923",
+   "name": "Peschiera del Garda",
+   "names": [
+    "Peschiera del Garda"
+   ],
+   "place": "town",
+   "lat": 45.4389,
+   "lng": 10.692,
+   "population": 10354,
+   "region": "lombardy",
    "country": "IT"
+  },
+  {
+   "id": "osm-node-63630680",
+   "name": "Trofarello",
+   "names": [
+    "Trofarello"
+   ],
+   "place": "town",
+   "lat": 44.9836,
+   "lng": 7.7452,
+   "population": 10352,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-61753574",
+   "name": "Montignoso",
+   "names": [
+    "Montignoso"
+   ],
+   "place": "town",
+   "lat": 44.0193,
+   "lng": 10.1764,
+   "population": 10323,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63628401",
+   "name": "San Maurizio Canavese",
+   "names": [
+    "San Maurizio Canavese"
+   ],
+   "place": "town",
+   "lat": 45.2167,
+   "lng": 7.6312,
+   "population": 10316,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63623054",
+   "name": "Canelli",
+   "names": [
+    "Canelli"
+   ],
+   "place": "town",
+   "lat": 44.7193,
+   "lng": 8.2871,
+   "population": 10230,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64779143",
+   "name": "Isola Vicentina",
+   "names": [
+    "Isola Vicentina"
+   ],
+   "place": "town",
+   "lat": 45.6287,
+   "lng": 11.4431,
+   "population": 10214,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240110029",
+   "name": "Sarnen",
+   "names": [
+    "Sarnen"
+   ],
+   "place": "town",
+   "lat": 46.8957,
+   "lng": 8.2461,
+   "population": 10192,
+   "region": "switzerland",
+   "country": "CH"
   },
   {
    "id": "osm-node-26695858",
@@ -1014,6 +5451,45 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-66587183",
+   "name": "Albisola Superiore",
+   "names": [
+    "Albisola Superiore"
+   ],
+   "place": "town",
+   "lat": 44.3398,
+   "lng": 8.5094,
+   "population": 10163,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63627624",
+   "name": "Busca",
+   "names": [
+    "Busca"
+   ],
+   "place": "town",
+   "lat": 44.5181,
+   "lng": 7.4743,
+   "population": 10159,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-3922237862",
+   "name": "Volpago del Montello",
+   "names": [
+    "Volpago del Montello"
+   ],
+   "place": "town",
+   "lat": 45.7781,
+   "lng": 12.1198,
+   "population": 10151,
+   "region": "dolomites",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-26698127",
    "name": "Divonne-les-Bains",
    "names": [
@@ -1025,6 +5501,19 @@
    "population": 10137,
    "region": "savoy",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-26370473",
+   "name": "Zell am See",
+   "names": [
+    "Zell am See"
+   ],
+   "place": "town",
+   "lat": 47.324,
+   "lng": 12.7963,
+   "population": 10131,
+   "region": "tyrol",
+   "country": "AT"
   },
   {
    "id": "osm-node-64778231",
@@ -1049,8 +5538,177 @@
    "lat": 45.1524,
    "lng": 5.7481,
    "population": 10095,
-   "region": "savoy",
+   "region": "frenchalps",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-62506029",
+   "name": "Scanzorosciate",
+   "names": [
+    "Scanzorosciate"
+   ],
+   "place": "town",
+   "lat": 45.7108,
+   "lng": 9.7351,
+   "population": 10092,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-2392072013",
+   "name": "Lenggries",
+   "names": [
+    "Lenggries"
+   ],
+   "place": "town",
+   "lat": 47.6832,
+   "lng": 11.5764,
+   "population": 10077,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-31518823",
+   "name": "Zollikofen",
+   "names": [
+    "Zollikofen"
+   ],
+   "place": "town",
+   "lat": 46.9959,
+   "lng": 7.4576,
+   "population": 10041,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62508829",
+   "name": "Salò",
+   "names": [
+    "Salò"
+   ],
+   "place": "town",
+   "lat": 45.6057,
+   "lng": 10.5201,
+   "population": 10039,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63624830",
+   "name": "Nizza Monferrato",
+   "names": [
+    "Nizza Monferrato"
+   ],
+   "place": "town",
+   "lat": 44.7733,
+   "lng": 8.3537,
+   "population": 10019,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62508057",
+   "name": "Villa Carcina",
+   "names": [
+    "Villa Carcina"
+   ],
+   "place": "town",
+   "lat": 45.6322,
+   "lng": 10.1944,
+   "population": 10015,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-1531400346",
+   "name": "Santo Stefano di Magra",
+   "names": [
+    "Santo Stefano di Magra"
+   ],
+   "place": "town",
+   "lat": 44.1651,
+   "lng": 9.9173,
+   "population": 10014,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62511609",
+   "name": "Mandello del Lario",
+   "names": [
+    "Mandello del Lario"
+   ],
+   "place": "town",
+   "lat": 45.9192,
+   "lng": 9.3193,
+   "population": 10003,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62516038",
+   "name": "Morbegno",
+   "names": [
+    "Morbegno"
+   ],
+   "place": "town",
+   "lat": 46.1313,
+   "lng": 9.5697,
+   "population": 10000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514022",
+   "name": "Castano Primo",
+   "names": [
+    "Castano Primo"
+   ],
+   "place": "town",
+   "lat": 45.5516,
+   "lng": 8.7776,
+   "population": 9951,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66586988",
+   "name": "Lerici",
+   "names": [
+    "Lerici"
+   ],
+   "place": "town",
+   "lat": 44.0736,
+   "lng": 9.9099,
+   "population": 9942,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63629375",
+   "name": "Cuorgnè",
+   "names": [
+    "Cuorgnè"
+   ],
+   "place": "town",
+   "lat": 45.3897,
+   "lng": 7.6498,
+   "population": 9891,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-32463266",
+   "name": "St. Johann in Tirol",
+   "names": [
+    "St. Johann in Tirol"
+   ],
+   "place": "town",
+   "lat": 47.5224,
+   "lng": 12.4287,
+   "population": 9891,
+   "region": "tyrol",
+   "country": "AT"
   },
   {
    "id": "osm-node-26694700",
@@ -1079,6 +5737,97 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-63625460",
+   "name": "Racconigi",
+   "names": [
+    "Racconigi"
+   ],
+   "place": "town",
+   "lat": 44.7698,
+   "lng": 7.6789,
+   "population": 9856,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514907",
+   "name": "Arluno",
+   "names": [
+    "Arluno"
+   ],
+   "place": "town",
+   "lat": 45.5051,
+   "lng": 8.9415,
+   "population": 9815,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66586643",
+   "name": "Recco",
+   "names": [
+    "Recco"
+   ],
+   "place": "town",
+   "lat": 44.3618,
+   "lng": 9.1433,
+   "population": 9604,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-220389873",
+   "name": "Lutry",
+   "names": [
+    "Lutry"
+   ],
+   "place": "town",
+   "lat": 46.5033,
+   "lng": 6.6868,
+   "population": 9571,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62518346",
+   "name": "Tradate",
+   "names": [
+    "Tradate"
+   ],
+   "place": "town",
+   "lat": 45.7143,
+   "lng": 8.9041,
+   "population": 9389,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-66586660",
+   "name": "Santa Margherita Ligure",
+   "names": [
+    "Santa Margherita Ligure"
+   ],
+   "place": "town",
+   "lat": 44.3347,
+   "lng": 9.2127,
+   "population": 9338,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-2646242207",
+   "name": "Bedizzole",
+   "names": [
+    "Bedizzole"
+   ],
+   "place": "town",
+   "lat": 45.5106,
+   "lng": 10.423,
+   "population": 9320,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-26696526",
    "name": "Belley",
    "names": [
@@ -1101,8 +5850,34 @@
    "lat": 46.401,
    "lng": 6.5898,
    "population": 9214,
-   "region": "savoy",
-   "country": "FR"
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-1374462942",
+   "name": "Asolo",
+   "names": [
+    "Asolo"
+   ],
+   "place": "town",
+   "lat": 45.8007,
+   "lng": 11.9142,
+   "population": 9128,
+   "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240053135",
+   "name": "Velden",
+   "names": [
+    "Velden"
+   ],
+   "place": "town",
+   "lat": 46.6152,
+   "lng": 14.0451,
+   "population": 9127,
+   "region": "friuli",
+   "country": "IT"
   },
   {
    "id": "osm-node-26695648",
@@ -1118,6 +5893,71 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-63629493",
+   "name": "Castellamonte",
+   "names": [
+    "Castellamonte"
+   ],
+   "place": "town",
+   "lat": 45.382,
+   "lng": 7.7121,
+   "population": 8979,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62510908",
+   "name": "Mozzate",
+   "names": [
+    "Mozzate"
+   ],
+   "place": "town",
+   "lat": 45.6752,
+   "lng": 8.9558,
+   "population": 8975,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66503344",
+   "name": "Tarcento",
+   "names": [
+    "Tarcento"
+   ],
+   "place": "town",
+   "lat": 46.2156,
+   "lng": 13.2221,
+   "population": 8716,
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62506697",
+   "name": "Clusone",
+   "names": [
+    "Clusone"
+   ],
+   "place": "town",
+   "lat": 45.8871,
+   "lng": 9.9497,
+   "population": 8657,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64778967",
+   "name": "Cologna Veneta",
+   "names": [
+    "Cologna Veneta"
+   ],
+   "place": "town",
+   "lat": 45.3103,
+   "lng": 11.3844,
+   "population": 8646,
+   "region": "veneto",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-26696275",
    "name": "Chamonix-Mont-Blanc",
    "names": [
@@ -1129,6 +5969,97 @@
    "population": 8642,
    "region": "savoy",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-1090062682",
+   "name": "Kitzbühel",
+   "names": [
+    "Kitzbühel"
+   ],
+   "place": "town",
+   "lat": 47.4464,
+   "lng": 12.3911,
+   "population": 8574,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-62509905",
+   "name": "Lomazzo",
+   "names": [
+    "Lomazzo"
+   ],
+   "place": "town",
+   "lat": 45.6985,
+   "lng": 9.0364,
+   "population": 8500,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63632014",
+   "name": "Santhià",
+   "names": [
+    "Santhià"
+   ],
+   "place": "town",
+   "lat": 45.3667,
+   "lng": 8.1742,
+   "population": 8496,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62507953",
+   "name": "Iseo",
+   "names": [
+    "Iseo"
+   ],
+   "place": "town",
+   "lat": 45.6598,
+   "lng": 10.0488,
+   "population": 8410,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-2051306344",
+   "name": "Hausham",
+   "names": [
+    "Hausham"
+   ],
+   "place": "town",
+   "lat": 47.7507,
+   "lng": 11.8394,
+   "population": 8291,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-181328750",
+   "name": "Stans",
+   "names": [
+    "Stans"
+   ],
+   "place": "town",
+   "lat": 46.9571,
+   "lng": 8.3661,
+   "population": 8207,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-3123314352",
+   "name": "Chiasso",
+   "names": [
+    "Chiasso"
+   ],
+   "place": "town",
+   "lat": 45.8355,
+   "lng": 9.029,
+   "population": 8202,
+   "region": "switzerland",
+   "country": "CH"
   },
   {
    "id": "osm-node-26697725",
@@ -1144,6 +6075,97 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-240083203",
+   "name": "Bussigny",
+   "names": [
+    "Bussigny"
+   ],
+   "place": "town",
+   "lat": 46.5513,
+   "lng": 6.5537,
+   "population": 8132,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-66503486",
+   "name": "San Daniele del Friuli",
+   "names": [
+    "San Daniele del Friuli"
+   ],
+   "place": "town",
+   "lat": 46.1601,
+   "lng": 13.0106,
+   "population": 8013,
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62514830",
+   "name": "Pero",
+   "names": [
+    "Pero"
+   ],
+   "place": "town",
+   "lat": 45.5102,
+   "lng": 9.0894,
+   "population": 8000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-2650707775",
+   "name": "Tirano",
+   "names": [
+    "Tirano"
+   ],
+   "place": "town",
+   "lat": 46.2157,
+   "lng": 10.1732,
+   "population": 8000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62512315",
+   "name": "Oggiono",
+   "names": [
+    "Oggiono"
+   ],
+   "place": "town",
+   "lat": 45.7913,
+   "lng": 9.3451,
+   "population": 7960,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-22281426",
+   "name": "Mittenwald",
+   "names": [
+    "Mittenwald"
+   ],
+   "place": "town",
+   "lat": 47.4418,
+   "lng": 11.2614,
+   "population": 7926,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-61753605",
+   "name": "Fivizzano",
+   "names": [
+    "Fivizzano"
+   ],
+   "place": "town",
+   "lat": 44.2383,
+   "lng": 10.126,
+   "population": 7925,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-64776939",
    "name": "Levico Terme",
    "names": [
@@ -1155,6 +6177,58 @@
    "lng": 11.3018,
    "population": 7915,
    "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62517172",
+   "name": "Castiglione Olona",
+   "names": [
+    "Castiglione Olona"
+   ],
+   "place": "town",
+   "lat": 45.7555,
+   "lng": 8.8659,
+   "population": 7696,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-1398660664",
+   "name": "Sirmione",
+   "names": [
+    "Sirmione"
+   ],
+   "place": "town",
+   "lat": 45.4929,
+   "lng": 10.6077,
+   "population": 7646,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63632065",
+   "name": "Trino",
+   "names": [
+    "Trino"
+   ],
+   "place": "town",
+   "lat": 45.1939,
+   "lng": 8.297,
+   "population": 7605,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-2085677847",
+   "name": "Maderno",
+   "names": [
+    "Maderno"
+   ],
+   "place": "town",
+   "lat": 45.6406,
+   "lng": 10.6067,
+   "population": 7554,
+   "region": "lombardy",
    "country": "IT"
   },
   {
@@ -1172,6 +6246,150 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-240112659",
+   "name": "Wattens",
+   "names": [
+    "Wattens"
+   ],
+   "place": "town",
+   "lat": 47.2936,
+   "lng": 11.5907,
+   "population": 7503,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-63632252",
+   "name": "Gattinara",
+   "names": [
+    "Gattinara"
+   ],
+   "place": "town",
+   "lat": 45.6142,
+   "lng": 8.3711,
+   "population": 7502,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-61753599",
+   "name": "Pontremoli",
+   "names": [
+    "Pontremoli"
+   ],
+   "place": "town",
+   "lat": 44.3772,
+   "lng": 9.883,
+   "population": 7357,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-79977566",
+   "name": "Landeck",
+   "names": [
+    "Landeck"
+   ],
+   "place": "town",
+   "lat": 47.1424,
+   "lng": 10.5705,
+   "population": 7336,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-313014268",
+   "name": "Crissier",
+   "names": [
+    "Crissier"
+   ],
+   "place": "town",
+   "lat": 46.5539,
+   "lng": 6.5773,
+   "population": 7316,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62512083",
+   "name": "Soncino",
+   "names": [
+    "Soncino"
+   ],
+   "place": "town",
+   "lat": 45.3998,
+   "lng": 9.8735,
+   "population": 7312,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-60028239",
+   "name": "Visp",
+   "names": [
+    "Visp",
+    "Viège"
+   ],
+   "place": "town",
+   "lat": 46.2913,
+   "lng": 7.8812,
+   "population": 7281,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62511683",
+   "name": "Pandino",
+   "names": [
+    "Pandino"
+   ],
+   "place": "town",
+   "lat": 45.4049,
+   "lng": 9.5517,
+   "population": 7253,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63632080",
+   "name": "Varallo",
+   "names": [
+    "Varallo"
+   ],
+   "place": "town",
+   "lat": 45.8146,
+   "lng": 8.2542,
+   "population": 7253,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66587218",
+   "name": "Quiliano",
+   "names": [
+    "Quiliano"
+   ],
+   "place": "town",
+   "lat": 44.2925,
+   "lng": 8.4127,
+   "population": 7232,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-59603976",
+   "name": "Bad Feilnbach",
+   "names": [
+    "Bad Feilnbach"
+   ],
+   "place": "town",
+   "lat": 47.7746,
+   "lng": 12.0071,
+   "population": 7199,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
    "id": "osm-node-26695240",
    "name": "Bourg-Saint-Maurice",
    "names": [
@@ -1183,6 +6401,85 @@
    "population": 7187,
    "region": "savoy",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-62510270",
+   "name": "Appiano Gentile",
+   "names": [
+    "Appiano Gentile"
+   ],
+   "place": "town",
+   "lat": 45.7346,
+   "lng": 8.9791,
+   "population": 7054,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-63627269",
+   "name": "Dronero",
+   "names": [
+    "Dronero"
+   ],
+   "place": "town",
+   "lat": 44.4659,
+   "lng": 7.3673,
+   "population": 7043,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240024258",
+   "name": "Jenbach",
+   "names": [
+    "Jenbach"
+   ],
+   "place": "town",
+   "lat": 47.3915,
+   "lng": 11.7717,
+   "population": 7021,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-62511768",
+   "name": "Rivolta d'Adda",
+   "names": [
+    "Rivolta d'Adda"
+   ],
+   "place": "town",
+   "lat": 45.4707,
+   "lng": 9.5126,
+   "population": 7012,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62516647",
+   "name": "Chiavenna",
+   "names": [
+    "Chiavenna",
+    "Cläven"
+   ],
+   "place": "town",
+   "lat": 46.3201,
+   "lng": 9.4007,
+   "population": 7000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-69300628",
+   "name": "Borgo Val di Taro",
+   "names": [
+    "Borgo Val di Taro"
+   ],
+   "place": "town",
+   "lat": 44.4871,
+   "lng": 9.7658,
+   "population": 6999,
+   "region": "liguria",
+   "country": "IT"
   },
   {
    "id": "osm-node-64776492",
@@ -1198,6 +6495,32 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-528617322",
+   "name": "Bad Hofgastein",
+   "names": [
+    "Bad Hofgastein"
+   ],
+   "place": "town",
+   "lat": 47.1703,
+   "lng": 13.1061,
+   "population": 6726,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-62510400",
+   "name": "Cernobbio",
+   "names": [
+    "Cernobbio"
+   ],
+   "place": "town",
+   "lat": 45.8414,
+   "lng": 9.0759,
+   "population": 6662,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-64778693",
    "name": "Nervesa della Battaglia",
    "names": [
@@ -1209,6 +6532,32 @@
    "population": 6653,
    "region": "dolomites",
    "country": "IT"
+  },
+  {
+   "id": "osm-node-62513819",
+   "name": "Lesmo",
+   "names": [
+    "Lesmo"
+   ],
+   "place": "town",
+   "lat": 45.6489,
+   "lng": 9.3057,
+   "population": 6469,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-26696558",
+   "name": "Embrun",
+   "names": [
+    "Embrun"
+   ],
+   "place": "town",
+   "lat": 44.5642,
+   "lng": 6.4958,
+   "population": 6404,
+   "region": "frenchalps",
+   "country": "FR"
   },
   {
    "id": "osm-node-64777154",
@@ -1226,6 +6575,123 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-62515987",
+   "name": "Casteggio",
+   "names": [
+    "Casteggio"
+   ],
+   "place": "town",
+   "lat": 45.0143,
+   "lng": 9.1233,
+   "population": 6337,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-36487909",
+   "name": "Seeboden",
+   "names": [
+    "Seeboden"
+   ],
+   "place": "town",
+   "lat": 46.8191,
+   "lng": 13.5187,
+   "population": 6325,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-62511584",
+   "name": "Colico",
+   "names": [
+    "Colico"
+   ],
+   "place": "town",
+   "lat": 46.1363,
+   "lng": 9.3738,
+   "population": 6257,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66586711",
+   "name": "Diano Marina",
+   "names": [
+    "Diano Marina"
+   ],
+   "place": "town",
+   "lat": 43.9099,
+   "lng": 8.0821,
+   "population": 6159,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62516890",
+   "name": "Robbio",
+   "names": [
+    "Robbio"
+   ],
+   "place": "town",
+   "lat": 45.29,
+   "lng": 8.5933,
+   "population": 6159,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-18477594",
+   "name": "Interlaken",
+   "names": [
+    "Interlaken"
+   ],
+   "place": "town",
+   "lat": 46.6855,
+   "lng": 7.8585,
+   "population": 6123,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-240079149",
+   "name": "Schaan",
+   "names": [
+    "Schaan"
+   ],
+   "place": "town",
+   "lat": 47.1663,
+   "lng": 9.5103,
+   "population": 6002,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62516950",
+   "name": "Livigno",
+   "names": [
+    "Livigno"
+   ],
+   "place": "town",
+   "lat": 46.5382,
+   "lng": 10.136,
+   "population": 6000,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62515260",
+   "name": "Mede",
+   "names": [
+    "Mede"
+   ],
+   "place": "town",
+   "lat": 45.0965,
+   "lng": 8.7363,
+   "population": 6000,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-64778204",
    "name": "Cortina d'Ampezzo",
    "names": [
@@ -1236,6 +6702,19 @@
    "lng": 12.1374,
    "population": 5907,
    "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-80387968",
+   "name": "Zermatt",
+   "names": [
+    "Zermatt"
+   ],
+   "place": "town",
+   "lat": 46.0212,
+   "lng": 7.7493,
+   "population": 5786,
+   "region": "aosta",
    "country": "IT"
   },
   {
@@ -1250,7 +6729,207 @@
    "lat": 46.8963,
    "lng": 11.4319,
    "population": 5785,
-   "region": "dolomites",
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-240102374",
+   "name": "Appenzell",
+   "names": [
+    "Appenzell"
+   ],
+   "place": "town",
+   "lat": 47.33,
+   "lng": 9.4099,
+   "population": 5751,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-240056881",
+   "name": "Reutte",
+   "names": [
+    "Reutte"
+   ],
+   "place": "town",
+   "lat": 47.4891,
+   "lng": 10.7188,
+   "population": 5719,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-66586618",
+   "name": "Camogli",
+   "names": [
+    "Camogli"
+   ],
+   "place": "town",
+   "lat": 44.3511,
+   "lng": 9.1525,
+   "population": 5516,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-31367562",
+   "name": "Glarus",
+   "names": [
+    "Glarus",
+    "Glarona",
+    "Glaris"
+   ],
+   "place": "town",
+   "lat": 47.0422,
+   "lng": 9.0674,
+   "population": 5500,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62517302",
+   "name": "Angera",
+   "names": [
+    "Angera"
+   ],
+   "place": "town",
+   "lat": 45.7722,
+   "lng": 8.5751,
+   "population": 5477,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66586688",
+   "name": "Camporosso",
+   "names": [
+    "Camporosso"
+   ],
+   "place": "town",
+   "lat": 43.8151,
+   "lng": 7.6284,
+   "population": 5427,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-31925454",
+   "name": "Oberammergau",
+   "names": [
+    "Oberammergau"
+   ],
+   "place": "town",
+   "lat": 47.5973,
+   "lng": 11.0641,
+   "population": 5379,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-62506860",
+   "name": "Gandino",
+   "names": [
+    "Gandino"
+   ],
+   "place": "town",
+   "lat": 45.8115,
+   "lng": 9.9031,
+   "population": 5367,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240077072",
+   "name": "Hopfgarten im Brixental",
+   "names": [
+    "Hopfgarten im Brixental"
+   ],
+   "place": "town",
+   "lat": 47.4505,
+   "lng": 12.1559,
+   "population": 5365,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-1932181216",
+   "name": "Vaduz",
+   "names": [
+    "Vaduz"
+   ],
+   "place": "town",
+   "lat": 47.1393,
+   "lng": 9.5228,
+   "population": 5229,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-66503478",
+   "name": "Tarvisio",
+   "names": [
+    "Tarvisio",
+    "Tarvis"
+   ],
+   "place": "town",
+   "lat": 46.5053,
+   "lng": 13.5784,
+   "population": 5071,
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-203453497",
+   "name": "St. Moritz",
+   "names": [
+    "St. Moritz",
+    "San Maurizio",
+    "Saint-Moritz"
+   ],
+   "place": "town",
+   "lat": 46.4979,
+   "lng": 9.8392,
+   "population": 4997,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62505991",
+   "name": "San Pellegrino Terme",
+   "names": [
+    "San Pellegrino Terme"
+   ],
+   "place": "town",
+   "lat": 45.8386,
+   "lng": 9.6647,
+   "population": 4827,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-1430593250",
+   "name": "Die",
+   "names": [
+    "Die"
+   ],
+   "place": "town",
+   "lat": 44.7534,
+   "lng": 5.3689,
+   "population": 4803,
+   "region": "frenchalps",
+   "country": "FR"
+  },
+  {
+   "id": "osm-node-62517267",
+   "name": "Ispra",
+   "names": [
+    "Ispra"
+   ],
+   "place": "town",
+   "lat": 45.8155,
+   "lng": 8.6101,
+   "population": 4686,
+   "region": "piedmont",
    "country": "IT"
   },
   {
@@ -1269,16 +6948,16 @@
    "country": "IT"
   },
   {
-   "id": "osm-node-240110573",
-   "name": "Neustift im Stubaital",
+   "id": "osm-node-62508624",
+   "name": "Edolo",
    "names": [
-    "Neustift im Stubaital"
+    "Edolo"
    ],
    "place": "town",
-   "lat": 47.1106,
-   "lng": 11.3076,
-   "population": 4600,
-   "region": "dolomites",
+   "lat": 46.1806,
+   "lng": 10.3333,
+   "population": 4291,
+   "region": "lombardy",
    "country": "IT"
   },
   {
@@ -1291,6 +6970,46 @@
    "lat": 46.2821,
    "lng": 12.035,
    "population": 4124,
+   "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62516985",
+   "name": "Bormio",
+   "names": [
+    "Bormio",
+    "Worms im Veltlin"
+   ],
+   "place": "town",
+   "lat": 46.4677,
+   "lng": 10.3775,
+   "population": 4096,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-54813027",
+   "name": "Tegernsee",
+   "names": [
+    "Tegernsee"
+   ],
+   "place": "town",
+   "lat": 47.7099,
+   "lng": 11.7543,
+   "population": 3944,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-240087857",
+   "name": "Mayrhofen",
+   "names": [
+    "Mayrhofen"
+   ],
+   "place": "town",
+   "lat": 47.1671,
+   "lng": 11.8642,
+   "population": 3883,
    "region": "dolomites",
    "country": "IT"
   },
@@ -1308,6 +7027,47 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-288997618",
+   "name": "Tolmin",
+   "names": [
+    "Tolmin",
+    "Tolmino",
+    "Tolmein"
+   ],
+   "place": "town",
+   "lat": 46.1829,
+   "lng": 13.7333,
+   "population": 3600,
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-69300985",
+   "name": "Bobbio",
+   "names": [
+    "Bobbio"
+   ],
+   "place": "town",
+   "lat": 44.7693,
+   "lng": 9.3863,
+   "population": 3577,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62516789",
+   "name": "Varzi",
+   "names": [
+    "Varzi"
+   ],
+   "place": "town",
+   "lat": 44.8235,
+   "lng": 9.1969,
+   "population": 3539,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-240077102",
    "name": "Sölden",
    "names": [
@@ -1321,16 +7081,29 @@
    "country": "IT"
   },
   {
-   "id": "osm-node-240042621",
-   "name": "Steinach am Brenner",
+   "id": "osm-node-36488725",
+   "name": "Millstatt",
    "names": [
-    "Steinach am Brenner"
+    "Millstatt"
    ],
    "place": "town",
-   "lat": 47.0907,
-   "lng": 11.4666,
-   "population": 3314,
-   "region": "dolomites",
+   "lat": 46.8051,
+   "lng": 13.5715,
+   "population": 3464,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-62511591",
+   "name": "Ballabio",
+   "names": [
+    "Ballabio"
+   ],
+   "place": "town",
+   "lat": 45.8961,
+   "lng": 9.424,
+   "population": 3330,
+   "region": "lombardy",
    "country": "IT"
   },
   {
@@ -1362,6 +7135,46 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-1499121802",
+   "name": "Thusis",
+   "names": [
+    "Thusis",
+    "Tosanna"
+   ],
+   "place": "town",
+   "lat": 46.6972,
+   "lng": 9.4391,
+   "population": 3000,
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-1700556846",
+   "name": "Bad Kohlgrub",
+   "names": [
+    "Bad Kohlgrub"
+   ],
+   "place": "town",
+   "lat": 47.6659,
+   "lng": 11.0519,
+   "population": 2900,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-240121762",
+   "name": "Brixlegg",
+   "names": [
+    "Brixlegg"
+   ],
+   "place": "town",
+   "lat": 47.4302,
+   "lng": 11.8772,
+   "population": 2840,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
    "id": "osm-node-64778186",
    "name": "Alano di Piave",
    "names": [
@@ -1375,6 +7188,33 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-240100634",
+   "name": "Ehrwald",
+   "names": [
+    "Ehrwald"
+   ],
+   "place": "town",
+   "lat": 47.3987,
+   "lng": 10.9205,
+   "population": 2554,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-26695489",
+   "name": "Barcelonnette",
+   "names": [
+    "Barcelonnette",
+    "Barcellonetta"
+   ],
+   "place": "town",
+   "lat": 44.3862,
+   "lng": 6.6514,
+   "population": 2539,
+   "region": "frenchalps",
+   "country": "FR"
+  },
+  {
    "id": "osm-node-240118548",
    "name": "Matrei in Osttirol",
    "names": [
@@ -1384,8 +7224,21 @@
    "lat": 47.0011,
    "lng": 12.5387,
    "population": 2466,
-   "region": "dolomites",
-   "country": "IT"
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-33589902",
+   "name": "Ilanz",
+   "names": [
+    "Ilanz"
+   ],
+   "place": "town",
+   "lat": 46.773,
+   "lng": 9.2034,
+   "population": 2431,
+   "region": "switzerland",
+   "country": "CH"
   },
   {
    "id": "osm-node-240042171",
@@ -1398,6 +7251,20 @@
    "lng": 12.418,
    "population": 2086,
    "region": "dolomites",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-240056349",
+   "name": "Arnoldstein",
+   "names": [
+    "Arnoldstein",
+    "Oristagno"
+   ],
+   "place": "town",
+   "lat": 46.5487,
+   "lng": 13.7071,
+   "population": 2035,
+   "region": "friuli",
    "country": "IT"
   },
   {
@@ -1414,6 +7281,32 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-36488223",
+   "name": "Radenthein",
+   "names": [
+    "Radenthein"
+   ],
+   "place": "town",
+   "lat": 46.8007,
+   "lng": 13.7107,
+   "population": 1974,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-82521380",
+   "name": "Mittersill",
+   "names": [
+    "Mittersill"
+   ],
+   "place": "town",
+   "lat": 47.2815,
+   "lng": 12.4837,
+   "population": 1900,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
    "id": "osm-node-4446265118",
    "name": "Quero",
    "names": [
@@ -1427,17 +7320,137 @@
    "country": "IT"
   },
   {
-   "id": "osm-node-240044982",
-   "name": "Matrei am Brenner",
+   "id": "osm-node-611750804",
+   "name": "Feistritz an der Drau",
    "names": [
-    "Matrei am Brenner"
+    "Feistritz an der Drau"
    ],
    "place": "town",
-   "lat": 47.1312,
-   "lng": 11.4537,
-   "population": 902,
-   "region": "dolomites",
+   "lat": 46.7038,
+   "lng": 13.6614,
+   "population": 1739,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-240126489",
+   "name": "Zell am Ziller",
+   "names": [
+    "Zell am Ziller"
+   ],
+   "place": "town",
+   "lat": 47.2336,
+   "lng": 11.882,
+   "population": 1723,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-240071805",
+   "name": "Kötschach",
+   "names": [
+    "Kötschach"
+   ],
+   "place": "town",
+   "lat": 46.6785,
+   "lng": 13.0044,
+   "population": 1612,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-44826837",
+   "name": "Bovec",
+   "names": [
+    "Bovec"
+   ],
+   "place": "town",
+   "lat": 46.3386,
+   "lng": 13.5524,
+   "population": 1600,
+   "region": "friuli",
    "country": "IT"
+  },
+  {
+   "id": "osm-node-240052146",
+   "name": "Gmünd",
+   "names": [
+    "Gmünd"
+   ],
+   "place": "town",
+   "lat": 46.9066,
+   "lng": 13.536,
+   "population": 1547,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-185503543",
+   "name": "Hermagor",
+   "names": [
+    "Hermagor",
+    "Sant'Ermagora"
+   ],
+   "place": "town",
+   "lat": 46.6268,
+   "lng": 13.3702,
+   "population": 1527,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-1736652903",
+   "name": "Castellane",
+   "names": [
+    "Castellane"
+   ],
+   "place": "town",
+   "lat": 43.8465,
+   "lng": 6.5134,
+   "population": 1456,
+   "region": "frenchalps",
+   "country": "FR"
+  },
+  {
+   "id": "osm-node-240091192",
+   "name": "Finkenstein",
+   "names": [
+    "Finkenstein"
+   ],
+   "place": "town",
+   "lat": 46.5659,
+   "lng": 13.8714,
+   "population": 1275,
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-175730569",
+   "name": "Kobarid",
+   "names": [
+    "Kobarid",
+    "Caporetto",
+    "Karfreit"
+   ],
+   "place": "town",
+   "lat": 46.2455,
+   "lng": 13.5792,
+   "population": 1121,
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-31238390",
+   "name": "Greifenburg",
+   "names": [
+    "Greifenburg"
+   ],
+   "place": "town",
+   "lat": 46.7506,
+   "lng": 13.1804,
+   "population": 1005,
+   "region": "tyrol",
+   "country": "AT"
   },
   {
    "id": "osm-node-64777105",
@@ -1455,6 +7468,58 @@
    "country": "IT"
   },
   {
+   "id": "osm-node-240052359",
+   "name": "Bad Bleiberg",
+   "names": [
+    "Bad Bleiberg"
+   ],
+   "place": "town",
+   "lat": 46.6246,
+   "lng": 13.6872,
+   "population": 589,
+   "region": "friuli",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-66586966",
+   "name": "Castelnuovo Magra",
+   "names": [
+    "Castelnuovo Magra"
+   ],
+   "place": "town",
+   "lat": 44.0994,
+   "lng": 10.0173,
+   "population": 463,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-94676798",
+   "name": "Rattenberg",
+   "names": [
+    "Rattenberg"
+   ],
+   "place": "town",
+   "lat": 47.4399,
+   "lng": 11.8941,
+   "population": 440,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-240082800",
+   "name": "Obervellach",
+   "names": [
+    "Obervellach"
+   ],
+   "place": "town",
+   "lat": 46.9328,
+   "lng": 13.202,
+   "population": 243,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
    "id": "osm-node-3738814254",
    "name": "Vevey",
    "names": [
@@ -1464,8 +7529,60 @@
    "lat": 46.4603,
    "lng": 6.8419,
    "population": 20,
-   "region": "savoy",
-   "country": "FR"
+   "region": "switzerland",
+   "country": "CH"
+  },
+  {
+   "id": "osm-node-62507502",
+   "name": "Darfo Boario Terme",
+   "names": [
+    "Darfo Boario Terme"
+   ],
+   "place": "town",
+   "lat": 45.8835,
+   "lng": 10.1807,
+   "population": 15,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-894404144",
+   "name": "Bad Endorf",
+   "names": [
+    "Bad Endorf"
+   ],
+   "place": "town",
+   "lat": 47.9064,
+   "lng": 12.3014,
+   "population": null,
+   "region": "tyrol",
+   "country": "AT"
+  },
+  {
+   "id": "osm-node-6901067143",
+   "name": "Botticino",
+   "names": [
+    "Botticino"
+   ],
+   "place": "town",
+   "lat": 45.536,
+   "lng": 10.3009,
+   "population": null,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-62507232",
+   "name": "Caravaggio",
+   "names": [
+    "Caravaggio"
+   ],
+   "place": "town",
+   "lat": 45.4973,
+   "lng": 9.6437,
+   "population": null,
+   "region": "lombardy",
+   "country": "IT"
   },
   {
    "id": "osm-node-36650974",
@@ -1481,6 +7598,32 @@
    "country": "FR"
   },
   {
+   "id": "osm-node-4416938601",
+   "name": "Luni",
+   "names": [
+    "Luni"
+   ],
+   "place": "town",
+   "lat": 44.085,
+   "lng": 10.0425,
+   "population": null,
+   "region": "liguria",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-13730878282",
+   "name": "Lurate Caccivio",
+   "names": [
+    "Lurate Caccivio"
+   ],
+   "place": "town",
+   "lat": 45.767,
+   "lng": 9.0013,
+   "population": null,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
    "id": "osm-node-36650988",
    "name": "Onex",
    "names": [
@@ -1492,6 +7635,58 @@
    "population": null,
    "region": "savoy",
    "country": "FR"
+  },
+  {
+   "id": "osm-node-62505788",
+   "name": "Osio Sotto",
+   "names": [
+    "Osio Sotto"
+   ],
+   "place": "town",
+   "lat": 45.6161,
+   "lng": 9.5891,
+   "population": null,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-11286380430",
+   "name": "Peschiera Borromeo",
+   "names": [
+    "Peschiera Borromeo"
+   ],
+   "place": "town",
+   "lat": 45.4318,
+   "lng": 9.3115,
+   "population": null,
+   "region": "lombardy",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-8882314147",
+   "name": "Verbania",
+   "names": [
+    "Verbania"
+   ],
+   "place": "town",
+   "lat": 45.9344,
+   "lng": 8.558,
+   "population": null,
+   "region": "piedmont",
+   "country": "IT"
+  },
+  {
+   "id": "osm-node-64778587",
+   "name": "Villorba",
+   "names": [
+    "Villorba"
+   ],
+   "place": "town",
+   "lat": 45.7394,
+   "lng": 12.2327,
+   "population": null,
+   "region": "dolomites",
+   "country": "IT"
   }
  ]
 }
