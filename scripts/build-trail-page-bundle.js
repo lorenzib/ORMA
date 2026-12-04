@@ -50,6 +50,9 @@ const SOURCES = [
   'trail-photo-provenance.js',
   'trail-weather-window.js',
   'scoring-conditions.js',
+  // Photo checks and resizing, then the pop-ups a trail page opens over itself.
+  'trail-photo-prep.js',
+  'trail-popups.js',
   'trail-reports.js',
   'trail-route-refs.js',
   // Says once where the route directions came from; trail-blueprint.js reads it.

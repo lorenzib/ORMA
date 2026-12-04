@@ -3,8 +3,11 @@ const fs = require('fs');
 const path = require('path');
 
 describe('ORMA icon set', () => {
-  test('has the approved 24 print icons and 28 line icons', () => {
-    expect(icons.printNames).toHaveLength(24);
+  // 24 from the approved sheet, plus the smiling dog of the thank-you
+  // screens (owner's pick on 4 December).
+  test('has the approved 25 print icons and 28 line icons', () => {
+    expect(icons.printNames).toHaveLength(25);
+    expect(icons.printNames).toContain('dog-happy');
     expect(icons.lineNames).toHaveLength(28);
     expect(icons.printNames).toEqual(expect.arrayContaining(['dog', 'paws', 'heat', 'water', 'shade', 'lead', 'drops', 'wildlife', 'breed-and-build']));
   });

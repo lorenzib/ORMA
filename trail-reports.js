@@ -488,29 +488,6 @@ function initTrailReports(map, trail){
     renderPhotos(Array.isArray(photos) ? photos : []);
   }
 
-  function downscaleTrailPhoto(file){
-    return new Promise((resolve, reject) => {
-      const image = new Image();
-      const url = URL.createObjectURL(file);
-      image.onload = () => {
-        try {
-          const scale = Math.min(1, 900 / Math.max(image.width, image.height));
-          const canvas = document.createElement('canvas');
-          canvas.width = Math.max(1, Math.round(image.width * scale));
-          canvas.height = Math.max(1, Math.round(image.height * scale));
-          canvas.getContext('2d').drawImage(image, 0, 0, canvas.width, canvas.height);
-          URL.revokeObjectURL(url);
-          resolve(canvas.toDataURL('image/jpeg', 0.78));
-        } catch (error) { URL.revokeObjectURL(url); reject(error); }
-      };
-      image.onerror = () => { URL.revokeObjectURL(url); reject(new Error('decode failed')); };
-      image.src = url;
-    });
-  }
-
-  function confirmDiscard(dirty){
-    return !dirty || window.confirm(window.t('form.discard'));
-  }
 
   function enableModalKeyboard(overlay, onEscape, initialFocus, returnFocus){
     const title = overlay.querySelector('h2');
@@ -551,265 +528,34 @@ function initTrailReports(map, trail){
     };
   }
 
+  // Adding a photo, writing a review and reporting a hazard open as pop-ups
+  // over this page (trail-popups.js). A reader who is not logged in is sent
+  // to log in first and lands back on the same pop-up.
+  function signedInFor(action){
+    if (window.DoloPawsAuth && window.DoloPawsAuth.currentUser) return true;
+    if (window.DoloPawsTrailAction) window.DoloPawsTrailAction.request(action);
+    return false;
+  }
+
   function openPhotoModal(){
-    if (!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser)){
-      if (window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('photo');
-      return;
-    }
-    window.location.href = `photo-upload.html?trail=${encodeURIComponent(trail.id)}&name=${encodeURIComponent(trail.name)}`;
-    return;
-    const overlay = document.createElement('div');
-    overlay.className = 'modal-overlay';
-    overlay.innerHTML = `<div class="modal" style="max-width:420px;">
-      <button type="button" class="modal-close" data-close aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-      <h2 style="font-size:19px;">Add a trail photo</h2>
-      <p class="hint">Share a recent, useful view of this trail. Photos appear with the community reviews.</p>
-      <input data-photo type="file" accept="image/*" style="font-size:13px;margin:8px 0 12px;">
-      <textarea data-caption maxlength="240" rows="3" placeholder="Add a short caption (optional)" style="width:100%;box-sizing:border-box;padding:10px;border:1.5px solid var(--paper-line);border-radius:10px;font-family:'Inter',sans-serif;font-size:13px;resize:vertical;"></textarea>
-      <div data-err role="alert" style="color:#9C3A25;font-size:12.5px;margin-top:8px;" hidden></div>
-      <button type="button" data-submit class="auth-submit" style="margin-top:12px;">Add photo</button>
-    </div>`;
-    document.body.appendChild(overlay);
-    let dirty = false;
-    const warnBeforeUnload = event => {
-      if (!dirty) return;
-      event.preventDefault();
-      event.returnValue = '';
-    };
-    window.addEventListener('beforeunload', warnBeforeUnload);
-    overlay.querySelector('[data-photo]').addEventListener('change', () => { dirty = true; });
-    overlay.querySelector('[data-caption]').addEventListener('input', () => { dirty = true; });
-    let cleanupKeyboard = () => {};
-    const close = force => {
-      if (force !== true && !confirmDiscard(dirty)) return;
-      window.removeEventListener('beforeunload', warnBeforeUnload);
-      cleanupKeyboard();
-      overlay.remove();
-    };
-    cleanupKeyboard = enableModalKeyboard(overlay, () => close(false), '[data-photo]', addPhotoBtn);
-    overlay.querySelector('[data-close]').addEventListener('click', () => close(false));
-    overlay.addEventListener('click', event => { if (event.target === overlay) close(false); });
-    overlay.querySelector('[data-submit]').addEventListener('click', async () => {
-      const error = overlay.querySelector('[data-err]');
-      const file = overlay.querySelector('[data-photo]').files[0];
-      if (!file || !file.type.startsWith('image/') || file.size > 10 * 1024 * 1024){
-        error.textContent = 'Choose an image smaller than 10 MB.';
-        error.hidden = false;
-        return;
-      }
-      const submit = overlay.querySelector('[data-submit]');
-      submit.disabled = true;
-      submit.textContent = 'Adding…';
-      try {
-        const image = await downscaleTrailPhoto(file);
-        const result = await window.DoloPawsCommunity.addTrailPhoto(trail.id, image, overlay.querySelector('[data-caption]').value.trim());
-        if (result.ok){
-          close(true);
-          await load();
-          showActionStatus('Photo submitted for review. It will appear after approval.');
-          return;
-        }
-        error.textContent = result.message || 'Could not add this photo, please try again.';
-      } catch (e) { error.textContent = 'Could not prepare this photo, please try another image.'; }
-      error.hidden = false;
-      submit.disabled = false;
-      submit.textContent = 'Add photo';
-    });
+    if (!signedInFor('photo')) return;
+    if (window.OrmaTrailPopups) window.OrmaTrailPopups.photo(trail, addPhotoBtn);
   }
 
-  // ---- "Leave a review" modal --------------------------------------------
-  function openReviewModal(){
-    if (!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser)){
-      if (window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('review');
-      return;
-    }
-    window.location.href = `reviews.html?trail=${encodeURIComponent(trail.id)}&name=${encodeURIComponent(trail.name)}`;
-    return;
-
-    const overlay = document.createElement('div');
-    overlay.className = 'modal-overlay';
-    overlay.innerHTML = `
-      <div class="modal" style="max-width:420px;">
-        <button type="button" class="modal-close" data-close aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-        <h2 style="font-size:19px;">Rate this trail</h2>
-        <p class="hint">Your review helps other dogs and their humans choose the right walk.</p>
-        <div data-stars class="review-star-picker" aria-label="Choose a rating">
-          ${[1, 2, 3, 4, 5].map(value => `<button type="button" role="radio" aria-checked="false" data-rating="${value}" aria-label="${value} star${value === 1 ? '' : 's'}">${starSvgIcon(false, 24)}</button>`).join('')}
-        </div>
-        <textarea data-text maxlength="1000" rows="4" placeholder="What should other dog owners know? (optional)" style="width:100%;box-sizing:border-box;padding:10px;border:1.5px solid var(--paper-line);border-radius:10px;font-family:'Inter',sans-serif;font-size:13px;resize:vertical;"></textarea>
-        <div data-err role="alert" style="color:#9C3A25;font-size:12.5px;margin-top:8px;" hidden></div>
-        <button type="button" data-submit class="auth-submit" style="margin-top:12px;">Post review</button>
-      </div>`;
-    document.body.appendChild(overlay);
-
-    let selectedRating = 0;
-    let dirty = false;
-    const warnBeforeUnload = event => {
-      if (!dirty) return;
-      event.preventDefault();
-      event.returnValue = '';
-    };
-    window.addEventListener('beforeunload', warnBeforeUnload);
-    const starButtons = Array.from(overlay.querySelectorAll('[data-rating]'));
-    starButtons.forEach(button => {
-      button.addEventListener('click', () => {
-        dirty = true;
-        selectedRating = Number(button.dataset.rating);
-        starButtons.forEach(star => {
-          const active = Number(star.dataset.rating) <= selectedRating;
-          star.innerHTML = starSvgIcon(active, 24);
-          star.classList.toggle('is-selected', active);
-          star.setAttribute('aria-checked', Number(star.dataset.rating) === selectedRating ? 'true' : 'false');
-        });
-      });
-    });
-    overlay.querySelector('[data-text]').addEventListener('input', () => { dirty = true; });
-
-    let cleanupKeyboard = () => {};
-    function close(force){
-      if (force !== true && !confirmDiscard(dirty)) return;
-      window.removeEventListener('beforeunload', warnBeforeUnload);
-      cleanupKeyboard();
-      overlay.remove();
-    }
-    cleanupKeyboard = enableModalKeyboard(overlay, () => close(false), '[data-rating]', addReviewBtn);
-    overlay.querySelector('[data-close]').addEventListener('click', () => close(false));
-    overlay.addEventListener('click', event => { if (event.target === overlay) close(false); });
-    overlay.querySelector('[data-submit]').addEventListener('click', async () => {
-      const error = overlay.querySelector('[data-err]');
-      if (!selectedRating){
-        error.textContent = 'Please choose a star rating.';
-        error.hidden = false;
-        return;
-      }
-      const submit = overlay.querySelector('[data-submit]');
-      submit.disabled = true;
-      submit.textContent = 'Posting…';
-      try {
-        const result = await window.DoloPawsCommunity.setReview(
-          trail.id,
-          selectedRating,
-          overlay.querySelector('[data-text]').value.trim(),
-          null,
-        );
-        if (result.ok){
-          close(true);
-          await load();
-          showActionStatus('Review submitted for moderation. It will appear after approval.');
-          return;
-        }
-        error.textContent = result.message || 'Could not post your review, please try again.';
-      } catch (e) {
-        error.textContent = 'Could not post your review, please try again.';
-      }
-      error.hidden = false;
-      submit.disabled = false;
-      submit.textContent = 'Post review';
-    });
+  function openReviewModal(rating){
+    if (!signedInFor('review')) return;
+    if (window.OrmaTrailPopups) window.OrmaTrailPopups.review(trail, typeof rating === 'number' ? rating : 0, addReviewBtn);
   }
 
-  // ---- "Report something" modal --------------------------------------------
+  // The hazard pop-up is owned by trail-hazards.js, which also places the pin.
   function openReportModal(){
-    if(window.OrmaHazardReporter && typeof window.OrmaHazardReporter.open === 'function'){
+    if (window.OrmaHazardReporter && typeof window.OrmaHazardReporter.open === 'function'){
       window.OrmaHazardReporter.open();
       return;
     }
-    if (!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser)){
-      if (window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('report');
-      return;
-    }
-    window.location.href = `trail-report.html?trail=${encodeURIComponent(trail.id)}&name=${encodeURIComponent(trail.name)}`;
-    return;
-
-    const overlay = document.createElement('div');
-    overlay.className = 'modal-overlay';
-    const maxKm = trail.distance || 10;
-    overlay.innerHTML = `
-      <div class="modal" style="max-width:420px;">
-        <button type="button" class="modal-close" data-close aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-        <h2 style="font-size:19px;">${window.t('reports.modalTitle')}</h2>
-        <p class="hint">${window.t('reports.modalHint')}</p>
-        <div data-types style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0;">
-          ${Object.entries(FLAG_TYPES).map(([key, t]) => `
-            <button type="button" aria-pressed="false" data-type="${key}" style="padding:10px 8px;border-radius:10px;border:1.5px solid var(--paper-line);background:none;font-size:12px;font-weight:600;color:var(--ink);cursor:pointer;text-align:left;font-family:'Inter',sans-serif;">${window.t('flag.' + key)}</button>`).join('')}
-        </div>
-        <label style="display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ink);margin-bottom:6px;">
-          <input type="checkbox" data-haskm> ${window.t('reports.knowWhere')}
-        </label>
-        <div data-kmrow hidden style="margin-bottom:12px;">
-          <input type="range" data-km min="0" max="${maxKm}" step="0.1" value="0" style="width:100%;">
-          <div style="font-size:12px;color:var(--ink-soft);text-align:center;">${window.t('reports.atKm', {max: maxKm})}</div>
-        </div>
-        <textarea data-text maxlength="300" rows="3" placeholder="${window.t('reports.placeholder')}" style="width:100%;box-sizing:border-box;padding:10px;border:1.5px solid var(--paper-line);border-radius:10px;font-family:'Inter',sans-serif;font-size:13px;resize:vertical;"></textarea>
-        <div data-err role="alert" style="color:#9C3A25;font-size:12.5px;margin-top:8px;" hidden></div>
-        <button type="button" data-submit class="auth-submit" style="margin-top:12px;">${window.t('reports.post')}</button>
-      </div>`;
-    document.body.appendChild(overlay);
-
-    let selectedType = null;
-    let dirty = false;
-    const warnBeforeUnload = event => {
-      if (!dirty) return;
-      event.preventDefault();
-      event.returnValue = '';
-    };
-    window.addEventListener('beforeunload', warnBeforeUnload);
-    overlay.querySelectorAll('[data-type]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        dirty = true;
-        selectedType = btn.dataset.type;
-        overlay.querySelectorAll('[data-type]').forEach(b => {
-          b.style.background = 'none'; b.style.borderColor = 'var(--paper-line)'; b.style.color = 'var(--ink)';
-          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
-        });
-        btn.style.background = 'var(--ink)'; btn.style.borderColor = 'var(--ink)'; btn.style.color = '#fff';
-      });
-    });
-
-    const hasKm = overlay.querySelector('[data-haskm]');
-    const kmRow = overlay.querySelector('[data-kmrow]');
-    const kmInput = overlay.querySelector('[data-km]');
-    const kmVal = overlay.querySelector('[data-kmval]');
-    hasKm.addEventListener('change', () => { dirty = true; kmRow.hidden = !hasKm.checked; });
-    kmInput.addEventListener('input', () => { dirty = true; if (kmVal) kmVal.textContent = num(kmInput.value); });
-    overlay.querySelector('[data-text]').addEventListener('input', () => { dirty = true; });
-
-    let cleanupKeyboard = () => {};
-    function close(force){
-      if (force !== true && !confirmDiscard(dirty)) return;
-      window.removeEventListener('beforeunload', warnBeforeUnload);
-      cleanupKeyboard();
-      overlay.remove();
-    }
-    cleanupKeyboard = enableModalKeyboard(overlay, () => close(false), '[data-type]', addBtn);
-    overlay.querySelector('[data-close]').addEventListener('click', () => close(false));
-    overlay.addEventListener('click', (e) => { if (e.target === overlay) close(false); });
-
-    overlay.querySelector('[data-submit]').addEventListener('click', async () => {
-      const err = overlay.querySelector('[data-err]');
-      if (!selectedType){
-        err.textContent = window.t('reports.pickType'); err.hidden = false; return;
-      }
-      const km = hasKm.checked ? Math.round(parseFloat(kmInput.value) * 10) / 10 : null;
-      const text = overlay.querySelector('[data-text]').value.trim();
-      const submitBtn = overlay.querySelector('[data-submit]');
-      submitBtn.disabled = true; submitBtn.textContent = window.t('reports.posting');
-      try {
-        const res = await window.DoloPawsCommunity.addFlag(trail.id, selectedType, km, text);
-        if (res.ok){
-          close(true);
-          await load();
-          showActionStatus('Hazard report submitted for moderation.');
-          return;
-        }
-        err.textContent = res.message || window.t('reports.error');
-      } catch (e) {
-        err.textContent = window.t('reports.error');
-      }
-      err.hidden = false;
-      submitBtn.disabled = false; submitBtn.textContent = window.t('reports.post');
-    });
+    signedInFor('report');
   }
+
 
   // The report action lives on the map and is owned by trail-hazards.js. Keep
   // this function only for resuming the exact action after an auth detour.
@@ -835,11 +581,7 @@ function initTrailReports(map, trail){
     ratePrompt.addEventListener('click', event => {
       const button = event.target.closest('[data-rate]');
       if (!button) return;
-      if (!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser)){
-        if (window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('review');
-        return;
-      }
-      window.location.href = `reviews.html?trail=${encodeURIComponent(trail.id)}&name=${encodeURIComponent(trail.name)}&rating=${button.dataset.rate}`;
+      openReviewModal(Number(button.dataset.rate));
     });
   }
   if (addPhotoBtn) addPhotoBtn.addEventListener('click', openPhotoModal);
@@ -870,4 +612,31 @@ function initTrailReports(map, trail){
   if (window.DoloPawsCommunity) load();
   else window.addEventListener('dolopaws-auth-ready', load, { once: true });
   if(window.DoloPawsAuth) resumePendingAction(window.DoloPawsAuth.currentUser);
+
+  // Old addresses of the three forms (trail-report.html, photo-upload.html,
+  // reviews.html) land here with ?open=…: show that pop-up, once it is known
+  // whether the reader is logged in.
+  const wanted = new URLSearchParams(window.location.search);
+  // A Map, not an object: the name comes from the address, and an object
+  // would also answer to names like "constructor".
+  const openers = new Map([['report', openReportModal], ['photo', openPhotoModal], ['review', openReviewModal]]);
+  const wantedOpen = openers.get(wanted.get('open'));
+  if (wantedOpen){
+    const wantedRating = Number(wanted.get('rating')) || 0;
+    const cleaned = new URL(window.location.href);
+    cleaned.searchParams.delete('open');
+    cleaned.searchParams.delete('rating');
+    window.history.replaceState(null, '', cleaned.pathname + cleaned.search + cleaned.hash);
+    let openedWanted = false;
+    const whenKnown = () => {
+      if (!(window.DoloPawsAuth && typeof window.DoloPawsAuth.onChange === 'function')) return;
+      window.DoloPawsAuth.onChange(() => {
+        if (openedWanted) return;
+        openedWanted = true;
+        wantedOpen(wantedRating);
+      });
+    };
+    if (window.DoloPawsAuth) whenKnown();
+    else window.addEventListener('dolopaws-auth-ready', whenKnown, { once: true });
+  }
 }
