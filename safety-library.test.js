@@ -49,7 +49,10 @@ describe('Safety library', () => {
   test('keeps a compact five-rule overview and prominent emergency reference', () => {
     const overview = document.querySelector('.sg-side');
     // The rules and the emergency number come before the guide cards.
-    expect(overview.nextElementSibling.classList.contains('sg-layout')).toBe(true);
+    // The quiz sits between them: a card in the page on a phone, where a
+    // floating button covered the rules.
+    expect(overview.nextElementSibling.id).toBe('openReadinessQuiz');
+    expect(overview.nextElementSibling.nextElementSibling.classList.contains('sg-layout')).toBe(true);
     expect(document.querySelectorAll('.sg-rules li')).toHaveLength(5);
     expect(document.querySelector('#rulesHeading').textContent).toMatch(/The five mountain rules/i);
     expect(document.body.textContent).not.toMatch(/Every mountain day/i);
@@ -76,7 +79,8 @@ describe('Safety library', () => {
   test('offers the five-question readiness questionnaire from a floating action', () => {
     const opener = document.querySelector('#openReadinessQuiz');
     expect(opener.classList.contains('sg-readiness-fab')).toBe(true);
-    expect(opener.closest('.sg-hero')).not.toBeNull();
+    expect(opener.closest('main')).not.toBeNull();
+    expect(html).toMatch(/@media\(max-width:620px\)\{[\s\S]*\.sg-readiness-fab\{position:static;/);
     expect(opener.textContent).toMatch(/Paws ready\?/i);
     const icon = opener.querySelector('.sg-readiness-fab-icon img');
     expect(icon).not.toBeNull();

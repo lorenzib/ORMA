@@ -493,7 +493,9 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:230px;
   align-self:center;
 }
-@media (max-width:700px){.topnav .topnav-page{font-size:12px;max-width:110px;}}
+/* On a phone the name was cut short ("How scoring …") and the page title
+   right below says the same thing, so the bar keeps to the brand. */
+@media (max-width:700px){.topnav .topnav-page{display:none;}}
 /* On inner pages the page name replaces the brand tagline — never both. */
 .topnav:has(.topnav-page) .brand::after{content:none;}
 .mobile-nav-toggle{display:none;}
@@ -1377,6 +1379,9 @@ html[lang="it"] .topnav .brand::after{content:'| Sentieri e terreni per cani';}
   .simple-card__main{grid-column:2;grid-row:1;align-self:center;}
   .simple-card__facts{grid-column:1/-1;grid-row:2;align-items:center;}
   .collection-list-card__summary{grid-column:1/-1;grid-row:2;}
+  /* Its own row under the buttons: in row 3 it ran over them. */
+  .collection-list-card__credit{grid-column:1/-1;grid-row:4;font-size:12px;}
+  .collection-list-card__expand,.collection-list-card__map-action{min-height:44px;border-radius:var(--radius-sm);font-size:13px;}
   .simple-card__match{grid-column:1/-1;grid-row:3;width:auto;min-width:0;flex-direction:row;justify-content:space-between;border-left:0;border-top:1px dashed var(--paper-line);padding:10px 0 0;}
   .simple-card__score{flex-direction:row;align-items:baseline;gap:6px;min-width:0;flex-wrap:wrap;}
   .simple-card__match-actions{margin-left:auto;flex:none;}
@@ -4374,3 +4379,88 @@ h1.page-title--banner,.page-title--banner{font-size:var(--text-title-banner);lin
 .orma-icon--72{width:72px;height:72px;}
 /* The dog that stands in for an initial on an avatar with no name or photo. */
 .orma-dog-avatar{display:block;width:68%;height:68%;margin:auto;}
+
+/* ── Phones: fields ──
+   iOS zooms the whole page, and leaves it zoomed, when a focused field's text
+   is under 16px. One rule for every field, present and future. */
+@media (max-width:700px){
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="button"]):not([type="submit"]),select,textarea{font-size:16px !important;}
+}
+
+/* ── Phones: nothing under 12px ──
+   The small capital labels, credits and map keys were set at 9–11.5px, which
+   is hard to read on a phone. !important because several of these are set in
+   a page's own <style>, which loads after this file. */
+@media (max-width:700px){
+  .hp-kick,.hp-mission-kick,.hp-mission-quote cite,.hp-footer-h,
+  .browse-map-key__title,.browse-map-key__row span,.map-expand-btn span,.map-btn,.map-nearby-btn,.td-layer-switch button,.wr-style-switch button,
+  .browse-season,.area-select-trigger__kicker,.collection-theme-choices button span,
+  .dp-badge span,.td2-kick,.td2-kick span,.td2-mobile-toggle-action,.td2-summary-action,.td2-elev-status .r,
+  .td2-cond-row > span,.td2-badge,.td2-cond-window,.td2-cond-window strong,.community-photo__credit,
+  .recommendation-kicker,.recommendation-fits li,.recommendation-points-topic small,
+  .sg-kicker,.sg-guide-time,.safety-topic,.scan-meta strong,.safety-guide-article .guide-quick .guide-quick__title,.hs-kicker,.hs-observation-label,
+  .safety-continue__label,.safety-sources__heading strong,.safety-sources__heading span,.safety-sources__body p,.safety-sources__body a,
+  .jn-stat span,.jn-private-chip,.jp-when,.jp-idrows dt,#jnStorageNote,
+  .wr-stat span,.wr-gps,
+  .planner-kicker,.planner-shape,.planner-summary span,.planner-guide span,
+  .compare-label,.compare-cell small,
+  .sc-stepnav button,.sc-inline-score > span,.sc-score-option,.sc-inline-score .scoring-card-copy,.sc-terrain-figure figcaption,.badge-pill,
+  .eyebrow,.legal-promise,.legal-toc-label,.legal-toc a,
+  .li-location-nudge-copy small,.li-alternatives-heading span,.li-alternatives-heading a,
+  .dw-photo-help{font-size:12px !important;}
+  #elevProf text{font-size:12px;}
+}
+
+/* ── Phones: a finger-sized target behind every small control ──
+   The control keeps its look; an invisible 44px-high area behind it takes
+   the tap. The first list is given position:relative to anchor that area;
+   the second is already positioned on a map or a photo. */
+@media (max-width:700px){
+  :is(.hp-guestbar-cta,.hp-dogpill,.hp-filt,.hp-chip,.hp-featured-title-link,.hp-how-link,
+      .browse-search-submit,.browse-chip,.li-filt,.browse-saved-only,.browse-view-toggle button,.browse-offseason button,.browse-card-compare,.page-btn,
+      .td2-verdict-why,.td-layer-switch button,.td2-mobile-card-toggle,.td2-nearby-walks-filter button,.td2-nearby-walk-show,.td2-nearby-walks-all,
+      .td2-weather-source,.td2-fc6 summary,.safety-row-guide,.td2-maps-link,.add-photo-btn,.add-review-btn,.tp-rate-paws button,
+      .recommendation-points summary,.recommendation-how,
+      .dog-profile-banner__action,.area-select-trigger,.collection-theme-choices button,
+      .saved-tabs a,.empty-state__action,.jn-tabs button,.fav-btn,#jnLogBtn,
+      .wr-back,.planner-shape,.compare-open,.compare-remove,.sc-score-option,.legal-toc a,.legal-updated a,
+      .li-draw-route,.li-new,.li-location-nudge-dismiss,.li-chip,.li-saved-toggle,.li-list-showall,.li-alternatives-heading a,
+      .breed-selection-chip,#dogPhotoAddBtn){position:relative;}
+  :is(.hp-guestbar-cta,.hp-dogpill,.hp-filt,.hp-chip,.hp-featured-title-link,.hp-how-link,
+      .browse-search-submit,.browse-chip,.li-filt,.browse-saved-only,.browse-view-toggle button,.browse-offseason button,.browse-card-compare,.page-btn,
+      .td2-verdict-why,.td-layer-switch button,.td2-mobile-card-toggle,.td2-nearby-walks-filter button,.td2-nearby-walk-show,.td2-nearby-walks-all,
+      .td2-weather-source,.td2-fc6 summary,.safety-row-guide,.td2-maps-link,.add-photo-btn,.add-review-btn,.tp-rate-paws button,
+      .recommendation-points summary,.recommendation-how,
+      .dog-profile-banner__action,.area-select-trigger,.collection-theme-choices button,
+      .saved-tabs a,.empty-state__action,.jn-tabs button,.fav-btn,#jnLogBtn,
+      .wr-back,.planner-shape,.compare-open,.compare-remove,.sc-score-option,.legal-toc a,.legal-updated a,
+      .li-draw-route,.li-new,.li-location-nudge-dismiss,.li-chip,.li-saved-toggle,.li-list-showall,.li-alternatives-heading a,
+      .breed-selection-chip,#dogPhotoAddBtn,
+      .li-map-draw,.map-expand-btn,.browse-card-save,.map-nearby-btn,.map-hazard-report-btn,.map-nearest-directions,
+      .trail-photo-strip__nav,.safety-back-link,.map-btn,.wr-locate,.planner-layers,.li-map-key-btn,.li-heart)::after{
+    content:"";position:absolute;left:0;right:0;top:50%;height:44px;min-width:44px;transform:translateY(-50%);
+  }
+}
+
+/* ── Phones: one page-title size ── */
+@media (max-width:700px){
+  h1{font-size:28px !important;line-height:1.15;}
+  .hp-hero h1{font-size:34px !important;}
+}
+
+/* ── Phones: homepage search ──
+   The field gets the full row (the dog picker moves under it), and each
+   result reads as a name, then its facts, then the verdict. */
+@media (max-width:700px){
+  .hp-search-row{flex-wrap:wrap;row-gap:8px;}
+  #hpSearch{flex:1 1 calc(100% - 44px);}
+  .hp-search-row > .hp-menuwrap{flex:1 1 100%;padding-left:32px;}
+  .hp-sug-item{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:12px;row-gap:3px;align-items:start;}
+  .hp-sug-thumb{grid-row:1 / span 2;}
+  .hp-sug-main,.hp-sug-match{grid-column:2;}
+  .hp-sug-name{white-space:normal;font-size:15px;line-height:1.3;}
+  .hp-sug-meta{flex-wrap:wrap;font-size:13px;}
+  .hp-sug-match{flex-direction:row;align-items:baseline;gap:6px;max-width:none;text-align:left;}
+  .hp-sug-match .verdict,.hp-sug-match .lab,.hp-sug-kick,.hp-sug-count{font-size:12px;}
+  .hp-sug-key{display:none;}
+}
