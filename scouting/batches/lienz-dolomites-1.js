@@ -117,7 +117,7 @@ const walks = [
       terrainDesc: 'Una breve passeggiata quasi in piano intorno al Tristacher See, l’unico lago balneabile naturale del Tirolo Orientale, nel bosco ai piedi delle Dolomiti di Lienz sopra Lienz. Il sentiero corre vicino all’acqua, con panchine lungo la strada.',
       waterDesc: 'Il chiosco sulla riva nord e il Parkhotel servono cibo e bevande quando sono aperti. I cani non possono bere né nuotare alla spiaggia balneare; porta acqua e una ciotola.',
       dogNotes: 'Tristach, a cui appartiene il lago, impone il guinzaglio su tutti i sentieri e le strade forestali fuori dal paese (ordinanza comunale del 15 maggio 2020), e il profilo delle acque di balneazione del lago chiede il guinzaglio intorno al lago e vieta gli animali sulla spiaggia, quindi tieni il cane al guinzaglio per tutto il percorso e porta la museruola: ' + TYROL_DEFAULT_IT,
-      startLabel: 'Parkhotel Tristachersee, Tristach',
+      startLabel: 'Parkhotel sul Tristacher See, Tristach',
       alt: 'Un lago verde e calmo tra ripidi pendii di bosco scuro di abeti, con una cresta di montagna grigia sul fondo sotto un cielo azzurro limpido',
       credit: 'Il Tristacher See dal sentiero alla sua estremità ovest',
       start: 'Parti dal Parkhotel Tristachersee all’estremità ovest del lago, vicino alla fermata dell’autobus Parkhotel (linea 2 da Lienz) e al parcheggio dell’albergo, dove il Tourismusverband Osttirol fa partire il percorso.',
