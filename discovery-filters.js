@@ -16,6 +16,7 @@
     france: { regions: ['savoy', 'frenchalps'], code: 'fr' },
     austria: { regions: ['tyrol'], code: 'at' },
     switzerland: { regions: ['switzerland'], code: 'ch' },
+    germany: { regions: ['bavaria'], code: 'de' },
   };
 
   const DISTANCES = [3, 5, 6, 10, 20];
@@ -293,9 +294,11 @@
       country: state.country === 'italy' ? tr('filters.chip.italy', 'Italy')
         : state.country === 'austria' ? tr('filters.chip.austria', 'Austria')
         : state.country === 'switzerland' ? tr('filters.chip.switzerland', 'Switzerland')
+        : state.country === 'germany' ? tr('filters.chip.germany', 'Germany')
         : tr('filters.chip.france', 'France'),
       region: state.region === 'dolomites' ? tr('filters.chip.dolomites', 'Dolomites region')
         : state.region === 'tyrol' ? tr('filters.chip.tyrol', 'Tyrol & Carinthia region')
+        : state.region === 'bavaria' ? tr('filters.chip.bavaria', 'Bavarian Alps region')
         : state.region === 'piedmont' ? tr('filters.chip.piedmont', 'Piedmont region')
         : state.region === 'veneto' ? tr('filters.chip.veneto', 'Veneto region')
         : state.region === 'liguria' ? tr('filters.chip.liguria', 'Liguria region')

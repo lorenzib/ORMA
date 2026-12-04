@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T19:14:05.401Z",
+  "generatedAt": "2026-12-04T22:10:22.711Z",
   "regions": {
     "dolomites": {
       "trailCount": 467,
@@ -848,6 +848,15 @@
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
+      "dogRoutes": "dog-friendly-routes.geojson",
+      "optional": []
+    },
+    "bavaria": {
+      "trailCount": 0,
+      "trails": "data/regions/bavaria-trails.js?v=5c23f1a8921e",
+      "details": {},
+      "water": "data/regions/bavaria-water.geojson",
+      "hutsBars": "data/regions/bavaria-huts-bars.geojson",
       "dogRoutes": "dog-friendly-routes.geojson",
       "optional": []
     },

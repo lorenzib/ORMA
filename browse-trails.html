@@ -1695,10 +1695,10 @@
     // What stays personal (match %, saving, reporting) prompts login on
     // the trail page itself, at the moment it's actually wanted.
     const PER_PAGE = 15;
-    const allowedCountries = ['all', 'italy', 'france', 'austria', 'switzerland'];
-    const allowedRegions = ['all', 'dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland'];
+    const allowedCountries = ['all', 'italy', 'france', 'austria', 'switzerland', 'germany'];
+    const allowedRegions = ['all', 'dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria'];
     // A trail's country comes from its region's row in regions-config.js.
-    const COUNTRY_VALUE = { IT:'italy', FR:'france', AT:'austria', CH:'switzerland' };
+    const COUNTRY_VALUE = { IT:'italy', FR:'france', AT:'austria', CH:'switzerland', DE:'germany' };
     function trailCountry(trail){
       const code = window.DoloPawsRegions && window.DoloPawsRegions.countryForRegion
         ? window.DoloPawsRegions.countryForRegion(trail.region)
@@ -2117,6 +2117,7 @@
       { value:'france', label:bt('browse.geo.france', 'France'), match:t => trailCountry(t) === 'france' },
       { value:'austria', label:bt('browse.geo.austria', 'Austria'), match:t => trailCountry(t) === 'austria' },
       { value:'switzerland', label:bt('browse.geo.switzerland', 'Switzerland'), match:t => trailCountry(t) === 'switzerland' },
+      { value:'germany', label:bt('browse.geo.germany', 'Germany'), match:t => trailCountry(t) === 'germany' },
     ];
     const REGIONS = [
       { value: 'all', label: bt('browse.geo.allRegions', 'All regions'), country:'all', match: () => true },
@@ -2131,6 +2132,7 @@
       { value: 'liguria', label: bt('browse.geo.liguria', 'Liguria'), country:'italy', match: t => t.region === 'liguria' },
       { value: 'tyrol', label: bt('browse.geo.tyrol', 'Tyrol & Carinthia'), country:'austria', match: t => t.region === 'tyrol' },
       { value: 'switzerland', label: bt('browse.geo.swissRegion', 'Switzerland'), country:'switzerland', match: t => t.region === 'switzerland' },
+      { value: 'bavaria', label: bt('browse.geo.bavaria', 'Bavarian Alps'), country:'germany', match: t => t.region === 'bavaria' },
     ];
     function renderBreadcrumb(){
       if(!breadcrumb) return;
