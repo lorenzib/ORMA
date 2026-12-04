@@ -19,7 +19,7 @@ function catalogue(region){
 }
 function trail(id,region='dolomites'){
   const src=fs.readFileSync(path.join(__dirname,`../data/regions/${region}-trails.js`),'utf8');
-  return JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);/)[1]).find(item=>item.id===id);
+  return JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);var current=/)[1]).find(item=>item.id===id);
 }
 
 describe('what the map already says is on a walk',()=>{
