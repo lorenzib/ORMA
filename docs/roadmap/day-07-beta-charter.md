@@ -158,8 +158,10 @@ Bavarian Alps"). On top of the areas above, the catalogue may grow in:
 
 The rules of the amendments above still apply. Germany is a new country, so it
 needs its own dog-access standard, approved by the owner, before a walk there
-is sealed; the draft is `docs/editorial/germany-sources-and-dog-rules.md`. It
-opens as the ORMA region `bavaria` (country DE).
+is sealed. The owner approved it on 4 December 2026
+(`docs/editorial/germany-sources-and-dog-rules.md`: lead on all walks). It
+opens as the ORMA region `bavaria` (country DE), paused on the homepage
+features like Austria, Switzerland and France.
 
 ### Optional multiple-dog profile amendment
 

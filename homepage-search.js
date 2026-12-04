@@ -401,9 +401,9 @@
 
   // ---- weekly featured collection (rotating editorial catalogue) ----
   // The homepage features launch regions only: France, Switzerland and Austria
-  // are paused (owner, 4 Nov 2026), so their collections stay on the
-  // Collections page but don't take a week here.
-  var PAUSED_FEATURE_COUNTRIES = ['FR', 'CH', 'AT'];
+  // are paused (owner, 4 Nov 2026), and Germany too (owner, 4 Dec 2026), so
+  // their collections stay on the Collections page but don't take a week here.
+  var PAUSED_FEATURE_COUNTRIES = ['FR', 'CH', 'AT', 'DE'];
   function weeklyCollection() {
     var catalogue = window.DoloPawsCollections;
     var all = catalogue && typeof catalogue.all === 'function' ? catalogue.all() : [];
