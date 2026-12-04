@@ -129,15 +129,25 @@ describe('Browse filter UI', () => {
     expect(window.document.querySelector('.tcard')).not.toBeNull();
   });
 
-  test('keeps valley beside search, shade and water in Filters, and Saved in the row', () => {
+  test('the short row: place, season, distance, trail level and Saved; the rest in Filters', () => {
     const window = setup('https://www.app-orma.com/browse-trails.html?region=dolomites');
     const tools = window.document.getElementById('browseTools');
     const filters = window.document.getElementById('browseFiltersMenu');
 
-    expect(tools.querySelector(':scope > #browseAreaControls #browseValleySelect')).not.toBeNull();
-    expect(filters.querySelector('#browseQuickShade')).not.toBeNull();
-    expect(filters.querySelector('#browseWater')).not.toBeNull();
+    expect(tools.querySelector(':scope > #browseAreaWrap #browseAreaPanel #browseAreaControls #browseValleySelect')).not.toBeNull();
+    // Owner, 3 Dec (layout B): four choices stay in the row and everything
+    // else is in Filters, with nothing listed in both.
+    expect(tools.querySelector(':scope > #browseChipRow #browseSeasonChip')).not.toBeNull();
+    expect([...tools.querySelectorAll(':scope > #browseChipRow [data-chip-menu]')].map(el => el.dataset.chipMenu)).toEqual(['distance', 'level']);
+    ['browseQuickShade', 'browseWater', 'browseChairlifts', 'browseMultiDay', 'brMatchSeg'].forEach(id => {
+      expect(filters.querySelector('#' + id)).not.toBeNull();
+    });
+    // Saved stays in the row, outside Filters (owner, 3 Dec).
+    expect(filters.querySelector('#browseSavedOnly')).toBeNull();
     expect(tools.querySelector(':scope > #browseSavedOnly')).not.toBeNull();
+    expect(window.document.getElementById('brDistSeg')).toBeNull();
+    expect(window.document.getElementById('brTerrainSeg')).toBeNull();
+    expect(window.document.getElementById('browseFiltersBtn').textContent).toContain('Filters');
     expect(filters.querySelector('#brWaterToggle')).toBeNull();
 
     window.document.getElementById('browseQuickShade').click();
@@ -174,18 +184,26 @@ describe('Browse filter UI', () => {
     expect(window.document.getElementById('browseRegionSelect').value).toBe('dolomites');
     expect(window.document.getElementById('browseValleySelect').value).toBe('Val d’Ega');
     expect(window.document.querySelector('#browseActiveChips [data-remove-filter="valley"]')).toBeNull();
-    // No Area button hides them any more.
-    expect(window.document.getElementById('browseAreaBtn')).toBeNull();
-    expect(window.document.getElementById('browseAreaPanel')).toBeNull();
+    // One Area chip names the place and opens the three pickers (owner, 3 Dec).
+    const areaBtn = window.document.getElementById('browseAreaBtn');
+    const areaPanel = window.document.getElementById('browseAreaPanel');
+    expect(window.document.getElementById('browseAreaLabel').textContent).toBe('Val d’Ega');
+    expect(areaBtn.title).toBe('Dolomites › Val d’Ega');
+    expect(areaBtn.getAttribute('aria-pressed')).toBe('true');
+    expect(areaPanel.hidden).toBe(true);
+    areaBtn.click();
+    expect(areaPanel.hidden).toBe(false);
+    expect(areaBtn.getAttribute('aria-expanded')).toBe('true');
   });
 
-  test('a card leads with View trail; Compare is a tick box', () => {
+  test('the whole card opens the trail; Compare is a tick box', () => {
     const window = setup('https://www.app-orma.com/browse-trails.html?region=dolomites');
     const card = window.document.querySelector('.tcard');
-    const open = card.querySelector('.browse-card-open');
-
-    expect(open.textContent.trim()).toBe('View trail →');
-    expect(open.getAttribute('href')).toMatch(/^trail\.html\?id=reviewed-loop&from=/);
+    // No separate "View trail" link any more: the photo and the name open it.
+    expect(card.querySelector('.browse-card-open')).toBeNull();
+    expect(card.classList.contains('tcard--tall')).toBe(true);
+    expect(card.querySelector('.tcard__photo').getAttribute('href')).toMatch(/^trail\.html\?id=reviewed-loop&from=/);
+    expect(card.querySelector('.tcard__name').getAttribute('href')).toMatch(/^trail\.html\?id=reviewed-loop&from=/);
     const compare = card.querySelector('.browse-card-compare');
     expect(compare.textContent.trim()).toBe('Compare');
     compare.click();
@@ -323,13 +341,15 @@ describe('Browse filter UI', () => {
       // One verdict per card: the risk is never a chip beside it any more.
       expect(card.querySelector('.tcard__chips').textContent).not.toContain(label);
       expect(card.textContent).not.toContain('Trail rating');
-      // Option C card: photo (the verdict sits on it when the engine gives
-      // one; this setup scores nothing), the reason under the chips, the
-      // actions in the foot.
+      // The tall card: photo, then the verdict chip in the text when the
+      // engine gives one (this setup scores nothing), the figures, one
+      // reason line, and the season tags with Compare in the foot.
       expect(card.querySelector('.tcard__photo')).not.toBeNull();
       expect(card.querySelector('.tcard__chips .tcard__reason')).toBeNull();
       expect(card.querySelector('.tcard__body > .tcard__reason')).not.toBeNull();
-      expect(card.querySelector('.tcard__foot .browse-card-open')).not.toBeNull();
+      expect(card.querySelector('.tcard__body > .tcard__facts')).not.toBeNull();
+      expect(card.querySelector('.tcard__foot .tcard__chips')).not.toBeNull();
+      expect(card.querySelector('.tcard__foot .browse-card-compare')).not.toBeNull();
     });
     expect(html).not.toContain('terrainRatingLabel');
   });
@@ -351,13 +371,12 @@ describe('Browse filter UI', () => {
     expect(shared).toMatch(/@media \(max-width:700px\)\{\s*:is\(#browseFiltersMenu,#liFiltersMenu,#hpFiltersPanel\)\{\s*position:fixed;top:auto;left:8px;right:8px;bottom:max\(8px,env\(safe-area-inset-bottom,0px\)\);/);
   });
 
-  test('gives Saved the same 42px height as Area and Filters', () => {
+  test('gives every chip in the row the same 40px height', () => {
     const html = source('browse-trails.html');
 
-    expect(html).toContain("height:42px;min-height:42px;box-sizing:border-box;padding:0 13px");
-    expect(html).toContain('#browseWater .dp-icon-svg{transform:translateY(1px);}');
-    expect(html).toContain('#browseWater>span:last-child,.browse-saved-only>span:nth-child(2){display:inline-flex;align-items:center;min-height:21px;line-height:1;}');
-    expect(html).toContain('data-dp-icon="water" data-dp-icon-size="20"');
+    expect(html).toContain(".browse-chip,.browse-quick-filter,.browse-saved-only,#browseFiltersBtn,.browse-geo-group .area-select-trigger{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;min-height:40px;");
+    // Switched on, a chip turns dark green: one "on" look for the whole row.
+    expect(html).toContain('.browse-chip[aria-pressed="true"],.browse-quick-filter[aria-pressed="true"],.browse-saved-only[aria-pressed="true"],#browseFiltersBtn.on{');
   });
 
   test('uses the same labelled white pill treatment for browse area controls', () => {
@@ -368,7 +387,6 @@ describe('Browse filter UI', () => {
     expect(html).toContain('data-control-kicker="Region"');
     expect(html).toContain('data-control-kicker="Valley"');
     expect(html.match(/data-kicker-until-selected/g)).toHaveLength(3);
-    expect(html).toContain('id="browseQuickShade" aria-pressed="false"><span data-dp-icon="shade" data-dp-icon-size="20"');
     expect(html).toContain('.area-select-trigger__kicker');
     expect(dropdown).toContain("const controlKicker = select.dataset.controlKicker;");
   });
@@ -381,8 +399,8 @@ describe('Browse filter UI', () => {
       expect(group).toContain(`id="${id}"`);
     });
     expect(group.match(/geo-filter-control/g)).toHaveLength(3);
-    expect(html).not.toContain('id="browseAreaBtn"');
-    expect(html).not.toContain('id="browseAreaPanel"');
+    expect(html).toContain('id="browseAreaBtn"');
+    expect(html.indexOf('id="browseAreaPanel"')).toBeLessThan(html.indexOf('id="browseAreaControls"'));
     // Each picker names itself until a choice is made, like Collections.
     expect(html.match(/data-kicker-until-selected/g)).toHaveLength(3);
   });
@@ -390,13 +408,12 @@ describe('Browse filter UI', () => {
   test('keeps one row of controls instead of three equal rows', () => {
     const html = source('browse-trails.html');
 
-    // The old per-width grids are gone; the row is the same everywhere.
+    // The old per-width grids are gone; the row wraps where it has to.
     expect(html).not.toContain('browse-refinement-controls');
-    expect(html).not.toContain('@media(min-width:1041px)');
-    expect(html).toContain('#browseTools>.browse-search-group{flex:1 1 320px;min-width:0;}');
-    // Shade, water, chairlift and multi-day sit inside Filters, first.
+    expect(html).toContain('#browseTools{flex-wrap:wrap;gap:6px;margin:0;}');
+    // What the row does not show sits inside Filters.
     const menu = html.slice(html.indexOf('id="browseFiltersMenu"'), html.indexOf('id="browseFiltersApply"'));
-    expect(menu.indexOf('data-i18n="browse.filters.quick"')).toBeLessThan(menu.indexOf('id="brDistSeg"'));
+    expect(menu.indexOf('data-i18n="browse.filters.forDog"')).toBeLessThan(menu.indexOf('data-i18n="browse.filters.include"'));
     ['browseQuickShade', 'browseWater', 'browseChairlifts', 'browseMultiDay'].forEach(id => {
       expect(menu).toContain(`id="${id}"`);
     });
@@ -406,10 +423,40 @@ describe('Browse filter UI', () => {
     const html = source('browse-trails.html');
 
     expect(html).not.toMatch(/\.browse-design-head h1\{/);
-    expect(html).toContain('grid-template-columns:minmax(0,1.05fr) minmax(480px,.95fr);');
-    expect(html).toContain('height:clamp(520px,58vh,720px);min-height:520px;');
+    // Desktop: the map is held on the left while the list scrolls the page.
+    expect(html).toMatch(/@media\(min-width:1041px\)\{[\s\S]*?\.browse-explorer\{grid-template-columns:minmax\(0,46fr\) minmax\(0,54fr\);/);
+    expect(html).toMatch(/\.browse-map-pane\{position:sticky;top:calc\(var\(--topnav-sticky-offset,81px\) \+ var\(--browse-bar-h,65px\)\);/);
     expect(html).toMatch(/@media\(max-width:1040px\)[\s\S]*?\.browse-view-toggle\{display:grid;/);
     expect(html).toMatch(/@media\(max-width:1040px\)[\s\S]*?\.browse-explorer\{display:block;height:auto;min-height:0;/);
+  });
+
+  test('the Distance and Trail level chips open a short list and carry the choice', () => {
+    const window = setup('https://www.app-orma.com/browse-trails.html?region=dolomites');
+    const doc = window.document;
+    const host = doc.querySelector('[data-chip-menu="distance"]');
+    expect(host.querySelector('.browse-chip').textContent.trim()).toBe('Distance');
+    expect(host.querySelector('.browse-chipmenu__list').hidden).toBe(true);
+
+    host.querySelector('.browse-chip').click();
+    expect(doc.querySelector('[data-chip-menu="distance"] .browse-chipmenu__list').hidden).toBe(false);
+    doc.querySelector('[data-chip-menu="distance"] [data-chip-value="u5"]').click();
+
+    // The same select the All filters panel drives, so the two never disagree.
+    expect(doc.getElementById('browseDistance').value).toBe('u5');
+    const chip = doc.querySelector('[data-chip-menu="distance"] .browse-chip');
+    expect(chip.getAttribute('aria-pressed')).toBe('true');
+    expect(chip.textContent.trim()).toBe('Under 5 km');
+    expect(doc.querySelector('[data-chip-menu="distance"] .browse-chipmenu__list').hidden).toBe(true);
+    expect(window.location.search).toContain('distance=u5');
+  });
+
+  test('Good now is on by default and switches the out-of-season walks back in', () => {
+    const window = setup('https://www.app-orma.com/browse-trails.html?region=dolomites');
+    const chip = window.document.getElementById('browseSeasonChip');
+    expect(chip.getAttribute('aria-pressed')).toBe('true');
+    chip.click();
+    expect(chip.getAttribute('aria-pressed')).toBe('false');
+    expect(window.location.search).toContain('season=all');
   });
 
   test('selecting a trail opens the persistent comparison tray', () => {

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osm-21021130",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 320,
+    "highestPointM": 2386,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.469285,
+    "lng": 6.906635,
+    "label": "Tignes le Lac, beside the lower station of the Palafour chairlift (official start)"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.4660659,
+      "lng": 6.9005458,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4679409,
+      "lng": 6.9072293,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4684731,
+      "lng": 6.9069067,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.6 km of T2 mountain path, including the steep descent of the Combe des Militaires (official: \"descente escarpée\").",
+    "Mountain-bike trails cross the area: stay on the footpaths, as the tourist office asks.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Tignes le Lac, beside the lower station of the Palafour chairlift (official start)": "Tignes le Lac, accanto alla stazione a valle della seggiovia di Palafour (partenza ufficiale)",
+    "About 2.6 km of T2 mountain path, including the steep descent of the Combe des Militaires (official: \"descente escarpée\").": "Circa 2,6 km di sentiero di montagna T2, compresa la ripida discesa della Combe des Militaires (ufficiale: \"descente escarpée\").",
+    "Mountain-bike trails cross the area: stay on the footpaths, as the tourist office asks.": "La zona è attraversata da piste per mountain bike: restate sui sentieri pedonali, come chiede l'ufficio del turismo."
+  }
+}

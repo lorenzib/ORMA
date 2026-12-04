@@ -127,3 +127,29 @@ test('a rule book both sides added a line to keeps both lines', () => {
   fs.rmSync(dir, { recursive: true, force: true });
 });
 
+
+test('avalanche areas are rebuilt, so a merge takes main\'s and the generate step writes them again', () => {
+  expect(batch.GENERATED).toContain('data/trail-avalanche-regions.json');
+  expect(fs.readFileSync(path.join(ROOT, 'scripts', 'board-batch.js'), 'utf8')).toMatch(/'build:avalanche-regions'/);
+});
+
+test('two batches that each add a place to regions-config.js keep both places', () => {
+  const { execFileSync } = require('child_process');
+  const dir = fs.mkdtempSync(path.join(require('os').tmpdir(), 'board-batch-places-'));
+  const git = (...args) => execFileSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@t', ...args], { cwd: dir, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+  const file = path.join(dir, 'regions-config.js');
+  const row = name => `    ['${name}', 46.0, 11.0, 'Area', 'dolomites', 'trentino'],\n`;
+  const head = 'const LOCALITIES = [\n', tail = '];\n';
+  fs.writeFileSync(file, head + row('Cadine') + row('Tenno') + tail);
+  git('init', '-q', '-b', 'main'); git('add', '-A'); git('commit', '-qm', 'base');
+  git('checkout', '-qb', 'batch');
+  fs.writeFileSync(file, head + row('Cadine') + row('Passo Cimirlo') + row('Tenno') + tail); git('commit', '-qam', 'batch');
+  git('checkout', '-q', 'main');
+  fs.writeFileSync(file, head + row('Cadine') + row('Viote') + row('Tenno') + tail); git('commit', '-qam', 'main');
+  git('checkout', '-q', 'batch');
+  try { git('merge', '-q', 'main'); } catch { /* the conflict is the point */ }
+  batch.unionTextFile(dir, 'regions-config.js');
+  expect(fs.readFileSync(file, 'utf8')).toBe(head + row('Cadine') + row('Passo Cimirlo') + row('Viote') + row('Tenno') + tail);
+  expect(batch.ADD_ONLY_TEXT).toContain('regions-config.js');
+  fs.rmSync(dir, { recursive: true, force: true });
+});

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "antholz-vogelgrand-passo-stalle",
+  "distanceKm": 3.3,
+  "ascentM": 225,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2061
+    },
+    {
+      "km": 0.3,
+      "elev": 2062
+    },
+    {
+      "km": 0.5,
+      "elev": 2110
+    },
+    {
+      "km": 0.8,
+      "elev": 2117
+    },
+    {
+      "km": 1,
+      "elev": 2140
+    },
+    {
+      "km": 1.3,
+      "elev": 2179
+    },
+    {
+      "km": 1.5,
+      "elev": 2257
+    },
+    {
+      "km": 1.8,
+      "elev": 2257
+    },
+    {
+      "km": 2,
+      "elev": 2179
+    },
+    {
+      "km": 2.3,
+      "elev": 2140
+    },
+    {
+      "km": 2.5,
+      "elev": 2117
+    },
+    {
+      "km": 2.8,
+      "elev": 2110
+    },
+    {
+      "km": 3,
+      "elev": 2062
+    },
+    {
+      "km": 3.3,
+      "elev": 2050
+    }
+  ]
+}

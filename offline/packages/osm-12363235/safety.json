@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osm-12363235",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.5,
+    "ascentM": 40,
+    "highestPointM": 628,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.377921,
+    "lng": 11.237709,
+    "label": "Start here — Altenburg village centre, by the bus stop (on the route)"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.375393,
+      "lng": 11.2387066,
+      "label": "Drinking water, Altenburg (mapped in OpenStreetMap location)",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.372376,
+      "lng": 11.238284,
+      "label": "Drinking fountain by the Melitta house, Altenburg (Refill Südtirol)",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 560 m each way on the narrow Altenburg road (SP169) between the village and the loop, where cars and the bus pass.",
+    "A few steps on the Nussental path at the start and end of the loop.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Start here — Altenburg village centre, by the bus stop (on the route)": "Si parte da qui — centro di Castelvecchio, presso la fermata dell'autobus (sul percorso)",
+    "About 560 m each way on the narrow Altenburg road (SP169) between the village and the loop, where cars and the bus pass.": "Circa 560 m per senso di marcia sulla stretta strada di Castelvecchio (SP169) tra il paese e l'anello, dove passano auto e autobus.",
+    "A few steps on the Nussental path at the start and end of the loop.": "Alcuni gradini sul sentiero del Nussental all'inizio e alla fine dell'anello."
+  }
+}

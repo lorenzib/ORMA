@@ -526,10 +526,20 @@ describe('the existing-site verification boundary',()=>{
     // multisensory path.
     // Then 776 and 774 with Bruneck batch 2 (Tourismusverein Kiens and San
     // Vigilio Dolomites).
-    // Then 777 and 775 with one more winter walk a board keeps prepared:
+    // Then 768 and 766 after the owner removed eight walks on 3 December
+    // 2026 (data/removed-trails.json): four short South Tyrol village loops
+    // (Ölberg, Kofelrunde, Schmieden, Timpfler), the Graniteurs, the Sentier
+    // du Four and the Pognana Lario sculpture walk, and the curated Geotrail
+    // Bulla, retired as a duplicate of osm-11814834.
+    // Then 771 and 769 with two South Tyrol walks from the Antholzertal
+    // tourism association: the Mittertaler Höhenweg loop above Anterselva
+    // di Mezzo, and the Vogelgrand from Passo Stalle; and one Trentino walk
+    // from APT Fiemme Cembra, the forest road to Malga Fraul and the
+    // viewpoint over Anterivo.
+    // Then 772 and 770 with one more winter walk a board keeps prepared:
     // the Lago di Carezza to the Häusler Sam hut (Eggental – Val d’Ega).
-    expect(catalogue).toHaveLength(777);
-    expect(currentSiteTrails(catalogue)).toHaveLength(775);
+    expect(catalogue).toHaveLength(772);
+    expect(currentSiteTrails(catalogue)).toHaveLength(770);
   });
 
   test('requires the artwork the public trail page needs',()=>{

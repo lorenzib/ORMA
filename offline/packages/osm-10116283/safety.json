@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osm-10116283",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.8,
+    "ascentM": 63,
+    "highestPointM": 1447,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 45.966181,
+    "lng": 6.331385,
+    "label": "Mémoire du Maquis visitor centre and car park, Route des Glières (start of the history trail)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.9 km on a gravel farm track open to farm vehicles, km 1.8 to 2.7.",
+    "The last 90 m on the Route des Glières (D55) back to the Mémoire du Maquis, with no pavement.",
+    "A short flight of concrete steps below the Mémoire du Maquis, km 0.1.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-02"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Mémoire du Maquis visitor centre and car park, Route des Glières (start of the history trail)": "Centro visite e parcheggio della Mémoire du Maquis, Route des Glières (inizio del sentiero storico)",
+    "About 0.9 km on a gravel farm track open to farm vehicles, km 1.8 to 2.7.": "Circa 0,9 km su una strada agricola sterrata aperta ai mezzi agricoli, dal km 1,8 al 2,7.",
+    "The last 90 m on the Route des Glières (D55) back to the Mémoire du Maquis, with no pavement.": "Gli ultimi 90 m sulla Route des Glières (D55) fino alla Mémoire du Maquis, senza marciapiede.",
+    "A short flight of concrete steps below the Mémoire du Maquis, km 0.1.": "Una breve rampa di gradini di cemento sotto la Mémoire du Maquis, km 0,1."
+  }
+}

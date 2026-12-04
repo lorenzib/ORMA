@@ -90,7 +90,7 @@ describe('intake against the real stalled pipeline', () => {
 
   test('blocked trails free their place, which is what lets work move on', async () => {
     const store=storeWith(Array(15).fill('blocked').map((state,index)=>trail(`t${index}`,state)));
-    await startLiveTrailCampaign(store,candidates(30),
+    await startLiveTrailCampaign(store,candidates(60),
       {at:'2026-09-08T18:00:00.000Z',limit:10,capacity:15,queueCapacity:40});
     expect(store.jobs.length).toBe(10);
   });
