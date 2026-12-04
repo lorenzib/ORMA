@@ -104,6 +104,8 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - While ORMA is under the quota (`npm run report:winter-mix`), prefer pools likely to give winter walks: lakes, the Ligurian hinterland, low valleys and basins.
 - The quota never relaxes a screening rule.
 - **Snowshoes on the equipment list (owner, 4 Dec 2026):** if a board recommends snowshoes for a walk, it is a snowshoe route and is held, even when the same board calls it a prepared winter path. First case: Dobratsch – Rosstratte (OA 9412491).
+- **Winter walks that work without snow (owner, 4 Dec 2026):** a winter walk whose line follows OSM paths or tracks throughout (no meadow-only, groomed-only or frozen-lake stretch), is not on a ski run, is not closed in summer and passes the summer checks is built year-round, with a best time that covers summer as well (summer board months where a summer record of the place exists). Otherwise it stays winter-only and the record says why.
+  - In `data/trail-seasons.json` a year-round winter walk keeps its winter board months in `recommended.months`, adds the summer months and their source in `recommended.summer`, and the call in `yearRound: { decided, why }`; a winter-only one carries `winterOnly: { decided, why }`. The winter-walks collection keeps its December–March months.
 
 ## Lifts
 - A walk where a lift is optional is fine.

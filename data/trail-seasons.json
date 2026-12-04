@@ -2337,7 +2337,28 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/801487737",
           "accessedAt": "2026-11-06"
+        },
+        "summer": {
+          "months": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "source": {
+            "label": "APT Val di Fassa, Soraga - Tamion - Costa Bergousa - Malga Roncac - Palua - Soraga (Outdooractive, recommended months)",
+            "url": "https://www.outdooractive.com/it/r/802452306",
+            "accessedAt": "2026-12-04"
+          }
         }
+      },
+      "yearRound": {
+        "decided": "2026-12-04",
+        "why": "OSM paths and tracks the whole way (no meadow-only, groomed-only or frozen-lake stretch), no ski, sled or cross-country run within 20 m (OSM, 4 Dec 2026), the board does not close it in summer, and roads, dog rules and size pass the summer checks: tracks 2.7 km, quiet lanes 32%, 120 m on the SS48. Summer months: the APT’s summer walk to Tamion."
       }
     },
     "fassa-cammino-dei-pitores": {
@@ -2473,6 +2494,10 @@
           "url": "https://www.outdooractive.com/it/r/65325200",
           "accessedAt": "2026-11-06"
         }
+      },
+      "winterOnly": {
+        "decided": "2026-12-04",
+        "why": "Fails the summer roads check: about 1.5 km on the Strada de Palua, a tertiary road (OSM, 4 Dec 2026), over the 300 m limit."
       }
     },
     "fassa-moena-soraga-someda": {
@@ -2491,6 +2516,10 @@
           "url": "https://www.outdooractive.com/it/r/803917703",
           "accessedAt": "2026-11-06"
         }
+      },
+      "winterOnly": {
+        "decided": "2026-12-04",
+        "why": "Fails the summer roads check: about 440 m on tertiary-or-bigger roads added up (the Strada de Cernadoi and Piaz de Ramon in Moena, OSM secondary with permit-only traffic, and the SS48; OSM, 4 Dec 2026), over the 300 m limit."
       }
     },
     "fassa-molin-de-pezol": {
@@ -2640,6 +2669,10 @@
           "url": "https://www.outdooractive.com/it/r/801492686",
           "accessedAt": "2026-11-06"
         }
+      },
+      "winterOnly": {
+        "decided": "2026-12-04",
+        "why": "Fails the summer roads check: the whole line is on the unclassified road to Fuciade and its spur to the Rifugio Flora Alpina (OSM, 4 Dec 2026), lanes 100% of the walk against the half allowed; in winter it is the prepared winter path."
       }
     },
     "fiemme-cascata-di-cavalese-salanzada": {
@@ -12866,7 +12899,32 @@
           "label": "Eggental – Val d’Ega, Escursione invernale dal Lago di Carezza alla baita Häusler Sam (Outdooractive, recommended months)",
           "url": "https://www.outdooractive.com/it/r/804175965",
           "accessedAt": "2026-12-03"
+        },
+        "summer": {
+          "months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "source": {
+            "label": "Eggental – Val d’Ega, Escursione per famiglie dal Lago di Carezza alla Baita Häusler Sam (Outdooractive, recommended months)",
+            "url": "https://www.outdooractive.com/it/r/52343469",
+            "accessedAt": "2026-12-04"
+          }
         }
+      },
+      "yearRound": {
+        "decided": "2026-12-04",
+        "why": "OSM paths and tracks the whole way (no meadow-only, groomed-only or frozen-lake stretch), no ski, sled or cross-country run within 20 m (OSM, 4 Dec 2026), the board does not close it in summer, and roads, dog rules and size pass the summer checks: forest tracks 12 km, no road. Summer months: the board’s summer page for the same forest road (the live walk eggental-lago-di-carezza-baita-haeusler-sam)."
       }
     },
     "winter-carezza-passeggiata-elisabetta": {
@@ -12884,7 +12942,27 @@
           "label": "Eggental tourist board, Escursione invernale sulla Passeggiata Elisabetta a Carezza (Outdooractive, recommended months)",
           "url": "https://www.outdooractive.com/it/r/810056053",
           "accessedAt": "2026-11-28"
+        },
+        "summer": {
+          "months": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "source": {
+            "label": "Eggental – Val d’Ega, Escursione ad anello da Nova Levante al monumento Elisabetta (Outdooractive, recommended months)",
+            "url": "https://www.outdooractive.com/it/r/16570882",
+            "accessedAt": "2026-12-04"
+          }
         }
+      },
+      "yearRound": {
+        "decided": "2026-12-04",
+        "why": "OSM paths and tracks the whole way (no meadow-only, groomed-only or frozen-lake stretch), no ski, sled or cross-country run within 20 m (OSM, 4 Dec 2026), the board does not close it in summer, and roads, dog rules and size pass the summer checks: tracks, footways and paths, quiet lanes 23%; the nearest piste is over 20 m away and none is crossed. Summer months: the board’s summer walk to the Elisabeth Monument."
       }
     },
     "winter-maranza-valle-altafossa": {
@@ -12902,7 +12980,28 @@
           "label": "Gitschberg Jochtal tourist board, Escursione invernale in Valle Altafossa presso Maranza (Outdooractive, recommended months)",
           "url": "https://www.outdooractive.com/it/r/16570956",
           "accessedAt": "2026-11-28"
+        },
+        "summer": {
+          "months": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "source": {
+            "label": "Gitschberg Jochtal tourist board, La valle d’Altafossa: un’escursione per tutta la famiglia (Outdooractive, recommended months)",
+            "url": "https://www.outdooractive.com/it/r/802415362",
+            "accessedAt": "2026-11-06"
+          }
         }
+      },
+      "yearRound": {
+        "decided": "2026-12-04",
+        "why": "OSM paths and tracks the whole way (no meadow-only, groomed-only or frozen-lake stretch), no ski, sled or cross-country run within 20 m (OSM, 4 Dec 2026), the board does not close it in summer, and roads, dog rules and size pass the summer checks: the Altfass valley track 9.7 km; it passes under the Gaisjoch gondola and touches the edge of the Gitschberg Jochtal ski area for about 200 m by the valley station, with no piste within 200 m. Summer months: the board’s summer walk on the same track (the live walk brixen-la-valle-daltafossa-unescursione-per-tutta-la-famiglia)."
       }
     },
     "winter-pozza-canto-acqua": {
@@ -12920,7 +13019,27 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/64571850",
           "accessedAt": "2026-11-07"
+        },
+        "summer": {
+          "months": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "source": {
+            "label": "APT Val di Fassa, Ruote del tempo al Molin de Pèzol (Outdooractive, recommended months)",
+            "url": "https://www.outdooractive.com/it/r/38027154",
+            "accessedAt": "2026-11-06"
+          }
         }
+      },
+      "yearRound": {
+        "decided": "2026-12-04",
+        "why": "OSM paths and tracks the whole way (no meadow-only, groomed-only or frozen-lake stretch), no ski, sled or cross-country run within 20 m (OSM, 4 Dec 2026), the board does not close it in summer, and roads, dog rules and size pass the summer checks: riverside cycleway, tracks and paths, quiet lanes 11%, the board’s cross-country loop is beside the line, not on it. Summer months: the APT’s summer walk on the same riverside paths (the live walk fassa-molin-de-pezol)."
       }
     },
     "winter-steinegg-osservatorio": {
@@ -12937,6 +13056,10 @@
           "url": "https://www.outdooractive.com/it/r/16082606",
           "accessedAt": "2026-11-07"
         }
+      },
+      "winterOnly": {
+        "decided": "2026-12-04",
+        "why": "Fails the summer roads check: quiet lanes 88% of the walk against the half allowed, and about 330 m on a tertiary road (OSM, 4 Dec 2026); the winter page calls it a little-used asphalt road."
       }
     },
     "winter-voels-voelser-weiher": {
@@ -12960,7 +13083,28 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/55209890",
           "accessedAt": "2026-11-07"
+        },
+        "summer": {
+          "months": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "source": {
+            "label": "Kastelruth tourist board (Seiser Alm Marketing), Da Fiè al laghetto di Fiè fino a Siusi (Outdooractive, recommended months)",
+            "url": "https://www.outdooractive.com/it/r/64902375",
+            "accessedAt": "2026-11-06"
+          }
         }
+      },
+      "yearRound": {
+        "decided": "2026-12-04",
+        "why": "OSM paths and tracks the whole way (no meadow-only, groomed-only or frozen-lake stretch), no ski, sled or cross-country run within 20 m (OSM, 4 Dec 2026), the board does not close it in summer, and roads, dog rules and size pass the summer checks: it goes round the Völser Weiher on its paths, never over the ice; quiet lanes 43%, 105 m on a secondary road. The winter page itself recommends every month. Summer months: the board’s summer walk on the same paths (the live walk seiseralm-fie-laghetto-di-fie-siusi)."
       }
     },
     "cortina-zumeles-val-padeon": {
