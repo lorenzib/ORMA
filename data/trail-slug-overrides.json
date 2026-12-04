@@ -3456,6 +3456,21 @@
       "name": "From Mösern round the Brunschkopf to its viewing platform",
       "slug": "rundwanderung-aussichtsplattform-brunschkopf-moesern",
       "gloss": "a loop from the information office in Mösern up the Broch-Weg to the Möserer See, on the panorama path round the Brunschkopf to the Hohe Munde viewpoint and the Brunschkopf viewing platform, down to the Wildmoosalm, on to the Lottensee, and back past the Möserer See and the Friedensglocke"
+    },
+    "anniviers-st-luc-chandolin-sentier-historique": {
+      "name": "The historic trail from St-Luc to Chandolin",
+      "slug": "st-luc-to-chandolin-historic-trail-and-back",
+      "gloss": "the old way the people of the valley walked between St-Luc and Chandolin, below today’s road: from the raccards of St-Luc along the Chemin de la Fortoûna and through the larch woods by the Croix de la Touèrle to the old village of Chandolin, and back the same way"
+    },
+    "anniviers-chandolin-lac-noir-illsee": {
+      "name": "From Chandolin to the Lac Noir and the Illsee",
+      "slug": "chandolin-lac-noir-illsee-loop",
+      "gloss": "a high loop from Chandolin on the path of the Sierre–Zinal race to the Par di Modzes, up to the little Lac Noir, down to the Illsee reservoir on the Leuk side, over the Pas de l’Illsee and back by the Illhorn hut"
+    },
+    "anniviers-grimentz-giro-di-roua": {
+      "name": "The Roua round in Grimentz",
+      "slug": "grimentz-roua-round",
+      "gloss": "a short, flat round of Grimentz, mostly on quiet paved lanes, from the tourist office through the old village of dark larch-wood houses, past the church and the old sawmill, out to the Roua quarter and back by the Route de la Duit"
     }
   }
 }

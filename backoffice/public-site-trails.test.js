@@ -586,8 +586,11 @@ describe('the existing-site verification boundary',()=>{
     // plateau (the W30 Friedensweg winter walk round the Möserer See to the
     // Friedensglocke, the Wildmoos and Lottenseehütte loop, and the
     // Brunschkopf viewing-platform loop).
-    expect(catalogue).toHaveLength(809);
-    expect(currentSiteTrails(catalogue)).toHaveLength(807);
+    // Then 812 and 810 with the first Val d’Anniviers walks: the historic
+    // trail from St-Luc to Chandolin, the Lac Noir loop and the Roua round
+    // in Grimentz.
+    expect(catalogue).toHaveLength(812);
+    expect(currentSiteTrails(catalogue)).toHaveLength(810);
   });
 
   test('requires the artwork the public trail page needs',()=>{

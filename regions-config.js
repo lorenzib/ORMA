@@ -418,6 +418,9 @@
     ['Mendrisio', 45.8700, 8.9810, 'Mendrisiotto', 'switzerland', 'ticino'],
     ['Miège', 46.3110, 7.5470, 'Sierre – Noble-Contrée', 'switzerland', 'valais'],
     ['Venthône', 46.3070, 7.5300, 'Sierre – Noble-Contrée', 'switzerland', 'valais'],
+    ['Saint-Luc', 46.2205, 7.5975, 'Val d’Anniviers', 'switzerland', 'valais'],
+    ['Chandolin', 46.2522, 7.5973, 'Val d’Anniviers', 'switzerland', 'valais'],
+    ['Grimentz', 46.1805, 7.5763, 'Val d’Anniviers', 'switzerland', 'valais'],
     // Bern (Bernese Oberland): village centres, so each walk lands in its own valley.
     ['Interlaken', 46.6863, 7.8632, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Leissigen', 46.6550, 7.7749, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
