@@ -134,6 +134,13 @@
         row.appendChild(head);
         row.appendChild(chips);
       }
+      // Filters joins the row as its third chip; the other choices are in
+      // its sheet.
+      var filters = document.getElementById('liFiltersWrap');
+      if(filters && filters.parentNode !== row){
+        filtersHome = filtersHome || filters.parentNode;
+        row.insertBefore(filters, chips);
+      }
       var fresh = host.querySelectorAll('[data-li-head]');
       if(fresh.length){
         head.textContent = '';
@@ -148,11 +155,14 @@
           host.appendChild(button);
         });
       }
+      var filtersBack = document.getElementById('liFiltersWrap');
+      if(filtersBack && filtersHome) filtersHome.appendChild(filtersBack);
       row.parentNode.insertBefore(chips, row);
       row.parentNode.removeChild(row);
     }
   }
 
+  var filtersHome = null;
   var headWatch = null;
   function watchHeadline(){
     var host = document.getElementById('liToolbarGreeting');

@@ -774,18 +774,24 @@ html.orma-app #liMoveSearch{display:none !important;}
 
   /* The place and the day leave the title and lead the chips. */
   html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll{
-    grid-row:4;grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 5px;min-width:0;margin:0;padding:0;
+    grid-row:4;grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0;margin:0;padding:0;
   }
-  /* Every chip stays on screen: the chips wrap onto a second row and lose
-     their small arrows to fit; nothing scrolls sideways (owner, 4 Dec). */
-  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll :is(.li-chiprow,.li-headchips){display:contents;}
-  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll :is(.li-chip,.li-head-tok){padding:0 9px;font-size:13px;}
-  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll .li-chip svg,
-  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll .li-head-tok::after{display:none;}
+  /* One row that always fits: the place, the day and Filters. Every other
+     choice is inside the Filters sheet (owner, 4 Dec: option B). */
+  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll .li-headchips{display:contents;}
+  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll .li-chiprow{display:none;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-chipscroll #liFiltersWrap{display:block;flex:none;width:auto;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-chipscroll .li-filt{
+    display:inline-flex;align-items:center;gap:6px;width:auto;min-width:0;height:36px;min-height:0;box-sizing:border-box;padding:0 12px;border:1.5px solid var(--paper-line,#DEDDD0);border-radius:999px;background:#fff;color:#2E4034;font:600 13.5px/1 'Inter',sans-serif;
+  }
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-chipscroll .li-filt.on{border-color:#2E4034;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-chipscroll .li-filt .li-filt-label{display:inline;}
+  html:not(.orma-app) #returningCustomerHomepage #liFiltersMenu .li-quick-filter--web:not([hidden]){display:inline-flex;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar #liFiltersWrap .li-filters-menu{left:0;right:0;bottom:0;z-index:120;}
   html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-headchips .li-head-tok{
-    flex:none;display:block;height:36px;max-width:190px;box-sizing:border-box;margin:0;padding:0 9px;
+    flex:none;display:block;height:36px;max-width:190px;box-sizing:border-box;margin:0;padding:0 12px;
     border:1.5px solid #2E4034;border-radius:999px;background:#fff;color:#2E4034;
-    font:600 13px/33px 'Inter',sans-serif;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    font:600 13.5px/33px 'Inter',sans-serif;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
   }
   html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-headchips .li-head-tok::first-letter{text-transform:uppercase;}
 

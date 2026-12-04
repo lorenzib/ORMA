@@ -145,8 +145,10 @@ describe('Browse filter UI', () => {
     // Saved stays in the row, outside Filters (owner, 3 Dec).
     expect(filters.querySelector('#browseSavedOnly')).toBeNull();
     expect(tools.querySelector(':scope > #browseSavedOnly')).not.toBeNull();
-    expect(window.document.getElementById('brDistSeg')).toBeNull();
-    expect(window.document.getElementById('brTerrainSeg')).toBeNull();
+    // Distance and Trail level are in the sheet for phones only (owner, 4 Dec:
+    // option B); wide screens keep the chips and never show that group.
+    expect(window.document.getElementById('brDistSeg').closest('.browse-filter-group--phone')).not.toBeNull();
+    expect(window.document.getElementById('brTerrainSeg').closest('.browse-filter-group--phone')).not.toBeNull();
     expect(window.document.getElementById('browseFiltersBtn').textContent).toContain('Filters');
     expect(filters.querySelector('#brWaterToggle')).toBeNull();
 

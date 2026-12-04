@@ -3441,6 +3441,21 @@
       "name": "From Bosentino to Castel Vigolo",
       "slug": "bosentino-castel-vigolo",
       "gloss": "a short, sunny loop from the church of San Giuseppe in Bosentino, mostly on quiet paved lanes, up the Via Crucis to the sanctuary of the Madonna del Feles, along a gravel road to Castel Vigolo, down through a chestnut wood into Vigolo Vattaro and back across the fields to Bosentino"
+    },
+    "seefeld-w30-winterwanderung-friedensweg": {
+      "name": "The Path of Peace round the Möserer See to the Friedensglocke",
+      "slug": "w30-winterwanderung-friedensweg",
+      "gloss": "from the information office in Mösern past the old farmhouse museum and the Gföllkapelle, along the Albrecht-Dürer-Weg to the Möserer See, once round the lake, out to the Friedensglocke and back past the church to Mösern"
+    },
+    "seefeld-rundwanderung-wildmoos-lottenseehuette": {
+      "name": "From the Möserer See over the Wildmoos to the Lottenseehütte",
+      "slug": "rundwanderung-wildmoos-lottenseehuette",
+      "gloss": "a loop from the Möserer See car park on paths 60/2 and 61 through the forest to the Wildmoos meadows and the Wildmoossee, on to the Lottensee and the Lottenseehütte, and back past the Friedensglocke and the Möserer See"
+    },
+    "seefeld-rundwanderung-aussichtsplattform-brunschkopf": {
+      "name": "From Mösern round the Brunschkopf to its viewing platform",
+      "slug": "rundwanderung-aussichtsplattform-brunschkopf-moesern",
+      "gloss": "a loop from the information office in Mösern up the Broch-Weg to the Möserer See, on the panorama path round the Brunschkopf to the Hohe Munde viewpoint and the Brunschkopf viewing platform, down to the Wildmoosalm, on to the Lottensee, and back past the Möserer See and the Friedensglocke"
     }
   }
 }

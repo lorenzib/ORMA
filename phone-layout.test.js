@@ -14,13 +14,23 @@ describe('phone layouts', () => {
     expect(html).toMatch(/#browseChipRow\{display:contents;\}/);
   });
 
-  test('no chip sits off the side of the screen: the rows wrap instead of scrolling', () => {
+  test('one row of chips fits the screen; the rest are inside Filters (option B)', () => {
     const trails = read('browse-trails.html');
     expect(trails).toContain('#browseTools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-start;overflow:visible;padding:4px 16px;}');
+    expect(trails).toContain('#browseChipRow>.browse-chipmenu,#browseTools>.browse-saved-only{display:none;}');
+    expect(trails).toContain('<div class="li-seg" id="brDistSeg"></div>');
+    expect(trails).toContain('<div class="li-seg" id="brTerrainSeg"></div>');
+    expect(trails).toContain('id="browseSavedSheet"');
+    // Wide screens keep the chips, so the sheet groups stay hidden there.
+    expect(trails).toContain('#browseFiltersMenu .browse-filter-group--phone{display:none;}');
     const home = read('homepage-editorial.css');
-    const row = home.match(/html:not\(\.orma-app\) #returningCustomerHomepage #liToolbar \.li-chipscroll\{([^}]*)\}/)[1];
-    expect(row).toContain('flex-wrap:wrap;');
-    expect(row).not.toContain('overflow-x');
+    expect(home).toContain('html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll .li-chiprow{display:none;}');
+    expect(home).not.toMatch(/\.li-chipscroll\{[^}]*overflow-x/);
+    const index = read('index.html');
+    for(const id of ['liQuickSeason', 'liQuickMulti', 'liQuickLifts']) expect(index).toContain(`class="li-quick-filter li-quick-filter--web" id="${id}"`);
+    // The app and wide screens never show them: they have chips or questions.
+    expect(read('discovery-filters.css')).toContain('#liFiltersMenu .li-quick-filter--web{display:none;}');
+    expect(read('homepage-mobile.js')).toContain('row.insertBefore(filters, chips);');
   });
 
   test('Area and the chip menus open as bottom sheets, with room for the Country list', () => {

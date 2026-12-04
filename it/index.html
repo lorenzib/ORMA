@@ -395,6 +395,11 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <div class="li-quick-filters" aria-label="Filtri rapidi per il cane" data-i18n-aria-label="browse.quick.aria">
           <button type="button" class="li-quick-filter" id="liQuickShade" aria-pressed="false"><span data-dp-icon="shade" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="browse.quick.shade">Molta ombra</span></button>
           <button type="button" class="li-quick-filter" id="liQuickWater" aria-pressed="false"><span data-dp-icon="water" data-dp-icon-size="20" aria-hidden="true"></span><span data-i18n="chips.fountains">Acqua</span></button>
+          <!-- Website on a phone: these replace the In season and More chips,
+               so the chip row is the place, the day and Filters. -->
+          <button type="button" class="li-quick-filter li-quick-filter--web" id="liQuickSeason" aria-pressed="false"><span data-i18n="page.index.inSeason">Di stagione</span></button>
+          <button type="button" class="li-quick-filter li-quick-filter--web" id="liQuickMulti" aria-pressed="false"><span data-i18n="browse.quick.multiDay">Più giorni</span></button>
+          <button type="button" class="li-quick-filter li-quick-filter--web" id="liQuickLifts" aria-pressed="false"><span data-i18n="browse.chairlifts.label">Includi percorsi con seggiovia</span></button>
         </div>
         <div class="li-fsec" data-i18n="browse.filters.distance">Distanza</div>
         <div class="li-seg" id="liDistSeg"></div>

@@ -582,8 +582,12 @@ describe('the existing-site verification boundary',()=>{
     // Piani di Bosentino and Giro del Tomazol loops, and the short
     // year-round loop from Bosentino to Castel Vigolo, mostly on quiet
     // lanes.
-    expect(catalogue).toHaveLength(806);
-    expect(currentSiteTrails(catalogue)).toHaveLength(804);
+    // Then 809 and 807 with three more walks from Mösern on the Seefeld
+    // plateau (the W30 Friedensweg winter walk round the Möserer See to the
+    // Friedensglocke, the Wildmoos and Lottenseehütte loop, and the
+    // Brunschkopf viewing-platform loop).
+    expect(catalogue).toHaveLength(809);
+    expect(currentSiteTrails(catalogue)).toHaveLength(807);
   });
 
   test('requires the artwork the public trail page needs',()=>{
