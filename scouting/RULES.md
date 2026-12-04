@@ -13,11 +13,13 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - Riviera walks that start on the coast and climb the coastal hills (Portofino, Palmaria, Cinque Terre and Levanto, Finale, Chiavari, Celle Ligure, Deiva Marina) are in scope (owner, 1 Dec 2026: "Yes, coastal hills too"). All the usual rules apply: check the park and commune dog rules (summer beach bans are not walk bans), and the roads rule in the coastal villages.
   - The Monferrato hills (Sacro Monte di Crea and the like) are in scope like the Piedmont foothills (owner, 1 Dec 2026).
   - The Langhe and Roero wine hills are in scope like the Monferrato (owner, 2 Dec 2026): official lines and the usual checks; Gran Traversata delle Langhe (GTL) and Bar-to-Bar stages are walked there and back like other multi-day stages.
+  - The Bavarian Alps (Germany) are in scope (owner, 4 Dec 2026: "Yes, Bavarian Alps"): the Alpine edge from the Ammergau Alps and the Zugspitz Region to Tegernsee, Schliersee and Aschau im Chiemgau (queue rows 13, 72, 82, 94), region `bavaria`. Dog rules follow `docs/editorial/germany-sources-and-dog-rules.md` (draft until the owner approves it; no Bavarian walk is sealed before then): commune Verordnung or Satzung first, then the Naturschutzgebiet's Verordnung (NSG Ammergebirge and Geigelstein: lead throughout), from the LfU Bayern protected-area layers. Lowland walks in the Alpine foreland stay out of scope.
 - **Sources:** official tourist boards, parks and public bodies only. On Outdooractive, the "Responsible for this content" publisher must be one of these.
   - Private users don't count.
   - Neither do CAI sections, unless the owner adds them. Added so far: CAI Sampierdarena (Genoa) on Outdooractive (owner, 28 Nov 2026).
 - **Size:** 1.5–15.5 km and at most 810 m of climb, after any there-and-back doubling.
 - **Not in scope:** plain or lowland walks, seasonal village routes, and variants of another route.
+  - **Year-round village loops (owner, 4 Dec 2026):** “seasonal village routes” means village routes a board offers only for a season. A year-round flat village loop that fits the “Flat winter walks on lanes” exception (see Roads) is in scope and is not held by this line. First case: Grimentz, Grande giro di Roua (Val d’Anniviers, board months January to December, lanes 79%).
 - **Multi-day routes:** a single stage of a multi-day route (Alta Via dei Monti Liguri, RivierALP hut treks) is screened as a there-and-back day walk on the same path, like any one-way walk (owner, 28 Nov 2026). The size limits apply after doubling.
 
 ## The line
@@ -103,6 +105,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - At least 3 in 10 walks added in any 30 days must be good all winter: in season, and not hidden, in each of December, January and February. See `backoffice/OPERATING_STANDARD.md`.
 - While ORMA is under the quota (`npm run report:winter-mix`), prefer pools likely to give winter walks: lakes, the Ligurian hinterland, low valleys and basins.
 - The quota never relaxes a screening rule.
+- **Prepared winter path with no months (owner, 4 Dec 2026):** when a board marks a walk as a prepared winter path and lists it on its winter map but gives no months, build it as a winter walk with the default Nov–Apr season (St-Luc – Chandolin).
 - **Snowshoes on the equipment list (owner, 4 Dec 2026):** if a board recommends snowshoes for a walk, it is a snowshoe route and is held, even when the same board calls it a prepared winter path. First case: Dobratsch – Rosstratte (OA 9412491).
 
 ## Lifts

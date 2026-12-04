@@ -122,6 +122,8 @@
     ['lake iseo', 'lago d iseo', 'lago di iseo', 'sebino'],
     ['bergamo hills', 'colli di bergamo'],
     ['genova hills', 'colline di genova', 'genoa hills'],
+    ['bavaria', 'baviera', 'bayern'],
+    ['bavarian alps', 'alpi bavaresi', 'bayerische alpen'],
   ];
 
   function fold(value){

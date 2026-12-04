@@ -467,6 +467,70 @@
         }
       }
     },
+    "anniviers-chandolin-lac-noir-illsee": {
+      "highPoint": 2511,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2511
+      }
+    },
+    "anniviers-grimentz-giro-di-roua": {
+      "highPoint": 1633,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Anniviers Tourisme, Grimentz: Escursione con passeggino / Grande giro di Roua (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/54549799",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
+    "anniviers-st-luc-chandolin-sentier-historique": {
+      "highPoint": 1871,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Anniviers Tourisme, 1. Sentiero storico St-Luc - Chandolin (Outdooractive): a prepared winter path with no months; shown all year on the owner’s rule of 4 December 2026 for a winter walk whose line works without snow",
+          "url": "https://www.outdooractive.com/it/r/34157846",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
     "antholz-mittertaler-hoehenweg-loop": {
       "highPoint": 1863,
       "snow": {
@@ -9345,6 +9409,30 @@
           ]
         }
       ]
+    },
+    "seeboden-sueduferweg": {
+      "highPoint": 635,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Tourismusverband Seeboden am Millstätter See, Laufen im Takt des Wassers am Süduferweg (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/104661178",
+          "accessedAt": "2026-12-04"
+        }
+      }
     },
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": {
       "highPoint": 1498,
