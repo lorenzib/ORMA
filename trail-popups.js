@@ -110,7 +110,7 @@
       .orma-pop__paws button{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:10px;background:none;color:#C9CFC5;font-size:30px;cursor:pointer}
       .orma-pop__paws button.on{color:#2E4034}
       .orma-pop__sent{padding:8px 0 4px;text-align:center}
-      .orma-pop__sent .orma-icon{width:64px;height:64px}
+      .orma-pop__sent .orma-icon{width:72px;height:72px}
       .orma-pop__sent h3{margin:10px 0 6px;font:700 22px/1.2 'Bricolage Grotesque',sans-serif;color:#2E4034}
       .orma-pop__sent p{margin:0 auto;max-width:400px;font-size:15px;color:#59695D}
       .orma-pop-open{overflow:hidden}
@@ -230,7 +230,7 @@
     handle.setTitle(options.title);
     handle.setSub('');
     handle.fill(
-      `<div class="orma-pop__sent" role="status"><span data-orma-icon="print:peaks" data-orma-mark="good"></span><h3>${esc(options.heading)}</h3><p>${esc(options.text)}</p></div>`,
+      `<div class="orma-pop__sent" role="status"><span data-orma-icon="print:dog-happy" data-orma-mark="good"></span><h3>${esc(options.heading)}</h3><p>${esc(options.text)}</p></div>`,
       `<button type="button" class="orma-pop__btn orma-pop__btn--primary" data-pop-close>${esc(tx('Done'))}</button>${options.again ? `<button type="button" class="orma-pop__btn" data-pop-again>${esc(options.again)}</button>` : ''}`,
       'orma-pop__foot--centre'
     );
