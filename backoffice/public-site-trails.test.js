@@ -556,8 +556,13 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Fonteghi and the Colbricon lakes from Malga Ces.
     // Then 786 and 784 with one Valle Isarco walk: the nature trail from
     // Raas around the Raiermoos biotope.
-    expect(catalogue).toHaveLength(786);
-    expect(currentSiteTrails(catalogue)).toHaveLength(784);
+    // Then 791 and 789 with five walks from APT Alpe Cimbra on the
+    // Folgaria, Lavarone and Vigolana plateaus: Gionghi – Belvedere, the
+    // Forra del Lupo to Forte Dosso delle Somme and Forte Belvedere down
+    // the Strada Nuova (one way on the board’s pages, walked there and
+    // back), and the Piani di Bosentino and Giro del Tomazol loops.
+    expect(catalogue).toHaveLength(791);
+    expect(currentSiteTrails(catalogue)).toHaveLength(789);
   });
 
   test('requires the artwork the public trail page needs',()=>{

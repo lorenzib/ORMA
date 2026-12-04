@@ -3341,6 +3341,31 @@
       "name": "From Raas to the Raiermoos biotope",
       "slug": "raas-to-raiermoos-biotope",
       "gloss": "a short, level nature trail from the church of Raas on the Natz-Schabs plateau to the marsh pond of the Raiermoos biotope and around it, with information boards and a raised point for watching birds"
+    },
+    "gionghi-baita-belem-belvedere": {
+      "name": "From Gionghi through the Belém woods to the Belvedere",
+      "slug": "gionghi-baita-belem-belvedere",
+      "gloss": "SAT path 223 from the chapel of San Rocco in Gionghi, between dry-stone walls and across meadows into the spruce woods, past a great lime kiln and the clearing of Baita Belém to the Belvedere viewpoint over the Valsugana and its lakes, and back the same way"
+    },
+    "serrada-forra-del-lupo-forte-dosso-delle-somme": {
+      "name": "From Serrada through the Forra del Lupo to Forte Dosso delle Somme",
+      "slug": "serrada-forra-del-lupo-forte-dosso-delle-somme",
+      "gloss": "SAT path 137 from Cogola di Serrada along the Austro-Hungarian trenches of the Forra del Lupo, a gorge between high rock walls, past observation posts and the Caserme meadow, through an observation tunnel to the ruins of Forte Dosso delle Somme (Werk Serrada), and back the same way"
+    },
+    "forte-belvedere-strada-nuova-val-d-astico": {
+      "name": "From Forte Belvedere down the Strada Nuova above the Val d’Astico",
+      "slug": "forte-belvedere-strada-nuova-val-d-astico",
+      "gloss": "SAT path 297 from Forte Belvedere Gschwent down the Strada Nuova, a road the Austrians cut into the rock above the Val d’Astico in the early 1900s, and the steep woodland Sentiero di Fondo Grande to the head of the Valle del Rio Torto above Pedemonte, and back up the same way"
+    },
+    "giro-dei-piani-di-bosentino": {
+      "name": "The Piani di Bosentino loop",
+      "slug": "giro-dei-piani-di-bosentino",
+      "gloss": "route 33 from the church of San Giuseppe in Bosentino, up shady gravel roads among orchards and then conifer and broadleaf woods to the Piani di Bosentino at 1,050 m, and down through Vigolo Vattaro past Castel Vigolo and the sanctuary of the Madonna del Feles, with wide views over the Lago di Caldonazzo and the Valsugana"
+    },
+    "giro-del-tomazol-lanzino": {
+      "name": "The Giro del Tomazol from Lanzino",
+      "slug": "giro-del-tomazol-lanzino",
+      "gloss": "route 6 from the colourful hamlet of Lanzino on the Lavarone plateau, along an easy forest road through the spruce woods to the Tomazol viewpoint over the Lago di Caldonazzo and the upper Valsugana, on to the Austro-Hungarian war cemetery of Slaghenaufi and back by Bertoldi"
     }
   }
 }

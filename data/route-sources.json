@@ -6081,6 +6081,46 @@
       "quote": "Distanza 2,2 km · Durata 0:45 h · Salita 10 m · Discesa 10 m · Punto più alto 837 m · Punto più basso 822 m · “Il Raiermoos è uno dei biotopi sull’altopiano di Natz-Schabs”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-03T22:30:00.000Z"
+    },
+    "gionghi-baita-belem-belvedere": {
+      "url": "https://www.outdooractive.com/it/r/24350940",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "SAT / E223 – Gionghi – Malga Belem – Belvedere",
+      "quote": "Facile · Distanza 3,2 km · Durata 1:09 h · Salita 253 m · Discesa 2 m · Punto più alto 1.426 m · Punto più basso 1.173 m · “eccezionale balcone che si apre sul paesaggio della Valsugana”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T14:00:00.000Z"
+    },
+    "serrada-forra-del-lupo-forte-dosso-delle-somme": {
+      "url": "https://www.outdooractive.com/it/r/24367931",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "SAT / E137 – Serrada – Forra del Lupo – Forte Dosso delle Somme",
+      "quote": "Media · Distanza 3,8 km · Durata 1:40 h · Salita 420 m · Discesa 17 m · Punto più alto 1.661 m · Punto più basso 1.241 m · “Il tracciato ripercorre le trincee scavate dagli austro-ungarici”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T14:00:00.000Z"
+    },
+    "forte-belvedere-strada-nuova-val-d-astico": {
+      "url": "https://www.outdooractive.com/it/r/24373652",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "SAT / E297 – Forte Belvedere Gschwent – Pedemonte",
+      "quote": "Media · Distanza 2,5 km · Durata 1:08 h · Salita 55 m · Discesa 444 m · Punto più alto 1.177 m · Punto più basso 789 m · “La via scavata nella roccia e sorretta in molti punti da alte mura di pietra”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T14:00:00.000Z"
+    },
+    "giro-dei-piani-di-bosentino": {
+      "url": "https://www.outdooractive.com/it/r/37986374",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "I Piani di Bosentino 33",
+      "quote": "Media · Distanza 14,8 km · Durata 4:45 h · Salita 540 m · Discesa 540 m · Punto più alto 1.050 m · Punto più basso 664 m · “ampi scorci panoramici sul lago di Caldonazzo e sulla Valsugana”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T14:00:00.000Z"
+    },
+    "giro-del-tomazol-lanzino": {
+      "url": "https://www.outdooractive.com/it/r/14353036",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "6 – Giro del Tomazol",
+      "quote": "Media · Distanza 7,9 km · Durata 2:50 h · Salita 214 m · Discesa 214 m · Punto più alto 1.353 m · Punto più basso 1.149 m · “la veduta panoramica sul lago di Caldonazzo”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T14:00:00.000Z"
     }
   }
 }

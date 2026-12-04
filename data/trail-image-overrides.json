@@ -2995,6 +2995,23 @@
       }
     },
     {
+      "id": "forte-belvedere-strada-nuova-val-d-astico",
+      "approvedReviewId": "commons-forte-belvedere-strada-nuova-val-d-astico-on-route",
+      "approvedAt": "2026-12-04T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpe-cimbra-24373652.jpg",
+        "heroImage": "images/trails/alpe-cimbra-24373652.jpg",
+        "imageAlt": "Steep wooded slopes with pale rock bands fall into a deep green valley with a village and a road in its floor, under a white sky",
+        "imageCredit": "The Val d’Astico from the viewpoint by Forte Belvedere, at the start of the walk",
+        "imageCreditText": "The Val d’Astico from the viewpoint by Forte Belvedere, at the start of the walk by Matteo Ianeselli",
+        "imageCreator": "Matteo Ianeselli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lavarone-view_of_Valdastico_from_Forte_Belvedere.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "fvg-anello-casera-vas-monte-buoi",
       "approvedReviewId": "mapillary-fvg-anello-casera-vas-monte-buoi-on-route",
       "approvedAt": "2026-10-28T12:00:00.000Z",
@@ -3335,6 +3352,40 @@
       }
     },
     {
+      "id": "gionghi-baita-belem-belvedere",
+      "approvedReviewId": "mapillary-gionghi-baita-belem-belvedere-on-route",
+      "approvedAt": "2026-12-04T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpe-cimbra-24350940.jpg",
+        "heroImage": "images/trails/alpe-cimbra-24350940.jpg",
+        "imageAlt": "A narrow dirt path climbs a grassy ski slope under an empty chairlift, between spruce woods, with a wooded valley and a pale mountain behind",
+        "imageCredit": "The path across the Tablat slope under the chairlift, about 1.2 km from Gionghi, on the walk",
+        "imageCreditText": "The path across the Tablat slope under the chairlift, about 1.2 km from Gionghi, on the walk by aliasatp",
+        "imageCreator": "aliasatp",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=337049467842530",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "giro-dei-piani-di-bosentino",
+      "approvedReviewId": "mapillary-giro-dei-piani-di-bosentino-on-route",
+      "approvedAt": "2026-12-04T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpe-cimbra-37986374.jpg",
+        "heroImage": "images/trails/alpe-cimbra-37986374.jpg",
+        "imageAlt": "A wooden signpost with white-and-red direction signs stands among green bushes and young trees beside a gravel forest road",
+        "imageCredit": "A route-33 signpost for Vigolo Vattaro and Bosentino on the forest road, about 8.9 km into the loop, on the walk",
+        "imageCreditText": "A route-33 signpost for Vigolo Vattaro and Bosentino on the forest road, about 8.9 km into the loop, on the walk by giubar",
+        "imageCreator": "giubar",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1102526328383931",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "giro-del-bulacia",
       "approvedReviewId": "Vf4qJCGNTv1uc52LJmmR",
       "approvedAt": "2026-09-03T21:24:04.197Z",
@@ -3365,6 +3416,23 @@
         "imageLicence": "CC BY 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gruppo_del_Sassolungo_20200817_n02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "giro-del-tomazol-lanzino",
+      "approvedReviewId": "commons-giro-del-tomazol-lanzino-on-route",
+      "approvedAt": "2026-12-04T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpe-cimbra-14353036.jpg",
+        "heroImage": "images/trails/alpe-cimbra-14353036.jpg",
+        "imageAlt": "Rows of small wooden crosses with little roofs stand on a green lawn behind a low stone wall and a wooden rail fence, at the edge of a dark spruce forest",
+        "imageCredit": "The Austro-Hungarian war cemetery of Slaghenaufi, beside the line, on the walk",
+        "imageCreditText": "The Austro-Hungarian war cemetery of Slaghenaufi, beside the line, on the walk by holger mohaupt",
+        "imageCreator": "holger mohaupt",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Soldatenfriedhof_bei_Slaghenaufi_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -10138,6 +10206,23 @@
         "imageLicenceUrl": null,
         "imageSourcePage": null,
         "imageSourceType": "moderator-upload"
+      }
+    },
+    {
+      "id": "serrada-forra-del-lupo-forte-dosso-delle-somme",
+      "approvedReviewId": "mapillary-serrada-forra-del-lupo-forte-dosso-delle-somme-on-route",
+      "approvedAt": "2026-12-04T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpe-cimbra-24367931.jpg",
+        "heroImage": "images/trails/alpe-cimbra-24367931.jpg",
+        "imageAlt": "A small black dog walks along a pale stony path between grey limestone walls in a wood, past a moss-covered rock ledge and a fallen log",
+        "imageCredit": "A trench of the Forra del Lupo path between rock walls, about 1.6 km from Cogola, on the walk",
+        "imageCreditText": "A trench of the Forra del Lupo path between rock walls, about 1.6 km from Cogola, on the walk by ciropom",
+        "imageCreator": "ciropom",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=301437644921393",
+        "imageSourceType": "licensed-source"
       }
     },
     {

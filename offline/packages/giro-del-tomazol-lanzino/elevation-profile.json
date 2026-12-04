@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "giro-del-tomazol-lanzino",
+  "distanceKm": 8.1,
+  "ascentM": 214,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1209
+    },
+    {
+      "km": 0.6,
+      "elev": 1182
+    },
+    {
+      "km": 1.3,
+      "elev": 1196
+    },
+    {
+      "km": 1.9,
+      "elev": 1190
+    },
+    {
+      "km": 2.5,
+      "elev": 1243
+    },
+    {
+      "km": 3.1,
+      "elev": 1252
+    },
+    {
+      "km": 3.7,
+      "elev": 1277
+    },
+    {
+      "km": 4.3,
+      "elev": 1308
+    },
+    {
+      "km": 4.9,
+      "elev": 1355
+    },
+    {
+      "km": 5.6,
+      "elev": 1277
+    },
+    {
+      "km": 6.2,
+      "elev": 1285
+    },
+    {
+      "km": 6.8,
+      "elev": 1250
+    },
+    {
+      "km": 7.4,
+      "elev": 1208
+    },
+    {
+      "km": 8,
+      "elev": 1214
+    },
+    {
+      "km": 8.1,
+      "elev": 1209
+    }
+  ]
+}

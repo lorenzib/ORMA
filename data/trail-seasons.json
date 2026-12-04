@@ -2832,6 +2832,18 @@
         }
       }
     },
+    "forte-belvedere-strada-nuova-val-d-astico": {
+      "highPoint": 1206,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1206
+      }
+    },
     "fvg-anello-casera-vas-monte-buoi": {
       "highPoint": 1724,
       "snow": {
@@ -3169,6 +3181,30 @@
         }
       ]
     },
+    "gionghi-baita-belem-belvedere": {
+      "highPoint": 1446,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1446
+      }
+    },
+    "giro-dei-piani-di-bosentino": {
+      "highPoint": 1053,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1053
+      }
+    },
     "giro-del-bulacia": {
       "highPoint": 2139,
       "snow": {
@@ -3211,6 +3247,18 @@
           ]
         }
       ]
+    },
+    "giro-del-tomazol-lanzino": {
+      "highPoint": 1355,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1355
+      }
     },
     "giudicarie-san-martino-bosco-scolpito": {
       "highPoint": 718,
@@ -9466,6 +9514,20 @@
         ],
         "likelihood": "likely",
         "highPoint": 1954
+      }
+    },
+    "serrada-forra-del-lupo-forte-dosso-delle-somme": {
+      "highPoint": 1611,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1611
       }
     },
     "settimo-vittone-pergole-castagneti": {

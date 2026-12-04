@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T11:39:56.601Z",
+  "generatedAt": "2026-12-04T13:34:32.187Z",
   "regions": {
     "dolomites": {
-      "trailCount": 460,
-      "trails": "data/regions/dolomites-trails.js?v=6112ced2fd47",
+      "trailCount": 465,
+      "trails": "data/regions/dolomites-trails.js?v=0fed72e0ced0",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -465,6 +465,11 @@
         "primiero-rifugio-boz-da-rifugio-fonteghi": "data/trail-details/primiero-rifugio-boz-da-rifugio-fonteghi.js?v=f3515ecbfc69",
         "primiero-laghi-di-colbricon-da-malga-ces": "data/trail-details/primiero-laghi-di-colbricon-da-malga-ces.js?v=d27458a7c7e7",
         "eisacktal-raas-raiermoos": "data/trail-details/eisacktal-raas-raiermoos.js?v=57e45d537c50",
+        "gionghi-baita-belem-belvedere": "data/trail-details/gionghi-baita-belem-belvedere.js?v=2367298daf2e",
+        "serrada-forra-del-lupo-forte-dosso-delle-somme": "data/trail-details/serrada-forra-del-lupo-forte-dosso-delle-somme.js?v=4586b689713e",
+        "forte-belvedere-strada-nuova-val-d-astico": "data/trail-details/forte-belvedere-strada-nuova-val-d-astico.js?v=2f6f82584896",
+        "giro-dei-piani-di-bosentino": "data/trail-details/giro-dei-piani-di-bosentino.js?v=683c19ce3e0f",
+        "giro-del-tomazol-lanzino": "data/trail-details/giro-del-tomazol-lanzino.js?v=4662c0e050b1",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1359,6 +1364,11 @@
     "primiero-rifugio-boz-da-rifugio-fonteghi": "dolomites",
     "primiero-laghi-di-colbricon-da-malga-ces": "dolomites",
     "eisacktal-raas-raiermoos": "dolomites",
+    "gionghi-baita-belem-belvedere": "dolomites",
+    "serrada-forra-del-lupo-forte-dosso-delle-somme": "dolomites",
+    "forte-belvedere-strada-nuova-val-d-astico": "dolomites",
+    "giro-dei-piani-di-bosentino": "dolomites",
+    "giro-del-tomazol-lanzino": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2473,6 +2483,11 @@
     "primiero-rifugio-boz-da-rifugio-fonteghi": "val-noana-rifugio-fonteghi-to-rifugio-boz",
     "primiero-laghi-di-colbricon-da-malga-ces": "malga-ces-to-colbricon-lakes",
     "eisacktal-raas-raiermoos": "raas-to-raiermoos-biotope",
+    "gionghi-baita-belem-belvedere": "gionghi-baita-belem-belvedere",
+    "serrada-forra-del-lupo-forte-dosso-delle-somme": "serrada-forra-del-lupo-forte-dosso-delle-somme",
+    "forte-belvedere-strada-nuova-val-d-astico": "forte-belvedere-strada-nuova-val-d-astico",
+    "giro-dei-piani-di-bosentino": "giro-dei-piani-di-bosentino",
+    "giro-del-tomazol-lanzino": "giro-del-tomazol-lanzino",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3261,6 +3276,11 @@
     "val-noana-rifugio-fonteghi-to-rifugio-boz": "primiero-rifugio-boz-da-rifugio-fonteghi",
     "malga-ces-to-colbricon-lakes": "primiero-laghi-di-colbricon-da-malga-ces",
     "raas-to-raiermoos-biotope": "eisacktal-raas-raiermoos",
+    "gionghi-baita-belem-belvedere": "gionghi-baita-belem-belvedere",
+    "serrada-forra-del-lupo-forte-dosso-delle-somme": "serrada-forra-del-lupo-forte-dosso-delle-somme",
+    "forte-belvedere-strada-nuova-val-d-astico": "forte-belvedere-strada-nuova-val-d-astico",
+    "giro-dei-piani-di-bosentino": "giro-dei-piani-di-bosentino",
+    "giro-del-tomazol-lanzino": "giro-del-tomazol-lanzino",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

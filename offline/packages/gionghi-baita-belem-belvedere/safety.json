@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gionghi-baita-belem-belvedere",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 255,
+    "highestPointM": 1446,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 45.941006,
+    "lng": 11.271313,
+    "label": "The chapel of San Rocco in the centre of Gionghi (Lavarone), the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9409948,
+      "lng": 11.2699898,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9401465,
+      "lng": 11.2700465,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The walk starts in Gionghi beside the SS349: keep your dog close there.",
+    "Mountain bikers ride down the Tablat slope in summer: cross it with your dog close.",
+    "The Belvedere looks out from the crest over the Valsugana: keep your dog close at the viewpoint.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Gionghi through the Belém woods to the Belvedere": "Da Gionghi per i boschi di Belém al Belvedere",
+    "The chapel of San Rocco in the centre of Gionghi (Lavarone), the published start": "La chiesetta di San Rocco nel centro di Gionghi (Lavarone), la partenza ufficiale",
+    "The walk starts in Gionghi beside the SS349: keep your dog close there.": "Il percorso parte a Gionghi accanto alla SS349: lì tieni il cane vicino.",
+    "Mountain bikers ride down the Tablat slope in summer: cross it with your dog close.": "D’estate i ciclisti scendono lungo la pista del Tablàt: attraversala con il cane vicino.",
+    "The Belvedere looks out from the crest over the Valsugana: keep your dog close at the viewpoint.": "Il Belvedere si affaccia dal crinale sulla Valsugana: al punto panoramico tieni il cane vicino."
+  }
+}
