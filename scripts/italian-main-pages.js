@@ -26,7 +26,7 @@ const PAGES = Object.freeze({
   'index.html': {
     url: '/',
     italianUrl: '/it/',
-    title: 'ORMA: Sentieri a misura di cane',
+    title: 'ORMA | Sentieri a misura di cane',
     description: 'ORMA abbina ogni sentiero al tuo cane: pendenza, ombra, acqua, caldo e regole per i cani, per passeggiate ed escursioni nelle Alpi e nel Nord Italia.',
   },
   'browse-trails.html': {
