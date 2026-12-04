@@ -6241,6 +6241,30 @@
       "quote": "Facile · Distanza 4,5 km · Durata 1:22 h · Salita 131 m · Discesa 131 m · Punto più alto 804 m · Punto più basso 674 m · Periodo consigliato gen–dic · “gradevole anche durante le belle giornate d’inizio primavera e di tardo autunno”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-04T14:00:00.000Z"
+    },
+    "seefeld-w30-winterwanderung-friedensweg": {
+      "url": "https://www.outdooractive.com/de/r/803723865",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "W30: Winterwanderung Friedensweg",
+      "quote": "Leicht · Strecke 4,6 km · Dauer 1:30 h · Aufstieg 75 hm · Abstieg 75 hm · Beste Jahreszeit Jan–Dez · “Dies ist ein geräumter Winterwanderweg. Es kann dennoch zu eisigen oder rutschigen Stellen kommen.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T19:00:00.000Z"
+    },
+    "seefeld-rundwanderung-wildmoos-lottenseehuette": {
+      "url": "https://www.outdooractive.com/de/r/801883408",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "Rundwanderung Wildmoos & Lottenseehütte",
+      "quote": "Leicht · Strecke 7,9 km · Dauer 3:00 h · Aufstieg 310 hm · Abstieg 310 hm · Beste Jahreszeit Jan–Dez · Parkplatz P3 beim Möserer See – Weg Nr. 60/2 – Weg Nr. 61 – Wildmoossee – Lottensee – Lottenseehütte – Friedensglocke – Möserer See – Möserer Seestub’n – Parkplatz P3",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T19:00:00.000Z"
+    },
+    "seefeld-rundwanderung-aussichtsplattform-brunschkopf": {
+      "url": "https://www.outdooractive.com/de/r/45212637",
+      "publisher": "Tourismusverband Seefeld (on Outdooractive)",
+      "name": "Rundwanderung Aussichtsplattform Brunschkopf mit Ausgangspunkt Mösern",
+      "quote": "Mittel · Strecke 12,9 km · Dauer 4:00 h · Aufstieg 395 hm · Abstieg 395 hm · Beste Jahreszeit Jan–Dez · Mösern Informationsbüro – Parkplatz Möserer See – Rundwanderweg um den Brunschkopf – Wandersteig – Aussichts- und Fotospot Hohe Munde – Aussichtsplattform Brunschkopf – Wildmoosalm – Lottensee(hütte) – Möserer See(stub’n) – Friedensglocke – Mösern Informationsbüro",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T19:00:00.000Z"
     }
   }
 }

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-rundwanderung-wildmoos-lottenseehuette",
+  "distanceKm": 7.9,
+  "ascentM": 310,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1296
+    },
+    {
+      "km": 0.6,
+      "elev": 1338
+    },
+    {
+      "km": 1.2,
+      "elev": 1396
+    },
+    {
+      "km": 1.8,
+      "elev": 1479
+    },
+    {
+      "km": 2.4,
+      "elev": 1446
+    },
+    {
+      "km": 3,
+      "elev": 1320
+    },
+    {
+      "km": 3.6,
+      "elev": 1323
+    },
+    {
+      "km": 4.2,
+      "elev": 1297
+    },
+    {
+      "km": 4.8,
+      "elev": 1277
+    },
+    {
+      "km": 5.4,
+      "elev": 1238
+    },
+    {
+      "km": 6,
+      "elev": 1245
+    },
+    {
+      "km": 6.6,
+      "elev": 1242
+    },
+    {
+      "km": 7.2,
+      "elev": 1286
+    },
+    {
+      "km": 7.8,
+      "elev": 1302
+    },
+    {
+      "km": 7.9,
+      "elev": 1296
+    }
+  ]
+}
