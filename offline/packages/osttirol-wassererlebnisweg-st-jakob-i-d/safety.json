@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-wassererlebnisweg-st-jakob-i-d",
+  "generatedAt": "2026-10-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.7,
+    "ascentM": 41,
+    "highestPointM": 1424,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0.35
+  },
+  "trailhead": {
+    "lat": 46.914874,
+    "lng": 12.335754,
+    "label": "the eastern edge of St. Jakob in Defereggen, the board’s start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.913068,
+      "lng": 12.3166687,
+      "label": "Drinking-water spring by the Schwarzach",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The Schwarzach is a fast, cold glacial river: keep your dog out of it.",
+    "Cattle grazing on the riverside meadows in summer: short lead, give the herd room.",
+    "Farm tracks and village lanes open to traffic.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-10-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Water trail, St. Jakob in Defereggen": "Sentiero dell’acqua, St. Jakob in Defereggen",
+    "the eastern edge of St. Jakob in Defereggen, the board’s start": "Il margine orientale di St. Jakob in Defereggen, la partenza indicata dalla scheda ufficiale",
+    "The Schwarzach is a fast, cold glacial river: keep your dog out of it.": "Lo Schwarzach è un fiume glaciale veloce e freddo: tieni il cane fuori dall'acqua.",
+    "Cattle grazing on the riverside meadows in summer: short lead, give the herd room.": "Mucche al pascolo sui prati lungo il fiume d'estate: guinzaglio corto, lascia spazio alla mandria.",
+    "Farm tracks and village lanes open to traffic.": "Strade di campagna e stradine di paese aperte al traffico."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piancavallo",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 190,
+    "highestPointM": 1365,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 46.111288,
+    "lng": 12.52445,
+    "label": "Via Collalto by the car park on Piazza Martiri della Libertà, Piancavallo"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cattle may graze the malga pastures in summer: keep your dog close and give the herds room.",
+    "Farm and forest tracks used by farm vehicles.",
+    "About 0.8 km on Via Collalto in Piancavallo, with local traffic.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Piancavallo Malghe Loop": "Anello delle malghe di Piancavallo",
+    "Via Collalto by the car park on Piazza Martiri della Libertà, Piancavallo": "Via Collalto, accanto al parcheggio di Piazza Martiri della Libertà, Piancavallo",
+    "Cattle may graze the malga pastures in summer: keep your dog close and give the herds room.": "D'estate sui pascoli delle malghe può esserci il bestiame: tieni il cane vicino e lascia spazio alle mandrie.",
+    "Farm and forest tracks used by farm vehicles.": "Strade sterrate agricole e forestali percorse da mezzi agricoli.",
+    "About 0.8 km on Via Collalto in Piancavallo, with local traffic.": "Circa 0,8 km su Via Collalto a Piancavallo, con traffico locale."
+  }
+}

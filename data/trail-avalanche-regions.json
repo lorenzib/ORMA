@@ -1008,13 +1008,6 @@
       ],
       "highPoint": 1910
     },
-    "geotrail-bulla": {
-      "regions": [
-        "IT-32-BZ-18",
-        "IT-32-BZ-18-02"
-      ],
-      "highPoint": 1599
-    },
     "giro-del-bulacia": {
       "regions": [
         "IT-32-BZ-18",
@@ -1301,12 +1294,6 @@
         "IT-25-LC-01"
       ],
       "highPoint": 892
-    },
-    "lario-pognana-lario-e-le-sculture-simposio": {
-      "regions": [
-        "IT-25-LC-01"
-      ],
-      "highPoint": 336
     },
     "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza": {
       "regions": [
@@ -1626,13 +1613,6 @@
       ],
       "highPoint": 832
     },
-    "osm-11792795": {
-      "regions": [
-        "IT-32-BZ-18",
-        "IT-32-BZ-18-01"
-      ],
-      "highPoint": 889
-    },
     "osm-11795103": {
       "regions": [
         "IT-32-BZ-18",
@@ -1655,13 +1635,6 @@
         "IT-32-BZ-18-02"
       ],
       "highPoint": 1599
-    },
-    "osm-11814895": {
-      "regions": [
-        "IT-32-BZ-18",
-        "IT-32-BZ-18-02"
-      ],
-      "highPoint": 1101
     },
     "osm-11815025": {
       "regions": [
@@ -1729,12 +1702,6 @@
         "IT-32-BZ-17"
       ],
       "highPoint": 2039
-    },
-    "osm-12044077": {
-      "regions": [
-        "IT-32-BZ-19"
-      ],
-      "highPoint": 1267
     },
     "osm-12047303": {
       "regions": [
@@ -1805,13 +1772,6 @@
         "IT-32-BZ-19"
       ],
       "highPoint": 1030
-    },
-    "osm-12182516": {
-      "regions": [
-        "IT-32-BZ-08",
-        "IT-32-BZ-08-02"
-      ],
-      "highPoint": 1096
     },
     "osm-12182895": {
       "regions": [
@@ -2536,12 +2496,6 @@
       ],
       "highPoint": 1949
     },
-    "primiero-laghi-di-colbricon-da-malga-ces": {
-      "regions": [
-        "IT-32-TN-13"
-      ],
-      "highPoint": 1964
-    },
     "primiero-malga-ces": {
       "regions": [
         "IT-32-TN-13"
@@ -2577,19 +2531,6 @@
         "IT-32-TN-13"
       ],
       "highPoint": 928
-    },
-    "primiero-rifugio-boz-da-rifugio-fonteghi": {
-      "regions": [
-        "IT-32-TN-13",
-        "IT-34-BL-06"
-      ],
-      "highPoint": 1640
-    },
-    "primiero-rifugio-treviso-val-canali": {
-      "regions": [
-        "IT-32-TN-13"
-      ],
-      "highPoint": 1666
     },
     "primiero-san-martino-di-castrozza-val-di-roda-prati-col": {
       "regions": [

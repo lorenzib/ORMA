@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-nova-levante-anello-maso-jocher",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 401,
+    "highestPointM": 1552,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 61
+  },
+  "trailhead": {
+    "lat": 46.431126,
+    "lng": 11.543493,
+    "label": "The Laurin I gondola car park in Nova Levante, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4309213,
+      "lng": 11.5444392,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.430357,
+      "lng": 11.542399,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4302169,
+      "lng": 11.5423159,
+      "label": "WC Festplatz",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.435222,
+      "lng": 11.5462857,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Nova Levante requires a lead of at most 1.5 m, and dogs are not allowed on farmed meadows or in playgrounds: keep your dog on the path, also past the playground at the start.",
+    "The first 750 m follow village streets (Via Catinaccio, Via Hagner): keep your dog on a short lead for cars.",
+    "The climb gains 400 m in about 3 km: take it steadily with an older or less fit dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Jocher farm loop above Nova Levante": "L’anello del maso Jocher sopra Nova Levante",
+    "The Laurin I gondola car park in Nova Levante, the published start": "Il parcheggio della cabinovia Laurin I a Nova Levante, la partenza indicata",
+    "Nova Levante requires a lead of at most 1.5 m, and dogs are not allowed on farmed meadows or in playgrounds: keep your dog on the path, also past the playground at the start.": "Nova Levante richiede un guinzaglio di al massimo 1,5 m, e i cani non sono ammessi sui prati coltivati né nei parchi giochi: tieni il cane sul sentiero, anche accanto al parco giochi alla partenza.",
+    "The first 750 m follow village streets (Via Catinaccio, Via Hagner): keep your dog on a short lead for cars.": "I primi 750 m seguono strade di paese (Via Catinaccio, Via Hagner): tieni il cane al guinzaglio corto per le auto.",
+    "The climb gains 400 m in about 3 km: take it steadily with an older or less fit dog.": "La salita supera 400 m in circa 3 km: procedi con passo regolare con un cane anziano o poco allenato."
+  }
+}

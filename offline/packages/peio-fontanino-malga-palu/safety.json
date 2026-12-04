@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "trailId": "peio-fontanino-malga-palu",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 198,
+    "highestPointM": 1814,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 46.339424,
+    "lng": 10.618115,
+    "label": "The Fontanino di Celentino car park at the end of the road above Peio Fonti, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3396532,
+      "lng": 10.6181549,
+      "label": "Fontanino di Pejo",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3390665,
+      "lng": 10.6177886,
+      "label": "Fontanino di Celentino",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Cows graze around Malga Palù in summer: keep your dog on a short lead near the herd and give the animals room.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Palù from the Fontanino di Celentino": "Malga Palù dal Fontanino di Celentino",
+    "The Fontanino di Celentino car park at the end of the road above Peio Fonti, the published start": "Il parcheggio del Fontanino di Celentino in fondo alla strada sopra Peio Fonti, la partenza ufficiale",
+    "Cows graze around Malga Palù in summer: keep your dog on a short lead near the herd and give the animals room.": "D’estate intorno a Malga Palù pascolano le mucche: tieni il cane al guinzaglio corto vicino alla mandria e lascia spazio agli animali."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osm-7546708",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.4,
+    "ascentM": 480,
+    "highestPointM": 1356,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 46.48837,
+    "lng": 12.44006,
+    "label": "Start here — Costa, on the Strada del Genio above Lozzo (official start)"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4963197,
+      "lng": 12.4336655,
+      "label": "Pozaraco de Fontana spring (not tested drinking water)",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "A steep first climb up the Costa Mula (official sheet).",
+    "Across Soracrode and the Pale di Fontana the path can be faint, half hidden by grass in summer (official sheet).",
+    "About 650 m on the asphalt Strada del Genio, a mountain road with some cars.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Start here — Costa, on the Strada del Genio above Lozzo (official start)": "Si parte da qui — Costa, sulla Strada del Genio sopra Lozzo (partenza ufficiale)",
+    "A steep first climb up the Costa Mula (official sheet).": "Una prima salita ripida su per la Costa Mula (scheda ufficiale).",
+    "Across Soracrode and the Pale di Fontana the path can be faint, half hidden by grass in summer (official sheet).": "Attraverso Soracrode e le Pale di Fontana la traccia può essere poco visibile, mezza nascosta dall'erba d'estate (scheda ufficiale).",
+    "About 650 m on the asphalt Strada del Genio, a mountain road with some cars.": "Circa 650 m sull'asfalto della Strada del Genio, una strada di montagna con qualche auto."
+  }
+}
