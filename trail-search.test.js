@@ -173,3 +173,40 @@ describe('the Trails page and towns', () => {
     expect(startup).toContain('finder.ensureTowns(');
   });
 });
+
+describe('a village finds the walks near it too', () => {
+  const WALKS_NEAR = [
+    { id: 'a', name: 'Lago di Braies Seeweg circuit', area: 'Prags', valley: 'Alta Pusteria', startPoint: { lat: 46.694, lng: 12.085 } },
+    { id: 'b', name: 'Pragser Wildsee – Rossalm', area: 'Prags', valley: 'Alta Pusteria', startPoint: { lat: 46.695, lng: 12.086 } },
+    { id: 'c', name: 'Rundweg Schmieden', area: 'Braies / Prags', valley: 'Alta Pusteria', startPoint: { lat: 46.72, lng: 12.12 } },
+    { id: 'd', name: 'Toblacher See loop', area: 'Toblach', valley: 'Alta Pusteria', startPoint: { lat: 46.70, lng: 12.22 } },
+    { id: 'e', name: 'Colle di Nava to Passo di Prale', area: 'Colle di Nava', valley: 'Alta Via', startPoint: { lat: 44.0985, lng: 7.8723 } },
+  ];
+  beforeEach(() => search.setTowns([], [
+    ['Braies', ['Prags'], 46.72, 12.13],
+    ['Pornassio', 0, 44.07, 7.87],
+    ['San Martino', 0, 46.70, 12.20],
+    ['San Martino', 0, 44.10, 7.90],
+  ]));
+  afterAll(() => search.setTowns([]));
+
+  test('a village with no walk of its own lists the walks near it', () => {
+    expect(found('pornassio', WALKS_NEAR)).toEqual(['e']);
+    expect(search.townDistance(WALKS_NEAR[4], 'Pornassio')).toBe(3);
+  });
+
+  test('a place the walks already name stays those walks', () => {
+    // Three walks name Braies or Prags, so the village does not bring in
+    // Toblach as well.
+    expect(found('braies', WALKS_NEAR).sort()).toEqual(['a', 'b', 'c']);
+  });
+
+  test('villages sharing a name find the walks near any of them', () => {
+    expect(found('san martino', WALKS_NEAR).sort()).toEqual(['a', 'b', 'c', 'd', 'e']);
+  });
+
+  test('a village is matched by its whole name only, and never turns a typo into it', () => {
+    expect(search.townFor('porna')).toBe(null);
+    expect(search.didYouMean('pornasio', WALKS_NEAR)).toBe('');
+  });
+});

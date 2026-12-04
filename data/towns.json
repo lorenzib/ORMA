@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T12:08:05.041Z",
+ "generatedAt": "2026-12-04T13:44:55.768Z",
  "source": "OpenStreetMap via Overpass, ODbL",
  "reachKm": 40,
  "note": "place=city and place=town with at least one ORMA trail within 40 km. Rebuild with npm run fetch:towns.",
