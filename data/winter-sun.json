@@ -141,6 +141,21 @@
       "noSunShare": 0,
       "points": 18
     },
+    "anniviers-chandolin-lac-noir-illsee": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "anniviers-grimentz-giro-di-roua": {
+      "hours": 2.7,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "anniviers-st-luc-chandolin-sentier-historique": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "aosta-champoluc-cascata-mascognaz": {
       "hours": 0.9,
       "noSunShare": 0.25,
@@ -2794,6 +2809,11 @@
     "seceda": {
       "hours": 7,
       "noSunShare": 0,
+      "points": 20
+    },
+    "seeboden-sueduferweg": {
+      "hours": 2.7,
+      "noSunShare": 0.1,
       "points": 20
     },
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": {

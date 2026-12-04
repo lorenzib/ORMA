@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "anniviers-chandolin-lac-noir-illsee",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.8,
+    "ascentM": 760,
+    "highestPointM": 2511,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 46.252164,
+    "lng": 7.597289,
+    "label": "Chandolin, by the tourist office, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.8 km of the loop is mountain path (T2) between Tignousa, the Lac Noir and the Illsee: narrow and stony in places, take it slowly with old dogs or dogs not used to mountain paths.",
+    "A few metres of rougher ground (T3) on the path by the Lac Noir: keep your dog close and help it over.",
+    "High ground between 2,000 m and 2,545 m, open to the weather and with no shade: carry water and turn back early if a storm comes.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Chandolin to the Lac Noir and the Illsee": "Da Chandolin al Lac Noir e all’Illsee",
+    "Chandolin, by the tourist office, the published start": "Chandolin, presso l’ufficio turistico, la partenza ufficiale",
+    "About 4.8 km of the loop is mountain path (T2) between Tignousa, the Lac Noir and the Illsee: narrow and stony in places, take it slowly with old dogs or dogs not used to mountain paths.": "Circa 4,8 km dell’anello sono sentiero di montagna (T2) tra Tignousa, il Lac Noir e l’Illsee: stretto e sassoso a tratti, vai piano con cani anziani o non abituati ai sentieri di montagna.",
+    "A few metres of rougher ground (T3) on the path by the Lac Noir: keep your dog close and help it over.": "Pochi metri di terreno più impegnativo (T3) sul sentiero presso il Lac Noir: tieni il cane vicino e aiutalo a passare.",
+    "High ground between 2,000 m and 2,545 m, open to the weather and with no shade: carry water and turn back early if a storm comes.": "Terreno alto tra 2.000 e 2.545 m, esposto al tempo e senz’ombra: porta acqua e torna indietro per tempo se arriva un temporale."
+  }
+}
