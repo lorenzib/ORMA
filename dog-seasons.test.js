@@ -72,7 +72,7 @@ describe('the words', () => {
   test('a line under When to go, with its months and where they come from', () => {
     const lines = words.describe(season).dogSeasons;
     expect(lines.map((risk) => risk.line)[1]).toBe('March to June: ticks in the woods below about 1200 m, most of all from late May to mid-June. Check your dog after the walk.');
-    expect(lines[2].line).toMatch(/^June to September \(an estimate\)/);
+    expect(lines[2].line).toMatch(/^June to September: cows/);
     expect(lines[0].sources.map((source) => source.label)).toEqual(['Province of Trento, forestry service']);
   });
 });
@@ -80,7 +80,7 @@ describe('the words', () => {
 describe('heat and salt words', () => {
   test('salt runs across New Year, as one span', () => {
     const line = words.describe({ dogSeasons: [{ kind: 'salt', months: [12, 1, 2], sources: [] }] }).dogSeasons[0].line;
-    expect(line).toMatch(/^December to February \(an estimate\): the roads and lanes/);
+    expect(line).toMatch(/^December to February: the roads and lanes/);
   });
 
   test('tags only in their months', () => {

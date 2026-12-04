@@ -44,6 +44,14 @@
     return i18n && typeof i18n.trailText === 'function' ? i18n.trailText(text) : text;
   }
 
+  // The description and tips without how ORMA knows each fact
+  // (trail-reader-voice.js): "as measured by ORMA" and the like.
+  function readerWords(text) {
+    const voice = window.DoloPawsReaderVoice;
+    const words = trailWords(text);
+    return voice ? voice.clean(words, isItalian() ? 'it' : 'en') : words;
+  }
+
   const params = new URLSearchParams(window.location.search);
   // The URL may name the trail by its readable slug; the loader owns that
   // mapping. Reading the raw param here made every slug URL miss the lookup
@@ -66,9 +74,6 @@
     const words = seasonWords.describe(t.season, num);
     if (!words || (!words.kind && !words.winter.length && !words.lifts.length && !words.dogSeasons.length)) return '';
     const month = new Date().getMonth() + 1;
-    const link = (src) => src
-      ? `${esc(src.before)}${src.url ? `<a href="${esc(src.url)}" rel="noopener" target="_blank">${esc(src.label)}</a>${esc(src.after)}` : ''}`
-      : '';
     const nowNote = seasonWords.nowNote(t.season, month);
     const warn = seasonWords.outOfSeason(t.season, month);
     const legendFor = (state) => (words.legend.find(([s]) => s === state) || [])[1] || '';
@@ -77,17 +82,31 @@
         `<li class="sp-month sp-month--${esc(m.state)}${m.month === month ? ' sp-month--now' : ''}"><span aria-hidden="true">${esc(m.initial)}</span><span class="sp-vh">${esc(m.name)}: ${esc(legendFor(m.state))}</span></li>`).join('')}</ol>
         <p class="sp-month-key" aria-hidden="true">${words.legend.map(([state, label]) => `<span><span class="sp-key sp-key--${esc(state)}"></span>${esc(label)}</span>`).join(' ')}</p>`
       : '';
+    // The snow range repeats what this month's note just said ("In December
+    // snow is possible…", then "Snow is possible here from December…"), so in
+    // a snowy month the note alone stays; the strip shows the range.
+    const snowNow = words.kind === 'snow' && t.season.snow && (t.season.snow.months || []).includes(month);
     return [
       nowNote ? `<p class="sp-season-now${warn ? ' sp-season-now--warn' : ''}">${esc(nowNote)}</p>` : '',
       strip,
-      words.line ? `<p>${esc(words.line)}</p>` : '',
-      words.source ? `<p class="sp-src">${link(words.source)}</p>` : '',
-      ...words.lifts.map(lift => `<p>${esc(lift.line)}</p><p class="sp-src">${(lift.sources || [lift.source]).map(link).join(' ')}</p>`),
-      words.winter.length ? `<p>${words.winter.map(esc).join(' ')} ${esc(words.winterNote)}</p><p class="sp-src">${esc(words.winterSource)}</p>` : '',
-      words.winterSun ? `<p>${esc(tx('Winter sun: '))}${esc(words.winterSun.line)}</p><p class="sp-src">${link(words.winterSun.source)}</p>` : '',
+      words.line && !(snowNow && nowNote) ? `<p>${quietHtml(words.line, words.source && words.source.url ? [words.source] : [])}</p>` : '',
+      ...words.lifts.map(lift => `<p>${quietHtml(lift.line, lift.sources || [lift.source])}</p>`),
+      words.winter.length ? `<p>${esc(words.winter.join(' '))} ${esc(words.winterNote)}</p>` : '',
+      words.winterSun ? `<p>${esc(tx('Winter sun: '))}${quietHtml(words.winterSun.line, [{ url: words.winterSun.source.url, label: words.winterSun.source.label }])}</p>` : '',
       words.dogSeasons.length ? `<h3 class="sp-season-dog">${esc(tx('For your dog'))}</h3>${words.dogSeasons.map(risk =>
-        `<p>${esc(risk.line)}</p><p class="sp-src">${esc(tx('Source: '))}${risk.sources.map(src => `<a href="${esc(src.url)}" rel="noopener" target="_blank">${esc(src.label)}</a>${esc(src.after)}`).join(' ')}</p>`).join('')}` : '',
+        `<p>${quietHtml(risk.line, risk.sources)}</p>`).join('')}` : '',
     ].filter(Boolean).join('');
+  }
+  // A sentence with its source as a quiet link: the text reads as text, the
+  // link shows on hover, and the source and date sit in its title (4 Dec).
+  function quietHtml(line, sources) {
+    const seasonWords = window.DoloPawsTrailSeasonWords;
+    if (!seasonWords || !seasonWords.quietLinks) return esc(line);
+    return seasonWords.quietLinks(line, sources).map(part => {
+      if (!part.url) return esc(part.text);
+      const body = part.text.replace(/\s+$/, '');
+      return `<a class="q-src" href="${esc(part.url)}" title="${esc(part.title)}" target="_blank" rel="noopener">${esc(body)}</a>${esc(part.text.slice(body.length))}`;
+    }).join('');
   }
   // Where ORMA got a route is not something a walker asked. 123 of 162 trails
   // still described themselves as "imported from the OpenStreetMap hiking
@@ -709,7 +728,7 @@
     // Trail description inside the white box
     const descEl = $('matchDescription');
     if (descEl && t.desc) {
-      descEl.textContent = cardCopy(trailWords(t.desc));
+      descEl.textContent = cardCopy(readerWords(t.desc));
     }
 
     // "Good to know" and "When to go" used to be on the Google page only:
@@ -717,7 +736,7 @@
     // cows on the pastures. One trail page carries all of it (audit finding 1).
     const tipsEl = $('td2GoodToKnow');
     if (tipsEl && t.tips && t.curated !== false) {
-      tipsEl.innerHTML = `<b>${esc(tx('Good to know'))}</b> ${esc(trailWords(t.tips))}`;
+      tipsEl.innerHTML = `<b>${esc(tx('Good to know'))}</b> ${esc(readerWords(t.tips))}`;
       tipsEl.hidden = false;
     }
     const whenCard = $('td2WhenCard');
@@ -829,7 +848,7 @@
     const month = new Date().getMonth() + 1;
     if (seasonWords && t.season && seasonWords.outOfSeason(t.season, month)) {
       const words = seasonWords.describe(t.season);
-      const basis = t.season.recommended ? words.line : (t.season.snow ? tx('An estimate from the walk’s high point.') : '');
+      const basis = t.season.recommended ? words.line : '';
       caution(tx('Season'), [seasonWords.nowNote(t.season, month), basis].filter(Boolean).join(' '), 'altitude', null, 'snow');
     } else if (maxAlt >= 1800) {
       caution(tx('High ground'), tx('Up to {alt} m. Snow can last into early summer and the weather changes fast.', { alt: isItalian() ? num(maxAlt) : Number(maxAlt).toLocaleString('en-GB') }), 'altitude', null, 'altitude');
@@ -850,8 +869,7 @@
       const now = seasonWords.dogSeasonsNow(t.season, month).map(risk => risk.kind);
       for (const risk of seasonWords.describe(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString())).dogSeasons) {
         if (!now.includes(risk.kind)) continue;
-        const from = risk.sources.map(source => source.label).join(', ');
-        caution(tx(seasonWords.DOG_SEASON_TAGS[risk.kind]), `${risk.line} ${tx('Source: {source}.', { source: from })}`, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || null, null, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || 'paws');
+        caution(tx(seasonWords.DOG_SEASON_TAGS[risk.kind]), risk.line, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || null, null, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || 'paws');
       }
     }
     // A shady walk in midwinter: where the sun never reaches, the path stays
@@ -948,7 +966,7 @@
       ? window.DoloPawsTrailRouteRefs.writtenDirections(t)
       : { written:false };
     // Same sentence as DoloPawsTrailRouteRefs.AUDIT_DIRECTIONS_NOTE, written out so it can be translated.
-    const auditDirectionsMarkup = `<div class="s"><p><b>${tx('Directions:')}</b> ${esc(trailWords(auditDirections.text || ''))}</p><p class="td2-route-source">${esc(window.DoloPawsTrailRouteRefs ? tx('We wrote these directions from the official route information and checked them against the map. On the walk, follow the line on the map and the local signs.') : '')}</p></div>`;
+    const auditDirectionsMarkup = `<div class="s"><p><b>${tx('Directions:')}</b> ${esc(trailWords(auditDirections.text || ''))}</p><p class="td2-route-source">${esc(window.DoloPawsTrailRouteRefs ? tx('Follow the line on the map and the local signs.') : '')}</p></div>`;
     const noRouteNumbers = '<div class="s"><p><b>' + tx('Trail numbers:') + '</b> ' + tx('No verified numbered sequence is currently recorded for this route. Follow the ORMA line on the map and local destination signs.') + '</p></div>';
     // The guidance labels are compared and passed on in English; they are
     // translated only where they are printed.
@@ -964,6 +982,7 @@
         case 'Trail numbers and switches': return tx('Trail numbers and switches');
         case 'Following the route': return tx('Following the route');
         case 'Recommended starting point': return tx('Recommended starting point');
+        case 'Where to start': return tx('Where to start');
         default: return label;
       }
     };
@@ -1007,18 +1026,18 @@
       : null;
     const guidanceLines = guidanceSplit ? guidanceSplit.lines : [];
     const stepsMarkup = guidanceSteps
-      ? `<ol class="td2-route-steps">${guidanceSteps.steps.map(step =>
-        `<li>${esc(trailWords(step.text))}${step.tags.length ? ` <span class="td2-route-step-from">${esc(step.tags.join(', '))}</span>` : ''}</li>`).join('')}</ol>${
-        guidanceSteps.credits.map(credit => `<p class="td2-route-credit">${esc(credit.before)}<a href="${
-          esc(credit.url)}" target="_blank" rel="noopener">${esc(credit.label)}</a>${esc(credit.after)}</p>`).join('')}`
+      // Each step links quietly to the source it rests on (4 Dec): no tags
+      // after the steps and no "Directions: …, checked …" line under them.
+      ? `<ol class="td2-route-steps">${guidanceSteps.steps.map(step => `<li>${step.source
+        ? `<a class="q-src" href="${esc(step.source.url)}" title="${esc(step.source.title)}" target="_blank" rel="noopener">${esc(trailWords(step.text))}</a>`
+        : esc(trailWords(step.text))}</li>`).join('')}</ol>`
       : '';
     const routeRefMarkup = verifiedRouteGuidance && guidanceSplit
       ? `${routeBadges}<div class="s">${guidanceSteps ? `<p class="td2-route-badge">${esc(guidanceSteps.badge)}</p>` : ''}${
-        guidanceLines.map(([label, text]) => label === 'Start'
+        guidanceLines.filter(([label]) => !(label === 'Start' && guidanceSteps
+          && window.DoloPawsRouteGuidanceSources.startRepeatsFirstStep(verifiedRouteGuidance.start, guidanceSteps))).map(([label, text]) => label === 'Start'
         ? `<p>${startLine(text)}</p>`
-        : `<p><b>${esc(labelText(label))}:</b> ${esc(text)}</p>`).join('')}${stepsMarkup}${
-        guidanceSplit.note ? `<p class="td2-route-source">${esc(guidanceSplit.note)}</p>` : ''
-      }</div>`
+        : `<p><b>${esc(labelText(label))}:</b> ${esc(text)}</p>`).join('')}${stepsMarkup}</div>`
       : routeRefs.length
       ? `${routeBadges}${switchGuidance || `<div class="s">${hasSectionOnlyRefs
           ? (routeRefs.length === 1
@@ -1066,8 +1085,8 @@
       : '';
     const cards = [{
       ic:pin,
-      t:'Recommended starting point',
-      s:tx('Head to {place}. Use the directions link to navigate to the route start.', { place: esc(startLabel) }) + esc(accessLine),
+      t:'Where to start',
+      s:esc(startLabel) + esc(accessLine),
     }];
     grid.innerHTML = renderCards(cards);
     if (maps) maps.hidden = false;

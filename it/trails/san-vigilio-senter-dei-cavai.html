@@ -86,13 +86,10 @@
   .sp-photo{position:relative;width:480px;max-width:100%;aspect-ratio:8/5;margin:6px 0 14px;overflow:hidden;border-radius:12px;}
   .sp-photo picture{display:block;height:100%;}
   .sp-photo .sp-img{width:100%;height:100%;max-height:none;margin:0;}
-  .sp-photo-credit{position:absolute;right:10px;bottom:10px;z-index:2;color:#fff;}
-  .sp-photo-credit summary{cursor:pointer;list-style:none;display:grid;place-items:center;width:28px;height:28px;margin-left:auto;border:1px solid rgba(255,255,255,.62);border-radius:50%;background:rgba(34,49,42,.88);color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.2);font:800 12px/1 'Inter',sans-serif;backdrop-filter:blur(5px);}
-  .sp-photo-credit summary::-webkit-details-marker{display:none;}
-  .sp-photo-credit summary:hover,.sp-photo-credit summary:focus-visible{background:rgba(34,49,42,.98);border-color:#fff;}
-  .sp-photo-credit summary:focus-visible{outline:3px solid rgba(255,255,255,.45);outline-offset:2px;}
-  .sp-photo-credit__body{position:absolute;right:0;bottom:calc(100% + 8px);width:min(340px,calc(100vw - 48px));padding:10px 12px;border-radius:10px;background:rgba(34,49,42,.96);box-shadow:0 8px 24px rgba(0,0,0,.24);font-size:11px;line-height:1.5;color:#fff;}
-  .sp-photo-credit__body a{color:#fff;text-underline-offset:2px;}
+  .sp-photo-credit{position:absolute;right:10px;bottom:8px;z-index:2;max-width:calc(100% - 20px);color:#fff;font-size:12px;line-height:1.3;text-shadow:0 1px 2px rgba(0,0,0,.7);}
+  .sp-photo-credit__body{display:inline-block;padding:2px 8px;border-radius:6px;background:rgba(20,30,25,.35);}
+  .q-src{color:inherit;text-decoration:none;}
+  .q-src:hover,.q-src:focus-visible{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;}
   .sp-review-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:28px 0 0;padding-top:14px;border-top:1px solid var(--paper-line,#ddd);font-size:.8rem;color:var(--ink-soft,#666);}
   .sp-review-meta a{flex:none;color:var(--forest,#2E4034);font-weight:700;text-decoration:none;}
   .sp-review-meta a:hover{text-decoration:underline;}
@@ -186,10 +183,7 @@
     
   </div>
   
-  <figure class="sp-photo"><img class="sp-img" src="../../images/trails/giudicarie-san-vigilio-senter-dei-cavai-san-vigilio.jpg" alt="Una piccola chiesa in pietra bianca con campanile quadrato e tetto in scandole grigie tra alberi verdi e fitti, accanto al limpido fiume Sarca, vista dall'alto" fetchpriority="high" decoding="async"><details class="sp-photo-credit">
-      <summary aria-label="Mostra i crediti della foto" title="Crediti foto">C</summary>
-      <div class="sp-photo-credit__body"><a href="https://commons.wikimedia.org/wiki/File:Tione_di_Trento,_chiesa_di_San_Vigilio_04.jpg" rel="noopener nofollow">La chiesa di San Vigilio vicino al Sarca</a> di Syrio <span aria-hidden="true">·</span> <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> <span aria-hidden="true">·</span> Ritagliata per la visualizzazione.</div>
-    </details></figure>
+  <figure class="sp-photo"><img class="sp-img" src="../../images/trails/giudicarie-san-vigilio-senter-dei-cavai-san-vigilio.jpg" alt="Una piccola chiesa in pietra bianca con campanile quadrato e tetto in scandole grigie tra alberi verdi e fitti, accanto al limpido fiume Sarca, vista dall'alto" fetchpriority="high" decoding="async"><div class="sp-photo-credit"><div class="sp-photo-credit__body">Foto: <a class="q-src" href="https://commons.wikimedia.org/wiki/File:Tione_di_Trento,_chiesa_di_San_Vigilio_04.jpg" rel="noopener nofollow">Syrio</a> <span aria-hidden="true">·</span> <a class="q-src" href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a></div></div></figure>
   
   <p>Un anello pianeggiante da Tione attraverso i boschi lungo il fiume vicino alla cappella di San Vigilio, sopra un ponte di corde oscillante sul Sarca e ritorno lungo la pista ciclabile. L'APT indica 7,2 km e 91 m di dislivello in salita.</p>
 
@@ -222,21 +216,15 @@
     <p class="sp-daylight" hidden data-lat="46.03439" data-lng="10.728866" data-hours="3" data-template="Giornate corte: oggi il sole tramonta alle {sunset}. Per finire con la luce, parti entro le {start}; in una valle stretta fa buio prima."></p>
     <ol class="sp-months" aria-label="Mesi dell’anno"><li class="sp-month sp-month--off" data-month="1"><span aria-hidden="true">G</span><span class="sp-vh">gennaio: Fuori stagione</span></li><li class="sp-month sp-month--off" data-month="2"><span aria-hidden="true">F</span><span class="sp-vh">febbraio: Fuori stagione</span></li><li class="sp-month sp-month--good" data-month="3"><span aria-hidden="true">M</span><span class="sp-vh">marzo: Consigliato</span></li><li class="sp-month sp-month--good" data-month="4"><span aria-hidden="true">A</span><span class="sp-vh">aprile: Consigliato</span></li><li class="sp-month sp-month--good" data-month="5"><span aria-hidden="true">M</span><span class="sp-vh">maggio: Consigliato</span></li><li class="sp-month sp-month--good" data-month="6"><span aria-hidden="true">G</span><span class="sp-vh">giugno: Consigliato</span></li><li class="sp-month sp-month--good" data-month="7"><span aria-hidden="true">L</span><span class="sp-vh">luglio: Consigliato</span></li><li class="sp-month sp-month--good" data-month="8"><span aria-hidden="true">A</span><span class="sp-vh">agosto: Consigliato</span></li><li class="sp-month sp-month--good" data-month="9"><span aria-hidden="true">S</span><span class="sp-vh">settembre: Consigliato</span></li><li class="sp-month sp-month--good" data-month="10"><span aria-hidden="true">O</span><span class="sp-vh">ottobre: Consigliato</span></li><li class="sp-month sp-month--good" data-month="11"><span aria-hidden="true">N</span><span class="sp-vh">novembre: Consigliato</span></li><li class="sp-month sp-month--off" data-month="12"><span aria-hidden="true">D</span><span class="sp-vh">dicembre: Fuori stagione</span></li></ol>
     <p class="sp-month-key" aria-hidden="true"><span class="sp-key sp-key--good"></span>Consigliato <span class="sp-key sp-key--off"></span>Fuori stagione</p>
-    <p>Consigliato tra marzo e novembre.</p>
-    <p class="sp-src">Fonte: <a href="https://www.outdooractive.com/it/r/805485056" rel="noopener">Outdooractive</a>, consultata il 6 novembre 2026.</p>
+    <p><a class="q-src" href="https://www.outdooractive.com/it/r/805485056" title="Fonte: Outdooractive, consultata il 6 novembre 2026." rel="noopener">Consigliato tra marzo e novembre.</a></p>
     
     
-    <p>Sole d’inverno: Nel giorno più corto dell’anno il sole raggiunge questo percorso per circa 4,5 ore.</p>
-    <p class="sp-src">Calcolato solo dal terreno (<a href="https://registry.opendata.aws/terrain-tiles/" rel="noopener">AWS Terrain Tiles</a>): alberi, edifici e meteo non sono considerati.</p>
+    <p>Sole d’inverno: <a class="q-src" href="https://registry.opendata.aws/terrain-tiles/" title="Fonte: AWS Terrain Tiles" rel="noopener">Nel giorno più corto dell’anno il sole raggiunge questo percorso per circa 4,5 ore.</a></p>
     <h3 class="sp-season-dog">Per il tuo cane</h3>
-    <p>Da marzo ad aprile: sotto i 1400 m circa i bruchi della processionaria scendono dai pini e sono un pericolo per i cani. Tieni il cane lontano dai pini e dai bruchi.</p>
-    <p class="sp-src">Fonte: <a href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/167631" rel="noopener">Provincia di Trento, Servizio foreste</a>, consultata il 9 novembre 2026.</p>
-    <p>Da marzo a giugno: zecche nei boschi sotto i 1200 m circa, soprattutto da fine maggio a metà giugno. Controlla il cane dopo la camminata.</p>
-    <p class="sp-src">Fonte: <a href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/186846" rel="noopener">Provincia di Trento e Fondazione Edmund Mach</a>, consultata il 9 novembre 2026.</p>
-    <p>Da giugno ad agosto: le valli sono calde, con massime medie di circa 30 °C a Bolzano. I cani sopportano male il caldo: cammina al mattino presto o di sera e porta acqua.</p>
-    <p class="sp-src">Fonte: <a href="https://www.provinz.bz.it/wetter/download/83200MS-Bozen-Bolzano-multiannual-LT-monthly-temperature.pdf" rel="noopener">Province of Bolzano weather service, Bozen station temperatures</a>, consultata il 10 novembre 2026. <a href="https://www.blv.admin.ch/dam/de/sd-web/Auw8tPNGoRam/merkblatt-hunde-hitzestress-de.pdf" rel="noopener">Swiss Federal Food Safety and Veterinary Office (BLV)</a>, consultata il 10 novembre 2026.</p>
-    <p>Da dicembre a febbraio (una stima): le strade di questa passeggiata possono essere salate quando ghiacciano. Il sale fa male alle zampe dei cani: controllale dopo la passeggiata e sciacquale con acqua tiepida.</p>
-    <p class="sp-src">Fonte: <a href="https://www.provinz.bz.it/wetter/download/83200MS-Bozen-Bolzano-multiannual-LT-monthly-temperature.pdf" rel="noopener">Province of Bolzano weather service, Bozen station temperatures</a>, consultata il 10 novembre 2026. <a href="https://www.bundestieraerztekammer.de/presse/archiv/2014/PM_2_14_Wintertipps.pdf" rel="noopener">German Federal Chamber of Veterinarians</a>, consultata il 10 novembre 2026.</p>
+    <p><a class="q-src" href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/167631" title="Fonte: Provincia di Trento, Servizio foreste, consultata il 9 novembre 2026." rel="noopener">Da marzo ad aprile: sotto i 1400 m circa i bruchi della processionaria scendono dai pini e sono un pericolo per i cani.</a> Tieni il cane lontano dai pini e dai bruchi.</p>
+    <p><a class="q-src" href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/186846" title="Fonte: Provincia di Trento e Fondazione Edmund Mach, consultata il 9 novembre 2026." rel="noopener">Da marzo a giugno: zecche nei boschi sotto i 1200 m circa, soprattutto da fine maggio a metà giugno.</a> Controlla il cane dopo la camminata.</p>
+    <p><a class="q-src" href="https://www.provinz.bz.it/wetter/download/83200MS-Bozen-Bolzano-multiannual-LT-monthly-temperature.pdf" title="Fonte: Province of Bolzano weather service, Bozen station temperatures, consultata il 10 novembre 2026." rel="noopener">Da giugno ad agosto: le valli sono calde, con massime medie di circa 30 °C a Bolzano.</a> <a class="q-src" href="https://www.blv.admin.ch/dam/de/sd-web/Auw8tPNGoRam/merkblatt-hunde-hitzestress-de.pdf" title="Fonte: Swiss Federal Food Safety and Veterinary Office (BLV), consultata il 10 novembre 2026." rel="noopener">I cani sopportano male il caldo: cammina al mattino presto o di sera e porta acqua.</a></p>
+    <p><a class="q-src" href="https://www.provinz.bz.it/wetter/download/83200MS-Bozen-Bolzano-multiannual-LT-monthly-temperature.pdf" title="Fonte: Province of Bolzano weather service, Bozen station temperatures, consultata il 10 novembre 2026." rel="noopener">Da dicembre a febbraio: le strade di questa passeggiata possono essere salate quando ghiacciano.</a> <a class="q-src" href="https://www.bundestieraerztekammer.de/presse/archiv/2014/PM_2_14_Wintertipps.pdf" title="Fonte: German Federal Chamber of Veterinarians, consultata il 10 novembre 2026." rel="noopener">Il sale fa male alle zampe dei cani: controllale dopo la passeggiata e sciacquale con acqua tiepida.</a></p>
   </section>
   <script>
   (function(){
@@ -251,6 +239,9 @@
       note.textContent = notes[m];
       if((box.getAttribute('data-season-warn') || '').charAt(m) === '1') note.classList.add('sp-season-now--warn');
       note.hidden = false;
+      // In a snowy month the note already says it; the range line would repeat it.
+      var range = box.querySelector('.sp-season-range');
+      if(range && (',' + range.getAttribute('data-snow-months') + ',').indexOf(',' + (m + 1) + ',') !== -1) range.hidden = true;
     }
   })();
   </script>
@@ -258,7 +249,7 @@
     <p>Chiesa di Santa Maria Assunta, Tione di Trento, la partenza indicata dall'APT</p>
     <h2>Come seguire questo percorso</h2>
     <p><b>Indicazioni:</b> Percorso senza numero: in senso orario da Tione, in piano lungo il margine della zona industriale fino alla cappella di San Vigilio; nel bosco, fresco e ombreggiato al mattino sotto grandi alberi, e sul “pont che bala”, una passerella ancorata a funi sul Sarca; fuori dal bosco sul Senter dei Cavai, un'ampia carrareccia in terra battuta, fino alle prime case di Sesena (Preore, Tre Ville); lungo il marciapiede fino alla ciclabile accanto al Sarca e ritorno a Tione, con panchine lungo il percorso.</p>
-    <p class="sp-route-source">Abbiamo scritto queste indicazioni dalle informazioni ufficiali sul percorso e le abbiamo controllate sulla mappa. Durante il cammino, segui la linea sulla mappa e i cartelli sul posto.</p>
+    <p class="sp-route-source">Segui la linea sulla mappa e i cartelli sul posto.</p>
     <h2><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none;vertical-align:-2.5px;margin-right:2px;"><path d="M12 3c3 3.6 4.8 6.3 4.8 8.8a4.8 4.8 0 11-9.6 0C7.2 9.3 9 6.6 12 3z" fill="#378ADD"></path></svg> Acqua sul sentiero</h2>
     <ul><li>km 0 · Fontanella alla partenza</li><li>km 0 · Fontanella</li><li>km 0,3 · Fontanella</li><li>km 1 · Fontanella</li><li>km 1,1 · Fontanella</li><li>km 2,2 · Fontanella</li><li>km 3,9 · Fontanella</li></ul>
     <h2><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none;vertical-align:-2.5px;margin-right:2px;"><path d="M4 11l8-7 8 7" fill="none" stroke="#8A5A16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M6 10v9h12v-9" fill="#D6A038" stroke="#8A5A16" stroke-width="1.6" stroke-linejoin="round"></path><path d="M10 19v-5h4v5" fill="#8A5A16"></path></svg> Rifugi e ristoro</h2>
@@ -274,7 +265,7 @@
          every trail against a medium dog for a reader who has not added one,
          and says plainly that is what it has done. Denying the answer and
          asking for an account first made a signup the price of finding out. -->
-    <p>La valutazione qui sopra descrive la montagna ed è la stessa per ogni cane. Quanto sia adatto al <em>tuo</em> dipende da corporatura, età e salute. <a href="../../trail.html?id=san-vigilio-senter-dei-cavai">Vedi la compatibilità di questo percorso</a>: è calcolata per un cane di taglia media finché non aggiungi il tuo, gratis e in un minuto.</p>
+    <p>La valutazione qui sopra riguarda il sentiero in sé. <a href="../../trail.html?id=san-vigilio-senter-dei-cavai">Guarda come si adatta al tuo cane</a>.</p>
     </div>
     <script>
     (function(){

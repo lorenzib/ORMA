@@ -86,13 +86,10 @@
   .sp-photo{position:relative;width:480px;max-width:100%;aspect-ratio:8/5;margin:6px 0 14px;overflow:hidden;border-radius:12px;}
   .sp-photo picture{display:block;height:100%;}
   .sp-photo .sp-img{width:100%;height:100%;max-height:none;margin:0;}
-  .sp-photo-credit{position:absolute;right:10px;bottom:10px;z-index:2;color:#fff;}
-  .sp-photo-credit summary{cursor:pointer;list-style:none;display:grid;place-items:center;width:28px;height:28px;margin-left:auto;border:1px solid rgba(255,255,255,.62);border-radius:50%;background:rgba(34,49,42,.88);color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.2);font:800 12px/1 'Inter',sans-serif;backdrop-filter:blur(5px);}
-  .sp-photo-credit summary::-webkit-details-marker{display:none;}
-  .sp-photo-credit summary:hover,.sp-photo-credit summary:focus-visible{background:rgba(34,49,42,.98);border-color:#fff;}
-  .sp-photo-credit summary:focus-visible{outline:3px solid rgba(255,255,255,.45);outline-offset:2px;}
-  .sp-photo-credit__body{position:absolute;right:0;bottom:calc(100% + 8px);width:min(340px,calc(100vw - 48px));padding:10px 12px;border-radius:10px;background:rgba(34,49,42,.96);box-shadow:0 8px 24px rgba(0,0,0,.24);font-size:11px;line-height:1.5;color:#fff;}
-  .sp-photo-credit__body a{color:#fff;text-underline-offset:2px;}
+  .sp-photo-credit{position:absolute;right:10px;bottom:8px;z-index:2;max-width:calc(100% - 20px);color:#fff;font-size:12px;line-height:1.3;text-shadow:0 1px 2px rgba(0,0,0,.7);}
+  .sp-photo-credit__body{display:inline-block;padding:2px 8px;border-radius:6px;background:rgba(20,30,25,.35);}
+  .q-src{color:inherit;text-decoration:none;}
+  .q-src:hover,.q-src:focus-visible{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;}
   .sp-review-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:28px 0 0;padding-top:14px;border-top:1px solid var(--paper-line,#ddd);font-size:.8rem;color:var(--ink-soft,#666);}
   .sp-review-meta a{flex:none;color:var(--forest,#2E4034);font-weight:700;text-decoration:none;}
   .sp-review-meta a:hover{text-decoration:underline;}
@@ -182,10 +179,7 @@
     
   </div>
   
-  <figure class="sp-photo"><img class="sp-img" src="../images/trails/settimo-vittone-pieve-mulattiera.jpg" alt="A cobbled mule track between dry-stone walls below an old stone church with a bell tower, with green mountains behind" fetchpriority="high" decoding="async"><details class="sp-photo-credit">
-      <summary aria-label="Show photo credit" title="Photo credit">C</summary>
-      <div class="sp-photo-credit__body"><a href="https://commons.wikimedia.org/wiki/File:Settimo_Vittone_(Août_2025).jpg" rel="noopener nofollow">The mule track below the Pieve di San Lorenzo</a> by Mathieu Brossais <span aria-hidden="true">·</span> <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> <span aria-hidden="true">·</span> Cropped for display.</div>
-    </details></figure>
+  <figure class="sp-photo"><img class="sp-img" src="../images/trails/settimo-vittone-pieve-mulattiera.jpg" alt="A cobbled mule track between dry-stone walls below an old stone church with a bell tower, with green mountains behind" fetchpriority="high" decoding="async"><div class="sp-photo-credit"><div class="sp-photo-credit__body">Photo: <a class="q-src" href="https://commons.wikimedia.org/wiki/File:Settimo_Vittone_(Août_2025).jpg" rel="noopener nofollow">Mathieu Brossais</a> <span aria-hidden="true">·</span> <a class="q-src" href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a></div></div></figure>
   
   <p>A loop on old mule tracks through the terraced vineyards and chestnut woods of Settimo Vittone, past small chapels to the hamlets of Sengie, Cesnola and Costanza. The board lists 6.7 km and 308 m up.</p>
 
@@ -218,12 +212,10 @@
     <p class="sp-daylight" hidden data-lat="45.564312" data-lng="7.818394" data-hours="2.5" data-template="Short days: sunset today is at {sunset}. To finish in daylight, set off by {start} at the latest; in a deep valley it gets dark sooner."></p>
     <ol class="sp-months" aria-label="Months of the year"><li class="sp-month sp-month--good" data-month="1"><span aria-hidden="true">J</span><span class="sp-vh">January: Recommended</span></li><li class="sp-month sp-month--good" data-month="2"><span aria-hidden="true">F</span><span class="sp-vh">February: Recommended</span></li><li class="sp-month sp-month--good" data-month="3"><span aria-hidden="true">M</span><span class="sp-vh">March: Recommended</span></li><li class="sp-month sp-month--good" data-month="4"><span aria-hidden="true">A</span><span class="sp-vh">April: Recommended</span></li><li class="sp-month sp-month--good" data-month="5"><span aria-hidden="true">M</span><span class="sp-vh">May: Recommended</span></li><li class="sp-month sp-month--good" data-month="6"><span aria-hidden="true">J</span><span class="sp-vh">June: Recommended</span></li><li class="sp-month sp-month--good" data-month="7"><span aria-hidden="true">J</span><span class="sp-vh">July: Recommended</span></li><li class="sp-month sp-month--good" data-month="8"><span aria-hidden="true">A</span><span class="sp-vh">August: Recommended</span></li><li class="sp-month sp-month--good" data-month="9"><span aria-hidden="true">S</span><span class="sp-vh">September: Recommended</span></li><li class="sp-month sp-month--good" data-month="10"><span aria-hidden="true">O</span><span class="sp-vh">October: Recommended</span></li><li class="sp-month sp-month--good" data-month="11"><span aria-hidden="true">N</span><span class="sp-vh">November: Recommended</span></li><li class="sp-month sp-month--good" data-month="12"><span aria-hidden="true">D</span><span class="sp-vh">December: Recommended</span></li></ol>
     <p class="sp-month-key" aria-hidden="true"><span class="sp-key sp-key--good"></span>Recommended</p>
-    <p>Recommended all year.</p>
-    <p class="sp-src">Source: <a href="https://www.outdooractive.com/it/r/807719711" rel="noopener">Outdooractive</a>, read on 21 November 2026.</p>
+    <p><a class="q-src" href="https://www.outdooractive.com/it/r/807719711" title="Source: Outdooractive, read on 21 November 2026." rel="noopener">Recommended all year.</a></p>
     
     
-    <p>Winter sun: On the shortest day the sun reaches this walk for about 5.5 hours.</p>
-    <p class="sp-src">Worked out from the terrain alone (<a href="https://registry.opendata.aws/terrain-tiles/" rel="noopener">AWS Terrain Tiles</a>): trees, buildings and weather are not counted.</p>
+    <p>Winter sun: <a class="q-src" href="https://registry.opendata.aws/terrain-tiles/" title="Source: AWS Terrain Tiles" rel="noopener">On the shortest day the sun reaches this walk for about 5.5 hours.</a></p>
     
   </section>
   <script>
@@ -239,17 +231,19 @@
       note.textContent = notes[m];
       if((box.getAttribute('data-season-warn') || '').charAt(m) === '1') note.classList.add('sp-season-now--warn');
       note.hidden = false;
+      // In a snowy month the note already says it; the range line would repeat it.
+      var range = box.querySelector('.sp-season-range');
+      if(range && (',' + range.getAttribute('data-snow-months') + ',').indexOf(',' + (m + 1) + ',') !== -1) range.hidden = true;
     }
   })();
   </script>
     <h2><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none;vertical-align:-2.5px;margin-right:2px;"><path d="M7 21V4" stroke="#2E4034" stroke-width="2" stroke-linecap="round"></path><path d="M7 5h10l-2.4 3.5L17 12H7z" fill="#E24B4A"></path></svg> Where to start</h2>
     <p>The Torre Daniele car park, Settimo Vittone, the board’s start</p>
     <h2>How to follow this route</h2>
-    <p class="sp-route-badge">This walk has no trail number of its own: follow these landmarks</p>
+    <p class="sp-route-badge">Follow these landmarks</p>
     <p><b>Start</b> at the Torre Daniele car park, Settimo Vittone, the board’s start.</p>
-    <style>.sp-route-badge{display:inline-block;margin:6px 0 2px;padding:3px 10px;border-radius:8px;background:#FBF1DC;color:#6B4A12;font-size:13px;}.sp-route-steps{display:grid;gap:8px;margin:10px 0;padding-left:22px;}.sp-route-steps li::marker{color:#B54835;font-weight:800;}.sp-route-step-from{color:#657369;font-size:12px;white-space:nowrap;}</style>
-    <ol class="sp-route-steps"><li>The Torre Daniele car park, Settimo Vittone</li><li>Via San Rocco and the steep vineyard lane up to the mule track</li><li>The mule track through the wood to Sengie</li><li>Vineyards and stone mule tracks to Cesnola and up to Costanza</li><li>Back through Cesnola to Torre Daniele</li></ol>
-    <p class="sp-route-credit">Directions: <a href="https://www.outdooractive.com/it/r/807719711" rel="noopener">CANAVESE VILLAGE</a>, checked 21 November 2026.</p>
+    <style>.sp-route-badge{display:inline-block;margin:6px 0 2px;padding:3px 10px;border-radius:8px;background:#FBF1DC;color:#6B4A12;font-size:13px;}.sp-route-steps{display:grid;gap:8px;margin:10px 0;padding-left:22px;}.sp-route-steps li::marker{color:#B54835;font-weight:800;}</style>
+    <ol class="sp-route-steps"><li><a class="q-src" href="https://www.outdooractive.com/it/r/807719711" title="Directions: CANAVESE VILLAGE, checked 21 November 2026." rel="noopener">The Torre Daniele car park, Settimo Vittone</a></li><li><a class="q-src" href="https://www.outdooractive.com/it/r/807719711" title="Directions: CANAVESE VILLAGE, checked 21 November 2026." rel="noopener">Via San Rocco and the steep vineyard lane up to the mule track</a></li><li><a class="q-src" href="https://www.outdooractive.com/it/r/807719711" title="Directions: CANAVESE VILLAGE, checked 21 November 2026." rel="noopener">The mule track through the wood to Sengie</a></li><li><a class="q-src" href="https://www.outdooractive.com/it/r/807719711" title="Directions: CANAVESE VILLAGE, checked 21 November 2026." rel="noopener">Vineyards and stone mule tracks to Cesnola and up to Costanza</a></li><li><a class="q-src" href="https://www.outdooractive.com/it/r/807719711" title="Directions: CANAVESE VILLAGE, checked 21 November 2026." rel="noopener">Back through Cesnola to Torre Daniele</a></li></ol>
     <h2><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none;vertical-align:-2.5px;margin-right:2px;"><path d="M12 3c3 3.6 4.8 6.3 4.8 8.8a4.8 4.8 0 11-9.6 0C7.2 9.3 9 6.6 12 3z" fill="#378ADD"></path></svg> Water on trail</h2>
     <ul><li>km 0 · Drinking water</li><li>km 2.7 · Drinking water</li><li>km 3.7 · Drinking water</li><li>km 4 · Drinking water</li><li>km 4.1 · Drinking water</li></ul>
     
@@ -264,7 +258,7 @@
          every trail against a medium dog for a reader who has not added one,
          and says plainly that is what it has done. Denying the answer and
          asking for an account first made a signup the price of finding out. -->
-    <p>The trail rating above describes the mountain, and it's the same for every dog. How it suits <em>yours</em> depends on their build, age and health. <a href="../trail.html?id=pergolas-chestnut-woods-settimo-vittone">See this route's match</a> — scored for a medium dog until you add your own, free and in a minute.</p>
+    <p>The rating above is for the trail itself. <a href="../trail.html?id=pergolas-chestnut-woods-settimo-vittone">See how it suits your dog</a>.</p>
     </div>
     <script>
     (function(){

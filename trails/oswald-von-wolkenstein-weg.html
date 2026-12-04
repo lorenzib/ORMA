@@ -86,13 +86,10 @@
   .sp-photo{position:relative;width:480px;max-width:100%;aspect-ratio:8/5;margin:6px 0 14px;overflow:hidden;border-radius:12px;}
   .sp-photo picture{display:block;height:100%;}
   .sp-photo .sp-img{width:100%;height:100%;max-height:none;margin:0;}
-  .sp-photo-credit{position:absolute;right:10px;bottom:10px;z-index:2;color:#fff;}
-  .sp-photo-credit summary{cursor:pointer;list-style:none;display:grid;place-items:center;width:28px;height:28px;margin-left:auto;border:1px solid rgba(255,255,255,.62);border-radius:50%;background:rgba(34,49,42,.88);color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.2);font:800 12px/1 'Inter',sans-serif;backdrop-filter:blur(5px);}
-  .sp-photo-credit summary::-webkit-details-marker{display:none;}
-  .sp-photo-credit summary:hover,.sp-photo-credit summary:focus-visible{background:rgba(34,49,42,.98);border-color:#fff;}
-  .sp-photo-credit summary:focus-visible{outline:3px solid rgba(255,255,255,.45);outline-offset:2px;}
-  .sp-photo-credit__body{position:absolute;right:0;bottom:calc(100% + 8px);width:min(340px,calc(100vw - 48px));padding:10px 12px;border-radius:10px;background:rgba(34,49,42,.96);box-shadow:0 8px 24px rgba(0,0,0,.24);font-size:11px;line-height:1.5;color:#fff;}
-  .sp-photo-credit__body a{color:#fff;text-underline-offset:2px;}
+  .sp-photo-credit{position:absolute;right:10px;bottom:8px;z-index:2;max-width:calc(100% - 20px);color:#fff;font-size:12px;line-height:1.3;text-shadow:0 1px 2px rgba(0,0,0,.7);}
+  .sp-photo-credit__body{display:inline-block;padding:2px 8px;border-radius:6px;background:rgba(20,30,25,.35);}
+  .q-src{color:inherit;text-decoration:none;}
+  .q-src:hover,.q-src:focus-visible{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;}
   .sp-review-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:28px 0 0;padding-top:14px;border-top:1px solid var(--paper-line,#ddd);font-size:.8rem;color:var(--ink-soft,#666);}
   .sp-review-meta a{flex:none;color:var(--forest,#2E4034);font-weight:700;text-decoration:none;}
   .sp-review-meta a:hover{text-decoration:underline;}
@@ -183,17 +180,14 @@
     
   </div>
   
-  <figure class="sp-photo"><img class="sp-img" src="../images/trails/osm-9487078-hauenstein-ruin.jpg" alt="The walls of the Hauenstein castle ruin in the forest above Seis am Schlern, seen from above, which the walk passes" fetchpriority="high" decoding="async"><details class="sp-photo-credit">
-      <summary aria-label="Show photo credit" title="Photo credit">C</summary>
-      <div class="sp-photo-credit__body"><a href="https://commons.wikimedia.org/wiki/File:Siusi_-_Castel_Hauenstein_03.jpg" rel="noopener nofollow">The Hauenstein castle ruin above Seis</a> by Syrio <span aria-hidden="true">·</span> <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> <span aria-hidden="true">·</span> Cropped for display.</div>
-    </details></figure>
+  <figure class="sp-photo"><img class="sp-img" src="../images/trails/osm-9487078-hauenstein-ruin.jpg" alt="The walls of the Hauenstein castle ruin in the forest above Seis am Schlern, seen from above, which the walk passes" fetchpriority="high" decoding="async"><div class="sp-photo-credit"><div class="sp-photo-credit__body">Photo: <a class="q-src" href="https://commons.wikimedia.org/wiki/File:Siusi_-_Castel_Hauenstein_03.jpg" rel="noopener nofollow">Syrio</a> <span aria-hidden="true">·</span> <a class="q-src" href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a></div></div></figure>
   
   <p>A forest loop of about 3.4 km on route 3 above Seis am Schlern, past the ruins of Hauenstein and Salegg castles, linked with the poet Oswald von Wolkenstein; the official route from the Seiser Alm cable-car valley station is about 5.7 km with 280 m of climbing. Mostly path and gravel track, with steps and a stream crossing, and not suitable for pushchairs. The approach from the valley station is on the asphalt Salegg road. No water is mapped on the loop.</p>
 
   <div class="sp-facts">
       <div class="sp-fact"><div class="sp-fact-k">Distance</div><div class="sp-fact-v">3.2 km</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Elevation gain</div><div class="sp-fact-v">200 m</div></div>
-      <div class="sp-fact"><div class="sp-fact-k">Highest point</div><div class="sp-fact-v">1201 m</div></div>
+      <div class="sp-fact"><div class="sp-fact-k">Highest point</div><div class="sp-fact-v">1,201 m</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Duration</div><div class="sp-fact-v">1 h – 1 h 30 min</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Terrain</div><div class="sp-fact-v">Sparsely mapped: gravel (63%), dirt (25%), natural ground (13%), from OSM surface data</div></div>
       <div class="sp-fact"><div class="sp-fact-k">Area</div><div class="sp-fact-v">Seis am Schlern / Siusi allo Sciliar – Kastelruth · Dolomites, Italy</div></div>
@@ -205,14 +199,14 @@
     <h2>At a glance</h2>
     <p>This is a point-to-point route, so plan the return: retrace your steps or check local buses; the 200 m of climbing is steady rather than steep, a fair ask for most fit dogs; no water points are mapped on this route, so carry everything your dog will drink.</p>
     <figure class="sp-elev">
-    <svg viewBox="0 0 640 150" role="img" aria-label="Elevation profile: 1021 to 1201 m" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 640 150" role="img" aria-label="Elevation profile: 1,021 to 1,201 m" xmlns="http://www.w3.org/2000/svg">
       <path d="M34.0,94.6 L69.8,86.4 L141.3,92.1 L212.8,132.0 L266.4,130.1 L302.1,128.8 L320.0,88.3 L355.8,88.3 L373.6,96.5 L427.3,75.6 L480.9,56.0 L516.6,18.0 L552.4,26.9 L588.1,48.4 L606.0,72.5 L606.0,132 L34,132 Z" fill="#2E4034" opacity="0.12"/>
       <path d="M34.0,94.6 L69.8,86.4 L141.3,92.1 L212.8,132.0 L266.4,130.1 L302.1,128.8 L320.0,88.3 L355.8,88.3 L373.6,96.5 L427.3,75.6 L480.9,56.0 L516.6,18.0 L552.4,26.9 L588.1,48.4 L606.0,72.5" fill="none" stroke="#2E4034" stroke-width="2.5" stroke-linejoin="round"/>
-      <text x="34" y="13" font-size="12" fill="#666">1201 m</text>
-      <text x="34" y="146" font-size="12" fill="#666">1021 m</text>
+      <text x="34" y="13" font-size="12" fill="#666">1,201 m</text>
+      <text x="34" y="146" font-size="12" fill="#666">1,021 m</text>
       <text x="606" y="146" font-size="12" fill="#666" text-anchor="end">3.2 km</text>
     </svg>
-    <figcaption class="sp-src">Elevation profile: lowest 1021 m, highest 1201 m.</figcaption>
+    <figcaption class="sp-src">Elevation profile: lowest 1,021 m, highest 1,201 m.</figcaption>
   </figure>
     <section class="sp-season" id="season" data-season-notes="[&quot;In January snow is possible on this walk.&quot;,&quot;In February snow is possible on this walk.&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;In December snow is possible on this walk.&quot;]" data-season-warn="110000000001">
     <h2>When to go</h2>
@@ -220,17 +214,13 @@
     <p class="sp-daylight" hidden data-lat="46.539228" data-lng="11.5713152" data-hours="1–1.5" data-template="Short days: sunset today is at {sunset}. To finish in daylight, set off by {start} at the latest; in a deep valley it gets dark sooner."></p>
     <ol class="sp-months" aria-label="Months of the year"><li class="sp-month sp-month--snow" data-month="1"><span aria-hidden="true">J</span><span class="sp-vh">January: Snow possible</span></li><li class="sp-month sp-month--snow" data-month="2"><span aria-hidden="true">F</span><span class="sp-vh">February: Snow possible</span></li><li class="sp-month sp-month--good" data-month="3"><span aria-hidden="true">M</span><span class="sp-vh">March: Usually snow-free</span></li><li class="sp-month sp-month--good" data-month="4"><span aria-hidden="true">A</span><span class="sp-vh">April: Usually snow-free</span></li><li class="sp-month sp-month--good" data-month="5"><span aria-hidden="true">M</span><span class="sp-vh">May: Usually snow-free</span></li><li class="sp-month sp-month--good" data-month="6"><span aria-hidden="true">J</span><span class="sp-vh">June: Usually snow-free</span></li><li class="sp-month sp-month--good" data-month="7"><span aria-hidden="true">J</span><span class="sp-vh">July: Usually snow-free</span></li><li class="sp-month sp-month--good" data-month="8"><span aria-hidden="true">A</span><span class="sp-vh">August: Usually snow-free</span></li><li class="sp-month sp-month--good" data-month="9"><span aria-hidden="true">S</span><span class="sp-vh">September: Usually snow-free</span></li><li class="sp-month sp-month--good" data-month="10"><span aria-hidden="true">O</span><span class="sp-vh">October: Usually snow-free</span></li><li class="sp-month sp-month--good" data-month="11"><span aria-hidden="true">N</span><span class="sp-vh">November: Usually snow-free</span></li><li class="sp-month sp-month--snow" data-month="12"><span aria-hidden="true">D</span><span class="sp-vh">December: Snow possible</span></li></ol>
     <p class="sp-month-key" aria-hidden="true"><span class="sp-key sp-key--good"></span>Usually snow-free <span class="sp-key sp-key--snow"></span>Snow possible</p>
-    <p>Snow is possible here from December to February.</p>
-    <p class="sp-src">Estimated from the walk’s high point (1201 m). No tourist board publishes this walk’s season, and every winter is different.</p>
+    <p class="sp-season-range" data-snow-months="1,2,12">Snow is possible here from December to February.</p>
     
     
-    <p>Winter sun: On the shortest day the mountains keep direct sun off this walk for all but a few minutes. About 90% of the line gets no direct sun at all in midwinter: expect ice there.</p>
-    <p class="sp-src">Worked out from the terrain alone (<a href="https://registry.opendata.aws/terrain-tiles/" rel="noopener">AWS Terrain Tiles</a>): trees, buildings and weather are not counted.</p>
+    <p>Winter sun: <a class="q-src" href="https://registry.opendata.aws/terrain-tiles/" title="Source: AWS Terrain Tiles" rel="noopener">On the shortest day the mountains keep direct sun off this walk for all but a few minutes.</a> About 90% of the line gets no direct sun at all in midwinter: expect ice there.</p>
     <h3 class="sp-season-dog">For your dog</h3>
-    <p>March to June: ticks in the woods below about 1200 m, most of all from late May to mid-June. Check your dog after the walk.</p>
-    <p class="sp-src">Source: <a href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/186846" rel="noopener">Province of Trento and Fondazione Edmund Mach</a>, read on 9 November 2026.</p>
-    <p>June to September (an estimate): cows may be out on the pastures. Keep your dog close and give the herds a wide berth.</p>
-    <p class="sp-src">Source: <a href="https://www.suedtirol.info/de/das-ist-suedtirol/menschen/tradition/almwirtschaft-und-transhumanz" rel="noopener">South Tyrol tourist board</a>, read on 9 November 2026.</p>
+    <p><a class="q-src" href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/186846" title="Source: Province of Trento and Fondazione Edmund Mach, read on 9 November 2026." rel="noopener">March to June: ticks in the woods below about 1,200 m, most of all from late May to mid-June.</a> Check your dog after the walk.</p>
+    <p><a class="q-src" href="https://www.suedtirol.info/de/das-ist-suedtirol/menschen/tradition/almwirtschaft-und-transhumanz" title="Source: South Tyrol tourist board, read on 9 November 2026." rel="noopener">June to September: cows may be out on the pastures.</a> Keep your dog close and give the herds a wide berth.</p>
   </section>
   <script>
   (function(){
@@ -245,6 +235,9 @@
       note.textContent = notes[m];
       if((box.getAttribute('data-season-warn') || '').charAt(m) === '1') note.classList.add('sp-season-now--warn');
       note.hidden = false;
+      // In a snowy month the note already says it; the range line would repeat it.
+      var range = box.querySelector('.sp-season-range');
+      if(range && (',' + range.getAttribute('data-snow-months') + ',').indexOf(',' + (m + 1) + ',') !== -1) range.hidden = true;
     }
   })();
   </script>
@@ -265,7 +258,7 @@
          every trail against a medium dog for a reader who has not added one,
          and says plainly that is what it has done. Denying the answer and
          asking for an account first made a signup the price of finding out. -->
-    <p>The trail rating above describes the mountain, and it's the same for every dog. How it suits <em>yours</em> depends on their build, age and health. <a href="../trail.html?id=oswald-von-wolkenstein-weg">See this route's match</a> — scored for a medium dog until you add your own, free and in a minute.</p>
+    <p>The rating above is for the trail itself. <a href="../trail.html?id=oswald-von-wolkenstein-weg">See how it suits your dog</a>.</p>
     </div>
     <script>
     (function(){

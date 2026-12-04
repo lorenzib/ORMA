@@ -241,7 +241,7 @@
     }
     return mapped
       ? { ok: true, title: tx('Water'), detail: tx('A reviewed water point is listed on this route. Seasonal availability can change, so bring a backup supply.') }
-      : { ok: false, title: tx('Water'), detail: tx('No water on the way. Carry about 0.5 l per 10 kg of dog on a warm day.') };
+      : { ok: false, title: tx('Water'), detail: tx('No water on the way. Carry about 0.5 l per 10 kg of dog.') };
   }
 
   // The walk-day forecast, read by the same rule the score uses, so this

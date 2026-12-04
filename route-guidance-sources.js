@@ -127,7 +127,7 @@
     return match ? `${Number(match[3])} ${monthName(Number(match[2]) - 1)} ${match[1]}` : '';
   }
 
-  const STEPS_BADGE = 'This walk has no trail number of its own: follow these landmarks';
+  const STEPS_BADGE = 'Follow these landmarks';
 
   /**
    * A walk with no trail numbers, given turn by turn (OPERATING_STANDARD.md,
@@ -159,10 +159,15 @@
     // appear when a walk mixes sources and a reader needs to tell them apart.
     const mixed = used.length > 1;
     return {
-      badge: tx('This walk has no trail number of its own: follow these landmarks'),
+      badge: tx('Follow these landmarks'),
       steps: steps.map(step => ({
         text: String(step.text).trim(),
         tags: mixed ? [...new Set(step.from.map(index => String(sources[index].tag).trim()))] : [],
+        // The step's first source, for a quiet link on the step itself.
+        source: {
+          url: sources[step.from[0]].url,
+          title: tx('Directions: {source}, checked {date}.', { source: creditName(sources[step.from[0]]), date: readOn(sources[step.from[0]].reviewedAt) }),
+        },
       })),
       // One short line per source: `${before}${label}${after}`, the label
       // linked. The label is who published the directions, not the title of
@@ -188,7 +193,17 @@
     return source.tag === 'map' || !authority ? String(source.label).trim() : authority;
   }
 
-  const api = { SOURCES, STEPS_BADGE, splitSources, landmarkSteps };
+  // The start line and the first step often say the same walk-in twice
+  // ("walk 330 m west along Leitlergasse…" in both). When they share a
+  // distance, the step says it and the start line goes.
+  function startRepeatsFirstStep(start, stepped) {
+    const first = stepped && stepped.steps && stepped.steps[0] ? String(stepped.steps[0].text) : '';
+    const figures = text => (String(text || '').match(/\b\d[\d,.]*\s?k?m\b/g) || []).map(f => f.replace(/\s/g, ''));
+    const inFirst = new Set(figures(first));
+    return figures(start).some(figure => inFirst.has(figure));
+  }
+
+  const api = { SOURCES, STEPS_BADGE, splitSources, landmarkSteps, startRepeatsFirstStep };
   global.DoloPawsRouteGuidanceSources = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

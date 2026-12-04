@@ -86,13 +86,10 @@
   .sp-photo{position:relative;width:480px;max-width:100%;aspect-ratio:8/5;margin:6px 0 14px;overflow:hidden;border-radius:12px;}
   .sp-photo picture{display:block;height:100%;}
   .sp-photo .sp-img{width:100%;height:100%;max-height:none;margin:0;}
-  .sp-photo-credit{position:absolute;right:10px;bottom:10px;z-index:2;color:#fff;}
-  .sp-photo-credit summary{cursor:pointer;list-style:none;display:grid;place-items:center;width:28px;height:28px;margin-left:auto;border:1px solid rgba(255,255,255,.62);border-radius:50%;background:rgba(34,49,42,.88);color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.2);font:800 12px/1 'Inter',sans-serif;backdrop-filter:blur(5px);}
-  .sp-photo-credit summary::-webkit-details-marker{display:none;}
-  .sp-photo-credit summary:hover,.sp-photo-credit summary:focus-visible{background:rgba(34,49,42,.98);border-color:#fff;}
-  .sp-photo-credit summary:focus-visible{outline:3px solid rgba(255,255,255,.45);outline-offset:2px;}
-  .sp-photo-credit__body{position:absolute;right:0;bottom:calc(100% + 8px);width:min(340px,calc(100vw - 48px));padding:10px 12px;border-radius:10px;background:rgba(34,49,42,.96);box-shadow:0 8px 24px rgba(0,0,0,.24);font-size:11px;line-height:1.5;color:#fff;}
-  .sp-photo-credit__body a{color:#fff;text-underline-offset:2px;}
+  .sp-photo-credit{position:absolute;right:10px;bottom:8px;z-index:2;max-width:calc(100% - 20px);color:#fff;font-size:12px;line-height:1.3;text-shadow:0 1px 2px rgba(0,0,0,.7);}
+  .sp-photo-credit__body{display:inline-block;padding:2px 8px;border-radius:6px;background:rgba(20,30,25,.35);}
+  .q-src{color:inherit;text-decoration:none;}
+  .q-src:hover,.q-src:focus-visible{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;}
   .sp-review-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:28px 0 0;padding-top:14px;border-top:1px solid var(--paper-line,#ddd);font-size:.8rem;color:var(--ink-soft,#666);}
   .sp-review-meta a{flex:none;color:var(--forest,#2E4034);font-weight:700;text-decoration:none;}
   .sp-review-meta a:hover{text-decoration:underline;}
@@ -182,10 +179,7 @@
     
   </div>
   
-  <figure class="sp-photo"><img class="sp-img" src="../images/trails/sentiero-del-trenino-tunnel.jpg" alt="The stone-arched portal of the old railway tunnel at St. Christina, dated 1915 and 1916, with its doors open onto the lit walkway." fetchpriority="high" decoding="async"><details class="sp-photo-credit">
-      <summary aria-label="Show photo credit" title="Photo credit">C</summary>
-      <div class="sp-photo-credit__body"><a href="https://commons.wikimedia.org/wiki/File:Portale_ex_galleria_ferroviaria_Santa_Cristina_Valgardena_-_lug_2020.jpg" rel="noopener nofollow">Portale ex galleria ferroviaria Santa Cristina Valgardena</a> by Vale93b <span aria-hidden="true">·</span> <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> <span aria-hidden="true">·</span> Cropped for display.</div>
-    </details></figure>
+  <figure class="sp-photo"><img class="sp-img" src="../images/trails/sentiero-del-trenino-tunnel.jpg" alt="The stone-arched portal of the old railway tunnel at St. Christina, dated 1915 and 1916, with its doors open onto the lit walkway." fetchpriority="high" decoding="async"><div class="sp-photo-credit"><div class="sp-photo-credit__body">Photo: <a class="q-src" href="https://commons.wikimedia.org/wiki/File:Portale_ex_galleria_ferroviaria_Santa_Cristina_Valgardena_-_lug_2020.jpg" rel="noopener nofollow">Vale93b</a> <span aria-hidden="true">·</span> <a class="q-src" href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a></div></div></figure>
   
   <p>A gentle one-way walk along the trackbed of the old Gröden valley railway, from Runggaditsch through Ortisei and St. Christina, past bronze sculptures, history boards and a lit former tunnel, to Plan in Selva. The official route lists 12.2 km and 454 m of ascent; the bus brings you back.</p>
 
@@ -220,16 +214,12 @@
     <p class="sp-daylight" hidden data-lat="46.5752019" data-lng="11.6452059" data-hours="3.5" data-template="Short days: sunset today is at {sunset}. To finish in daylight, set off by {start} at the latest; in a deep valley it gets dark sooner."></p>
     <ol class="sp-months" aria-label="Months of the year"><li class="sp-month sp-month--good" data-month="1"><span aria-hidden="true">J</span><span class="sp-vh">January: Recommended</span></li><li class="sp-month sp-month--good" data-month="2"><span aria-hidden="true">F</span><span class="sp-vh">February: Recommended</span></li><li class="sp-month sp-month--good" data-month="3"><span aria-hidden="true">M</span><span class="sp-vh">March: Recommended</span></li><li class="sp-month sp-month--good" data-month="4"><span aria-hidden="true">A</span><span class="sp-vh">April: Recommended</span></li><li class="sp-month sp-month--good" data-month="5"><span aria-hidden="true">M</span><span class="sp-vh">May: Recommended</span></li><li class="sp-month sp-month--good" data-month="6"><span aria-hidden="true">J</span><span class="sp-vh">June: Recommended</span></li><li class="sp-month sp-month--good" data-month="7"><span aria-hidden="true">J</span><span class="sp-vh">July: Recommended</span></li><li class="sp-month sp-month--good" data-month="8"><span aria-hidden="true">A</span><span class="sp-vh">August: Recommended</span></li><li class="sp-month sp-month--good" data-month="9"><span aria-hidden="true">S</span><span class="sp-vh">September: Recommended</span></li><li class="sp-month sp-month--good" data-month="10"><span aria-hidden="true">O</span><span class="sp-vh">October: Recommended</span></li><li class="sp-month sp-month--good" data-month="11"><span aria-hidden="true">N</span><span class="sp-vh">November: Recommended</span></li><li class="sp-month sp-month--good" data-month="12"><span aria-hidden="true">D</span><span class="sp-vh">December: Recommended</span></li></ol>
     <p class="sp-month-key" aria-hidden="true"><span class="sp-key sp-key--good"></span>Recommended</p>
-    <p>Recommended all year.</p>
-    <p class="sp-src">Source: <a href="https://www.valgardena.it/de/outdoor/base/outdoor/groedner-bahnweg-la-ferata-de-gherdeeina/810054758/" rel="noopener">Val Gardena tourist board</a>, read on 6 November 2026.</p>
+    <p><a class="q-src" href="https://www.valgardena.it/de/outdoor/base/outdoor/groedner-bahnweg-la-ferata-de-gherdeeina/810054758/" title="Source: Val Gardena tourist board, read on 6 November 2026." rel="noopener">Recommended all year.</a></p>
     
-    <p>In winter, 1.6 km of this walk is a ski run (Skiweg Skilift Nives - La Poza). Expect skiers there while the runs are open, usually from December to April (an estimate).</p>
-    <p class="sp-src">Read off the map (OpenStreetMap).</p>
-    <p>Winter sun: On the shortest day the sun reaches this walk for about 2 hours.</p>
-    <p class="sp-src">Worked out from the terrain alone (<a href="https://registry.opendata.aws/terrain-tiles/" rel="noopener">AWS Terrain Tiles</a>): trees, buildings and weather are not counted.</p>
+    <p>In winter, 1.6 km of this walk is a ski run (Skiweg Skilift Nives - La Poza). Expect skiers there while the runs are open, usually from December to April.</p>
+    <p>Winter sun: <a class="q-src" href="https://registry.opendata.aws/terrain-tiles/" title="Source: AWS Terrain Tiles" rel="noopener">On the shortest day the sun reaches this walk for about 2 hours.</a></p>
     <h3 class="sp-season-dog">For your dog</h3>
-    <p>December to February (an estimate): the roads and lanes on this walk may be salted when they ice over. Salt hurts dogs’ paws: check them after the walk and rinse them with warm water.</p>
-    <p class="sp-src">Source: <a href="https://www.provinz.bz.it/wetter/download/83200MS-Bozen-Bolzano-multiannual-LT-monthly-temperature.pdf" rel="noopener">Province of Bolzano weather service, Bozen station temperatures</a>, read on 10 November 2026. <a href="https://www.bundestieraerztekammer.de/presse/archiv/2014/PM_2_14_Wintertipps.pdf" rel="noopener">German Federal Chamber of Veterinarians</a>, read on 10 November 2026.</p>
+    <p><a class="q-src" href="https://www.provinz.bz.it/wetter/download/83200MS-Bozen-Bolzano-multiannual-LT-monthly-temperature.pdf" title="Source: Province of Bolzano weather service, Bozen station temperatures, read on 10 November 2026." rel="noopener">December to February: the roads and lanes on this walk may be salted when they ice over.</a> <a class="q-src" href="https://www.bundestieraerztekammer.de/presse/archiv/2014/PM_2_14_Wintertipps.pdf" title="Source: German Federal Chamber of Veterinarians, read on 10 November 2026." rel="noopener">Salt hurts dogs’ paws: check them after the walk and rinse them with warm water.</a></p>
   </section>
   <script>
   (function(){
@@ -244,6 +234,9 @@
       note.textContent = notes[m];
       if((box.getAttribute('data-season-warn') || '').charAt(m) === '1') note.classList.add('sp-season-now--warn');
       note.hidden = false;
+      // In a snowy month the note already says it; the range line would repeat it.
+      var range = box.querySelector('.sp-season-range');
+      if(range && (',' + range.getAttribute('data-snow-months') + ',').indexOf(',' + (m + 1) + ',') !== -1) range.hidden = true;
     }
   })();
   </script>
@@ -251,7 +244,7 @@
     <p>Runggaditsch, western edge of Ortisei (Streda Passua), start of the old railway promenade</p>
     <h2>How to follow this route</h2>
     <p><b>Directions:</b> No path number: follow the old railway line (La Ferata / Grödner Bahnweg), marked by history boards, from Runggaditsch through Ortisei and St. Christina to Plan in Selva.</p>
-    <p class="sp-route-source">We wrote these directions from the official route information and checked them against the map. On the walk, follow the line on the map and the local signs.</p>
+    <p class="sp-route-source">Follow the line on the map and the local signs.</p>
     <h2><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none;vertical-align:-2.5px;margin-right:2px;"><path d="M12 3c3 3.6 4.8 6.3 4.8 8.8a4.8 4.8 0 11-9.6 0C7.2 9.3 9 6.6 12 3z" fill="#378ADD"></path></svg> Water on trail</h2>
     <ul><li>km 2.4 · Ortisei, Purger fountain</li><li>km 2.9 · Ortisei drinking water</li><li>km 3.4 · Ortisei drinking fountain</li><li>km 5.9 · St. Christina drinking fountain</li><li>km 6.8 · St. Christina drinking fountain</li><li>km 7.5 · St. Christina drinking fountain</li><li>km 9.2 · La Poza, Selva</li><li>km 9.7 · Selva promenade</li><li>km 10.6 · Col da Lech, Selva</li><li>km 11.7 · Selva drinking fountain</li></ul>
     
@@ -266,7 +259,7 @@
          every trail against a medium dog for a reader who has not added one,
          and says plainly that is what it has done. Denying the answer and
          asking for an account first made a signup the price of finding out. -->
-    <p>The trail rating above describes the mountain, and it's the same for every dog. How it suits <em>yours</em> depends on their build, age and health. <a href="../trail.html?id=sentiero-del-trenino">See this route's match</a> — scored for a medium dog until you add your own, free and in a minute.</p>
+    <p>The rating above is for the trail itself. <a href="../trail.html?id=sentiero-del-trenino">See how it suits your dog</a>.</p>
     </div>
     <script>
     (function(){

@@ -565,7 +565,7 @@ describe('trail page map controls', () => {
     expect(blueprint).toContain('aroundGrid.innerHTML = routeRefMarkup ? renderCards([routeCard])');
     expect(blueprint).toContain("'<div class=\"s\"><p><b>' + tx('Trail numbers:') + '</b> ' + tx('No verified numbered sequence is currently recorded for this route.");
     expect(blueprint).toContain('? `${routeBadges}<div class="s">${guidanceSteps ? `<p class="td2-route-badge">');
-    expect(blueprint).toContain('guidanceLines.map(([label, text]) => label === \'Start\'');
+    expect(blueprint).toContain('.map(([label, text]) => label === \'Start\'');
     expect(blueprint).not.toContain('does not publish a usable trail number or numbered switch');
     expect(html).toContain('.td2-route-ref{display:inline-flex;');
     expect(html).toContain('.td2-route-switch-list{display:grid;');
@@ -645,7 +645,7 @@ describe('trail page map controls', () => {
     const blueprint = fs.readFileSync(path.join(__dirname, 'trail-blueprint.js'), 'utf8');
 
     expect(blueprint).toContain(".replace(/\\s*(?:—|--)+\\s*/g, '. ')");
-    expect(blueprint).toContain('descEl.textContent = cardCopy(trailWords(t.desc))');
+    expect(blueprint).toContain('descEl.textContent = cardCopy(readerWords(t.desc))');
     expect(blueprint).not.toContain('is warm, walk early');
   });
 

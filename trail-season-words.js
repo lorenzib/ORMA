@@ -183,9 +183,9 @@
   const DOG_SEASON_SENTENCES = {
     caterpillars: '{range}: pine processionary caterpillars come down from the pines below about {alt} m, and they are a danger to dogs. Keep your dog away from pines and from the caterpillars.',
     ticks: '{range}: ticks in the woods below about {alt} m, most of all from late May to mid-June. Check your dog after the walk.',
-    cows: '{range} (an estimate): cows may be out on the pastures. Keep your dog close and give the herds a wide berth.',
+    cows: '{range}: cows may be out on the pastures. Keep your dog close and give the herds a wide berth.',
     heat: '{range}: the valleys are hot, with average daily highs of about 30 °C in Bozen. Dogs bear heat badly: walk early in the morning or in the evening, and carry water.',
-    salt: '{range} (an estimate): the roads and lanes on this walk may be salted when they ice over. Salt hurts dogs’ paws: check them after the walk and rinse them with warm water.',
+    salt: '{range}: the roads and lanes on this walk may be salted when they ice over. Salt hurts dogs’ paws: check them after the walk and rinse them with warm water.',
   };
   const DOG_SEASON_ALT = { caterpillars: 1400, ticks: 1200 };
   // [3,4,5,6] -> "March to June"; the risks' months are one run each, and a
@@ -206,6 +206,38 @@
     return ((season && season.dogSeasons) || [])
       .filter(risk => DOG_SEASON_TAGS[risk.kind] && risk.months.includes(month))
       .map(risk => ({ kind: risk.kind, label: tx(DOG_SEASON_TAGS[risk.kind]) }));
+  }
+
+  // A line and the pages it rests on, for quiet links (4 Dec): no "Source:"
+  // line under the text; each sentence links to one source, in order, and the
+  // source's name and date sit in the link's title. More sources than
+  // sentences: the last sentence carries the rest in its title.
+  // Returns [{ text, url, title }]; url '' for a sentence with no source.
+  function sourceTitle(source) {
+    if (!source) return '';
+    const before = String(source.before || '').trim();
+    const label = String(source.label || '').trim();
+    const after = String(source.after || '').trim();
+    const head = before && !/^source:?$/i.test(before) ? before + ' ' : tx('Source:') + ' ';
+    return (head + label + (after.startsWith(',') ? after : (after ? ' ' + after : ''))).trim();
+  }
+  function quietLinks(line, sources) {
+    const text = String(line || '');
+    const list = (sources || []).filter(source => source && /^https?:\/\//.test(source.url || ''));
+    const parts = text.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)\s*|\S[\s\S]*$/g) || [text];
+    const merged = [];
+    // "1.5 m" and "St. Ulrich" are not sentence ends: a piece that does not
+    // end in a full stop and space joins the next.
+    for (const part of parts) {
+      if (merged.length && !/[.!?]\s+$/.test(merged[merged.length - 1])) merged[merged.length - 1] += part;
+      else merged.push(part);
+    }
+    return merged.map((part, index) => {
+      const own = list[index];
+      if (!own) return { text: part, url: '', title: '' };
+      const rest = index === merged.length - 1 ? list.slice(index) : [own];
+      return { text: part, url: own.url, title: rest.map(sourceTitle).join(' ') };
+    });
   }
 
   function describe(season, formatNumber) {
@@ -327,7 +359,7 @@
       out.winter.push(tx(KIND_SENTENCES[use.kind], { km: fmt(use.km), names }));
     }
     if (out.winter.length) {
-      out.winterNote = tx('Expect skiers there while the runs are open, usually from December to April (an estimate).');
+      out.winterNote = tx('Expect skiers there while the runs are open, usually from December to April.');
       out.winterSource = tx('Read off the map (OpenStreetMap).');
     }
     out.dogSeasons = ((season.dogSeasons) || []).map(risk => ({
@@ -543,7 +575,7 @@
     return now.concat(later);
   }
 
-  const api = { MONTH_NAMES, WINTER_SPORT_MONTHS, WINTER_WALK_MONTHS, HIGH_MOUNTAIN_M, monthName, monthRange, dayMonth, liftLine, roadLine, hutLine, describe, nowNote, bestMonths, outOfSeason, hiddenThisMonth, bestTime, bestRange, seasonFit, backInSeason, cameBackThisMonth, outOfSeasonTag, seasonChip, inSeasonFirst, DOG_SEASON_TAGS, dogSeasonsNow, WINTER_SUN_MONTHS, SUNNY_WINTER_HOURS, SHADY_WINTER_HOURS, winterSunTag, winterSunLine };
+  const api = { quietLinks, sourceTitle, MONTH_NAMES, WINTER_SPORT_MONTHS, WINTER_WALK_MONTHS, HIGH_MOUNTAIN_M, monthName, monthRange, dayMonth, liftLine, roadLine, hutLine, describe, nowNote, bestMonths, outOfSeason, hiddenThisMonth, bestTime, bestRange, seasonFit, backInSeason, cameBackThisMonth, outOfSeasonTag, seasonChip, inSeasonFirst, DOG_SEASON_TAGS, dogSeasonsNow, WINTER_SUN_MONTHS, SUNNY_WINTER_HOURS, SHADY_WINTER_HOURS, winterSunTag, winterSunLine };
   global.DoloPawsTrailSeasonWords = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

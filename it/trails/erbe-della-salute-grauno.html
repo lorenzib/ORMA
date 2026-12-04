@@ -86,13 +86,10 @@
   .sp-photo{position:relative;width:480px;max-width:100%;aspect-ratio:8/5;margin:6px 0 14px;overflow:hidden;border-radius:12px;}
   .sp-photo picture{display:block;height:100%;}
   .sp-photo .sp-img{width:100%;height:100%;max-height:none;margin:0;}
-  .sp-photo-credit{position:absolute;right:10px;bottom:10px;z-index:2;color:#fff;}
-  .sp-photo-credit summary{cursor:pointer;list-style:none;display:grid;place-items:center;width:28px;height:28px;margin-left:auto;border:1px solid rgba(255,255,255,.62);border-radius:50%;background:rgba(34,49,42,.88);color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.2);font:800 12px/1 'Inter',sans-serif;backdrop-filter:blur(5px);}
-  .sp-photo-credit summary::-webkit-details-marker{display:none;}
-  .sp-photo-credit summary:hover,.sp-photo-credit summary:focus-visible{background:rgba(34,49,42,.98);border-color:#fff;}
-  .sp-photo-credit summary:focus-visible{outline:3px solid rgba(255,255,255,.45);outline-offset:2px;}
-  .sp-photo-credit__body{position:absolute;right:0;bottom:calc(100% + 8px);width:min(340px,calc(100vw - 48px));padding:10px 12px;border-radius:10px;background:rgba(34,49,42,.96);box-shadow:0 8px 24px rgba(0,0,0,.24);font-size:11px;line-height:1.5;color:#fff;}
-  .sp-photo-credit__body a{color:#fff;text-underline-offset:2px;}
+  .sp-photo-credit{position:absolute;right:10px;bottom:8px;z-index:2;max-width:calc(100% - 20px);color:#fff;font-size:12px;line-height:1.3;text-shadow:0 1px 2px rgba(0,0,0,.7);}
+  .sp-photo-credit__body{display:inline-block;padding:2px 8px;border-radius:6px;background:rgba(20,30,25,.35);}
+  .q-src{color:inherit;text-decoration:none;}
+  .q-src:hover,.q-src:focus-visible{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;}
   .sp-review-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:28px 0 0;padding-top:14px;border-top:1px solid var(--paper-line,#ddd);font-size:.8rem;color:var(--ink-soft,#666);}
   .sp-review-meta a{flex:none;color:var(--forest,#2E4034);font-weight:700;text-decoration:none;}
   .sp-review-meta a:hover{text-decoration:underline;}
@@ -185,10 +182,7 @@
     
   </div>
   
-  <figure class="sp-photo"><img class="sp-img" src="../../images/trails/cembra-erbe-della-salute-church.jpg" alt="La chiara chiesa di San Martino a Grauno con lampioni e pilastri di pietra del cancello davanti, una stradina acciottolata e colline boscose sotto un grigio cielo estivo" fetchpriority="high" decoding="async"><details class="sp-photo-credit">
-      <summary aria-label="Mostra i crediti della foto" title="Crediti foto">C</summary>
-      <div class="sp-photo-credit__body"><a href="https://commons.wikimedia.org/wiki/File:Grauno_-_Chiesa_di_san_Martino_02.JPG" rel="noopener nofollow">San Martino</a> di Syrio <span aria-hidden="true">·</span> <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> <span aria-hidden="true">·</span> Ritagliata per la visualizzazione.</div>
-    </details></figure>
+  <figure class="sp-photo"><img class="sp-img" src="../../images/trails/cembra-erbe-della-salute-church.jpg" alt="La chiara chiesa di San Martino a Grauno con lampioni e pilastri di pietra del cancello davanti, una stradina acciottolata e colline boscose sotto un grigio cielo estivo" fetchpriority="high" decoding="async"><div class="sp-photo-credit"><div class="sp-photo-credit__body">Foto: <a class="q-src" href="https://commons.wikimedia.org/wiki/File:Grauno_-_Chiesa_di_san_Martino_02.JPG" rel="noopener nofollow">Syrio</a> <span aria-hidden="true">·</span> <a class="q-src" href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a></div></div></figure>
   
   <p>Un breve anello intorno al paese di Grauno, oltre la chiesa e attraverso i boschi dove crescono le erbe officinali. L'APT indica 2,1 km e 100 m di dislivello in salita.</p>
 
@@ -221,19 +215,14 @@
     <p class="sp-daylight" hidden data-lat="46.23037" data-lng="11.297081" data-hours="1" data-template="Giornate corte: oggi il sole tramonta alle {sunset}. Per finire con la luce, parti entro le {start}; in una valle stretta fa buio prima."></p>
     <ol class="sp-months" aria-label="Mesi dell’anno"><li class="sp-month sp-month--off" data-month="1"><span aria-hidden="true">G</span><span class="sp-vh">gennaio: Fuori stagione</span></li><li class="sp-month sp-month--off" data-month="2"><span aria-hidden="true">F</span><span class="sp-vh">febbraio: Fuori stagione</span></li><li class="sp-month sp-month--off" data-month="3"><span aria-hidden="true">M</span><span class="sp-vh">marzo: Fuori stagione</span></li><li class="sp-month sp-month--good" data-month="4"><span aria-hidden="true">A</span><span class="sp-vh">aprile: Consigliato</span></li><li class="sp-month sp-month--good" data-month="5"><span aria-hidden="true">M</span><span class="sp-vh">maggio: Consigliato</span></li><li class="sp-month sp-month--good" data-month="6"><span aria-hidden="true">G</span><span class="sp-vh">giugno: Consigliato</span></li><li class="sp-month sp-month--good" data-month="7"><span aria-hidden="true">L</span><span class="sp-vh">luglio: Consigliato</span></li><li class="sp-month sp-month--good" data-month="8"><span aria-hidden="true">A</span><span class="sp-vh">agosto: Consigliato</span></li><li class="sp-month sp-month--good" data-month="9"><span aria-hidden="true">S</span><span class="sp-vh">settembre: Consigliato</span></li><li class="sp-month sp-month--good" data-month="10"><span aria-hidden="true">O</span><span class="sp-vh">ottobre: Consigliato</span></li><li class="sp-month sp-month--good" data-month="11"><span aria-hidden="true">N</span><span class="sp-vh">novembre: Consigliato</span></li><li class="sp-month sp-month--off" data-month="12"><span aria-hidden="true">D</span><span class="sp-vh">dicembre: Fuori stagione</span></li></ol>
     <p class="sp-month-key" aria-hidden="true"><span class="sp-key sp-key--good"></span>Consigliato <span class="sp-key sp-key--off"></span>Fuori stagione</p>
-    <p>Consigliato tra aprile e novembre.</p>
-    <p class="sp-src">Fonte: <a href="https://www.outdooractive.com/it/r/801012170" rel="noopener">Outdooractive</a>, consultata il 6 novembre 2026.</p>
+    <p><a class="q-src" href="https://www.outdooractive.com/it/r/801012170" title="Fonte: Outdooractive, consultata il 6 novembre 2026." rel="noopener">Consigliato tra aprile e novembre.</a></p>
     
     
-    <p>Sole d’inverno: Nel giorno più corto dell’anno il sole raggiunge questo percorso per circa 6,5 ore.</p>
-    <p class="sp-src">Calcolato solo dal terreno (<a href="https://registry.opendata.aws/terrain-tiles/" rel="noopener">AWS Terrain Tiles</a>): alberi, edifici e meteo non sono considerati.</p>
+    <p>Sole d’inverno: <a class="q-src" href="https://registry.opendata.aws/terrain-tiles/" title="Fonte: AWS Terrain Tiles" rel="noopener">Nel giorno più corto dell’anno il sole raggiunge questo percorso per circa 6,5 ore.</a></p>
     <h3 class="sp-season-dog">Per il tuo cane</h3>
-    <p>Da marzo ad aprile: sotto i 1400 m circa i bruchi della processionaria scendono dai pini e sono un pericolo per i cani. Tieni il cane lontano dai pini e dai bruchi.</p>
-    <p class="sp-src">Fonte: <a href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/167631" rel="noopener">Provincia di Trento, Servizio foreste</a>, consultata il 9 novembre 2026.</p>
-    <p>Da marzo a giugno: zecche nei boschi sotto i 1200 m circa, soprattutto da fine maggio a metà giugno. Controlla il cane dopo la camminata.</p>
-    <p class="sp-src">Fonte: <a href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/186846" rel="noopener">Provincia di Trento e Fondazione Edmund Mach</a>, consultata il 9 novembre 2026.</p>
-    <p>Da dicembre a febbraio (una stima): le strade di questa passeggiata possono essere salate quando ghiacciano. Il sale fa male alle zampe dei cani: controllale dopo la passeggiata e sciacquale con acqua tiepida.</p>
-    <p class="sp-src">Fonte: <a href="https://www.provinz.bz.it/wetter/download/83200MS-Bozen-Bolzano-multiannual-LT-monthly-temperature.pdf" rel="noopener">Province of Bolzano weather service, Bozen station temperatures</a>, consultata il 10 novembre 2026. <a href="https://www.bundestieraerztekammer.de/presse/archiv/2014/PM_2_14_Wintertipps.pdf" rel="noopener">German Federal Chamber of Veterinarians</a>, consultata il 10 novembre 2026.</p>
+    <p><a class="q-src" href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/167631" title="Fonte: Provincia di Trento, Servizio foreste, consultata il 9 novembre 2026." rel="noopener">Da marzo ad aprile: sotto i 1400 m circa i bruchi della processionaria scendono dai pini e sono un pericolo per i cani.</a> Tieni il cane lontano dai pini e dai bruchi.</p>
+    <p><a class="q-src" href="https://www.ufficiostampa.provincia.tn.it/content/view/pdf/186846" title="Fonte: Provincia di Trento e Fondazione Edmund Mach, consultata il 9 novembre 2026." rel="noopener">Da marzo a giugno: zecche nei boschi sotto i 1200 m circa, soprattutto da fine maggio a metà giugno.</a> Controlla il cane dopo la camminata.</p>
+    <p><a class="q-src" href="https://www.provinz.bz.it/wetter/download/83200MS-Bozen-Bolzano-multiannual-LT-monthly-temperature.pdf" title="Fonte: Province of Bolzano weather service, Bozen station temperatures, consultata il 10 novembre 2026." rel="noopener">Da dicembre a febbraio: le strade di questa passeggiata possono essere salate quando ghiacciano.</a> <a class="q-src" href="https://www.bundestieraerztekammer.de/presse/archiv/2014/PM_2_14_Wintertipps.pdf" title="Fonte: German Federal Chamber of Veterinarians, consultata il 10 novembre 2026." rel="noopener">Il sale fa male alle zampe dei cani: controllale dopo la passeggiata e sciacquale con acqua tiepida.</a></p>
   </section>
   <script>
   (function(){
@@ -248,17 +237,19 @@
       note.textContent = notes[m];
       if((box.getAttribute('data-season-warn') || '').charAt(m) === '1') note.classList.add('sp-season-now--warn');
       note.hidden = false;
+      // In a snowy month the note already says it; the range line would repeat it.
+      var range = box.querySelector('.sp-season-range');
+      if(range && (',' + range.getAttribute('data-snow-months') + ',').indexOf(',' + (m + 1) + ',') !== -1) range.hidden = true;
     }
   })();
   </script>
     <h2><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none;vertical-align:-2.5px;margin-right:2px;"><path d="M7 21V4" stroke="#2E4034" stroke-width="2" stroke-linecap="round"></path><path d="M7 5h10l-2.4 3.5L17 12H7z" fill="#E24B4A"></path></svg> Da dove partire</h2>
     <p>Grauno (Centro servizi Castelet, in cima al paese), la partenza indicata dall'APT</p>
     <h2>Come seguire questo percorso</h2>
-    <p class="sp-route-badge">Questa passeggiata non ha un numero di sentiero proprio: segui questi punti di riferimento</p>
+    <p class="sp-route-badge">Segui questi punti di riferimento</p>
     <p><b>Partenza:</b> Parti dal parcheggio vicino al centro servizi Castelet in cima a Grauno, la partenza indicata dall'ente turistico.</p>
-    <style>.sp-route-badge{display:inline-block;margin:6px 0 2px;padding:3px 10px;border-radius:8px;background:#FBF1DC;color:#6B4A12;font-size:13px;}.sp-route-steps{display:grid;gap:8px;margin:10px 0;padding-left:22px;}.sp-route-steps li::marker{color:#B54835;font-weight:800;}.sp-route-step-from{color:#657369;font-size:12px;white-space:nowrap;}</style>
-    <ol class="sp-route-steps"><li>Dal parcheggio vicino al centro servizi Castelet, cammina verso la chiesa e sali per la stradina acciottolata.</li><li>Seguendo le indicazioni per Capriana, prendi la prima strada pianeggiante nel bosco.</li><li>Prosegui finché incontri un sentiero che scende nel bosco di nuovo verso Grauno.</li><li>Continua lungo Via Orti fino alla rotatoria in fondo al paese, vicino al cimitero, e da lì risali fino alla partenza.</li></ol>
-    <p class="sp-route-credit">Indicazioni: <a href="https://www.visitfiemme.it/it/activity/le-erbe-della-salute_63414" rel="noopener">Fiemme and Cembra tourist board</a>, verificato il 29 ottobre 2026.</p>
+    <style>.sp-route-badge{display:inline-block;margin:6px 0 2px;padding:3px 10px;border-radius:8px;background:#FBF1DC;color:#6B4A12;font-size:13px;}.sp-route-steps{display:grid;gap:8px;margin:10px 0;padding-left:22px;}.sp-route-steps li::marker{color:#B54835;font-weight:800;}</style>
+    <ol class="sp-route-steps"><li><a class="q-src" href="https://www.visitfiemme.it/it/activity/le-erbe-della-salute_63414" title="Indicazioni: Fiemme and Cembra tourist board, verificate il 29 ottobre 2026." rel="noopener">Dal parcheggio vicino al centro servizi Castelet, cammina verso la chiesa e sali per la stradina acciottolata.</a></li><li><a class="q-src" href="https://www.visitfiemme.it/it/activity/le-erbe-della-salute_63414" title="Indicazioni: Fiemme and Cembra tourist board, verificate il 29 ottobre 2026." rel="noopener">Seguendo le indicazioni per Capriana, prendi la prima strada pianeggiante nel bosco.</a></li><li><a class="q-src" href="https://www.visitfiemme.it/it/activity/le-erbe-della-salute_63414" title="Indicazioni: Fiemme and Cembra tourist board, verificate il 29 ottobre 2026." rel="noopener">Prosegui finché incontri un sentiero che scende nel bosco di nuovo verso Grauno.</a></li><li><a class="q-src" href="https://www.visitfiemme.it/it/activity/le-erbe-della-salute_63414" title="Indicazioni: Fiemme and Cembra tourist board, verificate il 29 ottobre 2026." rel="noopener">Continua lungo Via Orti fino alla rotatoria in fondo al paese, vicino al cimitero, e da lì risali fino alla partenza.</a></li></ol>
     <h2><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none;vertical-align:-2.5px;margin-right:2px;"><path d="M12 3c3 3.6 4.8 6.3 4.8 8.8a4.8 4.8 0 11-9.6 0C7.2 9.3 9 6.6 12 3z" fill="#378ADD"></path></svg> Acqua sul sentiero</h2>
     <ul><li>km 0 · Fontanella alla partenza</li></ul>
     
@@ -273,7 +264,7 @@
          every trail against a medium dog for a reader who has not added one,
          and says plainly that is what it has done. Denying the answer and
          asking for an account first made a signup the price of finding out. -->
-    <p>La valutazione qui sopra descrive la montagna ed è la stessa per ogni cane. Quanto sia adatto al <em>tuo</em> dipende da corporatura, età e salute. <a href="../../trail.html?id=erbe-della-salute-grauno">Vedi la compatibilità di questo percorso</a>: è calcolata per un cane di taglia media finché non aggiungi il tuo, gratis e in un minuto.</p>
+    <p>La valutazione qui sopra riguarda il sentiero in sé. <a href="../../trail.html?id=erbe-della-salute-grauno">Guarda come si adatta al tuo cane</a>.</p>
     </div>
     <script>
     (function(){

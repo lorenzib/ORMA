@@ -8159,7 +8159,7 @@ function effectiveOverrides(profile, adjustOverride){
     }
     return mapped
       ? { ok: true, title: tx('Water'), detail: tx('A reviewed water point is listed on this route. Seasonal availability can change, so bring a backup supply.') }
-      : { ok: false, title: tx('Water'), detail: tx('No water on the way. Carry about 0.5 l per 10 kg of dog on a warm day.') };
+      : { ok: false, title: tx('Water'), detail: tx('No water on the way. Carry about 0.5 l per 10 kg of dog.') };
   }
 
   // The walk-day forecast, read by the same rule the score uses, so this
@@ -16441,7 +16441,7 @@ function initTrailReports(map, trail){
 
   // Printed under the sentence by both renderers, so the app and the page
   // say the same thing about where it came from.
-  const AUDIT_DIRECTIONS_NOTE = 'We wrote these directions from the official route information and checked them against the map. On the walk, follow the line on the map and the local signs.';
+  const AUDIT_DIRECTIONS_NOTE = 'Follow the line on the map and the local signs.';
 
   const api = {
     forTrail,
@@ -16591,7 +16591,7 @@ function initTrailReports(map, trail){
     return match ? `${Number(match[3])} ${monthName(Number(match[2]) - 1)} ${match[1]}` : '';
   }
 
-  const STEPS_BADGE = 'This walk has no trail number of its own: follow these landmarks';
+  const STEPS_BADGE = 'Follow these landmarks';
 
   /**
    * A walk with no trail numbers, given turn by turn (OPERATING_STANDARD.md,
@@ -16623,10 +16623,15 @@ function initTrailReports(map, trail){
     // appear when a walk mixes sources and a reader needs to tell them apart.
     const mixed = used.length > 1;
     return {
-      badge: tx('This walk has no trail number of its own: follow these landmarks'),
+      badge: tx('Follow these landmarks'),
       steps: steps.map(step => ({
         text: String(step.text).trim(),
         tags: mixed ? [...new Set(step.from.map(index => String(sources[index].tag).trim()))] : [],
+        // The step's first source, for a quiet link on the step itself.
+        source: {
+          url: sources[step.from[0]].url,
+          title: tx('Directions: {source}, checked {date}.', { source: creditName(sources[step.from[0]]), date: readOn(sources[step.from[0]].reviewedAt) }),
+        },
       })),
       // One short line per source: `${before}${label}${after}`, the label
       // linked. The label is who published the directions, not the title of
@@ -16652,8 +16657,69 @@ function initTrailReports(map, trail){
     return source.tag === 'map' || !authority ? String(source.label).trim() : authority;
   }
 
-  const api = { SOURCES, STEPS_BADGE, splitSources, landmarkSteps };
+  // The start line and the first step often say the same walk-in twice
+  // ("walk 330 m west along Leitlergasse…" in both). When they share a
+  // distance, the step says it and the start line goes.
+  function startRepeatsFirstStep(start, stepped) {
+    const first = stepped && stepped.steps && stepped.steps[0] ? String(stepped.steps[0].text) : '';
+    const figures = text => (String(text || '').match(/\b\d[\d,.]*\s?k?m\b/g) || []).map(f => f.replace(/\s/g, ''));
+    const inFirst = new Set(figures(first));
+    return figures(start).some(figure => inFirst.has(figure));
+  }
+
+  const api = { SOURCES, STEPS_BADGE, splitSources, landmarkSteps, startRepeatsFirstStep };
   global.DoloPawsRouteGuidanceSources = api;
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+;
+
+// ---- trail-reader-voice.js ----
+(function (global) {
+  'use strict';
+
+  // A walk's own words, as a reader gets them (4 Dec). The record keeps how
+  // ORMA knows each fact -- "as measured by ORMA", "Rodeneck publishes no dog
+  // regulation of its own, so the national rule applies" -- because audits
+  // read it. A walker wants the fact: "5.3 km, about 250 m of up and down",
+  // "Dogs: a lead of at most 1.5 m and a muzzle carried." Applied where the
+  // description and tips are printed, in English and in Italian.
+
+  // "…, so the national rule applies (ordinance…): a lead of at most 1.5 m…"
+  // as the opening of a sentence. "St. Ulrich" keeps its full stop.
+  const EN_RULE = /(^|[.!?]\s+|\n)((?:[^.\n]|\b(?:St|Sta|S)\.\s)*?),? so the national rule applies(?: there)?(?: \([^)]*\))?: (?:Italian national rule \([^)]*\): )?(\S)/g;
+  const IT_RULE = /(^|[.!?]\s+|\n)((?:[^.\n]|\b(?:S|St)\.\s)*?),? quindi vale la norma nazionale(?: \([^)]*\))?: (\S)/g;
+
+  function ruleSentence(lead, first, dogs) {
+    // "keep your dog on a lead…" / "tieni il cane…" already reads as advice.
+    return (match, start, before, letter, offset, whole) => {
+      const rest = whole.slice(offset + match.length - 1);
+      if (/^(keep|tieni|dogs\b|i cani)/i.test(rest)) return start + letter.toUpperCase();
+      return start + dogs + letter;
+    };
+  }
+
+  function clean(text, lang) {
+    if (typeof text !== 'string' || !text) return text;
+    let out = text;
+    if (lang === 'it') {
+      out = out
+        .replace(/Nessun dato ufficiale:\s*/g, '')
+        .replace(/,?\s*misurat[ioae] da ORMA(?:\s*\([^)]*\))?/g, '')
+        .replace(IT_RULE, ruleSentence(null, null, 'Cani: '))
+        .replace(/Cani: guinzaglio((?:[^.]|\.\d)*?) e museruola al seguito/g, 'Tieni il cane al guinzaglio$1 e porta la museruola')
+        .replace(/Cani: guinzaglio/g, 'Tieni il cane al guinzaglio');
+    } else {
+      out = out
+        .replace(/No official figures?:\s*/g, '')
+        .replace(/,?\s*as measured by ORMA(?:\s*\([^)]*\))?/g, '')
+        .replace(EN_RULE, ruleSentence(null, null, 'Dogs: '))
+        .replace(/Dogs: a lead of((?:[^.]|\.\d)*?)(,?) and a muzzle carried/g, 'Keep your dog on a lead of$1$2 and carry a muzzle');
+    }
+    return out.replace(/ {2,}/g, ' ').replace(/(^|[.!?]\s+)([a-zà-ü])/g, (m, lead, letter) => lead + letter.toUpperCase());
+  }
+
+  const api = { clean };
+  global.DoloPawsReaderVoice = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
 ;
@@ -17083,9 +17149,9 @@ function initTrailReports(map, trail){
   const DOG_SEASON_SENTENCES = {
     caterpillars: '{range}: pine processionary caterpillars come down from the pines below about {alt} m, and they are a danger to dogs. Keep your dog away from pines and from the caterpillars.',
     ticks: '{range}: ticks in the woods below about {alt} m, most of all from late May to mid-June. Check your dog after the walk.',
-    cows: '{range} (an estimate): cows may be out on the pastures. Keep your dog close and give the herds a wide berth.',
+    cows: '{range}: cows may be out on the pastures. Keep your dog close and give the herds a wide berth.',
     heat: '{range}: the valleys are hot, with average daily highs of about 30 °C in Bozen. Dogs bear heat badly: walk early in the morning or in the evening, and carry water.',
-    salt: '{range} (an estimate): the roads and lanes on this walk may be salted when they ice over. Salt hurts dogs’ paws: check them after the walk and rinse them with warm water.',
+    salt: '{range}: the roads and lanes on this walk may be salted when they ice over. Salt hurts dogs’ paws: check them after the walk and rinse them with warm water.',
   };
   const DOG_SEASON_ALT = { caterpillars: 1400, ticks: 1200 };
   // [3,4,5,6] -> "March to June"; the risks' months are one run each, and a
@@ -17106,6 +17172,38 @@ function initTrailReports(map, trail){
     return ((season && season.dogSeasons) || [])
       .filter(risk => DOG_SEASON_TAGS[risk.kind] && risk.months.includes(month))
       .map(risk => ({ kind: risk.kind, label: tx(DOG_SEASON_TAGS[risk.kind]) }));
+  }
+
+  // A line and the pages it rests on, for quiet links (4 Dec): no "Source:"
+  // line under the text; each sentence links to one source, in order, and the
+  // source's name and date sit in the link's title. More sources than
+  // sentences: the last sentence carries the rest in its title.
+  // Returns [{ text, url, title }]; url '' for a sentence with no source.
+  function sourceTitle(source) {
+    if (!source) return '';
+    const before = String(source.before || '').trim();
+    const label = String(source.label || '').trim();
+    const after = String(source.after || '').trim();
+    const head = before && !/^source:?$/i.test(before) ? before + ' ' : tx('Source:') + ' ';
+    return (head + label + (after.startsWith(',') ? after : (after ? ' ' + after : ''))).trim();
+  }
+  function quietLinks(line, sources) {
+    const text = String(line || '');
+    const list = (sources || []).filter(source => source && /^https?:\/\//.test(source.url || ''));
+    const parts = text.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)\s*|\S[\s\S]*$/g) || [text];
+    const merged = [];
+    // "1.5 m" and "St. Ulrich" are not sentence ends: a piece that does not
+    // end in a full stop and space joins the next.
+    for (const part of parts) {
+      if (merged.length && !/[.!?]\s+$/.test(merged[merged.length - 1])) merged[merged.length - 1] += part;
+      else merged.push(part);
+    }
+    return merged.map((part, index) => {
+      const own = list[index];
+      if (!own) return { text: part, url: '', title: '' };
+      const rest = index === merged.length - 1 ? list.slice(index) : [own];
+      return { text: part, url: own.url, title: rest.map(sourceTitle).join(' ') };
+    });
   }
 
   function describe(season, formatNumber) {
@@ -17227,7 +17325,7 @@ function initTrailReports(map, trail){
       out.winter.push(tx(KIND_SENTENCES[use.kind], { km: fmt(use.km), names }));
     }
     if (out.winter.length) {
-      out.winterNote = tx('Expect skiers there while the runs are open, usually from December to April (an estimate).');
+      out.winterNote = tx('Expect skiers there while the runs are open, usually from December to April.');
       out.winterSource = tx('Read off the map (OpenStreetMap).');
     }
     out.dogSeasons = ((season.dogSeasons) || []).map(risk => ({
@@ -17443,7 +17541,7 @@ function initTrailReports(map, trail){
     return now.concat(later);
   }
 
-  const api = { MONTH_NAMES, WINTER_SPORT_MONTHS, WINTER_WALK_MONTHS, HIGH_MOUNTAIN_M, monthName, monthRange, dayMonth, liftLine, roadLine, hutLine, describe, nowNote, bestMonths, outOfSeason, hiddenThisMonth, bestTime, bestRange, seasonFit, backInSeason, cameBackThisMonth, outOfSeasonTag, seasonChip, inSeasonFirst, DOG_SEASON_TAGS, dogSeasonsNow, WINTER_SUN_MONTHS, SUNNY_WINTER_HOURS, SHADY_WINTER_HOURS, winterSunTag, winterSunLine };
+  const api = { quietLinks, sourceTitle, MONTH_NAMES, WINTER_SPORT_MONTHS, WINTER_WALK_MONTHS, HIGH_MOUNTAIN_M, monthName, monthRange, dayMonth, liftLine, roadLine, hutLine, describe, nowNote, bestMonths, outOfSeason, hiddenThisMonth, bestTime, bestRange, seasonFit, backInSeason, cameBackThisMonth, outOfSeasonTag, seasonChip, inSeasonFirst, DOG_SEASON_TAGS, dogSeasonsNow, WINTER_SUN_MONTHS, SUNNY_WINTER_HOURS, SHADY_WINTER_HOURS, winterSunTag, winterSunLine };
   global.DoloPawsTrailSeasonWords = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -19370,20 +19468,24 @@ function renderTrail(t){
         // Creative Commons requires the creator and the licence, not just a link to
         // the source. The static generator already renders both; a trail served
         // only by this dynamic page must not be credited more thinly.
-        if(credit.url){
+        // "Photo: Martin Kraft · CC BY-SA 4.0" (4 Dec): the name links to the
+        // photo's page and the licence to its terms, both as quiet links that
+        // read as text. The creator and the licence stay, as the licence asks.
+        const quiet=(href,text,rel)=>{
           const link=document.createElement('a');
-          link.href=credit.url;link.target='_blank';link.rel='noopener nofollow';link.textContent=credit.label;
-          creditText.appendChild(link);
-        }else creditText.appendChild(document.createTextNode(credit.label));
+          link.href=href;link.target='_blank';link.rel=rel;link.className='q-src';link.textContent=text;
+          return link;
+        };
         if(t.imageCreator && !credit.isIllustration){
-          creditText.appendChild(document.createTextNode(' ' + tx('by {creator}', { creator: t.imageCreator })));
-        }
+          creditText.appendChild(document.createTextNode(tx('Photo:') + ' '));
+          creditText.appendChild(credit.url ? quiet(credit.url,t.imageCreator,'noopener nofollow') : document.createTextNode(t.imageCreator));
+        }else if(credit.url){
+          creditText.appendChild(quiet(credit.url,credit.label,'noopener nofollow'));
+        }else creditText.appendChild(document.createTextNode(credit.label));
         if(t.imageLicence && !credit.isIllustration){
           creditText.appendChild(document.createTextNode(' · '));
           if(t.imageLicenceUrl){
-            const licence=document.createElement('a');
-            licence.href=t.imageLicenceUrl;licence.rel='license noopener';licence.target='_blank';
-            licence.textContent=t.imageLicence;
+            const licence=quiet(t.imageLicenceUrl,t.imageLicence,'license noopener');
             creditText.appendChild(licence);
           }else creditText.appendChild(document.createTextNode(t.imageLicence));
         }
@@ -19396,7 +19498,9 @@ function renderTrail(t){
   document.getElementById('trailBadges').innerHTML =
     trailProductBadge(t.safetyLevel, trailSafetyLabel(t)) +
     (t.paid ? trailProductBadge('neutral', window.t('card.paid')) : '');
-  const rawDescription = trField(t, 'desc');
+  const voice = window.DoloPawsReaderVoice;
+  const readerLang = (window.DoloPawsI18n && window.DoloPawsI18n.lang) === 'it' ? 'it' : 'en';
+  const rawDescription = voice ? voice.clean(trField(t, 'desc'), readerLang) : trField(t, 'desc');
   const descriptionSentences = String(rawDescription).match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [rawDescription];
   let conciseDescription = '';
   for (const sentence of descriptionSentences) {
@@ -19407,7 +19511,7 @@ function renderTrail(t){
   }
   if (!conciseDescription) conciseDescription = String(rawDescription).slice(0, 327).trimEnd() + (String(rawDescription).length > 327 ? '…' : '');
   document.getElementById('trailDesc').textContent = conciseDescription;
-  document.getElementById('trailTips').textContent = t.tips ? window.t('trail.tip', {tip: trField(t, 'tips')}) : '';
+  document.getElementById('trailTips').textContent = t.tips ? window.t('trail.tip', {tip: voice ? voice.clean(trField(t, 'tips'), readerLang) : trField(t, 'tips')}) : '';
 
   // Community v0: "N dogs hiked this trail this week", anonymous counts
   // from hike-mode starts. Deliberately renders NOTHING at zero: an empty
@@ -19500,7 +19604,13 @@ function renderTrail(t){
     }
     // Four facts in one row (21 Nov review): Distance, Time, Climb and
     // Steepness. The high point lives on the elevation card below.
-    const steepness = [tx('Gentle'), tx('Moderately steep'), tx('Steep')][Number(t.terrainRank)];
+    // The same grade the dog-fit card reads: the steepest stretch that holds
+    // for 300 m, not one short step (4 Dec: the header said Steep beside a
+    // card saying Gentle).
+    const adapters = window.DoloPawsRecommendationAdaptersV1;
+    const steepRank = adapters && typeof adapters.sustainedTerrainRank === 'function'
+      ? adapters.sustainedTerrainRank(t) : Number(t.terrainRank);
+    const steepness = Number.isFinite(steepRank) ? [tx('Gentle'), tx('Moderately steep'), tx('Steep')][Math.max(0, Math.min(2, steepRank))] : null;
     const facts = [
       [`${num(shown.distance)} km`, window.t('trail.fact.distance')],
       [leg ? tx('Not given') : (shown.hours ? `${back ? '≈ ' : ''}${compactHours(shown.hours)}` : null), tx('Time')],
@@ -20776,6 +20886,14 @@ if(document.querySelector('.td2')){
     return i18n && typeof i18n.trailText === 'function' ? i18n.trailText(text) : text;
   }
 
+  // The description and tips without how ORMA knows each fact
+  // (trail-reader-voice.js): "as measured by ORMA" and the like.
+  function readerWords(text) {
+    const voice = window.DoloPawsReaderVoice;
+    const words = trailWords(text);
+    return voice ? voice.clean(words, isItalian() ? 'it' : 'en') : words;
+  }
+
   const params = new URLSearchParams(window.location.search);
   // The URL may name the trail by its readable slug; the loader owns that
   // mapping. Reading the raw param here made every slug URL miss the lookup
@@ -20798,9 +20916,6 @@ if(document.querySelector('.td2')){
     const words = seasonWords.describe(t.season, num);
     if (!words || (!words.kind && !words.winter.length && !words.lifts.length && !words.dogSeasons.length)) return '';
     const month = new Date().getMonth() + 1;
-    const link = (src) => src
-      ? `${esc(src.before)}${src.url ? `<a href="${esc(src.url)}" rel="noopener" target="_blank">${esc(src.label)}</a>${esc(src.after)}` : ''}`
-      : '';
     const nowNote = seasonWords.nowNote(t.season, month);
     const warn = seasonWords.outOfSeason(t.season, month);
     const legendFor = (state) => (words.legend.find(([s]) => s === state) || [])[1] || '';
@@ -20809,17 +20924,31 @@ if(document.querySelector('.td2')){
         `<li class="sp-month sp-month--${esc(m.state)}${m.month === month ? ' sp-month--now' : ''}"><span aria-hidden="true">${esc(m.initial)}</span><span class="sp-vh">${esc(m.name)}: ${esc(legendFor(m.state))}</span></li>`).join('')}</ol>
         <p class="sp-month-key" aria-hidden="true">${words.legend.map(([state, label]) => `<span><span class="sp-key sp-key--${esc(state)}"></span>${esc(label)}</span>`).join(' ')}</p>`
       : '';
+    // The snow range repeats what this month's note just said ("In December
+    // snow is possible…", then "Snow is possible here from December…"), so in
+    // a snowy month the note alone stays; the strip shows the range.
+    const snowNow = words.kind === 'snow' && t.season.snow && (t.season.snow.months || []).includes(month);
     return [
       nowNote ? `<p class="sp-season-now${warn ? ' sp-season-now--warn' : ''}">${esc(nowNote)}</p>` : '',
       strip,
-      words.line ? `<p>${esc(words.line)}</p>` : '',
-      words.source ? `<p class="sp-src">${link(words.source)}</p>` : '',
-      ...words.lifts.map(lift => `<p>${esc(lift.line)}</p><p class="sp-src">${(lift.sources || [lift.source]).map(link).join(' ')}</p>`),
-      words.winter.length ? `<p>${words.winter.map(esc).join(' ')} ${esc(words.winterNote)}</p><p class="sp-src">${esc(words.winterSource)}</p>` : '',
-      words.winterSun ? `<p>${esc(tx('Winter sun: '))}${esc(words.winterSun.line)}</p><p class="sp-src">${link(words.winterSun.source)}</p>` : '',
+      words.line && !(snowNow && nowNote) ? `<p>${quietHtml(words.line, words.source && words.source.url ? [words.source] : [])}</p>` : '',
+      ...words.lifts.map(lift => `<p>${quietHtml(lift.line, lift.sources || [lift.source])}</p>`),
+      words.winter.length ? `<p>${esc(words.winter.join(' '))} ${esc(words.winterNote)}</p>` : '',
+      words.winterSun ? `<p>${esc(tx('Winter sun: '))}${quietHtml(words.winterSun.line, [{ url: words.winterSun.source.url, label: words.winterSun.source.label }])}</p>` : '',
       words.dogSeasons.length ? `<h3 class="sp-season-dog">${esc(tx('For your dog'))}</h3>${words.dogSeasons.map(risk =>
-        `<p>${esc(risk.line)}</p><p class="sp-src">${esc(tx('Source: '))}${risk.sources.map(src => `<a href="${esc(src.url)}" rel="noopener" target="_blank">${esc(src.label)}</a>${esc(src.after)}`).join(' ')}</p>`).join('')}` : '',
+        `<p>${quietHtml(risk.line, risk.sources)}</p>`).join('')}` : '',
     ].filter(Boolean).join('');
+  }
+  // A sentence with its source as a quiet link: the text reads as text, the
+  // link shows on hover, and the source and date sit in its title (4 Dec).
+  function quietHtml(line, sources) {
+    const seasonWords = window.DoloPawsTrailSeasonWords;
+    if (!seasonWords || !seasonWords.quietLinks) return esc(line);
+    return seasonWords.quietLinks(line, sources).map(part => {
+      if (!part.url) return esc(part.text);
+      const body = part.text.replace(/\s+$/, '');
+      return `<a class="q-src" href="${esc(part.url)}" title="${esc(part.title)}" target="_blank" rel="noopener">${esc(body)}</a>${esc(part.text.slice(body.length))}`;
+    }).join('');
   }
   // Where ORMA got a route is not something a walker asked. 123 of 162 trails
   // still described themselves as "imported from the OpenStreetMap hiking
@@ -21441,7 +21570,7 @@ if(document.querySelector('.td2')){
     // Trail description inside the white box
     const descEl = $('matchDescription');
     if (descEl && t.desc) {
-      descEl.textContent = cardCopy(trailWords(t.desc));
+      descEl.textContent = cardCopy(readerWords(t.desc));
     }
 
     // "Good to know" and "When to go" used to be on the Google page only:
@@ -21449,7 +21578,7 @@ if(document.querySelector('.td2')){
     // cows on the pastures. One trail page carries all of it (audit finding 1).
     const tipsEl = $('td2GoodToKnow');
     if (tipsEl && t.tips && t.curated !== false) {
-      tipsEl.innerHTML = `<b>${esc(tx('Good to know'))}</b> ${esc(trailWords(t.tips))}`;
+      tipsEl.innerHTML = `<b>${esc(tx('Good to know'))}</b> ${esc(readerWords(t.tips))}`;
       tipsEl.hidden = false;
     }
     const whenCard = $('td2WhenCard');
@@ -21561,7 +21690,7 @@ if(document.querySelector('.td2')){
     const month = new Date().getMonth() + 1;
     if (seasonWords && t.season && seasonWords.outOfSeason(t.season, month)) {
       const words = seasonWords.describe(t.season);
-      const basis = t.season.recommended ? words.line : (t.season.snow ? tx('An estimate from the walk’s high point.') : '');
+      const basis = t.season.recommended ? words.line : '';
       caution(tx('Season'), [seasonWords.nowNote(t.season, month), basis].filter(Boolean).join(' '), 'altitude', null, 'snow');
     } else if (maxAlt >= 1800) {
       caution(tx('High ground'), tx('Up to {alt} m. Snow can last into early summer and the weather changes fast.', { alt: isItalian() ? num(maxAlt) : Number(maxAlt).toLocaleString('en-GB') }), 'altitude', null, 'altitude');
@@ -21582,8 +21711,7 @@ if(document.querySelector('.td2')){
       const now = seasonWords.dogSeasonsNow(t.season, month).map(risk => risk.kind);
       for (const risk of seasonWords.describe(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString())).dogSeasons) {
         if (!now.includes(risk.kind)) continue;
-        const from = risk.sources.map(source => source.label).join(', ');
-        caution(tx(seasonWords.DOG_SEASON_TAGS[risk.kind]), `${risk.line} ${tx('Source: {source}.', { source: from })}`, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || null, null, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || 'paws');
+        caution(tx(seasonWords.DOG_SEASON_TAGS[risk.kind]), risk.line, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || null, null, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || 'paws');
       }
     }
     // A shady walk in midwinter: where the sun never reaches, the path stays
@@ -21680,7 +21808,7 @@ if(document.querySelector('.td2')){
       ? window.DoloPawsTrailRouteRefs.writtenDirections(t)
       : { written:false };
     // Same sentence as DoloPawsTrailRouteRefs.AUDIT_DIRECTIONS_NOTE, written out so it can be translated.
-    const auditDirectionsMarkup = `<div class="s"><p><b>${tx('Directions:')}</b> ${esc(trailWords(auditDirections.text || ''))}</p><p class="td2-route-source">${esc(window.DoloPawsTrailRouteRefs ? tx('We wrote these directions from the official route information and checked them against the map. On the walk, follow the line on the map and the local signs.') : '')}</p></div>`;
+    const auditDirectionsMarkup = `<div class="s"><p><b>${tx('Directions:')}</b> ${esc(trailWords(auditDirections.text || ''))}</p><p class="td2-route-source">${esc(window.DoloPawsTrailRouteRefs ? tx('Follow the line on the map and the local signs.') : '')}</p></div>`;
     const noRouteNumbers = '<div class="s"><p><b>' + tx('Trail numbers:') + '</b> ' + tx('No verified numbered sequence is currently recorded for this route. Follow the ORMA line on the map and local destination signs.') + '</p></div>';
     // The guidance labels are compared and passed on in English; they are
     // translated only where they are printed.
@@ -21696,6 +21824,7 @@ if(document.querySelector('.td2')){
         case 'Trail numbers and switches': return tx('Trail numbers and switches');
         case 'Following the route': return tx('Following the route');
         case 'Recommended starting point': return tx('Recommended starting point');
+        case 'Where to start': return tx('Where to start');
         default: return label;
       }
     };
@@ -21739,18 +21868,18 @@ if(document.querySelector('.td2')){
       : null;
     const guidanceLines = guidanceSplit ? guidanceSplit.lines : [];
     const stepsMarkup = guidanceSteps
-      ? `<ol class="td2-route-steps">${guidanceSteps.steps.map(step =>
-        `<li>${esc(trailWords(step.text))}${step.tags.length ? ` <span class="td2-route-step-from">${esc(step.tags.join(', '))}</span>` : ''}</li>`).join('')}</ol>${
-        guidanceSteps.credits.map(credit => `<p class="td2-route-credit">${esc(credit.before)}<a href="${
-          esc(credit.url)}" target="_blank" rel="noopener">${esc(credit.label)}</a>${esc(credit.after)}</p>`).join('')}`
+      // Each step links quietly to the source it rests on (4 Dec): no tags
+      // after the steps and no "Directions: …, checked …" line under them.
+      ? `<ol class="td2-route-steps">${guidanceSteps.steps.map(step => `<li>${step.source
+        ? `<a class="q-src" href="${esc(step.source.url)}" title="${esc(step.source.title)}" target="_blank" rel="noopener">${esc(trailWords(step.text))}</a>`
+        : esc(trailWords(step.text))}</li>`).join('')}</ol>`
       : '';
     const routeRefMarkup = verifiedRouteGuidance && guidanceSplit
       ? `${routeBadges}<div class="s">${guidanceSteps ? `<p class="td2-route-badge">${esc(guidanceSteps.badge)}</p>` : ''}${
-        guidanceLines.map(([label, text]) => label === 'Start'
+        guidanceLines.filter(([label]) => !(label === 'Start' && guidanceSteps
+          && window.DoloPawsRouteGuidanceSources.startRepeatsFirstStep(verifiedRouteGuidance.start, guidanceSteps))).map(([label, text]) => label === 'Start'
         ? `<p>${startLine(text)}</p>`
-        : `<p><b>${esc(labelText(label))}:</b> ${esc(text)}</p>`).join('')}${stepsMarkup}${
-        guidanceSplit.note ? `<p class="td2-route-source">${esc(guidanceSplit.note)}</p>` : ''
-      }</div>`
+        : `<p><b>${esc(labelText(label))}:</b> ${esc(text)}</p>`).join('')}${stepsMarkup}</div>`
       : routeRefs.length
       ? `${routeBadges}${switchGuidance || `<div class="s">${hasSectionOnlyRefs
           ? (routeRefs.length === 1
@@ -21798,8 +21927,8 @@ if(document.querySelector('.td2')){
       : '';
     const cards = [{
       ic:pin,
-      t:'Recommended starting point',
-      s:tx('Head to {place}. Use the directions link to navigate to the route start.', { place: esc(startLabel) }) + esc(accessLine),
+      t:'Where to start',
+      s:esc(startLabel) + esc(accessLine),
     }];
     grid.innerHTML = renderCards(cards);
     if (maps) maps.hidden = false;

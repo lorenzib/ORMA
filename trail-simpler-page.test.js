@@ -16,7 +16,9 @@ describe('the simpler trail page', () => {
   const phrasesIt = read('i18n-phrases-it.js');
 
   test('four facts: Distance, Time, Climb and Steepness', () => {
-    expect(trail).toContain("[tx('Gentle'), tx('Moderately steep'), tx('Steep')][Number(t.terrainRank)]");
+    // The header's steepness reads the same grade as the dog-fit card (4 Dec).
+    expect(trail).toContain('adapters.sustainedTerrainRank(t)');
+    expect(trail).toContain("[tx('Gentle'), tx('Moderately steep'), tx('Steep')][Math.max(0, Math.min(2, steepRank))]");
     expect(trail).toContain("tx('Time')");
     expect(trail).toContain("tx('Climb')");
     expect(trail).toContain("tx('Steepness')");

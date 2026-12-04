@@ -24,12 +24,12 @@ describe('generated trail page assets', () => {
       imageLicence:'CC BY-SA 4.0',
       imageLicenceUrl:'https://creativecommons.org/licenses/by-sa/4.0/',
     });
+    // A short caption on the photo (4 Dec): the creator and the licence, each a
+    // quiet link that reads as text.
     expect(licensed).toContain('class="sp-photo-credit"');
-    expect(licensed).toContain('aria-label="Show photo credit"');
-    expect(licensed).toContain('title="Photo credit">C</summary>');
-    expect(licensed).toContain('<a href="https://example.com/source"');
-    expect(licensed).toContain('rel="license noopener"');
-    expect(licensed).toContain('Cropped for display.');
+    expect(licensed).toContain('Photo: <a class="q-src" href="https://example.com/source" rel="noopener nofollow">Jane Photographer</a>');
+    expect(licensed).toContain('<a class="q-src" href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a>');
+    expect(licensed).not.toContain('<summary');
 
     const owned = photoCreditHtml({
       imageIcon:'images/tre-cime-hero.jpg',

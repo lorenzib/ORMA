@@ -2330,7 +2330,7 @@
             ]
           },
           {
-            "text": "Follow the forest tracks past the Hoadershaus and through the Jammertal to the Kranter farm on the Ahnerberg, the highest point at about 1,310 m.",
+            "text": "Follow the forest tracks past the Hoadershaus and through the Jammertal to the Kranter farm on the Ahnerberg, the highest point at about 1,300 m.",
             "from": [
               0
             ]
