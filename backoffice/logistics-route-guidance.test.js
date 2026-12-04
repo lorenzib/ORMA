@@ -7,7 +7,7 @@ const REQUIRED=['recommended-start','route-number-status','route-number-sequence
 
 function realTrail(id){
   const src=fs.readFileSync('data/regions/savoy-trails.js','utf8');
-  return JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);/)[1]).find(item=>item.id===id);
+  return JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);var current=/)[1]).find(item=>item.id===id);
 }
 
 // Both trails at the dossier gate returned a parking-only dossier: the job asked
@@ -203,7 +203,7 @@ describe('a walk that never changes path can say so', () => {
 describe('the agent is shown what ORMA already recorded',()=>{
   function dolomitesTrail(id){
     const src=fs.readFileSync('data/regions/dolomites-trails.js','utf8');
-    return JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);/)[1]).find(item=>item.id===id);
+    return JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);var current=/)[1]).find(item=>item.id===id);
   }
   // A real trail, so this moves if the catalogue does rather than passing
   // against a shape nothing publishes.

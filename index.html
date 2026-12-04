@@ -118,6 +118,10 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
           <button type="button" class="hp-search-btn" id="hpSearchBtn" data-i18n="hp.search.go">Search</button>
         </div>
         <div class="hp-suggest" id="hpSuggest" role="listbox" aria-label="Trail suggestions" data-i18n-aria-label="hp.search.suggestionsAria" hidden></div>
+        <!-- Search answers from a small list of names while the walk files load (search-early.js). -->
+        <script src="trail-search.js?v=20261128-3" async onload="dispatchEvent(new Event('orma-search-index'))"></script>
+        <script src="data/search-index.js?v=1" async onload="dispatchEvent(new Event('orma-search-index'))"></script>
+        <script src="search-early.js?v=1" async></script>
         <span id="hpSearchStatus" class="sr-only" role="status" aria-live="polite"></span>
       </div>
 
@@ -594,7 +598,6 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
      logic and thresholds as Browse and the logged-in map. -->
 <script src="trail-season-words.js?v=20261201-64" defer></script>
 <script src="seasonal-chips.js?v=20261130-1" defer></script>
-<script src="trail-search.js?v=20261128-3" defer></script>
 <script src="discovery-filters.js?v=20261202-95" defer></script>
 <script src="regions-runtime-manifest.js?v=20261121-7"></script>
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>

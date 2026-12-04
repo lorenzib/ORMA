@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "primiero-rifugio-treviso-val-canali",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.3,
+    "ascentM": 554,
+    "highestPointM": 1666,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 91
+  },
+  "trailhead": {
+    "lat": 46.217015,
+    "lng": 11.87871,
+    "label": "The car park by the Cant del Gal restaurant in Val Canali, the published parking"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2231054,
+      "lng": 11.8884623,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2 km is mountain path (T2 on OSM), the mule track to the hut and part of the way back: narrow and uneven in places, so wear boots and keep your dog close.",
+    "The walk is in the Paneveggio Pale di San Martino nature park: dogs must be on a lead at all times.",
+    "The way back on path 718 goes up and down across woods and rocks: allow time, and turn back the way you came if the path is wet or icy.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Treviso loop in Val Canali": "L’anello del Rifugio Treviso in Val Canali",
+    "The car park by the Cant del Gal restaurant in Val Canali, the published parking": "Il parcheggio presso il ristorante Cant del Gal in Val Canali, il parcheggio indicato",
+    "About 2 km is mountain path (T2 on OSM), the mule track to the hut and part of the way back: narrow and uneven in places, so wear boots and keep your dog close.": "Circa 2 km sono sentiero di montagna (T2 su OSM), la mulattiera per il rifugio e parte del ritorno: a tratti stretto e sconnesso, quindi usa scarponi e tieni il cane vicino.",
+    "The walk is in the Paneveggio Pale di San Martino nature park: dogs must be on a lead at all times.": "Il percorso è nel Parco Naturale Paneveggio Pale di San Martino: i cani vanno tenuti sempre al guinzaglio.",
+    "The way back on path 718 goes up and down across woods and rocks: allow time, and turn back the way you came if the path is wet or icy.": "Il ritorno sul sentiero 718 sale e scende tra boschi e rocce: calcola il tempo, e torna per la via dell’andata se il sentiero è bagnato o ghiacciato."
+  }
+}

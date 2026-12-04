@@ -16,7 +16,7 @@ function stubMap(){
 
 function loadTrail(id){
   const src=fs.readFileSync('data/regions/dolomites-trails.js','utf8');
-  return JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);/)[1]).find(item=>item.id===id);
+  return JSON.parse(src.match(/var incoming=(\[[\s\S]*?\]);var current=/)[1]).find(item=>item.id===id);
 }
 
 describe('placing a hazard on the trail map', () => {
