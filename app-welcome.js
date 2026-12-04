@@ -77,9 +77,9 @@
     root.innerHTML = `<div class="app-welcome-photo" style="background-image:url('${PHOTO}')">` +
         '<span class="app-welcome-brand"><img src="logo.svg?v=5" alt="">ORMA</span></div>' +
       '<form class="app-welcome-body" novalidate>' +
-        `<h1 class="app-welcome-title" tabindex="-1">${esc(label('hp.df.title', 'What\u2019s your dog\u2019s name?'))}</h1>` +
-        `<p class="app-welcome-sub">${esc(label('hp.df.sub', 'Then we\u2019ll show you their best walks.'))}</p>` +
-        `<input class="app-welcome-input is-dark" id="appWelcomeName" type="text" maxlength="40" autocomplete="off" autocapitalize="words" enterkeyhint="go" value="${esc(dogName)}" placeholder="${esc(label('hp.df.namePh', 'e.g. Teo'))}" aria-label="${esc(label('hp.df.nameAria', 'Your dog\u2019s name'))}">` +
+        `<h1 class="app-welcome-title" tabindex="-1">${esc(label('hp.df.title', 'Who\u2019s coming on the walk today?'))}</h1>` +
+        `<p class="app-welcome-sub">${esc(label('hp.df.sub', 'Tell us your dog\u2019s name and we\u2019ll show you their best walks.'))}</p>` +
+        `<input class="app-welcome-input is-dark" id="appWelcomeName" type="text" maxlength="40" autocomplete="off" autocapitalize="words" enterkeyhint="go" value="${esc(dogName)}" placeholder="${esc(label('hp.df.namePh', 'e.g. Luna'))}" aria-label="${esc(label('hp.df.nameAria', 'Your dog\u2019s name'))}">` +
         `<button type="submit" class="app-welcome-btn is-main" data-go="dog">${esc(label('hp.df.go', 'Show me walks'))}</button>` +
         `<button type="button" class="app-welcome-btn" data-go="look">${esc(tx('Look around first'))}</button>` +
         `<p class="app-welcome-small"><button type="button" class="app-welcome-link" data-go="login">${esc(tx('I already have an account'))}</button></p>` +
@@ -101,7 +101,7 @@
     root.className = 'app-welcome is-light';
     root.innerHTML = '<div class="app-welcome-form">' +
         `<button type="button" class="app-welcome-back" data-go="back">${esc(label('hp.wizard.back', '\u2190 Back'))}</button>` +
-        `<h1 class="app-welcome-title" tabindex="-1">${esc(line('hp.df.hello', 'Nice to meet you, {name}', 'Nice to meet you'))}</h1>` +
+        `<h1 class="app-welcome-title" tabindex="-1">${esc(line('hp.df.hello', 'Great, {name}\u2019s coming!', 'Great, let\u2019s go!'))}</h1>` +
         `<p class="app-welcome-q" id="appWelcomeSizeQ">${esc(line('hp.df.sizeQ', 'What size is {name}?', 'What size is your dog?'))}</p>` +
         chips('Size', SIZES, size) +
         `<p class="app-welcome-q" id="appWelcomeAgeQ">${esc(line('hp.df.ageQ', 'And {name}\u2019s age?', 'And your dog\u2019s age?'))}</p>` +

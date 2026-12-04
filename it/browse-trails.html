@@ -1300,6 +1300,7 @@
 <a href="/it/trails/velva-monte-alpe-di-maissana.html" style="display:block;color:inherit;">Dal Santuario di Velva al Monte Alpe di Maissana</a>
 <p style="font-weight:700;color:var(--ink);break-inside:avoid;">Tirolo e Carinzia, Austria</p>
 <a href="/it/trails/wanderung-entlang-dem-achweg.html" style="display:block;color:inherit;">Lungo l’Achweg nella valle di Leutasch</a>
+<a href="/it/trails/sueduferweg-millstaetter-see.html" style="display:block;color:inherit;">Lungo la riva sud del Millstätter See da Seeboden</a>
 <a href="/it/trails/alpine-cheese-walk-sonnenalpe-nassfeld.html" style="display:block;color:inherit;">Passeggiata dei formaggi d’alpeggio, Sonnenalpe Nassfeld</a>
 <a href="/it/trails/winterspaziergang-um-den-thiersee.html" style="display:block;color:inherit;">Passeggiata intorno al Thiersee</a>
 <a href="/it/trails/auernig-ridge-walk-nassfeld.html" style="display:block;color:inherit;">Passeggiata in cresta sull’Auernig, Nassfeld</a>
@@ -1365,6 +1366,7 @@
 <a href="/it/trails/chaste-peninsula-loop-sils.html" style="display:block;color:inherit;">Anello della penisola di Chastè da Sils</a>
 <a href="/it/trails/arcegno-energy-places-loop.html" style="display:block;color:inherit;">I luoghi energetici di Arcegno</a>
 <a href="/it/trails/eulalia-gian-plaiv-trail-zuoz.html" style="display:block;color:inherit;">Sentiero Eulalia e Gian Plaiv, Zuoz</a>
+<a href="/it/trails/chandolin-lac-noir-illsee-loop.html" style="display:block;color:inherit;">Da Chandolin al Lac Noir e all’Illsee</a>
 <a href="/it/trails/fuorcla-surlej-from-murtel.html" style="display:block;color:inherit;">Fuorcla Surlej da Murtèl</a>
 <a href="/it/trails/gasterntal-loop-from-selden-to-gantboedeli.html" style="display:block;color:inherit;">Anello del Gasterntal da Selden a Gantbödeli</a>
 <a href="/it/trails/guarda-to-ardez.html" style="display:block;color:inherit;">Da Guarda ad Ardez</a>
@@ -1402,6 +1404,8 @@
 <a href="/it/trails/sigriswil-suspension-bridge-and-gummi-gorge-loop.html" style="display:block;color:inherit;">Ponte panoramico di Sigriswil e gola di Gumi</a>
 <a href="/it/trails/surlej-waterfall-lake-silvaplana-loop.html" style="display:block;color:inherit;">Anello della cascata di Surlej e del Lago di Silvaplana</a>
 <a href="/it/trails/survitg-history-path-from-brigels-and-back.html" style="display:block;color:inherit;">Percorso storico di Survitg da Brigels</a>
+<a href="/it/trails/st-luc-to-chandolin-historic-trail-and-back.html" style="display:block;color:inherit;">Il sentiero storico da St-Luc a Chandolin</a>
+<a href="/it/trails/grimentz-roua-round.html" style="display:block;color:inherit;">Il giro di Roua a Grimentz</a>
 <a href="/it/trails/val-calnegia-from-foroglio-and-back.html" style="display:block;color:inherit;">Val Calnègia da Foroglio, andata e ritorno</a>
 <a href="/it/trails/val-susauna-from-chapella.html" style="display:block;color:inherit;">Val Susauna da Chapella</a>
 <a href="/it/trails/vella-triel-loop.html" style="display:block;color:inherit;">Anello da Vella a Triel</a>
@@ -1646,6 +1650,11 @@
         if(view === 'map' && browseMap) requestAnimationFrame(() => browseMap.resize());
       });
     });
+    // The homepage's "See the map" card opens this page on its map (#map).
+    if(window.location.hash === '#map'){
+      const mapView = document.querySelector('[data-browse-view="map"]');
+      if(mapView) mapView.click();
+    }
 
     if(searchAreaButton) searchAreaButton.addEventListener('click', () => {
       mapBoundsFilter = browseMap && browseMap.bounds();
@@ -1697,10 +1706,10 @@
     // What stays personal (match %, saving, reporting) prompts login on
     // the trail page itself, at the moment it's actually wanted.
     const PER_PAGE = 15;
-    const allowedCountries = ['all', 'italy', 'france', 'austria', 'switzerland'];
-    const allowedRegions = ['all', 'dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland'];
+    const allowedCountries = ['all', 'italy', 'france', 'austria', 'switzerland', 'germany'];
+    const allowedRegions = ['all', 'dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria'];
     // A trail's country comes from its region's row in regions-config.js.
-    const COUNTRY_VALUE = { IT:'italy', FR:'france', AT:'austria', CH:'switzerland' };
+    const COUNTRY_VALUE = { IT:'italy', FR:'france', AT:'austria', CH:'switzerland', DE:'germany' };
     function trailCountry(trail){
       const code = window.DoloPawsRegions && window.DoloPawsRegions.countryForRegion
         ? window.DoloPawsRegions.countryForRegion(trail.region)
@@ -2119,6 +2128,7 @@
       { value:'france', label:bt('browse.geo.france', 'France'), match:t => trailCountry(t) === 'france' },
       { value:'austria', label:bt('browse.geo.austria', 'Austria'), match:t => trailCountry(t) === 'austria' },
       { value:'switzerland', label:bt('browse.geo.switzerland', 'Switzerland'), match:t => trailCountry(t) === 'switzerland' },
+      { value:'germany', label:bt('browse.geo.germany', 'Germany'), match:t => trailCountry(t) === 'germany' },
     ];
     const REGIONS = [
       { value: 'all', label: bt('browse.geo.allRegions', 'All regions'), country:'all', match: () => true },
@@ -2133,6 +2143,7 @@
       { value: 'liguria', label: bt('browse.geo.liguria', 'Liguria'), country:'italy', match: t => t.region === 'liguria' },
       { value: 'tyrol', label: bt('browse.geo.tyrol', 'Tyrol & Carinthia'), country:'austria', match: t => t.region === 'tyrol' },
       { value: 'switzerland', label: bt('browse.geo.swissRegion', 'Switzerland'), country:'switzerland', match: t => t.region === 'switzerland' },
+      { value: 'bavaria', label: bt('browse.geo.bavaria', 'Bavarian Alps'), country:'germany', match: t => t.region === 'bavaria' },
     ];
     function renderBreadcrumb(){
       if(!breadcrumb) return;

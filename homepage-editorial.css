@@ -167,62 +167,15 @@
   padding:9px 16px;
 }
 
-.hp-mission{
-  grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr);
-  align-items:center;
-  gap:48px;
-  margin:0 0 32px;
-  padding:42px 46px;
-  border:0;
-  border-radius:22px;
-  background:var(--ink);
-  box-shadow:0 16px 36px rgba(35,51,42,.12);
-  color:#eef2ed;
-}
-.hp-mission-copy{max-width:700px;}
-.hp-mission-kick{margin-bottom:10px;color:#a8c5b0;font:800 10.5px 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;}
-.hp-mission h2{max-width:680px;margin:0 0 18px;color:#fff;font:700 clamp(28px,3vw,40px)/1.08 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;}
-.hp-mission-copy p{max-width:660px;margin:10px 0 0;color:#d2ded5;font-size:14px;line-height:1.68;}
-.hp-mission-copy em{color:#fff;font-style:normal;font-weight:700;}
-.hp-mission-quote{margin:0;padding:6px 0 6px 34px;border-left:1px solid rgba(255,255,255,.24);}
-.hp-mission-quote p{max-width:none;margin:0;color:#f6f2e9;font:600 clamp(20px,2vw,27px)/1.35 'Bricolage Grotesque',sans-serif;}
-.hp-mission-quote cite{display:block;margin-top:18px;color:#a8c5b0;font:700 11.5px/1.4 'Inter',sans-serif;font-style:normal;}
-
-.hp-how,.hp-featured{
+.hp-featured{
   padding:38px 40px;
   border-radius:22px;
   box-shadow:0 16px 36px rgba(35,51,42,.08);
 }
-.hp-how{margin:0 0 32px;background:#fff;border:1px solid var(--paper-line);}
-.hp-section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:42px;margin-bottom:24px;}
-.hp-section-head>div{max-width:700px;}
-.hp-section-head>p{max-width:430px;margin:0;color:var(--ink-soft);font-size:13.5px;line-height:1.6;}
-.hp-how .hp-section-head{display:block;}
-.hp-how .hp-section-head>div{width:100%;max-width:none;}
-.hp-how-h2{font-size:clamp(21px,2.35vw,30px);line-height:1.15;white-space:nowrap;}
-.hp-how-sub{max-width:780px;margin:7px 0 0;color:var(--ink-soft);font-size:13.5px;line-height:1.6;}
-.hp-how-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:16px;}
-.hp-howcard{display:flex;flex-direction:column;width:100%;min-width:0;height:100%;overflow:hidden;padding:0;background:#f7f7f2;}
-.hp-howcard-media{position:relative;flex:0 0 178px;height:178px;overflow:hidden;padding:5px;background:#dce8dd;border-bottom:1px solid #c8d8ca;box-sizing:border-box;isolation:isolate;}
-.hp-howcard-media img{display:block;width:100%;height:100%;object-fit:cover;border-radius:10px;filter:saturate(1.14) contrast(1.05) brightness(1.03);image-rendering:auto;}
-.hp-howcard-image--trail-marker{object-position:62% 100%;}
-.hp-howcard-image--dog{object-position:58% 28%;}
-.hp-howcard-image--walking-pair{object-position:58% 55%;}
-.hp-howcard-copy{display:flex;flex:1;flex-direction:column;padding:15px 17px 17px;}
-.hp-howcard-title{margin-bottom:8px;font-size:15.5px;line-height:1.25;}
-.hp-howcard p{font-size:12.5px;line-height:1.5;}
 .hp-how-link{display:inline-flex;margin-top:18px;color:var(--accent);font-size:12.5px;font-weight:800;text-decoration:none;}
 .hp-how-link:hover{text-decoration:underline;}
 
 .hp-featured{background:#fff;border:1px solid var(--paper-line);}
-/* Audit 12: on a phone the week's walks sit above the map (#hpTopWalks), short
-   enough that the first walk shows on the first screen. */
-.hp-top-walks[hidden]{display:none;}
-.hp-top-walks .hp-featured{margin-top:0;}
-.hp-top-walks .hp-coll-sub,.hp-top-walks .hp-coll-rank-row{display:none;}
-.hp-top-walks .hp-coll-grid{gap:12px;}
-.hp-top-walks .tcard__photo{aspect-ratio:auto;height:132px;}
-.hp-top-walks .tcard__chips,.hp-top-walks .tcard__watch{display:none;}
 .hp-feat-h2{font-size:27px;}
 .hp-featured-title-link{color:inherit;text-decoration:none;}
 .hp-featured-title-link:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;}
@@ -232,25 +185,7 @@
 .hp-coll-profile-cta{width:auto;min-height:36px;padding:7px 13px;border-radius:10px;font-size:12px;}
 
 
-.hp-mission h2,.hp-how h2,.hp-featured h2{scroll-margin-top:86px;}
-
-@media (max-width:900px){
-  .hp-mission{grid-template-columns:1fr;gap:28px;padding:36px 34px;}
-  .hp-mission-copy{max-width:none;}
-  .hp-mission-quote{max-width:650px;}
-  .hp-section-head{align-items:flex-start;flex-direction:column;gap:12px;}
-  .hp-section-head>p{max-width:650px;}
-  .hp-how-grid{grid-template-columns:repeat(2,minmax(0,260px));}
-  .hp-howcard{max-width:260px;}
-  .hp-howcard:last-child{grid-column:1/-1;justify-self:center;}
-}
-
-@media (max-width:820px){
-  .hp-how-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
-  /* The cards fill their columns; the third stays one column wide, centred. */
-  .hp-howcard{max-width:none;}
-  .hp-howcard:last-child{width:calc((100% - 16px) / 2);}
-}
+.hp-featured h2,.hp-ideas h2,.hp-steps h2{scroll-margin-top:86px;}
 
 @media (max-width:640px){
   .hp-content{padding:24px 18px 20px;}
@@ -271,16 +206,7 @@
   .hp-guestbar--homepage[data-guest-state="medium"] .hp-guestbar-copy b,
   .hp-guestbar--homepage:not([data-guest-state="medium"]) .hp-guestbar-copy>span:last-child{display:none;}
   .hp-guestbar--homepage .hp-guestbar-cta{width:auto;min-height:38px;padding:8px 12px;font-size:12px;}
-  .hp-mission{gap:24px;margin-bottom:24px;padding:28px 22px;border-radius:18px;}
-  .hp-mission h2{font-size:28px;}
-  .hp-mission-copy p{font-size:13.5px;}
-  .hp-mission-quote{padding:24px 0 0;border-top:1px solid rgba(255,255,255,.24);border-left:0;}
-  .hp-how,.hp-featured{padding:28px 22px;border-radius:18px;}
-  .hp-how{margin-bottom:24px;}
-  .hp-how-h2{font-size:26px;white-space:normal;}
-  .hp-how-sub{font-size:13px;}
-  .hp-how-grid{grid-template-columns:minmax(0,1fr);}
-  .hp-howcard:last-child{grid-column:auto;justify-self:stretch;width:100%;}
+  .hp-featured{padding:28px 22px;border-radius:18px;}
   .hp-feat-h2{font-size:23px;}
   .hp-coll-rank-row{align-items:flex-start;flex-direction:column;}
 }
@@ -434,35 +360,6 @@
 }
 
 
-/* Every walk on the map, for guests too (owner, 28 Nov 2026): the Trails
-   page's map under the search hero. The key, popup and placeholder copy the
-   Trails page's own rules (browse-trails.html), scoped to this section. */
-.hp-map-section{max-width:1440px;margin:0 auto;padding:44px clamp(28px,4vw,52px) 0;}
-.hp-map-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:16px;}
-.hp-map-h2{margin:0;font:700 clamp(21px,2.35vw,30px)/1.15 'Bricolage Grotesque',sans-serif;color:var(--ink);}
-.hp-map-all{margin-top:0;white-space:nowrap;}
-.hp-map-pane{height:clamp(420px,62vh,640px);border:1px solid var(--paper-line);border-radius:22px;box-shadow:0 16px 36px rgba(35,51,42,.08);}
-.hp-map-pane #hpMap{position:absolute;inset:0;}
-.hp-map-section .browse-map-placeholder{position:absolute;inset:0;display:grid;place-content:center;gap:8px;padding:24px;text-align:center;background:linear-gradient(145deg,#EEF1E7,#D7E4D7);color:#53675A;font:650 13px/1.45 'Inter',sans-serif;}
-.hp-map-section .browse-map-placeholder strong{color:#2E4034;font:700 18px 'Bricolage Grotesque',sans-serif;}
-.hp-map-section .browse-map-key{position:absolute;left:10px;bottom:58px;z-index:8;display:grid;gap:4px;padding:8px 11px;border:1px solid rgba(46,64,52,.14);border-radius:11px;background:rgba(255,255,255,.94);box-shadow:0 4px 14px rgba(35,53,40,.15);color:#2E4034;font:600 11px/1.2 'Inter',sans-serif;}
-.hp-map-section .browse-map-key__title{color:#66766B;font-size:10px;font-weight:700;letter-spacing:.03em;}
-.hp-map-section .browse-map-key__row{display:flex;align-items:center;gap:7px;}
-.hp-map-section .browse-map-key__dot{width:16px;height:4px;border-radius:2px;border:1px solid #fff;box-shadow:0 0 0 1px rgba(46,64,52,.18);}
-.hp-map-section .browse-map-popup{display:grid;gap:4px;padding:2px 14px 2px 0;color:#2E4034;}
-.hp-map-section .browse-map-popup strong{font:700 14px/1.25 'Bricolage Grotesque',sans-serif;}
-.hp-map-section .browse-map-popup span{color:#66766B;font-size:11.5px;}
-.hp-map-section .browse-map-popup__verdict{display:grid;gap:1px;margin:2px 0 1px;}
-.hp-map-section .browse-map-popup__verdict small{color:#66766B;font-size:10px;font-weight:700;letter-spacing:.03em;}
-.hp-map-section .browse-map-popup__verdict b{font:700 13px/1.2 'Bricolage Grotesque',sans-serif;}
-.hp-map-section .browse-map-popup a{color:#32697E;font-size:11.5px;font-weight:800;text-decoration:none;}
-.hp-map-section .maplibregl-popup-content{border:1px solid rgba(46,64,52,.12);border-radius:13px;padding:11px 12px;box-shadow:0 10px 30px rgba(35,53,40,.18);}
-@media (max-width:640px){
-  .hp-map-section{padding:24px 18px 0;}
-  .hp-map-head{flex-direction:column;align-items:flex-start;gap:6px;}
-  .hp-map-h2{font-size:24px;}
-  .hp-map-pane{height:clamp(380px,62dvh,560px);border-radius:18px;}
-}
 
 /* The ranked card, Cards A (owner, 2 Dec 2026: "the trail cards are ugly and
    the information displayed is hard to understand"; no paw). A white card:
@@ -836,6 +733,9 @@ html.orma-app #liMoveSearch{display:none !important;}
 .hp--dogfirst .hp-guestbar{display:none;}
 .hp--dogfirst .hp-hero-inner > :not(.hp-dogfirst){display:none;}
 .hp-dogfirst{width:100%;max-width:560px;display:flex;flex-direction:column;align-items:center;}
+/* display:flex above would beat the hidden attribute, and a guest who already
+   has a dog (or tapped "Or search a place") would see both welcomes at once. */
+.hp-dogfirst[hidden]{display:none;}
 .hp-df-step{width:100%;display:flex;flex-direction:column;align-items:center;gap:14px;margin:0;}
 .hp-df-step[hidden]{display:none;}
 .hp-hero-inner .hp-df-title{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:var(--text-title,32px);line-height:1.12;color:#fff;margin:0;text-shadow:0 2px 16px rgba(0,0,0,.42);outline:none;}
@@ -863,4 +763,64 @@ html.orma-app #liMoveSearch{display:none !important;}
   .hp-hero-inner .hp-df-title{font-size:28px !important;}
   .hp-df-namerow{flex-direction:column;}
   .hp-df-go{width:100%;}
+}
+
+/* Guest homepage, ideas first (owner, 4 Dec 2026): picture tiles under the
+   welcome, the week's walks, a card that opens the map, how ORMA works in
+   three lines. No live map and no mission block: the page is about half as
+   long on a phone. */
+.hp-ideas{margin:0 0 32px;}
+.hp-ideas .hp-coll-head{align-items:flex-end;}
+.hp-ideas-all{margin-top:0;white-space:nowrap;}
+.hp-ideas-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}
+.hp-idea{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:#fff;border:1px solid var(--paper-line);border-radius:16px;color:var(--ink);text-decoration:none;}
+.hp-idea:hover{border-color:var(--ink);}
+.hp-idea:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.hp-idea-photo{display:block;aspect-ratio:16/10;overflow:hidden;background:var(--sage-dim);}
+.hp-idea-photo img{display:block;width:100%;height:100%;object-fit:cover;}
+.hp-idea-body{display:flex;flex-direction:column;gap:2px;padding:12px 14px 14px;}
+.hp-idea-title{font:700 17px/1.2 'Bricolage Grotesque',sans-serif;text-wrap:balance;}
+.hp-idea-count{color:var(--ink-soft);font-size:14px;line-height:1.3;}
+.hp-mapcard{display:flex;align-items:center;gap:16px;margin:32px 0;padding:18px 22px;background:#fff;border:1px solid var(--paper-line);border-radius:16px;color:var(--ink);text-decoration:none;}
+.hp-mapcard:hover{border-color:var(--ink);}
+.hp-mapcard:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.hp-mapcard-dots{display:flex;flex:none;gap:5px;}
+.hp-mapcard-dots i{width:14px;height:14px;border-radius:50%;background:#2C5C34;}
+.hp-mapcard-dots i[data-fit="fair"]{background:#C98A1B;}
+.hp-mapcard-dots i[data-fit="poor"]{background:#B4472E;}
+.hp-mapcard-copy{display:flex;flex:1;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;min-width:0;}
+.hp-mapcard-copy strong{font:700 17px/1.25 'Bricolage Grotesque',sans-serif;}
+.hp-mapcard-go{color:var(--accent);font-size:14px;font-weight:700;white-space:nowrap;}
+.hp-steps{padding:4px 0 8px;}
+.hp-steps-h2{margin:0 0 14px;font:700 22px/1.2 'Bricolage Grotesque',sans-serif;color:var(--ink);}
+.hp-steps-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 28px;margin:0;padding:0;list-style:none;counter-reset:hpstep;}
+.hp-steps-list li{position:relative;display:flex;flex-direction:column;gap:3px;padding-left:40px;counter-increment:hpstep;font-size:14px;line-height:1.45;color:var(--ink-soft);}
+.hp-steps-list li::before{content:counter(hpstep);position:absolute;left:0;top:0;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--sage-dim);color:var(--ink);font:700 14px 'Inter',sans-serif;}
+.hp-steps-list strong{color:var(--ink);font-size:16px;font-weight:700;}
+.hp-steps .hp-how-link{margin-top:16px;font-size:14px;}
+@media (max-width:900px){
+  .hp-ideas-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media (max-width:700px){
+  .hp-ideas{margin-bottom:24px;}
+  .hp-ideas-grid{gap:10px;}
+  .hp-idea-photo{aspect-ratio:4/3;}
+  .hp-idea-body{padding:9px 11px 11px;}
+  .hp-idea-title{font-size:16px;}
+  .hp-idea-count{font-size:12px;}
+  /* The week's walks as compact rows: photo beside the name and facts. */
+  .hp-featured{padding:20px 16px;}
+  .hp-featured .hp-coll-sub,.hp-featured .hp-coll-rank-row{display:none;}
+  .hp-featured .hp-coll-grid{grid-template-columns:minmax(0,1fr);gap:10px;}
+  .hp-featured .hp-ccard.tcard{flex-direction:row;align-items:stretch;min-height:100px;}
+  .hp-featured .hp-ccard .tcard__photo{position:static;flex:0 0 100px;width:100px;aspect-ratio:auto;}
+  /* The verdict sits under the facts, beside the photo, not over it. */
+  .hp-featured .hp-ccard .tcard__verdict{left:112px;bottom:10px;max-width:calc(100% - 124px);padding:3px 9px 3px 8px;box-shadow:none;border:1px solid var(--paper-line);font-size:12px;}
+  .hp-featured .hp-ccard .tcard__body{gap:4px;padding:10px 12px 42px;}
+  .hp-featured .hp-ccard .tcard__verdict small{display:none;}
+  .hp-featured .hp-ccard .tcard__meta{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;}
+  .hp-featured .hp-ccard .tcard__name{font-size:16px;}
+  .hp-featured .hp-ccard .tcard__chips,.hp-featured .hp-ccard .tcard__watch{display:none;}
+  .hp-mapcard{margin:24px 0;padding:16px;gap:12px;}
+  .hp-steps-list{grid-template-columns:minmax(0,1fr);}
 }

@@ -119,6 +119,7 @@
     { value:'FR', label:tx('France') },
     { value:'AT', label:tx('Austria') },
     { value:'CH', label:tx('Switzerland') },
+    { value:'DE', label:tx('Germany') },
   ];
   const REGIONS = [
     { value:'all', label:tx('All regions'), countryCode:'all' },
@@ -133,6 +134,7 @@
     { value:'frenchalps', label:tx('French Alps'), countryCode:'FR' },
     { value:'tyrol', label:tx('Tyrol & Carinthia'), countryCode:'AT' },
     { value:'switzerland', label:tx('Switzerland'), countryCode:'CH' },
+    { value:'bavaria', label:tx('Bavarian Alps'), countryCode:'DE' },
   ];
 
   const THEME_MATCHERS = {

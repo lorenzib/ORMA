@@ -14,6 +14,8 @@ Catalogue area amendment (Alps): 2026-10-27
 
 Catalogue area amendment (western Alps and Switzerland): 2026-11-03
 
+Catalogue area amendment (Bavarian Alps): 2026-12-04
+
 ## Purpose
 
 This charter closes the first planning cycle and fixes the target for the first
@@ -144,6 +146,20 @@ there is sealed. A French area outside Savoy uses Savoy's French standard plus
 the commune's and any park's own rules. Piedmont uses the Italian national
 ordinance plus the commune's and any park's own rules. Each new area opens as
 an ORMA region in its own pull request before its first walks arrive.
+
+### Catalogue area amendment (Bavarian Alps, 2026-12-04)
+
+The product owner widened the catalogue area on 4 December 2026 ("Yes,
+Bavarian Alps"). On top of the areas above, the catalogue may grow in:
+
+- **Germany:** the Bavarian Alps, starting with the Ammergau Alps, the
+  Zugspitz Region (Werdenfels and the Karwendel side), the Tegernsee and
+  Schliersee valleys and Aschau im Chiemgau.
+
+The rules of the amendments above still apply. Germany is a new country, so it
+needs its own dog-access standard, approved by the owner, before a walk there
+is sealed; the draft is `docs/editorial/germany-sources-and-dog-rules.md`. It
+opens as the ORMA region `bavaria` (country DE).
 
 ### Optional multiple-dog profile amendment
 

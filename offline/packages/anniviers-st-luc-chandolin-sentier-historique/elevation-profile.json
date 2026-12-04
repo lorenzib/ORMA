@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "anniviers-st-luc-chandolin-sentier-historique",
+  "distanceKm": 9.6,
+  "ascentM": 263,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1668
+    },
+    {
+      "km": 0.7,
+      "elev": 1723
+    },
+    {
+      "km": 1.5,
+      "elev": 1737
+    },
+    {
+      "km": 2.2,
+      "elev": 1771
+    },
+    {
+      "km": 2.9,
+      "elev": 1758
+    },
+    {
+      "km": 3.7,
+      "elev": 1835
+    },
+    {
+      "km": 4.4,
+      "elev": 1871
+    },
+    {
+      "km": 5.2,
+      "elev": 1866
+    },
+    {
+      "km": 5.9,
+      "elev": 1860
+    },
+    {
+      "km": 6.6,
+      "elev": 1747
+    },
+    {
+      "km": 7.3,
+      "elev": 1772
+    },
+    {
+      "km": 8.1,
+      "elev": 1747
+    },
+    {
+      "km": 8.8,
+      "elev": 1739
+    },
+    {
+      "km": 9.5,
+      "elev": 1706
+    },
+    {
+      "km": 9.6,
+      "elev": 1668
+    }
+  ]
+}

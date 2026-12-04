@@ -30,7 +30,7 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
 <link rel="stylesheet" href="styles.css?v=20261202-95">
 <link rel="stylesheet" href="homepage-mobile.css?v=20260916-1">
-  <link rel="stylesheet" href="homepage-editorial.css?v=20261204-21">
+  <link rel="stylesheet" href="homepage-editorial.css?v=20261204-23">
 <link rel="stylesheet" href="geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="discovery-filters.css">
 </head>
@@ -82,16 +82,16 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
            dog on the Trails page. homepage-dog-first.js runs it. -->
       <div class="hp-dogfirst" id="hpDogFirst" hidden>
         <form class="hp-df-step" id="hpDfNameStep" novalidate>
-          <h1 class="hp-df-title" data-i18n="hp.df.title">What's your dog's name?</h1>
-          <p class="hp-df-sub" data-i18n="hp.df.sub">Then we'll show you their best walks.</p>
+          <h1 class="hp-df-title" data-i18n="hp.df.title">Who's coming on the walk today?</h1>
+          <p class="hp-df-sub" data-i18n="hp.df.sub">Tell us your dog's name and we'll show you their best walks.</p>
           <div class="hp-df-namerow">
-            <input id="hpDfName" class="hp-df-input" type="text" maxlength="40" autocomplete="off" autocapitalize="words" enterkeyhint="go" placeholder="e.g. Teo" data-i18n-ph="hp.df.namePh" aria-label="Your dog's name" data-i18n-aria-label="hp.df.nameAria">
+            <input id="hpDfName" class="hp-df-input" type="text" maxlength="40" autocomplete="off" autocapitalize="words" enterkeyhint="go" placeholder="e.g. Luna" data-i18n-ph="hp.df.namePh" aria-label="Your dog's name" data-i18n-aria-label="hp.df.nameAria">
             <button type="submit" class="hp-df-go" data-i18n="hp.df.go">Show me walks</button>
           </div>
           <button type="button" class="hp-df-link" id="hpDfSearch" data-i18n="hp.df.orSearch">Or search a place</button>
         </form>
         <form class="hp-df-step" id="hpDfAboutStep" hidden novalidate>
-          <h1 class="hp-df-title" id="hpDfHello" tabindex="-1">Nice to meet you</h1>
+          <h1 class="hp-df-title" id="hpDfHello" tabindex="-1">Great, let's go!</h1>
           <fieldset class="hp-df-q">
             <legend id="hpDfSizeQ">What size is your dog?</legend>
             <div class="hp-df-opts">
@@ -177,34 +177,6 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 
   <!-- Audit 12: on a phone the week's walks come here, before the map, so a
        guest sees walks on the first screen (the guest controller fills it). -->
-  <div class="hp-top-walks" id="hpTopWalks" hidden></div>
-
-  <!-- Every walk on the map, for guests too (owner, 28 Nov 2026). The same
-       map as the Trails page (browse-map.js on explore-map.js), coloured for
-       the dog being previewed, and kept in step with the dog and filters. -->
-  <section class="hp-map-section" aria-labelledby="hpMapTitle">
-    <div class="hp-map-head">
-      <div>
-        <div class="hp-kick hp-kick-left" data-i18n="hp.map.kick">On the map</div>
-        <h2 class="hp-map-h2" id="hpMapTitle" data-i18n="hp.map.title">Every walk, coloured for your dog</h2>
-      </div>
-      <a class="hp-how-link hp-map-all" href="browse-trails.html" data-i18n="hp.map.browse">Browse them as a list →</a>
-    </div>
-    <div class="hp-map-pane li-map" aria-label="Map of trails" data-i18n-aria-label="browse.map.aria">
-      <div id="hpMap">
-        <div class="browse-map-placeholder"><strong data-i18n="browse.map.loading">Loading the trail map…</strong></div>
-      </div>
-      <div class="browse-map-key" id="hpMapKey" aria-label="What the colours mean" data-i18n-aria-label="browse.map.keyAria">
-        <span class="browse-map-key__title" id="hpMapKeyTitle" data-i18n="page.browseTrails.forAMediumDog">For a medium dog</span>
-        <span class="browse-map-key__row"><i class="browse-map-key__dot" data-fit="good"></i><span data-category="strong-option"></span></span>
-        <span class="browse-map-key__row"><i class="browse-map-key__dot" data-fit="fair"></i><span data-category="possible-with-cautions"></span></span>
-        <span class="browse-map-key__row"><i class="browse-map-key__dot" data-fit="poor"></i><span data-category="not-recommended"></span></span>
-      </div>
-      <a id="hpMapDrawBtn" class="li-map-draw" href="route-planner.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8.5a3.5 3.5 0 0 0 0-7h-9a3.5 3.5 0 0 1 0-7H16"/></svg><span data-i18n="page.index.drawARouteHere">Draw a route here</span></a>
-      <button id="hpMapExpandBtn" type="button" class="map-expand-btn li-map-expand" aria-label="Expand map" aria-expanded="false" data-i18n-aria-label="page.index.expandMap"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg> <span data-i18n="page.index.expandMap">Expand map</span></button>
-    </div>
-  </section>
-
   <!-- CONTENT: results OR collections -->
   <div class="hp-content" id="hpContent"></div>
 </div>
@@ -669,7 +641,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="script.js?v=20261202-2" defer></script>
 <script src="dog-wizard.js?v=20260917-1" defer></script>
 <script src="collections-data.js?v=20261202-60" defer></script>
-<script src="trail-weather-window.js?v=20261106-2"></script><script src="homepage-conditions.js?v=20260908-2"></script><script src="homepage-search.js?v=20261203-12" defer></script><script src="homepage-dog-first.js?v=20261204-1" defer></script>
+<script src="trail-weather-window.js?v=20261106-2"></script><script src="homepage-conditions.js?v=20260908-2"></script><script src="homepage-search.js?v=20261204-42" defer></script><script src="homepage-dog-first.js?v=20261204-1" defer></script>
 <script src="homepage-mobile.js?v=20261120-om1" defer></script>
 </body>
 </html>

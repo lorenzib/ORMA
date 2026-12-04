@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "anniviers-st-luc-chandolin-sentier-historique",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.6,
+    "ascentM": 263,
+    "highestPointM": 1871,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 46.220571,
+    "lng": 7.59751,
+    "label": "St-Luc, the village centre by the tourist office, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk crosses the Route de Chandolin twice each way: keep your dog close at the crossings.",
+    "Around the Route de Chandolin crossing the path runs through the edge of the Par di Modzes wildlife rest zone: from 1 December to 15 April keep to the marked path and keep your dog on a lead there.",
+    "Inside St-Luc and Chandolin the commune requires a lead.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The historic trail from St-Luc to Chandolin": "Il sentiero storico da St-Luc a Chandolin",
+    "St-Luc, the village centre by the tourist office, the published start": "St-Luc, il centro del villaggio presso l’ufficio turistico, la partenza ufficiale",
+    "The walk crosses the Route de Chandolin twice each way: keep your dog close at the crossings.": "Il percorso attraversa la Route de Chandolin due volte all’andata e due al ritorno: tieni il cane vicino agli attraversamenti.",
+    "Around the Route de Chandolin crossing the path runs through the edge of the Par di Modzes wildlife rest zone: from 1 December to 15 April keep to the marked path and keep your dog on a lead there.": "Presso l’attraversamento della Route de Chandolin il sentiero passa al margine della zona di tranquillità per la fauna di Par di Modzes: dal 1° dicembre al 15 aprile resta sul sentiero segnalato e lì tieni il cane al guinzaglio.",
+    "Inside St-Luc and Chandolin the commune requires a lead.": "Dentro St-Luc e Chandolin il comune richiede il guinzaglio."
+  }
+}
