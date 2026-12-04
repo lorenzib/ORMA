@@ -201,6 +201,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "fvg-venzone-anello-delle-chiesette": "Sentiero Natura - Anello delle chiesette di Venzone",
   "gailtal-almkaese-sonnenalpe": "Passeggiata dei formaggi d’alpeggio, Sonnenalpe Nassfeld",
   "gailtal-auernig-hoehenweg": "Passeggiata in cresta sull’Auernig, Nassfeld",
+  "gemona-piana-silans-scluses": "La piana di Gemona: dalla fontana di Silans agli Sclusés",
   "giro-del-bulacia": "Giro della Bullaccia",
   "giro-del-sasso-lungo": "Giro del Sasso Lungo",
   "giudicarie-san-martino-bosco-scolpito": "San Martino – Bosco Scolpito",

@@ -19,8 +19,10 @@
       // entrance roundabout past the Casere Collalt, Barzan and Caseratte to the tarmac by the ENEL cabin of Col Alto.
       // No authority publishes figures: km, climb and time are measured by ORMA (EU-DEM 25 m via opentopodata, every 100 m,
       // 10 m threshold; DIN 33466). Photo: Mapillary, borgofum, 25 October 2025, at Casera Caseratte, 2 m from the line.
-      // Dogs: Aviano's rural police regulation is indexed online with a lead rule in places open to the public (art. 43), but
-      // its text could not be opened on 3 December 2026, so only the national rule is cited. No park, reserve, biotope or
+      // Dogs, 4 December 2026: Aviano's rural police regulation is indexed online with a lead rule in places open to the public
+      // (art. 43), but its text could not be opened (3 December 2026), so the source is unconfirmed. On the owner's decision of
+      // 4 December 2026 ("Build with a lead line") the walk carries that lead rule for the whole walk, with the national rule
+      // kept beside it. No park, reserve, biotope or
       // Natura 2000 site on the line or within 300 m (FVG SITI_PROT layers); the nearest, Foresta del Cansiglio, is 3.5 km away.
       area: 'Piancavallo, Aviano',
       valley: 'Valcellina – Piancavallo',
@@ -61,7 +63,7 @@
       rifugi: [],
       curated: true,
       tier: 'route-audited',
-      reviewedAt: '2026-12-03',
+      reviewedAt: '2026-12-04',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'Mapillary, borgofum, CC BY-SA 4.0: the pastures at Casera Caseratte with the track and the trail signs, 25 October 2025, no snow, 2 m from the line.',
@@ -76,13 +78,13 @@
         sources: [
           'PromoTurismoFVG, Piancavallo summer map 2026, and the Promo Tur / AIAT trail map text on MyPiancavallo: the Passeggiata delle Malghe, yellow-blue waymarks; officially kept on the owner’s decision of 3 December 2026',
           'OpenStreetMap relation 3508653 and its ways: about 5.4 km of farm and forest track, 1.7 km of path (0.5 km graded hiking, T1) and 0.8 km of Via Collalto (104 m tertiary, the rest a residential lane); no via ferrata, ladder or T2+ grade',
-          'Comune di Aviano: no dog rule could be read on 3 December 2026 (its rural police regulation is indexed with a lead rule in places open to the public, but the text did not open), so the national rule is cited',
+          'Comune di Aviano, rural police regulation (Regolamento di polizia rurale), art. 43: dogs on a lead in places open to the public, applied to the whole walk. Source unconfirmed: the regulation is indexed online with this rule, but its text could not be opened (3 December 2026); built with the lead line on the owner’s decision of 4 December 2026',
           'Ministero della Salute, Ordinanza 6 agosto 2013 on dog aggression, extended by the Ordinanza of 16 July 2026: a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried',
           'Regione Friuli Venezia Giulia protected-area layers (SITI_PROT WFS: regional parks and reserves, state reserves, biotopes, communal parks, SIC/ZSC and ZPS): none on the line or within 300 m; nearest Natura 2000 site Foresta del Cansiglio (IT3310006), 3.5 km',
           'OpenStreetMap woodland: about 45% of the line under trees',
           'Ground heights: EU-DEM 25 m via opentopodata, every 100 m, 10 m threshold; walking time by DIN 33466'
         ],
-        date: '2026-12-03'
+        date: '2026-12-04'
       },
       shadeCoverage: 45,
       heatRisk: 'moderate',
@@ -91,7 +93,7 @@
       shadeDescription: 'Nearly half shaded: the stretches in beech and spruce woods, mostly on the way down to Casera Collalt and on the path back from Casera Caseratte; the malga pastures are open.',
       terrainDescription: 'An easy ring at 1,170–1,365 m below Piancavallo on wide farm and forest tracks and woodland paths, past the old summer farms of Collalt, Barzan and Caseratte, with no exposed or steep sections.',
       waterDescription: 'No drinking fountain is mapped on the loop; carry water for your dog.',
-      dogNotes: 'Keep your dog on a lead of at most 1.5 m on Via Collalto and in the village, and carry a muzzle (national rule). Cattle may graze the pastures in summer: keep your dog close there.',
+      dogNotes: 'Keep your dog on a lead for the whole walk: Aviano’s rural police regulation (art. 43) requires a lead in places open to the public. On Via Collalto and in the village keep the lead to at most 1.5 m and carry a muzzle (national rule). Cattle may graze the pastures in summer: keep your dog close there.',
       tips: 'Park at Piazza Martiri della Libertà in Piancavallo and follow the yellow-blue waymarks of the Passeggiata delle Malghe: 7.9 km, about 190 m up and down, two and a half hours. Avoid the midday heat in high summer on the open pastures.',
       sourceLinks: [
         { label: 'PromoTurismoFVG, Piancavallo summer map 2026 (PDF)', url: 'https://www.turismofvg.it/proxyvfs.axd/null/r362075/summer-map-piancavallo_2026-pdf?ext=.pdf' },
@@ -93028,6 +93030,81 @@
       ],
       startPoint: { lat: 46.749902, lng: 11.660066, label: "The church of Raas (820 m), the published start" },
       desc: "A short, level nature trail from the church of Raas to the marsh pond of the Raiermoos biotope and around it, with information boards and a point for watching birds. 2.2 km, about 45 minutes."
+    },
+    'gemona-piana-silans-scluses': {
+      // Hand audit: 4 December 2026, verified on arrival (Gemona batch 1, a walk from VisitGemona (Comune di Gemona del Friuli) on Outdooractive).
+      // VisitGemona (Comune di Gemona del Friuli) on Outdooractive: “La piana di Gemona del Friuli: tra storia e natura”, drawn on 44 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Gemona del Friuli for almost the whole line, and Artegna for a short stretch by the underpasses (OSM admin areas); neither publishes a dog rule online that we could read, so the national rule and LR 20/2012 apply. No park, reserve, biotope, communal park or Natura 2000 site on the line or within 300 m (FVG SITI_PROT layers); the nearest, the ZSC Lago Minisini e Rivoli Bianchi, is about 3 km away. Roads: 5.3 km of quiet paved lanes (OSM unclassified, residential and service: Via Vuarbe, Via Paludo, Via San Biagio, Via Godo, Via Monte Glemine), 62% of the walk, allowed on the owner’s call of 4 December 2026 for a flat winter walk mostly on quiet lanes, and said on the walk; 10–20 m of tertiary road at the Via Sofia Pecol crossing. The board’s own line walks the stretch between the Orvenco ford and the underpasses twice (out to the Sclusés basin and back, “si torna sui propri passi”): declared as walkedTwice, guide on line 100%, line on guide 100%. No T2 (OSM). Between 177 m and 200 m: a winter walk, shown in the board’s months (January to June, September to December; the board advises against July and August for the heat).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Godo – Orvenco – Sclusés, Gemona del Friuli",
+      distance: 8.7,
+      elevation: 23,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Fontana di Silans with an out-and-back to the Sclusés basin, as VisitGemona draws it: from the Orvenco ford to the underpasses the walk goes out and comes back the same way (8.7 km in all, 23 m of climb).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Fontana di Silans, the old spring in Godo on the south side of Gemona del Friuli, where the board’s walk begins; you can park by the fountain.",
+        "sequence": "Walk south along Via Monte Glemine and then Via Vuarbe, quiet paved lanes that turn to gravel near the ford over the Orvenco stream. About 200 m past the stream turn right towards two underpasses; after the first, turn right up a short ramp onto the FVG1 cycle path by the old iron railway bridge and follow it left for about 120 m. Leave it for the small path along the bank of the Orvenco to the Sclusés basin, the southernmost point of the walk, and come back on the gravel road to the underpasses and over the ford to Via Vuarbe. Turn left into Via Paludo and follow it to its end, about 1 km, at the crossroads with Via Campo, Via Sofia Pecol and Via San Biagio. Turn right on Via San Biagio for about 1 km, then right on a lane beside the irrigation channel, over its only bridge and straight on to Via Godo by the Aghegole farm restaurant. Turn right on Via Godo, past the roundabout, into Via Silans and back to the fountain.",
+        "switches": "Via Monte Glemine and Via Vuarbe south to the ford over the Orvenco; right towards the two underpasses, then up onto the FVG1 cycle path by the iron railway bridge; the path along the Orvenco bank to the Sclusés basin; back on the gravel road to the underpasses and the ford; left into Via Paludo to its end; right on Via San Biagio; right on the lane beside the irrigation channel to Via Godo; right on Via Godo, past the roundabout, into Via Silans and the fountain.",
+        "sources": [
+          {
+            "label": "VisitGemona, La piana di Gemona del Friuli: tra storia e natura",
+            "url": "https://www.outdooractive.com/it/r/242838209",
+            "authority": "Comune di Gemona del Friuli (VisitGemona)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The gravel field road near the Sclusés basin on the plain of Gemona (borgofum on Mapillary, CC BY-SA 4.0), 15 October 2017, 3 m from the line.",
+        route: "Official loop of 8.7 km from The Fontana di Silans in Godo, Gemona del Friuli, as VisitGemona (Comune di Gemona del Friuli) on Outdooractive publishes it; the stored line is drawn on 44 OSM ways along the published line, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "No number: the board’s route from the Fontana di Silans south on Via Monte Glemine and Via Vuarbe over the Orvenco ford, along the FVG1 cycle path and the Orvenco bank to the Sclusés basin and back the same way to Via Vuarbe, then Via Paludo, Via San Biagio, the lane by the irrigation channel and Via Godo back to the fountain, as VisitGemona describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8.7 km, 23 m up and down, 4:00 h, Facile, between 177 m and 200 m (VisitGemona, Outdooractive 242838209). The board’s time allows for a leisurely pace with stops; at a steady walk ORMA measures about 2 h 15 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "VisitGemona, “La piana di Gemona del Friuli: tra storia e natura”",
+          "Comuni di Gemona del Friuli and Artegna: no dog rule of their own found online, so the national rule and the regional law apply; the board’s page asks walkers to keep dogs on a lead to protect the wildlife (advice)",
+          "Ministero della Salute, Ordinanza 6 agosto 2013 on dog aggression, extended by the Ordinanza of 16 July 2026: a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Regione Friuli Venezia Giulia, LR 20/2012 art. 21: a lead in urban areas and places open to the public; not required in open country and the mountains outside parks and nature areas",
+          "Regione Friuli Venezia Giulia protected-area layers (SITI_PROT WFS: regional parks and reserves, state reserves, biotopes, communal parks, SIC/ZSC and ZPS): none on the line or within 300 m; nearest Natura 2000 site Lago Minisini e Rivoli Bianchi, about 3 km",
+          "Roads: about 5.3 km of quiet paved lanes (62% of the walk), allowed for this flat winter walk on the owner’s call of 4 December 2026; 10–20 m of tertiary road at the Via Sofia Pecol crossing",
+          "OpenStreetMap ways along the board’s line (44 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The walk is mostly on quiet paved lanes (about 5.3 km), open to local cars and farm vehicles: keep your dog on a short lead there","The walk crosses Via Sofia Pecol and passes the roundabout on Via Godo: keep your dog close at the crossings","The walk fords the Orvenco stream on its gravel bed and passes two underpasses, which can be flooded after heavy rain","A short stretch on the FVG1 cycle path, shared with cyclists","Little shade: the board advises against July and August for the heat. Ticks are common in the area: check your dog after the walk"],
+      terrainType: "Quiet paved lanes (about 5.3 km), gravel field roads, a riverbank path and a short stretch of cycle path",
+      shadeDescription: "Mostly open across the fields; a little shade from the hedges and the riverside trees along the Orvenco and near the Sclusés basin.",
+      terrainDescription: "The plain of Osoppo and Gemona lies between the morainic hills to the south and the Prealps to the north, a small Friulian plain of its own, with gravelly ground to the north and fine clay to the south, where the water that sinks upstream comes back to the surface as springs. The walk crosses this farmland of fields, dry-stone walls and rows of pollarded mulberry trees, once kept for silkworms, to the Sclusés: a small artificial basin where Gemona’s mill channels and the Orvenco stream meet, and where the spring-fed Ledra river begins. Ducks and herons winter on the basin. The start is the Fontana di Silans in Godo, a spring used since Roman times, when a supply station on the road over the Alps stood here.",
+      waterDescription: "The Fontana di Silans at the start is an old spring fountain, not mapped as drinking water; OSM maps no drinking water on the line. The Orvenco is often dry, and the Sclusés basin is a reservoir. Carry water for your dog.",
+      dogNotes: "The walk is mostly on quiet paved lanes, open to local cars and farm vehicles: keep your dog on a short lead there, and on a lead of at most 1.5 m in Godo, with a muzzle carried (national rule). The board asks walkers to keep dogs on a lead all the way, to protect the roe deer, wild boar and other animals of the fields and river woods.",
+      tips: "Park by the Fontana di Silans in Godo: 8.7 km and 23 m of climb, 4 h as the board lists with stops, about 2 h 15 at a steady walk. From Gemona station it is about 3 km on foot to the start. In spring the path along the Orvenco bank may be overgrown: then stay on the gravel road beside it to the Sclusés.",
+      sourceLinks: [
+        { label: "VisitGemona, La piana di Gemona del Friuli: tra storia e natura", url: "https://www.outdooractive.com/it/r/242838209" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Friuli Venezia Giulia, Cani: guinzaglio sì o no (LR 20/2012)", url: "https://www.regione.fvg.it/rafvg/cms/RAFVG/salute-sociale/igiene-urbana-veterinaria/FOGLIA11/" },
+        { label: "Regione Friuli Venezia Giulia, protected areas (SITI_PROT geoservice)", url: "https://serviziogc.regione.fvg.it/geoserver/SITI_PROT/wfs?service=WFS&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 1.7, to: 2.92, note: "The Orvenco ford, the underpasses and the FVG1 cycle path on the way out to the Sclusés basin, as the page’s directions go." },
+        { from: 4.43, to: 5.66, note: "The same way back to the ford and Via Vuarbe (“Dopo aver visitato gli Scluses si torna sui propri passi”)." }
+      ],
+      startPoint: { lat: 46.272196, lng: 13.143636, label: "The Fontana di Silans in Godo, Gemona del Friuli, the published start" },
+      desc: "A flat walk across the plain below Gemona del Friuli, mostly on quiet paved lanes, from the old Roman spring of Silans in Godo over the Orvenco to the Sclusés basin, where the Ledra river begins, and back through the fields: 8.7 km, 4 h as the board lists."
     }
   };
 

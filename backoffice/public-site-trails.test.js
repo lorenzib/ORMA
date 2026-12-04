@@ -556,8 +556,11 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Fonteghi and the Colbricon lakes from Malga Ces.
     // Then 786 and 784 with one Valle Isarco walk: the nature trail from
     // Raas around the Raiermoos biotope.
-    expect(catalogue).toHaveLength(786);
-    expect(currentSiteTrails(catalogue)).toHaveLength(784);
+    // Then 787 and 785 with the first Gemona walk: the plain of Gemona from
+    // the Silans spring to the Sclusés basin, a flat winter walk mostly on
+    // quiet lanes.
+    expect(catalogue).toHaveLength(787);
+    expect(currentSiteTrails(catalogue)).toHaveLength(785);
   });
 
   test('requires the artwork the public trail page needs',()=>{
