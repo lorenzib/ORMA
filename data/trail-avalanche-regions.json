@@ -53,11 +53,25 @@
       ],
       "highPoint": 1240
     },
+    "alpbachtal-alpbacher-heimatweg": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-01"
+      ],
+      "highPoint": 1187
+    },
     "alpbachtal-berglsteiner-see": {
       "regions": [
         "AT-07-05"
       ],
       "highPoint": 762
+    },
+    "alpbachtal-kultour-burgenweg": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-01"
+      ],
+      "highPoint": 603
     },
     "alpbachtal-reintalersee-kramsach": {
       "regions": [
@@ -160,6 +174,18 @@
         "IT-25-BS-02"
       ],
       "highPoint": 182
+    },
+    "antholz-mittertaler-hoehenweg-loop": {
+      "regions": [
+        "IT-32-BZ-12"
+      ],
+      "highPoint": 1863
+    },
+    "antholz-vogelgrand-passo-stalle": {
+      "regions": [
+        "IT-32-BZ-13"
+      ],
+      "highPoint": 2257
     },
     "aosta-champoluc-cascata-mascognaz": {
       "regions": [
@@ -630,6 +656,13 @@
       ],
       "highPoint": 1571
     },
+    "eggental-frommer-alm-piazza-walther": {
+      "regions": [
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 2024
+    },
     "eggental-frommer-ochsenhuette": {
       "regions": [
         "IT-32-BZ-18",
@@ -651,6 +684,28 @@
       ],
       "highPoint": 1922
     },
+    "eggental-lago-di-carezza-anello-lungo": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 1667
+    },
+    "eggental-lago-di-carezza-baita-haeusler-sam": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 1578
+    },
+    "eggental-nova-levante-anello-maso-jocher": {
+      "regions": [
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 1552
+    },
     "eggental-passo-nigra-baita-messnerjoch": {
       "regions": [
         "IT-32-BZ-18",
@@ -670,6 +725,13 @@
         "IT-32-BZ-17"
       ],
       "highPoint": 1523
+    },
+    "eisacktal-raas-raiermoos": {
+      "regions": [
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-01"
+      ],
+      "highPoint": 845
     },
     "erterle-malga-masi-fravort": {
       "regions": [
@@ -843,6 +905,13 @@
         "IT-32-TN-15"
       ],
       "highPoint": 1249
+    },
+    "fiemme-malga-fraul-belvedere-anterivo": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-TN-09"
+      ],
+      "highPoint": 1345
     },
     "fiemme-masi-comunicanti": {
       "regions": [
@@ -2344,6 +2413,12 @@
       ],
       "highPoint": 1065
     },
+    "paganella-fai-sentiero-ardito-alberto": {
+      "regions": [
+        "IT-32-TN-11"
+      ],
+      "highPoint": 1098
+    },
     "paganella-giro-del-lago-di-molveno": {
       "regions": [
         "IT-32-TN-05",
@@ -2356,6 +2431,12 @@
         "IT-32-TN-11"
       ],
       "highPoint": 295
+    },
+    "paganella-giro-lago-di-andalo": {
+      "regions": [
+        "IT-32-TN-05"
+      ],
+      "highPoint": 1050
     },
     "paganella-passeggiata-del-ciclamino": {
       "regions": [
@@ -2386,6 +2467,12 @@
         "IT-32-TN-06"
       ],
       "highPoint": 1581
+    },
+    "peio-fontanino-malga-palu": {
+      "regions": [
+        "IT-32-TN-19"
+      ],
+      "highPoint": 1814
     },
     "piancavallo": {
       "regions": [
@@ -2496,6 +2583,12 @@
       ],
       "highPoint": 1949
     },
+    "primiero-laghi-di-colbricon-da-malga-ces": {
+      "regions": [
+        "IT-32-TN-13"
+      ],
+      "highPoint": 1964
+    },
     "primiero-malga-ces": {
       "regions": [
         "IT-32-TN-13"
@@ -2531,6 +2624,19 @@
         "IT-32-TN-13"
       ],
       "highPoint": 928
+    },
+    "primiero-rifugio-boz-da-rifugio-fonteghi": {
+      "regions": [
+        "IT-32-TN-13",
+        "IT-34-BL-06"
+      ],
+      "highPoint": 1640
+    },
+    "primiero-rifugio-treviso-val-canali": {
+      "regions": [
+        "IT-32-TN-13"
+      ],
+      "highPoint": 1666
     },
     "primiero-san-martino-di-castrozza-val-di-roda-prati-col": {
       "regions": [
@@ -2634,32 +2740,6 @@
         "AT-07-03"
       ],
       "highPoint": 1170
-    },
-    "seefeld-w18-winterwanderung-wildmoos": {
-      "regions": [
-        "AT-07-03"
-      ],
-      "highPoint": 1357
-    },
-    "seefeld-wanderung-entlang-dem-achweg": {
-      "regions": [
-        "AT-07-03"
-      ],
-      "highPoint": 1179
-    },
-    "seefeld-wanderung-zum-hochleithenkopf": {
-      "regions": [
-        "AT-07-03",
-        "AT-07-04",
-        "AT-07-04-01"
-      ],
-      "highPoint": 1197
-    },
-    "seefeld-wanderung-zur-gaistalalm-und-tillfussalm": {
-      "regions": [
-        "AT-07-03"
-      ],
-      "highPoint": 1433
     },
     "seefeld-wanderung-zur-haemmermoosalm": {
       "regions": [
@@ -3678,6 +3758,13 @@
         "IT-32-BZ-15"
       ],
       "highPoint": 772
+    },
+    "winter-carezza-baita-haeusler-sam": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 1578
     },
     "winter-carezza-passeggiata-elisabetta": {
       "regions": [

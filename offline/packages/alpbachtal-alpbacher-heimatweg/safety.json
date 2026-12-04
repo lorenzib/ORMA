@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpbachtal-alpbacher-heimatweg",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 200,
+    "highestPointM": 1187,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 32
+  },
+  "trailhead": {
+    "lat": 47.39855,
+    "lng": 11.943565,
+    "label": "Tourist office in the centre of Alpbach"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts in the village centre and crosses the main road (L46): keep your dog on a short lead there.",
+    "The board warns that the paths are slippery when wet.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Heimatweg loop round Alpbach": "L’anello dell’Heimatweg intorno ad Alpbach",
+    "Tourist office in the centre of Alpbach": "Ufficio turistico nel centro di Alpbach",
+    "The walk starts in the village centre and crosses the main road (L46): keep your dog on a short lead there.": "Il percorso parte dal centro del paese e attraversa la strada principale (L46): tieni il cane al guinzaglio corto.",
+    "The board warns that the paths are slippery when wet.": "L’ente turistico avverte che i sentieri sono scivolosi quando sono bagnati."
+  }
+}

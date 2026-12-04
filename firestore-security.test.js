@@ -186,8 +186,8 @@ describe('SEC-01 Firestore configuration contract', () => {
     const states = fs.readFileSync(path.join(root, 'community-content-states.js'), 'utf8');
     const trailShell = fs.readFileSync(path.join(root, 'trail.html'), 'utf8');
     const reports = fs.readFileSync(path.join(root, 'trail-reports.js'), 'utf8');
-    const photoPage = fs.readFileSync(path.join(root, 'photo-upload-page.js'), 'utf8');
-    const hazardPage = fs.readFileSync(path.join(root, 'trail-report-page.js'), 'utf8');
+    const photoPage = fs.readFileSync(path.join(root, 'trail-popups.js'), 'utf8');
+    const hazardPage = fs.readFileSync(path.join(root, 'trail-hazards.js'), 'utf8');
     expect(states).toContain("'draft', 'pending', 'visible', 'reported', 'hidden', 'removed'");
     expect(rules).toContain("function isCommunityState(status)");
     expect(rules).not.toContain("'active'");
@@ -200,8 +200,8 @@ describe('SEC-01 Firestore configuration contract', () => {
     expectTrailBundleLoaded();
     expectBundledBefore('community-content-states.js', 'trail-reports.js');
     expect(reports).toContain('countsTowardRating(review.status)');
-    expect(photoPage).toContain('DoloPawsCommunity.addTrailPhoto');
-    expect(hazardPage).toContain('DoloPawsCommunity.addFlag');
+    expect(photoPage).toContain('community.addTrailPhoto(trail.id');
+    expect(hazardPage).toContain('service.reportTrailHazard(');
     expect(hazardPage).not.toContain('dolopaws-design-reports');
     expect(hazardPage).not.toContain('within the hour');
   });

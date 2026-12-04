@@ -37,6 +37,9 @@ describe('labels written by scripts', () => {
     const runtime = window.DoloPawsMapRuntime;
     expect(runtime.mapOptions({}).locale['Map.Title']).toBe('Mappa');
     expect(runtime.mapOptions({}).locale['NavigationControl.ZoomIn']).toBe('Ingrandisci');
+    // Map pins and pop-up close buttons are read aloud too (live scan 4 Dec found "Map marker").
+    expect(runtime.mapOptions({}).locale['Marker.Title']).toBe('Segnaposto sulla mappa');
+    expect(runtime.mapOptions({}).locale['Popup.Close']).toBe('Chiudi il riquadro');
     window.DoloPawsI18n.lang = 'en';
     expect(runtime.mapOptions({}).locale).toBeUndefined();
   });
