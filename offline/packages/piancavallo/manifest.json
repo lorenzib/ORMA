@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piancavallo",
   "name": "Piancavallo Malghe Loop",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T10:22:31.800Z",
+  "version": "2026.12.04-beta.2",
+  "generatedAt": "2026-12-04T13:37:15.631Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 575507,
@@ -233,7 +233,7 @@
       "label": "Piancavallo Malghe Loop safety information",
       "url": "safety.json",
       "bytes": 2087,
-      "sha256": "2d90aaa050e666ae7b25357073469960b2390b5ba20cb0d3ad10012c599680af"
+      "sha256": "98f49ec3be2ee55462b6b5fe04213e3eee0ae75d4b853ef77f3f990bc36c1e57"
     }
   ]
 }

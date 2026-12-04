@@ -1380,6 +1380,23 @@
       }
     },
     {
+      "id": "campodenno-dercolo-castel-belasi",
+      "approvedReviewId": "commons-campodenno-dercolo-castel-belasi-on-route",
+      "approvedAt": "2026-12-04T00:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-57161681.jpg",
+        "heroImage": "images/trails/trentino-57161681.jpg",
+        "imageAlt": "Seen from above, a square stone castle with a walled courtyard on a snowy knoll, ringed by rows of apple orchards and a strip of bare wood",
+        "imageCredit": "Castel Belasi above the orchards in winter, from a drone, on the walk",
+        "imageCreditText": "Castel Belasi above the orchards in winter, from a drone, on the walk by Syrio",
+        "imageCreator": "Syrio",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Castel_Belasi_by_drone_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "cembra-castello-segonzano",
       "approvedReviewId": "commons-cembra-castello-segonzano-on-route",
       "approvedAt": "2026-10-27T15:00:00.000Z",
@@ -3352,6 +3369,23 @@
       }
     },
     {
+      "id": "gemona-piana-silans-scluses",
+      "approvedReviewId": "mapillary-gemona-piana-silans-scluses-on-route",
+      "approvedAt": "2026-12-04T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gemona-piana-field-track.jpg",
+        "heroImage": "images/trails/gemona-piana-field-track.jpg",
+        "imageAlt": "A gravel field road with tree shadows runs between a grassy verge with young trees and a mown field of dry stubble, towards a line of poplars and willows under a clear blue autumn sky",
+        "imageCredit": "The gravel field road near the Sclusés basin on the plain of Gemona",
+        "imageCreditText": "The gravel field road near the Sclusés basin on the plain of Gemona by borgofum",
+        "imageCreator": "borgofum",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=459569208448580",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "gionghi-baita-belem-belvedere",
       "approvedReviewId": "mapillary-gionghi-baita-belem-belvedere-on-route",
       "approvedAt": "2026-12-04T14:00:00.000Z",
@@ -5047,6 +5081,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=311918814921485",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lienz-ederplan-runde-stronach",
+      "approvedReviewId": "commons-lienz-ederplan-runde-stronach-on-route",
+      "approvedAt": "2026-12-04T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lienz-ederplan-anna-schutzhaus.jpg",
+        "heroImage": "images/trails/lienz-ederplan-anna-schutzhaus.jpg",
+        "imageAlt": "Jagged grey limestone peaks rising above forested slopes and a green valley, seen past a wooden fence and the shingle roof of a hut, under a blue morning sky",
+        "imageCredit": "The Lienz Dolomites from the Anna-Schutzhaus",
+        "imageCreditText": "The Lienz Dolomites from the Anna-Schutzhaus by Herzi Pinki",
+        "imageCreator": "Herzi Pinki",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lienzer_Dolomiten_from_Anna-Schutzhaus.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -8781,6 +8832,23 @@
       }
     },
     {
+      "id": "osttirol-tristachersee-runde",
+      "approvedReviewId": "commons-osttirol-tristachersee-runde-on-route",
+      "approvedAt": "2026-12-04T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lienz-tristacher-see.jpg",
+        "heroImage": "images/trails/lienz-tristacher-see.jpg",
+        "imageAlt": "A calm green lake between steep slopes of dark spruce forest, with a grey mountain ridge at the far end under a clear blue sky",
+        "imageCredit": "The Tristacher See from the path at its west end",
+        "imageCreditText": "The Tristacher See from the path at its west end by Steffen 962",
+        "imageCreator": "Steffen 962",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2019_Osttirol_1201_Tristacher_See.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osttirol-wassererlebnisweg-st-jakob-i-d",
       "approvedReviewId": "commons-osttirol-wassererlebnisweg-st-jakob-i-d-on-route",
       "approvedAt": "2026-10-28T09:00:00.000Z",
@@ -9950,6 +10018,74 @@
         "imageLicence": "CC BY 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Weidachsee_(nahezu)_Gesamtansicht_v_OSO.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-w18-winterwanderung-wildmoos",
+      "approvedReviewId": "commons-seefeld-w18-winterwanderung-wildmoos-on-route",
+      "approvedAt": "2026-12-04T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-w18-wildmoos.jpg",
+        "heroImage": "images/trails/seefeld-w18-wildmoos.jpg",
+        "imageAlt": "A grassy meadow with a stone water trough and tall spruce trees, a gravel track and a mountain inn with white umbrellas on a slope, below a forested hillside",
+        "imageCredit": "The Wildmoosalm and its meadow, the turning point",
+        "imageCreditText": "The Wildmoosalm and its meadow, the turning point by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wildmoosalm_Seefeld_Bild_1_2023-10-10.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-wanderung-entlang-dem-achweg",
+      "approvedReviewId": "commons-seefeld-wanderung-entlang-dem-achweg-on-route",
+      "approvedAt": "2026-12-04T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-achweg.jpg",
+        "heroImage": "images/trails/seefeld-achweg.jpg",
+        "imageAlt": "A shallow, clear mountain stream over pale gravel banks, with meadows and a road beyond and a forested mountain with a grey rock face under a blue sky",
+        "imageCredit": "The Leutascher Ache, which the Achweg follows",
+        "imageCreditText": "The Leutascher Ache, which the Achweg follows by Kirk",
+        "imageCreator": "Kirk",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Leutascher_Ache_in_der_Gemeinde_Leutasch.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-wanderung-zum-hochleithenkopf",
+      "approvedReviewId": "commons-seefeld-wanderung-zum-hochleithenkopf-on-route",
+      "approvedAt": "2026-12-04T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-hochleithenkopf.jpg",
+        "heroImage": "images/trails/seefeld-hochleithenkopf.jpg",
+        "imageAlt": "A calm blue lake reflecting hotels and houses on its far shore, with a forested hill and grey jagged peaks behind under a clear deep-blue sky",
+        "imageCredit": "The Wildsee and the Wetterstein from the lake promenade",
+        "imageCreditText": "The Wildsee and the Wetterstein from the lake promenade by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wildsee_Seefeld_mit_Bergwelt_von_Rotplattenspitz_%C3%BCber_Wettersteinsptze_bis_Ahrnspitzen_und_Ausl%C3%A4ufer_der_Reither_Spitze_2023-10-11.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-wanderung-zur-gaistalalm-und-tillfussalm",
+      "approvedReviewId": "commons-seefeld-wanderung-zur-gaistalalm-und-tillfussalm-on-route",
+      "approvedAt": "2026-12-04T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-gaistal-tillfussalm.jpg",
+        "heroImage": "images/trails/seefeld-gaistal-tillfussalm.jpg",
+        "imageAlt": "A large white and dark-wood alpine house with firewood stacked along its walls, beside a gravel track and grass, among spruce trees below a pale rocky mountain ridge",
+        "imageCredit": "The Tillfussalm in the Gaistal, the turning point",
+        "imageCreditText": "The Tillfussalm in the Gaistal, the turning point by Klaus Mueller",
+        "imageCreator": "Klaus Mueller",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gaistal_Tillfussalm.JPG",
         "imageSourceType": "licensed-source"
       }
     },

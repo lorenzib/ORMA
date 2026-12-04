@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campodenno-dercolo-castel-belasi",
+  "distanceKm": 5.7,
+  "ascentM": 286,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 419
+    },
+    {
+      "km": 0.5,
+      "elev": 327
+    },
+    {
+      "km": 0.9,
+      "elev": 283
+    },
+    {
+      "km": 1.3,
+      "elev": 312
+    },
+    {
+      "km": 1.8,
+      "elev": 302
+    },
+    {
+      "km": 2.2,
+      "elev": 401
+    },
+    {
+      "km": 2.6,
+      "elev": 461
+    },
+    {
+      "km": 3.1,
+      "elev": 506
+    },
+    {
+      "km": 3.5,
+      "elev": 487
+    },
+    {
+      "km": 3.9,
+      "elev": 448
+    },
+    {
+      "km": 4.3,
+      "elev": 425
+    },
+    {
+      "km": 4.8,
+      "elev": 397
+    },
+    {
+      "km": 5.2,
+      "elev": 411
+    },
+    {
+      "km": 5.7,
+      "elev": 423
+    }
+  ]
+}

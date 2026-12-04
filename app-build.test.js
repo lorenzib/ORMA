@@ -387,5 +387,55 @@ describe('the app trail page', () => {
     expect(trailScript).toMatch(/views\.hidden = !src;/);
     expect(shell).toContain('html.orma-app body .td2.app-trail-photo>.td2-mapcard{display:none;}');
   });
+
+  // On 4 December the name could not be read in the app: the phone page had
+  // moved to dark ink on a light header, and the app still painted its own
+  // dark band behind it.
+  test('the name stays dark on the page\'s light header, in both views', () => {
+    const phone = trail.slice(trail.indexOf('@media(max-width:700px){\n  .td2-hero{'));
+    expect(phone).toMatch(/\.td2-hero\{background:#F4F1E8;color:#24302A;\}/);
+    expect(phone).toMatch(/\.td2-hero #trailName\{color:#24302A;/);
+    const heroRules = shell.match(/html\.orma-app body [^{]*\.td2-hero[^{]*\{[^}]*\}/g) || [];
+    expect(heroRules.length).toBeGreaterThan(3);
+    for(const rule of heroRules) expect(rule).not.toMatch(/background:|[{;]color:/);
+  });
+
+  test('Walks nearby sits under the top row, clear of the Photo/Map switch', () => {
+    expect(trail).toContain('id="nearbyMapBtn"');
+    expect(shell).toMatch(/\.app-trail-switch\{position:absolute;z-index:30;top:calc\(12px \+ env\(safe-area-inset-top,0px\)\);left:50%/);
+    expect(shell).toMatch(/#trailMapBox:not\(\.map-fs\) #nearbyMapBtn\{top:calc\(70px \+ env\(safe-area-inset-top,0px\)\);left:68px;\}/);
+    // The live pill is centred on the row below, so it cannot land on the button.
+    expect(shell).toMatch(/#trailMapBox:not\(\.map-fs\) #tdLivePill\{top:calc\(114px/);
+  });
 });
 
+
+// On 4 December the app showed blank maps: node_modules held maplibre-gl
+// 5.24.0 while the pages expected the fingerprint of 5.24.1, and the phone
+// refused the file. The build now stops instead of shipping that.
+describe('the app ships the map library the pages expect', () => {
+  const { mapLibraryMismatch } = require('./scripts/build-app');
+  const runtime = fs.readFileSync(path.join(root, 'map-runtime.js'), 'utf8');
+  const dist = path.join(root, 'node_modules', 'maplibre-gl', 'dist');
+  const installed = () => ({
+    'maplibre-gl.js': fs.readFileSync(path.join(dist, 'maplibre-gl.js')),
+    'maplibre-gl.css': fs.readFileSync(path.join(dist, 'maplibre-gl.css')),
+  });
+
+  test('the installed copy is the file map-runtime.js checks for', () => {
+    expect(mapLibraryMismatch(runtime, installed())).toBe('');
+  });
+
+  test('another version stops the build and says to run npm install', () => {
+    const files = installed();
+    files['maplibre-gl.js'] = Buffer.concat([files['maplibre-gl.js'], Buffer.from('\n// another version')]);
+    const message = mapLibraryMismatch(runtime, files);
+    expect(message).toContain('maplibre-gl.js');
+    expect(message).toContain('npm install');
+    expect(message).toMatch(/maplibre-gl \d+\.\d+\.\d+/);
+  });
+
+  test('a missing copy stops the build too', () => {
+    expect(mapLibraryMismatch(runtime, { 'maplibre-gl.js':null, 'maplibre-gl.css':null })).toContain('npm install');
+  });
+});

@@ -119,3 +119,94 @@ describe('did you mean', () => {
     expect(search.didYouMean('xyz', WALKS)).toBe('');
   });
 });
+
+describe('a town finds the walks near it', () => {
+  const ALASSIO = { name: 'Alassio', names: ['Alassio'], lat: 44.0047, lng: 8.1718 };
+  const BOLZANO = { name: 'Bolzano - Bozen', names: ['Bolzano - Bozen', 'Bolzano', 'Bozen'], lat: 46.4983, lng: 11.3548 };
+  const LIGURIA = [
+    { id: 'nava', name: 'Colle di Nava to Passo di Prale', area: 'Colle di Nava', valley: 'Alta Via – Valle Arroscia', startPoint: { lat: 44.0985, lng: 7.8723 } },
+    { id: 'varigotti', name: 'Balcone sul Mare above Varigotti', area: 'Varigotti', valley: 'Finalese', startPoint: { lat: 44.1810, lng: 8.3960 } },
+    { id: 'beigua', name: 'Piampaludo to Monte Rama', area: 'Piampaludo', valley: 'Beigua', path: [[44.4370, 8.5690], [44.44, 8.57]] },
+    { id: 'alassio-walk', name: 'Alassio coast path', area: 'Alassio', valley: 'Riviera', startPoint: { lat: 44.20, lng: 8.30 } },
+  ];
+
+  beforeEach(() => search.setTowns([BOLZANO, ALASSIO]));
+  afterAll(() => search.setTowns([]));
+
+  test('"alassio" lists the walks within reach, a walk that names it first, then nearest first', () => {
+    expect(found('alassio', LIGURIA)).toEqual(['alassio-walk', 'nava', 'varigotti']);
+    expect(search.townDistance(LIGURIA[0], 'Alassio')).toBe(26);
+    expect(search.townDistance(LIGURIA[2], 'Alassio')).toBeNull();
+  });
+
+  test('any of a town\'s names finds it, accents and case aside, and is shown as typed', () => {
+    expect(search.townFor('bozen').name).toBe('Bolzano - Bozen');
+    expect(search.townName('BOZEN')).toBe('Bozen');
+    // A town name is guessed from five letters on, not before.
+    expect(search.townFor('alas')).toBe(null);
+    expect(search.townFor('alass').name).toBe('Alassio');
+  });
+
+  test('a walk found by its own words still outranks one found only by the town', () => {
+    const near = search.relevance(LIGURIA[0], 'alassio');
+    expect(near).toBeGreaterThan(0);
+    expect(near).toBeLessThan(1);
+    expect(search.relevance(LIGURIA[3], 'alassio')).toBeGreaterThanOrEqual(2);
+    expect(search.matches(LIGURIA[0], 'alassio', { townless: true })).toBe(false);
+  });
+
+  test('a misspelt town gets a "did you mean"', () => {
+    expect(search.didYouMean('alasio', LIGURIA.slice(0, 2))).toBe('Alassio');
+  });
+});
+
+describe('the Trails page and towns', () => {
+  const page = require('fs').readFileSync(require('path').join(__dirname, 'browse-trails.html'), 'utf8');
+
+  test('a card found by a town says how far it is from it', () => {
+    expect(page).toContain("bt('hp.sug.fromTown', '{km} km from {town}'");
+    expect(page).toContain('${placeLine(t)}');
+  });
+
+  test('a search already in the address fetches the towns on arrival', () => {
+    const startup = page.slice(page.indexOf('// Arriving with a search in the address'));
+    expect(startup).toContain('finder.ensureTowns(');
+  });
+});
+
+describe('a village finds the walks near it too', () => {
+  const WALKS_NEAR = [
+    { id: 'a', name: 'Lago di Braies Seeweg circuit', area: 'Prags', valley: 'Alta Pusteria', startPoint: { lat: 46.694, lng: 12.085 } },
+    { id: 'b', name: 'Pragser Wildsee – Rossalm', area: 'Prags', valley: 'Alta Pusteria', startPoint: { lat: 46.695, lng: 12.086 } },
+    { id: 'c', name: 'Rundweg Schmieden', area: 'Braies / Prags', valley: 'Alta Pusteria', startPoint: { lat: 46.72, lng: 12.12 } },
+    { id: 'd', name: 'Toblacher See loop', area: 'Toblach', valley: 'Alta Pusteria', startPoint: { lat: 46.70, lng: 12.22 } },
+    { id: 'e', name: 'Colle di Nava to Passo di Prale', area: 'Colle di Nava', valley: 'Alta Via', startPoint: { lat: 44.0985, lng: 7.8723 } },
+  ];
+  beforeEach(() => search.setTowns([], [
+    ['Braies', ['Prags'], 46.72, 12.13],
+    ['Pornassio', 0, 44.07, 7.87],
+    ['San Martino', 0, 46.70, 12.20],
+    ['San Martino', 0, 44.10, 7.90],
+  ]));
+  afterAll(() => search.setTowns([]));
+
+  test('a village with no walk of its own lists the walks near it', () => {
+    expect(found('pornassio', WALKS_NEAR)).toEqual(['e']);
+    expect(search.townDistance(WALKS_NEAR[4], 'Pornassio')).toBe(3);
+  });
+
+  test('a place the walks already name stays those walks', () => {
+    // Three walks name Braies or Prags, so the village does not bring in
+    // Toblach as well.
+    expect(found('braies', WALKS_NEAR).sort()).toEqual(['a', 'b', 'c']);
+  });
+
+  test('villages sharing a name find the walks near any of them', () => {
+    expect(found('san martino', WALKS_NEAR).sort()).toEqual(['a', 'b', 'c', 'd', 'e']);
+  });
+
+  test('a village is matched by its whole name only, and never turns a typo into it', () => {
+    expect(search.townFor('porna')).toBe(null);
+    expect(search.didYouMean('pornasio', WALKS_NEAR)).toBe('');
+  });
+});

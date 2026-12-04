@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-wanderung-entlang-dem-achweg",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.8,
+    "ascentM": 90,
+    "highestPointM": 1179,
+    "expectedDuration": "3 h",
+    "difficulty": "Moderate",
+    "shadePercent": 41
+  },
+  "trailhead": {
+    "lat": 47.36238,
+    "lng": 11.121932,
+    "label": "Car park P12 “Klamm”, Oberleutasch"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk crosses the L14 and L35 valley roads a few times: keep your dog on a short lead there.",
+    "Leutasch orders a muzzle by the Kirchplatzl kindergarten and on a marked stretch of road in Oberweidach: carry one.",
+    "The path runs right beside the Leutascher Ache: keep your dog out of the river when it runs high after rain or snowmelt.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Along the Achweg in the Leutasch valley": "Lungo l’Achweg nella valle di Leutasch",
+    "Car park P12 “Klamm”, Oberleutasch": "Parcheggio P12 “Klamm”, Oberleutasch",
+    "The walk crosses the L14 and L35 valley roads a few times: keep your dog on a short lead there.": "Il percorso attraversa più volte le strade di valle L14 e L35: tieni il cane al guinzaglio corto.",
+    "Leutasch orders a muzzle by the Kirchplatzl kindergarten and on a marked stretch of road in Oberweidach: carry one.": "Leutasch impone la museruola vicino all’asilo di Kirchplatzl e su un tratto di strada segnato a Oberweidach: portala con te.",
+    "The path runs right beside the Leutascher Ache: keep your dog out of the river when it runs high after rain or snowmelt.": "Il sentiero corre proprio accanto alla Leutascher Ache: tieni il cane fuori dal fiume quando è in piena dopo la pioggia o il disgelo."
+  }
+}

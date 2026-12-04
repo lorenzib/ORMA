@@ -125,6 +125,7 @@
     ['Cles', 46.3640, 11.0350, 'Val di Non', 'dolomites', 'trentino'],
     ['Coredo (Predaia)', 46.3480, 11.0910, 'Val di Non', 'dolomites', 'trentino'],
     ['Vigo di Ton (Ton)', 46.2653, 11.0879, 'Val di Non', 'dolomites', 'trentino'],
+    ['Dercolo (Campodenno)', 46.2476, 11.0489, 'Val di Non', 'dolomites', 'trentino'],
     ['Fondo (Borgo d\'Anaunia)', 46.4370, 11.1380, 'Val di Non', 'dolomites', 'trentino'],
     ['Tret (Borgo d\'Anaunia)', 46.4786, 11.1368, 'Val di Non', 'dolomites', 'trentino'],
     ['Ponte Conseria (Val Campelle, Scurelle)', 46.1611, 11.5289, 'Valsugana', 'dolomites', 'trentino'],

@@ -120,9 +120,9 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         </div>
         <div class="hp-suggest" id="hpSuggest" role="listbox" aria-label="Suggerimenti di sentieri" data-i18n-aria-label="hp.search.suggestionsAria" hidden></div>
         <!-- Search answers from a small list of names while the walk files load (search-early.js). -->
-        <script src="/trail-search.js?v=20261128-3" async onload="dispatchEvent(new Event('orma-search-index'))"></script>
-        <script src="/data/search-index.js?v=1" async onload="dispatchEvent(new Event('orma-search-index'))"></script>
-        <script src="/search-early.js?v=1" async></script>
+        <script src="/trail-search.js?v=20261128-3" async fetchpriority="high" onload="dispatchEvent(new Event('orma-search-index'))"></script>
+        <script src="/data/search-index.js?v=1" async fetchpriority="high" onload="dispatchEvent(new Event('orma-search-index'))"></script>
+        <script src="/search-early.js?v=1" async fetchpriority="high"></script>
         <span id="hpSearchStatus" class="sr-only" role="status" aria-live="polite"></span>
       </div>
 
@@ -478,13 +478,16 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 
 <!-- DOG PROFILE WIZARD (opened by the hero CTA; works for guests) -->
 <div id="dogWizard" class="dw-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="dwTitle">
+  <div class="tf-bar dw-bar">
+    <span class="tf-bar__brand"><img src="/logo.svg?v=5" alt=""><span>ORMA</span></span>
+    <div id="dwStepCount" class="tf-bar__what" hidden></div>
+    <button id="dwCloseBtn" type="button" class="tf-bar__close" aria-label="Chiudi" data-i18n-aria-label="journal.close"><span data-i18n="journal.close">Chiudi</span><span data-orma-icon="line:close"></span></button>
+  </div>
+  <div id="dwProgress" class="dw-progress" hidden aria-hidden="true"><span></span></div>
   <div class="dw-modal">
-    <button id="dwCloseBtn" class="dw-close" aria-label="Chiudi" data-i18n-aria-label="journal.close">&times;</button>
     <h2 id="dwTitle" class="dw-title" data-i18n="page.index.addADog">Aggiungi un cane</h2>
-    <div id="dwStepCount" class="dw-stepcount" hidden></div>
     <p id="dwSubtitle" class="dw-subtitle"></p>
     <div id="dwStepper" class="dw-stepper" role="list"></div>
-    <div id="dwProgress" class="dw-progress" hidden aria-hidden="true"><span></span></div>
     <div id="dwBody" class="dw-body"></div>
     <div id="dwFooter" class="dw-footer">
       <button id="dwBackBtn" type="button" class="dw-btn-ghost" data-i18n="page.index.back">&larr; Indietro</button>
@@ -574,12 +577,12 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
   </div>
 </footer>
 
-<script src="/mobile-nav.js?v=20261202-70"></script>
+<script src="/mobile-nav.js?v=20261204-1"></script>
 <script src="/accessibility-runtime.js?v=20260815-4" defer></script>
 <script src="/i18n.js?v=20261202-100"></script>
 <script type="module" src="/firebase-init.js?v=20261107-1"></script>
 <script src="/icon-system.js?v=20260901-1" defer></script>
-<script src="/orma-icons.js?v=20261203-1" defer></script>
+<script src="/orma-icons.js?v=20261204-1" defer></script>
 <script src="/trail-card-visual.js?v=20260902-1" defer></script>
 <script src="/breeds-data.js?v=20261126-3" defer></script>
 <script src="/trust/evidence-v1.js?v=20261006-2" defer></script>
@@ -607,7 +610,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="/guest-context.js?v=20261030-1" defer></script>
 <script src="/auth-ui.js?v=20261203-31" defer></script>
 <script src="/discovery-state.js?v=20261125-4" defer></script>
-<script src="/map-runtime.js?v=20261128-12" defer></script>
+<script src="/map-runtime.js?v=20261128-14" defer></script>
 <script src="/map-style.js?v=20261120-3" defer></script>
 <script src="/basemap-poi-click.js" defer></script>
 <script src="/dog-routes-layer.js?v=20260826-1" defer></script>

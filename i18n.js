@@ -1149,6 +1149,7 @@
     'hp.count.many': '{n} trails',
     'hp.sug.noMatch': 'No trails match “{query}”',
     'hp.sug.loading': 'Loading walks…',
+    'hp.sug.fromTown': '{km} km from {town}',
     'hp.sug.matchesLoading': 'Still loading the walks for your dog…',
     'hp.sug.noneInSeason': 'No walks for “{query}” are in season now',
     'hp.sug.noneInSeasonStatus': 'No walks in season now; some are out of season.',
@@ -1941,6 +1942,8 @@
     'page.photoUpload.submit': 'Submit',
     'page.photoUpload.thanksForSharing': 'Thanks for sharing',
     'page.photoUpload.backToTrail': 'Back to trail',
+    'page.photoUpload.upTo4': 'Up to 4 photos.',
+    'page.photoUpload.addMore': 'Add more photos',
     'page.profile.trailProfile': 'Trail profile',
     'page.profile.follow': 'Follow',
     'page.profile.loadingThisTrailProfile': 'Loading this trail profile…',
@@ -1956,6 +1959,9 @@
     'page.reviews.yourReview': 'Your review',
     'page.reviews.submitReview': 'Submit review',
     'page.reviews.loadingApprovedReviews': 'Loading approved reviews…',
+    'page.reviews.lead': 'Tell other owners how the walk went for you and your dog. Your review is checked before it appears.',
+    'page.reviews.sent': 'Review sent',
+    'page.reviews.seeAll': 'See all reviews',
     'page.routePlanner.drawARoute': 'Draw a route',
     'page.routePlanner.yourVersion': 'Your version · not Verified',
     'page.routePlanner.fitForYourDog': 'Fit for your dog',
@@ -2038,6 +2044,8 @@
     'page.trailReport.aVerifiedAccountIsRequired': 'A verified account is required. Pending reports are not public until approved.',
     'page.trailReport.reportSent': 'Report sent',
     'page.trailReport.backToTrail': 'Back to trail',
+    'page.trailReport.whyDisabled': 'Choose what you found and say where.',
+    'page.trailReport.reportSomethingElse': 'Report something else',
     'page.trail.trails': '← Trails',
     'page.trail.loadingTrail': 'Loading trail',
     'page.trail.trailWeather': 'Trail weather',
@@ -3312,6 +3320,7 @@
     'hp.count.many': '{n} sentieri',
     'hp.sug.noMatch': 'Nessun sentiero corrisponde a “{query}”',
     'hp.sug.loading': 'Caricamento dei sentieri…',
+    'hp.sug.fromTown': 'a {km} km da {town}',
     'hp.sug.matchesLoading': 'Stiamo ancora caricando i sentieri per il tuo cane…',
     'hp.sug.noneInSeason': 'Nessun percorso per “{query}” è in stagione ora',
     'hp.sug.noneInSeasonStatus': 'Nessun percorso in stagione ora; alcuni sono fuori stagione.',
@@ -4104,6 +4113,8 @@
     'page.photoUpload.submit': 'Invia',
     'page.photoUpload.thanksForSharing': 'Grazie per la condivisione',
     'page.photoUpload.backToTrail': 'Torna al sentiero',
+    'page.photoUpload.upTo4': 'Fino a 4 foto.',
+    'page.photoUpload.addMore': 'Aggiungi altre foto',
     'page.profile.trailProfile': 'Profilo escursionistico',
     'page.profile.follow': 'Segui',
     'page.profile.loadingThisTrailProfile': 'Caricamento del profilo…',
@@ -4119,6 +4130,9 @@
     'page.reviews.yourReview': 'La tua recensione',
     'page.reviews.submitReview': 'Invia la recensione',
     'page.reviews.loadingApprovedReviews': 'Caricamento delle recensioni approvate…',
+    'page.reviews.lead': 'Racconta agli altri proprietari com’è andata la passeggiata per te e il tuo cane. La recensione viene controllata prima di apparire.',
+    'page.reviews.sent': 'Recensione inviata',
+    'page.reviews.seeAll': 'Vedi tutte le recensioni',
     'page.routePlanner.drawARoute': 'Disegna un percorso',
     'page.routePlanner.yourVersion': 'La tua versione · non Verificata',
     'page.routePlanner.fitForYourDog': 'Per il tuo cane',
@@ -4201,6 +4215,8 @@
     'page.trailReport.aVerifiedAccountIsRequired': 'Serve un account verificato. Le segnalazioni in attesa non sono pubbliche finché non vengono approvate.',
     'page.trailReport.reportSent': 'Segnalazione inviata',
     'page.trailReport.backToTrail': 'Torna al sentiero',
+    'page.trailReport.whyDisabled': 'Scegli cosa hai trovato e indica dove.',
+    'page.trailReport.reportSomethingElse': 'Segnala qualcos’altro',
     'page.trail.trails': '← Sentieri',
     'page.trail.loadingTrail': 'Caricamento del sentiero',
     'page.trail.trailWeather': 'Meteo sul sentiero',
@@ -4381,7 +4397,7 @@
     const base = (here ? here.replace(/[^/]*$/, '') : '')
       .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
       .replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261201-54"><\/script>');
+    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261204-2"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
 
