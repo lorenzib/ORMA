@@ -118,18 +118,6 @@
       ]
     },
     {
-      "id": "osm-11792795",
-      "name": "Rundweg Ölberg",
-      "needs": [
-        "water",
-        "heat",
-        "exposure",
-        "livestock",
-        "surfaceHazards",
-        "access"
-      ]
-    },
-    {
       "id": "osm-11795103",
       "name": "Kranterrunde",
       "needs": [

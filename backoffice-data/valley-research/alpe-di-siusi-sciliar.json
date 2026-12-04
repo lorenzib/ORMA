@@ -34,18 +34,6 @@
       ]
     },
     {
-      "id": "geotrail-bulla",
-      "name": "Geotrail Bula / Pufels / Bulla",
-      "needs": [
-        "water",
-        "heat",
-        "exposure",
-        "livestock",
-        "surfaceHazards",
-        "access"
-      ]
-    },
-    {
       "id": "giro-del-bulacia",
       "name": "Giro della Bullaccia",
       "needs": [
@@ -94,18 +82,6 @@
       ]
     },
     {
-      "id": "osm-11814895",
-      "name": "Kofelrunde",
-      "needs": [
-        "water",
-        "heat",
-        "exposure",
-        "livestock",
-        "surfaceHazards",
-        "access"
-      ]
-    },
-    {
       "id": "osm-11815025",
       "name": "Rundweg Kasserol",
       "needs": [
@@ -120,18 +96,6 @@
     {
       "id": "osm-11839597",
       "name": "Fenn Promenade",
-      "needs": [
-        "water",
-        "heat",
-        "exposure",
-        "livestock",
-        "surfaceHazards",
-        "access"
-      ]
-    },
-    {
-      "id": "osm-12182516",
-      "name": "Timpfler Rundweg",
       "needs": [
         "water",
         "heat",

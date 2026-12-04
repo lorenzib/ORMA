@@ -79,6 +79,13 @@
       : tx('Now verified by ORMA: checked against {count} official sources.', { count: count });
   }
 
+  function storedPrefs(){
+    try {
+      var saved = JSON.parse((typeof localStorage !== 'undefined' && localStorage.getItem('dolopaws-notif-prefs')) || '{}');
+      return saved && typeof saved === 'object' ? saved : {};
+    } catch(e){ return {}; }
+  }
+
   // → [{id, icon, alert, group:'today'|'earlier', timeLabel, title, body, href}]
   function build(opts){
     opts = opts || {};
@@ -87,6 +94,9 @@
     var hazardFlags = Array.isArray(opts.hazardFlags) ? opts.hazardFlags : [];
     var siteNotices = Array.isArray(opts.siteNotices) ? opts.siteNotices : [];
     var now = opts.now || 0;
+    // What the account's Notifications section is set to show. Hazard
+    // reports and safety notices always show.
+    var prefs = opts.prefs || storedPrefs();
     var items = [];
     var HAZARD_LABEL = hazardLabels();
     var nameOf = function(trailId){
@@ -117,6 +127,7 @@
     // Operator broadcast notices (new trails, safety advisories, news).
     siteNotices.forEach(function(notice){
       if(!notice || !notice.id) return;
+      if(prefs.notices === false && notice.type !== 'safety') return;
       var created = toMillis(notice.createdAt);
       items.push({
         id: 'notice-' + notice.id,
@@ -136,7 +147,7 @@
     // Facebook-style aging: news-type items leave the feed after 30 days
     // instead of sitting there forever as "the same notifications".
     var NEWS_MAX_AGE_MS = 30 * 864e5;
-    trails
+    (prefs.audits === false ? [] : trails)
       .map(function(t){
         var date = (t && t.verified && t.verified.date) || (t && t.reviewedAt) || null;
         return date ? { t: t, date: date } : null;

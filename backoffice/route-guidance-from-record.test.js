@@ -188,10 +188,10 @@ describe('directions approved in the old wording are published in the new one',(
   test('the publisher writes the new wording even from a dossier approved in the old one',()=>{
     const path=[[46.58,11.62],[46.59,11.63],[46.58,11.62]];
     const result=materializeApprovedPublications({
-      requests:{requests:[{id:'pub-1',candidateId:'geotrail-bulla',status:'approved-for-pr-creation'}]},
-      staging:{items:[{candidateId:'geotrail-bulla',targetTrailId:'geotrail-bulla',state:'ready-for-publication-preview',
+      requests:{requests:[{id:'pub-1',candidateId:'osm-11814834',status:'approved-for-pr-creation'}]},
+      staging:{items:[{candidateId:'osm-11814834',targetTrailId:'osm-11814834',state:'ready-for-publication-preview',
         proposedWebsiteFields:{name:'Geotrail Bulla',distance:2.6,startPoint,routeNumberGuidance:bulla,ormaVerified:false}}]},
-      routesByCandidate:{'geotrail-bulla':{geometry:{type:'LineString',coordinates:path.map(([lat,lng])=>[lng,lat])}}},
+      routesByCandidate:{'osm-11814834':{geometry:{type:'LineString',coordinates:path.map(([lat,lng])=>[lng,lat])}}},
       overrides:{contractVersion:'1.0.0',trails:[]},operationalFacts:{trails:[]},at:'2026-10-26T15:00:00Z'});
     const guidance=result.overrides.trails[0].fields.routeNumberGuidance;
     expect(guidance.start).toBe(startSentence({label:startPoint.label,lat:startPoint.lat,lng:startPoint.lng}));

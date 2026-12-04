@@ -921,11 +921,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "geotrail-bulla": {
-      "hours": 1.4,
-      "noSunShare": 0.5,
-      "points": 20
-    },
     "giro-del-bulacia": {
       "hours": 7.2,
       "noSunShare": 0,
@@ -1320,11 +1315,6 @@
       "hours": 5.4,
       "noSunShare": 0,
       "points": 14
-    },
-    "lario-pognana-lario-e-le-sculture-simposio": {
-      "hours": 5.7,
-      "noSunShare": 0,
-      "points": 17
     },
     "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza": {
       "hours": 6.2,
@@ -1751,11 +1741,6 @@
       "noSunShare": 0,
       "points": 11
     },
-    "osm-11792795": {
-      "hours": 5.8,
-      "noSunShare": 0,
-      "points": 4
-    },
     "osm-11795103": {
       "hours": 5.4,
       "noSunShare": 0,
@@ -1770,11 +1755,6 @@
       "hours": 1.5,
       "noSunShare": 0.5,
       "points": 20
-    },
-    "osm-11814895": {
-      "hours": 6.6,
-      "noSunShare": 0,
-      "points": 4
     },
     "osm-11815025": {
       "hours": 6.9,
@@ -1825,11 +1805,6 @@
       "hours": 6.9,
       "noSunShare": 0,
       "points": 8
-    },
-    "osm-12044077": {
-      "hours": 0.5,
-      "noSunShare": 0.57,
-      "points": 7
     },
     "osm-12047303": {
       "hours": 2.8,
@@ -1910,11 +1885,6 @@
       "hours": 3.1,
       "noSunShare": 0.15,
       "points": 20
-    },
-    "osm-12182516": {
-      "hours": 4.5,
-      "noSunShare": 0,
-      "points": 6
     },
     "osm-12182895": {
       "hours": 4.2,
@@ -2086,11 +2056,6 @@
       "noSunShare": 0.05,
       "points": 20
     },
-    "osm-14987412": {
-      "hours": 7.6,
-      "noSunShare": 0,
-      "points": 20
-    },
     "osm-1506470": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -2195,11 +2160,6 @@
       "hours": 5.1,
       "noSunShare": 0.1,
       "points": 20
-    },
-    "osm-19661726": {
-      "hours": 5.8,
-      "noSunShare": 0,
-      "points": 5
     },
     "osm-19697977": {
       "hours": 6.2,

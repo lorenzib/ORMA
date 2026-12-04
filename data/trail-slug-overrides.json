@@ -128,9 +128,6 @@
     "osm-20347406": {
       "gloss": "the partisans’ path"
     },
-    "osm-14987412": {
-      "gloss": "the oven path"
-    },
     "osm-14864704": {
       "gloss": "the Taillefer loop"
     },
@@ -227,11 +224,12 @@
     "osm-11790553": {
       "gloss": "the Steger Bühel round"
     },
-    "osm-11792795": {
-      "gloss": "the Mount of Olives circular walk"
-    },
-    "osm-11814895": {
-      "gloss": "the Kofel round"
+    "osm-11814834": {
+      "slug": "geotrail-bula-pufels-bulla",
+      "retired": [
+        "geotrail-bula-pufels-bulla-osm-11814834",
+        "geotrail-bulla"
+      ]
     },
     "osm-11816373": {
       "gloss": "the bunker path"
@@ -818,11 +816,6 @@
       "name": "Brunate churches loop",
       "slug": "brunate-churches-loop",
       "gloss": "the churches and the Volta lighthouse above Como"
-    },
-    "lario-pognana-lario-e-le-sculture-simposio": {
-      "name": "Pognana Lario sculpture walk",
-      "slug": "pognana-lario-sculpture-walk",
-      "gloss": "the 1986 sculptures between the village and the lake"
     },
     "lario-alla-ricerca-di-un-panorama-unico": {
       "name": "Brogno to the Nuvolone viewpoint",
@@ -3258,6 +3251,61 @@
       "name": "From Vì to the Göma pass",
       "slug": "vi-open-air-museum-goma-pass-and-back",
       "gloss": "a summer walk from the hamlet of Vì above Longiarü up forest road 9 through the Vaciara meadows, past an open-air exhibition by a local artist, to the Göma pass under the Sas de Pütia, and back the same way"
+    },
+    "antholz-mittertaler-hoehenweg-loop": {
+      "name": "The Antholz Mittertal high walk loop",
+      "slug": "anterselva-di-mezzo-alta-via-malga-berger",
+      "gloss": "a loop above Anterselva di Mezzo on path 12: up past the Egger farms and the Klammbach waterfall to the Malga Berger, then along the Mittertaler Höhenweg through quiet woods with views over the Antholz valley, and back down the forest road below the Kumpflalm"
+    },
+    "antholz-vogelgrand-passo-stalle": {
+      "name": "The Vogelgrand from Passo Stalle",
+      "slug": "passo-stalle-vogelgrand",
+      "gloss": "a short summit walk from Passo Stalle, on the border between South Tyrol and East Tyrol: path 7 towards the Rotwand, then path 7a over a small bridge and steadily up grassy slopes to the Vogelgrand (2,277 m), with views of the Vedrette di Ries peaks, the Obersee and the Defereggen mountains, and back the same way"
+    },
+    "fiemme-malga-fraul-belvedere-anterivo": {
+      "name": "Malga Fraul and the viewpoint over Anterivo",
+      "slug": "malga-fraul-belvedere-anterivo",
+      "gloss": "an easy forest road from the Anterivo road above San Lugano, through spruce and bright larch woods past the monumental “Larice di confine” to the pastures of Malga Fraul, then ten minutes on to the viewpoint over the village of Anterivo, and back the same way"
+    },
+    "winter-carezza-baita-haeusler-sam": {
+      "name": "From the Lago di Carezza to the Häusler Sam hut in winter",
+      "slug": "lake-carezza-to-haeusler-sam-hut-winter",
+      "gloss": "a wide, well-prepared winter path from the snow-covered Lago di Carezza through the Latemar forest to the Häusler Sam hut, and back the same way"
+    },
+    "eggental-lago-di-carezza-baita-haeusler-sam": {
+      "name": "From the Lago di Carezza to the Häusler Sam hut",
+      "slug": "lake-carezza-to-haeusler-sam-hut",
+      "gloss": "an easy forest road from the Lago di Carezza through the Latemar forest on the Templ path [8] and the Sam path to the Häusler Sam hut in its meadow among the woods, with donkeys, cows and ponies, and back the same way"
+    },
+    "eggental-lago-di-carezza-anello-lungo": {
+      "name": "The long loop at the Lago di Carezza",
+      "slug": "lake-carezza-long-loop",
+      "gloss": "the orange-marked long loop from the Lago di Carezza: over the suspension bridge and up path [6] towards Passo Costalunga, then back through the Latemar forest on paths [12], [12A] and [11] to the lake"
+    },
+    "eggental-nova-levante-anello-maso-jocher": {
+      "name": "The Jocher farm loop above Nova Levante",
+      "slug": "nova-levante-jocher-farm-loop",
+      "gloss": "a loop from the gondola car park in Nova Levante: through the village on path [4A], up through the woods on path [15B] and path [4B] to the Jocher farm inn with its view of the Catinaccio and the Latemar, and back down across meadows and woods on path [15A] and the Valle path"
+    },
+    "eggental-frommer-alm-piazza-walther": {
+      "name": "The Piazza Walther mountain cinema from the Frommer Alm",
+      "slug": "frommer-alm-piazza-walther-mountain-cinema",
+      "gloss": "a short, partly steep climb from the Frommer Alm on path [15] through woods and alpine pastures to the “Piazza Walther” mountain cinema, an open-air viewpoint at the foot of the Catinaccio with views of the Latemar, the Corno Nero and Corno Bianco, the Sciliar and far-off Ortles, and back the same way"
+    },
+    "alpbachtal-alpbacher-heimatweg": {
+      "name": "The Heimatweg loop round Alpbach",
+      "slug": "alpbacher-heimatweg",
+      "gloss": "a loop from the tourist office in Alpbach along the Mühlbach and up through the forest to the Thierberg farms, and back over meadows to the village"
+    },
+    "alpbachtal-kultour-burgenweg": {
+      "name": "The KulTour castles loop from Rattenberg",
+      "slug": "kultour-burgenweg-alpbachtal",
+      "gloss": "a loop from the Kundler Tor in Rattenberg up the Stadtberg to its chapel, down to Brixlegg, through the Matzen park past Schloss Lipperheide and Burg Matzen, and back along the Inn"
+    },
+    "nassfeld-ruine-khuenburg": {
+      "name": "Up to the Khünburg ruins above the Pressegger See",
+      "slug": "ruine-khuenburg-rw-n15",
+      "gloss": "from Khünburg station up through the forest to the Khünburg castle ruins, on along the forest road to the Brunsbründl spring, and back through the houses of Khünburg"
     },
     "peio-fontanino-malga-palu": {
       "name": "Malga Palù from the Fontanino di Celentino",

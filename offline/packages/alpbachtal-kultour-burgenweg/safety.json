@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpbachtal-kultour-burgenweg",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.2,
+    "ascentM": 250,
+    "highestPointM": 603,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 26
+  },
+  "trailhead": {
+    "lat": 47.439331,
+    "lng": 11.897578,
+    "label": "The Kundler Tor, Rattenberg"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "From the Stadtberg chapel down to the Mariahilfbergl, about 2 km, the path is a narrow mountain path (T2) with wooden bridges, and the board asks for sure-footedness: keep your dog close and on a lead, and take care when it is wet or icy.",
+    "The walk crosses the main road (B171) twice, at the Marienhöhe and by the Matzentor, and runs through the streets of Rattenberg and Brixlegg: keep your dog on a short lead there.",
+    "The way back follows the Inn cycle path: keep your dog on a short lead and to the side for bikes.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The KulTour castles loop from Rattenberg": "L’anello dei castelli KulTour da Rattenberg",
+    "The Kundler Tor, Rattenberg": "Il Kundler Tor, Rattenberg",
+    "From the Stadtberg chapel down to the Mariahilfbergl, about 2 km, the path is a narrow mountain path (T2) with wooden bridges, and the board asks for sure-footedness: keep your dog close and on a lead, and take care when it is wet or icy.": "Dalla cappella dello Stadtberg al Mariahilfbergl, circa 2 km, il sentiero è un sentiero di montagna stretto (T2) con ponticelli di legno, e l’ente turistico chiede passo sicuro: tieni il cane vicino e al guinzaglio, e fai attenzione con il bagnato o il ghiaccio.",
+    "The walk crosses the main road (B171) twice, at the Marienhöhe and by the Matzentor, and runs through the streets of Rattenberg and Brixlegg: keep your dog on a short lead there.": "Il percorso attraversa due volte la strada principale (B171), alla Marienhöhe e vicino al Matzentor, e passa per le strade di Rattenberg e Brixlegg: tieni il cane al guinzaglio corto.",
+    "The way back follows the Inn cycle path: keep your dog on a short lead and to the side for bikes.": "Il ritorno segue la ciclabile dell’Inn: tieni il cane al guinzaglio corto e di lato per le bici."
+  }
+}

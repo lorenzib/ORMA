@@ -253,7 +253,8 @@ describe('the score says whose it is', () => {
 
   test('browse names the dog it actually scored', () => {
     expect(browse).toContain('function scoredSubjectLabel()');
-    expect(browse).toContain('const who = scoredSubjectLabel();');
+    // The card no longer repeats it: the line by the page title and the map key do.
+    expect(browse).toContain("bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() })");
     // The claim that was there before, made of whatever was in the scorer.
     expect(browse).not.toContain('<small>FOR YOUR DOG</small>');
   });
@@ -314,7 +315,7 @@ describe('the number is gone from browse', () => {
   const home=require('fs').readFileSync('script.js','utf8');
 
   test('the card leads with the verdict, not a percentage', () => {
-    expect(browse).toContain('<span class="tcard__verdict tcard__verdict--${tierClass}">${esc(tier)}');
+    expect(browse).toContain('<span class="tcard__verdict tcard__verdict--${tierClass}">${VERDICT_MARK[tierClass] || \'\'}${esc(tier)}');
     expect(browse).not.toContain('<strong>${match}<span>%</span></strong>');
     expect(browse).not.toContain('MATCH FOR YOUR DOG');
   });

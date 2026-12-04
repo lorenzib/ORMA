@@ -42,12 +42,14 @@ function trEsc(s){
     c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
 
-// One star glyph for every rating UI on the page (rows, average, picker), // filled or outlined, sized per context. Replaces the mixed ★/☆ text chars.
+// One rating glyph for the page (rows, average, the rate prompt): the ORMA
+// paw, the owner's choice over stars on 3 Dec. Filled in the ink colour, or
+// faded for the paws not given.
+const ORMA_PAW_PATH = '<path d="M12 11.3c-2.7 0-5.4 2.5-5.4 5.1 0 1.8 1.4 2.9 3 2.9 1 0 1.6-.5 2.4-.5s1.4.5 2.4.5c1.6 0 3-1.1 3-2.9 0-2.6-2.7-5.1-5.4-5.1z"/><ellipse cx="5.6" cy="10" rx="1.7" ry="2.2" transform="rotate(-22 5.6 10)"/><ellipse cx="9.5" cy="6" rx="1.8" ry="2.5" transform="rotate(-6 9.5 6)"/><ellipse cx="14.5" cy="6" rx="1.8" ry="2.5" transform="rotate(6 14.5 6)"/><ellipse cx="18.4" cy="10" rx="1.7" ry="2.2" transform="rotate(22 18.4 10)"/>';
+const ORMA_RATING_WORDS = ['Tap to rate', 'Would not go again', 'Hard going', 'Fine', 'Good walk', 'Loved it'];
 function starSvgIcon(filled, size){
   const s = size || 13;
-  return filled
-    ? `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex:none;display:block;"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 18l-5.9 3.1 1.3-6.6L2.5 9.4l6.6-.8z"/></svg>`
-    : `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true" style="flex:none;display:block;"><path d="M12 3.6l2.6 5.4 5.9.7-4.4 4 1.2 5.9L12 16.8l-5.3 2.8 1.2-5.9-4.4-4 5.9-.7z"/></svg>`;
+  return `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="currentColor"${filled ? '' : ' opacity=".28"'} aria-hidden="true" style="flex:none;display:block;">${ORMA_PAW_PATH}</svg>`;
 }
 
 function initTrailReports(map, trail){
@@ -121,11 +123,11 @@ function initTrailReports(map, trail){
       } else {
         const average = visible.reduce((total, review) => total + Number(review.rating), 0) / visible.length;
         ratingEl.hidden = false;
-        ratingEl.innerHTML = `<span class="community-rating__stars" aria-label="${tx('{rating} out of 5 stars', { rating:average.toFixed(1) })}">${starSvgIcon(true, 13)}</span><strong>${num(average.toFixed(1))}</strong><span>${visible.length === 1 ? tx('1 review') : tx('{count} reviews', { count:visible.length })}</span>`;
+        ratingEl.innerHTML = `<span class="community-rating__stars" aria-label="${tx('{rating} out of 5', { rating:average.toFixed(1) })}">${starSvgIcon(true, 13)}</span><strong>${num(average.toFixed(1))}</strong><span>${visible.length === 1 ? tx('1 review') : tx('{count} reviews', { count:visible.length })}</span>`;
       }
     }
     if (heroRatingEl){
-      const starSvg = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex:none;"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 18l-5.9 3.1 1.3-6.6L2.5 9.4l6.6-.8z"/></svg>';
+      const starSvg = starSvgIcon(true, 15);
       heroRatingEl.hidden = false;
       if (!visible.length){
         // Honest zero state in the design's rating slot: invite the first
@@ -164,7 +166,7 @@ function initTrailReports(map, trail){
       const reviewer = dogName ? tx('{name}’s human', { name:trEsc(dogName) }) : tx('A ORMA member');
       const stars = [1, 2, 3, 4, 5].map(n => starSvgIcon(n <= Number(review.rating), 13)).join('');
       return `<article class="community-review">
-        <div class="community-review__rating" aria-label="${tx('{rating} out of 5 stars', { rating:review.rating })}">${stars}</div>
+        <div class="community-review__rating" aria-label="${tx('{rating} out of 5', { rating:review.rating })}">${stars}</div>
         ${review.status === 'reported' ? `<p class="community-review__notice">${tx('Reported · under moderation review')}</p>` : ''}
         ${review.text ? `<p>${trEsc(review.text)}</p>` : ''}
         <footer>${reviewer} <span>·</span> ${dateLabel}</footer>
@@ -812,6 +814,34 @@ function initTrailReports(map, trail){
   // The report action lives on the map and is owned by trail-hazards.js. Keep
   // this function only for resuming the exact action after an auth detour.
   if (addReviewBtn) addReviewBtn.addEventListener('click', openReviewModal);
+
+  // The rate prompt in the Reviews card: five paws, a word for each, and a
+  // tap carries the rating into the review form.
+  const ratePrompt = document.getElementById('tpRatePaws');
+  const rateWord = document.getElementById('tpRateWord');
+  if (ratePrompt){
+    const paint = n => {
+      Array.from(ratePrompt.children).forEach((button, index) => { button.innerHTML = starSvgIcon(index < n, 30); });
+      if (rateWord) rateWord.textContent = tx(ORMA_RATING_WORDS[n]);
+    };
+    ratePrompt.innerHTML = [1, 2, 3, 4, 5].map(value =>
+      `<button type="button" data-rate="${value}" aria-label="${tx('{rating} out of 5', { rating:value })}"></button>`).join('');
+    paint(0);
+    ratePrompt.addEventListener('mouseover', event => {
+      const button = event.target.closest('[data-rate]');
+      if (button) paint(Number(button.dataset.rate));
+    });
+    ratePrompt.addEventListener('mouseleave', () => paint(0));
+    ratePrompt.addEventListener('click', event => {
+      const button = event.target.closest('[data-rate]');
+      if (!button) return;
+      if (!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser)){
+        if (window.DoloPawsTrailAction) window.DoloPawsTrailAction.request('review');
+        return;
+      }
+      window.location.href = `reviews.html?trail=${encodeURIComponent(trail.id)}&name=${encodeURIComponent(trail.name)}&rating=${button.dataset.rate}`;
+    });
+  }
   if (addPhotoBtn) addPhotoBtn.addEventListener('click', openPhotoModal);
 
   let resumedAction = false;

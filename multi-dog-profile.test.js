@@ -37,12 +37,14 @@ describe('multi-dog account experience', () => {
     expect(page).not.toContain('class="profile-kicker"');
     expect(controller).toContain("accountParams.get('mode') === 'add'");
     expect(controller).toContain('DoloPawsAuth.addDogProfile(buildProfile())');
-    expect(controller).toContain('DoloPawsAuth.selectDogProfile(dog.id)');
+    // The side menu opens a dog's profile; a button on it changes the scored dog.
+    expect(controller).toContain("window.location.assign(accountHref({ view:dog.id }))");
+    expect(controller).toContain('DoloPawsAuth.selectDogProfile(activeDogId)');
+    expect(page).toContain('id="acctScoreDog"');
     expect(controller).toContain('DoloPawsAuth.removeDogProfile');
-    expect(page).toContain('id="profileRemoveDog"');
+    expect(page).toContain('id="removeDogBtn"');
     expect(controller).toContain('const canRemoveDog = !addMode && dogProfiles.length > 1;');
     expect(controller).toContain('window.location.assign(accountHref({}))');
-    expect(source('profile-design.js')).toContain("document.getElementById('removeDogBtn')");
     expect(source('firebase-init.js')).toContain('if (state.dogs.length <= 1) return null;');
     expect(controller).toContain('const disabled = missingDog || saveInFlight;');
     expect(controller).toContain("localStorage.getItem('dolopaws-pending-dog-profile')");
@@ -58,7 +60,7 @@ describe('multi-dog account experience', () => {
     expect(source('profile-design.js')).toContain("name.addEventListener('input'");
     expect(source('profile-design.js')).toContain("legacyName.dispatchEvent(new Event('input',{bubbles:true}))");
     expect(page).toContain('placeholder="Your dog\'s name"');
-    expect(page).toContain('profile-design.js?v=20260901-3');
+    expect(page).toContain('profile-design.js?v=20261203-1');
     const manager = source('profile-design.js');
     expect(manager).toContain("attributeFilter:['hidden']");
     expect(manager).not.toContain("{attributes:true,subtree:true}");
@@ -82,7 +84,7 @@ describe('multi-dog account experience', () => {
     const visibleBreed = document.getElementById('profileBreed');
     visibleBreed.value = 'Border Collie';
     visibleBreed.dispatchEvent(new Event('input', { bubbles:true }));
-    document.getElementById('profileSave').click();
+    document.querySelector('[data-profile-save]').click();
 
     expect(storedName.value).toBe('Moka');
     expect(document.getElementById('dogBreed').value).toBe('Border Collie');
@@ -99,7 +101,7 @@ describe('multi-dog account experience', () => {
     window.eval(source('profile-design.js'));
     window.dispatchEvent(new CustomEvent('dolopaws-account-profile-loaded', { detail:{ profile:{} } }));
 
-    expect(document.getElementById('profileTitle').textContent).toBe('Add another dog');
+    expect(source('account.js')).toContain("addMode ? tKey('account.newDog', 'New dog')");
 
     const visibleBreed = document.getElementById('profileBreed');
     const storedBreed = document.getElementById('dogBreed');
@@ -154,7 +156,7 @@ describe('multi-dog account experience', () => {
     expect(manager).toContain("profileSaveStatus.style.color='#9C3A25'");
     expect(controller).toContain('let saveInFlight = false;');
     expect(controller).toContain("console.error('Failed to save dog profile:', error)");
-    expect(controller).toContain('if(profileSave) profileSave.disabled = false;');
+    expect(controller).toContain('profileSaves.forEach(button => { button.disabled = false; });');
     expect(controller).toContain('renderDerived();');
     expect(controller).toContain('dogSaveFailureMessage()');
     expect(source('firebase-init.js')).toContain("lastDogProfileError = { code:'dog-limit'");
@@ -249,51 +251,16 @@ describe('multi-dog account experience', () => {
     expect(source('account.js')).toMatch(/requestedDogId[\s\S]*?selectDogProfile\(requestedDogId\)/);
   });
 
-  test('account settings lists and switches every dog without relying on a header menu', () => {
-    const settings = source('settings.html');
-    expect(settings).toContain('DoloPawsAuth.getDogProfiles()');
-    expect(settings).toContain('DoloPawsAuth.selectDogProfile(p.id)');
-    expect(settings).toContain('class="st-btn st-dog-select"');
-    expect(settings).toContain("'account.html?dog=' + encodeURIComponent(p.id)");
-    expect(settings).toContain('account.html?mode=add&amp;next=settings.html');
-    expect(settings).not.toContain("document.querySelector('.topnav .nav-user')");
-  });
-
-  test('account settings changes the selected dog in place', async () => {
-    const settings = source('settings.html');
-    document.open();
-    document.write(settings);
-    document.close();
-    const controller = [...settings.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)]
-      .map(match => match[1])
-      .find(script => script.includes('Account settings, standalone page'));
-    const dogs = [
-      { id:'eddie', name:'Eddie', breed:'Podenco Andaluz', fitness:'high' },
-      { id:'pippo', name:'Pippo', breed:'Briard', fitness:'moderate' },
-    ];
-    let selectedId = 'eddie';
-    window.DoloPawsAuth = {
-      currentUser:{ uid:'owner-1', email:'owner@example.com', providerData:[{ providerId:'password' }] },
-      getDogProfiles:jest.fn(async () => ({ dogs, activeDogId:selectedId })),
-      selectDogProfile:jest.fn(async id => { selectedId = id; return true; }),
-      setDogProfile:jest.fn(async () => true),
-      updateEmail:jest.fn(),
-      resetPassword:jest.fn(),
-    };
-    window.eval(controller);
-    document.dispatchEvent(new Event('DOMContentLoaded'));
-    await Promise.resolve();
-    await Promise.resolve();
-
-    expect(document.querySelectorAll('.st-dog-row')).toHaveLength(2);
-    expect(document.querySelector('.st-dog-row.is-selected .st-dog-name').textContent).toBe('Eddie');
-    document.querySelector('.st-dog-select').click();
-    await Promise.resolve();
-    await Promise.resolve();
-
-    expect(window.DoloPawsAuth.selectDogProfile).toHaveBeenCalledWith('pippo');
-    expect(document.querySelector('.st-dog-row.is-selected .st-dog-name').textContent).toBe('Pippo');
-    expect(document.getElementById('stDogStatus').textContent).toContain('Pippo is now selected');
+  test('the account page lists every dog and changes the scored dog in place', () => {
+    const page = source('account.html');
+    const controller = source('account.js');
+    expect(page).toContain('id="profileDogList"');
+    expect(controller).toContain("button.dataset.acctDog = dog.id;");
+    expect(controller).toContain("if(ok){ scoredDogId = activeDogId; renderDogSwitcher(); }");
+    expect(controller).toContain("tx('{name} is now selected. Trail matches will use this profile.', { name })");
+    // The old settings page only forwards to the account page now.
+    expect(source('settings.html')).toContain("'#details'");
+    expect(controller).not.toContain("document.querySelector('.topnav .nav-user')");
   });
 
   test('photos remain isolated to the active dog', () => {
