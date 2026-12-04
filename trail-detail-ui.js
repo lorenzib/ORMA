@@ -204,8 +204,11 @@
     spy();
   }
 
-  // ---- Photo strip (wide screens): a second photo beside the main one ----
+  // ---- Photo grid (wide screens): the main photo and up to four more ----
+  // Option B (4 Dec): one big photo, the walkers' photos beside it.
   const photo2 = document.getElementById('tdHeroPhoto2');
+  const thumbSlots = ['tdHeroPhoto2', 'tdHeroPhoto3', 'tdHeroPhoto4', 'tdHeroPhoto5']
+    .map(id => document.getElementById(id)).filter(Boolean);
   const allPhotos = document.getElementById('tdHeroAllPhotos');
   const media = document.getElementById('tdHeroMedia');
   function syncPhotoStrip() {
@@ -213,25 +216,29 @@
     const main = document.getElementById('tdHeroPhoto');
     const hasMain = !!main && !main.hidden;
     const thumbs = photos ? Array.from(photos.querySelectorAll('.community-photo img')) : [];
-    const first = thumbs[0];
-    const show = hasMain && !!first;
-    photo2.hidden = !show;
-    media.classList.toggle('has-two', show);
+    const shown = hasMain ? Math.min(thumbs.length, thumbSlots.length) : 0;
+    thumbSlots.forEach((slot, i) => {
+      const img = thumbs[i];
+      slot.hidden = i >= shown;
+      if (i < shown) {
+        slot.style.backgroundImage = 'url("' + String(img.currentSrc || img.src).replace(/"/g, '%22') + '")';
+        slot.setAttribute('aria-label', img.alt || tx('All photos ({count})', { count: num(thumbs.length + 1) }));
+      }
+    });
+    media.classList.toggle('has-two', shown > 0);
+    media.dataset.thumbs = String(shown);
     media.classList.toggle('has-photo', hasMain);
-    if (show) {
-      photo2.style.backgroundImage = 'url("' + String(first.currentSrc || first.src).replace(/"/g, '%22') + '")';
-      photo2.setAttribute('aria-label', first.alt || tx('All photos ({count})', { count: num(thumbs.length + 1) }));
-    }
     if (allPhotos) {
-      allPhotos.hidden = !show;
+      allPhotos.hidden = shown === 0;
       allPhotos.textContent = tx('All photos ({count})', { count: num(thumbs.length + 1) });
     }
   }
   if (photo2) {
-    photo2.addEventListener('click', () => {
-      const open = photos && photos.querySelector('.community-photo__open');
+    thumbSlots.forEach((slot, i) => slot.addEventListener('click', () => {
+      const opens = photos ? photos.querySelectorAll('.community-photo__open') : [];
+      const open = opens[i] || opens[0];
       if (open) open.click();
-    });
+    }));
     const main = document.getElementById('tdHeroPhoto');
     if (main) new MutationObserver(syncPhotoStrip).observe(main, { attributes: true, attributeFilter: ['hidden', 'src'] });
     if (photos) new MutationObserver(syncPhotoStrip).observe(photos, { childList: true, subtree: true });

@@ -66,9 +66,9 @@
   function placeActions(){
     var slot = wide.matches ? document.getElementById('tdSideActions') : null;
     put(actions, actionsHome, actionsNext, slot);
-    var row = actions && actions.querySelector('.td2-actrow');
     var more = document.getElementById('tdMoreActions');
-    put(save, saveHome, saveNext, slot && row ? row : null, more);
+    // Save stays beside the title at every width (option B, 4 Dec).
+    put(save, saveHome, saveNext, null, more);
     document.documentElement.classList.toggle('tp-wide', wide.matches);
   }
 
