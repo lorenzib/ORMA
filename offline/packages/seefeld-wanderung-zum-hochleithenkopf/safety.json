@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-wanderung-zum-hochleithenkopf",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.9,
+    "ascentM": 230,
+    "highestPointM": 1197,
+    "expectedDuration": "3 h",
+    "difficulty": "Moderate",
+    "shadePercent": 37
+  },
+  "trailhead": {
+    "lat": 47.328919,
+    "lng": 11.189033,
+    "label": "Seefeld in Tirol station"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts in the Seefeld pedestrian zone and crosses the L14: keep your dog on a short lead there.",
+    "About 1 km of path up to the Hochleithenkopf is graded a mountain path (T2): sure footing needed, keep your dog close there.",
+    "Pettnau, which part of the walk crosses, orders a short lead or a muzzle everywhere outside buildings.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Seefeld past the Wildsee to the Hochleithenkopf": "Da Seefeld oltre il Wildsee fino all’Hochleithenkopf",
+    "Seefeld in Tirol station": "Stazione di Seefeld in Tirol",
+    "The walk starts in the Seefeld pedestrian zone and crosses the L14: keep your dog on a short lead there.": "Il percorso parte dalla zona pedonale di Seefeld e attraversa la L14: tieni il cane al guinzaglio corto.",
+    "About 1 km of path up to the Hochleithenkopf is graded a mountain path (T2): sure footing needed, keep your dog close there.": "Circa 1 km di sentiero verso l’Hochleithenkopf è classificato come sentiero di montagna (T2): serve passo sicuro, tieni il cane vicino.",
+    "Pettnau, which part of the walk crosses, orders a short lead or a muzzle everywhere outside buildings.": "Pettnau, di cui il percorso attraversa una parte, impone guinzaglio corto o museruola ovunque fuori dagli edifici."
+  }
+}

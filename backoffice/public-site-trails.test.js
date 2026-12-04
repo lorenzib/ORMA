@@ -556,8 +556,20 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Fonteghi and the Colbricon lakes from Malga Ces.
     // Then 786 and 784 with one Valle Isarco walk: the nature trail from
     // Raas around the Raiermoos biotope.
-    expect(catalogue).toHaveLength(786);
-    expect(currentSiteTrails(catalogue)).toHaveLength(784);
+    // Then 787 and 785 with the first Gemona walk: the plain of Gemona from
+    // the Silans spring to the Sclusés basin, a flat winter walk mostly on
+    // quiet lanes.
+    // Then 788 and 786 with one APT Val di Non walk: the castle road from
+    // Dercolo to Castel Belasi.
+    // Then 792 and 790 with four walks from the Tourismusverband Seefeld
+    // (along the Achweg in Leutasch, into the Gaistal to the Tillfussalm,
+    // past the Wildsee to the Hochleithenkopf, and the W18 forest-road walk
+    // to the Wildmoosalm).
+    // Then 794 and 792 with the first walks round Lienz: once round the
+    // Tristacher See below the Lienz Dolomites, and the Ederplan round from
+    // Stronach, which looks across at them.
+    expect(catalogue).toHaveLength(794);
+    expect(currentSiteTrails(catalogue)).toHaveLength(792);
   });
 
   test('requires the artwork the public trail page needs',()=>{

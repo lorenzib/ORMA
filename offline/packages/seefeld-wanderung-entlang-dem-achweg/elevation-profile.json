@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-wanderung-entlang-dem-achweg",
+  "distanceKm": 10.7,
+  "ascentM": 90,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1179
+    },
+    {
+      "km": 0.9,
+      "elev": 1166
+    },
+    {
+      "km": 1.6,
+      "elev": 1159
+    },
+    {
+      "km": 2.4,
+      "elev": 1133
+    },
+    {
+      "km": 3.3,
+      "elev": 1121
+    },
+    {
+      "km": 4.1,
+      "elev": 1108
+    },
+    {
+      "km": 4.9,
+      "elev": 1099
+    },
+    {
+      "km": 5.7,
+      "elev": 1097
+    },
+    {
+      "km": 6.5,
+      "elev": 1107
+    },
+    {
+      "km": 7.3,
+      "elev": 1122
+    },
+    {
+      "km": 8.2,
+      "elev": 1141
+    },
+    {
+      "km": 9,
+      "elev": 1163
+    },
+    {
+      "km": 9.8,
+      "elev": 1166
+    },
+    {
+      "km": 10.6,
+      "elev": 1175
+    },
+    {
+      "km": 10.7,
+      "elev": 1179
+    }
+  ]
+}

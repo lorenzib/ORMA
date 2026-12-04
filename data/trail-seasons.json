@@ -1179,6 +1179,18 @@
         }
       }
     },
+    "campodenno-dercolo-castel-belasi": {
+      "highPoint": 506,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 506
+      }
+    },
     "cembra-castello-segonzano": {
       "highPoint": 665,
       "recommended": {
@@ -3169,6 +3181,28 @@
         }
       ]
     },
+    "gemona-piana-silans-scluses": {
+      "highPoint": 202,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "VisitGemona, La piana di Gemona del Friuli: tra storia e natura (Outdooractive, recommended months; not July and August, for the heat)",
+          "url": "https://www.outdooractive.com/it/r/242838209",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
     "giro-del-bulacia": {
       "highPoint": 2139,
       "snow": {
@@ -4583,6 +4617,22 @@
         ],
         "likelihood": "occasional",
         "highPoint": 495
+      }
+    },
+    "lienz-ederplan-runde-stronach": {
+      "highPoint": 2039,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Nationalpark Region Hohe Tauern Kärnten on Outdooractive, Ederplan Runde vom Parkplatz Stronach (recommended season)",
+          "url": "https://www.outdooractive.com/de/r/32201865",
+          "accessedAt": "2026-12-04"
+        }
       }
     },
     "liguria-arenzano-aguetta-lago-tina": {
@@ -8022,6 +8072,18 @@
         "highPoint": 1299
       }
     },
+    "osttirol-tristachersee-runde": {
+      "highPoint": 868,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 868
+      }
+    },
     "osttirol-wassererlebnisweg-st-jakob-i-d": {
       "highPoint": 1424,
       "snow": {
@@ -9186,6 +9248,54 @@
         ],
         "likelihood": "possible",
         "highPoint": 1170
+      }
+    },
+    "seefeld-w18-winterwanderung-wildmoos": {
+      "highPoint": 1357,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1357
+      }
+    },
+    "seefeld-wanderung-entlang-dem-achweg": {
+      "highPoint": 1179,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1179
+      }
+    },
+    "seefeld-wanderung-zum-hochleithenkopf": {
+      "highPoint": 1197,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1197
+      }
+    },
+    "seefeld-wanderung-zur-gaistalalm-und-tillfussalm": {
+      "highPoint": 1433,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1433
       }
     },
     "seefeld-wanderung-zur-haemmermoosalm": {

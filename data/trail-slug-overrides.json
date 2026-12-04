@@ -3341,6 +3341,46 @@
       "name": "From Raas to the Raiermoos biotope",
       "slug": "raas-to-raiermoos-biotope",
       "gloss": "a short, level nature trail from the church of Raas on the Natz-Schabs plateau to the marsh pond of the Raiermoos biotope and around it, with information boards and a raised point for watching birds"
+    },
+    "gemona-piana-silans-scluses": {
+      "name": "The plain of Gemona: from the Silans spring to the Sclusés basin",
+      "slug": "piana-di-gemona-silans-spring-to-the-scluses-basin",
+      "gloss": "a flat walk across the plain below Gemona del Friuli, mostly on quiet paved lanes and field roads, from the old Roman spring of Silans in Godo over the Orvenco stream to the Sclusés basin, where the Ledra river begins, and back through the fields of Via Paludo and Via San Biagio"
+    },
+    "campodenno-dercolo-castel-belasi": {
+      "name": "The castle road from Dercolo to Castel Belasi",
+      "slug": "via-del-castello-dercolo-castel-belasi",
+      "gloss": "a loop from the hilltop village of Dercolo at the mouth of the Val di Non, down to Crescino, up through the apple orchards past the Molino Cova to the hamlet of Segonzone and its little church of Santi Filippo e Giacomo, then down past Castel Belasi and back up to Dercolo"
+    },
+    "seefeld-wanderung-entlang-dem-achweg": {
+      "name": "Along the Achweg in the Leutasch valley",
+      "slug": "wanderung-entlang-dem-achweg",
+      "gloss": "from the Klamm car park in Oberleutasch along the Leutascher Ache past the hamlets of Obern, Platzl, Aue and Kirchplatzl to Weidach and Ahrn, and back the same way"
+    },
+    "seefeld-wanderung-zur-gaistalalm-und-tillfussalm": {
+      "name": "Into the Gaistal to the Gaistalalm and the Tillfussalm",
+      "slug": "wanderung-zur-gaistalalm-tillfussalm",
+      "gloss": "from the Salzbach car park in Leutasch along the Ganghoferweg below the Hämmermoosalm to the Gaistalalm and on to the Tillfussalm under the Hubertus hunting lodge, and back the same way"
+    },
+    "seefeld-wanderung-zum-hochleithenkopf": {
+      "name": "From Seefeld past the Wildsee to the Hochleithenkopf",
+      "slug": "wanderung-zum-hochleithenkopf",
+      "gloss": "from Seefeld station through the pedestrian zone and along the Wildsee promenade, down over the Mähder meadows to Auland and Mühlberg, up to the Hochleithenkopf lookout over the Inn valley, and back the same way"
+    },
+    "seefeld-w18-winterwanderung-wildmoos": {
+      "name": "From Ostbach through the Muggenmoos to the Wildmoosalm",
+      "slug": "w18-winterwanderung-schlagweg-rauthgatter-wildmoos",
+      "gloss": "from the Ostbach bridge in Leutasch through the forest to the Muggenmoos Alm, on through the forest past the Wildmoos holiday home to the Wildmoosalm, and back the same way"
+    },
+    "osttirol-tristachersee-runde": {
+      "name": "Round the Tristacher See",
+      "slug": "tristachersee-runde",
+      "gloss": "from the Parkhotel at the west end of the Tristacher See along the wooded south shore to the east end, and back along the north shore past the Seewiese"
+    },
+    "lienz-ederplan-runde-stronach": {
+      "name": "Ederplan round from Stronach",
+      "slug": "ederplan-runde-vom-parkplatz-stronach",
+      "gloss": "from the forest car park above Stronach up through the forest to the Anna-Schutzhaus and the Ederplan summit, once round the top, and back down the same way"
     }
   }
 }

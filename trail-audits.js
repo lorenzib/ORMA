@@ -19,8 +19,10 @@
       // entrance roundabout past the Casere Collalt, Barzan and Caseratte to the tarmac by the ENEL cabin of Col Alto.
       // No authority publishes figures: km, climb and time are measured by ORMA (EU-DEM 25 m via opentopodata, every 100 m,
       // 10 m threshold; DIN 33466). Photo: Mapillary, borgofum, 25 October 2025, at Casera Caseratte, 2 m from the line.
-      // Dogs: Aviano's rural police regulation is indexed online with a lead rule in places open to the public (art. 43), but
-      // its text could not be opened on 3 December 2026, so only the national rule is cited. No park, reserve, biotope or
+      // Dogs, 4 December 2026: Aviano's rural police regulation is indexed online with a lead rule in places open to the public
+      // (art. 43), but its text could not be opened (3 December 2026), so the source is unconfirmed. On the owner's decision of
+      // 4 December 2026 ("Build with a lead line") the walk carries that lead rule for the whole walk, with the national rule
+      // kept beside it. No park, reserve, biotope or
       // Natura 2000 site on the line or within 300 m (FVG SITI_PROT layers); the nearest, Foresta del Cansiglio, is 3.5 km away.
       area: 'Piancavallo, Aviano',
       valley: 'Valcellina – Piancavallo',
@@ -61,7 +63,7 @@
       rifugi: [],
       curated: true,
       tier: 'route-audited',
-      reviewedAt: '2026-12-03',
+      reviewedAt: '2026-12-04',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'Mapillary, borgofum, CC BY-SA 4.0: the pastures at Casera Caseratte with the track and the trail signs, 25 October 2025, no snow, 2 m from the line.',
@@ -76,13 +78,13 @@
         sources: [
           'PromoTurismoFVG, Piancavallo summer map 2026, and the Promo Tur / AIAT trail map text on MyPiancavallo: the Passeggiata delle Malghe, yellow-blue waymarks; officially kept on the owner’s decision of 3 December 2026',
           'OpenStreetMap relation 3508653 and its ways: about 5.4 km of farm and forest track, 1.7 km of path (0.5 km graded hiking, T1) and 0.8 km of Via Collalto (104 m tertiary, the rest a residential lane); no via ferrata, ladder or T2+ grade',
-          'Comune di Aviano: no dog rule could be read on 3 December 2026 (its rural police regulation is indexed with a lead rule in places open to the public, but the text did not open), so the national rule is cited',
+          'Comune di Aviano, rural police regulation (Regolamento di polizia rurale), art. 43: dogs on a lead in places open to the public, applied to the whole walk. Source unconfirmed: the regulation is indexed online with this rule, but its text could not be opened (3 December 2026); built with the lead line on the owner’s decision of 4 December 2026',
           'Ministero della Salute, Ordinanza 6 agosto 2013 on dog aggression, extended by the Ordinanza of 16 July 2026: a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried',
           'Regione Friuli Venezia Giulia protected-area layers (SITI_PROT WFS: regional parks and reserves, state reserves, biotopes, communal parks, SIC/ZSC and ZPS): none on the line or within 300 m; nearest Natura 2000 site Foresta del Cansiglio (IT3310006), 3.5 km',
           'OpenStreetMap woodland: about 45% of the line under trees',
           'Ground heights: EU-DEM 25 m via opentopodata, every 100 m, 10 m threshold; walking time by DIN 33466'
         ],
-        date: '2026-12-03'
+        date: '2026-12-04'
       },
       shadeCoverage: 45,
       heatRisk: 'moderate',
@@ -91,7 +93,7 @@
       shadeDescription: 'Nearly half shaded: the stretches in beech and spruce woods, mostly on the way down to Casera Collalt and on the path back from Casera Caseratte; the malga pastures are open.',
       terrainDescription: 'An easy ring at 1,170–1,365 m below Piancavallo on wide farm and forest tracks and woodland paths, past the old summer farms of Collalt, Barzan and Caseratte, with no exposed or steep sections.',
       waterDescription: 'No drinking fountain is mapped on the loop; carry water for your dog.',
-      dogNotes: 'Keep your dog on a lead of at most 1.5 m on Via Collalto and in the village, and carry a muzzle (national rule). Cattle may graze the pastures in summer: keep your dog close there.',
+      dogNotes: 'Keep your dog on a lead for the whole walk: Aviano’s rural police regulation (art. 43) requires a lead in places open to the public. On Via Collalto and in the village keep the lead to at most 1.5 m and carry a muzzle (national rule). Cattle may graze the pastures in summer: keep your dog close there.',
       tips: 'Park at Piazza Martiri della Libertà in Piancavallo and follow the yellow-blue waymarks of the Passeggiata delle Malghe: 7.9 km, about 190 m up and down, two and a half hours. Avoid the midday heat in high summer on the open pastures.',
       sourceLinks: [
         { label: 'PromoTurismoFVG, Piancavallo summer map 2026 (PDF)', url: 'https://www.turismofvg.it/proxyvfs.axd/null/r362075/summer-map-piancavallo_2026-pdf?ext=.pdf' },
@@ -93028,6 +93030,561 @@
       ],
       startPoint: { lat: 46.749902, lng: 11.660066, label: "The church of Raas (820 m), the published start" },
       desc: "A short, level nature trail from the church of Raas to the marsh pond of the Raiermoos biotope and around it, with information boards and a point for watching birds. 2.2 km, about 45 minutes."
+    },
+    'gemona-piana-silans-scluses': {
+      // Hand audit: 4 December 2026, verified on arrival (Gemona batch 1, a walk from VisitGemona (Comune di Gemona del Friuli) on Outdooractive).
+      // VisitGemona (Comune di Gemona del Friuli) on Outdooractive: “La piana di Gemona del Friuli: tra storia e natura”, drawn on 44 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Gemona del Friuli for almost the whole line, and Artegna for a short stretch by the underpasses (OSM admin areas); neither publishes a dog rule online that we could read, so the national rule and LR 20/2012 apply. No park, reserve, biotope, communal park or Natura 2000 site on the line or within 300 m (FVG SITI_PROT layers); the nearest, the ZSC Lago Minisini e Rivoli Bianchi, is about 3 km away. Roads: 5.3 km of quiet paved lanes (OSM unclassified, residential and service: Via Vuarbe, Via Paludo, Via San Biagio, Via Godo, Via Monte Glemine), 62% of the walk, allowed on the owner’s call of 4 December 2026 for a flat winter walk mostly on quiet lanes, and said on the walk; 10–20 m of tertiary road at the Via Sofia Pecol crossing. The board’s own line walks the stretch between the Orvenco ford and the underpasses twice (out to the Sclusés basin and back, “si torna sui propri passi”): declared as walkedTwice, guide on line 100%, line on guide 100%. No T2 (OSM). Between 177 m and 200 m: a winter walk, shown in the board’s months (January to June, September to December; the board advises against July and August for the heat).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Godo – Orvenco – Sclusés, Gemona del Friuli",
+      distance: 8.7,
+      elevation: 23,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Fontana di Silans with an out-and-back to the Sclusés basin, as VisitGemona draws it: from the Orvenco ford to the underpasses the walk goes out and comes back the same way (8.7 km in all, 23 m of climb).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Fontana di Silans, the old spring in Godo on the south side of Gemona del Friuli, where the board’s walk begins; you can park by the fountain.",
+        "sequence": "Walk south along Via Monte Glemine and then Via Vuarbe, quiet paved lanes that turn to gravel near the ford over the Orvenco stream. About 200 m past the stream turn right towards two underpasses; after the first, turn right up a short ramp onto the FVG1 cycle path by the old iron railway bridge and follow it left for about 120 m. Leave it for the small path along the bank of the Orvenco to the Sclusés basin, the southernmost point of the walk, and come back on the gravel road to the underpasses and over the ford to Via Vuarbe. Turn left into Via Paludo and follow it to its end, about 1 km, at the crossroads with Via Campo, Via Sofia Pecol and Via San Biagio. Turn right on Via San Biagio for about 1 km, then right on a lane beside the irrigation channel, over its only bridge and straight on to Via Godo by the Aghegole farm restaurant. Turn right on Via Godo, past the roundabout, into Via Silans and back to the fountain.",
+        "switches": "Via Monte Glemine and Via Vuarbe south to the ford over the Orvenco; right towards the two underpasses, then up onto the FVG1 cycle path by the iron railway bridge; the path along the Orvenco bank to the Sclusés basin; back on the gravel road to the underpasses and the ford; left into Via Paludo to its end; right on Via San Biagio; right on the lane beside the irrigation channel to Via Godo; right on Via Godo, past the roundabout, into Via Silans and the fountain.",
+        "sources": [
+          {
+            "label": "VisitGemona, La piana di Gemona del Friuli: tra storia e natura",
+            "url": "https://www.outdooractive.com/it/r/242838209",
+            "authority": "Comune di Gemona del Friuli (VisitGemona)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The gravel field road near the Sclusés basin on the plain of Gemona (borgofum on Mapillary, CC BY-SA 4.0), 15 October 2017, 3 m from the line.",
+        route: "Official loop of 8.7 km from The Fontana di Silans in Godo, Gemona del Friuli, as VisitGemona (Comune di Gemona del Friuli) on Outdooractive publishes it; the stored line is drawn on 44 OSM ways along the published line, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "No number: the board’s route from the Fontana di Silans south on Via Monte Glemine and Via Vuarbe over the Orvenco ford, along the FVG1 cycle path and the Orvenco bank to the Sclusés basin and back the same way to Via Vuarbe, then Via Paludo, Via San Biagio, the lane by the irrigation channel and Via Godo back to the fountain, as VisitGemona describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8.7 km, 23 m up and down, 4:00 h, Facile, between 177 m and 200 m (VisitGemona, Outdooractive 242838209). The board’s time allows for a leisurely pace with stops; at a steady walk ORMA measures about 2 h 15 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "VisitGemona, “La piana di Gemona del Friuli: tra storia e natura”",
+          "Comuni di Gemona del Friuli and Artegna: no dog rule of their own found online, so the national rule and the regional law apply; the board’s page asks walkers to keep dogs on a lead to protect the wildlife (advice)",
+          "Ministero della Salute, Ordinanza 6 agosto 2013 on dog aggression, extended by the Ordinanza of 16 July 2026: a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Regione Friuli Venezia Giulia, LR 20/2012 art. 21: a lead in urban areas and places open to the public; not required in open country and the mountains outside parks and nature areas",
+          "Regione Friuli Venezia Giulia protected-area layers (SITI_PROT WFS: regional parks and reserves, state reserves, biotopes, communal parks, SIC/ZSC and ZPS): none on the line or within 300 m; nearest Natura 2000 site Lago Minisini e Rivoli Bianchi, about 3 km",
+          "Roads: about 5.3 km of quiet paved lanes (62% of the walk), allowed for this flat winter walk on the owner’s call of 4 December 2026; 10–20 m of tertiary road at the Via Sofia Pecol crossing",
+          "OpenStreetMap ways along the board’s line (44 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The walk is mostly on quiet paved lanes (about 5.3 km), open to local cars and farm vehicles: keep your dog on a short lead there","The walk crosses Via Sofia Pecol and passes the roundabout on Via Godo: keep your dog close at the crossings","The walk fords the Orvenco stream on its gravel bed and passes two underpasses, which can be flooded after heavy rain","A short stretch on the FVG1 cycle path, shared with cyclists","Little shade: the board advises against July and August for the heat. Ticks are common in the area: check your dog after the walk"],
+      terrainType: "Quiet paved lanes (about 5.3 km), gravel field roads, a riverbank path and a short stretch of cycle path",
+      shadeDescription: "Mostly open across the fields; a little shade from the hedges and the riverside trees along the Orvenco and near the Sclusés basin.",
+      terrainDescription: "The plain of Osoppo and Gemona lies between the morainic hills to the south and the Prealps to the north, a small Friulian plain of its own, with gravelly ground to the north and fine clay to the south, where the water that sinks upstream comes back to the surface as springs. The walk crosses this farmland of fields, dry-stone walls and rows of pollarded mulberry trees, once kept for silkworms, to the Sclusés: a small artificial basin where Gemona’s mill channels and the Orvenco stream meet, and where the spring-fed Ledra river begins. Ducks and herons winter on the basin. The start is the Fontana di Silans in Godo, a spring used since Roman times, when a supply station on the road over the Alps stood here.",
+      waterDescription: "The Fontana di Silans at the start is an old spring fountain, not mapped as drinking water; OSM maps no drinking water on the line. The Orvenco is often dry, and the Sclusés basin is a reservoir. Carry water for your dog.",
+      dogNotes: "The walk is mostly on quiet paved lanes, open to local cars and farm vehicles: keep your dog on a short lead there, and on a lead of at most 1.5 m in Godo, with a muzzle carried (national rule). The board asks walkers to keep dogs on a lead all the way, to protect the roe deer, wild boar and other animals of the fields and river woods.",
+      tips: "Park by the Fontana di Silans in Godo: 8.7 km and 23 m of climb, 4 h as the board lists with stops, about 2 h 15 at a steady walk. From Gemona station it is about 3 km on foot to the start. In spring the path along the Orvenco bank may be overgrown: then stay on the gravel road beside it to the Sclusés.",
+      sourceLinks: [
+        { label: "VisitGemona, La piana di Gemona del Friuli: tra storia e natura", url: "https://www.outdooractive.com/it/r/242838209" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Friuli Venezia Giulia, Cani: guinzaglio sì o no (LR 20/2012)", url: "https://www.regione.fvg.it/rafvg/cms/RAFVG/salute-sociale/igiene-urbana-veterinaria/FOGLIA11/" },
+        { label: "Regione Friuli Venezia Giulia, protected areas (SITI_PROT geoservice)", url: "https://serviziogc.regione.fvg.it/geoserver/SITI_PROT/wfs?service=WFS&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 1.7, to: 2.92, note: "The Orvenco ford, the underpasses and the FVG1 cycle path on the way out to the Sclusés basin, as the page’s directions go." },
+        { from: 4.43, to: 5.66, note: "The same way back to the ford and Via Vuarbe (“Dopo aver visitato gli Scluses si torna sui propri passi”)." }
+      ],
+      startPoint: { lat: 46.272196, lng: 13.143636, label: "The Fontana di Silans in Godo, Gemona del Friuli, the published start" },
+      desc: "A flat walk across the plain below Gemona del Friuli, mostly on quiet paved lanes, from the old Roman spring of Silans in Godo over the Orvenco to the Sclusés basin, where the Ledra river begins, and back through the fields: 8.7 km, 4 h as the board lists."
+    },
+    'campodenno-dercolo-castel-belasi': {
+      // Hand audit: 4 December 2026, verified on arrival (APT Val di Non batch 1, tourist-board walks on Outdooractive).
+      // APT Val di Non on Outdooractive: “Via del castello tra Dercolo e Castel Belasi”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it, built from the board line without two drawing stubs (see the spec header). Commune: Campodenno for the whole line (no police or animal regulation with a dog rule online; the 2023 Regolamento di polizia rurale has none): practical dog note. No park, reserve or Natura 2000 site on the line (the Biotopo La Rocchetta is an optional detour, not built). Roads: the SP55 for about 470 m in two runs, the longest about 270 m, on the climb back to Dercolo from the hairpin below the village (under the 300 m limit): hazard line; village and farm lanes 18% of the walk; the page counts 41% asphalt, mostly paved orchard tracks. No grade on the page (“normali scarpe da ginnastica”); OSM tags no T2. High point 518 m: a winter walk.
+      // The stored line follows the board’s own line, 99% and 97%.
+      area: "Dercolo – Crescino – Molino Cova – Segonzone – Castel Belasi (Campodenno, lower Val di Non)",
+      distance: 5.7,
+      elevation: 286,
+      hours: '1.92',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Val di Non draws it: from Dercolo down towards Crescino, up through the orchards to Segonzone, down past Castel Belasi and back up to Dercolo (5.7 km, 1:55 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Dercolo, a small village on a hill at the mouth of the Val di Non. From Crescino take the turn that climbs towards Campodenno; after 2 km turn right into Dercolo, cross the village past the square and go down to the church of Santo Stefano, where you can park. Crescino is on the Trento–Malè railway, and you can start the loop there too.",
+        "sequence": "From the church of Santo Stefano take the road that goes down to the right of the church, then right again down towards the village of Crescino. At the first houses take the small road on the right that climbs towards Segonzone past the Maso Cova. In the little hamlet of Segonzone pass in front of the church of Santi Filippo e Giacomo, then go down towards Castel Belasi. Carry on down the road through the apple orchards to the right of the castle, towards Dercolo, to come out at the hairpin of the SP55 just below the village. Walk up the main road back into Dercolo and to the start.",
+        "switches": "Down the road to the right of the church of Santo Stefano; right again down towards Crescino; the small road on the right at the first houses, up past the Maso Cova to Segonzone; past the church of Santi Filippo e Giacomo; down towards Castel Belasi; the road through the orchards to the right of the castle; the hairpin of the SP55 below Dercolo; up the main road back to the start.",
+        "sources": [
+          {
+            "label": "APT Val di Non, Via del castello tra Dercolo e Castel Belasi (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/57161681",
+            "authority": "APT Val di Non",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Castel Belasi above the orchards in winter, from a drone, on the walk (Syrio on Wikimedia Commons, CC BY-SA 4.0), 16 January 2021, 18 m from the line.",
+        route: "Official loop of 5.7 km from The car park by the church of Santo Stefano in Dercolo, as APT Val di Non on Outdooractive publishes it; the stored line is drawn on 26 OSM ways along the published line, 5.7 km, with 99% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From Dercolo down towards Crescino, up past the Maso Cova to Segonzone, down past Castel Belasi through the orchards to the SP55 hairpin, and up the main road back to Dercolo.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.9, km 3.2 (OSM nodes 8669878780, 4371527765, 8584486098).",
+        elevation: "Official: 5.7 km, 286 m up and 285 m down, 1:55 h, between 268 m and 518 m (APT Val di Non on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Val di Non, “Via del castello tra Dercolo e Castel Belasi” (Outdooractive tour 57161681, with figures, directions and line)",
+          "Comune di Campodenno: no police or animal regulation with a dog rule is published online (the 2023 Regolamento di polizia rurale has none)",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The way back climbs the SP55 for about 470 m in two stretches, from the hairpin below Dercolo into the village: keep your dog on a short lead there","The loop runs through working apple orchards: keep your dog on the road and out of the rows, which are sprayed in the growing season, and close by when tractors pass"],
+      terrainType: "Orchard roads, paved farm tracks, a short path and village lanes",
+      shadeDescription: "Partly in the wood on the slopes; open through the orchards and in the villages.",
+      terrainDescription: "A loop through the orchards of the lower Val di Non. Little-known villages and gems of art such as Castel Belasi and the little church of Santi Filippo e Giacomo in Segonzone make it a good way to get to know this corner of the valley. The best times to walk it are spring, when the apple trees are in flower and the view is one white carpet, and autumn, when the trees are heavy with fruit and farmers and helpers are busy with the apple harvest.",
+      waterDescription: "OSM maps drinking water in the square in Dercolo, at the end of the loop. Carry water and a bowl for your dog.",
+      dogNotes: "The loop crosses working orchards and climbs the SP55 back into Dercolo: keep your dog on the road and out of the orchard rows, and on a short lead on the main road.",
+      tips: "Park by the church of Dercolo: 5.7 km with 286 m of climb, about 2 h. Low and sunny enough for winter; best in spring with the apple blossom or in autumn at harvest time. From Crescino a short detour leads to the “Le acque ritrovate” path in the Biotopo della Rocchetta.",
+      sourceLinks: [
+        { label: "APT Val di Non, Via del castello tra Dercolo e Castel Belasi (Outdooractive)", url: "https://www.outdooractive.com/it/r/57161681" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.247658, lng: 11.048878, label: "The car park by the church of Santo Stefano in Dercolo, the published start" },
+      desc: "A loop through the apple orchards of the lower Val di Non, from the hilltop village of Dercolo down towards Crescino, up to the hamlet of Segonzone and its little church, and back past Castel Belasi. 5.7 km, about 2 h."
+    },
+    'seefeld-wanderung-entlang-dem-achweg': {
+      // Hand audit: 4 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “Wanderung entlang dem Achweg”, drawn there and back on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Leutasch (lead all year on walking paths and pastures outside the village; muzzle on the marked road in Oberweidach and by the Kirchplatzl kindergarten). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: 140 m along and across the L14 and L35 valley roads in three crossings; 450 m of residential street in Klamm and 30 m of service lane (4%); the rest the gravel Achweg beside the river, T1. Built on the board’s own line, an out-and-back from Klamm to Weidach and Ahrn: 10.7 km drawn against 10.8 km published, which is already the round trip.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Leutasch – Klamm – Weidach (Seefeld plateau)",
+      distance: 10.8,
+      elevation: 90,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Down the valley to Weidach and Ahrn and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at car park P12 “Klamm” in the Klamm part of Leutasch, a few minutes from the “Klamm/Vereinshaus” bus stop, where the Tourismusverband Seefeld starts the walk.",
+        "sequence": "Follow the Achweg downstream along the Leutascher Ache, through the meadows of Oberleutasch and past the hamlets of Obern, Plaik, Platzl, Aue and Kirchplatzl, to Weidach in the middle of the valley. From Weidach take the link path to Ahrn, then come back the same way along the river to Klamm.",
+        "switches": "Down the Achweg along the Leutascher Ache past Obern, Platzl, Aue and Kirchplatzl to Weidach; the link path to Ahrn; back the same way to Klamm.",
+        "sources": [
+          {
+            "label": "Region Seefeld, Wanderung entlang dem Achweg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/45212694",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Leutascher Ache, which the Achweg follows (Kirk on Wikimedia Commons, CC BY-SA 3.0), 27 August 2009, 20 m from the line.",
+        route: "Official one-way walk of 10.8 km from Car park P12 “Klamm”, Oberleutasch, as the Tourismusverband Seefeld on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 45 OSM ways along the published line out and back, 10.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From car park P12 in Klamm, follow the Achweg downstream along the Leutascher Ache past Obern, Platzl, Aue and Kirchplatzl to Weidach, take the link path on to Ahrn, and come back the same way along the river to Klamm.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 10.8 km there and back, 90 m of climb (Tourismusverband Seefeld), between 1,094 m and 1,178 m. The line ORMA drew from the board’s own measures 10.7 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “Wanderung entlang dem Achweg” (its tour page, with figures and line)",
+          "Gemeinde Leutasch, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Leutasch”, read 4 December 2026): dogs on a lead all year on public ground in the village, on pastures and on walking, hiking and cycling paths outside it, except the south-bank path along the Ache from the Öfen footbridge to the Gaistal entrance; a muzzle on playgrounds, on the marked road in Oberweidach and by the Kirchplatzl kindergarten",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 41,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk crosses the L14 and L35 valley roads a few times: keep your dog on a short lead there","Leutasch orders a muzzle by the Kirchplatzl kindergarten and on a marked stretch of road in Oberweidach: carry one","The path runs right beside the Leutascher Ache: keep your dog out of the river when it runs high after rain or snowmelt"],
+      terrainType: "Gravel riverside path and village lanes",
+      shadeDescription: "Partly shaded: about two fifths of the path runs under trees along the river; the meadows round the hamlets are open.",
+      terrainDescription: "An easy, almost level walk down the Leutasch valley on the Achweg, a gravel path beside the clear Leutascher Ache, through the meadows and hamlets of Oberleutasch to Weidach in the middle of the valley, with the Wetterstein and the Hohe Munde above.",
+      waterDescription: "The Leutascher Ache runs beside the path almost all the way, with places to reach the water when it is low. Inns in Weidach at the turning point. Bring water and a bowl.",
+      dogNotes: "Leutasch orders a lead all year on walking, hiking and cycling paths and on pastures outside the village (commune ordinance, as Leutasch told oesterreich.gv.at), and a muzzle by the Kirchplatzl kindergarten and on a marked road in Oberweidach. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at car park P12 in Klamm, or the “Klamm/Vereinshaus” bus stop: about 10.8 km there and back with 90 m of climb, about 3 h. The board recommends it all year.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, Wanderung entlang dem Achweg", url: "https://www.outdooractive.com/de/r/45212694" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.36238, lng: 11.121932, label: "Car park P12 “Klamm”, Oberleutasch" },
+      desc: "An easy, almost level walk down the Leutasch valley on the Achweg beside the Leutascher Ache, past the hamlets of Oberleutasch to Weidach and Ahrn, and back the same way. 10.8 km there and back, about 3 h."
+    },
+    'seefeld-wanderung-zur-gaistalalm-und-tillfussalm': {
+      // Hand audit: 4 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “Wanderung zur Gaistalalm & Tillfussalm”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Leutasch (lead all year on walking paths and pastures outside the village). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: none; 50 m of lane at the car park, 8.1 km of forest road and 1.5 km of path. OSM grades the 1.5 km of the Ganghoferweg below the Hämmermoosalm as mountain_hiking (T2): caution line. Built on the board’s own line, an out-and-back: 9.7 km drawn against 9.8 km published, which is already the round trip.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Leutasch – Gaistal – Tillfussalm (Seefeld plateau)",
+      distance: 9.8,
+      elevation: 230,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Up the Gaistal to the Tillfussalm and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Salzbach car parks (P3, P4 and P5) at the entrance to the Gaistal in Leutasch, by the “Gaistal/Salzbach” bus stop, where the Tourismusverband Seefeld starts the walk.",
+        "sequence": "Climb gently for about 200 m, then join the Ganghoferweg, which runs through open forest below the Hämmermoosalm with views of the mountains round the Gaistal. Follow it up and down to the Gaistalalm, then keep on along the valley to the Tillfussalm, below the old Hubertus hunting lodge. Come back the same way to the Salzbach car park.",
+        "switches": "Gently up for 200 m from the car park; the Ganghoferweg below the Hämmermoosalm; on to the Gaistalalm; along the valley to the Tillfussalm; back the same way.",
+        "sources": [
+          {
+            "label": "Region Seefeld, Wanderung zur Gaistalalm & Tillfussalm (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/45212584",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Tillfussalm in the Gaistal, the turning point (Klaus Mueller on Wikimedia Commons, CC BY 3.0), May 2011, 5 m from the line.",
+        route: "Official one-way walk of 9.8 km from The Salzbach car parks (P3–P5) in the Gaistal, Leutasch (1,234 m), as the Tourismusverband Seefeld on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 9.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Salzbach car park in the Gaistal, climb gently for 200 m onto the Ganghoferweg, follow it below the Hämmermoosalm to the Gaistalalm, keep on along the valley to the Tillfussalm below the Hubertus hunting lodge, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 9.8 km there and back, 230 m of climb (Tourismusverband Seefeld), between 1,234 m and 1,400 m. The line ORMA drew from the board’s own measures 9.7 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “Wanderung zur Gaistalalm & Tillfussalm” (its tour page, with figures and line)",
+          "Gemeinde Leutasch, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Leutasch”, read 4 December 2026): dogs on a lead all year on public ground in the village, on pastures and on walking, hiking and cycling paths outside it, except the south-bank path along the Ache from the Öfen footbridge to the Gaistal entrance; a muzzle on playgrounds, on the marked road in Oberweidach and by the Kirchplatzl kindergarten",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 86,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.5 km of the Ganghoferweg below the Hämmermoosalm is graded a mountain path (T2): sure footing needed, keep your dog close there","Cattle graze round the Gaistalalm and the Tillfussalm in summer: keep your dog on a short lead and give the herd room","Mountain bikes and the odd hut vehicle use the Gaistal forest road: keep your dog close on the road"],
+      terrainType: "Forest road and forest path",
+      shadeDescription: "Mostly shaded: the Ganghoferweg and the forest road run through open larch and spruce forest; the meadows by the two huts are open.",
+      terrainDescription: "An easy walk into the Gaistal, the quiet valley between the Wetterstein and the Mieminger Kette, gently up and down through open forest on the Ganghoferweg to two old huts, the Gaistalalm and the Tillfussalm below the Hubertus hunting lodge.",
+      waterDescription: "The Gaistalalm and the Tillfussalm serve food and drink when they are open, and the Leutascher Ache runs along the valley floor. Bring water and a bowl.",
+      dogNotes: "Leutasch orders a lead all year on walking, hiking and cycling paths and on pastures outside the village (commune ordinance, as Leutasch told oesterreich.gv.at). Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Salzbach car park in the Gaistal, or the “Gaistal/Salzbach” bus stop: about 9.8 km there and back with 230 m of climb, about 3 h. The board recommends it all year.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, Wanderung zur Gaistalalm & Tillfussalm", url: "https://www.outdooractive.com/de/r/45212584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.365344, lng: 11.09365, label: "The Salzbach car parks (P3–P5) in the Gaistal, Leutasch (1,234 m)" },
+      desc: "An easy walk into the Gaistal in Leutasch, along the Ganghoferweg through open forest to the Gaistalalm and the Tillfussalm below the Hubertus hunting lodge, and back the same way. 9.8 km there and back, about 3 h."
+    },
+    'seefeld-wanderung-zum-hochleithenkopf': {
+      // Hand audit: 4 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “Wanderung zum Hochleithenkopf”, drawn there and back on 69 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Seefeld in Tirol and Reith bei Seefeld (no commune lead order on oesterreich.gv.at), Pettnau (short lead or muzzle everywhere outside buildings); Tyrol default. No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: 30 m across the L14; 620 m of pedestrian zone in Seefeld, 2.0 km of residential street (mostly the Mühlbergweg) and 100 m of lanes, 28% in all, under half; the rest lakeside footway, forest road and path. OSM grades about 1 km of path up to the Hochleithenkopf as mountain_hiking (T2): caution line. Built on the board’s own line, an out-and-back: 9.7 km drawn against 9.9 km published, which is already the round trip.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Seefeld – Wildsee – Hochleithenkopf (Seefeld plateau)",
+      distance: 9.9,
+      elevation: 230,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out to the Hochleithenkopf and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Seefeld in Tirol station, where the Tourismusverband Seefeld starts the walk; car park P8 “Zentrum” at the Münchner Straße roundabout is close by.",
+        "sequence": "Walk through the pedestrian zone towards the Wildsee and pick up the lake promenade, which runs through the forest with views of the water. At a fork turn right and go down over the Mähder, gently sloping meadows, to Auland. Follow the lane on towards Mühlberg, and from there climb to the Hochleithenkopf, a lookout with a wide view over the Inn valley. Come back the same way, over Mühlberg, Auland and the Mähder and along the lake promenade to the station.",
+        "switches": "Through the pedestrian zone to the Wildsee; the lake promenade through the forest; right at the fork down over the Mähder to Auland; the lane to Mühlberg; up to the Hochleithenkopf; back the same way.",
+        "sources": [
+          {
+            "label": "Region Seefeld, Wanderung zum Hochleithenkopf (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/45212612",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Wildsee and the Wetterstein from the lake promenade (Strubbl on Wikimedia Commons, CC BY-SA 4.0), 11 October 2023, 4 m from the line.",
+        route: "Official one-way walk of 9.9 km from Seefeld in Tirol station, as the Tourismusverband Seefeld on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 69 OSM ways along the published line out and back, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Seefeld station, walk through the pedestrian zone to the Wildsee and along the lake promenade, turn right at the fork down over the Mähder meadows to Auland, follow the lane to Mühlberg and climb to the Hochleithenkopf lookout, then come back the same way to the station.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 9.9 km there and back, 230 m of climb (Tourismusverband Seefeld), between 1,078 m and 1,192 m. The line ORMA drew from the board’s own measures 9.7 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “Wanderung zum Hochleithenkopf” (its tour page, with figures and line)",
+          "Seefeld in Tirol: no commune lead or muzzle order listed on oesterreich.gv.at (checked 4 December 2026)",
+          "Reith bei Seefeld: no commune lead or muzzle order listed on oesterreich.gv.at (checked 4 December 2026)",
+          "Gemeinde Pettnau, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Pettnau”, read 4 December 2026): outside buildings and fenced grounds, dogs on a short lead or with a muzzle",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (69 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 37,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk starts in the Seefeld pedestrian zone and crosses the L14: keep your dog on a short lead there","About 1 km of path up to the Hochleithenkopf is graded a mountain path (T2): sure footing needed, keep your dog close there","Pettnau, which part of the walk crosses, orders a short lead or a muzzle everywhere outside buildings"],
+      terrainType: "Pedestrian zone, lake promenade, lanes and forest path",
+      shadeDescription: "Partly shaded: the lake promenade and the climb to the Hochleithenkopf run through forest; the Mähder meadows, Auland and the lane to Mühlberg are open.",
+      terrainDescription: "An easy walk from the centre of Seefeld along the forest promenade by the Wildsee, down over the Mähder meadows to the hamlets of Auland and Mühlberg, and up to the Hochleithenkopf, a lookout at the edge of the plateau with a wide view over the Inn valley.",
+      waterDescription: "The Wildsee is beside the path near the start, and Seefeld has cafés and inns at both ends. Bring water and a bowl.",
+      dogNotes: "Seefeld and Reith bei Seefeld have no commune lead order on oesterreich.gv.at, but Pettnau, which part of the walk crosses, orders a short lead or a muzzle everywhere outside buildings and fenced gardens (commune ordinance, as Pettnau told oesterreich.gv.at). Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Seefeld station: about 9.9 km there and back with 230 m of climb, about 3 h. The board recommends it all year; please don’t feed the ducks on the Wildsee.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, Wanderung zum Hochleithenkopf", url: "https://www.outdooractive.com/de/r/45212612" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.328919, lng: 11.189033, label: "Seefeld in Tirol station" },
+      desc: "An easy walk from Seefeld station past the Wildsee and over the Mähder meadows to Auland and Mühlberg, up to the Hochleithenkopf lookout over the Inn valley, and back the same way. 9.9 km there and back, about 3 h."
+    },
+    'seefeld-w18-winterwanderung-wildmoos': {
+      // Hand audit: 4 December 2026, verified on arrival (Tyrol, North Tyrol tourism boards on Outdooractive, screen of 1–4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Seefeld on Outdooractive: “W18: Winterwanderung Schlagweg - Rauthgatter - Wildmoos”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Leutasch (lead all year on walking paths and pastures outside the village) and Telfs, which the Wildmoos belongs to (lead all year on paths outside the village and on pasture). No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: 20 m across the L35 at the Ostbach bridge; the rest forest road (11.4 km), T1. The board clears it as a winter walk; the forest roads are the same all year. Built on the board’s own line, an out-and-back to the Wildmoosalm: 11.4 km drawn against 11.5 km published, which is already the round trip.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Leutasch – Muggenmoos – Wildmoos (Seefeld plateau)",
+      distance: 11.5,
+      elevation: 230,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Up to the Muggenmoos, on past the Wildmoos holiday home to the Wildmoosalm, and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Ostbach bridge in Leutasch, by the “Leutasch Ostbach Hotel Karwendel” bus stop (buses from Seefeld, Telfs and Mittenwald), where the Tourismusverband Seefeld starts the walk; car park P11 “Moos Rödlach” is ten minutes’ walk away.",
+        "sequence": "Follow the signed forest roads up through the woods to the Muggenmoos Alm (1,252 m), with a view of the Hohe Munde. Go on through the forest past the Wildmoos holiday home (Ferienheim) to the Wildmoosalm (1,338 m). Come back past the holiday home and the Muggenmoos Alm the same way to the Ostbach bridge.",
+        "switches": "From the Ostbach bridge up the signed forest roads to the Muggenmoos Alm; on past the Wildmoos holiday home to the Wildmoosalm; back past the Muggenmoos Alm to Ostbach.",
+        "sources": [
+          {
+            "label": "Region Seefeld, W18: Winterwanderung Schlagweg - Rauthgatter - Wildmoos (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/801883480",
+            "authority": "Tourismusverband Seefeld",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Wildmoosalm and its meadow, the turning point (Strubbl on Wikimedia Commons, CC BY-SA 4.0), 10 October 2023, 0 m from the line.",
+        route: "Official one-way walk of 11.5 km from The Ostbach bridge, Leutasch, as the Tourismusverband Seefeld on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 11.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Ostbach bridge in Leutasch, follow the signed forest roads up to the Muggenmoos Alm, go on past the Wildmoos holiday home to the Wildmoosalm, and come back past the Muggenmoos Alm the same way to the bridge.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 11.5 km there and back, 230 m of climb (Tourismusverband Seefeld), between 1,159 m and 1,345 m. The line ORMA drew from the board’s own measures 11.4 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seefeld on Outdooractive, “W18: Winterwanderung Schlagweg - Rauthgatter - Wildmoos” (its tour page, with figures and line)",
+          "Gemeinde Leutasch, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Leutasch”, read 4 December 2026): dogs on a lead all year on public ground in the village, on pastures and on walking, hiking and cycling paths outside it, except the south-bank path along the Ache from the Öfen footbridge to the Gaistal entrance; a muzzle on playgrounds, on the marked road in Oberweidach and by the Kirchplatzl kindergarten",
+          "Gemeinde Telfs, Leinenzwang-Verordnung, as given on oesterreich.gv.at (“Leben in der Gemeinde Telfs”, read 4 December 2026): dogs on a lead of at most 2 m all year in public places and parks, on public ground in the village, on field, walking, hiking and cycling paths outside the village, and on grazed pasture, except the areas shown on the plan attached to the order",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The board clears the forest roads in winter, but they can still be icy or slippery: check your dog’s paws for snow and ice","Horse-drawn carriages and sleighs run to the Wildmoosalm: keep your dog close and step aside when they pass","Cattle graze round the Wildmoos in summer: keep your dog on a short lead and give the herd room"],
+      terrainType: "Forest road",
+      shadeDescription: "Half shaded: the forest roads run through spruce woods for about half the way; the meadows of the Muggenmoos and the Wildmoos are open.",
+      terrainDescription: "A quiet walk on broad forest roads from Ostbach in the Leutasch valley up through the woods to the Muggenmoos Alm, with the Hohe Munde above, and on across the Wildmoos to the Wildmoosalm, an inn in the meadows above Seefeld.",
+      waterDescription: "The Muggenmoos Alm and the Wildmoosalm serve food and drink when they are open. There is no stream on the way: bring water and a bowl.",
+      dogNotes: "Leutasch orders a lead all year on walking, hiking and cycling paths and on pastures outside the village (commune ordinance, as Leutasch told oesterreich.gv.at), and Telfs, which the Wildmoos belongs to, orders a lead of at most 2 m all year on walking and hiking paths outside the village and on grazed pasture. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Ostbach bridge in Leutasch, by the bus stop: about 11.5 km there and back with 230 m of climb, about 3 h 30. The board lists it as a cleared winter walk and for every month.",
+      sourceLinks: [
+        { label: "Region Seefeld on Outdooractive, W18: Winterwanderung Schlagweg - Rauthgatter - Wildmoos", url: "https://www.outdooractive.com/de/r/801883480" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.353355, lng: 11.131209, label: "The Ostbach bridge, Leutasch" },
+      desc: "A quiet forest-road walk from Ostbach in Leutasch up to the Muggenmoos Alm and on past the Wildmoos holiday home to the Wildmoosalm, and back the same way. 11.5 km there and back, about 3 h 30."
+    },
+    'osttirol-tristachersee-runde': {
+      // Hand audit: 4 December 2026, verified on arrival (Tyrol, Lienz Dolomites (Tourismusverband Osttirol on osttirol.com and Outdooractive; Nationalpark Region Hohe Tauern Kärnten on Outdooractive), screen of 4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Tristachersee Runde”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Tristach (lead on every path and forest road outside the village, commune ordinance of 15 May 2020) and Amlach at the west end (no order published). The Tristacher See bathing-water profile bans pets from the bathing beach and the water and asks for a lead round the lake: land beside the path, not a walk ban. No protected area on the line (OSM; RIS has no Tyrolean protected-area dog rule). Roads: 290 m of hotel and car-park service road at the west end (20%, under half); the rest lakeshore path, T1. Built on the board’s own GPX: once round the lake, 1.46 km drawn against 1.5 km published. The October screen held it for want of a photo; a Commons photo 13 m from the line now passes.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tristach – Tristacher See (Lienz Dolomites)",
+      distance: 1.5,
+      elevation: 10,
+      hours: '0.5',
+      routeShape: 'loop',
+      routeShapeNote: "Once round the lake, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parkhotel Tristachersee at the west end of the lake, by the Parkhotel bus stop (bus line 2 from Lienz) and the hotel car park, where the Tourismusverband Osttirol starts the walk.",
+        "sequence": "Walk east along the south shore of the Tristacher See on the path through the forest, past the benches by the water, to the east end of the lake. Turn round the end of the lake and come back west along the north shore, past the Seewiese bathing meadow and the lake buffet, to the Parkhotel.",
+        "switches": "East along the wooded south shore; round the east end of the lake; west along the north shore past the Seewiese and the buffet; back to the Parkhotel.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Tristachersee Runde (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/tristachersee-runde",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Tristacher See from the path at its west end (Steffen 962 on Wikimedia Commons, CC BY-SA 4.0), 23 July 2019, 13 m from the line.",
+        route: "Official loop of 1.5 km from Parkhotel Tristachersee, Tristach, as the Tourismusverband Osttirol on osttirol.com publishes it; the stored line is drawn on 9 OSM ways along the published line, 1.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Parkhotel Tristachersee at the west end of the lake, walk east along the wooded south shore to the east end, go round the end of the lake, and come back west along the north shore past the Seewiese and the lake buffet to the Parkhotel.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 1.5 km, 10 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 830 m and 845 m. The line ORMA drew from the board’s own GPX measures 1.46 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Tristachersee Runde” (its tour page, with figures and GPX)",
+          "Gemeinde Tristach, Verordnung über Pflichten der Hundehalter, Gemeinderat 15 May 2020 (tristach.at, read 4 December 2026), § 1: outside the village, dogs on a lead on all public roads, walking paths, hiking paths and forest roads, except the stretches marked yellow on the attached map",
+          "Tristacher See bathing-water profile (Badegewässerprofil AT3330003000260010, AGES / Land Tirol, read 4 December 2026), 2.8: a general ban on pets at the bathing beach and in the bathing water, and a lead for dogs round the Tristacher See",
+          "Amlach: no commune lead or muzzle order listed on oesterreich.gv.at or published on the commune’s site (checked 4 December 2026)",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026); OSM shows no protected area on either line (4 December 2026)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Dogs are not allowed on the bathing beach or in the bathing water of the Tristacher See: keep your dog on the path and on a lead round the lake","At the west end the walk uses the service road by the hotel and the car park: keep your dog on a short lead there"],
+      terrainType: "Lakeshore path and a short service road",
+      shadeDescription: "Mostly shaded: the south shore runs through spruce forest; the north shore by the Seewiese and the hotel is open.",
+      terrainDescription: "A short, almost flat stroll once round the Tristacher See, East Tyrol’s only natural bathing lake, in the forest at the foot of the Lienz Dolomites above Lienz. The path keeps close to the water, with benches along the way.",
+      waterDescription: "The lake buffet on the north shore and the Parkhotel serve food and drink when they are open. Dogs may not drink or swim at the bathing beach; bring water and a bowl.",
+      dogNotes: "Tristach, which the lake belongs to, orders a lead on every path and forest road outside the village (commune ordinance of 15 May 2020), and the lake’s bathing-water profile asks for a lead round the lake and bans pets from the bathing beach, so keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Parkhotel Tristachersee, reached by bus line 2 from Lienz: about 1.5 km on the flat, about 30 min. The board suggests a side trip to the Alter See, the small biotope pond west of the lake that feeds it.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Tristachersee Runde", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/tristachersee-runde" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.807339, lng: 12.793599, label: "Parkhotel Tristachersee, Tristach" },
+      desc: "A short, flat stroll once round the Tristacher See, the bathing lake in the forest below the Lienz Dolomites. 1.5 km, about 30 min."
+    },
+    'lienz-ederplan-runde-stronach': {
+      // Hand audit: 4 December 2026, verified on arrival (Tyrol, Lienz Dolomites (Tourismusverband Osttirol on osttirol.com and Outdooractive; Nationalpark Region Hohe Tauern Kärnten on Outdooractive), screen of 4 December 2026; Austrian dog standard of 27 October 2026).
+      // the Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH on Outdooractive: “Ederplan Runde vom Parkplatz Stronach”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Iselsberg-Stronach (start; no commune page on oesterreich.gv.at), Dölsach (its 2010 lead order was repealed in December 2024) and Nikolsdorf (its commune page says it has no lead order) in Tyrol; part of the round near the summit runs in Winklern, Carinthia (no commune order; Carinthia default, lead throughout). No protected area on the line (OSM; Land Kärnten INSPIRE identify at 27 points; RIS has no Tyrolean protected-area dog rule). Roads: none; 820 m of forest track and 6.37 km of path, no sac_scale on OSM (T1); the board grades it Mittel. Cattle graze round the Anna-Schutzhaus in summer (gates on the way up). The start is a forest car park at the end of a toll gravel road from Stronach (€6 at an unmanned barrier); no lift. Built on the board’s own line: up to the hut and the summit, once round the top on the Rundweg Annahütte and the Kleine Ederplanrunde, and back down the same way, 7.2 km drawn against 7.1 km published.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Iselsberg-Stronach – Anna-Schutzhaus – Ederplan (above Lienz)",
+      distance: 7.1,
+      elevation: 617,
+      hours: '2.92',
+      routeShape: 'lollipop',
+      routeShapeNote: "Up to the Anna-Schutzhaus, once round the top over the Ederplan summit, and back down the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the forest car park above Stronach, at the end of the toll gravel road that leaves the Iselsberg road (B107) at the bend towards Stronach (€6 in cash at the unmanned barrier). The signed path to the Ederplan starts across from the car park, where the Nationalpark Region Hohe Tauern Kärnten starts the walk.",
+        "sequence": "Climb fairly steeply in hairpins through the forest, through a few pasture gates, to a clearing. After about 1 h 30 the path leaves the forest and passes a small stone hut; a few more hairpins bring you to the Anna-Schutzhaus. From the hut follow the path to the summit cross of the Ederplan, about 20 min. Carry on along the waymarked Rundweg Annahütte to the junction with the Rundwanderweg klein, turn right and go down through the forest, about 15 min, back to the Anna-Schutzhaus. From the hut go back down the same way to the car park.",
+        "switches": "The signed path across from the car park; up in hairpins through the forest and the pasture gates; past the stone hut to the Anna-Schutzhaus; up to the Ederplan summit cross; on along the Rundweg Annahütte; right at the Rundwanderweg klein junction, down through the forest to the hut; back down the same way.",
+        "sources": [
+          {
+            "label": "Nationalpark Region Hohe Tauern Kärnten, Ederplan Runde vom Parkplatz Stronach (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/32201865",
+            "authority": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lienz Dolomites from the Anna-Schutzhaus (Herzi Pinki on Wikimedia Commons, CC BY-SA 4.0), 8 August 2014, 4 m from the line.",
+        route: "Official loop of 7.1 km from Forest car park above Stronach, Iselsberg-Stronach, as the Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 7.2 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the forest car park above Stronach, take the signed path to the Ederplan up through the forest to the Anna-Schutzhaus and the summit cross, follow the Rundweg Annahütte on to the junction with the Rundwanderweg klein, turn right down through the forest back to the Anna-Schutzhaus, and go back down the same way to the car park.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7.1 km, 617 m of climb (Nationalpark Region Hohe Tauern Kärnten), between 1,461 m and 2,070 m. EU-DEM puts the line between 1,466 m and 2,055 m with 594 m of climb. The line ORMA drew from the board’s own measures 7.2 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH on Outdooractive, “Ederplan Runde vom Parkplatz Stronach” (its tour page, with figures and line)",
+          "Iselsberg-Stronach: no commune page with a lead or muzzle order on oesterreich.gv.at (checked 4 December 2026)",
+          "Dölsach: its 2010 lead order was repealed in December 2024; only dog-waste rules remain (doelsach.at, ORMA Austrian standard note)",
+          "Nikolsdorf: the commune page on oesterreich.gv.at says it has no lead or muzzle order (checked 4 December 2026)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "Winklern (Carinthia): the commune page on oesterreich.gv.at gives no lead or muzzle order (checked 4 December 2026), so ORMA’s Carinthia default applies",
+          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at identify, read 4 December 2026): no national park, Natura 2000 site, nature reserve or landscape protection area at 27 points along the line",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026); OSM shows no protected area on either line (4 December 2026)",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cattle graze round the Anna-Schutzhaus in summer and the path goes through pasture gates: keep your dog on a short lead, close the gates, and give the herd room","The path climbs fairly steeply in hairpins through the forest: take it slowly with an older dog, and carry water for the climb","Part of the round near the summit runs in Carinthia, where a lead is required at all times outside villages"],
+      terrainType: "Forest path, forest track and alpine meadow",
+      shadeDescription: "Mostly shaded: about two thirds of the walk run through the forest; the top round the Anna-Schutzhaus and the summit is open meadow.",
+      terrainDescription: "A summit walk on the Ederplan, the viewpoint on the Tyrol–Carinthia border above Iselsberg, from a forest car park above Stronach up through the forest to the Anna-Schutzhaus. From the top the Lienz Dolomites stand straight across the Drau valley, with Lienz, the Mölltal and the Schober group around.",
+      waterDescription: "The Anna-Schutzhaus below the summit serves food and drink when it is open in summer. No stream on the way up: bring water and a bowl.",
+      dogNotes: "Part of the round near the summit runs in Carinthia, where the law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), so keep your dog on a lead for the whole walk and carry a muzzle. Iselsberg-Stronach, Dölsach and Nikolsdorf on the Tyrolean side have no lead order of their own: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the forest car park above Stronach (toll gravel road, €6 in cash): about 7.1 km with 617 m of climb, about 2 h 55. The board recommends it on hot summer days, since two thirds of the path is in the forest; walking poles help on the steep hairpins.",
+      sourceLinks: [
+        { label: "Nationalpark Region Hohe Tauern Kärnten on Outdooractive, Ederplan Runde vom Parkplatz Stronach", url: "https://www.outdooractive.com/de/r/32201865" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.834893, lng: 12.885749, label: "Forest car park above Stronach, Iselsberg-Stronach" },
+      desc: "A summit walk from the forest car park above Stronach up to the Anna-Schutzhaus and the Ederplan, once round the top and back the same way, with the Lienz Dolomites across the valley. 7.1 km, about 2 h 55."
     }
   };
 
