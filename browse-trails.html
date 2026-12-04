@@ -2550,6 +2550,8 @@
       // The English site finds a walk by its Italian name too (trail-search.js).
       const finder = window.DoloPawsTrailSearch;
       if(finder) finder.ensureItalianNames(() => { if(search.value.trim()) renderPage('replace'); });
+      // A town ("Alassio") finds the walks near it once the town list is in.
+      if(finder && finder.ensureTowns) finder.ensureTowns(() => { if(search.value.trim()) renderPage('replace'); });
     });
     list.addEventListener('click', event => {
       const button = event.target.closest('[data-did-you-mean]');

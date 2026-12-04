@@ -3320,6 +3320,9 @@ function renderLiSearchSuggestions(profile){
   if(finder) finder.ensureItalianNames(() => {
     if(!suggestions.hidden && search.value.trim()) renderLiSearchSuggestions(profile);
   });
+  if(finder && finder.ensureTowns) finder.ensureTowns(() => {
+    if(!suggestions.hidden && search.value.trim()) renderLiSearchSuggestions(profile);
+  });
 
   suggestions.innerHTML = '';
   // A town, valley, region or country typed here is a place to look, not a
