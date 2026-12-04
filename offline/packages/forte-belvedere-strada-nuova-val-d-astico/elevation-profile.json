@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "forte-belvedere-strada-nuova-val-d-astico",
+  "distanceKm": 4.8,
+  "ascentM": 499,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1187
+    },
+    {
+      "km": 0.4,
+      "elev": 1206
+    },
+    {
+      "km": 0.7,
+      "elev": 1161
+    },
+    {
+      "km": 1.1,
+      "elev": 1015
+    },
+    {
+      "km": 1.5,
+      "elev": 1019
+    },
+    {
+      "km": 1.8,
+      "elev": 926
+    },
+    {
+      "km": 2.2,
+      "elev": 880
+    },
+    {
+      "km": 2.6,
+      "elev": 870
+    },
+    {
+      "km": 2.9,
+      "elev": 926
+    },
+    {
+      "km": 3.3,
+      "elev": 1027
+    },
+    {
+      "km": 3.7,
+      "elev": 1057
+    },
+    {
+      "km": 4,
+      "elev": 1143
+    },
+    {
+      "km": 4.4,
+      "elev": 1141
+    },
+    {
+      "km": 4.8,
+      "elev": 1187
+    }
+  ]
+}

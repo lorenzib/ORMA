@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "limone-cascata-di-sopino",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.2,
+    "ascentM": 99,
+    "highestPointM": 155,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 25
+  },
+  "trailhead": {
+    "lat": 45.813105,
+    "lng": 10.793687,
+    "label": "Lungolago Marconi in the centre of Limone sul Garda, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The walk is mostly on quiet paved lanes and car-free stone-paved streets: Via Nova and the service roads are open to local cars, so keep your dog on a short lead there.",
+    "Two crossings of the busy Gardesana (SS45bis), on the way up and on the way back: keep your dog on a short lead there.",
+    "The stairway to the waterfall is long and can be wet and slippery near the fall: take it slowly and keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Sopino waterfall from the lakefront of Limone sul Garda": "La cascata di Sopino dal lungolago di Limone sul Garda",
+    "Lungolago Marconi in the centre of Limone sul Garda, the published start": "Il lungolago Marconi nel centro di Limone sul Garda, la partenza ufficiale",
+    "The walk is mostly on quiet paved lanes and car-free stone-paved streets: Via Nova and the service roads are open to local cars, so keep your dog on a short lead there.": "Il percorso è per lo più su stradine asfaltate tranquille e vie lastricate pedonali: via Nova e le strade di servizio sono aperte alle auto dei residenti, quindi tieni il cane al guinzaglio corto.",
+    "Two crossings of the busy Gardesana (SS45bis), on the way up and on the way back: keep your dog on a short lead there.": "Due attraversamenti della trafficata Gardesana (SS45bis), all’andata e al ritorno: tieni il cane al guinzaglio corto.",
+    "The stairway to the waterfall is long and can be wet and slippery near the fall: take it slowly and keep your dog close.": "La scalinata verso la cascata è lunga e vicino al salto può essere bagnata e scivolosa: procedi con calma e tieni il cane vicino."
+  }
+}

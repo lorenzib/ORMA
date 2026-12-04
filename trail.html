@@ -1560,6 +1560,76 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .tp-side-weather .orma-hazard__toggle{border-color:var(--tp-line);color:var(--tp-ink);}
   .td2 .tp-side-weather .orma-hazard__detail{border-top-color:rgba(46,64,52,.14);}
   .td2 .tp-side-weather .orma-hazard a{color:#3E7A91;}
+
+  /* ---- Option B (owner's pick, 4 Dec): title, photo grid, facts, reasons ---- */
+  .td2 .td2-hero-in,.td2 .td2-hero-copy{display:contents;}
+  .td2 .td2-hero>.td2-hero-in>.td2-back{order:0;align-self:flex-start;margin-top:16px;}
+  .td2 .td2-title-row{order:1;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-top:12px;}
+  .td2 .td2-hero #trailName{font-size:36px;}
+  .td2 .td2-hero .td2-tags{order:3;display:flex;flex-wrap:wrap;align-items:center;column-gap:22px;row-gap:4px;margin:8px 0 0;clip-path:inset(-6px -6px -6px 0);}
+  .td2 .td2-hero .td2-tags>*{position:relative;}
+  .td2 .td2-hero .td2-tags>*::before{content:"·";position:absolute;left:-14px;top:50%;transform:translateY(-50%);color:var(--tp-soft);font:400 15px/1 'Inter',sans-serif;}
+  .td2 .td2-hero .td2-tags .dp-badge,.td2 .td2-hero .td2-hero-rating{min-height:0;padding:0;border:0;border-radius:0;background:none;color:var(--tp-soft);font:400 15px/1.5 'Inter',sans-serif;}
+  .td2 .td2-hero .td2-tags .dp-badge--verified{border:0;background:none;color:#2C5C34;font-weight:600;}
+  .td2 .td2-hero .td2-tags .dp-badge svg{color:currentColor;}
+  .td2 .td2-hero .td2-hero-rating .cnt,.td2 .td2-hero .td2-hero-rating.is-empty .cnt{color:var(--tp-soft);font-weight:400;}
+  /* Save beside the title, as a word with its heart. */
+  .td2 .td2-title-row .td2-save-icon{display:inline-flex;align-items:center;gap:6px;flex:none;width:auto;height:44px;margin:0 0 -4px;padding:0 10px;border:0;border-radius:10px;background:none;color:var(--tp-ink);font:600 15px/1 'Inter',sans-serif;cursor:pointer;}
+  .td2 .td2-title-row .td2-save-icon:hover{background:#E9E6D8;}
+  .td2 .td2-title-row .td2-save-icon .td2-save-word{display:inline;text-decoration:underline;text-underline-offset:3px;}
+  .td2 .td2-title-row .td2-save-icon[aria-pressed="true"]{color:#2C5C34;}
+  /* Photo grid: one big photo, up to four walkers' photos beside it. */
+  .td2 .td2-hero-media{order:4;height:396px;margin-top:20px;}
+  .td2 .td2-hero-media.has-photo{grid-template-rows:minmax(0,1fr);}
+  .td2 .td2-hero-media.has-two{grid-template-columns:minmax(0,2fr) minmax(0,1fr);}
+  .td2 .td2-hero-media[data-thumbs="2"]{grid-template-rows:repeat(2,minmax(0,1fr));}
+  .td2 .td2-hero-media[data-thumbs="3"],.td2 .td2-hero-media[data-thumbs="4"]{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr));}
+  .td2 .td2-hero-media[data-thumbs="3"] #tdHeroPhoto3{grid-column:3;grid-row:1 / 3;}
+  .td2 .td2-hero-media .td2-hero-photo{grid-row:1 / -1;height:100%;min-height:0;}
+  .td2 .td2-hero-media .td2-hero-photo2:not([hidden]){height:100%;}
+  .td2 .td2-hero-allphotos:not([hidden]){border-color:var(--tp-ink);}
+  /* Facts: one card, a line icon each, thin lines between. */
+  .td2 .td2-hero .td2-stat,.td2 .td2-hero .td2-facts-block{order:5;}
+  .td2 .td2-hero .td2-facts-block .td2-stat{order:0;}
+  .td2 .td2-hero .td2-stat{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 24px;margin-top:16px;padding:18px 24px;border:1px solid var(--tp-line);border-radius:16px;background:#fff;}
+  .td2 .td2-hero .td2-facts-block .td2-stat{margin-top:0;}
+  .td2 .td2-hero .td2-stat .f,.td2 .td2-hero .td2-stat .f:first-child{display:grid;grid-template-columns:auto auto;align-items:center;column-gap:10px;row-gap:1px;padding:0;border:0;border-radius:0;background:none;}
+  .td2 .td2-hero .td2-stat .f[hidden]{display:none;}
+  .td2 .td2-hero .td2-stat .f-icon{display:block;grid-row:1 / 3;color:var(--tp-ink);}
+  .td2 .td2-hero .td2-stat .f:not(:last-child){flex:1;padding-right:24px;border-right:1px solid var(--tp-line);}
+  .td2 .td2-hero .td2-stat .f b{font:700 20px/1.15 'Bricolage Grotesque',sans-serif;}
+  .td2 .td2-hero .td2-stat .f span{font-size:13px;}
+  /* Why it suits the dog: rows under the facts; the score card keeps the
+     verdict, the score and How the score adds up. */
+  .td2 .tp-reasons:not([hidden]){order:6;display:block;margin-top:16px;padding:20px 24px 8px;border:1px solid var(--tp-line);border-radius:16px;background:#fff;}
+  .td2 .tp-reasons .recommendation-breakdown{margin:0;padding:0;border:0;background:none;}
+  .td2 .tp-reasons h3{margin:0 0 6px;color:var(--tp-ink);font:700 20px/1.2 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-transform:none;}
+  .td2 .tp-reasons .recommendation-reasons{display:flex;flex-direction:column;gap:0;margin:0;padding:0;list-style:none;border-top:0;}
+  .td2 .tp-reasons .recommendation-reasons li,.td2 .tp-reasons .recommendation-reasons li.has-icon{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--tp-line);color:var(--tp-ink);font:400 16px/1.45 'Inter',sans-serif;}
+  .td2 .tp-reasons .recommendation-reasons li .orma-icon{width:40px;height:40px;}
+  .td2 .tp-reasons .recommendation-reasons li:last-child{border-bottom:0;}
+  .td2 .tp-reasons .recommendation-fits{margin:4px 0 14px;padding-top:14px;border-top:1px solid var(--tp-line);}
+  .td2 .tp-reasons .recommendation-fits ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none;}
+  .td2 .tp-reasons .recommendation-fits li{padding:4px 12px;border-radius:999px;font-size:14px;}
+  .td2 .tp-reasons .recommendation-points,.td2 .tp-reasons .recommendation-how{display:none;}
+  .td2 .td2-fit-shell .recommendation-breakdown>h3,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-reasons,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-fits,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-breakdown-note{display:none;}
+  .td2 .td2-fit-shell .recommendation-breakdown{margin-top:10px;}
+  /* Score card: the score leads, Directions is the main button. */
+  .td2 .td2-fit-shell .recommendation-head h2{gap:10px 14px;}
+  .td2 .td2-fit-shell .recommendation-score{order:-1;font-size:44px;color:#2C5C34;}
+  .td2 .recommendation-decision--caution .recommendation-score{color:#8A5A16;}
+  .td2 .recommendation-decision--stop .recommendation-score{color:#9C3A25;}
+  .td2 .tp-side-actions .td2-actrow{grid-template-columns:minmax(0,1fr) 44px;}
+  .td2 .tp-side-actions .td2-actrow>#getDirectionsBtn{order:-1;grid-column:1 / -1;min-height:52px;border-color:#2E4034;background:#2E4034;color:#fff;font-size:16px;}
+  .td2 .tp-side-actions .td2-actrow>#getDirectionsBtn:hover{background:#243329;}
+  .td2 .tp-side-actions .td2-actrow>.td2-btn-p{grid-column:1;background:#fff;color:#2E4034;}
+  .td2 .tp-side-actions .td2-actrow>.td2-btn-p:hover{background:#EFEADD;}
+  .td2 .tp-side-actions .td2-actrow>#heroStartHike.recording{color:#fff;}
+  .td2 .tp-side-actions .td2-actrow>.td2-more{grid-column:2;}
+}
+/* Option B parts that only exist on wide screens. */
+@media(max-width:980px){
+  .tp-reasons,.td2-save-word,.td2-stat .f-icon{display:none!important;}
 }
 </style>
 </head>
@@ -1588,6 +1658,9 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
       <div id="tdHeroVeil" class="td2-hero-veil" hidden></div>
       <p id="tdHeroCredit" class="td2-hero-credit" hidden><span id="tdHeroCreditText" class="td2-hero-credit-text"></span></p>
       <button id="tdHeroPhoto2" class="td2-hero-photo2" type="button" hidden></button>
+      <button id="tdHeroPhoto3" class="td2-hero-photo2" type="button" hidden></button>
+      <button id="tdHeroPhoto4" class="td2-hero-photo2" type="button" hidden></button>
+      <button id="tdHeroPhoto5" class="td2-hero-photo2" type="button" hidden></button>
       <a id="tdHeroAllPhotos" class="td2-hero-allphotos" href="#td2PhotosCard" hidden></a>
     </div>
     <div class="td2-hero-in">
@@ -1607,6 +1680,10 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
 
         <!-- Compact route facts sit directly below the title. -->
         <div id="trailFacts" class="td2-stat"></div>
+        <!-- Wide screens: why the walk suits the dog, as rows under the
+             facts (4 Dec, option B). trail-recommendation.js fills it from
+             the same breakdown as the score card; phones keep it in the card. -->
+        <section id="tpReasons" class="tp-reasons" aria-label="Why this score" data-i18n-aria-label="page.trail.whyThisScore" hidden></section>
         <!-- On phones the weather card, and the area warnings inside it, move
              below the map. trail-hazards.js fills this pointer so a warning is
              still announced under the hero; it stays hidden on wider screens
@@ -2081,6 +2158,6 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
 </script>
 <script src="orma-icons.js?v=20261204-1" defer></script>
 <script src="trail-card-visual.js?v=20260902-1" defer></script>
-<script src="trail-app.bundle.js?v=20261204-3" defer></script>
+<script src="trail-app.bundle.js?v=20261204-4" defer></script>
 </body>
 </html>

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "villach-hundsmarhof",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 160,
+    "highestPointM": 1013,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 46.615164,
+    "lng": 13.747812,
+    "label": "Car park of the old Dobratsch ski area, Heiligengeist"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first few hundred metres are on the asphalt Almweg at Heiligengeist, used by cars to the houses: keep your dog on a short lead there.",
+    "In winter the forest road can be snowy or icy: check your dog’s paws for snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Heiligengeist to the Hundsmarhof": "Da Heiligengeist all’Hundsmarhof",
+    "Car park of the old Dobratsch ski area, Heiligengeist": "Parcheggio dell’ex area sciistica del Dobratsch, Heiligengeist",
+    "The first few hundred metres are on the asphalt Almweg at Heiligengeist, used by cars to the houses: keep your dog on a short lead there.": "Le prime centinaia di metri sono sull’Almweg asfaltato di Heiligengeist, percorso dalle auto dirette alle case: tieni il cane al guinzaglio corto.",
+    "In winter the forest road can be snowy or icy: check your dog’s paws for snow and ice.": "In inverno la strada forestale può essere innevata o ghiacciata: controlla le zampe del cane per neve e ghiaccio."
+  }
+}

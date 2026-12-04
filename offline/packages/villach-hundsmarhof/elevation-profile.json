@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "villach-hundsmarhof",
+  "distanceKm": 5.3,
+  "ascentM": 160,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 902
+    },
+    {
+      "km": 0.4,
+      "elev": 956
+    },
+    {
+      "km": 0.8,
+      "elev": 998
+    },
+    {
+      "km": 1.2,
+      "elev": 985
+    },
+    {
+      "km": 1.6,
+      "elev": 1013
+    },
+    {
+      "km": 2,
+      "elev": 985
+    },
+    {
+      "km": 2.4,
+      "elev": 1001
+    },
+    {
+      "km": 2.8,
+      "elev": 1000
+    },
+    {
+      "km": 3.2,
+      "elev": 1007
+    },
+    {
+      "km": 3.6,
+      "elev": 1011
+    },
+    {
+      "km": 4,
+      "elev": 985
+    },
+    {
+      "km": 4.4,
+      "elev": 998
+    },
+    {
+      "km": 4.8,
+      "elev": 956
+    },
+    {
+      "km": 5.3,
+      "elev": 902
+    }
+  ]
+}
