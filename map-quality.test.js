@@ -36,8 +36,8 @@ describe('shared map quality profile', () => {
         expect(html).not.toContain('<script src="map-runtime.js');
         return;
       }
-      expect(html).toContain('map-runtime.js?v=20261128-13');
-      expect(html.indexOf('map-runtime.js?v=20261128-13'))
+      expect(html).toContain('map-runtime.js?v=20261128-14');
+      expect(html.indexOf('map-runtime.js?v=20261128-14'))
         .toBeLessThan(html.indexOf(`src="${mapScript}`));
     });
   });
