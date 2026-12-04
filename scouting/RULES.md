@@ -35,8 +35,8 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - A walk with 300 m or more on tertiary or bigger roads is held. Crossings are fine.
 - **Road stretches add up (owner, 4 Dec 2026):** the 300 m limit counts all tertiary-or-bigger road stretches together, even when no single stretch reaches 300 m (Giro del Colle di Tenna: 220 + 250 + 90 m on the SP16 = 560 m, held).
 - An all-asphalt walk is held.
-- **Stone-paved old town (owner, 4 Dec 2026):** a car-free, stone-paved old town or lakefront is not asphalt road for the all-asphalt rule (Cascata di Sopino, Limone); a walk entirely on paved road still holds (Onea).
 - Held under this rule on 2 Dec 2026: Tegna (Locarno), 300 m on a secondary road; Via del Ceneri (Lugano), lanes 51% of the walk.
+- **Stone-paved old town (owner, 4 Dec 2026):** a car-free, stone-paved old town or lakefront is not asphalt road for the all-asphalt rule (Cascata di Sopino, Limone); a walk entirely on paved road still holds (Onea).
 - **Flat winter walks on lanes (owner, 4 Dec 2026):** a flat winter walk mostly on quiet paved lanes may go over the half. The walk says so (“mostly on quiet paved lanes”) in its text and dog notes. Tertiary or bigger roads still hold the walk at 300 m or more. First case: the plain of Gemona (VisitGemona), lanes 62%.
 
 ## Grade (T2 rule, 18 Nov)
