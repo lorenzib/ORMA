@@ -46,7 +46,7 @@
   }
 
   function paintAbout(name) {
-    hello.textContent = name ? t('hp.df.hello', 'Nice to meet you, {name}', { name: name }) : t('hp.df.hello.anon', 'Nice to meet you');
+    hello.textContent = name ? t('hp.df.hello', 'Great, {name}\u2019s coming!', { name: name }) : t('hp.df.hello.anon', 'Great, let\u2019s go!');
     sizeQ.textContent = line('hp.df.sizeQ', 'What size is {name}?', 'What size is your dog?', name);
     ageQ.textContent = line('hp.df.ageQ', 'And {name}’s age?', 'And your dog’s age?', name);
     showBtn.textContent = line('hp.df.show', 'Show {name}’s walks', 'Show your dog’s walks', name);

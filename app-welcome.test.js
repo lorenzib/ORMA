@@ -38,8 +38,8 @@ describe('the app first launch', () => {
     const screen = setup();
     expect(screen.getAttribute('role')).toBe('dialog');
     expect(document.body.classList.contains('app-welcome-open')).toBe(true);
-    expect(screen.querySelector('.app-welcome-title').textContent).toBe('What’s your dog’s name?');
-    expect(screen.querySelector('.app-welcome-sub').textContent).toBe('Then we’ll show you their best walks.');
+    expect(screen.querySelector('.app-welcome-title').textContent).toBe('Who’s coming on the walk today?');
+    expect(screen.querySelector('.app-welcome-sub').textContent).toBe('Tell us your dog’s name and we’ll show you their best walks.');
     expect(screen.querySelector('#appWelcomeName')).not.toBeNull();
     const buttons = [...screen.querySelectorAll('[data-go]')].map(node => node.textContent);
     expect(buttons).toEqual(['Show me walks', 'Look around first', 'I already have an account']);
@@ -67,7 +67,7 @@ describe('the app first launch', () => {
     setup();
     typeName('  Teo ');
     click('[data-go="dog"]');
-    expect(document.querySelector('.app-welcome-title').textContent).toBe('Nice to meet you, Teo');
+    expect(document.querySelector('.app-welcome-title').textContent).toBe('Great, Teo’s coming!');
     expect(document.querySelector('#appWelcomeSizeQ').textContent).toBe('What size is Teo?');
     expect(document.querySelector('#appWelcomeAgeQ').textContent).toBe('And Teo’s age?');
     expect(document.querySelector('.app-welcome-small').textContent).toBe('Add more about Teo any time.');
@@ -91,13 +91,13 @@ describe('the app first launch', () => {
     setup();
     typeName('Rex');
     document.querySelector('.app-welcome form').dispatchEvent(new Event('submit', { cancelable:true }));
-    expect(document.querySelector('.app-welcome-title').textContent).toBe('Nice to meet you, Rex');
+    expect(document.querySelector('.app-welcome-title').textContent).toBe('Great, Rex’s coming!');
   });
 
   test('with no name it says "your dog" and keeps a medium adult', () => {
     setup();
     click('[data-go="dog"]');
-    expect(document.querySelector('.app-welcome-title').textContent).toBe('Nice to meet you');
+    expect(document.querySelector('.app-welcome-title').textContent).toBe('Great, let’s go!');
     expect(document.querySelector('#appWelcomeSizeQ').textContent).toBe('What size is your dog?');
     click('[data-go="save"]');
     const dog = JSON.parse(window.localStorage.getItem(DOG_KEY));

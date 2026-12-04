@@ -101,6 +101,15 @@ describe('dog-specific discovery filters', () => {
     expect(filters.matches(trail(), { country:'switzerland' })).toBe(false);
   });
 
+  test('Germany is its own country, with the Bavarian Alps as its region', () => {
+    const tegernsee = trail({ region:'bavaria', valley:'Tegernseer Tal' });
+    expect(filters.matches(tegernsee, { country:'germany' })).toBe(true);
+    expect(filters.matches(tegernsee, { country:'germany', region:'bavaria' })).toBe(true);
+    expect(filters.matches(tegernsee, { country:'austria' })).toBe(false);
+    expect(filters.matches(tegernsee, { country:'italy' })).toBe(false);
+    expect(filters.matches(trail(), { country:'germany' })).toBe(false);
+  });
+
   test('valley narrows results inside the selected region', () => {
     expect(filters.matches(trail(), { region:'dolomites', valley:'Val di Fassa' })).toBe(true);
     expect(filters.matches(trail(), { region:'dolomites', valley:'Val Gardena' })).toBe(false);

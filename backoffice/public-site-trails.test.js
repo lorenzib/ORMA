@@ -586,10 +586,13 @@ describe('the existing-site verification boundary',()=>{
     // plateau (the W30 Friedensweg winter walk round the Möserer See to the
     // Friedensglocke, the Wildmoos and Lottenseehütte loop, and the
     // Brunschkopf viewing-platform loop).
-    // Then 810 and 808 with the first walk on the Millstätter See: the
+    // Then 812 and 810 with the first Val d’Anniviers walks: the historic
+    // trail from St-Luc to Chandolin, the Lac Noir loop and the Roua round
+    // in Grimentz.
+    // Then 813 and 811 with the first walk on the Millstätter See: the
     // south-shore path from Seeboden.
-    expect(catalogue).toHaveLength(810);
-    expect(currentSiteTrails(catalogue)).toHaveLength(808);
+    expect(catalogue).toHaveLength(813);
+    expect(currentSiteTrails(catalogue)).toHaveLength(811);
   });
 
   test('requires the artwork the public trail page needs',()=>{

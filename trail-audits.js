@@ -94612,6 +94612,211 @@
       startPoint: { lat: 47.311308, lng: 11.146606, label: "Information office in Mösern, Telfs" },
       desc: "A longer forest loop from Mösern round the Brunschkopf to its viewing platform above the Inn valley, over the Wildmoos past the Wildmoosalm and the Lottensee, and back past the Möserer See and the Friedensglocke. 12.9 km, about 4 h."
     },
+    'anniviers-st-luc-chandolin-sentier-historique': {
+      // Hand audit: 4 December 2026, verified on arrival (Anniviers batch 2, a walk from Anniviers Tourisme (Val d’Anniviers) on Outdooractive).
+      // Anniviers Tourisme on Outdooractive: “1. Sentiero storico St-Luc - Chandolin”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Anniviers (St-Luc and Chandolin). Dog rule: Anniviers police regulation art. 72 al. 1, lead inside the localities, under control outside them; Valais LALPA art. 30. Protected areas (geo.admin.ch identify): the line crosses the edge of the wildlife rest zone Par di Modzes (no. 49.0, protected 1 December to 15 April: keep to the marked routes, dogs on a lead) for about 90 m by the Route de Chandolin, each way; no BLN landscape, park, hunting reserve or floodplain. Published one way (4.8 km, 263 m up, 0 m down, 1:38 h) with no return, so the walk is walked there and back on the same path (owner, 12 Nov and 1 Dec 2026): 9.6 km, climb the board’s up plus down (263 m); the board’s descent of 0 m leaves out the dips, and EU-DEM measures about 420 m of climb on the there-and-back line, so the time is ORMA’s (EU-DEM 25 m, DIN 33466, 3:31 on the 9.61 km line). Roads: lanes in St-Luc (Place de la Marmotte, Sentier de Tsarrire, a short unclassified lane) about 400 m of the 9.61 km, 4%; the Route de Chandolin (tertiary) is crossed twice each way, 28 m. Tracks 5.0 km, paths 4.2 km; OSM sac_scale hiking (T1) where tagged, no T2. No ski run, sled run or cross-country track within 100 m of the line (OSM). The board lists it as a prepared winter path (“Percorso preparato”, winter walk no. 1 on its 2024/25 winter map) with no months; the owner’s call of 4 December 2026 builds it as a winter walk, and under the owner’s rule of the same day a winter walk whose line works without snow is offered all year: on OSM paths and tracks the whole way, no ski run, no summer closure stated, the summer checks passed, and no summer page of the board for the same path, so every month is shown.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "St-Luc – Sentier de Tsarrire – Chemin de la Fortoûna – Route du Barmé – Croix de la Touèrle – Route des Mélèzes – Chemin du Zoc – Chandolin old village (Anniviers)",
+      distance: 9.6,
+      elevation: 263,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Anniviers Tourisme publishes this walk one way, from St-Luc to Chandolin (4.8 km, 263 m up, 1:38 h), with no return. ORMA walks it there and back on the same path: 9.6 km with 263 m of climb. The time, about 3 h 30, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of St-Luc, by the tourist office on the Place de la Marmotte (post bus from Sierre and Vissoie), the board’s start.",
+        "sequence": "Take the Sentier de Tsarrire past the old raccards, the granaries on stilts, out of the village to the Chemin de la Fortoûna, and follow it north on the level and gently up through meadows and larches. Cross the Route de Chandolin with care and keep on the old way, a path below the road, to the Route du Barmé and the Croix de la Touèrle, a wayside cross. Go on along the Route des Mélèzes through the larch wood and up by the Chemin du Zoc, with a few steps, into the old village of Chandolin by the wildlife museum, the turning point. Come back the same way to St-Luc.",
+        "switches": "Sentier de Tsarrire past the raccards; Chemin de la Fortoûna north; across the Route de Chandolin onto the path below the road; Route du Barmé to the Croix de la Touèrle; Route des Mélèzes through the larch wood; up the Chemin du Zoc into old Chandolin, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Val d’Anniviers, 1. Sentiero storico St-Luc - Chandolin",
+            "url": "https://www.outdooractive.com/it/r/34157846",
+            "authority": "Anniviers Tourisme",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The raccards of St-Luc, the old granaries at the start of the historic trail (Gzzz on Wikimedia Commons, CC BY-SA 4.0), 20 February 2020, 19 m from the line.",
+        route: "Official 4.8 km one way from St-Luc to Chandolin on the historic trail, as Anniviers Tourisme publishes it on Outdooractive (263 m up, 1:38 h, Facile, a prepared winter path); ORMA walks it there and back on the same path, 9.6 km with 263 m of climb, on the board’s own line.",
+        routeNumbers: "From St-Luc north on the Sentier de Tsarrire and the Chemin de la Fortoûna, across the Route de Chandolin and along the old way by the Croix de la Touèrle and the Route des Mélèzes to the old village of Chandolin, as Anniviers Tourisme describes the historic trail, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4.8 km, 263 m up and 0 m down, 1:38 h, Facile, between 1,657 m and 1,919 m (Anniviers Tourisme, Outdooractive 34157846). There and back on the same path: 9.6 km with 263 m of climb; about 3 h 30 measured by ORMA (EU-DEM 25 m, DIN 33466), which finds about 420 m of ups and downs on the way out and back."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val d’Anniviers, “1. Sentiero storico St-Luc - Chandolin”",
+          "Commune d’Anniviers, Règlement de police (homologated 26 August 2015), art. 72 al. 1: dogs must be chipped, kept on a lead inside the localities and under control outside them",
+          "Valais LALPA (SGS 455.1), art. 30: dogs on a lead in villages, by schools and near livestock, under control elsewhere",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the edge of the wildlife rest zone Par di Modzes (no. 49.0, protection period 1 December to 15 April: marked routes only, dogs on a lead) by the Route de Chandolin; no BLN landscape, park of national importance, hunting reserve or floodplain",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk crosses the Route de Chandolin twice each way: keep your dog close at the crossings","Around the Route de Chandolin crossing the path runs through the edge of the Par di Modzes wildlife rest zone: from 1 December to 15 April keep to the marked path and keep your dog on a lead there","Inside St-Luc and Chandolin the commune requires a lead","In winter the path is prepared but can be icy: good boots and poles, as the board asks, and check the snow and avalanche notices before you go"],
+      terrainType: "An old way on tracks and paths through meadows and larch woods, with lanes in the villages",
+      shadeDescription: "Open across the meadows and in the villages; shade in the larch woods between the Croix de la Touèrle and Chandolin.",
+      terrainDescription: "Before the road was built, this was the way the people of St-Luc walked to Chandolin, the board says: it runs below today’s road through meadows and larch woods, past wayside crosses, from the raccards of St-Luc, wooden granaries raised on stone slabs to keep the mice out, to the old village of Chandolin, one of the highest villages in the Alps lived in all year. In Chandolin the wildlife museum is free, and the house of the traveller Ella Maillart is a small museum (key at the tourist office).",
+      waterDescription: "No fountain is mapped on the path itself; there are cafés and fountains in St-Luc and Chandolin. Carry water for your dog.",
+      dogNotes: "Keep your dog on a lead inside St-Luc and Chandolin, as the commune’s police regulation requires, and under control outside them. From 1 December to 15 April keep it on a lead and on the marked path where the trail crosses the Par di Modzes wildlife rest zone by the Route de Chandolin.",
+      tips: "Start in St-Luc by the tourist office: 9.6 km there and back with 263 m of climb, about 3 h 30 by ORMA’s estimate. A prepared path in winter and an easy old way the rest of the year; the post bus links St-Luc and Chandolin if you would rather walk one way.",
+      sourceLinks: [
+        { label: "Val d’Anniviers, 1. Sentiero storico St-Luc - Chandolin", url: "https://www.outdooractive.com/it/r/34157846" },
+        { label: "Commune d’Anniviers, police regulation (art. 72, dogs)", url: "https://www.anniviers.org/data/documents/2_Administration/Reglements/Police/20180826_Police.pdf" },
+        { label: "geo.admin.ch, wildlife rest zones (Wildruhezonen)", url: "https://map.geo.admin.ch/?layers=ch.bafu.wrz-wildruhezonen_portal" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.220571, lng: 7.59751, label: "St-Luc, the village centre by the tourist office, the published start" },
+      desc: "The old way from St-Luc to Chandolin in the Val d’Anniviers, below today’s road through meadows and larch woods to the old village of Chandolin, and back the same way: about 9.6 km, 3 h 30."
+    },
+    'anniviers-chandolin-lac-noir-illsee': {
+      // Hand audit: 4 December 2026, verified on arrival (Anniviers batch 2, a walk from Anniviers Tourisme (Val d’Anniviers) on Outdooractive).
+      // Anniviers Tourisme on Outdooractive: “Grande Anello “CHANDOLIN - Par di Modzes - Lac Noir - Illsee - Chandolin””, drawn on 38 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Anniviers (Chandolin, St-Luc) and Leuk from the Lac Noir to the Pas de l’Illsee (geo.admin.ch municipal boundaries). Dog rules: Anniviers police regulation art. 72 al. 1, lead inside the localities, under control outside them; Leuk publishes no dog rule we could open (leuk.ch did not answer securely), so the Valais LALPA art. 30 applies there: under control outside villages, a lead near livestock. Protected areas (geo.admin.ch identify, screen of 4 Dec 2026): the Naturpark Pfyn-Finges and the BLN landscape Pfynwald – Illgraben by the Illsee, with no dog rule of their own, and the wildlife rest zone Par di Modzes, protected in winter only (1 December to 15 April), outside this walk’s season. Roads: lanes in Chandolin (Chemin du Vieux Mélèze) 440 m of the 11.49 km line, 4%; 64 m on the Route de Saint-Luc (tertiary) at the start and end. Tracks 1.6 km, paths 9.4 km. OSM marks 4.76 km of mountain path (T2) between Tignousa, the Lac Noir and the Illsee, and a few metres of T3 (demanding mountain path) on the path by the Lac Noir, inside the owner’s short-pitch rule of 3 Dec 2026; the board publishes no grade. The page lists the cable car among its properties: the Tsapé chairlift from Chandolin is optional, the loop is walked from the tourist office. Drawn 11.52 km against 11.8 km, guide on line 100%, line on guide 100%. No board months: the season is the snow estimate from the high point, 2,545 m at the Pas de l’Illsee.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chandolin – Par di Modzes – Le Tsapé – Lac Noir – Illsee – Pas de l’Illsee – Cabane de l’Illhorn – Chandolin (Anniviers, Leuk)",
+      distance: 11.8,
+      elevation: 760,
+      hours: '4.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board describes and draws it: south on the Sierre–Zinal path, up to the Lac Noir, over to the Illsee and the Pas de l’Illsee and back by the Illhorn hut (11.8 km, 760 m of climb, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the tourist office of Chandolin (post bus from Sierre via Vissoie or St-Luc), the board’s start.",
+        "sequence": "Follow the path of the Sierre–Zinal race out of Chandolin along the Chemin du Vieux Mélèze and on south on the hillside, past the Cherniatt spring, to the picnic place at the Par di Modzes. There turn left towards Tsapé and the Lac Noir and climb on the track and then the mountain path below the Tsapé to the little Lac Noir. From the lake go down the path over the Leuk side to the Illsee reservoir, then up past the Waschsee to the Pas de l’Illsee, the highest point at 2,545 m. Come down through the Plan du Cornier and the Plan des Violettes to the Illhorn hut, and from there on the gravel tracks of the Route de Ponchèt and the Route du Tsapé back into Chandolin.",
+        "switches": "Chemin du Vieux Mélèze and the Sierre–Zinal path south; left at the Par di Modzes picnic place towards Tsapé and the Lac Noir; mountain path to the Lac Noir; down to the Illsee; up past the Waschsee to the Pas de l’Illsee; down by the Plan des Violettes to the Illhorn hut; gravel tracks back into Chandolin.",
+        "sources": [
+          {
+            "label": "Val d’Anniviers, Grande Anello “CHANDOLIN - Par di Modzes - Lac Noir - Illsee - Chandolin”",
+            "url": "https://www.outdooractive.com/it/r/57300790",
+            "authority": "Anniviers Tourisme",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Hôtel Weisshorn below the Besso, the Ober Gabelhorn and the Matterhorn, seen from the path at Tignousa (Christian David (Espandero) on Wikimedia Commons, CC BY-SA 4.0), 12 September 2022, 2 m from the line.",
+        route: "Official 11.8 km loop from Chandolin by the Par di Modzes, the Lac Noir, the Illsee and the Illhorn hut, as Anniviers Tourisme publishes it on Outdooractive (760 m up and down, 4:30 h), on the board’s own line.",
+        routeNumbers: "From the tourist office of Chandolin south on the path of the Sierre–Zinal race to the Par di Modzes, left towards Tsapé and the Lac Noir, down to the Illsee, over the Pas de l’Illsee and back by the Illhorn hut to Chandolin, as Anniviers Tourisme describes the loop.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 11.8 km, 760 m up and 760 m down, 4:30 h, between 1,976 m and 2,545 m (Anniviers Tourisme, Outdooractive 57300790)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val d’Anniviers, “Grande Anello “CHANDOLIN - Par di Modzes - Lac Noir - Illsee - Chandolin””",
+          "Commune d’Anniviers, Règlement de police (homologated 26 August 2015), art. 72 al. 1: dogs must be chipped, kept on a lead inside the localities and under control outside them",
+          "Valais LALPA (SGS 455.1), art. 30: dogs on a lead in villages, by schools and near livestock, under control elsewhere",
+          "Commune of Leuk: no dog rule of its own that we could open online (4 Dec 2026), so the Valais law applies on its stretch",
+          "geo.admin.ch (Swiss federal geoportal): the line crosses the Naturpark Pfyn-Finges and the BLN landscape Pfynwald – Illgraben by the Illsee, which have no dog rule of their own, and the wildlife rest zone Par di Modzes, protected in winter only (1 December to 15 April); no hunting reserve or park of national importance with a dog ban",
+          "OpenStreetMap ways along the board’s line (38 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 4.8 km of the loop is mountain path (T2) between Tignousa, the Lac Noir and the Illsee: narrow and stony in places, take it slowly with old dogs or dogs not used to mountain paths","A few metres of rougher ground (T3) on the path by the Lac Noir: keep your dog close and help it over","High ground between 2,000 m and 2,545 m, open to the weather and with no shade: carry water and turn back early if a storm comes","Cattle and sheep graze the alps in summer: keep your dog on a lead near livestock, as Valais law asks, and let it go if cattle threaten","The Illsee is a reservoir whose level changes: keep your dog off its steep banks","Inside Chandolin the commune requires a lead"],
+      terrainType: "Mountain paths and alp tracks, with lanes in Chandolin",
+      shadeDescription: "Mostly open, above the trees; a little shade in the larches near Chandolin at the start and the end.",
+      terrainDescription: "A loop above the tree line on the sunny side of the Val d’Anniviers. It starts on the path of the Sierre–Zinal mountain race, which zigzags between Chandolin and St-Luc with the four-thousanders of the valley head in view, then climbs to the Lac Noir, a little lake below the Tsapé, and crosses to the Illsee, a reservoir already on the German-speaking side of the Valais, before coming back over the Pas de l’Illsee and down by the Illhorn hut.",
+      waterDescription: "The Cherniatt spring, mapped as drinking water, is on the path at about 1.9 km; the Lac Noir, the Waschsee and the Illsee are lakes, and the Illhorn hut near the end has a restaurant. Carry water for your dog on the high ground.",
+      dogNotes: "Keep your dog on a lead inside Chandolin, as the commune’s police regulation requires, and near livestock on the alps, as Valais law asks; elsewhere keep it under control.",
+      tips: "Start at the tourist office of Chandolin: an 11.8 km loop with 760 m of climb, 4:30 h as the board lists. A summer walk on high ground, best from early summer once the snow has gone; the Tsapé chairlift can shorten the climb when it runs, and the Illhorn hut is the place for a break near the end.",
+      sourceLinks: [
+        { label: "Val d’Anniviers, Grande Anello “CHANDOLIN - Par di Modzes - Lac Noir - Illsee - Chandolin”", url: "https://www.outdooractive.com/it/r/57300790" },
+        { label: "Commune d’Anniviers, police regulation (art. 72, dogs)", url: "https://www.anniviers.org/data/documents/2_Administration/Reglements/Police/20180826_Police.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.252164, lng: 7.597289, label: "Chandolin, by the tourist office, the published start" },
+      desc: "A high loop from Chandolin in the Val d’Anniviers on the Sierre–Zinal path to the little Lac Noir, over to the Illsee and the Pas de l’Illsee and back by the Illhorn hut: 11.8 km, 4:30 h as the board lists."
+    },
+    'anniviers-grimentz-giro-di-roua': {
+      // Hand audit: 4 December 2026, verified on arrival (Anniviers batch 2, a walk from Anniviers Tourisme (Val d’Anniviers) on Outdooractive).
+      // Anniviers Tourisme on Outdooractive: “Grimentz: Escursione con passeggino / Grande giro di Roua”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Anniviers (Grimentz). Dog rule: Anniviers police regulation art. 72 al. 1, lead inside the localities, so on a lead the whole way. No federal protected area on the line (geo.admin.ch identify: no BLN landscape, park, floodplain, hunting reserve or wildlife rest zone). Roads: 1.66 km of quiet paved lanes (OSM residential: Rue du Village, Rue de la Laiterie, Route des Amis de la Nature, Route de Roua, Route de la Duit), 79% of the 2.11 km line, allowed for a flat winter walk mostly on quiet paved lanes on the owner’s rule of 4 December 2026 and said on the walk; 245 m of car-free stone-paved street in the old village (pedestrian, sett), 12%, and 207 m of track, 10%; no tertiary or bigger road. In scope on the owner’s call of 4 December 2026: a year-round flat village loop that fits the flat-winter-lanes exception is not a seasonal village route. No SAC grade (OSM), board Facile. No ski run on the line (the Forêt run is about 65 m away). Board months January to December (a stroller walk); between 1,563 m and 1,597 m.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Grimentz tourist office – Rue du Village – Saint-Théodule – Rue de la Laiterie – Route des Amis de la Nature – Route de Roua – Route de la Duit – Grimentz (Anniviers)",
+      distance: 2.1,
+      elevation: 34,
+      hours: '0.58',
+      routeShape: 'loop',
+      routeShapeNote: "A loop round Grimentz, as the board draws it: through the old village, out to the Roua quarter and back by the Route de la Duit (2.1 km, 34 m of climb, 0:34 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the tourist office of Grimentz at the bottom of the village (post bus from Sierre via Vissoie), the board’s start.",
+        "sequence": "Walk up the Rue du Village into the old village, a car-free stone-paved street between dark larch-wood houses and granaries, past the Maison Bourgeoisiale and the church of Saint-Théodule. Turn into the Rue de la Laiterie past the old sawmill and the fountain, and follow the quiet lanes of the Route des Amis de la Nature out to the Route de Roua. Go along the Route de Roua through the chalets of the Roua quarter, then take the Route de la Duit, a short gravel track and then a lane, back past the Hôtel La Cordée to the tourist office. The board says the round can be walked either way.",
+        "switches": "Rue du Village up through the old village past Saint-Théodule; Rue de la Laiterie past the old sawmill; Route des Amis de la Nature; Route de Roua through the Roua quarter; Route de la Duit back to the tourist office.",
+        "sources": [
+          {
+            "label": "Val d’Anniviers, Grimentz: Escursione con passeggino / Grande giro di Roua",
+            "url": "https://www.outdooractive.com/it/r/54549799",
+            "authority": "Anniviers Tourisme",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "An old larch-wood house on the Rue du Village in Grimentz (Christian David (Espandero) on Wikimedia Commons, CC BY-SA 4.0), 3 August 2025, 3 m from the line.",
+        route: "Official 2.1 km loop round Grimentz by the Roua quarter, as Anniviers Tourisme publishes it on Outdooractive (34 m up and down, 0:34 h, Facile, a stroller walk for every month), on the board’s own line.",
+        routeNumbers: "From the tourist office of Grimentz up the Rue du Village through the old village, out by the Rue de la Laiterie and the Route des Amis de la Nature to the Route de Roua, and back by the Route de la Duit, as Anniviers Tourisme draws the round.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 2.1 km, 34 m up and 34 m down, 0:34 h, Facile, between 1,563 m and 1,597 m (Anniviers Tourisme, Outdooractive 54549799)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val d’Anniviers, “Grimentz: Escursione con passeggino / Grande giro di Roua”",
+          "Commune d’Anniviers, Règlement de police (homologated 26 August 2015), art. 72 al. 1: dogs must be chipped, kept on a lead inside the localities and under control outside them",
+          "Valais LALPA (SGS 455.1), art. 30: dogs on a lead in villages, by schools and near livestock, under control elsewhere",
+          "geo.admin.ch (Swiss federal geoportal): no BLN landscape, park, floodplain, hunting reserve or wildlife rest zone on the line",
+          "Roads: about 1.7 km of quiet paved lanes (79% of the walk), allowed for this flat winter walk on the owner’s call of 4 December 2026; no tertiary or bigger road",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk is mostly on quiet paved lanes (about 1.7 km) in Grimentz, open to local cars: keep your dog on a short lead there","The whole round is inside the village, where the commune requires a lead","In winter the lanes can be icy or snowy, and the old village is busy in the ski season"],
+      terrainType: "Mostly quiet paved lanes, with a car-free stone-paved old village street and a short gravel track",
+      shadeDescription: "Open on the village lanes, with the shade of the old houses in the village centre.",
+      terrainDescription: "A short, gentle round for families, even with a pushchair, mostly on quiet paved lanes through Grimentz, one of the best-kept mountain villages of the Valais. The old village is a stone-paved street of dark houses and granaries of larch wood, blackened by the sun, with geraniums on their balconies, the church of Saint-Théodule and an old sawmill; the round goes on to the chalets of the Roua quarter and back above the village.",
+      waterDescription: "The fountain by the old sawmill on the Rue de la Laiterie, and cafés in the village. Carry a little water for your dog.",
+      dogNotes: "The walk is mostly on quiet paved lanes, open to local cars: keep your dog on a short lead there. The whole round is inside the village of Grimentz, where the commune’s police regulation requires a lead.",
+      tips: "Start at the tourist office of Grimentz: a 2.1 km round with 34 m of climb, 0:34 h as the board lists, open all year. Walk it either way; it pairs well with a look round the old village and a coffee at the end.",
+      sourceLinks: [
+        { label: "Val d’Anniviers, Grimentz: Escursione con passeggino / Grande giro di Roua", url: "https://www.outdooractive.com/it/r/54549799" },
+        { label: "Commune d’Anniviers, police regulation (art. 72, dogs)", url: "https://www.anniviers.org/data/documents/2_Administration/Reglements/Police/20180826_Police.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.180459, lng: 7.576309, label: "Grimentz, by the tourist office, the published start" },
+      desc: "A short, flat round of Grimentz in the Val d’Anniviers, mostly on quiet paved lanes, through the old village of larch-wood houses to the Roua quarter and back: 2.1 km, about 35 minutes, open all year."
+    },
     'seeboden-sueduferweg': {
       // Hand audit: 4 December 2026, verified on arrival (Tourismusverband Seeboden am Millstätter See on Outdooractive, screen of 4 December 2026; Austrian dog standard of 27 October 2026; trail-running page with a measured walking time (owner, 2 December 2026)).
       // Tourismusverband Seeboden am Millstätter See on Outdooractive: “Laufen im Takt des Wassers am Süduferweg”, drawn on 6 OSM ways along its published line (data/board-line-routes.geojson).

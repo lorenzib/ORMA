@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:27:19.382Z",
+  "generatedAt": "2026-12-04T22:10:22.711Z",
   "regions": {
     "dolomites": {
       "trailCount": 467,
@@ -791,8 +791,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 52,
-      "trails": "data/regions/tyrol-trails.js?v=875fd01512f0",
+      "trailCount": 51,
+      "trails": "data/regions/tyrol-trails.js?v=25cf110dde2f",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -844,11 +844,19 @@
         "villach-warmbad-archaeology-trail": "data/trail-details/villach-warmbad-archaeology-trail.js?v=f6e538f76bfc",
         "seefeld-w30-winterwanderung-friedensweg": "data/trail-details/seefeld-w30-winterwanderung-friedensweg.js?v=239de4ef3991",
         "seefeld-rundwanderung-wildmoos-lottenseehuette": "data/trail-details/seefeld-rundwanderung-wildmoos-lottenseehuette.js?v=d2ae962ba76e",
-        "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "data/trail-details/seefeld-rundwanderung-aussichtsplattform-brunschkopf.js?v=a537bb9483ad",
-        "seeboden-sueduferweg": "data/trail-details/seeboden-sueduferweg.js?v=5212ac7ed874"
+        "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "data/trail-details/seefeld-rundwanderung-aussichtsplattform-brunschkopf.js?v=a537bb9483ad"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
+      "dogRoutes": "dog-friendly-routes.geojson",
+      "optional": []
+    },
+    "bavaria": {
+      "trailCount": 0,
+      "trails": "data/regions/bavaria-trails.js?v=5c23f1a8921e",
+      "details": {},
+      "water": "data/regions/bavaria-water.geojson",
+      "hutsBars": "data/regions/bavaria-huts-bars.geojson",
       "dogRoutes": "dog-friendly-routes.geojson",
       "optional": []
     },
@@ -1673,7 +1681,6 @@
     "seefeld-w30-winterwanderung-friedensweg": "tyrol",
     "seefeld-rundwanderung-wildmoos-lottenseehuette": "tyrol",
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "tyrol",
-    "seeboden-sueduferweg": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2544,7 +2551,6 @@
     "seefeld-w30-winterwanderung-friedensweg": "w30-winterwanderung-friedensweg",
     "seefeld-rundwanderung-wildmoos-lottenseehuette": "rundwanderung-wildmoos-lottenseehuette",
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "rundwanderung-aussichtsplattform-brunschkopf-moesern",
-    "seeboden-sueduferweg": "sueduferweg-millstaetter-see",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3356,7 +3362,6 @@
     "w30-winterwanderung-friedensweg": "seefeld-w30-winterwanderung-friedensweg",
     "rundwanderung-wildmoos-lottenseehuette": "seefeld-rundwanderung-wildmoos-lottenseehuette",
     "rundwanderung-aussichtsplattform-brunschkopf-moesern": "seefeld-rundwanderung-aussichtsplattform-brunschkopf",
-    "sueduferweg-millstaetter-see": "seeboden-sueduferweg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

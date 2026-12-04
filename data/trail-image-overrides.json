@@ -496,6 +496,57 @@
       }
     },
     {
+      "id": "anniviers-chandolin-lac-noir-illsee",
+      "approvedReviewId": "commons-anniviers-chandolin-lac-noir-illsee-on-route",
+      "approvedAt": "2026-12-04T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/anniviers-tignousa-weisshorn-matterhorn.jpg",
+        "heroImage": "images/trails/anniviers-tignousa-weisshorn-matterhorn.jpg",
+        "imageAlt": "A brown autumn mountainside with paths and a small hotel, dark larches below, and behind it snow and glacier peaks with the pyramid of the Matterhorn under a clear blue sky",
+        "imageCredit": "The Hôtel Weisshorn below the Besso, the Ober Gabelhorn and the Matterhorn, seen from the path at Tignousa",
+        "imageCreditText": "The Hôtel Weisshorn below the Besso, the Ober Gabelhorn and the Matterhorn, seen from the path at Tignousa by Christian David (Espandero)",
+        "imageCreator": "Christian David (Espandero)",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Weisshorn,_Besso,_Ober_Gabelhorn_et_Cervin.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "anniviers-grimentz-giro-di-roua",
+      "approvedReviewId": "commons-anniviers-grimentz-giro-di-roua-on-route",
+      "approvedAt": "2026-12-04T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/anniviers-grimentz-rue-du-village.jpg",
+        "heroImage": "images/trails/anniviers-grimentz-rue-du-village.jpg",
+        "imageAlt": "A tall old house of dark weathered larch wood on a white stone base, with wooden balconies and red geraniums in the window boxes, beside a paved village street and a flight of stone steps",
+        "imageCredit": "An old larch-wood house on the Rue du Village in Grimentz",
+        "imageCreditText": "An old larch-wood house on the Rue du Village in Grimentz by Christian David (Espandero)",
+        "imageCreator": "Christian David (Espandero)",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vieux_village_de_Grimentz_-_Rue_du_Village_56.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "anniviers-st-luc-chandolin-sentier-historique",
+      "approvedReviewId": "commons-anniviers-st-luc-chandolin-sentier-historique-on-route",
+      "approvedAt": "2026-12-04T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/anniviers-st-luc-raccards.jpg",
+        "heroImage": "images/trails/anniviers-st-luc-raccards.jpg",
+        "imageAlt": "A row of dark old wooden granaries on stilts and stone bases beside a lane in a mountain village, with bare larches under a deep blue winter sky",
+        "imageCredit": "The raccards of St-Luc, the old granaries at the start of the historic trail",
+        "imageCreditText": "The raccards of St-Luc, the old granaries at the start of the historic trail by Gzzz",
+        "imageCreator": "Gzzz",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Raccards_Saint-Luc.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "antholz-mittertaler-hoehenweg-loop",
       "approvedReviewId": "commons-antholz-mittertaler-hoehenweg-loop-on-route",
       "approvedAt": "2026-12-03T17:00:00.000Z",
