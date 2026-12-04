@@ -5323,6 +5323,23 @@
       }
     },
     {
+      "id": "limone-cascata-di-sopino",
+      "approvedReviewId": "commons-limone-cascata-di-sopino-on-route",
+      "approvedAt": "2026-12-04T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/limone-cascata-di-sopino.jpg",
+        "heroImage": "images/trails/limone-cascata-di-sopino.jpg",
+        "imageAlt": "An old stone wall and a cream hotel with blue shutters and a terrace above the clear blue lake, with a small beach below, the houses of Limone along the shore and steep grey mountains under a blue sky with white clouds",
+        "imageCredit": "The view from beside the Hotel Villa Romantica on the way to the Sopino waterfall, Limone sul Garda",
+        "imageCreditText": "The view from beside the Hotel Villa Romantica on the way to the Sopino waterfall, Limone sul Garda by Davide Mauro",
+        "imageCreator": "Davide Mauro",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Veduta_di_Limone_sul_Garda_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "limone-sentiero-del-sole",
       "approvedReviewId": "commons-limone-sentiero-del-sole-on-route",
       "approvedAt": "2026-12-04T15:00:00.000Z",

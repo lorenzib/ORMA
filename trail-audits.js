@@ -93660,6 +93660,77 @@
       ],
       startPoint: { lat: 45.814158, lng: 10.793655, label: "Lungolago Marconi in the centre of Limone sul Garda, the published start" },
       desc: "A walk from the lakefront of Limone sul Garda out along the suspended cycle path above the water to the Trentino border, and back on the old Sentiero del Sole past First World War posts and a lime kiln. 10.2 km, about 3 h 35."
+    },
+    'limone-cascata-di-sopino': {
+      // Hand audit: 4 December 2026, verified on arrival (Limone sul Garda batch 2, board walk on Outdooractive).
+      // Visit Limone sul Garda on Outdooractive: “Cascata di Sopino”, drawn there and back on 57 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though here the page itself draws and times the walk there and back (3.2 km, 99 m up and down, 1:10 h), so the published figures are used as they are.
+      // Built on the owner’s call of 4 December 2026: a car-free, stone-paved old town or lakefront is not asphalt road for the all-asphalt rule (the walk is about 47% quiet paved lanes, Via Nova and service roads; 47% car-free stone-paved old-town streets and lakefront, Lungolago Marconi, Piazza Garibaldi, Porto Vecchio; about 4% track, footway and steps), so it is built as a winter walk mostly on quiet paved lanes and says so, as the Gemona plain walk does. Lanes are under half, so the lanes rule passes on its own. Shape: there and back on the same way, as the board draws it (“Il ritorno … lungo il percorso dell’andata”). Overlap: 67% on the Sentiero del Sole walk (limone-sentiero-del-sole, the shared Via Nova stretch), under the 70% duplicate limit. Commune: Limone sul Garda publishes no dog regulation online (its Municipium site and sitemap and the Amministrazione Trasparente “Atti generali” list were checked on 4 December 2026), so the national rule applies (lead of at most 1.5 m in places open to the public, muzzle carried); the town tourist office says dogs may use only the Sopino beach (the town’s dog beach, below the walk; not a walk ban). Park: Alto Garda Bresciano regional park on the whole line (OSM relation 2002034); no visitor rule with a dog clause found. No Natura 2000 site on the line (national PCN Natura 2000 WMS, 4 December 2026; the EEA service was down). Roads: no tertiary or bigger road along the line; two crossings of the SS45bis Gardesana (about 10 m each, at about km 1.3 and on the way back). No T2 (OSM). Board grade Facile; one time only (1:10 h). Between 72 m and 165 m; no board months, so the low-walk snow estimate applies (good all year): a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Limone sul Garda – Porto Vecchio – Via Nova – cascata di Sopino",
+      distance: 3.2,
+      elevation: 99,
+      hours: '1.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as Visit Limone sul Garda draws it: from the lakefront to the foot of the Sopino waterfall and back (3.2 km in all, 99 m up and down, 1:10 h, Facile).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on Lungolago Marconi, the lakefront in the centre of Limone sul Garda. Limone has paid car parks above the centre on the Gardesana, buses from Riva del Garda, Desenzano and Brescia, and boats from the other lake towns.",
+        "sequence": "From Lungolago Marconi walk through the car-free old centre, first Piazza Garibaldi and then the Porto Vecchio, with the little church of San Rocco on your left (its terrace has a view over Limone). Leave the houses behind on Via Nova, a quiet paved lane among olive trees and bougainvillea, following the signs of the Sentiero del Sole – Ciclabile del Garda (135). A little further on, signs for the waterfall send you left off Via Nova: cross the Sè stream and walk past a few hotels and restaurants to the Hotel Villa Romantica, where the view takes in most of the upper lake with Monte Baldo opposite. A few metres on, follow the waterfall sign left onto a small path that climbs to the Gardesana. Cross the road carefully and take the path again (signs): a long stairway with a green railing on the left climbs beside the stream to the foot of the Sopino waterfall, more than 15 m high, which falls into a small pool. Come back to Limone the same way, with views south down the lake.",
+        "switches": "Through the old centre by Piazza Garibaldi and the Porto Vecchio (San Rocco on the left); Via Nova with the Sentiero del Sole – Ciclabile del Garda 135 signs; left at the waterfall signs, over the Sè stream to the Hotel Villa Romantica; left on the small path up to the Gardesana; across the road and up the stairway with the green railing to the waterfall; back the same way.",
+        "sources": [
+          {
+            "label": "Visit Limone sul Garda, Cascata di Sopino (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/800216402",
+            "authority": "Visit Limone sul Garda (Consorzio Turistico Limonese)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view from beside the Hotel Villa Romantica on the way to the Sopino waterfall, Limone sul Garda (Davide Mauro on Wikimedia Commons, CC BY-SA 4.0), 1 August 2019, 4 m from the line.",
+        route: "Official there-and-back walk of 3.2 km from Lungolago Marconi in the centre of Limone sul Garda to the Sopino waterfall and back the same way, as Visit Limone sul Garda on Outdooractive publishes and draws it. The stored line is drawn on 57 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Lungolago Marconi through the old centre and along Via Nova on the Sentiero del Sole – Ciclabile del Garda (135) signs, then the waterfall signs past the Hotel Villa Romantica, across the Gardesana and up the stairway to the Sopino waterfall; back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.2 km there and back, 99 m up and 99 m down, 1:10 h, Facile, between 72 m and 165 m (Visit Limone sul Garda on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit Limone sul Garda, “Cascata di Sopino” (Outdooractive tour 800216402, with figures, directions and line)",
+          "Comune di Limone sul Garda publishes no dog regulation online (its website, sitemap and the Amministrazione Trasparente “Atti generali” list were checked on 4 December 2026), so the Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "Visit Limone sul Garda (town tourist office): dogs are allowed all year only on the Sopino beach",
+          "Parco Alto Garda Bresciano on the whole line (OSM relation 2002034): no visitor regulation with a dog clause published online",
+          "National PCN Natura 2000 service (MASE), 4 December 2026: no SIC, ZSC or ZPS on the line",
+          "OpenStreetMap ways along the board’s line (57 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The walk is mostly on quiet paved lanes and car-free stone-paved streets: Via Nova and the service roads are open to local cars, so keep your dog on a short lead there","Two crossings of the busy Gardesana (SS45bis), on the way up and on the way back: keep your dog on a short lead there","The stairway to the waterfall is long and can be wet and slippery near the fall: take it slowly and keep your dog close","The old centre and the lakefront are crowded in summer: keep your dog close, and in summer go early or late and carry water"],
+      terrainType: "Mostly on quiet paved lanes and car-free stone-paved old-town streets and lakefront, with a short path and a stairway to the waterfall",
+      shadeDescription: "Mostly open along the lakefront and Via Nova among the olive groves; some shade from the trees beside the stream on the stairway to the waterfall.",
+      terrainDescription: "Limone sul Garda sits under steep cliffs at the north-west end of Lake Garda, famous for its lemon houses. The walk leaves from the lakefront through the old centre, its stone-paved lanes and the little Porto Vecchio, and follows Via Nova north among olive trees and bougainvillea, with views across the water to Monte Baldo and down the lake to Punta San Vigilio. Above the Gardesana a stairway climbs beside the Torrente Val di Sopino to the Sopino waterfall, a fall of more than 15 metres into a small pool, in the Alto Garda Bresciano park.",
+      waterDescription: "OSM maps drinking fountains in the centre of Limone and one near Via Nova at about km 1.3; the stream and the pool at the waterfall are not drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "The walk is mostly on quiet paved lanes and car-free stone-paved streets: keep your dog on a short lead where local cars use Via Nova and the service roads, at the two crossings of the Gardesana and in the busy old centre, on a lead of at most 1.5 m with a muzzle carried, as the national rule asks. Limone’s tourist office says dogs may use only the Sopino beach, the town’s dog beach below the walk.",
+      tips: "Start from the lakefront of Limone, reached by car, bus or boat: 3.2 km there and back with 99 m of climb, about 1 h 10 as Visit Limone sul Garda gives. A good short walk all year, and best from autumn to spring, when the old town is quiet and the lane is not hot.",
+      sourceLinks: [
+        { label: "Visit Limone sul Garda, Cascata di Sopino (Outdooractive)", url: "https://www.outdooractive.com/it/r/800216402" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Visit Limone sul Garda, holiday with your dog (dogs only on the Sopino beach)", url: "https://www.visitlimonesulgarda.com/it/vacanza-cane-limone-garda.htm" },
+        { label: "Geoportale Nazionale (MASE), Natura 2000 sites WMS (SIC, ZSC, ZPS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&SERVICE=WMS&REQUEST=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.813105, lng: 10.793687, label: "Lungolago Marconi in the centre of Limone sul Garda, the published start" },
+      desc: "A short walk, mostly on quiet paved lanes, from the lakefront of Limone sul Garda through the car-free old town and along Via Nova among olive trees, then up a stairway beside the stream to the 15 m Sopino waterfall, and back the same way. 3.2 km, about 1 h 10."
     }
   };
 

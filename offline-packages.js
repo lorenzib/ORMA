@@ -319,6 +319,7 @@
     'liguria-genova-righi-trensasco': "Righi to Trensasco",
     'liguria-masone-forte-geremia': "Cascata del Serpente and Forte Geremia loop from Masone",
     'liguria-portofino-vetta-paraggi-loop': "Portofino Vetta, Paraggi and Portofino loop",
+    'limone-cascata-di-sopino': "The Sopino waterfall from the lakefront of Limone sul Garda",
     'limone-sentiero-del-sole': "The Sentiero del Sole and the cycle path above Lake Garda at Limone",
     'lombardia-bergamo-colle-maresana': "Bergamo to the Colle della Maresana",
     'lombardia-reggetto-piani-di-artavaggio': "Reggetto to the Piani di Artavaggio",

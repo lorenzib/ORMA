@@ -4815,6 +4815,18 @@
         "highPoint": 489
       }
     },
+    "limone-cascata-di-sopino": {
+      "highPoint": 155,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 155
+      }
+    },
     "limone-sentiero-del-sole": {
       "highPoint": 213,
       "snow": {

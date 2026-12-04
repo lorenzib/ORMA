@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:52:55.911Z",
+  "generatedAt": "2026-12-04T15:42:06.994Z",
   "regions": {
     "dolomites": {
       "trailCount": 461,
@@ -591,8 +591,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 33,
-      "trails": "data/regions/lombardy-trails.js?v=9831380e9f64",
+      "trailCount": 34,
+      "trails": "data/regions/lombardy-trails.js?v=e92a536e020a",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=ba72cffa8ee5",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=d3fe523b2dfc",
@@ -626,7 +626,8 @@
         "tremosine-monte-bestone-panorami": "data/trail-details/tremosine-monte-bestone-panorami.js?v=4e8440c93fc9",
         "valle-sabbia-idro-anfo-lakeside-path": "data/trail-details/valle-sabbia-idro-anfo-lakeside-path.js?v=fdd1331ebe04",
         "pontedilegno-case-di-viso-scursai": "data/trail-details/pontedilegno-case-di-viso-scursai.js?v=bc44fd56d31a",
-        "limone-sentiero-del-sole": "data/trail-details/limone-sentiero-del-sole.js?v=688e99ac7517"
+        "limone-sentiero-del-sole": "data/trail-details/limone-sentiero-del-sole.js?v=688e99ac7517",
+        "limone-cascata-di-sopino": "data/trail-details/limone-cascata-di-sopino.js?v=8460cdbcaf86"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -1500,6 +1501,7 @@
     "valle-sabbia-idro-anfo-lakeside-path": "lombardy",
     "pontedilegno-case-di-viso-scursai": "lombardy",
     "limone-sentiero-del-sole": "lombardy",
+    "limone-cascata-di-sopino": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -2500,6 +2502,7 @@
     "osttirol-tristachersee-runde": "tristachersee-runde",
     "lienz-ederplan-runde-stronach": "ederplan-runde-vom-parkplatz-stronach",
     "limone-sentiero-del-sole": "limone-sentiero-del-sole-ciclopedonale",
+    "limone-cascata-di-sopino": "limone-cascata-di-sopino",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3297,6 +3300,7 @@
     "tristachersee-runde": "osttirol-tristachersee-runde",
     "ederplan-runde-vom-parkplatz-stronach": "lienz-ederplan-runde-stronach",
     "limone-sentiero-del-sole-ciclopedonale": "limone-sentiero-del-sole",
+    "limone-cascata-di-sopino": "limone-cascata-di-sopino",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

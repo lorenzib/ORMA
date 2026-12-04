@@ -570,8 +570,10 @@ describe('the existing-site verification boundary',()=>{
     // Stronach, which looks across at them.
     // Then 795 and 793 with the Sentiero del Sole at Limone sul Garda, out
     // on the suspended cycle path and back along the slope.
-    expect(catalogue).toHaveLength(795);
-    expect(currentSiteTrails(catalogue)).toHaveLength(793);
+    // Then 796 and 794 with the Sopino waterfall at Limone sul Garda, a
+    // short winter walk from the lakefront.
+    expect(catalogue).toHaveLength(796);
+    expect(currentSiteTrails(catalogue)).toHaveLength(794);
   });
 
   test('requires the artwork the public trail page needs',()=>{
