@@ -92,3 +92,25 @@ describe('searching by the town you are staying in', () => {
     expect(fetcher).toContain("throw new Error('No trail coordinates found; refusing to write an unfiltered list')");
   });
 });
+
+describe('searching by the village you are staying in', () => {
+  const villages = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/villages.json'), 'utf8'));
+  const { VILLAGE_REACH_KM } = require('./scripts/fetch-towns');
+
+  test('every village has a walk within reach, and none repeats a town name', () => {
+    expect(villages.reachKm).toBe(VILLAGE_REACH_KM);
+    expect(villages.villages.length).toBeGreaterThan(1000);
+    const points = trailPoints();
+    const stranded = villages.villages.filter(([name, others, lat, lng]) =>
+      !points.some(([pLat, pLng]) => distanceKm(lat, lng, pLat, pLng) <= VILLAGE_REACH_KM));
+    expect(stranded.map(row => row[0])).toEqual([]);
+    const townNames = new Set(towns.towns.flatMap(town => town.names.map(name => name.toLowerCase())));
+    expect(villages.villages.filter(row => townNames.has(row[0].toLowerCase())).map(row => row[0])).toEqual([]);
+  });
+
+  test('stays small enough to fetch on the first keystroke', () => {
+    // Compact rows: [name, other names or 0, lat, lng].
+    villages.villages.forEach(row => expect(row.length).toBe(4));
+    expect(fs.statSync(path.join(__dirname, 'data/villages.json')).size).toBeLessThan(600 * 1024);
+  });
+});

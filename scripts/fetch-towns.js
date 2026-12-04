@@ -35,6 +35,13 @@ const OVERPASS = [
  */
 const REACH_KM = 40;
 
+/**
+ * Villages are kept only with a walk this close: a village is where someone
+ * stays for the walks around it, and the list has to stay small enough to
+ * fetch on the first keystroke (data/villages.json).
+ */
+const VILLAGE_REACH_KM = 25;
+
 // Every region ORMA covers, as the box around its walks plus enough margin
 // that a town an hour's drive outside still appears -- that is exactly where
 // people stay (Alassio for the Ligurian hills, Bolzano for the Dolomites).
@@ -121,10 +128,10 @@ async function queryOverpass(query, attempt = 1) {
   }
 }
 
-async function fetchArea(area) {
+async function fetchArea(area, places = 'city|town') {
   const { south, west, north, east } = area.bbox;
-  const query = `[out:json][timeout:120];
-    node["place"~"^(city|town)$"]["name"](${south},${west},${north},${east});
+  const query = `[out:json][timeout:180];
+    node["place"~"^(${places})$"]["name"](${south},${west},${north},${east});
     out body;`;
   const result = await queryOverpass(query);
   return (result.elements || [])
@@ -222,6 +229,8 @@ async function main() {
   });
   console.log(`[towns] ${dropped} dropped with no walk within ${REACH_KM} km`);
 
+  await writeVillages(points, towns);
+
   // A city beats a town of the same name, and the bigger one beats the smaller.
   towns.sort((left, right) =>
     (right.place === 'city') - (left.place === 'city')
@@ -241,8 +250,49 @@ async function main() {
   console.log(`[towns] ${towns.length} written to data/towns.json`);
 }
 
+/**
+ * data/villages.json: every village with a walk within VILLAGE_REACH_KM, as
+ * compact rows [name, other names or 0, lat, lng]. A village named like a
+ * town is left out: the town already answers to that name.
+ */
+async function writeVillages(points, towns) {
+  const townNames = new Set(towns.flatMap(town => town.names.map(name => name.toLowerCase())));
+  const byId = new Map();
+  for (const area of areasFromWalks(points)) {
+    process.stdout.write(`[villages] ${area.region}… `);
+    const cacheFile = path.join(require('os').tmpdir(), `orma-villages-${area.region}-${new Date().toISOString().slice(0, 10)}.json`);
+    const found = fs.existsSync(cacheFile) ? JSON.parse(fs.readFileSync(cacheFile, 'utf8')) : await fetchArea(area, 'village');
+    fs.writeFileSync(cacheFile, JSON.stringify(found));
+    console.log(`${found.length} villages`);
+    found.forEach(village => { if (!byId.has(village.id)) byId.set(village.id, village); });
+    await sleep(2000);
+  }
+  const rows = [];
+  byId.forEach(village => {
+    if (townNames.has(village.name.toLowerCase())) return;
+    // Rounded first (100 m is plenty for a village), and the reach checked on
+    // the rounded point, so the file never holds a village just out of reach.
+    const lat = Number(village.lat.toFixed(3));
+    const lng = Number(village.lng.toFixed(3));
+    if (!points.some(([pLat, pLng]) => distanceKm(lat, lng, pLat, pLng) <= VILLAGE_REACH_KM)) return;
+    const others = village.names.filter(name => name !== village.name);
+    rows.push([village.name, others.length ? others : 0, lat, lng]);
+  });
+  rows.sort((left, right) => left[0].localeCompare(right[0]));
+  const output = {
+    schemaVersion: 1,
+    generatedAt: new Date().toISOString(),
+    source: 'OpenStreetMap via Overpass, ODbL',
+    reachKm: VILLAGE_REACH_KM,
+    note: `place=village with at least one ORMA trail within ${VILLAGE_REACH_KM} km, as [name, other names or 0, lat, lng]. Rebuild with npm run fetch:towns.`,
+    villages: rows,
+  };
+  fs.writeFileSync(path.join(__dirname, '..', 'data', 'villages.json'), `${JSON.stringify(output)}\n`);
+  console.log(`[villages] ${rows.length} written to data/villages.json`);
+}
+
 if (require.main === module) {
   main().catch(error => { console.error(`[towns] ${error.stack || error.message}`); process.exitCode = 1; });
 }
 
-module.exports = { areasFromWalks, REACH_KM, namesFor, distanceKm, trailPoints };
+module.exports = { areasFromWalks, REACH_KM, VILLAGE_REACH_KM, namesFor, distanceKm, trailPoints };
