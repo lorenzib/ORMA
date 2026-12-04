@@ -135,3 +135,7 @@
     background:linear-gradient(#D8D6C8,#D8D6C8) center 10px / 40px 4px no-repeat,#fff;
   }
 }
+
+/* Choices that are chips on wide screens and in the app, and sit inside the
+   sheet only on the phone website (homepage-editorial.css shows them). */
+#liFiltersMenu .li-quick-filter--web{display:none;}
