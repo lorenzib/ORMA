@@ -81,23 +81,21 @@ describe('placing a hazard on the trail map', () => {
     expect(pop().querySelectorAll('[data-hazard-kind]')).toHaveLength(5);
   });
 
-  test('a tap on the route is submitted as a km along it and shown as pending', async () => {
+  const key=name=>pop().querySelector('[data-hazard-sketch]').dispatchEvent(new window.KeyboardEvent('keydown',{key:name,bubbles:true}));
+  const mode=name=>pop().querySelector(`[data-hazard-where-mode] [data-mode="${name}"]`).click();
+
+  test('a pin on the drawing is submitted as a km along the route and shown as pending', async () => {
     pop().querySelector('[data-hazard-kind="livestock"]').click();
-    const place=pop().querySelector('[data-hazard-place]');
-    expect(place.textContent).toBe('Mark it on the map');
-    place.click();
-    // The pop-up steps aside while the reader taps the map behind it.
-    expect(document.querySelector('.orma-pop-scrim').hidden).toBe(true);
-    expect(document.querySelector('#trailMapBox .orma-hazard-placing')).not.toBeNull();
-
-    const [lat,lng]=trail.path[10];
-    map.fire('click',{lngLat:{lat,lng}});
-
-    expect(document.querySelector('.orma-pop-scrim').hidden).toBe(false);
-    expect(document.querySelector('.orma-hazard-placing')).toBeNull();
-    expect(pop().querySelector('[data-hazard-where]').textContent).toContain('km along the route');
-    expect(pop().querySelector('[data-hazard-place]').textContent).toBe('Move the pin');
+    // With the route line here, picking on the map is the way offered first.
+    expect(pop().querySelector('[data-mode="map"]').getAttribute('aria-pressed')).toBe('true');
+    expect(pop().querySelector('[data-hazard-sketch] polyline')).not.toBeNull();
     const submit=pop().querySelector('[data-hazard-submit]');
+    expect(submit.disabled).toBe(true);
+    expect(pop().querySelector('[data-hazard-why]').textContent).toBe('Tap the line to send.');
+
+    key('ArrowRight');key('ArrowRight');key('ArrowRight');
+    expect(pop().querySelector('[data-hazard-where]').textContent).toContain('km along the route');
+    expect(pop().querySelector('[data-hazard-pin]').getAttribute('display')).toBeNull();
     expect(submit.disabled).toBe(false);
 
     pop().querySelector('[data-hazard-severity] [data-value="Blocks the route"]').click();
@@ -110,57 +108,94 @@ describe('placing a hazard on the trail map', () => {
     expect(sent[0][0].id).toBe('giro-del-bulacia');
     expect(sent[0][1]).toBe('livestock');
     expect(sent[0][2]).toBe('Seriousness: Blocks the route · Guardian dogs loose on the pasture crossing');
-    expect(sent[0][3]).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     const location=sent[0][4];
-    expect(location.km).toBeGreaterThan(0);
+    expect(location.km).toBeGreaterThan(0.2);
+    expect(location.km).toBeLessThan(0.4);
     expect(location.onRoute).toBe(true);
     expect(location.offRouteM).toBeLessThanOrEqual(1);
     expect(document.querySelector('[data-hazard-pending]').textContent).toContain('being checked');
     expect(pop().querySelector('.orma-pop__sent').textContent).toContain('Report sent');
   });
 
-  test('a tap far from the trail is refused until the reader cancels', async () => {
+  test('"Where I am now" uses a position on the trail and refuses one that is not', async () => {
     pop().querySelector('[data-hazard-kind="route-damage"]').click();
-    pop().querySelector('[data-hazard-place]').click();
-    map.fire('click',{lngLat:{lat:46.9,lng:12.2}});
+    const [lat,lng]=trail.path[10];
+    let answer={coords:{latitude:46.9,longitude:12.2}};
+    Object.defineProperty(window.navigator,'geolocation',{configurable:true,value:{getCurrentPosition:ok=>ok(answer)}});
 
-    const hint=document.querySelector('.orma-hazard-placing [data-hazard-where]');
-    expect(hint.classList.contains('is-off')).toBe(true);
-    expect(hint.textContent).toContain('from this trail');
-    expect(document.querySelector('.orma-pop-scrim').hidden).toBe(true);
-
-    document.querySelector('[data-hazard-place-cancel]').click();
-    expect(document.querySelector('.orma-pop-scrim').hidden).toBe(false);
+    mode('here');
+    const status=pop().querySelector('[data-hazard-here-status]');
+    expect(status.classList.contains('is-off')).toBe(true);
+    expect(status.textContent).toContain('from this trail');
     expect(pop().querySelector('[data-hazard-submit]').disabled).toBe(true);
-    type('[data-hazard-where-text]','By the ford');
+
+    answer={coords:{latitude:lat,longitude:lng}};
+    mode('words');mode('here');
+    expect(status.classList.contains('is-off')).toBe(false);
+    expect(status.textContent).toContain('Using your position');
     pop().querySelector('[data-hazard-submit]').click();
     await settle();
     await settle();
-    expect(sent[0][4]).toBeNull();
-    expect(sent[0][2]).toBe('Seriousness: Moderate · By the ford');
+    expect(sent[0][4].onRoute).toBe(true);
+    expect(sent[0][2]).toBe('Seriousness: Moderate');
+    delete window.navigator.geolocation;
   });
 
   test('words alone are enough: the report goes without a position', async () => {
     pop().querySelector('[data-hazard-kind="route-damage"]').click();
+    key('ArrowRight');
+    mode('words');
     const submit=pop().querySelector('[data-hazard-submit]');
     expect(submit.disabled).toBe(true);
-    expect(pop().querySelector('[data-hazard-why]').hidden).toBe(false);
+    expect(pop().querySelector('[data-hazard-why]').textContent).toBe('Say where it is to send.');
     type('[data-hazard-where-text]','Bridge plank is broken near the ford');
     expect(submit.disabled).toBe(false);
     submit.click();
     await settle();
     await settle();
     expect(sent).toHaveLength(1);
+    expect(sent[0][2]).toBe('Seriousness: Moderate · Bridge plank is broken near the ford');
     expect(sent[0][4]).toBeNull();
+  });
+
+  test('the day it was seen is today unless the reader says otherwise', async () => {
+    const iso=offset=>{const d=new Date();d.setDate(d.getDate()-offset);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;};
+    pop().querySelector('[data-hazard-kind="water"]').click();
+    expect(pop().querySelector('[data-seen="today"]').getAttribute('aria-pressed')).toBe('true');
+    const date=pop().querySelector('[data-hazard-date]');
+    expect(date.hidden).toBe(true);
+    pop().querySelector('[data-seen="earlier"]').click();
+    expect(date.hidden).toBe(false);
+    expect(date.max).toBe(iso(0));
+    date.value=iso(5);
+    date.dispatchEvent(new window.Event('change'));
+    mode('words');
+    type('[data-hazard-where-text]','Trough at km 2');
+    pop().querySelector('[data-hazard-submit]').click();
+    await settle();
+    await settle();
+    expect(sent[0][3]).toBe(iso(5));
+
+    pop().querySelector('[data-pop-again]').click();
+    pop().querySelector('[data-hazard-kind="water"]').click();
+    pop().querySelector('[data-seen="yesterday"]').click();
+    mode('words');
+    type('[data-hazard-where-text]','Same trough');
+    pop().querySelector('[data-hazard-submit]').click();
+    await settle();
+    await settle();
+    expect(sent[1][3]).toBe(iso(1));
   });
 
   test('a half-written report is still there after closing by accident', () => {
     pop().querySelector('[data-hazard-kind="water"]').click();
+    mode('words');
     type('[data-hazard-where-text]','Trough at km 2');
     window.OrmaPopup.current().close();
     expect(pop()).toBeNull();
     document.getElementById('addReportBtn').click();
     expect(pop().querySelector('.orma-pop__picked').textContent).toContain('Water source dried up');
+    expect(pop().querySelector('[data-mode="words"]').getAttribute('aria-pressed')).toBe('true');
     expect(pop().querySelector('[data-hazard-where-text]').value).toBe('Trough at km 2');
   });
 });
@@ -180,8 +215,11 @@ describe('where there is no map', () => {
     const pop=document.querySelector('.orma-hazard-report');
     expect(pop).not.toBeNull();
     pop.querySelector('[data-hazard-kind="other"]').click();
-    expect(pop.querySelector('[data-hazard-place-row]').hidden).toBe(true);
-    expect(pop.querySelector('[data-hazard-where-text]')).not.toBeNull();
+    // Without the route line, position and pin are not offered: words only.
+    expect(pop.querySelector('[data-mode="here"]').hidden).toBe(true);
+    expect(pop.querySelector('[data-mode="map"]').hidden).toBe(true);
+    expect(pop.querySelector('[data-mode="words"]').getAttribute('aria-pressed')).toBe('true');
+    expect(pop.querySelector('[data-hazard-where-words]').hidden).toBe(false);
     window.OrmaPopup.current().close();
   });
 });

@@ -15132,6 +15132,19 @@ function initDetailPois(map, trail){
       .orma-pop__seg button{min-height:44px;padding:0 6px;border:0;border-left:1.5px solid #DEDDD0;background:none;color:#2E4034;font:500 15px/1.15 'Inter',sans-serif;cursor:pointer}
       .orma-pop__seg button:first-child{border-left:0}
       .orma-pop__seg button[aria-pressed="true"]{background:#2E4034;color:#fff;font-weight:600}
+      .orma-pop__chips{display:flex;flex-wrap:wrap;gap:8px}
+      .orma-pop__chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1.5px solid #DEDDD0;border-radius:999px;background:#fff;color:#2E4034;font:500 14px/1.2 'Inter',sans-serif;cursor:pointer}
+      .orma-pop__chip[hidden]{display:none}
+      .orma-pop__chip .orma-icon{width:16px;height:16px}
+      .orma-pop__chip[aria-pressed="true"]{border-color:#2E4034;background:#ECEADB;font-weight:600}
+      .orma-pop__sketch{margin-top:10px;border:1px solid #DEDDD0;border-radius:12px;background:#E4EBDD;overflow:hidden}
+      .orma-pop__sketch svg{display:block;width:100%;aspect-ratio:400/150;cursor:crosshair;touch-action:none}
+      .orma-pop__sketch svg:focus-visible{outline:2px solid #3E7A91;outline-offset:-2px}
+      .orma-pop__note b{color:#2E4034;font-weight:600}
+      .orma-pop__link--inline{min-height:0;padding:0 4px;font-size:14px}
+      .orma-pop__q div > input[type=text]{margin-top:10px}
+      .orma-pop__date{display:block;margin-top:10px;min-height:44px;padding:0 12px;border:1.5px solid #DEDDD0;border-radius:10px;background:#fff;color:#2E4034;font:400 16px 'Inter',sans-serif}
+      .orma-pop__date[hidden]{display:none}
       .orma-pop__drop{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 14px;border:1.5px dashed #B9C0B6;border-radius:12px;background:#F5F2E8}
       .orma-pop__drop > .orma-pop__ico .orma-icon{width:24px;height:24px;color:#59695D}
       .orma-pop__drop p{margin:0;flex:1;min-width:150px;font-size:14px;color:#59695D}
