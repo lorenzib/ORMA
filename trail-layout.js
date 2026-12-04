@@ -1,0 +1,234 @@
+/* Trail page layout D (owner's pick, 4 Dec 2026): the map opens the page
+   with the photo as a tile on it, the rating sits under the title, and the
+   long sections become four cards switched by a menu: Your dog, Route,
+   When, Reviews. Walks nearby stay under the cards.
+
+   This file only moves the page's existing parts; every script that fills
+   them still finds them by id. It runs straight after the page markup, before
+   the page's other scripts, so the first paint is already in this order.
+   The app (html.orma-app) keeps its own trail layout and is left alone. */
+(function () {
+  'use strict';
+  var root = document.documentElement;
+  var page = document.querySelector('.td2');
+  if (!page || root.classList.contains('orma-app')) return;
+
+  var $ = function (id) { return document.getElementById(id); };
+  var tr = function (key, fallback) {
+    var i18n = window.DoloPawsI18n;
+    var out = i18n && typeof i18n.t === 'function' ? i18n.t(key) : '';
+    return out && out !== key ? out : fallback;
+  };
+  var PHONE = window.matchMedia ? window.matchMedia('(max-width:980px)') : { matches: false };
+
+  root.classList.add('tl-d');
+
+  // ---- 1. Map on top, photo as a tile on it ----
+  var mapCard = page.querySelector('.td2-mapcard');
+  var band = document.createElement('div');
+  band.className = 'tl-mapband';
+  page.insertBefore(band, page.firstElementChild);
+  if (mapCard) band.appendChild(mapCard);
+
+  var tile = document.createElement('button');
+  tile.type = 'button';
+  tile.className = 'tl-phototile';
+  tile.hidden = true;
+  tile.setAttribute('data-i18n-aria-label', 'page.trail.tile.photos');
+  tile.setAttribute('aria-label', tr('page.trail.tile.photos', 'Photos of this walk'));
+  ($('trailMapBox') || mapCard || band).appendChild(tile);
+  var heroPhoto = $('tdHeroPhoto');
+  function syncTile() {
+    var src = heroPhoto && !heroPhoto.hidden && (heroPhoto.currentSrc || heroPhoto.getAttribute('src'));
+    tile.hidden = !src;
+    if (src) tile.style.backgroundImage = 'url("' + String(src).replace(/"/g, '%22') + '")';
+  }
+  if (heroPhoto) {
+    new MutationObserver(syncTile).observe(heroPhoto, { attributes: true, attributeFilter: ['src', 'hidden'] });
+    heroPhoto.addEventListener('load', syncTile);
+    syncTile();
+  }
+  tile.addEventListener('click', function () {
+    // The walkers' photos open in the page's own viewer; with none yet, the
+    // main photo opens on its own.
+    var open = document.querySelector('#td2PhotosCard .community-photo__open');
+    if (open) { open.click(); return; }
+    if (heroPhoto && heroPhoto.src) window.open(heroPhoto.src, '_blank', 'noopener');
+  });
+
+  // While the real map loads (on phones it waits for the page to finish),
+  // the box shows the walk's outline so the top of the page is never empty.
+  var mapTarget = $('trailDetailMap');
+  function drawOutline() {
+    if (!mapTarget || mapTarget.querySelector('.maplibregl-canvas')) return;
+    var data = window.DoloPawsRegionalData;
+    var param = new URLSearchParams(location.search).get('id');
+    var id = data && data.resolveTrailId ? data.resolveTrailId(param) : param;
+    var list = typeof trails !== 'undefined' ? trails : [];
+    var walk = null;
+    for (var i = 0; i < list.length; i++) { if (list[i] && list[i].id === id) { walk = list[i]; break; } }
+    var visual = window.DoloPawsTrailVisual;
+    if (!walk || !visual || !visual.usablePath(walk.path)) return;
+    var outline = document.createElement('div');
+    outline.className = 'tl-outline';
+    outline.setAttribute('aria-hidden', 'true');
+    outline.innerHTML = visual.routeSvg(walk.path);
+    mapTarget.parentNode.insertBefore(outline, mapTarget.nextSibling);
+    var gone = function () {
+      if (mapTarget.dataset.mapState === 'ready' || mapTarget.querySelector('.maplibregl-canvas')) {
+        outline.remove();
+        watch.disconnect();
+      }
+    };
+    var watch = new MutationObserver(gone);
+    watch.observe(mapTarget, { attributes: true, attributeFilter: ['data-map-state'], childList: true, subtree: true });
+    gone();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', drawOutline);
+  else drawOutline();
+
+  // ---- 2. Rating under the title ----
+  var rating = $('heroRating');
+  var titleRow = page.querySelector('.td2-title-row');
+  if (rating && titleRow) titleRow.parentNode.insertBefore(rating, titleRow.nextSibling);
+
+  // ---- 3. Four cards switched by a menu ----
+  var TABS = [
+    ['dog', 'page.trail.tab.dog', 'Your dog'],
+    ['route', 'page.trail.tab.route', 'Route'],
+    ['when', 'page.trail.tab.when', 'When'],
+    ['rev', 'page.trail.tab.reviews', 'Reviews']
+  ];
+  var cards = document.createElement('section');
+  cards.className = 'tl-cards';
+  cards.setAttribute('aria-label', tr('page.trail.menu.label', 'On this page'));
+  var bar = document.createElement('div');
+  bar.className = 'tl-tabs';
+  bar.setAttribute('role', 'tablist');
+  cards.appendChild(bar);
+  var panels = {};
+  TABS.forEach(function (tab, i) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.id = 'tlTab-' + tab[0];
+    b.setAttribute('role', 'tab');
+    b.setAttribute('aria-controls', 'tlPanel-' + tab[0]);
+    b.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
+    b.tabIndex = i === 0 ? 0 : -1;
+    b.dataset.tab = tab[0];
+    b.setAttribute('data-i18n', tab[1]);
+    b.textContent = tr(tab[1], tab[2]);
+    bar.appendChild(b);
+    var p = document.createElement('div');
+    p.id = 'tlPanel-' + tab[0];
+    p.className = 'tl-panel';
+    p.setAttribute('role', 'tabpanel');
+    p.setAttribute('aria-labelledby', b.id);
+    p.hidden = i !== 0;
+    cards.appendChild(p);
+    panels[tab[0]] = p;
+  });
+
+  var put = function (panel, el) { if (el) panels[panel].appendChild(el); };
+  put('dog', $('td2SafetyCard'));
+  put('route', $('td2AboutCard'));
+  put('route', $('tdElevationPanel'));
+  put('when', $('td2WhenCard'));
+  // Today's weather: trail-mobile.js puts it in this slot on phones and in
+  // the side column on wide screens.
+  put('when', $('mobileWeatherSlot'));
+  put('rev', $('tpPeople'));
+  put('rev', page.querySelector('.td2-logistics'));
+
+  var column = page.querySelector('.td2-content-column');
+  var mapStack = page.querySelector('.td2-map-stack');
+  if (column) column.insertBefore(cards, column.firstChild);
+  var nearbyWalks = $('nearbyWalks');
+  if (nearbyWalks && cards.parentNode) cards.parentNode.insertBefore(nearbyWalks, cards.nextSibling);
+  if (mapStack && !mapStack.querySelector('*:not([hidden])')) mapStack.hidden = true;
+
+  // On a phone and tablet the score card goes into Your dog, after what
+  // matters on the walk (its "Why" link opens it there); on a wide screen it
+  // stays in the side column, in view while the cards change.
+  var movers = [
+    { el: page.querySelector('.td2-plan-stack'), panel: 'dog', first: false }
+  ].filter(function (m) { return m.el; });
+  movers.forEach(function (m) { m.home = m.el.parentNode; m.next = m.el.nextSibling; });
+  function placeMovers() {
+    movers.forEach(function (m) {
+      if (PHONE.matches) {
+        var p = panels[m.panel];
+        if (m.el.parentNode !== p) p.insertBefore(m.el, m.first ? p.firstChild : null);
+      } else if (m.el.parentNode !== m.home) {
+        m.home.insertBefore(m.el, m.next && m.next.parentNode === m.home ? m.next : null);
+      }
+    });
+  }
+  placeMovers();
+  if (PHONE.addEventListener) PHONE.addEventListener('change', placeMovers);
+
+  function open(name, target, focusTab) {
+    var tab = $('tlTab-' + name);
+    if (!tab) return;
+    bar.querySelectorAll('[role=tab]').forEach(function (b) {
+      var on = b === tab;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+      panels[b.dataset.tab].hidden = !on;
+    });
+    if (focusTab) tab.focus();
+    // Panels change height; the map and charts inside need to know.
+    try { window.dispatchEvent(new Event('resize')); } catch (e) { /* old browser */ }
+    if (target && target.scrollIntoView) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else if (cards.getBoundingClientRect().top < 0) {
+      cards.scrollIntoView({ block: 'start' });
+    }
+  }
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('[role=tab]');
+    if (b) open(b.dataset.tab);
+  });
+  bar.addEventListener('keydown', function (e) {
+    var keys = { ArrowRight: 1, ArrowLeft: -1, Home: 'first', End: 'last' };
+    if (!(e.key in keys)) return;
+    e.preventDefault();
+    var all = Array.prototype.slice.call(bar.querySelectorAll('[role=tab]'));
+    var at = all.indexOf(document.activeElement);
+    var k = keys[e.key];
+    var next = k === 'first' ? 0 : k === 'last' ? all.length - 1 : (at + k + all.length) % all.length;
+    open(all[next].dataset.tab, null, true);
+  });
+
+  // Anything on the page that points into a card (the rating, "All photos",
+  // a hazard link, an address with #td2WhenCard) opens that card first.
+  function panelFor(el) {
+    var p = el && el.closest ? el.closest('.tl-panel') : null;
+    return p ? p.id.replace('tlPanel-', '') : '';
+  }
+  function openFor(el) {
+    var name = panelFor(el);
+    if (name) open(name, el);
+    return !!name;
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a.getAttribute('href').length < 2) return;
+    var target = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
+    if (target && openFor(target)) e.preventDefault();
+  });
+  if (rating) {
+    rating.addEventListener('click', function (e) {
+      e.stopImmediatePropagation();
+      open('rev', $('td2ReviewsCard'));
+    }, true);
+  }
+  function fromHash() {
+    var id = decodeURIComponent((location.hash || '').slice(1));
+    if (id) openFor(document.getElementById(id));
+  }
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+
+  window.ORMATrailCards = { open: open, openFor: openFor };
+})();
