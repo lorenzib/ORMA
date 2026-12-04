@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-rundwanderung-wildmoos-lottenseehuette",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 310,
+    "highestPointM": 1479,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 47.313828,
+    "lng": 11.149971,
+    "label": "Car park P3 by the Möserer See, Mösern"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cattle graze round the Wildmoos in summer: keep your dog on a short lead and give the herd room.",
+    "About 1 km between the Wildmoos and the Lottensee is on a narrow road used by cars to the huts and the golf course: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Möserer See over the Wildmoos to the Lottenseehütte": "Dal Möserer See per il Wildmoos fino alla Lottenseehütte",
+    "Car park P3 by the Möserer See, Mösern": "Parcheggio P3 al Möserer See, Mösern",
+    "Cattle graze round the Wildmoos in summer: keep your dog on a short lead and give the herd room.": "D’estate le mucche pascolano intorno al Wildmoos: tieni il cane al guinzaglio corto e lascia spazio alla mandria.",
+    "About 1 km between the Wildmoos and the Lottensee is on a narrow road used by cars to the huts and the golf course: keep your dog on a short lead there.": "Circa 1 km tra il Wildmoos e il Lottensee è su una strada stretta percorsa dalle auto dirette alle malghe e al campo da golf: lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -10056,6 +10056,23 @@
       }
     },
     {
+      "id": "seefeld-rundwanderung-aussichtsplattform-brunschkopf",
+      "approvedReviewId": "commons-seefeld-rundwanderung-aussichtsplattform-brunschkopf-on-route",
+      "approvedAt": "2026-12-04T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-brunschkopf-wildmoos-meadow.jpg",
+        "heroImage": "images/trails/seefeld-brunschkopf-wildmoos-meadow.jpg",
+        "imageAlt": "A wide autumn meadow with a small wooden hut and a farmstead at the edge of a spruce forest, seen between tall spruce trees under a blue sky",
+        "imageCredit": "The Wildmoos meadows and the dry bed of the Wildmoossee, from the forest road",
+        "imageCreditText": "The Wildmoos meadows and the dry bed of the Wildmoossee, from the forest road by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_auf_den_leeren_Wildmoossee_Seefeld_2023-10-10.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "seefeld-rundwanderung-gleirschhoehe",
       "approvedReviewId": "commons-seefeld-rundwanderung-gleirschhoehe-on-route",
       "approvedAt": "2026-12-02T14:00:00.000Z",
@@ -10090,6 +10107,23 @@
       }
     },
     {
+      "id": "seefeld-rundwanderung-wildmoos-lottenseehuette",
+      "approvedReviewId": "commons-seefeld-rundwanderung-wildmoos-lottenseehuette-on-route",
+      "approvedAt": "2026-12-04T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-wildmoos-hohe-munde.jpg",
+        "heroImage": "images/trails/seefeld-wildmoos-hohe-munde.jpg",
+        "imageAlt": "A grassy clearing among tall spruce trees, with a glimpse of an open meadow and a pale rocky pyramid-shaped mountain under a blue sky with white clouds",
+        "imageCredit": "The Hohe Munde from the edge of the Wildmoos, on the way to the Lottensee",
+        "imageCreditText": "The Hohe Munde from the edge of the Wildmoos, on the way to the Lottensee by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_auf_Hohe_Munde_Seefeld_Bild_2_2023-10-10.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "seefeld-w18-winterwanderung-wildmoos",
       "approvedReviewId": "commons-seefeld-w18-winterwanderung-wildmoos-on-route",
       "approvedAt": "2026-12-04T12:00:00.000Z",
@@ -10103,6 +10137,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wildmoosalm_Seefeld_Bild_1_2023-10-10.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "seefeld-w30-winterwanderung-friedensweg",
+      "approvedReviewId": "commons-seefeld-w30-winterwanderung-friedensweg-on-route",
+      "approvedAt": "2026-12-04T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/seefeld-moesern-friedensweg-winter.jpg",
+        "heroImage": "images/trails/seefeld-moesern-friedensweg-winter.jpg",
+        "imageAlt": "Snow-covered meadows and chalets at the edge of a village, with snowy spruce trees on the right and a row of snow-capped mountains under a cloudy sky beyond",
+        "imageCredit": "Mösern under snow from the Albrecht-Dürer-Weg, with the mountains across the Inn valley",
+        "imageCreditText": "Mösern under snow from the Albrecht-Dürer-Weg, with the mountains across the Inn valley by Ricardalovesmonuments",
+        "imageCreator": "Ricardalovesmonuments",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:M%C3%B6sern-Ostteil_gegen_%C3%96tztalerAlpen-Nordberge.jpg",
         "imageSourceType": "licensed-source"
       }
     },

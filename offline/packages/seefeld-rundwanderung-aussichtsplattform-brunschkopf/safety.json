@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-rundwanderung-aussichtsplattform-brunschkopf",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.9,
+    "ascentM": 395,
+    "highestPointM": 1498,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 47.311308,
+    "lng": 11.146606,
+    "label": "Information office in Mösern, Telfs"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts on the main road through Mösern and crosses it: keep your dog on a short lead there.",
+    "About 480 m of the Brunschkopf-Panoramaweg below the viewing platform is graded a mountain path (T2): sure footing needed, keep your dog close there.",
+    "Cattle graze round the Wildmoos in summer: keep your dog on a short lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Mösern round the Brunschkopf to its viewing platform": "Da Mösern intorno al Brunschkopf fino alla piattaforma panoramica",
+    "Information office in Mösern, Telfs": "Ufficio informazioni di Mösern, Telfs",
+    "The walk starts on the main road through Mösern and crosses it: keep your dog on a short lead there.": "Il percorso parte sulla strada principale di Mösern e la attraversa: tieni il cane al guinzaglio corto.",
+    "About 480 m of the Brunschkopf-Panoramaweg below the viewing platform is graded a mountain path (T2): sure footing needed, keep your dog close there.": "Circa 480 m del Brunschkopf-Panoramaweg sotto la piattaforma panoramica sono classificati come sentiero di montagna (T2): serve passo sicuro, tieni il cane vicino.",
+    "Cattle graze round the Wildmoos in summer: keep your dog on a short lead and give the herd room.": "D’estate le mucche pascolano intorno al Wildmoos: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seefeld-w30-winterwanderung-friedensweg",
+  "distanceKm": 4.4,
+  "ascentM": 75,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1214
+    },
+    {
+      "km": 0.3,
+      "elev": 1223
+    },
+    {
+      "km": 0.7,
+      "elev": 1273
+    },
+    {
+      "km": 1,
+      "elev": 1257
+    },
+    {
+      "km": 1.4,
+      "elev": 1274
+    },
+    {
+      "km": 1.7,
+      "elev": 1293
+    },
+    {
+      "km": 2.1,
+      "elev": 1302
+    },
+    {
+      "km": 2.4,
+      "elev": 1314
+    },
+    {
+      "km": 2.7,
+      "elev": 1328
+    },
+    {
+      "km": 3,
+      "elev": 1286
+    },
+    {
+      "km": 3.4,
+      "elev": 1289
+    },
+    {
+      "km": 3.7,
+      "elev": 1244
+    },
+    {
+      "km": 4,
+      "elev": 1240
+    },
+    {
+      "km": 4.4,
+      "elev": 1214
+    }
+  ]
+}
