@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-rundwanderung-am-staller-sattel",
+  "generatedAt": "2026-10-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.7,
+    "ascentM": 70,
+    "highestPointM": 2072,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Easy",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.898984,
+    "lng": 12.220813,
+    "label": "Grünbichl bus stop and car park below the Staller Sattel, the board’s start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 280 m on the Staller Sattel pass road (L25) at the start and 270 m at the end: keep your dog close on a short lead.",
+    "About 2 km of mountain path (T2), mostly the path between the Lackenstüberl and the lake, walked both ways: rougher in places, for sure-footed walkers and dogs.",
+    "Grazing cattle on the Staller Almen in summer: short lead, give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-10-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Obersee loop at the Staller Sattel": "Anello dell’Obersee allo Staller Sattel",
+    "Grünbichl bus stop and car park below the Staller Sattel, the board’s start": "Fermata dell'autobus e parcheggio di Grünbichl sotto lo Staller Sattel, la partenza indicata dalla scheda ufficiale",
+    "About 280 m on the Staller Sattel pass road (L25) at the start and 270 m at the end: keep your dog close on a short lead.": "Circa 280 m sulla strada del passo Staller Sattel (L25) alla partenza e 270 m all'arrivo: tieni il cane vicino al guinzaglio corto.",
+    "About 2 km of mountain path (T2), mostly the path between the Lackenstüberl and the lake, walked both ways: rougher in places, for sure-footed walkers and dogs.": "Circa 2 km di sentiero di montagna (T2), soprattutto il sentiero tra il Lackenstüberl e il lago, percorso in entrambi i sensi: a tratti più accidentato, per escursionisti e cani dal passo sicuro.",
+    "Grazing cattle on the Staller Almen in summer: short lead, give the herd room.": "Mucche al pascolo sulle Staller Almen d'estate: guinzaglio corto, lascia spazio alla mandria."
+  }
+}

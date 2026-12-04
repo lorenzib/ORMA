@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osm-15321049",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.1,
+    "ascentM": 225,
+    "highestPointM": 1024,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 67
+  },
+  "trailhead": {
+    "lat": 45.622821,
+    "lng": 6.799844,
+    "label": "Séez tourist information office, or the Parking des Pénitents (official start)"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.6232873,
+      "lng": 6.8007226,
+      "label": "Bachal",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6230057,
+      "lng": 6.7997638,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6223251,
+      "lng": 6.8006745,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6221566,
+      "lng": 6.8004395,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6224948,
+      "lng": 6.799361,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6230141,
+      "lng": 6.8003514,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6239593,
+      "lng": 6.799568,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6207255,
+      "lng": 6.8031197,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6203729,
+      "lng": 6.8031589,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "A scree area to cross carefully on the Plan de la Tine track; watch for snakes (official).",
+    "The anglers’ path by the Isère floods: if the river is high, stay on the forest track to the youth hostel (official). Keep your dog out of the fast, cold water.",
+    "About 290 m each way on the Chemin des Épinois, a village street without a pavement, and a crossing of the Longefoy road (D84b) at the Pont de Longefoy.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-03",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Séez tourist information office, or the Parking des Pénitents (official start)": "Ufficio informazioni turistiche di Séez, oppure il Parking des Pénitents (partenza ufficiale)",
+    "A scree area to cross carefully on the Plan de la Tine track; watch for snakes (official).": "Un ghiaione da attraversare con attenzione sulla strada del Plan de la Tine; attenzione alle vipere (fonte ufficiale).",
+    "The anglers’ path by the Isère floods: if the river is high, stay on the forest track to the youth hostel (official). Keep your dog out of the fast, cold water.": "Il sentiero dei pescatori lungo l'Isère si allaga: se il fiume è alto, resta sulla strada forestale fino all'ostello della gioventù (fonte ufficiale). Tieni il cane fuori dall'acqua fredda e veloce.",
+    "About 290 m each way on the Chemin des Épinois, a village street without a pavement, and a crossing of the Longefoy road (D84b) at the Pont de Longefoy.": "Circa 290 m all'andata e al ritorno sul Chemin des Épinois, una via del paese senza marciapiede, e l'attraversamento della strada per Longefoy (D84b) al Pont de Longefoy."
+  }
+}

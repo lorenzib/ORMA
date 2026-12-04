@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gailtal-auernig-hoehenweg",
+  "generatedAt": "2026-10-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.6,
+    "ascentM": 441,
+    "highestPointM": 1910,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 0.25
+  },
+  "trailhead": {
+    "lat": 46.560747,
+    "lng": 13.275779,
+    "label": "the Nassfeld pass (1,530 m) on the border, the board’s start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 70 m of steep path below the Garnitzenberg that OpenStreetMap grades as demanding mountain hiking (T3), and about 2.1 km of mountain path (T2) along the ridge: rocky and steeper in places, for sure-footed walkers and dogs; no exposed or fixed-rope sections are mapped.",
+    "The ridge is open and high: turn back if a storm builds, and carry water as none is mapped on the walk.",
+    "Cattle may graze the alpine pastures in summer: short lead, give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-10-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-10-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Auernig ridge walk, Nassfeld": "Passeggiata in cresta sull’Auernig, Nassfeld",
+    "the Nassfeld pass (1,530 m) on the border, the board’s start": "il passo di Nassfeld (1.530 m) sul confine, partenza indicata dalla scheda ufficiale",
+    "About 70 m of steep path below the Garnitzenberg that OpenStreetMap grades as demanding mountain hiking (T3), and about 2.1 km of mountain path (T2) along the ridge: rocky and steeper in places, for sure-footed walkers and dogs; no exposed or fixed-rope sections are mapped.": "Circa 70 m di sentiero ripido sotto il Garnitzenberg che OpenStreetMap classifica come escursionismo alpino impegnativo (T3), e circa 2,1 km di sentiero di montagna (T2) lungo la cresta: a tratti roccioso e più ripido, per escursionisti e cani dal passo sicuro; non sono segnati tratti esposti o attrezzati.",
+    "The ridge is open and high: turn back if a storm builds, and carry water as none is mapped on the walk.": "La cresta è aperta e in quota: torna indietro se si forma un temporale, e porta acqua perché lungo il percorso non risultano fonti.",
+    "Cattle may graze the alpine pastures in summer: short lead, give the herd room.": "D'estate nei pascoli alpini può pascolare il bestiame: guinzaglio corto, lascia spazio alla mandria."
+  }
+}
