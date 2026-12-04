@@ -4464,3 +4464,52 @@ h1.page-title--banner,.page-title--banner{font-size:var(--text-title-banner);lin
   .hp-sug-match .verdict,.hp-sug-match .lab,.hp-sug-kick,.hp-sug-count{font-size:12px;}
   .hp-sug-key{display:none;}
 }
+
+/* ── Phones: one kind of sheet ──
+   Area and the chip menus rise from the bottom edge at full width with a
+   grab bar, like More on the trail page and the hazard, photo and review
+   pop-ups (the Filters panels do the same in discovery-filters.css). The
+   dimmed page behind is the sheet's own shadow, so a tap outside still
+   reaches the page and closes it. */
+@media (max-width:700px){
+  html body :is(.browse-area-panel,.browse-chipmenu__list){
+    position:fixed;top:auto;right:0;bottom:0;left:0;z-index:120;width:auto;min-width:0;max-width:none;max-height:82dvh;overflow-y:auto;
+    box-sizing:border-box;margin:0;padding:26px 16px calc(16px + env(safe-area-inset-bottom,0px));
+    border:0;border-radius:20px 20px 0 0;background:#fff;box-shadow:0 0 0 100vmax rgba(30,42,34,.45);
+  }
+  html body :is(.browse-area-panel,.browse-chipmenu__list)::before{
+    content:"";position:absolute;top:10px;left:50%;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:#D8D6C8;
+  }
+  .browse-chipmenu__list button{min-height:48px;font-size:16px;}
+  /* Room for the Country and Region lists, which open inside the sheet. */
+  html body .browse-area-panel{min-height:min(72dvh,600px);}
+}
+
+/* Phones: the footer folds (4 Dec audit). The brand and one sentence, four
+   headings that open their links on a tap, then Instagram and the small
+   print. mobile-nav.js adds hp-footer--fold, so without the script every
+   link simply stays in view. */
+@media (max-width:700px){
+  .hp-footer--fold{padding-top:26px;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));}
+  .hp-footer--fold .hp-footer-grid{grid-template-columns:1fr;row-gap:0;}
+  .hp-footer--fold .hp-footer-grid>div:first-child{margin-bottom:16px;}
+  .hp-footer--fold .hp-footer-get{margin-top:12px;}
+  .hp-footer--fold .hp-footer-get>.hp-footer-h{display:none;}
+  .hp-footer--fold .hp-footer-install{border-radius:10px;min-height:44px;font-size:14px;}
+  .hp-footer--fold .hp-footer-grid>div:not(:first-child){border-top:1px solid rgba(255,255,255,.12);}
+  .hp-footer--fold .hp-footer-grid>div:not(:first-child)>.hp-footer-h{
+    display:flex;align-items:center;justify-content:space-between;min-height:48px;margin:0;
+    font-size:15px;font-weight:600;letter-spacing:0;text-transform:none;color:#EEF3EC;cursor:pointer;
+  }
+  .hp-footer--fold .hp-footer-grid>div:not(:first-child)>.hp-footer-h::after{
+    content:"";flex:none;width:8px;height:8px;margin-right:4px;border-right:2px solid #8DA290;border-bottom:2px solid #8DA290;transform:translateY(-2px) rotate(45deg);
+  }
+  .hp-footer--fold .hp-footer-grid>div.is-open>.hp-footer-h::after{transform:translateY(2px) rotate(-135deg);}
+  .hp-footer--fold .hp-footer-grid>div:not(:first-child):not(.is-open)>.hp-footer-links{display:none;}
+  .hp-footer--fold .hp-footer-grid>div.is-open>.hp-footer-links{gap:0;padding-bottom:8px;}
+  .hp-footer--fold .hp-footer-links a{display:flex;align-items:center;min-height:44px;font-size:15px;}
+  .hp-footer--fold .hp-footer-base{margin-top:0;padding-top:12px;gap:4px 18px;align-items:center;}
+  .hp-footer--fold .hp-footer-legal{justify-content:flex-start;gap:0 18px;}
+  .hp-footer--fold .hp-footer-legal>span{flex:1 1 100%;}
+  .hp-footer--fold .hp-footer-legal a{display:inline-flex;align-items:center;min-height:44px;font-size:13px;}
+}

@@ -327,6 +327,59 @@
     .browse-design-head .browse-dogline{margin-left:0;}
     #browseTools>.browse-search-group{flex:1 1 100%;}
   }
+
+  /* ============================================================
+     Phones (4 Dec audit): the first walk used to start more than
+     half-way down the screen and a card filled most of the rest.
+     Title and dog line share a row, the chips are one row that
+     slides sideways, List / Map sits beside the count, and a card
+     is a compact row: photo left, facts right, four to a screen.
+     ============================================================ */
+  @media(max-width:700px){
+    .browse-design-head{flex-wrap:nowrap;align-items:baseline;justify-content:space-between;gap:12px;padding-top:14px;}
+    .browse-design-head .browse-dogline{margin-left:auto;font-size:13px;text-align:right;}
+    .browse-dogline .orma-icon{display:none;}
+    .browse-primary-controls{margin:6px -16px 0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;}
+    #browseTools{display:grid;grid-auto-flow:column;grid-auto-columns:max-content;grid-template-rows:auto auto;gap:8px;align-items:center;justify-content:start;overflow-x:auto;scrollbar-width:none;padding:4px 16px;}
+    #browseTools::-webkit-scrollbar{display:none;}
+    #browseTools>.browse-search-group{grid-row:1;grid-column:1 / span 6;position:sticky;left:0;width:calc(100vw - 32px);}
+    #browseChipRow{display:contents;}
+    #browseTools>*:not(.browse-search-group),#browseChipRow>*{grid-row:2;}
+    #browseTools>#browseFiltersWrap{order:1;flex:none;}
+    #browseSeasonChip{order:2;}
+    #browseTools>.browse-area-wrap{order:3;}
+    #browseChipRow>.browse-chipmenu{order:4;}
+    #browseTools>.browse-saved-only{order:5;}
+    #browseTools .browse-chip,#browseTools #browseFiltersBtn,#browseTools>.browse-saved-only{min-height:38px;height:38px;}
+    .browse-area-panel .browse-area-controls{gap:10px;}
+    /* List / Map: a small switch on the count's own line. */
+    .browse-view-toggle{display:flex;width:max-content;margin:8px 0 8px auto;padding:3px;gap:2px;border-radius:10px;position:relative;z-index:3;}
+    .browse-view-toggle button{min-height:32px;padding:0 14px;border-radius:8px;}
+    .browse-view-toggle:has(+ .browse-explorer[data-mobile-view="list"]){margin-bottom:-40px;}
+    .browse-explorer{border:0;border-radius:0;background:none;box-shadow:none;overflow:visible;}
+    .browse-list-pane{padding:0 0 18px;background:none;}
+    .browse-list-pane .browse-results-meta{min-height:40px;margin:0 0 4px;padding-right:128px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;}
+    .browse-offseason{margin:0 0 10px;}
+    .browse-explorer[data-mobile-view="map"] .browse-map-pane{border-radius:16px;overflow:hidden;}
+    /* The compact row. */
+    .browse-list-pane .simple-grid{grid-template-columns:1fr;gap:10px;}
+    .browse-list-pane .tcard--tall{display:grid;grid-template-columns:100px minmax(0,1fr);grid-template-rows:auto auto;column-gap:12px;padding:10px;overflow:visible;}
+    .browse-list-pane .tcard--tall .tcard__photo{grid-column:1;grid-row:1 / span 2;align-self:start;width:100px;height:108px;aspect-ratio:auto;border-radius:10px;}
+    .browse-list-pane .tcard--tall .tcard__body{grid-column:2;grid-row:1;gap:4px;padding:2px 30px 0 0;}
+    .browse-list-pane .tcard--tall .tcard__verdict{order:5;margin-top:2px;}
+    .browse-list-pane .tcard--tall .tcard__name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-wrap:wrap;}
+    .browse-list-pane .tcard--tall .tcard__place{margin-top:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+    .browse-list-pane .tcard--tall .tcard__facts{gap:2px 5px;}
+    .browse-list-pane .tcard--tall .tcard__facts .orma-icon{display:none;}
+    .browse-list-pane .tcard--tall .tcard__facts>span+span::before{content:"·";margin-right:5px;color:var(--ink-soft);}
+    /* On the trail page instead: the caution sentence, and Compare (More menu). */
+    .browse-list-pane .tcard--tall .tcard__why,.browse-list-pane .tcard--tall .browse-card-compare,
+    .browse-list-pane .tcard--tall .browse-season--best{display:none;}
+    .browse-list-pane .tcard--tall .tcard__foot{grid-column:2;grid-row:2;padding:6px 0 0;border-top:0;}
+    .browse-list-pane .tcard--tall .tcard__foot:not(:has(.tcard__chips>:not(.browse-season--best))){display:none;}
+    .browse-list-pane .tcard--tall .browse-card-save{top:4px;right:4px;left:auto;width:40px;height:40px;background:none;box-shadow:none;}
+    .browse-list-pane .tcard--tall .browse-card-save[aria-pressed="true"]{background:none;color:var(--safety-stop,#B5473A);}
+  }
 </style>
 <link rel="stylesheet" href="geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="discovery-filters.css">

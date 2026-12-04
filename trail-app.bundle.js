@@ -22295,8 +22295,6 @@ if(document.querySelector('.td2')){
   var weatherHome = weather && weather.parentElement;
   var weatherNext = weather && weather.nextSibling;
   var about = document.getElementById('td2AboutCard');
-  var aboutHome = about && about.parentElement;
-  var aboutNext = about && about.nextSibling;
   // The offline map stays in More at every width (21 Nov review), so it
   // is no longer moved into the action row on phones.
 
@@ -22337,20 +22335,6 @@ if(document.querySelector('.td2')){
     // Save stays beside the title at every width (option B, 4 Dec).
     put(save, saveHome, saveNext, null, more);
     document.documentElement.classList.toggle('tp-wide', wide.matches);
-  }
-
-  function placeAboutAfterRecommendation(){
-    var recommendation = document.getElementById('recommendationDecision');
-    if(!about || !aboutHome || !recommendation || !recommendation.parentElement) return;
-    if(about.previousElementSibling !== recommendation){
-      recommendation.insertAdjacentElement('afterend', about);
-    }
-  }
-
-  function restoreAbout(){
-    if(!about || !aboutHome || about.parentElement === aboutHome) return;
-    if(aboutNext && aboutNext.parentElement === aboutHome) aboutHome.insertBefore(about, aboutNext);
-    else aboutHome.appendChild(about);
   }
 
   function initMobileDisclosures(){
@@ -22425,7 +22409,6 @@ if(document.querySelector('.td2')){
     if(active) return;
     active = true;
     ensureUi();
-    placeAboutAfterRecommendation();
     document.body.classList.add('mtrail-active');
     measure();
     setTimeout(function(){ if(active){ measure(); onScroll(); } }, 120);
@@ -22434,7 +22417,6 @@ if(document.querySelector('.td2')){
   function deactivate(){
     if(!active) return;
     active = false;
-    restoreAbout();
     document.body.classList.remove('mtrail-active');
     document.body.style.removeProperty('--mtrail-top');
   }
@@ -23557,6 +23539,15 @@ if(document.querySelector('.td2')){
       });
     }else{
       compare.disabled = true;
+    }
+
+    // Phones hide Compare on the Trails cards, so More carries it here.
+    const moreCompare = document.getElementById('tdMoreCompare');
+    if(moreCompare && comparison){
+      const label = moreCompare.querySelector('span');
+      if(label) label.textContent = compare.textContent;
+      moreCompare.hidden = false;
+      moreCompare.addEventListener('click', () => compare.click());
     }
 
     const download = root.querySelector('[data-recommendation-download]');

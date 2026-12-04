@@ -488,7 +488,9 @@ describe('trail page map controls', () => {
     expect(mapStack.lastElementChild.id).toBe('mobileWeatherSlot');
     const elevationToggle = document.querySelector('[aria-controls="tdElevationBody"]');
     const weatherToggle = document.querySelector('[aria-controls="tdWeatherBody"]');
-    expect(elevationToggle.getAttribute('aria-expanded')).toBe('true');
+    // Phones open the page with the chart closed (4 Dec audit); it is last but one.
+    expect(elevationToggle.getAttribute('aria-expanded')).toBe('false');
+    expect(document.getElementById('tdElevationPanel').classList.contains('is-mobile-collapsed')).toBe(true);
     expect(weatherToggle.getAttribute('aria-expanded')).toBe('true');
     expect(elevationToggle.textContent).toContain('Elevation');
     expect(weatherToggle.textContent).toContain('Trail weather');
@@ -666,7 +668,7 @@ describe('trail page map controls', () => {
     // Directions); everything else sits behind More.
     expect(actionIds).toEqual(['heroStartHike', 'tdSaveForSeason', 'getDirectionsBtn', 'tdMoreActions', 'tdSharePop']);
     const moreIds = Array.from(copy.querySelectorAll('#tdMoreActions .td2-more-menu > [id]')).map(node => node.id);
-    expect(moreIds).toEqual(['tdMoreRecord', 'detailShareBtn', 'exportGpxBtn', 'logWalkBtn', 'adjustWalkBtn', 'offlinePackagePanel']);
+    expect(moreIds).toEqual(['tdMoreRecord', 'detailShareBtn', 'exportGpxBtn', 'logWalkBtn', 'adjustWalkBtn', 'tdMoreCompare', 'offlinePackagePanel']);
     expect(copy.querySelector('#offlineDownloadBtn')).not.toBeNull();
     expect(document.getElementById('tdHeroPhoto')).not.toBeNull();
     expect(html).toContain('grid-template-columns:minmax(0,1.65fr) minmax(340px,.85fr);grid-template-areas:"tags weather"');
@@ -697,12 +699,19 @@ describe('trail page map controls', () => {
     generatedPages.forEach(page => expect(page).not.toContain('How ORMA assesses trails'));
   });
 
-  test('the logged-in mobile layout keeps hero actions and moves about below the recommendation', () => {
+  test('the logged-in mobile layout keeps hero actions and the reading order of the page', () => {
     const mobile = fs.readFileSync(path.join(__dirname, 'trail-mobile.js'), 'utf8');
     const mobileCss = fs.readFileSync(path.join(__dirname, 'trail-mobile.css'), 'utf8');
+    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
 
-    expect(mobile).toContain("recommendation.insertAdjacentElement('afterend', about)");
-    expect(mobile).toContain('restoreAbout();');
+    // About stays where the page puts it: after the dog cautions, hazards and
+    // weather, the same order a guest reads (4 Dec audit).
+    expect(mobile).not.toContain("insertAdjacentElement('afterend', about)");
+    expect(html).toContain('.td2 .td2-story>#td2SafetyCard{order:3;}');
+    expect(html).toContain('.td2 .td2-story>.td2-logistics{order:4;}');
+    expect(html).toContain('.td2 .td2-story>#td2AboutCard{order:6;}');
+    expect(html).toContain('.td2 .td2-map-stack>#tdElevationPanel{order:10;}');
+    expect(html).toContain('.td2 .td2-map-stack>#nearbyWalks{order:11;}');
     expect(mobile).not.toContain('bar.appendChild(save)');
     // Actions follow trail.html's one phone row; no separate logged-in grid.
     expect(mobileCss).not.toContain('body.mtrail-active .td2-actrow{');

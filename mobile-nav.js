@@ -282,6 +282,47 @@
         base.appendChild(legal);
       }
       footer.querySelector('.hp-footer-connect')?.remove();
+
+      // Phones (4 Dec audit): the four lists fold under their headings, so
+      // the footer is about half a screen instead of two. Wider screens keep
+      // the plain headings.
+      const phone = typeof window.matchMedia === 'function' ? window.matchMedia('(max-width:700px)') : null;
+      const folds = [];
+      groups.forEach((group, index) => {
+        const heading = group.querySelector(':scope > .hp-footer-h');
+        const links = group.querySelector(':scope > .hp-footer-links');
+        if(index === 0 || !heading || !links) return;
+        if(!links.id) links.id = 'hpFooterLinks' + index;
+        const toggle = () => {
+          if(!phone || !phone.matches) return;
+          const open = group.classList.toggle('is-open');
+          heading.setAttribute('aria-expanded', String(open));
+        };
+        heading.addEventListener('click', toggle);
+        heading.addEventListener('keydown', event => {
+          if(event.key !== 'Enter' && event.key !== ' ') return;
+          event.preventDefault();
+          toggle();
+        });
+        folds.push({ group, heading, links });
+      });
+      const syncFold = () => {
+        const on = !!(phone && phone.matches);
+        footer.classList.toggle('hp-footer--fold', on);
+        folds.forEach(({ group, heading, links }) => {
+          if(on){
+            heading.setAttribute('role', 'button');
+            heading.setAttribute('tabindex', '0');
+            heading.setAttribute('aria-controls', links.id);
+            heading.setAttribute('aria-expanded', String(group.classList.contains('is-open')));
+          }else{
+            ['role','tabindex','aria-controls','aria-expanded'].forEach(name => heading.removeAttribute(name));
+            group.classList.remove('is-open');
+          }
+        });
+      };
+      syncFold();
+      if(phone && phone.addEventListener) phone.addEventListener('change', syncFold);
     });
   }
 
