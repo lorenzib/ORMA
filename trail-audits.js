@@ -93660,6 +93660,747 @@
       ],
       startPoint: { lat: 45.814158, lng: 10.793655, label: "Lungolago Marconi in the centre of Limone sul Garda, the published start" },
       desc: "A walk from the lakefront of Limone sul Garda out along the suspended cycle path above the water to the Trentino border, and back on the old Sentiero del Sole past First World War posts and a lime kiln. 10.2 km, about 3 h 35."
+    },
+    'villach-hundsmarhof': {
+      // Hand audit: 4 December 2026, verified on arrival (Region Villach – Faaker See – Ossiacher See on Outdooractive, screen of 4 December 2026; Austrian dog standard of 27 October 2026).
+      // Region Villach – Faaker See – Ossiacher See on Outdooractive: “Hundsmarhof”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Villach (no lead order of its own beyond Carinthian law; Carinthia default; Naturpark Dobratsch signs at Heiligengeist ask for a lead). Land Kärnten INSPIRE: the whole line is in the Naturpark Dobratsch and the Landschaftsschutzgebiet Dobratsch, neither with a dog clause; no Natura 2000 site. Roads: 430 m of the Almweg (residential) at Heiligengeist, 8%; the rest gravel forest road, T1; no tertiary or bigger road. Built on the board’s own line, an out-and-back to the Hundsmarhof: 5.3 km drawn against 5.5 km published, which is already the round trip. The page gives 160 m up and 230 m down for the same way there and back; ORMA measures 184 m each way (EU-DEM 25 m) and shows the board’s 160 m.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villach – Heiligengeist – Hundsmarhof (Villacher Alpe)",
+      distance: 5.5,
+      elevation: 160,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out to the Hundsmarhof on the forest road and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the large car park of the old Dobratsch ski area in Heiligengeist, above Villach, by the Heiligengeist bus stop (line 8570 from Villach main station), where the board starts the walk.",
+        "sequence": "Walk up the asphalt Almweg past the meadows, always following the signs for the Hundsmarhof. After a few minutes cross under a ski lift and go into the forest: most of the climb is now behind you. Follow the gravel forest road, mostly level with small ups and downs, to the meadows of the Hundsmarhof. Come back the same way to Heiligengeist.",
+        "switches": "Up the Almweg on the Hundsmarhof signs; under the ski lift into the forest; the gravel forest road along the slope to the Hundsmarhof; back the same way.",
+        "sources": [
+          {
+            "label": "Region Villach, Hundsmarhof (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/1485828",
+            "authority": "Region Villach Tourismus GmbH",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The walk to the Hundsmarhof in winter, at about 990 m (Naturpuur on Wikimedia Commons, CC BY-SA 4.0), 8 March 2018, 7 m from the line.",
+        route: "Official one-way walk of 5.5 km from Car park of the old Dobratsch ski area, Heiligengeist, as Region Villach – Faaker See – Ossiacher See on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park of the old ski area at Heiligengeist, walk up the Almweg on the Hundsmarhof signs, cross under the ski lift into the forest, follow the gravel forest road along the slope to the Hundsmarhof inn, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.5 km there and back, 160 m up and 230 m down (Region Villach), between 908 m and 1,029 m. The line ORMA drew from the board’s own measures 5.3 km, with 184 m of climb (EU-DEM 25 m)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Region Villach on Outdooractive, “Hundsmarhof” (its tour page, with figures and line)",
+          "Stadt Villach on oesterreich.gv.at („Leben in der Stadt Villach“, read 4 December 2026): the Carinthian lead and muzzle rules, a lead at all times in hunting grounds outside built-up areas, and one dog-free zone (Hundeverbotszone Silbersee, council order of 28 June 2023), which is not on the walk",
+          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 4 December 2026): Naturpark Dobratsch (LGBl. 67/2019, no dog clause) and Landschaftsschutzgebiet Dobratsch (LGBl. 45/1970)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The first few hundred metres are on the asphalt Almweg at Heiligengeist, used by cars to the houses: keep your dog on a short lead there","In winter the forest road can be snowy or icy: check your dog’s paws for snow and ice"],
+      terrainType: "Village lane and gravel forest road",
+      shadeDescription: "Partly shaded: the forest road runs through spruce forest; the meadows at Heiligengeist and round the Hundsmarhof are open.",
+      terrainDescription: "An easy half-day walk on the north side of the Villacher Alpe, in the Naturpark Dobratsch: up past the meadows of the old Heiligengeist ski area, then along a gravel forest road that keeps almost level to the Hundsmarhof, a rustic inn on its own meadow, open in winter too. The board says the way is fine with a pushchair.",
+      waterDescription: "No water on the way; the Hundsmarhof inn at the turning point. Bring water and a bowl.",
+      dogNotes: "Villach has no lead order of its own beyond Carinthian law (the city’s page on oesterreich.gv.at lists the Carinthian rules and one dog-free zone, at the Silbersee, which is not on this walk); ORMA’s Carinthia standard applies. Naturpark Dobratsch signs at Heiligengeist also ask for dogs on a lead. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Start at the car park of the old ski area in Heiligengeist, reached by bus 8570 from Villach: about 5.5 km there and back with 160 m of climb, about 2 h 45 with a stop. The Hundsmarhof is open in winter too.",
+      sourceLinks: [
+        { label: "Region Villach on Outdooractive, Hundsmarhof", url: "https://www.outdooractive.com/de/r/1485828" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.615164, lng: 13.747812, label: "Car park of the old Dobratsch ski area, Heiligengeist" },
+      desc: "An easy forest-road walk on the Villacher Alpe, from Heiligengeist above Villach to the Hundsmarhof inn and back the same way. 5.5 km, about 2 h 45."
+    },
+    'villach-warmbad-birkenhain': {
+      // Hand audit: 4 December 2026, verified on arrival (Region Villach – Faaker See – Ossiacher See on Outdooractive, screen of 4 December 2026; Austrian dog standard of 27 October 2026).
+      // Region Villach – Faaker See – Ossiacher See on Outdooractive: “Warmbad - Birkenhainrunde”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Villach (no lead order of its own beyond Carinthian law; Carinthia default). Land Kärnten INSPIRE: about 1 km of the line, round the Birkenhain, is in the Europaschutzgebiet Schütt-Graschelitzen (lead in the open landscape, § 3 Z 8), the Naturpark Dobratsch and the Landschaftsschutzgebiet Dobratsch. Roads: 10 m across the Warmbader Straße (tertiary) at the start; 280 m of service road and 160 m of the Napoleonwiese lane, 14%; the rest footway, park path and forest road, T1. The board clears the paths in winter. Built on the board’s own loop, 3.2 km drawn against 3.3 km published, with its short there-and-back by the Dr. Adolf Schärf memorial (sideTrips).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villach – Warmbad – Birkenhain",
+      distance: 3.3,
+      elevation: 38,
+      hours: '1',
+      routeShape: 'lollipop',
+      routeShapeNote: "From the station into the spa park, one loop round the Birkenhain and down past the chapel, with a short there-and-back by the Schärf memorial, and the same short way back to the station, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Villach Warmbad station, on the S-Bahn from Villach main station, where the board starts the walk.",
+        "sequence": "Cross the Warmbader Straße towards the Kärnten Therme and the Warmbaderhof. Follow the asphalt road to the right to a signed junction in the spa park, go a few metres on towards the Josefinenhof and before it turn left to the Dr. Adolf Schärf memorial, then follow the path along the outflow of the Maibacherl. Turn right to a bridge with a large map board, then left up the asphalt road; near the top turn right again and reach the Birkenhain. Walk round the birch grove anticlockwise, past the pond at the western end of the meadow, then go straight down the forest path to the Holy Trinity chapel, through the spa park and back to the station.",
+        "switches": "Across the Warmbader Straße to the Warmbaderhof; right to the spa park; left to the Schärf memorial and along the Maibacherl; right to the bridge and left up the road; right near the top to the Birkenhain; anticlockwise round the grove past the pond; down the forest path to the chapel and the station.",
+        "sources": [
+          {
+            "label": "Region Villach, Warmbad - Birkenhainrunde (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/55245379",
+            "authority": "Region Villach Tourismus GmbH",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Holy Trinity chapel at Warmbad, on the way back (Hans0603 on Mapillary, CC BY-SA 4.0), 20 August 2024, 5 m from the line.",
+        route: "Official loop of 3.3 km from Villach Warmbad station, as Region Villach – Faaker See – Ossiacher See on Outdooractive publishes it; the stored line is drawn on 27 OSM ways along the published line, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Villach Warmbad station, cross the Warmbader Straße to the Warmbaderhof, go right through the spa park to the Dr. Adolf Schärf memorial, follow the Maibacherl to the bridge, go left up the road and right to the Birkenhain, walk round the birch grove anticlockwise past the pond, and go down the forest path past the Holy Trinity chapel to the station.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.3 km, 38 m of climb (Region Villach), between 497 m and 533 m. The line ORMA drew from the board’s own measures 3.2 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Region Villach on Outdooractive, “Warmbad - Birkenhainrunde” (its tour page, with figures and line)",
+          "Stadt Villach on oesterreich.gv.at („Leben in der Stadt Villach“, read 4 December 2026): the Carinthian lead and muzzle rules, a lead at all times in hunting grounds outside built-up areas, and one dog-free zone (Hundeverbotszone Silbersee, council order of 28 June 2023), which is not on the walk",
+          "Europaschutzgebiet „Schütt-Graschelitzen“ (LGBl. 67/2014, RIS, read 4 December 2026), § 3 Z 8: taking dogs off the lead into the open landscape is forbidden",
+          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 4 December 2026): Naturpark Dobratsch (LGBl. 67/2019, no dog clause) and Landschaftsschutzgebiet Dobratsch (LGBl. 45/1970)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 62,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk starts by crossing the Warmbader Straße and goes through the spa grounds: keep your dog on a short lead there","Round the Birkenhain the walk is in the Schütt-Graschelitzen protected area, where dogs must be on a lead"],
+      terrainType: "Spa park paths, lanes and forest roads",
+      shadeDescription: "Mostly shaded: the forest road up to the Birkenhain and the path down to the chapel are in the forest; the spa park and the birch meadow are open.",
+      terrainDescription: "A short, easy loop through the spa area of Warmbad on the eastern foot of the Villacher Alpe, with information boards along the way: through the spa park and along the warm Maibacherl, up through mixed forest to the Birkenhain, a birch grove with a pond at the edge of a meadow, and down past the Holy Trinity chapel. The board keeps the paths cleared in winter.",
+      waterDescription: "The Maibacherl and the pond at the Birkenhain are on the way, but keep your dog out of the pond. Cafés and the Kärnten Therme at the start. Bring water and a bowl.",
+      dogNotes: "Villach has no lead order of its own beyond Carinthian law (the city’s page on oesterreich.gv.at lists the Carinthian rules and one dog-free zone, at the Silbersee, which is not on this walk); ORMA’s Carinthia standard applies. Round the Birkenhain the walk is in the Europaschutzgebiet Schütt-Graschelitzen, where taking dogs off the lead into the open landscape is forbidden. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Start at Villach Warmbad station: about 3.3 km with 38 m of climb, about 1 h. The board clears the paths in winter, so it is a good walk all year.",
+      sourceLinks: [
+        { label: "Region Villach on Outdooractive, Warmbad - Birkenhainrunde", url: "https://www.outdooractive.com/de/r/55245379" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.4,"note":"a short there-and-back by the Dr. Adolf Schärf memorial and the outflow of the Maibacherl, as on the board’s line"}],
+      startPoint: { lat: 46.588714, lng: 13.828187, label: "Villach Warmbad station" },
+      desc: "A short, easy loop from Warmbad station through the spa park and the forest to the Birkenhain birch grove and its pond, and back past the Holy Trinity chapel, on paths the board clears in winter. 3.3 km, about 1 h."
+    },
+    'villach-warmbad-archaeology-trail': {
+      // Hand audit: 4 December 2026, verified on arrival (Region Villach – Faaker See – Ossiacher See on Outdooractive, screen of 4 December 2026; Austrian dog standard of 27 October 2026).
+      // Region Villach – Faaker See – Ossiacher See on Outdooractive: “Archäologie Pfad Warmbad”, drawn on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Villach (no lead order of its own beyond Carinthian law; Carinthia default). Land Kärnten INSPIRE: nearly the whole line is in the Europaschutzgebiet Schütt-Graschelitzen (lead in the open landscape, § 3 Z 8), the Naturpark Dobratsch and the Landschaftsschutzgebiet Dobratsch. Roads: none; forest road, path and spa-park footway. OSM grades 450 m of path over the top of the Tscheltschnigkogel, from the settlement walls to the Durezza cave, as mountain_hiking (T2): caution line. Built on the board’s own loop, 6.1 km drawn against 6 km published, with its out-and-back along the Römerstraße (sideTrips) and the 530 m of forest road below the Tscheltschnigkogel that its line walks both ways (walkedTwice).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villach – Warmbad – Tscheltschnigkogel",
+      distance: 6,
+      elevation: 202,
+      hours: '1.88',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it, with its out-and-back along the Römerstraße: north through the forest, over the Tscheltschnigkogel and back past the Durezza cave.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Warmbaderhof in Villach Warmbad, a short walk from Warmbad station (S-Bahn or bus 10 from Villach main station), where the board starts the walk.",
+        "sequence": "Walk through the spa park to the chapel and up towards the Napoleonwiese, with the first burial mounds, and walk out along the old Römerstraße and back. Then go north on the wide path through mixed forest; opposite a small pond are the remains of lime kilns, and the rock face of the Tscheltschnigkogel, with the Eggerloch cave, comes into view. Past the rock face and the butterfly meadow, climb briefly north onto the Tscheltschnigkogel, past the walls of the oldest church in the region, the hilltop settlement and the remains of a late Roman building with underfloor heating, to the 696 m top with its view over Warmbad and the Karawanken. Come back past the Durezza cave to the start.",
+        "switches": "Through the spa park to the chapel; up to the Napoleonwiese and out along the Römerstraße and back; north on the wide forest path past the lime kilns; past the rock face and up the Tscheltschnigkogel; over the top past the settlement; down past the Durezza cave to the Warmbaderhof.",
+        "sources": [
+          {
+            "label": "Region Villach, Archäologie Pfad Warmbad (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/15591719",
+            "authority": "Region Villach Tourismus GmbH",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path past the old walls of the hilltop settlement on the Tscheltschnigkogel (Niki.L on Wikimedia Commons, CC BY-SA 4.0), 5 September 2021, 6 m from the line.",
+        route: "Official loop of 6 km from The Warmbaderhof, Villach Warmbad, as Region Villach – Faaker See – Ossiacher See on Outdooractive publishes it; the stored line is drawn on 35 OSM ways along the published line, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Warmbaderhof, walk through the spa park to the chapel and up to the Napoleonwiese, out along the Römerstraße and back, then north on the wide forest path past the lime kilns and the rock face, up the Tscheltschnigkogel past the old church walls and the hilltop settlement to the top, and back down past the Durezza cave to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6 km, 202 m up and 196 m down (Region Villach), between 495 m and 695 m. The line ORMA drew from the board’s own measures 6.1 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Region Villach on Outdooractive, “Archäologie Pfad Warmbad” (its tour page, with figures and line)",
+          "Stadt Villach on oesterreich.gv.at („Leben in der Stadt Villach“, read 4 December 2026): the Carinthian lead and muzzle rules, a lead at all times in hunting grounds outside built-up areas, and one dog-free zone (Hundeverbotszone Silbersee, council order of 28 June 2023), which is not on the walk",
+          "Europaschutzgebiet „Schütt-Graschelitzen“ (LGBl. 67/2014, RIS, read 4 December 2026), § 3 Z 8: taking dogs off the lead into the open landscape is forbidden",
+          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 4 December 2026): Naturpark Dobratsch (LGBl. 67/2019, no dog clause) and Landschaftsschutzgebiet Dobratsch (LGBl. 45/1970)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Over the top of the Tscheltschnigkogel, about 450 m from the settlement walls down to the Durezza cave, the path is a narrow mountain path (T2) with a short steep climb: keep your dog close and on a lead, and take care when it is wet or icy","The caves on the way (Eggerloch, Durezza) are closed shafts and holes in the rock: keep your dog on the path"],
+      terrainType: "Forest roads and forest paths",
+      shadeDescription: "Almost all shaded: the walk runs through the mixed forest on the eastern foot of the Villacher Alpe.",
+      terrainDescription: "A six-kilometre history trail with 13 boards through the forest above Warmbad: Bronze Age burial mounds and the old Roman road on the Napoleonwiese, the remains of lime kilns, a shot factory and a brickworks below the rock face of the Tscheltschnigkogel, and on its top the late Roman hilltop settlement with the oldest church in the Villach area, before the way back past the Durezza cave.",
+      waterDescription: "A small pond by the lime kilns; no other water on the way. Cafés at the Warmbaderhof and the Kärnten Therme. Bring water and a bowl.",
+      dogNotes: "Villach has no lead order of its own beyond Carinthian law (the city’s page on oesterreich.gv.at lists the Carinthian rules and one dog-free zone, at the Silbersee, which is not on this walk); ORMA’s Carinthia standard applies. Nearly the whole walk is in the Europaschutzgebiet Schütt-Graschelitzen, where taking dogs off the lead into the open landscape is forbidden. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Start at the Warmbaderhof, a short walk from Villach Warmbad station: about 6 km with 202 m of climb, about 1 h 55. The board lists it for every month; the short climb over the top is slippery when wet or icy.",
+      sourceLinks: [
+        { label: "Region Villach on Outdooractive, Archäologie Pfad Warmbad", url: "https://www.outdooractive.com/de/r/15591719" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.21,"note":"out along the Römerstraße, the old Roman road by the Napoleonwiese burial mounds, and back, as on the board’s line"}],
+      walkedTwice: [
+        { from: 2.83, to: 3.36, note: "the forest road from the old brickworks towards the Tscheltschnigkogel, on the way up" },
+        { from: 4.93, to: 5.46, note: "the same forest road on the way back from the Durezza cave, as on the board’s line" }
+      ],
+      startPoint: { lat: 46.589476, lng: 13.824518, label: "The Warmbaderhof, Villach Warmbad" },
+      desc: "A forest loop from Warmbad past Bronze Age burial mounds, the old Roman road and the lime kilns, over the Tscheltschnigkogel with its late Roman hilltop settlement, and back past the Durezza cave. 6 km, about 1 h 55."
+    },
+    'faak-burgarena-finkenstein': {
+      // Hand audit: 4 December 2026, verified on arrival (Region Villach – Faaker See – Ossiacher See on Outdooractive, screen of 4 December 2026; Austrian dog standard of 27 October 2026).
+      // Region Villach – Faaker See – Ossiacher See on Outdooractive: “Burgarena Finkenstein”, drawn on 65 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Finkenstein am Faaker See (a lead outside villages until 31 July under a Villach-Land district order, as the commune told oesterreich.gv.at; the Carinthia default, a lead all year, is stricter). Land Kärnten INSPIRE: no protected site on the line. Roads: 220 m on the L53 (Seeufer-Landesstraße) in Faak, in two stretches walked out and back (80 + 30 m each way), plus about 30 m beside the B85: under 300 m in all; 5.7 km of village street and lane in Faak, Pogöriach and Altfinkenstein (43%, under half); the rest forest road and path. OSM grades 940 m of path down from the castle ruins towards Pogöriach as mountain_hiking (T2), the board grades the walk T2: caution line. Built on the board’s own line, 13.1 km drawn against 13.3 km published.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Faak am See – Kanzianiberg – Burgruine Finkenstein (Faaker See)",
+      distance: 13.3,
+      elevation: 355,
+      hours: '3.75',
+      routeShape: 'lollipop',
+      routeShapeNote: "From Faak to Pogöriach, one loop round the Kanzianiberg and over the castle ruins, and the same way back to Faak, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the tourist office in Faak am See, with free parking, reached by Postbus or by train to Faak am See station, where the board starts the walk.",
+        "sequence": "Go south on the Alpe-Adria-Trail towards Pogöriach, walk through the village and follow the way towards Finkenstein. A forest path brings you to the edge of Finkenstein, and from there the walk goes round the Kanzianiberg, past its water trail. From the Kanzianiberg the path climbs to the Finkenstein castle ruins, with a fine view over the Faaker See, the Dobratsch and the Gerlitzen. North of the ruins a forest path, again on the Alpe-Adria-Trail, leads back down to Pogöriach, and from there you return the same way to Faak.",
+        "switches": "South on the Alpe-Adria-Trail to Pogöriach; through the village towards Finkenstein; the forest path to the edge of Finkenstein; round the Kanzianiberg; up to the castle ruins; the forest path north of the ruins down to Pogöriach; back the same way to Faak.",
+        "sources": [
+          {
+            "label": "Region Villach, Burgarena Finkenstein (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/2883210",
+            "authority": "Region Villach Tourismus GmbH",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A gravel path under the trees in Faak, near the start (alesarrett on Mapillary, CC BY-SA 4.0), 1 May 2025, 24 m from the line.",
+        route: "Official loop of 13.3 km from Tourist office, Faak am See, as Region Villach – Faaker See – Ossiacher See on Outdooractive publishes it; the stored line is drawn on 65 OSM ways along the published line, 13.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the tourist office in Faak am See, follow the Alpe-Adria-Trail south through Pogöriach towards Finkenstein, take the forest path to the edge of Finkenstein, walk round the Kanzianiberg, climb to the Finkenstein castle ruins, and come back down the forest path north of the ruins on the Alpe-Adria-Trail to Pogöriach and the same way to Faak.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 13.3 km, 355 m of climb (Region Villach), between 562 m and 802 m. The line ORMA drew from the board’s own measures 13.1 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Region Villach on Outdooractive, “Burgarena Finkenstein” (its tour page, with figures and line)",
+          "Marktgemeinde Finkenstein am Faaker See on oesterreich.gv.at („Leben in der Gemeinde Finkenstein am Faaker See“, read 4 December 2026): a general lead outside the villages until 31 July under a Bezirkshauptmannschaft Villach-Land order; a lead and muzzle for dogs known to bite",
+          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 4 December 2026): no national park, Natura 2000 site, nature reserve or landscape protection area on the line",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "OpenStreetMap ways along the board’s line (65 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 51,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In Faak the walk runs about 110 m along and across the main road by the lake (L53) each way: keep your dog on a short lead there","About 940 m of the walk, down from the castle ruins towards Pogöriach, is a narrow mountain path (T2), and the board grades the walk T2: keep your dog close and on a lead, and take care when it is wet or icy","Nearly half the walk is on village streets and lanes in Faak, Pogöriach and Altfinkenstein: keep your dog on a short lead for cars"],
+      terrainType: "Village streets, lanes, forest roads and paths",
+      shadeDescription: "Half shaded: the forest roads and paths round the Kanzianiberg and below the ruins are in the forest; the village streets of Faak and Pogöriach are in the sun.",
+      terrainDescription: "A longer loop south of the Faaker See: on the Alpe-Adria-Trail through the villages of Faak and Pogöriach, round the limestone Kanzianiberg with its climbing crags and water trail, and up to the ruins of Burg Finkenstein, whose open-air arena hosts summer concerts, with a wide view over the lake to the Dobratsch and the Gerlitzen.",
+      waterDescription: "Springs and the water trail round the Kanzianiberg; inns in Faak, Finkenstein and at the castle ruins. Bring water and a bowl.",
+      dogNotes: "Finkenstein am Faaker See told oesterreich.gv.at that a Villach-Land district order requires a lead outside the villages until 31 July, the breeding season of game; Carinthian law now goes further. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Start at the tourist office in Faak am See, reached by Postbus or train: about 13.3 km with 355 m of climb, about 3 h 45. The board lists it for every month; go in dry weather for the path below the ruins.",
+      sourceLinks: [
+        { label: "Region Villach on Outdooractive, Burgarena Finkenstein", url: "https://www.outdooractive.com/de/r/2883210" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.566236, lng: 13.908414, label: "Tourist office, Faak am See" },
+      desc: "A loop from Faak am See on the Alpe-Adria-Trail round the Kanzianiberg and up to the Finkenstein castle ruins, with views over the Faaker See, and back through Pogöriach. 13.3 km, about 3 h 45."
+    },
+    'limone-cascata-di-sopino': {
+      // Hand audit: 4 December 2026, verified on arrival (Limone sul Garda batch 2, board walk on Outdooractive).
+      // Visit Limone sul Garda on Outdooractive: “Cascata di Sopino”, drawn there and back on 57 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though here the page itself draws and times the walk there and back (3.2 km, 99 m up and down, 1:10 h), so the published figures are used as they are.
+      // Built on the owner’s call of 4 December 2026: a car-free, stone-paved old town or lakefront is not asphalt road for the all-asphalt rule (the walk is about 47% quiet paved lanes, Via Nova and service roads; 47% car-free stone-paved old-town streets and lakefront, Lungolago Marconi, Piazza Garibaldi, Porto Vecchio; about 4% track, footway and steps), so it is built as a winter walk mostly on quiet paved lanes and says so, as the Gemona plain walk does. Lanes are under half, so the lanes rule passes on its own. Shape: there and back on the same way, as the board draws it (“Il ritorno … lungo il percorso dell’andata”). Overlap: 67% on the Sentiero del Sole walk (limone-sentiero-del-sole, the shared Via Nova stretch), under the 70% duplicate limit. Commune: Limone sul Garda publishes no dog regulation online (its Municipium site and sitemap and the Amministrazione Trasparente “Atti generali” list were checked on 4 December 2026), so the national rule applies (lead of at most 1.5 m in places open to the public, muzzle carried); the town tourist office says dogs may use only the Sopino beach (the town’s dog beach, below the walk; not a walk ban). Park: Alto Garda Bresciano regional park on the whole line (OSM relation 2002034); no visitor rule with a dog clause found. No Natura 2000 site on the line (national PCN Natura 2000 WMS, 4 December 2026; the EEA service was down). Roads: no tertiary or bigger road along the line; two crossings of the SS45bis Gardesana (about 10 m each, at about km 1.3 and on the way back). No T2 (OSM). Board grade Facile; one time only (1:10 h). Between 72 m and 165 m; no board months, so the low-walk snow estimate applies (good all year): a winter walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Limone sul Garda – Porto Vecchio – Via Nova – cascata di Sopino",
+      distance: 3.2,
+      elevation: 99,
+      hours: '1.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as Visit Limone sul Garda draws it: from the lakefront to the foot of the Sopino waterfall and back (3.2 km in all, 99 m up and down, 1:10 h, Facile).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on Lungolago Marconi, the lakefront in the centre of Limone sul Garda. Limone has paid car parks above the centre on the Gardesana, buses from Riva del Garda, Desenzano and Brescia, and boats from the other lake towns.",
+        "sequence": "From Lungolago Marconi walk through the car-free old centre, first Piazza Garibaldi and then the Porto Vecchio, with the little church of San Rocco on your left (its terrace has a view over Limone). Leave the houses behind on Via Nova, a quiet paved lane among olive trees and bougainvillea, following the signs of the Sentiero del Sole – Ciclabile del Garda (135). A little further on, signs for the waterfall send you left off Via Nova: cross the Sè stream and walk past a few hotels and restaurants to the Hotel Villa Romantica, where the view takes in most of the upper lake with Monte Baldo opposite. A few metres on, follow the waterfall sign left onto a small path that climbs to the Gardesana. Cross the road carefully and take the path again (signs): a long stairway with a green railing on the left climbs beside the stream to the foot of the Sopino waterfall, more than 15 m high, which falls into a small pool. Come back to Limone the same way, with views south down the lake.",
+        "switches": "Through the old centre by Piazza Garibaldi and the Porto Vecchio (San Rocco on the left); Via Nova with the Sentiero del Sole – Ciclabile del Garda 135 signs; left at the waterfall signs, over the Sè stream to the Hotel Villa Romantica; left on the small path up to the Gardesana; across the road and up the stairway with the green railing to the waterfall; back the same way.",
+        "sources": [
+          {
+            "label": "Visit Limone sul Garda, Cascata di Sopino (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/800216402",
+            "authority": "Visit Limone sul Garda (Consorzio Turistico Limonese)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view from beside the Hotel Villa Romantica on the way to the Sopino waterfall, Limone sul Garda (Davide Mauro on Wikimedia Commons, CC BY-SA 4.0), 1 August 2019, 4 m from the line.",
+        route: "Official there-and-back walk of 3.2 km from Lungolago Marconi in the centre of Limone sul Garda to the Sopino waterfall and back the same way, as Visit Limone sul Garda on Outdooractive publishes and draws it. The stored line is drawn on 57 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Lungolago Marconi through the old centre and along Via Nova on the Sentiero del Sole – Ciclabile del Garda (135) signs, then the waterfall signs past the Hotel Villa Romantica, across the Gardesana and up the stairway to the Sopino waterfall; back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.2 km there and back, 99 m up and 99 m down, 1:10 h, Facile, between 72 m and 165 m (Visit Limone sul Garda on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit Limone sul Garda, “Cascata di Sopino” (Outdooractive tour 800216402, with figures, directions and line)",
+          "Comune di Limone sul Garda publishes no dog regulation online (its website, sitemap and the Amministrazione Trasparente “Atti generali” list were checked on 4 December 2026), so the Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "Visit Limone sul Garda (town tourist office): dogs are allowed all year only on the Sopino beach",
+          "Parco Alto Garda Bresciano on the whole line (OSM relation 2002034): no visitor regulation with a dog clause published online",
+          "National PCN Natura 2000 service (MASE), 4 December 2026: no SIC, ZSC or ZPS on the line",
+          "OpenStreetMap ways along the board’s line (57 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The walk is mostly on quiet paved lanes and car-free stone-paved streets: Via Nova and the service roads are open to local cars, so keep your dog on a short lead there","Two crossings of the busy Gardesana (SS45bis), on the way up and on the way back: keep your dog on a short lead there","The stairway to the waterfall is long and can be wet and slippery near the fall: take it slowly and keep your dog close","The old centre and the lakefront are crowded in summer: keep your dog close, and in summer go early or late and carry water"],
+      terrainType: "Mostly on quiet paved lanes and car-free stone-paved old-town streets and lakefront, with a short path and a stairway to the waterfall",
+      shadeDescription: "Mostly open along the lakefront and Via Nova among the olive groves; some shade from the trees beside the stream on the stairway to the waterfall.",
+      terrainDescription: "Limone sul Garda sits under steep cliffs at the north-west end of Lake Garda, famous for its lemon houses. The walk leaves from the lakefront through the old centre, its stone-paved lanes and the little Porto Vecchio, and follows Via Nova north among olive trees and bougainvillea, with views across the water to Monte Baldo and down the lake to Punta San Vigilio. Above the Gardesana a stairway climbs beside the Torrente Val di Sopino to the Sopino waterfall, a fall of more than 15 metres into a small pool, in the Alto Garda Bresciano park.",
+      waterDescription: "OSM maps drinking fountains in the centre of Limone and one near Via Nova at about km 1.3; the stream and the pool at the waterfall are not drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "The walk is mostly on quiet paved lanes and car-free stone-paved streets: keep your dog on a short lead where local cars use Via Nova and the service roads, at the two crossings of the Gardesana and in the busy old centre, on a lead of at most 1.5 m with a muzzle carried, as the national rule asks. Limone’s tourist office says dogs may use only the Sopino beach, the town’s dog beach below the walk.",
+      tips: "Start from the lakefront of Limone, reached by car, bus or boat: 3.2 km there and back with 99 m of climb, about 1 h 10 as Visit Limone sul Garda gives. A good short walk all year, and best from autumn to spring, when the old town is quiet and the lane is not hot.",
+      sourceLinks: [
+        { label: "Visit Limone sul Garda, Cascata di Sopino (Outdooractive)", url: "https://www.outdooractive.com/it/r/800216402" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Visit Limone sul Garda, holiday with your dog (dogs only on the Sopino beach)", url: "https://www.visitlimonesulgarda.com/it/vacanza-cane-limone-garda.htm" },
+        { label: "Geoportale Nazionale (MASE), Natura 2000 sites WMS (SIC, ZSC, ZPS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&SERVICE=WMS&REQUEST=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.813105, lng: 10.793687, label: "Lungolago Marconi in the centre of Limone sul Garda, the published start" },
+      desc: "A short walk, mostly on quiet paved lanes, from the lakefront of Limone sul Garda through the car-free old town and along Via Nova among olive trees, then up a stairway beside the stream to the 15 m Sopino waterfall, and back the same way. 3.2 km, about 1 h 10."
+    },
+    'gionghi-baita-belem-belvedere': {
+      // Hand audit: 4 December 2026, verified on arrival (APT Alpe Cimbra batch 1, board walks on Outdooractive (queue row 42)).
+      // APT Alpe Cimbra on Outdooractive: “SAT / E223 – Gionghi – Malga Belem – Belvedere”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the board’s page (3.2 km, 253 m up and 2 m down, 1:09 h), with no return given (the page suggests path 224 as a loop; the same way back is allowed, owner 16 Nov 2026): built there and back on the same path (owner rule of 12 November 2026): 6.4 km, 255 m up and down (271 m up and 265 m down on the line, 1,177–1,424 m), about 2 h 20 measured by ORMA (DIN 33466, EU-DEM 25 m). Commune: Lavarone for the whole line (no police or animal regulation with a dog rule is published online). No park, reserve or Natura 2000 site on the line (Trentino WFS). Roads: 190 m of residential lane in Gionghi (3%); the SS349 runs within 6 m for about 30 m at the start, not walked; the rest path and forest road. OSM sac_scale: none mapped (T1). Grade Facile. The page gives April to October; top 1,426 m: not a winter walk. No Stato line or closure notice on the page or its conditions tab. Photo: the path under the Tablat chairlift, Mapillary, 13 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gionghi – Baita Belém – Belvedere (Lavarone)",
+      distance: 6.4,
+      elevation: 255,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "APT Alpe Cimbra publishes this walk one way, up from Gionghi to the Belvedere (3.2 km, 253 m up, 1:09 h), and gives no return; the page suggests path 224 for a round walk. ORMA walks it there and back on the same path: 6.4 km with 255 m up and 255 m down (the published up and down added). The time, about 2 h 20, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Gionghi, a hamlet of Lavarone on the SS349, opposite the little chapel of San Rocco.",
+        "sequence": "Walk between the colourful houses of Gionghi and take the path between old dry-stone walls across the meadows, past Fontanelle, into a cool spruce wood. Past the Tablat ski slope and a mixed wood, you meet the road to the hamlet of Slaghenaufi (and the nearby Austro-Hungarian war cemetery). Here take the level forest road north towards Baita Belém, through meadows and woods. After a few hundred metres, take a fine mule track on the right, paved in places, past a great lime kiln on the right, to a level clearing. There rejoin the forest road and soon reach the clearing of Baita Belém. Follow the forest road a little further, then a clear path that joins SAT path 220: turn right and in a few minutes you reach the Belvedere, a balcony over the Valsugana with its lakes, villages and fields and a long horizon of mountains. Come back the same way.",
+        "switches": "Opposite the chapel of San Rocco in Gionghi; the path between dry-stone walls past Fontanelle; into the spruce wood; across the Tablat ski slope; at the Slaghenaufi road, the level forest road north; the mule track on the right past the lime kiln; back on the forest road to Baita Belém; the path to SAT 220, right to the Belvedere; back the same way.",
+        "sources": [
+          {
+            "label": "APT Alpe Cimbra, SAT / E223 – Gionghi – Malga Belem – Belvedere (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/24350940",
+            "authority": "Azienda per il Turismo Alpe Cimbra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path across the Tablat slope under the chairlift, about 1.2 km from Gionghi, on the walk (aliasatp on Mapillary, CC BY-SA 4.0), 9 August 2019, 13 m from the line.",
+        route: "Official one-way walk of 3.2 km from The chapel of San Rocco in the centre of Gionghi (Lavarone), as APT Alpe Cimbra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "SAT path 223 from Gionghi past Baita Belém to SAT 220, right to the Belvedere, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 11207343087, 13083821505).",
+        elevation: "Official one way: 3.2 km, 253 m up and 2 m down, 1:09 h, Facile, between 1,173 m and 1,426 m (APT Alpe Cimbra on Outdooractive). There and back on the same path: 6.4 km, 255 m up and down; about 2 h 20 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Alpe Cimbra, “SAT / E223 – Gionghi – Malga Belem – Belvedere” (Outdooractive tour 24350940, with figures, directions and line)",
+          "Comune di Lavarone: no police or animal regulation with a dog rule is published online",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk starts in Gionghi beside the SS349: keep your dog close there","Mountain bikers ride down the Tablat slope in summer: cross it with your dog close","The Belvedere looks out from the crest over the Valsugana: keep your dog close at the viewpoint"],
+      terrainType: "Field paths, a mule track and forest roads",
+      shadeDescription: "Mostly in spruce and mixed woods; open on the meadows above Gionghi, the Tablat slope and the clearing of Baita Belém.",
+      terrainDescription: "A pleasant walk on the Lavarone plateau from the colourful houses of Gionghi, through the Belém woods, to the crest of Monte Cimone, which looks out over the upper Valsugana. On the way: old dry-stone walls, a mule track paved in places past a great lime kiln (calcara), the clearing of Baita Belém and, at the end, the Belvedere, with the lakes of Caldonazzo and Levico, the villages and fields of the valley and a wide horizon of mountains.",
+      waterDescription: "The page names no fountain. Carry water and a bowl for your dog.",
+      dogNotes: "Mostly in the wood, with no fountain on the way: bring water for your dog.",
+      tips: "Start at the chapel of San Rocco in Gionghi: 3.2 km one way to the Belvedere, as the board lists, and the same way back, about 2 h 20 in all by ORMA’s estimate. Easy and mostly in the wood; the page suggests path 224 for a round walk.",
+      sourceLinks: [
+        { label: "APT Alpe Cimbra, SAT / E223 – Gionghi – Malga Belem – Belvedere (Outdooractive)", url: "https://www.outdooractive.com/it/r/24350940" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.941006, lng: 11.271313, label: "The chapel of San Rocco in the centre of Gionghi (Lavarone), the published start" },
+      desc: "An easy walk from Gionghi on the Lavarone plateau through the Belém woods to the Belvedere, a balcony over the Valsugana and its lakes, and back the same way. The board lists 3.2 km one way; there and back it is 6.4 km, about 2 h 20."
+    },
+    'serrada-forra-del-lupo-forte-dosso-delle-somme': {
+      // Hand audit: 4 December 2026, verified on arrival (APT Alpe Cimbra batch 1, board walks on Outdooractive (queue row 42)).
+      // APT Alpe Cimbra on Outdooractive: “SAT / E137 – Serrada – Forra del Lupo – Forte Dosso delle Somme”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the board’s page (3.8 km, 420 m up and 17 m down, 1:40 h); the page suggests E136 for the return, and the same way back is allowed (owner 16 Nov 2026): built there and back on the same path (owner rule of 12 November 2026): 7.6 km, 437 m up and down (410 m up and 416 m down on the line, 1,247–1,650 m), about 3 h 10 measured by ORMA (DIN 33466, EU-DEM 25 m). Communes: Folgaria at Cogola and the fort (Regolamento di polizia urbana 2019, Art. 36 c.1 b: a lead on streets and in places open to the public, at most 1.5 m) and Terragnolo along most of the trench (no lead rule outside fair days): lead line, as on the live terragnolo-forra-del-lupo walk. No park, reserve or Natura 2000 site on the line (Trentino WFS). Roads: 180 m of residential lane at Cogola (2%), the rest path. OSM sac_scale: 6.4 km of the 7.6 km mountain_hiking (T2): caution line; no T3, no ladders, chains or cords. The page asks for great care in the gorge and at the observation posts, recommends a helmet in the gorge and warns of the steep slope where the tunnel comes out below the fort: caution lines. 65% of the line lies on the live terragnolo-forra-del-lupo loop from Zencheri (not a duplicate: under 70%). Grade Media. The page gives April to October and advises against winter (ice in the trench); top 1,650 m: not a winter walk. No Stato line or closure notice on the page or its conditions tab. Photo: a trench of the Forra del Lupo path, about 1.6 km from Cogola, Mapillary, 4 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cogola di Serrada – Forra del Lupo – Forte Dosso delle Somme (Folgaria and Terragnolo)",
+      distance: 7.6,
+      elevation: 437,
+      hours: '3.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "APT Alpe Cimbra publishes this walk one way, up from Cogola di Serrada to Forte Dosso delle Somme (3.8 km, 420 m up, 1:40 h); for the return it suggests path E136. ORMA walks it there and back on the same path: 7.6 km with 437 m up and 437 m down (the published up and down added). The time, about 3 h 10, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Cogola, just past the square of Serrada at the start of the Val di Terragnolo road to Rovereto, 5 km from Folgaria (Folgaria east roundabout, then the signs). Park near the start; the car park of the La Cogola restaurant asks you to use its bar. Trentino Trasporti buses serve Serrada.",
+        "sequence": "After a very short stretch of paved road, turn right onto the signed path. Now and then historical photo panels show what each place looked like in the First World War. At the fork for the nearby climbing wall turn left into the trench path, which climbs gently along the slope past observation posts looking down over the valley. The highlight is the passage through the Forra del Lupo, a gorge between high rock walls, and the observation posts above it: move with great care here. At Caserme, a wide grassy hollow, keep following the signs and climb over the Dosso dello Smelzar. Drop into the wide saddle of the Smelzar and go through the observation tunnel (it has light openings, no torch needed), which comes out near the fort. Careful: you come out suddenly on the steep slope below the fort; keep your balance so as not to slip. The great ruins of Forte Dosso delle Somme, the Werk Serrada of 1914–1918, are then close at hand. Come back the same way.",
+        "switches": "Cogola di Serrada; right off the paved road onto the path; left at the climbing-wall fork into the trench path; the observation posts; through the Forra del Lupo; the Caserme hollow; over the Dosso dello Smelzar to its saddle; through the observation tunnel; up the steep slope to Forte Dosso delle Somme; back the same way.",
+        "sources": [
+          {
+            "label": "APT Alpe Cimbra, SAT / E137 – Serrada – Forra del Lupo – Forte Dosso delle Somme (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/24367931",
+            "authority": "Azienda per il Turismo Alpe Cimbra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A trench of the Forra del Lupo path between rock walls, about 1.6 km from Cogola, on the walk (ciropom on Mapillary, CC BY-SA 4.0), 15 August 2019, 4 m from the line.",
+        route: "Official one-way walk of 3.8 km from Cogola di Serrada, just past the square of Serrada at the start of the Terragnolo road, as APT Alpe Cimbra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 7.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "SAT path 137 from Cogola di Serrada through the Forra del Lupo and Caserme to Forte Dosso delle Somme, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.8 km, 420 m up and 17 m down, 1:40 h, Media, between 1,241 m and 1,661 m (APT Alpe Cimbra on Outdooractive). There and back on the same path: 7.6 km, 437 m up and down; about 3 h 10 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Alpe Cimbra, “SAT / E137 – Serrada – Forra del Lupo – Forte Dosso delle Somme” (Outdooractive tour 24367931, with figures, directions and line)",
+          "Comune di Folgaria, Regolamento comunale in materia di polizia urbana (Commissario straordinario, deliberation 21 of 24 May 2019), Art. 36 c.1 b: dogs on a lead along streets and in other public places or places open to the public, at most 1.5 m in urban areas and places open to the public",
+          "Comune di Terragnolo, Regolamento di polizia urbana and Regolamento di polizia rurale: a lead only on fair and market days in the villages; no other dog rule",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: true,
+      surfaceHazards: ["Most of the path, about 6.4 km of the 7.6 km, is a mountain path (T2): it needs sure footing for you and your dog","In the Forra del Lupo gorge and at the observation posts above it the board asks for great care, and it recommends a helmet between the rock walls: keep your dog on a short lead there","Where the observation tunnel comes out you are suddenly on the steep slope below the fort: keep your dog on a short lead and your balance so as not to slip","The board advises against the walk in winter, when ice forms in the trench"],
+      terrainType: "Mountain path along First World War trenches, with a tunnel",
+      shadeDescription: "Mostly in the wood and between the rock walls of the trench; open on the Caserme meadow and below the fort.",
+      terrainDescription: "One of the finest First World War walks in Trentino. The path follows the trenches the Austro-Hungarian army dug along the slope above the Terragnolo valley, into a gorge between high rock walls where they cut trenches and deep shelters, with views of the upper Terragnolo valley, the Borcola pass and the Pasubio. The long trench kept its wartime name, Forra del Lupo or Wolfsschlucht; volunteers rediscovered it in 2014 from paintings by Albin Egger and the photographs of an Austro-Hungarian officer, Ludwig Fasser, and restored it over several years. Beyond the gorge are Caserme, where the fort’s garrison lived, and, through a tunnel, the ruins of Forte Dosso delle Somme (Werk Serrada, 1,670 m).",
+      waterDescription: "The page names no fountain on the way. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m on the Folgaria stretches at Cogola and the fort: Folgaria’s police regulation requires one on streets and in places open to the public. A short lead also helps in the gorge and below the fort.",
+      tips: "Park at Cogola di Serrada: 3.8 km one way to Forte Dosso delle Somme, as the board lists, and the same way back, about 3 h 10 in all by ORMA’s estimate. Summer to autumn; the board says the walk suits children from 8 used to walking, and advises against it in winter.",
+      sourceLinks: [
+        { label: "APT Alpe Cimbra, SAT / E137 – Serrada – Forra del Lupo – Forte Dosso delle Somme (Outdooractive)", url: "https://www.outdooractive.com/it/r/24367931" },
+        { label: "Comune di Folgaria, Regolamento di polizia urbana (PDF), Art. 36", url: "https://www.comune.folgaria.tn.it/content/download/572/8142/2/21%2B-%2BRegolamento%2BPolizia%2BUrbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.888366, lng: 11.153636, label: "Cogola di Serrada, just past the square of Serrada at the start of the Terragnolo road, the published start" },
+      desc: "A walk from Serrada along the Austro-Hungarian trenches of the Forra del Lupo, between high rock walls, and through a tunnel to the ruins of Forte Dosso delle Somme, and back the same way. The board lists 3.8 km one way; there and back it is 7.6 km, about 3 h 10."
+    },
+    'forte-belvedere-strada-nuova-val-d-astico': {
+      // Hand audit: 4 December 2026, verified on arrival (APT Alpe Cimbra batch 1, board walks on Outdooractive (queue row 42)).
+      // APT Alpe Cimbra on Outdooractive: “SAT / E297 – Forte Belvedere Gschwent – Pedemonte”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the board’s page (2.5 km, 55 m up and 444 m down, 1:08 h), with no return given: built there and back on the same path (owner rule of 12 November 2026): 5.0 km, 499 m up and down (447 m up and 449 m down on the line, 806–1,172 m), about 3 h measured by ORMA (DIN 33466, EU-DEM 25 m). The board’s line ends where the path reaches the head of the Valle del Rio Torto, before CAI 597 goes on to Brancafòra; the page’s “variante per l’Eck delle Albarèle” is an onward branch to path CAI 598, not a variant of this walk. Communes: Lavarone (no police or animal regulation with a dog rule is published online) and, for the lowest 0.5 km, Pedemonte (VI) (no dog rule found on the commune’s website). No park or reserve on the Trentino part (Trentino WFS); Natura 2000 for the Veneto stretch not checked (EEA and Overpass down on 4 Dec 2026). Roads: none, OSM path all the way. OSM sac_scale: 4.76 km of the 4.81 km mountain_hiking (T2): caution line. Grade Media. The page gives April to October; top 1,172 m: not a winter walk. No Stato line or closure notice on the page or its conditions tab. Photo: the Val d’Astico from Forte Belvedere, Commons, 5 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Forte Belvedere Gschwent – Strada Nuova – Valle del Rio Torto (Lavarone and Pedemonte)",
+      distance: 5,
+      elevation: 499,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "APT Alpe Cimbra publishes this walk one way, down from Forte Belvedere towards Pedemonte (2.5 km, 444 m down, 1:08 h), and gives no return. ORMA walks it there and back on the same path: 5.0 km with 499 m up and 499 m down (the published up and down added), the climb all on the way back. The time, about 3 h, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Forte Belvedere Gschwent, the museum of the Alpe Cimbra’s line of forts, above Lavarone. From Lavarone Cappella follow the signs for the fort: from the Parco Palù car park drive briefly towards Villanova, past the small tourist centre, and park on the right or in the car park where the road to the fort begins. In summer a road train also runs to the fort.",
+        "sequence": "Go along the gorge ditch of Forte Belvedere Gschwent to the viewpoint beside the square, looking out to Luserna and the Val d’Astico. From there go down beside the fort, towards the Fortino, on the road the Austrians cut in the early 1900s, which drops steadily along the Spileck ridge: once the Neuestrasse, now the Strada Nuova. Cut into the rock and held up in many places by high stone walls, it crosses the gullies of the Val del Giarón and the Valle Cogoletti, with a striking view of the valley floor and of Spitz Tonezza opposite. Round the Dosso della Spia to Le Tabelle, where a path to the Eck delle Albarèle leaves on the left: keep on the road. The road now goes round the hill ahead; leave it here for the Sentiero di Fondo Grande, steep but well made, which drops through the wood past the ruined Baito Arcangelin in tight bends to the little clearing of Fondo Piccolo, near the rocky edge above the valley. The path then traverses towards the head of the Valle del Rio Torto, where the board’s line ends. Come back up the same way.",
+        "switches": "The gorge ditch of Forte Belvedere to the viewpoint by the square; down beside the fort on the Strada Nuova; across the Val del Giarón and the Valle Cogoletti; round the Dosso della Spia to Le Tabelle (past the Eck delle Albarèle turn); off the road onto the Sentiero di Fondo Grande; past the Baito Arcangelin ruin to Fondo Piccolo; across to the head of the Valle del Rio Torto; back up the same way.",
+        "sources": [
+          {
+            "label": "APT Alpe Cimbra, SAT / E297 – Forte Belvedere Gschwent – Pedemonte (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/24373652",
+            "authority": "Azienda per il Turismo Alpe Cimbra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Val d’Astico from the viewpoint by Forte Belvedere, at the start of the walk (Matteo Ianeselli on Wikimedia Commons, CC BY-SA 3.0), 18 July 2010, 5 m from the line.",
+        route: "Official one-way walk of 2.5 km from The square by Forte Belvedere Gschwent (Lavarone), as APT Alpe Cimbra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "SAT path 297 from Forte Belvedere down the Strada Nuova and the Sentiero di Fondo Grande to the head of the Valle del Rio Torto, and back up the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.5 km, 55 m up and 444 m down, 1:08 h, Media, between 789 m and 1,177 m (APT Alpe Cimbra on Outdooractive). There and back on the same path: 5.0 km, 499 m up and down; about 3 h measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Alpe Cimbra, “SAT / E297 – Forte Belvedere Gschwent – Pedemonte” (Outdooractive tour 24373652, with figures, directions and line)",
+          "Comune di Lavarone: no police or animal regulation with a dog rule is published online",
+          "Comune di Pedemonte (VI): no dog rule found on the commune’s website",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Almost all the walk, about 4.8 km, is a mountain path (T2): it needs sure footing for you and your dog","The Strada Nuova is cut into the rock above drops into the Val d’Astico: keep your dog close at the edge","The Sentiero di Fondo Grande is steep, with tight bends: watch your dog’s footing; the whole climb of about 500 m comes on the way back"],
+      terrainType: "An old military road cut into the rock, then a steep woodland path",
+      shadeDescription: "Open on the Strada Nuova across the rock faces; in the wood on the Sentiero di Fondo Grande.",
+      terrainDescription: "A walk down from Forte Belvedere Gschwent, the museum of the Alpe Cimbra’s line of First World War forts, on the Strada Nuova, the road the Austrians cut along the Spileck ridge in the early 1900s. Carved into the rock and held up by high stone walls, it crosses the gullies of the Val del Giarón and the Valle Cogoletti, with a striking view of the Val d’Astico below and of Spitz Tonezza opposite. Below Le Tabelle the steep Sentiero di Fondo Grande drops through the wood past the ruin of the Baito Arcangelin to the clearing of Fondo Piccolo and the head of the Valle del Rio Torto, above Pedemonte.",
+      waterDescription: "The page names no fountain on the way. Carry water and a bowl for your dog; the climb back is open and can be warm.",
+      dogNotes: "The Strada Nuova runs above drops and the way back climbs about 500 m: bring water and keep your dog close on the rock road.",
+      tips: "Park at the start of the road to Forte Belvedere: 2.5 km one way down to the Valle del Rio Torto, as the board lists, and the same way back, about 3 h in all by ORMA’s estimate. Keep energy for the climb back, about 500 m. Forte Belvedere is a museum, worth a visit before or after.",
+      sourceLinks: [
+        { label: "APT Alpe Cimbra, SAT / E297 – Forte Belvedere Gschwent – Pedemonte (Outdooractive)", url: "https://www.outdooractive.com/it/r/24373652" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.922977, lng: 11.287787, label: "The square by Forte Belvedere Gschwent (Lavarone), the published start" },
+      desc: "A walk from Forte Belvedere down the Strada Nuova, an old road cut into the rock above the Val d’Astico, and a steep woodland path to the head of the Valle del Rio Torto, and back up the same way. The board lists 2.5 km one way; there and back it is 5.0 km, about 3 h."
+    },
+    'giro-dei-piani-di-bosentino': {
+      // Hand audit: 4 December 2026, verified on arrival (APT Alpe Cimbra batch 1, board walks on Outdooractive (queue row 42)).
+      // APT Alpe Cimbra on Outdooractive: “I Piani di Bosentino 33”, drawn on 48 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (14.7 km on the line; 485 m up and 479 m down, 677–1,050 m). The line follows the detour the page describes since the 2018 Vaia storm, down the road along the Rombonoss stream into Vigolo Vattaro (Via Filzi, Via 21 Aprile, Via al Castello) to Castel Vigolo. Communes: Altopiano della Vigolana for nearly all of it (Regolamento cani, DCC 24 of 8 June 2017, Art. 6 c.2 a: a lead on streets and public places, at most 1.5 m in urban areas and places open to the public) and Pergine Valsugana for km 1.6–3.0 near Maso Pergher (its police regulation was not found online): lead line. No park, reserve or Natura 2000 site on the line (Trentino WFS); the Parco agricolo delle Fratte is a commune park. Roads: no tertiary or bigger road; lanes 38% (3.1 km unclassified and 2.3 km residential, under half); the page says 41% asphalt. OSM sac_scale: hiking (T1) where mapped. Grade Media. The page gives April to October; top 1,050 m: not a winter walk. No Stato line or closure notice on the page or its conditions tab; the page asks walkers to follow the on-site signs for detours and danger areas after Vaia: caution line. About 15% of the line lies on the live madonna-del-feles walk (trentino-5). Photo: a route-33 signpost on the forest road below the Piani di Bosentino, Mapillary, 9 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bosentino – Piani di Bosentino – Vigolo Vattaro – Madonna del Feles (Altopiano della Vigolana)",
+      distance: 14.8,
+      elevation: 540,
+      hours: '4.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Alpe Cimbra draws it: up from Bosentino to the Piani di Bosentino and down through Vigolo Vattaro, Castel Vigolo and the Madonna del Feles (14.8 km, 4:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church of San Giuseppe in Bosentino, on the Altopiano della Vigolana, 3.2 km above the Calceranica roundabout. Park near the church or the commune sports hall. Trentino Trasporti bus 303 runs from Trento to Bosentino.",
+        "sequence": "From the church of San Giuseppe walk along Via Migazzone to the hamlet of the same name and beyond it, following the white-and-red signs “33 I Piani di Bosentino”, to Maso Pergher, where two hairpins in a row climb back towards Bosentino on a road parallel to the one you came on. At Maso Tofoi go on to the picnic area of the Parco agricolo delle Fratte and follow the winding road up to the Piani di Bosentino, at about 1,050 m and 8.1 km from the start. Then follow the road down through the wooded slope to the Baito dei Foli fork (km 9.4), where route 41 joins. The path to Castel Vigolo was closed by the 2018 Vaia storm, so go on towards Vigolo Vattaro on a minor road, level at first and then paved and downhill along the Rombonoss stream. In the village follow Via Filzi to the library, where a sign points to Castel Vigolo, and reach the castle along Via 21 Aprile and Via al Castello, about 1 km of nearly level paved road with a short steep rise at the end. From Castel Vigolo a gravel road leads to the sanctuary of the Madonna del Feles, and a paved road back to the church of San Giuseppe in Bosentino.",
+        "switches": "The church of San Giuseppe in Bosentino; Via Migazzone; Maso Pergher and its two hairpins; Maso Tofoi; the Parco agricolo delle Fratte; the winding road up to the Piani di Bosentino; down to the Baito dei Foli fork (route 41); the road along the Rombonoss into Vigolo Vattaro; Via Filzi to the library, Via 21 Aprile and Via al Castello to Castel Vigolo; the gravel road to the Madonna del Feles; the paved road back to Bosentino.",
+        "sources": [
+          {
+            "label": "APT Alpe Cimbra, I Piani di Bosentino 33 (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/37986374",
+            "authority": "Azienda per il Turismo Alpe Cimbra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A route-33 signpost for Vigolo Vattaro and Bosentino on the forest road, about 8.9 km into the loop, on the walk (giubar on Mapillary, CC BY-SA 4.0), 1 June 2025, 9 m from the line.",
+        route: "Official loop of 14.8 km from The church of San Giuseppe in Bosentino, the published start, with parking near the church and the commune hall, as APT Alpe Cimbra on Outdooractive publishes it; the stored line is drawn on 48 OSM ways along the published line, 14.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Route 33, “I Piani di Bosentino”, white-and-red signs, from Bosentino to the Piani di Bosentino and back through Vigolo Vattaro, Castel Vigolo and the Madonna del Feles.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 0.2 (OSM nodes 2407324594, 6852267339, 8733974661, 12873130733).",
+        elevation: "Official: 14.8 km, 540 m up and down, 4:45 h, Media, between 664 m and 1,050 m (APT Alpe Cimbra on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Alpe Cimbra, “I Piani di Bosentino 33” (Outdooractive tour 37986374, with figures, directions and line)",
+          "Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (DCC 24 of 8 June 2017), Art. 6 c.2 a: dogs on a lead along streets and other public places, at most 1.5 m in urban areas and places open to the public; dogs barred from children’s play areas and sports areas",
+          "Comune di Pergine Valsugana (km 1.6–3.0 of the loop): its police regulation was not found online",
+          "OpenStreetMap ways along the board’s line (48 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 6 km are on paved lanes and village streets in Bosentino and Vigolo Vattaro: keep your dog close for traffic","Since the 2018 Vaia storm the board asks walkers to follow the signs on the ground for detours and danger areas","Mountain bikers use the same gravel roads: keep your dog close when they pass"],
+      terrainType: "Gravel forest roads and paved lanes",
+      shadeDescription: "Open among the orchards and in the villages; in conifer and broadleaf woods on the climb and on the way down from the Piani di Bosentino.",
+      terrainDescription: "A long loop on the Altopiano della Vigolana, mostly on fine, shady gravel roads, from Bosentino up among the fruit orchards and then through conifer and broadleaf woods to the Piani di Bosentino, and down above Vigolo Vattaro past Castel Vigolo and the sanctuary of the Madonna del Feles. From the many viewpoints of the first half you look down on the floor of the Valsugana, the Lago di Caldonazzo, the hill of Tenna with its old vine terraces, and the apple orchards that cover the alluvial plain of the Centa stream like a chessboard.",
+      waterDescription: "The page names no fountain; it lists the Pasticceria Marzari and the Bar Glicine for a stop, and suggests a picnic at one of the rest areas along the way. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the Altopiano della Vigolana’s dog regulation requires one on streets and in public places, at most 1.5 m in urban areas and places open to the public.",
+      tips: "Park by the church in Bosentino or come by bus 303 from Trento: 14.8 km and 540 m of climb, about 4 h 45 as the board lists. Bring a picnic: the board suggests a stop at one of the rest areas.",
+      sourceLinks: [
+        { label: "APT Alpe Cimbra, I Piani di Bosentino 33 (Outdooractive)", url: "https://www.outdooractive.com/it/r/37986374" },
+        { label: "Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (PDF), Art. 6", url: "https://www.comune.vigolana.tn.it/content/download/1288/26896/1/Regolamento%2Bdetenzione%2B%2C%2Bconduz.%2Be%2Bcirc.%2BCANI.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.002329, lng: 11.223611, label: "The church of San Giuseppe in Bosentino, the published start, with parking near the church and the commune hall" },
+      desc: "A long loop from Bosentino on the Altopiano della Vigolana, up shady gravel roads to the Piani di Bosentino and down past Castel Vigolo and the Madonna del Feles, with wide views of the Lago di Caldonazzo. 14.8 km, about 4 h 45."
+    },
+    'giro-del-tomazol-lanzino': {
+      // Hand audit: 4 December 2026, verified on arrival (APT Alpe Cimbra batch 1, board walks on Outdooractive (queue row 42)).
+      // APT Alpe Cimbra on Outdooractive: “6 – Giro del Tomazol”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (8.1 km on the line; 252 m up and 248 m down, 1,170–1,351 m), with two short out-and-back side trips the board’s own line walks: to the Tomazol viewpoint at km 2.85 (the page’s “deviazione”) and a few tens of metres at km 4.34 by the Slaghenaufi cemetery; declared. Communes: Lavarone for most of it (no police or animal regulation with a dog rule is published online) and Caldonazzo for km 1.6–3.3, the stretch out to the viewpoint (Regolamento cani 2016, Art. 9 c.2 a: a lead of at most 1.5 m in urban areas and places open to the public; Art. 10: large dogs always on a lead): lead line for that stretch. No park, reserve or Natura 2000 site on the line (Trentino WFS). Roads: 320 m residential and 80 m service (5%) in Lanzino and Bertoldi; no tertiary or bigger road. OSM sac_scale: hiking (T1) where mapped. Grade Media. The page gives April to October; top 1,351 m: not a winter walk. The Respiro degli Alberi land-art walk (OA 13749603) runs out and back on the first part of this loop and is held as a duplicate (99% on this line). No Stato line or closure notice on the page or its conditions tab. Photo: the Slaghenaufi war cemetery, named by the page, Commons (Panoramio), 23 m from the line.
+      // The stored line follows the board’s own line, 99% and 97%.
+      area: "Lanzino – Tomazol – Slaghenaufi – Bertoldi (Lavarone)",
+      distance: 7.9,
+      elevation: 214,
+      hours: '2.83',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Alpe Cimbra draws it: from Lanzino to Tomazol, with a short side trip to the viewpoint, on to the Slaghenaufi war cemetery and back by Bertoldi (7.9 km, 2:50 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Lanzino, a hamlet of Lavarone with colourful house walls, about 1.5 km from Bertoldi. Trentino Trasporti buses serve Lanzino and Bertoldi.",
+        "sequence": "From Lanzino follow the signs onto the route, also marked as the Sentiero della Pace, an easy gravel road that leads to Tomazol. A short detour takes you to the viewpoint over the upper Valsugana and the Lago di Caldonazzo; come back to the road the same way. Go on east, always in the spruce woods, to the level ground of the Austro-Hungarian war cemetery of Slaghenaufi; nearby, the short themed path of the Order of Malta hospital recalls the large military hospital that worked here in the First World War. From the cemetery pass above the little hamlet of Slaghenaufi, go down to Bertoldi and back to the start.",
+        "switches": "Lanzino; the gravel road marked as the Sentiero della Pace to Tomazol; the side trip to the viewpoint and back; east through the spruce woods to the Slaghenaufi war cemetery; above Slaghenaufi; down to Bertoldi; back to Lanzino.",
+        "sources": [
+          {
+            "label": "APT Alpe Cimbra, 6 – Giro del Tomazol (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/14353036",
+            "authority": "Azienda per il Turismo Alpe Cimbra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Austro-Hungarian war cemetery of Slaghenaufi, beside the line, on the walk (holger mohaupt on Wikimedia Commons, CC BY-SA 3.0), 31 October 2009, 23 m from the line.",
+        route: "Official loop of 7.9 km from The hamlet of Lanzino (Lavarone), as APT Alpe Cimbra on Outdooractive publishes it; the stored line is drawn on 24 OSM ways along the published line, 8.1 km, with 99% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "Route 6, the Giro del Tomazol, from Lanzino along the Sentiero della Pace to Tomazol, the Slaghenaufi cemetery and Bertoldi.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 5.6, km 5.6, km 6.5 (OSM nodes 10907725134, 5332691367, 5332694661, 2850590971).",
+        elevation: "Official: 7.9 km, 214 m up and down, 2:50 h, Media, between 1,149 m and 1,353 m (APT Alpe Cimbra on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Alpe Cimbra, “6 – Giro del Tomazol” (Outdooractive tour 14353036, with figures, directions and line)",
+          "Comune di Caldonazzo, Regolamento per la detenzione, possesso, conduzione e circolazione dei cani (DCC 21 of 28 April 2016, Art. 18 amended 2019), Art. 9 c.2 a: a lead of at most 1.5 m in urban areas and places open to the public; Art. 10: large dogs must be kept on a lead",
+          "Comune di Lavarone: no police or animal regulation with a dog rule is published online",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The Slaghenaufi war cemetery is a place of remembrance: keep your dog on a lead and on the paths there","The Tomazol viewpoint is at the edge of the slope above the Valsugana: keep your dog close there","Short stretches go through Lanzino and Bertoldi on village lanes: keep your dog close for traffic"],
+      terrainType: "Easy gravel forest roads and short paths",
+      shadeDescription: "Almost all in spruce woods; open at the viewpoint, the cemetery and in the hamlets.",
+      terrainDescription: "Tomazol is a rise on the north-west edge of the Lavarone terrace, above the Centa valley and the upper Valsugana, and a spectacular viewpoint. Beyond the view over the Lago di Caldonazzo, the loop passes the colourful houses of Lanzino, an easy road through the woods, the Austro-Hungarian war cemetery of Slaghenaufi from the First World War, with the short themed path of the Order of Malta hospital nearby, and the hamlets of Bertoldi and Sténgheli.",
+      waterDescription: "The page names no fountain on the way. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m on the stretch out to the Tomazol viewpoint, which is in Caldonazzo: its dog regulation requires one in places open to the public, and large dogs on a lead everywhere in the commune.",
+      tips: "Start in Lanzino, by car or bus: 7.9 km and 214 m of climb, about 2 h 50 as the board lists. Almost all in the shade of the spruce woods, a good walk for a warm day; the board asks walkers to stay on the marked route.",
+      sourceLinks: [
+        { label: "APT Alpe Cimbra, 6 – Giro del Tomazol (Outdooractive)", url: "https://www.outdooractive.com/it/r/14353036" },
+        { label: "Comune di Caldonazzo, Regolamento cani (PDF), Art. 9–10", url: "https://www.comune.caldonazzo.tn.it/content/download/671/11457/2/Regolamento%2Bcani.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.85,"note":"Out to the Tomazol viewpoint over the upper Valsugana and the Lago di Caldonazzo and back to the road, as the page says (“Una deviazione ci permette di avvicinarci al punto panoramico”) and the board’s own line goes."},{"km":4.34,"note":"A few tens of metres out and back by the Slaghenaufi war cemetery, as the board’s own line goes."}],
+      startPoint: { lat: 45.948483, lng: 11.251361, label: "The hamlet of Lanzino (Lavarone), the published start" },
+      desc: "An easy loop from Lanzino on the Lavarone plateau through the spruce woods to the Tomazol viewpoint over the Lago di Caldonazzo, on to the Austro-Hungarian war cemetery of Slaghenaufi and back by Bertoldi. 7.9 km, about 2 h 50."
+    },
+    'bosentino-castel-vigolo': {
+      // Hand audit: 4 December 2026, verified on arrival (APT Alpe Cimbra batch 1, board walks on Outdooractive (queue row 42)).
+      // APT Alpe Cimbra on Outdooractive: “Da Bosentino a Castel Vigolo”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (4.5 km on the line; about 180 m up and down on the Open-Meteo profile, 691–793 m). Commune: Altopiano della Vigolana for the whole line (OSM admin areas; Bosentino and Vigolo Vattaro): Regolamento cani, DCC 24 of 8 June 2017, Art. 6 c.2 a, a lead on streets and public places, at most 1.5 m in urban areas and places open to the public: lead line. No park, reserve or Natura 2000 site on the line (Trentino WFS). Roads: no tertiary or bigger road; quiet paved lanes 87% (2.5 km residential and 1.4 km unclassified, OSM), over the half-the-walk lanes limit, allowed on the owner’s call of 4 December 2026 (“Allow it”: a flat winter walk mostly on quiet paved lanes, 131 m of climb); the page says 54% asphalt and 42% road. OSM sac_scale: none mapped (T1). Grade Facile. The page recommends every month and calls the walk sunny, pleasant on fine days in early spring and late autumn; top 804 m: a winter walk. No Stato line or closure notice on the page or its conditions tab; the page asks walkers to follow the on-site signs for detours and danger areas after the 2018 Vaia storm: caution line. 53% of the line lies on the Piani di Bosentino loop of this batch and 5% on the live madonna-del-feles walk: not a duplicate. Photo: a route-33 signpost for the Madonna del Feles, Castel Vigolo and Bosentino on the lane up to the sanctuary, Mapillary, 3 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bosentino – Madonna del Feles – Castel Vigolo – Vigolo Vattaro (Altopiano della Vigolana)",
+      distance: 4.5,
+      elevation: 131,
+      hours: '1.37',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Alpe Cimbra draws it: from Bosentino up to the Madonna del Feles and Castel Vigolo, down into Vigolo Vattaro and back across the fields (4.5 km, 1:22 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the church of San Giuseppe in the centre of Bosentino, on the Altopiano della Vigolana, 3.2 km above the Calceranica roundabout; there is more parking by the commune sports hall. Trentino Trasporti bus 303 runs from Trento to Bosentino.",
+        "sequence": "From the car park by the church follow the signs for the sanctuary of the Madonna del Feles along the Via Crucis: in a little under half an hour you reach the little church that looks out over the Altopiano della Vigolana. The road, now gravel, goes on to Castel Vigolo nearby, a private home that cannot be visited. Walk on below the castle walls and down through a chestnut wood, then along Via al Castello towards the village of Vigolo Vattaro, past the playground on the right. Go on gently downhill to the junction with Via 21 Aprile and turn left there; at the junction with Via Canaletta turn left again onto the paved road that runs gently across the fields back into Bosentino, closing the loop.",
+        "switches": "The church of San Giuseppe in Bosentino; the Via Crucis up to the Madonna del Feles; the gravel road to Castel Vigolo; below the castle walls and down through the chestnut wood; Via al Castello into Vigolo Vattaro, past the playground; left at Via 21 Aprile; left again at Via Canaletta onto the paved road back across the fields to Bosentino.",
+        "sources": [
+          {
+            "label": "APT Alpe Cimbra, Da Bosentino a Castel Vigolo (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/38118346",
+            "authority": "Azienda per il Turismo Alpe Cimbra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A route-33 signpost for the Madonna del Feles, Castel Vigolo and Bosentino, on the lane up to the sanctuary, on the walk (giubar on Mapillary, CC BY-SA 4.0), 1 June 2025, 3 m from the line.",
+        route: "Official loop of 4.5 km from The car park by the church of San Giuseppe in Bosentino, as APT Alpe Cimbra on Outdooractive publishes it; the stored line is drawn on 27 OSM ways along the published line, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "No route number on the board’s page: the signs for the Santuario Madonna del Feles along the Via Crucis from Bosentino, the gravel road to Castel Vigolo, Via al Castello into Vigolo Vattaro and the paved road by Via Canaletta back to Bosentino.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.1, km 0.1, km 1.1 (OSM nodes 2407324594, 6852267339, 8733974661, 2412292845).",
+        elevation: "Official: 4.5 km, 131 m up and down, 1:22 h, Facile, between 674 m and 804 m (APT Alpe Cimbra on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Alpe Cimbra, “Da Bosentino a Castel Vigolo” (Outdooractive tour 38118346, with figures, directions and line)",
+          "Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (DCC 24 of 8 June 2017), Art. 6 c.2 a: dogs on a lead along streets and other public places, at most 1.5 m in urban areas and places open to the public; dogs barred from children’s play areas and sports areas",
+          "Roads: about 3.9 km of quiet paved lanes (87% of the walk), allowed for this flat winter walk on the owner’s call of 4 December 2026; no tertiary or bigger road",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk is mostly on quiet paved lanes (about 3.9 km) in and between Bosentino and Vigolo Vattaro, open to local cars: keep your dog on a short lead there","Since the 2018 Vaia storm the board asks walkers to follow the signs on the ground for detours and danger areas","The Altopiano della Vigolana’s dog regulation keeps dogs out of children’s play areas, like the playgrounds in Bosentino and Vigolo Vattaro beside the route"],
+      terrainType: "Mostly quiet paved lanes, with a gravel road and a short woodland path",
+      shadeDescription: "Mostly open and sunny; some shade in the chestnut wood below Castel Vigolo and at the picnic tables by the castle and the sanctuary.",
+      terrainDescription: "A pleasant, gentle loop for families, even with a pushchair, mostly on quiet paved lanes between the villages of Bosentino and Vigolo Vattaro on the Altopiano della Vigolana. It climbs the Via Crucis to the little sanctuary of the Madonna del Feles, which looks out over the plateau, passes below the walls of Castel Vigolo, a private home, with a view over the saddle of Vigolo Vattaro, and comes back across the fields. It gets the sun all the way, which makes it pleasant on fine days in early spring and late autumn, and in winter when the lanes are clear.",
+      waterDescription: "The page names no fountain; OSM maps drinking water by the church in Bosentino at the start, by the Madonna del Feles and in Vigolo Vattaro. There are picnic tables and shaded benches near Castel Vigolo and the sanctuary. Bring a bowl for your dog.",
+      dogNotes: "The walk is mostly on quiet paved lanes, open to local cars: keep your dog on a short lead there. The Altopiano della Vigolana’s dog regulation requires a lead on streets and in public places, at most 1.5 m in urban areas and places open to the public.",
+      tips: "Park by the church in Bosentino or come by bus 303 from Trento: 4.5 km and 131 m of climb, about 1 h 22 as the board lists. Sunny all the way and open all year, a good short walk for a fine winter or spring day; bring a picnic for the tables by the castle or the sanctuary.",
+      sourceLinks: [
+        { label: "APT Alpe Cimbra, Da Bosentino a Castel Vigolo (Outdooractive)", url: "https://www.outdooractive.com/it/r/38118346" },
+        { label: "Comune di Altopiano della Vigolana, Regolamento per la detenzione, conduzione e circolazione dei cani (PDF), Art. 6", url: "https://www.comune.vigolana.tn.it/content/download/1288/26896/1/Regolamento%2Bdetenzione%2B%2C%2Bconduz.%2Be%2Bcirc.%2BCANI.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.002703, lng: 11.225166, label: "The car park by the church of San Giuseppe in Bosentino, the published start" },
+      desc: "A short, sunny loop from Bosentino on the Altopiano della Vigolana, mostly on quiet paved lanes, up the Via Crucis to the Madonna del Feles, past Castel Vigolo and back across the fields from Vigolo Vattaro. 4.5 km, about 1 h 22, open all year."
     }
   };
 

@@ -1923,6 +1923,14 @@ function renderTrail(t){
   // `elevation` field for ascent is more trustworthy, and since every trail
   // here is a loop (same start/end point), descent is the same figure, // net elevation change over a full loop is ~0 by definition.
   // Facts live inside the dark hero now, one place, no duplicates.
+  // One plain line icon per fact; CSS shows them on wide screens only.
+  const FACT_ICON = path => '<svg class="f-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + path + '</svg>';
+  const FACT_ICONS = {
+    distance: FACT_ICON('<path d="M4 19c4-1 3-7 8-8s4-6 8-7"/><circle cx="4" cy="19" r="1.5"/><circle cx="20" cy="4" r="1.5"/>'),
+    time: FACT_ICON('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>'),
+    climb: FACT_ICON('<path d="M3 19l6-9 4 5 3-4 5 8z"/>'),
+    steepness: FACT_ICON('<path d="M3 20L21 6v14z"/>'),
+  };
   (function(){
     const factsEl = document.getElementById('trailFacts');
     if(!factsEl) return;
@@ -1966,7 +1974,8 @@ function renderTrail(t){
       [leg ? tx('Not given') : (shown.hours ? `${back ? '≈ ' : ''}${compactHours(shown.hours)}` : null), tx('Time')],
       [shown.elevation == null ? null : `${leg ? '≈ ' : ''}${num(shown.elevation)} m`, back ? routeLabel('trail.fact.ascentBack', 'Up, same down') : tx('Climb')],
       [steepness || null, tx('Steepness')],
-    ].filter(([val]) => !/null|undefined/.test(val)); // hide facts the data honestly lacks
+    ].map((fact, i) => fact.concat(['distance', 'time', 'climb', 'steepness'][i]))
+      .filter(([val]) => !/null|undefined/.test(val)); // hide facts the data honestly lacks
     // The elevation card's climb follows the view too.
     const climbReadout = document.getElementById('tdElevClimb');
     if(oneWay && climbReadout && shown.elevation != null){
@@ -1983,8 +1992,8 @@ function renderTrail(t){
     factsEl.innerHTML =
       '<span class="f match" id="statMatch" hidden><a class="td2-match-link" id="statMatchLink" href="how-scoring-works.html"><b id="statMatchVal"></b><span id="statMatchSub"></span></a></span>'
       + multiDayCell
-      + facts.map(([val, label]) =>
-        `<span class="f"><b>${val}</b><span>${label}</span></span>`).join('');
+      + facts.map(([val, label, key]) =>
+        `<span class="f">${FACT_ICONS[key] || ''}<b>${val}</b><span>${label}</span></span>`).join('');
     statMatch = document.getElementById('statMatch');
     statMatchLink = document.getElementById('statMatchLink');
     statMatchVal = document.getElementById('statMatchVal');
@@ -3078,6 +3087,12 @@ function renderTrail(t){
     // The words live in its label, so a screen reader still hears Save/Saved.
     saveBtn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="' + (isFav ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>';
     const saveLabel = isFav ? tx('Saved') : tx('Save');
+    // Wide screens show the word beside the heart (option B, 4 Dec).
+    const saveWord = document.createElement('span');
+    saveWord.className = 'td2-save-word';
+    saveWord.setAttribute('aria-hidden', 'true');
+    saveWord.textContent = saveLabel;
+    saveBtn.appendChild(saveWord);
     saveBtn.setAttribute('aria-label', saveLabel);
     saveBtn.setAttribute('aria-pressed', String(!!isFav));
     saveBtn.title = saveLabel;

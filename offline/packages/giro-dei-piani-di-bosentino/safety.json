@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "trailId": "giro-dei-piani-di-bosentino",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.8,
+    "ascentM": 540,
+    "highestPointM": 1053,
+    "expectedDuration": "4 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 46.002329,
+    "lng": 11.223611,
+    "label": "The church of San Giuseppe in Bosentino, the published start, with parking near the church and the commune hall"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0018805,
+      "lng": 11.2248404,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0012587,
+      "lng": 11.2225489,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.001923,
+      "lng": 11.2224397,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0034688,
+      "lng": 11.227499,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0068985,
+      "lng": 11.2279145,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0051162,
+      "lng": 11.1996244,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0048602,
+      "lng": 11.1982887,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0055547,
+      "lng": 11.2064987,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0055757,
+      "lng": 11.2121451,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 6 km are on paved lanes and village streets in Bosentino and Vigolo Vattaro: keep your dog close for traffic.",
+    "Since the 2018 Vaia storm the board asks walkers to follow the signs on the ground for detours and danger areas.",
+    "Mountain bikers use the same gravel roads: keep your dog close when they pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Piani di Bosentino loop": "Il giro dei Piani di Bosentino",
+    "The church of San Giuseppe in Bosentino, the published start, with parking near the church and the commune hall": "La chiesa di San Giuseppe a Bosentino, la partenza ufficiale, con parcheggio vicino alla chiesa e al palazzetto comunale",
+    "About 6 km are on paved lanes and village streets in Bosentino and Vigolo Vattaro: keep your dog close for traffic.": "Circa 6 km sono su stradine asfaltate e vie di paese a Bosentino e a Vigolo Vattaro: tieni il cane vicino per il traffico.",
+    "Since the 2018 Vaia storm the board asks walkers to follow the signs on the ground for detours and danger areas.": "Dopo la tempesta Vaia del 2018 l’APT chiede di seguire i cartelli sul posto per variazioni di percorso e aree pericolose.",
+    "Mountain bikers use the same gravel roads: keep your dog close when they pass.": "Sulle stesse strade sterrate passano le mountain bike: tieni il cane vicino quando arrivano."
+  }
+}

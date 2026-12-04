@@ -95,6 +95,11 @@
     if(pct > 0) lastOpenPct = pct;
     var list = listEl();
     if(!list || !active) return;
+    if(flowLayout()){
+      list.style.removeProperty('height');
+      list.classList.remove('mhome-sheet-hidden');
+      return;
+    }
     var h = Math.round(Math.max(handleH(), availH() * pct));
     // The sheet sits on the real bottom edge now, so the home-indicator
     // inset rides on top of the snap height.
@@ -104,6 +109,58 @@
     document.body.style.setProperty('--mhome-sheet', h + 'px');
   }
 
+  // The website is one scrolling page on phones: no sliding list, and the
+  // place and the day lead the chip row instead of sitting in the title.
+  // The app keeps the map with the list sliding over it.
+  function flowLayout(){
+    return !document.documentElement.classList.contains('orma-app');
+  }
+
+  function placeHeadChips(){
+    var host = document.getElementById('liToolbarGreeting');
+    var chips = document.getElementById('liChips');
+    if(!host || !chips) return;
+    var row = document.getElementById('liChipScroll');
+    var head = document.getElementById('liHeadChips');
+    if(active && flowLayout()){
+      if(!row){
+        row = document.createElement('div');
+        row.id = 'liChipScroll';
+        row.className = 'li-chipscroll';
+        head = document.createElement('span');
+        head.id = 'liHeadChips';
+        head.className = 'li-headchips';
+        chips.parentNode.insertBefore(row, chips);
+        row.appendChild(head);
+        row.appendChild(chips);
+      }
+      var fresh = host.querySelectorAll('[data-li-head]');
+      if(fresh.length){
+        head.textContent = '';
+        Array.prototype.forEach.call(fresh, function(button){ head.appendChild(button); });
+        var title = host.textContent.trim();
+        if(host.textContent !== title) host.textContent = title;
+      }
+    } else if(row){
+      if(head){
+        Array.prototype.slice.call(head.children).forEach(function(button){
+          host.appendChild(document.createTextNode(' '));
+          host.appendChild(button);
+        });
+      }
+      row.parentNode.insertBefore(chips, row);
+      row.parentNode.removeChild(row);
+    }
+  }
+
+  var headWatch = null;
+  function watchHeadline(){
+    var host = document.getElementById('liToolbarGreeting');
+    if(headWatch || !host || typeof MutationObserver !== 'function') return;
+    headWatch = new MutationObserver(function(){ if(active) placeHeadChips(); });
+    headWatch.observe(host, { childList:true });
+  }
+
   function toggleSheet(){
     setSheet(sheetPct === 0 ? lastOpenPct : 0);
   }
@@ -111,6 +168,7 @@
   // "See on map" on a trail card: drop the sheet to its low snap so the
   // focused route is actually visible.
   window.addEventListener('dolopaws-map-focus', function(){
+    if(active && flowLayout()){ window.scrollTo(0, 0); return; }
     if(active && sheetPct > SNAPS[1]) setSheet(SNAPS[1]);
   });
 
@@ -166,6 +224,8 @@
     ensureUi();
     placeAccountWrap(true);
     document.body.classList.add('mhome-active');
+    watchHeadline();
+    placeHeadChips();
     window.dispatchEvent(new CustomEvent('dolopaws-mobile-layout-change'));
     window.scrollTo(0, 0);
     // classList.add applies synchronously, so measuring right away is safe;
@@ -184,6 +244,7 @@
     active = false;
     placeAccountWrap(false);
     document.body.classList.remove('mhome-active');
+    placeHeadChips();
     window.dispatchEvent(new CustomEvent('dolopaws-mobile-layout-change'));
     document.body.style.removeProperty('--mhome-top');
     document.body.style.removeProperty('--mhome-tabs');

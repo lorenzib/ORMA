@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "forte-belvedere-strada-nuova-val-d-astico",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 499,
+    "highestPointM": 1206,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 45.922977,
+    "lng": 11.287787,
+    "label": "The square by Forte Belvedere Gschwent (Lavarone), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Almost all the walk, about 4.8 km, is a mountain path (T2): it needs sure footing for you and your dog.",
+    "The Strada Nuova is cut into the rock above drops into the Val d’Astico: keep your dog close at the edge.",
+    "The Sentiero di Fondo Grande is steep, with tight bends: watch your dog’s footing; the whole climb of about 500 m comes on the way back.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Forte Belvedere down the Strada Nuova above the Val d’Astico": "Dal Forte Belvedere per la Strada Nuova sopra la Val d’Astico",
+    "The square by Forte Belvedere Gschwent (Lavarone), the published start": "Il piazzale del Forte Belvedere Gschwent (Lavarone), la partenza ufficiale",
+    "Almost all the walk, about 4.8 km, is a mountain path (T2): it needs sure footing for you and your dog.": "Quasi tutto il percorso, circa 4,8 km, è un sentiero di montagna (T2): serve passo sicuro, per te e per il cane.",
+    "The Strada Nuova is cut into the rock above drops into the Val d’Astico: keep your dog close at the edge.": "La Strada Nuova è scavata nella roccia sopra i salti verso la Val d’Astico: tieni il cane vicino sul bordo.",
+    "The Sentiero di Fondo Grande is steep, with tight bends: watch your dog’s footing; the whole climb of about 500 m comes on the way back.": "Il Sentiero di Fondo Grande è ripido, con strette svolte: attenzione a dove mette le zampe il cane; tutta la salita, circa 500 m, è al ritorno."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bosentino-castel-vigolo",
+  "distanceKm": 4.5,
+  "ascentM": 131,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 721
+    },
+    {
+      "km": 0.3,
+      "elev": 741
+    },
+    {
+      "km": 0.7,
+      "elev": 729
+    },
+    {
+      "km": 1.1,
+      "elev": 744
+    },
+    {
+      "km": 1.4,
+      "elev": 793
+    },
+    {
+      "km": 1.7,
+      "elev": 774
+    },
+    {
+      "km": 2.1,
+      "elev": 740
+    },
+    {
+      "km": 2.4,
+      "elev": 716
+    },
+    {
+      "km": 2.8,
+      "elev": 703
+    },
+    {
+      "km": 3.1,
+      "elev": 691
+    },
+    {
+      "km": 3.4,
+      "elev": 697
+    },
+    {
+      "km": 3.8,
+      "elev": 706
+    },
+    {
+      "km": 4.1,
+      "elev": 691
+    },
+    {
+      "km": 4.5,
+      "elev": 721
+    }
+  ]
+}

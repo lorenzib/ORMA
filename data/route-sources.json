@@ -6153,6 +6153,94 @@
       "quote": "Distanza 10,2 km · Durata 3:35 h · Salita 249 m · Discesa 244 m · Difficoltà Facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-04T15:00:00.000Z"
+    },
+    "villach-hundsmarhof": {
+      "url": "https://www.outdooractive.com/de/r/1485828",
+      "publisher": "Region Villach Tourismus GmbH (on Outdooractive)",
+      "name": "Hundsmarhof",
+      "quote": "Leicht · Strecke 5,5 km · Dauer 2:45 h · Aufstieg 160 hm · Abstieg 230 hm · Beste Jahreszeit Jan–Dez · “Der Hundsmarhof hat auch im Winter geöffnet.” · “Der Rückweg erfolgt über dieselbe Route.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T18:00:00.000Z"
+    },
+    "villach-warmbad-birkenhain": {
+      "url": "https://www.outdooractive.com/de/r/55245379",
+      "publisher": "Region Villach Tourismus GmbH (on Outdooractive)",
+      "name": "Warmbad - Birkenhainrunde",
+      "quote": "Leicht · Strecke 3,3 km · Dauer 1:00 h · Aufstieg 38 hm · Abstieg 38 hm · Beste Jahreszeit Jan–Dez · “Die Runde durch das Kurgebiet von Warmbad besticht durch die leichte Erreichbarkeit, die vielfältigen Themen am Rande des Weges und dem leichten Streckenverlauf auf durchgängig geräumten Wegen.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T18:00:00.000Z"
+    },
+    "villach-warmbad-archaeology-trail": {
+      "url": "https://www.outdooractive.com/de/r/15591719",
+      "publisher": "Region Villach Tourismus GmbH (on Outdooractive)",
+      "name": "Archäologie Pfad Warmbad",
+      "quote": "Leicht · Strecke 6 km · Dauer 1:53 h · Aufstieg 202 hm · Abstieg 196 hm · Beste Jahreszeit Jan–Dez · “Die Wegführung ist einfach und für Jung und Alt leicht zu bewältigen.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T18:00:00.000Z"
+    },
+    "faak-burgarena-finkenstein": {
+      "url": "https://www.outdooractive.com/de/r/2883210",
+      "publisher": "Region Villach Tourismus GmbH (on Outdooractive)",
+      "name": "Burgarena Finkenstein",
+      "quote": "Mittel · T2 · Strecke 13,3 km · Dauer 3:45 h · Aufstieg 355 hm · Abstieg 355 hm · Beste Jahreszeit Jan–Dez · “Mittlere Wanderung - rund um den Kanzianiberg auf dem Wasserweg zur Burgruine Finkenstein”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T18:00:00.000Z"
+    },
+    "limone-cascata-di-sopino": {
+      "url": "https://www.outdooractive.com/it/r/800216402",
+      "publisher": "Visit Limone sul Garda (Consorzio Turistico Limonese, the town tourist office, on Outdooractive)",
+      "name": "Cascata di Sopino",
+      "quote": "Distanza 3,2 km · Durata 1:10 h · Salita 99 m · Discesa 99 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T17:00:00.000Z"
+    },
+    "gionghi-baita-belem-belvedere": {
+      "url": "https://www.outdooractive.com/it/r/24350940",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "SAT / E223 – Gionghi – Malga Belem – Belvedere",
+      "quote": "Facile · Distanza 3,2 km · Durata 1:09 h · Salita 253 m · Discesa 2 m · Punto più alto 1.426 m · Punto più basso 1.173 m · “eccezionale balcone che si apre sul paesaggio della Valsugana”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T14:00:00.000Z"
+    },
+    "serrada-forra-del-lupo-forte-dosso-delle-somme": {
+      "url": "https://www.outdooractive.com/it/r/24367931",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "SAT / E137 – Serrada – Forra del Lupo – Forte Dosso delle Somme",
+      "quote": "Media · Distanza 3,8 km · Durata 1:40 h · Salita 420 m · Discesa 17 m · Punto più alto 1.661 m · Punto più basso 1.241 m · “Il tracciato ripercorre le trincee scavate dagli austro-ungarici”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T14:00:00.000Z"
+    },
+    "forte-belvedere-strada-nuova-val-d-astico": {
+      "url": "https://www.outdooractive.com/it/r/24373652",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "SAT / E297 – Forte Belvedere Gschwent – Pedemonte",
+      "quote": "Media · Distanza 2,5 km · Durata 1:08 h · Salita 55 m · Discesa 444 m · Punto più alto 1.177 m · Punto più basso 789 m · “La via scavata nella roccia e sorretta in molti punti da alte mura di pietra”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T14:00:00.000Z"
+    },
+    "giro-dei-piani-di-bosentino": {
+      "url": "https://www.outdooractive.com/it/r/37986374",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "I Piani di Bosentino 33",
+      "quote": "Media · Distanza 14,8 km · Durata 4:45 h · Salita 540 m · Discesa 540 m · Punto più alto 1.050 m · Punto più basso 664 m · “ampi scorci panoramici sul lago di Caldonazzo e sulla Valsugana”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T14:00:00.000Z"
+    },
+    "giro-del-tomazol-lanzino": {
+      "url": "https://www.outdooractive.com/it/r/14353036",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "6 – Giro del Tomazol",
+      "quote": "Media · Distanza 7,9 km · Durata 2:50 h · Salita 214 m · Discesa 214 m · Punto più alto 1.353 m · Punto più basso 1.149 m · “la veduta panoramica sul lago di Caldonazzo”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T14:00:00.000Z"
+    },
+    "bosentino-castel-vigolo": {
+      "url": "https://www.outdooractive.com/it/r/38118346",
+      "publisher": "Azienda per il Turismo Alpe Cimbra (on Outdooractive)",
+      "name": "Da Bosentino a Castel Vigolo",
+      "quote": "Facile · Distanza 4,5 km · Durata 1:22 h · Salita 131 m · Discesa 131 m · Punto più alto 804 m · Punto più basso 674 m · Periodo consigliato gen–dic · “gradevole anche durante le belle giornate d’inizio primavera e di tardo autunno”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T14:00:00.000Z"
     }
   }
 }

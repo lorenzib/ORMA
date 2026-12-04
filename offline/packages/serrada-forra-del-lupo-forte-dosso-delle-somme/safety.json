@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "serrada-forra-del-lupo-forte-dosso-delle-somme",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.6,
+    "ascentM": 437,
+    "highestPointM": 1611,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 45.888366,
+    "lng": 11.153636,
+    "label": "Cogola di Serrada, just past the square of Serrada at the start of the Terragnolo road, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Parts of this walk are exposed; keep your dog close and on a short lead.",
+    "Most of the path, about 6.4 km of the 7.6 km, is a mountain path (T2): it needs sure footing for you and your dog.",
+    "In the Forra del Lupo gorge and at the observation posts above it the board asks for great care, and it recommends a helmet between the rock walls: keep your dog on a short lead there.",
+    "Where the observation tunnel comes out you are suddenly on the steep slope below the fort: keep your dog on a short lead and your balance so as not to slip.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Serrada through the Forra del Lupo to Forte Dosso delle Somme": "Da Serrada per la Forra del Lupo al Forte Dosso delle Somme",
+    "Cogola di Serrada, just past the square of Serrada at the start of the Terragnolo road, the published start": "Cogola di Serrada, appena oltre la piazza di Serrada all’inizio della strada per la Val di Terragnolo, la partenza ufficiale",
+    "Most of the path, about 6.4 km of the 7.6 km, is a mountain path (T2): it needs sure footing for you and your dog.": "Gran parte del sentiero, circa 6,4 km su 7,6, è un sentiero di montagna (T2): serve passo sicuro, per te e per il cane.",
+    "In the Forra del Lupo gorge and at the observation posts above it the board asks for great care, and it recommends a helmet between the rock walls: keep your dog on a short lead there.": "Nella gola della Forra del Lupo e alle postazioni osservatorio soprastanti l’APT raccomanda molta prudenza e consiglia il caschetto tra le pareti di roccia: lì tieni il cane al guinzaglio corto.",
+    "Where the observation tunnel comes out you are suddenly on the steep slope below the fort: keep your dog on a short lead and your balance so as not to slip.": "All’uscita della galleria osservatorio ti trovi all’improvviso sul ripido versante sotto il forte: tieni il cane al guinzaglio corto e resta ben bilanciato per non scivolare."
+  }
+}

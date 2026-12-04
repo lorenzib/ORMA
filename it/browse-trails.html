@@ -329,6 +329,59 @@
     .browse-design-head .browse-dogline{margin-left:0;}
     #browseTools>.browse-search-group{flex:1 1 100%;}
   }
+
+  /* ============================================================
+     Phones (4 Dec audit): the first walk used to start more than
+     half-way down the screen and a card filled most of the rest.
+     Title and dog line share a row, the chips are one row that
+     slides sideways, List / Map sits beside the count, and a card
+     is a compact row: photo left, facts right, four to a screen.
+     ============================================================ */
+  @media(max-width:700px){
+    .browse-design-head{flex-wrap:nowrap;align-items:baseline;justify-content:space-between;gap:12px;padding-top:14px;}
+    .browse-design-head .browse-dogline{margin-left:auto;font-size:13px;text-align:right;}
+    .browse-dogline .orma-icon{display:none;}
+    .browse-primary-controls{margin:6px -16px 0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;}
+    #browseTools{display:grid;grid-auto-flow:column;grid-auto-columns:max-content;grid-template-rows:auto auto;gap:8px;align-items:center;justify-content:start;overflow-x:auto;scrollbar-width:none;padding:4px 16px;}
+    #browseTools::-webkit-scrollbar{display:none;}
+    #browseTools>.browse-search-group{grid-row:1;grid-column:1 / span 6;position:sticky;left:0;width:calc(100vw - 32px);}
+    #browseChipRow{display:contents;}
+    #browseTools>*:not(.browse-search-group),#browseChipRow>*{grid-row:2;}
+    #browseTools>#browseFiltersWrap{order:1;flex:none;}
+    #browseSeasonChip{order:2;}
+    #browseTools>.browse-area-wrap{order:3;}
+    #browseChipRow>.browse-chipmenu{order:4;}
+    #browseTools>.browse-saved-only{order:5;}
+    #browseTools .browse-chip,#browseTools #browseFiltersBtn,#browseTools>.browse-saved-only{min-height:38px;height:38px;}
+    .browse-area-panel .browse-area-controls{gap:10px;}
+    /* List / Map: a small switch on the count's own line. */
+    .browse-view-toggle{display:flex;width:max-content;margin:8px 0 8px auto;padding:3px;gap:2px;border-radius:10px;position:relative;z-index:3;}
+    .browse-view-toggle button{min-height:32px;padding:0 14px;border-radius:8px;}
+    .browse-view-toggle:has(+ .browse-explorer[data-mobile-view="list"]){margin-bottom:-40px;}
+    .browse-explorer{border:0;border-radius:0;background:none;box-shadow:none;overflow:visible;}
+    .browse-list-pane{padding:0 0 18px;background:none;}
+    .browse-list-pane .browse-results-meta{min-height:40px;margin:0 0 4px;padding-right:128px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;}
+    .browse-offseason{margin:0 0 10px;}
+    .browse-explorer[data-mobile-view="map"] .browse-map-pane{border-radius:16px;overflow:hidden;}
+    /* The compact row. */
+    .browse-list-pane .simple-grid{grid-template-columns:1fr;gap:10px;}
+    .browse-list-pane .tcard--tall{display:grid;grid-template-columns:100px minmax(0,1fr);grid-template-rows:auto auto;column-gap:12px;padding:10px;overflow:visible;}
+    .browse-list-pane .tcard--tall .tcard__photo{grid-column:1;grid-row:1 / span 2;align-self:start;width:100px;height:108px;aspect-ratio:auto;border-radius:10px;}
+    .browse-list-pane .tcard--tall .tcard__body{grid-column:2;grid-row:1;gap:4px;padding:2px 30px 0 0;}
+    .browse-list-pane .tcard--tall .tcard__verdict{order:5;margin-top:2px;}
+    .browse-list-pane .tcard--tall .tcard__name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-wrap:wrap;}
+    .browse-list-pane .tcard--tall .tcard__place{margin-top:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+    .browse-list-pane .tcard--tall .tcard__facts{gap:2px 5px;}
+    .browse-list-pane .tcard--tall .tcard__facts .orma-icon{display:none;}
+    .browse-list-pane .tcard--tall .tcard__facts>span+span::before{content:"·";margin-right:5px;color:var(--ink-soft);}
+    /* On the trail page instead: the caution sentence, and Compare (More menu). */
+    .browse-list-pane .tcard--tall .tcard__why,.browse-list-pane .tcard--tall .browse-card-compare,
+    .browse-list-pane .tcard--tall .browse-season--best{display:none;}
+    .browse-list-pane .tcard--tall .tcard__foot{grid-column:2;grid-row:2;padding:6px 0 0;border-top:0;}
+    .browse-list-pane .tcard--tall .tcard__foot:not(:has(.tcard__chips>:not(.browse-season--best))){display:none;}
+    .browse-list-pane .tcard--tall .browse-card-save{top:4px;right:4px;left:auto;width:40px;height:40px;background:none;box-shadow:none;}
+    .browse-list-pane .tcard--tall .browse-card-save[aria-pressed="true"]{background:none;color:var(--safety-stop,#B5473A);}
+  }
 </style>
 <link rel="stylesheet" href="/geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="/discovery-filters.css">
@@ -620,10 +673,14 @@
 <a href="/it/trails/fort-mitterberg-helmhanghuette.html" style="display:block;color:inherit;">Fort Mitterberg – Helmhanghütte</a>
 <a href="/it/trails/forte-delle-benne-levico-terme.html" style="display:block;color:inherit;">Forte delle Benne sopra Levico Terme</a>
 <a href="/it/trails/forte-strino-malga-verniana-saviana.html" style="display:block;color:inherit;">Da Forte Strino a Malga Verniana e Malga Saviana</a>
+<a href="/it/trails/bosentino-castel-vigolo.html" style="display:block;color:inherit;">Da Bosentino a Castel Vigolo</a>
+<a href="/it/trails/forte-belvedere-strada-nuova-val-d-astico.html" style="display:block;color:inherit;">Dal Forte Belvedere per la Strada Nuova sopra la Val d’Astico</a>
+<a href="/it/trails/gionghi-baita-belem-belvedere.html" style="display:block;color:inherit;">Da Gionghi per i boschi di Belém al Belvedere</a>
 <a href="/it/trails/masi-di-cavalese-malga-salanzada-cascata-di-cavalese.html" style="display:block;color:inherit;">Da Masi di Cavalese alla Cascata di Cavalese per Malga Salanzada</a>
 <a href="/it/trails/nosellari-lago-di-lavarone.html" style="display:block;color:inherit;">Da Nosellari al Lago di Lavarone</a>
 <a href="/it/trails/forte-sommo-alto-passo-sommo.html" style="display:block;color:inherit;">Da Passo Sommo al Forte Sommo Alto</a>
 <a href="/it/trails/raas-to-raiermoos-biotope.html" style="display:block;color:inherit;">Da Raas al biotopo Raiermoos</a>
+<a href="/it/trails/serrada-forra-del-lupo-forte-dosso-delle-somme.html" style="display:block;color:inherit;">Da Serrada per la Forra del Lupo al Forte Dosso delle Somme</a>
 <a href="/it/trails/st-sigmund-kiens-issinger-weiher-and-back.html" style="display:block;color:inherit;">Da San Sigismondo al Lago d’Issengo</a>
 <a href="/it/trails/lake-carezza-to-haeusler-sam-hut.html" style="display:block;color:inherit;">Dal Lago di Carezza alla Baita Häusler Sam</a>
 <a href="/it/trails/lake-carezza-to-haeusler-sam-hut-winter.html" style="display:block;color:inherit;">Dal Lago di Carezza alla Baita Häusler Sam d’inverno</a>
@@ -916,6 +973,7 @@
 <a href="/it/trails/percorso-forra-del-lupo-da-zencheri.html" style="display:block;color:inherit;">Il percorso della Forra del Lupo da Zencheri</a>
 <a href="/it/trails/monte-brione-forts-riva-del-garda.html" style="display:block;color:inherit;">I forti del Monte Brione sopra Riva del Garda</a>
 <a href="/it/trails/gais-waalweg-loop.html" style="display:block;color:inherit;">Anello del sentiero della roggia di Gais</a>
+<a href="/it/trails/giro-del-tomazol-lanzino.html" style="display:block;color:inherit;">Il Giro del Tomazol da Lanzino</a>
 <a href="/it/trails/eremo-e-lago-di-san-colombano.html" style="display:block;color:inherit;">Eremo e Lago di San Colombano</a>
 <a href="/it/trails/nova-levante-jocher-farm-loop.html" style="display:block;color:inherit;">L’anello del maso Jocher sopra Nova Levante</a>
 <a href="/it/trails/kienberg-legends-loop.html" style="display:block;color:inherit;">Anello delle leggende del Kienberg</a>
@@ -925,6 +983,7 @@
 <a href="/it/trails/altopiano-di-vezzena-anello-del-verle.html" style="display:block;color:inherit;">Giro delle malghe attorno al Verle sull’Altopiano di Vezzena</a>
 <a href="/it/trails/alta-val-calamento-malga-cagnon.html" style="display:block;color:inherit;">Le malghe dell’alta Val Calamento, da Malga Valtrighetta</a>
 <a href="/it/trails/lungo-la-storia-del-baldo-da-polsa.html" style="display:block;color:inherit;">Lungo la storia del Baldo da Polsa: Corno della Paura e Monte Vignola</a>
+<a href="/it/trails/giro-dei-piani-di-bosentino.html" style="display:block;color:inherit;">Il giro dei Piani di Bosentino</a>
 <a href="/it/trails/frommer-alm-piazza-walther-mountain-cinema.html" style="display:block;color:inherit;">Il cinema di montagna Piazza Walther dalla Malga Frommer</a>
 <a href="/it/trails/anello-pomarolo-savignano.html" style="display:block;color:inherit;">L’anello Pomarolo–Savignano</a>
 <a href="/it/trails/riserva-naturale-fontanazzo-selva-di-grigno.html" style="display:block;color:inherit;">Gli stagni della Riserva naturale del Fontanazzo a Selva di Grigno</a>
@@ -1106,6 +1165,7 @@
 <a href="/it/trails/piramidi-di-zone-riserva-naturale.html" style="display:block;color:inherit;">Le Piramidi di Zone</a>
 <a href="/it/trails/lago-d-idro-lakeside-path-idro-to-rocca-d-anfo.html" style="display:block;color:inherit;">La ciclopedonale del Lago d’Idro da Idro alla Rocca d’Anfo</a>
 <a href="/it/trails/limone-sentiero-del-sole-ciclopedonale.html" style="display:block;color:inherit;">Il Sentiero del Sole e la ciclopedonale sul Garda a Limone</a>
+<a href="/it/trails/limone-cascata-di-sopino.html" style="display:block;color:inherit;">La cascata di Sopino dal lungolago di Limone sul Garda</a>
 <a href="/it/trails/santuario-di-montecastello-tignale.html" style="display:block;color:inherit;">Anello del santuario di Montecastello, Tignale</a>
 <a href="/it/trails/val-brandet-sant-antonio-corteno-golgi.html" style="display:block;color:inherit;">Val Brandet da Sant’Antonio, andata e ritorno</a>
 <a href="/it/trails/valle-delle-cartiere-toscolano-maderno.html" style="display:block;color:inherit;">Nella Valle delle Cartiere, Toscolano Maderno, andata e ritorno</a>
@@ -1223,6 +1283,8 @@
 <a href="/it/trails/naggler-alm-climb-weissensee.html" style="display:block;color:inherit;">Salita alla Naggler Alm, Weissensee</a>
 <a href="/it/trails/ederplan-runde-vom-parkplatz-stronach.html" style="display:block;color:inherit;">Giro dell’Ederplan da Stronach</a>
 <a href="/it/trails/franz-josephs-hoehe-loop-weissensee.html" style="display:block;color:inherit;">Anello della Franz-Josephs-Höhe, Weissensee</a>
+<a href="/it/trails/burgarena-finkenstein.html" style="display:block;color:inherit;">Da Faak intorno al Kanzianiberg ai ruderi del castello di Finkenstein</a>
+<a href="/it/trails/hundsmarhof.html" style="display:block;color:inherit;">Da Heiligengeist all’Hundsmarhof</a>
 <a href="/it/trails/w18-winterwanderung-schlagweg-rauthgatter-wildmoos.html" style="display:block;color:inherit;">Da Ostbach per il Muggenmoos fino alla Wildmoosalm</a>
 <a href="/it/trails/wanderung-zum-hochleithenkopf.html" style="display:block;color:inherit;">Da Seefeld oltre il Wildsee fino all’Hochleithenkopf</a>
 <a href="/it/trails/gailweg-maria-luggau.html" style="display:block;color:inherit;">Passeggiata lungo il Gail, Maria Luggau</a>
@@ -1243,10 +1305,12 @@
 <a href="/it/trails/slow-trail-weissensee.html" style="display:block;color:inherit;">Slow Trail Weissensee</a>
 <a href="/it/trails/st-nikolaus-church-walk-matrei.html" style="display:block;color:inherit;">Passeggiata alla chiesa di St. Nikolaus, Matrei</a>
 <a href="/it/trails/techendorf-kreuzwirt-walk-weissensee.html" style="display:block;color:inherit;">Da Techendorf al Kreuzwirt, Weissensee</a>
+<a href="/it/trails/warmbad-birkenhainrunde.html" style="display:block;color:inherit;">L’anello del Birkenhain a Warmbad</a>
 <a href="/it/trails/alpbacher-heimatweg.html" style="display:block;color:inherit;">L’anello dell’Heimatweg intorno ad Alpbach</a>
 <a href="/it/trails/w33-winterrundwanderung-hoelltal.html" style="display:block;color:inherit;">L’anello panoramico dell’Hölltal sopra Reith</a>
 <a href="/it/trails/kultour-burgenweg-alpbachtal.html" style="display:block;color:inherit;">L’anello dei castelli KulTour da Rattenberg</a>
 <a href="/it/trails/passo-stalle-vogelgrand.html" style="display:block;color:inherit;">Il Vogelgrand dal Passo Stalle</a>
+<a href="/it/trails/archaeologie-pfad-warmbad.html" style="display:block;color:inherit;">Il sentiero archeologico di Warmbad sul Tscheltschnigkogel</a>
 <a href="/it/trails/baumkirchner-tal-leichte-wanderung.html" style="display:block;color:inherit;">Attraverso il Baumkirchner Tal</a>
 <a href="/it/trails/wanderung-zur-haemmermoosalm.html" style="display:block;color:inherit;">Escursione alla Hämmermoosalm</a>
 <a href="/it/trails/zum-obernbergersee.html" style="display:block;color:inherit;">Al lago Obernberger See</a>
