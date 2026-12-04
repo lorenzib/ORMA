@@ -20,7 +20,13 @@
 const fs = require('fs');
 const path = require('path');
 
-const OVERPASS = 'https://overpass-api.de/api/interpreter';
+// The main server first, then the mirrors the other map scripts use: one of
+// them is usually up when another is busy.
+const OVERPASS = [
+  'https://overpass-api.de/api/interpreter',
+  'https://overpass.kumi.systems/api/interpreter',
+  'https://overpass.private.coffee/api/interpreter',
+];
 
 /**
  * How far a walk can be from the town and still be worth offering. The search
@@ -29,12 +35,36 @@ const OVERPASS = 'https://overpass-api.de/api/interpreter';
  */
 const REACH_KM = 40;
 
-// The two regions ORMA covers, with enough margin that a town an hour's drive
-// outside the trail area still appears -- that is exactly where people stay.
-const AREAS = [
-  { region:'dolomites', country:'IT', bbox:{ south:45.60, west:10.30, north:47.15, east:12.95 } },
-  { region:'savoy', country:'FR', bbox:{ south:44.90, west:5.40, north:46.50, east:7.30 } },
-];
+// Every region ORMA covers, as the box around its walks plus enough margin
+// that a town an hour's drive outside still appears -- that is exactly where
+// people stay (Alassio for the Ligurian hills, Bolzano for the Dolomites).
+const MARGIN_DEG = 0.4;
+
+function regionCountries() {
+  const vm = require('vm');
+  const context = { window: {} };
+  vm.createContext(context);
+  vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'regions-config.js'), 'utf8'), context);
+  const regions = (context.window.DoloPawsRegions && context.window.DoloPawsRegions.REGIONS) || {};
+  return Object.fromEntries(Object.entries(regions).map(([id, config]) => [id, config.countryCode]));
+}
+
+function areasFromWalks(points) {
+  const boxes = new Map();
+  points.forEach(([lat, lng, region]) => {
+    const box = boxes.get(region) || { south: lat, west: lng, north: lat, east: lng };
+    box.south = Math.min(box.south, lat); box.north = Math.max(box.north, lat);
+    box.west = Math.min(box.west, lng); box.east = Math.max(box.east, lng);
+    boxes.set(region, box);
+  });
+  return Array.from(boxes, ([region, box]) => ({
+    region,
+    bbox: {
+      south: +(box.south - MARGIN_DEG).toFixed(2), west: +(box.west - MARGIN_DEG).toFixed(2),
+      north: +(box.north + MARGIN_DEG).toFixed(2), east: +(box.east + MARGIN_DEG).toFixed(2),
+    },
+  }));
+}
 
 /** Bilingual places carry both names; the search should match either. */
 function namesFor(tags) {
@@ -56,10 +86,12 @@ const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
  * can run and one they have to babysit.
  */
 async function queryOverpass(query, attempt = 1) {
-  const MAX_ATTEMPTS = 4;
+  const MAX_ATTEMPTS = 6;
+  // Every other try goes back to the main server, the one most often up.
+  const server = attempt % 2 ? OVERPASS[0] : OVERPASS[1 + ((attempt / 2 - 1) % (OVERPASS.length - 1))];
   let response;
   try {
-    response = await fetch(OVERPASS, {
+    response = await fetch(server, {
       method:'POST',
       headers:{ 'Content-Type':'application/x-www-form-urlencoded', 'User-Agent':'ORMA/1.0 (towns)' },
       body:new URLSearchParams({ data:query }).toString(),
@@ -70,14 +102,23 @@ async function queryOverpass(query, attempt = 1) {
     await sleep(attempt * 15000);
     return queryOverpass(query, attempt + 1);
   }
-  if (response.status === 429 || response.status === 504) {
+  if ([429, 502, 503, 504, 509].includes(response.status)) {
     if (attempt >= MAX_ATTEMPTS) throw new Error(`Overpass ${response.status} after ${attempt} attempts`);
     process.stdout.write(`(${response.status}, retrying) `);
     await sleep(attempt * 15000);
     return queryOverpass(query, attempt + 1);
   }
   if (!response.ok) throw new Error(`Overpass ${response.status}`);
-  return response.json();
+  // A busy mirror can answer 200 with an XML error page instead of JSON.
+  const text = await response.text();
+  try {
+    return JSON.parse(text);
+  } catch (error) {
+    if (attempt >= MAX_ATTEMPTS) throw new Error(`Overpass sent no JSON after ${attempt} attempts`);
+    process.stdout.write(`(not JSON, retrying) `);
+    await sleep(attempt * 15000);
+    return queryOverpass(query, attempt + 1);
+  }
 }
 
 async function fetchArea(area) {
@@ -97,8 +138,6 @@ async function fetchArea(area) {
       lat:Number(node.lat.toFixed(4)),
       lng:Number(node.lon.toFixed(4)),
       population:Number.parseInt(node.tags.population, 10) || null,
-      region:area.region,
-      country:area.country,
     }));
 }
 
@@ -136,32 +175,52 @@ function trailPoints() {
     }
     if (end < 0) continue;
     JSON.parse(source.slice(open, end)).forEach(trail => {
-      if (Number.isFinite(trail.lat) && Number.isFinite(trail.lng)) points.push([trail.lat, trail.lng]);
+      // The walk's start where it has one: that is where a visitor drives to.
+      const start = trail.startPoint && Number.isFinite(trail.startPoint.lat) ? [trail.startPoint.lat, trail.startPoint.lng]
+        : Array.isArray(trail.path) && Array.isArray(trail.path[0]) ? trail.path[0]
+        : [trail.lat, trail.lng];
+      const region = file.replace(/-trails\.js$/, '');
+      if (Number.isFinite(start[0]) && Number.isFinite(start[1])) points.push([start[0], start[1], region]);
     });
   }
   return points;
 }
 
 async function main() {
-  const towns = [];
-  for (const area of AREAS) {
+  const points = trailPoints();
+  if (!points.length) throw new Error('No trail coordinates found; refusing to write an unfiltered list');
+  const countries = regionCountries();
+  const byId = new Map();
+  for (const area of areasFromWalks(points)) {
     process.stdout.write(`[towns] ${area.region}… `);
-    const found = await fetchArea(area);
+    // A region already fetched today is read back, so a rerun after Overpass
+    // gives up half-way does not start again from the first region.
+    const cacheFile = path.join(require('os').tmpdir(), `orma-towns-${area.region}-${new Date().toISOString().slice(0, 10)}.json`);
+    const found = fs.existsSync(cacheFile) ? JSON.parse(fs.readFileSync(cacheFile, 'utf8')) : await fetchArea(area);
+    fs.writeFileSync(cacheFile, JSON.stringify(found));
     console.log(`${found.length} cities and towns`);
-    towns.push(...found);
+    // Boxes overlap at the borders; a town is kept once.
+    found.forEach(town => { if (!byId.has(town.id)) byId.set(town.id, town); });
     // One region at a time, and a pause between: Overpass is a shared service.
     await sleep(2000);
   }
 
   // A town with no walk within reach is a dead end: the search would accept it
-  // and then report that there is nothing here. Better not to offer it.
-  const points = trailPoints();
-  if (!points.length) throw new Error('No trail coordinates found; refusing to write an unfiltered list');
-  const reachable = towns.filter(town =>
-    points.some(([lat, lng]) => distanceKm(town.lat, town.lng, lat, lng) <= REACH_KM));
-  console.log(`[towns] ${towns.length - reachable.length} dropped with no walk within ${REACH_KM} km`);
-  towns.length = 0;
-  towns.push(...reachable);
+  // and then report that there is nothing here. Better not to offer it. A
+  // town's region and country are its nearest walk's, so Lugano is Swiss even
+  // though the Lombardy box reaches it.
+  const towns = [];
+  let dropped = 0;
+  byId.forEach(town => {
+    let nearest = null;
+    points.forEach(([lat, lng, region]) => {
+      const km = distanceKm(town.lat, town.lng, lat, lng);
+      if (km <= REACH_KM && (!nearest || km < nearest.km)) nearest = { km, region };
+    });
+    if (!nearest) { dropped += 1; return; }
+    towns.push({ ...town, region: nearest.region, country: countries[nearest.region] || null });
+  });
+  console.log(`[towns] ${dropped} dropped with no walk within ${REACH_KM} km`);
 
   // A city beats a town of the same name, and the bigger one beats the smaller.
   towns.sort((left, right) =>
@@ -186,4 +245,4 @@ if (require.main === module) {
   main().catch(error => { console.error(`[towns] ${error.stack || error.message}`); process.exitCode = 1; });
 }
 
-module.exports = { AREAS, REACH_KM, namesFor, distanceKm, trailPoints };
+module.exports = { areasFromWalks, REACH_KM, namesFor, distanceKm, trailPoints };

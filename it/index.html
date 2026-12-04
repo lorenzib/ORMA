@@ -120,9 +120,9 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         </div>
         <div class="hp-suggest" id="hpSuggest" role="listbox" aria-label="Suggerimenti di sentieri" data-i18n-aria-label="hp.search.suggestionsAria" hidden></div>
         <!-- Search answers from a small list of names while the walk files load (search-early.js). -->
-        <script src="/trail-search.js?v=20261128-3" async onload="dispatchEvent(new Event('orma-search-index'))"></script>
-        <script src="/data/search-index.js?v=1" async onload="dispatchEvent(new Event('orma-search-index'))"></script>
-        <script src="/search-early.js?v=1" async></script>
+        <script src="/trail-search.js?v=20261128-3" async fetchpriority="high" onload="dispatchEvent(new Event('orma-search-index'))"></script>
+        <script src="/data/search-index.js?v=1" async fetchpriority="high" onload="dispatchEvent(new Event('orma-search-index'))"></script>
+        <script src="/search-early.js?v=1" async fetchpriority="high"></script>
         <span id="hpSearchStatus" class="sr-only" role="status" aria-live="polite"></span>
       </div>
 

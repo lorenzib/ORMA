@@ -289,8 +289,9 @@ for (const [region, regionTrails] of Object.entries(byRegion)) {
 // the homepage search box can answer while the walk files (route lines, notes,
 // photos) are still downloading. About 1/60th of their size. One row per walk:
 // [id, slug, name, Italian name, area, valley, region, country, km, photo,
-//  hidden] where hidden is a 12-bit mask of the months the walk is kept off
-// the lists (trail-season-words.js hiddenThisMonth), 0 for never.
+//  hidden, lat, lng] where hidden is a 12-bit mask of the months the walk is
+// kept off the lists (trail-season-words.js hiddenThisMonth), 0 for never,
+// and lat, lng is where it starts, so a town finds the walks near it.
 {
   const seasonWords = require(path.join(root, 'trail-season-words.js'));
   const italianNames = (() => {
@@ -299,6 +300,14 @@ for (const [region, regionTrails] of Object.entries(byRegion)) {
     vm.runInContext(fs.readFileSync(path.join(root, 'i18n-trail-names-it.js'), 'utf8'), context, { filename: 'i18n-trail-names-it.js' });
     return context.window.ORMA_TRAIL_NAMES_IT || {};
   })();
+  // The same start trail-search.js walkPoint() reads, to four decimals (10 m).
+  const startOf = trail => {
+    const point = trail.startPoint && Number.isFinite(trail.startPoint.lat) ? [trail.startPoint.lat, trail.startPoint.lng]
+      : Array.isArray(trail.path) && Array.isArray(trail.path[0]) ? trail.path[0]
+      : [trail.lat, trail.lng];
+    return Number.isFinite(point[0]) && Number.isFinite(point[1])
+      ? [Math.round(point[0] * 1e4) / 1e4, Math.round(point[1] * 1e4) / 1e4] : [null, null];
+  };
   const rows = [];
   for (const region of regionIds) {
     const config = regionsApi.REGIONS[region] || {};
@@ -320,6 +329,7 @@ for (const [region, regionTrails] of Object.entries(byRegion)) {
         Number.isFinite(Number(trail.distance)) ? Math.round(Number(trail.distance) * 10) / 10 : 0,
         trail.imageIcon || '',
         hidden,
+        ...startOf(trail),
       ]);
     }
   }
