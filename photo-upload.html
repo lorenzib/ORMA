@@ -1,33 +1,25 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Add a trail photo | ORMA</title><link rel="stylesheet" href="styles.css?v=20261203-2">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"></head>
-<body data-dog-banner="off" class="flow-shell tf-shell">
-<header class="tf-bar"><a class="tf-bar__brand" href="/"><img src="logo.svg?v=5" alt=""><span>ORMA</span></a><div id="uploadTrail" class="tf-bar__what">Alpe di Siusi Meadow Loop</div><a id="uploadBack" class="tf-bar__close" href="trail.html"><span data-i18n="journal.close">Close</span><span data-orma-icon="line:close"></span></a></header>
-<main id="uploadMain" class="tf-wrap">
-  <h1 data-i18n="journal.after.addPhoto">Add a photo</h1>
-  <p class="tf-lead" data-i18n="page.photoUpload.aRecentUsefulViewSo">A recent, useful view so other owners can recognise the route and conditions. No people or vehicle plates, please. Your photo is checked before it appears publicly.</p>
-  <div class="tf-card">
-    <div class="tf-q">
-      <div class="tf-drop">
-        <span data-orma-icon="line:camera"></span>
-        <p id="photoEmpty" data-i18n="page.photoUpload.noPhotosAddedYet">No photos added yet</p>
-        <div class="tf-drop__row"><button type="button" id="choosePhoto" class="flow-btn flow-btn--quiet" data-i18n="page.photoUpload.chooseFromLibrary">Choose from library</button><button type="button" id="takePhoto" class="flow-btn flow-btn--quiet" data-i18n="page.photoUpload.takeAPhoto">Take a photo</button></div>
-      </div>
-      <input id="photoInput" type="file" accept="image/*" multiple hidden>
-      <div id="photoGrid" class="photo-grid" hidden></div>
-      <p id="photoCount" class="tf-note" data-i18n="page.photoUpload.upTo4">Up to 4 photos.</p>
-    </div>
-    <label class="tf-q"><span data-i18n="page.photoUpload.captionOptional">Caption <small>Optional</small></span><input id="photoCaption" placeholder="What's happening in this photo?" data-i18n-ph="page.photoUpload.whatsHappeningInThisPhoto"></label>
-  </div>
-  <div class="tf-actions">
-    <button id="submitPhotos" class="flow-btn" disabled data-i18n="page.photoUpload.submit">Submit</button>
-    <a id="uploadCancel" class="tf-cancel" href="trail.html" data-i18n="account.cancel">Cancel</a>
-  </div>
-  <p id="photoSubmitStatus" class="tf-status" role="alert" hidden></p>
-</main>
-<section id="uploadSuccess" class="tf-wrap" hidden><div class="tf-card tf-sent"><span data-orma-icon="print:peaks" data-orma-mark="good"></span><h1 data-i18n="page.photoUpload.thanksForSharing">Thanks for sharing</h1><p id="uploadSuccessCopy"></p><div class="tf-sent__row"><a id="uploadDone" class="flow-btn" href="trail.html" data-i18n="page.photoUpload.backToTrail">Back to trail</a><a id="uploadAgain" class="flow-btn flow-btn--quiet" href="photo-upload.html" data-i18n="page.photoUpload.addMore">Add more photos</a></div></div></section>
-
-
-<script src="orma-icons.js?v=20261203-1"></script>
-<script src="i18n.js?v=20261202-100"></script>
-<script src="mobile-nav.js?v=20261202-70"></script><script src="community-content-states.js?v=20260815-4"></script><script src="offline-contributions.js?v=20260815-4"></script><script type="module" src="firebase-init.js?v=20261107-1"></script><script src="icon-system.js"></script><script src="trail-photo-prep.js?v=20260815-4"></script><script src="photo-upload-page.js?v=20260815-4"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add a trail photo | ORMA</title>
+<meta name="robots" content="noindex">
+<!-- This form now opens as a pop-up on the trail page. Old links and
+     bookmarks land on the trail with the pop-up showing. -->
+<script>
+(function(){
+  var kind='photo';
+  var q=new URLSearchParams(window.location.search);
+  var trail=q.get('trail');
+  if(!trail){window.location.replace('browse-trails.html');return;}
+  var to='trail.html?id='+encodeURIComponent(trail);
+  if(kind==='review'){var r=Number(q.get('rating'));if(r>=1&&r<=5)to+='&open=review&rating='+Math.round(r);else to+='#td2ReviewsCard';}else to+='&open='+kind;
+  window.location.replace(to);
+})();
+</script>
+</head>
+<body data-dog-banner="off">
+<p><a href="browse-trails.html">Trails</a></p>
+</body>
+</html>

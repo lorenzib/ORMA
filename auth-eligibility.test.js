@@ -39,9 +39,11 @@ describe('AUTH-02 verified contributor contract', () => {
   });
 
   test('manual moderation is explicit in the trail UX', () => {
-    const reports = read('trail-reports.js');
-    expect(reports).toContain('submitted for review');
-    expect(reports).toContain('submitted for moderation');
+    // The three contribution forms are pop-ups on the trail page.
+    const popups = read('trail-popups.js');
+    expect(popups).toContain('pending moderation');
+    expect(popups).toContain('submitted for moderation');
+    expect(read('trail-hazards.js')).toContain('We check every report before other owners see it.');
     expect(rules.match(/request\.resource\.data\.status == 'pending'/g)).toHaveLength(6);
   });
 
