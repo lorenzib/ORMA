@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "limone-sentiero-del-sole",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.2,
+    "ascentM": 249,
+    "highestPointM": 213,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 12
+  },
+  "trailhead": {
+    "lat": 45.814158,
+    "lng": 10.793655,
+    "label": "Lungolago Marconi in the centre of Limone sul Garda, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 0.65 km of the Sentiero del Sole descent is mountain path (T2): steep, on stones and gravel, with tight hairpins that the board calls slippery. Sure footing needed; keep your dog close.",
+    "Two crossings of the busy Gardesana (SS45bis): keep your dog on a short lead there.",
+    "The suspended cycle path is shared with many bikes, above a long drop to the lake: keep your dog on a short lead and to the side.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Sentiero del Sole and the cycle path above Lake Garda at Limone": "Il Sentiero del Sole e la ciclopedonale sul Garda a Limone",
+    "Lungolago Marconi in the centre of Limone sul Garda, the published start": "Il lungolago Marconi nel centro di Limone sul Garda, la partenza ufficiale",
+    "About 0.65 km of the Sentiero del Sole descent is mountain path (T2): steep, on stones and gravel, with tight hairpins that the board calls slippery. Sure footing needed; keep your dog close.": "Circa 0,65 km della discesa del Sentiero del Sole sono sentiero di montagna (T2): ripido, su sassi e ghiaia, con stretti tornantini che la scheda definisce scivolosi. Serve passo sicuro; tieni il cane vicino.",
+    "Two crossings of the busy Gardesana (SS45bis): keep your dog on a short lead there.": "Due attraversamenti della trafficata Gardesana (SS45bis): tieni il cane al guinzaglio corto.",
+    "The suspended cycle path is shared with many bikes, above a long drop to the lake: keep your dog on a short lead and to the side.": "La ciclopedonale sospesa è condivisa con molte bici, sopra un lungo salto fino al lago: tieni il cane al guinzaglio corto e di lato."
+  }
+}

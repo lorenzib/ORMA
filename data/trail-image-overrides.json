@@ -5323,6 +5323,23 @@
       }
     },
     {
+      "id": "limone-sentiero-del-sole",
+      "approvedReviewId": "commons-limone-sentiero-del-sole-on-route",
+      "approvedAt": "2026-12-04T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/limone-sentiero-del-sole.jpg",
+        "heroImage": "images/trails/limone-sentiero-del-sole.jpg",
+        "imageAlt": "A pale walkway with a metal railing runs along a steep grey cliff above the deep blue lake, with a cyclist in the distance, a tunnel mouth ahead and the mountains at the head of Lake Garda under white clouds",
+        "imageCredit": "The suspended cycle-pedestrian path on the cliffs above Lake Garda at Limone",
+        "imageCreditText": "The suspended cycle-pedestrian path on the cliffs above Lake Garda at Limone by Davide Mauro",
+        "imageCreator": "Davide Mauro",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ciclopista_del_Garda_03.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "lombardia-bergamo-colle-maresana",
       "approvedReviewId": "commons-lombardia-bergamo-colle-maresana-on-route",
       "approvedAt": "2026-11-19T12:00:00.000Z",
