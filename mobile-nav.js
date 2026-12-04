@@ -30,7 +30,7 @@
     locationScript.src=beside('hazard-location.js?v=20260908-1');
     locationScript.defer=true;document.head.appendChild(locationScript);
     const hazardScript=document.createElement('script');
-    hazardScript.src=beside('trail-hazards.js?v=20261109-2');
+    hazardScript.src=beside('trail-hazards.js?v=20261204-1');
     hazardScript.defer=true;document.head.appendChild(hazardScript);
   }
   function installSkipLink(){

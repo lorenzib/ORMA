@@ -16,6 +16,7 @@
 // a map or render text is not an offline app. The site itself keeps using the
 // CDNs: only the copies under dist/app are rewritten.
 
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 const { ITALIAN_COPY_BANNER } = require('./italian-copy-banner');
@@ -297,8 +298,34 @@ function vendorFonts(){
   return bytes + Buffer.byteLength(blocks.join('\n'));
 }
 
+// The pages check the map library against a fingerprint before running it
+// (map-runtime.js). The app ships the copy from node_modules instead of the
+// one on unpkg, so that copy must be the very same file: a different version
+// is refused by the phone and every map stays blank.
+function mapLibraryMismatch(runtimeSource, files){
+  const wanted = {
+    'maplibre-gl.js': (runtimeSource.match(/SCRIPT_INTEGRITY = '(sha384-[^']+)'/) || [])[1],
+    'maplibre-gl.css': (runtimeSource.match(/STYLE_INTEGRITY = '(sha384-[^']+)'/) || [])[1],
+  };
+  const version = (runtimeSource.match(/const VERSION = '([^']+)'/) || [])[1];
+  const wrong = Object.keys(wanted).filter((name) => {
+    if(!wanted[name] || !files[name]) return true;
+    return `sha384-${crypto.createHash('sha384').update(files[name]).digest('base64')}` !== wanted[name];
+  });
+  if(!wrong.length) return '';
+  return `The map library in node_modules is not maplibre-gl ${version || '(version not found)'}, the one map-runtime.js expects `
+    + `(${wrong.join(', ')} differ). The app would show blank maps. Run "npm install" and build again.`;
+}
+
 function vendorMaplibre(){
   const dir = path.join(modules, 'maplibre-gl', 'dist');
+  const files = {};
+  for(const name of ['maplibre-gl.js', 'maplibre-gl.css']){
+    const file = path.join(dir, name);
+    files[name] = fs.existsSync(file) ? fs.readFileSync(file) : null;
+  }
+  const mismatch = mapLibraryMismatch(fs.readFileSync(path.join(root, 'map-runtime.js'), 'utf8'), files);
+  if(mismatch) throw new Error(mismatch);
   return copyInto(path.join(dir, 'maplibre-gl.js'), 'vendor/maplibre-gl/maplibre-gl.js')
     + copyInto(path.join(dir, 'maplibre-gl.css'), 'vendor/maplibre-gl/maplibre-gl.css');
 }
@@ -351,5 +378,5 @@ function build(){
 
 if(require.main === module) build();
 
-module.exports = { collectAppFiles, ENTRY_PAGES, RUNTIME_DIRS, HIKING_ORIGIN_LINE, SITE_ORIGIN, REMOTE_REF, MANIFEST_TAG, APP_MANIFEST_TAG,
+module.exports = { collectAppFiles, mapLibraryMismatch, ENTRY_PAGES, RUNTIME_DIRS, HIKING_ORIGIN_LINE, SITE_ORIGIN, REMOTE_REF, MANIFEST_TAG, APP_MANIFEST_TAG,
   VIEWPORT_TAG, APP_VIEWPORT_TAG, APP_SHELL_TAG, APP_TABBAR_TAG, APP_TRAIL_TAG, APP_EXPLORE_TAG, APP_SCREENS_TAG, APP_YOU_TAG, APP_SAVED_TAG, APP_WELCOME_TAG, APP_WALK_DONE_TAG, APP_HEALTH_TAG, APP_FLAG_TAG, APP_GEOLOCATION_TAG, APP_DEVICE_TAG };
