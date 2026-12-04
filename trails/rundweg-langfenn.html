@@ -1404,6 +1404,25 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .td2-story #td2Hazards{order:0;}
 }
 
+/* Phones (4 Dec audit): one reading order. Map, then the score, what matters
+   for the dog, hazards and weather; the description and the season after
+   that; photos and reviews; the elevation chart (closed until tapped) and
+   the walks nearby come last. */
+@media(max-width:700px){
+  .td2-workspace .td2-map-stack,.td2-workspace .td2-story{display:contents;}
+  .td2 .td2-map-stack>.td2-mapcard{order:1;}
+  .td2 .td2-workspace .td2-plan-stack{order:2;}
+  .td2 .td2-story>#td2SafetyCard{order:3;}
+  .td2 .td2-story>.td2-logistics{order:4;}
+  .td2 .td2-map-stack>#mobileWeatherSlot{order:5;}
+  .td2 .td2-story>#td2AboutCard{order:6;}
+  .td2 .td2-story>#td2WhenCard{order:7;}
+  .td2 .td2-story #td2PhotosCard{order:8;}
+  .td2 .td2-story #td2ReviewsCard{order:9;}
+  .td2 .td2-map-stack>#tdElevationPanel{order:10;}
+  .td2 .td2-map-stack>#nearbyWalks{order:11;}
+}
+
 @media(min-width:981px){
   .td2{--tp-top:var(--topnav-sticky-offset,81px);--tp-menu:52px;--tp-line:#DEDDD0;--tp-ink:#2E4034;--tp-soft:#59695D;
     display:grid;grid-template-columns:minmax(0,1fr) 380px;column-gap:32px;align-items:start;box-sizing:border-box;max-width:1296px;margin:0 auto;padding:0 32px 72px;}
@@ -1732,6 +1751,7 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
                 <button id="exportGpxBtn" class="td2-more-item" type="button"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/></svg><span data-i18n="page.trail.downloadGpx">Download GPX</span></button>
                 <a id="logWalkBtn" class="td2-more-item" href="journal.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span data-i18n="page.trail.logWalk">Add a past walk</span></a>
                 <a id="adjustWalkBtn" class="td2-more-item" href="route-planner.html" data-i18n-title="page.trail.adjustWalkTitle" title="Edit the route of this walk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg><span data-i18n="page.trail.adjustWalk">Edit route</span></a>
+                <button id="tdMoreCompare" class="td2-more-item" type="button" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="7" height="14" rx="1.5"/><rect x="13.5" y="5" width="7" height="14" rx="1.5"/></svg><span data-i18n="recommendation.action.compare">Add to comparison</span></button>
                 <section id="offlinePackagePanel" class="offline-package" aria-labelledby="offlinePackageTitle" hidden>
                   <div class="offline-package-row">
                     <strong id="offlinePackageTitle" data-i18n="offlinePanel.title">Offline map</strong>
@@ -1841,10 +1861,10 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
       </div>
     </div>
 
-    <div class="td2-card td2-elev td2-mobile-collapsible" id="tdElevationPanel">
-      <button class="td2-mobile-card-toggle" type="button" aria-expanded="true" aria-controls="tdElevationBody">
+    <div class="td2-card td2-elev td2-mobile-collapsible is-mobile-collapsed" id="tdElevationPanel">
+      <button class="td2-mobile-card-toggle" type="button" aria-expanded="false" aria-controls="tdElevationBody">
         <span class="td2-kick" data-i18n="page.trail.elevation">Elevation</span>
-        <span class="td2-mobile-toggle-action" data-i18n="page.trail.hide">Hide <span aria-hidden="true">⌃</span></span>
+        <span class="td2-mobile-toggle-action" data-i18n="page.trail.show">Show <span aria-hidden="true">⌄</span></span>
       </button>
       <div class="td2-mobile-card-body" id="tdElevationBody">
         <div class="td2-elev-head"><span class="td2-kick" id="tdElevH" data-i18n="page.trail.elevation">Elevation</span><span class="td2-elev-status"><span class="td2-elev-live" id="tdElevLive" data-i18n="page.trail.awaitingPosition">Awaiting position</span><span class="r" id="tdElevRange"></span></span></div>
