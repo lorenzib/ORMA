@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261203-2">
+<link rel="stylesheet" href="styles.css?v=20261202-95">
 <style>
   /* Guest bar, the homepage component reused verbatim; CTA is a link here */
   a.hp-guestbar-cta{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
@@ -63,6 +63,13 @@
   .browse-season--sun-shady{background:#DDE7F3;color:#24476B;}
   .browse-card-actions{display:flex;align-items:center;gap:8px;}
   .tcard{position:relative;}
+  /* Dog first: the guest's "Keep Teo's walks" card, full width in the list. */
+  .browse-keepcard{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:18px 20px;border-radius:16px;background:#334036;color:#F5F2E8;}
+  .browse-keepcard h2{flex:1 1 100%;margin:0;font:700 var(--text-card,17px)/1.25 'Bricolage Grotesque',sans-serif;color:#fff;}
+  .browse-keepcard p{flex:1 1 220px;margin:0;font-size:var(--text-small,14px);line-height:1.45;color:#E4EADF;}
+  .browse-keepcard button{min-height:44px;padding:0 18px;border:0;border-radius:10px;background:#F5F2E8;color:#2E4034;font:600 15px/1 'Inter',sans-serif;cursor:pointer;}
+  .browse-keepcard button:focus-visible{outline:3px solid #F5F2E8;outline-offset:3px;}
+  @media (max-width:700px){.browse-keepcard button{width:100%;}}
   .browse-card-save{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,252,.94);color:#9C3A25;font-size:19px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.18);}
   .browse-card-save[aria-pressed="true"]{background:#fff;}
   .browse-card-compare{display:inline-flex;align-items:center;justify-content:center;min-height:36px;border-radius:var(--radius-pill);font:700 10.5px 'Inter',sans-serif;border:1px solid var(--paper-line);background:#fff;color:var(--ink-soft);padding:6px 12px;cursor:pointer;}
@@ -1453,7 +1460,7 @@
 
 <script src="orma-icons.js?v=20261204-1"></script>
 <script src="mobile-nav.js?v=20261204-1"></script>
-<script src="i18n.js?v=20261203-2"></script>
+<script src="i18n.js?v=20261204-21"></script>
 <script src="trust/evidence-v1.js?v=20261006-2"></script>
 <script src="trail-trust.js?v=20261118-1"></script>
 <script src="scoring/recommendation-v1.js?v=20261126-3"></script>
@@ -1469,7 +1476,7 @@
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
 <script src="regions-config.js"></script>
 <script src="guest-context.js?v=20261030-1" defer></script>
-<script src="auth-ui.js?v=20261203-31" defer></script>
+<script src="auth-ui.js?v=20261204-21" defer></script>
 <script src="discovery-state.js?v=20261125-4" defer></script>
 <script src="trail-season-words.js?v=20261201-64" defer></script>
 <script src="seasonal-chips.js?v=20261130-1" defer></script>
@@ -1854,6 +1861,41 @@
       } catch(e){ return null; }
     }
 
+    // Dog first (owner, 4 Dec 2026): a guest who told the homepage their dog's
+    // name sees "Walks for Teo", with size and age under it, and a card in the
+    // list that offers to save Teo's profile (the way into an account).
+    function signedIn(){
+      if(window.DoloPawsAuth && window.DoloPawsAuth.currentUser) return true;
+      try { return !!JSON.parse(localStorage.getItem('dolopaws-profile-summary') || 'null'); } catch(e){ return false; }
+    }
+    function guestDog(){
+      if(signedIn()) return null;
+      const dog = deviceDogProfile();
+      if(!dog) return null;
+      // A dog left nameless on the homepage is stored as "Your dog".
+      const anon = ['your dog', 'il tuo cane', String(window.t('hp.wizard.yourDogCap') || '').toLowerCase()].includes(dog.name.trim().toLowerCase());
+      return { profile: dog, name: anon ? '' : dog.name.trim() };
+    }
+    function dogLine(key, fallback, anonFallback, name){
+      return name ? bt(key, fallback, { name }) : bt(key + '.anon', anonFallback);
+    }
+    function guestDogFacts(dog){
+      const band = dog.weightBand;
+      const size = band === '5-10' || band === 'u5' ? bt('hp.df.small', 'Small')
+        : band === '15-20' || band === '10-15' ? bt('hp.df.medium', 'Medium') : band ? bt('hp.df.large', 'Large') : '';
+      const ageBand = dog.ageBand;
+      const age = ageBand === 'u1' ? bt('hp.df.puppy', 'Puppy')
+        : ['9-10', '11-12', '13plus'].includes(ageBand) ? bt('hp.df.senior', 'Senior') : ageBand ? bt('hp.df.adult', 'Adult') : '';
+      return [size, age ? age.toLowerCase() : ''].filter(Boolean).join(', ');
+    }
+    function keepCardHtml(dog){
+      return `<aside class="browse-keepcard" aria-labelledby="browseKeepTitle">
+          <h2 id="browseKeepTitle">${esc(dogLine('browse.keep.title', 'Keep {name}\u2019s walks', 'Keep your dog\u2019s walks', dog.name))}</h2>
+          <p>${esc(bt('browse.keep.line', 'It\u2019s free and takes a few seconds.'))}</p>
+          <button type="button" data-keep-dog>${esc(dogLine('browse.keep.save', 'Save {name}\u2019s profile', 'Save your dog\u2019s profile', dog.name))}</button>
+        </aside>`;
+    }
+
     function activeDogProfile(){
       const profiles = {
         medium: { name:'Medium dog', fitness:'moderate', conditions:[], weightBand:'15-20' },
@@ -2221,10 +2263,17 @@
       if(seasonChip) seasonChip.setAttribute('aria-pressed', String(!seasonAll));
       renderChipMenus();
       const dogLine = document.getElementById('browseDogLineText');
-      if(dogLine) dogLine.textContent = bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() });
-      // Back to this view, filters and all, once the dog is added.
       const addDog = document.getElementById('browseAddDog');
-      if(addDog) addDog.href = '/?wizard=1&next=' + encodeURIComponent(browseStateTarget());
+      const named = guestDog();
+      if(named){
+        // "Medium, adult · Change": Change goes back to the homepage question.
+        if(dogLine) dogLine.textContent = guestDogFacts(named.profile) || bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() });
+        if(addDog){ addDog.href = '/?dog=1'; addDog.textContent = bt('browse.dog.change', 'Change'); }
+      } else {
+        if(dogLine) dogLine.textContent = bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() });
+        // Back to this view, filters and all, once the dog is added.
+        if(addDog){ addDog.href = '/?wizard=1&next=' + encodeURIComponent(browseStateTarget()); addDog.textContent = bt('hp.guest.addDog', 'Add your dog'); }
+      }
       if(waterBtn) waterBtn.setAttribute('aria-pressed', String(waterOnly));
       if(shadeBtn) shadeBtn.setAttribute('aria-pressed', String(heat.value === 'shade-60'));
       if(multiDayBtn) multiDayBtn.setAttribute('aria-pressed', String(durationValue === 'multi'));
@@ -2404,7 +2453,11 @@
     function renderPage(historyMode, renderOptions){
       const h1 = document.getElementById('trailCountHeading');
       const sub = document.querySelector('.browse-design-head .sub');
-      if(h1) h1.innerHTML = window.t('browse.h1');
+      const namedDog = guestDog();
+      if(h1){
+        if(namedDog) h1.textContent = dogLine('browse.walksFor', 'Walks for {name}', 'Walks for your dog', namedDog.name);
+        else h1.innerHTML = window.t('browse.h1');
+      }
       if(sub) sub.innerHTML = window.t('browse.sub');
 
       renderCountrySelect();
@@ -2461,7 +2514,7 @@
           '</div></div>';
       }
 
-      list.innerHTML = pageTrails.length ? pageTrails.map(t => {
+      const cardsHtml = pageTrails.map(t => {
         const thumb = window.DoloPawsTrailVisual
           ? window.DoloPawsTrailVisual.render(t, { className:'photo' })
           : `<div class="trail-visual trail-visual--placeholder photo" role="img" aria-label="${esc(bt('browse.card.photoSoonAria', '{name}: photo coming soon', { name: trailDisplayName(t) }))}"><span class="trail-visual-placeholder-label">${esc(bt('browse.card.photoSoon', 'Photo coming soon'))}</span></div>`;
@@ -2546,7 +2599,20 @@
             </button>
           </div>
         </article>`;
-      }).join('') : emptyHtml;
+      });
+      // The save card sits after the third walk, on the first page only.
+      if(namedDog && page === 1 && cardsHtml.length) cardsHtml.splice(Math.min(3, cardsHtml.length), 0, keepCardHtml(namedDog));
+      list.innerHTML = pageTrails.length ? cardsHtml.join('') : emptyHtml;
+      const keepBtn = list.querySelector('[data-keep-dog]');
+      if(keepBtn) keepBtn.addEventListener('click', () => {
+        const dog = guestDog();
+        if(!window.DoloPawsAuthUI || !dog) return;
+        window.DoloPawsAuthUI.openSignup({
+          title: dogLine('browse.keep.save', 'Save {name}\u2019s profile', 'Save your dog\u2019s profile', dog.name),
+          hint: savePhrase('Free, and takes a few seconds.', {}),
+          next: browseStateTarget(),
+        });
+      });
 
       const emptyClear = list.querySelector('[data-clear-empty]');
       if(emptyClear) emptyClear.addEventListener('click', () => clear.click());
@@ -2778,7 +2844,7 @@
       const auth = window.DoloPawsAuth;
       if(!auth || !auth.currentUser){
         try { sessionStorage.setItem(PENDING_SAVE_KEY, id); } catch(error){}
-        if(window.DoloPawsAuthUI) window.DoloPawsAuthUI.openLogin();
+        if(window.DoloPawsAuthUI) window.DoloPawsAuthUI.openSignup({ title: savePhrase('Save this walk', {}), hint: savePhrase('Free, and takes a few seconds.', {}) });
         return;
       }
       const next = { ...currentFavorites };
