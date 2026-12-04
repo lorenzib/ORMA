@@ -1337,6 +1337,13 @@
       ],
       "highPoint": 495
     },
+    "lienz-ederplan-runde-stronach": {
+      "regions": [
+        "AT-07-29",
+        "AT-07-29-03"
+      ],
+      "highPoint": 2039
+    },
     "lombardia-bergamo-colle-maresana": {
       "regions": [
         "IT-25-BG-02"
@@ -2323,6 +2330,13 @@
         "AT-07-25"
       ],
       "highPoint": 1299
+    },
+    "osttirol-tristachersee-runde": {
+      "regions": [
+        "AT-07-29",
+        "AT-07-29-02"
+      ],
+      "highPoint": 868
     },
     "osttirol-wassererlebnisweg-st-jakob-i-d": {
       "regions": [

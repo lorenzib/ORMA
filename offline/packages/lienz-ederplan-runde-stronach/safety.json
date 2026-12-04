@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lienz-ederplan-runde-stronach",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.1,
+    "ascentM": 617,
+    "highestPointM": 2039,
+    "expectedDuration": "2 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 74
+  },
+  "trailhead": {
+    "lat": 46.834893,
+    "lng": 12.885749,
+    "label": "Forest car park above Stronach, Iselsberg-Stronach"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cattle graze round the Anna-Schutzhaus in summer and the path goes through pasture gates: keep your dog on a short lead, close the gates, and give the herd room.",
+    "The path climbs fairly steeply in hairpins through the forest: take it slowly with an older dog, and carry water for the climb.",
+    "Part of the round near the summit runs in Carinthia, where a lead is required at all times outside villages.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Ederplan round from Stronach": "Giro dell’Ederplan da Stronach",
+    "Forest car park above Stronach, Iselsberg-Stronach": "Parcheggio nel bosco sopra Stronach, Iselsberg-Stronach",
+    "Cattle graze round the Anna-Schutzhaus in summer and the path goes through pasture gates: keep your dog on a short lead, close the gates, and give the herd room.": "D’estate le mucche pascolano intorno all’Anna-Schutzhaus e il sentiero passa per i cancelli dei pascoli: tieni il cane al guinzaglio corto, chiudi i cancelli e lascia spazio alla mandria.",
+    "The path climbs fairly steeply in hairpins through the forest: take it slowly with an older dog, and carry water for the climb.": "Il sentiero sale piuttosto ripido a tornanti nel bosco: vai piano con un cane anziano, e porta acqua per la salita.",
+    "Part of the round near the summit runs in Carinthia, where a lead is required at all times outside villages.": "Una parte del giro vicino alla cima è in Carinzia, dove il guinzaglio è obbligatorio in ogni momento fuori dai paesi."
+  }
+}
