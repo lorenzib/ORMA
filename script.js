@@ -2585,7 +2585,13 @@ function renderLiControls(){
   const quickStates = [
     ['liQuickShade', liFilters.shade === '60'],
     ['liQuickWater', liFilters.water],
+    ['liQuickSeason', liInSeasonOnly],
+    ['liQuickMulti', liFilters.duration === 'multi'],
+    ['liQuickLifts', liFilters.lifts === 'include'],
   ];
+  // A dog that can ride an open chairlift already sees those routes.
+  const liftsQuick = document.getElementById('liQuickLifts');
+  if(liftsQuick) liftsQuick.hidden = !!liChairliftSafe;
   quickStates.forEach(([id, on]) => {
     const button = document.getElementById(id);
     if(button) button.setAttribute('aria-pressed', String(on));
@@ -3157,6 +3163,9 @@ function initLoggedInShell(){
   };
   wireQuickFilter('liQuickShade', () => { liFilters.shade = liFilters.shade === '60' ? 'any' : '60'; });
   wireQuickFilter('liQuickWater', () => { liFilters.water = !liFilters.water; });
+  wireQuickFilter('liQuickSeason', () => { liInSeasonOnly = !liInSeasonOnly; liSyncInSeasonToggle(); });
+  wireQuickFilter('liQuickMulti', () => { liFilters.duration = liFilters.duration === 'multi' ? 'day' : 'multi'; });
+  wireQuickFilter('liQuickLifts', () => { liFilters.lifts = liFilters.lifts === 'include' ? '' : 'include'; });
 
   // Greeting avatar = the same Switch dog panel, anchored under the avatar.
   const greetBtn = document.getElementById('liGreetSwitchBtn');
