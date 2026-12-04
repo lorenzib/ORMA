@@ -157,27 +157,6 @@
       "approvedBy": "ORMA owner",
       "relationsUnchangedSinceProposal": true
     },
-    "geotrail-bulla": {
-      "state": "approved",
-      "proposedAt": "2026-09-06T09:28:59.055Z",
-      "trailName": "Geotrail Bula / Pufels / Bulla",
-      "coveragePercent": 100,
-      "radiusMetres": 60,
-      "candidateRelationCount": 7,
-      "relations": [
-        {
-          "externalRelationId": "relation/11814834",
-          "ref": null,
-          "name": "Geotrail Bula - Pufels - Bulla",
-          "network": "lwn",
-          "coveragePercent": 100,
-          "firstCoveredIndex": 0
-        }
-      ],
-      "approvedAt": "2026-09-06T10:02:14.712Z",
-      "approvedBy": "ORMA owner",
-      "relationsUnchangedSinceProposal": true
-    },
     "sentiero-hans-e-paula-steger": {
       "state": "approved",
       "proposedAt": "2026-09-06T09:29:02.780Z",

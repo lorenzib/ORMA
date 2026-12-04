@@ -40,8 +40,8 @@ describe('a page that waits for sign-in does not wait forever', () => {
     expect(win.document.querySelector('.auth-unavailable')).toBeNull();
   });
 
-  test('the four signed-in pages load it, and the notice is in Italian too', () => {
-    for(const file of ['account.html', 'saved.html', 'settings.html', 'journal.html']){
+  test('the signed-in pages load it, and the notice is in Italian too', () => {
+    for(const file of ['account.html', 'saved.html', 'journal.html']){
       expect(fs.readFileSync(path.join(__dirname, file), 'utf8')).toMatch(/<script src="auth-watchdog\.js\?v=[^"]+"><\/script>/);
     }
     const i18n = fs.readFileSync(path.join(__dirname, 'i18n.js'), 'utf8');

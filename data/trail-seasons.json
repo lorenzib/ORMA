@@ -108,6 +108,18 @@
         "highPoint": 1240
       }
     },
+    "alpbachtal-alpbacher-heimatweg": {
+      "highPoint": 1187,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1187
+      }
+    },
     "alpbachtal-berglsteiner-see": {
       "highPoint": 762,
       "snow": {
@@ -118,6 +130,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 762
+      }
+    },
+    "alpbachtal-kultour-burgenweg": {
+      "highPoint": 603,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 603
       }
     },
     "alpbachtal-reintalersee-kramsach": {
@@ -441,6 +465,37 @@
           "url": "https://www.altabadia.org/it/tour/oadetail/oa/sentiero-degli-artisti-tru-di-artisc",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "antholz-mittertaler-hoehenweg-loop": {
+      "highPoint": 1863,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1863
+      }
+    },
+    "antholz-vogelgrand-passo-stalle": {
+      "highPoint": 2257,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2257
       }
     },
     "aosta-champoluc-cascata-mascognaz": {
@@ -1703,6 +1758,22 @@
         }
       }
     },
+    "eggental-frommer-alm-piazza-walther": {
+      "highPoint": 2024,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2024
+      }
+    },
     "eggental-frommer-ochsenhuette": {
       "highPoint": 1830,
       "recommended": {
@@ -1756,6 +1827,44 @@
           "url": "https://www.outdooractive.com/it/r/19007850",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "eggental-lago-di-carezza-anello-lungo": {
+      "highPoint": 1667,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1667
+      }
+    },
+    "eggental-lago-di-carezza-baita-haeusler-sam": {
+      "highPoint": 1578,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1578
+      }
+    },
+    "eggental-nova-levante-anello-maso-jocher": {
+      "highPoint": 1552,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1552
       }
     },
     "eggental-passo-nigra-baita-messnerjoch": {
@@ -2561,6 +2670,18 @@
         }
       }
     },
+    "fiemme-malga-fraul-belvedere-anterivo": {
+      "highPoint": 1345,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1345
+      }
+    },
     "fiemme-masi-comunicanti": {
       "highPoint": 1019,
       "recommended": {
@@ -3032,27 +3153,6 @@
           "names": [
             "Watschiger-Alm-Abfahrt",
             "Familien-Abfahrt"
-          ]
-        }
-      ]
-    },
-    "geotrail-bulla": {
-      "highPoint": 1599,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1599
-      },
-      "winterUse": [
-        {
-          "kind": "nordic",
-          "km": 0.7,
-          "names": [
-            "Loipe Panider Sattel - Pista Passo Pinei"
           ]
         }
       ]
@@ -4315,18 +4415,6 @@
         "highPoint": 892
       }
     },
-    "lario-pognana-lario-e-le-sculture-simposio": {
-      "highPoint": 336,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "occasional",
-        "highPoint": 336
-      }
-    },
     "lario-salendo-al-monte-scioscia-ad-ammirare-la-brianza": {
       "highPoint": 657,
       "snow": {
@@ -5281,6 +5369,18 @@
         "highPoint": 500
       }
     },
+    "nassfeld-ruine-khuenburg": {
+      "highPoint": 858,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 858
+      }
+    },
     "nosellari-lago-di-lavarone": {
       "highPoint": 1166,
       "snow": {
@@ -5564,18 +5664,6 @@
         "highPoint": 832
       }
     },
-    "osm-11792795": {
-      "highPoint": 889,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 889
-      }
-    },
     "osm-11795103": {
       "highPoint": 1301,
       "snow": {
@@ -5620,18 +5708,6 @@
           ]
         }
       ]
-    },
-    "osm-11814895": {
-      "highPoint": 1101,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1101
-      }
     },
     "osm-11815025": {
       "highPoint": 1087,
@@ -5779,18 +5855,6 @@
         ],
         "likelihood": "likely",
         "highPoint": 2039
-      }
-    },
-    "osm-12044077": {
-      "highPoint": 1267,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1267
       }
     },
     "osm-12047303": {
@@ -6032,18 +6096,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 1030
-      }
-    },
-    "osm-12182516": {
-      "highPoint": 1096,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1096
       }
     },
     "osm-12182895": {
@@ -6593,18 +6645,6 @@
         "highPoint": 736
       }
     },
-    "osm-14987412": {
-      "highPoint": 923,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 923
-      }
-    },
     "osm-1506470": {
       "highPoint": 396,
       "snow": {
@@ -6938,18 +6978,6 @@
           ]
         }
       ]
-    },
-    "osm-19661726": {
-      "highPoint": 910,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 910
-      }
     },
     "osm-19697977": {
       "highPoint": 2250,
@@ -8185,6 +8213,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 1581
+      }
+    },
+    "peio-fontanino-malga-palu": {
+      "highPoint": 1814,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1814
       }
     },
     "pfyn-finges-huegelweg": {
@@ -12375,6 +12418,24 @@
         ],
         "likelihood": "possible",
         "highPoint": 1018
+      }
+    },
+    "winter-carezza-baita-haeusler-sam": {
+      "highPoint": 1578,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Eggental – Val d’Ega, Escursione invernale dal Lago di Carezza alla baita Häusler Sam (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/804175965",
+          "accessedAt": "2026-12-03"
+        }
       }
     },
     "winter-carezza-passeggiata-elisabetta": {
