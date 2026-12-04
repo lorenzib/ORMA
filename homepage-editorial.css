@@ -733,6 +733,9 @@ html.orma-app #liMoveSearch{display:none !important;}
 .hp--dogfirst .hp-guestbar{display:none;}
 .hp--dogfirst .hp-hero-inner > :not(.hp-dogfirst){display:none;}
 .hp-dogfirst{width:100%;max-width:560px;display:flex;flex-direction:column;align-items:center;}
+/* display:flex above would beat the hidden attribute, and a guest who already
+   has a dog (or tapped "Or search a place") would see both welcomes at once. */
+.hp-dogfirst[hidden]{display:none;}
 .hp-df-step{width:100%;display:flex;flex-direction:column;align-items:center;gap:14px;margin:0;}
 .hp-df-step[hidden]{display:none;}
 .hp-hero-inner .hp-df-title{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:var(--text-title,32px);line-height:1.12;color:#fff;margin:0;text-shadow:0 2px 16px rgba(0,0,0,.42);outline:none;}

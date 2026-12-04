@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "anniviers-grimentz-giro-di-roua",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.1,
+    "ascentM": 34,
+    "highestPointM": 1633,
+    "expectedDuration": "35 min",
+    "difficulty": "Easy",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 46.180459,
+    "lng": 7.576309,
+    "label": "Grimentz, by the tourist office, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk is mostly on quiet paved lanes (about 1.7 km) in Grimentz, open to local cars: keep your dog on a short lead there.",
+    "The whole round is inside the village, where the commune requires a lead.",
+    "In winter the lanes can be icy or snowy, and the old village is busy in the ski season.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Roua round in Grimentz": "Il giro di Roua a Grimentz",
+    "Grimentz, by the tourist office, the published start": "Grimentz, presso l’ufficio turistico, la partenza ufficiale",
+    "The walk is mostly on quiet paved lanes (about 1.7 km) in Grimentz, open to local cars: keep your dog on a short lead there.": "Il percorso è per lo più su stradine asfaltate poco trafficate (circa 1,7 km) a Grimentz, aperte alle auto dei residenti: lì tieni il cane al guinzaglio corto.",
+    "The whole round is inside the village, where the commune requires a lead.": "Tutto il giro è dentro il villaggio, dove il comune richiede il guinzaglio.",
+    "In winter the lanes can be icy or snowy, and the old village is busy in the ski season.": "D’inverno le stradine possono essere ghiacciate o innevate, e il vecchio villaggio è affollato nella stagione dello sci."
+  }
+}

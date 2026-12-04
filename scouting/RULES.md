@@ -15,11 +15,13 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - The Langhe and Roero wine hills are in scope like the Monferrato (owner, 2 Dec 2026): official lines and the usual checks; Gran Traversata delle Langhe (GTL) and Bar-to-Bar stages are walked there and back like other multi-day stages.
   - The Bavarian Alps (Germany) are in scope (owner, 4 Dec 2026: "Yes, Bavarian Alps"): the Alpine edge from the Ammergau Alps and the Zugspitz Region to Tegernsee, Schliersee and Aschau im Chiemgau (queue rows 13, 72, 82, 94), region `bavaria`. Dog rules follow `docs/editorial/germany-sources-and-dog-rules.md` (approved by the owner, 4 Dec 2026): commune Verordnung or Satzung first, then the Naturschutzgebiet's Verordnung (NSG Ammergebirge and Geigelstein: lead throughout), from the LfU Bayern protected-area layers. Lowland walks in the Alpine foreland stay out of scope.
   - Bavarian dog standard (owner, 4 Dec 2026): (1) a commune lead rule is written as a plain lead line for every dog, as for Tyrol ("Just say 'lead'"): never split by dog size (≥50 cm, listed breeds) and never drop the lead chip for small dogs; (2) every Bavarian walk gets a whole-walk lead line ("Keep your dog on a lead for the whole walk", "Lead on all walks") plus the hunting-law warning (BayJG Art. 42 and 56); the board-batch tool adds both to any walk starting nearest a `bavaria` locality unless the notes already say so; (3) a walk entering a reserve whose Verordnung has not been read stays held until it has been read: Geigelstein, Schachen und Reintal, Murnauer Moos, Ettaler Weidmoos, Arnspitze. Homepage features pause Germany, as Austria, Switzerland and France.
+  - Commune dog maps (owner, 4 Dec 2026, "Read every map"): where a commune gives its dog zones on a map or plan (Schliersee, Unterammergau), read it before building a walk there, since it can mark no-dog zones such as a lakeshore or meadow; until it is read, hold the walk.
 - **Sources:** official tourist boards, parks and public bodies only. On Outdooractive, the "Responsible for this content" publisher must be one of these.
   - Private users don't count.
   - Neither do CAI sections, unless the owner adds them. Added so far: CAI Sampierdarena (Genoa) on Outdooractive (owner, 28 Nov 2026).
 - **Size:** 1.5–15.5 km and at most 810 m of climb, after any there-and-back doubling.
 - **Not in scope:** plain or lowland walks, seasonal village routes, and variants of another route.
+  - **Year-round village loops (owner, 4 Dec 2026):** “seasonal village routes” means village routes a board offers only for a season. A year-round flat village loop that fits the “Flat winter walks on lanes” exception (see Roads) is in scope and is not held by this line. First case: Grimentz, Grande giro di Roua (Val d’Anniviers, board months January to December, lanes 79%).
 - **Multi-day routes:** a single stage of a multi-day route (Alta Via dei Monti Liguri, RivierALP hut treks) is screened as a there-and-back day walk on the same path, like any one-way walk (owner, 28 Nov 2026). The size limits apply after doubling.
 
 ## The line
@@ -105,6 +107,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - At least 3 in 10 walks added in any 30 days must be good all winter: in season, and not hidden, in each of December, January and February. See `backoffice/OPERATING_STANDARD.md`.
 - While ORMA is under the quota (`npm run report:winter-mix`), prefer pools likely to give winter walks: lakes, the Ligurian hinterland, low valleys and basins.
 - The quota never relaxes a screening rule.
+- **Prepared winter path with no months (owner, 4 Dec 2026):** when a board marks a walk as a prepared winter path and lists it on its winter map but gives no months, build it as a winter walk with the default Nov–Apr season (St-Luc – Chandolin).
 - **Snowshoes on the equipment list (owner, 4 Dec 2026):** if a board recommends snowshoes for a walk, it is a snowshoe route and is held, even when the same board calls it a prepared winter path. First case: Dobratsch – Rosstratte (OA 9412491).
 
 ## Lifts
