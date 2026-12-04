@@ -35,7 +35,7 @@ describe('the card season line', () => {
   test('the card renders it, and the Italian is there', () => {
     const script = read('script.js');
     expect(script).toContain('function liSeasonFitHtml(trail, options = {})');
-    expect(script).toContain('${fresh}${verdict}${know}${season}${gap}');
+    expect(script).toContain('${fresh}${shownVerdict}${know}${season}${gap}');
     const it = read('i18n-phrases-it.js');
     ['In season now', 'best {range}', 'good all year', 'back in {month}', 'This month: {risks}'].forEach(phrase => expect(it).toContain(`"${phrase}":`));
   });

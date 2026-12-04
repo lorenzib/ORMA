@@ -326,8 +326,9 @@ describe('returning homepage region + valley filters', () => {
     // card says who it is new for and, on the card itself, what new means.
     expect(badge.textContent.trim()).toBe('New for a medium dog');
     expect(badge.getAttribute('title')).toBe('It now scores 70% or more for a medium dog, and it did not at your last visit.');
-    expect(card.querySelector('.li-answer-new').textContent)
-      .toBe('New for a medium dog. It now scores 70% or more for a medium dog, and it did not at your last visit.');
+    // The compact card says it once, in the badge with its meaning on hover,
+    // not again as a line under the facts.
+    expect(card.querySelector('.li-answer-new')).toBeNull();
     // Nothing heads the list announcing it any more.
     expect(document.getElementById('returningSubline')).toBeNull();
   });
@@ -823,7 +824,7 @@ describe('returning homepage region + valley filters', () => {
     expect(areaLabels).toContain('Alta Pusteria');
     expect(areaLabels).not.toContain('Alta Pusteria – Tre Cime');
     expect(document.getElementById('liLocationSummaryLabel').textContent).toBe('Alta Pusteria');
-    expect(document.getElementById('returningHeading').textContent).toMatch(/^Best walk for Teo in Alta Pusteria /);
+    expect(document.getElementById('returningHeading').textContent).toMatch(/^Walks for Teo in Alta Pusteria /);
     expect(document.getElementById('returningHeading').textContent).not.toContain('Tre Cime');
   });
 
@@ -1042,28 +1043,28 @@ describe('returning homepage region + valley filters', () => {
     vm.runInContext('liLocationContext = { kind:"area", country:"IT", region:"dolomites", valley:"all", label:"Dolomites" };', context);
     await vm.runInContext('renderReturningHomepage({ name:"Teo" });', context);
 
-    expect(document.getElementById('returningHeading').textContent).toMatch(/^Best walk for Teo in Dolomites /);
+    expect(document.getElementById('returningHeading').textContent).toMatch(/^Walks for Teo in Dolomites /);
     const rows = document.querySelectorAll('#returningTrailList .li-row');
     // The first three are co-equal, fully explained answer cards.
     expect([...rows].slice(0, 3).every(row => row.classList.contains('li-row--answer'))).toBe(true);
     expect(document.querySelectorAll('#returningTrailList .li-row--answer')).toHaveLength(3);
-    // Every card says its Why and Watch, always shown: no toggle, no panel.
+    // Compact cards (owner, 4 Dec 2026): one line under the facts, always
+    // shown: the Watch, or the Why when there is nothing to watch.
     const panels = [...document.querySelectorAll('.li-answer-explanation')];
     expect(panels).toHaveLength(5);
     expect(panels.every(panel => !panel.hidden)).toBe(true);
     expect(document.querySelector('[data-why-toggle]')).toBeNull();
-    expect(panels[0].querySelector('.li-answer-verdict, .li-answer-check')).not.toBeNull();
+    expect(panels[0].querySelectorAll('.li-answer-check')).toHaveLength(1);
+    expect(panels[0].querySelector('.li-answer-verdict')).toBeNull();
     expect(panels[0].textContent).not.toContain('What to know today');
-    // The actions, spelled out, on every card: Open trail, Save, On the map,
-    // Directions.
-    const actions = [...rows[0].querySelectorAll('.li-card-actions .li-act')].map(el => el.textContent.trim());
-    expect(actions.slice(0, 3)).toEqual(['Open trail', 'Save', 'On the map']);
-    expect(document.querySelectorAll('#returningTrailList .li-card-actions')).toHaveLength(5);
+    // No button row on the website: the whole card opens the trail, Save is
+    // the heart on the photo, the photo finds it on the map.
+    expect(rows[0].querySelector('.li-card-actions')).toBeNull();
+    expect(rows[0].querySelector('.li-card-photo .li-heart.save-btn').getAttribute('aria-label')).toMatch(/^Save /);
     expect(document.querySelector('.li-answer-open')).toBeNull();
     expect(document.querySelector('#returningTrailList .li-row-bar')).toBeNull();
-    // Labelled facts (the trail level joins them where trail-level.js loads).
-    expect([...rows[0].querySelectorAll('.li-facts dt')].map(dt => dt.textContent).slice(0, 3))
-      .toEqual(['Distance', 'Climb', 'Time']);
+    // One facts line, its labels kept for screen readers.
+    expect(rows[0].querySelector('.li-facts-line').textContent).toMatch(/^Distance: \S+ km.* · Climb: \d+ m up · Time: /);
     const styles = fs.readFileSync(path.join(__dirname, 'styles.css'), 'utf8');
     expect(styles).not.toMatch(/\.locate-btn[{:]/);
     // The alternatives heading follows the three picks, before the fourth card.
@@ -1095,7 +1096,7 @@ describe('returning homepage region + valley filters', () => {
     return document.querySelector('.li-answer-explanation');
   };
 
-  test('a strong option says one "Why" line and one "Watch" line', async () => {
+  test('a strong option says its Watch line, or its Why with nothing to watch', async () => {
     const positives = [
       { code:'trail.terrain.within-tolerance', message:'Terrain is fine.' },
       { code:'trail.distance.within-range', message:'Distance is within range.', vars:{ distance:'3.6' } },
@@ -1111,14 +1112,24 @@ describe('returning homepage region + valley filters', () => {
       cautions:[{ message:'No confirmed water on the route, so carry it all.' }, { message:'Busy at weekends.' }],
       hardStops:[], unknowns:[],
     });
-    // Three facts at most, however many positives there are; the distance
-    // is in the facts above, so the Why starts after it.
-    expect(panel.querySelector('.li-answer-verdict').textContent)
-      .toBe('Why: a gentle 39 m climb and no slopes too steep.');
-    expect(panel.querySelector('.li-answer-verdict .li-answer-tag.is-fit').textContent).toBe('Why:');
+    // A compact card has one line: with something to watch, that is it.
+    expect(panel.querySelector('.li-answer-verdict')).toBeNull();
     expect([...panel.querySelectorAll('.li-answer-check')].map(line => line.textContent))
       .toEqual(['Watch: No confirmed water on the route, so carry it all.']);
     expect(panel.querySelector('ul')).toBeNull();
+
+    // Nothing to watch: the line says why it fits instead. Three facts at
+    // most, however many positives there are; the distance is in the facts
+    // above, so the Why starts after it.
+    const calm = await answerCard({
+      scoringVersion:'1.6.0', score:86, category:'strong-option', confidence:'high',
+      positiveReasons:positives, factors:positives.map(entry => ({ ...entry, impact:0 })),
+      cautions:[], hardStops:[], unknowns:[],
+    });
+    expect(calm.querySelector('.li-answer-verdict').textContent)
+      .toBe('Why: a gentle 39 m climb and no slopes too steep.');
+    expect(calm.querySelector('.li-answer-verdict .li-answer-tag.is-fit').textContent).toBe('Why:');
+    expect(calm.querySelector('.li-answer-check')).toBeNull();
   });
 
   test('a Not recommended card asks why not, and never says it fits', async () => {
@@ -1150,7 +1161,7 @@ describe('returning homepage region + valley filters', () => {
     vm.runInContext('liLocationContext = { kind:"area", country:"FR", region:"savoy", valley:"all", label:"Savoy" }; liSetWalkDate(liDateOffsetIso(1));', context);
     await vm.runInContext('renderReturningHomepage({ name:"Teo" });', context);
 
-    expect(document.getElementById('returningHeading').textContent).toMatch(/^Best walk for Teo in Savoy /);
+    expect(document.getElementById('returningHeading').textContent).toMatch(/^Walks for Teo in Savoy /);
     expect(document.getElementById('returningHeading').textContent).not.toContain(' today');
     expect(document.getElementById('liRecommendationDate').value).toBe(vm.runInContext('liDateOffsetIso(1)', context));
   });
@@ -1378,7 +1389,8 @@ describe('map-first returning homepage layout contract', () => {
     // Every door to a trail is built by one function now, so the return target
     // and the planned day cannot be attached to some of them and not others.
     expect(script).toContain('window.location.href = liTrailHref(trail.id);');
-    expect((script.match(/liTrailHref\(/g) || []).length).toBeGreaterThanOrEqual(7);
+    // Compact cards dropped the Open trail button; the name and the card still use it.
+    expect((script.match(/liTrailHref\(/g) || []).length).toBeGreaterThanOrEqual(6);
     expect(script).not.toContain("'trail.html?id=' + ");
     expect(script).not.toContain('focusMapOnTrail(trail.id, matches)');
     expect(script).not.toContain("search.addEventListener('focus', () => {\n      window.location.href = 'search.html");
@@ -1416,7 +1428,9 @@ describe('map-first returning homepage layout contract', () => {
     expect(html).not.toContain('id="liRecordFab"');
     expect(html).not.toContain('class="li-pane-toggle"');
     expect(html).not.toContain('<details class="li-legend">');
-    expect(html).toContain('class="li-rank-map-key" aria-label="Map key"');
+    // The key folds into one button on the map (owner, 4 Dec 2026).
+    expect(html).toContain('<button type="button" class="li-map-key-btn" id="liMapKeyBtn" aria-expanded="false" aria-controls="liMapKey">');
+    expect(html).toContain('class="li-rank-map-key" id="liMapKey" hidden aria-label="Map key"');
     // The sheet opens at the middle snap. It used to open at the lowest, which
     // gives the list ~50px while the card at the top of it -- the whole point
     // of the page -- is over 400px tall, so the recommendation arrived as a
