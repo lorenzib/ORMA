@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "seeboden-sueduferweg",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.7,
+    "ascentM": 91,
+    "highestPointM": 635,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 74
+  },
+  "trailhead": {
+    "lat": 46.812679,
+    "lng": 13.509232,
+    "label": "Hiking start point above the Seehotel Steiner, Seeboden"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first and last kilometre are on the Süduferweg, an asphalt lane used by cars to the lakeside houses and hotels: keep your dog on a short lead there.",
+    "The lakeside path is narrow, with roots and short ups and downs close to the water; on the shaded north-facing shore it can stay icy in winter: watch your footing and your dog’s paws.",
+    "Keep your dog out of the reeds and the water along the shore, which is a protected area for water birds.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Along the south shore of the Millstätter See from Seeboden": "Lungo la riva sud del Millstätter See da Seeboden",
+    "Hiking start point above the Seehotel Steiner, Seeboden": "Punto di partenza escursioni sopra il Seehotel Steiner, Seeboden",
+    "The first and last kilometre are on the Süduferweg, an asphalt lane used by cars to the lakeside houses and hotels: keep your dog on a short lead there.": "Il primo e l’ultimo chilometro sono sul Süduferweg, una stradina asfaltata percorsa dalle auto dirette alle case e agli hotel sul lago: tieni il cane al guinzaglio corto.",
+    "The lakeside path is narrow, with roots and short ups and downs close to the water; on the shaded north-facing shore it can stay icy in winter: watch your footing and your dog’s paws.": "Il sentiero in riva al lago è stretto, con radici e brevi saliscendi vicino all’acqua; sulla sponda in ombra esposta a nord in inverno può restare ghiacciato: fai attenzione a dove metti i piedi e alle zampe del cane.",
+    "Keep your dog out of the reeds and the water along the shore, which is a protected area for water birds.": "Tieni il cane fuori dai canneti e dall’acqua lungo la riva, che è un’area protetta per gli uccelli acquatici."
+  }
+}

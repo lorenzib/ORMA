@@ -21,6 +21,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - Neither do CAI sections, unless the owner adds them. Added so far: CAI Sampierdarena (Genoa) on Outdooractive (owner, 28 Nov 2026).
 - **Size:** 1.5–15.5 km and at most 810 m of climb, after any there-and-back doubling.
 - **Not in scope:** plain or lowland walks, seasonal village routes, and variants of another route.
+  - **Year-round village loops (owner, 4 Dec 2026):** “seasonal village routes” means village routes a board offers only for a season. A year-round flat village loop that fits the “Flat winter walks on lanes” exception (see Roads) is in scope and is not held by this line. First case: Grimentz, Grande giro di Roua (Val d’Anniviers, board months January to December, lanes 79%).
 - **Multi-day routes:** a single stage of a multi-day route (Alta Via dei Monti Liguri, RivierALP hut treks) is screened as a there-and-back day walk on the same path, like any one-way walk (owner, 28 Nov 2026). The size limits apply after doubling.
 
 ## The line
@@ -106,6 +107,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - At least 3 in 10 walks added in any 30 days must be good all winter: in season, and not hidden, in each of December, January and February. See `backoffice/OPERATING_STANDARD.md`.
 - While ORMA is under the quota (`npm run report:winter-mix`), prefer pools likely to give winter walks: lakes, the Ligurian hinterland, low valleys and basins.
 - The quota never relaxes a screening rule.
+- **Prepared winter path with no months (owner, 4 Dec 2026):** when a board marks a walk as a prepared winter path and lists it on its winter map but gives no months, build it as a winter walk with the default Nov–Apr season (St-Luc – Chandolin).
 - **Snowshoes on the equipment list (owner, 4 Dec 2026):** if a board recommends snowshoes for a walk, it is a snowshoe route and is held, even when the same board calls it a prepared winter path. First case: Dobratsch – Rosstratte (OA 9412491).
 
 ## Lifts

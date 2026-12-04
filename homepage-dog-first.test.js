@@ -85,4 +85,14 @@ describe('homepage dog first', () => {
     expect(gate).toContain("!hasDog&&!member");
     expect(gate).toContain("p.get('dog')==='1'");
   });
+
+  // 4 Dec 2026: a guest who already had a dog saw both welcomes stacked,
+  // because display:flex beat the hidden attribute.
+  test('the hidden dog-first welcome really is hidden', () => {
+    const fs = require('fs');
+    const path = require('path');
+    const css = fs.readFileSync(path.join(__dirname, 'homepage-editorial.css'), 'utf8');
+    expect(css).toContain('.hp-dogfirst[hidden]{display:none;}');
+    expect(css.indexOf('.hp-dogfirst[hidden]{display:none;}')).toBeGreaterThan(css.indexOf('.hp-dogfirst{width:100%;'));
+  });
 });

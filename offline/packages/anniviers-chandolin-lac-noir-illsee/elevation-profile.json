@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "anniviers-chandolin-lac-noir-illsee",
+  "distanceKm": 11.5,
+  "ascentM": 760,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1991
+    },
+    {
+      "km": 0.9,
+      "elev": 2039
+    },
+    {
+      "km": 1.8,
+      "elev": 2045
+    },
+    {
+      "km": 2.6,
+      "elev": 2122
+    },
+    {
+      "km": 3.5,
+      "elev": 2294
+    },
+    {
+      "km": 4.4,
+      "elev": 2284
+    },
+    {
+      "km": 5.3,
+      "elev": 2394
+    },
+    {
+      "km": 6.1,
+      "elev": 2475
+    },
+    {
+      "km": 7,
+      "elev": 2381
+    },
+    {
+      "km": 7.9,
+      "elev": 2438
+    },
+    {
+      "km": 8.8,
+      "elev": 2511
+    },
+    {
+      "km": 9.6,
+      "elev": 2308
+    },
+    {
+      "km": 10.5,
+      "elev": 2129
+    },
+    {
+      "km": 11.4,
+      "elev": 2009
+    },
+    {
+      "km": 11.5,
+      "elev": 1991
+    }
+  ]
+}
