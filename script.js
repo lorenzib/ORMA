@@ -1542,6 +1542,19 @@ function liTrailRelevance(trail, query){
   return finder.relevance(trail, query, { extraPlace });
 }
 
+// "26 km from Alassio" when the search box names a town and the walk was
+// found by being near it (trail-search.js townDistance), '' otherwise.
+function liFromTownText(trail, query){
+  const finder = window.DoloPawsTrailSearch;
+  const text = String(query || '').trim();
+  if(!finder || !finder.townDistance || !text) return '';
+  const region = liRegionConfigs()[trail.region];
+  const extraPlace = [region && region.label, region && region.country].filter(Boolean).join(' ');
+  if(finder.matches(trail, text, { extraPlace, townless:true })) return '';
+  const km = finder.townDistance(trail, text);
+  return km === null ? '' : tx('{km} km from {town}', { km, town:finder.townName(text) });
+}
+
 // The [lng, lat] a trail is pinned at on the map, matching updateMapMarkers:
 // the verified trailhead, else the route start, else the area coordinate.
 function liTrailLngLat(trail){
@@ -3392,7 +3405,7 @@ function renderLiSearchSuggestions(profile){
       option.setAttribute('role', 'option');
       option.setAttribute('aria-selected', String(index === 0));
       const tier = liMatchTier(trail.score);
-      option.innerHTML = `<span class="li-search-option-copy"><strong>${liEscapeHtml(trailDisplayName(trail))}</strong><small>${liEscapeHtml([trail.valley && liShownPlaceLabel(trail.valley), `${localNum(trail.distance)} km`].filter(Boolean).join(' · '))}</small></span><span class="li-search-option-match" style="color:${tier.color}">${liEscapeHtml(tier.label)}</span>`;
+      option.innerHTML = `<span class="li-search-option-copy"><strong>${liEscapeHtml(trailDisplayName(trail))}</strong><small>${liEscapeHtml([liFromTownText(trail, query) || (trail.valley && liShownPlaceLabel(trail.valley)), `${localNum(trail.distance)} km`].filter(Boolean).join(' · '))}</small></span><span class="li-search-option-match" style="color:${tier.color}">${liEscapeHtml(tier.label)}</span>`;
       option.addEventListener('click', () => {
         search.value = trailDisplayName(trail);
         hideLiSearchSuggestions();
@@ -4003,7 +4016,10 @@ async function renderReturningHomepage(profile, options = {}){
     // The whole card opens the trail; the photo finds it on the map.
     // Directions and the Why are on the trail page.
     const explanation = liRecommendationExplanationHtml(t, profile, true, isNew, index === 0, true);
-    const area = t.area ? `<span class="li-row-area">${liPersonalisationText(t.area)}</span>` : '';
+    const fromTown = liFromTownText(t, liQuery);
+    const area = fromTown || t.area
+      ? `<span class="li-row-area">${fromTown ? `<strong>${liEscapeHtml(fromTown)}</strong>${t.area ? ' · ' : ''}` : ''}${t.area ? liPersonalisationText(t.area) : ''}</span>`
+      : '';
     // The app keeps On the map and Directions on its cards (its list is the
     // way to a walk on the trail); the website has them on the trail page.
     const inApp = document.documentElement.classList.contains('orma-app');

@@ -159,3 +159,17 @@ describe('a town finds the walks near it', () => {
     expect(search.didYouMean('alasio', LIGURIA.slice(0, 2))).toBe('Alassio');
   });
 });
+
+describe('the Trails page and towns', () => {
+  const page = require('fs').readFileSync(require('path').join(__dirname, 'browse-trails.html'), 'utf8');
+
+  test('a card found by a town says how far it is from it', () => {
+    expect(page).toContain("bt('hp.sug.fromTown', '{km} km from {town}'");
+    expect(page).toContain('${placeLine(t)}');
+  });
+
+  test('a search already in the address fetches the towns on arrival', () => {
+    const startup = page.slice(page.indexOf('// Arriving with a search in the address'));
+    expect(startup).toContain('finder.ensureTowns(');
+  });
+});
