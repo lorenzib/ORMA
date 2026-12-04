@@ -9,7 +9,10 @@ const css = fs.readFileSync(path.join(__dirname, 'trail-layout.css'), 'utf8');
 
 function load({ app = false, phone = false } = {}) {
   document.documentElement.className = app ? 'orma-app' : '';
-  document.body.innerHTML = html.slice(html.indexOf('<body'), html.lastIndexOf('</body>')).replace(/<script[\s\S]*?<\/script>/g, '');
+  // Parse the page and drop its scripts as elements, then show its body.
+  const parsed = new DOMParser().parseFromString(html, 'text/html');
+  parsed.querySelectorAll('script').forEach(el => el.remove());
+  document.body.innerHTML = parsed.body.innerHTML;
   window.matchMedia = query => ({ matches: phone && /max-width:980px/.test(query), addEventListener() {} });
   window.ORMATrailCards = undefined;
   // eslint-disable-next-line no-new-func
