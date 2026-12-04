@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "primiero-rifugio-treviso-val-canali",
   "name": "Rifugio Treviso loop in Val Canali",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T21:59:01.688Z",
+  "version": "2026.12.04-beta.2",
+  "generatedAt": "2026-12-04T10:47:06.904Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 357000,
@@ -217,7 +217,7 @@
       "label": "Rifugio Treviso loop in Val Canali routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 61164,
-      "sha256": "85ead62dae63fd761e6e2959f7fdf648ec8b9ce0bf444a94239cc7eafe4babfd"
+      "sha256": "62557e308931607595c003bb12107f40a97574151102a43b1d8c3511276fe8f0"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Rifugio Treviso loop in Val Canali safety information",
       "url": "safety.json",
       "bytes": 2878,
-      "sha256": "9fb0210a244d7254514ba6233b0a61c9562aa8aee0157726374855bf90d16171"
+      "sha256": "dc984753a016fbe100af1fe8c734e8207e3ddf1d07ae410f4496de27ba394ec9"
     }
   ]
 }

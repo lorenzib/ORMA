@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "paganella-giro-lago-di-andalo",
   "name": "Around the Lago di Andalo",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T21:39:55.279Z",
+  "version": "2026.12.04-beta.2",
+  "generatedAt": "2026-12-04T10:47:05.362Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 476829,
@@ -217,7 +217,7 @@
       "label": "Around the Lago di Andalo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 43830,
-      "sha256": "4366b791a74dcbfb1d9a6a25342091b6aa8306cd4e08e78c55440e924b202335"
+      "sha256": "34255d4b026e08f0b3ca5b79580cacb4ee5a6a7b74b275ef72fc0c25bb392d97"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Around the Lago di Andalo safety information",
       "url": "safety.json",
       "bytes": 2574,
-      "sha256": "8299749a250ca1a65694cbaefa55fd0202c6371e7f550c6c49f9345dc1541eb0"
+      "sha256": "827fd3b5a50a1a3801ec0c45df1dc2f634a9264c8927534c3b5145b76d99737f"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "alpbachtal-kultour-burgenweg",
   "name": "The KulTour castles loop from Rattenberg",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T20:25:37.615Z",
+  "version": "2026.12.04-beta.2",
+  "generatedAt": "2026-12-04T10:47:03.069Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1422456,
@@ -217,7 +217,7 @@
       "label": "The KulTour castles loop from Rattenberg routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 391392,
-      "sha256": "e8c0758c79b0911a2ea80e4d062299e53d5fae2b00bed4a8fe664ba91abe4ca4"
+      "sha256": "3bcbf5cfc6449172f49c487f20feebfeca131cbca252321b9b0ec162232ec061"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "The KulTour castles loop from Rattenberg safety information",
       "url": "safety.json",
       "bytes": 2991,
-      "sha256": "9a31524c347178cf333ddbae3134729a51af7ed780b607ac5f3ef32af4246308"
+      "sha256": "14d796b7d6ca199efdaba9365f6a2541e9f5a37cc774a97377dfe6d26a469252"
     }
   ]
 }

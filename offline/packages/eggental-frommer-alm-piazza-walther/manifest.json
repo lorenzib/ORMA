@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "eggental-frommer-alm-piazza-walther",
   "name": "The Piazza Walther mountain cinema from the Frommer Alm",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T20:07:13.197Z",
+  "version": "2026.12.04-beta.2",
+  "generatedAt": "2026-12-04T10:47:01.266Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 492625,
@@ -217,7 +217,7 @@
       "label": "The Piazza Walther mountain cinema from the Frommer Alm routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 41393,
-      "sha256": "98ac6d80729177937d3e79967ba6b6092ee47b1001fb219d98bd20e90bfc225e"
+      "sha256": "59cf30682292a74332d95a75e03a3b33fe559c517c1554f84db6c4f858236410"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "The Piazza Walther mountain cinema from the Frommer Alm safety information",
       "url": "safety.json",
       "bytes": 2584,
-      "sha256": "ec8bf28f7f5afc66da4eec46664e64e060e0ee538c5dd4d56205d6a05ec1b7ac"
+      "sha256": "79ae12869482ede8d61d1b6906f967869ebe90057c8a3952271e9af3638cd5e7"
     }
   ]
 }

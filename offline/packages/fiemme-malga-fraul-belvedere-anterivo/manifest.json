@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "fiemme-malga-fraul-belvedere-anterivo",
   "name": "Malga Fraul and the viewpoint over Anterivo",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T16:49:49.287Z",
+  "version": "2026.12.04-beta.2",
+  "generatedAt": "2026-12-04T10:46:57.443Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 240079,
@@ -217,7 +217,7 @@
       "label": "Malga Fraul and the viewpoint over Anterivo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 38066,
-      "sha256": "fef7d36a3d30dcb5cc865b407e834977fdf8076b027af1bcbf305fd099de1542"
+      "sha256": "da0c43fb85686b4a3fac5d7586ea9995fc179bbac3a77c9e697cbd050c0bf9aa"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Malga Fraul and the viewpoint over Anterivo safety information",
       "url": "safety.json",
       "bytes": 2647,
-      "sha256": "ee0e461dfc3d6d01a529b9887cedb9ece7489f464197219242e608e87430fe7e"
+      "sha256": "e13d387303c8b756752002eae729e4d22147ba0287a88dd7f728623ab1d2c65e"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "eggental-nova-levante-anello-maso-jocher",
   "name": "The Jocher farm loop above Nova Levante",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T20:07:12.426Z",
+  "version": "2026.12.04-beta.2",
+  "generatedAt": "2026-12-04T10:47:00.478Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 768640,
@@ -217,7 +217,7 @@
       "label": "The Jocher farm loop above Nova Levante routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 121965,
-      "sha256": "ed6433499fddebc805f5ddb9cdf9a6bf4fe0ce0f37c834b7655835571a9becf0"
+      "sha256": "dc325c4d975ad19365b373014828cfcb04e2bd2ff314c3f7f246599449f465a7"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "The Jocher farm loop above Nova Levante safety information",
       "url": "safety.json",
       "bytes": 3304,
-      "sha256": "1a260818766326c30d4d3301445680cb9841d677f62d5a00d5e0dc2be3991abe"
+      "sha256": "ca894d2f4278bf79eea56e3799dd5320517c212428acc0af7e211f26cb823d03"
     }
   ]
 }

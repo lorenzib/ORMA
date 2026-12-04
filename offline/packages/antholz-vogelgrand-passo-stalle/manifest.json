@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "antholz-vogelgrand-passo-stalle",
   "name": "The Vogelgrand from Passo Stalle",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T16:34:35.820Z",
+  "version": "2026.12.04-beta.2",
+  "generatedAt": "2026-12-04T10:46:56.714Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 242721,
@@ -217,7 +217,7 @@
       "label": "The Vogelgrand from Passo Stalle routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 44096,
-      "sha256": "2a93d110820778cbedb1ecee2f9893100c314078a7d091064392c6dda9e4a959"
+      "sha256": "c78c30fa3f3d9a63540ce6e3926d0ecb7cf22226929ccce3c4bf655d9e565800"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "The Vogelgrand from Passo Stalle safety information",
       "url": "safety.json",
       "bytes": 2470,
-      "sha256": "417466538a8020ea1fbfbf25185b427f2c4c34cd69d681ae3d5c77cab7fb970b"
+      "sha256": "535ca21c36db62cfc202e0a88cb38201cf7d236539364cafc771f5dc14f17096"
     }
   ]
 }

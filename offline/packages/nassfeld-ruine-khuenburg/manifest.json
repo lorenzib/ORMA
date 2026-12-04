@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "nassfeld-ruine-khuenburg",
   "name": "Up to the Khünburg ruins above the Pressegger See",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T20:26:15.749Z",
+  "version": "2026.12.04-beta.2",
+  "generatedAt": "2026-12-04T10:47:03.795Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 391057,
@@ -217,7 +217,7 @@
       "label": "Up to the Khünburg ruins above the Pressegger See routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 61057,
-      "sha256": "4a93ef880514934dac90ae08a9f03d672150952a9d0aa5a3280c82d903b5d5db"
+      "sha256": "00017d7aca703d914b56eecef14ab7355bddd1813b474c3e2e46e6c1ac128400"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Up to the Khünburg ruins above the Pressegger See safety information",
       "url": "safety.json",
       "bytes": 2025,
-      "sha256": "865236c13285b57a697dafb74a9ba6cb439015a48a31560a19240dc5b9c56e27"
+      "sha256": "7fcc378d644ffb79fb3826c085f7c49d940e12b4883244dd4c1ccb1448ce6901"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "eisacktal-raas-raiermoos",
   "name": "From Raas to the Raiermoos biotope",
-  "version": "2026.12.03-beta.1",
-  "generatedAt": "2026-12-03T22:12:15.442Z",
+  "version": "2026.12.04-beta.2",
+  "generatedAt": "2026-12-04T10:47:09.252Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 276116,
@@ -217,7 +217,7 @@
       "label": "From Raas to the Raiermoos biotope routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 49508,
-      "sha256": "122b76d17bbc3558b52326189f67c3699f52892ab6d59e806a13b593a6a8de02"
+      "sha256": "b3ff5691e9977ebf8fbb3b5ad4d0e579e5cce7f2513fad6ef9e85a1d9b7cd41c"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "From Raas to the Raiermoos biotope safety information",
       "url": "safety.json",
       "bytes": 2973,
-      "sha256": "9c2ba5bbd163f36d0cbe01c4bee5d30f4b4ca4518978abcc8adbd550425ff190"
+      "sha256": "7dcf7bca9955ca729a701bb85701c02005a6db212ee1cfe8e15aa6bbdc268b0b"
     }
   ]
 }
