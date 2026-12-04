@@ -153,3 +153,39 @@ test('two batches that each add a place to regions-config.js keep both places', 
   expect(batch.ADD_ONLY_TEXT).toContain('regions-config.js');
   fs.rmSync(dir, { recursive: true, force: true });
 });
+
+describe('the Bavarian dog standard (owner, 4 December 2026: lead on all walks)', () => {
+  const walk = (dogNotes, itDogNotes) => ({ id: 'bavaria-x', dogNotes, it: { dogNotes: itDogNotes } });
+
+  test('a walk starting in the Bavarian Alps gets the whole-walk lead line and the hunting warning', () => {
+    const w = walk('Grainau has no rule of its own for this path.', 'Grainau non ha una regola sua per questo sentiero.');
+    batch.applyDogStandards({ walks: [w] }, () => ({ lat: 47.4753, lng: 11.0259 }));
+    expect(w.dogNotes).toMatch(/^Keep your dog on a lead for the whole walk/);
+    expect(w.dogNotes).toMatch(/Grainau has no rule/);
+    expect(w.dogNotes).toMatch(/may be shot \(BayJG Art\. 42 and 56\)\.$/);
+    expect(w.it.dogNotes).toMatch(/^Tieni il cane al guinzaglio per tutto il percorso/);
+    expect(w.it.dogNotes).toMatch(/può essere abbattuto/);
+  });
+
+  test('the lead line reads as a lead rule, so the walk gets the lead chip', () => {
+    const A = require('../scoring/recommendation-adapters-v1.js');
+    const w = walk('', '');
+    batch.applyDogStandards({ walks: [w], region: 'bavaria' });
+    expect(A.normalizeTrail({ dogNotes: w.dogNotes }).suitability.dogAccess.status).toBe('leash-required');
+  });
+
+  test('notes that already say so are left alone, and a second run changes nothing', () => {
+    const w = walk('The reserve bans dogs running free, so keep your dog on a lead for the whole walk. A dog chasing game may be shot.',
+      'Tieni il cane al guinzaglio per tutto il percorso. Un cane che insegue la selvaggina può essere abbattuto.');
+    const before = JSON.stringify(w);
+    batch.applyDogStandards({ walks: [w], region: 'bavaria' });
+    batch.applyDogStandards({ walks: [w], region: 'bavaria' });
+    expect(JSON.stringify(w)).toBe(before);
+  });
+
+  test('walks in other regions keep their notes as written', () => {
+    const w = walk('Kramsach has no commune lead order.', 'Kramsach non ha un’ordinanza.');
+    batch.applyDogStandards({ walks: [w] }, () => ({ lat: 47.4597, lng: 11.8884 }));
+    expect(w.dogNotes).toBe('Kramsach has no commune lead order.');
+  });
+});
