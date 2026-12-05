@@ -24,6 +24,14 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - **Year-round village loops (owner, 4 Dec 2026):** “seasonal village routes” means village routes a board offers only for a season. A year-round flat village loop that fits the “Flat winter walks on lanes” exception (see Roads) is in scope and is not held by this line. First case: Grimentz, Grande giro di Roua (Val d’Anniviers, board months January to December, lanes 79%).
 - **Multi-day routes:** a single stage of a multi-day route (Alta Via dei Monti Liguri, RivierALP hut treks) is screened as a there-and-back day walk on the same path, like any one-way walk (owner, 28 Nov 2026). The size limits apply after doubling.
 
+## Mountain walks first (owner, 5 Dec 2026)
+Owner: "make sure that the scouting is considering mountain walks from now on, we really need to cover the walks that aren't offered by other apps or suggested, our specialty is that we have a layer for trails - something that one does not see on Google maps for example".
+- **Mountain walks first.** Pick pools and walks in the mountains: alpine and pre-alpine valleys, slopes, passes, huts, high pastures, lakes and woods above the valley floor. Hill and coastal-hill walks already in scope stay in scope, but come after mountain pools.
+- **Paths, not places.** Favour walks on the official trail network (numbered or waymarked paths, forest tracks, mule tracks) that a general map app or a top-ten list wouldn't suggest. ORMA's edge is the trail layer: a walk that is just a famous viewpoint, a lakeside promenade or a road everyone already finds on Google Maps adds little.
+- **Lesser-known first.** When a pool offers both a famous walk and a quieter one on the same network, scout the quieter one first. Famous walks are still allowed if they pass every rule.
+- **Winter quota.** Meet the winter quota with mountain winter walks where possible (valley-floor and sunny-slope paths in mountain valleys, cleared hut paths), before lowland or lakeside pools.
+- This changes which pools and walks come first. It never relaxes a screening rule (size, grade, roads, dogs, sources).
+
 ## The line
 - `scripts/build-board-line.js` must draw the board's own line on OSM paths. It checks two things:
   - guide coverage of at least 95%;
