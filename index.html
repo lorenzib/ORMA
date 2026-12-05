@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ORMA | Dog Trails &amp; Terrain Guide</title>
-<meta name="description" content="ORMA ranks every Dolomites route by paw safety, shade, water access, and terrain risk, matched to your dog.">
+<title>ORMA: Your Dog&#39;s Next Trail</title>
+<meta name="description" content="ORMA matches every trail to your dog: steepness, shade, water, heat and dog rules, for walks and hikes across the Alps and northern Italy.">
 <link rel="alternate" hreflang="en" href="https://www.app-orma.com/">
 <link rel="alternate" hreflang="it" href="https://www.app-orma.com/it/">
 <link rel="alternate" hreflang="x-default" href="https://www.app-orma.com/">
@@ -30,14 +30,14 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
 <link rel="stylesheet" href="styles.css?v=20261202-95">
 <link rel="stylesheet" href="homepage-mobile.css?v=20260916-1">
-  <link rel="stylesheet" href="homepage-editorial.css?v=20261204-23">
+  <link rel="stylesheet" href="homepage-editorial.css?v=20261204-24">
 <link rel="stylesheet" href="geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="discovery-filters.css">
 </head>
 <body>
 
 <div class="topnav">
-  <a class="brand" href="/" aria-label="ORMA | Dog Trails &amp; Terrain Guide" data-i18n-aria-label="page.index.ormaDogTrailsTerrainGuide"><img src="logo.svg?v=5" alt="">ORMA</a>
+  <a class="brand" href="/" aria-label="ORMA: Your Dog&#39;s Next Trail" data-i18n-aria-label="page.index.ormaDogTrailsTerrainGuide"><img src="logo.svg?v=5" alt="">ORMA</a>
   <div class="links">
     <a href="browse-trails.html" data-i18n="account.nav.browse">Trails</a>
     <a href="collections.html" data-i18n="account.nav.collections">Collections</a>
@@ -120,8 +120,8 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         var ask=p.get('dog')==='1'||(!hasDog&&!member&&!p.get('wizard')&&!p.get('q'));
         if(ask){document.getElementById('newCustomerHomepage').classList.add('hp--dogfirst');document.getElementById('hpDogFirst').hidden=false;}
       })();}catch(e){}</script>
-      <h1 data-i18n="hero.h1">Where are we going today?</h1>
-      <p class="hp-hero-sub" data-i18n="hero.sub">Search by place, terrain and conditions. Every trail explains what may suit your dog and what deserves a closer look.</p>
+      <h1 id="hpHeroTitle" data-i18n="hero.h1">Where are we going today?</h1>
+      <p class="hp-hero-sub" id="hpHeroSub" data-i18n="hero.sub">Walks are scored for a medium dog until you add yours.</p>
 
       <div class="hp-searchcard">
         <div class="hp-search-row">
@@ -172,6 +172,22 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <span class="hp-popular-label" id="hpPopularLabel">Popular:</span>
         <span id="hpPopular"></span>
       </div>
+      <!-- One welcome (owner, 4 Dec 2026): a guest whose dog is known gets the
+           dog's name in the headline and these two links; no guest strip, dog
+           picker, filters or chips on the photo. The guest controller fills them. -->
+      <p class="hp-hero-links" id="hpHeroLinks" hidden><a id="hpHeroBest" href="browse-trails.html"></a><a id="hpHeroChange" href="/?dog=1"></a></p>
+      <script>/* The dog's name goes in the headline before the first paint;
+         the guest controller repaints it with the dictionary once that loads. */
+      try{(function(){
+        var d=JSON.parse(localStorage.getItem('dolopaws-pending-dog-profile')||'null');
+        var name=d&&typeof d.name==='string'?d.name.trim():'';
+        if(!name||name==='Your dog'||name==='Il tuo cane')return;
+        var it=document.documentElement.lang==='it';
+        var h=document.getElementById('hpHeroTitle'),p=document.getElementById('hpHeroSub');
+        h.removeAttribute('data-i18n');p.removeAttribute('data-i18n');
+        h.textContent=it?'Dove cammina '+name+' oggi?':'Where is '+name+' walking today?';
+        p.textContent=it?'Ogni passeggiata è valutata per '+name+'.':'Every walk is scored for '+name+'.';
+      })();}catch(e){}</script>
     </div>
   </div>
 
@@ -188,7 +204,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 
   <!-- ================= DARK APP HEADER ================= -->
   <header class="li-top">
-    <a class="li-brand" href="/" aria-label="ORMA | Dog Trails &amp; Terrain Guide" data-i18n-aria-label="page.index.ormaDogTrailsTerrainGuide"><img src="logo.svg?v=5" alt="">ORMA</a>
+    <a class="li-brand" href="/" aria-label="ORMA: Your Dog&#39;s Next Trail" data-i18n-aria-label="page.index.ormaDogTrailsTerrainGuide"><img src="logo.svg?v=5" alt="">ORMA</a>
     <nav class="li-nav" aria-label="Site" data-i18n-aria-label="page.index.site">
       <a href="browse-trails.html" data-i18n="account.nav.browse">Trails</a>
       <a href="collections.html" data-i18n="account.nav.collections">Collections</a>
@@ -641,7 +657,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="script.js?v=20261202-2" defer></script>
 <script src="dog-wizard.js?v=20260917-1" defer></script>
 <script src="collections-data.js?v=20261202-60" defer></script>
-<script src="trail-weather-window.js?v=20261106-2"></script><script src="homepage-conditions.js?v=20260908-2"></script><script src="homepage-search.js?v=20261204-42" defer></script><script src="homepage-dog-first.js?v=20261204-1" defer></script>
+<script src="trail-weather-window.js?v=20261106-2"></script><script src="homepage-conditions.js?v=20260908-2"></script><script src="homepage-search.js?v=20261204-45" defer></script><script src="homepage-dog-first.js?v=20261204-1" defer></script>
 <script src="homepage-mobile.js?v=20261120-om1" defer></script>
 </body>
 </html>

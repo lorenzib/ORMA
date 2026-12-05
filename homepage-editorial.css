@@ -824,3 +824,30 @@ html.orma-app #liMoveSearch{display:none !important;}
   .hp-mapcard{margin:24px 0;padding:16px;gap:12px;}
   .hp-steps-list{grid-template-columns:minmax(0,1fr);}
 }
+
+/* One welcome on the guest homepage (owner, 4 Dec 2026). The search hero is
+   the same shape as the dog-first question: a headline, one line, one field
+   and one button. The guest strip, the dog picker, the filters and the season
+   chips are not shown here; filters live on the Trails page and the season's
+   ideas are the tiles under the photo. */
+#newCustomerHomepage .hp-guestbar--homepage,
+#newCustomerHomepage .hp-search-row > .hp-menuwrap,
+#newCustomerHomepage .hp-filt-wrap,
+#newCustomerHomepage .hp-popular{display:none;}
+#newCustomerHomepage .hp-hero-inner h1{font-size:var(--text-title,32px);line-height:1.12;margin:0 0 10px;}
+#newCustomerHomepage .hp-hero-sub{font-size:var(--text-body,16px);margin:0 0 20px;}
+/* Not while the dog-first question is showing: it hides everything else. */
+#newCustomerHomepage:not(.hp--dogfirst) .hp-searchcard{display:flex;align-items:stretch;gap:8px;max-width:560px;padding:0;background:none;border-radius:0;box-shadow:none;}
+#newCustomerHomepage .hp-search-row{flex:1 1 auto;min-width:0;height:52px;box-sizing:border-box;padding:0 14px;background:#fff;border-radius:12px;box-shadow:0 16px 40px -18px rgba(23,42,28,.6);}
+#newCustomerHomepage .hp-filter-row{flex:none;margin:0;padding:0;border:0;}
+#newCustomerHomepage .hp-filter-row .hp-search-btn{height:52px;min-height:52px;padding:0 22px;border-radius:12px;font-size:16px;}
+.hp-hero-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;margin:16px 0 0;}
+.hp-hero-links[hidden]{display:none;}
+.hp-hero-links a{min-height:24px;color:#fff;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-shadow:0 1px 12px rgba(0,0,0,.58);}
+.hp-hero-links a:focus-visible{outline:3px solid #F5F2E8;outline-offset:3px;border-radius:4px;}
+@media (max-width:700px){
+  #newCustomerHomepage .hp-hero-inner h1{font-size:28px;}
+  #newCustomerHomepage .hp-searchcard{flex-direction:column;}
+  #newCustomerHomepage .hp-search-row{flex:none;flex-wrap:nowrap;}
+  #newCustomerHomepage .hp-filter-row .hp-search-btn{width:100%;}
+}

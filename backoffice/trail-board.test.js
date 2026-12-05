@@ -2,7 +2,8 @@
 
 const fs = require('fs');
 const path = require('path');
-const { buildTrailBoard, badgeOf } = require('./workflows/build-trail-board');
+const { buildTrailBoard, badgeOf, ROW_DEFAULTS, compactTrailRow, expandTrailRow, compactTrailBoard, expandTrailBoard,
+  writeTrailBoard } = require('./workflows/build-trail-board');
 const { ACTIONS, actionsFor, planRequestPass, runForDispatch, settleDispatched, MAX_NAMED_ADMISSIONS } = require('./workflows/trail-requests');
 const { planReconsideration } = require('./workflows/reconsider-rejected-trails');
 const { recordTrailBoard } = require('./workflows/run-live-backoffice-worker');
@@ -126,12 +127,90 @@ describe('the trail board', () => {
     expect(real.trails[0].slug).toBe(manifest.trailSlug[first.id]);
   });
 
-  test('the whole catalogue fits comfortably in one Firestore document', () => {
-    const { loadProductionTrails } = require('../scripts/load-production-trails');
-    const real = buildTrailBoard({ trails: loadProductionTrails(path.resolve(__dirname, '..')) });
-    // Firestore's hard limit is 1 MiB per document; 600 KiB keeps a wide margin
-    // until the board is split across documents (catalogue past ~1,000 walks).
-    expect(JSON.stringify(real).length).toBeLessThan(600 * 1024);
+});
+
+/**
+ * The board grows with the catalogue, and the goal is 10,000 walks. One
+ * Firestore property holds 1,048,487 bytes, so the store writes a large board
+ * in pieces (json-shards-v1) and the board leaves defaults out of its rows.
+ */
+describe('the board at 10,000 walks', () => {
+  const { FirestoreBackofficeStore, SHARD_BYTES, MAX_ARTIFACT_SHARDS, shardDocumentId } = require('./services/firestore-backoffice-store');
+  const FIRESTORE_DOCUMENT_BYTES = 1048576;
+  // Storage size as Firestore counts it: each field name and string is its
+  // UTF-8 bytes plus one, a number eight, a timestamp or other value eight,
+  // the document 32 plus its name.
+  const firestoreBytes = (id, doc) => 32 + Buffer.byteLength(id, 'utf8') + 1 + Object.entries(doc).reduce((sum, [key, value]) =>
+    sum + Buffer.byteLength(key, 'utf8') + 1 + (typeof value === 'string' ? Buffer.byteLength(value, 'utf8') + 1 : 8), 0);
+  const { loadProductionTrails } = require('../scripts/load-production-trails');
+  const catalogue = loadProductionTrails(path.resolve(__dirname, '..'));
+  const bytes = value => Buffer.byteLength(JSON.stringify(value), 'utf8');
+
+  // The real catalogue copied under new ids until it reaches `count` walks.
+  function syntheticCatalogue(count){
+    const out = [];
+    for(let index = 0; out.length < count; index += 1){
+      const source = catalogue[index % catalogue.length];
+      out.push({ ...source, id: `${source.id}-${Math.floor(index / catalogue.length)}` });
+    }
+    return out;
+  }
+
+  // Firestore, as far as the store uses it for artifacts (artifact-shards.test.js).
+  function memoryDb(){
+    const docs = new Map();
+    const ref = id => ({ id, get: async () => ({ exists: docs.has(id), data: () => docs.get(id) }),
+      set: async (value, options = {}) => { docs.set(id, options.merge ? { ...(docs.get(id) || {}), ...value } : value); } });
+    return { docs, settings(){}, collection: () => ({ doc: ref }),
+      getAll: async (...refs) => Promise.all(refs.map(item => item.get())),
+      batch(){ const ops = []; return { set: (item, value, options) => ops.push(() => item.set(value, options)),
+        delete: item => ops.push(() => docs.delete(item.id)), commit: async () => { for(const op of ops) await op(); } }; } };
+  }
+
+  test('a stored row is at most 420 bytes on average for the real catalogue', () => {
+    const stored = compactTrailBoard(buildTrailBoard({ trails: catalogue }));
+    expect(bytes(stored.trails) / stored.trails.length).toBeLessThan(420);
+  });
+
+  test('a stored row reads back as the row the builder made, and an old full row is unchanged', () => {
+    const built = buildTrailBoard({ trails: catalogue.slice(0, 200) }).trails.concat(board().trails);
+    for(const row of built){
+      expect(expandTrailRow(compactTrailRow(row))).toEqual(row);
+      expect(expandTrailRow(row)).toEqual(row);
+    }
+  });
+
+  test('every document of a 10,000-walk board stays well under the Firestore limit, and it reads back whole', async () => {
+    const built = buildTrailBoard({ trails: syntheticCatalogue(10000), at: '2026-12-04T12:00:00Z' });
+    expect(built.summary.trails).toBe(10000);
+    const db = memoryDb();
+    await writeTrailBoard(new FirestoreBackofficeStore({ db }), built);
+    const head = db.docs.get('trail-board');
+    expect(head.trails).toBe(10000);
+    // Room to grow: no more than two thirds of the pieces the store allows.
+    expect(head.shardCount).toBeLessThanOrEqual(Math.floor(MAX_ARTIFACT_SHARDS * 2 / 3));
+    for(let index = 0; index < head.shardCount; index += 1){
+      const id = index ? shardDocumentId('trail-board', index) : 'trail-board';
+      const doc = db.docs.get(id);
+      expect(Buffer.byteLength(doc.data, 'utf8')).toBeLessThanOrEqual(SHARD_BYTES);
+      expect(firestoreBytes(id, doc)).toBeLessThan(FIRESTORE_DOCUMENT_BYTES * 0.9);
+    }
+    const read = expandTrailBoard(await new FirestoreBackofficeStore({ db }).getArtifact('trail-board'));
+    expect(read).toEqual(built);
+  });
+
+  test('the page puts back the same defaults the worker leaves out', () => {
+    const page = fs.readFileSync(path.join(__dirname, '..', 'backoffice-trail-board.js'), 'utf8');
+    const literal = page.match(/const ROW_DEFAULTS=(\{[\s\S]*?\});/)[1];
+    expect(new Function(`return ${literal}`)()).toEqual({ ...ROW_DEFAULTS });
+    expect(page).toContain('.map(expandRow)');
+  });
+
+  test('a request is planned the same from a stored board as from a built one', () => {
+    const built = board();
+    const stored = expandTrailBoard(JSON.parse(JSON.stringify(compactTrailBoard(built))));
+    const queued = built.trails.flatMap(entry => Object.keys(ACTIONS).map(action => ({ id: `${entry.id}-${action}`, trailId: entry.id, action, status: 'queued', submittedAt: '2026-10-21T12:00:00Z' })));
+    expect(planRequestPass({ queued, board: stored })).toEqual(planRequestPass({ queued, board: built }));
   });
 });
 
