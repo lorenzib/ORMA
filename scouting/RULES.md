@@ -21,6 +21,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - Neither do CAI sections, unless the owner adds them. Added so far: CAI Sampierdarena (Genoa) on Outdooractive (owner, 28 Nov 2026).
 - **Size:** 1.5–15.5 km and at most 810 m of climb, after any there-and-back doubling.
 - **Not in scope:** plain or lowland walks, seasonal village routes, and variants of another route.
+- **Nature walks only (owner, 5 Dec 2026: "we do not do city walks and we stay in nature"):** a walk must be mostly in nature (paths, tracks, forest, meadow, lakeshore). A walk whose route runs mainly through a town or village centre is out of scope, even when it passes the road and lanes rules: Stadtrundgang / Ortsrundgang, giro storico, centro storico, history and culture walks, village strolls. First case: Gmünd history walk (Katschberg, #1902 closed). Walks that pass through a village but end in or mostly cover nature stay (owner, 5 Dec: Grimentz Roua, Cascata di Sopino, Someda kept).
   - **Year-round village loops (owner, 4 Dec 2026):** “seasonal village routes” means village routes a board offers only for a season. A year-round flat village loop that fits the “Flat winter walks on lanes” exception (see Roads) is in scope and is not held by this line. First case: Grimentz, Grande giro di Roua (Val d’Anniviers, board months January to December, lanes 79%).
 - **Multi-day routes:** a single stage of a multi-day route (Alta Via dei Monti Liguri, RivierALP hut treks) is screened as a there-and-back day walk on the same path, like any one-way walk (owner, 28 Nov 2026). The size limits apply after doubling.
 
@@ -70,6 +71,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - "È possibile proseguire" (an onward option) is fine.
 - **Part of the route (owner, 3 Dec 2026):** wording that you can walk only part of a route is not a variant (Sentier des abeilles, Morgins).
 - **Optional extension (owner, 3 Dec 2026):** an optional extension beyond the walk (e.g. "variante prolungamento" to a hut) is not a variant: build the walk (Belle Etoile, Champéry, with its extension to Susanfe).
+- **Optional ending a few metres from the start (owner, 4 Dec 2026):** an alternative end point a few metres from the start (Hansbauerhütte next to the Sommereggerhütte) is not variant wording, because the line is the same; build it ending at the start (Tschiernock full round).
 
 ## Times
 - Use the board's time.

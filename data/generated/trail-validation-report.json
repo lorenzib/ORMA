@@ -10,17 +10,17 @@
     "regions-config.js"
   ],
   "totals": {
-    "sourceRecords": 813,
-    "canonicalRecords": 813,
-    "published": 804,
-    "draft": 9,
+    "sourceRecords": 815,
+    "canonicalRecords": 815,
+    "published": 808,
+    "draft": 7,
     "errors": 0
   },
   "byOrigin": {
     "curated": {
-      "total": 664,
-      "published": 662,
-      "draft": 2
+      "total": 666,
+      "published": 666,
+      "draft": 0
     },
     "osm": {
       "total": 149,
@@ -76,20 +76,6 @@
       "slug": "marmottes",
       "reasons": [
         "withdrawn pending review: pipeline-rejected"
-      ]
-    },
-    {
-      "id": "fassa-val-freida",
-      "slug": "sulle-tracce-dei-pastori-all-imbocco-della-val-freida",
-      "reasons": [
-        "withdrawn pending review: road-rule"
-      ]
-    },
-    {
-      "id": "fassa-moena-soraga-acqua",
-      "slug": "da-moena-a-soraga-dove-l-acqua-ha-segnato-la-storia",
-      "reasons": [
-        "withdrawn pending review: road-rule"
       ]
     }
   ],

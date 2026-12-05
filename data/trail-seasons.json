@@ -9467,6 +9467,22 @@
         }
       }
     },
+    "seeboden-tschiernock-hoehenrundweg": {
+      "highPoint": 2093,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2093
+      }
+    },
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": {
       "highPoint": 1498,
       "snow": {
@@ -11909,6 +11925,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1811
+      }
+    },
+    "valle-maira-sentiero-dei-ciclamini": {
+      "highPoint": 1079,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1079
       }
     },
     "valle-pesio-giro-delle-borgate": {
