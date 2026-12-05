@@ -254,12 +254,25 @@
         out.strip.forEach(m => { m.state = winter.includes(m.month) ? 'good' : 'off'; });
         out.line = tx('A winter walk, recommended {range}.', { range: monthRange(winter) });
       }
-      out.source = {
+      const boardSource = source => ({
         before: tx('Source: '),
-        label: tx(season.recommended.source.label),
-        url: season.recommended.source.url,
-        after: tx(', read on {date}.', { date: readOn(season.recommended.source.accessedAt) }),
-      };
+        label: tx(source.label),
+        url: source.url,
+        after: tx(', read on {date}.', { date: readOn(source.accessedAt) }),
+      });
+      out.source = boardSource(season.recommended.source);
+      out.sources = [out.source];
+      // A winter walk that also works without snow (owner, 4 December 2026):
+      // the winter board's months and the summer board's months, each with
+      // its own source.
+      const summer = season.recommended.summer;
+      if (summer && Array.isArray(season.recommended.winter)) {
+        out.line = [
+          tx('A winter walk {range} that also works without snow.', { range: monthRange(season.recommended.winter) }),
+          tx('The board’s summer walk here is recommended {range}.', { range: monthRange(summer.months) }),
+        ].join(' ');
+        out.sources = [out.source, boardSource(summer.source)];
+      }
       out.legend = [['good', tx('Recommended')], ['off', tx('Outside the season')]];
     } else if (season.snow && season.snow.likelihood === 'occasional') {
       // Below 800 m: a walk all year, and the line says when a cold spell

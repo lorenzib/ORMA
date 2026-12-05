@@ -1,5 +1,7 @@
+const fs = require('fs');
+const path = require('path');
 const words = require('./trail-season-words.js');
-const { applyTrailSeasons } = require('./scripts/trail-seasons');
+const { applyTrailSeasons, validateSeason, carryOwnerCalls } = require('./scripts/trail-seasons');
 const { loadProductionTrails } = require('./scripts/load-production-trails');
 
 // A winter walk is the board's winter tour of a path, with its own record
@@ -38,7 +40,8 @@ describe('winter walks are offered only in winter', () => {
     expect(words.nowNote(allYear, 1)).toBe('January is in this walk’s season.');
   });
 
-  test('the live winter walks carry the flag and sit out the summer', () => {
+  test('the live winter walks: winter-only ones sit out the summer, year-round ones do not', () => {
+    const entries = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'trail-seasons.json'), 'utf8')).trails;
     const trails = loadProductionTrails(__dirname).filter(trail => trail.id.startsWith('winter-'));
     expect(trails.map(trail => trail.id).sort()).toEqual([
       'winter-carezza-baita-haeusler-sam',
@@ -49,9 +52,19 @@ describe('winter walks are offered only in winter', () => {
       'winter-voels-voelser-weiher',
     ]);
     trails.forEach(trail => {
-      expect(trail.season.winterWalk).toBe(true);
-      expect(words.hiddenThisMonth(trail.season, 7)).toBe(true);
-      expect(words.hiddenThisMonth(trail.season, 12)).toBe(false);
+      const entry = entries[trail.id];
+      expect(Boolean(entry.yearRound) !== Boolean(entry.winterOnly)).toBe(true);
+      if (entry.yearRound) {
+        expect(trail.season.winterWalk).toBeUndefined();
+        [1, 7, 12].forEach(month => {
+          expect(words.outOfSeason(trail.season, month)).toBe(false);
+          expect(words.hiddenThisMonth(trail.season, month)).toBe(false);
+        });
+      } else {
+        expect(trail.season.winterWalk).toBe(true);
+        expect(words.hiddenThisMonth(trail.season, 7)).toBe(true);
+        expect(words.hiddenThisMonth(trail.season, 12)).toBe(false);
+      }
     });
   });
 
@@ -68,5 +81,51 @@ describe('winter walks are offered only in winter', () => {
     });
     expect(score(7).cautions.find(c => c.code === 'trail.season.outside').impact).toBe(-25);
     expect(score(1).positiveReasons.map(c => c.code)).toContain('trail.season.inside');
+  });
+});
+
+// Owner, 4 December 2026: a winter walk whose line also works without snow is
+// year-round, with the summer months of the place beside the winter board's.
+describe('winter walks that work without snow are year-round', () => {
+  const winterSource = { label: 'Winter board page', url: 'https://example.com/winter', accessedAt: '2026-12-04' };
+  const summerSource = { label: 'Summer board page', url: 'https://example.com/summer', accessedAt: '2026-12-04' };
+  const entry = {
+    highPoint: 1300,
+    recommended: { months: [1, 2, 3, 4, 11, 12], source: winterSource, summer: { months: [4, 5, 6, 7, 8, 9, 10], source: summerSource } },
+    yearRound: { decided: '2026-12-04', why: 'OSM paths and tracks throughout, no ski run, open in summer' },
+  };
+
+  test('the loader joins the winter and summer months and drops the winter-only flag', () => {
+    const [walk] = applyTrailSeasons([{ id: 'winter-a' }], { trails: { 'winter-a': entry } });
+    expect(walk.season.winterWalk).toBeUndefined();
+    expect(walk.season.recommended.months).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
+    expect(walk.season.recommended.winter).toEqual([1, 2, 3, 4, 11, 12]);
+    expect(words.bestTime(walk.season)).toBe('Good all year');
+    expect(words.outOfSeasonTag(walk.season, 7)).toBe('');
+  });
+
+  test('"When to go" names both boards, each sentence with its own source', () => {
+    const [walk] = applyTrailSeasons([{ id: 'winter-a' }], { trails: { 'winter-a': entry } });
+    const shown = words.describe(walk.season);
+    expect(shown.line).toBe('A winter walk from November to April that also works without snow. The board’s summer walk here is recommended from April to October.');
+    expect(shown.sources.map(source => source.url)).toEqual([winterSource.url, summerSource.url]);
+    expect(shown.strip.every(m => m.state === 'good')).toBe(true);
+    const links = words.quietLinks(shown.line, shown.sources);
+    expect(links.map(part => part.url)).toEqual([winterSource.url, summerSource.url]);
+  });
+
+  test('a call needs a date and a reason, and summer months need the year-round call', () => {
+    expect(() => validateSeason('x', { ...entry, yearRound: { decided: '2026-12-04' } })).toThrow(/reason/);
+    expect(() => validateSeason('x', { ...entry, yearRound: undefined })).toThrow(/year-round call/);
+    expect(() => validateSeason('x', { ...entry, winterOnly: entry.yearRound })).toThrow(/both/);
+    expect(() => validateSeason('x', { highPoint: 1300, recommended: { months: [1, 2, 11, 12], source: winterSource }, winterOnly: { decided: '2026-12-04', why: 'Meadow-only stretch' } })).not.toThrow();
+  });
+
+  test('a rebuild from the winter board page keeps the calls', () => {
+    const fresh = { highPoint: 1300, recommended: { months: [1, 2, 3, 4, 11, 12], source: winterSource } };
+    const carried = carryOwnerCalls(entry, fresh);
+    expect(carried.recommended.summer).toEqual(entry.recommended.summer);
+    expect(carried.yearRound).toEqual(entry.yearRound);
+    expect(carryOwnerCalls({ winterOnly: { decided: '2026-12-04', why: 'Frozen lake' } }, { highPoint: 1 }).winterOnly.why).toBe('Frozen lake');
   });
 });
