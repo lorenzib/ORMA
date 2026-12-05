@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "seeboden-tschiernock-hoehenrundweg",
   "name": "The Tschiernock high round from the Sommereggerhütte",
-  "version": "2026.12.04-beta.1",
-  "generatedAt": "2026-12-04T23:03:39.933Z",
+  "version": "2026.12.05-beta.2",
+  "generatedAt": "2026-12-05T18:08:57.817Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 566908,
@@ -217,7 +217,7 @@
       "label": "The Tschiernock high round from the Sommereggerhütte routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 75862,
-      "sha256": "b4cd3dd1d583af2fbab6ac2fa34204e35d3ab5ae609c2cde3d5d3263e481b34d"
+      "sha256": "35d3955236d8079fdd26de61ca450148459f18c3ffbcd3dec4d330866720bf3c"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "The Tschiernock high round from the Sommereggerhütte safety information",
       "url": "safety.json",
       "bytes": 3308,
-      "sha256": "39b8a23e628214dde8613a4f1bcdc2ad1f38245b433fbaa5fff61a7403197ac5"
+      "sha256": "dee4aea0ae3efb6bccc6f75d44fc850cc46d59b74024a0ad322633e1006b4f26"
     }
   ]
 }
