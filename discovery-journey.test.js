@@ -43,8 +43,7 @@ describe('UX-01 canonical discovery integration', () => {
     expect(detail).toContain("window.location.replace(id ? 'collections.html?collection='");
     expect(detail).not.toContain('<script src=');
     expect(homepage).toContain('catalogue.trailsFor(collection, trails)');
-    expect(homepage).toContain("'collections.html?collection=' + encodeURIComponent(collection.id)");
-    expect(homepage).toContain('hp-featured-collection-cta');
+    expect(homepage).toContain("'collections.html?collection=' + encodeURIComponent(featuredCollection.id)");
     expect(collections).not.toContain('clGrid');
     expect(collections).not.toContain('scoreTrail');
   });

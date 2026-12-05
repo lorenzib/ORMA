@@ -31,7 +31,7 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
 <link rel="stylesheet" href="/styles.css?v=20261202-95">
 <link rel="stylesheet" href="/homepage-mobile.css?v=20260916-1">
-  <link rel="stylesheet" href="/homepage-editorial.css?v=20261204-24">
+  <link rel="stylesheet" href="/homepage-editorial.css?v=20261205-6">
 <link rel="stylesheet" href="/geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="/discovery-filters.css">
 </head>
@@ -89,7 +89,6 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
             <input id="hpDfName" class="hp-df-input" type="text" maxlength="40" autocomplete="off" autocapitalize="words" enterkeyhint="go" placeholder="es. Luna" data-i18n-ph="hp.df.namePh" aria-label="Il nome del tuo cane" data-i18n-aria-label="hp.df.nameAria">
             <button type="submit" class="hp-df-go" data-i18n="hp.df.go">Mostrami le passeggiate</button>
           </div>
-          <button type="button" class="hp-df-link" id="hpDfSearch" data-i18n="hp.df.orSearch">Oppure cerca un luogo</button>
         </form>
         <form class="hp-df-step" id="hpDfAboutStep" hidden novalidate>
           <h1 class="hp-df-title" id="hpDfHello" tabindex="-1">Perfetto, andiamo!</h1>
@@ -113,16 +112,18 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
           <p class="hp-df-later" id="hpDfLater">Potrai aggiungere altro sul tuo cane quando vuoi.</p>
         </form>
       </div>
-      <script>/* Decide before the first paint, so the search hero never flashes. */
+      <script>/* Decide before the first paint. A guest with no dog always gets the
+         question: there is no second box to switch to (owner, 5 Dec 2026). */
       try{(function(){
         var p=new URLSearchParams(location.search);
         var hasDog=false;try{var d=JSON.parse(localStorage.getItem('dolopaws-pending-dog-profile')||'null');hasDog=!!(d&&typeof d.name==='string'&&d.name.trim());}catch(e){}
         var member=document.documentElement.classList.contains('early-member');
-        var ask=p.get('dog')==='1'||(!hasDog&&!member&&!p.get('wizard')&&!p.get('q'));
+        var ask=p.get('dog')==='1'||(!hasDog&&!member);
         if(ask){document.getElementById('newCustomerHomepage').classList.add('hp--dogfirst');document.getElementById('hpDogFirst').hidden=false;}
       })();}catch(e){}</script>
-      <h1 id="hpHeroTitle" data-i18n="hero.h1">Dove andiamo oggi?</h1>
+      <h1 id="hpHeroTitle" data-i18n="hp.df.title">Chi viene a camminare oggi?</h1>
       <p class="hp-hero-sub" id="hpHeroSub" data-i18n="hero.sub">Le passeggiate sono valutate per un cane di taglia media finché non aggiungi il tuo.</p>
+      <a class="hp-hero-cta" id="hpHeroBest" href="/it/browse-trails.html" hidden></a>
 
       <div class="hp-searchcard">
         <div class="hp-search-row">
@@ -173,21 +174,42 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <span class="hp-popular-label" id="hpPopularLabel">Popolari:</span>
         <span id="hpPopular"></span>
       </div>
-      <!-- One welcome (owner, 4 Dec 2026): a guest whose dog is known gets the
-           dog's name in the headline and these two links; no guest strip, dog
-           picker, filters or chips on the photo. The guest controller fills them. -->
-      <p class="hp-hero-links" id="hpHeroLinks" hidden><a id="hpHeroBest" href="/it/browse-trails.html"></a><a id="hpHeroChange" href="/it/?dog=1"></a></p>
-      <script>/* The dog's name goes in the headline before the first paint;
-         the guest controller repaints it with the dictionary once that loads. */
+      <!-- One welcome, no switching (owner, 5 Dec 2026). A guest whose dog is
+           known gets the dog's name in the headline, one button to that dog's
+           walks, and a link to change dog. The search box is not on the photo:
+           the script below moves it into the top bar, where it stays. -->
+      <p class="hp-hero-links" id="hpHeroLinks" hidden><a id="hpHeroChange" href="/it/?dog=1"></a></p>
+      <script>/* Before the first paint: the dog's name in the headline and the
+         button, and the search box into the top bar. The guest controller
+         repaints the words from the dictionary once that loads. */
       try{(function(){
+        var nav=document.querySelector('.topnav'),card=document.querySelector('#newCustomerHomepage .hp-searchcard');
+        var it=document.documentElement.lang==='it';
+        if(nav&&card){
+          card.classList.add('hp-searchcard--nav');
+          var links=nav.querySelector('.links');
+          nav.insertBefore(card,links);
+          var b=document.createElement('button');
+          b.type='button';b.id='hpNavSearchBtn';b.className='hp-navsearch-btn';
+          b.setAttribute('aria-expanded','false');b.setAttribute('aria-label',it?'Cerca':'Search');
+          b.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>';
+          b.addEventListener('click',function(){
+            var open=nav.classList.toggle('hp-navsearch-open');
+            b.setAttribute('aria-expanded',open?'true':'false');
+            var input=document.getElementById('hpSearch');
+            if(open&&input)input.focus();
+          });
+          nav.insertBefore(b,links);
+        }
         var d=JSON.parse(localStorage.getItem('dolopaws-pending-dog-profile')||'null');
         var name=d&&typeof d.name==='string'?d.name.trim():'';
         if(!name||name==='Your dog'||name==='Il tuo cane')return;
-        var it=document.documentElement.lang==='it';
-        var h=document.getElementById('hpHeroTitle'),p=document.getElementById('hpHeroSub');
+        var h=document.getElementById('hpHeroTitle'),p=document.getElementById('hpHeroSub'),go=document.getElementById('hpHeroBest');
         h.removeAttribute('data-i18n');p.removeAttribute('data-i18n');
         h.textContent=it?'Dove cammina '+name+' oggi?':'Where is '+name+' walking today?';
         p.textContent=it?'Ogni passeggiata è valutata per '+name+'.':'Every walk is scored for '+name+'.';
+        go.textContent=it?'Vedi le passeggiate migliori per '+name:'See '+name+'\u2019s best walks';
+        go.hidden=false;
       })();}catch(e){}</script>
     </div>
   </div>
@@ -661,7 +683,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="/script.js?v=20261202-2" defer></script>
 <script src="/dog-wizard.js?v=20260917-1" defer></script>
 <script src="/collections-data.js?v=20261202-60" defer></script>
-<script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261204-45" defer></script><script src="/homepage-dog-first.js?v=20261204-1" defer></script>
+<script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261205-1" defer></script><script src="/homepage-dog-first.js?v=20261205-1" defer></script>
 <script src="/homepage-mobile.js?v=20261120-om1" defer></script>
 </body>
 </html>
