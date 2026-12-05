@@ -19,6 +19,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - Neither do CAI sections, unless the owner adds them. Added so far: CAI Sampierdarena (Genoa) on Outdooractive (owner, 28 Nov 2026).
 - **Size:** 1.5–15.5 km and at most 810 m of climb, after any there-and-back doubling.
 - **Not in scope:** plain or lowland walks, seasonal village routes, and variants of another route.
+- **Nature walks only (owner, 5 Dec 2026: "we do not do city walks and we stay in nature"):** a walk must be mostly in nature (paths, tracks, forest, meadow, lakeshore). A walk whose route runs mainly through a town or village centre is out of scope, even when it passes the road and lanes rules: Stadtrundgang / Ortsrundgang, giro storico, centro storico, history and culture walks, village strolls. First case: Gmünd history walk (Katschberg, #1902 closed). Live walks that lean urban are being reviewed with the owner separately.
 - **Multi-day routes:** a single stage of a multi-day route (Alta Via dei Monti Liguri, RivierALP hut treks) is screened as a there-and-back day walk on the same path, like any one-way walk (owner, 28 Nov 2026). The size limits apply after doubling.
 
 ## The line
