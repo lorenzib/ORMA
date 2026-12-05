@@ -46,6 +46,7 @@ describe('winter walks are offered only in winter', () => {
     expect(trails.map(trail => trail.id).sort()).toEqual([
       'winter-carezza-baita-haeusler-sam',
       'winter-carezza-passeggiata-elisabetta',
+      'winter-kreuth-schwarzentenn',
       'winter-maranza-valle-altafossa',
       'winter-pozza-canto-acqua',
       'winter-steinegg-osservatorio',

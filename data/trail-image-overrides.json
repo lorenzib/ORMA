@@ -819,6 +819,40 @@
       }
     },
     {
+      "id": "bayrischzell-bayrischzeller-hoehenweg",
+      "approvedReviewId": "mapillary-bayrischzell-bayrischzeller-hoehenweg-on-route",
+      "approvedAt": "2026-12-04T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tegernsee-bayrischzeller-hoehenweg-ursprungtal.jpg",
+        "heroImage": "images/trails/tegernsee-bayrischzeller-hoehenweg-ursprungtal.jpg",
+        "imageAlt": "A wide gravel path runs through bright green spring woodland, with a steep wooded mountainside showing through the trees",
+        "imageCredit": "The valley path in the Ursprungtal on the way back to Bayrischzell, about 13.4 km into the walk",
+        "imageCreditText": "The valley path in the Ursprungtal on the way back to Bayrischzell, about 13.4 km into the walk by mirfak",
+        "imageCreator": "mirfak",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=529537848226290",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bayrischzell-soinsee-ursprungtal",
+      "approvedReviewId": "commons-bayrischzell-soinsee-ursprungtal-on-route",
+      "approvedAt": "2026-12-04T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bayrischzell-soinsee-hochmiesing.jpg",
+        "heroImage": "images/trails/bayrischzell-soinsee-hochmiesing.jpg",
+        "imageAlt": "A green mountain lake edged with spruce forest, under grey rocky peaks with the last patches of snow",
+        "imageCredit": "The Soinsee, the walk’s turning point, looking towards the Hochmiesing",
+        "imageCreditText": "The Soinsee, the walk’s turning point, looking towards the Hochmiesing by unixasket",
+        "imageCreator": "unixasket",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Am_Soinsee,_Blick_Richtung_Hochmiesing_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "bedollo-percorso-multisensoriale",
       "approvedReviewId": "commons-bedollo-percorso-multisensoriale-on-route",
       "approvedAt": "2026-12-03T20:00:00.000Z",
@@ -3637,6 +3671,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Baumkirchen_gegen_Kellerjoch.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hausham-huberspitz-gindelalm",
+      "approvedReviewId": "mapillary-hausham-huberspitz-gindelalm-on-route",
+      "approvedAt": "2026-12-04T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tegernsee-huberspitz-forest-track.jpg",
+        "heroImage": "images/trails/tegernsee-huberspitz-forest-track.jpg",
+        "imageAlt": "A wide gravel clearing at the edge of a spruce forest, with a small wooden shelter and a path leading into the trees",
+        "imageCredit": "A gravel clearing at the edge of the forest near the Huberspitz, about 3.3 km into the walk",
+        "imageCreditText": "A gravel clearing at the edge of the forest near the Huberspitz, about 3.3 km into the walk by santon",
+        "imageCreator": "santon",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1443661591026627",
         "imageSourceType": "licensed-source"
       }
     },
@@ -10600,6 +10651,23 @@
       }
     },
     {
+      "id": "spitzingsee-barrierefreier-wanderweg",
+      "approvedReviewId": "commons-spitzingsee-barrierefreier-wanderweg-on-route",
+      "approvedAt": "2026-12-04T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tegernsee-spitzingsee-seeweg-frozen-lake.jpg",
+        "heroImage": "images/trails/tegernsee-spitzingsee-seeweg-frozen-lake.jpg",
+        "imageAlt": "A frozen, snow-covered lake under a deep blue sky, with dark forested mountains and a few buildings on the far shore and a snowbank in the foreground",
+        "imageCredit": "The frozen Spitzingsee from the Seeweg, in January",
+        "imageCreditText": "The frozen Spitzingsee from the Seeweg, in January by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_auf_den_zugefrorenen_Spitzingsee_vom_Seeweg_aus_Bild_3_2025-01-11.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "steinegg-pyramidenrundweg",
       "approvedReviewId": "commons-steinegg-pyramidenrundweg-on-route",
       "approvedAt": "2026-11-18T23:00:00.000Z",
@@ -10800,6 +10868,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Casa_Canada_e_Rocca_Sbarua.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tegernsee-baumgartenschneid",
+      "approvedReviewId": "commons-tegernsee-baumgartenschneid-on-route",
+      "approvedAt": "2026-12-04T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tegernsee-baumgartenschneid-tegernsee-view.jpg",
+        "heroImage": "images/trails/tegernsee-baumgartenschneid-tegernsee-view.jpg",
+        "imageAlt": "A view from a grassy wooded ridge over a lake in a green valley, with rows of blue mountains and small white clouds on the horizon",
+        "imageCredit": "The view west from the Baumgartenschneid over the Tegernsee, about 5.6 km into the walk",
+        "imageCreditText": "The view west from the Baumgartenschneid over the Tegernsee, about 5.6 km into the walk by HubertSt",
+        "imageCreator": "HubertSt",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wanderung-.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -13605,6 +13690,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kapelle_beim_Pitsch%C3%B6ler_(Welschnofen)_(06).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "winter-kreuth-schwarzentenn",
+      "approvedReviewId": "commons-winter-kreuth-schwarzentenn-on-route",
+      "approvedAt": "2026-12-04T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/winter-kreuth-schwarzentenn-forest-road.jpg",
+        "heroImage": "images/trails/winter-kreuth-schwarzentenn-forest-road.jpg",
+        "imageAlt": "A wide forest road packed with snow runs between snowbanks and bare trees, with a wooded mountain under a blue sky ahead",
+        "imageCredit": "The cleared forest road of path 604 just before the bridge over the Schwarzenbach, in February",
+        "imageCreditText": "The cleared forest road of path 604 just before the bridge over the Schwarzenbach, in February by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Alpenverein_Weg_604_kurz_vor_der_Br%C3%BCcke_%C3%BCber_den_Schwarzenbach_2023-02-12.jpg",
         "imageSourceType": "licensed-source"
       }
     },

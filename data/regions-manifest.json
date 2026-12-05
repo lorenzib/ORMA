@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:47:24.008Z",
+  "generatedAt": "2026-12-05T19:56:18.164Z",
   "regions": {
     "dolomites": {
       "trailCount": 467,
@@ -855,9 +855,16 @@
       "optional": []
     },
     "bavaria": {
-      "trailCount": 0,
-      "trails": "data/regions/bavaria-trails.js?v=5c23f1a8921e",
-      "details": {},
+      "trailCount": 6,
+      "trails": "data/regions/bavaria-trails.js?v=ee08be7224cc",
+      "details": {
+        "winter-kreuth-schwarzentenn": "data/trail-details/winter-kreuth-schwarzentenn.js?v=fbe0e5c1e25b",
+        "spitzingsee-barrierefreier-wanderweg": "data/trail-details/spitzingsee-barrierefreier-wanderweg.js?v=068e62d4ff56",
+        "hausham-huberspitz-gindelalm": "data/trail-details/hausham-huberspitz-gindelalm.js?v=23aad679e7f3",
+        "bayrischzell-bayrischzeller-hoehenweg": "data/trail-details/bayrischzell-bayrischzeller-hoehenweg.js?v=db6db3deb113",
+        "tegernsee-baumgartenschneid": "data/trail-details/tegernsee-baumgartenschneid.js?v=316fa4f2a485",
+        "bayrischzell-soinsee-ursprungtal": "data/trail-details/bayrischzell-soinsee-ursprungtal.js?v=00e6a9dba080"
+      },
       "water": "data/regions/bavaria-water.geojson",
       "hutsBars": "data/regions/bavaria-huts-bars.geojson",
       "dogRoutes": "dog-friendly-routes.geojson",
@@ -1690,6 +1697,12 @@
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "tyrol",
     "seeboden-sueduferweg": "tyrol",
     "seeboden-tschiernock-hoehenrundweg": "tyrol",
+    "winter-kreuth-schwarzentenn": "bavaria",
+    "spitzingsee-barrierefreier-wanderweg": "bavaria",
+    "hausham-huberspitz-gindelalm": "bavaria",
+    "bayrischzell-bayrischzeller-hoehenweg": "bavaria",
+    "tegernsee-baumgartenschneid": "bavaria",
+    "bayrischzell-soinsee-ursprungtal": "bavaria",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2569,6 +2582,12 @@
     "seeboden-sueduferweg": "sueduferweg-millstaetter-see",
     "seeboden-tschiernock-hoehenrundweg": "tschiernock-hoehenrundweg-sommereggerhuette",
     "valle-maira-sentiero-dei-ciclamini": "sentiero-dei-ciclamini-macra",
+    "winter-kreuth-schwarzentenn": "schwarzentenn-winter",
+    "spitzingsee-barrierefreier-wanderweg": "barrierefreier-wanderweg-um-den-spitzingsee",
+    "hausham-huberspitz-gindelalm": "ueber-die-huberspitz-zur-gindelalm",
+    "bayrischzell-bayrischzeller-hoehenweg": "bayrischzeller-hoehenweg",
+    "tegernsee-baumgartenschneid": "baumgartenschneid-vom-alpbachtal",
+    "bayrischzell-soinsee-ursprungtal": "zum-soinsee-aus-dem-ursprungtal",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3386,6 +3405,12 @@
     "sueduferweg-millstaetter-see": "seeboden-sueduferweg",
     "tschiernock-hoehenrundweg-sommereggerhuette": "seeboden-tschiernock-hoehenrundweg",
     "sentiero-dei-ciclamini-macra": "valle-maira-sentiero-dei-ciclamini",
+    "schwarzentenn-winter": "winter-kreuth-schwarzentenn",
+    "barrierefreier-wanderweg-um-den-spitzingsee": "spitzingsee-barrierefreier-wanderweg",
+    "ueber-die-huberspitz-zur-gindelalm": "hausham-huberspitz-gindelalm",
+    "bayrischzeller-hoehenweg": "bayrischzell-bayrischzeller-hoehenweg",
+    "baumgartenschneid-vom-alpbachtal": "tegernsee-baumgartenschneid",
+    "zum-soinsee-aus-dem-ursprungtal": "bayrischzell-soinsee-ursprungtal",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

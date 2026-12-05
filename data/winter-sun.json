@@ -226,6 +226,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "bayrischzell-bayrischzeller-hoehenweg": {
+      "hours": 3.2,
+      "noSunShare": 0.25,
+      "points": 20
+    },
+    "bayrischzell-soinsee-ursprungtal": {
+      "hours": 1,
+      "noSunShare": 0.7,
+      "points": 20
+    },
     "bedollo-percorso-multisensoriale": {
       "hours": 4.8,
       "noSunShare": 0,
@@ -970,6 +980,11 @@
       "hours": 2.7,
       "noSunShare": 0.07,
       "points": 14
+    },
+    "hausham-huberspitz-gindelalm": {
+      "hours": 5,
+      "noSunShare": 0.1,
+      "points": 20
     },
     "haut-giffre-chatillon-sur-cluses-to-cluses": {
       "hours": 5.5,
@@ -2816,6 +2831,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "seeboden-tschiernock-hoehenrundweg": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -2906,6 +2926,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "spitzingsee-barrierefreier-wanderweg": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 13
+    },
     "steinegg-pyramidenrundweg": {
       "hours": 3.1,
       "noSunShare": 0.11,
@@ -2964,6 +2989,11 @@
     "talucco-ecomuseo-carbonaie": {
       "hours": 7.1,
       "noSunShare": 0,
+      "points": 20
+    },
+    "tegernsee-baumgartenschneid": {
+      "hours": 3.1,
+      "noSunShare": 0.15,
       "points": 20
     },
     "tenna-anello-del-colle": {
@@ -3751,6 +3781,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "winter-kreuth-schwarzentenn": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "winter-maranza-valle-altafossa": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -3789,11 +3824,6 @@
     "zoldo-rifugio-bosconero": {
       "hours": 3.7,
       "noSunShare": 0.1,
-      "points": 20
-    },
-    "seeboden-tschiernock-hoehenrundweg": {
-      "hours": 7.7,
-      "noSunShare": 0,
       "points": 20
     }
   }
