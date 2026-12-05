@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valle-maira-sentiero-dei-ciclamini",
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.68,
+    "ascentM": 310,
+    "highestPointM": 1079,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 44.499897,
+    "lng": 7.178231,
+    "label": "The centre of Macra (Bedale) in the Maira valley, where the board’s loop starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The board stresses that this loop is very sunny: on warm days start early and carry water for your dog.",
+    "About 950 m of the loop is on quiet lanes between the hamlets: keep your dog on a lead there and through the villages.",
+    "Parts of the old mule track are cobbled and can be slippery when wet.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-05"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-05",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentiero dei Ciclamini loop from Macra": "Sentiero dei Ciclamini da Macra",
+    "The centre of Macra (Bedale) in the Maira valley, where the board’s loop starts": "Il centro di Macra (Bedale) in Valle Maira, dove parte l’anello del portale",
+    "The board stresses that this loop is very sunny: on warm days start early and carry water for your dog.": "Il portale sottolinea che l’anello è molto soleggiato: nelle giornate calde parti presto e porta acqua per il cane.",
+    "About 950 m of the loop is on quiet lanes between the hamlets: keep your dog on a lead there and through the villages.": "Circa 950 m dell’anello sono su stradine tranquille tra le borgate: tieni il cane al guinzaglio lì e nei paesi.",
+    "Parts of the old mule track are cobbled and can be slippery when wet.": "Alcuni tratti della vecchia mulattiera sono acciottolati e possono essere scivolosi col bagnato."
+  }
+}

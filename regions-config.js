@@ -329,6 +329,7 @@
     ['Villach – Warmbad', 46.5887, 13.8282, 'Villach – Warmbad', 'tyrol', 'villach'],
     ['Heiligengeist / Villacher Alpe', 46.6152, 13.7477, 'Villacher Alpe – Dobratsch', 'tyrol', 'villach'],
     ['Faak am See', 46.5662, 13.9081, 'Faaker See', 'tyrol', 'villach-land'],
+    ['Sommereggerhütte / Tschiernock', 46.8539, 13.5652, 'Millstätter See – Tschiernock', 'tyrol', 'spittal'],
     ['Seeboden am Millstätter See', 46.8190, 13.5186, 'Millstätter See', 'tyrol', 'spittal'],
     ['Vorderthiersee', 47.5935, 12.1210, 'Kufsteinerland – Thiersee', 'tyrol', 'kufstein'],
     ['Obernberg am Brenner', 47.0136, 11.4207, 'Wipptal – Obernbergtal', 'tyrol', 'innsbruck-land'],

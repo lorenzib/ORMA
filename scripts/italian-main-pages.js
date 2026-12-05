@@ -26,8 +26,8 @@ const PAGES = Object.freeze({
   'index.html': {
     url: '/',
     italianUrl: '/it/',
-    title: 'ORMA | Sentieri delle Dolomiti a misura di cane',
-    description: 'ORMA valuta ogni sentiero delle Dolomiti per la sicurezza delle zampe, l’ombra, l’acqua e il terreno, su misura per il tuo cane.',
+    title: 'ORMA: Sentieri a misura di cane',
+    description: 'ORMA abbina ogni sentiero al tuo cane: pendenza, ombra, acqua, caldo e regole per i cani, per passeggiate ed escursioni nelle Alpi e nel Nord Italia.',
   },
   'browse-trails.html': {
     url: '/browse-trails.html',
@@ -44,7 +44,7 @@ const PAGES = Object.freeze({
   'how-scoring-works.html': {
     url: '/how-scoring-works.html',
     italianUrl: '/it/how-scoring-works.html',
-    title: 'Come funziona il nostro punteggio | ORMA',
+    title: 'Come ORMA valuta un sentiero | ORMA',
     description: 'Come ORMA valuta i sentieri per il tuo cane: i due giudizi separati, il punteggio passo per passo, le prove su cui si basa e i suoi limiti.',
   },
   'contact.html': {
