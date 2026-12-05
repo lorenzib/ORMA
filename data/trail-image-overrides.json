@@ -12453,6 +12453,23 @@
       }
     },
     {
+      "id": "valle-maira-sentiero-dei-ciclamini",
+      "approvedReviewId": "commons-valle-maira-sentiero-dei-ciclamini-on-route",
+      "approvedAt": "2026-12-05T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-maira-sentiero-dei-ciclamini.jpg",
+        "heroImage": "images/trails/valle-maira-sentiero-dei-ciclamini.jpg",
+        "imageAlt": "A small stream falling in two white cascades over mossy rocks below a limestone cliff, framed by green plants and a fallen log",
+        "imageCredit": "A waterfall beside the Sentiero dei Ciclamini, on the walk",
+        "imageCreditText": "A waterfall beside the Sentiero dei Ciclamini, on the walk by Einaz80",
+        "imageCreator": "Einaz80",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sentiero_dei_Ciclamini.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "valle-pesio-giro-delle-borgate",
       "approvedReviewId": "commons-valle-pesio-giro-delle-borgate-on-route",
       "approvedAt": "2026-11-30T22:00:00.000Z",

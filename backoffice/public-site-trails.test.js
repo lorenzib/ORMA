@@ -593,8 +593,11 @@ describe('the existing-site verification boundary',()=>{
     // south-shore path from Seeboden.
     // Then 814 and 812 with the Tschiernock high round above Seeboden,
     // ending at its start (owner, 4 Dec 2026).
-    expect(catalogue).toHaveLength(814);
-    expect(currentSiteTrails(catalogue)).toHaveLength(812);
+    // Then 815 and 813 with the first walk from the Cuneo tourist board’s
+    // own site: the Sentiero dei Ciclamini loop from Macra in the Maira
+    // valley.
+    expect(catalogue).toHaveLength(815);
+    expect(currentSiteTrails(catalogue)).toHaveLength(813);
   });
 
   test('requires the artwork the public trail page needs',()=>{
