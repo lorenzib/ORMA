@@ -201,7 +201,9 @@ describe('SOCIAL-06 a walk from Apple Health: wiring', () => {
     expect(read('ios/App/App/App.entitlements')).toContain('<key>com.apple.developer.healthkit</key>');
     const plist = read('ios/App/App/Info.plist');
     expect(plist).toContain('<key>NSHealthShareUsageDescription</key>');
-    expect(plist).not.toContain('NSHealthUpdateUsageDescription');
+    // App Store Connect refuses an upload that links HealthKit without the write
+    // string too, so it is there, and says ORMA never writes (the plugin can't).
+    expect(plist).toMatch(/<key>NSHealthUpdateUsageDescription<\/key>\s*<string>ORMA does not save anything to Health\./);
   });
 
   test('the Android plugin only reads, asks per route, and is registered on the app', () => {
