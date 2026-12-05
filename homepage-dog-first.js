@@ -21,7 +21,6 @@
   var ageQ = document.getElementById('hpDfAgeQ');
   var showBtn = document.getElementById('hpDfShow');
   var later = document.getElementById('hpDfLater');
-  var searchBtn = document.getElementById('hpDfSearch');
 
   function t(key, fallback, vars) {
     var s = typeof window.t === 'function' ? window.t(key, vars) : key;
@@ -110,11 +109,4 @@
     window.location.href = 'browse-trails.html';
   });
 
-  // The search is one tap away: the normal hero comes back.
-  searchBtn.addEventListener('click', function () {
-    root.classList.remove('hp--dogfirst');
-    box.hidden = true;
-    var search = document.getElementById('hpSearch');
-    if (search) search.focus();
-  });
 })();
