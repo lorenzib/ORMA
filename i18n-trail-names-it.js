@@ -215,6 +215,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "giudicarie-san-vigilio-senter-dei-cavai": "San Vigilio e il Senter dei Cavai",
   "giudicarie-senter-dei-popi-madonna-del-lares": "Senter dei Popi – Madonna del Lares",
   "giudicarie-tione-bolbeno-madonna-del-lares": "Tione – Bolbeno – Madonna del Lares",
+  "gmuend-history-walk": "Il giro storico di Gmünd dall’Alte Burg alla chiesa del Calvario",
   "hall-wattens-baumkirchner-tal": "Attraverso il Baumkirchner Tal",
   "haut-giffre-chatillon-sur-cluses-to-cluses": "Da Châtillon-sur-Cluses giù a Cluses e ritorno",
   "haute-savoie-chalets-de-doran": "Anello degli Chalets de Doran da Plan Chevallier",

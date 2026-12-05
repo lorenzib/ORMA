@@ -94611,6 +94611,73 @@
       ],
       startPoint: { lat: 47.311308, lng: 11.146606, label: "Information office in Mösern, Telfs" },
       desc: "A longer forest loop from Mösern round the Brunschkopf to its viewing platform above the Inn valley, over the Wildmoos past the Wildmoosalm and the Lottensee, and back past the Möserer See and the Friedensglocke. 12.9 km, about 4 h."
+    },
+    'gmuend-history-walk': {
+      // Hand audit: 5 December 2026, verified on arrival (Region Katschberg Lieser-Maltatal on Outdooractive, screen of 4 December 2026; Austrian dog standard of 27 October 2026).
+      // Region Katschberg Lieser-Maltatal on Outdooractive: “Gmünd´s Geschichte erwanderbar”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Gmünd in Kärnten for the whole line (Nominatim every 700 m); no commune page on oesterreich.gv.at and no lead order among the town’s published ordinances (stadtgmuend.at, Verordnungen: a dog-tax ordinance only), so the Carinthia default applies. Land Kärnten INSPIRE: no protected site on the line. Roads: 180 m on the Hauptplatz (tertiary) and 10 m across the L12 (secondary) at a zebra crossing, 190 m in all; 890 m of residential and service lanes in the old town and the Schloßbichl estate (29%); the rest path, track, footway and the steps up to the Alte Burg. No sac_scale (T1). Line: 3.06 km drawn against 3 km published, guide 100% / line 100%. Same line as the board’s short winter walk to the Calvary church (OA 1544421), which is not built separately.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gmünd in Kärnten – Alte Burg – Kalvarienberg",
+      distance: 3.1,
+      elevation: 78,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Hauptplatz of Gmünd up past the Alte Burg to the Calvary church and back along the Malta, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the Hauptplatz, the main square of Gmünd in Kärnten, by the town hall (Rathaus), where the board starts the walk; the bus stop Gmünd Hauptplatz is there and there are public car parks outside the old town.",
+        "sequence": "Walk up the square and through the upper town gate (Oberes Stadttor), then turn left past the Altweiberkapelle and up the steps to the Alte Burg. Go straight on and take the right-hand path along the Stations of the Cross to the Calvary church (Kalvarienbergkirche), the highest point. Carry straight on through the wood to the Bauchwehbründl spring. At the end of the forest path keep left through the Schloßbichl estate down to the L12, cross it at the zebra crossing to the cycle path, and turn left along the cycle path beside the Malta to the Porsche museum. Go on to the L12, cross at the zebra crossing to the parish church and follow the Kirchgasse back to the Hauptplatz.",
+        "switches": "Through the upper town gate; left past the Altweiberkapelle and up to the Alte Burg; right along the Stations of the Cross to the Calvary church; through the wood to the Bauchwehbründl; left through Schloßbichl to the L12; across to the cycle path and left along the Malta to the Porsche museum; across the L12 to the parish church and back along the Kirchgasse.",
+        "sources": [
+          {
+            "label": "Region Katschberg Lieser-Maltatal, Gmünd´s Geschichte erwanderbar (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/1495209",
+            "authority": "Region Katschberg Lieser-Maltatal",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-05"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-05',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Gmünd from the path below the Alte Burg: the parish church, the churchyard and the Malta valley (PantheraLeo1359531 on Wikimedia Commons, CC BY 4.0), 22 August 2019, 8 m from the line.",
+        route: "Official loop of 3 km from Hauptplatz by the town hall (Rathaus), Gmünd in Kärnten, as Region Katschberg Lieser-Maltatal on Outdooractive publishes it; the stored line is drawn on 41 OSM ways along the published line, 3.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the town hall on the Hauptplatz of Gmünd, go through the upper town gate, left past the Altweiberkapelle up to the Alte Burg, right along the Stations of the Cross to the Calvary church, through the wood to the Bauchwehbründl, left through Schloßbichl to the L12, left along the cycle path by the Malta to the Porsche museum, and back past the parish church along the Kirchgasse to the square.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3 km, 78 m up and down, 1:30 h, Leicht, between 740 m (town hall) and 820 m (Calvary church) (Region Katschberg Lieser-Maltatal on Outdooractive). The line ORMA drew from the board’s own measures 3.1 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Region Katschberg Lieser-Maltatal on Outdooractive, “Gmünd´s Geschichte erwanderbar” (its tour page, with figures and line)",
+          "Stadtgemeinde Gmünd in Kärnten: no commune page with a lead or muzzle order on oesterreich.gv.at („Leben in der Gemeinde“, Carinthia list, read 4 December 2026); the town’s published ordinances (stadtgmuend.at, Verordnungen, read 4 December 2026) hold a dog-tax ordinance (Hundeabgabeverordnung 2022) and no lead order",
+          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 4 December 2026): no protected site on the line",
+          "Region Katschberg Lieser-Maltatal, Winterspaziergang bis zur Kalvarienbergkirche in Gmünd (Outdooractive 1544421, read 4 December 2026): the path to the Calvary church is not cleared in winter and is walked only when the snow allows",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-05'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In the old town, on the Hauptplatz and on the Kirchgasse, cars share the street: keep your dog on a short lead there, and cross the L12 at the two zebra crossings","Stone steps lead up to the Alte Burg","The path along the Stations of the Cross and through the wood is not cleared in winter; after snow or frost it can be slippery: walk it only when the snow allows, as the board says, and watch your dog’s paws"],
+      terrainType: "Old-town lanes, forest path and riverside cycle path",
+      shadeDescription: "Partly shaded: the wood between the Calvary church and the Bauchwehbründl is shaded; the old town and the cycle path along the Malta are open.",
+      terrainDescription: "A short, easy history round in Gmünd in Kärnten, the artists’ town where the Lieser and the Malta meet: through the medieval upper town gate, up past the Alte Burg with its view over the roofs, along the seven Stations of the Cross to the Calvary church, through the wood to the Bauchwehbründl spring and back along the Malta past the Porsche museum and the parish church to the main square.",
+      waterDescription: "Cafés and inns on the Hauptplatz at the start and the end; no fountain on the way that ORMA can confirm. The Malta is beside the cycle path. Bring water and a bowl.",
+      dogNotes: "Gmünd in Kärnten has no lead order of its own (none on oesterreich.gv.at or among the town’s published ordinances), so ORMA’s Carinthia standard applies; the Hauptplatz and the old town are busy public places. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Start on the Hauptplatz of Gmünd (bus stop Gmünd Hauptplatz; car parks outside the old town): about 3 km with 78 m of climb, about 1 h 30 with time for the sights. The board lists it for every month; in winter the path to the Calvary church is not cleared.",
+      sourceLinks: [
+        { label: "Region Katschberg Lieser-Maltatal on Outdooractive, Gmünd´s Geschichte erwanderbar", url: "https://www.outdooractive.com/de/r/1495209" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.907065, lng: 13.535765, label: "Hauptplatz by the town hall (Rathaus), Gmünd in Kärnten" },
+      desc: "A short history round from the main square of Gmünd in Kärnten up past the Alte Burg to the Calvary church and back along the Malta. 3 km, about 1 h 30."
     }
   };
 

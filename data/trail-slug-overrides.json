@@ -3456,6 +3456,11 @@
       "name": "From Mösern round the Brunschkopf to its viewing platform",
       "slug": "rundwanderung-aussichtsplattform-brunschkopf-moesern",
       "gloss": "a loop from the information office in Mösern up the Broch-Weg to the Möserer See, on the panorama path round the Brunschkopf to the Hohe Munde viewpoint and the Brunschkopf viewing platform, down to the Wildmoosalm, on to the Lottensee, and back past the Möserer See and the Friedensglocke"
+    },
+    "gmuend-history-walk": {
+      "name": "The Gmünd history round past the Alte Burg and the Calvary church",
+      "slug": "gmuend-geschichte-erwanderbar",
+      "gloss": "a short round from the main square of Gmünd in Kärnten through the upper town gate, up past the Alte Burg and along the Stations of the Cross to the Calvary church, through the wood to the Bauchwehbründl and back along the Malta past the Porsche museum"
     }
   }
 }

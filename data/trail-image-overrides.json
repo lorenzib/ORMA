@@ -3573,6 +3573,23 @@
       }
     },
     {
+      "id": "gmuend-history-walk",
+      "approvedReviewId": "commons-gmuend-history-walk-on-route",
+      "approvedAt": "2026-12-05T00:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gmuend-view-from-alte-burg-path.jpg",
+        "heroImage": "images/trails/gmuend-view-from-alte-burg-path.jpg",
+        "imageAlt": "The roofs of a small old town with a tall white church spire and a churchyard below, a road along the valley floor and green wooded hills beyond under a grey summer sky",
+        "imageCredit": "Gmünd from the path below the Alte Burg: the parish church, the churchyard and the Malta valley",
+        "imageCreditText": "Gmünd from the path below the Alte Burg: the parish church, the churchyard and the Malta valley by PantheraLeo1359531",
+        "imageCreator": "PantheraLeo1359531",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_auf_Gm%C3%BCnd_20190822_007.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "hall-wattens-baumkirchner-tal",
       "approvedReviewId": "commons-hall-wattens-baumkirchner-tal-on-route",
       "approvedAt": "2026-12-02T20:00:00.000Z",

@@ -3426,6 +3426,30 @@
         }
       }
     },
+    "gmuend-history-walk": {
+      "highPoint": 803,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Region Katschberg Lieser-Maltatal, Gmünd´s Geschichte erwanderbar (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/1495209",
+          "accessedAt": "2026-12-04"
+        }
+      }
+    },
     "hall-wattens-baumkirchner-tal": {
       "highPoint": 838,
       "snow": {

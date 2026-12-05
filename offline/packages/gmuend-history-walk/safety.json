@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gmuend-history-walk",
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.1,
+    "ascentM": 78,
+    "highestPointM": 803,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 46.907065,
+    "lng": 13.535765,
+    "label": "Hauptplatz by the town hall (Rathaus), Gmünd in Kärnten"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In the old town, on the Hauptplatz and on the Kirchgasse, cars share the street: keep your dog on a short lead there, and cross the L12 at the two zebra crossings.",
+    "Stone steps lead up to the Alte Burg.",
+    "The path along the Stations of the Cross and through the wood is not cleared in winter; after snow or frost it can be slippery: walk it only when the snow allows, as the board says, and watch your dog’s paws.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-05"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-04",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Gmünd history round past the Alte Burg and the Calvary church": "Il giro storico di Gmünd dall’Alte Burg alla chiesa del Calvario",
+    "Hauptplatz by the town hall (Rathaus), Gmünd in Kärnten": "Hauptplatz davanti al municipio (Rathaus), Gmünd in Carinzia",
+    "In the old town, on the Hauptplatz and on the Kirchgasse, cars share the street: keep your dog on a short lead there, and cross the L12 at the two zebra crossings.": "Nel centro storico, sullo Hauptplatz e sulla Kirchgasse, le auto condividono la strada: tieni il cane al guinzaglio corto, e attraversa la L12 sulle due strisce pedonali.",
+    "Stone steps lead up to the Alte Burg.": "Gradini di pietra salgono all’Alte Burg.",
+    "The path along the Stations of the Cross and through the wood is not cleared in winter; after snow or frost it can be slippery: walk it only when the snow allows, as the board says, and watch your dog’s paws.": "Il sentiero lungo la Via Crucis e nel bosco non viene sgomberato dalla neve in inverno; dopo una nevicata o una gelata può essere scivoloso: percorrilo solo quando la neve lo permette, come dice l’ente turistico, e fai attenzione alle zampe del cane."
+  }
+}

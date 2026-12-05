@@ -956,6 +956,11 @@
       "noSunShare": 0.07,
       "points": 14
     },
+    "gmuend-history-walk": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 14
+    },
     "haut-giffre-chatillon-sur-cluses-to-cluses": {
       "hours": 5.5,
       "noSunShare": 0,
