@@ -94950,6 +94950,74 @@
       sideTrips: [{"km":3.6,"note":"out to the cross on the Tschierwegernock, the southern top, and back, as on the board’s line"}],
       startPoint: { lat: 46.853908, lng: 13.565155, label: "Car park by the Sommereggerhütte (Wanderstartplatz Sommereggerhütte), Tschiernock Panoramastraße above Seeboden" },
       desc: "A high round on the Tschiernock ridge above the Millstätter See, from the Sommereggerhütte over the Hochpalfennock and back over the alpine pastures. 10.3 km, about 3 h 40."
+    },
+    'valle-maira-sentiero-dei-ciclamini': {
+      // Hand audit: 5 December 2026, verified on arrival (new-trail Piedmont, visitcuneese.it (ATL del Cuneese) batch 1).
+      // the Agenzia Turistica Locale del Cuneese on visitcuneese.it: “Sentiero dei Ciclamini”, drawn on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Macra (no commune dog rule found online: national rule). About 10% of the line crosses the ZSC IT1160040 Stazioni di Euphorbia valliniana Belli (Regione Piemonte WFS), which has no dog measure; no park or reserve. Roads: about 950 m of quiet asphalt lane between the hamlets (unclassified and residential, 10%); the rest is mule track and path, partly cobbled. OSM sac_scale hiking or mountain_hiking (T1–T2 on easy ground; the board grades it T). The line is the board’s own GPX; the waymarked OSM route “Sentiero dei ciclamini” (relation 7292506, local network) follows it. The board’s line steps into Camoglieres and back (about 330 m each way, sideTrips). The board publishes km and climb but no time: the time is measured by ORMA (DIN 33466) from the board’s figures. Photo: a waterfall on the Sentiero dei Ciclamini, Commons, 9 m from the line.
+      // The stored line follows the board’s own line, 98% and 100%.
+      area: "Macra – Langra – Caricatori – Camoglieres – Villar (Valle Maira)",
+      distance: 8.68,
+      elevation: 310,
+      hours: '3.08',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Macra through the hamlets of the Maira valley’s sunny side, as the board draws it (about 9 km, 310 m of climb).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Macra (Bedale), on the Maira valley road; there is a fountain by the houses.",
+        "sequence": "Follow the signs for the Sentiero dei Ciclamini out of the village and down past a wayside shrine to the hamlet of Langra (fountain) and on to Caricatori. The path then climbs gently across the sunny slope, past a spring, through woods and old terraces to a wayside shrine with a viewpoint over the valley. Carry on along the slope, past a fountain, to the stone hamlet of Camoglieres, with its fountain and painted chapels. From Camoglieres the path drops past more wayside shrines to the Pilone del Villar and the hamlet of Villar, then follows the valley side back to Macra.",
+        "switches": "Sentiero dei Ciclamini signs out of Macra; down to Langra and Caricatori; up across the sunny slope to the shrine and viewpoint; on to Camoglieres; down past the Pilone del Villar to Villar; back along the valley side to Macra.",
+        "sources": [
+          {
+            "label": "Agenzia Turistica Locale del Cuneese, Sentiero dei Ciclamini (GPX, visitcuneese.it)",
+            "url": "https://www.visitcuneese.it/dettaglio-itinerario/-/d/sentiero-dei-ciclamini",
+            "authority": "Agenzia Turistica Locale del Cuneese",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-05"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-05',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A waterfall beside the Sentiero dei Ciclamini, on the walk (Einaz80 on Wikimedia Commons, CC BY-SA 4.0), 27 September 2015, 9 m from the line.",
+        route: "Official 9 km loop from Macra, as the Agenzia Turistica Locale del Cuneese publishes it on visitcuneese.it (310 m up, T); the stored line follows the board’s own GPX on OSM ways. The time, about 3 h, is measured by ORMA (DIN 33466).",
+        routeNumbers: "Follow the signs for the Sentiero dei Ciclamini from Macra through Langra, Caricatori, Camoglieres and Villar and back to Macra, as the Agenzia Turistica Locale del Cuneese describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: about 9 km, 310 m of climb, T, between 805 m and 1,108 m (Agenzia Turistica Locale del Cuneese, visitcuneese.it). The board gives no time; about 3 h is measured by ORMA (DIN 33466). The stored line follows the board’s own GPX on OSM ways and measures 8.7 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Agenzia Turistica Locale del Cuneese, “Sentiero dei Ciclamini” (visitcuneese.it)",
+          "No dog rule found online for the Comune di Macra, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "About 10% of the line crosses the ZSC IT1160040 Stazioni di Euphorbia valliniana Belli, which has no dog measure; no park or reserve on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 5 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-05'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board stresses that this loop is very sunny: on warm days start early and carry water for your dog","About 950 m of the loop is on quiet lanes between the hamlets: keep your dog on a lead there and through the villages","Parts of the old mule track are cobbled and can be slippery when wet"],
+      terrainType: "Mule tracks, woodland paths and short quiet lanes",
+      shadeDescription: "Partly shaded: about half the loop runs through woods; the hamlets and the open, south-facing slopes are in full sun.",
+      terrainDescription: "One of the best-loved walks in the Cuneo valleys: a loop on the sunny side of the Maira valley linking the old stone hamlets of Macra, with wayside shrines, terraces and the frescoed chapels of Camoglieres. It is named after the cyclamen that flower along the path in August and September.",
+      waterDescription: "OSM maps fountains at Macra, Langra, Camoglieres and on the way back, and a spring near Caricatori. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead in the hamlets and on the lanes between them.",
+      tips: "Start in the centre of Macra: about 9 km with 310 m of climb, about 3 h measured by ORMA. The board lists it for summer and for families; the cyclamen flower in August and September.",
+      sourceLinks: [
+        { label: "visitcuneese.it: Sentiero dei Ciclamini", url: "https://www.visitcuneese.it/dettaglio-itinerario/-/d/sentiero-dei-ciclamini" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":6.08,"note":"Into the hamlet of Camoglieres and back to the path, about 330 m each way, as the board’s own line goes: its text names Camoglieres as the loop’s highlight."}],
+      startPoint: { lat: 44.499897, lng: 7.178231, label: "The centre of Macra (Bedale) in the Maira valley, where the board’s loop starts" },
+      desc: "A sunny loop from Macra in the Maira valley through the hamlets of Langra, Caricatori, Camoglieres and Villar, where cyclamen flower in late summer: about 9 km and 310 m of climb as the Cuneo tourist board lists, about 3 h."
     }
   };
 

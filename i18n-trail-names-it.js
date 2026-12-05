@@ -664,6 +664,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "valfloriana-ischiazza": "Il paese fantasma di Ischiazza da Pradel",
   "valle-gesso-colletto-della-lausa": "Anello del Colletto della Lausa da Entracque",
   "valle-gesso-rifugio-soria-ellena": "Rifugio Soria Ellena da San Giacomo di Entracque",
+  "valle-maira-sentiero-dei-ciclamini": "Sentiero dei Ciclamini da Macra",
   "valle-pesio-giro-delle-borgate": "Il giro delle borgate dalla Cappella dell’Olocco",
   "valle-po-alpetto-bule-loop": "Anello del Rifugio Alpetto e del Vallone Bulé da Meire Dacant",
   "valle-sabbia-idro-anfo-lakeside-path": "La ciclopedonale del Lago d’Idro da Idro alla Rocca d’Anfo",
