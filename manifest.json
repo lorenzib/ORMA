@@ -1,7 +1,7 @@
 {
   "name": "ORMA",
   "short_name": "ORMA",
-  "description": "Find the right Dolomites trail for you and your dog.",
+  "description": "Trails that fit your dog: walks and hikes matched to your dog across the Alps and northern Italy.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

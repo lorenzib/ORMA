@@ -435,6 +435,15 @@
       "why": "These walks start below or beside the closed stretches (Bai de Dones, Pezié de Parù, Sant’Uberto, Fiames), so no shuttle is needed.",
       "url": "https://cortina.dolomiti.org/wp-content/uploads/2025/06/Cortina_Sentieri_Hiking_Map_2025_web.pdf",
       "accessedAt": "2026-11-12"
+    },
+    {
+      "road": "Tschiernock Panoramastraße (toll road to the Sommereggerhütte, Seeboden)",
+      "trails": [
+        "seeboden-tschiernock-hoehenrundweg"
+      ],
+      "why": "No dated winter closure found for the toll road; the Sommereggerhütte at its end is open from mid-May to October, and the walk's own season (June to October, from its 2,100 m high point) sits inside it.",
+      "url": "https://www.sommereggeralm.at/",
+      "accessedAt": "2026-12-04"
     }
   ],
   "dogRules": {

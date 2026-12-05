@@ -177,6 +177,8 @@
     "trail-card-visual.js",
     "trail-detail-ui.js",
     "trail-hazards.js",
+    "trail-layout.css",
+    "trail-layout.js",
     "trail-level.js",
     "trail-mobile.css",
     "trail-mobile.js",
