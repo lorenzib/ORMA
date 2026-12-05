@@ -4372,6 +4372,23 @@
       }
     },
     {
+      "id": "katschberg-herzerlweg",
+      "approvedReviewId": "commons-katschberg-herzerlweg-on-route",
+      "approvedAt": "2026-12-05T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/katschberg-marienkapelle-herzerlweg.jpg",
+        "heroImage": "images/trails/katschberg-marienkapelle-herzerlweg.jpg",
+        "imageAlt": "A small white chapel with a shingled roof and a wooden bell tower on a grassy rise, ringed by a wooden fence hung with red painted hearts, larches and pines around it and forested hills under a grey sky",
+        "imageCredit": "The Marienkapelle on the Herzerlweg, with its fence of wooden hearts",
+        "imageCreditText": "The Marienkapelle on the Herzerlweg, with its fence of wooden hearts by Michael Burgholzer",
+        "imageCreator": "Michael Burgholzer",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Marienkapelle_am_Katschberg.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "kiens-hofern-rundweg",
       "approvedReviewId": "commons-kiens-hofern-rundweg-on-route",
       "approvedAt": "2026-12-03T18:00:00.000Z",

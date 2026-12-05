@@ -3476,6 +3476,11 @@
       "name": "Along the south shore of the Millstätter See from Seeboden",
       "slug": "sueduferweg-millstaetter-see",
       "gloss": "from Seeboden along the Süduferweg and the lakeside path on the wooded south shore of the Millstätter See, and back a little higher on the forest road of the lake’s cycle route"
+    },
+    "katschberg-herzerlweg": {
+      "name": "The Herzerlweg from the Katschberg to the Gamskogelhütte",
+      "slug": "herzerlweg-zur-gamskogelhuette",
+      "gloss": "a family round from the Katschberg pass above the Landal chalets and through the gate onto path 19, the Herzerlweg, past the Marienkapelle with its fence of wooden hearts to the Gamskogelhütte, and back down the summer sled road into the Lungau and through the tunnel to the pass"
     }
   }
 }

@@ -262,6 +262,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "isere-le-fort-du-murier": "Anello del Fort du Murier sopra Gières",
   "isere-le-plateau-de-la-moliere": "Anello dell’altopiano di Molière sopra Autrans",
   "isere-tour-de-chichilianne": "Tour de Chichilianne",
+  "katschberg-herzerlweg": "L’Herzerlweg dal Katschberg alla Gamskogelhütte",
   "kiens-hofern-rundweg": "Escursione circolare a Corti",
   "kiens-murmeltierweg-gruensee": "Sentiero delle marmotte al Lago Verde",
   "kiens-st-sigmund-issinger-weiher": "Da San Sigismondo al Lago d’Issengo",

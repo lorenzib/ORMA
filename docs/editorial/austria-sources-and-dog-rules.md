@@ -54,7 +54,8 @@ Tyrol and Carinthia.
 
 North Tyrol is the same Land as East Tyrol, so the same law and the same dog
 standard (section 3) apply. Salzburg and Vorarlberg have their own Land laws
-and need their own note before any walk is built there.
+and need their own note before any walk is built there; Salzburg's is in
+section 2 (5 December 2026, draft).
 
 - **Publishers:** the official tourism boards (Tourismusverbände) publish their
   tours on Outdooractive, signed "Verantwortlich für diesen Inhalt" with a
@@ -210,6 +211,116 @@ Land rules that mention dogs.
 - **Nationalparkgesetz (K-NBG 2019) § 6 Abs. 3 lit. e:** no free-running dogs in
   core zones. A dog on a lead is allowed.
 
+### Salzburg (added 5 December 2026) — draft, owner to confirm
+
+The owner brought Land Salzburg into scope on 4 December 2026 ("Add
+Salzburg"). Salzburg has its own Land laws, so neither the Tyrol nor the
+Carinthia default carries over. Sources were read on 5 December 2026 through
+the RIS open-data interface (data.bka.gv.at/ris/api, consolidated Salzburg law
+in force on that day), the commune sites and oesterreich.gv.at. A full-text
+RIS search for „Hund*“ in all Salzburg Land law returns the
+Landessicherheitsgesetz, the Jagdgesetz, the Nationalparkgesetz and twelve
+protected-area orders listed below, and nothing else that touches walkers.
+
+**State law**
+
+- **Salzburger Landessicherheitsgesetz (S.LSG, LGBl. 57/2009 as amended)
+  § 17 „Leinen- und Maulkorbpflicht für Hunde“:** there is **no statewide
+  lead or muzzle rule**. Abs. 1 lets the commune order, „allgemein oder im
+  Einzelfall“, that dogs outside buildings and fenced grounds, or in named
+  places, go on a lead or wear a muzzle; the order may cover only part of the
+  commune. Abs. 2 exempts working dogs (rescue, avalanche, hunting,
+  assistance). Breaking a commune order is an offence (§ 26 Abs. 1 Z 4).
+  Unlike Tyrol (LPolG § 6a) and Carinthia (K-LSiG § 8), Salzburg has **no lead
+  or muzzle rule for built-up areas** in the Land law itself.
+- **S.LSG § 19 Abs. 7 and § 24:** lead and muzzle for dogs the commune has
+  declared dangerous; not relevant to a walk page.
+- **S.LSG §§ 16a, 21, 23:** registration, a proof of competence and
+  liability insurance (EUR 725,000) for dogs kept in Salzburg; § 19 Abs. 2
+  Z 3 exempts visitors staying under two months. Not walk rules.
+- **Jagdgesetz 1993 (JG, LGBl. 100/1993 as amended):**
+  - **§ 101 Abs. 2:** walkers may not disturb or chase game; letting dogs
+    „frei herumstreifen“ (roam free) counts as disturbing game. This is a
+    binding rule, not guidance: in Salzburg hunting grounds a dog must stay
+    under close control.
+  - **§ 101 Abs. 3:** the Land government may order a lead in hunting
+    grounds, all year or seasonally (breeding season, deep snow). **No such
+    order is in force** (RIS search for „Leine“ in Salzburg law, 5 December
+    2026: only S.LSG § 17 and JG §§ 77, 101, 158).
+  - **§ 102 Abs. 1:** the hunting holder may kill a dog found hunting, out of
+    its keeper's reach, away from houses, public roads and paths, when it is a
+    serious danger to game or has been found roaming unsupervised in the
+    forest more than once (after a written warning to a known keeper). No
+    compensation is due (Abs. 5). This warrants the hunting warning, as in
+    Tyrol and Carinthia.
+  - **§ 77 with § 158 Abs. 1 Z 24:** hunters crossing another hunting ground
+    keep their dogs on a lead; not a walker's rule.
+- **No Salzburg pasture (Alm) lead order** exists in RIS, unlike the Tyrolean
+  Almschutzverordnung. The federal ABGB § 1320 Abs. 2 rules of conduct on
+  pastures apply as everywhere in Austria.
+
+**Communes**
+
+Salzburg communes rarely publish in RIS Gemeinderecht (a RIS search for
+„Hund*“ in Salzburg commune law finds Faistenau's Leinenpflicht-Verordnung
+2009, Neumarkt am Wallersee's Ortspolizeiliche Verordnung 2010 and the city's
+dog-tax order). oesterreich.gv.at has a „Leben in der Gemeinde“ page for 55 of
+the 119 Salzburg communes (list read 5 December 2026); St. Andrä im Lungau,
+for example, orders a lead in the whole commune outside buildings and fenced
+plots. A commune not on the list: read its own Amtstafel or
+Verordnungen page; where none is published, write "no commune lead order
+found; Salzburg default".
+
+| Commune | Rule found | Source |
+|---|---|---|
+| St. Michael im Lungau | No lead or muzzle order. The commune's Amtstafel lists its ordinances (dog tax, camping, parking, night-time taxi rank, overnight levy) and no § 17 order; no page on oesterreich.gv.at; nothing in RIS | sankt-michael.at, Amtstafel, read 5 December 2026 |
+| Rennweg am Katschberg (Carinthia) | No commune lead order: its RIS ordinances name dogs only in the dog tax and the market order; the commune page on oesterreich.gv.at gives the Carinthian lead-or-muzzle rule in busy public places. The Carinthia default applies (K-HHWS-VO lead for the whole walk outside villages) | RIS Gemeinderecht (Kärnten, Rennweg am Katschberg) and oesterreich.gv.at Seite.3120239, read 4–5 December 2026 |
+
+**Reserves**
+
+- **Nationalpark Hohe Tauern, Salzburg part (Salzburger Nationalparkgesetz
+  2014, S.NPG, LGBl. 3/2015):** unlike the Tyrolean park law, the Salzburg law
+  has a dog rule. **§ 7 Abs. 2 Z 15:** in the outer zones, taking a dog off
+  the lead needs a permit from the park authority (working dogs on duty
+  excepted), so **a lead is the law in the whole Salzburg outer zone**. In the
+  core zones every intervention in nature is forbidden (§ 6 Abs. 2); ORMA
+  reads this as at least the outer-zone lead rule. The park's two special
+  protection areas go further:
+  - **Piffkar (Sonderschutzgebietsverordnung § 3 lit. j):** bringing dogs and
+    letting them run free are both forbidden: **a dog ban; hold the walk.**
+  - **Wildnisgebiet Sulzbachtäler (Sonderschutzgebietsverordnung § 3 lit. i):**
+    no dog off the lead (only search, avalanche and hunting dogs on duty).
+- **Other Salzburg reserves with a dog clause** (lead or "no unleashed
+  dogs"): Bluntautal, Bürmooser Moor, Kalkhochalpen (no unsupervised
+  free-running dogs on walks), Naturpark Untersberg, Obertauern-Hundsfeldmoor,
+  Oichten-Riede, Salzachauen, Tauglgries (lead; and 1 April–31 July dogs must
+  stay off the gravel banks and river bed of the temporary protection zone),
+  the three Wallersee reserves and Weidmoos. A walk entering any of them gets
+  the lead line and a source; a walk entering a reserve whose Verordnung has
+  not been read is held until it has been read.
+- **Biosphärenpark Salzburger Lungau (UNESCO Biosphärenpark Lungau-
+  Verordnung):** no dog rule (it is not among the „Hund*“ hits). It covers
+  whole Lungau communes, so most Lungau walks are inside it; that is not a
+  reason for a dog line.
+- **How to check (SAGIS, the Land's GIS):** the INSPIRE map service
+  `https://service.salzburg.gv.at/arcgis/rest/services/Inspire/Schutzgebiete_Inspire_Land_Salzburg/MapServer`
+  (ArcGIS REST, capabilities Map, Query, Data) holds 16 layers:
+  Naturschutzgebiete (1), geschützte Landschaftsteile (2), Natura 2000 FFH (3)
+  and SPA (4), Nationalpark Hohe Tauern Grenzen (5), geschützte Naturgebilde
+  (6), Naturparke (7), Pflanzenschutzgebiete (8), Naturdenkmäler (9),
+  Sonderschutzgebiete (10), Wild-Europaschutzgebiete (11),
+  Europaschutzgebiete (12), Schutzzonen (13), Landschaftsschutzgebiete (14),
+  Biosphärenpark Lungau – Kärntner Nockberge (15) and UNESCO world heritage
+  Stadt Salzburg (16). Per-200 m check:
+  `…/MapServer/identify?geometry=<lon>,<lat>&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=0&mapExtent=<lon>,<lat>,<lon+0.01>,<lat+0.01>&imageDisplay=400,400,96&returnGeometry=false&f=json`.
+  Each result carries `layerName`, `SiteName` and `LegalFoundationDocument`.
+  Tested 5 December 2026: a point at Krimml (12.17°E 47.17°N) returns the
+  park, its Natura 2000 sites and its boundary layer; the Herzerlweg on the
+  Katschberg returns only the Biosphärenpark. The WMS
+  (`…/MapServer/WMSServer`) is the same service. The park layers do not say
+  which zone a point is in; for a walk inside the park, read the zone on the
+  park's own map before building it.
+
 ### Lifts and buses
 
 - Tyrolean statute requires a lead and a muzzle on public transport.
@@ -241,6 +352,21 @@ Where the commune's own rule is found, it wins. Where it is not:
 4. **Map-based commune zones** (Tristach, Prägraten, Lavant): stating the
    stricter rule ("lead throughout") is safe. Lavant walks are held until its
    map is seen.
+
+5. **Salzburg (draft, 5 December 2026, owner to confirm):**
+   - The commune's § 17 S.LSG order first, where one is published.
+   - Otherwise, as for Tyrol: **"Keep your dog on a lead for the whole walk
+     and carry a muzzle."** Salzburg law has no lead rule of its own outside
+     communes' orders, so this is ORMA's choice, not the law; it rests on JG
+     § 101 Abs. 2 (no dog may roam free in hunting grounds) and on the
+     commune orders that can apply anywhere; the muzzle is carried for those
+     orders and for lifts and buses.
+   - The hunting warning, citing JG § 102.
+   - In the Hohe Tauern outer and core zones and in the reserves with a dog
+     clause, the lead is the law and the walk says so with its source; a
+     reserve that bans dogs (Piffkar) holds the walk.
+   - A walk that crosses the Carinthia–Salzburg border (Katschberg) takes the
+     stricter of the two rules for the whole walk and names both Länder.
 
 ## 4. What the catalogue needs for Austria
 

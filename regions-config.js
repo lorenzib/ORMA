@@ -342,6 +342,9 @@
     ['Alpbach', 47.3986, 11.9435, 'Alpbachtal – Alpbach', 'tyrol', 'kufstein'],
     ['Rattenberg', 47.4394, 11.8976, 'Alpbachtal – Rattenberg', 'tyrol', 'kufstein'],
     ['Khünburg', 46.6312, 13.4080, 'Gailtal – Khünburg', 'tyrol', 'hermagor'],
+    // Katschberghöhe straddles the Carinthia–Salzburg border; the pass village is
+    // in Rennweg am Katschberg (Carinthia), the slopes north of it in the Lungau.
+    ['Katschberghöhe', 47.0581, 13.6144, 'Katschberg', 'tyrol', 'spittal'],
 
     // ---- Bavarian Alps (Germany) ----
     // In scope from 4 Dec 2026 (owner: "Yes, Bavarian Alps"). The places of the

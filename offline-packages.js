@@ -262,6 +262,7 @@
     'isere-le-fort-du-murier': "Fort du Murier loop above Gières",
     'isere-le-plateau-de-la-moliere': "Molière plateau loop above Autrans",
     'isere-tour-de-chichilianne': "Tour de Chichilianne",
+    'katschberg-herzerlweg': "The Herzerlweg from the Katschberg to the Gamskogelhütte",
     'kiens-hofern-rundweg': "Circular walk at Hofern",
     'kiens-murmeltierweg-gruensee': "Marmot trail to the Grünsee",
     'kiens-st-sigmund-issinger-weiher': "From St. Sigmund to the Issinger Weiher",

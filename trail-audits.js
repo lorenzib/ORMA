@@ -94882,6 +94882,75 @@
       ],
       startPoint: { lat: 46.812679, lng: 13.509232, label: "Hiking start point above the Seehotel Steiner, Seeboden" },
       desc: "An easy walk along the wooded south shore of the Millstätter See from Seeboden, on a narrow path by the water and back a little higher on a forest road. 7.9 km, about 2 h 10."
+    },
+    'katschberg-herzerlweg': {
+      // Hand audit: 5 December 2026, verified on arrival (Region Katschberg Lieser-Maltatal on Outdooractive, screen of 4 December 2026 re-checked 5 December 2026; Austrian dog standard of 27 October 2026 and its Salzburg section (draft) of 5 December 2026).
+      // Region Katschberg Lieser-Maltatal on Outdooractive: “19, 97 Herzerlweg zur Gamskogelhütte”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Rennweg am Katschberg (Carinthia) for the start, the climb and the end; Sankt Michael im Lungau (Salzburg) for about 1.4 km of the sled road down from the Gamskogelhütte (Nominatim every 350 m). Rennweg: no commune lead order (RIS Gemeinderecht: dogs only in the dog tax and the market order; oesterreich.gv.at gives the Carinthian rule), so the Carinthia default. St. Michael im Lungau: no § 17 S.LSG order on its Amtstafel, no page on oesterreich.gv.at, nothing in RIS; the Salzburg section of the Austrian standard (draft) applies, and the walk takes the stricter Carinthian lead for its whole length. Protected sites: SAGIS INSPIRE identify (service.salzburg.gv.at, all 16 layers) and Land Kärnten INSPIRE (layer 10) every 200 m: only the UNESCO Biosphärenpark Lungau on the Salzburg stretch (no dog rule in its Verordnung); no Natura 2000, nature reserve or national park. Roads: no tertiary or bigger road; lanes 1,045 m (26%): the Katschberghöhe residential road at the start and the end (340 m each way, the lollipop stem), 140 m of service road, and 230 m of unclassified road down from the sled road, with a 38 m road tunnel under the pass. The rest is track: 1.9 km of farm track to the hut and 1.15 km of the Rodelweg. No sac_scale (T1); the board calls it Leicht and stroller-friendly. Line: 4.06 km drawn against 3.8 km published (+7%), guide 99% / line 97%, a lollipop with the stem walked both ways. Shade about 30% on OSM woods. High point 1,850 m: summer walk (snow estimate Nov–Apr); in winter the descent is the sled run, and the board’s separate winter walk up the sled run (54821983) was held. Mostly in nature: 74% on track over the pastures and through the larch wood. Photo: the Marienkapelle and its heart fence, Commons, 23 September 2023, 26 m from the line.
+      // The stored line follows the board’s own line, 99% and 97%.
+      area: "Katschberghöhe – Gamskogelhütte (Rennweg am Katschberg – St. Michael im Lungau)",
+      distance: 4.1,
+      elevation: 196,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A round from the Katschberg tourist office up the Herzerlweg to the Gamskogelhütte and back down the sled road, as the board draws it; the short stretch of road at the pass is walked both ways.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Katschberg tourist office on the Katschberghöhe, the pass between Carinthia and Salzburg, where the board starts the walk; park at car park P1, as the board advises.",
+        "sequence": "Walk past the Hotel Cristallo and take the gently rising lane on the left towards the Landal holiday park, the one that does not go through the tunnel. Pass above the Landal chalet village. A few hundred metres on, path 19 is signed to the right through a big gate: stay on it, the Herzerlweg, all the way up to the Marienkapelle and on to the Gamskogelhütte, the highest point. From the hut, take the sled road (Rodelweg) that starts below it and follow it down into the Lungau until it meets the asphalt road. Turn right down the road to the Pizzeria Stamperl, go through the short tunnel and walk back along the Katschberghöhe road to the tourist office.",
+        "switches": "Past the Hotel Cristallo and left up the lane towards Landal (not through the tunnel); right through the big gate onto path 19; up the Herzerlweg past the Marienkapelle to the Gamskogelhütte; down the sled road below the hut to the asphalt road; right down to the Pizzeria Stamperl, through the tunnel and back to the tourist office.",
+        "sources": [
+          {
+            "label": "Region Katschberg Lieser-Maltatal, 19, 97 Herzerlweg zur Gamskogelhütte (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/1498587",
+            "authority": "Region Katschberg Lieser-Maltatal",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-05"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-05',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Marienkapelle on the Herzerlweg, with its fence of wooden hearts (Michael Burgholzer on Wikimedia Commons, CC BY-SA 4.0), 23 September 2023, 26 m from the line.",
+        route: "Official loop of 3.8 km from Tourist office (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg, as Region Katschberg Lieser-Maltatal on Outdooractive publishes it; the stored line is drawn on 12 OSM ways along the published line, 4.1 km, with 99% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From the Katschberg tourist office, walk past the Hotel Cristallo and left up the lane towards the Landal holiday park, then right through the big gate onto path 19, the Herzerlweg, up past the Marienkapelle to the Gamskogelhütte; come back down the sled road below the hut to the asphalt road, turn right down to the Pizzeria Stamperl and go through the tunnel back to the tourist office.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.8 km, 196 m up and down, 1:30 h, Leicht, between 1,654 m and 1,850 m (Gamskogelhütte) (Region Katschberg Lieser-Maltatal on Outdooractive). The line ORMA drew from the board’s own measures 4.1 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Region Katschberg Lieser-Maltatal on Outdooractive, “19, 97 Herzerlweg zur Gamskogelhütte” (its tour page, with figures and line)",
+          "Marktgemeinde Rennweg am Katschberg: no lead or muzzle order among its ordinances in RIS Gemeinderecht (dogs appear only in the dog tax and the market order) and none on its oesterreich.gv.at page (Carinthia list), read 5 December 2026",
+          "Marktgemeinde St. Michael im Lungau: no lead or muzzle order (§ 17 Salzburger Landessicherheitsgesetz) among the ordinances on its official notice board (sankt-michael.at, Amtstafel: dog tax, camping, parking and levy orders only), no page on oesterreich.gv.at (Salzburg list, 55 communes) and nothing in RIS, read 5 December 2026",
+          "Land Salzburg protected sites (SAGIS, INSPIRE map service Schutzgebiete_Inspire_Land_Salzburg, all layers, read 5 December 2026): only the UNESCO Biosphärenpark Lungau on the Salzburg stretch, whose Verordnung has no dog rule; Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 5 December 2026): none on the line",
+          "Region Katschberg Lieser-Maltatal, 19, 97 Herzerlweg zur Gamskogelhütte (Outdooractive 1498587, read 5 December 2026): the Gamskogelhütte is open in summer from mid-June to the end of October",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "Salzburg’s dog rules (Salzburg section of ORMA’s Austrian standard, 5 December 2026, draft): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 (letting dogs roam free counts as disturbing game) and § 102 (a dog found hunting away from houses, roads and paths may be killed); read in RIS on 5 December 2026",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-05'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["At the start and the end you walk on the Katschberghöhe road and through a short road tunnel under the pass, where cars also drive: keep your dog on a short lead there","Path 19 goes through a gate onto the Katschberg pastures: in summer there may be cattle; keep your dog on a short lead, give the cattle room and close the gate behind you","The way down is the Gamskogelhütte sled run in winter: walk this round only when the snow has gone, from late spring to autumn"],
+      terrainType: "Farm track, gravel sled road and resort lanes",
+      shadeDescription: "Mostly open: the farm track and the sled road cross open pasture and ski slopes, with some shade in the larch wood above the Landal chalets and on the way down.",
+      terrainDescription: "An easy family round high on the Katschberg, the pass between Carinthia and Salzburg: a gently climbing farm track over the pastures to the little Marienkapelle, whose fence is hung with hundreds of red wooden hearts, on to the Gamskogelhütte with its terrace and playground, and back down the summer sled road into the Lungau with wide views over the Nockberge.",
+      waterDescription: "The Gamskogelhütte at the top is open in summer from mid-June to the end of October; inns and hotels at the pass. No fountain on the way that ORMA can confirm: bring water and a bowl.",
+      dogNotes: "The walk starts in Rennweg am Katschberg (Carinthia) and comes down the sled road through St. Michael im Lungau (Salzburg). Neither commune has a lead order of its own (none in RIS, on oesterreich.gv.at or on St. Michael’s official notice board), so ORMA’s Carinthia standard applies for the whole walk, which is also the stricter rule for the Salzburg stretch. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8); in Salzburg, letting a dog roam free in a hunting ground counts as disturbing game (Salzburg Jagdgesetz § 101). Under both hunting laws a dog that chases game may be killed (K-JG § 49, Salzburg Jagdgesetz § 102).",
+      tips: "Start at the Katschberg tourist office on the pass (car park P1): about 4 km with 196 m of climb, about 1 h 30. A summer walk: the Gamskogelhütte at the top is open from mid-June to the end of October, and in winter the way down is a sled run.",
+      sourceLinks: [
+        { label: "Region Katschberg Lieser-Maltatal on Outdooractive, 19, 97 Herzerlweg zur Gamskogelhütte", url: "https://www.outdooractive.com/de/r/1498587" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.058122, lng: 13.614398, label: "Tourist office (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg" },
+      desc: "An easy family round on the Katschberg from the pass up the Herzerlweg past the Marienkapelle to the Gamskogelhütte and back down the summer sled road. 4 km, about 1 h 30."
     }
   };
 

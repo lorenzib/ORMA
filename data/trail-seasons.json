@@ -4061,6 +4061,21 @@
         "highPoint": 1042
       }
     },
+    "katschberg-herzerlweg": {
+      "highPoint": 1854,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1854
+      }
+    },
     "kiens-hofern-rundweg": {
       "highPoint": 1166,
       "recommended": {

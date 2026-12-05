@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:49:17.611Z",
+  "generatedAt": "2026-12-05T00:31:53.456Z",
   "regions": {
     "dolomites": {
       "trailCount": 467,
@@ -791,8 +791,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 52,
-      "trails": "data/regions/tyrol-trails.js?v=875fd01512f0",
+      "trailCount": 53,
+      "trails": "data/regions/tyrol-trails.js?v=4428df4b0e9e",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -845,7 +845,8 @@
         "seefeld-w30-winterwanderung-friedensweg": "data/trail-details/seefeld-w30-winterwanderung-friedensweg.js?v=239de4ef3991",
         "seefeld-rundwanderung-wildmoos-lottenseehuette": "data/trail-details/seefeld-rundwanderung-wildmoos-lottenseehuette.js?v=d2ae962ba76e",
         "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "data/trail-details/seefeld-rundwanderung-aussichtsplattform-brunschkopf.js?v=a537bb9483ad",
-        "seeboden-sueduferweg": "data/trail-details/seeboden-sueduferweg.js?v=5212ac7ed874"
+        "seeboden-sueduferweg": "data/trail-details/seeboden-sueduferweg.js?v=5212ac7ed874",
+        "katschberg-herzerlweg": "data/trail-details/katschberg-herzerlweg.js?v=f2584e0cde82"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1686,6 +1687,7 @@
     "seefeld-rundwanderung-wildmoos-lottenseehuette": "tyrol",
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "tyrol",
     "seeboden-sueduferweg": "tyrol",
+    "katschberg-herzerlweg": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2563,6 +2565,7 @@
     "anniviers-chandolin-lac-noir-illsee": "chandolin-lac-noir-illsee-loop",
     "anniviers-grimentz-giro-di-roua": "grimentz-roua-round",
     "seeboden-sueduferweg": "sueduferweg-millstaetter-see",
+    "katschberg-herzerlweg": "herzerlweg-zur-gamskogelhuette",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3378,6 +3381,7 @@
     "chandolin-lac-noir-illsee-loop": "anniviers-chandolin-lac-noir-illsee",
     "grimentz-roua-round": "anniviers-grimentz-giro-di-roua",
     "sueduferweg-millstaetter-see": "seeboden-sueduferweg",
+    "herzerlweg-zur-gamskogelhuette": "katschberg-herzerlweg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
