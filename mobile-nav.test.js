@@ -26,9 +26,8 @@ describe('shared navigation hardening', () => {
     expect(input.name).toBe('search');
     expect(input.placeholder).toBe('Search trails');
     expect(input.getAttribute('data-i18n-ph')).toBe('topbar.search.ph');
-    // Away from the Trails page the area picker opens its Area chooser.
-    expect(form.querySelector('.topbar-area').getAttribute('href')).toBe('browse-trails.html#area');
-    expect(form.querySelector('.topbar-area-label').textContent).toBe('All areas');
+    // Only the search in the pill: no area picker (owner, 5 Dec).
+    expect(form.querySelector('.topbar-area')).toBeNull();
     // No emoji in the bar: the pictures are line drawings.
     expect(form.innerHTML).not.toMatch(/\p{Extended_Pictographic}/u);
     // Rendering again (sign-in, late dictionary) never adds a second search.
@@ -484,14 +483,12 @@ describe('shared navigation hardening', () => {
     const form = isolated.document.querySelector('.topbar-search');
     const input = form.querySelector('input');
     expect(isolated.document.body.classList.contains('topbar-drives-page-search')).toBe(true);
-    expect(form.querySelector('.topbar-area-label').textContent).toBe('Dolomites');
     input.value = 'seceda';
     input.dispatchEvent(new isolated.Event('input', { bubbles:true }));
     expect(typed).toEqual(['seceda']);
     form.dispatchEvent(new isolated.Event('submit', { bubbles:true, cancelable:true }));
     expect(searched).toHaveBeenCalledTimes(1);
-    form.querySelector('.topbar-area').click();
-    expect(opened).toHaveBeenCalledTimes(1);
+    expect(opened).not.toHaveBeenCalled();
   });
 
   test('the signed-in homepage bar gets the same search after its logo', () => {

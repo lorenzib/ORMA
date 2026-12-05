@@ -385,8 +385,8 @@
   }
 
   // ================= THE TOP BAR (owner, 5 Dec: option C) =================
-  // One green bar on every page: the logo, a white search pill (area picker,
-  // magnifier, "Search trails"), the five sections, then Record a walk, the
+  // One green bar on every page: the logo, a white search pill (magnifier and
+  // "Search trails"), the five sections, then Record a walk, the
   // bell and the dog pill, or Log in for a guest. Phones keep the logo, the
   // search and the dog; the sections move to a tab bar along the bottom.
   // Simple line drawings, never emoji (owner's design rules).
@@ -407,9 +407,8 @@
   // The bar's search is the Trails page's search: it sends ?search= to
   // browse-trails.html, the parameter that page already reads
   // (discovery-state.js). On the Trails page itself it drives the page's own
-  // box instead of reloading, and the area picker opens the page's Area
-  // chooser. Elsewhere the area picker opens that chooser on the Trails page
-  // (browse-trails.html#area).
+  // box instead of reloading. The pill holds only the search (owner, 5 Dec):
+  // the area stays a filter on the Trails page.
   function installTopbarSearch(host, after, prefix){
     if(!host || host.querySelector(':scope > .topbar-search')) return null;
     const italian = /^\/it\//.test(window.location.pathname);
@@ -419,15 +418,6 @@
     form.setAttribute('role', 'search');
     form.method = 'get';
     form.action = target;
-
-    const area = document.createElement('a');
-    area.className = 'topbar-area';
-    area.href = target + '#area';
-    area.innerHTML = topbarIcon('pin', 18) + '<span class="topbar-area-label"></span>' + topbarIcon('caret', 16);
-    const areaLabel = area.querySelector('.topbar-area-label');
-    const divider = document.createElement('span');
-    divider.className = 'topbar-search-div';
-    divider.setAttribute('aria-hidden', 'true');
 
     const field = document.createElement('label');
     field.className = 'topbar-field';
@@ -440,24 +430,15 @@
     input.setAttribute('data-i18n-ph', 'topbar.search.ph');
     input.setAttribute('data-i18n-aria-label', 'topbar.search.ph');
     field.appendChild(input);
-    form.append(area, divider, field);
+    form.append(field);
 
-    // On the Trails page the page's own Area chip names the place picked;
-    // the bar says the same.
-    const pageAreaLabel = document.getElementById('browseAreaLabel');
     function relabel(){
       const words = copy('topbar.search.ph', 'Search trails');
       input.placeholder = words;
       input.setAttribute('aria-label', words);
-      areaLabel.textContent = pageAreaLabel && pageAreaLabel.textContent.trim()
-        ? pageAreaLabel.textContent.trim()
-        : copy('browse.area.all', 'All areas');
     }
     relabel();
     window.addEventListener('dolopaws-i18n-ready', relabel, { once:true });
-    if(pageAreaLabel && typeof MutationObserver !== 'undefined'){
-      new MutationObserver(relabel).observe(pageAreaLabel, { childList:true, characterData:true, subtree:true });
-    }
 
     const pageSearch = document.getElementById('browseSearch');
     if(pageSearch){
@@ -481,16 +462,6 @@
       window.addEventListener('load', syncFromPage);
       window.addEventListener('popstate', () => setTimeout(syncFromPage, 0));
       document.addEventListener('click', () => setTimeout(syncFromPage, 0));
-    }
-    const pageAreaButton = document.getElementById('browseAreaBtn');
-    if(pageAreaButton){
-      area.addEventListener('click', event => {
-        event.preventDefault();
-        // The page closes its chooser on any click outside it; this one opens it.
-        event.stopPropagation();
-        if(pageAreaButton.getAttribute('aria-expanded') !== 'true') pageAreaButton.click();
-        if(pageAreaButton.scrollIntoView) pageAreaButton.scrollIntoView({ block:'center', behavior:'smooth' });
-      });
     }
     if(after && after.parentNode === host) after.after(form);
     else host.insertBefore(form, host.firstChild);
