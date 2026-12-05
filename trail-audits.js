@@ -45114,6 +45114,12 @@
       desc: 'An easy walk from Alba to Penìa, the last village before the Marmolada, with a loop through its old Ladin houses to the onion-domed church and the Venetian sawmill, under the wall of the Gran Vernel. The APT lists 4.5 km and 97 m of ascent.'
     },
     'fassa-val-freida': {
+      // Withdrawn 4 December 2026 on the owner’s decision (winter road re-check): the whole line is the asphalt road from Malga Boer
+      // to the Rifugio Flora Alpina (OSM ways 38779147, 1292188343/4, 121158978; the board page says “Asfalto 100%”). The hut is open
+      // in winter and reached by car (fassa.com; the board page: “raggiungibile anche in macchina”), so the road is driven, not a
+      // snow path. It is not the Fuciade road that closes in winter. Fails the all-asphalt rule.
+      ormaVerified: false,
+      withdrawal: { reason: 'road-rule', at: '2026-12-04', note: 'The whole walk is on the asphalt road from Malga Boer to Rifugio Flora Alpina. The hut is open in winter and reached by car, so the road is driven, not a snow path. It fails the all-asphalt rule.' },
       // Seal restored 2 November 2026 by the owner's decision: since 30 October the page prints the audit's route sentence under "How to follow this route", and it passes the board-walk bar.
       // Hand audit: 27 October 2026, verified on arrival (new-trail Fassa batch 12).
       // APT Val di Fassa’s walk “Sulle tracce dei pastori all’imbocco della Val Freida”, tagged “animali accettati”. The line
@@ -45181,6 +45187,11 @@
       desc: 'A short walk from Malga Boer through the pastures and old hay barns below the San Pellegrino pass to the Rifugio Flora Alpina at the mouth of Val Freida, facing the Marmolada and the Pale. The APT lists 2.8 km and 116 m of ascent, there and back.'
     },
     'fassa-moena-soraga-acqua': {
+      // Withdrawn 4 December 2026 on the owner’s decision (winter road re-check): 1,541 m of the line (both legs) runs on the
+      // Strada de Palua (OSM way 27506537, tertiary, asphalt), which is ploughed and open to cars in winter (Mapillary frames of
+      // January 2019); it is not in Moena’s limited-traffic zone (moena.it/images/files/67.pdf). Fails the 300 m road rule.
+      ormaVerified: false,
+      withdrawal: { reason: 'road-rule', at: '2026-12-04', note: '1.5 km on the Strada de Palua, which is ploughed and open to cars in winter. It fails the 300 m road rule.' },
       // Hand audit: 27 October 2026, verified on arrival (new-trail Fassa batch 12).
       // APT Val di Fassa’s walk “Da Moena a Soraga, dove l’acqua ha segnato la storia”, tagged “animali accettati”. The line
       // is drawn on 19 OSM ways along the line the APT publishes (data/board-line-routes.geojson).
@@ -45524,6 +45535,10 @@
       // general dog rule (only one for its fenced dog area), so the national dog ordinance
       // applies there under ORMA’s Italian dog standard. No Natura 2000 site, park or
       // provincial or local reserve on or near the line (Province of Trento layers).
+      // Winter road re-check, 4 December 2026 (owner’s decision): about 225 m each way on Piaz de Ramon and Strada de Cernadoi in
+      // Moena, a permanent 24-hour limited-traffic zone open only to residents, buses and emergency vehicles (Comune di Moena ZTL
+      // leaflet; OSM motor_vehicle=permit), counts as a quiet street, not road traffic. About 120 m each way beside the SS48 in
+      // Soraga (236 m both legs) stays under the 300 m road rule. Kept, with a line naming the ZTL and its source.
       area: 'Moena – Someda – Soraga, Moena / Soraga di Fassa',
       distance: 6.1,
       elevation: 175,
@@ -45593,6 +45608,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           'APT Val di Fassa, Da Moena a Soraga, la natura a due passi da casa (fassa.com and its Outdooractive page)',
+          'Comune di Moena, Zona Traffico Limitato / Centro storico (leaflet): Strada de Cernadoi and Piaz de Ramon a permanent limited-traffic zone, 0–24, open only to residents, public transport, police, ambulance, fire service and vehicles carrying disabled people',
           'Comune di Moena, Regole per la conduzione dei cani nel territorio comunale (August 2026); Ministero della Salute, Ordinanza 6 agosto 2013 on dog aggression, extended by the Ordinanza of 16 July 2026 (Soraga di Fassa publishes no dog rule beyond its fenced dog area)',
           'APT Val di Fassa, “In Val di Fassa con il cane” (2025), published by the Comune di Campitello di Fassa',
           'Provincia autonoma di Trento, Natura 2000 ZSC and ZPS, parks, provincial and local reserves (none on or near the line)',
@@ -45603,7 +45619,7 @@
       shadeCoverage: 6,
       heatRisk: 'moderate',
       exposure: false,
-      surfaceHazards: ['A flight of steps up to Someda at the start (the APT gives a pavement detour beside it)', 'Mostly tarmac: village streets and farm lanes open to local traffic', 'Hay meadows between Someda and Soraga Alta: keep to the lane'],
+      surfaceHazards: ['A flight of steps up to Someda at the start (the APT gives a pavement detour beside it)', 'Mostly tarmac: village streets and farm lanes open to local traffic', 'In Moena the walk crosses the town centre on Piaz de Ramon and Strada de Cernadoi, a limited-traffic zone open around the clock only to residents, buses and emergency vehicles (source: Comune di Moena ZTL leaflet)', 'In Soraga about 120 m beside the SS48: keep your dog on a short lead', 'Hay meadows between Someda and Soraga Alta: keep to the lane'],
       terrainType: 'Village streets, farm lanes and a short flight of steps; mostly tarmac',
       shadeDescription: 'Almost no tree cover: the lane above the reservoir runs across open meadows.',
       terrainDescription: 'A gentle walk at 1,170–1,270 m from Moena up to the hamlet of Someda below the Piz Meda, then across the meadows above the Soraga reservoir to Soraga, facing the Catinaccio, the Latemar and the Monzoni.',
@@ -45614,6 +45630,7 @@
         { label: 'APT Val di Fassa, Da Moena a Soraga, la natura a due passi da casa', url: 'https://www.fassa.com/it/itinerari/da-moena-a-soraga-la-natura-a-due-passi-da-casa' },
         { label: 'Outdooractive, Da Moena a Soraga, la natura a due passi da casa (APT Val di Fassa)', url: 'https://www.outdooractive.com/it/r/803917703' },
         { label: 'Comune di Moena, Regole per la conduzione dei cani', url: 'https://www.comune.moena.tn.it/ocmultibinary/download/4674/72838/4/6d6402a9f76531cb63cb42cee6b639e4.pdf/file/regole%2Bper%2Bconduzione%2Bcani.pdf' },
+        { label: 'Comune di Moena, Zona Traffico Limitato (ZTL leaflet)', url: 'https://www.moena.it/images/files/67.pdf' },
         { label: 'Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)', url: 'https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315' },
         { label: 'APT Val di Fassa, In Val di Fassa con il cane (flyer, 2025)', url: 'https://www.comune.campitellodifassa.tn.it/ocmultibinary/download/1732/26273/1/105c33d092adfed76afbd2ad8cd77d70.pdf/file/flyer_in_val_di_fassa_col_cane.pdf' },
         { label: 'OpenStreetMap contributors', url: 'https://www.openstreetmap.org/copyright' }
@@ -68383,15 +68400,20 @@
       // (data/board-line-routes.geojson). Figures and the winter season from the board’s Outdooractive winter tour. Communes: Karneid (its 2015 dog regulation: lead ≤1.5 m on all public ground, muzzle carried, no dogs on farmed meadows).
       // No nature park or Natura 2000 site on the line; about 3% crosses a landscape protection zone, which sets no rule on dogs. The board files it as a winter walk and marks the way cleared.
       // The stored line follows the board’s own Outdooractive tour, 100% each way, with no spur or doubling back.
+      // Trimmed 4 December 2026 on the owner’s decision (winter road re-check): the board’s first 162 m, from the Schenken car park
+      // and the Lantschnay bus stop to the Via Learn junction, run on the LS/SP132 (OSM way 884843238, tertiary, a bus road open
+      // in winter), 324 m both legs, over the 300 m road rule. The walk now starts at the Via Learn junction, with 0 m on the SP132;
+      // the 162 m are drawn as the walk-in (data/start-access-paths.json). Km, climb and time measured by ORMA on the trimmed line:
+      // 4.5 km; EU-DEM 25 m every 100 m, 10 m threshold, about 45 m up and down; DIN 33466, 1 h 15.
       area: 'Lantschnay – Gummer observatory (San Valentino di Sopra), Karneid',
-      distance: 4.9,
-      elevation: 57,
-      hours: '1.5',
+      distance: 4.5,
+      elevation: 45,
+      hours: '1.25',
       routeShape: 'out-and-back',
-      routeShapeNote: 'Out and back on the quiet access road and path 5A from the Schenken car park, by the Lantschnay bus stop, to the Unteregger farm inn and the Max Valier observatory at Gummer, as the board publishes it.',
+      routeShapeNote: 'Out and back on the quiet access road (Via Learn) and path 5A from its junction with the provincial road, 162 m from the Schenken car park and the Lantschnay bus stop, to the Unteregger farm inn and the Max Valier observatory at Gummer. The board starts at the car park; the 162 m along the provincial road are shown as the walk-in, so km, climb and time are measured by ORMA (owner’s decision, 4 December 2026).',
       routeNumberGuidance: {
         "mode": "numbered",
-        "start": "Start at the Schenken car park or the Lantschnay bus stop in San Valentino di Sopra (Gummer), the board’s start.",
+        "start": "From the Schenken car park or the Lantschnay bus stop in San Valentino di Sopra (Gummer), the board’s start, walk 162 m along the provincial road to the junction with Via Learn, where the walk starts.",
         "sequence": "Follow the quiet access road, on a stretch of the Planets Path and path 5A, to the Unteregger farm inn. The Max Valier observatory and the Peter Anich solar observatory stand there, with a wide view of the Latemar and the mountains around. Come back the same way.",
         "switches": "Access road and path 5A from the Schenken car park to the Unteregger inn and the observatories; back the same way.",
         "sources": [
@@ -68409,10 +68431,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: 'The Latemar from the Max Valier observatory at Gummer, where the walk turns, on 2 November 2007 (Christian Auer on Wikimedia Commons, CC BY-SA 3.0); the photo the Planets Path page already uses.',
-        route: 'Official one-way walk 4.9 km from the Schenken car park by the Lantschnay bus stop, as the Eggental tourist board (Eggental – Val d’Ega) publishes it; the stored line is drawn on 19 OSM ways along the board’s published line, 4.8 km, with 100% of the board’s line within 25 m of it and 100% of it within 25 m of the board’s line.',
-        routeNumbers: 'Path 5A: from the Schenken car park or the Lantschnay bus stop along the quiet access road, on a stretch of the Planets Path and path 5A, to the Unteregger farm inn and the Max Valier and Peter Anich observatories at Gummer; back the same way.',
-        mapPoints: 'Start at the board’s start; no drinking water mapped on the line.',
-        elevation: 'Official 4.9 km, 57 m up and 57 m down, 1:16 h, highest point 1,318 m, lowest 1,291 m (Eggental tourist board (Eggental – Val d’Ega), Outdooractive). The stored line follows the board’s own Outdooractive tour.'
+        route: 'Official out-and-back walk 4.9 km from the Schenken car park by the Lantschnay bus stop, as the Eggental tourist board (Eggental – Val d’Ega) publishes it; the stored line is drawn on 17 OSM ways along the board’s published line and starts at the Via Learn junction, 162 m from the board’s start, leaving out the board’s stretch on the provincial road (owner’s decision, 4 December 2026): 4.5 km.',
+        routeNumbers: 'Path 5A: from the Schenken car park or the Lantschnay bus stop 162 m along the provincial road to Via Learn, then along the quiet access road, on a stretch of the Planets Path and path 5A, to the Unteregger farm inn and the Max Valier and Peter Anich observatories at Gummer; back the same way.',
+        mapPoints: 'Start flag at the board’s start, 162 m from the walk by the walk-in; no drinking water mapped on the line.',
+        elevation: 'Measured by ORMA on the trimmed line: 4.5 km, about 45 m up and 45 m down (EU-DEM 25 m), 1 h 15 (DIN 33466), highest point about 1,315 m, lowest about 1,290 m. The board lists 4.9 km, 57 m and 1:16 h from the car park (Eggental tourist board (Eggental – Val d’Ega), Outdooractive).'
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -68421,28 +68443,29 @@
           'Eggental tourist board (Eggental – Val d’Ega), Escursione invernale all’osservatorio di San Valentino (its Outdooractive tour)',
           'Gemeinde Karneid, Verordnung über die Haltung und Führung von Hunden (in force 13 Sep 2015): Art. 4 (lead on all public ground, at most 1.5 m; muzzle carried), Art. 8 (no dogs on farmed meadows and fields; no bathing in fountains or troughs), Art. 12 (applies outside built-up areas)',
           'Province of Bolzano landscape-plan layers: no nature park or Natura 2000 site on the line; about 3% crosses a landscape protection zone (Landschaftliche Bannzone), which sets no rule on dogs',
-          'OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data'
+          'OpenStreetMap ways along the board’s line (17 ways from the Via Learn junction), road, surface, woodland and water data',
+          'Km, climb and time measured by ORMA on the trimmed line: 25 m EU-DEM ground heights every 100 m (opentopodata.org, 10 m threshold), time by DIN 33466 (owner’s decision, 4 December 2026)'
         ],
         date: '2026-11-07'
       },
       shadeCoverage: 15,
       heatRisk: 'low',
       exposure: false,
-      surfaceHazards: ['The board warns that some stretches can be very icy in winter', 'Almost all on a quiet asphalt road with a few cars: keep your dog on a short lead', 'About 180 m on the provincial road by the start: keep your dog close'],
+      surfaceHazards: ['The board warns that some stretches can be very icy in winter', 'Almost all on a quiet asphalt road with a few cars: keep your dog on a short lead', 'The 162 m walk-in from the car park and the bus stop runs along the provincial road: keep your dog close'],
       terrainType: 'A quiet asphalt access road and a short path; pushchair friendly',
       shadeDescription: 'Mostly open, on a sunny plateau; a few trees along the road.',
       terrainDescription: 'An easy winter walk at about 1,300 m on the sunny plateau above Steinegg, along a quiet road to the Gummer observatory, South Tyrol’s only public observatory, with a wide view of the Latemar.',
       waterDescription: 'No drinking water mapped on the line: bring water for your dog. The Unteregger farm inn at the observatory (km 2) serves food and drink; check its winter rest days.',
       dogNotes: 'Karneid requires a lead of at most 1.5 m on all public ground and a muzzle carried, and keeps dogs off farmed meadows. Keep your dog on the road and on a short lead where cars pass.',
-      tips: 'Start at the Schenken car park or the Lantschnay bus stop above Steinegg: 4.9 km there and back and 57 m up, about 1¼ hours, as the board lists. Pushchair friendly. Take spikes for icy stretches, and check the Unteregger inn’s winter rest days.',
+      tips: 'Park at the Schenken car park or get off at the Lantschnay bus stop above Steinegg and walk 162 m along the provincial road to Via Learn, where the walk starts: 4.5 km there and back and about 45 m up, about 1¼ hours. Pushchair friendly. Take spikes for icy stretches, and check the Unteregger inn’s winter rest days.',
       sourceLinks: [
         { label: 'Outdooractive, Escursione invernale all’osservatorio di San Valentino (Eggental tourist board (Eggental – Val d’Ega))', url: 'https://www.outdooractive.com/it/r/16082606' },
         { label: 'Gemeinde Karneid, dog regulation', url: 'https://www.gemeinde.karneid.bz.it/de/Verwaltung/Dokumente/Verordnung_ueber_die_Haltung_von_Hunden' },
         { label: 'Province of Bolzano geoservices, landscape plan layers (WFS)', url: 'https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities' },
         { label: 'OpenStreetMap contributors', url: 'https://www.openstreetmap.org/copyright' }
       ],
-      startPoint: { lat: 46.458406, lng: 11.481495, label: 'The Schenken car park by the Lantschnay bus stop, the board’s start' },
-      desc: 'An easy winter walk above Steinegg on a quiet road the board keeps clear, to the Gummer observatory and its wide view of the Latemar. The board lists 4.9 km there and back.'
+      startPoint: { lat: 46.458406, lng: 11.481495, label: 'The Schenken car park by the Lantschnay bus stop, the board’s start, 162 m on foot from the walk' },
+      desc: 'An easy winter walk above Steinegg on a quiet road the board keeps clear, to the Gummer observatory and its wide view of the Latemar. 4.5 km there and back from the Via Learn junction, a short walk from the car park and the bus stop.'
     },
     'cortina-zumeles-val-padeon': {
       // Hand audit: 9 November 2026, verified on arrival (new-trail Dolomites batch 6).

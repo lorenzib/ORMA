@@ -473323,7 +473323,6 @@
     "start_name": null,
     "line_basis": "OSM ways along the line the operator publishes; the published line itself is not stored",
     "osm_ways": [
-     884843238,
      884817134,
      33837389,
      220366123,
@@ -473340,44 +473339,20 @@
      884843240,
      220366123,
      33837389,
-     884817134,
-     884843238
+     884817134
     ],
-    "distance_km": 4.8,
+    "distance_km": 4.5,
     "surfaces": {
-     "asphalt": 0.5
+     "asphalt": 0.2
     },
     "loop": true,
     "guide_coverage": 1,
-    "line_coverage": 1
+    "line_coverage": 1,
+    "line_note": "Starts at the junction of the LS/SP132 and Via Learn, 162 m from the board's start at the Schenken car park and the Lantschnay bus stop, so the walk has no metres on the provincial bus road; the 162 m are drawn as the walk-in, and km, climb and time are measured by ORMA (owner's decision, 4 December 2026)."
    },
    "geometry": {
     "type": "LineString",
     "coordinates": [
-     [
-      11.481495,
-      46.458406
-     ],
-     [
-      11.481271,
-      46.458544
-     ],
-     [
-      11.480997,
-      46.458711
-     ],
-     [
-      11.480761,
-      46.458936
-     ],
-     [
-      11.480615,
-      46.459111
-     ],
-     [
-      11.480548,
-      46.459286
-     ],
      [
       11.480512,
       46.459626
@@ -474261,30 +474236,6 @@
      [
       11.480512,
       46.459626
-     ],
-     [
-      11.480548,
-      46.459286
-     ],
-     [
-      11.480615,
-      46.459111
-     ],
-     [
-      11.480761,
-      46.458936
-     ],
-     [
-      11.480997,
-      46.458711
-     ],
-     [
-      11.481271,
-      46.458544
-     ],
-     [
-      11.481495,
-      46.458406
      ]
     ]
    }
