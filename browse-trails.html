@@ -398,7 +398,7 @@
 <body>
 
 <div class="topnav">
-  <a class="brand" href="/"><img src="logo.svg?v=5" alt="">ORMA</a><span class="topnav-page" data-i18n="account.nav.browse">Trails</span>
+  <a class="brand" href="/"><img src="logo.svg?v=5" alt="">ORMA</a>
   <div class="links">
     <a href="browse-trails.html" class="active" data-i18n="account.nav.browse">Trails</a>
     <a href="collections.html" data-i18n="account.nav.collections">Collections</a>
@@ -1260,6 +1260,7 @@
 <a href="trail.html?id=rocchetta-tanaro-natural-park-loop" style="display:block;color:inherit;">Rocchetta Tanaro natural park loop</a>
 <a href="trail.html?id=san-mauro-torinese-basilica-di-superga" style="display:block;color:inherit;">San Mauro Torinese to the Basilica di Superga</a>
 <a href="trail.html?id=sentier8-loop-mompantero" style="display:block;color:inherit;">Sentier8, Mompantero</a>
+<a href="trail.html?id=sentiero-dei-ciclamini-macra" style="display:block;color:inherit;">Sentiero dei Ciclamini loop from Macra</a>
 <a href="trail.html?id=sentiero-del-gioco-santo-stefano-roero" style="display:block;color:inherit;">Sentiero del Gioco, Santo Stefano Roero</a>
 <a href="trail.html?id=sentiero-del-redio-corio" style="display:block;color:inherit;">Sentiero del Redìo, Corio</a>
 <a href="trail.html?id=sentiero-delle-anime-traversella" style="display:block;color:inherit;">Sentiero delle Anime, Traversella</a>
@@ -1335,6 +1336,7 @@
 <a href="trail.html?id=w33-winterrundwanderung-hoelltal" style="display:block;color:inherit;">The Hölltal panorama loop above Reith</a>
 <a href="trail.html?id=kultour-burgenweg-alpbachtal" style="display:block;color:inherit;">The KulTour castles loop from Rattenberg</a>
 <a href="trail.html?id=w30-winterwanderung-friedensweg" style="display:block;color:inherit;">The Path of Peace round the Möserer See to the Friedensglocke</a>
+<a href="trail.html?id=tschiernock-hoehenrundweg-sommereggerhuette" style="display:block;color:inherit;">The Tschiernock high round from the Sommereggerhütte</a>
 <a href="trail.html?id=passo-stalle-vogelgrand" style="display:block;color:inherit;">The Vogelgrand from Passo Stalle</a>
 <a href="trail.html?id=archaeologie-pfad-warmbad" style="display:block;color:inherit;">The Warmbad archaeology trail over the Tscheltschnigkogel</a>
 <a href="trail.html?id=baumkirchner-tal-leichte-wanderung" style="display:block;color:inherit;">Through the Baumkirchner Tal</a>
@@ -2388,6 +2390,12 @@
       });
       document.addEventListener('click', (e) => { if(areaWrap && !areaWrap.contains(e.target)) setAreaOpen(false); });
       document.addEventListener('keydown', (e) => { if(e.key === 'Escape') setAreaOpen(false); });
+    }
+    // The top bar's "All areas" picker on every other page links here as
+    // #area: the page opens with the Area chooser open.
+    if(window.location.hash === '#area' && areaBtn){
+      setAreaOpen(true);
+      if(areaBtn.scrollIntoView) areaBtn.scrollIntoView({ block:'center' });
     }
     if(filtersBtn){
       filtersBtn.addEventListener('click', () => setAreaOpen(false));

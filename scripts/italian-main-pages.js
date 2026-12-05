@@ -26,8 +26,8 @@ const PAGES = Object.freeze({
   'index.html': {
     url: '/',
     italianUrl: '/it/',
-    title: 'ORMA | Sentieri delle Dolomiti a misura di cane',
-    description: 'ORMA valuta ogni sentiero delle Dolomiti per la sicurezza delle zampe, l’ombra, l’acqua e il terreno, su misura per il tuo cane.',
+    title: 'ORMA: Sentieri a misura di cane',
+    description: 'ORMA abbina ogni sentiero al tuo cane: pendenza, ombra, acqua, caldo e regole per i cani, per passeggiate ed escursioni nelle Alpi e nel Nord Italia.',
   },
   'browse-trails.html': {
     url: '/browse-trails.html',
