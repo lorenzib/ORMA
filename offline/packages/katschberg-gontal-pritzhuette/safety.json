@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "katschberg-gontal-pritzhuette",
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.6,
+    "ascentM": 218,
+    "highestPointM": 1771,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 59
+  },
+  "trailhead": {
+    "lat": 47.058082,
+    "lng": 13.614209,
+    "label": "Tourist office (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first 1.5 km is on the Katschberghöhe road, with two short road tunnels where cars also drive: keep your dog on a short lead there.",
+    "Horse-drawn carriages, and horse sleighs in winter, use the forest road to the Pritzhütte: keep your dog close and step aside for them.",
+    "The board warns of free-roaming grazing animals in the Gontal: keep your dog on a short lead and give the cattle room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-05"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-05",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Katschberg into the Gontal to the Pritzhütte": "Dal Katschberg nel Gontal fino alla Pritzhütte",
+    "Tourist office (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg": "Ufficio turistico (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg",
+    "The first 1.5 km is on the Katschberghöhe road, with two short road tunnels where cars also drive: keep your dog on a short lead there.": "Il primo chilometro e mezzo è sulla strada della Katschberghöhe, con due brevi gallerie stradali dove passano anche le auto: tieni il cane al guinzaglio corto.",
+    "Horse-drawn carriages, and horse sleighs in winter, use the forest road to the Pritzhütte: keep your dog close and step aside for them.": "Carrozze a cavalli, e in inverno slitte trainate da cavalli, percorrono la strada forestale fino alla Pritzhütte: tieni il cane vicino e fatti da parte.",
+    "The board warns of free-roaming grazing animals in the Gontal: keep your dog on a short lead and give the cattle room.": "L’ente turistico avverte che nel Gontal pascolano animali liberi: tieni il cane al guinzaglio corto e lascia spazio al bestiame."
+  }
+}

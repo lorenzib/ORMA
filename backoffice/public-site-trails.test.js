@@ -593,10 +593,13 @@ describe('the existing-site verification boundary',()=>{
     // south-shore path from Seeboden.
     // Then 814 and 812 with the Tschiernock high round above Seeboden,
     // ending at its start (owner, 4 Dec 2026).
-    // Then 815 and 813 with the first walk that crosses into Land Salzburg:
-    // the Herzerlweg on the Katschberg.
-    expect(catalogue).toHaveLength(815);
-    expect(currentSiteTrails(catalogue)).toHaveLength(813);
+    // Then 815 and 813 with the first walk from the Cuneo tourist board’s
+    // own site: the Sentiero dei Ciclamini loop from Macra in the Maira
+    // valley.
+    // Then 817 and 815 with the first walks that cross into Land Salzburg:
+    // the Herzerlweg on the Katschberg and the forest road into the Gontal.
+    expect(catalogue).toHaveLength(817);
+    expect(currentSiteTrails(catalogue)).toHaveLength(815);
   });
 
   test('requires the artwork the public trail page needs',()=>{

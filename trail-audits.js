@@ -94951,10 +94951,78 @@
       startPoint: { lat: 46.853908, lng: 13.565155, label: "Car park by the Sommereggerhütte (Wanderstartplatz Sommereggerhütte), Tschiernock Panoramastraße above Seeboden" },
       desc: "A high round on the Tschiernock ridge above the Millstätter See, from the Sommereggerhütte over the Hochpalfennock and back over the alpine pastures. 10.3 km, about 3 h 40."
     },
+    'valle-maira-sentiero-dei-ciclamini': {
+      // Hand audit: 5 December 2026, verified on arrival (new-trail Piedmont, visitcuneese.it (ATL del Cuneese) batch 1).
+      // the Agenzia Turistica Locale del Cuneese on visitcuneese.it: “Sentiero dei Ciclamini”, drawn on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Macra (no commune dog rule found online: national rule). About 10% of the line crosses the ZSC IT1160040 Stazioni di Euphorbia valliniana Belli (Regione Piemonte WFS), which has no dog measure; no park or reserve. Roads: about 950 m of quiet asphalt lane between the hamlets (unclassified and residential, 10%); the rest is mule track and path, partly cobbled. OSM sac_scale hiking or mountain_hiking (T1–T2 on easy ground; the board grades it T). The line is the board’s own GPX; the waymarked OSM route “Sentiero dei ciclamini” (relation 7292506, local network) follows it. The board’s line steps into Camoglieres and back (about 330 m each way, sideTrips). The board publishes km and climb but no time: the time is measured by ORMA (DIN 33466) from the board’s figures. Photo: a waterfall on the Sentiero dei Ciclamini, Commons, 9 m from the line.
+      // The stored line follows the board’s own line, 98% and 100%.
+      area: "Macra – Langra – Caricatori – Camoglieres – Villar (Valle Maira)",
+      distance: 8.68,
+      elevation: 310,
+      hours: '3.08',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Macra through the hamlets of the Maira valley’s sunny side, as the board draws it (about 9 km, 310 m of climb).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Macra (Bedale), on the Maira valley road; there is a fountain by the houses.",
+        "sequence": "Follow the signs for the Sentiero dei Ciclamini out of the village and down past a wayside shrine to the hamlet of Langra (fountain) and on to Caricatori. The path then climbs gently across the sunny slope, past a spring, through woods and old terraces to a wayside shrine with a viewpoint over the valley. Carry on along the slope, past a fountain, to the stone hamlet of Camoglieres, with its fountain and painted chapels. From Camoglieres the path drops past more wayside shrines to the Pilone del Villar and the hamlet of Villar, then follows the valley side back to Macra.",
+        "switches": "Sentiero dei Ciclamini signs out of Macra; down to Langra and Caricatori; up across the sunny slope to the shrine and viewpoint; on to Camoglieres; down past the Pilone del Villar to Villar; back along the valley side to Macra.",
+        "sources": [
+          {
+            "label": "Agenzia Turistica Locale del Cuneese, Sentiero dei Ciclamini (GPX, visitcuneese.it)",
+            "url": "https://www.visitcuneese.it/dettaglio-itinerario/-/d/sentiero-dei-ciclamini",
+            "authority": "Agenzia Turistica Locale del Cuneese",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-05"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-05',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A waterfall beside the Sentiero dei Ciclamini, on the walk (Einaz80 on Wikimedia Commons, CC BY-SA 4.0), 27 September 2015, 9 m from the line.",
+        route: "Official 9 km loop from Macra, as the Agenzia Turistica Locale del Cuneese publishes it on visitcuneese.it (310 m up, T); the stored line follows the board’s own GPX on OSM ways. The time, about 3 h, is measured by ORMA (DIN 33466).",
+        routeNumbers: "Follow the signs for the Sentiero dei Ciclamini from Macra through Langra, Caricatori, Camoglieres and Villar and back to Macra, as the Agenzia Turistica Locale del Cuneese describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: about 9 km, 310 m of climb, T, between 805 m and 1,108 m (Agenzia Turistica Locale del Cuneese, visitcuneese.it). The board gives no time; about 3 h is measured by ORMA (DIN 33466). The stored line follows the board’s own GPX on OSM ways and measures 8.7 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Agenzia Turistica Locale del Cuneese, “Sentiero dei Ciclamini” (visitcuneese.it)",
+          "No dog rule found online for the Comune di Macra, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "About 10% of the line crosses the ZSC IT1160040 Stazioni di Euphorbia valliniana Belli, which has no dog measure; no park or reserve on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 5 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-05'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board stresses that this loop is very sunny: on warm days start early and carry water for your dog","About 950 m of the loop is on quiet lanes between the hamlets: keep your dog on a lead there and through the villages","Parts of the old mule track are cobbled and can be slippery when wet"],
+      terrainType: "Mule tracks, woodland paths and short quiet lanes",
+      shadeDescription: "Partly shaded: about half the loop runs through woods; the hamlets and the open, south-facing slopes are in full sun.",
+      terrainDescription: "One of the best-loved walks in the Cuneo valleys: a loop on the sunny side of the Maira valley linking the old stone hamlets of Macra, with wayside shrines, terraces and the frescoed chapels of Camoglieres. It is named after the cyclamen that flower along the path in August and September.",
+      waterDescription: "OSM maps fountains at Macra, Langra, Camoglieres and on the way back, and a spring near Caricatori. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead in the hamlets and on the lanes between them.",
+      tips: "Start in the centre of Macra: about 9 km with 310 m of climb, about 3 h measured by ORMA. The board lists it for summer and for families; the cyclamen flower in August and September.",
+      sourceLinks: [
+        { label: "visitcuneese.it: Sentiero dei Ciclamini", url: "https://www.visitcuneese.it/dettaglio-itinerario/-/d/sentiero-dei-ciclamini" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":6.08,"note":"Into the hamlet of Camoglieres and back to the path, about 330 m each way, as the board’s own line goes: its text names Camoglieres as the loop’s highlight."}],
+      startPoint: { lat: 44.499897, lng: 7.178231, label: "The centre of Macra (Bedale) in the Maira valley, where the board’s loop starts" },
+      desc: "A sunny loop from Macra in the Maira valley through the hamlets of Langra, Caricatori, Camoglieres and Villar, where cyclamen flower in late summer: about 9 km and 310 m of climb as the Cuneo tourist board lists, about 3 h."
+    },
     'katschberg-herzerlweg': {
-      // Hand audit: 5 December 2026, verified on arrival (Region Katschberg Lieser-Maltatal on Outdooractive, screen of 4 December 2026 re-checked 5 December 2026; Austrian dog standard of 27 October 2026 and its Salzburg section (draft) of 5 December 2026).
+      // Hand audit: 5 December 2026, verified on arrival (Region Katschberg Lieser-Maltatal on Outdooractive, screen of 4 December 2026 re-checked 5 December 2026; Austrian dog standard of 27 October 2026 and its Salzburg section of 5 December 2026).
       // Region Katschberg Lieser-Maltatal on Outdooractive: “19, 97 Herzerlweg zur Gamskogelhütte”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
-      // Communes: Rennweg am Katschberg (Carinthia) for the start, the climb and the end; Sankt Michael im Lungau (Salzburg) for about 1.4 km of the sled road down from the Gamskogelhütte (Nominatim every 350 m). Rennweg: no commune lead order (RIS Gemeinderecht: dogs only in the dog tax and the market order; oesterreich.gv.at gives the Carinthian rule), so the Carinthia default. St. Michael im Lungau: no § 17 S.LSG order on its Amtstafel, no page on oesterreich.gv.at, nothing in RIS; the Salzburg section of the Austrian standard (draft) applies, and the walk takes the stricter Carinthian lead for its whole length. Protected sites: SAGIS INSPIRE identify (service.salzburg.gv.at, all 16 layers) and Land Kärnten INSPIRE (layer 10) every 200 m: only the UNESCO Biosphärenpark Lungau on the Salzburg stretch (no dog rule in its Verordnung); no Natura 2000, nature reserve or national park. Roads: no tertiary or bigger road; lanes 1,045 m (26%): the Katschberghöhe residential road at the start and the end (340 m each way, the lollipop stem), 140 m of service road, and 230 m of unclassified road down from the sled road, with a 38 m road tunnel under the pass. The rest is track: 1.9 km of farm track to the hut and 1.15 km of the Rodelweg. No sac_scale (T1); the board calls it Leicht and stroller-friendly. Line: 4.06 km drawn against 3.8 km published (+7%), guide 99% / line 97%, a lollipop with the stem walked both ways. Shade about 30% on OSM woods. High point 1,850 m: summer walk (snow estimate Nov–Apr); in winter the descent is the sled run, and the board’s separate winter walk up the sled run (54821983) was held. Mostly in nature: 74% on track over the pastures and through the larch wood. Photo: the Marienkapelle and its heart fence, Commons, 23 September 2023, 26 m from the line.
+      // Communes: Rennweg am Katschberg (Carinthia) for the start, the climb and the end; Sankt Michael im Lungau (Salzburg) for about 1.4 km of the sled road down from the Gamskogelhütte (Nominatim every 350 m). Rennweg: no commune lead order (RIS Gemeinderecht: dogs only in the dog tax and the market order; oesterreich.gv.at gives the Carinthian rule), so the Carinthia default. St. Michael im Lungau: no § 17 S.LSG order on its Amtstafel, no page on oesterreich.gv.at, nothing in RIS; the approved Salzburg section of the Austrian standard applies, and the walk takes the stricter Carinthian lead for its whole length and names both Länder. Protected sites: SAGIS INSPIRE identify (service.salzburg.gv.at, all 16 layers) and Land Kärnten INSPIRE (layer 10) every 200 m: only the UNESCO Biosphärenpark Lungau on the Salzburg stretch (no dog rule in its Verordnung); no Natura 2000, nature reserve or national park. Roads: no tertiary or bigger road; lanes 1,045 m (26%): the Katschberghöhe residential road at the start and the end (340 m each way, the lollipop stem), 140 m of service road, and 230 m of unclassified road down from the sled road, with a 38 m road tunnel under the pass. The rest is track: 1.9 km of farm track to the hut and 1.15 km of the Rodelweg. No sac_scale (T1); the board calls it Leicht and stroller-friendly. Line: 4.06 km drawn against 3.8 km published (+7%), guide 99% / line 97%, a lollipop with the stem walked both ways. Shade about 30% on OSM woods. High point 1,850 m: summer walk (snow estimate Nov–Apr); in winter the descent is the sled run, and the board’s separate winter walk up the sled run (54821983) was held. Mostly in nature: 74% on track over the pastures and through the larch wood. Photo: the Marienkapelle and its heart fence, Commons, 23 September 2023, 26 m from the line.
       // The stored line follows the board’s own line, 99% and 97%.
       area: "Katschberghöhe – Gamskogelhütte (Rennweg am Katschberg – St. Michael im Lungau)",
       distance: 4.1,
@@ -94998,7 +95066,7 @@
           "Land Salzburg protected sites (SAGIS, INSPIRE map service Schutzgebiete_Inspire_Land_Salzburg, all layers, read 5 December 2026): only the UNESCO Biosphärenpark Lungau on the Salzburg stretch, whose Verordnung has no dog rule; Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 5 December 2026): none on the line",
           "Region Katschberg Lieser-Maltatal, 19, 97 Herzerlweg zur Gamskogelhütte (Outdooractive 1498587, read 5 December 2026): the Gamskogelhütte is open in summer from mid-June to the end of October",
           "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
-          "Salzburg’s dog rules (Salzburg section of ORMA’s Austrian standard, 5 December 2026, draft): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 (letting dogs roam free counts as disturbing game) and § 102 (a dog found hunting away from houses, roads and paths may be killed); read in RIS on 5 December 2026",
+          "Salzburg’s dog rules (Salzburg section of ORMA’s Austrian standard, approved by the owner 5 December 2026: a lead for the whole walk and a muzzle carried): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 (letting dogs roam free counts as disturbing game) and § 102 (a dog found hunting away from houses, roads and paths may be killed); read in RIS on 5 December 2026",
           "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
         ],
         date: '2026-12-05'
@@ -95019,6 +95087,79 @@
       ],
       startPoint: { lat: 47.058122, lng: 13.614398, label: "Tourist office (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg" },
       desc: "An easy family round on the Katschberg from the pass up the Herzerlweg past the Marienkapelle to the Gamskogelhütte and back down the summer sled road. 4 km, about 1 h 30."
+    },
+    'katschberg-gontal-pritzhuette': {
+      // Hand audit: 5 December 2026, verified on arrival (Region Katschberg Lieser-Maltatal on Outdooractive, screen of 4 December 2026 re-checked 5 December 2026; Austrian dog standard of 27 October 2026 and its Salzburg section of 5 December 2026).
+      // Region Katschberg Lieser-Maltatal on Outdooractive: “97 Wanderung Katschberg - Pritzhütte/Ponyalm - Gontal”, drawn there and back on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back as the board draws it (start and end at the Katschberg tourist office; “Der Rückweg ist die gleiche Strecke”; the horse-carriage ride back is information only). Communes: Rennweg am Katschberg (Carinthia) for the first 400 m, then Sankt Michael im Lungau and, from about km 2.5, Muhr (both Salzburg) (Nominatim every 500 m). None has a lead order: Rennweg (RIS Gemeinderecht and oesterreich.gv.at), St. Michael (Amtstafel), Muhr (muhr.eu, Verordnungen and Amtstafel: fee and levy orders only); none of the three is on oesterreich.gv.at’s Salzburg list. The walk crosses the Land border, so it takes the stricter Carinthian lead for its whole length and names both Länder (owner, 5 December 2026). Protected sites: SAGIS INSPIRE identify (all 16 layers) and Land Kärnten INSPIRE (layer 10) every 200 m: only the UNESCO Biosphärenpark Lungau from km 0.6 (no dog rule in its Verordnung). The board calls the Gontal a “Naturschutzgebiet”, but no such designation exists: none in SAGIS and no Salzburg or Carinthian order naming the Gontal in RIS (searched 5 December 2026). Roads: no tertiary or bigger road; lanes 1.5 km each way (the Katschberghöhe residential and unclassified road, with road tunnels of 38 m and 79 m under the ski slopes, and the private asphalt lane past the Alpengasthof Bacher), 3.04 km of 7.65 km (40%); the rest is the gravel forest road into the Gontal (motor vehicles private), 3.8 km at its far end. No sac_scale (T1); the board calls it Leicht and stroller-friendly. Line: 7.65 km drawn against 7.5 km published, guide 100% / line 97%, out and back. Mostly in nature: 60% on the forest road through the larch wood and the Gontal pastures. Shade about 59% on OSM woods. Year-round: the board lists every month, and its own winter page for the same road (Winterwanderweg zur Pritzhütte, OA 54827324: “Geöffnet”, a cleared winter walking route, strollers depending on the snow) is not built separately; ski pistes pass over the road in the two tunnels, and the Katschberg sled run ends at the road at km 0.55 (winter hazard line). Duplicates: the Katschberger Adventweg (54823223) runs 3.8 of its 5 km on this line and is held. Photo: the forest road into the Gontal with the Kareck, Commons (CC0), 16 October 2023, 2 m from the line.
+      // The stored line follows the board’s own line, 100% and 97%.
+      area: "Katschberghöhe – Gontal – Pritzhütte (St. Michael im Lungau – Muhr)",
+      distance: 7.6,
+      elevation: 218,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out along the road and the forest road into the Gontal to the Pritzhütte, and back the same way, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Katschberg tourist office on the Katschberghöhe, the pass between Carinthia and Salzburg, where the board starts the walk; park at car park P1 or at the car park below the Speckalm, as the board advises.",
+        "sequence": "Walk through the hotel village on the Katschberghöhe road and through the short tunnel by the Pizzeria Stamperl. Keep on the road as it climbs, through a second tunnel, and past the Alpengasthof Bacher. Beyond the inn the road becomes a gravel forest road: follow it through the larch wood into the Gontal, a quiet high valley in the Lungau, to the Pritzhütte at its far end. Come back the same way to the tourist office.",
+        "switches": "Through the hotel village and the tunnel by the Pizzeria Stamperl; up the road through the second tunnel and past the Alpengasthof Bacher; on along the forest road into the Gontal to the Pritzhütte; back the same way.",
+        "sources": [
+          {
+            "label": "Region Katschberg Lieser-Maltatal, 97 Wanderung Katschberg - Pritzhütte/Ponyalm - Gontal (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/1561444",
+            "authority": "Region Katschberg Lieser-Maltatal",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-05"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-05',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The forest road into the Gontal, with the Kareck above the valley (fl.schmitt on Wikimedia Commons, CC0 1.0), 16 October 2023, 2 m from the line.",
+        route: "Official one-way walk of 7.5 km from Tourist office (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg, as Region Katschberg Lieser-Maltatal on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 24 OSM ways along the published line out and back, 7.6 km, with 100% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From the Katschberg tourist office, walk through the hotel village and the tunnel by the Pizzeria Stamperl, keep on the road up through the second tunnel and past the Alpengasthof Bacher, then follow the forest road through the larch wood into the Gontal to the Pritzhütte, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7.5 km there and back, 218 m up and down, 2:30 h, Leicht, between 1,655 m and 1,777 m (Gontal) (Region Katschberg Lieser-Maltatal on Outdooractive). The line ORMA drew from the board’s own measures 7.6 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Region Katschberg Lieser-Maltatal on Outdooractive, “97 Wanderung Katschberg - Pritzhütte/Ponyalm - Gontal” (its tour page, with figures and line)",
+          "Marktgemeinde Rennweg am Katschberg: no lead or muzzle order among its ordinances in RIS Gemeinderecht (dogs appear only in the dog tax and the market order) and none on its oesterreich.gv.at page (Carinthia list), read 5 December 2026",
+          "Marktgemeinde St. Michael im Lungau: no lead or muzzle order (§ 17 Salzburger Landessicherheitsgesetz) among the ordinances on its official notice board (sankt-michael.at, Amtstafel), no page on oesterreich.gv.at and nothing in RIS, read 5 December 2026",
+          "Nationalparkgemeinde Muhr: no lead or muzzle order among its published ordinances (muhr.eu, Verordnungen: sewer fee, infrastructure levy and overnight levy; Amtstafel: a road order and a fire-protection repeal), no page on oesterreich.gv.at and nothing in RIS, read 5 December 2026",
+          "Land Salzburg protected sites (SAGIS, INSPIRE map service Schutzgebiete_Inspire_Land_Salzburg, all layers, read 5 December 2026): only the UNESCO Biosphärenpark Lungau, whose Verordnung has no dog rule; no Naturschutzgebiet Gontal in SAGIS or RIS; Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 5 December 2026): none on the line",
+          "Region Katschberg Lieser-Maltatal, Winterwanderweg zur Pritzhütte (Outdooractive 54827324, read 5 December 2026): the same road is the board’s winter walking route to the Pritzhütte, open, and fit for strollers depending on the snow",
+          "Region Katschberg Lieser-Maltatal, 97 Wanderung Katschberg - Pritzhütte/Ponyalm - Gontal (Outdooractive 1561444, read 5 December 2026): free-roaming grazing animals; the Pritzhütte is open in summer from early June to early November; the way back is the same, or by horse carriage",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "Salzburg’s dog rules (Salzburg section of ORMA’s Austrian standard, approved by the owner 5 December 2026: a lead for the whole walk and a muzzle carried): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 (letting dogs roam free counts as disturbing game) and § 102 (a dog found hunting away from houses, roads and paths may be killed); read in RIS on 5 December 2026",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-05'
+      },
+      shadeCoverage: 59,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The first 1.5 km is on the Katschberghöhe road, with two short road tunnels where cars also drive: keep your dog on a short lead there","Horse-drawn carriages, and horse sleighs in winter, use the forest road to the Pritzhütte: keep your dog close and step aside for them","The board warns of free-roaming grazing animals in the Gontal: keep your dog on a short lead and give the cattle room","In winter the Katschberg sled run ends at the road about 550 m from the start: watch for sledges there; after fresh snow ask at the tourist office whether the winter path is cleared"],
+      terrainType: "Forest road and resort lanes",
+      shadeDescription: "Mostly shaded: the forest road runs through larch and spruce wood for much of the way; the pass, the road past the Alpengasthof Bacher and the meadows at the Pritzhütte are open.",
+      terrainDescription: "An easy walk from the Katschberg pass into the Gontal, a quiet high valley on the Salzburg side: past the hotels and under the ski slopes to the Alpengasthof Bacher, then on a wide, gently climbing gravel forest road through the larch wood, with views to the Kareck, to the Pritzhütte at the end of the valley, and back the same way. It is walked in summer and as a winter walking route in the snow.",
+      waterDescription: "The Pritzhütte at the end of the valley is open in summer from early June to early November; the Alpengasthof Bacher and the inns at the pass are on the way. No fountain that ORMA can confirm: bring water and a bowl.",
+      dogNotes: "The walk starts in Rennweg am Katschberg (Carinthia) and runs into the Gontal through St. Michael im Lungau and Muhr (Salzburg). None of the three communes has a lead order of its own (none in RIS, on oesterreich.gv.at or among the communes’ published ordinances), so ORMA’s Carinthia standard applies for the whole walk, which is also the stricter rule for the Salzburg part. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8); in Salzburg, letting a dog roam free in a hunting ground counts as disturbing game (Salzburg Jagdgesetz § 101). Under both hunting laws a dog that chases game may be killed (K-JG § 49, Salzburg Jagdgesetz § 102).",
+      tips: "Start at the Katschberg tourist office on the pass (car park P1): about 7.5 km there and back with 218 m of climb, about 2 h 30. Good all year: in winter the road into the Gontal is a winter walking route. The Pritzhütte is open in summer from early June to early November; a horse-carriage ride back can be booked.",
+      sourceLinks: [
+        { label: "Region Katschberg Lieser-Maltatal on Outdooractive, 97 Wanderung Katschberg - Pritzhütte/Ponyalm - Gontal", url: "https://www.outdooractive.com/de/r/1561444" },
+        { label: "Region Katschberg Lieser-Maltatal on Outdooractive, Winterwanderweg zur Pritzhütte (the same road in winter)", url: "https://www.outdooractive.com/de/r/54827324" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.058082, lng: 13.614209, label: "Tourist office (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg" },
+      desc: "An easy there-and-back walk from the Katschberg pass along the forest road into the quiet Gontal valley to the Pritzhütte, good all year. 7.5 km, about 2 h 30."
     }
   };
 

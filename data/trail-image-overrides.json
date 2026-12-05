@@ -4372,6 +4372,23 @@
       }
     },
     {
+      "id": "katschberg-gontal-pritzhuette",
+      "approvedReviewId": "commons-katschberg-gontal-pritzhuette-on-route",
+      "approvedAt": "2026-12-05T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/katschberg-gontal-forest-road-kareck.jpg",
+        "heroImage": "images/trails/katschberg-gontal-forest-road-kareck.jpg",
+        "imageAlt": "A gravel forest road edged with larches in autumn colour, looking across to a valley of open pastures and dark spruce with a few huts, below a bare brown summit under a blue sky",
+        "imageCredit": "The forest road into the Gontal, with the Kareck above the valley",
+        "imageCreditText": "The forest road into the Gontal, with the Kareck above the valley by fl.schmitt",
+        "imageCreator": "fl.schmitt",
+        "imageLicence": "CC0 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gontal_Kareck.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "katschberg-herzerlweg",
       "approvedReviewId": "commons-katschberg-herzerlweg-on-route",
       "approvedAt": "2026-12-05T01:00:00.000Z",
@@ -12466,6 +12483,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Soria_Ellena_e_Monte_Gelas.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valle-maira-sentiero-dei-ciclamini",
+      "approvedReviewId": "commons-valle-maira-sentiero-dei-ciclamini-on-route",
+      "approvedAt": "2026-12-05T01:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-maira-sentiero-dei-ciclamini.jpg",
+        "heroImage": "images/trails/valle-maira-sentiero-dei-ciclamini.jpg",
+        "imageAlt": "A small stream falling in two white cascades over mossy rocks below a limestone cliff, framed by green plants and a fallen log",
+        "imageCredit": "A waterfall beside the Sentiero dei Ciclamini, on the walk",
+        "imageCreditText": "A waterfall beside the Sentiero dei Ciclamini, on the walk by Einaz80",
+        "imageCreator": "Einaz80",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sentiero_dei_Ciclamini.jpg",
         "imageSourceType": "licensed-source"
       }
     },

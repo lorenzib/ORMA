@@ -3482,10 +3482,20 @@
       "slug": "tschiernock-hoehenrundweg-sommereggerhuette",
       "gloss": "a high round from the Sommereggerhütte above Seeboden onto the Tschiernock ridge, out to the cross on its southern top above the Millstätter See and back, then north along the ridge over the Hochpalfennock to the Tschiernock and down over the alpine pastures to the hut"
     },
+    "valle-maira-sentiero-dei-ciclamini": {
+      "name": "Sentiero dei Ciclamini loop from Macra",
+      "slug": "sentiero-dei-ciclamini-macra",
+      "gloss": "a sunny waymarked loop from Macra in the Maira valley through the old hamlets of Langra, Caricatori, Camoglieres and Villar, on mule tracks and woodland paths where cyclamen flower in August and September"
+    },
     "katschberg-herzerlweg": {
       "name": "The Herzerlweg from the Katschberg to the Gamskogelhütte",
       "slug": "herzerlweg-zur-gamskogelhuette",
       "gloss": "a family round from the Katschberg pass above the Landal chalets and through the gate onto path 19, the Herzerlweg, past the Marienkapelle with its fence of wooden hearts to the Gamskogelhütte, and back down the summer sled road into the Lungau and through the tunnel to the pass"
+    },
+    "katschberg-gontal-pritzhuette": {
+      "name": "From the Katschberg into the Gontal to the Pritzhütte",
+      "slug": "wanderung-katschberg-pritzhuette-gontal",
+      "gloss": "from the Katschberg pass under the ski slopes through two short road tunnels and past the Alpengasthof Bacher, then along the forest road through the larch wood into the Gontal, a quiet high valley of the Lungau, to the Pritzhütte, and back the same way"
     }
   }
 }

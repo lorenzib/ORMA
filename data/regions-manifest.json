@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:46:50.405Z",
+  "generatedAt": "2026-12-05T19:58:26.879Z",
   "regions": {
     "dolomites": {
       "trailCount": 467,
@@ -686,8 +686,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 51,
-      "trails": "data/regions/piedmont-trails.js?v=75f4381650e0",
+      "trailCount": 52,
+      "trails": "data/regions/piedmont-trails.js?v=a53807d9a257",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -739,7 +739,8 @@
         "monferrato-treville-balcone-sulle-alpi": "data/trail-details/monferrato-treville-balcone-sulle-alpi.js?v=fd51aca4aeac",
         "monferrato-cassinelle-monte-del-ratto": "data/trail-details/monferrato-cassinelle-monte-del-ratto.js?v=b4d3abf065a6",
         "monferrato-alfiano-natta-colli-pietrosi": "data/trail-details/monferrato-alfiano-natta-colli-pietrosi.js?v=ba82eed72ac9",
-        "roero-sentiero-del-gioco": "data/trail-details/roero-sentiero-del-gioco.js?v=0e2190ed02eb"
+        "roero-sentiero-del-gioco": "data/trail-details/roero-sentiero-del-gioco.js?v=0e2190ed02eb",
+        "valle-maira-sentiero-dei-ciclamini": "data/trail-details/valle-maira-sentiero-dei-ciclamini.js?v=b6d8308f6bc5"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -791,8 +792,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 54,
-      "trails": "data/regions/tyrol-trails.js?v=fe44ef93bfac",
+      "trailCount": 55,
+      "trails": "data/regions/tyrol-trails.js?v=036d5b2459e1",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -847,7 +848,8 @@
         "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "data/trail-details/seefeld-rundwanderung-aussichtsplattform-brunschkopf.js?v=a537bb9483ad",
         "seeboden-sueduferweg": "data/trail-details/seeboden-sueduferweg.js?v=5212ac7ed874",
         "seeboden-tschiernock-hoehenrundweg": "data/trail-details/seeboden-tschiernock-hoehenrundweg.js?v=8205d82354e7",
-        "katschberg-herzerlweg": "data/trail-details/katschberg-herzerlweg.js?v=f2584e0cde82"
+        "katschberg-herzerlweg": "data/trail-details/katschberg-herzerlweg.js?v=2fb9381e8cdf",
+        "katschberg-gontal-pritzhuette": "data/trail-details/katschberg-gontal-pritzhuette.js?v=3204f9e5e6a8"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1612,6 +1614,7 @@
     "monferrato-cassinelle-monte-del-ratto": "piedmont",
     "monferrato-alfiano-natta-colli-pietrosi": "piedmont",
     "roero-sentiero-del-gioco": "piedmont",
+    "valle-maira-sentiero-dei-ciclamini": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -1690,6 +1693,7 @@
     "seeboden-sueduferweg": "tyrol",
     "seeboden-tschiernock-hoehenrundweg": "tyrol",
     "katschberg-herzerlweg": "tyrol",
+    "katschberg-gontal-pritzhuette": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2568,7 +2572,9 @@
     "anniviers-grimentz-giro-di-roua": "grimentz-roua-round",
     "seeboden-sueduferweg": "sueduferweg-millstaetter-see",
     "seeboden-tschiernock-hoehenrundweg": "tschiernock-hoehenrundweg-sommereggerhuette",
+    "valle-maira-sentiero-dei-ciclamini": "sentiero-dei-ciclamini-macra",
     "katschberg-herzerlweg": "herzerlweg-zur-gamskogelhuette",
+    "katschberg-gontal-pritzhuette": "wanderung-katschberg-pritzhuette-gontal",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3385,7 +3391,9 @@
     "grimentz-roua-round": "anniviers-grimentz-giro-di-roua",
     "sueduferweg-millstaetter-see": "seeboden-sueduferweg",
     "tschiernock-hoehenrundweg-sommereggerhuette": "seeboden-tschiernock-hoehenrundweg",
+    "sentiero-dei-ciclamini-macra": "valle-maira-sentiero-dei-ciclamini",
     "herzerlweg-zur-gamskogelhuette": "katschberg-herzerlweg",
+    "wanderung-katschberg-pritzhuette-gontal": "katschberg-gontal-pritzhuette",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
