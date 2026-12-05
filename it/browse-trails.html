@@ -400,7 +400,7 @@
 <body>
 
 <div class="topnav">
-  <a class="brand" href="/it/"><img src="/logo.svg?v=5" alt="">ORMA</a><span class="topnav-page" data-i18n="account.nav.browse">Sentieri</span>
+  <a class="brand" href="/it/"><img src="/logo.svg?v=5" alt="">ORMA</a>
   <div class="links">
     <a href="/it/browse-trails.html" class="active" data-i18n="account.nav.browse">Sentieri</a>
     <a href="/collections.html" data-i18n="account.nav.collections">Raccolte</a>
@@ -2390,6 +2390,12 @@
       });
       document.addEventListener('click', (e) => { if(areaWrap && !areaWrap.contains(e.target)) setAreaOpen(false); });
       document.addEventListener('keydown', (e) => { if(e.key === 'Escape') setAreaOpen(false); });
+    }
+    // The top bar's "All areas" picker on every other page links here as
+    // #area: the page opens with the Area chooser open.
+    if(window.location.hash === '#area' && areaBtn){
+      setAreaOpen(true);
+      if(areaBtn.scrollIntoView) areaBtn.scrollIntoView({ block:'center' });
     }
     if(filtersBtn){
       filtersBtn.addEventListener('click', () => setAreaOpen(false));

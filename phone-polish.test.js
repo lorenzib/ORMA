@@ -12,8 +12,10 @@ describe('phone polish', () => {
     expect(css).toMatch(/@media \(max-width:700px\)\{\s*input:not\(\[type="checkbox"\]\)[^{]*,select,textarea\{font-size:16px !important;\}/);
   });
 
-  test('the header does not repeat the page name on a phone', () => {
-    expect(css).toContain('@media (max-width:700px){.topnav .topnav-page{display:none;}}');
+  test('the header does not repeat the page name, on a phone or anywhere', () => {
+    // The top bar (owner, 5 Dec) has the logo only; an old cached page that
+    // still carries the name never shows it.
+    expect(css).toContain('.topnav .topnav-page{display:none;}');
   });
 
   test('a collection card keeps its photo credit clear of the buttons', () => {
