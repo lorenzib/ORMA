@@ -322,4 +322,61 @@ function buildTrailBoard({ trails = [], orchestration = null, publicationRequest
   };
 }
 
-module.exports = { CHECKS, STAGES, STAGE_LABELS, badgeOf, plainBlocker, publicationText, buildTrailBoard };
+/**
+ * The board as it is stored: rows without the fields a reader can supply.
+ *
+ * At about 500 bytes a row the board would pass one Firestore property's
+ * 1,048,487 bytes at about 2,000 walks, and the goal is 10,000. The store
+ * already writes an artifact over 900 KB in pieces it joins again on reading
+ * (json-shards-v1, firestore-backoffice-store.js), so the board is never
+ * refused; this keeps it to as few pieces as it can. A row leaves out a field
+ * at its default (null, false, 0, '' or an empty list) and the stage label,
+ * which follows from the stage. expandTrailRow puts them back, and accepts a
+ * full row unchanged, so a board written before this reads the same.
+ */
+const ROW_DEFAULTS = Object.freeze({ area: '', region: '', slug: null, inPipeline: false, state: null,
+  checks: 0, missing: [], since: null, jobOwed: false, publicationFailed: false, flag: null,
+  next: '', detail: '', actions: [] });
+const ROW_ENCODING = 'compact-v1';
+
+function atDefault(value){
+  return value === null || value === undefined || value === false || value === 0 || value === ''
+    || (Array.isArray(value) && value.length === 0);
+}
+
+function compactTrailRow(entry){
+  const out = {};
+  for(const [key, value] of Object.entries(entry || {})){
+    if(key === 'stageLabel' || atDefault(value)) continue;
+    out[key] = value;
+  }
+  return out;
+}
+
+function expandTrailRow(row){
+  const out = { ...row };
+  for(const [key, value] of Object.entries(ROW_DEFAULTS)) if(out[key] === undefined) out[key] = Array.isArray(value) ? [] : value;
+  if(out.name === undefined) out.name = out.id;
+  if(out.stageLabel === undefined) out.stageLabel = STAGE_LABELS[out.stage] || out.stage;
+  return out;
+}
+
+function compactTrailBoard(board){
+  return { ...board, rowEncoding: ROW_ENCODING, trails: (board?.trails || []).map(compactTrailRow) };
+}
+
+/** A stored board, of either row shape, with every row whole. */
+function expandTrailBoard(board){
+  if(!board || !Array.isArray(board.trails)) return board;
+  const { rowEncoding, ...rest } = board;
+  return { ...rest, trails: board.trails.map(expandTrailRow) };
+}
+
+/** The one way the board is written, by the worker and the request processor alike. */
+function writeTrailBoard(store, board){
+  return store.setArtifact('trail-board', compactTrailBoard(board),
+    { trails: board.summary.trails, stuck: board.summary.stuck });
+}
+
+module.exports = { CHECKS, STAGES, STAGE_LABELS, ROW_DEFAULTS, badgeOf, plainBlocker, publicationText, buildTrailBoard,
+  compactTrailRow, expandTrailRow, compactTrailBoard, expandTrailBoard, writeTrailBoard };

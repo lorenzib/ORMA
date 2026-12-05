@@ -3,7 +3,8 @@
 
   // Backoffice Home: the trail board.
   //
-  // One artifact the worker writes every pass (`trail-board`), one heartbeat,
+  // One artifact the worker writes every pass (`trail-board`, in several
+  // documents once it is large; getArtifact joins them), one heartbeat,
   // and the newest trail requests. Filtering and opening rows never reads
   // Firestore again. Refreshes every fifteen minutes while the tab is visible,
   // which is the cadence the old dashboard kept against the free-tier quota.
@@ -14,6 +15,19 @@
     ['queued','Not started'],['route','Route check'],['research','Research'],
     ['publish','Publishing'],['passed','Passed'],['hand','Verified by hand'],['stopped','Stopped'],
   ];
+  const STAGE_LABEL=Object.fromEntries(STAGES);
+  // The worker stores rows without their defaults (build-trail-board.js,
+  // compact-v1) so 10,000 walks stay a few documents. Put them back; a full
+  // row from an older board passes through unchanged.
+  const ROW_DEFAULTS={area:'',region:'',slug:null,inPipeline:false,state:null,checks:0,missing:[],since:null,
+    jobOwed:false,publicationFailed:false,flag:null,next:'',detail:'',actions:[]};
+  function expandRow(row){
+    const out={...row};
+    for(const [key,value] of Object.entries(ROW_DEFAULTS))if(out[key]===undefined)out[key]=Array.isArray(value)?[]:value;
+    if(out.name===undefined)out.name=out.id;
+    if(out.stageLabel===undefined)out.stageLabel=STAGE_LABEL[out.stage]||out.stage;
+    return out;
+  }
   const STAGE_HINT={
     queued:'Waiting for the daily intake',
     route:'Line and distance against the source',
@@ -215,7 +229,7 @@
           :'The trail board could not be read. Sign in again and reload.'}</td></tr>`;
         return;
       }
-      board=boardResult.data;requests=latestRequests(requestResult.ok?requestResult.requests:[]);
+      board={...boardResult.data,trails:(boardResult.data.trails||[]).map(expandRow)};requests=latestRequests(requestResult.ok?requestResult.requests:[]);
       renderHealth(health.ok?health.data:null);
       $('tbSubtitle').textContent=`All ${board.summary.trails} catalogue trails and how far each has got towards Verified.`;
       lastLoadedAt=Date.now();seconds=REFRESH_SECONDS;

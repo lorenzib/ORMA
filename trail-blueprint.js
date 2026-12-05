@@ -89,7 +89,7 @@
     return [
       nowNote ? `<p class="sp-season-now${warn ? ' sp-season-now--warn' : ''}">${esc(nowNote)}</p>` : '',
       strip,
-      words.line && !(snowNow && nowNote) ? `<p>${quietHtml(words.line, words.source && words.source.url ? [words.source] : [])}</p>` : '',
+      words.line && !(snowNow && nowNote) ? `<p>${quietHtml(words.line, words.sources || (words.source && words.source.url ? [words.source] : []))}</p>` : '',
       ...words.lifts.map(lift => `<p>${quietHtml(lift.line, lift.sources || [lift.source])}</p>`),
       words.winter.length ? `<p>${esc(words.winter.join(' '))} ${esc(words.winterNote)}</p>` : '',
       words.winterSun ? `<p>${esc(tx('Winter sun: '))}${quietHtml(words.winterSun.line, [{ url: words.winterSun.source.url, label: words.winterSun.source.label }])}</p>` : '',

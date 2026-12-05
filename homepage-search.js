@@ -401,9 +401,9 @@
 
   // ---- weekly featured collection (rotating editorial catalogue) ----
   // The homepage features launch regions only: France, Switzerland and Austria
-  // are paused (owner, 4 Nov 2026), so their collections stay on the
-  // Collections page but don't take a week here.
-  var PAUSED_FEATURE_COUNTRIES = ['FR', 'CH', 'AT'];
+  // are paused (owner, 4 Nov 2026), and Germany too (owner, 4 Dec 2026), so
+  // their collections stay on the Collections page but don't take a week here.
+  var PAUSED_FEATURE_COUNTRIES = ['FR', 'CH', 'AT', 'DE'];
   function weeklyCollection() {
     var catalogue = window.DoloPawsCollections;
     var all = catalogue && typeof catalogue.all === 'function' ? catalogue.all() : [];
@@ -496,6 +496,39 @@
       el.guestSub.textContent = t('hp.guest.preview.sub', 'Add your own dog to tune every score to them.');
       el.guestCtaLabel.textContent = t('hp.guest.addDog', 'Add your dog');
     }
+  }
+
+  // One welcome (owner, 4 Dec 2026): with the guest's own dog known, the
+  // headline carries the dog's name and two links sit under the search; with
+  // no dog it is the plain "Where are we going today?". The guest strip, dog
+  // picker, filters and season chips no longer show on the photo.
+  function renderHero() {
+    var title = document.getElementById('hpHeroTitle');
+    var sub = document.getElementById('hpHeroSub');
+    var links = document.getElementById('hpHeroLinks');
+    if (!title || !sub || !links) return;
+    var own = state.dog === 'custom' && state.custom;
+    links.hidden = !own;
+    if (!own) {
+      title.setAttribute('data-i18n', 'hero.h1');
+      sub.setAttribute('data-i18n', 'hero.sub');
+      title.textContent = t('hero.h1', 'Where are we going today?');
+      sub.textContent = t('hero.sub', 'Search by place, terrain and conditions. Every trail explains what may suit your dog and what deserves a closer look.');
+      return;
+    }
+    var name = state.custom.meta.name;
+    var named = !!name && [yourDog(), 'Your dog', 'Il tuo cane'].indexOf(name) === -1;
+    var vars = { name: name };
+    // The page dictionary must not put the plain headline back.
+    title.removeAttribute('data-i18n');
+    sub.removeAttribute('data-i18n');
+    title.textContent = named ? t('hp.hero.dog.h1', 'Where is {name} walking today?', vars) : t('hero.h1', 'Where are we going today?');
+    sub.textContent = named ? t('hp.hero.dog.sub', 'Every walk is scored for {name}.', vars) : t('hp.hero.dog.sub.anon', 'Every walk is scored for your dog.');
+    var best = document.getElementById('hpHeroBest');
+    var change = document.getElementById('hpHeroChange');
+    best.textContent = named ? t('hp.hero.dog.best', 'See {name}’s best walks', vars) : t('hp.hero.dog.best.anon', 'See your dog’s best walks');
+    change.textContent = named ? t('hp.hero.dog.change', 'Not {name}? Change dog', vars) : t('hp.hero.dog.change.anon', 'Change dog');
+    change.setAttribute('href', (window.location.pathname.indexOf('/it/') === 0 ? '/it/' : '/') + '?dog=1');
   }
 
   // ---- live search suggestions ----
@@ -894,6 +927,7 @@
     renderFiltersPanel();
     renderFiltersButton();
     renderGuestBar();
+    renderHero();
     renderSuggest();
     renderContent();
   }
