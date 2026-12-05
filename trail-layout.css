@@ -1,0 +1,68 @@
+/* Trail page layout D (4 Dec 2026), set by trail-layout.js on html.tl-d.
+   Website and phone web only: the app keeps its own trail layout. */
+
+/* ---- Map on top ---- */
+html.tl-d .tl-mapband{position:relative;}
+html.tl-d .tl-mapband .td2-mapcard{margin:0;}
+html.tl-d .tl-mapband .td2-mapcard .trail-map-box{height:clamp(300px,46vh,380px);min-height:0;}
+html.tl-d #tpMap,
+html.tl-d .td2-hero-media,
+html.tl-d #tpReasons,
+html.tl-d #tpSecMenu{display:none !important;}
+
+/* The photo sits on the map as a tile, next to the layers button. */
+html.tl-d .tl-phototile{position:absolute;z-index:6;left:64px;top:12px;width:92px;height:68px;padding:0;
+  border:3px solid #fff;border-radius:10px;background:#DDE3D3 center/cover no-repeat;
+  box-shadow:0 2px 10px rgba(20,30,24,.28);cursor:pointer;}
+html.tl-d .tl-phototile[hidden]{display:none;}
+html.tl-d .tl-phototile:focus-visible{outline:3px solid #2F6F8A;outline-offset:2px;}
+
+/* The walk's outline while the map loads. */
+html.tl-d .tl-outline{position:absolute;inset:0;z-index:1;display:grid;place-items:center;pointer-events:none;color:#9C3A25;
+  background:linear-gradient(160deg,#E4E9DA,#D3DDC8);}
+html.tl-d .tl-outline svg{width:min(78%,520px);height:auto;max-height:86%;}
+
+/* ---- Rating under the title ---- */
+html.tl-d .td2 #heroRating:not([hidden]){order:1;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;margin:6px 0 2px;min-height:0;padding:0;border:0;
+  background:none;color:#2E4034;font:600 15px/1.2 'Inter',sans-serif;cursor:pointer;}
+html.tl-d .td2 #heroRating .cnt{color:#59695D;font-weight:400;}
+html.tl-d .td2 #heroRating.is-empty svg{opacity:.3;}
+
+/* ---- Cards switched by a menu ---- */
+html.tl-d .tl-cards{display:flex;flex-direction:column;min-width:0;}
+html.tl-d .tl-tabs{position:sticky;top:var(--topnav-sticky-offset,0px);z-index:20;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  background:#F5F2E8;border-bottom:2px solid #DEDDD0;}
+html.tl-d .tl-tabs [role=tab]{appearance:none;margin:0;border:0;background:none;cursor:pointer;min-height:48px;padding:12px 4px;
+  color:#59695D;font:600 15px/1.2 'Inter',sans-serif;text-align:center;}
+html.tl-d .tl-tabs [role=tab][aria-selected=true]{color:#2E4034;box-shadow:inset 0 -3px #2E4034;}
+html.tl-d .tl-tabs [role=tab]:hover{color:#2E4034;}
+html.tl-d .tl-tabs [role=tab]:focus-visible{outline:2px solid #2F6F8A;outline-offset:-3px;border-radius:6px;}
+html.tl-d .tl-panel{display:flex;flex-direction:column;gap:16px;padding-top:16px;min-width:0;}
+html.tl-d .tl-panel[hidden]{display:none;}
+html.tl-d .tl-panel > *{margin-top:0 !important;order:0 !important;}
+html.tl-d .tl-panel .td2-story,html.tl-d .tl-panel .tp-people{display:flex;flex-direction:column;gap:16px;}
+html.tl-d .tl-panel .td2-logistics{position:static;display:flex;flex-direction:column;gap:16px;max-height:none;overflow:visible;}
+html.tl-d .tl-panel .tp-h{display:none;}
+html.tl-d #nearbyWalks{margin-top:20px;}
+
+/* ---- Wide screens: map band across the page, cards left, score right ---- */
+@media (min-width:981px){
+  html.tl-d .td2 > .tl-mapband{grid-column:1 / -1;grid-row:1;margin-top:20px;}
+  html.tl-d .tl-mapband .td2-mapcard{border-radius:16px;overflow:hidden;}
+  html.tl-d .tl-mapband .td2-mapcard .trail-map-box{height:clamp(380px,48vh,460px);}
+  html.tl-d .tl-phototile{width:150px;height:108px;}
+  html.tl-d .td2 .td2-sidebar-column{grid-row:2 / span 12;}
+  html.tl-d .tl-tabs{top:var(--tp-top,81px);}
+  html.tl-d .td2 .td2-content-column{gap:0;}
+}
+
+/* ---- Phones and tablets: one column; map, header, cards, walks nearby ---- */
+@media (max-width:980px){
+  html.tl-d .td2 > .tl-mapband{order:-1;}
+  html.tl-d .tl-mapband .td2-mapcard{border-radius:0;border-left:0;border-right:0;}
+  html.tl-d .td2-workspace .tl-cards{order:1;}
+  html.tl-d .td2-workspace #nearbyWalks{order:2;}
+  html.tl-d .tl-tabs{margin:0 calc(-1 * var(--trail-detail-gutter,16px));padding:0 var(--trail-detail-gutter,16px);}
+  html.tl-d .tl-tabs [role=tab]{font-size:14px;}
+  html.tl-d .tl-panel .td2-plan-stack{position:static;}
+}

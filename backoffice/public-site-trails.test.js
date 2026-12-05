@@ -591,8 +591,13 @@ describe('the existing-site verification boundary',()=>{
     // in Grimentz.
     // Then 813 and 811 with the first walk on the Millstätter See: the
     // south-shore path from Seeboden.
-    expect(catalogue).toHaveLength(813);
-    expect(currentSiteTrails(catalogue)).toHaveLength(811);
+    // Then 814 and 812 with the Tschiernock high round above Seeboden,
+    // ending at its start (owner, 4 Dec 2026).
+    // Then 815 and 813 with the first walk from the Cuneo tourist board’s
+    // own site: the Sentiero dei Ciclamini loop from Macra in the Maira
+    // valley.
+    expect(catalogue).toHaveLength(815);
+    expect(currentSiteTrails(catalogue)).toHaveLength(813);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -17,7 +17,7 @@ const path = require('path');
 const crypto = require('crypto');
 const os = require('os');
 const { loadProductionTrails } = require('./load-production-trails');
-const { snowEstimate, parseBoardMonths, validateSeason, WINTER_USE_MIN_KM } = require('./trail-seasons');
+const { snowEstimate, parseBoardMonths, validateSeason, carryOwnerCalls, WINTER_USE_MIN_KM } = require('./trail-seasons');
 
 const root = path.resolve(__dirname, '..');
 const outPath = path.join(root, 'data', 'trail-seasons.json');
@@ -281,6 +281,7 @@ async function main(){
   const index = pisteIndex(tiles);
   const pistesReadAt = new Date(Math.min(...tiles.map(t => +t.fetchedAt)));
 
+  const previous = fs.existsSync(outPath) ? (JSON.parse(fs.readFileSync(outPath, 'utf8')).trails || {}) : {};
   const out = {};
   let fromBoard = 0, estimated = 0, withWinterUse = 0;
   for(const trail of trails){
@@ -303,6 +304,7 @@ async function main(){
     }
     const uses = winterUse(index, trail.path);
     if(uses.length) season.winterUse = uses;
+    carryOwnerCalls(previous[trail.id], season);
     if(!season.recommended && !season.snow && !season.winterUse) continue;
     validateSeason(trail.id, season);
     out[trail.id] = season;

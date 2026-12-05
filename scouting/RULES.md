@@ -21,8 +21,17 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
   - Neither do CAI sections, unless the owner adds them. Added so far: CAI Sampierdarena (Genoa) on Outdooractive (owner, 28 Nov 2026).
 - **Size:** 1.5–15.5 km and at most 810 m of climb, after any there-and-back doubling.
 - **Not in scope:** plain or lowland walks, seasonal village routes, and variants of another route.
+- **Nature walks only (owner, 5 Dec 2026: "we do not do city walks and we stay in nature"):** a walk must be mostly in nature (paths, tracks, forest, meadow, lakeshore). A walk whose route runs mainly through a town or village centre is out of scope, even when it passes the road and lanes rules: Stadtrundgang / Ortsrundgang, giro storico, centro storico, history and culture walks, village strolls. First case: Gmünd history walk (Katschberg, #1902 closed). Walks that pass through a village but end in or mostly cover nature stay (owner, 5 Dec: Grimentz Roua, Cascata di Sopino, Someda kept).
   - **Year-round village loops (owner, 4 Dec 2026):** “seasonal village routes” means village routes a board offers only for a season. A year-round flat village loop that fits the “Flat winter walks on lanes” exception (see Roads) is in scope and is not held by this line. First case: Grimentz, Grande giro di Roua (Val d’Anniviers, board months January to December, lanes 79%).
 - **Multi-day routes:** a single stage of a multi-day route (Alta Via dei Monti Liguri, RivierALP hut treks) is screened as a there-and-back day walk on the same path, like any one-way walk (owner, 28 Nov 2026). The size limits apply after doubling.
+
+## Mountain walks first (owner, 5 Dec 2026)
+Owner: "make sure that the scouting is considering mountain walks from now on, we really need to cover the walks that aren't offered by other apps or suggested, our specialty is that we have a layer for trails - something that one does not see on Google maps for example".
+- **Mountain walks first.** Pick pools and walks in the mountains: alpine and pre-alpine valleys, slopes, passes, huts, high pastures, lakes and woods above the valley floor. Hill and coastal-hill walks already in scope stay in scope, but come after mountain pools.
+- **Paths, not places.** Favour walks on the official trail network (numbered or waymarked paths, forest tracks, mule tracks) that a general map app or a top-ten list wouldn't suggest. ORMA's edge is the trail layer: a walk that is just a famous viewpoint, a lakeside promenade or a road everyone already finds on Google Maps adds little.
+- **Lesser-known first.** When a pool offers both a famous walk and a quieter one on the same network, scout the quieter one first. Famous walks are still allowed if they pass every rule.
+- **Winter quota.** Meet the winter quota with mountain winter walks where possible (valley-floor and sunny-slope paths in mountain valleys, cleared hut paths), before lowland or lakeside pools.
+- This changes which pools and walks come first. It never relaxes a screening rule (size, grade, roads, dogs, sources).
 
 ## The line
 - `scripts/build-board-line.js` must draw the board's own line on OSM paths. It checks two things:
@@ -69,6 +78,7 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - "È possibile proseguire" (an onward option) is fine.
 - **Part of the route (owner, 3 Dec 2026):** wording that you can walk only part of a route is not a variant (Sentier des abeilles, Morgins).
 - **Optional extension (owner, 3 Dec 2026):** an optional extension beyond the walk (e.g. "variante prolungamento" to a hut) is not a variant: build the walk (Belle Etoile, Champéry, with its extension to Susanfe).
+- **Optional ending a few metres from the start (owner, 4 Dec 2026):** an alternative end point a few metres from the start (Hansbauerhütte next to the Sommereggerhütte) is not variant wording, because the line is the same; build it ending at the start (Tschiernock full round).
 
 ## Times
 - Use the board's time.
@@ -109,6 +119,8 @@ Only the owner changes these rules. If a walk doesn't fit them, hold it and list
 - The quota never relaxes a screening rule.
 - **Prepared winter path with no months (owner, 4 Dec 2026):** when a board marks a walk as a prepared winter path and lists it on its winter map but gives no months, build it as a winter walk with the default Nov–Apr season (St-Luc – Chandolin).
 - **Snowshoes on the equipment list (owner, 4 Dec 2026):** if a board recommends snowshoes for a walk, it is a snowshoe route and is held, even when the same board calls it a prepared winter path. First case: Dobratsch – Rosstratte (OA 9412491).
+- **Winter walks that work without snow (owner, 4 Dec 2026):** a winter walk whose line follows OSM paths or tracks throughout (no meadow-only, groomed-only or frozen-lake stretch), is not on a ski run, is not closed in summer and passes the summer checks is built year-round, with a best time that covers summer as well (summer board months where a summer record of the place exists). Otherwise it stays winter-only and the record says why.
+  - In `data/trail-seasons.json` a year-round winter walk keeps its winter board months in `recommended.months`, adds the summer months and their source in `recommended.summer`, and the call in `yearRound: { decided, why }`; a winter-only one carries `winterOnly: { decided, why }`. The winter-walks collection keeps its December–March months.
 
 ## Lifts
 - A walk where a lift is optional is fine.

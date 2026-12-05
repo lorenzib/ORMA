@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:49:17.611Z",
+  "generatedAt": "2026-12-05T18:47:24.008Z",
   "regions": {
     "dolomites": {
       "trailCount": 467,
-      "trails": "data/regions/dolomites-trails.js?v=332d422b5b3f",
+      "trails": "data/regions/dolomites-trails.js?v=25a07d3c5dd2",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -211,7 +211,7 @@
         "trecime-circolare-maistatt": "data/trail-details/trecime-circolare-maistatt.js?v=d099f5539d80",
         "trecime-villabassa-mooskirche": "data/trail-details/trecime-villabassa-mooskirche.js?v=9695273b29c1",
         "trecime-lago-di-braies-malga-foresta": "data/trail-details/trecime-lago-di-braies-malga-foresta.js?v=94092720131c",
-        "fassa-borgo-di-tamion": "data/trail-details/fassa-borgo-di-tamion.js?v=2058255f2ea3",
+        "fassa-borgo-di-tamion": "data/trail-details/fassa-borgo-di-tamion.js?v=2b399889c3bf",
         "fassa-da-alba-a-penia": "data/trail-details/fassa-da-alba-a-penia.js?v=83cd8ef4922e",
         "fassa-val-freida": "data/trail-details/fassa-val-freida.js?v=00c46704b47a",
         "fassa-moena-soraga-acqua": "data/trail-details/fassa-moena-soraga-acqua.js?v=44b5fbf5a7a7",
@@ -346,8 +346,8 @@
         "primiero-laghi-di-colbricon": "data/trail-details/primiero-laghi-di-colbricon.js?v=db327f7bd488",
         "altabadia-colfosco-rifugio-puez": "data/trail-details/altabadia-colfosco-rifugio-puez.js?v=31af6839296c",
         "trecime-moso-monte-arnese": "data/trail-details/trecime-moso-monte-arnese.js?v=8d51b7a00c8b",
-        "winter-voels-voelser-weiher": "data/trail-details/winter-voels-voelser-weiher.js?v=f3706fafbaac",
-        "winter-pozza-canto-acqua": "data/trail-details/winter-pozza-canto-acqua.js?v=1cb6996a598b",
+        "winter-voels-voelser-weiher": "data/trail-details/winter-voels-voelser-weiher.js?v=4fb51fcc2690",
+        "winter-pozza-canto-acqua": "data/trail-details/winter-pozza-canto-acqua.js?v=7c5f717b4bf4",
         "winter-steinegg-osservatorio": "data/trail-details/winter-steinegg-osservatorio.js?v=6bf4fd90a30a",
         "cortina-zumeles-val-padeon": "data/trail-details/cortina-zumeles-val-padeon.js?v=ccd18d6228d1",
         "cortina-anello-dei-tre-rifugi": "data/trail-details/cortina-anello-dei-tre-rifugi.js?v=71d9b3c8405b",
@@ -393,8 +393,8 @@
         "levico-forte-delle-benne": "data/trail-details/levico-forte-delle-benne.js?v=3d2584cde13e",
         "trento-cadine-sorasas": "data/trail-details/trento-cadine-sorasas.js?v=0799991d618c",
         "arco-sentiero-dell-olivo": "data/trail-details/arco-sentiero-dell-olivo.js?v=e4f8d06add39",
-        "winter-carezza-passeggiata-elisabetta": "data/trail-details/winter-carezza-passeggiata-elisabetta.js?v=28b13513bac3",
-        "winter-maranza-valle-altafossa": "data/trail-details/winter-maranza-valle-altafossa.js?v=df774f78178c",
+        "winter-carezza-passeggiata-elisabetta": "data/trail-details/winter-carezza-passeggiata-elisabetta.js?v=42332b7bb641",
+        "winter-maranza-valle-altafossa": "data/trail-details/winter-maranza-valle-altafossa.js?v=00a11eb83ee2",
         "pomarolo-savignano": "data/trail-details/pomarolo-savignano.js?v=6ca7921bfc11",
         "levico-rio-maggiore": "data/trail-details/levico-rio-maggiore.js?v=ff4b5167bb18",
         "ton-castel-thun": "data/trail-details/ton-castel-thun.js?v=3abe4493984a",
@@ -453,7 +453,7 @@
         "kiens-murmeltierweg-gruensee": "data/trail-details/kiens-murmeltierweg-gruensee.js?v=20f79c257d5e",
         "antholz-mittertaler-hoehenweg-loop": "data/trail-details/antholz-mittertaler-hoehenweg-loop.js?v=0f4e6ad6020e",
         "fiemme-malga-fraul-belvedere-anterivo": "data/trail-details/fiemme-malga-fraul-belvedere-anterivo.js?v=3a4e155442a2",
-        "winter-carezza-baita-haeusler-sam": "data/trail-details/winter-carezza-baita-haeusler-sam.js?v=3d47e50f5746",
+        "winter-carezza-baita-haeusler-sam": "data/trail-details/winter-carezza-baita-haeusler-sam.js?v=fe19b0c8eaa4",
         "eggental-lago-di-carezza-baita-haeusler-sam": "data/trail-details/eggental-lago-di-carezza-baita-haeusler-sam.js?v=bfe160db16bf",
         "eggental-lago-di-carezza-anello-lungo": "data/trail-details/eggental-lago-di-carezza-anello-lungo.js?v=dba057c311d5",
         "eggental-nova-levante-anello-maso-jocher": "data/trail-details/eggental-nova-levante-anello-maso-jocher.js?v=ae0d12f983cd",
@@ -686,8 +686,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 51,
-      "trails": "data/regions/piedmont-trails.js?v=75f4381650e0",
+      "trailCount": 52,
+      "trails": "data/regions/piedmont-trails.js?v=a53807d9a257",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=7ad0c44a1326",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=0bab2b4505b2",
@@ -739,7 +739,8 @@
         "monferrato-treville-balcone-sulle-alpi": "data/trail-details/monferrato-treville-balcone-sulle-alpi.js?v=fd51aca4aeac",
         "monferrato-cassinelle-monte-del-ratto": "data/trail-details/monferrato-cassinelle-monte-del-ratto.js?v=b4d3abf065a6",
         "monferrato-alfiano-natta-colli-pietrosi": "data/trail-details/monferrato-alfiano-natta-colli-pietrosi.js?v=ba82eed72ac9",
-        "roero-sentiero-del-gioco": "data/trail-details/roero-sentiero-del-gioco.js?v=0e2190ed02eb"
+        "roero-sentiero-del-gioco": "data/trail-details/roero-sentiero-del-gioco.js?v=0e2190ed02eb",
+        "valle-maira-sentiero-dei-ciclamini": "data/trail-details/valle-maira-sentiero-dei-ciclamini.js?v=b6d8308f6bc5"
       },
       "water": "data/regions/piedmont-water.geojson",
       "hutsBars": "data/regions/piedmont-huts-bars.geojson",
@@ -791,8 +792,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 52,
-      "trails": "data/regions/tyrol-trails.js?v=875fd01512f0",
+      "trailCount": 53,
+      "trails": "data/regions/tyrol-trails.js?v=8098dc5286e6",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -845,7 +846,8 @@
         "seefeld-w30-winterwanderung-friedensweg": "data/trail-details/seefeld-w30-winterwanderung-friedensweg.js?v=239de4ef3991",
         "seefeld-rundwanderung-wildmoos-lottenseehuette": "data/trail-details/seefeld-rundwanderung-wildmoos-lottenseehuette.js?v=d2ae962ba76e",
         "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "data/trail-details/seefeld-rundwanderung-aussichtsplattform-brunschkopf.js?v=a537bb9483ad",
-        "seeboden-sueduferweg": "data/trail-details/seeboden-sueduferweg.js?v=5212ac7ed874"
+        "seeboden-sueduferweg": "data/trail-details/seeboden-sueduferweg.js?v=5212ac7ed874",
+        "seeboden-tschiernock-hoehenrundweg": "data/trail-details/seeboden-tschiernock-hoehenrundweg.js?v=8205d82354e7"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1610,6 +1612,7 @@
     "monferrato-cassinelle-monte-del-ratto": "piedmont",
     "monferrato-alfiano-natta-colli-pietrosi": "piedmont",
     "roero-sentiero-del-gioco": "piedmont",
+    "valle-maira-sentiero-dei-ciclamini": "piedmont",
     "veneto-archeovia-campetto-cima-marana": "veneto",
     "veneto-anello-del-muccion": "veneto",
     "veneto-sentiero-forte-enna": "veneto",
@@ -1686,6 +1689,7 @@
     "seefeld-rundwanderung-wildmoos-lottenseehuette": "tyrol",
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "tyrol",
     "seeboden-sueduferweg": "tyrol",
+    "seeboden-tschiernock-hoehenrundweg": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2563,6 +2567,8 @@
     "anniviers-chandolin-lac-noir-illsee": "chandolin-lac-noir-illsee-loop",
     "anniviers-grimentz-giro-di-roua": "grimentz-roua-round",
     "seeboden-sueduferweg": "sueduferweg-millstaetter-see",
+    "seeboden-tschiernock-hoehenrundweg": "tschiernock-hoehenrundweg-sommereggerhuette",
+    "valle-maira-sentiero-dei-ciclamini": "sentiero-dei-ciclamini-macra",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3378,6 +3384,8 @@
     "chandolin-lac-noir-illsee-loop": "anniviers-chandolin-lac-noir-illsee",
     "grimentz-roua-round": "anniviers-grimentz-giro-di-roua",
     "sueduferweg-millstaetter-see": "seeboden-sueduferweg",
+    "tschiernock-hoehenrundweg-sommereggerhuette": "seeboden-tschiernock-hoehenrundweg",
+    "sentiero-dei-ciclamini-macra": "valle-maira-sentiero-dei-ciclamini",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

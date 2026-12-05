@@ -89,7 +89,7 @@
     return [
       nowNote ? `<p class="sp-season-now${warn ? ' sp-season-now--warn' : ''}">${esc(nowNote)}</p>` : '',
       strip,
-      words.line && !(snowNow && nowNote) ? `<p>${quietHtml(words.line, words.source && words.source.url ? [words.source] : [])}</p>` : '',
+      words.line && !(snowNow && nowNote) ? `<p>${quietHtml(words.line, words.sources || (words.source && words.source.url ? [words.source] : []))}</p>` : '',
       ...words.lifts.map(lift => `<p>${quietHtml(lift.line, lift.sources || [lift.source])}</p>`),
       words.winter.length ? `<p>${esc(words.winter.join(' '))} ${esc(words.winterNote)}</p>` : '',
       words.winterSun ? `<p>${esc(tx('Winter sun: '))}${quietHtml(words.winterSun.line, [{ url: words.winterSun.source.url, label: words.winterSun.source.label }])}</p>` : '',
@@ -280,8 +280,18 @@
     const wrapEl = $('nearbyTrails'), grid = $('nearbyGrid');
     if (!wrapEl || !grid || typeof trails === 'undefined') return;
     const pool = trails.filter(o => o.id !== t.id);
-    const sameValley = pool.filter(o => o.valley && o.valley === t.valley);
-    const sameRegion = pool.filter(o => o.region === t.region && o.valley !== t.valley);
+    // Nearest first. The region list is in no order of distance, so taking
+    // its first walks showed Valsesia walks under a Val Tanaro walk, 150 km
+    // away (4 Dec review). Walks with no point go last.
+    const away = o => {
+      const la = Number(o.lat), lo = Number(o.lng), la0 = Number(t.lat), lo0 = Number(t.lng);
+      if (![la, lo, la0, lo0].every(Number.isFinite)) return Infinity;
+      const r = Math.PI / 180;
+      return Math.hypot((lo - lo0) * Math.cos((la + la0) / 2 * r), la - la0);
+    };
+    const byDistance = list => list.map(o => [away(o), o]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+    const sameValley = byDistance(pool.filter(o => o.valley && o.valley === t.valley));
+    const sameRegion = byDistance(pool.filter(o => o.region === t.region && o.valley !== t.valley));
     const picks = sameValley.slice(0, 4);
     for (const o of sameRegion) { if (picks.length >= 4) break; picks.push(o); }
     if (!picks.length) return;

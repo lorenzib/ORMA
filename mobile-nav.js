@@ -384,6 +384,90 @@
     return value;
   }
 
+  // ================= THE TOP BAR (owner, 5 Dec: option C) =================
+  // One green bar on every page: the logo, a white search pill (magnifier and
+  // "Search trails"), the five sections, then Record a walk, the
+  // bell and the dog pill, or Log in for a guest. Phones keep the logo, the
+  // search and the dog; the sections move to a tab bar along the bottom.
+  // Simple line drawings, never emoji (owner's design rules).
+  const TOPBAR_PATHS = {
+    search:'<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
+    pin:'<path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/>',
+    caret:'<path d="m7 10 5 5 5-5"/>',
+    record:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/>',
+    trails:'<path d="m3 19 6-11 4 6 3-4 5 9Z"/>',
+    book:'<path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4Zm16 0h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6Z"/>',
+    heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>',
+    walks:'<path d="M5 18c3-1 4-4 7-4s4 3 7 4"/><circle cx="8" cy="8" r="1.6"/><circle cx="16" cy="8" r="1.6"/>',
+  };
+  function topbarIcon(name, size){
+    return '<svg class="topbar-icon" width="' + size + '" height="' + size + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + TOPBAR_PATHS[name] + '</svg>';
+  }
+
+  // The bar's search is the Trails page's search: it sends ?search= to
+  // browse-trails.html, the parameter that page already reads
+  // (discovery-state.js). On the Trails page itself it drives the page's own
+  // box instead of reloading. The pill holds only the search (owner, 5 Dec):
+  // the area stays a filter on the Trails page.
+  function installTopbarSearch(host, after, prefix){
+    if(!host || host.querySelector(':scope > .topbar-search')) return null;
+    const italian = /^\/it\//.test(window.location.pathname);
+    const target = italian ? '/it/browse-trails.html' : prefix + 'browse-trails.html';
+    const form = document.createElement('form');
+    form.className = 'topbar-search';
+    form.setAttribute('role', 'search');
+    form.method = 'get';
+    form.action = target;
+
+    const field = document.createElement('label');
+    field.className = 'topbar-field';
+    field.innerHTML = topbarIcon('search', 20);
+    const input = document.createElement('input');
+    input.type = 'search';
+    input.name = 'search';
+    input.autocomplete = 'off';
+    input.setAttribute('enterkeyhint', 'search');
+    input.setAttribute('data-i18n-ph', 'topbar.search.ph');
+    input.setAttribute('data-i18n-aria-label', 'topbar.search.ph');
+    field.appendChild(input);
+    form.append(field);
+
+    function relabel(){
+      const words = copy('topbar.search.ph', 'Search trails');
+      input.placeholder = words;
+      input.setAttribute('aria-label', words);
+    }
+    relabel();
+    window.addEventListener('dolopaws-i18n-ready', relabel, { once:true });
+
+    const pageSearch = document.getElementById('browseSearch');
+    if(pageSearch){
+      document.body.classList.add('topbar-drives-page-search');
+      const syncFromPage = () => { if(document.activeElement !== input) input.value = pageSearch.value; };
+      input.addEventListener('input', () => {
+        pageSearch.value = input.value;
+        pageSearch.dispatchEvent(new Event('input', { bubbles:true }));
+      });
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        pageSearch.value = input.value;
+        const go = document.getElementById('browseSearchBtn');
+        if(go) go.click();
+        else pageSearch.dispatchEvent(new Event('input', { bubbles:true }));
+      });
+      // The page reads ?search= once its own script has run, and a "Did you
+      // mean" answer or the back button changes the box later.
+      if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => setTimeout(syncFromPage, 0));
+      else setTimeout(syncFromPage, 0);
+      window.addEventListener('load', syncFromPage);
+      window.addEventListener('popstate', () => setTimeout(syncFromPage, 0));
+      document.addEventListener('click', () => setTimeout(syncFromPage, 0));
+    }
+    if(after && after.parentNode === host) after.after(form);
+    else host.insertBefore(form, host.firstChild);
+    return form;
+  }
+
   function authSummary(){
     // firebase-init.js keeps the summary it last wrote in memory too: a full
     // localStorage refuses the write, and the stored copy is then stale.
@@ -460,11 +544,18 @@
     // reused across renders so the listener auth-ui.js binds survives.
     const loginEl = linksEl.querySelector('#accountBtn, a.account-btn');
 
+    installTopbarSearch(navEl, brand, prefix);
+    // The signed-in homepage has its own copy of the bar (index.html .li-top,
+    // which owns the What's new feed and the dog menu there); it gets the
+    // same search.
+    const homeBar = document.querySelector('#returningCustomerHomepage .li-top');
+    if(homeBar) installTopbarSearch(homeBar, homeBar.querySelector('.li-brand'), prefix);
+
     function navItem(label, href, active, i18nKey){
       const a = document.createElement('a');
       a.href = prefix + href;
       a.textContent = i18nKey ? copy(i18nKey, label) : label;
-      if(active) a.classList.add('active');
+      if(active){ a.classList.add('active'); a.setAttribute('aria-current', 'page'); }
       if(i18nKey) a.setAttribute('data-i18n', i18nKey);
       return a;
     }
@@ -568,7 +659,7 @@
       const caret = document.createElement('span');
       caret.className = 'nav-user-caret';
       caret.setAttribute('aria-hidden', 'true');
-      caret.textContent = '▾';
+      caret.innerHTML = topbarIcon('caret', 16);
       btn.appendChild(caret);
 
       const menu = document.createElement('div');
@@ -661,6 +752,14 @@
         return a;
       }
       menu.appendChild(menuDiv());
+      // Phones: the bell and Dog safety have no place in the bar or the tab
+      // bar, so they sit at the top of this menu (owner, 5 Dec).
+      const phoneSafety = menuItem(copy('saved.nav.safety', 'Dog safety'), 'safety-guide.html', 'saved.nav.safety');
+      phoneSafety.classList.add('nav-phone-only');
+      menu.appendChild(phoneSafety);
+      const phoneNews = menuItem(copy('mobile.notifications', 'Notifications'), 'account.html#notifications', 'mobile.notifications');
+      phoneNews.classList.add('nav-phone-only');
+      menu.appendChild(phoneNews);
       const savedLabel = activeName && activeName !== 'Your dog'
         ? copy('mobile.savedFor', 'Saved for {name}', { name:activeName.replace(/[&<>"]/g, '') })
         : copy('mobile.savedTrails', 'Saved trails');
@@ -733,35 +832,7 @@
       return wrap;
     }
 
-    // On phones the bell must be seen without opening anything: it moves
-    // out of the collapsed menu and sits in the header bar, left of the
-    // hamburger. Desktop keeps it inline in the links row.
-    const bellMq = typeof window.matchMedia === 'function'
-      ? window.matchMedia('(max-width:700px)')
-      : { matches: false };
-    let activeBell = null;
-    function placeBell(wrap){
-      wrap = wrap || activeBell;
-      if(!wrap) return;
-      const toggle = navEl.querySelector('.mobile-nav-toggle');
-      if(bellMq.matches && toggle){
-        if(wrap.parentElement !== navEl || wrap.nextElementSibling !== toggle){
-          navEl.insertBefore(wrap, toggle);
-        }
-      } else if(wrap.parentElement !== linksEl){
-        linksEl.appendChild(wrap);
-      }
-    }
-    if(bellMq.addEventListener) bellMq.addEventListener('change', () => placeBell());
-
-    // The phone menu's way into the catalogue for a member, matching the
-    // desktop header's Explore menu: Near me, All trails and the last trails
-    // opened. On the homepage the first two act in place through the hook
-    // script.js exposes; elsewhere they carry the intent to the homepage as
-    // a query the homepage reads once. Saved, Downloaded and the Safety
-    // library already sit in the dog pill and the link row, so they are not
-    // repeated here. Hidden at desktop widths, where the site links row is
-    // the whole header.
+    // The last trails opened, listed in the dog menu.
     function recentTrails(){
       try{
         const list = JSON.parse(localStorage.getItem('orma-recent-trails-v1') || '[]');
@@ -771,11 +842,6 @@
     function renderHeader(loggedIn, dogName){
       navEl.classList.toggle('nav-authed', !!loggedIn);
       const key = activeKey();
-      // A mobile bell lives directly under .topnav, outside .links. Remove
-      // that previous render before rebuilding so an auth refresh cannot
-      // leave one bell outside and create a second one inside the menu.
-      navEl.querySelectorAll(':scope > .nav-bellwrap').forEach(element => element.remove());
-      activeBell = null;
       // Other scripts append their own widgets into .links (i18n.js adds
       // the language toggle on DOMContentLoaded). Rebuilding must not eat
       // them, so anything that isn't ours is kept and re-appended last.
@@ -793,21 +859,21 @@
       linksEl.appendChild(navItem('Saved', 'saved.html', key === 'saved', 'saved.nav.saved'));
       linksEl.appendChild(navItem('My walks', 'journal.html', key === 'journal', 'saved.nav.journal'));
       if(loggedIn){
-        activeBell = buildBell();
-        linksEl.appendChild(activeBell);
+        // The one coloured button (owner, 5 Dec). A guest's header never had
+        // it, so it stays a member's; the phone tab bar has Record for all.
+        const record = document.createElement('a');
+        record.className = 'topnav-record';
+        record.href = prefix + 'walk.html';
+        const recordWords = copy('footer.record', 'Record a walk');
+        record.setAttribute('aria-label', recordWords);
+        record.setAttribute('data-i18n-aria-label', 'footer.record');
+        record.innerHTML = topbarIcon('record', 20) + '<span class="topnav-record-label" data-i18n="footer.record"></span>';
+        record.querySelector('.topnav-record-label').textContent = recordWords;
+        if(pageFile.toLowerCase() === 'walk.html') record.setAttribute('aria-current', 'page');
+        linksEl.appendChild(record);
+        linksEl.appendChild(buildBell());
         linksEl.appendChild(buildAccountPill(dogName));
-        // The hamburger toggle is built later in this same script run;
-        // the deferred second call catches it.
-        placeBell(activeBell);
-        setTimeout(() => placeBell(activeBell), 0);
       } else {
-        // On a phone the guest has no account menu, so the two things a
-        // member finds there get a line each in the open menu.
-        [['Record a walk', 'walk.html', 'footer.record'], ['Draw a route', 'route-planner.html', 'footer.drawRoute']].forEach(row => {
-          const link = navItem(row[0], row[1], pageFile.toLowerCase() === row[1], row[2]);
-          link.classList.add('nav-phone-only');
-          linksEl.appendChild(link);
-        });
         // Login must open IN PLACE everywhere (desktop and mobile): pages
         // without auth-ui, the static trail/guide pages, whose markup
         // ships a plain homepage-login anchor, load the auth stack on
@@ -903,56 +969,50 @@
       const current = authSummary();
       renderHeader(!!current, current && current.name ? String(current.name) : '');
     }, { once:true });
-  }
 
-  // ================= MOBILE MENU TOGGLE =================
-  const nav = navEl;
-  const links = linksEl;
-  if(!nav || !links || nav.querySelector('.mobile-nav-toggle')) return;
-
-  if(!links.id) links.id = 'primaryNavigation';
-
-  const toggle = document.createElement('button');
-  toggle.type = 'button';
-  toggle.className = 'mobile-nav-toggle';
-  toggle.setAttribute('aria-controls', links.id);
-  toggle.setAttribute('aria-expanded', 'false');
-  toggle.setAttribute('aria-label', 'Open menu');
-  toggle.setAttribute('data-i18n-aria-label', 'mobile.openMenu');
-  toggle.innerHTML = '<span></span><span></span><span></span>';
-  nav.insertBefore(toggle, links);
-
-  function setOpen(open){
-    nav.classList.toggle('mobile-nav-open', open);
-    toggle.setAttribute('aria-expanded', String(open));
-    const key = open ? 'mobile.closeMenu' : 'mobile.openMenu';
-    toggle.setAttribute('data-i18n-aria-label', key);
-    toggle.setAttribute('aria-label', copy(key, open ? 'Close menu' : 'Open menu'));
-  }
-
-  toggle.addEventListener('click', function(e){
-    e.stopPropagation();
-    setOpen(!nav.classList.contains('mobile-nav-open'));
-  });
-
-  links.addEventListener('click', function(e){
-    if(e.target.closest('a, #accountBtn, .nav-dogmenu-row, .nav-dogmenu-item')) setOpen(false);
-  });
-
-  document.addEventListener('click', function(e){
-    if(!nav.contains(e.target)) setOpen(false);
-  });
-
-  document.addEventListener('keydown', function(e){
-    if(e.key === 'Escape' && nav.classList.contains('mobile-nav-open')){
-      setOpen(false);
-      toggle.focus();
+    // Phones: the five places along the bottom, as in most apps (owner,
+    // 5 Dec). Dog safety moves into the dog menu to keep it to five. The
+    // iPhone app has its own tab bar (app-tabbar.js), so this one stays off
+    // there.
+    function installTabbar(){
+      if(document.querySelector('.site-tabbar')) return;
+      if(document.documentElement.classList.contains('orma-app')) return;
+      const file = pageFile.toLowerCase();
+      const current = (file === 'walk.html' || file === 'route-planner.html') ? 'record' : activeKey();
+      const bar = document.createElement('nav');
+      bar.className = 'site-tabbar';
+      bar.setAttribute('aria-label', copy('topbar.tabs.label', 'Sections'));
+      bar.setAttribute('data-i18n-aria-label', 'topbar.tabs.label');
+      [
+        ['trails', 'browse-trails.html', 'trails', 'saved.nav.browse', 'Trails'],
+        ['collections', 'collections.html', 'book', 'saved.nav.collections', 'Collections'],
+        ['record', 'walk.html', 'record', 'appTabs.record', 'Record'],
+        ['saved', 'saved.html', 'heart', 'saved.nav.saved', 'Saved'],
+        ['journal', 'journal.html', 'walks', 'topbar.tab.journal', 'My walks'],
+      ].forEach(([key, href, iconName, i18nKey, fallback]) => {
+        const link = document.createElement('a');
+        link.className = 'site-tab site-tab--' + key;
+        link.href = prefix + href;
+        if(key === current) link.setAttribute('aria-current', 'page');
+        link.innerHTML = topbarIcon(iconName, 22) + '<span class="site-tab-text" data-i18n="' + i18nKey + '"></span>';
+        link.querySelector('.site-tab-text').textContent = copy(i18nKey, fallback);
+        bar.appendChild(link);
+      });
+      document.body.appendChild(bar);
+      document.body.classList.add('has-site-tabbar');
+      window.addEventListener('dolopaws-i18n-ready', () => {
+        bar.setAttribute('aria-label', copy('topbar.tabs.label', 'Sections'));
+        bar.querySelectorAll('.site-tab-text').forEach(text => {
+          const fallback = text.textContent;
+          text.textContent = copy(text.getAttribute('data-i18n'), fallback);
+        });
+      }, { once:true });
     }
-  });
+    installTabbar();
+  }
 
-  window.addEventListener('resize', function(){
-    if(window.innerWidth > 700) setOpen(false);
-  });
+  // The phone menu that used to sit behind a hamburger is gone: phones get
+  // the tab bar built above, and the dog menu holds the rest.
 })();
 
 // ---- Add to home screen ----------------------------------------------------

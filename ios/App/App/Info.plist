@@ -26,6 +26,8 @@
 	<string>ORMA uses your location while you record a walk, to draw your route and measure how far you went, and to show where you are on a trail map. It is never shared.</string>
 	<key>NSHealthShareUsageDescription</key>
 	<string>ORMA reads your walks and hikes, and their GPS routes, so you can add one to your walk journal. ORMA never writes to Health.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>ORMA does not save anything to Health. It only reads your walks and hikes when you choose to add one to your walk journal.</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>

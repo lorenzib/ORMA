@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ORMA | Dog Trails &amp; Terrain Guide</title>
-<meta name="description" content="ORMA ranks every Dolomites route by paw safety, shade, water access, and terrain risk, matched to your dog.">
+<title>ORMA: Your Dog&#39;s Next Trail</title>
+<meta name="description" content="ORMA matches every trail to your dog: steepness, shade, water, heat and dog rules, for walks and hikes across the Alps and northern Italy.">
 <link rel="alternate" hreflang="en" href="https://www.app-orma.com/">
 <link rel="alternate" hreflang="it" href="https://www.app-orma.com/it/">
 <link rel="alternate" hreflang="x-default" href="https://www.app-orma.com/">
@@ -30,14 +30,14 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
 <link rel="stylesheet" href="styles.css?v=20261202-95">
 <link rel="stylesheet" href="homepage-mobile.css?v=20260916-1">
-  <link rel="stylesheet" href="homepage-editorial.css?v=20261204-23">
+  <link rel="stylesheet" href="homepage-editorial.css?v=20261204-24">
 <link rel="stylesheet" href="geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="discovery-filters.css">
 </head>
 <body>
 
 <div class="topnav">
-  <a class="brand" href="/" aria-label="ORMA | Dog Trails &amp; Terrain Guide" data-i18n-aria-label="page.index.ormaDogTrailsTerrainGuide"><img src="logo.svg?v=5" alt="">ORMA</a>
+  <a class="brand" href="/" aria-label="ORMA: Your Dog&#39;s Next Trail" data-i18n-aria-label="page.index.ormaDogTrailsTerrainGuide"><img src="logo.svg?v=5" alt="">ORMA</a>
   <div class="links">
     <a href="browse-trails.html" data-i18n="account.nav.browse">Trails</a>
     <a href="collections.html" data-i18n="account.nav.collections">Collections</a>
@@ -120,8 +120,8 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         var ask=p.get('dog')==='1'||(!hasDog&&!member&&!p.get('wizard')&&!p.get('q'));
         if(ask){document.getElementById('newCustomerHomepage').classList.add('hp--dogfirst');document.getElementById('hpDogFirst').hidden=false;}
       })();}catch(e){}</script>
-      <h1 data-i18n="hero.h1">Where are we going today?</h1>
-      <p class="hp-hero-sub" data-i18n="hero.sub">Search by place, terrain and conditions. Every trail explains what may suit your dog and what deserves a closer look.</p>
+      <h1 id="hpHeroTitle" data-i18n="hero.h1">Where are we going today?</h1>
+      <p class="hp-hero-sub" id="hpHeroSub" data-i18n="hero.sub">Walks are scored for a medium dog until you add yours.</p>
 
       <div class="hp-searchcard">
         <div class="hp-search-row">
@@ -172,6 +172,22 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <span class="hp-popular-label" id="hpPopularLabel">Popular:</span>
         <span id="hpPopular"></span>
       </div>
+      <!-- One welcome (owner, 4 Dec 2026): a guest whose dog is known gets the
+           dog's name in the headline and these two links; no guest strip, dog
+           picker, filters or chips on the photo. The guest controller fills them. -->
+      <p class="hp-hero-links" id="hpHeroLinks" hidden><a id="hpHeroBest" href="browse-trails.html"></a><a id="hpHeroChange" href="/?dog=1"></a></p>
+      <script>/* The dog's name goes in the headline before the first paint;
+         the guest controller repaints it with the dictionary once that loads. */
+      try{(function(){
+        var d=JSON.parse(localStorage.getItem('dolopaws-pending-dog-profile')||'null');
+        var name=d&&typeof d.name==='string'?d.name.trim():'';
+        if(!name||name==='Your dog'||name==='Il tuo cane')return;
+        var it=document.documentElement.lang==='it';
+        var h=document.getElementById('hpHeroTitle'),p=document.getElementById('hpHeroSub');
+        h.removeAttribute('data-i18n');p.removeAttribute('data-i18n');
+        h.textContent=it?'Dove cammina '+name+' oggi?':'Where is '+name+' walking today?';
+        p.textContent=it?'Ogni passeggiata è valutata per '+name+'.':'Every walk is scored for '+name+'.';
+      })();}catch(e){}</script>
     </div>
   </div>
 
@@ -188,15 +204,18 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 
   <!-- ================= DARK APP HEADER ================= -->
   <header class="li-top">
-    <a class="li-brand" href="/" aria-label="ORMA | Dog Trails &amp; Terrain Guide" data-i18n-aria-label="page.index.ormaDogTrailsTerrainGuide"><img src="logo.svg?v=5" alt="">ORMA</a>
+    <a class="li-brand" href="/" aria-label="ORMA: Your Dog&#39;s Next Trail" data-i18n-aria-label="page.index.ormaDogTrailsTerrainGuide"><img src="logo.svg?v=5" alt="">ORMA</a>
     <nav class="li-nav" aria-label="Site" data-i18n-aria-label="page.index.site">
       <a href="browse-trails.html" data-i18n="account.nav.browse">Trails</a>
       <a href="collections.html" data-i18n="account.nav.collections">Collections</a>
       <a href="safety-guide.html" data-i18n="account.nav.safety">Dog safety</a>
+      <a href="saved.html" data-i18n="saved.nav.saved">Saved</a>
       <a href="journal.html" data-i18n="account.nav.journal">My walks</a>
     </nav>
     <div class="li-top-spacer"></div>
     <div class="li-top-actions">
+      <!-- Record a walk: the one coloured button of the top bar (owner, 5 Dec). -->
+      <a class="topnav-record" href="walk.html" aria-label="Record a walk" data-i18n-aria-label="footer.record"><svg class="topbar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg><span class="topnav-record-label" data-i18n="footer.record">Record a walk</span></a>
       <!-- What's-new bell (design TopNav notifications) -->
       <div class="li-menuwrap" id="liBellWrap">
         <button type="button" id="liBellBtn" class="li-bell" aria-haspopup="true" aria-expanded="false" aria-label="What's new" data-i18n-aria-label="page.index.whatsNew">
@@ -214,7 +233,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <button type="button" id="liAccountBtn" class="li-account" aria-haspopup="true" aria-expanded="false">
           <span class="li-avatar" id="liAccountAvatar" aria-hidden="true"></span>
           <span class="li-account-name" id="liAccountName" data-i18n="account.yourDog">Your dog</span>
-          <span class="li-caret" aria-hidden="true">▾</span>
+          <span class="li-caret" aria-hidden="true"><svg class="topbar-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m7 10 5 5 5-5"/></svg></span>
         </button>
         <div class="li-menu li-account-menu" id="liAccountMenu" hidden>
           <div class="li-menu-kick" data-i18n="mobile.switchDog">Switch dog</div>
@@ -641,7 +660,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="script.js?v=20261202-2" defer></script>
 <script src="dog-wizard.js?v=20260917-1" defer></script>
 <script src="collections-data.js?v=20261202-60" defer></script>
-<script src="trail-weather-window.js?v=20261106-2"></script><script src="homepage-conditions.js?v=20260908-2"></script><script src="homepage-search.js?v=20261204-42" defer></script><script src="homepage-dog-first.js?v=20261204-1" defer></script>
+<script src="trail-weather-window.js?v=20261106-2"></script><script src="homepage-conditions.js?v=20260908-2"></script><script src="homepage-search.js?v=20261204-45" defer></script><script src="homepage-dog-first.js?v=20261204-1" defer></script>
 <script src="homepage-mobile.js?v=20261120-om1" defer></script>
 </body>
 </html>

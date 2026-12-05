@@ -28,7 +28,7 @@ describe('guest homepage: ideas first', () => {
   });
 
   test('the ideas are in-season collections, then the season\'s themes, each with its own photo', () => {
-    expect(controller).toContain('function weeklyIdeas(featuredCollection)');
+    expect(controller).toContain('function weeklyIdeas(featuredCollection, featuredWalks)');
     expect(controller).toContain('catalogue.fitsMonth(c, month)');
     expect(controller).toContain('PAUSED_FEATURE_COUNTRIES.indexOf(c.countryCode) !== -1');
     expect(controller).toContain('used[cover.t.imageIcon] = true;');
@@ -47,5 +47,31 @@ describe('guest homepage: ideas first', () => {
     expect(css).toContain('.hp-featured .hp-ccard .tcard__photo{position:static;flex:0 0 100px;width:100px;aspect-ratio:auto;}');
     expect(css).toContain('.hp-featured .hp-coll-sub,.hp-featured .hp-coll-rank-row{display:none;}');
     expect(controller).toContain("el.content.addEventListener('click', onContentClick);");
+  });
+
+  // Owner, 5 Dec 2026: "this is repetitive". The Winter walks tile sat above
+  // the Winter walks collection, two tiles used photographs of the featured
+  // walks, and two covers were village streets.
+  test('nothing on the page is shown twice, and covers are landscapes', () => {
+    // The featured walks' photographs are taken before any tile is chosen.
+    expect(controller).toContain('var ideas = weeklyIdeas(collection, feat);');
+    expect(controller).toContain("(featuredWalks || []).forEach(function (entry) { if (entry.t.imageIcon) used[entry.t.imageIcon] = true; });");
+    expect(controller.indexOf('var feat = featured(collection);')).toBeLessThan(controller.indexOf('var ideas = weeklyIdeas(collection, feat);'));
+    // A tile is never the theme of the collection featured below it.
+    expect(controller).toContain('if (chip.theme && featuredCollection && chip.theme === featuredCollection.id) return;');
+    // Covers are named landscapes; a place tile needs one or is left out.
+    expect(controller).toContain('var IDEA_COVERS = {');
+    expect(controller).toContain('var cover = named || (chip.query ? null : withPhoto[0]);');
+    expect(controller).not.toMatch(/winter\|snow\|neve\|schnee/);
+    // Every tile says how many walks it opens, counted like the Trails page.
+    expect(controller).toContain('var matching = withChip(chip, rankedList);');
+    expect(controller).toContain('count: matching.length, href: withChip(chip, browseHref)');
+  });
+
+  test('the named cover walks exist', () => {
+    const ids = [...controller.slice(controller.indexOf('var IDEA_COVERS = {'), controller.indexOf('function weeklyIdeas')).matchAll(/'([a-z0-9-]{6,})'/g)].map(m => m[1]).filter(id => id !== 'below-snow');
+    expect(ids.length).toBeGreaterThan(8);
+    const index = read('data/search-index.js');
+    expect(ids.filter(id => !index.includes('"' + id + '"'))).toEqual([]);
   });
 });

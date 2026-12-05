@@ -8,7 +8,7 @@
 <link rel="alternate" hreflang="it" href="https://www.app-orma.com/it/how-scoring-works.html">
 <link rel="alternate" hreflang="x-default" href="https://www.app-orma.com/how-scoring-works.html">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Come funziona il nostro punteggio | ORMA</title>
+<title>Come ORMA valuta un sentiero | ORMA</title>
 <meta name="description" content="Come ORMA valuta i sentieri per il tuo cane: i due giudizi separati, il punteggio passo per passo, le prove su cui si basa e i suoi limiti.">
 <meta name="theme-color" content="#2E4034">
 <link rel="manifest" href="/manifest.json">
@@ -30,7 +30,6 @@
   .sc-score-option[aria-pressed="true"]{box-shadow:0 0 0 2px #22312A;}
   /* The trail level is grey everywhere: colour belongs to the dog's match. */
   .sc-score-option--low,.sc-score-option--moderate,.sc-score-option--caution{color:#2B3A2E;background:#2B3A2E14;}
-  .sc-js .sc-score-primer{display:none;}
   .sc-band-chip{justify-self:start;border-radius:999px;padding:6px 10px;font:700 10.5px/1 'Inter',sans-serif;white-space:nowrap;}
   .sc-band-chip--great{color:#2C5C34;background:#DCEBDD;}
   .sc-band-chip--good{color:#8A5A16;background:#F5E4C6;}
@@ -46,7 +45,50 @@
   .sc-sources a{color:inherit;}
   /* Card grids reusing the catalogue's colour system */
   .scoring-article [data-lang-block]>.guide-section{padding-top:18px;}
-  .scoring-article h2{font-size:clamp(26px,2.7vw,34px);line-height:1.08;letter-spacing:-.03em;}
+  /* Owner's sizes (4 Dec 2026): section 22, card title 17, text 16; one step smaller on phones. */
+  .scoring-article h2{font-size:var(--text-section,22px);line-height:1.2;letter-spacing:-.01em;margin:0 0 6px;}
+  /* Layout A: each step opens on the homepage's photo for it. */
+  .scoring-article [data-lang-block] > .guide-section{background:none;border:0;box-shadow:none;padding-left:0;padding-right:0;}
+  .scoring-article .sc-pills{flex-direction:row;flex-wrap:wrap;}
+  .scoring-article [data-lang-block]{max-width:760px;}
+  .scoring-article .sc-step-photo{max-width:100%;width:100%;}
+  .scoring-article table.sc-fit{width:100%;max-width:none;}
+  .scoring-article .sc-inline-score{display:block;}
+  .scoring-article .sc-inline-score .scoring-card-copy{transform:none;margin-top:10px!important;font-size:13px!important;}
+  .sc-step{display:flex;flex-direction:column;gap:12px;padding-top:24px!important;padding-bottom:8px!important;margin-bottom:0!important;}
+  .sc-step > *{margin-top:0!important;margin-bottom:0!important;}
+  .sc-step-photo{display:block;width:100%;max-width:720px;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin-bottom:6px!important;}
+  .sc-step-photo--trail-marker{object-position:62% 100%;}
+  .sc-step-photo--dog{object-position:58% 28%;}
+  .sc-step-photo--walking-pair{object-position:58% 55%;}
+  .sc-pill--level{color:#2B3A2E;background:#2B3A2E14;}
+  .scoring-article ul.sc-list{list-style:none;margin:0;padding:0;border:1px solid var(--paper-line,#E5DECF);border-radius:14px;background:#fff;}
+  .scoring-article ul.sc-list li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 16px;margin:0;padding:11px 16px;border-bottom:1px solid var(--paper-line,#E5DECF);font-size:15px;line-height:1.4;}
+  .scoring-article ul.sc-list li::before{content:none;display:none;}
+  .scoring-article ul.sc-list li:last-child{border-bottom:0;}
+  .scoring-article ul.sc-list span{color:var(--ink-soft,#5F665E);}
+  .sc-fit{width:100%;max-width:520px;border-collapse:collapse;background:#fff;border:1px solid var(--paper-line,#E5DECF);border-radius:14px;overflow:hidden;font-size:15px;font-variant-numeric:tabular-nums;}
+  .sc-fit th,.sc-fit td{padding:10px 16px;text-align:left;border-bottom:1px solid var(--paper-line,#E5DECF);}
+  .sc-fit thead th{font:600 12px/1.2 'Inter',sans-serif;color:var(--ink-soft,#5F665E);background:#FAF8F1;}
+  .sc-fit tbody tr:last-child th,.sc-fit tbody tr:last-child td{border-bottom:0;}
+  .sc-fit tbody th{font-weight:600;}
+  .sc-small{font-size:14px!important;color:var(--ink-soft,#5F665E);scroll-margin-top:120px;}
+  .sc-inline-score{margin:0!important;}
+  .sc-step-head{display:flex;flex-direction:column;gap:4px;}
+  .sc-step-head h2{margin:0!important;}
+  .sc-step-kick{font:700 12px/1.2 'Inter',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--accent,#2F6F8A);}
+  .sc-step > p,.scoring-article .guide-section > p{font-size:var(--text-body,16px);line-height:1.55;max-width:72ch;}
+  .sc-more{border:1px solid #D4CCBA;border-radius:14px;background:#fff;overflow:hidden;scroll-margin-top:120px;}
+  .sc-more summary{cursor:pointer;list-style:none;padding:14px 18px;font:600 15px/1.3 'Inter',sans-serif;color:var(--ink,#22312A);display:flex;align-items:center;justify-content:space-between;gap:16px;}
+  .sc-more summary::-webkit-details-marker{display:none;}
+  .sc-more summary:after{content:"+";font-size:22px;font-weight:400;line-height:1;}
+  .sc-more[open] summary:after{content:"−";}
+  .sc-more summary:focus-visible{outline:2px solid var(--accent,#2F6F8A);outline-offset:-2px;}
+  .sc-more-body{border-top:1px solid var(--paper-line,#E5DECF);padding:4px 18px 16px;}
+  .sc-more-body > p{font-size:15px;line-height:1.55;margin:12px 0 0;}
+  .sc-more-body .sc-inline-score{margin:14px 0 0;}
+  .sc-card h4{font-size:var(--text-card,17px)!important;font-family:'Bricolage Grotesque',sans-serif!important;}
+  .sc-card p,.sc-stat{font-size:var(--text-small,14px)!important;}
   .sc-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;}
   .sc-card{background:var(--card,#fff);border:1px solid var(--paper-line,#E5DECF);border-radius:18px;padding:20px;box-shadow:0 12px 34px rgba(46,64,52,.055);}
   .sc-card h4{margin:0 0 8px;font:700 13.5px 'Inter',sans-serif;color:var(--ink,#22312A);}
@@ -81,20 +123,6 @@
   .sc-mathrow{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px dashed var(--paper-line,#E5DECF);font-size:12.5px;color:var(--ink-soft,#6b6350);}
   .sc-mathrow:last-of-type{border-bottom:none;}
   .sc-mathrow b{font-weight:700;color:var(--ink,#22312A);white-space:nowrap;}
-  .sc-stepper{margin:0;padding-top:8px;}
-  .sc-stepnav{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 0 10px;background:transparent;border-bottom:1px solid #E2DDD1;border-radius:0;position:sticky;top:80px;z-index:5;box-shadow:none;}
-  .sc-stepnav button{appearance:none;border:1px solid transparent;border-radius:11px;background:transparent;padding:14px;cursor:pointer;text-align:left;font:700 12px/1.25 'Inter',sans-serif;color:#6B6350;transition:background .15s,border-color .15s;}
-  .sc-stepnav button:hover{background:#F4F2EB;border-color:#E2DDD1;}
-  .sc-stepnav button.is-on{background:#DCE8D9;border-color:#B8CCB8;color:#22312A;box-shadow:none;}
-  .sc-steppanel{padding:24px 0 18px;animation:sc-in .25s ease;}
-  .sc-js .sc-steppanel[hidden]{display:none;}
-  .sc-steppanel h3{font:700 clamp(24px,2.6vw,32px)/1.1 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;margin:0 0 12px!important;}
-  @keyframes sc-in{from{opacity:.2;transform:translateY(6px)}to{opacity:1;transform:none}}
-  .sc-terrain-figure{display:grid;grid-template-columns:minmax(240px,.72fr) 1fr;gap:18px;align-items:start;margin:24px 0 0;}
-  .sc-terrain-figure img{width:100%;height:360px;min-height:0;object-fit:cover;border-radius:18px;display:block;}
-  .sc-terrain-figure .sc-cards{grid-template-columns:1fr;gap:10px;}
-  .sc-terrain-figure .sc-card{padding:16px 18px;}
-  .sc-terrain-figure figcaption{grid-column:1/-1;font-size:11px;color:var(--ink-soft,#6b6350);margin-top:3px;}
   /* One vertical rhythm for the whole section */
   .guide-section h3{margin:40px 0 8px;}
   .guide-section h3 + p{margin:0 0 4px;}
@@ -120,17 +148,21 @@
   .badge-reviewed{color:var(--ink-soft);background:var(--sage-dim);}
   .sc-limits{margin:18px 2px 30px;padding-top:16px;border-top:1px solid #D9D3C6;font-size:12px;line-height:1.7;color:#607266;}
   @media(max-width:900px){
-    .sc-terrain-figure{grid-template-columns:1fr;}
-    .sc-terrain-figure img{height:300px;}
   }
   @media(max-width:700px){
-    .scoring-article{padding-left:16px;padding-right:16px;}
+    .scoring-article h2{font-size:19px;}
+    .sc-card h4{font-size:16px!important;}
+    .sc-step > p,.scoring-article .guide-section > p{font-size:15px;}
+    .sc-card p,.sc-stat,.sc-more summary,.sc-more-body > p{font-size:14px!important;}
+    .sc-step{padding-top:28px!important;}
+    .sc-step-photo{border-radius:12px;}
+    .sc-card{padding:12px 14px;border-radius:14px;box-shadow:none;}
+    .sc-cards{gap:8px;}
+    .scoring-article{padding-left:18px;padding-right:18px;}
+    .scoring-article ul.sc-list li{grid-template-columns:1fr;gap:2px;padding:10px 14px;}
     .scoring-article [data-lang-block]>.guide-section{padding-top:14px;}
     .sc-inline-score{grid-template-columns:1fr;row-gap:8px;}
     .sc-inline-score .scoring-card-copy{grid-column:1;grid-row:auto;transform:none;}
-    .sc-stepnav{top:64px;}
-    .sc-stepnav button{padding:11px 4px;font-size:11px;}
-    .sc-steppanel{padding-top:18px;}
     .sc-panel{padding:18px 16px;}
     .sc-trust-row{grid-template-columns:1fr;gap:4px;}
     .sc-dogs{padding:10px;gap:8px;}
@@ -145,7 +177,7 @@
 <body data-dog-banner="off">
 
 <div class="topnav">
-  <a class="brand" href="/it/"><img src="/logo.svg?v=5" alt="">ORMA</a><span class="topnav-page" data-i18n="account.footer.scoring">Come funziona il punteggio</span>
+  <a class="brand" href="/it/"><img src="/logo.svg?v=5" alt="">ORMA</a>
   <div class="links">
     <a href="/it/browse-trails.html" data-i18n="account.nav.browse">Sentieri</a>
     <a href="/collections.html" data-i18n="account.nav.collections">Raccolte</a>
@@ -156,108 +188,49 @@
 </div>
 
 <header class="scoring-intro section-page-head">
-  <h1 data-i18n="page.howScoringWorks.howOurScoringWorks">Come funziona il nostro punteggio</h1>
-  <p class="section-page-subtitle" data-i18n="page.howScoringWorks.aClearRatingForEvery">Una valutazione chiara per ogni sentiero. Una compatibilità personale per il tuo cane.</p>
+  <h1 data-i18n="page.howScoringWorks.howOurScoringWorks">Come ORMA valuta un sentiero</h1>
+  <p class="section-page-subtitle" data-i18n="page.howScoringWorks.aClearRatingForEvery">Prima guardiamo la montagna, poi il tuo cane, poi spieghiamo la compatibilità.</p>
 </header>
 
 <div class="guide-article scoring-article" id="how-scoring-works">
   <div data-lang-block="it">
 
-    <section class="guide-section">
-      <div class="sc-score-primer">
-      <h2>I due punteggi che vedi</h2>
-      <p>Ogni sentiero porta con sé due giudizi separati, e non li mescoliamo mai.</p>
+    <section class="guide-section sc-scores">
+      <h2>Due punteggi su ogni sentiero</h2>
       <div class="sc-cards">
-        <div class="sc-card">
-          <h4>Livello del percorso · la montagna</h4>
-          <p>Pendenza, fondo difficile e salti. Uguale per tutti i cani.</p>
-          <div class="sc-pills">
-            <span class="sc-pill" style="color:#2B3A2E;background:#2B3A2E14;">Facile</span>
-            <span class="sc-pill" style="color:#2B3A2E;background:#2B3A2E14;">Moderato</span>
-            <span class="sc-pill" style="color:#2B3A2E;background:#2B3A2E14;">Impegnativo</span>
-          </div>
-        </div>
-        <div class="sc-card">
-          <h4>Compatibilità % · il tuo cane</h4>
-          <p>Questo sentiero rispetto a forma, età, salute e corporatura del tuo cane.</p>
-          <div class="sc-pills">
-            <span class="sc-pill" style="color:#4A7856;background:#4A78561f;">85%+ Ottima scelta</span>
-            <span class="sc-pill" style="color:#C98A2E;background:#C98A2E1f;">60–84% Con attenzione</span>
-            <span class="sc-pill" style="color:#9C3A25;background:#9C3A251f;">&lt;60% Poco adatta</span>
-          </div>
-        </div>
+        <div class="sc-card"><h4>Livello del percorso</h4><p>La montagna. Uguale per tutti i cani.</p><div class="sc-pills"><span class="sc-pill sc-pill--level">Facile</span><span class="sc-pill sc-pill--level">Moderato</span><span class="sc-pill sc-pill--level">Impegnativo</span></div></div>
+        <div class="sc-card"><h4>Compatibilità %</h4><p>Questo sentiero per il tuo cane.</p><div class="sc-pills"><span class="sc-band-chip sc-band-chip--great">85%+ Ottima scelta</span><span class="sc-band-chip sc-band-chip--good">60–84% Con attenzione</span><span class="sc-band-chip sc-band-chip--check">&lt;60% Poco adatta</span></div></div>
       </div>
-      </div>
+    </section>
 
-      <h3>Passo 1 · Valutiamo il sentiero</h3>
-      <p>Prima descriviamo la montagna, senza ancora considerare nessun cane. È questo che diventa il livello del percorso, ed è identico per un chihuahua e per un husky.</p>
+    <section class="guide-section sc-step" id="passo-1">
+      <img class="sc-step-photo sc-step-photo--trail-marker" src="/images/orma-how-assess.jpg?v=20260821-4" srcset="/images/orma-how-assess.jpg?v=20260821-4 1x, /images/orma-how-assess-1920.jpg?v=20260821-4 2x" alt="Un sentiero di montagna segnato che attraversa un terreno alpino roccioso" loading="lazy" decoding="async" width="960" height="600">
+      <div class="sc-step-head"><span class="sc-step-kick">Passo 1</span><h2>Valutiamo il sentiero</h2></div>
+      <p>Prima di qualsiasi cane, registriamo il terreno, lo sforzo e le condizioni. Il livello del percorso dipende solo dal terreno.</p>
+      <ul class="sc-list"><li><b>Il terreno</b><span>fondo, salti, ghiaioni, cavi</span></li><li><b>Lo sforzo</b><span>distanza, salita, discesa</span></li><li><b>Le condizioni</b><span>ombra, caldo, acqua, regole per i cani</span></li></ul>
       <div class="sc-inline-score" data-score-card>
-        <span>Livello del percorso</span>
         <div class="sc-score-options" aria-label="Possibili livelli del percorso">
           <button type="button" class="sc-score-option sc-score-option--low" data-score-option data-explanation="Dolce per tutto il percorso: il tratto più ripido su 300 m resta sotto il 10%, senza fondo difficile e senza salti accanto al sentiero." aria-pressed="false">Facile</button>
           <button type="button" class="sc-score-option sc-score-option--moderate" data-score-option data-explanation="Tratti più ripidi (dal 10%), oppure un po’ di fondo difficile su un percorso altrimenti dolce, ma senza salti accanto al sentiero." aria-pressed="false">Moderato</button>
           <button type="button" class="sc-score-option sc-score-option--caution" data-score-option data-explanation="Salti accanto al sentiero, un tratto molto ripido (25% o più su 300 m), oppure fondo difficile come ghiaioni, gradini di roccia o catene su un percorso anche ripido." aria-pressed="false">Impegnativo</button>
         </div>
-        <p class="scoring-card-copy" data-score-explanation aria-live="polite">Scegli un livello per scoprirne il significato.</p>
+        <p class="scoring-card-copy" data-score-explanation aria-live="polite">Tocca un livello per scoprirne il significato.</p>
       </div>
-      <p>Distanza e dislivello non fanno parte del livello del percorso: dipendono dal cane, quindi la compatibilità li confronta con il tuo. Strade, bestiame, folla e bici riguardano la giornata più che il terreno, quindi compaiono come note di attenzione su ogni sentiero.</p>
-      <figure class="sc-terrain-figure">
-        <img src="/images/editorial/scoring-step-trail.jpg?v=20260821-1" alt="Un sentiero roccioso nel bosco che scende tra le Dolomiti" loading="lazy">
-        <div class="sc-cards">
-        <div class="sc-card">
-          <h4>Il terreno</h4>
-          <p>Il fondo sotto le zampe, cenge esposte e salti di roccia, ghiaioni, scale e cavi, e tutto ciò che può tagliare o ustionare un polpastrello.</p>
-        </div>
-        <div class="sc-card">
-          <h4>Lo sforzo</h4>
-          <p>Distanza, quanto si sale e quanto si ridiscende, perché le lunghe discese sono una fatica a sé.</p>
-        </div>
-        <div class="sc-card">
-          <h4>Le condizioni</h4>
-          <p>Quanta ombra offre il percorso, quanto scalda in stagione, l'acqua lungo il cammino e se i cani sono ammessi.</p>
-        </div>
-        </div>
-        <figcaption>Prima viene il sentiero: terreno, sforzo e condizioni vengono valutati prima di aggiungere il cane.</figcaption>
-      </figure>
+    </section>
 
-      <h3>Passo 2 · Aggiungi il tuo cane</h3>
-      <p>La forma fisica del tuo cane stabilisce tre limiti comodi. Cuccioli, cani anziani, problemi di salute e corporature estreme li abbassano. Se lasci in bianco un campo della forma fisica, riceve un valore neutro, mai una supposizione.</p>
-      <div class="sc-cards">
-        <div class="sc-card">
-          <h4>Forma bassa</h4>
-          <div class="sc-stat"><span>Pendenza</span><b>Pendenze dolci</b></div>
-          <div class="sc-stat"><span>Distanza</span><b>Fino a 5 km</b></div>
-          <div class="sc-stat"><span>Dislivello</span><b>Fino a 250 m</b></div>
-        </div>
-        <div class="sc-card">
-          <h4>Forma moderata</h4>
-          <div class="sc-stat"><span>Pendenza</span><b>Sentieri ripidi ok</b></div>
-          <div class="sc-stat"><span>Distanza</span><b>Fino a 10 km</b></div>
-          <div class="sc-stat"><span>Dislivello</span><b>Fino a 600 m</b></div>
-        </div>
-        <div class="sc-card">
-          <h4>Forma alta</h4>
-          <div class="sc-stat"><span>Pendenza</span><b>Sentieri ripidi ok</b></div>
-          <div class="sc-stat"><span>Distanza</span><b>Fino a 18 km</b></div>
-          <div class="sc-stat"><span>Dislivello</span><b>Fino a 1200 m</b></div>
-        </div>
-      </div>
+    <section class="guide-section sc-step" id="passo-2">
+      <img class="sc-step-photo sc-step-photo--dog" src="/images/orma-how-add-dog.jpg?v=20260821-1" srcset="/images/orma-how-add-dog.jpg?v=20260821-1 1x, /images/orma-how-add-dog-1920.jpg?v=20260821-1 2x" alt="Un cane su un sentiero nel bosco in montagna" loading="lazy" decoding="async" width="960" height="600">
+      <div class="sc-step-head"><span class="sc-step-kick">Passo 2</span><h2>Aggiungi il tuo cane</h2></div>
+      <p>La forma fisica dice quanto lontano e quanto in alto. Età, salute e corporatura possono abbassarla. Una risposta lasciata in bianco non conta mai né a favore né contro un sentiero.</p>
+      <table class="sc-fit"><thead><tr><th></th><th scope="col">Distanza</th><th scope="col">Dislivello</th></tr></thead><tbody><tr><th scope="row">Forma bassa</th><td>5 km</td><td>250 m</td></tr><tr><th scope="row">Moderata</th><td>10 km</td><td>600 m</td></tr><tr><th scope="row">Alta</th><td>18 km</td><td>1200 m</td></tr></tbody></table>
+      <p class="sc-small" id="pendenza">Un sentiero è ripido dove sale del 18% o più per almeno 300 m, e dolce sotto il 10%. La pendenza conta per la forma bassa, i cuccioli, i cani anziani e quelli con problemi alle articolazioni.</p>
+      <p class="sc-small">Richiamo, bestiame, traffico e folla contano solo se ce ne parli.</p>
+    </section>
 
-      <p>La forma fisica risponde a quanto lontano e quanto dislivello. Per un cane adulto in salute un sentiero ripido non è un limite in sé: ciò che può fermarlo, una cengia esposta o un ghiaione, è segnalato sul sentiero. La pendenza conta ancora per la forma bassa, i cuccioli, i cani anziani, con problemi di articolazioni o schiena, a zampe corte e molto grandi. Uno di questi limiti rende i sentieri ripidi più faticosi, non vietati: solo la forma bassa, o due limiti insieme, li escludono. E un sentiero conta come ripido solo dove il tratto ripido dura 300 m o più, non per un breve gradino. Il comportamento risponde a dove. Puoi raccontarci anche del richiamo, della reattività, dell'istinto predatorio, di come sta il tuo cane con bestiame, traffico e folla, della tolleranza al caldo e della durata di passeggiata che preferisci.</p>
-      <p>Queste domande funzionano diversamente dal resto del profilo. Se ne lasci una in bianco non diciamo nulla al riguardo, in nessuna delle due direzioni: nessuna penalità e nemmeno una rassicurazione. Dire che un percorso va bene per un cane di cui non abbiamo mai chiesto il richiamo è l'errore da evitare davvero.</p>
-
-      <h4 class="sc-subhead" id="pendenza">Quanto è ripido un sentiero</h4>
-      <p>Leggiamo il profilo altimetrico di ogni passeggiata e cerchiamo il tratto più ripido che dura almeno 300 m. È quel tratto, non un breve gradino, a dare la pendenza della passeggiata:</p>
-      <div class="sc-card sc-steepness">
-        <div class="sc-stat"><span>Dolce</span><b>meno del 10%</b></div>
-        <div class="sc-stat"><span>Abbastanza ripida</span><b>10–18%</b></div>
-        <div class="sc-stat"><span>Ripida, come la maggior parte dei sentieri di montagna</span><b>18% o più</b></div>
-      </div>
-      <p>Una pendenza del 10% sale di 10 m ogni 100 m di cammino. Ogni cane ha un limite sugli stessi tre gradini, dato da forma fisica, età e salute. Se hai risposto a “Quanto ripido può andare?” quando hai impostato il cane, quella risposta può abbassare il limite, mai alzarlo. Quando una passeggiata è un gradino più ripida del limite del tuo cane, la pagina del sentiero lo dice con la cifra, per esempio “il tratto più ripido è di circa il 15%, e Teo sta meglio su pendenze dolci”, e la compatibilità scende di 10 punti per gradino.</p>
-
-      <h3>Passo 3 · Spieghiamo la compatibilità</h3>
-      <p>Stesso sentiero, due cani, due punteggi.</p>
-      <p class="sc-trailfacts">12 km · 700 m di dislivello · terreno misto · 30% d'ombra</p>
+    <section class="guide-section sc-step" id="passo-3">
+      <img class="sc-step-photo sc-step-photo--walking-pair" src="/images/orma-how-match.jpg?v=20260821-4" srcset="/images/orma-how-match.jpg?v=20260821-4 1x, /images/orma-how-match-1920.jpg?v=20260821-4 2x" alt="Un cane e una persona che camminano insieme su un sentiero delle Dolomiti" loading="lazy" decoding="async" width="960" height="600">
+      <div class="sc-step-head"><span class="sc-step-kick">Passo 3</span><h2>Spieghiamo la compatibilità</h2></div>
+      <p>Il tuo cane viene confrontato con tutti i dati del passo 1, non solo con il livello. Stesso sentiero, due cani, due punteggi.</p>
       <div class="sc-dogs" role="group" aria-label="Due cani sullo stesso sentiero">
         <div class="sc-dogcard" data-dog="bruna">
           <div class="sc-doghead"><img class="sc-dogface" src="/images/editorial/scoring-dogs/bruna-labrador.png" width="46" height="46" alt="Bruna, una labrador dal mantello giallo"><span class="sc-dogname">Bruna<small>6 anni, labrador, soffre il caldo</small></span></div>
@@ -276,12 +249,7 @@
           <div class="sc-sum sc-sum--total"><span class="sc-band-chip sc-band-chip--great">Ottima scelta</span><b style="color:#4A7856;">95%</b></div>
         </div>
       </div>
-      <div class="sc-legend">
-        <span class="sc-band-chip sc-band-chip--great">85%+ Ottima scelta</span>
-        <span class="sc-band-chip sc-band-chip--good">60–84% Con attenzione</span>
-        <span class="sc-band-chip sc-band-chip--check">Sotto il 60% Poco adatta</span>
-      </div>
-      <details class="sc-ledger-disclosure">
+      <details class="sc-more">
         <summary>Vedi tutte le regole e quanto costano</summary>
         <div class="sc-ledger">
         <div class="sc-mathrow"><span>Ogni grado di pendenza oltre quanto il cane regga, per forma bassa, cuccioli, cani anziani, con problemi di articolazioni o schiena, a zampe corte e molto grandi</span><b>−10</b></div>
@@ -411,89 +379,19 @@ document.documentElement.classList.add('sc-js');
   });
 })();
 
-/* Turn the three explanatory stages into a compact, keyboard-accessible
-   walkthrough. The source remains fully readable when JavaScript is absent. */
+/* A link to a part that sits behind a tap (#steepness, #pendenza, #levels)
+   opens it, so the reader lands on the words, not on a closed row. */
 (function(){
-  document.querySelectorAll('[data-lang-block]').forEach(function(langBlock, blockIndex){
-    var section = langBlock.querySelector('.guide-section');
-    var allHeadings = Array.from(section.querySelectorAll(':scope > h3'));
-    var headings = allHeadings.slice(0, 3);
-    if (headings.length !== 3) return;
-
-    var italian = langBlock.dataset.langBlock === 'it';
-    var labels = italian
-      ? ['Passo 1 · Il sentiero', 'Passo 2 · Il tuo cane', 'Passo 3 · La compatibilità']
-      : ['Step 1 · The Trail', 'Step 2 · Your Dog', 'Step 3 · The Match'];
-    var stepper = document.createElement('div');
-    stepper.className = 'sc-stepper';
-    var nav = document.createElement('div');
-    nav.className = 'sc-stepnav';
-    nav.setAttribute('role', 'tablist');
-    nav.setAttribute('aria-label', italian ? 'Passaggi del punteggio' : 'Scoring steps');
-    stepper.appendChild(nav);
-    section.insertBefore(stepper, headings[0]);
-
-    var buttons = [];
-    var panels = [];
-    headings.forEach(function(heading, index){
-      var panel = document.createElement('div');
-      var panelId = 'sc-step-' + blockIndex + '-' + (index + 1);
-      panel.className = 'sc-steppanel';
-      panel.id = panelId;
-      panel.setAttribute('role', 'tabpanel');
-      panel.tabIndex = 0;
-      panel.hidden = index !== 0;
-      var stop = index === headings.length - 1 ? null : allHeadings[index + 1];
-      var node = heading;
-      while (node && node !== stop) {
-        var next = node.nextSibling;
-        panel.appendChild(node);
-        node = next;
-      }
-      stepper.appendChild(panel);
-      panels.push(panel);
-
-      var button = document.createElement('button');
-      button.type = 'button';
-      button.textContent = labels[index];
-      button.setAttribute('role', 'tab');
-      button.setAttribute('aria-controls', panelId);
-      button.setAttribute('aria-selected', index === 0 ? 'true' : 'false');
-      button.tabIndex = index === 0 ? 0 : -1;
-      button.className = index === 0 ? 'is-on' : '';
-      nav.appendChild(button);
-      buttons.push(button);
-    });
-
-    function show(index, focus){
-      buttons.forEach(function(button, itemIndex){
-        var active = itemIndex === index;
-        button.classList.toggle('is-on', active);
-        button.setAttribute('aria-selected', active ? 'true' : 'false');
-        button.tabIndex = active ? 0 : -1;
-        panels[itemIndex].hidden = !active;
-      });
-      if (focus) buttons[index].focus();
-    }
-    // A link to something inside a step (the trail page's "How ORMA scores a
-    // walk" goes to #steepness) opens that step, or it would land on step 1.
-    var target = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
-    var holding = target ? panels.findIndex(function(panel){ return panel.contains(target); }) : -1;
-    if (holding > 0) {
-      show(holding, false);
-      requestAnimationFrame(function(){ target.scrollIntoView({ block:'start' }); });
-    }
-    buttons.forEach(function(button, index){
-      button.addEventListener('click', function(){ show(index, false); });
-      button.addEventListener('keydown', function(event){
-        if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
-        event.preventDefault();
-        show((index + (event.key === 'ArrowRight' ? 1 : 2)) % 3, true);
-      });
-    });
-  });
+  function openTarget(){
+    var id = decodeURIComponent((location.hash || '').slice(1));
+    var target = id && document.getElementById(id);
+    if(!target) return;
+    var box = target.closest('details');
+    if(box && !box.open){ box.open = true; target.scrollIntoView({ block:'start' }); }
+  }
+  window.addEventListener('hashchange', openTarget);
+  window.addEventListener('load', openTarget);
 })();
-
 
 /* A trail level linked from elsewhere (#level-easy, #level-moderate,
    #level-demanding; the old #rating-* links still work) opens here already
@@ -509,6 +407,8 @@ document.documentElement.classList.add('sc-js');
     document.querySelectorAll('[data-lang-block]').forEach(function(block){
       var option = block.querySelector('.sc-score-option--' + level);
       if(!option) return;
+      var box = option.closest('details');
+      if(box) box.open = true;
       option.click();
       if(!block.hidden) shown = option.closest('[data-score-card]');
     });

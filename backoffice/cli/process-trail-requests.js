@@ -23,7 +23,7 @@ const { spawnSync } = require('child_process');
 const { FirestoreBackofficeStore } = require('../services/firestore-backoffice-store');
 const { loadProductionTrails } = require('../../scripts/load-production-trails');
 const { planRequestPass, runForDispatch, settleDispatched, WORKFLOW_FILES } = require('../workflows/trail-requests');
-const { buildTrailBoard } = require('../workflows/build-trail-board');
+const { buildTrailBoard, expandTrailBoard, writeTrailBoard } = require('../workflows/build-trail-board');
 
 function gh(args){
   const result = spawnSync('gh', args, { encoding: 'utf8' });
@@ -90,7 +90,7 @@ async function main(options = {}){
   const stillQueued = queued;
   let board = null;
   if(stillQueued.length){
-    board = await store.getArtifact('trail-board');
+    board = expandTrailBoard(await store.getArtifact('trail-board'));
     const plan = planRequestPass({ queued: stillQueued, board });
     for(const { request, reason } of plan.refused){
       await store.markTrailRequest(request.id, 'refused', { note: reason, settledAt: now });
@@ -124,7 +124,7 @@ async function main(options = {}){
       const next = buildTrailBoard({ trails: options.trails || loadProductionTrails(path.resolve(__dirname, '../..')),
         orchestration, publicationRequests, jobs: await store.listJobs(['queued', 'running']), at: now,
         paidResearchEnabled: process.env.ORMA_PAID_RESEARCH_ENABLED === 'true' });
-      await store.setArtifact('trail-board', next, { trails: next.summary.trails, stuck: next.summary.stuck });
+      await writeTrailBoard(store, next);
     }catch(error){
       console.error(`[trail-requests] board not refreshed: ${error.message}`);
     }

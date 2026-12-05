@@ -28,7 +28,9 @@ describe('paw protection question-led guide', () => {
     expect(image.getAttribute('src')).toContain('safety-library/paw-protection-forest-dog-v4.jpg');
     expect(image.getAttribute('alt')).toBe('');
     expect(html).not.toContain('class="paw2-hero-image"');
-    expect(document.querySelector('.topnav-page').textContent.trim()).toBe('Dog safety');
+    // The section is named by the page and the lit Dog safety link, not
+    // beside the logo (top bar, owner 5 Dec).
+    expect(document.querySelector('.topnav-page')).toBeNull();
   });
 
   test('provides three accessible surface choices and matching advice panels', () => {

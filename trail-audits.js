@@ -94882,6 +94882,142 @@
       ],
       startPoint: { lat: 46.812679, lng: 13.509232, label: "Hiking start point above the Seehotel Steiner, Seeboden" },
       desc: "An easy walk along the wooded south shore of the Millstätter See from Seeboden, on a narrow path by the water and back a little higher on a forest road. 7.9 km, about 2 h 10."
+    },
+    'seeboden-tschiernock-hoehenrundweg': {
+      // Hand audit: 4 December 2026, verified on arrival (Tourismusverband Seeboden am Millstätter See on Outdooractive, screen of 4 December 2026; Austrian dog standard of 27 October 2026; ending at the start, not the hut a few metres further (owner, 4 December 2026)).
+      // Tourismusverband Seeboden am Millstätter See on Outdooractive: “Höhenrundweg (Tschiernock) volle Runde”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Owner call, 4 Dec 2026 (“Build to the start”): the page’s ending “back to the Sommereggerhütte or a few metres further to the Hansbauerhütte” is not variant wording, because the line is the same; the board’s line runs about 220 m on from the fork above the start to the Hansbauerhütte and straight back, and that ending is cut from the guide, so the walk ends at the Sommereggerhütte, the start. Figures measured by ORMA on that line: 10.3 km, 417 m up and 423 m down, 1,697–2,087 m, 3:41 DIN 33466 (EU-DEM 25 m); published 10.8 km, 480 m, 3:30 with the Hansbauerhütte ending. Line: guide 100% / line 100%; the board’s own out-and-back to the cross on the southern top (km 3.27–3.92) is declared as a side trip. Communes (Nominatim every 500 m): Seeboden am Millstätter See, touching Krems in Kärnten on the ridge; neither has a commune page with a lead order on oesterreich.gv.at, so the Carinthia default applies. Land Kärnten INSPIRE: km 6.3–6.8 in the development zone of the Biosphärenpark Nockberge (no dog rule). Roads: none (the line starts at the car park of the Tschiernock Panoramastraße, a toll road); forest and alp tracks 2.6 km, paths 7.7 km. OSM sac_scale mountain_hiking (T2) from km 0.9 to km 9.5, 8.6 km of 10.3 (the board grades the walk T2): caution line. No snowshoes, cords, ladders, chains or closed status on the page. Summer only: high point about 2,100 m, season from the snow estimate.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Seeboden – Sommereggerhütte – Tschiernock",
+      distance: 10.3,
+      elevation: 417,
+      hours: '3.67',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Sommereggerhütte along the Tschiernock ridge, as the board draws it, with its short there-and-back to the cross on the southern top, and ending at the Sommereggerhütte rather than going on to the Hansbauerhütte a few metres further (10.3 km in all, about 3 h 40 measured by ORMA).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Sommereggerhütte, at about 1,690 m at the end of the Tschiernock Panoramastraße (a toll road) above Seeboden, where the board starts the walk.",
+        "sequence": "From the car park take the Jagasteig and path 12 east and then south, up through the larches and over the Sommeregger Alm onto the ridge. Below the southern top, go out to the cross on the Tschierwegernock, with its view straight down to the Millstätter See, and come back the same way. Then follow the ridge path north over the Hochpalfennock, the highest point at about 2,105 m with its summit cross, and on to the Tschiernock. From the Tschiernock go down west and south over the alpine pastures. Where a path branches right to the Hansbauerhütte, a few metres away, turn down left to the Sommereggerhütte and the car park.",
+        "switches": "Jagasteig and path 12 up to the ridge; out to the cross on the southern top and back; north along the ridge over the Hochpalfennock to the Tschiernock; down over the pastures; left at the fork to the Hansbauerhütte, down to the Sommereggerhütte.",
+        "sources": [
+          {
+            "label": "Tourismusverband Seeboden, Höhenrundweg (Tschiernock) volle Runde (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/805005563",
+            "authority": "Tourismusverband Seeboden am Millstätter See",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view from the Tschiernock over the Lurnfeld, on the way down from the ridge (Haneburger on Wikimedia Commons, Public domain), 25 July 2011, 28 m from the line.",
+        route: "Official loop of 10.8 km from Car park by the Sommereggerhütte (Wanderstartplatz Sommereggerhütte), Tschiernock Panoramastraße above Seeboden, as Tourismusverband Seeboden am Millstätter See on Outdooractive publishes it; the stored line is drawn on 12 OSM ways along the published line, 10.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by the Sommereggerhütte, go east and south on the Jagasteig and path 12 up onto the Tschiernock ridge, out to the cross on its southern top and back, then north along the ridge over the Hochpalfennock to the Tschiernock, and down west over the pastures to the Sommereggerhütte, keeping left where a path branches to the Hansbauerhütte.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 10.8 km, 480 m up and down, 3:30 h, T2 Mittel, between 1,686 m and 2,105 m (Tourismusverband Seeboden on Outdooractive), ending a few metres past the start at the Hansbauerhütte. Ending at the Sommereggerhütte, the start: 10.3 km, 417 m up and 423 m down, between 1,697 m and 2,087 m on the line; about 3 h 40 measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Seeboden on Outdooractive, “Höhenrundweg (Tschiernock) volle Runde” (its tour page, with figures and line)",
+          "Marktgemeinde Seeboden am Millstätter See and Gemeinde Krems in Kärnten: no commune page with a lead or muzzle order on oesterreich.gv.at (“Leben in der Gemeinde”, Carinthia list, read 4 December 2026)",
+          "Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 4 December 2026): Biosphärenpark Nockberge, development zone, km 6.3–6.8; no dog rule",
+          "Sommereggerhütte (sommereggeralm.at, read 4 December 2026): open from mid-May to October, reached by the Tschiernock Panoramastraße",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 8.6 km of the walk, from the first kilometre to the last, is on mountain paths graded T2 on OpenStreetMap: narrow, stony and rooty in places, with short steep pitches on the ridge. Sure-footed walkers and dogs only; turn back in fog, rain or a thunderstorm on the open ridge","Cattle graze the Sommeregger Alm in summer: keep your dog on a short lead near the herds and go round them calmly","The ridge at about 2,000–2,100 m is open, with no shade and little shelter: carry water for your dog and warm clothes, and watch the weather","The Tschiernock Panoramastraße to the start is a toll road; the Sommereggerhütte is open from mid-May to October"],
+      terrainType: "Mountain path and alp track",
+      shadeDescription: "Almost all in the open: a few larches at the start and end, then alpine pasture and the bare ridge.",
+      terrainDescription: "A high walk on the Tschiernock ridge in the Nockberge above Seeboden, with the Millstätter See below on one side and the Hohe Tauern on the other: up from the Sommereggerhütte through the larches onto the ridge, out to the cross on its southern top with the view straight down to the lake, then north along the grassy ridge over the Hochpalfennock to the Tschiernock, and back down over flowering alpine pastures to the hut. The board calls it a three-summit walk.",
+      waterDescription: "No sure water on the ridge: the board mentions the highest drinking-water spring of the Sommeregger Alm, but carry enough for you and your dog. The Sommereggerhütte at the start serves food from mid-May to October.",
+      dogNotes: "Seeboden am Millstätter See and Krems in Kärnten have no lead order of their own on oesterreich.gv.at, so ORMA’s Carinthia standard applies; a short stretch on the ridge is in the Biosphärenpark Nockberge, which sets no dog rule of its own, and cattle graze the alp in summer. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Drive up the Tschiernock Panoramastraße (toll) to the car park by the Sommereggerhütte: about 10.3 km with 417 m of climb, about 3 h 40 at a walking pace. Go from June to October, on a clear day; the ridge holds snow late into spring.",
+      sourceLinks: [
+        { label: "Tourismusverband Seeboden on Outdooractive, Höhenrundweg (Tschiernock) volle Runde", url: "https://www.outdooractive.com/de/r/805005563" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.6,"note":"out to the cross on the Tschierwegernock, the southern top, and back, as on the board’s line"}],
+      startPoint: { lat: 46.853908, lng: 13.565155, label: "Car park by the Sommereggerhütte (Wanderstartplatz Sommereggerhütte), Tschiernock Panoramastraße above Seeboden" },
+      desc: "A high round on the Tschiernock ridge above the Millstätter See, from the Sommereggerhütte over the Hochpalfennock and back over the alpine pastures. 10.3 km, about 3 h 40."
+    },
+    'valle-maira-sentiero-dei-ciclamini': {
+      // Hand audit: 5 December 2026, verified on arrival (new-trail Piedmont, visitcuneese.it (ATL del Cuneese) batch 1).
+      // the Agenzia Turistica Locale del Cuneese on visitcuneese.it: “Sentiero dei Ciclamini”, drawn on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Macra (no commune dog rule found online: national rule). About 10% of the line crosses the ZSC IT1160040 Stazioni di Euphorbia valliniana Belli (Regione Piemonte WFS), which has no dog measure; no park or reserve. Roads: about 950 m of quiet asphalt lane between the hamlets (unclassified and residential, 10%); the rest is mule track and path, partly cobbled. OSM sac_scale hiking or mountain_hiking (T1–T2 on easy ground; the board grades it T). The line is the board’s own GPX; the waymarked OSM route “Sentiero dei ciclamini” (relation 7292506, local network) follows it. The board’s line steps into Camoglieres and back (about 330 m each way, sideTrips). The board publishes km and climb but no time: the time is measured by ORMA (DIN 33466) from the board’s figures. Photo: a waterfall on the Sentiero dei Ciclamini, Commons, 9 m from the line.
+      // The stored line follows the board’s own line, 98% and 100%.
+      area: "Macra – Langra – Caricatori – Camoglieres – Villar (Valle Maira)",
+      distance: 8.68,
+      elevation: 310,
+      hours: '3.08',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Macra through the hamlets of the Maira valley’s sunny side, as the board draws it (about 9 km, 310 m of climb).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Macra (Bedale), on the Maira valley road; there is a fountain by the houses.",
+        "sequence": "Follow the signs for the Sentiero dei Ciclamini out of the village and down past a wayside shrine to the hamlet of Langra (fountain) and on to Caricatori. The path then climbs gently across the sunny slope, past a spring, through woods and old terraces to a wayside shrine with a viewpoint over the valley. Carry on along the slope, past a fountain, to the stone hamlet of Camoglieres, with its fountain and painted chapels. From Camoglieres the path drops past more wayside shrines to the Pilone del Villar and the hamlet of Villar, then follows the valley side back to Macra.",
+        "switches": "Sentiero dei Ciclamini signs out of Macra; down to Langra and Caricatori; up across the sunny slope to the shrine and viewpoint; on to Camoglieres; down past the Pilone del Villar to Villar; back along the valley side to Macra.",
+        "sources": [
+          {
+            "label": "Agenzia Turistica Locale del Cuneese, Sentiero dei Ciclamini (GPX, visitcuneese.it)",
+            "url": "https://www.visitcuneese.it/dettaglio-itinerario/-/d/sentiero-dei-ciclamini",
+            "authority": "Agenzia Turistica Locale del Cuneese",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-05"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-05',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A waterfall beside the Sentiero dei Ciclamini, on the walk (Einaz80 on Wikimedia Commons, CC BY-SA 4.0), 27 September 2015, 9 m from the line.",
+        route: "Official 9 km loop from Macra, as the Agenzia Turistica Locale del Cuneese publishes it on visitcuneese.it (310 m up, T); the stored line follows the board’s own GPX on OSM ways. The time, about 3 h, is measured by ORMA (DIN 33466).",
+        routeNumbers: "Follow the signs for the Sentiero dei Ciclamini from Macra through Langra, Caricatori, Camoglieres and Villar and back to Macra, as the Agenzia Turistica Locale del Cuneese describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: about 9 km, 310 m of climb, T, between 805 m and 1,108 m (Agenzia Turistica Locale del Cuneese, visitcuneese.it). The board gives no time; about 3 h is measured by ORMA (DIN 33466). The stored line follows the board’s own GPX on OSM ways and measures 8.7 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Agenzia Turistica Locale del Cuneese, “Sentiero dei Ciclamini” (visitcuneese.it)",
+          "No dog rule found online for the Comune di Macra, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "About 10% of the line crosses the ZSC IT1160040 Stazioni di Euphorbia valliniana Belli, which has no dog measure; no park or reserve on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 5 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-05'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board stresses that this loop is very sunny: on warm days start early and carry water for your dog","About 950 m of the loop is on quiet lanes between the hamlets: keep your dog on a lead there and through the villages","Parts of the old mule track are cobbled and can be slippery when wet"],
+      terrainType: "Mule tracks, woodland paths and short quiet lanes",
+      shadeDescription: "Partly shaded: about half the loop runs through woods; the hamlets and the open, south-facing slopes are in full sun.",
+      terrainDescription: "One of the best-loved walks in the Cuneo valleys: a loop on the sunny side of the Maira valley linking the old stone hamlets of Macra, with wayside shrines, terraces and the frescoed chapels of Camoglieres. It is named after the cyclamen that flower along the path in August and September.",
+      waterDescription: "OSM maps fountains at Macra, Langra, Camoglieres and on the way back, and a spring near Caricatori. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead in the hamlets and on the lanes between them.",
+      tips: "Start in the centre of Macra: about 9 km with 310 m of climb, about 3 h measured by ORMA. The board lists it for summer and for families; the cyclamen flower in August and September.",
+      sourceLinks: [
+        { label: "visitcuneese.it: Sentiero dei Ciclamini", url: "https://www.visitcuneese.it/dettaglio-itinerario/-/d/sentiero-dei-ciclamini" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":6.08,"note":"Into the hamlet of Camoglieres and back to the path, about 330 m each way, as the board’s own line goes: its text names Camoglieres as the loop’s highlight."}],
+      startPoint: { lat: 44.499897, lng: 7.178231, label: "The centre of Macra (Bedale) in the Maira valley, where the board’s loop starts" },
+      desc: "A sunny loop from Macra in the Maira valley through the hamlets of Langra, Caricatori, Camoglieres and Villar, where cyclamen flower in late summer: about 9 km and 310 m of climb as the Cuneo tourist board lists, about 3 h."
     }
   };
 

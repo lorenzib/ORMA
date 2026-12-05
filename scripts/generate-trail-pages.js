@@ -847,7 +847,7 @@ function seasonHtml(t) {
     <p class="sp-season-now" hidden></p>
     ${daylightHtml(t)}
     ${strip}
-    ${words.line ? `<p${words.kind === 'snow' && t.season.snow ? ` class="sp-season-range" data-snow-months="${escapeHtml((t.season.snow.months || []).join(','))}"` : ''}>${quietHtml(words.line, words.source && words.source.url ? [words.source] : [])}</p>` : ''}
+    ${words.line ? `<p${words.kind === 'snow' && t.season.snow ? ` class="sp-season-range" data-snow-months="${escapeHtml((t.season.snow.months || []).join(','))}"` : ''}>${quietHtml(words.line, words.sources || (words.source && words.source.url ? [words.source] : []))}</p>` : ''}
     ${lifts}
     ${winter}
     ${winterSun}
