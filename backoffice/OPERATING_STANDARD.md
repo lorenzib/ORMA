@@ -2357,8 +2357,14 @@ intake card says when admitted trails will wait because research is paused.
 The worker writes the board (`trail-board`) at the end of every pass, from the
 checkout's catalogue and the orchestration, because the hosted backoffice is
 served without `data/` and could never have joined the two itself. The page
-reads that one document, the worker heartbeat and the newest requests; it
-never lists jobs or reads the orchestration.
+reads that one artifact, the worker heartbeat and the newest requests; it
+never lists jobs or reads the orchestration. Both writers go through
+`writeTrailBoard`, which stores each row without the fields at their default
+and without its stage label (`compact-v1`, about 350 bytes a row); readers put
+them back with `expandTrailRow`, and a full row from an older board reads the
+same. Past 900 KB the store writes the board in pieces (`trail-board~shard-N`,
+json-shards-v1) and every reader joins them, so 10,000 walks are four
+documents of at most 900 KB and the store's eight-piece cap is about 20,000.
 
 Two kinds of row are called out rather than counted: a trail **stuck** where no
 automation will move it (blocked, or a publication failure that needs a fix),

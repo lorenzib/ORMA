@@ -31,7 +31,7 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
 <link rel="stylesheet" href="/styles.css?v=20261202-95">
 <link rel="stylesheet" href="/homepage-mobile.css?v=20260916-1">
-  <link rel="stylesheet" href="/homepage-editorial.css?v=20261204-23">
+  <link rel="stylesheet" href="/homepage-editorial.css?v=20261204-24">
 <link rel="stylesheet" href="/geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="/discovery-filters.css">
 </head>
@@ -121,8 +121,8 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         var ask=p.get('dog')==='1'||(!hasDog&&!member&&!p.get('wizard')&&!p.get('q'));
         if(ask){document.getElementById('newCustomerHomepage').classList.add('hp--dogfirst');document.getElementById('hpDogFirst').hidden=false;}
       })();}catch(e){}</script>
-      <h1 data-i18n="hero.h1">Dove andiamo oggi?</h1>
-      <p class="hp-hero-sub" data-i18n="hero.sub">Cerca per luogo, terreno e condizioni. Ogni sentiero spiega cosa può essere adatto al tuo cane e cosa richiede più attenzione.</p>
+      <h1 id="hpHeroTitle" data-i18n="hero.h1">Dove andiamo oggi?</h1>
+      <p class="hp-hero-sub" id="hpHeroSub" data-i18n="hero.sub">Cerca per luogo, terreno e condizioni. Ogni sentiero spiega cosa può essere adatto al tuo cane e cosa richiede più attenzione.</p>
 
       <div class="hp-searchcard">
         <div class="hp-search-row">
@@ -173,6 +173,22 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <span class="hp-popular-label" id="hpPopularLabel">Popolari:</span>
         <span id="hpPopular"></span>
       </div>
+      <!-- One welcome (owner, 4 Dec 2026): a guest whose dog is known gets the
+           dog's name in the headline and these two links; no guest strip, dog
+           picker, filters or chips on the photo. The guest controller fills them. -->
+      <p class="hp-hero-links" id="hpHeroLinks" hidden><a id="hpHeroBest" href="/it/browse-trails.html"></a><a id="hpHeroChange" href="/it/?dog=1"></a></p>
+      <script>/* The dog's name goes in the headline before the first paint;
+         the guest controller repaints it with the dictionary once that loads. */
+      try{(function(){
+        var d=JSON.parse(localStorage.getItem('dolopaws-pending-dog-profile')||'null');
+        var name=d&&typeof d.name==='string'?d.name.trim():'';
+        if(!name||name==='Your dog'||name==='Il tuo cane')return;
+        var it=document.documentElement.lang==='it';
+        var h=document.getElementById('hpHeroTitle'),p=document.getElementById('hpHeroSub');
+        h.removeAttribute('data-i18n');p.removeAttribute('data-i18n');
+        h.textContent=it?'Dove cammina '+name+' oggi?':'Where is '+name+' walking today?';
+        p.textContent=it?'Ogni passeggiata è valutata per '+name+'.':'Every walk is scored for '+name+'.';
+      })();}catch(e){}</script>
     </div>
   </div>
 
@@ -642,7 +658,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="/script.js?v=20261202-2" defer></script>
 <script src="/dog-wizard.js?v=20260917-1" defer></script>
 <script src="/collections-data.js?v=20261202-60" defer></script>
-<script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261204-42" defer></script><script src="/homepage-dog-first.js?v=20261204-1" defer></script>
+<script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261204-43" defer></script><script src="/homepage-dog-first.js?v=20261204-1" defer></script>
 <script src="/homepage-mobile.js?v=20261120-om1" defer></script>
 </body>
 </html>
