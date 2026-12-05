@@ -444,7 +444,7 @@ img,svg{max-width:100%;height:auto;}
   border-bottom:1px solid rgba(242,238,226,.09);
 }
 .topnav .brand{
-  font:700 22px/1 'Bricolage Grotesque',sans-serif;
+  font:700 25px/1 'Bricolage Grotesque',sans-serif;
   letter-spacing:.01em;
   color:#fff;
   text-decoration:none;
@@ -464,9 +464,9 @@ img,svg{max-width:100%;height:auto;}
   place-items:center;
 }
 .topnav .brand img{
-  width:40px;
-  height:40px;
-  border-radius:9px;
+  width:46px;
+  height:46px;
+  border-radius:11px;
   display:block;
 }
 /* Older cached pages may still carry the page name; the bar never shows it. */
@@ -486,8 +486,8 @@ img,svg{max-width:100%;height:auto;}
 
 /* Search pill: the magnifier and the field, nothing else. */
 .topbar-search{
-  display:flex;align-items:center;flex:0 1 300px;min-width:220px;max-width:320px;
-  height:46px;box-sizing:border-box;margin:0;padding:0 16px;
+  display:flex;align-items:center;flex:0 1 270px;min-width:220px;max-width:280px;
+  height:46px;box-sizing:border-box;margin:0 0 0 18px;padding:0 16px;
   border-radius:var(--radius-pill);background:#fff;color:#2E4034;
 }
 .topbar-search:focus-within{box-shadow:0 0 0 3px rgba(241,227,184,.85);}
@@ -542,7 +542,7 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
 @media (max-width:1240px) and (min-width:701px){
   .topnav{gap:10px;padding:0 16px;}
   .topnav .brand{font-size:0;gap:0;}
-  .topbar-search{flex:0 1 280px;min-width:220px;}
+  .topbar-search{flex:0 1 250px;min-width:210px;margin-left:12px;}
   .topnav .links{font-size:14px;}
   .topnav .links > a{padding:9px 7px;}
   .topnav .links > a.topnav-record{padding:0 12px;}
@@ -550,7 +550,7 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
 }
 @media (max-width:980px) and (min-width:701px){
   .topnav{gap:8px;padding:0 12px;}
-  .topbar-search{flex:1 1 180px;min-width:150px;max-width:240px;padding:0 12px;}
+  .topbar-search{flex:1 1 170px;min-width:150px;max-width:220px;padding:0 12px;margin-left:8px;}
   .topnav .links{font-size:13px;gap:0;}
   .topnav .links > a{padding:8px 6px;}
 }
@@ -1081,9 +1081,11 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
      in); the sections are in the tab bar along the bottom. */
   .topnav{gap:10px;min-height:62px;padding:10px 12px;}
   .topnav .brand{font-size:0;gap:0;}
-  .topnav .brand img{width:36px;height:36px;}
-  .topbar-search{flex:1 1 auto;min-width:0;max-width:none;height:42px;padding:0 12px;}
-  .topnav .links{margin-left:0;gap:0;}
+  .topnav .brand img{width:46px;height:46px;border-radius:11px;}
+  /* The pill leaves the bar room to breathe: Log in or the dog sits at the
+     far right, not squeezed against it. */
+  .topbar-search{flex:0 1 190px;min-width:0;max-width:190px;height:42px;padding:0 12px;margin-left:4px;}
+  .topnav .links{margin-left:auto;gap:0;}
   .topnav .links > a:not(.account-btn),
   .topnav .links > .nav-bellwrap{display:none;}
   .topnav .links .account-btn{margin-left:0;min-height:42px;padding:0 14px;}
@@ -2903,7 +2905,7 @@ body[data-homepage-view="returning"] .hp-quote{display:none;}
 .li-brand{
   font-family:'Bricolage Grotesque',sans-serif;
   font-weight:700;
-  font-size:22px;
+  font-size:25px;
   line-height:1;
   letter-spacing:.01em;
   color:#fff;
@@ -2913,7 +2915,7 @@ body[data-homepage-view="returning"] .hp-quote{display:none;}
   text-decoration:none;
   flex:none;
 }
-.li-brand img{width:40px;height:40px;border-radius:9px;}
+.li-brand img{width:46px;height:46px;border-radius:11px;}
 .li-nav{display:flex;align-items:center;gap:2px;margin-left:auto;font-family:'Inter',sans-serif;font-size:15px;font-weight:500;color:#DCE1D4;}
 .li-nav a{color:#DCE1D4;text-decoration:none;white-space:nowrap;padding:9px;border-radius:10px;}
 .li-nav a:hover{color:#fff;}
