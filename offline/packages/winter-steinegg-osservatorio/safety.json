@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "trailId": "winter-steinegg-osservatorio",
-  "generatedAt": "2026-11-07T00:00:00Z",
+  "generatedAt": "2026-12-04T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
-    "distanceKm": 4.9,
-    "ascentM": 57,
+    "distanceKm": 4.5,
+    "ascentM": 45,
     "highestPointM": 1320,
-    "expectedDuration": "1 h 30 min",
+    "expectedDuration": "1 h 15 min",
     "difficulty": "Easy",
     "shadePercent": 15
   },
   "trailhead": {
     "lat": 46.458406,
     "lng": 11.481495,
-    "label": "The Schenken car park by the Lantschnay bus stop, the board’s start"
+    "label": "The Schenken car park by the Lantschnay bus stop, the board’s start, 162 m on foot from the walk"
   },
   "waypoints": [],
   "cautions": [
     "The board warns that some stretches can be very icy in winter.",
     "Almost all on a quiet asphalt road with a few cars: keep your dog on a short lead.",
-    "About 180 m on the provincial road by the start: keep your dog close.",
+    "The 162 m walk-in from the car park and the bus stop runs along the provincial road: keep your dog close.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -37,15 +37,15 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-11-07",
+      "downloadedAt": "2026-12-04",
       "licence": "ODbL"
     }
   ],
   "textIt": {
     "Steinegg to the Gummer observatory in winter": "Da Steinegg all’osservatorio di Gummer d’inverno",
-    "The Schenken car park by the Lantschnay bus stop, the board’s start": "Il parcheggio Schenken vicino alla fermata Lantschnay, la partenza indicata dall’ente turistico",
+    "The Schenken car park by the Lantschnay bus stop, the board’s start, 162 m on foot from the walk": "Il parcheggio Schenken vicino alla fermata Lantschnay, la partenza indicata dall’ente turistico, a 162 m a piedi dalla passeggiata",
     "The board warns that some stretches can be very icy in winter.": "L’ente turistico avverte che in inverno alcuni tratti possono essere molto ghiacciati.",
     "Almost all on a quiet asphalt road with a few cars: keep your dog on a short lead.": "Quasi tutto su una strada asfaltata tranquilla con poche auto: tieni il cane al guinzaglio corto.",
-    "About 180 m on the provincial road by the start: keep your dog close.": "Circa 180 m sulla strada provinciale vicino alla partenza: tieni il cane vicino."
+    "The 162 m walk-in from the car park and the bus stop runs along the provincial road: keep your dog close.": "I 162 m a piedi dal parcheggio e dalla fermata dell’autobus fino alla passeggiata corrono lungo la strada provinciale: tieni il cane vicino."
   }
 }

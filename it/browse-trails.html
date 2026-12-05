@@ -400,7 +400,7 @@
 <body>
 
 <div class="topnav">
-  <a class="brand" href="/it/"><img src="/logo.svg?v=5" alt="">ORMA</a><span class="topnav-page" data-i18n="account.nav.browse">Sentieri</span>
+  <a class="brand" href="/it/"><img src="/logo.svg?v=5" alt="">ORMA</a>
   <div class="links">
     <a href="/it/browse-trails.html" class="active" data-i18n="account.nav.browse">Sentieri</a>
     <a href="/collections.html" data-i18n="account.nav.collections">Raccolte</a>
@@ -668,7 +668,6 @@
 <a href="/it/trails/ortisei-cudan-dumat.html" style="display:block;color:inherit;">Da Cudan a Dumat sopra Ortisei</a>
 <a href="/it/trails/alba-penia.html" style="display:block;color:inherit;">Da Alba a Penìa</a>
 <a href="/it/trails/da-canazei-a-penia.html" style="display:block;color:inherit;">Da Canazei a Penìa</a>
-<a href="/it/trails/moena-soraga-avisio.html" style="display:block;color:inherit;">Da Moena a Soraga, dove l'acqua ha segnato la storia</a>
 <a href="/it/trails/moena-soraga-someda.html" style="display:block;color:inherit;">Da Moena a Soraga, la natura a due passi da casa</a>
 <a href="/it/trails/baita-monte-pat-malga-vernera.html" style="display:block;color:inherit;">Dalla Baita Monte Pat a Malga Vernera</a>
 <a href="/it/trails/dolomitenblickrunde.html" style="display:block;color:inherit;">Dolomitenblickrunde</a>
@@ -983,7 +982,6 @@
 <a href="/it/trails/sui-pascoli-di-malga-vernera.html" style="display:block;color:inherit;">Sui Pascoli di Malga Vernera</a>
 <a href="/it/trails/antichi-pastori-erranti-vigo.html" style="display:block;color:inherit;">Sulla via degli antichi pastori erranti</a>
 <a href="/it/trails/giotto-della-val-di-fassa-mazzin-pera.html" style="display:block;color:inherit;">Sulle tracce dei dipinti del Giotto della Val di Fassa</a>
-<a href="/it/trails/val-freida-san-pellegrino.html" style="display:block;color:inherit;">Sulle tracce dei pastori all'imbocco della Val Freida</a>
 <a href="/it/trails/talrundweg.html" style="display:block;color:inherit;">Talrundweg</a>
 <a href="/it/trails/taser-hoehenweg-haashof-schenna.html" style="display:block;color:inherit;">Taser Höhenweg fino all’Haashof, Schenna</a>
 <a href="/it/trails/aschbach-st-vigil-terrainkur-1.html" style="display:block;color:inherit;">Sentiero Terrainkur 1, da Aschbach a St. Vigil</a>
@@ -2392,6 +2390,12 @@
       });
       document.addEventListener('click', (e) => { if(areaWrap && !areaWrap.contains(e.target)) setAreaOpen(false); });
       document.addEventListener('keydown', (e) => { if(e.key === 'Escape') setAreaOpen(false); });
+    }
+    // The top bar's "All areas" picker on every other page links here as
+    // #area: the page opens with the Area chooser open.
+    if(window.location.hash === '#area' && areaBtn){
+      setAreaOpen(true);
+      if(areaBtn.scrollIntoView) areaBtn.scrollIntoView({ block:'center' });
     }
     if(filtersBtn){
       filtersBtn.addEventListener('click', () => setAreaOpen(false));

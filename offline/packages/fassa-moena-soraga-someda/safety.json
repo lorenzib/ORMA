@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "fassa-moena-soraga-someda",
-  "generatedAt": "2026-10-30T00:00:00Z",
+  "generatedAt": "2026-12-04T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -64,7 +64,7 @@
   "cautions": [
     "A flight of steps up to Someda at the start (the APT gives a pavement detour beside it).",
     "Mostly tarmac: village streets and farm lanes open to local traffic.",
-    "Hay meadows between Someda and Soraga Alta: keep to the lane.",
+    "In Moena the walk crosses the town centre on Piaz de Ramon and Strada de Cernadoi, a limited-traffic zone open around the clock only to residents, buses and emergency vehicles (source: Comune di Moena ZTL leaflet).",
     "Carry water even though water points are listed.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -80,7 +80,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-30",
+      "downloadedAt": "2026-12-04",
       "licence": "ODbL"
     }
   ],
@@ -88,6 +88,6 @@
     "Moena (Piaz de Ramon), the APT’s start": "Moena (Piaz de Ramon), partenza indicata dall'APT",
     "A flight of steps up to Someda at the start (the APT gives a pavement detour beside it).": "Una scalinata fino a Someda all'inizio (l'APT indica una deviazione sul marciapiede a fianco).",
     "Mostly tarmac: village streets and farm lanes open to local traffic.": "Per lo più asfalto: vie del paese e stradine agricole aperte al traffico locale.",
-    "Hay meadows between Someda and Soraga Alta: keep to the lane.": "Prati da fieno tra Someda e Soraga Alta: resta sulla stradina."
+    "In Moena the walk crosses the town centre on Piaz de Ramon and Strada de Cernadoi, a limited-traffic zone open around the clock only to residents, buses and emergency vehicles (source: Comune di Moena ZTL leaflet).": "A Moena la passeggiata attraversa il centro su Piaz de Ramon e Strada de Cernadoi, una zona a traffico limitato aperta giorno e notte solo a residenti, autobus e mezzi di soccorso (fonte: volantino ZTL del Comune di Moena)."
   }
 }
