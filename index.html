@@ -209,10 +209,13 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
       <a href="browse-trails.html" data-i18n="account.nav.browse">Trails</a>
       <a href="collections.html" data-i18n="account.nav.collections">Collections</a>
       <a href="safety-guide.html" data-i18n="account.nav.safety">Dog safety</a>
+      <a href="saved.html" data-i18n="saved.nav.saved">Saved</a>
       <a href="journal.html" data-i18n="account.nav.journal">My walks</a>
     </nav>
     <div class="li-top-spacer"></div>
     <div class="li-top-actions">
+      <!-- Record a walk: the one coloured button of the top bar (owner, 5 Dec). -->
+      <a class="topnav-record" href="walk.html" aria-label="Record a walk" data-i18n-aria-label="footer.record"><svg class="topbar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg><span class="topnav-record-label" data-i18n="footer.record">Record a walk</span></a>
       <!-- What's-new bell (design TopNav notifications) -->
       <div class="li-menuwrap" id="liBellWrap">
         <button type="button" id="liBellBtn" class="li-bell" aria-haspopup="true" aria-expanded="false" aria-label="What's new" data-i18n-aria-label="page.index.whatsNew">
@@ -230,7 +233,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <button type="button" id="liAccountBtn" class="li-account" aria-haspopup="true" aria-expanded="false">
           <span class="li-avatar" id="liAccountAvatar" aria-hidden="true"></span>
           <span class="li-account-name" id="liAccountName" data-i18n="account.yourDog">Your dog</span>
-          <span class="li-caret" aria-hidden="true">▾</span>
+          <span class="li-caret" aria-hidden="true"><svg class="topbar-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m7 10 5 5 5-5"/></svg></span>
         </button>
         <div class="li-menu li-account-menu" id="liAccountMenu" hidden>
           <div class="li-menu-kick" data-i18n="mobile.switchDog">Switch dog</div>
