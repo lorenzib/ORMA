@@ -119,7 +119,6 @@
     guestCta: document.getElementById('hpGuestCta'),
     guestCtaLabel: document.getElementById('hpGuestCtaLabel'),
     content: document.getElementById('hpContent'),
-    topWalks: document.getElementById('hpTopWalks'),
     wizard: document.getElementById('hpWizard'),
     wizBody: document.getElementById('hpWizBody'),
     wizStepLabel: document.getElementById('hpWizStepLabel'),
@@ -402,9 +401,9 @@
 
   // ---- weekly featured collection (rotating editorial catalogue) ----
   // The homepage features launch regions only: France, Switzerland and Austria
-  // are paused (owner, 4 Nov 2026), so their collections stay on the
-  // Collections page but don't take a week here.
-  var PAUSED_FEATURE_COUNTRIES = ['FR', 'CH', 'AT'];
+  // are paused (owner, 4 Nov 2026), and Germany too (owner, 4 Dec 2026), so
+  // their collections stay on the Collections page but don't take a week here.
+  var PAUSED_FEATURE_COUNTRIES = ['FR', 'CH', 'AT', 'DE'];
   function weeklyCollection() {
     var catalogue = window.DoloPawsCollections;
     var all = catalogue && typeof catalogue.all === 'function' ? catalogue.all() : [];
@@ -497,6 +496,39 @@
       el.guestSub.textContent = t('hp.guest.preview.sub', 'Add your own dog to tune every score to them.');
       el.guestCtaLabel.textContent = t('hp.guest.addDog', 'Add your dog');
     }
+  }
+
+  // One welcome (owner, 4 Dec 2026): with the guest's own dog known, the
+  // headline carries the dog's name and two links sit under the search; with
+  // no dog it is the plain "Where are we going today?". The guest strip, dog
+  // picker, filters and season chips no longer show on the photo.
+  function renderHero() {
+    var title = document.getElementById('hpHeroTitle');
+    var sub = document.getElementById('hpHeroSub');
+    var links = document.getElementById('hpHeroLinks');
+    if (!title || !sub || !links) return;
+    var own = state.dog === 'custom' && state.custom;
+    links.hidden = !own;
+    if (!own) {
+      title.setAttribute('data-i18n', 'hero.h1');
+      sub.setAttribute('data-i18n', 'hero.sub');
+      title.textContent = t('hero.h1', 'Where are we going today?');
+      sub.textContent = t('hero.sub', 'Walks are scored for a medium dog until you add yours.');
+      return;
+    }
+    var name = state.custom.meta.name;
+    var named = !!name && [yourDog(), 'Your dog', 'Il tuo cane'].indexOf(name) === -1;
+    var vars = { name: name };
+    // The page dictionary must not put the plain headline back.
+    title.removeAttribute('data-i18n');
+    sub.removeAttribute('data-i18n');
+    title.textContent = named ? t('hp.hero.dog.h1', 'Where is {name} walking today?', vars) : t('hero.h1', 'Where are we going today?');
+    sub.textContent = named ? t('hp.hero.dog.sub', 'Every walk is scored for {name}.', vars) : t('hp.hero.dog.sub.anon', 'Every walk is scored for your dog.');
+    var best = document.getElementById('hpHeroBest');
+    var change = document.getElementById('hpHeroChange');
+    best.textContent = named ? t('hp.hero.dog.best', 'See {name}’s best walks', vars) : t('hp.hero.dog.best.anon', 'See your dog’s best walks');
+    change.textContent = named ? t('hp.hero.dog.change', 'Not {name}? Change dog', vars) : t('hp.hero.dog.change.anon', 'Change dog');
+    change.setAttribute('href', (window.location.pathname.indexOf('/it/') === 0 ? '/it/' : '/') + '?dog=1');
   }
 
   // ---- live search suggestions ----
@@ -705,30 +737,97 @@
     '</button>';
   }
 
-  var HOW_CARDS = [
-    { title: tx('1 · We assess the trail'),
-      image: 'images/orma-how-assess.jpg?v=20260821-4',
-      image2x: 'images/orma-how-assess-1920.jpg?v=20260821-4',
-      focus: 'trail-marker',
-      alt: tx('A marked mountain trail crossing rocky alpine terrain'),
-      text: tx('We assess the mountain first: ground, effort, exposure, shade, water and access. The trail baseline is the same for every dog.') },
-    { title: tx('2 · You add your dog'),
-      image: 'images/orma-how-add-dog.jpg?v=20260821-1',
-      image2x: 'images/orma-how-add-dog-1920.jpg?v=20260821-1',
-      focus: 'dog',
-      alt: tx('A dog standing on a forest trail in the mountains'),
-      text: tx('Your dog’s fitness, life stage, health and build set comfortable limits. Anything you leave blank doesn’t count for or against a trail.') },
-    { title: tx('3 · We explain the match'),
-      image: 'images/orma-how-match.jpg?v=20260821-4',
-      image2x: 'images/orma-how-match-1920.jpg?v=20260821-4',
-      focus: 'walking-pair',
-      alt: tx('A dog and human walking together on a Dolomites trail'),
-      text: tx('We compare the route with those limits, then show the match score, the cautions that matter and why they matter.') },
+  // How ORMA works, in three lines (owner, 4 Dec 2026: the guest homepage is
+  // ideas first, so this is a short reminder with a link to the full method).
+  var HOW_STEPS = [
+    { title: tx('We assess the trail'), text: tx('Ground, climb, shade, water and access: the same for every dog.') },
+    { title: tx('You add your dog'), text: tx('Size, age, fitness and health set comfortable limits.') },
+    { title: tx('We explain the match'), text: tx('A score, the cautions that matter, and why.') },
   ];
 
-  // The phone layout, as the homepage's CSS draws it (700 px and under).
-  function phoneLayout() {
-    return !!(window.matchMedia && window.matchMedia('(max-width: 700px)').matches);
+  // ---- ideas for this week (owner, 4 Dec 2026) ----
+  // Up to four picture tiles right under the welcome: the collections that
+  // suit this month, then the season's themes from seasonal-chips.js, then
+  // two ideas that fit any week. Each opens its own list of walks.
+  //
+  // Nothing on the page is shown twice (owner, 5 Dec 2026: "this is
+  // repetitive"): a tile is never the theme of the collection featured below
+  // it, and never uses a photograph a featured walk or another tile uses.
+  var IDEA_FILTERS = ['query', 'theme', 'shade', 'dist', 'terrain', 'searched'];
+  function withChip(chip, work) {
+    var keep = {};
+    IDEA_FILTERS.forEach(function (k) { keep[k] = state[k]; });
+    applyChip(chip);
+    if (chip.dist) state.dist = chip.dist;
+    if (chip.terrain) state.terrain = chip.terrain;
+    var out = work();
+    IDEA_FILTERS.forEach(function (k) { state[k] = keep[k]; });
+    return out;
+  }
+  // "We stay in nature" (owner, 5 Dec 2026): a tile's cover is a landscape,
+  // not a village street or a car park, and no data says which photograph is
+  // which. So each idea names the walks whose photograph is a landscape, in
+  // order; the first that is in the idea's list this month and not already on
+  // the page is used. An idea with none of these falls back to its
+  // best-matching walk's photograph.
+  var IDEA_COVERS = {
+    'below-snow': ['osm-14058492', 'osm-15791408', 'osm-11774783', 'osm-12150790'],
+    lakes: ['paganella-giro-del-lago-di-molveno', 'cembra-lago-santo', 'osm-12363235', 'lago-carezza', 'osm-19974724'],
+    u5: ['osm-2179746', 'osm-11774783', 'osm-12150790', 'osm-3202880'],
+    soft: ['paganella-andalo-tana-ermellino', 'osm-12150790', 'osm-11774783', 'cembra-lago-lases-buse-giaz'],
+  };
+  function weeklyIdeas(featuredCollection, featuredWalks) {
+    var ideas = [];
+    var used = {};
+    (featuredWalks || []).forEach(function (entry) { if (entry.t.imageIcon) used[entry.t.imageIcon] = true; });
+    var catalogue = window.DoloPawsCollections;
+    var month = new Date().getMonth() + 1;
+    var collections = catalogue && typeof catalogue.all === 'function' ? catalogue.all() : [];
+    collections.forEach(function (c) {
+      if (PAUSED_FEATURE_COUNTRIES.indexOf(c.countryCode) !== -1 || !c.coverImage || used[c.coverImage]) return;
+      if (featuredCollection && c.id === featuredCollection.id) return;
+      if (typeof catalogue.fitsMonth === 'function' && !catalogue.fitsMonth(c, month)) return;
+      used[c.coverImage] = true;
+      ideas.push({ title: c.title, image: c.coverImage, count: Array.isArray(c.trailIds) ? c.trailIds.length : 0,
+        href: 'collections.html?collection=' + encodeURIComponent(c.id) });
+    });
+    // The season's chips, then lake walks, short walks and easy walks, so
+    // there are four ideas in most weeks.
+    var seasonal = seasonChips.chips.slice();
+    var chipsApi = window.OrmaSeasonalChips;
+    if (chipsApi && !seasonal.some(function (chip) { return chip.theme === 'lakes'; })) {
+      seasonal.push({ theme: 'lakes', text: chipsApi.themeLabel('lakes') });
+    }
+    seasonal.push({ dist: 'u5', text: t('hp.filters.under5', 'Under 5 km') });
+    seasonal.push({ terrain: 'soft', text: tx('Easy walks') });
+    seasonal.forEach(function (chip) {
+      // The collection featured below is this theme already.
+      if (chip.theme && featuredCollection && chip.theme === featuredCollection.id) return;
+      // The same walks the tile opens, counted the way the Trails page does.
+      var matching = withChip(chip, rankedList);
+      if (matching.length < 3) return;
+      var withPhoto = matching.filter(function (e) { return e.t.imageIcon && !used[e.t.imageIcon]; });
+      var wanted = IDEA_COVERS[chip.theme || chip.dist || chip.terrain || chip.query] || [];
+      var named = wanted.map(function (id) {
+        return withPhoto.filter(function (e) { return e.t.id === id; })[0];
+      }).filter(Boolean)[0];
+      // A place (Alpe di Siusi) is a tile only with a named landscape: its
+      // best-matching walks are often photographed in the village.
+      var cover = named || (chip.query ? null : withPhoto[0]);
+      if (!cover) return;
+      used[cover.t.imageIcon] = true;
+      ideas.push({ title: chip.text, image: responsiveThumbs[cover.t.imageIcon] || cover.t.imageIcon,
+        count: matching.length, href: withChip(chip, browseHref) });
+    });
+    // Two across on a phone, so an even number: four, or two.
+    return ideas.slice(0, ideas.length >= 4 ? 4 : (ideas.length >= 2 ? 2 : 0));
+  }
+  function ideaHtml(idea) {
+    return '<a class="hp-idea" href="' + esc(idea.href) + '">' +
+      '<span class="hp-idea-photo"><img src="' + esc(idea.image) + '" alt="" loading="lazy" decoding="async"></span>' +
+      '<span class="hp-idea-body"><span class="hp-idea-title">' + esc(idea.title) + '</span>' +
+      (idea.count ? '<span class="hp-idea-count">' + esc(countText(idea.count)) + '</span>' : '') +
+      '</span></a>';
   }
 
   function renderContent() {
@@ -745,7 +844,6 @@
           '<p>' + esc(tr('hp.results.emptyHint', 'Try widening your distance or clearing a filter.')) + '</p>' +
           '<button type="button" class="hp-search-btn" data-action="reset">' + esc(tr('hp.sug.reset', 'Reset filters')) + '</button></div>';
       }
-      if (el.topWalks) { el.topWalks.innerHTML = ''; el.topWalks.hidden = true; }
       el.content.innerHTML =
         '<div class="hp-results-head"><div><div class="hp-results-title">' + title + '</div>' +
         '<div class="hp-results-sub">' + sub + '</div></div>' +
@@ -774,27 +872,16 @@
           ? tx('Browsing with {name}, with trails ranked for them.', { name: dogMeta().name })
           : tx('Previewing as {name}, with trails ranked for them.', { name: dogMeta().name }));
       var featProfileCta = state.dog === 'custom' ? tx('Save profile →') : tx('Create your dog\'s profile →');
-      var how = HOW_CARDS.map(function (c) {
-        var text = c.text || tx('We map and review each published trail for route shape, terrain, climb, shade, water, access and hazards.');
-        return '<div class="hp-howcard">' +
-          '<div class="hp-howcard-media"><img class="hp-howcard-image hp-howcard-image--' + c.focus + '" src="' + c.image + '" srcset="' + c.image + ' 1x, ' + c.image2x + ' 2x" alt="' + esc(c.alt) + '" loading="lazy" decoding="async" width="960" height="600"></div>' +
-          '<div class="hp-howcard-copy"><div class="hp-howcard-title">' + esc(c.title) + '</div>' +
-          '<p>' + esc(text) + '</p></div></div>';
-      }).join('');
-      el.content.innerHTML =
-        '<section class="hp-mission" aria-labelledby="hpMissionTitle">' +
-          '<div class="hp-mission-copy"><div class="hp-mission-kick">' + esc(t('hp.mission.kick', 'Our mission')) + '</div>' +
-          '<h2 id="hpMissionTitle">' + esc(t('hp.mission.title', 'The route must adapt to the dog, never the other way around.')) + '</h2>' +
-          '<p>' + esc(t('hp.mission.copy', 'Every dog moves differently. ORMA helps you choose trails with their needs, pace and limits in mind.')) + '</p></div>' +
-          '<blockquote class="hp-mission-quote"><p>' + esc(t('hp.mission.quote', '“A walk is never just a walk when shared with a dog. It is an act of partnership, curiosity, and joy.”')) + '</p><cite>' + esc(t('hp.mission.cite', '– ORMA Team')) + '</cite></blockquote>' +
-        '</section>' +
-        '<section class="hp-how" aria-labelledby="hpHowTitle">' +
-          '<div class="hp-section-head"><div><div class="hp-kick">' + esc(tx('How ORMA works')) + '</div>' +
-          '<h2 class="hp-how-h2" id="hpHowTitle">' + esc(tx('How trail evidence becomes practical guidance for your dog')) + '</h2>' +
-          '<p class="hp-how-sub">' + esc(tx('We assess the trail first, then compare its terrain and conditions with your dog’s needs to explain the match.')) + '</p></div></div>' +
-          '<div class="hp-how-grid">' + how + '</div>' +
-          '<a class="hp-how-link" href="how-scoring-works.html">' + esc(tx('See how ORMA assesses a trail →')) + '</a>' +
-        '</section>';
+      var ideas = weeklyIdeas(collection, feat);
+      var ideasHtml = ideas.length
+        ? '<section class="hp-ideas" aria-labelledby="hpIdeasTitle">' +
+            '<div class="hp-coll-head"><div>' +
+              '<div class="hp-kick hp-kick-left">' + esc(seasonChips.label || tx('Ideas')) + '</div>' +
+              '<h2 class="hp-feat-h2" id="hpIdeasTitle">' + esc(tx('Ideas for this week')) + '</h2></div>' +
+              '<a class="hp-how-link hp-ideas-all" href="collections.html">' + esc(tx('All collections →')) + '</a></div>' +
+            '<div class="hp-ideas-grid">' + ideas.map(ideaHtml).join('') + '</div>' +
+          '</section>'
+        : '';
       var featuredHtml =
         '<section class="hp-featured" aria-labelledby="hpFeaturedTitle">' +
           '<div class="hp-coll-head"><div>' +
@@ -805,17 +892,27 @@
           '<div class="hp-coll-grid">' + feat.map(ccardHtml).join('') + '</div>' +
           '<a class="hp-how-link hp-featured-collection-cta" href="' + featCollectionHref + '">' + esc(featCollectionCta) + '</a>' +
         '</section>';
-      // Audit 12: on a phone the week's walks sit above the map, so the first
-      // screen shows walks; elsewhere they stay at the end of the page.
-      var walksFirst = !!(el.topWalks && phoneLayout());
-      if (walksFirst) {
-        el.topWalks.innerHTML = featuredHtml;
-        el.topWalks.hidden = false;
-      } else if (el.topWalks) {
-        el.topWalks.innerHTML = '';
-        el.topWalks.hidden = true;
-      }
-      if (!walksFirst) el.content.insertAdjacentHTML('beforeend', featuredHtml);
+      // The map is one tap away on the Trails page; the homepage no longer
+      // loads a live map for guests (owner, 4 Dec 2026).
+      var colours = (window.ORMAMapStyle && window.ORMAMapStyle.MATCH_COLOURS) || {};
+      var mapHtml =
+        '<a class="hp-mapcard" href="browse-trails.html#map">' +
+          '<span class="hp-mapcard-dots" aria-hidden="true">' + ['good', 'fair', 'poor'].map(function (fit) {
+            return '<i data-fit="' + fit + '"' + (colours[fit] ? ' style="background:' + esc(colours[fit]) + '"' : '') + '></i>';
+          }).join('') + '</span>' +
+          '<span class="hp-mapcard-copy"><strong>' + esc(t('hp.map.title', 'Every walk, coloured for your dog')) + '</strong>' +
+          '<span class="hp-mapcard-go">' + esc(tx('See the map →')) + '</span></span>' +
+        '</a>';
+      var stepsHtml =
+        '<section class="hp-steps" aria-labelledby="hpHowTitle">' +
+          '<h2 class="hp-steps-h2" id="hpHowTitle">' + esc(tx('How ORMA works')) + '</h2>' +
+          '<ol class="hp-steps-list">' + HOW_STEPS.map(function (step) {
+            return '<li><strong>' + esc(step.title) + '</strong><span>' + esc(step.text) + '</span></li>';
+          }).join('') + '</ol>' +
+          '<a class="hp-how-link" href="how-scoring-works.html">' + esc(tx('See how ORMA assesses a trail →')) + '</a>' +
+        '</section>';
+      // Ideas first: tiles, the week's walks, the map, then how it works.
+      el.content.innerHTML = ideasHtml + featuredHtml + mapHtml + stepsHtml;
     }
   }
 
@@ -841,46 +938,15 @@
     }
   }
 
-  // ---- the map: every walk, for guests too (owner, 28 Nov 2026) ----
-  // The Trails page's map (browse-map.js), coloured for the dog being
-  // previewed and narrowed by the same filters as the list. It is created
-  // once and only redrawn, so changing dog or filter keeps the view.
-  var guestMap = null;
-
-  function setupMap() {
-    if (guestMap || !window.DoloPawsBrowseMap || !document.getElementById('hpMap')) return;
-    guestMap = window.DoloPawsBrowseMap.create({
-      containerId: 'hpMap',
-      expandButtonId: 'hpMapExpandBtn',
-      drawLinkIds: ['hpMapDrawBtn'],
-      scoreFor: scoreOf,
-      verdictFor: verdictOf,
-      subjectLabel: subjectLabel,
-    });
-  }
-
-  function renderMap() {
-    if (!guestMap) return;
-    var keyTitle = document.getElementById('hpMapKeyTitle');
-    if (keyTitle) keyTitle.textContent = subjectLabel();
-    if (window.OrmaMatchVerdict) root.querySelectorAll('#hpMapKey [data-category]').forEach(function (label) {
-      label.textContent = window.OrmaMatchVerdict.categoryLabel(label.dataset.category, window.t);
-    });
-    if (window.ORMAMapStyle) root.querySelectorAll('#hpMapKey .browse-map-key__dot[data-fit]').forEach(function (dot) {
-      dot.style.background = window.ORMAMapStyle.MATCH_COLOURS[dot.dataset.fit] || '';
-    });
-    guestMap.update(rankedList().map(function (entry) { return entry.t; }), { fit: false });
-  }
-
   function renderAll() {
     renderDogPill();
     renderDogMenu();
     renderFiltersPanel();
     renderFiltersButton();
     renderGuestBar();
+    renderHero();
     renderSuggest();
     renderContent();
-    renderMap();
   }
 
   function resetFilters() {
@@ -1251,15 +1317,6 @@
       }
     };
     el.content.addEventListener('click', onContentClick);
-    if (el.topWalks) el.topWalks.addEventListener('click', onContentClick);
-    // Turning a phone or resizing a window across 700 px moves the walks.
-    if (window.matchMedia) {
-      var phoneQuery = window.matchMedia('(max-width: 700px)');
-      var onLayout = function () { if (!state.searched) renderContent(); };
-      if (phoneQuery.addEventListener) phoneQuery.addEventListener('change', onLayout);
-      else if (phoneQuery.addListener) phoneQuery.addListener(onLayout);
-    }
-
     el.guestCta.addEventListener('click', function () {
       if (state.dog === 'custom') window.location.href = 'browse-trails.html';
       else openWizard();
@@ -1301,7 +1358,6 @@
     if (!ready()) return;
     setupStatic();
     bind();
-    setupMap();
     // search-early.js may have been answering the box while the walks loaded;
     // take over from it with whatever has been typed so far.
     window.ORMA_FULL_SEARCH_READY = true;

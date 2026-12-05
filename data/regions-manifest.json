@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:24:58.779Z",
+  "generatedAt": "2026-12-04T23:21:11.046Z",
   "regions": {
     "dolomites": {
       "trailCount": 467,
-      "trails": "data/regions/dolomites-trails.js?v=9f73e4da443a",
+      "trails": "data/regions/dolomites-trails.js?v=25a07d3c5dd2",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -213,11 +213,11 @@
         "trecime-lago-di-braies-malga-foresta": "data/trail-details/trecime-lago-di-braies-malga-foresta.js?v=94092720131c",
         "fassa-borgo-di-tamion": "data/trail-details/fassa-borgo-di-tamion.js?v=2b399889c3bf",
         "fassa-da-alba-a-penia": "data/trail-details/fassa-da-alba-a-penia.js?v=83cd8ef4922e",
-        "fassa-val-freida": "data/trail-details/fassa-val-freida.js?v=4cc5746d9504",
-        "fassa-moena-soraga-acqua": "data/trail-details/fassa-moena-soraga-acqua.js?v=63b040430224",
+        "fassa-val-freida": "data/trail-details/fassa-val-freida.js?v=00c46704b47a",
+        "fassa-moena-soraga-acqua": "data/trail-details/fassa-moena-soraga-acqua.js?v=44b5fbf5a7a7",
         "fassa-dipinti-del-giotto": "data/trail-details/fassa-dipinti-del-giotto.js?v=18fad65e1fb8",
         "fassa-ciajeole-malga-roncac": "data/trail-details/fassa-ciajeole-malga-roncac.js?v=4626c802ea3b",
-        "fassa-moena-soraga-someda": "data/trail-details/fassa-moena-soraga-someda.js?v=70488bdb2756",
+        "fassa-moena-soraga-someda": "data/trail-details/fassa-moena-soraga-someda.js?v=cc5086d52027",
         "giudicarie-tione-bolbeno-madonna-del-lares": "data/trail-details/giudicarie-tione-bolbeno-madonna-del-lares.js?v=d2207c4e157d",
         "giudicarie-san-martino-bosco-scolpito": "data/trail-details/giudicarie-san-martino-bosco-scolpito.js?v=c3fe48b6d170",
         "valdisole-fazzon-lago-dei-caprioli": "data/trail-details/valdisole-fazzon-lago-dei-caprioli.js?v=08ecd8cf849e",
@@ -348,7 +348,7 @@
         "trecime-moso-monte-arnese": "data/trail-details/trecime-moso-monte-arnese.js?v=8d51b7a00c8b",
         "winter-voels-voelser-weiher": "data/trail-details/winter-voels-voelser-weiher.js?v=4fb51fcc2690",
         "winter-pozza-canto-acqua": "data/trail-details/winter-pozza-canto-acqua.js?v=7c5f717b4bf4",
-        "winter-steinegg-osservatorio": "data/trail-details/winter-steinegg-osservatorio.js?v=90f45d39ace1",
+        "winter-steinegg-osservatorio": "data/trail-details/winter-steinegg-osservatorio.js?v=6bf4fd90a30a",
         "cortina-zumeles-val-padeon": "data/trail-details/cortina-zumeles-val-padeon.js?v=ccd18d6228d1",
         "cortina-anello-dei-tre-rifugi": "data/trail-details/cortina-anello-dei-tre-rifugi.js?v=71d9b3c8405b",
         "cortina-forcella-lerosa": "data/trail-details/cortina-forcella-lerosa.js?v=25024cbcb71b",
@@ -791,8 +791,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 51,
-      "trails": "data/regions/tyrol-trails.js?v=25cf110dde2f",
+      "trailCount": 52,
+      "trails": "data/regions/tyrol-trails.js?v=875fd01512f0",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -844,16 +844,26 @@
         "villach-warmbad-archaeology-trail": "data/trail-details/villach-warmbad-archaeology-trail.js?v=f6e538f76bfc",
         "seefeld-w30-winterwanderung-friedensweg": "data/trail-details/seefeld-w30-winterwanderung-friedensweg.js?v=239de4ef3991",
         "seefeld-rundwanderung-wildmoos-lottenseehuette": "data/trail-details/seefeld-rundwanderung-wildmoos-lottenseehuette.js?v=d2ae962ba76e",
-        "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "data/trail-details/seefeld-rundwanderung-aussichtsplattform-brunschkopf.js?v=a537bb9483ad"
+        "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "data/trail-details/seefeld-rundwanderung-aussichtsplattform-brunschkopf.js?v=a537bb9483ad",
+        "seeboden-sueduferweg": "data/trail-details/seeboden-sueduferweg.js?v=5212ac7ed874"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
       "dogRoutes": "dog-friendly-routes.geojson",
       "optional": []
     },
+    "bavaria": {
+      "trailCount": 0,
+      "trails": "data/regions/bavaria-trails.js?v=5c23f1a8921e",
+      "details": {},
+      "water": "data/regions/bavaria-water.geojson",
+      "hutsBars": "data/regions/bavaria-huts-bars.geojson",
+      "dogRoutes": "dog-friendly-routes.geojson",
+      "optional": []
+    },
     "switzerland": {
-      "trailCount": 60,
-      "trails": "data/regions/switzerland-trails.js?v=f8b4c4d8d4fb",
+      "trailCount": 63,
+      "trails": "data/regions/switzerland-trails.js?v=1aaebfba4bb7",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=fd2ed5887e82",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=b6df69008cd3",
@@ -914,7 +924,10 @@
         "interlaken-schwanden-blueme-loop": "data/trail-details/interlaken-schwanden-blueme-loop.js?v=007de2bf0bf4",
         "interlaken-axalp-woodcarvers-trail": "data/trail-details/interlaken-axalp-woodcarvers-trail.js?v=590c9acfd15a",
         "heidiland-wangs-pfarrer-kuenzle": "data/trail-details/heidiland-wangs-pfarrer-kuenzle.js?v=716825756ede",
-        "heidiland-sargans-mels-wine-route": "data/trail-details/heidiland-sargans-mels-wine-route.js?v=76743a458a99"
+        "heidiland-sargans-mels-wine-route": "data/trail-details/heidiland-sargans-mels-wine-route.js?v=76743a458a99",
+        "anniviers-st-luc-chandolin-sentier-historique": "data/trail-details/anniviers-st-luc-chandolin-sentier-historique.js?v=826c1fbdcae0",
+        "anniviers-chandolin-lac-noir-illsee": "data/trail-details/anniviers-chandolin-lac-noir-illsee.js?v=5834dfbb88b4",
+        "anniviers-grimentz-giro-di-roua": "data/trail-details/anniviers-grimentz-giro-di-roua.js?v=82057076a370"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -1672,6 +1685,7 @@
     "seefeld-w30-winterwanderung-friedensweg": "tyrol",
     "seefeld-rundwanderung-wildmoos-lottenseehuette": "tyrol",
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "tyrol",
+    "seeboden-sueduferweg": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -1731,7 +1745,10 @@
     "interlaken-schwanden-blueme-loop": "switzerland",
     "interlaken-axalp-woodcarvers-trail": "switzerland",
     "heidiland-wangs-pfarrer-kuenzle": "switzerland",
-    "heidiland-sargans-mels-wine-route": "switzerland"
+    "heidiland-sargans-mels-wine-route": "switzerland",
+    "anniviers-st-luc-chandolin-sentier-historique": "switzerland",
+    "anniviers-chandolin-lac-noir-illsee": "switzerland",
+    "anniviers-grimentz-giro-di-roua": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -2542,6 +2559,10 @@
     "seefeld-w30-winterwanderung-friedensweg": "w30-winterwanderung-friedensweg",
     "seefeld-rundwanderung-wildmoos-lottenseehuette": "rundwanderung-wildmoos-lottenseehuette",
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "rundwanderung-aussichtsplattform-brunschkopf-moesern",
+    "anniviers-st-luc-chandolin-sentier-historique": "st-luc-to-chandolin-historic-trail-and-back",
+    "anniviers-chandolin-lac-noir-illsee": "chandolin-lac-noir-illsee-loop",
+    "anniviers-grimentz-giro-di-roua": "grimentz-roua-round",
+    "seeboden-sueduferweg": "sueduferweg-millstaetter-see",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3353,6 +3374,10 @@
     "w30-winterwanderung-friedensweg": "seefeld-w30-winterwanderung-friedensweg",
     "rundwanderung-wildmoos-lottenseehuette": "seefeld-rundwanderung-wildmoos-lottenseehuette",
     "rundwanderung-aussichtsplattform-brunschkopf-moesern": "seefeld-rundwanderung-aussichtsplattform-brunschkopf",
+    "st-luc-to-chandolin-historic-trail-and-back": "anniviers-st-luc-chandolin-sentier-historique",
+    "chandolin-lac-noir-illsee-loop": "anniviers-chandolin-lac-noir-illsee",
+    "grimentz-roua-round": "anniviers-grimentz-giro-di-roua",
+    "sueduferweg-millstaetter-see": "seeboden-sueduferweg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

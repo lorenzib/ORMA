@@ -74,17 +74,21 @@ describe('guest homepage editorial structure', () => {
     expect(browse).not.toContain('hp-guestbar--homepage');
   });
 
-  test('orders mission, method, and weekly feature as one page story', () => {
+  // Ideas first (owner, 4 Dec 2026): tiles, the week's walks, the map card,
+  // then how ORMA works in three lines. The mission block is gone.
+  test('orders ideas, weekly feature, map card and method as one short page', () => {
     const controller = read('homepage-search.js');
-    const mission = controller.indexOf('<section class="hp-mission"');
-    const method = controller.indexOf('<section class="hp-how"');
+    const ideas = controller.indexOf('<section class="hp-ideas"');
     const featured = controller.indexOf('<section class="hp-featured"');
+    const map = controller.indexOf('<a class="hp-mapcard"');
+    const method = controller.indexOf('<section class="hp-steps"');
 
-    expect(mission).toBeGreaterThan(-1);
-    expect(method).toBeGreaterThan(mission);
-    expect(featured).toBeGreaterThan(method);
-    expect(controller).toContain('The route must adapt to the dog, never the other way around.');
-    expect(controller).toContain('– ORMA Team');
+    expect(ideas).toBeGreaterThan(-1);
+    expect(featured).toBeGreaterThan(ideas);
+    expect(map).toBeGreaterThan(featured);
+    expect(method).toBeGreaterThan(map);
+    expect(controller).toContain('el.content.innerHTML = ideasHtml + featuredHtml + mapHtml + stepsHtml;');
+    expect(controller).not.toContain('hp-mission');
   });
 
   test('rotates the weekly feature through the editorial Collections catalogue', () => {
@@ -100,15 +104,9 @@ describe('guest homepage editorial structure', () => {
     expect(controller).not.toContain('var THEMES');
   });
 
-  test('keeps the mission quote inside the mission instead of a detached footer block', () => {
-    expect(read('homepage-search.js')).toContain('class="hp-mission-quote"');
-    expect(read('index.html')).not.toContain('class="wrap hp-quote"');
-  });
-
   test('does not present a regional trail count as the whole catalogue', () => {
     expect(read('index.html')).not.toContain('hpAnnounce');
     expect(read('homepage-search.js')).not.toContain('announceCount');
-    expect(read('homepage-search.js')).toContain('each published trail');
   });
 
   test('homepage trail cards are the one shared trail card', () => {
@@ -129,36 +127,26 @@ describe('guest homepage editorial structure', () => {
     expect(css).not.toContain('.hp-ccard-match');
   });
 
-  test('keeps the method cards on the same three-column rhythm as featured trails', () => {
+  test('explains the method in three short lines, without pictures', () => {
     const css = read('homepage-editorial.css');
     const js = read('homepage-search.js');
 
-    expect(css).toContain('.hp-how-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:16px;}');
-    expect(css).toContain('.hp-howcard{display:flex;flex-direction:column;width:100%;min-width:0;height:100%');
-    expect(css).toContain('.hp-howcard-media{position:relative;flex:0 0 178px;height:178px;');
-    expect(css).not.toContain('mix-blend-mode:soft-light');
-    expect(js).toContain('orma-how-assess-1920.jpg');
-    expect(js).toContain('orma-how-add-dog-1920.jpg');
-    expect(js).toContain('orma-how-match-1920.jpg');
-    expect(js).toContain("focus: 'trail-marker'");
-    expect(js).toContain("focus: 'dog'");
-    expect(js).toContain("focus: 'walking-pair'");
-    expect(css).toContain('.hp-howcard-image--trail-marker{object-position:62% 100%;}');
-    expect(css).toContain('.hp-howcard-image--dog{object-position:58% 28%;}');
-    expect(css).toContain('.hp-howcard-image--walking-pair{object-position:58% 55%;}');
-    expect(js).toContain('width="960" height="600"');
-    expect(js).toContain('How trail evidence becomes practical guidance for your dog');
-    expect(js).toContain('We assess the trail first, then compare its terrain and conditions with your dog’s needs to explain the match.');
-    expect(css).toContain('.hp-how-h2{font-size:clamp(21px,2.35vw,30px);line-height:1.15;white-space:nowrap;}');
+    expect(js).toContain("tx('We assess the trail')");
+    expect(js).toContain("tx('You add your dog')");
+    expect(js).toContain("tx('We explain the match')");
+    expect(js).toContain('href="how-scoring-works.html"');
+    expect(js).not.toContain('orma-how-assess');
+    expect(js).not.toContain('hp-howcard');
+    expect(css).toContain('.hp-steps-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));');
+    expect(css).not.toContain('.hp-howcard');
     expect(css).toContain('.hp-coll-profile-cta{width:auto;min-height:36px;');
-    expect(css).toContain('filter:saturate(1.14) contrast(1.05) brightness(1.03);');
   });
 
   test('uses the shared wider website canvas', () => {
     const css = read('homepage-editorial.css');
     expect(css).toContain('.hp-content{max-width:1440px;padding:50px clamp(28px,4vw,52px) 44px;}');
-    expect(read('index.html')).toContain('homepage-editorial.css?v=20261204-21');
-    expect(read('index.html')).toContain('homepage-search.js?v=20261203-12');
+    expect(read('index.html')).toContain('homepage-editorial.css?v=20261204-24');
+    expect(read('index.html')).toContain('homepage-search.js?v=20261204-45');
   });
   test('opens the phone filters as a full panel along the bottom, not a squashed drop-down', () => {
     const css = read('homepage-editorial.css');

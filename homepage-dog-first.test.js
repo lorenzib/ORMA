@@ -27,8 +27,8 @@ beforeEach(() => window.localStorage.clear());
 describe('homepage dog first', () => {
   test('the first screen asks the name in the owner\'s words', () => {
     setup();
-    expect(document.querySelector('#hpDfNameStep h1').textContent).toBe('What\'s your dog\'s name?');
-    expect(document.querySelector('.hp-df-sub').textContent).toBe('Then we\'ll show you their best walks.');
+    expect(document.querySelector('#hpDfNameStep h1').textContent).toBe('Who\'s coming on the walk today?');
+    expect(document.querySelector('.hp-df-sub').textContent).toBe('Tell us your dog\'s name and we\'ll show you their best walks.');
     expect(document.querySelector('#hpDfNameStep [type="submit"]').textContent).toBe('Show me walks');
     expect(document.getElementById('hpDfSearch').textContent).toBe('Or search a place');
   });
@@ -39,7 +39,7 @@ describe('homepage dog first', () => {
     document.getElementById('hpDfNameStep').dispatchEvent(new Event('submit', { cancelable:true }));
     expect(document.getElementById('hpDfNameStep').hidden).toBe(true);
     expect(document.getElementById('hpDfAboutStep').hidden).toBe(false);
-    expect(document.getElementById('hpDfHello').textContent).toBe('Nice to meet you, Teo');
+    expect(document.getElementById('hpDfHello').textContent).toBe('Great, Teo’s coming!');
     expect(document.getElementById('hpDfSizeQ').textContent).toBe('What size is Teo?');
     expect(document.getElementById('hpDfAgeQ').textContent).toBe('And Teo’s age?');
     expect(document.getElementById('hpDfShow').textContent).toBe('Show Teo’s walks');
@@ -63,7 +63,7 @@ describe('homepage dog first', () => {
   test('with no name it says "your dog" and stores a medium adult', () => {
     setup();
     document.getElementById('hpDfNameStep').dispatchEvent(new Event('submit', { cancelable:true }));
-    expect(document.getElementById('hpDfHello').textContent).toBe('Nice to meet you');
+    expect(document.getElementById('hpDfHello').textContent).toBe('Great, let’s go!');
     expect(document.getElementById('hpDfSizeQ').textContent).toBe('What size is your dog?');
     const spy = jest.spyOn(console, 'error').mockImplementation(() => {});
     document.getElementById('hpDfAboutStep').dispatchEvent(new Event('submit', { cancelable:true }));
@@ -84,5 +84,40 @@ describe('homepage dog first', () => {
     const gate = html.slice(html.indexOf('/* Decide before the first paint'), html.indexOf('</script>', html.indexOf('/* Decide before the first paint')));
     expect(gate).toContain("!hasDog&&!member");
     expect(gate).toContain("p.get('dog')==='1'");
+  });
+
+  // 4 Dec 2026: a guest who already had a dog saw both welcomes stacked,
+  // because display:flex beat the hidden attribute.
+  test('the hidden dog-first welcome really is hidden', () => {
+    const fs = require('fs');
+    const path = require('path');
+    const css = fs.readFileSync(path.join(__dirname, 'homepage-editorial.css'), 'utf8');
+    expect(css).toContain('.hp-dogfirst[hidden]{display:none;}');
+    expect(css.indexOf('.hp-dogfirst[hidden]{display:none;}')).toBeGreaterThan(css.indexOf('.hp-dogfirst{width:100%;'));
+  });
+
+  // One welcome (owner, 4 Dec 2026): a guest whose dog is known gets the dog's
+  // name in the headline, one field, one button and two links. No guest strip,
+  // dog picker, filters or season chips on the photo.
+  test('a known dog gets one welcome with its name, in both languages', () => {
+    const fs = require('fs');
+    const path = require('path');
+    const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
+    const page = read('index.html');
+    const controller = read('homepage-search.js');
+    const css = read('homepage-editorial.css');
+    const words = read('i18n.js');
+    expect(page).toContain('<h1 id="hpHeroTitle" data-i18n="hero.h1">');
+    expect(page).toContain('<p class="hp-hero-links" id="hpHeroLinks" hidden>');
+    expect(read('it/index.html')).toContain('id="hpHeroLinks"');
+    expect(controller).toContain("t('hp.hero.dog.h1', 'Where is {name} walking today?', vars)");
+    expect(controller).toMatch(/renderGuestBar\(\);\s*renderHero\(\);/);
+    for (const key of ['hp.hero.dog.h1', 'hp.hero.dog.sub', 'hp.hero.dog.sub.anon', 'hp.hero.dog.best', 'hp.hero.dog.best.anon', 'hp.hero.dog.change', 'hp.hero.dog.change.anon']) {
+      expect(words.split(`'${key}':`).length).toBe(3);
+    }
+    expect(css).toMatch(/#newCustomerHomepage \.hp-guestbar--homepage,\s*#newCustomerHomepage \.hp-search-row > \.hp-menuwrap,\s*#newCustomerHomepage \.hp-filt-wrap,\s*#newCustomerHomepage \.hp-popular\{display:none;\}/);
+    // The search card must not show through the dog-first question.
+    expect(css).toContain('#newCustomerHomepage:not(.hp--dogfirst) .hp-searchcard{display:flex;');
+    expect(css).toContain('.hp-hero-links[hidden]{display:none;}');
   });
 });
