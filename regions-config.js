@@ -297,7 +297,7 @@
     // Dolomites lake-loops collection, and a collection holds one region.
     ['Barcis', 46.1908, 12.5605, 'Valcellina – Piancavallo', 'dolomites', 'pordenone'],
     ['Piancavallo', 46.1060, 12.5230, 'Valcellina – Piancavallo', 'dolomites', 'pordenone'],
-    // ---- Tyrol & Carinthia (Austria) ----
+    // ---- Austrian Alps (Austria: Tyrol, Carinthia, Salzburg) ----
     ['Lienz', 46.8299, 12.7681, 'Lienz – Lienz Dolomites', 'tyrol', 'osttirol'],
     ['Tristach', 46.8171, 12.7881, 'Lienz – Lienz Dolomites', 'tyrol', 'osttirol'],
     ['Dölsach', 46.8257, 12.8410, 'Lienz – Lienz Dolomites', 'tyrol', 'osttirol'],
@@ -346,6 +346,8 @@
     // Katschberghöhe straddles the Carinthia–Salzburg border; the pass village is
     // in Rennweg am Katschberg (Carinthia), the slopes north of it in the Lungau.
     ['Katschberghöhe', 47.0581, 13.6144, 'Katschberg', 'tyrol', 'spittal'],
+    // Salzburg's Lungau (owner, 5 Dec 2026: Lungau rows go under the Austrian Alps region).
+    ['St. Michael im Lungau', 47.0990, 13.6370, 'Lungau – St. Michael', 'tyrol', 'tamsweg'],
 
     // ---- Bavarian Alps (Germany) ----
     // In scope from 4 Dec 2026 (owner: "Yes, Bavarian Alps"). The places of the
@@ -709,7 +711,7 @@
     piedmont: { label: 'Piedmont', country: 'Italy', countryCode: 'IT' },
     veneto: { label: 'Veneto', country: 'Italy', countryCode: 'IT' },
     liguria: { label: 'Liguria', country: 'Italy', countryCode: 'IT' },
-    tyrol: { label: 'Tyrol & Carinthia', country: 'Austria', countryCode: 'AT' },
+    tyrol: { label: 'Austrian Alps', country: 'Austria', countryCode: 'AT' },
     bavaria: { label: 'Bavarian Alps', country: 'Germany', countryCode: 'DE' },
     switzerland: { label: 'Switzerland', country: 'Switzerland', countryCode: 'CH' }
   };

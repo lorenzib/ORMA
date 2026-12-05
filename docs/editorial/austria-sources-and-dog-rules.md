@@ -55,7 +55,7 @@ Tyrol and Carinthia.
 North Tyrol is the same Land as East Tyrol, so the same law and the same dog
 standard (section 3) apply. Salzburg and Vorarlberg have their own Land laws
 and need their own note before any walk is built there; Salzburg's is in
-section 2 (5 December 2026, draft).
+section 2 (approved by the owner, 5 December 2026).
 
 - **Publishers:** the official tourism boards (Tourismusverbände) publish their
   tours on Outdooractive, signed "Verantwortlich für diesen Inhalt" with a
@@ -211,7 +211,16 @@ Land rules that mention dogs.
 - **Nationalparkgesetz (K-NBG 2019) § 6 Abs. 3 lit. e:** no free-running dogs in
   core zones. A dog on a lead is allowed.
 
-### Salzburg (added 5 December 2026) — draft, owner to confirm
+### Salzburg (added 5 December 2026) — approved by the owner, 5 December 2026
+
+**Owner's decision, 5 December 2026** ("Approve all four"; "Rename: Austrian
+Alps"): every Salzburg walk carries the Tyrol-style default (a lead for the
+whole walk, carry a muzzle); the Hohe Tauern core zones are at least
+lead-required; walks into the Piffkar special protection area are held; a
+walk entering a reserve whose Verordnung has not been read is held; a walk
+crossing Carinthia and Salzburg takes the stricter rule for its whole length
+and names both Länder. Salzburg stays in the `tyrol` region, now labelled
+"Austrian Alps" / "Alpi austriache", and Lungau locality rows go under it.
 
 The owner brought Land Salzburg into scope on 4 December 2026 ("Add
 Salzburg"). Salzburg has its own Land laws, so neither the Tyrol nor the
@@ -274,6 +283,7 @@ found; Salzburg default".
 | Commune | Rule found | Source |
 |---|---|---|
 | St. Michael im Lungau | No lead or muzzle order. The commune's Amtstafel lists its ordinances (dog tax, camping, parking, night-time taxi rank, overnight levy) and no § 17 order; no page on oesterreich.gv.at; nothing in RIS | sankt-michael.at, Amtstafel, read 5 December 2026 |
+| Muhr | No lead or muzzle order. The commune's ordinance list holds a sewer-fee order, an infrastructure levy and the overnight levy; its Amtstafel shows a road order and a fire-protection repeal; no page on oesterreich.gv.at; nothing in RIS | muhr.eu, Verordnungen and Amtstafel, read 5 December 2026 |
 | Rennweg am Katschberg (Carinthia) | No commune lead order: its RIS ordinances name dogs only in the dog tax and the market order; the commune page on oesterreich.gv.at gives the Carinthian lead-or-muzzle rule in busy public places. The Carinthia default applies (K-HHWS-VO lead for the whole walk outside villages) | RIS Gemeinderecht (Kärnten, Rennweg am Katschberg) and oesterreich.gv.at Seite.3120239, read 4–5 December 2026 |
 
 **Reserves**
@@ -353,7 +363,7 @@ Where the commune's own rule is found, it wins. Where it is not:
    stricter rule ("lead throughout") is safe. Lavant walks are held until its
    map is seen.
 
-5. **Salzburg (draft, 5 December 2026, owner to confirm):**
+5. **Salzburg (approved by the owner, 5 December 2026):**
    - The commune's § 17 S.LSG order first, where one is published.
    - Otherwise, as for Tyrol: **"Keep your dog on a lead for the whole walk
      and carry a muzzle."** Salzburg law has no lead rule of its own outside
@@ -367,11 +377,16 @@ Where the commune's own rule is found, it wins. Where it is not:
      reserve that bans dogs (Piffkar) holds the walk.
    - A walk that crosses the Carinthia–Salzburg border (Katschberg) takes the
      stricter of the two rules for the whole walk and names both Länder.
+   - Walks entering the Piffkar special protection area, or a reserve whose
+     Verordnung has not been read, are held.
 
 ## 4. What the catalogue needs for Austria
 
 Findings from the code, 27 October 2026:
 
+- **Renamed 5 December 2026 (owner, "Rename: Austrian Alps"):** the `tyrol`
+  region is labelled "Austrian Alps" / "Alpi austriache" now that Salzburg is
+  in scope; the id stays `tyrol`.
 - **Decided 27 October:** a new region "Tyrol & Carinthia" (country AT), added
   as a REGIONS entry with localities on top of PR #1103, which makes regions
   data-driven. No separate region plumbing is built for Austria.
