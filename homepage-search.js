@@ -513,7 +513,7 @@
       title.setAttribute('data-i18n', 'hero.h1');
       sub.setAttribute('data-i18n', 'hero.sub');
       title.textContent = t('hero.h1', 'Where are we going today?');
-      sub.textContent = t('hero.sub', 'Search by place, terrain and conditions. Every trail explains what may suit your dog and what deserves a closer look.');
+      sub.textContent = t('hero.sub', 'Walks are scored for a medium dog until you add yours.');
       return;
     }
     var name = state.custom.meta.name;
@@ -747,28 +747,39 @@
 
   // ---- ideas for this week (owner, 4 Dec 2026) ----
   // Up to four picture tiles right under the welcome: the collections that
-  // suit this month (other than the one featured below), then the season's
-  // themes from seasonal-chips.js. Each opens its own list of walks.
-  function chipHref(chip) {
-    var keep = { query: state.query, theme: state.theme, shade: state.shade, dist: state.dist, searched: state.searched };
+  // suit this month, then the season's themes from seasonal-chips.js, then
+  // two ideas that fit any week. Each opens its own list of walks.
+  //
+  // Nothing on the page is shown twice (owner, 5 Dec 2026: "this is
+  // repetitive"): a tile is never the theme of the collection featured below
+  // it, and never uses a photograph a featured walk or another tile uses.
+  var IDEA_FILTERS = ['query', 'theme', 'shade', 'dist', 'terrain', 'searched'];
+  function withChip(chip, work) {
+    var keep = {};
+    IDEA_FILTERS.forEach(function (k) { keep[k] = state[k]; });
     applyChip(chip);
-    var href = browseHref();
-    Object.keys(keep).forEach(function (k) { state[k] = keep[k]; });
-    return href;
+    if (chip.dist) state.dist = chip.dist;
+    if (chip.terrain) state.terrain = chip.terrain;
+    var out = work();
+    IDEA_FILTERS.forEach(function (k) { state[k] = keep[k]; });
+    return out;
   }
-  function chipTrails(chip) {
-    var chips = window.OrmaSeasonalChips;
-    var month = new Date().getMonth() + 1;
-    if (chip.theme && chips) return trails.filter(function (t) { return chips.matches(chip.theme, t, month); });
-    if (chip.query) {
-      var q = chip.query.toLowerCase();
-      return trails.filter(function (t) { return [t.name, t.area, t.valley].join(' ').toLowerCase().indexOf(q) !== -1; });
-    }
-    return [];
-  }
-  function weeklyIdeas(featuredCollection) {
+  // "We stay in nature" (owner, 5 Dec 2026): a tile's cover is a landscape,
+  // not a village street or a car park, and no data says which photograph is
+  // which. So each idea names the walks whose photograph is a landscape, in
+  // order; the first that is in the idea's list this month and not already on
+  // the page is used. An idea with none of these falls back to its
+  // best-matching walk's photograph.
+  var IDEA_COVERS = {
+    'below-snow': ['osm-14058492', 'osm-15791408', 'osm-11774783', 'osm-12150790'],
+    lakes: ['paganella-giro-del-lago-di-molveno', 'cembra-lago-santo', 'osm-12363235', 'lago-carezza', 'osm-19974724'],
+    u5: ['osm-2179746', 'osm-11774783', 'osm-12150790', 'osm-3202880'],
+    soft: ['paganella-andalo-tana-ermellino', 'osm-12150790', 'osm-11774783', 'cembra-lago-lases-buse-giaz'],
+  };
+  function weeklyIdeas(featuredCollection, featuredWalks) {
     var ideas = [];
     var used = {};
+    (featuredWalks || []).forEach(function (entry) { if (entry.t.imageIcon) used[entry.t.imageIcon] = true; });
     var catalogue = window.DoloPawsCollections;
     var month = new Date().getMonth() + 1;
     var collections = catalogue && typeof catalogue.all === 'function' ? catalogue.all() : [];
@@ -780,27 +791,33 @@
       ideas.push({ title: c.title, image: c.coverImage, count: Array.isArray(c.trailIds) ? c.trailIds.length : 0,
         href: 'collections.html?collection=' + encodeURIComponent(c.id) });
     });
-    // The season's chips, then lake walks when they are in season, so there
-    // are four ideas in most weeks.
+    // The season's chips, then lake walks, short walks and easy walks, so
+    // there are four ideas in most weeks.
     var seasonal = seasonChips.chips.slice();
     var chipsApi = window.OrmaSeasonalChips;
     if (chipsApi && !seasonal.some(function (chip) { return chip.theme === 'lakes'; })) {
       seasonal.push({ theme: 'lakes', text: chipsApi.themeLabel('lakes') });
     }
-    var winter = seasonChips.id === 'winter';
+    seasonal.push({ dist: 'u5', text: t('hp.filters.under5', 'Under 5 km') });
+    seasonal.push({ terrain: 'soft', text: tx('Easy walks') });
     seasonal.forEach(function (chip) {
-      var matching = chipTrails(chip)
-        .map(function (t) { return { t: t, score: scoreOf(t) }; })
-        .sort(function (a, b) { return b.score - a.score; });
-      if (chip.theme && matching.length < 3) return;
-      // Each tile gets its own photograph: the best-matching walk not yet
-      // shown, and in winter a snowy picture before a summer one.
+      // The collection featured below is this theme already.
+      if (chip.theme && featuredCollection && chip.theme === featuredCollection.id) return;
+      // The same walks the tile opens, counted the way the Trails page does.
+      var matching = withChip(chip, rankedList);
+      if (matching.length < 3) return;
       var withPhoto = matching.filter(function (e) { return e.t.imageIcon && !used[e.t.imageIcon]; });
-      var cover = (winter && withPhoto.filter(function (e) { return /winter|snow|neve|schnee/i.test(e.t.imageIcon); })[0]) || withPhoto[0];
+      var wanted = IDEA_COVERS[chip.theme || chip.dist || chip.terrain || chip.query] || [];
+      var named = wanted.map(function (id) {
+        return withPhoto.filter(function (e) { return e.t.id === id; })[0];
+      }).filter(Boolean)[0];
+      // A place (Alpe di Siusi) is a tile only with a named landscape: its
+      // best-matching walks are often photographed in the village.
+      var cover = named || (chip.query ? null : withPhoto[0]);
       if (!cover) return;
       used[cover.t.imageIcon] = true;
       ideas.push({ title: chip.text, image: responsiveThumbs[cover.t.imageIcon] || cover.t.imageIcon,
-        count: chip.theme ? matching.length : 0, href: chipHref(chip) });
+        count: matching.length, href: withChip(chip, browseHref) });
     });
     // Two across on a phone, so an even number: four, or two.
     return ideas.slice(0, ideas.length >= 4 ? 4 : (ideas.length >= 2 ? 2 : 0));
@@ -855,7 +872,7 @@
           ? tx('Browsing with {name}, with trails ranked for them.', { name: dogMeta().name })
           : tx('Previewing as {name}, with trails ranked for them.', { name: dogMeta().name }));
       var featProfileCta = state.dog === 'custom' ? tx('Save profile →') : tx('Create your dog\'s profile →');
-      var ideas = weeklyIdeas(collection);
+      var ideas = weeklyIdeas(collection, feat);
       var ideasHtml = ideas.length
         ? '<section class="hp-ideas" aria-labelledby="hpIdeasTitle">' +
             '<div class="hp-coll-head"><div>' +
