@@ -53,6 +53,12 @@ describe('labels written by scripts', () => {
     expect(head[0]).toMatch(/<span data-i18n="page\.reviews\.writeAReview">Write a review<\/span><\/button>/);
   });
 
+  test('the trail page Hazards reported header has an Italian key', () => {
+    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    expect(html).toMatch(/<span class="td2-kick"><span data-i18n="page\.trail\.hazardsReported">Hazards reported<\/span><span id="td2HazardCount">/);
+    expect(html).not.toMatch(/<span class="td2-kick">Hazards reported/);
+  });
+
   test('the recommendation card labels its actions through i18n', () => {
     const source = fs.readFileSync(path.join(__dirname, 'trail-recommendation.js'), 'utf8');
     expect(source).not.toMatch(/aria-label="Trail actions"/);
