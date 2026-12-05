@@ -101,6 +101,57 @@ function loadSpec(file) {
   return spec;
 }
 
+// ---------------------------------------------------------------- dog standards
+
+// A region whose dog standard puts every walk on a lead (the owner's answer of
+// 4 December 2026 for the Bavarian Alps, docs/editorial/germany-sources-and-dog-rules.md):
+// each walk the batch builds there gets the whole-walk lead line and the
+// hunting-law warning, in English and Italian, unless its notes already say so.
+// A walk's region is the region of the locality nearest its start, as on the
+// site; a spec or walk may name it with `region` instead.
+const REGION_DOG_DEFAULTS = {
+  bavaria: {
+    lead: { test: /on a (short )?lead for the whole walk/i, en: 'Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps).' },
+    leadIt: { test: /guinzaglio (corto )?per tutto il percorso/i, it: 'Tieni il cane al guinzaglio per tutto il percorso (lo standard di ORMA per le Alpi Bavaresi).' },
+    hunt: { test: /may be shot/i, en: 'Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).' },
+    huntIt: { test: /può essere abbattuto/i, it: 'Secondo la legge bavarese sulla caccia, nelle riserve di caccia il cane va tenuto sotto controllo, e un cane che insegue la selvaggina può essere abbattuto (BayJG art. 42 e 56).' },
+  },
+};
+
+let localityApi = null;
+function nearestRegion(lat, lng) {
+  if (!localityApi) {
+    const vm = require('vm');
+    const context = { window: {}, console };
+    vm.createContext(context);
+    vm.runInContext(fs.readFileSync(path.join(ROOT, 'regions-config.js'), 'utf8'), context, { filename: 'regions-config.js' });
+    localityApi = context.window.DoloPawsRegions;
+  }
+  const best = localityApi.nearestLocality(lat, lng);
+  return best ? best.region : null;
+}
+
+function withDogStandard(text, std, leadKey, huntKey, lang) {
+  let out = (text || '').trim();
+  if (!std[leadKey].test.test(out)) out = `${std[leadKey][lang]}${out ? ` ${out}` : ''}`;
+  if (!std[huntKey].test.test(out)) out = `${out} ${std[huntKey][lang]}`;
+  return out;
+}
+
+// Adds the region's default to each walk's dog notes; safe to run again.
+// `startOf(w)` gives the walk's start point once it has been promoted.
+function applyDogStandards(spec, startOf = () => null) {
+  for (const w of spec.walks) {
+    let region = w.region || spec.region;
+    if (!region) { const s = startOf(w); if (s) region = nearestRegion(s.lat, s.lng); }
+    const std = REGION_DOG_DEFAULTS[region];
+    if (!std) continue;
+    w.dogNotes = withDogStandard(w.dogNotes, std, 'lead', 'hunt', 'en');
+    if (w.it) w.it.dogNotes = withDogStandard(w.it.dogNotes, std, 'leadIt', 'huntIt', 'it');
+  }
+  return spec;
+}
+
 // ---------------------------------------------------------------- lines
 
 async function cachedFetch(url, { json = false, pause = 1100 } = {}) {
@@ -625,6 +676,10 @@ async function main(argv = process.argv.slice(2), { root = ROOT, log = console.l
   log(`[board-batch] ${spec.batch}: ${spec.walks.length} walks; steps ${steps.join(', ')}`);
   for (const step of steps) {
     log(`[board-batch] — ${step}`);
+    if (step === 'records' || step === 'generate') {
+      const byId = fs.existsSync(path.join(root, 'board-trails-data.js')) ? promotedRecords(root) : {};
+      applyDogStandards(spec, w => (byId[w.id] || {}).startPoint);
+    }
     if (step === 'lines') await stepLines(spec, root, log);
     if (step === 'images') stepImages(spec, root, log);
     if (step === 'promote') stepPromote(spec, root, log);
@@ -643,4 +698,4 @@ if (require.main === module) {
   main().then(code => { process.exitCode = code; }).catch(error => { console.error(`[board-batch] ${error.message}`); process.exitCode = 1; });
 }
 
-module.exports = { GENERATED, ADD_ONLY_TEXT, unionJson, unionTextFile, ADD_ONLY_JSON, combineSpecs, TRAIN_STEPS, keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };
+module.exports = { REGION_DOG_DEFAULTS, applyDogStandards, GENERATED, ADD_ONLY_TEXT, unionJson, unionTextFile, ADD_ONLY_JSON, combineSpecs, TRAIN_STEPS, keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };

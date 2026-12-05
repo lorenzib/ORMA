@@ -91,6 +91,23 @@ function validateSeason(id, season){
       throw new Error(`Season for ${id} names no source for its recommended months`);
     }
   }
+  if(season.recommended && season.recommended.summer){
+    const { months, source } = season.recommended.summer;
+    if(!validMonths(months)) throw new Error(`Season for ${id} has invalid summer months`);
+    if(!source || typeof source.label !== 'string' || !/^https:\/\//.test(source.url || '') || typeof source.accessedAt !== 'string'){
+      throw new Error(`Season for ${id} names no source for its summer months`);
+    }
+    if(!season.yearRound) throw new Error(`Season for ${id} has summer months but no year-round call`);
+  }
+  for(const key of ['yearRound', 'winterOnly']){
+    const call = season[key];
+    if(call === undefined) continue;
+    if(!call || !/^\d{4}-\d{2}-\d{2}$/.test(call.decided || '') || typeof call.why !== 'string' || !call.why.trim()){
+      throw new Error(`Season for ${id} has a ${key} call without a date and a reason`);
+    }
+  }
+  if(season.yearRound && season.winterOnly) throw new Error(`Season for ${id} is both year-round and winter-only`);
+  if(season.yearRound && !(season.recommended && season.recommended.summer)) throw new Error(`Season for ${id} is year-round but names no summer months`);
   if(season.snow){
     if(!validMonths(season.snow.months)) throw new Error(`Season for ${id} has invalid snow months`);
     if(!SNOW_LIKELIHOODS.includes(season.snow.likelihood)) throw new Error(`Season for ${id} has an unknown snow likelihood`);
@@ -106,6 +123,34 @@ function validateSeason(id, season){
   }
 }
 
+// Winter walks that work without snow (owner, 4 December 2026). A board's
+// winter walk whose line follows OSM paths or tracks throughout (no meadow-only,
+// groomed-only or frozen-lake stretch), is not on a ski run, is not closed in
+// summer and passes the summer checks is year-round. Its record keeps the
+// winter board's months as they are, adds the summer months of the place
+// (recommended.summer, the board's summer record of the same path or area)
+// and the call (yearRound: { decided, why }). A winter walk that fails says
+// why in winterOnly: { decided, why }. The season the readers see is the
+// winter months and the summer months together.
+function yearRoundMonths(season){
+  const recommended = season.recommended;
+  if(!season.yearRound || !recommended.summer) return recommended;
+  const months = [...new Set([...recommended.months, ...recommended.summer.months])].sort((a, b) => a - b);
+  return { ...recommended, months, winter: recommended.months.slice() };
+}
+
+// build-trail-seasons.js reads each walk's board page again, which for a winter
+// walk is its winter page: the owner's calls and the summer months carry over.
+function carryOwnerCalls(previous, season){
+  if(!previous) return season;
+  if(previous.winterOnly) season.winterOnly = previous.winterOnly;
+  if(previous.yearRound && previous.recommended && previous.recommended.summer && season.recommended){
+    season.recommended = { ...season.recommended, summer: previous.recommended.summer };
+    season.yearRound = previous.yearRound;
+  }
+  return season;
+}
+
 function applyTrailSeasons(trails, artifact){
   const entries = artifact && artifact.trails ? artifact.trails : {};
   const known = new Set(trails.map(trail => trail.id));
@@ -118,9 +163,11 @@ function applyTrailSeasons(trails, artifact){
     const season = entries[trail.id];
     if(!season) return trail;
     const record = {};
-    if(String(trail.id).startsWith(WINTER_WALK_PREFIX)) record.winterWalk = true;
+    // A winter walk whose line also works without snow is year-round (owner,
+    // 4 December 2026): it is not held to the winter months.
+    if(String(trail.id).startsWith(WINTER_WALK_PREFIX) && !season.yearRound) record.winterWalk = true;
     if(season.highPoint) record.highPoint = season.highPoint;
-    if(season.recommended) record.recommended = season.recommended;
+    if(season.recommended) record.recommended = yearRoundMonths(season);
     if(season.snow) record.snow = season.snow;
     if(season.winterUse && season.winterUse.length){
       record.winterUse = season.winterUse;
@@ -141,5 +188,7 @@ module.exports = {
   snowEstimate,
   parseBoardMonths,
   validateSeason,
+  yearRoundMonths,
+  carryOwnerCalls,
   applyTrailSeasons,
 };

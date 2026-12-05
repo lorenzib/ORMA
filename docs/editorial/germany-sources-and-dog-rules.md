@@ -6,11 +6,21 @@ Alps"): queue rows 13 (Alpenregion Tegernsee Schliersee), 72 (Naturpark
 Ammergauer Alpen), 82 (Tourist Info Aschau im Chiemgau) and 94 (Zugspitz
 Region).
 
-> **Status: draft, owner to confirm.** The Austrian (27 October 2026, #1106)
-> and Swiss (3 November 2026) standards were approved by the owner before any
-> walk in those countries was sealed. The German standard in section 3 is a
-> proposal. No Bavarian walk is sealed until the owner approves it. The open
-> questions are listed at the end of section 3.
+**Owner's decision, 4 December 2026:** the German dog standard in section 3
+is approved, with two changes to the draft, and the region name "Bavarian
+Alps" / "Alpi Bavaresi" is approved. As for the Austrian standard (27 October
+2026, #1106), the owner's answers are recorded in section 3:
+
+- (a) commune lead rules: "Just say 'lead'". A commune lead rule is written as
+  a plain lead line for every dog, as for Tyrol, with no split by dog size;
+- (b) default: "Lead on all walks". Every Bavarian walk carries a whole-walk
+  lead line, as Austria's default does, and keeps the hunting-law warning;
+- (c) unread reserve decrees: walks entering Geigelstein, Schachen und Reintal,
+  Murnauer Moos, Ettaler Weidmoos or Arnspitze stay held until that reserve's
+  Verordnung has been read.
+
+The homepage features pause Germany, as they pause Austria, Switzerland and
+France: Bavarian collections stay on the Collections page.
 
 ## 1. Walk sources
 
@@ -114,7 +124,7 @@ walk page.
 | NSG **Ammergebirge** (NSG-00274.01, 28,863 ha; Ettal, Graswang, Linderhof, Unterammergau, Oberammergau and Garmisch mountainsides) | **No dog may run free anywhere in the reserve, all year** (§ 4 Abs. 2 Nr. 8; hunting dogs on a lawful hunt excepted). There is no seasonal ban. A Wegegebot applies only where the authority marks it. | VO of 19.06.1986 (GVBl. S. 163), amended 08.03.2001: https://www.gesetze-bayern.de/Content/Document/BAY_791_3_150_U/true |
 | NSG **Geigelstein** (NSG-00384.01; Sachrang, Aschau) | Dogs may not run free (**lead**). **No entry 1 December–31 May** in the zone with the access rule (the Roßalm ski route is excepted); a Wegegebot applies the rest of the year. | Management plan (LfU) and the LRA Rosenheim/Traunstein leaflet. **The VO text itself has not been read yet**; read it before the first Aschau batch. |
 | NSG **Karwendel und Karwendelvorgebirge** (NSG-00171.01; Mittenwald, Krün, Wallgau) | **No dog provision** in the VO of 29.12.1982. | LRA Bad Tölz copy. Later amendments not yet checked. |
-| NSG **Schachen und Reintal**, **Murnauer Moos**, **Ettaler Weidmoos**, **Arnspitze** | **Not read yet.** Bavarian reserve Verordnungen of the 1980s usually ban dogs running free, which means a lead. | Read each VO before building a walk that enters it. |
+| NSG **Schachen und Reintal**, **Murnauer Moos**, **Ettaler Weidmoos**, **Arnspitze** | **Not read yet.** Bavarian reserve Verordnungen of the 1980s usually ban dogs running free, which means a lead. | Read each VO before building a walk that enters it; until then the walk is held (owner, 4 December 2026). |
 | Tegernsee, Schliersee, Spitzingsee, Rotwand | **No NSG.** These are Landschaftsschutzgebiete. The Landkreis Miesbach LSG drafts of November 2025 contain no dog rule. | LfU WFS; landkreis-miesbach.de |
 | Schloss Linderhof park (inside NSG Ammergebirge) | Dogs on a lead of at most 2 m. | Bayerische Schlösserverwaltung, park rules |
 
@@ -122,7 +132,8 @@ walk page.
 
 Each "large dogs" rule below means dogs of at least 50 cm at the shoulder, or
 of a listed breed, plus Kampfhunde. Unless the row says otherwise, small dogs
-are not covered.
+are not covered by the ordinance itself. On the walk page ORMA writes every
+such rule as a plain lead line for every dog (owner, 4 December 2026).
 
 | Commune | Rule found | Source |
 |---|---|---|
@@ -142,64 +153,81 @@ Not yet checked: Kreuth, Hausham, Fischbachau, Bayrischzell, Bad Kohlgrub,
 Farchant, Oberau, Eschenlohe, Mittenwald, Krün and Wallgau; the Partnachklamm
 rules (Garmisch). Check each commune before building a walk in it.
 
-## 3. German dog standard (draft, owner to confirm)
+## 3. German dog standard (approved by the owner, 4 December 2026)
+
+The owner's words, answering the draft's three questions: "Just say 'lead'";
+"Lead on all walks"; and hold walks in reserves whose decree has not been read
+until it has been read. State it in each PR.
 
 The rule order is the Austrian one: the commune's own rule first, then the
-protected area's, then the state law.
+protected area's, then the state law. On top of them, every walk carries the
+default in point 1.
 
-1. **The commune's rule first.** Each walk states the rule of every commune its
+1. **Default: lead on all walks.** Every Bavarian walk says **"Keep your dog on
+   a lead for the whole walk"**, with the "Dogs on a lead" chip, as Austria's
+   default does. Germany has no state lead law to cite, so the line is ORMA's
+   standard for the Bavarian Alps; where a commune or reserve rule applies, the
+   walk names that rule as the reason.
+   - The board-batch tool adds this line, and the hunting-law warning of
+     point 6, to every walk whose start is nearest a `bavaria` locality, in
+     English and Italian, unless the walk's notes already say so
+     (`scripts/board-batch.js`, `REGION_DOG_DEFAULTS`).
+2. **The commune's rule.** Each walk states the rule of every commune its
    line crosses, with the source:
    - a lead Verordnung (LStVG Art. 18);
    - a dog-ban Satzung (GO Art. 24) for the land the walk uses.
 
-   A commune with nothing published gets no dog line of its own. Germany has
-   no state default to fall back on.
-2. **Protected areas.** Check every point of the line against the LfU
+   **A commune lead rule is written as a plain lead line for every dog**, as
+   for Tyrol: "Grainau requires dogs on a lead on all public paths", not "large
+   dogs, 50 cm at the shoulder or more". The walk never splits by dog size or
+   listed breed, and the lead chip stays for small dogs.
+
+   A commune with nothing published gets no commune sentence; the default of
+   point 1 still applies.
+3. **Protected areas.** Check every point of the line against the LfU
    NSG/LSG/NP/FFH/SPA layers, and read the Verordnung of every
    Naturschutzgebiet the line enters.
    - Where it bans dogs running free (Ammergebirge, Geigelstein), the walk
-     says **"Keep your dog on a lead for the whole walk"**. This uses the
-     "Dogs on a lead" chip, as in Liguria's parks.
+     names the reserve's rule as the reason for the whole-walk lead line.
    - Where it bans dogs or bans entry on the route, hold the walk and flag it.
    - A seasonal entry ban on the route (Geigelstein, 1 December–31 May; a
      Wildschutzgebiet) does not hold the walk. Build it with the season as
      an entry in `data/road-seasons.json`, per the 2 December rule.
-3. **Bans beside the path are not walk bans.** Bathing lawns, playgrounds,
+   - **A walk entering a reserve whose Verordnung has not been read stays held
+     until it has been read.** On 4 December 2026 these are Geigelstein,
+     Schachen und Reintal, Murnauer Moos, Ettaler Weidmoos and Arnspitze.
+4. **Bans beside the path are not walk bans.** Bathing lawns, playgrounds,
    cemeteries, ski runs and Loipen are named in a sentence about that place.
    - A ban on the path itself (the Tegernsee Point lakeshore paths, the Schorn
      path in Rottach-Egern from May to September) is a walk ban, or a seasonal
      one.
-4. **Map-based commune zones** (the Schliersee maps, the Unterammergau
-   free-running plan): state the stricter rule, "large dogs on a lead
-   throughout", until the map has been read. This is the approach used for
-   Tristach.
-5. **Hunting law.** Every Bavarian walk carries one warning sentence: in
+5. **Map-based commune zones** (the Schliersee maps, the Unterammergau
+   free-running plan): read the commune's map or plan before building a walk
+   in that commune, because a map can also mark no-dog zones such as a
+   lakeshore or a meadow (owner, 4 Dec 2026: "Read every map"). Where the map
+   has not been read yet, hold the walk.
+6. **Hunting law.** Every Bavarian walk carries one warning sentence: in
    hunting grounds a dog must be kept under control, and a dog chasing game may
-   be shot (BayJG Art. 42 and 56). This is a warning, not a lead rule, and it
-   gives no chip.
-6. **Lifts and buses:** the operator's own rule, where it publishes one.
+   be shot (BayJG Art. 42 and 56). This is a warning beside the lead line, and
+   it gives no chip of its own.
+7. **Lifts and buses:** the operator's own rule, where it publishes one.
 
-**Owner calls in this standard:**
+**Owner calls (answered 4 December 2026):**
 
-- **(a) Large-dog rules.** Most commune Verordnungen bind only dogs of 50 cm
-  or more and Kampfhunde. There are two ways to write them:
-  - Write the rule as it is ("Large dogs, 50 cm at the shoulder or more, must
-    be on a lead"), with no chip for small dogs.
-  - Simplify to "Keep your dog on a lead", as for Tyrol.
-
-  The draft proposes writing the rule as it is.
-- **(b) Blanket default.** Austria chose a blanket "lead for the whole walk,
-  carry a muzzle". This draft proposes **no** blanket default for Bavaria,
-  because there is no state rule to cite. Only the hunting-law warning applies
-  everywhere.
-- **(c) Unread texts.** Should walks in the reserves whose Verordnung has not
-  been read be held until it is read? These are Geigelstein, Schachen und
-  Reintal, Murnauer Moos, Ettaler Weidmoos and Arnspitze. The draft proposes
-  yes.
+- **(a) Large-dog rules:** "Just say 'lead'". The draft proposed writing the
+  rule as it is, with no chip for small dogs; the owner chose a plain lead
+  line for every dog, as for Tyrol.
+- **(b) Blanket default:** "Lead on all walks". The draft proposed no blanket
+  default; the owner chose a whole-walk lead line on every walk, like
+  Austria's, with the hunting-law warning kept.
+- **(c) Unread texts:** yes, walks in Geigelstein, Schachen und Reintal,
+  Murnauer Moos, Ettaler Weidmoos and Arnspitze stay held until the reserve's
+  Verordnung has been read.
 
 ## 4. What the catalogue needs for Germany
 
-- **Region:** a new region `bavaria` ("Bavarian Alps", country DE) in
+- **Region:** a new region `bavaria` ("Bavarian Alps" / "Alpi Bavaresi",
+  approved by the owner on 4 December 2026; country DE) in
   `regions-config.js`. It has 27 localities in the Landkreise Miesbach,
   Garmisch-Partenkirchen and Rosenheim, and is wired through the filters,
   pages and labels as Switzerland was (#1239).

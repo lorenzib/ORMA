@@ -330,6 +330,7 @@
     ['Heiligengeist / Villacher Alpe', 46.6152, 13.7477, 'Villacher Alpe – Dobratsch', 'tyrol', 'villach'],
     ['Faak am See', 46.5662, 13.9081, 'Faaker See', 'tyrol', 'villach-land'],
     ['Sommereggerhütte / Tschiernock', 46.8539, 13.5652, 'Millstätter See – Tschiernock', 'tyrol', 'spittal'],
+    ['Seeboden am Millstätter See', 46.8190, 13.5186, 'Millstätter See', 'tyrol', 'spittal'],
     ['Vorderthiersee', 47.5935, 12.1210, 'Kufsteinerland – Thiersee', 'tyrol', 'kufstein'],
     ['Obernberg am Brenner', 47.0136, 11.4207, 'Wipptal – Obernbergtal', 'tyrol', 'innsbruck-land'],
     ['Leutasch', 47.3713, 11.1386, 'Seefeld plateau – Leutasch', 'tyrol', 'innsbruck-land'],
@@ -454,6 +455,9 @@
     ['Mendrisio', 45.8700, 8.9810, 'Mendrisiotto', 'switzerland', 'ticino'],
     ['Miège', 46.3110, 7.5470, 'Sierre – Noble-Contrée', 'switzerland', 'valais'],
     ['Venthône', 46.3070, 7.5300, 'Sierre – Noble-Contrée', 'switzerland', 'valais'],
+    ['Saint-Luc', 46.2205, 7.5975, 'Val d’Anniviers', 'switzerland', 'valais'],
+    ['Chandolin', 46.2522, 7.5973, 'Val d’Anniviers', 'switzerland', 'valais'],
+    ['Grimentz', 46.1805, 7.5763, 'Val d’Anniviers', 'switzerland', 'valais'],
     // Bern (Bernese Oberland): village centres, so each walk lands in its own valley.
     ['Interlaken', 46.6863, 7.8632, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Leissigen', 46.6550, 7.7749, 'Lake Thun – Interlaken', 'switzerland', 'bern'],

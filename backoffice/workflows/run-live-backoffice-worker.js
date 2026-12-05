@@ -32,7 +32,7 @@ const {validateContentExecution}=require('../contracts/content-result-v1');
 const { loadProductionTrails } = require('../../scripts/load-production-trails');
 const {currentSiteTrails,isCurrentSiteTrail}=require('../services/public-site-trails');
 const fs=require('fs');
-const {buildTrailBoard}=require('./build-trail-board');
+const {buildTrailBoard,writeTrailBoard}=require('./build-trail-board');
 const {planSafetyResearch,dispatchSafetyResearch,planStandDown,standDown}=require('./safety-research-lane');
 const {retirementFields}=require('./retire-blocked-jobs');
 const {planHandVerifications,RETIRED_REASON:HAND_RETIRED_REASON}=require('./record-hand-verifications');
@@ -1028,7 +1028,7 @@ async function recordTrailBoard(store, options = {}){
       orchestration,publicationRequests,jobs,at:options.at||new Date().toISOString(),
       paidResearchEnabled:options.paidResearchEnabled===true,
     });
-    await store.setArtifact('trail-board',board,{trails:board.summary.trails,stuck:board.summary.stuck});
+    await writeTrailBoard(store,board);
     return board.summary;
   }catch(error){
     return {error:String(error?.message||error).slice(0,200)};
