@@ -1889,7 +1889,7 @@
     'page.contact.reportingConditionsOnASpecific': 'Reporting conditions on a specific trail? Open the trail and use <strong>“Report a hazard”</strong>. We check it first; once approved, other hikers see it on the trail, with your dog\'s name as the byline. Reviews and photos have their own report control, and that queue gets checked before the inbox.',
     'page.howScoringWorks.howOurScoringWorks': 'How our scoring works',
     'page.howScoringWorks.aClearRatingForEvery': 'A clear rating for every trail. A personal match for your dog.',
-    'page.index.ormaDogTrailsTerrainGuide': 'ORMA | Dog Trails & Terrain Guide',
+    'page.index.ormaDogTrailsTerrainGuide': 'ORMA: Your Dog\'s Next Trail',
     'page.index.site': 'Site',
     'page.index.whatsNew': 'What\'s new',
     'page.index.whatsNew2': 'What’s new',
@@ -4103,7 +4103,7 @@
     'page.contact.reportingConditionsOnASpecific': 'Vuoi segnalare le condizioni di un sentiero? Apri il sentiero e usa <strong>«Segnala un pericolo»</strong>. La controlliamo prima; una volta approvata, gli altri escursionisti la vedono sul sentiero, firmata con il nome del tuo cane. Recensioni e foto hanno un proprio pulsante di segnalazione, e quella coda viene controllata prima della casella email.',
     'page.howScoringWorks.howOurScoringWorks': 'Come funziona il nostro punteggio',
     'page.howScoringWorks.aClearRatingForEvery': 'Una valutazione chiara per ogni sentiero. Una compatibilità personale per il tuo cane.',
-    'page.index.ormaDogTrailsTerrainGuide': 'ORMA | Guida a sentieri e terreni per cani',
+    'page.index.ormaDogTrailsTerrainGuide': 'ORMA: Sentieri a misura di cane',
     'page.index.site': 'Sito',
     'page.index.whatsNew': 'Novità',
     'page.index.whatsNew2': 'Novità',
@@ -4774,8 +4774,8 @@
     // Localized page titles (trail.html sets its own from the trail name).
     if (lang === 'it'){
       const TITLES = {
-        'index.html': 'ORMA | Sentieri delle Dolomiti a misura di cane',
-        '': 'ORMA | Sentieri delle Dolomiti a misura di cane',
+        'index.html': 'ORMA: Sentieri a misura di cane',
+        '': 'ORMA: Sentieri a misura di cane',
         'browse-trails.html': 'Tutti i sentieri | ORMA',
         'safety-guide.html': 'Guide di sicurezza per escursioni con il cane | ORMA',
         'account.html': 'Il mio account | ORMA',
