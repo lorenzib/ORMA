@@ -513,7 +513,7 @@
       title.setAttribute('data-i18n', 'hero.h1');
       sub.setAttribute('data-i18n', 'hero.sub');
       title.textContent = t('hero.h1', 'Where are we going today?');
-      sub.textContent = t('hero.sub', 'Search by place, terrain and conditions. Every trail explains what may suit your dog and what deserves a closer look.');
+      sub.textContent = t('hero.sub', 'Walks are scored for a medium dog until you add yours.');
       return;
     }
     var name = state.custom.meta.name;
