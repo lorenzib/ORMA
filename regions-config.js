@@ -346,8 +346,6 @@
     // Katschberghöhe straddles the Carinthia–Salzburg border; the pass village is
     // in Rennweg am Katschberg (Carinthia), the slopes north of it in the Lungau.
     ['Katschberghöhe', 47.0581, 13.6144, 'Katschberg', 'tyrol', 'spittal'],
-    // Salzburg's Lungau (owner, 5 Dec 2026: Lungau rows go under the Austrian Alps region).
-    ['St. Michael im Lungau', 47.0990, 13.6370, 'Lungau – St. Michael', 'tyrol', 'tamsweg'],
 
     // ---- Bavarian Alps (Germany) ----
     // In scope from 4 Dec 2026 (owner: "Yes, Bavarian Alps"). The places of the

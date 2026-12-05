@@ -4372,23 +4372,6 @@
       }
     },
     {
-      "id": "katschberg-gontal-pritzhuette",
-      "approvedReviewId": "commons-katschberg-gontal-pritzhuette-on-route",
-      "approvedAt": "2026-12-05T01:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/katschberg-gontal-forest-road-kareck.jpg",
-        "heroImage": "images/trails/katschberg-gontal-forest-road-kareck.jpg",
-        "imageAlt": "A gravel forest road edged with larches in autumn colour, looking across to a valley of open pastures and dark spruce with a few huts, below a bare brown summit under a blue sky",
-        "imageCredit": "The forest road into the Gontal, with the Kareck above the valley",
-        "imageCreditText": "The forest road into the Gontal, with the Kareck above the valley by fl.schmitt",
-        "imageCreator": "fl.schmitt",
-        "imageLicence": "CC0 1.0",
-        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gontal_Kareck.jpg",
-        "imageSourceType": "licensed-source"
-      }
-    },
-    {
       "id": "katschberg-herzerlweg",
       "approvedReviewId": "commons-katschberg-herzerlweg-on-route",
       "approvedAt": "2026-12-05T01:00:00.000Z",
