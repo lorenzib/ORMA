@@ -63,6 +63,7 @@ window.ORMA_PHRASES_IT = {
   "A score, the cautions that matter, and why.": "Un punteggio, le attenzioni che contano e il perché.",
   "Ideas": "Idee",
   "Ideas for this week": "Idee per questa settimana",
+  "Easy walks": "Passeggiate facili",
   "All collections →": "Tutte le raccolte →",
   "See the map →": "Vedi la mappa →",
   "3–4 days": "3–4 giorni",
