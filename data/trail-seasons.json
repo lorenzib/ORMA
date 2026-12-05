@@ -11911,6 +11911,18 @@
         "highPoint": 1811
       }
     },
+    "valle-maira-sentiero-dei-ciclamini": {
+      "highPoint": 1079,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1079
+      }
+    },
     "valle-pesio-giro-delle-borgate": {
       "highPoint": 1205,
       "snow": {
