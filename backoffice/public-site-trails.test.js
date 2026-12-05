@@ -591,8 +591,10 @@ describe('the existing-site verification boundary',()=>{
     // in Grimentz.
     // Then 813 and 811 with the first walk on the Millstätter See: the
     // south-shore path from Seeboden.
-    expect(catalogue).toHaveLength(813);
-    expect(currentSiteTrails(catalogue)).toHaveLength(811);
+    // Then 814 and 812 with the Tschiernock high round above Seeboden,
+    // ending at its start (owner, 4 Dec 2026).
+    expect(catalogue).toHaveLength(814);
+    expect(currentSiteTrails(catalogue)).toHaveLength(812);
   });
 
   test('requires the artwork the public trail page needs',()=>{

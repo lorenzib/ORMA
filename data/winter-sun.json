@@ -3790,6 +3790,11 @@
       "hours": 3.7,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "seeboden-tschiernock-hoehenrundweg": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
     }
   }
 }
