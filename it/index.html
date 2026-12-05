@@ -210,10 +210,13 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
       <a href="/it/browse-trails.html" data-i18n="account.nav.browse">Sentieri</a>
       <a href="/collections.html" data-i18n="account.nav.collections">Raccolte</a>
       <a href="/it/safety-guide.html" data-i18n="account.nav.safety">Sicurezza del cane</a>
+      <a href="/saved.html" data-i18n="saved.nav.saved">Salvati</a>
       <a href="/journal.html" data-i18n="account.nav.journal">Le mie passeggiate</a>
     </nav>
     <div class="li-top-spacer"></div>
     <div class="li-top-actions">
+      <!-- Record a walk: the one coloured button of the top bar (owner, 5 Dec). -->
+      <a class="topnav-record" href="/walk.html" aria-label="Registra una passeggiata" data-i18n-aria-label="footer.record"><svg class="topbar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg><span class="topnav-record-label" data-i18n="footer.record">Registra una passeggiata</span></a>
       <!-- What's-new bell (design TopNav notifications) -->
       <div class="li-menuwrap" id="liBellWrap">
         <button type="button" id="liBellBtn" class="li-bell" aria-haspopup="true" aria-expanded="false" aria-label="Novità" data-i18n-aria-label="page.index.whatsNew">
@@ -231,7 +234,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <button type="button" id="liAccountBtn" class="li-account" aria-haspopup="true" aria-expanded="false">
           <span class="li-avatar" id="liAccountAvatar" aria-hidden="true"></span>
           <span class="li-account-name" id="liAccountName" data-i18n="account.yourDog">Il tuo cane</span>
-          <span class="li-caret" aria-hidden="true">▾</span>
+          <span class="li-caret" aria-hidden="true"><svg class="topbar-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m7 10 5 5 5-5"/></svg></span>
         </button>
         <div class="li-menu li-account-menu" id="liAccountMenu" hidden>
           <div class="li-menu-kick" data-i18n="mobile.switchDog">Cambia cane</div>
