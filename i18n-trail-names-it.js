@@ -602,6 +602,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "savoie-sentier-des-cretes-de-val-pelouse-refuge-de-la-perriere": "Sentiero di cresta di Val Pelouse e rifugio della Perrière",
   "seceda": "Sentiero di cresta del Seceda",
   "seeboden-sueduferweg": "Lungo la riva sud del Millstätter See da Seeboden",
+  "seeboden-tschiernock-hoehenrundweg": "Il giro alto del Tschiernock dalla Sommereggerhütte",
   "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "Da Mösern intorno al Brunschkopf fino alla piattaforma panoramica",
   "seefeld-rundwanderung-gleirschhoehe": "Giro della Gleirschhöhe da Scharnitz",
   "seefeld-rundwanderung-um-den-weidachsee": "Giro del Weidachsee",
