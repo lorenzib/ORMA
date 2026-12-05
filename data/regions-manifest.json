@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:08:14.710Z",
+  "generatedAt": "2026-12-05T18:46:50.405Z",
   "regions": {
     "dolomites": {
       "trailCount": 467,
@@ -791,8 +791,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 53,
-      "trails": "data/regions/tyrol-trails.js?v=4428df4b0e9e",
+      "trailCount": 54,
+      "trails": "data/regions/tyrol-trails.js?v=fe44ef93bfac",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -846,6 +846,7 @@
         "seefeld-rundwanderung-wildmoos-lottenseehuette": "data/trail-details/seefeld-rundwanderung-wildmoos-lottenseehuette.js?v=d2ae962ba76e",
         "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "data/trail-details/seefeld-rundwanderung-aussichtsplattform-brunschkopf.js?v=a537bb9483ad",
         "seeboden-sueduferweg": "data/trail-details/seeboden-sueduferweg.js?v=5212ac7ed874",
+        "seeboden-tschiernock-hoehenrundweg": "data/trail-details/seeboden-tschiernock-hoehenrundweg.js?v=8205d82354e7",
         "katschberg-herzerlweg": "data/trail-details/katschberg-herzerlweg.js?v=f2584e0cde82"
       },
       "water": "data/regions/tyrol-water.geojson",
@@ -1687,6 +1688,7 @@
     "seefeld-rundwanderung-wildmoos-lottenseehuette": "tyrol",
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "tyrol",
     "seeboden-sueduferweg": "tyrol",
+    "seeboden-tschiernock-hoehenrundweg": "tyrol",
     "katschberg-herzerlweg": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
@@ -2565,6 +2567,7 @@
     "anniviers-chandolin-lac-noir-illsee": "chandolin-lac-noir-illsee-loop",
     "anniviers-grimentz-giro-di-roua": "grimentz-roua-round",
     "seeboden-sueduferweg": "sueduferweg-millstaetter-see",
+    "seeboden-tschiernock-hoehenrundweg": "tschiernock-hoehenrundweg-sommereggerhuette",
     "katschberg-herzerlweg": "herzerlweg-zur-gamskogelhuette",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
@@ -3381,6 +3384,7 @@
     "chandolin-lac-noir-illsee-loop": "anniviers-chandolin-lac-noir-illsee",
     "grimentz-roua-round": "anniviers-grimentz-giro-di-roua",
     "sueduferweg-millstaetter-see": "seeboden-sueduferweg",
+    "tschiernock-hoehenrundweg-sommereggerhuette": "seeboden-tschiernock-hoehenrundweg",
     "herzerlweg-zur-gamskogelhuette": "katschberg-herzerlweg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",

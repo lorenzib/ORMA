@@ -9482,6 +9482,22 @@
         }
       }
     },
+    "seeboden-tschiernock-hoehenrundweg": {
+      "highPoint": 2093,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2093
+      }
+    },
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": {
       "highPoint": 1498,
       "snow": {

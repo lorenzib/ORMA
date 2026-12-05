@@ -591,10 +591,12 @@ describe('the existing-site verification boundary',()=>{
     // in Grimentz.
     // Then 813 and 811 with the first walk on the Millstätter See: the
     // south-shore path from Seeboden.
-    // Then 814 and 812 with the first walk that crosses into Land Salzburg:
+    // Then 814 and 812 with the Tschiernock high round above Seeboden,
+    // ending at its start (owner, 4 Dec 2026).
+    // Then 815 and 813 with the first walk that crosses into Land Salzburg:
     // the Herzerlweg on the Katschberg.
-    expect(catalogue).toHaveLength(814);
-    expect(currentSiteTrails(catalogue)).toHaveLength(812);
+    expect(catalogue).toHaveLength(815);
+    expect(currentSiteTrails(catalogue)).toHaveLength(813);
   });
 
   test('requires the artwork the public trail page needs',()=>{
