@@ -6393,6 +6393,38 @@
       "quote": "Facile · Distanza 14,6 km · Durata 6:00 h · Salita 794 m · Discesa 792 m · “Escursione attraverso boschi con due vette al limite più a nord delle Alpi.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-06T15:00:00.000Z"
+    },
+    "fassa-sat-alba-rifugio-contrin": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Alba – Delba – parcheggio della funivia Cimpac – Rifugio Contrin",
+      "quote": "Catasto SAT · E602 · ALBA - DELBA - parcheggo della Funivia Cimpac · RIFUGIO CONTRIN · Difficoltà E · Lunghezza 4740 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T12:00:00.000Z"
+    },
+    "fassa-sat-vigo-ciampedie": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Vigo di Fassa / Vich – Rifugio Ciampedìe",
+      "quote": "Catasto SAT · E544 · VIGO DE FASSA/VICH · RIFUGIO CIAMPEDÌE · Difficoltà E · Lunghezza 2840 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T12:00:00.000Z"
+    },
+    "fiemme-sat-lavaze-pala-di-santa": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Passo di Lavazè – Pala di Santa",
+      "quote": "Catasto SAT · E574 · PASSO DI LAVAZÈ · PALA DI SANTA · Difficoltà E · Lunghezza 3720 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T12:00:00.000Z"
+    },
+    "fassa-sat-canazei-passo-sella": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Coi – Canazei – Colombela – Rifugio Carlo Valentini",
+      "quote": "Catasto SAT · E655 · COI - CANAZEI - CIANACEI · COLOMBELA - Rifugio \"Carlo Valentini\" · Difficoltà E · Lunghezza 6280 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T12:00:00.000Z"
     }
   }
 }

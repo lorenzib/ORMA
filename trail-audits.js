@@ -95716,6 +95716,278 @@
       ],
       startPoint: { lat: 47.646717, lng: 10.970009, label: "Halbammer car park by the Unternogg forester’s house (Königsstraße)" },
       desc: "A long, quiet forest walk from Unternogg to the Niederbleick, a viewpoint over the Alpine foothills and the Wieskirche, and the Hohe Bleick, there and back. 14.6 km, about 6 h."
+    },
+    'fassa-sat-alba-rifugio-contrin': {
+      // Hand audit: 6 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Alba – Delba – parcheggio della funivia Cimpac – Rifugio Contrin”, drawn there and back on 47 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Canazei (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 6 Dec 2026). Roads: about 20 m of village street at Alba; the rest is gravel forest track (about 3.9 km) and path (about 0.7 km), OSM sac_scale hiking (T1). The register grades the path E. The line is OSM hiking route 602 (relation 7103863, reg_ref E602), 4.69 km against the register’s 4.74 km. The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). Shade 33% on OSM woods. Photo: the Rifugio Contrin, 27 m from the line’s end.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alba – Val de Contrin – Rifugio Contrin (Canazei, Val di Fassa)",
+      distance: 9.5,
+      elevation: 486,
+      hours: '3.78',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, from Alba to the Rifugio Contrin (4.7 km, grade E), with no climb or time. ORMA walks it there and back on the same track: 9.5 km with 486 m of climb, about 3 h 45, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Ciampac cable car in Alba, the hamlet just above Canazei on the road to the Passo Fedaia.",
+        "sequence": "Follow the red and white signs for SAT path 602 and the Rifugio Contrin past the cable-car station and up the forest track into the woods. The track climbs in wide bends beside the Ruf de Contrin stream, then levels out into the open Val de Contrin, with the walls of the Marmolada group ahead. Past a drinking fountain it climbs the last meadows to the Rifugio Contrin, the hut of the Italian Alpini at 2,016 m, with its chapel. Come back the same way.",
+        "switches": "SAT 602 signs from the Ciampac car park; up the forest track beside the Ruf de Contrin; into the open Val de Contrin; up the last meadows to the Rifugio Contrin; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 602 (relation 7103863, reg_ref E602), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Contrin, the Alpini hut where the walk turns back (Maurizio Ceol on Wikimedia Commons, CC BY 3.0), 10 September 2011, 27 m from the line.",
+        route: "Official one-way walk of 4.7 km from The Ciampac cable-car car park at Alba di Canazei, where SAT path 602 starts, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 47 OSM ways along the published line out and back, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 602 and the Rifugio Contrin from Alba, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.6, km 4.4 (OSM nodes 5919337867, 5919337866).",
+        elevation: "Official one way: 4.7 km, grade E, from the Ciampac car park at Alba (about 1,500 m) to the Rifugio Contrin (2,016 m) (SAT, Catasto dei sentieri al 30.11.2025, path E602). There and back on the same track: 9.5 km with 486 m of climb in all, about 3 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E602 “Alba – Delba – parcheggio della funivia Cimpac – Rifugio Contrin”",
+          "No dog rule found online for the Comune di Canazei, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas) and OSM protected areas: no park, reserve or Natura 2000 site on the line (checked 6 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 33,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The forest track is used by the hut’s service vehicles: keep your dog close when one passes","The upper Val de Contrin is open and sunny: on warm days start early and carry water for your dog","In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "About a third shaded: the lower track climbs through spruce and larch woods; the Val de Contrin and the hut are in full sun.",
+      terrainDescription: "The classic way up the Val de Contrin from Canazei: a wide old track through the woods and then up an open alpine valley to the Rifugio Contrin, the hut of the Italian Alpini under the south walls of the Marmolada group, with its small chapel and the meadows around it.",
+      waterDescription: "OSM maps a drinking fountain on the track below the hut and another at the Rifugio Contrin; the Ruf de Contrin runs beside the track for much of the climb. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead at the car park, when vehicles pass and near the cows and the hut.",
+      tips: "Start at the Ciampac cable-car car park in Alba di Canazei: 4.7 km and about 490 m up to the Rifugio Contrin, then the same way back, about 3 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E602 Alba – Delba – parcheggio della funivia Cimpac – Rifugio Contrin", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.457227, lng: 11.787821, label: "The Ciampac cable-car car park at Alba di Canazei, where SAT path 602 starts" },
+      desc: "SAT path 602 from Alba di Canazei up the forest track and the open Val de Contrin to the Rifugio Contrin under the Marmolada: 9.5 km there and back with 486 m of climb, about 3 h 45."
+    },
+    'fassa-sat-vigo-ciampedie': {
+      // Hand audit: 6 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Vigo di Fassa / Vich – Rifugio Ciampedìe”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: San Giovanni di Fassa / Sèn Jan (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 6 Dec 2026). Roads: about 890 m of quiet village lanes and service roads above Vigo (Strada de Sènt’Uiana, Strada de Piz), about a third of the walk; no main road. The rest is mountain path, about 1.8 km OSM sac_scale mountain_hiking (T2). The register grades the path E. The line is OSM hiking route 544 (relation 3267400, reg_ref E544), 2.76 km against the register’s 2.84 km. The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). Shade 36% on OSM woods. Photo: the meadow and path at Ciampedìe under the Catinaccio, 35 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vigo di Fassa – Ruf de Pantl – Ciampedìe (San Giovanni di Fassa, Val di Fassa)",
+      distance: 5.7,
+      elevation: 578,
+      hours: '3.80',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, from Vigo di Fassa to the Rifugio Ciampedìe (2.8 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 5.7 km with 578 m of climb, about 3 h 45, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Vigo di Fassa, by the tourist office and the old town hall; there are car parks just above the centre and a drinking fountain at the start.",
+        "sequence": "Follow the red and white signs for SAT path 544 and Ciampedìe up the lanes above the village, past the last houses, with a drinking fountain on the way. Above the houses the path climbs steeply through the woods, crossing the Ruf de Pantl stream, under the cable car. It comes out on the meadows of Ciampedìe at about 2,000 m, past the huts Baita Checco and La Zondra to the Rifugio Ciampedìe, under the towers of the Catinaccio (Rosengarten). Come back the same way.",
+        "switches": "SAT 544 signs from the centre of Vigo; up the lanes past the last houses; up the steep path through the woods over the Ruf de Pantl; onto the meadows of Ciampedìe to the Rifugio Ciampedìe; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 544 (relation 3267400, reg_ref E544), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The meadows of Ciampedìe under the Catinaccio, where the walk turns back (Adert on Wikimedia Commons, CC BY-SA 4.0), 13 August 2017, 35 m from the line.",
+        route: "Official one-way walk of 2.8 km from The centre of Vigo di Fassa, by the tourist office, where SAT path 544 starts, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 544 and Ciampedìe from Vigo di Fassa, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, the start (OSM nodes 2405075281, 294112535, 453286412, 3674417525).",
+        elevation: "Official one way: 2.8 km, grade E, from Vigo di Fassa (about 1,400 m) to the Rifugio Ciampedìe (1,998 m) (SAT, Catasto dei sentieri al 30.11.2025, path E544). There and back on the same path: 5.7 km with 578 m of climb in all, about 3 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E544 “Vigo di Fassa / Vich – Rifugio Ciampedìe”",
+          "No dog rule found online for the Comune di San Giovanni di Fassa / Sèn Jan, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas) and OSM protected areas: no park, reserve or Natura 2000 site on the line (checked 6 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 36,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km of the walk is a steep mountain path (T2) through the woods: rocky and steep in places, take it slowly with old dogs or dogs not used to mountain paths, and with care on the way down","Ciampedìe is busy in summer, with the cable car, a children’s park and three huts: keep your dog on a lead on the plateau","In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Village lanes and steep mountain path",
+      shadeDescription: "About a third shaded: the steep path climbs through spruce woods; the lanes in Vigo and the meadows of Ciampedìe are in the sun.",
+      terrainDescription: "The old walkers’ way from Vigo di Fassa up to Ciampedìe, the wide meadow terrace under the west face of the Catinaccio (Rosengarten) that most people reach by cable car: a short, steep climb through the woods to one of the classic views of the Fassa Dolomites, with three huts on the plateau.",
+      waterDescription: "OSM maps a drinking fountain at the start in Vigo and another on the lanes above the village; the path crosses the Ruf de Pantl in the woods, and the huts at Ciampedìe have water. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead in Vigo and on the busy plateau of Ciampedìe.",
+      tips: "Start in the centre of Vigo di Fassa: 2.8 km and about 580 m up to Ciampedìe, then the same way back, about 3 h 45 in all, measured by ORMA. The path is steep: the cable car from Vigo reaches Ciampedìe too, if your dog would rather ride down.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E544 Vigo di Fassa / Vich – Rifugio Ciampedìe", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.420341, lng: 11.67333, label: "The centre of Vigo di Fassa, by the tourist office, where SAT path 544 starts" },
+      desc: "SAT path 544 from the centre of Vigo di Fassa, steeply up through the woods to the meadows and huts of Ciampedìe under the Catinaccio: 5.7 km there and back with 578 m of climb, about 3 h 45."
+    },
+    'fiemme-sat-lavaze-pala-di-santa': {
+      // Hand audit: 6 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Passo di Lavazè – Pala di Santa”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Ville di Fiemme (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 6 Dec 2026). Roads: about 40 m of service road at the pass; the rest is forest track (about 1.1 km) and mountain path (about 2.5 km). OSM gives the path no sac_scale; the register grades it E, and the last stretch to the summit is open and stony, so it carries the T2 caution. The line is OSM hiking route 574 (relation 7208037, reg_ref E574), 3.62 km against the register’s 3.72 km, drawn from the pass. The SAT register gives no climb or time: the climb is the summit (2,493 m) above the pass (1,807 m), 686 m, because the EU-DEM 25 m profile rounds off the summit (619 m), and the time is DIN 33466 on it. Shade 27% on OSM woods. Photo: the view from the summit of the Pala di Santa, 21 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo di Lavazè – Baito dei Bissi – Pala di Santa (Ville di Fiemme, Val di Fiemme)",
+      distance: 7.4,
+      elevation: 686,
+      hours: '4.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between the Passo di Lavazè and the Pala di Santa (3.7 km, grade E), with no climb or time. ORMA walks it from the pass to the summit and back on the same path: 7.4 km with 686 m of climb, about 4 h 35, the climb taken from the heights of the pass and the summit and the time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Passo di Lavazè (1,807 m), on the road between the Val di Fiemme and the Val d’Ega; there are car parks and a drinking fountain at the pass, by the small Lago di Lavazè.",
+        "sequence": "Follow the red and white signs for SAT path 574 and the Pala di Santa east from the pass, up the forest track through the spruce woods, past the water tanks of the Busa della Neve and a drinking fountain. Above the trees the path climbs the open slopes to the Baito dei Bissi, a small shepherds’ hut at 2,220 m, and then up the grassy ridge to the summit of the Pala di Santa (2,493 m), with the Latemar, the Val di Fiemme and the Lagorai all round. Come back the same way.",
+        "switches": "SAT 574 signs east from the Passo di Lavazè; up the forest track past the Busa della Neve; out of the trees to the Baito dei Bissi; up the grassy ridge to the summit of the Pala di Santa; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 574 (relation 7208037, reg_ref E574), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view from the summit of the Pala di Santa over the Val di Fiemme to the Lagorai, where the walk turns back (Maurizio Ceol on Wikimedia Commons, CC BY 3.0), 31 July 2007, 21 m from the line.",
+        route: "Official one-way walk of 3.7 km from The Passo di Lavazè, by the car parks at the pass, where SAT path 574 starts, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 7.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 574 and the Pala di Santa from the Passo di Lavazè, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 4630769527, 5051805023).",
+        elevation: "Official one way: 3.7 km, grade E, from the Passo di Lavazè (1,807 m) to the summit of the Pala di Santa (2,493 m) (SAT, Catasto dei sentieri al 30.11.2025, path E574). There and back on the same path: 7.4 km with 686 m of climb in all, the height of the summit above the pass (the EU-DEM 25 m model rounds off the summit and reads 619 m), about 4 h 35 by DIN 33466."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E574 “Passo di Lavazè – Pala di Santa”",
+          "No dog rule found online for the Comune di Ville di Fiemme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas) and OSM protected areas: no park, reserve or Natura 2000 site on the line (checked 6 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The path above the trees, from the Baito dei Bissi to the summit, is an open, stony mountain path (T2): steep in places, take it slowly with old dogs or dogs not used to mountain paths","The ridge is exposed to sun, wind and storms: on warm days start early, carry water for your dog, and turn back if a storm builds","In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Forest track and open mountain path",
+      shadeDescription: "About a quarter shaded: the forest track above the pass runs through spruce woods; the open slopes and the summit ridge are in full sun.",
+      terrainDescription: "A grassy summit at the end of the Lagorai’s western spur, the Pala di Santa is one of the great viewpoints over the Val di Fiemme: from the top the Latemar, the Pale di San Martino, the Lagorai and on a clear day the Adamello and the Ortles are in sight. The way up from the Passo di Lavazè is short and steady, through woods and over open pasture.",
+      waterDescription: "OSM maps drinking fountains at the Passo di Lavazè and on the forest track about 1.6 km from the pass; above the trees there is no water. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead at the pass and near the cows on the open slopes.",
+      tips: "Start at the Passo di Lavazè: 3.7 km and about 690 m up to the summit of the Pala di Santa, then the same way back, about 4 h 35 in all, measured by ORMA. Fill your dog’s bottle at the fountain on the forest track: there is none above the trees.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E574 Passo di Lavazè – Pala di Santa", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.354669, lng: 11.492736, label: "The Passo di Lavazè, by the car parks at the pass, where SAT path 574 starts" },
+      desc: "SAT path 574 from the Passo di Lavazè through the woods and up the open ridge past the Baito dei Bissi to the summit of the Pala di Santa, one of the great viewpoints over the Val di Fiemme: 7.4 km there and back with 686 m of climb, about 4 h 35."
+    },
+    'fassa-sat-canazei-passo-sella': {
+      // Hand audit: 6 December 2026, verified on arrival (new-trail Dolomites, SAT path register batch 1).
+      // the SAT path register (Catasto dei sentieri SAT): “Coi – Canazei – Colombela – Rifugio Carlo Valentini”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Canazei (no commune dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layers, checked 6 Dec 2026). Roads: about 400 m of streets in Canazei (Strèda dò Ruf de Antermont), including about 80 m of the main street (Strèda Dolomites); the rest is old cobbled track, forest track and path, OSM sac_scale hiking (T1). The register grades the path E. The line is OSM hiking route 655 (relation 7302362, reg_ref E655), 6.21 km against the register’s 6.28 km, drawn from Canazei. The SAT register gives no climb or time, so both are measured by ORMA (EU-DEM 25 m, DIN 33466). Shade 19% on OSM woods. Photo: the Marmolada from the slopes below the Passo Sella in June, 31 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Canazei – Val de Antermont – Pradel – Passo Sella – Rifugio Carlo Valentini (Canazei, Val di Fassa)",
+      distance: 12.6,
+      elevation: 742,
+      hours: '5.53',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Canazei and the Rifugio Carlo Valentini at the Passo Sella (6.3 km, grade E), with no climb or time. ORMA walks it from Canazei to the pass and back on the same path: 12.6 km with 742 m of climb, about 5 h 30, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Canazei, by the church of San Floriano and the old wooden houses; there are car parks along the street to the north.",
+        "sequence": "Follow the red and white signs for SAT path 655 and the Passo Sella up the Strèda dò Ruf de Antermont, out of the village into the Val de Antermont. Beside the stream the path passes the waterfall of the Rio Antermont, which falls over columns of basalt. The track climbs on through the woods and then over the open meadows of Pradel, on an old cobbled track, with the Sella group to the right and the Marmolada behind. It ends at the Rifugio Carlo Valentini at the Passo Sella (2,218 m), under the Sassolungo, by the pass road. Come back the same way.",
+        "switches": "SAT 655 signs from the church in Canazei; up the Strèda dò Ruf de Antermont into the Val de Antermont; past the basalt waterfall; up the old cobbled track over the meadows of Pradel; to the Rifugio Valentini at the Passo Sella; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 655 (relation 7302362, reg_ref E655), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Marmolada glacier from the slopes below the Passo Sella, on the way up from Canazei (Domthor on Wikimedia Commons, CC BY-SA 4.0), 10 June 2018, 31 m from the line.",
+        route: "Official one-way walk of 6.3 km from The church of San Floriano in the centre of Canazei, where SAT path 655 starts, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 12.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 655 and the Passo Sella from the centre of Canazei, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.1, km 0.2, km 0.9 (OSM nodes 7810377008, 13072004401, 13072004102, 13072003102).",
+        elevation: "Official one way: 6.3 km, grade E, from Canazei (about 1,460 m) to the Rifugio Carlo Valentini at the Passo Sella (2,218 m) (SAT, Catasto dei sentieri al 30.11.2025, path E655). There and back on the same path: 12.6 km with 742 m of climb in all, about 5 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E655 “Coi – Canazei – Colombela – Rifugio Carlo Valentini”",
+          "No dog rule found online for the Comune di Canazei, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS and EUAP protected areas) and OSM protected areas: no park, reserve or Natura 2000 site on the line (checked 6 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 19,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["This is a long walk, 12.6 km with about 740 m of climb: only for fit dogs used to long mountain days; carry food and plenty of water","The meadows of Pradel and the pass are open and sunny, and they are ski slopes in winter: on warm days start early","The walk ends at the Passo Sella by the pass road, which is busy in summer: keep your dog on a lead at the hut and the road","In summer cows may graze near the path and the huts: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Old cobbled track, forest track and path",
+      shadeDescription: "Mostly in the sun: only about a fifth of the walk is in the woods of the Val de Antermont; the meadows of Pradel and the pass are open.",
+      terrainDescription: "The old way from Canazei up to the Passo Sella: up the Val de Antermont, past the waterfall of the Rio Antermont over a rare wall of columnar basalt, and over the wide meadows of Pradel on an old cobbled track, between the Sella group and the Sassolungo, with the Marmolada glacier behind all the way.",
+      waterDescription: "OSM maps a drinking fountain on the track about halfway up, below Pradel; the Ruf de Antermont runs beside the lower part, and the Rifugio Valentini at the pass has water. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead in Canazei, near the cows on the meadows and at the Passo Sella, where the pass road is busy.",
+      tips: "Start at the church of San Floriano in Canazei: 6.3 km and about 740 m up to the Rifugio Valentini at the Passo Sella, then the same way back, about 5 h 30 in all, measured by ORMA. A long day: start early.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E655 Coi – Canazei – Colombela – Rifugio Carlo Valentini", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.476281, lng: 11.771043, label: "The church of San Floriano in the centre of Canazei, where SAT path 655 starts" },
+      desc: "SAT path 655 from Canazei up the Val de Antermont, past a waterfall over basalt columns and over the meadows of Pradel, to the Rifugio Carlo Valentini at the Passo Sella under the Sassolungo: 12.6 km there and back with 742 m of climb, about 5 h 30."
     }
   };
 

@@ -606,8 +606,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 825 and 823 with walks in the Priental and the Ammergau Alps
     // (the Bärnsee nature trail and the Bankerlweg near Aschau im Chiemgau,
     // and the Hohe Bleick from Unternogg).
-    expect(catalogue).toHaveLength(825);
-    expect(currentSiteTrails(catalogue)).toHaveLength(823);
+    // Then 829 and 827 with four Val di Fassa and Val di Fiemme walks from
+    // the SAT path register: the Rifugio Contrin from Alba, Ciampedìe from
+    // Vigo di Fassa, the Pala di Santa from the Passo di Lavazè and the
+    // Passo Sella from Canazei.
+    expect(catalogue).toHaveLength(829);
+    expect(currentSiteTrails(catalogue)).toHaveLength(827);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -2859,6 +2859,57 @@
       }
     },
     {
+      "id": "fassa-sat-alba-rifugio-contrin",
+      "approvedReviewId": "commons-fassa-sat-alba-rifugio-contrin-on-route",
+      "approvedAt": "2026-12-06T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-sat-alba-rifugio-contrin.jpg",
+        "heroImage": "images/trails/fassa-sat-alba-rifugio-contrin.jpg",
+        "imageAlt": "A stone mountain hut with red shutters and a wooden roof, its green sign reading Rifugio Contrin, flags on a line and larches and rock walls behind under a blue sky",
+        "imageCredit": "The Rifugio Contrin, the Alpini hut where the walk turns back",
+        "imageCreditText": "The Rifugio Contrin, the Alpini hut where the walk turns back by Maurizio Ceol",
+        "imageCreator": "Maurizio Ceol",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Contrin_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fassa-sat-canazei-passo-sella",
+      "approvedReviewId": "commons-fassa-sat-canazei-passo-sella-on-route",
+      "approvedAt": "2026-12-06T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-sat-canazei-passo-sella.jpg",
+        "heroImage": "images/trails/fassa-sat-canazei-passo-sella.jpg",
+        "imageAlt": "A green mountain slope in front of a wide snowy glacier and dark rock peaks, with big white clouds in a blue sky",
+        "imageCredit": "The Marmolada glacier from the slopes below the Passo Sella, on the way up from Canazei",
+        "imageCreditText": "The Marmolada glacier from the slopes below the Passo Sella, on the way up from Canazei by Domthor",
+        "imageCreator": "Domthor",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Marmolada_in_Giugno.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fassa-sat-vigo-ciampedie",
+      "approvedReviewId": "commons-fassa-sat-vigo-ciampedie-on-route",
+      "approvedAt": "2026-12-06T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fassa-sat-vigo-ciampedie.jpg",
+        "heroImage": "images/trails/fassa-sat-vigo-ciampedie.jpg",
+        "imageAlt": "A gravel path across a green meadow with walkers and a dog, a wooden hut and larches, and the pale rock towers of the Catinaccio under a deep blue sky",
+        "imageCredit": "The meadows of Ciampedìe under the Catinaccio, where the walk turns back",
+        "imageCreditText": "The meadows of Ciampedìe under the Catinaccio, where the walk turns back by Adert",
+        "imageCreator": "Adert",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gruppo_del_Catinaccio_-_Ciampedie2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "fassa-segreti-di-una-volta",
       "approvedReviewId": "commons-fassa-segreti-di-una-volta-on-route",
       "approvedAt": "2026-10-26T15:00:00.000Z",
@@ -3110,6 +3161,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:38040_Valfloriana,_Province_of_Trento,_Italy_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fiemme-sat-lavaze-pala-di-santa",
+      "approvedReviewId": "commons-fiemme-sat-lavaze-pala-di-santa-on-route",
+      "approvedAt": "2026-12-06T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiemme-sat-lavaze-pala-di-santa.jpg",
+        "heroImage": "images/trails/fiemme-sat-lavaze-pala-di-santa.jpg",
+        "imageAlt": "A view from a mountain top down wooded slopes and a rocky crest to a green valley with villages, and long ranges of mountains under white clouds and a blue sky",
+        "imageCredit": "The view from the summit of the Pala di Santa over the Val di Fiemme to the Lagorai, where the walk turns back",
+        "imageCreditText": "The view from the summit of the Pala di Santa over the Val di Fiemme to the Lagorai, where the walk turns back by Maurizio Ceol",
+        "imageCreator": "Maurizio Ceol",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Dalla_pala_di_santa_il_cucal,_e_il_il_cornon,_sullo_sfondo_il_lagorai_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
