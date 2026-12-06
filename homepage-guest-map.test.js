@@ -113,4 +113,19 @@ describe('guest homepage: ideas first', () => {
     expect(css).toMatch(/@media \(max-width:520px\)\{[^}]*\.hp-route-key\{/);
   });
 
+  // Owner, 6 Dec 2026: the drawn background was "not accurate, just a
+  // sketch". The route sits on the trail page's map (explore-map.js) with the
+  // walk line in its fit colour; the marks are drawn in the map's own pixels;
+  // the drawing stays as the fallback; a dog switch keeps the same map.
+  test('the route preview is drawn on the real map, marks on the line', () => {
+    expect(controller).toContain('<span class="hp-route-basemap" id="hpRouteMap"></span><span class="hp-route-overlay">');
+    expect(controller).toContain("explore.setSelected(map, shown.t, { routeColor: shown.colour, fit: false });");
+    expect(controller).toContain('xy: function (p) { var q = map.project([Number(p[1]), Number(p[0])]); return [q.x, q.y]; },');
+    expect(controller).toContain('runtime.whenVisible(slot, function () {');
+    expect(controller).toContain('slot.parentNode.replaceChild(old, slot);');
+    expect(controller).toMatch(/section\.outerHTML = previewHtml\(featured\(weeklyCollection\(\)\)\);\s*mountRouteMap\(\);/);
+    expect(controller).toMatch(/el\.content\.innerHTML = ideasHtml \+ previewHtml\(feat\);\s*mountRouteMap\(\);/);
+    expect(css).toContain('.hp-route-basemap,.hp-route-basemap.maplibregl-map,.hp-route-overlay{position:absolute;inset:0;display:block;}');
+  });
+
 });
