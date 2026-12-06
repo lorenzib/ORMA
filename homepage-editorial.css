@@ -931,7 +931,7 @@ html.orma-app #liMoveSearch{display:none !important;}
   .hp-preview-card.hp-route-card{grid-template-columns:1fr;}
   .hp-route-map{min-height:300px;border-right:0;border-bottom:1px solid var(--paper-line);}
 }
-@media (max-width:520px){.hp-route-mark rect,.hp-route-mark text:not(.hp-route-sign){display:none;}}
+@media (max-width:520px){.hp-route-mark rect,.hp-route-mark path,.hp-route-mark text:not(.hp-route-sign){display:none;}}
 .hp-route-key{display:none;}
 @media (max-width:520px){
   .hp-route-key{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0;padding:12px 16px;border-bottom:1px solid var(--paper-line);list-style:none;font-size:14px;}
