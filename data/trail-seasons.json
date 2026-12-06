@@ -658,6 +658,48 @@
         "highPoint": 250
       }
     },
+    "aschau-baernsee-naturerlebnisweg": {
+      "highPoint": 610,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Tourist Info Aschau im Chiemgau, Winterwanderung Bärnsee Naturerlebnisweg (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/it/r/64671361",
+          "accessedAt": "2026-12-05"
+        }
+      }
+    },
+    "aschau-bankerlweg": {
+      "highPoint": 682,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Tourist Info Aschau im Chiemgau, Bankerlweg – Bayerischer Entschleunigungsweg (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/it/r/17346644",
+          "accessedAt": "2026-12-05"
+        }
+      }
+    },
     "ascona-locarno-arcegno-energy-places": {
       "highPoint": 445,
       "snow": {
@@ -721,6 +763,24 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/812604280",
           "accessedAt": "2026-11-12"
+        }
+      }
+    },
+    "bad-kohlgrub-hoernle-alpine-round": {
+      "highPoint": 1530,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Naturpark Ammergauer Alpen, Themenweg – Alpenrunde (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/it/r/802042069",
+          "accessedAt": "2026-12-05"
         }
       }
     },
@@ -10929,6 +10989,25 @@
         "highPoint": 1704
       }
     },
+    "unterammergau-hoernle-alm": {
+      "highPoint": 1454,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Naturpark Ammergauer Alpen, Wanderung – Hörnle-Alm Unterammergau (Outdooractive, best season; the board lists April to November and closes the way over the Mittleres Hörnle from 15 December to 30 April, so ORMA starts in May)",
+          "url": "https://www.outdooractive.com/it/r/21502328",
+          "accessedAt": "2026-12-05"
+        }
+      }
+    },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
       "highPoint": 1705,
       "recommended": {
@@ -11034,6 +11113,24 @@
         ],
         "likelihood": "likely",
         "highPoint": 1729
+      }
+    },
+    "unternogg-hohe-bleick": {
+      "highPoint": 1573,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Naturpark Ammergauer Alpen, Bergtour – Hohe Bleick (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/it/r/3954427",
+          "accessedAt": "2026-12-05"
+        }
       }
     },
     "val-borbera-monte-giarolo": {

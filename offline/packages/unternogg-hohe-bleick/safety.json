@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "unternogg-hohe-bleick",
+  "generatedAt": "2026-12-06T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.6,
+    "ascentM": 794,
+    "highestPointM": 1573,
+    "expectedDuration": "6 h",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 47.646717,
+    "lng": 10.970009,
+    "label": "Halbammer car park by the Unternogg forester’s house (Königsstraße)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path from the Lähnbachhütte to the Niederbleick is narrow and partly steep: sturdy shoes, and take it slowly with your dog.",
+    "Round the summits you are in the Ammergebirge nature reserve, where no dog may run free.",
+    "Don’t take the steep ridge descent to Wildsteig that the board offers as an alternative: it needs sure footing and is not part of this walk.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-06",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Unternogg to the Niederbleick and the Hohe Bleick": "Da Unternogg alla Niederbleick e alla Hohe Bleick",
+    "Halbammer car park by the Unternogg forester’s house (Königsstraße)": "Parcheggio Halbammer presso la casa forestale di Unternogg (Königsstraße)",
+    "The path from the Lähnbachhütte to the Niederbleick is narrow and partly steep: sturdy shoes, and take it slowly with your dog.": "Il sentiero dalla Lähnbachhütte alla Niederbleick è stretto e in parte ripido: scarpe robuste, e procedi con calma con il cane.",
+    "Round the summits you are in the Ammergebirge nature reserve, where no dog may run free.": "Intorno alle cime sei nella riserva naturale dell’Ammergebirge, dove nessun cane può correre libero.",
+    "Don’t take the steep ridge descent to Wildsteig that the board offers as an alternative: it needs sure footing and is not part of this walk.": "Non prendere la ripida discesa in cresta verso Wildsteig che l’ente propone come alternativa: richiede passo sicuro e non fa parte di questo percorso."
+  }
+}

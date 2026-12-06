@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bad-kohlgrub-hoernle-alpine-round",
+  "generatedAt": "2026-12-06T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.8,
+    "ascentM": 807,
+    "highestPointM": 1530,
+    "expectedDuration": "4 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 47.659123,
+    "lng": 11.048975,
+    "label": "Hörnlebahn car park, Bad Kohlgrub"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The descent from the Hinteres Hörnle is on narrow mountain paths (T2): the board asks for sturdy shoes and sure footing; take it slowly with your dog.",
+    "On the meadow below the Hinteres Hörnle follow the intermediate signposts from one to the next.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-06",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Hörnle alpine round from Bad Kohlgrub": "Il giro alpino dello Hörnle da Bad Kohlgrub",
+    "Hörnlebahn car park, Bad Kohlgrub": "Parcheggio della Hörnlebahn, Bad Kohlgrub",
+    "The descent from the Hinteres Hörnle is on narrow mountain paths (T2): the board asks for sturdy shoes and sure footing; take it slowly with your dog.": "La discesa dallo Hinteres Hörnle è su stretti sentieri di montagna (T2): l’ente chiede scarpe robuste e passo sicuro; procedi con calma con il cane.",
+    "On the meadow below the Hinteres Hörnle follow the intermediate signposts from one to the next.": "Sul prato sotto lo Hinteres Hörnle segui i cartelli intermedi dall’uno all’altro.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "unterammergau-hoernle-alm",
+  "generatedAt": "2026-12-06T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.1,
+    "ascentM": 693,
+    "highestPointM": 1454,
+    "expectedDuration": "5 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 47.625593,
+    "lng": 11.033386,
+    "label": "Hikers’ car park Kappel, Unterammergau"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Over the Mittleres Hörnle and the Zeitberg the way is a mountain path (T2): sturdy shoes, and take it slowly with your dog.",
+    "From 15 December to 30 April the way over the Mittleres Hörnle is closed for wildlife: don’t walk this loop then.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-06",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Kappel in Unterammergau to the Hörnle-Alm and over the Zeitberg": "Da Kappel a Unterammergau alla Hörnle-Alm e sullo Zeitberg",
+    "Hikers’ car park Kappel, Unterammergau": "Parcheggio escursionisti Kappel, Unterammergau",
+    "Over the Mittleres Hörnle and the Zeitberg the way is a mountain path (T2): sturdy shoes, and take it slowly with your dog.": "Sul Mittleres Hörnle e sullo Zeitberg il percorso è un sentiero di montagna (T2): scarpe robuste, e procedi con calma con il cane.",
+    "From 15 December to 30 April the way over the Mittleres Hörnle is closed for wildlife: don’t walk this loop then.": "Dal 15 dicembre al 30 aprile il passaggio sul Mittleres Hörnle è chiuso per la fauna: non percorrere questo anello in quel periodo.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
+  }
+}

@@ -385,6 +385,17 @@
           "notes": "The loop starts at the top of the Vinouve chairlift above Les Karellis, an open chairlift that runs only on some summer days."
         }
       }
+    },
+    {
+      "id": "bad-kohlgrub-hoernle-alpine-round",
+      "fields": {
+        "liftAccess": {
+          "type": "chairlift",
+          "dependency": "optional",
+          "name": "Hörnlebahn",
+          "notes": "The board offers the old Hörnle chairlift to spare the first 500 m of climb; the walk climbs on foot beside it from the valley-station car park and rides no lift."
+        }
+      }
     }
   ]
 }

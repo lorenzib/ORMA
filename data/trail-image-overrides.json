@@ -717,6 +717,40 @@
       }
     },
     {
+      "id": "aschau-baernsee-naturerlebnisweg",
+      "approvedReviewId": "commons-aschau-baernsee-naturerlebnisweg-on-route",
+      "approvedAt": "2026-12-06T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/aschau-baernsee-bach-path.jpg",
+        "heroImage": "images/trails/aschau-baernsee-bach-path.jpg",
+        "imageAlt": "A gravel path runs beside a reedy brook and a green meadow, with birches and spruces on the left and wooded mountains under a blue sky with white clouds",
+        "imageCredit": "The path along the Bärnseebach in the Bärnsee moor, in May",
+        "imageCreditText": "The path along the Bärnseebach in the Bärnsee moor, in May by Wasquewhat",
+        "imageCreator": "Wasquewhat",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:B%C3%A4rnseebach.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "aschau-bankerlweg",
+      "approvedReviewId": "commons-aschau-bankerlweg-on-route",
+      "approvedAt": "2026-12-06T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/aschau-bankerlweg-poelching-view.jpg",
+        "heroImage": "images/trails/aschau-bankerlweg-poelching-view.jpg",
+        "imageAlt": "Cows graze a wide green pasture behind a wire fence, with a village with a twin-towered church below wooded mountains and a rocky ridge under a cloudy sky",
+        "imageCredit": "Aschau and the Kampenwand from the meadows at Pölching, in September",
+        "imageCreditText": "Aschau and the Kampenwand from the meadows at Pölching, in September by Karsten Ratzke",
+        "imageCreator": "Karsten Ratzke",
+        "imageLicence": "CC0 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Aschau_von_P%C3%B6lching.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "ascona-locarno-arcegno-energy-places",
       "approvedReviewId": "commons-ascona-locarno-arcegno-energy-places-on-route",
       "approvedAt": "2026-12-02T21:00:00.000Z",
@@ -815,6 +849,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cumulo_legna_auronzo.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bad-kohlgrub-hoernle-alpine-round",
+      "approvedReviewId": "commons-bad-kohlgrub-hoernle-alpine-round-on-route",
+      "approvedAt": "2026-12-06T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bad-kohlgrub-hinteres-hoernle-aerial.jpg",
+        "heroImage": "images/trails/bad-kohlgrub-hinteres-hoernle-aerial.jpg",
+        "imageAlt": "An aerial view of a grassy summit with a cross and a winding path, between spruce forests, with rows of wooded and rocky mountains under a soft evening sky",
+        "imageCredit": "The Hinteres Hörnle and its summit path from the air, shortly before sunset in June (cropped from the panorama)",
+        "imageCreditText": "The Hinteres Hörnle and its summit path from the air, shortly before sunset in June (cropped from the panorama) by Stefan V. Baumgartner",
+        "imageCreator": "Stefan V. Baumgartner",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Luftbild-Panorama_vom_Hinteren_H%C3%B6rnle.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -11484,6 +11535,23 @@
       }
     },
     {
+      "id": "unterammergau-hoernle-alm",
+      "approvedReviewId": "mapillary-unterammergau-hoernle-alm-on-route",
+      "approvedAt": "2026-12-06T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/unterammergau-kappel-meadows.jpg",
+        "heroImage": "images/trails/unterammergau-kappel-meadows.jpg",
+        "imageAlt": "A gravel track curves through green meadows past two wooden hay barns, with spruce woods and blue mountain ridges with a little snow under a clear sky",
+        "imageCredit": "The gravel track over the meadows near Kappel, with hay barns and the Ammergau Alps, in spring",
+        "imageCreditText": "The gravel track over the meadows near Kappel, with hay barns and the Ammergau Alps, in spring by msdess",
+        "imageCreator": "msdess",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=119623910692150",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "unterengadin-guarda-ardez-hike-between-two-engadin-villages",
       "approvedReviewId": "commons-unterengadin-guarda-ardez-hike-between-two-engadin-villages-on-route",
       "approvedAt": "2026-11-04T12:00:00.000Z",
@@ -11582,6 +11650,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:BfZernezTotal.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "unternogg-hohe-bleick",
+      "approvedReviewId": "commons-unternogg-hohe-bleick-on-route",
+      "approvedAt": "2026-12-06T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hohe-bleick-niederbleick-cross.jpg",
+        "heroImage": "images/trails/hohe-bleick-niederbleick-cross.jpg",
+        "imageAlt": "A tall wooden summit cross against a deep blue sky, with spruce forest, the last patches of snow and snowy mountains on the horizon",
+        "imageCredit": "The summit cross on the Niederbleick, the viewpoint of the walk, in early April",
+        "imageCreditText": "The summit cross on the Niederbleick, the viewpoint of the walk, in early April by Wasquewhat",
+        "imageCreator": "Wasquewhat",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Niederbleick,_Gipfelkreuz.jpg",
         "imageSourceType": "licensed-source"
       }
     },

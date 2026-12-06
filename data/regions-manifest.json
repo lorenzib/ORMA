@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:42:32.874Z",
+  "generatedAt": "2026-12-06T14:57:17.617Z",
   "regions": {
     "dolomites": {
       "trailCount": 467,
@@ -855,9 +855,15 @@
       "optional": []
     },
     "bavaria": {
-      "trailCount": 0,
-      "trails": "data/regions/bavaria-trails.js?v=5c23f1a8921e",
-      "details": {},
+      "trailCount": 5,
+      "trails": "data/regions/bavaria-trails.js?v=47c32928c62d",
+      "details": {
+        "aschau-bankerlweg": "data/trail-details/aschau-bankerlweg.js?v=a219bf8e543d",
+        "unterammergau-hoernle-alm": "data/trail-details/unterammergau-hoernle-alm.js?v=f807f7f37812",
+        "bad-kohlgrub-hoernle-alpine-round": "data/trail-details/bad-kohlgrub-hoernle-alpine-round.js?v=2114f60b383f",
+        "unternogg-hohe-bleick": "data/trail-details/unternogg-hohe-bleick.js?v=182e31518495",
+        "aschau-baernsee-naturerlebnisweg": "data/trail-details/aschau-baernsee-naturerlebnisweg.js?v=fb934ad5579e"
+      },
       "water": "data/regions/bavaria-water.geojson",
       "hutsBars": "data/regions/bavaria-huts-bars.geojson",
       "dogRoutes": "dog-friendly-routes.geojson",
@@ -1690,6 +1696,11 @@
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "tyrol",
     "seeboden-sueduferweg": "tyrol",
     "seeboden-tschiernock-hoehenrundweg": "tyrol",
+    "aschau-bankerlweg": "bavaria",
+    "unterammergau-hoernle-alm": "bavaria",
+    "bad-kohlgrub-hoernle-alpine-round": "bavaria",
+    "unternogg-hohe-bleick": "bavaria",
+    "aschau-baernsee-naturerlebnisweg": "bavaria",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2569,6 +2580,11 @@
     "seeboden-sueduferweg": "sueduferweg-millstaetter-see",
     "seeboden-tschiernock-hoehenrundweg": "tschiernock-hoehenrundweg-sommereggerhuette",
     "valle-maira-sentiero-dei-ciclamini": "sentiero-dei-ciclamini-macra",
+    "aschau-bankerlweg": "bankerlweg-aschau",
+    "unterammergau-hoernle-alm": "hoernle-alm-unterammergau",
+    "bad-kohlgrub-hoernle-alpine-round": "hoernle-alpenrunde-bad-kohlgrub",
+    "unternogg-hohe-bleick": "hohe-bleick-unternogg",
+    "aschau-baernsee-naturerlebnisweg": "baernsee-naturerlebnisweg-winter",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3386,6 +3402,11 @@
     "sueduferweg-millstaetter-see": "seeboden-sueduferweg",
     "tschiernock-hoehenrundweg-sommereggerhuette": "seeboden-tschiernock-hoehenrundweg",
     "sentiero-dei-ciclamini-macra": "valle-maira-sentiero-dei-ciclamini",
+    "bankerlweg-aschau": "aschau-bankerlweg",
+    "hoernle-alm-unterammergau": "unterammergau-hoernle-alm",
+    "hoernle-alpenrunde-bad-kohlgrub": "bad-kohlgrub-hoernle-alpine-round",
+    "hohe-bleick-unternogg": "unternogg-hohe-bleick",
+    "baernsee-naturerlebnisweg-winter": "aschau-baernsee-naturerlebnisweg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

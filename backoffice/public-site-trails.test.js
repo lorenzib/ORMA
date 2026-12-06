@@ -596,8 +596,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 815 and 813 with the first walk from the Cuneo tourist board’s
     // own site: the Sentiero dei Ciclamini loop from Macra in the Maira
     // valley.
-    expect(catalogue).toHaveLength(815);
-    expect(currentSiteTrails(catalogue)).toHaveLength(813);
+    // Then 820 and 818 with walks in the Ammergau Alps and the Priental
+    // (the Bärnsee nature trail and the Bankerlweg near Aschau im Chiemgau,
+    // the Hörnle-Alm loop from Unterammergau, the Hörnle alpine round from
+    // Bad Kohlgrub, and the Hohe Bleick from Unternogg).
+    expect(catalogue).toHaveLength(820);
+    expect(currentSiteTrails(catalogue)).toHaveLength(818);
   });
 
   test('requires the artwork the public trail page needs',()=>{
