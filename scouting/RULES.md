@@ -116,6 +116,7 @@ Owner: "make sure that the scouting is considering mountain walks from now on, w
 - Check these for every walk: the commune's police or animal regulation, park rules, and Natura 2000 measures. Give a source for each.
 - A ban on land beside the path (meadows, churchyards, lakes) is not a walk ban. Gardens are.
 - **Lead rule that won't open (owner, 4 Dec 2026):** when a commune's dog or lead regulation is indexed online but its text can't be opened, build the walk with the lead line and note in the record that the source is unconfirmed. First case: Piancavallo (Aviano rural police regulation, art. 43).
+- **Archived copies don’t count (owner, 6 Dec 2026):** archived copies (Internet Archive etc.) don’t count as a dog-rule source; hold until the live official page can be read. First case: Bad Kohlgrub.
 
 ## Winter quota (20 Nov)
 - At least 3 in 10 walks added in any 30 days must be good all winter: in season, and not hidden, in each of December, January and February. See `backoffice/OPERATING_STANDARD.md`.
@@ -123,6 +124,7 @@ Owner: "make sure that the scouting is considering mountain walks from now on, w
 - The quota never relaxes a screening rule.
 - **Prepared winter path with no months (owner, 4 Dec 2026):** when a board marks a walk as a prepared winter path and lists it on its winter map but gives no months, build it as a winter walk with the default Nov–Apr season (St-Luc – Chandolin).
 - **Snowshoes on the equipment list (owner, 4 Dec 2026):** if a board recommends snowshoes for a walk, it is a snowshoe route and is held, even when the same board calls it a prepared winter path. First case: Dobratsch – Rosstratte (OA 9412491).
+- **Any snowshoe mention holds (owner, 6 Dec 2026):** any mention of snowshoes on a walk’s page, a stock equipment-rental line included, holds it. First case: seven Naturpark Ammergauer Alpen winter walks.
 - **Winter walks that work without snow (owner, 4 Dec 2026):** a winter walk whose line follows OSM paths or tracks throughout (no meadow-only, groomed-only or frozen-lake stretch), is not on a ski run, is not closed in summer and passes the summer checks is built year-round, with a best time that covers summer as well (summer board months where a summer record of the place exists). Otherwise it stays winter-only and the record says why.
   - In `data/trail-seasons.json` a year-round winter walk keeps its winter board months in `recommended.months`, adds the summer months and their source in `recommended.summer`, and the call in `yearRound: { decided, why }`; a winter-only one carries `winterOnly: { decided, why }`. The winter-walks collection keeps its December–March months.
 

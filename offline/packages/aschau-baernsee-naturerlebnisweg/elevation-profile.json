@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aschau-baernsee-naturerlebnisweg",
+  "distanceKm": 2.7,
+  "ascentM": 1,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 600
+    },
+    {
+      "km": 0.2,
+      "elev": 608
+    },
+    {
+      "km": 0.5,
+      "elev": 605
+    },
+    {
+      "km": 0.7,
+      "elev": 606
+    },
+    {
+      "km": 0.9,
+      "elev": 606
+    },
+    {
+      "km": 1,
+      "elev": 598
+    },
+    {
+      "km": 1.2,
+      "elev": 597
+    },
+    {
+      "km": 1.5,
+      "elev": 596
+    },
+    {
+      "km": 1.7,
+      "elev": 596
+    },
+    {
+      "km": 1.9,
+      "elev": 597
+    },
+    {
+      "km": 2.1,
+      "elev": 598
+    },
+    {
+      "km": 2.3,
+      "elev": 602
+    },
+    {
+      "km": 2.5,
+      "elev": 610
+    },
+    {
+      "km": 2.7,
+      "elev": 600
+    }
+  ]
+}

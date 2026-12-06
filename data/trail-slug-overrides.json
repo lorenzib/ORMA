@@ -3522,6 +3522,7 @@
       "slug": "herzerlweg-zur-gamskogelhuette",
       "gloss": "a family round from the Katschberg pass above the Landal chalets and through the gate onto path 19, the Herzerlweg, past the Marienkapelle with its fence of wooden hearts to the Gamskogelhütte, and back down the summer sled road into the Lungau and through the tunnel to the pass"
     },
+<<<<<<< HEAD
     "campiglio-condino-san-lorenzo": {
       "name": "San Lorenzo above Condino, by the paths of the Great War",
       "slug": "condino-san-lorenzo-grande-guerra",
@@ -3531,6 +3532,22 @@
       "name": "Vallesinella: the Middle and Lower Falls and Malga Brenta Bassa",
       "slug": "vallesinella-cascate-malga-brenta-bassa",
       "gloss": "a woodland loop in the Adamello Brenta park from the Vallesinella car park above Madonna di Campiglio, past the Middle and Lower Vallesinella waterfalls and down forest tracks to Malga Fratte, with a short look into the gorge, then up the Val Brenta to the meadows of Malga Brenta Bassa and back to the falls"
+=======
+    "aschau-baernsee-naturerlebnisweg": {
+      "name": "The Bärnsee nature trail near Aschau im Chiemgau",
+      "slug": "baernsee-naturerlebnisweg-winter",
+      "gloss": "a level walk from the car park by the moor bathing place below the Café Pauli along the Bärnsee nature trail with its information boards, over the meadows to the Bärnsee, along the reedy shore on the boardwalk and back"
+    },
+    "aschau-bankerlweg": {
+      "name": "The Bankerlweg bench path above Aschau im Chiemgau",
+      "slug": "bankerlweg-aschau",
+      "gloss": "a panoramic path above Hohenaschau past twenty themed benches and eleven relaxation stations, over the meadows to Pölching with views of the Hohenaschau castle, the parish church and the Kampenwand, and back the same way"
+    },
+    "unternogg-hohe-bleick": {
+      "name": "From Unternogg to the Niederbleick and the Hohe Bleick",
+      "slug": "hohe-bleick-unternogg",
+      "gloss": "from the Halbammer car park by the Unternogg forester’s house on the Königsstraße up forest roads past the Saulochhütte, on a narrow path past the Lähnbachhütte to the Niederbleick viewpoint and on to the wooded top of the Hohe Bleick, and back the same way"
+>>>>>>> origin/main
     }
   }
 }

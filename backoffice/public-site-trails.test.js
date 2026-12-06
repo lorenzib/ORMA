@@ -603,12 +603,20 @@ describe('the existing-site verification boundary',()=>{
     // Bayrischzell high path, and the Soinsee from the Ursprungtal).
     // Then 822 and 820 with the first walk that crosses into Land Salzburg:
     // the Herzerlweg on the Katschberg.
+<<<<<<< HEAD
     // Then 824 and 822 with two Trentino walks from Madonna di Campiglio
     // APT: the year-round woodland loop to San Lorenzo above Condino in the
     // Valle del Chiese, and the Vallesinella waterfalls to Malga Brenta
     // Bassa.
     expect(catalogue).toHaveLength(824);
     expect(currentSiteTrails(catalogue)).toHaveLength(822);
+=======
+    // Then 825 and 823 with walks in the Priental and the Ammergau Alps
+    // (the Bärnsee nature trail and the Bankerlweg near Aschau im Chiemgau,
+    // and the Hohe Bleick from Unternogg).
+    expect(catalogue).toHaveLength(825);
+    expect(currentSiteTrails(catalogue)).toHaveLength(823);
+>>>>>>> origin/main
   });
 
   test('requires the artwork the public trail page needs',()=>{
