@@ -505,14 +505,18 @@ describe('shared navigation hardening', () => {
     expect(top.querySelector('.topbar-search').getAttribute('action')).toBe('/browse-trails.html');
   });
 
-  test('the iPhone app keeps its own tab bar, so the site one is not added', () => {
+  test('the iPhone app uses the same tab bar, with Trails on its map and list', () => {
     const frame = document.createElement('iframe');
     document.body.appendChild(frame);
     const isolated = frame.contentWindow;
     isolated.document.documentElement.classList.add('orma-app');
     isolated.document.body.innerHTML = '<nav class="topnav"><a class="brand" href="/">ORMA</a><div class="links"></div></nav>';
     isolated.eval(mobileNav);
-    expect(isolated.document.querySelector('.site-tabbar')).toBeNull();
+    const bar = isolated.document.querySelector('.site-tabbar');
+    expect(bar).not.toBeNull();
+    expect([...bar.querySelectorAll('a')].map(link => link.getAttribute('href').replace(/^.*\//, '')))
+      .toEqual(['index.html', 'collections.html', 'walk.html', 'saved.html', 'journal.html']);
+    expect(isolated.document.body.classList.contains('app-tabs')).toBe(true);
   });
 });
 

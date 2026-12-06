@@ -241,7 +241,10 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
     document.body.classList.add('app-saved-hub');
     root = document.createElement('div');
     root.className = 'app-saved';
-    document.body.insertBefore(root, document.body.firstChild);
+    // Under the website's green header, which the app shows on every screen.
+    const header = document.querySelector('body > .topnav');
+    if(header) header.after(root);
+    else document.body.insertBefore(root, document.body.firstChild);
     root.addEventListener('click', onClick);
     if(window.DoloPawsAuth) load();
     else { draw(); window.addEventListener('dolopaws-auth-ready', load, { once:true }); }
