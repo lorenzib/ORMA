@@ -107,6 +107,9 @@ describe('guest homepage: ideas first', () => {
     expect(controller).toContain("tx('Highest point · {m} m'");
     expect(controller).toContain('function routeWalk()');
     expect(controller).toContain('function withDog(key, work)');
+    // Places that share a spot keep both labels readable (start and water, 6 Dec).
+    expect(controller).toContain('var marks = labels + placed.map(');
+    expect(css).toContain('.hp-route-mark rect,.hp-route-mark path,.hp-route-mark text:not(.hp-route-sign){display:none;}');
     expect(controller).toContain('data-action="route-dog"');
     expect(controller).toContain("a === 'route-dog'");
     expect(css).toContain('.hp-route-card{');
