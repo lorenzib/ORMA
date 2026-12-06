@@ -3,6 +3,8 @@ const path = require('path');
 
 // Trail page layout D (owner's pick, 4 Dec 2026): map on top with the photo
 // as a tile, rating under the title, four cards switched by a menu.
+// Option A (5 Dec 2026): one quiet line under the title, short description,
+// short dog points.
 const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
 const script = fs.readFileSync(path.join(__dirname, 'trail-layout.js'), 'utf8');
 const css = fs.readFileSync(path.join(__dirname, 'trail-layout.css'), 'utf8');
@@ -38,9 +40,54 @@ describe('trail page layout D', () => {
     expect(document.querySelector('#trailMapBox .tl-phototile')).not.toBeNull();
   });
 
-  test('the rating sits straight under the title', () => {
+  test('one quiet line under the title holds the rating, Verified, risk and season', () => {
     load();
-    expect(document.querySelector('.td2-title-row').nextElementSibling.id).toBe('heroRating');
+    const line = document.querySelector('.td2-title-row').nextElementSibling;
+    expect(line.classList.contains('td2-tags')).toBe(true);
+    expect(line.firstElementChild.id).toBe('heroRating');
+    expect(line.querySelector('#verifiedSeal')).not.toBeNull();
+    expect(line.querySelector('#tdRiskLine')).not.toBeNull();
+    expect(css).toContain('html.tl-d .td2 .td2-hero .td2-tags .dp-badge,');
+    expect(css).toContain('html.tl-d .td2 .td2-hero .td2-tags #tdRiskLine:not([hidden]){display:inline-flex;}');
+  });
+
+  test('the description runs full width, two lines on a phone, with More', () => {
+    load();
+    const gloss = document.getElementById('trailNameGloss');
+    const more = gloss.nextElementSibling;
+    expect(more.className).toBe('tl-more');
+    expect(css).toContain('.trail-name-gloss{order:2;max-width:none;}');
+    expect(css).toMatch(/max-width:980px[\s\S]*trail-name-gloss:not\(\[hidden\]\):not\(\.tl-open\)\{display:-webkit-box;-webkit-line-clamp:2/);
+    more.hidden = false;
+    more.click();
+    expect(gloss.classList.contains('tl-open')).toBe(true);
+    expect(more.getAttribute('aria-expanded')).toBe('true');
+    expect(more.textContent).toBe('Less');
+  });
+
+  test('on a wide screen the title has no second Save', () => {
+    expect(css).toMatch(/min-width:981px[\s\S]*\.td2-title-row #detailSaveBtn\{display:none;\}/);
+  });
+
+  test('dog points show a short lead; the rest and the guide open on a tap', () => {
+    load();
+    const rows = document.getElementById('dogSafetyRows') || document.getElementById('td2SafetyCard');
+    rows.insertAdjacentHTML('beforeend',
+      '<div class="safety-row" id="tRowLong"><span class="safety-row-copy"><b>Ground</b><small>Woodland and ridge paths and old forest tracks. Check paws at breaks. Just past the summit a short traverse below the west sub-summit is slightly exposed: keep your dog close.</small><a class="safety-row-guide" href="guides/paw-protection.html">Paws</a></span></div>' +
+      '<div class="safety-row" id="tRowShort"><span class="safety-row-copy"><b>Cold day</b><small>Up to 3 °C today.</small></span></div>' +
+      '<div class="safety-row" id="tRowWater"><span class="safety-row-copy"><b>Water</b><small>Carry about 0.5 l per 10 kg of dog.</small></span></div>');
+    return Promise.resolve().then(() => {
+      const long = document.getElementById('tRowLong');
+      expect(long.classList.contains('tl-fold')).toBe(true);
+      expect(long.querySelector('small').firstChild.textContent).toBe('Woodland and ridge paths and old forest tracks. Check paws at breaks.');
+      expect(long.querySelector('.tl-rest').textContent).toContain('Just past the summit');
+      expect(document.getElementById('tRowShort').classList.contains('tl-fold')).toBe(false);
+      expect(document.getElementById('tRowWater').querySelector('small').textContent).toBe('Carry about 0.5 l per 10 kg of dog.');
+      long.querySelector('b').click();
+      expect(long.classList.contains('tl-open')).toBe(true);
+      expect(long.querySelector('.tl-fold-btn').getAttribute('aria-expanded')).toBe('true');
+      expect(css).toContain('#td2SafetyCard .safety-row.tl-fold:not(.tl-open) .safety-row-guide{display:none;}');
+    });
   });
 
   test('four cards in order, each holding its sections', () => {

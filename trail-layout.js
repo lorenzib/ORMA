@@ -87,10 +87,44 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', drawOutline);
   else drawOutline();
 
-  // ---- 2. Rating under the title ----
+  // ---- 2. One quiet line under the title (option A, 5 Dec 2026) ----
+  // The rating, "Verified", the risk and the season used to be pills above
+  // the title. They now share one line of plain text under it.
   var rating = $('heroRating');
   var titleRow = page.querySelector('.td2-title-row');
-  if (rating && titleRow) titleRow.parentNode.insertBefore(rating, titleRow.nextSibling);
+  var tags = page.querySelector('.td2-hero .td2-tags');
+  if (tags && titleRow) {
+    if (rating) tags.insertBefore(rating, tags.firstChild);
+    titleRow.parentNode.insertBefore(tags, titleRow.nextSibling);
+  } else if (rating && titleRow) {
+    titleRow.parentNode.insertBefore(rating, titleRow.nextSibling);
+  }
+
+  // The description stops after two lines on a phone, with "More".
+  var gloss = $('trailNameGloss');
+  if (gloss) {
+    var more = document.createElement('button');
+    more.type = 'button';
+    more.className = 'tl-more';
+    more.hidden = true;
+    more.setAttribute('aria-expanded', 'false');
+    more.setAttribute('data-i18n', 'page.trail.descMore');
+    more.textContent = tr('page.trail.descMore', 'More');
+    gloss.parentNode.insertBefore(more, gloss.nextSibling);
+    var checkGloss = function () {
+      var open = gloss.classList.contains('tl-open');
+      more.hidden = gloss.hidden || (!open && gloss.scrollHeight <= gloss.clientHeight + 1);
+    };
+    more.addEventListener('click', function () {
+      var open = gloss.classList.toggle('tl-open');
+      more.setAttribute('aria-expanded', open ? 'true' : 'false');
+      more.setAttribute('data-i18n', open ? 'page.trail.descLess' : 'page.trail.descMore');
+      more.textContent = open ? tr('page.trail.descLess', 'Less') : tr('page.trail.descMore', 'More');
+    });
+    new MutationObserver(checkGloss).observe(gloss, { attributes: true, attributeFilter: ['hidden'], childList: true, characterData: true, subtree: true });
+    if (window.ResizeObserver) new ResizeObserver(checkGloss).observe(gloss);
+    checkGloss();
+  }
 
   // ---- 3. Four cards switched by a menu ----
   var TABS = [
@@ -128,6 +162,58 @@
     cards.appendChild(p);
     panels[tab[0]] = p;
   });
+
+  // "Important for your dog": each point shows its title and a short lead;
+  // the rest and the guide link open with a tap. A short point with no
+  // guide stays as it is.
+  var LEAD = 100;
+  function sentences(text) {
+    return text.replace(/([.!?])\s+(?=[A-ZÀ-ÖØ-Ý0-9])/g, '$1\u0001').split('\u0001');
+  }
+  function foldRow(row) {
+    row.setAttribute('data-tl', '1');
+    var copy = row.querySelector('.safety-row-copy');
+    var small = copy && copy.querySelector('small');
+    if (!small) return;
+    var parts = sentences(small.textContent.trim());
+    var lead = parts[0];
+    var i = 1;
+    while (i < parts.length && (lead + ' ' + parts[i]).length <= LEAD) lead += ' ' + parts[i++];
+    var rest = parts.slice(i).join(' ');
+    var guide = copy.querySelector('.safety-row-guide');
+    if (!rest && !guide && lead.length <= LEAD + 10) return;
+    small.textContent = lead;
+    if (rest) {
+      var r = document.createElement('span');
+      r.className = 'tl-rest';
+      r.textContent = ' ' + rest;
+      small.appendChild(r);
+    }
+    row.classList.add('tl-fold');
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'tl-fold-btn';
+    b.setAttribute('aria-expanded', 'false');
+    var name = copy.querySelector('b');
+    b.setAttribute('aria-label', tr('page.trail.descMore', 'More') + (name ? ': ' + name.textContent : ''));
+    row.appendChild(b);
+  }
+  function foldRows() {
+    var card = $('td2SafetyCard');
+    if (card) card.querySelectorAll('.safety-row:not([data-tl])').forEach(foldRow);
+  }
+  var safety = $('td2SafetyCard');
+  if (safety) {
+    new MutationObserver(foldRows).observe(safety, { childList: true, subtree: true });
+    foldRows();
+    safety.addEventListener('click', function (e) {
+      var row = e.target.closest('.safety-row.tl-fold');
+      if (!row || e.target.closest('a')) return;
+      var open = row.classList.toggle('tl-open');
+      var btn = row.querySelector('.tl-fold-btn');
+      if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
 
   var put = function (panel, el) { if (el) panels[panel].appendChild(el); };
   put('dog', $('td2SafetyCard'));

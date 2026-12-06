@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fassa-moena-soraga-someda",
   "name": "Da Moena a Soraga, la natura a due passi da casa",
-  "version": "2026.11.21-beta.6",
-  "generatedAt": "2026-11-21T22:46:48.864Z",
+  "version": "2026.12.04-beta.7",
+  "generatedAt": "2026-12-04T23:36:18.039Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 773971,
+  "packageBytes": 774631,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.37271,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Da Moena a Soraga, la natura a due passi da casa OSM offline map",
       "url": "map.svg",
-      "bytes": 473964,
-      "sha256": "2411e7d9c60a5e6ec7cdb01290f3181018814fb711fc83b02bcbe75316489650"
+      "bytes": 474157,
+      "sha256": "70831da1e48d3a8e8744d81bd7aa16d33742c204a3806982a59e18185e1ffcca"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Da Moena a Soraga, la natura a due passi da casa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 150876,
-      "sha256": "b07e8348d6a472056467af8d824ff73ba21edf1c6ae2cb25d1d85b6db5d06063"
+      "sha256": "5a6c0e8a261c7fc3a0455de04700bec2fecc2486261e42e4937162f7e2e76d1d"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Da Moena a Soraga, la natura a due passi da casa safety information",
       "url": "safety.json",
-      "bytes": 2973,
-      "sha256": "29c134aea6d7066c841f7eab5403aaccd6d71b7c0534a76f62d8d45b2ca2c425"
+      "bytes": 3440,
+      "sha256": "f6d60ee4c962acc849713dce606e5d4857b760c5074b4c90b1ba30813d5d54a7"
     }
   ]
 }
