@@ -173,7 +173,7 @@ describe('the static pages and the app agree on the slug', () => {
     const SLUG_AWARE = {
       'discovery-state': '20261125-4', 'regional-trails-loader': '20261104-1',
       'browse-map': '20261120-1', 'compare-page': '20261007-1',
-      'collections-page': '20261202-102', 'homepage-search': '20261205-2',
+      'collections-page': '20261202-102', 'homepage-search': '20261206-1',
       'mobile-nav': '20261204-1', 'notifications-feed': '20261203-1',
     };
     const stale = [];
