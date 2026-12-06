@@ -1,10 +1,6 @@
 {
   "schemaVersion": 1,
-<<<<<<< HEAD
-  "generatedAt": "2026-12-06T19:43:44.929Z",
-=======
-  "generatedAt": "2026-12-06T19:28:29.925Z",
->>>>>>> origin/main
+  "generatedAt": "2026-12-06T19:55:24.025Z",
   "regions": {
     "dolomites": {
       "trailCount": 469,
@@ -2605,14 +2601,11 @@
     "tegernsee-baumgartenschneid": "baumgartenschneid-vom-alpbachtal",
     "bayrischzell-soinsee-ursprungtal": "zum-soinsee-aus-dem-ursprungtal",
     "katschberg-herzerlweg": "herzerlweg-zur-gamskogelhuette",
-<<<<<<< HEAD
-    "campiglio-condino-san-lorenzo": "condino-san-lorenzo-grande-guerra",
-    "campiglio-vallesinella-malga-brenta-bassa": "vallesinella-cascate-malga-brenta-bassa",
-=======
     "aschau-baernsee-naturerlebnisweg": "baernsee-naturerlebnisweg-winter",
     "aschau-bankerlweg": "bankerlweg-aschau",
     "unternogg-hohe-bleick": "hohe-bleick-unternogg",
->>>>>>> origin/main
+    "campiglio-condino-san-lorenzo": "condino-san-lorenzo-grande-guerra",
+    "campiglio-vallesinella-malga-brenta-bassa": "vallesinella-cascate-malga-brenta-bassa",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3437,14 +3430,11 @@
     "baumgartenschneid-vom-alpbachtal": "tegernsee-baumgartenschneid",
     "zum-soinsee-aus-dem-ursprungtal": "bayrischzell-soinsee-ursprungtal",
     "herzerlweg-zur-gamskogelhuette": "katschberg-herzerlweg",
-<<<<<<< HEAD
-    "condino-san-lorenzo-grande-guerra": "campiglio-condino-san-lorenzo",
-    "vallesinella-cascate-malga-brenta-bassa": "campiglio-vallesinella-malga-brenta-bassa",
-=======
     "baernsee-naturerlebnisweg-winter": "aschau-baernsee-naturerlebnisweg",
     "bankerlweg-aschau": "aschau-bankerlweg",
     "hohe-bleick-unternogg": "unternogg-hohe-bleick",
->>>>>>> origin/main
+    "condino-san-lorenzo-grande-guerra": "campiglio-condino-san-lorenzo",
+    "vallesinella-cascate-malga-brenta-bassa": "campiglio-vallesinella-malga-brenta-bassa",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

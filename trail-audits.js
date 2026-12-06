@@ -95513,29 +95513,6 @@
       startPoint: { lat: 47.058122, lng: 13.614398, label: "Tourist office (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg" },
       desc: "An easy family round on the Katschberg from the pass up the Herzerlweg past the Marienkapelle to the Gamskogelhütte and back down the summer sled road. 4 km, about 1 h 30."
     },
-<<<<<<< HEAD
-    'campiglio-condino-san-lorenzo': {
-      // Hand audit: 6 December 2026, verified on arrival (APT Madonna di Campiglio batch 2, board walks on Outdooractive (queue rows 12 and 52)).
-      // Madonna di Campiglio APT on Outdooractive: “San Lorenzo - Itinerari della Grande Guerra”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
-      // A loop, as the board draws it (4.1 km, 223 m up and down, 1:30 h, Facile); drawn 4.07 km. The board’s own line goes out and back about 75 m at km 0.93, to the First World War gun emplacement cut into the rock that the page says can be visited (side trip named by place). The page also offers an optional extension from the church on to Palazzo Rango (600 m more of climb): not on the line, not a variant of the walk (owner rule of 3 Dec). Commune: Borgo Chiese (Condino) over the whole line; Regolamento per la detenzione e circolazione di animali (DCC 20 of 20 June 2017, read live on 6 Dec 2026), Art. 7 c.1, a lead in streets, squares and places open to public transit, and Art. 9 c.1, a lead in places meant only for walking and pedestrian transit: lead line. Protected areas (Trentino WFS): 42 of 66 line points lie in a parco fluviale of the Rete di Riserve; no park, Natura 2000 site or reserve with a dog rule of its own. Roads: no tertiary or bigger road; 1.19 km of unclassified farm lane on the way back (29%), 350 m of the Valle del Chiese cycleway at the start; the rest path and track. OSM sac_scale: about 2.3 km mountain_hiking (T2) on the path up and down: caution line. Shade 60% on OSM woods. A walk in the woods to a hilltop church with war remains along the path, not a town or history walk through a village. The page says it can be walked all year; top 635 m: a winter walk. No Stato line on the page; no snowshoes mentioned. Photo: the leaf-covered path between low stone walls above the church, Mapillary (handheld), 3 m from the line.
-      // The stored line follows the board’s own line, 97% and 99%.
-      area: "Condino – San Lorenzo (Borgo Chiese, Valle del Chiese)",
-      distance: 4.1,
-      elevation: 223,
-      hours: '1.5',
-      routeShape: 'loop',
-      routeShapeNote: "A loop, as Madonna di Campiglio APT draws it: up through the woods to the church of San Lorenzo and back by the river (4.1 km, 1:30 h), with a short side trip of about 75 m each way to the gun emplacement near km 0.9.",
-      routeNumberGuidance: {
-        "mode": "landmarks",
-        "start": "Start at the Bicigrill Condino at Bersaglio, on the Valle del Chiese cycleway just outside Condino, where there is a large car park. By bus, get off in the centre of Condino and walk about 10 minutes along the cycleway to the Bicigrill.",
-        "sequence": "Behind the Bicigrill a bridge crosses the river to the cycleway, where the walk begins. Follow the path that climbs from the cycleway: it is steep at first and easier after about ten minutes. On the way up you pass an old First World War guard post and, a short way off the path, a gun emplacement cut into the rock that you can look inside. At a junction where a stream feeds a water trough made from a tree trunk, keep left and carry on uphill; about ten minutes later you reach the church of San Lorenzo, with trenches around it. For the way back, carry on north on the path that drops down the hillside to a bridge over the Chiese. Cross it and turn south along the farm lane: in about five minutes you are back at the start.",
-        "switches": "The bridge behind the Bicigrill on to the cycleway; the path up past the war guard post; the short side trip to the gun emplacement in the rock; left at the junction with the log water trough; the church of San Lorenzo; north down the hillside path to the bridge over the Chiese; south along the farm lane back to the Bicigrill.",
-        "sources": [
-          {
-            "label": "Madonna di Campiglio APT, San Lorenzo - Itinerari della Grande Guerra (Outdooractive, route description)",
-            "url": "https://www.outdooractive.com/it/r/808950028",
-            "authority": "Madonna di Campiglio Azienda per il Turismo",
-=======
     'aschau-baernsee-naturerlebnisweg': {
       // Hand audit: 6 December 2026, verified on arrival (Naturpark Ammergauer Alpen, Tourist Info Aschau im Chiemgau and Zugspitz Region on Outdooractive, screen of queue rows 72, 82 and 94 on 5–6 December 2026; German dog standard of 4 December 2026).
       // the Tourist Info Aschau im Chiemgau on Outdooractive: “Winterwanderung Bärnsee Naturerlebnisweg”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
@@ -95557,7 +95534,6 @@
             "label": "Tourist Info Aschau im Chiemgau, Winterwanderung Bärnsee Naturerlebnisweg (Outdooractive tour)",
             "url": "https://www.outdooractive.com/it/r/64671361",
             "authority": "Tourist Info Aschau im Chiemgau",
->>>>>>> origin/main
             "tag": "tourist board",
             "reviewedAt": "2026-12-06"
           }
@@ -95568,122 +95544,16 @@
       reviewedAt: '2026-12-06',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-<<<<<<< HEAD
-        photo: "The path between low stone walls in the woods above the church of San Lorenzo, on the walk (zonta72 on Mapillary, CC BY-SA 4.0), 25 October 2015, 3 m from the line.",
-        route: "Official loop of 4.1 km from The Bicigrill Condino at Bersaglio, on the Valle del Chiese cycleway, as Madonna di Campiglio APT on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 4.1 km, with 97% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
-        routeNumbers: "No route number on the board’s page: the signed path from the Bicigrill Condino up to the church of San Lorenzo, down to the bridge over the Chiese and back along the farm lane.",
-        mapPoints: "Start at the board’s start; drinking water at km 1.2, km 1.4 (OSM nodes 909289489, 909289608).",
-        elevation: "Official: 4.1 km, 223 m up and down, 1:30 h, Facile, between 413 m and 635 m (Madonna di Campiglio APT on Outdooractive)."
-      },
-      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
-      verified: {
-        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
-        sources: [
-          "Madonna di Campiglio APT, “San Lorenzo - Itinerari della Grande Guerra” (Outdooractive tour 808950028, with figures, directions and line)",
-          "Comune di Borgo Chiese, Regolamento per la detenzione e circolazione di animali (DCC 20 of 20 June 2017), Art. 7 c.1 and Art. 9 c.1: dogs on a lead on streets, squares and places open to public transit, and in places meant only for walking and pedestrian transit",
-          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
-        ],
-        date: '2026-12-06'
-      },
-      shadeCoverage: 60,
-      heatRisk: 'moderate',
-      exposure: false,
-      surfaceHazards: ["About 2.3 km of the path is graded T2 (mountain path), steep at the start: wear proper shoes and take it slowly with your dog","The trenches and the gun emplacement are old war works with uneven ground and drops: keep your dog on a short lead there","The start is on the Valle del Chiese cycleway and the way back is on a farm lane open to local traffic: keep your dog close for bikes and cars"],
-      terrainType: "A woodland path, then a farm lane",
-      shadeDescription: "Mostly shaded in the woods on the climb and around the church; open along the farm lane by the river on the way back.",
-      terrainDescription: "A short walk for all ages in the Valle del Chiese, from the river at Condino up through the woods to the church of San Lorenzo, first mentioned in 1296 and rebuilt about 1526, with frescoes by the Baschenis, a family of travelling painters. Along the path are First World War works from the Italian front line: a guard post, a gun emplacement dug into the rock that you can step inside, and trenches around the church that you can walk through. The view from the top is wide; the board adds that the path is a favourite with photographers.",
-      waterDescription: "The page notes a stream about halfway, at the log water trough, and advises carrying a water bottle; the Bicigrill at the start has a bar. Bring a bowl for your dog.",
-      dogNotes: "Keep your dog on a lead: the Comune di Borgo Chiese’s animal regulation requires a lead on streets and places open to the public and on paths meant for walking. Keep it on a short lead at the trenches and the gun emplacement.",
-      tips: "Park at the Bicigrill Condino or walk 10 minutes from the bus stop in Condino: 4.1 km and 223 m of climb, about 1 h 30. Open all year, and low enough for a winter day when the path is clear of ice; a torch helps for a look inside the gun emplacement.",
-      sourceLinks: [
-        { label: "Madonna di Campiglio APT, San Lorenzo - Itinerari della Grande Guerra (Outdooractive)", url: "https://www.outdooractive.com/it/r/808950028" },
-        { label: "Comune di Borgo Chiese, Regolamento per la detenzione e circolazione di animali (PDF), Art. 7 and 9", url: "https://www.comune.borgochiese.tn.it/content/download/509/6887/8/Allegato%2Balla%2Bdelibera%2B20_2017%2Bregolamento.pdf" },
-        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
-      ],
-      sideTrips: [{"km":0.93,"note":"The board’s own line goes about 75 m off the path and back to the First World War gun emplacement cut into the rock, which the page says can be visited."}],
-      startPoint: { lat: 45.877649, lng: 10.594053, label: "The Bicigrill Condino at Bersaglio, on the Valle del Chiese cycleway, the published start" },
-      desc: "A short woodland loop from the Bicigrill at Condino, in the Valle del Chiese, up past First World War posts and a gun emplacement in the rock to the old church of San Lorenzo, and back by the river. 4.1 km, about 1 h 30, open all year."
-    },
-    'campiglio-vallesinella-malga-brenta-bassa': {
-      // Hand audit: 6 December 2026, verified on arrival (APT Madonna di Campiglio batch 2, board walks on Outdooractive (queue rows 12 and 52)).
-      // Madonna di Campiglio APT on Outdooractive: “Lower and Middle Vallesinella Falls Tour”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
-      // A loop, as the board draws it (6.5 km, 348 m up and down, 3:00 h, Facile); drawn 6.79 km. The line is a lollipop: the first 0.64 km from the Vallesinella car park past the Rifugio Cascate di Mezzo is walked again at the end (walkedTwice rule); at km 3.47 the board’s own line goes about 70 m into the gorge on the Sentiero della Forra and back, the side trip the page suggests (“Vale la pena fare una deviazione alla scoperta delle forre”). Park: Parco Naturale Adamello Brenta over the whole line (Trentino WFS, 109 of 109 points), Art. 28 c.6 c: dogs always on a lead anywhere in the park; also ZSC IT3120177 Dolomiti di Brenta: the park’s lead rule covers it. Commune: Tre Ville; the park’s rule covers the whole walk. Roads: no tertiary or bigger road; 210 m of service road at the Vallesinella car park and 200 m of unclassified road at Prà della Casa (6%); the rest forest track (4.65 km) and path. OSM sac_scale: about 1 km mountain_hiking (T2) on the paths by the falls: caution line. Shade 84% on OSM woods. Access: the Vallesinella road has summer traffic limits and a shuttle bus from Madonna di Campiglio (late June to early September), as the page says. Not the Upper Falls tour (51359434, 6% shared). Top 1,525 m and the board’s months June to September: not a winter walk. No Stato line; no snowshoes mentioned. Photo: the Rifugio Cascate di Mezzo below the Middle Falls, Mapillary (handheld, August), 15 m from the line.
-      // The stored line follows the board’s own line, 100% and 98%.
-      area: "Vallesinella – Malga Fratte – Malga Brenta Bassa (Madonna di Campiglio, Adamello Brenta park)",
-      distance: 6.5,
-      elevation: 348,
-      hours: '3',
-      routeShape: 'loop',
-      routeShapeNote: "A lollipop, as Madonna di Campiglio APT draws it: from the Vallesinella car park past the Middle Falls, round by the Lower Falls, Prà della Casa and Malga Brenta Bassa, and back the same way from the Middle Falls (6.5 km, 3:00 h), with a short side trip into the gorge.",
-      routeNumberGuidance: {
-        "mode": "landmarks",
-        "start": "From Madonna di Campiglio follow the signs for Campiglio sud and drive on from Palù up the Vallesinella road to the car park by the Rifugio Vallesinella (paid, limited places), minding the summer traffic hours; from late June to early September a shuttle bus runs from Madonna di Campiglio.",
-        "sequence": "From the Vallesinella car park walk down to the Middle Vallesinella Falls (Cascate di Mezzo) and the rifugio below them, then on to the Lower Falls (Cascate di Sotto). Carry on along the forest track towards Malga Fratte and then to the Prà della Casa area, where the track meets the road up from Sant’Antonio di Mavignola. By the Piazzale de le Bore car park the page suggests a short detour into the gorge, following the signs. Then follow the track up the Val Brenta to Malga Brenta Bassa, a good place for a picnic on the grass, and from there climb back to the Middle Falls and up to the car park.",
-        "switches": "The Vallesinella car park; down to the Middle Falls and the Rifugio Cascate di Mezzo; the Lower Falls; the forest track past Malga Fratte to Prà della Casa; the short detour into the gorge by the Piazzale de le Bore; up the Val Brenta to Malga Brenta Bassa; back up to the Middle Falls and the car park.",
-        "sources": [
-          {
-            "label": "Madonna di Campiglio APT, Lower and Middle Vallesinella Falls Tour (Outdooractive, route description)",
-            "url": "https://www.outdooractive.com/it/r/51385799",
-            "authority": "Madonna di Campiglio Azienda per il Turismo",
-            "tag": "tourist board",
-            "reviewedAt": "2026-12-06"
-          }
-        ]
-      },
-      curated: true,
-      tier: 'route-audited',
-      reviewedAt: '2026-12-06',
-      reviewedBy: 'ORMA route audit',
-      routeAudit: {
-        photo: "The Rifugio Cascate di Mezzo below the Middle Vallesinella Falls, on the walk (paracetamolo on Mapillary, CC BY-SA 4.0), 10 August 2020, 15 m from the line.",
-        route: "Official loop of 6.5 km from The Vallesinella car park by the Rifugio Vallesinella, above Madonna di Campiglio, as Madonna di Campiglio APT on Outdooractive publishes it; the stored line is drawn on 26 OSM ways along the published line, 6.8 km, with 100% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
-        routeNumbers: "From the Vallesinella car park down past the Middle and Lower Falls, the forest track by Malga Fratte to Prà della Casa, SAT path 323 up the Val Brenta to Malga Brenta Bassa, and back up to the Middle Falls and the car park.",
-        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Official: 6.5 km, 348 m up and down, 3:00 h, Facile, between 1,179 m and 1,525 m (Madonna di Campiglio APT on Outdooractive)."
-=======
         photo: "The path along the Bärnseebach in the Bärnsee moor, in May (Wasquewhat on Wikimedia Commons, CC BY-SA 4.0), 16 May 2021, 17 m from the line.",
         route: "Official loop of 2.8 km from Car park by the moor bathing place below the Café Pauli, Höhenberg (Aschau im Chiemgau), as the Tourist Info Aschau im Chiemgau on Outdooractive publishes it; the stored line is drawn on 19 OSM ways along the published line, 2.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "The Bärnsee nature trail from the car park below the Café Pauli, left towards the Bärnsee, along the shore on the boardwalk and back the same way, as the Tourist Info Aschau im Chiemgau describes it.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Official: 2.8 km, 1 m of climb, 0:40 h (Tourist Info Aschau im Chiemgau), between 594 m and 600 m. The line ORMA drew from the board’s own measures 2.7 km."
->>>>>>> origin/main
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
-<<<<<<< HEAD
-          "Madonna di Campiglio APT, “Lower and Middle Vallesinella Falls Tour” (Outdooractive tour 51385799, with figures, directions and line)",
-          "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (Variante 2018, Giunta provinciale deliberation 2029 of 13 December 2019), Art. 28 c.6 c: dogs must always be kept on a lead in the park",
-          "Comune di Tre Ville: the park’s lead rule covers the whole walk",
-          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
-        ],
-        date: '2026-12-06'
-      },
-      shadeCoverage: 84,
-      heatRisk: 'low',
-      exposure: false,
-      surfaceHazards: ["About 1 km of the paths by the falls is graded T2 (mountain path): wear proper shoes and keep your dog on a short lead near the drops by the water","The Vallesinella car park, the stretch at Prà della Casa and the Piazzale de le Bore car park have cars in summer: keep your dog close there","The waterfalls and the gorge are busy in summer and the rocks by the water are wet and slippery: keep your dog away from the edges"],
-      terrainType: "Forest tracks and woodland paths",
-      shadeDescription: "Shaded almost all the way in the spruce woods of the Vallesinella and the Val Brenta; open at the meadows of Malga Brenta Bassa.",
-      terrainDescription: "A gentle walk for families in the Vallesinella, the valley of waterfalls in the Adamello Brenta park below the Brenta Dolomites, suggested by the board for a day of uncertain weather when it is better not to go high. It leads, without much effort, to the Middle and Lower Vallesinella Falls, then down forest tracks through the woods to Malga Fratte and on up the Val Brenta to the meadows of Malga Brenta Bassa, an ideal place for a picnic and games on the grass. A short detour looks into the gorge.",
-      waterDescription: "The Rifugio Vallesinella at the start and the Rifugio Cascate di Mezzo by the Middle Falls serve food and drink; the page lists no fountain. Bring water and a bowl for your dog, and keep it out of the fast water by the falls.",
-      dogNotes: "Keep your dog on a lead all the way: the Parco Naturale Adamello Brenta requires dogs on a lead at all times anywhere in the park. Keep it on a short lead by the waterfalls and the gorge.",
-      tips: "Check the Vallesinella summer traffic hours, or take the shuttle bus from Madonna di Campiglio (late June to early September): 6.5 km and 348 m of climb, about 3 h. From June to September; good on a cloudy day, when the peaks are hidden.",
-      sourceLinks: [
-        { label: "Madonna di Campiglio APT, Lower and Middle Vallesinella Falls Tour (Outdooractive)", url: "https://www.outdooractive.com/it/r/51385799" },
-        { label: "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (PDF), Art. 28", url: "https://www.pnab.it/getFile?type=allegato&id=2464&code=e2d7b13498a021db381eaf04ded24d58" },
-        { label: "Parco Naturale Adamello Brenta, rules on wildlife and dogs", url: "https://www.pnab.it/it/ente/regolamento-fauna" },
-        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
-      ],
-      sideTrips: [{"km":3.47,"note":"The board’s own line goes about 70 m into the gorge on the Sentiero della Forra and back, the detour the page suggests (“Vale la pena fare una deviazione alla scoperta delle forre”)."}],
-      walkedTwice: [
-        { from: 0, to: 0.64, note: "The Vallesinella car park down past the Rifugio Cascate di Mezzo on the way out, as the board’s line goes." },
-        { from: 6.15, to: 6.79, note: "The same stretch back up from the Middle Falls to the car park (“risalire verso il punto di partenza”)." }
-      ],
-      startPoint: { lat: 46.206528, lng: 10.851668, label: "The Vallesinella car park by the Rifugio Vallesinella, above Madonna di Campiglio, the published start" },
-      desc: "A woodland loop from the Vallesinella car park above Madonna di Campiglio, past the Middle and Lower Vallesinella Falls and down to Malga Fratte, up the Val Brenta to the meadows of Malga Brenta Bassa and back to the falls. 6.5 km, about 3 h, June to September."
-=======
           "Tourist Info Aschau im Chiemgau on Outdooractive, “Winterwanderung Bärnsee Naturerlebnisweg” (its tour page, with figures and line)",
           "Gemeinde Aschau im Chiemgau (gemeinde-aschau.de, Ortsrecht): no dog Verordnung, only the dog-tax Satzung",
           "Landkreis Rosenheim, Kreisverordnung über die Inschutznahme des Bärnsees und seiner Umgebung als Landschaftsschutzgebiet of 3 November 1966, as amended 8 December 1976 (landkreis-rosenheim.de, Landschaftsschutzgebiete, “6 Bärnsee und Umgebung”): it bans changes that harm nature or the landscape and sets no dog rule",
@@ -95846,7 +95716,144 @@
       ],
       startPoint: { lat: 47.646717, lng: 10.970009, label: "Halbammer car park by the Unternogg forester’s house (Königsstraße)" },
       desc: "A long, quiet forest walk from Unternogg to the Niederbleick, a viewpoint over the Alpine foothills and the Wieskirche, and the Hohe Bleick, there and back. 14.6 km, about 6 h."
->>>>>>> origin/main
+    },
+    'campiglio-condino-san-lorenzo': {
+      // Hand audit: 6 December 2026, verified on arrival (APT Madonna di Campiglio batch 2, board walks on Outdooractive (queue rows 12 and 52)).
+      // Madonna di Campiglio APT on Outdooractive: “San Lorenzo - Itinerari della Grande Guerra”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (4.1 km, 223 m up and down, 1:30 h, Facile); drawn 4.07 km. The board’s own line goes out and back about 75 m at km 0.93, to the First World War gun emplacement cut into the rock that the page says can be visited (side trip named by place). The page also offers an optional extension from the church on to Palazzo Rango (600 m more of climb): not on the line, not a variant of the walk (owner rule of 3 Dec). Commune: Borgo Chiese (Condino) over the whole line; Regolamento per la detenzione e circolazione di animali (DCC 20 of 20 June 2017, read live on 6 Dec 2026), Art. 7 c.1, a lead in streets, squares and places open to public transit, and Art. 9 c.1, a lead in places meant only for walking and pedestrian transit: lead line. Protected areas (Trentino WFS): 42 of 66 line points lie in a parco fluviale of the Rete di Riserve; no park, Natura 2000 site or reserve with a dog rule of its own. Roads: no tertiary or bigger road; 1.19 km of unclassified farm lane on the way back (29%), 350 m of the Valle del Chiese cycleway at the start; the rest path and track. OSM sac_scale: about 2.3 km mountain_hiking (T2) on the path up and down: caution line. Shade 60% on OSM woods. A walk in the woods to a hilltop church with war remains along the path, not a town or history walk through a village. The page says it can be walked all year; top 635 m: a winter walk. No Stato line on the page; no snowshoes mentioned. Photo: the leaf-covered path between low stone walls above the church, Mapillary (handheld), 3 m from the line.
+      // The stored line follows the board’s own line, 97% and 99%.
+      area: "Condino – San Lorenzo (Borgo Chiese, Valle del Chiese)",
+      distance: 4.1,
+      elevation: 223,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as Madonna di Campiglio APT draws it: up through the woods to the church of San Lorenzo and back by the river (4.1 km, 1:30 h), with a short side trip of about 75 m each way to the gun emplacement near km 0.9.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Bicigrill Condino at Bersaglio, on the Valle del Chiese cycleway just outside Condino, where there is a large car park. By bus, get off in the centre of Condino and walk about 10 minutes along the cycleway to the Bicigrill.",
+        "sequence": "Behind the Bicigrill a bridge crosses the river to the cycleway, where the walk begins. Follow the path that climbs from the cycleway: it is steep at first and easier after about ten minutes. On the way up you pass an old First World War guard post and, a short way off the path, a gun emplacement cut into the rock that you can look inside. At a junction where a stream feeds a water trough made from a tree trunk, keep left and carry on uphill; about ten minutes later you reach the church of San Lorenzo, with trenches around it. For the way back, carry on north on the path that drops down the hillside to a bridge over the Chiese. Cross it and turn south along the farm lane: in about five minutes you are back at the start.",
+        "switches": "The bridge behind the Bicigrill on to the cycleway; the path up past the war guard post; the short side trip to the gun emplacement in the rock; left at the junction with the log water trough; the church of San Lorenzo; north down the hillside path to the bridge over the Chiese; south along the farm lane back to the Bicigrill.",
+        "sources": [
+          {
+            "label": "Madonna di Campiglio APT, San Lorenzo - Itinerari della Grande Guerra (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/808950028",
+            "authority": "Madonna di Campiglio Azienda per il Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path between low stone walls in the woods above the church of San Lorenzo, on the walk (zonta72 on Mapillary, CC BY-SA 4.0), 25 October 2015, 3 m from the line.",
+        route: "Official loop of 4.1 km from The Bicigrill Condino at Bersaglio, on the Valle del Chiese cycleway, as Madonna di Campiglio APT on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 4.1 km, with 97% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "No route number on the board’s page: the signed path from the Bicigrill Condino up to the church of San Lorenzo, down to the bridge over the Chiese and back along the farm lane.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.2, km 1.4 (OSM nodes 909289489, 909289608).",
+        elevation: "Official: 4.1 km, 223 m up and down, 1:30 h, Facile, between 413 m and 635 m (Madonna di Campiglio APT on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Madonna di Campiglio APT, “San Lorenzo - Itinerari della Grande Guerra” (Outdooractive tour 808950028, with figures, directions and line)",
+          "Comune di Borgo Chiese, Regolamento per la detenzione e circolazione di animali (DCC 20 of 20 June 2017), Art. 7 c.1 and Art. 9 c.1: dogs on a lead on streets, squares and places open to public transit, and in places meant only for walking and pedestrian transit",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.3 km of the path is graded T2 (mountain path), steep at the start: wear proper shoes and take it slowly with your dog","The trenches and the gun emplacement are old war works with uneven ground and drops: keep your dog on a short lead there","The start is on the Valle del Chiese cycleway and the way back is on a farm lane open to local traffic: keep your dog close for bikes and cars"],
+      terrainType: "A woodland path, then a farm lane",
+      shadeDescription: "Mostly shaded in the woods on the climb and around the church; open along the farm lane by the river on the way back.",
+      terrainDescription: "A short walk for all ages in the Valle del Chiese, from the river at Condino up through the woods to the church of San Lorenzo, first mentioned in 1296 and rebuilt about 1526, with frescoes by the Baschenis, a family of travelling painters. Along the path are First World War works from the Italian front line: a guard post, a gun emplacement dug into the rock that you can step inside, and trenches around the church that you can walk through. The view from the top is wide; the board adds that the path is a favourite with photographers.",
+      waterDescription: "The page notes a stream about halfway, at the log water trough, and advises carrying a water bottle; the Bicigrill at the start has a bar. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the Comune di Borgo Chiese’s animal regulation requires a lead on streets and places open to the public and on paths meant for walking. Keep it on a short lead at the trenches and the gun emplacement.",
+      tips: "Park at the Bicigrill Condino or walk 10 minutes from the bus stop in Condino: 4.1 km and 223 m of climb, about 1 h 30. Open all year, and low enough for a winter day when the path is clear of ice; a torch helps for a look inside the gun emplacement.",
+      sourceLinks: [
+        { label: "Madonna di Campiglio APT, San Lorenzo - Itinerari della Grande Guerra (Outdooractive)", url: "https://www.outdooractive.com/it/r/808950028" },
+        { label: "Comune di Borgo Chiese, Regolamento per la detenzione e circolazione di animali (PDF), Art. 7 and 9", url: "https://www.comune.borgochiese.tn.it/content/download/509/6887/8/Allegato%2Balla%2Bdelibera%2B20_2017%2Bregolamento.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.93,"note":"The board’s own line goes about 75 m off the path and back to the First World War gun emplacement cut into the rock, which the page says can be visited."}],
+      startPoint: { lat: 45.877649, lng: 10.594053, label: "The Bicigrill Condino at Bersaglio, on the Valle del Chiese cycleway, the published start" },
+      desc: "A short woodland loop from the Bicigrill at Condino, in the Valle del Chiese, up past First World War posts and a gun emplacement in the rock to the old church of San Lorenzo, and back by the river. 4.1 km, about 1 h 30, open all year."
+    },
+    'campiglio-vallesinella-malga-brenta-bassa': {
+      // Hand audit: 6 December 2026, verified on arrival (APT Madonna di Campiglio batch 2, board walks on Outdooractive (queue rows 12 and 52)).
+      // Madonna di Campiglio APT on Outdooractive: “Lower and Middle Vallesinella Falls Tour”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (6.5 km, 348 m up and down, 3:00 h, Facile); drawn 6.79 km. The line is a lollipop: the first 0.64 km from the Vallesinella car park past the Rifugio Cascate di Mezzo is walked again at the end (walkedTwice rule); at km 3.47 the board’s own line goes about 70 m into the gorge on the Sentiero della Forra and back, the side trip the page suggests (“Vale la pena fare una deviazione alla scoperta delle forre”). Park: Parco Naturale Adamello Brenta over the whole line (Trentino WFS, 109 of 109 points), Art. 28 c.6 c: dogs always on a lead anywhere in the park; also ZSC IT3120177 Dolomiti di Brenta: the park’s lead rule covers it. Commune: Tre Ville; the park’s rule covers the whole walk. Roads: no tertiary or bigger road; 210 m of service road at the Vallesinella car park and 200 m of unclassified road at Prà della Casa (6%); the rest forest track (4.65 km) and path. OSM sac_scale: about 1 km mountain_hiking (T2) on the paths by the falls: caution line. Shade 84% on OSM woods. Access: the Vallesinella road has summer traffic limits and a shuttle bus from Madonna di Campiglio (late June to early September), as the page says. Not the Upper Falls tour (51359434, 6% shared). Top 1,525 m and the board’s months June to September: not a winter walk. No Stato line; no snowshoes mentioned. Photo: the Rifugio Cascate di Mezzo below the Middle Falls, Mapillary (handheld, August), 15 m from the line.
+      // The stored line follows the board’s own line, 100% and 98%.
+      area: "Vallesinella – Malga Fratte – Malga Brenta Bassa (Madonna di Campiglio, Adamello Brenta park)",
+      distance: 6.5,
+      elevation: 348,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A lollipop, as Madonna di Campiglio APT draws it: from the Vallesinella car park past the Middle Falls, round by the Lower Falls, Prà della Casa and Malga Brenta Bassa, and back the same way from the Middle Falls (6.5 km, 3:00 h), with a short side trip into the gorge.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Madonna di Campiglio follow the signs for Campiglio sud and drive on from Palù up the Vallesinella road to the car park by the Rifugio Vallesinella (paid, limited places), minding the summer traffic hours; from late June to early September a shuttle bus runs from Madonna di Campiglio.",
+        "sequence": "From the Vallesinella car park walk down to the Middle Vallesinella Falls (Cascate di Mezzo) and the rifugio below them, then on to the Lower Falls (Cascate di Sotto). Carry on along the forest track towards Malga Fratte and then to the Prà della Casa area, where the track meets the road up from Sant’Antonio di Mavignola. By the Piazzale de le Bore car park the page suggests a short detour into the gorge, following the signs. Then follow the track up the Val Brenta to Malga Brenta Bassa, a good place for a picnic on the grass, and from there climb back to the Middle Falls and up to the car park.",
+        "switches": "The Vallesinella car park; down to the Middle Falls and the Rifugio Cascate di Mezzo; the Lower Falls; the forest track past Malga Fratte to Prà della Casa; the short detour into the gorge by the Piazzale de le Bore; up the Val Brenta to Malga Brenta Bassa; back up to the Middle Falls and the car park.",
+        "sources": [
+          {
+            "label": "Madonna di Campiglio APT, Lower and Middle Vallesinella Falls Tour (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/51385799",
+            "authority": "Madonna di Campiglio Azienda per il Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rifugio Cascate di Mezzo below the Middle Vallesinella Falls, on the walk (paracetamolo on Mapillary, CC BY-SA 4.0), 10 August 2020, 15 m from the line.",
+        route: "Official loop of 6.5 km from The Vallesinella car park by the Rifugio Vallesinella, above Madonna di Campiglio, as Madonna di Campiglio APT on Outdooractive publishes it; the stored line is drawn on 26 OSM ways along the published line, 6.8 km, with 100% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the Vallesinella car park down past the Middle and Lower Falls, the forest track by Malga Fratte to Prà della Casa, SAT path 323 up the Val Brenta to Malga Brenta Bassa, and back up to the Middle Falls and the car park.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.5 km, 348 m up and down, 3:00 h, Facile, between 1,179 m and 1,525 m (Madonna di Campiglio APT on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Madonna di Campiglio APT, “Lower and Middle Vallesinella Falls Tour” (Outdooractive tour 51385799, with figures, directions and line)",
+          "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (Variante 2018, Giunta provinciale deliberation 2029 of 13 December 2019), Art. 28 c.6 c: dogs must always be kept on a lead in the park",
+          "Comune di Tre Ville: the park’s lead rule covers the whole walk",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1 km of the paths by the falls is graded T2 (mountain path): wear proper shoes and keep your dog on a short lead near the drops by the water","The Vallesinella car park, the stretch at Prà della Casa and the Piazzale de le Bore car park have cars in summer: keep your dog close there","The waterfalls and the gorge are busy in summer and the rocks by the water are wet and slippery: keep your dog away from the edges"],
+      terrainType: "Forest tracks and woodland paths",
+      shadeDescription: "Shaded almost all the way in the spruce woods of the Vallesinella and the Val Brenta; open at the meadows of Malga Brenta Bassa.",
+      terrainDescription: "A gentle walk for families in the Vallesinella, the valley of waterfalls in the Adamello Brenta park below the Brenta Dolomites, suggested by the board for a day of uncertain weather when it is better not to go high. It leads, without much effort, to the Middle and Lower Vallesinella Falls, then down forest tracks through the woods to Malga Fratte and on up the Val Brenta to the meadows of Malga Brenta Bassa, an ideal place for a picnic and games on the grass. A short detour looks into the gorge.",
+      waterDescription: "The Rifugio Vallesinella at the start and the Rifugio Cascate di Mezzo by the Middle Falls serve food and drink; the page lists no fountain. Bring water and a bowl for your dog, and keep it out of the fast water by the falls.",
+      dogNotes: "Keep your dog on a lead all the way: the Parco Naturale Adamello Brenta requires dogs on a lead at all times anywhere in the park. Keep it on a short lead by the waterfalls and the gorge.",
+      tips: "Check the Vallesinella summer traffic hours, or take the shuttle bus from Madonna di Campiglio (late June to early September): 6.5 km and 348 m of climb, about 3 h. From June to September; good on a cloudy day, when the peaks are hidden.",
+      sourceLinks: [
+        { label: "Madonna di Campiglio APT, Lower and Middle Vallesinella Falls Tour (Outdooractive)", url: "https://www.outdooractive.com/it/r/51385799" },
+        { label: "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (PDF), Art. 28", url: "https://www.pnab.it/getFile?type=allegato&id=2464&code=e2d7b13498a021db381eaf04ded24d58" },
+        { label: "Parco Naturale Adamello Brenta, rules on wildlife and dogs", url: "https://www.pnab.it/it/ente/regolamento-fauna" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.47,"note":"The board’s own line goes about 70 m into the gorge on the Sentiero della Forra and back, the detour the page suggests (“Vale la pena fare una deviazione alla scoperta delle forre”)."}],
+      walkedTwice: [
+        { from: 0, to: 0.64, note: "The Vallesinella car park down past the Rifugio Cascate di Mezzo on the way out, as the board’s line goes." },
+        { from: 6.15, to: 6.79, note: "The same stretch back up from the Middle Falls to the car park (“risalire verso il punto di partenza”)." }
+      ],
+      startPoint: { lat: 46.206528, lng: 10.851668, label: "The Vallesinella car park by the Rifugio Vallesinella, above Madonna di Campiglio, the published start" },
+      desc: "A woodland loop from the Vallesinella car park above Madonna di Campiglio, past the Middle and Lower Vallesinella Falls and down to Malga Fratte, up the Val Brenta to the meadows of Malga Brenta Bassa and back to the falls. 6.5 km, about 3 h, June to September."
     }
   };
 

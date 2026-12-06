@@ -6370,23 +6370,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-05T01:00:00.000Z"
     },
-<<<<<<< HEAD
-    "campiglio-condino-san-lorenzo": {
-      "url": "https://www.outdooractive.com/it/r/808950028",
-      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
-      "name": "San Lorenzo - Itinerari della Grande Guerra",
-      "quote": "Facile · Distanza 4,1 km · Durata 1:30 h · Salita 223 m · Discesa 223 m · Punto più alto 635 m · Punto più basso 413 m · “l’itinerario è percorribile tutto l’anno”",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-06T20:00:00.000Z"
-    },
-    "campiglio-vallesinella-malga-brenta-bassa": {
-      "url": "https://www.outdooractive.com/it/r/51385799",
-      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
-      "name": "Lower and Middle Vallesinella Falls Tour",
-      "quote": "Facile · Distanza 6,5 km · Durata 3:00 h · Salita 348 m · Discesa 348 m · Punto più alto 1.525 m · Punto più basso 1.179 m",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-06T20:00:00.000Z"
-=======
     "aschau-baernsee-naturerlebnisweg": {
       "url": "https://www.outdooractive.com/it/r/64671361",
       "publisher": "Tourist Info Aschau im Chiemgau (on Outdooractive)",
@@ -6410,7 +6393,22 @@
       "quote": "Facile · Distanza 14,6 km · Durata 6:00 h · Salita 794 m · Discesa 792 m · “Escursione attraverso boschi con due vette al limite più a nord delle Alpi.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-06T15:00:00.000Z"
->>>>>>> origin/main
+    },
+    "campiglio-condino-san-lorenzo": {
+      "url": "https://www.outdooractive.com/it/r/808950028",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "San Lorenzo - Itinerari della Grande Guerra",
+      "quote": "Facile · Distanza 4,1 km · Durata 1:30 h · Salita 223 m · Discesa 223 m · Punto più alto 635 m · Punto più basso 413 m · “l’itinerario è percorribile tutto l’anno”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T20:00:00.000Z"
+    },
+    "campiglio-vallesinella-malga-brenta-bassa": {
+      "url": "https://www.outdooractive.com/it/r/51385799",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Lower and Middle Vallesinella Falls Tour",
+      "quote": "Facile · Distanza 6,5 km · Durata 3:00 h · Salita 348 m · Discesa 348 m · Punto più alto 1.525 m · Punto più basso 1.179 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T20:00:00.000Z"
     }
   }
 }
