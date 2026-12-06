@@ -980,13 +980,16 @@
 
     // Phones: the five places along the bottom, as in most apps (owner,
     // 5 Dec). Dog safety moves into the dog menu to keep it to five. The
-    // iPhone app has its own tab bar (app-tabbar.js), so this one stays off
-    // there.
+    // iPhone app uses the same bar (owner, 6 Dec: the app matches the
+    // website); there Trails opens the app's map and list, and recording a
+    // walk keeps the whole screen for its own controls.
     function installTabbar(){
       if(document.querySelector('.site-tabbar')) return;
-      if(document.documentElement.classList.contains('orma-app')) return;
+      const inApp = document.documentElement.classList.contains('orma-app');
       const file = pageFile.toLowerCase();
-      const current = (file === 'walk.html' || file === 'route-planner.html') ? 'record' : activeKey();
+      if(inApp && file === 'walk.html') return;
+      const current = (file === 'walk.html' || file === 'route-planner.html') ? 'record'
+        : inApp && file === 'index.html' ? 'trails' : activeKey();
       const bar = document.createElement('nav');
       bar.className = 'site-tabbar';
       bar.setAttribute('aria-label', copy('topbar.tabs.label', 'Sections'));
@@ -1000,7 +1003,7 @@
       ].forEach(([key, href, iconName, i18nKey, fallback]) => {
         const link = document.createElement('a');
         link.className = 'site-tab site-tab--' + key;
-        link.href = prefix + href;
+        link.href = prefix + (inApp && key === 'trails' ? 'index.html' : href);
         if(key === current) link.setAttribute('aria-current', 'page');
         link.innerHTML = topbarIcon(iconName, 22) + '<span class="site-tab-text" data-i18n="' + i18nKey + '"></span>';
         link.querySelector('.site-tab-text').textContent = copy(i18nKey, fallback);
@@ -1008,6 +1011,8 @@
       });
       document.body.appendChild(bar);
       document.body.classList.add('has-site-tabbar');
+      // app-shell.css keeps the app's bottom-pinned parts above the bar.
+      if(inApp) document.body.classList.add('app-tabs');
       window.addEventListener('dolopaws-i18n-ready', () => {
         bar.setAttribute('aria-label', copy('topbar.tabs.label', 'Sections'));
         bar.querySelectorAll('.site-tab-text').forEach(text => {

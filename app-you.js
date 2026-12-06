@@ -261,10 +261,10 @@
     next.appendChild(body);
     if(hub) hub.replaceWith(next);
     else {
-      document.body.insertBefore(next, document.body.firstChild);
-      // The green bar every app screen opens with (app-tabbar.js), above the
-      // You title and Settings (owner, 6 Dec).
-      if(window.OrmaAppBar) window.OrmaAppBar.bar();
+      // Under the website's green header, which the app shows on every screen.
+      const header = document.querySelector('body > .topnav');
+      if(header) header.after(next);
+      else document.body.insertBefore(next, document.body.firstChild);
     }
     hub = next;
     document.body.classList.add('app-you-hub');

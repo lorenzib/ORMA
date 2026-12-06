@@ -1,19 +1,17 @@
-// The iPhone app's Explore and Trails screens (21 Nov review, approved
-// mock-ups AppExplore and AppTrails): a title bar like Saved and You have
-// instead of the website header, one "Where" button for Country, Region and
-// Valley that opens a sheet, the season's chips on Explore, and the List/Map
-// switch in the Trails title bar so the first trail is on the first screen.
-// scripts/build-app.js adds this script to the app's index.html and
-// browse-trails.html only; the website never loads it. The pickers, Filters
-// and the switch are the pages' own elements, moved, so their handlers keep
-// working. The look is in app-shell.css under .app-titlebar and .app-where.
+// The iPhone app's Explore screen: one "Where" button for Country, Region and
+// Valley that opens a sheet, and the season's chips. The header, the tab bar
+// and the Trails list are the website's own (owner, 6 Dec: the app matches the
+// website). scripts/build-app.js adds this script to the app's index.html and
+// browse-trails.html only; the website never loads it. The pickers are the
+// page's own elements, moved, so their handlers keep working. The look is in
+// app-shell.css under .app-where.
 (function(){
   if(window.__ormaAppScreens) return;
   window.__ormaAppScreens = true;
 
   const toolbar = document.getElementById('liToolbar');
-  const browseTools = document.getElementById('browseTools');
-  const page = toolbar ? 'explore' : browseTools ? 'trails' : '';
+  // The Trails list is the website's own page in the app too (owner, 6 Dec).
+  const page = toolbar ? 'explore' : '';
   if(!page) return;
 
   // Script-written wording goes through i18n.js; the English sentence is its own key.
@@ -39,13 +37,6 @@
     spring: '<path d="M12 21v-8"></path><path d="M12 13c0-4 3-7 7-7 0 4-3 7-7 7z"></path><path d="M12 15c0-3-2.5-5.5-6-5.5 0 3 2.5 5.5 6 5.5z"></path>',
     summer: '<circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"></path>',
   };
-
-  // The green bar (logo, search, dog) is app-tabbar.js's OrmaAppBar, shared
-  // with Saved and You; these screens put their own search in it.
-  function appBar(title, search){
-    const api = window.OrmaAppBar;
-    return api ? api.bar({ title, search }) : null;
-  }
 
   // ---- Where: one button, the pickers in a sheet ----
   function whereControl(pickers, selects){
@@ -136,15 +127,6 @@
   function start(){
     if(page === 'explore'){
       document.body.classList.add('app-explore-hub');
-      // Owner, 6 Dec (mock-up A): the page's own search sits in the green
-      // bar, short, as on the website; Filters moves up beside the headline.
-      const search = toolbar.querySelector('.li-search');
-      if(search){
-        // The website bar's shorter words, so the whole of it fits the pill.
-        const input = search.querySelector('input');
-        if(input) input.placeholder = tk('topbar.search.ph', 'Search trails');
-      }
-      appBar(tk('appTabs.explore', 'Explore'), search);
       const pickers = document.getElementById('liAreaPickers');
       if(pickers){
         const row = document.createElement('div');
@@ -167,29 +149,6 @@
       remeasure();
     }
 
-    if(page === 'trails'){
-      document.body.classList.add('app-trails-hub');
-      // Owner, 6 Dec: every app screen has the same bar (logo, search, dog);
-      // List/Map moves down into the row of controls.
-      const group = browseTools.querySelector('.browse-search-group');
-      if(group){
-        const input = group.querySelector('input');
-        const go = document.getElementById('browseSearchBtn');
-        if(input){
-          input.placeholder = tk('topbar.search.ph', 'Search trails');
-          // The Search button is hidden in the bar; Return still runs it.
-          input.addEventListener('keydown', event => { if(event.key === 'Enter' && go){ event.preventDefault(); go.click(); } });
-        }
-      }
-      appBar(tk('account.nav.browse', 'Trails'), group);
-      const pickers = document.getElementById('browseAreaControls');
-      if(pickers){
-        const where = whereControl(pickers, ['browseCountrySelect', 'browseRegionSelect', 'browseValleySelect'].map(id => document.getElementById(id)));
-        browseTools.insertBefore(where, browseTools.firstChild);
-      }
-      const views = document.querySelector('.browse-view-toggle');
-      if(views) browseTools.appendChild(views);
-    }
   }
   // A deferred script runs while readyState is already "interactive", before
   // DOMContentLoaded, so only a finished page starts at once.

@@ -468,8 +468,8 @@ img,svg{max-width:100%;height:auto;}
   height:52px;
   border-radius:12px;
   display:block;
-  /* Owner, 6 Dec: bigger, and just the logo (no outline). The app's bar
-     matches (app-shell.css). */
+  /* Owner, 6 Dec: bigger, and just the logo (no outline). The app shows
+     this same header. */
 }
 /* Older cached pages may still carry the page name; the bar never shows it. */
 .topnav .topnav-page{display:none;}
@@ -1104,7 +1104,7 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   }
 }
 /* The phone tab bar (mobile-nav.js): Trails, Collections, Record, Saved,
-   My walks. Only on phones, never in the iPhone app (it has its own). */
+   My walks. Only on phones, and in the iPhone app. */
 .site-tabbar{display:none;}
 @media (max-width:700px){
   .site-tabbar{
@@ -1126,7 +1126,6 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   body.mtrail-active .site-tabbar{display:none;}
   body.mtrail-active.has-site-tabbar{padding-bottom:0;}
 }
-html.orma-app .site-tabbar{display:none !important;}
 
 /* ---------- BROWSE COLLECTIONS (browse-trails.html#collections) ---------- */
 .browse-collections{margin:28px 0 22px;}
