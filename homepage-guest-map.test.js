@@ -21,18 +21,22 @@ describe('guest homepage: ideas first', () => {
     expect(css).not.toContain('.hp-map-section');
   });
 
-  // Owner, 5 Dec 2026: a preview instead of three steps and a map card. A
-  // drawn map in the match colours and one real walk with its verdict and the
-  // things that decided it.
-  test('the preview shows a drawn map and one scored walk, and opens the Trails page on its map', () => {
-    expect(controller).toContain('<a class="hp-preview-map" href="browse-trails.html#map">');
+  // Owner, 5 Dec 2026: a preview instead of three steps and a map card, one
+  // real walk with its verdict and the things that decided it. Owner, 6 Dec:
+  // the map is that walk on a real map ("not accurate, just a sketch"), the
+  // trail page's base and line from explore-map.js, loaded when it is near.
+  test('the preview shows the walk on a real map and its score', () => {
+    expect(controller).not.toContain('function previewMapSvg()');
+    expect(controller).toContain('\'<span class="hp-preview-canvas" id="hpPreviewMap"></span></a>\'');
+    expect(controller).toContain("explore.setSelected(map, trail, { routeColor: colour, fit: false });");
+    expect(controller).toContain("runtime.whenVisible(box, function () {");
+    expect(controller).toContain('mountPreviewMap(previewWalkShown);');
     expect(controller).toContain("tx('See how a walk fits your dog')");
     expect(controller).toContain("tx('See how a walk fits {name}', { name: name })");
     expect(controller).toContain("decision.present(verdict.recommendation, { translate: window.t, dogName: dog })");
     expect(controller).toContain("'<a class=\"hp-how-link\" href=\"how-scoring-works.html\">' + esc(tx('How ORMA scores a walk →'))");
     expect(controller).not.toContain('hp-mapcard');
     expect(controller).not.toContain('hp-steps');
-    expect(read('browse-trails.html')).toMatch(/if\(window\.location\.hash === '#map'\)\{\s*const mapView = document\.querySelector\('\[data-browse-view="map"\]'\);\s*if\(mapView\) mapView\.click\(\);/);
   });
 
   test('the ideas are in-season collections, then the season\'s themes, each with its own photo', () => {
@@ -61,7 +65,7 @@ describe('guest homepage: ideas first', () => {
     expect(css).toContain('.hp-ideas-grid--lead{grid-template-columns:repeat(6,minmax(0,1fr));}');
     expect(css).toContain('.hp-ideas-grid--lead .hp-idea--wide{grid-column:span 2;}');
     expect(css).not.toContain('.hp-featured{');
-    expect(css).toContain('.hp-preview-card{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);overflow:hidden;background:#fff;');
+    expect(css).toContain('.hp-preview-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden;background:#fff;');
     expect(controller).toContain("el.content.addEventListener('click', onContentClick);");
   });
 

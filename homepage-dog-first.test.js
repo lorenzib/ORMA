@@ -122,22 +122,20 @@ describe('homepage dog first', () => {
     expect(css).toContain('.hp-hero-links[hidden]{display:none;}');
   });
 
-  test('the search box is in the top bar: a field on a wide screen, a magnifier on a phone', () => {
+  test('one search in the top bar: the site pill, not a second homepage box (owner, 6 Dec)', () => {
     const fs = require('fs');
     const path = require('path');
     const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
     const page = read('index.html');
     const css = read('homepage-editorial.css');
-    expect(page).toContain("card.classList.add('hp-searchcard--nav');");
-    expect(page).toContain('nav.insertBefore(card,links);');
-    expect(page).toContain("b.id='hpNavSearchBtn'");
-    expect(page).toContain("nav.classList.toggle('hp-navsearch-open')");
-    expect(css).toContain('.topnav .hp-searchcard--nav{display:flex;flex:0 1 320px;');
-    expect(css).toContain('.hp-navsearch-btn{display:none;}');
-    expect(css).toContain('.topnav.hp-navsearch-open:not(.mobile-nav-open) .hp-searchcard--nav{display:flex;}');
-    // Members and the app have their own search.
-    expect(css).toMatch(/html\.early-member \.hp-searchcard--nav,[^{]*html\.orma-app \.hp-navsearch-btn\{display:none !important;\}/);
+    expect(page).not.toContain('hp-searchcard--nav');
+    expect(page).not.toContain('hpNavSearchBtn');
+    expect(css).not.toContain('hp-searchcard--nav');
+    expect(css).toContain('#newCustomerHomepage .hp-searchcard{display:none;}');
+    // The site pill is still installed in the homepage's top bar.
+    expect(read('mobile-nav.js')).toContain('installTopbarSearch(navEl, brand, prefix);');
     // The controller finds the dog icon wherever the card sits.
     expect(read('homepage-search.js')).toContain("dogEmoji: document.querySelector('.hp-dog-emoji'),");
   });
+
 });

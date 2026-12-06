@@ -790,35 +790,61 @@
     // A walk with something to weigh shows more than one where all is fine.
     return scored.filter(function (w) { return w.rows.some(function (r) { return r.tone !== 'ok'; }); })[0] || scored[0] || null;
   }
-  function previewMapSvg() {
-    var c = (window.ORMAMapStyle && window.ORMAMapStyle.MATCH_COLOURS) || {};
-    var good = c.good || '#4A7856', fair = c.fair || '#C98A2E', poor = c.poor || '#9C3A25';
-    var line = function (d, colour) {
-      return '<path d="' + d + '" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="' + d + '" fill="none" stroke="' + colour + '" stroke-width="4" stroke-linecap="round"/>';
-    };
-    return '<svg class="hp-preview-svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' +
-      '<rect width="320" height="180" fill="#E3EBDD"/>' +
-      '<path d="M0 132 C60 96 110 150 170 118 S270 70 320 96 V180 H0Z" fill="#D2DEC9"/>' +
-      '<path d="M0 40 C50 22 96 58 150 36 S250 8 320 30" fill="none" stroke="#C5D3BB" stroke-width="2"/>' +
-      '<path d="M0 70 C70 48 120 92 190 62 S280 40 320 58" fill="none" stroke="#C5D3BB" stroke-width="2"/>' +
-      '<ellipse cx="246" cy="128" rx="34" ry="14" fill="#BFD7DE"/>' +
-      line('M26 150 C60 120 84 132 112 100 S150 60 186 70', good) +
-      line('M150 150 C176 128 204 140 226 112 S262 84 296 92', fair) +
-      line('M40 44 C70 30 96 52 126 36', poor) +
-      line('M214 36 C236 22 262 44 290 26', good) +
-    '</svg>';
+  // The preview's map is a real map of the walk: the trail page's base and
+  // line (explore-map.js), drawn in the walk's fit colour. Owner, 6 Dec:
+  // "the map on this screen is not accurate, just a sketch". It loads only
+  // when the card scrolls near, and is a picture: the card is the link.
+  var previewMap = null;
+  var previewWalkShown = null;
+  function previewRouteColour(walk) {
+    var style = window.ORMAMapStyle;
+    var verdict = walk && walk.verdict;
+    var fit = verdict && style && typeof style.fitForCategory === 'function' ? style.fitForCategory(verdict.category) : '';
+    if (fit && style.MATCH_COLOURS && style.MATCH_COLOURS[fit]) return style.MATCH_COLOURS[fit];
+    return style && typeof style.matchColour === 'function' && walk && typeof walk.verdict.score === 'number'
+      ? style.matchColour(walk.verdict.score) : '#4A7856';
+  }
+  function mountPreviewMap(walk) {
+    if (previewMap) { try { previewMap.remove(); } catch (e) {} previewMap = null; }
+    var box = document.getElementById('hpPreviewMap');
+    var explore = window.ORMAExploreMap;
+    var runtime = window.DoloPawsMapRuntime;
+    var trail = walk && walk.t;
+    if (!box || !explore || !runtime || !trail || !Array.isArray(trail.path) || trail.path.length < 2) return;
+    var points = trail.path.map(function (p) { return [Number(p[1]), Number(p[0])]; })
+      .filter(function (p) { return isFinite(p[0]) && isFinite(p[1]); });
+    if (points.length < 2) return;
+    var colour = previewRouteColour(walk);
+    runtime.whenVisible(box, function () {
+      if (!document.body.contains(box) || !window.maplibregl) return null;
+      var bounds = new window.maplibregl.LngLatBounds();
+      points.forEach(function (p) { bounds.extend(p); });
+      var map = new window.maplibregl.Map(explore.mapOptions({
+        container: box,
+        bounds: bounds,
+        fitBoundsOptions: { padding: 40, maxZoom: 15 },
+        interactive: false,
+      }));
+      previewMap = map;
+      map.on('load', function () {
+        Promise.resolve(explore.setupBase(map)).then(function (beforeIds) {
+          if (previewMap !== map) return;
+          explore.addTrailLayers(map, beforeIds, { colour: colour, lineEmphasis: true });
+          explore.setSelected(map, trail, { routeColor: colour, fit: false });
+          box.classList.add('is-ready');
+        }).catch(function () {});
+      });
+      return map;
+    }, { rootMargin: '400px 0px' });
   }
   function previewHtml(walks) {
     var walk = previewWalk(walks);
+    previewWalkShown = walk;
     if (!walk) return '';
     var own = state.dog === 'custom' && state.custom;
     var name = own ? state.custom.meta.name : '';
     var named = !!name && [yourDog(), 'Your dog', 'Il tuo cane'].indexOf(name) === -1;
     var title = named ? tx('See how a walk fits {name}', { name: name }) : tx('See how a walk fits your dog');
-    var shared = window.OrmaMatchVerdict;
-    var key = shared ? ['strong-option', 'possible-with-cautions', 'not-recommended'].map(function (category, i) {
-      return '<span class="hp-preview-key" data-fit="' + ['good', 'fair', 'poor'][i] + '"><i></i>' + esc(shared.categoryLabel(category, window.t)) + '</span>';
-    }).join('') : '';
     var who = subjectLabel();
     who = who.charAt(0).toLowerCase() + who.slice(1);
     var pct = typeof walk.verdict.score === 'number' && isFinite(walk.verdict.score) ? ' · ' + Math.round(walk.verdict.score) + '%' : '';
@@ -830,9 +856,8 @@
     return '<section class="hp-preview" aria-labelledby="hpPreviewTitle">' +
       '<h2 class="hp-feat-h2" id="hpPreviewTitle">' + esc(title) + '</h2>' +
       '<div class="hp-preview-card">' +
-        '<a class="hp-preview-map" href="browse-trails.html#map">' + previewMapSvg() +
-          '<span class="hp-preview-keys">' + key + '</span>' +
-          '<span class="hp-preview-go">' + esc(tx('See the map →')) + '</span></a>' +
+        '<a class="hp-preview-map" href="' + esc(trailHref(walk.t)) + '" tabindex="-1" aria-hidden="true">' +
+          '<span class="hp-preview-canvas" id="hpPreviewMap"></span></a>' +
         '<a class="hp-preview-walk" href="' + esc(trailHref(walk.t)) + '">' +
           '<span class="hp-preview-name">' + esc(trailDisplayName(walk.t)) + '</span>' +
           '<span class="hp-preview-meta">' + esc(cardMetaLine(walk.t)) + '</span>' +
@@ -846,6 +871,7 @@
 
   function renderContent() {
     if (state.searched) {
+      mountPreviewMap(null);
       var list = rankedList();
       var q = state.query.trim();
       var title = q ? tr('hp.results.matching', 'Trails matching “{query}”', { query: esc(q) }) : esc(tr('hp.results.filtered', 'Filtered trails'));
@@ -880,6 +906,7 @@
       // Ideas, then the preview. White is only for what can be tapped: the
       // tiles and the preview card. Headings sit on the page.
       el.content.innerHTML = ideasHtml + previewHtml(feat);
+      mountPreviewMap(previewWalkShown);
     }
   }
 
