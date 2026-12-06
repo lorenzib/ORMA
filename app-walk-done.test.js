@@ -184,7 +184,7 @@ describe('Walk finished is wired into the app only', () => {
   test('sits above the tab bar and hides the journal sheet until asked', () => {
     const shell = read('app-shell.css');
     const layer = Number(shell.match(/\.app-walk-done\{[^}]*z-index:(\d+)/)[1]);
-    const tabbar = Number(shell.match(/\.app-tabbar\{[^}]*z-index:(\d+)/)[1]);
+    const tabbar = Number(read('styles.css').match(/\.site-tabbar\{\s*position:fixed;[^}]*z-index:(\d+)/)[1]);
     expect(layer).toBeGreaterThan(tabbar);
     expect(shell).toContain('html.orma-app body.app-walk-done-open #jnAfterOverlay{display:none !important;}');
   });
