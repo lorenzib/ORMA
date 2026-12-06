@@ -6369,6 +6369,30 @@
       "quote": "Leicht · Strecke 3,8 km · Dauer 1:30 h · Aufstieg 196 hm · Abstieg 196 hm · Höchster Punkt Gamskogelhütte, 1.850 m · Tiefster Punkt 1.654 m · “Die Wanderroute für die ganze Familie. Gemütlich und herrliche Aussicht.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-05T01:00:00.000Z"
+    },
+    "aschau-baernsee-naturerlebnisweg": {
+      "url": "https://www.outdooractive.com/it/r/64671361",
+      "publisher": "Tourist Info Aschau im Chiemgau (on Outdooractive)",
+      "name": "Winterwanderung Bärnsee Naturerlebnisweg",
+      "quote": "Facile · Distanza 2,8 km · Durata 0:40 h · Salita 1 m · Discesa 5 m · “La bella escursione attraverso l’area protetta paesaggisticamente al lago Bärnsee viene battuta a seconda della neve oppure è anche piacevole da fare senza neve.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T15:00:00.000Z"
+    },
+    "aschau-bankerlweg": {
+      "url": "https://www.outdooractive.com/it/r/17346644",
+      "publisher": "Tourist Info Aschau im Chiemgau (on Outdooractive)",
+      "name": "Bankerlweg – Bayerischer Entschleunigungsweg",
+      "quote": "Facile · Distanza 1,7 km · Durata 1:00 h · Salita 39 m · Discesa 41 m · “In inverno il percorso viene battuto e presenta solo una piccola modifica sul percorso tramite la panchina n. 64, il ‘Trono del Confine’.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T15:00:00.000Z"
+    },
+    "unternogg-hohe-bleick": {
+      "url": "https://www.outdooractive.com/it/r/3954427",
+      "publisher": "Naturpark Ammergauer Alpen e.V. (on Outdooractive)",
+      "name": "Bergtour – Hohe Bleick",
+      "quote": "Facile · Distanza 14,6 km · Durata 6:00 h · Salita 794 m · Discesa 792 m · “Escursione attraverso boschi con due vette al limite più a nord delle Alpi.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T15:00:00.000Z"
     }
   }
 }

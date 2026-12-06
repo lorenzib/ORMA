@@ -95512,6 +95512,210 @@
       ],
       startPoint: { lat: 47.058122, lng: 13.614398, label: "Tourist office (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg" },
       desc: "An easy family round on the Katschberg from the pass up the Herzerlweg past the Marienkapelle to the Gamskogelhütte and back down the summer sled road. 4 km, about 1 h 30."
+    },
+    'aschau-baernsee-naturerlebnisweg': {
+      // Hand audit: 6 December 2026, verified on arrival (Naturpark Ammergauer Alpen, Tourist Info Aschau im Chiemgau and Zugspitz Region on Outdooractive, screen of queue rows 72, 82 and 94 on 5–6 December 2026; German dog standard of 4 December 2026).
+      // the Tourist Info Aschau im Chiemgau on Outdooractive: “Winterwanderung Bärnsee Naturerlebnisweg”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Aschau im Chiemgau (no dog Verordnung, only the dog-tax Satzung). Protected areas: 97% of the line is in the Landschaftsschutzgebiet “Bärnsee und Umgebung” (Kreisverordnung of 1966/1976, read: no dog rule) and 74% in the FFH site Bärnseemoor; the Landratsamt’s Bärnsee order of 1988 (read, with its map) bans bathing and boating and leaving the marked path on the plots by the lake, and sets no dog rule. Roads: none; 1.4 km of farm track (the board counts it as asphalt) and 1.3 km of path, 30 m of service road at the car park. No built-up land on the line (OSM landuse). No ski run or sled run; the board prepares the path itself in winter when there is snow. The board files it as a winter walk (November to April) and says it is pleasant without snow too. Built on the board’s own line, which walks the shore boardwalk out and back.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bärnsee – Höhenberg (Aschau im Chiemgau, Priental)",
+      distance: 2.8,
+      elevation: 1,
+      hours: '0.67',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop with an out-and-back along the lake shore, as the board draws it: 2.8 km, level.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the moor bathing place below the Café Pauli at Höhenberg, north of Aschau im Chiemgau, where the Tourist Info Aschau im Chiemgau starts the walk.",
+        "sequence": "Follow the nature trail with its information boards across the meadows. Where the trail turns left, go towards the Bärnsee for the view over the lake. Walk along the shore on the boardwalk through the reeds, a little further towards the houses you can see, and then come back the same way to the trail and on to the car park. One short stretch over the meadow can be muddy.",
+        "switches": "The nature trail with its boards; left towards the Bärnsee; along the shore on the boardwalk and a little further towards the houses; back the same way to the trail and the car park.",
+        "sources": [
+          {
+            "label": "Tourist Info Aschau im Chiemgau, Winterwanderung Bärnsee Naturerlebnisweg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/64671361",
+            "authority": "Tourist Info Aschau im Chiemgau",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path along the Bärnseebach in the Bärnsee moor, in May (Wasquewhat on Wikimedia Commons, CC BY-SA 4.0), 16 May 2021, 17 m from the line.",
+        route: "Official loop of 2.8 km from Car park by the moor bathing place below the Café Pauli, Höhenberg (Aschau im Chiemgau), as the Tourist Info Aschau im Chiemgau on Outdooractive publishes it; the stored line is drawn on 19 OSM ways along the published line, 2.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The Bärnsee nature trail from the car park below the Café Pauli, left towards the Bärnsee, along the shore on the boardwalk and back the same way, as the Tourist Info Aschau im Chiemgau describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 2.8 km, 1 m of climb, 0:40 h (Tourist Info Aschau im Chiemgau), between 594 m and 600 m. The line ORMA drew from the board’s own measures 2.7 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourist Info Aschau im Chiemgau on Outdooractive, “Winterwanderung Bärnsee Naturerlebnisweg” (its tour page, with figures and line)",
+          "Gemeinde Aschau im Chiemgau (gemeinde-aschau.de, Ortsrecht): no dog Verordnung, only the dog-tax Satzung",
+          "Landkreis Rosenheim, Kreisverordnung über die Inschutznahme des Bärnsees und seiner Umgebung als Landschaftsschutzgebiet of 3 November 1966, as amended 8 December 1976 (landkreis-rosenheim.de, Landschaftsschutzgebiete, “6 Bärnsee und Umgebung”): it bans changes that harm nature or the landscape and sets no dog rule",
+          "Landratsamt Rosenheim, Verordnung zur Beschränkung des Gemeingebrauchs und des Betretungsrechts am Bärnsee of 25 May 1988, with its map (Amtsblatt für den Landkreis Rosenheim Nr. 9, 27 May 1988; landkreis-rosenheim.de): no bathing or boating in the Bärnsee, and no walking off the marked path on the plots round the lake; it sets no dog rule",
+          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 5 December 2026), checked along the whole line",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Stay on the marked path by the lake and keep your dog out of the lake and the reeds: the shore is protected, and the Landratsamt’s order bans bathing and leaving the path there","A short stretch over the meadow can be muddy","In winter the board prepares the path when there is snow: expect ice after a frost"],
+      terrainType: "Level farm track, meadow path and boardwalk",
+      shadeDescription: "Half shaded: the trail runs between the moor woods and open meadows.",
+      terrainDescription: "A short, level walk in the protected landscape round the Bärnsee, a moor lake north of Aschau im Chiemgau: along a nature trail with information boards, over the meadows to the lake and along its reedy shore on a boardwalk, with the Chiemgau mountains above. The board prepares the path in winter when there is snow and says it is pleasant without snow too.",
+      waterDescription: "The Café Pauli is above the car park at the start. Brooks run beside the path, but keep your dog out of the lake. Bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Aschau im Chiemgau has no dog Verordnung of its own. Round the lake you may not leave the marked path, and no one may bathe in the Bärnsee (Landratsamt Rosenheim, 1988) Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at the car park below the Café Pauli at Höhenberg: about 2.8 km, level, about 40 minutes. The board lists the walk from November to April and prepares the path when there is snow.",
+      sourceLinks: [
+        { label: "Tourist Info Aschau im Chiemgau on Outdooractive, Winterwanderung Bärnsee Naturerlebnisweg", url: "https://www.outdooractive.com/it/r/64671361" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.6,"note":"Along the Bärnsee shore on the boardwalk towards the houses and back, as the board’s own line goes (“si cammina lungo la riva tra le canne sul pontile, ancora un tratto in direzione delle case visibili e poi si torna indietro”)."}],
+      startPoint: { lat: 47.790006, lng: 12.331425, label: "Car park by the moor bathing place below the Café Pauli, Höhenberg (Aschau im Chiemgau)" },
+      desc: "A short, level walk along the Bärnsee nature trail and the reedy shore of a moor lake near Aschau im Chiemgau, a winter walk the board prepares when there is snow. 2.8 km, about 40 minutes."
+    },
+    'aschau-bankerlweg': {
+      // Hand audit: 6 December 2026, verified on arrival (Naturpark Ammergauer Alpen, Tourist Info Aschau im Chiemgau and Zugspitz Region on Outdooractive, screen of queue rows 72, 82 and 94 on 5–6 December 2026; German dog standard of 4 December 2026).
+      // the Tourist Info Aschau im Chiemgau on Outdooractive: “Bankerlweg – Bayerischer Entschleunigungsweg”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the board’s page (1.7 km, 39 m up and 41 m down, 1:00 h, 96% nature path), with no return given: built there and back on the same path (owner rule of 12 November 2026): 3.4 km, 80 m up and down, about 1 h measured by ORMA (DIN 33466). Commune: Aschau im Chiemgau (no dog Verordnung, only the dog-tax Satzung). Protected areas: 11% in the FFH site “Hochriesgebiet und Hangwälder im Aschauer Tal” (no dog rule); no Naturschutzgebiet or Landschaftsschutzgebiet (LfU Bayern layers). Roads: 160 m of the residential lane Am Lehmbichl (5%); the rest path and farm track. No built-up land on the line (OSM landuse). The board lists every month and packs the path down in winter with one small change at bench 64; no ski run, sled run or cross-country track on the line (OSM pistes). The longer winter walk from Hohenaschau via this path (OA 64670024) is held for its 47% of village streets.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hohenaschau – Pölching (Aschau im Chiemgau, Priental)",
+      distance: 3.4,
+      elevation: 80,
+      hours: '1',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Tourist Info Aschau im Chiemgau publishes the Bankerlweg one way (1.7 km, 39 m up, 1:00 h). ORMA walks it there and back on the same path: 3.4 km with 80 m up and 80 m down (the published up and down added). The time, about 1 h, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start where the Bankerlweg leaves the Westlicher Höhenweg at Hammerbach, above Hohenaschau in Aschau im Chiemgau, where the Tourist Info Aschau im Chiemgau starts the path.",
+        "sequence": "Follow the bench path north over the meadows above the Aschau valley, past the numbered themed benches and relaxation stations: the long bench with its cowbell gong, the wooden “sky cradle” hammock, the lounger and the picnic table behind the barn. The path looks over the castle of Hohenaschau, the parish church and the Kampenwand to the hamlet of Pölching. Come back the same way.",
+        "switches": "North on the Bankerlweg over the meadows; past the numbered benches and stations; to Pölching; back the same way.",
+        "sources": [
+          {
+            "label": "Tourist Info Aschau im Chiemgau, Bankerlweg – Bayerischer Entschleunigungsweg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/17346644",
+            "authority": "Tourist Info Aschau im Chiemgau",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Aschau and the Kampenwand from the meadows at Pölching, in September (Karsten Ratzke on Wikimedia Commons, CC0 1.0), 13 September 2022, 4 m from the line.",
+        route: "Official one-way walk of 1.7 km from Start of the Bankerlweg on the Westlicher Höhenweg at Hammerbach, Hohenaschau, as the Tourist Info Aschau im Chiemgau on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The Bankerlweg (Bayerischer Entschleunigungsweg) from the Westlicher Höhenweg at Hammerbach over the meadows to Pölching, and back the same way, as the Tourist Info Aschau im Chiemgau draws it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1.7 km, 39 m up and 41 m down, 1:00 h, between 625 m and 664 m (Tourist Info Aschau im Chiemgau). There and back on the same path: 3.4 km, 80 m up and down; about 1 h measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourist Info Aschau im Chiemgau on Outdooractive, “Bankerlweg – Bayerischer Entschleunigungsweg” (its tour page, with figures and line)",
+          "Gemeinde Aschau im Chiemgau (gemeinde-aschau.de, Ortsrecht): no dog Verordnung, only the dog-tax Satzung",
+          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 5 December 2026), checked along the whole line",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows graze the meadows beside the path: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away","Many walkers stop at the benches: keep your dog close when passing","In winter the board packs the path down: expect ice after a frost"],
+      terrainType: "Meadow path and farm track",
+      shadeDescription: "Half shaded: the path runs along the edge of the woods and over open meadows.",
+      terrainDescription: "An easy panoramic path on the slope above Aschau im Chiemgau, lined with twenty themed benches and eleven stations for a pause, over meadows with views of the castle of Hohenaschau, the parish church and the Kampenwand. The board lists it for every month and packs it down in winter.",
+      waterDescription: "There is no inn on the path itself; Aschau is just below. Bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Aschau im Chiemgau has no dog Verordnung of its own Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start on the Westlicher Höhenweg at Hammerbach: about 3.4 km there and back with 80 m of climb, about 1 h, longer with stops at the benches. The board lists the path for every month and packs it down in winter.",
+      sourceLinks: [
+        { label: "Tourist Info Aschau im Chiemgau on Outdooractive, Bankerlweg – Bayerischer Entschleunigungsweg", url: "https://www.outdooractive.com/it/r/17346644" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.766834, lng: 12.31413, label: "Start of the Bankerlweg on the Westlicher Höhenweg at Hammerbach, Hohenaschau" },
+      desc: "An easy bench path above Aschau im Chiemgau with views of Hohenaschau castle and the Kampenwand, packed down in winter, walked there and back. 3.4 km, about 1 h."
+    },
+    'unternogg-hohe-bleick': {
+      // Hand audit: 6 December 2026, verified on arrival (Naturpark Ammergauer Alpen, Tourist Info Aschau im Chiemgau and Zugspitz Region on Outdooractive, screen of queue rows 72, 82 and 94 on 5–6 December 2026; German dog standard of 4 December 2026).
+      // the Naturpark Ammergauer Alpen on Outdooractive: “Bergtour – Hohe Bleick”, drawn on 40 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Saulgrub at the start (2018 Verordnung with maps, read: lead inside the villages and for large dogs in five mapped zones; no area closed to dogs) and Wildsteig for the climb (no dog Verordnung in its list of ordinances). Protected areas: 10% in the Naturschutzgebiet Ammergebirge round the summits (VO of 1986, read: no dog may run free, all year), which also counts as FFH and SPA site; no other reserve (LfU Bayern layers). Roads: 420 m of the Königsstraße (unclassified) at the start; the rest forest road (9.4 km) and path. No built-up land on the line (OSM landuse). OSM marks 2.0 km as hiking path, T1, nothing harder; the board grades it Facile and calls the path to the Niederbleick narrow and partly steep. The board offers a steep ridge descent to Wildsteig as an alternative; the walk is built on its out-and-back line, 14.5 km drawn against 14.6 km published. No public transport.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Unternogg – Niederbleick – Hohe Bleick (Trauchberge, Ammergau Alps)",
+      distance: 14.6,
+      elevation: 794,
+      hours: '6',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out and back on the same forest roads and path, as the board draws it: 14.6 km with 794 m up and down.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Halbammer car park behind the Unternogg forester’s house on the Königsstraße, where King Ludwig II stopped on his way from Linderhof to Hohenschwangau, and where the Naturpark Ammergauer Alpen starts the walk. There is no public transport.",
+        "sequence": "From the car park cross the Halbammer and at the first fork turn left onto the gravel forest road signed “Bleick”. At the next junction keep left again towards the Bleick, rising gently through the forest, and turn right at the next two forest roads. Soon you cross the Leimbach; just after, take the steeper forest road on the left. Go straight on along the waymarked forest path (the branch to the left is a dead end), past the Saulochhütte. At the next fork turn left towards the Lähnbachhütte and climb a narrow, partly steep path to the Niederbleick, the best viewpoint of the walk, with the Wieskirche in a clearing far below. Past the Bleickhütte the path reaches the wooded top of the Hohe Bleick in about 10 minutes. Come back the same way.",
+        "switches": "Across the Halbammer, left onto the forest road to the Bleick; left again; right at the next two forest roads; over the Leimbach and left up the steeper forest road; straight on past the Saulochhütte; left towards the Lähnbachhütte and up the narrow path to the Niederbleick; past the Bleickhütte to the Hohe Bleick; back the same way.",
+        "sources": [
+          {
+            "label": "Naturpark Ammergauer Alpen, Bergtour – Hohe Bleick (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/3954427",
+            "authority": "Naturpark Ammergauer Alpen",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-06"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-06',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The summit cross on the Niederbleick, the viewpoint of the walk, in early April (Wasquewhat on Wikimedia Commons, CC BY 4.0), 7 April 2024, 1 m from the line.",
+        route: "Official loop of 14.6 km from Halbammer car park by the Unternogg forester’s house (Königsstraße), as the Naturpark Ammergauer Alpen on Outdooractive publishes it; the stored line is drawn on 40 OSM ways along the published line, 14.5 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Halbammer car park at Unternogg on the forest roads signed “Bleick”, past the Saulochhütte and the Lähnbachhütte to the Niederbleick and the Hohe Bleick, and back the same way, as the Naturpark Ammergauer Alpen describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 14.6 km, 794 m of climb, 6:00 h there and back (Naturpark Ammergauer Alpen), between 839 m and 1,628 m. The line ORMA drew from the board’s own measures 14.5 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Naturpark Ammergauer Alpen on Outdooractive, “Bergtour – Hohe Bleick” (its tour page, with figures and line)",
+          "Gemeinde Saulgrub, Verordnung über das Halten von Hunden of 1 June 2018, with its maps (gemeinde-saulgrub.de, Ortsrecht; maps read 5 December 2026): dogs on a lead inside the villages, and large dogs on a lead in five mapped zones, among them the Hörnle and Wurmansau; no area closed to dogs",
+          "Gemeinde Wildsteig (Verwaltungsgemeinschaft Steingaden, vg-steingaden.de, Satzungen Wildsteig, read 6 December 2026): no dog Verordnung in its list of ordinances, only the dog-tax Satzung",
+          "Verordnung über das Naturschutzgebiet „Ammergebirge“ of 19 June 1986 (GVBl. S. 163), amended 8 March 2001, § 4 Abs. 2 Nr. 8 (gesetze-bayern.de): no dog may run free anywhere in the reserve, all year",
+          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 5 December 2026), checked along the whole line",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "OpenStreetMap ways along the board’s line (40 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-06'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path from the Lähnbachhütte to the Niederbleick is narrow and partly steep: sturdy shoes, and take it slowly with your dog","Round the summits you are in the Ammergebirge nature reserve, where no dog may run free","Don’t take the steep ridge descent to Wildsteig that the board offers as an alternative: it needs sure footing and is not part of this walk","Forestry and hunting traffic may use the forest roads: keep your dog close"],
+      terrainType: "Forest road and narrow forest path",
+      shadeDescription: "Mostly shaded: the forest roads and the path run through mountain forest; the Niederbleick is open.",
+      terrainDescription: "A long, quiet walk through the forests of the Trauchberge on the northern edge of the Alps, from the old royal road at Unternogg up to two summits: the open Niederbleick, with a wide view over the Alpine foothills and their lakes to the Wieskirche, and the wooded Hohe Bleick just beyond.",
+      waterDescription: "The board names no inn on the way, and the huts on the line are not inns. Brooks cross the lower forest roads. Bring plenty of water and a bowl.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Saulgrub puts dogs on a lead inside its villages and large dogs in five mapped zones; Wildsteig has no dog Verordnung; round the summits no dog may run free in the Ammergebirge nature reserve Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at the Halbammer car park at Unternogg on the Königsstraße (no public transport): about 14.6 km there and back with 794 m of climb, about 6 h. The board lists the walk from May to October.",
+      sourceLinks: [
+        { label: "Naturpark Ammergauer Alpen on Outdooractive, Bergtour – Hohe Bleick", url: "https://www.outdooractive.com/it/r/3954427" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.646717, lng: 10.970009, label: "Halbammer car park by the Unternogg forester’s house (Königsstraße)" },
+      desc: "A long, quiet forest walk from Unternogg to the Niederbleick, a viewpoint over the Alpine foothills and the Wieskirche, and the Hohe Bleick, there and back. 14.6 km, about 6 h."
     }
   };
 
