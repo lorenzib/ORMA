@@ -603,8 +603,11 @@ describe('the existing-site verification boundary',()=>{
     // Bayrischzell high path, and the Soinsee from the Ursprungtal).
     // Then 822 and 820 with the first walk that crosses into Land Salzburg:
     // the Herzerlweg on the Katschberg.
-    expect(catalogue).toHaveLength(822);
-    expect(currentSiteTrails(catalogue)).toHaveLength(820);
+    // Then 825 and 823 with walks in the Priental and the Ammergau Alps
+    // (the Bärnsee nature trail and the Bankerlweg near Aschau im Chiemgau,
+    // and the Hohe Bleick from Unternogg).
+    expect(catalogue).toHaveLength(825);
+    expect(currentSiteTrails(catalogue)).toHaveLength(823);
   });
 
   test('requires the artwork the public trail page needs',()=>{
