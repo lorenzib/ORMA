@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hausham-huberspitz-gindelalm",
   "name": "From Hausham over the Huberspitz to the Gindelalm",
-  "version": "2026.12.05-beta.1",
-  "generatedAt": "2026-12-05T19:45:07.425Z",
+  "version": "2026.12.06-beta.2",
+  "generatedAt": "2026-12-06T15:00:14.435Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 696103,
@@ -201,7 +201,7 @@
       "label": "From Hausham over the Huberspitz to the Gindelalm OSM offline map",
       "url": "map.svg",
       "bytes": 344953,
-      "sha256": "7eea65cd8e6ce74b20d397cf2776a1c4b181b77260f3488e806b077213f8f1fb"
+      "sha256": "96c22d145529f92542457e8597e407c67def611a9db1ca5cbec9721c35013d66"
     },
     {
       "role": "route",
