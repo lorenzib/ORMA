@@ -895,18 +895,44 @@
     var d = route.path.map(function (p, i) { var q = xy(p); return (i ? 'L' : 'M') + q[0].toFixed(1) + ' ' + q[1].toFixed(1); }).join('');
     var c = (window.ORMAMapStyle && window.ORMAMapStyle.MATCH_COLOURS) || {};
     var colour = { ok: c.good || '#4A7856', cost: c.poor || '#9C3A25', '': '#27352B' };
-    var marks = route.places.map(function (p) {
+    // Two places can share a spot (the start is often where the water is):
+    // a label that would cover an earlier one moves up or down with a short
+    // line back to its point, circles that would sit on each other spread
+    // apart, and every circle is drawn above every label.
+    var boxes = [], dots = [];
+    var placed = route.places.map(function (p) {
       var q = xy(p.at);
       var left = q[0] > W * 0.6;
       var w = Math.min(230, 16 + p.label.length * 7.4);
       var bx = left ? q[0] - 16 - w : q[0] + 16;
       bx = Math.max(4, Math.min(W - w - 4, bx));
+      var cx = q[0], cy = q[1];
+      dots.forEach(function (o) { if (Math.abs(o[0] - cx) < 22 && Math.abs(o[1] - cy) < 22) cx = o[0] + (left ? -24 : 24); });
+      dots.push([cx, cy]);
+      var by = cy - 13;
+      var clash = function (y) { return boxes.some(function (b) { return bx < b.x + b.w + 4 && b.x < bx + w + 4 && y < b.y + 30 && b.y < y + 30; }); };
+      for (var step = 1; clash(by) && step < 8; step++) {
+        var off = Math.ceil(step / 2) * 32 * (step % 2 ? 1 : -1);
+        var y = Math.max(4, Math.min(H - 30, cy - 13 + off));
+        if (!clash(y)) { by = y; break; }
+      }
+      boxes.push({ x: bx, y: by, w: w });
+      return { p: p, x: q[0], y: q[1], cx: cx, cy: cy, bx: bx, by: by, w: w };
+    });
+    var labels = placed.map(function (m) {
+      var ly = m.by + 13;
+      var lead = Math.abs(ly - m.cy) > 1
+        ? '<path d="M' + m.cx.toFixed(1) + ' ' + m.cy.toFixed(1) + 'L' + (m.bx < m.cx ? m.bx + m.w : m.bx).toFixed(1) + ' ' + ly.toFixed(1) + '" stroke="#27352B" stroke-width="1.2" fill="none"/>' : '';
+      return '<g class="hp-route-mark hp-route-mark--' + m.p.kind + '">' + lead +
+        '<rect x="' + m.bx.toFixed(1) + '" y="' + m.by.toFixed(1) + '" width="' + m.w.toFixed(1) + '" height="26" rx="8" fill="#fff" opacity=".95"/>' +
+        '<text x="' + (m.bx + 8).toFixed(1) + '" y="' + (ly + 4.5).toFixed(1) + '">' + esc(m.p.label) + '</text></g>';
+    }).join('');
+    var marks = labels + placed.map(function (m) {
+      var p = m.p;
       var sign = p.kind === 'start' ? 'S' : p.tone === 'cost' ? '−' : p.tone === 'ok' ? '+' : '▲';
       return '<g class="hp-route-mark hp-route-mark--' + p.kind + '">' +
-        '<rect x="' + bx.toFixed(1) + '" y="' + (q[1] - 13).toFixed(1) + '" width="' + w.toFixed(1) + '" height="26" rx="8" fill="#fff" opacity=".95"/>' +
-        '<text x="' + (bx + 8).toFixed(1) + '" y="' + (q[1] + 4.5).toFixed(1) + '">' + esc(p.label) + '</text>' +
-        '<circle cx="' + q[0].toFixed(1) + '" cy="' + q[1].toFixed(1) + '" r="11" fill="' + colour[p.tone] + '" stroke="#fff" stroke-width="3"/>' +
-        '<text class="hp-route-sign" x="' + q[0].toFixed(1) + '" y="' + (q[1] + 4.5).toFixed(1) + '" text-anchor="middle">' + sign + '</text></g>';
+        '<circle cx="' + m.cx.toFixed(1) + '" cy="' + m.cy.toFixed(1) + '" r="11" fill="' + colour[p.tone] + '" stroke="#fff" stroke-width="3"/>' +
+        '<text class="hp-route-sign" x="' + m.cx.toFixed(1) + '" y="' + (m.cy + 4.5).toFixed(1) + '" text-anchor="middle">' + sign + '</text></g>';
     }).join('');
     var contours = [0, 1, 2, 3, 4, 5, 6].map(function (i) {
       var y = 30 + i * 55;
