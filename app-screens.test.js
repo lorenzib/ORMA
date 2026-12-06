@@ -57,6 +57,32 @@ describe('the app Explore screen', () => {
     expect(document.querySelector('.app-dog-pill')).toBeNull();
   });
 
+  test("one search: the page's search takes the header pill's place (owner, 6 Dec)", async () => {
+    document.body.innerHTML = '<nav class="topnav"><a class="brand"></a><form class="topbar-search"><input></form></nav>'
+      + '<div id="returningCustomerHomepage"><div class="li-toolbar" id="liToolbar">'
+      + '<div class="li-search"><input type="search" placeholder="Search walks or places"><div class="li-search-suggest" hidden></div></div>'
+      + '</div></div>';
+    run();
+    const nav = document.querySelector('.topnav');
+    expect(nav.querySelector('.topbar-search')).toBeNull();
+    expect(nav.querySelector(':scope > .li-search.app-header-search')).not.toBeNull();
+    expect(document.getElementById('liToolbar').querySelector('.li-search')).toBeNull();
+    expect(document.body.classList.contains('app-search-in-header')).toBe(true);
+    expect(nav.querySelector('.li-search input').placeholder).toBe('Search trails');
+  });
+
+  test('the header pill added later is still swapped for the page search', async () => {
+    document.body.innerHTML = '<nav class="topnav"></nav><div id="returningCustomerHomepage"><div class="li-toolbar" id="liToolbar">'
+      + '<div class="li-search"><input type="search"></div></div></div>';
+    run();
+    const pill = document.createElement('form');
+    pill.className = 'topbar-search';
+    document.querySelector('.topnav').appendChild(pill);
+    await new Promise(resolve => setTimeout(resolve, 0));
+    expect(document.querySelector('.topnav .topbar-search')).toBeNull();
+    expect(document.querySelector('.topnav > .li-search')).not.toBeNull();
+  });
+
   test('one Where button shows the most specific place, without the count', () => {
     explore();
     const where = document.querySelector('#liToolbar .app-where');
