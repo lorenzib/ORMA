@@ -242,6 +242,9 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
     root = document.createElement('div');
     root.className = 'app-saved';
     document.body.insertBefore(root, document.body.firstChild);
+    // The green bar every app screen opens with (app-tabbar.js), above the
+    // Saved title (owner, 6 Dec).
+    if(window.OrmaAppBar) window.OrmaAppBar.bar();
     root.addEventListener('click', onClick);
     if(window.DoloPawsAuth) load();
     else { draw(); window.addEventListener('dolopaws-auth-ready', load, { once:true }); }

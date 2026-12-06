@@ -14,6 +14,11 @@ const { collectAppFiles, APP_SCREENS_TAG } = require('./scripts/build-app');
 const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
 
 function run(){
+  // The green bar (logo, search, dog) comes from app-tabbar.js, which every
+  // app page loads before this script.
+  delete window.__ormaAppTabbar;
+  delete window.OrmaAppBar;
+  new Function(read('app-tabbar.js'))();
   delete window.__ormaAppScreens;
   new Function(read('app-screens.js'))();
 }
@@ -58,6 +63,7 @@ describe('the app Explore screen', () => {
     expect(bar.classList.contains('app-titlebar-brand')).toBe(true);
     expect(bar.firstElementChild.matches('img.app-titlebar-logo')).toBe(true);
     expect(bar.querySelector('h1').textContent).toBe('Explore');
+    expect(bar.querySelector('.app-bar-search')).toBeNull();
     expect(bar.querySelector('.li-search #liSearch').placeholder).toBe('Search trails');
     expect(document.getElementById('liToolbar').querySelector('.li-search')).toBeNull();
     const dog = bar.querySelector('.app-dog-btn');
@@ -75,13 +81,12 @@ describe('the app Explore screen', () => {
     expect(dog.getAttribute('aria-label')).toBe('Scores for Biscuit');
   });
 
-  test("the account dog's photo fills the button", () => {
-    window.localStorage.setItem('dolopaws-profile-summary', JSON.stringify({ activeDogId:'d1', dogs:[{ id:'d1', name:'Biscuit', photo:'https://example.com/b.jpg' }] }));
+  test("the account's dog shows its initials, never its photo (owner, 6 Dec)", () => {
+    window.localStorage.setItem('dolopaws-profile-summary', JSON.stringify({ activeDogId:'d1', dogs:[{ id:'d1', name:'Luna Belle', photo:'https://example.com/b.jpg' }] }));
     explore();
     const dog = document.querySelector('.app-dog-btn');
-    expect(dog.classList.contains('has-photo')).toBe(true);
-    expect(dog.style.backgroundImage).toContain('https://example.com/b.jpg');
-    expect(dog.textContent).toBe('');
+    expect(dog.textContent).toBe('LB');
+    expect(dog.style.backgroundImage).toBe('');
   });
 
   test('one Where button shows the most specific place, without the count', () => {
@@ -116,9 +121,9 @@ describe('the app Explore screen', () => {
 });
 
 describe('the app Trails screen', () => {
-  test('List/Map sits in the title bar and Where, Filters and the dog in one row', () => {
+  test('the Explore bar (logo, search, dog) and Where, Filters and List/Map in one row', () => {
     document.body.innerHTML = '<nav class="topnav"></nav><div class="hp-guestbar" id="browseGuestBar"></div>'
-      + '<div class="browse-tools" id="browseTools"><div class="browse-search-group"></div>'
+      + '<div class="browse-tools" id="browseTools"><div class="browse-search-group"><input id="browseSearch" type="search"><button type="button" id="browseSearchBtn">Search</button></div>'
       + '<div class="browse-area-controls" id="browseAreaControls">'
       + select('browseCountrySelect', [['all', 'All countries']], 'all')
       + select('browseRegionSelect', [['all', 'All regions']], 'all')
@@ -129,10 +134,16 @@ describe('the app Trails screen', () => {
     expect(document.body.classList.contains('app-trails-hub')).toBe(true);
     const bar = document.querySelector('.app-titlebar');
     expect(bar.querySelector('h1').textContent).toBe('Trails');
-    expect(bar.querySelector('.browse-view-toggle')).not.toBeNull();
+    expect(bar.firstElementChild.matches('img.app-titlebar-logo')).toBe(true);
+    expect(bar.querySelector('.browse-search-group #browseSearch').placeholder).toBe('Search trails');
+    expect(bar.querySelector('.app-dog-btn')).not.toBeNull();
     const tools = document.getElementById('browseTools');
     expect(tools.firstElementChild.classList.contains('app-where')).toBe(true);
-    expect(tools.querySelector('.app-dog-btn')).not.toBeNull();
+    expect(tools.lastElementChild.classList.contains('browse-view-toggle')).toBe(true);
+    let ran = 0;
+    document.getElementById('browseSearchBtn').addEventListener('click', () => { ran += 1; });
+    document.getElementById('browseSearch').dispatchEvent(new KeyboardEvent('keydown', { key:'Enter', bubbles:true }));
+    expect(ran).toBe(1);
     expect(document.querySelector('.app-where-v').textContent).toBe('All areas');
     expect(document.getElementById('appWhereSheet').contains(document.getElementById('browseAreaControls'))).toBe(true);
   });

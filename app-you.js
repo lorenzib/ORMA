@@ -260,7 +260,12 @@
     body.appendChild(links(uid));
     next.appendChild(body);
     if(hub) hub.replaceWith(next);
-    else document.body.insertBefore(next, document.body.firstChild);
+    else {
+      document.body.insertBefore(next, document.body.firstChild);
+      // The green bar every app screen opens with (app-tabbar.js), above the
+      // You title and Settings (owner, 6 Dec).
+      if(window.OrmaAppBar) window.OrmaAppBar.bar();
+    }
     hub = next;
     document.body.classList.add('app-you-hub');
     countOffline(next);

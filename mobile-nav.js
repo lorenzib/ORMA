@@ -622,13 +622,21 @@
       return wrap;
     }
 
-    function dogAvatarEl(name, size, suppliedPhoto){
+    // "Biscuit" → B, "Luna Belle" → LB: at most two letters.
+    function dogInitials(name){
+      return String(name || '').trim().split(/\s+/).filter(Boolean).slice(0, 2)
+        .map(word => Array.from(word)[0].toUpperCase()).join('');
+    }
+    // The bar's button shows the dog's initials (owner, 6 Dec), or the dog
+    // face when no dog is set up; the Switch dog rows keep the photos.
+    function dogAvatarEl(name, size, suppliedPhoto, initialsOnly){
       const avatar = document.createElement('span');
       avatar.className = 'nav-user-avatar';
       avatar.setAttribute('aria-hidden', 'true');
-      const photo = suppliedPhoto || dogPhoto();
+      const photo = initialsOnly ? '' : (suppliedPhoto || dogPhoto());
+      const initials = dogInitials(name);
       if(photo) avatar.style.backgroundImage = 'url(' + photo + ')';
-      else if(name) avatar.textContent = name.charAt(0).toUpperCase();
+      else if(initials) avatar.textContent = initials;
       else avatar.innerHTML = DOG_AVATAR_SVG;
       if(size){ avatar.style.width = avatar.style.height = size + 'px'; avatar.style.lineHeight = size + 'px'; }
       return avatar;
@@ -650,7 +658,7 @@
       const initialSummary = authSummary() || {};
       const initialDog = Array.isArray(initialSummary.dogs)
         ? initialSummary.dogs.find(dog => dog.id === initialSummary.activeDogId) : null;
-      btn.appendChild(dogAvatarEl(name, null, initialDog && initialDog.photo));
+      btn.appendChild(dogAvatarEl((initialDog && initialDog.name) || name, null, '', true));
       const label = document.createElement('span');
       label.className = 'nav-user-name';
       label.textContent = name || copy('nav.account', 'My account');

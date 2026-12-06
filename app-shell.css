@@ -196,10 +196,11 @@ html.orma-app body.app-you-hub .acct-wrap,
 html.orma-app body.app-you-hub .ep-mfooter,
 html.orma-app body.app-you-hub .site-footer{display:none !important;}
 .app-you{font-family:'Inter',-apple-system,sans-serif;color:#2E4034;}
-.app-you-head{display:flex;align-items:center;gap:10px;padding:calc(14px + env(safe-area-inset-top,0px)) 16px 14px;background:#26352A;}
-.app-you-title{flex:1;min-width:0;margin:0;font:700 22px 'Bricolage Grotesque',sans-serif;color:#F5F2E8;}
+/* The title sits on the page under the green bar (owner, 6 Dec). */
+.app-you-head{display:flex;align-items:center;gap:10px;max-width:560px;margin:0 auto;padding:16px 16px 0;box-sizing:border-box;}
+.app-you-title{flex:1;min-width:0;margin:0;font:700 24px 'Bricolage Grotesque',sans-serif;color:#2E4034;}
 .app-you-gear{flex:none;display:flex;align-items:center;justify-content:center;width:38px;height:38px;box-sizing:border-box;border-radius:12px;
-  background:rgba(38,53,42,.55);border:1px solid rgba(245,242,232,.35);color:#F5F2E8;}
+  background:#fff;border:1px solid #DEDDD0;color:#2E4034;}
 .app-you-body{display:flex;flex-direction:column;gap:18px;max-width:560px;margin:0 auto;padding:16px 16px 24px;box-sizing:border-box;}
 .app-you-dog{display:flex;align-items:center;gap:14px;padding:14px;border:1px solid #DEDDD0;border-radius:16px;background:#fff;}
 .app-you-avatar{flex:none;display:flex;align-items:center;justify-content:center;width:60px;height:60px;overflow:hidden;border-radius:14px;background:#E5EFE7;color:#1D9E75;}
@@ -241,9 +242,10 @@ html.orma-app body.app-saved-hub .wrap,
 html.orma-app body.app-saved-hub .ep-mfooter,
 html.orma-app body.app-saved-hub .site-footer{display:none !important;}
 .app-saved{font-family:'Inter',-apple-system,sans-serif;color:#2E4034;}
-.app-saved-head{display:flex;align-items:baseline;gap:10px;padding:calc(14px + env(safe-area-inset-top,0px)) 16px 14px;background:#26352A;}
-.app-saved-title{margin:0;font:700 22px 'Bricolage Grotesque',sans-serif;color:#F5F2E8;}
-.app-saved-count{font:500 13.5px 'Inter',sans-serif;color:rgba(245,242,232,.75);}
+/* The title sits on the page under the green bar (owner, 6 Dec). */
+.app-saved-head{display:flex;align-items:baseline;gap:10px;max-width:560px;margin:0 auto;padding:16px 18px 0;box-sizing:border-box;}
+.app-saved-title{margin:0;font:700 24px 'Bricolage Grotesque',sans-serif;color:#2E4034;}
+.app-saved-count{font:500 13.5px 'Inter',sans-serif;color:#59695D;}
 .app-saved-body{max-width:560px;margin:0 auto;padding:6px 16px 24px;box-sizing:border-box;}
 .app-saved-sub{margin:10px 2px 0;font:400 13.5px 'Inter',sans-serif;color:#59695D;}
 .app-saved-label{margin:18px 2px 9px;font:700 11.5px 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#59695D;}
@@ -419,17 +421,34 @@ html.orma-app body.app-trails-hub .site-footer{display:none !important;}
 .app-dog-pill span{overflow:hidden;text-overflow:ellipsis;}
 .app-dog-pill svg{flex:none;}
 .app-titlebar .app-dog-pill{background:rgba(245,242,232,.14);color:#F5F2E8;border:1px solid rgba(245,242,232,.3);}
-/* The dog as a round cream button, as on the website's phone bar (owner,
-   6 Dec): photo, initial or dog face, never the words "Medium dog". */
+/* The dog as a round cream button, as on the website's bar (owner, 6 Dec):
+   the dog's initials, or the dog face when no dog is set up. */
 .app-dog-btn{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:999px;box-sizing:border-box;
-  background:#F1E3B8 center/cover no-repeat;color:#2E4034;text-decoration:none;font:700 16px 'Inter',sans-serif;-webkit-tap-highlight-color:transparent;}
+  background:#F1E3B8;color:#2E4034;text-decoration:none;font:700 15px/1 'Inter',sans-serif;letter-spacing:.02em;-webkit-tap-highlight-color:transparent;}
 .app-dog-btn svg{width:24px;height:24px;}
-/* Explore (mock-up A, 6 Dec): logo, a short search, the dog on the right. */
-.app-titlebar-brand .app-titlebar-logo{flex:none;width:44px;height:44px;border-radius:11px;}
+/* Explore and Trails (mock-up A, owner 6 Dec): a bigger logo with a light
+   ring so it stands out on the green, a thinner search set off from it, the
+   dog on the right. The website's bar has the same sizes (styles.css). */
+.app-titlebar-brand .app-titlebar-logo{flex:none;width:50px;height:50px;border-radius:12px;box-shadow:0 0 0 1.5px rgba(245,242,232,.55);}
 .app-titlebar-brand .app-titlebar-title{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
 .app-titlebar-brand .app-titlebar-end{margin-left:auto;}
-html.orma-app .app-titlebar-brand .li-search{flex:0 1 210px;min-width:0;max-width:210px;height:40px;margin:0 0 0 2px;padding:0 12px;gap:8px;border:0;grid-area:auto;}
+html.orma-app .app-titlebar-brand .app-bar-search,
+html.orma-app .app-titlebar-brand .li-search,
+html.orma-app .app-titlebar-brand .browse-search-group{flex:0 1 200px;min-width:0;max-width:200px;height:36px;margin:0 0 0 8px;padding:0 12px;gap:8px;border:0;border-radius:999px;background:#fff;grid-area:auto;box-shadow:none;}
+html.orma-app .app-titlebar-brand .browse-search-group{display:flex;padding:0 4px;}
+html.orma-app .app-titlebar-brand .browse-search-group .browse-search-shell{min-height:0;padding:0 8px;}
+html.orma-app .app-titlebar-brand .browse-search-group .browse-search-shell{display:flex;align-items:center;gap:8px;flex:1;min-width:0;color:#59695D;}
+html.orma-app .app-titlebar-brand .browse-search-group .browse-search-shell svg{flex:none;}
+html.orma-app .app-titlebar-brand .browse-search-group .browse-search{flex:1;min-width:0;height:30px;padding:0;border:0;outline:none;background:transparent;font:400 16px 'Inter',sans-serif;color:#2E4034;-webkit-appearance:none;appearance:none;}
+html.orma-app .app-titlebar-brand .browse-search-group .browse-search::placeholder{color:#6F7A71;}
+html.orma-app .app-titlebar-brand .browse-search-submit{display:none;}
+html.orma-app .app-titlebar-brand .browse-search-group:focus-within{box-shadow:0 0 0 2px #F1E3B8;}
 html.orma-app .app-titlebar-brand .li-search input{font-size:16px;outline:none;}
+html.orma-app .app-titlebar-brand .app-bar-search{display:flex;align-items:center;color:#59695D;}
+html.orma-app .app-titlebar-brand .app-bar-search svg{flex:none;}
+html.orma-app .app-titlebar-brand .app-bar-search input{flex:1;min-width:0;height:30px;padding:0;border:0;outline:none;background:transparent;font:400 16px 'Inter',sans-serif;color:#2E4034;-webkit-appearance:none;appearance:none;}
+html.orma-app .app-titlebar-brand .app-bar-search input::placeholder{color:#6F7A71;}
+html.orma-app .app-titlebar-brand .app-bar-search:focus-within{box-shadow:0 0 0 2px #F1E3B8;}
 html.orma-app .app-titlebar-brand .li-search:focus-within{box-shadow:0 0 0 2px #F1E3B8;}
 html.orma-app .app-titlebar-brand .li-search-shortcut{display:none;}
 html.orma-app .app-titlebar-brand .li-search-suggest{position:fixed;left:12px;right:12px;top:calc(var(--app-titlebar) + 6px);max-height:calc(100dvh - var(--app-titlebar) - 120px);}
@@ -486,22 +505,21 @@ html.orma-app body.app-explore-hub #liToolbar .app-where-row::-webkit-scrollbar{
 .app-sheet .area-select-menu,
 .app-sheet .geo-filter-control .area-select-menu{position:static;width:100%;max-height:38dvh;margin-top:6px;transform:none;box-shadow:none;}
 
-/* Trails: search, then Where, Filters and the dog, then the list. */
+/* Trails: the bar holds the search and the dog; Where, Filters and
+   List/Map share one row, then the list. */
 @media (max-width:700px){
-  html.orma-app body.app-trails-hub .browse-view-toggle{display:grid;margin:0;min-width:132px;padding:3px;border:0;background:rgba(245,242,232,.14);}
-  html.orma-app body.app-trails-hub .browse-view-toggle button{min-height:30px;color:#F5F2E8;font-size:12.5px;}
-  html.orma-app body.app-trails-hub .browse-view-toggle button.on{background:#F5F2E8;color:#26352A;box-shadow:none;}
+  html.orma-app body.app-trails-hub .browse-view-toggle{display:grid;justify-self:end;margin:0;min-width:118px;padding:3px;border:0;background:#E9E5D8;}
+  html.orma-app body.app-trails-hub .browse-view-toggle button{min-height:32px;color:#2E4034;font-size:12.5px;}
+  html.orma-app body.app-trails-hub .browse-view-toggle button.on{background:#2E4034;color:#F5F2E8;box-shadow:none;}
 }
 html.orma-app body.app-trails-hub .browse-design-wrap{padding-top:10px;}
 html.orma-app body.app-trails-hub .browse-primary-controls{margin-bottom:10px;padding:0;border:0;background:none;box-shadow:none;}
 html.orma-app body.app-trails-hub #browseTools{display:grid;grid-template-columns:minmax(0,auto) auto minmax(0,1fr);align-items:center;gap:8px;padding:0;border:0;background:none;box-shadow:none;}
-html.orma-app body.app-trails-hub #browseTools .browse-search-group{order:-1;grid-column:1/-1;}
 html.orma-app body.app-trails-hub #browseTools .app-where{min-width:0;max-width:100%;}
 html.orma-app body.app-trails-hub #browseTools #browseFiltersBtn{min-height:38px;width:auto;}
-/* The dog sits at the end of the row; the pin says "where", so the word
+/* List/Map sits at the end of the row; the pin says "where", so the word
    itself is left to the button's label to make room for it. */
 html.orma-app body.app-trails-hub #browseTools .app-where-k{display:none;}
-html.orma-app body.app-trails-hub #browseTools .app-dog-btn{justify-self:end;min-width:0;max-width:100%;min-height:38px;}
 
 /* Short cards: a 96 px photo beside the name, verdict and facts. The whole
    card opens the trail; Compare stays on the website. */
