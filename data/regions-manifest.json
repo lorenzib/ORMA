@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:00:21.450Z",
+  "generatedAt": "2026-12-06T19:43:44.929Z",
   "regions": {
     "dolomites": {
-      "trailCount": 467,
-      "trails": "data/regions/dolomites-trails.js?v=9f73e4da443a",
+      "trailCount": 469,
+      "trails": "data/regions/dolomites-trails.js?v=3b233faf698a",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -472,6 +472,8 @@
         "giro-dei-piani-di-bosentino": "data/trail-details/giro-dei-piani-di-bosentino.js?v=683c19ce3e0f",
         "giro-del-tomazol-lanzino": "data/trail-details/giro-del-tomazol-lanzino.js?v=4662c0e050b1",
         "bosentino-castel-vigolo": "data/trail-details/bosentino-castel-vigolo.js?v=419eb645caef",
+        "campiglio-condino-san-lorenzo": "data/trail-details/campiglio-condino-san-lorenzo.js?v=9de1f6061e52",
+        "campiglio-vallesinella-malga-brenta-bassa": "data/trail-details/campiglio-vallesinella-malga-brenta-bassa.js?v=615b793891c1",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=72b7001100a5"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1412,6 +1414,8 @@
     "giro-dei-piani-di-bosentino": "dolomites",
     "giro-del-tomazol-lanzino": "dolomites",
     "bosentino-castel-vigolo": "dolomites",
+    "campiglio-condino-san-lorenzo": "dolomites",
+    "campiglio-vallesinella-malga-brenta-bassa": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2591,6 +2595,8 @@
     "tegernsee-baumgartenschneid": "baumgartenschneid-vom-alpbachtal",
     "bayrischzell-soinsee-ursprungtal": "zum-soinsee-aus-dem-ursprungtal",
     "katschberg-herzerlweg": "herzerlweg-zur-gamskogelhuette",
+    "campiglio-condino-san-lorenzo": "condino-san-lorenzo-grande-guerra",
+    "campiglio-vallesinella-malga-brenta-bassa": "vallesinella-cascate-malga-brenta-bassa",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3415,6 +3421,8 @@
     "baumgartenschneid-vom-alpbachtal": "tegernsee-baumgartenschneid",
     "zum-soinsee-aus-dem-ursprungtal": "bayrischzell-soinsee-ursprungtal",
     "herzerlweg-zur-gamskogelhuette": "katschberg-herzerlweg",
+    "condino-san-lorenzo-grande-guerra": "campiglio-condino-san-lorenzo",
+    "vallesinella-cascate-malga-brenta-bassa": "campiglio-vallesinella-malga-brenta-bassa",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

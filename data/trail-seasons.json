@@ -1148,6 +1148,30 @@
         }
       }
     },
+    "campiglio-condino-san-lorenzo": {
+      "highPoint": 578,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Madonna di Campiglio APT, San Lorenzo - Itinerari della Grande Guerra (Outdooractive, recommended months; “l’itinerario è percorribile tutto l’anno”)",
+          "url": "https://www.outdooractive.com/it/r/808950028",
+          "accessedAt": "2026-12-06"
+        }
+      }
+    },
     "campiglio-escursione-a-malga-ritort-da-madonna-di-campiglio": {
       "highPoint": 1737,
       "recommended": {
@@ -1301,6 +1325,22 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/19614908",
           "accessedAt": "2026-11-06"
+        }
+      }
+    },
+    "campiglio-vallesinella-malga-brenta-bassa": {
+      "highPoint": 1529,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Madonna di Campiglio APT, Lower and Middle Vallesinella Falls Tour (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/51385799",
+          "accessedAt": "2026-12-06"
         }
       }
     },

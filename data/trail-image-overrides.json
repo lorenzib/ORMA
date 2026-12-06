@@ -1329,6 +1329,23 @@
       }
     },
     {
+      "id": "campiglio-condino-san-lorenzo",
+      "approvedReviewId": "mapillary-campiglio-condino-san-lorenzo-on-route",
+      "approvedAt": "2026-12-06T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-808950028.jpg",
+        "heroImage": "images/trails/trentino-808950028.jpg",
+        "imageAlt": "A path covered in brown autumn leaves curves between low dry-stone walls through a slope of thin trees, grass and pale limestone rocks",
+        "imageCredit": "The path between low stone walls in the woods above the church of San Lorenzo, on the walk",
+        "imageCreditText": "The path between low stone walls in the woods above the church of San Lorenzo, on the walk by zonta72",
+        "imageCreator": "zonta72",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=546369523012591",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "campiglio-escursione-a-malga-ritort-da-madonna-di-campiglio",
       "approvedReviewId": "commons-campiglio-escursione-a-malga-ritort-da-madonna-di-campiglio-on-route",
       "approvedAt": "2026-10-28T08:00:00.000Z",
@@ -1478,6 +1495,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=523338610375339",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "campiglio-vallesinella-malga-brenta-bassa",
+      "approvedReviewId": "mapillary-campiglio-vallesinella-malga-brenta-bassa-on-route",
+      "approvedAt": "2026-12-06T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/trentino-51385799.jpg",
+        "heroImage": "images/trails/trentino-51385799.jpg",
+        "imageAlt": "Two white waterfalls drop over a dark rock ledge in a steep spruce forest above a stone hut with gazebos, umbrellas and picnic tables on a gravel path",
+        "imageCredit": "The Rifugio Cascate di Mezzo below the Middle Vallesinella Falls, on the walk",
+        "imageCreditText": "The Rifugio Cascate di Mezzo below the Middle Vallesinella Falls, on the walk by paracetamolo",
+        "imageCreator": "paracetamolo",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=496245021731772",
         "imageSourceType": "licensed-source"
       }
     },

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campiglio-condino-san-lorenzo",
+  "generatedAt": "2026-12-06T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.1,
+    "ascentM": 223,
+    "highestPointM": 578,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 45.877649,
+    "lng": 10.594053,
+    "label": "The Bicigrill Condino at Bersaglio, on the Valle del Chiese cycleway, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8757376,
+      "lng": 10.5977963,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8768077,
+      "lng": 10.5996405,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.3 km of the path is graded T2 (mountain path), steep at the start: wear proper shoes and take it slowly with your dog.",
+    "The trenches and the gun emplacement are old war works with uneven ground and drops: keep your dog on a short lead there.",
+    "The start is on the Valle del Chiese cycleway and the way back is on a farm lane open to local traffic: keep your dog close for bikes and cars.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-06"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-06",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "San Lorenzo above Condino, by the paths of the Great War": "San Lorenzo sopra Condino, sui sentieri della Grande Guerra",
+    "The Bicigrill Condino at Bersaglio, on the Valle del Chiese cycleway, the published start": "Il Bicigrill di Condino in località Bersaglio, sulla ciclabile della Valle del Chiese, la partenza indicata",
+    "About 2.3 km of the path is graded T2 (mountain path), steep at the start: wear proper shoes and take it slowly with your dog.": "Circa 2,3 km del sentiero sono di grado T2 (sentiero di montagna), ripido all’inizio: porta scarpe adatte e procedi con calma insieme al cane.",
+    "The trenches and the gun emplacement are old war works with uneven ground and drops: keep your dog on a short lead there.": "Le trincee e la postazione d’artiglieria sono vecchie opere di guerra con fondo irregolare e salti: lì tieni il cane al guinzaglio corto.",
+    "The start is on the Valle del Chiese cycleway and the way back is on a farm lane open to local traffic: keep your dog close for bikes and cars.": "La partenza è sulla ciclabile della Valle del Chiese e il ritorno su una strada di campagna aperta al traffico locale: tieni il cane vicino per bici e auto."
+  }
+}

@@ -6369,6 +6369,22 @@
       "quote": "Leicht · Strecke 3,8 km · Dauer 1:30 h · Aufstieg 196 hm · Abstieg 196 hm · Höchster Punkt Gamskogelhütte, 1.850 m · Tiefster Punkt 1.654 m · “Die Wanderroute für die ganze Familie. Gemütlich und herrliche Aussicht.”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-05T01:00:00.000Z"
+    },
+    "campiglio-condino-san-lorenzo": {
+      "url": "https://www.outdooractive.com/it/r/808950028",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "San Lorenzo - Itinerari della Grande Guerra",
+      "quote": "Facile · Distanza 4,1 km · Durata 1:30 h · Salita 223 m · Discesa 223 m · Punto più alto 635 m · Punto più basso 413 m · “l’itinerario è percorribile tutto l’anno”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T20:00:00.000Z"
+    },
+    "campiglio-vallesinella-malga-brenta-bassa": {
+      "url": "https://www.outdooractive.com/it/r/51385799",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Lower and Middle Vallesinella Falls Tour",
+      "quote": "Facile · Distanza 6,5 km · Durata 3:00 h · Salita 348 m · Discesa 348 m · Punto più alto 1.525 m · Punto più basso 1.179 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-06T20:00:00.000Z"
     }
   }
 }

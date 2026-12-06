@@ -3521,6 +3521,16 @@
       "name": "The Herzerlweg from the Katschberg to the Gamskogelhütte",
       "slug": "herzerlweg-zur-gamskogelhuette",
       "gloss": "a family round from the Katschberg pass above the Landal chalets and through the gate onto path 19, the Herzerlweg, past the Marienkapelle with its fence of wooden hearts to the Gamskogelhütte, and back down the summer sled road into the Lungau and through the tunnel to the pass"
+    },
+    "campiglio-condino-san-lorenzo": {
+      "name": "San Lorenzo above Condino, by the paths of the Great War",
+      "slug": "condino-san-lorenzo-grande-guerra",
+      "gloss": "a short woodland loop from the Bicigrill at Condino in the Valle del Chiese, up a path past First World War posts and a gun emplacement cut into the rock to the old church of San Lorenzo on its wooded hill, and back down to the river and along a farm lane, open all year"
+    },
+    "campiglio-vallesinella-malga-brenta-bassa": {
+      "name": "Vallesinella: the Middle and Lower Falls and Malga Brenta Bassa",
+      "slug": "vallesinella-cascate-malga-brenta-bassa",
+      "gloss": "a woodland loop in the Adamello Brenta park from the Vallesinella car park above Madonna di Campiglio, past the Middle and Lower Vallesinella waterfalls and down forest tracks to Malga Fratte, with a short look into the gorge, then up the Val Brenta to the meadows of Malga Brenta Bassa and back to the falls"
     }
   }
 }
