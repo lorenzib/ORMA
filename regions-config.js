@@ -502,6 +502,9 @@
     ['Champoluc (Ayas)', 45.8300, 7.7270, 'Ayas – Gressoney', 'aosta', 'aosta'],
     ['Gressoney-Saint-Jean', 45.7760, 7.8260, 'Ayas – Gressoney', 'aosta', 'aosta'],
     ['Gressoney-La-Trinité', 45.8290, 7.8240, 'Ayas – Gressoney', 'aosta', 'aosta'],
+    ['Valpelline', 45.8260, 7.3290, 'Valpelline – Ollomont', 'aosta', 'aosta'],
+    ['Ollomont', 45.8490, 7.3110, 'Valpelline – Ollomont', 'aosta', 'aosta'],
+    ['Bionaz', 45.8740, 7.4240, 'Valpelline – Ollomont', 'aosta', 'aosta'],
 
     // ---- Piedmont ----
     // The Ossola and the Valsesia run up to the Swiss and Aosta borders, and

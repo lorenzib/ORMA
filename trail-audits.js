@@ -95018,6 +95018,145 @@
       sideTrips: [{"km":6.08,"note":"Into the hamlet of Camoglieres and back to the path, about 330 m each way, as the board’s own line goes: its text names Camoglieres as the loop’s highlight."}],
       startPoint: { lat: 44.499897, lng: 7.178231, label: "The centre of Macra (Bedale) in the Maira valley, where the board’s loop starts" },
       desc: "A sunny loop from Macra in the Maira valley through the hamlets of Langra, Caricatori, Camoglieres and Villar, where cyclamen flower in late summer: about 9 km and 310 m of climb as the Cuneo tourist board lists, about 3 h."
+    },
+    'aosta-place-moulin-prarayer': {
+      // Hand audit: 5 December 2026, verified on arrival (new-trail Valle d’Aosta, Catasto Sentieri batch 2).
+      // the Valle d’Aosta regional path register (Catasto Sentieri): “Place Moulin - Rifugio Prarayer”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s one-way figure.
+      // Commune: Bionaz (no commune dog rule found online: national rule and regional law 37/2010). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layer). Roads: about 100 m of the commune road at the dam; the rest is the lakeside farm track, closed to traffic (OSM highway=track, ground), with a wooden bridge. The register grades it T (tourist path). The line is OSM hiking route 11 (relation 2383952, Comune di Bionaz), which shares the track the register numbers 9 and 10, cut at the register’s start and end points.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Place Moulin – Lago di Place Moulin – La Lè – Les Ley – Prarayer (Bionaz, Valpelline)",
+      distance: 9.1,
+      elevation: 34,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from the Place Moulin dam to the Rifugio Prarayer (4.6 km, 34 m up, 1 h 13 out and 1 h 10 back). ORMA walks it there and back on the same track: 9.1 km with 34 m of climb, about 2 h 25.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Place Moulin dam, at the end of the road up the Valpelline above Bionaz; there is a map of the lake’s paths by the car park.",
+        "sequence": "Follow the yellow signs for paths 9 and 10 and Prarayer onto the track along the lake. It runs almost level above the turquoise water of the Lago di Place Moulin, past small waterfalls coming down the slope and a few memorial plaques. Near the head of the lake it passes the wayside shrines of San Grato and San Bernardo, the chapel of La Lè and the old rascard of Novailloz, then the hamlet of Les Ley, with a drinking fountain. The track leaves the lake to the meadows of Prarayer and the Rifugio Prarayer. Come back the same way.",
+        "switches": "Paths 9 and 10 signs from the dam; along the lakeside track past the waterfalls; past the shrines and the chapel of La Lè; through Les Ley; over the meadows to Prarayer; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap waymarked hiking route along the register’s path 10_S12, cut at its start and end points",
+            "url": "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=10_S12&TIPO=S&LINGUA=it",
+            "authority": "Regione Autonoma Valle d’Aosta",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-05"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-05',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Prarayer and its hut at the head of the Lago di Place Moulin, where the walk turns back (Francofranco56 on Wikimedia Commons, Public domain), August 2008, 7 m from the line.",
+        route: "Official one-way walk of 4.6 km from The Place Moulin dam at the end of the Valpelline road (Bionaz), where the lakeside track starts, as the Valle d’Aosta regional path register (Catasto Sentieri) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 9.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow signs for paths 9 and 10 and Prarayer from the Place Moulin dam, as the Valle d’Aosta path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.8, km 4.4 (OSM nodes 4398904999, 1353685273).",
+        elevation: "Official one way: 4.6 km, 34 m up, T, from 2,011 m at the dam to 2,002 m at Prarayer, 1 h 13 out and 1 h 10 back (Regione Autonoma Valle d’Aosta, Catasto Sentieri, route 10_S12). There and back on the same track: 9.1 km with 34 m of climb, about 2 h 25 with the register’s two times added."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Autonoma Valle d’Aosta, Catasto Sentieri (the regional path register), route 10_S12 “Place Moulin - Rifugio Prarayer” (route sheet)",
+          "No dog rule found online for the Comune di Bionaz, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried. Valle d’Aosta regional law 37/2010, art. 6, also requires a lead in places open to the public",
+          "Ministero dell’Ambiente PCN layers (Natura 2000 SIC/ZSC/ZPS) and OSM protected areas: no park, reserve or Natura 2000 site on the line; Gran Paradiso National Park and Mont Avic, where dogs are banned, are in other valleys (checked 5 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-05'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The lakeside track is open to the hut’s service vehicles: keep your dog close when one passes","The reservoir’s shore is steep and its level changes: keep your dog away from the water’s edge","In summer cows may graze on the meadows of Prarayer: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Level lakeside farm track",
+      shadeDescription: "Partly shaded: about half the track runs through larch woods above the lake; the open stretches and the meadows of Prarayer are in the sun.",
+      terrainDescription: "A classic easy walk at the head of the Valpelline: the track along the Lago di Place Moulin, a long turquoise reservoir at 2,000 m under the Dent d’Hérens, to the alpine pastures and hut of Prarayer. On the way are small waterfalls, wayside shrines, the chapel of La Lè and old stone and wooden houses.",
+      waterDescription: "OSM maps drinking fountains at Les Ley and at Prarayer, and several streams and small waterfalls cross the track. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead at the dam, when vehicles pass and near the cows at Prarayer.",
+      tips: "Start at the Place Moulin dam at the end of the Valpelline road: 4.6 km almost level along the lake to Prarayer, then the same way back, about 2 h 25 in all as the regional path register gives it. The register lists June to September.",
+      sourceLinks: [
+        { label: "Catasto Sentieri Valle d’Aosta: Place Moulin - Rifugio Prarayer", url: "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=10_S12&TIPO=S&LINGUA=it" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Valle d’Aosta, legge regionale 37/2010 on companion animals (art. 6: a lead in places open to the public)", url: "https://www.izs.it/IZS/Engine/RAServeFile.php/f/pdf_normativa/Iuvene_normativa_regionale_animali_affezione/Valle_D_Aosta/Val_lr_37_2010.pdf" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.899745, lng: 7.489793, label: "The Place Moulin dam at the end of the Valpelline road (Bionaz), where the lakeside track starts" },
+      desc: "The almost level track along the turquoise Lago di Place Moulin at the head of the Valpelline, past waterfalls and old hamlets, to the meadows and hut of Prarayer: 9.1 km there and back with 34 m of climb, about 2 h 25."
+    },
+    'aosta-blanchard-lago-blu': {
+      // Hand audit: 5 December 2026, verified on arrival (new-trail Valle d’Aosta, Catasto Sentieri batch 2).
+      // the Valle d’Aosta regional path register (Catasto Sentieri): “Blanchard - Lago Blu”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the distance is measured too, because ORMA stops the walk at the lake shore, before the register’s end point.
+      // Commune: Ayas (no commune dog rule found online: national rule and regional law 37/2010). The register’s path 07_S63 (4.3 km, 575 m up) ends about 930 m beyond the Lago Blu, higher up path 7; ORMA stops the walk at the lake shore, where the path first reaches it (owner, 5 Dec 2026), so the distance, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the shortened line. About a quarter of the line, the last stretch to the lake, is in the ZSC/ZPS IT1204220 Ambienti glaciali del Gruppo del Monte Rosa (Ministero dell’Ambiente PCN layer); the region’s Natura 2000 measures (DGR 3061/2011) have no rule on walkers’ dogs, only on shepherd and stray dogs. No park or reserve. Roads: about 110 m of village street at Blanchard; the rest is mountain path (about 2 km, OSM sac_scale mountain_hiking, T2) and farm track. The register grades the path E. The line is OSM hiking route 7 (relation 2220273, Comune di Ayas), from the register’s start point to the lake shore. Photo: the Lago Blu, whose shore OSM places 8 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Blanchard – Beau Bois – Plan de Verraz – Lago Blu (Saint-Jacques, Val d’Ayas)",
+      distance: 6.7,
+      elevation: 487,
+      hours: '3.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Blanchard to a point on path 7 about 930 m beyond the Lago Blu (4.3 km, 575 m up). ORMA stops at the lake and walks it there and back on the same path: 6.7 km with 487 m of climb, about 3 h 25, measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the hamlet of Blanchard, just above Saint-Jacques at the end of the Val d’Ayas road; there is parking by the houses and a drinking fountain at the start.",
+        "sequence": "Follow the yellow signs for path 7 out of Blanchard and up the farm track to the old hamlet of Beau Bois, with its sixteenth-century rascard. Above Beau Bois the path climbs through larch woods to the open meadows of Plan de Verraz, below the Monte Rosa. It carries on up the valley beside the Torrent de Verraz, past a drinking fountain, to the shore of the turquoise Lago Blu, where the walk turns back; path 7 itself goes on up the valley. Come back the same way.",
+        "switches": "Path 7 signs out of Blanchard; up the track to Beau Bois; up through the larch woods to Plan de Verraz; up beside the Torrent de Verraz to the Lago Blu; turn back at the lake, the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap waymarked hiking route along the register’s path 07_S63, cut at its start and end points",
+            "url": "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=07_S63&TIPO=S&LINGUA=it",
+            "authority": "Regione Autonoma Valle d’Aosta",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-05"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-05',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lago Blu in the Val d’Ayas, where the walk turns back (Franco56 on Wikimedia Commons, CC BY-SA 4.0), 17 August 2021, 8 m from the line.",
+        route: "Official one-way walk of 3.4 km from The hamlet of Blanchard above Saint-Jacques, at the head of the Val d’Ayas, where path 7 starts, as the Valle d’Aosta regional path register (Catasto Sentieri) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow signs for path 7 from Blanchard to the Lago Blu, as the Valle d’Aosta path register numbers it; turn back at the lake and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 2.6 (OSM nodes 8897509954, 1282441540).",
+        elevation: "Official one way: 4.3 km, 575 m up, E, from 1,731 m at Blanchard to 2,297 m, about 930 m beyond the Lago Blu (Regione Autonoma Valle d’Aosta, Catasto Sentieri, route 07_S63). ORMA stops the walk at the lake shore, at about 2,210 m: there and back on the same path, 6.7 km with 487 m of climb in all, about 3 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Autonoma Valle d’Aosta, Catasto Sentieri (the regional path register), route 07_S63 “Blanchard - Lago Blu” (route sheet)",
+          "No dog rule found online for the Comune di Ayas, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried. Valle d’Aosta regional law 37/2010, art. 6, also requires a lead in places open to the public",
+          "About a quarter of the line, the last stretch to the lake, is in the ZSC/ZPS IT1204220 Ambienti glaciali del Gruppo del Monte Rosa; the region’s Natura 2000 conservation measures (DGR 3061/2011) have no rule on walkers’ dogs. No park or reserve on the line (Ministero dell’Ambiente PCN layers and OSM protected areas, checked 5 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-05'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2 km of the walk is mountain path (T2) above Beau Bois: stony and steep in places, take it slowly with old dogs or dogs not used to mountain paths","The upper part, from Plan de Verraz to the lake, is open and sunny: on warm days start early and carry water for your dog","In summer cows may graze on the meadows of Plan de Verraz: keep your dog on a short lead near the herds and away from calves"],
+      terrainType: "Farm track and mountain path",
+      shadeDescription: "Partly shaded: more than half the walk runs through larch woods between Beau Bois and Plan de Verraz; the meadows and the last climb to the lake are in full sun.",
+      terrainDescription: "One of the best-known walks of the Val d’Ayas: an old path from the hamlets above Saint-Jacques to the Lago Blu, a small turquoise lake under the moraines of the Verra glacier, with the Monte Rosa and the Breithorn above. It passes the old wooden and stone houses of Beau Bois and the wide meadows of Plan de Verraz.",
+      waterDescription: "OSM maps a drinking fountain at Blanchard and another on the way up, past Plan de Verraz; the path follows the Torrent de Verraz for much of the climb. Bring water and a bowl for your dog as well.",
+      dogNotes: "Keep your dog on a lead in Blanchard and near the cows on the meadows of Plan de Verraz.",
+      tips: "Start in the hamlet of Blanchard above Saint-Jacques: 3.4 km and about 480 m up to the Lago Blu, then the same way back, about 3 h 25 in all, measured by ORMA. The regional path register lists June to September.",
+      sourceLinks: [
+        { label: "Catasto Sentieri Valle d’Aosta: Blanchard - Lago Blu", url: "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=07_S63&TIPO=S&LINGUA=it" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Valle d’Aosta, legge regionale 37/2010 on companion animals (art. 6: a lead in places open to the public)", url: "https://www.izs.it/IZS/Engine/RAServeFile.php/f/pdf_normativa/Iuvene_normativa_regionale_animali_affezione/Valle_D_Aosta/Val_lr_37_2010.pdf" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "Regione Valle d’Aosta, DGR 3061/2011: conservation measures for the region’s Natura 2000 sites", url: "https://www.regione.vda.it/risorsenaturali/Documenti_PDF/delibera_2011_3061-testo.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.86555, lng: 7.729263, label: "The hamlet of Blanchard above Saint-Jacques, at the head of the Val d’Ayas, where path 7 starts" },
+      desc: "Path 7 from Blanchard above Saint-Jacques up through larch woods and the meadows of Plan de Verraz to the turquoise Lago Blu below the Monte Rosa: 6.7 km there and back with 487 m of climb, about 3 h 25."
     }
   };
 

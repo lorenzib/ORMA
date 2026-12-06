@@ -596,8 +596,13 @@ describe('the existing-site verification boundary',()=>{
     // Then 815 and 813 with the first walk from the Cuneo tourist board’s
     // own site: the Sentiero dei Ciclamini loop from Macra in the Maira
     // valley.
-    expect(catalogue).toHaveLength(815);
-    expect(currentSiteTrails(catalogue)).toHaveLength(813);
+    // Then 816 and 814 with a Valle d’Aosta walk from the regional path
+    // register: the Lago di Place Moulin to Prarayer.
+    // Then 817 and 815 with two Valle d’Aosta walks from the regional path
+    // register: the Lago Blu from Blanchard and the Lago di Place Moulin to
+    // Prarayer.
+    expect(catalogue).toHaveLength(817);
+    expect(currentSiteTrails(catalogue)).toHaveLength(815);
   });
 
   test('requires the artwork the public trail page needs',()=>{

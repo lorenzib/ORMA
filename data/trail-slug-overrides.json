@@ -3486,6 +3486,16 @@
       "name": "Sentiero dei Ciclamini loop from Macra",
       "slug": "sentiero-dei-ciclamini-macra",
       "gloss": "a sunny waymarked loop from Macra in the Maira valley through the old hamlets of Langra, Caricatori, Camoglieres and Villar, on mule tracks and woodland paths where cyclamen flower in August and September"
+    },
+    "aosta-place-moulin-prarayer": {
+      "name": "Lago di Place Moulin to Prarayer (Bionaz)",
+      "slug": "lago-place-moulin-prarayer-bionaz",
+      "gloss": "the waymarked lakeside track from the Place Moulin dam at the head of the Valpelline, almost level along the turquoise reservoir, past waterfalls, wayside shrines and the old houses of La Lè and Les Ley, to the meadows and hut of Prarayer, and back the same way"
+    },
+    "aosta-blanchard-lago-blu": {
+      "name": "Lago Blu from Blanchard (Val d’Ayas)",
+      "slug": "lago-blu-blanchard-ayas",
+      "gloss": "waymarked path 7 from the hamlet of Blanchard above Saint-Jacques, past the old houses of Beau Bois and up through larch woods and the meadows of Plan de Verraz to the turquoise Lago Blu below the Monte Rosa glaciers, and back the same way"
     }
   }
 }

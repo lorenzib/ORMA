@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:47:24.008Z",
+  "generatedAt": "2026-12-06T14:08:47.966Z",
   "regions": {
     "dolomites": {
       "trailCount": 467,
@@ -670,15 +670,17 @@
       "optional": []
     },
     "aosta": {
-      "trailCount": 6,
-      "trails": "data/regions/aosta-trails.js?v=742bda3b3318",
+      "trailCount": 8,
+      "trails": "data/regions/aosta-trails.js?v=2420351481dd",
       "details": {
         "aosta-ru-courtaud": "data/trail-details/aosta-ru-courtaud.js?v=0f45eb0da32b",
         "aosta-champoluc-cascata-mascognaz": "data/trail-details/aosta-champoluc-cascata-mascognaz.js?v=13af409179f5",
         "aosta-periasc-antagnod": "data/trail-details/aosta-periasc-antagnod.js?v=ebed6a3a9bd2",
         "aosta-sentiero-della-regina": "data/trail-details/aosta-sentiero-della-regina.js?v=2c6d02d614f1",
         "aosta-strada-lombarda": "data/trail-details/aosta-strada-lombarda.js?v=f165d9b9c39d",
-        "aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande": "data/trail-details/aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande.js?v=96c2ce5bbe2b"
+        "aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande": "data/trail-details/aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande.js?v=96c2ce5bbe2b",
+        "aosta-place-moulin-prarayer": "data/trail-details/aosta-place-moulin-prarayer.js?v=520d307fc4bc",
+        "aosta-blanchard-lago-blu": "data/trail-details/aosta-blanchard-lago-blu.js?v=53c73655ced8"
       },
       "water": "data/regions/aosta-water.geojson",
       "hutsBars": "data/regions/aosta-huts-bars.geojson",
@@ -1561,6 +1563,8 @@
     "aosta-sentiero-della-regina": "aosta",
     "aosta-strada-lombarda": "aosta",
     "aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande": "aosta",
+    "aosta-place-moulin-prarayer": "aosta",
+    "aosta-blanchard-lago-blu": "aosta",
     "valsesia-gta-tappa-21-campello-monti-rimella": "piedmont",
     "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "piedmont",
     "valsesia-cervatto-madonna-del-balmone": "piedmont",
@@ -2569,6 +2573,8 @@
     "seeboden-sueduferweg": "sueduferweg-millstaetter-see",
     "seeboden-tschiernock-hoehenrundweg": "tschiernock-hoehenrundweg-sommereggerhuette",
     "valle-maira-sentiero-dei-ciclamini": "sentiero-dei-ciclamini-macra",
+    "aosta-place-moulin-prarayer": "lago-place-moulin-prarayer-bionaz",
+    "aosta-blanchard-lago-blu": "lago-blu-blanchard-ayas",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3386,6 +3392,8 @@
     "sueduferweg-millstaetter-see": "seeboden-sueduferweg",
     "tschiernock-hoehenrundweg-sommereggerhuette": "seeboden-tschiernock-hoehenrundweg",
     "sentiero-dei-ciclamini-macra": "valle-maira-sentiero-dei-ciclamini",
+    "lago-place-moulin-prarayer-bionaz": "aosta-place-moulin-prarayer",
+    "lago-blu-blanchard-ayas": "aosta-blanchard-lago-blu",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
