@@ -1,19 +1,17 @@
-// The iPhone app's Explore and Trails screens (21 Nov review, approved
-// mock-ups AppExplore and AppTrails): a title bar like Saved and You have
-// instead of the website header, one "Where" button for Country, Region and
-// Valley that opens a sheet, the season's chips on Explore, and the List/Map
-// switch in the Trails title bar so the first trail is on the first screen.
-// scripts/build-app.js adds this script to the app's index.html and
-// browse-trails.html only; the website never loads it. The pickers, Filters
-// and the switch are the pages' own elements, moved, so their handlers keep
-// working. The look is in app-shell.css under .app-titlebar and .app-where.
+// The iPhone app's Explore screen: one "Where" button for Country, Region and
+// Valley that opens a sheet, and the season's chips. The header, the tab bar
+// and the Trails list are the website's own (owner, 6 Dec: the app matches the
+// website). scripts/build-app.js adds this script to the app's index.html and
+// browse-trails.html only; the website never loads it. The pickers are the
+// page's own elements, moved, so their handlers keep working. The look is in
+// app-shell.css under .app-where.
 (function(){
   if(window.__ormaAppScreens) return;
   window.__ormaAppScreens = true;
 
   const toolbar = document.getElementById('liToolbar');
-  const browseTools = document.getElementById('browseTools');
-  const page = toolbar ? 'explore' : browseTools ? 'trails' : '';
+  // The Trails list is the website's own page in the app too (owner, 6 Dec).
+  const page = toolbar ? 'explore' : '';
   if(!page) return;
 
   // Script-written wording goes through i18n.js; the English sentence is its own key.
@@ -29,13 +27,9 @@
   const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, ch => ({
     '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;',
   }[ch]));
-  function readJson(key){
-    try { return JSON.parse(window.localStorage.getItem(key) || 'null'); } catch(error){ return null; }
-  }
 
   const PIN = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>';
   const CARET = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
-  const PAW = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="9" rx="1.9" ry="2.4"/><ellipse cx="12" cy="6.6" rx="1.9" ry="2.4"/><ellipse cx="17" cy="9" rx="1.9" ry="2.4"/><path d="M12 11.6c-3 0-5.4 3.4-5.4 5.4 0 1.6 1.4 2.4 2.8 2.1 1-.2 1.7-.6 2.6-.6s1.6.4 2.6.6c1.4.3 2.8-.5 2.8-2.1 0-2-2.4-5.4-5.4-5.4z"/></svg>';
   // As homepage-search.js: one outline icon for each season's label.
   const SEASON_ICONS = {
     autumn: '<path d="M5 19c0-8 5-14 14-14 0 9-6 14-14 14z"></path><path d="M5 19l8-8"></path>',
@@ -43,43 +37,6 @@
     spring: '<path d="M12 21v-8"></path><path d="M12 13c0-4 3-7 7-7 0 4-3 7-7 7z"></path><path d="M12 15c0-3-2.5-5.5-6-5.5 0 3 2.5 5.5 6 5.5z"></path>',
     summer: '<circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"></path>',
   };
-
-  // The dog the scores are for: the account's active dog, the dog added on
-  // the welcome screen, or the medium dog every guest score uses.
-  function dogName(){
-    const live = window.DoloPawsAuth && window.DoloPawsAuth.profileSummary;
-    const info = live !== undefined ? live : readJson('dolopaws-profile-summary');
-    if(info && Array.isArray(info.dogs) && info.dogs.length){
-      const dog = info.dogs.find(item => item.id === info.activeDogId) || info.dogs[0];
-      if(dog && dog.name) return String(dog.name).trim();
-    }
-    if(info && info.name) return String(info.name).trim();
-    const pending = readJson('dolopaws-pending-dog-profile');
-    const name = pending && typeof pending.name === 'string' ? pending.name.trim().slice(0, 40) : '';
-    return name || '';
-  }
-  function dogPill(){
-    const pill = document.createElement('a');
-    pill.className = 'app-dog-pill';
-    pill.href = 'account.html';
-    const paint = () => {
-      const name = dogName();
-      pill.innerHTML = `${PAW}<span>${esc(name || tk('appTabs.mediumDog', 'Medium dog'))}</span>`;
-      pill.setAttribute('aria-label', name ? tx('Scores for {name}', { name }) : tx('Scores use a medium dog'));
-    };
-    paint();
-    window.addEventListener('dolopaws-auth-changed', paint);
-    window.addEventListener('dolopaws-auth-ready', paint);
-    return pill;
-  }
-
-  function titleBar(title){
-    const bar = document.createElement('header');
-    bar.className = 'app-titlebar';
-    bar.innerHTML = `<h1 class="app-titlebar-title">${esc(title)}</h1><div class="app-titlebar-end"></div>`;
-    document.body.insertBefore(bar, document.body.firstChild);
-    return bar.querySelector('.app-titlebar-end');
-  }
 
   // ---- Where: one button, the pickers in a sheet ----
   function whereControl(pickers, selects){
@@ -170,7 +127,6 @@
   function start(){
     if(page === 'explore'){
       document.body.classList.add('app-explore-hub');
-      titleBar(tk('appTabs.explore', 'Explore')).appendChild(dogPill());
       const pickers = document.getElementById('liAreaPickers');
       if(pickers){
         const row = document.createElement('div');
@@ -193,18 +149,6 @@
       remeasure();
     }
 
-    if(page === 'trails'){
-      document.body.classList.add('app-trails-hub');
-      const end = titleBar(tk('account.nav.browse', 'Trails'));
-      const views = document.querySelector('.browse-view-toggle');
-      if(views) end.appendChild(views);
-      const pickers = document.getElementById('browseAreaControls');
-      if(pickers){
-        const where = whereControl(pickers, ['browseCountrySelect', 'browseRegionSelect', 'browseValleySelect'].map(id => document.getElementById(id)));
-        browseTools.insertBefore(where, browseTools.firstChild);
-      }
-      browseTools.appendChild(dogPill());
-    }
   }
   // A deferred script runs while readyState is already "interactive", before
   // DOMContentLoaded, so only a finished page starts at once.

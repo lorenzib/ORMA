@@ -1102,7 +1102,7 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   }
 }
 /* The phone tab bar (mobile-nav.js): Trails, Collections, Record, Saved,
-   My walks. Only on phones, never in the iPhone app (it has its own). */
+   My walks. Only on phones, and in the iPhone app. */
 .site-tabbar{display:none;}
 @media (max-width:700px){
   .site-tabbar{
@@ -1124,7 +1124,6 @@ body.topbar-drives-page-search .browse-search-group{display:none;}
   body.mtrail-active .site-tabbar{display:none;}
   body.mtrail-active.has-site-tabbar{padding-bottom:0;}
 }
-html.orma-app .site-tabbar{display:none !important;}
 
 /* ---------- BROWSE COLLECTIONS (browse-trails.html#collections) ---------- */
 .browse-collections{margin:28px 0 22px;}

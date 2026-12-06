@@ -134,23 +134,9 @@ describe('Record is also where a route is planned', () => {
   });
 
   test('the Record tab is lit on the recorder and the planner', () => {
-    const tabbar = read('app-tabbar.js');
-    expect(tabbar).toContain("const RECORD = ['walk.html', 'route-planner.html'];");
-    // Lit the way every tab is: the current tab's icon fills in. Record is a red
-    // dot in a ring and never a permanently lit pill, so only one tab looks
-    // selected at a time (21 Nov 2026 review).
-    const css = read('app-shell.css');
-    expect(css).toContain('.app-tab[aria-current="page"] .app-tab-fill{fill:currentColor;}');
-    expect(css).not.toContain('.app-tab--record .app-tab-icon{background');
-    expect(tabbar).toContain('<circle class="app-tab-dot" cx="12" cy="12" r="4.5"/>');
-  });
-
-  test('the tab bar is one family of outlined 24 px icons with a 1.8 stroke', () => {
-    const tabbar = read('app-tabbar.js');
-    expect(tabbar).toContain('width="24" height="24" fill="none" stroke="currentColor" \'');
-    expect(tabbar).toContain('stroke-width="1.8"');
-    expect(tabbar).not.toContain('fill="currentColor" aria-hidden="true">\'');
-    expect((tabbar.match(/icon:stroke\(/g) || []).length).toBe(4);
+    // The app uses the website's tab bar (owner, 6 Dec).
+    const nav = read('mobile-nav.js');
+    expect(nav).toContain("const current = (file === 'walk.html' || file === 'route-planner.html') ? 'record'");
   });
 });
 
