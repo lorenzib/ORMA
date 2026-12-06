@@ -6,39 +6,15 @@
       "id": "winter-steinegg-osservatorio",
       "properties": {
         "name": "Steinegg to the Gummer observatory in winter",
-        "distanceKm": 4.9,
-        "ascentM": 57,
-        "durationHours": 1.5,
+        "distanceKm": 4.5,
+        "ascentM": 45,
+        "durationHours": 1.25,
         "source": "ORMA repository route geometry",
         "verificationStatus": "source-verified"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [
-            11.4815,
-            46.45841
-          ],
-          [
-            11.48127,
-            46.45854
-          ],
-          [
-            11.481,
-            46.45871
-          ],
-          [
-            11.48076,
-            46.45894
-          ],
-          [
-            11.48062,
-            46.45911
-          ],
-          [
-            11.48055,
-            46.45929
-          ],
           [
             11.48051,
             46.45963
@@ -922,30 +898,48 @@
           [
             11.48051,
             46.45963
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "winter-steinegg-osservatorio-access",
+      "properties": {
+        "kind": "access",
+        "lengthM": 162,
+        "source": "OpenStreetMap walking network"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.481495,
+            46.458406
           ],
           [
-            11.48055,
-            46.45929
+            11.481271,
+            46.458544
           ],
           [
-            11.48062,
-            46.45911
+            11.480997,
+            46.458711
           ],
           [
-            11.48076,
-            46.45894
+            11.480761,
+            46.458936
           ],
           [
-            11.481,
-            46.45871
+            11.480615,
+            46.459111
           ],
           [
-            11.48127,
-            46.45854
+            11.480548,
+            46.459286
           ],
           [
-            11.4815,
-            46.45841
+            11.480512,
+            46.459626
           ]
         ]
       }

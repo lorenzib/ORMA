@@ -835,13 +835,10 @@ html.orma-app #liMoveSearch{display:none !important;}
 
 /* One welcome, no switching (owner, 5 Dec 2026). The photo carries one thing:
    the question for a new guest, or the dog's name, one button and a link to
-   change dog. The search box lives in the top bar: a field on a wide screen,
-   a magnifier that opens it on a phone. The guest strip, the dog picker, the
+   change dog. The search box is the one in the top bar. The guest strip, the dog picker, the
    filters and the season chips are not shown here. */
 #newCustomerHomepage .hp-guestbar--homepage,
-#newCustomerHomepage .hp-popular,
-.hp-searchcard--nav .hp-search-row > .hp-menuwrap,
-.hp-searchcard--nav .hp-filt-wrap{display:none;}
+#newCustomerHomepage .hp-popular{display:none;}
 #newCustomerHomepage .hp-hero-inner h1{font-size:var(--text-title,32px);line-height:1.12;margin:0 0 10px;}
 #newCustomerHomepage .hp-hero-sub{font-size:var(--text-body,16px);margin:0 0 20px;}
 .hp-hero-cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;box-sizing:border-box;padding:0 24px;border-radius:12px;background:var(--btn-primary,#334036);color:#fff;font:600 16px/1.2 'Inter',sans-serif;text-decoration:none;box-shadow:0 16px 40px -18px rgba(23,42,28,.6);}
@@ -852,44 +849,11 @@ html.orma-app #liMoveSearch{display:none !important;}
 .hp-hero-links[hidden]{display:none;}
 .hp-hero-links a{min-height:24px;color:#fff;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-shadow:0 1px 12px rgba(0,0,0,.58);}
 .hp-hero-links a:focus-visible{outline:3px solid #F5F2E8;outline-offset:3px;border-radius:4px;}
-/* Search in the top bar. */
-.topnav .hp-searchcard--nav{display:flex;flex:0 1 320px;width:auto;max-width:none;min-width:0;margin:0 24px;padding:0;background:none;border-radius:0;box-shadow:none;}
-.hp-searchcard--nav .hp-search-row{flex:1 1 auto;min-width:0;height:40px;box-sizing:border-box;padding:0 12px;gap:8px;background:#fff;border-radius:10px;}
-.hp-searchcard--nav .hp-filter-row{display:none;flex:none;margin:0;padding:0;border:0;}
-.hp-searchcard--nav .hp-suggest{min-width:min(380px,calc(100vw - 32px));}
-.hp-navsearch-btn{display:none;}
-.topnav:has(.hp-searchcard--nav) .links{flex:none;white-space:nowrap;}
-@media (min-width:701px){
-  .topnav:has(.hp-searchcard--nav){flex-wrap:nowrap;}
-}
-@media (min-width:701px) and (max-width:1100px){
-  .topnav:has(.hp-searchcard--nav) .links{gap:18px;flex-wrap:nowrap;}
-}
-/* Too narrow for one row: the menu drops to a second row, as before. */
-@media (min-width:701px) and (max-width:840px){
-  .topnav:has(.hp-searchcard--nav){flex-wrap:wrap;}
-  .topnav:has(.hp-searchcard--nav) .hp-navsearch-btn{margin-right:0;}
-}
-html.early-member .hp-searchcard--nav,html.early-member .hp-navsearch-btn,
-body[data-homepage-view="returning"] .hp-searchcard--nav,body[data-homepage-view="returning"] .hp-navsearch-btn,
-html.orma-app .hp-searchcard--nav,html.orma-app .hp-navsearch-btn{display:none !important;}
-@media (max-width:1240px){
-  .topnav:has(.hp-searchcard--nav) .brand::after{display:none;}
-}
+/* One search box, the one every page has in the top bar (mobile-nav.js). The
+   homepage's own card stays in the page for its controller, never shown. */
+#newCustomerHomepage .hp-searchcard{display:none;}
 @media (max-width:700px){
   #newCustomerHomepage .hp-hero-inner h1{font-size:28px;}
   .hp-hero-cta{width:100%;max-width:420px;}
 }
-/* Below a wide screen the field becomes a magnifier that opens it. */
-@media (max-width:1100px){
-  .topnav:has(.hp-navsearch-btn) .brand{margin-right:auto;}
-  .hp-navsearch-btn{display:flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;margin-right:8px;padding:0;border:1px solid rgba(242,238,226,.35);border-radius:12px;background:transparent;color:#F2EEE2;cursor:pointer;}
-  .hp-navsearch-btn:focus-visible{outline:3px solid #F5F2E8;outline-offset:2px;}
-  .topnav .hp-searchcard--nav{display:none;position:absolute;top:100%;left:0;right:0;flex:none;gap:8px;margin:0;padding:10px 20px 14px;background:#26352A;border-bottom:1px solid rgba(242,238,226,.14);box-shadow:0 12px 24px rgba(27,31,25,.18);box-sizing:border-box;}
-  .topnav.hp-navsearch-open:not(.mobile-nav-open) .hp-searchcard--nav{display:flex;}
-  .hp-searchcard--nav .hp-search-row{height:44px;flex-wrap:nowrap;}
-  .hp-searchcard--nav #hpSearch{flex:1 1 auto;font-size:16px;}
-  .hp-searchcard--nav .hp-filter-row{display:flex;}
-  .hp-searchcard--nav .hp-filter-row .hp-search-btn{height:44px;min-height:44px;padding:0 16px;border-radius:10px;font-size:15px;}
-  .hp-searchcard--nav .hp-suggest{left:20px;right:20px;top:calc(100% - 4px);min-width:0;}
 }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:58:26.879Z",
+  "generatedAt": "2026-12-06T14:39:18.984Z",
   "regions": {
     "dolomites": {
       "trailCount": 467,
-      "trails": "data/regions/dolomites-trails.js?v=25a07d3c5dd2",
+      "trails": "data/regions/dolomites-trails.js?v=9f73e4da443a",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=68cb261f2ab4",
         "seceda": "data/trail-details/seceda.js?v=294c1245c924",
@@ -213,11 +213,11 @@
         "trecime-lago-di-braies-malga-foresta": "data/trail-details/trecime-lago-di-braies-malga-foresta.js?v=94092720131c",
         "fassa-borgo-di-tamion": "data/trail-details/fassa-borgo-di-tamion.js?v=2b399889c3bf",
         "fassa-da-alba-a-penia": "data/trail-details/fassa-da-alba-a-penia.js?v=83cd8ef4922e",
-        "fassa-val-freida": "data/trail-details/fassa-val-freida.js?v=00c46704b47a",
-        "fassa-moena-soraga-acqua": "data/trail-details/fassa-moena-soraga-acqua.js?v=44b5fbf5a7a7",
+        "fassa-val-freida": "data/trail-details/fassa-val-freida.js?v=4cc5746d9504",
+        "fassa-moena-soraga-acqua": "data/trail-details/fassa-moena-soraga-acqua.js?v=63b040430224",
         "fassa-dipinti-del-giotto": "data/trail-details/fassa-dipinti-del-giotto.js?v=18fad65e1fb8",
         "fassa-ciajeole-malga-roncac": "data/trail-details/fassa-ciajeole-malga-roncac.js?v=4626c802ea3b",
-        "fassa-moena-soraga-someda": "data/trail-details/fassa-moena-soraga-someda.js?v=cc5086d52027",
+        "fassa-moena-soraga-someda": "data/trail-details/fassa-moena-soraga-someda.js?v=70488bdb2756",
         "giudicarie-tione-bolbeno-madonna-del-lares": "data/trail-details/giudicarie-tione-bolbeno-madonna-del-lares.js?v=d2207c4e157d",
         "giudicarie-san-martino-bosco-scolpito": "data/trail-details/giudicarie-san-martino-bosco-scolpito.js?v=c3fe48b6d170",
         "valdisole-fazzon-lago-dei-caprioli": "data/trail-details/valdisole-fazzon-lago-dei-caprioli.js?v=08ecd8cf849e",
@@ -348,7 +348,7 @@
         "trecime-moso-monte-arnese": "data/trail-details/trecime-moso-monte-arnese.js?v=8d51b7a00c8b",
         "winter-voels-voelser-weiher": "data/trail-details/winter-voels-voelser-weiher.js?v=4fb51fcc2690",
         "winter-pozza-canto-acqua": "data/trail-details/winter-pozza-canto-acqua.js?v=7c5f717b4bf4",
-        "winter-steinegg-osservatorio": "data/trail-details/winter-steinegg-osservatorio.js?v=6bf4fd90a30a",
+        "winter-steinegg-osservatorio": "data/trail-details/winter-steinegg-osservatorio.js?v=90f45d39ace1",
         "cortina-zumeles-val-padeon": "data/trail-details/cortina-zumeles-val-padeon.js?v=ccd18d6228d1",
         "cortina-anello-dei-tre-rifugi": "data/trail-details/cortina-anello-dei-tre-rifugi.js?v=71d9b3c8405b",
         "cortina-forcella-lerosa": "data/trail-details/cortina-forcella-lerosa.js?v=25024cbcb71b",
@@ -792,8 +792,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 55,
-      "trails": "data/regions/tyrol-trails.js?v=036d5b2459e1",
+      "trailCount": 54,
+      "trails": "data/regions/tyrol-trails.js?v=8d0b578ed388",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -848,8 +848,7 @@
         "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "data/trail-details/seefeld-rundwanderung-aussichtsplattform-brunschkopf.js?v=a537bb9483ad",
         "seeboden-sueduferweg": "data/trail-details/seeboden-sueduferweg.js?v=5212ac7ed874",
         "seeboden-tschiernock-hoehenrundweg": "data/trail-details/seeboden-tschiernock-hoehenrundweg.js?v=8205d82354e7",
-        "katschberg-herzerlweg": "data/trail-details/katschberg-herzerlweg.js?v=2fb9381e8cdf",
-        "katschberg-gontal-pritzhuette": "data/trail-details/katschberg-gontal-pritzhuette.js?v=3204f9e5e6a8"
+        "katschberg-herzerlweg": "data/trail-details/katschberg-herzerlweg.js?v=2fb9381e8cdf"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1693,7 +1692,6 @@
     "seeboden-sueduferweg": "tyrol",
     "seeboden-tschiernock-hoehenrundweg": "tyrol",
     "katschberg-herzerlweg": "tyrol",
-    "katschberg-gontal-pritzhuette": "tyrol",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2574,7 +2572,6 @@
     "seeboden-tschiernock-hoehenrundweg": "tschiernock-hoehenrundweg-sommereggerhuette",
     "valle-maira-sentiero-dei-ciclamini": "sentiero-dei-ciclamini-macra",
     "katschberg-herzerlweg": "herzerlweg-zur-gamskogelhuette",
-    "katschberg-gontal-pritzhuette": "wanderung-katschberg-pritzhuette-gontal",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3393,7 +3390,6 @@
     "tschiernock-hoehenrundweg-sommereggerhuette": "seeboden-tschiernock-hoehenrundweg",
     "sentiero-dei-ciclamini-macra": "valle-maira-sentiero-dei-ciclamini",
     "herzerlweg-zur-gamskogelhuette": "katschberg-herzerlweg",
-    "wanderung-katschberg-pritzhuette-gontal": "katschberg-gontal-pritzhuette",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
