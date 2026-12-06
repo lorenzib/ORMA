@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "spitzingsee-barrierefreier-wanderweg",
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.8,
+    "ascentM": 18,
+    "highestPointM": 1128,
+    "expectedDuration": "50 min",
+    "difficulty": "Easy",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 47.665241,
+    "lng": 11.887631,
+    "label": "Car park on the east shore of the Spitzingsee (Taubensteinbahn)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In winter the board warns of ice and slippery stretches: spikes help, and keep your dog off the frozen lake.",
+    "In winter the path crosses a cross-country ski track near the Hoamatsau: cross it quickly with your dog on a short lead, and don’t walk along it.",
+    "Short rises of up to 18% in the forest on the far shore.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-05",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The level path round the Spitzingsee": "Il sentiero pianeggiante intorno allo Spitzingsee",
+    "Car park on the east shore of the Spitzingsee (Taubensteinbahn)": "Parcheggio sulla riva est dello Spitzingsee (Taubensteinbahn)",
+    "In winter the board warns of ice and slippery stretches: spikes help, and keep your dog off the frozen lake.": "D’inverno l’ente turistico avverte di ghiaccio e tratti scivolosi: i ramponcini aiutano, e tieni il cane fuori dal lago gelato.",
+    "In winter the path crosses a cross-country ski track near the Hoamatsau: cross it quickly with your dog on a short lead, and don’t walk along it.": "D’inverno il sentiero attraversa una pista da fondo vicino alla Hoamatsau: attraversala in fretta con il cane al guinzaglio corto, e non camminarci lungo.",
+    "Short rises of up to 18% in the forest on the far shore.": "Brevi salite fino al 18% nel bosco sulla riva opposta."
+  }
+}

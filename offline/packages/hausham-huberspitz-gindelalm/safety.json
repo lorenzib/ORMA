@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hausham-huberspitz-gindelalm",
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12,
+    "ascentM": 503,
+    "highestPointM": 1271,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 57
+  },
+  "trailhead": {
+    "lat": 47.745672,
+    "lng": 11.835361,
+    "label": "Car park at the Volksfestplatz, Hausham"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About a third of the walk is on village lanes in Hausham and above Schliersee: keep your dog on a short lead for cars.",
+    "The path up to the Café Huberalm is short but steep.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-05",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Hausham over the Huberspitz to the Gindelalm": "Da Hausham per la Huberspitz fino alla Gindelalm",
+    "Car park at the Volksfestplatz, Hausham": "Parcheggio della Volksfestplatz, Hausham",
+    "About a third of the walk is on village lanes in Hausham and above Schliersee: keep your dog on a short lead for cars.": "Circa un terzo del percorso è su stradine di paese a Hausham e sopra Schliersee: tieni il cane al guinzaglio corto per le auto.",
+    "The path up to the Café Huberalm is short but steep.": "Il sentiero fino al Café Huberalm è breve ma ripido.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
+  }
+}

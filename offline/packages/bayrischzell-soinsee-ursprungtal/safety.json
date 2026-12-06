@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bayrischzell-soinsee-ursprungtal",
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.3,
+    "ascentM": 728,
+    "highestPointM": 1506,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 47.644671,
+    "lng": 12.008625,
+    "label": "Sillbach car park in the Ursprungtal, Bayrischzell"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The zigzags up to the forest road are steep, and the path across the alm meadows is a mountain path (T2): sturdy shoes, and take it slowly with your dog.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "Don’t go on to the summits beyond the lake with your dog: they are not part of this walk.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-05",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Ursprungtal up to the Soinsee": "Dall’Ursprungtal al lago Soinsee",
+    "Sillbach car park in the Ursprungtal, Bayrischzell": "Parcheggio Sillbach nell’Ursprungtal, Bayrischzell",
+    "The zigzags up to the forest road are steep, and the path across the alm meadows is a mountain path (T2): sturdy shoes, and take it slowly with your dog.": "I tornanti fino alla strada forestale sono ripidi, e il sentiero sui prati delle malghe è un sentiero di montagna (T2): scarpe robuste, e procedi con calma con il cane.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati.",
+    "Don’t go on to the summits beyond the lake with your dog: they are not part of this walk.": "Non proseguire con il cane verso le cime oltre il lago: non fanno parte di questo percorso."
+  }
+}
