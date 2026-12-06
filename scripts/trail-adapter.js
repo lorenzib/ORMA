@@ -122,7 +122,7 @@ function regionFor(legacy){
     : legacy.region === 'liguria'
       ? { id: 'liguria', name: 'Liguria', countryCode: 'IT' }
     : legacy.region === 'tyrol'
-      ? { id: 'tyrol', name: 'Tyrol & Carinthia', countryCode: 'AT' }
+      ? { id: 'tyrol', name: 'Austrian Alps', countryCode: 'AT' }
     : legacy.region === 'switzerland'
       ? { id: 'switzerland', name: 'Switzerland', countryCode: 'CH' }
     : legacy.region === 'bavaria'

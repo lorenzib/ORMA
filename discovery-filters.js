@@ -297,7 +297,7 @@
         : state.country === 'germany' ? tr('filters.chip.germany', 'Germany')
         : tr('filters.chip.france', 'France'),
       region: state.region === 'dolomites' ? tr('filters.chip.dolomites', 'Dolomites region')
-        : state.region === 'tyrol' ? tr('filters.chip.tyrol', 'Tyrol & Carinthia region')
+        : state.region === 'tyrol' ? tr('filters.chip.tyrol', 'Austrian Alps region')
         : state.region === 'bavaria' ? tr('filters.chip.bavaria', 'Bavarian Alps region')
         : state.region === 'piedmont' ? tr('filters.chip.piedmont', 'Piedmont region')
         : state.region === 'veneto' ? tr('filters.chip.veneto', 'Veneto region')
