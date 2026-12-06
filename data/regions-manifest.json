@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T19:11:22.586Z",
+  "generatedAt": "2026-12-06T15:55:12.699Z",
   "regions": {
     "dolomites": {
       "trailCount": 467,
@@ -856,18 +856,15 @@
       "optional": []
     },
     "bavaria": {
-      "trailCount": 9,
-      "trails": "data/regions/bavaria-trails.js?v=fb7abc759908",
+      "trailCount": 6,
+      "trails": "data/regions/bavaria-trails.js?v=ee08be7224cc",
       "details": {
         "winter-kreuth-schwarzentenn": "data/trail-details/winter-kreuth-schwarzentenn.js?v=fbe0e5c1e25b",
         "spitzingsee-barrierefreier-wanderweg": "data/trail-details/spitzingsee-barrierefreier-wanderweg.js?v=068e62d4ff56",
         "hausham-huberspitz-gindelalm": "data/trail-details/hausham-huberspitz-gindelalm.js?v=23aad679e7f3",
         "bayrischzell-bayrischzeller-hoehenweg": "data/trail-details/bayrischzell-bayrischzeller-hoehenweg.js?v=db6db3deb113",
         "tegernsee-baumgartenschneid": "data/trail-details/tegernsee-baumgartenschneid.js?v=316fa4f2a485",
-        "bayrischzell-soinsee-ursprungtal": "data/trail-details/bayrischzell-soinsee-ursprungtal.js?v=00e6a9dba080",
-        "aschau-baernsee-naturerlebnisweg": "data/trail-details/aschau-baernsee-naturerlebnisweg.js?v=fb934ad5579e",
-        "aschau-bankerlweg": "data/trail-details/aschau-bankerlweg.js?v=a219bf8e543d",
-        "unternogg-hohe-bleick": "data/trail-details/unternogg-hohe-bleick.js?v=182e31518495"
+        "bayrischzell-soinsee-ursprungtal": "data/trail-details/bayrischzell-soinsee-ursprungtal.js?v=00e6a9dba080"
       },
       "water": "data/regions/bavaria-water.geojson",
       "hutsBars": "data/regions/bavaria-huts-bars.geojson",
@@ -1708,9 +1705,6 @@
     "bayrischzell-bayrischzeller-hoehenweg": "bavaria",
     "tegernsee-baumgartenschneid": "bavaria",
     "bayrischzell-soinsee-ursprungtal": "bavaria",
-    "aschau-baernsee-naturerlebnisweg": "bavaria",
-    "aschau-bankerlweg": "bavaria",
-    "unternogg-hohe-bleick": "bavaria",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2597,9 +2591,6 @@
     "tegernsee-baumgartenschneid": "baumgartenschneid-vom-alpbachtal",
     "bayrischzell-soinsee-ursprungtal": "zum-soinsee-aus-dem-ursprungtal",
     "katschberg-herzerlweg": "herzerlweg-zur-gamskogelhuette",
-    "aschau-baernsee-naturerlebnisweg": "baernsee-naturerlebnisweg-winter",
-    "aschau-bankerlweg": "bankerlweg-aschau",
-    "unternogg-hohe-bleick": "hohe-bleick-unternogg",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3424,9 +3415,6 @@
     "baumgartenschneid-vom-alpbachtal": "tegernsee-baumgartenschneid",
     "zum-soinsee-aus-dem-ursprungtal": "bayrischzell-soinsee-ursprungtal",
     "herzerlweg-zur-gamskogelhuette": "katschberg-herzerlweg",
-    "baernsee-naturerlebnisweg-winter": "aschau-baernsee-naturerlebnisweg",
-    "bankerlweg-aschau": "aschau-bankerlweg",
-    "hohe-bleick-unternogg": "unternogg-hohe-bleick",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
