@@ -33,6 +33,7 @@ afterEach(() => {
 describe('the app Explore screen', () => {
   function explore(){
     document.body.innerHTML = '<nav class="topnav"></nav><div id="returningCustomerHomepage"><div class="li-toolbar" id="liToolbar">'
+      + '<div class="li-search"><input id="liSearch" type="search"></div>'
       + '<div class="li-area-pickers" id="liAreaPickers">'
       + select('liCountrySelect', [['all', 'All countries'], ['italy', 'Italy (530)']], 'italy')
       + select('liRegionSelect', [['all', 'All regions'], ['dolomites', 'Dolomites (407)']], 'dolomites')
@@ -50,18 +51,37 @@ describe('the app Explore screen', () => {
     run();
   }
 
-  test('a title bar named Explore with the dog the scores are for', () => {
+  test('the bar is the logo, the search and a round dog button, as on the website (6 Dec)', () => {
     explore();
     expect(document.body.classList.contains('app-explore-hub')).toBe(true);
     const bar = document.querySelector('.app-titlebar');
+    expect(bar.classList.contains('app-titlebar-brand')).toBe(true);
+    expect(bar.firstElementChild.matches('img.app-titlebar-logo')).toBe(true);
     expect(bar.querySelector('h1').textContent).toBe('Explore');
-    expect(bar.querySelector('.app-dog-pill').textContent).toBe('Medium dog');
+    expect(bar.querySelector('.li-search #liSearch').placeholder).toBe('Search trails');
+    expect(document.getElementById('liToolbar').querySelector('.li-search')).toBeNull();
+    const dog = bar.querySelector('.app-dog-btn');
+    expect(dog.textContent).toBe('');
+    expect(dog.querySelector('svg.orma-dog-avatar')).not.toBeNull();
+    expect(dog.getAttribute('aria-label')).toBe('Scores use a medium dog');
+    expect(bar.textContent).not.toContain('Medium dog');
   });
 
-  test('the dog added on the welcome screen names the pill', () => {
+  test('the dog added on the welcome screen shows as its initial', () => {
     window.localStorage.setItem('dolopaws-pending-dog-profile', JSON.stringify({ name:'Biscuit' }));
     explore();
-    expect(document.querySelector('.app-dog-pill').textContent).toBe('Biscuit');
+    const dog = document.querySelector('.app-dog-btn');
+    expect(dog.textContent).toBe('B');
+    expect(dog.getAttribute('aria-label')).toBe('Scores for Biscuit');
+  });
+
+  test("the account dog's photo fills the button", () => {
+    window.localStorage.setItem('dolopaws-profile-summary', JSON.stringify({ activeDogId:'d1', dogs:[{ id:'d1', name:'Biscuit', photo:'https://example.com/b.jpg' }] }));
+    explore();
+    const dog = document.querySelector('.app-dog-btn');
+    expect(dog.classList.contains('has-photo')).toBe(true);
+    expect(dog.style.backgroundImage).toContain('https://example.com/b.jpg');
+    expect(dog.textContent).toBe('');
   });
 
   test('one Where button shows the most specific place, without the count', () => {
@@ -112,7 +132,7 @@ describe('the app Trails screen', () => {
     expect(bar.querySelector('.browse-view-toggle')).not.toBeNull();
     const tools = document.getElementById('browseTools');
     expect(tools.firstElementChild.classList.contains('app-where')).toBe(true);
-    expect(tools.querySelector('.app-dog-pill')).not.toBeNull();
+    expect(tools.querySelector('.app-dog-btn')).not.toBeNull();
     expect(document.querySelector('.app-where-v').textContent).toBe('All areas');
     expect(document.getElementById('appWhereSheet').contains(document.getElementById('browseAreaControls'))).toBe(true);
   });

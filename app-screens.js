@@ -58,25 +58,43 @@
     const name = pending && typeof pending.name === 'string' ? pending.name.trim().slice(0, 40) : '';
     return name || '';
   }
-  function dogPill(){
-    const pill = document.createElement('a');
-    pill.className = 'app-dog-pill';
-    pill.href = 'account.html';
+  // The dog the scores are for, as a round button like the website's phone
+  // bar (owner, 6 Dec: no "Medium dog" words in the bar): the dog's photo,
+  // else its initial, else the dog face. It opens the dog's settings.
+  const DOG_FACE = '<svg class="orma-dog-avatar" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5.2C16 5.2 18.2 7.6 18.2 11.2 18.2 15.8 15.6 19.2 12 19.2 8.4 19.2 5.8 15.8 5.8 11.2 5.8 7.6 8 5.2 12 5.2ZM8 6.3C5.2 4.8 2.8 7 3.3 10.8 3.6 13.4 4.9 15 6.2 14.3M16 6.3C18.8 4.8 21.2 7 20.7 10.8 20.4 13.4 19.1 15 17.8 14.3M12 15.6v.9M9.9 16.6c.7.9 1.6.8 2.1-.1.5.9 1.4 1 2.1.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.85 11a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M13.65 11a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M10.8 13.4h2.4a.45.45 0 0 1 .33.76l-1.2 1.25a.45.45 0 0 1-.66 0l-1.2-1.25a.45.45 0 0 1 .33-.76Z" fill="currentColor"/></svg>';
+  function dogPhoto(){
+    const live = window.DoloPawsAuth && window.DoloPawsAuth.profileSummary;
+    const info = live !== undefined ? live : readJson('dolopaws-profile-summary');
+    if(!info || !Array.isArray(info.dogs)) return '';
+    const dog = info.dogs.find(item => item.id === info.activeDogId) || info.dogs[0];
+    const photo = dog && typeof dog.photo === 'string' ? dog.photo : '';
+    return /^(https:|data:image\/)/.test(photo) ? photo : '';
+  }
+  function dogButton(){
+    const button = document.createElement('a');
+    button.className = 'app-dog-btn';
+    button.href = 'account.html';
     const paint = () => {
       const name = dogName();
-      pill.innerHTML = `${PAW}<span>${esc(name || tk('appTabs.mediumDog', 'Medium dog'))}</span>`;
-      pill.setAttribute('aria-label', name ? tx('Scores for {name}', { name }) : tx('Scores use a medium dog'));
+      const photo = dogPhoto();
+      button.style.backgroundImage = photo ? `url("${photo.replace(/["\\]/g, '')}")` : '';
+      button.classList.toggle('has-photo', !!photo);
+      button.innerHTML = photo ? '' : name ? `<span>${esc(name.charAt(0).toUpperCase())}</span>` : DOG_FACE;
+      button.setAttribute('aria-label', name ? tx('Scores for {name}', { name }) : tx('Scores use a medium dog'));
     };
     paint();
     window.addEventListener('dolopaws-auth-changed', paint);
     window.addEventListener('dolopaws-auth-ready', paint);
-    return pill;
+    return button;
   }
 
-  function titleBar(title){
+  function titleBar(title, withLogo){
     const bar = document.createElement('header');
-    bar.className = 'app-titlebar';
-    bar.innerHTML = `<h1 class="app-titlebar-title">${esc(title)}</h1><div class="app-titlebar-end"></div>`;
+    bar.className = 'app-titlebar' + (withLogo ? ' app-titlebar-brand' : '');
+    // Explore shows the logo, as the website's bar does; the screen's name
+    // stays as the heading for VoiceOver.
+    bar.innerHTML = (withLogo ? '<img class="app-titlebar-logo" src="logo.svg?v=5" alt="">' : '') +
+      `<h1 class="app-titlebar-title">${esc(title)}</h1><div class="app-titlebar-end"></div>`;
     document.body.insertBefore(bar, document.body.firstChild);
     return bar.querySelector('.app-titlebar-end');
   }
@@ -170,7 +188,17 @@
   function start(){
     if(page === 'explore'){
       document.body.classList.add('app-explore-hub');
-      titleBar(tk('appTabs.explore', 'Explore')).appendChild(dogPill());
+      const end = titleBar(tk('appTabs.explore', 'Explore'), true);
+      end.appendChild(dogButton());
+      // Owner, 6 Dec (mock-up A): the search sits in the green bar, short,
+      // as on the website; Filters moves up beside the headline.
+      const search = toolbar.querySelector('.li-search');
+      if(search){
+        end.parentNode.insertBefore(search, end);
+        // The website bar's shorter words, so the whole of it fits the pill.
+        const input = search.querySelector('input');
+        if(input) input.placeholder = tk('topbar.search.ph', 'Search trails');
+      }
       const pickers = document.getElementById('liAreaPickers');
       if(pickers){
         const row = document.createElement('div');
@@ -203,7 +231,7 @@
         const where = whereControl(pickers, ['browseCountrySelect', 'browseRegionSelect', 'browseValleySelect'].map(id => document.getElementById(id)));
         browseTools.insertBefore(where, browseTools.firstChild);
       }
-      browseTools.appendChild(dogPill());
+      browseTools.appendChild(dogButton());
     }
   }
   // A deferred script runs while readyState is already "interactive", before

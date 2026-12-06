@@ -419,6 +419,20 @@ html.orma-app body.app-trails-hub .site-footer{display:none !important;}
 .app-dog-pill span{overflow:hidden;text-overflow:ellipsis;}
 .app-dog-pill svg{flex:none;}
 .app-titlebar .app-dog-pill{background:rgba(245,242,232,.14);color:#F5F2E8;border:1px solid rgba(245,242,232,.3);}
+/* The dog as a round cream button, as on the website's phone bar (owner,
+   6 Dec): photo, initial or dog face, never the words "Medium dog". */
+.app-dog-btn{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:999px;box-sizing:border-box;
+  background:#F1E3B8 center/cover no-repeat;color:#2E4034;text-decoration:none;font:700 16px 'Inter',sans-serif;-webkit-tap-highlight-color:transparent;}
+.app-dog-btn svg{width:24px;height:24px;}
+/* Explore (mock-up A, 6 Dec): logo, a short search, the dog on the right. */
+.app-titlebar-brand .app-titlebar-logo{flex:none;width:44px;height:44px;border-radius:11px;}
+.app-titlebar-brand .app-titlebar-title{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+.app-titlebar-brand .app-titlebar-end{margin-left:auto;}
+html.orma-app .app-titlebar-brand .li-search{flex:0 1 210px;min-width:0;max-width:210px;height:40px;margin:0 0 0 2px;padding:0 12px;gap:8px;border:0;grid-area:auto;}
+html.orma-app .app-titlebar-brand .li-search input{font-size:16px;outline:none;}
+html.orma-app .app-titlebar-brand .li-search:focus-within{box-shadow:0 0 0 2px #F1E3B8;}
+html.orma-app .app-titlebar-brand .li-search-shortcut{display:none;}
+html.orma-app .app-titlebar-brand .li-search-suggest{position:fixed;left:12px;right:12px;top:calc(var(--app-titlebar) + 6px);max-height:calc(100dvh - var(--app-titlebar) - 120px);}
 
 /* Explore: the title bar is pinned above the phone homepage's toolbar, which
    homepage-mobile.js pins under the (now hidden) website header. */
@@ -430,7 +444,8 @@ html.orma-app body.app-trails-hub .site-footer{display:none !important;}
   html.orma-app body.app-explore-hub.mhome-active .li-menu{max-height:min(286px,calc(100dvh - var(--mhome-top,62px) - var(--app-titlebar) - 90px));}
 }
 html.orma-app body.app-explore-hub.mhome-active #returningCustomerHomepage #liToolbar{
-  grid-template-areas:"greet greet" "today today" "search filters" "where where" "nudge nudge";
+  grid-template-areas:"greet filters" "today today" "where where" "nudge nudge";
+  align-items:center;
 }
 html.orma-app body.app-explore-hub #liToolbar .app-where-row{grid-area:where;display:flex;align-items:center;gap:8px;min-width:0;margin:0 -10px;padding:0 10px 1px;
   overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
@@ -486,7 +501,7 @@ html.orma-app body.app-trails-hub #browseTools #browseFiltersBtn{min-height:38px
 /* The dog sits at the end of the row; the pin says "where", so the word
    itself is left to the button's label to make room for it. */
 html.orma-app body.app-trails-hub #browseTools .app-where-k{display:none;}
-html.orma-app body.app-trails-hub #browseTools .app-dog-pill{justify-self:end;min-width:0;max-width:100%;min-height:38px;}
+html.orma-app body.app-trails-hub #browseTools .app-dog-btn{justify-self:end;min-width:0;max-width:100%;min-height:38px;}
 
 /* Short cards: a 96 px photo beside the name, verdict and facts. The whole
    card opens the trail; Compare stays on the website. */
