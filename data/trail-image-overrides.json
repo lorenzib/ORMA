@@ -717,6 +717,40 @@
       }
     },
     {
+      "id": "aschau-baernsee-naturerlebnisweg",
+      "approvedReviewId": "commons-aschau-baernsee-naturerlebnisweg-on-route",
+      "approvedAt": "2026-12-06T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/aschau-baernsee-bach-path.jpg",
+        "heroImage": "images/trails/aschau-baernsee-bach-path.jpg",
+        "imageAlt": "A gravel path runs beside a reedy brook and a green meadow, with birches and spruces on the left and wooded mountains under a blue sky with white clouds",
+        "imageCredit": "The path along the Bärnseebach in the Bärnsee moor, in May",
+        "imageCreditText": "The path along the Bärnseebach in the Bärnsee moor, in May by Wasquewhat",
+        "imageCreator": "Wasquewhat",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:B%C3%A4rnseebach.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "aschau-bankerlweg",
+      "approvedReviewId": "commons-aschau-bankerlweg-on-route",
+      "approvedAt": "2026-12-06T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/aschau-bankerlweg-poelching-view.jpg",
+        "heroImage": "images/trails/aschau-bankerlweg-poelching-view.jpg",
+        "imageAlt": "Cows graze a wide green pasture behind a wire fence, with a village with a twin-towered church below wooded mountains and a rocky ridge under a cloudy sky",
+        "imageCredit": "Aschau and the Kampenwand from the meadows at Pölching, in September",
+        "imageCreditText": "Aschau and the Kampenwand from the meadows at Pölching, in September by Karsten Ratzke",
+        "imageCreator": "Karsten Ratzke",
+        "imageLicence": "CC0 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Aschau_von_P%C3%B6lching.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "ascona-locarno-arcegno-energy-places",
       "approvedReviewId": "commons-ascona-locarno-arcegno-energy-places-on-route",
       "approvedAt": "2026-12-02T21:00:00.000Z",
@@ -11684,6 +11718,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:BfZernezTotal.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "unternogg-hohe-bleick",
+      "approvedReviewId": "commons-unternogg-hohe-bleick-on-route",
+      "approvedAt": "2026-12-06T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hohe-bleick-niederbleick-cross.jpg",
+        "heroImage": "images/trails/hohe-bleick-niederbleick-cross.jpg",
+        "imageAlt": "A tall wooden summit cross against a deep blue sky, with spruce forest, the last patches of snow and snowy mountains on the horizon",
+        "imageCredit": "The summit cross on the Niederbleick, the viewpoint of the walk, in early April",
+        "imageCreditText": "The summit cross on the Niederbleick, the viewpoint of the walk, in early April by Wasquewhat",
+        "imageCreator": "Wasquewhat",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Niederbleick,_Gipfelkreuz.jpg",
         "imageSourceType": "licensed-source"
       }
     },

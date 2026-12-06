@@ -260,7 +260,12 @@
     body.appendChild(links(uid));
     next.appendChild(body);
     if(hub) hub.replaceWith(next);
-    else document.body.insertBefore(next, document.body.firstChild);
+    else {
+      // Under the website's green header, which the app shows on every screen.
+      const header = document.querySelector('body > .topnav');
+      if(header) header.after(next);
+      else document.body.insertBefore(next, document.body.firstChild);
+    }
     hub = next;
     document.body.classList.add('app-you-hub');
     countOffline(next);
