@@ -188,7 +188,7 @@ describe('both surfaces ask the same question', () => {
   test('the map key uses the verdict words, in English and Italian', () => {
     const i18n = fs.readFileSync('i18n.js', 'utf8');
     // Each key appears twice: the English dictionary, then the Italian one.
-    const values = key => [...i18n.matchAll(new RegExp(`'${key.replace(/\./g, '\\.')}': '([^']*)'`, 'g'))]
+    const values = key => [...i18n.matchAll(new RegExp(`'${key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}': '([^']*)'`, 'g'))]
       .map(match => match[1].replace(/<i class="[^"]*"><\/i>/, ''));
     const pairs = [
       ['page.index.strong', 'recommendation.category.strong-option'],

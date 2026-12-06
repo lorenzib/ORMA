@@ -272,7 +272,10 @@
   .browse-dogline a:hover{text-decoration:underline;}
   .browse-dogline__guest[hidden]{display:none;}
   .browse-design-wrap{padding-top:0;}
-  .browse-primary-controls{position:sticky;top:var(--topnav-sticky-offset,81px);z-index:40;margin:0 calc(-1 * clamp(24px,3vw,44px));padding:12px clamp(24px,3vw,44px);border:0;border-bottom:1px solid var(--paper-line);border-radius:0;background:var(--bg);box-shadow:none;}
+  /* The bar, its divider, the map and the list keep the same left and
+     right edges as the title row (5 Dec: they used to bleed into the
+     page gutter, so the page looked pushed to one side). */
+  .browse-primary-controls{position:sticky;top:var(--topnav-sticky-offset,81px);z-index:40;margin:0;padding:12px 0;border:0;border-bottom:1px solid var(--paper-line);border-radius:0;background:var(--bg);box-shadow:none;}
   #browseTools{flex-wrap:wrap;gap:6px;margin:0;}
   #browseTools>.browse-search-group{flex:0 1 190px;min-width:160px;height:40px;border-radius:10px;padding:0 3px;}
   .browse-area-wrap{position:relative;flex:none;}
@@ -321,11 +324,12 @@
     .browse-location-breadcrumb{display:none;}
     /* Each chip in the row shows its own state; Clear filters is by the count. */
     .browse-active-chips{display:none;}
-    .browse-explorer{grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:start;height:auto;min-height:0;margin:0 calc(-1 * clamp(24px,3vw,44px));border:0;border-radius:0;background:none;overflow:visible;box-shadow:none;}
+    .browse-explorer{grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:start;height:auto;min-height:0;margin:0;border:0;border-radius:0;background:none;overflow:visible;box-shadow:none;}
     .browse-map-pane{position:sticky;top:calc(var(--topnav-sticky-offset,81px) + var(--browse-bar-h,65px));height:calc(100vh - var(--topnav-sticky-offset,81px) - var(--browse-bar-h,65px));border-right:1px solid var(--paper-line);}
-    .browse-list-pane{overflow:visible;padding:18px clamp(24px,3vw,44px) 96px 24px;border-left:0;background:none;}
+    .browse-list-pane{overflow:visible;padding:18px 0 96px 24px;border-left:0;background:none;}
     .browse-list-pane .browse-results-meta{position:static;margin:0 0 10px;padding:0;background:none;backdrop-filter:none;}
-    .simple-grid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;}
+    /* Three cards a row once the list is wide enough (about 1800 px+). */
+    .simple-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;}
   }
   /* Phones and tablets: the chips take several rows, so the bar scrolls
      away with the page instead of holding a third of the screen. */
@@ -400,7 +404,7 @@
 <body>
 
 <div class="topnav">
-  <a class="brand" href="/it/"><img src="/logo.svg?v=5" alt="">ORMA</a><span class="topnav-page" data-i18n="account.nav.browse">Sentieri</span>
+  <a class="brand" href="/it/"><img src="/logo.svg?v=5" alt="">ORMA</a>
   <div class="links">
     <a href="/it/browse-trails.html" class="active" data-i18n="account.nav.browse">Sentieri</a>
     <a href="/collections.html" data-i18n="account.nav.collections">Raccolte</a>
@@ -668,7 +672,6 @@
 <a href="/it/trails/ortisei-cudan-dumat.html" style="display:block;color:inherit;">Da Cudan a Dumat sopra Ortisei</a>
 <a href="/it/trails/alba-penia.html" style="display:block;color:inherit;">Da Alba a Penìa</a>
 <a href="/it/trails/da-canazei-a-penia.html" style="display:block;color:inherit;">Da Canazei a Penìa</a>
-<a href="/it/trails/moena-soraga-avisio.html" style="display:block;color:inherit;">Da Moena a Soraga, dove l'acqua ha segnato la storia</a>
 <a href="/it/trails/moena-soraga-someda.html" style="display:block;color:inherit;">Da Moena a Soraga, la natura a due passi da casa</a>
 <a href="/it/trails/baita-monte-pat-malga-vernera.html" style="display:block;color:inherit;">Dalla Baita Monte Pat a Malga Vernera</a>
 <a href="/it/trails/dolomitenblickrunde.html" style="display:block;color:inherit;">Dolomitenblickrunde</a>
@@ -983,7 +986,6 @@
 <a href="/it/trails/sui-pascoli-di-malga-vernera.html" style="display:block;color:inherit;">Sui Pascoli di Malga Vernera</a>
 <a href="/it/trails/antichi-pastori-erranti-vigo.html" style="display:block;color:inherit;">Sulla via degli antichi pastori erranti</a>
 <a href="/it/trails/giotto-della-val-di-fassa-mazzin-pera.html" style="display:block;color:inherit;">Sulle tracce dei dipinti del Giotto della Val di Fassa</a>
-<a href="/it/trails/val-freida-san-pellegrino.html" style="display:block;color:inherit;">Sulle tracce dei pastori all'imbocco della Val Freida</a>
 <a href="/it/trails/talrundweg.html" style="display:block;color:inherit;">Talrundweg</a>
 <a href="/it/trails/taser-hoehenweg-haashof-schenna.html" style="display:block;color:inherit;">Taser Höhenweg fino all’Haashof, Schenna</a>
 <a href="/it/trails/aschbach-st-vigil-terrainkur-1.html" style="display:block;color:inherit;">Sentiero Terrainkur 1, da Aschbach a St. Vigil</a>
@@ -2392,6 +2394,12 @@
       });
       document.addEventListener('click', (e) => { if(areaWrap && !areaWrap.contains(e.target)) setAreaOpen(false); });
       document.addEventListener('keydown', (e) => { if(e.key === 'Escape') setAreaOpen(false); });
+    }
+    // The top bar's "All areas" picker on every other page links here as
+    // #area: the page opens with the Area chooser open.
+    if(window.location.hash === '#area' && areaBtn){
+      setAreaOpen(true);
+      if(areaBtn.scrollIntoView) areaBtn.scrollIntoView({ block:'center' });
     }
     if(filtersBtn){
       filtersBtn.addEventListener('click', () => setAreaOpen(false));

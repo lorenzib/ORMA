@@ -238,7 +238,9 @@ describe('multi-dog account experience', () => {
   test('a dog card dismisses the menu, then opens that dog in account.html', () => {
     const nav = source('mobile-nav.js');
     const controller = source('script.js');
-    expect(nav).toContain("a, #accountBtn, .nav-dogmenu-row, .nav-dogmenu-item");
+    // No hamburger sheet to close any more (top bar, owner 5 Dec): the dog
+    // menu closes itself before the switch.
+    expect(nav).not.toContain('mobile-nav-toggle');
     expect(nav).toMatch(/row\.addEventListener\('click',[\s\S]*?setOpen\(false\);[\s\S]*?'dog=' \+ encodeURIComponent\(d\.id\)/);
     expect(controller).toMatch(/row\.addEventListener\('click',[\s\S]*?liCloseMenus\(\);[\s\S]*?account\.html\?dog=/);
     const homepageSwitcher = controller.slice(
