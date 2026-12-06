@@ -44,6 +44,21 @@ describe('labels written by scripts', () => {
     expect(runtime.mapOptions({}).locale).toBeUndefined();
   });
 
+  test('the trail page Reviews header and button have Italian keys', () => {
+    // Live scan 5 Dec: the new trail layout showed "Reviews" and "Write a review" in English.
+    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    const head = html.match(/<div class="td2-rev-head"><span class="td2-kick">(?!<span data-i18n="page\.trail\.addedPhotos")[\s\S]*?<\/div>/);
+    expect(head).not.toBeNull();
+    expect(head[0]).toMatch(/<span data-i18n="page\.reviews\.reviews">Reviews<\/span>/);
+    expect(head[0]).toMatch(/<span data-i18n="page\.reviews\.writeAReview">Write a review<\/span><\/button>/);
+  });
+
+  test('the trail page Hazards reported header has an Italian key', () => {
+    const html = fs.readFileSync(path.join(__dirname, 'trail.html'), 'utf8');
+    expect(html).toMatch(/<span class="td2-kick"><span data-i18n="page\.trail\.hazardsReported">Hazards reported<\/span><span id="td2HazardCount">/);
+    expect(html).not.toMatch(/<span class="td2-kick">Hazards reported/);
+  });
+
   test('the recommendation card labels its actions through i18n', () => {
     const source = fs.readFileSync(path.join(__dirname, 'trail-recommendation.js'), 'utf8');
     expect(source).not.toMatch(/aria-label="Trail actions"/);
