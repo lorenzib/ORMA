@@ -913,6 +913,9 @@ html.orma-app #liMoveSearch{display:none !important;}
 .hp-preview-card.hp-route-card{grid-template-columns:minmax(0,7fr) minmax(0,5fr);}
 .hp-route-map{min-height:380px;padding:0;background:linear-gradient(160deg,#E8ECDF,#D3DCC7);}
 .hp-route-svg{position:absolute;inset:0;width:100%;height:100%;}
+.hp-route-basemap,.hp-route-basemap.maplibregl-map,.hp-route-overlay{position:absolute;inset:0;display:block;}
+.hp-route-overlay{pointer-events:none;}
+.hp-route-map--real{background:#E3EBDD;}
 .hp-route-mark text{font:600 13px 'Inter',sans-serif;fill:#1F2B23;}
 .hp-route-mark text.hp-route-sign{font-weight:700;fill:#fff;}
 .hp-route-side{gap:6px;padding:24px 26px;}
