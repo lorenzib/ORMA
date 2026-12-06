@@ -270,7 +270,10 @@
   .browse-dogline a:hover{text-decoration:underline;}
   .browse-dogline__guest[hidden]{display:none;}
   .browse-design-wrap{padding-top:0;}
-  .browse-primary-controls{position:sticky;top:var(--topnav-sticky-offset,81px);z-index:40;margin:0 calc(-1 * clamp(24px,3vw,44px));padding:12px clamp(24px,3vw,44px);border:0;border-bottom:1px solid var(--paper-line);border-radius:0;background:var(--bg);box-shadow:none;}
+  /* The bar, its divider, the map and the list keep the same left and
+     right edges as the title row (5 Dec: they used to bleed into the
+     page gutter, so the page looked pushed to one side). */
+  .browse-primary-controls{position:sticky;top:var(--topnav-sticky-offset,81px);z-index:40;margin:0;padding:12px 0;border:0;border-bottom:1px solid var(--paper-line);border-radius:0;background:var(--bg);box-shadow:none;}
   #browseTools{flex-wrap:wrap;gap:6px;margin:0;}
   #browseTools>.browse-search-group{flex:0 1 190px;min-width:160px;height:40px;border-radius:10px;padding:0 3px;}
   .browse-area-wrap{position:relative;flex:none;}
@@ -319,11 +322,12 @@
     .browse-location-breadcrumb{display:none;}
     /* Each chip in the row shows its own state; Clear filters is by the count. */
     .browse-active-chips{display:none;}
-    .browse-explorer{grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:start;height:auto;min-height:0;margin:0 calc(-1 * clamp(24px,3vw,44px));border:0;border-radius:0;background:none;overflow:visible;box-shadow:none;}
+    .browse-explorer{grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:start;height:auto;min-height:0;margin:0;border:0;border-radius:0;background:none;overflow:visible;box-shadow:none;}
     .browse-map-pane{position:sticky;top:calc(var(--topnav-sticky-offset,81px) + var(--browse-bar-h,65px));height:calc(100vh - var(--topnav-sticky-offset,81px) - var(--browse-bar-h,65px));border-right:1px solid var(--paper-line);}
-    .browse-list-pane{overflow:visible;padding:18px clamp(24px,3vw,44px) 96px 24px;border-left:0;background:none;}
+    .browse-list-pane{overflow:visible;padding:18px 0 96px 24px;border-left:0;background:none;}
     .browse-list-pane .browse-results-meta{position:static;margin:0 0 10px;padding:0;background:none;backdrop-filter:none;}
-    .simple-grid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;}
+    /* Three cards a row once the list is wide enough (about 1800 px+). */
+    .simple-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;}
   }
   /* Phones and tablets: the chips take several rows, so the bar scrolls
      away with the page instead of holding a third of the screen. */
@@ -1295,7 +1299,7 @@
 <a href="trail.html?id=vara-inferiore-monte-argentea" style="display:block;color:inherit;">Vara Inferiore to Monte Argentea</a>
 <a href="trail.html?id=vara-inferiore-monte-rama" style="display:block;color:inherit;">Vara Inferiore to Monte Rama</a>
 <a href="trail.html?id=velva-monte-alpe-di-maissana" style="display:block;color:inherit;">Velva sanctuary to Monte Alpe di Maissana</a>
-<p style="font-weight:700;color:var(--ink);break-inside:avoid;">Austrian Alps, Austria</p>
+<p style="font-weight:700;color:var(--ink);break-inside:avoid;">Tyrol &amp; Carinthia, Austria</p>
 <a href="trail.html?id=wanderung-entlang-dem-achweg" style="display:block;color:inherit;">Along the Achweg in the Leutasch valley</a>
 <a href="trail.html?id=sueduferweg-millstaetter-see" style="display:block;color:inherit;">Along the south shore of the Millstätter See from Seeboden</a>
 <a href="trail.html?id=alpine-cheese-walk-sonnenalpe-nassfeld" style="display:block;color:inherit;">Alpine cheese walk, Sonnenalpe Nassfeld</a>
@@ -1331,7 +1335,6 @@
 <a href="trail.html?id=techendorf-kreuzwirt-walk-weissensee" style="display:block;color:inherit;">Techendorf to the Kreuzwirt, Weissensee</a>
 <a href="trail.html?id=warmbad-birkenhainrunde" style="display:block;color:inherit;">The Birkenhain loop at Warmbad</a>
 <a href="trail.html?id=alpbacher-heimatweg" style="display:block;color:inherit;">The Heimatweg loop round Alpbach</a>
-<a href="trail.html?id=herzerlweg-zur-gamskogelhuette" style="display:block;color:inherit;">The Herzerlweg from the Katschberg to the Gamskogelhütte</a>
 <a href="trail.html?id=w33-winterrundwanderung-hoelltal" style="display:block;color:inherit;">The Hölltal panorama loop above Reith</a>
 <a href="trail.html?id=kultour-burgenweg-alpbachtal" style="display:block;color:inherit;">The KulTour castles loop from Rattenberg</a>
 <a href="trail.html?id=w30-winterwanderung-friedensweg" style="display:block;color:inherit;">The Path of Peace round the Möserer See to the Friedensglocke</a>
@@ -2140,7 +2143,7 @@
       { value: 'piedmont', label: bt('browse.geo.piedmont', 'Piedmont'), country:'italy', match: t => t.region === 'piedmont' },
       { value: 'veneto', label: bt('browse.geo.veneto', 'Veneto'), country:'italy', match: t => t.region === 'veneto' },
       { value: 'liguria', label: bt('browse.geo.liguria', 'Liguria'), country:'italy', match: t => t.region === 'liguria' },
-      { value: 'tyrol', label: bt('browse.geo.tyrol', 'Austrian Alps'), country:'austria', match: t => t.region === 'tyrol' },
+      { value: 'tyrol', label: bt('browse.geo.tyrol', 'Tyrol & Carinthia'), country:'austria', match: t => t.region === 'tyrol' },
       { value: 'switzerland', label: bt('browse.geo.swissRegion', 'Switzerland'), country:'switzerland', match: t => t.region === 'switzerland' },
       { value: 'bavaria', label: bt('browse.geo.bavaria', 'Bavarian Alps'), country:'germany', match: t => t.region === 'bavaria' },
     ];

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bayrischzell-bayrischzeller-hoehenweg",
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 15.2,
+    "ascentM": 643,
+    "highestPointM": 1225,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 69
+  },
+  "trailhead": {
+    "lat": 47.671802,
+    "lng": 12.010381,
+    "label": "Car park Seeberg, Bayrischzell"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path over the Seeberg and up the Sillberg’s north slope is a mountain path (T2, 2.9 km): sturdy shoes, and take it slowly with your dog.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "At 15 km this is a long day: bring enough water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-05",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Bayrischzell high path over the Seeberg and round the Sillberg": "Il sentiero alto di Bayrischzell per il Seeberg e intorno al Sillberg",
+    "Car park Seeberg, Bayrischzell": "Parcheggio Seeberg, Bayrischzell",
+    "The path over the Seeberg and up the Sillberg’s north slope is a mountain path (T2, 2.9 km): sturdy shoes, and take it slowly with your dog.": "Il sentiero sul Seeberg e su per il versante nord del Sillberg è un sentiero di montagna (T2, 2,9 km): scarpe robuste, e procedi con calma con il cane.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati.",
+    "At 15 km this is a long day: bring enough water for your dog.": "Con 15 km è una giornata lunga: porta abbastanza acqua per il cane."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bayrischzell-bayrischzeller-hoehenweg",
+  "distanceKm": 15.2,
+  "ascentM": 643,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 796
+    },
+    {
+      "km": 1.2,
+      "elev": 928
+    },
+    {
+      "km": 2.3,
+      "elev": 1182
+    },
+    {
+      "km": 3.5,
+      "elev": 1225
+    },
+    {
+      "km": 4.6,
+      "elev": 1112
+    },
+    {
+      "km": 5.8,
+      "elev": 1052
+    },
+    {
+      "km": 6.9,
+      "elev": 1189
+    },
+    {
+      "km": 8.1,
+      "elev": 1185
+    },
+    {
+      "km": 9.2,
+      "elev": 1180
+    },
+    {
+      "km": 10.4,
+      "elev": 1087
+    },
+    {
+      "km": 11.6,
+      "elev": 884
+    },
+    {
+      "km": 12.7,
+      "elev": 823
+    },
+    {
+      "km": 13.8,
+      "elev": 832
+    },
+    {
+      "km": 15,
+      "elev": 796
+    },
+    {
+      "km": 15.2,
+      "elev": 796
+    }
+  ]
+}

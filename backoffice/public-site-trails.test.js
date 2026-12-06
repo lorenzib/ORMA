@@ -596,10 +596,15 @@ describe('the existing-site verification boundary',()=>{
     // Then 815 and 813 with the first walk from the Cuneo tourist board’s
     // own site: the Sentiero dei Ciclamini loop from Macra in the Maira
     // valley.
-    // Then 816 and 814 with the first walk that crosses into Land Salzburg:
+    // Then 821 and 819 with the first walks in the Bavarian Alps (the
+    // Schwarzenbach valley to the Schwarzentenn-Alm from Kreuth Klamm, the
+    // level path round the Spitzingsee, the Baumgartenschneid from the
+    // Alpbachtal, the Huberspitz and Gindelalm loop from Hausham, the
+    // Bayrischzell high path, and the Soinsee from the Ursprungtal).
+    // Then 822 and 820 with the first walk that crosses into Land Salzburg:
     // the Herzerlweg on the Katschberg.
-    expect(catalogue).toHaveLength(816);
-    expect(currentSiteTrails(catalogue)).toHaveLength(814);
+    expect(catalogue).toHaveLength(822);
+    expect(currentSiteTrails(catalogue)).toHaveLength(820);
   });
 
   test('requires the artwork the public trail page needs',()=>{

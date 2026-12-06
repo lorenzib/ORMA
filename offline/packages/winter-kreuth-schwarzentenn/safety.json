@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "winter-kreuth-schwarzentenn",
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.8,
+    "ascentM": 210,
+    "highestPointM": 1037,
+    "expectedDuration": "3 h",
+    "difficulty": "Moderate",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 47.62239,
+    "lng": 11.713251,
+    "label": "Paid car park Kreuth-Klamm (bus stop Klamm-Winterstube)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Stay on the forest road on the right bank of the brook: the board clears it by machine; the narrow path on the other bank is not described as cleared.",
+    "Don’t go on from the Schwarzentenn-Alm towards Bad Wiessee in winter: that path is not fully cleared and crosses an avalanche track near the Luckengraben-Alm.",
+    "Expect icy stretches on the packed snow after a frost: spikes help.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-05",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Kreuth Klamm up the Schwarzenbach valley to the Schwarzentenn-Alm": "Da Kreuth Klamm per la valle dello Schwarzenbach alla Schwarzentenn-Alm",
+    "Paid car park Kreuth-Klamm (bus stop Klamm-Winterstube)": "Parcheggio a pagamento Kreuth-Klamm (fermata dell’autobus Klamm-Winterstube)",
+    "Stay on the forest road on the right bank of the brook: the board clears it by machine; the narrow path on the other bank is not described as cleared.": "Resta sulla strada forestale sulla riva destra del torrente: l’ente turistico la sgombera con i mezzi; il sentierino sull’altra riva non è indicato come sgomberato.",
+    "Don’t go on from the Schwarzentenn-Alm towards Bad Wiessee in winter: that path is not fully cleared and crosses an avalanche track near the Luckengraben-Alm.": "D’inverno non proseguire dalla Schwarzentenn-Alm verso Bad Wiessee: quel sentiero non è sgomberato per intero e attraversa un canale di valanghe vicino alla Luckengraben-Alm.",
+    "Expect icy stretches on the packed snow after a frost: spikes help.": "Dopo il gelo aspettati tratti ghiacciati sulla neve battuta: i ramponcini aiutano."
+  }
+}

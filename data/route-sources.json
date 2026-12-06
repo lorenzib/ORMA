@@ -6314,6 +6314,54 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-05T01:00:00.000Z"
     },
+    "winter-kreuth-schwarzentenn": {
+      "url": "https://www.outdooractive.com/de/r/1358948",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Schwarzentenn",
+      "quote": "Winterwandern · Leicht · Strecke 7,8 km · Dauer 3:00 h · Aufstieg 210 hm · Abstieg 210 hm · Beste Jahreszeit Dez–Apr · “Ab dem Parkplatz ist der Weg einfach zu finden und durchgängig maschinell geräumt.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T23:00:00.000Z"
+    },
+    "spitzingsee-barrierefreier-wanderweg": {
+      "url": "https://www.outdooractive.com/de/r/43521562",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Barrierefreier Wanderweg um den Spitzingsee",
+      "quote": "Leicht · Strecke 2,8 km · Dauer 0:50 h · Aufstieg 18 hm · Abstieg 18 hm · Beste Jahreszeit Jan–Dez · “Auch im Winter möglich, allerdings ist mit Glätte und Rutschgefahr zu rechnen.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T23:00:00.000Z"
+    },
+    "hausham-huberspitz-gindelalm": {
+      "url": "https://www.outdooractive.com/de/r/1370717",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Über die Huberspitz zur Gindelalm",
+      "quote": "Mittel · Strecke 12 km · Dauer 4:00 h · Aufstieg 503 hm · Abstieg 503 hm · Beste Jahreszeit Apr–Okt · “Diese Rundtour führt uns auf einsamen Wegen von Hausham bis zu den Gindelalmen.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T23:00:00.000Z"
+    },
+    "bayrischzell-bayrischzeller-hoehenweg": {
+      "url": "https://www.outdooractive.com/de/r/1370692",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Bayrischzeller Höhenweg",
+      "quote": "Mittel · Strecke 15,2 km · Dauer 5:00 h · Aufstieg 643 hm · Abstieg 643 hm · Beste Jahreszeit Apr–Okt · “Schöner Weg, anfangs Pfad, später teils Forststraße”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T23:00:00.000Z"
+    },
+    "tegernsee-baumgartenschneid": {
+      "url": "https://www.outdooractive.com/de/r/1398883",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Baumgartenschneid vom Alpbachtal",
+      "quote": "Bergtour · Mittel · Strecke 11,5 km · Dauer 5:00 h · Aufstieg 653 hm · Abstieg 653 hm · Beste Jahreszeit Apr–Okt · “Ideale Tour für heisse Sommertage.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T23:00:00.000Z"
+    },
+    "bayrischzell-soinsee-ursprungtal": {
+      "url": "https://www.outdooractive.com/de/r/804939094",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Zum Soinsee aus dem Ursprungtal",
+      "quote": "Mittel · Strecke 11,3 km · Dauer 4:15 h · Aufstieg 728 hm · Abstieg 728 hm · Beste Jahreszeit Mai–Okt · “Auf gleichem Weg gelangen wir wieder zurück zum Ausgangspunkt.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-04T23:00:00.000Z"
+    },
     "katschberg-herzerlweg": {
       "url": "https://www.outdooractive.com/de/r/1498587",
       "publisher": "Region Katschberg Lieser-Maltatal (on Outdooractive)",
