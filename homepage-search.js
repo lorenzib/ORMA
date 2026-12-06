@@ -710,7 +710,7 @@
       used[featuredCollection.coverImage] = true;
       lead = { wide: true, kicker: tx('This week’s collection'), title: featuredCollection.title, image: featuredCollection.coverImage,
         count: Array.isArray(featuredCollection.trailIds) ? featuredCollection.trailIds.length : 0,
-        href: 'collections.html?collection=' + encodeURIComponent(featuredCollection.id) };
+        href: 'collections.html?collection=' + encodeURIComponent(featuredCollection.id), collection: featuredCollection };
     }
     var catalogue = window.DoloPawsCollections;
     var month = new Date().getMonth() + 1;
@@ -721,7 +721,7 @@
       if (typeof catalogue.fitsMonth === 'function' && !catalogue.fitsMonth(c, month)) return;
       used[c.coverImage] = true;
       ideas.push({ title: c.title, image: c.coverImage, count: Array.isArray(c.trailIds) ? c.trailIds.length : 0,
-        href: 'collections.html?collection=' + encodeURIComponent(c.id) });
+        href: 'collections.html?collection=' + encodeURIComponent(c.id), collection: c });
     });
     // The season's chips, then lake walks, short walks and easy walks, so
     // there are four ideas in most weeks.
@@ -749,19 +749,38 @@
       if (!cover) return;
       used[cover.t.imageIcon] = true;
       ideas.push({ title: chip.text, image: responsiveThumbs[cover.t.imageIcon] || cover.t.imageIcon,
-        count: matching.length, href: withChip(chip, browseHref) });
+        count: matching.length, href: withChip(chip, browseHref), chip: chip });
     });
-    // Two across on a phone, so an even number: four, or two.
-    var tiles = ideas.slice(0, ideas.length >= 4 ? 4 : (ideas.length >= 2 ? 2 : 0));
+    // The ideas slide sideways (owner, 5 Dec 2026), so there can be more
+    // than four: up to seven besides this week's collection.
+    var tiles = ideas.slice(0, 7);
     return lead ? [lead].concat(tiles) : tiles;
   }
+  // Each tile peeks at its three best walks for the dog (owner, 5 Dec 2026).
+  function ideaWalks(idea) {
+    var list = [];
+    try {
+      if (idea.chip) list = withChip(idea.chip, rankedList);
+      else if (idea.collection) list = featured(idea.collection);
+    } catch (e) { list = []; }
+    return list.slice(0, 3).map(function (entry) {
+      return { name: trailDisplayName(entry.t), score: Math.round(entry.score || 0) };
+    }).filter(function (w) { return w.name; });
+  }
   function ideaHtml(idea) {
+    var walks = ideaWalks(idea);
+    var peek = walks.length
+      ? '<span class="hp-idea-peek"><span class="hp-idea-peek-head">' + esc(tx('Best for {name}', { name: routeDogSubject(state.dog) })) + '</span>' +
+        walks.map(function (w) {
+          return '<span class="hp-idea-peek-row"><span>' + esc(w.name) + '</span><b>' + esc(String(w.score)) + '%</b></span>';
+        }).join('') + '</span>'
+      : '';
     return '<a class="hp-idea' + (idea.wide ? ' hp-idea--wide' : '') + '" href="' + esc(idea.href) + '">' +
       '<span class="hp-idea-photo"><img src="' + esc(idea.image) + '" alt="" loading="lazy" decoding="async"></span>' +
       '<span class="hp-idea-body">' + (idea.kicker ? '<span class="hp-idea-kicker">' + esc(idea.kicker) + '</span>' : '') +
       '<span class="hp-idea-title">' + esc(idea.title) + '</span>' +
       (idea.count ? '<span class="hp-idea-count">' + esc(countText(idea.count)) + '</span>' : '') +
-      '</span></a>';
+      peek + '</span></a>';
   }
 
   // ---- the preview: one real walk, scored (owner, 5 Dec 2026) ----
@@ -790,57 +809,181 @@
     // A walk with something to weigh shows more than one where all is fine.
     return scored.filter(function (w) { return w.rows.some(function (r) { return r.tone !== 'ok'; }); })[0] || scored[0] || null;
   }
-  function previewMapSvg() {
-    var c = (window.ORMAMapStyle && window.ORMAMapStyle.MATCH_COLOURS) || {};
-    var good = c.good || '#4A7856', fair = c.fair || '#C98A2E', poor = c.poor || '#9C3A25';
-    var line = function (d, colour) {
-      return '<path d="' + d + '" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="' + d + '" fill="none" stroke="' + colour + '" stroke-width="4" stroke-linecap="round"/>';
+  // ---- how a walk fits the dog, on its route (owner, 5 Dec 2026) ----
+  // The walk's own line, with the places that move its score marked where
+  // they are: the steepest stretch and the top (from the height profile) and
+  // any water on the way. A switch scores the same walk for another dog.
+  var routeDog = '';
+  function routeDogs() {
+    return state.custom ? ['custom', 'medium', 'bella', 'rufus', 'milo'] : ['medium', 'bella', 'rufus', 'milo'];
+  }
+  function routeDogName(key) {
+    if (key === 'custom' && state.custom) return state.custom.meta.name;
+    return (PRESETS[key] || PRESETS.medium).name;
+  }
+  // In a sentence: "for a medium dog", "for Bella".
+  function routeDogSubject(key) {
+    return key === 'medium' ? tr('recommendation.subject.guest', 'a medium dog') : routeDogName(key);
+  }
+  function withDog(key, work) {
+    var keep = state.dog;
+    state.dog = key;
+    try { return work(); } finally { state.dog = keep; }
+  }
+  function kmAlong(path) {
+    var out = [0];
+    for (var i = 1; i < path.length; i++) {
+      var a = path[i - 1], b = path[i];
+      var r = Math.PI / 180;
+      var dLat = (b[0] - a[0]) * r, dLng = (b[1] - a[1]) * r;
+      var h = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLng / 2) * Math.sin(dLng / 2);
+      out.push(out[i - 1] + 12742 * Math.asin(Math.min(1, Math.sqrt(h))));
+    }
+    return out;
+  }
+  function pointAtKm(path, along, km, total) {
+    // The profile's km and the line's own length differ a little: scale.
+    var want = total && along[along.length - 1] ? km * along[along.length - 1] / total : km;
+    for (var i = 1; i < along.length; i++) if (along[i] >= want) return path[i];
+    return path[path.length - 1];
+  }
+  function routePlaces(t, rows) {
+    var path = Array.isArray(t.path) ? t.path.filter(function (p) { return Array.isArray(p) && isFinite(p[0]) && isFinite(p[1]); }) : [];
+    if (path.length < 2) return null;
+    var along = kmAlong(path);
+    var prof = Array.isArray(t.elevationProfile) ? t.elevationProfile.filter(function (p) { return p && isFinite(p.km) && isFinite(p.elev); }) : [];
+    var total = prof.length ? prof[prof.length - 1].km : 0;
+    var toneOf = function (re) {
+      var row = rows.filter(function (r) { return re.test(String(r.code || '')); })[0];
+      return row ? (row.tone === 'ok' ? 'ok' : 'cost') : '';
     };
-    return '<svg class="hp-preview-svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' +
-      '<rect width="320" height="180" fill="#E3EBDD"/>' +
-      '<path d="M0 132 C60 96 110 150 170 118 S270 70 320 96 V180 H0Z" fill="#D2DEC9"/>' +
-      '<path d="M0 40 C50 22 96 58 150 36 S250 8 320 30" fill="none" stroke="#C5D3BB" stroke-width="2"/>' +
-      '<path d="M0 70 C70 48 120 92 190 62 S280 40 320 58" fill="none" stroke="#C5D3BB" stroke-width="2"/>' +
-      '<ellipse cx="246" cy="128" rx="34" ry="14" fill="#BFD7DE"/>' +
-      line('M26 150 C60 120 84 132 112 100 S150 60 186 70', good) +
-      line('M150 150 C176 128 204 140 226 112 S262 84 296 92', fair) +
-      line('M40 44 C70 30 96 52 126 36', poor) +
-      line('M214 36 C236 22 262 44 290 26', good) +
-    '</svg>';
+    var places = [{ kind: 'start', at: path[0], label: tx('Start'), tone: '' }];
+    if (prof.length > 2) {
+      var top = prof.reduce(function (a, b) { return b.elev > a.elev ? b : a; });
+      var steep = null;
+      for (var i = 1; i < prof.length; i++) {
+        var run = prof[i].km - prof[i - 1].km;
+        if (run <= 0) continue;
+        var grade = (prof[i].elev - prof[i - 1].elev) / (run * 10);
+        if (!steep || grade > steep.grade) steep = { grade: grade, km: (prof[i].km + prof[i - 1].km) / 2 };
+      }
+      if (steep && steep.grade >= 8) {
+        places.push({ kind: 'steep', at: pointAtKm(path, along, steep.km, total), tone: toneOf(/ascent|steep|grade/),
+          label: tx('Steepest stretch · {pct}%', { pct: Math.round(steep.grade) }) });
+      }
+      if (top.km > 0.2 && total - top.km > 0.2) {
+        places.push({ kind: 'top', at: pointAtKm(path, along, top.km, total), tone: '',
+          label: tx('Highest point · {m} m', { m: num(Math.round(top.elev)) }) });
+      }
+    }
+    (Array.isArray(t.waterSources) ? t.waterSources : []).filter(function (w) { return w && isFinite(w.lat) && isFinite(w.lng); }).slice(0, 2).forEach(function (w) {
+      places.push({ kind: 'water', at: [w.lat, w.lng], tone: toneOf(/water/) || 'ok', label: tx('Water') });
+    });
+    return { path: path, places: places };
+  }
+  function routeSvg(route) {
+    var W = 600, H = 380, pad = 46;
+    var lats = route.path.map(function (p) { return p[0]; }).concat(route.places.map(function (p) { return p.at[0]; }));
+    var lngs = route.path.map(function (p) { return p[1]; }).concat(route.places.map(function (p) { return p.at[1]; }));
+    var minLat = Math.min.apply(null, lats), maxLat = Math.max.apply(null, lats);
+    var minLng = Math.min.apply(null, lngs), maxLng = Math.max.apply(null, lngs);
+    var k = Math.cos((minLat + maxLat) / 2 * Math.PI / 180);
+    var spanX = Math.max((maxLng - minLng) * k, 1e-6), spanY = Math.max(maxLat - minLat, 1e-6);
+    var scale = Math.min((W - pad * 2) / spanX, (H - pad * 2) / spanY);
+    var ox = (W - spanX * scale) / 2, oy = (H - spanY * scale) / 2;
+    var xy = function (p) { return [ox + (p[1] - minLng) * k * scale, oy + (maxLat - p[0]) * scale]; };
+    var d = route.path.map(function (p, i) { var q = xy(p); return (i ? 'L' : 'M') + q[0].toFixed(1) + ' ' + q[1].toFixed(1); }).join('');
+    var c = (window.ORMAMapStyle && window.ORMAMapStyle.MATCH_COLOURS) || {};
+    var colour = { ok: c.good || '#4A7856', cost: c.poor || '#9C3A25', '': '#27352B' };
+    var marks = route.places.map(function (p) {
+      var q = xy(p.at);
+      var left = q[0] > W * 0.6;
+      var w = Math.min(230, 16 + p.label.length * 7.4);
+      var bx = left ? q[0] - 16 - w : q[0] + 16;
+      bx = Math.max(4, Math.min(W - w - 4, bx));
+      var sign = p.kind === 'start' ? 'S' : p.tone === 'cost' ? '−' : p.tone === 'ok' ? '+' : '▲';
+      return '<g class="hp-route-mark hp-route-mark--' + p.kind + '">' +
+        '<rect x="' + bx.toFixed(1) + '" y="' + (q[1] - 13).toFixed(1) + '" width="' + w.toFixed(1) + '" height="26" rx="8" fill="#fff" opacity=".95"/>' +
+        '<text x="' + (bx + 8).toFixed(1) + '" y="' + (q[1] + 4.5).toFixed(1) + '">' + esc(p.label) + '</text>' +
+        '<circle cx="' + q[0].toFixed(1) + '" cy="' + q[1].toFixed(1) + '" r="11" fill="' + colour[p.tone] + '" stroke="#fff" stroke-width="3"/>' +
+        '<text class="hp-route-sign" x="' + q[0].toFixed(1) + '" y="' + (q[1] + 4.5).toFixed(1) + '" text-anchor="middle">' + sign + '</text></g>';
+    }).join('');
+    var contours = [0, 1, 2, 3, 4, 5, 6].map(function (i) {
+      var y = 30 + i * 55;
+      return '<path d="M-10 ' + y + ' C150 ' + (y - 24) + ' 260 ' + (y + 26) + ' 380 ' + (y - 6) + ' S560 ' + (y - 30) + ' 620 ' + (y - 8) + '"/>';
+    }).join('');
+    return '<svg class="hp-route-svg" viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="xMidYMid meet" role="img" aria-label="' + esc(tx('The walk’s route with the places that change its score')) + '">' +
+      '<g fill="none" stroke="#C9D4BE" stroke-width="1.2">' + contours + '</g>' +
+      '<path d="' + d + '" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>' +
+      '<path d="' + d + '" fill="none" stroke="#9C3A25" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>' +
+      marks + '</svg>';
+  }
+  var routeWalkCache = null;
+  function routeWalk() {
+    var collection = weeklyCollection();
+    var catalogue = window.DoloPawsCollections;
+    var cacheKey = (collection && collection.id) + '|' + (state.custom ? 'custom' : '');
+    if (routeWalkCache && routeWalkCache.key === cacheKey) return routeWalkCache.walk;
+    var pool = collection && catalogue && typeof catalogue.trailsFor === 'function' ? catalogue.trailsFor(collection, trails) : [];
+    var best = null;
+    pool.filter(function (t) { return Array.isArray(t.path) && t.path.length > 1; }).slice(0, 16).forEach(function (t) {
+      var scores = routeDogs().map(function (k) { return withDog(k, function () { return scoreOf(t); }); });
+      var spread = Math.max.apply(null, scores) - Math.min.apply(null, scores);
+      var mine = withDog(state.dog, function () { return scoreOf(t); });
+      if (!best || spread > best.spread || (spread === best.spread && mine > best.mine)) best = { t: t, spread: spread, mine: mine };
+    });
+    var walk = best ? { t: best.t } : null;
+    routeWalkCache = { key: cacheKey, walk: walk };
+    return walk;
   }
   function previewHtml(walks) {
-    var walk = previewWalk(walks);
+    var key = routeDog && routeDogs().indexOf(routeDog) !== -1 ? routeDog : state.dog;
+    // The same walk for every dog, so the switch compares like with like:
+    // the walk of the week's collection whose score differs most between the
+    // dogs, so switching shows something (an easy walk suits every dog).
+    var base = routeWalk() || previewWalk(walks);
+    if (!base) return '';
+    var walk = withDog(key, function () {
+      var v = verdictOf(base.t);
+      return v && v.label ? { t: base.t, verdict: v, rows: fitRows(v) } : (base.verdict ? base : null);
+    });
     if (!walk) return '';
-    var own = state.dog === 'custom' && state.custom;
-    var name = own ? state.custom.meta.name : '';
-    var named = !!name && [yourDog(), 'Your dog', 'Il tuo cane'].indexOf(name) === -1;
-    var title = named ? tx('See how a walk fits {name}', { name: name }) : tx('See how a walk fits your dog');
-    var shared = window.OrmaMatchVerdict;
-    var key = shared ? ['strong-option', 'possible-with-cautions', 'not-recommended'].map(function (category, i) {
-      return '<span class="hp-preview-key" data-fit="' + ['good', 'fair', 'poor'][i] + '"><i></i>' + esc(shared.categoryLabel(category, window.t)) + '</span>';
-    }).join('') : '';
-    var who = subjectLabel();
-    who = who.charAt(0).toLowerCase() + who.slice(1);
-    var pct = typeof walk.verdict.score === 'number' && isFinite(walk.verdict.score) ? ' · ' + Math.round(walk.verdict.score) + '%' : '';
+    var route = routePlaces(walk.t, walk.rows);
+    var title = state.dog === 'custom' && state.custom
+      ? tx('How a walk fits {name}', { name: state.custom.meta.name })
+      : tx('How a walk fits your dog');
+    var pct = typeof walk.verdict.score === 'number' && isFinite(walk.verdict.score) ? Math.round(walk.verdict.score) + '%' : '';
+    var dogs = routeDogs().map(function (k) {
+      var on = k === key;
+      var sub = k === 'custom' ? '' : (PRESETS[k] || {}).sub || '';
+      return '<button type="button" class="hp-route-dog" data-action="route-dog" data-dog="' + esc(k) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
+        esc(routeDogName(k)) + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</button>';
+    }).join('');
     var rows = walk.rows.map(function (r) {
       var ok = r.tone === 'ok';
       return '<li class="hp-fit hp-fit--' + (ok ? 'ok' : 'cost') + '"><b>' + esc(r.topic) + '</b>' +
         (ok && r.detail ? '<span>' + esc(r.detail) + '</span>' : '<span></span>') + '<em>' + esc(r.status) + '</em></li>';
     }).join('');
-    return '<section class="hp-preview" aria-labelledby="hpPreviewTitle">' +
-      '<h2 class="hp-feat-h2" id="hpPreviewTitle">' + esc(title) + '</h2>' +
-      '<div class="hp-preview-card">' +
-        '<a class="hp-preview-map" href="browse-trails.html#map">' + previewMapSvg() +
-          '<span class="hp-preview-keys">' + key + '</span>' +
-          '<span class="hp-preview-go">' + esc(tx('See the map →')) + '</span></a>' +
-        '<a class="hp-preview-walk" href="' + esc(trailHref(walk.t)) + '">' +
-          '<span class="hp-preview-name">' + esc(trailDisplayName(walk.t)) + '</span>' +
+    return '<section class="hp-preview hp-route" id="hpRoute" aria-labelledby="hpPreviewTitle">' +
+      '<div class="hp-coll-head"><h2 class="hp-feat-h2" id="hpPreviewTitle">' + esc(title) + '</h2>' +
+        '<a class="hp-how-link hp-ideas-all" href="browse-trails.html#map">' + esc(tx('Open the full map →')) + '</a></div>' +
+      '<p class="hp-route-lede">' + esc(tx('Pick a dog: the same walk scores differently. The marks show where things happen on the route.')) + '</p>' +
+      '<div class="hp-route-dogs" role="group" aria-label="' + esc(tx('Score it for')) + '"><span>' + esc(tx('Score it for')) + '</span>' + dogs + '</div>' +
+      '<div class="hp-preview-card hp-route-card">' +
+        '<a class="hp-preview-map hp-route-map" href="' + esc(trailHref(walk.t)) + '">' + (route ? routeSvg(route) : '') + '</a>' +
+        (route ? '<ul class="hp-route-key">' + route.places.map(function (p) {
+          return '<li class="hp-route-key--' + esc(p.tone || 'plain') + '"><i>' + (p.kind === 'start' ? 'S' : p.tone === 'cost' ? '\u2212' : p.tone === 'ok' ? '+' : '\u25B2') + '</i>' + esc(p.label) + '</li>';
+        }).join('') + '</ul>' : '') +
+        '<div class="hp-preview-walk hp-route-side">' +
           '<span class="hp-preview-meta">' + esc(cardMetaLine(walk.t)) + '</span>' +
-          '<span class="hp-preview-verdict hp-preview-verdict--' + esc(walk.verdict.tone) + '">' + esc(walk.verdict.label) + pct + ' <small>' + esc(who) + '</small></span>' +
-          (rows ? '<ul class="hp-fits">' + rows + '</ul>' : '') +
-          '<span class="hp-preview-go">' + esc(tx('Open this walk →')) + '</span></a>' +
+          '<span class="hp-preview-name">' + esc(trailDisplayName(walk.t)) + '</span>' +
+          '<span class="hp-route-score"><b class="hp-route-pct hp-route-pct--' + esc(walk.verdict.tone) + '">' + esc(pct) + '</b>' +
+            '<span class="hp-preview-verdict hp-preview-verdict--' + esc(walk.verdict.tone) + '">' + esc(walk.verdict.label) + ' <small>' + esc(tx('for {name}', { name: routeDogSubject(key) })) + '</small></span></span>' +
+          (rows ? '<span class="hp-route-kick">' + esc(tx('What made this score')) + '</span><ul class="hp-fits">' + rows + '</ul>' : '') +
+          '<span class="hp-route-go"><a class="hp-route-open" href="' + esc(trailHref(walk.t)) + '">' + esc(tx('Open this walk →')) + '</a>' +
+          '<a class="hp-how-link" href="how-scoring-works.html">' + esc(tx('How ORMA scores a walk →')) + '</a></span>' +
+        '</div>' +
       '</div>' +
-      '<a class="hp-how-link" href="how-scoring-works.html">' + esc(tx('How ORMA scores a walk →')) + '</a>' +
     '</section>';
   }
 
@@ -873,8 +1016,10 @@
             '<div class="hp-coll-head"><div>' +
               '<div class="hp-kick hp-kick-left">' + esc(seasonChips.label || tx('Ideas')) + '</div>' +
               '<h2 class="hp-feat-h2" id="hpIdeasTitle">' + esc(tx('Ideas for this week')) + '</h2></div>' +
-              '<a class="hp-how-link hp-ideas-all" href="collections.html">' + esc(tx('All collections →')) + '</a></div>' +
-            '<div class="hp-ideas-grid' + (ideas[0] && ideas[0].wide ? ' hp-ideas-grid--lead' : '') + '">' + ideas.map(ideaHtml).join('') + '</div>' +
+              '<span class="hp-ideas-tools"><a class="hp-how-link hp-ideas-all" href="collections.html">' + esc(tx('All collections →')) + '</a>' +
+              '<span class="hp-rail-arrows"><button type="button" class="hp-rail-btn" data-action="ideas-prev" aria-label="' + esc(tx('Previous ideas')) + '">‹</button>' +
+              '<button type="button" class="hp-rail-btn" data-action="ideas-next" aria-label="' + esc(tx('More ideas')) + '">›</button></span></span></div>' +
+            '<div class="hp-ideas-grid hp-ideas-rail' + (ideas[0] && ideas[0].wide ? ' hp-ideas-grid--lead' : '') + '" id="hpIdeasRail">' + ideas.map(ideaHtml).join('') + '</div>' +
           '</section>'
         : '';
       // Ideas, then the preview. White is only for what can be tapped: the
@@ -1259,6 +1404,21 @@
       var act = e.target.closest('[data-action]');
       if (!act) return;
       var a = act.getAttribute('data-action');
+      if (a === 'route-dog') {
+        routeDog = act.getAttribute('data-dog') || '';
+        var section = document.getElementById('hpRoute');
+        if (section) {
+          section.outerHTML = previewHtml(featured(weeklyCollection()));
+          var again = document.querySelector('#hpRoute [data-dog="' + routeDog + '"]');
+          if (again) again.focus({ preventScroll: true });
+        }
+        return;
+      }
+      if (a === 'ideas-prev' || a === 'ideas-next') {
+        var rail = document.getElementById('hpIdeasRail');
+        if (rail) rail.scrollBy({ left: (a === 'ideas-next' ? 1 : -1) * rail.clientWidth * 0.8, behavior: 'smooth' });
+        return;
+      }
       if (a === 'clear') {
         state.query = ''; state.searched = false; state.focused = false;
         resetFilters();

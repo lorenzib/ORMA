@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "spitzingsee-barrierefreier-wanderweg",
+  "distanceKm": 2.8,
+  "ascentM": 18,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1084
+    },
+    {
+      "km": 0.2,
+      "elev": 1108
+    },
+    {
+      "km": 0.4,
+      "elev": 1084
+    },
+    {
+      "km": 0.6,
+      "elev": 1084
+    },
+    {
+      "km": 0.9,
+      "elev": 1084
+    },
+    {
+      "km": 1.1,
+      "elev": 1123
+    },
+    {
+      "km": 1.3,
+      "elev": 1128
+    },
+    {
+      "km": 1.5,
+      "elev": 1097
+    },
+    {
+      "km": 1.7,
+      "elev": 1088
+    },
+    {
+      "km": 1.9,
+      "elev": 1092
+    },
+    {
+      "km": 2.1,
+      "elev": 1114
+    },
+    {
+      "km": 2.4,
+      "elev": 1122
+    },
+    {
+      "km": 2.6,
+      "elev": 1084
+    },
+    {
+      "km": 2.8,
+      "elev": 1084
+    }
+  ]
+}

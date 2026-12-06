@@ -1,20 +1,23 @@
 // Bavaria batch 2 (queue rows 72 Naturpark Ammergauer Alpen, 82 Tourist Info Aschau im Chiemgau and 94
-// Zugspitz Region, all on Outdooractive; owner, 4 Dec 2026: "Yes, Bavarian Alps"). Five walks. Two are good
+// Zugspitz Region, all on Outdooractive; owner, 4 Dec 2026: "Yes, Bavarian Alps"). Three walks. Two are good
 // all winter: the Bärnsee nature trail near Aschau, which the board prepares in winter and lists from
 // November to April, and the Bankerlweg bench path above Aschau, which the board lists for every month and
-// packs down in winter. Three are summer mountain walks in the Ammergau Alps (mountain walks and quieter
-// walks first, owner, 5 Dec 2026): the Hörnle-Alm loop from Kappel in Unterammergau, the Hörnle alpine
-// round from Bad Kohlgrub on its quiet descent, and the Hohe Bleick from Unternogg, out and back.
+// packs down in winter. One is a summer mountain walk in the Ammergau Alps (mountain walks and quieter
+// walks first, owner, 5 Dec 2026): the Hohe Bleick from Unternogg, out and back.
+// Held, owner 6 Dec 2026: the Hörnle-Alm loop from Unterammergau and the Hörnle alpine round from Bad
+// Kohlgrub cross Bad Kohlgrub, whose dog order is only readable via the Internet Archive; wait for the live
+// commune page. Archived copies don't count as a dog-rule source (RULES.md).
 // Walks stay mostly in nature (owner, 5 Dec 2026, with the rule that village and resort lanes count even
 // under the half-the-walk limit): the Aschau bench path from Hohenaschau (47% village streets), the Prien
 // walk to the Schossrinn falls, the Hammerbach–Zellgraben loop, the Altherrenweg in Oberammergau, the
 // gorge trail in Bad Kohlgrub and the Waldlehrpfad in Ettal are held for it; the Kolbensattelhütte walk
-// is held as a ski-area and Alpine Coaster walk.
+// is held as a ski-area and Alpine Coaster walk. The seven Naturpark winter walks whose pages mention
+// snowshoes in a rental line are held (owner, 6 Dec 2026: any snowshoe mention holds).
 // The German standard (docs/editorial/germany-sources-and-dog-rules.md, owner-approved 4 December 2026)
 // applies: the commune's own rule first, then the reserve's Verordnung, then ORMA's lead on every
 // Bavarian walk and the hunting-law warning, which scripts/board-batch.js adds. Every commune's dog
 // Verordnung and its maps were read before building (owner, 4 Dec 2026); the Bärnsee orders were read
-// before building the Bärnsee walk. Screen notes are in the shared notes (bavaria-2).
+// before building the Bärnsee walk.
 // The spec node scripts/board-batch.js builds from; scouting/BATCH.md explains every field.
 'use strict';
 
@@ -22,7 +25,6 @@ const img = file => ({ local: file, src: `bavaria-2/img/${file}` });
 const BYSA4 = { licence: 'CC BY-SA 4.0', licenceUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' };
 const BY4 = { licence: 'CC BY 4.0', licenceUrl: 'https://creativecommons.org/licenses/by/4.0/' };
 const CC0 = { licence: 'CC0 1.0', licenceUrl: 'https://creativecommons.org/publicdomain/zero/1.0/' };
-const MLY = { platform: 'mapillary', ...BYSA4 };
 
 const NAP = {
   portal: 'the Naturpark Ammergauer Alpen on Outdooractive',
@@ -55,14 +57,10 @@ const LFU = 'LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftssc
 const ASCHAU_RULE = 'Gemeinde Aschau im Chiemgau (gemeinde-aschau.de, Ortsrecht): no dog Verordnung, only the dog-tax Satzung';
 const BAERNSEE_LSG = 'Landkreis Rosenheim, Kreisverordnung über die Inschutznahme des Bärnsees und seiner Umgebung als Landschaftsschutzgebiet of 3 November 1966, as amended 8 December 1976 (landkreis-rosenheim.de, Landschaftsschutzgebiete, “6 Bärnsee und Umgebung”): it bans changes that harm nature or the landscape and sets no dog rule';
 const BAERNSEE_VO = 'Landratsamt Rosenheim, Verordnung zur Beschränkung des Gemeingebrauchs und des Betretungsrechts am Bärnsee of 25 May 1988, with its map (Amtsblatt für den Landkreis Rosenheim Nr. 9, 27 May 1988; landkreis-rosenheim.de): no bathing or boating in the Bärnsee, and no walking off the marked path on the plots round the lake; it sets no dog rule';
-const UNTERAMMERGAU_RULE = 'Gemeinde Unterammergau, Verordnung über das Halten von Hunden of 8 July 2021, with its plan (gemeinde-unterammergau.de, Ortsrecht, Verordnungen; plan read 5 December 2026): large dogs on a lead of at most 3 m on public paths, with a free-running area in the valley marked on the plan; no area closed to dogs';
-const BAD_KOHLGRUB_RULE = 'Gemeinde Bad Kohlgrub, Verordnung über das Halten von Hunden (2015, first amendment of 16 June 2015), with its plans (gemeinde-bad-kohlgrub.de; read from the Internet Archive copy of 21 May 2026, the commune’s site being down on 5 December 2026): dogs on a lead inside the villages, and large dogs on a lead in the Hörnle area (red plan), below Großenast (blue) and at Steigrain and Jägerhaus (yellow); no area closed to dogs';
 const SAULGRUB_RULE = 'Gemeinde Saulgrub, Verordnung über das Halten von Hunden of 1 June 2018, with its maps (gemeinde-saulgrub.de, Ortsrecht; maps read 5 December 2026): dogs on a lead inside the villages, and large dogs on a lead in five mapped zones, among them the Hörnle and Wurmansau; no area closed to dogs';
 const WILDSTEIG_RULE = 'Gemeinde Wildsteig (Verwaltungsgemeinschaft Steingaden, vg-steingaden.de, Satzungen Wildsteig, read 6 December 2026): no dog Verordnung in its list of ordinances, only the dog-tax Satzung';
 const NSG_AMMERGEBIRGE = 'Verordnung über das Naturschutzgebiet „Ammergebirge“ of 19 June 1986 (GVBl. S. 163), amended 8 March 2001, § 4 Abs. 2 Nr. 8 (gesetze-bayern.de): no dog may run free anywhere in the reserve, all year';
 
-const PASTURE = 'Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away';
-const PASTURE_IT = 'D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati';
 
 const walks = [
   {
@@ -227,164 +225,6 @@ const walks = [
     },
   },
   {
-    id: 'unterammergau-hoernle-alm',
-    oaId: '21502328',
-    name: 'From Kappel in Unterammergau to the Hörnle-Alm and over the Zeitberg',
-    slug: 'hoernle-alm-unterammergau',
-    gloss: 'a loop from the Kappel car park in Unterammergau up the meditation path to the Hörnle-Alm, over the Mittleres Hörnle and the Zeitberg, and back down to Kappel',
-    pageName: 'Wanderung – Hörnle-Alm Unterammergau',
-    quote: 'Media · Distanza 12,1 km · Durata 5:11 h · Salita 693 m · Discesa 693 m · “Una bella e panoramica escursione sulla montagna Hörnle da Unterammergau.”',
-    loop: true,
-    // Board months April to November; April dropped because the way over the Mittleres Hörnle is closed
-    // until 30 April (the board's own notice).
-    season: BOARD_MONTHS([5, 6, 7, 8, 9, 10, 11], 'Naturpark Ammergauer Alpen', 'Wanderung – Hörnle-Alm Unterammergau', '21502328', 'the board lists April to November and closes the way over the Mittleres Hörnle from 15 December to 30 April, so ORMA starts in May'),
-    area: 'Unterammergau – Kappel – Hörnle (Ammergau Alps)',
-    km1: 12.1,
-    distance: 12.1,
-    elevation: 693,
-    hours: '5.17',
-    comment: 'Communes: Unterammergau (2021 Verordnung with plan, read: large dogs on a lead of at most 3 m on public paths), Bad Kohlgrub (2015 Verordnung with plans, read: large dogs on a lead in the Hörnle area) and Saulgrub (2018 Verordnung with maps, read: large dogs on a lead in the Hörnle zone); none closes an area to dogs. Protected areas: 17% in the FFH site “Ammertaler Wiesmahdhänge” (no dog rule); no Naturschutzgebiet or Landschaftsschutzgebiet (LfU Bayern layers). The board closes the way over the Mittleres Hörnle from 15 December to 30 April (protected area): season May to November. Roads: 100 m of the Kappel lane at the start; the rest forest road (8.8 km) and path. No built-up land on the line (OSM landuse). OSM marks 3.0 km as mountain path (T2) over the Mittleres Hörnle and the Zeitberg, the rest T1; the board grades it Media. Built on the board’s own line, 12.1 km drawn against 12.1 km published.',
-    startLabel: 'Hikers’ car park Kappel, Unterammergau',
-    guidance: {
-      mode: 'landmarks',
-      start: 'Start at the hikers’ car park at Kappel in Unterammergau (Unterammergau station on the Murnau–Oberammergau line and the bus stop at the town hall are nearby; the larger Breitenau car park is the alternative), where the Naturpark Ammergauer Alpen starts the walk.',
-      sequence: 'From Kappel follow the meditation path of the Ammergau Alps, with its steles, up through the meadows and the forest to the Hörnle-Alm. From the alm go on over the Mittleres Hörnle on the mountain path and on to the Zeitberg, then down on the forest road and paths back to Kappel.',
-      switches: 'The meditation path from Kappel up to the Hörnle-Alm; over the Mittleres Hörnle; on to the Zeitberg; down back to Kappel.',
-    },
-    routeNumbers: 'From the Kappel car park in Unterammergau along the meditation path to the Hörnle-Alm, over the Mittleres Hörnle and the Zeitberg, and back down to the start, as the Naturpark Ammergauer Alpen describes it.',
-    shapeNote: 'One loop from Kappel over the Hörnle-Alm, the Mittleres Hörnle and the Zeitberg, as the board draws it.',
-    elevationText: 'Official: 12.1 km, 693 m of climb, 5:11 h (Naturpark Ammergauer Alpen), between 840 m and 1,492 m. The line ORMA drew from the board’s own measures 12.1 km.',
-    photo: {
-      ...MLY, ...img('unterammergau-kappel-meadows.jpg'),
-      key: '119623910692150',
-      creator: 'msdess',
-      date: '20 April 2022',
-      distance: 2,
-      credit: 'The gravel track over the meadows near Kappel, with hay barns and the Ammergau Alps, in spring',
-      alt: 'A gravel track curves through green meadows past two wooden hay barns, with spruce woods and blue mountain ridges with a little snow under a clear sky',
-    },
-    shade: 30,
-    heat: 'moderate',
-    hazards: [
-      'Over the Mittleres Hörnle and the Zeitberg the way is a mountain path (T2): sturdy shoes, and take it slowly with your dog',
-      'From 15 December to 30 April the way over the Mittleres Hörnle is closed for wildlife: don’t walk this loop then',
-      PASTURE,
-    ],
-    terrainType: 'Forest road, mountain path and alm meadows',
-    shadeDesc: 'Partly shaded: the forest roads on the lower slopes are in forest; the meadows, the alm and the summits are open.',
-    terrainDesc: 'A panoramic loop from the meadows of Kappel in the Ammer valley up the meditation path to the Hörnle-Alm, then over the Mittleres Hörnle and the Zeitberg on the northern edge of the Ammergau Alps, with views over the Alpine foothills, and back down to Unterammergau.',
-    waterDesc: 'The Hörnle-Alm on the way and the Alpenverein’s Hörnle hut nearby serve food when they are open. Bring water and a bowl.',
-    dogNotes: 'Unterammergau puts large dogs on a lead of at most 3 m on public paths; Bad Kohlgrub and Saulgrub put large dogs on a lead in the Hörnle area; no commune closes an area to dogs',
-    tips: 'Start at the Kappel car park in Unterammergau, near the station: about 12.1 km with 693 m of climb, about 5 h 10. The board lists the walk from April to November, but the way over the Mittleres Hörnle is closed until 30 April, so walk it from May.',
-    desc: 'A loop from Unterammergau up the meditation path to the Hörnle-Alm and over the Mittleres Hörnle and the Zeitberg, with views over the Alpine foothills. 12.1 km, about 5 h 10.',
-    sources: [UNTERAMMERGAU_RULE, BAD_KOHLGRUB_RULE, SAULGRUB_RULE, LFU, BAYJG],
-    links: [],
-    line: { km: 12.1, ascent: 693, time: '5:11' },
-    source: NAP,
-    itName: 'Da Kappel a Unterammergau alla Hörnle-Alm e sullo Zeitberg',
-    it: {
-      gloss: 'un anello dal parcheggio di Kappel a Unterammergau su per il sentiero della meditazione fino alla Hörnle-Alm, sul Mittleres Hörnle e sullo Zeitberg, e ritorno a Kappel',
-      desc: 'Un anello da Unterammergau su per il sentiero della meditazione fino alla Hörnle-Alm e sul Mittleres Hörnle e lo Zeitberg, con vista sulle Prealpi. 12,1 km, circa 5 h 10.',
-      tips: 'Parti dal parcheggio di Kappel a Unterammergau, vicino alla stazione: circa 12,1 km con 693 m di dislivello, circa 5 h 10. L’ente indica l’escursione da aprile a novembre, ma il passaggio sul Mittleres Hörnle è chiuso fino al 30 aprile: percorrila da maggio.',
-      terrainType: 'Strada forestale, sentiero di montagna e prati di malga',
-      shadeDesc: 'In parte all’ombra: le strade forestali sui pendii bassi sono nel bosco; i prati, la malga e le cime sono aperti.',
-      terrainDesc: 'Un anello panoramico dai prati di Kappel nella valle dell’Ammer su per il sentiero della meditazione fino alla Hörnle-Alm, poi sul Mittleres Hörnle e lo Zeitberg al margine nord delle Alpi dell’Ammergau, con vista sulle Prealpi, e ritorno a Unterammergau.',
-      waterDesc: 'Lungo il percorso la Hörnle-Alm e, nelle vicinanze, il rifugio Hörnle dell’Alpenverein servono da mangiare quando sono aperti. Porta acqua e una ciotola.',
-      dogNotes: 'Unterammergau impone il guinzaglio di al massimo 3 m ai cani di grossa taglia sui sentieri pubblici; Bad Kohlgrub e Saulgrub impongono il guinzaglio ai cani di grossa taglia nella zona dello Hörnle; nessun comune vieta zone ai cani',
-      startLabel: 'Parcheggio escursionisti Kappel, Unterammergau',
-      alt: 'Una strada sterrata curva tra prati verdi oltre due fienili di legno, con boschi di abeti e creste di montagne azzurre con un po’ di neve sotto un cielo sereno',
-      credit: 'La strada sterrata sui prati vicino a Kappel, con i fienili e le Alpi dell’Ammergau, in primavera',
-      start: 'Parti dal parcheggio escursionisti di Kappel a Unterammergau (vicino alla stazione di Unterammergau sulla linea Murnau–Oberammergau e alla fermata dell’autobus al municipio; l’alternativa più grande è il parcheggio Breitenau), dove il Naturpark Ammergauer Alpen fa partire l’escursione.',
-      sequence: 'Da Kappel segui il sentiero della meditazione delle Alpi dell’Ammergau, con le sue stele, su per i prati e il bosco fino alla Hörnle-Alm. Dalla malga prosegui sul Mittleres Hörnle per il sentiero di montagna e fino allo Zeitberg, poi scendi per la strada forestale e i sentieri fino a Kappel.',
-      switches: 'Il sentiero della meditazione da Kappel alla Hörnle-Alm; sul Mittleres Hörnle; fino allo Zeitberg; discesa fino a Kappel.',
-      hazards: [
-        'Sul Mittleres Hörnle e sullo Zeitberg il percorso è un sentiero di montagna (T2): scarpe robuste, e procedi con calma con il cane',
-        'Dal 15 dicembre al 30 aprile il passaggio sul Mittleres Hörnle è chiuso per la fauna: non percorrere questo anello in quel periodo',
-        PASTURE_IT,
-      ],
-    },
-  },
-  {
-    id: 'bad-kohlgrub-hoernle-alpine-round',
-    oaId: '802042069',
-    name: 'The Hörnle alpine round from Bad Kohlgrub',
-    slug: 'hoernle-alpenrunde-bad-kohlgrub',
-    gloss: 'a loop from the Hörnlebahn car park in Bad Kohlgrub on the waymarked alpine round, up the gravel path beside the cable car to the Hörnle hut and the Hörnle summits, down from the Hinteres Hörnle on grassy and narrow paths across the Rißgraben, and back on the rural path to the car park',
-    pageName: 'Themenweg – Alpenrunde',
-    quote: 'Media · Distanza 11,8 km · Durata 4:45 h · Salita 807 m · Discesa 806 m · “Inoltre, con la discesa poco frequentata, si ha la possibilità di scoprire il Hörnle lontano dal trambusto.”',
-    loop: true,
-    season: BOARD_MONTHS([5, 6, 7, 8, 9, 10], 'Naturpark Ammergauer Alpen', 'Themenweg – Alpenrunde', '802042069'),
-    area: 'Bad Kohlgrub – Hörnle (Ammergau Alps)',
-    km1: 11.8,
-    distance: 11.8,
-    elevation: 807,
-    hours: '4.75',
-    comment: 'Commune: Bad Kohlgrub (2015 Verordnung with plans, read from the Internet Archive copy: large dogs on a lead in the Hörnle area; no area closed to dogs). Protected areas: 13% in the FFH site “Bergsturzgebiet Im Gsott” (no dog rule); no Naturschutzgebiet or Landschaftsschutzgebiet (LfU Bayern layers). Roads: 640 m of the Hörnle access road above the car park and 80 m of residential lanes; the rest forest road and path; no built-up land on the line (OSM landuse). OSM marks 4.4 km as mountain path (T2) on the descent from the Hinteres Hörnle, the rest T1; the board asks for sturdy shoes and sure footing on the descent. The Hörnlebahn cable car is an optional way up and not part of the walk, which climbs on foot from the car park. Summer walk (board May–October); the line starts by the sled run, which is not used in summer. Built on the board’s own line, 12.2 km drawn against 11.8 km published.',
-    startLabel: 'Hörnlebahn car park, Bad Kohlgrub',
-    guidance: {
-      mode: 'landmarks',
-      start: 'Start at the car park of the Hörnlebahn in Bad Kohlgrub, about 20 minutes on foot from Bad Kohlgrub Kurhaus station (request stop, Murnau–Oberammergau line), where the Naturpark Ammergauer Alpen starts the walk.',
-      sequence: 'Follow the purple waymarks with cow heads up the mountain: a wide, well-kept gravel path winds beside the cable car straight to the Hörnle hut. Behind the hut the way rises gently to the Hörnle summits; the board recommends the highest, the Hinteres Hörnle (1,548 m), for its view. At the Hinteres Hörnle turn onto a grassy path and leave the gravel for narrow walking paths: follow the intermediate signposts across the meadow, always heading for the nearest one. Go down through a clearing into the forest; the narrow path reaches a forest road for about 180 m, then turn left onto a walking path and cross the Rißgraben. Follow the waymarked rural path towards Bad Kohlgrub back to the car park.',
-      switches: 'Purple cow-head waymarks up the gravel path to the Hörnle hut; up to the Hörnle summits; at the Hinteres Hörnle onto the grassy path, from signpost to signpost across the meadow; down into the forest; 180 m of forest road, then left across the Rißgraben; the rural path back to the car park.',
-    },
-    routeNumbers: 'The Alpenrunde of the Naturpark Ammergauer Alpen with its purple cow-head waymarks: from the Hörnlebahn car park up to the Hörnle hut and the Hinteres Hörnle, down the quiet grassy and narrow paths across the Rißgraben, and back to Bad Kohlgrub, as the board describes it.',
-    shapeNote: 'One loop from Bad Kohlgrub over the Hörnle, up by the cable car and down by the quiet descent, as the board draws it.',
-    elevationText: 'Official: 11.8 km, 807 m of climb, 4:45 h (Naturpark Ammergauer Alpen), between 851 m and 1,544 m. The line ORMA drew from the board’s own measures 12.2 km.',
-    photo: {
-      platform: 'commons',
-      file: 'Luftbild-Panorama vom Hinteren Hörnle.jpg',
-      ...img('bad-kohlgrub-hinteres-hoernle-aerial.jpg'),
-      creator: 'Stefan V. Baumgartner',
-      ...BYSA4,
-      date: '6 June 2022',
-      distance: 44,
-      credit: 'The Hinteres Hörnle and its summit path from the air, shortly before sunset in June (cropped from the panorama)',
-      alt: 'An aerial view of a grassy summit with a cross and a winding path, between spruce forests, with rows of wooded and rocky mountains under a soft evening sky',
-    },
-    shade: 30,
-    heat: 'moderate',
-    hazards: [
-      'The descent from the Hinteres Hörnle is on narrow mountain paths (T2): the board asks for sturdy shoes and sure footing; take it slowly with your dog',
-      'On the meadow below the Hinteres Hörnle follow the intermediate signposts from one to the next',
-      PASTURE,
-      'The Rißberg on the descent is a landslide slope: stay on the path',
-    ],
-    terrainType: 'Gravel path, alm meadows and narrow mountain path',
-    shadeDesc: 'Partly shaded: the descent and the last stretch are in forest; the climb along the cable car, the alm meadows and the summits are open.',
-    terrainDesc: 'A loop round the Hörnle above Bad Kohlgrub, the northernmost summits of the Ammergau Alps: up a gravel path to the Hörnle hut and the grassy summits, with a view over the Alpine foothills to the Staffelsee and the Ammersee, then down a quiet descent on narrow paths past the Rißberg landslides and back through the forest.',
-    waterDesc: 'The Hörnle hut of the Alpenverein, open most of the year, is on the way up. Bring water and a bowl for the descent.',
-    dogNotes: 'Bad Kohlgrub puts large dogs on a lead in the Hörnle area and dogs on a lead inside its villages; no area is closed to dogs',
-    tips: 'Start at the Hörnlebahn car park in Bad Kohlgrub, 20 minutes from Bad Kohlgrub Kurhaus station: about 11.8 km with 807 m of climb, about 4 h 45. The board lists the walk from May to October. The cable car is an optional way up; the walk climbs on foot.',
-    desc: 'A loop on the Hörnle above Bad Kohlgrub: up beside the cable car to the Hörnle hut and the Hinteres Hörnle, and down a quiet descent on narrow paths. 11.8 km, about 4 h 45.',
-    sources: [BAD_KOHLGRUB_RULE, LFU, BAYJG],
-    links: [],
-    line: { km: 11.8, ascent: 807, time: '4:45' },
-    source: NAP,
-    itName: 'Il giro alpino dello Hörnle da Bad Kohlgrub',
-    it: {
-      gloss: 'un anello dal parcheggio della Hörnlebahn a Bad Kohlgrub sul giro alpino segnato, su per il sentiero di ghiaia accanto alla funivia fino al rifugio Hörnle e alle cime dello Hörnle, giù dallo Hinteres Hörnle per sentieri erbosi e stretti oltre il Rißgraben, e ritorno per il sentiero rurale al parcheggio',
-      desc: 'Un anello sullo Hörnle sopra Bad Kohlgrub: su accanto alla funivia fino al rifugio Hörnle e allo Hinteres Hörnle, e giù per una discesa tranquilla su sentieri stretti. 11,8 km, circa 4 h 45.',
-      tips: 'Parti dal parcheggio della Hörnlebahn a Bad Kohlgrub, a 20 minuti dalla stazione di Bad Kohlgrub Kurhaus: circa 11,8 km con 807 m di dislivello, circa 4 h 45. L’ente indica l’escursione da maggio a ottobre. La funivia è un modo facoltativo per salire; il percorso sale a piedi.',
-      terrainType: 'Sentiero di ghiaia, prati di malga e sentiero di montagna stretto',
-      shadeDesc: 'In parte all’ombra: la discesa e l’ultimo tratto sono nel bosco; la salita lungo la funivia, i prati delle malghe e le cime sono aperti.',
-      terrainDesc: 'Un anello intorno allo Hörnle sopra Bad Kohlgrub, le cime più settentrionali delle Alpi dell’Ammergau: su per un sentiero di ghiaia fino al rifugio Hörnle e alle cime erbose, con vista sulle Prealpi fino allo Staffelsee e all’Ammersee, poi giù per una discesa tranquilla su sentieri stretti oltre le frane del Rißberg e ritorno nel bosco.',
-      waterDesc: 'Il rifugio Hörnle dell’Alpenverein, aperto quasi tutto l’anno, è lungo la salita. Porta acqua e una ciotola per la discesa.',
-      dogNotes: 'Bad Kohlgrub impone il guinzaglio ai cani di grossa taglia nella zona dello Hörnle e a tutti i cani dentro i suoi paesi; nessuna zona è vietata ai cani',
-      startLabel: 'Parcheggio della Hörnlebahn, Bad Kohlgrub',
-      alt: 'Una vista aerea di una cima erbosa con una croce e un sentiero a tornanti, tra boschi di abeti, con file di montagne boscose e rocciose sotto un tenue cielo serale',
-      credit: 'Lo Hinteres Hörnle e il sentiero della cima visti dall’alto, poco prima del tramonto a giugno (ritagliata dal panorama)',
-      start: 'Parti dal parcheggio della Hörnlebahn a Bad Kohlgrub, a circa 20 minuti a piedi dalla stazione di Bad Kohlgrub Kurhaus (fermata a richiesta, linea Murnau–Oberammergau), dove il Naturpark Ammergauer Alpen fa partire l’escursione.',
-      sequence: 'Segui i segnavia viola con le teste di mucca su per la montagna: un sentiero di ghiaia ampio e ben curato sale accanto alla funivia fino al rifugio Hörnle. Dietro il rifugio il percorso sale dolcemente alle cime dello Hörnle; l’ente consiglia la più alta, lo Hinteres Hörnle (1.548 m), per la vista. Allo Hinteres Hörnle prendi un sentiero erboso e lascia la ghiaia per stretti sentieri escursionistici: segui i cartelli intermedi attraverso il prato, puntando sempre al più vicino. Scendi per una radura nel bosco; il sentiero stretto raggiunge una strada forestale per circa 180 m, poi gira a sinistra su un sentiero e attraversa il Rißgraben. Segui il sentiero rurale segnato verso Bad Kohlgrub fino al parcheggio.',
-      switches: 'Segnavia viola con le teste di mucca su per il sentiero di ghiaia fino al rifugio Hörnle; su alle cime dello Hörnle; allo Hinteres Hörnle sul sentiero erboso, di cartello in cartello attraverso il prato; giù nel bosco; 180 m di strada forestale, poi a sinistra oltre il Rißgraben; il sentiero rurale fino al parcheggio.',
-      hazards: [
-        'La discesa dallo Hinteres Hörnle è su stretti sentieri di montagna (T2): l’ente chiede scarpe robuste e passo sicuro; procedi con calma con il cane',
-        'Sul prato sotto lo Hinteres Hörnle segui i cartelli intermedi dall’uno all’altro',
-        PASTURE_IT,
-        'Il Rißberg lungo la discesa è un pendio franoso: resta sul sentiero',
-      ],
-    },
-  },
-  {
     id: 'unternogg-hohe-bleick',
     oaId: '3954427',
     name: 'From Unternogg to the Niederbleick and the Hohe Bleick',
@@ -480,6 +320,6 @@ module.exports = {
     tag: 'tourist board',
     header: () => 'Naturpark Ammergauer Alpen, Tourist Info Aschau im Chiemgau and Zugspitz Region on Outdooractive, screen of queue rows 72, 82 and 94 on 5–6 December 2026; German dog standard of 4 December 2026',
   },
-  countNote: 'with walks in the Ammergau Alps and the Priental (the Bärnsee nature trail and the Bankerlweg near Aschau im Chiemgau, the Hörnle-Alm loop from Unterammergau, the Hörnle alpine round from Bad Kohlgrub, and the Hohe Bleick from Unternogg).',
+  countNote: 'with walks in the Priental and the Ammergau Alps (the Bärnsee nature trail and the Bankerlweg near Aschau im Chiemgau, and the Hohe Bleick from Unternogg).',
   walks,
 };

@@ -95042,343 +95042,476 @@
       startPoint: { lat: 44.499897, lng: 7.178231, label: "The centre of Macra (Bedale) in the Maira valley, where the board’s loop starts" },
       desc: "A sunny loop from Macra in the Maira valley through the hamlets of Langra, Caricatori, Camoglieres and Villar, where cyclamen flower in late summer: about 9 km and 310 m of climb as the Cuneo tourist board lists, about 3 h."
     },
-    'aschau-baernsee-naturerlebnisweg': {
-      // Hand audit: 6 December 2026, verified on arrival (Naturpark Ammergauer Alpen, Tourist Info Aschau im Chiemgau and Zugspitz Region on Outdooractive, screen of queue rows 72, 82 and 94 on 5–6 December 2026; German dog standard of 4 December 2026).
-      // the Tourist Info Aschau im Chiemgau on Outdooractive: “Winterwanderung Bärnsee Naturerlebnisweg”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
-      // Commune: Aschau im Chiemgau (no dog Verordnung, only the dog-tax Satzung). Protected areas: 97% of the line is in the Landschaftsschutzgebiet “Bärnsee und Umgebung” (Kreisverordnung of 1966/1976, read: no dog rule) and 74% in the FFH site Bärnseemoor; the Landratsamt’s Bärnsee order of 1988 (read, with its map) bans bathing and boating and leaving the marked path on the plots by the lake, and sets no dog rule. Roads: none; 1.4 km of farm track (the board counts it as asphalt) and 1.3 km of path, 30 m of service road at the car park. No built-up land on the line (OSM landuse). No ski run or sled run; the board prepares the path itself in winter when there is snow. The board files it as a winter walk (November to April) and says it is pleasant without snow too. Built on the board’s own line, which walks the shore boardwalk out and back.
+    'winter-kreuth-schwarzentenn': {
+      // Hand audit: 4 December 2026, verified on arrival (Alpenregion Tegernsee Schliersee on Outdooractive, screen of queue row 13 on 4 December 2026; German dog standard of 4 December 2026).
+      // the Alpenregion Tegernsee Schliersee on Outdooractive: “Schwarzentenn”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Kreuth (its 2005 Satzung bans dogs only from the Dammweg along the Weißach, off this line; no lead Verordnung). No protected area on the line (LfU Bayern layers: no Naturschutzgebiet, Landschaftsschutzgebiet, FFH or SPA site). Roads: 420 m of the unclassified access road from the car park; the rest the gravel forest road 604, T1. No ski run, sled run or cross-country track along the line (OSM pistes; the Seekarkreuz ski-touring route shares the forest road, which is not a piste). The board files it as a winter walk on a path cleared by machine all the way, out and back on the same road; the narrow path on the other bank of the brook and the onward way to Bad Wiessee are not cleared and are not part of the walk. Year-round under the rule of 4 Dec 2026 (#1891): the line is forest road throughout, on no ski run, not closed in summer, and passes the summer checks; summer months from the board’s Bodenerlebnispfad Schwarzenbachtal (OA 31225728, May–Oct), 83% on this line.
       // The stored line follows the board’s own line, 100% each way.
-      area: "Bärnsee – Höhenberg (Aschau im Chiemgau, Priental)",
-      distance: 2.8,
-      elevation: 1,
-      hours: '0.67',
-      routeShape: 'loop',
-      routeShapeNote: "A short loop with an out-and-back along the lake shore, as the board draws it: 2.8 km, level.",
-      routeNumberGuidance: {
-        "mode": "landmarks",
-        "start": "Start at the car park by the moor bathing place below the Café Pauli at Höhenberg, north of Aschau im Chiemgau, where the Tourist Info Aschau im Chiemgau starts the walk.",
-        "sequence": "Follow the nature trail with its information boards across the meadows. Where the trail turns left, go towards the Bärnsee for the view over the lake. Walk along the shore on the boardwalk through the reeds, a little further towards the houses you can see, and then come back the same way to the trail and on to the car park. One short stretch over the meadow can be muddy.",
-        "switches": "The nature trail with its boards; left towards the Bärnsee; along the shore on the boardwalk and a little further towards the houses; back the same way to the trail and the car park.",
-        "sources": [
-          {
-            "label": "Tourist Info Aschau im Chiemgau, Winterwanderung Bärnsee Naturerlebnisweg (Outdooractive tour)",
-            "url": "https://www.outdooractive.com/it/r/64671361",
-            "authority": "Tourist Info Aschau im Chiemgau",
-            "tag": "tourist board",
-            "reviewedAt": "2026-12-06"
-          }
-        ]
-      },
-      curated: true,
-      tier: 'route-audited',
-      reviewedAt: '2026-12-06',
-      reviewedBy: 'ORMA route audit',
-      routeAudit: {
-        photo: "The path along the Bärnseebach in the Bärnsee moor, in May (Wasquewhat on Wikimedia Commons, CC BY-SA 4.0), 16 May 2021, 17 m from the line.",
-        route: "Official loop of 2.8 km from Car park by the moor bathing place below the Café Pauli, Höhenberg (Aschau im Chiemgau), as the Tourist Info Aschau im Chiemgau on Outdooractive publishes it; the stored line is drawn on 19 OSM ways along the published line, 2.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "The Bärnsee nature trail from the car park below the Café Pauli, left towards the Bärnsee, along the shore on the boardwalk and back the same way, as the Tourist Info Aschau im Chiemgau describes it.",
-        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Official: 2.8 km, 1 m of climb, 0:40 h (Tourist Info Aschau im Chiemgau), between 594 m and 600 m. The line ORMA drew from the board’s own measures 2.7 km."
-      },
-      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
-      verified: {
-        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
-        sources: [
-          "Tourist Info Aschau im Chiemgau on Outdooractive, “Winterwanderung Bärnsee Naturerlebnisweg” (its tour page, with figures and line)",
-          "Gemeinde Aschau im Chiemgau (gemeinde-aschau.de, Ortsrecht): no dog Verordnung, only the dog-tax Satzung",
-          "Landkreis Rosenheim, Kreisverordnung über die Inschutznahme des Bärnsees und seiner Umgebung als Landschaftsschutzgebiet of 3 November 1966, as amended 8 December 1976 (landkreis-rosenheim.de, Landschaftsschutzgebiete, “6 Bärnsee und Umgebung”): it bans changes that harm nature or the landscape and sets no dog rule",
-          "Landratsamt Rosenheim, Verordnung zur Beschränkung des Gemeingebrauchs und des Betretungsrechts am Bärnsee of 25 May 1988, with its map (Amtsblatt für den Landkreis Rosenheim Nr. 9, 27 May 1988; landkreis-rosenheim.de): no bathing or boating in the Bärnsee, and no walking off the marked path on the plots round the lake; it sets no dog rule",
-          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 5 December 2026), checked along the whole line",
-          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
-          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
-        ],
-        date: '2026-12-06'
-      },
-      shadeCoverage: 50,
-      heatRisk: 'low',
-      exposure: false,
-      surfaceHazards: ["Stay on the marked path by the lake and keep your dog out of the lake and the reeds: the shore is protected, and the Landratsamt’s order bans bathing and leaving the path there","A short stretch over the meadow can be muddy","In winter the board prepares the path when there is snow: expect ice after a frost"],
-      terrainType: "Level farm track, meadow path and boardwalk",
-      shadeDescription: "Half shaded: the trail runs between the moor woods and open meadows.",
-      terrainDescription: "A short, level walk in the protected landscape round the Bärnsee, a moor lake north of Aschau im Chiemgau: along a nature trail with information boards, over the meadows to the lake and along its reedy shore on a boardwalk, with the Chiemgau mountains above. The board prepares the path in winter when there is snow and says it is pleasant without snow too.",
-      waterDescription: "The Café Pauli is above the car park at the start. Brooks run beside the path, but keep your dog out of the lake. Bring water and a bowl.",
-      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Aschau im Chiemgau has no dog Verordnung of its own. Round the lake you may not leave the marked path, and no one may bathe in the Bärnsee (Landratsamt Rosenheim, 1988) Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
-      tips: "Start at the car park below the Café Pauli at Höhenberg: about 2.8 km, level, about 40 minutes. The board lists the walk from November to April and prepares the path when there is snow.",
-      sourceLinks: [
-        { label: "Tourist Info Aschau im Chiemgau on Outdooractive, Winterwanderung Bärnsee Naturerlebnisweg", url: "https://www.outdooractive.com/it/r/64671361" },
-        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
-      ],
-      sideTrips: [{"km":1.6,"note":"Along the Bärnsee shore on the boardwalk towards the houses and back, as the board’s own line goes (“si cammina lungo la riva tra le canne sul pontile, ancora un tratto in direzione delle case visibili e poi si torna indietro”)."}],
-      startPoint: { lat: 47.790006, lng: 12.331425, label: "Car park by the moor bathing place below the Café Pauli, Höhenberg (Aschau im Chiemgau)" },
-      desc: "A short, level walk along the Bärnsee nature trail and the reedy shore of a moor lake near Aschau im Chiemgau, a winter walk the board prepares when there is snow. 2.8 km, about 40 minutes."
-    },
-    'aschau-bankerlweg': {
-      // Hand audit: 6 December 2026, verified on arrival (Naturpark Ammergauer Alpen, Tourist Info Aschau im Chiemgau and Zugspitz Region on Outdooractive, screen of queue rows 72, 82 and 94 on 5–6 December 2026; German dog standard of 4 December 2026).
-      // the Tourist Info Aschau im Chiemgau on Outdooractive: “Bankerlweg – Bayerischer Entschleunigungsweg”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
-      // One way on the board’s page (1.7 km, 39 m up and 41 m down, 1:00 h, 96% nature path), with no return given: built there and back on the same path (owner rule of 12 November 2026): 3.4 km, 80 m up and down, about 1 h measured by ORMA (DIN 33466). Commune: Aschau im Chiemgau (no dog Verordnung, only the dog-tax Satzung). Protected areas: 11% in the FFH site “Hochriesgebiet und Hangwälder im Aschauer Tal” (no dog rule); no Naturschutzgebiet or Landschaftsschutzgebiet (LfU Bayern layers). Roads: 160 m of the residential lane Am Lehmbichl (5%); the rest path and farm track. No built-up land on the line (OSM landuse). The board lists every month and packs the path down in winter with one small change at bench 64; no ski run, sled run or cross-country track on the line (OSM pistes). The longer winter walk from Hohenaschau via this path (OA 64670024) is held for its 47% of village streets.
-      // The stored line follows the board’s own line, 100% each way.
-      area: "Hohenaschau – Pölching (Aschau im Chiemgau, Priental)",
-      distance: 3.4,
-      elevation: 80,
-      hours: '1',
+      area: "Kreuth – Klamm – Schwarzenbach valley (Tegernseer Tal)",
+      distance: 7.8,
+      elevation: 210,
+      hours: '3',
       routeShape: 'out-and-back',
-      routeShapeNote: "The Tourist Info Aschau im Chiemgau publishes the Bankerlweg one way (1.7 km, 39 m up, 1:00 h). ORMA walks it there and back on the same path: 3.4 km with 80 m up and 80 m down (the published up and down added). The time, about 1 h, is measured by ORMA (DIN 33466).",
+      routeShapeNote: "Out and back on the same cleared forest road, as the board draws it: 7.8 km with 210 m up and down.",
       routeNumberGuidance: {
-        "mode": "landmarks",
-        "start": "Start where the Bankerlweg leaves the Westlicher Höhenweg at Hammerbach, above Hohenaschau in Aschau im Chiemgau, where the Tourist Info Aschau im Chiemgau starts the path.",
-        "sequence": "Follow the bench path north over the meadows above the Aschau valley, past the numbered themed benches and relaxation stations: the long bench with its cowbell gong, the wooden “sky cradle” hammock, the lounger and the picnic table behind the barn. The path looks over the castle of Hohenaschau, the parish church and the Kampenwand to the hamlet of Pölching. Come back the same way.",
-        "switches": "North on the Bankerlweg over the meadows; past the numbered benches and stations; to Pölching; back the same way.",
+        "mode": "numbered",
+        "start": "Start at the paid car park Kreuth-Klamm on the main road south of Kreuth, with public toilets, by the “Klamm-Winterstube” bus stop, where the Alpenregion Tegernsee Schliersee starts the walk.",
+        "sequence": "Follow path 604 west from the car park up the Schwarzenbach valley on the forest road on the right bank of the brook, which is cleared by machine all winter, through the forest to the Schwarzentenn-Alm. Come back the same way to Kreuth Klamm.",
+        "switches": "Path 604 on the forest road on the right bank of the Schwarzenbach; the Schwarzentenn-Alm; back the same way.",
         "sources": [
           {
-            "label": "Tourist Info Aschau im Chiemgau, Bankerlweg – Bayerischer Entschleunigungsweg (Outdooractive tour)",
-            "url": "https://www.outdooractive.com/it/r/17346644",
-            "authority": "Tourist Info Aschau im Chiemgau",
+            "label": "Alpenregion Tegernsee Schliersee, Schwarzentenn (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/1358948",
+            "authority": "Alpenregion Tegernsee Schliersee",
             "tag": "tourist board",
-            "reviewedAt": "2026-12-06"
+            "reviewedAt": "2026-12-04"
           }
         ]
       },
       curated: true,
       tier: 'route-audited',
-      reviewedAt: '2026-12-06',
+      reviewedAt: '2026-12-04',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "Aschau and the Kampenwand from the meadows at Pölching, in September (Karsten Ratzke on Wikimedia Commons, CC0 1.0), 13 September 2022, 4 m from the line.",
-        route: "Official one-way walk of 1.7 km from Start of the Bankerlweg on the Westlicher Höhenweg at Hammerbach, Hohenaschau, as the Tourist Info Aschau im Chiemgau on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "The Bankerlweg (Bayerischer Entschleunigungsweg) from the Westlicher Höhenweg at Hammerbach over the meadows to Pölching, and back the same way, as the Tourist Info Aschau im Chiemgau draws it.",
+        photo: "The cleared forest road of path 604 just before the bridge over the Schwarzenbach, in February (Strubbl on Wikimedia Commons, CC BY-SA 4.0), 12 February 2023, 0 m from the line.",
+        route: "Official loop of 7.8 km from Paid car park Kreuth-Klamm (bus stop Klamm-Winterstube), as the Alpenregion Tegernsee Schliersee on Outdooractive publishes it; the stored line is drawn on 15 OSM ways along the published line, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 604 from the Kreuth Klamm car park up the Schwarzenbach valley on the cleared forest road to the Schwarzentenn-Alm, and back the same way, as the Alpenregion Tegernsee Schliersee describes it for winter.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Official one way: 1.7 km, 39 m up and 41 m down, 1:00 h, between 625 m and 664 m (Tourist Info Aschau im Chiemgau). There and back on the same path: 3.4 km, 80 m up and down; about 1 h measured by ORMA (DIN 33466)."
+        elevation: "Official: 7.8 km, 210 m of climb, 3:00 h there and back (Alpenregion Tegernsee Schliersee), between 826 m and 1,027 m. The line ORMA drew from the board’s own measures 7.8 km."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
-          "Tourist Info Aschau im Chiemgau on Outdooractive, “Bankerlweg – Bayerischer Entschleunigungsweg” (its tour page, with figures and line)",
-          "Gemeinde Aschau im Chiemgau (gemeinde-aschau.de, Ortsrecht): no dog Verordnung, only the dog-tax Satzung",
-          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 5 December 2026), checked along the whole line",
+          "Alpenregion Tegernsee Schliersee on Outdooractive, “Schwarzentenn” (its tour page, with figures and line)",
+          "Gemeinde Kreuth, Satzung of 7 April 2005 (gemeinde.kreuth.de): dogs banned from the Dammweg on the left bank of the Weißach between the Wildbad bridge and the Bräunbichlweg, which this walk does not use; Kreuth has no lead Verordnung",
+          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 4 December 2026), checked along the whole line; the Landkreis Miesbach Landschaftsschutzgebiet orders set no dog rule; no Wildschutzgebiet order found for the Landkreis Miesbach",
           "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
-          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
         ],
-        date: '2026-12-06'
-      },
-      shadeCoverage: 50,
-      heatRisk: 'low',
-      exposure: false,
-      surfaceHazards: ["Cows graze the meadows beside the path: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away","Many walkers stop at the benches: keep your dog close when passing","In winter the board packs the path down: expect ice after a frost"],
-      terrainType: "Meadow path and farm track",
-      shadeDescription: "Half shaded: the path runs along the edge of the woods and over open meadows.",
-      terrainDescription: "An easy panoramic path on the slope above Aschau im Chiemgau, lined with twenty themed benches and eleven stations for a pause, over meadows with views of the castle of Hohenaschau, the parish church and the Kampenwand. The board lists it for every month and packs it down in winter.",
-      waterDescription: "There is no inn on the path itself; Aschau is just below. Bring water and a bowl.",
-      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Aschau im Chiemgau has no dog Verordnung of its own Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
-      tips: "Start on the Westlicher Höhenweg at Hammerbach: about 3.4 km there and back with 80 m of climb, about 1 h, longer with stops at the benches. The board lists the path for every month and packs it down in winter.",
-      sourceLinks: [
-        { label: "Tourist Info Aschau im Chiemgau on Outdooractive, Bankerlweg – Bayerischer Entschleunigungsweg", url: "https://www.outdooractive.com/it/r/17346644" },
-        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
-      ],
-      startPoint: { lat: 47.766834, lng: 12.31413, label: "Start of the Bankerlweg on the Westlicher Höhenweg at Hammerbach, Hohenaschau" },
-      desc: "An easy bench path above Aschau im Chiemgau with views of Hohenaschau castle and the Kampenwand, packed down in winter, walked there and back. 3.4 km, about 1 h."
-    },
-    'unterammergau-hoernle-alm': {
-      // Hand audit: 6 December 2026, verified on arrival (Naturpark Ammergauer Alpen, Tourist Info Aschau im Chiemgau and Zugspitz Region on Outdooractive, screen of queue rows 72, 82 and 94 on 5–6 December 2026; German dog standard of 4 December 2026).
-      // the Naturpark Ammergauer Alpen on Outdooractive: “Wanderung – Hörnle-Alm Unterammergau”, drawn on 51 OSM ways along its published line (data/board-line-routes.geojson).
-      // Communes: Unterammergau (2021 Verordnung with plan, read: large dogs on a lead of at most 3 m on public paths), Bad Kohlgrub (2015 Verordnung with plans, read: large dogs on a lead in the Hörnle area) and Saulgrub (2018 Verordnung with maps, read: large dogs on a lead in the Hörnle zone); none closes an area to dogs. Protected areas: 17% in the FFH site “Ammertaler Wiesmahdhänge” (no dog rule); no Naturschutzgebiet or Landschaftsschutzgebiet (LfU Bayern layers). The board closes the way over the Mittleres Hörnle from 15 December to 30 April (protected area): season May to November. Roads: 100 m of the Kappel lane at the start; the rest forest road (8.8 km) and path. No built-up land on the line (OSM landuse). OSM marks 3.0 km as mountain path (T2) over the Mittleres Hörnle and the Zeitberg, the rest T1; the board grades it Media. Built on the board’s own line, 12.1 km drawn against 12.1 km published.
-      // The stored line follows the board’s own line, 100% and 99%.
-      area: "Unterammergau – Kappel – Hörnle (Ammergau Alps)",
-      distance: 12.1,
-      elevation: 693,
-      hours: '5.17',
-      routeShape: 'loop',
-      routeShapeNote: "One loop from Kappel over the Hörnle-Alm, the Mittleres Hörnle and the Zeitberg, as the board draws it.",
-      routeNumberGuidance: {
-        "mode": "landmarks",
-        "start": "Start at the hikers’ car park at Kappel in Unterammergau (Unterammergau station on the Murnau–Oberammergau line and the bus stop at the town hall are nearby; the larger Breitenau car park is the alternative), where the Naturpark Ammergauer Alpen starts the walk.",
-        "sequence": "From Kappel follow the meditation path of the Ammergau Alps, with its steles, up through the meadows and the forest to the Hörnle-Alm. From the alm go on over the Mittleres Hörnle on the mountain path and on to the Zeitberg, then down on the forest road and paths back to Kappel.",
-        "switches": "The meditation path from Kappel up to the Hörnle-Alm; over the Mittleres Hörnle; on to the Zeitberg; down back to Kappel.",
-        "sources": [
-          {
-            "label": "Naturpark Ammergauer Alpen, Wanderung – Hörnle-Alm Unterammergau (Outdooractive tour)",
-            "url": "https://www.outdooractive.com/it/r/21502328",
-            "authority": "Naturpark Ammergauer Alpen",
-            "tag": "tourist board",
-            "reviewedAt": "2026-12-06"
-          }
-        ]
-      },
-      curated: true,
-      tier: 'route-audited',
-      reviewedAt: '2026-12-06',
-      reviewedBy: 'ORMA route audit',
-      routeAudit: {
-        photo: "The gravel track over the meadows near Kappel, with hay barns and the Ammergau Alps, in spring (msdess on Mapillary, CC BY-SA 4.0), 20 April 2022, 2 m from the line.",
-        route: "Official loop of 12.1 km from Hikers’ car park Kappel, Unterammergau, as the Naturpark Ammergauer Alpen on Outdooractive publishes it; the stored line is drawn on 51 OSM ways along the published line, 12.1 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
-        routeNumbers: "From the Kappel car park in Unterammergau along the meditation path to the Hörnle-Alm, over the Mittleres Hörnle and the Zeitberg, and back down to the start, as the Naturpark Ammergauer Alpen describes it.",
-        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Official: 12.1 km, 693 m of climb, 5:11 h (Naturpark Ammergauer Alpen), between 840 m and 1,492 m. The line ORMA drew from the board’s own measures 12.1 km."
-      },
-      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
-      verified: {
-        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
-        sources: [
-          "Naturpark Ammergauer Alpen on Outdooractive, “Wanderung – Hörnle-Alm Unterammergau” (its tour page, with figures and line)",
-          "Gemeinde Unterammergau, Verordnung über das Halten von Hunden of 8 July 2021, with its plan (gemeinde-unterammergau.de, Ortsrecht, Verordnungen; plan read 5 December 2026): large dogs on a lead of at most 3 m on public paths, with a free-running area in the valley marked on the plan; no area closed to dogs",
-          "Gemeinde Bad Kohlgrub, Verordnung über das Halten von Hunden (2015, first amendment of 16 June 2015), with its plans (gemeinde-bad-kohlgrub.de; read from the Internet Archive copy of 21 May 2026, the commune’s site being down on 5 December 2026): dogs on a lead inside the villages, and large dogs on a lead in the Hörnle area (red plan), below Großenast (blue) and at Steigrain and Jägerhaus (yellow); no area closed to dogs",
-          "Gemeinde Saulgrub, Verordnung über das Halten von Hunden of 1 June 2018, with its maps (gemeinde-saulgrub.de, Ortsrecht; maps read 5 December 2026): dogs on a lead inside the villages, and large dogs on a lead in five mapped zones, among them the Hörnle and Wurmansau; no area closed to dogs",
-          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 5 December 2026), checked along the whole line",
-          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
-          "OpenStreetMap ways along the board’s line (51 ways), road, surface, woodland and water data"
-        ],
-        date: '2026-12-06'
-      },
-      shadeCoverage: 30,
-      heatRisk: 'moderate',
-      exposure: false,
-      surfaceHazards: ["Over the Mittleres Hörnle and the Zeitberg the way is a mountain path (T2): sturdy shoes, and take it slowly with your dog","From 15 December to 30 April the way over the Mittleres Hörnle is closed for wildlife: don’t walk this loop then","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away"],
-      terrainType: "Forest road, mountain path and alm meadows",
-      shadeDescription: "Partly shaded: the forest roads on the lower slopes are in forest; the meadows, the alm and the summits are open.",
-      terrainDescription: "A panoramic loop from the meadows of Kappel in the Ammer valley up the meditation path to the Hörnle-Alm, then over the Mittleres Hörnle and the Zeitberg on the northern edge of the Ammergau Alps, with views over the Alpine foothills, and back down to Unterammergau.",
-      waterDescription: "The Hörnle-Alm on the way and the Alpenverein’s Hörnle hut nearby serve food when they are open. Bring water and a bowl.",
-      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Unterammergau puts large dogs on a lead of at most 3 m on public paths; Bad Kohlgrub and Saulgrub put large dogs on a lead in the Hörnle area; no commune closes an area to dogs Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
-      tips: "Start at the Kappel car park in Unterammergau, near the station: about 12.1 km with 693 m of climb, about 5 h 10. The board lists the walk from April to November, but the way over the Mittleres Hörnle is closed until 30 April, so walk it from May.",
-      sourceLinks: [
-        { label: "Naturpark Ammergauer Alpen on Outdooractive, Wanderung – Hörnle-Alm Unterammergau", url: "https://www.outdooractive.com/it/r/21502328" },
-        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
-      ],
-      startPoint: { lat: 47.625593, lng: 11.033386, label: "Hikers’ car park Kappel, Unterammergau" },
-      desc: "A loop from Unterammergau up the meditation path to the Hörnle-Alm and over the Mittleres Hörnle and the Zeitberg, with views over the Alpine foothills. 12.1 km, about 5 h 10."
-    },
-    'bad-kohlgrub-hoernle-alpine-round': {
-      // Hand audit: 6 December 2026, verified on arrival (Naturpark Ammergauer Alpen, Tourist Info Aschau im Chiemgau and Zugspitz Region on Outdooractive, screen of queue rows 72, 82 and 94 on 5–6 December 2026; German dog standard of 4 December 2026).
-      // the Naturpark Ammergauer Alpen on Outdooractive: “Themenweg – Alpenrunde”, drawn on 47 OSM ways along its published line (data/board-line-routes.geojson).
-      // Commune: Bad Kohlgrub (2015 Verordnung with plans, read from the Internet Archive copy: large dogs on a lead in the Hörnle area; no area closed to dogs). Protected areas: 13% in the FFH site “Bergsturzgebiet Im Gsott” (no dog rule); no Naturschutzgebiet or Landschaftsschutzgebiet (LfU Bayern layers). Roads: 640 m of the Hörnle access road above the car park and 80 m of residential lanes; the rest forest road and path; no built-up land on the line (OSM landuse). OSM marks 4.4 km as mountain path (T2) on the descent from the Hinteres Hörnle, the rest T1; the board asks for sturdy shoes and sure footing on the descent. The Hörnlebahn cable car is an optional way up and not part of the walk, which climbs on foot from the car park. Summer walk (board May–October); the line starts by the sled run, which is not used in summer. Built on the board’s own line, 12.2 km drawn against 11.8 km published.
-      // The stored line follows the board’s own line, 100% and 99%.
-      area: "Bad Kohlgrub – Hörnle (Ammergau Alps)",
-      distance: 11.8,
-      elevation: 807,
-      hours: '4.75',
-      routeShape: 'loop',
-      routeShapeNote: "One loop from Bad Kohlgrub over the Hörnle, up by the cable car and down by the quiet descent, as the board draws it.",
-      routeNumberGuidance: {
-        "mode": "landmarks",
-        "start": "Start at the car park of the Hörnlebahn in Bad Kohlgrub, about 20 minutes on foot from Bad Kohlgrub Kurhaus station (request stop, Murnau–Oberammergau line), where the Naturpark Ammergauer Alpen starts the walk.",
-        "sequence": "Follow the purple waymarks with cow heads up the mountain: a wide, well-kept gravel path winds beside the cable car straight to the Hörnle hut. Behind the hut the way rises gently to the Hörnle summits; the board recommends the highest, the Hinteres Hörnle (1,548 m), for its view. At the Hinteres Hörnle turn onto a grassy path and leave the gravel for narrow walking paths: follow the intermediate signposts across the meadow, always heading for the nearest one. Go down through a clearing into the forest; the narrow path reaches a forest road for about 180 m, then turn left onto a walking path and cross the Rißgraben. Follow the waymarked rural path towards Bad Kohlgrub back to the car park.",
-        "switches": "Purple cow-head waymarks up the gravel path to the Hörnle hut; up to the Hörnle summits; at the Hinteres Hörnle onto the grassy path, from signpost to signpost across the meadow; down into the forest; 180 m of forest road, then left across the Rißgraben; the rural path back to the car park.",
-        "sources": [
-          {
-            "label": "Naturpark Ammergauer Alpen, Themenweg – Alpenrunde (Outdooractive tour)",
-            "url": "https://www.outdooractive.com/it/r/802042069",
-            "authority": "Naturpark Ammergauer Alpen",
-            "tag": "tourist board",
-            "reviewedAt": "2026-12-06"
-          }
-        ]
-      },
-      curated: true,
-      tier: 'route-audited',
-      reviewedAt: '2026-12-06',
-      reviewedBy: 'ORMA route audit',
-      routeAudit: {
-        photo: "The Hinteres Hörnle and its summit path from the air, shortly before sunset in June (cropped from the panorama) (Stefan V. Baumgartner on Wikimedia Commons, CC BY-SA 4.0), 6 June 2022, 44 m from the line.",
-        route: "Official loop of 11.8 km from Hörnlebahn car park, Bad Kohlgrub, as the Naturpark Ammergauer Alpen on Outdooractive publishes it; the stored line is drawn on 47 OSM ways along the published line, 12.2 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
-        routeNumbers: "The Alpenrunde of the Naturpark Ammergauer Alpen with its purple cow-head waymarks: from the Hörnlebahn car park up to the Hörnle hut and the Hinteres Hörnle, down the quiet grassy and narrow paths across the Rißgraben, and back to Bad Kohlgrub, as the board describes it.",
-        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Official: 11.8 km, 807 m of climb, 4:45 h (Naturpark Ammergauer Alpen), between 851 m and 1,544 m. The line ORMA drew from the board’s own measures 12.2 km."
-      },
-      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
-      verified: {
-        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
-        sources: [
-          "Naturpark Ammergauer Alpen on Outdooractive, “Themenweg – Alpenrunde” (its tour page, with figures and line)",
-          "Gemeinde Bad Kohlgrub, Verordnung über das Halten von Hunden (2015, first amendment of 16 June 2015), with its plans (gemeinde-bad-kohlgrub.de; read from the Internet Archive copy of 21 May 2026, the commune’s site being down on 5 December 2026): dogs on a lead inside the villages, and large dogs on a lead in the Hörnle area (red plan), below Großenast (blue) and at Steigrain and Jägerhaus (yellow); no area closed to dogs",
-          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 5 December 2026), checked along the whole line",
-          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
-          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
-        ],
-        date: '2026-12-06'
-      },
-      shadeCoverage: 30,
-      heatRisk: 'moderate',
-      exposure: false,
-      surfaceHazards: ["The descent from the Hinteres Hörnle is on narrow mountain paths (T2): the board asks for sturdy shoes and sure footing; take it slowly with your dog","On the meadow below the Hinteres Hörnle follow the intermediate signposts from one to the next","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away","The Rißberg on the descent is a landslide slope: stay on the path"],
-      terrainType: "Gravel path, alm meadows and narrow mountain path",
-      shadeDescription: "Partly shaded: the descent and the last stretch are in forest; the climb along the cable car, the alm meadows and the summits are open.",
-      terrainDescription: "A loop round the Hörnle above Bad Kohlgrub, the northernmost summits of the Ammergau Alps: up a gravel path to the Hörnle hut and the grassy summits, with a view over the Alpine foothills to the Staffelsee and the Ammersee, then down a quiet descent on narrow paths past the Rißberg landslides and back through the forest.",
-      waterDescription: "The Hörnle hut of the Alpenverein, open most of the year, is on the way up. Bring water and a bowl for the descent.",
-      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Bad Kohlgrub puts large dogs on a lead in the Hörnle area and dogs on a lead inside its villages; no area is closed to dogs Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
-      tips: "Start at the Hörnlebahn car park in Bad Kohlgrub, 20 minutes from Bad Kohlgrub Kurhaus station: about 11.8 km with 807 m of climb, about 4 h 45. The board lists the walk from May to October. The cable car is an optional way up; the walk climbs on foot.",
-      sourceLinks: [
-        { label: "Naturpark Ammergauer Alpen on Outdooractive, Themenweg – Alpenrunde", url: "https://www.outdooractive.com/it/r/802042069" },
-        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
-      ],
-      startPoint: { lat: 47.659123, lng: 11.048975, label: "Hörnlebahn car park, Bad Kohlgrub" },
-      desc: "A loop on the Hörnle above Bad Kohlgrub: up beside the cable car to the Hörnle hut and the Hinteres Hörnle, and down a quiet descent on narrow paths. 11.8 km, about 4 h 45."
-    },
-    'unternogg-hohe-bleick': {
-      // Hand audit: 6 December 2026, verified on arrival (Naturpark Ammergauer Alpen, Tourist Info Aschau im Chiemgau and Zugspitz Region on Outdooractive, screen of queue rows 72, 82 and 94 on 5–6 December 2026; German dog standard of 4 December 2026).
-      // the Naturpark Ammergauer Alpen on Outdooractive: “Bergtour – Hohe Bleick”, drawn on 40 OSM ways along its published line (data/board-line-routes.geojson).
-      // Communes: Saulgrub at the start (2018 Verordnung with maps, read: lead inside the villages and for large dogs in five mapped zones; no area closed to dogs) and Wildsteig for the climb (no dog Verordnung in its list of ordinances). Protected areas: 10% in the Naturschutzgebiet Ammergebirge round the summits (VO of 1986, read: no dog may run free, all year), which also counts as FFH and SPA site; no other reserve (LfU Bayern layers). Roads: 420 m of the Königsstraße (unclassified) at the start; the rest forest road (9.4 km) and path. No built-up land on the line (OSM landuse). OSM marks 2.0 km as hiking path, T1, nothing harder; the board grades it Facile and calls the path to the Niederbleick narrow and partly steep. The board offers a steep ridge descent to Wildsteig as an alternative; the walk is built on its out-and-back line, 14.5 km drawn against 14.6 km published. No public transport.
-      // The stored line follows the board’s own line, 99% and 99%.
-      area: "Unternogg – Niederbleick – Hohe Bleick (Trauchberge, Ammergau Alps)",
-      distance: 14.6,
-      elevation: 794,
-      hours: '6',
-      routeShape: 'out-and-back',
-      routeShapeNote: "Out and back on the same forest roads and path, as the board draws it: 14.6 km with 794 m up and down.",
-      routeNumberGuidance: {
-        "mode": "landmarks",
-        "start": "Start at the Halbammer car park behind the Unternogg forester’s house on the Königsstraße, where King Ludwig II stopped on his way from Linderhof to Hohenschwangau, and where the Naturpark Ammergauer Alpen starts the walk. There is no public transport.",
-        "sequence": "From the car park cross the Halbammer and at the first fork turn left onto the gravel forest road signed “Bleick”. At the next junction keep left again towards the Bleick, rising gently through the forest, and turn right at the next two forest roads. Soon you cross the Leimbach; just after, take the steeper forest road on the left. Go straight on along the waymarked forest path (the branch to the left is a dead end), past the Saulochhütte. At the next fork turn left towards the Lähnbachhütte and climb a narrow, partly steep path to the Niederbleick, the best viewpoint of the walk, with the Wieskirche in a clearing far below. Past the Bleickhütte the path reaches the wooded top of the Hohe Bleick in about 10 minutes. Come back the same way.",
-        "switches": "Across the Halbammer, left onto the forest road to the Bleick; left again; right at the next two forest roads; over the Leimbach and left up the steeper forest road; straight on past the Saulochhütte; left towards the Lähnbachhütte and up the narrow path to the Niederbleick; past the Bleickhütte to the Hohe Bleick; back the same way.",
-        "sources": [
-          {
-            "label": "Naturpark Ammergauer Alpen, Bergtour – Hohe Bleick (Outdooractive tour)",
-            "url": "https://www.outdooractive.com/it/r/3954427",
-            "authority": "Naturpark Ammergauer Alpen",
-            "tag": "tourist board",
-            "reviewedAt": "2026-12-06"
-          }
-        ]
-      },
-      curated: true,
-      tier: 'route-audited',
-      reviewedAt: '2026-12-06',
-      reviewedBy: 'ORMA route audit',
-      routeAudit: {
-        photo: "The summit cross on the Niederbleick, the viewpoint of the walk, in early April (Wasquewhat on Wikimedia Commons, CC BY 4.0), 7 April 2024, 1 m from the line.",
-        route: "Official loop of 14.6 km from Halbammer car park by the Unternogg forester’s house (Königsstraße), as the Naturpark Ammergauer Alpen on Outdooractive publishes it; the stored line is drawn on 40 OSM ways along the published line, 14.5 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
-        routeNumbers: "From the Halbammer car park at Unternogg on the forest roads signed “Bleick”, past the Saulochhütte and the Lähnbachhütte to the Niederbleick and the Hohe Bleick, and back the same way, as the Naturpark Ammergauer Alpen describes it.",
-        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Official: 14.6 km, 794 m of climb, 6:00 h there and back (Naturpark Ammergauer Alpen), between 839 m and 1,628 m. The line ORMA drew from the board’s own measures 14.5 km."
-      },
-      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
-      verified: {
-        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
-        sources: [
-          "Naturpark Ammergauer Alpen on Outdooractive, “Bergtour – Hohe Bleick” (its tour page, with figures and line)",
-          "Gemeinde Saulgrub, Verordnung über das Halten von Hunden of 1 June 2018, with its maps (gemeinde-saulgrub.de, Ortsrecht; maps read 5 December 2026): dogs on a lead inside the villages, and large dogs on a lead in five mapped zones, among them the Hörnle and Wurmansau; no area closed to dogs",
-          "Gemeinde Wildsteig (Verwaltungsgemeinschaft Steingaden, vg-steingaden.de, Satzungen Wildsteig, read 6 December 2026): no dog Verordnung in its list of ordinances, only the dog-tax Satzung",
-          "Verordnung über das Naturschutzgebiet „Ammergebirge“ of 19 June 1986 (GVBl. S. 163), amended 8 March 2001, § 4 Abs. 2 Nr. 8 (gesetze-bayern.de): no dog may run free anywhere in the reserve, all year",
-          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 5 December 2026), checked along the whole line",
-          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
-          "OpenStreetMap ways along the board’s line (40 ways), road, surface, woodland and water data"
-        ],
-        date: '2026-12-06'
+        date: '2026-12-04'
       },
       shadeCoverage: 85,
       heatRisk: 'low',
       exposure: false,
-      surfaceHazards: ["The path from the Lähnbachhütte to the Niederbleick is narrow and partly steep: sturdy shoes, and take it slowly with your dog","Round the summits you are in the Ammergebirge nature reserve, where no dog may run free","Don’t take the steep ridge descent to Wildsteig that the board offers as an alternative: it needs sure footing and is not part of this walk","Forestry and hunting traffic may use the forest roads: keep your dog close"],
-      terrainType: "Forest road and narrow forest path",
-      shadeDescription: "Mostly shaded: the forest roads and the path run through mountain forest; the Niederbleick is open.",
-      terrainDescription: "A long, quiet walk through the forests of the Trauchberge on the northern edge of the Alps, from the old royal road at Unternogg up to two summits: the open Niederbleick, with a wide view over the Alpine foothills and their lakes to the Wieskirche, and the wooded Hohe Bleick just beyond.",
-      waterDescription: "The board names no inn on the way, and the huts on the line are not inns. Brooks cross the lower forest roads. Bring plenty of water and a bowl.",
-      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Saulgrub puts dogs on a lead inside its villages and large dogs in five mapped zones; Wildsteig has no dog Verordnung; round the summits no dog may run free in the Ammergebirge nature reserve Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
-      tips: "Start at the Halbammer car park at Unternogg on the Königsstraße (no public transport): about 14.6 km there and back with 794 m of climb, about 6 h. The board lists the walk from May to October.",
+      surfaceHazards: ["Stay on the forest road on the right bank of the brook: the board clears it by machine; the narrow path on the other bank is not described as cleared","Don’t go on from the Schwarzentenn-Alm towards Bad Wiessee in winter: that path is not fully cleared and crosses an avalanche track near the Luckengraben-Alm","Expect icy stretches on the packed snow after a frost: spikes help","Ski tourers and walkers share the forest road: keep your dog close"],
+      terrainType: "Cleared gravel forest road",
+      shadeDescription: "Mostly shaded: the forest road runs through mountain forest in the narrow Schwarzenbach valley.",
+      terrainDescription: "An easy walk for every month from the Kreuth Klamm car park up the quiet Schwarzenbach valley on a forest road the board keeps cleared by machine, to the Schwarzentenn-Alm, an inn in a clearing below the Roß- and Buchstein, and back the same way.",
+      waterDescription: "The Schwarzentenn-Alm at the turning point is an inn when it is open. The Schwarzenbach runs beside the road. Bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Kreuth has no lead Verordnung of its own; its only dog ban is on the Dammweg along the Weißach, which this walk does not use Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at the paid car park Kreuth-Klamm (bus stop Klamm-Winterstube): about 7.8 km there and back with 210 m of climb, about 3 h. A walk for every month: in winter the board clears the forest road by machine and lists it from December to April, and its summer walks in the same valley run from May to October. In winter the way on to the Buchsteinhütte (path 609) is not cleared.",
       sourceLinks: [
-        { label: "Naturpark Ammergauer Alpen on Outdooractive, Bergtour – Hohe Bleick", url: "https://www.outdooractive.com/it/r/3954427" },
+        { label: "Alpenregion Tegernsee Schliersee on Outdooractive, Schwarzentenn", url: "https://www.outdooractive.com/de/r/1358948" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 47.646717, lng: 10.970009, label: "Halbammer car park by the Unternogg forester’s house (Königsstraße)" },
-      desc: "A long, quiet forest walk from Unternogg to the Niederbleick, a viewpoint over the Alpine foothills and the Wieskirche, and the Hohe Bleick, there and back. 14.6 km, about 6 h."
+      startPoint: { lat: 47.62239, lng: 11.713251, label: "Paid car park Kreuth-Klamm (bus stop Klamm-Winterstube)" },
+      desc: "An easy walk from Kreuth Klamm up the quiet Schwarzenbach valley on a forest road the board clears by machine in winter, to the Schwarzentenn-Alm and back. 7.8 km, about 3 h."
+    },
+    'spitzingsee-barrierefreier-wanderweg': {
+      // Hand audit: 4 December 2026, verified on arrival (Alpenregion Tegernsee Schliersee on Outdooractive, screen of queue row 13 on 4 December 2026; German dog standard of 4 December 2026).
+      // the Alpenregion Tegernsee Schliersee on Outdooractive: “Barrierefreier Wanderweg um den Spitzingsee”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Schliersee (2015 Verordnung: its maps cover the village of Schliersee, Neuhaus and Josefsthal and do not reach the Spitzingsee; no dog running free in parks, playgrounds or bathing places). Protected areas: no Naturschutzgebiet; most of the loop is in the Landschaftsschutzgebiet “Spitzingsee und Umgebung” and a few metres touch the Mangfallgebirge bird-protection area (SPA); neither order sets a dog rule (LfU Bayern layers). Roads: none; 2.7 km of path and 110 m of footway, T1. In winter the loop crosses the Hoamatsau cross-country track for about 30 m and runs along no ski run, sled run or track (OSM pistes). The board checked it as a barrier-free path (“Reisen für alle”) and says it can be walked in winter, with ice to expect.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Spitzingsee (Schliersee – Spitzingsee)",
+      distance: 2.8,
+      elevation: 18,
+      hours: '0.83',
+      routeShape: 'loop',
+      routeShapeNote: "One level loop round the lake, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the east shore of the Spitzingsee by the valley station of the Taubensteinbahn (bus 362 from Schliersee station to “Spitzingsee, Taubensteinbahn”), where the Alpenregion Tegernsee Schliersee starts the walk.",
+        "sequence": "Follow the long left-hand bend into the village of Spitzingsee, past a playground to the lake promenade, past the Arabella Alpenhotel and the church of St. Bernhard. After the old Wurzhütte stay on the path by the lake into the forest, where short rises reach 18%, and keep right at every junction. The path leaves the lake for a moment, crosses a meadow back to the shore and follows a gravel track to the Taubensteinbahn and the car park.",
+        "switches": "Left bend into the village; past the playground to the lake promenade; past the Arabella Alpenhotel and St. Bernhard; past the Wurzhütte into the forest, right at every junction; across the meadow to the shore; the gravel track back to the Taubensteinbahn.",
+        "sources": [
+          {
+            "label": "Alpenregion Tegernsee Schliersee, Barrierefreier Wanderweg um den Spitzingsee (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/43521562",
+            "authority": "Alpenregion Tegernsee Schliersee",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The frozen Spitzingsee from the Seeweg, in January (Strubbl on Wikimedia Commons, CC BY-SA 4.0), 11 January 2025, 2 m from the line.",
+        route: "Official loop of 2.8 km from Car park on the east shore of the Spitzingsee (Taubensteinbahn), as the Alpenregion Tegernsee Schliersee on Outdooractive publishes it; the stored line is drawn on 13 OSM ways along the published line, 2.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The Seeweg round the Spitzingsee: from the east-shore car park through the village and along the lake promenade past the church and the Wurzhütte, through the forest on the far shore keeping right at every junction, and back by the gravel track to the Taubensteinbahn, as the Alpenregion Tegernsee Schliersee describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 2.8 km, 18 m of climb, 0:50 h (Alpenregion Tegernsee Schliersee), between 1,083 m and 1,098 m. The line ORMA drew from the board’s own measures 2.8 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpenregion Tegernsee Schliersee on Outdooractive, “Barrierefreier Wanderweg um den Spitzingsee” (its tour page, with figures and line)",
+          "Markt Schliersee, Verordnung über das freie Umherlaufen von großen Hunden und Kampfhunden of 15 April 2015, with its maps (rathaus.schliersee.de, maps read 4 December 2026): dogs on a lead on the streets and paths marked on the maps, and no dog running free in public parks, playgrounds or bathing places; the maps mark no area closed to dogs",
+          "Markt Schliersee, Satzung über die öffentlichen Anlagen (1983, amended 2007; rathaus.schliersee.de): no dogs running free in the commune’s public grounds and none taken onto playgrounds",
+          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 4 December 2026), checked along the whole line; the Landkreis Miesbach Landschaftsschutzgebiet orders set no dog rule; no Wildschutzgebiet order found for the Landkreis Miesbach",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["In winter the board warns of ice and slippery stretches: spikes help, and keep your dog off the frozen lake","In winter the path crosses a cross-country ski track near the Hoamatsau: cross it quickly with your dog on a short lead, and don’t walk along it","Short rises of up to 18% in the forest on the far shore","The walk passes a playground and the bathing area: Schliersee lets no dog run free in playgrounds or bathing places"],
+      terrainType: "Level lakeside path and gravel track",
+      shadeDescription: "Half shaded: the far shore is forest; the village side, the meadow and the promenade are open.",
+      terrainDescription: "An easy, level loop round the Spitzingsee, one of the highest lakes in the Bavarian Alps at 1,084 m, in a basin below the Brecherspitz and the Rotwand: through the small village with its church and inns, along the promenade and through the forest on the far shore. The board checked it as a barrier-free path and lists it for every month.",
+      waterDescription: "The inns of Spitzingsee, the Wurzhütte, the Klausenhütte and the Willy-Merkl-Haus are on the way when they are open, and the lake is beside the path all round. Bring a bowl.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Schliersee, which the Spitzingsee belongs to, lets no dog run free in public parks, playgrounds or bathing places; its lead maps do not reach the Spitzingsee Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at the Taubensteinbahn car park on the east shore: about 2.8 km with 18 m of climb, about 50 minutes. The board lists the walk for every month; in winter expect ice.",
+      sourceLinks: [
+        { label: "Alpenregion Tegernsee Schliersee on Outdooractive, Barrierefreier Wanderweg um den Spitzingsee", url: "https://www.outdooractive.com/de/r/43521562" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.665241, lng: 11.887631, label: "Car park on the east shore of the Spitzingsee (Taubensteinbahn)" },
+      desc: "An easy, level loop round the Spitzingsee at 1,084 m, through the village and the forest on the far shore, on a path the board checked as barrier-free. 2.8 km, about 50 minutes."
+    },
+    'hausham-huberspitz-gindelalm': {
+      // Hand audit: 4 December 2026, verified on arrival (Alpenregion Tegernsee Schliersee on Outdooractive, screen of queue row 13 on 4 December 2026; German dog standard of 4 December 2026).
+      // the Alpenregion Tegernsee Schliersee on Outdooractive: “Über die Huberspitz zur Gindelalm”, drawn on 59 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Hausham (its Grünanlagensatzung puts dogs on a lead in green spaces and playgrounds; no lead Verordnung) and Schliersee (2015 Verordnung with maps, read: the maps mark no area closed to dogs). No protected area on the line (LfU Bayern layers). Roads: none tertiary or bigger; 3.8 km of residential lanes (Schlierachstraße, Hennererstraße, Breitenbachstraße and short stretches), 32%; the rest forest road and path. OSM marks 1.2 km as T1 hiking path and nothing harder. The short detour to the Gindelalmschneid is optional and not part of the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hausham – Huberspitz – Gindelalm (Schliersee – Spitzingsee)",
+      distance: 12,
+      elevation: 503,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from Hausham over the Huberspitz and the Gindelalm, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the Volksfestplatz in Hausham, about 1 km from Hausham station (hourly BRB trains from Munich), where the Alpenregion Tegernsee Schliersee starts the walk.",
+        "sequence": "Walk upstream along the Schlierach until a path branches right to the Café Huberalm, and climb steeply to it. From there a narrow path climbs in zigzags to the Huberspitz and its inn. Stay on the access road uphill; at its end a forest path carries on, quiet and gently up and down, to the Gindelalm pastures. Go down to the Hennererhof inn and on down the valley to a small reservoir, take the Waxensteinweg down on the left, and walk back along the slopes above Schliersee and Hausham to the start.",
+        "switches": "Along the Schlierach; right and steeply up to the Café Huberalm; zigzags to the Huberspitz; the access road, then the forest path to the Gindelalm; down to the Hennererhof and the reservoir; left down the Waxensteinweg; along the slopes back to Hausham.",
+        "sources": [
+          {
+            "label": "Alpenregion Tegernsee Schliersee, Über die Huberspitz zur Gindelalm (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/1370717",
+            "authority": "Alpenregion Tegernsee Schliersee",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A gravel clearing at the edge of the forest near the Huberspitz, about 3.3 km into the walk (santon on Mapillary, CC BY-SA 4.0), 4 September 2026, 3 m from the line.",
+        route: "Official loop of 12 km from Car park at the Volksfestplatz, Hausham, as the Alpenregion Tegernsee Schliersee on Outdooractive publishes it; the stored line is drawn on 59 OSM ways along the published line, 11.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Volksfestplatz in Hausham along the Schlierach, up past the Café Huberalm to the Huberspitz, on the forest path to the Gindelalm, down past the Hennererhof to the reservoir and by the Waxensteinweg back along the slopes to Hausham, as the Alpenregion Tegernsee Schliersee describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 12 km, 503 m of climb, 4:00 h (Alpenregion Tegernsee Schliersee), between 762 m and 1,265 m. The line ORMA drew from the board’s own measures 11.9 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpenregion Tegernsee Schliersee on Outdooractive, “Über die Huberspitz zur Gindelalm” (its tour page, with figures and line)",
+          "Gemeinde Hausham, Grünanlagensatzung § 6 Abs. 2 (hausham.de): dogs on a lead in the commune’s green spaces and playgrounds; Hausham has no lead Verordnung",
+          "Markt Schliersee, Verordnung über das freie Umherlaufen von großen Hunden und Kampfhunden of 15 April 2015, with its maps (rathaus.schliersee.de, maps read 4 December 2026): dogs on a lead on the streets and paths marked on the maps, and no dog running free in public parks, playgrounds or bathing places; the maps mark no area closed to dogs",
+          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 4 December 2026), checked along the whole line; the Landkreis Miesbach Landschaftsschutzgebiet orders set no dog rule; no Wildschutzgebiet order found for the Landkreis Miesbach",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "OpenStreetMap ways along the board’s line (59 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 57,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About a third of the walk is on village lanes in Hausham and above Schliersee: keep your dog on a short lead for cars","The path up to the Café Huberalm is short but steep","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away"],
+      terrainType: "Lanes, forest road and forest path",
+      shadeDescription: "Half shaded: the forest path to the Gindelalm runs through the wood; the lanes and the alm pastures are open.",
+      terrainDescription: "A varied loop from Hausham, once a mining village, up through the forest to the Huberspitz and on quiet paths to the Gindelalm pastures on the ridge between Hausham and the Tegernsee valley, then down past the Hennererhof and back along the sunny slopes above the Schliersee.",
+      waterDescription: "The Café Huberalm, the Huberspitz, the Gindelalm and the Hennererhof are inns on the way when they are open. Bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Hausham puts dogs on a lead in its green spaces and playgrounds; Schliersee’s lead maps mark no area closed to dogs on this walk Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at the Volksfestplatz in Hausham: about 12 km with 503 m of climb, about 4 h. The board lists the walk from April to October. The detour to the Gindelalmschneid for the view is optional.",
+      sourceLinks: [
+        { label: "Alpenregion Tegernsee Schliersee on Outdooractive, Über die Huberspitz zur Gindelalm", url: "https://www.outdooractive.com/de/r/1370717" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.745672, lng: 11.835361, label: "Car park at the Volksfestplatz, Hausham" },
+      desc: "A loop from Hausham over the Huberspitz to the Gindelalm pastures and back past the Hennererhof above the Schliersee, with several inns on the way. 12 km, about 4 h."
+    },
+    'bayrischzell-bayrischzeller-hoehenweg': {
+      // Hand audit: 4 December 2026, verified on arrival (Alpenregion Tegernsee Schliersee on Outdooractive, screen of queue row 13 on 4 December 2026; German dog standard of 4 December 2026).
+      // the Alpenregion Tegernsee Schliersee on Outdooractive: “Bayrischzeller Höhenweg”, drawn on 40 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Bayrischzell (2015 Verordnung with its plan, read: the lead streets are village streets in Bayrischzell, Osterhofen and Geitau, and the plan marks no area closed to dogs). Protected areas: no Naturschutzgebiet; most of the line is in the Mangfallgebirge FFH and bird-protection (SPA) area and about half in the Landschaftsschutzgebiet “Rotwand”, whose orders set no dog rule (LfU Bayern layers). Roads: none tertiary or bigger; 180 m of the residential Seebergstraße at the start and 40 m of service lane; the rest forest road and path. OSM marks 2.9 km as T2 (mountain_hiking), the path over the Seeberg and the Sillberg’s north slope.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Bayrischzell – Seeberg – Sillberg – Ursprungtal (Leitzachtal – Bayrischzell)",
+      distance: 15.2,
+      elevation: 643,
+      hours: '5',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from Bayrischzell over the Seeberg and round the Sillberg, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Seeberg car park in Bayrischzell, about 700 m from Bayrischzell station (hourly BRB trains from Munich), where the Alpenregion Tegernsee Schliersee starts the walk.",
+        "sequence": "Climb in shady zigzags up the Seeberg; after about 20 minutes a bench looks over Bayrischzell. Go on up, with views over the Ursprungtal towards Austria, across the open south side of the Seeberg to the Neuhütte, an alm of the 17th century at 1,232 m, the highest point. Go down to the Niederhofer Alm, then up the Sillberg’s north slope for about a kilometre to the forest road, and follow it in a wide loop round the Sillberg to the Sillberghaus. Go down for about 20 minutes into the Ursprungtal and walk back down the valley path to Bayrischzell.",
+        "switches": "Zigzags up the Seeberg past the bench; across the south side to the Neuhütte; down to the Niederhofer Alm; up the Sillberg’s north slope to the forest road; round the Sillberg to the Sillberghaus; down into the Ursprungtal; the valley path back to Bayrischzell.",
+        "sources": [
+          {
+            "label": "Alpenregion Tegernsee Schliersee, Bayrischzeller Höhenweg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/1370692",
+            "authority": "Alpenregion Tegernsee Schliersee",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The valley path in the Ursprungtal on the way back to Bayrischzell, about 13.4 km into the walk (mirfak on Mapillary, CC BY-SA 4.0), 1 June 2021, 2 m from the line.",
+        route: "Official loop of 15.2 km from Car park Seeberg, Bayrischzell, as the Alpenregion Tegernsee Schliersee on Outdooractive publishes it; the stored line is drawn on 40 OSM ways along the published line, 15.2 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Seeberg car park in Bayrischzell up the Seeberg to the Neuhütte, down to the Niederhofer Alm, up to the forest road round the Sillberg to the Sillberghaus, down into the Ursprungtal and back on the valley path to Bayrischzell, as the Alpenregion Tegernsee Schliersee describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 15.2 km, 643 m of climb, 5:00 h (Alpenregion Tegernsee Schliersee), between 795 m and 1,242 m. The line ORMA drew from the board’s own measures 15.2 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpenregion Tegernsee Schliersee on Outdooractive, “Bayrischzeller Höhenweg” (its tour page, with figures and line)",
+          "Gemeinde Bayrischzell, Verordnung über das freie Umherlaufen von Hunden of 9 December 2015, with its plan (gemeinde.bayrischzell.de, plan read 4 December 2026): dogs on a lead on the streets marked on the plan, which are village streets in Bayrischzell, Osterhofen and Geitau, and no dog running free in public grounds, parks or playgrounds; the plan marks no area closed to dogs",
+          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 4 December 2026), checked along the whole line; the Landkreis Miesbach Landschaftsschutzgebiet orders set no dog rule; no Wildschutzgebiet order found for the Landkreis Miesbach",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "OpenStreetMap ways along the board’s line (40 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 69,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path over the Seeberg and up the Sillberg’s north slope is a mountain path (T2, 2.9 km): sturdy shoes, and take it slowly with your dog","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away","At 15 km this is a long day: bring enough water for your dog"],
+      terrainType: "Mountain path, forest road and valley path",
+      shadeDescription: "Mostly shaded: the zigzags up the Seeberg, the Sillberg and the valley path are in forest; the south side of the Seeberg and the alms are open.",
+      terrainDescription: "A long loop above Bayrischzell: up the Seeberg with views over the Ursprungtal to Austria, past the Neuhütte, an alm of the 17th century, and the Niederhofer Alm, round the Sillberg to the Sillberghaus, and back down the quiet Ursprungtal.",
+      waterDescription: "The Neuhütte is a private alm with snacks and the Sillberghaus an inn at weekends, when they are open. Streams run in the Ursprungtal. Bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Bayrischzell’s dog ordinance puts dogs on a lead on the village streets its plan marks and lets no dog run free in public grounds, parks or playgrounds; the plan marks no area closed to dogs Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at the Seeberg car park in Bayrischzell: about 15.2 km with 643 m of climb, about 5 h. The board lists the walk from April to October. The Sillberghaus is open at weekends.",
+      sourceLinks: [
+        { label: "Alpenregion Tegernsee Schliersee on Outdooractive, Bayrischzeller Höhenweg", url: "https://www.outdooractive.com/de/r/1370692" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.671802, lng: 12.010381, label: "Car park Seeberg, Bayrischzell" },
+      desc: "A long loop from Bayrischzell over the Seeberg to the Neuhütte, round the Sillberg to the Sillberghaus and back down the Ursprungtal. 15.2 km, about 5 h."
+    },
+    'tegernsee-baumgartenschneid': {
+      // Hand audit: 4 December 2026, verified on arrival (Alpenregion Tegernsee Schliersee on Outdooractive, screen of queue row 13 on 4 December 2026; German dog standard of 4 December 2026).
+      // the Alpenregion Tegernsee Schliersee on Outdooractive: “Baumgartenschneid vom Alpbachtal”, drawn on 50 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Tegernsee (no lead Verordnung; its 2002 Satzung bans dogs only from the Point and its lakeshore paths, far below the walk). No protected area on the line (LfU Bayern layers). Roads: none tertiary or bigger; 790 m of residential lanes (Schützenstraße, Prinzenweg), 7%; the rest forest road and path. OSM marks 3.2 km as T2 (mountain_hiking): the path from the Sagfleckl over the summit and the steep descent to the Riederstein, with 290 m of steps. The first and last kilometres in the Alpbachtal are walked twice (a lollipop, 28%), as the board draws it.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Tegernsee – Alpbachtal – Baumgartenschneid (Tegernseer Tal)",
+      distance: 11.5,
+      elevation: 653,
+      hours: '5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop over the Baumgartenschneid and the Riederstein, with the first and last stretch in the Alpbachtal walked out and back, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the walkers’ car park at the Schießstätte in the Alpbachtal, about 1 km from Tegernsee station (hourly BRB trains from Munich), where the Alpenregion Tegernsee Schliersee starts the walk.",
+        "sequence": "Follow forest road 685 up until it first leaves the wood at a small alm meadow with the Alpbachalm (not run as an inn). A path climbs on to a large junction; just after it take the path on the right, not the forest road, to the Sagfleckl, a pass at about 1,150 m. There turn right and climb past the Baumgartenalm, set between steep slopes, through ever more open ground to the top of the Baumgartenschneid. For the way back follow the broad ridge west towards the Tegernsee and go steeply down to the Riederstein. From there go down past the Galaun and on path 686 into the Alpbachtal, and walk the last kilometres back to the car park the way you came.",
+        "switches": "Forest road 685 to the Alpbachalm; on to the large junction, then the path on the right to the Sagfleckl; right past the Baumgartenalm to the summit; west along the ridge and steeply down to the Riederstein; past the Galaun on path 686 into the Alpbachtal; back the way you came to the car park.",
+        "sources": [
+          {
+            "label": "Alpenregion Tegernsee Schliersee, Baumgartenschneid vom Alpbachtal (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/1398883",
+            "authority": "Alpenregion Tegernsee Schliersee",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view west from the Baumgartenschneid over the Tegernsee, about 5.6 km into the walk (HubertSt on Wikimedia Commons, CC BY-SA 4.0), 30 August 2026, 5 m from the line.",
+        route: "Official loop of 11.5 km from Walkers’ car park at the Schießstätte (Alpbachtal), Tegernsee, as the Alpenregion Tegernsee Schliersee on Outdooractive publishes it; the stored line is drawn on 50 OSM ways along the published line, 11.2 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Forest road 685 from the Alpbachtal in Tegernsee past the Alpbachalm, the path to the Sagfleckl and past the Baumgartenalm to the Baumgartenschneid, the ridge west and down to the Riederstein, then past the Galaun on path 686 back to the Alpbachtal, as the Alpenregion Tegernsee Schliersee describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 11.5 km, 653 m of climb, 5:00 h (Alpenregion Tegernsee Schliersee), between 787 m and 1,434 m at the summit. The line ORMA drew from the board’s own measures 11.2 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpenregion Tegernsee Schliersee on Outdooractive, “Baumgartenschneid vom Alpbachtal” (its tour page, with figures and line)",
+          "Stadt Tegernsee, Satzung of 2002 on the Point (stadt.tegernsee.de): dogs banned from the Point, its lakeshore paths and green areas, far below this walk and not on it; Tegernsee has no lead Verordnung",
+          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 4 December 2026), checked along the whole line; the Landkreis Miesbach Landschaftsschutzgebiet orders set no dog rule; no Wildschutzgebiet order found for the Landkreis Miesbach",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "OpenStreetMap ways along the board’s line (50 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 82,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path over the summit and the descent to the Riederstein are mountain paths, steep in places, with steps (T2, 3.2 km): take them slowly with your dog on a short lead","The Riederstein chapel stands on a rock pinnacle above the lake: keep your dog close there","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away"],
+      terrainType: "Forest road, mountain path and steps",
+      shadeDescription: "Mostly shaded: the climb runs long in forest, as the board says, ideal for hot days; the summit ridge is open.",
+      terrainDescription: "A mountain loop from Tegernsee to the Baumgartenschneid, the highest of the gentle forested mountains between the Tegernsee and the Schliersee, with a wide view over the foreland, Munich and the mountains from the Wendelstein to the Zugspitze, and a return along the ridge past the Riederstein chapel and the Galaun.",
+      waterDescription: "The Berggasthaus Galaun below the Riederstein is the only inn on the way, when it is open; the Alpbachalm and the Baumgartenalm are not run as inns. The Alpbach runs beside the first stretch. Bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Tegernsee has no lead ordinance of its own; its only dog ban covers the Point and its lakeshore paths, far below this walk Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at the Schießstätte car park in the Alpbachtal: about 11.5 km with 653 m of climb, about 5 h. The board lists the walk from April to October and recommends poles for the descent.",
+      sourceLinks: [
+        { label: "Alpenregion Tegernsee Schliersee on Outdooractive, Baumgartenschneid vom Alpbachtal", url: "https://www.outdooractive.com/de/r/1398883" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 1.78, note: "forest road 685 up the Alpbachtal from the car park, on the way out" },
+        { from: 9.41, to: 11.19, note: "the same forest road back down the Alpbachtal to the car park, as on the board’s line" }
+      ],
+      startPoint: { lat: 47.712547, lng: 11.766362, label: "Walkers’ car park at the Schießstätte (Alpbachtal), Tegernsee" },
+      desc: "A mountain loop from Tegernsee up the Baumgartenschneid, with a wide view from the Wendelstein to the Zugspitze, and down along the ridge past the Riederstein chapel. 11.5 km, about 5 h."
+    },
+    'bayrischzell-soinsee-ursprungtal': {
+      // Hand audit: 4 December 2026, verified on arrival (Alpenregion Tegernsee Schliersee on Outdooractive, screen of queue row 13 on 4 December 2026; German dog standard of 4 December 2026).
+      // the Alpenregion Tegernsee Schliersee on Outdooractive: “Zum Soinsee aus dem Ursprungtal”, drawn on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Bayrischzell (2015 Verordnung with its plan, read: the lead streets are village streets only, and the plan marks no area closed to dogs). Protected areas: no Naturschutzgebiet; the whole line is in the Mangfallgebirge FFH and bird-protection (SPA) area and the Landschaftsschutzgebiet “Rotwand”, whose orders set no dog rule (LfU Bayern layers). Roads: none; 30 m of service lane at the car park; the rest forest road and path. OSM marks 3.8 km of the drawn line as T2 (mountain_hiking), about 1.9 km each way on the zigzags and the path across the alm meadows. Out and back on the same way, as the board draws it; the board’s suggested summits beyond the lake (Auerspitz, Hochmiesing, Rotwand) are not part of the walk.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bayrischzell – Ursprungtal – Soinsee (Leitzachtal – Bayrischzell)",
+      distance: 11.3,
+      elevation: 728,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out and back on the same way, as the board draws it: 11.3 km with 728 m up and down.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Sillbach car park beside the road from Bayrischzell to Thiersee in the Ursprungtal (at weekends the “Münchner BergBus”, MVV line 396), where the Alpenregion Tegernsee Schliersee starts the walk.",
+        "sequence": "Cross the little bridge, keep right and follow the signs for the Soinsee on a narrow path to a fork, where you keep left. The path climbs steeply in zigzags to the broad forest road; follow it until the high valley opens with the view of the Ruchenköpfe. The marked way passes several alms and crosses the alm meadows on a narrow path, climbing steadily to a rise from which the lake is in sight. Go down the path to the Soinsee, then come back the same way.",
+        "switches": "Over the bridge and right; left at the fork; zigzags up to the forest road; into the high valley below the Ruchenköpfe; past the alms and across the meadows to the rise; down to the Soinsee; back the same way.",
+        "sources": [
+          {
+            "label": "Alpenregion Tegernsee Schliersee, Zum Soinsee aus dem Ursprungtal (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/804939094",
+            "authority": "Alpenregion Tegernsee Schliersee",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-04"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-04',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Soinsee, the walk’s turning point, looking towards the Hochmiesing (unixasket on Wikimedia Commons, CC BY 3.0), 7 June 2013, 6 m from the line.",
+        route: "Official loop of 11.3 km from Sillbach car park in the Ursprungtal, Bayrischzell, as the Alpenregion Tegernsee Schliersee on Outdooractive publishes it; the stored line is drawn on 31 OSM ways along the published line, 11.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Sillbach car park in the Ursprungtal on the signed path to the Soinsee: the zigzags up to the forest road, the high valley below the Ruchenköpfe, past the alms to the rise and down to the lake, and back the same way, as the Alpenregion Tegernsee Schliersee describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 11.3 km, 728 m of climb, 4:15 h there and back (Alpenregion Tegernsee Schliersee), between 830 m and 1,509 m. The line ORMA drew from the board’s own measures 11.1 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpenregion Tegernsee Schliersee on Outdooractive, “Zum Soinsee aus dem Ursprungtal” (its tour page, with figures and line)",
+          "Gemeinde Bayrischzell, Verordnung über das freie Umherlaufen von Hunden of 9 December 2015, with its plan (gemeinde.bayrischzell.de, plan read 4 December 2026): dogs on a lead on the streets marked on the plan, which are village streets in Bayrischzell, Osterhofen and Geitau, and no dog running free in public grounds, parks or playgrounds; the plan marks no area closed to dogs",
+          "LfU Bayern protected-area layers (Naturschutzgebiete, Landschaftsschutzgebiete, FFH and SPA sites; WFS, read 4 December 2026), checked along the whole line; the Landkreis Miesbach Landschaftsschutzgebiet orders set no dog rule; no Wildschutzgebiet order found for the Landkreis Miesbach",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-04'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The zigzags up to the forest road are steep, and the path across the alm meadows is a mountain path (T2): sturdy shoes, and take it slowly with your dog","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away","Don’t go on to the summits beyond the lake with your dog: they are not part of this walk"],
+      terrainType: "Mountain path, forest road and alm meadows",
+      shadeDescription: "Half shaded: the zigzags and the forest road are in forest; the high valley, the alm meadows and the lake are open.",
+      terrainDescription: "A climb from the Ursprungtal near Bayrischzell through forest and over alm meadows into a high valley below the striking Ruchenköpfe, to the Soinsee, a small mountain lake below the Rotwand and the Hochmiesing, and back the same way.",
+      waterDescription: "There is no inn on the way. Streams cross the path and the lake is at the turning point. Bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Bayrischzell’s dog ordinance puts dogs on a lead only on the village streets its plan marks, and lets no dog run free in public grounds, parks or playgrounds; the plan marks no area closed to dogs Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at the Sillbach car park in the Ursprungtal: about 11.3 km there and back with 728 m of climb, about 4 h 15. The board lists the walk from May to October. By bus it is only easy at weekends.",
+      sourceLinks: [
+        { label: "Alpenregion Tegernsee Schliersee on Outdooractive, Zum Soinsee aus dem Ursprungtal", url: "https://www.outdooractive.com/de/r/804939094" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.644671, lng: 12.008625, label: "Sillbach car park in the Ursprungtal, Bayrischzell" },
+      desc: "A climb from the Ursprungtal into a high valley below the Ruchenköpfe to the Soinsee, a small mountain lake, and back the same way. 11.3 km, about 4 h 15."
+    },
+    'katschberg-herzerlweg': {
+      // Hand audit: 5 December 2026, verified on arrival (Region Katschberg Lieser-Maltatal on Outdooractive, screen of 4 December 2026 re-checked 5 December 2026; Austrian dog standard of 27 October 2026 and its Salzburg section of 5 December 2026).
+      // Region Katschberg Lieser-Maltatal on Outdooractive: “19, 97 Herzerlweg zur Gamskogelhütte”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Rennweg am Katschberg (Carinthia) for the start, the climb and the end; Sankt Michael im Lungau (Salzburg) for about 1.4 km of the sled road down from the Gamskogelhütte (Nominatim every 350 m). Rennweg: no commune lead order (RIS Gemeinderecht: dogs only in the dog tax and the market order; oesterreich.gv.at gives the Carinthian rule), so the Carinthia default. St. Michael im Lungau: no § 17 S.LSG order on its Amtstafel, no page on oesterreich.gv.at, nothing in RIS; the approved Salzburg section of the Austrian standard applies, and the walk takes the stricter Carinthian lead for its whole length and names both Länder. Protected sites: SAGIS INSPIRE identify (service.salzburg.gv.at, all 16 layers) and Land Kärnten INSPIRE (layer 10) every 200 m: only the UNESCO Biosphärenpark Lungau on the Salzburg stretch (no dog rule in its Verordnung); no Natura 2000, nature reserve or national park. Roads: no tertiary or bigger road; lanes 1,045 m (26%): the Katschberghöhe residential road at the start and the end (340 m each way, the lollipop stem), 140 m of service road, and 230 m of unclassified road down from the sled road, with a 38 m road tunnel under the pass. The rest is track: 1.9 km of farm track to the hut and 1.15 km of the Rodelweg. No sac_scale (T1); the board calls it Leicht and stroller-friendly. Line: 4.06 km drawn against 3.8 km published (+7%), guide 99% / line 97%, a lollipop with the stem walked both ways. Shade about 30% on OSM woods. High point 1,850 m: summer walk (snow estimate Nov–Apr); in winter the descent is the sled run, and the board’s separate winter walk up the sled run (54821983) was held. Mostly in nature: 74% on track over the pastures and through the larch wood. Photo: the Marienkapelle and its heart fence, Commons, 23 September 2023, 26 m from the line.
+      // The stored line follows the board’s own line, 99% and 97%.
+      area: "Katschberghöhe – Gamskogelhütte (Rennweg am Katschberg – St. Michael im Lungau)",
+      distance: 4.1,
+      elevation: 196,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A round from the Katschberg tourist office up the Herzerlweg to the Gamskogelhütte and back down the sled road, as the board draws it; the short stretch of road at the pass is walked both ways.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Katschberg tourist office on the Katschberghöhe, the pass between Carinthia and Salzburg, where the board starts the walk; park at car park P1, as the board advises.",
+        "sequence": "Walk past the Hotel Cristallo and take the gently rising lane on the left towards the Landal holiday park, the one that does not go through the tunnel. Pass above the Landal chalet village. A few hundred metres on, path 19 is signed to the right through a big gate: stay on it, the Herzerlweg, all the way up to the Marienkapelle and on to the Gamskogelhütte, the highest point. From the hut, take the sled road (Rodelweg) that starts below it and follow it down into the Lungau until it meets the asphalt road. Turn right down the road to the Pizzeria Stamperl, go through the short tunnel and walk back along the Katschberghöhe road to the tourist office.",
+        "switches": "Past the Hotel Cristallo and left up the lane towards Landal (not through the tunnel); right through the big gate onto path 19; up the Herzerlweg past the Marienkapelle to the Gamskogelhütte; down the sled road below the hut to the asphalt road; right down to the Pizzeria Stamperl, through the tunnel and back to the tourist office.",
+        "sources": [
+          {
+            "label": "Region Katschberg Lieser-Maltatal, 19, 97 Herzerlweg zur Gamskogelhütte (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/1498587",
+            "authority": "Region Katschberg Lieser-Maltatal",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-05"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-05',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Marienkapelle on the Herzerlweg, with its fence of wooden hearts (Michael Burgholzer on Wikimedia Commons, CC BY-SA 4.0), 23 September 2023, 26 m from the line.",
+        route: "Official loop of 3.8 km from Tourist office (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg, as Region Katschberg Lieser-Maltatal on Outdooractive publishes it; the stored line is drawn on 12 OSM ways along the published line, 4.1 km, with 99% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From the Katschberg tourist office, walk past the Hotel Cristallo and left up the lane towards the Landal holiday park, then right through the big gate onto path 19, the Herzerlweg, up past the Marienkapelle to the Gamskogelhütte; come back down the sled road below the hut to the asphalt road, turn right down to the Pizzeria Stamperl and go through the tunnel back to the tourist office.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.8 km, 196 m up and down, 1:30 h, Leicht, between 1,654 m and 1,850 m (Gamskogelhütte) (Region Katschberg Lieser-Maltatal on Outdooractive). The line ORMA drew from the board’s own measures 4.1 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Region Katschberg Lieser-Maltatal on Outdooractive, “19, 97 Herzerlweg zur Gamskogelhütte” (its tour page, with figures and line)",
+          "Marktgemeinde Rennweg am Katschberg: no lead or muzzle order among its ordinances in RIS Gemeinderecht (dogs appear only in the dog tax and the market order) and none on its oesterreich.gv.at page (Carinthia list), read 5 December 2026",
+          "Marktgemeinde St. Michael im Lungau: no lead or muzzle order (§ 17 Salzburger Landessicherheitsgesetz) among the ordinances on its official notice board (sankt-michael.at, Amtstafel: dog tax, camping, parking and levy orders only), no page on oesterreich.gv.at (Salzburg list, 55 communes) and nothing in RIS, read 5 December 2026",
+          "Land Salzburg protected sites (SAGIS, INSPIRE map service Schutzgebiete_Inspire_Land_Salzburg, all layers, read 5 December 2026): only the UNESCO Biosphärenpark Lungau on the Salzburg stretch, whose Verordnung has no dog rule; Land Kärnten protected sites (INSPIRE, gis.ktn.gv.at, read 5 December 2026): none on the line",
+          "Region Katschberg Lieser-Maltatal, 19, 97 Herzerlweg zur Gamskogelhütte (Outdooractive 1498587, read 5 December 2026): the Gamskogelhütte is open in summer from mid-June to the end of October",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "Salzburg’s dog rules (Salzburg section of ORMA’s Austrian standard, approved by the owner 5 December 2026: a lead for the whole walk and a muzzle carried): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 (letting dogs roam free counts as disturbing game) and § 102 (a dog found hunting away from houses, roads and paths may be killed); read in RIS on 5 December 2026",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-05'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["At the start and the end you walk on the Katschberghöhe road and through a short road tunnel under the pass, where cars also drive: keep your dog on a short lead there","Path 19 goes through a gate onto the Katschberg pastures: in summer there may be cattle; keep your dog on a short lead, give the cattle room and close the gate behind you","The way down is the Gamskogelhütte sled run in winter: walk this round only when the snow has gone, from late spring to autumn"],
+      terrainType: "Farm track, gravel sled road and resort lanes",
+      shadeDescription: "Mostly open: the farm track and the sled road cross open pasture and ski slopes, with some shade in the larch wood above the Landal chalets and on the way down.",
+      terrainDescription: "An easy family round high on the Katschberg, the pass between Carinthia and Salzburg: a gently climbing farm track over the pastures to the little Marienkapelle, whose fence is hung with hundreds of red wooden hearts, on to the Gamskogelhütte with its terrace and playground, and back down the summer sled road into the Lungau with wide views over the Nockberge.",
+      waterDescription: "The Gamskogelhütte at the top is open in summer from mid-June to the end of October; inns and hotels at the pass. No fountain on the way that ORMA can confirm: bring water and a bowl.",
+      dogNotes: "The walk starts in Rennweg am Katschberg (Carinthia) and comes down the sled road through St. Michael im Lungau (Salzburg). Neither commune has a lead order of its own (none in RIS, on oesterreich.gv.at or on St. Michael’s official notice board), so ORMA’s Carinthia standard applies for the whole walk, which is also the stricter rule for the Salzburg stretch. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8); in Salzburg, letting a dog roam free in a hunting ground counts as disturbing game (Salzburg Jagdgesetz § 101). Under both hunting laws a dog that chases game may be killed (K-JG § 49, Salzburg Jagdgesetz § 102).",
+      tips: "Start at the Katschberg tourist office on the pass (car park P1): about 4 km with 196 m of climb, about 1 h 30. A summer walk: the Gamskogelhütte at the top is open from mid-June to the end of October, and in winter the way down is a sled run.",
+      sourceLinks: [
+        { label: "Region Katschberg Lieser-Maltatal on Outdooractive, 19, 97 Herzerlweg zur Gamskogelhütte", url: "https://www.outdooractive.com/de/r/1498587" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.058122, lng: 13.614398, label: "Tourist office (Tourismusbüro), Katschberghöhe, Rennweg am Katschberg" },
+      desc: "An easy family round on the Katschberg from the pass up the Herzerlweg past the Marienkapelle to the Gamskogelhütte and back down the summer sled road. 4 km, about 1 h 30."
     }
   };
 

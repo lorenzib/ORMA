@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T14:57:17.617Z",
+  "generatedAt": "2026-12-06T15:00:21.450Z",
   "regions": {
     "dolomites": {
       "trailCount": 467,
@@ -792,8 +792,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 53,
-      "trails": "data/regions/tyrol-trails.js?v=8098dc5286e6",
+      "trailCount": 54,
+      "trails": "data/regions/tyrol-trails.js?v=8d0b578ed388",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=14cc2eafd1a3",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=5a4d3208ded4",
@@ -847,7 +847,8 @@
         "seefeld-rundwanderung-wildmoos-lottenseehuette": "data/trail-details/seefeld-rundwanderung-wildmoos-lottenseehuette.js?v=d2ae962ba76e",
         "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "data/trail-details/seefeld-rundwanderung-aussichtsplattform-brunschkopf.js?v=a537bb9483ad",
         "seeboden-sueduferweg": "data/trail-details/seeboden-sueduferweg.js?v=5212ac7ed874",
-        "seeboden-tschiernock-hoehenrundweg": "data/trail-details/seeboden-tschiernock-hoehenrundweg.js?v=8205d82354e7"
+        "seeboden-tschiernock-hoehenrundweg": "data/trail-details/seeboden-tschiernock-hoehenrundweg.js?v=8205d82354e7",
+        "katschberg-herzerlweg": "data/trail-details/katschberg-herzerlweg.js?v=2fb9381e8cdf"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -855,14 +856,15 @@
       "optional": []
     },
     "bavaria": {
-      "trailCount": 5,
-      "trails": "data/regions/bavaria-trails.js?v=47c32928c62d",
+      "trailCount": 6,
+      "trails": "data/regions/bavaria-trails.js?v=ee08be7224cc",
       "details": {
-        "aschau-bankerlweg": "data/trail-details/aschau-bankerlweg.js?v=a219bf8e543d",
-        "unterammergau-hoernle-alm": "data/trail-details/unterammergau-hoernle-alm.js?v=f807f7f37812",
-        "bad-kohlgrub-hoernle-alpine-round": "data/trail-details/bad-kohlgrub-hoernle-alpine-round.js?v=2114f60b383f",
-        "unternogg-hohe-bleick": "data/trail-details/unternogg-hohe-bleick.js?v=182e31518495",
-        "aschau-baernsee-naturerlebnisweg": "data/trail-details/aschau-baernsee-naturerlebnisweg.js?v=fb934ad5579e"
+        "winter-kreuth-schwarzentenn": "data/trail-details/winter-kreuth-schwarzentenn.js?v=fbe0e5c1e25b",
+        "spitzingsee-barrierefreier-wanderweg": "data/trail-details/spitzingsee-barrierefreier-wanderweg.js?v=068e62d4ff56",
+        "hausham-huberspitz-gindelalm": "data/trail-details/hausham-huberspitz-gindelalm.js?v=23aad679e7f3",
+        "bayrischzell-bayrischzeller-hoehenweg": "data/trail-details/bayrischzell-bayrischzeller-hoehenweg.js?v=db6db3deb113",
+        "tegernsee-baumgartenschneid": "data/trail-details/tegernsee-baumgartenschneid.js?v=316fa4f2a485",
+        "bayrischzell-soinsee-ursprungtal": "data/trail-details/bayrischzell-soinsee-ursprungtal.js?v=00e6a9dba080"
       },
       "water": "data/regions/bavaria-water.geojson",
       "hutsBars": "data/regions/bavaria-huts-bars.geojson",
@@ -1696,11 +1698,13 @@
     "seefeld-rundwanderung-aussichtsplattform-brunschkopf": "tyrol",
     "seeboden-sueduferweg": "tyrol",
     "seeboden-tschiernock-hoehenrundweg": "tyrol",
-    "aschau-bankerlweg": "bavaria",
-    "unterammergau-hoernle-alm": "bavaria",
-    "bad-kohlgrub-hoernle-alpine-round": "bavaria",
-    "unternogg-hohe-bleick": "bavaria",
-    "aschau-baernsee-naturerlebnisweg": "bavaria",
+    "katschberg-herzerlweg": "tyrol",
+    "winter-kreuth-schwarzentenn": "bavaria",
+    "spitzingsee-barrierefreier-wanderweg": "bavaria",
+    "hausham-huberspitz-gindelalm": "bavaria",
+    "bayrischzell-bayrischzeller-hoehenweg": "bavaria",
+    "tegernsee-baumgartenschneid": "bavaria",
+    "bayrischzell-soinsee-ursprungtal": "bavaria",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -2580,11 +2584,13 @@
     "seeboden-sueduferweg": "sueduferweg-millstaetter-see",
     "seeboden-tschiernock-hoehenrundweg": "tschiernock-hoehenrundweg-sommereggerhuette",
     "valle-maira-sentiero-dei-ciclamini": "sentiero-dei-ciclamini-macra",
-    "aschau-bankerlweg": "bankerlweg-aschau",
-    "unterammergau-hoernle-alm": "hoernle-alm-unterammergau",
-    "bad-kohlgrub-hoernle-alpine-round": "hoernle-alpenrunde-bad-kohlgrub",
-    "unternogg-hohe-bleick": "hohe-bleick-unternogg",
-    "aschau-baernsee-naturerlebnisweg": "baernsee-naturerlebnisweg-winter",
+    "winter-kreuth-schwarzentenn": "schwarzentenn-winter",
+    "spitzingsee-barrierefreier-wanderweg": "barrierefreier-wanderweg-um-den-spitzingsee",
+    "hausham-huberspitz-gindelalm": "ueber-die-huberspitz-zur-gindelalm",
+    "bayrischzell-bayrischzeller-hoehenweg": "bayrischzeller-hoehenweg",
+    "tegernsee-baumgartenschneid": "baumgartenschneid-vom-alpbachtal",
+    "bayrischzell-soinsee-ursprungtal": "zum-soinsee-aus-dem-ursprungtal",
+    "katschberg-herzerlweg": "herzerlweg-zur-gamskogelhuette",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -3402,11 +3408,13 @@
     "sueduferweg-millstaetter-see": "seeboden-sueduferweg",
     "tschiernock-hoehenrundweg-sommereggerhuette": "seeboden-tschiernock-hoehenrundweg",
     "sentiero-dei-ciclamini-macra": "valle-maira-sentiero-dei-ciclamini",
-    "bankerlweg-aschau": "aschau-bankerlweg",
-    "hoernle-alm-unterammergau": "unterammergau-hoernle-alm",
-    "hoernle-alpenrunde-bad-kohlgrub": "bad-kohlgrub-hoernle-alpine-round",
-    "hohe-bleick-unternogg": "unternogg-hohe-bleick",
-    "baernsee-naturerlebnisweg-winter": "aschau-baernsee-naturerlebnisweg",
+    "schwarzentenn-winter": "winter-kreuth-schwarzentenn",
+    "barrierefreier-wanderweg-um-den-spitzingsee": "spitzingsee-barrierefreier-wanderweg",
+    "ueber-die-huberspitz-zur-gindelalm": "hausham-huberspitz-gindelalm",
+    "bayrischzeller-hoehenweg": "bayrischzell-bayrischzeller-hoehenweg",
+    "baumgartenschneid-vom-alpbachtal": "tegernsee-baumgartenschneid",
+    "zum-soinsee-aus-dem-ursprungtal": "bayrischzell-soinsee-ursprungtal",
+    "herzerlweg-zur-gamskogelhuette": "katschberg-herzerlweg",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
