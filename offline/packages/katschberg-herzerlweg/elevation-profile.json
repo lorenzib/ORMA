@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "katschberg-herzerlweg",
+  "distanceKm": 4.1,
+  "ascentM": 196,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1655
+    },
+    {
+      "km": 0.3,
+      "elev": 1673
+    },
+    {
+      "km": 0.6,
+      "elev": 1696
+    },
+    {
+      "km": 0.9,
+      "elev": 1722
+    },
+    {
+      "km": 1.2,
+      "elev": 1769
+    },
+    {
+      "km": 1.5,
+      "elev": 1804
+    },
+    {
+      "km": 1.9,
+      "elev": 1837
+    },
+    {
+      "km": 2.2,
+      "elev": 1854
+    },
+    {
+      "km": 2.5,
+      "elev": 1788
+    },
+    {
+      "km": 2.8,
+      "elev": 1749
+    },
+    {
+      "km": 3.1,
+      "elev": 1718
+    },
+    {
+      "km": 3.4,
+      "elev": 1703
+    },
+    {
+      "km": 3.7,
+      "elev": 1673
+    },
+    {
+      "km": 4,
+      "elev": 1658
+    },
+    {
+      "km": 4.1,
+      "elev": 1655
+    }
+  ]
+}
