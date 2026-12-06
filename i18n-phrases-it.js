@@ -2233,4 +2233,17 @@ window.ORMA_PHRASES_IT = {
   "Add more about your dog": "Aggiungi altro sul tuo cane",
   "Save this walk": "Salva questa passeggiata",
   "Free, and takes a few seconds.": "Gratis, e bastano pochi secondi.",
+  // Guest homepage at full size (5 Dec 2026): sliding ideas and the walk on its route.
+  "Best for {name}": "Le migliori per {name}",
+  "Previous ideas": "Idee precedenti",
+  "More ideas": "Altre idee",
+  "How a walk fits {name}": "Come una passeggiata si adatta a {name}",
+  "How a walk fits your dog": "Come una passeggiata si adatta al tuo cane",
+  "Open the full map →": "Apri la mappa completa →",
+  "Pick a dog: the same walk scores differently. The marks show where things happen on the route.": "Scegli un cane: la stessa passeggiata ha un punteggio diverso. I segni mostrano dove succede ogni cosa sul percorso.",
+  "Score it for": "Valuta per",
+  "What made this score": "Cosa ha deciso il punteggio",
+  "Steepest stretch · {pct}%": "Tratto più ripido · {pct}%",
+  "Highest point · {m} m": "Punto più alto · {m} m",
+  "The walk’s route with the places that change its score": "Il percorso della passeggiata con i punti che ne cambiano il punteggio",
 };
