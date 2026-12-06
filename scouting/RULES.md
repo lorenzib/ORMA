@@ -51,6 +51,7 @@ Owner: "make sure that the scouting is considering mountain walks from now on, w
 - Held under this rule on 2 Dec 2026: Tegna (Locarno), 300 m on a secondary road; Via del Ceneri (Lugano), lanes 51% of the walk.
 - **Stone-paved old town (owner, 4 Dec 2026):** a car-free, stone-paved old town or lakefront is not asphalt road for the all-asphalt rule (Cascata di Sopino, Limone); a walk entirely on paved road still holds (Onea).
 - **Flat winter walks on lanes (owner, 4 Dec 2026):** a flat winter walk mostly on quiet paved lanes may go over the half. The walk says so (“mostly on quiet paved lanes”) in its text and dog notes. Tertiary or bigger roads still hold the walk at 300 m or more. First case: the plain of Gemona (VisitGemona), lanes 62%.
+- **Limited-traffic zones (owner, 4 Dec 2026):** a permanent 24-hour ZTL open only to residents, buses and emergency vehicles counts as a quiet street, not as road traffic, for the 300 m rule; the walk names the ZTL and its source (Someda, Moena).
 
 ## Grade (T2 rule, 18 Nov)
 - OSM `sac_scale=mountain_hiking` (T2) is allowed. The walk gets a caution line giving the T2 length.

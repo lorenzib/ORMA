@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "winter-steinegg-osservatorio",
   "name": "Steinegg to the Gummer observatory in winter",
-  "version": "2026.11.21-beta.4",
-  "generatedAt": "2026-11-21T22:46:50.033Z",
+  "version": "2026.12.04-beta.5",
+  "generatedAt": "2026-12-04T23:37:03.934Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 493244,
+  "packageBytes": 493913,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.44947,
@@ -36,8 +36,8 @@
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 14,
-    "distanceKm": 4.8,
-    "ascentM": 57,
+    "distanceKm": 4.5,
+    "ascentM": 45,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -200,16 +200,16 @@
       "required": true,
       "label": "Steinegg to the Gummer observatory in winter OSM offline map",
       "url": "map.svg",
-      "bytes": 293313,
-      "sha256": "4b6d0c366512e38f8ff610fee52449ee2554adb7d20af07b22e97d8e1a3d7bcb"
+      "bytes": 293760,
+      "sha256": "37bb69fece0ed004cb75e27487a35796df2888a0893137da7c42c99b2640638e"
     },
     {
       "role": "route",
       "required": true,
       "label": "Steinegg to the Gummer observatory in winter route",
       "url": "route.geojson",
-      "bytes": 16295,
-      "sha256": "725fb241d0bdbf784e47f502c5e977810582b06d73bbfea77a7e73f6b3f1c61f"
+      "bytes": 16288,
+      "sha256": "5bf07ecb89178eaeedefb96513b337c9c8ee40a1dea1c45b63bfc108f7534e86"
     },
     {
       "role": "footpath-network",
@@ -217,23 +217,23 @@
       "label": "Steinegg to the Gummer observatory in winter routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 59363,
-      "sha256": "7c718ff3ea6ca7f4a5da428de196438e4cd1200cd8075c7cbebe340b6c366acc"
+      "sha256": "d4c7746e21a5271a44b6e650c9c7136efd27823f1ad3498a192b5453beb5312e"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Steinegg to the Gummer observatory in winter stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 842,
-      "sha256": "fa5ef102c3eef67dc701d81bb3f56982708361f8045d46063b737d8dbcc4b0a9"
+      "bytes": 844,
+      "sha256": "2c9e921cd6a12696cb27bb43bf64bdb075309a6993c8b0ef37a6bd126b26fd73"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Steinegg to the Gummer observatory in winter safety information",
       "url": "safety.json",
-      "bytes": 2198,
-      "sha256": "fe565bf1f39e158879dd169e690880d78cca399f4ca6b5a68be464e6081130f3"
+      "bytes": 2425,
+      "sha256": "af8c4e0e2eb6a77ecbc5c44db14841c5975de209ecab32f6ce5bad865094e497"
     }
   ]
 }
