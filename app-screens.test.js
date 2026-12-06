@@ -66,26 +66,26 @@ describe('the app Explore screen', () => {
     expect(bar.querySelector('.app-bar-search')).toBeNull();
     expect(bar.querySelector('.li-search #liSearch').placeholder).toBe('Search trails');
     expect(document.getElementById('liToolbar').querySelector('.li-search')).toBeNull();
+    // A guest sees no dog button at all (owner, 6 Dec).
     const dog = bar.querySelector('.app-dog-btn');
+    expect(dog.hidden).toBe(true);
     expect(dog.textContent).toBe('');
-    expect(dog.querySelector('svg.orma-dog-avatar')).not.toBeNull();
-    expect(dog.getAttribute('aria-label')).toBe('Scores use a medium dog');
     expect(bar.textContent).not.toContain('Medium dog');
   });
 
-  test('the dog added on the welcome screen shows as its initial', () => {
+  test('a dog named on the welcome screen without an account shows nothing', () => {
     window.localStorage.setItem('dolopaws-pending-dog-profile', JSON.stringify({ name:'Biscuit' }));
     explore();
-    const dog = document.querySelector('.app-dog-btn');
-    expect(dog.textContent).toBe('B');
-    expect(dog.getAttribute('aria-label')).toBe('Scores for Biscuit');
+    expect(document.querySelector('.app-dog-btn').hidden).toBe(true);
   });
 
   test("the account's dog shows its initials, never its photo (owner, 6 Dec)", () => {
     window.localStorage.setItem('dolopaws-profile-summary', JSON.stringify({ activeDogId:'d1', dogs:[{ id:'d1', name:'Luna Belle', photo:'https://example.com/b.jpg' }] }));
     explore();
     const dog = document.querySelector('.app-dog-btn');
+    expect(dog.hidden).toBe(false);
     expect(dog.textContent).toBe('LB');
+    expect(dog.getAttribute('aria-label')).toBe('Scores for Luna Belle');
     expect(dog.style.backgroundImage).toBe('');
   });
 

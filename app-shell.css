@@ -421,15 +421,15 @@ html.orma-app body.app-trails-hub .site-footer{display:none !important;}
 .app-dog-pill span{overflow:hidden;text-overflow:ellipsis;}
 .app-dog-pill svg{flex:none;}
 .app-titlebar .app-dog-pill{background:rgba(245,242,232,.14);color:#F5F2E8;border:1px solid rgba(245,242,232,.3);}
-/* The dog as a round cream button, as on the website's bar (owner, 6 Dec):
-   the dog's initials, or the dog face when no dog is set up. */
+/* The signed-in dog's initials in a cream circle, as on the website's bar
+   (owner, 6 Dec). A guest sees none. */
 .app-dog-btn{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:999px;box-sizing:border-box;
   background:#F1E3B8;color:#2E4034;text-decoration:none;font:700 15px/1 'Inter',sans-serif;letter-spacing:.02em;-webkit-tap-highlight-color:transparent;}
-.app-dog-btn svg{width:24px;height:24px;}
-/* Explore and Trails (mock-up A, owner 6 Dec): a bigger logo with a light
-   ring so it stands out on the green, a thinner search set off from it, the
-   dog on the right. The website's bar has the same sizes (styles.css). */
-.app-titlebar-brand .app-titlebar-logo{flex:none;width:50px;height:50px;border-radius:12px;box-shadow:0 0 0 1.5px rgba(245,242,232,.55);}
+.app-dog-btn[hidden]{display:none;}
+/* Every app screen (owner, 6 Dec): a bigger logo, just the logo, a thinner
+   search set off from it, and the signed-in dog's initials on the right. The
+   website's bar has the same sizes (styles.css). */
+.app-titlebar-brand .app-titlebar-logo{flex:none;width:50px;height:50px;border-radius:12px;}
 .app-titlebar-brand .app-titlebar-title{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
 .app-titlebar-brand .app-titlebar-end{margin-left:auto;}
 html.orma-app .app-titlebar-brand .app-bar-search,
@@ -514,7 +514,13 @@ html.orma-app body.app-explore-hub #liToolbar .app-where-row::-webkit-scrollbar{
 }
 html.orma-app body.app-trails-hub .browse-design-wrap{padding-top:10px;}
 html.orma-app body.app-trails-hub .browse-primary-controls{margin-bottom:10px;padding:0;border:0;background:none;box-shadow:none;}
-html.orma-app body.app-trails-hub #browseTools{display:grid;grid-template-columns:minmax(0,auto) auto minmax(0,1fr);align-items:center;gap:8px;padding:0;border:0;background:none;box-shadow:none;}
+html.orma-app body.app-trails-hub #browseTools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:0 16px;border:0;background:none;box-shadow:none;}
+/* Row one: Where, Filters, then List/Map at the right edge; the season
+   chips take row two. */
+html.orma-app body.app-trails-hub #browseTools > .app-where{order:0;flex:0 1 auto;}
+html.orma-app body.app-trails-hub #browseFiltersWrap{order:1;flex:none;}
+html.orma-app body.app-trails-hub #browseTools > .browse-view-toggle{order:2;margin-left:auto;}
+html.orma-app body.app-trails-hub #browseChipRow{order:3;display:flex;flex:1 0 100%;gap:8px;overflow-x:auto;scrollbar-width:none;}
 html.orma-app body.app-trails-hub #browseTools .app-where{min-width:0;max-width:100%;}
 html.orma-app body.app-trails-hub #browseTools #browseFiltersBtn{min-height:38px;width:auto;}
 /* List/Map sits at the end of the row; the pin says "where", so the word
@@ -523,7 +529,7 @@ html.orma-app body.app-trails-hub #browseTools .app-where-k{display:none;}
 
 /* Short cards: a 96 px photo beside the name, verdict and facts. The whole
    card opens the trail; Compare stays on the website. */
-html.orma-app body.app-trails-hub .tcard{display:grid;grid-template-columns:96px minmax(0,1fr);grid-template-areas:"ph name" "ph verdict" "ph meta" "chips chips" "reason reason";
+html.orma-app body.app-trails-hub .tcard{display:grid;grid-template-columns:96px minmax(0,1fr);grid-template-areas:"ph name" "ph verdict" "ph place" "ph facts" "chips chips" "reason reason";
   align-content:start;column-gap:12px;row-gap:3px;padding:10px;}
 html.orma-app body.app-trails-hub .tcard:hover{transform:none;}
 html.orma-app body.app-trails-hub .tcard__photo,
@@ -534,7 +540,16 @@ html.orma-app body.app-trails-hub .tcard__name{grid-area:name;align-self:end;fon
 html.orma-app body.app-trails-hub .tcard__name::after{content:"";position:absolute;inset:0;}
 html.orma-app body.app-trails-hub .tcard__verdict{grid-area:verdict;position:static;justify-self:start;max-width:100%;padding:0;background:none;box-shadow:none;border:0;font-size:13px;}
 html.orma-app body.app-trails-hub .tcard__verdict small{display:none;}
-html.orma-app body.app-trails-hub .tcard__meta{grid-area:meta;align-self:start;}
+html.orma-app body.app-trails-hub .tcard__meta,
+html.orma-app body.app-trails-hub .tcard__facts{grid-area:facts;align-self:start;}
+/* The website card (6 Dec) has a place line and a facts row; in the app
+   both sit beside the photo, one line each. */
+html.orma-app body.app-trails-hub .tcard__place{grid-area:place;margin:0;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;}
+html.orma-app body.app-trails-hub .tcard__facts{gap:2px 10px;font-size:13px;}
+html.orma-app body.app-trails-hub .tcard__facts .orma-icon{width:14px;height:14px;}
+/* The app's own Where button covers the area; the website's chip would be
+   a second "All areas". */
+html.orma-app body.app-trails-hub #browseAreaWrap{display:none;}
 html.orma-app body.app-trails-hub .tcard__chips{grid-area:chips;margin-top:6px;}
 html.orma-app body.app-trails-hub .tcard__chips:empty{display:none;}
 html.orma-app body.app-trails-hub .tcard__reason{grid-area:reason;margin-top:4px;}
